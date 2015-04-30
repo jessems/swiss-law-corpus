@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031"
 title: "Ordonnance du 19 juin 1995 sur la durée du travail et du repos des conducteurs professionnels de véhicules automobiles (Ordonnance sur les chauffeurs, OTR 1)"
 short: "OTR 1"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20120101-fr-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4031_4031_4031/20150501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4031_4031_4031-20150501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ professionnels de véhicules automobiles
 822.221
 
 (Ordonnance sur les chauffeurs, OTR 1)
-du 19 juin 1995 (Etat le 1er janvier 2012)
+du 19 juin 1995 (Etat le 1er mai 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 56 et 103 de la loi fédérale du 19 décembre 1958
@@ -58,28 +58,27 @@ pour les conducteurs sous contrat d’affrètement), on se fondera sur les rappo
 propriétaire d’entreprise, ses ascendants ou descendants et leurs conjoints,
 ainsi que les enfants de son conjoint;
 
-RO 1995 4031
-1
-RS 741.01
-2
-RS 822.11
-3
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2012
-(RO 2010 3239 5087).
-
-1
-
-822.221
-
-Protection des travailleurs
-
 c.
 
 salarié, toute personne qui n’est pas conducteur indépendant, en particulier
 celle qui conduit un véhicule alors qu’elle est au service d’un employeur ou
 qu’elle est soumise à des rapports de subordination;
 
+RO 1995 4031
+1
+RS 741.01
+2
+RS 822.11
+3
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2012
+(RO 2010 3239 5087).
+
+1
+
+822.221
 d.
+
+Protection des travailleurs
 
 employeur, toute personne qui, en tant que propriétaire d’entreprise ou supérieur, est en droit de donner des instructions au conducteur;
 
@@ -89,8 +88,9 @@ e.4 poste de travail:
 3. tout autre endroit où sont exercées des activités liées au transport;
 f.5
 
-temps de travail, les périodes durant lesquelles le salarié se trouve à son poste de travail, se tient à la disposition de l’employeur et exerce sa fonction ou
-ses activités; les pauses de moins de quinze minutes sont également comprises dans le temps de travail;
+temps de travail, les périodes durant lesquelles le salarié se trouve à son
+poste de travail, se tient à la disposition de l’employeur et exerce sa fonction
+ou ses activités; les pauses de moins de quinze minutes sont également comprises dans le temps de travail;
 
 g.6 temps de disponibilité, les périodes durant lesquelles le salarié n’est pas tenu
 de rester à son poste de travail mais doit être disponible pour répondre à des
@@ -105,8 +105,23 @@ j.9
 
 semaine, la période qui court du lundi à 00 h 00 au dimanche à 24 h 00;
 
-k.10 équipage, le cas où deux conducteurs ou plus sont engagés pour se relayer
+k.10
+
+équipage, le cas où deux conducteurs ou plus sont engagés pour se relayer
 au volant d’un véhicule entre deux temps de repos.
+
+Section 2
+
+Domaine d’application
+
+Art. 3
+
+Domaine d’application
+
+1 La présente ordonnance s’applique aux conducteurs de voitures automobiles et
+
+d’ensembles de véhicules:
+a.
 
 4
 5
@@ -118,42 +133,28 @@ au volant d’un véhicule entre deux temps de repos.
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Introduite par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Introduite par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Introduite par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-
-Ordonnance sur les chauffeurs – OTR 1
-
-Section 2
-
-Domaine d’application
-
-Art. 3
-
-Domaine d’application
-
-822.221
-
-1 La présente ordonnance s’applique aux conducteurs de voitures automobiles et
-
-d’ensembles de véhicules:
-a.
-
 affectés au transport de choses, dont le poids total inscrit dans le permis de
 circulation excède 3,5 t;
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+
+O sur les chauffeurs
 
 b.
+
+822.221
 
 affectés au transport de personnes, qui sont immatriculés avec plus de huit
 places assises, siège du conducteur non compris.
@@ -204,12 +205,17 @@ f.
 spécialement équipés pour le dépannage et utilisés dans un rayon de 100 km
 autour de leur point d’attache;
 
-g. 13 subissant des tests sur route ou des transferts à des fins d’amélioration technique, de réparation ou d’entretien, ou qui sont neufs ou transformés et ne
+g.13 subissant des tests sur route ou des transferts à des fins d’amélioration technique, de réparation ou d’entretien, ou qui sont neufs ou transformés et ne
 sont pas encore en circulation;
-
+h.14 ou des ensembles de véhicules dont le poids total autorisé n’excède pas 7,5 t:
+1. utilisés pour des transports non commerciaux de biens à des fins purement privées, ou
+2. qui servent à transporter du matériel ou de l’équipement que le conducteur utilise dans l’exercice de son métier dans un rayon de 100 kilomètres autour du lieu d’établissement de l’entreprise, à condition que la
+conduite du véhicule absorbe au maximum la moitié du temps de travail
+en moyenne hebdomadaire;
 11
 12
 13
+14
 
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3905).
@@ -217,29 +223,24 @@ Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1e
 (RO 2006 1689).
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3905).
+Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015
+(RO 2015 1089).
 
 3
 
 822.221
+i.
 
 Protection des travailleurs
 
-h.
-
-ou des ensembles de véhicules utilisés pour des transports non commerciaux
-de biens à des fins purement privées et dont le poids total autorisé n’excède
-pas 7,5 t;
-
-i.
-
 réputés historiques (véhicules vétérans) et utilisés pour le transport non
-commercial de personnes ou de biens. 14
+commercial de personnes ou de biens. 15
 
 2 En trafic interne, la présente ordonnance ne s’applique pas aux conducteurs qui
 
 effectuent exclusivement des courses avec les véhicules ou ensembles de véhicules
 suivants:
-a.15 véhicules automobiles affectés au transport de personnes ne comptant pas
+a.16 véhicules automobiles affectés au transport de personnes ne comptant pas
 plus de 16 places assises en plus du siège du conducteur;
 b.
 
@@ -248,72 +249,75 @@ poids total du véhicule tracteur n’excède pas 3,5 t et, s’il s’agit de t
 sellette, que le poids total autorisé de l’ensemble inscrit dans le permis de
 circulation du tracteur à sellette n’excède pas 5 t;
 
-c.16 véhicules de l’administration de la Confédération (art. 2, al. 1, de l’O du
+c.17 véhicules de l’administration de la Confédération (art. 2, al. 1, de l’O du
 23 fév. 2005 concernant les véhicules automobiles de la Confédération et
-leurs conducteurs17);
-d.18 véhicules spécialement équipés pour des projets mobiles et destinés principalement à des fins d’enseignement lorsqu’ils sont à l’arrêt;
-e.19 véhicules des écoles de conduite, à condition de ne pas être utilisés pour le
+leurs conducteurs18);
+d.19 véhicules spécialement équipés pour des projets mobiles et destinés principalement à des fins d’enseignement lorsqu’ils sont à l’arrêt;
+e.20 véhicules des écoles de conduite, à condition de ne pas être utilisés pour le
 transport commercial de personnes et de biens;
-f.20 véhicules utilisés dans le cadre de la formation pratique de conduite ou de la
+f.21 véhicules utilisés dans le cadre de la formation pratique de conduite ou de la
 formation continue organisée par des moniteurs de conduite ou des centres
 de formation continue, pour autant qu’aucun transport commercial de personnes et de biens ne soit effectué durant ces courses;
-g.21 véhicules utilisés par les services responsables des canalisations, de la protection contre les inondations, de l’entretien des routes et de la collecte des
+g.22 véhicules utilisés par les services responsables des canalisations, de la protection contre les inondations, de l’entretien des routes et de la collecte des
 déchets ménagers, par les services en charge des eaux, du gaz et de l’électricité, par les opérateurs télégraphiques ou téléphoniques, par les émetteurs
 de radio et de télévision ainsi que pour la détection des émetteurs ou récepteurs de radio ou de télévision;
-14
+
 15
 16
 17
+
 18
 19
 20
 21
+22
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Nouvelle teneur selon le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+Nouvelle teneur selon le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er avr. 2003
 (RO 2002 3324).
 Nouvelle teneur selon le ch. II 7 de l’annexe à l’O du 23 fév. 2005 concernant les
-véhicules automobiles de la Confédération et leurs conducteurs (RO 2005 1167).
+véhicules automobiles de la Confédération et leurs conducteurs, en vigueur depuis le
+1er mars 2005 (RO 2005 1167).
 RS 514.31
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Introduite par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Introduite par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 
-Ordonnance sur les chauffeurs – OTR 1
+O sur les chauffeurs
 
 822.221
 
-h.22 véhicules transportant du matériel de cirque ou de fêtes foraines;
-i.23 véhicules affectés au trafic interne d’une entreprise, autorisés à circuler sur
+h.23 véhicules transportant du matériel de cirque ou de fêtes foraines;
+i.24 véhicules affectés au trafic interne d’une entreprise, autorisés à circuler sur
 la voie publique uniquement sur autorisation des pouvoirs publics (art. 33 de
-l’O du 20 nov. 1959 sur l’assurance des véhicules24 et art. 72, al. 1, let. e, de
+l’O du 20 nov. 1959 sur l’assurance des véhicules25 et art. 72, al. 1, let. e, de
 l’O du 27 oct. 1976 réglant l’admission des personnes et des véhicules à la
-circulation routière, OAC25) ou véhicules utilisés exclusivement sur route
+circulation routière, OAC26) ou véhicules utilisés exclusivement sur route
 dans des installations de plates-formes telles que les ports, ports de transbordement intermodaux et terminaux ferroviaires.
 2bis En trafic interne, les conducteurs qui utilisent des véhicules au sens de l’al. 2,
 
 let. a, pour le transport professionnel de personnes sont soumis à l’ordonnance du
 6 mai 1981 sur la durée du travail et du repos des conducteurs professionnels de
-véhicules légers affectés au transport de personnes26.27
+véhicules légers affectés au transport de personnes27.28
 3 En trafic interne, la présente ordonnance ne s’applique pas aux conducteurs soumis
 
-à la loi du 8 octobre 1971 sur la durée du travail28 et qui n’effectuent que des transports régis par ladite loi. Lorsque ces conducteurs effectuent en outre d’autres transports, ils sont tenus d’observer, pour toute leur activité professionnelle, les prescriptions des art. 5 à 12 sur la durée du travail, de la conduite et du repos et de tenir à
+à la loi du 8 octobre 1971 sur la durée du travail29 et qui n’effectuent que des transports régis par ladite loi. Lorsque ces conducteurs effectuent en outre d’autres transports, ils sont tenus d’observer, pour toute leur activité professionnelle, les prescriptions des art. 5 à 12 sur la durée du travail, de la conduite et du repos et de tenir à
 jour les moyens de contrôle indiqués aux art. 14 à 16.
-4 ...29
+4 …30
 
 Section 3
 
 Durée de la conduite, du travail, des pauses et du repos
 
-Art. 530
+Art. 531
 
 Durée de conduite
 
@@ -326,7 +330,6 @@ neuf heures. Deux fois par semaine, elle peut totaliser dix heures.
 
 semaines consécutives.
 
-22
 23
 24
 25
@@ -335,26 +338,27 @@ semaines consécutives.
 28
 29
 30
+31
 
-Introduite par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Introduite par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 RS 741.31
 RS 741.51
 RS 822.222
-Introduit par le ch. I de l’O du 3 juillet 2002, en vigueur depuis le 1er avril 2003
+Introduit par le ch. I de l’O du 3 juil. 2002, en vigueur depuis le 1er avr. 2003
 (RO 2002 3324).
 RS 822.21
 Introduit par le ch. 4 de l’annexe 1 à l’O du 2 sept. 1998 (RO 1998 2352). Abrogé par le
-ch. I de l'O du 30 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+ch. I de l’O du 30 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 
 5
 
 822.221
-Art. 631
+Art. 632
 
 Protection des travailleurs
 
@@ -368,7 +372,7 @@ moyenne sur une période de 26 semaines. Il peut atteindre 60 heures au maximum.
 tuées est calculée. L’employeur demande, par écrit, au salarié le compte du temps de
 travail accompli pour d’autres employeurs. Le salarié fournit ces informations par
 écrit.
-Art. 732
+Art. 733
 
 Temps de disponibilité
 
@@ -378,7 +382,7 @@ conducteur, afin qu’il puisse le prendre comme tel. Dans le cas contraire, ce 
 compte comme temps de travail.
 2 Aucune pause de travail ni aucun temps de repos ne peuvent être inclus dans le
 
-temps de disponibilité. 33
+temps de disponibilité.34
 Art. 8
 
 Pauses
@@ -387,48 +391,50 @@ Pauses
 
 moins 45 minutes. Cette pause disparaît lorsqu’il entame, immédiatement après, une
 période de repos quotidien ou un repos hebdomadaire.
-2 La pause au sens de l’al. 1 peut être remplacée par une pause d’au moins quin-
+2 La
 
-ze minutes, suivie d’une autre d’au moins 30 minutes; ces pauses doivent être prises
-de manière à respecter l’al. 1. 34
+pause au sens de l’al. 1 peut être remplacée par une pause d’au moins
+quinze minutes, suivie d’une autre d’au moins 30 minutes; ces pauses doivent être
+prises de manière à respecter l’al. 1.35
+
 3 Le salarié ne doit pas travailler plus de six heures sans pause. Si la durée totale du
 
 temps de travail se situe entre six et neuf heures, la pause sera d’au moins
 30 minutes; si elle excède neuf heures, la pause sera d’au moins 45 minutes. Les
-temps de pause peuvent être répartis en plages d’au moins quinze minutes chacune.35
+temps de pause peuvent être répartis en plages d’au moins quinze minutes chacune.36
 4 Le conducteur ne peut exercer aucune activité professionnelle durant les pauses
 
-visées aux al. 1 à 3. 36
-5 Les pauses visées aux al. 1 à 3 ne comptent pas comme temps de repos.37
+visées aux al. 1 à 3.37
+5 Les pauses visées aux al. 1 à 3 ne comptent pas comme temps de repos.38
 
-31
 32
 33
 34
 35
 36
 37
+38
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 3905).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3905).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 3905).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 
-Ordonnance sur les chauffeurs – OTR 1
+O sur les chauffeurs
 
-Art. 938
+Art. 939
 
 822.221
 
@@ -459,8 +465,8 @@ de repos journalier ou hebdomadaire.
 
 véhicule, à condition que celui-ci soit équipé d’un matériel de couchage convenable
 pour chaque conducteur et qu’il soit à l’arrêt.
-Art. 1039
-Art. 1140
+Art. 1040
+Art. 1141
 
 Temps de repos hebdomadaire
 
@@ -480,14 +486,14 @@ daire réduit est rattaché à un autre temps de repos d’au moins neuf heures.
 5 Un temps de repos hebdomadaire à cheval sur deux semaines peut être comptabi-
 
 lisé dans l’une ou l’autre des semaines, mais pas dans les deux.
-38
 39
 40
+41
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Abrogé par le ch. I de l'O du 30 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Abrogé par le ch. I de l’O du 30 juin 2010, avec effet au 1er janv. 2011 (RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 
 7
@@ -499,7 +505,7 @@ Protection des travailleurs
 6 Les temps de repos hebdomadaires loin du point d’attache peuvent être pris à bord
 
 de véhicule, à condition que celui-ci soit équipé d’un matériel de couchage convenable pour chaque conducteur et qu’il soit à l’arrêt.
-Art. 11a41
+Art. 11a42
 
 Ajournement du repos hebdomadaire lors de circuits internationaux
 
@@ -510,7 +516,7 @@ de la fin du précédent temps de repos hebdomadaire normal, si:
 a.
 
 le conducteur effectue un seul circuit de transport international de personnes
-(art. 8, al. 1, let. f, de l’O du 4 nov. 2009 sur le transport de voyageurs42);
+(art. 8, al. 1, let. f, de l’O du 4 nov. 2009 sur le transport de voyageurs43);
 
 b.
 
@@ -537,48 +543,49 @@ un temps de repos hebdomadaire normal et un temps de repos hebdomadaire
 réduit d’au moins 24 heures; la réduction doit être compensée par une
 période de repos équivalente prise en bloc dans les trois semaines qui suivent.
 
-Art. 11b43
+Art. 11b44
 
 Temps de parcours considéré comme temps de travail
 
-1 Le temps passé par le salarié pour se rendre de son domicile au lieu où il commen-
+1 Le temps passé par le salarié pour se rendre de son domicile au lieu où il com-
 
-ce ou termine normalement son travail ne compte pas comme temps de travail. Si le
-véhicule se trouve à un autre endroit et que le temps pour s’y rendre est plus long
-que le temps de déplacement habituel, la différence par rapport à celui-ci est considérée comme temps de travail.
+mence ou termine normalement son travail ne compte pas comme temps de travail.
+Si le véhicule se trouve à un autre endroit et que le temps pour s’y rendre est plus
+long que le temps de déplacement habituel, la différence par rapport à celui-ci est
+considérée comme temps de travail.
 2 Le temps que le salarié passe dans un train ou un ferry-boat où il a accès à une
 
 couchette n’est pas considéré comme temps de travail au sens de l’al. 1.
-Art. 11c44
+Art. 11c45
 
 Conduite en équipage
 
 1 En cas de conduite en équipage, le temps passé pendant la marche du véhicule à
 
 côté du conducteur ou sur une couchette est réputé temps de disponibilité.
-41
 42
 43
 44
+45
 
 8
 
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 RS 745.11
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 
-Ordonnance sur les chauffeurs – OTR 1
+O sur les chauffeurs
 
 822.221
 
 2 En cas de conduite en équipage, la présence d’un autre conducteur est facultative
 
 pendant la première heure et obligatoire le reste du temps.
-Art. 11d45
+Art. 11d46
 
 Transports combinés
 
@@ -609,26 +616,26 @@ assurer la sécurité des passagers, du véhicule ou de son chargement.
 2 Le conducteur doit mentionner le genre et le motif de la dérogation aux prescrip-
 
 tions sur la durée du travail, de la conduite et du repos sur le disque d’enregistrement
-du tachygraphe ou sur une feuille spéciale lorsqu’il s’agit d’un tachygraphe numérique. L’art. 14b, al. 4, s’applique par analogie.46
+du tachygraphe ou sur une feuille spéciale lorsqu’il s’agit d’un tachygraphe numérique. L’art. 14b, al. 4, s’applique par analogie.47
 
 Section 4
 
 Dispositions sur le contrôle
 
-Art. 1347
+Art. 1348
 
 Moyens de contrôle
 
 Pour contrôler si la durée de la conduite, du travail, des pauses et du repos a été
 observée (art. 5 à 11), on se fonde notamment sur:
 
-45
 46
 47
+48
 
 a.
 
-les indications enregistrées par le tachygraphe numérique et les inscriptions
+les indications enregistrées par le tachygraphe analogique et les inscriptions
 figurant sur les disques d’enregistrement du tachygraphe;
 
 b.
@@ -645,7 +652,7 @@ d.
 les données sélectionnées, dans le respect de l’intégrité des données, provenant du tachygraphe numérique et des cartes de tachygraphe, et transférées
 sur des supports de données externes;
 
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1689).
@@ -672,13 +679,13 @@ g.
 les inscriptions figurant dans le registre de la durée du travail, de la conduite
 et du repos.
 
-Art. 13a48
+Art. 13a49
 
 Cartes de tachygraphe
 
 1 Les cartes de tachygraphe suivantes sont délivrées pour contrôler les durées du
 
-travail, de la conduite et du repos: 49
+travail, de la conduite et du repos: 50
 a.
 
 les cartes de conducteur;
@@ -722,16 +729,16 @@ validité dès la délivrance de la nouvelle carte.
 4 La demande de renouvellement des cartes de tachygraphe peut être déposée au plus
 
 tôt six mois avant l’expiration des cartes. Une nouvelle carte est délivrée si la
-demande est déposée moins de quinze jours avant la date d’expiration. 50
+demande est déposée moins de quinze jours avant la date d’expiration.51
 5 En cas d’endommagement, de dysfonctionnement, de perte ou de vol d’une carte
 
 de tachygraphe, son titulaire est tenu de le signaler dans un délai de sept jours à
 l’autorité compétente. Il doit demander le remplacement de la carte dans ce même
 délai. La carte de tachygraphe en question perd sa validité lorsqu’un des faits précités est signalé.
 
-48
 49
 50
+51
 
 10
 
@@ -742,9 +749,9 @@ Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3905).
 
-Ordonnance sur les chauffeurs – OTR 1
+O sur les chauffeurs
 
-Art. 13b51
+Art. 13b52
 
 822.221
 
@@ -752,18 +759,18 @@ Carte de conducteur
 
 1 Les cartes de conducteur sont délivrées aux titulaires d’un permis d’élève conduc-
 
-teur ou de conduire au format carte de crédit des catégories B, C, D, des souscatégories C1 ou D1 ou de la catégorie spéciale F (art. 3 OAC52). Il est interdit d’en
+teur ou de conduire au format carte de crédit des catégories B, C, D, des souscatégories C1 ou D1 ou de la catégorie spéciale F (art. 3 OAC53). Il est interdit d’en
 octroyer aux conducteurs en provenance de l’étranger qui ont besoin d’un permis de
 conduire suisse (art. 42, al. 3bis, OAC) s’ils sont domiciliés dans un Etat de l’Union
-européenne.53
+européenne.54
 2 La demande de carte de conducteur doit être déposée auprès de l’Office fédéral des
 
-routes; elle contient les indications suivantes: 54
+routes; elle contient les indications suivantes: 55
 a.
 
 les données personnelles du requérant selon les ch. 1 et 2 de l’annexe de
 l’ordonnance du 29 mars 2006 sur le registre des cartes de tachygraphe
-(ORCT)55;
+(ORCT)56;
 
 b.
 
@@ -771,35 +778,35 @@ le numéro du permis de conduire ou d’élève conducteur au format carte de
 crédit.
 
 3 La durée de validité de la carte de conducteur est de cinq ans.
-4 Une seule carte de conducteur peut être délivrée par conducteur. Elle est personnel-
+4 Une seule carte de conducteur peut être délivrée par conducteur. Elle est person-
 
-le et non transmissible.
+nelle et non transmissible.
 5 Si le titulaire d’une carte de conducteur délivrée par un Etat étranger a transféré
 
 son domicile en Suisse, il peut déposer auprès de l’Office fédéral des routes une
 demande pour échanger la carte de conducteur. La carte de conducteur étrangère doit
-être remise à l’Office fédéral des routes. 56
+être remise à l’Office fédéral des routes.57
 6 Les cartes de conducteur doivent être retournées à l’Office fédéral des routes en
 
 cas de changements selon l’art. 13a, al. 3, endommagement ou dysfonctionnement.
-Si une carte de conducteur remplacée est retrouvée, elle doit être restituée à l’autorité dans les quatorze jours. Les données enregistrées sur la carte doivent être sécurisées au préalable. 57
+Si une carte de conducteur remplacée est retrouvée, elle doit être restituée à l’autorité dans les quatorze jours. Les données enregistrées sur la carte doivent être sécurisées au préalable.58
 7 Le vol d’une carte de conducteur doit être signalé aux autorités compétentes de
 
 l’Etat dans lequel il s’est produit.
 
-51
 52
 53
 54
 55
 56
 57
+58
 
 Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1689).
 RS 741.51
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2191).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007
+(RO 2007 2191).
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3905).
 RS 822.223
@@ -811,7 +818,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1e
 11
 
 822.221
-Art. 13c58
+Art. 13c59
 
 Protection des travailleurs
 
@@ -820,19 +827,19 @@ Carte d’atelier
 1 Les cartes d’atelier sont délivrées aux ateliers qui disposent de l’autorisation néces-
 
 saire octroyée par l’autorité d’immatriculation (art. 101 de l’O du 19 juin 1995
-concernant les exigences techniques requises pour les véhicules routiers, OETV59) et
+concernant les exigences techniques requises pour les véhicules routiers, OETV60) et
 qui ne remplissent pas les conditions posées pour la délivrance d’une carte
 d’entreprise. Dans des cas justifiés, elles peuvent aussi être délivrées à des ateliers
-satisfaisant aux dites conditions, si l’activité entrepreneuriale de ceux-ci ne compromet pas le système de contrôle (art. 3, al. 1, let. c, ORCT60).61
+satisfaisant aux dites conditions, si l’activité entrepreneuriale de ceux-ci ne compromet pas le système de contrôle (art. 3, al. 1, let. c, ORCT61).62
 2 La demande de carte d’atelier doit être déposée auprès de l’Administration fédérale
 
-des douanes et comporter les indications suivantes: 62
+des douanes et comporter les indications suivantes: 63
 a.
 
 le nom, l’adresse et le siège de l’atelier, du fabricant de tachygraphes ou du
 constructeur de véhicules (ch. 3 et 5, annexe ORCT);
 
-b.63 l’autorisation selon l’art. 101 OETV;
+b.64 l’autorisation selon l’art. 101 OETV;
 c.
 
 le numéro du certificat de contrôle, la date, l’émetteur;
@@ -852,7 +859,7 @@ en cas de changements selon l’art. 13a, al. 3, endommagement ou dysfonctionnem
 l’autorité dans les quatorze jours. Les données enregistrées sur la carte doivent être
 sécurisées au préalable.
 
-Art. 13d64
+Art. 13d65
 
 Carte d’entreprise
 
@@ -860,13 +867,13 @@ Carte d’entreprise
 
 et loueurs de véhicules équipés d’un tachygraphe numérique.
 
-58
 59
 60
 61
 62
 63
 64
+65
 
 12
 
@@ -874,28 +881,28 @@ Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2
 (RO 2006 1689).
 RS 741.41
 RS 822.223
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Nouvelle teneur le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
-Nouvelle teneur le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+Nouvelle teneur le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 3239).
 Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1689).
 
-Ordonnance sur les chauffeurs – OTR 1
+O sur les chauffeurs
 
 822.221
 
 2 La demande de carte d’entreprise doit être déposée auprès de l’Office fédéral des
 
 routes; elle contient le nom, l’adresse et le siège de l’entreprise (ch. 6, 7 et 10 de
-l’annexe ORCT65).66
+l’annexe ORCT66).67
 3 La durée de validité de la carte d’entreprise est de cinq ans.
 4 La carte d’entreprise est établie au nom de l’entreprise. Plusieurs cartes d’entre-
 
 prise peuvent être délivrées à la même entreprise.
-Art. 13e67
+Art. 13e68
 
 Carte de contrôle
 
@@ -905,12 +912,12 @@ l’Administration fédérale des douanes chargées des contrôles sur route et 
 entreprises.
 2 La demande de carte de contrôle doit être déposée auprès de l’autorité compétente
 et elle contient la désignation, la fonction et l’adresse de l’autorité de contrôle (ch. 8
-et 9, annexe ORCT68).
+et 9, annexe ORCT69).
 3 La durée de validité de la carte de contrôle est de cinq ans.
 4 La carte de contrôle est impersonnelle et transmissible. Plusieurs cartes de contrôle
 
 peuvent être délivrées à la même autorité.
-Art. 1469
+Art. 1470
 
 Tachygraphe
 
@@ -920,24 +927,24 @@ continuellement en fonction aussi longtemps qu’il se trouve dans le véhicule 
 proximité, et s’en servir de telle manière que la durée de la conduite, des autres
 travaux, de la disponibilité et des pauses soit clairement indiquée. Lorsque
 l’équipage est multiple, les conducteurs doivent utiliser le tachygraphe de façon que
-l’appareil enregistre ces indications de manière distincte, pour chaque conducteur. 70
+l’appareil enregistre ces indications de manière distincte, pour chaque conducteur. 71
 2 L’employeur et le conducteur veillent au fonctionnement irréprochable et à l’utili-
 
 sation et à la manipulation réglementaire du tachygraphe.
-Art. 14a71
+Art. 14a72
 
 Utilisation du tachygraphe analogique
 
 1 Le conducteur porte les inscriptions suivantes sur le disque d’enregistrement:
 
 a.
-65
 66
 67
 68
 69
 70
 71
+72
 
 avant d’introduire le disque d’enregistrement:
 RS 822.223
@@ -988,12 +995,12 @@ le cas échéant, l’heure du changement de véhicule.
 tachygraphe, il porte au fur et à mesure les indications relatives à la durée du travail,
 de la disponibilité et du repos, de façon lisible sur le disque, manuellement ou par un
 autre moyen approprié. Les inscriptions manuelles ne doivent pas compromettre les
-enregistrements de l’appareil. 72
+enregistrements de l’appareil.73
 3 En cas de panne ou de fonctionnement défectueux du tachygraphe, et dans la
 
 mesure où les indications concernant la durée du travail, de la conduite, de la disponibilité et du repos ne sont plus enregistrées de manière irréprochable, le conducteur
 les porte sur le disque d’enregistrement ou sur une feuille ad hoc à joindre au disque
-d’enregistrement. 73
+d’enregistrement.74
 4 Aucun disque d’enregistrement ne peut être utilisé pour une période plus longue
 
 que celle pour laquelle il a été destiné.
@@ -1005,26 +1012,19 @@ utilisé pour le remplacer.
 6 L’employeur délivre les disques d’enregistrement gratuitement au salarié et lui
 
 remet, sur demande, une copie des disques utilisés.
-Art. 14b74
+Art. 14b75
 
 Utilisation du tachygraphe numérique
 
-1 Le conducteur saisit les informations suivantes dans le tachygraphe:
+1 Le conducteur saisit le pays du début et de la fin de l’activité professionnelle dans
 
-72
+le tachygraphe. Cette manipulation n’est pas nécessaire si le tachygraphe est relié à
+
 73
 74
+75
 
 14
-
-a.
-
-le lieu (pays) du début et de la fin de l’activité professionnelle;
-
-b.
-
-en introduisant ou en retirant la carte de conducteur: réponse par oui ou par
-non aux ordres de saisie donnés par l’appareil.
 
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3905).
@@ -1033,18 +1033,20 @@ Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1e
 Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1689).
 
-Ordonnance sur les chauffeurs – OTR 1
+O sur les chauffeurs
 
 822.221
 
+un service de positionnement reposant sur un système de navigation par satellite et
+enregistre automatiquement ces données.76
 2 La carte du conducteur et celle du passager doivent rester insérées pendant toute la
 
-durée de l’activité professionnelle.
+durée de l’activité professionnelle. En introduisant et en retirant la carte de conducteur, le conducteur doit répondre par oui ou par non aux ordres de saisie donnés par
+l’appareil.77
 3 Lorsque, par suite de son éloignement du véhicule, le conducteur ne peut pas
 
-utiliser le tachygraphe, il saisit manuellement dans l’appareil les informations
-concernant la durée du travail, de la disponibilité et du repos avant de poursuivre le
-trajet. 75
+utiliser le tachygraphe, il saisit manuellement dans l’appareil les informations concernant la durée du travail, de la disponibilité et du repos avant de poursuivre le
+trajet.78
 4 En cas de panne ou de fonctionnement défectueux du tachygraphe, et dans la
 
 mesure où les informations concernant la durée du travail, de la conduite, de la
@@ -1053,7 +1055,7 @@ irréprochable, le conducteur les porte sur une feuille ad hoc. Cette dernière 
 en outre les données relatives à la personne (nom, prénom, numéro de la carte de
 conducteur ou du permis de conduire), le numéro de la plaque d’immatriculation du
 véhicule utilisé, le lieu du début et de la fin de l’activité professionnelle, la date et la
-signature. L’art. 14c s’applique par analogie. 76
+signature. L’art. 14c s’applique par analogie.79
 5 Si la carte du conducteur est endommagée, est défectueuse, a été volée ou n’est
 
 plus en possession du conducteur, le conducteur doit imprimer, au début de l’activité
@@ -1065,11 +1067,35 @@ prénom, le numéro de son permis de conduire ainsi que la date et y apposer sa 
 conduite, les périodes de disponibilité, de pause ou de repos écoulées depuis
 l’impression papier obtenue au début du trajet, lorsque ces informations n’ont pas
 été enregistrées par le tachygraphe, doivent aussi être inscrites. Lorsqu’un changement de véhicule intervient pendant l’activité professionnelle, il y a lieu de remplir
-une feuille appropriée pour chaque véhicule. L’art. 14c s’applique par analogie. 77
+une feuille appropriée pour chaque véhicule. L’art. 14c s’applique par analogie.80
 6 Dans les cas visés à l’al. 5, le conducteur peut poursuivre le trajet sans carte de
 
 conducteur pendant quinze jours civils au maximum; pour une durée plus longue, il
 ne peut le faire que si cela ’est nécessaire au rapatriement du véhicule.
+
+76
+77
+78
+79
+80
+
+Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015
+(RO 2015 1089).
+Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015
+(RO 2015 1089).
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 3905).
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 3905).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+
+15
+
+822.221
+
+Protection des travailleurs
+
 7 Le conducteur emporte dans son véhicule suffisamment de papier d’imprimante. Il
 
 ne peut utiliser du papier d’imprimante souillé, endommagé ou non admis pour le
@@ -1078,24 +1104,7 @@ tachygraphe et doit protéger ce papier de manière adéquate.
 
 moyens auxiliaires nécessaires au déchargement des données de la carte de conducteur, et lui remet gratuitement, sur demande, une copie des feuilles imprimées ou des
 autres données.
-
-75
-76
-77
-
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 3905).
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 3905).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-
-15
-
-822.221
-Art. 14c78
-
-Protection des travailleurs
+Art. 14c81
 
 Présentation des documents ou données concernant le tachygraphe
 
@@ -1104,7 +1113,7 @@ Présentation des documents ou données concernant le tachygraphe
 pouvoir présenter à tout moment à l’autorité d’exécution les disques d’enregistrement de la journée en cours et ceux qu’il a utilisés au cours des 28 jours précédents,
 ainsi que la carte de conducteur s’il est titulaire d’une telle carte; les disques
 d’enregistrement plus anciens sont remis à l’employeur en vue d’être conservés
-(art. 18, al. 3). 79
+(art. 18, al. 3).82
 2 Si le conducteur conduit un véhicule équipé d’un tachygraphe numérique, il doit
 
 pouvoir présenter à tout moment la carte de conducteur à l’autorité d’exécution.
@@ -1123,9 +1132,9 @@ et 5, concernant les 28 jours précédents durant lesquels il a conduit le véhi
 
 c.
 
-la carte de conducteur. 80
+la carte de conducteur.83
 
-Art. 14d81
+Art. 14d84
 
 Tachygraphe numérique des véhicules de location
 
@@ -1138,8 +1147,27 @@ Art. 15
 Livret de travail
 
 1 Le salarié tient un livret de travail indiquant la durée de son travail:
+81
+82
+83
+84
 
-a.82 lorsqu’il n’est pas en mesure de la prouver par d’autres moyens de contrôle
+16
+
+Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+
+O sur les chauffeurs
+
+822.221
+
+a.85 lorsqu’il n’est pas en mesure de la prouver par d’autres moyens de contrôle
 (disques d’enregistrement du tachygraphe, carte de conducteur, impressions
 papier, rapports journaliers et horodateurs), ou
 b.
@@ -1149,29 +1177,6 @@ lorsqu’il n’exerce pas son activité selon un horaire rigide.
 2 Le salarié n’utilisera qu’un livret de travail à la fois, même s’il est au service de
 
 plus d’un employeur. Le livret de travail est personnel et intransmissible.
-78
-79
-80
-81
-82
-
-16
-
-Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-
-Ordonnance sur les chauffeurs – OTR 1
-
-822.221
-
 3 L’employeur se procurera le livret de travail auprès de l’autorité d’exécution et le
 
 remettra gratuitement au salarié. Le livret de travail sera rendu à l’employeur lorsque
@@ -1213,9 +1218,13 @@ des temps de repos ainsi réduits;
 
 f.
 
-le temps de travail éventuellement consacré à d’autres employeurs.83
+le temps de travail éventuellement consacré à d’autres employeurs.86
 
 2 Les conducteurs indépendants indiquent les données suivantes dans un registre:
+
+85
+86
+87
 
 a.
 
@@ -1229,7 +1238,20 @@ des temps de repos partiels;
 c.
 
 les temps de repos hebdomadaires accomplis et, en cas de réduction, la durée
-des temps de repos ainsi réduits. 84
+des temps de repos ainsi réduits.87
+
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 3905).
+
+17
+
+822.221
+
+Protection des travailleurs
 
 3 Pour les conducteurs dont la durée journalière de la conduite est manifestement
 
@@ -1238,50 +1260,32 @@ n’est pas nécessaire d’inscrire la durée de la conduite dans un registre.
 4 A la fin du mois au plus tard, le registre prévu aux al. 1 et 2 doit contenir toutes les
 
 inscriptions relatives à l’avant-dernier mois. Pour les conducteurs travaillant à
-l’étranger, il doit être établi dès que possible après leur retour en Suisse. 85
-
-83
-84
-85
-
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 3905).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-
-17
-
-822.221
-
-Protection des travailleurs
-
-4bis A la demande du salarié, l’employeur lui remettra une copie du registre.86
+l’étranger, il doit être établi dès que possible après leur retour en Suisse.88
+4bis A la demande du salarié, l’employeur lui remettra une copie du registre.89
 5 Les employeurs et les conducteurs indépendants qui confient la tenue du registre
 
 ou la gestion des données à des tiers restent responsables de l’exactitude des inscriptions, de la sécurisation et de la conservation des données déchargées ainsi que de
-leur intégralité.87
-6 L’autorité
+leur intégralité.90
+6 L’autorité d’exécution peut renoncer au registre de la durée du travail, de la con-
 
-d’exécution peut renoncer au registre de la durée du travail, de la
-conduite et du repos au sens des al. 1 et 2 pour les conducteurs exerçant leur activité
+duite et du repos au sens des al. 1 et 2 pour les conducteurs exerçant leur activité
 professionnelle selon un horaire quotidien invariable qui rend impossible toute
 infraction aux prescriptions sur la durée du travail, de la conduite et du repos. La
 décision de dispense indique l’horaire quotidien et le nom du conducteur et, le cas
 échéant, celui de l’employeur, sa validité étant limitée à un an; elle ne sera pas
 renouvelée si, durant la période de dispense, le conducteur a accompli plus de
-20 courses en dehors de l’horaire. 88
-Art. 16a89
+20 courses en dehors de l’horaire.91
+Art. 16a92
 
 Déchargement des données du tachygraphe numérique
 
 Si le véhicule est équipé d’un tachygraphe numérique, l’employeur et les conducteurs indépendants veillent à ce que:
 
-86
-87
 88
 89
+90
+91
+92
 
 18
 
@@ -1300,29 +1304,36 @@ b.
 
 les données soient déchargées de la carte de conducteur, et ce:
 1. toutes les semaines,
-2. en cas d’absence prolongée du conducteur, au plus tard tous les
+
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Introduit par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+
+O sur les chauffeurs
+
+2.
+3.
+4.
+
+822.221
+
+en cas d’absence prolongée du conducteur, au plus tard tous les
 21 jours, dès le premier jour de l’enregistrement,
-3. par dissolution du rapport de travail qui lie le salarié, ou
-4. avant le début de la conduite pour le compte d’une autre entreprise et
+par dissolution du rapport de travail qui lie le salarié, ou
+avant le début de la conduite pour le compte d’une autre entreprise et
 avec les véhicules de cette dernière;
 
 c.
 
 les données soient déchargées de la carte d’entreprise au plus tard tous les
 trois mois, dès le premier jour de l’enregistrement;
-
-Introduit par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-
-Ordonnance sur les chauffeurs – OTR 1
-
-822.221
 
 d.
 
@@ -1377,116 +1388,120 @@ et les conducteurs indépendants permettront aux autorités d’exécution d’a
 
 3 L’employeur et tout conducteur indépendant conservent pendant trois ans, au siège
 
-de l’entreprise:90
+de l’entreprise:93
+93
 
-90
-91
-
-a.
-
-les disques d’enregistrement du tachygraphe (art. 14);
-
-b.91
-
-toutes les données déchargées de la mémoire du tachygraphe et de la carte de
-conducteur et les différentes données de sécurité (art. 16a); le délai de
-conservation court à compter du moment où le jeu de données est déchargé;
-
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
 (RO 2006 1689).
 
 19
 
 822.221
+a.
 
 Protection des travailleurs
 
-c.92 les feuilles hebdomadaires du livret de travail, les moyens de preuve assimilés et les livrets de travail remplis (art. 15);
-d.93 le registre de la durée du travail, de la conduite et du repos (art. 16);
-e.94 s’il y a lieu, les décisions de dispense (art. 16, al. 6).
+les disques d’enregistrement du tachygraphe (art. 14);
+
+b.94 toutes les données déchargées de la mémoire du tachygraphe et de la carte de
+conducteur et les différentes données de sécurité (art. 16a); le délai de conservation court à compter du moment où le jeu de données est déchargé;
+c.95 les feuilles hebdomadaires du livret de travail, les moyens de preuve assimilés et les livrets de travail remplis (art. 15);
+d.96 le registre de la durée du travail, de la conduite et du repos (art. 16);
+e.97 s’il y a lieu, les décisions de dispense (art. 16, al. 6).
 4 Les
 
 succursales qui disposent des véhicules d’une manière autonome doivent
-conserver ces documents et ces données à leur siège.95
+conserver ces documents et ces données à leur siège.98
 
 5 Sur demande, les documents et les données sont présentés aux autorités d’exécu-
 
-tion ou envoyés sous la forme exigée par elles.96
+tion ou envoyés sous la forme exigée par elles.99
 6 Les renseignements à des fins de statistique ou de recherche se fondent sur les
 
-dispositions de la loi fédérale du 19 juin 1992 sur la protection des données97, sur
-l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données98 et sur la loi fédérale du 9 octobre 1992 sur la statistique fédérale99.100
+dispositions de la loi fédérale du 19 juin 1992 sur la protection des données100, sur
+l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des données101 et sur la loi fédérale du 9 octobre 1992 sur la statistique fédérale102.103
 
 Section 5
 
 Dispositions spéciales
 
-Art. 19
+Art. 19104
 
-Apprentis conducteurs de camions
+Personnes suivant une formation professionnelle initiale
+de conducteur de véhicules lourds CFC
 
-1 La durée de travail de l’apprenti conducteur de camions (art. 6, al. 2, OAC101) ne
+1 Les
 
-peut dépasser neuf heures par jour; le temps consacré aux cours professionnels
-obligatoires est réputé temps de travail. Le temps de travail doit être compris entre
-5 h 00 heures et 22 h 00 heures; les cantons peuvent autoriser des dérogations au
-profit de la formation professionnelle. La durée du repos quotidien selon l’art. 9,
-al. 1, ne peut être raccourcie.102
-2 L’apprenti et l’instructeur sont soumis aux prescriptions en matière de contrôle
-énoncées à l’art. 15.
-3 Lors des courses d’apprentissage, l’instructeur doit:
+dispositions énoncées au présent alinéa s’appliquent uniquement aux personnes suivant une formation professionnelle initiale de conducteur de véhicules
+lourds CFC (art. 6, al. 2, OAC105) jusqu’à l’âge de 18 ans révolus. La durée de
+travail de ces personnes ne peut dépasser neuf heures par jour; le temps consacré aux
 
-a.
-92
-
-inscrire ses initiales en plus du nom de l’apprenti sur le disque d’enregistrement du tachygraphe;
-
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-93
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
 94
-Introduite par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
 95
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
 96
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
 97
-RS 235.1
 98
-RS 235.11
 99
-RS 431.01
-100 Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-101 RS 741.51
-102 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
+100
+101
+102
+103
+104
+105
 
 20
 
-Ordonnance sur les chauffeurs – OTR 1
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Introduite par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+RS 235.1
+RS 235.11
+RS 431.01
+Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 11 fév. 2015, en vigueur depuis le 1er mai 2015
+(RO 2015 1089).
+RS 741.51
+
+O sur les chauffeurs
 
 822.221
 
+cours professionnels obligatoires est réputé temps de travail. Le temps de travail doit
+être compris entre 5 h 00 heures et 22 h 00 heures; les cantons peuvent autoriser des
+dérogations au profit de la formation professionnelle. Le temps de repos journalier
+visé à l’art. 9, al. 2, ne peut être raccourci.
+2 La personne en formation et l’instructeur sont soumis aux prescriptions en matière
+
+de contrôle énoncées à l’art. 15.
+3 Lors des courses d’apprentissage, l’instructeur doit:
+
+a.
+
+inscrire ses initiales en plus du nom de la personne en formation sur le
+disque d’enregistrement du tachygraphe;
+
 b.
 
-utiliser son propre disque d’enregistrement, ou
+utiliser son propre disque d’enregistrement; ou
 
 c.
 
 insérer sa carte de conducteur à l’endroit prévu pour le passager dans le
-tachygraphe numérique.103
+tachygraphe numérique.
 
-4 La course d’apprentissage est comptée comme temps de conduite, aussi bien pour
+4 Les courses d’apprentissage sont comptées comme temps de conduite, aussi bien
 
-l’instructeur que pour l’apprenti.
+pour l’instructeur que pour la personne en formation.
 Art. 20
 
 Conducteurs à titre accessoire
@@ -1512,10 +1527,24 @@ Dispositions pénales
 
 1 Quiconque enfreint les dispositions sur la durée du travail, de la conduite, de la
 
-disponibilité, des pauses et du repos (art. 5 à 11) sera puni de l’amende. 104
+disponibilité, des pauses et du repos (art. 5 à 11) sera puni de l’amende. 106
 2 Sera puni de l’amende quiconque enfreint les dispositions sur le contrôle (art. 13 à
 
-18), notamment quiconque:105
+18), notamment quiconque:107
+
+106
+
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 3905).
+107 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007
+(RO 2007 2191).
+
+21
+
+822.221
+
+Protection des travailleurs
+
 a.
 
 ne fait pas usage ou fait un usage incorrect des moyens de contrôle, les
@@ -1529,21 +1558,6 @@ c.
 
 ne maintient pas le tachygraphe en fonction, l’emploie incorrectement ou
 falsifie les enregistrements;
-
-103
-
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-104 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 3905).
-105 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2191).
-
-21
-
-822.221
-
-Protection des travailleurs
 
 d.
 
@@ -1562,16 +1576,16 @@ carte de tachygraphe dont il n’est pas le titulaire;
 
 g.
 
-...106
+…108
 
 h.
 
 manipule le système global du tachygraphe numérique de telle sorte que ce
-dernier fournit des données fausses.107
+dernier fournit des données fausses.109
 
 3 Quiconque enfreint les devoirs ou les prescriptions à observer selon les disposi-
 
-tions spéciales (art. 19 et 20) sera puni de l’amende.108
+tions spéciales (art. 19 et 20) sera puni de l’amende.110
 4 L’employeur qui incite un conducteur à commettre un acte punissable en vertu de
 
 la présente ordonnance ou qui n’empêche pas, selon ses possibilités, une telle infraction, est passible de la même peine que le conducteur. Le juge pourra atténuer la
@@ -1588,46 +1602,37 @@ a été commise, le canton qui la constate est aussi compétent.
 
 canton dans lequel le véhicule est immatriculé.
 
+108
+
+Abrogée par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008
+(RO 2007 2191).
+109 Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+110 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er juil. 2007
+(RO 2007 2191).
+
+22
+
+O sur les chauffeurs
+
 Section 7
 
 Exécution
 
-Art. 23109
+Art. 23111
 
 Tâches des cantons
+
+822.221
 
 1 Les cantons exécutent la présente ordonnance et désignent les autorités chargées de
 
 l’exécution ainsi que les organes compétents pour délivrer, retirer et déclarer non
-valables les cartes de contrôle. 110
-
-106
-107
-108
-109
-110
-
-22
-
-Abrogée par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007
-2191).
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2191).
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1689).
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 3905).
-
-Ordonnance sur les chauffeurs – OTR 1
-
-822.221
-
+valables les cartes de contrôle.112
 2 Le contrôle, sur la route et dans les entreprises, de la durée du travail et du repos
 
-est régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière111.112
-3 ...113
+est régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière113.114
+3 …115
 4 Les autorités d’exécution dressent une liste des entreprises ayant leur siège social
 
 ou une succursale dans le canton. Elles tiennent une liste des livrets de travail délivrés à chaque entreprise.
@@ -1637,29 +1642,21 @@ Tâches de la Confédération
 
 1 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication114 peut édicter des instructions générales pour l’application de la
+communication116 peut édicter des instructions générales pour l’application de la
 présente ordonnance.
-2 L’Office fédéral des routes115 peut autoriser dans des cas individuels, pour des rai-
+2 L’Office fédéral des routes117 peut autoriser dans des cas individuels, pour des rai-
 
 sons impérieuses, des dérogations à certaines dispositions.
-3 L’Office fédéral des routes détermine la forme et l’aspect des cartes de tachygra-
+3 L’Office fédéral des routes détermine la forme et l’aspect des cartes de tachy-
 
-phe en accord avec les prescriptions internationales et les diffuse.116
+graphe en accord avec les prescriptions internationales et les diffuse.118
 4 L’Administration fédérale des douanes est compétente pour délivrer, retirer et
 
-déclarer non valables les cartes d’entreprises.117
+déclarer non valables les cartes d’entreprises.119
 5 L’Office fédéral des routes est compétent pour délivrer, retirer et déclarer non
 
-valables les cartes de conducteur et les cartes d’entreprises. 118
+valables les cartes de conducteur et les cartes d’entreprises.120
 
-Section 8
-
-Dispositions transitoires119
-
-Art. 25120
-1 Jusqu’au 31 décembre 2013, le repos hebdomadaire peut également être ajourné
-
-selon l’art. 11a si le véhicule est équipé d’un tachygraphe analogique.
 111
 112
 113
@@ -1671,6 +1668,10 @@ selon l’art. 11a si le véhicule est équipé d’un tachygraphe analogique.
 119
 120
 
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1689).
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 3905).
 RS 741.013
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 2191).
@@ -1685,21 +1686,25 @@ Introduit par le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2
 (RO 2006 1689).
 Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3905).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 3239).
 
 23
 
 822.221
 
+Section 8
+
 Protection des travailleurs
 
+Dispositions transitoires121
+
+Art. 25122
+1 Jusqu’au 31 décembre 2013, le repos hebdomadaire peut également être ajourné
+
+selon l’art. 11a si le véhicule est équipé d’un tachygraphe analogique.
 2 Jusqu’au 31 décembre 2013, en cas de transport entre 22 h 00 et 6 h 00, la durée de
 
 conduite ne doit pas être réduite à trois heures selon l’art. 11a.
-Art. 26 à 28121
+Art. 26 à 28123
 
 Section 9
 
@@ -1710,6 +1715,10 @@ La présente ordonnance entre en vigueur le 1er octobre 1995.
 
 121
 
-24
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+122 Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er janv. 2011
+(RO 2010 3239).
+123 Abrogés par le ch. I de l’O du 29 mars 2006, avec effet au 1er nov. 2006 (RO 2006 1689).
 
-Abrogés par le ch. I de l’O du 29 mars 2006, avec effet au 1er nov. 2006 (RO 2006 1689).
+24
