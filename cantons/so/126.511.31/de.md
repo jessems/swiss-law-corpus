@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/79625/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/79627/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. August 2013)
+Vom 23. September 2002 (Stand 1. Mai 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 45 Absatz 1 und 2 des Gesetzes über das Staatspersonal vom
@@ -287,6 +287,12 @@ Anhang 1
 
 Anhang 2
 
+24.02.2015
+
+01.05.2015
+
+Anhang 2
+
 Änderung
 geändert
 aufgehoben
@@ -297,6 +303,7 @@ Inhalt geändert
 Inhalt geändert
 Name und Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 32
@@ -305,6 +312,7 @@ GS 2012, 55
 GS 2012, 55
 GS 2013, 5
 GS 2013, 5
+GS 2015, 7
 
 5
 
@@ -355,6 +363,12 @@ Anhang 2
 
 01.08.2013
 
+Anhang 2
+
+24.02.2015
+
+01.05.2015
+
 6
 
 Änderung
@@ -367,6 +381,7 @@ Name und Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 32
@@ -375,6 +390,7 @@ GS 2013, 5
 GS 2012, 32
 GS 2012, 55
 GS 2013, 5
+GS 2015, 7
 
 126.511.31
 Anhang 11)
@@ -702,7 +718,7 @@ Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Paus
 
 100
 
-Anhang 2 Fassung vom 25. Februar 2013.
+Anhang 2 Fassung vom 24. Februar 2015.
 Abschnitt Obergericht aufgehoben am 27. Januar 2009.
 Abschnitt Versicherungsgericht aufgehoben am 27. Januar 2009.
 Abschnitt Amtsgericht aufgehoben am 27. Januar 2009.
@@ -722,37 +738,101 @@ Abschnitt Einbürgerungskommission aufgehoben am 21. Oktober 2003.
 126.511.31
 Franken
 Departement für Bildung und Kultur
-Kaufmännische und gewerblich-industrielle Lehrabschlussprüfungen1)
-Experten oder Expertinnen: pro Stunde,
-im Maximum pro Tag
+Qualifikationsverfahren der beruflichen Grundbildung1)
+Chefexperten oder Chefexpertinnen: für Aufsicht, Korrektur, Bewertung der Prüfungen, Betreuung bei der Einsichtnahme in die Prüfungsakten, Ausarbeitung von Stellungnahmen; pro Stunde
+Maximum pro Tag (Taggeld)
+Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
+kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
+pro Stunde
+Für die Vorbereitung der Prüfungen: pauschal pro Kandidat oder
+Kandidatin
+Zusätzlich eine Grundpauschale pro Berufsfeld bei folgender Anzahl
+von Kandidaten und Kandidatinnen:
+1–5
+6 – 25
+26 – 50
+51 – 75
+76 – 100
+Ab 101
+Sofern die Vorbereitung auf Grund zusätzlicher Aufwendungen, insbesondere für die Erstellung von Prüfungsaufgaben besonders zeitintensiv ist, kann die Prüfungsleitung je nach Dauer der Prüfung auf
+Gesuch hin eine höhere Entschädigung festlegen;
+Für die Expertensitzung: Pauschale pro Prüfungsrunde
+Für die Teilnahme am obligatorischen Expertenkurs
+Für das Sammeln und Verwalten von Kompetenznachweisen;
+pro Kompetenznachweis aus dem Lehrbetrieb
+pro Kompetenznachweis aus einem überbetrieblichen Kurs
+Experten und Expertinnen: für Aufsicht, Korrektur, Bewertung der
+Prüfungen, Betreuung bei der Einsichtnahme in die Prüfungsakten,
+Ausarbeitung von Stellungnahmen; pro Stunde
+Maximum pro Tag (Taggeld)
+Sofern die Anreisezeit zum Prüfungsort länger als 2 Stunden dauert,
+kann die Prüfungsleitung auf Antrag die Reisezeit entschädigen;
+pro Stunde
+Für die Vorbereitung der Prüfungen: höchstens
+Für die Expertensitzung: Pauschale pro Prüfungsrunde
+Für die Teilnahme am obligatorischen Expertenkurs
+
+1
+
+)
+
+2
 
 30
 250
 
+30
+20
+
+500
+1000
+1250
+1500
+1750
+2000
+
+bis 5000
+250
+250
+5
+2.50
+
+30
+250
+
+30
+250
+125
+250
+
+Abschnitt Qualifikationsverfahren der beruflichen Grundbildung eingefügt am
+24. Februar 2015.
+
+126.511.31
 Beschwerdekommission der Berufsbildung
 Präsident oder Präsidentin: pro Beschwerdefall
 
+Franken
 105
 
 Berufsmaturitätsprüfungen
 Experten oder Expertinnen: für Genehmigung der Prüfungsaufgaben,
 Überwachung Prüfungsorganisation, Beiwohnung der Prüfung, Bericht verfassen über Prüfungsverlauf, Prüfungsevaluation; pro Stunde
-
-40
-
 Maturitätsprüfungen
 Ressortleitende der Maturitätskommission: für Arbeiten ausserhalb
-der Sitzungen; pauschal jährlich2)
+der Sitzungen; pauschal jährlich1)
 Fachexperten oder Fachexpertinnen: insbesondere für Genehmigung
 der mündlichen und mündlich-praktischen Prüfungsaufgaben, Überwachung Prüfungsorganisation, Beiwohnung der Prüfung, Bericht
 verfassen über Prüfungsverlauf, Prüfungsevaluation, Schulbesuche
-und Besprechungen; pro Stunde3)
+und Besprechungen; pro Stunde2)
+
+40
 
 2‘000
 
 40
 
-…4)
+…3)
 
 Finanzdepartement
 Pensionskasse
@@ -766,17 +846,18 @@ jährlich
 Mitglieder des Liegenschaftenausschusses; jährlich
 Präsident oder Präsidentin der Delegiertenversammlung: jährlich
 
+Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
+Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
+Mitglieder: für die Vorbereitung der mündlichen Prüfung
+
 1
 
 )
 )
 )
-4
-)
-2
-3
 
 2
+3
 
 1'500
 11'500
@@ -787,24 +868,21 @@ Präsident oder Präsidentin der Delegiertenversammlung: jährlich
 5'500
 500
 
-Fassung vom 30. August 2005.
+320
+75
+
 Eingefügt am 25. Februar 2013.
 Fassung vom 25. Februar 2013.
 Abschnitt Schulrat der Pädagogischen Fachhochschule aufgehoben am 25. Februar 2013.
 
+3
+
 126.511.31
-Franken
-Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
-Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
-Mitglieder: für die Vorbereitung der mündlichen Prüfung
-
-320
-75
-
 Departement des Innern
 Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
 Mitglieder: für das Aktenstudium, pro Sitzung
 
+Franken
 200
 
 Mietschlichtungsstelle
@@ -845,6 +923,11 @@ pro Halbtag
 
 2003)
 
+Fachkommission Bürgerrecht4)
+Mitglieder: für Zirkularbeschlüsse pro Sendung
+
+100
+
 1
 
 )
@@ -855,30 +938,31 @@ pro Halbtag
 3
 
 )
+)
+
+4
+
+4
 
 Abschnitt Einbürgerungskommission aufgehoben am 12. Juli 2005.
 Abschnitt Kindes- und Erwachsenenschutzbehörde angefügt am 3. September
 2012.
 Fassung vom 29. Mai 2012.
-
-3
+Abschnitt Fachkommission Bürgerrecht angefügt am 12. Juli 2005.
 
 126.511.31
-Franken
-Fachkommission Bürgerrecht1)
-Mitglieder: für Zirkularbeschlüsse pro Sendung
 Verwaltungsrat der Ausgleichskasse des Kantons Solothurn
-und der Invalidenversicherungs-Stelle des Kantons Solothurn2)
+und der Invalidenversicherungs-Stelle des Kantons Solothurn1)
 Präsident oder Präsidentin: für das Aktenstudium,
 pro Jahr (zahlbar an die Staatskasse)
 Mitglieder: für das Aktenstudium, pro Jahr
 
-100
+Franken
 
 5'000
 3‘000
 
-Staatskanzlei3)
+Staatskanzlei2)
 Anwaltskammer
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen,
 jährlich
@@ -909,27 +993,23 @@ Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerd
 1
 
 )
-)
 
 2
 
-3
-
 )
-
-4
-
-Abschnitt Fachkommission Bürgerrecht angefügt am 12. Juli 2005.
-Abschnitt Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
-Invalidenversicherungs-Stelle des Kantons Solothurn angefügt am 20. April
-2010.
-Abschnitt Staatskanzlei eingefügt am 28. September 2010.
 
 250
 70
 40
 105
 180
+
+Abschnitt Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
+Invalidenversicherungs-Stelle des Kantons Solothurn angefügt am 20. April
+2010.
+Abschnitt Staatskanzlei eingefügt am 28. September 2010.
+
+5
 
 126.511.31
 Franken
@@ -972,16 +1052,16 @@ Ersatz-Richterin und Stellvertretungen des Sekretärs oder der Sekretärin: für
 
 )
 
+6
+
+Abschnitt Arbeitsgerichte aufgehoben am 9. November 2010.
+
 200
 
 25‘000
 1‘000
 
 130
-
-Abschnitt Arbeitsgerichte aufgehoben am 9. November 2010.
-
-5
 
 126.511.31
 Franken
@@ -1011,8 +1091,6 @@ Mitglieder: für das Aktenstudium; pro Sitzung, unabhängig
 von deren Dauer und der Anzahl Fälle
 Selbständigerwerbende: pro Sitzung zusätzlich
 
-6
-
 450
 
 10‘000
@@ -1028,3 +1106,5 @@ Selbständigerwerbende: pro Sitzung zusätzlich
 
 130
 35
+
+7
