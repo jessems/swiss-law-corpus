@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.700"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/196/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/197/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/37"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung
 über die Anerkennung von Ausbildungsabschlüssen
-Vom 18. Februar 1993 (Stand 1. September 2014)
+Vom 18. Februar 1993 (Stand 1. Mai 2015)
 
 Art. 1 Zweck
 1
@@ -24,14 +24,15 @@ Registers über Gesundheitsfachpersonen. *
 Sie regelt in Anwendung nationalen und internationalen Rechts die Anerkennung
 ausländischer Ausbildungsabschlüsse. *
 3
-Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsaus übung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte Schweiz sicherzustellen.
+Sie fördert den freien Zugang zu weiterführenden Schulen und zur Berufsausü bung. Sie hilft mit, die Qualität der Ausbildungen für die gesamte Schweiz sicherzustellen.
 4
 Sie bildet die Grundlage für Vereinbarungen zwischen Bund und Kantonen gemäss
 Art. 16 Abs. 2 des Bundesgesetzes über die Fachhochschulen (Fachhochschulgesetz,
 FHSG) vom 6. Oktober 1995 1). *
 Art. 2 Geltungsbereich
 1
-Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die Zuständigkeit der Kantone fällt.
+Die Vereinbarung gilt für alle Ausbildungen und Berufe, deren Regelung in die
+Zuständigkeit der Kantone fällt.
 2
 …*
 Art. 3 Zusammenarbeit mit dem Bund
@@ -213,7 +214,8 @@ Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30 Tagen sei
 Zustellung des Eintragungsbescheides bei der Rekurskommission gemäss Art. 10
 Abs. 2 schriftlich und begründet beschweren.
 6
-Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
+Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
+sinngemäss Anwendung.
 Art. 12ter *
 Register über Gesundheitsfachpersonen
 1
@@ -249,7 +251,8 @@ angebracht.
 9
 Das Einsichtsrecht der betroffenen Gesundheitsfachpersonen ist jederzeit gewährleistet.
 10
-Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern sinngemäss Anwendung.
+Im Übrigen finden die Grundsätze des Datenschutzrechtes des Kantons Bern
+sinngemäss Anwendung.
 Art. 13 Beitritt Kündigung
 1
 Der Beitritt zu dieser Vereinbarung wird dem Vorstand der Schweizerischen Konfe renz der kantonalen Erziehungsdirektoren gegenüber erklärt. Dieser teilt die Beitrittserklärung dem Bundesrat mit.
@@ -342,9 +345,12 @@ Art. 12ter
 Anhang 1
 
 26.06.2014
+09.04.2015
 
 01.09.2014
+01.05.2015
 
+Anhang 1
 Anhang 1
 
 Änderung
@@ -368,6 +374,7 @@ eingefügt
 eingefügt
 Name und Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2007 S. 255
@@ -390,6 +397,7 @@ AGS 2007 S. 255
 AGS 2007 S. 255
 AGS 2014/2-2
 AGS 2014/5-3
+AGS 2015/3-11
 
 7
 
@@ -460,10 +468,13 @@ Inkrafttreten
 01.01.2013
 
 Anhang 1
+Anhang 1
 
 26.06.2014
+09.04.2015
 
 01.09.2014
+01.05.2015
 
 8
 
@@ -488,6 +499,7 @@ eingefügt
 eingefügt
 Name und Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2007 S. 255
@@ -510,9 +522,11 @@ AGS 2007 S. 255
 AGS 2007 S. 255
 AGS 2014/2-2
 AGS 2014/5-3
+AGS 2015/3-11
 
 400.700
-Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. September 2014) 2
+Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. Mai 2015)
+
 –
 –
 –
@@ -536,9 +550,9 @@ Anhang gemäss Art. 12ter Abs. 1 IKV 1 (Stand 1. September 2014) 2
 –
 
 1
+
 2
 3
-4
 
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
@@ -546,7 +560,7 @@ Bachelor of Science FH in Ernährung und Diätetik
 Bachelor/Master of Science FH in Ergotherapie
 Bachelor of Science FH in Hebamme
 Bachelor/Master of Science FH in Physiotherapie
-Bachelor/Master of Science FH in Pflege/Master of Science in Nursing 3
+Bachelor/Master of Science FH in Pflege/Master of Science in Nursing 2
 Bachelor of Science FH in Optometrie
 Augenoptikerin und Augenoptiker HFP
 Aktivierungsfachfrau und Aktivierungsfachmann HF
@@ -554,17 +568,16 @@ Biomedizinische Analytikerin und biomedizinischer Analytiker HF
 Dentalhygienikerin und Deantalhygieniker HF
 Drogistin und Drogist HF
 Fachfrau und Fachmann für medizinisch-technische Radiologie HF/Bachelor
-of Science HES-SO en technique en radiologie médicale 4
+of Science HES-SO en technique en radiologie médicale 3
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
 Pflegefachfrau und Pflegefachmann HF
 Podologin und Podologe HF
 Rettungssanitäterin und Rettungssanitäter HF
-Augenoptikerin und Augenoptiker EFZ
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
 Medizinische Masseurin und medizinischer Masseur mit eidg. Fachausweis
 
 Anhang zur Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 (SAR 400.700)
-AGS 2014/5-3
 Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt. ausschliesslich an
 der Fachhochschule Westschweiz (HES-SO) angebotener Studiengang.
