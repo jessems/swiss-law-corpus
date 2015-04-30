@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "923.41"
 title: "Verordnung des Regierungsrates zur Unterseefischereiordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/923.41/versions/739/show_as_json"
+version: "2015-05-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/923.41/versions/1147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18225"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zur Unterseefischereiordnung[^1]
 
-vom 11.01.1982 (Stand 01.01.2011)
+vom 11.01.1982 (Stand 01.05.2015)
 
 ###### § 1 \* Patentgebühren und Fischereiabgaben
 
@@ -48,9 +48,9 @@ vom 11.01.1982 (Stand 01.01.2011)
 
 <sup>1</sup> Bei der Ausübung der Freiangelei ist die Verwendung von künstlichen Ködern, lebenden Köderfischen und Angelhaken mit Widerhaken untersagt. Zum Verzehr gefangene Fische müssen unverzüglich getötet werden.
 
-###### § 1d \* Widerhaken[^6]
+###### § 1d \* Widerhaken[^6] [^7]
 
-<sup>1</sup> Angler, welche über einen Sachkundenachweis gemäss Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei[^7] verfügen, dürfen bei der Hegenen- und Schleppangelfischerei Angelhaken mit Widerhaken verwenden.
+<sup>1</sup> Angler, welche über einen Sachkundenachweis gemäss Artikel 5a der Verordnung zum Bundesgesetz über die Fischerei[^8] verfügen, dürfen Angelhaken mit Widerhaken verwenden. \*
 
 ###### § 2 Fangstatistik
 
@@ -66,7 +66,7 @@ vom 11.01.1982 (Stand 01.01.2011)
 
 ###### § 3 \* Zuständigkeit zur Strafverfolgung
 
-<sup>1</sup> Die Staatsanwaltschaft Kreuzlingen wird als die nach § 35 Absatz 1 der Unterseefischereiordnung[^8] für Gesuche um Übernahme der Strafverfolgung zuständige Behörde bezeichnet.
+<sup>1</sup> Die Staatsanwaltschaft Kreuzlingen wird als die nach § 35 Absatz 1 der Unterseefischereiordnung[^9] für Gesuche um Übernahme der Strafverfolgung zuständige Behörde bezeichnet.
 
 ###### § 4 Aufhebung bisherigen Rechtes
 
@@ -89,6 +89,7 @@ vom 11.01.1982 (Stand 01.01.2011)
 | § 1b | 19.11.2002 | 11.01.2003 | geändert | 1/2003 |
 | § 1c | 16.12.2008 | 28.02.2009 | geändert | 9/2009 |
 | § 1d | 16.12.2008 | 28.02.2009 | eingefügt | 9/2009 |
+| § 1d Abs. 1 | 10.02.2015 | 01.05.2015 | geändert | 18/2015 |
 | § 2 Abs. 3 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
 | § 2a | 30.06.1998 | 29.08.1998 | eingefügt | 34/1998 |
 | § 3 | 21.09.2010 | 01.01.2011 | geändert | 38/2010 |
@@ -99,5 +100,6 @@ vom 11.01.1982 (Stand 01.01.2011)
 [^4]: Vom Bund genehmigt am 23. Dezember 2002.
 [^5]: Vom Bund genehmigt am 18. Februar 2009.
 [^6]: Vom Bund genehmigt am 18. Februar 2009.
-[^7]: SR 923.01
-[^8]: SR 0.923.411
+[^7]: Vom Bund genehmigt am 14. April 2015.
+[^8]: SR 923.01
+[^9]: SR 0.923.411
