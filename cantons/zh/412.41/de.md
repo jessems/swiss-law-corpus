@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.41"
 title: "Gesetz über das Zentrum für Gehör und Sprache"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/132559/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/132562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23614"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ B. Organisation
 § 4. Die für das Bildungswesen zuständige Direktion übt die allge- Aufsicht
 meine Aufsicht über das Zentrum aus und genehmigt dessen Jahresrechnung und Geschäftsbericht.
 
-1. 4. 09 - 64
+1. 7. 15 - 89
 
 1
 
@@ -120,14 +120,14 @@ d. führt den Finanzhaushalt,
 e. regelt weitere Angelegenheiten, die nicht dem Zentrumsrat übertragen sind.
 § 11. 1 Die Arbeitsverhältnisse sind öffentlich-rechtlich.
 Personal
-2 Das Lehrpersonal untersteht der Lehrpersonalgesetzgebung7, das
+2 Das Lehrpersonal untersteht der Lehrpersonalgesetzgebung6, das
 übrige Personal den Bestimmungen für das Staatspersonal5.
 3 Der Regierungsrat erlässt ein Personalreglement.
 4 Das Personalreglement kann von den für Lehrpersonen an der
 Volksschule und von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit es die besonderen Verhältnisse des Zentrums
 erfordern.
-5 Das Personal untersteht der Pensionskassengesetzgebung und
-wird bei der Versicherungskasse für das Staatspersonal6 versichert.
+5 Das Personal wird bei der BVK Personalvorsorge des Kantons
+Zürich versichert.9
 
 C. Finanzen
 § 12. Der Kanton stellt dem Zentrum die betriebsnotwendigen Liegenschaften
@@ -145,7 +145,7 @@ sonderpädagogischen Massnahmen.
 Gebühren nach Aufwand erheben, die höchstens kostendeckend sein
 dürfen.
 
-1. 4. 09 - 64
+1. 7. 15 - 89
 
 3
 
@@ -159,7 +159,7 @@ Beiträge.
 Finanzhaushalt
 und Rechnungsführung
 
-§ 15. 1 Das Zentrum ist dem Gesetz über Controlling und Rechnungslegung vom 9. Januar 20068 und den Ausführungserlassen des
+§ 15. 1 Das Zentrum ist dem Gesetz über Controlling und Rechnungslegung vom 9. Januar 20067 und den Ausführungserlassen des
 Regierungsrates zu diesem Gesetz unterstellt.
 2 Der Regierungsrat erlässt ein Finanzreglement, das Abweichungen davon vorsehen kann, soweit es die besonderen Verhältnisse des
 Zentrums erfordern.
@@ -190,7 +190,7 @@ Personalübernahme
 
 § 19. Die Arbeitsverhältnisse des Personals des Zentrums für
 gehörlose und schwerhörige Kinder werden vom Kanton auf das
-Zentrum übertragen. Art. 333 des Obligationenrechts9 ist sinngemäss
+Zentrum übertragen. Art. 333 des Obligationenrechts8 ist sinngemäss
 anwendbar.
 
 Übertragung
@@ -206,7 +206,7 @@ Gesetz über das Zentrum für Gehör und Sprache
 
 412.41
 
-§ 21. Bis zum Inkrafttreten des Gesetzes über Controlling und ÜbergangsRechnungslegung vom 9. Januar 20068 gelten die Vorschriften des bestimmung
+§ 21. Bis zum Inkrafttreten des Gesetzes über Controlling und ÜbergangsRechnungslegung vom 9. Januar 20067 gelten die Vorschriften des bestimmung
 Finanzhaushaltsgesetzes vom 2. September 1979 und die Ausführungserlasse des Regierungsrates zu diesem Gesetz.
 
 1
@@ -216,12 +216,14 @@ Inkrafttreten: 1. Januar 2009.
 3 ABl 2007, 289.
 4 LS 175.2.
 5 LS 177.10, LS 177.11, LS 177.111.
-6 LS 177.201.
-7 LS 412.31, LS 412.311.
-8 LS 611.
-9 SR 220.
+6 LS 412.31, LS 412.311.
+7 LS 611.
+8 SR 220.
+9 Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf
+die Verselbstständigung der Versicherungskasse für das Staatspersonal vom
+20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
 2
 
-1. 4. 09 - 64
+1. 7. 15 - 89
 
 5
