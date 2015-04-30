@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Freihandelsabkommen vom 15. Dezember 2005 zwischen den EFTA-Staaten und der Republik Korea (mit Anhängen und Verständigungsprotokoll)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20120101-de-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20150501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20150501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 30. Juni 2006
 In Kraft getreten für die Schweiz am 1. September 2006
 
-(Stand am 1. Januar 2012)
+(Stand am 1. Mai 2015)
 
 Präambel
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen
@@ -1801,8 +1801,10 @@ to the Free Trade Agreement between the EFTA States and the Republic of
 Korea
 
 Diese Dokumente und ihre Änderungen (mit Ausnahme des Verständigungsprotokolls)
-werden weder in der AS noch der SR veröffentlicht (siehe AS 2010 5373 5437 6361 6363
-6365, 2012 475). Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender Adresse:
+werden weder in der AS noch der SR veröffentlicht (AS 2010 5373 5437 6361 6363
+6365, 2012 475, 2015 1371). Sie können in englischer Originalsprache beim Bundesamt
+für Bauten und Logistik, Bundespublikationen, 3003 Bern, bezogen werden und sind auf
+der Internetseite der EFTA unter folgender Adresse verfügbar:
 www.efta.int/free-trade/free-trade-agreements/korea/
 
 39
@@ -1818,6 +1820,12 @@ Record of
 Understanding EFTA-Staaten und Korea
 Joint Committee
 Decisions
+No 1-15
+Amendment to Annex I to the Agreement on Rules of Origin and Customs
+Procedures
+No 1-10
+Amendment to Annex I to the Agreement on Rules of Origin and Customs
+Procedures
 No 6-09
 Amendment to Annex VI to the Agreement – Customs duties
 No 5-09

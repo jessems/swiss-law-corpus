@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Accordo di libero scambio del 15 dicembre 2005 tra gli Stati dell'AELS e la Repubblica di Corea (con allegati e Prot. d'intesa)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20120101-it-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20150501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 19 giugno 20062
 Ratificato dalla Svizzera con strumenti depositati il 30 giugno 2006
 Entrato in vigore per la Svizzera il 1° settembre 2006
 
-(Stato 1° gennaio 2012)
+(Stato 1° maggio 2015)
 
 Preambolo
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia
@@ -516,7 +516,8 @@ Parte che gode sostanzialmente dello stesso trattamento accordato ai cittadini n
 (i) che svolge un’importante attività commerciale nel territorio di una delle
 Parti, o
 (ii) che svolge un’importante attività commerciale nel territorio di un
-membro dell’OMC ed è posseduta o controllata da persone fisiche di tale Parte oppure è posseduta o controllata da persone giuridiche che adempiono le condizioni di cui al paragrafo 4 lettera a punto i;
+membro dell’OMC ed è posseduta o controllata da persone fisiche di tale Parte oppure è posseduta o controllata da persone giuridiche che
+adempiono le condizioni di cui al paragrafo 4 lettera a punto i;
 oppure
 (b) nel caso della fornitura di un servizio attraverso una presenza commerciale,
 posseduta o controllata da:
@@ -1743,8 +1744,6 @@ Annex XIII
 Declaration
 Final Act
 
-22
-
 Referred to in Article 2.2 – Rules of origin and customs procedures
 Appendix 1 to Annex I – Introductory notes to the list in Appendix 2
 Appendix 2 to Annex I – List of working or processing required to be carried
@@ -1781,11 +1780,15 @@ by Korea and Switzerland on medical devices
 to the Free Trade Agreement between the EFTA States and the Republic of
 Korea
 
+Joint
+Declaration
+22
+
 Questi doc. e le loro mod. (con l’eccezione del Prot. d’intesa) non sono pubblicati né nella
-RU né nella RS (vedi RU 2010 5373 5437 6361 6363 6365, 2012 475). Possono essere
-consultati, in lingua originale inglese, presso l’Ufficio federale delle costruzioni e della
-logistica, Vendita di pubblicazioni, 3003 Berna. Sono inoltre disponibili in Internet sul
-sito del Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements/korea.aspx
+RU né nella RS (RU 2010 5373 5437 6361 6363 6365, 2012 475 e 2015 1371). Possono
+essere ottenuti in inglese presso l’Ufficio federale delle costruzioni e della logistica,
+Pubblicazioni federali, 3003 Berna. È inoltre disponibile in Internet sul sito del
+Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements/korea
 
 37
 
@@ -1793,13 +1796,17 @@ sito del Segretariato dell’AELS: www.efta.int/free-trade/free-trade-agreements
 
 Ordinamento tariffale AELS
 
-Joint
-Declaration
-Protocollo d’intesa relativo all’Accordo di libero scambio tra gli Stati
 Record of
+Protocollo d’intesa relativo all’Accordo di libero scambio tra gli Stati
 Understanding dell’AELS e la Repubblica di Corea
 Joint Committee
 Decisions
+No 1-15
+Amendment to Annex I to the Agreement on Rules of Origin and Customs
+Procedures
+No 1-10
+Amendment to Annex I to the Agreement on Rules of Origin and Customs
+Procedures
 No 6-09
 Amendment to Annex VI to the Agreement – Customs duties
 No 5-09

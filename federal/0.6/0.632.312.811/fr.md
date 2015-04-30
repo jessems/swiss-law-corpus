@@ -4,8 +4,8 @@ sr: "0.632.312.811"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/571"
 title: "Accord de libre-échange du 15 décembre 2005 entre les États de l'AELE et la République de Corée (avec annexes et prot. d'entente)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20120101-fr-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/571/20150501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-571-20150501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 19 juin 20062
 Instrument de ratification déposé par la Suisse le 30 juin 2006
 Entré en vigueur pour la Suisse le 1er septembre 2006
 
-(Etat le 1er janvier 2012)
+(Etat le 1er mai 2015)
 
 Préambule
 La République d’Islande, la Principauté du Liechtenstein, le Royaume de Norvège et
@@ -58,7 +58,7 @@ RS 0.120
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 se fondant sur leurs droits et obligations respectifs résultant de l’Accord de Marrakech instituant l’Organisation mondiale du commerce4 et des autres accords négociés dans ce cadre (ci-après dénommé «Accord sur l’OMC») et ceux résultant
 d’autres instruments de coopération multilatéraux et bilatéraux auxquels ils sont
@@ -158,7 +158,7 @@ RS 0.975.228.1
 0.632.312.811
 Art. 1.7
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Accords préférentiels
 
@@ -215,11 +215,12 @@ Taux de base des droits de douane
 successives fixées aux Annexes IV, V et VI s’appliqueront sera le taux des droits de
 douane de la nation la plus favorisée (ci-après désignée «NPF») appliqué au
 1er janvier 2005.
-2. Si, à un quelconque moment, l’une des Parties réduit son taux de droits de douanes NPF pour un ou plusieurs biens couverts par le présent Accord, ce taux
+2. Si, à un quelconque moment, l’une des Parties réduit son taux de droits de
+douanes NPF pour un ou plusieurs biens couverts par le présent Accord, ce taux
 s’appliquera aussi longtemps qu’il est inférieur au taux de droits de douane calculé
 conformément au calendrier d’éliminations tarifaires fixé aux Annexes IV, V et VI.
-Au cours de l’application du taux réduit NPF, les Parties se consulteront sur demande en vue de poursuivre le calendrier d’élimination des droits de douane sur la base
-du taux réduit NPF.
+Au cours de l’application du taux réduit NPF, les Parties se consulteront sur demande en vue de poursuivre le calendrier d’élimination des droits de douane sur la
+base du taux réduit NPF.
 3. Les taux réduits de droits de douane calculés conformément aux Annexes IV, V
 et VI seront arrondis à la première décimale.
 Art. 2.5
@@ -257,7 +258,7 @@ RS 0.632.20, Annexe 1A.4
 0.632.312.811
 Art. 2.8
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Réglementations techniques
 
@@ -265,8 +266,8 @@ Réglementations techniques
 les normes et l’évaluation de la conformité sont régis par l’Accord de l’OMC sur les
 obstacles techniques au commerce11 (ci-après dénommé «Accord OTC»), lequel est
 incorporé au présent Accord et en fait partie intégrante.
-2. Les Parties renforceront leur coopération en matière de réglementations techniques, de normes et d’évaluation de la conformité, afin d’améliorer la compréhension
-mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés respectifs. A cette fin, elles coopéreront en particulier à:
+2. Les Parties renforceront leur coopération en matière de réglementations techniques, de normes et d’évaluation de la conformité, afin d’améliorer la compréhension mutuelle de leurs systèmes respectifs et de faciliter l’accès à leurs marchés
+respectifs. A cette fin, elles coopéreront en particulier à:
 (a) renforcer le rôle des standards internationaux comme base des réglementations techniques, y compris les procédures d’évaluation de la conformité;
 (b) promouvoir l’accréditation des organismes d’évaluation de la conformité sur
 la base des normes et des guides pertinents de l’Organisation internationale
@@ -278,7 +279,8 @@ respectifs d’accréditation.
 3. Les Parties feront diligence pour élargir l’échange d’informations, dans le contexte du présent article, et elles considéreront favorablement toute demande écrite de
 consultation.
 4. Les Parties reconnaissent qu’il existe un large éventail de mécanismes pour
-faciliter, sur le territoire de l’une des Parties, l’acceptation des résultats des procédures d’évaluation de la conformité conduites sur le territoire d’une autre Partie, notamment:
+faciliter, sur le territoire de l’une des Parties, l’acceptation des résultats des procédures d’évaluation de la conformité conduites sur le territoire d’une autre Partie,
+notamment:
 (a) les accords de reconnaissance mutuelle des résultats obtenus au terme des
 procédures d’évaluation de la conformité par rapport à des réglementations
 spécifiques, lorsqu’elles sont conduites par les organismes établis sur le territoire d’une autre Partie;
@@ -286,8 +288,7 @@ spécifiques, lorsqu’elles sont conduites par les organismes établis sur le t
 de la conformité;
 (c) la désignation gouvernementale des organismes d’évaluation de la conformité;
 (d) la reconnaissance par l’une des Parties des résultats obtenus par les évaluations de la conformité réalisées sur le territoire d’une autre Partie;
-(e) les arrangements volontaires entre les organismes d’évaluation de la
-conformité sur les territoires respectifs de chacune des Parties, et
+(e) les arrangements volontaires entre les organismes d’évaluation de la conformité sur les territoires respectifs de chacune des Parties, et
 (f) l’acceptation par la Partie importatrice de la déclaration de conformité apportée par le fournisseur.
 11
 
@@ -347,7 +348,7 @@ RS 0.632.20, Annexe 1A.8
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 (b) si une Partie prend la décision de percevoir des droits antidumping conformément à l’art. 9.1 de l’Accord antidumping de l’OMC, cette Partie sera tenue d’appliquer la règle du «droit moindre» en imposant un droit inférieur à
 la marge de dumping, si un tel droit suffit à éliminer le préjudice subi par
@@ -437,7 +438,7 @@ sont remplies.
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 10. Cinq ans après l’entrée en vigueur du présent Accord, les Parties examineront
 au sein du Comité mixte s’il est nécessaire de maintenir la possibilité de prendre des
@@ -538,16 +539,14 @@ le service.
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 4. Par «personne morale d’une Partie», il faut entendre une personne morale qui:
 (a) soit est constituée ou organisée par ailleurs selon la législation de cette Partie, et
 (i) se trouve engagée dans des opérations commerciales substantielles sur
 le territoire de l’une ou l’autre des Parties, ou
 (ii) se trouve engagée dans des opérations commerciales substantielles sur
-le territoire de n’importe quel membre de l’OMC et est détenue ou
-contrôlée par des personnes physiques de cette Partie ou des personnes
-morales qui remplissent les conditions spécifiées à l’al. 4, let. a, ch. i;
+le territoire de n’importe quel membre de l’OMC et est détenue ou contrôlée par des personnes physiques de cette Partie ou des personnes morales qui remplissent les conditions spécifiées à l’al. 4, let. a, ch. i;
 (b) soit, dans le cas d’une fourniture de services par une présence commerciale,
 est détenue ou contrôlée par:
 (i) des personnes physiques de cette Partie, ou
@@ -645,13 +644,12 @@ des fournisseurs de services.
 0.632.312.811
 Art. 3.10
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Mouvement des personnes physiques
 
-Les droits et obligations des Parties concernant le mouvement des personnes physiques d’une Partie qui fournissent des services sont régis par l’Annexe de l’AGCS sur
-le mouvement des personnes physiques fournissant des services, qui est incorporé au
-présent chapitre et en fait partie intégrante.
+Les droits et obligations des Parties concernant le mouvement des personnes physiques d’une Partie qui fournissent des services sont régis par l’Annexe de l’AGCS
+sur le mouvement des personnes physiques fournissant des services, qui est incorporé au présent chapitre et en fait partie intégrante.
 Art. 3.11
 
 Monopoles et fournisseurs exclusifs de services
@@ -770,7 +768,7 @@ Annexe XI (Coproduction d’émissions télévisées).
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 IV. Services financiers
 Art. 4.1
@@ -871,7 +869,7 @@ différents clients ou tout autre renseignement confidentiel ou exclusif en la p
 0.632.312.811
 Art. 4.9
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Reconnaissance
 
@@ -978,7 +976,7 @@ l’AELE. Il procédera par consensus.
 0.632.312.811
 Art. 4.21
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Règlement des différends
 
@@ -1059,7 +1057,7 @@ des obligations aux termes du présent Accord.
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 VI. Marchés publics
 Art. 6.1
@@ -1124,10 +1122,9 @@ conformément à l’Accord ADPIC, en particulier ses art. 4 et 5, aux ressortis
 autres Parties un traitement non moins favorable que celui qu’elles accordent aux
 ressortissants de tout Etat tiers.
 4. Les Parties conviennent, à la demande de l’une des Parties adressée au Comité
-mixte, de réexaminer comme il conviendra les dispositions du présent Accord relatives à la propriété intellectuelle, en vue d’éviter les distorsions au commerce causées
-par le niveau actuel de la protection des droit de propriété intellectuelle, ou pour y
-remédier, et afin de promouvoir la propriété intellectuelle qui facilite le commerce et
-les relations d’investissement entre les Parties.
+mixte, de réexaminer comme il conviendra les dispositions du présent Accord relatives à la propriété intellectuelle, en vue d’éviter les distorsions au commerce causées par le niveau actuel de la protection des droit de propriété intellectuelle, ou pour
+y remédier, et afin de promouvoir la propriété intellectuelle qui facilite le commerce
+et les relations d’investissement entre les Parties.
 Art. 7.2
 
 Champ d’application de la propriété intellectuelle
@@ -1145,7 +1142,8 @@ renforceront leur coopération dans ce domaine.
 2. Les Parties conviennent, si les circonstances le permettent, de coopérer dans les
 activités liées aux conventions mentionnées ou futures sur l’harmonisation, l’administration et la mise en application des droits de propriété intellectuelle et dans les
 activités au sein des organisations internationales telles que l’OMC et l’Organisation
-Mondiale de la Propriété Intellectuelle (OMPI), ainsi que de partager leurs expériences et échanger l’information sur leurs relations avec des pays tiers quant aux questions relatives à la propriété intellectuelle.
+Mondiale de la Propriété Intellectuelle (OMPI), ainsi que de partager leurs expériences et échanger l’information sur leurs relations avec des pays tiers quant aux
+questions relatives à la propriété intellectuelle.
 3. Conformément à l’al. 1, les Parties pourront coopérer:
 (a) dans des programmes d’échange de personnel entre les Parties, notamment
 pour les examinateurs;
@@ -1161,7 +1159,7 @@ RS 0.632.20, Annexe 1C
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 (d) à promouvoir l’éducation en matière de propriété intellectuelle et la conscience de l’invention.
 
@@ -1258,7 +1256,7 @@ RS 0.632.20, Annexe 2
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 5. Les règles d’arbitrage stipulées aux art. 9.4 à 9.10 ne s’appliquent pas aux
 art. 2.7, 2.9, 2.10 et au chap. 5.
@@ -1333,10 +1331,10 @@ désignations nécessaires dans un délai supplémentaire de 30 jours. Au cas o�
 Directeur Général de l’OMC n’aurait pas désigné les membres du tribunal arbitral
 dans le délai prescrit, les Parties au différend échangeront, durant les dix jours
 suivants, des listes comprenant quatre candidats, dont aucun ne sera ressortissant de
-l’une ou de l’autre Partie. Les membres du tribunal seront ensuite choisis en présence des deux Parties, dans un délai de dix jours à compter de l’échange de leurs listes
-respectives, par tirage au sort à partir desdites listes. Si une Partie omet de soumettre
-sa liste de quatre candidats, les membres du tribunal seront nommés par tirage au
-sort à partir de la liste déjà soumise par l’autre Partie.
+l’une ou de l’autre Partie. Les membres du tribunal seront ensuite choisis en présence des deux Parties, dans un délai de dix jours à compter de l’échange de leurs
+listes respectives, par tirage au sort à partir desdites listes. Si une Partie omet de
+soumettre sa liste de quatre candidats, les membres du tribunal seront nommés par
+tirage au sort à partir de la liste déjà soumise par l’autre Partie.
 5. La présidence du tribunal arbitral ne sera pas confiée à un ressortissant d’une
 Partie, ni à une personne qui réside habituellement sur le territoire d’une Partie, ni à
 une personne qui est ou a été employée par une Partie, ni à une personne qui a été
@@ -1359,7 +1357,7 @@ un litige.
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 la base de critères objectifs, de sa fiabilité, de l’exactitude de son jugement et de son
 indépendance, et il se comportera conformément à ces caractéristiques durant tout le
@@ -1385,10 +1383,8 @@ le tribunal arbitral ainsi qu’à la possibilité de soumettre leurs arguments 
 (b) que les Parties au différend soient invitées à toutes les auditions tenues par le
 tribunal arbitral;
 (c) que tous les arguments et commentaires fournis au tribunal arbitral soient
-disponibles aux Parties au différend, sous réserve de toute exigence de
-confidentialité, et
-(d) que toutes les auditions, les délibérations, le rapport initial et les autres
-contributions écrites à l’attention du tribunal arbitral ainsi que les communications avec celui-ci soient confidentiels.
+disponibles aux Parties au différend, sous réserve de toute exigence de confidentialité, et
+(d) que toutes les auditions, les délibérations, le rapport initial et les autres contributions écrites à l’attention du tribunal arbitral ainsi que les communications avec celui-ci soient confidentiels.
 3. A mois que les Parties au différend n’en disposent autrement dans les 20 jours à
 dater du dépôt de la demande de constitution du tribunal arbitral, les termes de
 référence seront les suivants:
@@ -1428,8 +1424,8 @@ délai de 90 jours à compter de la date de constitution du tribunal arbitral.
 2. Le tribunal arbitral basera son rapport sur les thèses et les arguments des Parties
 au différend et sur toute information scientifique et conseil technique qu’il aura
 obtenu conformément à l’al. 4 de l’art. 9.6.
-3. Les Parties au différend pourront soumettre au tribunal arbitral leurs commentaires écrits sur le rapport initial dans les quatorze jours à dater de la présentation dudit
-rapport.
+3. Les Parties au différend pourront soumettre au tribunal arbitral leurs commentaires écrits sur le rapport initial dans les quatorze jours à dater de la présentation
+dudit rapport.
 4. En pareil cas, en considération des commentaires écrits, le tribunal arbitral pourra, de sa propre initiative ou à la demande de l’une des Parties au différend:
 (a) requérir les avis de toute Partie au différend;
 (b) reconsidérer son rapport, et/ou
@@ -1456,7 +1452,7 @@ du rapport final.
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 2. A la réception du rapport final présenté par le tribunal arbitral, les Parties au
 différend devront s’entendre sur:
@@ -1475,12 +1471,12 @@ l’annulation ou le préjudice.
 présentation du rapport final, à s’entendre sur les moyens voulus pour résoudre leur
 différend aux termes de l’al. 2, let. a, ou si elles se sont entendues sur les moyens
 pour résoudre leur différend, mais que la Partie requise manque de les mettre en
-œuvre dans les 30 jours à compter de l’expiration du délai raisonnable défini
-conformément à l’al. 2, let. b, la Partie requise devra, si la Partie requérante le demande, entrer dans des consultations en vue de consentir à une compensation mutuellement acceptable. Si un tel accord n’est pas intervenu dans les 20 jours à dater
-de la demande, la Partie requérante sera autorisée à suspendre l’application des
-avantages qu’elle confère au titre du présent Accord dans une mesure équivalente au
-préjudice causé à ses propres avantages par la mesure dont il a été établi qu’elle
-viole ce même Accord.
+œuvre dans les 30 jours à compter de l’expiration du délai raisonnable défini conformément à l’al. 2, let. b, la Partie requise devra, si la Partie requérante le demande,
+entrer dans des consultations en vue de consentir à une compensation mutuellement
+acceptable. Si un tel accord n’est pas intervenu dans les 20 jours à dater de la demande, la Partie requérante sera autorisée à suspendre l’application des avantages
+qu’elle confère au titre du présent Accord dans une mesure équivalente au préjudice
+causé à ses propres avantages par la mesure dont il a été établi qu’elle viole ce même
+Accord.
 5. Au moment où elle envisage de suspendre des avantages, la Partie requérante
 cherchera d’abord à suspendre des avantages dans le ou les mêmes secteurs que
 celui ou ceux affectés par la mesure que le tribunal arbitral a jugée violer le présent
@@ -1544,7 +1540,7 @@ Les Annexes et les Appendices du présent Accord en constituent une partie inté
 0.632.312.811
 Art. 10.3
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Amendements
 
@@ -1620,7 +1616,7 @@ transmettra des copies certifiées conformes à tous les Etats signataires.
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Protocole d’entente
 
@@ -1701,7 +1697,7 @@ Mouvement des personnes physiques .......................................Art. 3.
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Monopoles et fournisseurs exclusifs de services ...................... Art. 3.11
 Pratiques commerciales ............................................................ Art. 3.12
@@ -1790,7 +1786,7 @@ Protocole d’entente
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
 Liste des annexes22
 Annex I
@@ -1811,6 +1807,10 @@ Annex XII
 Annex XIII
 Declaration
 Final Act
+
+22
+
+38
 
 Referred to in Article 2.2 – Rules of origin and customs procedures
 Appendix 1 to Annex I – Introductory notes to the list in Appendix 2
@@ -1848,14 +1848,8 @@ by Korea and Switzerland on medical devices
 to the Free Trade Agreement between the EFTA States and the Republic of
 Korea
 
-Joint
-Declaration
-22
-
-38
-
-Ces documents et leurs modifications (à l’exception du protocole d’entente) ne sont
-publiés ni au RO ni au RS (voir RO 2010 5373 5437 6361 6363 6365, 2012 475).
+Ces documents et leurs mod. (à l’exception du protocole d’entente) ne sont pas publiés au
+RO (RO 2010 5373 5437 6361 6363 6365, 2012 475, 2015 1371).
 Ils peuvent être obtenus en anglais auprès de l’Office fédéral des constructions et de la logistique, Diffusions publications, 3003 Berne, et sont disponibles sur le site Internet du
 Secrétariat de l’AELE: www.efta.int/free-trade/free-trade-agreements/korea.aspx
 
@@ -1863,11 +1857,19 @@ Ac. entre les Etats de l’AELE et la République de Corée
 
 0.632.312.811
 
+Joint
+Declaration
 Record of
 Protocole d’entente relatif à l’Accord de libre-échange entre les Etats de
 Understanding l’AELE et la Corée
 Joint Committee
 Decisions
+No 1-15
+Amendment to Annex I to the Agreement on Rules of Origin and Customs
+Procedures
+No 1-10
+Amendment to Annex I to the Agreement on Rules of Origin and Customs
+Procedures
 No 6-09
 Amendment to Annex VI to the Agreement – Customs duties
 No 5-09
@@ -1888,9 +1890,9 @@ Rules of procedure for the Joint Committee
 
 0.632.312.811
 
-Régime tarifaire AELE
+Tarifs douaniers
 
-Champ d'application le 1er septembre 2006
+Champ d’application le 1er septembre 2006
 Etats parties
 
 Ratification
