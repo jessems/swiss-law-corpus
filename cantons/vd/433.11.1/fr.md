@@ -1,265 +1,141 @@
 ---
 jurisdiction: "VD"
 number: "433.11.1"
-title: "RÈGLEMENT pour la Bibliothèque cantonale et universitaire"
+title: "RÈGLEMENT de la Bibliothèque cantonale et universitaire - Lausanne"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/105052/fr"
+version: "2015-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/433.11.1?id=5fb93813-37da-44ec-b8f9-dcf5ee220b1a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20100"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 27.08.2008, entrée en vigueur le 01.08.2008 - Etat au 01.06.2012 (en vigueur)
-
 RÈGLEMENT
-pour la Bibliothèque cantonale et universitaire
-(RBCU )
 
-433.11.1
+de la Bibliothèque cantonale et universitaire - Lausanne
 
-du 27 août 2008
+(RBCU)
+
+du 1 avril 2015
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 8, 10, 15 et 17 de la loi du 19 septembre 1978 sur les activités culturelles A
+vu la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel (LPMI)[^1]
+
+vu le règlement du 1er avril 2015 d'application de la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel (RLPMI)[^2]
+
 vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
 
-Chapitre I
+# Chapitre I Généralités
 
-Généralités
+###### Art. 1 Missions générales et spécifiques
 
-Art. 1
-Article premier
-1
-Le présent règlement fixe les modalités d'accès aux prestations offertes par la Bibliothèque cantonale et universitaire
-(ci-après : la Bibliothèque). Il précise également les droits et devoirs des usagers.
-Art. 2
-Prestations
-1
-Les prestations offertes par la Bibliothèque sont :
-a. l'accès aux salles d'étude et de consultation ainsi que l'utilisation des appareils qui y sont mis à disposition ;
-b. la consultation des manuscrits et des livres précieux ;
-c. le prêt et/ou la consultation de documents imprimés ou de médias sonores, audiovisuels ou informatiques ;
-d. le prêt et/ou la consultation de documents ou de médias provenant d'autres institutions ;
-e. la fourniture de photocopies, de microcopies ou de reproductions photographiques ;
-f. l'accès en ligne à des bases de données extérieures et la copie à usage personnel d'informations provenant de
-celles-ci ;
-g. toute prestation fournie à distance, télématique ou autre.
-2
-La Bibliothèque peut signer des conventions avec d'autres institutions (ci-après : institutions partenaires) dans le but
-notamment de favoriser l'accès à ses prestations.
-3
-La Bibliothèque informe le public, notamment par son site Internet, sur la nature des différentes prestations offertes ;
-chacune d'elles peut faire l'objet d'un règlement particulier adopté par le Département en charge de la culture (ci-après : le
-département) A.
+<sup>1</sup> Les missions générales et spécifiques de la Bibliothèque cantonale et universitaire Lausanne (ci-après : la Bibliothèque) sont définies aux articles 30 et 32 de la LPMI[^1] .
 
-Chapitre II
+###### Art. 2 Coordination sur le plan cantonal
 
-Accès aux prestations
+<sup>1</sup> La Bibliothèque assure, sur le plan cantonal, la coordination de bibliothèques, en particulier des bibliothèques scolaires. À ce titre, elle coordonne le réseau vaudois des bibliothèques, elle élabore la convention liant les membres du réseau, et elle établit la structure générale de celui-ci.
 
-Art. 3
-Principes
-1
-Les personnes âgées de 14 ans au moins qui appartiennent à l'une des catégories suivantes ont accès gratuitement aux
-prestations de la Bibliothèque :
-a. les étudiants ou les membres du personnel de l'Université de Lausanne ou de l'EPFL ;
-b. les étudiants qui suivent à l'Université de Lausanne ou à l'EPFL un enseignement coordonné avec d'autres
-universités ;
-c. les personnes inscrites auprès d'une institution partenaire ;
-d. les personnes domiciliées en Suisse ;
-e. les citoyens suisses domiciliés à l'étranger ;
-f. les personnes qui exercent une activité lucrative dans le canton de Vaud au bénéfice d'une autorisation frontalière.
-2
-Dans des cas particuliers, le directeur de la Bibliothèque peut autoriser d'autres personnes à accéder aux prestations de la
-Bibliothèque.
-3
-Les articles 8 et 9 sont réservés.
-Art. 4
-Inscription
-1
-L'inscription en qualité d'usager a lieu aux guichets de prêt de la Bibliothèque.
-2
-Une carte d'usager est délivrée sur la base de documents officiels déterminés par la Bibliothèque. Par sa signature, l'usager
-atteste accepter les règlements en vigueur à la bibliothèque.
-3
-L'inscription auprès d'une institution partenaire est reconnue d'office.
+###### Art. 3 Relations avec l'Université de Lausanne
 
-433.11.1
+<sup>1</sup> La Bibliothèque définit, en concertation avec l'Université de Lausanne, la politique de développement des collections universitaires et la met en œuvre, notamment par l'exécution des acquisitions, la gestion des collections et l'information de la communauté universitaire.
 
-R. Bibliothèque cantonale universitaire
+<sup>2</sup> Les modalités de collaboration entre la Bibliothèque et l'Université de Lausanne sont réglées par voie de convention, sur procuration ad hoc délivrée par le Conseil d'Etat, selon l'article 4, alinéa 2 du présent règlement.
 
-Art. 5
-Données personnelles de l'usager
-1
-La carte d'usager comporte les éléments nécessaires à l'identification de l'usager et à l'accès aux données personnelles de
-ce dernier.
-2
-Les données personnelles de l'usager, à savoir les données relatives à l'dentification de l'usager, à son statut auprès de la
-Bibliothèque ainsi qu'aux ouvrages empruntés, peuvent être communiquées entre la Bibliothèque et les institutions
-partenaires au moyen d'une procédure d'appel.
-Art. 6
-Présentation de la carte d'usager
-1
-La carte d'usager doit être présentée pour tout emprunt ou pour toute consultation de document ou de média. Elle peut être
-exigée pour tout autre recours aux prestations de la Bibliothèque.
-Art. 7
-Validité de la carte d'usager
-1
-La carte d'usager est valable aussi longtemps que les conditions énumérées à l'article 3 sont remplies.
-2
-La carte d'usager est strictement personnelle. En cas de perte ou de vol, son titulaire doit en informer immédiatement le
-Service du prêt ; une nouvelle carte lui sera délivrée moyennant émolument.
-3
-Pour les lecteurs occasionnels ou de passage, une carte d'usager journalière ou à validité limitée peut être délivrée.
-Art. 8
-Emoluments
-1
-Certains services ou prestations peuvent être soumis à émolument ou facturés au prix coûtant. Il s'agit notamment de :
-a. la reprographie (photographies, photocopies, microcopies) effectuée dans les ateliers de la Bibliothèque ;
-b. les recherches et renseignements documentaires ;
-c. l'utilisation à distance de la Bibliothèque, grâce aux réseaux télématiques, dans un cadre professionnel ou non
-professionnel ;
-d. la commande d'ouvrages que la Bibliothèque ne possède pas et qui sont signalés dans les catalogues d'autres
-bibliothèques ;
-e. l'accès à des bases de données extérieures à la Bibliothèque ;
-f. la copie, à usage personnel, sous forme magnétique de données provenant de l'extérieur ;
-g. le prêt étendu.
-2
-Le département détermine le montant des divers émoluments.
-Art. 9 1
+# Chapitre II Prestations de la Bibliothèque
 
-…
+###### Art. 4 Offres de prestation
 
-Chapitre III
+<sup>1</sup> Les prestations offertes par la Bibliothèque à ses usagers sont :
 
-Obligations des usagers
+- a. l'accès aux salles d'étude et de consultation ainsi que l'utilisation des appareils qui y sont mis à disposition ;
+- b. le prêt et/ou la consultation de documents imprimés ou de médias audiovisuels ou électroniques issus des collections ;
+- c. la consultation des archives musicales, des manuscrits, des livres précieux ou d'autres collections spéciales de la Bibliothèque ;
+- d. le prêt et/ou la consultation de documents ou de médias provenant d'autres institutions ;
+- e. la fourniture de reproductions ;
+- f. l'accès à des bases de données en ligne et la copie à usage personnel d'informations provenant de celles-ci ;
+- g. l'accès à des prestations ou services documentaires fournis à distance, en ligne ou autre ;
+- h. de la formation et de l'aide à la recherche documentaire.
 
-Art. 10
-En général
-1
-Les usagers sont tenus de ménager et de respecter les locaux et le mobilier mis à leur disposition.
-2
-Ils se portent garants des documents qui leur sont confiés. Les frais encourus à la suite de détérioration ou de perte de ces
-documents sont mis à la charge de l'usager fautif.
-3
-Ils respectent la législation sur le droit d'auteur Aet les droits voisins.
-Art. 11
-En particulier
-1
-Les obligations particulières découlant de la fréquentation des salles d'études et de consultation, du prêt à domicile des
-ouvrages imprimés et des documents sonores font l'objet de règlements spéciaux soumis à l'approbation du département.
-Art. 12
-Sanctions
-1
-L'usager qui contrevient aux dispositions du présent règlement ou des règlements spéciaux approuvés par le département,
-notamment en présentant avec retard les ouvrages imprimés ou les documents audio-visuels qui lui ont été prêtés, s'acquitte
-d'une indemnité pécuniaire d'un montant de 450 francs au maximum, en fonction d'un barème approuvé par le département
-2
-En fonction des circonstances, le directeur de la Bibliothèque peut au surplus prononcer l'exclusion temporaire ou
-définitive de la Bibliothèque.
-3
-Les décisions d'exclusion temporaire ou définitive prononcées par une institution partenaire s'appliquent également pour
-la Bibliothèque.
+<sup>2</sup> La Bibliothèque peut signer des conventions avec d'autres institutions (ci-après : institutions partenaires) dans le but notamment de favoriser l'accès à ses prestations, moyennant procuration de signature ad hoc, délivrée par le Conseil d'Etat.
 
-Chapitre IV
+<sup>3</sup> La Bibliothèque informe le public sur les différentes prestations offertes.
 
-Dispositions finales
+# Chapitre III Accès aux prestations
 
-Art. 13
-1
+###### Art. 5 Principes
 
-Le règlement du 13 décembre 1995 pour la Bibliothèque cantonale et universitaire est abrogé.
+<sup>1</sup> Toute personne désirant accéder aux prestations de la Bibliothèque doit être âgée d'au moins 14 ans.
 
-Art. 14
-1
+<sup>2</sup> Dans des cas particuliers, le directeur de la Bibliothèque (ci-après : le directeur) peut autoriser des personnes plus jeunes à accéder aux prestations de la Bibliothèque.
 
-Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en
-vigueur le 1er août 2008.
+###### Art. 6 Inscription
 
-en vigueur
-Etat au 01.06.2012
+<sup>1</sup> L'inscription en qualité d'usager est gratuite. Elle a lieu aux guichets de la Bibliothèque.
 
-Tableau des modifications ( RBCU )
+<sup>2</sup> Une carte d'usager personnelle et intransmissible est délivrée sur présentation des documents requis par la Bibliothèque. Par son usage des prestations de la Bibliothèque, l'usager s'engage à respecter les règlements de celle-ci.
 
-433.11.1
+<sup>3</sup> L'inscription d'un usager auprès d'une institution partenaire est reconnue d'office.
 
-Règlement pour la Bibliothèque cantonale et universitaire (RBCU )
-du 27.08.2008
+###### Art. 7 Données personnelles de l'usager
 
-(RA/FAO 05.09.2008)
+<sup>1</sup> La carte d'usager comporte les éléments nécessaires à l'identification de l'usager et à l'accès aux données personnelles de ce dernier.
 
-ev le 01.08.2008
+<sup>2</sup> Les données personnelles de l'usager, à savoir les données relatives à l'identification de l'usager, à son statut auprès de la Bibliothèque ainsi qu'aux ouvrages empruntés, peuvent être partagées entre la Bibliothèque et les institutions partenaires.
 
-(RA/FAO 05.09.2008)
+###### Art. 8 Présentation de la carte d'usager
 
-433.11.1-01
+<sup>1</sup> La carte d'usager doit être présentée spontanément pour tout emprunt ou consultation de document ou de média. Elle peut être exigée pour le recours à toute autre prestation de la Bibliothèque.
 
-modif. en
-bloc le 09.05.2012
+###### Art. 9 Validité de la carte d'usager
 
-(RA/FAO 22.05.2012)
+<sup>1</sup> La validité de la carte est limitée à 3 ans et elle est prolongeable sans frais.
 
-ev le 01.06.2012
+<sup>2</sup> La carte d'usager est strictement personnelle. En cas de perte ou de vol de la carte, le titulaire doit en informer immédiatement la Bibliothèque. Celui-ci reste pleinement responsable de l'usage qui en est fait jusqu'à la déclaration de perte ou de vol. Une nouvelle carte lui sera délivrée moyennant émolument.
 
-(RA/FAO 22.05.2012)
+<sup>3</sup> Pour les usagers occasionnels ou de passage, une carte d'usager journalière ou à validité limitée peut être délivrée.
 
-Art.
-9
+###### Art. 10 Emoluments
 
-En vigueur le
+<sup>1</sup> Certains services et prestations peuvent être soumis à émolument ou facturés au prix coûtant. Le directeur établit et tient à jour la liste des services et prestations concernés.
 
-Etat
-Abrogation
+<sup>2</sup> Le Conseil d'Etat détermine le montant des divers émoluments.
 
-Alinéa(s)
+# Chapitre IV Obligations des usagers
 
-433.11.1-99
-Art.
+###### Art. 11 En général
 
-acte
-abrogé le 01.04.2015
-Alinéa(s)
+<sup>1</sup> Les usagers sont tenus de respecter les usages de la Bibliothèque, notamment en ce qui concerne la fréquentation des locaux et l'utilisation des installations mises à leur disposition.
 
-(RA/FAO 28.04.2015)
+<sup>2</sup> Ils respectent les conditions spécifiées dans le règlement du prêt de la Bibliothèque. Le non-respect de la durée du prêt fait l'objet d'une amende.
 
-En vigueur le
+<sup>3</sup> Ils se portent garants des documents ou médias qui leur sont confiés. Les frais encourus à la suite de détérioration ou de perte de ces documents sont à la charge de l'usager fautif.
 
-historique
+<sup>4</sup> Ils respectent la législation sur le droit d'auteur et les droits voisins.
 
-ev le 01.05.2015
+###### Art. 12 En particulier
 
-Etat
+<sup>1</sup> Les obligations particulières découlant de la fréquentation des salles d'études et de consultation, ainsi que de l'utilisation des prestations et services de la Bibliothèque font l'objet de règlements spéciaux, soumis à l'approbation du département en charge de la culture (ci-après : le département)[^3] .
 
-(RA/FAO 28.04.2015)
+###### Art. 13 Sanctions
 
-Tableau des commentaires (RBCU )
+<sup>1</sup> L'usager qui contrevient aux dispositions du présent règlement ou des règlements spécifiques de la Bibliothèque, notamment en présentant avec retard les ouvrages imprimés, audio ou multimédias qui lui ont été prêtés, s'acquitte d'une amende d'un montant de 450 francs au maximum, en fonction d'un barème approuvé par le département.
 
-433.11.1
-lien vers acte en vigueur
+<sup>2</sup> En fonction des circonstances, le directeur peut au surplus prononcer l'exclusion temporaire ou définitive de la Bibliothèque.
 
-Règlement pour la Bibliothèque cantonale et universitaire (RBCU )
-du 27.08.2008
+<sup>3</sup> Les décisions d'exclusion temporaire ou définitive prononcées par une institution partenaire s'appliquent également pour la Bibliothèque.
 
-Préambule
-Comm. A :
+# Chapitre V Dispositions finales
 
-Art. 2
+###### Art. 14 Abrogation
 
-lien vers article
+<sup>1</sup> Le règlement du 27 août 2008 pour la Bibliothèque cantonale et universitaire est abrogé.
 
-Comm. A :
+###### Art. 15 Entrée en vigueur
 
-Art. 10
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2015.
 
-Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Actuellement Département des institutions et de la sécurité
-
-lien vers article
-
-Comm. A :
-
-Voir l'ensemble de la section 231 du droit fédéral
-
-en vigueur
+[^1]: Loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12)
+[^2]: Règlement du 01.04.2015 d'application de la loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12.1)
+[^3]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
