@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2015-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/2043/show_as_json"
+version: "2015-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/2083/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Entschädigung von nebenamtlich tätigen Personen im Gesundh
 
 (DEPG)
 
-Vom 15.03.2005 (Stand 01.01.2015)
+Vom 15.03.2005 (Stand 01.05.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -142,11 +142,11 @@ beschliesst:
 - c) Führung des Verzeichnisses über die Standorte der Bienenvölker gemäss Art.309 der Tierseuchenverordnung (TSV) vom 27. Juni 1995[^4];
 - d) nicht einzelfallbezogene administrative Tätigkeiten.
 
-###### § 11 b) Übrige Verrichtungen und Hilfkräfte
+###### § 11 b) Übrige Verrichtungen und Hilfskräfte \*
 
-<sup>1</sup> Die übrigen Verrichtungen im Auftrag des Kantons werden mit Fr. 35.– pro Stunde entschädigt.
+<sup>1</sup> Die übrigen Verrichtungen im Auftrag des Kantons werden mit Fr. 45.– pro Stunde entschädigt. \*
 
-<sup>2</sup> Hilfskräfte werden mit Fr. 25.– pro Stunde entschädigt.
+<sup>2</sup> Hilfskräfte werden mit Fr. 35.– pro Stunde entschädigt. \*
 
 ###### § 12 Apothekenvisitatorinnen und -visitatoren
 
@@ -242,6 +242,9 @@ i.V. Meier
 | 10.05.2011 | 01.07.2011 | § 17b | eingefügt | 2011/3-27 |
 | 10.05.2011 | 01.04.2012 | § 17b | aufgehoben | 2011/3-27 |
 | 04.11.2014 | 01.01.2015 | § 4a | eingefügt | 2014/6-14 |
+| 11.03.2015 | 01.05.2015 | § 11 | Titel geändert | 2015/2-04 |
+| 11.03.2015 | 01.05.2015 | § 11 Abs. 1 | geändert | 2015/2-04 |
+| 11.03.2015 | 01.05.2015 | § 11 Abs. 2 | geändert | 2015/2-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -274,6 +277,9 @@ i.V. Meier
 | § 8 Abs. 5 | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 137 |
 | § 8 Abs. 6 | 04.07.2007 | 01.09.2007 | eingefügt | 2007 S. 137 |
 | § 9 | 04.07.2007 | 01.09.2007 | aufgehoben | 2007 S. 137 |
+| § 11 | 11.03.2015 | 01.05.2015 | Titel geändert | 2015/2-04 |
+| § 11 Abs. 1 | 11.03.2015 | 01.05.2015 | geändert | 2015/2-04 |
+| § 11 Abs. 2 | 11.03.2015 | 01.05.2015 | geändert | 2015/2-04 |
 | Titel 4. | 10.05.2011 | 01.07.2011 | geändert | 2011/3-27 |
 | § 17a | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-27 |
 | § 17a | 10.05.2011 | 01.04.2012 | aufgehoben | 2011/3-27 |
