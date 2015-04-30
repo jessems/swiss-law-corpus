@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/55395/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/55397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ consommation et des affaires vétérinaires (SCAV)
 
 Etat au
 er
-1 janvier 2015
+1 mai 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -199,11 +199,11 @@ Fr.
 
 er
 
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011, A du
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2011, A du
 er
-21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2011 et A du 17 décembre 2014
+17 décembre 2014 (FO 2015 N° 4) avec effet au 1 janvier 2015 et A du 13 mai 2015 (FO
 er
-(FO 2015 N° 4) avec effet au 1 janvier 2015
+2015 N° 20) avec effet rétroactif au 1 mai 2015
 
 806.15
 
@@ -893,11 +893,11 @@ fixés par une décision ou de non-paiement de
 facture
 Etablissement d’autorisations:
 – Tenir un établissement public permanent, taille
-C
+D
 – Tenir un établissement public permanent,
 tailles supérieures
 – Tenir un établissement public temporaire
-– Tenir une manifestation publique taille A
+– Tenir une manifestation publique taille A ou B
 
 Fr.
 Fr.
@@ -938,9 +938,9 @@ Fr.
 
 8
 
-– Tenir une manifestation publique taille B ou C
-– Tenir une manifestation publique taille
-publique taille D et supérieure
+– Tenir une manifestation publique taille C
+– Tenir une manifestation publique taille D et
+supérieure
 – Exploiter un automate délivrant des produits
 du tabac
 – Organiser une loterie
@@ -949,10 +949,6 @@ du tabac
 de boissons alcooliques
 – Exercer temporairement le commerce de
 détail de boissons alcooliques
-– Exercer durablement le débit de boissons
-alcooliques
-– Exercer temporairement le débit de boissons
-alcooliques
 – Exercer une activité de détective ou d'agent
 d'investigation privé
 – Exercer le tatouage, le maquillage permanent
@@ -968,24 +964,26 @@ CO)
 renouvellement
 – Vendre des engins pyrotechniques au public
 de manière permanente
-– Vendre des engins pyrotechniques au
-public de manière temporaire
+– Vendre des engins pyrotechniques au public
+de manière temporaire
 – Permis d’exploitation (art. 11 LEP)
+– Autres autorisations
 Modification d’autorisations:
 – Selon tarif horaire fixé à l'article 1 mais au
 maximum le montant prévu pour une nouvelle
 autorisation.
 Etablissement d'une autorisation demandée hors
 délai (dans la mesure où les disponibilités du
-service le permettent):
-- Une semaine après le délai, majoration
-- Deux semaines après le délai, majoration
-- Trois semaines après le délai, majoration
+service le permettent): entre 50 et 200 francs en
+fonction de l'importance du retard et de l'activité
+soumise à autorisation.
 Retrait d’autorisations
 Examen et validation du concept d'autocontrôle:
 - Remise de boissons
 - Remise de denrées alimentaires préemballées
 acquises de tiers
+- Préparation et remise de denrées alimentaires
+- Tatouage, maquillage permanent et perçage
 
 Fr.
 
@@ -1010,14 +1008,6 @@ Fr.
 Fr.
 
 100.–
-
-Fr.
-
-200.–
-
-Fr.
-
-50.–
 
 Fr.
 
@@ -1051,18 +1041,14 @@ Fr.
 
 Fr.
 Fr.
+Fr.
 
 100.–
 300.–
-
-Fr.
-Fr.
-Fr.
-Fr.
-
 100.–
-150.–
-200.–
+
+Fr.
+
 200.–
 
 Fr.
@@ -1070,7 +1056,11 @@ Fr.
 100.–
 
 Fr.
+Fr.
+Fr.
 
+250.–
+500.–
 250.–
 
 806.15
@@ -1081,8 +1071,6 @@ Fr.
 
 Exceptions
 
-- Préparation et remise de denrées alimentaires
-- Tatouage, maquillage permanent et perçage
 - Nouvel examen suite à demandes de
 correction:
 selon tarif horaire fixé à l’article premier
@@ -1094,12 +1082,6 @@ tiers bénéficiaire
 Dérogations
 - Dérogation d'horaire pour expositions
 commerciales, pour une année
-
-Fr.
-Fr.
-
-500.–
-250.–
 
 Fr.
 
@@ -1150,11 +1132,16 @@ Entrée en vigueur
 
 Art. 5
 
-16)
-
 1
 
 Le présent arrêté entre en vigueur le 1er janvier 2007.
+
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+16)
 
 er
 
@@ -1172,11 +1159,3 @@ FO 1999 N° 1
 17)
 
 9
-
-806.15
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-10
