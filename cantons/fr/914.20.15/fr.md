@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "fr"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/26954/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/26956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
@@ -16,6 +16,7 @@ du 8 avril 2014
 fixant, pour la période annuelle d’assurance, les primes dues
 à Sanima et les montants maximaux de la valeur estimative
 des espèces assurées
+
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 26 al. 6, 27 et 31 al. 2 de la loi du 13 février 2003 sur
 l’assurance des animaux de rente (LAAR) ;
@@ -36,105 +37,55 @@ d’assurance sont fixées comme il suit :
 Fr./animal
 
 a) Espèce bovine
-–
-
-animaux jusqu’à 160 jours
-
-6. –
-
-–
-
-animaux de plus de 160 jours jusqu’à 730 jours
-
-7.50
-
-–
-
-animaux de plus de 730 jours
-
-10.35
-
+– animaux jusqu’à 160 jours
+– animaux de plus de 160 jours jusqu’à 730 jours
+– animaux de plus de 730 jours
 b) Espèce chevaline
 – équidés jusqu’à 30 mois ainsi que poneys,
 petits chevaux et ânes
-–
+– chevaux, mulets et bardots de plus de 30 mois
+c) Espèce porcine
 
-chevaux, mulets et bardots de plus de 30 mois
+6. –
+7.50
+10.35
 
 1.65
 2.75
 
-c) Espèce porcine
 1
 
 Primes dues à Sanima – O
 
-–
+– truies (y compris les porcelets non sevrés)
+– porcelets sevrés (9 à 25 kg)
+– autres porcs
+d) Espèce ovine
+– agneaux de moins de 1 an
+– brebis et béliers de plus de 1 an
+e) Espèce caprine
+– chevreaux de moins de 1 an et chèvres naines
+– chèvres et boucs de plus de 1 an
+f) Volaille
+– dindes de tout âge
+– poulettes, jeunes coqs et poussins
+(sans les poulets de chair)
+– poules pondeuses, poules et coqs d’élevage
+(souches de ponte et de chair)
+– poulets de chair de tout âge
 
 914.20.15
-
-truies (y compris les porcelets non sevrés)
-
 2.40
-
-–
-
-porcelets sevrés (9 à 25 kg)
-
 0.70
-
-–
-
-autres porcs
-
 0.95
-
-d) Espèce ovine
-–
-
-agneaux de moins de 1 an
-
 1.20
-
-–
-
-brebis et béliers de plus de 1 an
-
 3.25
-
-e) Espèce caprine
-–
-
-chevreaux de moins de 1 an et chèvres naines
-
 1.20
-
-–
-
-chèvres et boucs de plus de 1 an
-
 3.25
-
-f) Volaille
-–
-–
-–
-–
-
-dindes de tout âge
-poulettes, jeunes coqs et poussins
-(sans les poulets de chair)
-poules pondeuses, poules et coqs d’élevage
-(souches de ponte et de chair)
-
 0.17
 0.045
-
-poulets de chair de tout âge
-
-0.045
-
 0.12
+0.045
 Fr./100 kg
 
 g) Poissons élevés en pisciculture
@@ -146,19 +97,16 @@ h) Abeilles
 
 2.60
 
-La prime d’assurance minimale acquittée par chaque détenteur est la
-suivante :
-
 2
 
+La prime d’assurance minimale acquittée par chaque détenteur est la
+suivante :
 Fr.
 
 a) Détenteurs de colonies d’abeilles uniquement
-
-15.–
-
 b) Tous les autres détenteurs
 
+15.–
 25.–
 
 Art. 2
@@ -190,7 +138,6 @@ Montants maximaux de la valeur estimative des espèces
 assurées (art. 31 al. 2 LAAR)
 La valeur estimative des espèces assurées ne doit pas dépasser les montants
 maximaux suivants :
-
 Fr./animal
 
 a)
@@ -234,9 +181,10 @@ L’ordonnance du 23 avril 2013 fixant, pour la période annuelle d’assurance,
 les primes dues à Sanima et les montants maximaux de la valeur estimative
 des espèces assurées (RSF 914.20.15) est abrogée.
 Art. 6
-
 Entrée en vigueur
+La présente ordonnance entre en vigueur le 1er mai 2014. 1)
+1) Valable pour la période d’assurance 2015/16 selon l’ordonnance du 24.3.2015
 
-La présente ordonnance entre en vigueur le 1er mai 2014.
+(ROF 2015_026).
 
 3
