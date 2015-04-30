@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640.51"
 title: "Verordnung über die spezielle Förderung von sportbegabten Jugendlichen"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/7515/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/7520/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2064"
 format: "pdf"
 ---
@@ -16,12 +16,11 @@ format: "pdf"
 Verordnung
 über die spezielle Förderung von sportbegabten
 Jugendlichen
-Vom 31. August 2004 (Stand 1. November 2008)
-
+Vom 31. August 2004 (Stand 1. Mai 2015)
 Der Regierungsrat des Kantons Basel-Landschaft,
-gestützt auf $ 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft, auf § 44 Absatz 3 und § 45 Absatz 5 des Bildungsgesetzes
-vom 6. Juni 20022) und § 36 Absatz1 des Gesetzes vom 6. Juni 19833) über die
-Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz),
+gestützt auf § 74 Absatz 2 der Verfassung vom 17. Mai 19841) des Kantons Basel-Landschaft, auf § 44 Absatz 3 und § 45 Absatz 5 des Bildungsgesetzes
+vom 6. Juni 20022) und § 36 Absatz 1 des Gesetzes vom 6. Juni 19833) über
+die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz),
 beschliesst:
 
 1 Allgemeines
@@ -44,9 +43,9 @@ und Schüler, welche Leistungssport betreiben.
 Im Berufsbildungsbereich engagiert er sich im Rahmen der Trägerschaft
 «Spitzensport und Berufsbildung», welche zum Ziel hat, Lehrverträge für Leistungssportlerinnen und Leistungssportler abzuschliessen.
 
-1) SGS 100, GS 29.276
-2) SGS 640, GS 34.637
-3) SGS 140, GS 28.436
+1) GS 29.276, SGS 100
+2) GS 34.637, SGS 640
+3) GS 28.436, SGS 140
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -69,7 +68,7 @@ Sportklassen eintreten, sofern sie die von der Kommission erlassenen Richtlinien
 § 3
 Schulorte
 1
-Die Sportklasse der Sekundarstufe I wird als eigene Schulart an der Sekundarschule Pratteln geführt.
+Die Sportklasse der Sekundarstufe I wird als eigene Schulart an einer bestehenden Sekundarschule geführt. *
 2
 Die Sportklasse der Fachmaturitäts- und Maturitätsabteilung wird am Gymnasium Liestal geführt.
 3
@@ -93,12 +92,15 @@ Die Sportklasse auf der Sekundarstufe I wird als Mehrjahrgangsklasse mit allen d
 Lehrerinnen und Lehrer der Sportklasse, Sekundarstufe I
 1
 Der Sportklasse auf der Sekundarstufe I stehen qualifizierte Lehrerinnen und
-Lehrer im Rahmen von 3,3 Vollpensen (330%) zur Verfügung. *
+Lehrer im Rahmen von maximal 3,3 Vollpensen (330%) zur Verfügung, sowie
+maximal 30% in Form eines Pensenpools für Zusatzaufgaben. *
+1bis
+Die Zuteilung der Mittel im Rahmen des Pensenpools erfolgt durch die
+Schulleitung. *
 2
 Sie werden gemäss Personalgesetzgebung auf der Basis von 42 Wochenstunden angestellt.
 3
 Anstellungsbehörde ist die Kommission.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -143,8 +145,7 @@ Das Sportamt führt das Sekretariat.
 Zusammensetzung
 1
 Die Kommission setzt sich zusammen aus Vertreterinnen und Vertretern:
-a.
-des Generalsekretariates der Bildungs-, Kultur- und Sportdirektion;
+a. * …
 b.
 des Sportamtes;
 c.
@@ -153,8 +154,7 @@ d.
 des Amtes für Volksschulen;
 e.
 der Schulleitungen der Schulen, an denen Sportklassen geführt werden;
-f.
-einem Schulratsmitglied der Sekundarschule Pratteln;
+f. * …
 g.
 weiterer interessierter Kreise.
 2
@@ -167,10 +167,10 @@ GS 35.0233
 
 640.51
 
-3
-
 Die Klassenlehrerinnen und -lehrer sowie die Schülerinnen- und Schülervertretungen der Sportklassen der Sekundarstufe II nehmen an den Sitzungen des
 Forums mit beratender Stimme teil.
+3
+
 § 9
 Aufgaben
 1
@@ -232,30 +232,30 @@ schulischen Bereich
 Die Lehrerinnen und Lehrer einer Sportklasse können insbesondere folgende
 Massnahmen ergreifen:
 a.
-mündliche Ermahnung,
+mündliche Ermahnung;
 b.
-zusätzliche Hausaufgaben,
+zusätzliche Hausaufgaben;
 c.
-kurze Wegweisung vom Unterricht,
+kurze Wegweisung vom Unterricht;
 d.
-Nachsitzen in der schul- und trainingsfreien Zeit bis zu 2 Stunden,
+Nachsitzen in der schul- und trainingsfreien Zeit bis zu 2 Stunden;
 e.
-Aussprache mit den Vereinbarungspartnern der Leistungssportförderung,
+Aussprache mit den Vereinbarungspartnern der Leistungssportförderung;
 f.
-schriftlicher Verweis zuhanden der Vereinbarungspartner der Leistungssportförderung,
+schriftlicher Verweis zuhanden der Vereinbarungspartner der Leistungssportförderung;
 g.
 verminderte Note oder Rückweisung einer Arbeit bei Vorliegen eines unlauteren Verhaltens in Prüfungen, Klausuren und Arbeiten oder bei nicht
 termingerechter Abgabe gemäss Notengebungsinformation der Schule
-am Beginn des Schuljahres,
+am Beginn des Schuljahres;
 h.
 vorübergehendes Einziehen von Gegenständen, welche die körperliche,
-seelische oder geistige Gesundheit der Schüler und Schülerinnen gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden,
+seelische oder geistige Gesundheit der Schüler und Schülerinnen gefährden, den Schulbetrieb stören, gegen die Schul- oder Hausordnung verstossen oder als gefährlich eingestuft werden;
 i.
 Antrag an den Koordinator oder die Koordinatorin Sportklassen einer
 Schulstufe auf das Aussprechen einer schriftlichen Verwarnung durch die
 Kommission Leistungssportförderung.
 2
-Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere
+Eingezogene Gegenstände sind spätestens nach dem Ende des Nachmit tagsunterrichtes der Schülerin oder dem Schüler zurückzugeben. Die weitere
 Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer
 mit dem Koordinator resp. der Koordinatorin Sportklassen beziehungsweise
 der Schulleitung der entsprechenden Schulstufe.
@@ -268,22 +268,22 @@ GS 35.0233
 
 640.51
 
-3
-
 Für Tatbestände, die dem Strafgesetz unterliegen, gelten die Vorschriften der
 Strafprozessordnung. Strafbare Handlungen hat die Lehrerin oder der Lehrer
 dem Koordinator resp. der Koordinatorin Sportklassen beziehungsweise der
 Schulleitung zur Weiterleitung an die zuständige Untersuchungsbehörde zu
 melden.
+3
+
 § 10b *
 
 Massnahmen der Koordinatorin oder des Koordinators Sportklassen beziehungsweise der Schulleitung bei Verstössen gegen die Leistungssportförderungsvereinbarung
 1
 Die Koordinatorin oder der Koordinator Sportklassen einer Schulstufe beziehungsweise die Schulleitung kann insbesondere folgende Massnahmen ergreifen:
 a.
-mündliche Ermahnung,
+mündliche Ermahnung;
 b.
-schriftliche Ermahnung zuhanden der Erziehungsberechtigten, der Sportverantwortlichen und der Kommission Leistungssportförderung,
+schriftliche Ermahnung zuhanden der Erziehungsberechtigten, der Sportverantwortlichen und der Kommission Leistungssportförderung;
 c.
 Antrag an die Kommission Leistungssportförderung auf das Aussprechen
 einer schriftlichen Verwarnung durch die Kommission Leistungssportförderung oder auf Ausschluss aus der Leistungssportförderung.
@@ -296,11 +296,11 @@ Die Kommission Leistungssportförderung als Schulrat beziehungsweise nach
 Rücksprache mit der Schulleitung kann insbesondere folgende Massnahmen
 ergreifen:
 a.
-mündliche Ermahnung,
+mündliche Ermahnung;
 b.
-schriftliche Ermahnung zuhanden der Erziehungsberechtigten, der Sportverantwortlichen und Schulbeteiligten,
+schriftliche Ermahnung zuhanden der Erziehungsberechtigten, der Sportverantwortlichen und Schulbeteiligten;
 c.
-schriftliche Verwarnung zuhanden der Erziehungsberechtigten, der Sportverantwortlichen und der Schulbeteiligten,
+schriftliche Verwarnung zuhanden der Erziehungsberechtigten, der Sportverantwortlichen und der Schulbeteiligten;
 d.
 Ausschluss aus der Leistungssportförderung, was einen Übertritt in eine
 Regelschulklasse zur Folge hat.
@@ -316,25 +316,26 @@ GS 35.0233
 640.51
 
 7
+
+Die Bestimmungen der Verordnung vom 9. November 2004 1) über Beurteilung, Beförderung, Zeugnis und Übertritt (VO BBZ) über nicht abgelegte Prüfungen sind zu beachten.
 2
 
-Die Bestimmungen der Verordnung über Beurteilung, Beförderung, Zeugnis
-und Übertritt (VO BBZ) vom 9. November 2004 1) über nicht abgelegte Prüfungen sind zu beachten.
 § 10e * Disziplinarordnung
 1
 Die Kommission Leistungssportförderung sorgt in Absprache mit den Schulen, an welchen Sportklassen geführt werden, für eine einheitliche Disziplinarpraxis gegenüber Schülern und Schülerinnen der Leistungssportförderung
 Baselland.
 2
-Bei Disziplinarverstössen von Schülerinnen und Schülern mit einer Individuallösung sind die Lehrerinnen und Lehrer, die Schulleitung sowie der Schulrat der entsprechenden Schule für die Ergreifung von Massnahmen zuständig.
-§ 10f * Rechtliches Gehör
+Bei Disziplinarverstössen von Schülerinnen und Schülern mit einer Individuallösung sind die Lehrerinnen und Lehrer, die Schulleitung sowie der Schulrat
+der entsprechenden Schule für die Ergreifung von Massnahmen zuständig.
+§ 10f *
+Rechtliches Gehör
 1
-Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme
-gemäss § 7a Buchstaben d und e, § 7b und § 7c vorgesehen ist, hat Anspruch
+Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme gemäss § 7a Buchstaben d und e, § 7b und § 7c vorgesehen ist, hat Anspruch
 darauf, vorher angehört zu werden. Die Anhörung erfolgt in der Regel mündlich.
 2
 Vor der Verfügung von Disziplinarmassnahmen durch die Kommission Leistungssportförderung gemäss § 10c Buchstabe d sind auch die Erziehungsberechtigten und die Sportverantwortlichen anzuhören.
 
-6 Schlussbestimmungen2)
+6 Schlussbestimmungen 2)
 § 11
 Aufhebung bestehenden Rechts
 1
@@ -342,8 +343,7 @@ Die Verordnung vom 9. Juli 20023) über die Sportklassen wird aufgehoben.
 § 12
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 13. Mai 2003 4) für die Sekundarschule wird wie folgt
-geändert: ...5)
+Die Verordnung vom 13. Mai 2003 4) für die Sekundarschule wird wie folgt geändert: ...5)
 § 13
 In-Kraft-Treten
 1
@@ -355,8 +355,8 @@ Diese Verordnung tritt rückwirkend auf den 1. August 2004 in Kraft.
 4)
 5)
 
-SGS 640.21, GS 35.273
-Fassungung vom 14. Oktober 2008 (GS 36.786), in Kraft seit 1. November 2008.
+GS 35.273, SGS 640.21
+Fassung vom 14. Oktober 2008 (GS 36.786), in Kraft seit 1. November 2008.
 GS 34.562, SGS 640.51
 GS 34.968, SGS 642.11
 GS 35.237
@@ -490,6 +490,56 @@ eingefügt
 
 GS 36.786
 
+28.04.2015
+
+01.05.2015
+
+§ 3 Abs. 1
+
+geändert
+
+GS 2015.028
+
+28.04.2015
+
+01.05.2015
+
+§ 5 Abs. 1
+
+geändert
+
+GS 2015.028
+
+28.04.2015
+
+01.05.2015
+
+§ 5 Abs. 1bis
+
+eingefügt
+
+GS 2015.028
+
+28.04.2015
+
+01.05.2015
+
+§ 8 Abs. 1, lit. a.
+
+aufgehoben
+
+GS 2015.028
+
+28.04.2015
+
+01.05.2015
+
+§ 8 Abs. 1, lit. f.
+
+aufgehoben
+
+GS 2015.028
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 35.0233
@@ -518,6 +568,16 @@ Erlass
 Erstfassung
 
 GS 35.0233
+
+§ 3 Abs. 1
+
+28.04.2015
+
+01.05.2015
+
+geändert
+
+GS 2015.028
 
 § 3 Abs. 3
 
@@ -548,6 +608,46 @@ GS 36.103
 geändert
 
 GS 36.103
+
+§ 5 Abs. 1
+
+28.04.2015
+
+01.05.2015
+
+geändert
+
+GS 2015.028
+
+§ 5 Abs. 1bis
+
+28.04.2015
+
+01.05.2015
+
+eingefügt
+
+GS 2015.028
+
+§ 8 Abs. 1, lit. a.
+
+28.04.2015
+
+01.05.2015
+
+aufgehoben
+
+GS 2015.028
+
+§ 8 Abs. 1, lit. f.
+
+28.04.2015
+
+01.05.2015
+
+aufgehoben
+
+GS 2015.028
 
 Titel 5
 
