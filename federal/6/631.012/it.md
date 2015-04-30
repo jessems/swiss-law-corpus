@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150401-it-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° aprile 2015)
+del 4 aprile 2007 (Stato 1° maggio 2015)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -742,8 +742,8 @@ nov. 2012 (RU 2012 6799), dell’O del DFF del 9 nov. 2012 (RU 2012 6289), delle
 del 23 giu. 2014 (RU 2014 2071), del 28 lug. 2014 (RU 2014 2397), del 21 ago. 2014
 (RU 2014 2637), del 29 set. 2014 (RU 2014 3125), del 24 ott. 2014 (RU 2014 3681), del
 19 dic. 2014 (RU 2015 21), dell’O del DFF del 19 gen. 2015, in vigore 1° feb. 2015 (RU
-2015 309), della DGD del 22 gen. 2015 (RU 2015 363) e del 27 mar. 2015, in vigore dal
-1° apr. 2015 (RU 2015 995).
+2015 309), della DGD del 22 gen. 2015 (RU 2015 363), del 27 mar. 2015 (RU 2015 995)
+e del 23 apr. 2015, in vigore dal 1° mag. 2015 (RU 2015 1247).
 RS 632.10 all.
 
 11
@@ -1391,13 +1391,13 @@ peso lordo
 
 1.50
 
-5.––
+5.50
 
-5.––
+5.50
 
 6.50
 
-5.––
+5.50
 
 20.—
 20.—
@@ -1629,7 +1629,7 @@ per il foraggiamento
 ––.20
 
 10.—
-9.60
+11.40
 
 10.—
 10.—
