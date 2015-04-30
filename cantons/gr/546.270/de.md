@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/44457/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/44460/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 546.270
 
 Ausführungsbestimmungen zum kantonalen
-Unterstützungsgesetz
-Vom 8. November 2005 (Stand 1. August 2013)
+Unterstützungsgesetz * (ABzUG)
+Vom 8. November 2005 (Stand 1. Mai 2015)
 
 Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung 1) und Art. 18 des kantonalen Unterstützungsgesetzes2)
 von der Regierung erlassen am 8. November 2005
@@ -225,6 +225,18 @@ Ausführungsbestimmungen.
 4
 
 546.270
+Art. 10c *
+Personen mit Kurzaufenthaltsbewilligung
+1
+Personen mit Kurzaufenthaltsbewilligung wird ausschliesslich Nothilfe gemäss Artikel 12 der Bundesverfassung durch die Gemeinde geleistet. Darüber hinaus besteht
+kein Anspruch auf Sozialhilfe.
+2
+Ist die Rückreise aus medizinischer Sicht möglich, beschränkt sich die Nothilfe auf
+die Unterstützung bei der Rückkehr in den Wohnsitz-, Aufenthalts- oder Heimat staat.
+3
+Diese Bestimmung gilt auch für Arbeitssuchende nach Artikel 2 Absatz 1 Anhang I
+zum Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit 1) und Artikel 2 Absatz 1 Anhang K Anlage 1 zum
+Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation2).
 Art. 11
 Kürzung von Unterstützungsleistungen
 1
@@ -251,6 +263,12 @@ Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
 2
 Laufende Unterstützungsfälle sind ab 1. März 2006 nach diesen Ausführungsbestimmungen abzuwickeln.
 
+1)
+2)
+
+SR 0.142.112.681
+SR 0.632.31
+
 5
 
 546.270
@@ -272,6 +290,8 @@ Beschluss
 06.11.2012
 18.06.2013
 18.06.2013
+14.04.2015
+14.04.2015
 
 6
 
@@ -291,6 +311,8 @@ Inkrafttreten
 01.01.2013
 01.08.2013
 01.08.2013
+01.05.2015
+01.05.2015
 
 Element
 Erlass
@@ -308,6 +330,8 @@ Art. 10b Abs. 1
 Art. 3
 Art. 9a Abs. 1
 Art. 9a Abs. 2
+Erlasstitel
+Art. 10c
 
 Änderung
 Erstfassung
@@ -325,15 +349,19 @@ geändert
 totalrevidiert
 geändert
 eingefügt
+geändert
+eingefügt
 
 AGS Fundstelle
--
+2015-016
+2015-016
 
 546.270
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
 Art. 3
 Art. 4 Abs. 1
 Art. 6 Abs. 1, b)
@@ -347,10 +375,12 @@ Art. 10a Abs. 2
 Art. 10b
 Art. 10b
 Art. 10b Abs. 1
+Art. 10c
 Art. 11 Abs. 1, a)
 
 Beschluss
 08.11.2005
+14.04.2015
 06.11.2012
 12.12.2006
 12.12.2006
@@ -364,10 +394,12 @@ Beschluss
 12.12.2006
 11.12.2007
 25.09.2012
+14.04.2015
 12.12.2006
 
 Inkrafttreten
 01.01.2006
+01.05.2015
 01.01.2013
 01.01.2007
 01.01.2007
@@ -381,10 +413,12 @@ Inkrafttreten
 01.01.2007
 01.01.2008
 01.11.2012
+01.05.2015
 01.01.2007
 
 Änderung
 Erstfassung
+geändert
 totalrevidiert
 geändert
 geändert
@@ -398,9 +432,12 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
+eingefügt
 geändert
 
 AGS Fundstelle
+2015-016
+2015-016
 -
 
 7
