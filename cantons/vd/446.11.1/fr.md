@@ -1,385 +1,176 @@
 ---
 jurisdiction: "VD"
 number: "446.11.1"
-title: "RÈGLEMENT de la Commission cantonale et du Fonds cantonal des activités culturelles"
+title: "RÈGLEMENT concernant le Fonds cantonal des activités culturelles"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/105200/fr"
+version: "2015-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/fb0aabec-92d4-46f8-aed1-098a2d2b4b49/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20114"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 28.12.1979, entrée en vigueur le 01.01.1980 - Etat au 01.05.2015 (en vigueur)
-
 RÈGLEMENT
-de la Commission cantonale et du Fonds cantonal des activités culturelles
-(RAC)
 
-446.11.1
+concernant le Fonds cantonal des activités culturelles
 
-du 28 décembre 1979
+(RF-CAC)
+
+du 1 avril 2015
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 19 septembre 1978 sur les activités culturelles A
-vu le préavis du Département de l'instruction publique et des cultes B
+vu la loi du 8 avril 2014 sur la vie culturelle et la création artistique (LVCA)
+
+vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
 
-Chapitre I
-
-Commission des activités culturelles
-
-Art. 1 1
-1
-
-La Commission cantonale des activités culturelles (appelée dans la suite : « la commission ») est composée de onze à
-quinze membres nommés par le Conseil d'Etat conformément aux articles 54 et suivants de la loi du 11 février 1970 sur
-l'organisation du Conseil d'Etat A, sur proposition du département en charge de la culture (appelé dans la suite : « le
-département »).
-2
-Ses membres sont choisis dans les milieux intéressés à la vie culturelle. Ils doivent être domiciliés dans le canton de Vaud.
-3
-Pour faire son choix, le département peut consulter les associations groupant des artistes professionnels. Dans la mesure
-du possible, il veille à ce que les différents domaines d'activités culturelles et les différentes régions du canton soient
-représentés dans la commission.
-Art. 2 1
-1
-
-La commission est présidée par le chef du département.
-Le chef du service en charge des affaires culturelles ou son remplaçant en est d'office le vice-président; son service assure
-le secrétariat de la commission.
-3
-Les membres de la commission sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions A.
-2
-
-Art. 3
-1
-
-La commission donne son préavis sur:
-1. les questions ou propositions que le Conseil d'Etat ou le département lui soumettent;
-2. les demandes d'aide présentées par les communes ou par des institutions ou des personnes privées lorsque ces aides
-n'ont pas été expressément prévues au budget annuel (art. 33, al. 1 et 35, al. 2 de la loi du 19 septembre 1978,
-désignée dans la suite par: «la loi») A;
-3. les propositions présentées par l'un de ses membres.
-2
-Elle peut proposer au département toutes mesures propres à concourir à l'application des chapitres I, II et III de la loi.
-Art. 4
-1
-
-Pour étudier les questions qui lui sont soumises et pour préparer ses préavis, la commission peut désigner des
-sous-commissions permanentes ou occasionnelles.
-Art. 5 1
-1
-
-La commission constitue des sous-commissions chargées de traiter les requêtes dans les domaines prévus à l'article 2 de la
-loi sur les activités culturelles A.
-2
-Elle constitue particulièrement une sous-commission chargée de faire des propositions d'achats d'oeuvres d'artistes
-vaudois destinées à enrichir le Fonds cantonal des beaux-arts placé sous la responsabilité du Musée cantonal des beaux-arts.
-3
-Cette sous-commission est composée de cinq membres, dont le Chef du service en charge des affaires culturelles ou son
-remplaçant et le directeur du Musée cantonal des beaux-arts.
-Art. 6
-1
-
-La commission est convoquée par le département chaque fois que celui-ci le juge nécessaire ou à la demande de trois de
-ses membres.
-
-446.11.1
-2
-
-R. Commission et Fonds cantonaux des activités culturelles
-
-Elle se réunit au moins deux fois par année.
-
-Art. 7
-1
-
-Le département peut réunir en une séance commune la Commission des activités culturelles et la Commission de la
-formation culturelle lorsqu'il y a lieu d'examiner des questions qui intéressent à la fois ces deux commissions.
-Art. 8
-1
-
-Une fois par année, le département renseigne la commission sur les montants dont le Fonds cantonal des activités
-culturelles peut disposer.
-2
-En même temps, il lui propose un programme annuel pour l'utilisation de ces montants en tenant compte des besoins de la
-population, d'une répartition équitable entre les différents domaines d'activités culturelles et de la nécessité de conserver
-une réserve financière.
-Art. 9
-1
-
-Le président désigne de cas en cas le membre qui doit représenter la commission dans les commissions chargées de
-donner un préavis sur le choix des animations artistiques des bâtiments édifiés ou rénovés par l'Etat (art. 36, al. 3 de la loi
-A
-et art. 7 du règlement concernant l'animation artistique des bâtiments de l'Etat B).
-Art. 10
-1
-
-Les autorités communales peuvent consulter la commission.
-Pour cela, elles s'adressent par écrit au département qui décide si la commission peut être autorisée à donner suite à la
-demande de consultation.
-2
-
-Chapitre II
-
-Fonds des activités culturelles
-
-Art. 11
-1
+###### Art. 1 Buts
 
-Le Fonds cantonal des activités culturelles (appelé dans la suite: «le fonds») est institué pour accorder, conformément à
-l'article 33 de la loi A, des aides pour des activités culturelles qui n'ont pas été expressément prévues au budget annuel.
-Art. 12
-1
+<sup>1</sup> Le Fonds cantonal des activités culturelles (ci-après : le fonds) institué selon l'article 15 LVCA a pour but d'encourager, par des aides financières, des activités menées notamment dans les domaines suivants : musique, littérature, arts du spectacle, arts plastiques, arts visuels, arts appliqués et arts populaires.
 
-Le fonds est alimenté:
-1. par un crédit annuel porté au budget du département;
-2. par des dons et des legs;
-3. par les soldes non utilisés des crédits, alloués en vertu des articles 29 et 36, alinéa 4 de la loi A.
+<sup>2</sup> Les activités encouragées par le présent fonds doivent être à but non lucratif. En outre, sont exclues celles qui relèvent du simple divertissement ou qui poursuivent un but commercial.
 
-Art. 13
-1
+<sup>3</sup> L'aide à l'équipement de lieux culturels, conformément à l'article 9, alinéa 1, lettre i) LVCA, fait l'objet d'un règlement spécifique.
 
-Les aides prélevées sur le fonds peuvent être accordées pour des activités culturelles professionnelles ou non relevant des
-domaines énumérés à l'article 2, alinéa 1 de la loi A.
-Art. 14
-1
+###### Art. 2 Financement
 
-Les demandes d'aide doivent être adressées par écrit au département.
-Elles doivent donner tous renseignements utiles, en précisant de façon détaillée l'activité culturelle qui fait l'objet de la
-requête et être accompagnées d'un budget et d'un plan de financement.
-2
+<sup>1</sup> Le fonds est financé par :
 
-Art. 15
-1
+- a. un crédit annuel inscrit au budget du département en charge de la culture (ci-après : le département) ;
+- b. des dons ou legs conformes à la destination du fonds.
 
-En principe, aucune aide ne peut être demandée pour une activité culturelle qui a déjà eu lieu.
+###### Art. 3 Gestion
 
-Art. 16
-1
+<sup>1</sup> Le fonds figure au bilan de l'Etat. Sa gestion financière est assurée par le département.
 
-Les aides prélevées sur le fonds sont destinées à favoriser aussi bien la création et la production que l'interprétation, la
-présentation, l'édition et la diffusion d'oeuvres culturelles.
-2
-Elles peuvent aussi servir à encourager des actions tendant à susciter l'intérêt de la population pour les activités culturelles
-et à l'inciter à y participer activement.
-Art. 17
-1
+###### Art. 4 Préavis et décision
 
-Ces aides sont accordées selon les modalités définies à l'article 28 de la loi Adans le cadre des possibilités financières de
-l'Etat et en tenant compte du rayonnement de l'activité culturelle entrant en considération ainsi que de l'intérêt qu'elle offre
-pour la population.
-2
-Elles peuvent être soumises à des conditions ou subordonnées au versement de prestations appropriées de la part des
-communes ou des particuliers intéressés ou, le cas échéant, de la Confédération ou d'un des fonds qui dépendent d'elle.
+<sup>1</sup> Les aides accordées en vertu du présent règlement sont décidées par le département, sur préavis de la Commission des activités culturelles (ci-après : la commission).
 
-Culture, encouragement à la culture
+<sup>2</sup> Le département et la commission veillent à répartir les moyens à disposition en tenant compte de la diversité des activités concernées et, dans la mesure du possible, des différentes régions du canton.
 
-446.11.1
+###### Art. 5 Composition de la commission
 
-Art. 18 1
-1
+<sup>1</sup> La commission est formée du chef du service en charge des affaires culturelles (ci-après : le chef de service), et de dix ou douze autres membres désignés par le Conseil d'Etat pour la durée d'une législature. Leur mandat est renouvelable une fois. Lorsqu'un membre est nommé dans le courant d'une législature, celle-ci n'est pas prise en compte dans le calcul de la durée du mandat.
 
-Les aides prélevées sur le fonds sont décidées par le département sur proposition de la commission.
-…
-3
-Dans les cas où l'aide doit être accordée dans un bref délai, sans qu'il soit possible de consulter la commission, l'autorité
-compétente décide et le département renseigne la commission lors de sa prochaine séance.
-2
+<sup>2</sup> Elle est composée de personnes ayant une connaissance avérée des activités concernées et qui sont représentatives, dans la mesure du possible, des différentes régions du canton. Certains de ses membres peuvent être choisis hors du canton.
 
-Art. 19
-1
+###### Art. 6 Fonctionnement de la commission
 
-En règle générale, les aides prélevées sur le fonds ne sont pas renouvelables.
-Lorsque la commission estime qu'il se justifie qu'une aide soit renouvelée, elle peut proposer au département de l'inscrire
-au budget annuel.
-2
+<sup>1</sup> La commission est présidée et convoquée par le chef de service.
 
-Art. 20
-1
+<sup>2</sup> Le chef du département participe à la séance lors de laquelle il est procédé à la répartition des moyens entre les domaines d'activités mentionnés à l'article 1.
 
-Les bénéficiaires doivent rendre compte au département de l'utilisation des aides qu'ils ont reçues.
+<sup>3</sup> Le secrétariat de la commission est assuré par le service en charge des affaires culturelles (ci-après : le service).
 
-Chapitre III
+<sup>4</sup> La commission délibère valablement si six de ses membres, respectivement sept si elle comprend treize membres, sont présents. Ses avis sont pris à la majorité ; en cas d'égalité, la voix du président est prépondérante.
 
-Dispositions d'exécution
+<sup>5</sup> Un membre ne peut assister à la délibération d'un objet qui présente un intérêt spécial pour lui-même ou pour une personne avec laquelle il se trouve dans un rapport étroit de parenté ou d'alliance, d'obligation ou de dépendance. Les récusations sont mentionnées au procès-verbal.
 
-Art. 21
-1
+<sup>6</sup> Les membres sont tenus au secret des délibérations et au devoir de discrétion.
 
-Le Conseil d'Etat tranche les difficultés qui peuvent se présenter dans l'application du présent règlement.
+<sup>7</sup> La commission peut se constituer en sous-commissions, auxquelles elle peut déléguer la compétence de formuler des préavis.
 
-Art. 22
-1
+<sup>8</sup> Le fonctionnement des sous-commissions relève du service.
 
-Le Département de l'instruction publique et des cultes Aest chargé de l'exécution du présent règlement qui entre en vigueur
-le 1er janvier 1980.
+<sup>9</sup> Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions[^1] .
 
-en vigueur
-Etat au 01.05.2015
+###### Art. 7 Formes d'aide
 
-Tableau des modifications ( RAC )
+<sup>1</sup> Une aide octroyée en vertu du présent règlement peut prendre la forme d'une prestation pécuniaire, d'une garantie de déficit, d'une bourse, d'une commande ou d'un achat d'œuvre.
 
-446.11.1
+<sup>2</sup> Sous réserve des alinéas suivants, cette aide a un caractère unique.
 
-Règlement de la Commission cantonale et du Fonds cantonal des
-activités culturelles (RAC)
-du 28.12.1979
+<sup>3</sup> Lorsque la commission l'estime justifié, elle peut proposer au département son renouvellement par voie de convention de durée déterminée.
 
-(RA/FAO 1979 632)
+<sup>4</sup> Elle peut, au terme de la convention, proposer au département de l'inscrire au budget annuel du service.
 
-ev le 01.01.1980
+###### Art. 8 Conditions générales pour l'octroi d'une aide
 
-(RA/FAO 1979 632)
+<sup>1</sup> Le département peut conditionner l'octroi d'une aide à une contribution émanant d'une commune, d'un autre canton, de tiers, de la Confédération ou d'un fonds qui dépend de l'une de ces entités.
 
-Abrogé par règlement du 01.04.2015 concernant le Fonds cantonal des activités culturelles (RSV 446.11.1)
+###### Art. 9 Subvention pour des activités et des manifestations culturelles
 
-446.11.1-01
+<sup>1</sup> Le bénéficiaire d'une subvention doit disposer de la personnalité juridique et avoir son siège dans le canton.
 
-modif. en
-bloc le 07.12.2005
+<sup>2</sup> L'activité ou la manifestation envisagée se déroule dans le canton, à moins qu'il ne s'agisse d'une coopération ou d'un échange culturel au sens de l'article 5, alinéa 1, lettre c) LVCA .
 
-(RA/FAO 20.12.2005)
+###### Art. 10 Aide à l'édition
 
-Art.
-1
+<sup>1</sup> L'auteur de l'œuvre est domicilié dans le canton ; si tel n'est pas le cas, l'auteur ou l'œuvre doit entretenir une relation étroite avec le canton.
 
-Alinéa(s)
-1
+<sup>2</sup> Est exclue une demande d'aide à compte d'auteur.
 
-En vigueur le
+###### Art. 11 Aide à la production, commande et achat d'œuvre
 
-Etat
-Modification
+<sup>1</sup> Le bénéficiaire est domicilié dans le canton ; si tel n'est pas le cas, le bénéficiaire ou l'œuvre doit entretenir une relation étroite avec le canton.
 
-historique
+<sup>2</sup> La commande et l'achat d'une œuvre font l'objet d'une procédure fixée par le service.
 
-2
+###### Art. 12 Bourse
 
-2
+<sup>1</sup> Le bénéficiaire est choisi sur la base d'une mise au concours dont la procédure est fixée par le service.
 
-Modification
+###### Art. 13 Détermination du montant de l'aide
 
-historique
+<sup>1</sup> Le montant de l'aide accordée en vertu du présent fonds est déterminé en tenant compte des moyens financiers à disposition, de la qualité du projet examiné, de son importance pour la vie culturelle de la région concernée, des autres contributions conformément à l'article 8 du présent règlement, ainsi que de son budget.
 
-Modification
+###### Art. 14 Critères de choix
 
-historique
+<sup>1</sup> Pour formuler ses préavis, la commission tient compte notamment des critères suivants :
 
-5
+- a. qualité et caractère innovant du projet ;
+- b. réalisme du budget ;
+- c. importance pour le développement des activités culturelles d'une région ou de la démarche artistique d'une personne ;
+- d. accessibilité du public.
 
-ev le 01.01.2006
+###### Art. 15 Présentation et examen de la demande[^2]
 
-(RA/FAO 20.12.2005)
+<sup>1</sup> Le requérant qui sollicite une aide au sens des articles 9, 10 et 11 du présent règlement doit présenter sa demande au service au moins trois mois avant le début du projet concerné. Le département peut fixer un délai particulier pour certains types d'aide. À titre exceptionnel, il peut décider de traiter une demande dans un plus bref délai. Dans ce cas, il décide et renseigne la commission lors de sa prochaine séance.
 
-18
+<sup>2</sup> La demande doit contenir au moins les éléments suivants :
 
-1
+- a. le statut juridique du requérant et le curriculum vitae des intervenants ;
+- b. la désignation précise du projet envisagé, le lieu et la date de son déroulement ;
+- c. le cas échéant, des garanties concernant le respect des dispositions légales en matière de protection sociale (LAVS, LPP, etc.) ;
+- d. le budget détaillé du projet indiquant les dépenses prévues et les recettes escomptées, ainsi que les autres sources de financement espérées ou confirmées ;
+- e. les comptes de l'exercice précédent ;
+- f. toute autre information utile à l'examen du projet.
 
-Modification
+<sup>3</sup> La commission examine la demande sur dossier.
 
-historique
+###### Art. 16 Versement
 
-18
+<sup>1</sup> L'aide octroyée est versée lorsque la réalisation du projet est garantie. Le département peut décider d'un versement en plusieurs tranches. Dans ce cas, il en informe le bénéficiaire.
 
-2
+<sup>2</sup> Le versement d'une garantie de déficit est décidé par le département sur présentation des comptes définitifs du projet concerné.
 
-Abrogation
+###### Art. 17 Devoir d'information et vérification[^3]
 
-historique
+<sup>1</sup> À la demande du département, le bénéficiaire d'une aide donne toutes les informations utiles sur l'état d'avancement du projet, le cas échéant, sur le respect des dispositions légales en matière de protection sociale et sur l'utilisation du montant de l'aide.
 
-446.11.1-99
-Art.
+<sup>2</sup> Le bénéficiaire doit également permettre au service et aux membres de la commission de vérifier la mise en œuvre et la réalisation du projet concerné.
 
-acte
-abrogé le 01.04.2015
-Alinéa(s)
+###### Art. 18 Rétrocession
 
-(RA/FAO 28.04.2015)
+<sup>1</sup> Le département peut demander la rétrocession en tout ou en partie de l'aide versée lorsque dans l'un des cas suivants :
 
-En vigueur le
+- a. le projet pour lequel elle a été octroyée n'est pas réalisé ou ne l'est que partiellement ;
+- b. une ou plusieurs des dispositions de la LVCA ou du présent règlement ne sont pas respectées ;
+- c. une condition ou une charge n'est pas respectée.
 
-ev le 01.05.2015
+###### Art. 19 Abrogation
 
-Etat
+<sup>1</sup> Le règlement du 28 décembre 1979 de la Commission cantonale et du Fonds cantonal des activités culturelles est abrogé.
 
-(RA/FAO 28.04.2015)
+###### Art. 20 Entrée en vigueur
 
-446.11.1
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2015.
 
-Tableau des commentaires (RAC)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement de la Commission cantonale et du Fonds cantonal des activités
-culturelles (RAC)
-du 28.12.1979
-
-Préambule
-Comm. A : Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-Comm. B : Actuellement Département des institutions et de la sécurité
-
-Art. 1
-
-lien vers article
-
-Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (RSV 172.115)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5)
-
-Art. 3
-
-lien vers article
-
-Comm. A : Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Art. 5
-
-lien vers article
-
-Comm. A : Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-Comm. B : Règlement du 28.12.1979 concernant l’animation artistique des bâtiments de l’Etat ( RSV
-442.31.1)
-
-Art. 11
-
-lien vers article
-
-Comm. A : Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Art. 12
-
-lien vers article
-
-Comm. A : Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Art. 13
-
-lien vers article
-
-Comm. A : Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Art. 17
-
-lien vers article
-
-Comm. A : Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Art. 22
-
-lien vers article
-
-Comm. A : Actuellement Département des institutions et de la sécurité
+[^1]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^2]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 1 c; entrée en vigueur au 01.09.2015)
+[^3]: Historique: Modif. 1 du 26.08.2015 (Modification Al. 1; entrée en vigueur au 01.09.2015)
+[^4]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
+[^5]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^6]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
