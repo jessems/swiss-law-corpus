@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.15"
 title: "Gesetz über das Universitätsspital Zürich"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/813.15-075.html"
+version: "2015-05-01"
+source: "https://zh.odat.ch/cc/813.15-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23396"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -149,7 +149,7 @@ Die Erwirtschaftung und die Verwendung von ärztlichen Zusatzhonoraren richten s
 
 ###### § 15 Berufliche Vorsorge
 
-<sup>1</sup> Das Personal untersteht der kantonalen Pensionskassengesetzgebung und wird bei der Versicherungskasse für das Staatspersonal (BVK)[^8] versichert.
+<sup>1</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^8]
 
 <sup>2</sup> Die Assistenz- und Oberärzte sowie die Assistenten und Oberassistenten werden in der Regel bei der Vorsorgestiftung Verband Schweizerischer Assistenz- und Oberärzte (VSAO) versichert.
 
@@ -262,7 +262,7 @@ Das geltende Recht wird wie folgt geändert:
 [^5]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 [^6]: Fassung gemäss G vom 14. Januar 2008 (OS 63, 199; ABl 2007, 1609). In Kraft seit 1. Januar 2008.
 [^7]: LS 813.14.
-[^8]: LS 177.201.
+[^8]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
 [^9]: LS 611.
 [^10]: LS 175.2.
 [^11]: LS 813.13.
