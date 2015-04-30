@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20131201-it-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20150501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,12 +13,13 @@ format: "pdf"
 Ordinanza del DEFR
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 21 aprile 2011 (Stato 1° dicembre 2013)
+del 21 aprile 2011 (Stato 1° maggio 2015)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visto l’articolo 14 dell’ordinanza del 28 settembre 20072 sulla protezione
 dei giovani lavoratori,
 ordina:
+
 Art. 1
 
 Esenzione dall’obbligo di richiedere un’autorizzazione
@@ -397,7 +398,7 @@ b.
 
 operatrice socioassistenziale AFC/operatore socioassistenziale AFC;
 
-c.8 ...
+c.8 …
 d.
 
 assistente di studio medico AFC;
@@ -429,14 +430,27 @@ Introdotta dal n. I dell’O del DEFR del 3 feb. 2012, in vigore dal 1° apr. 20
 5
 
 822.115.4
-Art. 11
+Art. 1110
 
 Tutela dei lavoratori
 
 Costruzione di binari
 
-Per l’occupazione di persone che seguono la formazione professionale di base di
-costruttrice di binari AFC/costruttore di binari AFC (campo professionale Costruzione delle vie di traffico) si applicano le seguenti disposizioni:
+1 Le disposizioni si applicano alle seguenti formazioni professionali di base:
+
+a.
+
+costruttrice di binari AFC/costruttore di binari AFC (campo professionale
+Costruzione delle vie di traffico);
+
+b.
+
+addetta alla costruzione di binari CFP/addetto alla costruzione di binari CFP
+(campo professionale Costruzione delle vie di traffico).
+
+2 Per l’occupazione notturna di persone in formazione si applicano le seguenti dispo-
+
+sizioni:
 a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
@@ -451,9 +465,9 @@ e al massimo 60 notti all’anno;
 
 c.
 
-una settimana di lavoro notturno deve essere seguita da almeno una settimana di lavoro diurno.
+una settimana con lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
 
-Art. 11a10
+Art. 11a11
 
 Elettricità di rete
 
@@ -480,16 +494,26 @@ una settimana di lavoro notturno deve essere seguita da almeno una settimana sen
 
 elettricista per reti di distribuzione AFC nell’orientamento catenarie si applicano le
 seguenti disposizioni:
+a.
 
 10
+11
 
 6
-
-a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
 lavorare al massimo quattro notti alla settimana, al massimo 15 notti in due
 mesi e al massimo 40 notti all’anno;
+
+Nuovo testo giusta il n. I dell’O del DEFR del 20 mar. 2015, in vigore dal
+1° mag. 2015 (RU 2015 1087).
+Introdotto dal n. I dell’O del DEFR del 29 ott. 2013, in vigore dal 1° dic. 2013
+(RU 2013 3859).
+
+Deroghe al divieto del lavoro notturno e domenicale
+durante la formazione professionale di base. O del DEFR
+
+822.115.4
 
 b.
 
@@ -501,15 +525,50 @@ c.
 
 una settimana di lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
 
-Introdotto dal n. I dell’O del DEFR del 29 ott. 2013, in vigore dal 1° dic. 2013
-(RU 2013 3859).
+Art. 11b12
 
-Deroghe al divieto del lavoro notturno e domenicale
-durante la formazione professionale di base. O del DEFR
+Trasporti pubblici
+
+1 Le disposizioni si applicano alle seguenti formazioni professionali di base:
+
+a.
+
+agente dei trasporti pubblici AFC;
+
+b.
+
+impiegata di commercio AFC/impiegato di commercio AFC (formazione di
+base e formazione estesa) nel ramo di formazione e d’esame trasporti pubblici nell’ambito della consulenza e delle vendite.
+
+2 Le persone in formazione di cui al capoverso 1 lettera a sono autorizzate a lavorare
+
+di notte a partire dai 16 anni compiuti entro i seguenti limiti:
+a.
+
+al massimo due notti al mese a partire dalle 04.30 e al massimo otto notti
+all’anno a partire dalle 04.30; e
+
+b.
+
+al massimo quattro notti al mese e al massimo 32 notti all’anno, di cui al
+massimo tre notti al mese fino alle 24.00 e al massimo una notte al mese fino
+alle 02.00.
+
+3 Le persone in formazione di cui al capoverso 1 sono autorizzate a lavorare di
+domenica o in giorni festivi equiparati alla domenica entro i seguenti limiti:
+
+a.
+
+a partire dai 16 anni compiuti: al massimo quattro domeniche o giorni festivi
+all’anno;
+
+b.
+
+a partire dai 17 anni compiuti: al massimo due domeniche o giorni festivi al
+mese e al massimo 12 domeniche o giorni festivi all’anno, ma al massimo
+due giorni festivi all’anno che non cadono di domenica.
 
 Art. 12
-
-822.115.4
 
 Tecnica di palcoscenico
 
@@ -517,6 +576,9 @@ Tecnica di palcoscenico
 
 base di operatrice di palcoscenico AFC/operatore di palcoscenico AFC si applicano
 le seguenti disposizioni:
+
+12
+
 a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
@@ -529,7 +591,15 @@ le persone in formazione a partire dai 17 anni compiuti sono autorizzate a
 lavorare al massimo cinque notti alla settimana e al massimo 30 notti
 all’anno;
 
+Introdotto dal n. I dell’O del DEFR del 20 mar. 2015, in vigore dal 1° mag. 2015
+(RU 2015 1087).
+
+7
+
+822.115.4
 c.
+
+Tutela dei lavoratori
 
 una settimana di lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
 
@@ -550,7 +620,7 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DEFR del 29 maggio 200811 sulle deroghe al divieto del lavoro
+L’ordinanza del DEFR del 29 maggio 200813 sulle deroghe al divieto del lavoro
 notturno e domenicale durante la formazione professionale di base è abrogata.
 Art. 14
 
@@ -558,14 +628,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-11
-
-[RU 2008 2473, 2009 1613, 2010 533 1507]
-
-7
-
-822.115.4
+13
 
 8
 
-Tutela dei lavoratori
+[RU 2008 2473, 2009 1613, 2010 533 1507]
