@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.010"
 title: "Règlement d'exécution des lois sur la police du commerce et sur les établissements publics"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/59208/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/59209/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11206"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'exécution des lois sur la police du commerce et sur les
 
 Etat au
 er
-1 janvier 2015
+1 mai 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du commerce (LPCom), du 18 février 20141),
@@ -704,18 +704,21 @@ activités prévues, qui ne peut être maitrisé par des moyens raisonnables.
 941.010
 Redevance
 
-Art. 44 1La redevance due par le titulaire d'une autorisation de manifestation
+Art. 446) 1La redevance due par le titulaire d'une autorisation de manifestation
 publique qui se tient à l’intérieur d’un bâtiment ou d’une tente est:
-a) de 50 francs par jour pour les manifestations de taille A;
-b) de 100 francs par jour pour les manifestations de taille B;
-c) de 200 francs par jour pour les manifestations de taille C;
-d) de 500 francs par jour dans les autres cas.
+a) de 50 francs par jour pour les manifestations de taille A et B;
+b) de 200 francs par jour pour les manifestations de taille C;
+c) de 500 francs par jour dans les autres cas.
 2
+
+Aucune redevance n'est due par le titulaire d'une autorisation de manifestation
+publique qui se déroule dans un établissement public soumis à redevance.
+3
 
 La redevance due par le titulaire d'une autorisation de manifestation publique
 qui se déroule entièrement ou partiellement à l’extérieur est de 50 francs par
 jour et par commerce ou point de vente.
-3
+4
 
 La redevance doit être payée avant la délivrance de l'autorisation.
 
@@ -770,25 +773,27 @@ détail.
 Protection de la
 jeunesse
 
-Art. 496) 1Le requérant d'une autorisation de débit de boissons alcooliques
+Art. 497) 1Le requérant d'une autorisation de débit de boissons alcooliques
 dans une manifestation publique doit fournir un concept de protection de la
 jeunesse.
 2
 
 Le concept indique notamment:
 
-a) les mesures prises pour assurer le respect de la législation en ce qui
-concerne la vente de boissons alcooliques aux mineurs;
-
 6)
+7)
 
 10
 
 er
 
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015
+er
 Teneur selon A du 16 février 2015 (FO 2015 N° 7) avec effet rétroactif au 1 janvier 2015
 
 941.010
+a) les mesures prises pour assurer le respect de la législation en ce qui
+concerne la vente de boissons alcooliques aux mineurs;
 b) les mesures prises pour la promotion des boissons sans alcool auprès des
 jeunes;
 c) d'éventuelles restrictions de vente de boissons alcooliques durant une
@@ -830,18 +835,18 @@ Redevance pour
 manifestations
 publiques
 
-Art. 52 1La redevance due par le titulaire d'une autorisation de débit de
+Art. 528) 1La redevance due par le titulaire d'une autorisation de débit de
 boissons alcooliques dans une manifestation publique qui se tient à l’intérieur
 d’un bâtiment ou d’une tente est:
-a) de 80 francs pour les manifestations de taille A;
-b) de 150 francs pour les manifestations de taille B;
-c) de 400 francs pour les manifestations de taille C;
-d) de 600 francs pour dans les autres cas.
+a) de 80 francs par jour pour les manifestations de taille A et B;
+b) de 300 francs par jour pour les manifestations de taille C;
+c) de 600 francs par jour dans les autres cas.
 2
 
 La redevance due par le titulaire d'une autorisation de débit de boissons
 alcooliques dans une manifestation publique qui se déroule entièrement ou
-partiellement à l’extérieur est de 80 francs par jour et par point de vente.
+partiellement à l’extérieur est de 40 francs par jour et par commerce ou point
+de vente.
 3
 
 La redevance est réduite de moitié si l'autorisation ne porte que sur le débit de
@@ -855,6 +860,15 @@ boissons alcooliques.
 
 La redevance doit être payée avant la délivrance de l'autorisation.
 
+8)
+
+er
+
+Teneur selon A du 13 mai 2015 (FO 2015 N° 20) avec effet rétroactif au 1 mai 2015
+
+11
+
+941.010
 Redevance pour
 autorisation
 temporaire
@@ -865,10 +879,6 @@ point de vente.
 2
 
 Elle est de 40 francs par jour et par point de vente si l’autorisation ne
-
-11
-
-941.010
 concerne que les boissons fermentées.
 3
 
@@ -937,16 +947,16 @@ Les tombolas doivent être conformes aux règles suivantes:
 a) le 10% au moins des billets doit être gagnant;
 b) la vente, le tirage et la délivrance des lots ont lieu exclusivement durant la
 réunion récréative à l'occasion de laquelle la tombola est organisée.
+12
+
+941.010
 Organisateurs de
 loteries
-
-12
 
 Art. 60 L'autorisation d'organiser une loterie n'est accordée à des entités de
 droit privé que si elles revêtent la forme d'association à but non lucratif ou de
 fondation à but non lucratif.
 
-941.010
 Exploitation de la
 loterie
 
@@ -1019,6 +1029,10 @@ concept d'autocontrôle et les bonnes pratiques de travail.
 
 Les directives de travail doivent être rédigées de manière à être comprises
 par les employés du titulaire de l'autorisation.
+
+13
+
+941.010
 5
 
 Le service peut:
@@ -1026,9 +1040,6 @@ Le service peut:
 a) convoquer la personne responsable et son éventuel suppléant pour
 s'assurer qu'ils maîtrisent le concept d'autocontrôle et les bonnes pratiques
 de travail;
-13
-
-941.010
 b) requérir que les directives de travail lui soient remises dans une traduction
 française si elles sont rédigées dans une autre langue.
 
@@ -1099,13 +1110,14 @@ Si le vendeur est une personne morale, la personne qui exerce le commerce
 professionnel d'occasions ou l'achat de métaux précieux doit vérifier que la
 personne physique qui établit la transaction dispose des pouvoirs nécessaires.
 
+14
+
+941.010
 CHAPITRE 10
 Solariums et activités esthétiques à risque
 Solarium:
 informations
 requises
-
-14
 
 Art. 71
 
@@ -1114,8 +1126,6 @@ Art. 71
 L'annonce d'exploitation de solarium indique:
 
 a) le nom et l'adresse de l'exploitant;
-
-941.010
 b) le lieu de l'exploitation;
 c) le nombre d'appareils.
 2
@@ -1174,6 +1184,9 @@ d'exploitation
 Art. 76 1Le permis d'exploitation octroyé selon l'article 53 LEP est provisoire;
 il est remplacé par un permis définitif lorsque la conformité de l'immeuble au
 sens de l'article 15 LEP a été établie.
+15
+
+941.010
 2
 
 S'il apparaît que l'immeuble au bénéfice d'un permis provisoire ne remplit pas
@@ -1183,9 +1196,6 @@ propriétaire pour procéder à la mise en conformité.
 
 A l'échéance du délai, le permis provisoire est caduc. Si la mise en conformité
 a été effectuée, il est remplacé par un permis définitif.
-15
-
-941.010
 Procédure
 provisoire pour les
 prolongations
@@ -1250,29 +1260,25 @@ Abrogations
 
 Art. 81 Sont abrogés:
 a) le règlement d'exécution de la loi sur la police du commerce, du 4 novembre
-19927);
+19929);
 b) le règlement d'exécution de la loi sur les établissements publics (RLEP), du
-28 juin 19938);
-c) le règlement concernant les loteries et le commerce professionnel des
-valeurs à lots, du 14 août 20029);
-d) l’arrêté d'exécution de la loi sur les collectes, du 4 novembre 199210);
-7)
-
-RLN XVI 539
-FO 1993 N° 50
+28 juin 199310);
 9)
-FO 2002 N° 61
 10)
-RLN XVI 547
-8)
 
 16
 
+RLN XVI 539
+FO 1993 N° 50
+
 941.010
+c) le règlement concernant les loteries et le commerce professionnel des
+valeurs à lots, du 14 août 200211);
+d) l’arrêté d'exécution de la loi sur les collectes, du 4 novembre 199212);
 e) l’arrêté désignant les autorités compétentes en matière de commerce
-itinérant, du 8 janvier 200311);
+itinérant, du 8 janvier 200313);
 f) le règlement concernant l'obtention du certificat neuchâtelois de capacité
-pour chef-fe d'établissement, du 25 octobre 199512).
+pour chef-fe d'établissement, du 25 octobre 199514).
 Entrée en vigueur
 
 Art. 82 1Le règlement entre en vigueur le 1er janvier 2015, à l'exception de
@@ -1283,9 +1289,13 @@ Il est publié dans la Feuille officielle et inséré au Recueil de la législat
 neuchâteloise.
 
 11)
-12)
 
+FO 2002 N° 61
+RLN XVI 547
+13)
 FO 2003 N° 4
+14)
 FO 1995 N° 83
+12)
 
 17
