@@ -1,48 +1,47 @@
 ---
 jurisdiction: "ZH"
 number: "177.10"
-title: "Gesetz über das Arbeitsverhältnis des Staatspersonals"
+title: "Personalgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124411/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/124418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22345"
 format: "pdf"
 ---
 
-Personalgesetz
+Personalgesetz (PG)
 
 177.10
 
-Gesetz
-über das Arbeitsverhältnis des Staatspersonals
-(Personalgesetz)
+Personalgesetz (PG)17
 (vom 27. September 1998)1
 I. Allgemeine Bestimmungen
 A. Geltungsbereich
-§ 1. 1 Diesem Gesetz untersteht das Personal des Staates und Allgemeines
+§ 1.17 1 Diesem Gesetz untersteht das Personal des Kantons17 und Allgemeines
 seiner unselbstständigen Anstalten.
-2 Für die Lehrkräfte an Seminaren, Mittelschulen und Berufsschulen gilt das Gesetz, soweit nicht besondere Bestimmungen bestehen.
-3 Die Mitglieder des Regierungsrates, des Obergerichts, des Verwaltungsgerichts und des Sozialversicherungsgerichts sowie die Ombudsperson sind dem Gesetz nicht unterstellt.15
+2 Für die Lehrpersonen an Mittelschulen und Berufsfachschulen
+gilt das Gesetz, soweit nicht besondere Bestimmungen bestehen.
+3 Die Mitglieder des Regierungsrates, des Obergerichts, des Verwaltungsgerichts und des Sozialversicherungsgerichts sowie die Ombudsperson sind dem Gesetz nicht unterstellt. Vorbehalten bleiben die Bestimmungen über die berufliche Vorsorge.
 § 2. Der Regierungsrat kann durch Verordnung die Mitglieder Behörden
 von Verwaltungs- und Gerichtsbehörden im Nebenamt sowie Perso- im Nebenamt
 nen mit weiteren nebenamtlichen Aufgaben diesem Gesetz unterstellen.
 
 B. Begriffe
 § 3. Angestellte sind Personen, die unbefristet oder befristet mit Angestellte
-einem vollen oder teilweisen Pensum im Staatsdienst stehen, eingeschlossen die gemäss Verfassung oder Gesetz vom Volk auf Amtsdauer
-gewählten Mitarbeiterinnen und Mitarbeiter.
+einem vollen oder teilweisen Pensum im Dienst des Kantons17 stehen,
+eingeschlossen die gemäss Verfassung oder Gesetz vom Volk auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter.
 § 4. 1 Anstellungsbehörde ist die gemäss § 12 als für die Anstel- Anstellungslung zuständig bezeichnete Instanz, soweit nicht die Volkswahl vorge- und Aufsichtsbehörde
 sehen ist.
 2 Aufsichtsbehörden sind der Regierungsrat und die Vorsteherinnen und Vorsteher seiner Direktionen, die Staatsschreiberin oder der
 Staatsschreiber, das Obergericht, das Verwaltungsgericht, das Sozialversicherungsgericht, die Ombudsperson, die Bezirksräte und die Bezirksgerichte sowie die weiteren für die Anstellung zuständigen Instanzen.15
 
-1. 1. 11 - 71
+1. 7. 15 - 89
 
 1
 
 177.10
 
-Personalgesetz
+Personalgesetz (PG)
 
 C. Personalpolitik
 Grundsätze und
@@ -52,11 +51,11 @@ Personalpolitik
 § 5. 1 Der Regierungsrat bestimmt nach folgenden Grundsätzen
 die Personalpolitik:
 a. sie orientiert sich am Leistungsauftrag der Verwaltung und der
-Rechtspflege, an den Bedürfnissen des Staatspersonals, am Ziel der
+Rechtspflege, an den Bedürfnissen des Personals17, am Ziel der
 Bürgernähe sowie an den Möglichkeiten des Finanzhaushaltes und
-strebt ein sozialpartnerschaftliches Verhältnis zwischen Staat und
-Personal an,
-b. sie will dem Staat geeignete Mitarbeiterinnen und Mitarbeiter
+strebt ein sozialpartnerschaftliches Verhältnis zwischen Kanton17
+und Personal an,
+b. sie will dem Kanton17 geeignete Mitarbeiterinnen und Mitarbeiter
 gewinnen und erhalten, die qualitätsorientiert, verantwortungsbewusst und kooperativ handeln,
 c. sie nutzt und entwickelt das Potential der Mitarbeiterinnen und
 Mitarbeiter, indem sie diese entsprechend ihren Eignungen und
@@ -81,9 +80,24 @@ Gericht abgeschlossen.
 
 2
 
-Personalgesetz
+Personalgesetz (PG)
 
 177.10
+
+E. Berufliche Vorsorge16
+§ 6 a.16 1 Der Kanton versichert sein Personal sowie die Mitglie- Grundsätze
+der des Regierungsrates, des Obergerichts, des Verwaltungsgerichts
+und des Sozialversicherungsgerichts sowie die Ombudsperson gegen
+die wirtschaftlichen Folgen von Alter, Invalidität und Tod bei der BVK
+Personalvorsorge des Kantons Zürich.
+2 Der Regierungsrat kann für bestimmte Kategorien des Personals
+in einer Verordnung regeln, dass sie bei einer anderen Vorsorgeeinrichtung versichert werden.
+§ 6 b.16 Der Kanton finanziert:
+Leistungen
+a. mindestens drei Fünftel der Spar- und Risikobeiträge sowie der des Kantons
+Kosten für einen Überbrückungszuschuss,
+b. mindestens fünf Siebtel allfälliger Sanierungsbeiträge,
+c. die Ergänzung des Sparguthabens bei einer Entlassung altershalber.
 
 II. Arbeitsverhältnis
 A. Art der Anstellung, Stellenplan
@@ -98,37 +112,46 @@ bezeichnen die Instanzen, welche die Stellenpläne festlegen.
 
 B. Begründung
 § 9. Offene Stellen sind in der Regel öffentlich auszuschreiben.
+19
 
 Ausschreibung
 
-§ 10. 1 Bei der Bewerbung für eine Anstellung sind die Ausweise Bewerbung
-über die berufliche Ausbildung und die bisherige Tätigkeit vorzulegen.
-2 Die Anstellungsbehörde kann weitere Erfordernisse aufstellen.
-Sie kann zusätzliche Informationen einholen, eine Eignungsabklärung
-anordnen und, sofern die Stelle dies erfordert, die Anstellung vom
-Ergebnis einer vertrauensärztlichen Untersuchung abhängig machen.
-§ 11. 1 Voraussetzung für eine Anstellung ist insbesondere die Vorausfachliche und persönliche Eignung der Bewerberin oder des Bewer- setzungen
-der Anstellung
-bers.
-2 Für die Ausübung hoheitlicher Funktionen ist in der Regel das
-Schweizer Bürgerrecht erforderlich. Der Regierungsrat bezeichnet
-diese Funktionen.
-§ 12. 1 Das Arbeitsverhältnis wird durch Verfügung begründet.
-Entstehung
-2 Es kann in besondern Fällen mit öffentlichrechtlichem Vertrag des Arbeitsverhältnisses
-begründet werden. Dieser kann hinsichtlich des Lohnes, der Arbeitszeit, der Ferien sowie der Beendigung des Arbeitsverhältnisses von
-diesem Gesetz abweichen.
-3 Der Regierungsrat bezeichnet die Anstellungsbehörde, soweit sich
-diese nicht aus der Verfassung oder besondern gesetzlichen Bestimmungen ergibt. Er bezeichnet ferner die Fälle, in denen ein Vertrag
-zulässig ist, und regelt das Verfahren der Anstellung.
+1
 
-1. 1. 11 - 71
+§ 10.
+Bei der Bewerbung für eine Anstellung sind die Aus- Bewerbung
+weise über die berufliche Ausbildung und die bisherige Tätigkeit vorzulegen.
+2 Die Anstellungsbehörde kann weitere Erfordernisse aufstellen
+und zusätzliche Personendaten einholen, soweit dies für die Beurteilung der Eignung, der Leistung und des Verhaltens erforderlich ist.
+3 Der Regierungsrat regelt die Einzelheiten.
+
+1. 7. 15 - 89
 
 3
 
 177.10
 
-Personalgesetz
+Personalgesetz (PG)
+
+Voraussetzungen
+der Anstellung
+
+§ 11. 1 Voraussetzung für eine Anstellung ist insbesondere die
+fachliche und persönliche Eignung der Bewerberin oder des Bewerbers.
+2 Für die Ausübung hoheitlicher Funktionen ist in der Regel das
+Schweizer Bürgerrecht erforderlich. Der Regierungsrat bezeichnet
+diese Funktionen.
+
+Entstehung
+des Arbeitsverhältnisses
+
+§ 12. 1 Das Arbeitsverhältnis wird durch Verfügung begründet.
+2 Es kann in besondern Fällen mit öffentlichrechtlichem Vertrag
+begründet werden. Dieser kann hinsichtlich des Lohnes, der Arbeitszeit, der Ferien sowie der Beendigung des Arbeitsverhältnisses von
+diesem Gesetz abweichen.
+3 Der Regierungsrat bezeichnet die Anstellungsbehörde, soweit sich
+diese nicht aus der Verfassung oder besondern gesetzlichen Bestimmungen ergibt. Er bezeichnet ferner die Fälle, in denen ein Vertrag
+zulässig ist, und regelt das Verfahren der Anstellung.
 
 C. Dauer
 Dauer
@@ -154,10 +177,15 @@ sieben Tage.
 3 Bei einer effektiven Verkürzung der Probezeit infolge Krankheit,
 Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht wird die Probezeit entsprechend verlängert.
 
-Wahl auf
-Amtsdauer
+4
 
-§ 15. 1 In Bezug auf Begründung und Dauer des Arbeitsverhältnisses bleiben die Bestimmungen über die Wahl auf Amtsdauer vorbehalten für
+Personalgesetz (PG)
+
+177.10
+
+§ 15. 1 In Bezug auf Begründung und Dauer des Arbeitsverhält- Wahl auf
+nisses bleiben die Bestimmungen über die Wahl auf Amtsdauer vor- Amtsdauer
+behalten für
 a. die gemäss Verfassung oder Gesetz vom Volk gewählten Angestellten,
 b. die dem Gesetz unterstellten Mitglieder von Behörden im Nebenamt sowie Personen mit weiteren nebenamtlichen Aufgaben.
 2 Die Nichtwiederwahl ist nur aus einem sachlich zureichenden
@@ -165,27 +193,27 @@ Grund zulässig und muss begründet werden, sofern nicht das Volk oder
 der Kantonsrat Wahlorgan sind.
 
 D. Beendigung
-Beendigungsgründe
-
-§ 16. Das Arbeitsverhältnis endet durch
-a. Kündigung,
-b. Ablauf einer befristeten Anstellung,
-c. Auflösung in gegenseitigem Einvernehmen,
-4
-
-Personalgesetz
-
+a.
+b.
+c.
 d.
 e.
 f.
 g.
 h.
+i.
+j.
 
-177.10
-
-Auflösung aus wichtigen Gründen,
-Entlassung invaliditätshalber,
-Altersrücktritt, Entlassung altershalber,
+§ 16.17 Das Arbeitsverhältnis endet durch:
+Beendigungsgründe
+Kündigung,
+Ablauf einer befristeten Anstellung,
+fristlose Auflösung aus wichtigen Gründen gemäss § 22,
+Auflösung in gegenseitigem Einvernehmen gemäss § 23,
+Entlassung invaliditätshalber gemäss § 24,
+Altersrücktritt gemäss § 24 a,
+Entlassung altershalber gemäss § 24 b,
+Erreichen der Altersgrenze gemäss § 24 c,
 Tod,
 Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der
 Amtsdauer sowie Entlassung auf eigenes Gesuch bei gewählten
@@ -203,36 +231,45 @@ d. ab dem 10. Dienstjahr sechs Monate.
 ab dem 3. Dienstjahr sechs Monate. Der Regierungsrat bezeichnet die
 entsprechenden Funktionen.
 3 Vorbehalten bleibt im Einzelfall die Abkürzung oder Verlängerung der Kündigungsfrist im gegenseitigen Einvernehmen.
-4 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats beendet werden. Der Regierungsrat bezeichnet die Arbeitsverhältnisse, für
-welche abweichende Endtermine gelten.
-§ 18. 1 Die Kündigung wird durch die Anstellungsbehörde schrift- Kündigungslich mitgeteilt. Innerhalb von 30 Tagen kann die oder der Angestellte schutz
-eine Begründung verlangen, andernfalls wird das Recht auf Anfech- 1. Verfahren
-Voraustung verwirkt. In der Kündigung ist auf den Begründungsanspruch und und
-setzungen der
-10
-die Verwirkungsfolge hinzuweisen.
-Kündigung,
-2 Die Kündigung durch den Staat darf nicht missbräuchlich nach Entschädigung
-den Bestimmungen des Obligationenrechts7 sein und setzt einen sachlich zureichenden Grund voraus.
-3 Erweist sich die Kündigung als missbräuchlich oder sachlich nicht
-gerechtfertigt, und wird der oder die Angestellte nicht wiedereingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des
-Obligationenrechts7 über die missbräuchliche Kündigung. Die Ausrichtung einer Abfindung nach § 26 bleibt vorbehalten.
-§ 19.10 1 Bevor die Anstellungsbehörde eine Kündigung aufgrund 2. Kündigung im
-mangelnder Leistung oder unbefriedigenden Verhaltens ausspricht, Zusammenhang
-der Leistung
-räumt sie der oder dem Angestellten eine angemessene Bewährungs- mit
-oder mit dem
-frist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann Verhalten
-ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren Zweck
-nicht erfüllen kann.
-1. 1. 11 - 71
+
+1. 7. 15 - 89
 
 5
 
 177.10
 
-Personalgesetz
+Personalgesetz (PG)
 
+4 Das Arbeitsverhältnis kann jeweils auf Ende eines Monats beendet werden. Der Regierungsrat bezeichnet die Arbeitsverhältnisse, für
+welche abweichende Endtermine gelten.
+
+Kündigungsschutz
+1. Verfahren
+und Voraussetzungen der
+Kündigung,
+Entschädigung
+
+§ 18. 1 Die Kündigung wird durch die Anstellungsbehörde schriftlich mitgeteilt. Innerhalb von 30 Tagen kann die oder der Angestellte
+eine Begründung verlangen, andernfalls wird das Recht auf Anfechtung verwirkt. In der Kündigung ist auf den Begründungsanspruch und
+die Verwirkungsfolge hinzuweisen.10
+2 Die Kündigung durch den Kanton17 darf nicht missbräuchlich
+nach den Bestimmungen des Obligationenrechts7 sein und setzt einen
+sachlich zureichenden Grund voraus.
+3 Erweist sich die Kündigung als missbräuchlich oder sachlich nicht
+gerechtfertigt, und wird der oder die Angestellte nicht wiedereingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des
+Obligationenrechts7 über die missbräuchliche Kündigung. Die Ausrichtung einer Abfindung nach § 26 bleibt vorbehalten.
+
+2. Kündigung im
+Zusammenhang
+mit der Leistung
+oder mit dem
+Verhalten
+
+§ 19.10 1 Bevor die Anstellungsbehörde eine Kündigung aufgrund
+mangelnder Leistung oder unbefriedigenden Verhaltens ausspricht,
+räumt sie der oder dem Angestellten eine angemessene Bewährungsfrist von längstens sechs Monaten ein. Von einer Bewährungsfrist kann
+ausnahmsweise abgesehen werden, wenn feststeht, dass sie ihren Zweck
+nicht erfüllen kann.
 2 Vorwürfe, die zu einer Kündigung Anlass geben, müssen durch
 eine Mitarbeiterbeurteilung oder durch ein gleichwertiges Verfahren
 belegt werden.
@@ -260,6 +297,13 @@ Gründen
 
 § 22. 1 Das Arbeitsverhältnis kann aus wichtigen Gründen beidseitig ohne Einhaltung von Fristen jederzeit aufgelöst werden. Die
 Auflösung erfolgt schriftlich und mit Begründung.
+
+6
+
+Personalgesetz (PG)
+
+177.10
+
 2 Als wichtiger Grund gilt jeder Umstand, bei dessen Vorhandensein nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses
 nicht zumutbar ist.
 3 Bei vom Volk gewählten Angestellten ist die Aufsichtsbehörde
@@ -268,60 +312,96 @@ zuständig.
 nach den Bestimmungen des Obligationenrechts7. Eine Abfindung nach
 § 26 bleibt vorbehalten.
 
-Beendigung im
-gegenseitigen
+§ 23. 1 Das Arbeitsverhältnis kann in gegenseitigem Einverneh- Auflösung in
+men abweichend von den Bestimmungen dieses Gesetzes aufgelöst gegenseitigem
 Einvernehmen
-
-§ 23. 1 Das Arbeitsverhältnis kann im gegenseitigen Einvernehmen abweichend von den Bestimmungen dieses Gesetzes beendet werden.
+werden.17
 2 Eine Abfindung kann bis zum Höchstbetrag gemäss § 26 ausgerichtet werden.
+§ 24.17 1 Angestellte, die durch die zuständige Vorsorgeeinrich- Entlassung
+invaliditätstung invalid erklärt werden, werden invaliditätshalber entlassen.
+halber
+2 Besteht aufgrund des Invaliditätsgrades Anspruch auf eine Vollrente der Vorsorgeeinrichtung, erfolgt eine vollständige Entlassung
+invaliditätshalber. Andernfalls erfolgt eine teilweise Entlassung entsprechend dem Invaliditätsgrad.
+3 Die vorsorgerechtlichen Leistungen richten sich nach dem Reglement der Vorsorgeeinrichtung.
+§ 24 a.16 1 Angestellte können ab dem vollendeten 60. Altersjahr Altersrücktritt
+den Altersrücktritt erklären. Damit verbundene vorsorgerechtliche
+Leistungen richten sich nach dem Reglement der Vorsorgeeinrichtung.
+2 Der Altersrücktritt ist unter Einhaltung der Kündigungsfristen
+und der Kündigungstermine zu erklären.
+§ 24 b.16 1 Angestellte werden unter folgenden Voraussetzungen Entlassung
+altershalber
+altershalber entlassen:
+a. Die Voraussetzungen gemäss § 18 Abs. 2 sind erfüllt.
+b. Die Probezeit ist abgelaufen.
+c. Das Arbeitsverhältnis endet ohne Berücksichtigung einer allfälligen
+Anstellungsverlängerung nach Vollendung des 58. Altersjahres oder
+im Falle einer betrieblichen Restrukturierung nach Vollendung des
+55. Altersjahres.
+d. Die Entlassung ist nicht auf ein Verschulden der oder des Angestellten zurückzuführen.
+e. Den Angestellten kann keine zumutbare Stelle angeboten oder vermittelt werden.
+2 Die Fristen und Termine gemäss § 17 gelten sinngemäss.
+1. 7. 15 - 89
 
-Entlassung
-wegen Invalidität und altershalber, Altersrücktritt
+7
 
-§ 24.11 1 Der Regierungsrat regelt:
-a. das Verfahren bei Entlassung invaliditäts- und altershalber,
-b. den Zeitpunkt der Entlassung altershalber und des Altersrücktritts.
-2 Die Leistungen bei Invalidität, bei der Entlassung altershalber
-sowie beim Altersrücktritt richten sich nach den Bestimmungen der
-Vorsorgeeinrichtung für das Staatspersonal5.
+177.10
+
+Personalgesetz (PG)
+
+3 Eine Entlassung altershalber kann nur einmal erfolgen. Sie ist in
+zwei Schritten möglich.
+4 Die mit der Entlassung altershalber verbundenen vorsorgerechtlichen Leistungen richten sich nach dem Reglement der Vorsorgeeinrichtung.
+5 Die Auflösung des Arbeitsverhältnisses in gegenseitigem Einvernehmen sowie die Nichtwiederwahl von Personen, die durch die
+Stimmberechtigten oder den Kantonsrat gewählt sind, werden unter
+den Voraussetzungen von Abs. 1 lit. b–e der Entlassung altershalber
+gleichgestellt.
+
+Erreichen der
+Altersgrenze
+
+§ 24 c.16 1 Das Arbeitsverhältnis endet am Ende des Monats, in
+welchem Angestellte das 65. Altersjahr vollenden. Bei Professorinnen
+und Professoren der Universität, Dozierenden der Fachhochschule
+sowie Lehrpersonen der Mittelschulen und Berufsfachschulen endet
+das Arbeitsverhältnis am Ende des Semesters, bei Lehrpersonen der
+Volksschule am Ende des Schuljahres.
+2 In Ausnahmefällen kann nach Erreichen der Altersgrenze eine
+befristete Wiederanstellung vereinbart werden.
 
 Angestellte
 auf Amtsdauer
 
 § 25. 1 Das Arbeitsverhältnis der auf Amtsdauer gewählten Angestellten endigt mit dem Tag des Ablaufs der Amtsdauer.
-
-6
-
-Personalgesetz
-
-177.10
-
 2 Die Angestellten können auf ihr Gesuch hin auch während der
 Amtsdauer mit einer Frist von sechs Monaten auf das Ende eines
 Monats entlassen werden, wenn dadurch nicht wesentliche Interessen
-des Staates beeinträchtigt werden. Die Wahl- oder Aufsichtsbehörde
+des Kantons17 beeinträchtigt werden. Die Wahl- oder Aufsichtsbehörde
 kann dem Entlassungsgesuch auf eine kürzere Frist entsprechen.
-3 Die §§ 22 und 24 gelten auch für Angestellte auf Amtsdauer.
+3 §§ 22, 24, 24 a und 24 b Abs. 3 gelten auch für Angestellte auf
+Amtsdauer.17
 
-§ 26.10 1 Angestellte mit wenigstens fünf Dienstjahren, deren Ar- Abfindung
-beitsverhältnis auf Veranlassung des Staates und ohne ihr Verschulden
-aufgelöst wird, haben Anspruch auf eine Abfindung, sofern sie mindestens 35-jährig sind. Angestellten mit Unterstützungspflichten kann
+Abfindung
+
+§ 26.10 1 Angestellte mit wenigstens fünf Dienstjahren, deren Arbeitsverhältnis auf Veranlassung des Kantons17 und ohne ihr Verschulden aufgelöst wird, haben Anspruch auf eine Abfindung, sofern sie mindestens 35-jährig sind. Angestellten mit Unterstützungspflichten kann
 bei drohender Notlage eine Abfindung bereits vor dieser Altersgrenze
 oder bei weniger als fünf Dienstjahren ausbezahlt werden.
-2 Erfolgt die Auflösung, weil die Stelle aufgehoben wird, ist den
-Angestellten nach Möglichkeit eine andere zumutbare Stelle anzubieten.
-3 Kein Anspruch auf Abfindung besteht bei Beendigung des Arbeitsverhältnisses wegen Kündigung des oder der Angestellten, wegen
-Ablauf der Amtsdauer mit Verzicht auf Wiederwahl, bei Entlassung
-gewählter Angestellter auf eigenes Gesuch, bei Altersrücktritt sowie
-bei Beendigung gemäss § 16 lit. b, d, e und g.
+2 Erfolgt die Auflösung, weil die Stelle aufgehoben wird, ist den Angestellten nach Möglichkeit eine andere zumutbare Stelle anzubieten.
+3 Kein Anspruch auf Abfindung besteht bei Beendigung des Arbeitsverhältnisses wegen Kündigung durch die Angestellte oder den Angestellten, wegen Ablauf der Amtsdauer, bei Entlassung gewählter
+Angestellter auf eigenes Gesuch sowie bei Beendigung des Arbeitsverhältnisses nach dem 65. Altersjahr und gemäss § 16 lit. b, c, e, f, h
+und i.17
+8
+
+Personalgesetz (PG)
+
+177.10
+
 4 Der Regierungsrat regelt die Festsetzung der Abfindung und
 bestimmt einen nach dem Alter abgestuften Rahmen als Richtlinie.
 Die Abfindung beträgt höchstens fünfzehn Monatslöhne.
 5 Die Abfindung wird nach den Umständen des Einzelfalles festgelegt. Angemessen berücksichtigt werden insbesondere die persönlichen Verhältnisse und die Arbeitsmarktchancen, die Dienstzeit und
 der Kündigungsgrund. Angestellten, die während der Abfindungsdauer
 neues Einkommen erzielen, wird die Abfindung angemessen gekürzt.
-Der Regierungsrat regelt die Grundsätze für die Kürzung. Leistungen
-der Vorsorgeeinrichtung für das Staatspersonal11 beginnen nach Ablauf der Abfindungsdauer.
+Der Regierungsrat regelt die Grundsätze für die Kürzung.17
 6 An Stelle einer Abfindung kann auf Verlangen der oder des
 Angestellten eine Verlängerung des Anstellungsverhältnisses für die
 Abfindungsdauer vereinbart werden. Die Angestellten sind vorbehältlich anders lautender Vereinbarung freigestellt. Bei Antritt einer neuen
@@ -331,27 +411,30 @@ Abfindung gemäss Abs. 5 ausgerichtet.
 verfügende Stelle über das Einkommen während der Abfindungsdauer.
 Die verfügende Stelle fordert Abfindungen, die sich als ungerechtfertigt erweisen, zurück.
 
-1. 1. 11 - 71
-
-7
-
-177.10
-Sozialplan
-
-Personalgesetz
-
-§ 27. Kommt es infolge von Stellenabbau zu Kündigungen, legen
+§ 27. Kommt es infolge von Stellenabbau zu Kündigungen, legen Sozialplan
 der Regierungsrat oder das zuständige oberste kantonale Gericht
 unter Beizug der Personalverbände einen Sozialplan fest. Dieser regelt
-die Leistungen des Staates, wobei sie sich nach § 26 ausrichten. Er
+die Leistungen des Kantons17, wobei sie sich nach § 26 ausrichten. Er
 kann auch zusätzliche oder Leistungen anderer Art vorsehen.
 
 E. Versetzung, vorsorgliche Massnahmen und Verweis
-Versetzung
-
-§ 28. Die Anstellungs- oder Aufsichtsbehörde kann Angestellte,
+§ 28. 1 Die Anstellungs- oder Aufsichtsbehörde kann Angestellte, Versetzung
 wenn es der Dienst oder der wirtschaftliche Personaleinsatz erfordern,
 unter Beibehaltung des bisherigen Lohnes für die Dauer der Kündigungsfrist sowie im Rahmen der Zumutbarkeit versetzen.
+2 Eine Versetzung ist zumutbar, wenn:16
+a. die neue Stelle den Fähigkeiten und der bisherigen Tätigkeit der
+oder des Angestellten angemessen Rechnung trägt und
+b. ein längerer Arbeitsweg und eine Herabsetzung des Bruttogehalts
+aufgrund der persönlichen Verhältnisse der oder des Angestellten
+vertretbar sind.
+
+1. 7. 15 - 89
+
+9
+
+177.10
+
+Personalgesetz (PG)
 
 Vorsorgliche
 Massnahmen
@@ -380,96 +463,110 @@ F. Rechtsschutz
 Anhörungsrecht
 
 § 31. 1 Die Angestellten sind vor Erlass einer sie belastenden Verfügung anzuhören.
-
-8
-
-Personalgesetz
-
-177.10
-
 2 Von der vorgängigen Anhörung kann abgesehen werden, wenn
 ein sofortiger Entscheid im öffentlichen Interesse notwendig ist. Die
 Anhörung ist sobald wie möglich nachzuholen.
 
-§ 32. 1 Der Staat schützt seine Angestellten vor ungerechtfertig- Schutz vor ungerechtfertigten
-ten Angriffen und Ansprüchen.
+Schutz vor ungerechtfertigten
 Angriffen,
-2 Der Regierungsrat regelt die volle oder teilweise Übernahme der
 Kostenersatz
+
+§ 32. 1 Der Kanton17 schützt seine Angestellten vor ungerechtfertigten Angriffen und Ansprüchen.
+2 Der Regierungsrat regelt die volle oder teilweise Übernahme der
 Kosten für den Rechtsschutz der Angestellten, wenn diese im Zusammenhang mit der Ausübung ihres Dienstes auf dem Rechtsweg belangt
 werden, oder wenn sich zur Wahrung ihrer Rechte gegenüber Dritten
 die Beschreitung des Rechtswegs als notwendig erweist.
-§ 33. Soweit dieses Gesetz nichts Abweichendes regelt, richtet Weiterzug
-sich der Weiterzug von personalrechtlichen Entscheidungen durch das personalrechtlicher
-Staatspersonal nach dem Verwaltungsrechtspflegegesetz4.
+
+Weiterzug
+personalrechtlicher
 Entscheidungen
-G. Datenschutz
-§ 34. 1 Der Staat bearbeitet nur Personendaten seiner Angestell- Bearbeiten von
-ten, die für das Arbeitsverhältnis notwendig und geeignet sind. Zu Personendaten
-Angestelleinem andern Zweck dürfen Personendaten ohne Zustimmung der der
-ten
-betroffenen Person nicht bearbeitet werden.
-2 Die Personendaten müssen richtig und, soweit es der Zweck des
-Bearbeitens verlangt, vollständig sein. Sie sind nach Möglichkeit bei
-der betroffenen Person zu beschaffen.
-3 Personendaten dürfen im Hinblick auf die Besetzung einer Stelle
-beschafft werden, soweit sie für die Beurteilung der Eignung, der Leistung und des Verhaltens für das Anstellungsverhältnis notwendig und
-geeignet sind. Diese Daten sind bei Nichtanstellung zurückzugeben
-oder zu vernichten, wenn die betroffene Person der weiteren Aufbewahrung nicht zustimmt.
-§ 35. 1 Personendaten der Angestellten dürfen bekannt gegeben Bekanntgabe
-von Personenwerden
-daten
-a. wenn eine gesetzliche Grundlage es erlaubt, oder wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der Empfänger
-notwendig ist,
-b. wenn die betroffene Person im Einzelfall eingewilligt hat,
-c. für Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke im Sinne der Bestimmungen über den Datenschutz3.
-2 Nach dem Austritt von Angestellten aus dem Staatsdienst ist die
-Bekanntgabe ihrer Personendaten nur nach Abs. 1 lit. a und b zulässig.
 
-1. 1. 11 - 71
+§ 33. Soweit dieses Gesetz nichts Abweichendes regelt, richtet
+sich der Weiterzug von personalrechtlichen Entscheidungen durch das
+Personal17 nach dem Verwaltungsrechtspflegegesetz4.
 
-9
+10
+
+Personalgesetz (PG)
 
 177.10
 
-Personalgesetz
-
-Aufbewahrung
-nach Austritt
-aus dem Staatsdienst
-
-§ 36. Nach dem Austritt von Angestellten aus dem Staatsdienst
-bewahren die zuständigen Stellen die notwendigen Personendaten
-gemäss den gesetzlichen Bestimmungen während der festgelegten
-Dauer auf. Danach werden sie vorbehältlich der Bestimmungen über
-die Archivierung vernichtet.
-
-Rechte der
-Angestellten
-1. Grundsatz
-
-§ 37. Die Angestellten haben das Recht auf
-a. Einsicht in die sie betreffenden Personendaten,
-b. Berichtigung oder Vernichtung unrichtiger Personendaten,
-c. Anbringung eines Vermerks, wenn weder die Richtigkeit noch die
-Unrichtigkeit von Personendaten bewiesen werden kann,
-d. Sperrung der Bekanntgabe ihrer Daten an private Personen und
-Organisationen.
-
-2. Einschränkungen
-
-§ 38. Die Einsicht in Personendaten kann zur Wahrung überwiegender öffentlicher oder schützenswerter privater Interessen verweigert oder eingeschränkt werden. Eine Verweigerung oder Einschränkung ist zu begründen. In diesen Fällen ist der wesentliche Inhalt der
-oder dem Angestellten bekannt zu geben.
+G. Datenschutz und Datenbearbeitung19
+§ 34.19 1 Der Kanton bearbeitet Personendaten, soweit es für die Grundsätze
+Begründung, Durchführung und Beendigung eines Arbeitsverhältnisses notwendig ist.
+2 Personendaten sind nach Möglichkeit bei der betroffenen Person
+zu beschaffen.
+3 Das Personaldossier enthält alle im Zusammenhang mit dem
+Arbeitsverhältnis bedeutsamen Informationen.
+§ 35.19 1 Die für das Personalwesen zuständige Direktion des Re- Personalgierungsrates (Direktion) betreibt ein zentrales Personalmanagement- managementund Lohnund Lohnadministrationssystem.
+administrations2 Weitere Institutionen können sich am Personalmanagement- und system
+Lohnadministrationssystem beteiligen. Die Direktion schliesst mit den
+Beteiligten die entsprechenden Vereinbarungen ab.
+3 Der Regierungsrat erlässt Bestimmungen über das Personalmanagement- und Lohnadministrationssystem. Er regelt insbesondere
+a. die Organisation und den Betrieb,
+b. die Zugriffsrechte,
+c. die Kategorien der gespeicherten Daten,
+d. die Massnahmen der Datensicherheit.
+§ 36.19 1 Die obersten kantonalen Gerichte und, im Einverneh- Dezentrale
+men mit der Direktion, die Direktionen des Regierungsrates können Personalmanagementdezentrale Personalmanagementsysteme betreiben.
+systeme
+2 Die obersten kantonalen Gerichte und die Direktionen erlassen
+Bestimmungen über ihre Personalmanagementsysteme. Sie regeln insbesondere
+a. die Zugriffsrechte,
+b. die Kategorien der gespeicherten Daten,
+c. die Massnahmen der Datensicherheit.
+§§ 37 und 38.20
 
 III. Rechte und Pflichten der Angestellten
 A. Rechte
-Schutz der
-Persönlichkeit
+§ 39. 1 Der Kanton17 achtet die Persönlichkeit der Angestellten Schutz der
+und schützt sie. Er nimmt auf deren Gesundheit gebührend Rücksicht. Persönlichkeit
+1. 7. 15 - 89
 
-§ 39. 1 Der Staat achtet die Persönlichkeit der Angestellten und
-schützt sie. Er nimmt auf deren Gesundheit gebührend Rücksicht.
+11
+
+177.10
+
+Personalgesetz (PG)
+
 2 Er trifft die zum Schutz von Leben, Gesundheit und persönlicher
 Integrität seiner Angestellten erforderlichen Massnahmen.
+
+Case
+Management
+1. Grundsatz
+
+§ 39 a.18 1 Der Kanton kann gesundheitlich beeinträchtigten Angestellten im Rahmen seiner Fürsorgepflicht ein Case Management
+anbieten.
+2 Ziele des Case Management sind die rasche Rückkehr an den bisherigen oder einen neuen Arbeitsplatz und die Verhinderung einer
+ganzen oder teilweisen Invalidität.
+
+2. Voraussetzungen
+
+§ 39 b.18 Ein Case Management wird insbesondere dann geprüft,
+wenn die oder der Angestellte
+a. voraussichtlich länger ganz oder teilweise arbeitsunfähig ist oder
+b. wegen Krankheit oder Unfall voraussichtlich über längere Zeit
+vermindert leistungsfähig ist.
+
+3. Teilnahme
+und Mitwirkung
+
+§ 39 c.18 1 Im Rahmen der Treuepflicht sind die betroffenen Angestellten zur Teilnahme und Mitwirkung am Case Management verpflichtet.
+2 Die unbegründete Verweigerung der Teilnahme oder Mitwirkung
+kann bei der Festsetzung der Lohnfortzahlung berücksichtigt werden.
+
+4. Case Manager
+
+§ 39 d.18 1 Für das Case Management wird ein fachlich unabhängiger Case Manager eingesetzt.
+2 Der Case Manager bearbeitet Personendaten der oder des betroffenen Angestellten, soweit es für die Durchführung des Case Management notwendig ist.
+3 Er untersteht dem Amtsgeheimnis.
+4 Er gibt der Arbeitgeberseite keine Personendaten aus dem Case
+Management bekannt, ausser wenn
+a. die oder der betroffene Angestellte ausdrücklich eingewilligt hat
+oder
+b. es für arbeitsplatzbezogene Massnahmen der Wiedereingliederung
+notwendig ist.
 
 Lohn
 
@@ -477,15 +574,16 @@ Lohn
 2 Die Stellen werden entsprechend ihren Anforderungen in Funktionsgruppen eingereiht, denen Lohnrahmen zugeordnet werden. Der
 Lohn berücksichtigt die Leistung und die Erfahrung.
 3 Der Regierungsrat setzt ferner die Löhne, Taggelder und Vergütungen für Personen fest, die nach § 2 diesem Gesetz unterstellt sind.
+
+12
+
+Personalgesetz (PG)
+
+177.10
+
 4 Die Löhne und weiteren Vergütungen können unter Beachtung
 der Kündigungsfristen für das Personal gemäss § 17 jederzeit auf dem
 Verordnungsweg geändert werden.
-
-10
-
-Personalgesetz
-
-177.10
 
 § 41. 1 Der Regierungsrat regelt den Anspruch auf Teuerungs- Teuerungszulagen und
 zulagen. Diese werden in den Grundlohn eingebaut und versichert.
@@ -519,17 +617,18 @@ Arbeitszeugnis
 2 Die Angestellten können jederzeit ein Zeugnis verlangen, das
 über die Art und die Dauer des Arbeitsverhältnisses sowie über ihre
 Leistungen und ihr Verhalten Auskunft gibt.
-3 Auf besonderes Verlangen der Angestellten hat sich das Zeugnis
-auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
-beschränken.
 
-1. 1. 11 - 71
+1. 7. 15 - 89
 
-11
+13
 
 177.10
 
-Personalgesetz
+Personalgesetz (PG)
+
+3 Auf besonderes Verlangen der Angestellten hat sich das Zeugnis
+auf Angaben über die Art und Dauer des Arbeitsverhältnisses zu
+beschränken.
 
 Mitsprache
 1. Personalverbände
@@ -570,20 +669,18 @@ stehen oder stehen könnten, für sich oder für andere annehmen oder
 sich versprechen lassen.
 2 Ausgenommen sind Höflichkeitsgeschenke von geringem Wert.
 
-Amtsgeheimnis
+14
 
-§ 51. 1 Die Angestellten sind zur Verschwiegenheit über dienstliche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein
+Personalgesetz (PG)
+
+177.10
+
+§ 51. 1 Die Angestellten sind zur Verschwiegenheit über dienst- Amtsgeheimnis
+liche Angelegenheiten verpflichtet, soweit an der Geheimhaltung ein
 überwiegendes öffentliches oder privates Interesse gemäss § 23 des
 Gesetzes über die Information und den Datenschutz3 besteht oder
 wenn eine besondere Vorschrift dies vorsieht.12
 2 Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
-
-12
-
-Personalgesetz
-
-177.10
-
 § 52. 1 Der Regierungsrat regelt die Arbeitszeit, deren Einteilung Arbeitszeit
 und die Ruhetage.
 2 Die Angestellten können auch ausserhalb der ordentlichen Dienstzeit und über die vereinbarte Arbeitszeit hinaus in Anspruch genommen werden, wenn es der Dienst erfordert und soweit es zumutbar ist.
@@ -600,24 +697,30 @@ wollen, melden dies der vorgesetzten Stelle. Eine Bewilligung ist erfor- Ämter
 derlich, sofern vereinbarte Arbeitszeit beansprucht wird. Vorbehalten
 bleiben Ämter mit Amtszwang.
 2 Die Bewilligung kann mit Auflagen zur Kompensation beanspruchter Arbeitszeit und zur Abgabe von Nebeneinnahmen verbunden werden.
-§ 55. Die Angestellten können in begründeten Fällen verpflichtet Vertrauenswerden, sich einer vertrauensärztlichen Untersuchung zu unterziehen. ärztliche
-
+§ 55. 1 Die Angestellten können in begründeten Fällen verpflich- Vertrauenstet werden, sich einer vertrauensärztlichen Untersuchung zu unter- ärztliche
 Untersuchung
+ziehen.
+2 Begründet sind namentlich Untersuchungen:16
+a. zur Prüfung einer Berufsinvalidität,
+b. aus dienstrechtlichen Gründen.
+3 Mit der Durchführung einer vertrauensärztlichen Untersuchung
+aus dienstrechtlichen Gründen kann die zuständige Vorsorgeeinrichtung oder eine andere Stelle schriftlich beauftragt werden.16
 
-IV. Schlussbestimmungen
-§ 56. 1 Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3, Vollzug
-17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an
-höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.14
-2 Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
+1. 7. 15 - 89
 
-1. 1. 11 - 71
-
-13
+15
 
 177.10
 
-Personalgesetz
+Personalgesetz (PG)
 
+IV. Schlussbestimmungen
+Vollzug
+
+§ 56. 1 Der Regierungsrat erlässt gemäss §§ 2, 11 Abs. 2, 12 Abs. 3,
+17 Abs. 2, 26 Abs. 4, 40, 41, 47 Abs. 2 sowie 48 Abs. 1 und 2 Personalverordnungen für die Verwaltung und für die Angehörigen der Kantonspolizei, sowie für die Lehrpersonen an den Mittelschulen, an
+höheren Fachschulen und an den Berufsfachschulen. Diese Verordnungen bedürfen der Genehmigung des Kantonsrates.14
+2 Der Regierungsrat erlässt die weiteren Verordnungen zum Vollzug des Gesetzes.
 3 Die vom Regierungsrat erlassenen Verordnungen gelten auch für
 das Personal der Rechtspflege, soweit die obersten kantonalen Gerichte nicht in von ihnen gemeinsam erlassenen Verordnungen für ihr
 Personal ergänzende oder abweichende Regelungen treffen. Die Genehmigungspflicht richtet sich nach Abs. 1. Der Regierungsrat und die
@@ -645,28 +748,23 @@ zum Ablauf der Amtsdauer für die Beendigung des Arbeitsverhältnisses das alte 
 
 § 58. Die nachstehenden Gesetze werden wie folgt geändert: . . .8
 
-Inkrafttreten
+16
 
-§ 59. Dieses Gesetz untersteht der Volksabstimmung.
-Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt2.
+Personalgesetz (PG)
+
+177.10
+
+§ 59. 1 Dieses Gesetz untersteht der Volksabstimmung.
+Inkrafttreten
+2 Ein Inkrafttreten dieses Gesetzes setzt die Annahme der Verfassungsbestimmungen über die Änderung des Personalrechts in der Volksabstimmung voraus. Der Regierungsrat bestimmt den Zeitpunkt2.
 
 1
 
 OS 54, 752.
 In Kraft seit 1. Juli 1999 (OS 55, 62).
 3 LS 170.4.
-2
-
-14
-
-Personalgesetz
-
-177.10
-
-4
-
-LS 175.2.
-LS 177.21.
+4 LS 175.2.
+5 LS 177.21.
 6 SR 151.1.
 7 SR 220.
 8 Text siehe OS 54, 765.
@@ -687,8 +785,20 @@ In Kraft seit 17. August 2009 (OS 64, 389).
 15 Fassung gemäss G über die Anpassung der kantonalen Behördenorganisation
 und des kantonalen Prozessrechts in Zivil- und Strafsachen an die neuen Prozessgesetze des Bundes vom 10. Mai 2010 (OS 65, 520, 572; ABl 2009, 1489).
 In Kraft seit 1. Januar 2011.
-5
+16 Eingefügt durch G über die Nachführung des Personalrechts im Hinblick auf
+die Verselbstständigung der Versicherungskasse für das Staatspersonal vom
+20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
+17 Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf
+die Verselbstständigung der Versicherungskasse für das Staatspersonal vom
+20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
+18 Eingefügt durch G vom 20. Oktober 2014 (OS 70, 89; ABl 2014-02-14). In
+Kraft seit 1. Mai 2015.
+19 Fassung gemäss G vom 20. Oktober 2014 (OS 70, 89; ABl 2014-02-14). In
+Kraft seit 1. Mai 2015.
+20 Aufgehoben durch G vom 20. Oktober 2014 (OS 70, 89; ABl 2014-02-14). In
+Kraft seit 1. Mai 2015.
+2
 
-1. 1. 11 - 71
+1. 7. 15 - 89
 
-15
+17
