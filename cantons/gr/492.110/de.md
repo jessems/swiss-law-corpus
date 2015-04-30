@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "492.110"
 title: "Sprachenverordnung des Kantons Graubünden"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/51374/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/51377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 492.110
 
 Sprachenverordnung des Kantons Graubünden (SpV)
-Vom 11. Dezember 2007 (Stand 1. August 2014)
+Vom 11. Dezember 2007 (Stand 1. Mai 2015)
 
 Gestützt auf Art. 45 der Kantonsverfassung1)
 von der Regierung erlassen am 11. Dezember 2007
@@ -337,10 +337,38 @@ Der Erlass und die Änderung von Bestimmungen des kommunalen Rechts, welche
 einen Wechsel der kommunalen Amts- oder Schulsprache zum Gegenstand haben,
 sind der Regierung zur Genehmigung zu unterbreiten.
 2
-Im Rahmen des Genehmigungsverfahrens prüft die Regierung, ob die Vorgaben
-des übergeordneten Rechts, insbesondere die pflichtgemässe Durchführung der
-Volksabstimmung gemäss Artikel 24 Absatz 2 des Sprachengesetzes1), eingehalten
-worden sind.
+Im Rahmen des Genehmigungsverfahrens prüft die Regierung, ob die Vorgaben des
+übergeordneten Rechts, insbesondere die pflichtgemässe Durchführung der Volksabstimmung gemäss Artikel 24 Absatz 2 des Sprachengesetzes1), eingehalten worden
+sind.
+Art. 19a *
+Datenerhebung
+1
+Auf Antrag von Gemeinden, welche bei der letzten Datenerhebung den Schwellenwert gemäss Artikel 16 Absatz 2 des Sprachengesetzes2) um bis zu 10 Prozentpunkte
+über- beziehungsweise unterschritten oder denjenigen von Artikel 16 Absatz 3 des
+Sprachengesetzes um bis zu 10 Prozentpunkte überschritten haben, nimmt der
+Kanton entsprechende Datenerhebungen im Sinne einer Vollerhebung analog Artikel 16 Absatz 4 des Sprachengesetzes vor.
+
+1)
+2)
+
+BR 492.100
+BR 492.100
+
+7
+
+492.110
+2
+
+In Gemeinden, die aus Fusionen ein- und/oder mehrsprachiger Gemeinden mit
+deutschsprachigen Gemeinden entstanden sind, sind die Daten innerhalb der Perimeter der ehemaligen Gemeinden gesondert zu erheben. Eine Datenerhebung kann nur
+erfolgen, wenn sämtliche ehemaligen Gemeinden innerhalb der gemäss Absatz 1
+festgelegten Bandbreiten liegen.
+3
+Die Kosten für die Durchführung der Datenerhebungen tragen der Kanton und die
+antragstellende Gemeinde je zur Hälfte.
+4
+Datenerhebungen gemäss Absatz 1 können frühestens nach Ablauf von zehn Jahren
+wiederholt werden.
 
 5. Schlussbestimmungen
 Art. 20
@@ -348,14 +376,6 @@ Aufhebung bisherigen Rechts
 1
 Die Weisungen der Regierung betreffend die Übersetzung von amtlichen Texten in
 die italienische und romanische Sprache vom 21. Januar 1991 werden aufgehoben.
-
-1)
-
-BR 492.100
-
-7
-
-492.110
 Art. 21
 
 Übergangsbestimmungen
@@ -373,7 +393,7 @@ stichprobenweisen Strukturerhebung erfassten Daten für die Zuordnung einer
 Gemeinde zu einem Sprachgebiet nicht aus, sorgt der Kanton in den betreffenden
 Gemeinden für ergänzende Erhebungen.
 2
-Vorbehalten bleibt der Erlass von kantonalen Regelungen im Rahmen der definitiven Umsetzung des neuen Bundesgesetzes über die eidgenössische Volkszählung1).
+Vorbehalten bleibt der Erlass von kantonalen Regelungen im Rahmen der definitiven Umsetzung des neuen Bundesgesetzes über die eidgenössische Volkszählung 1).
 Art. 23
 In-Kraft-Treten
 1
@@ -393,27 +413,31 @@ Beschluss
 22.12.2009
 22.12.2009
 14.01.2014
+24.03.2015
 
 Inkrafttreten
 01.01.2008
 01.01.2010
 01.01.2010
 01.08.2014
+01.05.2015
 
 Element
 Erlass
 Art. 5 Abs. 1, e)
 Art. 6
 Art. 16 Abs. 1
+Art. 19a
 
 Änderung
 Erstfassung
 geändert
 totalrevidiert
 geändert
+eingefügt
 
 AGS Fundstelle
--
+2015-015
 
 9
 
@@ -425,6 +449,7 @@ Erlass
 Art. 5 Abs. 1, e)
 Art. 6
 Art. 16 Abs. 1
+Art. 19a
 
 10
 
@@ -433,18 +458,21 @@ Beschluss
 22.12.2009
 22.12.2009
 14.01.2014
+24.03.2015
 
 Inkrafttreten
 01.01.2008
 01.01.2010
 01.01.2010
 01.08.2014
+01.05.2015
 
 Änderung
 Erstfassung
 geändert
 totalrevidiert
 geändert
+eingefügt
 
 AGS Fundstelle
--
+2015-015
