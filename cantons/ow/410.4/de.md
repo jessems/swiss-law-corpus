@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.4"
 title: "Interkantonale Vereinbarung über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/67410/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/67411/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13140"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Interkantonale Vereinbarung
 über die Anerkennung von
 Ausbildungsabschlüssen
-vom 18. Februar 1993 (Stand 1. September 2014)
+vom 18. Februar 1993 (Stand 1. Mai 2015)
 Die Schweizerische Konferenz der kantonalen Erziehungsdirektoren (Erziehungsdirektorenkonferenz) und die Schweizerischen Konferenz der
 kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz),
 im Einvernehmen mit der Konferenz der kantonalen Sozialdirektoren, *
@@ -128,7 +128,8 @@ ihr die Genehmigung des Anerkennungsreglements.
 3
 
 Das Anerkennungsreglement, bzw. dessen Genehmigung, bedarf der
-Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der zuständigen Anerkennungsbehörde.
+Zustimmung von zwei Dritteln der stimmberechtigten Mitglieder der
+zuständigen Anerkennungsbehörde.
 Art. 7
 
 Anerkennungsvoraussetzungen
@@ -197,7 +198,8 @@ Rechtsschutz
 
 1
 
-Über die Anfechtung von Reglementen und Entscheiden der Aner-kennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage 1) hin das Bundesgericht gemäss Art. 120 des Bundesgerichtsgesetzes2).
+Über die Anfechtung von Reglementen und Entscheiden der Aner-kennungsbehörden durch einen Kanton und über andere Streitigkeiten zwischen den Kantonen entscheidet auf Klage 1) hin das Bundesgericht
+gemäss Art. 120 des Bundesgerichtsgesetzes 2).
 2
 
 Gegen Entscheide der Anerkennungsbehörden kann von betroffenen
@@ -255,8 +257,7 @@ Liste über Lehrpersonen ohne Unterrichtsberechtigung
 1
 
 Die EDK führt eine Liste über Lehrpersonen, denen im Rahmen eines
-kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die
-Personendaten gemäss Abs. 2 dem Generalsekretariat der EDK nach
+kantonalen Entscheides die Unterrichtsberechtigung oder die Berufsausübungsbewilligung entzogen wurde. Die Kantone sind verpflichtet, die Personendaten gemäss Abs. 2 dem Generalsekretariat der EDK nach
 Rechtskraft des entsprechenden Entscheides mitzuteilen.
 2
 
@@ -276,7 +277,8 @@ des Eintrags Kenntnis gegeben. Das Einsichtsrecht der betroffenen Lehrperson ist
 410.4
 4
 
-Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der Eintrag gelöscht.
+Nach Ablauf der Entzugsdauer, bei Wiedererteilung der Unterrichtsberechtigung oder nach Vollendung des 70. Altersjahrs wird der Eintrag
+gelöscht.
 5
 
 Betroffene Lehrpersonen können sich gegen den Listeneintrag innert 30
@@ -307,9 +309,11 @@ Qualitätssicherung sowie zu statistischen Zwecken.
 
 Das Register enthält die Personendaten (Name, Mädchenname, Geburtsdatum und Geburtsort, Nationalität) der Diplominhaberinnen und
 -inhaber. Es enthält ausserdem die Diplomart, das Datum und den Ort der
-Diplomausstellung sowie Angaben zu allfälligen von den zuständigen Behörden erteilten Berufsausübungsbewilligungen einschliesslich deren Erlöschen. Entzug, Verweigerung und Änderungen der Bewilligungen sowie
-andere rechtskräftige aufsichtsrechtliche Massnahmen werden unter Nennung der verfügenden Behörde und Angabe des Verfügungsdatums im
-Register eingetragen.
+Diplomausstellung sowie Angaben zu allfälligen von den zuständigen
+Behörden erteilten Berufsausübungsbewilligungen einschliesslich deren
+Erlöschen. Entzug, Verweigerung und Änderungen der Bewilligungen sowie andere rechtskräftige aufsichtsrechtliche Massnahmen werden unter
+Nennung der verfügenden Behörde und Angabe des Verfügungsdatums
+im Register eingetragen.
 5
 
 Die für die Diplomerteilung zuständigen und die in den Kantonen mit der
@@ -385,9 +389,11 @@ geändert durch
 2007 auf 1. Januar 2008 in Kraft gesetzt (OGS 2006, 21 und 22),
 Anhang geändert (Art. 12ter) durch
 - Beschluss der GDK vom 8. März 2012, in Kraft seit 1. Januar 2013
-(OGS 2013, 37)
+(OGS 2013, 37),
 - Beschluss der GDK vom 26. Juni 2014, in Kraft seit 1. September 2014
-(OGS 2014, 34)
+(OGS 2014, 34),
+- Beschluss der GDK vom 9. April 2015, in Kraft seit 1. Mai 2015 (OGS
+2015, 24)
 
 8
 
@@ -405,6 +411,7 @@ Element
 Fundstelle
 
 18.02.1993
+16.05.2005
 16.06.2005
 16.06.2005
 16.06.2005
@@ -419,7 +426,9 @@ Fundstelle
 16.06.2005
 16.06.2005
 16.06.2005
+08.03.2012
 26.06.2014
+09.04.2015
 
 01.01.1995
 01.01.2008
@@ -436,9 +445,13 @@ Fundstelle
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2008
+01.01.2013
 01.09.2014
+01.05.2015
 
 Erlass
+Anhang 1
 Ingress
 Art. 1 Abs. 1
 Art. 1 Abs. 2
@@ -454,8 +467,11 @@ Art. 12
 Art. 12bis
 Art. 12ter
 Anhang 1
+Anhang 1
+Anhang 1
 
 Erstfassung
+Inhalt geändert
 geändert
 geändert
 geändert
@@ -470,6 +486,8 @@ totalrevidiert
 totalrevidiert
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 OGS 1995, 38
@@ -487,7 +505,10 @@ OGS 2006, 22
 OGS 2006, 22
 OGS 2006, 22
 OGS 2006, 22
+OGS 2006, 22
+OGS 2013, 37
 OGS 2014, 34
+OGS 2015, 24
 
 9
 
@@ -520,6 +541,9 @@ Art. 12
 Art. 12bis
 Art. 12ter
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 
 18.02.1993
 16.06.2005
@@ -536,7 +560,10 @@ Anhang 1
 16.06.2005
 16.06.2005
 16.06.2005
+16.05.2005
+08.03.2012
 26.06.2014
+09.04.2015
 
 01.01.1995
 01.01.2008
@@ -553,7 +580,10 @@ Anhang 1
 01.01.2008
 01.01.2008
 01.01.2008
+01.01.2008
+01.01.2013
 01.09.2014
+01.05.2015
 
 Erstfassung
 geändert
@@ -571,6 +601,9 @@ totalrevidiert
 eingefügt
 eingefügt
 Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 OGS 1995, 38
 OGS 2006, 22
@@ -587,14 +620,16 @@ OGS 2006, 22
 OGS 2006, 22
 OGS 2006, 22
 OGS 2006, 22
+OGS 2006, 22
+OGS 2013, 37
 OGS 2014, 34
+OGS 2015, 24
 
 10
 
 410.4
 Anhang 1
-Anhang gemäss Artikel 12ter Absatz 1 IKV:
-
+gemäss Artikel 12ter Absatz 1 IKV:
 Osteopathin und Osteopath mit interkantonalem Diplom GDK
 Diplomierte Logopädin und diplomierter Logopäde (EDK)
 Bachelor of Science FH in Ernährung und Diätetik
@@ -612,6 +647,12 @@ Fachfrau und Fachmann für medizinisch-technische Radiologie
 HF/Bachelor of Science HES-SO en technique en radiologie médicale 3
 Fachfrau und Fachmann Operationstechnik HF
 Orthoptistin und Orthoptist HF
+Pflegefachfrau und Pflegefachmann HF
+Podologin und Podologe HF
+Rettungssanitäterin und Rettungssanitäter HF
+Augenoptikerin und Augenoptiker EFZ mit kantonaler Berufsausübungsbewilligung
+Medizinische Masseurin und medizinischer Masseur mit eidg.
+Fachausweis
 1
 
 2
@@ -621,36 +662,15 @@ Orthoptistin und Orthoptist HF
 Anhang geändert durch Nachtrag vom 16. Juni 2005, in Kraft seit 1. Januar 2008
 (OGS 2006, 22), Beschluss der Schweizerischen Konferenz der kantonalen
 Gesundheitsdirektorinnen und -direktoren vom 8. März 2012, in Kraft seit 1. Januar
-2013 (OGS 2013, 37), Beschluss der Schizerischen Konferenz der kantonalen
+2013 (OGS 2013, 37), Beschluss der Schweizerischen Konferenz der kantonalen
 Gesundheitsdirektorinnen und -direktoren vom 26. Juni 2014, in Kraft seit
-1. September 2014 (OGS 2014, 34)
+1. September 2014 (OGS 2014, 34), Beschluss der Schweizerischen Konferenz der
+Gesundheitsdirektorinnen und –direktoren vom 9. April 2015, in Kraft seit 1. Mai
+2015 (OGS 2015, 24)
 Institut für Pflegewissenschaft, Medizinische Fakultät der Universität Basel.
 Bis zum Beginn des Wintersemesters 2014/15 befristet bewilligter, z.Zt.
 ausschliesslich an der Fachhochschule Westschweiz (HES-SO) angebotener
 Studiengang.
-
-113.123
-
-Pflegefachfrau und Pflegefachmann HF
-Podologin und Podologe HF
-Rettungssanitäterin und Rettungssanitäter HF
-Augenoptikerin und Augenoptiker EFZ
-Medizinische
-Fachausweis
-
-2
-
-Masseurin
-
-und
-
-medizinischer
-
-Masseur
-
-mit
-
-eidg.
 
 410.4
 Kantonsratsbeschluss
