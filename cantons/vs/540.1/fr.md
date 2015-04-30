@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/94220/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/94221/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ sur la proposition du Conseil d'Etat,
 ordonne:
 
 Chapitre 1: Dispositions générales
-Article premier 3
+Art. 1 3
 
 Généralités
 
@@ -35,7 +35,8 @@ combattre les incendies et autres événements dangereux ainsi que les dangers
 consécutifs au déchaînement des éléments naturels.
 2
 Demeurent réservées les dispositions de la loi sur la protection de la
-population et la gestion des situations particulières et extraordinaires.6
+population et la gestion des situations particulières et extraordinaires
+(LPPex).6,8
 3
 Dans la présente loi, toute désignation de personne, de statut, de fonction ou
 de profession vise indifféremment l'homme ou la femme.
@@ -69,12 +70,10 @@ L'Etat recherche la collaboration des compagnies d'assurances contre
 l'incendie et celle de la fédération valaisanne des sapeurs-pompiers et de ses
 associations régionales. La fédération et les associations reçoivent des
 subventions annuelles dans la mesure où elles accomplissent les tâches et se
-soumettent aux conditions prévues dans le règlement d'application.
 
 540.1
--2Art. 4
-
-3
+-2soumettent aux conditions prévues dans le règlement d'application.
+Art. 4 3
 
 Inspecteurs et instructeurs
 
@@ -105,10 +104,9 @@ partie d'office de la commission du feu.
 
 Chapitre 2: Mesures préventives contre les incendies
 Art. 6 3,4
+1
 
 Principes généraux
-
-1
 
 Le service conseille les communes municipales et les particuliers en matière
 de prévention et de lutte contre le feu; le service encourage l'information
@@ -135,16 +133,19 @@ de feux d'artifice en plein air sur tout ou partie du territoire cantonal.
 Dans les limites fixées par le droit fédéral, les communes municipales sont
 compétentes pour fixer des mesures spéciales d'entretien des propriétés,
 notamment en ce qui concerne l'élimination des herbes sèches.
-Art. 7 3
-1
+
+540.1
+-3Art. 7
+
+3
 
 Equipement de première intervention
 
+1
+
 Les propriétaires d'immeubles locatifs, commerciaux ou industriels, d'hôtels,
 pensionnats, instituts, écoles, hôpitaux, homes, ateliers pour handicapés,
-
-540.1
--3fabriques ou autres établissements similaires, locaux recevant du public,
+fabriques ou autres établissements similaires, locaux recevant du public,
 dépôts, chantiers de construction, doivent les équiper et les adapter, à leurs
 frais, avec des installations et du matériel nécessaires à la lutte contre le feu et
 à la sécurité des personnes.
@@ -200,15 +201,14 @@ Il est assuré aux frais du propriétaire par le service de ramonage concessionn
 ou par des professionnels des branches concernées pour les brûleurs, selon des
 modalités précisées par une ordonnance du Conseil d'Etat et sous le contrôle
 du département.
-3
-Une ordonnance du Conseil d'Etat arrête les prescriptions nécessaires
+
+540.1
+-4Une ordonnance du Conseil d'Etat arrête les prescriptions nécessaires
 concernant l'entretien, le nettoyage et le contrôle des installations recevant du
 feu ou des fumées. L'ordonnance règle, en particulier:
 a) les différences entre brûleur et canal de fumée;
 b) l'organisation du service de ramonage;
-
-540.1
--4c) la délégation des contrôles des installations de combustion à certains corps
+c) la délégation des contrôles des installations de combustion à certains corps
 de métiers spécialisés dont les qualifications sont à agréer par le
 département;
 d) l'octroi et le retrait des concessions;
@@ -217,6 +217,7 @@ du propriétaire et du locataire de l'objet;
 f) la fréquence du nettoyage et du contrôle ainsi que la suppression des
 défauts constatés;
 g) la procédure.
+3
 
 Chapitre 3: Constructions
 Art. 11 3
@@ -259,20 +260,21 @@ Abrogé.
 
 Bâtiments dangereux
 
+540.1
+-5-
+
 Chapitre 4: Défense contre l'incendie et les éléments naturels
 Art. 14 3
-1
 
 Organisation
 
+1
+
 La défense contre l'incendie et les éléments naturels est organisée par les
 communes municipales sous la surveillance du département.
-
-540.1
--5Les communes municipales respectent au minimum les prescriptions prévues
-dans le règlement d'application.
 2
-
+Les communes municipales respectent au minimum les prescriptions prévues
+dans le règlement d'application.
 Art. 14bis 3
 Alarme
 La réception (No 118 et autres installations d'alarme) et la transmission de
@@ -317,13 +319,11 @@ conformément aux directives du service et d'ordonner l'envoi de personnes
 qualifiées aux cours cantonaux;
 c) de mettre à la disposition des sapeurs-pompiers les moyens et le matériel
 nécessaires;
-d) d'assurer dans les agglomérations les réserves d'eau et autres produits
-d'extinction et les installations nécessaires à la lutte contre le feu.
 
 540.1
--6Art. 18
-
-3
+-6d) d'assurer dans les agglomérations les réserves d'eau et autres produits
+d'extinction et les installations nécessaires à la lutte contre le feu.
+Art. 18 3
 
 Collaboration intercommunale et corps de sapeurs-pompiers
 d'établissements
@@ -385,15 +385,14 @@ Principe
 
 Les hommes et les femmes servent dans le corps de sapeurs-pompiers de leur
 commune de domicile à titre volontaire.
-2
-La commune municipale peut, par voie réglementaire, déterminer si et selon
-quels principes les femmes et les hommes domiciliés dans la commune sont
-astreints au service du feu.
 
 540.1
--7Art. 22
+-7La commune municipale peut, par voie réglementaire, déterminer si et selon
+quels principes les femmes et les hommes domiciliés dans la commune sont
+astreints au service du feu.
+2
 
-3
+Art. 22 3
 
 Organisation
 
@@ -451,16 +450,13 @@ b) l'un des membres du couple, lorsque l'autre effectue un service actif et
 pour autant qu'ils vivent tous deux en ménage commun;
 c) les malades et les infirmes dont l'incapacité durable est établie par une
 attestation médicale;
-d) les personnes désignées par le règlement communal, qui exercent des
+
+540.1
+-8d) les personnes désignées par le règlement communal, qui exercent des
 fonctions officielles incompatibles avec l'accomplissement du service du
 feu;
 e) d'autres personnes désignées facultativement par le règlement communal.
-
-540.1
--83
-
-Art. 25
-Affectation de la contribution de remplacement
+Art. 25 3 Affectation de la contribution de remplacement
 La contribution de remplacement est encaissée par les communes municipales
 et affectée exclusivement au service du feu.
 Art. 26 3
@@ -495,8 +491,8 @@ voie de réquisition, tous les biens exigés par les circonstances. En cas de
 nécessité, l'engagement de chauffeurs et pilotes sera requis.
 2
 Le droit de réquisition est régi conformément aux dispositions
-correspondantes de la loi sur l'organisation en cas de catastrophes et de
-situations extraordinaires.
+correspondantes de la loi sur la protection de la population et la gestion des
+situations particulières et extraordinaires (LPPEx).8
 Art. 28
 Auxiliaires civils
 1
@@ -512,6 +508,9 @@ personnes ne faisant pas partie d'un corps organisé.
 Les auxiliaires civils engagés ont droit aux mêmes prestations que les
 sapeurs-pompiers.
 
+540.1
+-9-
+
 Chapitre 6: Instruction
 Art. 29
 Cours, exercices et rapports
@@ -520,12 +519,9 @@ Des cours, des exercices et des rapports sont organisés conformément aux
 directives de l'ICF ainsi qu'aux recommandations des coordinations suisse et
 valaisanne des sapeurs-pompiers pour instruire les membres des corps de
 sapeurs-pompiers locaux et d'établissements.
-
-540.1
--9Des exercices communs entre corps de sapeurs-pompiers voisins et centres
-de secours peuvent être organisés.
 2
-
+Des exercices communs entre corps de sapeurs-pompiers voisins et centres
+de secours peuvent être organisés.
 Art. 30 3
 
 Cours
@@ -549,10 +545,9 @@ Art. 32 3 Rapports
 Des rapports peuvent être organisés chaque année; les présidents de
 commissions du feu ainsi que les commandants y assistent obligatoirement.
 Art. 33 3
+1
 
 Compétences
-
-1
 
 Le service instruit:
 a) les personnes nouvellement incorporées;
@@ -575,21 +570,23 @@ pour perte de gain et les déplacements des participants qu'ils délèguent.
 4
 Les officiers et sous-officiers, avec la collaboration du service, instruisent les
 autres membres des corps de sapeurs-pompiers.
-5
-Pour les cours communaux et d'établissements, le service supporte la solde,
+
+540.1
+- 10 Pour les cours communaux et d'établissements, le service supporte la solde,
 les allocations pour perte de gain, les déplacements, le logement et la pension
 des instructeurs.
 6
 Les communes municipales et les établissements supportent les autres frais.
+5
+
 Art. 34 3
-1
 
 Avancement - Révocation
 
-L'avancement intervient compte tenu des aptitudes et des années de service.
+1
 
-540.1
-- 10 L'avancement est, en outre, subordonné à la fréquentation préalable,
+L'avancement intervient compte tenu des aptitudes et des années de service.
+L'avancement est, en outre, subordonné à la fréquentation préalable,
 couronnée de succès, d'un cours cantonal:
 a) de chef de groupe pour être sous-officier;
 b) d'officier 1 pour être officier;
@@ -617,10 +614,9 @@ réserve des dispositions de l'article 45.
 
 Chapitre 7: Equipement, matériel et installations
 Art. 35 3
+1
 
 Equipement et matériel. a) Canton
-
-1
 
 Le service, en collaboration avec la fédération valaisanne des
 sapeurs-pompiers, édicte des prescriptions uniformes pour les équipements et
@@ -642,14 +638,16 @@ communes municipales des moyens de première intervention. Les coûts sont
 répartis comme il suit:
 a) 80 pour cent à la charge du service;
 b) 20 pour cent à la charge de la commune municipale.
-Art. 35bis 3
+
+540.1
+- 11 3
+
+Art. 35bis
 Frais de fonctionnement
 Le service participe aux frais de fonctionnement annuels des CSI A, B et C,
 prévus par le règlement d'application, par le versement d'un forfait annuel,
 selon une directive établie par le département.
-
-540.1
-- 11 Art. 36
+Art. 36
 b) Communes et établissements
 1
 Les communes et établissements se procurent les équipements personnels
@@ -705,14 +703,16 @@ a) le taux des subventions en faveur des communes municipales, compris
 entre 10 et 60 pour cent et échelonné selon l'objet;
 b) les frais pouvant être facturés, la restitution de subventions détournées de
 leur affectation, la prescription et la procédure.
-Art. 38bis 1
+
+540.1
+- 12 1
+
+Art. 38bis
 Réserve de la loi sur les subventions
 Les dispositions de la loi cantonale sur les subventions du 13 novembre 1995
 sont applicables directement et dans leur intégralité aux subventions prévues
 par le présent texte légal. Les dispositions de ce dernier demeurent applicables
-
-540.1
-- 12 dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
+dans la mesure où elles ne sont pas contraires à la loi sur les subventions.
 Art. 39 3
 
 Contributions des compagnies d'assurances contre l'incendie
@@ -745,7 +745,7 @@ des chefs d'intervention, des sapeurs-pompiers et des auxiliaires civils.
 Chapitre 10:
 Art. 42
 
-3
+3,8
 
 Mesures pénales et disciplinaires
 
@@ -754,35 +754,31 @@ Peines et autorités compétentes
 1
 
 Les infractions à la présente loi constituent des contraventions passibles
-d'une amende de 5000 francs au plus ou des arrêts. Dans les cas graves,
-l'amende peut être cumulée avec les arrêts.
+d'une amende de 5'000 francs au plus.
 2
-Le tribunal de police est compétent pour la répression des infractions
-passibles d'une amende de 1000 francs au plus.
+Le département est compétent pour la répression de ces infractions.
 3
-Le juge pénal ordinaire est compétent pour la répression des autres
-infractions.
+Le juge de district ou le ministère public est compétent pour la répression des
+autres infractions.
 4
-Les infractions sont dénoncées au tribunal de police du lieu de commission
-qui, sous réserve des cas entrant dans sa compétence, les transmet au juge
-pénal ordinaire.
-Art. 43 3
+Abrogé.
+Art. 43 3,8 Procédure
 1
 
-Procédure
-
-Le tribunal de police du lieu de commission de l'infraction statue selon la
-procédure applicable aux prononcés pénaux de l'administration.
+Le département statue selon la loi sur la procédure et la juridiction
+administratives, le code de procédure pénale suisse étant toutefois réservé
+pour les mesures de contrainte.
 2
-Le juge pénal ordinaire statue selon les dispositions du code de procédure
-pénale.
+Abrogé.
 
 540.1
-- 13 Art. 44
+- 13 8
+
+Art. 44
+Abrogé.
+
 Dépôt de garantie en cas d'infractions
-Les organes de police ont le droit d'exiger de toute personne domiciliée hors
-de la Suisse ou sans domicile fixe, un dépôt de garantie destiné à couvrir
-l'amende et les frais qui peuvent être mis à sa charge par l'autorité compétente.
+
 Art. 45 3
 
 Sanctions disciplinaires
@@ -800,15 +796,17 @@ e) l'exclusion du corps des sapeurs-pompiers.
 2
 Le prononcé d'une sanction disciplinaire est de la compétence du
 commandant ou du chef de détachement, sous réserve de recours au conseil
-municipal qui statue définitivement.
+municipal qui statue en dernière instance. Lorsque plusieurs communes se
+sont regroupées, la compétence et la procédure de recours sont réglées dans la
+convention de collaboration qui les régit.8
 3
 La loi sur la procédure et la juridiction administratives s'applique. En
 première instance toutefois, si la situation de fait paraît clairement établie, la
 sanction disciplinaire peut être prononcée sans audition préalable du
 contrevenant qui peut former réclamation au sens des articles 34a et suivants
 LPJA.
-Art. 46 3 Affectation des amendes
-Le produit des amendes est acquis aux communes municipales.
+Art. 46 3,8 Affectation des amendes
+Abrogé.
 
 Chapitre 11:
 
@@ -819,9 +817,7 @@ Les dispositions de la loi du 6 octobre 1976 sur la procédure et la juridiction
 administratives sont applicables.
 
 Chapitre 12:
-Art. 48
-
-3
+Art. 48 3
 
 Dispositions finales
 
@@ -878,7 +874,13 @@ Ainsi adopté en seconds débats en séance du Grand Conseil, à Sion, le 18
 novembre 1977.
 Le président du Grand Conseil: J. Vogt
 Les secrétaires: M.-J. de Torrenté, B. Bumann
-Intitulé et modifications
+
+Dispositions transitoires selon modification du 13 novembre 2014
+Les procédures pendantes au moment de l'entrée en vigueur du présent acte
+législatif se poursuivent selon l'ancien droit.
+
+540.1
+- 15 Intitulé et modifications
 1
 
 Nouvelle teneur selon la loi sur les
@@ -891,13 +893,26 @@ Modification du 19.05.1999
 4
 Modification du 16.09.2004
 5
-
 Nouvelle teneur selon ch. II/9 de la loi
 concernant la deuxième étape de la mise en
 oevre de la réforme de la pérequation
 financière et de la répartition des tâches entre
 la Confédération, le canton et les communes
 du 15.09.2011
+6
+Modification (Loi sur la protection de la
+population et la gestion des situations
+particulières et extraordinaires du 15 février
+2013, art. 45 al. 2)
+7
+Modification du 12 mars 2014 (Décret
+concernant la première phase de l'examen des
+tâches et des structures de l'Etat du 12 mars
+2014 (ETS 1), chiff. 6)
+8
+Modification du 13 novembre 2014
+
+Powered by TCPDF (www.tcpdf.org)
 
 Publication
 RO/VS 1978, 103
@@ -920,27 +935,17 @@ BO No 38/2011
 1.01.2005
 1.01.2012
 
-540.1
-- 15 6
-
-Modification (Loi sur la protection de la
-population et la gestion des situations
-particulières et extraordinaires du 15 février
-2013, art. 45 al. 2)
-7
-Modification du 12 mars 2014 (Décret
-concernant la première phase de l'examen des
-tâches et des structures de l'Etat du 12 mars
-2014 (ETS 1), chiff. 6)
-
-Powered by TCPDF (www.tcpdf.org)
-
 BO No 9/2013, BO
 No 52/2013
 
 01.01.14
 
 BO No 15/2014; BO
-No41/2014
+No 41/2014
 
 01.01.2015
+
+BO No 51/2014; BO
+No 16/2015
+
+01.05.2015

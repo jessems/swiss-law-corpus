@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "540.1"
 title: "Gesetz zum Schutz gegen Feuer und Naturelemente"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/94220/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/94221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18702"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ sowie Gefahren aller Art.
 2
 Vorbehalten bleiben die Bestimmungen des Gesetzes über den
 Bevölkerungsschutz und die Bewältigung von besonderen und
-ausserordentlichen Lagen.6
+ausserordentlichen Lagen (GBBAL).6,8
 3
 Die in diesem Gesetz verwendeten Personen-, Statuts-, Funktions- und
 Berufsbezeichnungen gelten in gleicher Weise für Mann und Frau.
@@ -542,9 +542,9 @@ Bedingungen beschafft werden können, steht der Gemeinde das
 Requisitionsrecht zu. Notfalls können auch Fahrer und Piloten aufgeboten
 werden.
 2
-Das Requisitionsrecht richtet sich nach den einschlägigen Bestimmungen der
-Gesetzgebung über die Organisation im Falle von Katastrophen und
-ausserordentlichen Lagen.
+Das Requisitionsrecht richtet sich nach den einschlägigen Bestimmungen des
+Gesetzes über den Bevölkerungsschutz und die Bewältigung von besonderen
+und ausserordentlichen Lagen (GBBAL).8
 Art. 28
 Zivile Hilfskräfte
 1
@@ -825,48 +825,41 @@ Die Gemeinde übernimmt auf ihre Kosten die Haftpflicht der Einsatzleiter,
 der Feuerwehren und der zivilen Hilfskräfte.
 
 10. Kapitel: Straf- und Disziplinarmassnahmen
-Art. 42 3
+Art. 42 3,8 Strafen und zuständige Behörden
 1
 
-Strafen und zuständige Behörden
-
-Zuwiderhandlungen gegen dieses Gesetz bilden Übertretungen, die mit einer
-Busse von höchstens 5000 Franken oder mit Haft bestraft werden. In
-schweren Fällen können Busse und Haft gemeinsam verfügt werden.
+Zuwiderhandlungen gegen das vorliegende Gesetz bilden Übertretungen, die
+mit einer Busse von höchstens 5'000 Franken bestraft werden.
 2
-Das Polizeigericht ist zur Bestrafung von Zuwiderhandlungen mit einer
-Busse von höchstens 1000 Franken zuständig.
+Das Departement ist für die Bestrafung dieser Zuwiderhandlungen zuständig.
 3
-Der ordentliche Strafrichter ist zur Bestrafung von anderen
-Zuwiderhandlungen zuständig.
+Der Bezirksrichter oder die Staatsanwaltschaft ist für die Bestrafung der
+anderen Zuwider-handlungen zuständig.
+4
+Aufgehoben.
 
 540.1
-- 13 Die Zuwiderhandlungen sind beim Polizeigericht am Ort der strafbaren
-Handlung zu verzeigen. Unter Vorbehalt der Fälle seiner Zuständigkeit
-überweist dieses die übrigen Fälle dem ordentlichen Strafrichter.
-4
+- 13 Art. 43
 
-Art. 43 3
+3,8
 
 Verfahren
 
 1
 
-Das Polizeigericht am Ort der Strafbegehung wendet das
-Verwaltungsstrafsachen vorgesehene Verfahren an.
+Das Departement entscheidet
+Verwaltungsverfahren und die
+Zwangsmassnahmen bleibt die
+vorbehalten.
 2
-Der ordentliche Strafrichter verfährt nach den Regeln
-Strafprozessordnung.
+Aufgehoben.
 
-für
-der
+gemäss dem Gesetz über das
+Verwaltungsrechtspflege. Für die
+Schweizerische Strafprozessordnung
 
-Art. 44
-Sicherheitsleistungen bei Übertretungen
-Die Polizeiorgane sind befugt, von Personen mit ausländischem Wohnsitz
-oder ohne festen Wohnsitz zur Deckung der Bussen und Kosten, zu denen sie
-von der zuständigen Behörde verurteilt werden können, die Hinterlage einer
-Sicherheit zu verlangen.
+Art. 44 8 Sicherheitsleistungen bei Übertretungen
+Aufgehoben.
 Art. 45 3
 
 Disziplinarmassnahmen
@@ -883,9 +876,11 @@ d) Geldbusse bis zu 80 Franken;
 e) Ausschluss aus der Feuerwehr.
 2
 Die Verhängung einer Disziplinarmassnahme liegt in der Zuständigkeit des
-Kommandanten oder des Detachementschefs und der Einheitschefs.
-Vorbehalten bleibt die Beschwerde an den Gemeinderat, der endgültig
-entscheidet.
+Kommandanten oder des Detachementschefs. Vorbehalten bleibt die
+Beschwerde an den Gemeinderat, der letztinstanzlich entscheidet. Besteht ein
+Gemeindeverband, werden die Zuständigkeit und das Beschwerdeverfahren
+durch die Zusammenarbeitsvereinbarung geregelt, welche die Gemeinden
+verbindet.8
 3
 Das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege
 ist anwendbar. Erstinstanzlich aber kann, sofern sich der Sachverhalt als
@@ -893,27 +888,25 @@ zureichend abgeklärt erweist, die Disziplinarmassnahme verfügt werden ohne
 vorherige Anhörung des Betroffenen, der dagegen jedoch Einsprache im
 Sinne der Artikel 34a und folgende des vorgenannten Gesetzes einreichen
 kann.
-Art. 46 3 Verwendung der Bussen
-Der Bussenertrag fliesst in die Gemeindekassen.
+Art. 46 3,8 Verwendung der Bussen
+Aufgehoben.
 
 11. Kapitel: Verfahren und Beschwerde
 Art. 47
 Die Bestimmungen des Gesetzes vom 6. Oktober 1976 über das
 Verwaltungsverfahren und die Verwaltungsrechtspflege sind anwendbar.
 
-540.1
-- 14 -
-
 12. Kapitel: Schlussbestimmungen
 Art. 48 3
+1
 
 Ausführungsbestimmungen
 
-1
-
 Der Staatsrat erlässt alle zur einheitlichen Anwendung des vorliegenden
 Gesetzes nötigen Vorschriften und hat namentlich auszuarbeiten:
-a) die im vorliegenden Gesetz vorgesehenen Verordnungen;
+
+540.1
+- 14 a) die im vorliegenden Gesetz vorgesehenen Verordnungen;
 b) ein Ausführungsreglement;
 c) ein Musterreglement zuhanden der Gemeinden.
 2
@@ -959,11 +952,16 @@ Das vorliegenden Gesetz unterliegt der Volksabstimmung.
 2
 Das Datum des Inkrafttretens dieses Gesetzes wird vom Staatsrat festgelegt.
 
-540.1
-- 15 So angenommen in zweiter Lesung im Grossen Rate zu Sitten den 18.
+So angenommen in zweiter Lesung im Grossen Rate zu Sitten den 18.
 November 1977.
-Der Präsident des Grossen Rates: J. Vogt
+
+540.1
+- 15 Der Präsident des Grossen Rates: J. Vogt
 Die Schriftführer: M.-J. de Torrenté, B. Bumann
+
+Übergangsbestimmungen der Änderung vom 13. November 2014
+Die zum Zeitpunkt des Inkrafttretens des vorliegenden Rechtserlasses
+hängigen Verfahren werden nach bisherigem Recht weiterbehandelt.
 Titel und Änderungen
 1
 
@@ -1003,6 +1001,10 @@ die erste Phase der Prüfung der Aufgaben und
 Abl. Nr. 41/2014
 Strukturen des Staates vom 12. März 2014
 (PAS 1), Ziff. 6)
+8
+Änderung vom 13. November 2014
+Abl. Nr. 51/2014;
+Abl. Nr. 16/2015
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1017,3 +1019,5 @@ Inkrafftreten
 01.01.14
 
 01.01.2015
+
+01.05.2015
