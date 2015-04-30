@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "700.2"
 title: "Interkantonale Vereinbarung über die Harmonisierung der Baubegriffe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/93237/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/184630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18553"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Interkantonale Vereinbarung über die Harmonisierung der
 Baubegriffe (IVHB)
-vom 22. September 2005 (Stand 1. Januar 2013)
+vom 22. September 2005 (Stand 1. Mai 2015)
 
 Art. 1
 Grundsatz
@@ -25,10 +25,10 @@ Pflichten der Kantone
 1 Die Kantone übernehmen mit ihrem Beitritt vereinbarte Baubegriffe und Messweisen im Rahmen ihrer verfassungsmässigen Zuständigkeit.
 2 Die Gesetzgebung darf nicht durch Baubegriffe und Messweisen ergänzt werden,
 welche den vereinheitlichten Regelungsgegenständen widersprechen.
-3 Sie passen ihre Gesetzgebung bis Ende 2012 an und bestimmen die Fristen für deren Umsetzung in der Nutzungsplanung.
+3 Die Kantone passen ihre Gesetzgebung innert drei Jahren nach Beitritt an und bestimmen die Fristen für deren Umsetzung in der Nutzungsplanung1)
 Art. 3
 Interkantonales Organ
-1 Das Interkantonale Organ setzt sich zusammen aus den Mitgliedern der Schweize rischen Bau-, Planungs- und Umweltdirektoren-Konferenz (BPUK), deren Kantone
+1 Das Interkantonale Organ setzt sich zusammen aus den Mitgliedern der Schweizerischen Bau-, Planungs- und Umweltdirektoren-Konferenz (BPUK), deren Kantone
 an der Vereinbarung beteiligt sind.
 2 Jeder beteiligte Kanton hat eine Stimme.
 3 Das Interkantonale Organ ist beschlussfähig, wenn mindestens die Hälfte der beteiligten Kantone vertreten ist. Für Beschlüsse ist eine Dreiviertelmehrheit erforderlich.
@@ -39,11 +39,10 @@ Zuständigkeiten des Interkantonalen Organs
 a.
 deren Anwendung regelt und die Durchführung durch die Kantone
 kontrolliert;
-b.
-seine Tätigkeit mit dem Bund, den Kantonen und den Normenorganisationen
-koordiniert, um unterschiedliche Baubegriffe und Messweisen im Planungsund Baurecht von Bund, Kantonen und Gemeinden zu vermeiden;
-c.
-Kontaktstelle für Bund, Gemeinden, Normen-, Fach- und Berufsorganisationen ist.
+
+1)
+
+Fassung vom 1. Mai 2015.
 
 * Änderungstabelle am Schluss des Erlasses
 
@@ -53,7 +52,13 @@ Kontaktstelle für Bund, Gemeinden, Normen-, Fach- und Berufsorganisationen ist.
 
 Vereinbarung Harmonisierung Baubegriffe (IVHB)
 
-Es ist überdies zuständig für:
+b.
+
+seine Tätigkeit mit dem Bund, den Kantonen und den Normenorganisationen
+koordiniert, um unterschiedliche Baubegriffe und Messweisen im Planungsund Baurecht von Bund, Kantonen und Gemeinden zu vermeiden;
+c.
+Kontaktstelle für Bund, Gemeinden, Normen-, Fach- und Berufsorganisationen ist.
+2 Es ist überdies zuständig für:
 a.
 die Änderungen der Vereinbarung;
 b.
@@ -62,14 +67,12 @@ c.
 die Erarbeitung und Publikation von Erläuterungen;
 d.
 den Erlass einer Geschäftsordnung.
-2
-
 Art. 5
 Finanzierung
-1 Die beteiligten Kantone tragen die Kosten des Interkantonalen Organs im Verhält nis ihrer Bevölkerungszahlen.
+1 Die beteiligten Kantone tragen die Kosten des Interkantonalen Organs im Verhältnis ihrer Bevölkerungszahlen.
 Art. 6
 Beitritt
-1 Die Kantone treten der Vereinbarung bei, indem sie ihre Beitrittserklärung dem In terkantonalen Organ übergeben. Vor Inkrafttreten der Vereinbarung übergeben sie
+1 Die Kantone treten der Vereinbarung bei, indem sie ihre Beitrittserklärung dem Interkantonalen Organ übergeben. Vor Inkrafttreten der Vereinbarung übergeben sie
 diese Erklärung der BPUK.
 Art. 7
 Austritt
