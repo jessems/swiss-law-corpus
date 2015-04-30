@@ -5,972 +5,477 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordonnance du 14 octobre 2009 sur l'imposition du tabac (OITab)"
 short: "OITab"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20150101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20150501/fr/xml/fedlex-data-admin-ch-eli-cc-2009-677-20150501-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance
-sur l’imposition du tabac
-
 641.311
+
+Ordonnance<br>sur l’imposition du tabac
 
 (OITab)
-du 14 octobre 2009 (Etat le 1er janvier 2015)
+
+du 14 octobre 2009 (Etat le 1<sup>er</sup> mai 2015)
 
 Le Conseil fédéral suisse,
-vu la loi fédérale du 21 mars 1969 sur l’imposition du tabac (LTab)1,
+
+vu la loi fédérale du 21 mars 1969 sur l’imposition du tabac (LTab)[^1],
+
 arrête:
 
-Section 1
+# Section 1 Définitions
 
-Définitions
-
-Art. 1
-
-Matières brutes
-(art. 13, al. 5, LTab)
+###### Art. 1 Matières brutes (art. 13, al. 5, LTab)
 
 Sont réputés matières brutes:
-a.
 
-le tabac brut non écôté;
+- a. le tabac brut non écôté;
+- b. le tabac brut écôté partiellement ou entièrement, coupé ou autrement travaillé pour être mis en œuvre;
+- c. les déchets de tabac brut ou provenant de la fabrication du tabac, à savoir côtes, brisures ou poussière de tabac;
+- d. le tabac homogénéisé.
 
-b.
+###### Art. 2 Tabacs manufacturés (art. 1, al. 2, LTab)
 
-le tabac brut écôté partiellement ou entièrement, coupé ou autrement travaillé pour être mis en œuvre;
+<sup>1</sup> Sont réputés tabacs manufacturés les produits mentionnés au tarif des douanes sous les numéros[^2] 2402.1000/9000, 2403.1100/1900, 2403.9910 et 2403.9990.[^3]
 
-c.
+<sup>2</sup> Sont notamment réputés cigares les bouts tournés, bouts, cigarillos, plumes, toscani et virginies, dont l’intérieur se compose en tout ou en partie de tabac avec ou sans sous-cape, et qui sont pourvus d’une couverture en tabac naturel ou homogénéisé, à moins que ces produits ne soient réputés cigarettes au sens de l’al. 3.
 
-les déchets de tabac brut ou provenant de la fabrication du tabac, à savoir
-côtes, brisures ou poussière de tabac;
+<sup>3</sup>
 
-d.
+Sont réputés cigarettes:
 
-le tabac homogénéisé.
+- a. les cigarettes au sens admis usuellement dans le commerce, qui sont composées en tout ou en partie d’un boudin de tabac enveloppé d’une matière autre que les feuilles de tabac naturel;
+- b.
+  les produits analogues aux cigarettes qui:
+  - 1. sont ajustés en ligne droite dans le sens de la longueur, sont composés en tout ou en partie d’un boudin de tabac et présentent une enveloppe simple ou double, l’enveloppe extérieure étant faite de matière autre que les feuilles de tabac naturel, ou
+  - 2. sont composés de boudins ou d’autres produits préconfectionnés similaires et qui, par une opération simple et non industrielle, sont introduits dans un tube à cigarettes ou enveloppés d’une feuille de papier à cigarettes.
 
-Art. 2
+<sup>4</sup>
 
-Tabacs manufacturés
-(art. 1, al. 2, LTab)
+Sont réputés tabac à fumer:
 
-1 Sont réputés tabacs manufacturés les produits mentionnés au tarif des douanes sous
+- a. le tabac coupé ou fractionné d’une autre façon, filé ou pressé en plaques, qui est susceptible d’être fumé sans transformation industrielle ultérieure;
+- b. les rognures de cigares ainsi que les déchets de tabac conditionnés pour la vente au détail et susceptibles d’être fumés qui ne relèvent pas des al. 2 ou 3.
 
-les numéros2 2402.1000/9000, 2403.1100/1900, 2403.9910 et 2403.9990.3
-2 Sont notamment réputés cigares les bouts tournés, bouts, cigarillos, plumes, toscani
+<sup>5</sup>
 
-et virginies, dont l’intérieur se compose en tout ou en partie de tabac avec ou sans
-sous-cape, et qui sont pourvus d’une couverture en tabac naturel ou homogénéisé, à
-moins que ces produits ne soient réputés cigarettes au sens de l’al. 3.
+Est réputé tabac à coupe fine le tabac à fumer pour lequel:
 
-RO 2009 5577
-1
-RS 641.31
-2
-RS 632.10 annexe. Selon l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications
-officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le texte
-peut être consulté sur Internet à l’adresse www.ezv.admin.ch. Les mod. sont également
-reprises dans le tarif douanier, qui peut être consulté sur Internet à l’adresse
-www.tares.ch.
-3
-Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des
-douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+- a. plus de 25 % en poids des particules de tabac présentent une largeur de coupe inférieure à 1,2 mm; ou
+- b. au maximum 25 % en poids des particules de tabac présentent une largeur de coupe inférieure à 1,2 mm et qui est vendu pour rouler les cigarettes ou est destiné à cette fin.
 
-1
+<sup>6</sup> Est également réputé tabac à coupe fine le tabac pour pipe à eau mentionné au tarif des douanes sous le numéro 2403.1100.[^4]
 
-641.311
+###### Art. 3 Produits de substitution (art. 1, al. 2, LTab)
 
-Impôts
+<sup>1</sup> Sont réputés produits de substitution les produits qui ne sont pas ou ne sont que partiellement composés de tabac, mais qui sont utilisés de la même manière que le tabac ou comme tabacs manufacturés, même s’ils ne doivent pas être allumés pour être consommés.
 
-3 Sont réputés cigarettes:
+<sup>2</sup>
 
-a.
+Ne sont pas réputés produits de substitution:
 
-les cigarettes au sens admis usuellement dans le commerce, qui sont composées en tout ou en partie d’un boudin de tabac enveloppé d’une matière autre
-que les feuilles de tabac naturel;
+- a. les cigarettes électroniques fonctionnant selon le principe de l’évaporateur ou selon le principe du vaporisateur, ainsi que leurs composantes;
+- b. les produits de désaccoutumance au tabac enregistrés auprès de Swissmedic.[^5]
 
-b.
+###### Art. 4 Emballages d’assortiments et emballages spéciaux (art. 10, al. 2, LTab)
 
-les produits analogues aux cigarettes qui:
-1. sont ajustés en ligne droite dans le sens de la longueur, sont composés
-en tout ou en partie d’un boudin de tabac et présentent une enveloppe
-simple ou double, l’enveloppe extérieure étant faite de matière autre
-que les feuilles de tabac naturel, ou
-2. sont composés de boudins ou d’autres produits préconfectionnés similaires et qui, par une opération simple et non industrielle, sont introduits
-dans un tube à cigarettes ou enveloppés d’une feuille de papier à cigarettes.
+<sup>1</sup> Sont réputés emballages d’assortiments les emballages contenant des tabacs manufacturés de genres différents ou de diverses catégories de prix ou marques commerciales.
 
-4 Sont réputés tabac à fumer:
+<sup>2</sup> Sont réputés emballages spéciaux les emballages qui, par la quantité contenue ou la présentation, diffèrent des emballages usuels dans le commerce.
 
-a.
+# Section 2 Perception de l’impôt
 
-le tabac coupé ou fractionné d’une autre façon, filé ou pressé en plaques, qui
-est susceptible d’être fumé sans transformation industrielle ultérieure;
+###### Art. 5 Déclaration de tabacs manufacturés (art. 17 LTab)
 
-b.
+<sup>1</sup> Les personnes qui fabriquent des tabacs manufacturés (fabricants) doivent déclarer à la Direction générale des douanes les prix de vente au détail de tous les produits.
 
-les rognures de cigares ainsi que les déchets de tabac conditionnés pour la
-vente au détail et susceptibles d’être fumés qui ne relèvent pas des al. 2 ou 3.
+<sup>2</sup> Pour les cigarettes et les cigares, ils déclarent les poids moyens par 1000 pièces à l’humidité normale de stockage pour le contrôle de l’emploi des matières brutes.
 
-5 Est réputé tabac à coupe fine le tabac à fumer pour lequel:
+<sup>3</sup>
 
-a.
+Le poids moyen:
 
-plus de 25 % en poids des particules de tabac présentent une largeur de coupe inférieure à 1,2 mm; ou
+- a. par 1000 cigarettes comprend le poids du boudin de tabac et celui de l’enveloppe sur la longueur du boudin de tabac;
+- b. par 1000 cigares est calculé sans bec ni filtre.
 
-b.
+<sup>4</sup> Si le prix de vente au détail ou le poids moyen d’un produit déjà déclaré est modifié, le fabricant doit présenter un nouveau rapport avant la naissance de la créance fiscale.
 
-au maximum 25 % en poids des particules de tabac présentent une largeur de
-coupe inférieure à 1,2 mm et qui est vendu pour rouler les cigarettes ou est
-destiné à cette fin.
+<sup>5</sup> Pour les tabacs manufacturés qui sont exclusivement écoulés à l’étranger, la Direction générale des douanes peut exempter les fabricants de l’obligation de déclarer les prix de vente au détail.
 
-Art. 3
+###### Art. 6 Fixation de l’impôt (art. 17 LTab)
 
-Produits de substitution
-(art. 1, al. 2, LTab)
+<sup>1</sup> Si une cigarette ou un cigare permet d’obtenir plusieurs unités pour la consommation, chacune d’entre elles doit être considérée séparément pour l’imposition.
 
-1 Sont réputés produits de substitution les produits qui ne sont pas ou ne sont que
+<sup>2</sup> Lorsque des prix de détail différents sont prévus pour des tabacs manufacturés de même marque et de même emballage, la Direction générale des douanes fixe l’impôt en fonction du prix le plus élevé.
 
-partiellement composés de tabac, mais qui sont utilisés de la même manière que le
-tabac ou comme tabacs manufacturés, même s’ils ne doivent pas être allumés pour
-être consommés.
-2 Ne sont pas réputés produits de substitution:
+<sup>3</sup> Elle peut exiger que des échantillons-types lui soient soumis.
 
-4
+<sup>4</sup> Elle communique par écrit aux assujettis le code de produit, le numéro d’ordre et le taux d’impôt qu’elle a fixé.
 
-2
+###### Art. 7 Obligation de déclarer (art. 18, al. 1 et 2, LTab)
 
-a.
+<sup>1</sup>
 
-les cigarettes électroniques fonctionnant selon le principe de l’évaporateur
-ou selon le principe du vaporisateur, ainsi que leurs composantes;
+Les fabricants de tabacs manufacturés et les exploitants d’entrepôts fiscaux agréés (exploitants) doivent déclarer à la Direction générale des douanes, pour le 8 du mois, les tabacs manufacturés qui, durant le mois précédent:[^6]
 
-b.
+- a. ont été emballés définitivement en vue de la remise au consommateur;
+- b.[^7] ont été mis à la consommation à partir d’un entrepôt fiscal agréé, ou
+- c. ont été utilisés dans un entrepôt fiscal agréé.
 
-les produits de désaccoutumance au tabac enregistrés auprès de Swissmedic.4
+<sup>2</sup> Si la déclaration ne concorde pas avec les pièces justificatives, si elle n’est pas remplie conformément aux prescriptions ou si elle contient des données insuffisantes ou équivoques, la Direction générale des douanes la rend à celui qui l’a établie afin qu’il la complète.
 
-Introduit par le ch. I de lֹ’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012
-(RO 2012 1477)
+###### Art. 8 Forme du rapport ou de la déclaration (art. 17, al. 1, et 18, al. 1, LTab)
 
-Imposition du tabac. O
+<sup>1</sup> La Direction générale des douanes prescrit la forme des rapports ou des déclarations.
 
-Art. 4
+<sup>2</sup> Elle peut notamment ordonner l’utilisation d’un procédé électronique et faire dépendre celle-ci d’un contrôle du système utilisé.
 
-641.311
-
-Emballages d’assortiments et emballages spéciaux
-(art. 10, al. 2, LTab)
-
-1 Sont réputés emballages d’assortiments les emballages contenant des tabacs manu-
-
-facturés de genres différents ou de diverses catégories de prix ou marques commerciales.
-2 Sont réputés emballages spéciaux les emballages qui, par la quantité contenue ou la
-
-présentation, diffèrent des emballages usuels dans le commerce.
-
-Section 2
-
-Perception de l’impôt
-
-Art. 5
-
-Déclaration de tabacs manufacturés
-(art. 17 LTab)
-
-1 Les personnes qui fabriquent des tabacs manufacturés (fabricants) doivent déclarer
-
-à la Direction générale des douanes les prix de vente au détail de tous les produits.
-2 Pour les cigarettes et les cigares, ils déclarent les poids moyens par 1000 pièces à
-
-l’humidité normale de stockage pour le contrôle de l’emploi des matières brutes.
-3 Le poids moyen:
-
-a.
-
-par 1000 cigarettes comprend le poids du boudin de tabac et celui de
-l’enveloppe sur la longueur du boudin de tabac;
-
-b.
-
-par 1000 cigares est calculé sans bec ni filtre.
-
-4 Si le prix de vente au détail ou le poids moyen d’un produit déjà déclaré est modi-
-
-fié, le fabricant doit présenter un nouveau rapport avant la naissance de la créance
-fiscale.
-5 Pour les tabacs manufacturés qui sont exclusivement écoulés à l’étranger, la Direc-
-
-tion générale des douanes peut exempter les fabricants de l’obligation de déclarer les
-prix de vente au détail.
-Art. 6
-
-Fixation de l’impôt
-(art. 17 LTab)
-
-1 Si une cigarette ou un cigare permet d’obtenir plusieurs unités pour la consomma-
-
-tion, chacune d’entre elles doit être considérée séparément pour l’imposition.
-2 Lorsque des prix de détail différents sont prévus pour des tabacs manufacturés de
-
-même marque et de même emballage, la Direction générale des douanes fixe l’impôt
-en fonction du prix le plus élevé.
-3 Elle peut exiger que des échantillons-types lui soient soumis.
-4 Elle communique par écrit aux assujettis le code de produit, le numéro d’ordre et le
-
-taux d’impôt qu’elle a fixé.
-
-3
-
-641.311
-Art. 7
-
-Impôts
-
-Obligation de déclarer
-(art. 18, al. 1 et 2, LTab)
-
-1 Les fabricants de tabacs manufacturés et les exploitants d’entrepôts fiscaux agréés
-
-(exploitants) doivent déclarer à la Direction générale des douanes, pour le 8 du mois,
-les tabacs manufacturés qui, durant le mois précédent:5
-a.
-
-ont été emballés définitivement en vue de la remise au consommateur;
-
-b.6 ont été mis à la consommation à partir d’un entrepôt fiscal agréé, ou
-c.
-
-ont été utilisés dans un entrepôt fiscal agréé.
-
-2 Si la déclaration ne concorde pas avec les pièces justificatives, si elle n’est pas
-
-remplie conformément aux prescriptions ou si elle contient des données insuffisantes
-ou équivoques, la Direction générale des douanes la rend à celui qui l’a établie afin
-qu’il la complète.
-Art. 8
-
-Forme du rapport ou de la déclaration
-(art. 17, al. 1, et 18, al. 1, LTab)
-
-1 La Direction générale des douanes prescrit la forme des rapports ou des déclara-
-
-tions.
-2 Elle
-
-peut notamment ordonner l’utilisation d’un procédé électronique et faire
-dépendre celle-ci d’un contrôle du système utilisé.
-Art. 9
-
-Taxation à l’importation
-(art. 18, al. 3, LTab)
+###### Art. 9 Taxation à l’importation (art. 18, al. 3, LTab)
 
 La déclaration en douane d’importation doit mentionner les indications suivantes:
-a.
 
-la variété, l’emploi et le conditionnement du tabac brut;
+- a. la variété, l’emploi et le conditionnement du tabac brut;
+- b. la sorte, la marque ainsi que le poids effectif et le prix de détail des tabacs manufacturés;
+- c. le nombre de pièces des cigarettes et des cigares.
 
-b.
+###### Art. 10 Taxation à l’exportation (art. 24, al. 2, LTab)
 
-la sorte, la marque ainsi que le poids effectif et le prix de détail des tabacs
-manufacturés;
+La déclaration en douane d’exportation des tabacs manufacturés pour lesquels le remboursement de l’impôt est demandé doit mentionner la marque et le numéro d’ordre attribué par la Direction générale des douanes.
 
-c.
+# Section 3 Remboursement et remise de l’impôt
 
-le nombre de pièces des cigarettes et des cigares.
+###### Art. 11 Demande de remboursement (art. 24, al. 2, LTab)
 
-Art. 10
+<sup>1</sup>
 
-Taxation à l’exportation
-(art. 24, al. 2, LTab)
+La personne assujettie doit demander le remboursement de l’impôt fondé sur l’art. 24, al. 1, LTab à la Direction générale des douanes, sur formulaire officiel, dans les délais suivants:
 
-La déclaration en douane d’exportation des tabacs manufacturés pour lesquels le
-remboursement de l’impôt est demandé doit mentionner la marque et le numéro
-d’ordre attribué par la Direction générale des douanes.
+- a.[^8] tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1<sup>bis</sup>, de la loi du 18 mars 2005 sur les douanes[^9] sous surveillance douanière et via les bureaux de douane désignés par l’administration des douanes: une année à compter de la taxation à l’exportation;
+- b. tabacs manufacturés qui se trouvent encore chez le fabricant ou l’importateur ou que le fabricant, l’importateur ou l’exploitant retire du marché: délai de deux ans à compter du paiement de l’impôt;
+- c. tabacs manufacturés qui ont été manifestement détruits ou rendus inutilisables, par force majeure ou fortuitement: 30 jours à compter de la constatation du dégât.
 
-5
-6
+<sup>2</sup> La Direction générale des douanes peut, à titre exceptionnel, accorder aussi le remboursement à des intermédiaires.
 
-4
+<sup>3</sup> Le requérant doit prouver la date et le montant du paiement de l’impôt. La demande de remboursement doit être accompagnée des pièces désignées par la Direction générale des douanes. Dans les cas visés à l’al. 1, let. a, la preuve de la taxation à l’exportation doit en outre être fournie.
 
-Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 2779).
-Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012
-(RO 2012 1477).
+<sup>4</sup> La Direction générale des douanes peut exiger du requérant une attestation d’une autorité douanière étrangère confirmant la taxation à l’importation ou en transit dans ce pays.
 
-Imposition du tabac. O
+###### Art. 12 Demande de remise (art. 25, al. 2, LTab)
 
-Section 3
+<sup>1</sup> La remise de l’impôt doit être demandée par écrit à la Direction générale des douanes.
 
-Remboursement et remise de l’impôt
+<sup>2</sup> La demande de remise doit indiquer les conclusions, les motifs, les moyens de preuve et porter la signature de la personne assujettie. Celle-ci y joindra les pièces tenant lieu de moyens de preuve.
 
-Art. 11
+<sup>3</sup> Dans les cas visés à l’art. 25, al. 1, let. a, LTab, la demande de remise doit être présentée dans un délai de 30 jours à compter de la constatation du dégât.
 
-Demande de remboursement
+<sup>4</sup> Dans les cas visés à l’art. 25, al. 1, let. b, LTab, la demande de remise doit être présentée dans un délai d’un an à compter de l’établissement de la décision de taxation. En cas de taxation avec assujettissement conditionnel au paiement, le délai se monte à un an à compter de l’apurement du régime douanier choisi.
 
-641.311
+###### Art. 13 Remboursement, imputation et remise (art. 24, al. 2, et 25, al. 2, LTab)
 
-(art. 24, al. 2, LTab)
-1 La
+<sup>1</sup> Si la Direction générale des douanes fait droit à une demande de remboursement, elle rembourse l’impôt payé en trop ou l’impute sur des créances ouvertes.
 
-personne assujettie doit demander le remboursement de l’impôt fondé sur
-l’art. 24, al. 1, LTab à la Direction générale des douanes, sur formulaire officiel,
-dans les délais suivants:
-a.7 tabacs manufacturés exportés vers le territoire douanier étranger ou acheminés dans une boutique hors taxes indigène au sens de l’art. 17, al. 1bis, de la
-loi du 18 mars 2005 sur les douanes8 sous surveillance douanière et via les
-bureaux de douane désignés par l’administration des douanes: une année à
-compter de la taxation à l’exportation;
-b.
+<sup>2</sup> Dans les cas visés aux art. 24, al. 1, let. c, et 25, al. 1, LTab, le remboursement ou la remise n’est accordé que s’il n’existe aucun autre droit au remboursement pour l’impôt.
 
-tabacs manufacturés qui se trouvent encore chez le fabricant ou l’importateur ou que le fabricant, l’importateur ou l’exploitant retire du marché:
-délai de deux ans à compter du paiement de l’impôt;
+# Section 4 Entrepôts fiscaux agréés
 
-c.
+###### Art. 14 Unités de fabrication (art. 26a, al. 1, let. a, et 2, LTab)
 
-tabacs manufacturés qui ont été manifestement détruits ou rendus inutilisables, par force majeure ou fortuitement: 30 jours à compter de la constatation
-du dégât.
+<sup>1</sup> Les unités de fabrication sont des unités dans lesquelles des tabacs manufacturés sont fabriqués, traités et gérés en suspension d’impôt.
 
-2 La Direction générale des douanes peut, à titre exceptionnel, accorder aussi le
-remboursement à des intermédiaires.
-3 Le requérant doit prouver la date et le montant du paiement de l’impôt. La
-demande de remboursement doit être accompagnée des pièces désignées par la
-Direction générale des douanes. Dans les cas visés à l’al. 1, let. a, la preuve de la
-taxation à l’exportation doit en outre être fournie.
-4 La Direction générale des douanes peut exiger du requérant une attestation d’une
+<sup>2</sup> Font notamment partie d’une unité de fabrication les installations de fabrication, de traitement et de gestion des tabacs manufacturés ainsi que les places d’entreposage des semi-produits et des produits finis.
 
-autorité douanière étrangère confirmant la taxation à l’importation ou en transit dans
-ce pays.
-Art. 12
+<sup>3</sup> L’unité doit être aménagée de manière à permettre le suivi de l’entrée des matières brutes, des semi-produits, de la fabrication, du traitement, de la gestion et de la sortie des tabacs manufacturés.
 
-Demande de remise
-(art. 25, al. 2, LTab)
+<sup>4</sup> La Direction générale des douanes fixe au cas par cas la taille de l’unité et les exigences à remplir pour garantir la sécurité fiscale.
 
-1 La remise de l’impôt doit être demandée par écrit à la Direction générale des
+###### Art. 15 Entrepôt fiscal (art. 26a, al. 1, let. b, et 2, LTab)
 
-douanes.
-2 La demande de remise doit indiquer les conclusions, les motifs, les moyens de
+<sup>1</sup> Les entrepôts fiscaux sont des immeubles ou des parties d’immeubles dans lesquels des personnes actives dans le commerce gèrent des tabacs manufacturés en suspension d’impôt.
 
-preuve et porter la signature de la personne assujettie. Celle-ci y joindra les pièces
-tenant lieu de moyens de preuve.
-3 Dans les cas visés à l’art. 25, al. 1, let. a, LTab, la demande de remise doit être
+<sup>2</sup> L’unité doit être aménagée de façon à permettre le suivi de l’entrée, de la gestion et de la sortie des tabacs manufacturés.
 
-présentée dans un délai de 30 jours à compter de la constatation du dégât.
-4 Dans les cas visés à l’art. 25, al. 1, let. b, LTab, la demande de remise doit être
+<sup>3</sup> La Direction générale des douanes fixe au cas par cas la taille de l’unité et les exigences à remplir pour garantir la sécurité fiscale.
 
-présentée dans un délai d’un an à compter de l’établissement de la décision de
-7
-8
+###### Art. 16 Demande d’autorisation (art. 26a, al. 2, LTab)
 
-Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011
-(RO 2011 1751).
-RS 631.0
+<sup>1</sup> La personne assujettie doit présenter la demande d’autorisation d’exploiter un entrepôt fiscal agréé à la Direction générale des douanes.
 
-5
+<sup>2</sup>
 
-641.311
+Elle doit joindre à la demande toutes les pièces justificatives essentielles pour l’évaluation:
 
-Impôts
+- a.
+  pour les unités de fabrication en particulier:
+  - 1. un extrait du registre du commerce,
+  - 2. la description de l’unité avec plan d’ensemble et représentation schématique des installations,
+  - 3. la description des processus de fabrication ou de traitement,
+  - 4. la description des matières premières et des produits devant être fabriqués ou traités,
+  - 5. la désignation des sous-produits et des déchets;
+- b.
+  pour les entrepôts fiscaux en particulier:
+  - 1. un extrait du registre du commerce,
+  - 2. la description de l’entrepôt avec plan d’ensemble,
+  - 3. la description de l’activité commerciale.
 
-taxation. En cas de taxation avec assujettissement conditionnel au paiement, le délai
-se monte à un an à compter de l’apurement du régime douanier choisi.
-Art. 13
+###### Art. 17 Autorisation (art. 26a, al. 2, LTab)
 
-Remboursement, imputation et remise
-(art. 24, al. 2, et 25, al. 2, LTab)
+<sup>1</sup>
 
-1 Si la Direction générale des douanes fait droit à une demande de remboursement,
+La Direction générale des douanes autorise l’exploitation d’un entrepôt fiscal agréé pour autant:
 
-elle rembourse l’impôt payé en trop ou l’impute sur des créances ouvertes.
-2 Dans les cas visés aux art. 24, al. 1, let. c, et 25, al. 1, LTab, le remboursement ou
+- a. que les exigences visées aux art. 14 ou 15 soient remplies;
+- b. que la sécurité fiscale soit garantie; et
+- c. que des sûretés appropriées soient fournies pour l’impôt et les autres redevances.
 
-la remise n’est accordé que s’il n’existe aucun autre droit au remboursement pour
-l’impôt.
+<sup>2</sup> Elle décide de la demande par voie de décision.
 
-Section 4
+<sup>3</sup> L’autorisation n’est pas transmissible.
 
-Entrepôts fiscaux agréés
+###### Art. 18 Annonce de modifications (art. 26a, al. 2, LTab)
 
-Art. 14
+<sup>1</sup> L’exploitant doit annoncer à la Direction générale des douanes les modifications qu’il prévoit d’apporter à son activité commerciale ou aux constructions et installations.
 
-Unités de fabrication
-(art. 26a, al. 1, let. a, et 2, LTab)
+<sup>2</sup> Si la sécurité fiscale est mise en péril, la Direction générale des douanes peut exiger des modifications du projet.
 
-1 Les unités de fabrication sont des unités dans lesquelles des tabacs manufacturés
+###### Art. 19 Renonciation à l’autorisation (art. 26a, al. 2, LTab)
 
-sont fabriqués, traités et gérés en suspension d’impôt.
-2 Font notamment partie d’une unité de fabrication les installations de fabrication, de
+<sup>1</sup> Si l’exploitant souhaite renoncer à l’autorisation, il doit le communiquer par écrit à la Direction générale des douanes trois mois à l’avance.
 
-traitement et de gestion des tabacs manufacturés ainsi que les places d’entreposage
-des semi-produits et des produits finis.
-3 L’unité doit être aménagée de manière à permettre le suivi de l’entrée des matières
+<sup>2</sup> La renonciation à l’autorisation prend effet à la fin d’un mois.
 
-brutes, des semi-produits, de la fabrication, du traitement, de la gestion et de la sortie
-des tabacs manufacturés.
-4 La Direction générale des douanes fixe au cas par cas la taille de l’unité et les
+###### Art. 20 Retrait et extinction de l’autorisation (art. 26a, al. 3, LTab)
 
-exigences à remplir pour garantir la sécurité fiscale.
-Art. 15
+<sup>1</sup> Le retrait de l’autorisation au sens de l’art. 26*a*, al. 3, LTab, a lieu sur décision de la Direction générale des douanes.
 
-Entrepôt fiscal
-(art. 26a, al. 1, let. b, et 2, LTab)
+<sup>2</sup>
 
-1 Les entrepôts fiscaux sont des immeubles ou des parties d’immeubles dans lesquels
+L’autorisation d’exploiter un entrepôt fiscal agréé s’éteint:
 
-des personnes actives dans le commerce gèrent des tabacs manufacturés en suspension d’impôt.
-2 L’unité doit être aménagée de façon à permettre le suivi de l’entrée, de la gestion et
+- a. par transfert de l’entrepôt fiscal agréé à des tiers;
+- b. par dissolution de la personne morale ou par décès de l’exploitant;
+- c. par ouverture de faillite à l’encontre de l’exploitant.
 
-de la sortie des tabacs manufacturés.
-3 La Direction générale des douanes fixe au cas par cas la taille de l’unité et les
+<sup>3</sup> La dette fiscale naît au moment du retrait ou de l’extinction de l’autorisation.
 
-exigences à remplir pour garantir la sécurité fiscale.
-Art. 16
-
-Demande d’autorisation
-(art. 26a, al. 2, LTab)
-
-1 La personne assujettie doit présenter la demande d’autorisation d’exploiter un
-
-entrepôt fiscal agréé à la Direction générale des douanes.
-
-6
-
-Imposition du tabac. O
-
-641.311
-
-2 Elle doit joindre à la demande toutes les pièces justificatives essentielles pour
-l’évaluation:
-
-a.
-
-pour les unités de fabrication en particulier:
-1. un extrait du registre du commerce,
-2. la description de l’unité avec plan d’ensemble et représentation schématique des installations,
-3. la description des processus de fabrication ou de traitement,
-4. la description des matières premières et des produits devant être fabriqués ou traités,
-5. la désignation des sous-produits et des déchets;
-
-b.
-
-pour les entrepôts fiscaux en particulier:
-1. un extrait du registre du commerce,
-2. la description de l’entrepôt avec plan d’ensemble,
-3. la description de l’activité commerciale.
-
-Art. 17
-
-Autorisation
-(art. 26a, al. 2, LTab)
-
-1 La Direction générale des douanes autorise l’exploitation d’un entrepôt fiscal agréé
-
-pour autant:
-a.
-
-que les exigences visées aux art. 14 ou 15 soient remplies;
-
-b.
-
-que la sécurité fiscale soit garantie; et
-
-c.
-
-que des sûretés appropriées soient fournies pour l’impôt et les autres redevances.
-
-2 Elle décide de la demande par voie de décision.
-3 L’autorisation n’est pas transmissible.
-
-Art. 18
-
-Annonce de modifications
-(art. 26a, al. 2, LTab)
-
-1 L’exploitant doit annoncer à la Direction générale des douanes les modifications
-
-qu’il prévoit d’apporter à son activité commerciale ou aux constructions et installations.
-2 Si la sécurité fiscale est mise en péril, la Direction générale des douanes peut
-
-exiger des modifications du projet.
-Art. 19
-
-Renonciation à l’autorisation
-(art. 26a, al. 2, LTab)
-
-1 Si l’exploitant souhaite renoncer à l’autorisation, il doit le communiquer par écrit à
-
-la Direction générale des douanes trois mois à l’avance.
-2 La renonciation à l’autorisation prend effet à la fin d’un mois.
-
-7
-
-641.311
-Art. 20
-
-Impôts
-
-Retrait et extinction de l’autorisation
-(art. 26a, al. 3, LTab)
-
-1 Le retrait de l’autorisation au sens de l’art. 26a, al. 3, LTab, a lieu sur décision de
-
-la Direction générale des douanes.
-2 L’autorisation d’exploiter un entrepôt fiscal agréé s’éteint:
-
-a.
-
-par transfert de l’entrepôt fiscal agréé à des tiers;
-
-b.
-
-par dissolution de la personne morale ou par décès de l’exploitant;
-
-c.
-
-par ouverture de faillite à l’encontre de l’exploitant.
-
-3 La dette fiscale naît au moment du retrait ou de l’extinction de l’autorisation.
-
-Art. 21
-
-Devoirs de l’exploitant
-(art. 26a, al. 2, LTab)
+###### Art. 21 Devoirs de l’exploitant (art. 26a, al. 2, LTab)
 
 L’exploitant doit mettre gratuitement à disposition de l’administration des douanes:
-a.
 
-les locaux et installations nécessaires à la surveillance, avec les équipements
-nécessaires (chauffage, éclairage et eau courante);
+- a. les locaux et installations nécessaires à la surveillance, avec les équipements nécessaires (chauffage, éclairage et eau courante);
+- b. le personnel apte nécessaire au soutien de l’administration des douanes.
 
-b.
+###### Art. 22 Bulletin d’accompagnement (art. 26e LTab)
 
-le personnel apte nécessaire au soutien de l’administration des douanes.
+<sup>1</sup> Les exploitants et les importateurs doivent établir un bulletin d’accompagnement pour le transport de tabacs manufacturés non imposés.
 
-Art. 22
+<sup>2</sup>
 
-Bulletin d’accompagnement
-(art. 26e LTab)
+Le bulletin d’accompagnement doit être établi sur le formulaire officiel de la Direction générale des douanes. Les indications suivantes doivent y figurer:
 
-1 Les exploitants et les importateurs doivent établir un bulletin d’accompagnement
+- a. l’expéditeur, le destinataire, l’entrepôt ou le bureau de douane de destination, la date de l’expédition, la numérotation continue;
+- b. le moyen de transport utilisé, le genre de marchandise, la désignation de la marchandise, le numéro d’ordre, la quantité (nombre de pièces ou kilogrammes pour les marchandises imposées d’après leur masse);
+- c. le lieu, la date et la signature.
 
-pour le transport de tabacs manufacturés non imposés.
-2 Le bulletin d’accompagnement doit être établi sur le formulaire officiel de la
+<sup>3</sup> La Direction générale des douanes peut, pour autant qu’ils contiennent les indications nécessaires, autoriser des documents commerciaux à la place du bulletin d’accompagnement.
 
-Direction générale des douanes. Les indications suivantes doivent y figurer:
-a.
+<sup>4</sup> Elle peut prescrire des documents douaniers déterminés ou un régime douanier déterminé.
 
-l’expéditeur, le destinataire, l’entrepôt ou le bureau de douane de destination, la date de l’expédition, la numérotation continue;
+<sup>5</sup> L’exploitant agissant en tant qu’expéditeur ou l’importateur doit conduire les tabacs manufacturés, intacts, dans le délai mentionné à l’art. 24, au lieu indiqué dans le bulletin d’accompagnement (entrepôt fiscal agréé ou bureau de douane).
 
-b.
+###### Art. 23 Procédure (art. 26e LTab)
 
-le moyen de transport utilisé, le genre de marchandise, la désignation de la
-marchandise, le numéro d’ordre, la quantité (nombre de pièces ou kilogrammes pour les marchandises imposées d’après leur masse);
+<sup>1</sup>
 
-c.
+La procédure régissant le transport de tabacs manufacturés non imposés commence:
 
-le lieu, la date et la signature.
+- a. pour les tabacs manufacturés importés: à l’instant où le bureau de douane accepte le bulletin d’accompagnement ou les documents commerciaux;
+- b. pour les autres tabacs manufacturés: à l’instant où ils quittent l’entrepôt fiscal agréé et où le bulletin d’accompagnement ou les documents commerciaux sont intégralement remplis et signés.
 
-3 La Direction générale des douanes peut, pour autant qu’ils contiennent les indica-
+<sup>2</sup>
 
-tions nécessaires, autoriser des documents commerciaux à la place du bulletin
-d’accompagnement.
-4 Elle peut prescrire des documents douaniers déterminés ou un régime douanier
+La procédure prend fin:
 
-déterminé.
-5 L’exploitant
+- a. pour les tabacs manufacturés exportés: à l’instant où le bureau de douane atteste leur exportation dans le bulletin d’accompagnement ou dans les documents commerciaux;
+- b. pour les autres tabacs manufacturés: à l’instant où ils arrivent à l’entrepôt fiscal agréé, où leur entrée est attestée dans le bulletin d’accompagnement ou dans les documents commerciaux et où ils ont été comptabilisés en bonne et due forme dans la comptabilité-matières.
 
-agissant en tant qu’expéditeur ou l’importateur doit conduire les
-tabacs manufacturés, intacts, dans le délai mentionné à l’art. 24, au lieu indiqué dans
-le bulletin d’accompagnement (entrepôt fiscal agréé ou bureau de douane).
+###### Art. 24 Délais (art. 26e LTab)
 
-8
+<sup>1</sup> La procédure doit être achevée dans les dix jours.
 
-Imposition du tabac. O
+<sup>2</sup> La Direction générale des douanes peut fixer des délais dérogatoires pour les cas spéciaux.
 
-Art. 23
+###### Art. 25 Irrégularités (art. 26e LTab)
 
-641.311
+<sup>1</sup> Toute irrégularité en rapport avec le transport de tabacs manufacturés non imposés doit être immédiatement annoncée par l’exploitant à la Direction générale des douanes.
 
-Procédure
-(art. 26e LTab)
+<sup>2</sup> S’il constate que des quantités manquent lors de la réception de tabacs manufacturés non imposés, il doit le consigner dans le bulletin d’accompagnement et comptabiliser dans la comptabilité-matières la quantité réellement placée dans l’entrepôt.
 
-1 La procédure régissant le transport de tabacs manufacturés non imposés com-
+<sup>3</sup> La Direction générale des douanes fixe pour la quantité manquante le montant de l’impôt; elle notifie sa décision à l’importateur ou à l’exploitant agissant en tant qu’expéditeur.
 
-mence:
-a.
+# Section 5 Prescriptions de commerce
 
-pour les tabacs manufacturés importés: à l’instant où le bureau de douane
-accepte le bulletin d’accompagnement ou les documents commerciaux;
+###### Art. 26 Surveillance des grossistes et des détaillants (art. 16, al. 4, LTab)
 
-b.
+<sup>1</sup> La Direction générale des douanes surveille le commerce de gros et le commerce de détail des tabacs manufacturés dans la mesure où cette surveillance est nécessaire à garantir la perception des droits de douane et de l’impôt.
 
-pour les autres tabacs manufacturés: à l’instant où ils quittent l’entrepôt fiscal agréé et où le bulletin d’accompagnement ou les documents commerciaux sont intégralement remplis et signés.
+<sup>2</sup> Les grossistes et détaillants de tabacs manufacturés doivent fournir à la Direction générale des douanes tous les renseignements et papiers d’affaires exigés.
 
-2 La procédure prend fin:
+<sup>3</sup> La Direction générale des douanes est habilitée à faire contrôler en tout temps, sans avis préalable, les entrepôts de marchandises et autres locaux commerciaux.
 
-a.
+###### Art. 27 Vente par correspondance (art. 16, al. 4, LTab)
 
-pour les tabacs manufacturés exportés: à l’instant où le bureau de douane
-atteste leur exportation dans le bulletin d’accompagnement ou dans les
-documents commerciaux;
+<sup>1</sup> La vente par correspondance de tabacs manufacturés non imposés à des particuliers n’est pas autorisée sur le territoire douanier.
 
-b.
+<sup>2</sup> La Direction générale des douanes peut, sur demande, accorder des exceptions pour d’autres tabacs manufacturés que les cigarettes et le tabac à coupe fine. Elle fixe les conditions et les charges.
 
-pour les autres tabacs manufacturés: à l’instant où ils arrivent à l’entrepôt
-fiscal agréé, où leur entrée est attestée dans le bulletin d’accompagnement
-ou dans les documents commerciaux et où ils ont été comptabilisés en bonne
-et due forme dans la comptabilité-matières.
+###### Art. 28 Dépôts francs sous douane (art. 16, al. 4, LTab)
 
-Art. 24
+<sup>1</sup> Quiconque veut entreposer des tabacs manufacturés dans un dépôt franc sous douane doit l’annoncer préalablement par écrit à la Direction générale des douanes.
 
-Délais
-(art. 26e LTab)
+<sup>2</sup> La Direction générale des douanes peut en plus imposer cette obligation d’annoncer à l’entreposeur.
 
-1 La procédure doit être achevée dans les dix jours.
-2 La Direction générale des douanes peut fixer des délais dérogatoires pour les cas
+###### Art. 29[^10] Entrepôts douaniers ouverts (art. 16, al. 4, LTab)
 
-spéciaux.
-Art. 25
+<sup>1</sup> Quiconque souhaite traiter ou gérer des tabacs manufacturés dans un entrepôt douanier ouvert doit l’annoncer préalablement par écrit à la Direction générale des douanes.
 
-Irrégularités
-(art. 26e LTab)
+<sup>2</sup> L’entreposeur ou l’entrepositaire doit tenir un inventaire des tabacs manufacturés placés dans un entrepôt douanier ouvert. Cet inventaire est régi par l’art. 184 de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes[^11]. Dans le cas particulier, l’administration des douanes peut exiger que des indications supplémentaires y soient enregistrées si cela est nécessaire au contrôle des marchandises entreposées.
 
-1 Toute irrégularité en rapport avec le transport de tabacs manufacturés non imposés
+###### Art. 30 Traitements non admis pour les tabacs manufacturés (art. 16, al. 4, LTab)
 
-doit être immédiatement annoncée par l’exploitant à la Direction générale des douanes.
-2 S’il constate que des quantités manquent lors de la réception de tabacs manufacturés non imposés, il doit le consigner dans le bulletin d’accompagnement et comptabiliser dans la comptabilité-matières la quantité réellement placée dans l’entrepôt.
-3 La Direction générale des douanes fixe pour la quantité manquante le montant de
+<sup>1</sup>
 
-l’impôt; elle notifie sa décision à l’importateur ou à l’exploitant agissant en tant
-qu’expéditeur.
+Le traitement des tabacs manufacturés n’est pas admis:
 
-9
+- a. lorsqu’il crée un risque de tromperie; ou
+- b. lorsqu’il peut conduire à une diminution des redevances ou à un contournement des actes législatifs de la Confédération autres que douaniers.
 
-641.311
+<sup>2</sup> La Direction générale des douanes peut interdire le traitement des tabacs manufacturés si cette opération est susceptible de mettre en péril le bon déroulement du placement sous régime douanier en Suisse ou à l’étranger.
 
-Impôts
+###### Art. 31 Indication du prix sur les emballages de détail (art. 16, al. 4, LTab)
 
-Section 5
+Les indications exigées conformément à l’art. 16, al. 1, LTab doivent être imprimées en caractères lisibles et indélébiles directement sur chaque emballage de vente au détail.
 
-Prescriptions de commerce
+###### Art. 32 Tabacs manufacturés non conformes aux prescriptions (art. 16, al. 4, LTab)
 
-Art. 26
+Il est interdit d’importer et de mettre dans le commerce des tabacs manufacturés non conformes aux dispositions de la LTab et de la présente ordonnance.
 
-Surveillance des grossistes et des détaillants
-(art. 16, al. 4, LTab)
+# Section 6 Tabac indigène
 
-1 La Direction générale des douanes surveille le commerce de gros et le commerce
+###### Art. 33 Taxation par les commissions régionales (art. 28, al. 1, LTab)
 
-de détail des tabacs manufacturés dans la mesure où cette surveillance est nécessaire
-à garantir la perception des droits de douane et de l’impôt.
-2 Les grossistes et détaillants de tabacs manufacturés doivent fournir à la Direction
+<sup>1</sup> Les commissions régionales taxent le tabac offert et utilisable (lot de tabac) sur la base des prix des producteurs et de la qualité.
 
-générale des douanes tous les renseignements et papiers d’affaires exigés.
-3 La Direction générale des douanes est habilitée à faire contrôler en tout temps, sans
+<sup>2</sup> Elles sont constituées par la Fédération suisse des associations de planteurs de tabac (SwissTabac) et la Société coopérative pour l’achat du tabac indigène (SOTA), en accord avec la Direction générale des douanes.
 
-avis préalable, les entrepôts de marchandises et autres locaux commerciaux.
-Art. 27
+<sup>3</sup> Elles se composent de deux personnes représentant SwissTabac et de deux personnes représentant la SOTA.
 
-Vente par correspondance
-(art. 16, al. 4, LTab)
+<sup>4</sup> SwissTabac et la SOTA désignent alternativement un président parmi ces personnes.
 
-1 La vente par correspondance de tabacs manufacturés non imposés à des particuliers
+<sup>5</sup> Le président décide irrévocablement lorsque les membres de la commission ne peuvent s’accorder sur la taxation.
 
-n’est pas autorisée sur le territoire douanier.
-2 La Direction générale des douanes peut, sur demande, accorder des exceptions
+###### Art. 34 Bulletins de réception (art. 28, al. 1, LTab)
 
-pour d’autres tabacs manufacturés que les cigarettes et le tabac à coupe fine. Elle
-fixe les conditions et les charges.
-Art. 28
+<sup>1</sup> Les commissions établissent pour chaque lot de tabac taxé un bulletin de réception.
 
-Dépôts francs sous douane
-(art. 16, al. 4, LTab)
+<sup>2</sup> Le bulletin contient le nom du planteur, la variété, le prix et le poids net du tabac.
 
-1 Quiconque veut entreposer des tabacs manufacturés dans un dépôt franc sous
+<sup>3</sup> Il est signé par le président et, sur demande, remis à la Direction générale des douanes.
 
-douane doit l’annoncer préalablement par écrit à la Direction générale des douanes.
-2 La Direction générale des douanes peut en plus imposer cette obligation d’annon-
+<sup>4</sup> La Direction générale des douanes peut adresser aux cantons compétents une récapitulation des indications pour contrôle.
 
-cer à l’entreposeur.
-Art. 299
+###### Art. 35 Mesures de contrôle (art. 28, al. 1, LTab)
 
-Entrepôts douaniers ouverts
-(art. 16, al. 4, LTab)
+<sup>1</sup>
 
-1 Quiconque souhaite traiter ou gérer des tabacs manufacturés dans un entrepôt
+A l’issue de l’année de récolte, la SOTA envoie à la Direction générale des douanes un rapport annuel relatif au fonds de financement. Le rapport annuel doit notamment contenir les indications suivantes:
 
-douanier ouvert doit l’annoncer préalablement par écrit à la Direction générale des
-douanes.
-2 L’entreposeur ou l’entrepositaire doit tenir un inventaire des tabacs manufacturés
+- a. les prix payés aux planteurs;
+- b. les autres frais pour la réception et la fermentation du tabac;
+- c. le résultat de la fermentation et l’attribution du tabac fermenté aux fabricants;
+- d. le compte de profits et pertes et le bilan du fonds de financement.
 
-placés dans un entrepôt douanier ouvert. Cet inventaire est régi par l’art. 184 de
-l’ordonnance du 1er novembre 2006 sur les douanes10. Dans le cas particulier,
-l’administration des douanes peut exiger que des indications supplémentaires y
-soient enregistrées si cela est nécessaire au contrôle des marchandises entreposées.
+<sup>2</sup> Les organisations des planteurs de tabac et des fabricants de tabacs manufacturés contenant du tabac indigène ainsi que les entreprises de fermentation sont tenues, en tout temps, de permettre à la Direction générale des douanes de consulter leurs livres, les pièces justificatives et autres documents, de donner des renseignements complets et d’autoriser l’accès à tous les locaux commerciaux, de même qu’aux locaux servant à la prise en charge, à l’entreposage ou à la fermentation du tabac.
 
-9
-10
+###### Art. 36 Financement (art. 28, al. 2, let. b, LTab)
 
-10
+<sup>1</sup> Les fabricants et les importateurs de cigarettes et de tabac à coupe fine destinés au marché indigène versent une redevance de 0,13 centime par cigarette ou de 1 fr. 73 par kilogramme de tabac à coupe fine au fonds de financement de la SOTA.
 
-Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 2779).
-RS 631.01
+<sup>2</sup> La redevance est calculée selon les quantités indiquées dans la déclaration fiscale ou dans la déclaration en douane d’importation, et elle est due conformément aux prescriptions applicables à l’impôt sur le tabac.
 
-Imposition du tabac. O
+<sup>3</sup> Les prix aux fabricants peuvent être fixés sur la base des prix moyens, calculés sur plusieurs années, des tabacs bruts importés devant servir à la fabrication de cigarettes.
 
-Art. 30
+###### Art. 37 Appel à des organismes (art. 29 LTab)
 
-641.311
+<sup>1</sup> En ce qui concerne les tâches qui leur sont déléguées, les organismes auxquels il est fait appel sont placés sous la surveillance de la Direction générale des douanes.
 
-Traitements non admis pour les tabacs manufacturés
-(art. 16, al. 4, LTab)
+<sup>2</sup> Les statuts et règlements de gestion des organismes doivent être approuvés par la Direction générale des douanes et par l’Office fédéral de l’agriculture.
 
-1 Le traitement des tabacs manufacturés n’est pas admis:
+# Section 7 Fonds de prévention du tabagisme
 
-a.
+###### Art. 38 (art. 28, al. 2, let. c, LTab)
 
-lorsqu’il crée un risque de tromperie; ou
+<sup>1</sup> Les fabricants et les importateurs de cigarettes et de tabac à coupe fine pour le marché indigène versent une redevance de 0,13 centime par cigarette ou de 1 fr. 73 par kilogramme de tabac à coupe fine dans le fonds de prévention du tabagisme.
 
-b.
+<sup>2</sup> La redevance est calculée selon les quantités indiquées dans la déclaration fiscale ou dans la déclaration en douane d’importation, et elle est due conformément aux prescriptions applicables à l’impôt sur le tabac.
 
-lorsqu’il peut conduire à une diminution des redevances ou à un contournement des actes législatifs de la Confédération autres que douaniers.
+# Section 8 Statistiques, émoluments et intérêt moratoire
 
-2 La Direction générale des douanes peut interdire le traitement des tabacs manufac-
+###### Art. 39 Statistiques
 
-turés si cette opération est susceptible de mettre en péril le bon déroulement du
-placement sous régime douanier en Suisse ou à l’étranger.
-Art. 31
+<sup>1</sup> L’administration des douanes peut utiliser les données relatives aux tabacs manufacturés imposés à des fins statistiques. Elle respecte les exigences de la protection des données.
 
-Indication du prix sur les emballages de détail
-(art. 16, al. 4, LTab)
+<sup>2</sup> Elle peut publier les statistiques.
 
-Les indications exigées conformément à l’art. 16, al. 1, LTab doivent être imprimées
-en caractères lisibles et indélébiles directement sur chaque emballage de vente au
-détail.
-Art. 32
+###### Art. 40 Emoluments
 
-Tabacs manufacturés non conformes aux prescriptions
-(art. 16, al. 4, LTab)
+La perception d’émoluments est régie par l’ordonnance du 4 avril 2007 sur les émoluments de l’Administration fédérale des douanes[^12].
 
-Il est interdit d’importer et de mettre dans le commerce des tabacs manufacturés non
-conformes aux dispositions de la LTab et de la présente ordonnance.
+###### Art. 41 Exceptions à la perception de l’intérêt moratoire (art. 20, al. 3, LTab)
 
-Section 6
+<sup>1</sup> Le Département fédéral des finances fixe le montant jusqu’à concurrence duquel aucun intérêt moratoire n’est perçu.
 
-Tabac indigène
+<sup>2</sup> Sur demande, l’administration des douanes peut renoncer à percevoir l’intérêt moratoire dans les cas où le paiement ne serait pas raisonnablement exigible de la part du fabricant.
 
-Art. 33
+# Section 9 Commission de perception
 
-Taxation par les commissions régionales
-(art. 28, al. 1, LTab)
+###### Art. 42 (art. 48 LTab)
 
-1 Les commissions régionales taxent le tabac offert et utilisable (lot de tabac) sur la
+Pour son travail, l’administration des douanes est indemnisée à raison de 2,5 % des recettes globales (rendement brut).
 
-base des prix des producteurs et de la qualité.
-2 Elles sont constituées par la Fédération suisse des associations de planteurs de
+# Section 10 Dispositions finales
 
-tabac (SwissTabac) et la Société coopérative pour l’achat du tabac indigène (SOTA),
-en accord avec la Direction générale des douanes.
-3 Elles se composent de deux personnes représentant SwissTabac et de deux person-
+###### Art. 43 Abrogation du droit en vigueur
 
-nes représentant la SOTA.
-4 SwissTabac et la SOTA désignent alternativement un président parmi ces person-
+L’ordonnance du 15 décembre 1969 sur l’imposition du tabac[^13] est abrogée.
 
-nes.
-5 Le président décide irrévocablement lorsque les membres de la commission ne
-
-peuvent s’accorder sur la taxation.
-Art. 34
-
-Bulletins de réception
-(art. 28, al. 1, LTab)
-
-1 Les commissions établissent pour chaque lot de tabac taxé un bulletin de réception.
-
-11
-
-641.311
-
-Impôts
-
-2 Le bulletin contient le nom du planteur, la variété, le prix et le poids net du tabac.
-3 Il est signé par le président et, sur demande, remis à la Direction générale des
-
-douanes.
-4 La
-
-Direction générale des douanes peut adresser aux cantons compétents une
-récapitulation des indications pour contrôle.
-Art. 35
-
-Mesures de contrôle
-(art. 28, al. 1, LTab)
-
-1 A l’issue de l’année de récolte, la SOTA envoie à la Direction générale des douanes un rapport annuel relatif au fonds de financement. Le rapport annuel doit
-notamment contenir les indications suivantes:
-
-a.
-
-les prix payés aux planteurs;
-
-b.
-
-les autres frais pour la réception et la fermentation du tabac;
-
-c.
-
-le résultat de la fermentation et l’attribution du tabac fermenté aux fabricants;
-
-d.
-
-le compte de profits et pertes et le bilan du fonds de financement.
-
-2 Les organisations des planteurs de tabac et des fabricants de tabacs manufacturés
-
-contenant du tabac indigène ainsi que les entreprises de fermentation sont tenues, en
-tout temps, de permettre à la Direction générale des douanes de consulter leurs
-livres, les pièces justificatives et autres documents, de donner des renseignements
-complets et d’autoriser l’accès à tous les locaux commerciaux, de même qu’aux
-locaux servant à la prise en charge, à l’entreposage ou à la fermentation du tabac.
-Art. 36
-
-Financement
-(art. 28, al. 2, let. b, LTab)
-
-1 Les fabricants et les importateurs de cigarettes et de tabac à coupe fine destinés au
-
-marché indigène versent une redevance de 0,13 centime par cigarette ou de 1 fr. 73
-par kilogramme de tabac à coupe fine au fonds de financement de la SOTA.
-2 La redevance est calculée selon les quantités indiquées dans la déclaration fiscale
-
-ou dans la déclaration en douane d’importation, et elle est due conformément aux
-prescriptions applicables à l’impôt sur le tabac.
-3 Les prix aux fabricants peuvent être fixés sur la base des prix moyens, calculés sur
-
-plusieurs années, des tabacs bruts importés devant servir à la fabrication de cigarettes.
-Art. 37
-
-Appel à des organismes
-(art. 29 LTab)
-
-1 En ce qui concerne les tâches qui leur sont déléguées, les organismes auxquels il
-
-est fait appel sont placés sous la surveillance de la Direction générale des douanes.
-2 Les statuts et règlements de gestion des organismes doivent être approuvés par la
-
-Direction générale des douanes et par l’Office fédéral de l’agriculture.
-
-12
-
-Imposition du tabac. O
-
-Section 7
-
-641.311
-
-Fonds de prévention du tabagisme
-
-Art. 38
-(art. 28, al. 2, let. c, LTab)
-1 Les fabricants et les importateurs de cigarettes et de tabac à coupe fine pour le
-
-marché indigène versent une redevance de 0,13 centime par cigarette ou de 1 fr. 73
-par kilogramme de tabac à coupe fine dans le fonds de prévention du tabagisme.
-2 La redevance est calculée selon les quantités indiquées dans la déclaration fiscale
-
-ou dans la déclaration en douane d’importation, et elle est due conformément aux
-prescriptions applicables à l’impôt sur le tabac.
-
-Section 8
-
-Statistiques, émoluments et intérêt moratoire
-
-Art. 39
-
-Statistiques
-
-1 L’administration des douanes peut utiliser les données relatives aux tabacs manu-
-
-facturés imposés à des fins statistiques. Elle respecte les exigences de la protection
-des données.
-2 Elle peut publier les statistiques.
-
-Art. 40
-
-Emoluments
-
-La perception d’émoluments est régie par l’ordonnance du 4 avril 2007 sur les
-émoluments de l’Administration fédérale des douanes11.
-Art. 41
-
-Exceptions à la perception de l’intérêt moratoire
-(art. 20, al. 3, LTab)
-
-1 Le Département fédéral des finances fixe le montant jusqu’à concurrence duquel
-
-aucun intérêt moratoire n’est perçu.
-2 Sur
-
-demande, l’administration des douanes peut renoncer à percevoir l’intérêt
-moratoire dans les cas où le paiement ne serait pas raisonnablement exigible de la
-part du fabricant.
-
-Section 9
-
-Commission de perception
-
-Art. 42
-(art. 48 LTab)
-
-Pour son travail, l’administration des douanes est indemnisée à raison de 2,5 % des
-recettes globales (rendement brut).
-
-11
-
-RS 631.035
-
-13
-
-641.311
-
-Impôts
-
-Section 10
-
-Dispositions finales
-
-Art. 43
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 15 décembre 1969 sur l’imposition du tabac12 est abrogée.
-Art. 44
-
-Modification du droit en vigueur
+###### Art. 44 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…13
-Art. 45
 
-Dispositions transitoires
-(art. 11, al. 3, LTab)
+…[^14]
 
-1 Les tabacs manufacturés fabriqués et importés avant le 31 décembre 2009 et dont
+###### Art. 45 Dispositions transitoires (art. 11, al. 3, LTab)
 
-le prix de détail a été adapté en vertu de la modification de la LTab du 19 décembre
-2008 sont imposés sur la base du nouveau tarif d’impôt.
-2 Les fabricants et les importateurs peuvent mettre dans le commerce du tabac à
+<sup>1</sup> Les tabacs manufacturés fabriqués et importés avant le 31 décembre 2009 et dont le prix de détail a été adapté en vertu de la modification de la LTab du 19 décembre 2008 sont imposés sur la base du nouveau tarif d’impôt.
 
-coupe fine imposé selon l’ancien droit jusqu’au 31 mars 2010.
-Art. 46
+<sup>2</sup> Les fabricants et les importateurs peuvent mettre dans le commerce du tabac à coupe fine imposé selon l’ancien droit jusqu’au 31 mars 2010.
 
-Entrée en vigueur
+###### Art. 46 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 1er janvier 2010.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2010.
 
-12
-13
-
-14
-
-[RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376,
-2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159]
-Les mod. peuvent être consultées au RO 2009 5577.
+[^1]: RS 641.31
+[^2]: RS 632.10 annexe. Selon l’art. 5, al. 1, de la loi du 18 juin 2004 sur les publications officielles (RS 170.512), le tarif général et ses mod. ne sont pas publiés au RO. Le texte peut être consulté sur Internet à l’adresse www.ezv.admin.ch. Les mod. sont également reprises dans le tarif douanier, qui peut être consulté sur Internet à l’adresse www.tares.ch.
+[^3]: Nouvelle teneur selon le ch. 12 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+[^4]: Introduit par le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1249).
+[^5]: Introduit par le ch. I de lֹ’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1477)
+[^6]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 1477).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 20 avr. 2011, en vigueur depuis le 1er juin 2011 (RO 2011 1751).
+[^9]: RS 631.0
+[^10]: Nouvelle teneur selon le ch. I de l’O du 20 août 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 2779).
+[^11]: RS 631.01
+[^12]: RS 631.035
+[^13]: [RO 1969 1286, 1974 1021 art. 4 al. 1, 1987 2321, 1993 331 ch. I 5, 1996 590, 1997 376, 2003 2465, 2007 1469 annexe 4 ch. 25, 2008 3159]
+[^14]: Les mod. peuvent être consultées au RO 2009 5577.
