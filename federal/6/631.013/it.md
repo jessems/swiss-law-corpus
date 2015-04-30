@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/253"
 title: "Ordinanza dell’UDSC del 4 aprile 2007 sulle dogane (OD-UDSC)"
 short: "OD-UDSC"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20140801-it-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/253/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-253-20150501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle dogane
 631.013
 
 (OD-AFD)
-del 4 aprile 2007 (Stato 1° agosto 2014)
+del 4 aprile 2007 (Stato 1° maggio 2015)
 
 L’Amministrazione federale delle dogane (AFD),
 visti gli articoli 24 capoverso 4, 25 capoverso 3, 28 capoverso 2, 29 capoverso 1,
@@ -25,7 +25,7 @@ capoverso 3 e 100 capoverso 2 della legge del 18 marzo 20051 sulle dogane (LD);
 in esecuzione dell’ordinanza del 1° novembre 20062 sulle dogane (OD),
 ordina:
 
-Titolo primo: Obbligo doganale
+Titolo 1: Obbligo doganale
 Art. 1
 
 Materiale bellico della Confederazione
@@ -41,7 +41,7 @@ Spese per la distruzione di merci nel territorio doganale
 
 Le spese per la distruzione di merci nel territorio doganale sono assunte dal richiedente.
 
-Titolo secondo: Procedura d’imposizione doganale
+Titolo 2: Procedura d’imposizione doganale
 Capitolo 1: Sorveglianza del traffico merci
 Art. 3
 
@@ -701,10 +701,7 @@ che siano oggetto di un’autorizzazione della Direzione delle dogane di
 Ginevra,
 20. altre merci in quantità esigue, sempre che non soggiacciano a tributi e
 non siano destinate al commercio;
-b.
-
-in caso di assegnazione di merci al regime di transito (art. 49 LD);
-
+b.33 …
 c.
 
 in caso di assegnazione di merci al regime di ammissione temporanea
@@ -715,7 +712,7 @@ d.
 in caso di assegnazione di merci al regime del perfezionamento attivo
 secondo il regime di non riscossione semplificato e di restituzione semplificato (art. 59 LD; art. 168 cpv. 3 OD);
 
-e.33 in caso di assegnazione al regime d’esportazione (art. 61 LD) di merci
+e.34 in caso di assegnazione al regime d’esportazione (art. 61 LD) di merci
 secondo la lettera a, ad eccezione dei numeri 7–9, 15, 16 e 19;
 f.
 
@@ -758,14 +755,17 @@ di una tassa, compilare il modulo ufficiale.
 dichiarazione apponendovi la propria firma.
 
 33
+34
 
+Abrogata dal n. I dell’O dell’AFD del 25 feb. 2015, con effetto dal 1° mag. 2015
+(RU 2015 853).
 Nuovo testo giusta il n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago. 2014
 (RU 2014 2307).
 
 11
 
 631.013
-Art. 23a34
+Art. 23a35
 
 Ordinamento generale delle dogane
 
@@ -775,7 +775,7 @@ Utilizzazione della cassetta delle dichiarazioni
 Chi importa o esporta merci del traffico turistico deve depositare la dichiarazione
 doganale in una cassetta delle dichiarazioni autorizzata dalla direzione di circondario, se non è possibile o non è ammessa la dichiarazione doganale verbale o in
 un’altra forma di manifestazione della volontà.
-Art. 2435
+Art. 2436
 
 Accettazione della dichiarazione doganale in forma cartacea
 (art. 33 cpv. 2 LD)
@@ -789,7 +789,7 @@ b.
 
 la persona soggetta all’obbligo di dichiarazione l’ha depositata in una cassetta delle dichiarazioni di cui all’articolo 23a.
 
-Art. 24a36
+Art. 24a37
 
 Predichiarazione nel traffico rurale di confine
 (art. 25 cpv. 1 e 3, 28 cpv. 1 e 2 nonché 43 cpv. 1 lett. a LD; art. 118 OD)
@@ -822,9 +822,9 @@ d’apertura dell’ufficio doganale. L’importazione delle merci dichiarate de
 all’ora o al luogo del passaggio di frontiera nonché alla natura e alla quantità delle
 merci dichiarate. La notifica dei cambiamenti può avvenire per scritto o telefonicamente e deve giungere all’ufficio doganale prima dell’importazione delle merci. Per
 i cambiamenti notificati telefonicamente, l’ufficio doganale può chiedere una conferma scritta o la successiva presentazione di una prova.
-34
 35
 36
+37
 
 12
 
@@ -844,13 +844,13 @@ Dogane. O dell’AFD
 propri impiegati e collaboratori; deve contemporaneamente indicare se dette persone
 sono abilitate a effettuare la predichiarazione di cui al presente articolo.
 
-Sezione 5:37 Dichiarazione doganale verbale
+Sezione 5:38 Dichiarazione doganale verbale
 Art. 25
 
 Campo d’applicazione
 (art. 28 cpv. 1 lett. c LD)
 
-1 La dichiarazione doganale verbale è ammessa per:38
+1 La dichiarazione doganale verbale è ammessa per:39
 
 a.
 
@@ -859,12 +859,12 @@ le merci del traffico turistico;
 b.
 
 i mezzi di trasporto immatricolati per i quali l’allegato C alla Convenzione
-del 26 giugno 199039 relativa all’ammissione temporanea non richiede né
+del 26 giugno 199040 relativa all’ammissione temporanea non richiede né
 una dichiarazione doganale né una garanzia;
 
-c.40 i rimorchi esteri destinati al trasporto di cose che beneficiano dell’ammissione temporanea per trasporti transfrontalieri conformemente all’articolo 34
+c.41 i rimorchi esteri destinati al trasporto di cose che beneficiano dell’ammissione temporanea per trasporti transfrontalieri conformemente all’articolo 34
 capoverso 3 OD;
-d.41 il pesce fresco pescato nelle acque confinarie (art. 26 OD).
+d.42 il pesce fresco pescato nelle acque confinarie (art. 26 OD).
 2 L’ufficio doganale può escludere dalla dichiarazione doganale verbale la persona
 
 soggetta all’obbligo di dichiarazione se:
@@ -885,11 +885,11 @@ Accettazione della dichiarazione doganale verbale
 La dichiarazione doganale verbale è considerata accettata nel momento in cui
 l’ufficio doganale la riceve.
 
-37
 38
 39
 40
 41
+42
 
 Originaria Sez. 4.
 Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013
@@ -906,7 +906,7 @@ Introdotta dal n. I dell’O dell’AFD del 23 giu. 2014, in vigore dal 1° ago.
 
 Ordinamento generale delle dogane
 
-Sezione 6:42 Dichiarazione doganale presso un passaggio verde
+Sezione 6:43 Dichiarazione doganale presso un passaggio verde
 Art. 27
 
 Passaggio verde
@@ -942,7 +942,7 @@ non soggiacciono all’obbligo di certificati o autorizzazioni.
 al capoverso 1, la persona soggetta all’obbligo di dichiarazione deve dichiarare le
 merci secondo le disposizioni generali della legislazione doganale.
 
-Sezione 7:43 Dichiarazione doganale verde a vista nel traffico stradale
+Sezione 7:44 Dichiarazione doganale verde a vista nel traffico stradale
 Art. 29
 
 Dichiarazione doganale verde a vista
@@ -956,12 +956,12 @@ Impiego della dichiarazione doganale verde a vista
 
 1 Il conducente può impiegare la dichiarazione doganale verde a vista solamente se è
 
-alla guida di un mezzo di trasporto immatricolato per il quale l’allegato C alla Convenzione del 26 giugno 199044 relativa all’ammissione temporanea non richiede né
+alla guida di un mezzo di trasporto immatricolato per il quale l’allegato C alla Convenzione del 26 giugno 199045 relativa all’ammissione temporanea non richiede né
 una dichiarazione doganale né una garanzia, e se tutte le merci trasportate:
 
-42
 43
 44
+45
 
 14
 
@@ -999,7 +999,7 @@ doganale. Al passaggio del confine doganale la dichiarazione è considerata acce
 
 al capoverso 1, il conducente deve dichiarare le merci secondo le disposizioni generali della legislazione doganale.
 
-Sezione 8:45
+Sezione 8:46
 Targa verde di dichiarazione doganale per mezzi di trasporto pubblici
 Art. 31
 
@@ -1050,7 +1050,7 @@ pubblico lascia l’ultima fermata prima del confine doganale.
 persona soggetta all’obbligo di dichiarazione è stata informata in altro modo circa le
 disposizioni di cui al capoverso 1.
 
-45
+46
 
 Originaria Sez. 7.
 
@@ -1060,7 +1060,7 @@ Originaria Sez. 7.
 
 Ordinamento generale delle dogane
 
-Sezione 9:46
+Sezione 9:47
 Dichiarazione doganale su strade doganali con cartello di dichiarazione
 doganale
 Art. 33
@@ -1095,7 +1095,7 @@ non soggiacciono all’obbligo di certificati o autorizzazioni.
 2 L’introduzione delle merci di cui all’articolo 1 con un mezzo di trasporto è ammes-
 
 sa solamente se si tratta di un mezzo di trasporto immatricolato per il quale
-l’allegato C alla Convenzione del 26 giugno 199047 relativa all’ammissione temporanea non richiede né una dichiarazione doganale né una garanzia.
+l’allegato C alla Convenzione del 26 giugno 199048 relativa all’ammissione temporanea non richiede né una dichiarazione doganale né una garanzia.
 3 Il passaggio del confine doganale vale come dichiarazione doganale. Al passaggio
 
 del confine doganale la dichiarazione è considerata accettata.
@@ -1121,8 +1121,8 @@ Utilizzazione di una strada doganale con cartello
 al di fuori degli orari d’apertura dell’ufficio doganale, di una
 strada doganale con il cartello «Nulla da dichiarare / Merci da dichiarare» è ammessa solamente con merci del traffico turistico.
 
-46
 47
+48
 
 16
 
@@ -1150,7 +1150,7 @@ non soggiacciono all’obbligo di certificati o autorizzazioni.
 3 L’introduzione di merci di cui all’articolo 2 con un mezzo di trasporto è ammessa
 
 solamente se si tratta di un mezzo di trasporto immatricolato per il quale l’allegato C
-alla Convenzione del 26 giugno 199048 relativa all’ammissione temporanea non
+alla Convenzione del 26 giugno 199049 relativa all’ammissione temporanea non
 richiede né una dichiarazione doganale né una garanzia.
 4 Al passaggio del confine doganale la dichiarazione è considerata accettata.
 5 Se introduce nel territorio doganale o asporta da esso merci diverse da quelle di cui
@@ -1173,7 +1173,7 @@ b.
 
 del documento di trasporto timbrato dall’ufficio doganale;
 
-c.49 del documento di riferimento non timbrato relativo alle merci liberate dal
+c.50 del documento di riferimento non timbrato relativo alle merci liberate dal
 sistema «e-dec», «NCTS Esportazione» o dall’applicazione Internet «e-dec
 web».
 Art. 37
@@ -1188,8 +1188,8 @@ al più tardi il giorno lavorativo seguente la liberazione.
 
 prorogare il termine.
 
-48
 49
+50
 
 RS 0.631.24
 Nuovo testo giusta il n. I dell’O dell’AFD del 10 dic. 2012, in vigore dal 1° feb. 2013
@@ -1210,14 +1210,14 @@ Termine per la dichiarazione doganale
 1 Il destinatario autorizzato deve dichiarare presso l’ufficio doganale di controllo le
 
 merci presentate in dogana e dichiarate sommariamente al più tardi il trentesimo
-giorno seguente la presentazione in dogana.50
+giorno seguente la presentazione in dogana.51
 2 Per il rimanente si applica l’articolo 4 capoverso 2.
 
 Art. 39
 
 Modalità di pagamento
 (art. 42 cpv. 1 lett. a e d nonché 73 cpv. 3 LD; art. 15 cpv. 1 lett. a dell’O del DFF
-del 4 apr. 200751 sulle dogane)
+del 4 apr. 200752 sulle dogane)
 
 Nell’ambito della procedura accentrata di conteggio dell’AFD (PCD), lo speditore
 autorizzato o il destinatario autorizzato deve pagare l’obbligazione doganale
@@ -1231,7 +1231,7 @@ e dei necessari documenti di scorta
 1 Dopo la comunicazione del risultato della selezione, lo speditore autorizzato o il
 
 destinatario autorizzato deve presentare all’ufficio doganale di controllo i documenti
-di cui all’articolo 17 o 17a: 52
+di cui all’articolo 17 o 17a: 53
 a.
 
 prima del controllo doganale, in caso di intervento dell’ufficio doganale di
@@ -1252,9 +1252,9 @@ Documento di riferimento
 
 Lo sgombero delle merci è autorizzato sulla base:
 
-50
 51
 52
+53
 
 18
 
@@ -1485,7 +1485,7 @@ a.
 
 i membri del Corpo delle guardie di confine;
 
-b.53
+b.54
 
 i collaboratori delle Sezioni antifrode doganale delle direzioni di circondario
 e della divisione Cause penali della DGD;
@@ -1503,12 +1503,12 @@ Diritto previgente: abrogazione
 I seguenti atti normativi sono abrogati:
 1.
 
-ordinanza della Direzione generale delle dogane del 19 novembre 198754
+ordinanza della Direzione generale delle dogane del 19 novembre 198755
 concernente le merci di deposito privato;
 
 2.
 
-regolamento della Direzione generale delle dogane del 25 ottobre 196755
+regolamento della Direzione generale delle dogane del 25 ottobre 196756
 concernente il trattamento doganale di materiale di protezione civile importato dalla Confederazione.
 
 Art. 63
@@ -1517,9 +1517,9 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° maggio 2007.
 
-53
 54
 55
+56
 
 22
 
@@ -1537,41 +1537,32 @@ Allegato
 
 Rilascio di autorizzazioni da parte degli uffici doganali
 Gli uffici doganali autorizzano il perfezionamento delle merci menzionate qui
-appresso, a condizione che l’imposizione sia effettuata conformemente alla procedura prescritta dagli articoli 1 e 2 dell’ordinanza del DFF del 4 aprile 200756 concernente il traffico di perfezionamento:
+appresso, a condizione che l’imposizione sia effettuata conformemente alla procedura prescritta dagli articoli 1 e 2 dell’ordinanza del DFF del 4 aprile 200757 concernente il traffico di perfezionamento:
 Merce
-
-56
 
 Generi di perfezionamento
 
-a.
-
-Merci private di ogni genere
+a. Merci private di ogni genere
 
 Perfezionamento di ogni genere
 
-b.
-
-Merci commerciali di ogni genere
+b. Merci commerciali di ogni genere
 
 Riparazione; restauro; lavorazione
-della superficie come stampa,
-laccatura, levigatura, fustellatura,
-o simili
+della superficie come stampa, laccatura,
+levigatura, fustellatura, o simili
 
-c.
-
-Macchine, apparecchi, software
+c. Macchine, apparecchi, software
 
 Modifica, aggiornamento
 
-d.
-
-Mezzi di trasporto di ogni genere
+d. Mezzi di trasporto di ogni genere
 (compresi gli accessori)
 
 Lavori di carrozzeria, trasformazione,
 montaggio o simili
+
+57
 
 RS 631.016
 
