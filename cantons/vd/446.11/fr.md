@@ -1,996 +1,261 @@
 ---
 jurisdiction: "VD"
 number: "446.11"
-title: "LOI sur les activités culturelles"
+title: "LOI sur la vie culturelle et la création artistique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/91629/fr"
+version: "2015-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/446.11?id=006d6aa9-54d8-4d88-9592-9a05001ce852"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18390"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 19.09.1978, entrée en vigueur le 01.01.1979 - Etat au 01.01.2015 (en vigueur)
-
 LOI
-sur les activités culturelles
-(LAC)
 
-446.11
+sur la vie culturelle et la création artistique
 
-du 19 septembre 1978
+(LVCA)
+
+du 8 avril 2014
 
 LE GRAND CONSEIL DU CANTON DE VAUD
 
+vu les articles 18 et 53 de la Constitution du Canton de Vaud du 14 avril 2003[^1]
+
+vu la loi du 22 février 2005 sur les subventions[^2]
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-
-But, généralités
-
-Art. 1
-But
-1
-La présente loi a pour but de promouvoir et de soutenir les activités culturelles et la formation culturelle.
-Art. 2
-Champ d'application
-1
-Le champ d'application de la présente loi s'étend notamment aux domaines suivants:
-– musique;
-– lettres;
-– théâtre;
-– beaux-arts;
-– arts appliqués;
-– art chorégraphique;
-– art photographique et cinématographique;
-– arts populaires;
-– radio et télévision;
-– sciences;
-– archives;
-– bibliothèques;
-– musées.
-2
-Il s'étend également à la formation culturelle.
-Art. 3
-Mission de l'Etat
-1
-Pour atteindre le but défini à l'article premier, l'Etat peut:
-1. soutenir les efforts entrepris par des communes ou des associations de communes en faveur des activités culturelles
-et de la formation culturelle;
-2. accorder son aide à des personnes physiques ou à des institutions privées ou semi-publiques pour encourager leur
-activité dans le domaine culturel ou dans le domaine de la formation culturelle;
-3. créer et gérer des institutions publiques destinées à favoriser la vie culturelle, telles que bibliothèques, archives,
-musées.
-Art. 4
-Liberté de création et d'expression
-1
-Dans l'application de la présente loi, l'Etat respecte la liberté de la création et de l'expression culturelles.
-Art. 5 8
-1
-
-Sauf dispositions contraires, l'exécution des tâches attribuées à l'Etat par la présente loi et ses règlements d'exécution
-incombe au département en charge de la culture (ci-après : le département).
-Art. 6
-Organes consultatifs
-1
-Le Conseil d'Etat nomme:
-– une Commission cantonale des activités culturelles A;
-– une Commission cantonale de la formation culturelle B.
-2
-Ces commissions sont des organes consultatifs. Elles comprennent onze à quinze membres choisis dans les milieux
-intéressés à la vie et à la formation culturelles. Elles peuvent déléguer leurs compétences à des sous-commissions
-permanentes ou occasionnelles. Leur organisation est réglée par le Conseil d'Etat.
-
-446.11
-
-L. activités culturelles
-
-Chapitre II
-SECTION I
-
-Institutions publiques
-DISPOSITIONS COMMUNES
-
-Art. 7
-Institutions gérées par l'Etat 1
-1
-L'Etat gère les institutions culturelles suivantes:
-1. les Archives cantonales;
-2. la Bibliothèque cantonale et universitaire;
-3. le Musée cantonal des beaux-arts;
-4. les autres musées cantonaux;
-5. l'Ecole cantonale d'art de Lausanne.
-2
-Ces institutions sont rattachées au département, à l'exception du Musée militaire vaudois qui dépend du Département de la
-justice, de la police et des affaires militaires A.
-Art. 8
-Organisation 6
-1
-Chacune des institutions culturelles mentionnées à l'article 7 fait l'objet d'un règlement d'application édicté par le Conseil
-d'Etat A.
-2
-Le personnel de ces institutions est soumis à la loi sur le personnel de l'Etat de Vaud et à ses dispositions d'application B.
-3
-Le Conseil d'Etat peut placer deux ou plusieurs des musées cantonaux sous la responsabilité d'un seul directeur.
-Art. 9
-Achats 7
-1
-Les collections et l'équipement de ces institutions sont complétés par des achats, des dons, des legs ou des dations en
-paiement d'impôts au sens de la loi sur la dation en paiement d'impôts sur les successions et donations A.
-2
-Ces institutions peuvent aussi accepter des dépôts.
-3
-Chacun de leurs directeurs ou conservateurs choisit les achats nécessaires à son institution et propose leur acquisition au
-département compétent.
-Art. 10
-Accès du public 3
-1
-L'accès des salles de lecture des Archives cantonales et de la Bibliothèque cantonale et universitaire est gratuit.
-2
-Dans les musées cantonaux, un droit d'entrée, fixé par le Conseil d'Etat, est perçu pour toutes les expositions permanentes
-ou temporaires; le Conseil d'Etat décide des exceptions.
-Art. 11
-Animation
-1
-Chacune de ces institutions veille à faire bénéficier l'ensemble du canton de son activité et de ses collections, notamment
-par le moyen d'expositions, de publications, etc.
-
-SECTION II
-
-ARCHIVES CANTONALES
-
-Art. 12 9
-
-…
-
-9
-
-…
-
-Art. 14 9
-
-…
-
-Art. 13
-
-SECTION III
-
-BIBLIOTHÈQUE CANTONALE ET UNIVERSITAIRE
-
-Art. 15
-Mission 7
-1
-La Bibliothèque cantonale et universitaire Aa notamment pour mission d'acquérir, de recueillir, de conserver et de mettre à
-la disposition du public:
-1. des ouvrages intéressant la population en général;
-2. les ouvrages nécessaires à l'étude des disciplines enseignées à l'Université;
-3. les ouvrages imprimés ou édités dans le canton de Vaud, qui doivent lui être remis en application de l'article 5 de la
-loi sur la presse du 14 décembre 1937 (dépôt légal) B;
-4. des manuscrits, lettres, mémoires et autres supports d'information (tels que disques, bandes magnétiques, films,
-microfilms) présentant un intérêt littéraire, historique, culturel ou scientifique;
-5. les publications d'utilité publique que les sociétés savantes lui remettent en vertu des conventions passées avec l'Etat.
-2
-La Bibliothèque cantonale et universitaire peut aussi recevoir en dépôt des manuscrits précieux que leurs propriétaires
-désirent mettre en sécurité. Elle recueille et assure la conservation des documents (imprimés, éditions rares, manuscrits,
-etc.) qui lui sont confiés en vertu de la loi sur la dation en paiement d'impôts sur les successions et les donations C.
-Art. 16
-Relations avec les universités
-1
-Le Conseil d'Etat règle les relations entre l'Université de Lausanne et la Bibliothèque cantonale et universitaire.
-2
-Cette bibliothèque entretient les relations d'échange entre l'Université de Lausanne et les autres universités en ce qui
-concerne les écrits académiques.
-
-Culture, encouragement à la culture
-
-446.11
-
-Art. 17
-Consultation des documents
-1
-Le prêt et la consultation des documents de la Bibliothèque cantonale et universitaire sont réglés par le Conseil d'Etat.
-2
-En règle générale, le prêt et la consultation de ces documents sont gratuits.
-Art. 18
-Fonds de la Bibliothèque cantonale et universitaire
-1
-Le Fonds de la Bibliothèque cantonale et universitaire est destiné à faciliter les achats d'ouvrages, publications et autres
-documents nécessaires à cette bibliothèque.
-2
-Il est alimenté:
-1. par un crédit annuel porté au budget du département;
-2. par des dons ou des legs.
-3
-Il est géré par le Département des finances.
-
-SECTION IV
-
-MUSÉE CANTONAL DES BEAUX-ARTS
-
-Art. 19
-Mission
-1
-Le Musée cantonal des beaux-arts a pour mission:
-1. d'acquérir, d'accepter en dépôt, de conserver et de faire connaître au public:
-a. des collections d'oeuvres appartenant aux arts plastiques en général;
-b. des exemples caractéristiques de la production des artistes d'origine vaudoise ou ayant accompli une grande
-partie de leur carrière dans le canton de Vaud;
-2. d'organiser en Suisse et à l'étranger des expositions temporaires fixes ou itinérantes répondant aux buts définis sous
-chiffre 1 ci-dessus;
-3. de gérer une bibliothèque consacrée aux publications concernant les arts plastiques;
-4. de promouvoir et d'animer la vie culturelle du canton dans le domaine des arts plastiques.
-Art. 20
-Fonds du Musée des beaux-arts
-1
-Le Fonds du Musée cantonal des beaux-arts (anciennement Fonds des beaux-arts) est destiné à faciliter les achats
-d'oeuvres d'art et l'organisation des expositions temporaires spéciales.
-2
-Il est alimenté:
-1. par un crédit annuel porté au budget du département;
-2. par des dons ou des legs.
-3
-Il est géré par le Département des finances.
-
-SECTION V
-
-AUTRES MUSÉES CANTONAUX
-
-Art. 21
-Liste des musées
-1
-Les autres musées cantonaux sont:
-1. le Musée d'archéologie et d'histoire;
-2. le Musée d'ethnographie;
-3. le Musée de la Cathédrale;
-4. le Musée de l'image;
-5. le Musée de géologie;
-6. le Musée de zoologie;
-7. le Musée de botanique;
-8. les Jardins botaniques;
-9. le Cabinet des médailles A;
-10. le Musée romain d'Avenches;
-11. le Musée militaire vaudois à Morges.
-2
-Le Conseil d'Etat peut créer d'autres musées.
-Art. 22
-Mission
-1
-Les musées cantonaux énumérés à l'article 21 ont notamment pour mission, chacun selon sa spécialité et son organisation:
-1. d'acquérir, d'accepter en dépôt, de préparer, de conserver et de faire connaître des collections d'objets et de
-documents destinés à la population, aux étudiants, aux chercheurs, ainsi qu'aux élèves des établissements scolaires;
-2. d'étudier ces collections et de publier le résultat de ces études;
-3. de gérer une bibliothèque consacrée aux publications concernant leur discipline;
-4. d'organiser des expositions temporaires ou itinérantes.
-
-446.11
-
-L. activités culturelles
-
-Art. 23
-Trouvailles
-1
-Les curiosités naturelles ou les antiquités découvertes dans le sol et qui, en vertu de l'article 724 du Code civil A,
-deviennent la propriété de l'Etat, doivent être signalées au Département des travaux publics et seront, suivant leur nature,
-déposées dans les musées cantonaux ou les musées locaux officiels appropriés (art. 68 et suivants de la loi cantonale du 10
-décembre 1969 sur la protection de la nature, des monuments et des sites) B.
-2
-En ce qui concerne les trouvailles monétaires qui tombent sous le coup de l'article 723, al. 2, du Code civil parce qu'elles
-offrent un intérêt scientifique, l'Etat peut faire application de l'article 724 du Code civil et les faire déposer au Cabinet des
-médailles.
-
-SECTION VI
-
-ECOLE CANTONALE D'ART DE LAUSANNE
-
-Art. 24
-Mission 1
-1
-L'Ecole cantonale d'art de Lausanne a pour mission de donner à ses étudiants une formation artistique, de les préparer aux
-carrières d'art, ainsi qu'aux professions de l'enseignement et de la communication visuelle.
-2
-Elle peut organiser des cours de perfectionnement.
-Art. 25
-Organisation de l'enseignement
-1
-L'école comprend quatre divisions consacrées respectivement à l'étude des beaux-arts, de l'audiovisuel, du graphisme et
-du design.
-2
-Le plan d'études de chacune des divisions est fixé dans un programme adopté par le département.
-Art. 26
-Conseil de l'école 1
-1
-Le Conseil de l'Ecole cantonale d'art de Lausanne est nommé par le Conseil d'Etat.
-2
-Il comprend onze à treize membres, soit:
-1. sept à neuf membres choisis dans les milieux intéressés par l'activité de l'Ecole;
-2. quatre membres qui en font partie de droit: le chef du Service de l'enseignement supérieur, des affaires culturelles et
-des cultes A, le directeur de l'Ecole, un représentant du corps enseignant et un représentant des étudiants.
-3
-Il est appelé à donner son préavis sur:
-1. les problèmes en relation avec l'enseignement dispensé à l'Ecole;
-2. les questions touchant les buts, la structure, l'organisation et le plan d'études de l'Ecole;
-3. le choix du corps enseignant.
-Art. 27 1, 10
-
-…
-
-Chapitre III
-
-Activités culturelles des communes et des personnes et institutions privées
-
-Art. 28
-Modalités des aides de l'Etat
-1
-Pour soutenir les efforts des communes dans le domaine culturel et pour encourager les activités culturelles de personnes
-physiques ou d'institutions privées ou semi-publiques, l'Etat peut notamment:
-1. accorder des garanties de déficit ou des subventions pour des manifestations offertes au public, telles que concerts,
-spectacles, festivals, expositions;
-2. accorder des subventions pour faciliter le fonctionnement d'institutions culturelles dont l'importance dépasse le cadre
-régional;
-3. encourager l'activité et le développement des musées régionaux appartenant à des communes ou à des institutions
-privées;
-4. commander ou acheter des oeuvres telles que tableaux, sculptures, publications, oeuvres musicales, disques, films;
-5. accorder des subventions ou des bourses pour permettre à des artistes de créer, de réaliser, d'interpréter, de diffuser
-ou de faire connaître une oeuvre ou une activité culturelle déterminée;
-6. décerner des prix pour distinguer les efforts de créateurs ou d'interprètes particulièrement dignes d'intérêt;
-7. encourager l'organisation de concours;
-8. appuyer les travaux de recherche en matière culturelle;
-9. accorder des bourses de spécialisation ou de perfectionnement en faveur de personnes responsables de la vie
-culturelle dans une ou plusieurs communes, dans l'ensemble du canton ou dans le cadre d'une ou de plusieurs
-institutions privées;
-10. encourager la mise à disposition, dans les bâtiments cantonaux, communaux ou paroissiaux, de locaux pouvant être
-utilisés pour des activités culturelles;
-11. soutenir les institutions sans but lucratif qui donnent une formation artistique, dans la mesure où il n'existe pas
-d'autres institutions officielles ou soutenues par l'Etat qui rendent les mêmes services;
-12. encourager d'une manière générale des actions tendant à susciter l'intérêt de la population pour les activités
-culturelles et à l'inciter à y participer activement.
-
-Culture, encouragement à la culture
-
-446.11
-
-Art. 29
-Financement
-1
-Les crédits nécessaires aux aides de l'Etat destinées à encourager, selon les modalités définies à l'article 28, des activités
-culturelles professionnelles ou non relevant des domaines énumérés à l'article 2, al. 1, sont votés par le Grand Conseil dans
-le cadre du budget annuel.
-2
-Ils sont inscrits au budget du département.
-3
-Le Conseil d'Etat peut charger des institutions privées ou semi-publiques d'attribuer les aides de l'Etat dans certains
-domaines particuliers.
-Art. 30
-Conditions
-1
-Il n'existe pas de droit à l'obtention des aides de l'Etat.
-2
-Ces aides peuvent être soumises à des conditions.
-3
-L'Etat peut subordonner sa contribution financière à des prestations appropriées des communes ou des particuliers
-intéressés.
-Art. 31
-Requête et contrôle
-1
-Toute requête doit être précise, accompagnée d'un budget et d'un plan de financement.
-2
-En principe aucune aide ne peut être accordée lorsque la manifestation culturelle pour laquelle elle est demandée a déjà eu
-lieu.
-3
-Les bénéficiaires doivent rendre compte au département de l'utilisation des aides reçues.
-Art. 32
-Coordination et collaboration
-1
-L'Etat veille à une coordination judicieuse des efforts culturels et des moyens mis en oeuvre, en tenant compte de la
-variété des formes de l'expression artistique.
-2
-Il stimule la collaboration entre les communes dans le domaine culturel. A cet effet, il les encourage à se grouper afin de
-soutenir ensemble des institutions ou des activités culturelles profitant aux habitants de plusieurs communes.
-3
-Selon les cas, il peut subordonner ses aides à l'existence d'arrangements intercommunaux conclus dans un tel but.
-Art. 33
-Fonds cantonal des activités culturelles
-1
-Le Fonds cantonal des activités culturelles est institué pour accorder des aides selon les modalités définies à l'article 28
-pour des activités culturelles professionnelles ou non relevant des domaines énumérés à l'article 2, al. 1, et qui n'ont pas été
-expressément prévues au budget annuel.
-2
-L'utilisation de ce fonds est réglée par le Conseil d'Etat.
-Art. 34
-Ressources
-1
-Ce fonds est alimenté:
-1. par un crédit annuel porté au budget du département;
-2. par des dons ou des legs;
-3. par les soldes non utilisés des crédits alloués en vertu des articles 29 et 36, al. 4.
-2
-Il est géré par le Département des finances.
-Art. 35 8
-1
-
-Les aides prélevées sur le Fonds cantonal des activités culturelles dans le but de répondre aux requêtes adressées à l'Etat,
-sont décidées par le département sur proposition de la Commission des activités culturelles.
-2
-…
-Art. 36
-1
-
-Animation artistique 2
-a) des bâtiments de l'Etat
-
-Les crédits accordés par le Grand Conseil pour les bâtiments édifiés ou rénovés par l'Etat et qui figurent au budget
-d'investissement comprennent, pour l'animation artistique de l'édifice, un montant proportionnel au coût des travaux de
-construction ou de rénovation.
-2
-Ce montant est calculé, sur le coût de construction proprement dit, selon un barème fixé par le Conseil d'Etat. Celui-ci
-règle également les modalités d'utilisation des montants ainsi réservés à l'animation artistique des bâtiments.
-3
-La Commission des activités culturelles est représentée dans les organes consultatifs chargés de se prononcer sur le choix
-de ces animations artistiques.
-4
-Le solde non utilisé du montant prévu pour l'animation artistique d'un bâtiment ou l'entier de ce montant lorsqu'il s'agit
-d'un bâtiment qui ne se prête pas à une telle animation est versé sans destination particulière au Fonds cantonal des activités
-culturelles (art. 33. et suivants).
-5
-Les frais de restauration de bâtiments ou de parties de bâtiments considérés comme monuments historiques ne sont pas
-pris en compte pour le calcul du montant destiné à l'animation artistique.
-
-446.11
-Art. 37
-
-L. activités culturelles
-
-b) des bâtiments subsidés par l'Etat
-
-1
-
-Les subventions accordées par l'Etat pour la construction ou la rénovation des bâtiments d'utilité publique tiennent compte
-des sommes affectées à leur animation artistique.
-
-Chapitre IV
-
-Formation culturelle
-
-Art. 38
-Actions de l'Etat 4, 5
-1
-Indépendamment de ce qui est prévu par la législation sur l'instruction publique et sur la formation professionnelle A, l'Etat
-peut encourager notamment :
-1. l'organisation de cours, de conférences ou de manifestations éducatives mise sur pied par des communes, des
-institutions semi-publiques ou par des institutions privées qui ne poursuivent aucun but lucratif;
-2. L'enseignement professionnel de la musique et du théâtre est à la charge de l'Etat;
-3. la formation des responsables, des animateurs et du personnel enseignant des institutions s'occupant de la formation
-culturelle;
-4. la mise à disposition, dans les bâtiments cantonaux, communaux ou paroissiaux de locaux et d'équipements pouvant
-être utilisés pour la formation culturelle;
-5. l'activité de la Fondation de la Bibliothèque Pour Tous;
-6. la création ou la réorganisation de bibliothèques de lecture publique par des communes, des associations de
-communes ou des institutions privées;
-7. l'utilisation, d'entente avec les autorités compétentes, de la radio, de la télévision ainsi que d'autres moyens
-audio-visuels pour la formation culturelle.
-Art. 39
-Financement
-1
-Les crédits nécessaires aux aides de l'Etat, selon les modalités définies à l'article 38, sont votés par le Grand Conseil dans
-le cadre du budget annuel.
-2
-Ils sont inscrits au budget du département.
-Art. 40
-Fonds cantonal de la formation culturelle
-1
-Le Conseil d'Etat peut instituer un Fonds cantonal de la formation culturelle Adestiné à accorder des aides selon les
-modalités définies à l'article 38 dans les cas qui n'ont pas été expressément prévus au budget annuel.
-Art. 41
-Participation des communes
-1
-L'Etat peut subordonner l'octroi de son aide à une participation financière appropriée de la ou des communes intéressées.
-Art. 42
-Coordination
-1
-L'Etat s'efforce de coordonner les activités des diverses institutions s'occupant de la formation culturelle.
-2
-Il peut subordonner l'octroi de son aide à l'existence de cette coordination.
-Art. 43
-Conditions
-1
-Pour pouvoir bénéficier de l'aide de l'Etat, les institutions en faveur de la formation culturelle doivent remplir les
-conditions suivantes:
-1. présenter une requête précise accompagnée d'un budget et d'un plan de financement;
-2. définir leurs objectifs et leurs programmes d'enseignement et les faire approuver par le département;
-3. avoir recours aux services d'un personnel enseignant qualifié;
-4. remettre au département leurs comptes annuels;
-5. fournir, sur demande, au département, un rapport d'activité ainsi que des renseignements statistiques relatifs au
-nombre des cours donnés, à celui des participants à l'effectif du personnel enseignant.
-
-Chapitre V
-
-Dispositions transitoires et finales
-
-Art. 44
-Transfert de fonds
-1
-Les montants à disposition du Fonds cantonal des arts et des lettres sont transférés au Fonds des activités culturelles.
-Art. 45
-Règlements d'exécution
-1
-Le Conseil d'Etat arrête les règlements nécessaires à l'exécution de la présente loi.
-Art. 46
-Entrée en vigueur
-1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 27, chiffre 2,
-de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
-Entrée en vigueur : 01.01.1979.
-
-en vigueur
-Etat au 01.01.2015
-
-Tableau des modifications ( LAC )
-
-446.11
-
-Actes liés
-
-Loi sur les activités culturelles (LAC)
-EMPL :
-12.09.1978 am 1338
-
-du 19.09.1978
-
-(RA/FAO 1978 252)
-
-ev le 01.01.1979
-
-1er débat :
-12.09.1972 pm 1425,
-13.09.1978 pm 1654, 1664
-
-2ème débat :
-19.09.1978 am 1725, 1729
-
-3ème débat :
-19.09.1978 am 1729, 1730
-
-(RA/FAO 1978 252)
-
-Abrogé par loi du 08.04.2015 sur la vie culturelle et la création artistique (RSV 446.11)
-
-446.11-01
-
-modif. en
-bloc le 04.12.1985
-
-(RA/FAO 1985 536)
-
-EMPL :
-02.12.1985 pm 1103
-
-1er débat :
-02.12.1985 pm 1114, 1117
-
-2ème débat :
-04.12.1985 pm 1277, 1279
-
-Art.
-7
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-Modification
-
-historique
-
-Alinéa(s)
-1
-
-24
-
-ev le 04.02.1986
-
-(RA/FAO 1985 536)
-
-26
-
-1
-
-Modification
-
-historique
-
-27
-
-1
-
-Modification
-
-historique
-
-446.11-02
-
-modif. en
-bloc le 22.06.1992
-
-(RA/FAO 1992 233)
-
-EMPL :
-15.06.1992 pm 373
-
-1er débat :
-15.06.1992 pm 379
-
-2ème débat :
-22.06.1992 pm 564
-
-Art.
-36
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-446.11-03
-
-modif. en
-bloc le 12.09.1995
-
-(RA/FAO 1995 339)
-
-EMPL :
-04.09.1995 pm 1324
-
-1er débat :
-04.09.1995 pm 1335, 1338
-
-2ème débat :
-12.09.1995 am 2356, 2357,
-2358
-
-Art.
-10
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-
-446.11-04
-
-modif. en
-bloc le 14.12.1999
-
-(RA/FAO 1999 778)
-
-EMPL :
-29.11.1999 pm 5185
-
-1er débat :
-30.11.1999 pm 5572, 5575
-
-2ème débat :
-14.12.1999 am 6695
-
-Art.
-38
-
-En vigueur le
-
-Etat
-Modification
-
-Alinéa(s)
-1 ch.1
-
-446.11-05
-
-modif. en
-bloc le 05.12.2001
-
-(RA/FAO 2001 777)
-
-EMPL :
-04.12.2001 pm 5840
-
-1er débat :
-04.12.2001 pm 6294
-
-2ème débat :
-05.12.2001 pm 6392, 6394
-
-ev le 01.09.1992
-
-(RA/FAO 1992 233)
-
-historique
-
-ev le 01.01.1996
-
-(RA/FAO 1995 339)
-
-historique
-
-ev le 01.01.2001
-
-(RA/FAO 1999 778)
-
-historique
-
-ev le 01.01.2002
-
-(RA/FAO 2001 777)
-
-il convient de consulter le décret du 5.12.2001 réglant le ﬁnancement transitoire des tâches transférées dans le cadre d¿EtaCom, publié au RA 2001
-815, qui modifie provisoirement cet article
-Art.
-38
-
-Alinéa(s)
-1 ch.1
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-446.11-06
-
-modif. en
-bloc le 18.01.2005
-
-(RA/FAO 01.03.2005)
-
-EMPL :
-08.12.2004 pm 5995
-
-1er débat :
-11.01.2005 pm 6908
-
-2ème débat :
-18.01.2005 am 6974
+# Chapitre I But, champ d'application, principes et missions
 
-Art.
-8
+###### Art. 1 But
 
-En vigueur le
+<sup>1</sup> La présente loi a pour but d'encourager et de soutenir la vie culturelle et la création artistique dans leur diversité, en tant qu'activités essentielles, signifiantes et prospectives, d'une société démocratiquement organisée et socialement développée, et en tant qu'expressions d'un héritage collectif de la communauté.
 
-Etat
-Modification
+<sup>2</sup> Elle vise aussi à favoriser l'accès et la participation à la culture.
 
-Alinéa(s)
-2
+###### Art. 2 Champ d'application
 
-ev le 01.05.2005
+<sup>1</sup> La présente loi s'applique notamment aux domaines suivants : musique, littérature, arts de la scène, arts plastiques, arts visuels, arts appliqués et arts populaires.
 
-(RA/FAO 26.04.2005)
+<sup>2</sup> Le soutien de l'Etat aux activités culturelles menées par ou dans le cadre d'une institution patrimoniale ou muséale est réglé par la loi spécifique au patrimoine mobilier et immatériel[^3] .
 
-historique
+###### Art. 3 Principes
 
-446.11-07
+<sup>1</sup> L'initiative en matière culturelle appartient en priorité aux individus et aux organismes privés.
 
-modif. en
-bloc le 27.09.2005
+<sup>2</sup> L'Etat et les communes respectent la liberté de la création et de l'expression culturelles.
 
-(RA/FAO 21.10.2005)
+<sup>3</sup> Ils s'efforcent d'assurer la diversité de l'offre culturelle sur l'ensemble du territoire cantonal.
 
-ev le 01.01.2006
+<sup>4</sup> La présente loi n'instaure pas un droit aux subventions.
 
-EMPL :
-20.09.2005 am 3720
+###### Art. 4 Définitions
 
-1er débat :
-20.09.2005 pm 3764
+<sup>1</sup> Au sens de la présente loi, la notion de "ville-centre" signifie une entité politique ayant une ou des activités culturelles significatives sur le plan régional ou cantonal.
 
-2ème débat :
-27.09.2005 am 4082
+<sup>2</sup> Au sens de la présente loi, la "médiation culturelle" est un domaine professionnel qui consiste à mettre en relation des publics et le champ culturel, représenté par des institutions, des lieux culturels ou des artistes.
 
-3ème débat :
-27.09.2005 am 4082
+###### Art. 5 Missions de l'Etat
 
-Art.
-9
+<sup>1</sup> Dans le cadre de sa politique culturelle, l'Etat soutient :
 
-Alinéa(s)
-1
+- a. la création artistique professionnelle ;
+- b. la diffusion de l'offre culturelle professionnelle ;
+- c. la coopération, la coordination et les échanges culturels aux niveaux intercantonal, national et, le cas échéant, international ;
+- d. l'accès à l'offre culturelle ;
+- e. la sensibilisation à la culture, et ce dès le plus jeune âge ;
+- f. la médiation culturelle.
 
-En vigueur le
+<sup>2</sup> Il présente les lignes directrices de sa politique culturelle une fois par législature.
 
-Etat
-Modification
+<sup>3</sup> Il encourage à titre subsidiaire les activités culturelles des communes, notamment des villes-centres.
 
-historique
+<sup>4</sup> Il encourage la coordination des activités culturelles menées par les communes, notamment les villes-centres. Il encourage la collaboration entre elles.
 
-15
+###### Art. 6 Missions des communes
 
-2
+<sup>1</sup> Les communes et plus particulièrement les villes-centres peuvent, notamment dans le cadre de leur politique culturelle, contribuer aux missions définies à l'article 5, alinéa 1.
 
-Modification
+<sup>2</sup> Elles peuvent favoriser la réalisation de projets culturels ponctuels ou inscrits dans la durée d'importance régionale et suprarégionale.
 
-historique
+<sup>3</sup> Elles peuvent se coordonner pour déterminer une politique culturelle régionale ou suprarégionale commune.
 
-446.11-08
+<sup>4</sup> Elles veillent à l'animation culturelle locale.
 
-modif. en
-bloc le 01.11.2005
+###### Art. 7 Autorité cantonale compétente
 
-EMPL :
-25.10.2005 pm 4407
-Art.
-5
+<sup>1</sup> Le département en charge de la culture (ci-après : le département) exerce les attributions de l'Etat prévues par la présente loi. Il peut déléguer ses compétences au service en charge de la culture (ci-après : le service).
 
-Alinéa(s)
+<sup>2</sup> Il peut requérir le préavis des commissions prévues à l'article 16 lorsqu'il le juge nécessaire.
 
-35
-35
+# Chapitre II Prestations de l'Etat et des communes
 
-(RA/FAO 22.11.2005)
+## Section I Généralités
 
-ev le 01.01.2006
+###### Art. 8 Prestations de l'Etat et des communes
 
-(RA/FAO 13.12.2005)
+<sup>1</sup> Pour atteindre les buts fixés à l'article premier, l'Etat et les communes peuvent notamment :
 
-(RA/FAO 17.01.2006)
+- a. allouer des subventions sous forme :
+  - de prestations pécuniaires, notamment de couverture de déficit ;
+  - d'avantages économiques, notamment la mise à disposition de locaux dont l'Etat ou les communes sont propriétaires ou d'ateliers que ces derniers louent en Suisse ou à l'étranger, ou d'autres avantages en nature ;
+  - de prêts à des conditions préférentielles ;
+  - de cautionnements ou autres garanties ;
+- b. attribuer des prix ou des bourses ;
+- c. acheter ou commander des oeuvres ;
+- d. apporter un soutien sous forme de conseils, de recommandations, ou de patronage.
 
-2ème débat :
-01.11.2005 am 4751
-En vigueur le
+<sup>2</sup> Ces prestations peuvent être attribuées à titre ponctuel, ou peuvent avoir un caractère durable.
 
-Etat
-Modification
+###### Art. 9 Activités subventionnées
 
-historique
+<sup>1</sup> Par l'octroi de subventions, l'Etat contribue notamment :
 
-1
+- a. au fonctionnement d'institutions culturelles ;
+- b. à l'organisation de manifestations culturelles et artistiques ;
+- c. à la création, l'accueil, la promotion et la diffusion de spectacles et de concerts ;
+- d. à la réalisation, la promotion et la diffusion d'oeuvres artistiques ;
+- e. à la sensibilisation à la culture et à l'art ;
+- f. à la médiation culturelle ;
+- g. à des travaux de recherche artistique ;
+- h. aux échanges culturels ;
+- i. à l'équipement de lieux culturels.
 
-Modification
+###### Art. 10 Financement subsidiaire des institutions et manifestations culturelles d'importance régionale ou suprarégionale par l'Etat
 
-historique
+<sup>1</sup> Dans le cadre de sa politique culturelle, l'Etat encourage à titre subsidiaire les institutions et manifestations culturelles d'importance régionale et suprarégionale soutenues par une ville-centre ou par une ou plusieurs communes.
 
-2
+<sup>2</sup> Les subventions sont octroyées par le biais de conventions au sens de l'article 17 de la loi.
 
-Abrogation
+<sup>3</sup> Les autres collectivités publiques qui octroient des subventions à ces institutions ou à ces manifestations sont également parties à ces conventions qui fixent notamment les montants des subventions versées par chacune des collectivités publiques concernées.
 
-historique
+<sup>4</sup> Le Conseil d'Etat fixe les critères déterminant l'importance régionale ou suprarégionale, en principe par le biais d'une convention cadre Etat-communes.
 
-446.11-09
+## Section II Financement des prestations de l'Etat
 
-modif. en
-bloc le 14.06.2011
+###### Art. 11 Financement cantonal
 
-(RA/FAO 28.06.2011)
+<sup>1</sup> Les prestations de l'Etat sont financées par :
 
-ev le 01.01.2012
+- a. les montants prévus à cet effet au budget ;
+- b. les fonds suivants inscrits au bilan de l'Etat :
+  - 1. le fonds cantonal des arts de la scène ;
+  - 2. le fonds cantonal de sensibilisation à la culture ;
+  - 3. le fonds cantonal des activités culturelles.
 
-(RA/FAO 23.08.2011)
-Actes liés
+###### Art. 12 Financement inscrit au budget
 
-Art.
-12
+<sup>1</sup> Les montants figurant au budget du département servent à financer les aides régulières, annuelles, attribuées à des institutions ou manifestations présentant un caractère pérenne.
 
-Alinéa(s)
+###### Art. 13 Fonds cantonal des arts de la scène
 
-En vigueur le
+<sup>1</sup> Le fonds cantonal des arts de la scène est institué pour accorder ponctuellement à la création professionnelle et indépendante des arts de la scène des aides financières non prévues expressément au budget de l'Etat.
 
-Etat
-Abrogation
+<sup>2</sup> Il est financé :
 
-historique
+- par un crédit inscrit au budget ;
+- par des dons ou des legs.
 
-13
+<sup>3</sup> Il dispose d'un règlement[^4] spécifique.
 
-Abrogation
+###### Art. 14 Fonds cantonal de sensibilisation à la culture
 
-historique
+<sup>1</sup> Le fonds cantonal de sensibilisation à la culture est institué pour accorder ponctuellement aux activités de sensibilisation à la culture des aides financières non prévues expressément au budget de l'Etat.
 
-14
+<sup>2</sup> Il est financé :
 
-Abrogation
+- par un crédit inscrit au budget ;
+- par des dons ou des legs.
 
-historique
+<sup>3</sup> Il dispose d'un règlement[^4] spécifique.
 
-446.11-10
+###### Art. 15 Fonds cantonal des activités culturelles
 
-modif. en
-bloc le 04.06.2013
+<sup>1</sup> Le fonds cantonal des activités culturelles est institué pour accorder ponctuellement des aides financières non prévues par les articles 13 et 14 aux activités menées notamment dans les domaines suivants : musique, littérature, arts du spectacle, arts plastiques, arts visuels, arts appliqués et arts populaires.
 
-(RA/FAO 28.06.2013)
+<sup>2</sup> Il est financé :
 
-EMPL :
-Législature 2012-2017,
-TOME 5 Conseil d'Etat 182
+- par un crédit inscrit au budget ;
+- par des dons ou des legs.
 
-1er débat :
-TOME 5 Grand Conseil 314
+<sup>3</sup> Il dispose d'un règlement[^4] spécifique.
 
-2ème débat :
-TOME 5 Grand Conseil 397
+###### Art. 16 Commissions
 
-Art.
-27
+<sup>1</sup> Dans le cadre de l'octroi des aides financières prévues aux articles 13, 14 et 15, le département s'appuie sur le préavis de commissions réunissant les représentants du service en charge de la culture et des experts des domaines concernés.
 
-En vigueur le
+<sup>2</sup> La composition, l'organisation et les procédures suivies par ces commissions sont précisées dans le règlement[^4] d'application .
 
-Etat
-Abrogation
+## Section III Règles relatives aux subventions
 
-446.11-99
-Art.
+###### Art. 17 Forme des subventions
 
-Alinéa(s)
+<sup>1</sup> Les subventions accordées par l'Etat ponctuellement pour la réalisation d'un projet précis font l'objet d'une décision.
 
-acte
-abrogé le 01.04.2015
-Alinéa(s)
+<sup>2</sup> Les subventions à caractère durable sont accordées par le biais d'une convention de subventionnement d'une durée maximale de cinq ans, renouvelable moyennant évaluation.
 
-(RA/FAO 28.04.2015)
+###### Art. 18 Bénéficiaire des subventions
 
-En vigueur le
+<sup>1</sup> En principe, seules les personnes morales peuvent bénéficier d'une subvention de l'Etat. Le règlement[^4] précise les exceptions.
 
-ev le 01.01.2015
+<sup>2</sup> La personne morale doit être le bénéficiaire direct de la subvention.
 
-(RA/FAO 15.10.2013)
-Actes liés
+<sup>3</sup> Est réservé le cas d'institutions de soutien culturel regroupant les subventions de plusieurs collectivités publiques.
 
-historique
+###### Art. 19 Autorité compétente en matière de subventions
 
-ev le 01.05.2015
+<sup>1</sup> Le département est compétent pour octroyer, renouveler et révoquer les subventions, de même que pour en assurer le suivi et le contrôle.
 
-Etat
+###### Art. 20 Critères d'octroi et de révocation des subventions
 
-(RA/FAO 28.04.2015)
+<sup>1</sup> Les subventions de l'Etat sont octroyées en fonction de leur nécessité, de leur utilité et de leur efficacité, ainsi que du niveau de qualité de l'activité culturelle concernée et de l'intérêt que celle-ci suscite auprès du public.
 
-446.11
+<sup>2</sup> Elles sont assorties de charges ou de conditions, notamment en lien avec la sécurité sociale.
 
-Tableau des commentaires (LAC)
+<sup>3</sup> Ces charges et conditions sont précisées dans le règlement[^4] d'application.
 
-en vigueur
+<sup>4</sup> Les subventions accordées par l'Etat sont supprimées, réduites ou restituées, totalement ou partiellement, conformément à la loi sur les subventions[^2] .
 
-lien vers acte en vigueur
+###### Art. 21 Dispositions réglementaires concernant les subventions
 
-Loi sur les activités culturelles (LAC)
-du 19.09.1978
+<sup>1</sup> Sont définis ou précisés par voie réglementaire :
 
-Art. 6 lien vers article
-Comm. A : Voir le règlement du 28.12.1979 de la Commission cantonale et du Fonds cantonal des activités
-culturelles (RSV 446.11.1)
-Comm. B : Voir art. 8-15 du règlement du 11.12.1981 concernant la formation culturelle ( RSV 446.11.2)
+- a. la forme de la demande de subvention ;
+- b. les bases et les modalités de calcul de celle-ci ;
+- c. la durée, les charges et les conditions auxquelles la subvention peut être subordonnée ;
+- d. l'obligation de renseigner et de collaborer du bénéficiaire ;
+- e. la procédure de suivi, de contrôle et d'évaluation de la subvention ;
+- f. le contenu de la décision d'octroi d'une subvention.
 
-Art. 7 lien vers article
-Comm. A : Actuellement Département du territoire et de l'environnement
+## Section IV Intervention artistique sur les bâtiments de l'Etat
 
-Art. 8 lien vers article
-Comm. A : Règlement du 19.12.2011d'application de la loi sur l'archivage ( RSV 432.11.1)
-Comm. B : Voir l'ensemble de la section 172.300
+###### Art. 22 Intervention artistique sur les bâtiments de l'Etat
 
-Art. 9 lien vers article
-Comm. A : Loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations ( RSV 648.21)
+<sup>1</sup> L'Etat inclut dans les crédits de construction ou de rénovation importante de ses bâtiments un montant proportionnel au coût des travaux, destiné à l'intervention artistique sur l'édifice.
 
-Art. 15 lien vers article
-Comm. A : Voir le règlement du 27.08.2008 pour la Bibliothèque cantonale et universitaire ( RSV 433.11.1)
-Comm. B : Loi du 14.12.1937 sur la presse (RSV 449.11)
-Comm. C : Loi du 27.09.2005 sur la dation en paiement d'impôt sur les successions et donations ( RSV 648.21)
+<sup>2</sup> Le règlement[^4] spécifique précise les modalités de calcul, d'attribution et d'utilisation de ce montant.
 
-Art. 21 lien vers article
-Comm. A : Actuellement Musée monétaire cantonal (décision du Conseil d'Etat du 28.05.2003)
+# Chapitre III Dispositions transitoires et finales
 
-Art. 23 lien vers article
-Comm. A : Code civil suisse du 10.12.1907 (RS 210)
-Comm. B : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
+###### Art. 23 Abrogation
 
-Art. 26 lien vers article
-Comm. A : Actuellement, chef du Service des affaires culturelles
+<sup>1</sup> La loi du 19 septembre 1978 sur les activités culturelles est abrogée.
 
-Art. 38 lien vers article
-Comm. A : Voir volume 4
+###### Art. 24 Transfert de soldes de fonds
 
-Art. 40 lien vers article
-Comm. A : Règlement du 11.12.1981 concernant la formation culturelle (RSV 446.11.2)
+<sup>1</sup> Le solde du fonds cantonal de la formation culturelle est transféré au fonds cantonal de sensibilisation à la culture.
+
+<sup>2</sup> Les soldes du fonds d'aide à la création théâtrale indépendante et professionnelle dans le Canton de Vaud et du fonds d'aide à la création chorégraphique indépendante et professionnelle dans le Canton de Vaud sont transférés au fonds cantonal des arts de la scène.
+
+###### Art. 25 Mise en vigueur
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+
+<sup>2</sup> Il la mettra en vigueur en même temps que la loi sur le patrimoine mobilier et immatériel.
+
+[^1]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^2]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^3]: Loi du 08.04.2014 sur le patrimoine mobilier et immatériel (BLV 446.12)
+[^4]: Règlement du 01.04.2015 concernant le Fonds cantonal des activités culturelles (BLV 446.11.1)
