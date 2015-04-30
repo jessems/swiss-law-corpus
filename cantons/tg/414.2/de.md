@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "414.2"
 title: "Gesetz über die tertiäre Bildung"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.2/versions/780/show_as_json"
+version: "2015-05-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/414.2/versions/2131/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17844"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die tertiäre Bildung
 
 (Tertiärbildungsgesetz)
 
-vom 24.10.2001 (Stand 01.01.2009)
+vom 24.10.2001 (Stand 01.05.2015)
 
 # 1. Allgemeines
 
@@ -59,15 +59,13 @@ vom 24.10.2001 (Stand 01.01.2009)
 
 ###### § 8 Auftrag
 
-<sup>1</sup> Die Pädagogische Hochschule bereitet durch praxisorientierte Ausbildungsgänge auf Tätigkeiten im Bildungs- und Erziehungsbereich vor, insbesondere auf Lehrtätigkeiten auf Vorschul- und Primarschulstufe.
+<sup>1</sup> Die Pädagogische Hochschule bereitet durch praxisorientierte Ausbildungsgänge auf Tätigkeiten im Bildungs- und Erziehungsbereich vor, insbesondere auf Lehrtätigkeiten der Volksschule und der Sekundarstufe II. \*
 
-<sup>2</sup> Sie erbringt Leistungen im Bereich der Berufseinführung für Lehrkräfte sowie der Weiterbildung. Sie bietet Studiengänge als Ergänzung oder Erweiterung einer Grundausbildung an.
+<sup>2</sup> Sie erbringt Leistungen im Bereich der Berufseinführung für Lehrpersonen sowie der Weiterbildung. Sie bietet Studiengänge als Ergänzung oder Erweiterung einer Grundausbildung an. \*
 
 <sup>3</sup> Sie betreibt Forschung, leistet Entwicklungsarbeiten und erbringt Dienstleistungen.
 
-###### § 9 Ausbildungsdauer
-
-<sup>1</sup> Die Ausbildung zur Lehrkraft dauert im Vollzeitstudium mindestens drei Jahre. Vorleistungen werden angemessen angerechnet.
+###### § 9 \* …
 
 ## 2.2. Organisation und Finanzierung
 
@@ -79,16 +77,16 @@ vom 24.10.2001 (Stand 01.01.2009)
 
 <sup>1</sup> Der Regierungsrat erlässt einen Leistungsauftrag, der jährlich überprüft wird.
 
-###### § 12 Schulrat
+###### § 12 Hochschulrat \*
 
-<sup>1</sup> Der Regierungsrat ernennt einen Schulrat von mindestens fünf Mitgliedern und bestimmt den Vorsitz.
+<sup>1</sup> Der Regierungsrat ernennt einen Hochschulrat von mindestens fünf Mitgliedern und bestimmt den Vorsitz. \*
 
-###### § 13 Stellung und Aufgaben des Schulrates
+###### § 13 Stellung und Aufgaben des Hochschulrates \*
 
-<sup>1</sup> Der Schulrat ist das oberste Organ. Er hat folgende Aufgaben und Befugnisse:
+<sup>1</sup> Der Hochschulrat ist das oberste Organ. Er hat folgende Aufgaben und Befugnisse: \*
 
-- 1. Ernennung und Entlassung der Mitglieder der Schulleitung;
-- 2. Regelung der Organisation sowie der Aufgaben und Befugnisse der Schulleitung und des Konventes;
+- 1. \* Ernennung und Entlassung der Mitglieder der Hochschulleitung;
+- 2. \* Regelung der Organisation sowie der Aufgaben und Befugnisse der Hochschulleitung und des Konventes;
 - 3. Regelung der Anstellungsbedingungen;
 - 4. Regelung der Studiengänge und Erlass der Studienpläne;
 - 5. Erlass von Reglementen, insbesondere der Aufnahme-, Promotions- und Prüfungsreglemente;
@@ -96,23 +94,24 @@ vom 24.10.2001 (Stand 01.01.2009)
 - 7. Verabschiedung von Budget, Rechnung und Geschäftsbericht;
 - 8. Erlass der Gebührenordnung;
 - 9. Überwachung der Erfüllung des Leistungsauftrages und des Mitteleinsatzes;
-- 10. Abschluss von Verträgen gemäss § 6 Absatz 3.
+- 10. \* Abschluss von Verträgen gemäss § 6 Abs. 3;
+- 11. \* Regelung der Beschränkung der Zulassung.
 
-<sup>2</sup> Der Regierungsrat kann dem Schulrat weitere Aufgaben und Befugnisse übertragen.
+<sup>2</sup> Der Regierungsrat kann dem Hochschulrat weitere Aufgaben und Befugnisse übertragen. \*
 
-<sup>3</sup> Der Schulrat kann Ausschüsse einsetzen und Fachleute beiziehen.
+<sup>3</sup> Der Hochschulrat kann Ausschüsse einsetzen und Fachleute beiziehen. \*
 
 ###### § 14 Genehmigungspflichtige Beschlüsse
 
-<sup>1</sup> Beschlüsse gemäss § 13 Absatz 1 Ziffern 2 bis 5 und 8 sind vom Regierungsrat zu genehmigen.
+<sup>1</sup> Beschlüsse gemäss § 13 Abs. 1 Ziff. 2 bis Ziff. 5, Ziff. 8 und Ziff. 11 sind vom Regierungsrat zu genehmigen. \*
 
-###### § 15 Schulleitung
+###### § 15 Hochschulleitung \*
 
-<sup>1</sup> Die Schulleitung führt die Pädagogische Hochschule. Sie hat alle Befugnisse, die nicht ausdrücklich dem Schulrat oder einem anderen Organ zugewiesen sind.
+<sup>1</sup> Die Hochschulleitung führt die Pädagogische Hochschule. Sie hat alle Befugnisse, die nicht ausdrücklich dem Hochschulrat oder einem anderen Organ zugewiesen sind. \*
 
-<sup>2</sup> Die Schulleitung sorgt insbesondere für die Erfüllung des Leistungsauftrages und für eine wirtschaftliche Verwendung der bewilligten Mittel.
+<sup>2</sup> Die Hochschulleitung sorgt insbesondere für die Erfüllung des Leistungsauftrages und für eine wirtschaftliche Verwendung der bewilligten Mittel. \*
 
-<sup>3</sup> Die Schulleitung ist dem Schulrat gegenüber verantwortlich.
+<sup>3</sup> Die Hochschulleitung ist dem Hochschulrat gegenüber verantwortlich. \*
 
 ###### § 15a \* Rauchverbot
 
@@ -135,37 +134,59 @@ vom 24.10.2001 (Stand 01.01.2009)
 
 ###### § 18 Generelle Zulassung
 
-<sup>1</sup> Wer über eine gymnasiale Matura verfügt, wird zum Studium zugelassen. \*
+<sup>1</sup> Zu den Studiengängen Vorschulstufe und Primarstufe wird ohne Aufnahmeverfahren zugelassen, wer über eine gymnasiale Maturität, ein von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkanntes Lehrdiplom, eine anerkannte Fachmaturität für das Berufsfeld Pädagogik oder den Abschluss einer Fachhochschule verfügt oder wer die Ergänzungsprüfung gemäss Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen (Passerellenreglement) bestanden hat. \*
 
-<sup>2</sup> Zur Ausbildung für die Lehrtätigkeit auf der Vorschulstufe wird auch zugelassen, wer über ein Diplom einer dreijährigen Diplom- oder Fachmittelschule verfügt. \*
+<sup>2</sup> Zum Studiengang Sekundarstufe I wird ohne Aufnahmeverfahren zugelassen, wer über eine gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom für die Primarstufe oder den Abschluss einer Fachhochschule verfügt oder wer die Ergänzungsprüfung gemäss Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen (Passerellenreglement) bestanden hat. \*
 
-<sup>3</sup> Der Regierungsrat entscheidet über weitere generelle Zulassungsvoraussetzungen.
+<sup>3</sup> Zum Studiengang Sekundarstufe II wird ohne Aufnahmeverfahren zugelassen, wer mindestens über einen Zwischenabschluss auf Hochschulstufe in einer Studienrichtung verfügt, welche die fachwissenschaftliche Grundlage für den Unterricht in einem Fach darstellt, für das eine Lehrbefähigung erworben werden soll. \*
+
+<sup>4</sup> Der Regierungsrat entscheidet über weitere generelle Zulassungsvoraussetzungen. \*
+
+<sup>5</sup> Die Aufnahme kann an Bedingungen und Auflagen geknüpft werden. Sie werden in den Reglementen zu den einzelnen Studiengängen geregelt. \*
 
 ###### § 19 Spezielle Zulassung
 
-<sup>1</sup> Wer über eine der folgenden Vorbildungen verfügt, wird zu einem Aufnahmeverfahren zugelassen: \*
+<sup>1</sup> Für die Studiengänge Vorschulstufe und Primarstufe wird zu einem Aufnahmeverfahren zugelassen, wer über eine der folgenden Vorbildungen verfügt: \*
 
-- 1. Diplom einer dreijährigen Diplom-, Fach- oder Handelsmittelschule;
-- 2. Berufsmatura;
-- 3. mindestens dreijährige Berufslehre und mehrjährige Berufserfahrung.
+- 1. \* Berufsmaturität;
+- 2. \* Abschluss einer dreijährigen Diplom-, Fach- oder Handelsmittelschule;
+- 3. \* mindestens dreijährige anerkannte Berufsausbildung und mehrjährige Berufserfahrung.
 
-<sup>2</sup> Die Aufnahme kann an Bedingungen und Auflagen geknüpft werden.
+<sup>2</sup> Für den Studiengang Sekundarstufe I wird zu einem Aufnahmeverfahren zugelassen, wer über eine der folgenden Vorbildungen verfügt: \*
 
-###### § 19a \* Zulassung weiterer Ausbildungsabschlüsse
+- 1. \* Berufs- oder Fachmaturität;
+- 2. \* Abschluss einer Fachmittelschule;
+- 3. \* mindestens dreijährige anerkannte Berufsausbildung und mehrjährige Berufserfahrung.
 
-<sup>1</sup> Der Regierungsrat kann Inhaberinnen und Inhaber weiterer Ausbildungsabschlüsse zum Studium zulassen, wenn die gesamtschweizerische Anerkennung des Diploms der Pädagogischen Hochschule sichergestellt ist.
+<sup>3</sup> Für die Studiengänge Vorschul-, Primar- oder Sekundarstufe I wird zu einem Aufnahmeverfahren sur dossier zugelassen, wer über die folgenden Voraussetzungen verfügt: \*
+
+- 1. Mindestalter 30 Jahre;
+- 2. Berufsmaturität oder gleichwertige Vorbildung;
+- 3. nachgewiesene Berufstätigkeit im Umfang von 300 Stellenprozenten nach Abschluss der Ausbildung; dieser Umfang kann auf Berufstätigkeiten im Zeitraum von maximal sieben Jahre verteilt sein.
+
+<sup>4</sup> Die Aufnahme kann an Bedingungen und Auflagen geknüpft werden. Sie werden in den Reglementen zu den einzelnen Studiengängen geregelt. \*
+
+###### § 19a \* Weitere Zulassungsmöglichkeiten \*
+
+<sup>1</sup> Der Regierungsrat kann Inhaberinnen und Inhaber weiterer Ausbildungsabschlüsse zum Studium generell oder mittels Aufnahmeverfahren zulassen, sofern die Zulassungsvoraussetzungen der EDK erfüllt werden. \*
+
+###### § 19b \* Beschränkung der Zulassung
+
+<sup>1</sup> Die Zulassung zu den Studiengängen kann beschränkt werden, so weit und so lange dies mit Rücksicht auf ein ordnungsgemässes Studium oder auf die durch die Möglichkeiten des Kantons bedingte Aufnahmefähigkeit der Pädagogischen Hochschule erforderlich ist.
+
+<sup>2</sup> Bei ausländischen Studierenden mit Wohnsitz im Ausland können weitere Kriterien angewendet werden.
 
 ## 2.4. Rechtsmittel
 
 ###### § 20 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide von Schulleitungsmitgliedern kann innert 10 Tagen bei der Schulleitung Einsprache geführt werden. \*
+<sup>1</sup> Gegen Entscheide von Hochschulleitungsmitgliedern kann innert zehn Tagen bei der Hochschulleitung Einsprache geführt werden. \*
 
-<sup>2</sup> Entscheide der Schulleitung können mit Rekurs beim zuständigen Departement angefochten werden, unter Vorbehalt der Zuständigkeit der Personalrekurskommission. \*
+<sup>2</sup> Entscheide der Hochschulleitung können mit Rekurs beim zuständigen Departement angefochten werden, unter Vorbehalt der Zuständigkeit der Personalrekurskommission. \*
 
 <sup>3</sup> Rekursentscheide des Departementes betreffend Aufnahme und Leistungsnachweisen von Studentinnen oder Studenten sind endgültig. \*
 
-<sup>4</sup> Der Weiterzug von Entscheiden des Schulrates richtet sich nach den §§ 42 und 54 des Gesetzes über die Verwaltungsrechtspflege[^1]. \*
+<sup>4</sup> Der Weiterzug von Entscheiden des Hochschulrates richtet sich nach § 42 und § 54 des Gesetzes über die Verwaltungsrechtspflege[^1]. \*
 
 # 3. Schlussbestimmungen
 
@@ -182,16 +203,55 @@ ABl. 43/2001 und ABl. 7/2002
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 24.10.2001 | 01.03.2002 | Erstfassung | ABl. 43/2001 und ABl. 7/2002 |
+| § 8 Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 8 Abs. 2 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 9 | 07.01.2015 | 01.05.2015 | aufgehoben | 3/2015 |
+| § 12 | 07.01.2015 | 01.05.2015 | Titel geändert | 3/2015 |
+| § 12 Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 13 | 07.01.2015 | 01.05.2015 | Titel geändert | 3/2015 |
+| § 13 Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 13 Abs. 1, 1. | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 13 Abs. 1, 2. | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 13 Abs. 1, 10. | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 13 Abs. 1, 11. | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
+| § 13 Abs. 2 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 13 Abs. 3 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 14 Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 15 | 07.01.2015 | 01.05.2015 | Titel geändert | 3/2015 |
+| § 15 Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 15 Abs. 2 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 15 Abs. 3 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
 | § 15a | 29.08.2007 | 01.01.2008 | eingefügt | 36/2007 |
 | § 18 Abs. 1 | 22.11.2006 | 17.03.2007 | geändert | 48/2006 |
+| § 18 Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
 | § 18 Abs. 2 | 22.11.2006 | 17.03.2007 | geändert | 48/2006 |
+| § 18 Abs. 2 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 18 Abs. 3 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 18 Abs. 4 | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
+| § 18 Abs. 5 | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
 | § 19 Abs. 1 | 22.11.2006 | 17.03.2007 | geändert | 48/2006 |
+| § 19 Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 19 Abs. 1, 1. | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 19 Abs. 1, 2. | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 19 Abs. 1, 3. | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 19 Abs. 2 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 19 Abs. 2, 1. | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
+| § 19 Abs. 2, 2. | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
+| § 19 Abs. 2, 3. | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
+| § 19 Abs. 3 | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
+| § 19 Abs. 4 | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
 | § 19a | 22.11.2006 | 17.03.2007 | eingefügt | 48/2006 |
+| § 19a | 07.01.2015 | 01.05.2015 | Titel geändert | 3/2015 |
+| § 19a Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
+| § 19b | 07.01.2015 | 01.05.2015 | eingefügt | 3/2015 |
 | § 20 Abs. 1 | 10.09.2008 | 01.01.2009 | geändert | 38/2008 |
+| § 20 Abs. 1 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
 | § 20 Abs. 2 | 10.09.2008 | 01.01.2009 | geändert | 38/2008 |
+| § 20 Abs. 2 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
 | § 20 Abs. 3 | 10.09.2008 | 01.01.2009 | geändert | 38/2008 |
 | § 20 Abs. 4 | 10.09.2008 | 01.01.2009 | eingefügt | 38/2008 |
+| § 20 Abs. 4 | 07.01.2015 | 01.05.2015 | geändert | 3/2015 |
 
-[^1]: 170.1
+[^1]: RB 170.1
 [^2]: Änderung bisherigen Rechtes, ABl. 2001, Seite 2302 f.
 [^3]: In Kraft getreten auf den 1. März 2002. (§ 21 auf den 1. August 2003).
