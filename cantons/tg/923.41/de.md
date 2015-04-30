@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "923.41"
 title: "Verordnung des Regierungsrates zur Unterseefischereiordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90530/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/90537/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18225"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zur
 Unterseefischereiordnung1)
-vom 11. Januar 1982 (Stand 1. Januar 2011)
+vom 11. Januar 1982 (Stand 1. Mai 2015)
 
 § 1*
 Patentgebühren und Fischereiabgaben
@@ -77,10 +77,9 @@ Freiangelei1)
 1 Bei der Ausübung der Freiangelei ist die Verwendung von künstlichen Ködern,
 lebenden Köderfischen und Angelhaken mit Widerhaken untersagt. Zum Verzehr gefangene Fische müssen unverzüglich getötet werden.
 § 1d *
-Widerhaken2)
+Widerhaken2) 3)
 1 Angler, welche über einen Sachkundenachweis gemäss Artikel 5a der Verordnung
-zum Bundesgesetz über die Fischerei3) verfügen, dürfen bei der Hegenen- und
-Schleppangelfischerei Angelhaken mit Widerhaken verwenden.
+zum Bundesgesetz über die Fischerei 4) verfügen, dürfen Angelhaken mit Widerhaken verwenden. *
 § 2
 Fangstatistik
 1 Die Berufsfischer führen täglich über ihre Fischfänge, aufgeteilt nach Fischarten,
@@ -95,7 +94,7 @@ Seeverbot
 der Fischerei für eine Dauer bis zu fünf Jahren verbieten.
 § 3*
 Zuständigkeit zur Strafverfolgung
-1 Die Staatsanwaltschaft Kreuzlingen wird als die nach § 35 Absatz 1 der Unterseefischereiordnung4) für Gesuche um Übernahme der Strafverfolgung zuständige Behörde bezeichnet.
+1 Die Staatsanwaltschaft Kreuzlingen wird als die nach § 35 Absatz 1 der Unterseefischereiordnung5) für Gesuche um Übernahme der Strafverfolgung zuständige Behörde bezeichnet.
 § 4
 Aufhebung bisherigen Rechtes
 1 Mit Inkrafttreten dieser Verordnung wird die Verordnung des Regierungsrates zur
@@ -104,11 +103,13 @@ Unterseefischereiordnung vom 9. Januar 1979 aufgehoben.
 2)
 3)
 4)
+5)
 
 2
 
 Vom Bund genehmigt am 18. Februar 2009.
 Vom Bund genehmigt am 18. Februar 2009.
+Vom Bund genehmigt am 14. April 2015.
 SR 923.01
 SR 0.923.411
 
@@ -135,6 +136,7 @@ Erlass
 § 1b
 § 1c
 § 1d
+§ 1d Abs. 1
 § 2 Abs. 3
 § 2a
 §3
@@ -149,6 +151,7 @@ Beschluss
 19.11.2002
 16.12.2008
 16.12.2008
+10.02.2015
 21.09.2010
 30.06.1998
 21.09.2010
@@ -161,6 +164,7 @@ Inkrafttreten
 11.01.2003
 28.02.2009
 28.02.2009
+01.05.2015
 01.01.2011
 29.08.1998
 01.01.2011
@@ -174,6 +178,7 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 
@@ -185,6 +190,7 @@ Amtsblatt
 1/2003
 9/2009
 9/2009
+18/2015
 38/2010
 34/1998
 38/2010
