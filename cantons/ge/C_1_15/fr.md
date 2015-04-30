@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 15"
 title: "Accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/176983/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/176984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31558"
 format: "pdf"
 ---
@@ -140,7 +140,7 @@ Modifications du 16 juin 2005
 2 Le comité de la Conférence suisse des directeurs cantonaux de l'instruction publique décide l'entrée en vigueur du nouvel accord lorsque tous les cantons signataires de l’accord de
 1993 l’ont approuvé. Le nouvel accord est porté à la connaissance de la Confédération.
 
-Annexe(d)
+Annexe(e)
 Annexe conformément à l’article 12ter, alinéa 1
 – ostéopathe diplômé(e) CDS
 – logopédiste diplômé(e) CDIP
@@ -161,7 +161,7 @@ Annexe conformément à l’article 12ter, alinéa 1
 – infirmière et infirmier ES
 – podologue ES
 – ambulancière et ambulancier ES
-– opticienne et opticien CFC
+– opticienne et opticien CFC avec autorisation cantonale d'exercer
 – masseuse et masseur médical (brevet fédéral)
 
 * Institut des sciences infirmières de la Faculté de médecine de l'Université de Bâle.
@@ -196,6 +196,7 @@ b. modifications adoptées par la Conférence suisse des directrices et directeu
 de l’instruction publique, le 16 juin 2005
 c. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
 d. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
+e. décision de la Conférence suisse des directrices et directeurs cantonaux de la santé
 
 —
 
@@ -203,9 +204,11 @@ d. décision de la Conférence suisse des directrices et directeurs cantonaux de
 
 08.03.2012
 26.06.2014
+09.04.2015
 
 01.01.2013
 01.09.2014
+01.05.2015
 
 1. Neuchâtel
 2. Bâle-Ville
