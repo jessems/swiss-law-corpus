@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.41"
 title: "Gesetz über das Zentrum für Gehör und Sprache"
 lang: "de"
-version: "2009-01-01"
-source: "https://zh.odat.ch/cc/412.41-064.html"
+version: "2015-05-01"
+source: "https://zh.odat.ch/cc/412.41-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23614"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -103,7 +103,7 @@ Die Geschäftsleitung
 
 <sup>4</sup> Das Personalreglement kann von den für Lehrpersonen an der Volksschule und von den für das Staatspersonal geltenden Bestimmungen abweichen, soweit es die besonderen Verhältnisse des Zentrums erfordern.
 
-<sup>5</sup> Das Personal untersteht der Pensionskassengesetzgebung und wird bei der Versicherungskasse für das Staatspersonal[^6] versichert.
+<sup>5</sup> Das Personal wird bei der BVK Personalvorsorge des Kantons Zürich versichert.[^6]
 
 # C. Finanzen
 
@@ -164,7 +164,7 @@ Bis zum Inkrafttreten des Gesetzes über Controlling und Rechnungslegung vom 9. 
 [^3]: ABl 2007, 289.
 [^4]: LS 412.31, LS 412.311.
 [^5]: LS 177.10, LS 177.11, LS 177.111.
-[^6]: LS 177.201.
+[^6]: Fassung gemäss G über die Nachführung des Personalrechts im Hinblick auf die Verselbstständigung der Versicherungskasse für das Staatspersonal vom 20. Oktober 2014 (OS 70, 83; ABl 2013-12-27). In Kraft seit 1. Mai 2015.
 [^7]: LS 611.
 [^8]: LS 175.2.
 [^9]: SR 220.
