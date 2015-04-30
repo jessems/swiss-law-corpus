@@ -1,337 +1,315 @@
 ---
 jurisdiction: "VD"
 number: "446.11.2"
-title: "RÈGLEMENT concernant la formation culturelle"
+title: "RÈGLEMENT concernant le Fonds cantonal des arts de la scène"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/95979/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/95983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18948"
 format: "pdf"
 ---
 
-Adopté le 11.12.1981, entrée en vigueur le 01.01.1982 - Etat au 01.05.2015 (en vigueur)
+Adopté le 01.04.2015, entrée en vigueur le 01.05.2015 - Etat au 01.05.2015 (en vigueur)
 
 RÈGLEMENT
-concernant la formation culturelle
-(RFC)
+concernant le Fonds cantonal des arts de la scène
+(RF-CAS)
 
 446.11.2
 
-du 11 décembre 1981
+du 1 avril 2015
 
-LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+LE CONSEIL D’ÉTAT DU CANTON DE VAUD
 
-vu les articles 1, 2, 3, 4, 5, 6, 38 à 43 de la loi du 19 septembre 1978 sur les activités culturelles A
-vu le préavis du Département de l'instruction publique et des cultes B
+vu la loi du 8 avril 2014 sur la vie culturelle et la création artistique (LVCA)A
+vu le préavis du Département de la formation, de la jeunesse et de la culture
 arrête
 
 Chapitre I
 
-Définition de la formation culturelle et modalités d'octroi des aides
+Dispositions générales
 
 Art. 1
+Buts
 1
-
-Au sens de la loi du 19 septembre 1978 sur les activités culturelles A, désignée dans la suite par «la loi», la formation
-culturelle doit procurer à ceux qui sont prêts à faire l'effort nécessaire la possibilité de maintenir et de compléter leurs
-connaissances et de développer leurs aptitudes.
-2
-Elle est destinée en principe aux personnes qui ne sont plus soumises à la scolarité obligatoire B.
-3
-Cependant, elle peut s'adresser à des jeunes d'âge scolaire lorsqu'il s'agit de sujets qui ne sont pas compris dans les
-programmes des écoles.
-4
-Elle ne concerne pas les activités culturelles auxquelles est consacré le chapitre III de la loi, ni les activités de loisirs en
-elles-mêmes. Elle ne peut pas se substituer aux prestations de l'aide sociale.
+Le Fonds cantonal des arts de la scène (ci-après : le fonds) institué selon l’article 13 LVCA a pour but de contribuer aux
+frais de création d’un projet artistique, destiné à être présenté en public, émanant de la scène indépendante et
+professionnelle.
 Art. 2
+Définitions
 1
-
-Les aides pour la formation culturelle sont accordées pour des activités correspondant à la définition de l'article premier
-ci-dessus, cela selon les modalités définies à l'article 38 de la loi Aet en tenant compte de l'intérêt que ces activités offrent
-pour la population.
-Art. 3 1
+Il faut entendre par :
+a. arts de la scène : des productions dans les domaines théâtral, chorégraphique et d’art performatif ;
+b. scène indépendante : scène qui n’est pas intégrée dans une institution culturelle bénéficiant d’une subvention
+régulière du canton ;
+c. scène professionnelle : scène dont la majorité des intervenants ont une formation professionnelle achevée ou
+exercent depuis au moins cinq ans une part prépondérante de leur activité professionnelle dans le domaine
+d’expression concerné.
+Art. 3
+Financement
 1
-
-Ces aides sont accordées:
-1. par le département en charge de la culture, désigné dans la suite par : « le département », lorsque les crédits
-nécessaires ont été inscrits au budget de ce département;
-2. par le département, sur proposition de la Commission cantonale de la formation culturelle, lorsque les crédits
-nécessaires sont prélevés sur un fonds affecté à cet effet.
-
+Le fonds est financé par :
+a. un crédit annuel inscrit au budget du département en charge de la culture (ci-après : le département) A;
+b. des dons ou legs conformes à la destination du fonds.
 Art. 4
+Gestion
 1
-
-Ces aides peuvent être soumises à des conditions ou subordonnées au versement de prestations appropriées de la part des
-communes ou des particuliers intéressés ou, le cas échéant, de la Confédération ou d'un des fonds qui dépendent d'elle.
-Art. 5
-1
-
-Les demandes d'aide doivent être adressées par écrit au département.
-Elles doivent donner tous renseignements utiles en précisant de façon détaillée la ou les manifestations qui font l'objet de
-la requête.
-3
-En principe, aucune aide ne peut être demandée après coup pour une manifestation qui a déjà eu lieu.
+Le fonds figure au bilan de l’Etat.
 2
+Sa gestion financière est assurée par le département.
+Art. 5
+Préavis et décision
+1
+Les subventions prélevées sur le fonds sont décidées par le département, sur préavis de la Commission des arts de la scène
+(ci-après : la commission). Le département en informe préalablement le Conseil d’Etat.
 
 Chapitre II
 
-Fonds de la formation culturelle
+Organisation
 
 Art. 6
+Composition de la commission
 1
-
-Le Conseil d'Etat institue un Fonds cantonal de la formation culturelle, désigné dans la suite par «le fonds», destiné à
-accorder des aides dans les cas qui n'ont pas été prévus au budget annuel.
+La commission est formée du chef de service en charge des affaires culturelles (ci-après : le chef de service), et de huit ou
+dix autres membres désignés par le Conseil d’Etat pour la durée d’une législature. Leur mandat est renouvelable une fois.
+Lorsqu’un membre est nommé dans le courant d’une législature, celle-ci n’est pas prise en compte dans le calcul de la
+durée du mandat.
+2
+Elle est composée de personnes ayant une connaissance avérée des arts de la scène, notamment de ses modes de création
+et de production. Ces personnes sont représentatives, dans la mesure du possible, des disciplines concernées.
+3
+Certains de ses membres peuvent être choisis hors du canton.
+4
+Ses membres s’engagent à assister aux créations subventionnées par l’Etat et, de manière générale, aux productions dans
+le domaine des arts de la scène.
+Art. 7
+Fonctionnement de la commission
+1
+La commission est présidée et convoquée par le chef de service.
 
 446.11.2
 
-R. formation culturelle
+R. Fonds cantonal des arts de la scène
 
-Art. 7
-1
-
-Le fonds est alimenté:
-1. par un crédit annuel porté au budget du département;
-2. par des dons et des legs;
-3. par les soldes non utilisés des crédits alloués en vertu de l'article 39 de la loi A.
 2
-Ce fonds est géré par le Département des finances.
+
+Le secrétariat de la commission est assuré par le service en charge des affaires culturelles (ci-après : le service).
+La commission délibère valablement si cinq de ses membres, respectivement six si elle comprend neuf ou onze membres,
+sont présents. Ses avis sont pris à la majorité ; en cas d’égalité, la voix du président est prépondérante.
+4
+Un membre ne peut assister à la délibération d’un objet qui présente un intérêt spécial pour lui-même ou pour une
+personne avec laquelle il se trouve dans un rapport étroit de parenté ou d’alliance, d’obligation ou de dépendance. Les
+récusations sont mentionnées au procès-verbal.
+5
+Les membres sont tenus au secret des délibérations et au devoir de discrétion.
+6
+Au besoin, la commission peut constituer des sous-commissions en son sein.
+7
+Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément
+à l’arrêté du 19 octobre 1977 sur les commissionsA.
+3
 
 Chapitre III
 
-Commission de la formation culturelle
+Conditions générales relatives à l’octroi d’une subvention
 
 Art. 8
+Détermination du montant de la subvention
 1
-
-La Commission cantonale de la formation culturelle, désignée dans la suite par «la commission», est composée de onze à
-quinze membres nommés par le Conseil d'Etat conformément aux articles 54 et suivants de la loi du 11 février 1970 sur
-l'organisation du Conseil d'Etat A. Les propositions sont faites par le département qui choisit les membres de la commission
-dans les milieux intéressés aux problèmes que pose la formation culturelle. Ils doivent être domiciliés dans le canton de
-Vaud.
+Le montant de la subvention accordée en vertu du présent fonds est déterminé en tenant compte des moyens financiers à
+disposition, de la qualité du projet examiné, de son importance pour la vie culturelle cantonale et de son budget.
 2
-Pour choisir les membres de cette commission, le département peut consulter les associations qui s'occupent de la
-formation culturelle. Dans la mesure du possible, il veille à ce que les différents genres de formation culturelle et les
-différentes régions du canton soient représentés dans la commission.
-Art. 9 1
+Le montant de la subvention doit avoir un caractère subsidiaire.
+Art. 9
+Types de subvention
 1
-
-La commission est présidée par le chef du département.
-Le chef du service en charge des affaires culturelles ou son remplaçant en est d'office le vice-président; son service assure
-la secrétariat de la commission.
-3
-Les membres de la commission sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions A.
-2
-
+Une aide accordée en vertu du présent règlement peut prendre la forme d’une subvention ponctuelle unique ou d’une
+subvention ponctuelle de durée déterminée.
 Art. 10
+Bénéficiaire d’une subvention
 1
-
-La commission donne son préavis sur:
-1. les questions ou les propositions que le Conseil d'Etat ou le département lui soumettent;
-2. les demandes présentées par des institutions ou des associations qui sollicitent une aide de l'Etat au sens de l'article
-38 de la loi Alorsque ces aides n'ont pas été prévues au budget annuel;
-3. les mesures à prendre en vue de développer, de planifier et de coordonner les actions publiques et privées en faveur
-de la formation culturelle;
-4. les propositions présentées par l'un de ses membres.
+Le bénéficiaire d’une subvention doit disposer de la personnalité juridique et avoir son siège dans le canton et doit
+justifier de solides attaches professionnelles dans celui-ci.
 2
-Elle peut proposer au département toutes mesures propres à concourir à l'application des chapitres I et IV de la loi.
-Art. 11 1
+Il doit être en mesure de garantir que le projet subventionné sera présenté dans le canton.
+Art. 11
+Critères de choix
 1
-
-Dans les cas où une aide doit être accordée dans un bref délai, sans qu'il soit possible de consulter la commission, le
-département décide et renseigne la commission lors de sa prochaine séance.
-Art. 12
-1
-
-Pour étudier les questions qui lui sont soumises et pour préparer ses préavis, la commission peut désigner des
-sous-commissions permanentes ou occasionnelles. Elle peut aussi faire appel à des experts, cela avec l'accord du
-département.
-Art. 13
-1
-
-La commission est convoquée par le département chaque fois que celui-ci le juge nécessaire ou à la demande de trois de
-ses membres.
-2
-Elle se réunit au moins deux fois par année.
-Art. 14
-1
-
-Le département peut réunir en une séance commune la Commission de la formation culturelle et la Commission des
-activités culturelles lorsqu'il y a lieu d'examiner des question qui intéressent à la fois ces deux commissions.
-Art. 15
-1
-
-Une fois par année, le département renseigne la commission sur les montants dont le Fonds cantonal de la formation
-culturelle peut disposer.
-
-Culture, encouragement à la culture
+Pour formuler ses préavis, la commission tient compte notamment des critères suivants :
+a. qualité du projet ;
+b. niveau professionnel des intervenants ;
+c. réalisme du budget ;
+d. possibilités de diffusion ;
+e. résultat des précédentes créations.
 
 Chapitre IV
 
+Subvention ponctuelle unique
+
+Art. 12
+Conditions préalables
+1
+En règle générale, le requérant doit justifier, durant les dix dernières années, de cinq années de pratique dans le domaine
+d’expression concerné, au cours desquelles il aura présenté au minimum trois créations professionnelles.
+Art. 13
+Présentation et examen de la demande
+1
+Le requérant doit présenter sa demande au service au plus tard le 30 novembre pour un spectacle à créer pendant l’année
+suivante, qui va du 1er septembre suivant au 31 août de l’année d’après.
+2
+Cette demande doit contenir au moins les éléments suivants :
+a. le statut juridique du requérant et le curriculum vitae des intervenants ;
+b. la désignation précise de la création envisagée et la description artistique de celle-ci ;
+c. le budget détaillé du projet indiquant les dépenses prévues et les recettes escomptées, ainsi que les autres sources de
+financement espérées ou confirmées ;
+d. des garanties concernant le respect des dispositions légales en matière de protection sociale (LAVS, LPP, etc.) ;
+e. les comptes des productions précédentes, ainsi que les recensions médiatiques ;
+f. les lieux et les dates des représentations envisagés ;
+g. toute autre information utile à l’examen du projet.
+3
+La commission examine la demande exclusivement sur dossier.
+
+Chapitre V
+
+Subvention ponctuelle de durée déterminée
+
+Art. 14
+Conditions préalables
+1
+Le bénéficiaire doit justifier, durant les dix dernières années, de six années consécutives de pratique dans le domaine
+d’expression concerné, au cours desquelles il aura présenté trois créations.
+
+Culture, encouragement à la culture
+
+2
+
 446.11.2
 
-Dispositions d'exécution
+Ces créations antérieures auront bénéficié d’une diffusion supra-cantonale.
 
+Art. 15
+Procédure d’octroi
+1
+Les requérants remplissant les conditions mentionnées à l’article 14 du présent règlement peuvent faire acte de
+candidature en vue de l’octroi d’une subvention ponctuelle de durée déterminée, selon la procédure et le délai fixés par le
+département.
 Art. 16
+Présentation et examen de la demande
 1
-
-Le Conseil d'Etat tranche les difficultés qui peuvent se présenter dans l'application du présent règlement.
-
+La demande doit contenir au moins les éléments suivants :
+a. le statut juridique du requérant et le curriculum vitae des intervenants ;
+b. le descriptif des créations inscrites dans une démarche artistique pluriannuelle et les budgets y relatifs ;
+c. des garanties concernant le respect des dispositions légales en matière de protection sociale (LAVS, LPP, etc.) ;
+d. un dispositif de médiation culturelle ;
+e. des potentialités de coproduction ou de diffusion au-delà des limites du canton ;
+f. les comptes des deux exercices précédents, ainsi que les recensions médiatiques des créations récentes ;
+g. toute autre information utile à l’examen du projet.
 Art. 17
+Forme de la décision et durée de la subvention
 1
+Une subvention ponctuelle de durée déterminée fait l’objet d’une convention avec le bénéficiaire. Celle-ci prévoit un
+dispositif d’évaluation des activités subventionnées.
+2
+La subvention est octroyée pour une durée de trois ans.
+3
+Au cours de la période fixée, le bénéficiaire doit présenter spontanément, pour chacune des années concernées, un rapport
+d’activités détaillé et les comptes y relatifs.
+4
+À l’échéance de la convention, la commission peut en proposer le renouvellement. Elle peut aussi proposer un délai
+d’attente d’une année au minimum avant renouvellement.
 
-Le Département de l'instruction publique et des cultes Aest chargé de l'exécution du présent règlement qui entrera en
-vigueur le 1er janvier 1982.
+Chapitre VI
+
+Dispositions communes
+
+Art. 18
+Versement
+1
+La subvention ponctuelle unique est versée en principe en deux fois, la première au moment des répétitions et la seconde
+lors des représentations publiques.
+2
+La subvention ponctuelle de durée déterminée est versée au cours du premier trimestre de chaque année.
+Art. 19
+Devoir d’information et vérification
+1
+À la demande du service, le bénéficiaire d’une subvention donne toutes les informations utiles sur l’état d’avancement du
+projet, sur le respect des dispositions légales en matière de protection sociale et sur l’utilisation du montant de la
+subvention.
+2
+Le bénéficiaire doit également permettre au service et aux membres de la commission de vérifier la mise en œuvre et la
+réalisation du projet subventionné.
+Art. 20
+Rétrocession
+1
+Le département peut demander la rétrocession, en tout ou en partie, de la subvention versée dans les cas suivants :
+a. le projet pour lequel elle a été octroyée n’est pas réalisé ou ne l’est que partiellement ;
+b. le bénéficiaire ne respecte pas les dispositions légales en matière de prévoyance sociale ou celles prévues par la
+LVCAA, le présent règlement ou la convention.
+2
+Il peut aussi dénoncer la convention sans délai.
+
+Chapitre VII
+
+Dispositions finales
+
+Art. 21
+Abrogations
+1
+Le règlement du 22 février 2006 concernant le fonds d’aide à la création théâtrale indépendante et professionnelle dans le
+Canton de Vaud est abrogé.
+2
+Le règlement du 22 février 2006 concernant le fonds d’aide à la création chorégraphique indépendante et professionnelle
+dans le Canton de Vaud est abrogé.
+Art. 22
+Entrée en vigueur
+1
+Le Département de la formation, de la jeunesse et de la culture est chargé de l’exécution du présent règlement qui entre en
+vigueur le 1er mai 2015.
+
+446.11.2
+
+Tableau des modifications ( RF-CAS )
 
 en vigueur
 Etat au 01.05.2015
 
-Tableau des modifications ( RFC )
-
-446.11.2
-
-Règlement concernant la formation culturelle (RFC)
-du 11.12.1981
-
-(RA/FAO 1981 419)
-
-ev le 01.01.1982
-
-(RA/FAO 1981 419)
-
-Abrogé par règlement du 01.04.2015 concernant le Fonds cantonal de sensibilisation à la culture (RSV 446.11.3)
-
-446.11.2-01
-
-modif. en
-bloc le 07.12.2005
-
-(RA/FAO 20.12.2005)
-
-Art.
-3
-
-Alinéa(s)
-1 ch.1-2
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-9
-
-2
-
-Modification
-
-historique
-
-Modification
-
-historique
-
-11
-
-446.11.2-99
-Art.
-
-acte
-abrogé le 01.04.2015
-Alinéa(s)
+Règlement concernant le Fonds cantonal des arts de la scène (RFCAS)
+du 01.04.2015
 
 (RA/FAO 28.04.2015)
-
-En vigueur le
-
-ev le 01.01.2006
 
 ev le 01.05.2015
 
-Etat
-
-(RA/FAO 20.12.2005)
-
 (RA/FAO 28.04.2015)
 
-Tableau des commentaires (RFC)
+Tableau des commentaires (RF-CAS)
 
 446.11.2
+
+en vigueur
+
 lien vers acte en vigueur
 
-Règlement concernant la formation culturelle (RFC)
-du 11.12.1981
+Règlement concernant le Fonds cantonal des arts de la scène (RF-CAS)
+du 01.04.2015
 
 Préambule
+Comm. A : Actuellement loi du 08.04.2014 sur la vie culturelle et la création artistique (RSV 446.11)
 
-Art. 1
-
-Art. 2
-
-Comm. A :
-
-Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Comm. B :
-
-Actuellement Département des institutions et de la sécurité
+Art. 3
 
 lien vers article
 
-Comm. A :
-
-Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Comm. B :
-
-Loi scolaire du 12.06.1984 (RSV 400.01)
-
-lien vers article
-
-Comm. A :
+Comm. A : Département de la formation, de la jeunesse, et de la culture
 
 Art. 7
 
 lien vers article
 
-Comm. A :
+Comm. A : Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5)
 
-Art. 8
-
-Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5)
+Art. 20
 
 lien vers article
 
-Comm. A :
-
-Art. 17
-
-Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (RSV 172.115)
-
-lien vers article
-
-Comm. A :
-
-Art. 10
-
-Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-lien vers article
-
-Comm. A :
-
-Art. 9
-
-Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
-
-lien vers article
-
-Comm. A :
-
-Actuellement Département des institutions et de la sécurité
-
-en vigueur
+Comm. A : Actuellement loi du 08.04.2014 sur la vie culturelle et la création artistique (RSV 446.11)
