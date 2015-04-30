@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "450.11"
 title: "LOI sur la protection de la nature, des monuments et des sites"
 lang: "fr"
-version: "2015-02-01"
-source: "https://www.lexfind.ch/tolv/129459/fr"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/129487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23025"
 format: "pdf"
 ---
 
-Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.02.2015 (en vigueur)
+Adopté le 10.12.1969, entrée en vigueur le 01.01.1970 - Etat au 01.05.2015 (en vigueur)
 
 LOI
 sur la protection de la nature, des monuments et des sites
@@ -38,7 +38,7 @@ ménageant l'espace vital nécessaire à la flore et à la faune et en maintenan
 b. de ménager l'aspect caractéristique du paysage et des localités, les sites évocateurs du passé et les beautés
 naturelles ;
 c. de protéger et conserver les monuments de la préhistoire, de l'histoire, de l'art ou de l'architecture et les antiquités
-immobilières ou mobilières situés ou trouvés dans le canton ;
+immobilières situées ou trouvées dans le canton ;
 d. de promouvoir toutes mesures éducatives en faveur de la protection de la nature, des monuments et des sites ;
 e. de permettre et faciliter la recherche scientifique dans les domaines intéressés ;
 f. de soutenir et encourager les efforts entrepris dans le même sens par les communes, les personnes physiques ou
@@ -62,11 +62,13 @@ Protection générale de la nature et des sites
 Art. 4
 Définition16
 1
-Sont protégés conformément à la présente loi tous les objets, soit tous les territoires, paysages, sites, localités, immeubles,
-meubles, qui méritent d'être sauvegardés en raison de l'intérêt général, notamment esthétique, historique, scientifique ou
+Sont protégés conformément à la présente loi tous les objets immobiliers, soit tous les territoires, paysages, sites, localités,
+immeubles qui méritent d'être sauvegardés en raison de l'intérêt général, notamment esthétique, historique, scientifique ou
 éducatif qu'ils présentent.
 2
+
 Aucune atteinte ne peut leur être portée qui en altère le caractère.
+
 Art. 4a
 Protection des biotopes 11, 14
 1
@@ -176,9 +178,9 @@ INVENTAIRE
 Art. 12
 Inventaire des monuments naturels et des sites 14, 16
 1
-Un inventaire Asera dressé des territoires, paysages, monuments naturels, sites, localités, arbres, immeubles, meubles,
-situés dans le canton, qui, en raison de l'intérêt général, notamment scientifique, esthétique ou éducatif qu'ils présentent,
-méritent d'être sauvegardés.
+Un inventaire sera dressé des territoires, paysages, monuments naturels, sites, localités, arbres, immeubles, situés dans le
+canton, qui, en raison de l'intérêt général, notamment scientifique, esthétique ou éducatif qu'ils présentent, méritent d'être
+sauvegardés.
 1bis
 Lorsque cela renforce la compréhension des objectifs de sauvegarde ou lorsque les éléments relèvent de la protection de
 la nature et des sites, des inventaires spécifiques peuvent être réalisés.
@@ -439,12 +441,12 @@ c. de classer les milieux naturels les plus intéressants ;
 d. d'interdire toute construction, équipement, installation ou intervention dont la réalisation irait à l'encontre des
 objectifs ci-dessus.
 Art. 45c
-Compétence d'approbation17
+Compétence d'approbation
 1
 Toute modification du plan d'affectation prévu à l'article 45b, alinéa 3 de la présente loi fait l'objet d'un décret du Grand
 Conseil.
 Art. 45d
-Procédure d'approbation17
+Procédure d'approbation
 1
 La procédure d'enquête relative au plan d'affectation cantonal de La Venoge est conduite conformément à l'article 73,
 alinéas 1 à 2bis de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (LATC)A.
@@ -478,7 +480,7 @@ n'ait statué.
 9
 Le recours suspend l'entrée en vigueur du décret, sauf décision contraire du Tribunal cantonal.
 Art. 45e
-Financement17
+Financement
 1
 Le financement des mesures d'entretien des tronçons de cours d'eau corrigés et ensuite renaturés, le long du Vallon de la
 Venoge, peut faire l'objet d'un subventionnement jusqu'à 80% à la charge de l'Etat.
@@ -493,12 +495,14 @@ Art. 46
 Définition16
 1
 Sont protégés conformément à la présente loi tous les monuments de la préhistoire, de l'histoire, de l'art et de l'architecture
-et les antiquités immobilières et mobilières, trouvés dans le canton, qui présentent un intérêt archéologique, historique,
-artistique, scientifique ou éducatif.
+et les antiquités immobilières situés dans le canton, qui présentent un intérêt archéologique, historique, artistique,
+scientifique ou éducatif.
 2
-Sont également protégés les terrains contenant ces objets et leurs abords.
 3
+
+Sont également protégés les terrains contenant ces objets et leurs abords.
 Aucune atteinte ne peut leur être portée qui en altère le caractère.
+
 Art. 47
 Mesures conservatoires16
 1
@@ -522,9 +526,10 @@ Art. 49
 Inventaire 14, 16
 1
 Un inventaire sera dressé de tous les monuments de la préhistoire, de l'histoire, de l'art et de l'architecture et des antiquités
-immobilières et mobilières A, situés dans le canton, qui méritent d'être conservés en raison de l'intérêt archéologique,
-historique, artistique, scientifique ou éducatif qu'ils présentent.
+immobilières situés dans le canton, qui méritent d'être conservés en raison de l'intérêt archéologique, historique, artistique,
+scientifique ou éducatif qu'ils présentent.
 1bis
+
 Lorsque cela renforce la compréhension des objectifs de sauvegarde ou lorsque les éléments relèvent de la protection
 des monuments historiques et des antiquités, des inventaires spécifiques peuvent être réalisés.
 2
@@ -643,7 +648,7 @@ La loi cantonale sur l'expropriation Aest applicable.
 Art. 65
 Droit de préemption16
 1
-L'Etat a un droit de préemption légal sur les monuments historiques et antiquités classés.
+L'Etat a un droit de préemption légal sur les monuments historiques classés.
 
 450.11
 
@@ -734,7 +739,7 @@ Indépendamment des autres compétences qui peuvent lui être attribuées par la
 d'application, le Conseil d'Etat :
 1. arrête les règlements d'application de la présente loi ;
 2. approuve les inventaires ;
-3. rend les arrêtés conférant ou retirant le caractère officiel aux musées locaux ;
+3. ...
 4. tranche les conflits de compétence que pourrait soulever l'application de la présente loi et de ses règlements
 d'application ;
 5. prend toutes mesures utiles pour assurer la collaboration avec les autorités des autres cantons en matière de
@@ -836,9 +841,9 @@ DÉPARTEMENTS 8
 Art. 87
 Compétences 2, 8, 10, 14, 16
 1
-L'exécution de la présente loi relève du Département :
-a. en charge des monuments, sites et archéologieA ;
-b. de la sécurité et de l'environnement.
+L'exécution de la présente loi relève respectivement du département en charge du patrimoine naturel et paysager pour la
+protection de la nature et du paysageA, et du département en charge des monuments, sites et archéologie pour la protection
+des monuments historiques et des sites archéologiques (ci-après : le département compétent)B.
 
 450.11
 
@@ -849,8 +854,8 @@ L. protection de la nature, des monuments et des sites
 …
 …
 4
-Le département concerné peut confier à des spécialistes, notamment à l'archéologue cantonal, au conservateur cantonal
-des monuments historiques et au conservateur de la nature, certaines des tâches qui lui incombent.
+Le département compétent peut confier à des spécialistes, notamment à l'archéologue cantonal, au conservateur cantonal
+des monuments et des sites et au conservateur de la nature, certaines tâches qui lui incombent.
 5
 …
 3
@@ -976,7 +981,7 @@ sont déjà prononcés au moment de l'entrée en vigueur de la présente loi.
 Entrée en vigueur : 01.01.1970.
 
 en vigueur
-Etat au 01.02.2015
+Etat au 01.05.2015
 
 Tableau des modifications ( LPNMS )
 
@@ -1484,8 +1489,18 @@ EMPL :
 2ème débat :
 20.02.1996 am 4559
 
+ev le 30.04.1996
+
+(RA/FAO 1996 26)
+
+Aux termes de l'article 2 de cette loi , "à l'article 5 les termes "d'un arrêté de classement" sont remplacés par "d'une décision de classement", aux
+articles 11bis, 81 et 84 les termes "arrêtés de classement" par "décisions de classement", aux articles 20 et 52 les termes "par voie d'arrêté" par "voie
+de décision", aux articles 21, 27 et 53 les termes "l'arrêté de classement" par "la décision de classement", à l'article 22 les termes "de l'arrêté" par "de
+la décision" et enfin aux articles 36 et 59 les termes "l'arrêté de classement" par "la décision de classement".
 Art.
 24
+
+Alinéa(s)
 
 En vigueur le
 
@@ -1494,17 +1509,11 @@ Modification
 
 historique
 
+25
+
 Abrogation
 
 historique
-
-Alinéa(s)
-
-25
-
-ev le 30.04.1996
-
-(RA/FAO 1996 26)
 
 26
 
@@ -1527,7 +1536,6 @@ Modification
 historique
 
 28
-
 44
 
 2
@@ -1744,6 +1752,10 @@ Modification
 Alinéa(s)
 1
 
+(RA/FAO 08.07.2005)
+
+historique
+
 450.11-13
 
 modif. en
@@ -1751,14 +1763,15 @@ bloc le 28.10.2008
 
 (RA/FAO 11.11.2008)
 
-(RA/FAO 08.07.2005)
+EMPL :
+Législature 2007-2012,
+TOME 6 Conseil d'Etat 368
 
-historique
+1er débat :
+TOME 6 Grand Conseil 356
 
-ev le 01.01.2009
-
-(RA/FAO 30.12.2008)
-Actes liés
+2ème débat :
+TOME 6 Grand Conseil 499
 
 Art.
 26
@@ -1766,12 +1779,14 @@ Art.
 Alinéa(s)
 2-3
 
-26
+En vigueur le
 
 Etat
 Modification
 
 historique
+
+26
 
 4
 
@@ -1805,24 +1820,26 @@ historique
 
 450.11-14
 
-En vigueur le
-
 modif. en
 bloc le 17.12.2008
 
 (RA/FAO 30.12.2008)
 
+ev le 01.01.2009
+
+(RA/FAO 30.12.2008)
+Actes liés
+
 ev le 01.03.2009
 
 (RA/FAO 27.02.2009)
-Actes liés
 
+Actes liés
 Art.
 C3, S6
 
 Alinéa(s)
 
-1
 1
 
 En vigueur le
@@ -1837,6 +1854,8 @@ historique
 Modification
 
 historique
+
+1
 
 1 g-h
 
@@ -1927,21 +1946,35 @@ Art.
 Alinéa(s)
 1
 
-450.11-16
-
 En vigueur le
 
 Etat
 Modification
 
-modif. diff. le 08.04.2014 (RA/FAO 25.04.2014)
-
 historique
 
-ev le 01.11.2014
+450.11-16
+
+modif. diff. le 08.04.2014 (RA/FAO 25.04.2014)
+
+ev le 01.05.2015
 
 (RA/FAO 11.07.2014)
+
+EMPL :
+Législature 2012-2017,
+TOME 8 Conseil d'Etat 413
+
+1er débat :
+TOME 9 Grand Conseil 356
+
+3ème débat :
+TOME 9 Grand Conseil 429
+
 Actes liés
+
+2ème débat :
+TOME 9 Grand Conseil 427
 
 L'article 2 (dénomination des autorités compétentes) entre en vigueur au 1er août 2014. La modiﬁcation des articles 82 et 84 prévue par l'article
 premier entre en vigueur le 1er novembre 2014. L'entrée en vigueur du reste de la loi est fixée au 01.05.2015.
@@ -1951,55 +1984,48 @@ Art.
 Alinéa(s)
 1c
 
+4
+
+1
+
+11
+
+1
+
+12
+
+1
+
+16
+
+1
+
+17
+
 En vigueur le
-01.05.2015
 
 Etat
 Modification
 
 historique
 
-4
+Modification
 
-1
-
-01.05.2015
+historique
 
 Modification
 
 historique
 
-11
+Modification
 
-1
+historique
 
 01.08.2014
 
 Modification
 
 historique
-
-12
-
-1
-
-01.05.2015
-
-Modification
-
-historique
-
-16
-
-1
-
-01.08.2014
-
-Modification
-
-historique
-
-17
 
 1
 
@@ -2053,8 +2079,6 @@ historique
 
 1
 
-01.05.2015
-
 Modification
 
 historique
@@ -2063,8 +2087,6 @@ historique
 
 1
 
-01.08.2014
-
 Modification
 
 historique
@@ -2072,8 +2094,6 @@ historique
 49
 
 1
-
-01.05.2015
 
 Modification
 
@@ -2103,8 +2123,6 @@ historique
 
 1
 
-01.05.2015
-
 Modification
 
 historique
@@ -2112,8 +2130,6 @@ historique
 65
 
 2
-
-01.05.2015
 
 Abrogation
 
@@ -2123,17 +2139,19 @@ historique
 
 2
 
-01.08.2014
-
 Modification
 
 historique
 
-01.05.2015
-
 Abrogation
 
 historique
+
+01.08.2014
+
+01.08.2014
+
+01.08.2014
 
 66
 67
@@ -2158,7 +2176,11 @@ historique
 
 70
 
-01.05.2015
+Abrogation
+
+historique
+
+71
 
 Abrogation
 
@@ -2166,21 +2188,9 @@ historique
 
 71
 
-01.05.2015
-
 Abrogation
 
 historique
-
-71
-
-01.05.2015
-
-Abrogation
-
-historique
-
-01.08.2014
 
 Modification
 
@@ -2188,15 +2198,11 @@ historique
 
 74
 
-01.05.2015
-
 Abrogation
 
 historique
 
 75
-
-01.05.2015
 
 Abrogation
 
@@ -2204,7 +2210,9 @@ historique
 
 76
 
-01.05.2015
+Abrogation
+
+historique
 
 Abrogation
 
@@ -2214,21 +2222,17 @@ historique
 
 1
 
+01.08.2014
+
 78
 
 1 ch.3
-
-01.05.2015
-
-Abrogation
-
-historique
 
 82
 
 2
 
-01.08.2014
+01.11.2014
 
 Modification
 
@@ -2237,6 +2241,8 @@ historique
 82
 
 2
+
+01.11.2014
 
 Modification
 
@@ -2246,6 +2252,8 @@ historique
 
 3
 
+01.11.2014
+
 Introduction
 
 historique
@@ -2253,6 +2261,8 @@ historique
 84
 
 1 ch.1,2,4
+
+01.11.2014
 
 Modification
 
@@ -2262,6 +2272,8 @@ historique
 
 1 ch.5
 
+01.11.2014
+
 Abrogation
 
 historique
@@ -2269,6 +2281,8 @@ historique
 84
 
 1 ch.6
+
+01.11.2014
 
 Introduction
 
@@ -2288,8 +2302,6 @@ historique
 
 1,4
 
-01.05.2015
-
 Modification
 
 historique
@@ -2298,13 +2310,9 @@ historique
 
 2,3,5
 
-01.05.2015
-
 Abrogation
 
 historique
-
-01.05.2015
 
 Abrogation
 
@@ -2395,11 +2403,6 @@ des monuments et des sites (R 2002 128)
 Art. 11 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
 
-Art. 12 lien vers article
-Comm. A : Cet inventaire a reçu l'approbation du Conseil d'Etat le 16.08.1972 et a été publié dans la
-FAO 1972, p. 2529 ; non publié dans le Recueil annuel ni dans le RSV, il peut être consulté
-auprès de la Direction générale de l'environnement
-
 Art. 16 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
 
@@ -2450,11 +2453,6 @@ Comm. B : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 
 Art. 47 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
 
-Art. 49 lien vers article
-Comm. A : Le premier inventaire dressé conformément à cet article a reçu l'approbation du Conseil d'Etat le
-11.12.1970. Cet inventaire et ses compléments peuvent être consultés auprès du Service des
-bâtiments, monuments et archéologie
-
 Art. 57 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
 
@@ -2466,9 +2464,6 @@ Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 64 lien vers article
 Comm. A : Loi du 25.11.1974 sur l'expropriation (RSV 710.01)
-
-Art. 66 lien vers article
-Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 67 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
@@ -2483,7 +2478,6 @@ Art. 72 lien vers article
 Comm. A : Actuellement Département des finances et des relations extérieures
 
 Art. 73 lien vers article
-
 Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 79 lien vers article
@@ -2498,13 +2492,8 @@ Art. 82 lien vers article
 Comm. A : Département de la formation, de la jeunesse, et de la culture
 
 Art. 87 lien vers article
-Comm. A : Actuellement Département des finances et des relations extérieures
+Comm. A : Actuellement Département du territoire et de l'environnement
 Comm. B : Actuellement Département des finances et des relations extérieures
-
-Art. 88 lien vers article
-Comm. A : Mise à jour par la loi du 19.03.2002 modiﬁant celle du 10.12.1969 sur la protection de la nature,
-des monuments et des sites (R 2002 128). Actuellement Département des ﬁnances et des
-relations extérieures.
 
 Art. 92 lien vers article
 Comm. A : Loi du 19.05.2009 sur les contraventions (RSV 312.11)
