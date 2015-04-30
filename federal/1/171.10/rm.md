@@ -4,22 +4,22 @@ sr: "171.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Bundesgesetz vom 13. Dezember 2002 über die Bundesversammlung (Parlamentsgesetz, ParlG)"
 lang: "rm"
-version: "2013-11-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20131125/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20131125-rm-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20150501/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20150501-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 171.10
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
-Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
-nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
+La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha federala
 davart l’Assamblea federala
 (Lescha dal parlament, LParl)
-dals 13 da december 2002 (versiun dals 25 da november 2013)
-Attenziun: Las midadas per il 1.5.2015 n’èn betg anc integradas
+dals 13 da december 2002 (versiun dal 1. da matg 2015)
+
+Attenziun: Las midadas per ils 1.7.2015 n’èn betg anc integradas.
+Attenziun: Las midadas per ils 1.1.2016 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 164 alinea 1 litera g da la Constituziun federala1,
@@ -255,9 +255,10 @@ mandat parlamentar.
 
 ha il dretg da survegnir infurmaziuns tenor l’alinea 2, e sche l’intermediaziun dal
 presidi da la chombra n’ha betg success, po il Cussegl federal er suttametter al
-parlamentari in rapport empè da dar invista als documents. 6 Per preparar
-l’intermediaziun po il presidi da la chombra prender invista dals documents dal
-Cussegl federal e da l’administraziun federala senza restricziuns.
+parlamentari in rapport empè da dar invista als documents.
+6 Per preparar l’intermediaziun po il presidi da la chombra prender invista dals
+documents dal Cussegl federal e da l’administraziun federala senza restricziuns.
+
 Art. 8
 
 Secret d’uffizi
@@ -1482,8 +1483,8 @@ resultat da las tractativas parlamentaras en in decret suenter la votaziun final
 50
 
 Versiun tenor la cifra I da la LF dals 3 d’october 2008 (Dretg parlamentar. Differentas
-midadas), en vigur dapi ils 2 da mars 2009 (CULF 2009 725; Fegl uffizial federal 2008
-1869 3177)
+midadas), en vigur dapi ils 2 da mars 2009 (CULF 2009 725; Fegl uffizial federal
+2008 1869 3177)
 Abolì tras la cifra I da la LF dals 3 d’october 2008 (Dretg parlamentar. Differentas midadas), cun effect dapi ils 2 da mars 2009 (CULF 2009 725; Fegl uffizial federal 2008 1869
 3177)
 Abolì tras la cifra I da la LF dals 3 d’october 2008 (Dretg parlamentar. Differentas midadas), cun effect dapi ils 2 da mars 2009 (CULF 2009 725; Fegl uffizial federal 2008 1869
@@ -3731,7 +3732,9 @@ tractativas internaziunalas impurtantas avant che fixar u midar quel. El infurme
 questas cumissiuns davart il stadi da la realisaziun da quests projects e davart la
 cuntinuaziun da las tractativas.
 3bis Il Cussegl federal consultescha las cumissiuns cumpetentas avant che applitgar
-provisoricamain in contract internaziunal che l’Assamblea federala sto approvar.111
+provisoricamain in contract internaziunal che l’Assamblea federala sto approvar.
+Sche las cumissiuns cumpetentas da tuttas duas chombras èn cunter il contract,
+desista il Cussegl federal da l’applicaziun provisorica.111
 4 En cas urgents consultescha il Cussegl federal ils presidents da las cumissiuns
 
 cumpetentas per la politica exteriura. Quels infurmeschan immediatamain lur cumissiuns.
@@ -3755,16 +3758,14 @@ l’artitgel 42 da la Lescha federala dals 4 da december 1947113 davart la proce
 civila è applitgabla tenor il senn.
 3 A basa d’ina disposiziun dal president da la cumissiun pon ellas citar – applitgond
 
-tenor il senn ils artitgels 49, 50 e 201–209 dal Cudesch da procedura penala svizzer114 – persunas ch’èn obligadas da dar infurmaziuns ed ellas han il dretg da las laschar manar davant la cumissiun tras organs da la polizia federala e chantunala, en
-cas ch’ellas na cumparan betg senza inditgar in motiv.
-4 Cunter las disposiziuns davart la citaziun e davart la preschentaziun po vegnir pro-
+tenor il senn ils artitgels 49, 50 e 201–209 dal Cudesch da procedura penala svizzer114 – persunas ch’èn obligadas da dar infurmaziuns ed ellas han il dretg da las la111
 
-testà entaifer 10 dis tar il president da la chombra, a la quala appartegna il president
-111
-
-Versiun tenor la cifra I 2 da la LF dals 8 d’october 2004 davart l’applicaziun provisorica
-da contracts internaziunals, en vigur dapi il 1. d’avrigl 2005 (CULF 2005 1245; Fegl
-uffizial federal 2004 761 1017)
+Integrà tras la cifra I 2 da la LF dals 8 d’october 2004 davart l’applicaziun provisorica da
+contracts internaziunals (CULF 2005 1245; Fegl uffizial federal 2004 761 1017). Versiun
+tenor la cifra I 2 da la LF dals 26 da settember 2014 davart la cumpetenza da concluder
+contracts internaziunals d’ina relevanza limitada e davart l’applicaziun provisorica da
+contracts internaziunals, en vigur dapi il 1. da matg 2015 (CULF 2015 969; Fegl uffizial
+federal 2012 7465)
 112 Versiun tenor la cifra I da la LF dals 17 da zercladur 2011 (Precisaziun dals dretgs da las
 cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da november
 2011 (CULF 2011 4537; Fegl uffizial federal 2011 1817 1839)
@@ -3777,6 +3778,11 @@ cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da no
 
 Assamblea federala
 
+schar manar davant la cumissiun tras organs da la polizia federala e chantunala, en
+cas ch’ellas na cumparan betg senza inditgar in motiv.
+4 Cunter las disposiziuns davart la citaziun e davart la preschentaziun po vegnir pro-
+
+testà entaifer 10 dis tar il president da la chombra, a la quala appartegna il president
 da la cumissiun che ha decretà la disposiziun. La protesta n’ha betg in effect suspensiv. Sch’il president da la chombra constatescha che la disposiziun è illegala u sproporziunada, po el conceder ina indemnisaziun al protestader. La decisiun da protesta
 è definitiva.
 5 Avant che las cumissiuns da surveglianza interrogheschan in commember dal Cus-
@@ -3815,30 +3821,23 @@ naginas infurmaziuns.
 
 glianza – ultra dals dretgs da survegnir infurmaziuns tenor ils artitgels 150 e 153 – il
 dretg:
-
-115
+a.
 
 56
-
-a.
 
 da survegnir:
 1. ils protocols da las sesidas dal Cussegl federal,
 2. ils documents ch’èn classifitgads sco secrets en l’interess da la protecziun dal stadi u dals servetschs d’infurmaziun u che pon chaschunar in
 grev donn als interess da la Svizra en ils mauns da persunas betg autorisadas;
 
+Lescha dal parlament
+
 b.
+
+171.10
 
 d’interrogar persunas sco perditgas; per citar questas persunas e per las
 manar davant la delegaziun vala l’artitgel 153 alineas 3 e 4 tenor il senn.115
-
-Versiun tenor la cifra I da la LF dals 17 da zercladur 2011 (Precisaziun dals dretgs da las
-cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da november
-2011 (CULF 2011 4537; Fegl uffizial federal 2011 1817 1839)
-
-Lescha dal parlament
-
-171.10
 
 3 La Delegaziun da finanzas e la Delegaziun da las cumissiuns da gestiun survegnan
 
@@ -3881,20 +3880,18 @@ vegnir sclerì suffizientamain en autra moda. Mintga persuna è obligada da dar 
 part, dastga vegnir interrogada mo sco persuna che dat infurmaziuns.
 4 Perditgas ston vegnir rendidas attentas a l’obligaziuns da dar perditga e da dir la
 
-vardad, las persunas che dattan infurmaziuns a lur dretg da refusar da far deposiziuns. Resalvà resta il dretg da refusar da dar perditga tenor l’artitgel 42 alinea 1 da
-la Lescha federala dals 4 da december 1947118 davart la procedura civila.
-5 Per la protocollaziun vegn l’interrogaziun da persunas registrada sin in portatun. Ils
+vardad, las persunas che dattan infurmaziuns a lur dretg da refusar da far deposi-
 
-protocols vegnan suttamess a las persunas interrogadas per als suttascriver.
-
-116
+115
 
 Versiun tenor la cifra I da la LF dals 17 da zercladur 2011 (Precisaziun dals dretgs da las
 cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da november
 2011 (CULF 2011 4537; Fegl uffizial federal 2011 1817 1839)
+116 Versiun tenor la cifra I da la LF dals 17 da zercladur 2011 (Precisaziun dals dretgs da las
+cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da november
+2011 (CULF 2011 4537; Fegl uffizial federal 2011 1817 1839)
 117 Integrà tras la cifra I da la LF dals 17 da december 2004, en vigur dapi il 1. da matg 2005
 (CULF 2005 4793; Fegl uffizial federal 2004 1469 1477)
-118 CS 273
 
 57
 
@@ -3902,6 +3899,11 @@ cumissiuns da surveglianza da survegnir infurmaziuns), en vigur dapi il 1. da no
 
 Assamblea federala
 
+ziuns. Resalvà resta il dretg da refusar da dar perditga tenor l’artitgel 42 alinea 1 da
+la Lescha federala dals 4 da december 1947118 davart la procedura civila.
+5 Per la protocollaziun vegn l’interrogaziun da persunas registrada sin in portatun. Ils
+
+protocols vegnan suttamess a las persunas interrogadas per als suttascriver.
 6 Per la procedura e per ils dretgs da las persunas pertutgadas èn applitgabels ils
 
 artitgels 166–171.
@@ -3945,6 +3947,18 @@ realisaziun da la recumandaziun.
 
 sche nagins interess degns da vegnir protegids na s’opponan a quai.
 
+118
+119
+
+58
+
+CS 273
+CS 273
+
+Lescha dal parlament
+
+171.10
+
 3. chapitel: Represchentanza dal Cussegl federal en l’Assamblea
 federala
 Art. 159
@@ -3958,17 +3972,7 @@ ment ch’è cumpetent per l’object da la tractativa.
 
 lavuran tar la Confederaziun ubain d’experts. Sin dumonda dal commember dal Cussegl federal po vegnir dà il pled a questas persunas excepziunalmain en fatschentas
 che pretendan enconuschientschas tecnicas spezialas.
-119
-
-58
-
-CS 273
-
-Lescha dal parlament
-
 Art. 160
-
-171.10
 
 Participaziun dal Cussegl federal a las sesidas da las cumissiuns
 
@@ -3997,6 +4001,9 @@ Art. 162
 
 raziun èn applitgablas tenor il senn las suandantas disposiziuns davart la relaziun
 tranter l’Assamblea federala ed il Cussegl federal:
+
+120
+
 a.
 
 preventiv e quint dal stadi (art. 142 al. 1);
@@ -4012,6 +4019,15 @@ relaziuns tranter las cumissiuns ed il Cussegl federal (7. titel, 2. chapitel);
 d.
 
 Cumissiun d’inquisiziun parlamentara (9. titel).
+
+Versiun tenor la cifra II 2 da l’agiunta tar la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schaner 2011 (CULF 2010 3267;
+Fegl uffizial federal 2008 8125)
+
+59
+
+171.10
+
+Assamblea federala
 
 2 Il Tribunal federal designescha in commember che represchenta en las chombras
 
@@ -4029,16 +4045,6 @@ l’organisaziun u l’administraziun dals tribunals da la Confederaziun.
 5 Ils alineas 1–4 valan tenor il senn per l’Autoritad da surveglianza da la Procura
 
 publica federala.121
-120
-
-Versiun tenor la cifra II 2 da l’agiunta tar la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schaner 2011 (CULF 2010 3267;
-Fegl uffizial federal 2008 8125)
-
-59
-
-171.10
-
-Assamblea federala
 
 9. titel: Cumissiun d’inquisiziun parlamentara
 Art. 163
@@ -4073,6 +4079,18 @@ Procedura
 1 Tenor sia incarica e tenor questa lescha prenda la cumissiun d’inquisiziun las
 
 mesiras proceduralas necessarias per sias retschertgas.
+
+121
+
+60
+
+Integrà tras la cifra II 2 da l’agiunta tar la LF dals 19 da mars 2010 davart l’organisaziun
+da las autoritads penalas, en vigur dapi il 1. da schaner 2011 (CULF 2010 3267; Fegl uffizial federal 2008 8125)
+
+Lescha dal parlament
+
+171.10
+
 2 Las
 
 autoritads federalas e chantunalas ston prestar agid uffizial ed assistenza
@@ -4095,18 +4113,6 @@ l’incumbensa e tenor las directivas da la cumissiun.
 3 Il dretg d’interrogar perditgas na po la cumissiun d’inquisiziun betg delegar als
 
 incumbensads d’inquisiziun.
-
-121
-
-60
-
-Integrà tras la cifra II 2 da l’agiunta tar la LF dals 19 da mars 2010 davart l’organisaziun
-da las autoritads penalas, en vigur dapi il 1. da schaner 2011 (CULF 2010 3267; Fegl uffizial federal 2008 8125)
-
-Lescha dal parlament
-
-171.10
-
 4 Las persunas che vegnan interrogadas d’incumbensads d’inquisiziun han il dretg
 
 da refusar da far deposiziuns sco er da consegnar documents. En quest cas vegnan
@@ -4142,7 +4148,17 @@ enavant ch’ellas èn pertutgadas.
 2 La cumissiun d’inquisiziun po restrenscher il dretg da la persuna pertutgada d’esser
 
 preschenta tar interrogaziuns e da survegnir invista da las actas u privar ella da quests
-dretgs, sche l’interess da l’inquisiziun currenta ubain sche la protecziun d’autras persunas pretenda quai. En quest cas communitgescha ella a bucca u en scrit a la persuna pertutgada il cuntegn essenzial e dat ad ella l’occasiun da s’exprimer en chaussa e
+dretgs, sche l’interess da l’inquisiziun currenta ubain sche la protecziun d’autras persunas pretenda quai. En quest cas communitgescha ella a bucca u en scrit a la persu122
+
+CS 273
+
+61
+
+171.10
+
+Assamblea federala
+
+na pertutgada il cuntegn essenzial e dat ad ella l’occasiun da s’exprimer en chaussa e
 da designar ulteriurs meds da cumprova.
 3 Ils meds da cumprova che n’èn betg vegnids rendids enconuschents a la persuna
 
@@ -4159,16 +4175,6 @@ chombras survegnan las persunas, cunter las qualas èn vegnidas fatgas renfatsch
 invista da las parts dal sboz dal rapport che las pertutgan. Ellas survegnan l’occasiun
 da s’exprimer en chaussa davant la cumissiun d’inquisiziun a bucca u en scrit
 entaifer in termin adequat.
-122
-
-CS 273
-
-61
-
-171.10
-
-Assamblea federala
-
 6 Las posiziuns exprimidas a bucca u en scrit ston vegnir integradas en il rapport
 
 tenor il senn.
@@ -4204,7 +4210,20 @@ vegn chastià tenor l’artitgel 292 dal Cudesch penal.
 3 Ils acts chastiabels, inclusiv la violaziun da l’obligaziun da discreziun tenor l’arti-
 
 tgel 169 alinea 1, suttastattan a la giurisdicziun federala.
+
+123
+124
+
+62
+
+CS 152.1
+CS 311.0
+
+Lescha dal parlament
+
 Art. 171
+
+171.10
 
 Effect sin autras proceduras e scleriments
 
@@ -4221,21 +4240,6 @@ fatgs u persunas, ch’èn u ch’èn stads l’object da l’inquisiziun parlam
 vegnir cumenzadas mo cun l’autorisaziun da la cumissiun d’inquisiziun. Proceduras
 currentas ston vegnir interruttas fin che la cumissiun d’inquisiziun permetta ch’ellas
 vegnian cuntinuadas.
-123
-124
-125
-
-62
-
-CS 152.1
-CS 311.0
-Expressiun tenor la cifra I da la LF dals 17 da december 2004, en vigur dapi il 1. da matg
-2005 (CULF 2005 4793; Fegl uffizial federal 2004 1469 1477)
-
-Lescha dal parlament
-
-171.10
-
 4 Sch’igl è dispitaivel, sch’i dovra in’autorisaziun u betg, decida la cumissiun d’in-
 
 quisiziun en chaussa. Sche la cumissiun d’inquisiziun è abolida, decidan il president
@@ -4266,6 +4270,17 @@ naziunal.
 3. Disposiziun transitorica tar il 5. titel (Proceduras en l’Assamblea federala)
 Per objects da tractativa ch’èn pendents en ina chombra il mument che questa lescha
 entra en vigur vala vinavant il dretg vertent.
+125
+
+Expressiun tenor la cifra I da la LF dals 17 da december 2004, en vigur dapi il 1. da matg
+2005 (CULF 2005 4793; Fegl uffizial federal 2004 1469 1477)
+
+63
+
+171.10
+
+Assamblea federala
+
 4. Disposiziun transitorica tar il 9. titel (Cumissiun d’inquisiziun parlamentara)
 Ils artitgels 163–171 vegnan applitgads per las Cumissiuns d’inquisiziun parlamentaras che vegnan installadas suenter l’entrada en vigur da questa lescha.
 5.126 Disposiziun transitorica tar l’art. 40a (Cumissiun giudiziala)
@@ -4275,19 +4290,6 @@ ziuns dal Tribunal administrativ federal.
 2 Tar la nominaziun ston vegnir resguardadas adequatamain las enconuschientschas
 
 spezialas dals derschaders sco er las linguas uffizialas.
-
-126
-
-Integrà tras l’art. 5 cifra 1 da la LF dals 18 da mars 2005 davart l’instituziun dal Tribunal
-administrativ federal, en vigur dal 1. d’october 2005 fin ils 31 da december 2006
-(CULF 2005 4603; Fegl uffizial federal 2004 4787)
-
-63
-
-171.10
-
-Assamblea federala
-
 6.127 Disposiziun transitorica tar ils art. 86 al. 4, 97 al. 2 e 101 al. 2 e 3 (Iniziativas
 dal pievel)
 Las midadas dals artitgels 86 alinea 4, 97 alinea 2 e 101 alineas 2 e 3 valan per
@@ -4311,14 +4313,8 @@ vigur da questa lescha.129 Il medem mument vegn abolì l’artitgel 18 da la Les
 federala dals 17 da december 1976130 davart ils dretgs politics (agiunta cifra II 1).
 Data da l’entrada en vigur: 1. da december 2003131
 
-Disposiziun transitorica da la midada dals 5 d’october 2007132
-L’artitgel 122 vala en la versiun nova dals 5 d’october 2007 per moziuns che n’èn
-anc betg vegnidas acceptadas da las duas chombras il mument da l’entrada en vigur
-da questa midada.
+126
 
-Disposiziun transitorica tar la midada dals 17 da zercladur 2011133
-Per tractar dumondas per abolir l’immunitad e dumondas sumegliantas ch’èn pendentas il mument che la midada dals 17 da zercladur 2011 da questa lescha entra en
-vigur, vala il dretg vertent.
 127
 
 128
@@ -4326,11 +4322,12 @@ vigur, vala il dretg vertent.
 129
 130
 131
-132
-133
 
 64
 
+Integrà tras l’art. 5 cifra 1 da la LF dals 18 da mars 2005 davart l’instituziun dal Tribunal
+administrativ federal, en vigur dal 1. d’october 2005 fin ils 31 da december 2006
+(CULF 2005 4603; Fegl uffizial federal 2004 4787)
 Integrà tras la cifra I da la LF dals 3 d’october 2008 (Dretg parlamentar. Differentas midadas), en vigur dapi ils 2 da mars 2009 (CULF 2009 725; Fegl uffizial federal 2008 1869
 3177)
 Integrà tras la cifra II da la LF dals 25 da settember 2009 (Retratga cundiziunada d’ina
@@ -4339,12 +4336,19 @@ federal 2009 3591 3609)
 1. di da la sessiun d’enviern 2007 (3 da december 2007)
 CS 161.1
 Decretà da la Conferenza da coordinaziun da la AF dals 16 da settember 2002
-CULF 2008 2113; Fegl uffizial federal 2007 1457 2149
-CULF 2011 4627; Fegl uffizial federal 2010 7345 7385
 
 Lescha dal parlament
 
 171.10
+
+Disposiziun transitorica da la midada dals 5 d’october 2007132
+L’artitgel 122 vala en la versiun nova dals 5 d’october 2007 per moziuns che n’èn
+anc betg vegnidas acceptadas da las duas chombras il mument da l’entrada en vigur
+da questa midada.
+
+Disposiziun transitorica tar la midada dals 17 da zercladur 2011133
+Per tractar dumondas per abolir l’immunitad e dumondas sumegliantas ch’èn pendentas il mument che la midada dals 17 da zercladur 2011 da questa lescha entra en
+vigur, vala il dretg vertent.
 
 Disposiziun transitorica tar ils artitgels 109 alineas 2 e 3bis e 116 alinea
 3bis tenor la midada dals 21 da zercladur 2013134
@@ -4352,8 +4356,12 @@ Iniziativas parlamentaras ed iniziativas dals chantuns ch’èn gia vegnidas att
 ad ina cumissiun per la predeliberaziun cur che questa midada è entrada en vigur,
 vegnan regladas tenor il dretg vertent.
 
+132
+133
 134
 
+CULF 2008 2113; Fegl uffizial federal 2007 1457 2149
+CULF 2011 4627; Fegl uffizial federal 2010 7345 7385
 CULF 2013 3687; Fegl uffizial federal 2011 6793 6829
 
 65
