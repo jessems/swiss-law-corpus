@@ -4,8 +4,8 @@ sr: "172.010"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 lang: "rm"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20150101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20150101-rm-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20150501/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20150501-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant na
 Lescha
 davart l’organisaziun da la regenza e da l’administraziun
 (LORA)
-dals 21 da mars 1997 (versiun dal 1. schaner 2015)
+dals 21 da mars 1997 (versiun dal 1. da matg 2015)
 
-Attenziun: Las midadas per il 1.5.2015 n’èn betg anc integradas
+Attenziun: Las midadas per ils 1.1.2016 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 173 alinea 2 da la Constituziun federala1,2
@@ -133,9 +133,12 @@ tras il Cussegl federal
 
 navant ch’el è autorisà da far quai sin basa d’ina lescha federala u d’in contract
 internaziunal approvà da l’Assamblea federala.
-2 El po er stipular en moda autonoma contracts internaziunals d’ina relevanza limi-
+2 El po er concluder en moda autonoma contracts internaziunals d’ina relevanza
 
-tada. Sco tals valan en spezial contracts che:
+limitada.5
+3 Sco contracts internaziunals d’ina relevanza limitada valan en spezial contracts
+
+che:
 a.
 
 na constitueschan naginas novas obligaziuns per la Svizra u n’han betg per
@@ -143,19 +146,54 @@ consequenza ina renunzia a dretgs existents;
 
 b.
 
-servan a l’execuziun da contracts ch’èn vegnids approvads da l’Assamblea
-federala;
+servan ad exequir contracts ch’èn vegnids approvads da l’Assamblea federala e reglan mo pli detagliadamain ils dretgs, las obligaziuns u ils princips
+organisatorics ch’èn gia cuntegnids en il contract da basa;
 
 c.
 
-concernan objects che tutgan al champ da cumpetenza dal Cussegl federal,
-ils quals igl è inditgà da reglar en furma d’in contract internaziunal;
+sa drizzan a las autoritads e reglan dumondas tecnicas administrativas.6
 
-d.
+4 Betg sco contracts internaziunals d’ina relevanza limitada na valan en spezial contracts che:
 
-sa drizzan en emprima lingia ad autoritads, reglan dumondas tecnicas administrativas u na chaschunan naginas expensas relevantas.
+4
 
-Art. 7b5
+5
+
+6
+
+7
+
+a.
+
+adempleschan ina da las premissas per applitgar il referendum facultativ da
+contracts internaziunals tenor l’artitgel 141 alinea 1 litera d da la Constituziun federala;
+
+b.
+
+cuntegnan disposiziuns davart chaussas, nua che la regulaziun appartegna
+unicamain al champ da cumpetenza dals chantuns;
+
+c.
+
+chaschunan expensas unicas da passa 5 milliuns francs u expensas periodicas
+da passa 2 milliuns francs per onn.7
+
+Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da december 2002,
+en vigur dapi il 1. da december 2003 (CULF 2003 3543; Fegl uffizial federal 2001 3467
+5428)
+Versiun tenor la cifra I 1 da la LF dals 26 da settember 2014 davart la cumpetenza da concluder contracts internaziunals d’ina relevanza limitada e davart l’applicaziun provisorica
+da contracts internaziunals, en vigur dapi il 1. da matg 2015 (CULF 2015 969; Fegl uffizial federal 2012 7465)
+Integrà tras la cifra I 1 da la LF dals 26 da settember 2014 davart la cumpetenza da concluder contracts internaziunals d’ina relevanza limitada e davart l’applicaziun provisorica
+da contracts internaziunals, en vigur dapi il 1. da matg 2015 (CULF 2015 969; Fegl uffizial federal 2012 7465)
+Integrà tras la cifra I 1 da la LF dals 26 da settember 2014 davart la cumpetenza da concluder contracts internaziunals d’ina relevanza limitada e davart l’applicaziun provisorica
+da contracts internaziunals, en vigur dapi il 1. da matg 2015 (CULF 2015 969; Fegl uffizial federal 2012 7465)
+
+3
+
+172.010
+Art. 7b8
+
+Organisaziun da l’administraziun federala
 
 Applicaziun provisorica da contracts internaziunals
 tras il Cussegl federal
@@ -164,6 +202,8 @@ tras il Cussegl federal
 
 il Cussegl federal concluder u fixar l’applicaziun provisorica, sche la defensiun
 d’interess relevants da la Svizra ed in’urgenza speziala pretendan quai.
+1bis El desista da l’applicaziun provisorica, sche las cumissiuns cumpetentas da tuttas
+duas chombras èn cunter il contract.9
 2 L’applicaziun provisorica finescha, sch’il Cussegl federal na suttametta betg a
 
 l’Assamblea federala – entaifer 6 mais suenter il cumenzament da l’applicaziun
@@ -171,7 +211,7 @@ provisorica – il sboz dal conclus federal davart l’approvaziun dal contract 
 3 Il Cussegl federal communitgescha als partenaris da contract la fin da l’applicaziun
 provisorica.
 
-Art. 7c6
+Art. 7c10
 
 Ordinaziuns davart la defensiun dals interess dal pajais
 
@@ -181,29 +221,6 @@ alinea 3 da la Constituziun federala, sche la defensiun dals interess dal pajais
 2 El limitescha adequatamain la durada da la valaivladad da l’ordinaziun; quella
 
 dastga importar maximalmain 4 onns.
-
-4
-
-5
-
-6
-
-Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da december 2002,
-en vigur dapi il 1. da december 2003 (CULF 2003 3543; Fegl uffizial federal 2001 3467
-5428)
-Integrà tras la cifra I 1 da la LF dals 8 d’october 2004 davart l’applicaziun provisorica da
-contracts internaziunals, en vigur dapi il 1. d’avrigl 2005 (CULF 2005 1245; Fegl uffizial
-federal 2004 761 1017)
-Integrà tras la cifra I 1 da la LF dals 17 da december 2010 davart il mantegniment da la
-democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur
-dapi il 1. da matg 2011 (CULF 2011 1381; Fegl uffizial federal 2010 1563 2803)
-
-3
-
-172.010
-
-Organisaziun da l’administraziun federala
-
 3 El po prolungar ina giada la durada da la valaivladad. En quest cas scada l’ordina-
 
 ziun 6 mais suenter che sia prolungaziun è entrada en vigur, sch’il Cussegl federal
@@ -219,13 +236,39 @@ b.
 
 il pli tard cur che la basa legala tenor l’alinea 3 entra en vigur.
 
-Art. 7d7
+Art. 7d11
 
 Ordinaziuns davart il mantegniment da la segirezza interna u externa
 
 1 Il Cussegl federal po decretar in’ordinaziun directamain sin basa da l’artitgel 185
 
 alinea 3 da la Constituziun federala per far frunt a grevs disturbis existents u smanatschants da l’urden public u da la segirezza interna u externa.
+8
+
+9
+
+10
+
+11
+
+4
+
+Integrà tras la cifra I 1 da la LF dals 8 d’october 2004 davart l’applicaziun provisorica da
+contracts internaziunals, en vigur dapi il 1. d’avrigl 2005 (CULF 2005 1245; Fegl uffizial
+federal 2004 761 1017)
+Integrà tras la cifra I 1 da la LF dals 26 da settember 2014 davart la cumpetenza da concluder contracts internaziunals d’ina relevanza limitada e davart l’applicaziun provisorica
+da contracts internaziunals, en vigur dapi il 1. da matg 2015 (CULF 2015 969; Fegl uffizial federal 2012 7465)
+Integrà tras la cifra I 1 da la LF dals 17 da december 2010 davart il mantegniment da la
+democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur
+dapi il 1. da matg 2011 (CULF 2011 1381; Fegl uffizial federal 2010 1563 2803)
+Integrà tras la cifra I 1 da la LF dals 17 da december 2010 davart il mantegniment da la
+democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur
+dapi il 1. da matg 2011 (CULF 2011 1381; Fegl uffizial federal 2010 1563 2803)
+
+Lescha davart l’organisaziun da la regenza e da l’administraziun
+
+172.010
+
 2 L’ordinaziun scada:
 
 a.
@@ -249,7 +292,7 @@ l’ordinaziun dal Cussegl federal entra en vigur.
 3 In’ordinaziun da l’Assamblea federala tenor l’alinea 2 litera a cifra 2 scada il pli
 
 tard 3 onns suenter ch’ella è entrada en vigur.
-Art. 7e8
+Art. 7e12
 
 Disposiziuns davart la defensiun dals interess dal pajais
 u davart il mantegniment da la segirezza interna ed externa
@@ -269,39 +312,43 @@ da la segirezza interna u externa.
 2 Il Cussegl federal infurmescha l’organ cumpetent da l’Assamblea federala il pli
 
 tard 24 uras suenter ch’el ha decretà sia disposiziun.
-
-7
-
-8
-
-4
-
-Integrà tras la cifra I 1 da la LF dals 17 da december 2010 davart il mantegniment da la
-democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur
-dapi il 1. da matg 2011 (CULF 2011 1381; Fegl uffizial federal 2010 1563 2803)
-Integrà tras la cifra I 1 da la LF dals 17 da december 2010 davart il mantegniment da la
-democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur
-dapi il 1. da matg 2011 (CULF 2011 1381; Fegl uffizial federal 2010 1563 2803)
-
-Lescha davart l’organisaziun da la regenza e da l’administraziun
-
 Art. 8
 
-172.010
-
-Organisaziun e direcziun da l’administraziun federala9
+Organisaziun e direcziun da l’administraziun federala13
 
 1 Il Cussegl federal fixescha l’organisaziun adequata da l’administraziun federala ed
 
 adatta quella a las circumstanzas. Per far quai po el divergiar da las disposiziuns
 organisatoricas d’autras leschas federalas; exceptads èn cas, nua che l’Assamblea
-federala limitescha explicitamain la cumpetenza organisatorica dal Cussegl federal.10
+federala limitescha explicitamain la cumpetenza organisatorica dal Cussegl federal.14
 2 El promova la capacitad da prestaziun e d’innovaziun da l’administraziun federala.
 3 El surveglia permanentamain e sistematicamain l’administraziun federala.
 4 Tenor las disposiziuns spezialas controllescha el las unitads administrativas decen-
 
 tralisadas ed ils purtaders d’incumbensas administrativas da la Confederaziun che
 n’appartegnan betg a l’administraziun federala.
+12
+
+13
+
+14
+
+Integrà tras la cifra I 1 da la LF dals 17 da december 2010 davart il mantegniment da la
+democrazia, dal stadi da dretg e da l’abilitad d’agir en situaziuns extraordinarias, en vigur
+dapi il 1. da matg 2011 (CULF 2011 1381; Fegl uffizial federal 2010 1563 2803)
+Versiun tenor la cifra I da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns
+d’organisaziun dal dretg federal, en vigur dapi il 1. da favrer 2003 (CULF 2003 187; Fegl
+uffizial federal 2001 3845)
+Versiun tenor la cifra I da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns
+d’organisaziun dal dretg federal, en vigur dapi il 1. da favrer 2003 (CULF 2003 187; Fegl
+uffizial federal 2001 3845)
+
+5
+
+172.010
+
+Organisaziun da l’administraziun federala
+
 5 Uschenavant che quai è cunvegnent, fixescha el las finamiras strategicas per las
 
 suandantas unitads autonomas:
@@ -315,7 +362,7 @@ Confederaziun tegna la maioritad dal chapital e da las vuschs, e
 
 b.
 
-il sectur da las SPF.11
+il sectur da las SPF.15
 
 Art. 9
 
@@ -341,29 +388,7 @@ da la situaziun, davart sias planisaziuns, davart sias decisiuns e davart sias m
 3 Resalvadas restan las disposiziuns spezialas davart la protecziun d’interess publics
 
 u privats predominants.
-
-9
-
-10
-
-11
-
-Versiun tenor la cifra I da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns
-d’organisaziun dal dretg federal, en vigur dapi il 1. da favrer 2003 (CULF 2003 187; Fegl
-uffizial federal 2001 3845)
-Versiun tenor la cifra I da la LF dals 22 da mars 2002 davart l’adattaziun da disposiziuns
-d’organisaziun dal dretg federal, en vigur dapi il 1. da favrer 2003 (CULF 2003 187; Fegl
-uffizial federal 2001 3845)
-Integrà tras la cifra I 2 da la LF dals 17 da december 2010 davart la participaziun da
-l’Assamblea federala tar la direcziun da las unitads daventadas autonomas, en vigur
-dapi il 1. da schaner 2012 (CULF 2011 5859; Fegl uffizial federal 2010 3377 3413)
-
-5
-
-172.010
-Art. 10a12
-
-Organisaziun da l’administraziun federala
+Art. 10a16
 
 Pledader dal Cussegl federal
 
@@ -371,6 +396,12 @@ Pledader dal Cussegl federal
 
 pledader dal Cussegl federal.
 2 Il pledader dal Cussegl federal:
+
+15
+
+16
+
+6
 
 a.
 
@@ -384,7 +415,19 @@ c.
 
 coordinescha l’activitad d’infurmaziun dal Cussegl federal, dals departaments e da la Chanzlia federala.
 
+Integrà tras la cifra I 2 da la LF dals 17 da december 2010 davart la participaziun da
+l’Assamblea federala tar la direcziun da las unitads daventadas autonomas, en vigur
+dapi il 1. da schaner 2012 (CULF 2011 5859; Fegl uffizial federal 2010 3377 3413)
+Integrà tenor la cifra I da la LF dals 24 da mars 2000 (CULF 2000 2095; Fegl uffizial
+federal 1997 III 1568, 1999 2538). Versiun tenor la cifra I da la LF dals 28 da settember
+2012, en vigur dapi il 1. da schaner 2014 (CULF 2013 4549; Fegl uffizial federal
+2002 2095, 2010 7811)
+
+Lescha davart l’organisaziun da la regenza e da l’administraziun
+
 Art. 11
+
+172.010
 
 Communicaziun cun la publicitad
 
@@ -399,7 +442,7 @@ Princip colleghial
 1 Il Cussegl federal prenda sias decisiuns sco collegi.
 2 Ils commembers dal Cussegl federal represchentan las decisiuns dal collegi.
 
-Art. 12a13
+Art. 12a17
 
 Obligaziun d’infurmaziun
 
@@ -418,28 +461,10 @@ Tractativas
 
 suenter las avair tractadas cuminaivlamain ed a medem temp.
 2 El po liquidar ils ulteriurs affars en ina procedura simplifitgada.
-
-12
-
-13
-
-6
-
-Integrà tenor la cifra I da la LF dals 24 da mars 2000 (CULF 2000 2095; Fegl uffizial
-federal 1997 III 1568, 1999 2538). Versiun tenor la cifra I da la LF dals 28 da settember
-2012, en vigur dapi il 1. da schaner 2014 (CULF 2013 4549; Fegl uffizial federal
-2002 2095, 2010 7811)
-Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
-2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-
-Lescha davart l’organisaziun da la regenza e da l’administraziun
-
-172.010
-
 3 Il cuntegn essenzial da las tractativas e las decisiuns dal Cussegl federal vegnan
 
 adina fixads en scrit. Il protocol dal Cussegl federal garantescha la chapaivladad da
-las decisiuns; el serva al Cussegl federal sco instrument directiv.14
+las decisiuns; el serva al Cussegl federal sco instrument directiv.18
 Art. 14
 
 Prescripziuns
@@ -454,6 +479,20 @@ Procedura da cunrapport
 
 commembers dal Cussegl federal per il cunrapport.
 2 La procedura da cunrapport vegn reglada da la Chanzlia federala.
+
+17
+18
+
+Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
+2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
+2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+
+7
+
+172.010
+
+Organisaziun da l’administraziun federala
 
 Art. 16
 
@@ -482,27 +521,14 @@ Presidi e participaziun
 
 1 Il president da la Confederaziun maina las tractativas dal Cussegl federal.
 2 Ultra dals commembers dal Cussegl federal sa participescha il chancelier federal
-cun vusch consultativa a las tractativas dal Cussegl federal. El ha il dretg da far propostas per l’adempliment da las incumbensas da la Chanzlia federala.15
+cun vusch consultativa a las tractativas dal Cussegl federal. El ha il dretg da far propostas per l’adempliment da las incumbensas da la Chanzlia federala.19
 3 Ils vicechanceliers fan part da las tractativas, nun ch’il Cussegl federal disponia
 
 autramain.
 4 Sch’i para inditgà al Cussegl federal per esser infurmà e per furmar sia opiniun,
 
 envida el a sias tractativas persunas da cader sco er experts da l’administraziun federala u d’ordaifer.
-14
-15
-
-Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
-2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-Versiun da la segunda frasa tenor la cifra I da la LF dals 28 da settember 2012, en vigur
-dapi il 1. da schaner 2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-
-7
-
-172.010
 Art. 19
-
-Organisaziun da l’administraziun federala
 
 Abilitad da decider
 
@@ -522,9 +548,21 @@ Obligaziun da prender recusaziun
 1 Ils commembers dal Cussegl federal e las persunas numnadas en l’artitgel 18
 
 prendan recusaziun, sch’els han in interess persunal direct vi d’in affar.
+
+19
+
+8
+
+Versiun da la segunda frasa tenor la cifra I da la LF dals 28 da settember 2012, en vigur
+dapi il 1. da schaner 2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+
+Lescha davart l’organisaziun da la regenza e da l’administraziun
+
+172.010
+
 2 Per prender disposiziuns u per decider davart recurs valan las disposiziuns da
 
-recusaziun da la Lescha federala dals 20 da december 196816 davart la procedura
+recusaziun da la Lescha federala dals 20 da december 196820 davart la procedura
 administrativa.
 Art. 21
 
@@ -532,7 +570,7 @@ Exclusiun da la publicitad
 
 Las tractativas dal Cussegl federal e la procedura da cunrapport tenor l’artitgel 15
 n’èn betg publicas. L’infurmaziun sa drizza tenor l’artitgel 10.
-Art. 2217
+Art. 2221
 
 Substituziun
 
@@ -546,7 +584,7 @@ affars impurtants e davart las dumondas che ston vegnir decididas.
 3 Mintga commember dal Cussegl federal sco er ses substitut procuran per ina surda-
 
 da en moda ordinada dals affars.
-Art. 2318
+Art. 2322
 
 Delegaziuns dal Cussegl federal
 
@@ -558,23 +596,6 @@ sa cumponan per regla da trais commembers.
 en num dal collegi – tractativas cun autras autoritads svizras ed exteriuras u cun
 persunas privatas. Ellas n’han naginas cumpetenzas da decisiun.
 3 Ellas infurmeschan regularmain il Cussegl federal davart lur tractativas.
-
-16
-17
-18
-
-8
-
-CS 172.021
-Versiun tenor la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
-2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-Versiun tenor la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
-2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-
-Lescha davart l’organisaziun da la regenza e da l’administraziun
-
-172.010
-
 4 La
 
 Chanzlia federala maina il secretariat che protocollescha en spezial las
@@ -592,6 +613,22 @@ Art. 25
 Funcziuns en il collegi guvernamental
 
 1 Il president da la Confederaziun maina il Cussegl federal.
+20
+21
+22
+
+CS 172.021
+Versiun tenor la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
+2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+Versiun tenor la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
+2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+
+9
+
+172.010
+
+Organisaziun da l’administraziun federala
+
 2 Il president da la Confederaziun:
 
 a.
@@ -599,10 +636,10 @@ a.
 procura ch’il Cussegl federal cumenzia e termineschia sias incumbensas a
 temp, en moda adequata e coordinada;
 
-abis.19 coordinescha ils affars d’impurtanza essenziala, als quals plirs departaments èn participads u che han ina impurtanza pli gronda per la Svizra;
-b.20 prepara las tractativas dal Cussegl federal, tractandescha ils affars che ston
+abis.23 coordinescha ils affars d’impurtanza essenziala, als quals plirs departaments èn participads u che han ina impurtanza pli gronda per la Svizra;
+b.24 prepara las tractativas dal Cussegl federal, tractandescha ils affars che ston
 vegnir deliberads ed intermediescha en cas da dumondas dispitaivlas;
-bbis.21 po incumbensar in commember dal Cussegl federal da suttametter al
+bbis.25 po incumbensar in commember dal Cussegl federal da suttametter al
 Cussegl federal in tschert affar fin ad in termin fixà;
 c.
 
@@ -629,24 +666,7 @@ Cussegl federal.
 4 Il Cussegl federal po plinavant autorisar il president da la Confederaziun da decider
 
 sez davart affars da natira per gronda part formala.
-
-19
-20
-21
-
-Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
-2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-Versiun tenor la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
-2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
-2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-
-9
-
-172.010
 Art. 27
-
-Organisaziun da l’administraziun federala
 
 Substituziun
 
@@ -661,13 +681,31 @@ Represchentaziun
 
 Il president da la Confederaziun represchenta il Cussegl federal en Svizra ed a
 l’exteriur.
+
+23
+24
+25
+
+10
+
+Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
+2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+Versiun tenor la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
+2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
+2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+
+Lescha davart l’organisaziun da la regenza e da l’administraziun
+
 Art. 29
+
+172.010
 
 Colliaziun cun ils chantuns
 
 Il president da la Confederaziun tgira las relaziuns da la Confederaziun cun ils
 chantuns en affars cuminaivels da natira generala.
-Art. 29a22
+Art. 29a26
 
 Servetsch presidial
 
@@ -705,22 +743,14 @@ posiziun sco il schef d’in departament.
 
 la direcziun da la Chanzlia federala tenor las disposiziuns che valan per l’entira
 administraziun federala, cun excepziun da la part davart ils secretariats generals.
-22
-
-10
-
-Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
-2015 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
-
-Lescha davart l’organisaziun da la regenza e da l’administraziun
-
 Art. 32
-
-172.010
 
 Cussegliaziun e sustegn
 
 Il chancelier federal:
+
+26
+
 a.
 
 cusseglia e sustegna il president da la Confederaziun ed il Cussegl federal tar
@@ -730,14 +760,23 @@ b.
 
 elavura per il president da la Confederaziun il program da lavur e la planisaziun dals affars e surveglia lur realisaziun;
 
-c.23 collavura tar la preparaziun e tar la realisaziun da las tractativas dal Cussegl
+Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
+2015 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+
+11
+
+172.010
+
+Organisaziun da l’administraziun federala
+
+c.27 collavura tar la preparaziun e tar la realisaziun da las tractativas dal Cussegl
 federal ed è responsabel per il protocol sco er per la redacziun da las decisiuns;
-cbis.24 surveglia per il Cussegl federal il stadi da ses affars e da las incaricas da
+cbis.28 surveglia per il Cussegl federal il stadi da ses affars e da las incaricas da
 lʼAssamblea federala, guarda chʼil cuntegn dals affars e da las incaricas
 correspundia a la planisaziun da la legislatura, a las finamiras annualas dal
 Cussegl federal sco er ad ulteriuras planisaziuns da la Confederaziun e po
 suttametter propostas al Cussegl federal en cas da novs svilups;
-cter.25 analisescha a lunga vista e cuntinuadamain la situaziun ed ils conturns e
+cter.29 analisescha a lunga vista e cuntinuadamain la situaziun ed ils conturns e
 rapporta cuntinuadamain al Cussegl federal en chaussa;
 d.
 
@@ -753,22 +792,28 @@ f.
 
 sustegna il Cussegl federal en la correspundenza cun lʼAssamblea federala;
 
-g.26 cusseglia e sustegna il Cussegl federal, per che crisas possian vegnir percepidas a temp e vegnir schliadas.
+g.30 cusseglia e sustegna il Cussegl federal, per che crisas possian vegnir percepidas a temp e vegnir schliadas.
 Art. 33
 
 Coordinaziun
 
 1 Il chancelier federal procura la coordinaziun interdepartamentala.
-1bis Sin plaun organisatoric ademplescha el incumbensas da coordinaziun interdepartamentalas, per che crisas possian vegnir percepidas a temp e vegnir schliadas.27
+1bis Sin plaun organisatoric ademplescha el incumbensas da coordinaziun interdepartamentalas, per che crisas possian vegnir percepidas a temp e vegnir schliadas.31
 2 El procura la coordinaziun cun l’administraziun dal parlament. En spezial consulte-
 
 scha el il secretari general da l’Assamblea federala, sch’affars dal Cussegl federal u
 d’uffizis ch’èn suttamess a quel concernan directamain la procedura e l’organisaziun
-23
-24
-25
-26
+da l’Assamblea federala u dals Servetschs dal parlament. El po sa participar a las
+sesidas da la Delegaziun administrativa da l’Assamblea federala cun vusch consultativa.32
+
 27
+28
+29
+30
+31
+32
+
+12
 
 Versiun tenor la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
 2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
@@ -780,22 +825,20 @@ Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1.
 2015 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
 Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
 2015 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
+Integrà tras la cifra 3 da l’agiunta da la LF dals 8 d’october 1999, en vigur dapi il
+1. da schaner 2000 (CULF 2000 273; Fegl uffizial federal 1999 4809 5979)
 
-11
+Lescha davart l’organisaziun da la regenza e da l’administraziun
+
+Art. 33a33
 
 172.010
-
-Organisaziun da l’administraziun federala
-
-da l’Assamblea federala u dals Servetschs dal parlament. El po sa participar a las
-sesidas da la Delegaziun administrativa da l’Assamblea federala cun vusch consultativa.28
-Art. 33a29
 
 Dretg da survegnir infurmaziuns
 
 Il chancelier federal po pretender infurmaziuns dals departaments per ademplir sias
 incumbensas.
-Art. 3430
+Art. 3434
 
 Infurmaziun
 
@@ -839,22 +882,20 @@ periodicamain las finamiras ch’els han fixà.
 4 Els guardan ch’ils collavuraturs vegnian tschernids cun quità e procuran lur furma-
 
 ziun supplementara.
-28
-29
-30
 
-12
+33
+34
 
-Integrà tras la cifra 3 da l’agiunta da la LF dals 8 d’october 1999, en vigur dapi il
-1. da schaner 2000 (CULF 2000 273; Fegl uffizial federal 1999 4809 5979)
 Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
 2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
 Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da settember
 2000 (CULF 2000 2095; Fegl uffizial federal 1997 III 1568, 1999 2538)
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
+13
 
 172.010
+
+Organisaziun da l’administraziun federala
 
 Segund chapitel: Ils departaments
 1. part: Schefs dals departaments
@@ -917,11 +958,11 @@ Funcziuns
 nisaziun e tar la coordinaziun da l’activitad dal departament sco er tar las decisiuns
 che cumpetan al schef dal departament.
 
-13
+14
+
+Lescha davart l’organisaziun da la regenza e da l’administraziun
 
 172.010
-
-Organisaziun da l’administraziun federala
 
 2 El
 
@@ -957,7 +998,7 @@ attribuids a lur departaments. Cun il consentiment dal Cussegl federal pon els u
 uffizis a gruppas.
 5 Ils directurs dals uffizis fixeschan l’organisaziun detagliada da lur uffizis.
 
-Art. 4431
+Art. 4435
 
 Unitads administrativas GIPPG
 
@@ -981,19 +1022,19 @@ Ils directurs da las gruppas e dals uffizis èn responsabels envers lur superiur
 manar las unitads administrativas ch’èn subordinadas ad els sco er per ademplir las
 incumbensas ch’èn delegadas ad els.
 
-31
-
-14
+35
 
 Versiun tenor l’art. 65 cifra 2 da la Lescha da finanzas dals 7 d’october 2005, en vigur
 dapi il 1. da matg 2006 (CULF 2006 1275; Fegl uffizial federal 2005 5)
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
+15
 
 172.010
 
-4. part: Secretaris dal stadi32
-Art. 45a33
+Organisaziun da l’administraziun federala
+
+4. part: Secretaris dal stadi36
+Art. 45a37
 
 Nominaziun e funcziun
 
@@ -1004,7 +1045,7 @@ designads sco secretariats dal stadi.
 2 Ils secretaris dal stadi sustegnan e distgargian ils schefs dals departaments, en
 spezial en las relaziuns cun l’exteriur.
 
-Art. 4634
+Art. 4638
 
 Surdada temporara dal titel «secretari dal stadi»
 
@@ -1012,7 +1053,7 @@ Il Cussegl federal po surdar temporarmain il titel «secretari dal stadi» a per
 l’administraziun federala, sch’ellas represchentan per sia incumbensa la Svizra a
 tractativas internaziunalas sin il nivel il pli aut.
 
-Terz chapitel:35 Taxas
+Terz chapitel:39 Taxas
 Art. 46a
 1 Il Cussegl federal decretescha disposiziuns davart l’incassament da taxas adequatas
 
@@ -1042,10 +1083,12 @@ da la cuvrida dals custs.
 
 interess public predominant envers la disposiziun u envers il servetsch.
 
-32
-33
-34
-35
+36
+37
+38
+39
+
+16
 
 Integrà tras la cifra I da la LF dals 28 da settember 2012, en vigur dapi il 1. da schaner
 2014 (CULF 2013 4549; Fegl uffizial federal 2002 2095, 2010 7811)
@@ -1057,11 +1100,9 @@ Integrà tras la cifra I 3 da la LF dals 19 da december 2003 davart il program d
 2003, en vigur dapi il 1. da schaner 2005 (CULF 2004 1633; Fegl uffizial federal
 2003 5615)
 
-15
+Lescha davart l’organisaziun da la regenza e da l’administraziun
 
 172.010
-
-Organisaziun da l’administraziun federala
 
 Quart titel: Cumpetenzas, planisaziun e coordinaziun
 Emprim chapitel: Cumpetenzas
@@ -1090,8 +1131,8 @@ lescha stoppia vegnir interpretada.
 
 nal administrativ federal, vegnan affars dal Cussegl federal confidads tenor la lescha
 al departament ch’è cumpetent en chaussa. Il recurs cunter disposiziuns dal Cussegl
-federal tenor l’artitgel 33 literas a e b da la Lescha dals 17 da zercladur 200536
-davart il Tribunal administrativ federal resta resalvà.37
+federal tenor l’artitgel 33 literas a e b da la Lescha dals 17 da zercladur 200540
+davart il Tribunal administrativ federal resta resalvà.41
 Art. 48
 
 Legislaziun
@@ -1102,7 +1143,7 @@ da dretg. El resguarda la relevanza da las normas da dretg.
 2 Ina delegaziun da la legislaziun a gruppas ed ad uffizis è mo admissibla, sch’ina
 
 lescha federala u in conclus federal impegnativ permetta quai.
-Art. 48a38
+Art. 48a42
 
 Stipulaziun da contracts internaziunals
 
@@ -1114,12 +1155,10 @@ cumpetenza ad ina gruppa u ad in uffizi federal.
 
 sez, dals departaments, da las gruppas u dals uffizis federals.
 
-36
-37
+40
+41
 
-38
-
-16
+42
 
 CS 173.32
 Versiun tenor la cifra 9 da l’agiunta tar la LF dals 17 da zercladur 2005 davart il Tribunal
@@ -1129,11 +1168,12 @@ Integrà tras la cifra II 3 da l’agiunta da la Lescha dal parlament dals 13 da
 en vigur dapi il 1. da december 2003 (CULF 2003 3543; Fegl uffizial federal 2001 3467
 5428)
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
-
-Art. 49
+17
 
 172.010
+Art. 49
+
+Organisaziun da l’administraziun federala
 
 Autorisaziun da suttascriver
 
@@ -1154,7 +1194,7 @@ c.
 ulteriuras persunas dal secretariat general en il rom da las cumpetenzas dal
 departament sco instanza da recurs.
 
-2 L’autorisaziun po er includer la suttascripziun da disposiziuns.39
+2 L’autorisaziun po er includer la suttascripziun da disposiziuns.43
 3 Ils directurs da las gruppas e dals uffizis reglan l’autorisaziun da suttascriver en lur
 
 sectur.
@@ -1173,7 +1213,7 @@ schefs dals departaments.
 relaziuns directas cun autras autoritads ed auters uffizis federals, chantunals e
 communals sco er cun persunas privatas.
 
-Segund chapitel: Planisaziun e coordinaziun40
+Segund chapitel: Planisaziun e coordinaziun44
 Art. 51
 
 Planisaziun
@@ -1194,9 +1234,11 @@ Conferenza dals secretaris generals
 1 Sut il presidi dal chancelier federal dirigia la Conferenza dals secretaris generals
 
 l’activitad da coordinaziun en l’administraziun federala.
-39
+43
 
-40
+44
+
+18
 
 Versiun tenor la cifra II 5 da la LF dals 20 da mars 2008 davart la rectificaziun formala
 dal dretg federal, en vigur dapi il 1. d’avust 2008 (CULF 2008 3437; Fegl uffizial federal
@@ -1205,11 +1247,9 @@ Versiun tenor la cifra I da la LF dals 20 da mars 2008 (Reordinaziun da las cumi
 extraparlamentaras), en vigur dapi il 1. da schaner 2009 (CULF 2008 5941; Fegl uffizial
 federal 2007 6641)
 
-17
+Lescha davart l’organisaziun da la regenza e da l’administraziun
 
 172.010
-
-Organisaziun da l’administraziun federala
 
 2 Sch’i n’existan nagins organs da coordinaziun spezials per tschertas incumbensas u
 
@@ -1222,7 +1262,7 @@ preparar tals per mauns dal Cussegl federal.
 
 4 Il secretari general da l’Assamblea federala po sa participar cun vusch consultativa
 
-a la Conferenza dals secretaris generals.41
+a la Conferenza dals secretaris generals.45
 Art. 54
 
 Conferenza d’infurmaziun
@@ -1230,12 +1270,12 @@ Conferenza d’infurmaziun
 1 La Conferenza d’infurmaziun sa cumpona dal pledader dal Cussegl federal e da las
 
 persunas ch’èn responsablas per l’infurmaziun en ils departaments. In represchentant
-dals Servetschs dal parlament po sa participar cun vusch consultativa.42
+dals Servetschs dal parlament po sa participar cun vusch consultativa.46
 2 La Conferenza d’infurmaziun s’occupa dals problems currents dals departaments e
 
 dal Cussegl federal areguard l’infurmaziun; ella coordinescha e planisescha
-l’infurmaziun.43
-3 Il pledader dal Cussegl federal presidiescha la Conferenza d’infurmaziun.44
+l’infurmaziun.47
+3 Il pledader dal Cussegl federal presidiescha la Conferenza d’infurmaziun.48
 
 Art. 55
 
@@ -1249,12 +1289,10 @@ Organisaziuns da project interdepartamentalas
 Il Cussegl federal po furmar organisaziuns da project che han l’intent d’elavurar
 incumbensas interdepartamentalas impurtantas da durada limitada.
 
-41
-42
-43
-44
-
-18
+45
+46
+47
+48
 
 Integrà tras la cifra 3 da l’agiunta da la LF dals 8 d’october 1999, en vigur dapi il
 1. da schaner 2000 (CULF 2000 273; Fegl uffizial federal 1999 4809 5979)
@@ -1265,23 +1303,25 @@ Versiun tenor la cifra I da la LF dals 8 d’october 1999, en vigur dapi il 1. d
 Versiun tenor la cifra I da la LF dals 24 da mars 2000, en vigur dapi il 1. da settember
 2000 (CULF 2000 2095; Fegl uffizial federal 1997 III 1568, 1999 2538)
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
+19
 
 172.010
 
+Organisaziun da l’administraziun federala
+
 Terz chapitel:
-Cussegliaziun externa da cumissiuns extraparlamentaras45
-1. part: Cussegliaziun externa46
+Cussegliaziun externa da cumissiuns extraparlamentaras49
+1. part: Cussegliaziun externa50
 Art. 57
 
-…47
+…51
 
 1 Il Cussegl federal ed ils departaments pon consultar organisaziuns e persunas che
 
 n’appartegnan betg a l’administraziun federala.
-2 …48
+2 …52
 
-2. part:49 Cumissiuns extraparlamentaras
+2. part:53 Cumissiuns extraparlamentaras
 Art. 57a
 
 Intent
@@ -1299,15 +1339,17 @@ Premissas
 Cumissiuns extraparlamentaras pon vegnir nominadas, sche l’adempliment da las
 incumbensas:
 
-45
-
-46
-
-47
-
-48
-
 49
+
+50
+
+51
+
+52
+
+53
+
+20
 
 a.
 
@@ -1340,12 +1382,11 @@ Integrà tras la cifra I da la LF dals 20 da mars 2008 (Reordinaziun da las cumi
 extraparlamentaras), en vigur dapi il 1. da schaner 2009 (CULF 2008 5941; Fegl uffizial
 federal 2007 6641)
 
-19
+Lescha davart l’organisaziun da la regenza e da l’administraziun
 
-172.010
 Art. 57c
 
-Organisaziun da l’administraziun federala
+172.010
 
 Nominaziun
 
@@ -1389,7 +1430,7 @@ d’interess. Il Cussegl federal decretescha las disposiziuns executivas corresp
 2 Tgi che refusa d’inditgar sias relaziuns d’interess, na po betg vegnir elegì sco com-
 
 member d’ina cumissiun.
-Art. 57g50
+Art. 57g54
 
 Indemnisaziun
 
@@ -1398,22 +1439,22 @@ Indemnisaziun
 da las cumissiuns.
 2 L’autezza da las indemnisaziuns è publica.
 
-50
-
-20
+54
 
 En vigur dapi il 1. da schaner 2010 (CULF 2009 6135)
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
+21
 
 172.010
 
-Quart chapitel:51 Elavuraziun da datas
-1. part: Documentaziun da la correspundenza e dals affars52
-Art. 57h53
+Organisaziun da l’administraziun federala
+
+Quart chapitel:55 Elavuraziun da datas
+1. part: Documentaziun da la correspundenza e dals affars56
+Art. 57h57
 1 Per registrar, administrar, indexar e controllar la correspundenza ed ils affars po
 
-mintga organ federal tenor la Lescha federala dals 19 da zercladur 199254 davart la
+mintga organ federal tenor la Lescha federala dals 19 da zercladur 199258 davart la
 protecziun da datas manar in sistem d’infurmaziun e da documentaziun. Quest
 sistem po cuntegnair datas spezialmain degnas da vegnir protegidas e profils da la
 persunalitad, uschenavant che quels resultan da la correspundenza u da la natira da
@@ -1442,7 +1483,7 @@ e quai mo, sch’els dovran las datas per ademplir lur incumbensa.
 
 gestiun da quests sistems d’infurmaziun e da documentaziun sco er davart la protecziun da las datas da persunas ch’èn cuntegnidas en quests sistems.
 
-2. part:55 Elavuraziun da datas da persunas tar l’utilisaziun da
+2. part:59 Elavuraziun da datas da persunas tar l’utilisaziun da
 l’infrastructura electronica
 Art. 57i
 
@@ -1451,13 +1492,15 @@ Relaziun cun l’ulteriur dretg federal
 Las prescripziuns da questa part na valan betg, sch’ina autra lescha federala regla
 l’elavuraziun da las datas da persunas che resultan tras l’utilisaziun da l’infrastructura electronica.
 
-51
-
-52
-
-53
-54
 55
+
+56
+
+57
+58
+59
+
+22
 
 Oriundamain terz chapitel; integrà tras la cifra I da la LF dals 24 da mars 2000 davart la
 creaziun e l’adattaziun da basas legalas per elavurar datas da persunas, en vigur dapi il
@@ -1471,16 +1514,15 @@ Integrà tras la cifra I da la LF dal 1. d’october 2010 (Protecziun da datas e
 l’utilisaziun da l’infrastructura electronica), en vigur dapi il 1. d’avrigl 2012
 (CULF 2012 941; Fegl uffizial federal 2009 8513)
 
-21
+Lescha davart l’organisaziun da la regenza e da l’administraziun
 
-172.010
 Art. 57j
 
-Organisaziun da l’administraziun federala
+172.010
 
 Princips
 
-1 Ils organs federals tenor la Lescha federala dals 19 da zercladur 199256 davart la
+1 Ils organs federals tenor la Lescha federala dals 19 da zercladur 199260 davart la
 
 protecziun da datas na dastgan betg registrar ed evaluar datas da persunas che resultan tras l’utilisaziun da lur infrastructura electronica u da l’infrastructura electronica
 che vegn manada sin lur incarica, nun che quai saja necessari per ils intents numnads
@@ -1529,9 +1571,7 @@ Registraziun da datas da persunas
 Ils organs federals dastgan registrar per ils suandants intents las datas da persunas
 che resultan tras l’utilisaziun da l’infrastructura electronica:
 
-56
-
-22
+60
 
 a.
 
@@ -1560,11 +1600,12 @@ davart la preschientscha en tals: per garantir la segirezza.
 
 CS 235.1
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
-
-Art. 57m
+23
 
 172.010
+Art. 57m
+
+Organisaziun da l’administraziun federala
 
 Evaluaziun che na sa referescha betg a persunas
 
@@ -1651,11 +1692,11 @@ las mesiras tecnicas ed organisatoricas per garantir la segirezza da las datas.
 
 2 Las datas dastgan vegnir conservadas mo uschè ditg sco necessari.
 
-23
+24
+
+Lescha davart l’organisaziun da la regenza e da l’administraziun
 
 172.010
-
-Organisaziun da l’administraziun federala
 
 3 Questas disposiziuns executivas vegnan applitgadas per las datas dals commem-
 
@@ -1691,8 +1732,8 @@ ministraziun, dal post da surveglianza u dal post da controlla d’organisaziuns
 han in’activitad economica.
 3 Als commembers dal Cussegl federal sco er al chancelier federal èsi scumandà
 
-d’exercitar ina funcziun uffiziala per in auter stadi e da surpigliar titels ed onurificaziuns d’autoritads estras.57
-Art. 6158
+d’exercitar ina funcziun uffiziala per in auter stadi e da surpigliar titels ed onurificaziuns d’autoritads estras.61
+Art. 6162
 
 Incumpatibilitads persunalas
 
@@ -1700,11 +1741,9 @@ Incumpatibilitads persunalas
 
 Cussegl federal:
 
-57
+61
 
-58
-
-24
+62
 
 a.
 
@@ -1724,17 +1763,19 @@ federal 1999 7922)
 Versiun tenor la cifra 4 da la Lescha da partenadi dals 18 da zercladur 2004, en vigur dapi
 il 1. da schaner 2007 (CULF 2005 5685; Fegl uffizial federal 2003 1288)
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
+25
 
 172.010
+
+Organisaziun da l’administraziun federala
 
 2 Questa disposiziun vala tenor il senn tranter il chancelier federal ed ils commem-
 
 bers dal Cussegl federal.
-Art. 61a59
+Art. 61a63
 
-Segund chapitel: Approvaziun da decrets chantunals60
-Art. 61b61
+Segund chapitel: Approvaziun da decrets chantunals64
+Art. 61b65
 1 Sch’ina lescha federala prevesa quai, suttamettan ils chantuns lur leschas ed ordi-
 
 naziuns a la Confederaziun per las laschar approvar; l’approvaziun è ina cundiziun
@@ -1745,8 +1786,8 @@ per lur valaivladad.
 ordinaziuns cun resalva.
 
 Terz chapitel: Infurmaziun davart contracts dals chantuns tranter els u
-cun l’exteriur62
-Art. 61c63
+cun l’exteriur66
+Art. 61c67
 
 Obligaziun d’infurmaziun
 
@@ -1757,12 +1798,14 @@ Confederaziun avant che concluder tals. La Confederaziun ed ils chantuns tschert
 soluziuns consensualas.
 2 Betg suttamess a l’obligaziun d’infurmaziun n’èn contracts che:
 
-59
-
-60
-61
-62
 63
+
+64
+65
+66
+67
+
+26
 
 a.
 
@@ -1787,12 +1830,11 @@ Integrà tras la cifra I da la LF dals 7 d’october 2005, en vigur dapi il 1. d
 Integrà tras la cifra I da la LF dals 7 d’october 2005, en vigur dapi il 1. da zercladur 2006
 (CULF 2006 1265; Fegl uffizial federal 2004 7103)
 
-25
+Lescha davart l’organisaziun da la regenza e da l’administraziun
+
+Art. 6268
 
 172.010
-Art. 6264
-
-Organisaziun da l’administraziun federala
 
 Procedura
 
@@ -1812,7 +1854,7 @@ consensuala cun ils chantuns contractants.
 
 far protesta tar l’Assamblea federala entaifer 6 mais dapi l’orientaziun tenor l’alinea 1.
 
-Quart chapitel:65 Procedura da decisiun concentrada
+Quart chapitel:69 Procedura da decisiun concentrada
 Art. 62a
 
 Consultaziun
@@ -1846,11 +1888,9 @@ intent po ella consultar ulteriuras autoritads u persunas spezialisadas.
 
 tiva.
 
-64
+68
 
-65
-
-26
+69
 
 Integrà tras la cifra I da la LF dals 8 d’october 1999 (CULF 2000 289; Fegl uffizial
 federal 1999 7922); versiun tenor la cifra I da la LF dals 7 d’october 2005, en vigur dapi il
@@ -1859,9 +1899,11 @@ Oriundamain segund chapitelbis; integrà tras la cifra I 1 da la LF dals 18 da z
 1999 davart la coordinaziun e la simplificaziun da las proceduras da decisiun, en vigur
 dapi il 1. da schaner 2000 (CULF 1999 3071; Fegl uffizial federal 1998 2591)
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
+27
 
 172.010
+
+Organisaziun da l’administraziun federala
 
 3 Sch’i na reussescha betg d’eliminar las differenzas, decida l’autoritad directiva; en
 
@@ -1883,7 +1925,7 @@ Cussegl federal termins, entaifer ils quals la decisiun sto vegnir prendida.
 va il petent inditgond ils motivs sco er il termin entaifer il qual la decisiun po vegnir
 prendida.
 
-Tschintgavel chapitel:66
+Tschintgavel chapitel:70
 Liberaziun da taglia e protecziun da la proprietad da la Confederaziun
 Art. 62d
 
@@ -1901,12 +1943,14 @@ en consequenza d’in disturbi da l’urden public.
 
 curar na valan betg per la Confederaziun.
 
-Sisavel chapitel:67 Dretg da domicil
+Sisavel chapitel:71 Dretg da domicil
 Art. 62f
 En ses edifizis exequescha la Confederaziun sezza il dretg da domicil.
-66
+70
 
-67
+71
+
+28
 
 Oriundamain segund chapitelter; integrà tras la cifra II 3 da l’agiunta da la Lescha dal
 parlament dals 13 da december 2002, en vigur dapi il 1. da december 2003
@@ -1915,21 +1959,19 @@ Oriundamain segund chapitelquater; integrà tras la cifra II 3 da l’agiunta da
 parlament dals 13 da december 2002, en vigur dapi il 1. da december 2003
 (CULF 2003 3543; Fegl uffizial federal 2001 3467 5428)
 
-27
+Lescha davart l’organisaziun da la regenza e da l’administraziun
 
 172.010
 
-Organisaziun da l’administraziun federala
-
-Settavel chapitel:68 Disposiziuns finalas
+Settavel chapitel:72 Disposiziuns finalas
 Art. 63
 
 Aboliziun da la Lescha davart l’organisaziun da l’administraziun
 
-La Lescha federala dals 19 da settember 197869 davart l’organisaziun e la gestiun dal
+La Lescha federala dals 19 da settember 197873 davart l’organisaziun e la gestiun dal
 Cussegl federal e da l’administraziun federala vegn abolida.
-Art. 6470
-Art. 6571
+Art. 6474
+Art. 6575
 Art. 66
 
 Referendum ed entrada en vigur
@@ -1937,16 +1979,14 @@ Referendum ed entrada en vigur
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’october 199772
+Data da l’entrada en vigur: 1. d’october 199776
 
-68
-69
-
-70
-71
 72
+73
 
-28
+74
+75
+76
 
 Oriundamain terz chapitel
 CULF 1979 114, 1983 170 931 art. 59 cifra 2, 1985 699, 1987 226 cifra II 2 808,
@@ -1959,22 +1999,19 @@ Abolì tras l’art. 65 cifra 2 da la Lescha da finanzas dals 7 d’october 2005
 1. da matg 2006 (CULF 2006 1275; Fegl uffizial federal 2005 5)
 COCF dals 3 da settember 1997
 
-Lescha davart l’organisaziun da la regenza e da l’administraziun
-
-172.010
-Agiunta
-
-Midada d’autras leschas federalas
-…73
-
-73
-
-Las midadas pon vegnir consultadas sut CULF 1997 2022
-
 29
 
 172.010
 
+Organisaziun da l’administraziun federala
+
+Agiunta
+
+Midada d’autras leschas federalas
+…77
+
+77
+
 30
 
-Organisaziun da l’administraziun federala
+Las midadas pon vegnir consultadas sut CULF 1997 2022
