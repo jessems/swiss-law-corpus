@@ -4,8 +4,8 @@ sr: "641.711"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/856"
 title: "Ordonnance du 30 novembre 2012 sur la réduction des émissions de CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150101-fr-pdf-a.pdf"
+version: "2015-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/856/20150501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-856-20150501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.711
 
 (Ordonnance sur le CO2)
-du 30 novembre 2012 (Etat le 1er janvier 2015)
+du 30 novembre 2012 (Etat le 1er mai 2015)
 
 Le Conseil fédéral suisse,
 vu la loi du 23 décembre 2011 sur le CO2 (loi sur le CO2)1,
@@ -199,7 +199,7 @@ Exigences
 1 Des attestations sont délivrées pour des projets et des programmes de réduction des
 
 émissions réalisés en Suisse, si les exigences suivantes sont remplies:
-a.
+
 4
 5
 6
@@ -207,7 +207,6 @@ a.
 8
 9
 
-l’annexe 3 ne l’exclut pas;
 Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
 (RO 2014 3293).
 Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2014
@@ -224,6 +223,10 @@ Nouvelle teneur selon le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er
 641.711
 
 Impôts
+
+a.
+
+l’annexe 3 ne l’exclut pas;
 
 b.
 
@@ -293,14 +296,15 @@ l’OFEV.
 2 Une description du projet ou du programme doit être remise à l’organisme de
 
 validation. Cette description doit comporter des informations concernant:
-a.
 4
-
-les mesures de réduction des émissions;
 
 641.711
 
 O sur le CO2
+
+a.
+
+les mesures de réduction des émissions;
 
 b.
 
@@ -377,17 +381,18 @@ du programme (période de crédit).
 3 Aucune attestation n’est délivrée pour des projets inclus dans des programmes
 
 lorsque:
-a.
-
-de par une modification des dispositions légales déterminantes, des mesures
-de réduction des émissions doivent être mises en œuvre pendant la période
-de crédit;
 
 5
 
 641.711
 
 Impôts
+
+a.
+
+de par une modification des dispositions légales déterminantes, des mesures
+de réduction des émissions doivent être mises en œuvre pendant la période
+de crédit;
 
 b.
 
@@ -446,12 +451,6 @@ d’émissions obtenues de manière probante jusqu’à la fin de la période de
 3 Dans le cas des programmes, des attestations sont délivrées à hauteur des réduc-
 
 tions d’émissions obtenues de manière probante jusqu’à dix ans tout au plus après
-l’échéance de la période de crédit du programme, dans la mesure où la mise en
-œuvre du projet concerné a débuté pendant la période de crédit.
-4 Des
-
-attestations pour des réductions d’émissions qui découlent de prestations
-pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les com-
 
 6
 
@@ -459,7 +458,12 @@ pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les
 
 O sur le CO2
 
-munes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou
+l’échéance de la période de crédit du programme, dans la mesure où la mise en
+œuvre du projet concerné a débuté pendant la période de crédit.
+4 Des
+
+attestations pour des réductions d’émissions qui découlent de prestations
+pécuniaires à fonds perdu allouées par la Confédération, les cantons ou les communes, destinées à encourager les énergies renouvelables, l’efficacité énergétique ou
 la protection du climat, ne sont délivrées au requérant que s’il démontre que la
 collectivité publique compétente ne fait pas valoir les réductions d’émissions autrement. Les réductions d’émissions découlant de l’octroi de fonds provenant du supplément visé à l’art. 15b de la loi du 26 juin 1998 sur l’énergie10 ne donnent pas lieu
 à la délivrance d’attestations.
@@ -584,7 +588,8 @@ Introduit par le ch. I de l’O du 8 oct. 2014, en vigueur depuis le 1er déc. 2
 O sur le CO2
 
 réduire leurs émissions de CO2 (convention d’objectifs avec objectif d’émission),
-sans être pour autant exemptées de la taxe sur le CO2, se voient délivrer, sur demande, des attestations pour des réductions d’émissions réalisées en Suisse si les
+sans être pour autant exemptées de la taxe sur le CO2, se voient délivrer, sur
+demande, des attestations pour des réductions d’émissions réalisées en Suisse si les
 conditions suivantes sont réunies:
 a.
 
@@ -4660,15 +4665,19 @@ CO2 = 0,108 m – 11,371
 
 Moteur diesel et boîte à vitesses automatique:
 CO2 = 0,116 m – 6,432
-CO2:
-m:
-p:
 
 2
 
+CO2:
+
 masse combinée des émissions de CO2, exprimée en g/km
-poids à vide au sens de l’art. 7 OETV137, exprimé en kg,
-de la voiture de tourisme en conditions de marche
+
+m:
+
+poids à vide au sens de l’art. 7 OETV137, exprimé en kg, de la voiture de tourisme en conditions de marche
+
+p:
+
 puissance maximale du moteur exprimée en kW
 
 Valeur arrondie de la masse de CO2
@@ -4747,10 +4756,14 @@ Le poids à vide moyen s’élevait aux valeurs suivantes pour les années indiq
 
 1492 kg
 
+2014
+
+1507 kg
+
 138
 
-Mise à jour selon le ch. I de l’O du DETEC du 9 mai 2014, en vigueur depuis le
-1er juin 2014 (RO 2014 1103).
+Mise à jour selon le ch. I des O du DETEC du 9 mai 2014 (RO 2014 1103) et
+du 25 mars 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1043).
 139 RS 741.41
 
 64
@@ -4949,15 +4962,18 @@ Calcul de la quantité maximale de droits d’émission disponibles
 l’ensemble des entreprises couvertes par le SEQE se calcule comme suit:
 Capi = [ ∑ ØEa + ∑ ØEmissions ] * [1 – (i-2010) * 0.0174]
 Capi
-∑ ØEa:
-
-∑ ØEmissions:
 
 plafond d’émission pour l’année i
+
+∑ ØEa:
+
 somme des droits d’émission attribués en moyenne chaque année
 au cours de la période allant de 2008 à 2012 pour les installations fixes qui ont été prises en compte dans le SEQE au cours
 de cette période et qui continuent d’être prises en compte dans le
 SEQE à partir de 2013
+
+∑ ØEmissions:
+
 somme des émissions moyennes de gaz à effet de serre rejetées
 chaque année au cours de la période allant de 2009 à 2011 des
 installations fixes et des gaz à effet de serre nouvellement pris en
@@ -4995,8 +5011,8 @@ Produit
 
 Référentiel
 (nombre de droits
-d’émission par tonne
-de produits fabriqués)
+d’émission par tonne de
+produits fabriqués)
 
 Coke
 Minerais aggloméré
@@ -5077,8 +5093,8 @@ Produit
 
 Référentiel
 (nombre de droits
-d’émission par tonne
-de produits fabriqués)
+d’émission par tonne de
+produits fabriqués)
 
 Acide nitrique
 Acide adipique
@@ -5171,10 +5187,7 @@ L’attribution à titre gratuit est calculée, pour chaque élément d’attrib
 selon la formule suivante, pour chaque année de participation au SEQE, le
 ch. 4 restant réservé:
 Attributioni = Réf * NA * CAi * FCSi
-Attributioni
-
-Attribution pour l’année i
-
+Attributioni Attribution pour l’année i
 Réf
 
 Référentiel
@@ -5185,8 +5198,7 @@ Niveau d’activité (rapporté au référentiel concerné)
 
 CAi
 
-Coefficient d’adaptation pour l’année i selon l’annexe 9,
-ch. 3
+Coefficient d’adaptation pour l’année i selon l’annexe 9, ch. 3
 
 FCSi
 
@@ -5278,25 +5290,24 @@ qu’avec de l’électricité, 0,465 tonne de CO2 par MWh est déduite pour les
 Dans de tels cas, la quantité de droits d’émission attribués chaque année à
 titre gratuit est calculée comme suit:
 Attributioni = (Edirectes/(Edirectes+Eindirectes))* Réf * NA * CAi * FCSi
-Attributioni
+Attributioni Attribution pour l’année i
 
-Attribution pour l’année i
+4.2
 
 Edirectes
 
-Émissions directes générées au sein de l’élément
-d’attribution correspondant avec référentiel de produit au
-cours de la période de référence choisie. Elles comprennent
-les émissions liées à la chaleur consommée au sein de
-l’élément d’attribution, acquise directement auprès d’autres
-entreprises couvertes par le SEQE.
+Émissions directes générées au sein de l’élément d’attribution
+correspondant avec référentiel de produit au cours de la période
+de référence choisie. Elles comprennent les émissions liées à la
+chaleur consommée au sein de l’élément d’attribution, acquise
+directement auprès d’autres entreprises couvertes par le SEQE.
 
 Eindirectes
 
-Emissions indirectes liées à la chaleur consommée au sein
-de l’élément d’attribution avec référentiel de produit acquise
-auprès de tiers hors SEQE, ainsi qu’à l’électricité consommée au sein de l’élément d’attribution au cours de la période
-de référence
+Emissions indirectes liées à la chaleur consommée au sein de
+l’élément d’attribution avec référentiel de produit acquise auprès
+de tiers hors SEQE, ainsi qu’à l’électricité consommée au sein de
+l’élément d’attribution au cours de la période de référence
 
 Réf
 
@@ -5308,52 +5319,50 @@ Niveau d’activité (rapporté au référentiel concerné)
 
 CAi
 
-Coefficient d’adaptation pour l’année i selon l’annexe 9,
-ch. 3
+Coefficient d’adaptation pour l’année i selon l’annexe 9, ch. 3
 
 FCSi
 
 Facteur de correction suprasectoriel pour l’année i
 
+Les procédés de production recensés par le biais des référentiels de produits
+suivants peuvent être mis en œuvre aussi bien avec des combustibles
+qu’avec de l’énergie électrique:
 73
 
 641.711
-4.2
+4.2.1
+4.2.2
+4.2.3
+4.2.4
+4.2.5
+4.2.6
+4.2.7
+4.2.8
+4.2.9
+4.2.10
+4.2.11
+4.2.12
+4.2.13
+4.2.14
 
 74
 
 Impôts
 
-Les procédés de production recensés par le biais des référentiels de produits
-suivants peuvent être mis en œuvre aussi bien avec des combustibles
-qu’avec de l’énergie électrique:
-4.2.1
 produits de raffinerie
-4.2.2
 acier au carbone produit au four électrique
-4.2.3
 acier fortement allié produit au four électrique
-4.2.4
 fonte de fer
-4.2.5
 laine minérale
-4.2.6
 plaques de plâtre
-4.2.7
 noir de carbone
-4.2.8
 ammoniac
-4.2.9
 vapocrackage
-4.2.10
 aromatiques
-4.2.11
 styrène
-4.2.12
 hydrogène
-4.2.13
 gaz de synthèse
-4.2.14
 oxyde d’éthylène et glycols d’éthylène
 
 641.711
@@ -5367,11 +5376,58 @@ Carburants dont les émissions de CO2 doivent être compensées
 No du tarif
 des douanes146
 
-Désignation
-de la marchandise
+Désignation de la
+marchandise
 
 Facteur d’émission
 en t CO2/1000 kg
+
+Essence et ses fractions, sans l’essence
+pour avions
+
+3,14
+
+Essence pour
+avions
+
+3,17
+
+2710.1911
+
+Pétrole, y. c.
+pétrole pour avions
+
+3,15
+
+2710.1912
+
+Huile diesel
+
+3,15
+
+2711.1110
+
+Gaz naturel liquéfié
+
+2,56
+
+2711.2110
+
+Gaz naturel à l’état
+gazeux
+
+2,56
+
+GPL
+(butane, propane)
+
+3,01
+
+2710.1211
+
+ex 2710.1211
+
+ex 2711
 
 Facteur d’émission
 en t CO2/TJ
@@ -5379,92 +5435,33 @@ en t CO2/TJ
 Facteur d’émission
 en t CO2/m3
 
-Essence et ses fractions, sans l’essence
-pour avions
-
-3,14
-
 73,90
 
 2,34
-
-Essence pour
-avions
-
-3,17
 
 72,50
 
 2,27
 
-2710. 1911
-
-Pétrole, y. c.
-pétrole pour avions
-
-3,15
-
 73,20
 
 2,52
-
-2710. 1912
-
-Huile diesel
-
-3,15
 
 73,60
 
 2,63
 
-2711. 1110
-
-Gaz naturel liquéfié
-
-2,56
-
 55,0
 
 1,15
-
-2711. 2110
-
-Gaz naturel à l’état
-gazeux
-
-2,56
 
 55,0
 
 0,002
 
-GPL
-(butane, propane)
-
-3,01
-
 65,50
 
 1,63
-
-2710. 1211
-
-ex 2710. 1211
-
-ex 2711
-
-*
-**
-***
-
-à 15 °C
-à –161.5 °C
-à 0 °C, 1 bar
-
-146
-
-RS 632.10, annexe
 
 pour un pouvoir
 calorifique (PCl)
@@ -5508,6 +5505,15 @@ de 0,793 kg/m3
 
 pour une densité*
 de 540 kg/m3
+
+*
+à 15 °C
+** à –161.5 °C
+*** à 0 °C, 1 bar
+
+146
+
+RS 632.10, annexe
 
 75
 
