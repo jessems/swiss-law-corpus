@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "3.6115"
 title: "REGLEMENT über das Militär und den Wehrpflichtersatz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86687/de"
+version: "2015-05-01"
+source: "https://www.lexfind.ch/tolv/86690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17619"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 3.6115
 REGLEMENT
 über das Militär und den Wehrpflichtersatz (MWR) 1
-(vom 23. Dezember 2003 2 ; Stand am 1. Januar 2013)
+(vom 23. Dezember 2003 2 ; Stand am 1. Mai 2015)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf das Bundesgesetz vom 3. Februar 1995 über die Armee und
@@ -28,8 +28,7 @@ Gegenstand
 
 Artikel 1 9
 Dieses Reglement vollzieht die Vorschriften des Bundesgesetzes über die
-Armee und die Militärverwaltung 10 , des Militärstrafgesetzes 11 , des Bundesgesetzes über die Militärversicherung 12 , des Bundesgesetzes über die
-Wehrpflichtersatzabgabe 13 und der Verordnung über das militärische Kontrollwesen 14 , soweit die Kantone dazu zuständig sind.
+Armee und die Militärverwaltung, des Militärstrafgesetzes 10 , des Bundesgesetzes über die Militärversicherung, des Bundesgesetzes über die Wehrpflichtersatzabgabe und der Verordnung über das militärische Kontrollwesen, soweit die Kantone dazu zuständig sind.
 
 ___________
 1
@@ -55,15 +54,7 @@ Fassung gemäss RRB vom 23. Oktober 2012, in Kraft gesetzt auf den 1. Januar 201
 Fassung gemäss RRB vom 10. Mai 2005, in Kraft gesetzt auf den 1. Juni 2005 (AB vom
 20. Mai 2005).
 10
-SR 510.10
-11
 SR 321.0
-12
-SR 833.1
-13
-SR 661
-14
-SR 511.22
 
 1
 
@@ -79,7 +70,7 @@ Sicherheitsdirektion
 1 Die Sicherheitsdirektion beaufsichtigt den Vollzug dieses Reglements.
 2 Sie nimmt die Aufgaben wahr, die ihr dieses Reglement überträgt.
 
-Artikel 3 15
+Artikel 3 11
 
 Amt für Militär und Bevölkerungsschutz
 
@@ -88,7 +79,7 @@ Das Amt für Bevölkerungsschutz und Militär vollzieht die in Artikel 1 erwähn
 
 Kontrollwesen
 
-Artikel 4 16
+Artikel 4 12
 
 Vollzug von Disziplinarbussen und Arreststrafen
 
@@ -106,17 +97,17 @@ Beschwerde
 
 Strafverfügungen und Verfügungen über die Umwandlung von
 Bussen in Arrest können die Bestraften innerhalb von zehn Tagen nach Eröffnung der Verfügung beim Regierungsrat schriftlich Beschwerde erheben.
-2 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 17 , soweit das Bundesrecht nichts anderes bestimmt.
+2 Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 13 , soweit das Bundesrecht nichts anderes bestimmt.
 
 ___________
-15
+11
 
 Fassung gemäss RRB vom 23. Oktober 2012, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 9. November 2012).
-16
+12
 Fassung gemäss RRB vom 23. Oktober 2012, in Kraft gesetzt auf den 1. Januar 2013
 (AB vom 9. November 2012).
-17
+13
 RB 2.2345
 
 2
@@ -130,8 +121,8 @@ Artikel 6
 
 Amtshilfe
 
-Die Amtshilfepflicht richtet sich nach Artikel 24 WPEG 18 .
-Artikel 7 19
+Die Amtshilfepflicht richtet sich nach Artikel 24 WPEG.
+Artikel 7 14
 Artikel 8
 
 Rekurskommission und Verfahren
@@ -139,15 +130,21 @@ Rekurskommission und Verfahren
 1 Rekurskommission ist das Obergericht.
 2 Das
 
-Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 20 , soweit das Bundesrecht nichts anderes bestimmt.
+Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege 15 , soweit das Bundesrecht nichts anderes bestimmt.
 
+Artikel 8a 16
+
+Antrag auf Schriftensperre
+
+Über Anträge auf Schriftensperre nach Artikel 49 Absatz 2 Verordnung über
+die Wehrpflichtersatzabgabe 17 entscheidet das Obergericht im Verfahren
+der verwaltungsrechtlichen Klage nach der Verordnung über die Verwaltungsrechtspflege 18 .
 Artikel 9
 
 Strafverfolgung
 
 Ordentliche Strafverfolgungsbehörde im Sinne von Artikel 44 Absatz 2
-WPEG 21 und Strafrichter im Sinne von Artikel 44 Absatz 4 WPEG 22 ist das
-zuständige Landgericht.
+WPEG und Strafrichter im Sinne von Artikel 44 Absatz 4 WPEG ist das zuständige Landgericht.
 5. Abschnitt:
 
 Versicherungsgericht in Militärsachen
@@ -161,38 +158,37 @@ Kantonales Versicherungsgericht
 Obergericht ist das kantonale Versicherungsgericht im Sinne der
 Bundesgesetzgebung über die Militärversicherung.
 2 Es beurteilt Beschwerden, die die Bundesgesetzgebung über die Militärversicherung dem kantonalen Versicherungsgericht überträgt.
+
+___________
+14
+
+Aufgehoben durch RRB vom 23. Oktober 2012, in Kraft gesetzt auf den 1. Januar 2013
+(AB vom 9. November 2012).
+15
+RB 2.2345
+16
+Eingefügt durch RRB vom 14. April 2015, in Kraft gesetzt auf den 1. Mai 2015 (AB vom
+24. April 2015)
+17
+SR 661.1
+18
+RB 2.2345
+
+3
+
+3.6115
 Artikel 11
 
 Verfahren
 
 Das Verfahren vor dem Obergericht in Militärversicherungssachen richtet
-sich nach den Bestimmungen, die die Verordnung über die Verwaltungsrechtspflege 23 für die Verwaltungsgerichtsbeschwerde aufstellt, soweit das
+sich nach den Bestimmungen, die die Verordnung über die Verwaltungsrechtspflege 19 für die Verwaltungsgerichtsbeschwerde aufstellt, soweit das
 Bundesrecht nichts anderes bestimmt.
-
-___________
-18
-
-SR 661
-Aufgehoben durch RRB vom 23. Oktober 2012, in Kraft gesetzt auf den 1. Januar 2013
-(AB vom 9. November 2012).
-20
-RB 2.2345
-21
-SR 661
-22
-SR 661
-23
-RB 2.2345
-19
-
-3
-
-3.6115
 Artikel 12
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 6. Juli 1999 über das Militärwesen 24 wird aufgehoben.
+Das Reglement vom 6. Juli 1999 über das Militärwesen 20 wird aufgehoben.
 Artikel 13
 
 Inkrafttreten
@@ -204,8 +200,10 @@ Frau Landammann: Dr. Gabi Huber
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-24
+19
+20
 
 4
 
+RB 2.2345
 RB 3.6115
