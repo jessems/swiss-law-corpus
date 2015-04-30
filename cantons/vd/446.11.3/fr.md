@@ -1,259 +1,155 @@
 ---
 jurisdiction: "VD"
 number: "446.11.3"
-title: "RÈGLEMENT concernant le fonds d'aide à la création théâtrale indépendante et professionnelle dans le Canton de Vaud"
+title: "RÈGLEMENT concernant le Fonds cantonal de sensibilisation à la culture"
 lang: "fr"
-version: "2006-03-01"
-source: "https://www.lexfind.ch/tolv/99832/fr"
+version: "2015-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/446.11.3?id=19d88111-9d0a-4ff1-a9fd-023b7925dd37"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19508"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 22.02.2006, entrée en vigueur le 01.03.2006 - Etat au 01.05.2015 (en vigueur)
-
 RÈGLEMENT
-446.11.3
-concernant le fonds d'aide à la création théâtrale indépendante et professionnelle dans le
-Canton de Vaud
-(RF-CTIP)
-du 22 février 2006
+
+concernant le Fonds cantonal de sensibilisation à la culture
+
+(RF-CSC)
+
+du 1 avril 2015
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 28 et 29 de la loi du 19 septembre 1978 sur les activités culturelles A
-vu la loi du 20 septembre 2005 sur les finances B
-vu la loi du 22 février 2005 sur les subventions C
-vu le préavis du Département de la formation et de la jeunesse
+vu la loi du 8 avril 2014 sur la vie culturelle et la création artistique (LVCA)[^1]
+
+vu le préavis du Département de la formation, de la jeunesse et de la culture
+
 arrête
 
-Art. 1
-Objet
-1
-Il est constitué un fonds d'aide à la création théâtrale indépendante et professionnelle dans le Canton de Vaud (ci-après : le
-fonds).
-Art. 2
-Financement
-1
-Le fonds est financé par
-a. un crédit annuel inscrit au budget du département en charge de la culture;
-b. des dons ou legs conformes à la destination du fonds.
-Art. 3
-But et définitions
-1
-Le fonds a pour but de soutenir la création théâtrale indépendante et professionnelle dans le canton. A ce titre, il peut
-servir à allouer des subventions sous forme :
-a. de subventions ponctuelles au sens des articles 10 et suivants;
-b. de subventions de durée déterminée au sens des articles 15 et suivants.
-2
-Le présent règlement ne s'applique pas à la création de spectacles de théâtre pour et/ou par des enfants, de marionnettes,
-de mime, d'art lyrique et de variétés.
-Art. 4
-Gestion
-1
-Le fonds figure au bilan de l'Etat. Sa gestion financière est assurée par le département en charge de la culture.
-Art. 5
-Préavis et décision
-1
-Les subventions prélevées sur le fonds sont décidées par le Conseil d'Etat, sur préavis de la Commission vaudoise du
-théâtre (ci-après : la commission).
-2
-La décision du Conseil d'Etat est communiquée aux bénéficiaires au plus tard le 15 mars de chaque année.
-Art. 6
-Composition de la commission
-1
-La commission est formée du chef du service en charge des affaires culturelles et de son adjoint, qui en font partie de
-droit, et de cinq autres membres désignés par le Conseil d'Etat pour la durée d'une législature.
-2
-La commission est composée de personnes étroitement liées aux métiers de la scène ou ayant un intérêt prononcé pour le
-théâtre, s'engageant à assister à toutes les créations subventionnées par le canton et suivant de près l'activité théâtrale
-professionnelle.
-3
-Ni les personnes morales de droit public ou de droit privé ni leurs représentants comme tels ne peuvent faire partie de la
-commission.
-Art. 7
-Fonctionnement de la commission
-1
-La commission est présidée par le chef du service en charge des affaires culturelles ou par son adjoint.
-2
-Le secrétariat de la commission est assuré par le service en charge des affaires culturelles.
-3
-La commission délibère valablement si cinq de ses membres au moins sont présents. Ses avis sont pris à la majorité; en
-cas d'égalité, la voix du président est prépondérante.
-4
-Pour l'octroi de subventions ponctuelles, la commission statue sur dossiers, sans entendre les requérants.
+###### Art. 1 Buts
 
-446.11.3
+<sup>1</sup> Le Fonds cantonal de sensibilisation à la culture (ci-après : le fonds) institué selon l'article 14 LVCA[^1] a pour but d'encourager, par des aides financières, des activités dans les domaines de la sensibilisation à la culture et de la médiation culturelle au sens de l'article 4, alinéa 2 LVCA.
 
-R.Fonds d'aide à la création théâtrale
+###### Art. 2 Financement
 
-Art. 8
-Montant des subventions
-1
-Les subventions accordées se montent à 40 000 francs au minimum et à 150 000 francs au maximum, en fonction de la
-qualité du projet et en considération du budget.
-Art. 9
-Conditions générales pour bénéficier d'une subvention
-1
-Seul peut bénéficier d'une subvention un projet présenté par une compagnie disposant de la personnalité juridique, qui a
-son siège dans le canton et dont le metteur en scène peut justifier de solides attaches professionnelles avec le canton. En
-règle générale, la création théâtrale subventionnée doit être présentée dans le canton.
-Art. 10
-Conditions particulières d'octroi d'une subvention ponctuelle
-1
-En règle générale, le metteur en scène doit justifier, durant les dix dernières années, de cinq années de pratique, au cours
-desquelles il aura présenté au moins trois mises en scène professionnelles.
-Art. 11
-Nombre de subventions ponctuelles allouées
-1
-Le nombre des subventions ponctuelles attribuées chaque saison varie entre trois et six.
-Art. 12
-Présentation de la demande de subvention ponctuelle
-1
-Les requérants présentent leur demande par écrit au service en charge des affaires culturelles au plus tard le 30 novembre
-pour un spectacle à créer pendant l'année qui va du 1er septembre suivant au 31 août de l'année d'après.
-2
-Cette demande doit contenir au moins les éléments suivants :
-a. l'indication précise de la compagnie pour laquelle la demande est présentée avec le curriculum vitae du metteur en
-scène, des comédiens et des principaux intervenants;
-b. la désignation précise de l'oeuvre théâtrale proposée (avec copie du texte) et le descriptif artistique du projet;
-c. le budget du spectacle indiquant le détail des dépenses prévues (salaires, décors, costumes, salles, publicité, etc.), le
-détail des recettes espérées (produits des entrées, subventions et dons divers, garanties de déficit, etc.) ainsi que les
-autres sources de financement espérées ou confirmées;
-d. les comptes du ou des spectacles de l'année précédente ainsi que des coupures de presse;
-e. les lieux et les dates de représentations envisagés.
-Art. 13
-Critères d'attribution des subventions ponctuelles
-1
-La commission opère ses choix notamment en fonction de l'originalité du projet, du niveau professionnel de l'équipe de
-réalisation et des comédiens, du réalisme du budget, de l'adéquation de celui-ci avec le but poursuivi, du résultat du ou des
-précédents spectacles et des possibilités de diffusion (tournées, participation à un festival, etc.).
-Art. 14
-Versement de la subvention ponctuelle
-1
-En principe, la subvention est versée en deux fois, la première au moment des répétitions et la seconde lors des
-représentations publiques. L'entier de la somme doit être consacré au spectacle subventionné.
-2
-Si celui-ci ne peut être réalisé, le montant versé doit être restitué sous déduction des dépenses engagées de bonne foi.
-Cette somme n'est pas réaffectée à un autre projet.
-Art. 15
-Soutien sous forme de subvention de durée déterminée
-1
-Une subvention de durée déterminée peut être octroyée à une compagnie dont le metteur en scène peut justifier, durant les
-dix dernières années, de six années de pratique, au cours desquelles il aura présenté quatre mises en scène professionnelles.
-Le metteur en scène doit faire état d'une démarche artistique confirmée.
-2
-La commission propose une subvention de durée déterminée de sa propre initiative.
-3
-Une subvention de durée déterminée ne peut pas être cumulée avec une subvention du même type octroyée par une ville
-ou un canton.
-Art. 16
-Forme et durée
-1
-La subvention de durée déterminée est octroyée par convention établie pour une durée de trois ans. Au cours de cette
-période, la compagnie bénéficiaire devra présenter au minimum deux spectacles dans le canton témoignant d'une démarche
-originale. La convention peut prévoir d'autres conditions.
-2
-En règle générale, la subvention de durée déterminée n'est pas renouvelable. Toutefois, si le travail accompli le justifie,
-une deuxième subvention peut être octroyée, moyennant un délai d'attente d'une année au minimum.
-Art. 17
-Versement et rétrocession des subventions de durée déterminée
-1
-Les aides annuelles octroyées en vertu d'une subvention de durée déterminée sont versées au cours du premier trimestre
-de chaque année.
-2
-Le Conseil d'Etat peut demander la rétrocession, en tout ou partie, des subventions versées lorsque la compagnie
-bénéficiaire ne remplit pas les conditions prévues par le présent règlement ou par la convention. Il peut aussi dénoncer la
-convention sans délai.
+<sup>1</sup> Le fonds est financé par :
 
-Culture et encouragement à la culture en général
+- a. un crédit annuel inscrit au budget du département en charge de la culture (ci-après : le département)[^2] ;
+- b. des dons ou legs conformes à la destination du fonds.
 
-446.11.3
+###### Art. 3 Gestion
 
-Art. 18
-Devoir d'information et vérification
-1
-A la demande du département, le bénéficiaire d'une subvention donne toutes informations utiles quant à l'état
-d'avancement du projet et à l'utilisation du montant de la subvention.
-2
-Dans tous les cas, l'utilisation de la subvention accordée doit être justifiée par la remise des comptes annuels et des pièces
-justificatives concernant le ou les spectacles réalisés.
-3
-Ces documents doivent être adressés spontanément au service en charge des affaires culturelles au plus tard six mois après
-la dernière représentation, pour vérification.
-Art. 19
-Sanctions en cas de non-respect des obligations du bénéficiaire de la subvention
-1
-Si le bénéficiaire d'une subvention ne respecte pas les obligations qui lui sont imposées en vertu du présent règlement, le
-Conseil d'Etat peut lui retirer tout ou partie de la subvention allouée. Le cas échéant, il peut demander la rétrocession des
-montants déjà versés.
-Art. 20
-Dispositions finales
-1
-Le présent règlement abroge celui du 2 octobre 2000 concernant le fonds d'aide à la création théâtrale indépendante et
-professionnelle dans le Canton de Vaud.
-Art. 21
-Entrée en vigueur
-1
-Le Département de la formation et de la jeunesse est chargé de l'exécution du présent règlement qui entre en vigueur le
-1er mars 2006.
+<sup>1</sup> Le fonds figure au bilan de l'Etat. Sa gestion financière est assurée par le département.
 
-Tableau des modifications ( RF-CTIP )
+###### Art. 4 Préavis et décision
 
-446.11.3
+<sup>1</sup> Les aides accordées en vertu du présent règlement sont décidées par le département, sur préavis de la Commission de sensibilisation à la culture et de médiation culturelle (ci-après : la commission).
 
-en vigueur
-Etat au 01.05.2015
+<sup>2</sup> La commission veille à répartir les moyens à disposition en tenant compte des domaines concernés et, dans la mesure du possible, des différentes régions du canton.
 
-Règlement concernant le fonds d'aide à la création théâtrale
-indépendante et professionnelle dans le Canton de Vaud (RF-CTIP)
-du 22.02.2006
+###### Art. 5 Composition de la commission
 
-(RA/FAO 03.03.2006)
+<sup>1</sup> La commission est formée du chef du service en charge des affaires culturelles (ci-après : le chef de service) et de six ou huit autres membres désignés par le Conseil d'Etat. À l'exception des membres représentant le service en charge des affaires culturelles (ci-après : le service) et désignés ès fonction, les autres membres sont nommés pour la durée d'une législature.
 
-ev le 01.03.2006
+<sup>2</sup> Leur mandat est renouvelable une fois. Lorsqu'un membre est nommé dans le courant d'une législature, celle-ci n'est pas prise en compte dans le calcul de la durée du mandat.
 
-(RA/FAO 03.03.2006)
+<sup>3</sup> La commission est composée de personnes ayant une formation ou une expérience professionnelle dans le domaine de la sensibilisation à la culture et de la médiation culturelle, ou une connaissance avérée de publics spécifiques. Certains de ses membres peuvent être choisis hors du canton.
 
-Abrogé par règlement du 01.04.2015 concernant le Fonds cantonal des arts de la scène (RSV 446.11.2)
+###### Art. 6 Fonctionnement de la commission
 
-446.11.3-99
-Art.
+<sup>1</sup> La commission est présidée et convoquée par le chef de service.
 
-acte
-abrogé le 01.04.2015
-Alinéa(s)
+<sup>2</sup> Le chef du département participe à la séance lors de laquelle il est procédé à la répartition des moyens entre les deux domaines mentionnés à l'article 1.
 
-(RA/FAO 28.04.2015)
+<sup>3</sup> Le secrétariat de la commission est assuré par le service.
 
-En vigueur le
+<sup>4</sup> La commission délibère valablement si quatre de ses membres, respectivement cinq si elle comprend sept ou neuf membres, sont présents. Ses avis sont pris à la majorité ; en cas d'égalité, la voix du président est prépondérante.
 
-ev le 01.05.2015
+<sup>5</sup> Un membre ne peut assister à la délibération d'un objet qui présente un intérêt spécial pour lui-même ou pour une personne avec laquelle il se trouve dans un rapport étroit de parenté ou d'alliance, d'obligation ou de dépendance. Les récusations sont mentionnées au procès-verbal.
 
-Etat
+<sup>6</sup> Les membres sont tenus au secret des délibérations et au devoir de discrétion.
 
-(RA/FAO 28.04.2015)
+<sup>7</sup> La commission peut se constituer en sous-commissions, auxquelles elle peut déléguer la compétence de formuler des préavis.
 
-Tableau des commentaires (RF-CTIP)
+<sup>8</sup> Le fonctionnement des sous-commissions relève du service.
 
-446.11.3
+<sup>9</sup> Les membres de la commission, respectivement des sous-commissions qui la composent, sont indemnisés conformément à l'arrêté du 19 octobre 1977 sur les commissions[^3] .
 
-en vigueur
+###### Art. 7 Formes d'aide
 
-lien vers acte en vigueur
+<sup>1</sup> Une aide octroyée en vertu du présent règlement peut prendre la forme d'une prestation pécuniaire, exceptionnellement d'une bourse ou d'un prix. Pour ces deux dernières formes, l'aide est accordée sur la base d'une procédure fixée par le service.
 
-Règlement concernant le fonds d'aide à la création théâtrale indépendante et
-professionnelle dans le Canton de Vaud (RF-CTIP)
-du 22.02.2006
+<sup>2</sup> Sous réserve des alinéas suivants, cette aide a un caractère unique.
 
-Préambule
-Comm. A :
+<sup>3</sup> Lorsque la commission l'estime justifié, elle peut proposer au département son renouvellement par voie de convention de durée déterminée.
 
-Loi du 19.09.1978 sur les activités culturelles (RSV 446.11)
+<sup>4</sup> Elle peut, au terme de la convention, proposer au département de l'inscrire au budget annuel du service.
 
-Comm. B :
+###### Art. 8 Conditions pour l'octroi d'une aide
 
-Actuellement loi du 20.09.2005 sur les finances (RSV 610.11)
+<sup>1</sup> Le département peut conditionner l'octroi d'une aide à une contribution émanant d'une commune, d'un autre canton, de tiers, de la Confédération ou d'un des fonds qui dépendent de l'une de ces entités.
 
-Comm. C :
+<sup>2</sup> Le bénéficiaire peut être une personne morale ou physique, qui a son siège ou est domiciliée dans le canton ; l'activité envisagée se déroule dans le canton, à moins qu'il ne s'agisse d'une coopération ou d'un échange culturel au sens de l'article 5, alinéa 1, lettre c) LVCA[^1] .
 
-Loi du 22.02.2005 sur les subventions (RSV 610.15)
+<sup>3</sup> L'octroi d'une aide peut être subordonné à la mise en œuvre d'un dispositif d'évaluation de l'activité subventionnée.
+
+###### Art. 9 Détermination du montant de l'aide
+
+<sup>1</sup> Le montant de l'aide accordée en vertu du présent fonds est déterminé en tenant compte des moyens financiers à disposition, de la qualité du projet examiné, de son importance pour le développement de la sensibilisation à la culture et de la médiation culturelle, des autres contributions conformément à l'article 8, alinéa 1 du présent règlement, ainsi que de son budget.
+
+###### Art. 10 Critères de choix
+
+<sup>1</sup> Pour formuler ses préavis, la commission tient compte notamment des critères suivants :
+
+- a. pertinence et qualité du projet ;
+- b. formation et expérience des intervenants ;
+- c. adéquation du projet avec le public visé ;
+- d. accessibilité du public ;
+- e. réalisme du budget.
+
+###### Art. 11 Présentation et examen de la demande
+
+<sup>1</sup> Le requérant doit présenter sa demande au service au moins trois mois avant le début du projet concerné. Le département peut fixer un délai particulier pour certains types d'aide. À titre exceptionnel, il peut décider de traiter une demande dans un plus bref délai. Dans ce cas, il décide et renseigne la commission lors de sa prochaine séance.
+
+<sup>2</sup> La demande doit contenir au moins les éléments suivants :
+
+- a. le statut juridique du requérant et le curriculum vitae des intervenants ;
+- b. l'énoncé des objectifs et la définition du public visés ;
+- c. la description de la démarche (lieux, étapes, calendriers) ;
+- d. le rôle et le degré de participation du porteur de projet faisant l'objet de la sensibilisation à la culture ou de la médiation culturelle ;
+- e. le budget détaillé du projet indiquant les dépenses prévues et les recettes escomptées, ainsi que les autres sources de financement espérées ou confirmées ;
+- f. le cas échéant, le dispositif d'évaluation prévu ;
+- g. toute autre information utile à l'examen du projet.
+
+<sup>3</sup> La commission examine la demande sur dossier.
+
+###### Art. 12 Versement
+
+<sup>1</sup> L'aide octroyée est versée lorsque la réalisation du projet est garantie.
+
+<sup>2</sup> Le département peut décider d'un versement en plusieurs tranches. Dans ce cas, il en informe le bénéficiaire.
+
+###### Art. 13 Devoir d'information et vérification
+
+<sup>1</sup> À la demande du département, le bénéficiaire d'une aide donne toutes les informations utiles sur l'état d'avancement du projet, le cas échéant, sur le respect des dispositions légales en matière de protection sociale et sur l'utilisation du montant de l'aide.
+
+<sup>2</sup> Le bénéficiaire doit également permettre au service et aux membres de la commission de vérifier la mise en œuvre et la réalisation du projet concerné.
+
+###### Art. 14 Rétrocession
+
+<sup>1</sup> Le département peut demander la rétrocession, en tout ou en partie, de l'aide versée dans les cas suivants :
+
+- a. le projet pour lequel elle a été octroyée n'est pas réalisé ou ne l'est que partiellement ;
+- b. une ou plusieurs des dispositions de la LVCA[^1] ou du présent règlement ne sont pas respectées ;
+- c. une condition ou une charge n'est pas respectée.
+
+###### Art. 15 Abrogation
+
+<sup>1</sup> Le règlement du 11 décembre 1981 concernant la formation culturelle est abrogé.
+
+###### Art. 16 Entrée en vigueur
+
+<sup>1</sup> Le Département de la formation, de la jeunesse et de la culture est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2015.
+
+[^1]: Loi du 08.04.2014 sur la vie culturelle et la création artistique (BLV 446.11)
+[^2]: Voir organigramme de l'Etat de Vaud sur https://www.vd.ch/toutes-les-autorites/
+[^3]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
