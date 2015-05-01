@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "651.1"
 title: "Gesetz über die Zuger Kantonalbank"
 lang: "de"
-version: "2007-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/651.1/versions/442/show_as_json"
+version: "2015-05-02"
+source: "https://bgs.zg.ch/api/de/texts_of_law/651.1/versions/1331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20822"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Zuger Kantonalbank
 
-Vom 20. Dezember 1973 (Stand 1. Januar 2007)
+Vom 20. Dezember 1973 (Stand 2. Mai 2015)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -204,20 +204,20 @@ beschliesst:
 
 ###### § 24 \* Aufgaben und Kompetenzen
 
-<sup>1</sup> Die Aufgaben und Kompetenzen des Bankrates sind:
+<sup>1</sup> Die Aufgaben und Kompetenzen des Bankrats sind: \*
 
 - 1. Die Oberleitung der Bank und die Erteilung der nötigen Weisungen;
 - 2. Die Festlegung der Organisation, der Erlass des Geschäftsreglementes, der Spezialreglemente und der Kompetenzordnung;
 - 3. Die Festlegung der Geschäftspolitik;
 - 4. Die Wahl des Präsidenten, des Vizepräsidenten und des Sekretärs, der dem Bankrat nicht angehören muss;
 - 5. \* …
-- 6. Die Ernennung und Abberufung der Mitglieder der Direktion, des Bankinspektors, der Leiter der Abteilungen und Zweigniederlassungen sowie der übrigen Zeichnungsberechtigten;
+- 6. \* Die Ernennung und Abberufung der Mitglieder der Geschäftsleitung, des Leiters der Internen Revision, der Leiter der Abteilungen und Zweigniederlassungen sowie der übrigen Zeichnungsberechtigten;
 - 7. Die Oberaufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, Reglemente und Weisungen;
 - 8. Die Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der Finanzplanung;
 - 9. Die Erstellung des Geschäftsberichtes sowie die Vorbereitung der Generalversammlung und die Ausführung ihrer Beschlüsse;
 - 10. Der Entscheid über Beteiligungen, über Erwerb und Veräusserung von Liegenschaften sowie über Neubauten und grössere Umbauten;
 - 11. Der Entscheid über Errichtung und Schliessung von Zweigniederlassungen;
-- 12. \* Der Entscheid über die von der Direktion vorgelegten Geschäfte;
+- 12. \* Der Entscheid über die von der Geschäftsleitung vorgelegten Geschäfte;
 - 13. Die Festsetzung der Zinssätze für 1. Hypotheken und Spargelder;
 - 14. \* Die Festsetzung der Entschädigung der Mitglieder des Bankrates und der Revisionsstelle, vorbehältlich der Genehmigung des Regierungsrates;
 - 15. Der Erlass von Personalvorsorgemassnahmen;
@@ -239,17 +239,17 @@ beschliesst:
 
 ###### § 27 \* …
 
-## 4.4. Die Direktion
+## 4.4. Die Geschäftsleitung \*
 
 ###### § 28 Aufgaben
 
-<sup>1</sup> Der Direktion obliegt die unmittelbare Geschäftsleitung und die Aufsicht über den gesamten Betrieb.
+<sup>1</sup> Der Geschäftsleitung obliegt die unmittelbare Geschäftsführung und die Aufsicht über den gesamten Betrieb. \*
 
 <sup>2</sup> Sie vollzieht die Beschlüsse des Bankrates und ist an dessen Sitzungen mit beratender Stimme vertreten. \*
 
-###### § 29 \* Direktionsreglement
+###### § 29 \* Geschäftsleitungsreglement \*
 
-<sup>1</sup> Die Zusammensetzung, die Aufgaben und Kompetenzen der Direktion sind im Geschäftsreglement sowie in einem vom Bankrat erlassenen Direktionsreglement festgelegt.
+<sup>1</sup> Die Zusammensetzung, die Aufgaben und Kompetenzen der Geschäftsleitung sind im Geschäftsreglement sowie in einem vom Bankrat erlassenen Geschäftsleitungsreglement festgelegt. \*
 
 ## 4.5. Die Kontrollorgane
 
@@ -269,23 +269,26 @@ beschliesst:
 
 <sup>1</sup> Für die Zuständigkeit und das Verfahren für Revisionen gemäss Bundesgesetz über die Banken und Sparkassen[^5] gelten die Bestimmungen jenes Gesetzes und der entsprechenden Vollziehungsverordnung[^6].
 
-###### § 33 Inspektorat
+###### § 33 Interne Revision \*
 
-<sup>1</sup> Als interne, von der Direktion unabhängige Revisionsstelle besteht das Inspektorat.
+<sup>1</sup> Als interne, von der Geschäftsleitung unabhängige Revisionsstelle besteht die Interne Revision. \*
 
-<sup>2</sup> Diesem obliegt nach Massgabe des vom Bankrat festgelegten Aufgabenbereiches die sachgemässe und regelmässige Kontrolle der gesamten Geschäftstätigkeit der Bank.
+<sup>2</sup> Dieser obliegt nach Massgabe des vom Bankrat festgelegten Aufgabenbereichs die sachgemässe und regelmässige Kontrolle der gesamten Geschäftstätigkeit der Bank. \*
 
 ###### § 33<sup>bis</sup> \* Bankengesetzliche Aufsicht
 
-<sup>1</sup> Die bankengesetzliche Aufsicht über die Zuger Kantonalbank wird der Eidgenössischen Bankenkommission übertragen.
+<sup>1</sup> Die bankengesetzliche Aufsicht über die Zuger Kantonalbank wird der Eidgenössischen Finanzmarktaufsicht FINMA übertragen. \*
 
 ## 4.6. Gemeinsame Bestimmungen
 
 ###### § 34 \* Unvereinbarkeit
 
-<sup>1</sup> Die Mitglieder des Bankrates, der Revisionsstelle und der Direktion sowie die Angestellten der Bank dürfen nicht Mitglieder der Gerichte und der Steuerkommission, ebenso nicht Vorstandsmitglieder, Verwaltungsräte, Revisoren, Geschäftsführer oder Angestellte privater Geldinstitute sein.
+<sup>1</sup> Die Mitglieder des Bankrats, der Revisionsstelle und der Geschäftsleitung sowie die Angestellten der Bank dürfen nicht Mitglieder der Gerichte und von Steuerbehörden, ebenso nicht Vorstandsmitglieder, Verwaltungsräte, Revisoren, Geschäftsführer oder Angestellte privater Geldinstitute sein. \*
 
-<sup>2</sup> Ausnahmen von dieser Bestimmung können bewilligt werden vom Regierungsrat nach Anhören des Bankrates für die Mitglieder des Bankrates und der Revisionsstelle, vom Bankrat für die Mitglieder der Direktion und für die Angestellten.
+<sup>2</sup> Ausnahmen von dieser Bestimmung können bewilligt werden: \*
+
+- a) \* vom Regierungsrat nach Anhören des Bankrats für die Mitglieder des Bankrats und der Revisionsstelle;
+- b) \* vom Bankrat für die Mitglieder der Geschäftsleitung und für die Angestellten.
 
 ###### § 35 \*
 
@@ -303,7 +306,7 @@ beschliesst:
 
 <sup>2</sup> Die Amtsdauer für die Mitglieder der Revisionsstelle beträgt vier Jahre mit Ausnahme der durch die Generalversammlung zu wählenden Handelsgesellschaft oder Genossenschaft, welche auf höchstens drei Jahre wählbar ist. \*
 
-<sup>3</sup> Alle Amtsinhaber sind wieder wählbar. Das Mandat der Mitglieder des Bankrates sowie der natürlichen Personen, die Mitglieder der Revisionsstelle sind, endigt jedoch in jedem Fall nach 16 Amtsjahren oder mit der ordentlichen Generalversammlung nach Vollendung des 65. Altersjahres. \*
+<sup>3</sup> Alle Amtsinhaber sind wieder wählbar. Das Mandat der Mitglieder des Bankrats sowie der natürlichen Personen, die Mitglieder der Revisionsstelle sind, endigt jedoch in jedem Fall nach 16 Amtsjahren. \*
 
 <sup>4</sup> Die Amtsdauer beginnt und endigt am Schluss der jeweiligen ordentlichen Generalversammlung. \*
 
@@ -319,7 +322,7 @@ beschliesst:
 
 <sup>1</sup> Sämtliche Organe sowie das gesamte Personal der Bank sind für die Erfüllung ihrer Pflichten verantwortlich und haftbar gemäss der einschlägigen eidgenössischen Gesetzgebung.
 
-<sup>2</sup> Den Mitgliedern der Direktion und den Angestellten der Bank sind Spekulationsgeschäfte untersagt. Vollamtliche Funktionäre dürfen nur mit Bewilligung des Bankrates eine nebenamtliche Tätigkeit ausüben. \*
+<sup>2</sup> Den Mitgliedern der Geschäftsleitung und den Angestellten der Bank sind Spekulationsgeschäfte untersagt. Vollamtliche Funktionäre dürfen nur mit Bewilligung des Bankrats eine nebenamtliche Tätigkeit ausüben. \*
 
 ###### § 39 \* …
 
@@ -450,6 +453,23 @@ GS 20, 387
 | 27.03.2003 | 05.04.2003 | § 7 Abs. 1 | geändert | GS 27, 717 |
 | 27.03.2003 | 05.04.2003 | § 8 Abs. 1 | geändert | GS 27, 717 |
 | 29.03.2007 | 01.01.2007 | § 35 Abs. 3 | geändert | GS 29, 203 |
+| 20.02.2014 | 02.05.2015 | § 24 Abs. 1 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 24 Abs. 1, 6. | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 24 Abs. 1, 12. | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | Titel 4.4. | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 28 Abs. 1 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 29 | Titel geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 29 Abs. 1 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 33 | Titel geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 33 Abs. 1 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 33 Abs. 2 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 33<sup>bis</sup> Abs. 1 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 34 Abs. 1 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 34 Abs. 2 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 34 Abs. 2, a) | eingefügt | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 34 Abs. 2, b) | eingefügt | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 36 Abs. 3 | geändert | GS 2014/024 |
+| 20.02.2014 | 02.05.2015 | § 38 Abs. 2 | geändert | GS 2014/024 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -481,8 +501,11 @@ GS 20, 387
 | § 22 | 27.01.1994 | 01.01.1994 | totalrevidiert | GS 24, 383 |
 | § 23 Abs. 1 | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
 | § 24 | 27.01.1994 | 01.01.1994 | totalrevidiert | GS 24, 383 |
+| § 24 Abs. 1 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 24 Abs. 1, 5. | 25.05.2000 | 21.04.2001 | aufgehoben | GS 27, 105 |
+| § 24 Abs. 1, 6. | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 24 Abs. 1, 12. | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
+| § 24 Abs. 1, 12. | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 24 Abs. 1, 14. | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
 | § 24 Abs. 1, 16. | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
 | § 24 Abs. 2 | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
@@ -491,12 +514,24 @@ GS 20, 387
 | § 25 Abs. 3 | 27.01.1994 | 01.01.1994 | geändert | GS 24, 383 |
 | § 26 | 25.05.2000 | 21.04.2001 | aufgehoben | GS 27, 105 |
 | § 27 | 25.05.2000 | 21.04.2001 | aufgehoben | GS 27, 105 |
+| Titel 4.4. | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
+| § 28 Abs. 1 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 28 Abs. 2 | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
 | § 29 | 27.01.1994 | 01.01.1994 | totalrevidiert | GS 24, 383 |
+| § 29 | 20.02.2014 | 02.05.2015 | Titel geändert | GS 2014/024 |
+| § 29 Abs. 1 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 30 | 27.01.1994 | 01.01.1994 | totalrevidiert | GS 24, 383 |
 | § 31 | 27.01.1994 | 01.01.1994 | totalrevidiert | GS 24, 383 |
+| § 33 | 20.02.2014 | 02.05.2015 | Titel geändert | GS 2014/024 |
+| § 33 Abs. 1 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
+| § 33 Abs. 2 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 33<sup>bis</sup> | 04.05.1995 | 01.08.1995 | eingefügt | GS 25, 133 |
+| § 33<sup>bis</sup> Abs. 1 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 34 | 27.01.1994 | 01.01.1994 | totalrevidiert | GS 24, 383 |
+| § 34 Abs. 1 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
+| § 34 Abs. 2 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
+| § 34 Abs. 2, a) | 20.02.2014 | 02.05.2015 | eingefügt | GS 2014/024 |
+| § 34 Abs. 2, b) | 20.02.2014 | 02.05.2015 | eingefügt | GS 2014/024 |
 | § 35 | 27.01.1994 | 01.01.1994 | totalrevidiert | GS 24, 383 |
 | § 35 Abs. 2 | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
 | § 35 Abs. 3 | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
@@ -506,9 +541,11 @@ GS 20, 387
 | § 36 Abs. 2 | 27.01.1994 | 01.01.1994 | geändert | GS 24, 383 |
 | § 36 Abs. 3 | 27.01.1994 | 01.01.1994 | geändert | GS 24, 383 |
 | § 36 Abs. 3 | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
+| § 36 Abs. 3 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 36 Abs. 4 | 27.01.1994 | 01.01.1994 | geändert | GS 24, 383 |
 | § 36 Abs. 5 | 27.01.1994 | 01.01.1994 | eingefügt | GS 24, 383 |
 | § 38 Abs. 2 | 25.05.2000 | 21.04.2001 | geändert | GS 27, 105 |
+| § 38 Abs. 2 | 20.02.2014 | 02.05.2015 | geändert | GS 2014/024 |
 | § 39 | 27.01.1994 | 01.01.1994 | aufgehoben | GS 24, 383 |
 | § 40 | 27.01.1994 | 01.01.1994 | totalrevidiert | GS 24, 383 |
 | § 41 Abs. 1 | 27.01.1994 | 01.01.1994 | geändert | GS 24, 383 |
