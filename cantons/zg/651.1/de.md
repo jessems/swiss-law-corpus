@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "651.1"
 title: "Gesetz über die Zuger Kantonalbank"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/112272/de"
+version: "2015-05-02"
+source: "https://www.lexfind.ch/tolv/112279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20822"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Gesetz
 über die Zuger Kantonalbank
-Vom 20. Dezember 1973 (Stand 1. Januar 2007)
+Vom 20. Dezember 1973 (Stand 2. Mai 2015)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -323,7 +323,7 @@ Der Regierungsrat vermittelt den Verkehr zwischen Bankrat und Kantonsrat.
 § 24 *
 Aufgaben und Kompetenzen
 1
-Die Aufgaben und Kompetenzen des Bankrates sind:
+Die Aufgaben und Kompetenzen des Bankrats sind: *
 1.
 Die Oberleitung der Bank und die Erteilung der nötigen Weisungen;
 2.
@@ -335,10 +335,8 @@ Die Festlegung der Geschäftspolitik;
 Die Wahl des Präsidenten, des Vizepräsidenten und des Sekretärs, der
 dem Bankrat nicht angehören muss;
 5. * …
-6.
-Die Ernennung und Abberufung der Mitglieder der Direktion, des
-Bankinspektors, der Leiter der Abteilungen und Zweigniederlassungen
-sowie der übrigen Zeichnungsberechtigten;
+6. * Die Ernennung und Abberufung der Mitglieder der Geschäftsleitung,
+des Leiters der Internen Revision, der Leiter der Abteilungen und Zweigniederlassungen sowie der übrigen Zeichnungsberechtigten;
 7.
 Die Oberaufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, Reglemente und Weisungen;
 8.
@@ -353,7 +351,7 @@ Die Erstellung des Geschäftsberichtes sowie die Vorbereitung der Generalversamm
 10. Der Entscheid über Beteiligungen, über Erwerb und Veräusserung von
 Liegenschaften sowie über Neubauten und grössere Umbauten;
 11. Der Entscheid über Errichtung und Schliessung von Zweigniederlassungen;
-12. * Der Entscheid über die von der Direktion vorgelegten Geschäfte;
+12. * Der Entscheid über die von der Geschäftsleitung vorgelegten Geschäfte;
 13. Die Festsetzung der Zinssätze für 1. Hypotheken und Spargelder;
 14. * Die Festsetzung der Entschädigung der Mitglieder des Bankrates und
 der Revisionsstelle, vorbehältlich der Genehmigung des Regierungsrates;
@@ -386,20 +384,20 @@ doppelt. *
 9
 
 651.1
-4.4. Die Direktion
+4.4. Die Geschäftsleitung *
 § 28
 Aufgaben
 1
-Der Direktion obliegt die unmittelbare Geschäftsleitung und die Aufsicht
-über den gesamten Betrieb.
+Der Geschäftsleitung obliegt die unmittelbare Geschäftsführung und die
+Aufsicht über den gesamten Betrieb. *
 2
 Sie vollzieht die Beschlüsse des Bankrates und ist an dessen Sitzungen mit
 beratender Stimme vertreten. *
 § 29 *
-Direktionsreglement
+Geschäftsleitungsreglement *
 1
-Die Zusammensetzung, die Aufgaben und Kompetenzen der Direktion
-sind im Geschäftsreglement sowie in einem vom Bankrat erlassenen Direktionsreglement festgelegt.
+Die Zusammensetzung, die Aufgaben und Kompetenzen der Geschäftsleitung sind im Geschäftsreglement sowie in einem vom Bankrat erlassenen
+Geschäftsleitungsreglement festgelegt. *
 
 4.5. Die Kontrollorgane
 § 30 *
@@ -429,27 +427,30 @@ Revision nach Bankengesetz
 1
 Für die Zuständigkeit und das Verfahren für Revisionen gemäss Bundesgesetz über die Banken und Sparkassen1) gelten die Bestimmungen jenes Gesetzes und der entsprechenden Vollziehungsverordnung2).
 § 33
-Inspektorat
+Interne Revision *
 1
-Als interne, von der Direktion unabhängige Revisionsstelle besteht das Inspektorat.
+Als interne, von der Geschäftsleitung unabhängige Revisionsstelle besteht
+die Interne Revision. *
 2
-Diesem obliegt nach Massgabe des vom Bankrat festgelegten Aufgabenbereiches die sachgemässe und regelmässige Kontrolle der gesamten Geschäftstätigkeit der Bank.
+Dieser obliegt nach Massgabe des vom Bankrat festgelegten Aufgabenbereichs die sachgemässe und regelmässige Kontrolle der gesamten Geschäftstätigkeit der Bank. *
 § 33bis * Bankengesetzliche Aufsicht
 1
 Die bankengesetzliche Aufsicht über die Zuger Kantonalbank wird der
-Eidgenössischen Bankenkommission übertragen.
+Eidgenössischen Finanzmarktaufsicht FINMA übertragen. *
 
 4.6. Gemeinsame Bestimmungen
 § 34 *
 Unvereinbarkeit
 1
-Die Mitglieder des Bankrates, der Revisionsstelle und der Direktion sowie
-die Angestellten der Bank dürfen nicht Mitglieder der Gerichte und der
-Steuerkommission, ebenso nicht Vorstandsmitglieder, Verwaltungsräte, Revisoren, Geschäftsführer oder Angestellte privater Geldinstitute sein.
+Die Mitglieder des Bankrats, der Revisionsstelle und der Geschäftsleitung
+sowie die Angestellten der Bank dürfen nicht Mitglieder der Gerichte und
+von Steuerbehörden, ebenso nicht Vorstandsmitglieder, Verwaltungsräte,
+Revisoren, Geschäftsführer oder Angestellte privater Geldinstitute sein. *
 2
-Ausnahmen von dieser Bestimmung können bewilligt werden vom Regierungsrat nach Anhören des Bankrates für die Mitglieder des Bankrates und
-der Revisionsstelle, vom Bankrat für die Mitglieder der Direktion und für
-die Angestellten.
+Ausnahmen von dieser Bestimmung können bewilligt werden: *
+a) * vom Regierungsrat nach Anhören des Bankrats für die Mitglieder des
+Bankrats und der Revisionsstelle;
+b) * vom Bankrat für die Mitglieder der Geschäftsleitung und für die Angestellten.
 § 35 *
 1
 Dem Bankrat dürfen höchstens zwei, der Revisionsstelle keine Mitglieder
@@ -488,7 +489,8 @@ Ausnahme der durch die Generalversammlung zu wählenden Handelsgesellschaft oder
 ist. *
 3
 Alle Amtsinhaber sind wieder wählbar. Das Mandat der Mitglieder des
-Bankrates sowie der natürlichen Personen, die Mitglieder der Revisionsstelle sind, endigt jedoch in jedem Fall nach 16 Amtsjahren oder mit der ordentlichen Generalversammlung nach Vollendung des 65. Altersjahres. *
+Bankrats sowie der natürlichen Personen, die Mitglieder der Revisionsstelle
+sind, endigt jedoch in jedem Fall nach 16 Amtsjahren. *
 4
 Die Amtsdauer beginnt und endigt am Schluss der jeweiligen ordentlichen
 Generalversammlung. *
@@ -518,7 +520,9 @@ Verantwortlichkeit
 Sämtliche Organe sowie das gesamte Personal der Bank sind für die Erfüllung ihrer Pflichten verantwortlich und haftbar gemäss der einschlägigen
 eidgenössischen Gesetzgebung.
 2
-Den Mitgliedern der Direktion und den Angestellten der Bank sind Spekulationsgeschäfte untersagt. Vollamtliche Funktionäre dürfen nur mit Bewilligung des Bankrates eine nebenamtliche Tätigkeit ausüben. *
+Den Mitgliedern der Geschäftsleitung und den Angestellten der Bank sind
+Spekulationsgeschäfte untersagt. Vollamtliche Funktionäre dürfen nur mit
+Bewilligung des Bankrats eine nebenamtliche Tätigkeit ausüben. *
 § 39 *
 
 …
@@ -853,6 +857,20 @@ Beschluss
 27.03.2003
 27.03.2003
 29.03.2007
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
 
 18
 
@@ -882,6 +900,20 @@ Inkrafttreten
 05.04.2003
 05.04.2003
 01.01.2007
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
 
 Element
 § 44 Abs. 1
@@ -909,6 +941,20 @@ Element
 § 7 Abs. 1
 § 8 Abs. 1
 § 35 Abs. 3
+§ 24 Abs. 1
+§ 24 Abs. 1, 6.
+§ 24 Abs. 1, 12.
+Titel 4.4.
+§ 28 Abs. 1
+§ 29
+§ 29 Abs. 1
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 2
+§ 33bis Abs. 1
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 2, a)
 
 Änderung
 geändert
@@ -936,6 +982,20 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 24, 383
@@ -963,6 +1023,48 @@ GS 27, 105
 GS 27, 717
 GS 27, 717
 GS 29, 203
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
+
+651.1
+Beschluss
+20.02.2014
+20.02.2014
+20.02.2014
+
+Inkrafttreten
+02.05.2015
+02.05.2015
+02.05.2015
+
+Element
+§ 34 Abs. 2, b)
+§ 36 Abs. 3
+§ 38 Abs. 2
+
+Änderung
+eingefügt
+geändert
+geändert
+
+GS Fundstelle
+GS 2014/024
+GS 2014/024
+GS 2014/024
+
+19
 
 651.1
 
@@ -994,16 +1096,18 @@ Erlass
 § 22
 § 23 Abs. 1
 § 24
+§ 24 Abs. 1
 § 24 Abs. 1, 5.
+§ 24 Abs. 1, 6.
+§ 24 Abs. 1, 12.
 § 24 Abs. 1, 12.
 § 24 Abs. 1, 14.
 § 24 Abs. 1, 16.
 § 24 Abs. 2
 § 25 Abs. 1
 § 25 Abs. 2
-§ 25 Abs. 3
-§ 26
-§ 27
+
+20
 
 Beschluss
 20.12.1973
@@ -1032,14 +1136,14 @@ Beschluss
 27.01.1994
 25.05.2000
 27.01.1994
+20.02.2014
+25.05.2000
+20.02.2014
+25.05.2000
+20.02.2014
 25.05.2000
 25.05.2000
 25.05.2000
-25.05.2000
-25.05.2000
-25.05.2000
-25.05.2000
-27.01.1994
 25.05.2000
 25.05.2000
 
@@ -1070,14 +1174,14 @@ Inkrafttreten
 01.01.1994
 21.04.2001
 01.01.1994
+02.05.2015
+21.04.2001
+02.05.2015
+21.04.2001
+02.05.2015
 21.04.2001
 21.04.2001
 21.04.2001
-21.04.2001
-21.04.2001
-21.04.2001
-21.04.2001
-01.01.1994
 21.04.2001
 21.04.2001
 
@@ -1108,16 +1212,16 @@ totalrevidiert
 totalrevidiert
 geändert
 totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
-aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 20, 387
@@ -1146,27 +1250,40 @@ GS 24, 383
 GS 24, 383
 GS 27, 105
 GS 24, 383
+GS 2014/024
+GS 27, 105
+GS 2014/024
+GS 27, 105
+GS 2014/024
 GS 27, 105
 GS 27, 105
 GS 27, 105
 GS 27, 105
 GS 27, 105
-GS 27, 105
-GS 27, 105
-GS 24, 383
-GS 27, 105
-GS 27, 105
-
-19
 
 651.1
 Element
+§ 25 Abs. 3
+§ 26
+§ 27
+Titel 4.4.
+§ 28 Abs. 1
 § 28 Abs. 2
 § 29
+§ 29
+§ 29 Abs. 1
 § 30
 § 31
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 2
 § 33bis
+§ 33bis Abs. 1
 § 34
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 34 Abs. 2, a)
+§ 34 Abs. 2, b)
 § 35
 § 35 Abs. 2
 § 35 Abs. 3
@@ -1176,26 +1293,38 @@ Element
 § 36 Abs. 2
 § 36 Abs. 3
 § 36 Abs. 3
+§ 36 Abs. 3
 § 36 Abs. 4
 § 36 Abs. 5
+§ 38 Abs. 2
 § 38 Abs. 2
 § 39
 § 40
 § 41 Abs. 1
 § 41 Abs. 2
-§ 44 Abs. 1
-§ 44 Abs. 2
-§ 47
-
-20
 
 Beschluss
+27.01.1994
+25.05.2000
+25.05.2000
+20.02.2014
+20.02.2014
 25.05.2000
 27.01.1994
+20.02.2014
+20.02.2014
 27.01.1994
 27.01.1994
+20.02.2014
+20.02.2014
+20.02.2014
 04.05.1995
+20.02.2014
 27.01.1994
+20.02.2014
+20.02.2014
+20.02.2014
+20.02.2014
 27.01.1994
 25.05.2000
 25.05.2000
@@ -1205,24 +1334,38 @@ Beschluss
 27.01.1994
 27.01.1994
 25.05.2000
+20.02.2014
 27.01.1994
 27.01.1994
 25.05.2000
+20.02.2014
 27.01.1994
 27.01.1994
 27.01.1994
 27.01.1994
-27.01.1994
-30.04.1987
-25.05.2000
 
 Inkrafttreten
+01.01.1994
+21.04.2001
+21.04.2001
+02.05.2015
+02.05.2015
 21.04.2001
 01.01.1994
+02.05.2015
+02.05.2015
 01.01.1994
 01.01.1994
+02.05.2015
+02.05.2015
+02.05.2015
 01.08.1995
+02.05.2015
 01.01.1994
+02.05.2015
+02.05.2015
+02.05.2015
+02.05.2015
 01.01.1994
 21.04.2001
 21.04.2001
@@ -1232,51 +1375,79 @@ Inkrafttreten
 01.01.1994
 01.01.1994
 21.04.2001
+02.05.2015
 01.01.1994
 01.01.1994
 21.04.2001
+02.05.2015
 01.01.1994
 01.01.1994
 01.01.1994
 01.01.1994
-01.01.1994
-03.07.1987
-21.04.2001
 
 Änderung
 geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+totalrevidiert
+Titel geändert
+geändert
 totalrevidiert
 totalrevidiert
-totalrevidiert
-eingefügt
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
+Titel geändert
 geändert
 geändert
 eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 totalrevidiert
-geändert
-aufgehoben
-geändert
 geändert
 aufgehoben
 
 GS Fundstelle
+GS 24, 383
+GS 27, 105
+GS 27, 105
+GS 2014/024
+GS 2014/024
 GS 27, 105
 GS 24, 383
+GS 2014/024
+GS 2014/024
 GS 24, 383
 GS 24, 383
+GS 2014/024
+GS 2014/024
+GS 2014/024
 GS 25, 133
+GS 2014/024
 GS 24, 383
+GS 2014/024
+GS 2014/024
+GS 2014/024
+GS 2014/024
 GS 24, 383
 GS 27, 105
 GS 27, 105
@@ -1286,13 +1457,42 @@ GS 27, 105
 GS 24, 383
 GS 24, 383
 GS 27, 105
+GS 2014/024
 GS 24, 383
 GS 24, 383
 GS 27, 105
+GS 2014/024
 GS 24, 383
 GS 24, 383
 GS 24, 383
 GS 24, 383
+
+21
+
+651.1
+Element
+§ 44 Abs. 1
+§ 44 Abs. 2
+§ 47
+
+22
+
+Beschluss
+27.01.1994
+30.04.1987
+25.05.2000
+
+Inkrafttreten
+01.01.1994
+03.07.1987
+21.04.2001
+
+Änderung
+geändert
+geändert
+aufgehoben
+
+GS Fundstelle
 GS 24, 383
 GS 23, 7
 GS 27, 105
