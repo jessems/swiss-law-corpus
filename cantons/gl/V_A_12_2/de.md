@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "V A/12/2"
 title: "Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/12/2/versions/1708/show_as_json"
+version: "2015-05-03"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/V%20A/12/2/versions/1773/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7551"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ V A/12/2
 
 Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-Vom 03.05.2009 (Stand 01.01.2010)
+Vom 03.05.2009 (Stand 03.05.2015)
 
 # 1. Allgemeine Bestimmungen
 
@@ -23,16 +23,18 @@ Vom 03.05.2009 (Stand 01.01.2010)
 
 ###### Art. 2 Definition gewalttätigen Verhaltens
 
-<sup>1</sup> Gewalttätiges Verhalten und Gewalttätigkeiten liegen namentlich vor, wenn eine Person folgende Straftaten begangen oder dazu angestiftet hat:
+<sup>1</sup> Gewalttätiges Verhalten und Gewalttätigkeiten liegen namentlich vor, wenn eine Person im Vorfeld einer Sportveranstaltung, während der Veranstaltung oder im Nachgang dazu folgende Straftaten begangen oder dazu angestiftet hat: \*
 
-- a. strafbare Handlungen gegen Leib und Leben nach den Artikeln 111–113, 117, 122, 123, 125 Absatz 2, 129, 133, 134 des Strafgesetzbuches (StGB);
+- a. \* strafbare Handlungen gegen Leib und Leben nach den Artikeln 111–113, 117, 122, 123, 125 Absatz 2, 126 Absatz 1, 129, 133, 134 des Strafgesetzbuches (StGB);
 - b. Sachbeschädigungen nach Artikel 144 StGB;
 - c. Nötigung nach Artikel 181 StGB;
 - d. Brandstiftung nach Artikel 221 StGB;
 - e. Verursachung einer Explosion nach Artikel 223 StGB;
-- f. öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit nach Artikel 259 StGB;
-- g. Landfriedensbruch nach Artikel 260 StGB;
-- h. Gewalt und Drohung gegen Behörden und Beamte nach Artikel 285 StGB.
+- f. \* Gefährdung durch Sprengstoffe und giftige Gase in verbrecherischer Absicht nach Artikel 224 StGB;
+- g. \* Öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit nach Artikel 259 StGB;
+- h. \* Landfriedensbruch nach Artikel 260 StGB;
+- i. \* Gewalt und Drohung gegen Behörden und Beamte nach Artikel 285 StGB;
+- j. \* Hinderung einer Amtshandlung nach Artikel 286 StGB.
 
 <sup>2</sup> Als gewalttätiges Verhalten gilt ferner die Gefährdung der öffentlichen Sicherheit durch das Mitführen oder Verwenden von Waffen, Sprengmitteln, Schiesspulver oder pyrotechnischen Gegenständen an Sportstätten, in deren Umgebung sowie auf dem An- und Rückreiseweg.
 
@@ -47,39 +49,70 @@ Vom 03.05.2009 (Stand 01.01.2010)
 
 <sup>2</sup> Aussagen nach Absatz 1 Buchstabe b sind schriftlich festzuhalten und zu unterzeichnen.
 
+# 1a. Bewilligungspflicht und Auflagen \*
+
+###### Art. 3a \* Bewilligungspflicht
+
+<sup>1</sup> Fussball- und Eishockeyspiele mit Beteiligung der Klubs der jeweils obersten Spielklasse der Männer sind bewilligungspflichtig. Spiele der Klubs unterer Ligen oder anderer Sportarten können als bewilligungspflichtig erklärt werden, wenn im Umfeld der Spiele eine Gefährdung der öffentlichen Sicherheit zu befürchten ist.
+
+<sup>2</sup> Zur Verhinderung gewalttätigen Verhaltens im Sinn von Artikel 2 kann die zuständige Behörde eine Bewilligung mit Auflagen verbinden. Diese können insbesondere bauliche und technische Massnahmen, den Einsatz bestimmter personeller oder anderer Mittel durch den Veranstalter, die Regeln für den Verkauf der Eintrittskarten, den Verkauf alkoholischer Getränke oder die Abwicklung der Zutrittskontrollen umfassen. Die Behörde kann insbesondere bestimmen, wie die Anreise und Rückreise der Anhänger der Gastmannschaft abzuwickeln ist und unter welchen Voraussetzungen ihnen Zutritt zu den Sportstätten gewährt werden darf.
+
+<sup>3</sup> Die Behörde kann anordnen, dass Besucherinnen und Besucher beim Besteigen von Fantransporten oder beim Zutritt zu Sportstätten Identitätsausweise vorweisen müssen und dass mittels Abgleich mit dem Informationssystem HOOGAN sichergestellt wird, dass keine Personen eingelassen werden, die mit einem gültigen Stadionverbot oder Massnahmen nach diesem Konkordat belegt sind.
+
+<sup>4</sup> Werden Auflagen verletzt, können adäquate Massnahmen getroffen werden. Unter anderem kann eine Bewilligung entzogen werden, für künftige Spiele verweigert werden, oder eine künftige Bewilligung kann mit zusätzlichen Auflagen versehen werden. Vom Bewilligungsnehmer kann Kostenersatz für Schäden verlangt werden, die auf eine Verletzung von Auflagen zurückzuführen sind.
+
 # 2. Polizeiliche Massnahmen
+
+###### Art. 3b \* Durchsuchungen
+
+<sup>1</sup> Die Polizei kann Besucherinnen und Besucher im Rahmen von Zutrittskontrollen zu Sportveranstaltungen oder beim Besteigen von Fantransporten bei einem konkreten Verdacht durch Personen gleichen Geschlechts auch unter den Kleidern am ganzen Körper nach verbotenen Gegenständen durchsuchen. Die Durchsuchungen müssen in nicht einsehbaren Räumen erfolgen. Eigentliche Untersuchungen des Intimbereichs erfolgen unter Beizug von medizinischem Personal.
+
+<sup>2</sup> Die Behörden können private Sicherheitsunternehmen, die vom Veranstalter mit den Zutrittskontrollen zu den Sportstätten und zu den Fantransporten beauftragt sind, ermächtigen, Personen unabhängig von einem konkreten Verdacht über den Kleidern durch Personen gleichen Geschlechts am ganzen Körper nach verbotenen Gegenständen abzutasten.
+
+<sup>3</sup> Der Veranstalter informiert die Besucherinnen und Besucher seiner Sportveranstaltung über die Möglichkeit von Durchsuchungen.
 
 ###### Art. 4 Rayonverbot
 
-<sup>1</sup> Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon) zu bestimmten Zeiten verboten werden. Die zuständige kantonale Behörde bestimmt den Umfang der einzelnen Rayons.
+<sup>1</sup> Einer Person, die sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen oder Sachen beteiligt hat, kann der Aufenthalt in einem genau umschriebenen Gebiet im Umfeld von Sportveranstaltungen (Rayon) zu bestimmten Zeiten verboten werden. Die zuständige Behörde bestimmt, für welche Rayons das Verbot gilt. \*
 
-<sup>2</sup> Das Rayonverbot kann längstens für die Dauer eines Jahres verfügt werden.
+<sup>2</sup> Das Rayonverbot wird für eine Dauer bis zu drei Jahren verfügt. Es kann Rayons in der ganzen Schweiz umfassen. \*
 
-<sup>3</sup> Das Verbot kann von den Behörden des Kantons verfügt werden, in dem die betroffene Person wohnt oder in dem sie an der Gewalttätigkeit beteiligt war. Die Behörde des Kantons, in dem die Gewalttätigkeit geschah, hat dabei Vorrang. Die schweizerische Zentralstelle für Hooliganismus (Zentralstelle) kann den Erlass von Rayonverboten beantragen.
+<sup>3</sup> Das Verbot kann von den folgenden Behörden verfügt werden: \*
+
+- a. \* von der zuständigen Behörde im Kanton, in dem die Gewalttätigkeit erfolgte;
+- b. \* von der zuständigen Behörde im Kanton, in dem die betroffene Person wohnt;
+- c. \* von der zuständigen Behörde im Kanton, in dem der Klub seinen Sitz hat, zu dem die betroffene Person in Beziehung steht.
+
+Der Vorrang bei sich konkurrenzierenden Zuständigkeiten folgt der Reihenfolge der Aufzählung in diesem Absatz.
+
+<sup>4</sup> Die Schweizerische Zentralstelle Hooliganismus (Zentralstelle) und das Bundesamt für Polizei fedpol können den Erlass von Rayonverboten beantragen. \*
 
 ###### Art. 5 Verfügung über ein Rayonverbot
 
-<sup>1</sup> In der Verfügung über ein Rayonverbot sind die Geltungsdauer und der Geltungsbereich des Rayonverbots festzulegen. Der Verfügung ist ein Plan beizulegen, der die vom Verbot erfassten Orte und die zugehörigen Rayons genau bezeichnet.
+<sup>1</sup> In der Verfügung über ein Rayonverbot sind die Geltungsdauer und der räumliche Geltungsbereich festzulegen. Der Verfügung sind Angaben beizufügen, die es der betroffenen Person erlauben, genaue Kenntnis über die vom Verbot erfassten Rayons zu erhalten. \*
 
-<sup>2</sup> Wird das Verbot von der Behörde des Kantons verfügt, in dem die Gewalttätigkeit geschah, ist die zuständige Behörde des Wohnsitzkantons der betroffenen Person umgehend zu informieren.
+<sup>2</sup> Die verfügende Behörde informiert umgehend die übrigen in Artikel 4 Absatz 3 und 4 erwähnten Behörden. \*
 
 <sup>3</sup> Für den Nachweis der Beteiligung an Gewalttätigkeiten gilt Artikel 3.
 
 ###### Art. 6 Meldeauflage
 
-<sup>1</sup> Eine Person kann verpflichtet werden, sich zu bestimmten Zeiten bei einer Polizeistelle zu melden, wenn:
+<sup>1</sup> Eine Person kann verpflichtet werden, sich für eine Dauer von bis zu drei Jahren zu bestimmten Zeiten bei einer von der zuständigen Behörde bezeichneten Amtsstelle zu melden, wenn: \*
 
-- a. sie in den letzten zwei Jahren gegen ein Rayonverbot nach Artikel 4 oder gegen eine Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) verstossen hat;
-- b. aufgrund konkreter und aktueller Tatsachen anzunehmen ist, dass sie sich durch andere Massnahmen nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt; oder
-- c. die Meldeauflage im Verhältnis zu anderen Massnahmen im Einzelfall als milder erscheint.
+- a. \* sie sich anlässlich von Sportveranstaltungen nachweislich an Gewalttätigkeiten gegen Personen im Sinnen von Artikel 2 Absatz 1 Buchstabe a und c–j beteiligt hat. Ausgenommen sind Tätlichkeiten nach Artikel 126 Absatz 1 StGB;
+- b. \* sie Sachbeschädigungen im Sinne von Artikel 144 Absatz 2 und 3 StGB begangen hat;
+- c. \* sie Waffen, Sprengstoff, Schiesspulver oder pyrotechnische Gegenstände in der Absicht verwendet hat, Dritte zu gefährden oder zu schädigen oder wenn sie dies in Kauf genommen hat;
+- d. \* gegen sie in den letzten zwei Jahren bereits eine Massnahme nach diesem Konkordat oder eine Ausreisebeschränkung nach Artikel 24c des Bundesgesetzes über Massnahmen zur Wahrung der inneren Sicherheit (BWIS) verfügt wurde und sie erneut gegen Artikel 2 dieses Konkordats verstossen hat;
+- e. \* aufgrund konkreter und aktueller Tatsachen anzunehmen ist, dass sie sich durch andere Massnahmen nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt; oder
+- f. \* die Meldeauflage im Verhältnis zu anderen Massnahmen im Einzelfall als milder erscheint.
 
-<sup>2</sup> Die betroffene Person hat sich bei der in der Verfügung genannten Polizeistelle zu den bezeichneten Zeiten zu melden. Grundsätzlich ist dies eine Polizeistelle am Wohnort. Die verfügende Behörde berücksichtigt bei der Bestimmung von Meldeort und Meldezeiten die persönlichen Umstände der betroffenen Person.
+<sup>2</sup> Die betroffene Person hat sich bei der in der Verfügung genannten Amtsstelle zu den bezeichneten Zeiten zu melden. Nach Möglichkeit ist dies eine Amtsstelle am Wohnort der betroffenen Person. Die verfügende Behörde berücksichtigt bei der Bestimmung von Meldeort und Meldezeiten die persönlichen Umstände der betroffenen Person. \*
 
-<sup>3</sup> Die Behörde des Kantons, in dem die betroffene Person wohnt, verfügt die Meldeauflage. Die Zentralstelle kann den Erlass von Meldeauflagen beantragen.
+<sup>3</sup> Die für den Wohnort der betroffenen Person zuständige Behörde verfügt die Meldeauflage. Die Zentralstelle und fedpol können den Erlass von Meldeauflagen beantragen. \*
 
 ###### Art. 7 Handhabung der Meldeauflage
 
-<sup>1</sup> Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 6 Abs. 1 Bst. b), ist namentlich anzunehmen, wenn:
+<sup>1</sup> Dass eine Person sich durch andere Massnahmen als eine Meldeauflage nicht von Gewalttätigkeiten anlässlich von Sportveranstaltungen abhalten lässt (Art. 6 Abs. 1 Bst. e), ist namentlich anzunehmen, wenn: \*
 
 - a. aufgrund von aktuellen Aussagen oder Handlungen der betreffenden Person behördlich bekannt ist, dass sie mildere Massnahmen umgehen würde oder
 - b. die betreffende Person aufgrund ihrer persönlichen Verhältnisse, wie Wohnlage oder Arbeitsplatz in unmittelbarer Umgebung eines Stadions, durch mildere Massnahmen nicht von künftigen Gewalttaten abgehalten werden kann.
@@ -121,7 +154,7 @@ Vom 03.05.2009 (Stand 01.01.2010)
 
 ###### Art. 10 Empfehlung Stadionverbot
 
-<sup>1</sup> Die zuständige Behörde für die Massnahmen nach den Artikeln 4–9 und die Zentralstelle können den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, welche in Zusammenhang mit einer Sportveranstaltung ausserhalb des Stadions gewalttätig wurden. Die Empfehlung erfolgt unter Angabe der notwendigen Daten gemäss Artikel 24a Absatz 3 BWIS.
+<sup>1</sup> Die zuständige Behörde für die Massnahmen nach den Artikeln 4–9, die Zentralstelle und fedpol können den Organisatoren von Sportveranstaltungen empfehlen, gegen Personen Stadionverbote auszusprechen, welche in Zusammenhang mit einer Sportveranstaltung innerhalb oder ausserhalb des Stadions gewalttätig wurden. Die Empfehlung erfolgt unter Angabe der notwendigen Daten gemäss Artikel 24a Absatz 3 BWIS. \*
 
 ###### Art. 11 Untere Altersgrenze
 
@@ -131,19 +164,21 @@ Vom 03.05.2009 (Stand 01.01.2010)
 
 ###### Art. 12 Aufschiebende Wirkung
 
-<sup>1</sup> Einer Beschwerde gegen eine Verfügung über Massnahmen nach den Artikeln 4–9 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn die Beschwerdeinstanz oder das Gericht diese in einem Zwischenentscheid ausdrücklich gewährt.
+<sup>1</sup> Beschwerden gegen Verfügungen der Behörden, die in Anwendung von Artikel 3a ergehen, haben keine aufschiebende Wirkung. Die Beschwerdeinstanz kann die aufschiebende Wirkung auf Antrag der Beschwerdeführer gewähren. \*
+
+<sup>2</sup> Einer Beschwerde gegen eine Verfügung über Massnahmen nach den Artikeln 4–9 kommt aufschiebende Wirkung zu, wenn dadurch der Zweck der Massnahme nicht gefährdet wird und wenn die Beschwerdeinstanz oder das Gericht diese in einem Zwischenentscheid ausdrücklich gewährt. \*
 
 ###### Art. 13 Zuständigkeit und Verfahren
 
-<sup>1</sup> Die Kantone bezeichnen die zuständige Behörde für die Massnahmen nach den Artikeln 4–9.
+<sup>1</sup> Die Kantone bezeichnen die zuständigen Behörden für die Bewilligungen nach Artikel 3a Absatz 1 und die Massnahmen nach den Artikeln 3a Absatz 2–4, 3b und 4–9. \*
 
-<sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach Kapitel 2 auf die Strafdrohung von Artikel 29 StGB hin.
+<sup>2</sup> Die zuständige Behörde weist zum Zwecke der Vollstreckung der Massnahmen nach Titel 2 auf die Strafdrohung von Artikel 292 StGB hin. \*
 
-<sup>3</sup> Die Kantone melden dem Bundesamt für Polizei (fedpol) gestützt auf Artikel 24a Absatz 4 BWIS:
+<sup>3</sup> Die zuständigen Behörden melden dem Bundesamt für Polizei (fedpol) gestützt auf Artikel 24a Absatz 4 BWIS: \*
 
 - a. Verfügungen und Aufhebungen von Massnahmen nach den Artikeln 4–9 und 12;
 - b. Verstösse gegen Massnahmen nach den Artikeln 4–9 sowie die entsprechenden Strafentscheide;
-- c. die von ihnen festgelegten Rayons unter Beilage der entsprechenden Pläne.
+- c. \* die von ihnen festgelegten Rayons.
 
 # 4. Schlussbestimmungen
 
@@ -154,6 +189,8 @@ Vom 03.05.2009 (Stand 01.01.2010)
 ###### Art. 15 Inkrafttreten
 
 <sup>1</sup> Dieses Konkordat tritt in Kraft, sobald ihm mindestens zwei Kantone beigetreten sind, frühestens jedoch auf den 1. Januar 2010[^1].
+
+<sup>2</sup> Die Änderungen vom 2. Februar 2012 treten für Kantone, die ihnen zustimmen, an jenem Datum in Kraft, an dem ihr Beitrittsbeschluss rechtskräftig wird. \*
 
 ###### Art. 16 Kündigung
 
@@ -170,11 +207,85 @@ SBE XI/2 138
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 03.05.2009 | 03.05.2009 | Erlass | Erstfassung | SBE XI/2 138 |
+| 03.05.2015 | 03.05.2015 | Art. 2 Abs. 1 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 2 Abs. 1, a. | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 2 Abs. 1, f. | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 2 Abs. 1, g. | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 2 Abs. 1, h. | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 2 Abs. 1, i. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 2 Abs. 1, j. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Titel 1a. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 3a | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 3b | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 4 Abs. 1 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 4 Abs. 2 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 4 Abs. 3 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 4 Abs. 3, a. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 4 Abs. 3, b. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 4 Abs. 3, c. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 4 Abs. 4 | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 5 Abs. 1 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 5 Abs. 2 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 1 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 1, a. | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 1, b. | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 1, c. | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 1, d. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 1, e. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 1, f. | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 2 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 6 Abs. 3 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 7 Abs. 1 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 10 Abs. 1 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 12 Abs. 1 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 12 Abs. 2 | eingefügt | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 13 Abs. 1 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 13 Abs. 2 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 13 Abs. 3 | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 13 Abs. 3, c. | geändert | SBE 2015 17 |
+| 03.05.2015 | 03.05.2015 | Art. 15 Abs. 2 | eingefügt | SBE 2015 17 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.05.2009 | 03.05.2009 | Erstfassung | SBE XI/2 138 |
+| Art. 2 Abs. 1 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 2 Abs. 1, a. | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 2 Abs. 1, f. | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 2 Abs. 1, g. | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 2 Abs. 1, h. | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 2 Abs. 1, i. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 2 Abs. 1, j. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Titel 1a. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 3a | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 3b | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 4 Abs. 1 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 4 Abs. 2 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 4 Abs. 3 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 4 Abs. 3, a. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 4 Abs. 3, b. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 4 Abs. 3, c. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 4 Abs. 4 | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 5 Abs. 1 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 5 Abs. 2 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 6 Abs. 1 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 6 Abs. 1, a. | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 6 Abs. 1, b. | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 6 Abs. 1, c. | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 6 Abs. 1, d. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 6 Abs. 1, e. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 6 Abs. 1, f. | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 6 Abs. 2 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 6 Abs. 3 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 7 Abs. 1 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 10 Abs. 1 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 12 Abs. 1 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 12 Abs. 2 | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
+| Art. 13 Abs. 1 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 13 Abs. 2 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 13 Abs. 3 | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 13 Abs. 3, c. | 03.05.2015 | 03.05.2015 | geändert | SBE 2015 17 |
+| Art. 15 Abs. 2 | 03.05.2015 | 03.05.2015 | eingefügt | SBE 2015 17 |
 
 [^1]: Inkrafttreten: 1. Januar 2010
