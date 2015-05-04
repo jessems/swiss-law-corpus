@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordonnance du 5 décembre 2014 instituant des mesures à l'encontre du Yémen"
 lang: "fr"
-version: "2014-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20141205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20141205-fr-pdf-a.pdf"
+version: "2015-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150505-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Yémen
 
 946.231.179.8
 
-du 5 décembre 2014 (Etat le 5 décembre 2014)
+du 5 décembre 2014 (Etat le 5 mai 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -124,7 +124,7 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées dans l’annexe.
-2 L’Office fédéral des migrations (ODM) peut accorder des dérogations:
+2 Le Secrétariat d’Etat aux migrations (SEM)3 peut accorder des dérogations:
 
 a.
 
@@ -146,19 +146,25 @@ Contrôle et exécution
 1 Le SECO surveille l’exécution du gel des avoirs et des ressources économiques
 
 prévu à l’art. 1.
-2 L’ODM
 
-surveille l’exécution de l’interdiction d’entrée et de transit prévue à
-
-l’art. 3.
-3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
+3
 
 2
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 
 Mesures à l’encontre du Yémen. O
 
 946.231.179.8
 
+2 Le
+
+SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
+l’art. 3.
+
+3 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
 saires pour le gel des ressources économiques, par exemple la mention d’un blocage
@@ -211,16 +217,17 @@ La présente ordonnance entre en vigueur le 5 décembre 2014 à 18 heures.
 
 Commerce extérieur
 
-Annexe3
+Annexe4
 (art. 1, al. 1, et 3, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
 par les sanctions financières
 
-3
+4
 
 4
 
-Non publiée au RO. Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes >
-Politique économique extérieure > Sanctions/Embargos.
+Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 4555, 2015 1281). Le
+texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
+3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.

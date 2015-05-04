@@ -4,15 +4,15 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordinanza del 5 dicembre 2014 che istituisce provvedimenti nei confronti dello Yemen"
 lang: "it"
-version: "2014-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20141205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20141205-it-pdf-a.pdf"
+version: "2015-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150505-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.179.8
 Ordinanza
 che istituisce provvedimenti nei confronti dello Yemen
-del 5 dicembre 2014 (Stato 5 dicembre 2014)
+del 5 dicembre 2014 (Stato 5 maggio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 2002 sugli embarghi (LEmb)1;
@@ -75,8 +75,8 @@ RU 2014 4555
 RS 946.231
 2
 I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili
-online all’indirizzo: www.un.org > Peace and Security > Security Council > Documents >
-Resolutions.
+online all’indirizzo Internet: www.un.org > Peace and Security > Security Council >
+Documents > Resolutions
 
 1
 
@@ -125,7 +125,7 @@ Divieto di entrata e di transito
 o il transito in Svizzera sono vietati alle persone fisiche elencate
 nell’allegato.
 
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe:
+2 La Segreteria di Stato della migrazione (SEM)3 può concedere deroghe:
 
 a.
 
@@ -144,16 +144,21 @@ Controllo ed esecuzione
 1 La SECO sorveglia l’esecuzione del blocco degli averi e delle risorse economiche
 
 di cui all’articolo 1.
-2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
-
-colo 3.
+3
 
 2
+
+La desigazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 
 Provvedimenti nei confronti dello Yemen. O
 
 946.231.179.8
 
+2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
+
+colo 3.
 3 Il
 
 controllo al confine è di competenza dell’Amministrazione federale delle
@@ -202,17 +207,18 @@ La presente ordinanza entra in vigore il 5 dicembre 2014 alle ore 18.00.
 
 Commercio con l’estero
 
-Allegato3
+Allegato4
 (art. 1 cpv. 1 e art. 3 cpv. 1)
 
 Persone fisiche soggette alle sanzioni finanziarie e al
 divieto di entrata e di transito, nonché imprese e organizzazioni
 soggette alle sanzioni finanziarie
 
-3
+4
 
 4
 
-L’all. non è pubblicato nella RU. Può essere ordinato presso il settore Sanzioni della
-SECO, Holzikofenweg 36, 3003 Berna o consultato sul sito www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni/Embarghi.
+L’all. e le sue mod. non è pubblicato nella RU (RU 2014 4555 e 2015 1281). È possibile
+ordinare il contenuto dell’all presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi.
