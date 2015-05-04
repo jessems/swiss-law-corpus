@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Verordnung vom 5. Dezember 2014 über Massnahmen gegenüber Jemen"
 lang: "de"
-version: "2014-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20141205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20141205-de-pdf-a.pdf"
+version: "2015-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150505-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.179.8
 
-vom 5. Dezember 2014 (Stand am 5. Dezember 2014)
+vom 5. Dezember 2014 (Stand am 5. Mai 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -127,7 +127,9 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den im
 
 Anhang aufgeführten natürlichen Personen verboten.
-2 Das Bundesamt für Migration (BFM) kann Ausnahmen gewähren:
+2 Das Staatssekretariat für Migration (SEM)3 kann Ausnahmen gewähren:
+
+3
 
 2
 
@@ -141,6 +143,10 @@ b.
 in Übereinstimmung mit Paragraph 16 der Resolution 2140 (2014) und den
 Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
 
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+
 Massnahmen gegenüber Jemen. V
 
 946.231.179.8
@@ -153,7 +159,7 @@ Kontrolle und Vollzug
 1 Das SECO überwacht den Vollzug der Sperrung von Geldern und wirtschaftlichen
 
 Ressourcen nach Artikel 1.
-2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
+2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -199,18 +205,17 @@ Diese Verordnung tritt am 5. Dezember 2014 um 18.00 Uhr in Kraft.
 
 Aussenhandel
 
-Anhang3
+Anhang4
 (Art. 1 Abs. 1 und 3 Abs. 1)
 
 Natürliche Personen, gegen die sich die Finanzsanktionen und
 das Ein- und Durchreiseverbot richten, sowie Unternehmen und
 Organisationen, gegen die sich die Finanzsanktionen richten
 
-3
+4
 
 4
 
-In der AS und der SR nicht veröffentlicht. Der Inhalt des Anhangs kann beim SECO,
-Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt oder unter
-www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
-werden.
+Dieser Anhang und seine Änd. sind in der AS nicht veröffentlicht (AS 2014 4555, 2015
+1281). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
+3003 Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
