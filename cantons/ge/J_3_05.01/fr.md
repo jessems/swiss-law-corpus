@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/176771/fr"
+version: "2015-05-06"
+source: "https://www.lexfind.ch/tolv/176772/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ Chapitre I Dispositions générales
 Art. 1 Département compétent
 1 Le département de l’emploi, des affaires sociales et de la santé (25) (ci-après : département), soit pour lui le service de l’assurance-maladie (ci-après : service), est chargé de
 l’exécution de la loi.
-2 Le département (25) est compétent pour l'admission des fournisseurs de prestations et la définition de leurs mandats de prestations. (20)
+2 Le département, soit pour lui la direction générale de la santé, est compétent pour l'admission des fournisseurs de prestations et la définition de leurs mandats de prestations. (30)
 3 Le département (25), soit pour lui la direction générale de la santé, est compétent pour la délivrance de la garantie de paiement pour les traitements extra-cantonaux au sens de
 l'article 41, alinéa 3, de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 1994. (20)
 4 Sont réservées les compétences attribuées au Conseil d’Etat en vertu de l’article 3 de la loi. (20)
@@ -101,7 +101,10 @@ Assurés dont le revenu déterminant est inférieur à la limite fixée
 
 4 Sont visés par l'article 20, alinéa 3, lettre a, de la loi les assurés qui ne sont pas au bénéfice de prestations d'aide sociale et dont le revenu déterminant est inférieur aux montants
 suivants :
-Assuré seul, sans charge légale 15 000 F
+Assuré seul, sans charge légale
+
+15 000 F
+
 Couple, sans charge légale
 
 20 000 F
@@ -151,9 +154,11 @@ couple, sans charge légale
 
 c) Groupe C
 assuré seul, sans charge légale
-couple, sans charge légale
 
 38 000 F
+
+couple, sans charge légale
+
 61 000 F(29)
 
 2 Ces limites sont majorées de 6 000 F par charge légale.
@@ -174,7 +179,10 @@ assuré seul ou couple, avec une charge légale
 77 000 F
 
 c) Groupe D3
-assuré seul ou couple, avec une charge légale 82 000 F(17)
+assuré seul ou couple, avec une charge légale
+
+82 000 F(17)
+
 6 Ces limites sont majorées de 6 000 F par charge légale supplémentaire. (17)
 Art. 11(17) Montant des subsides
 1 Le montant des subsides est de :
@@ -186,7 +194,10 @@ Art. 11(17) Montant des subsides
 
 70 F par mois
 
-– Groupe C 30 F par mois(29)
+– Groupe C
+
+30 F par mois(29)
+
 2 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
 – Groupes A, B, C ou D1 :
 il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
@@ -195,9 +206,11 @@ il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
 
 – Groupe D2 :
 – Groupe D3 :
-il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, mais s'élève au minimum à :
+il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, mais s'élève au
+minimum à :
 
 75 F par mois
+
 50 F par mois(29)
 
 3 Pour les jeunes assurés majeurs visés par l'article 20, alinéa 3, lettre b, de la loi, le montant des subsides est égal à la moitié de la prime moyenne cantonale fixée par le
@@ -277,8 +290,8 @@ fixées à l'article 10B du présent règlement s'appliquent.(27)
 durant le deuxième semestre de l’année, le délai pour le dépôt d’une demande selon l’alinéa 1 court jusqu’au 30 juin de l’année suivante.(22)
 Art. 13C(26) Enfant mineur supplémentaire à charge
 1 Les assurés bénéficiaires de subsides dont le groupe familial s'agrandit en cours d'année d'un ou de plusieurs enfants mineurs à charge peuvent solliciter l'octroi de subsides par une
-demande écrite adressée au service.
 
+demande écrite adressée au service.
 2 Le subside suivant est accordé :
 a) pour les assurés bénéficiant de subsides en application de l'article 10B, alinéa 1, il correspond au subside accordé pour la réduction des primes des enfants mineurs des
 assurés des groupes A, B ou C;(29)
@@ -358,8 +371,8 @@ c) l'intéressé est dans le besoin.
 justice(21).
 
 Chapitre V(7) Dispositions finales et transitoires(11)
-Art. 19(7) Clause abrogatoire
 
+Art. 19(7) Clause abrogatoire
 Le règlement transitoire d’application de la loi fédérale sur l’assurance-maladie, du 22 novembre 1995, est abrogé.
 Art. 20(7) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1998.
@@ -459,10 +472,12 @@ Entrée en vigueur
 27.08.2014
 24.09.2014
 04.02.2015
+29.04.2015
 
 06.09.2014
 01.01.2015
 01.01.2015
+06.05.2015
 
 Modifications :
 1. n.t. : 11/2
@@ -505,3 +520,4 @@ n.t. : 10/7, 11C/1, 12 (note), 12/2, 13, 13C/3, 13D, 13E
 27. n.t. : 10/6, 11C/1, 11C/2, 12/2, 13/2, 13A/2, 13B/3, 13B/4, 13E/3
 28. n.t. : 10B/1, 11/1, 11/2, 13C/2a
 29. n.t. : 10B/1, 11/1, 11/2, 13C/2a
+30. n.t. : 1/2
