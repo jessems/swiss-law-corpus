@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20130531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20130531-fr-pdf-a.pdf"
+version: "2015-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150506-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 14 décembre 20011
 Instrument de ratification suisse déposé le 7 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 31 mai 2013)
+(Etat le 6 mai 2015)
 
 En application des art. 6 et 19, par. 2 de la Convention relative aux transports internationaux ferroviaires2, signée à Berne, le 9 mai 1980, ci-après appelée «COTIF
 1980», la cinquième Assemblée générale de l’Organisation intergouvernementale
@@ -49,8 +49,7 @@ nouveaux des transports internationaux ferroviaires,
 
 considérant que la sécurité lors du transport de marchandises dangereuses en
 trafic international ferroviaire nécessite de transformer le RID en un régime
-de droit public, dont l’application ne dépend plus de la conclusion d’un
-contrat de transport soumis aux Règles uniformes CIM,
+de droit public, dont l’application ne dépend plus de la conclusion d’un contrat de transport soumis aux Règles uniformes CIM,
 
 –
 
@@ -81,6 +80,7 @@ considérant que dans l’intérêt des transports internationaux ferroviaires, 
 importe d’actualiser les conventions et les accords internationaux multilatéraux existants dans le domaine ferroviaire et, le cas échéant, de les intégrer
 dans la Convention,
 l’Assemblée générale a décidé ce qui suit:
+
 Art. 1
 
 Nouvelle teneur de la Convention
@@ -395,8 +395,8 @@ en vertu d’accords conclus avec ces organisations.
 organisations intergouvernementales des attributions, ressources et obligations en
 vertu d’accords conclus avec ces organisations.
 § 3 L’Organisation peut, avec l’approbation du Comité administratif, prendre en
-charge des fonctions administratives ayant un lien avec ses buts et qui lui sont
-confiées par un Etat membre. Les dépenses de l’Organisation affectées à ces fonctions sont à la charge de l’Etat membre concerné.
+charge des fonctions administratives ayant un lien avec ses buts et qui lui sont confiées par un Etat membre. Les dépenses de l’Organisation affectées à ces fonctions
+sont à la charge de l’Etat membre concerné.
 Art. 5
 
 Obligations particulières des Etats membres
@@ -416,9 +416,8 @@ c)
 
 simplifier les contrôles frontaliers.
 
-§ 2 Afin de faciliter et d’améliorer le trafic international ferroviaire, les Etats membres conviennent de prêter leur concours pour rechercher la plus grande uniformité
-possible dans les règlements, standards, procédures et méthodes d’organisation
-relatifs aux véhicules ferroviaires, au personnel ferroviaire, à l’infrastruc-ture ferroviaire et aux services auxiliaires.
+§ 2 Afin de faciliter et d’améliorer le trafic international ferroviaire, les Etats
+membres conviennent de prêter leur concours pour rechercher la plus grande uniformité possible dans les règlements, standards, procédures et méthodes d’organisation relatifs aux véhicules ferroviaires, au personnel ferroviaire, à l’infrastructure ferroviaire et aux services auxiliaires.
 § 3 Les Etats membres conviennent de faciliter la conclusion d’accords entre gestionnaires d’infrastructure visant à optimiser le trafic international ferroviaire.
 Art. 6
 
@@ -455,8 +454,7 @@ trafic international ferroviaire (CUV)», formant l’Appendice D à la Conventi
 e)
 
 les «Règles uniformes concernant le contrat d’utilisation de l’infrastructure
-en trafic international ferroviaire (CUI)», formant l’Appendice E à la
-Convention;
+en trafic international ferroviaire (CUI)», formant l’Appendice E à la Convention;
 
 f)
 
@@ -844,8 +842,9 @@ contrôle la gestion du Secrétaire général;
 
 o)
 
-veille à la bonne application, par le Secrétaire général, de la Convention ainsi qu’à l’exécution, par le Secrétaire général, des décisions prises par les autres organes; à cet effet, le Comité peut prendre toutes les mesures propres à
-améliorer l’application de la Convention et des décisions précitées;
+veille à la bonne application, par le Secrétaire général, de la Convention ainsi qu’à l’exécution, par le Secrétaire général, des décisions prises par les
+autres organes; à cet effet, le Comité peut prendre toutes les mesures propres
+à améliorer l’application de la Convention et des décisions précitées;
 
 p)
 
@@ -910,7 +909,8 @@ un Etat ne peut représenter plus de deux autres Etats.
 si le nombre de voix positives est:
 a)
 
-au moins égal au tiers du nombre des Etats membres représentés lors du vote; et
+au moins égal au tiers du nombre des Etats membres représentés lors du
+vote; et
 
 b)
 
@@ -941,7 +941,9 @@ inscrits à l’ordre du jour;
 peuvent participer, avec voix consultative, aux sessions des Commissions.
 § 6 Les Commissions élisent pour chaque session ou pour une période déterminée
 un président et un ou plusieurs vice-présidents.
-§ 7 Les délibérations ont lieu dans les langues de travail. Les exposés faits en séance dans l’une des langues de travail sont traduits en substance dans les autres langues de travail, les propositions et les décisions sont traduites intégralement.
+§ 7 Les délibérations ont lieu dans les langues de travail. Les exposés faits en
+séance dans l’une des langues de travail sont traduits en substance dans les autres
+langues de travail, les propositions et les décisions sont traduites intégralement.
 § 8 Les procès-verbaux résument les délibérations. Les propositions et les décisions
 sont reproduites intégralement. En ce qui concerne les décisions, seul le texte français fait foi. Les procès-verbaux sont transmis à tous les Etats membres.
 § 9 Les Commissions peuvent créer des groupes de travail chargés de traiter des
@@ -1167,10 +1169,8 @@ b)
 
 la liste des lignes ferroviaires CIM.
 
-§ 3 Les Etats membres adressent au Secrétaire général leurs communications
-concernant l’inscription ou la radiation de lignes visées aux par. 1 et 2. Les lignes
-maritimes et de navigation intérieure visées au par. 1, dans la mesure où elles relient
-des Etats membres, ne sont inscrites qu’après accord de ces Etats; pour la radiation
+§ 3 Les Etats membres adressent au Secrétaire général leurs communications concernant l’inscription ou la radiation de lignes visées aux par. 1 et 2. Les lignes maritimes et de navigation intérieure visées au par. 1, dans la mesure où elles relient des
+Etats membres, ne sont inscrites qu’après accord de ces Etats; pour la radiation
 d’une telle ligne, la communication d’un seul de ces Etats suffit.
 § 4 Le Secrétaire général notifie l’inscription ou la radiation d’une ligne à tous les
 Etats membres.
@@ -1247,9 +1247,10 @@ sous forme d’avance de trésorerie payable en deux acomptes au plus tard jusqu
 31 octobre de chacune des deux années que couvre le budget. L’avance de trésorerie
 est fixée sur la base des contributions des deux années précédentes définitivement
 dues.
-§ 6 Lors de l’envoi aux Etats membres du rapport de gestion et du relevé des comptes, le Secrétaire général communique le montant définitif de la contribution des
-deux années civiles écoulées ainsi que le montant pour l’avance de trésorerie pour
-les deux années civiles à venir.
+§ 6 Lors de l’envoi aux Etats membres du rapport de gestion et du relevé des
+comptes, le Secrétaire général communique le montant définitif de la contribution
+des deux années civiles écoulées ainsi que le montant pour l’avance de trésorerie
+pour les deux années civiles à venir.
 § 7 Après le 31 décembre de l’année de la communication du Secrétaire général
 conformément au par. 6, les sommes dues pour les deux années civiles écoulées
 portent intérêt à raison de cinq pour cent l’an. Si, un an après cette date, un Etat
@@ -1390,7 +1391,9 @@ l’interprétation ou de l’application du Protocole sur les privilèges et im
 déterminent librement la composition du tribunal arbitral et la procédure arbitrale.
 § 2 Les autres litiges nés de l’interprétation ou de l’application de la Convention et
 des autres conventions élaborées par l’Organisation conformément à l’art. 2, par. 2,
-s’ils n’ont pas été réglés à l’amiable ou soumis à la décision des tribunaux ordinaires, peuvent, par accord entre les parties intéressées, être soumis à un tribunal arbitral. Les art. 29 à 32 s’appliquent pour la composition du tribunal arbitral et la procédure arbitrale.
+s’ils n’ont pas été réglés à l’amiable ou soumis à la décision des tribunaux ordinaires, peuvent, par accord entre les parties intéressées, être soumis à un tribunal
+arbitral. Les art. 29 à 32 s’appliquent pour la composition du tribunal arbitral et la
+procédure arbitrale.
 § 3 Chaque Etat peut, lorsqu’il adresse une demande d’adhésion à la Convention, se
 réserver le droit de ne pas appliquer tout ou partie des par. 1 et 2.
 § 4 L’Etat qui a émis une réserve en vertu du par. 3 peut y renoncer, à tout moment,
@@ -1453,9 +1456,8 @@ il instruit et juge les causes d’après les éléments fournis par les parties
 
 b)
 
-il ne peut accorder plus ou autre chose que ce qui est demandé dans les
-conclusions du demandeur, ni moins que ce que le défendeur a reconnu
-comme étant dû;
+il ne peut accorder plus ou autre chose que ce qui est demandé dans les conclusions du demandeur, ni moins que ce que le défendeur a reconnu comme
+étant dû;
 
 c)
 
@@ -1505,39 +1507,39 @@ d’étroite connexité avec une ou plusieurs dispositions des Appendices à la 
 l’Assemblée générale est également habilitée à décider de la modification de cette
 ou de ces dispositions des Appendices.
 § 4 Sous réserve des décisions de l’Assemblée générale prises selon le par. 3, première phrase, la Commission de révision décide des propositions tendant à modifier
-les
+les:
 a)
 
 art. 9 et 27, par. 2 à 10;
 
 b)
 
-Règles uniformes CIV, à l’exception des art. 1, 2, 5, 6, 16, 26 à 39, 41 à 53
-et 56 à 60;
+règles uniformes CIV, à l’exception des art. 1, 2, 5, 6, 16, 26 à 39, 41 à 53 et
+56 à 60;
 
 c)
 
-Règles uniformes CIM, à l’exception des art. 1, 5, 6, par. 1 et 2, des art. 8,
-12, 13, par. 2, des art. 14, 15, par. 2 et 3, de l’art. 19, par. 6 et 7, ainsi que
-des art. 23 à 27, 30 à 33, 36 à 41 et 44 à 48;
+règles uniformes CIM, à l’exception des art. 1, 5, 6, par. 1 et 2, des art. 8, 12,
+13, par. 2, des art. 14, 15, par. 2 et 3, de l’art. 19, par. 6 et 7, ainsi que des
+art. 23 à 27, 30 à 33, 36 à 41 et 44 à 48;
 
 d)
 
-Règles uniformes CUV, à l’exception des art. 1, 4, 5 et 7 à 12;
+règles uniformes CUV, à l’exception des art. 1, 4, 5 et 7 à 12;
 
 e)
 
-Règles uniformes CUI, à l’exception des art. 1, 2, 4, 8 à 15, 17 à 19, 21, 23 à
+règles uniformes CUI, à l’exception des art. 1, 2, 4, 8 à 15, 17 à 19, 21, 23 à
 25;
 
 f)
 
-Règles uniformes APTU, à l’exception des art. 1, 3 et 9 à 11 ainsi que des
+règles uniformes APTU, à l’exception des art. 1, 3 et 9 à 11 ainsi que des
 Annexes de ces Règles uniformes;
 
 g)
 
-Règles uniformes ATMF, à l’exception des art. 1, 3 et 9.
+règles uniformes ATMF, à l’exception des art. 1, 3 et 9.
 
 25
 
@@ -1971,8 +1973,7 @@ a)
 immunité de juridiction pour les actes, y compris leurs paroles et écrits,
 accomplis dans l’exercice de leurs fonctions et dans les limites de leurs attributions; cette immunité ne joue cependant pas en cas de dommages résultant
 d’un accident causé par un véhicule automoteur ou tout autre moyen de
-transport appartenant à un membre du personnel de l’Organisation ou
-conduit par lui ou en cas d’infraction à la réglementation de la circulation
+transport appartenant à un membre du personnel de l’Organisation ou conduit par lui ou en cas d’infraction à la réglementation de la circulation
 relative à ce moyen de transport; les membres du personnel continuent de
 bénéficier de cette immunité même après avoir cessé d’être au service de
 l’Organisation;
@@ -2147,13 +2148,14 @@ ferroviaire direct de voyageurs et de nature comparable aux présentes Règles u
 qu’il n’appliquera ces Règles uniformes qu’aux transports effectués sur une partie de
 l’infrastructure ferroviaire située sur son territoire. Cette partie de l’infrastructure
 ferroviaire doit être définie précisément et être reliée à l’infrastructure ferroviaire
-d’un Etat membre. Lorsqu’un Etat a fait la déclaration susvisée, ces Règles uniformes ne s’appliquent qu’à la condition:
+
 37
 
 0.742.403.12
 
 Chemin de fer
 
+d’un Etat membre. Lorsqu’un Etat a fait la déclaration susvisée, ces Règles uniformes ne s’appliquent qu’à la condition:
 a)
 
 que le lieu de départ ou de destination ainsi que l’itinéraire prévus dans le
@@ -2194,9 +2196,8 @@ conclu le contrat de transport en vertu de ces Règles uniformes, ou un transpor
 
 b)
 
-«transporteur substitué» désigne un transporteur, qui n’a pas conclu le
-contrat de transport avec le voyageur, mais à qui le transporteur visé à la let.
-a) a confié, en tout ou en partie, l’exécution du transport ferroviaire;
+«transporteur substitué» désigne un transporteur, qui n’a pas conclu le contrat de transport avec le voyageur, mais à qui le transporteur visé à la let. a) a
+confié, en tout ou en partie, l’exécution du transport ferroviaire;
 
 c)
 
@@ -2216,14 +2217,14 @@ Dérogations
 
 § 1 Les Etats membres peuvent conclure des accords qui prévoient des dérogations
 aux présentes Règles uniformes pour les transports effectués exclusivement entre
-deux gares situées de part et d’autre de la frontière, lorsqu’il n’y a pas d’autre gare
-entre elles.
 38
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
+deux gares situées de part et d’autre de la frontière, lorsqu’il n’y a pas d’autre gare
+entre elles.
 § 2 Pour les transports effectués entre deux Etats membres, transitant par un Etat
 non membre, les Etats concernés peuvent conclure des accords qui dérogent aux présentes Règles uniformes.
 § 3 Sous réserve d’autres dispositions de droit international public, deux ou plusieurs Etats membres peuvent fixer entre eux les conditions sous lesquelles les
@@ -2269,17 +2270,18 @@ imprimés et remplis.
 a)
 
 le transporteur ou les transporteurs;
+39
+
+0.742.403.12
+
+Chemin de fer
 
 b)
 
 l’indication que le transport est soumis, nonobstant toute clause contraire,
 aux présentes Règles uniformes; cela peut se faire par le sigle CIV;
-39
 
-0.742.403.12
 c)
-
-Chemin de fer
 
 toute autre indication nécessaire pour prouver la conclusion et le contenu du
 contrat de transport et permettant au voyageur de faire valoir les droits résultant de ce contrat.
@@ -2331,20 +2333,20 @@ incommodent de manière intolérable les autres voyageurs;
 
 et que ces personnes n’ont droit au remboursement ni du prix de transport ni du prix
 qu’elles ont payé pour le transport de leurs bagages.
-Art. 10
-
-Accomplissement des formalités administratives
-
-Le voyageur doit se conformer aux formalités exigées par les douanes ou par
-d’autres autorités administratives.
 
 40
 
 Mod. de la COTIF. Prot. 1999
 
-Art. 11
+Art. 10
 
 0.742.403.12
+
+Accomplissement des formalités administratives
+
+Le voyageur doit se conformer aux formalités exigées par les douanes ou par
+d’autres autorités administratives.
+Art. 11
 
 Suppression et retard d’un train. Correspondance manquée
 
@@ -3138,10 +3140,8 @@ transport.
 § 2 Les autres réclamations relatives au contrat de transport doivent être adressées
 par écrit au transporteur désigné à l’art. 56, par. 2 et 3.
 § 3 Les pièces que l’ayant droit juge utile de joindre à la réclamation doivent être
-présentées soit en originaux, soit en copies, le cas échéant, dûment certifiées
-conformes si le transporteur le demande. Lors du règlement de la réclamation, le
-transporteur peut exiger la restitution du titre de transport, du bulletin de bagages et
-du bulletin de transport.
+présentées soit en originaux, soit en copies, le cas échéant, dûment certifiées conformes si le transporteur le demande. Lors du règlement de la réclamation, le transporteur peut exiger la restitution du titre de transport, du bulletin de bagages et du
+bulletin de transport.
 Art. 56
 
 Transporteurs qui peuvent être actionnés
@@ -3416,8 +3416,7 @@ marchandise et le lieu prévu pour la livraison sont situés dans deux Etats mem
 différents. Il en est ainsi quels que soient le siège et la nationalité des parties au
 contrat de transport.
 § 2 Les présentes Règles uniformes s’appliquent également aux contrats de transport ferroviaire de marchandises à titre onéreux, lorsque le lieu de la prise en charge
-de la marchandise et le lieu prévu pour la livraison sont situés dans deux Etats différents dont l’un au moins est un Etat membre et lorsque les parties au contrat
-conviennent que le contrat est soumis à ces Règles uniformes.
+de la marchandise et le lieu prévu pour la livraison sont situés dans deux Etats différents dont l’un au moins est un Etat membre et lorsque les parties au contrat conviennent que le contrat est soumis à ces Règles uniformes.
 § 3 Lorsqu’un transport international faisant l’objet d’un contrat unique inclut, en
 complément au transport transfrontalier ferroviaire, un transport par route ou par
 voie de navigation intérieure en trafic intérieur d’un Etat membre, les présentes
@@ -3431,8 +3430,7 @@ la Convention.
 entre gares situées sur le territoire d’Etats limitrophes, lorsque l’infrastructure de ces
 gares est gérée par un ou plusieurs gestionnaires d’infrastructure relevant d’un seul
 et même de ces Etats.
-§ 6 Chaque Etat, Partie à une convention concernant le transport international
-ferroviaire direct de marchandises et de nature comparable aux présentes Règles
+
 8
 
 60
@@ -3444,6 +3442,8 @@ Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
+§ 6 Chaque Etat, Partie à une convention concernant le transport international
+ferroviaire direct de marchandises et de nature comparable aux présentes Règles
 uniformes, peut, lorsqu’il adresse une demande d’adhésion à la Convention, déclarer
 qu’il n’appliquera ces Règles uniformes qu’aux transports effectués sur une partie de
 l’infrastructure ferroviaire située sur son territoire. Cette partie de l’infrastructure
@@ -3485,9 +3485,8 @@ conclu le contrat de transport en vertu de ces Règles uniformes, ou un transpor
 
 b)
 
-«transporteur substitué» désigne un transporteur, qui n’a pas conclu le
-contrat de transport avec l’expéditeur, mais à qui le transporteur visé à la
-let. a) a confié, en tout ou en partie, l’exécution du transport ferroviaire;
+«transporteur substitué» désigne un transporteur, qui n’a pas conclu le contrat de transport avec l’expéditeur, mais à qui le transporteur visé à la let. a)
+a confié, en tout ou en partie, l’exécution du transport ferroviaire;
 
 c)
 
@@ -3498,8 +3497,7 @@ transport, partie intégrante de celui-ci;
 
 d)
 
-«unité de transport intermodal» désigne les conteneurs, caisses mobiles,
-semi-remorques ou autres unités de chargement similaires utilisées en transport intermodal.
+«unité de transport intermodal» désigne les conteneurs, caisses mobiles, semi-remorques ou autres unités de chargement similaires utilisées en transport intermodal.
 
 61
 
@@ -3525,9 +3523,9 @@ Art. 5
 Droit contraignant
 
 Sauf clause contraire dans les présentes Règles uniformes, est nulle et de nul effet
-toute stipulation qui, directement ou indirectement, dérogerait à ces Règles uniformes. La nullité de telles stipulations n’entraîne pas la nullité des autres dispositions
-du contrat de transport. Nonobstant cela, un transporteur peut assumer une responsabilité et des obligations plus lourdes que celles qui sont prévues par les présentes
-Règles uniformes.
+toute stipulation qui, directement ou indirectement, dérogerait à ces Règles uniformes. La nullité de telles stipulations n’entraîne pas la nullité des autres dispositions du contrat de transport. Nonobstant cela, un transporteur peut assumer une
+responsabilité et des obligations plus lourdes que celles qui sont prévues par les
+présentes Règles uniformes.
 
 Titre II
 Conclusion et exécution du contrat de transport
@@ -3547,9 +3545,7 @@ autre mode approprié.
 appropriée la prise en charge de la marchandise et doit remettre le duplicata à
 l’expéditeur.
 § 5 La lettre de voiture n’a pas la valeur d’un connaissement.
-§ 6 Une lettre de voiture doit être établie pour chaque envoi. Sauf convention
-contraire entre l’expéditeur et le transporteur, une même lettre de voiture ne peut
-concerner que le chargement d’un seul wagon.
+§ 6 Une lettre de voiture doit être établie pour chaque envoi. Sauf convention contraire entre l’expéditeur et le transporteur, une même lettre de voiture ne peut concerner que le chargement d’un seul wagon.
 62
 
 Mod. de la COTIF. Prot. 1999
@@ -3629,20 +3625,18 @@ ou d’autres caractéristiques nécessaires à leur identification;
 
 m) la masse brute de la marchandise ou la quantité de la marchandise exprimée
 sous d’autres formes;
+n)
 
+une énumération détaillée des documents requis par les douanes ou d’autres
+autorités administratives, joints à la lettre de voiture ou tenus à la disposition
 63
 
 0.742.403.12
 
 Chemin de fer
 
-n)
-
-une énumération détaillée des documents requis par les douanes ou d’autres
-autorités administratives, joints à la lettre de voiture ou tenus à la disposition
 du transporteur auprès d’une autorité dûment désignée ou auprès d’un
 organe désigné dans le contrat;
-
 o)
 
 les frais afférents au transport (prix de transport, frais accessoires, droits de
@@ -3700,7 +3694,8 @@ Responsabilité pour les inscriptions portées sur la lettre de voiture
 du fait:
 a)
 
-d’inscriptions par l’expéditeur, sur la lettre de voiture, de mentions irrégulières, inexactes, incomplètes ou portées ailleurs qu’à la place réservée à chacune d’elles; ou
+d’inscriptions par l’expéditeur, sur la lettre de voiture, de mentions irrégulières, inexactes, incomplètes ou portées ailleurs qu’à la place réservée à
+chacune d’elles; ou
 
 b)
 
@@ -3709,17 +3704,17 @@ de l’omission par l’expéditeur d’inscriptions prescrites par le RID.
 § 2 Si, à la demande de l’expéditeur, le transporteur inscrit des mentions sur la lettre
 de voiture, il est considéré, jusqu’à preuve du contraire, comme agissant pour le
 compte de l’expéditeur.
+§ 3 Si la lettre de voiture ne contient pas l’indication prévue à l’art. 7, par. 1, let. p),
+le transporteur est responsable de tous les frais et dommages subis par l’ayant droit
+en raison de cette omission.
 
 64
 
 Mod. de la COTIF. Prot. 1999
 
-0.742.403.12
-
-§ 3 Si la lettre de voiture ne contient pas l’indication prévue à l’art. 7, par. 1, let. p),
-le transporteur est responsable de tous les frais et dommages subis par l’ayant droit
-en raison de cette omission.
 Art. 9
+
+0.742.403.12
 
 Marchandises dangereuses
 
@@ -3762,27 +3757,29 @@ leurs marques et leurs numéros ainsi que la masse brute ou la quantité autreme
 indiquée. Le transporteur n’est obligé de procéder à la vérification que s’il a les
 moyens appropriés pour le faire. Le transporteur peut réclamer le paiement des frais
 de vérification. Le résultat des vérifications est consigné sur la lettre de voiture.
-
-65
-
-0.742.403.12
 Art. 12
-
-Chemin de fer
 
 Force probante de la lettre de voiture
 
 § 1 La lettre de voiture fait foi, jusqu’à preuve du contraire, de la conclusion et des
 conditions du contrat de transport et de la prise en charge de la marchandise par le
 transporteur.
+
+65
+
+0.742.403.12
+
+Chemin de fer
+
 § 2 Lorsque le transporteur a effectué le chargement, la lettre de voiture fait foi,
 jusqu’à preuve du contraire, de l’état de la marchandise et de son emballage indiqué
 sur la lettre de voiture, ou à défaut de telles indications, du bon état apparent au
 moment de la prise en charge par le transporteur et de l’exactitude des énonciations
 de la lettre de voiture concernant le nombre de colis, leurs marques et leurs numéros
 ainsi que la masse brute ou la quantité autrement indiquée.
-§ 3 Lorsque l’expéditeur a effectué le chargement, la lettre de voiture fait foi, jusqu’à preuve du contraire, de l’état de la marchandise et de son emballage indiqué sur
-la lettre de voiture ou à défaut de telles indications du bon état apparent et de
+§ 3 Lorsque l’expéditeur a effectué le chargement, la lettre de voiture fait foi,
+jusqu’à preuve du contraire, de l’état de la marchandise et de son emballage indiqué
+sur la lettre de voiture ou à défaut de telles indications du bon état apparent et de
 l’exactitude des mentions énoncées au par. 2 uniquement dans le cas où le transporteur les a vérifiées et a inscrit le résultat concordant de sa vérification sur la lettre de
 voiture.
 § 4 Cependant, la lettre de voiture ne fait pas foi dans le cas où elle comporte une
@@ -3813,6 +3810,9 @@ Accomplissement des formalités administratives
 § 1 En vue de l’accomplissement des formalités, exigées par les douanes ou par
 d’autres autorités administratives, avant la livraison de la marchandise, l’expéditeur
 doit joindre à la lettre de voiture ou mettre à la disposition du transporteur les documents nécessaires et lui fournir tous les renseignements voulus.
+§ 2 Le transporteur n’est pas tenu d’examiner si ces documents et renseignements
+sont exacts ou suffisants. L’expéditeur est responsable envers le transporteur de tous
+les dommages qui pourraient résulter de l’absence, de l’insuffisance ou de l’irrégularité de ces documents et renseignements, sauf en cas de faute du transporteur.
 
 66
 
@@ -3820,9 +3820,6 @@ Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
-§ 2 Le transporteur n’est pas tenu d’examiner si ces documents et renseignements
-sont exacts ou suffisants. L’expéditeur est responsable envers le transporteur de tous
-les dommages qui pourraient résulter de l’absence, de l’insuffisance ou de l’irrégularité de ces documents et renseignements, sauf en cas de faute du transporteur.
 § 3 Le transporteur est responsable des conséquences de la perte ou de l’utilisation
 irrégulière des documents mentionnés sur la lettre de voiture et qui accompagnent
 celle-ci ou qui lui ont été confiés, à moins que la perte ou le dommage occasionné
@@ -3861,17 +3858,17 @@ fait connaître à l’expéditeur les mesures prises.
 § 6 Si l’expéditeur a pris en charge le paiement des droits de douane, le transporteur
 peut accomplir les formalités douanières à son choix, soit en cours de route, soit au
 lieu de destination.
-§ 7 Toutefois, le transporteur peut procéder conformément au par. 5 si le destinataire n’a pas retiré la lettre de voiture dans le délai prévu par les prescriptions en vigueur au lieu de destination.
+§ 7 Toutefois, le transporteur peut procéder conformément au par. 5 si le destinataire n’a pas retiré la lettre de voiture dans le délai prévu par les prescriptions en
+vigueur au lieu de destination.
+§ 8 L’expéditeur doit se conformer aux prescriptions des douanes ou d’autres autorités administratives au sujet de l’emballage et du bâchage des marchandises. Si
+l’expéditeur n’a pas emballé ou bâché les marchandises conformément à ces prescriptions, le transporteur peut y pourvoir; les frais en résultant grèvent la marchandise.
 
 67
 
 0.742.403.12
+Art. 16
 
 Chemin de fer
-
-§ 8 L’expéditeur doit se conformer aux prescriptions des douanes ou d’autres autorités administratives au sujet de l’emballage et du bâchage des marchandises. Si
-l’expéditeur n’a pas emballé ou bâché les marchandises conformément à ces prescriptions, le transporteur peut y pourvoir; les frais en résultant grèvent la marchandise.
-Art. 16
 
 Délais de livraison
 
@@ -3922,13 +3919,6 @@ Livraison
 § 1 Le transporteur doit remettre la lettre de voiture et livrer la marchandise au
 destinataire, au lieu de livraison prévu, contre décharge et paiement des créances
 résultant du contrat de transport.
-
-68
-
-Mod. de la COTIF. Prot. 1999
-
-0.742.403.12
-
 § 2 Sont assimilés à la livraison au destinataire, lorsqu’ils sont effectués conformément aux prescriptions en vigueur au lieu de livraison:
 a)
 
@@ -3943,6 +3933,12 @@ commissionnaire-expéditeur ou dans un entrepôt public.
 
 § 3 Après l’arrivée de la marchandise au lieu de livraison, le destinataire peut
 demander au transporteur de lui remettre la lettre de voiture et de lui livrer la marchandise. Si la perte de la marchandise est constatée ou si la marchandise n’est pas
+68
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 arrivée à l’expiration du délai prévu à l’art. 29, par. 1, le destinataire peut faire valoir
 en son propre nom, à l’encontre du transporteur, les droits qui résultent pour lui du
 contrat de transport.
@@ -3969,7 +3965,8 @@ d’ajourner la livraison de la marchandise;
 
 c)
 
-de livrer la marchandise à un destinataire différent de celui inscrit sur la lettre de voiture;
+de livrer la marchandise à un destinataire différent de celui inscrit sur la
+lettre de voiture;
 
 d)
 
@@ -3995,11 +3992,6 @@ d)
 est autorisé, conformément au par. 3, à donner des ordres; à partir de ce
 moment, le transporteur doit se conformer aux ordres et aux instructions du
 destinataire.
-69
-
-0.742.403.12
-
-Chemin de fer
 
 § 3 Le droit de modifier le contrat de transport appartient au destinataire dès
 l’établissement de la lettre de voiture, sauf mention contraire inscrite sur cette lettre
@@ -4017,7 +4009,12 @@ c)
 
 a fait valoir ses droits conformément à l’art. 17, par. 3;
 
+69
+
+0.742.403.12
 d)
+
+Chemin de fer
 
 a prescrit conformément au par. 5 de livrer la marchandise à un tiers et lorsque celui-ci a fait valoir ses droits conformément à l’art. 17, par. 3.
 
@@ -4047,14 +4044,7 @@ l’éventuelle indemnité n’excède pas celle prévue en cas de perte de la m
 l’expéditeur sans exiger la présentation du duplicata de la lettre de voiture, est responsable du dommage en résultant envers le destinataire si le duplicata de la lettre
 de voiture a été transmis à ce dernier. Toutefois, l’éventuelle indemnité n’excède pas
 celle prévue en cas de perte de la marchandise.
-
-70
-
-Mod. de la COTIF. Prot. 1999
-
 Art. 20
-
-0.742.403.12
 
 Empêchements au transport
 
@@ -4067,7 +4057,14 @@ instructions à celui qui a le droit de disposer de la marchandise. Si le transp
 peut obtenir des instructions en temps utile, il doit prendre les mesures qui lui
 paraissent les plus favorables aux intérêts de celui qui a le droit de disposer de la
 marchandise.
+
+70
+
+Mod. de la COTIF. Prot. 1999
+
 Art. 21
+
+0.742.403.12
 
 Empêchements à la livraison
 
@@ -4106,13 +4103,6 @@ demandé des instructions;
 
 à moins que ces frais ne soient la conséquence de sa faute. Il peut notamment percevoir le prix de transport applicable par l’itinéraire emprunté et dispose des délais
 correspondants à ce dernier.
-
-71
-
-0.742.403.12
-
-Chemin de fer
-
 § 2 Dans les cas visés à l’art. 20, par. 2 et à l’art. 21, par. 1, le transporteur peut
 décharger immédiatement la marchandise aux frais de l’ayant droit. Après ce
 déchargement, le transport est réputé terminé. Le transporteur assume alors la garde
@@ -4126,6 +4116,13 @@ vente lorsque, dans un délai raisonnable, il n’a pas reçu de l’ayant droit
 § 4 Si la marchandise a été vendue, le produit de la vente, déduction faite des frais
 grevant la marchandise, doit être mis à la disposition de l’ayant droit. Si le produit
 est inférieur à ces frais, l’expéditeur doit payer la différence.
+
+71
+
+0.742.403.12
+
+Chemin de fer
+
 § 5 La façon de procéder en cas de vente est déterminée par les lois et les prescriptions en vigueur au lieu où se trouve la marchandise, ou par les usages de ce lieu.
 § 6 Si, en cas d’empêchement au transport ou à la livraison, l’expéditeur ne donne
 pas d’instructions en temps utile et si l’empêchement au transport ou à la livraison
@@ -4144,18 +4141,15 @@ la marchandise jusqu’à la livraison, ainsi que du dommage résultant du dépa
 du délai de livraison, quelle que soit l’infrastructure ferroviaire utilisée.
 § 2 Le transporteur est déchargé de cette responsabilité dans la mesure où la perte,
 l’avarie ou le dépassement du délai de livraison a eu pour cause une faute de l’ayant
-droit, un ordre de celui-ci ne résultant pas d’une faute du transporteur, un vice propre de la marchandise (détérioration intérieure, déchet de route, etc.) ou des circonstances que le transporteur ne pouvait pas éviter et aux conséquences desquelles il ne
-pouvait pas obvier.
-
-72
-
-Mod. de la COTIF. Prot. 1999
-
-0.742.403.12
-
+droit, un ordre de celui-ci ne résultant pas d’une faute du transporteur, un vice
+propre de la marchandise (détérioration intérieure, déchet de route, etc.) ou des
+circonstances que le transporteur ne pouvait pas éviter et aux conséquences desquelles il ne pouvait pas obvier.
 § 3 Le transporteur est déchargé de cette responsabilité dans la mesure où la perte
 ou l’avarie résulte des risques particuliers inhérents à un ou plusieurs des faits
 ci-après:
+
+72
+
 a)
 
 transport effectué en wagon découvert en vertu des Conditions générales de
@@ -4182,6 +4176,10 @@ d)
 nature de certaines marchandises exposées, par des causes inhérentes à
 celle-ci même, à la perte totale ou partielle ou à l’avarie notamment par bris,
 rouille, détérioration intérieure et spontanée, dessiccation, déperdition;
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
 
 e)
 
@@ -4211,13 +4209,7 @@ de sa faute.
 § 2 Le transporteur ne répond pas du dommage résultant de la perte des accessoires
 qui ne sont pas inscrits sur les deux côtés du véhicule ou non mentionnés sur
 l’inventaire qui l’accompagne.
-
-73
-
-0.742.403.12
 Art. 25
-
-Chemin de fer
 
 Charge de la preuve
 
@@ -4243,6 +4235,13 @@ Transporteur substitué
 
 § 1 Lorsque le transporteur a confié, en tout ou en partie, l’exécution du transport à
 un transporteur substitué, que ce soit ou non dans l’exercice d’une faculté qui lui est
+
+73
+
+0.742.403.12
+
+Chemin de fer
+
 reconnue dans le contrat de transport, le transporteur n’en demeure pas moins responsable de la totalité du transport.
 § 2 Toutes les dispositions des présentes Règles uniformes régissant la responsabilité du transporteur s’appliquent également à la responsabilité du transporteur substitué pour le transport effectué par ses soins. Les art. 36 et 41 s’appliquent lorsqu’une
 action est intentée contre les agents et toutes autres personnes au service desquelles
@@ -4258,13 +4257,6 @@ responsables, leur responsabilité est solidaire.
 ainsi que leurs agents et les autres personnes au service desquelles ils recourent pour
 l’exécution du transport, n’excède pas les limites prévues aux présentes Règles
 uniformes.
-
-74
-
-Mod. de la COTIF. Prot. 1999
-
-0.742.403.12
-
 § 6 Le présent article ne porte pas atteinte aux droits de recours pouvant exister
 entre le transporteur et le transporteur substitué.
 Art. 28
@@ -4288,6 +4280,12 @@ Art. 29
 Présomption de perte de la marchandise
 
 § 1 L’ayant droit peut, sans avoir à fournir d’autres preuves, considérer la marchandise comme perdue quand elle n’a pas été livrée au destinataire ou tenue à sa disposition dans les 30 jours qui suivent l’expiration des délais de livraison.
+74
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 § 2 L’ayant droit, en recevant le paiement de l’indemnité pour la marchandise
 perdue, peut demander par écrit à être avisé sans délai dans le cas où la marchandise
 est retrouvée au cours de l’année qui suit le paiement de l’indemnité. Le transporteur
@@ -4301,13 +4299,7 @@ art. 33 et 35.
 § 4 A défaut soit de la demande visée au par. 2, soit d’instructions données dans le
 délai prévu au par. 3, ou encore si la marchandise est retrouvée plus d’un an après le
 paiement de l’indemnité, le transporteur en dispose conformément aux lois et prescriptions en vigueur au lieu où se trouve la marchandise.
-
-75
-
-0.742.403.12
 Art. 30
-
-Chemin de fer
 
 Indemnité en cas de perte
 
@@ -4344,6 +4336,11 @@ l’état humide;
 b)
 
 1 % de la masse pour les marchandises sèches.
+75
+
+0.742.403.12
+
+Chemin de fer
 
 § 2 La restriction de responsabilité prévue au par. 1 ne peut être invoquée s’il est
 prouvé, étant donné les circonstances de fait, que la perte ne résulte pas des causes
@@ -4354,14 +4351,7 @@ séparément sur la lettre de voiture ou peut être constatée d’une autre man
 § 4 En cas de perte totale de la marchandise ou en cas de perte de colis, il n’est fait
 aucune déduction résultant du déchet de route pour le calcul de l’indemnité.
 § 5 Cet article ne déroge pas aux art. 23 et 25.
-
-76
-
-Mod. de la COTIF. Prot. 1999
-
 Art. 32
-
-0.742.403.12
 
 Indemnité en cas d’avarie
 
@@ -4401,6 +4391,13 @@ n’excède pas le quadruple du prix de transport de la partie non perdue de l�
 § 4 En cas d’avarie de la marchandise ne résultant pas du dépassement du délai de
 livraison, l’indemnité prévue au par. 1 se cumule, s’il y a lieu, avec celle prévue à
 l’art. 32.
+
+76
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 § 5 En aucun cas, le cumul de l’indemnité prévue au par. 1 avec celles prévues aux
 art. 30 et 32 ne donne lieu au paiement d’une indemnité excédant celle qui serait due
 en cas de perte totale de la marchandise.
@@ -4409,13 +4406,7 @@ convention, celle-ci peut prévoir d’autres modalités d’indemnisation que c
 prévues au par. 1. Si, dans ce cas, les délais de livraison prévus à l’art. 16, par. 2 à 4
 sont dépassés, l’ayant droit peut demander soit l’indemnité prévue par la convention
 précitée, soit celle prévue aux par. 1 à 5.
-
-77
-
-0.742.403.12
 Art. 34
-
-Chemin de fer
 
 Dédommagement en cas de déclaration de valeur
 
@@ -4455,7 +4446,13 @@ réclamation, du jour de la demande en justice.
 est fixé, les pièces justificatives nécessaires pour la liquidation définitive de la
 réclamation, les intérêts ne courent pas entre l’expiration du délai fixé et la remise
 effective de ces pièces.
+
+77
+
+0.742.403.12
 Art. 38
+
+Chemin de fer
 
 Responsabilité en trafic fer-mer
 
@@ -4464,9 +4461,6 @@ par. 1 de la Convention, chaque Etat membre peut, en demandant que la mention
 utile soit portée sur la liste des lignes soumises aux présentes Règles uniformes,
 ajouter l’ensemble des causes d’exonération ci-après mentionnées à celles prévues à
 l’art. 23:
-
-78
-
 a)
 
 incendie, à condition que le transporteur fasse la preuve qu’il n’a pas été
@@ -4477,14 +4471,11 @@ b)
 
 sauvetage ou tentative de sauvetage de vies ou de biens en mer;
 
-Mod. de la COTIF. Prot. 1999
-
-0.742.403.12
-
 c)
 
 chargement de la marchandise sur le pont du navire, à condition qu’elle ait
-été chargée sur le pont avec le consentement de l’expéditeur donné sur la lettre de voiture et qu’elle ne soit pas sur wagon;
+été chargée sur le pont avec le consentement de l’expéditeur donné sur la
+lettre de voiture et qu’elle ne soit pas sur wagon;
 
 d)
 
@@ -4498,12 +4489,13 @@ du navire jusqu’à son déchargement du navire.
 reste néanmoins responsable si l’ayant droit fait la preuve que la perte, l’avarie ou le
 dépassement du délai de livraison est dû à une faute du transporteur, du capitaine,
 des marins, du pilote ou des préposés du transporteur.
-§ 4 Lorsqu’un même parcours maritime est desservi par plusieurs entreprises inscrites sur la liste des lignes conformément à l’art. 24, par. 1 de la Convention, le régime
-de responsabilité applicable à ce parcours doit être le même pour toutes ces entreprises. En outre, lorsque ces entreprises ont été inscrites sur la liste à la demande de
-plusieurs Etats membres l’adoption de ce régime doit au préalable faire l’objet d’un
-accord entre ces Etats.
+§ 4 Lorsqu’un même parcours maritime est desservi par plusieurs entreprises inscrites sur la liste des lignes conformément à l’art. 24, par. 1 de la Convention, le
+régime de responsabilité applicable à ce parcours doit être le même pour toutes ces
+entreprises. En outre, lorsque ces entreprises ont été inscrites sur la liste à la demande de plusieurs Etats membres l’adoption de ce régime doit au préalable faire
+l’objet d’un accord entre ces Etats.
 § 5 Les mesures prises en conformité des par. 1 et 4 sont communiquées au Secrétaire général. Elles entrent en vigueur, au plus tôt, à l’expiration d’un délai de 30
-jours à partir du jour auquel le Secrétaire général les notifie aux autres Etats membres. Les envois en cours de route ne sont pas affectés par lesdites mesures.
+jours à partir du jour auquel le Secrétaire général les notifie aux autres Etats
+membres. Les envois en cours de route ne sont pas affectés par lesdites mesures.
 Art. 39
 
 Responsabilité en cas d’accident nucléaire
@@ -4512,7 +4504,14 @@ Le transporteur est déchargé de la responsabilité qui lui incombe en vertu de
 qu’en application des lois et prescriptions d’un Etat réglant la responsabilité dans le
 domaine de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre
 personne qui lui est substituée est responsable de ce dommage.
+
+78
+
+Mod. de la COTIF. Prot. 1999
+
 Art. 40
+
+0.742.403.12
 
 Personnes dont répond le transporteur
 
@@ -4527,11 +4526,6 @@ Autres actions
 § 1 Dans tous les cas où les présentes Règles uniformes s’appliquent, toute action
 en responsabilité, à quelque titre que ce soit, ne peut être exercée contre le transporteur que dans les conditions et limitations de ces Règles uniformes.
 § 2 Il en est de même pour toute action exercée contre les agents et les autres personnes dont le transporteur répond en vertu de l’art. 40.
-79
-
-0.742.403.12
-
-Chemin de fer
 
 Titre IV
 Exercice des droits
@@ -4564,6 +4558,12 @@ lettre de voiture. A défaut, il doit produire l’autorisation du destinataire 
 la preuve que celui-ci a refusé la marchandise.
 § 4 Le destinataire, pour présenter la réclamation, doit produire la lettre de voiture si
 elle lui a été remise.
+79
+
+0.742.403.12
+
+Chemin de fer
+
 § 5 La lettre de voiture, le duplicata et les autres pièces que l’ayant droit juge utile
 de joindre à la réclamation doivent être présentés soit en originaux, soit en copies, le
 cas échéant, dûment certifiées conformes si le transporteur le demande.
@@ -4578,21 +4578,13 @@ Personnes qui peuvent actionner le transporteur
 transport appartiennent:
 a)
 
-80
-
 à l’expéditeur jusqu’au moment où le destinataire a:
 1. retiré la lettre de voiture,
 2. accepté la marchandise, ou
-
-Mod. de la COTIF. Prot. 1999
-
-3.
-b)
-
-0.742.403.12
-
-fait valoir les droits qui lui appartiennent en vertu de l’art. 17, par. 3 ou
+3. fait valoir les droits qui lui appartiennent en vertu de l’art. 17, par. 3 ou
 de l’art. 18, par. 3;
+
+b)
 
 au destinataire à partir du moment où il a:
 1. retiré la lettre de voiture,
@@ -4622,6 +4614,12 @@ ou contre celui qui exécutait la partie du transport au cours de laquelle s’e
 le fait générateur de l’action.
 § 2 Lorsque, dans le cas de transports exécutés par des transporteurs subséquents, le
 transporteur devant livrer la marchandise est inscrit avec son consentement sur la
+80
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 lettre de voiture, celui-ci peut être actionné conformément au par. 1, même s’il n’a
 reçu ni la marchandise, ni la lettre de voiture.
 § 3 L’action judiciaire en restitution d’une somme payée en vertu du contrat de
@@ -4635,13 +4633,6 @@ comme exception dans l’instance relative à une demande principale fondée sur
 même contrat de transport.
 § 6 Dans la mesure où les présentes Règles uniformes s’appliquent au transporteur
 substitué, celui-ci peut également être actionné.
-
-81
-
-0.742.403.12
-
-Chemin de fer
-
 § 7 Si le demandeur a le choix entre plusieurs transporteurs, son droit d’option
 s’éteint dès que l’action judiciaire est intentée contre l’un d’eux; cela vaut également
 si le demandeur a le choix entre un ou plusieurs transporteurs et un transporteur
@@ -4677,15 +4668,21 @@ Extinction de l’action
 transporteur, née du contrat de transport, en cas de perte partielle, d’avarie ou de
 dépassement du délai de livraison.
 § 2 Toutefois, l’action n’est pas éteinte:
-
-82
-
 a)
 
 en cas de perte partielle ou d’avarie, si:
-1. la perte ou l’avarie a été constatée conformément à l’art. 42 avant
+
+81
+
+0.742.403.12
+1.
+2.
+
+Chemin de fer
+
+la perte ou l’avarie a été constatée conformément à l’art. 42 avant
 l’acceptation de la marchandise par l’ayant droit,
-2. la constatation qui aurait dû être faite conformément à l’art. 42 n’a été
+la constatation qui aurait dû être faite conformément à l’art. 42 n’a été
 omise que par la faute du transporteur;
 
 b)
@@ -4703,11 +4700,7 @@ en cas de dépassement du délai de livraison, si l’ayant droit a, dans les
 60 jours, fait valoir ses droits auprès de l’un des transporteurs visés à
 l’art. 45, par. 1;
 
-Mod. de la COTIF. Prot. 1999
-
 d)
-
-0.742.403.12
 
 si l’ayant droit prouve que le dommage résulte d’un acte ou d’une omission
 commis soit avec l’intention de provoquer un tel dommage, soit témérairement et avec conscience qu’un tel dommage en résultera probablement.
@@ -4755,6 +4748,13 @@ dans tous les autres cas: du jour où le droit peut être exercé.
 
 Le jour indiqué comme point de départ de la prescription n’est jamais compris dans
 le délai.
+
+82
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 § 3 La prescription est suspendue par une réclamation écrite conformément à
 l’art. 43, jusqu’au jour où le transporteur rejette la réclamation par écrit et restitue
 les pièces qui y sont jointes. En cas d’acceptation partielle de la réclamation, la
@@ -4766,12 +4766,6 @@ ayant le même objet ne suspendent pas la prescription.
 reconventionnelle ou d’une exception.
 § 5 Par ailleurs, la suspension et l’interruption de la prescription sont réglées par le
 droit national.
-
-83
-
-0.742.403.12
-
-Chemin de fer
 
 Titre V
 Rapports des transporteurs entre eux
@@ -4810,7 +4804,13 @@ transport qui revient à chacun des transporteurs.
 non payée par lui est répartie entre tous les autres transporteurs ayant participé au
 transport, proportionnellement à la part du prix de transport qui revient à chacun
 d’eux.
+
+83
+
+0.742.403.12
 Art. 51
+
+Chemin de fer
 
 Procédure de recours
 
@@ -4825,13 +4825,6 @@ même instance contre tous les transporteurs avec lesquels il n’a pas transig�
 peine de perdre son recours contre ceux qu’il n’aurait pas assignés.
 § 3 Le juge doit statuer par un seul et même jugement sur tous les recours dont il est
 saisi.
-
-84
-
-Mod. de la COTIF. Prot. 1999
-
-0.742.403.12
-
 § 4 Le transporteur qui désire faire valoir son droit de recours peut saisir les juridictions de l’Etat sur le territoire duquel un des transporteurs participant au transport a
 son siège principal ou la succursale ou l’agence qui a conclu le contrat de transport.
 § 5 Lorsque l’action doit être intentée contre plusieurs transporteurs, le transporteur
@@ -4846,11 +4839,11 @@ Conventions au sujet des recours
 Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux
 art. 49 et 50.
 
-85
+84
 
 0.742.403.12
 
-Chemin de fer
+Mod. de la COTIF. Prot. 1999
 
 Appendice C à la Convention9
 
@@ -4898,16 +4891,15 @@ Chaque Etat partie au RID conserve le droit de réglementer ou d’interdire le 
 autres que la sécurité durant le transport.
 9
 
-86
+Nouvelle teneur selon les D de la Commission d’experts du RID des 20 nov. 2009 et
+20 mai 2010, en vigueur depuis le 1er janv. 2011 (RO 2011 2345).
 
-Nouvelle teneur selon les D de la Commission d’experts du RID des 20 nov. 2009 et 20
-mai 2010, en vigueur depuis le 1er janv. 2011 (RO 2011 2345).
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 4
+85
 
 0.742.403.12
+Art. 4
+
+Chemin de fer
 
 Autres prescriptions
 
@@ -4944,16 +4936,16 @@ du 3 juin 1999 portant modification à la Convention relative aux transports int
 
 10
 
+86
+
 L’Annexe et ses modifications ne sont publiés ni dans le RO ni dans le RS.
 Des tirés à part du RID incluant l’Annexe sont disponibles sur le site de l’Organisation
 intergouvernementale pour les transports internationaux ferroviaires (OTIF):
 www.otif.org/
 
-87
-
 0.742.403.12
 
-Chemin de fer
+Mod. de la COTIF. Prot. 1999
 
 Appendice D à la Convention
 
@@ -4966,8 +4958,7 @@ Art. 1
 
 Champ d’application
 
-Les présentes Règles uniformes s’appliquent aux contrats bi- ou multilatéraux
-concernant l’utilisation de véhicules ferroviaires en tant que moyen de transport pour
+Les présentes Règles uniformes s’appliquent aux contrats bi- ou multilatéraux concernant l’utilisation de véhicules ferroviaires en tant que moyen de transport pour
 effectuer des transports selon les Règles uniformes CIV et selon les Règles uniformes CIM.
 Art. 2
 
@@ -5004,9 +4995,6 @@ Signes et inscriptions sur les véhicules
 § 1 Nonobstant les prescriptions relatives à l’admission technique des véhicules à la
 circulation en trafic international, celui qui, en vertu d’un contrat visé à l’art. 1,
 confie un véhicule doit s’assurer que sont inscrits sur le véhicule:
-
-88
-
 a)
 
 l’indication du détenteur;
@@ -5023,10 +5011,11 @@ le cas échéant, l’indication de la gare d’attache;
 d)
 
 d’autres signes et inscriptions convenus dans le contrat d’utilisation.
-
-Mod. de la COTIF. Prot. 1999
+87
 
 0.742.403.12
+
+Chemin de fer
 
 § 2 Les signes et les inscriptions prévus au par. 1 peuvent être complétés par des
 moyens d’identification électronique.
@@ -5070,11 +5059,11 @@ qui suivent le jour de l’arrivée de sa demande ou bien lorsqu’il n’a reç
 indication sur le lieu où se trouve le véhicule. Ce délai est augmenté de la durée
 d’immobilisation du véhicule pour toute cause non imputable à l’entreprise de transport ferroviaire ou pour avarie.
 
-89
+88
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 § 2 Si le véhicule considéré comme perdu est retrouvé après le paiement de
 l’indemnité, l’ayant droit peut, dans un délai de six mois à compter de la réception
@@ -5124,11 +5113,11 @@ ou ces autres personnes agissent dans l’exercice de leurs fonctions.
 § 2 Sauf convention contraire entre les parties au contrat, les gestionnaires de
 l’infrastructure, sur laquelle l’entreprise de transport ferroviaire utilise le véhicule en
 tant que moyen de transport, sont considérés comme des personnes au service desquelles l’entreprise de transport ferroviaire recourt.
-90
-
-Mod. de la COTIF. Prot. 1999
+89
 
 0.742.403.12
+
+Chemin de fer
 
 § 3 Les par. 1 et 2 s’appliquent également en cas de subrogation conformément à
 l’art. 8.
@@ -5162,6 +5151,9 @@ Prescription
 
 § 1 Les actions fondées sur les art. 4 et 7 sont prescrites par trois ans.
 § 2 La prescription court:
+
+90
+
 a)
 
 pour les actions fondées sur l’art. 4, du jour où la perte ou l’avarie du véhicule a été constatée ou du jour où l’ayant droit pouvait considérer le véhicule
@@ -5171,11 +5163,9 @@ b)
 
 pour les actions fondées sur l’art. 7, du jour où le dommage s’est produit.
 
-91
-
 0.742.403.12
 
-Chemin de fer
+Mod. de la COTIF. Prot. 1999
 
 Appendice E à la Convention11
 
@@ -5223,16 +5213,15 @@ date à laquelle le dépositaire en donne connaissance aux Etats membres.
 
 11
 
-92
-
 Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
 pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
 
-Mod. de la COTIF. Prot. 1999
-
-Art. 3
+91
 
 0.742.403.12
+Art. 3
+
+Chemin de fer
 
 Définitions
 
@@ -5285,15 +5274,15 @@ Art. 4
 Droit contraignant
 
 Sauf clause contraire dans les présentes Règles uniformes, est nulle et de nul effet
-toute stipulation qui, directement ou indirectement, dérogerait à ces Règles uniformes. La nullité de telles stipulations n’entraîne pas la nullité des autres dispositions
-du contrat. Nonobstant cela, les parties au contrat peuvent assumer une responsabilité et des obligations plus lourdes que celles qui sont prévues par les présentes Règles
-uniformes ou fixer un montant maximal d’indemnité pour les dommages matériels.
+toute stipulation qui, directement ou indirectement, dérogerait à ces Règles uniformes. La nullité de telles stipulations n’entraîne pas la nullité des autres dispositions du contrat. Nonobstant cela, les parties au contrat peuvent assumer une responsabilité et des obligations plus lourdes que celles qui sont prévues par les présentes
+Règles uniformes ou fixer un montant maximal d’indemnité pour les dommages
+matériels.
 
-93
+92
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Titre II
 Contrat d’utilisation
@@ -5322,9 +5311,6 @@ contrat d’utilisation de l’infrastructure sont tenues de remplir dans un Eta
 de la CE ou dans un Etat où la législation communautaire s’applique par suite
 d’accords internationaux conclus avec la Communauté européenne.
 § 3 Les dispositions des par. 1 et 2 concernent en particulier:
-
-94
-
 a)
 
 les accords à conclure entre les entreprises ferroviaires ou les candidats autorisés et les gestionnaires d’infrastructure;
@@ -5354,11 +5340,12 @@ g)
 
 le règlement des litiges.
 
-Mod. de la COTIF. Prot. 1999
-
-Art. 6
+93
 
 0.742.403.12
+Art. 6
+
+Chemin de fer
 
 Obligations particulières du transporteur et du gestionnaire
 
@@ -5409,11 +5396,11 @@ au contrat peuvent convenir des modalités de l’exercice de ce droit.
 partie du dommage qui en résulte, à moins qu’elle ne prouve que le dommage ne
 résulte pas de sa faute.
 
-95
+94
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 § 5 Les parties au contrat peuvent convenir de conditions dérogeant aux dispositions
 du par. 1, let. c) et d) et du par. 4.
@@ -5446,8 +5433,7 @@ a)
 en cas de dommages corporels et de dommages pécuniaires résultant des
 dommages-intérêts dus par le transporteur en vertu des Règles uniformes
 CIV:
-1. si l’événement dommageable a été causé par des circonstances extérieures à l’exploitation que le gestionnaire, en dépit de la diligence requise
-d’après les particularités de l’espèce, ne pouvait pas éviter et aux
+1. si l’événement dommageable a été causé par des circonstances extérieures à l’exploitation que le gestionnaire, en dépit de la diligence requise d’après les particularités de l’espèce, ne pouvait pas éviter et aux
 conséquences desquelles il ne pouvait pas obvier,
 2. dans la mesure où l’événement dommageable est dû à une faute de la
 personne ayant subi le dommage,
@@ -5469,11 +5455,11 @@ desquelles il ne pouvait pas obvier.
 de cela, le gestionnaire n’est pas entièrement déchargé de sa responsabilité conformément au par. 2, let. a), il répond pour le tout dans les limites des présentes Règles
 uniformes et sans préjudice de son recours éventuel contre le tiers.
 
-96
-
-Mod. de la COTIF. Prot. 1999
+95
 
 0.742.403.12
+
+Chemin de fer
 
 § 4 Les parties au contrat peuvent convenir si, et dans quelle mesure, le gestionnaire
 est responsable des dommages causés au transporteur par un retard ou par une perturbation dans l’exploitation.
@@ -5497,8 +5483,7 @@ les moyens de transport utilisés ou par les personnes ou par les marchandises t
 a)
 
 en cas de dommages corporels:
-1. si l’événement dommageable a été causé par des circonstances extérieures à l’exploitation que le transporteur, en dépit de la diligence requise
-d’après les particularités de l’espèce, ne pouvait pas éviter et aux
+1. si l’événement dommageable a été causé par des circonstances extérieures à l’exploitation que le transporteur, en dépit de la diligence requise d’après les particularités de l’espèce, ne pouvait pas éviter et aux
 conséquences desquelles il ne pouvait pas obvier,
 2. dans la mesure où l’événement dommageable est dû à une faute de la
 personne ayant subi le dommage,
@@ -5521,12 +5506,13 @@ uniformes et sans préjudice de son recours éventuel contre le tiers.
 est responsable des dommages causés au gestionnaire par une perturbation dans
 l’exploitation.
 
-97
+96
 
-0.742.403.12
+Mod. de la COTIF. Prot. 1999
+
 Art. 10
 
-Chemin de fer
+0.742.403.12
 
 Causes concomitantes
 
@@ -5556,8 +5542,8 @@ si la mort n’est pas survenue immédiatement, les dommages-intérêts prévus
 
 § 2 Si, par la mort, des personnes envers lesquelles la personne décédée avait ou
 aurait eu à l’avenir une obligation alimentaire, en vertu de la loi, sont privées de leur
-soutien, il y a également lieu de les indemniser de cette perte. L’action en dommages-intérêts des personnes dont la personne décédée assumait l’entretien sans y être
-tenue par la loi reste soumise au droit national.
+soutien, il y a également lieu de les indemniser de cette perte. L’action en dommages-intérêts des personnes dont la personne décédée assumait l’entretien sans y
+être tenue par la loi reste soumise au droit national.
 Art. 12
 
 Dommages-intérêts en cas de blessures
@@ -5579,13 +5565,12 @@ Réparation d’autres préjudices corporels
 Le droit national détermine, si et dans quelle mesure le gestionnaire ou le transporteur doivent verser des dommages-intérêts pour des préjudices corporels autres que
 ceux prévus aux art. 11 et 12.
 
-98
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 14
+97
 
 0.742.403.12
+Art. 14
+
+Chemin de fer
 
 Forme et montant des dommages-intérêts en cas de mort
 et de blessures
@@ -5634,12 +5619,13 @@ Responsabilité pour les auxiliaires
 
 Le gestionnaire et le transporteur répondent de leurs auxiliaires.
 
-99
+98
 
-0.742.403.12
+Mod. de la COTIF. Prot. 1999
+
 Art. 19
 
-Chemin de fer
+0.742.403.12
 
 Autres actions
 
@@ -5682,13 +5668,12 @@ Le bien-fondé du paiement effectué par le transporteur sur la base des Règles
 a été fixée judiciairement et que le gestionnaire, dûment assigné, a été mis à même
 d’intervenir au procès.
 
-100
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 24
+99
 
 0.742.403.12
+Art. 24
+
+Chemin de fer
 
 For
 
@@ -5717,12 +5702,11 @@ Titre V de la Convention.
 § 6 Par ailleurs, la suspension et l’interruption de la prescription sont réglées par le
 droit national.
 
-101
+100
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
-
 Appendice F à la Convention12
 
 Règles uniformes
@@ -5743,6 +5727,9 @@ Définitions
 
 Aux fins des présentes Règles uniformes, de leur(s) annexe(s) et des PTU, outre les
 termes définis à l’art. 2 des ATMF, le terme:
+
+12
+
 a)
 
 «voiture» désigne un véhicule ferroviaire, non pourvu de moyen de traction,
@@ -5753,8 +5740,8 @@ b)
 
 «projet à un stade avancé de développement» désigne tout projet dont la
 phase de planification/construction a atteint un stade tel que tout changement
-dans les spécifications techniques serait inacceptable pour l’Etat partie
-concerné. Un tel obstacle peut être de nature légale, contractuelle, économique, financière, sociale ou environnementale et doit être dûment démontré;
+dans les spécifications techniques serait inacceptable pour l’Etat partie concerné. Un tel obstacle peut être de nature légale, contractuelle, économique,
+financière, sociale ou environnementale et doit être dûment démontré;
 
 c)
 
@@ -5770,18 +5757,17 @@ incluse dans les PTU, relative à la construction, à l’exploitation, à la ma
 e)
 
 «norme technique» désigne une norme volontaire adoptée par un organisme
-de normalisation international reconnu selon les procédures qui lui sont propres;
-
-12
-
-102
+de normalisation international reconnu selon les procédures qui lui sont
+propres;
 
 Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
 pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
 
-Mod. de la COTIF. Prot. 1999
+101
 
 0.742.403.12
+
+Chemin de fer
 
 f)
 
@@ -5837,8 +5823,7 @@ Validation de normes techniques
 
 § 1 La Commission d’experts techniques décide de la validation en tout ou partie
 d’une norme technique selon la procédure prévue aux art. 16, 20 et 33, par. 6 de la
-Convention. Les décisions entrent en vigueur selon l’art. 35, par. 3 et 4 de la
-Convention.
+Convention. Les décisions entrent en vigueur selon l’art. 35, par. 3 et 4 de la Convention.
 § 2 Peut déposer une demande de validation d’une norme technique:
 a)
 
@@ -5852,12 +5837,13 @@ c)
 
 tout organisme de normalisation national ou international chargé de la normalisation dans le domaine ferroviaire; l’art. 3, par. 2, est pris en compte;
 
-103
+102
 
-0.742.403.12
+Mod. de la COTIF. Prot. 1999
+
 d)
 
-Chemin de fer
+0.742.403.12
 
 toute association internationale représentative, pour les membres de laquelle
 l’existence des normes techniques relatives au matériel ferroviaire est indispensable pour des raisons de sécurité et d’économie dans l’exercice de leur
@@ -5875,8 +5861,7 @@ Adoption de PTU
 
 § 1 La Commission d’experts techniques décide de l’adoption d’une PTU ou d’une
 disposition qui la modifie selon la procédure prévue aux art. 16, 20 et 33, par. 6 de la
-Convention. Les décisions entrent en vigueur selon l’art. 35, par. 3 et 4 de la
-Convention.
+Convention. Les décisions entrent en vigueur selon l’art. 35, par. 3 et 4 de la Convention.
 § 2 Peut déposer une demande d’adoption d’une PTU ou d’une disposition qui la
 modifie selon le par. 1:
 a)
@@ -5915,13 +5900,12 @@ des PTU autres que celle visée directement par la proposition, ces interfaces d
 § 3 L’ensemble des entités concernées participent à l’évaluation en fournissant, à
 titre gracieux, les données requises, à moins qu’elles ne soient protégées par des
 droits de propriété intellectuelle.
-104
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 8
+103
 
 0.742.403.12
+Art. 8
+
+Chemin de fer
 
 PTU
 
@@ -5986,12 +5970,13 @@ de la situation existante à la situation finale où la conformité à la PTU es
 norme; pour chaque étape, des dispositions transitoires appropriées sont
 incluses; et
 
-105
+104
 
-0.742.403.12
+Mod. de la COTIF. Prot. 1999
+
 g)
 
-Chemin de fer
+0.742.403.12
 
 précisent, pour le personnel concerné, les qualifications professionnelles
 ainsi que les conditions sanitaires et de sécurité au travail exigées pour
@@ -6042,13 +6027,12 @@ fait des recommandations concernant des solutions provisoires justifiées.
 § 2 Les Etats parties, les organisations régionales et les organismes d’évaluation
 sont tenus d’informer sans tarder le Secrétaire général de toute erreur ou lacune
 constatée dans une PTU.
-106
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 9
+105
 
 0.742.403.12
+Art. 9
+
+Chemin de fer
 
 Déclarations
 
@@ -6068,8 +6052,7 @@ Abrogation de l’Unité Technique
 
 L’entrée en vigueur, dans tous les Etats parties à la Convention internationale sur
 l’Unité Technique des chemins de fer, signée à Berne le 21 octobre 1882, dans sa
-teneur de 193813, des PTU adoptées par la Commission d’experts techniques
-conformément à l’art. 6, par. 1, entraîne l’abrogation de ladite Convention.
+teneur de 193813, des PTU adoptées par la Commission d’experts techniques conformément à l’art. 6, par. 1, entraîne l’abrogation de ladite Convention.
 Art. 11
 
 Primauté des PTU
@@ -6101,13 +6084,13 @@ techniques nationales applicables aux véhicules ferroviaires et aux autres mat�
 ferroviaires. Le Secrétaire général publie ces spécifications dans la banque de données visée à l’art. 13 des Règles uniformes ATMF.
 13
 
+106
+
 Non publié au RO
 
-107
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 L’information est communiquée au Secrétaire général dans les trois mois suivant la
 date d’entrée en vigueur des Règles uniformes révisées.
@@ -6140,14 +6123,14 @@ l’expérience acquise en matière d’acceptation croisée des véhicules dans
 parties.
 § 3 La Commission d’experts techniques veille à l’établissement d’un document de
 référence référençant de manière croisée l’ensemble des spécifications techniques
-nationales notifiées. Ledit document, qui mentionne aussi les dispositions pertinentes des PTU et des STI correspondantes (art. 8, par. 9), sera publié sur le site Web de
-l’Organisation et tenu à jour.
+nationales notifiées. Ledit document, qui mentionne aussi les dispositions pertinentes des PTU et des STI correspondantes (art. 8, par. 9), sera publié sur le site
+Web de l’Organisation et tenu à jour.
 
-108
-
-Mod. de la COTIF. Prot. 1999
+107
 
 0.742.403.12
+
+Chemin de fer
 
 § 4 Prenant dûment en compte l’opinion des Etats parties concernés et des organisations régionales impliquées, la Commission d’experts techniques peut décider de
 déclarer l’équivalence, en termes de sécurité ferroviaire:
@@ -6165,21 +6148,22 @@ entre les spécifications techniques nationales d’un ou de plusieurs Etats par
 
 L’équivalence déclarée sera indiquée dans un tableau d’équivalence dans le document de référence mentionné au par. 3 ci-dessus.
 
-109
+108
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
-
 Annexe
 
 Paramètres à vérifier en rapport avec l’admission technique
 de véhicules non conformes aux PTU et classification
 des spécifications techniques nationales
 1.
-1.1
 
 Liste des paramètres
+
+1.1
+
 Documentation générale
 La documentation générale (comprenant la description du véhicule neuf,
 renouvelé ou réaménagé et son usage prévu, les informations sur la conception, la réparation, l’exploitation et l’entretien, le dossier technique, etc.)
@@ -6226,13 +6210,12 @@ logiciel
 Les avertisseurs extérieurs, la signalétique, les fonctions et l’intégrité du
 logiciel, par exemple les fonctions conditionnant la sécurité et ayant une incidence sur le comportement du train, y compris du bus de train
 
-110
-
-Mod. de la COTIF. Prot. 1999
-
-1.8
+109
 
 0.742.403.12
+1.8
+
+Chemin de fer
 
 Systèmes d’alimentation en énergie et de commande à bord
 La propulsion à bord, les systèmes d’alimentation et de commande,
@@ -6252,14 +6235,14 @@ Protection contre l’incendie et évacuation
 1.11
 
 Maintenance
+Installations à bord et interfaces de la maintenance
 
 1.12
 
 Contrôle-commande et signalisation à bord
-
-Installations à bord et interfaces de la maintenance
 L’ensemble de l’équipement de bord servant à assurer la sécurité, à commander et à contrôler les mouvements des trains autorisés à circuler sur le
 réseau et ses effets sur la partie «sol» du système ferroviaire
+
 1.13
 
 Besoins opérationnels spécifiques
@@ -6293,11 +6276,11 @@ les règles nationales réputées équivalentes, sur le plan de la sécurité fe
 
 les règles nationales réputées équivalentes, sur le plan de la sécurité ferroviaire, aux dispositions des PTU et/ou des STI.
 
-111
+110
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 Groupe B
 Le Groupe B comprend toutes les règles qui ne tombent pas dans le champ
@@ -6308,11 +6291,12 @@ Le Groupe C comprend les règles associées aux caractéristiques techniques de
 l’infrastructure et qui sont strictement nécessaires pour garantir un usage sûr et
 interopérable sur le réseau concerné (par exemple le gabarit).
 
-112
-
-Mod. de la COTIF. Prot. 1999
+111
 
 0.742.403.12
+
+Chemin de fer
+
 Appendice G à la Convention14
 
 Règles uniformes
@@ -6358,19 +6342,20 @@ d)
 «Commission d’experts techniques» désigne la Commission prévue à
 l’art. 13, par. 1, let. f) de la Convention;
 
-da) «entité adjudicatrice» désigne toute entité, publique ou privée, qui commande la conception ou la construction, le renouvellement ou le réaménagement
-d’un sous-système. Cette entité peut être une entreprise de transport ferroviaire, un gestionnaire d’infrastructure ou un détenteur, ou bien le concessionnaire qui est chargé de la mise en œuvre d’un du projet;
+da) «entité adjudicatrice» désigne toute entité, publique ou privée, qui commande la conception ou la construction, le renouvellement ou le réaménagement d’un sous-système. Cette entité peut être une entreprise de transport
+
 14
+
+112
 
 Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
 pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
 
-113
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
-Chemin de fer
-
+ferroviaire, un gestionnaire d’infrastructure ou un détenteur, ou bien le concessionnaire qui est chargé de la mise en œuvre d’un du projet;
 e)
 
 «Etat partie» désigne tout Etat membre de l’Organisation n’ayant fait aucune
@@ -6425,14 +6410,14 @@ ou l’accident) et, le cas échéant, à formuler des recommandations en matiè
 de sécurité;
 n)
 
-114
-
 «détenteur» désigne la personne ou l’entité qui, ayant la qualité de propriétaire d’un véhicule ou le droit de l’utiliser, exploite le véhicule comme
 moyen de transport et est inscrite en tant que telle dans le registre des véhicules prévu à l’art. 13;
 
-Mod. de la COTIF. Prot. 1999
+113
 
 0.742.403.12
+
+Chemin de fer
 
 o)
 
@@ -6500,12 +6485,13 @@ sous-système ou une partie de ce sous-système ne modifiant pas ses performance
 
 ya) «RID» désigne l’Appendice C à la Convention;
 
-115
+114
 
-0.742.403.12
+Mod. de la COTIF. Prot. 1999
+
 z)
 
-Chemin de fer
+0.742.403.12
 
 «accident grave» désigne toute collision de trains ou tout déraillement de
 train faisant au moins un mort ou au moins cinq personnes grièvement blessées ou d’importants dommages au matériel roulant, à l’infrastructure ou à
@@ -6544,13 +6530,12 @@ un certificat d’examen unique décrit dans le module d’évaluation SB des PT
 gg) «réaménagement» désigne tout travail de modification majeur effectué sur
 un sous-système ou une partie de ce sous-système, qui améliore ses performances générales.
 
-116
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 3
+115
 
 0.742.403.12
+Art. 3
+
+Chemin de fer
 
 Admission au trafic international
 
@@ -6602,9 +6587,9 @@ l’objet d’une dérogation.
 Si ces conditions ne sont pas remplies, le véhicule ou l’autre matériel ferroviaire est
 régi par l’art. 6, par. 4.
 § 2 Les véhicules ferroviaires et d’autres matériels ferroviaires ayant été admis à
-l’exploitation conformément aux présentes Règles uniformes, sont considérés comme mis en service dans les Etats membres de la Communauté européenne et dans les
-Etats appliquant la législation communautaire par suite d’accords internationaux
-conclus avec la Communauté européenne
+l’exploitation conformément aux présentes Règles uniformes, sont considérés
+comme mis en service dans les Etats membres de la Communauté européenne et
+dans les Etats appliquant la législation communautaire par suite d’accords internationaux conclus avec la Communauté européenne
 a)
 
 en cas d’équivalence pleine et entière entre les dispositions des PTU applicables et les STI correspondantes; et
@@ -6614,11 +6599,11 @@ b)
 à condition que la panoplie des PTU applicables, en vertu desquelles le véhicule ferroviaire ou d’autres matériels ferroviaires ont été autorisés, couvrent
 l’ensemble des aspects des sous-systèmes concernés qui font partie du véhicule; et
 
-117
+116
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 c)
 
@@ -6652,7 +6637,7 @@ Procédure
 § 1 L’admission technique d’un véhicule s’effectue
 a)
 
-soit, en une seule étape, en octroyant l’admission à l’exploitation à un véhicule individuel donné,
+soit, en une seule étape, en octroyant l’admission à l’exploitation à un véhicule individuel donné;
 
 b)
 
@@ -6669,13 +6654,12 @@ techniques.
 § 3 Les procédures d’admission technique de l’infrastructure ferroviaire sont régies
 par les dispositions en vigueur dans l’Etat partie en question.
 
-118
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 5
+117
 
 0.742.403.12
+Art. 5
+
+Chemin de fer
 
 Autorité compétente
 
@@ -6714,9 +6698,8 @@ a)
 l’organisme doit être indépendant dans son organisation, sa structure juridique, et sa prise de décision de toute entreprise ferroviaire, gestionnaire
 d’infrastructure, demandeur ou entité de passation de marchés; son directeur
 et le personnel responsable de la réalisation des évaluations ou de l’établissement des certificats et déclarations ne doivent pas se retrouver impliqués,
-que ce soit directement ou en tant que représentants habilités, dans la
-conception, la fabrication, la construction ou la maintenance des constituants, des véhicules ou des matériels ferroviaires ou dans l’utilisation de ces
-derniers. Ceci n’exclut pas pour autant la possibilité d’un échange d’informations techniques entre le fabricant ou constructeur et ledit organisme.
+que ce soit directement ou en tant que représentants habilités, dans la conception, la fabrication, la construction ou la maintenance des constituants,
+des véhicules ou des matériels ferroviaires ou dans l’utilisation de ces derniers. Ceci n’exclut pas pour autant la possibilité d’un échange d’informations techniques entre le fabricant ou constructeur et ledit organisme.
 
 b)
 
@@ -6737,11 +6720,11 @@ pouvoir exécuter de manière appropriée les tâches technico-administratives
 liées aux évaluations; il doit avoir également accès à l’équipement requis
 pour des évaluations exceptionnelles.
 
-119
+118
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 e)
 
@@ -6792,13 +6775,12 @@ changements de toutes natures auxquels il conviendra de procéder pour que l’o
 Commission d’experts techniques peut décider d’ordonner à l’Etat partie de suspendre ou de retirer les homologations délivrées sur la base des travaux effectués par
 l’organisme ou l’autorité en question.
 
-120
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 6
+119
 
 0.742.403.12
+Art. 6
+
+Chemin de fer
 
 Validité des certificats techniques
 
@@ -6826,7 +6808,7 @@ le véhicule ne soit pas sujet à:
 Les conditions de libre circulation peuvent être également spécifiées dans les PTU
 concernées.
 § 4 a) Si, dans un Etat partie, une admission à l’exploitation a été délivrée pour un
-véhicule qui
+véhicule qui:
 – est sujet à un cas spécifique, à un point ouvert relatif à la compatibilité
 technique avec l’infrastructure ou à une dérogation, ou
 – n’est pas conforme aux PTU relatives au matériel roulant et à toutes
@@ -6851,12 +6833,13 @@ b)
 
 de dispositions qui ne sont pas liées à un cas spécifique; et
 
-121
+120
 
-0.742.403.12
+Mod. de la COTIF. Prot. 1999
+
 c)
 
-Chemin de fer
+0.742.403.12
 
 de dispositions qui ne sont pas liées à la compatibilité technique avec l’infrastructure;
 
@@ -6877,11 +6860,9 @@ Art. 6b
 
 Reconnaissance des tests techniques et fonctionnels
 
-La Commission d’experts techniques peut adopter des règles destinées à être incluses dans une Annexe aux présentes Règles uniformes et des spécifications destinées
-à être incluses dans une ou plusieurs PTU concernant les dispositions relatives aux
-inspections techniques, aux fichiers de relevé de maintenance des véhicules admis et
-aux tests fonctionnels tels que les essais de freinage de train, et leur reconnaissance
-mutuelle.
+La Commission d’experts techniques peut adopter des règles destinées à être incluses dans une Annexe aux présentes Règles uniformes et des spécifications destinées à être incluses dans une ou plusieurs PTU concernant les dispositions relatives
+aux inspections techniques, aux fichiers de relevé de maintenance des véhicules
+admis et aux tests fonctionnels tels que les essais de freinage de train, et leur reconnaissance mutuelle.
 Art. 7
 
 Prescriptions applicables aux véhicules
@@ -6912,20 +6893,19 @@ si elles sont applicables, les dispositions contenues dans le RID; et
 
 c)
 
-les spécifications techniques nationales applicables qui sont en vigueur
-conformément à l’art. 12 des Règles uniformes APTU.
+les spécifications techniques nationales applicables qui sont en vigueur conformément à l’art. 12 des Règles uniformes APTU.
 
-122
-
-Mod. de la COTIF. Prot. 1999
-
-Art. 7a
+121
 
 0.742.403.12
+Art. 7a
+
+Chemin de fer
 
 Dérogations
 
-La Commission d’experts techniques adopte des directives ou dispositions obligatoires concernant les dérogations aux dispositions de l’art. 7 et les méthodes d’évaluation qui peuvent être ou sont utilisées.
+La Commission d’experts techniques adopte des directives ou dispositions obligatoires concernant les dérogations aux dispositions de l’art. 7 et les méthodes
+d’évaluation qui peuvent être ou sont utilisées.
 Art. 8
 
 Prescriptions applicables à l’infrastructure ferroviaire
@@ -6983,11 +6963,11 @@ e)
 
 le gestionnaire d’infrastructure.
 
-123
+122
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 § 3 La demande de certificat technique, y compris les déclarations appropriées, peut
 être faite auprès de toute autorité compétente ou de tout organisme de l’un des Etas
@@ -7026,11 +7006,11 @@ l’exploitation déjà octroyées sur la base de types précédemment admis.
 § 11 En cas de renouvellement ou de réaménagement, l’entité adjudicatrice ou le
 constructeur envoie à l’Etat partie concerné un dossier décrivant le projet. L’Etat
 partie examine ce dossier et, prenant en compte la stratégie de mise en œuvre figurant dans les PTU applicables, décide si l’étendue des travaux est telle qu’une nouvelle admission à l’exploitation au sens des présentes Règles uniformes est nécesaire.
-124
-
-Mod. de la COTIF. Prot. 1999
+123
 
 0.742.403.12
+
+Chemin de fer
 
 Une nouvelle admission à l’exploitation est nécessaire dans tous les cas où le niveau
 de sécurité général du sous-système concerné peut être affecté de manière négative
@@ -7067,8 +7047,8 @@ avec tous les détails, la (première) autorité ayant octroyé l’admission; s
 a)
 
 lorsque le véhicule ferroviaire n’est plus conforme aux:
-– prescriptions contenues dans les PTU et dans les spécifications nationales applicables qui sont en vigueur conformément à l’art. 12 des Règles
-uniformes APTU, ou
+– prescriptions contenues dans les PTU et dans les spécifications nationales applicables qui sont en vigueur conformément à l’art. 12 des
+Règles uniformes APTU, ou
 – conditions particulières de son admission selon l’art. 7a, ou
 – prescriptions de construction et d’équipement contenues dans le RID;
 ou
@@ -7086,11 +7066,11 @@ selon l’art. 10, par. 10, ne sont pas remplies ou respectées.
 § 3 Seule l’autorité qui a octroyé le certificat de type de conception ou le certificat
 d’exploitation peut le retirer.
 
-125
+124
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 § 4 Le certificat d’exploitation est suspendu
 a)
@@ -7145,11 +7125,11 @@ b)
 
 contient le fichier technique et le fichier de maintenance en pièces jointes;
 
-126
-
-Mod. de la COTIF. Prot. 1999
+125
 
 0.742.403.12
+
+Chemin de fer
 
 c)
 
@@ -7211,12 +7191,13 @@ documentation relative à l’homologation et toute autre documentation contenan
 informations en tout ou en partie similaires à celles demandées dans les spécifications relatives au fichier technique, au fichier de maintenance et au fichier de relevé
 de maintenance.
 
-127
+126
 
-0.742.403.12
+Mod. de la COTIF. Prot. 1999
+
 Art. 12
 
-Chemin de fer
+0.742.403.12
 
 Modèles uniformes
 
@@ -7257,11 +7238,11 @@ certificats, les déclarations ou autre attestation et les modifications apport�
 véhicule qui dérogeraient du type de construction admis, sont communiqués sans
 délai au Secrétaire général.
 
-128
-
-Mod. de la COTIF. Prot. 1999
+127
 
 0.742.403.12
+
+Chemin de fer
 
 § 5 Pour l’application du présent article, la Commission d’experts techniques considèrera les registres établis par les Etats parties et les organisations régionales de
 manière à réduire toute charge excessive pour les parties concernées telles que les
@@ -7283,7 +7264,7 @@ Inscriptions et signes
 a)
 
 un signe, qui établit clairement qu’ils ont été admis à la circulation en trafic
-international conformément aux présentes Règles uniformes, et
+international conformément aux présentes Règles uniformes; et
 
 b)
 
@@ -7309,14 +7290,14 @@ Maintenance
 aucune manière la sécurité d’exploitation et ne nuise pas à l’infrastructure, à
 l’environnement et à la santé publique lors de leur circulation ou de leur utilisation
 en trafic international. A cet effet, les véhicules ferroviaires et les autres matériels
-ferroviaires doivent être disponibles pour l’entretien, les inspections et la maintenance et être soumis à l’entretien, aux inspections et à la maintenance tels que prescrits
-dans le fichier de maintenance joint au certificat d’exploitation, dans les PTU, dans
-les conditions particulières d’admission conformément à l’art. 7a et dans les dispositions contenues dans le RID.
-129
+ferroviaires doivent être disponibles pour l’entretien, les inspections et la maintenance et être soumis à l’entretien, aux inspections et à la maintenance tels que prescrits dans le fichier de maintenance joint au certificat d’exploitation, dans les PTU,
+dans les conditions particulières d’admission conformément à l’art. 7a et dans les
+dispositions contenues dans le RID.
+128
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 § 2 Une entité chargée de la maintenance (ECM) est assignée à chaque véhicule
 avant son admission à l’exploitation ou son utilisation sur le réseau, et enregistrée
@@ -7333,8 +7314,7 @@ Lesdites règles, qui englobent également des règles relatives au retrait et �
 Règles uniformes dont elles forment partie intégrante.
 § 3 Un exploitant ferroviaire est responsable de la circulation, en toute sécurité, de
 ses trains, et doit veiller á ce que les véhicules en circulation soient convenablement
-entretenus. L’ECM doit par conséquent garantir que des informations fiables
-concernant les données et processus de maintenance soient mises à la disposition de
+entretenus. L’ECM doit par conséquent garantir que des informations fiables concernant les données et processus de maintenance soient mises à la disposition de
 l’exploitant ferroviaire, et l’exploitant ferroviaire doit fournir à l’ECM, en temps
 utile, les données et informations concernant l’exploitation de ses véhicules et des
 autres matériels ferroviaires dont l’ECM est chargée. Dans les deux cas, les données
@@ -7352,16 +7332,15 @@ l’ensemble des parties impliquées (les gestionnaires de l’infrastructure, l
 acteurs) sont tenus:
 a)
 
-130
-
 de prendre, sans délai, toutes les mesures nécessaires pour assurer la sécurité
 du trafic ferroviaire, le respect de l’environnement et la santé publique; et
 
-Mod. de la COTIF. Prot. 1999
-
-b)
+129
 
 0.742.403.12
+b)
+
+Chemin de fer
 
 d’établir les causes de l’incident, de l’accident ou de l’avarie grave.
 
@@ -7390,8 +7369,7 @@ et d’autres matériels ferroviaires contenues dans les PTU, et peut, si néces
 un délai très court, décider d’ordonner aux Etats parties de suspendre les certificats
 d’exploitation, les certificats de type de conception ou les déclarations délivrées
 concernées.
-§ 5 La Commission d’experts techniques peut élaborer et adopter des règles
-contraignantes complémentaires concernant l’enquête d’incidents, d’accidents et
+§ 5 La Commission d’experts techniques peut élaborer et adopter des règles contraignantes complémentaires concernant l’enquête d’incidents, d’accidents et
 d’avaries graves et des spécifications concernant les organismes d’enquête indépendants d’un Etat ainsi que la forme et le fond des rapports. Elle peut aussi modifier les
 valeurs/nombres prévus au par. 2 et à l’art. 2, let. ff).
 Art. 17
@@ -7403,11 +7381,11 @@ gestionnaire d’infrastructure ne peut pas refuser ou immobiliser des véhicule
 les éventuelles conditions particulières d’admission définies par l’autorité d’admission ainsi que les prescriptions de construction et d’exploitation contenues dans le
 RID, sont respectées.
 
-131
+130
+
+Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-
-Chemin de fer
 
 § 2 Le droit d’une autorité compétente d’inspecter et d’immobiliser un véhicule
 n’est pas affecté en cas de présomption de non-respect du par. 1; toutefois, l’examen
@@ -7451,11 +7429,11 @@ prévue à l’art. 13, sont considérés comme preuves suffisantes de l’homol
 Toute modification non autorisée de ce marquage est considérée comme une fraude
 et sera réprimée en vertu de la législation nationale.
 
-132
-
-Mod. de la COTIF. Prot. 1999
+131
 
 0.742.403.12
+
+Chemin de fer
 
 § 5 Indépendamment de cette disposition transitoire, le véhicule et sa documentation doivent être conformes aux dispositions des PTU en vigueur concernant le
 marquage et la maintenance; la conformité aux dispositions du RID en vigueur, si
@@ -7478,13 +7456,13 @@ portés devant la Commission d’experts techniques s’ils n’ont pas été r�
 de négociation directe entre les parties impliquées. De tels différends peuvent également être soumis au tribunal arbitral, conformément à la procédure prévue au
 Titre V de la Convention.
 
-133
+132
 
 0.742.403.12
 
-Chemin de fer
+Mod. de la COTIF. Prot. 1999
 
-Champ d’application le 31 mai 201315
+Champ d’application le 6 mai 201515
 Etats parties
 
 Ratification
@@ -7500,13 +7478,15 @@ Bosnie et Herzégovine
 Bulgarie
 Croatie
 Danemark
-Espagne*
-Estonie*
+Espagne b
+Estonie* b
 Finlande
-France*
+France* c
+Géorgie* a
 Grèce
 Hongrie
 Iran
+Italie
 Lettonie*
 Liechtenstein
 Lituanie
@@ -7515,7 +7495,8 @@ Macédoine
 Maroc
 Monaco
 Monténégro a
-Norvège*
+Norvège b
+Pakistan*
 Pays-Bas
 Pologne
 Portugal*
@@ -7523,12 +7504,9 @@ République tchèque*
 Roumanie*
 Royaume-Uni*
 Russie* a
-Serbie b
+Serbied
 Slovaquie*
 Slovénie
-Suisse*
-Syrie
-Tunisie
 
 28 septembre
 4 février
@@ -7544,9 +7522,11 @@ Tunisie
 20 août
 4 août
 29 mai
+24 octobre
 2 juin
 15 avril
 15 juin
+5 février
 2 avril
 13 mai
 10 novembre
@@ -7556,6 +7536,7 @@ Tunisie
 11 juillet
 21 décembre
 27 janvier
+21 février
 11 septembre
 3 mars
 7 avril
@@ -7566,13 +7547,8 @@ Tunisie
 24 janvier
 11 juin
 10 février
-7 mai
-4 juillet
-31 août
 
 15
-
-134
 
 Entrée en vigueur
 
@@ -7590,9 +7566,11 @@ Entrée en vigueur
 2008 A
 2004
 2006
+2011 A
 2008
 2004
 2004 A
+2015
 2004
 2003
 2003
@@ -7602,6 +7580,7 @@ Entrée en vigueur
 2000 A
 2009 A
 2005
+2013 A
 2002
 2003
 2005
@@ -7612,9 +7591,6 @@ Entrée en vigueur
 2001 A
 2004
 2004
-2002
-2005
-2000
 
 1er juillet
 1er juillet
@@ -7630,9 +7606,11 @@ Entrée en vigueur
 1er janvier
 1er juillet
 1er juillet
+1er mai
 2 juin
 1er juillet
 1er juillet
+5 février
 1er juillet
 1er juillet
 1er juillet
@@ -7642,6 +7620,7 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er juillet
+1er septembre
 1er juillet
 1er juillet
 1er juillet
@@ -7649,9 +7628,6 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er février
-1er juillet
-1er juillet
-1er juillet
 1er juillet
 1er juillet
 1er juillet
@@ -7670,9 +7646,11 @@ Entrée en vigueur
 2009
 2006
 2006
+2012
 2008
 2006
 2006
+2015
 2006
 2006
 2006
@@ -7682,6 +7660,7 @@ Entrée en vigueur
 2006
 2010
 2006
+2013
 2006
 2006
 2006
@@ -7692,58 +7671,72 @@ Entrée en vigueur
 2006
 2006
 2006
-2006
-2006
-2006
 
-RO 2006 3216, 2007 4405, 2009 73, 2011 1933 3615, 2013 2195.
+RO 2006 3101, 2007 4405, 2009 73, 2011 1933 3615, 2013 2195, 2015 1617.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
+133
+
 0.742.403.12
 
-Mod. de la COTIF. Prot. 1999
+Chemin de fer
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Suisse*
+Syrie
+Tunisie
 Turquie
 Ukraine*
 Union européenne
 
+7 mai
+4 juillet
+31 août
 3 avril
 26 octobre
 23 juin
 
-*
-
 Entrée en vigueur
 
+2002
+2005
+2000
 2006
 2007 A
 2011 A
 
 1er juillet
+1er juillet
+1er juillet
+1er juillet
 1er novembre
 1er juillet
 
 2006
+2006
+2006
+2006
 2007
 2011
 
-Réserves et déclarations.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes en français, allemand et en anglais peuvent être consultés à
-l’adresse du site Internet de l’Organisation intergouvernementale pour les transports
-internationaux ferroviaires: www.otif.org ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
-Adhésion à la convention après le 1er juillet 2006.
-Adhésion à la convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999.
-
-a
-b
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français, allemand et en anglais peuvent être consultés à l’adresse du site
+Internet de l’Organisation intergouvernementale pour les transports internationaux
+ferroviaires: www.otif.org ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a Adhésion à la convention après le 1er juillet 2006.
+b Cet Etat partie ayant retiré ses réserves au sujet de l’art. 42 de la Convention, applique les
+appendices aux annexes E (CUI), F (APTU), et G (ATMF).
+c Cet Etat partie ayant retiré ses réserves au sujet de l’art. 42 de la Convention, applique les
+appendices aux annexes E (CUI) à partir du 3 février 2014, F (APTU) à partir du
+4 mars 2014, et G (ATMF) avec effet le 1er juillet
+d Adhésion à la convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999.
 
 Réserves et déclarations
 Déclaration de la Confédération suisse en relation avec l’adhésion
@@ -7761,34 +7754,43 @@ internationaux ferroviaires17 telle que modifiée par le Protocole de Vilnius du
 la COTIF du 23 juin 2011, la Confédération suisse déclare qu’elle n’appliquera pas,
 dans ses relations mutuelles avec l’Union européenne et ses Etats membres et les
 Etats membres de l’Association européenne de libre-échange (AELE), les dispositions de la COTIF qui s’avéreraient en contradiction avec:
-–
 
 16
 17
-18
+
+134
+
+RO 2011 3615
+RS 0.742.403.1
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
+–
 
 les droits et obligations découlant de l’Accord du 21 juin 1999 entre la
 Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageur par rail et par route18;
 
-RO 2011 3615
-RS 0.742.403.1
-RS 0.740.72
-
-135
-
-0.742.403.12
 –
 
-Chemin de fer
-
-les droits et obligations de l’annexe P à la Convention du 4 janvier 1960 instituant l’AELE telle qu’amendée le 21 juin 200119, correspondant à l’accord
-susmentionné;
+les droits et obligations de l’annexe P à la Convention du 4 janvier 1960
+instituant l’AELE telle qu’amendée le 21 juin 200119, correspondant à
+l’accord susmentionné;
 
 sans préjudice de l’objet et de la finalité de la COTIF, mais aussi de sa pleine application à d’autres Parties contractantes à cette Convention non membres de l’Union
 européenne ou de l’AELE».
 
+18
 19
+
+RS 0.740.72
+RS 0.632.31
+
+135
+
+0.742.403.12
 
 136
 
-RS 0.632.31
+Chemin de fer

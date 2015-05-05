@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Übereinkommen über den internationalen Eisenbahnverkehr in der Fassung des Änderungsprotokolls vom 3. Juni 1999 (COTIF) (mit Prot. und Anhängen)"
 lang: "de"
-version: "2013-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20130531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20130531-de-pdf-a.pdf"
+version: "2015-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150506/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150506-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20011
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Mai 2002
 Für die Schweiz in Kraft getreten am 1. Juli 2006
 
-(Stand am 31. Mai 2013)
+(Stand am 6. Mai 2015)
 
 In Anwendung der Artikel 6 und 19 § 2 des Übereinkommens über den internationalen Eisenbahnverkehr, unterzeichnet in Bern am 9. Mai 19802, im Folgenden
 «COTIF 1980» genannt, wurde vom 26. Mai bis 3. Juni 1999 in Vilnius die fünfte
@@ -81,6 +81,7 @@ in der Erwägung, dass es im Interesse des internationalen Eisenbahnverkehrs
 wichtig ist, die auf dem Gebiet des Eisenbahnwesens bestehenden multilateralen internationalen Übereinkommen und Vereinbarungen zu aktualisieren
 und sie gegebenenfalls in das Übereinkommen zu integrieren,
 hat die Generalversammlung beschlossen:
+
 Art. 1
 
 Neufassung des Übereinkommens
@@ -118,18 +119,19 @@ die Mitgliedstaaten auf. Die Unterzeichnung erfolgt in Bern beim vorläufigen De
 der Annahme oder der Genehmigung. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden so bald wie möglich beim vorläufigen Depositar hinterlegt.
 § 3 Die Mitgliedstaaten, die dieses Protokoll nicht innerhalb der in § 1 vorgesehenen Frist unterzeichnet haben, und Staaten, deren Beitrittsantrag zum COTIF 1980
 gemäss dessen Artikel 23 § 2 rechtsverbindlich angenommen ist, können bis zum
-Inkrafttreten dieses Protokolls diesem durch Hinterlegung einer Beitrittsurkunde
-beim vorläufigen Depositar beitreten.
+
 3
 
 2
 
 SR 0.111
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
+Inkrafttreten dieses Protokolls diesem durch Hinterlegung einer Beitrittsurkunde
+beim vorläufigen Depositar beitreten.
 § 4 Der Beitritt eines Staates zum COTIF 1980 gemäss dessen Artikel 23, der nach
 Auflegung dieses Protokolls zur Unterzeichnung und vor seinem Inkrafttreten beantragt wird, gilt sowohl für das COTIF 1980 als auch für das Übereinkommen in der
 Fassung der Anlage zu diesem Protokoll.
@@ -180,15 +182,15 @@ der Fassung der Anlage zu diesem Protokoll).
 § 2 Spätestens drei Monate nach Inkrafttreten dieses Protokolls beruft der Generalsekretär der OTIF den Fachausschuss für technische Fragen ein.
 § 3 Nach Inkrafttreten dieses Protokolls endet die Amtszeit des Verwaltungsausschusses, der gemäss Artikel 6 § 2 Buchstabe b) COTIF 1980 bestellt wurde, mit
 dem von der Generalversammlung festgesetzten Zeitpunkt, der mit dem für den
-Beginn der Amtszeit der von ihr bezeichneten Mitglieder und Ersatzmitglieder des
-Verwaltungsausschusses (Art. 14 § 2 Bst. b) COTIF in der Fassung der Anlage zu
-diesem Protokoll) übereinstimmen muss.
 3
 
 0.742.403.12
 
 Eisenbahnen
 
+Beginn der Amtszeit der von ihr bezeichneten Mitglieder und Ersatzmitglieder des
+Verwaltungsausschusses (Art. 14 § 2 Bst. b) COTIF in der Fassung der Anlage zu
+diesem Protokoll) übereinstimmen muss.
 § 4 Die Amtszeit des im Zeitpunkt des Inkrafttretens dieses Protokolls im Amt
 befindlichen Generaldirektors des Zentralamtes endet mit Ablauf des Zeitraumes,
 für den er gemäss Artikel 7 § 2 Buchstabe d) COTIF 1980 bestellt worden ist. Er übt
@@ -232,16 +234,15 @@ Diese Bestimmung findet keine Anwendung auf Mitgliedstaaten, die den Mindestbeit
 § 8 Auf Verträge über die Beförderung von Personen oder Gütern im internationalen Verkehr zwischen den Mitgliedstaaten, die gemäss den Einheitlichen Rechtsvorschriften CIV 1980 oder den Einheitlichen Rechtsvorschriften CIM 1980 geschlossen wurden, finden auch nach Inkrafttreten dieses Protokolls die im Zeitpunkt des
 Vertragsabschlusses geltenden Einheitlichen Rechtsvorschriften Anwendung.
 § 9 Die zwingenden Bestimmungen der Einheitlichen Rechtsvorschriften CUV und
-der Einheitlichen Rechtsvorschriften CUI finden auf Verträge, die vor dem Inkrafttreten dieses Protokolls geschlossen wurden, ein Jahr nach seinem Inkrafttreten
-Anwendung.
+der Einheitlichen Rechtsvorschriften CUI finden auf Verträge, die vor dem Inkraft4
 
-4
-
-Änd. des COTIF. Prot. von 1999
-
-Art. 7
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
+
+treten dieses Protokolls geschlossen wurden, ein Jahr nach seinem Inkrafttreten
+Anwendung.
+Art. 7
 
 Wortlaut des Protokolls
 
@@ -304,7 +305,7 @@ einheitliche Rechtsordnungen für folgende Rechtsbereiche aufstellen:
 einzigen Vertrages sind;
 2. Vertrag über die Verwendung von Wagen als Beförderungsmittel im internationalen Eisenbahnverkehr;
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 3.
 4.
@@ -430,7 +431,7 @@ b)
 die «Einheitlichen Rechtsvorschriften für den Vertrag über die internationale
 Eisenbahnbeförderung von Gütern (CIM)», Anhang B zum Übereinkommen,
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -540,7 +541,7 @@ Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft s
 1. Dez. 2010 (AS 2011 5075).
 Siehe SR 0.979.1
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 12
 
@@ -683,7 +684,7 @@ n)
 
 entscheidet über die Bedingungen des Beitrittes einer regionalen Organisation für wirtschaftliche Zusammenarbeit (Art. 38 § 1);
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -813,7 +814,7 @@ n)
 
 überwacht die Geschäftsführung des Generalsekretärs;
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -874,14 +875,15 @@ ihrer Zuständigkeiten mit Änderungen der Anhänge zum Übereinkommen und
 entscheidet darüber, sind jedoch diejenigen Mitgliedstaaten, die eine Erklärung zu
 den betreffenden Anhängen gemäss Artikel 42 § 1 erster Satz abgegeben haben,
 nicht Mitglieder des jeweiligen Ausschusses.
-§ 2 Der Generalsekretär beruft die Ausschüsse entweder von sich aus oder auf
-Antrag von fünf Mitgliedstaaten oder des Verwaltungsausschusses ein. Der General15
+
+15
 
 0.742.403.12
 
 Eisenbahnen
 
-sekretär übermittelt den Mitgliedstaaten spätestens zwei Monate vor der Eröffnung
+§ 2 Der Generalsekretär beruft die Ausschüsse entweder von sich aus oder auf
+Antrag von fünf Mitgliedstaaten oder des Verwaltungsausschusses ein. Der Generalsekretär übermittelt den Mitgliedstaaten spätestens zwei Monate vor der Eröffnung
 der Tagung den Entwurf der Tagesordnung.
 § 3 Ein Mitgliedstaat kann sich von einem anderen Mitgliedstaat vertreten lassen,
 jedoch kann ein Staat nicht mehr als zwei andere Staaten vertreten.
@@ -927,21 +929,20 @@ Art. 17
 Revisionsausschuss
 
 § 1 Der Revisionsausschuss
+a)
 
 16
 
-a)
-
 entscheidet gemäss Artikel 33 § 4 über Anträge auf Änderung des Übereinkommens;
+
+Änd. des COTIF. Prot. 1999
 
 b)
 
+0.742.403.12
+
 prüft die Anträge, die gemäss Artikel 33 § 2 der Generalversammlung zur
 Entscheidung vorzulegen sind.
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
 
 § 2 Der Revisionsausschuss ist beschlussfähig (Art. 13 § 3), wenn die Mehrheit der
 Mitgliedstaaten vertreten ist.
@@ -997,15 +998,15 @@ e)
 
 befasst sich mit allen weiteren Angelegenheiten, die ihm gemäss den Einheitlichen Rechtsvorschriften APTU und den Einheitlichen Rechtsvorschriften ATMF zur Behandlung zugewiesen sind.
 
-§ 2 Der Fachausschuss für technische Fragen ist beschlussfähig (Art. 13 § 3), wenn
-die Hälfte der Mitgliedstaaten im Sinne des Artikels 16 § 1 vertreten ist. Bei der
-Beschlussfassung über Bestimmungen der Anlagen der Einheitlichen Rechtsvor17
+17
 
 0.742.403.12
 
 Eisenbahnen
 
-schriften APTU haben Mitgliedstaaten, die den betreffenden Bestimmungen gemäss
+§ 2 Der Fachausschuss für technische Fragen ist beschlussfähig (Art. 13 § 3), wenn
+die Hälfte der Mitgliedstaaten im Sinne des Artikels 16 § 1 vertreten ist. Bei der
+Beschlussfassung über Bestimmungen der Anlagen der Einheitlichen Rechtsvorschriften APTU haben Mitgliedstaaten, die den betreffenden Bestimmungen gemäss
 Artikel 35 § 4 widersprochen oder eine Erklärung gemäss Artikel 9 § 1 der Einheitlichen Rechtsvorschriften APTU abgegeben haben, kein Stimmrecht.
 § 3 Der Fachausschuss für technische Fragen kann entweder technische Normen für
 verbindlich erklären oder einheitliche technische Vorschriften annehmen, oder ihre
@@ -1017,6 +1018,9 @@ Generalsekretär
 § 1 Der Generalsekretär besorgt die Sekretariatsgeschäfte der Organisation.
 § 2 Der Generalsekretär wird für einen Zeitraum von drei Jahren von der Generalversammlung gewählt und ist höchstens zweimal wieder wählbar.
 § 3 Der Generalsekretär hat insbesondere
+
+18
+
 a)
 
 die Aufgaben des Depositars zu erfüllen (Art. 36);
@@ -1065,22 +1069,19 @@ Anwendung des Übereinkommens zu schlichten;
 
 k)
 
-auf Ersuchen aller beteiligten Parteien bei Streitigkeiten über Auslegung
-oder Anwendung des Übereinkommens Gutachten abzugeben;
+auf Ersuchen aller beteiligten Parteien bei Streitigkeiten über Auslegung oder Anwendung des Übereinkommens Gutachten abzugeben;
 
 l)
 
 die ihm in Titel V zugewiesenen Aufgaben wahrzunehmen;
 
-m) die Mitteilungen der Mitgliedstaaten, der internationalen Organisationen und
-Verbände, die in Artikel 16 § 5 genannt sind, sowie der am internationalen
-Eisenbahnverkehr beteiligten Unternehmen (Beförderer, Infrastrukturbetreiber usw.) entgegenzunehmen und sie gegebenenfalls den anderen Mitglied18
-
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
-staaten, den internationalen Organisationen und Verbänden sowie den Unternehmen zur Kenntnis zu bringen;
+m) die Mitteilungen der Mitgliedstaaten, der internationalen Organisationen und
+Verbände, die in Artikel 16 § 5 genannt sind, sowie der am internationalen
+Eisenbahnverkehr beteiligten Unternehmen (Beförderer, Infrastrukturbetreiber usw.) entgegenzunehmen und sie gegebenenfalls den anderen Mitgliedstaaten, den internationalen Organisationen und Verbänden sowie den Unternehmen zur Kenntnis zu bringen;
 n)
 
 das Personal der Organisation zu führen;
@@ -1136,17 +1137,15 @@ b)
 
 Liste der Eisenbahnstrecken CIM.
 
-§ 3 Die Mitgliedstaaten richten ihre Mitteilungen betreffend die Eintragung oder die
-Streichung von Linien und Eisenbahnstrecken gemäss den §§ 1 und 2 an den Generalsekretär. Sofern die in § 1 bezeichneten Linien zur See oder auf Binnengewässern
-Mitgliedstaaten verbinden, werden sie nur im Einverständnis dieser Staaten einge-
-
 19
 
 0.742.403.12
 
 Eisenbahnen
 
-tragen; für die Streichung einer solchen Linie genügt die Mitteilung eines dieser
+§ 3 Die Mitgliedstaaten richten ihre Mitteilungen betreffend die Eintragung oder die
+Streichung von Linien und Eisenbahnstrecken gemäss den §§ 1 und 2 an den Generalsekretär. Sofern die in § 1 bezeichneten Linien zur See oder auf Binnengewässern
+Mitgliedstaaten verbinden, werden sie nur im Einverständnis dieser Staaten eingetragen; für die Streichung einer solchen Linie genügt die Mitteilung eines dieser
 Staaten.
 § 4 Der Generalsekretär teilt allen Mitgliedstaaten die Eintragung oder die Streichung einer Linie oder einer Eisenbahnstrecke mit.
 § 5 Beförderungen auf Linien zur See oder auf Binnengewässern gemäss § 1 und
@@ -1177,26 +1176,24 @@ Artikel 24 § 1 eingetragenen Linien zur See und auf Binnengewässern getragen. 
 Linien zur See und auf Binnengewässern wird nur die Hälfte ihrer Längen berechnet.
 § 2 Hat ein Mitgliedstaat einen Vorbehalt gemäss Artikel 1 § 6 der Einheitlichen
 Rechtsvorschriften CIV oder gemäss Artikel 1 § 6 der Einheitlichen Rechtsvorschriften CIM eingelegt, so wird sein Beitrag wie folgt ermittelt:
+a)
 
 20
-
-a)
 
 Statt der gesamten Länge der Eisenbahninfrastruktur auf dem Gebiet dieses
 Mitgliedstaates wird nur die Länge der gemäss Artikel 24 § 2 eingetragenen
 Eisenbahnstrecken berücksichtigt;
 
+Änd. des COTIF. Prot. 1999
+
 b)
-
-der Teil des Beitrages nach dem Schlüssel der Vereinten Nationen wird nur
-anteilig im Verhältnis der Länge der gemäss Artikel 24 §§ 1 und 2 eingetragenen Linien oder Eisenbahnstrecken zur Gesamtlänge der Eisenbahninfrastruktur auf dem Gebiet dieses Mitgliedstaates, zuzüglich der Länge der ge-
-
-Änd. des COTIF. Prot. von 1999
 
 0.742.403.12
 
-mäss Artikel 24 § 1 eingetragenen Linien, berechnet; in keinem Falle darf er
+der Teil des Beitrages nach dem Schlüssel der Vereinten Nationen wird nur
+anteilig im Verhältnis der Länge der gemäss Artikel 24 §§ 1 und 2 eingetragenen Linien oder Eisenbahnstrecken zur Gesamtlänge der Eisenbahninfrastruktur auf dem Gebiet dieses Mitgliedstaates, zuzüglich der Länge der gemäss Artikel 24 § 1 eingetragenen Linien, berechnet; in keinem Falle darf er
 weniger als 0,01 Prozent betragen.
+
 § 3 Jeder Mitgliedstaat trägt mindestens 0,25 Prozent und höchstens 15 Prozent der
 Beiträge.
 § 4 Der Verwaltungsausschuss legt fest, welche Aufgaben der Organisation
@@ -1234,7 +1231,6 @@ die sich aus den in Artikel 21 § 3 Buchstaben j) bis l) vorgesehenen Tätigkeit
 ergeben. In den Fällen des Artikels 21 § 3 Buchstaben j) und k) wird dieser Betrag
 auf Vorschlag des Generalsekretärs vom Verwaltungsausschuss festgesetzt; im Falle
 des Artikels 21 § 3 Buchstabe l) ist Artikel 31 § 3 anzuwenden.
-
 21
 
 0.742.403.12
@@ -1300,7 +1296,7 @@ abweicht, sind hervorzuheben;
 Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft seit
 1. Dez. 2010 (AS 2011 5075).
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1398,14 +1394,14 @@ wird er im gegenseitigen Einverständnis der Parteien gewählt. Sieht der Schied
 Schiedsrichter; diese bezeichnen im gegenseitigen Einverständnis den dritten oder
 den fünften Schiedsrichter, der den Vorsitz des Schiedsgerichtes führt. Sind die Parteien über die Bezeichnung des Einzelschiedsrichters oder die gewählten Schiedsrichter über die Bezeichnung des dritten oder des fünften Schiedsrichters nicht einig,
 so wird dieser durch den Generalsekretär bezeichnet.
-§ 3 Sofern die Parteien nicht dieselbe Staatsangehörigkeit haben, muss der Einzelschiedsrichter, der dritte oder der fünfte Schiedsrichter eine andere Staatsangehörigkeit haben als die Parteien.
 
 24
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
+§ 3 Sofern die Parteien nicht dieselbe Staatsangehörigkeit haben, muss der Einzelschiedsrichter, der dritte oder der fünfte Schiedsrichter eine andere Staatsangehörigkeit haben als die Parteien.
 § 4 Die Beteiligung einer Drittpartei am Streitfall hat keinen Einfluss auf die Zusammensetzung des Schiedsgerichtes.
 Art. 31
 
@@ -1454,7 +1450,6 @@ Zuständigkeiten
 § 1 Der Generalsekretär bringt die Anträge auf Änderung des Übereinkommens, die
 die Mitgliedstaaten an ihn gerichtet haben oder die er selbst ausgearbeitet hat, den
 Mitgliedstaaten unverzüglich zur Kenntnis.
-§ 2 Die Generalversammlung entscheidet über Anträge auf Änderung des Übereinkommens, soweit in den §§ 4 bis 6 nichts anderes bestimmt ist.
 
 25
 
@@ -1462,6 +1457,7 @@ Mitgliedstaaten unverzüglich zur Kenntnis.
 
 Eisenbahnen
 
+§ 2 Die Generalversammlung entscheidet über Anträge auf Änderung des Übereinkommens, soweit in den §§ 4 bis 6 nichts anderes bestimmt ist.
 § 3 Wird der Generalversammlung ein Antrag auf Änderung vorgelegt, so kann sie
 mit der in Artikel 14 § 6 vorgesehenen Mehrheit feststellen, dass ein solcher Antrag
 in unmittelbarem Zusammenhang mit einer oder mit mehreren Bestimmungen der
@@ -1519,15 +1515,14 @@ Art. 34
 Beschlüsse der Generalversammlung
 
 § 1 Die von der Generalversammlung beschlossenen Änderungen des Übereinkommens werden den Mitgliedstaaten vom Generalsekretär mitgeteilt.
-§ 2 Die von der Generalversammlung beschlossenen Änderungen des Übereinkommens selbst treten zwölf Monate nach Genehmigung durch zwei Drittel der Mit-
 
 26
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
-gliedstaaten für alle Mitgliedstaaten in Kraft mit Ausnahme der Mitgliedstaaten, die
+§ 2 Die von der Generalversammlung beschlossenen Änderungen des Übereinkommens selbst treten zwölf Monate nach Genehmigung durch zwei Drittel der Mitgliedstaaten für alle Mitgliedstaaten in Kraft mit Ausnahme der Mitgliedstaaten, die
 vor Inkrafttreten der Änderungen erklären, dass sie ihnen nicht zustimmen.
 § 3 Die von der Generalversammlung beschlossenen Änderungen der Anhänge zum
 Übereinkommen treten zwölf Monate nach Genehmigung durch die Hälfte der
@@ -1562,14 +1557,14 @@ selbst treten für alle Mitgliedstaaten am ersten Tage des zwölften Monats nach
 Monat in Kraft, in dem der Generalsekretär sie den Mitgliedstaaten mitgeteilt hat.
 Innerhalb von vier Monaten, gerechnet vom Tage der Mitteilung, können die Mitgliedstaaten Widerspruch erheben. Erhebt ein Viertel der Mitgliedstaaten Widerspruch, treten die Änderungen nicht in Kraft. Wenn ein Mitgliedstaat innerhalb der
 Frist von vier Monaten gegen einen Beschluss des Revisionsausschusses Widerspruch erhebt und das Übereinkommen kündigt, wird die Kündigung in dem Zeitpunkt wirksam, der für das Inkrafttreten dieses Beschlusses vorgesehen ist.
-§ 3 Die vom Revisionsausschuss beschlossenen Änderungen der Anhänge zum
-Übereinkommen treten für alle Mitgliedstaaten am ersten Tage des zwölften Monats
 27
 
 0.742.403.12
 
 Eisenbahnen
 
+§ 3 Die vom Revisionsausschuss beschlossenen Änderungen der Anhänge zum
+Übereinkommen treten für alle Mitgliedstaaten am ersten Tage des zwölften Monats
 nach dem Monat in Kraft, in dem der Generalsekretär sie den Mitgliedstaaten mitgeteilt hat. Die vom Fachausschuss RID oder vom Fachausschuss für technische
 Fragen beschlossenen Änderungen treten für alle Mitgliedstaaten am ersten Tage des
 sechsten Monats nach dem Monat in Kraft, in dem der Generalsekretär sie den
@@ -1614,8 +1609,6 @@ Depositar sind die, die in Teil VII des Wiener Übereinkommens vom 23. Mai 19697
 über das Recht der Verträge aufgeführt sind.
 § 2 Im Falle von Streitigkeiten zwischen einem Mitgliedstaat und dem Depositar
 hinsichtlich der Funktionen des Depositars hat der Depositar oder der betreffende
-Mitgliedstaat den Streitpunkt den übrigen Mitgliedstaaten zur Kenntnis zu bringen
-oder sie gegebenenfalls dem Verwaltungsausschuss zur Entscheidung vorzulegen.
 
 7
 
@@ -1623,11 +1616,13 @@ oder sie gegebenenfalls dem Verwaltungsausschuss zur Entscheidung vorzulegen.
 
 SR 0.111
 
-Änd. des COTIF. Prot. von 1999
-
-Art. 37
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
+
+Mitgliedstaat den Streitpunkt den übrigen Mitgliedstaaten zur Kenntnis zu bringen
+oder sie gegebenenfalls dem Verwaltungsausschuss zur Entscheidung vorzulegen.
+Art. 37
 
 Beitritt zum Übereinkommen
 
@@ -1662,19 +1657,18 @@ der Organisation sind. Letztere dürfen ihre Rechte, insbesondere das Stimmrecht
 nur in dem Umfange wahrnehmen, wie § 2 es zulässt. Die regionale Organisation
 besitzt kein Stimmrecht hinsichtlich des Titels IV.
 § 4 Hinsichtlich der Beendigung der Mitgliedschaft gilt Artikel 41 entsprechend.
+
+29
+
+0.742.403.12
 Art. 39
+
+Eisenbahnen
 
 Assoziierte Mitglieder
 
 § 1 Jeder Staat, in dessen Gebiet eine Eisenbahninfrastruktur betrieben wird, kann
 assoziiertes Mitglied der Organisation werden. Artikel 37 §§ 2 bis 5 findet entsprechende Anwendung.
-
-29
-
-0.742.403.12
-
-Eisenbahnen
-
 § 2 Ein assoziiertes Mitglied kann an den Arbeiten der in den in Artikel 13 § 1
 Buchstaben a) und c) bis f) genannten Organe nur mit beratender Stimme teilnehmen. Ein assoziiertes Mitglied kann nicht zum Mitglied des Verwaltungsausschusses
 bestimmt werden. Es trägt zu den Ausgaben der Organisation mit 0,25 Prozent der
@@ -1720,16 +1714,16 @@ Erklärungen und Vorbehalte zum Übereinkommen
 
 § 1 Jeder Mitgliedstaat kann jederzeit erklären, dass er bestimmte Anhänge zum
 Übereinkommen in ihrer Gesamtheit nicht anwenden wird. Im Übrigen sind Vorbehalte sowie Erklärungen, einzelne Bestimmungen des Übereinkommens selbst
+30
+
+Änd. des COTIF. Prot. 1999
+
+0.742.403.12
+
 oder der Anhänge nicht anzuwenden, nur zulässig, soweit die Zulässigkeit solcher
 Vorbehalte und Erklärungen darin ausdrücklich vorgesehen ist.
 § 2 Vorbehalte oder Erklärungen sind an den Depositar zu richten. Sie werden in
 dem Zeitpunkt wirksam, an dem das Übereinkommen für den betreffenden Staat in
-30
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
-
 Kraft tritt. Erklärungen, die nach diesem Zeitpunkt abgegeben werden, werden am
 31. Dezember des auf die Erklärung folgenden Jahres wirksam. Der Depositar
 unterrichtet die Mitgliedstaaten.
@@ -1822,7 +1816,7 @@ werden, soweit möglich, von den Mitgliedstaaten geeignete Massnahmen zur Befrei
 
 32
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -1869,15 +1863,17 @@ folgende Vorrechte und Immunitäten:
 a)
 
 Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrages,
-hinsichtlich der von ihnen bei der Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen, einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Falle von Schäden auf Grund
-eines Unfalles, der durch ein einem Vertreter eines Mitgliedstaates gehörendes oder von ihm geführtes Kraftfahrzeug oder sonstiges Fahrzeug verur33
+hinsichtlich der von ihnen bei der Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen, einschliesslich ihrer mündlichen und schriftlichen
+Äusserungen; diese Immunität gilt jedoch nicht im Falle von Schäden auf
+Grund eines Unfalles, der durch ein einem Vertreter eines Mitgliedstaates
+gehörendes oder von ihm geführtes Kraftfahrzeug oder sonstiges Fahrzeug
+33
 
 0.742.403.12
 
 Eisenbahnen
 
-sacht wurde, oder im Fall eines Verstosses gegen die für das betreffende
-Fahrzeug geltenden Verkehrsvorschriften;
+verursacht wurde, oder im Fall eines Verstosses gegen die für das betreffende Fahrzeug geltenden Verkehrsvorschriften;
 b)
 
 Immunität von Festnahme und Untersuchungshaft, ausser wenn sie auf frischer Tat ertappt werden;
@@ -1937,7 +1933,7 @@ zu erhebenden Steuerbetrages zu berücksichtigen; die Mitgliedstaaten sind
 nicht verpflichtet, diese Steuerbefreiung für Entschädigungen und Ruhegehälter sowie Hinterbliebenenrenten zu gewähren, welche die Organisation
 den ehemaligen Mitgliedern ihres Personals oder den nach ihnen Anspruchsberechtigten zahlt;
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -2047,7 +2043,7 @@ oder diese Mitgliedstaaten sowie sonstige Vereinbarungen schliessen, um die wirk
 
 36
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 Anhang A zum Übereinkommen
@@ -2082,13 +2078,13 @@ einem einzigen dieser Staaten zugehören, betrieben wird.
 Beförderung von Personen auf der Schiene ist und der einen Antrag auf Beitritt zum
 Übereinkommen stellt, kann sich dabei vorbehalten, diese Einheitlichen Rechtsvorschriften nur auf Beförderungen auf einem Teil der in seinem Gebiet gelegenen
 Eisenbahninfrastruktur anzuwenden. Dieser Teil der Eisenbahninfrastruktur muss
+genau bezeichnet sein und an eine Eisenbahninfrastruktur eines Mitgliedstaates
 37
 
 0.742.403.12
 
 Eisenbahnen
 
-genau bezeichnet sein und an eine Eisenbahninfrastruktur eines Mitgliedstaates
 anschliessen. Hat ein Staat einen solchen Vorbehalt eingelegt, so gelten diese Einheitlichen Rechtsvorschriften nur,
 a)
 
@@ -2144,7 +2140,7 @@ d)
 
 «Fahrzeug» Kraftfahrzeuge oder Anhänger, die aus Anlass einer Personenbeförderung befördert werden.
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 4
 
@@ -2257,7 +2253,7 @@ die
 
 40
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -2359,7 +2355,7 @@ Anzahl und die Masse der Gepäckstücke mit den Angaben im Gepäckschein überei
 
 42
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 17
 
@@ -2464,7 +2460,7 @@ in seiner Gegenwart nachzuprüfen, um einen von ihm behaupteten Schaden festzust
 
 44
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -2572,7 +2568,7 @@ Unterhalt gewährt hat, richtet sich nach Landesrecht.
 
 46
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 28
 
@@ -2679,7 +2675,7 @@ des Artikels 51, und der Titel VI finden in diesem Fall keine Anwendung.
 
 48
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 34
 
@@ -2781,7 +2777,7 @@ Artikel 22 § 3 verlangt wurde, ausgeliefert oder zu seiner Verfügung bereitges
 worden ist.
 50
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -2885,7 +2881,7 @@ eine Entschädigung verlangen, deren Betrag den Beförderungspreis nicht überst
 
 52
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 45
 
@@ -2991,7 +2987,7 @@ der dadurch entsteht, dass er seinen Verpflichtungen nicht nachgekommen
 ist, die sich für ihn
 1. aus Artikel 10, 14 und 20,
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3087,7 +3083,7 @@ der Beklagte seinen Wohnsitz oder seinen gewöhnlichen Aufenthalt oder seine
 Hauptniederlassung oder die Zweigniederlassung oder Geschäftsstelle hat, die den
 56
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3218,7 +3214,7 @@ beruft, hat dies zu beweisen. Weitere Reklamationen, die denselben Anspruch betr
 
 58
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -3299,7 +3295,7 @@ Artikeln 61 und 62 abweichen.
 
 60
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 Anhang B zum Übereinkommen8
@@ -3332,7 +3328,7 @@ oder auf Binnengewässern auf Linien durchgeführt wird, die in die in Artikel 2
 des Übereinkommens vorgesehene Liste der Linien eingetragen sind.
 § 5 Diese Einheitlichen Rechtsvorschriften finden keine Anwendung auf Beförderungen zwischen Bahnhöfen auf dem Gebiet von Nachbarstaaten, wenn die Infrastruktur dieser Bahnhöfe von einem oder mehreren Infrastrukturbetreibern, die
 einem einzigen dieser Staaten zugehören, betrieben wird.
-
+§ 6 Jeder Staat, der Vertragspartei eines anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommens über die durchgehende internationale
 8
 
 Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft seit
@@ -3344,7 +3340,6 @@ Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft s
 
 Eisenbahnen
 
-§ 6 Jeder Staat, der Vertragspartei eines anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommens über die durchgehende internationale
 Beförderung von Gütern auf der Schiene ist und der einen Antrag auf Beitritt zum
 Übereinkommen stellt, kann sich dabei vorbehalten, diese Einheitlichen Rechtsvorschriften nur auf Beförderungen auf einem Teil der in seinem Gebiet gelegenen
 Eisenbahninfrastruktur anzuwenden. Dieser Teil der Eisenbahninfrastruktur muss
@@ -3396,17 +3391,18 @@ c)
 
 «Allgemeine Beförderungsbedingungen» die in Form von Allgemeinen Geschäftsbedingungen oder Tarifen in jedem Mitgliedstaat zu Recht bestehenden Bedingungen des Beförderers, die mit Abschluss des Beförderungsvertrages dessen Bestandteil geworden sind;
 
-Änd. des COTIF. Prot. von 1999
-
 d)
+
+«intermodale Transporteinheit» Container, Wechselbehälter, Sattelauflieger
+oder sonstige vergleichbare Ladeeinheiten, die im intermodalen Verkehr
+verwendet werden.
+
+Änd. des COTIF. Prot. 1999
 
 Art. 4
 
 0.742.403.12
 
-«intermodale Transporteinheit» Container, Wechselbehälter, Sattelauflieger
-oder sonstige vergleichbare Ladeeinheiten, die im intermodalen Verkehr
-verwendet werden.
 Abweichungen
 
 § 1 Die Mitgliedstaaten können Abkommen schliessen, die Abweichungen von
@@ -3443,16 +3439,15 @@ weiterhin diesen Einheitlichen Rechtsvorschriften unterliegt.
 Unterschrift kann durch einen Stempelaufdruck, einen maschinellen Buchungsvermerk oder in sonst geeigneter Weise ersetzt werden.
 § 4 Der Beförderer hat die Übernahme des Gutes auf dem Frachtbriefdoppel in
 geeigneter Weise zu bescheinigen und das Doppel dem Absender zu übergeben.
-
+§ 5 Der Frachtbrief hat nicht die Bedeutung eines Konnossementes.
+§ 6 Für jede Sendung ist ein Frachtbrief zu verwenden. Soweit zwischen dem Absender und dem Beförderer nichts anderes vereinbart ist, darf ein Frachtbrief nur die
+Ladung eines einzigen Wagens zum Gegenstand haben.
 63
 
 0.742.403.12
 
 Eisenbahnen
 
-§ 5 Der Frachtbrief hat nicht die Bedeutung eines Konnossementes.
-§ 6 Für jede Sendung ist ein Frachtbrief zu verwenden. Soweit zwischen dem Absender und dem Beförderer nichts anderes vereinbart ist, darf ein Frachtbrief nur die
-Ladung eines einzigen Wagens zum Gegenstand haben.
 § 7 Im Falle einer Beförderung, die das Zollgebiet der Europäischen Gemeinschaft
 oder das Gebiet, in dem das gemeinsame Versandverfahren angewendet wird, berührt, muss jede Sendung von einem Frachtbrief, der den Erfordernissen des Artikels 7 entspricht, begleitet sein.
 § 8 Die internationalen Verbände der Beförderer legen im Einvernehmen mit den
@@ -3467,9 +3462,6 @@ Art. 7
 Inhalt des Frachtbriefes
 
 § 1 Der Frachtbrief muss folgende Angaben enthalten:
-
-64
-
 a)
 
 Ort und Datum der Ausstellung;
@@ -3517,16 +3509,19 @@ k)
 die Nummer des Eisenbahnfahrzeugs, wenn es auf eigenen Rädern rollt und
 als Beförderungsgut aufgegeben wird;
 
-Änd. des COTIF. Prot. von 1999
-
 l)
-
-0.742.403.12
 
 ausserdem, bei intermodalen Transporteinheiten, die Art, die Nummer oder
 die zu ihrer Identifizierung erforderlichen sonstigen Merkmale;
 
 m) die Bruttomasse des Gutes oder die Angabe der Menge in anderer Form;
+
+64
+
+Änd. des COTIF. Prot. 1999
+
+0.742.403.12
+
 n)
 
 ein genaues Verzeichnis der von den Zoll- und sonstigen Verwaltungsbehörden verlangten Urkunden, die dem Frachtbrief beigegeben sind oder dem
@@ -3596,16 +3591,15 @@ der Absender die im RID vorgeschriebenen Angaben unterlassen hat.
 § 2 Trägt der Beförderer auf Verlangen des Absenders Angaben in den Frachtbrief
 ein, wird bis zum Beweis des Gegenteils vermutet, dass der Beförderer hierbei im
 Namen des Absenders gehandelt hat.
+§ 3 Enthält der Frachtbrief die in Artikel 7 § 1 Buchstabe p) bezeichnete Angabe
+nicht, so haftet der Beförderer für alle Kosten und Schäden, die dem Verfügungsberechtigten infolge dieser Unterlassung entstehen.
 
 65
 
 0.742.403.12
+Art. 9
 
 Eisenbahnen
-
-§ 3 Enthält der Frachtbrief die in Artikel 7 § 1 Buchstabe p) bezeichnete Angabe
-nicht, so haftet der Beförderer für alle Kosten und Schäden, die dem Verfügungsberechtigten infolge dieser Unterlassung entstehen.
-Art. 9
 
 Gefährliche Güter
 
@@ -3643,20 +3637,19 @@ Nummern sowie die Bruttomasse oder die anders angegebene Menge nachprüft. Der
 Beförderer ist nur dann verpflichtet, die Nachprüfung vorzunehmen, wenn ihm
 angemessene Mittel hierfür zur Verfügung stehen. Der Beförderer hat Anspruch auf
 Ersatz der Kosten der Nachprüfung. Das Ergebnis der Nachprüfung ist im Frachtbrief einzutragen.
-
-66
-
-Änd. des COTIF. Prot. von 1999
-
 Art. 12
-
-0.742.403.12
 
 Beweiskraft des Frachtbriefes
 
 § 1 Der Frachtbrief dient bis zum Beweis des Gegenteils als Nachweis für den
 Abschluss und den Inhalt des Beförderungsvertrages sowie für die Übernahme des
 Gutes durch den Beförderer.
+66
+
+Änd. des COTIF. Prot. 1999
+
+0.742.403.12
+
 § 2 Hat der Beförderer das Gut verladen, beweist der Frachtbrief bis zum Beweis
 des Gegenteils den Zustand des Gutes und seiner Verpackung gemäss den Angaben
 im Frachtbrief und bei Fehlen solcher Angaben den äusserlich guten Zustand bei der
@@ -3697,6 +3690,9 @@ Erfüllung verwaltungsbehördlicher Vorschriften
 Ablieferung des Gutes zu erfüllenden zoll- oder sonstigen verwaltungsbehördlichen
 Vorschriften notwendig sind, oder diese Urkunden dem Beförderer zur Verfügung
 zu stellen und diesem alle erforderlichen Auskünfte zu erteilen.
+§ 2 Der Beförderer ist nicht verpflichtet zu prüfen, ob diese Urkunden und Auskünfte richtig und ausreichend sind. Der Absender haftet dem Beförderer für alle aus
+dem Fehlen, der Unvollständigkeit oder Unrichtigkeit der Urkunden und Auskünfte
+entstehenden Schäden, es sei denn, dass den Beförderer ein Verschulden trifft.
 
 67
 
@@ -3704,9 +3700,6 @@ zu stellen und diesem alle erforderlichen Auskünfte zu erteilen.
 
 Eisenbahnen
 
-§ 2 Der Beförderer ist nicht verpflichtet zu prüfen, ob diese Urkunden und Auskünfte richtig und ausreichend sind. Der Absender haftet dem Beförderer für alle aus
-dem Fehlen, der Unvollständigkeit oder Unrichtigkeit der Urkunden und Auskünfte
-entstehenden Schäden, es sei denn, dass den Beförderer ein Verschulden trifft.
 § 3 Der Beförderer haftet für die Folgen des Verlustes oder der unrichtigen Verwendung der im Frachtbrief bezeichneten und diesem beigegebenen oder dem
 Beförderer ausgehändigten Urkunden, es sei denn, dass der Verlust oder der durch
 die unrichtige Verwendung dieser Urkunden verursachte Schaden auf Umständen
@@ -3745,13 +3738,6 @@ gemäss § 5 verfahren.
 Vorschriften entsprechende Verpackung und Bedeckung der Güter zu sorgen. Hat
 der Absender die Güter nicht gemäss diesen Vorschriften verpackt oder bedeckt, so
 kann der Beförderer dies besorgen; die entstandenen Kosten belasten das Gut.
-
-68
-
-0.742.403.12
-
-Änd. des COTIF. Prot. von 1999
-
 Art. 16
 
 Lieferfristen
@@ -3760,6 +3746,13 @@ Lieferfristen
 Fehlt eine Vereinbarung, darf die Lieferfrist jedoch nicht länger sein als diejenige,
 die sich aus den §§ 2–4 ergibt.
 § 2 Vorbehaltlich der §§ 3 und 4 betragen die Höchstlieferfristen:
+
+68
+
+0.742.403.12
+
+Änd. des COTIF. Prot. 1999
+
 a)
 
 b)
@@ -3788,13 +3781,12 @@ Sendungen, die
 – über Linien mit unterschiedlicher Spurweite,
 – zur See oder auf Binnengewässern,
 – auf einer Strasse, wenn keine Schienenverbindung besteht,
+befördert werden;
 
 b)
 
 aussergewöhnliche Verhältnisse, die eine ungewöhnliche Verkehrszunahme
 oder ungewöhnliche Betriebsschwierigkeiten zur Folge haben.
-
-befördert werden;
 
 Die Dauer der Zuschlagsfristen muss aus den Allgemeinen Beförderungsbedingungen ersichtlich sein.
 § 4 Die Lieferfrist beginnt mit der Übernahme des Gutes; sie verlängert sich um die
@@ -3818,18 +3810,18 @@ b)
 Einlagerung des Gutes beim Beförderer oder seine Hinterlegung bei einem
 Spediteur oder in einem öffentlichen Lagerhaus
 
-69
-
-0.742.403.12
-
-Eisenbahnen
-
 steht der Ablieferung an den Empfänger gleich.
 § 3 Nach Ankunft des Gutes am Ort der Ablieferung kann der Empfänger vom
 Beförderer die Übergabe des Frachtbriefes und die Ablieferung des Gutes verlangen.
 Ist der Verlust des Gutes festgestellt oder ist das Gut innerhalb der in Artikel 29 § 1
 vorgesehenen Frist nicht angekommen, so kann der Empfänger seine Rechte aus
 dem Beförderungsvertrag im eigenen Namen gegen den Beförderer geltend machen.
+69
+
+0.742.403.12
+
+Eisenbahnen
+
 § 4 Der Berechtigte kann die Annahme des Gutes auch nach Einlösung des Frachtbriefes und Zahlung der sich aus dem Beförderungsvertrag ergebenden Forderungen
 so lange verweigern, bis seinem Verlangen auf Feststellung eines behaupteten Schadens Folge geleistet ist.
 § 5 Im übrigen erfolgt die Ablieferung des Gutes gemäss den am Ort der Ablieferung geltenden Vorschriften.
@@ -3880,9 +3872,6 @@ gegenteiligen Vermerks des Absenders im Frachtbrief dem Empfänger bereits von
 der Ausstellung des Frachtbriefes an zu.
 § 4 Das Recht des Empfängers zur Änderung des Beförderungsvertrages erlischt,
 wenn er
-
-70
-
 a)
 
 den Frachtbrief eingelöst hat;
@@ -3890,10 +3879,6 @@ den Frachtbrief eingelöst hat;
 b)
 
 das Gut angenommen hat;
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
 
 c)
 
@@ -3906,7 +3891,14 @@ und dieser seine Rechte gemäss Artikel 17 § 3 geltend gemacht hat.
 
 § 5 Hat der Empfänger vorgeschrieben, dass das Gut an einen Dritten abzuliefern
 ist, so ist dieser nicht berechtigt, den Beförderungsvertrag zu ändern.
+
+70
+
+Änd. des COTIF. Prot. 1999
+
 Art. 19
+
+0.742.403.12
 
 Ausübung des Verfügungsrechtes
 
@@ -3924,9 +3916,9 @@ daraus ergeben, dass er eine nachträgliche Änderung nicht oder nur mangelhaft
 ausführt. Er hat jedoch keinen höheren Schadenersatz zu leisten als bei Verlust des
 Gutes.
 § 7 Führt der Beförderer nachträgliche Änderungen des Absenders aus, ohne sich
-das Frachtbriefdoppel vorlegen zu lassen, so haftet er dem Empfänger für den dadurch verursachten Schaden, wenn dem Empfänger das Frachtbriefdoppel übergeben
-worden ist. Der Beförderer hat jedoch keinen höheren Schadenersatz zu leisten als
-bei Verlust des Gutes.
+das Frachtbriefdoppel vorlegen zu lassen, so haftet er dem Empfänger für den
+dadurch verursachten Schaden, wenn dem Empfänger das Frachtbriefdoppel übergeben worden ist. Der Beförderer hat jedoch keinen höheren Schadenersatz zu leisten
+als bei Verlust des Gutes.
 Art. 20
 
 Beförderungshindernisse
@@ -3936,18 +3928,20 @@ Anweisung zu ersuchen, wobei er ihm alle nützlichen Angaben mitteilt, über die
 verfügt.
 § 2 Ist die Weiterbeförderung nicht möglich, so ersucht der Beförderer den Verfügungsberechtigten um eine Anweisung. Kann der Beförderer innerhalb angemessener Frist keine Anweisungen erhalten, so hat er die Massnahmen zu ergreifen, die
 ihm im Interesse des Verfügungsberechtigten die vorteilhaftesten zu sein scheinen.
-71
-
-0.742.403.12
 Art. 21
-
-Eisenbahnen
 
 Ablieferungshindernisse
 
 § 1 Bei einem Ablieferungshindernis hat der Beförderer den Absender davon unverzüglich in Kenntnis zu setzen und seine Anweisungen einzuholen, sofern der
 Absender nicht durch eine Angabe im Frachtbrief verlangt hat, dass ihm das Gut bei
 Eintritt eines Ablieferungshindernisses ohne weiteres zurückgesandt wird.
+
+71
+
+0.742.403.12
+
+Eisenbahnen
+
 § 2 Entfällt das Ablieferungshindernis, bevor Anweisungen des Absenders beim
 Beförderer eingetroffen sind, so ist das Gut dem Empfänger abzuliefern. Der Absender ist davon unverzüglich zu benachrichtigen.
 § 3 Verweigert der Empfänger die Annahme des Gutes, so steht dem Absender das
@@ -3990,18 +3984,18 @@ der Verwahrung nicht in einem angemessenen Verhältnis zum Wert des Gutes
 stehen. Er kann auch in anderen Fällen den Verkauf des Gutes veranlassen, wenn er
 innerhalb einer angemessenen Frist gegenteilige Anweisungen des Verfügungsberechtigten, deren Ausführung ihm billigerweise zugemutet werden kann, nicht
 erhält.
-
-72
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
-
 § 4 Ist das Gut verkauft worden, so ist der Erlös nach Abzug der auf dem Gut lastenden Kosten dem Verfügungsberechtigten zur Verfügung zu stellen. Ist der Erlös
 geringer als diese Kosten, so hat der Absender den Unterschied zu zahlen.
 § 5 Art und Weise des Verkaufs bestimmen sich nach den am Ort, an dem sich das
 Gut befindet, geltenden Gesetzen und Vorschriften oder nach den Gebräuchen dieses
 Ortes.
+
+72
+
+Änd. des COTIF. Prot. 1999
+
+0.742.403.12
+
 § 6 Erteilt der Absender bei Beförderungs- oder Ablieferungshindernissen innerhalb
 angemessener Zeit keine Anweisung und kann das Beförderungs- oder Ablieferungshindernis nicht gemäss §§ 2 und 3 beseitigt werden, so kann der Beförderer das
 Gut an den Absender auf dessen Kosten zurücksenden oder, sofern dies gerechtfertigt ist, vernichten.
@@ -4036,11 +4030,6 @@ b)
 Fehlen oder Mängel der Verpackung bei Gütern, die ihrer Natur nach bei
 fehlender oder mangelhafter Verpackung Verlusten oder Beschädigungen
 ausgesetzt sind;
-73
-
-0.742.403.12
-
-Eisenbahnen
 
 c)
 
@@ -4050,6 +4039,12 @@ d)
 
 natürliche Beschaffenheit gewisser Güter, derzufolge sie gänzlichem oder
 teilweisem Verlust oder Beschädigung, insbesondere durch Bruch, Rost, inneren Verderb, Austrocknen, Verstreuen, ausgesetzt sind;
+
+73
+
+0.742.403.12
+
+Eisenbahnen
 
 e)
 
@@ -4096,14 +4091,15 @@ Aufeinanderfolgende Beförderer
 
 Wird eine Beförderung, die Gegenstand eines einzigen Beförderungsvertrages ist,
 von mehreren aufeinanderfolgenden Beförderern durchgeführt, so tritt jeder Beförderer dadurch, dass er das Gut mit dem Frachtbrief übernimmt, in den Beförderungsvertrag nach Massgabe dieses Frachtbriefes ein und übernimmt die sich daraus
+ergebenden Verpflichtungen. In diesem Fall haftet jeder Beförderer für die Ausführung der Beförderung auf der ganzen Strecke bis zur Ablieferung.
+
 74
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
+
+Art. 27
 
 0.742.403.12
-
-ergebenden Verpflichtungen. In diesem Fall haftet jeder Beförderer für die Ausführung der Beförderung auf der ganzen Strecke bis zur Ablieferung.
-Art. 27
 
 Ausführender Beförderer
 
@@ -4139,13 +4135,13 @@ dem sie am Ort der Neuaufgabe angekommen ist.
 Beförderungsvertrag diesen Einheitlichen Rechtsvorschriften nicht unterstellt war,
 sofern sie bei direkter Aufgabe vom ursprünglichen Versandort bis zum Ort der
 endgültigen Ablieferung anzuwenden gewesen wären.
+§ 3 Diese Vermutung gilt ferner, wenn der der Neuaufgabe vorangehende Beförderungsvertrag einem anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommen über die durchgehende internationale Beförderung von
 75
 
 0.742.403.12
 
 Eisenbahnen
 
-§ 3 Diese Vermutung gilt ferner, wenn der der Neuaufgabe vorangehende Beförderungsvertrag einem anderen mit diesen Einheitlichen Rechtsvorschriften vergleichbaren Übereinkommen über die durchgehende internationale Beförderung von
 Gütern auf der Schiene unterstellt war und dieses Übereinkommen eine gleiche
 Rechtsvermutung zugunsten von Sendungen enthält, die gemäss diesen Einheitlichen Rechtsvorschriften aufgegeben wurden.
 Art. 29
@@ -4183,17 +4179,16 @@ Wert des Fahrzeugs, der intermodalen Transporteinheit oder ihrer Bestandteile am
 Tag und am Ort des Verlustes beschränkt. Sind der Tag oder der Ort des Verlustes
 nicht feststellbar, ist die Entschädigung auf den gemeinen Wert am Tag und am Ort
 der Übernahme beschränkt.
-
-76
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
-
 § 4 Der Beförderer hat ausserdem Fracht, entrichtete Zölle und sonstige im Zusammenhang mit der Beförderung des verlorenen Gutes gezahlte Beträge mit Ausnahme
 der Verbrauchsabgaben auf Gütern, die im Steueraussetzungsverfahren befördert
 werden, zu erstatten.
+76
+
+Änd. des COTIF. Prot. 1999
+
 Art. 31
+
+0.742.403.12
 
 Haftung bei Schwund
 
@@ -4242,16 +4237,15 @@ aufgegebenen Eisenbahnfahrzeuges, einer intermodalen Transporteinheit oder ihrer
 Bestandteile ist die Entschädigung auf die Instandsetzungskosten ohne weiteren
 Schadenersatz beschränkt. Die Entschädigung übertsteigt nicht den Betrag, der im
 Fall des Verlustes zu zahlen wäre.
+§ 4 Der Beförderer hat ausserdem in dem in § 1 bezeichneten Verhältnis die in
+Artikel 30 § 4 erwähnten Kosten zu erstatten.
 
 77
 
 0.742.403.12
+Art. 33
 
 Eisenbahnen
-
-§ 4 Der Beförderer hat ausserdem in dem in § 1 bezeichneten Verhältnis die in
-Artikel 30 § 4 erwähnten Kosten zu erstatten.
-Art. 33
 
 Entschädigung bei Überschreitung der Lieferfrist
 
@@ -4294,15 +4288,16 @@ Verlust des Rechtes auf Haftungsbeschränkung
 
 Die in Artikel 15 § 3, Artikel 19 §§ 6 und 7, Artikel 30, 32–35 vorgesehenen Haftungsbeschränkungen finden keine Anwendung, wenn nachgewiesen wird, dass der
 Schaden auf eine Handlung oder Unterlassung des Beförderers zurückzuführen ist,
-78
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
-
 die entweder in der Absicht, einen solchen Schaden herbeizuführen, oder leichtfertig
 und in dem Bewusstsein begangen wurde, dass ein solcher Schaden mit Wahrscheinlichkeit eintreten werde.
+
+78
+
+Änd. des COTIF. Prot. 1999
+
 Art. 37
+
+0.742.403.12
 
 Umrechnung und Verzinsung
 
@@ -4349,14 +4344,15 @@ haftet er dennoch, wenn der Berechtigte nachweist, dass der Verlust, die Beschä
 § 4 Wird eine Seestrecke durch mehrere Unternehmen bedient, die in die Liste der
 Linien gemäss Artikel 24 § 1 des Übereinkommens eingetragen sind, so müssen für
 alle Unternehmen die gleichen Haftungsvorschriften gelten. Sind diese Unternehmen
+auf Antrag mehrerer Mitgliedstaaten in die Liste eingetragen worden, so muss
+ausserdem über die Anwendung dieser Haftungsvorschriften vorher ein Einverständnis unter diesen Staaten erzielt werden.
+
 79
 
 0.742.403.12
 
 Eisenbahnen
 
-auf Antrag mehrerer Mitgliedstaaten in die Liste eingetragen worden, so muss
-ausserdem über die Anwendung dieser Haftungsvorschriften vorher ein Einverständnis unter diesen Staaten erzielt werden.
 § 5 Die gemäss §§ 1 und 4 getroffenen Massnahmen sind dem Generalsekretär
 mitzuteilen. Sie treten frühestens nach Ablauf von 30 Tagen in Kraft, gerechnet vom
 Tag der vom Generalsekretär an die anderen Mitgliedstaaten gerichteten Mitteilung
@@ -4401,17 +4397,16 @@ oder vermutet oder vom Verfügungsberechtigten behauptet, so hat der Beförderer
 nach Art des Schadens den Zustand des Gutes, seine Masse und, soweit möglich, das
 Ausmass und die Ursache des Schadens sowie den Zeitpunkt seines Entstehens
 unverzüglich und, wenn möglich, in Gegenwart des Berechtigten in einer Tatbestandsaufnahme festzuhalten.
-
-80
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
-
 § 2 Dem Berechtigten ist eine Abschrift der Tatbestandsaufnahme unentgeltlich
 auszuhändigen.
 § 3 Erkennt der Berechtigte die Feststellungen in der Tatbestandsaufnahme nicht an,
 so kann er verlangen, dass der Zustand und die Masse des Gutes sowie die Ursache
+80
+
+Änd. des COTIF. Prot. 1999
+
+0.742.403.12
+
 und der Betrag des Schadens von einem durch die Parteien des Beförderungsvertrages oder ein Gericht bestellten Sachverständigen festgestellt werden. Das Verfahren
 richtet sich nach den Gesetzen und Vorschriften des Staates, in dem die Feststellung
 erfolgt.
@@ -4452,16 +4447,17 @@ der Empfänger von dem Zeitpunkt an, in dem er
 3. die ihm gemäss Artikel 17 § 3 oder Artikel 18 § 3 zustehenden Rechte
 geltend gemacht hat.
 
+§ 2 Das dem Empfänger zustehende Klagerecht erlischt jedoch, sobald die vom
+Empfänger gemäss Artikel 18 § 5 bezeichnete Person den Frachtbrief eingelöst, das
+Gut angenommen oder die ihr gemäss Artikel 17 § 3 zustehenden Rechte geltend
+gemacht hat.
+
 81
 
 0.742.403.12
 
 Eisenbahnen
 
-§ 2 Das dem Empfänger zustehende Klagerecht erlischt jedoch, sobald die vom
-Empfänger gemäss Artikel 18 § 5 bezeichnete Person den Frachtbrief eingelöst, das
-Gut angenommen oder die ihr gemäss Artikel 17 § 3 zustehenden Rechte geltend
-gemacht hat.
 § 3 Zur gerichtlichen Geltendmachung von Ansprüchen auf Erstattung von Beträgen, die auf Grund des Beförderungsvertrages gezahlt worden sind, ist nur berechtigt, wer die Zahlung geleistet hat.
 § 4 Zur gerichtlichen Geltendmachung von Ansprüchen aus Nachnahmen ist nur der
 Absender berechtigt.
@@ -4496,9 +4492,10 @@ sich die Klage auf denselben Beförderungsvertrag gründet.
 Anwendung finden, können die Ansprüche auch gegen ihn gerichtlich geltend gemacht werden.
 § 7 Hat der Kläger die Wahl unter mehreren Beförderern, so erlischt sein Wahlrecht, sobald die Klage gegen einen der Beförderer erhoben ist; dies gilt auch, wenn
 der Kläger die Wahl zwischen einem oder mehreren Beförderern und einem ausführenden Beförderer hat.
+
 82
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 46
 
@@ -4622,7 +4619,7 @@ Einrede geltend gemacht werden.
 
 84
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -4699,7 +4696,7 @@ Artikeln 49 und 50 abweichen.
 
 86
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 Anhang C zum Übereinkommen9
@@ -4799,7 +4796,7 @@ Das RID mit Einschluss der Anlage ist auf der Internetseite der Zwischenstaatlic
 
 0.742.403.12
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Anhang D zum Übereinkommen
 
@@ -4864,6 +4861,7 @@ gegebenenfalls die Bezeichnung des Heimatbahnhofs;
 d)
 
 andere im Vertrag über die Verwendung des Wagens vereinbarte Kennzeichen und Anschriften.
+
 89
 
 0.742.403.12
@@ -4916,7 +4914,7 @@ wieder aufgefunden, so kann der Berechtigte binnen sechs Monaten nach Empfang
 der Nachricht über das Wiederauffinden vom Eisenbahnverkehrsunternehmen, dem
 90
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -4959,9 +4957,8 @@ Haftung für Bedienstete und andere Personen
 
 § 1 Die Parteien des Vertrages haften für ihre Bediensteten und für andere Personen, deren sie sich zur Erfüllung des Vertrages bedienen, soweit diese Bediensteten
 und anderen Personen in Ausübung ihrer Verrichtungen handeln.
-§ 2 Haben die Parteien des Vertrages nichts anderes vereinbart, so gelten die
-Betreiber der Eisenbahninfrastruktur, auf der das Eisenbahnverkehrsunternehmen
-den Wagen als Beförderungsmittel verwendet, als Personen, deren sich das Eisenbahnverkehrsunternehmen bedient.
+§ 2 Haben die Parteien des Vertrages nichts anderes vereinbart, so gelten die Betreiber der Eisenbahninfrastruktur, auf der das Eisenbahnverkehrsunternehmen den
+Wagen als Beförderungsmittel verwendet, als Personen, deren sich das Eisenbahnverkehrsunternehmen bedient.
 § 3 Die §§ 1 und 2 gelten auch bei Subrogation nach Artikel 8.
 91
 
@@ -5012,7 +5009,7 @@ ist.
 
 0.742.403.12
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Anhang E zum Übereinkommen11
 
@@ -5124,7 +5121,7 @@ erweitern oder die Haftung für Sachschäden der Höhe nach begrenzen.
 
 94
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -5242,7 +5239,7 @@ beweist, dass der Schaden nicht durch ihr Verschulden verursacht worden ist.
 
 96
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -5356,7 +5353,7 @@ hat, trägt jede Partei des Vertrages den Schaden, den sie erlitten hat, selbst.
 
 98
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -5466,7 +5463,7 @@ oder der Beförderer gemäss Artikel 18 haften.
 
 100
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 20
 
@@ -5541,7 +5538,7 @@ ihm die Klage in dem Verfahren gegen ihn selbst zugestellt worden ist.
 
 102
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 Anhang F zum Übereinkommen12
@@ -5595,17 +5592,18 @@ den Bau, Betrieb, die Instandhaltung oder Sicherheitsaspekte oder auf ein
 Verfahren betreffend Eisenbahnmaterial bezieht, und die keine technische
 Norm ist;
 
+e)
+
+«technische Norm» eine von einem anerkannten internationalen Normungsinstitut im dafür geltenden Verfahren angenommene freiwillige Norm;
+
 Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft seit
 1. Dez. 2010 (AS 2011 5075).
 
 103
 
 0.742.403.12
-e)
 
 Eisenbahnen
-
-«technische Norm» eine von einem anerkannten internationalen Normungsinstitut im dafür geltenden Verfahren angenommene freiwillige Norm;
 
 f)
 
@@ -5672,18 +5670,18 @@ b)
 
 jede regionale Organisation gemäss Artikel 2 Buchstabe x) der ATMF;
 
-104
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
-
 c)
 
 jedes nationale oder internationale Normungsinstitut, das mit Normierung im
 Eisenbahnwesen befasst ist; Artikel 3 § 2 ist Rechnung zu tragen;
 
+104
+
+Änd. des COTIF. Prot. 1999
+
 d)
+
+0.742.403.12
 
 jeder repräsentative internationale Verband, für dessen Mitglieder bei der
 Ausübung ihrer Tätigkeit das Vorhandensein einheitlicher technischer Normen für Eisenbahnmaterial aus Gründen der Sicherheit und Wirtschaftlichkeit unerlässlich ist.
@@ -5731,6 +5729,7 @@ fassen.
 § 2 Die Abschätzung hat die voraussichtlichen Auswirkungen für alle Vertragsstaaten, Betreiber und sonstigen Betroffenen anzugeben. Hat der Antrag Auswirkungen
 auf andere ETV als die, worauf sich der Antrag unmittelbar bezieht, so sind diese
 Schnittstellen ebenfalls zu berücksichtigen.
+
 105
 
 0.742.403.12
@@ -5801,19 +5800,19 @@ Bewertung der Konformität mit den Bestimmungen der ETV angewendet
 werden müssen. Diese Verfahren stützen sich auf die in einer allgemeinen
 ETV gemäss § 8 festgelegten Bewertungsmodule;
 
+106
+
+Änd. des COTIF. Prot. 1999
+
+0.742.403.12
+
 f)
 
 die Strategie zur Umsetzung der ETV anzugeben. Insbesondere sind die zu
 erreichenden Etappen festzulegen, damit sich schrittweise ein Übergang vom
-
-106
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
-
 gegebenen Zustand zum Endzustand, in dem die ETV allgemein eingehalten
 werden, ergibt; für jede Phase sind geeignete Übergangsbestimmungen aufzunehmen;
+
 g)
 
 für das betreffende Personal die Bedingungen in Bezug auf die berufliche
@@ -5851,15 +5850,14 @@ a)
 
 der Entscheidung, ob die entsprechende ETV gemäss Artikel 6 und 8 zu ändern ist; und
 
-b)
-
-Empfehlungen für gerechtfertigte vorläufige Lösungen.
-
 107
 
 0.742.403.12
+b)
 
 Eisenbahnen
+
+Empfehlungen für gerechtfertigte vorläufige Lösungen.
 
 § 2 Die Vertragsstaaten, regionalen Organisationen und Bewertungseinrichtungen
 sind verpflichtet, den Generalsekretär unverzüglich zu unterrichten, wenn sie in
@@ -5910,7 +5908,7 @@ b)
 
 In der AS nicht veröffentlicht.
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 12
 
@@ -5930,8 +5928,9 @@ widerrufen und dies dem Generalsekretär mitteilen.
 § 2 Wurde eine ETV angenommen oder geändert , so hat der Vertragsstaat sicher zu
 stellen, dass der Generalsekretär – mit Begründung – über diejenigen nationalen
 technischen Anforderungen gemäss § 1 Kenntnis erlangt, die weiterhin einzuhalten
-sind, um die technische Kompatibilität zwischen den Fahrzeugen und seinem betroffenen Netz sicherzustellen; dies schliesst nationale Vorschriften ein, die für «offene
-Punkte» in den ETV und für die in der ETV ordnungsgemäss bezeichnete Sonderfälle gelten.
+sind, um die technische Kompatibilität zwischen den Fahrzeugen und seinem betroffenen Netz sicherzustellen; dies schliesst nationale Vorschriften ein, die für
+«offene Punkte» in den ETV und für die in der ETV ordnungsgemäss bezeichnete
+Sonderfälle gelten.
 Die Informationen haben die Angabe des/r «offenen Punkt(e)s» und/oder des/der
 «Sonderfalls/Sonderfälle» in der ETV zu enthalten, auf die sich jede nationale
 technische Anforderung bezieht.
@@ -5981,7 +5980,7 @@ Die erklärte Äquivalenz ist im Referenzdokument gemäss § 3 in einer Äquival
 
 110
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 Anlage
@@ -6111,7 +6110,7 @@ den TSI gelten.
 
 112
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -6168,6 +6167,11 @@ d)
 «Fachausschuss für technische Fragen» den in Artikel 13 § 1 Buchstabe f)
 des Übereinkommens vorgesehenen Ausschuss;
 
+da) «Auftraggeber» eine öffentliche oder private Stelle, die den Entwurf
+und/oder den Bau oder die Erneuerung oder Umrüstung eines Teilsystems in
+Auftrag gibt. Bei dieser Stelle kann es sich um ein Eisenbahnunternehmen,
+einen Infrastrukturbetreiber oder einen Halter oder um den für die Durchführung eines Vorhabens verantwortlichen Konzessionsinhaber handeln;
+
 14
 
 114
@@ -6175,14 +6179,10 @@ des Übereinkommens vorgesehenen Ausschuss;
 Fassung gemäss Beschluss des Revisionsausschusses vom 10. Dez. 2009, in Kraft seit
 1. Dez. 2010 (AS 2011 5075).
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
-da) «Auftraggeber» eine öffentliche oder private Stelle, die den Entwurf
-und/oder den Bau oder die Erneuerung oder Umrüstung eines Teilsystems in
-Auftrag gibt. Bei dieser Stelle kann es sich um ein Eisenbahnunternehmen,
-einen Infrastrukturbetreiber oder einen Halter oder um den für die Durchführung eines Vorhabens verantwortlichen Konzessionsinhaber handeln;
 e)
 
 «Vertragsstaat» einen Mitgliedstaat der Organisation, der zu diesen Einheitlichen Rechtsvorschriften keine Erklärung gemäss Artikel 42 § 1 Satz 1 des
@@ -6230,17 +6230,16 @@ l)
 m) «Untersuchung» ein zum Zweck der Verhütung von Unfällen und Störungen
 durchgeführtes Verfahren, das die Sammlung und Auswertung von Informationen, die Erarbeitung von Schlussfolgerungen einschliesslich der Feststellung der Ursachen (Handlungen, Unterlassungen, Ereignisse oder Bedingungen, oder eine Kombination davon, die zum Unfall oder zur Störung führten)
 und gegebenenfalls die Abgabe von Sicherheitsempfehlungen umfasst;
+n)
+
+«Halter» die Person oder Stelle, die als Eigentümerin oder sonst Verfügungsberechtigte das Fahrzeug als Beförderungsmittel wirtschaftlich nutzt
+und als solche in das Fahrzeugregister gemäss Artikel 13 eingetragen ist;
 
 115
 
 0.742.403.12
 
 Eisenbahnen
-
-n)
-
-«Halter» die Person oder Stelle, die als Eigentümerin oder sonst Verfügungsberechtigte das Fahrzeug als Beförderungsmittel wirtschaftlich nutzt
-und als solche in das Fahrzeugregister gemäss Artikel 13 eingetragen ist;
 
 o)
 
@@ -6303,14 +6302,15 @@ y)
 eines Teils davon, wobei die Gesamtleistung des Teilsystems nicht verändert
 wird;
 
+ya) «RID» Anhang C zum Übereinkommen;
+
 116
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
+
+z)
 
 0.742.403.12
-
-ya) «RID» Anhang C zum Übereinkommen;
-z)
 
 «schwerer Unfall» jede Zugkollision oder Zugentgleisung mit mindestens
 einem Todesopfer oder mindestens fünf Schwerverletzten oder mit beträchtlichem Schaden für das Rollmaterial, die Eisenbahninfrastruktur oder die
@@ -6325,8 +6325,7 @@ bb) «Teilsysteme» das Ergebnis der in den ETV angeführten Unterteilung des
 Eisenbahnsystems; diese Teilsysteme, für die grundlegende Anforderungen
 festzulegen sind, können struktureller oder funktionaler Art sein;
 cc) «technische Zulassung» das von der zuständigen Behörde durchgeführte
-Verfahren für die Genehmigung des Einsatzes eines Eisenbahnfahrzeugs
-oder sonstigen Eisenbahnmaterials im internationalen Verkehr oder für die
+Verfahren für die Genehmigung des Einsatzes eines Eisenbahnfahrzeugs oder sonstigen Eisenbahnmaterials im internationalen Verkehr oder für die
 Genehmigung der Bauart;
 dd) «technisches Zertifikat» den amtlichen Nachweis für eine erfolgreiche technische Zulassung in der Form eines gültigen Bauartzertifikats oder Betriebszertifikats;
 ee) «technisches Verzeichnis» (Technical File) die im Zusammenhang mit dem
@@ -6337,10 +6336,10 @@ Gegenstands (Gegenstände) erforderlichen Merkmale aufgeführt sind;
 eea) «TSI» eine gemäss den Richtlinien 96/48/EG, 2001/16/EG und 2008/57/EG
 angenommene technische Spezifikation für die Interoperabilität, womit alle
 Teilsysteme oder Teile davon abgedeckt werden, um die grundlegenden Anforderungen zu erfüllen und die Interoperabilität des Eisenbahnsystems sicherzustellen;
-ff) «Bauart» die grundlegenden Entwurfsmerkmale des Eisenbahnfahrzeugs
-oder sonstigen Eisenbahnmaterials, die durch ein einzelnes Prüfzertifikat abgedeckt werden, das im Bewertungsmodul SB der ETV beschrieben wird;
+ff) «Bauart» die grundlegenden Entwurfsmerkmale des Eisenbahnfahrzeugs oder sonstigen Eisenbahnmaterials, die durch ein einzelnes Prüfzertifikat abgedeckt werden, das im Bewertungsmodul SB der ETV beschrieben wird;
 gg) «Umrüstung» umfangreiche Änderungsarbeiten an einem Teilsystem oder
 Teil davon, womit die Gesamtleistung des Teilsystems verbessert wird.
+
 117
 
 0.742.403.12
@@ -6411,7 +6410,7 @@ sofern die geltenden ETV, aufgrund derer das Eisenbahnfahrzeug oder sonstige Eis
 
 118
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -6527,7 +6526,7 @@ Aufgaben im Zusammenhang mit den Bewertungen notwendig sind; ferner
 
 120
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -6628,7 +6627,7 @@ ETV durchgeführten Überprüfungen anzuerkennen. Für den anderen Teil des Fahr
 
 122
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -6748,7 +6747,7 @@ a)
 
 der Hersteller;
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 b)
 
@@ -6854,7 +6853,7 @@ beseitigen, nicht innerhalb der gesetzten Frist Folge leistet; oder
 
 126
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 c)
 
@@ -6934,8 +6933,7 @@ den (die) Bewertungsbericht(e) als Beilage(n) enthalten;
 
 e)
 
-gegebenenfalls alle ausgestellten relevanten (Übereinstimmungs- und
-Überprüfungs-) Erklärungen angeben;
+gegebenenfalls alle ausgestellten relevanten (Übereinstimmungs- und Überprüfungs-) Erklärungen angeben;
 
 f)
 
@@ -6980,7 +6978,7 @@ die der Zulassung und alle sonstigen Dokumente handelt, die ganz oder teilweise
 
 128
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -7072,7 +7070,7 @@ Betriebszertifikat beigefügten Instandhaltungsverzeichnis, in den ETV, in den b
 Vorschriften vorgeschrieben ist.
 130
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 0.742.403.12
 
@@ -7162,7 +7160,7 @@ von schweren Beschädigungen, Anforderungen betreffend unabhängige staatliche
 Untersuchungseinrichtungen sowie die Form und den Inhalt von Berichten vorbereiten und annehmen. Er kann auch die Werte/Zahlen in § 2 und Artikel 2 Buchstabe ff) ändern.
 132
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
 Art. 17
 
@@ -7241,9 +7239,9 @@ Schiedsgericht unterbreitet werden.
 
 0.742.403.12
 
-Änd. des COTIF. Prot. von 1999
+Änd. des COTIF. Prot. 1999
 
-Geltungsbereich am 31. Mai 201315
+Geltungsbereich am 6. Mai 201515
 Vertragsstaaten
 
 Ratifikation
@@ -7256,15 +7254,17 @@ Belgien
 Bosnien und Herzegowina
 Bulgarien
 Dänemark
-Deutschland
-Estland*
+Deutschlang
+Estland* b
 Europäische Union
 Finnland
-Frankreich*
+Frankreich* c
+Georgien* a
 Griechenland
 Iran
+Italien
 Kroatien
-Lettland* b
+Lettland*
 Liechtenstein
 Litauen*
 Luxemburg
@@ -7273,21 +7273,20 @@ Mazedonien
 Monaco*
 Montenegroa
 Niederlande
-Norwegen*
+Norwegenb
 Österreich*
+Pakistan*
 Polen
 Portugal*
 Rumänien*
 Russland* a
 Schweiz*
-Serbienb
+Serbiend
 Slowakei*
 Slowenien
-Spanien*
+Spanienb
 Syrien
 Tschechische Republik*
-Tunesien
-Türkei
 
 28. September
 4. Februar
@@ -7296,13 +7295,15 @@ Türkei
 16. Mai
 29. November
 29. September
-5. September
+05. September
 20. August
 23. Juni
 4. August
 29. Mai
+24. Oktober
 2. Juni
 15. Juni
+5. Februar
 9. März
 2. April
 13. Mai
@@ -7315,6 +7316,7 @@ Türkei
 11. September
 27. Januar
 22. Januar
+21. Februar
 3. März
 7. April
 8. März
@@ -7326,8 +7328,6 @@ Türkei
 18. Juni
 4. Juli
 22. Dezember
-31. August
-3. April
 
 15
 
@@ -7345,8 +7345,10 @@ Inkrafttreten
 2011 B
 2004
 2006
+2011 B
 2008
 2004 B
+2015
 2001
 2004 B
 2003
@@ -7359,6 +7361,7 @@ Inkrafttreten
 2002
 2005
 2004
+2013 B
 2003
 2005
 2002
@@ -7370,8 +7373,6 @@ Inkrafttreten
 2002
 2005
 2003
-2000
-2006
 
 1. Juli
 1. Juli
@@ -7385,8 +7386,10 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Juli
+1. Mai
 2. Juni
 1. Juli
+5. Februar
 1. Juli
 1. Juli
 1. Juli
@@ -7399,12 +7402,11 @@ Inkrafttreten
 1. Juli
 1. Juli
 1. Juli
+1. September
 1. Juli
 1. Juli
 1. Juli
 1. Februar
-1. Juli
-1. Juli
 1. Juli
 1. Juli
 1. Juli
@@ -7425,8 +7427,10 @@ Inkrafttreten
 2011
 2006
 2006
+2012
 2008
 2006
+2015
 2006
 2006
 2006
@@ -7439,6 +7443,7 @@ Inkrafttreten
 2006
 2006
 2006
+2013
 2006
 2006
 2006
@@ -7450,10 +7455,8 @@ Inkrafttreten
 2006
 2006
 2006
-2006
-2006
 
-AS 2006 3101, 2007 4405, 2009 73, 2011 1933 3615 und 2013 2195.
+AS 2006 3101, 2007 4405, 2009 73, 2011 1933 3615, 2013 2195 und 2015 1617.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -7468,10 +7471,14 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Tunesien
+Türkei
 Ukraine*
 Ungarn
 Vereinigtes Königreich*
 
+31. August
+3. April
 26. Oktober
 15. April
 29. Juni
@@ -7480,26 +7487,41 @@ Vereinigtes Königreich*
 
 Inkrafttreten
 
+2000
+2006
 2007 B
 2004
 2006
 
-1. November 2007
 1. Juli
+1. Juli
+1. November
+1. Juli
+1. Juli
+
 2006
-1. Juli
+2006
+2007
+2006
 2006
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die deutschen,
-französischen und englischen Texte können auf der Interneseite der Zwischenstaatlichen
-Organisation für den Internationalen Eisenbahnverkehr: www.otif.org eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die deutschen, französischen und englischen Texte können auf der
+Interneseite der Zwischenstaatlichen Organisation für den Internationalen Eisenbahnverkehr: www.otif.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Beitritt zum Übereinkommen nach dem 1. Juli 2006.
+Dieser Vertragsstaat hat seinen Vorbehalt gemäss Artikel 42 des Übereinkommens
+zurückgezogen und wendet die Anhänge E (CUI), F (APTU) und G (ATMF) an.
+Dieser Vertragsstaat hat seinen Vorbehalt gemäss Artikel 42 des Übereinkommens
+zurückgezogen und wendet die Anhänge E (CUI) seit dem 3. Februar 2014, F (APTU)
+seit dem 4. März 2014 und G (ATMF) mit Wirkung ab 1. Juli 2015 an.
 Beitritt zum Übereink. zwischen 3. Juni 1999 und dem Inkrafttreten des Prot. 1999.
 
 a
 b
+c
+
+d
 
 Erklärung der Schweizerischen Eidgenossenschaft in Zusammenhang
 mit dem Beitritt der Europäischen Union zum COTIF
@@ -7516,33 +7538,35 @@ und ihren Mitgliedsstaaten sowie mit den Mitgliedsstaaten der Europäischen Frei
 in Widerspruch stehen würden:
 –
 
+16
+17
+
+136
+
 mit den Rechten und Pflichten, die sich aus dem Abkommen vom 21. Juni
 199917 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Güter- und Personenverkehr auf Schiene und
 Strasse ergeben;
 
+SR 0.742.403.1
+SR 0.740.72
+
+Änd. des COTIF. Prot. 1999
+
 –
+
+0.742.403.12
 
 mit den dem obenerwähnten Abkommen entsprechenden Rechten und
 Pflichten des Anhangs P des Übereinkommens vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) in der Fassung
 des Abkommens zur Änderung dieses Übereinkommens vom 21. Juni
 200118;
 
-16
-17
-18
-
-136
-
-SR 0.742.403.1
-SR 0.740.72
-SR 0.632.31
-
-Änd. des COTIF. Prot. von 1999
-
-0.742.403.12
-
 unbeschadet vom Ziel und Zweck des COTIF, aber auch unbeschadet seiner vollständigen Anwendung auf andere Vertragsparteien dieses Übereinkommens, die
 nicht Mitglied der Europäischen Union oder der EFTA sind.»
+
+18
+
+SR 0.632.31
 
 137
 
