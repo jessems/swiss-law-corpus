@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2015-04-08"
-source: "https://www.lexfind.ch/tolv/179766/fr"
+version: "2015-05-06"
+source: "https://www.lexfind.ch/tolv/179767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -117,7 +117,8 @@ j) la commission d’attribution des deux fonds pour le développement des éner
 k) la commission consultative du réseau de distribution de chaleur à partir de l'usine des Cheneviers;
 l) la commission des monuments, de la nature et des sites;
 m) le conseil consultatif du fonds cantonal des monuments, de la nature et des sites;
-n) la commission cantonale de nomenclature.
+n) la commission cantonale de nomenclature;
+o) la commission consultative tripartite sur les rendements des fonds propres. (29)
 Art. 6 (23) Département de l’environnement, des transports et de l’agriculture
 Dépendent du département de l’environnement, des transports et de l’agriculture :
 a) le conseil des déplacements;
@@ -198,9 +199,9 @@ Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
+
 Art. 15 Présidence
 La présidence de la commission :
-
 a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
@@ -280,8 +281,8 @@ par analogie en ce qui concerne le remboursement aux membres de la commission de
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 6.
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
-Art. 30 Notion d’institution subventionnée
 
+Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
 indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
 100 000 F.
@@ -375,6 +376,7 @@ Entrée en vigueur
 14.01.2015
 01.04.2015
 01.04.2015
+29.04.2015
 
 29.08.2012
 01.01.2013
@@ -392,6 +394,7 @@ Entrée en vigueur
 01.01.2015
 08.04.2015
 08.04.2015
+06.05.2015
 
 Modifications :
 1. n. : 7/k
@@ -426,3 +429,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 26. a. : 6/m
 27. n.t. : 3/e
 28. a. : 4/h
+29. n. : 5/o
