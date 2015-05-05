@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2015-03-11"
-source: "https://www.lexfind.ch/tolv/123905/it"
+version: "2015-05-06"
+source: "https://www.lexfind.ch/tolv/123906/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -462,7 +462,6 @@ DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli 
 
 DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
 malattie, per quanto concerne le cure psichiatriche - 19 settembre 2012 (BU 2012, 511).
-DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 19 settembre 2012 (BU 2012, 513).
 DE conc. le convenzioni sottoscritte tra la Clinica psichiatrica cantonale, Mendrisio e gli
 assicuratori malattie - 19 settembre 2012 (BU 2012, 514).
 DE conc. le convenzioni sottoscritte tra la Clinica Viarnetto, Pregassona e gli assicuratori malattie 19 febbraio 2013 (BU 2013, 152).
@@ -475,10 +474,6 @@ maggio 2013 (BU 2013, 292).
 DE conc. la convenzione tariffale tra il gruppo Helsana Assicurazioni SA (Helsana, Progrés,
 Sansan, Avanex, Maxi.ch, Indivo) e il Centro dialisi Dialogo SA, per la remunerazione di
 prestazioni di dialisi - 14 maggio 2013 (BU 2013, 292).
-DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 14 maggio 2013 (BU 2013, 293).
-DE conc. le convenzioni sottoscritte tra l’Organizzazione sociopsichiatrica cantonale, Mendrisio e
-gli assicuratori malattie, per degenze presso la Clinica psichiatrica cantonale - 25 giugno 2013 (BU
-2013, 363).
 DE conc. le convenzioni sottoscritte tra la Clinica Fondazione Varini, Orselina e gli assicuratori
 malattie - 25 giugno 2013 (BU 2013, 364).
 DE conc. la convenzione tariffale tra la Cooperativa di acquisti Helsana, Sanitas, CPT (HSK) e
@@ -499,12 +494,12 @@ staminali ematopoietiche - 25 giugno 2013 (BU 2013, 367).
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie
 - 10 settembre 2013 (BU 2013, 425).
 DE conc. le convenzioni sottoscritte tra la Clinica Sant’Anna, Sorengo e gli assicuratori malattie 26 novembre 2013 (BU 2014, 25).
-
 DE conc. le convenzioni sottoscritte tra la Clinica Ars Medica, Gravesano e gli assicuratori malattie
 - 26 novembre 2013 (BU 2014, 26).
 DE conc. le convenzioni sottoscritte tra l’Ente ospedaliero cantonale (EOC) e gli assicuratori
 malattie - 26 novembre 2013 (BU 2014, 27).
 DE conc. le convenzioni sottoscritte tra la Clinica Luganese SA, Lugano e gli assicuratori malattie 11 dicembre 2013 (BU 2014, 75).
+
 DE conc. le convenzioni sottoscritte tra la Clinica Hildebrand, Brissago e gli assicuratori malattie 9 aprile 2014 (BU 2014, 278).
 DE conc. la convenzione tariffale tra la Cooperativa di acquisti Helsana, Sanitas, CPT e l’Ente
 ospedaliero cantonale per la remunerazione di prestazioni di riabilitazione agli arti inferiori - 15
@@ -542,8 +537,18 @@ gruppo CSS (CSS, Intras, Arcosana e Sanagate) dal 2013 al 2015 - 4 febbraio 2015
 DE conc. la convenzione tra ALOSI – Associazione Logopedisti della Svizzera Italiana e gli
 assicuratori malattie, per la remunerazione del valore del punto tariffale delle prestazioni di
 logopedia secondo la LAMal - 11 febbraio 2015 (BU 2015, 93).
-
 DE conc. l’accordo tariffale sottoscritto tra la Clinica Fondazione Varini e gli assicuratori malattie 11 marzo 2015 (BU 2015, 206).
+DE conc. le convenzioni sottoscritte tra l’Organizzazione sociopsichiatrica cantonale e gli
+assicuratori malattie, per degenze presso la Clinica psichiatrica cantonale - 6 maggio 2015 (BU
+2015, 303).
+
+DE conc. la convenzione tra l’Istituto EAHA di prevenzione e riabilitazione delle malattie vascolari
+e cardiache, Vezia e tarifsuisse, per la riabilitazione ambulatoriale in caso di diabete mellito di tipo
+II secondo il capitolo 11 dell’allegato 1 OPre - 6 maggio 2015 (BU 2015, 304).
+DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
+malattie - 6 maggio 2015 (BU 2015, 305).
+DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 6 maggio 2015 (BU 2015, 305).
+
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
 091/814.30.10.
