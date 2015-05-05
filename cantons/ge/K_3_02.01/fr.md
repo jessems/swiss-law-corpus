@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2014-11-05"
-source: "https://www.lexfind.ch/tolv/178733/fr"
+version: "2015-05-06"
+source: "https://www.lexfind.ch/tolv/178734/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -60,8 +60,8 @@ Art. 2 Autorités compétentes
 1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées à la direction générale de la santé. Celle-ci les adresse pour préavis :
 a) au pharmacien cantonal pour les professions de pharmacien, d'assistant-pharmacien, de droguiste, d'opticien, d'optométriste et de préparateur en pharmacie; (8)
 b) au médecin cantonal pour les autres professions de la santé.
-2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département de l’emploi, des affaires sociales et de la santé (12) (ci-après : département) délivre l’autorisation de
-pratiquer, sous la forme d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
+2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département de l’emploi, des affaires sociales et de la santé (ci-après : département), soit pour lui la direction
+générale de la santé, délivre l’autorisation de pratiquer, sous la forme d’un arrêté, dans les limites des compétences attestées par les diplômes produits.(14)
 Art. 3 (11) Demande d’autorisation
 1 A l'appui de sa demande, l'intéressé doit produire :
 a) le diplôme ou le titre requis en fonction de la profession ou un titre équivalent reconnu par le département;
@@ -707,6 +707,7 @@ a. : chap. XX du titre III, 71, 72, 73, 74, 75
 11. n. : 5/3; n.t. : 3
 12. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 13. a. : 66/4
+14. n.t. : 2/2
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -723,3 +724,4 @@ a. : chap. XX du titre III, 71, 72, 73, 74, 75
 30.04.2014 10.05.2014
 15.05.2014 15.05.2014
 29.10.2014 05.11.2014
+29.04.2015 06.05.2015
