@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35.01"
 title: "Règlement d’application de la loi générale sur les zones de développement"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/171889/fr"
+version: "2015-05-06"
+source: "https://www.lexfind.ch/tolv/171890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31082"
 format: "pdf"
 ---
@@ -162,8 +162,26 @@ c) le plan financier d’exploitation.
 Art. 14 Contrôle
 Un état locatif détaillé doit être remis chaque année avant le 31 décembre, accompagné de toutes pièces justificatives permettant de vérifier si les conditions d’application de la loi et du
 présent règlement sont toujours réunies.
+Art. 14A(14) Fixation des taux de rendements des fonds propres admissibles
+1 Le Conseil d'Etat fixe, sur la base des recommandations émises par la commission consultative tripartite instituée à l'article 14B, le ou les taux de rendement des fonds propres
+admissibles dans les plans financiers pour les opérations de logement soumis à la loi générale sur les zones de développement, du 29 juin 1957, à la loi générale sur le logement et la
+protection des locataires, du 4 décembre 1977, ou à la loi pour la construction de logements d'utilité publique, du 24 mai 2007.
+2 Il publie son arrêté dans la Feuille d'avis officielle lequel est également inséré au recueil systématique de la législation genevoise.
+Art. 14B(14) Commission consultative tripartite
+1 Sur proposition du département de l'aménagement, du logement et de l'énergie, le Conseil d'Etat nomme une commission consultative tripartite (ci‑après : la commission) chargée
+d'établir des recommandations en matière de rendement admissible dans les plans financiers des opérations de logement soumis à la loi générale sur les zones de développement, du
+29 juin 1957, à la loi générale sur le logement et la protection des locataires, du 4 décembre 1977, ou à la loi pour la construction de logements d'utilité publique, du 24 mai 2007.
+2 La commission formule ses recommandations en s'appuyant sur les objectifs de la politique sociale du logement du Conseil d'Etat qui visent à fournir dans la durée des logements
+dont les loyers répondent aux besoins de la population et à permettre une exploitation saine et durable du parc de logements contrôlés.
+3 La commission se compose de :
+a) 2 membres représentant l'Etat, dont un au moins émanant de l'office cantonal du logement et de la planification foncière;
+b) 2 membres présentés par les milieux de défense des locataires;
+c) 2 membres présentés par les associations professionnelles représentatives de l'immobilier ou des caisses de prévoyance activesdans l'immobilier.
+4 La commission est présidée par un représentant de l'Etat.
+5 Les membres de la commission sont rémunérés conformément aux dispositions du règlement sur les commissions officielles, du 10 mars 2010.
 
 Chapitre VI Mesures administratives – Sanctions –
+
 Recouvrement des taxes, des amendes et des frais
 Section 1 Mesures et sanctions
 Art. 15(1) Dispositions applicables
@@ -180,7 +198,6 @@ Les mesures sont ordonnées et les amendes infligées par le département, sous 
 Section 2 Recouvrement
 Art. 18 Taxes d’équipement et frais des mesures d’office
 1 Les taxes d’équipement et les frais résultant des mesures exécutées d’office sont mis à la charge des intéressés par la notification d’un bordereau par le département. Ce bordereau
-
 peut être frappé d’un recours, conformément aux dispositions de l’article 7 de la loi et de l’article 23 du présent règlement.
 2 Lorsque plusieurs personnes sont propriétaires d’un immeuble, elles sont solidairement obligées envers l’Etat au paiement de ces frais.
 3 La créance de l’Etat est productive d’intérêts au taux de 5% l’an dès la notification du bordereau.
@@ -231,6 +248,9 @@ et qu’elles lui soient plus favorables.(4)
 Modifications du 17 décembre 2007
 
 3 Les articles 1 à 3, dans leur nouvelle teneur du 17 décembre 2007, sont applicables dès leur entrée en vigueur aux demandes de renseignement en cours d’instruction. (6)
+Modification du 29 avril 2015
+
+4 Le premier mandat des membres de la commission instituée à l'article 14B échoit simultanément au mandat des membres des autres commissions officielles. (14)
 
 RSG
 
@@ -261,6 +281,7 @@ Entrée en vigueur
 03.11.2010
 03.09.2012
 15.05.2014
+29.04.2015
 
 30.06.1988
 01.10.1992
@@ -275,6 +296,7 @@ Entrée en vigueur
 11.11.2010
 03.09.2012
 15.05.2014
+06.05.2015
 
 Modifications :
 1. n.t. : 15-16
@@ -290,3 +312,4 @@ Modifications :
 11. n. : 2°cons.; n.t. : 5
 12. n.t. : rectification selon 7C/1, B 2 05 (1, 2/4 phr. 1)
 13. n.t. : rectification selon 7C/1, B 2 05 (1)
+14. n. : 14A, 14B, 25/4
