@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/178754/fr"
+version: "2015-05-06"
+source: "https://www.lexfind.ch/tolv/178755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -51,7 +51,8 @@ b) les plans des locaux et les aménagements envisagés;
 c) les documents spécifiques requis pour chacune des institutions concernées.
 3 Chaque lieu d’exploitation fait l’objet d’une demande et d’une autorisation séparées.
 Art. 3 Autorisation
-1 L’autorisation d’exploitation est délivrée contre émolument par le département de l’emploi, des affaires sociales et de la santé (ci-après : département). (13)
+1 L’autorisation d’exploitation est délivrée contre émolument par le département de l’emploi, des affaires sociales et de la santé (ci-après : département), soit pour lui par la direction
+générale de la santé.(14)
 2 La conformité des locaux et des installations aux législations fédérales et cantonales, relatives au travail, à la sécurité et à la salubrité des constructions, ainsi qu’à la lutte contre
 l’incendie, est réservée.
 Art. 4 Création, transformation
@@ -90,8 +91,8 @@ Art. 10(12) Prélèvements et analyses d’échantillons
 Chapitre III Relations entre patients et professionnels de la santé
 Art. 11(11)
 Art. 12 Accompagnement des patients en institutions de santé
-1 En application de l'article 38 de la loi, chaque institution de santé où séjournent des patients propose au médecin cantonal une liste d'accompagnants de patients comprenant leur
 
+1 En application de l'article 38 de la loi, chaque institution de santé où séjournent des patients propose au médecin cantonal une liste d'accompagnants de patients comprenant leur
 prénom, leur nom, leur adresse et leur date de naissance, que le département admet par arrêté.
 2 La cessation d'activité d'un accompagnant de patient, ou tout autre fait pouvant entraîner une modification de son inscription, doit être annoncée par écrit et sans délai au médecin
 cantonal.
@@ -171,9 +172,9 @@ b) répond aux critères de qualité définis par le département.
 Chapitre IV(12) Laboratoires d'analyses médicales
 Section 1 Autorisation
 Art. 25 Autorisation d'exploiter un laboratoire d'analyses médicales (12)
+
 1 L'autorisation d'exploiter un laboratoire d'analyses médicales prévue à l'article 3 est accordée lorsque celui-ci :
 a) est dirigé par un responsable (chef de laboratoire);
-
 b) est organisé de telle sorte que chaque domaine d'analyses est placé sous la responsabilité d'un responsable compétent qui assume personnellement et en tout temps une
 surveillance directe des analyses;
 c) dispose du personnel qualifié nécessaire;
@@ -254,10 +255,10 @@ Art. 35 Dossiers
 Art. 36(12)
 
 Section 4(12) Inspections et contrôles
+
 Art. 37 Inspections périodiques
 Le pharmacien cantonal procède à des inspections périodiques des laboratoires, au sens de l'article 9. Il peut requérir les modifications qu'il juge indispensables pour la poursuite de
 l'exploitation en fonction de l'évolution des normes scientifiques admises et des besoins de l'assurance de qualité.
-
 Art. 38 Contrôles et essais collectifs
 Si des faits venus à sa connaissance le justifient, le pharmacien cantonal peut proposer l'organisation d'essais collectifs pour contrôler la qualification technique des laboratoires et la
 qualité des analyses pratiquées.
@@ -335,10 +336,10 @@ Art. 47(8) Service de garde
 2 Les modalités de garde concernant les services d'ambulances effectuant les transports sanitaires urgents sont définies par la loi relative à la qualité, la rapidité et l'efficacité des
 transports sanitaires urgents, du 29 octobre 1999.
 Art. 48(8) Dossier du patient
+
 1 Tout service d’ambulances est tenu de remplir pour chaque prise en charge de patient, une fiche d’intervention pré-hospitalière IAS qui constitue le dossier du patient.
 2 Une copie anonymisée de la fiche d’intervention pré-hospitalière IAS doit être systématiquement transmise au médecin cantonal pour l’enregistrement, l'analyse et le contrôle, dans
 un délai maximum d’un mois à partir de la date d’intervention, en vue notamment de l'application de l'article 6 du règlement d'application de la loi relative à la qualité, la rapidité et
-
 l'efficacité des transports sanitaires urgents, du 13 juin 2001.
 Art. 48A(12) Médicaments
 1 La direction générale de la santé établit la liste des médicaments soumis à ordonnance médicale pouvant être utilisés par les ambulanciers.
@@ -416,10 +417,10 @@ c) un local pour le stockage des médicaments, d'une superficie d'au moins 25 m 
 d) un local pour l'entreposage des marchandises et du matériel d'au moins 20 m 2 ;
 e) une zone réservée au travail administratif; (5)
 f) des vestiaires, des sanitaires, un deuxième lavabo. (5)
+
 4 Les pharmacies qui entendent procéder à des analyses médicales doivent en outre disposer d'un local pour le prélèvement et d'un local pour les analyses, qui sont munis des
 installations appropriées.
 5 Le pharmacien cantonal fixe par directive le matériel minimum à acquérir pour l'exploitation du laboratoire.
-
 Art. 61 Conditions de stockage
 Les pharmacies doivent être équipées de façon à garantir un stockage adéquat des médicaments permettant de respecter les conditions de conservation prescrites, notamment de
 température.
@@ -499,11 +500,11 @@ d’entrée et la devanture de la pharmacie, ainsi que sur les autres supports c
 ne peut être mentionné qu'avec l'indication de « propriétaire ».(5)
 Art. 77 Conditions spécifiques à l’exécution des analyses médicales
 1 Une autorisation de procéder aux analyses médicales limitée aux analyses des soins de base peut être accordée, contre émolument, à une pharmacie requérante qui :
+
 a) dispose des locaux et des installations prévus à l’article 60, alinéa 4;
 b) compte dans son personnel un professionnel de la santé habilité à effectuer des prélèvements de sang;
 c) peut justifier d’un contrôle de qualité régulier.
 2 La requête doit être adressée au pharmacien cantonal.
-
 Art. 78 Activités relevant d'autres professions et pratiques complémentaires
 1 Il n'est pas autorisé d'exercer, dans la pharmacie, des activités relevant d'une autre profession de la santé, sauf dispositions contraires du présent règlement et l'exploitation de
 rayons d'optique et de droguerie.
@@ -587,11 +588,11 @@ Les drogueries doivent être équipées de façon à garantir un stockage adéqu
 température.
 Art. 89 Documentation
 Chaque droguerie doit détenir ou pouvoir se référer instantanément et facilement :
+
 a) aux législations fédérales et cantonales en vigueur dans sa sphère d'activités;
 b) à des documentations scientifiques récentes relatives à son activité, y compris la pharmacopée.
 
 Section 4 Exploitation
-
 Art. 90 Remise de médicaments
 1 Les droguistes peuvent remettre les médicaments dont la vente en droguerie est admise par l'institut suisse des produits thérapeutiques, soit la liste D. Ils ne peuvent pas honorer une
 ordonnance.
@@ -666,7 +667,6 @@ Art. 107 (8) Sanctions
 Toute infraction au présent règlement peut faire l'objet de sanctions prévues dans la loi.
 
 Chapitre XIII(8) Dispositions finales et transitoires
-
 Art.108(8) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2006.
 Art. 109 (8) Dispositions transitoires
@@ -732,6 +732,8 @@ a. : section 4 du chap. IV du titre II
 (d. : section 5 du chap. IV du titre II >> section 4 du chap. IV du titre II), 36
 13. n.t. : 3/1, 4/2
 25.06.2014
+14. n.t. : 3/1
+29.04.2015
 
 01.07.2007
 05.07.2007
@@ -751,3 +753,4 @@ Modifications :
 10.05.2014
 
 02.07.2014
+06.05.2015
