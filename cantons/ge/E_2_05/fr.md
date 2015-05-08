@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05"
 title: "Loi sur l’organisation judiciaire"
 lang: "fr"
-version: "2014-11-13"
-source: "https://www.lexfind.ch/tolv/171594/fr"
+version: "2015-05-09"
+source: "https://www.lexfind.ch/tolv/171595/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31050"
 format: "pdf"
 ---
@@ -712,7 +712,7 @@ Chapitre I Dispositions générales
 Art. 91 Dotation
 1 Le Tribunal pénal est doté de 20 postes de juge titulaire. (18)
 2 Un nombre équivalent de juges suppléants sont en outre affectés au Tribunal pénal.
-3 10 juges assesseurs sont rattachés au Tribunal criminel.
+3 20 juges assesseurs sont rattachés au Tribunal criminel. (23)
 Art. 92 Allocation des postes
 Siégeant en séance plénière, le Tribunal pénal alloue aux différents tribunaux qui le composent les postes de juge titulaire nécessaires à leur fonctionnement.
 
@@ -1200,3 +1200,5 @@ n.t. : 41/1f
 n.t. : 1/h 3°, 117/1, 118/2c, 132/1 phr. 2
 22. a. : rectification selon 216A/3a, B 1 01 (131/2b ( d. : 131/2c-e >> 131/2b-d))
 13.11.2014 13.11.2014
+23. n.t. : 91/3
+12.03.2015 09.05.2015
