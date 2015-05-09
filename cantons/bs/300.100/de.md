@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "300.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/2855/show_as_json"
+version: "2015-05-10"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/300.100/versions/3410/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21. September 2011 (Stand 1. Januar 2014)
+Vom 21. September 2011 (Stand 10. Mai 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -653,7 +653,7 @@ eine Betriebsbewilligung.
 
 <sup>1</sup> Der Regierungsrat regelt die Einzelheiten. Er erlässt die zum Vollzug dieses Gesetzes sowie des Bundesrechts erforderlichen Verordnungen.
 
-# X. Statistik und Bericht über die Gesundheit der Bevölkerung
+# X. Statistik und Bericht über die Gesundheit der Bevölkerung sowie die Prämienentwicklung \*
 
 ## X.1. Statistik
 
@@ -661,11 +661,13 @@ eine Betriebsbewilligung.
 
 <sup>1</sup> Der Regierungsrat regelt nach anerkannten Normen die Erhebung, die Analyse und die Veröffentlichung der statistischen Daten und der weiteren Indikatoren, die zur Erstellung und Evaluation der kantonalen Gesundheitsplanung und zur Beurteilung der Qualität der medizinischen Versorgung und der Pflege benötigt werden.
 
-## X.2. Bericht über die Gesundheit der Bevölkerung
+## X.2. Berichterstattung \*
 
 ###### § 67
 
-<sup>1</sup> Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt das zuständige Departement regelmässig einen zu veröffentlichenden Bericht über die Gesundheit der Bevölkerung.
+<sup>1</sup> Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt das zuständige Departement regelmässig zu veröffentlichende Berichte über die Versorgung und die Gesundheit der Bevölkerung \*
+
+<sup>2</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Leistungs-, Kosten- und Prämienentwicklung sowie die Massnahmen zur Dämpfung der Höhe der Gesundheitskosten. \*
 
 # XI. Übergangs- und Schlussbestimmungen
 
@@ -717,6 +719,10 @@ KB 24.09.2011
 | 19.12.2013 | 01.01.2014 | § 20 Abs. 5 | geändert | - |
 | 19.12.2013 | 01.01.2013 | § 25 Abs. 3 | geändert | - |
 | 19.12.2013 | 01.01.2013 | § 25 Abs. 4 | eingefügt | - |
+| 10.12.2014 | 10.05.2015 | Titel X. | geändert | - |
+| 10.12.2014 | 10.05.2015 | Titel X.2. | geändert | - |
+| 10.12.2014 | 10.05.2015 | § 67 Abs. 1 | geändert | - |
+| 10.12.2014 | 10.05.2015 | § 67 Abs. 2 | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -734,6 +740,10 @@ KB 24.09.2011
 | § 20 Abs. 5 | 19.12.2013 | 01.01.2014 | geändert | - |
 | § 25 Abs. 3 | 19.12.2013 | 01.01.2013 | geändert | - |
 | § 25 Abs. 4 | 19.12.2013 | 01.01.2013 | eingefügt | - |
+| Titel X. | 10.12.2014 | 10.05.2015 | geändert | - |
+| Titel X.2. | 10.12.2014 | 10.05.2015 | geändert | - |
+| § 67 Abs. 1 | 10.12.2014 | 10.05.2015 | geändert | - |
+| § 67 Abs. 2 | 10.12.2014 | 10.05.2015 | eingefügt | - |
 
 [^1]: SG 111.100.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
