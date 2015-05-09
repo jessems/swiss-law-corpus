@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "132.110"
 title: "Verordnung zum Gesetz über Wahlen und Abstimmungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/13353/de"
+version: "2015-05-10"
+source: "https://www.lexfind.ch/tolv/13356/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3246"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ Wahlverordnung
 
 Verordnung zum Gesetz über Wahlen und Abstimmungen 1) 2) 3)
 (Wahlverordnung)
-Vom 3. Januar 1995 (Stand 1. Januar 2015)
+Vom 3. Januar 1995 (Stand 10. Mai 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 90 des Gesetzes über Wahlen und Abstimmungen
 vom 21. April 1994 4),
 beschliesst:
 
 I. Vorbereitung der Wahlen und Abstimmungen
-§ 1.
+§ 1
 
 Publikation
 
@@ -36,23 +36,17 @@ Wahlvorschläge und deren gesetzliche Erfordernisse sowie auf die zu
 beachtenden Fristen zu enthalten.
 1
 
-§ 2.
+§ 2
 
 Behandlung der Wahlvorschläge
 
-Enthält ein Wahlvorschlag mehr Namen als Sitze zu vergebenoder
-Ämter zu besetzen sind, so werden die letzten Namen gestrichen.
+Enthält ein Wahlvorschlag mehr Namen als Sitze zu vergeben oder
+Ämter zu besetzen sind, so werden die letzten Namen gestrichen. 6)
 2
 § 39 des Gesetzes findet auch Anwendung, wenn für eine Kandidatur
 eine Zustimmungserklärung nach § 37 Abs. 1 lit. d des Gesetzes vorliegt.
-1
-
-§ 3.
-
-Stimmrechtsausweis
-
-Der Stimmrechtsausweis wird als Briefumschlag gestaltet, der sowohl die persönliche Stimmabgabe an der Urne als auch die briefliche
-Stimmabgabe ermöglicht. Er enthält ein abtrennbares Adressfeld.
+3
+Den Wahlvorschlägen werden Ordnungsnummern zugewiesen. 7)
 1
 
 Kurztitel redaktionell berichtigt.
@@ -65,40 +59,87 @@ Von der Bundeskanzlei genehmigt am 16. 1. 1995.
 SG 132.100.
 5)
 § 1 Abs. 2 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+6)
+Fassung vom 5. Mai 2015, wirksam seit 10. Mai 2015 (KB 09.05.2015)
+7)
+Eingefügt am 5. Mai 2015, wirksam seit 10. Mai 2015 (KB 09.05.2015)
 1)
 2)
 
 1
 
 132.110
+§ 2a 8)
 
 Wahlen und Abstimmungen
 
+Vergabe von Ordnungsnummern
+
+Bei Proporzwahlen erfolgt die Zuweisung der Ordnungsnummern
+nach folgenden Kriterien:
+a)
+Wahlvorschläge von Parteien und Gruppierungen, die unter
+gleichem Namen oder mit einem unbestrittenen Nachfolgeanspruch an der vorhergehenden Proporzwahl teilgenommen haben, erhalten ihre angestammte Ordnungsnummer.
+b)
+Alle übrigen Parteien und Gruppierungen erhalten ihre Ordnungsnummer in der Reihenfolge des Eingangs ihrer Wahlvorschläge resp. aufgrund eines Losentscheids bei gleichzeitigem Eingang.
+c)
+Der Anspruch auf eine angestammte Ordnungsnummer erlischt, wenn eine Partei oder Gruppierung zwei aufeinanderfolgenden kantonalen Proporzwahlen ferngeblieben ist.
+2
+Bei Majorzwahlen werden die Ordnungsnummern in der Reihenfolge der Stärke der Parteien und Gruppierungen im Grossen Rat, welche den Wahlvorschlag unterstützen, vergeben. Bei gleicher Stärke
+entscheidet das Los. Vorbehalten bleibt § 2a. Abs. 3.
+3
+Ist bei einer Majorzwahl nur ein Amt zu besetzen, so erhält jener
+Wahlvorschlag die Ordnungsnummer 1, auf dem die bisherige Amtsinhaberin oder der bisherige Amtsinhaber zur Wahl antritt.
+1
+
+§ 3
+
+Stimmrechtsausweis
+
+Der Stimmrechtsausweis wird als Briefumschlag gestaltet, der sowohl die persönliche Stimmabgabe an der Urne als auch die briefliche
+Stimmabgabe ermöglicht. Er enthält ein abtrennbares Adressfeld.
+2
 Der Stimmrechtsausweis wird für jeden Urnengang mit einer neuen
-Kennziffer versehen. 6)
+Kennziffer versehen. 9)
 3
 Die Kennziffern dürfen nur im Zusammenhang mit der Kontrolle
-der Stimmberechtigung, mit Beschwerden oder strafrechtlichen Vorkommnissen entschlüsselt werden. 7)
-2
+der Stimmberechtigung, mit Beschwerden oder strafrechtlichen Vorkommnissen entschlüsselt werden. 10)
+1
 
-§ 3a.
+§ 3a
 
 Stellungnahme des Initiativ- oder Referendumskomitees
 
 Den amtlichen Erläuterungen gemäss § 27 des Gesetzes kann die
-Stellungnahme des Urheberkomitees beigefügt werden. 8)
+Stellungnahme des Urheberkomitees beigefügt werden. 11)
 2
 Die Staatskanzlei legt Form und Umfang der Stellungnahme sowie
-den Zeitpunkt ihrer Einreichung fest. 9)
+den Zeitpunkt ihrer Einreichung fest.
 3
 Die Staatskanzlei kann Stellungnahmen ändern oder zurückweisen,
 insbesondere wenn diese ehrverletzende, wahrheitswidrige oder zu
-umfangreiche Äusserungen enthalten. 10)
-4
-Verweise auf elektronische Quellen dürfen in die Abstimmungserläuterungen nur aufgenommen werden, wenn der Urheber der Verweise schriftlich erklärt, dass diese Quellen keine rechtswidrigen Inhalte enthalten und nicht zu elektronischen Publikationen rechtswidrigen Inhalts führen. 11)
+umfangreiche Äusserungen enthalten.
 1
 
-§ 4.
+Eingefügt am 5. Mai 2015, wirksam seit 10. Mai 2015 (KB 09.05.2015)
+§ 3 Abs. 2 beigefügt durch RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4. 1996).
+10)
+§ 3 Abs. 3 beigefügt durch RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4. 1996).
+11)
+§ 3a Abs. 1 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+8)
+9)
+
+2
+
+Wahlverordnung
+
+132.110
+
+Verweise auf elektronische Quellen dürfen in die Abstimmungserläuterungen nur aufgenommen werden, wenn der Urheber der Verweise schriftlich erklärt, dass diese Quellen keine rechtswidrigen Inhalte enthalten und nicht zu elektronischen Publikationen rechtswidrigen Inhalts führen.
+4
+
+§ 4
 
 Beanstandungen
 
@@ -118,35 +159,7 @@ wird es ihr auf Antrag hin durch die Staatskanzlei bzw. die Gemeindeverwaltung p
 Die Duplikatsausgabe ist zu protokollieren. 15)
 1
 
-§ 3 Abs. 2 beigefügt durch RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4. 1996).
-§ 3 Abs. 3 beigefügt durch RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4. 1996).
-8)
-§ 3a Abs. 1 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-9)
-§ 3a Abs. 2 eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-10)
-§ 3a Abs. 3 eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-11)
-§ 3a Abs. 4 eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-12)
-§ 4 Abs. 1 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-13)
-§ 4 Abs. 2 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-14)
-§ 4 Abs. 3 beigefügt durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-15)
-§ 4 Abs. 4 beigefügt durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-6)
-
-7)
-
-2
-
-Wahlverordnung
-
-§ 5.
-
-132.110
+§ 5
 
 Stimmregister
 
@@ -158,7 +171,7 @@ Massenauskünfte werden nicht erteilt.
 1
 
 II. Stimmrecht und Stimmabgabe
-§ 6.
+§ 6
 
 Stimmrecht
 
@@ -172,7 +185,21 @@ Wer mangels dieser Voraussetzungen nicht in das Stimmregister eingetragen werden
 sein Stimmrecht nicht ausüben.
 1
 
-§ 7. 16)
+§ 4 Abs. 1 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+§ 4 Abs. 2 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+§ 4 Abs. 3 beigefügt durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+15)
+§ 4 Abs. 4 beigefügt durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+12)
+13)
+14)
+
+3
+
+132.110
+§ 7 16)
+
+Wahlen und Abstimmungen
 
 Persönliche Stimmabgabe
 
@@ -181,7 +208,7 @@ Bei Stimmabgabe an der Urne werden der Stimmrechtsausweis sowie die Wahl- und St
 In Zweifelsfällen über die Stimmberechtigung kann die Vorlage eines persönlichen Ausweises verlangt werden.
 1
 
-§ 8.
+§ 8
 
 Briefliche Stimmabgabe
 
@@ -195,26 +222,13 @@ Staatskanzlei bzw. bei der Gemeindeverwaltung eingetroffen ist. 18)
 Später eintreffende Stimmrechtsausweise bleiben in jedem Fall unberücksichtigt.
 1
 
-§ 7 in der Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4. 1996).
-§ 8 Abs. 1 in der Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996,
-publiziert am 27. 4. 1996).
-18)
-§ 8 Abs. 2 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-16)
-
-17)
-
-3
-
-132.110
-§ 8a. 19)
-
-Wahlen und Abstimmungen
+§ 8a 19)
 
 Stimmabgabe durch Dritte
 
 Die Stimmabgabe durch Dritte gemäss § 9 des Gesetzes erfolgt mit
-einem besonderen Stimmrechtsausweis, der von der bzw. dem Stimmberechtigten bei der Staatskanzlei bzw. bei der zuständigen Einwohnergemeinde unter Angabe des Hinderungsgrundes anzufordern ist.
+einem besonderen Stimmrechtsausweis, der von der bzw. dem Stimmberechtigten bei der Staatskanzlei bzw. bei der zuständigen
+Einwohnergemeinde unter Angabe des Hinderungsgrundes anzufordern ist.
 2
 Die mit der Stimmabgabe betraute Drittperson hat ihren Namen,
 ihre Wohnadresse sowie ihre Unterschrift auf dem besonderen Stimmrechtsausweis gemäss Abs. 1 zu vermerken und die Wahl- und Stimmzettel nach Anweisung der bzw. des Stimmberechtigten auszufüllen.
@@ -223,7 +237,7 @@ Die Drittperson bewahrt Stillschweigen über den Inhalt der empfangenen Anweisun
 1
 
 III. Wahllokale
-§ 9. 20)
+§ 9 20)
 
 Wahllokale
 
@@ -239,14 +253,35 @@ An den Abstimmungswochenenden sind die Wahllokale in der Stadt
 Basel wie folgt geöffnet: 21)
 a)
 Samstag, von 14.00 bis 17.00 Uhr
-b)
-Sonntag, von 09.00 bis 12.00 Uhr.
-3
-In den Einwohnergemeinden Bettingen und Riehen bestimmen die
-Gemeinderäte die Öffnungszeiten der Wahllokale.
 1
 
-§ 10. 22)
+§ 7 in der Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996, publiziert am 27. 4. 1996).
+§ 8 Abs. 1 in der Fassung des RRB vom 10. 4. 1996 (wirksam seit 12. 4. 1996,
+publiziert am 27. 4. 1996).
+18)
+§ 8 Abs. 2 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+19)
+§ 8a eingefügt durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+20)
+§ 9 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
+2011).
+16)
+
+17)
+
+4
+
+Wahlverordnung
+
+132.110
+
+b)
+Sonntag, von 09.00 bis 12.00 Uhr.
+In den Einwohnergemeinden Bettingen und Riehen bestimmen die
+Gemeinderäte die Öffnungszeiten der Wahllokale.
+3
+
+§ 10 22)
 
 Sammlung der brieflich abgegebenen Stimmen
 
@@ -260,31 +295,14 @@ Seiten auf und verwahren sie in einem Behältnis.
 Sie versiegeln das Behältnis, bevor sie den gesicherten Raum verlassen.
 1
 
-§ 8a eingefügt durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-§ 9 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
-2011).
-21)
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
-22)
-§ 10 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-19)
-
-20)
-
-4
-
-Wahlverordnung
-
-132.110
-
 IV. Wahlbüro
-§ 11. 23)
+§ 11 23)
 
 Organisation
 
 Betrieb und Ordnung im Wahllokal werden einem Wahlbüro übertragen. Die Staatsschreiberin bzw. der Staatsschreiber in der Stadt und
-die Gemeindeverwalterin bzw. der Gemeindeverwalter in den Einwohnergemeinden ernennen für jedes Wahllokal wenigstens drei
+die Gemeindeverwalterin bzw. der Gemeindeverwalter in den
+Einwohnergemeinden ernennen für jedes Wahllokal wenigstens drei
 stimmberechtigte Personen als Mitglieder des Wahlbüros, bezeichnen
 ein Mitglied als Leiterin bzw. Leiter und ein weiteres Mitglied als de ren bzw. dessen Stellvertreterin bzw. Stellvertreter.
 2
@@ -303,7 +321,21 @@ Wer in einem Wahllokal Radio-, Fernseh- oder Filmaufnahmen machen oder aus staat
 der Staatskanzlei oder der Gemeindeverwaltung einzuholen.
 1
 
-§ 12.
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
+-ziffern.
+§ 10 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+23)
+§ 11 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+21)
+
+22)
+
+5
+
+132.110
+§ 12
+
+Wahlen und Abstimmungen
 
 Wahl- und Abstimmungshandlung
 
@@ -316,7 +348,7 @@ Dritten ausfüllen lassen, so hat sich ein Mitglied des Wahlbüros von
 ihrer Einschränkung im Sinn von § 9 des Gesetzes zu überzeugen. 25)
 1
 
-§ 13.
+§ 13
 
 Zweifelsfälle
 
@@ -325,26 +357,12 @@ und der Wahl- und Stimmzettel, so entscheidet die Leitung des Wahlbüros darübe
 2
 In wichtigen Fragen trifft das ganze Büro mit Stimmenmehrheit den
 Entscheid. Bei Stimmengleichheit entscheidet die Leitung.
+3
+Die Entscheide nach Abs. 1 und 2 sind zu protokollieren.
 1
 
-§ 11 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-§ 12 Abs. 2 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-25)
-§ 12 Abs. 3 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-23)
-24)
-
-5
-
-132.110
-3
-
-Wahlen und Abstimmungen
-
-Die Entscheide nach Abs. 1 und 2 sind zu protokollieren.
-
 IVbis. Zentralwahlbüro 26)
-§ 13a. 27)
+§ 13a 27)
 
 Organisation
 
@@ -365,8 +383,23 @@ Die Leiterin bzw. der Leiter des Zentralwahlbüros ist berechtigt, in
 Absprache mit der Staatsschreiberin bzw. dem Staatsschreiber Expertinnen und Experten beizuziehen.
 1
 
+§ 12 Abs. 2 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+§ 12 Abs. 3 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+Titel IVbis eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+27)
+§ 13a eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+24)
+25)
+26)
+
+6
+
+Wahlverordnung
+
+132.110
+
 V. Ermittlung der Ergebnisse
-§ 14.
+§ 14
 
 Öffnung der Urnen
 
@@ -377,7 +410,7 @@ die Wahl- und Stimmzettel den Urnen entnommen und die Stempel
 … 28)
 1
 
-§ 15.
+§ 15
 
 Auszählung der Stimmen
 
@@ -389,29 +422,9 @@ die Vorschriften von § 18 Abs. 3 und 4. 30)
 2
 … 31)
 3
-Als gültige Stimmen gelten undeutlich geschriebene Namen oder andere Betitelungen, die nach unparteiischem Entscheid des Wahlbüros
-eindeutig eine bestimmte, wählbare Person bezeichnen.
-1
-
-Titel IVbis eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-§ 13a eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-28)
-§ 14 Abs. 2 aufgehoben durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-29)
-§ 15 Abs. 1 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-30)
-§ 15 Abs. 1bis eingefügt durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-31)
-§ 15 Abs. 2 aufgehoben durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-26)
-27)
-
-6
-
-Wahlverordnung
-
-132.110
-
+Als gültige Stimmen gelten undeutlich geschriebene Namen oder
+andere Betitelungen, die nach unparteiischem Entscheid des Wahlbüros eindeutig eine bestimmte, wählbare Person bezeichnen.
+4
 Nicht näher bezeichnete Namen, die auf mehrere wählbare Personen
 zutreffen können, sind nur als gültige Stimmen zu behandeln, wenn
 nur eine zur Wahl vorgeschlagene Person diesen Namen trägt.
@@ -434,9 +447,27 @@ angekreuzte vorgedruckte oder auf leere Linien geschriebene
 Namen, die durchgestrichen wurden.
 8
 Bei einem Widerspruch zwischen Listenbezeichnung und Ordnungsnummer gilt die Listenbezeichnung.
-4
+1
 
-§ 16.
+§ 14 Abs. 2 aufgehoben durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+§ 15 Abs. 1 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+§ 15 Abs. 1bis eingefügt durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+31)
+§ 15 Abs. 2 aufgehoben durch RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+32)
+§ 15 Abs. 7 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+33)
+§ 15 Abs. 7bis eingefügt RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+28)
+29)
+30)
+
+7
+
+132.110
+§ 16
+
+Wahlen und Abstimmungen
 
 Teilergebnis 34)
 
@@ -444,7 +475,7 @@ Die Wahlbüros bzw., soweit es die Auszählung der Stimmen vornimmt, das Zentral
 Kriterien das Wahl- und Abstimmungsergebnis.
 1
 
-§ 17.
+§ 17
 
 Inhalt des Protokolls
 
@@ -477,19 +508,7 @@ namentlich aufgeführt, wenn auf sie mehr als hundert Stimmen entfallen.
 Sämtliche Wahl- und Abstimmungsunterlagen sowie das unterzeichnete Protokoll werden dem Zentralwahlbüro übermittelt.
 1
 
-§ 15 Abs. 7 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-§ 15 Abs. 7bis eingefügt RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-34)
-§ 16 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-32)
-33)
-
-7
-
-132.110
-§ 18.
-
-Wahlen und Abstimmungen
+§ 18
 
 Ergebnis der brieflichen Stimmabgabe
 
@@ -510,15 +529,29 @@ ungültige Stimme behandelt.
 5
 Danach erfolgt die Sortierung nach Wahl- und, sofern keine Stimmbogen gemäss § 12a Abs. 2 des Gesetzes zum Einsatz gelangt sind,
 nach Abstimmungsvorlagen zur Vorbereitung für die Erfassung. 36)
-6
+1
+
+§ 16 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+§ 18 Abs. 1 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+36)
+§ 18 Abs. 5 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+34)
+35)
+
+8
+
+Wahlverordnung
+
+132.110
+
 Die Wahlbüros der Einwohnergemeinden Bettingen und Riehen
 übermitteln die Abstimmungsunterlagen und, soweit sie die Auszählung der Stimmen selber vornehmen, die Ergebnisse der brieflichen
 Stimmabgabe sowie die unterzeichneten Protokolle am Abstimmungssamstag dem Zentralwahlbüro. 37)
 7
 … 38)
-1
+6
 
-§ 19. 39)
+§ 19 39)
 
 Ergebnis der persönlichen Stimmabgabe
 
@@ -527,7 +560,7 @@ den Wahllokalen erfolgt frühestens am Abstimmungssonntag ab 08.00
 Uhr.
 1
 
-§ 20.
+§ 20
 
 Endergebnis 40)
 
@@ -535,39 +568,14 @@ Soweit die Wahlbüros der Stadt Basel und der Einwohnergemeinden
 Bettingen und Riehen die Auszählungen der Stimmen selber vornehmen, übermitteln sie die Ergebnisse der Stimmenabgabe dem Zentralwahlbüro, das diese unter der Leitung der Staatskanzlei auf ihre Richtigkeit überprüft und zusammenfasst. 41)
 2
 Im ersten Wahlgang der Majorzwahlen errechnet das Zentralwahlbüro das absolute Mehr. 42)
-1
-
-§ 18 Abs. 1 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-§ 18 Abs. 5 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-37)
-§ 18 Abs. 6 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-38)
-§ 18 Abs. 7 aufgehoben durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-39)
-§ 19 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
-2011).
-40)
-§ 20 Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-41)
-§ 20 Abs. 1 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-42)
-§ 20 Abs. 2 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-35)
-36)
-
-8
-
-Wahlverordnung
-
-132.110
-
+3
 Bei Proporzwahlen ermittelt das Zentralwahlbüro die Sitzverteilung
 und die gewählten Personen. 43)
 4
 Die Leiterin bzw. der Leiter des Zentralwahlbüros errechnet das Gesamtergebnis der brieflichen Stimmabgabe sowie das kantonale Endergebnis und meldet beide der Staatskanzlei. 44)
-3
+1
 
-§ 21.
+§ 21
 
 Schlussprotokolle
 
@@ -584,8 +592,32 @@ welche die Ergebnisse im Kantonsblatt publiziert.
 Das Zentralwahlbüro teilt jeder gewählten Person ihre Wahl mit.
 1
 
+§ 18 Abs. 6 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+§ 18 Abs. 7 aufgehoben durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+39)
+§ 19 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
+2011).
+40)
+§ 20 Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+41)
+§ 20 Abs. 1 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+42)
+§ 20 Abs. 2 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+43)
+§ 20 Abs. 3 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+44)
+§ 20 Abs. 4 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+37)
+38)
+
+9
+
+132.110
+
+Wahlen und Abstimmungen
+
 VI. Beobachtung der Urnengänge 45)
-§ 21a. 46)
+§ 21a 46)
 
 Beauftragte des Regierungsrates
 
@@ -599,7 +631,7 @@ aufgeführten Aufgaben wahr.
 1
 
 VII. Sicherung der Abstimmungsunterlagen 47)
-§ 22.
+§ 22
 
 Urnen
 
@@ -611,33 +643,12 @@ Stimmzettel enthalten, in ein anderes Wahllokal gebracht, so sind der
 Deckel und der Einwurfschlitz zu versiegeln.
 3
 In das Kontrollfenster der Urnen ist eine unversehrte und dafür bestimmte Kontrollmarke einzulegen. Die Kontrollmarke trägt die Unterschrift zweier Mitglieder des Wahlbüros.
-1
-
-§ 20 Abs. 3 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-§ 20 Abs. 4 in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-Abschn. VI eingefügt durch RRB vom 26. 2. 2001 (wirksam seit 3. 3. 2002);
-dadurch wurden die bisherigen Abschn. VI–IX zu Abschn. VII–X.
-46)
-§ 21a samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
-2011).
-47)
-Abschn. VII: Durch Einfügung des Abschn. VI durch RRB vom 26. 2. 2001
-(wirksam seit 3. 3. 2002) wurde der bisherige Abschn. VI zu Abschn. VII.
-43)
-44)
-45)
-
-9
-
-132.110
-
-Wahlen und Abstimmungen
-
+4
 Nach Schliessung des Wahllokals am Samstag wird der Abschlussdeckel der Urnen zugeklappt und arretiert. Die Urnen sind in sichere
 Verwahrung zu nehmen. 48)
-4
+1
 
-§ 23.
+§ 23
 
 Kontrollstempel
 
@@ -646,7 +657,7 @@ festzustellen, ob die Kontrollstempel sicher verwahrt waren und unbeschädigt si
 nach Schluss des Urnengangs.
 1
 
-§ 24.
+§ 24
 
 Räumlichkeiten
 
@@ -655,7 +666,7 @@ der Ergebnisse vorbereitet sind, werden beim Verlassen verschlossen
 und zusätzlich versiegelt.
 1
 
-§ 25.
+§ 25
 
 Aufbewahrung der Wahl- und Abstimmungsunterlagen
 
@@ -663,8 +674,27 @@ Die Wahl- und Abstimmungsunterlagen werden bis zur Validierung
 an einem sicheren Ort aufbewahrt und danach vernichtet.
 1
 
+Abschn. VI eingefügt durch RRB vom 26. 2. 2001 (wirksam seit 3. 3. 2002);
+dadurch wurden die bisherigen Abschn. VI–IX zu Abschn. VII–X.
+§ 21a samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
+2011).
+47)
+Abschn. VII: Durch Einfügung des Abschn. VI durch RRB vom 26. 2. 2001
+(wirksam seit 3. 3. 2002) wurde der bisherige Abschn. VI zu Abschn. VII.
+48)
+§ 22 Abs. 4 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
+45)
+
+46)
+
+10
+
+Wahlverordnung
+
+132.110
+
 VIII. Entschädigungen 49)
-§ 26. 50)
+§ 26 50)
 
 Beauftragte des Regierungsrates sowie Expertinnen und
 Experten
@@ -676,7 +706,7 @@ Pro Wahl/Abstimmung
 CHF 270
 1
 
-§ 27. 51)
+§ 27 51)
 
 Mitglieder der Wahlbüros und Personal der Wahllokale
 
@@ -690,33 +720,14 @@ b)
 Mitglied:
 pro Stunde CHF 35
 Für angebrochene halbe Stunden wird ein halber Stundenansatz ausbezahlt.
-1
-
-§ 22 Abs. 4 in der Fassung des RRB vom 17. 6. 2014 (wirksam seit 1. 1. 2015).
-Abschn. VIII: Durch Einfügung des Abschn. VI durch RRB vom 26. 2. 2001
-(wirksam seit 3. 3. 2002) wurde der bisherige Abschn. VII zu Abschn. VIII.
-50)
-§ 26 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
-2011).
-51)
-§ 27 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
-2011).
-48)
-49)
-
-10
-
-Wahlverordnung
-
-132.110
-
+2
 Die Abwartinnen und Abwarte der Wahllokale erhalten für ihre Tätigkeit folgende Pauschalentschädigung:
 a)
 Pro Wahl/Abstimmung
 CHF 170
-2
+1
 
-§ 28. 52)
+§ 28 52)
 
 Anpassung, Sozialabgaben und Mehrwertsteuer
 
@@ -727,7 +738,7 @@ auf ihre Angemessenheit und passt sie gegebenenfalls an.
 1
 
 IX. Ordnungsvorschriften 53)
-§ 29.
+§ 29
 
 Schweigepflicht
 
@@ -735,7 +746,28 @@ Alle mit der Wahl- und Abstimmungshandlung sowie mit dem Wahlund Abstimmungserge
 Abstimmungsgeheimnis zu wahren.
 1
 
-§ 30.
+Abschn. VIII: Durch Einfügung des Abschn. VI durch RRB vom 26. 2. 2001
+(wirksam seit 3. 3. 2002) wurde der bisherige Abschn. VII zu Abschn. VIII.
+50)
+§ 26 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
+2011).
+51)
+§ 27 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
+2011).
+52)
+§ 28 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
+2011).
+53)
+Abschn. IX: Durch Einfügung des Abschn. VI durch RRB vom 26. 2. 2001
+(wirksam seit 3. 3. 2002) wurde der bisherige Abschn. VIII zu Abschn. IX.
+49)
+
+11
+
+132.110
+§ 30
+
+Wahlen und Abstimmungen
 
 Zutrittsverbot
 
@@ -747,42 +779,25 @@ ist der Zutritt zu verbieten.
 
 IXbis. Unterstützung öffentlicher Organe bei Wahlen und
 Abstimmungen 54)
-§ 30a. 55)
+§ 30a 55)
 Die Bürgergemeinde der Stadt Basel sowie auf Gesuch hin und nach
-Zustimmung der Staatsschreiberin bzw. des Staatsschreibers die Einwohnergemeinden, die anderen Bürgergemeinden und weitere öffentliche Organe gemäss § 3 Abs. 1 des Informations- und Datenschutzgesetzes, werden durch das Ressort Wahlen und Abstimmungen der
-Staatskanzlei bei der Vorbereitung und Durchführung ihrer Wahlen
-und Abstimmungen unterstützt.
+Zustimmung der Staatsschreiberin bzw. des Staatsschreibers die
+Einwohnergemeinden, die anderen Bürgergemeinden und weitere öffentliche Organe gemäss § 3 Abs. 1 des Informations- und Datenschutzgesetzes, werden durch das Ressort Wahlen und Abstimmungen
+der Staatskanzlei bei der Vorbereitung und Durchführung ihrer
+Wahlen und Abstimmungen unterstützt.
 2
 Die der Staatskanzlei dabei entstandenen Kosten sind durch die Gesuchstellerin bzw. den Gesuchsteller zu ersetzen.
 1
 
-§ 28 samt Titel in der Fassung des RRB vom 31. 5. 2011 (wirksam seit 12. 7.
-2011).
-Abschn. IX: Durch Einfügung des Abschn. VI durch RRB vom 26. 2. 2001
-(wirksam seit 3. 3. 2002) wurde der bisherige Abschn. VIII zu Abschn. IX.
-54)
-Titel IXbis eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-55)
-§ 30a eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
-52)
-
-53)
-
-11
-
-132.110
-
-Wahlen und Abstimmungen
-
 X. Schlussbestimmungen 56)
-§ 31.
+§ 31
 
 Ergänzende Weisungen
 
 Das Präsidialdepartement erlässt ergänzende Weisungen an die Mitglieder der Wahlbüros.
 1
 
-§ 32.
+§ 32
 
 Aufhebung bisherigen Rechts
 
@@ -792,10 +807,14 @@ und Abwarte der Wahlbüros sowie der Beauftragten des Regierungsrates für Wahle
 
 Diese Verordnung ist zu publizieren; sie wird am 1. Januar 1995 wirksam. 57)
 
+Titel IXbis eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+§ 30a eingefügt durch RRB vom 31. 5. 2011 (wirksam seit 12. 7. 2011).
+56)
 Abschn. X: Durch Einfügung des Abschn. VI durch RRB vom 26. 2. 2001
 (wirksam seit 3. 3. 2002) wurde der bisherige Abschn. IX zu Abschn. X.
 57)
 Publiziert am 7. 1. 1995.
-56)
+54)
+55)
 
 12
