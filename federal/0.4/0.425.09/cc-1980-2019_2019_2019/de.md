@@ -4,13 +4,12 @@ sr: "0.425.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019"
 title: "Übereinkommen vom 30. Mai 1975 zur Gründung einer Europäischen Weltraumorganisation (ESA) (mit Anlagen)"
 lang: "de"
-version: "2010-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20101108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20101108-de-pdf-a.pdf"
+version: "2015-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20150511/de/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20150511-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.425.09
-
 Originaltext
 
 Übereinkommen
@@ -21,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19761
 Schweizerische Ratifikationsurkunde hinterlegt am 19. November 1976
 In Kraft getreten für die Schweiz am 30. Oktober 1980
 
-(Stand am 8. November 2010)
+(Stand am 11. Mai 2015)
 
 Die Vertragsstaaten dieses Übereinkommens,
 von der Erwägung geleitet, dass der im Bereich der Weltraumtätigkeit notwendige
@@ -29,22 +28,15 @@ personelle, technische und finanzielle Aufwand die Möglichkeiten der einzelnen
 europäischen Staaten übersteigt;
 gestützt auf die von der Europäischen Weltraumkonferenz am 20. Dezember 1972
 angenommene und von der Europäischen Weltraumkonferenz am 31. Juli 1973
-bestätigte Entschliessung, mit der beschlossen wurde, aus der Europäischen
-Weltraumforschungs-Organisation und der Europäischen Organisation für die Entwicklung und den Bau von Raumfahrzeugträgern eine neue Organisation mit dem
-Namen Europäische Weltraumorganisation zu bilden und danach zu streben, die
-europäischen nationalen Weltraumprogramme so weitgehend und so rasch wie
-möglich und sinnvoll in ein europäisches Weltraumprogramm zu integrieren,
+bestätigte Entschliessung, mit der beschlossen wurde, aus der Europäischen Weltraumforschungs-Organisation und der Europäischen Organisation für die Entwicklung und den Bau von Raumfahrzeugträgern eine neue Organisation mit dem Namen
+Europäische Weltraumorganisation zu bilden und danach zu streben, die europäischen nationalen Weltraumprogramme so weitgehend und so rasch wie möglich und
+sinnvoll in ein europäisches Weltraumprogramm zu integrieren,
 in dem Wunsch, die europäische Zusammenarbeit für ausschliesslich friedliche
 Zwecke auf dem Gebiet der Weltraumforschung, der Weltraumtechnologie und ihrer
 weltraumtechnischen Anwendungen im Hinblick auf deren Nutzung für die Wissenschaft und für operationelle Weltraumanwendungssysteme fortzuführen und zu
 verstärken;
 in dem Wunsch, zur Erreichung dieser Ziele eine einzige europäische Weltraumorganisation zu gründen, um die Wirksamkeit der gesamten europäischen Weltraumanstrengungen durch bessere Nutzung der derzeit für den Weltraum aufgewendeten Mittel zu erhöhen, und ein europäisches Weltraumprogramm für ausschliesslich friedliche Zwecke aufzustellen,
 sind wie folgt übereingekommen:
-Art. I
-
-Gründung der Organisation
-
-1. Hiermit wird eine europäische Organisation mit dem Namen Europäische Weltraumorganisation gegründet, sie wird im Folgenden als «Organisation» bezeichnet.
 
 AS 1980 2019; BBl 1976 I 1181
 1
@@ -53,9 +45,13 @@ AS 1980 2018
 1
 
 0.425.09
+Art. I
 
 Wissenschaft und Forschung
 
+Gründung der Organisation
+
+1. Hiermit wird eine europäische Organisation mit dem Namen Europäische Weltraumorganisation gegründet, sie wird im Folgenden als «Organisation» bezeichnet.
 2. Mitglieder der Organisation, im Folgenden als «Mitgliedstaaten» bezeichnet, sind
 die Staaten, die nach den Artikeln XX und XXII Vertragsparteien dieses Übereinkommens sind.
 3. Alle Mitgliedstaaten beteiligen sich an den in Artikel V Absatz 1 Buchstabe (a)
@@ -88,17 +84,18 @@ Information erlangt wurde, nicht vereinbar ist.
 2. Bei der Ausübung ihrer Tätigkeiten nach Artikel V stellt die Organisation sicher,
 dass die wissenschaftlichen Ergebnisse nach ihrer Verwendung durch die für die
 Versuche verantwortlichen Wissenschaftler veröffentlicht oder auf andere Weise
+
+2
+
+Gründung einer Europäischen Weltraumorganisation. Übereink.
+
+0.425.09
+
 weiten Kreisen zugänglich gemacht werden. Die sich ergebenden reduzierten Daten
 sind Eigentum der Organisation.
 3. Bei der Vergabe von Aufträgen und dem Abschluss von Übereinkünften sichert
 sich die Organisation hinsichtlich der sich ergebenden Erfindungen und technischen
 Daten die Rechte, die zur Wahrung ihrer Interessen sowie der Interessen der an dem
-2
-
-Europäische Weltraumorganisation (ESA)
-
-0.425.09
-
 betreffenden Programm teilnehmenden Mitgliedstaaten und der ihrer Hoheitsgewalt
 unterstehenden natürlichen und juristischen Personen geeignet sind. Hierzu gehören
 insbesondere das Recht auf Zugang. Weitergabe und Nutzung. Diese Erfindungen
@@ -133,15 +130,17 @@ beitragen,
 (iv) regelmässige Kontakte mit den Benutzern von Weltraumtechniken unterhalten und sich über deren Erfordernisse auf dem laufenden halten.
 (b) Im Rahmen der fakultativen Tätigkeiten wird die Organisation nach Massgabe der Anlage III die Durchführung von Programmen sicherstellen, die
 insbesondere folgendes umfassen können:
-(i) den Entwurf, die Entwicklung, den Bau, den Start, das Einbringen in
-die Umlaufbahn und die Kontrolle von Satelliten und anderen Weltraumsystemen;
-(ii) den Entwurf, die Entwicklung, den Bau und den Betrieb von Starteinrichtungen und Raumtransportsystemen.
 3
 
 0.425.09
 
 Wissenschaft und Forschung
 
+(i)
+
+den Entwurf, die Entwicklung, den Bau, den Start, das Einbringen in
+die Umlaufbahn und die Kontrolle von Satelliten und anderen Weltraumsystemen;
+(ii) den Entwurf, die Entwicklung, den Bau und den Betrieb von Starteinrichtungen und Raumtransportsystemen.
 2. Im Bereich der weltraumtechnischen Anwendungen kann die Organisation gegebenenfalls Betriebstätigkeiten ausführen; die hierfür geltenden Bedingungen werden
 vom Rat mit der Mehrheit aller Mitgliedstaaten festgelegt. Die Organisation wird in
 diesem Rahmen
@@ -165,27 +164,28 @@ Anlagen und Dienste
 diesem Zweck die für ihre Tätigkeiten erforderlichen Niederlassungen und
 Anlagen;
 (b) kann die Organisation Sondervereinbarungen zur Durchführung bestimmter
-Teile ihrer Programme durch nationale Einrichtungen in Mitgliedstaaten
-oder in Zusammenarbeit mit solchen Einrichtungen oder aber zur Übernahme des Betriebs bestimmter nationaler Anlagen durch die Organisation
-selbst treffen.
+Teile ihrer Programme durch nationale Einrichtungen in Mitgliedstaaten oder in Zusammenarbeit mit solchen Einrichtungen oder aber zur Übernahme
+des Betriebs bestimmter nationaler Anlagen durch die Organisation selbst
+treffen.
 2. Bei der Durchführung ihrer Programme bemühen sich die Mitgliedstaaten und
 die Organisation, ihre vorhandenen Anlagen und verfügbaren Dienste optimal und
 mit Vorrang zu nutzen und sie zu rationalisieren; sie werden daher keine neuen
 Anlagen oder Dienste einrichten, ohne vorher die Möglichkeit der Nutzung der
 vorhandenen Mittel geprüft zu haben.
+
+4
+
+Gründung einer Europäischen Weltraumorganisation. Übereink.
+
 Art. VII
+
+0.425.09
 
 Industriepolitik
 
 1. Die Industriepolitik, die die Organisation nach Artikel II Absatz (d) ausarbeitet
 und durchführt, ist insbesondere dazu bestimmt,
 (a) den Erfordernissen des europäischen Weltraumprogramms und der koordinierten nationalen Weltraumprogramme kostenwirksam zu entsprechen;
-4
-
-Europäische Weltraumorganisation (ESA)
-
-0.425.09
-
 (b) die Wettbewerbsfähigkeit der europäischen Industrie in der Welt zu verbessern, indem sie die Weltraumtechnologie erhält und entwickelt und die Rationalisierung und Entwicklung einer den Markterfordernissen entsprechenden
 Industriestruktur fördert, wobei in erster Linie das vorhandene Industriepotential aller Mitgliedstaaten genutzt wird;
 (c) zu gewährleisten, dass alle Mitgliedstaaten in gerechter Weise, unter Berücksichtigung ihres finanziellen Beitrages, an der Durchführung des europäischen Weltraumprogramms und an der damit zusammenhängenden Entwicklung der Weltraumtechnologie teilnehmen; insbesondere räumt die Organisation bei der Durchführung ihrer Programme der Industrie aller Mitgliedstaaten soweit wie möglich Vorrang ein und bietet ihr weitestgehende
@@ -212,16 +212,16 @@ nicht einen unvertretbaren Nachteil hinsichtlich Kosten, Zuverlässigkeit und Mi
 Trägerraketen oder anderen Raumtransportsystemen, so teilen die Teilnehmerstaaten
 dem Rat bei der Vorlage des betreffenden Programms zur Genehmigung oder Annahme mit, welche Trägerrakete oder welches Raumtransportsystem vorgesehen ist.
 Beabsichtigen die Teilnehmerstaaten im Laufe der Durchführung eines Programms
-eine andere Trägerrakete oder ein anderes Raumtransportsystem als ursprünglich
-vorgesehen zu verwenden, so entscheidet der Rat über diese Änderung nach den
-gleichen Regeln wie bei der ersten Genehmigung oder Annahme des Programms.
-
 5
 
 0.425.09
-Art. IX
 
 Wissenschaft und Forschung
+
+eine andere Trägerrakete oder ein anderes Raumtransportsystem als ursprünglich
+vorgesehen zu verwenden, so entscheidet der Rat über diese Änderung nach den
+gleichen Regeln wie bei der ersten Genehmigung oder Annahme des Programms.
+Art. IX
 
 Benutzung der Anlagen,
 Unterstützung der Mitgliedstaaten und Lieferung von Erzeugnissen
@@ -237,9 +237,7 @@ aller Mitgliedstaaten die Unterstützung durch die Organisation beschliessen. Di
 Organisation hieraus entstehenden Kosten werden von dem oder den betreffenden
 Mitgliedstaaten getragen.
 3. (a) Die im Rahmen eines Programms der Organisation entwickelten Erzeugnisse
-werden jedem Mitgliedstaat geliefert, der sich an der Finanzierung des
-betreffenden Programms beteiligt hat und der solche Erzeugnisse für seine
-eigenen Zwecke zu verwenden begehrt.
+werden jedem Mitgliedstaat geliefert, der sich an der Finanzierung des betreffenden Programms beteiligt hat und der solche Erzeugnisse für seine eigenen Zwecke zu verwenden begehrt.
 Der Rat legt mit Zweidrittelmehrheit aller Mitgliedstaaten die Regeln fest,
 nach denen solche Erzeugnisse zu liefern sind, und insbesondere die Massnahmen, die die Organisation in Bezug auf ihre Auftragnehmer treffen muss,
 damit sich der betreffende Mitgliedstaat die Erzeugnisse beschaffen kann.
@@ -259,16 +257,17 @@ Der Rat
 1. Der Rat besteht aus Vertretern der Mitgliedstaaten.
 2. Der Rat tritt nach Bedarf entweder auf Delegierten- oder Ministerebene zusammen. Die Tagungen finden am Sitz der Organisation statt, sofern der Rat nicht etwas
 anderes beschliesst.
+
+6
+
+Gründung einer Europäischen Weltraumorganisation. Übereink.
+
+0.425.09
+
 3. (a) Der Rat wählt für eine Amtszeit von zwei Jahren einen Vorsitzenden und
 Stellvertretende Vorsitzende, sie können einmal für ein weiteres Jahr wiedergewählt werden. Der Vorsitzende leitet die Arbeiten des Rates und sorgt
 für die Vorbereitung seiner Beschlüsse; er unterrichtet die Mitgliedstaaten
 über Vorschläge zur Durchführung eines fakultativen Programms; er trägt
-6
-
-Europäische Weltraumorganisation (ESA)
-
-0.425.09
-
 zur Koordinierung der Tätigkeiten der Organe der Organisation bei. Er hält
 in Grundsatzfragen, die die Organisation betreffen, Verbindung mit den
 Mitgliedstaaten durch deren Delegierte im Rat und bemüht sich, ihre diesbezüglichen Auffassungen miteinander in Einklang zu bringen. Zwischen
@@ -296,9 +295,6 @@ Zwecks;
 (c) hinsichtlich der fakultativen Programme nach Artikel V Absatz 1 Buchstabe
 (b)
 (i) nimmt er mit der Mehrheit aller Mitgliedstaaten jedes dieser Programme an;
-(ii) bestimmt er gegebenenfalls im Verlauf ihrer Durchführung die Rangfolge der Programme;
-(d) er legt die jährlichen Arbeitspläne der Organisation fest;
-(e) hinsichtlich der in Anlage II definierten Haushaltspläne
 
 7
 
@@ -306,9 +302,10 @@ Zwecks;
 
 Wissenschaft und Forschung
 
-(i)
-
-nimmt er mit Zweidrittelmehrheit aller Mitgliedstaaten den Allgemeinen Haushaltsplan der Organisation an;
+(ii) bestimmt er gegebenenfalls im Verlauf ihrer Durchführung die Rangfolge der Programme;
+(d) er legt die jährlichen Arbeitspläne der Organisation fest;
+(e) hinsichtlich der in Anlage II definierten Haushaltspläne
+(i) nimmt er mit Zweidrittelmehrheit aller Mitgliedstaaten den Allgemeinen Haushaltsplan der Organisation an;
 (ii) nimmt er mit Zweidrittelmehrheit der Teilnehmerstaaten jeden Programmhaushaltsplan an;
 (f) er nimmt mit Zweidrittelmehrheit aller Mitgliedstaaten die Finanzordnung
 und alle sonstigen finanziellen Regelungen der Organisation an,
@@ -348,15 +345,14 @@ dessen rückständige Beiträge zu einem der Programme nach Artikel V Absatz 1 B
 die für das laufende Rechnungsjahr festgesetzte Summe seiner Beiträge zu
 diesem Programm übersteigen, im Rat in Fragen, die sich ausschliesslich auf
 dieses Programm beziehen, nicht stimmberechtigt. In einem solchen Fall
-kann der betreffende Mitgliedstaat jedoch ermächtigt werden, an der Abstimmung im Rat teilzunehmen, wenn eine Zweidrittelmehrheit aller Mitgliedstaaten der Ansicht ist, dass die Nichtzahlung der Beiträge auf Umstände zurückzuführen ist, auf die er keinen Einfluss hat.
-(c) Der Rat ist verhandlungs- und beschlussfähig, wenn in der Sitzung Delegierte der Mehrheit aller Mitgliedstaaten anwesend sind.
+kann der betreffende Mitgliedstaat jedoch ermächtigt werden, an der Abstimmung im Rat teilzunehmen, wenn eine Zweidrittelmehrheit aller Mit8
 
-8
-
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
+gliedstaaten der Ansicht ist, dass die Nichtzahlung der Beiträge auf Umstände zurückzuführen ist, auf die er keinen Einfluss hat.
+(c) Der Rat ist verhandlungs- und beschlussfähig, wenn in der Sitzung Delegierte der Mehrheit aller Mitgliedstaaten anwesend sind.
 (d) Soweit dieses Übereinkommen nicht etwas anderes vorsieht, bedürfen die
 Beschlüsse des Rates der einfachen Mehrheit der vertretenen und abstimmenden Mitgliedstaaten.
 (e) Bei der Bestimmung der Einstimmigkeit oder einer Mehrheit im Sinne dieses Übereinkommens wird ein Mitgliedstaat, der nicht stimmberechtigt ist,
@@ -387,17 +383,18 @@ Rates. Die Niederlassungen der Organisation sind ihm unterstellt. Hinsichtlich d
 mit Anlage II. Er erstattet dem Rat einen Jahresbericht, der veröffentlicht
 wird. Er kann auch Tätigkeiten und Programme sowie Massnahmen vorschlagen, die zur Erfüllung des Zwecks der Organisation geeignet sind. Er
 wohnt den Tagungen der Organisation ohne Stimmrecht bei.
-(c) Der Rat kann die Ernennung des Generaldirektors nach Inkrafttreten dieses
-Übereinkommens oder bei einem späteren Freiwerden des Postens solange
-zurückstellen, wie er es für notwendig erachtet. In diesem Fall bestimmt er
-eine Person zur Wahrnehmung der Aufgaben des Generaldirektors und legt
-deren Befugnisse und Verantwortlichkeiten fest.
+
 9
 
 0.425.09
 
 Wissenschaft und Forschung
 
+(c) Der Rat kann die Ernennung des Generaldirektors nach Inkrafttreten dieses
+Übereinkommens oder bei einem späteren Freiwerden des Postens solange
+zurückstellen, wie er es für notwendig erachtet. In diesem Fall bestimmt er
+eine Person zur Wahrnehmung der Aufgaben des Generaldirektors und legt
+deren Befugnisse und Verantwortlichkeiten fest.
 2. Dem Generaldirektor steht das von ihm für notwendig erachtete wissenschaftliche, technische, Verwaltungs- und Büropersonal innerhalb des vom Rat bewilligten
 Rahmens zur Seite.
 3. (a) Das leitende Personal im Sinne der vom Rat gegebenen Definition wird auf
@@ -426,18 +423,16 @@ letzten drei Jahre, für die Statistiken verfügbar sind, errechnet. Jedoch
 (a) ist ein Mitgliedstaat nicht verpflichtet, mehr als fünfundzwanzig Prozent der
 Summe der Beiträge zu entrichten, die der Rat zur Deckung dieser Kosten
 festgesetzt hat;
-(b) kann der Rat mit Zweidrittelmehrheit aller Mitgliedstaaten beschliessen, den
-Beitrag eines Mitgliedstaates wegen besonderer Umstände für eine begrenzte
-Zeit herabzusetzen. Insbesondere gilt es als besonderer Umstand im Sinne
-dieser Bestimmung, wenn das jährliche Pro-Kopf-Einkommen eines Mit-
-
 10
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
-gliedstaates unter einem vom Rat mit gleicher Mehrheit zu beschliessenden
+(b) kann der Rat mit Zweidrittelmehrheit aller Mitgliedstaaten beschliessen, den
+Beitrag eines Mitgliedstaates wegen besonderer Umstände für eine begrenzte
+Zeit herabzusetzen. Insbesondere gilt es als besonderer Umstand im Sinne
+dieser Bestimmung, wenn das jährliche Pro-Kopf-Einkommen eines Mitgliedstaates unter einem vom Rat mit gleicher Mehrheit zu beschliessenden
 Betrag liegt.
 2. Jeder Mitgliedstaat beteiligt sich an den Kosten jedes fakultativen Programms
 nach Artikel V Absatz 1 Buchstabe (b), sofern er nicht förmlich erklärt hat, an einer
@@ -467,9 +462,6 @@ Art. XIV
 Zusammenarbeit
 
 1. Die Organisation kann aufgrund von einstimmigen Ratsbeschlüssen aller Mitgliedstaaten mit anderen internationalen Organisationen und Einrichtungen sowie
-mit Regierungen, Organisationen und Einrichtungen von Nichtmitgliedstaaten
-zusammenarbeiten und hierzu Vereinbarungen mit ihnen treffen.
-
 2
 
 [AS 1966 1246, 1970 888]
@@ -479,6 +471,9 @@ zusammenarbeiten und hierzu Vereinbarungen mit ihnen treffen.
 0.425.09
 
 Wissenschaft und Forschung
+
+mit Regierungen, Organisationen und Einrichtungen von Nichtmitgliedstaaten
+zusammenarbeiten und hierzu Vereinbarungen mit ihnen treffen.
 
 2. Diese Zusammenarbeit kann in Form einer Teilnahme von Nichtmitgliedstaaten
 oder internationalen Organisationen an einzelnen oder mehreren Programmen nach
@@ -516,17 +511,17 @@ die Annahmenotifikationen aller Mitgliedstaaten bei der französischen Regierung
 eingegangen sind. Diese notifiziert allen Mitgliedstaaten den Zeitpunkt des Inkrafttretens der Änderung.
 3. Der Rat kann die übrigen Anlagen durch einstimmigen Beschluss aller Mitgliedstaaten ändern; die Änderungen dürfen jedoch nicht im Widerspruch zu diesem
 Übereinkommen stehen. Eine Änderung tritt zu dem Zeitpunkt in Kraft, den der Rat
-durch einstimmigen Beschluss aller Mitgliedstaaten festlegt. Der Generaldirektor
-unterrichtet alle Mitgliedstaaten von jeder derartigen Änderung und vom Zeitpunkt
-ihres Inkrafttretens.
 
 12
 
-Europäische Weltraumorganisation (ESA)
-
-Art. XVII
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
+
+durch einstimmigen Beschluss aller Mitgliedstaaten festlegt. Der Generaldirektor
+unterrichtet alle Mitgliedstaaten von jeder derartigen Änderung und vom Zeitpunkt
+ihres Inkrafttretens.
+Art. XVII
 
 Streitigkeiten
 
@@ -566,20 +561,19 @@ Fortbestehen von Rechten und Pflichten
 
 Mit Inkrafttreten dieses Übereinkommens übernimmt die Organisation alle Rechte
 und Pflichten der Europäischen Weltraumforschungs-Organisation und der Europäischen Organisation für die Entwicklung und den Bau von Raumfahrzeugträgern.
+
+13
+
+0.425.09
 Art. XX
+
+Wissenschaft und Forschung
 
 Unterzeichnung und Ratifikation
 
 1. Dieses Übereinkommen liegt für die Staaten, die Mitglieder der Europäischen
 Weltraumkonferenz sind, bis zum 31. Dezember 1975 zur Unterzeichnung auf. Die
 Anlagen sind Bestandteil des Übereinkommens.
-
-13
-
-0.425.09
-
-Wissenschaft und Forschung
-
 2. Dieses Übereinkommen bedarf der Ratifikation oder der Annahme. Die Ratifikations- oder Annahmeurkunden sind bei der französischen Regierung zu hinterlegen.
 3. Nach Inkrafttreten des Übereinkommens kann ein Unterzeichnerstaat schon vor
 der Hinterlegung seiner Ratifikations- oder Annahmeurkunde ohne Stimmrecht an
@@ -616,21 +610,20 @@ Notifikationen
 Die französische Regierung notifiziert allen Unterzeichnerstaaten und beitretenden
 Staaten
 (a) den Tag der Hinterlegung jeder Ratifikations-, Annahme- oder Beitrittsurkunde,
-(b) den Tag des Inkrafttretens dieses Übereinkommens und der Änderungen
-nach Artikel XVI Absatz 2,
-(c) die Kündigung des Übereinkommens durch einen Mitgliedstaat.
-
 3
 
 14
 
 [AS 1966 1246, 1970 888]
 
-Europäische Weltraumorganisation (ESA)
-
-Art. XXIV
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
+
+(b) den Tag des Inkrafttretens dieses Übereinkommens und der Änderungen
+nach Artikel XVI Absatz 2,
+(c) die Kündigung des Übereinkommens durch einen Mitgliedstaat.
+Art. XXIV
 
 Kündigung
 
@@ -684,7 +677,7 @@ ist, nach Artikel 102 der Charta der Vereinten Nationen4 bei deren Sekretariat r
 
 SR 0.120
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 Anlage I
@@ -705,7 +698,9 @@ ausser in folgenden Fällen:
 (a) soweit sie durch Beschluss des Rates im Einzelfall ausdrücklich darauf verzichtet; der Rat hat die Pflicht, diese Immunität aufzuheben, wenn ihre Aufrechterhaltung verhindern würde, dass der Gerechtigkeit Genüge geschieht,
 und wenn sie ohne Beeinträchtigung der Interessen der Organisation aufgehoben werden kann;
 (b) im Fall eines von einem Dritten angestrengten Zivilverfahrens wegen Schäden aufgrund eines Unfalls, der durch ein der Organisation gehörendes oder
-für sie betriebenes Kraftfahrzeug verursacht wurde, oder im Fall eines Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug beteiligt ist;
+für sie betriebenes Kraftfahrzeug verursacht wurde, oder im Fall eines
+Verstosses gegen Strassenverkehrsvorschriften, an dem ein solches Fahrzeug
+beteiligt ist;
 (c) im Fall der Vollstreckung eines nach Artikel XXV oder XXVI ergangenen
 Schiedsspruchs;
 (d) im Fall der durch eine gerichtliche Entscheidung angeordneten Pfändung
@@ -716,7 +711,6 @@ ohne Rücksicht darauf, wo sie sich befinden, Immunität von jeder Form der Besc
 Massnahme, sofern diese nicht zur Verhinderung oder Untersuchung von Unfällen,
 an denen der Organisation gehörende oder für sie betriebene Kraftfahrzeuge beteiligt
 sind, vorübergehend notwendig sind.
-
 17
 
 0.425.09
@@ -759,7 +753,7 @@ Mitgliedstaat, der die Befreiungen gewährt hat, festgelegt sind.
 2. Der Waren- und Dienstleistungsverkehr zwischen dem Sitz und den Niederlassungen der Organisation, zwischen den Niederlassungen selbst und – soweit er der
 18
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
@@ -787,8 +781,8 @@ Immunitäten:
 (a) Immunität von Festnahme oder Haft sowie von der Beschlagnahme ihres
 persönlichen Gepäcks;
 (b) Immunität von der Gerichtsbarkeit, auch nach Beendigung ihres Auftrags,
-bezüglich der von ihnen bei der Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen Äusserungen; diese Immunität gilt jedoch nicht im Fall eines Verstosses gegen
-Strassenverkehrsvorschriften durch einen Vertreter eines Mitgliedstaats oder
+bezüglich der von ihnen bei der Wahrnehmung ihrer Aufgaben vorgenommenen Handlungen einschliesslich ihrer mündlichen und schriftlichen
+Äusserungen; diese Immunität gilt jedoch nicht im Fall eines Verstosses gegen Strassenverkehrsvorschriften durch einen Vertreter eines Mitgliedstaats
 
 19
 
@@ -796,7 +790,8 @@ Strassenverkehrsvorschriften durch einen Vertreter eines Mitgliedstaats oder
 
 Wissenschaft und Forschung
 
-eines Schadens, der durch ein ihm gehörendes oder von ihm geführtes Kraftfahrzeug verursacht wurde;
+oder eines Schadens, der durch ein ihm gehörendes oder von ihm geführtes
+Kraftfahrzeug verursacht wurde;
 (c) Unverletzlichkeit aller ihrer amtlichen Schriftstücke und Urkunden;
 (d) das Recht, Verschlüsselungen zu verwenden, sowie Urkunden oder sonstige
 Schriftstücke durch Sonderkurier oder in versiegelten Behältern zu empfangen;
@@ -827,7 +822,7 @@ Personals der Organisation oder eines Schadens, der durch ein ihm gehörendes od
 
 20
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
@@ -839,10 +834,9 @@ allgemein den Bediensteten internationaler Organisationen gewährt werden;
 (f) geniessen im Fall einer internationalen Krise dieselben Erleichterungen bei
 der Rückführung in ihren Heimatstaat wie Diplomaten; das gleiche gilt für
 die in ihrem Haushalt lebenden Familienangehörigen;
-(g) haben das Recht, ihre Wohnungseinrichtung und ihre persönlichen
-Gebrauchsgegenstände bei Antritt ihres Dienstes in dem betreffenden Mitgliedstaat zollfrei einzuführen und bei Beendigung ihres Dienstes in diesem
-Mitgliedstaat zollfrei wieder auszuführen; dies gilt vorbehaltlich der Bedingungen, die der Mitgliedstaat, in dessen Hoheitsgebiet dieses Recht ausgeübt
-wird, bei der Ein- oder Ausfuhr für erforderlich erachtet.
+(g) haben das Recht, ihre Wohnungseinrichtung und ihre persönlichen Gebrauchsgegenstände bei Antritt ihres Dienstes in dem betreffenden Mitgliedstaat zollfrei einzuführen und bei Beendigung ihres Dienstes in diesem Mitgliedstaat zollfrei wieder auszuführen; dies gilt vorbehaltlich der
+Bedingungen, die der Mitgliedstaat, in dessen Hoheitsgebiet dieses Recht
+ausgeübt wird, bei der Ein- oder Ausfuhr für erforderlich erachtet.
 Art. XVII
 Sachverständige, die nicht Mitglieder des Personals im Sinne des Artikels XVI sind,
 geniessen während ihrer dienstlichen Tätigkeit im Zusammenhang mit der Organisation oder bei der Durchführung von Aufträgen für die Organisation, einschliesslich
@@ -899,7 +893,7 @@ verhindern.
 
 22
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
@@ -943,7 +937,7 @@ wirksame Tätigkeit der Organisation und den Schutz ihrer Interessen zu gewährl
 
 24
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 Anlage II5
@@ -983,7 +977,8 @@ und der mit anderen Finanzierungsstellen geschlossenen Übereinkünfte erstellt 
 und Artikel XIII Absatz 1 des Übereinkommens vorgesehenen gemeinsamen
 Kosten erfasst.
 
-2 Diese Pläne werden im Einklang mit der Finanzordnung mindestens einmal jährlich rechtzeitig zur Genehmigung der Haushaltspläne und je nach Bedarf fortgeschrieben und dem Rat beziehungsweise den von ihm bevollmächtigten nachgeordneten Gremien unterbreitet.
+2 Diese Pläne werden im Einklang mit der Finanzordnung mindestens einmal jährlich rechtzeitig zur Genehmigung der Haushaltspläne und je nach Bedarf fort-
+
 5
 
 Fassung gemäss Beschluss des Rats vom 10. Juni 2009, in Kraft seit 1. Jan. 2010
@@ -992,9 +987,11 @@ Fassung gemäss Beschluss des Rats vom 10. Juni 2009, in Kraft seit 1. Jan. 2010
 25
 
 0.425.09
-Art. III
 
 Wissenschaft und Forschung
+
+geschrieben und dem Rat beziehungsweise den von ihm bevollmächtigten nachgeordneten Gremien unterbreitet.
+Art. III
 
 Finanzierung
 
@@ -1043,10 +1040,9 @@ Kassenführung
 Die der Organisation von den Mitgliedstaaten bereitgestellten Zahlungsmittel werden vom Generaldirektor als Gemeinsame Kassenmittel verwaltet. Die Zinserträge
 werden jedem Mitgliedstaat im Einklang mit den in der Finanzordnung festgelegten
 Vorschriften gutgeschrieben.
-
 26
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 Art. VI
 
@@ -1120,7 +1116,7 @@ Die genaue Anwendung dieser Anlage und anderer einschlägiger Bestimmungen des
 
 28
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 Anlage III
@@ -1193,7 +1189,7 @@ Ausrüstungen. Über Eigentumsübertragungen entscheidet der Rat.
 
 30
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
@@ -1255,14 +1251,15 @@ Art. II
 Die Mitgliedstaaten werden nach besten Kräften dafür Sorge tragen, dass die wissenschaftlichen, wirtschaftlichen oder industriellen Ziele der Organisation nicht
 durch zweiseitige oder mehrseitige Weltraumvorhaben, die sie in Zusammenarbeit
 mit Nichtmitgliedstaaten unternehmen, beeinträchtigt werden. Insbesondere
-(a) unterrichten sie die Organisation über derartige Vorhaben, soweit sie nicht
-der Ansicht sind, dass die Vorhaben dadurch beeinträchtigt würden;
+
 32
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
+(a) unterrichten sie die Organisation über derartige Vorhaben, soweit sie nicht
+der Ansicht sind, dass die Vorhaben dadurch beeinträchtigt würden;
 (b) erörtern sie die der Organisation mitgeteilten Vorhaben mit den anderen
 Mitgliedstaaten, um den Rahmen für eine weitergehende Teilnahme festzulegen. Erweist sich eine weitergehende Teilnahme als möglich, so finden die
 in Artikel I Buchstaben (b) bis (e) vorgesehenen Verfahren Anwendung.
@@ -1305,7 +1302,7 @@ nicht.
 Bereinigt gemäss Beschlüssen des Rats vom 15. Nov. 2001 und 22. Juni 2005, in Kraft
 seit 22. Juni 2005 (AS 2010 5367).
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
@@ -1385,7 +1382,7 @@ gegeben wird.
 
 [AS 1966 1246, 1970 888]
 
-Europäische Weltraumorganisation (ESA)
+Gründung einer Europäischen Weltraumorganisation. Übereink.
 
 0.425.09
 
@@ -1405,7 +1402,7 @@ die allen Unterzeichnerstaaten und allen beitretenden Staaten beglaubigte Abschr
 
 Wissenschaft und Forschung
 
-Geltungsbereich am 8. November 20108
+Geltungsbereich am 11. Mai 20158
 Vertragsstaaten
 
 Ratifikation
@@ -1425,7 +1422,9 @@ Luxemburg
 Niederlande
 Norwegen
 Österreich
+Polen
 Portugal
+Rumänien
 Schweden
 Schweiz
 Spanien
@@ -1451,7 +1450,9 @@ Vereinigtes Königreich
 1979
 30. Dezember 1986 B
 30. Dezember 1986 B
+19. November 2012 B
 14. November 2000 B
+22. Dezember 2011 B
 6. April
 1976
 19. November 1976
@@ -1482,7 +1483,9 @@ Vereinigtes Königreich
 1980
 30. Dezember 1986
 30. Dezember 1986
+19. November 2012
 14. Dezember 2000
+22. Dezember 2011
 30. Oktober
 1980
 30. Oktober
@@ -1498,6 +1501,6 @@ Vereinigtes Königreich
 
 38
 
-AS 1980 2054, 1984 1063, 1990 1157, 2006 787 und 2010 5367. Eine aktualisierte
-Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1980 2019, 1984 1063, 1990 1157, 2006 787, 2010 5367, 2015 1837.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).

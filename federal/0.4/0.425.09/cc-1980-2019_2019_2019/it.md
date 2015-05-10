@@ -4,12 +4,13 @@ sr: "0.425.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019"
 title: "Convenzione del 30 maggio 1975 istitutiva di un'Agenzia spaziale europea (ESA) (con All.)"
 lang: "it"
-version: "2010-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20101108/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20101108-it-pdf-a.pdf"
+version: "2015-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20150511/it/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20150511-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.425.09
+
 Traduzione1
 
 Convenzione
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 22 settembre 19762
 Istrumenti di ratificazione depositati dalla Svizzera il 19 novembre 1976
 Entrata in vigore per la Svizzera il 30 ottobre 1980
 
-(Stato 8 novembre 2010)
+(Stato 11 maggio 2015)
 
 Gli Stati contraenti della presente Convenzione,
 Considerando che l’ampiezza delle risorse umane, tecniche e finanziarie necessarie
@@ -36,6 +37,7 @@ Desiderando, per conseguire tali scopi, istituire un’organizzazione spaziale e
 unica che consenta di accrescere l’efficacia globale dello sforzo spaziale europeo,
 con una migliore utilizzazione delle risorse attualmente destinate allo spazio, e definire un programma spaziale europeo, avente fini esclusivamente pacifici;
 Convengono quanto segue:
+
 Art. I
 
 Istituzione dell’Agenzia
@@ -46,8 +48,7 @@ Istituzione dell’Agenzia
 Stati contraenti della presente Convenzione conformemente agli articoli XX e XXII.
 RU 1980 2019; FF 1976 I 1157
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1980 2018
 
@@ -90,14 +91,13 @@ I dati spogliati che ne risultano sono di proprietà dell’Agenzia.
 riserva, per quanto concerne le invenzioni e i dati tecnici che ne derivano, i diritti
 appropriati alla salvaguardia dei suoi interessi, di quelli degli Stati membri partecipanti al programma considerato, e di quelli delle persone fisiche o giuridiche sottoposte alla loro giurisdizione. Questi diritti comportano, specialmente, diritti di accesso, di comunicazione e di utilizzazione. Queste invenzioni e dati tecnici sono portati
 a conoscenza degli Stati partecipanti.
+4. Le invenzioni e i dati tecnici che sono di proprietà dell’Agenzia vengono comunicati agli Stati membri, che per esigenze proprie e a titolo gratuito, possono utiliz2
 
-2
-
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
-4. Le invenzioni e i dati tecnici che sono di proprietà dell’Agenzia vengono comunicati agli Stati membri, che per esigenze proprie e a titolo gratuito, possono utilizzarli nonché farli utilizzare dalle persone fisiche o giuridiche sottoposte alla loro
+zarli nonché farli utilizzare dalle persone fisiche o giuridiche sottoposte alla loro
 giurisdizione.
 5. Le norme particolareggiate di applicazione delle disposizioni che precedono sono
 adottate dal Consiglio con la maggioranza dei due terzi di tutti gli Stati membri.
@@ -137,13 +137,13 @@ tutti gli Stati membri. A tale titolo, l’Agenzia:
 installazioni che possano loro essere utili;
 (b) assicura, eventualmente, per conto degli organi di sfruttamento interessati, il
 lancio, la messa in orbita e il controllo di satelliti operativi di applicazioni;
+(c) svolge ogni altra attività che possa esser richiesta dagli utilizzatori e approvata dal Consiglio.
 3
 
 0.425.09
 
 Scienza e ricerca
 
-(c) svolge ogni altra attività che possa esser richiesta dagli utilizzatori e approvata dal Consiglio.
 I costi di queste attività operative sono sostenuti dagli utilizzatori interessati.
 3. In relazione al coordinamento ed all’integrazione dei programmi menzionati
 all’articolo II (e), l’Agenzia viene tempestivamente informata dagli Stati membri dei
@@ -181,16 +181,15 @@ loro contributo finanziario, alla messa in opera del programma spaziale
 europeo e al connesso sviluppo della tecnologia spaziale; in particolare,
 l’Agenzia, per l’esecuzione dei suoi programmi, accorda, nei limiti del possibile, la preferenza alle industrie della totalità degli Stati membri, le quali
 ricevono le più ampie possibilità di partecipare ai lavori di interesse tecnologico intrapresi per suo conto;
-
-4
-
-Agenzia spaziale europea
-
-0.425.09
-
 (d) beneficiare dei vantaggi del ricorso alla concorrenza in tutti i casi, salvo
 quando ciò sia incompatibile con gli altri obiettivi definiti per la politica
 industriale.
+4
+
+Agenzia spaziale europea. Conv. istitutiva
+
+0.425.09
+
 Altri obiettivi possono essere definiti dal Consiglio deliberante all’unanimità di tutti
 gli Stati membri.
 Le disposizioni particolareggiate per la realizzazione di tali obiettivi figurano
@@ -225,6 +224,8 @@ Stati membri, le modalità pratiche relative a tale messa a disposizione.
 nell’ambito degli scopi dell’Agenzia, uno o più Stati membri desiderano intraprendere un progetto, il Consiglio può decidere a maggioranza dei due terzi di tutti gli
 Stati membri di accordare l’assistenza dell’Agenzia. Le spese effettuate a questo
 titolo dall’Agenzia sono a carico dello Stato membro o degli Stati membri interessati.
+3. (a) I prodotti sviluppati nell’ambito di un programma dell’Agenzia sono forniti
+a qualsiasi Stato membro che abbia partecipato al finanziamento di tale programma e che ne faccia domanda per le proprie esigenze.
 
 5
 
@@ -232,8 +233,6 @@ titolo dall’Agenzia sono a carico dello Stato membro o degli Stati membri inte
 
 Scienza e ricerca
 
-3. (a) I prodotti sviluppati nell’ambito di un programma dell’Agenzia sono forniti
-a qualsiasi Stato membro che abbia partecipato al finanziamento di tale programma e che ne faccia domanda per le proprie esigenze.
 Il Consiglio determina, a maggioranza dei due terzi di tutti gli Stati membri,
 le modalità pratiche secondo le quali tali prodotti sono forniti e, in particolare, le disposizioni che l’Agenzia deve prendere nei confronti dei suoi contraenti affinché lo Stato membro richiedente possa procurarsi tali prodotti.
 (b) Questo Stato membro può domandare all’Agenzia di dire se stima che i
@@ -268,16 +267,18 @@ Consiglio.
 4. Il Consiglio, quando si riunisce a livello dei ministri, elegge un presidente per la
 durata della sessione. Questi convoca la sessione ministeriale seguente.
 5. Oltre alle funzioni definite in altri articoli della presente Convenzione e in conformità alle sue disposizioni, il Consiglio,
+(a) per quanto concerne le attività e il programma indicati all’articolo V, 1 (a) (i)
+e (ii):
 
 6
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
-(a) per quanto concerne le attività e il programma indicati all’articolo V, 1 (a) (i)
-e (ii):
-(i) approva, a maggioranza di tutti gli Stati membri, le attività e il programma; le decisioni prese a questo titolo possono essere modificate
+(i)
+
+approva, a maggioranza di tutti gli Stati membri, le attività e il programma; le decisioni prese a questo titolo possono essere modificate
 solo da nuove decisioni prese a maggioranza dei due terzi di tutti gli
 Stati membri;
 (ii) determina, con decisione unanime di tutti gli Stati membri, il livello
@@ -318,6 +319,7 @@ risultanti dalle attività dell’Agenzia o messi a punto con il suo concorso;
 
 (k) delibera sull’ammissione di nuovi Stati membri conformemente all’articolo
 XXII;
+
 7
 
 0.425.09
@@ -361,7 +363,7 @@ decisioni.
 
 8
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
@@ -448,7 +450,7 @@ paragrafi 1 e 2 sono gli stessi e vengono precisati nel Regolamento finanziario.
 
 [RU 1966 1284, 1970 884]
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
@@ -537,7 +539,7 @@ immediatamente alla sentenza. In caso di contestazione sul senso e sulla portata
 
 12
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
@@ -633,7 +635,7 @@ denuncia prende effetto.
 
 14
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 Art. XXV
 
@@ -697,15 +699,16 @@ godono dell’immunità da ogni forma di requisizione, confisca, espropriazione 
 sequestro. Godono inoltre dell’immunità da qualsiasi forma di coercizione amministrativa o da misure preventive a un giudizio, salvo nel caso in cui ciò sia temporaneamente necessario per la prevenzione degli incidenti che coinvolgano autoveicoli
 appartenenti all’Agenzia o circolanti per suo conto, nonché per le indagini alle quali
 possano dar luogo tali incidenti.
-Art. V
-1. Nell’ambito delle sue attività ufficiali, l’Agenzia, i suoi beni e i suoi redditi sono
-esenti dalle imposte dirette.
+
 16
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
+Art. V
+1. Nell’ambito delle sue attività ufficiali, l’Agenzia, i suoi beni e i suoi redditi sono
+esenti dalle imposte dirette.
 2. Qualora acquisti o servizi di importo rilevante e strettamente necessari all’esercizio delle attività ufficiali dell’Agenzia siano effettuati o utilizzati dall’Agenzia o per
 suo conto, e qualora i prezzi di detti acquisti o servizi comprendano tasse o diritti, gli
 Stati membri adottano opportune disposizioni, ogniqualvolta ciò sia possibile, in
@@ -733,16 +736,15 @@ Art. IX
 Stati membri che hanno concesso le esenzioni.
 2. I trasferimenti di beni o di prestazioni di servizi effettuati sia fra la sede e gli stabilimenti dell’Agenzia, sia fra i vari stabilimenti dell’Agenzia, sia, per l’esecuzione
 di un programma dell’Agenzia, fra questi ultimi e un’istituzione nazionale di uno
-Stato membro, non sono sottoposti ad alcun onere né restrizione; ove necessario, gli
-Stati membri adottano ogni opportuna misura per l’esenzione o il rimborso di tali
-oneri o per togliere tali restrizioni.
-
 17
 
 0.425.09
 
 Scienza e ricerca
 
+Stato membro, non sono sottoposti ad alcun onere né restrizione; ove necessario, gli
+Stati membri adottano ogni opportuna misura per l’esenzione o il rimborso di tali
+oneri o per togliere tali restrizioni.
 Art. X
 La circolazione delle pubblicazioni e di altro materiale d’informazione inviato
 dall’Agenzia o all’Agenzia non è sottoposta ad alcuna restrizione.
@@ -771,15 +773,16 @@ membro, o di danni causati da un autoveicolo appartenente a detto rappresentante
 (c) inviolabilità per tutte le carte e tutti i documenti ufficiali in loro possesso;
 (d) diritto di usare codici e di ricevere documenti o corrispondenza per mezzo di
 corrieri speciali o di valigie sigillate;
-(e) esenzione per essi stessi e per i loro coniugi da ogni misura restrittiva
-sull’entrata e da ogni formalità di registrazione degli stranieri;
-(f) le stesse facilitazioni in materia di regolamenti di valuta o di cambio di quelle accordate ai rappresentanti di Governi stranieri in missione ufficiale temporanea;
+
 18
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
+(e) esenzione per essi stessi e per i loro coniugi da ogni misura restrittiva
+sull’entrata e da ogni formalità di registrazione degli stranieri;
+(f) le stesse facilitazioni in materia di regolamenti di valuta o di cambio di quelle accordate ai rappresentanti di Governi stranieri in missione ufficiale temporanea;
 (g) le stesse facilitazioni doganali per i loro bagagli personali di quelle accordate
 agli agenti diplomatici.
 2. I privilegi e le immunità non sono accordati ai rappresentanti degli Stati membri
@@ -809,11 +812,6 @@ generalmente concessi ai membri del personale delle organizzazioni internazional
 (f) godono, unitamente ai familiari conviventi, in periodo di crisi internazionale,
 delle stesse facilitazioni di rimpatrio che vengono accordate agli agenti
 diplomatici;
-(g) godono del diritto di importare in franchigia doganale la loro mobilia e i loro
-effetti personali in occasione della loro prima installazione nello Stato membro interessato e del diritto, in occasione della cessazione delle loro funzioni
-nel detto Stato, di esportare in franchigia doganale la loro mobilia e i loro
-effetti personali, fatta riserva per le condizioni giudicate necessarie, nell’uno
-e nell’altro caso, dallo Stato membro sul cui territorio il diritto è esercitato.
 
 19
 
@@ -821,6 +819,11 @@ e nell’altro caso, dallo Stato membro sul cui territorio il diritto è esercit
 
 Scienza e ricerca
 
+(g) godono del diritto di importare in franchigia doganale la loro mobilia e i loro
+effetti personali in occasione della loro prima installazione nello Stato membro interessato e del diritto, in occasione della cessazione delle loro funzioni
+nel detto Stato, di esportare in franchigia doganale la loro mobilia e i loro
+effetti personali, fatta riserva per le condizioni giudicate necessarie, nell’uno
+e nell’altro caso, dallo Stato membro sul cui territorio il diritto è esercitato.
 Art. XVII
 Gli esperti, diversi dai membri del personale considerato nell’articolo XVI, quando
 esercitano funzioni presso l’Agenzia o compiono missioni per conto di quest’ultima,
@@ -850,18 +853,18 @@ Gli articoli XVI e XVIII si applicano a tutte le categorie di personale discipli
 dallo Statuto del personale dell’Agenzia. Il Consiglio determina le categorie di
 esperti alle quali può essere applicato l’articolo XVII. I nomi, le qualifiche e gli indirizzi dei membri del personale e degli esperti ai quali si riferisce il presente articolo
 sono periodicamente comunicati agli Stati membri.
+
+20
+
+Agenzia spaziale europea. Conv. istitutiva
+
+0.425.09
+
 Art. XX
 Nel caso in cui essa instauri un proprio sistema di previdenza sociale, l’Agenzia, il
 suo Direttore generale e i membri del suo personale sono esentati da ogni contributo
 obbligatorio a organismi nazionali di previdenza sociale, con riserva degli accordi
 stipulati con gli Stati membri, conformemente all’articolo XXVIII.
-
-20
-
-Agenzia spaziale europea
-
-0.425.09
-
 Art. XXI
 1. I privilegi e le immunità previsti dal presente allegato non sono accordati al
 Direttore generale, ai membri del personale ed agli esperti dell’Agenzia per loro
@@ -890,10 +893,6 @@ Art. XXV
 1. Nella conclusione di tutti i contratti scritti, ad eccezione di quelli conclusi in base
 allo Statuto del personale, l’Agenzia è tenuta a prevedere il ricorso all’arbitrato. La
 clausola d’arbitrato, o l’accordo particolare concluso a tal fine, specifica la legge
-applicabile e il Paese nel quale siedono gli arbitri. La procedura dell’arbitrato è
-quella di tale Paese.
-2. L’esecuzione della sentenza arbitrale è disciplinata dalle norme in vigore nello
-Stato sul cui territorio la sentenza stessa è eseguita.
 
 21
 
@@ -901,6 +900,10 @@ Stato sul cui territorio la sentenza stessa è eseguita.
 
 Scienza e ricerca
 
+applicabile e il Paese nel quale siedono gli arbitri. La procedura dell’arbitrato è
+quella di tale Paese.
+2. L’esecuzione della sentenza arbitrale è disciplinata dalle norme in vigore nello
+Stato sul cui territorio la sentenza stessa è eseguita.
 Art. XXVI
 Ogni Stato membro può adire il Tribunale d’arbitrato internazionale, previsto
 all’articolo XVII della Convenzione, per ogni controversia:
@@ -922,7 +925,7 @@ dei suoi interessi.
 
 22
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 Allegato II6
@@ -1038,7 +1041,7 @@ il principale strumento di registrazione finanziaria delle attività e delle ope
 dell’Agenzia. Esso favorisce una gestione e un controllo efficaci delle risorse
 24
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
@@ -1113,7 +1116,7 @@ approvato dal Consiglio.
 
 0.425.09
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 Allegato III
 
@@ -1150,13 +1153,14 @@ si applicano le regole di voto stabilite dalla Convenzione o dal regolamento int
 del Consiglio dell’Agenzia.
 2. Le decisioni relative all’inizio di una nuova fase sono adottate a maggioranza dei
 due terzi di tutti gli Stati partecipanti, a condizione che tale maggioranza rappresenti
-almeno i due terzi dei contributi al programma. Se la decisione di iniziare una nuova
+
 27
 
 0.425.09
 
 Scienza e ricerca
 
+almeno i due terzi dei contributi al programma. Se la decisione di iniziare una nuova
 fase non può essere adottata, gli Stati partecipanti che intendano comunque proseguire l’esecuzione del programma si consultano e stabiliscono le modalità della prosecuzione. Essi ne informano il Consiglio che adotta, quando è il caso, tutte le
 disposizioni necessarie.
 Art. III
@@ -1188,16 +1192,17 @@ L’Agenzia, che agisce per conto degli Stati partecipanti, è proprietaria dei 
 dei sistemi spaziali e degli altri beni prodotti nell’ambito del programma, come pure
 delle installazioni e dei beni strumentali acquisiti per la sua esecuzione. Qualsiasi
 alienazione di beni è decisa dal Consiglio.
+
+28
+
+Agenzia spaziale europea. Conv. istitutiva
+
+0.425.09
+
 Art. V
 1. La denuncia della Convenzione da parte di uno Stato membro comporta il suo
 ritiro da tutti i programmi ai quali partecipa. L’articolo XXIV della Convenzione si
 applica ai diritti e alle obbligazioni che derivano da tali programmi.
-28
-
-Agenzia spaziale europea
-
-0.425.09
-
 2. La decisione di non proseguire nella partecipazione a un programma in applicazione dell’articolo II, 2 o di ritirarsene conformemente all’articolo III, 1 e III, 4 (b)
 ha effetto dalla data in cui il Consiglio riceve le comunicazioni previste nei suddetti
 articoli.
@@ -1253,7 +1258,7 @@ particolare:
 
 30
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
@@ -1294,9 +1299,7 @@ seguenti criteri: ubicazione della sua sede sociale, dei suoi centri di decision
 suoi centri di ricerca, nonché territorio sul quale debbono essere eseguiti i lavori. Nei
 casi dubbi, il Consiglio decide se un’impresa debba essere considerata o meno come
 appartenente a uno degli Stati membri.
-Art. III
-1. Durante lo stadio iniziale delle operazioni per l’attribuzione del contratto, e prima
-ancora dell’invio delle richieste di offerte, il Direttore generale deve sottoporre
+
 7
 
 32
@@ -1304,10 +1307,13 @@ ancora dell’invio delle richieste di offerte, il Direttore generale deve sotto
 Aggiornato dalle Dec. del Consiglio dell’ESA dei 15 nov. 2001 e 22 giu. 2005, in vigore
 dal 22 giu. 2010 (RU 2010 5367).
 
-Agenzia spaziale europea
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
+Art. III
+1. Durante lo stadio iniziale delle operazioni per l’attribuzione del contratto, e prima
+ancora dell’invio delle richieste di offerte, il Direttore generale deve sottoporre
 all’approvazione del Consiglio la politica di forniture che si propone di seguire per
 ogni contratto
 (a) il cui ammontare estimativo risulti superiore a determinati limiti fissati dai
@@ -1343,11 +1349,6 @@ all’ammontare totale dei contratti stipulati complessivamente dagli Stati memb
 la sua percentuale totale di contributi. Tuttavia, nel calcolo del suddetto coefficiente
 di ritorno globale, non si tiene conto dei contratti stipulati né dei contributi versati
 dagli Stati membri nell’ambito di un programma intrapreso:
-(a) a titolo dell’articolo VIII della Convenzione istitutiva dell’Organizzazione
-europea per le ricerche spaziali8 sempre che l’Accordo pertinente contenga
-8
-
-[RU 1966 1284, 1970 884]
 
 33
 
@@ -1355,6 +1356,8 @@ europea per le ricerche spaziali8 sempre che l’Accordo pertinente contenga
 
 Scienza e ricerca
 
+(a) a titolo dell’articolo VIII della Convenzione istitutiva dell’Organizzazione
+europea per le ricerche spaziali8 sempre che l’Accordo pertinente contenga
 disposizioni a tale effetto o che tutti gli Stati partecipanti diano successivamente il loro unanime consenso;
 (b) a titolo dell’articolo V, 1 (b) della Convenzione, a condizione che gli Stati
 partecipanti iniziali diano il loro unanime consenso.
@@ -1386,14 +1389,18 @@ Qualsiasi decisione adottata per ragioni di politica industriale e che comporti
 l’esclusione di una determinata impresa o di un’organizzazione di uno Stato membro
 dalle offerte per l’attribuzione dei contratti dell’Agenzia in un settore determinato
 richiede l’accordo di tale Stato membro.
-In fede di che i plenipotenziari sottoscritti, all’uopo debitamente autorizzati, hanno
-apposto la loro firma in calce alla Convenzione.
+8
+
 34
 
-Agenzia spaziale europea
+[RU 1966 1284, 1970 884]
+
+Agenzia spaziale europea. Conv. istitutiva
 
 0.425.09
 
+In fede di che i plenipotenziari sottoscritti, all’uopo debitamente autorizzati, hanno
+apposto la loro firma in calce alla Convenzione.
 Fatto a Parigi, il 30 maggio 1975, nelle lingue tedesca, inglese, spagnola, francese,
 italiana, olandese e svedese; questi testi facenti tutti egualmente fede, in un unico
 esemplare originale che verrà depositato negli archivi del Governo francese, il quale
@@ -1409,7 +1416,7 @@ conformi a tutti gli Stati firmatari o aderenti.
 
 Scienza e ricerca
 
-Campo d’applicazione l’8 novembre 20109
+Campo d’applicazione l’11 maggio 20159
 Stati partecipanti
 
 Ratifica
@@ -1428,8 +1435,10 @@ Italia
 Lussemburgo
 Norvegia
 Paesi Bassi
+Polonia
 Portogallo
 Regno Unito
+Romania
 Spagna
 Svezia
 Svizzera
@@ -1447,8 +1456,10 @@ Svizzera
 1° dicembre
 30 dicembre
 6 febbraio
+19 novembre
 14 novembre
 28 marzo
+22 dicembre
 7 febbraio
 6 aprile
 19 novembre
@@ -1472,8 +1483,10 @@ Entrata in vigore
 2005
 1986 A
 1979
+2012 A
 2000 A
 1978
+2011 A
 1979
 1976
 1976
@@ -1491,15 +1504,17 @@ Entrata in vigore
 1° dicembre
 30 dicembre
 30 ottobre
+19 novembre
 14 dicembre
 30 ottobre
+22 dicembre
 30 ottobre
 30 ottobre
 30 ottobre
 
-RU 1980 2053, 1984 1063, 1990 1157, 2006 787 e 2010 5367.
+RU 1980 2019, 1984 1063, 1990 1157, 2006 787, 2010 5367 e 2015 1837.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea.html).
+DFAE (www.dfae.admin.ch/trattati).
 
 1986
 1980
@@ -1514,8 +1529,10 @@ DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea.html).
 2005
 1986
 1980
+2012
 2000
 1980
+2011
 1980
 1980
 1980
