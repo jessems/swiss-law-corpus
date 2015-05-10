@@ -4,8 +4,8 @@ sr: "0.425.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019"
 title: "Convention du 30 mai 1975 portant création d'une Agence spatiale européenne (ESA) (avec annexes)"
 lang: "fr"
-version: "2010-11-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20101108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20101108-fr-pdf-a.pdf"
+version: "2015-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1980/2019_2019_2019/20150511/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1980-2019_2019_2019-20150511-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,27 +21,26 @@ Approuvée par l’Assemblée fédérale le 22 septembre 19761
 Instrument de ratification déposé par la Suisse le 19 novembre 1976
 Entrée en vigueur pour la Suisse le 30 octobre 1980
 
-(Etat le 8
-
-novembre 2010)
+(Etat le 11 mai 2015)
 
 Les Etats parties à la présente Convention,
-Considérant que l’importance des ressources humaines, techniques et financières
+considérant que l’importance des ressources humaines, techniques et financières
 nécessaires aux activités relevant du domaine spatial est telle que ces ressources
 dépassent les possibilités individuelles des pays européens;
-Considérant la Résolution de la Conférence spatiale européenne adoptée le
+considérant la Résolution de la Conférence spatiale européenne adoptée le
 20 décembre 1972 et confirmée par la Conférence spatiale européenne le 31 juillet
-1973, qui décide qu’une nouvelle organisation appelée «Agence spatiale européenne» sera créée à partir de l’Organisation européenne de recherches spatiales et de
-l’Organisation européenne pour la mise au point et la construction de lanceurs
+1973, qui décide qu’une nouvelle organisation appelée «Agence spatiale européenne» sera créée à partir de l’Organisation européenne de recherches spatiales et
+de l’Organisation européenne pour la mise au point et la construction de lanceurs
 d’engins spatiaux et qu’une intégration des programmes spatiaux nationaux européens, aussi poussée et aussi rapide qu’il est raisonnablement possible, sera recherchée pour former un programme spatial européen;
-Désireux de poursuivre et de renforcer la coopération européenne, à des fins exclusivement pacifiques, dans les domaines de la recherche et de la technologie spatiales
+désireux de poursuivre et de renforcer la coopération européenne, à des fins exclusivement pacifiques, dans les domaines de la recherche et de la technologie spatiales
 et de leurs applications spatiales, en vue de leur utilisation à des fins scientifiques et
 pour des systèmes spatiaux opérationnels d’applications;
-Désireux, pour atteindre ces buts, d’établir une organisation spatiale européenne
+désireux, pour atteindre ces buts, d’établir une organisation spatiale européenne
 unique qui permette d’accroître l’efficacité de l’ensemble de l’effort spatial européen
 par une meilleure utilisation des ressources actuellement consacrées à l’espace et de
 définir un programme spatial européen ayant des fins exclusivement pacifiques,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
+
 Art. I
 
 Création de l’Agence
@@ -103,7 +102,7 @@ connaissance des Etats participants.
 
 2
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -195,7 +194,7 @@ existant de tous les Etats membres;
 
 4
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -218,11 +217,12 @@ Art. VIII
 
 Lanceurs et autres systèmes de transport spatiaux
 
-1. En définissant ses missions, l’Agence tient compte des lanceurs ou autres systèmes de transport spatiaux développés soit dans le cadre de ses programmes, soit par
-un Etat membre, soit avec une contribution substantielle de l’Agence, et elle accorde
-la préférence à leur utilisation pour les charges utiles appropriées sauf si cette utilisation présente, par rapport à l’utilisation d’autres lanceurs ou moyens de transport
-spatiaux disponibles à l’époque envisagée, un désavantage déraisonnable sur le plan
-du coût, de la fiabilité et de l’adéquation à la mission.
+1. En définissant ses missions, l’Agence tient compte des lanceurs ou autres systèmes de transport spatiaux développés soit dans le cadre de ses programmes, soit
+par un Etat membre, soit avec une contribution substantielle de l’Agence, et elle
+accorde la préférence à leur utilisation pour les charges utiles appropriées sauf si
+cette utilisation présente, par rapport à l’utilisation d’autres lanceurs ou moyens de
+transport spatiaux disponibles à l’époque envisagée, un désavantage déraisonnable
+sur le plan du coût, de la fiabilité et de l’adéquation à la mission.
 2. Si des activités ou programmes visés à l’art. V comportent l’utilisation de lanceurs ou autres systèmes de transport spatiaux, les Etats participants font connaître
 au Conseil, au moment où le programme en question lui est soumis pour approbation
 ou acceptation, quel est le lanceur ou le système de transport spatial envisagé. Si, au
@@ -293,7 +293,7 @@ du Président un rôle consultatif pour la préparation des réunions du Conseil
 
 6
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -366,19 +366,14 @@ programme accepté auquel il ne participe pas.
 l’art. V auxquels il participe dépasse le montant de ses contributions fixé
 pour l’exercice financier courant. En outre, si l’arriéré de contributions dû
 par un Etat membre au titre de l’un quelconque des programmes visés à
-l’art. V, 1 (a) (à) ou (b) auxquels il participe dépasse le montant de ses
-contributions à ce programme fixé pour l’exercice financier courant, cet Etat
+l’art. V, 1 (a) (à) ou (b) auxquels il participe dépasse le montant de ses contributions à ce programme fixé pour l’exercice financier courant, cet Etat
 membre n’a pas droit de vote au Conseil pour les questions se rapportant
 exclusivement à ce programme. En pareil cas, ledit Etat membre peut néanmoins être autorisé à voter au Conseil si la majorité des deux tiers de tous les
 Etats membres estime que le défaut de paiement est dû à des circonstances
 indépendantes de sa volonté.
 (c) La présence de délégués de la majorité de tous les Etats membres est nécessaire pour que le Conseil délibère valablement.
-(d) Sauf dispositions contraires de la présente Convention, les décisions du
-Conseil sont prises à la majorité simple des Etats membres représentés et
-votants.
-(e) Pour déterminer l’unanimité ou les majorités prévues dans la présente
-Convention, il n’est pas tenu compte d’un Etat membre n’ayant pas droit de
-vote.
+(d) Sauf dispositions contraires de la présente Convention, les décisions du Conseil sont prises à la majorité simple des Etats membres représentés et votants.
+(e) Pour déterminer l’unanimité ou les majorités prévues dans la présente Convention, il n’est pas tenu compte d’un Etat membre n’ayant pas droit de vote.
 7. Le Conseil arrête son règlement intérieur.
 8. (a) Le Conseil crée un Comité du programme scientifique qu’il saisit de toute
 question relative au programme scientifique obligatoire visé à l’art. V, 1 (a)
@@ -388,7 +383,7 @@ membres et conformément aux dispositions du présent article.
 
 8
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -463,7 +458,8 @@ Conseil pour couvrir ces frais;
 (b) le Conseil peut décider, à la majorité des deux tiers de tous les Etats
 membres, de réduire temporairement la contribution d’un Etat membre
 en raison de circonstances spéciales. En particulier, lorsque le revenu
-annuel par habitant d’un Etat membre est inférieur à une certaine somme fixée par le Conseil à la même majorité, cette situation est considérée comme une circonstance spéciale au sens de la présente disposition.
+annuel par habitant d’un Etat membre est inférieur à une certaine
+somme fixée par le Conseil à la même majorité, cette situation est considérée comme une circonstance spéciale au sens de la présente disposition.
 2. Chaque Etat membre contribue aux frais d’exécution de chaque programme
 facultatif couvert par l’art. V, 1 (b), à moins qu’il ne se déclare formellement non
 intéressé à y participer et, de ce fait, n’y participe pas. Sauf si tous les Etats participants en décident autrement, le barème des contributions à un programme donné est
@@ -477,7 +473,7 @@ décident autrement au moment de l’adoption ou au cours de l’exécution du p
 
 10
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -501,8 +497,7 @@ Coopération
 
 1. L’Agence peut, en vertu de décisions du Conseil prises à l’unanimité de tous les
 Etats membres, coopérer avec d’autres organisations et institutions internationales et
-avec les Gouvernements, organisations et institutions d’Etats non membres et
-conclure avec eux des accords à cet effet.
+avec les Gouvernements, organisations et institutions d’Etats non membres et conclure avec eux des accords à cet effet.
 2. Cette coopération peut prendre la forme d’une participation d’Etats non membres
 ou d’organisations internationales à l’un ou à plusieurs des programmes entrepris au
 titre de l’art. V, 1 (a) (à) ou V, 1 (b). Sous réserve des décisions à prendre en vertu
@@ -510,9 +505,11 @@ du paragraphe 1, les modalités détaillées de cette coopération sont définie
 chaque cas par le Conseil à la majorité des deux tiers des Etats participant au programme considéré. Ces modalités peuvent prévoir que l’Etat non membre dispose du
 droit de vote au Conseil lorsque celui-ci examine des questions liées exclusivement
 au programme auquel cet Etat participe.
-3. Cette coopération peut également prendre la forme de l’octroi du statut de membre associé aux Etats non membres qui s’engagent à contribuer au minimum aux
-études de projets futurs entreprises au titre de l’art. V, 1 (a) (i). Les modalités détaillées de cette association sont définies dans chaque cas par le Conseil à la majorité
-des deux tiers de tous les Etats membres.
+3. Cette coopération peut également prendre la forme de l’octroi du statut de
+membre associé aux Etats non membres qui s’engagent à contribuer au minimum
+aux études de projets futurs entreprises au titre de l’art. V, 1 (a) (i). Les modalités
+détaillées de cette association sont définies dans chaque cas par le Conseil à la
+majorité des deux tiers de tous les Etats membres.
 
 2
 
@@ -547,8 +544,9 @@ les Etats membres. Le Gouvernement français notifie à tous les Etats membres l
 date d’entrée en vigueur de ces amendements.
 3. Le Conseil peut, par des décisions prises à l’unanimité de tous les Etats membres,
 amender les autres annexes de la présente Convention, à condition que ces amendements ne soient pas en contradiction avec la Convention. Les amendements entrent
-en vigueur à une date décidée par le Conseil à l’unanimité de tous les Etats membres. Le Directeur général informe tous les Etats membres des amendements ainsi
-adoptés et de la date de leur entrée en vigueur.
+en vigueur à une date décidée par le Conseil à l’unanimité de tous les Etats
+membres. Le Directeur général informe tous les Etats membres des amendements
+ainsi adoptés et de la date de leur entrée en vigueur.
 Art. XVII
 
 Différends
@@ -559,7 +557,8 @@ présente Convention ou de ses annexes, ainsi que tout différend visé à l’a
 de l’annexe I qui n’auront pas été réglés par l’entremise du Conseil sont soumis à
 l’arbitrage sur la demande d’une des parties au différend.
 2. A moins que les parties au différend n’en disposent autrement, la procédure
-d’arbitrage est conduite conformément au présent article et à un règlement additionnel qui est adopté par le Conseil à la majorité des deux tiers de tous les Etats membres.
+d’arbitrage est conduite conformément au présent article et à un règlement additionnel qui est adopté par le Conseil à la majorité des deux tiers de tous les Etats
+membres.
 3. Le tribunal d’arbitrage est composé de trois membres. Chaque partie au différend
 désigne un arbitre; les deux premiers arbitres désignent le troisième qui assume la
 présidence du tribunal d’arbitrage. Le règlement additionnel visé au par. 2 détermine
@@ -568,7 +567,7 @@ déterminé.
 
 12
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -586,15 +585,15 @@ Art. XVIII
 
 Inexécution des obligations
 
-Tout Etat membre qui ne remplit pas les obligations découlant de la présente
-Convention cesse d’être membre de l’Agence à la suite d’une décision du Conseil
-prise à la majorité des deux tiers de tous les Etats membres. Les dispositions de l’art.
-XXIV sont applicables dans ce cas.
+Tout Etat membre qui ne remplit pas les obligations découlant de la présente Convention cesse d’être membre de l’Agence à la suite d’une décision du Conseil prise à
+la majorité des deux tiers de tous les Etats membres. Les dispositions de l’art. XXIV
+sont applicables dans ce cas.
 Art. XIX
 
 Continuité de droits et d’obligations
 
-A la date d’entrée en vigueur de la présente Convention, l’Agence reprend l’ensemble des droits et obligations de l’Organisation européenne de recherches spatiales et de l’Organisation européenne pour la mise au point et la construction de lanceurs d’engins spatiaux.
+A la date d’entrée en vigueur de la présente Convention, l’Agence reprend l’ensemble des droits et obligations de l’Organisation européenne de recherches spatiales et de l’Organisation européenne pour la mise au point et la construction de
+lanceurs d’engins spatiaux.
 Art. XX
 
 Signature et ratification
@@ -670,7 +669,7 @@ exercices antérieurs.
 
 [RO 1966 1292, 1970 887]
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -749,10 +748,9 @@ celle-ci, et les enquêtes auxquelles peuvent donner lieu de tels accidents.
 Art. V
 1. Dans le cadre de ses activités officielles, l’Agence, ses biens et ses revenus sont
 exonérés des impôts directs.
-
 16
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -808,7 +806,8 @@ avoir des comptes en n’importe quelle monnaie dans la mesure nécessaire pour 
 face à ses engagements.
 Art. XII
 1. Pour ses communications officielles et le transfert de tous ses documents,
-l’Agence bénéficie d’un traitement non moins favorable que celui accordé par chaque Etat membre aux autres organisations internationales.
+l’Agence bénéficie d’un traitement non moins favorable que celui accordé par
+chaque Etat membre aux autres organisations internationales.
 2. Aucune censure ne peut être exercée à l’égard des communications officielles de
 l’Agence, quel que soit le moyen de communication utilisé.
 Art. XIII
@@ -833,7 +832,7 @@ l’entrée et de toutes formalités d’enregistrement des étrangers;
 
 18
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -916,7 +915,7 @@ obligatoires à des organismes nationaux de prévoyance sociale, sous réserve d
 accords conclus avec les Etats membres conformément à l’art. XXVIII.
 20
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -929,7 +928,9 @@ maintien est susceptible d’entraver l’action de la justice et où elle peut 
 sans porter atteinte aux intérêts de l’Agence. A l’égard du Directeur général, le
 Conseil a compétence pour lever cette immunité.
 Art. XXII
-1. L’Agence coopère en tout temps avec les autorités compétentes des Etats membres en vue de faciliter une bonne administration de la justice, d’assurer l’observation des règlements de police et de ceux qui concernent la manipulation
+1. L’Agence coopère en tout temps avec les autorités compétentes des Etats
+membres en vue de faciliter une bonne administration de la justice, d’assurer
+l’observation des règlements de police et de ceux qui concernent la manipulation
 d’explosifs et de matières inflammables, la santé publique et l’inspection du travail
 ou autres lois nationales de nature analogue, et d’empêcher tout abus des privilèges,
 immunités et facilités prévus par la présente annexe.
@@ -971,12 +972,14 @@ Art. XXVII
 L’Agence prend les dispositions appropriées en vue du règlement satisfaisant des
 différends s’élevant entre l’Agence et le Directeur général, les membres du personnel ou les experts au sujet de leurs conditions de service.
 Art. XXVIII
-L’Agence peut, sur décision du Conseil, conclure avec un ou plusieurs Etats membres des accords complémentaires en vue de l’exécution des dispositions de la présente annexe en ce qui concerne cet Etat ou ces Etats, ainsi que d’autres arrangements en vue d’assurer le bon fonctionnement de l’Agence et la sauvegarde de ses
+L’Agence peut, sur décision du Conseil, conclure avec un ou plusieurs Etats
+membres des accords complémentaires en vue de l’exécution des dispositions de la
+présente annexe en ce qui concerne cet Etat ou ces Etats, ainsi que d’autres arrangements en vue d’assurer le bon fonctionnement de l’Agence et la sauvegarde de ses
 intérêts.
 
 22
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 Annexe II5
@@ -1024,7 +1027,7 @@ financier.
 
 5
 
-Nouvelle teneur selon la D du Conseil de l'ESA du 10 juin 2009, en vigueur depuis le
+Nouvelle teneur selon la D du Conseil de l’ESA du 10 juin 2009, en vigueur depuis le
 1er janv. 2010 (RO 2010 5367).
 
 23
@@ -1052,8 +1055,8 @@ Art. IV
 
 Budgets
 
-1. Sur la base des plans mentionnés à l’art. 2.2 ci-dessus, le Directeur général prépare et soumet au Conseil les projets de budgets ci-après, mentionnant les demandes de
-financement pour l’exercice suivant:
+1. Sur la base des plans mentionnés à l’art. 2.2 ci-dessus, le Directeur général prépare et soumet au Conseil les projets de budgets ci-après, mentionnant les demandes
+de financement pour l’exercice suivant:
 a)
 
 un projet de budget général pour les activités obligatoires visées à
@@ -1089,7 +1092,7 @@ constitue le principal instrument d’enregistrement financier des activités et
 
 24
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -1165,7 +1168,7 @@ par le Conseil.
 
 26
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 Annexe III
@@ -1184,8 +1187,7 @@ concerne:
 (b) les conditions de sa réalisation, notamment le calendrier, l’enveloppe financière indicative et les sous-enveloppes indicatives relatives aux Phases du
 programme, ainsi que toute autre disposition concernant sa gestion et son
 exécution;
-(c) Le barème des contributions fixé conformément à l’art. XIII, 2 de la
-Convention;
+(c) Le barème des contributions fixé conformément à l’art. XIII, 2 de la Convention;
 (d) la durée et le montant du premier engagement financier ferme.
 3. La déclaration est transmise au Conseil pour information, en même temps qu’un
 projet de règlement d’exécution soumis à son approbation.
@@ -1201,13 +1203,14 @@ règles et procédures en vigueur à l’Agence. Les décisions du Conseil sont 
 conformément à la présente annexe et au règlement d’exécution. A défaut de dispositions expresses de la présente annexe ou du règlement d’exécution, les règles de
 vote fixées par la Convention ou le règlement intérieur du Conseil s’appliquent.
 2. Les décisions relatives au démarrage d’une nouvelle Phase sont prises à la majorité des deux tiers de tous les Etats participants, à condition que cette majorité représente au moins les deux tiers des contributions au programme. Si la décision
-d’entreprendre une nouvelle phase ne peut être prise, les Etats participants qui dési27
+
+27
 
 0.425.09
 
 Science et recherche
 
-rent néanmoins poursuivre l’exécution du programme se consultent et fixent les
+d’entreprendre une nouvelle phase ne peut être prise, les Etats participants qui désirent néanmoins poursuivre l’exécution du programme se consultent et fixent les
 modalités de sa continuation. Ils en informent le Conseil qui prend, le cas échéant,
 toutes dispositions nécessaires.
 Art. III
@@ -1231,26 +1234,29 @@ financière initiale ou de la nouvelle enveloppe financière définie conformém
 l’enveloppe considérée, chaque Etat participant peut se retirer du programme. Les Etats qui désirent néanmoins en poursuivre l’exécution se consultent, fixent les modalités de sa continuation et informent le Conseil qui
 prend, le cas échéant, toutes dispositions nécessaires.
 Art. IV
-L’Agence, agissant pour le compte des Etats participants, est propriétaire des satellites, systèmes spatiaux et autres biens produits dans le cadre du programme ainsi que
-des installations et équipements acquis pour son exécution. Toute cession de propriété est décidée par le Conseil.
+L’Agence, agissant pour le compte des Etats participants, est propriétaire des satellites, systèmes spatiaux et autres biens produits dans le cadre du programme ainsi
+que des installations et équipements acquis pour son exécution. Toute cession de
+propriété est décidée par le Conseil.
 Art. V
 1. La dénonciation de la Convention par un Etat membre entraîne le retrait de
 celui-ci de tous les programmes auxquels il participe. L’art. XXIV de la Convention
 s’applique aux droits et obligations résultant de ces programmes.
-2. La décision de ne pas continuer à participer à un programme en application de
-l’art. II, 2 ou de s’en retirer en application de l’art. III, 1 et III, 4 (b) prend effet à la
-date à laquelle le Conseil a reçu les informations visées dans lesdits articles.
+
 28
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
+2. La décision de ne pas continuer à participer à un programme en application de
+l’art. II, 2 ou de s’en retirer en application de l’art. III, 1 et III, 4 (b) prend effet à la
+date à laquelle le Conseil a reçu les informations visées dans lesdits articles.
 3. L’Etat participant qui décide de ne pas continuer à participer à un programme en
 application de l’art. II, 2 ou qui s’en retire en application de l’art. III, 1 et III, 4 (b)
 conserve les droits acquis aux Etats participants au jour de la prise d’effet du retrait.
 A partir de cette date, aucun droit ou obligation le concernant ne peut naître de la
-partie du programme à laquelle il ne participe plus. Il reste tenu de financer sa quote-part des crédits de paiement correspondant aux crédits d’engagement votés au
+partie du programme à laquelle il ne participe plus. Il reste tenu de financer sa
+quote-part des crédits de paiement correspondant aux crédits d’engagement votés au
 titre du budget de l’exercice en cours ou des exercices antérieurs et relatifs à la
 Phase du programme dont l’exécution est en cours. Toutefois, les Etats participants
 peuvent convenir à l’unanimité, dans la déclaration, qu’un Etat qui décide de ne pas
@@ -1302,7 +1308,7 @@ membres ne portent pas préjudice aux objectifs scientifiques, économiques ou i
 
 30
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -1353,10 +1359,10 @@ relevant ou non de l’un des Etats membres.
 
 32
 
-Mise à jour selon les D du Conseil de l'ESA du 15 nov. 2001 et du 22 juin 2005, en
+Mise à jour selon les D du Conseil de l’ESA du 15 nov. 2001 et du 22 juin 2005, en
 vigueur depuis le 22 juin 2005 (RO 2010 5367).
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -1440,7 +1446,7 @@ régissant la passation des contrats.
 
 [RO 1966 1292, 1970 887]
 
-Agence spatiale européenne
+Création d’une Agence spatiale européenne. Conv.
 
 0.425.09
 
@@ -1455,7 +1461,7 @@ exemplaire original unique qui sera déposé dans les archives du Gouvernement
 français, lequel en délivrera des copies certifiées conformes à tous les Etats, signataires ou adhérents.
 Des textes de la présente Convention rédigés en d’autres langues officielles des Etats
 membres seront authentifiés par décision unanime de tous les Etats membres. Ces
-textes seront déposés dans les archives du Gouvernement français, lequel en délivrera des copies certifiées conformes à tous les Etats signataires ou adhérents,
+textes seront déposés dans les archives du Gouvernement français, lequel en délivrera des copies certifiées conformes à tous les Etats signataires ou adhérents.
 
 35
 
@@ -1463,7 +1469,7 @@ textes seront déposés dans les archives du Gouvernement français, lequel en d
 
 Science et recherche
 
-Champ d’application le 8 novembre 20108
+Champ d’application le 11 mai 20158
 Etats parties
 
 Ratification
@@ -1482,8 +1488,10 @@ Italie
 Luxembourg
 Norvège
 Pays-Bas
+Pologne
 Portugal
 République tchèque
+Roumanie
 Royaume-Uni
 Suède
 Suisse
@@ -1501,8 +1509,10 @@ Suisse
 1er décembre
 30 décembre
 6 février
+19 novembre
 14 novembre
 8 juillet
+22 décembre
 28 mars
 6 avril
 19 novembre
@@ -1526,8 +1536,10 @@ Entrée en vigueur
 2005
 1986 A
 1979
+2012 A
 2000 A
 2008 A
+2011 A
 1978
 1976
 1976
@@ -1545,8 +1557,10 @@ Entrée en vigueur
 1er décembre
 30 décembre
 30 octobre
+19 novembre
 14 décembre
 8 juillet
+22 décembre
 30 octobre
 30 octobre
 30 octobre
@@ -1564,12 +1578,14 @@ Entrée en vigueur
 2005
 1986
 1980
+2012
 2000
 2008
+2011
 1980
 1980
 1980
 
-RO 1980 2053, 1984 1063, 1990 1157, 2006 787 et 2010 5367.
+RO 1980 2019, 1984 1063, 1990 1157, 2006 787, 2010 5367, 2015 1387.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
