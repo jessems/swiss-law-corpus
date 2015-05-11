@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de la République islamique d'Iran"
 lang: "fr"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141217/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141217-fr-pdf-a.pdf"
+version: "2015-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20150512/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20150512-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de la République islamique d’Iran
 
 946.231.143.6
 
-du 19 janvier 2011 (Etat le 17 décembre 2014)
+du 19 janvier 2011 (Etat le 12 mai 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -415,9 +415,9 @@ se livrant à l’exploration ou à la production de pétrole brut et de gaz nat
 
 6
 
-Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon le
-ch. I de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 août 2015
-(RO 2014 433 2609 4695).
+Introduit par le ch. I de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon le ch. I
+de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 août 2015 (RO 2014 433 2609
+4695).
 Introduit par le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
@@ -847,11 +847,10 @@ Interdiction de séjour et de transit
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées aux annexes 5 et 6.
-2 L’Office fédéral des migrations (ODM) peut accorder des dérogations en confor-
+2 Le Secrétariat d’Etat aux migrations (SEM)31 peut accorder des dérogations en
 
-mité avec les décisions du comité compétent du Conseil de sécurité des Nations
-Unies pour des personnes physiques visées à l’annexe 5.
-3 L’ODM peut, pour des personnes physiques visées à l’annexe 6, accorder des
+conformité avec les décisions du comité compétent du Conseil de sécurité des Nations Unies pour des personnes physiques visées à l’annexe 5.
+3 Le SEM peut, pour des personnes physiques visées à l’annexe 6, accorder des
 
 exceptions:
 a.
@@ -873,30 +872,28 @@ Interdiction d’honorer certaines créances
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
 l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance ou par l’ordonnance du 14 février 2007
-instituant des mesures à l’encontre de la République islamique d’Iran31:
+instituant des mesures à l’encontre de la République islamique d’Iran32:
+a.
 
 31
+
 32
 
 12
 
-a.
-
 les personnes ou entités iraniennes;
 
-b.32
-
-les personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7;
-
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
 [RO 2007 403, 2008 1821 4101, 2010 2879 3569]
-Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
-c.
-
 946.231.143.6
+
+b.33 les personnes physiques, entreprises et entités citées aux annexes 5, 6 et 7;
+c.
 
 les personnes physiques, entreprises et entités agissant selon les instructions
 ou pour le compte des personnes physiques ou entités visées aux let. a et b.
@@ -914,7 +911,7 @@ Contrôle et exécution
 (2006) et 1803 (2008), il notifie au comité compétent du Conseil de sécurité de
 l’ONU et à l’AIEA la livraison de biens, de technologies et de logiciels.
 2 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
-3 L’ODM applique l’art. 18.
+3 Le SEM applique l’art. 18.
 4 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
 saires au gel des ressources économiques, par exemple en procédant à la mention
@@ -926,17 +923,17 @@ Dispositions pénales
 
 1 Quiconque enfreint les dispositions des art. 2 à 6, 6b, 7 à 10, 12, al. 2, ou 13 à 19
 
-est puni conformément à l’art. 9 LEmb.33
-2 Quiconque enfreint les dispositions des art. 6a, 6c, 11 ou 12, al. 1, est puni conformément à l’art. 10 LEmb.34
+est puni conformément à l’art. 9 LEmb.34
+2 Quiconque enfreint les dispositions des art. 6a, 6c, 11 ou 12, al. 1, est puni conformément à l’art. 10 LEmb.35
 3 Le SECO poursuit et juge les infractions aux art. 9 et 10 LEmb; il peut ordonner
 
 des saisies ou des confiscations.
 
 Section 8
 
-Publication et entrée en vigueur35
+Publication et entrée en vigueur36
 
-Art. 21a36
+Art. 21a37
 
 Publication
 
@@ -947,7 +944,10 @@ au Recueil systématique du droit fédéral (RS).
 34
 35
 36
+37
 
+Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
+(RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
 Nouvelle teneur selon le ch. I de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
@@ -966,14 +966,14 @@ Commerce extérieur
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran37 est abrogée.
+L’ordonnance du 14 février 2007 instituant des mesures à l’encontre de la République islamique d’Iran38 est abrogée.
 Art. 23
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 20 janvier 2011.
 
-37
+38
 
 14
 
@@ -983,7 +983,7 @@ La présente ordonnance entre en vigueur le 20 janvier 2011.
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
-Annexe 138
+Annexe 139
 (art. 2, al. 1 et 2, et art. 3)
 
 Biens, technologies et logiciels visés par les interdictions prévues
@@ -991,14 +991,14 @@ aux art. 2 et 3
 A. Biens, technologies et logiciels
 1.
 
-Biens, technologies et logiciels cités à l’annexe 2 OCB39. Sont exclus les
+Biens, technologies et logiciels cités à l’annexe 2 OCB40. Sont exclus les
 biens, technologies et logiciels de la catégorie 5 portant les numéros de liste
 5A002, 5D002, 5E002.
 
 2.
 
 Matières nucléaires citées à l’art. 1 de l’ordonnance du 10 décembre 2004
-sur l’énergie nucléaire40.
+sur l’énergie nucléaire41.
 
 B. Autres biens
 N° de l’UE
@@ -1024,10 +1024,10 @@ dans la gamme de longueurs d’onde 500 nm–650 nm et
 ayant une âme d’un diamètre supérieur à 0,4 mm mais
 n’excédant pas 2 mm.
 
-38
 39
-
 40
+
+41
 
 Nouvelle teneur selon le ch. II al. 1 de l’O du 4 juil. 2012, en vigueur depuis le
 6 juil. 2012 (RO 2012 3869).
@@ -2066,7 +2066,7 @@ OCB
 
 Commerce extérieur
 
-Annexe 241
+Annexe 242
 (art. 4, al. 1)
 
 Biens, technologies et logiciels soumis au régime de l’autorisation
@@ -2097,7 +2097,19 @@ III.A0.017 Détecteurs de fuites d’hélium.
 0A001
 0B001c
 
-41
+A1. Matériaux, produits chimiques, «micro-organismes» et «toxines»
+III.A1.003 Joints annulaires d’un diamètre intérieur inférieur ou égal
+à 400 mm, constitués de l’un des matériaux suivants:
+a. copolymères de fluorure de vinylidène ayant une structure cristalline bêta de 75 % ou plus sans étirage;
+b. polyimides fluorés, contenant au moins 10 % en poids
+de fluor combiné;
+c. élastomères en phosphazène fluoré, contenant au moins
+30 % en poids de fluor combiné;
+d. polychlorotrifluoroéthylène (PCTFE), par exemple
+Kel-F ®;
+e. fluoroélastomères (p. ex. Viton ®, Tecnoflon ®);
+f. polytétrafluoroéthylène (PTFE).
+42
 
 36
 
@@ -2116,20 +2128,8 @@ OCB
 
 Désignation
 
-A1. Matériaux, produits chimiques, «micro-organismes» et «toxines»
-III.A1.003 Joints annulaires d’un diamètre intérieur inférieur ou égal
-à 400 mm, constitués de l’un des matériaux suivants:
-a. copolymères de fluorure de vinylidène ayant une structure cristalline bêta de 75 % ou plus sans étirage;
-b. polyimides fluorés, contenant au moins 10 % en poids
-de fluor combiné;
-c. élastomères en phosphazène fluoré, contenant au moins
-30 % en poids de fluor combiné;
-d. polychlorotrifluoroéthylène (PCTFE), par exemple
-Kel-F ®;
-e. fluoroélastomères (p. ex. Viton ®, Tecnoflon ®);
-f. polytétrafluoroéthylène (PTFE).
-1A004c
 III.A1.004 Equipement individuel pour détecter les rayonnements
+1A004c
 d’origine nucléaire, y compris les dosimètres personnels.
 Note: Ce numéro ne couvre pas les systèmes de détection
 nucléaire désignés sous 1A004c.
@@ -2163,21 +2163,7 @@ supérieure à 900 MPa, à 293 K (20 °C).
 
 Note: l’expression «alliages ‹ayant›» couvre les alliages
 avant ou après traitement thermique.
-37
-
-946.231.143.6
-
-de l’UE
-
-Commerce extérieur
-
-Désignation
-
 III.A1.024 Propergols et leurs composants chimiques, comme suit:
-
-N° de référence
-dans l’annexe 2
-OCB
 
 1C111
 
@@ -2191,7 +2177,22 @@ g) éther caprolactone à terminaison hydroxyle (HTCE).
 Note technique: Ce numéro vise la substance pure ainsi
 que tout mélange contenant au moins 50 % de l’un des
 produits chimiques mentionnés ci-dessus.
+
+37
+
+946.231.143.6
+
+de l’UE
+
+Commerce extérieur
+
+Désignation
+
 III.A1.025 ‹Substances lubrifiantes› contenant comme ingrédient
+
+N° de référence
+dans l’annexe 2
+OCB
 
 1C006
 
@@ -2200,8 +2201,8 @@ a) perfluoroalkyléther (no CAS: 60164-51-4);
 b) perfluoropolyalkyléther (PFPE) (no CAS: 6991-67-9).
 On entend par ‹substances lubrifiantes› des huiles et des
 fluides.
-1C002b
 III.A1.026 Alliages de béryllium-cuivre ou de cuivre-béryllium
+1C002b
 sous forme de plaques, de feuilles, de bandes ou de barres,
 dont le principal élément en poids est le cuivre et qui sont
 également composés d’autres éléments contenant moins
@@ -2540,8 +2541,8 @@ Annexe 3
 Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
-Bombes et grenades autres que celles citées dans l’annexe 1 OMG42 et dans
-l’annexe 3 OCB43.
+Bombes et grenades autres que celles citées dans l’annexe 1 OMG43 et dans
+l’annexe 3 OCB44.
 
 2
 
@@ -2579,8 +2580,8 @@ f. 2,4,6-trinitrotoluène (TNT).
 Equipements de protection autres que ceux cités dans la rubrique ML 13 de
 l’annexe 3 de l’OCB ou ceux spécialement conçus pour le sport et la protection au travail, comme suit:
 
-42
 43
+44
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO: www.seco.admin.ch >
@@ -2690,7 +2691,7 @@ l’utilisation des biens cités dans la présente liste.
 
 Commerce extérieur
 
-Annexe 3a44
+Annexe 3a45
 (art. 5a, al. 1)
 
 Equipements, technologies et logiciels destinés à être utilisés
@@ -2715,10 +2716,10 @@ Les «équipements, technologies et logiciels» visés à l’art. 5a sont les s
 
 A. Liste des équipements
 
-44
 45
-
 46
+
+47
 
 48
 
@@ -2748,8 +2749,8 @@ Equipements de reconnaissance et de traitement de la voix.
 
 –
 
-Equipements d’interception et de surveillance IMSI45, MSISDN46, IMEI47 et
-TMSI48.
+Equipements d’interception et de surveillance IMSI46, MSISDN47, IMEI48 et
+TMSI49.
 
 Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -2769,12 +2770,12 @@ Mesures à l’encontre de la République islamique d’Iran. O
 –
 
 Equipements tactiques d’interception et de surveillance
-SMS49/GSM50/GPS51/GPRS52/UMTS53/CDMA54/PSTN55.
+SMS50/GSM51/GPS52/GPRS53/UMTS54/CDMA55/PSTN56.
 
 –
 
-Equipements d’interception et de surveillance de données DHCP56/SMTP57
-et GTP58.
+Equipements d’interception et de surveillance de données DHCP57/SMTP58
+et GTP59.
 
 –
 
@@ -2799,11 +2800,10 @@ Equipements d’interception pour les protocoles VoIP propriétaires ou standard
 B. Logiciels pour le développement, la production ou l’utilisation
 des équipements spécifiés au point A.
 
-47
-
 48
 
 49
+
 50
 51
 52
@@ -2813,6 +2813,7 @@ des équipements spécifiés au point A.
 56
 57
 58
+59
 
 IMEI est le sigle de «International Mobile Equipment Identity» (identité internationale de
 l’équipement mobile). C’est un numéro, d’ordinaire unique, permettant d’identifier les
@@ -2857,7 +2858,7 @@ description générale des «systèmes d’interception et de surveillance des c
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 459
+Annexe 460
 (art. 6, al. 1 et 2)
 
 Biens, technologies et logiciels utilisés dans l’industrie du pétrole
@@ -2902,7 +2903,7 @@ c. Aux fins de la présente rubrique, les «spécifications API et ISO» concern
 Petroleum Institute et/ou les spécifications 10423 et 13533 de
 l’Organisation internationale de normalisation concernant les blocs ob-
 
-59
+60
 
 Mise à jour par le ch. II al. 2 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
 (RO 2012 3869).
@@ -3043,11 +3044,14 @@ ainsi que leurs composants spécialement conçus.
 Commerce extérieur
 
 «Boîte froide» et équipements de «boîte froide» non compris au point 2.A1.
-Note technique: Les équipements de «boîte froide» désignent une construction spécialement conçue, qui est propre aux installations GNL et prend en
-charge la phase de liquéfaction. La «boîte froide» comprend des échangeurs
-de chaleur, des tuyauteries, divers instruments et des isolants thermiques. La
-température à l’intérieur de la «boîte froide» est d’environ –120 °C (conditions de condensation du gaz naturel). Elle a pour fonction d’assurer
-l’isolation thermique des équipements décrits plus haut.
+Note technique: Les équipements de «boîte froide» désignent une
+construction spécialement conçue, qui est propre aux installations GNL et
+prend en charge la phase de liquéfaction. La «boîte froide» comprend des
+échangeurs de chaleur, des tuyauteries, divers instruments et des isolants
+thermiques. La température à l’intérieur de la «boîte froide» est d’environ
+–120 °C (conditions de condensation du gaz naturel). Elle a pour
+fonction d’assurer l’isolation thermique des équipements décrits plus
+haut.
 
 4
 
@@ -3283,8 +3287,8 @@ matériaux résistants à l’acide acétique concentré à chaud, et leurs comp
 3
 
 Installations destinées à la séparation d’acide chlorhydrique par électrolyse,
-et leurs composants spécialement conçus, et les logiciels appropriés créés à
-cet effet.
+et leurs composants spécialement conçus, et les logiciels appropriés créés
+à cet effet.
 
 4
 
@@ -3357,7 +3361,7 @@ technique» ou de l’«assistance technique».
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 4a60
+Annexe 4a61
 (art. 6a, al. 1)
 
 Pétrole et produits pétroliers
@@ -3399,10 +3403,10 @@ Mélanges bitumineux à base d’asphalte ou de bitume naturels,
 de bitume de pétrole, de goudron minéral ou de brai de goudron
 minéral (mastics bitumineux, cut-backs, p. ex.)
 
-60
+61
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012
-(RO 2012 3869).
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 juil. 2012 (RO
+2012 3869).
 
 59
 
@@ -3410,20 +3414,20 @@ Introduite par le ch. II al. 3 de l’O du 4 juil. 2012, en vigueur depuis le 6 
 
 Commerce extérieur
 
-Annexe 4b61
+Annexe 4b62
 
-61
+62
 
 60
 
-Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Abrogée par le
-ch. II al. 1 de l’O du 29 janvier 2014, avec effet du 30 janv. 2014 au 12 août 2015
+Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Abrogée par le ch. II
+al. 1 de l’O du 29 janvier 2014, avec effet du 30 janv. 2014 au 12 août 2015
 (RO 2014 433 2609 4695).
 
 Mesures à l’encontre de la République islamique d’Iran. O
 
 946.231.143.6
-Annexe 4c62
+Annexe 4c63
 (art. 6b)
 
 Métaux précieux et diamants
@@ -3435,7 +3439,7 @@ Désignation
 
 Diamants, même travaillés, mais non montés ni sertis
 
-62
+63
 
 Introduite par le ch. II al. 3 de l’O du 4 juil. 2012 (RO 2012 3869). Nouvelle teneur selon
 le ch. II al. 2 de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 août 2015
@@ -3447,27 +3451,8 @@ le ch. II al. 2 de l’O du 29 janv. 2014, en vigueur du 30 janv. 2014 au 12 ao�
 
 Commerce extérieur
 
-Annexe 563
+Annexe 564
 (art. 10, al. 1, 18, al. 1 et 2, et 19, let. b)
-
-Personnes physiques visées par les sanctions financières et par
-l’interdiction d’entrée et de transit, et entreprises et entités visées
-par les sanctions financières
-
-63
-
-62
-
-Non publiée au RO (voir RO 2013 255 955). Le texte de l’annexe peut être commandé au
-SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
-www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
-
-Mesures à l’encontre de la République islamique d’Iran. O
-
-946.231.143.6
-
-Annexe 664
-(art. 10, al. 1, 18, al. 1 et 3, et 19, let. b)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
@@ -3475,8 +3460,27 @@ par les sanctions financières
 
 64
 
-Non publiée au RO (voir RO 2013 255 955 2155 3285 5499, 2014 3055, 2014 3365
-4697).
+62
+
+Non publiée au RO (RO 2013 255 955). Le texte de l’annexe peut être commandé au
+SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur
+www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
+
+Mesures à l’encontre de la République islamique d’Iran. O
+
+946.231.143.6
+
+Annexe 665
+(art. 10, al. 1, 18, al. 1 et 3, et 19, let. b)
+
+Personnes physiques visées par les sanctions financières et par
+l’interdiction d’entrée et de transit, et entreprises et entités visées
+par les sanctions financières
+
+65
+
+Non publiée au RO (RO 2013 255 955 2155 3285 5499, 2014 3055 3365 4697,
+2015 1369).
 Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
 
@@ -3486,12 +3490,12 @@ Le texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikof
 
 Commerce extérieur
 
-Annexe 765
+Annexe 766
 (art. 10, al. 1, et art. 19, let. b)
 
 Personnes physiques visées par les sanctions financières
 
-65
+66
 
 64
 
