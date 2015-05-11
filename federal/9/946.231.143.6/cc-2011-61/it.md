@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti della Repubblica Islamica dell'Iran"
 lang: "it"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141217/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141217-it-pdf-a.pdf"
+version: "2015-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20150512/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20150512-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti della
 Repubblica Islamica dell’Iran
-del 19 gennaio 2011 (Stato 17 dicembre 2014)
+del 19 gennaio 2011 (Stato 12 maggio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -43,9 +43,6 @@ d.
 banca iraniana:
 1. una banca con sede nella Repubblica Islamica dell’Iran (Iran), compresa la Banca centrale dell’Iran,
 2. le succursali e le filiali di una banca con sede in Iran,
-3. una banca non avente sede in Iran, ma controllata da persone od or-
-
-ganizzazioni con sede in Iran;
 
 RU 2011 383
 1
@@ -57,9 +54,12 @@ Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014
 1
 
 946.231.143.6
+3.
 e.
 
 Commercio con l’estero
+
+una banca non avente sede in Iran, ma controllata da persone od organizzazioni con sede in Iran;
 
 persona od organizzazione iraniana:
 1. lo Stato iraniano e qualsiasi ente pubblico dell’Iran,
@@ -105,29 +105,29 @@ dell’arricchimento di uranio, del ritrattamento di combustibili nucleari, dell
 pesante o dello sviluppo di sistemi di lancio di armi nucleari.
 4 Sono esclusi dai divieti di cui ai capoversi 1− 3:
 
+a.
+
 3
 
 2
 
-a.
-
 il transito di beni dal numero di controllo delle esportazioni 0A001 e di uranio scarsamente arricchito in elementi combustibili qualora siano approntati
 esclusivamente per reattori ad acqua leggera la cui realizzazione sia iniziata
 prima del dicembre 2006;
-
-b.
-
-le transazioni commissionate dal programma di Cooperazione tecnica
-dell’Agenzia internazionale per l’energia atomica (AIEA);
 
 Nuovo testo giusta il n. I dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
 12 ago. 2015 (RU 2014 433 2609 4695).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
-c.
-
 946.231.143.6
+
+b.
+
+le transazioni commissionate dal programma di Cooperazione tecnica
+dell’Agenzia internazionale per l’energia atomica (AIEA);
+
+c.
 
 i beni che, sulla base degli impegni della Svizzera nell’ambito della Convenzione del 13 gennaio 19934 sulle armi chimiche (CAC), sono destinati a un
 uso in Iran.
@@ -167,6 +167,12 @@ transito, lo sviluppo, la fabbricazione o l’impiego di beni di cui all’alleg
 2 La SECO nega l’autorizzazione se gli atti di cui al capoverso 1 potrebbero contri-
 
 buire a una delle attività seguenti da parte dell’Iran:
+
+4
+5
+
+6
+
 a.
 
 attività connesse con l’arricchimento dell’uranio, il ritrattamento di combustibili nucleari o l’acqua pesante;
@@ -180,21 +186,6 @@ c.
 attività dell’Iran in relazione con altre questioni su cui l’AIEA ha espresso
 preoccupazione o che ha identificato come questioni in sospeso.
 
-Art. 5
-
-Divieto di fornire e acquisire materiale d’armamento e beni che
-potrebbero essere utilizzati per la repressione interna
-
-1 Sono
-
-vietati la vendita, la fornitura, l’esportazione e il transito di materiale
-d’armamento d’ogni genere, compresi armi e munizioni, veicoli ed equipaggiamento
-
-4
-5
-
-6
-
 RS 0.515.08
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
@@ -204,11 +195,20 @@ RS 946.202.1
 3
 
 946.231.143.6
+Art. 5
 
 Commercio con l’estero
 
+Divieto di fornire e acquisire materiale d’armamento e beni che
+potrebbero essere utilizzati per la repressione interna
+
+1 Sono
+
+vietati la vendita, la fornitura, l’esportazione e il transito di materiale
+d’armamento d’ogni genere, compresi armi e munizioni, veicoli ed equipaggiamento
 militari, attrezzature paramilitari, nonché i relativi accessori e pezzi di ricambio a
 persone od organizzazioni iraniane o per un uso in Iran.
+
 2 Sono vietati la vendita, la fornitura, l’esportazione e il transito a destinazione
 
 dell’Iran di beni di cui all’allegato 3 che potrebbero essere utilizzati per la repressione interna.
@@ -253,9 +253,6 @@ concernenti la vendita, la fornitura, l’esportazione, il transito, la messa a 
 3 È vietato fornire qualsiasi tipo di servizio di controllo o intercettazione di teleco-
 
 municazioni o di comunicazioni Internet al governo dell’Iran, ai suoi enti, imprese e
-agenzie pubblici nonché a qualsiasi persona od organizzazione che agisca per loro
-conto o sotto la loro direzione.
-
 7
 
 4
@@ -266,6 +263,8 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
+agenzie pubblici nonché a qualsiasi persona od organizzazione che agisca per loro
+conto o sotto la loro direzione.
 4 D’intesa con gli uffici competenti del DFAE, la SECO può autorizzare deroghe ai
 
 divieti di cui ai capoversi 1 e 2, purché i beni e i servizi interessati non siano utilizzati per il controllo e l’intercettazione di Internet e del traffico telefonico.
@@ -802,11 +801,10 @@ Divieto di ingresso e di transito
 1 L’ingresso in Svizzera o il transito attraverso la Svizzera sono vietati alle persone
 
 fisiche di cui agli allegati 5 e 6.
-2 L’Ufficio federale della migrazione (UFM) può concedere deroghe alle persone
+2 La Segreteria di Stato della migrazione (SEM)32 può concedere deroghe alle per-
 
-fisiche di cui all’allegato 5 in conformità alle decisioni del competente comitato del
-Consiglio di sicurezza dell’ONU.
-3 L’UFM può concedere deroghe alle persone fisiche di cui all’allegato 6:
+sone fisiche di cui all’allegato 5 in conformità alle decisioni del competente comitato del Consiglio di sicurezza dell’ONU.
+3 La SEM può concedere deroghe alle persone fisiche di cui all’allegato 6:
 
 a.
 
@@ -827,13 +825,13 @@ Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni
 se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 14 febbraio 200732 che istituisce provvedimenti nei
+direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 14 febbraio 200733 che istituisce provvedimenti nei
 confronti della Repubblica Islamica dell’Iran:
 a.
 
 persone od organizzazioni iraniane;
 
-b.33 persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
+b.34 persone fisiche, imprese e organizzazioni di cui agli allegati 5, 6 e 7;
 c.
 
 persone fisiche, imprese e organizzazioni che operano su incarico o a favore
@@ -852,14 +850,18 @@ e 1803 (2008).
 2 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
 ne.
-3 L’UFM è responsabile dell’esecuzione dell’articolo 18.
-4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondia-
+3 La SEM è responsabile dell’esecuzione dell’articolo 18.
 
 32
+
 33
+34
 
 12
 
+La desigazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 [RU 2007 403, 2008 1821 4101, 2010 2879 3569]
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -868,24 +870,25 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-rio di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
+4 Su indicazione della SECO, le autorità competenti adottano i provvedimenti necessari al blocco delle risorse economiche, ad esempio la menzione nel registro fondiario di un divieto di disporre dei beni, oppure il pignoramento o il suggellamento di
 beni di lusso.
+
 Art. 21
 
 Disposizioni penali
 
 1 Chiunque violi gli articoli 2−6, 6b, 7−10, 12 capoverso 2 o 13−19 della presente
 
-ordinanza è punito conformemente all’articolo 9 LEmb.34
+ordinanza è punito conformemente all’articolo 9 LEmb.35
 2 Chiunque violi gli articoli 6a, 6c, 11 o 12 capoverso 1 della presente ordinanza è
 
-punito conformemente all’articolo 10 LEmb.35
+punito conformemente all’articolo 10 LEmb.36
 3 Le infrazioni agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla SECO;
 
 essa può disporre sequestri o confische.
 
-Sezione 8: Pubblicazione ed entrata in vigore36
-Art. 21a37
+Sezione 8: Pubblicazione ed entrata in vigore37
+Art. 21a38
 
 Pubblicazione
 
@@ -895,7 +898,7 @@ Art. 22
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 14 febbraio 200738 che istituisce provvedimenti nei confronti della
+L’ordinanza del 14 febbraio 200739 che istituisce provvedimenti nei confronti della
 Repubblica islamica dell’Iran è abrogata.
 Art. 23
 
@@ -903,11 +906,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 gennaio 2011.
 
-34
 35
 36
 37
 38
+39
 
 Nuovo testo giusta il n. I dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
@@ -925,7 +928,7 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 Commercio con l’estero
 
-Allegato 139
+Allegato 140
 (art. 2 cpv. 1 e 2, art. 3)
 
 Beni, tecnologia e software che rientrano nell’ambito
@@ -934,13 +937,13 @@ d’applicazione dei divieti di cui agli articoli 2 e 3
 A. Beni, tecnologie e software
 1.
 
-Beni, tecnologie e software di cui all’allegato 2 OBDI40. Sono fatti salvi i
+Beni, tecnologie e software di cui all’allegato 2 OBDI41. Sono fatti salvi i
 beni, la tecnologia e i software della categoria 5 con i numeri di controllo
 delle esportazioni 5A002, 5D002, 5E002.
 
 2.
 
-Materiali nucleari di cui all’articolo 1 dell’ordinanza 10 dicembre 200441
+Materiali nucleari di cui all’articolo 1 dell’ordinanza 10 dicembre 200442
 sull’energia nucleare.
 
 B. Altri beni
@@ -968,10 +971,11 @@ II.A0.004 Fibre ottiche nell’intervallo di lunghezze d’onda
 nell’intervallo di lunghezze d’onda 500 nm–650 nm e con
 un diametro dell’anima superiore a 0,4 mm ma non
 superiore a 2 mm.
-39
-40
 
+40
 41
+
+42
 
 14
 
@@ -2027,7 +2031,7 @@ OBDI
 
 Commercio con l’estero
 
-Allegato 242
+Allegato 243
 (art. 4 cpv. 1)
 
 Beni, tecnologie e software che rientrano nell’ambito
@@ -2073,7 +2077,7 @@ c) elastomeri di fosfazene fluorurato, contenenti in peso
 30 % o più di fluoro combinato;
 d) policlorotrifluoroetilene (PCTFE, es. Kel-F ®);
 e) fluoroelastomeri (es. Viton ®, Tecnoflon ®);
-42
+43
 
 32
 
@@ -2482,132 +2486,89 @@ Allegato 3
 (art. 5 cpv. 2, 3 e 4)
 
 Beni che possono essere utilizzati per la repressione interna
-1
-
-Bombe e bombe a mano non menzionate nell’allegato 1 OMB43 e
-nell’allegato 3 OBDI44.
-
-2
-
-I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per
-la lotta antincendio:
-2.1
-veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
-2.2
-veicoli appositamente progettati o modificati per essere elettrificati
-al fine di respingere gli assalti;
-2.3
-veicoli appositamente progettati o modificati per rimuovere le barricate;
-2.4
-veicoli appositamente progettati o modificati per il trasporto o il
-trasferimento di prigionieri e/o detenuti;
-2.5
-veicoli e rimorchi appositamente progettati per l’installazione di
-barriere mobili;
-2.6
-componenti di veicoli di cui ai punti 2.1–2.5, appositamente progettate a fini antisommossa.
-
-3
-
-Le seguenti sostanze esplosive e sostanze collegate, non menzionate
-dall’allegato 1 OMB e dall’allegato 3 OBDI:
-3.1
-apparecchi e dispositivi specificamente progettati per provocare
-esplosioni con mezzi elettrici o non elettrici, compresi gli apparecchi
-di innesco, i detonatori, gli ignitori, gli acceleranti di esplosione e le
-corde di detonazione, e le relative componenti appositamente progettate.
-Fanno eccezione quelli impiegati per prodotti industriali, come ad
-esempio i sistemi di innesco degli air bag per autoveicoli.
-3.2
-Le seguenti altre sostanze esplosive e sostanze collegate:
+1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB44 e nell’allegato 3
+OBDI45.
+2 I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la
+lotta antincendio:
+2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a
+fini antisommossa;
+2.2 veicoli appositamente progettati o modificati per essere elettrificati al fine
+di respingere gli assalti;
+2.3 veicoli appositamente progettati o modificati per rimuovere le barricate;
+2.4 veicoli appositamente progettati o modificati per il trasporto o il trasferimento di prigionieri e/o detenuti;
+2.5 veicoli e rimorchi appositamente progettati per l’installazione di barriere
+mobili;
+2.6 componenti di veicoli di cui ai punti 2.1–2.5, appositamente progettate a
+fini antisommossa.
+3 Le seguenti sostanze esplosive e sostanze collegate, non menzionate dall’allegato
+1 OMB e dall’allegato 3 OBDI:
+3.1 apparecchi e dispositivi specificamente progettati per provocare esplosioni
+con mezzi elettrici o non elettrici, compresi gli apparecchi di innesco, i detonatori, gli ignitori, gli acceleranti di esplosione e le corde di detonazione,
+e le relative componenti appositamente progettate.
+Fanno eccezione quelli impiegati per prodotti industriali, come ad esempio
+i sistemi di innesco degli air bag per autoveicoli.
+3.2 Le seguenti altre sostanze esplosive e sostanze collegate:
 a. amatolo;
 b. nitrocellulosa (contenente oltre il 12,5 % di azoto);
 c. nitroglicolo;
 d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
+4 I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
+dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o a
+fini di sicurezza e di lavoro:
 
-43
 44
+45
+
+40
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet (SECO):
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
-40
-
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+4.1
+4.2
 
 946.231.143.6
 
-4
+giubbotti antiproiettile con protezione balistica e/o protezione contro gli
+attacchi all’arma bianca;
+elmetti con protezione balistica e/o protezione antischegge, elmetti antisommossa, scudi antisommossa e scudi balistici.
 
-I seguenti equipaggiamenti di protezione, non menzionati al punto ML 13
-dell’allegato 3 OBDI e non appositamente progettati per discipline sportive o
-a fini di sicurezza e di lavoro:
-4.1
-giubbotti antiproiettile con protezione balistica e/o protezione contro
-gli attacchi all’arma bianca;
-4.2
-elmetti con protezione balistica e/o protezione antischegge, elmetti
-antisommossa, scudi antisommossa e scudi balistici.
-
-5
-
-Simulatori per l’addestramento all’uso di armi da fuoco diversi da quelli
-menzionati al punto ML 14 dell’allegato 3 OBDI, e relativi programmi
-informatici appositamente progettati.
-
-6
-
-Apparecchiature per la visione notturna e la registrazione di immagini termiche e amplificatori d’immagine diversi da quelli menzionati dagli allegati 3
+5 Simulatori per l’addestramento all’uso di armi da fuoco diversi da quelli menzionati al punto ML 14 dell’allegato 3 OBDI, e relativi programmi informatici appositamente progettati.
+6 Apparecchiature per la visione notturna e la registrazione di immagini termiche e
+amplificatori d’immagine diversi da quelli menzionati dagli allegati 3
 e 5 OBDI.
-
-7
-
-Filo spinato a lame di rasoio.
-
-8
-
-Coltelli militari, coltelli da combattimento e baionette con lama di lunghezza
+7 Filo spinato a lame di rasoio.
+8 Coltelli militari, coltelli da combattimento e baionette con lama di lunghezza
 superiore a 10 cm non menzionati al numero 1 dell’allegato 5 OBDI.
-
-9
-
-Merci destinate all’esecuzione di esseri umani:
-9.1
-forche e ghigliottine;
-9.2
-sedie elettriche;
-9.3
-camere stagne, ad esempio di acciaio e di vetro, destinate
-all’esecuzione di esseri umani mediante somministrazione di una
-sostanza chimica o di un gas letale;
-9.4
-sistemi automatici per l’iniezione di droghe destinati all’esecuzione
-di esseri umani mediante somministrazione di una sostanza chimica
-letale.
-
-10
-
-Cinture a scarica elettrica destinate alla contenzione degli esseri umani
-mediante somministrazione di scariche elettriche con tensione a vuoto superiore a 10 000 V.
-
-11
-
-Merci destinate alla contenzione degli esseri umani:
-11.1 sedie e tavoli di contenzione. Sono escluse le sedie di contenzione
-per disabili;
-11.2 ceppi, catene e manette o bracciali individuali. Sono escluse le
-manette aventi una dimensione totale massima in posizione allacciata (catene incluse) compresa tra 150 e 280 mm, misurata dal bordo
-esterno di un bracciale al bordo esterno dell’altro, e che non presentano modifiche atte a causare dolore o sofferenze fisiche;
+9 Merci destinate all’esecuzione di esseri umani:
+9.1 forche e ghigliottine;
+9.2 sedie elettriche;
+9.3 camere stagne, ad esempio di acciaio e di vetro, destinate all’esecuzione di
+esseri umani mediante somministrazione di una sostanza chimica o di un
+gas letale;
+9.4 sistemi automatici per l’iniezione di droghe destinati all’esecuzione di esseri umani mediante somministrazione di una sostanza chimica letale.
+10 Cinture a scarica elettrica destinate alla contenzione degli esseri umani mediante
+somministrazione di scariche elettriche con tensione a vuoto superiore a 10 000
+V.
+11 Merci destinate alla contenzione degli esseri umani:
+11.1 sedie e tavoli di contenzione. Sono escluse le sedie di contenzione per
+disabili;
+11.2 ceppi, catene e manette o bracciali individuali. Sono escluse le manette
+aventi una dimensione totale massima in posizione allacciata (catene incluse) compresa tra 150 e 280 mm, misurata dal bordo esterno di un bracciale al bordo esterno dell’altro, e che non presentano modifiche atte a
+causare dolore o sofferenze fisiche;
 11.3 serrapollici e viti schiacciapollici, compresi i serrapollici chiodati.
-
-12
-
-Dispositivi portatili per la somministrazione di scariche elettriche tra cui
-manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e storditori elettrici (taser) con tensione a vuoto superiore a 10 000 V, non menzionati al numero 1 dell’allegato 5 OBDI.
+12 Dispositivi portatili per la somministrazione di scariche elettriche tra cui manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e storditori elettrici
+(taser) con tensione a vuoto superiore a 10 000 V, non menzionati al numero 1
+dell’allegato 5 OBDI.
+Sono esclusi i dispositivi individuali per la somministrazione di scariche elettriche che l’utente porta con sé per autodifesa.
+13 Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
+portatile per il loro rilascio:
 
 41
 
@@ -2615,35 +2576,23 @@ manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e stordit
 
 Commercio con l’estero
 
-Sono esclusi i dispositivi individuali per la somministrazione di scariche
-elettriche che l’utente porta con sé per autodifesa.
-13
-
-Sostanze destinate a fini antisommossa o di autodifesa e relativa attrezzatura
-portatile per il loro rilascio:
-13.1 dispositivi portatili a fini antisommossa o di autodifesa mediante
-somministrazione o rilascio di una sostanza chimica paralizzante,
-non menzionati al numero 1 dell’allegato 5 OBDI.
-Sono esclusi i dispositivi portatili individuali, anche quando contengano una sostanza chimica, che l’utente porta con sé per autodifesa;
+13.1 dispositivi portatili a fini antisommossa o di autodifesa mediante somministrazione o rilascio di una sostanza chimica paralizzante, non menzionati
+al numero 1 dell’allegato 5 OBDI.
+Sono esclusi i dispositivi portatili individuali, anche quando contengano
+una sostanza chimica, che l’utente porta con sé per autodifesa;
 13.2 vanillilammide dell’acido pelargonico (PAVA) (CAS 2444-46-4);
 13.3 oleoresine di Capsicum (OC) (CAS 8023-77-6).
-
-14
-
-Dispositivi specificamente progettati per la produzione degli articoli di cui
+14 Dispositivi specificamente progettati per la produzione degli articoli di cui
 al presente elenco.
-
-15
-
-Tecnologia specifica destinata allo sviluppo, alla fabbricazione e all’utilizzo
-degli articoli di cui al presente elenco.
+15 Tecnologia specifica destinata allo sviluppo, alla fabbricazione e all’utilizzo degli
+articoli di cui al presente elenco.
 
 42
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
-Allegato 3a45
+Allegato 3a46
 (art. 5a cpv. 1)
 
 Attrezzature, tecnologie e software impiegati a scopo
@@ -2668,7 +2617,10 @@ secondo l’articolo 5a si intende quanto segue:
 
 A. Elenco delle apparecchiature
 
-45
+46
+47
+
+48
 
 –
 
@@ -2696,49 +2648,35 @@ apparecchiature per la propagazione a distanza di virus informatici;
 
 apparecchiature per riconoscimento/trattamento vocale;
 
+–
+
+apparecchiature per intercettazione e controllo IMSI47, MSISDN48, IMEI49
+und TMSI50;
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
+IMSI è la sigla di «International Mobile Subscriber Identity» (identità utente mobile
+internazionale). Si tratta di un codice di identificazione unico per ciascun dispositivo di
+telefonia mobile, che è integrato nella carta SIM e consente di identificare quest’ultima
+tramite le reti GSM e UMTS.
+MSISDN è la sigla di «Mobile Subscriber Integrated Services Digital Network Number»
+(numero di rete digitale integrata nei servizi dell’abbonato mobile). È un numero unico
+per l’identificazione di un abbonamento ad una rete mobile GSM o UMTS. In altri
 
 43
 
 946.231.143.6
 
-46
-
-47
-
-48
-
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-
-44
-
 Commercio con l’estero
 
 –
 
-apparecchiature per intercettazione e controllo IMSI46, MSISDN47, IMEI48
-und TMSI49;
+apparecchiature per intercettazione e controllo tattici SMS51/GSM52/GPS53/
+GPRS54/UMTS55/CDMA56/PSTN57;
 
 –
 
-apparecchiature per intercettazione e controllo tattici SMS50/GSM51/GPS52/
-GPRS53/UMTS54/CDMA55/PSTN56;
-
-–
-
-apparecchiature per intercettazione e controllo di informazioni DHCP57/
-SMTP58 und GTP59;
+apparecchiature per intercettazione e controllo di informazioni DHCP58/
+SMTP59 und GTP60;
 
 –
 
@@ -2761,13 +2699,25 @@ apparecchiature per la violazione di codici WEP e WPA;
 apparecchiature per l’intercettazione di protocollo VoIP proprietario e
 standard
 
-IMSI è la sigla di «International Mobile Subscriber Identity» (identità utente mobile
-internazionale). Si tratta di un codice di identificazione unico per ciascun dispositivo di
-telefonia mobile, che è integrato nella carta SIM e consente di identificare quest’ultima
-tramite le reti GSM e UMTS.
-MSISDN è la sigla di «Mobile Subscriber Integrated Services Digital Network Number»
-(numero di rete digitale integrata nei servizi dell’abbonato mobile). È un numero unico
-per l’identificazione di un abbonamento ad una rete mobile GSM o UMTS. In altri
+B. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione»
+delle apparecchiature specificate sopra in A
+
+49
+
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+
+44
+
 termini, è il numero di telefono attribuito alla carta SIM di un telefono mobile e pertanto
 identifica un abbonato mobile nonché l’IMSI, ma per instradare le chiamate tramite
 l’abbonato.
@@ -2798,8 +2748,6 @@ Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-B. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione»
-delle apparecchiature specificate sopra in A
 C. «Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione»
 delle apparecchiature specificate sopra in A
 Le apparecchiature, tecnologie e i software di queste categorie rientrano nell’ambito
@@ -2816,527 +2764,280 @@ contenuto di una chiamata o dei dati della rete.
 
 Commercio con l’estero
 
-Allegato 460
+Allegato 461
 (art. 6 cpv. 1 e 2)
 
 Beni, tecnologia e software nel settore del petrolio e
 del gas naturale
 A. Prospezione e produzione di greggio e gas naturale
 1.A Apparecchiature
-1
-
-Attrezzature per rilievi geofisici, veicoli, navi e aerei appositamente progettati o adattati per acquisire dati ai fini della prospezione del petrolio e del
-gas, e componenti appositamente progettati a tal fine.
-
-2
-
-Sensori appositamente progettati per le operazioni downhole nei pozzi di
-petrolio e di gas, compresi sensori usati per le misurazioni durante la perforazione e attrezzature associate, appositamente progettate per acquisire e
-conservare i dati rilevati da tali sensori.
-
-3
-
-Attrezzature per la perforazione progettate per formazioni rocciose, specificamente ai fini della prospezione o della produzione di petrolio, gas naturale
-ed altri idrocarburi di origine naturale.
-
-4
-
-Punte di trapano, aste di perforazione, collari di perforazione, centralizzatori
-e altre attrezzature appositamente progettate per essere usate in e con attrezzature di perforazione dei pozzi di petrolio e gas naturale.
-
-5
-
-Teste di pozzo di perforazione, «blowout preventer» e «alberi di Natale o
-croci di produzione» e loro componenti appositamente progettati, rispondenti
-alle ’specifiche API e ISO’ per l’utilizzazione nei pozzi di petrolio e/o gas
-naturale.
+1 Attrezzature per rilievi geofisici, veicoli, navi e aerei appositamente progettati o
+adattati per acquisire dati ai fini della prospezione del petrolio e del gas, e componenti appositamente progettati a tal fine.
+2 Sensori appositamente progettati per le operazioni downhole nei pozzi di petrolio
+e di gas, compresi sensori usati per le misurazioni durante la perforazione e attrezzature associate, appositamente progettate per acquisire e conservare i dati
+rilevati da tali sensori.
+3 Attrezzature per la perforazione progettate per formazioni rocciose, specificamente ai fini della prospezione o della produzione di petrolio, gas naturale ed altri idrocarburi di origine naturale.
+4 Punte di trapano, aste di perforazione, collari di perforazione, centralizzatori e
+altre attrezzature appositamente progettate per essere usate in e con attrezzature
+di perforazione dei pozzi di petrolio e gas naturale.
+5 Teste di pozzo di perforazione, «blowout preventer» e «alberi di Natale o croci di
+produzione» e loro componenti appositamente progettati, rispondenti alle ’specifiche API e ISO’ per l’utilizzazione nei pozzi di petrolio e/o gas naturale.
 Note tecniche:
-a. Il «blowout preventer» è un dispositivo utilizzato di norma a livello
-del suolo (o, in caso di perforazione sottomarina, sul fondo marino)
-per impedire una fuga incontrollata di petrolio e/o gas dal pozzo durante la perforazione.
-b. L’«albero di Natale, o croce di produzione», è un dispositivo utilizzato
-di norma per controllare il flusso di fluidi dal pozzo dopo il completamento e quando comincia la produzione di petrolio e/o di gas naturale. IT 27.10.2010 Gazzetta ufficiale dell’Unione europea L 281/47.
-c. Ai fini della presente voce, le ’specifiche API e ISO’ si riferiscono alle
-specifiche 6A, 16A, 17D e 11IW dell’American Petroleum Institute
-e/o alle specifiche 10423 e 13533 dell’Organizzazione internazionale
-per la standardizzazione (ISO) relative ai blowout preventer, alle teste
-di pozzo e alle croci di produzione per l’utilizzazione nei pozzi di petrolio e/o gas naturale.
+a. Il «blowout preventer» è un dispositivo utilizzato di norma a livello del suolo
+(o, in caso di perforazione sottomarina, sul fondo marino) per impedire
+una fuga incontrollata di petrolio e/o gas dal pozzo durante la perforazione.
+b. L’«albero di Natale, o croce di produzione», è un dispositivo utilizzato di
+norma per controllare il flusso di fluidi dal pozzo dopo il completamento e
+quando comincia la produzione di petrolio e/o di gas naturale. IT
+27.10.2010 Gazzetta ufficiale dell’Unione europea L 281/47.
+c. Ai fini della presente voce, le ’specifiche API e ISO’ si riferiscono alle specifiche 6A, 16A, 17D e 11IW dell’American Petroleum Institute e/o alle
+specifiche 10423 e 13533 dell’Organizzazione internazionale per la standardizzazione (ISO) relative ai blowout preventer, alle teste di pozzo e alle
+croci di produzione per l’utilizzazione nei pozzi di petrolio e/o gas naturale.
 
-60
+61
 
 46
 
-Aggiornato dal n. II cpv. 2 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
-(RU 2012 3869).
+Aggiornato dal n. II cpv. 2 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012 (RU 2012
+3869).
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-6
-
-Piattaforme di perforazione e di produzione per greggio e gas naturale.
-
-7
-
-Navi e chiatte con incorporate attrezzature di perforazione e/o di trattamento
-del petrolio usate per la produzione di petrolio, gas naturale e altri materiali
-infiammabili di origine naturale.
-
-8
-
-Separatori gas-liquido rispondenti alla specifica API 12J, appositamente
-progettati per trattare la produzione di un pozzo di petrolio o gas naturale,
-per separare i liquidi petroliferi dall’acqua e il gas dai liquidi.
-
-9
-
-Compressori di gas con compressione progettata pari o superiore a 40 bar
-(PN 40 bzw. ANSI 300) e aventi una capacità di aspirazione volumetrica
-pari o superiore a 300 000 Nm3 /h, per il trattamento iniziale e il trasporto di
-gas naturale, ad eccezione dei compressori di gas per le stazioni di rifornimento di GNC (gas naturale compresso), e i componenti appositamente
-progettati a tal fine.
-
-10
-
-Attrezzature di controllo della produzione sottomarina e loro componenti
-rispondenti alle ’specifiche API e ISO’ per l’utilizzazione nei pozzi di petrolio e gas.
-Nota tecnica: Ai fini di questa voce le «specifiche API e ISO» si riferiscono
-alla specifica 17F dell’American Petroleum Institute e/o alla specifica 13268
-dell’Organizzazione internazionale per la standardizzazione (ISO) relative ai
-sistemi di controllo della produzione sottomarina.
-
-11
-
-Pompe, solitamente ad alta capacità e/o ad alta pressione (superiore a
-0,3 m3 /min. e/o 40 bar), appositamente progettate per pompare fanghi di
-perforazione e/o cemento nei pozzi di petrolio e gas.
-
+6 Piattaforme di perforazione e di produzione per greggio e gas naturale.
+7 Navi e chiatte con incorporate attrezzature di perforazione e/o di trattamento del
+petrolio usate per la produzione di petrolio, gas naturale e altri materiali infiammabili di origine naturale.
+8 Separatori gas-liquido rispondenti alla specifica API 12J, appositamente progettati per trattare la produzione di un pozzo di petrolio o gas naturale, per separare i
+liquidi petroliferi dall’acqua e il gas dai liquidi.
+9 Compressori di gas con compressione progettata pari o superiore a 40 bar (PN 40
+bzw. ANSI 300) e aventi una capacità di aspirazione volumetrica pari o superiore
+a 300 000 Nm3 /h, per il trattamento iniziale e il trasporto di gas naturale, ad eccezione dei compressori di gas per le stazioni di rifornimento di GNC (gas naturale compresso), e i componenti appositamente progettati a tal fine.
+10 Attrezzature di controllo della produzione sottomarina e loro componenti rispondenti alle ’specifiche API e ISO’ per l’utilizzazione nei pozzi di petrolio e gas.
+Nota tecnica: Ai fini di questa voce le «specifiche API e ISO» si riferiscono alla
+specifica 17F dell’American Petroleum Institute e/o alla specifica 13268
+dell’Organizzazione internazionale per la standardizzazione (ISO) relative ai sistemi di controllo della produzione sottomarina.
+11 Pompe, solitamente ad alta capacità e/o ad alta pressione (superiore a
+0,3 m3 /min. e/o 40 bar), appositamente progettate per pompare fanghi di perforazione e/o cemento nei pozzi di petrolio e gas.
 1.B Attrezzature per testaggio ed ispezioni
-1
-
-Attrezzature appositamente progettate per il campionamento, il testaggio e
-l’analisi delle proprietà del fango di perforazione, dei cementi dei pozzi
-petroliferi e di altri materiali appositamente progettati e/o formulati per
-l’utilizzazione nei pozzi di petrolio e gas naturale.
-
-2
-
-Attrezzature appositamente progettate per il prelievo, il testaggio e l’analisi
-delle proprietà di campioni di roccia, di campioni liquidi e gassosi e di altri
-materiali estratti dai pozzi di petrolio e/o gas naturale durante o dopo la
-perforazione, o provenienti dagli impianti di trattamento iniziale collegati.
-
-3
-
-Attrezzature appositamente progettate per la raccolta e l’interpretazione di
-informazioni sullo stato fisico e meccanico di un pozzo di petrolio e/o di gas
-naturale, e per determinare le proprietà locali delle formazioni rocciose e del
-reservoir.
-
+1 Attrezzature appositamente progettate per il campionamento, il testaggio e
+l’analisi delle proprietà del fango di perforazione, dei cementi dei pozzi petroliferi e di altri materiali appositamente progettati e/o formulati per l’utilizzazione nei
+pozzi di petrolio e gas naturale.
+2 Attrezzature appositamente progettate per il prelievo, il testaggio e l’analisi delle
+proprietà di campioni di roccia, di campioni liquidi e gassosi e di altri materiali
+estratti dai pozzi di petrolio e/o gas naturale durante o dopo la perforazione, o
+provenienti dagli impianti di trattamento iniziale collegati.
+3 Attrezzature appositamente progettate per la raccolta e l’interpretazione di informazioni sullo stato fisico e meccanico di un pozzo di petrolio e/o di gas naturale,
+e per determinare le proprietà locali delle formazioni rocciose e del reservoir.
 1.C Materiali
-1
-
-Fanghi di perforazione, additivi dei fanghi di perforazione e loro componenti
-appositamente formulati per stabilizzare i pozzi di petrolio e gas durante la
-perforazione, recuperare in superficie i cutting di perforazione e lubrificare e
-raffreddare le attrezzature di perforazione nel pozzo.
-
+1 Fanghi di perforazione, additivi dei fanghi di perforazione e loro componenti
+appositamente formulati per stabilizzare i pozzi di petrolio e gas durante la perforazione, recuperare in superficie i cutting di perforazione e lubrificare e raffreddare le attrezzature di perforazione nel pozzo.
+2 Cementi e altri materiali rispondenti alle «specifiche API e ISO» per
+l’utilizzazione nei pozzi di petrolio e di gas naturale.
+Nota tecnica: Le «specifiche API e ISO» si riferiscono alla specifica 10A
 47
 
 946.231.143.6
 
-2
-
 Commercio con l’estero
 
-Cementi e altri materiali rispondenti alle «specifiche API e ISO» per
-l’utilizzazione nei pozzi di petrolio e di gas naturale.
-Nota tecnica: Le «specifiche API e ISO» si riferiscono alla specifica 10A
-dell’American Petroleum Institute o alla specifica 10426
-dell’Organizzazione internazionale per la standardizzazione (ISO) per quanto riguarda i cementi per pozzi petroliferi e altri materiali appositamente
-formulati per la cementazione dei pozzi di petrolio e gas naturale.
-
-3
-
-Agenti inibitori della corrosione, agenti di trattamento dell’emulsione, agenti
-antischiuma e altri prodotti chimici appositamente formulati per essere
-utilizzati nella perforazione dei pozzi di petrolio e/o gas naturale e per il
-trattamento iniziale del petrolio prodotto.
-
+dell’American Petroleum Institute o alla specifica 10426 dell’Organizzazione internazionale per la standardizzazione (ISO) per quanto riguarda i cementi per
+pozzi petroliferi e altri materiali appositamente formulati per la cementazione dei
+pozzi di petrolio e gas naturale.
+3 Agenti inibitori della corrosione, agenti di trattamento dell’emulsione, agenti
+antischiuma e altri prodotti chimici appositamente formulati per essere utilizzati
+nella perforazione dei pozzi di petrolio e/o gas naturale e per il trattamento iniziale del petrolio prodotto.
 1.D Software
-1
-
-«Software» appositamente progettato per la raccolta e l’interpretazione di
-dati acquisiti con rilievi sismici, elettromagnetici, magnetici e gravimetrici
-allo scopo di determinare il potenziale prospettico per il petrolio o il gas
-naturale
-
-2
-
-«Software» appositamente progettato per la conservazione, l’analisi e
-l’interpretazione delle informazioni acquisite durate la perforazione e la
-produzione per valutare le caratteristiche fisiche e il comportamento dei
-reservoir di petrolio o di gas.
-
-3
-
-«Software» appositamente progettato per l’«utilizzazione» di impianti di
-produzione e trattamento del petrolio o loro specifiche sotto-unità.
-
+1 «Software» appositamente progettato per la raccolta e l’interpretazione di dati
+acquisiti con rilievi sismici, elettromagnetici, magnetici e gravimetrici allo scopo
+di determinare il potenziale prospettico per il petrolio o il gas naturale
+2 «Software» appositamente progettato per la conservazione, l’analisi e
+l’interpretazione delle informazioni acquisite durate la perforazione e la produzione per valutare le caratteristiche fisiche e il comportamento dei reservoir di
+petrolio o di gas.
+3 «Software» appositamente progettato per l’«utilizzazione» di impianti di produzione e trattamento del petrolio o loro specifiche sotto-unità.
 1.E Tecnologia
-1
-
-«Tecnologia» «necessaria» per lo «sviluppo», la «produzione» e
-l’«utilizzazione» delle attrezzature specificate in 1.A.01 – 1.A11.
+1 «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» e l’«utilizzazione»
+delle attrezzature specificate in 1.A.01 – 1.A11.
 
 B. Raffinazione di greggio e liquefazione di gas naturale
 2.A Attrezzature
-1
-
-Scambiatori di calore quali esposti in appresso e loro componenti appositamente progettati:
-a) Scambiatori di calore a piastre (plate-fin) con un rapporto superficie/volume superiore a 500 m2 /m3 , specialmente concepiti per il preraffreddamento del gas naturale;
-b) Scambiatori di calore a serpentina (coil-wound) specialmente concepiti per la liquefazione o il sottoraffredddamento del gas naturale.
-
-2
-
+1 Scambiatori di calore quali esposti in appresso e loro componenti appositamente
+progettati:
+a) Scambiatori di calore a piastre (plate-fin) con un rapporto superficie/volume
+superiore a 500 m2 /m3 , specialmente concepiti per il preraffreddamento
+del gas naturale;
+b) Scambiatori di calore a serpentina (coil-wound) specialmente concepiti per la
+liquefazione o il sottoraffredddamento del gas naturale.
+2 Pompe criogeniche per il trasporto delle materie ad una temperatura inferiore ai –
+120 °C e con una capacità di trasporto di più di 500 m3 /h, e componenti appositamente progettati a tal fine.
+3 «Coldbox» ed attrezzature della ’coldbox’ non specificate al punto 2.A.1
+Nota tecnica: Il termine «attrezzature» della «coldbox» indica un sistema appositamente concepito, specifico degli impianti GNL, e include la fase della liquefazione. La «coldbox» comprende gli scambiatori di calore, le tubazioni, altri strumenti e gli isolanti termici. La temperatura all’interno della ’coldbox’ è inferiore
+a – 120 °C (condizioni per la condensazione del gas naturale). La funzione della
 48
-
-Pompe criogeniche per il trasporto delle materie ad una temperatura inferiore ai – 120 °C e con una capacità di trasporto di più di 500 m3 /h, e componenti appositamente progettati a tal fine.
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
-3
-
 946.231.143.6
 
-«Coldbox» ed attrezzature della ’coldbox’ non specificate al punto 2.A.1
-Nota tecnica: Il termine «attrezzature» della «coldbox» indica un sistema
-appositamente concepito, specifico degli impianti GNL, e include la fase
-della liquefazione. La «coldbox» comprende gli scambiatori di calore, le
-tubazioni, altri strumenti e gli isolanti termici. La temperatura all’interno
-della ’coldbox’ è inferiore a – 120 °C (condizioni per la condensazione del
-gas naturale). La funzione della ’coldbox’ è l’isolamento termico
-dell’attrezzatura sopra descritta.
-
-4
-
-Attrezzature per terminali di trasporto di gas liquefatti aventi una temperatura inferiore ai – 120 °C e componenti appositamente progettati a tal fine.
-
-5
-
-Linea di trasferimento, flessibile o meno, avente un diametro superiore ai
-50 mm per il trasporto di materie a una temperatura inferiore ai – 120 °C.
-
-6
-
-Navi per il trasporto marittimo appositamente progettate per il trasporto di
-GNL.
-
-7
-
-Dissalatori elettrostatici appositamente progettati per rimuovere dal greggio
-contaminanti quali sale, solidi ed acqua, e componenti appositamente progettati a tal fine.
-
-8
-
-Tutti gli impianti di cracking, compresi gli impianti di idrocracking, e gli
-impianti di coking, appositamente progettati per la conversione di gasoli da
-vuoto (VGO - Vacuum Gas Oils) o residuo sotto vuoto, e componenti appositamente progettati a tal fine.
-
-9
-
-Impianti di idrotrattamento appositamente progettati per la desolforazione di
-benzina, tagli di gasolio e kerosene e componenti appositamente progettati a
+’coldbox’ è l’isolamento termico dell’attrezzatura sopra descritta.
+4 Attrezzature per terminali di trasporto di gas liquefatti aventi una temperatura
+inferiore ai – 120 °C e componenti appositamente progettati a tal fine.
+5 Linea di trasferimento, flessibile o meno, avente un diametro superiore ai 50 mm
+per il trasporto di materie a una temperatura inferiore ai – 120 °C.
+6 Navi per il trasporto marittimo appositamente progettate per il trasporto di GNL.
+7 Dissalatori elettrostatici appositamente progettati per rimuovere dal greggio
+contaminanti quali sale, solidi ed acqua, e componenti appositamente progettati a
 tal fine.
-
-10
-
-Impianti di reforming catalitico appositamente progettati per la conversione
-di benzina desolforata in benzina ad elevato numero di ottano, e componenti
-appositamente progettati a tal fine.
-
-11
-
-Unità di raffinazione per l’isomerizzazione dei tagli C5-C6, e unità di raffinazione per l’alchilazione di olefine leggere, per aumentare l’indice di ottano
-dei tagli idrocarburici.
-
-12
-
-Pompe appositamente progettate per il trasporto del greggio e dei combustibili, con una capacità pari o superiore a 50 m3 /h, e componenti appositamente progettati a tal fine.
-
-13
-
-Tubi di diametro esterno di 0,2 m o più e fatti di uno dei seguenti materiali:
+8 Tutti gli impianti di cracking, compresi gli impianti di idrocracking, e gli impianti di coking, appositamente progettati per la conversione di gasoli da vuoto (VGO
+- Vacuum Gas Oils) o residuo sotto vuoto, e componenti appositamente progettati
+a tal fine.
+9 Impianti di idrotrattamento appositamente progettati per la desolforazione di
+benzina, tagli di gasolio e kerosene e componenti appositamente progettati a tal
+fine.
+10 Impianti di reforming catalitico appositamente progettati per la conversione di
+benzina desolforata in benzina ad elevato numero di ottano, e componenti appositamente progettati a tal fine.
+11 Unità di raffinazione per l’isomerizzazione dei tagli C5-C6, e unità di raffinazione per l’alchilazione di olefine leggere, per aumentare l’indice di ottano dei tagli
+idrocarburici.
+12 Pompe appositamente progettate per il trasporto del greggio e dei combustibili,
+con una capacità pari o superiore a 50 m3 /h, e componenti appositamente progettati a tal fine.
+13 Tubi di diametro esterno di 0,2 m o più e fatti di uno dei seguenti materiali:
 a) Acciai inossidabili con il 23 % o più di cromo in peso;
 b) Acciai inossidabili e leghe a base di nickel con un indice «PRE (Pitting Resistance Equivalent Number)» superiore a 33.
-Nota tecnica: Il «Pitting Resistance Equivalent Number» (PRE) è un indice
-che caratterizza la resistenza degli acciai inossidabili e delle leghe di nickel
-alla corrosione per vaiolatura (pitting) o alla corrosione interstiziale (crevice
-corrosion). La resistenza al pitting degli acciai inossidabili e delle leghe di
-nickel è determinata fondamentalmente dalla loro composizione, in primo
+Nota tecnica: Il «Pitting Resistance Equivalent Number» (PRE) è un indice che
+caratterizza la resistenza degli acciai inossidabili e delle leghe di nickel alla corrosione per vaiolatura (pitting) o alla corrosione interstiziale (crevice corrosion).
+La resistenza al pitting degli acciai inossidabili e delle leghe di nickel è determinata fondamentalmente dalla loro composizione, in primo luogo: cromo, molibdeno e azoto. La formula per calcolare l’indice PRE è: PRE = Cr + 3,3 % Mo +
+30 % N
+14 «Pigs» (dispositivi per l’ispezione delle condutture) e loro componenti appositamente progettati
+Nota tecnica: Il «pig» è un’apparecchiatura normalmente utilizzata per la pulizia
+o l’ispezione di una conduttura dall’interno (stato di corrosione o formazione di
+fessure), ed è spinto dalla pressione del prodotto nella conduttura.
+
 49
 
 946.231.143.6
 
 Commercio con l’estero
 
-luogo: cromo, molibdeno e azoto. La formula per calcolare l’indice PRE è:
-PRE = Cr + 3,3 % Mo + 30 % N
-14
-
-«Pigs» (dispositivi per l’ispezione delle condutture) e loro componenti
-appositamente progettati
-Nota tecnica: Il «pig» è un’apparecchiatura normalmente utilizzata per la
-pulizia o l’ispezione di una conduttura dall’interno (stato di corrosione o
-formazione di fessure), ed è spinto dalla pressione del prodotto nella conduttura.
-
-15
-
-«Pig launcher» (cassette di lancio) e «pig catcher» (cassette di ricevimento)
-per l’introduzione e la rimozione dei pig.
-
-16
-
-Serbatoi di stoccaggio del greggio e dei combustibili di volume superiore ai
-1 000 m3 (1 000 000 litri), esposti in appresso, e loro componenti appositamente progettati:
+15 «Pig launcher» (cassette di lancio) e «pig catcher» (cassette di ricevimento) per
+l’introduzione e la rimozione dei pig.
+16 Serbatoi di stoccaggio del greggio e dei combustibili di volume superiore ai 1
+000 m3 (1 000 000 litri), esposti in appresso, e loro componenti appositamente
+progettati:
 a) serbatoi a tetto fisso;
 b) serbatoi a tetto galleggiante.
-
-17
-
-Tubi flessibili sottomarini appositamente progettati per il trasporto di idrocarburi e fluidi d’iniezione, acqua o gas, di diametro superiore ai 50 mm.
-
-18
-
-Tubi flessibili per alta pressione utilizzati per applicazioni in superficie e
-sottomarine.
-
-19
-
-Impianti di isomerizzazione appositamente progettati per la produzione di
-benzina ad elevato numero di ottano a partire da idrocarburi leggeri, e componenti appositamente progettati a tal fine.
-
+17 Tubi flessibili sottomarini appositamente progettati per il trasporto di idrocarburi
+e fluidi d’iniezione, acqua o gas, di diametro superiore ai 50 mm.
+18 Tubi flessibili per alta pressione utilizzati per applicazioni in superficie e sottomarine.
+19 Impianti di isomerizzazione appositamente progettati per la produzione di benzina ad elevato numero di ottano a partire da idrocarburi leggeri, e componenti appositamente progettati a tal fine.
 2.B Attrezzature per testaggio ed ispezioni
-1
-
-Attrezzature appositamente progettate per testare ed analizzare le qualità
-(proprietà) del petrolio greggio e dei combustibili.
-
-2
-
-Sistemi di controllo d’interfaccia appositamente progettati per controllare e
+1 Attrezzature appositamente progettate per testare ed analizzare le qualità (proprietà) del petrolio greggio e dei combustibili.
+2 Sistemi di controllo d’interfaccia appositamente progettati per controllare e
 ottimizzare il processo di desalinizzazione
-
 2.C Materiali
-1
-
-Dietilenglicole (CAS 111-46-6) e Trietilenglicole (CAS 112-27-6)
-
-2
-
-N-metilpirolidone (CAS 872-50-4) e Sulfolano (CAS 126-33-0).
-
-3
-
-Zeoliti, sia naturali che di sintesi, appositamente destinate al cracking catalitico a letto fluido o alla purificazione e/o disidratazione dei gas, ivi compresi
-i gas naturali.
-
-4
-
-Catalizzatori per il cracking e la conversione di idrocarburi, quali esposti in
+1 Dietilenglicole (CAS 111-46-6) e Trietilenglicole (CAS 112-27-6)
+2 N-metilpirolidone (CAS 872-50-4) e Sulfolano (CAS 126-33-0).
+3 Zeoliti, sia naturali che di sintesi, appositamente destinate al cracking catalitico a
+letto fluido o alla purificazione e/o disidratazione dei gas, ivi compresi i gas naturali.
+4 Catalizzatori per il cracking e la conversione di idrocarburi, quali esposti in
 appresso:
 a) Metallo singolo (gruppo del platino) su tipo allumina o su zeolite,
 appositamente destinato al processo di reforming catalitico;
-b) Specie metalliche miste (platino in combinazione con altri metalli nobili) su tipo allumina o su zeolite, appositamente destinate al processo
-di reforming catalitico;
-
+b) Specie metalliche miste (platino in combinazione con altri metalli nobili) su
+tipo allumina o su zeolite, appositamente destinate al processo di reforming catalitico;
+c) Catalizzatori di nickel e cobalto drogati con molibdeno su tipo allumina o su
+zeolite, appositamente destinati al processo di desolforazione catalitica;
+d) Catalizzatori di palladio, nickel, cromo e tungsteno su tipo allumina o su zeolite, appositamente destinati al processo di idrocracking catalitico.
+5 Additivi della benzina appositamente formulati per aumentarne il numero
+d’ottano.
+Nota: Questa voce include l’etil ter-butil etere (ETBE) (CAS 637-92-3) e il metil
+ter-butil etere (MTBE) (CAS 1634-04-4).
 50
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-c) Catalizzatori di nickel e cobalto drogati con molibdeno su tipo allumina o su zeolite, appositamente destinati al processo di desolforazione
-catalitica;
-d) Catalizzatori di palladio, nickel, cromo e tungsteno su tipo allumina o
-su zeolite, appositamente destinati al processo di idrocracking catalitico.
-5
-
-Additivi della benzina appositamente formulati per aumentarne il numero
-d’ottano.
-Nota: Questa voce include l’etil ter-butil etere (ETBE) (CAS 637-92-3) e il
-metil ter-butil etere (MTBE) (CAS 1634-04-4).
-
 2.D Software
-1
-
-«Software» appositamente progettato per l’«utilizzazione» di impianti di
-GNL o loro specifiche sotto-unità.
-
-2
-
-«Software» appositamente progettato per lo «sviluppo», la «produzione» o
+1 «Software» appositamente progettato per l’«utilizzazione» di impianti di GNL o
+loro specifiche sotto-unità.
+2 «Software» appositamente progettato per lo «sviluppo», la «produzione» o
 l’«utilizzazione» di impianti di raffinazione del petrolio (e loro sotto-unità).
-
 2.E Tecnologia
-1
-
-«Tecnologia» di condizionamento e purificazione del gas naturale grezzo
-(disidratazione, addolcimento, rimozione delle impurità).
-
-2
-
-«Tecnologia» di liquefazione del gas naturale, compresa la «tecnologia»
-necessaria per lo «sviluppo», la «produzione» o l’«utilizzazione» di impianti
-di GNL.
-
-3
-
-«Tecnologia» di trasporto del gas naturale liquefatto.
-
-4
-
-«Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o
-l’«utilizzazione» di navi appositamente progettate per il trasporto marittimo
-di gas naturale liquefatto.
-
-5
-
-«Tecnologia» di stoccaggio del greggio e dei combustibili.
-
-6
-
-«Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o
+1 «Tecnologia» di condizionamento e purificazione del gas naturale grezzo (disidratazione, addolcimento, rimozione delle impurità).
+2 «Tecnologia» di liquefazione del gas naturale, compresa la «tecnologia» necessaria per lo «sviluppo», la «produzione» o l’«utilizzazione» di impianti di GNL.
+3 «Tecnologia» di trasporto del gas naturale liquefatto.
+4 «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o
+l’«utilizzazione» di navi appositamente progettate per il trasporto marittimo di
+gas naturale liquefatto.
+5 «Tecnologia» di stoccaggio del greggio e dei combustibili.
+6 «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o
 l’«utilizzazione» di una raffineria, ad esempio:
-6.1
-«Tecnologia» per la conversione delle olefine leggere in benzina;.
-6.2
-Tecnologia di reforming catalitico e di isomerizzazione;
-6.3
-Tecnologia di cracking catalitico e termico.
+6.1 «Tecnologia» per la conversione delle olefine leggere in benzina;.
+6.2 Tecnologia di reforming catalitico e di isomerizzazione;
+6.3 Tecnologia di cracking catalitico e termico.
 
 C. Industria petrolchimica
 3.A Apparecchiature
-1
-
-Reattori:
-a)
-
-appositamente progettati per la produzione di fosgene
+1 Reattori:
+a) appositamente progettati per la produzione di fosgene
 (CAS 506-77-4) e i relativi componenti appositamente progettati;
+b) per fosgenazione appositamente progettati per la produzione di HDI, TDI,
+MDI e i relativi componenti appositamente progettati, ad eccezione dei reattori secondari;
+c) appositamente progettati per la polimerizzazione a bassa pressione (fino a 40
+bar) dell’etilene e del propilene e i relativi componenti appositamente progettati;
+d) appositamente progettati per il cracking termico di dicloruro di etilene (DCE)
+e i relativi componenti appositamente progettati, ad eccezione dei reattori
+secondari;
+e) appositamente progettati per clorurazione e ossiclorurazione nella produzione
+del cloruro di vinile e i relativi componenti appositamente progettati, ad
+eccezione dei reattori secondari.
 
-b)
-
-per fosgenazione appositamente progettati per la produzione di HDI,
 51
 
 946.231.143.6
 
 Commercio con l’estero
 
-TDI, MDI e i relativi componenti appositamente progettati, ad eccezione dei reattori secondari;
-c)
-
-appositamente progettati per la polimerizzazione a bassa pressione
-(fino a 40 bar) dell’etilene e del propilene e i relativi componenti
-appositamente progettati;
-
-d)
-
-appositamente progettati per il cracking termico di dicloruro di etilene (DCE) e i relativi componenti appositamente progettati, ad eccezione dei reattori secondari;
-
-e)
-
-appositamente progettati per clorurazione e ossiclorurazione nella
-produzione del cloruro di vinile e i relativi componenti appositamente progettati, ad eccezione dei reattori secondari.
-
-2
-
-Evaporatori a strato sottile and evaporatori a film discendente composti
-da materiali resistenti all’acido acetico concentrato ad alta temperatura e i
-relativi componenti appositamente progettati, e il relativo software
-appositamente sviluppato.
-
-3
-
-Impianti per la separazione dell’acido cloridrico per elettrolisi e i relativi
+2 Evaporatori a strato sottile and evaporatori a film discendente composti
+da materiali resistenti all’acido acetico concentrato ad alta temperatura e i relativi
+componenti appositamente progettati, e il relativo software appositamente
+sviluppato.
+3 Impianti per la separazione dell’acido cloridrico per elettrolisi e i relativi
 componente appositamente progettati e il relativo software appositamente
 sviluppato.
-
-4
-
-Colonne di diametro superiore a 5000 mm e i relativi componenti
-appositamente progettati.
-
-5
-
-Rubinetti a sfera e a maschio con sfera o tappo in ceramica, di diametro
-nominale pari o superiore a 10 mm, e i relativi componenti appositamente
+4 Colonne di diametro superiore a 5000 mm e i relativi componenti appositamente
 progettati.
-
-6
-
-Compressore centrifugo e/o alternativo con una potenza installata superiore
-a 2 MW e conforme alla specifica API610.
-
+5 Rubinetti a sfera e a maschio con sfera o tappo in ceramica, di diametro nominale
+pari o superiore a 10 mm, e i relativi componenti appositamente progettati.
+6 Compressore centrifugo e/o alternativo con una potenza installata superiore a 2
+MW e conforme alla specifica API610.
 3.B Attrezzature per test ed ispezioni
 3.C Materiali
-1
-
-Catalizzatori applicabili ai processi produttivi di trinitrotoluene, nitrato di
-ammonio e altri processi chimici e petrolchimici utilizzati per la produzione
-di esplosivi, e il relativo software appositamente sviluppato.
-
-2
-
-Catalizzatori utilizzati nella produzione di monomeri quali etilene e
-propilene (impianti di cracking con vapore e/o gasieri e petrolchimici), e il
-relativo software appositamente sviluppato.
-
+1 Catalizzatori applicabili ai processi produttivi di trinitrotoluene, nitrato di
+ammonio e altri processi chimici e petrolchimici utilizzati per la produzione di
+esplosivi, e il relativo software appositamente sviluppato.
+2 Catalizzatori utilizzati nella produzione di monomeri quali etilene e propilene
+(impianti di cracking con vapore e/o gasieri e petrolchimici), e il relativo
+software appositamente sviluppato.
 3.D Software
-1
-
-«Software» appositamente progettato per lo «sviluppo», la «produzione» o
+1 «Software» appositamente progettato per lo «sviluppo», la «produzione» o
 l’«utilizzazione» di attrezzature specificate sub 3.A.
-
-2
-
-«Software» appositamente progettato per l’«utilizzazione» in impianti.
-
+2 «Software» appositamente progettato per l’«utilizzazione» in impianti.
 3.E Tecnologia
-1
+1 «Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione» di impianti
+di conversione del gas naturale in prodotti liquidi (GTL) o in prodotti
+petrolchimici (GTP).
+2 «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di attrezzature per la produzione di impianti di ammoniaca e metanolo.
+3 «Tecnologia» per la «produzione» di glicole monoetilenico MEG) OE (Ossido di
+etilene)/EG (Etilenglicole).
+Nota: per «Tecnologia» si intendono le informazioni necessarie per lo «sviluppo», la «produzione» o l’«utilizzazione» di beni. Tali informazioni possono rivestire la forma sia di dati tecnici che di assistenza tecnica.
 
 52
-
-«Tecnologia» per lo «sviluppo», la «produzione» o l’«utilizzazione» di
-impianti di conversione del gas naturale in prodotti liquidi (GTL) o in
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
-
-prodotti petrolchimici (GTP).
-2
-
-«Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di attrezzature per la produzione di impianti di ammoniaca e
-metanolo.
-
-3
-
-«Tecnologia» per la «produzione» di glicole monoetilenico MEG) OE
-(Ossido di etilene)/EG (Etilenglicole).
-Nota: per «Tecnologia» si intendono le informazioni necessarie per lo
-«sviluppo», la «produzione» o l’«utilizzazione» di beni. Tali informazioni
-possono rivestire la forma sia di dati tecnici che di assistenza tecnica.
-
-53
-
-946.231.143.6
-
-Commercio con l’estero
-
-Allegato 4a61
+Allegato 4a62
 (art. 6a cpv. 1)
 
 Petrolio e prodotti petroliferi
@@ -3377,33 +3078,33 @@ rocce asfaltiche
 Miscele bituminose a base di asfalto o di bitume naturali, di
 bitume di petrolio, di catrame minerale o di pece di catrame minerale (ad esempio: mastici bituminosi, «cut-backs»)
 
-61
-
-54
+62
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012, in vigore dal 6 lug. 2012
 (RU 2012 3869).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-Allegato 4b62
-
-...
-
-62
-
-Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Abrogato dal
-n. II cpv. 1 dell’O del 29 gen. 2014, con effetto dal 30 gen. 2014 sino al 12 ago. 2015
-(RU 2014 433 2609 4695).
-
-55
+53
 
 946.231.143.6
 
 Commercio con l’estero
 
-Allegato 4c63
+Allegato 4b63
+
+...
+
+63
+
+54
+
+Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Abrogato dal
+n. II cpv. 1 dell’O del 29 gen. 2014, con effetto dal 30 gen. 2014 sino al 12 ago. 2015
+(RU 2014 433 2609 4695).
+
+Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
+
+946.231.143.6
+Allegato 4c64
 (art. 6b)
 
 Diamanti
@@ -3415,40 +3116,20 @@ Designazione
 
 Diamanti, anche lavorati, ma non montati né incastonati
 
-63
-
-56
+64
 
 Introdotto dal n. II cpv. 3 dell’O del 4 lug. 2012 (RU 2012 3869). Nuovo testo
 giusta il n. II cpv. 2 dell’O del 29 gen. 2014, in vigore dal 30 gen. 2014 sino al
 12 ago. 2015 (RU 2014 433 2609 4695).
 
-Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
-
-946.231.143.6
-
-Allegato 564
-(art. 10 cpv. 1, 18 cpv. 1 e 2, 19 lett. b)
-
-Persone fisiche interessate dalle sanzioni finanziarie e
-dal divieto di ingresso e di transito nonché imprese e
-organizzazioni interessate dalle sanzioni finanziarie
-
-64
-
-Non pubblicato nella RU (vedi RU 2013 255 e 955). È possibile ordinare il contenuto
-degli all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
-consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
-
-57
+55
 
 946.231.143.6
 
 Commercio con l’estero
 
-Allegato 665
-(art. 10 cpv. 1, 18 cpv. 1 e 3, 19 lett. b)
+Allegato 565
+(art. 10 cpv. 1, 18 cpv. 1 e 2, 19 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie e
 dal divieto di ingresso e di transito nonché imprese e
@@ -3456,33 +3137,46 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 65
 
-58
+56
 
-Non pubblicato nella RU (vedi RU 2013 255 955 2155 3285 5499, 2014 3055 3365 e
-4697). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (RU 2013 255 e 955). È possibile ordinare il contenuto degli all.
+presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli
+al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
+economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti della Repubblica Islamica dell’Iran. O
 
 946.231.143.6
 
-Allegato 766
+Allegato 666
+(art. 10 cpv. 1, 18 cpv. 1 e 3, 19 lett. b)
+
+Persone fisiche interessate dalle sanzioni finanziarie e
+dal divieto di ingresso e di transito nonché imprese e
+organizzazioni interessate dalle sanzioni finanziarie
+
+66
+
+Non pubblicato nella RU (RU 2013 255 955 2155 3285 5499, 2014 3055 3365 4697,
+2015 1369). È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della
+SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+
+57
+
+946.231.143.6
+
+Commercio con l’estero
+
+Allegato 767
 (art. 10 cpv. 1 e 19 lett. b)
 
 Persone fisiche interessate dalle sanzioni finanziarie
 
-66
+67
 
-Non pubblicato nella RU (vedi RU 2013 255). È possibile ordinare il contenuto dell’all.
-presso il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
-Embarghi
+58
 
-59
-
-946.231.143.6
-
-60
-
-Commercio con l’estero
+Non pubblicato nella RU (RU 2013 255). È possibile ordinare il contenuto dell’all. presso
+il settore Sanzioni della SECO, 3003 Berna oppure consultarlo al seguente indirizzo
+Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
