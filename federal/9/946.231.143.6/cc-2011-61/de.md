@@ -4,8 +4,8 @@ sr: "946.231.143.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/61"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2014-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20141217/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20141217-de-pdf-a.pdf"
+version: "2015-05-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/61/20150512/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-61-20150512-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Islamischen Republik Iran
 
 946.231.143.6
 
-vom 19. Januar 2011 (Stand am 17. Dezember 2014)
+vom 19. Januar 2011 (Stand am 12. Mai 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -390,8 +390,8 @@ sätzen 1 und 2 ausgenommen sind Lebensmittel, Gesundheitsleistungen und medizin
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
 12. Aug. 2015 (AS 2014 433 2609 4695).
 Eingefügt durch Ziff. I der V vom 4. Juli 2012 (AS 2012 3869). Fassung gemäss Ziff. I
-der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum 12. Aug. 2015
-(AS 2014 433 2609 4695).
+der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum 12. Aug. 2015 (AS 2014
+433 2609 4695).
 Eingefügt durch Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
@@ -618,7 +618,7 @@ Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis 
 SR 946.202
 SR 514.51
 Fassung gemäss Ziff. I der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
-12. Dez. 2014 (AS 2014 433 2609 4695).
+12. Aug. 2015 (AS 2014 433 2609 4695).
 
 9
 
@@ -829,24 +829,22 @@ Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen un
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach
 dieser Verordnung oder nach der Verordnung vom 14. Februar 200732 über Massnahmen gegenüber der Islamischen Republik Iran verhindert oder beeinträchtigt
 wurden:
-
+a.
 31
 
 32
 
 12
 
+iranische Personen oder Organisationen;
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [AS 2007 403, 2008 1821 4101, 2010 2879 3569]
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
-a.
-
 946.231.143.6
-
-iranische Personen oder Organisationen;
 
 b.33 natürliche Personen, Unternehmen und Organisationen nach den Anhängen
 5, 6 und 7;
@@ -884,20 +882,6 @@ EmbG bestraft.35
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-33
-34
-35
-
-Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
-Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
-Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
-
-13
-
-946.231.143.6
-
-Aussenhandel
-
 8. Abschnitt: Veröffentlichung und Inkrafttreten36
 Art. 21a37
 
@@ -905,7 +889,27 @@ Veröffentlichung
 
 Die Inhalte der Anhänge 5–7 werden in der Amtlichen Sammlung des Bundesrechts
 (AS) und der Systematischen Sammlung des Bundesrechts (SR) nicht veröffentlicht.
+
+33
+34
+35
+36
+37
+
+Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
+Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
+Fassung gemäss Ziff. I der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012 (AS 2012 3869).
+Fassung gemäss Ziff. I 15 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+Eingefügt durch Ziff. I 15 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
+der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
+
+13
+
+946.231.143.6
 Art. 22
+
+Aussenhandel
 
 Aufhebung bisherigen Rechts
 
@@ -916,16 +920,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 20. Januar 2011 in Kraft.
 
-36
-37
 38
 
 14
 
-Fassung gemäss Ziff. I 15 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
-Eingefügt durch Ziff. I 15 der V vom 19. Dez. 2012 über die Änd. der Veröffentlichung
-der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [AS 2007 403, 2008 1821 4101, 2010 2879 3569]
 
 946.231.143.6
@@ -2251,53 +2249,35 @@ Anhang 3
 (Art. 5 Abs. 2, 3 und 4)
 
 Güter, die zur internen Repression verwendet werden können
-1
-
-Bomben und Granaten, die nicht von Anhang 1 KMV43 und nicht von
+1 Bomben und Granaten, die nicht von Anhang 1 KMV43 und nicht von
 Anhang 3 GKV44 erfasst werden.
-
-2
-
-Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
+2 Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte
 Fahrzeuge, wie folgt:
-2.1
-mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
-konstruiert oder geändert für die Bekämpfung von Ausschreitungen
-und Unruhen;
-2.2
-Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von
-Stromstössen zur Abwehr von Angreifern;
-2.3
-Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung
-von Barrikaden;
-2.4
-Fahrzeuge, besonders konstruiert für den Transport oder die Überstellung von Strafgefangenen und/oder inhaftierten Personen;
-2.5
-Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung
-mobiler Absperrungen;
-2.6
-Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge,
-besonders konstruiert für die Bekämpfung von Ausschreitungen und
-Unruhen.
-
-3
-
-Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV
-und nicht von Anhang 3 GKV erfasst werden, wie folgt:
-3.1
-Geräte und Ausrüstung, besonders konstruiert zum Auslösen von
-Explosionen durch elektrische oder nichtelektrische Mittel, einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
-Ausgenommen sind Geräte und Ausrüstung, die in industriellen
-Produkten zur Anwendung kommen, zum Beispiel Anzünder für
-Airbags.
-3.2
-Andere Explosivstoffe und dazugehörige Stoffe wie folgt:
+2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders
+konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
+2.2 Fahrzeuge, besonders konstruiert oder geändert für die Abgabe von Stromstössen zur Abwehr von Angreifern;
+2.3 Fahrzeuge, besonders konstruiert oder geändert für die Beseitigung von Barrikaden;
+2.4 Fahrzeuge, besonders konstruiert für den Transport oder die Überstellung
+von Strafgefangenen und/oder inhaftierten Personen;
+2.5 Fahrzeuge und Anhänger, besonders konstruiert für die Errichtung mobiler
+Absperrungen;
+2.6 Bestandteile der in den Ziffern 2.1–2.5 aufgeführten Fahrzeuge, besonders
+konstruiert für die Bekämpfung von Ausschreitungen und Unruhen.
+3 Explosivstoffe und dazugehörige Ausrüstung, die nicht von Anhang 1 KMV und
+nicht von Anhang 3 GKV erfasst werden, wie folgt:
+3.1 Geräte und Ausrüstung, besonders konstruiert zum Auslösen von Explosionen durch elektrische oder nichtelektrische Mittel, einschliesslich Zündvorrichtungen, Sprengkapseln, Zündern, Zündverstärkern, Sprengschnüren, sowie besonders konstruierte Bestandteile hierfür.
+Ausgenommen sind Geräte und Ausrüstung, die in industriellen Produkten
+zur Anwendung kommen, zum Beispiel Anzünder für Airbags.
+3.2 Andere Explosivstoffe und dazugehörige Stoffe wie folgt:
 a) Amatol;
 b) Nitrocellulose (mit mehr als 12,5 % Stickstoff)
 c) Nitroglykol;
 d) Pentaerythrittetranitrat (PETN);
 e) Pikrylchlorid;
-
+f) 2,4,6-Trinitrotoluol (TNT).
+4 Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst noch
+besonders konstruiert ist für den Sport oder als Arbeitsschutz,
+wie folgt:
 43
 44
 
@@ -2309,114 +2289,56 @@ www.seco.admin.ch (> Themen > Aussenwirtschaft > Exportkontrollen > Industriepro
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
-f)
-
 946.231.143.6
 
-2,4,6-Trinitrotoluol (TNT).
-
-4
-
-Schutzausrüstung, die weder von Nummer ML 13 Anhang 3 GKV erfasst
-noch besonders konstruiert ist für den Sport oder als Arbeitsschutz,
-wie folgt:
-4.1
-Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
-4.2
-Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme, Schutzschilde und ballistische Schutzschilde.
-
-5
-
-Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten,
-für das Training im Gebrauch von Feuerwaffen, und besonders
+4.1 Körperpanzer mit ballistischem Schutz und/oder Stichschutz;
+4.2 Helme mit ballistischem Schutz und/oder Splitterschutz, Schutzhelme,
+Schutzschilde und ballistische Schutzschilde.
+5 Andere Simulatoren als die von Nummer ML 14 Anhang 3 GKV erfassten, für
+das Training im Gebrauch von Feuerwaffen, und besonders
 entwickelte Software hierfür.
-
-6
-
-Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren
-als die von den Anhängen 3 und 5 GKV erfassten.
-
-7
-
-Bandstacheldraht.
-
-8
-
-Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von
-mehr als 10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-
-9
-
-Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
-9.1
-Galgen und Fallbeile;
-9.2
-elektrische Stühle;
-9.3
-hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus
-Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch
-Verabreichung von tödlichen Gasen oder Substanzen;
-9.4
-automatische Injektionssysteme, konstruiert zur Hinrichtung von
-Menschen durch Verabreichung einer letalen chemischen Substanz;
-
-10
-
-Elektroschock-Gürtel, konstruiert, um durch Abgabe von Elektroschocks mit
-einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang
-auszuüben.
-
-11
-
-Güter, konstruiert zur Fesselung von Menschen, wie folgt:
-11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die
-für behinderte Personen konstruiert sind.
-11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder
-Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand
-vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
-zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
-um körperliche Schmerzen oder Leiden zu verursachen.
-11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter
-Daumenschellen.
-
-12
-
-Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
-Elektroschock-Schilden, Elektroschockern (Paralyser) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und
-die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
-
+6 Andere Nachtsicht- und Wärmebildausrüstung sowie Bildverstärkerröhren als die
+von den Anhängen 3 und 5 GKV erfassten.
+7 Bandstacheldraht.
+8 Militärmesser, Kampfmesser und Bajonette mit einer Klingenlänge von mehr als
+10 cm, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+9 Güter, die für die Hinrichtung von Menschen konstruiert sind, wie folgt:
+9.1 Galgen und Fallbeile;
+9.2 elektrische Stühle;
+9.3 hermetisch verschliessbare Kammern, zum Beispiel hergestellt aus Stahl oder Glas, konstruiert zur Hinrichtung von Menschen durch Verabreichung
+von tödlichen Gasen oder Substanzen;
+9.4 automatische Injektionssysteme, konstruiert zur Hinrichtung von Menschen
+durch Verabreichung einer letalen chemischen Substanz;
+10 Elektroschock-Gürtel, konstruiert, um durch Abgabe von Elektroschocks mit
+einer Leerlaufspannung von mehr als 10 000 Volt auf Menschen Zwang auszuüben.
+11 Güter, konstruiert zur Fesselung von Menschen, wie folgt:
+11.1 Zwangsstühle und Fesselungsbretter. Nicht erfasst sind Stühle, die für behinderte Personen konstruiert sind.
+11.2 Fusseisen, Mehrpersonen-Fesseln, Fesseln und Einzelschellen oder Fesselarmbänder. Nicht erfasst sind Handschellen, deren Gesamtlänge einschliesslich Kette, gemessen im geschlossenen Zustand vom Aussenrand einer
+Schelle zum Aussenrand der anderen Schelle, zwischen 150 und 280 mm beträgt und die nicht verändert wurden, um körperliche Schmerzen oder Leiden zu verursachen.
+11.3 Daumenschellen und Daumenschrauben, einschliesslich gezackter Daumenschellen.
+12 Tragbare Elektroschockgeräte, einschliesslich Elektroschock-Schlagstöcken,
+Elektroschock-Schilden, Elektroschockern (Paralyser) und ElektroschockPfeilwaffen, die eine Leerlaufspannung von mehr als 10 000 Volt haben und die
+nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum
+persönlichen Schutz mitgeführt werden.
+13 Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
+Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
+wie folgt:
 41
 
 946.231.143.6
 
 Aussenhandel
 
-Nicht erfasst sind einzelne Elektroschockgeräte, wenn diese zum
-persönlichen Schutz mitgeführt werden.
-13
-
-Substanzen zur Bekämpfung von Ausschreitungen und Unruhen oder zum
-Selbstschutz sowie dazugehörige tragbare Ausbringungsausrüstung,
-wie folgt:
-13.1 Tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen
-oder zum Selbstschutz durch Verabreichung oder Verbreitung einer
-handlungsunfähig machenden chemischen Substanz, die nicht von
-Ziffer 1 des Anhangs 5 GKV erfasst werden.
-Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische
-Substanz, wenn diese zum persönlichen Schutz mitgeführt werden;
+13.1 Tragbare Geräte zur Bekämpfung von Ausschreitungen und Unruhen oder
+zum Selbstschutz durch Verabreichung oder Verbreitung einer handlungsunfähig machenden chemischen Substanz, die nicht von Ziffer 1 des Anhangs 5 GKV erfasst werden.
+Nicht erfasst sind einzelne tragbare Geräte mit oder ohne chemische Substanz, wenn diese zum persönlichen Schutz mitgeführt werden;
 13.2 Pelargonsäurevanillylamid (Nonivamid, PAVA)
 (CAS-Nr. 2444-46-4);
 13.3 Oleoresin Capsicum (OC) (CAS-Nr. 8023-77-6).
-
-14
-
-Ausrüstung, besonders konstruiert für die Herstellung der in dieser Liste
-aufgeführten Güter.
-
-15
-
-Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der
-in dieser Liste aufgeführten Güter.
+14 Ausrüstung, besonders konstruiert für die Herstellung der in dieser Liste aufgeführten Güter.
+15 Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der in
+dieser Liste aufgeführten Güter.
 
 42
 
@@ -2447,6 +2369,11 @@ Software, die allgemein zugänglich ist.
 A. Liste der Ausrüstungen
 
 45
+46
+
+47
+
+48
 
 –
 
@@ -2473,18 +2400,27 @@ Ausrüstung für die Ferneinbringung von Computerviren
 
 Sprechererkennungs- und Sprecherverarbeitungsausrüstung
 
+–
+
+IMSI46, MSISDN47, IMEI48 und TMSI49 Abhör- und Überwachungsausrüstung
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
+IMSI: International Mobile Subscriber Identity. Eindeutiger Identifizierungscode für
+jedes Mobilfunkgerät, der fest in der SIM-Karte integriert ist und die Identifizierung der
+SIM-Karte über GSM- und UMTS-Netze ermöglicht.
+MSISDN: Mobile Subscriber Integrated Services Digital Network Number. Nummer zur
+eindeutigen Identifizierung eines GSM- oder UMTS-Netzteilnehmers. Dies ist die Telefonnummer, die der SIM-Karte eines Mobiltelefons zugeordnet ist und daher – genauso
+wie eine IMSI – die Identifizierung eines Mobilfunkteilnehmers ermöglicht, aber auch der
+Anrufvermittlung an den Teilnehmer dient.
+IMEI: International Mobile Equipment Identity. In der Regel eindeutige Nummer zur
+Identifizierung von GSM-, WCDMA- und IDEN- Mobiltelefonen sowie einiger
+Satellitentelefone. Die Nummer ist zumeist im Batteriefach des Telefons aufgedruckt. Die
 
 43
 
 946.231.143.6
 
 Aussenhandel
-
-–
-
-IMSI46, MSISDN47, IMEI48 und TMSI49 Abhör- und Überwachungsausrüstung
 
 –
 
@@ -2522,11 +2458,10 @@ oben in Buchstabe A beschriebenen Ausrüstung
 C. Technologie für die Entwicklung, Herstellung oder Verwendung der
 oben in Buchstabe A beschriebenen Ausrüstung
 Ausrüstung, Technologie und Software, die unter diese Kategorien fällt, ist nur
-insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Be46
-
-47
-
-48
+insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Beschreibung für «Systeme für das Abhören und die Überwachung des Internets, des
+Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
+Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
+von Gesprächsinhalten oder Netzdaten.
 
 49
 50
@@ -2542,16 +2477,6 @@ insoweit Gegenstand des vorliegenden Anhangs, als sie von der allgemeinen Be46
 
 44
 
-IMSI: International Mobile Subscriber Identity. Eindeutiger Identifizierungscode für
-jedes Mobilfunkgerät, der fest in der SIM-Karte integriert ist und die Identifizierung der
-SIM-Karte über GSM- und UMTS-Netze ermöglicht.
-MSISDN: Mobile Subscriber Integrated Services Digital Network Number. Nummer zur
-eindeutigen Identifizierung eines GSM- oder UMTS-Netzteilnehmers. Dies ist die Telefonnummer, die der SIM-Karte eines Mobiltelefons zugeordnet ist und daher – genauso
-wie eine IMSI – die Identifizierung eines Mobilfunkteilnehmers ermöglicht, aber auch der
-Anrufvermittlung an den Teilnehmer dient.
-IMEI: International Mobile Equipment Identity. In der Regel eindeutige Nummer zur
-Identifizierung von GSM-, WCDMA- und IDEN- Mobiltelefonen sowie einiger
-Satellitentelefone. Die Nummer ist zumeist im Batteriefach des Telefons aufgedruckt. Die
 Überwachung (Abhören) kann mit Hilfe der IMEI-Nummer sowie der IMSI und
 MSISDN erfolgen.
 TMSI: Temporary Mobile Subscriber Identity. Kennung, die in der Regel zwischen dem
@@ -2567,20 +2492,9 @@ DHCP: Dynamic Host Configuration Protocol
 SMTP: Simple Mail Transfer Protocol
 GTP: GPRS Tunneling Protocol
 
+946.231.143.6
+
 Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
-schreibung für «Systeme für das Abhören und die Überwachung des Internets, des
-Telefonverkehrs und der Satellitenkommunikation» erfasst wird.
-Für die Zwecke dieses Anhangs bezeichnet «Überwachung» die Erfassung, Extrahierung, Entschlüsselung, Aufzeichnung, Verarbeitung, Analyse und Archivierung
-von Gesprächsinhalten oder Netzdaten.
-
-45
-
-946.231.143.6
-
-Aussenhandel
 
 Anhang 460
 (Art. 6 Abs. 1 und 2)
@@ -2589,174 +2503,147 @@ Güter, Technologie und Software der Öl-, Gas- und
 petrochemischen Industrie
 A. Exploration und Förderung von Erdöl und Erdgas
 1.A Ausrüstung
-1
-
-Geophysikalische Prospektionsausrüstung, -fahrzeuge, -wasserfahrzeuge und
--flugzeuge, besonders konstruiert oder angepasst für die Erhebung von
-Daten für die Erdöl- und Erdgasexploration, sowie besonders konstruierte
-Bestandteile hierfür.
-
-2
-
-Sensoren, besonders konstruiert zur Durchführung von Arbeiten in Erdgasund Erdölbohrlöchern, einschliesslich Sensoren für Messungen während des
-Bohrvorgangs, sowie zugehörige Ausrüstung, besonders konstruiert zur
-Erhebung und Speicherung der von diesen Sensoren übermittelten Daten.
-
-3
-
-Bohrausrüstung, ausgelegt für Gesteinsbohrungen speziell zur Exploration
-oder zur Förderung von Erdöl, Erdgas und anderen natürlich vorkommenden
-Kohlenwasserstoffen.
-
-4
-
-Bohrköpfe, Gestänge, Schwerstangen, Zentrierungsvorrichtungen und
+1 Geophysikalische Prospektionsausrüstung, -fahrzeuge, -wasserfahrzeuge und flugzeuge, besonders konstruiert oder angepasst für die Erhebung von Daten für
+die Erdöl- und Erdgasexploration, sowie besonders konstruierte Bestandteile
+hierfür.
+2 Sensoren, besonders konstruiert zur Durchführung von Arbeiten in Erdgas- und
+Erdölbohrlöchern, einschliesslich Sensoren für Messungen während des Bohrvorgangs, sowie zugehörige Ausrüstung, besonders konstruiert zur Erhebung und
+Speicherung der von diesen Sensoren übermittelten Daten.
+3 Bohrausrüstung, ausgelegt für Gesteinsbohrungen speziell zur Exploration oder
+zur Förderung von Erdöl, Erdgas und anderen natürlich vorkommenden Kohlenwasserstoffen.
+4 Bohrköpfe, Gestänge, Schwerstangen, Zentrierungsvorrichtungen und
 andere Ausrüstung, besonders konstruiert zur Verwendung in und mit
 Bohrausrüstung für Erdöl- und Erdgasbohrlöcher.
-
-5
-
-Ventilaufbauten, «Blowout-Preventer» und «Eruptionskreuze» und besonders konstruierte Bestandteile hierfür, die den «API- und ISO-Spezifikationen» für den Einsatz in Erdöl- und Erdgasbohrlöchern entsprechen.
+5 Ventilaufbauten, «Blowout-Preventer» und «Eruptionskreuze» und besonders
+konstruierte Bestandteile hierfür, die den «API- und ISO-Spezifikationen» für
+den Einsatz in Erdöl- und Erdgasbohrlöchern entsprechen.
 Technische Anmerkungen:
-a) Ein «Blowout-Preventer» ist ein Gerät, das in der Regel während der
-Bohrungen in Bodennähe eingesetzt wird (bzw. bei Unterwasserbohrungen auf dem Meeresboden), um das unkontrollierte Ausströmen
-von Erdöl und/oder Erdgas aus dem Bohrloch zu verhindern.
-b) Ein «Eruptionskreuz» ist ein Gerät, das in der Regel eingesetzt wird,
-um den Ausfluss der Flüssigkeiten aus dem Bohrloch nach dessen Fertigstellung und nach dem Beginn der Erdöl- und/oder Erdgasförderung
-zu kontrollieren.
-c) Für die Zwecke dieser Nummer bezieht sich «API- und ISOSpezifikationen» auf die Spezifikationen 6A, 16A, 17D und 11IW des
-American Petroleum Institute und/oder die ISO-Normen 10423 und
-13533 für Blowout-Preventer, Bohrlochkopf- und EruptionskreuzAusrüstung zur Verwendung in Erdöl- und/oder Erdgasbohrlöchern.
-
+a) Ein «Blowout-Preventer» ist ein Gerät, das in der Regel während der Bohrungen in Bodennähe eingesetzt wird (bzw. bei Unterwasserbohrungen auf dem
+Meeresboden), um das unkontrollierte Ausströmen von Erdöl und/oder Erdgas
+aus dem Bohrloch zu verhindern.
+b) Ein «Eruptionskreuz» ist ein Gerät, das in der Regel eingesetzt wird, um den
+Ausfluss der Flüssigkeiten aus dem Bohrloch nach dessen Fertigstellung und
+nach dem Beginn der Erdöl- und/oder Erdgasförderung zu kontrollieren.
+c) Für die Zwecke dieser Nummer bezieht sich «API- und ISO-Spezifikationen»
+auf die Spezifikationen 6A, 16A, 17D und 11IW des American Petroleum Institute und/oder die ISO-Normen 10423 und 13533 für Blowout-Preventer,
+Bohrlochkopf- und Eruptionskreuz-Ausrüstung zur Verwendung in Erdölund/oder Erdgasbohrlöchern.
+6 Bohr- und Förderinseln für Erdöl und Erdgas.
 60
-
-46
 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
+
+45
+
+946.231.143.6
+
+Aussenhandel
+
+7 Wasserfahrzeuge und Schuten mit eingebauter Bohr- und/oder Rohölverarbeitungsausrüstung zur Verwendung bei der Förderung von Erdöl, Erdgas und
+anderen natürlich vorkommenden brennbaren Stoffen.
+8 Flüssigkeits-/Gasabscheider nach der API-Spezifikation 12J, besonders konstruiert zur Verarbeitung des aus einem Bohrloch geförderten Erdöls oder Erdgases
+durch Abscheiden von Wasser und Gas aus dem flüssigen Rohöl.
+9 Gaskompressoren mit einem Auslegungsdruck von 40 bar (PN 40 und/oder ANSI
+300) oder mehr und einer Saugkapazität grösser/gleich 300 000 Nm3/h für die
+Erstverarbeitung und Beförderung von Erdgas, mit Ausnahme von Gaskompressoren für Erdgastankstellen (Tankstellen für komprimiertes Erdgas/CNG), sowie
+besonders konstruierte Bestandteile hierfür.
+10 Steuerungsausrüstung für die Unterwasserproduktion und deren Bestandteile, die
+den «API- und ISO-Spezifikationen» für die Verwendung in Erdöl- und Erdgasbohrlöchern entsprechen.
+Technische Anmerkung: Für die Zwecke dieser Nummer bezieht sich «API- und
+ISO-Spezifikationen» auf die Spezifikation 17 F des American Petroleum Institute und/oder die ISO-Norm 13268 für Steuersysteme für die UnterwasserProduktion.
+11 Pumpen, in der Regel Hochleistungs- und Hochdruckpumpen (mit einer Förderleistung von mehr als 0,3 m3/min und/oder mit einem Druck von
+mehr als 40 bar), besonders konstruiert zum Einpumpen von Bohrschlämmen
+und/oder Zement in Erdöl- und Erdgasbohrlöcher.
+1.B Prüf- und Inspektionsgeräte
+1 Ausrüstung, besonders konstruiert zur Probenentnahme, Prüfung und Analyse der
+Eigenschaften von Bohrschlämmen, Bohrlochzementen und anderen speziell zur
+Verwendung in Erdöl- und Erdgasbohrlöchern ausgelegten und/oder formulierten
+Materialien.
+2 Ausrüstung, besonders konstruiert zur Probeentnahme, Prüfung und Analyse der
+Eigenschaften von Gesteinsproben, Flüssigkeits- und Gasproben und anderen
+Materialien, die einem Erdöl- und/oder Erdgasbohrloch während oder nach der
+Bohrung oder den damit verbundenen Erstverarbeitungsanlagen entnommen
+werden.
+3 Ausrüstung, besonders konstruiert zur Erhebung und Auswertung von Daten über
+die physikalischen und mechanischen Bedingungen eines Erdöl- und/oder Erdgasbohrlochs und zur Bestimmung der Eigenschaften der Gesteins- und Lagerstättenformation.
+1.C Materialien
+1 Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders
+formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der
+Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie zur Schmierung und Kühlung der Bohrausrüstung im Bohrloch.
+
+46
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
-6
-
-Bohr- und Förderinseln für Erdöl und Erdgas.
-
-7
-
-Wasserfahrzeuge und Schuten mit eingebauter Bohr- und/oder Rohölverarbeitungsausrüstung zur Verwendung bei der Förderung von Erdöl, Erdgas
-und anderen natürlich vorkommenden brennbaren Stoffen.
-
-8
-
-Flüssigkeits-/Gasabscheider nach der API-Spezifikation 12J, besonders
-konstruiert zur Verarbeitung des aus einem Bohrloch geförderten Erdöls
-oder Erdgases durch Abscheiden von Wasser und Gas aus dem flüssigen
+2 Zemente und andere Werkstoffe nach «API- und ISO-Spezifikationen» zur
+Verwendung in Erdöl- und Erdgasbohrlöchern.
+Technische Anmerkung: Für die Zwecke dieser Nummer bezieht sich «API- und
+ISO-Spezifikationen» auf die Spezifikation 10A des American Petroleum Institute oder die ISO-Norm 10426 für Zemente und Materialien für die Zementation
+von Erdöl- und Erdgasbohrlöchern.
+3 Korrosionshemmer, Mittel zur Emulsionsbehandlung, Entschäumer und andere
+Chemikalien, besonders formuliert zur Verwendung bei Ölbohrungen und bei der
+Erstverarbeitung von aus einem Erdöl- und/oder Erdgasbohrloch gefördertem
 Rohöl.
+1.D Software
+1 «Software», besonders entwickelt zur Erfassung und Auswertung von Daten aus
+seismischen, elektromagnetischen, magnetischen oder schwerkraftbezogenen Untersuchungen zur Feststellung der Prospektivität in Bezug auf Erdöl- oder Erdgasvorkommen.
+2 «Software», besonders entwickelt zur Speicherung, Analyse und Auswertung von
+Daten aus Bohrung und Förderung zum Zwecke der Bewertung der physischen
+Merkmale und des Verhaltens von Erdöl- und Erdgasvorkommen.
+3 «Software», besonders entwickelt zur «Verwendung» in Rohölförderungs- und verarbeitungsanlagen oder in bestimmten Untereinheiten solcher Anlagen.
+1.E Technologie
+1 Für die «Entwicklung», «Herstellung» und «Verwendung» der von den Nummern 1.A.01 bis 1.A.11 erfassten Ausrüstung «unverzichtbare» «Technologie».
 
-9
-
-Gaskompressoren mit einem Auslegungsdruck von 40 bar (PN 40 und/oder
-ANSI 300) oder mehr und einer Saugkapazität grösser/gleich 300 000 Nm3/h
-für die Erstverarbeitung und Beförderung von Erdgas, mit Ausnahme von
-Gaskompressoren für Erdgastankstellen (Tankstellen für komprimiertes
-Erdgas/CNG), sowie besonders konstruierte Bestandteile hierfür.
-
-10
-
-Steuerungsausrüstung für die Unterwasserproduktion und deren Bestandteile, die den «API- und ISO-Spezifikationen» für die Verwendung in Erdölund Erdgasbohrlöchern entsprechen.
-Technische Anmerkung: Für die Zwecke dieser Nummer bezieht sich «APIund ISO-Spezifikationen» auf die Spezifikation 17 F des American Petroleum Institute und/oder die ISO-Norm 13268 für Steuersysteme für die
-Unterwasser-Produktion.
-
-11
-
-Pumpen, in der Regel Hochleistungs- und Hochdruckpumpen (mit einer
-Förderleistung von mehr als 0,3 m3/min und/oder mit einem Druck von
-mehr als 40 bar), besonders konstruiert zum Einpumpen von Bohrschlämmen und/oder Zement in Erdöl- und Erdgasbohrlöcher.
-
-1.B Prüf- und Inspektionsgeräte
-1
-
-Ausrüstung, besonders konstruiert zur Probenentnahme, Prüfung und Analyse der Eigenschaften von Bohrschlämmen, Bohrlochzementen und anderen
-speziell zur Verwendung in Erdöl- und Erdgasbohrlöchern ausgelegten
-und/oder formulierten Materialien.
-
-2
-
-Ausrüstung, besonders konstruiert zur Probeentnahme, Prüfung und Analyse
-der Eigenschaften von Gesteinsproben, Flüssigkeits- und Gasproben und
-anderen Materialien, die einem Erdöl- und/oder Erdgasbohrloch während
-oder nach der Bohrung oder den damit verbundenen Erstverarbeitungsanlagen entnommen werden.
-
-3
-
-Ausrüstung, besonders konstruiert zur Erhebung und Auswertung von Daten
-über die physikalischen und mechanischen Bedingungen eines Erdölund/oder Erdgasbohrlochs und zur Bestimmung der Eigenschaften der
-Gesteins- und Lagerstättenformation.
-
-1.C Materialien
-1
-
-Bohrschlamm, Additive für Bohrschlamm und deren Komponenten, besonders formuliert zur Stabilisierung von Erdöl- und Erdgasbohrlöchern während der Bohrung, zur Beförderung von Bohrklein zur Erdoberfläche sowie
+B. Raffination von Erdöl und Verflüssigung von Erdgas
+2.A Ausrüstung
+1 Wärmetauscher wie folgt und besonders konstruierte Bestandteile hierfür:
+a) Plattenwärmetauscher mit einem Verhältnis Oberfläche zu Volumen grösser
+als 500 m2/m3 , besonders konstruiert zur Vorkühlung von
+Erdgas;
+b) Spiralwärmetauscher, besonders konstruiert zur Verflüssigung oder Unterkühlung von Erdgas.
+2 Kryopumpen zur Beförderung von Medien bei einer Temperatur unter –120 °C
+mit einer Förderkapazität von 500 m3/h sowie besonders konstruierte Bestandteile hierfür.
+3 Coldbox» und «Coldbox»-Ausrüstung, nicht erfasst von Unternummer 2.A.1.
+Technische Anmerkung: «Coldbox»-Ausrüstung bezieht sich auf eine für Erdgasverflüssigungsanlagen besonders ausgelegte Konstruktion, die in der Prozessphase der Verflüssigung verwendet wird. Die «Coldbox» besteht aus Wärmetauschern, Rohrleitungen, sonstigen Instrumenten und thermischen Isolatoren. Die
 47
 
 946.231.143.6
 
 Aussenhandel
 
-zur Schmierung und Kühlung der Bohrausrüstung im Bohrloch.
-2
-
-Zemente und andere Werkstoffe nach «API- und ISO-Spezifikationen» zur
-Verwendung in Erdöl- und Erdgasbohrlöchern.
-Technische Anmerkung: Für die Zwecke dieser Nummer bezieht sich «APIund ISO-Spezifikationen» auf die Spezifikation 10A des American Petroleum Institute oder die ISO-Norm 10426 für Zemente und Materialien für
-die Zementation von Erdöl- und Erdgasbohrlöchern.
-
-3
-
-Korrosionshemmer, Mittel zur Emulsionsbehandlung, Entschäumer und
-andere Chemikalien, besonders formuliert zur Verwendung bei Ölbohrungen
-und bei der Erstverarbeitung von aus einem Erdöl- und/oder Erdgasbohrloch
-gefördertem Rohöl.
-
-1.D Software
-1
-
-«Software», besonders entwickelt zur Erfassung und Auswertung von Daten
-aus seismischen, elektromagnetischen, magnetischen oder schwerkraftbezogenen Untersuchungen zur Feststellung der Prospektivität in Bezug auf
-Erdöl- oder Erdgasvorkommen.
-
-2
-
-«Software», besonders entwickelt zur Speicherung, Analyse und Auswertung von Daten aus Bohrung und Förderung zum Zwecke der Bewertung der
-physischen Merkmale und des Verhaltens von Erdöl- und Erdgasvorkommen.
-
-3
-
-«Software», besonders entwickelt zur «Verwendung» in Rohölförderungsund -verarbeitungsanlagen oder in bestimmten Untereinheiten solcher Anlagen.
-
-1.E Technologie
-1
-
-Für die «Entwicklung», «Herstellung» und «Verwendung» der von den
-Nummern 1.A.01 bis 1.A.11 erfassten Ausrüstung «unverzichtbare» «Technologie».
-
-B. Raffination von Erdöl und Verflüssigung von Erdgas
-2.A Ausrüstung
-1
-
-Wärmetauscher wie folgt und besonders konstruierte Bestandteile hierfür:
-a) Plattenwärmetauscher mit einem Verhältnis Oberfläche zu Volumen
-grösser als 500 m2/m3 , besonders konstruiert zur Vorkühlung von
-Erdgas;
-b) Spiralwärmetauscher, besonders konstruiert zur Verflüssigung oder
-Unterkühlung von Erdgas.
-
-2
-
-Kryopumpen zur Beförderung von Medien bei einer Temperatur unter
-–120 °C mit einer Förderkapazität von 500 m3/h sowie besonders konstruierte Bestandteile hierfür.
+Temperatur innerhalb der «Coldbox» liegt unter –120 °C (Voraussetzung für die
+Kondensation von Erdgas). Funktion der «Coldbox» ist die thermische Isolierung
+der oben beschriebenen Ausrüstung.
+4 Ausrüstungen für Verschiffungsterminals für verflüssigte Gase mit einer Temperatur unter –120 °C und besonders konstruierte Bestandteile hierfür
+5 Flexible und starre Leitungen mit einem Durchmesser grösser als 50 mm für die
+Beförderung von Medien mit einer Temperatur unter –120 °C.
+6 Besonders für den Transport von verflüssigtem Erdgas konstruierte Seeschiffe.
+7 Elektrostatische Entsalzungsanlagen, besonders konstruiert zur Entfernung von
+Verunreinigungen wie Salz, Feststoffen und Wasser aus Rohöl, sowie besonders
+konstruierte Bestandteile hierfür.
+8 Sämtliche Crackanlagen, einschliesslich Hydrocrackanlagen, und Kokereien,
+besonders konstruiert zur Umwandlung von Vakuumgasölen oder Vakuumrückständen, sowie besonders konstruierte Bestandteile hierfür.
+9 Wasserstoffbehandler, besonders konstruiert zur Entschwefelung von Benzin,
+Dieselschnitten und Kerosin, sowie besonders konstruierte Bestandteile hierfür.
+10 Katalytische Reformer, besonders konstruiert zur Umwandlung von entschwefeltem Benzin in hochoktaniges Benzin, sowie besonders konstruierte Bestandteile hierfür.
+11 Raffinerien zur C5-C6-Isomerisierung und Raffinerien zur Alkylierung von
+leichten Olefinen zwecks Verbesserung des Oktanindex von Kohlenwasserstoffschnitten.
+12 Pumpen, besonders konstruiert zur Beförderung von Rohöl und Kraftstoffen mit
+einer Förderleistung von 50 m3/h oder mehr sowie besonders konstruierte Bestandteile hierfür.
+13 Rohrleitungen mit einem Aussendurchmesser von 0,2 m oder mehr aus einem der
+folgenden Materialien:
+a) Edelstahl mit einem Chromgehalt von 23 Gew.-% oder mehr;
+b) Edelstahl und Nickellegierungen mit einem «PREN»-Wert («PittingResistance-Equivalent Number») über 33.
+Technische Anmerkung: Der «PREN»-Wert («Pitting Resistance Equivalent
+Number») ist ein Messwert für die Widerstandsfähigkeit von Edelstählen und Nickellegierungen gegen Lochfrass und Spaltkorrosion. Die Widerstandsfähigkeit
+von Edelstählen und Nickellegierungen hängt hauptsächlich von deren Zusammensetzung (in erster Linie Chrom, Molybdän und Stickstoff) ab. Die Formel zur
+Berechnung des PREN-Werts lautet:
+PRE = Cr + 3,3 % Mo + 30 % N
+14 «Molche» und besonders konstruierte Bestandteile hierfür.
+Technische Anmerkung: «Molche» werden typischerweise zur internen Reinigung oder Inspektion von Rohrleitungen (Korrosionszustand oder Rissbildung)
+eingesetzt, wobei sie vom Flüssigkeitsstrom fortbewegt werden.
 
 48
 
@@ -2764,146 +2651,72 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
-3
-
-«Coldbox» und «Coldbox»-Ausrüstung, nicht erfasst von Unternummer
-2.A.1.
-Technische Anmerkung: «Coldbox»-Ausrüstung bezieht sich auf eine für
-Erdgasverflüssigungsanlagen besonders ausgelegte Konstruktion, die in der
-Prozessphase der Verflüssigung verwendet wird. Die «Coldbox» besteht aus
-Wärmetauschern, Rohrleitungen, sonstigen Instrumenten und thermischen
-Isolatoren. Die Temperatur innerhalb der «Coldbox» liegt unter –120 °C
-(Voraussetzung für die Kondensation von Erdgas). Funktion der «Coldbox»
-ist die thermische Isolierung der oben beschriebenen Ausrüstung.
-
-4
-
-Ausrüstungen für Verschiffungsterminals für verflüssigte Gase mit einer
-Temperatur unter –120 °C und besonders konstruierte Bestandteile hierfür
-
-5
-
-Flexible und starre Leitungen mit einem Durchmesser grösser als 50 mm für
-die Beförderung von Medien mit einer Temperatur unter –120 °C.
-
-6
-
-Besonders für den Transport von verflüssigtem Erdgas konstruierte Seeschiffe.
-
-7
-
-Elektrostatische Entsalzungsanlagen, besonders konstruiert zur Entfernung
-von Verunreinigungen wie Salz, Feststoffen und Wasser aus Rohöl, sowie
-besonders konstruierte Bestandteile hierfür.
-
-8
-
-Sämtliche Crackanlagen, einschliesslich Hydrocrackanlagen, und Kokereien,
-besonders konstruiert zur Umwandlung von Vakuumgasölen oder Vakuumrückständen, sowie besonders konstruierte Bestandteile hierfür.
-
-9
-
-Wasserstoffbehandler, besonders konstruiert zur Entschwefelung von Benzin, Dieselschnitten und Kerosin, sowie besonders konstruierte Bestandteile
-hierfür.
-
-10
-
-Katalytische Reformer, besonders konstruiert zur Umwandlung von entschwefeltem Benzin in hochoktaniges Benzin, sowie besonders konstruierte
-Bestandteile hierfür.
-
-11
-
-Raffinerien zur C5-C6-Isomerisierung und Raffinerien zur Alkylierung von
-leichten Olefinen zwecks Verbesserung des Oktanindex von Kohlenwasserstoffschnitten.
-
-12
-
-Pumpen, besonders konstruiert zur Beförderung von Rohöl und Kraftstoffen
-mit einer Förderleistung von 50 m3/h oder mehr sowie besonders konstruierte Bestandteile hierfür.
-
-13
-
-Rohrleitungen mit einem Aussendurchmesser von 0,2 m oder mehr aus
-einem der folgenden Materialien:
-a) Edelstahl mit einem Chromgehalt von 23 Gew.-% oder mehr;
-b) Edelstahl und Nickellegierungen mit einem «PREN»-Wert («PittingResistance-Equivalent Number») über 33.
-Technische Anmerkung: Der «PREN»-Wert («Pitting Resistance Equivalent
-Number») ist ein Messwert für die Widerstandsfähigkeit von Edelstählen
-und Nickellegierungen gegen Lochfrass und Spaltkorrosion. Die Widerstandsfähigkeit von Edelstählen und Nickellegierungen hängt hauptsächlich
+15 Molchstart- und Molchempfangsvorrichtungen zum Einbringen bzw. Entnehmen
+von Molchen.
+16 Lagerbehälter für Rohöl und Kraftststoffe mit einem Fassungsvermögen von
+mehr als 1000 m3 (1 000 000 Liter) wie folgt sowie besonders konstruierte Bestandteile hierfür:
+a) Festdachtanks;
+b) Schwimmdachtanks.
+17 Flexible Unterwasser-Rohrleitungen mit einem Durchmesser grösser als
+50 mm, besonders konstruiert zur Beförderung von Kohlenwasserstoffen und Injektionsflüssigkeiten, Wasser oder Gas.
+18 Flexible Hochdruck-Rohrleitungen für Über- und Unterwasseranwendungen.
+19 Isomerisierungsausrüstung, besonders konstruiert zur Herstellung von hochoktanigem Benzin unter Zufuhr leichter Kohlenwasserstoffe, sowie besonders
+konstruierte Bestandteile hierfür.
+2.B Prüf- und Inspektionsgeräte
+1 Geräte, besonders konstruiert zur Prüfung und Analyse der Qualität (Eigenschaften) von Rohöl und Kraftstoffen.
+2 Schnittstellen-Kontrollsysteme, besonders konstruiert zur Kontrolle und Optimierung der Entsalzung.
+2.C Materialien
+1 Diethylenglykol (CAS 111-46-6), Triethylenglykol (CAS 112-27-6).
+2 N-Methylpyrrolidon (CAS 872-50-4), Sulfolan (CAS 126-33-0).
+3 Zeolithe, natürlichen oder synthetischen Ursprungs, besonders ausgelegt zum
+flüssigen katalytischen Cracken oder zur Reinigung und/oder Dehydratisierung
+von Gasen einschliesslich Erdgasen.
+4 Katalysatoren zum Cracken und Umwandeln von Kohlenwasserstoffen wie folgt:
+a) Einzelmetalle (Platin-Gruppe) auf Trägern aus Aluminiumoxid oder Zeolith,
+besonders ausgelegt zum katalytischen Reformieren;
+b) Metallgemische (Platin in Kombination mit anderen Edelmetallen) auf Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen
+Reformieren;
+c) Kobalt/Molybdän- und Nickel/Molybdän-Katalysatoren auf Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Entschwefeln;
+d) Palladium-, Nickel-, Chrom- oder Wolfram-Katalysatoren auf Trägern
+aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Hydrocracking.
+5 Benzinzusätze, besonders formuliert zur Erhöhung der Oktanzahl von Benzin.
+Anmerkung: Diese Nummer umfasst auch Ethyl-Tert-Butylether (ETBE) (CAS.
+637-92-3) und Methyl-Tert-Butylether (MTBE) (CAS 1634- 04-4).
 49
 
 946.231.143.6
 
 Aussenhandel
 
-von deren Zusammensetzung (in erster Linie Chrom, Molybdän und Stickstoff) ab. Die Formel zur Berechnung des PREN-Werts lautet:
-PRE = Cr + 3,3 % Mo + 30 % N
-14
+2.D Software
+1 «Software», besonders entwickelt zur «Verwendung» in Erdgasverflüssigungsanlagen oder bestimmten Untereinheiten solcher Anlagen.
+2 «Software», besonders entwickelt zur «Entwicklung», «Herstellung» oder «Verwendung» von Erdölraffinerien (einschliesslich deren Untereinheiten).
+2.E Technologie
+1 «Technologie» zur Aufbereitung und Reinigung von Roh-Erdgas (Dehydratisierung, Gasaufbereitung, Beseitigung von Verunreinigungen).
+2 «Technologie» zur Verflüssigung von Erdgas, einschliesslich der zur «Entwicklung», «Herstellung» oder «Verwendung» von Ergasverflüssigungsanlagen
+unverzichtbaren «Technologie».
+3 «Technologie» zur Verschiffung von verflüssigtem Erdgas.
+4 «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
+zum Transport von flüssigem Erdgas besonders konstruierten Seeschiffen «unverzichtbar» ist.
+5 Technologie zur Lagerung von Rohöl und Kraftstoffen.
+6 «Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung» von
+Raffinerien «unverzichtbar» ist, wie etwa
+6.1 «Technologie» zur Umwandlung leichter Olefine in Benzin.
+6.2 Technologie zum katalytischen Reformieren und zur Isomerisierung.
+6.3 Technologie zum katalytischen und thermischen Cracken.
 
-«Molche» und besonders konstruierte Bestandteile hierfür.
-Technische Anmerkung: «Molche» werden typischerweise zur internen
-Reinigung oder Inspektion von Rohrleitungen (Korrosionszustand oder
-Rissbildung) eingesetzt, wobei sie vom Flüssigkeitsstrom fortbewegt werden.
-
-15
-
-Molchstart- und Molchempfangsvorrichtungen zum Einbringen bzw. Entnehmen von Molchen.
-
-16
-
-Lagerbehälter für Rohöl und Kraftststoffe mit einem Fassungsvermögen von
-mehr als 1000 m3 (1 000 000 Liter) wie folgt sowie besonders konstruierte
-Bestandteile hierfür:
-a) Festdachtanks;
-b) Schwimmdachtanks.
-
-17
-
-Flexible Unterwasser-Rohrleitungen mit einem Durchmesser grösser als
-50 mm, besonders konstruiert zur Beförderung von Kohlenwasserstoffen und
-Injektionsflüssigkeiten, Wasser oder Gas.
-
-18
-
-Flexible Hochdruck-Rohrleitungen für Über- und Unterwasseranwendungen.
-
-19
-
-Isomerisierungsausrüstung, besonders konstruiert zur Herstellung von hochoktanigem Benzin unter Zufuhr leichter Kohlenwasserstoffe, sowie besonders konstruierte Bestandteile hierfür.
-
-2.B Prüf- und Inspektionsgeräte
-1
-
-Geräte, besonders konstruiert zur Prüfung und Analyse der Qualität (Eigenschaften) von Rohöl und Kraftstoffen.
-
-2
-
-Schnittstellen-Kontrollsysteme, besonders konstruiert zur Kontrolle und
-Optimierung der Entsalzung.
-
-2.C Materialien
-1
-
-Diethylenglykol (CAS 111-46-6), Triethylenglykol (CAS 112-27-6).
-
-2
-
-N-Methylpyrrolidon (CAS 872-50-4), Sulfolan (CAS 126-33-0).
-
-3
-
-Zeolithe, natürlichen oder synthetischen Ursprungs, besonders ausgelegt
-zum flüssigen katalytischen Cracken oder zur Reinigung und/oder Dehydratisierung von Gasen einschliesslich Erdgasen.
-
-4
-
-Katalysatoren zum Cracken und Umwandeln von Kohlenwasserstoffen wie
-folgt:
-a) Einzelmetalle (Platin-Gruppe) auf Trägern aus Aluminiumoxid oder
-Zeolith, besonders ausgelegt zum katalytischen Reformieren;
-b) Metallgemische (Platin in Kombination mit anderen Edelmetallen) auf
-Trägern aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum
-katalytischen Reformieren;
+C. Petrochemische Industrie
+3.A Ausrüstung
+1 Reaktoren:
+a) besonders konstruiert zur Herstellung von Phosgen (CAS 506-77-4) und besonders konstruierte Bauteile hierfür,
+b) für die Phosgenierung, besonders konstruiert zur Herstellung von HDI, TDI
+und MDI und besonders konstruierte Bauteile hierfür, mit Ausnahme von Sekundärreaktoren,
+c) besonders konstruiert zur Niedrigdruck-Polymerisierung (bis zu 40 bar) von
+Ethylen und Propylen und besonders konstruierte Bauteile hierfür,
+d) besonders konstruiert zum thermischen Cracken von EDC (Ethylebdichlorid)
+und besonders konstruierte Bauteile hierfür, mit Ausnahme von Sekundärreaktoren,
+e) besonders konstruiert zur Chlorinierung und Oxychlorinierung bei der Produktion von Vinylchlorid und besonders konstruierte Bauteile hierfür, mit
+Ausnahme von Sekundärreaktoren;
 
 50
 
@@ -2911,159 +2724,36 @@ Massnahmen gegenüber der Islamischen Republik Iran. V
 
 946.231.143.6
 
-c) Kobalt/Molybdän- und Nickel/Molybdän-Katalysatoren auf Trägern
-aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Entschwefeln;
-d) Palladium-, Nickel-, Chrom- oder Wolfram-Katalysatoren auf Trägern
-aus Aluminiumoxid oder Zeolith, besonders ausgelegt zum katalytischen Hydrocracking.
-5
-
-Benzinzusätze, besonders formuliert zur Erhöhung der Oktanzahl von Benzin.
-Anmerkung: Diese Nummer umfasst auch Ethyl-Tert-Butylether (ETBE)
-(CAS. 637-92-3) und Methyl-Tert-Butylether (MTBE) (CAS 1634- 04-4).
-
-2.D Software
-1
-
-«Software», besonders entwickelt zur «Verwendung» in Erdgasverflüssigungsanlagen oder bestimmten Untereinheiten solcher Anlagen.
-
-2
-
-«Software», besonders entwickelt zur «Entwicklung», «Herstellung» oder
-«Verwendung» von Erdölraffinerien (einschliesslich deren Untereinheiten).
-
-2.E Technologie
-1
-
-«Technologie» zur Aufbereitung und Reinigung von Roh-Erdgas (Dehydratisierung, Gasaufbereitung, Beseitigung von Verunreinigungen).
-
-2
-
-«Technologie» zur Verflüssigung von Erdgas, einschliesslich der zur «Entwicklung», «Herstellung» oder «Verwendung» von Ergasverflüssigungsanlagen unverzichtbaren «Technologie».
-
-3
-
-«Technologie» zur Verschiffung von verflüssigtem Erdgas.
-
-4
-
-«Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung»
-von zum Transport von flüssigem Erdgas besonders konstruierten Seeschiffen «unverzichtbar» ist.
-
-5
-
-Technologie zur Lagerung von Rohöl und Kraftstoffen.
-
-6
-
-«Technologie», die zur «Entwicklung», «Herstellung» oder «Verwendung»
-von Raffinerien «unverzichtbar» ist, wie etwa
-6.1
-«Technologie» zur Umwandlung leichter Olefine in Benzin.
-6.2
-Technologie zum katalytischen Reformieren und zur Isomerisierung.
-6.3
-Technologie zum katalytischen und thermischen Cracken.
-
-C. Petrochemische Industrie
-3.A Ausrüstung
-1
-
-Reaktoren:
-a) besonders konstruiert zur Herstellung von Phosgen (CAS 506-77-4) und
-besonders konstruierte Bauteile hierfür,
-
-51
-
-946.231.143.6
-
-Aussenhandel
-
-b) für die Phosgenierung, besonders konstruiert zur Herstellung von HDI,
-TDI und MDI und besonders konstruierte Bauteile hierfür, mit Ausnahme
-von Sekundärreaktoren,
-c) besonders konstruiert zur Niedrigdruck-Polymerisierung (bis zu 40 bar)
-von Ethylen und Propylen und besonders konstruierte Bauteile hierfür,
-d) besonders konstruiert zum thermischen Cracken von EDC (Ethylebdichlorid) und besonders konstruierte Bauteile hierfür, mit Ausnahme von
-Sekundärreaktoren,
-e) besonders konstruiert zur Chlorinierung und Oxychlorinierung bei der
-Produktion von Vinylchlorid und besonders konstruierte Bauteile hierfür,
-mit Ausnahme von Sekundärreaktoren;
-2
-
-Dünnfilmverdampfer und Fallfilmverdampfer bestehend aus gegen heisse
-konzentrierte Essigsäure resistenten Materialien und besonders hierfür
+2 Dünnfilmverdampfer und Fallfilmverdampfer bestehend aus gegen heisse konzentrierte Essigsäure resistenten Materialien und besonders hierfür konstruierte
+Bauteile, und die hierfür entwickelte einschlägige Software;
+3 Anlagen zur Zersetzung von Salzsäure durch Elekrolyse und besonders hierfür
 konstruierte Bauteile, und die hierfür entwickelte einschlägige Software;
-
-3
-
-Anlagen zur Zersetzung von Salzsäure durch Elekrolyse und besonders
-hierfür konstruierte Bauteile, und die hierfür entwickelte einschlägige Software;
-
-4
-
-Kolonnen mit einem Durchmesser von mehr als 5000 mm und besonders
-konstruierte Bauteile hierfür;
-
-5
-
-Kugelhähne und Kegelhähne mit Keramikkugeln oder –kegeln, mit einem
-Nenndurchmesser von 10 mm oder mehr, und besonders kontruierte Bauteile
-hierfür;
-
-6
-
-Zentrifugal- und/oder Kolbenkompressoren mit einer Nutzleistung von mehr
-al 2 mW nach API-Spezifikation 610.
-
+4 Kolonnen mit einem Durchmesser von mehr als 5000 mm und besonders konstruierte Bauteile hierfür;
+5 Kugelhähne und Kegelhähne mit Keramikkugeln oder –kegeln, mit einem Nenndurchmesser von 10 mm oder mehr, und besonders kontruierte Bauteile hierfür;
+6 Zentrifugal- und/oder Kolbenkompressoren mit einer Nutzleistung von mehr al 2
+mW nach API-Spezifikation 610.
 3.B Prüf- und Inspektionsgeräte
 3.C Material
-1
-
-Katalysatoren für Prozesse zur Herstellung von Trinitrotoluol und
+1 Katalysatoren für Prozesse zur Herstellung von Trinitrotoluol und
 Ammoniumnitrat und andere chemische und petrochemische Prozesse zur
 Sprengstoffherstellung, und die hierfür entwickelte einschlägige Software;
-
-2
-
-Katalysatoren zur Herstellung von Monomern wie Ethylen und Propylen
-(Dampfcrackanlange und/oder Gas für petrochemische Anlagen), und die
-hierfür entwickelte einschlägige Software.
-
+2 Katalysatoren zur Herstellung von Monomern wie Ethylen und Propylen
+(Dampfcrackanlange und/oder Gas für petrochemische Anlagen), und die hierfür
+entwickelte einschlägige Software.
 3.D Software
-1
-
-Software, besonders entwickelt zur Entwicklung, Herstellung oder Verwendung von in 3.A genannter Ausrüstung;
-
-2
-
-Software, besonders entwickelt zur Verwendung in Methanolanlagen.
-
+1 Software, besonders entwickelt zur Entwicklung, Herstellung oder Verwendung
+von in 3.A genannter Ausrüstung;
+2 Software, besonders entwickelt zur Verwendung in Methanolanlagen.
 3.E Technologie
-1
+1 Technologie zur Entwicklung, Herstellung oder Verwendung von GTL(Gas-toLiquid)- oder GTP(Gas-to-petrochemicals)-Prozessen oder für GTL- oder GTPAnlagen;
+2 Technologie zur Entwicklung, Herstellung oder «Verwendung» von Ausrüstung
+zur Herstellung von Ammoniak- und Methanolanlagen «unverzichtbar» ist;
+3 Technologie zur Herstellung von MEG (Monoethylenglykol), EO (Ethylenoxid)/EG (Ethylenglykol).
+Anmerkung: Technologie bedeutet spezifisches technisches Wissen, das für die
+«Entwicklung», «Herstellung» oder «Verwendung» von Gütern nötig ist. Das
+technische Wissen wird in der Form von «technischen Unterlagen» oder «technischer Unterstützung» verkörpert.
 
-52
-
-Technologie zur Entwicklung, Herstellung oder Verwendung von GTL(Gasto-Liquid)- oder GTP(Gas-to-petrochemicals)-Prozessen oder für GTL- oder
-
-Massnahmen gegenüber der Islamischen Republik Iran. V
-
-946.231.143.6
-
-GTP-Anlagen;
-2
-
-Technologie zur Entwicklung, Herstellung oder «Verwendung» von Ausrüstung zur Herstellung von Ammoniak- und Methanolanlagen «unverzichtbar»
-ist;
-
-3
-
-Technologie zur Herstellung von MEG (Monoethylenglykol), EO (Ethylenoxid)/EG (Ethylenglykol).
-Anmerkung: Technologie bedeutet spezifisches technisches Wissen, das für
-die «Entwicklung», «Herstellung» oder «Verwendung» von Gütern nötig ist.
-Das technische Wissen wird in der Form von «technischen Unterlagen» oder
-«technischer Unterstützung» verkörpert.
-
-53
+51
 
 946.231.143.6
 
@@ -3110,7 +2800,7 @@ Bituminöse Mischungen auf der Grundlage von Naturasphalt oderNaturbitumen, Bitu
 
 61
 
-54
+52
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012, in Kraft seit 6. Juli 2012
 (AS 2012 3869).
@@ -3126,7 +2816,7 @@ Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Aufgehob
 durch Ziff. II Abs. 1 der V vom 29. Jan. 2014, mit Wirkung vom 30. Jan. 2014 bis zum
 12. Aug. 2015 (AS 2014 433 2609 4695).
 
-55
+53
 
 946.231.143.6
 
@@ -3146,7 +2836,7 @@ Diamanten, auch bearbeitet, jedoch weder montiert noch gefasst
 
 63
 
-56
+54
 
 Eingefügt durch Ziff. II Abs. 3 der V vom 4. Juli 2012 (AS 2012 3869). Fassung
 gemäss Ziff. II Abs. 2 der V vom 29. Jan. 2014, in Kraft vom 30. Jan. 2014 bis zum
@@ -3166,10 +2856,12 @@ Finanzsanktionen richten
 
 64
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 955). Der Inhalt des Anhangs kann
-beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (AS 2013 255 955). Der Inhalt des Anhangs kann beim
+SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
+werden.
 
-57
+55
 
 946.231.143.6
 
@@ -3185,12 +2877,10 @@ Finanzsanktionen richten
 
 65
 
-58
+56
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 955 2155 3285 5499, 2014 3055 3365
-4697). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
-3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft
-> Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (AS 2013 255 955 2155 3285 5499, 2014 3055 3365 4697,
+2015 1369). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 Massnahmen gegenüber der Islamischen Republik Iran. V
 
@@ -3203,15 +2893,15 @@ richten
 
 66
 
-In der AS nicht veröffentlicht (siehe AS 2013 255). Der Inhalt des Anhangs kann beim
-SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
+In der AS nicht veröffentlicht (AS 2013 255). Der Inhalt des Anhangs kann beim SECO,
+Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter
 www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen
 werden.
 
-59
+57
 
 946.231.143.6
 
-60
+58
 
 Aussenhandel
