@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "101.000"
 title: "Verfassung für den Eidgenössischen Stand Appenzell I. Rh."
 lang: "de"
-version: "2015-04-26"
-source: "https://www.lexfind.ch/tolv/4224/de"
+version: "2015-05-12"
+source: "https://www.lexfind.ch/tolv/4234/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1209"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 1
 
 101.000
@@ -57,7 +57,7 @@ ist, dem Kanton zu.
 3 Abgeändert durch LdsgB vom 24. April 1966 (Abs. 3) und LdsgB vom 28. April 2013 (Abs. 3).
 4 Eingefügt (Abs. 3) durch LdsgB vom 30. April 2000.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -110,7 +110,7 @@ Abs. 6) und LdsgB vom 29. April 1979 (Art. 7ter Abs. 1). Revision durch LdsgB vo
 Abs. 1 bzw. neu Art. 7 keine Änderung; Abs. 2 aufgehoben, neue Fassung Art. 7bis Abs. 3–8; neue
 Art. Nr. Art. 7ter Abs. 1-6 keine Änderung.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 3
 
 101.000
@@ -160,7 +160,7 @@ Grossen Rates geregelt werden.
 
 1 siehe Fussnote zu Art. 7.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -214,7 +214,7 @@ Abgeändert (Abs. 1 und 2) durch LdsgB vom 27. April 2014.
 3 Aufgehoben (Abs. 1) und abgeändert (Abs. 2) durch LdsgB vom 30. April 1995 (Inkrafttreten:
 1. Januar 1997).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 5
 
 101.000
@@ -259,7 +259,7 @@ Appenzell ist der Hauptort des Kantons und als solcher Sitz der Kantonsbehörden
 2 Abgeändert durch LdsgB vom 27. April 2003 und 25. April 2004 (Abs. 1).
 3 Abgeändert durch LdsgB vom 25. April 1993.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -305,7 +305,7 @@ Rechte im Kanton gestützt auf Art. 16 KV in Verbindung mit den Art. 8 Abs. 3 un
 2 Ergänzt durch LdsgB vom 28. April 1946. Abgeändert (Abs. 2) durch LdsgB vom 24. April 1994 und
 LdsgB vom 27. April 2003 (Abs. 1 und 3).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 7
 
 101.000
@@ -354,7 +354,7 @@ LdsgB vom 30. April 1995 (Inkrafttreten gemäss Art. 2 Abs. 3 Üb.).
 3 Neue Fassung durch LdsgB vom 27. April 2003.
 4 Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -406,7 +406,7 @@ LdsgB vom 1. Mai 2011.
 (Inkrafttreten: 30. April 1995).
 3 Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 9
 
 101.000
@@ -462,7 +462,7 @@ vorgesehenen Fällen.
 LdsgB vom 29. April 2007. Abgeändert (Abs. 3) durch LdsgB vom 28. April 2013.
 4 Abgeändert durch LdsgB vom 24. April 1949. Ergänzt durch LdsgB vom 24. April 1892. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -529,7 +529,7 @@ und 7 - 10) durch LdsgB vom 27. April 2003. Neue Fassung (Abs. 9) durch LdsgB vo
 2006 (Inkrafttreten: 1. Januar 2007). Abgeändert durch LdsgB vom 29. April 2007. Abgeändert
 (Abs. 3) durch LdsgB vom 25. April 2010 (Inkrafttreten: 1. Januar 2011).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 11
 
 101.000
@@ -581,7 +581,7 @@ Zur gültigen Beschlussfassung ist die Anwesenheit von vier Mitgliedern erforder
 
 1 Abgeändert (Abs. 1) durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -641,7 +641,7 @@ mit Abs. 7 durch LdsgB vom 30. April 1995. Abgeändert (Abs. 1) durch LdsgB vom 
 Abgeändert (Abs. 3) durch LdsgB vom 24. April 2005. Eingefügt (Abs. 8) durch LdsgB vom 29. April
 2007. Abgeändert (Abs. 2, 3 und 7) durch LdsgB vom 29. April 2012.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 13
 
 101.000
@@ -674,12 +674,14 @@ Richterliche Behörden
 Art. 383
 In jedem Bezirk besteht je ein Vermittleramt. Die Bezirksgemeinde wählt für eine
 Amtsdauer von zwei Jahren einen Vermittler und einen Stellvertreter. Nicht wählbar
-sind die Mitglieder der Standeskommission, der Gerichte, sowie berufsmässige Par1 Ergänzt durch LdsgB vom 30. April 1972. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
+sind die Mitglieder der Standeskommission, der Gerichte, sowie berufsmässige Par-
+
+1 Ergänzt durch LdsgB vom 30. April 1972. Neue Fassung durch LdsgB vom 24. April 1994 (Inkrafttreten: 30. April 1995). Abgeändert (Abs. 2) durch LdsgB vom 27. April 2003.
 2 Aufgehoben durch LdsgB vom 30. April 1995 (Ziff. 1; Inkrafttreten: 1. Januar 1997) und 29. April
 2001 (Ziff. 2). Abgeändert durch LdsgB vom 27. April 2003.
 3 Ergänzt durch LdsgB vom 24. April 1949.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -736,7 +738,7 @@ können den Gerichten nicht angehören.
 5 Ergänzt durch LdsgB vom 29. April 1949. Neue Fassung (Abs. 2) durch LdsgB vom 24. April 1994
 (Inkrafttreten: 30. April 1995).
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 15
 
 101.000
@@ -787,7 +789,7 @@ als vollberechtigte und in allen Rechten und Pflichten stehende Kirchgenossen an
 Aufgehoben (Abs. 4, zweiter Teilsatz) durch LdsgB vom 27. April 2003. Abgeändert (Abs. 3) durch
 LdsgB vom 29. April 2007. Abgeändert (Abs. 6) durch LdsgB vom 27. April 2008.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -835,33 +837,21 @@ gelten als aufgehoben, sofern sie am 1. Juli 1992 nicht darin enthalten waren.
 
 1 Abgeändert durch LdsgB vom 27. April 2003 und 25. April 2004.
 2 Abgeändert durch LdsgB vom 25. April 1982.
-3 Abgeändert (Abs. 3) durch LdsgB vom 25. April 1993. Aufgehoben (Abs. 2 und 4) durch LdsgB vom
-27. April 2003.
+3 Abgeändert (Abs. 3) durch LdsgB vom 25. April 1993. Abgeändert durch LdsgB vom 27. April 2003.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 17
 
 101.000
 
 Art. 21
-1
-
-Die ersten Neuwahlen nach Art. 22 Abs. 1 und 2 werden 2015 vorgenommen. Für
-die Neuwahl 2011 sowie für die Ergänzungswahlen bis 2015 gilt ein Anspruch auf
-Wahl eines Mitgliedes pro 300 Bezirkseinwohner und auf ein weiteres Mitglied,
-wenn die restlichen Bezirkseinwohner mehr als 150 ausmachen; massgebend ist
-das Ergebnis der eidgenössischen Volkszählung 2000.
-2
-
-Die Standeskommission hebt Art. 2 der Übergangsbestimmungen nach Vollzug
-von Abs. 1 auf.
 Art. 32
 
-1 Angefügt durch LdsgB vom 1. Mai 2011.
+1 Angefügt durch LdsgB vom 1. Mai 2011. Nach Vollzug aufgehoben durch StKB vom 12. Mai 2015.
 2 Angefügt durch LdsgB vom 29. April 2012. Nach Vollzug aufgehoben durch StKB vom 18. August
 2014.
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 
 101.000
 
@@ -910,7 +900,7 @@ III 854, 1153);
 27. April 2003 (Art. 11 Abs. 2 und formelle Bereinigung), Gewährleistungsbeschlüsse vom 10. März
 2004 (Art. 11) (BBI 2004 1393) und 14. März 2005 (Bereinigung) (BBl 2005 2355);
 
-Gesetzessammlung Appenzell I. Rh. – April 2015
+Gesetzessammlung Appenzell I. Rh. – Mai 2015
 19
 
 101.000
@@ -925,6 +915,6 @@ Gesetzessammlung Appenzell I. Rh. – April 2015
 25. April 2010 (Art. 30 Abs. 3), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
 01. Mai 2011 (Art. 22 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617);
 29. April 2012 (Art. 33 und Üb.), Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2619);
-28. April 2013 (Art. 1, 27 und 29);
-27. April 2014 (Art. 7ter). Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035);
-26. April 2015 (Art. 16 Abs. 2),
+28. April 2013 (Art. 1, 27 und 29), Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301);
+27. April 2014 (Art. 7ter), Gewährleistungsbeschluss vom 11. März 2015 (BBl 2015 3035);
+26. April 2015 (Art. 16 Abs. 2), Gewährleistungsbeschluss vom 3. März 2016 (BBl 2016 2301)
