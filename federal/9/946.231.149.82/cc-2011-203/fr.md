@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2015-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150325-fr-pdf-a.pdf"
+version: "2015-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150513/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150513-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 25 mars 2015)
+du 30 mars 2011 (Etat le 13 mai 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -507,10 +507,10 @@ sanctions financières
 
 14
 
-Non publiée au RO (RO 2013 255 957 2707 3203 2014 2475). Le texte de l’annexe peut
-être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
-sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
-Sanctions/Embargos.
+Non publiée au RO (RO 2013 255 957 2707 3203, 2014 2475, 2015 1533). Le texte de
+l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
+Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
+extérieure > Sanctions/Embargos.
 
 9
 
@@ -544,10 +544,10 @@ transit
 
 16
 
-Non publiée au RO (RO 2013 255 957 2707 3203 2014 2475). Le texte de l’annexe peut
-être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté
-sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
-Sanctions/Embargos.
+Non publiée au RO (RO 2013 255 957 2707 3203, 2014 2475, 2015 1533). Le texte de
+l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003
+Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
+extérieure > Sanctions/Embargos.
 
 11
 
