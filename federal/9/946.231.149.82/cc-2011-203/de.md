@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2015-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150325/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150325-de-pdf-a.pdf"
+version: "2015-05-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20150513/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20150513-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 25. März 2015)
+vom 30. März 2011 (Stand am 13. Mai 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -213,8 +213,7 @@ Personen aus Libyen direkt oder indirekt verhindert oder beeinträchtigt wurde:
 5
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
-angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 
 Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
 (AS 2011 4857).
@@ -506,9 +505,9 @@ gegen die sich die Finanzsanktionen richten
 
 14
 
-In der AS nicht veröffentlicht (AS 2013 255 957 2707 3203, 2014 2475). Der Inhalt des
-Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
-werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (AS 2013 255 957 2707 3203, 2014 2475, 2015 1533). Der
+Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern
+bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 9
 
@@ -542,9 +541,9 @@ Durchreiseverbot richtet
 
 16
 
-In der AS nicht veröffentlicht (AS 2013 255 957 2707 3203, 2014 2475). Der Inhalt des
-Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt
-werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+In der AS nicht veröffentlicht (AS 2013 255 957 2707 3203, 2014 2475, 2015 1533). Der
+Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern
+bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 11
 
