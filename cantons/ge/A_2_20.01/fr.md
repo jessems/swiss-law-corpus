@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2015-05-06"
-source: "https://www.lexfind.ch/tolv/179767/fr"
+version: "2015-05-15"
+source: "https://www.lexfind.ch/tolv/179768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -267,7 +267,7 @@ ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dos
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 6.
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 10 (30).
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
 Art. 27 Calcul de la durée
@@ -278,7 +278,7 @@ Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
-3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 6.
+3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 10 (30).
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 
@@ -377,6 +377,7 @@ Entrée en vigueur
 01.04.2015
 01.04.2015
 29.04.2015
+15.05.2015
 
 29.08.2012
 01.01.2013
@@ -395,6 +396,7 @@ Entrée en vigueur
 08.04.2015
 08.04.2015
 06.05.2015
+15.05.2015
 
 Modifications :
 1. n. : 7/k
@@ -430,3 +432,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 27. n.t. : 3/e
 28. a. : 4/h
 29. n. : 5/o
+30. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
