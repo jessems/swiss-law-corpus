@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/170250/fr"
+version: "2015-05-15"
+source: "https://www.lexfind.ch/tolv/170251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -198,7 +198,7 @@ Art. 46B(23) Obligation de renseigner
 renseignements utiles permettant d'identifier le propriétaire et d'éviter les risques d'accidents lors des manipulations et des traitements.
 3 Le détenteur doit, si nécessaire, faciliter l'enlèvement des cadavres ou des sous-produits d'origine animale.
 Art. 47(23) Enlèvement
-1 L'enlèvement des cadavres d'animaux et des sous-produits d'origine animale est assuré par le centre intercommunal des déchets carnés. Celui-ci est géré par l'association des
+1 L'enlèvement des cadavres d'animaux et des sous-produits d'origine animale est assuré par le centre intercommunal des déchets carnés. Celui-ci est géré par l'Association des
 communes genevoises.
 2 Le transport d'animaux ayant servi à l'expérimentation doit obligatoirement être effectué par un véhicule du centre intercommunal des déchets carnés, dans des récipients mis à
 disposition par ce dernier.
