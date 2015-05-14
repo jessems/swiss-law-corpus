@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150501-it-pdf-a.pdf"
+version: "2015-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° maggio 2015)
+del 26 ottobre 2011 (Stato 15 maggio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -9364,8 +9364,8 @@ Sperma di toro (dosi/unità di applicazione)
 64
 
 Aggiornato dal n. I dell’O del 23 mag. 2012 (RU 2012 3437), dal n. II cpv. 3 dell’O del
-23 ott. 2013 (RU 2013 3931), dai n. I delle O dell’UFAG del 9 gen. 2014 (RU 2014 199),
-del 27 gen. 2014 (RU 2014 389), del 13 feb. 2014 (RU 2014 503) e del 2 ott. 2014, in vigore dal 1° nov. 2014 (RU 2014 3189).
+23 ott. 2013 (RU 2013 3931), e dal n. I dell’O dell’UFAG e del 27 apr. 2015, in vigore
+dal 15 mag. 2015 (RU 2015 1209).
 con effetto dal 1° lug. 2012
 
 O sulle importazioni agricole
@@ -9707,32 +9707,21 @@ Patate, patate da semina comprese e prodotti a base
 di patate, di cui:
 Patate, patate da semina comprese
 Aumento temporaneo del contingente doganale
-per il 2014: 1° febbraio
-Aumento temporaneo del contingente doganale
-per il 2014: 15 febbraio
-Aumento temporaneo del contingente doganale
-per il 2014: 1° marzo
-Aumento temporaneo del contingente doganale
-per il 2014: 1° novembre
+per il 2015: 15 maggio
 Prodotti a base di patate
 
 14.1
 14.1.1
-14.1.2
-14.1.3
-14.1.4
 14.2
 
-Volume del contingente doganale
+Volume del
+contingente doganale
 (tonnellate)
 [1]
 
 22 250
 18 250
-15 000
 2 000
-12 000
-1 500
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle

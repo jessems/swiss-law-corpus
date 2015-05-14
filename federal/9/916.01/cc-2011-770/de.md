@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150501-de-pdf-a.pdf"
+version: "2015-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150515-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Mai 2015)
+vom 26. Oktober 2011 (Stand am 15. Mai 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -9012,9 +9012,8 @@ Umfang des Zollkontingents (Stück)
 36
 
 Bereinigt gemäss Ziff. I der V vom 23. Mai 2012 (AS 2012 3437), Ziff. II 3 der V vom
-23. Okt. 2013 (AS 2013 3931), Ziff. I der V des BLW vom 9. Jan. 2014 (AS 2014 199),
-vom 27. Jan. 2014 (AS 2014 389), vom 13. Febr. 2014, in Kraft seit 1.März 2014
-(AS 2014 503) und vom 2. Okt. 2014, in Kraft seit 1. Nov. 2014 (AS 2014 3189).
+23. Okt. 2013 (AS 2013 3931) und Ziff. I der V des BLW und vom 27. April 2015, in
+Kraft seit 15. Mai 2015 (AS 2015 1209).
 gültig ab 1. Juli 2012
 
 61
@@ -9236,20 +9235,21 @@ Landwirtschaftliche Produktion
 5. Marktordnung Eier und Eiprodukte
 Nummer des
 Zollkontingents
+[1]
 
 Erzeugnis
+[1]
 
 Umfang des Zollkontingents
 (Tonnen brutto)
 [1]
 
-[1]
-
-[1]
-
 09
 09.1
 09.1.1
+
+33 735
+
 09.2
 
 Vogeleier in der Schale, davon
@@ -9263,19 +9263,18 @@ Verarbeitungseier für die Nahrungsmittelindustrie
 Eiprodukte getrocknet
 
 977
-[2]
 
 11
 
 Eiprodukte andere
 
 6866
-[2]
 
-33 735
 16 428
 1 000
 17 307
+[2]
+[2]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
 Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
@@ -9289,15 +9288,16 @@ Zollkontingents
 
 Erzeugnis
 
-13
-
-Schnittblumen
-
 Umfang des
 Zollkontingents
 (Tonnen)
 
+13
+
+Schnittblumen
+
 4590
+
 [1]
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
@@ -9308,66 +9308,38 @@ Nummer des
 Zollkontingents
 [1]
 
-14
-14.1
-14.1.1
-14.1.2
-14.1.3
-
-64
-
 Erzeugnis
 [1]
+
+14
 
 Kartoffeln, inklusive Saatkartoffeln,
 sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
 Vorübergehende Erhöhung des Zollkontingents
-für 2014: auf 1. Februar
-Vorübergehende Erhöhung des Zollkontingents
-für 2014: auf 15. Februar
-Vorübergehende Erhöhung des Zollkontingents
-für 2014: auf 1. März
+für 2015: auf 15. Mai
+Kartoffelprodukte
+
+14.1
+14.1.1
+14.2
 
 Umfang des Zollkontingents (Tonnen)
 [1]
 
 22 250
 18 250
-15 000
 2 000
-12 000
+4 000
+
+[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus Freizonen
+nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verteilende Kontingentsmenge angerechnet.
+
+64
 
 Agrareinfuhrverordnung
 
-Nummer des
-Zollkontingents
-[1]
-
-Erzeugnis
-
-14.1.4
-
-Vorübergehende Erhöhung des Zollkontingents
-für 2014: auf 1. November
-Kartoffelprodukte
-
-14.2
-
-[1]
-
 916.01
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-1 500
-4 000
-
-[1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
-Freizonen nach dem Reglement vom 22. Dez. 1933 über die Einfuhr der
-Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
-an die zu verteilende Kontingentsmenge angerechnet.
 
 8. Marktordnung Frisches Gemüse
 Nummer des
@@ -9434,26 +9406,18 @@ Umfang des Zollkontingents (Tonnen)
 13 360
 [2] [3]
 
-65
-
-916.01
-
-Nummer des
-Zollkontingents
-
-Landwirtschaftliche Produktion
-
-Erzeugnis
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
 Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
 Erzeugnisse der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht
 an die zu verteilende Kontingentsmenge angerechnet.
 [2] Die Überschreitung der Zollkontingentsmenge ist möglich
 [3] Ohne Produkte zur industriellen Weiterverarbeitung
+
+65
+
+916.01
+
+Landwirtschaftliche Produktion
 
 11. Marktordnung Mostobst und Obstprodukte
 Nummer des
