@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/173518/fr"
+version: "2015-05-15"
+source: "https://www.lexfind.ch/tolv/173519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -211,7 +211,7 @@ sur l’emplacement d’une voie projetée ou est touchée par cette voie de tel
 suppression du tracé d’une rue, route ou chemin qui n’a pas été amorcé.
 3 Le Conseil d’Etat est tenu de soumettre la question au Grand Conseil dans un délai de 6 mois, en lui présentant soit un projet de modification ou de suppression, soit un projet de
 confirmation du tracé précédemment adopté.
-4 Une nouvelle demande du propriétaire intéressé ne peut être présentée que six ans après le rejet de la précédente par le Grand Conseil.
+4 Une nouvelle demande du propriétaire intéressé ne peut être présentée que 6 ans après le rejet de la précédente par le Grand Conseil.
 Art. 14
 Lorsqu’un plan d’extension est modifié ou supprimé, le propriétaire qui a subi un préjudice du fait de l’interdiction de bâtir peut en demander la réparation.
 Art. 15
@@ -336,7 +336,7 @@ Art. 34(15)
 Le département est chargé d’établir les plans localisés de quartier et d’extension ainsi que tous les plans d’alignement, servant à fixer l’emplacement des constructions.
 Art. 35(28) Dispositions transitoires
 1 (44)
-2 L’article 3, alinéa 6 (42), de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32)
+2 L’article 3, alinéa 7 (46), de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32)
 Modifications du 29 novembre 2002
 
 3 La modification de l’article 15C survenue le 29 novembre 2002 n’est pas applicable aux plans d'utilisation du sol et leurs règlements adoptés avant cette date. (32)
@@ -478,8 +478,10 @@ Entrée en vigueur
 21.03.2015
 
 23.01.2015
+15.05.2015
 
 21.03.2015
+15.05.2015
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -536,3 +538,4 @@ n.t. : 3/3, 3/11-12
 n.t. : 1/2, 1/3, 3/1a, 3/1c, 3/1e, 3/3 phr. 1, 3/4, 3/5, 3/12, 3/13;
 a. : 35/1
 45. n.t. : 4/1
+46. n.t. : rectification selon 7C/1, B 2 05 (35/2)
