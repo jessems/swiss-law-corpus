@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2015-02-04"
-source: "https://www.lexfind.ch/tolv/176299/fr"
+version: "2015-05-15"
+source: "https://www.lexfind.ch/tolv/176300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -33,10 +33,10 @@ e) les installations extérieures destinées à l’exploitation d’une industr
 f) les installations de stockage d’hydrocarbures et liquides assimilés.(67)
 Art. 1A(21) Constructions et installations d’importance secondaire
 1 Sont notamment réputés d’importance secondaire, au sens des articles 2, alinéa 3, et 6, alinéa 1, de la loi sur les
-
 constructions et les installations diverses, du 14 avril 1988 (ci-après : la loi) :(39)
 a) les murs, clôtures, portails, poulaillers, clapiers, serres;
-b) les constructions dites de peu d’importance, au sens de l’article 3, alinéa 4, du présent règlement;
+
+b) les constructions dites de peu d’importance, au sens de l’article 3, alinéa 3(120), du présent règlement;
 c) les places de stationnement;
 d) l’aménagement d’une issue sur la voie publique;
 e) la modification de la couleur d’une construction ou d’une installation;
@@ -44,9 +44,11 @@ f) la modification intérieure d’une construction ou d’une installation, san
 modification des façades ou des éléments porteurs;
 g) la démolition d’une construction ou d’une installation d’importance secondaire;
 h) les petits bâtiments n’excédant pas 1000 m3 destinés à l’usage personnel du constructeur.
+
 2 S’il apparaît toutefois, lors de l’examen de la demande ou pendant l’exécution des travaux, que le requérant ne maîtrise
 pas suffisamment la conception ou la réalisation de l’ouvrage, le département de l’aménagement, du logement et de
 l’énergie(115) (ci-après : département) peut exiger en tout temps le concours d’un mandataire professionnellement
+
 qualifié.(111)
 
 Art. 2 Reconstructions et transformations importantes
@@ -3065,3 +3067,9 @@ a. : 7/2g, 9/2p, 9/2r, 10/2e, 10B/2j
 28.01.2015
 
 04.02.2015
+
+120. n.t. : rectification selon 7C/1, B 2 05 (1A/1b)
+
+15.05.2015
+
+15.05.2015
