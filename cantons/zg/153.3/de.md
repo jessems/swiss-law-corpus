@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2015-02-28"
-source: "https://www.lexfind.ch/tolv/102288/de"
+version: "2015-05-16"
+source: "https://www.lexfind.ch/tolv/102293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 153.3
 
 Delegationsverordnung
-Vom 23. November 1999 (Stand 28. Februar 2015)
+Vom 23. November 1999 (Stand 16. Mai 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 6 Abs. 1 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz) vom 29. Oktober 19981),
@@ -94,7 +94,9 @@ im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rec
 3
 Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben. *
 4
-Die zuständige Direktion kann in folgenden Fällen über Einsprachen gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19981), Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungsund Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden: *
+Die zuständige Direktion kann in folgenden Fällen über Einsprachen
+gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19981),
+Verwaltungsbeschwerden, Stimmrechtsbeschwerden, Rechtsverweigerungsund Aufsichtsbeschwerden, die an den Regierungsrat gerichtet sind, entscheiden: *
 a) Der Regierungsrat ist offensichtlich nicht zuständig.
 b) * Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich
 nicht zur Beschwerde legitimiert.
@@ -175,8 +177,9 @@ Die Direktion des Innern entscheidet aufgrund der Anträge einer vom
 Regierungsrat gewählten Fachkommission;
 r) * Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen sowie das Haager Erwachsenenschutzübereinkommen und
 als Vollzugsbehörde für Rückführungen bei Kindesentführungen
-(Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern und
-Erwachsenen vom 21. Dezember 2007 [BG-KKE]; SR 211.222.32);
+(Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern
+und Erwachsenen vom 21. Dezember 2007 [BG-KKE];
+SR 211.222.32);
 
 5
 
@@ -410,7 +413,6 @@ des Verzeichnisses im Anhang (§ 7 Abs. 2 und 4 GewG vom 25. Nov.
 1999; BGS 731.1);
 p) * Erlass von Gewässerlinien an öffentlichen Gewässern (§ 14 Abs. 1
 GewG vom 25. Nov. 1999; BGS 731.1).
-
 11
 
 153.3
@@ -420,10 +422,7 @@ Sicherheitsdirektion
 Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
 a) * Abgabe von Stellungnahmen zur Weiterentwicklung von SchengenRecht, wenn diese zeitlich nicht vom Regierungsrat ausgehen können;
 die Mitglieder des Regierungsrats und die Datenschutzstelle sind umgehend zu informieren;
-b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und
-anderen geschlossenen Gesellschaften unter die Vorschriften über die
-Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli
-1972, BGS 422.1);
+b) * …
 c) * …
 d) * …
 e) ...1)
@@ -921,8 +920,8 @@ geändert
 eingefügt
 eingefügt
 geändert
-geändert
 aufgehoben
+geändert
 geändert
 geändert
 eingefügt
@@ -1831,6 +1830,7 @@ Beschluss
 17.02.2015
 17.02.2015
 17.02.2015
+12.05.2015
 
 22
 
@@ -1859,6 +1859,7 @@ Inkrafttreten
 28.02.2015
 28.02.2015
 28.02.2015
+16.05.2015
 
 Element
 § 8 Abs. 1, m)
@@ -1885,6 +1886,7 @@ Element
 § 6 Abs. 1, zt)
 § 7 Abs. 1, d)
 § 10 Abs. 1, a)
+§ 8 Abs. 1, b)
 
 Änderung
 eingefügt
@@ -1911,6 +1913,7 @@ aufgehoben
 eingefügt
 geändert
 geändert
+aufgehoben
 
 GS Fundstelle
 GS 2013/020
@@ -1937,6 +1940,7 @@ GS 2015/007
 GS 2015/007
 GS 2015/007
 GS 2015/007
+GS 2015/014
 
 153.3
 
@@ -2973,6 +2977,7 @@ Element
 § 7 Abs. 1, p)
 § 7 Abs. 1, p)
 § 8 Abs. 1, a)
+§ 8 Abs. 1, b)
 § 8 Abs. 1, c)
 § 8 Abs. 1, d)
 § 8 Abs. 1, f)
@@ -3005,7 +3010,6 @@ Element
 § 10 Abs. 1, d)
 § 12 Abs. 1, 1., b)
 § 12 Abs. 1, 2., a)
-§ 12 Abs. 1, 2., b)
 
 28
 
@@ -3016,6 +3020,7 @@ Beschluss
 27.05.2008
 07.07.2009
 27.05.2008
+12.05.2015
 11.12.2007
 31.05.2005
 06.01.2004
@@ -3048,7 +3053,6 @@ Beschluss
 27.05.2008
 22.02.2011
 01.04.2014
-01.04.2014
 
 Inkrafttreten
 01.06.2008
@@ -3057,6 +3061,7 @@ Inkrafttreten
 01.06.2008
 01.07.2009
 01.06.2008
+16.05.2015
 01.01.2008
 11.06.2005
 01.01.2004
@@ -3089,7 +3094,6 @@ Inkrafttreten
 01.06.2008
 01.03.2011
 12.04.2014
-12.04.2014
 
 Änderung
 geändert
@@ -3100,6 +3104,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 geändert
 aufgehoben
 geändert
@@ -3130,7 +3135,6 @@ geändert
 eingefügt
 aufgehoben
 aufgehoben
-geändert
 
 GS Fundstelle
 GS 29, 749
@@ -3139,6 +3143,7 @@ GS 30, 225
 GS 29, 749
 GS 30, 225
 GS 29, 749
+GS 2015/014
 GS 29, 557
 GS 28, 359
 GS 28, 7
@@ -3171,10 +3176,10 @@ GS 29, 749
 GS 29, 749
 GS 31, 57
 GS 2014/008
-GS 2014/008
 
 153.3
 Element
+§ 12 Abs. 1, 2., b)
 § 12 Abs. 1, 2., c)
 § 12 Abs. 1, 3.
 § 12 Abs. 1, 3., a)
@@ -3201,6 +3206,7 @@ Element
 § 18
 
 Beschluss
+01.04.2014
 18.12.2001
 06.01.2004
 22.02.2011
@@ -3227,6 +3233,7 @@ Beschluss
 24.01.2012
 
 Inkrafttreten
+12.04.2014
 01.01.2002
 01.01.2004
 01.03.2011
@@ -3253,6 +3260,7 @@ Inkrafttreten
 01.03.2012
 
 Änderung
+geändert
 eingefügt
 geändert
 geändert
@@ -3279,6 +3287,7 @@ geändert
 Titel geändert
 
 GS Fundstelle
+GS 2014/008
 GS 27, 293
 GS 28, 7
 GS 31, 57
