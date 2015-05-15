@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2015-02-28"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1414/show_as_json"
+version: "2015-05-16"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/1426/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Delegationsverordnung
 
-Vom 23. November 1999 (Stand 28. Februar 2015)
+Vom 23. November 1999 (Stand 16. Mai 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -189,7 +189,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 <sup>1</sup> Die Sicherheitsdirektion entscheidet erstinstanzlich über folgende Geschäfte:
 
 - a) \* Abgabe von Stellungnahmen zur Weiterentwicklung von Schengen- Recht, wenn diese zeitlich nicht vom Regierungsrat ausgehen können; die Mitglieder des Regierungsrats und die Datenschutzstelle sind umgehend zu informieren;
-- b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und anderen geschlossenen Gesellschaften unter die Vorschriften über die Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli 1972, BGS 422.1);
+- b) \* …
 - c) \* …
 - d) \* …
 - e) ...[^13]
@@ -543,6 +543,7 @@ GS 26, 471
 | 17.02.2015 | 28.02.2015 | § 6 Abs. 1, zt) | eingefügt | GS 2015/007 |
 | 17.02.2015 | 28.02.2015 | § 7 Abs. 1, d) | geändert | GS 2015/007 |
 | 17.02.2015 | 28.02.2015 | § 10 Abs. 1, a) | geändert | GS 2015/007 |
+| 12.05.2015 | 16.05.2015 | § 8 Abs. 1, b) | aufgehoben | GS 2015/014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -746,6 +747,7 @@ GS 26, 471
 | § 7 Abs. 1, p) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 7 Abs. 1, p) | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
 | § 8 Abs. 1, a) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 8 Abs. 1, b) | 12.05.2015 | 16.05.2015 | aufgehoben | GS 2015/014 |
 | § 8 Abs. 1, c) | 11.12.2007 | 01.01.2008 | aufgehoben | GS 29, 557 |
 | § 8 Abs. 1, d) | 31.05.2005 | 11.06.2005 | aufgehoben | GS 28, 359 |
 | § 8 Abs. 1, f) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
