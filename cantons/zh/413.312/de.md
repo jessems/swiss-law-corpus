@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.312"
 title: "Verordnung über die Finanzierung von Leistungen der Berufsbildung"
 lang: "de"
-version: "2014-08-18"
-source: "https://zh.odat.ch/cc/413.312-086.html"
+version: "2015-05-16"
+source: "https://zh.odat.ch/cc/413.312-090.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23086"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -77,11 +77,13 @@ Das Amt kann die Ausrichtung von Staatsbeiträgen von Auflagen wie Mindest- oder
 
 <sup>2</sup> Die Subvention beträgt höchstens Fr. 3500 pro Studentin oder Student.
 
-###### § 5c[^5] b. Höhere Fachschulen
+###### § 5c[^6] b. Höhere Fachschulen
 
 <sup>1</sup> An Bildungsgänge der höheren Fachschulen gemäss § 37 Abs. 1 lit. b EG BBG richtet das Amt Semesterpauschalen pro Studentin oder Student mit stipendienrechtlichem Wohnsitz im Kanton Zürich aus.
 
-<sup>2</sup> Die Höhe der Semesterpauschalen bestimmt sich nach Anhang 2.
+<sup>2</sup> Die Höhe der Pauschale bestimmt sich nach der Interkantonalen Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen vom 22. März 2012 (HFSV)\*.
+
+<sup>3</sup> Hat die Konferenz der Vereinbarungskantone HFSV für einen Bildungsgang noch keine Pauschale beschlossen, legt das Amt die Pauschale fest.
 
 ###### § 5d[^5] c. Berufsorientierte Weiterbildung
 
@@ -95,7 +97,7 @@ Das Amt kann die Ausrichtung von Staatsbeiträgen von Auflagen wie Mindest- oder
 - b. Angebote, die der Herstellung, Erhaltung oder Verbesserung der Arbeitsmarktfähigkeit dienen, wie Angebote in den Bereichen Arbeitstechnik, Präsentation, Rhetorik, Projektmanagement oder Informations- und Kommunikationstechnologien (Förderung der überfachlichen Kompetenzen),
 - c. Fremdsprachenkurse der Landessprachen sowie Englisch.
 
-<sup>4</sup> Bei Bildungseinrichtungen, die keinen Auftrag im Sinne von Abs. 1 erfüllen, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
+<sup>4</sup> Bei Bildungseinrichtungen, die keinen Auftrag im Sinne von Abs. 1 erfüllen, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten. \* Fundstelle: www.mba.zh.ch/internet/bildungsdirektion/mba/de/ personal_finanzen/finanzen/beitragswesen.html.
 
 ###### § 5e[^5] d. Allgemeine Weiterbildung
 
@@ -107,7 +109,7 @@ Das Amt kann die Ausrichtung von Staatsbeiträgen von Auflagen wie Mindest- oder
 
 <sup>4</sup> Für Angebote der allgemeinen Weiterbildung, die keine Grundkompetenzen im Sinne von Abs. 1 vermitteln, kann die Bildungsdirektion in besonderen Fällen Subventionen von höchstens 75% der anrechenbaren Aufwendungen ausrichten.
 
-###### § 5f[^6] Kostenanteil für Berufsvorbereitungsjahre
+###### § 5f[^7] Kostenanteil für Berufsvorbereitungsjahre
 
 <sup>1</sup> Das Amt richtet den Anbietenden von Berufsvorbereitungsjahren die Kostenanteile gemäss § 36 Abs. 2 lit. b EG BBG als Pauschalen aus.
 
@@ -161,19 +163,19 @@ Beiträge können durch das Amt gekürzt, verweigert oder zurückgefordert werde
 - b. die Beiträge zweckwidrig verwendet werden,
 - c. Beiträge durch falsche Angaben oder Verschweigen wesentlicher Tatsachen erwirkt worden sind.
 
-# D. Gemeindebeiträge[^6]
+# D. Gemeindebeiträge[^7]
 
-###### § 13a[^6] Berufsvorbereitungsjahr
+###### § 13a[^7] Berufsvorbereitungsjahr
 
 Die Gemeinden übernehmen für die Lernenden, die in ihrer Gemeinde stipendienrechtlichen Wohnsitz haben, die Kosten, die nach Abzug der Kostenanteile nach § 5 f und der Beiträge der Lernenden oder der Eltern nach § 18 a verbleiben.
 
-# E.[^7] Gebühren
+# E.[^8] Gebühren
 
 ###### § 14[^4] Gebühren
 
 Das Amt und die Leistungsanbietenden erheben die in § 41 EG BBG vorgesehenen Gebühren nach Anhang 1.
 
-# F.[^7] Schul- und Kursgelder
+# F.[^8] Schul- und Kursgelder
 
 ###### § 15 Höhe – a. Grundsatz
 
@@ -199,7 +201,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 
 ###### § 18 d. Nachholbildung
 
-<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^8] absolvieren, entrichten
+<sup>1</sup> Personen, die eine Nachholbildung gemäss § 42 lit. b der Verordnung zum EG BBG vom 8. Juli 2009 (VEG BBG)[^9] absolvieren, entrichten
 
 - a. ein Schul- oder Kursgeld,
 - b. die im Zusammenhang mit dem Qualifikationsverfahren stehenden Materialkosten,
@@ -213,7 +215,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 - d. der Entscheid betreffend Zulassung oder Nichtzulassung zum Qualifikationsverfahren,
 - e. das Qualifikationsverfahren (Prüfung).
 
-###### § 18a[^6] e. Berufsvorbereitungsjahr
+###### § 18a[^7] e. Berufsvorbereitungsjahr
 
 <sup>1</sup> Der Beitrag einer oder eines Lernenden oder ihrer oder seiner Eltern für ein Berufsvorbereitungsjahr beträgt pro Schuljahr:
 
@@ -244,7 +246,7 @@ Wird eine mit der Bildungseinrichtung vereinbarte Mindestzahl an Teilnehmenden n
 
 Für Unterrichtsmaterial und von der Bildungseinrichtung abgegebene persönliche Lehrmittel wird eine kostendeckende Pauschale verrechnet.
 
-# G.[^7] Schlussbestimmungen
+# G.[^8] Schlussbestimmungen
 
 ###### § 22 Übergangsbestimmung
 
@@ -274,7 +276,13 @@ Erfüllt ein Angebot der berufsorientierten oder der allgemeinen Weiterbildung d
 
 Für Semester der Bildungsgänge an höheren Fachschulen, die vor dem 16. Mai 2014 begonnen haben, gelten die Semesterpauschalen gemäss Anhang 2 dieser Verordnung in der Fassung vom 19. Dezember 2012.
 
-# Anhang 1[^4][^7]
+# Übergangsbestimmung zur Änderung vom 1. April 2015
+
+(OS 70, 159)
+
+Für Semester der Bildungsgänge an höheren Fachschulen, die vor dem 16. Mai 2015 begonnen haben, gelten die Semesterpauschalen gemäss Anhang 2 dieser Verordnung in der Fassung vom 3. Juli 2013.
+
+# Anhang 1[^4][^8]
 
 Gebühren (§ 14)
 
@@ -296,68 +304,9 @@ Gebühren (§ 14)
 
 - 3. Gebühr für Einspracheentscheide nach Aufwand, (§ 46 EG BBG; § 54 VEG BBG) mindestens Fr. 100
 
-# Anhang 2[^5][^9]
+# Anhang 2[^10]
 
-Semesterpauschalen (§ 5 c)
-
-| Angebot | Pauschale (in Franken) |  |
-|---|---|---|
-|  | Teilzeit | Vollzeit |
-| 1. HF Technik |  |  |
-| a. Bauführung | 1 500 | 3 500 |
-| b. Bauplanung | 2 500 | 2 500 |
-| c. Elektrotechnik | 2 000 | 5 500 |
-| d. Gebäudetechnik | 1 500 |  |
-| e. Holztechnik | 5 000 | 5 000 |
-| f. Informatik | 2 500 | 4 500 |
-| g. Lebensmitteltechnologie |  | 6 500 |
-| h. Maschinenbau | 2 000 | 4 000 |
-| i. Medien | 2 500 |  |
-| j. Metallbau | 1 500 | 5 000 |
-| k. Mikrotechnik | 1 000 | 3 000 |
-| l. Systemtechnik | 2 000 | 4 000 |
-| m. Telekommunikation | 1 500 | 3 000 |
-| n. Textil | 3 000 | 3 000 |
-| o. Unternehmensprozesse | 2 000 |  |
-| 2. HF Gastronomie, Tourismus und Hauswirtschaft |  |  |
-| a. Hauswirtschaftliche Betriebsleitung | 1 500 | 2 000 |
-| b. Hotellerie und Gastronomie |  | 4 000 |
-| c. Tourismus |  | 3 000 |
-| 3. HF Wirtschaft |  |  |
-| a. Agro-Wirtschaft | 1 500 | 5 500 |
-| b. Bankwirtschaft | 2 500 |  |
-| c. Betriebswirtschaft | 2 500 | 4 500 |
-| d. Drogerieführung |  | 4 000 |
-| e. Marketingmanagement | 2 000 |  |
-| f. Rechtsassistenz | 3 000 |  |
-| g. Textilwirtschaft | 3 000 | 5 500 |
-| h. Wirtschaftsinformatik | 2 000 | 3 500 |
-|  | Teilzeit | Vollzeit |
-| 4. HF Künste und Gestaltung |  |  |
-| a. bildende Kunst | 3 000 | 3 000 |
-| b. Kommunikationsdesign | 2 500 | 4 000 |
-| c. Produktdesign |  | 3 000 |
-| 5. HF Transport und Verkehr a. Verkehrspilot |  | 4 500 |
-| 6. HF Land- und Waldwirtschaft |  |  |
-| a. Agro-Technik | 3 000 | 10 500 |
-| b. Waldwirtschaft |  | 5 500 |
-| 7. HF Gesundheit |  |  |
-| a. Aktivierung | 1 500 | 6 000 |
-| b. Dentalhygiene |  | 5 500 |
-| c. medizinisches Labor |  | 4 500 |
-| d. medizinisch-technische Radiologin |  | 4 000 |
-| e. Operationstechnik |  | 4 000 |
-| f. Orthoptik |  | 5 000 |
-| g. Pflege | 1 000 | 4 000 |
-| h. Podologie |  | 6 000 |
-| i. Rettungssanität |  | 3 500 |
-| 8. HF Soziales und Erwachsenenbildung |  |  |
-| a. Erwachsenenbildung | 1 500 |  |
-| b. Kindererziehung | 3 000 | 3 500 |
-| c. Sozialpädagogik | 3 000 | 4 000 |
-| d. sozialpädagogische Werkstattleitung | 2 500 | 4 000 |
-
-# Anhang 3[^6]
+# Anhang 3[^7]
 
 Pauschale pro Schuljahr und lernende Person (§ 5 f)
 
@@ -377,7 +326,9 @@ Pauschale pro Schuljahr und lernende Person (§ 5 f)
 [^3]: LS 413.31.
 [^4]: Fassung gemäss RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
 [^5]: Eingefügt durch RRB vom 19. Dezember 2012 (OS 68, 54; ABl 2012-12-28). In Kraft seit 1. Januar 2013.
-[^6]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
-[^7]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
-[^8]: LS 413.311.
-[^9]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
+[^6]: Fassung gemäss RRB vom 1. April 2015 (OS 70, 159; ABl 2015-04-10). In Kraft seit 16. Mai 2015.
+[^7]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^8]: Fassung gemäss RRB vom 30. April 2014 (OS 69, 314; ABl 2014-05-09). In Kraft seit 18. August 2014.
+[^9]: LS 413.311.
+[^10]: Aufgehoben durch RRB vom 1. April 2015 (OS 70, 159; ABl 2015-04-10). In Kraft seit 16. Mai 2015.
+[^11]: Fassung gemäss RRB vom 3. Juli 2013 (OS 69, 15; ABl 2013-07-12). In Kraft seit 16. Mai 2014.
