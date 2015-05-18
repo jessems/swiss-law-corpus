@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convenzione n. 29 del 28 giugno 1930 concernente il lavoro forzato od obbligatorio"
 lang: "it"
-version: "2012-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20120425/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20120425-it-pdf-a.pdf"
+version: "2015-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20150519/it/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20150519-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Strumenti di ratifica depositati dalla Svizzera il 23 maggio 1940
 Entrata in vigore per la Svizzera il 23 maggio 1941
 Emendata dalle convenzioni n. 804 e 1165
 
-(Stato 25 aprile 2012)
+(Stato 19 maggio 2015)
 
 La Conferenza generale dell’Organizzazione internazionale del Lavoro,
 convocata a Ginevra dal Consiglio d’amministrazione dell’Ufficio internazionale del
@@ -39,8 +39,7 @@ presente Convenzione s’impegna a sopprimere l’uso del lavoro forzato od obbl
 
 RU 56 1256 e CS 14 39
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 La Conv. è stata adottata nella quattordicesima sessione della Conferenza internazionale
 del Lavoro e firmata dal Presidente di questa sessione e dal Direttore generale dell’Ufficio
@@ -564,7 +563,7 @@ I testi francese ed inglese della presente Convenzione faranno parimente stato.
 
 Lavoro forzato od obbligatorio. Conv. Nr. 29
 
-Campo d’applicazione il 25 aprile 201210
+Campo d’applicazione il 19 maggio 201510
 Stati partecipanti
 
 Ratifica
@@ -599,6 +598,7 @@ Burkina Faso
 Burundi*
 Cambogia
 Camerun
+Canada
 Capo Verde
 Ceca, Repubblica
 Ciad
@@ -635,6 +635,7 @@ Macaob
 11 marzo
 24 febbraio
 7 giugno
+13 giugno
 3 aprile
 1° gennaio
 10 novembre
@@ -668,6 +669,7 @@ Macaob
 1963 S
 1969 S
 1960 S
+2011
 1979 S
 1993 S
 1960 S
@@ -701,6 +703,7 @@ Macaob
 11 marzo
 24 febbraio
 7 giugno
+13 giugno
 3 aprile
 1° gennaio
 10 novembre
@@ -734,6 +737,7 @@ Macaob
 1963
 1969
 1960
+2012
 1979
 1993
 1960
@@ -755,8 +759,8 @@ Macaob
 
 Entrata in vigore
 
-RU 1973 1652, 1975 2492, 1982 830, 1985 287, 1991 622, 2002 2915, 2005 5013,
-2008 635 e 2012 2567.
+RU 1973 1652, 1975 2492, 1982 830, 1985 287, 1991 622, 2002 2915, 2005 5013, 2008
+635, 2012 2567 e 2015 1619.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1036,6 +1040,7 @@ Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
@@ -1044,7 +1049,6 @@ Maurizio
 Messico
 Moldova
 Mongolia
-Montenegro
 
 9 luglio
 1979 S
@@ -1104,6 +1108,8 @@ Montenegro
 1° novembre 1960 S
 19 novembre 1999
 11 novembre 1957 S
+4 gennaio
+2013
 22 settembre 1960 S
 4 gennaio
 1965 S
@@ -1118,8 +1124,6 @@ Montenegro
 2000
 15 marzo
 2005
-3 giugno
-2006 S
 
 9 luglio
 1979
@@ -1179,6 +1183,8 @@ Montenegro
 1° novembre 1960
 19 novembre 2000
 11 novembre 1957
+4 gennaio
+2014
 22 settembre 1960
 4 gennaio
 1965
@@ -1193,8 +1199,6 @@ Montenegro
 2001
 15 marzo
 2006
-3 giugno
-2007
 
 15
 
@@ -1208,6 +1212,7 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1249,8 +1254,8 @@ Montserrat
 Sant’Elena
 Rep. Centrafricana
 Romania
-Ruanda*
 
+3 giugno
 16 giugno
 4 marzo
 15 novembre
@@ -1269,6 +1274,7 @@ Ruanda*
 31 marzo
 31 marzo
 
+2006 S
 2003
 1955
 2000
@@ -1287,6 +1293,7 @@ Ruanda*
 1933
 1933
 
+3 giugno
 16 giugno
 4 marzo
 15 novembre
@@ -1305,6 +1312,7 @@ Ruanda*
 31 marzo
 31 marzo
 
+2007
 2004
 1956
 2001
@@ -1346,7 +1354,6 @@ Ruanda*
 3 giugno
 27 ottobre
 28 maggio
-23 maggio
 
 1933
 1933
@@ -1371,7 +1378,6 @@ Ruanda*
 1931
 1960 S
 1957
-2001 S
 
 31 marzo
 31 marzo
@@ -1396,7 +1402,6 @@ Ruanda*
 3 giugno
 27 ottobre
 28 maggio
-23 maggio
 
 1934
 1934
@@ -1421,7 +1426,6 @@ Ruanda*
 1932
 1960
 1958
-2002
 
 16
 
@@ -1437,6 +1441,7 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Ruanda*
 Russia
 Saint Kitts e Nevis
 Saint Lucia
@@ -1478,8 +1483,8 @@ Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
-Vietnam
 
+23 maggio
 23 giugno
 12 ottobre
 14 maggio
@@ -1521,10 +1526,10 @@ Vietnam
 13 luglio
 28 agosto
 20 novembre
-5 marzo
 
 Entrata in vigore
 
+2001 S
 1956
 2000
 1980 S
@@ -1566,8 +1571,8 @@ Entrata in vigore
 1992 S
 2006
 1944
-2007
 
+23 maggio
 23 giugno
 12 ottobre
 14 maggio
@@ -1609,8 +1614,8 @@ Entrata in vigore
 13 luglio
 28 agosto
 20 novembre
-5 marzo
 
+2002
 1957
 2001
 1980
@@ -1652,7 +1657,6 @@ Entrata in vigore
 1992
 2007
 1945
-2008
 
 17
 
@@ -1666,26 +1670,37 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+5 marzo
 29 luglio
 2 dicembre
 27 agosto
 
 *
 
+a
+
+b
+
+18
+
 Entrata in vigore
 
+2007
 1976
 1964 S
 1998
 
+5 marzo
 29 luglio
 2 dicembre
 27 agosto
 
+2008
 1977
 1964
 1999
@@ -1695,12 +1710,10 @@ Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e ingl
 essere consultati sul sito internet dell’Organizzazione internazionale del lavoro:
 www.ilo.org/ilolex/french/convdisp1.htm, oppure ottenuti presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Dal 3 giu. 1931 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
+Dal 3 giu. 1931 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile alla RAS Hong
 Kong dal 1° lug. 1997.
-b In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Conv. è
+In base a una dichiarazione della Repubblica Popolare Cinese del 13 lug. 1999, la Conv. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
-
-18

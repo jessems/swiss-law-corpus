@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit"
 lang: "de"
-version: "2012-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20120425/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20120425-de-pdf-a.pdf"
+version: "2015-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20150519/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20150519-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1940
 In Kraft getreten für die Schweiz am 23. Mai 1941
 Geändert durch die Übereinkommen Nr. 804 und 1165
 
-(Stand am 25. April 2012)
+(Stand am 19. Mai 2015)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen
@@ -37,8 +37,8 @@ Bestimmungen der Verfassung der Internationalen Arbeitsorganisation6.
 Art. 1
 1. Jedes Mitglied der Internationalen Arbeitsorganisation, das dieses Übereinkommen ratifiziert, verpflichtet sich, den Gebrauch der Zwangs- oder Pflichtarbeit in
 allen ihren Formen möglichst bald zu beseitigen.
-2. Bis zur völligen Beseitigung darf Zwangs- oder Pflichtarbeit während einer
-Übergangszeit ausschliesslich für öffentliche Zwecke und auch dann nur ausnahmsAS 56 956 und BS 14 38; BBl 1939 I 749
+
+AS 56 956 und BS 14 38; BBl 1939 I 749
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung. Die vorliegende deutsche Übersetzung ist zusammen mit
 dem Internationalen Arbeitsamt festgelegt worden.
@@ -67,7 +67,8 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
-weise angewandt werden; dabei sind die in den nachstehenden Artikeln vorgesehenen Bedingungen und Sicherungen einzuhalten.
+2. Bis zur völligen Beseitigung darf Zwangs- oder Pflichtarbeit während einer
+Übergangszeit ausschliesslich für öffentliche Zwecke und auch dann nur ausnahmsweise angewandt werden; dabei sind die in den nachstehenden Artikeln vorgesehenen Bedingungen und Sicherungen einzuhalten.
 3. Nach Ablauf von fünf Jahren, berechnet vom Inkrafttreten dieses Übereinkommens, und anlässlich des im nachstehenden Art. 31 vorgesehenen Berichtes hat der
 Verwaltungsrat des Internationalen Arbeitsamtes zu prüfen, ob es möglich ist, die
 Zwangs- oder Pflichtarbeit in allen ihren Formen ohne weiteren Verzug zu beseitigen, und zu entscheiden, ob diese Frage auf die Tagesordnung der Konferenz gesetzt
@@ -77,6 +78,9 @@ Art. 2
 von Arbeit oder Dienstleistung, die von einer Person unter Androhung irgendeiner
 Strafe verlangt wird und für die sie sich nicht freiwillig zur Verfügung gestellt hat.
 2. Als «Zwangs- oder Pflichtarbeit» im Sinne dieses Übereinkommens gelten jedoch nicht:
+
+2
+
 a)
 
 jede Arbeit oder Dienstleistung auf Grund der Gesetze über die Militärdienstpflicht, soweit diese Arbeit oder Dienstleistung rein militärischen
@@ -107,15 +111,13 @@ Bürgerpflichten der Mitglieder der Gemeinschaft gerechnet werden können;
 dies gilt unter der Voraussetzung, dass die Bevölkerung oder ihre unmittelbaren Vertreter berechtigt sind, sich über die Notwendigkeit der Arbeiten zu
 äussern.
 
-Art. 3
-Als «zuständige Behörde» im Sinne dieses Übereinkommens gilt entweder eine
-Behörde des Mutterlandes oder die oberste Zentralbehörde des betreffenden Gebietes.
-2
-
-Zwangs- oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit. Übereink. Nr. 29
 
 0.822.713.9
 
+Art. 3
+Als «zuständige Behörde» im Sinne dieses Übereinkommens gilt entweder eine
+Behörde des Mutterlandes oder die oberste Zentralbehörde des betreffenden Gebietes.
 Art. 4
 1. Die zuständige Behörde darf Zwangs- oder Pflichtarbeit zum Vorteile von Einzelpersonen oder privaten Gesellschaften und Vereinigungen weder auferlegen noch
 zulassen.
@@ -138,16 +140,17 @@ Art. 7
 Pflichtarbeit keinen Gebrauch machen.
 2. Häuptlinge, die Verwaltungsbefugnis ausüben, dürfen mit ausdrücklicher Ermächtigung der zuständigen Behörde Zwangs- oder Pflichtarbeit unter den Bedingungen des Artikels 10 dieses Übereinkommens in Anspruch nehmen.
 3. Häuptlinge, die als solche rechtmässig anerkannt sind, und nicht eine angemessene Entschädigung in anderer Form erhalten, dürfen persönliche Dienste empfangen,
-sofern diese ordnungsmässig geregelt und die notwendigen Massnahmen zur Vermeidung von Missbräuchen ergriffen worden sind.
-Art. 8
-1. Für jede Ermächtigung, Zwangs- oder Pflichtarbeit in Anspruch zu nehmen, ist
-die oberste Zivilbehörde des betreffenden Gebietes verantwortlich.
+
 3
 
 0.822.713.9
 
 Arbeitnehmerschutz
 
+sofern diese ordnungsmässig geregelt und die notwendigen Massnahmen zur Vermeidung von Missbräuchen ergriffen worden sind.
+Art. 8
+1. Für jede Ermächtigung, Zwangs- oder Pflichtarbeit in Anspruch zu nehmen, ist
+die oberste Zivilbehörde des betreffenden Gebietes verantwortlich.
 2. Diese Behörde kann jedoch den örtlichen Oberbehörden die Befugnis übertragen,
 Zwangs- oder Pflichtarbeit in den Fällen aufzuerlegen, in denen die Arbeiter durch
 diese Arbeit nicht von ihrem üblichen Aufenthaltsort entfernt werden. Sie kann
@@ -170,8 +173,7 @@ die Arbeit oder Dienstleistung bereits notwendig ist oder diese Notwendigkeit un
 c)
 
 es unmöglich gewesen ist, freiwillige Arbeitskräfte für die Arbeit oder
-Dienstleistung zu erhalten, obgleich die angebotenen Löhne und übrigen Arbeitsbedingungen denjenigen wenigstens gleichwertig waren, die in dem
-betreffenden Gebiete für Arbeiten oder Dienstleistungen gleicher Art üblich
+Dienstleistung zu erhalten, obgleich die angebotenen Löhne und übrigen Arbeitsbedingungen denjenigen wenigstens gleichwertig waren, die in dem betreffenden Gebiete für Arbeiten oder Dienstleistungen gleicher Art üblich
 sind;
 
 d)
@@ -185,13 +187,16 @@ Art. 10
 2. Unterdessen haben die beteiligten Behörden, wenn Zwangs- oder Pflichtarbeit als
 Steuer gefordert oder von Häuptlingen in Ausübung von Verwaltungsbefugnissen
 für öffentliche Arbeiten beansprucht wird, sich vorher zu überzeugen, dass:
+a)
 
 4
 
-a)
-
 die Arbeit oder Dienstleistung von wesentlicher, unmittelbarer Bedeutung
 für die Gemeinschaft ist, die sie ausführen soll;
+
+Zwangs- oder Pflichtarbeit. Übereink. Nr. 29
+
+0.822.713.9
 
 b)
 
@@ -202,10 +207,6 @@ c)
 durch die Arbeit oder Dienstleistung die gegenwärtige Bevölkerung nicht
 übermässig belastet wird; dabei ist die Zahl der verfügbaren Arbeitskräfte
 und ihre Eignung für die geforderte Arbeit zu berücksichtigen;
-
-Zwangs- oder Pflichtarbeit
-
-0.822.713.9
 
 d)
 
@@ -252,15 +253,14 @@ Art. 12
 herangezogen werden kann, darf sechzig Tage innerhalb von zwölf Monaten nicht
 überschreiten, und zwar einschliesslich der Zeit für den Weg zur Arbeitsstätte und
 zurück.
-2. Jeder zur Zwangs- oder Pflichtarbeit herangezogene Arbeiter soll ein Zeugnis
-erhalten, in dem die Dauer der von ihm geleisteten Zwangs- oder Pflichtarbeit angegeben ist.
-
 5
 
 0.822.713.9
 
 Arbeitnehmerschutz
 
+2. Jeder zur Zwangs- oder Pflichtarbeit herangezogene Arbeiter soll ein Zeugnis
+erhalten, in dem die Dauer der von ihm geleisteten Zwangs- oder Pflichtarbeit angegeben ist.
 Art. 13
 1. Die regelmässige Arbeitszeit von Personen, die zur Zwangs- oder Pflichtarbeit
 herangezogen werden, muss die gleiche sein wie für freie Arbeit; Arbeitsstunden,
@@ -293,17 +293,18 @@ gestorben oder invalid geworden sind, findet in gleicher Weise wie auf freie Arb
 auch auf Personen Anwendung, die zur Zwangs- oder Pflichtarbeit herangezogen
 werden, gleichviel ob jene gesetzlichen Bestimmungen in dem betreffenden Gebiete
 bereits in Kraft sind oder künftig in Kraft treten.
+
+6
+
+Zwangs- oder Pflichtarbeit. Übereink. Nr. 29
+
+0.822.713.9
+
 2. In jedem Falle hat die Behörde, die einen Arbeiter zur Zwangs- oder Pflichtarbeit
 heranzieht, die Pflicht, seinen Unterhalt sicherzustellen, wenn ein Unfall oder eine
 Krankheit als Folge seiner Arbeitsleistung ihn ganz oder teilweise ausserstand setzt,
 selbst für sich zu sorgen. Diese Behörde ist ferner verpflichtet, Massnahmen zu
 treffen, um für den Fall, dass ein solcher Arbeiter infolge seiner Beschäftigung
-6
-
-Zwangs- oder Pflichtarbeit
-
-0.822.713.9
-
 arbeitsunfähig wird oder stirbt, den Unterhalt der Personen sicherzustellen, den er
 tatsächlich bestritten hatte.
 Art. 16
@@ -331,18 +332,18 @@ erforderlich sind, um allen Bedarfsfällen zu genügen, und
 c) die gesundheitlichen Verhältnisse der Arbeitsstätten, die Versorgung
 mit Trinkwasser, Lebensmitteln, Heizstoffen und Kochausrüstungen befriedigen und, wo es notwendig ist, Wohnung und Kleidung in ausreichendem Masse zur Verfügung gestellt werden;
 
+7
+
+0.822.713.9
+
+Arbeitnehmerschutz
+
 2.
 
 dass geeignete Massnahmen ergriffen worden sind, um den Unterhalt der
 Familien der Arbeiter zu gewährleisten, insbesondere durch Erleichterungen
 für eine gesicherte Übermittlung eines Teiles des Lohnes an die Familie auf
 Verlangen oder mit Zustimmung des Arbeiters;
-
-7
-
-0.822.713.9
-
-Arbeitnehmerschutz
 
 3.
 
@@ -399,15 +400,16 @@ die Personen, die berechtigt sind, diese Art von Zwangs- oder Pflichtarbeit
 in Anspruch zu nehmen, und das für diese Beanspruchung zulässige Höchstausmass.
 
 2. Bei Festsetzung der unter Buchstaben c, d und e des vorigen Absatzes bezeichneten Höchstgrenzen hat die zuständige Behörde auf alle wesentlichen Voraussetzungen Rücksicht zu nehmen einschliesslich des körperlichen Entwicklungsstandes der
-Bevölkerung, aus der die Arbeiter entnommen werden, der Beschaffenheit des
-Gebietes, durch das ihr Weg führt, und der klimatischen Verhältnisse.
-3. Die zuständige Behörde hat ferner dafür zu sorgen, dass die regelmässige Tagesleistung dieser Arbeiter nicht über eine Entfernung hinausgeht, die einer durchschnittlichen achtstündigen Arbeitsleistung entspricht, wobei neben der beförderten
+
 8
 
-Zwangs- oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit. Übereink. Nr. 29
 
 0.822.713.9
 
+Bevölkerung, aus der die Arbeiter entnommen werden, der Beschaffenheit des
+Gebietes, durch das ihr Weg führt, und der klimatischen Verhältnisse.
+3. Die zuständige Behörde hat ferner dafür zu sorgen, dass die regelmässige Tagesleistung dieser Arbeiter nicht über eine Entfernung hinausgeht, die einer durchschnittlichen achtstündigen Arbeitsleistung entspricht, wobei neben der beförderten
 Last und der zurückgelegten Entfernung auch der Zustand des Weges, die Jahreszeit
 und alle anderen wesentlichen Voraussetzungen zu berücksichtigen sind, und dass,
 wenn zusätzliche Wegleistungen verlangt werden, für diese ein höheres als das
@@ -431,12 +433,7 @@ Die jährlichen Berichte über die Massnahmen zur Durchführung dieses Übereink
 gemäss Artikel 22 der Verfassung der Internationalen Arbeitsorganisation7 vorzulegen verpflichtet sind, müssen möglichst vollständige Angaben aus allen in Betracht
 kommenden Gebieten enthalten über das Mass, in dem dort Zwangs- oder Pflichtarbeit angewandt worden ist, die Zwecke, für die das geschehen ist, die Krankheitsund Sterbeziffern, die Arbeitszeit, die Art der Lohnzahlung, die Lohnsätze und alle
 sonst wesentlichen Angaben.
-Art. 23
-1. Zur wirksamen Durchführung der Bestimmungen dieses Übereinkommens hat
-die zuständige Behörde vollständige und klare Vorschriften über die Anwendung
-von Zwangs- oder Pflichtarbeit zu erlassen.
-2. Diese Vorschriften müssen insbesondere Bestimmungen enthalten, die es jeder
-der Zwangs- oder Pflichtarbeit unterworfenen Personen gestatten, alle Beschwerden
+
 7
 
 SR 0.820.1
@@ -447,6 +444,12 @@ SR 0.820.1
 
 Arbeitnehmerschutz
 
+Art. 23
+1. Zur wirksamen Durchführung der Bestimmungen dieses Übereinkommens hat
+die zuständige Behörde vollständige und klare Vorschriften über die Anwendung
+von Zwangs- oder Pflichtarbeit zu erlassen.
+2. Diese Vorschriften müssen insbesondere Bestimmungen enthalten, die es jeder
+der Zwangs- oder Pflichtarbeit unterworfenen Personen gestatten, alle Beschwerden
 über die ihr auferlegten Arbeitsbedingungen vor die Behörden zu bringen, und
 welche die Gewähr bieten, dass diese Beschwerden untersucht und auf ihre Stichhaltigkeit geprüft werden.
 Art. 24
@@ -479,10 +482,6 @@ Abänderungen anzuwenden beabsichtigen, unter Angabe der Einzelheiten
 dieser Abänderungen;
 
 iii. die Gebiete, für welche sie sich die Entscheidung vorbehalten.
-2. Die bezeichnete Erklärung gilt als wesentlicher Bestandteil der Ratifikation und
-hat die Wirkungen einer solchen. Doch bleibt es den Mitgliedern überlassen, die
-Vorbehalte, die sie auf Grund der Bestimmungen der Ziffern ii und iii des vorangehenden Absatzes in der ursprünglichen Erklärung gemacht hatten, in einer späteren
-Erklärung ganz oder teilweise fallen zu lassen.
 
 8
 
@@ -490,10 +489,14 @@ Erklärung ganz oder teilweise fallen zu lassen.
 
 SR 0.820.1
 
-Zwangs- oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit. Übereink. Nr. 29
 
 0.822.713.9
 
+2. Die bezeichnete Erklärung gilt als wesentlicher Bestandteil der Ratifikation und
+hat die Wirkungen einer solchen. Doch bleibt es den Mitgliedern überlassen, die
+Vorbehalte, die sie auf Grund der Bestimmungen der Ziffern ii und iii des vorangehenden Absatzes in der ursprünglichen Erklärung gemacht hatten, in einer späteren
+Erklärung ganz oder teilweise fallen zu lassen.
 Art. 27
 Die förmlichen Ratifikationen dieses Übereinkommens sind gemäss den Bestimmungen der Verfassung der Internationalen Arbeitsorganisation dem Generaldirektor des Internationalen Arbeitsamtes zur Eintragung mitzuteilen.
 Art. 28
@@ -520,12 +523,6 @@ Jahres nach Ablauf des im vorigen Absatze genannten Zeitraumes von zehn Jahren
 von dem in diesem Artikel vorgesehenen Kündigungsrechte keinen Gebrauch macht,
 bleibt für weiteren Zeitraum von fünf Jahren gebunden. In der Folge kann es dieses
 Übereinkommen jeweils nach Ablauf eines Zeitraumes von fünf Jahren nach Massgabe dieses Artikels kündigen.
-Art. 319
-Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtete, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
-9
-
-Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
-genehmigt am 2. Okt. 1962 (AS 1962 1359 1357; BBl 1962 I 1365).
 
 11
 
@@ -533,6 +530,8 @@ genehmigt am 2. Okt. 1962 (AS 1962 1359 1357; BBl 1962 I 1365).
 
 Arbeitnehmerschutz
 
+Art. 319
+Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig erachtete, der Allgemeinen Konferenz einen Bericht über die Durchführung dieses Übereinkommens zu erstatten und zu prüfen, ob die Frage seiner gänzlichen oder teilweisen Abänderung auf die Tagesordnung der Konferenz gesetzt werden soll.
 Art. 32
 1. Nimmt die Allgemeine Konferenz ein Übereinkommen an, welches das vorliegende Übereinkommen ganz oder teilweise abändert, so schliesst die Ratifikation
 des neugefassten Übereinkommens durch ein Mitglied ohne weiteres die Kündigung
@@ -547,18 +546,22 @@ Art. 33
 Der französische und der englische Wortlaut dieses Übereinkommens sind in gleicher Weise massgebend.
 (Es folgen die Unterschriften)
 
+9
+
 12
+
+Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
+genehmigt am 2. Okt. 1962 (AS 1962 1359 1357; BBl 1962 I 1365).
 
 0.822.713.9
 
-Zwangs- oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit. Übereink. Nr. 29
 
-Geltungsbereich am 25. April 201210
+Geltungsbereich am 19. Mai 201510
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -594,11 +597,12 @@ China
 Hongkonga
 Macaub
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Färöer
 Grönland
 Deutschland
+Dominica
 
 29. November 1955
 25. Juni
@@ -715,6 +719,8 @@ Deutschland
 1932
 13. Juni
 1956
+28. Februar
+1983 N
 
 1. Juli
 1997
@@ -730,12 +736,14 @@ Deutschland
 1933
 13. Juni
 1957
+28. Februar
+1983
 
 10
 
 AS 1973 1652, 1975 2492, 1982 830, 1985 287, 1991 622, 2002 2915, 2005 5013,
-2008 635 und 2012 2567. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2008 635, 2012 2567 und 2015 1619. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -746,12 +754,10 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
@@ -794,9 +800,9 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
+Kanada
+Kap Verde
 
-28. Februar
-1983 N
 5. Dezember 1956
 3. August
 1978 N
@@ -875,9 +881,11 @@ Kamerun
 1969 N
 7. Juni
 1960 N
+13. Juni
+2011
+3. April
+1979 N
 
-28. Februar
-1983
 5. Dezember 1957
 3. August
 1978
@@ -956,22 +964,24 @@ Kamerun
 1969
 7. Juni
 1960
+13. Juni
+2012
+3. April
+1979
 
 14
 
 0.822.713.9
 
-Zwangs- oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit. Übereink. Nr. 29
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Kap Verde
 Kasachstan
 Katar
 Kenia
@@ -995,6 +1005,7 @@ Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
@@ -1016,8 +1027,6 @@ Niue
 Tokelau
 Nicaragua
 
-3. April
-1979 N
 18. Mai
 2001
 12. März
@@ -1057,6 +1066,8 @@ Nicaragua
 1. November 1960 N
 19. November 1999
 11. November 1957 N
+4. Januar
+2013
 22. September 1960 N
 4. Januar
 1965 N
@@ -1091,8 +1102,6 @@ Nicaragua
 12. April
 1934
 
-3. April
-1979
 18. Mai
 2002
 12. März
@@ -1132,6 +1141,8 @@ Nicaragua
 1. November 1960
 19. November 2000
 11. November 1957
+4. Januar
+2014
 22. September 1960
 4. Januar
 1965
@@ -1174,8 +1185,7 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Niederlande
 Aruba
@@ -1393,13 +1403,12 @@ Inkrafttreten
 
 0.822.713.9
 
-Zwangs- oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit. Übereink. Nr. 29
 
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1579,8 +1588,7 @@ Arbeitnehmerschutz
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
