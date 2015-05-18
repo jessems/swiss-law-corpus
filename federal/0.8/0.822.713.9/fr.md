@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire"
 lang: "fr"
-version: "2012-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20120425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20120425-fr-pdf-a.pdf"
+version: "2015-05-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20150519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20150519-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Instrument de ratification déposé par la Suisse le 23 mai 1940
 Entrée en vigueur pour la Suisse le 23 mai 1941
 Amendée par les conventions nos 803 et 1164
 
-(Etat le 25
-
-avril 2012)
+(Etat le 19 mai 2015)
 
 La Conférence générale de l’Organisation internationale du Travail,
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -114,7 +112,7 @@ les autorités métropolitaines, soit les autorités centrales supérieures du t
 
 2
 
-Le travail forcé ou obligatoire
+Travail forcé ou obligatoire. Conv. no 29
 
 0.822.713.9
 
@@ -208,7 +206,7 @@ b.
 
 Que ce service ou travail est d’une nécessité actuelle ou imminente;
 
-Le travail forcé ou obligatoire
+Travail forcé ou obligatoire. Conv. no 29
 
 0.822.713.9
 
@@ -298,7 +296,7 @@ dans les mêmes conditions qu’aux travailleurs libres.
 
 6
 
-Le travail forcé ou obligatoire
+Travail forcé ou obligatoire. Conv. no 29
 
 0.822.713.9
 
@@ -407,7 +405,7 @@ précédent, les autorités compétentes devront tenir compte des divers éléme
 
 8
 
-Le travail forcé ou obligatoire
+Travail forcé ou obligatoire. Conv. no 29
 
 0.822.713.9
 
@@ -485,7 +483,7 @@ contenues, en vertu des alinéas ii et iii ci-dessus, dans sa déclaration anté
 
 10
 
-Le travail forcé ou obligatoire
+Travail forcé ou obligatoire. Conv. no 29
 
 0.822.713.9
 
@@ -548,9 +546,9 @@ féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962
 
 0.822.713.9
 
-Le travail forcé ou obligatoire
+Travail forcé ou obligatoire. Conv. no 29
 
-Champ d’application le 25 avril 20127
+Champ d’application le 19 mai 20157
 Etats parties
 
 Ratification
@@ -587,11 +585,14 @@ Burkina Faso
 Burundi*
 Cambodge
 Cameroun
+Canada
 Cap-Vert
 Chili
 Chine
 Hong Konga
 Macaob
+Chypre
+Colombie
 
 5 mars
 25 juin
@@ -623,6 +624,7 @@ Macaob
 11 mars
 24 février
 7 juin
+13 juin
 3 avril
 31 mai
 
@@ -656,6 +658,7 @@ Macaob
 1963 S
 1969 S
 1960 S
+2011
 1979 S
 1933
 
@@ -714,6 +717,8 @@ Macaob
 1969
 7 juin
 1960
+13 juin
+2012
 3 avril
 1979
 31 mai
@@ -721,20 +726,27 @@ Macaob
 
 6 juin
 13 juillet
+23 septembre
+4 mars
 
 1997
 1999
+1960 S
+1969
 
 1er juillet
 1997
 20 décembre 1999
+23 septembre 1960
+4 mars
+1970
 
 7
 
 Entrée en vigueur
 
 RO 1973 1652, 1975 2492, 1982 830, 1985 287, 1991 622, 2002 2915, 2005 5013,
-2008 635 et 2012 2567.
+2008 635, 2012 2567, 2015 1619.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -750,8 +762,6 @@ Ratification
 Déclaration de
 succession (S)
 
-Chypre
-Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -792,9 +802,11 @@ Guatemala
 Guinée
 Guinée-Bissau
 Guinée équatoriale
+Guyana
+Haïti
+Honduras
+Hongrie
 
-23 septembre
-4 mars
 23 octobre
 10 novembre
 20 septembre
@@ -835,13 +847,15 @@ Guinée équatoriale
 21 janvier
 21 février
 13 août
+8 juin
+4 mars
+21 février
+8 juin
 
 14
 
 Entrée en vigueur
 
-1960 S
-1969
 1978 S
 1960 S
 1960 S
@@ -882,10 +896,11 @@ Entrée en vigueur
 1959 S
 1977
 2001
+1966 S
+1958
+1957
+1956
 
-23 septembre 1960
-4 mars
-1970
 23 octobre
 1978
 10 novembre 1960
@@ -960,10 +975,18 @@ Entrée en vigueur
 1977
 13 août
 2002
+8 juin
+1966
+4 mars
+1959
+21 février
+1958
+8 juin
+1957
 
 0.822.713.9
 
-Le travail forcé ou obligatoire
+Travail forcé ou obligatoire. Conv. no 29
 
 Etats parties
 
@@ -973,10 +996,6 @@ succession (S)
 
 Entrée en vigueur
 
-Guyana
-Haïti
-Honduras
-Hongrie
 Inde
 Indonésie
 Iran
@@ -1005,6 +1024,7 @@ Macédoine
 Madagascar
 Malaisie
 Malawi
+Maldives
 Mali
 Malte
 Maroc
@@ -1015,15 +1035,12 @@ Moldova
 Mongolie
 Monténégro
 Mozambique
+Myanmar
+Namibie
+Nauru
+Népal
+Nicaragua
 
-8 juin
-1966 S
-4 mars
-1958
-21 février
-1957
-8 juin
-1956
 30 novembre 1954
 12 juin
 1950 S
@@ -1070,6 +1087,8 @@ Mozambique
 1er novembre 1960 S
 11 novembre 1957 S
 19 novembre 1999
+4 janvier
+2013
 22 septembre 1960 S
 4 janvier
 1965 S
@@ -1088,15 +1107,15 @@ Mozambique
 2006 S
 16 juin
 2003
-
-8 juin
-1966
 4 mars
-1959
-21 février
-1958
-8 juin
-1957
+1955
+15 novembre 2000
+5 septembre 1968 S
+3 janvier
+2002
+12 avril
+1934
+
 30 novembre 1955
 12 juin
 1950
@@ -1143,6 +1162,8 @@ Mozambique
 1er novembre 1960
 11 novembre 1957
 19 novembre 2000
+4 janvier
+2014
 22 septembre 1960
 4 janvier
 1965
@@ -1161,7 +1182,14 @@ Mozambique
 2007
 16 juin
 2004
-
+4 mars
+1956
+15 novembre 2001
+5 septembre 1968
+3 janvier
+2003
+12 avril
+1935
 15
 
 0.822.713.9
@@ -1174,11 +1202,6 @@ Ratification
 Déclaration de
 succession (S)
 
-Myanmar
-Namibie
-Nauru
-Népal
-Nicaragua
 Niger
 Nigéria
 Norvège
@@ -1194,7 +1217,6 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
 Curaçao
 Partie caraïbe (Bonaire,
@@ -1217,12 +1239,14 @@ Guernesey
 Ile de Man
 Iles Falkland
 Iles Vierges britanniques
+Jersey
+Montserrat
+Sainte-Hélène
+Russie
+Rwanda*
+Saint-Kitts-et-Nevis
+Saint-Marin
 
-4 mars
-15 novembre
-5 septembre
-3 janvier
-12 avril
 27 février
 17 octobre
 1er juillet
@@ -1240,13 +1264,7 @@ Iles Vierges britanniques
 31 mars
 31 mars
 31 mars
-31 mars
 
-1955
-2000
-1968 S
-2002
-1934
 1961 S
 1960 S
 1932
@@ -1264,16 +1282,7 @@ Iles Vierges britanniques
 1933
 1933
 1933
-1933
 
-4 mars
-1956
-15 novembre 2001
-5 septembre 1968
-3 janvier
-2003
-12 avril
-1935
 27 février
 1961
 17 octobre
@@ -1304,8 +1313,6 @@ Iles Vierges britanniques
 1934
 31 mars
 1934
-31 mars
-1934
 
 31 mars
 31 mars
@@ -1326,6 +1333,13 @@ Iles Vierges britanniques
 3 juin
 3 juin
 3 juin
+3 juin
+3 juin
+3 juin
+23 juin
+23 mai
+12 octobre
+1er février
 
 1933
 1933
@@ -1346,6 +1360,13 @@ Iles Vierges britanniques
 1931
 1931
 1931
+1931
+1931
+1931
+1956
+2001 S
+2000
+1995
 
 31 mars
 31 mars
@@ -1366,6 +1387,13 @@ Iles Vierges britanniques
 3 juin
 3 juin
 3 juin
+3 juin
+3 juin
+3 juin
+23 juin
+23 mai
+12 octobre
+1er février
 
 16
 
@@ -1390,10 +1418,17 @@ Entrée en vigueur
 1932
 1932
 1932
+1932
+1932
+1932
+1957
+2002
+2001
+1996
 
 0.822.713.9
 
-Le travail forcé ou obligatoire
+Travail forcé ou obligatoire. Conv. no 29
 
 Etats parties
 
@@ -1401,13 +1436,6 @@ Ratification
 Déclaration de
 succession (S)
 
-Jersey
-Montserrat
-Sainte-Hélène
-Russie
-Rwanda*
-Saint-Kitts-et-Nevis
-Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Salomon, Iles
@@ -1443,14 +1471,10 @@ Uruguay
 Vanuatu
 Venezuela
 Vietnam
+Yémen
+Zambie
+Zimbabwe
 
-3 juin
-3 juin
-3 juin
-23 juin
-23 mai
-12 octobre
-1er février
 21 octobre
 14 mai
 6 août
@@ -1486,16 +1510,12 @@ Vietnam
 28 août
 20 novembre
 5 mars
+29 juillet
+2 décembre
+27 août
 
 Entrée en vigueur
 
-1931
-1931
-1931
-1956
-2001 S
-2000
-1995
 1998 S
 1980 S
 1985 S
@@ -1531,21 +1551,10 @@ Entrée en vigueur
 2006
 1944
 2007
+1976
+1964 S
+1998
 
-3 juin
-1932
-3 juin
-1932
-3 juin
-1932
-23 juin
-1957
-23 mai
-2002
-12 octobre
-2001
-1er février
-1996
 31 mai
 1995
 14 mai
@@ -1564,7 +1573,8 @@ Entrée en vigueur
 1961
 25 octobre
 1965
-1er janvier 1993
+1er janvier
+1993
 29 mai
 1992
 18 novembre 1960
@@ -1605,26 +1615,17 @@ Entrée en vigueur
 20 novembre 1945
 5 mars
 2008
+29 juillet
+1977
+2 décembre 1964
+27 août
+1999
 
 17
 
 0.822.713.9
 
-Protection des travailleurs
-
 Etats parties
-
-Ratification
-Déclaration de
-succession (S)
-
-Yémen
-Zambie
-Zimbabwe
-
-29 juillet
-2 décembre
-27 août
 
 *
 
@@ -1634,31 +1635,20 @@ b
 
 18
 
+Protection des travailleurs
+
+Ratification
+Déclaration de
+succession (S)
+
 Entrée en vigueur
 
-1976
-1964 S
-1998
-
-29 juillet
-2 décembre
-27 août
-
-1977
-1964
-1999
-
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation internationale
-du travail: www.ilo.org/ilolex/french/convdisp1.htm
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation internationale du travail: www.ilo.org/ilolex/french/convdisp1.htm ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 Du 3 juin 1931 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
-Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est
-applicable à la RAS Hong Kong à partir du 1er juillet 1997
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la
 convention est applicable à la Région administrative spéciale de Macao, à partir du
 20 déc. 1999.
