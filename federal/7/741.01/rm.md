@@ -4,8 +4,8 @@ sr: "741.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)"
 lang: "rm"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20150101/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20150101-rm-pdf-a.pdf"
+version: "2015-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20150520/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20150520-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,10 @@ nagina validitad legala.
 
 Lescha davart il traffic sin via
 (LTV)1
-dals 19 da december 1958 (versiun dal 1. da schaner 2015)
+dals 19 da december 1958 (versiun dals 20 da matg 2015)
 
-Attenziun: Las midadas per ils 20.05.2015 n’èn betg anc integradas.
+Attenziun: Las midadas per il 01.07.2016 n’èn betg anc integradas.
+Attenziun: Las midadas per il 01.10.2016 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin ils artitgels 82 alineas 1 e 2, 110 alinea 1 litera a, 122 alinea 1 e 123
@@ -3979,6 +3980,9 @@ Princips
 2 En collavuraziun cun ils chantuns maina el in sistem d’infurmaziun
 
 davart las controllas dal traffic sin via. Quel consista dad:
+
+56
+
 a.
 
 in sistem per registrar las controllas dal traffic sin via (sistem
@@ -3989,25 +3993,21 @@ b.
 in sistem per evaluar las controllas dal traffic sin via (sistem
 d’evaluaziun).
 
-3 Ils chantuns endateschan en il sistem da registraziun las datas ch’èn
-
-vegnidas registradas en connex cun las controllas dal traffic sin via.
-
-56
-
 741.01
 
 Lescha federala
 
+3 Ils chantuns endateschan en il sistem da registraziun las datas ch’èn
+
+vegnidas registradas en connex cun las controllas dal traffic sin via.190
 4 Il Cussegl federal po obligar ulteriurs posts d’endatar datas da con-
 
 trollas dal traffic sin via, sche quai gida ad ademplir incumbensas tenor
 l’artitgel 89p.
 Art. 89p
-Il sistem d’infurmaziun serva ad ademplir las suandantas incumbensas:
-
 Intent
 
+Il sistem d’infurmaziun serva ad ademplir las suandantas incumbensas:
 a.
 
 il sistem da registraziun: gida las autoritads cumpetentas a realisar proceduras administrativas e penalas cunter manischunzs;
@@ -4016,7 +4016,7 @@ b.
 
 il sistem d’evaluaziun:
 1. ad ademplir las obligaziuns da rapportar che resultan da la
-cunvegna dals 21 da zercladur 1999190 tranter la Confederaziun svizra e la Communitad europeica davart il traffic
+cunvegna dals 21 da zercladur 1999191 tranter la Confederaziun svizra e la Communitad europeica davart il traffic
 da rauba e da persunas sin via e cun la viafier,
 2. ad evaluar ed ad analisar controllas dal traffic sin via,
 3. ad elavurar la basa per la politica da la segirezza dal traffic.
@@ -4067,13 +4067,12 @@ ils posts ch’èn cumpetents per l’endataziun.
 2 Ils posts tenor l’alinea 1 litera b dastgan elavurar mo las datas da
 
 quellas controllas che pertutgan lur champ da cumpetenza.
-3 Il Cussegl federal po permetter ad ulteriurs posts d’elavurar las datas
-
-dal sistem d’evaluaziun, en spezial tras ina procedura d’invista.
 
 190
 
-CS 0.740.72
+La rectificaziun da la CdR da la l’AF dals 6 da matg 2015 concerna mo il text franzos
+(CULF 2015 1387).
+191 CS 0.740.72
 
 57
 
@@ -4081,6 +4080,9 @@ CS 0.740.72
 
 Traffic sin via
 
+3 Il Cussegl federal po permetter ad ulteriurs posts d’elavurar las datas
+
+dal sistem d’evaluaziun, en spezial tras ina procedura d’invista.
 Art. 89s
 Colliaziun cun
 auters sistems
@@ -4147,7 +4149,7 @@ l’organisaziun e la dimensiun da la statistica da las controllas
 dal traffic sin via.
 
 V. titel: Disposiziuns penalas
-Art. 90191
+Art. 90192
 Violaziun da las
 reglas da traffic
 
@@ -4158,14 +4160,8 @@ multa.
 2 Tgi che chaschuna u prenda en cumpra – tras ina greva violaziun da
 
 las reglas da traffic – in privel serius per la segirezza d’autras persunas
-vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti
-pecuniar.
-3 Tgi
 
-che accepta la gronda ristga da chaschunar in accident cun
-persunas grevamain blessadas u cun victimas – tras ina violaziun
-
-191
+192
 
 58
 
@@ -4176,11 +4172,18 @@ Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1.
 
 Lescha federala
 
+vegn chastià cun in chasti da detenziun da fin 3 onns u cun in chasti
+pecuniar.
+3 Tgi
+
+che accepta la gronda ristga da chaschunar in accident cun
+persunas grevamain blessadas u cun victimas – tras ina violaziun
 sapientiva da las reglas da traffic fundamentalas – particularmain cun
 betg resguardar massivamain la sveltezza maximala admessa, cun
 surpassar giagliardamain u cun sa participar temerariamain ad ina
 cursa betg permessa da vehichels a motor, vegn chastià cun in chasti
 da detenziun dad 1 fin 4 onns.
+
 4 L’alinea
 
 3 è ademplì en mintga cas, sche la sveltezza maximala
@@ -4202,10 +4205,10 @@ d.
 almain 80 km/h, nua che la sveltezza maximala è dapli che
 80 km/h.
 
-5 L’artitgel 237 cifra 2 dal Cudesch penal svizzer192 na vegn betg
+5 L’artitgel 237 cifra 2 dal Cudesch penal svizzer193 na vegn betg
 
 applitgà en quests cas.
-Art. 90a193
+Art. 90a194
 Confiscaziun e
 reutilisaziun da
 vehichels a
@@ -4227,7 +4230,7 @@ violaziuns da las reglas da traffic.
 
 e fixar l’utilisaziun dal retgav, main ils custs da reutilisaziun e da
 procedura.
-Art. 91194
+Art. 91195
 Manischar en
 in stadi inabel
 da manischar
@@ -4251,21 +4254,13 @@ c.
 
 maina in vehichel betg motorisà en in stadi inabel da manischar.
 
-2 Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar
-
-vegn chastià, tgi che:
-a.
-
-maina in vehichel a motor en in stadi d’alcoholisaziun cun ina
-concentraziun qualifitgada d’alcohol en il flad u en il sang195;
-
-192
 193
+194
 
 CS 311.0
 Integrà tras la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
 2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
-194 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
+195 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
 2014 (CULF 2012 6291, 2013 4669; Fegl uffizial federal 2010 8447)
 
 59
@@ -4274,12 +4269,20 @@ Integrà tras la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1.
 
 Traffic sin via
 
+2 Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar
+
+vegn chastià, tgi che:
+a.
+
+maina in vehichel a motor en in stadi d’alcoholisaziun cun ina
+concentraziun qualifitgada d’alcohol en il flad u en il sang196;
+
 b.
 
 è per auters motivs inabel da manischar e maina in vehichel a
 motor.
 
-Art. 91a196
+Art. 91a197
 Impediment
 da mesiras
 per constatar
@@ -4299,7 +4302,7 @@ detenziun da fin 3 onns u cun in chasti pecuniar.
 2 Il chasti è ina multa, sch’il delinquent ha manà in vehichel betg
 
 motorisà u sch’el è stà participà ad in accident sco utilisader da la via.
-Art. 92197
+Art. 92198
 1 Cun ina multa vegn chastià, tgi che violescha en cas d’in accident las
 Violaziun da
 las obligaziuns
@@ -4308,7 +4311,7 @@ en cas d’accident obligaziuns che questa lescha al adossescha.
 
 chastià, tgi che – sco manischunz – ha mazzà u blessà ina persuna en
 in accident da traffic ed è fugì.
-Art. 93198
+Art. 93199
 Vehichels betg
 segirs per il
 manaschi
@@ -4320,7 +4323,25 @@ in chasti da detenziun fin 3 onns u cun in chasti pecuniar. Sch’il
 delinquent agescha per negligientscha, vegn el chastià cun ina multa.
 2 Cun ina multa vegn chastià, tgi che:
 
-195
+196
+
+La disposiziun davart la concentraziun d’alcohol en il flad è applitgabla a partir da l’entrada en vigur da l’art. 55 al. 3, 3bis, 6 e 6bis tenor la cifra I da la LF dals 15 da zercladur
+2012 e da l’Ordinaziun da l’Assamblea federala dals 15 da zercladur 2012 davart las
+limitas d’alcohol en il traffic sin via
+197 Integrà tras la cifra I da la LF dals 14 da december 2001 (CULF 2002 2767, 2004 2849;
+Fegl uffizial federal 1999 4462). Versiun tenor la cifra I da la LF dals 15 da zercladur
+2012, en vigur dapi il 1. da schaner 2013 (CULF 2012 6291; Fegl uffizial federal
+2010 8447)
+198 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
+2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
+199 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
+2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
+
+60
+
+741.01
+
+Lescha federala
 
 a.
 
@@ -4331,28 +4352,10 @@ b.
 
 è responsabel per la segirezza dal manaschi d’in vehichel sco
 possessur u en la medema moda sco in possessur e tolerescha
-
-La disposiziun davart la concentraziun d’alcohol en il flad è applitgabla a partir da l’entrada en vigur da l’art. 55 al. 3, 3bis, 6 e 6bis tenor la cifra I da la LF dals 15 da zercladur
-2012 e da l’Ordinaziun da l’Assamblea federala dals 15 da zercladur 2012 davart las
-limitas d’alcohol en il traffic sin via
-196 Integrà tras la cifra I da la LF dals 14 da december 2001 (CULF 2002 2767, 2004 2849;
-Fegl uffizial federal 1999 4462). Versiun tenor la cifra I da la LF dals 15 da zercladur
-2012, en vigur dapi il 1. da schaner 2013 (CULF 2012 6291; Fegl uffizial federal
-2010 8447)
-197 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
-2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
-198 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
-2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
-
-60
-
-741.01
-
-Lescha federala
-
 sapientivamain u per negligientscha il diever dal vehichel che
 na correspunda betg a las prescripziuns.
-Art. 94199
+
+Art. 94200
 Enguladitsch
 d’in vehichel
 per il diever
@@ -4380,10 +4383,10 @@ motor ch’è vegnì confidà ad el per viadis, per ils quals el n’è evidenta
 
 main. Sch’il delinquent è in confamigliar u in famigliar dal possessur,
 vegn il chasti dà mo sin dumonda.
-5 L’artitgel 141 dal Cudesch penal svizzer200 na vegn betg applitgà en
+5 L’artitgel 141 dal Cudesch penal svizzer201 na vegn betg applitgà en
 quests cas.
 
-Art. 95201
+Art. 95202
 Manischar senza
 autorisaziun
 
@@ -4406,17 +4409,12 @@ c.
 maina in vehichel a motor, schebain ch’il permiss da
 manischar a prova è scadì;
 
-d.
-
-fa viadis d’emprender a manischar senza permiss d’emprender
-a manischar ubain senza l’accumpagnament prescrit;
-
-199
+200
 
 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
 2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
-200 CS 311.0
-201 Versiun tenor la cifra I da la LF dal 17 da december 2010, en vigur dapi il 1. da schaner
+201 CS 311.0
+202 Versiun tenor la cifra I da la LF dal 17 da december 2010, en vigur dapi il 1. da schaner
 2012 (CULF 2011 3267; Fegl uffizial federal 2010 3917 3927)
 
 61
@@ -4424,6 +4422,11 @@ Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1.
 741.01
 
 Traffic sin via
+
+d.
+
+fa viadis d’emprender a manischar senza permiss d’emprender
+a manischar ubain senza l’accumpagnament prescrit;
 
 e.
 
@@ -4463,7 +4466,7 @@ b.
 maina ina manadira, schebain ch’igl è vegnì scumandà ad el da
 manar in char tratg d’animals.
 
-Art. 96202
+Art. 96203
 Manischar senza
 document dal
 vehichel, senza
@@ -4498,9 +4501,7 @@ collià in chasti pecuniar. En cas levs è il chasti in chasti pecuniar.
 3 A las medemas smanatschas da chasti è suttamess il possessur ubain
 
 la persuna che dispona en ses lieu dal vehichel, sche la cuntravenziun
-l’era enconuschenta u l’avess pudì esser enconuschenta, sch’ella u el
-avess dà l’attenziun duida.
-202
+203
 
 62
 
@@ -4511,7 +4512,9 @@ Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1.
 
 Lescha federala
 
-Art. 97203
+l’era enconuschenta u l’avess pudì esser enconuschenta, sch’ella u el
+avess dà l’attenziun duida.
+Art. 97204
 Abus da
 documents
 e da numers
@@ -4520,7 +4523,7 @@ d’immatriculaziun
 1 Cun in chasti da detenziun da fin 3 onns u cun in chasti pecuniar
 
 vegn chastià, tgi che:
-a.204 dovra documents u numers d’immatriculaziun che n’èn betg
+a.205 dovra documents u numers d’immatriculaziun che n’èn betg
 destinads per el u per ses vehichel;
 b.
 
@@ -4552,10 +4555,10 @@ s’appropriescha intenziunadamain numers d’immatriculaziun
 sin via illegala, per als duvrar u per als laschar duvrar d’autras
 persunas.
 
-2 Las disposiziuns spezialas dal Cudesch penal svizzer205 na vegnan
+2 Las disposiziuns spezialas dal Cudesch penal svizzer206 na vegnan
 
 betg applitgadas en quests cas.
-Art. 98206
+Art. 98207
 Signals e
 marcaziuns
 
@@ -4578,14 +4581,14 @@ d.
 plazzescha senza autorisaziun d’ina autoritad in signal u ina
 marcaziun.
 
-203
+204
 
 Versiun tenor la cifra I da la LF dal 1. d’october 2010, en vigur dapi il 1. da schaner 2012
 (CULF 2011 4925; Fegl uffizial federal 2010 4137 4149)
-204 Rectificaziun da la Cumissiun da redacziun da l’Assamblea federala dals 10 da december
+205 Rectificaziun da la Cumissiun da redacziun da l’Assamblea federala dals 10 da december
 2013, publitgà ils 27 da december 2013 (CULF 2013 5577)
-205 CS 311.0
-206 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
+206 CS 311.0
+207 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
 2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
 
 63
@@ -4594,7 +4597,7 @@ Versiun tenor la cifra I da la LF dal 1. d’october 2010, en vigur dapi il 1. d
 
 Traffic sin via
 
-Art. 98a207
+Art. 98a208
 Avertiments
 cunter controllas
 da traffic
@@ -4610,7 +4613,7 @@ u indrizs ch’èn destinads per difficultar, per destruir u per render nuneffiz
 b.
 
 gida ad effectuar ils causals tenor litera a (art. 25 dal Cudesch
-penal svizzer208).
+penal svizzer209).
 
 2 Ils organs da controlla mettan tals apparats u tals indrizs en segirezza.
 
@@ -4648,19 +4651,19 @@ da staziunament en in auter chantun – na dumonda betg entaifer il
 termin in nov document dal vehichel, vegn chastià cun ina multa fin
 100 francs.
 3. Il manischunz dal vehichel che na porta betg cun sai ils documents u
-las permissiuns necessaris, vegn chastià cun ina multa.209
+las permissiuns necessaris, vegn chastià cun ina multa.210
 3.bis Tgi che refusa da preschentar als organs da controlla sin dumonda
 ils documents u las permissiuns necessaris, vegn chastià cun ina
-multa.210
+multa.211
 
-207
+208
 
 Integrà tras la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
 2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
-208 CS 311.0
-209 Versiun tenor la cifra II da la LF dals 6 d’october 1995, en vigur dapi il 1. da settember
+209 CS 311.0
+210 Versiun tenor la cifra II da la LF dals 6 d’october 1995, en vigur dapi il 1. da settember
 1996 (CULF 1996 1075; Fegl uffizial federal 1993 III 769)
-210 Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+211 Integrà tras la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (CULF 1975 1257 1268 art. 1; Fegl uffizial federal 1973 II 1173)
 
 64
@@ -4669,12 +4672,12 @@ Integrà tras la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1.
 
 Lescha federala
 
-4. …211
+4. …212
 5. Tgi che imitescha alarms spezials dals pumpiers, da la sanitad, da la
 polizia, da la duana, da la posta da muntogna,
 tgi che sa permetta da duvrar ils segns caracteristics da la polizia da
 traffic,
-vegn chastià cun ina multa.212
+vegn chastià cun ina multa.213
 6. Tgi che dovra senza permissiun autpledaders vi da vehichels a
 motor, vegn chastià cun ina multa.
 7. Tgi che organisescha senza permissiun occurrenzas da sport d’automobils u da velos ubain viadis da prova da tals u tgi che na prenda
@@ -4684,17 +4687,17 @@ vehichel, porta cun sai en in tal u dovra en inqual furma apparats u
 indrizs che difficulteschan, disturban u pon impedir a las autoritads da
 controllar il traffic sin via,
 tgi che cooperescha per far reclama per tals apparats u indrizs,
-vegn chastià cun ina multa.213
+vegn chastià cun ina multa.214
 Art. 100
 Chastiabladad
 
 1. Sche questa lescha na fixescha betg explicitamain insatge auter, è
 chastiabel er il malfatg per negligientscha.
-En cas spezialmain levs poi vegnir renunzià da dar il chasti.214
+En cas spezialmain levs poi vegnir renunzià da dar il chasti.215
 2. Il patrun u il superiur che ha incità il manischunz dal vehichel a
 motor da commetter in malfatg tenor questa lescha u che n’ha betg
 impedì in tal tenor sias pussaivladads, è suttamess a la medema
-smanatscha da chasti sco il manischunz.215
+smanatscha da chasti sco il manischunz.216
 Sche per il malfatg è smanatschada mo ina multa, po il derschader
 chastiar il manischunz pli indulgentamain u renunziar a ses chasti,
 sche las circumstanzas giustifitgeschan quai.
@@ -4702,11 +4705,11 @@ sche las circumstanzas giustifitgeschan quai.
 l’accumpagnader, sch’el ha violà las obligaziuns ch’el aveva obtegnì
 cun surpigliar l’accumpagnament.
 
-211
 212
 213
 214
 215
+216
 
 Abolì tras la cifra I da la LF dal 1. d’october 2010, en vigur dapi il 1. da schaner 2012
 (CULF 2011 4925; Fegl uffizial federal 2010 4137 4149)
@@ -4727,7 +4730,7 @@ Traffic sin via
 
 Il scolar d’autoscola è responsabel, sch’el avess pudì evitar ina
 cuntravenziun tenor il stadi da sia scolaziun.
-4.216 Il manischunz d’in auto da pumpiers, da sanitad, da polizia u da
+4.217 Il manischunz d’in auto da pumpiers, da sanitad, da polizia u da
 la duana n’è betg chastiabel, sch’el na resguarda betg las reglas da
 traffic ed ordinaziuns spezialas sin in viadi da servetsch urgent,
 uschenavant ch’el ha dà ils alarms necessaris e tut l’attenziun duida
@@ -4747,12 +4750,12 @@ betg a la giurisdicziun penala estra.
 
 dentant betg in chasti da detenziun, sch’il dretg dal lieu dal malfatg na
 prevesa betg in tal.
-Art. 102217
+Art. 102218
 Relaziun cun
 autras leschas
 penalas
 
-1 Las disposiziuns generalas dal Cudesch penal svizzer218 èn applitga-
+1 Las disposiziuns generalas dal Cudesch penal svizzer219 èn applitga-
 
 blas, nun che questa lescha cuntegnia prescripziuns divergentas.
 2 Las disposiziuns spezialas dal Cudesch penal svizzer restan resalva-
@@ -4774,13 +4777,13 @@ prescripziuns executivas ch’el ha prendì tar questa lescha.
 chastis per decisiuns che n’èn betg inscrittas en il register penal
 federal.
 
-216
+217
 
 Versiun tenor la cifra 14 da la Lescha da duana dals 18 da mars 2005, en vigur dapi il 1. da
 matg 2007 (CULF 2007 1411; Fegl uffizial federal 2004 567)
-217 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
+218 Versiun tenor la cifra I da la LF dals 20 da mars 1975, en vigur dapi il 1. d’avust 1975
 (CULF 1975 1257 1268 art. 1; Fegl uffizial federal 1973 II 1173)
-218 CS 311.0
+219 CS 311.0
 
 66
 
@@ -4789,7 +4792,7 @@ matg 2007 (CULF 2007 1411; Fegl uffizial federal 2004 567)
 Lescha federala
 
 VI. titel: Disposiziuns transitoricas e finalas
-Art. 104219
+Art. 104220
 Annunzias
 
 1 Las
@@ -4804,7 +4807,7 @@ da traffic las cuntravenziuns grevas u repetidas cunter questa lescha u
 cunter las prescripziuns d’execuziun dal Cussegl federal, las qualas èn
 vegnidas commessas d’interpresas da transport sin via, ch’èn activas
 en il traffic da persunas u da rauba, sco er da lur collavuraturs.
-Art. 104a220
+Art. 104a221
 Register
 da vehichels
 e da possessurs
@@ -4818,31 +4821,31 @@ automatisà da vehichels e da possessurs da vehichels (MOFIS).
 a.
 
 controlla da l’admissiun al traffic, da l’assicuranza da vehichel,
-dal pajament da dazi e dal pajament da taglia tenor LTAut221;
+dal pajament da dazi e dal pajament da taglia tenor LTAut222;
 
 b.
 
 far la statistica da vehichels;
 
-c.222 identificaziun dal possessur, protecziun da las victimas da
+c.223 identificaziun dal possessur, protecziun da las victimas da
 traffic e retschertga da persunas u da vehichels;
 d.
 
 occupaziun e locaziun dals vehichels per l’armada, per il servetsch da protecziun civila e per il provediment economic dal
 pajais;
 
-e.223 execuziun da la reducziun da las emissiuns da CO2 tar ils autos
+e.224 execuziun da la reducziun da las emissiuns da CO2 tar ils autos
 da persunas.
 3 Il register cuntegna tut ils vehichels ch’èn admess actualmain e ch’èn
 
-vegnids admess pli baud en Svizra, ils nums, las datas da naschientscha, las adressas ed ils stadis d’origin dals possessurs sco er indicaziuns davart lur assicuranza da responsabladad.224
+vegnids admess pli baud en Svizra, ils nums, las datas da naschientscha, las adressas ed ils stadis d’origin dals possessurs sco er indicaziuns davart lur assicuranza da responsabladad.225
 
-219
 220
 221
 222
 223
 224
+225
 
 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
 2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
@@ -4888,11 +4891,11 @@ b.
 
 l’Uffizi federal da statistica, da las datas dals vehichels;
 
-c.225 il Biro naziunal d’assicuranza ed il Fond naziunal da garanzia
+c.226 il Biro naziunal d’assicuranza ed il Fond naziunal da garanzia
 uschenavant che quai è necessari per ademplir lur incumbensas. Quests dus èn autorisads en il rom da las disposiziuns da
 questa lescha da dar vinavant datas dal register a terzas persunas;
-d.226 ils organs da polizia e da duana ed il Servetsch d’infurmaziun
-da la Confederaziun (SIC)227, da las datas necessarias per la
+d.227 ils organs da polizia e da duana ed il Servetsch d’infurmaziun
+da la Confederaziun (SIC)228, da las datas necessarias per la
 controlla da l’admissiun al traffic, da l’identificaziun dal possessur e da sia assicuranza sco er da la retschertga da persunas
 u da vehichels;
 e.
@@ -4901,11 +4904,11 @@ ils organs da duana, da las datas ch’èn necessarias per la controlla dal paja
 Lescha federala dals 21 da zercladur 1996 davart la taglia sin
 ils automobils;
 
-f.228 l’Uffizi federal d’energia per l’execuziun da la reducziun da
+f.229 l’Uffizi federal d’energia per l’execuziun da la reducziun da
 las emissiuns da CO2 tar ils autos da persunas.
 6 Il Cussegl federal fixescha ils detagls, en spezial:
 
-225
+226
 
 a.
 
@@ -4918,13 +4921,13 @@ da tegnair en salv quellas;
 
 Versiun tenor la cifra I da la LF dals 4 d’october 2002, en vigur dapi il 1. d’october 2003
 (CULF 2003 222 3368; Fegl uffizial federal 2002 4397)
-226 Versiun tenor la cifra I 7 da l’Ordinaziun dals 12 da december 2008 davart l’adattaziun da
+227 Versiun tenor la cifra I 7 da l’Ordinaziun dals 12 da december 2008 davart l’adattaziun da
 disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal Servetsch
 d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schaner 2009 (CULF 2008 6261)
-227 Expressiun tenor la cifra I 8 da l’Ordinaziun dals 4 da december 2009 davart l’adattaziun
+228 Expressiun tenor la cifra I 8 da l’Ordinaziun dals 4 da december 2009 davart l’adattaziun
 da disposiziuns legalas pervia da la creaziun dal Servetsch d’infurmaziun da la Confederaziun, en vigur dapi il 1. da schaner 2010 (CULF 2009 6921) Questa midada è vegnida
 resguardada en l’entir decret
-228 Integrà tras la cifra II da la LF dals 18 da mars 2011, en vigur dapi il 1. da matg 2012
+229 Integrà tras la cifra II da la LF dals 18 da mars 2011, en vigur dapi il 1. da matg 2012
 (CULF 2012 351; Fegl uffizial federal 2010 973)
 
 68
@@ -4945,7 +4948,7 @@ e.
 
 l’organisaziun e la gestiun dal sistem da datas automatisà;
 
-f.229 la collavuraziun cun las autoritads ed organisaziuns pertutgadas;
+f.230 la collavuraziun cun las autoritads ed organisaziuns pertutgadas;
 g.
 
 las autoritads, a las qualas pon vegnir communitgadas datas en
@@ -4958,14 +4961,14 @@ la segirezza da las datas.
 7 Il Cussegl federal po permetter ad autoritads dal Principadi da Liech-
 
 tenstein che adempleschan incumbensas tenor ils alineas 4 e 5, la participaziun da manar e da duvrar il register.
-Art. 104b230
+Art. 104b231
 Register
 da mesiras
 administrativas
 
 1 L’UVIAS maina – en collavuraziun cun ils chantuns – in register
 
-automatisà da mesiras administrativas (ADMAS).231
+automatisà da mesiras administrativas (ADMAS).232
 2 Il register serva ad ademplir las suandantas incumbensas legalas:
 
 a.
@@ -4983,7 +4986,7 @@ far la statistica da mesiras administrativas.
 3 Il register cuntegna tut las mesiras administrativas ch’èn vegnidas
 
 disponidas d’autoritads svizras u d’autoritads estras cunter persunas
-domiciliadas en Svizra:232
+domiciliadas en Svizra:233
 a.
 
 refusaziun e privaziun da documents e da permissiuns;
@@ -5013,15 +5016,15 @@ g.
 
 cundiziuns;
 
-229
+230
 
 Versiun tenor la cifra I da la LF dals 4 d’october 2002, en vigur dapi il 1. d’october 2003
 (CULF 2003 222 3368; Fegl uffizial federal 2002 4397)
-230 Integrà tras la cifra I da la LF dals 18 da zercladur 1999, en vigur dapi il 1. da schaner
+231 Integrà tras la cifra I da la LF dals 18 da zercladur 1999, en vigur dapi il 1. da schaner
 2001 (CULF 2000 2795; Fegl uffizial federal 1997 IV 1293)
-231 Versiun tenor la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da december
+232 Versiun tenor la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da december
 2005 (CULF 2002 2767, 2004 5053 art. 1 al. 2; Fegl uffizial federal 1999 4462)
-232 Versiun tenor la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da favrer
+233 Versiun tenor la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da favrer
 2005 (CULF 2002 2767, 2004 5053 art. 1 al. 2; Fegl uffizial federal 1999 4462)
 
 69
@@ -5042,13 +5045,13 @@ j.
 
 aboliziun u midada da mesiras tenor las literas a fin i;
 
-k.233 prolungaziun da la limitaziun temporara dal permiss da manischar a prova;
-l.234 scadenza dal permiss da manischar a prova;
-m.235 annullaziun u midada da mesiras tenor las literas a fin l;
+k.234 prolungaziun da la limitaziun temporara dal permiss da manischar a prova;
+l.235 scadenza dal permiss da manischar a prova;
+m.236 annullaziun u midada da mesiras tenor las literas a fin l;
 4 Ultra da l’UVIAS elavuran las autoritads federalas e chantunalas
 
 ch’èn cumpetentas per conceder e per retrair ils permiss las datas da
-persunas en il register.236
+persunas en il register.237
 5 En il rom da las proceduras per giuditgar cuntravenziuns dal traffic
 
 sin via pon las autoritads da persecuziun penala e las autoritads
@@ -5096,15 +5099,15 @@ Cussegl federal po permetter ad autoritads dal Principadi da
 Liechtenstein, che adempleschan incumbensas tenor ils alineas 4 e 5,
 la participaziun da manar e da duvrar il register.
 
-233
+234
 
 Integrà tras la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da december
 2005 (CULF 2002 2767, 2004 5053 art. 1 al. 2; Fegl uffizial federal 1999 4462)
-234 Integrà tras la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da december
-2005 (CULF 2002 2767, 2004 5053 art. 1 al. 2; Fegl uffizial federal 1999 4462)
 235 Integrà tras la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da december
 2005 (CULF 2002 2767, 2004 5053 art. 1 al. 2; Fegl uffizial federal 1999 4462)
-236 Versiun tenor la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da december
+236 Integrà tras la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da december
+2005 (CULF 2002 2767, 2004 5053 art. 1 al. 2; Fegl uffizial federal 1999 4462)
+237 Versiun tenor la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da december
 2005 (CULF 2002 2767, 2004 5053 art. 1 al. 2; Fegl uffizial federal 1999 4462)
 
 70
@@ -5113,7 +5116,7 @@ Integrà tras la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. 
 
 Lescha federala
 
-Art. 104c237
+Art. 104c238
 Register
 d’autorisaziuns
 da manischar
@@ -5173,7 +5176,7 @@ da tut las datas en il rom da proceduras per giuditgar cuntravenziuns dal traffi
 
 6 Il Cussegl federal fixescha ils detagls, en spezial:
 
-237
+238
 
 a.
 
@@ -5222,7 +5225,7 @@ la segirezza da las datas.
 
 tenstein, che adempleschan incumbensas tenor ils alineas 4 e 5, la
 participaziun da manar e da duvrar il register.
-Art. 104d238
+Art. 104d239
 Register da tips
 da vehichels
 
@@ -5280,14 +5283,14 @@ las autoritads federalas e chantunalas ch’èn cumpetentas per
 l’admissiun da vehichels sco er ils posts ch’èn designads per
 realisar las controllas uffizialas da vehichels;
 
-b.239 ils organs da polizia e da duana sco er il servetsch d’infurmaziun da la Confederaziun.
+b.240 ils organs da polizia e da duana sco er il servetsch d’infurmaziun da la Confederaziun.
 5 Il Cussegl federal fixescha ils detagls, en spezial:
 
-238
+239
 
 Integrà tras la cifra I da la LF dals 14 da december 2001, en vigur dapi il 1. da favrer 2005
 (CULF 2002 2767, 2004 5053 art. 1 al. 1; Fegl uffizial federal 1999 4462)
-239 Versiun tenor la cifra I 7 da l’Ordinaziun dals 12 da december 2008 davart l’adattaziun da
+240 Versiun tenor la cifra I 7 da l’Ordinaziun dals 12 da december 2008 davart l’adattaziun da
 disposiziuns legalas pervia dal transferiment da las unitads d’infurmaziun dal Servetsch
 d’analisa e prevenziun al DDPS, en vigur dapi il 1. da schaner 2009 (CULF 2008 6261)
 
@@ -5356,8 +5359,8 @@ auter chantun, pon vegnir suttamess a la taglia en il nov chantun da
 staziunament a partir da quel di, al qual els vegnan u avessan stuì
 vegnir munids cun il document dal vehichel e cun ils numers d’immatriculaziun dal nov chantun da staziunament. L’anteriur chantun da
 staziunament sto restituir las taglias ch’eran vegnidas incassadas per
-ina perioda posteriura a quest termin.240
-3 …241
+ina perioda posteriura a quest termin.241
+3 …242
 4 Ils chantuns pon suttametter a la taglia ils vehichels a motor da la
 
 Confederaziun per lur diever ordaifer il servetsch. Ils velos da la
@@ -5374,11 +5377,11 @@ premissas per suttametter a la taglia ils vehichels a motor esters che
 restan per in temp pli lung en Svizra. Cumpetent d’incassar la taglia è
 il chantun, en il qual in tal vehichel sa chatta.
 
-240
+241
 
 Versiun tenor la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
 2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
-241 Abolì tras la cifra I da la LF dal 1. d’october 2010, en vigur dapi il 1. da schaner 2012
+242 Abolì tras la cifra I da la LF dal 1. d’october 2010, en vigur dapi il 1. da schaner 2012
 (CULF 2011 4925; Fegl uffizial federal 2010 4137 4149)
 
 73
@@ -5395,7 +5398,7 @@ da la lescha
 
 exequir questa lescha e designescha las autoritads federalas ch’èn
 cumpetentas per la realisar. El po autorisar l’UVIAS da reglar
-detagls.242
+detagls.243
 2 Dal
 
 rest realiseschan ils chantuns questa lescha. Els prendan las
@@ -5408,7 +5411,7 @@ taras davart il traffic sin via, exceptà per vehichels a motor e per velos
 sco er per vehichels da viafier.
 4 Il Cussegl federal po laschar examinar dumondas davart la realisa-
 
-ziun da questa lescha d’experts u da cumissiuns spezialisadas. …243
+ziun da questa lescha d’experts u da cumissiuns spezialisadas. …244
 5 Sch’i cumparan novas appariziuns tecnicas en il traffic sin via sco er
 
 sch’igl è da realisar cunvegnas bilateralas, po il Cussegl federal prender las mesiras provisoricas ch’èn necessarias fin a l’entrada en vigur
@@ -5418,22 +5421,22 @@ da la reglamentaziun legala.
 po il Cussegl federal reglar la cumpetenza da las autoritads en moda
 divergenta e prevair las ulteriuras excepziuns da questa lescha, las
 qualas resultan da las usanzas da dretg internaziunal.
-7 …244
+7 …245
 8 Il Cussegl federal po scumandar, contingentar, suttametter a l’obli-
 
 gaziun da dumandar ina permissiun ubain suttametter ad autras restricziuns ils viadis da vehichels esters, sch’in stadi da l’exteriur
 ordinescha talas mesiras envers vehichels svizzers e lur manischunzs u
 applitgescha prescripziuns da traffic pli rigurusas che per ses agens
-vehichels e lur manischunzs.245
-9 … 246
+vehichels e lur manischunzs.246
+9 … 247
 10 Il Cussegl federal po suttametter l’execuziun da tschertas lavurs vi
 da vehichels ad in’obligaziun da dumandar ina permissiun, uschenavant che la segirezza dal traffic u la protecziun da l’ambient pretendan
 
-242
 243
 244
 245
 246
+247
 
 74
 
@@ -5453,8 +5456,8 @@ schaner 2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
 
 Lescha federala
 
-quai. El fixescha las premissas per la permissiun e regla la surveglianza.247
-Art. 106a248
+quai. El fixescha las premissas per la permissiun e regla la surveglianza.248
+Art. 106a249
 Contracts
 internaziunals
 
@@ -5482,7 +5485,7 @@ dals examens che stattan en connex cun quai. Il Departament federal
 per ambient, traffic, energia e communicaziun po surpigliar midadas
 da las regulaziuns tecnicas da tals contracts, sch’il dretg svizzer na sto
 betg vegnir adattà. El po er surpigliar midadas da las annexas a la
-Convenziun europeica dals 30 da settember 1957249 davart il transport
+Convenziun europeica dals 30 da settember 1957250 davart il transport
 internaziunal da martganzia privlusa sin via.
 3 Il Cussegl federal po far contracts cun stadis esters davart il barat
 
@@ -5501,13 +5504,13 @@ finalas
 
 1 Il Cussegl federal fixescha il termin che questa lescha entra en vigur.
 
-247
+248
 
 Integrà tras la cifra I da la LF dals 18 da zercladur 1993, en vigur dapi il 1. d’avrigl 1994
 (CULF 1993 3330, 1994 815; Fegl uffizial federal 1993 I 805)
-248 Integrà tras la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
+249 Integrà tras la cifra I da la LF dals 15 da zercladur 2012, en vigur dapi il 1. da schaner
 2013 (CULF 2012 6291; Fegl uffizial federal 2010 8447)
-249 CS 0.741.621
+250 CS 0.741.621
 
 75
 
@@ -5520,27 +5523,37 @@ Traffic sin via
 main per l’adattaziun a questa lescha dals contracts existents d’assicuranza da responsabladad.
 3 Tut las disposiziuns ch’èn cuntrarias a questa lescha èn abolidas,
 
-particularmain la Lescha federala dals 15 da mars 1932250 davart la
+particularmain la Lescha federala dals 15 da mars 1932251 davart la
 circulaziun da vehichels a motor e da velos.
-Art. 108251
+Art. 108252
 Disposiziun
 transitorica da la
 revisiun da l’onn
 1980
 
-Ils novs artitgels 76252 e 76a valan a partir da lur entrada en vigur er
+Ils novs artitgels 76253 e 76a valan a partir da lur entrada en vigur er
 per ils donns ch’èn capitads avant e che n’èn anc betg liquidads. Il
 Cussegl federal regla ils detagls.
 
 Data da l’entrada en vigur:
-Art. 10 al. 3, 104–107: 1. d’october 1959253
-Art. 58–75, 77–89, 96, 97, 99 cifra 4: 1. da schaner 1960254
-Art. 8, 9, 93, 100, 101, 103: 1. da november 1960255
-Art. 10 al. 1, 2, 4, art. 95, 99 cifra 3: 1. da december 1960256
-Tut las ulteriuras disposiziuns senza art. 12: 1. da schaner 1963257
-Art. 12: 1. da mars 1967258
+Art. 10 al. 3, 104–107: 1. d’october 1959254
+Art. 58–75, 77–89, 96, 97, 99 cifra 4: 1. da schaner 1960255
+Art. 8, 9, 93, 100, 101, 103: 1. da november 1960256
+Art. 10 al. 1, 2, 4, art. 95, 99 cifra 3: 1. da december 1960257
+Tut las ulteriuras disposiziuns senza art. 12: 1. da schaner 1963258
+Art. 12: 1. da mars 1967259
 
-250
+Disposiziuns finalas da la midada dals 23 da zercladur
+1995260
+1 L’artitgel midà 63 alinea 3 litera a è applitgabel per tut ils cas da donn che capitan a
+partir da l’entrada en vigur da questa midada. Disposiziuns divergentas dal contract
+d’assicuranza n’han nagin effect.
+2 Ils contracts d’assicuranza ston vegnir adattads fin la fin da l’onn d’assicuranza a
+
+l’artitgel 63 alinea 3 litera a midà.
+
+Disposiziuns finalas da la midada dals 14 da december
+2001261
 251
 252
 253
@@ -5549,6 +5562,9 @@ Art. 12: 1. da mars 1967258
 256
 257
 258
+259
+260
+261
 
 76
 
@@ -5564,20 +5580,13 @@ Art. 29 al. 1 lit. a ed art. 30 dal COCF dals 21 d’october 1960 (CULF 1960 115
 Art. 4 al. 1 dal COCF dals 8 da november 1960 (CULF 1960 1308)
 Art. 99 al. 2 da l’Ordinaziun dals 13 da november 1962 (CS 741.11)
 Art. 14 al. 1 dal COCF dals 22 da november 1966 (CULF 1966 1493)
+CULF 1995 5462; Fegl uffizial federal 1995 I 49
+CULF 2002 2767, 2004 2849 5053; Fegl uffizial federal 1999 4462
 
 Lescha federala
 
 741.01
 
-Disposiziuns finalas da la midada dals 23 da zercladur 1995259
-1 L’artitgel midà 63 alinea 3 litera a è applitgabel per tut ils cas da donn che capitan a
-partir da l’entrada en vigur da questa midada. Disposiziuns divergentas dal contract
-d’assicuranza n’han nagin effect.
-2 Ils contracts d’assicuranza ston vegnir adattads fin la fin da l’onn d’assicuranza a
-
-l’artitgel 63 alinea 3 litera a midà.
-
-Disposiziuns finalas da la midada dals 14 da december 2001260
 1 Tenor las prescripziuns da questa midada vegni giuditgà – suenter sia entrada en
 
 vigur – tgi che commetta ina cuntravenziun leva, mesauna u greva cunter las prescripziuns concernent il traffic sin via.
@@ -5587,12 +5596,6 @@ tenor il dretg vertent.
 3 Las disposiziuns dals artitgels 16b alinea 2 litera f e 16c alinea 2 litera e valan er
 
 per retratgas dal permiss da manischar tenor l’artitgel 16 alinea 3 litera e vertent.
-
-259
-260
-
-CULF 1995 5462; Fegl uffizial federal 1995 I 49
-CULF 2002 2767, 2004 2849 5053; Fegl uffizial federal 1999 4462
 
 77
 
