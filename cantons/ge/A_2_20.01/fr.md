@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2015-05-15"
-source: "https://www.lexfind.ch/tolv/179768/fr"
+version: "2015-05-20"
+source: "https://www.lexfind.ch/tolv/179769/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -65,7 +65,8 @@ r) la commission de formation professionnelle du pôle « Nature et environnemen
 s) la commission de formation professionnelle du pôle « Santé et social »;
 t) la commission de formation professionnelle du pôle « Technique »;
 u) la commission d'examen pour l'obtention du brevet professionnel de clerc;
-v) la commission consultative en matière de bourses et prêts d’études.
+v) la commission consultative en matière de bourses et prêts d’études;
+w) le conseil consultatif de la culture. (30)
 Art. 4 (23) Département de la sécurité et de l’économie
 Dépendent du département de la sécurité et de l’économie :
 a) la commission consultative sur les violences domestiques;
@@ -107,8 +108,8 @@ a) la commission consultative cantonale pour l'aménagement du territoire;
 b) la commission d’attribution du fonds de compensation instituée par le règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire;
 c) la commission d'urbanisme;
 d) la commission d'architecture;
-e) la chambre des architectes et des ingénieurs;
 
+e) la chambre des architectes et des ingénieurs;
 f) la commission d'attribution des subventions à la restauration des bâtiments à vocation d'habitation;
 g) la commission d'attribution instituée par l'article 19 de la loi sur les démolitions, transformations et rénovations de maisons d'habitation;
 h) la commission consultative sur les questions énergétiques;
@@ -267,7 +268,7 @@ ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dos
 établi et signé par l’intéressé.
 2 L’indemnité est calculée au tarif fixé à l’article 24.
 3 L’autorité compétente est informée préalablement des tâches extraordinaires à fournir afin d’assurer le respect du cadre budgétaire.
-4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 10 (30).
+4 Cas échéant, la demande de paiement est présentée, conformément à l’article 24, alinéa 10 (31).
 Art. 26 Correction d’examens écrits; examens oraux
 La correction d’examens écrits respectivement la participation comme juré à des examens oraux sont rémunérées au tarif fixé à l’article 24.
 Art. 27 Calcul de la durée
@@ -278,10 +279,10 @@ Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
-3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 10 (30).
+3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 10 (31).
 Art. 29 Membres de la fonction publique
-Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 
+Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
 indemnités et les aides financières, du 15 décembre 2005, pour autant que l’aide financière ou l’indemnité représente plus de la moitié des revenus de l’institution ou dépasse
@@ -377,6 +378,7 @@ Entrée en vigueur
 01.04.2015
 01.04.2015
 29.04.2015
+13.05.2015
 15.05.2015
 
 29.08.2012
@@ -396,6 +398,7 @@ Entrée en vigueur
 08.04.2015
 08.04.2015
 06.05.2015
+20.05.2015
 15.05.2015
 
 Modifications :
@@ -432,4 +435,5 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 27. n.t. : 3/e
 28. a. : 4/h
 29. n. : 5/o
-30. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
+30. n. : 3/w
+31. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
