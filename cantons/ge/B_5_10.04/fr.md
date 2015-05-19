@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2015-01-21"
-source: "https://www.lexfind.ch/tolv/173807/fr"
+version: "2015-05-20"
+source: "https://www.lexfind.ch/tolv/173808/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -431,16 +431,16 @@ professionnelles pour représenter ces dernières à une réunion d’ordre synd
 d’urgence.
 Art. 33 Congés extraordinaires
 1 La conseillère ou le conseiller d’Etat chargé du département peut, à titre exceptionnel, accorder aux membres du corps enseignant un congé extraordinaire, sans traitement,
-n’excédant pas 2 semaines. (32)
-2 La conseillère ou le conseiller d’Etat chargé du département peut, à titre très exceptionnel, accorder aux membres du corps enseignant un congé extraordinaire, sans traitement,
-n’excédant pas 1 semestre d'enseignement.(32)
+n’excédant pas 2 semaines, aux conditions fixées par voie de directive.(40)
+2 La conseillère ou le conseiller d’Etat chargé du département peut, à titre très exceptionnel, accorder aux fonctionnaires un congé extraordinaire, sans traitement, n’excédant pas 1
+semestre d'enseignement, aux conditions fixées par voie de directive.(40)
 3 Elle ou il peut, si la bonne marche du service le permet, accorder un congé d'une année sans traitement à tout fonctionnaire nommé depuis 1 an au moins, renouvelable deux fois au
 cours d'une carrière. (32)
 4 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir aux directions générales concernées avant le 28 février. (32)
 5 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités et la progression du droit aux vacances sont interrompues. Elles reprennent dès le retour
 en fonction. (32)
-6 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
-département.(32)
+6 Les bénéficiaires d’un congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
+département.(40)
 7 A l’expiration du congé, le droit au travail est garanti. (32)
 8 Les membres du personnel enseignant qui obtiennent ce congé sont réputés démissionnaires à la fin de celui-ci s’ils ne reprennent pas leur fonction à la fin des 3 ans.
 
@@ -1530,3 +1530,5 @@ a. : 51/1 (d. : 51/2-3 >> 51/1-2), 57/7, 62/8, 63/4, 64/5, 69, 79/4, 87, 96/4, 9
 12.11.2014 19.11.2014
 39. n.t. : 81/1, 81/2
 14.01.2015 21.01.2015
+40. n.t. : 33/1, 33/2, 33/6
+13.05.2015 20.05.2015
