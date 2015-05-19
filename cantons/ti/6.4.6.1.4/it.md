@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2015-05-06"
-source: "https://www.lexfind.ch/tolv/123906/it"
+version: "2015-05-20"
+source: "https://www.lexfind.ch/tolv/123911/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -457,11 +457,9 @@ DE conc. l’accordo di proroga della convenzione sottoscritta tra la Fondazione
 tarifsuisse - 17 aprile 2012 (BU 2012, 228).
 DE conc. le convenzioni sottoscritte tra la Clinica Fondazione Giorgio Varini, Orselina e gli
 assicuratori malattie - 29 maggio 2012 (BU 2012, 360).
-DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie
-- 10 luglio 2012 (BU 2012, 418).
-
 DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
 malattie, per quanto concerne le cure psichiatriche - 19 settembre 2012 (BU 2012, 511).
+
 DE conc. le convenzioni sottoscritte tra la Clinica psichiatrica cantonale, Mendrisio e gli
 assicuratori malattie - 19 settembre 2012 (BU 2012, 514).
 DE conc. le convenzioni sottoscritte tra la Clinica Viarnetto, Pregassona e gli assicuratori malattie 19 febbraio 2013 (BU 2013, 152).
@@ -491,21 +489,18 @@ DE conc. la convenzione tariffale tra il gruppo Helsana Assicurazioni SA (Helsan
 Sansan, Avanex, Maxi.ch, Indivo) e l’Ente Ospedaliero Cantonale, per il trattamento di casi e la
 remunerazione di prestazioni non disciplinate da SwissDRG in relazione al trapianto di cellule
 staminali ematopoietiche - 25 giugno 2013 (BU 2013, 367).
-DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie
-- 10 settembre 2013 (BU 2013, 425).
 DE conc. le convenzioni sottoscritte tra la Clinica Sant’Anna, Sorengo e gli assicuratori malattie 26 novembre 2013 (BU 2014, 25).
 DE conc. le convenzioni sottoscritte tra la Clinica Ars Medica, Gravesano e gli assicuratori malattie
 - 26 novembre 2013 (BU 2014, 26).
 DE conc. le convenzioni sottoscritte tra l’Ente ospedaliero cantonale (EOC) e gli assicuratori
 malattie - 26 novembre 2013 (BU 2014, 27).
-DE conc. le convenzioni sottoscritte tra la Clinica Luganese SA, Lugano e gli assicuratori malattie 11 dicembre 2013 (BU 2014, 75).
-
 DE conc. le convenzioni sottoscritte tra la Clinica Hildebrand, Brissago e gli assicuratori malattie 9 aprile 2014 (BU 2014, 278).
 DE conc. la convenzione tariffale tra la Cooperativa di acquisti Helsana, Sanitas, CPT e l’Ente
 ospedaliero cantonale per la remunerazione di prestazioni di riabilitazione agli arti inferiori - 15
 aprile 2014 (BU 2014, 279).
 DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
 malattie, per quanto concerne le cure somatico acute - 6 maggio 2014 (BU 2014, 305).
+
 DE conc. la tariffa provvisionale a partire dal 1° gennaio 2012 applicabile alla Hirslanden Klinik Im
 Park, Zurigo - 6 maggio 2014 (BU 2014, 306).
 DE conc. le convenzioni sottoscritte tra i fisioterapisti rappresentati dall’Associazione svizzera dei
@@ -534,20 +529,32 @@ assicuratori del gruppo CSS (CSS, Intras, Arcosana e Sanagate) - 4 febbraio 2015
 DE conc. l’accordo tariffale sottoscritto tra la Clinica Sant’Anna, Sorengo e gli assicuratori del
 gruppo CSS (CSS, Intras, Arcosana e Sanagate) dal 2013 al 2015 - 4 febbraio 2015 (BU 2015,
 81).
-DE conc. la convenzione tra ALOSI – Associazione Logopedisti della Svizzera Italiana e gli
+DE conc. la convenzione tra ALOSI - Associazione Logopedisti della Svizzera Italiana e gli
 assicuratori malattie, per la remunerazione del valore del punto tariffale delle prestazioni di
 logopedia secondo la LAMal - 11 febbraio 2015 (BU 2015, 93).
-DE conc. l’accordo tariffale sottoscritto tra la Clinica Fondazione Varini e gli assicuratori malattie 11 marzo 2015 (BU 2015, 206).
 DE conc. le convenzioni sottoscritte tra l’Organizzazione sociopsichiatrica cantonale e gli
 assicuratori malattie, per degenze presso la Clinica psichiatrica cantonale - 6 maggio 2015 (BU
 2015, 303).
-
 DE conc. la convenzione tra l’Istituto EAHA di prevenzione e riabilitazione delle malattie vascolari
 e cardiache, Vezia e tarifsuisse, per la riabilitazione ambulatoriale in caso di diabete mellito di tipo
 II secondo il capitolo 11 dell’allegato 1 OPre - 6 maggio 2015 (BU 2015, 304).
 DE conc. le convenzioni sottoscritte tra l’Ospedale Malcantonese, Castelrotto e gli assicuratori
 malattie - 6 maggio 2015 (BU 2015, 305).
 DE conc. le convenzioni sottoscritte tra la Clinica Santa Croce, Orselina e gli assicuratori malattie 6 maggio 2015 (BU 2015, 305).
+DE conc. le convenzioni sottoscritte tra la Clinica Santa Chiara, Locarno e gli assicuratori malattie
+- 20 maggio 2015 (BU 2015, 375).
+
+DE conc. la convenzione sottoscritta tra la Clinica Luganese, Lugano e tarifsuisse per la
+retribuzione delle prestazioni per cure ambulatoriali ospedaliere ad eccezione di quanto previsto
+nel TarMed - 20 maggio 2015 (BU 2015, 376).
+DE conc. le convenzioni sottoscritte tra la Clinica Luganese, Lugano e gli assicuratori malattie - 20
+maggio 2015 (BU 2015, 377).
+DE conc. gli accordi sul valore del punto TarMed per la remunerazione delle prestazioni
+ambulatoriali presso istituti ospedalieri privati - 20 maggio 2015 (BU 2015, 378).
+DE conc. gli accordi tariffali sottoscritti tra l’Ente ospedaliero cantonale e gli assicuratori malattie
+per la riabilitazione stazionaria - 20 maggio 2015 (BU 2015, 378).
+DE conc. l’accordo tariffale sul valore del punto per le prestazioni dei fisioterapisti rappresentati da
+physioswiss, stipulato con tarifsuisse - 20 maggio 2015 (BU 2015, 379).
 
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
 all’Ufficio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
