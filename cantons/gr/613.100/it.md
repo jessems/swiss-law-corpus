@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "it"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44078/it"
+version: "2015-05-21"
+source: "https://www.lexfind.ch/tolv/44083/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinanza sulla polizia (OPol)
-del 21 giugno 2005 (stato 1 gennaio 2014)
+del 21 giugno 2005 (stato 21 maggio 2015)
 
 emanata dal Governo il 21 giugno 2005
 visto l'art. 39 della legge sulla polizia1) del Cantone dei Grigioni del 20 ottobre 2004
@@ -367,20 +367,30 @@ impiego di mezzi tecnici nella sfera segreta conformemente all'articolo 22 capov
 f) * sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni al di fuori di un procedimento penale;
 g) * proroga dell'arresto provvisorio in caso di contravvenzioni, conformemente
 all'articolo 219 capoverso 5 del Codice di diritto processuale penale svizzero 1).
+2
+L'ufficiale di picchetto è competente per le seguenti misure di polizia previste dal
+Concordato sulle misure contro la violenza in occasione di manifestazioni sportive2): *
+a)
+aree vietate conformemente agli articoli 4 e 5 del Concordato;
+b)
+obbligo di presentarsi alla polizia conformemente agli articoli 6 e 7 del Concordato;
+c)
+fermo preventivo di polizia conformemente agli articoli 8 e 9 del Concordato.
+3
+Contro il fermo preventivo di polizia di cui all'articolo 33 capoverso 2 lettera c può
+essere presentato ricorso giudiziario. *
 Art. 33a *
 2. Comandante di polizia
 1
-Il comandante di polizia decide in merito alle seguenti misure di polizia del concordato sulle misure contro la violenza in occasione di manifestazioni sportive: *
-a)
-aree vietate conformemente agli articoli 4 e 5 del concordato;
-b)
-obbligo di presentarsi alla polizia conformemente agli articoli 6 e 7 del concordato;
-c)
-fermo preventivo di polizia conformemente agli articoli 8 e 9 del concordato.
+Il comandante di polizia è l'autorità competente conformemente all'articolo 3a e all'articolo 3b capoverso 2 del Concordato sulle misure contro la violenza in
+occasione di manifestazioni sportive 3). *
+a) * …
+b) * …
+c) * …
 2
-Contro le aree vietate e contro l'obbligo di presentarsi alla polizia può essere pre sentato ricorso amministrativo.
+…*
 3
-Contro il fermo preventivo di polizia può essere presentato ricorso giudiziario.
+…*
 Art. 33b *
 Interrogatori di testimoni
 1
@@ -388,8 +398,21 @@ La Polizia cantonale stabilisce quali agenti di polizia possono interrogare dei 
 Art. 34
 Rimborso delle spese
 1
-Le tasse per le prestazioni della Polizia cantonale vengono disciplinate in un'ordi nanza sulle tasse separata2).
+Le tasse per le prestazioni della Polizia cantonale vengono disciplinate in un'ordi nanza sulle tasse separata4).
 
+1)
+2)
+3)
+4)
+
+8
+
+RS 312.0
+CSC 613.180
+CSC 613.180
+CSC 613.140
+
+613.100
 6. Compiti dei comuni
 Art. 35
 Formazione adeguata
@@ -402,19 +425,7 @@ grande.
 Se il servizio si svolge armato, ciò richiede la formazione di agente di polizia con
 attestato professionale federale.
 3
-Fanno stato le stesse disposizioni transitorie valide per l'introduzione dell'esame federale di professione.3)
-1)
-2)
-3)
-
-8
-
-RS 312.0
-CSC 613.140
-Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato
-dal DFE
-
-613.100
+Fanno stato le stesse disposizioni transitorie valide per l'introduzione dell'esame federale di professione.2)
 Art. 36
 Definizione della polizia comunale
 1
@@ -430,7 +441,7 @@ Le disposizioni di questa sezione valgono per l'elaborazione da parte della Poli
 cantonale di dati personali, riferiti a un caso o a un tema, nel caso in cui essa non sia
 attiva in veste di polizia giudiziaria.
 2
-L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla giustizia penale1). Ciò riguarda tutti i dati che vengono rilevati per chiarire un reato.
+L'elaborazione di dati di polizia giudiziaria è soggetta alla legge sulla giustizia penale3). Ciò riguarda tutti i dati che vengono rilevati per chiarire un reato.
 3
 Per i dati che vengono elaborati in sistemi della Confederazione, fanno stato le disposizioni del diritto federale.
 Art. 38
@@ -444,11 +455,23 @@ Essa può accettare o richiedere nella procedura di richiamo dati di autorità d
 Gli uffici o le autorità cantonali e comunali, nonché privati soggetti all'obbligo di
 notifica possono rendere accessibili, nella procedura di richiamo, dati rilevanti per la
 Polizia cantonale.
+
+2)
+
+3)
+
+Art. 30 del regolamento dell'ISP sull'esame professionale per agenti di polizia, approvato
+dal DFE
+CSC 350.000
+
+9
+
+613.100
 Art. 39
 Dati riguardo a persone pronte all’uso della violenza
 1
 I dati riguardo a persone pronte all'uso della violenza secondo l'articolo 28 della
-legge sulla polizia2) vengono elaborati se esiste il sospetto di un reato.
+legge sulla polizia1) vengono elaborati se esiste il sospetto di un reato.
 2
 L'esame della predisposizione alla violenza avviene secondo le vie di polizia giudiziaria.
 Art. 40
@@ -456,16 +479,6 @@ Accesso ai dati
 1
 I collaboratori della Polizia cantonale hanno accesso ai dati nella misura in cui ciò
 è necessario per l'adempimento di compiti di polizia giudiziaria o di sicurezza.
-
-1)
-2)
-
-CSC 350.000
-CSC 613.000
-
-9
-
-613.100
 Art. 41
 Conservazione e cancellazione di dati
 1
@@ -478,7 +491,7 @@ Diritto di presa in visione
 1
 Chiunque può prendere visione presso la Polizia cantonale dei dati che concernono
 la propria persona. Le restrizioni si conformano alla legge cantonale sulla protezione
-dei dati1).
+dei dati2).
 2
 Se sono salvati dati errati, la persona interessata può esigerne la correzione.
 3
@@ -499,21 +512,28 @@ perdita.
 3
 La Polizia cantonale designa un incaricato della protezione dei dati.
 
+1)
+2)
+
+10
+
+CSC 613.000
+CSC 171.100
+
+613.100
 8. Disposizioni finali
 Art. 44
 Entrata in vigore, abrogazione del diritto previgente
 1
-La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono abrogati il regolamento di servizio e d'organizzazione della Polizia cantonale del 24 agosto 19872) e il regolamento sul reclutamento e sulle promozioni della Polizia cantonale dei Grigioni del 27 ottobre 19983).
+La presente ordinanza entra in vigore il 1° luglio 2005. Al contempo vengono abrogati il regolamento di servizio e d'organizzazione della Polizia cantonale del 24 agosto 19871) e il regolamento sul reclutamento e sulle promozioni della Polizia cantonale dei Grigioni del 27 ottobre 19982).
 
 1)
 2)
-3)
 
-10
-
-CSC 171.100
 AGS 1987, 1827 e modifiche secondo indice AGS
 AGS 1998, 4270 e AGS 2000, 4582
+
+11
 
 613.100
 
@@ -552,6 +572,16 @@ Decisione
 05.07.2011
 05.07.2011
 14.01.2014
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+
+12
 
 Entrata in vigore
 01.07.2005
@@ -587,6 +617,14 @@ Entrata in vigore
 01.07.2011
 01.07.2011
 01.01.2014
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
 
 Elemento
 atto normativo
@@ -622,6 +660,14 @@ Art. 23
 Art. 24 cpv. 1
 Art. 33 cpv. 1
 Art. 8 cpv. 2, b)
+Art. 33 cpv. 2
+Art. 33 cpv. 3
+Art. 33a cpv. 1
+Art. 33a cpv. 1, a)
+Art. 33a cpv. 1, b)
+Art. 33a cpv. 1, c)
+Art. 33a cpv. 2
+Art. 33a cpv. 3
 
 Cambiamento
 prima versione
@@ -657,6 +703,14 @@ revisione totale
 modifica
 modifica
 modifica
+introduzione
+introduzione
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 
 Rimando AGS
 2006, 4299
@@ -664,9 +718,14 @@ Rimando AGS
 2010, 4815
 2010, 4815
 2010, 4815
--
-
-11
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
 
 613.100
 
@@ -702,11 +761,17 @@ Art. 33 cpv. 1
 Art. 33 cpv. 1, c)
 Art. 33 cpv. 1, f)
 Art. 33 cpv. 1, g)
+Art. 33 cpv. 2
+Art. 33 cpv. 3
 Art. 33a
 Art. 33a cpv. 1
+Art. 33a cpv. 1
+Art. 33a cpv. 1, a)
+Art. 33a cpv. 1, b)
+Art. 33a cpv. 1, c)
+Art. 33a cpv. 2
+Art. 33a cpv. 3
 Art. 33b
-
-12
 
 Decisione
 21.06.2005
@@ -739,8 +804,16 @@ Decisione
 19.06.2007
 21.12.2010
 21.12.2010
+26.05.2015
+26.05.2015
 19.06.2007
 21.12.2010
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
 21.12.2010
 
 Entrata in vigore
@@ -774,8 +847,16 @@ Entrata in vigore
 01.07.2007
 01.01.2011
 01.01.2011
+21.05.2015
+21.05.2015
 01.07.2007
 01.01.2011
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
 01.01.2011
 
 Cambiamento
@@ -810,12 +891,30 @@ modifica
 modifica
 introduzione
 introduzione
+introduzione
+introduzione
 modifica
+modifica
+abrogazione
+abrogazione
+abrogazione
+abrogazione
+abrogazione
 introduzione
 
 Rimando AGS
 2006, 4299
 2010, 4815
 2010, 4815
+2015-018
+2015-018
 2010, 4815
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
 2010, 4815
+
+13

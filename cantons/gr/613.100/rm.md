@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "rm"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44078/rm"
+version: "2015-05-21"
+source: "https://www.lexfind.ch/tolv/44083/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Ordinaziun da polizia (OPol)
-dals 21-06-2005 (versiun dals 01-01-2014)
+dals 21-06-2005 (versiun dals 21-05-2015)
 
 sa basond sin l'art. 39 da la lescha da polizia dal chantun Grischun dals 20 d'october
 20041)
@@ -398,11 +398,11 @@ Mesiras da polizia
 1
 Davart las suandantas mesiras da polizia decida l'uffiziera u l'uffizier da pichet: *
 a)
-fermar tenor l'artitgel 9 alinea 4 da la lescha da polizia 1);
+fermar tenor l'artitgel 9 alinea 4 da la lescha da polizia 2);
 b)
 fermanza da polizia tenor l'artitgel 15 da la lescha da polizia;
 c) * intervenziun tar violenza a chasa tenor l'artitgel 16 da la lescha da polizia e
-tenor l'artitgel 28b alinea 4 dal cudesch civil svizzer 2);
+tenor l'artitgel 28b alinea 4 dal cudesch civil svizzer 3);
 d)
 perquirir localitads betg publicas tenor l'artitgel 20 da la lescha da polizia;
 e)
@@ -411,48 +411,60 @@ lescha da polizia;
 f) * survegliar la correspundenza per posta ed il traffic da telecommunicaziun
 ordaifer proceduras penalas;
 g) * prolungar l'arrestaziun provisorica en cas da surpassaments tenor l'artitgel 219
-alinea 5 dal cudesch da procedura penala3).
-Art. 33a *
-2. cumandanta u cumandant da polizia
-1
-Davart las suandantas mesiras da polizia dal concordat davart las mesiras cunter la
-violenza a chaschun d'occurrenzas da sport decida la cumandanta u il cumandant da
-polizia: *
+alinea 5 dal cudesch da procedura penala4).
+2
+L'uffiziera u l'uffizier da pichet è la persuna ch'è cumpetenta per las suandantas
+mesiras polizialas dal concordat davart las mesiras cunter la violenza a chaschun
+d'occurrenzas da sport5): *
 a)
 scumond d'entrar en in areal tenor ils artitgels 4 e 5 dal concordat;
 b)
 obligaziun da sa preschentar a la polizia tenor ils artitgels 6 e 7 dal concordat;
 c)
 fermanza da polizia tenor ils artitgels 8 e 9 dal concordat.
-2
-Cunter areals scumandads e cunter obligaziuns da sa preschentar a la polizia poi
-vegnir fatg recurs administrativ.
 3
-Cunter la fermanza da polizia poi vegnir fatg recurs da dretg administrativ.
+Cunter la fermanza da polizia tenor l'artitgel 33 alinea 2 litera c poi vegnir fatg in
+recurs da dretg administrativ. *
+Art. 33a *
+2. cumandanta u cumandant da polizia
+1
+La cumandanta u il cumandant da polizia è l'autoritad cumpetenta tenor ils artitgels
+3a e 3b alinea 2 dal concordat davart las mesiras cunter la violenza a chaschun
+d'occurrenzas da sport6). *
+a) * …
+b) * …
+c) * …
+2
+…*
+3
+…*
 Art. 33b *
 Interrogaziun da perditgas
 1
 La polizia chantunala fixescha, tge polizistas e tge polizists che dastgan interrogar
 perditgas per incumbensa da la procura publica.
-Art. 34
-Indemnisaziun da custs
-1
-Las taxas per las prestaziuns da la polizia chantunala vegnan regladas en
-in'ordinaziun da taxas4) separada.
 
-1)
 2)
 3)
 4)
+5)
+6)
 
 8
 
 DG 613.000
 CS 210
 CS 312.0
-DG 613.140
+DG 613.180
+DG 613.180
 
 613.100
+Art. 34
+Indemnisaziun da custs
+1
+Las taxas per las prestaziuns da la polizia chantunala vegnan regladas en
+in'ordinaziun da taxas1) separada.
+
 6. Incumbensas da las vischnancas
 Art. 35
 Scolaziun adequata
@@ -488,6 +500,20 @@ Quai pertutga tut las datas che vegnan retschertgadas per sclerir in act chastia
 3
 Per datas che vegnan elavuradas en sistems da la confederaziun valan las
 disposiziuns federalas.
+
+1)
+2)
+
+3)
+
+DG 613.140
+art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per il polizist,
+approvà dal DFE
+DG 350.000
+
+9
+
+613.100
 Art. 38
 Retschertga da datas
 1
@@ -497,20 +523,7 @@ infurmaziuns e datas da funtaunas avertas, privatas ed uffizialas.
 Ella po acceptar u dumandar en la procedura d'invista datas d'autoritads da polizia,
 d'autoritads da persecuziun penala e d'autoritads administrativas estras, federalas e
 chantunalas.
-
-2)
-
-3)
-
-art. 30 dal reglament dal ISP davart l'examen professiunal per la polizista/per il polizist,
-approvà dal DFE
-DG 350.000
-
-9
-
-613.100
 3
-
 En la procedura d'invista pon uffizis chantunals e communals u autoritads
 chantunalas e communalas sco er persunas privatas cun obligaziun d'annunzia render
 accessiblas datas ch'èn relevantas per la polizia chantunala.
@@ -518,7 +531,7 @@ Art. 39
 Datas davart persunas ch'èn prontas d'utilisar violenza
 1
 Datas davart persunas ch'èn prontas d'utilisar violenza tenor l'artitgel 28 da la
-lescha da polizia1) vegnan elavuradas, sch'igl exista in suspect d'in act chastiabel.
+lescha da polizia2) vegnan elavuradas, sch'igl exista in suspect d'in act chastiabel.
 2
 L'examinaziun da la prontezza d'utilisar violenza succeda tras la polizia giudiziala.
 Art. 40
@@ -539,7 +552,7 @@ Dretg da prender invista
 1
 Tar la polizia chantunala ha mintga persuna il dretg da prender invista da las datas
 che concernan sasezza. Las restricziuns sa drizzan tenor la lescha chantunala davart
-la protecziun da datas2).
+la protecziun da datas3).
 2
 La persuna pertutgada po pretender che las datas vegnian rectifitgadas, sch'igl èn
 arcunadas datas faussas.
@@ -552,6 +565,15 @@ A la persuna pertutgada po vegnir refusà da dar invista da sias datas, sche int
 publics, spezialmain la segirezza, u sche terzs interess s'opponan al dretg da prender
 invista. Per ils medems motivs po er vegnir refusà d'extinguer anticipadamain las
 datas.
+2)
+3)
+
+10
+
+DG 613.000
+DG 171.100
+
+613.100
 Art. 43
 Organisaziun e surveglianza
 1
@@ -560,17 +582,7 @@ Per la segirezza da las datas valan las prescripziuns da l'uffizi d'informatica.
 La polizia chantunala è responsabla per conservar e per tgirar las datas. Ella prenda
 las mesiras necessarias per proteger las datas cunter access nunautorisà e cunter
 perdita.
-1)
-2)
-
-10
-
-DG 613.000
-DG 171.100
-
-613.100
 3
-
 La polizia chantunala nominescha ina incumbensada u in incumbensà per la
 protecziun da datas.
 
@@ -628,6 +640,14 @@ Conclus
 05-07-2011
 05-07-2011
 14-01-2014
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
 
 12
 
@@ -665,6 +685,14 @@ Entrada en vigur
 01-07-2011
 01-07-2011
 01-01-2014
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
 
 Element
 relasch
@@ -700,6 +728,14 @@ Art. 23
 Art. 24 al. 1
 Art. 33 al. 1
 Art. 8 al. 2, b)
+Art. 33 al. 2
+Art. 33 al. 3
+Art. 33a al. 1
+Art. 33a al. 1, a)
+Art. 33a al. 1, b)
+Art. 33a al. 1, c)
+Art. 33a al. 2
+Art. 33a al. 3
 
 Modificaziun
 emprima versiun
@@ -735,6 +771,14 @@ revisiun totala
 midada
 midada
 midada
+integraziun
+integraziun
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 
 Publicaziun en la CUL
 2006, 4299
@@ -742,7 +786,14 @@ Publicaziun en la CUL
 2010, 4815
 2010, 4815
 2010, 4815
--
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
 
 613.100
 
@@ -778,8 +829,16 @@ Art. 33 al. 1
 Art. 33 al. 1, c)
 Art. 33 al. 1, f)
 Art. 33 al. 1, g)
+Art. 33 al. 2
+Art. 33 al. 3
 Art. 33a
 Art. 33a al. 1
+Art. 33a al. 1
+Art. 33a al. 1, a)
+Art. 33a al. 1, b)
+Art. 33a al. 1, c)
+Art. 33a al. 2
+Art. 33a al. 3
 Art. 33b
 
 Conclus
@@ -813,8 +872,16 @@ Conclus
 19-06-2007
 21-12-2010
 21-12-2010
+26-05-2015
+26-05-2015
 19-06-2007
 21-12-2010
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
+26-05-2015
 21-12-2010
 
 Entrada en vigur
@@ -848,8 +915,16 @@ Entrada en vigur
 01-07-2007
 01-01-2011
 01-01-2011
+21-05-2015
+21-05-2015
 01-07-2007
 01-01-2011
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
+21-05-2015
 01-01-2011
 
 Modificaziun
@@ -884,14 +959,30 @@ midada
 midada
 integraziun
 integraziun
+integraziun
+integraziun
 midada
+midada
+aboliziun
+aboliziun
+aboliziun
+aboliziun
+aboliziun
 integraziun
 
 Publicaziun en la CUL
 2006, 4299
 2010, 4815
 2010, 4815
+2015-018
+2015-018
 2010, 4815
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
 2010, 4815
 
 13
