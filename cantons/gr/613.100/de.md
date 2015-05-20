@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "613.100"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/44078/de"
+version: "2015-05-21"
+source: "https://www.lexfind.ch/tolv/44083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8189"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 613.100
 
 Polizeiverordnung (PolV)
-Vom 21. Juni 2005 (Stand 1. Januar 2014)
+Vom 21. Juni 2005 (Stand 21. Mai 2015)
 
 Gestützt auf Art. 39 des Polizeigesetzes1) des Kantons Graubünden vom 20. Oktober
 2004
@@ -145,7 +145,8 @@ Fahnderin und Fahnder
 1
 Zur Fahnderin oder zum Fahnder können Korpsangehörige ab dem Grade eines
 Korporals ernannt werden, die sich über berufliches Können und kriminalistische
-Erfahrung ausweisen, welche sie befähigen, gerichtspolizeiliche Aufgaben selbstständig zu erledigen, und die eine Fahnderprüfung bestanden haben.
+Erfahrung ausweisen, welche sie befähigen, gerichtspolizeiliche Aufgaben
+selbstständig zu erledigen, und die eine Fahnderprüfung bestanden haben.
 2
 Durch die Polizeikommandantin oder den Polizeikommandanten zur Fahnderin
 oder zum Fahnder ernannte Korpsangehörige, die in dieser Funktion eingesetzt werden, erhalten die dafür vorgesehene pauschale Abgeltung.
@@ -369,21 +370,46 @@ Einsatz technischer Mittel im Geheimbereich gemäss Artikel 22 Absatz 2 des
 Polizeigesetzes;
 f) * Überwachungen des Post- und Fernmeldeverkehrs ausserhalb von Strafverfahren;
 g) * Verlängerung der vorläufigen Festnahme bei Übertretungen gemäss Artikel 219 Absatz 5 der Strafprozessordnung3).
-Art. 33a *
-2. Polizeikommandantin / Polizeikommandant
-1
-Über die folgenden polizeilichen Massnahmen des Konkordats über Massnahmen
-gegen Gewalt anlässlich von Sportveranstaltungen entscheidet die Polizeikommandantin oder der Polizeikommandant: *
+2
+Die Pikettoffizierin oder der Pikettoffizier ist zuständig für folgende polizeiliche
+Massnahmen des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen4): *
 a)
 Rayonverbot gemäss Artikel 4 und 5 des Konkordats;
 b)
 Meldeauflage gemäss Artikel 6 und 7 des Konkordats;
 c)
 Polizeigewahrsam gemäss Artikel 8 und 9 des Konkordats.
-2
-Gegen Rayonverbote und gegen Meldeauflagen kann Verwaltungsbeschwerde geführt werden.
 3
-Gegen Polizeigewahrsam kann verwaltungsgerichtliche Beschwerde geführt werden.
+Gegen Polizeigewahrsam nach Artikel 33 Absatz 2 Litera c kann verwaltungsgerichtliche Beschwerde geführt werden. *
+Art. 33a *
+2. Polizeikommandantin / Polizeikommandant
+1
+Die Polizeikommandantin oder der Polizeikommandant ist die zuständige Behörde
+gemäss Artikel 3a und Artikel 3b Absatz 2 des Konkordats über Massnahmen gegen
+Gewalt anlässlich von Sportveranstaltungen 5). *
+a) * …
+b) * …
+c) * …
+2
+…*
+3
+…*
+
+1)
+2)
+3)
+4)
+5)
+
+8
+
+BR 613.000
+SR 210
+SR 312.0
+BR 613.180
+BR 613.180
+
+613.100
 Art. 33b *
 Zeugeneinvernahmen
 1
@@ -392,21 +418,8 @@ Zeugen im Auftrag der Staatsanwaltschaft einvernehmen dürfen.
 Art. 34
 Kostenersatz
 1
-Die Gebühren für die Leistungen der Kantonspolizei werden in einer separaten Gebührenverordnung4) geregelt.
+Die Gebühren für die Leistungen der Kantonspolizei werden in einer separaten Gebührenverordnung1) geregelt.
 
-1)
-2)
-3)
-4)
-
-8
-
-BR 613.000
-SR 210
-SR 312.0
-BR 613.140
-
-613.100
 6. Aufgaben der Gemeinden
 Art. 35
 Angemessene Ausbildung
@@ -432,20 +445,13 @@ Die Bestimmungen dieses Abschnitts gelten für die Bearbeitung personen-, fallun
 2
 Die Bearbeitung gerichtspolizeilicher Daten untersteht der Strafprozessordnung 3).
 Dies betrifft sämtliche Daten, welche zur Abklärung einer strafbaren Handlung erhoben werden.
-3
-Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundes rechtlichen Bestimmungen.
-Art. 38
-Datenerhebung
-1
-Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres gesetzlichen
-Auftrages aus offenen, privaten und amtlichen Quellen erheben oder entgegennehmen.
-2
-Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren anfragen.
 
+1)
 2)
 
 3)
 
+BR 613.140
 Art. 30 Regelement des SPI über die Berufsprüfung für Polizist/Polizistin, genehmigt vom
 EVD
 BR 350.000
@@ -455,6 +461,15 @@ BR 350.000
 613.100
 3
 
+Für Daten, welche in Systemen des Bundes bearbeitet werden, gelten die bundes rechtlichen Bestimmungen.
+Art. 38
+Datenerhebung
+1
+Die Kantonspolizei kann Informationen und Daten zur Erfüllung ihres gesetzlichen
+Auftrages aus offenen, privaten und amtlichen Quellen erheben oder entgegennehmen.
+2
+Sie kann Daten ausländischer, eidgenössischer und kantonaler Polizei-, Strafverfolgungs- und Verwaltungsbehörden entgegennehmen oder im Abrufverfahren anfragen.
+3
 Kantonale und kommunale Amtsstellen oder Behörden sowie meldepflichtige Private können für die Kantonspolizei relevante Daten im Abrufverfahren zugänglich
 machen.
 Art. 39
@@ -486,16 +501,6 @@ gespeichert sind.
 3
 Die betroffene Person kann die Löschung der Daten, die sie betreffen, beantragen,
 wenn sie begründen kann, weshalb die Löschung vor Ablauf der ordentlichen Aufbewahrungsfrist zu erfolgen hat.
-4
-Der betroffenen Person kann die Einsicht in ihre Daten verweigert werden, wenn
-öffentliche Interessen, namentlich der Sicherheit, oder Drittinteressen dem Einsichtsrecht entgegenstehen. Aus denselben Gründen kann auch die vorzeitige Löschung der Daten verweigert werden.
-Art. 43
-Organisation und Aufsicht
-1
-Für die Datensicherheit gelten die Vorschriften des Amtes für Informatik.
-2
-Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie
-trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zu griff und Verlust.
 
 1)
 2)
@@ -506,8 +511,18 @@ BR 613.000
 BR 171.100
 
 613.100
-3
+4
 
+Der betroffenen Person kann die Einsicht in ihre Daten verweigert werden, wenn
+öffentliche Interessen, namentlich der Sicherheit, oder Drittinteressen dem Einsichtsrecht entgegenstehen. Aus denselben Gründen kann auch die vorzeitige Löschung der Daten verweigert werden.
+Art. 43
+Organisation und Aufsicht
+1
+Für die Datensicherheit gelten die Vorschriften des Amtes für Informatik.
+2
+Die Kantonspolizei ist verantwortlich für die Datenerhaltung und Datenpflege. Sie
+trifft die notwendigen Massnahmen zum Schutz der Daten vor unberechtigtem Zu griff und Verlust.
+3
 Die Kantonspolizei bestimmt eine Datenschutzbeauftragte oder einen Datenschutzbeauftragten.
 
 8. Schlussbestimmungen
@@ -515,12 +530,12 @@ Art. 44
 In-Kraft-Treten, Aufheben bisherigen Rechts
 1
 Diese Verordnung tritt auf den 1. Juli 2005 in Kraft. Gleichzeitig werden das
-Dienst- und Organisationsreglement der Kantonspolizei vom 24. August 19871) und
+Dienst- und Organisationsreglement der Kantonspolizei vom 24. August 19872) und
 das Rekrutierungs- und Beförderungsreglement der Kantonspolizei Graubünden
-vom 27. Oktober 19982) aufgehoben.
+vom 27. Oktober 19983) aufgehoben.
 
-1)
 2)
+3)
 
 AGS 1987, 1827 und Änderungen gemäss Register AGS
 AGS 1998, 4270 und AGS 2000, 4582
@@ -564,6 +579,14 @@ Beschluss
 05.07.2011
 05.07.2011
 14.01.2014
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
 
 12
 
@@ -601,6 +624,14 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.01.2014
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
 
 Element
 Erlass
@@ -636,6 +667,14 @@ Art. 23
 Art. 24 Abs. 1
 Art. 33 Abs. 1
 Art. 8 Abs. 2, b)
+Art. 33 Abs. 2
+Art. 33 Abs. 3
+Art. 33a Abs. 1
+Art. 33a Abs. 1, a)
+Art. 33a Abs. 1, b)
+Art. 33a Abs. 1, c)
+Art. 33a Abs. 2
+Art. 33a Abs. 3
 
 Änderung
 Erstfassung
@@ -671,6 +710,14 @@ totalrevidiert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 2006, 4299
@@ -678,7 +725,14 @@ AGS Fundstelle
 2010, 4815
 2010, 4815
 2010, 4815
--
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
 
 613.100
 
@@ -714,8 +768,16 @@ Art. 33 Abs. 1
 Art. 33 Abs. 1, c)
 Art. 33 Abs. 1, f)
 Art. 33 Abs. 1, g)
+Art. 33 Abs. 2
+Art. 33 Abs. 3
 Art. 33a
 Art. 33a Abs. 1
+Art. 33a Abs. 1
+Art. 33a Abs. 1, a)
+Art. 33a Abs. 1, b)
+Art. 33a Abs. 1, c)
+Art. 33a Abs. 2
+Art. 33a Abs. 3
 Art. 33b
 
 Beschluss
@@ -749,8 +811,16 @@ Beschluss
 19.06.2007
 21.12.2010
 21.12.2010
+26.05.2015
+26.05.2015
 19.06.2007
 21.12.2010
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
 21.12.2010
 
 Inkrafttreten
@@ -784,8 +854,16 @@ Inkrafttreten
 01.07.2007
 01.01.2011
 01.01.2011
+21.05.2015
+21.05.2015
 01.07.2007
 01.01.2011
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
+21.05.2015
 01.01.2011
 
 Änderung
@@ -820,14 +898,30 @@ geändert
 geändert
 eingefügt
 eingefügt
+eingefügt
+eingefügt
 geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 
 AGS Fundstelle
 2006, 4299
 2010, 4815
 2010, 4815
+2015-018
+2015-018
 2010, 4815
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
+2015-018
 2010, 4815
 
 13
