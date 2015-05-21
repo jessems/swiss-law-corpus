@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.300"
 title: "Legge sugli stipendi degli impiegati dello Stato e dei docenti"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/114528/it"
+version: "2015-05-22"
+source: "https://www.lexfind.ch/tolv/114535/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21059"
 format: "pdf"
 ---
@@ -137,16 +137,15 @@ b) concedere l’anticipo di uno o più aumenti annuali;
 c) accordare una gratificazione straordinaria compresa tra il 2% e il 5% dello stipendio annuo,
 non assicurabile a cassa pensioni, oppure da 4 a 10 giorni di congedo pagato se le condizioni
 di servizio lo permettono.
-2Le relative decisioni devono essere motivate segnatamente con i risultati delle qualificazioni
-periodiche che devono essere compilate per ogni dipendente.
+
 3
 
 Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376 (v. anche BU 1987, 384 e BU
 1988, 263).
 4
-Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376 (v. anche BU 1987, 384 e BU
-1988, 263); precedenti modifiche: BU 1958, 4; BU 1962, 183; BU 1965, 79; BU 1971, 63; BU 1974, 129;
-BU 1980, 165; BU 1987, 238.
+Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376 (v. anche BU 1987, 384 e
+BU 1988, 263); precedenti modifiche: BU 1958, 4; BU 1962, 183; BU 1965, 79; BU 1971, 63; BU 1974,
+129; BU 1980, 165; BU 1987, 238.
 5
 Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedenti modifiche: BU
 1965, 79; BU 1971, 63; BU 1974, 129.
@@ -168,8 +167,10 @@ Numero dell’art. modificato dalla L 15.3.1995; in vigore dal 1.1.1996 - BU 199
 modifiche: BU 1960, 205; BU 1962, 183; BU 1965, 79; BU 1971, 63; BU 1973, 21; BU 1987, 376 e 384;
 BU 1988, 263; BU 1993, 49.
 
-3Il numero degli impiegati al beneficio degli aumenti di stipendio previsti dalla lettera a) non può
+2Le relative decisioni devono essere motivate segnatamente con i risultati delle qualificazioni
 
+periodiche che devono essere compilate per ogni dipendente.
+3Il numero degli impiegati al beneficio degli aumenti di stipendio previsti dalla lettera a) non può
 superare il 25% del totale.
 4Gli aumenti previsti al cpv. 1 lett. a) sono revocati quando l’impiegato è trasferito ad altre funzioni,
 riservato l’art. 11 della presente legge, o quando vengono meno i presupposti che li hanno
@@ -181,16 +182,16 @@ Art. 7b
 eminenti o di conservarle al servizio dello Stato, il Consiglio di Stato può derogare alla
 14
 classificazione della funzione e al massimo di stipendio previsto dalla presente legge.
-2...15
+15
+2...
 Aumenti annuali
 16
-1I dipendenti hanno diritto all’aumento annuale di stipendio previsto dall’art. 3.17
+1I dipendenti hanno diritto all’aumento annuale di stipendio previsto dall’art. 3. 17
 Art. 8
 2Tale aumento è concesso agli impiegati ogni dodici mesi di servizio fino al raggiungimento del
 18
 massimo della rispettiva classe.
-19
-3...
+3...19
 4Il docente ha diritto all’inizio dell’anno scolastico all’aumento, se nel precedente anno scolastico
 ha compiuto ininterrottamente almeno 4 mesi di servizio: questa regola fa stato anche per le
 interruzioni di servizio non pagate.
@@ -203,8 +204,8 @@ Art. 9
 Promozione nei casi di funzioni alternative
 22
 Art. 10
-Il Consiglio di Stato elabora le norme di promozione nei casi di funzioni per le quali sono
-previste classi alternative di stipendio.
+Il Consiglio di Stato elabora le norme di promozione nei casi di funzioni per le quali
+sono previste classi alternative di stipendio.
 Stipendio:
 a) nei casi di promozione, avanzamento
 o riclassificazione
@@ -264,17 +265,14 @@ Cpv. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (
 Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
 26
 Art. abrogato dalla L 10.9.1962; in vigore dal 1.7.1962- BU 1962, 183.
-27
-Art. abrogato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedenti modifiche: BU 1965,
-79; BU 1969, 49; BU 1971, 63; BU 1973, 21; BU 1976, 19; BU 1977, 15; BU 1981, 177 e 178; BU 1987,
-376; BU 1988, 345; BU 1989, 207; BU 1993, 49; BU 1995, 237 e 297; BU 1997, 61.
 
 Indennità per i figli
 1Il dipendente ha diritto agli assegni di famiglia previsti dalla legge sugli assegni di
 Art. 14
 28
 famiglia dell'11 giugno 1996.
-2…29
+29
+2…
 3...30
 4...31
 5...32
@@ -289,12 +287,13 @@ Art. 15
 essere accordata una gratificazione pari a 4 settimane di congedo pagato; tale gratificazione può
 35
 essere corrisposta anche se gli anni di servizio non sono stati prestati ininterrottamente.
-2…36
+36
+2…
 3…37
 4Per stabilire l’anzianità di servizio i congedi non pagati concessi secondo gli art. 49 e 50 della
-Legge sull’ordinamento degli impiegati dello Stato e dei docenti non sono computabili se in un anno
+Legge sull’ordinamento degli impiegati dello Stato e dei docenti non sono computabili se in un
 38
-civile ne vengono effettuati complessivamente meno di 30 giorni.
+anno civile ne vengono effettuati complessivamente meno di 30 giorni.
 5Tenuto conto delle esigenze di servizio, la gratificazione, su richiesta del dipendente, può essere
 39
 distribuita al massimo sui 4 anni successivi all’anno di maturazione del diritto.
@@ -313,14 +312,13 @@ onere di supplenza.
 3Per gli impiegati la supplenza per il congedo annuale e per il servizio militare obbligatorio del
 supplito non dà diritto a compenso.
 Compenso per sorpasso di orario
-1Le ore di lavoro straordinario vengono recuperate con un uguale numero di ore di
-Art. 17
-congedo, di regola entro il mese successivo. Quando il recupero non è possibile, esse danno diritto
-42
-ad un’indennità pari al compenso orario calcolato sulla base dello stipendio mensile x 12.
 
+27
+
+Art. abrogato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedenti modifiche: BU
+1965, 79; BU 1969, 49; BU 1971, 63; BU 1973, 21; BU 1976, 19; BU 1977, 15; BU 1981, 177 e 178; BU
+1987, 376; BU 1988, 345; BU 1989, 207; BU 1993, 49; BU 1995, 237 e 297; BU 1997, 61.
 28
-
 Cpv. modificato dalla L 11.6.1996; in vigore dal 1.1.1998 - BU 1997, 13; precedenti modifiche: BU
 1965, 79; BU 1969, 49; BU 1971, 63; BU 1973, 21; BU 1976, 19; BU 1977, 15; BU 1981, 178; BU 1982,
 317; BU 1987, 376.
@@ -355,18 +353,20 @@ Cpv. modificato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 44; preced
 40
 Cpv. modificato dalla L 17.12.1998; in vigore dal 1.1.1999 - BU 1999, 44; introdotto dalla L 20.4.1998 BU 1998, 183.
 41
-Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
-e 297; precedenti modifiche: BU 1962, 183; BU 1965, 79.
+Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
+237 e 297; precedenti modifiche: BU 1962, 183; BU 1965, 79.
+
+1Le ore di lavoro straordinario vengono recuperate con un uguale numero di ore di
+Art. 17
+congedo, di regola entro il mese successivo. Quando il recupero non è possibile, esse danno
 42
-Cpv. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
-237 e 297; precedente modifica: BU 1987, 376.
-
+diritto ad un’indennità pari al compenso orario calcolato sulla base dello stipendio mensile x 12.
 2Le ore di missione eccedenti l’orario normale di servizio si ritengono compensate con le diarie
-
 normali.
-3Il Consiglio di Stato stabilisce norme particolari che regolano il diritto e l’ammontare delle indennità
+3Il Consiglio di Stato stabilisce norme particolari che regolano il diritto e l’ammontare delle
 43
-di picchetto, di servizio festivo e notturno.
+indennità di picchetto, di servizio festivo e notturno.
+
 Indennità d’uscita in caso di scioglimento
 del rapporto d’impiego
 44
@@ -375,8 +375,8 @@ a) Principio
 1In caso di scioglimento del rapporto d’impiego per disdetta secondo l’art. 60 LORD, il
 Art. 18
 dipendente ha diritto ad un’indennità d’uscita.
-2Sino allo scadere del 49° anno di età, l’indennità riconosciuta al dipendente è calcolata secondo la
-formula seguente:
+2Sino allo scadere del 49° anno di età, l’indennità riconosciuta al dipendente è calcolata secondo
+la formula seguente:
 18 mensilità x anni interi di servizio prestati
 30 anni di servizio
 46
@@ -388,48 +388,45 @@ La rendita è aumentata del supplemento figli corrispondente al 10% della pensio
 del supplemento sostitutivo AVS/AI corrispondente all’80% della rendita AVS massima,
 47
 conformemente al regolamento di previdenza dell’Istituto di previdenza del Cantone Ticino.
-4Dal 60° anno di età sono applicabili le norme previste dal regolamento di previdenza dell’Istituto di
+4Dal 60° anno di età sono applicabili le norme previste dal regolamento di previdenza dell’Istituto
 48
-previdenza del Cantone Ticino.
+di previdenza del Cantone Ticino.
+4bisIn caso di disdetta secondo l’art. 60 cpv. 3 lett. h) LORD, il direttore di Divisione e il funzionario
+che dipende direttamente dal collegio governativo hanno diritto ad un’indennità d’uscita pari a una
+volta e mezzo quella prevista dal capoverso 2. Nei casi cui si riferiscono i capoversi 3 e 4, questi
+dipendenti hanno diritto al versamento di un’indennità supplementare unica pari a 6 mesi di
+49
+stipendio.
 5Le indennità per i docenti delle scuole elementari e delle scuole dell’infanzia sono suddivise fra lo
 Stato, il Comune o il Consorzio di Comuni nella proporzione in cui è fra essi suddiviso l’onere dello
 stipendio.
 b) Rifiuto, riduzione e sospensione
-49
+50
 Art. 18a 1Se la disdetta è dovuta a colpa del dipendente, le prestazioni previste dall’art. 18 della
 presente legge possono essere rifiutate o ridotte. A tal fine si deve tener conto del grado di colpa,
 delle condizioni personali e dell’anzianità di servizio del dipendente.
-2Tali prestazioni possono inoltre essere rifiutate, sospese o ridotte, secondo le modalità definite dal
-regolamento, quando il dipendente beneficia di prestazioni assicurative adeguate o trova un posto
-di lavoro adeguato nel settore pubblico o nel settore privato o rifiuta, senza motivi validi, un simile
-posto di lavoro. In questi casi il rifiuto o la sospensione della rendita di cui all’art. 18 cpv. 3 della
-presente legge possono essere compensati con un’indennità unica stabilita dal regolamento.
+2Tali prestazioni possono inoltre essere rifiutate, sospese o ridotte, secondo le modalità definite
+dal regolamento, quando il dipendente beneficia di prestazioni assicurative adeguate o trova un
+posto di lavoro adeguato nel settore pubblico o nel settore privato o rifiuta, senza motivi validi, un
+simile posto di lavoro. In questi casi il rifiuto o la sospensione della rendita di cui all’art. 18 cpv. 3
+della presente legge possono essere compensati con un’indennità unica stabilita dal regolamento.
 3Il dipendente deve essere sentito e può farsi assistere da un procuratore.
 4La decisione di rifiuto, di riduzione o di sospensione delle prestazioni deve essere comunicata per
 iscritto e debitamente motivata.
-4bisIn caso di disdetta secondo l’art. 60 cpv. 3 g LORD, il Direttore di Divisione ha diritto a
-un’indennità di uscita pari a una volta e mezzo quella prevista dal cpv. 2. Dal 50° anno di età, il
-Direttore di Divisione ha diritto al versamento di un’indennità supplementare pari a 6 mesi di
-50
-stipendio.
+4bis...51
 Trasferte
-51
-Art. 19
-Le indennità di trasferta sono stabilite in un apposito regolamento, che può escludere il
-rimborso delle spese di viaggio nel caso di trasferte a corto raggio.
-Esclusione dalla partecipazione a tasse e diritti
-Art. 20
-È esclusa ogni partecipazione del dipendente a tasse di cancelleria, sportule, tasse di
-certificati, multe, diritti di bollo, gratificazioni di ogni natura, ivi compresi i contributi che per qualsiasi
-titolo sono corrisposti da altre amministrazioni.
-Trattenute sullo stipendio
-43
 
+42
+
+Cpv. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
+237 e 297; precedente modifica: BU 1987, 376.
+43
 Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
+44
 Nota marginale modificata dalla L 15.3.1995; in vigore dal 1°.9.1995 (docenti) e 1.1.1996 (impiegati) BU 1995, 237 e 297.
 45
-Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
-e 297; precedente modifica: BU 1987, 376.
+Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
+237 e 297; precedente modifica: BU 1987, 376.
 46
 Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158.
 47
@@ -437,51 +434,61 @@ Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 638.
 48
 Cpv. modificato dalla L 6.11.2012; in vigore dal 1.1.2013 - BU 2012, 638.
 49
+Cpv. introdotto dalla L 25.3.2015; in vigore dal 22.5.2015 - BU 2015, 242.
+50
 Art. introdotto dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
 e 297.
-50
-Cpv. introdotto dalla L 17.4.2012; in vigore dal 1.8.2012 - BU 2012, 308.
 51
-Art. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158.
-44
+Cpv. abrogato dalla L 25.3.2015; in vigore dal 22.5.2015 - BU 2015; precedente modifica: BU 2012,
+308.
 
 52
 
-1Lo stipendio, esclusa l’indennità per i figli, può essere trattenuto in compenso di quanto
-Art. 21
-dovuto dal dipendente al datore di lavoro o alle istituzioni di previdenza per imposte, tasse, multe,
+Art. 19
+Le indennità di trasferta sono stabilite in un apposito regolamento, che può escludere il
+rimborso delle spese di viaggio nel caso di trasferte a corto raggio.
+Esclusione dalla partecipazione a tasse e diritti
+Art. 20
+È esclusa ogni partecipazione del dipendente a tasse di cancelleria, sportule, tasse di
+certificati, multe, diritti di bollo, gratificazioni di ogni natura, ivi compresi i contributi che per
+qualsiasi titolo sono corrisposti da altre amministrazioni.
+Trattenute sullo stipendio
 53
-ecc.
-2Se non richiesta dall’interessato, la trattenuta deve essere preceduta da una diffida raccomandata
-al dipendente a voler procedere al pagamento di quanto dovuto entro un termine di 60 giorni, pena
-la trattenuta diretta dello stipendio.
-
+1Lo stipendio, esclusa l’indennità per i figli, può essere trattenuto in compenso di
+Art. 21
+quanto dovuto dal dipendente al datore di lavoro o alle istituzioni di previdenza per imposte, tasse,
+54
+multe, ecc.
+2Se non richiesta dall’interessato, la trattenuta deve essere preceduta da una diffida
+raccomandata al dipendente a voler procedere al pagamento di quanto dovuto entro un termine di
+60 giorni, pena la trattenuta diretta dello stipendio.
 Modalità di pagamento
-1I dodici tredicesimi dello stipendio e l’indennità per i figli sono pagati mensilmente.54
+1I dodici tredicesimi dello stipendio e l’indennità per i figli sono pagati mensilmente. 55
 Art. 22
 2Il Consiglio di Stato stabilisce i modi e la scadenza mensile di pagamento dello stipendio, come
-55
+56
 pure la scadenza del pagamento della tredicesima mensilità.
-3...56
-4Per stabilire il diritto alla tredicesima mensilità dello stipendio si tiene conto dell’entrata in servizio,
 57
+3...
+4Per stabilire il diritto alla tredicesima mensilità dello stipendio si tiene conto dell’entrata in servizio,
+58
 nonché delle modificazioni e delle riduzioni di stipendio intervenute nel corso dell’anno.
 5Le riduzioni di stipendio dovute ad assenza per malattia od infortunio o per servizio militare
-58
+59
 obbligatorio, non sono considerate per il calcolo della tredicesima mensilità di stipendio.
 CAPITOLO II
 Stipendio in caso di assenza
 a) Assenza per malattia o infortunio
 1. diritto allo stipendio
-59
+60
 1In caso di malattia o infortunio non professionale, anche discontinui, comprovati da
 Art. 23
 certificato medico, il dipendente percepisce l’intero stipendio per i primi 360 giorni di assenza e il
-60
+61
 90% per i successivi 360 giorni di assenza. In tal caso l’indennità per figli non subisce riduzioni.
 2Lo Stato ha la facoltà di far eseguire visite di controllo e può subordinare il diritto allo stipendio ad
 una visita medica da parte del medico cantonale o di un medico di fiducia dell’amministrazione.
-3…61
+3…62
 4In caso di assenza per infortunio o malattia professionali o per evento di cui risponde
 l’assicurazione militare il dipendente percepisce l’intero stipendio per due anni.
 5Le assenze dovute a tubercolosi sono equiparate a quelle causate da infortunio professionale se
@@ -494,74 +501,73 @@ alla durata della scuola.
 8Il diritto allo stipendio secondo i precedenti cpv. può essere ridotto o soppresso se il dipendente
 ha cagionato la malattia o l’infortunio intenzionalmente o per grave negligenza, si è
 consapevolmente esposto a un pericolo straordinario, ha compiuto un’azione temeraria, oppure se
-ha commesso un crimine o un delitto. Sono inoltre applicabili i principi enunciati negli art. 37 LAINF
-e 7 della Legge federale sull’assicurazione militare.
-62
-
-Art. 23bis ...
-Surrogazione
-
 52
 
-Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
-e 297; precedente modifica: BU 1987, 376.
-53
-Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158.
+Art. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158.
+Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
+237 e 297; precedente modifica: BU 1987, 376.
 54
+Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158.
+55
 Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedenti modifiche: BU
 1973, 21; BU 1976, 19.
-55
-Cpv. modificato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19; introdotto dalla L 19.12.1972 BU 1973, 21.
 56
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+Cpv. modificato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19; introdotto dalla L 19.12.1972 BU 1973, 21.
 57
-Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
+Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
 58
 Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
 59
-Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
-e 297; precedenti modifiche: BU 1958, 46; BU 1971, 63; BU 1972, 217; BU 1976, 19; BU 1987, 376.
+Cpv. introdotto dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177.
 60
+Art. modificato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
+237 e 297; precedenti modifiche: BU 1958, 46; BU 1971, 63; BU 1972, 217; BU 1976, 19; BU 1987, 376.
+61
 Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedente modifica: BU
 2013, 225.
-61
+62
 Cpv. abrogato dalla L 11.3.2013; in vigore dal 1.1.2013 - BU 2013, 225; precedente modifica: BU
 2012, 638.
-62
-Art. abrogato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
-e 297.
+53
 
+ha commesso un crimine o un delitto. Sono inoltre applicabili i principi enunciati negli art. 37 LAINF
+e 7 della Legge federale sull’assicurazione militare.
 63
 
+Art. 23bis ...
+
+Surrogazione
+64
 1Le indennità giornaliere o le rendite dell’assicurazione federale per l’invalidità spettano
 Art. 24
 allo Stato rispettivamente al Comune o all’Amministrazione della Casa dei bambini ritenuto che lo
 stipendio previsto dall’art. 23 cpv. 1 sia pagato integralmente.
-2Le indennità versate dall’assicurazione obbligatoria contro gli infortuni e dall’assicurazione militare
-spettano allo Stato rispettivamente al Comune o all’Amministrazione della Casa dei bambini sino
-alla copertura dello stipendio corrisposto. Se essi sono superiori l’eccedenza spetta al dipendente.
+2Le indennità versate dall’assicurazione obbligatoria contro gli infortuni e dall’assicurazione
+militare spettano allo Stato rispettivamente al Comune o all’Amministrazione della Casa dei
+bambini sino alla copertura dello stipendio corrisposto. Se essi sono superiori l’eccedenza spetta
+al dipendente.
 3Le rendite (indennità uniche) versate dall’assicurazione obbligatoria contro gli infortuni o
 dall’assicurazione militare federale sono computabili sul salario secondo lo speciale regolamento.
 4Lo Stato subentra fino a copertura dello stipendio corrisposto nei diritti del dipendente contro il
-64
+65
 terzo responsabile.
-
 Diritto alle indennità ai superstiti
 1Alla morte del dipendente i suoi superstiti, oltre alle eventuali prestazioni della Cassa
 Art. 25
-pensioni, ricevono un’indennità unica pari a 1/4 dello stipendio annuo, compresi eventuali indennità
-65
-di rincaro, supplementi e indennità per i figli.
-2Secondo questo articolo sono considerati superstiti.66
+pensioni, ricevono un’indennità unica pari a 1/4 dello stipendio annuo, compresi eventuali
+66
+indennità di rincaro, supplementi e indennità per i figli.
+67
+2Secondo questo articolo sono considerati superstiti.
 a) il coniuge;
 b) i figli, nelle medesime condizioni stabilite dall’art. 14, primo capoverso;
-67
+68
 c) ....;
 b) Assenza per servizio militare
 1. diritto allo stipendio
 1Durante le assenze per servizio militare obbligatorio, protezione civile obbligatoria e
 Art. 26
-68
+69
 servizio civile, i dipendenti hanno diritto:
 a. allo stipendio intero durante i corsi di ripetizione e per la durata di 30 giorni nel corso di un
 anno, durante la scuola reclute o altri corsi;
@@ -569,92 +575,90 @@ e in seguito:
 b. al 75% dello stipendio se celibi, vedovi, separati o divorziati senza obblighi di assistenza;
 c. al 90% dello stipendio se sposati oppure se celibi, vedovi, separati o divorziati con obblighi di
 assistenza;
-69
+70
 d. ...
-2...70
-3...71
+2...71
+3...72
 
 2. Riduzioni speciali
-72
+73
 Art. 27
 ...
 3. Eccezione
 Art. 28
 
-73
+74
 
 ...
 
 4. Indennità per perdita di guadagno
-1L’indennità per perdita di guadagno spetta al datore di lavoro nella misura in cui questi
-Art. 29
-74
-versa lo stipendio al dipendente.
-2...75
-3...76
-5. Ripartizione della spesa
+
 63
 
+Art. abrogato dalla L 15.3.1995; in vigore dal 1.9.1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
+e 297.
+64
 Art. modificato dalla L 30.6.1981; in vigore dal 1.1.1981 - BU 1981, 177; precedente modifica: BU
 1962, 183.
-64
-Cpv. introdotto dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
 65
+Cpv. introdotto dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+66
 Cpv. modificato dalla L 29.1.2014; in vigore dal 1.3.2014 - BU 2014, 158; precedenti modifiche: BU
 1973, 21; BU 1976, 19.
-66
-Cpv. modificato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19; introdotto dalla L 25.3.1965 BU 1965, 79.
 67
-Lett. abrogata dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+Cpv. modificato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19; introdotto dalla L 25.3.1965 BU 1965, 79.
 68
+Lett. abrogata dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+69
 Cpv. modificato dalla L 5.12.2000; in vigore dal 9.2.2001- BU 2001, 31; precedenti modifiche: BU
 1976, 19; BU 1987, 376.
-69
-Lett. abrogata dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
 70
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+Lett. abrogata dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
 71
 Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
 72
-Art. abrogato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19.
+Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
 73
-Art. abrogato dalla L 24.11.87; in vigore dal 1.1.1988 - BU 1987, 376.
+Art. abrogato dalla L 9.12.1975; in vigore dal 1.1.1976 - BU 1976, 19.
 74
-Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedente modifica: BU
-1976, 19.
-75
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-76
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+Art. abrogato dalla L 24.11.87; in vigore dal 1.1.1988 - BU 1987, 376.
 
+1L’indennità per perdita di guadagno spetta al datore di lavoro nella misura in cui questi
+Art. 29
+75
+versa lo stipendio al dipendente.
+2...76
+3...77
+
+5. Ripartizione della spesa
 Art. 30
 La maggior spesa che i comuni sopportano per la supplenza dei docenti chiamati in
 servizio militare è rimborsata dallo Stato nella stessa misura stabilita per il versamento del sussidio
 sugli stipendi.
 6. Servizio obbligatorio: definizione
-77
+78
 1Per servizio militare obbligatorio si intende il servizio prestato nell’esercito svizzero,
 Art. 31
-segnatamente la scuola reclute, i corsi di ripetizione, di complemento e della Landsturm, corsi per il
-conseguimento di un grado e gli altri previsti dall’Ordinanza federale concernente i servizi di
+segnatamente la scuola reclute, i corsi di ripetizione, di complemento e della Landsturm, corsi per
+il conseguimento di un grado e gli altri previsti dall’Ordinanza federale concernente i servizi di
 istruzione per ufficiali, gli altri corsi d’istruzione in genere, nonché i corsi del servizio femminile.
 2Per servizio di protezione civile obbligatorio si intendono i corsi obbligatori previsti dalla legge
 federale sulla protezione civile.
-3Per servizio civile si intende quello previsto dalla legge federale sul servizio civile sostitutivo.78
+3Per servizio civile si intende quello previsto dalla legge federale sul servizio civile sostitutivo. 79
 7. Servizio attivo
-79
+80
 Art. 31a Le norme circa lo stipendio in caso di servizio attivo sono stabilite da uno speciale
 decreto legislativo.
 CAPITOLO III
-80
-Contestazioni di natura pecuniaria
 81
+Contestazioni di natura pecuniaria
+82
 
 1Il Consiglio di Stato decide sulle pretese di natura pecuniaria derivanti dal rapporto di
 Art. 32
 impiego dei dipendenti cantonali.
 2Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
-82
+83
 
 Art. 32a 1Il Municipio decide sulle pretese di natura pecuniaria derivanti dal rapporto di impiego
 dei direttori, dei vicedirettori e di docenti delle scuole comunali.
@@ -662,7 +666,7 @@ dei direttori, dei vicedirettori e di docenti delle scuole comunali.
 impugnabili davanti al Tribunale cantonale amministrativo.
 CAPITOLO IV
 Disposizioni penali
-83
+84
 
 Art. 33
 
@@ -670,67 +674,68 @@ Art. 33
 
 CAPITOLO V
 Sussidi cantonali per le scuole elementari comunali e per le case dei bambini
-84
+85
 
 1Lo Stato versa ai Comuni un contributo annuo forfetario per sezione di scuola
 Art. 34
 dell’infanzia e di scuola elementare; il contributo, comprensivo delle diverse attività di
 insegnamento, è commisurato in base ai criteri previsti dalla Legge sulla perequazione finanziaria
-85
+86
 intercomunale.
 1bisIl Consiglio di Stato definisce annualmente il contributo forfetario riconosciuto per:
+75
+
+Cpv. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedente modifica: BU
+1976, 19.
+76
+Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+77
+Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+78
+Art. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedente modifica: BU
+1976, 19.
+79
+Cpv. introdotto dalla L 5.12.2000; in vigore dal 9.2.2001 - BU 2001, 31.
+80
+Numero dell’art. modificato dalla L 15.3.1995; in vigore 1.1.1996 - BU 1995, 237; introdotto dalla L
+9.12.1975 - BU 1976, 19.
+81
+Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24.
+82
+Art. reintrodotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24; precedente modifica: BU
+1971, 63.
+83
+Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24.
+84
+Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+85
+Art. modificato dalla L 31.3.1982; in vigore dal 1.9.1982 - BU 1982, 101; precedenti modifiche: BU
+1958, 187; BU 1965, 79.
+86
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 447; precedenti modifiche: BU
+1997, 401; BU 2002, 444.
+
 ogni sezione di scuola dell’infanzia con refezione;
 ogni sezione di scuola dell’infanzia senza refezione;
-86
+87
 ogni sezione di scuola elementare.
 2L’onere a carico del Comune non può superare in nessun caso un importo pari al 10%
 dell’imposta cantonale determinata per il comune stesso nell’anno precedente.
 3Contributi particolari per altri oneri che esulano da quanto previsto dal cpv. 1 sono decisi dal
-87
-Consiglio di Stato e definiti dalle norme di applicazione.
-77
-
-Art. modificato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376; precedente modifica: BU
-1976, 19.
-78
-Cpv. introdotto dalla L 5.12.2000; in vigore dal 9.2.2001 - BU 2001, 31.
-79
-Numero dell’art. modificato dalla L 15.3.1995; in vigore 1.1.1996 - BU 1995, 237; introdotto dalla L
-9.12.1975 - BU 1976, 19.
-80
-Titolo modificato dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24.
-81
-Art. reintrodotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24; precedente modifica: BU
-1971, 63.
-82
-Art. introdotto dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 24.
-83
-Art. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-84
-Art. modificato dalla L 31.3.1982; in vigore dal 1.9.1982 - BU 1982, 101; precedenti modifiche: BU
-1958, 187; BU 1965, 79.
-85
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 447; precedenti modifiche: BU
-1997, 401; BU 2002, 444.
-86
-Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 447.
-87
-Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 447; precedenti modifiche: BU
-1986, 105; BU 1994, 151 e 152; BU 1996, 132.
-
-4Il sussidio cantonale, calcolato in base ai parametri indicati dai cpv. 1, 2 e 3, è ridotto del 10%
-
-limitatamente agli anni 2000, 2001 e 2002.
-
 88
-
+Consiglio di Stato e definiti dalle norme di applicazione.
+4Il sussidio cantonale, calcolato in base ai parametri indicati dai cpv. 1, 2 e 3, è ridotto del 10%
 89
+limitatamente agli anni 2000, 2001 e 2002.
+-
+
+90
 
 Art. 35
 Alle case dei bambini di istituzione privata lo Stato corrisponde sussidi nella misura del
 50% e massima dell’80% della spesa indicata nell’articolo precedente, a seconda della potenzialità
 finanziaria dell’ente interessato.
-90
+91
 
 Art. 36
 I contributi e i sussidi di cui agli art. 34 e 35 sono versati in tre rate, rispettivamente nei
@@ -738,21 +743,21 @@ mesi di febbraio, di luglio e di novembre.
 CAPITOLO VI
 Disposizioni transitorie e finali
 Determinazione dei nuovi stipendi
-1...91
+1...92
 Art. 37
 2A nessun dipendente può essere ridotto lo stipendio percepito al momento dell’entrata in vigore
-92
+93
 della presente legge per effetto dell’applicazione della stessa.
 3Per gli impiegati in carica al momento dell’entrata in vigore della presente legge resta applicabile
-93
+94
 l’attuale art. 8 cpv. 1 e 3.
 Art. 38
 Art. 39
 
-94
+95
 
 ...
-95
+96
 ...
 
 Disposizioni abrogate
@@ -763,18 +768,49 @@ servizio militare;
 b) il decreto legislativo del 20 maggio 1952 concernente l’assegnazione di una indennità di
 carovita ai dipendenti dello Stato e ai docenti;
 c) il decreto legislativo 18 luglio 1949 che regola le indennità per viaggi di servizio;
-96
+97
 d) ...
 Entrata in vigore
 Art. 41
-Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio 1955.
+Trascorsi i termini per l’esercizio del diritto di referendum, la presente legge è
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° gennaio
+1955.
 
 Pubblicata nel BU 1954, 255.
 
 N.B. Norme transitorie
 BU 1971, 63 (21 dicembre 1970)
+
+87
+
+Cpv. introdotto dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 447.
+Cpv. modificato dalla L 17.12.2008; in vigore dal 1.1.2010 - BU 2009, 447; precedenti modifiche: BU
+1986, 105; BU 1994, 151 e 152; BU 1996, 132.
+89
+Cpv. modificato dalla L 16.12.1999; in vigore dal 1.1.2000 - BU 2000, 35; introdotto dalla L 17.12.1998
+- BU 1999, 45.
+90
+Art. modificato con la votazione popolare 5.10.1958; in vigore dal 1.9.1958 - BU 1958, 187.
+91
+Art. modificato con la votazione popolare 5.10.1958; in vigore dal 1.9.1958 - BU 1958, 187.
+92
+Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+93
+Cpv. introdotto dalla L 25.3.1965; in vigore dal 1.9.1964 - BU 1965, 79.
+94
+Cpv. introdotto dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
+95
+Art. divenuto privo d’oggetto, siccome il suo disposto è stato trasferito al cpv. 2 dell’art. 37 - BU 1965,
+79.
+96
+Art. abrogato dalla L 25.3.1965; in vigore dal 1.1.1964 - BU 1965, 79.
+97
+Lett. abrogata dalla L 15.3.1995; in vigore dal 1.9. 1995 (docenti) e 1.1.1996 (impiegati) - BU 1995,
+237 e 297.
+88
+
 1Il datore di lavoro assume l’onere totale, fissato con il 100%, del finanziamento a Cassa
+
 pensioni degli aumenti di guadagni assicurati determinati dall’entrata in vigore delle modifiche
 precedenti. Il versamento avverrà globalmente, senza accreditamento sui singoli conti degli
 assicurati.
@@ -785,32 +821,7 @@ calcolate sul guadagno assicurato determinato dalla nuova scala stipendi e dalla
 classificazione.
 4I funzionari dimissionari o licenziati nel secondo semestre del 1970 non hanno diritto ad
 alcuna retroattività.
-
-88
-
-Cpv. modificato dalla L 16.12.1999; in vigore dal 1.1.2000 - BU 2000, 35; introdotto dalla L 17.12.1998
-- BU 1999, 45.
-89
-Art. modificato con la votazione popolare 5.10.1958; in vigore dal 1.9.1958 - BU 1958, 187.
-90
-Art. modificato con la votazione popolare 5.10.1958; in vigore dal 1.9.1958 - BU 1958, 187.
-91
-Cpv. abrogato dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-92
-Cpv. introdotto dalla L 25.3.1965; in vigore dal 1.9.1964 - BU 1965, 79.
-93
-Cpv. introdotto dalla L 24.11.1987; in vigore dal 1.1.1988 - BU 1987, 376.
-94
-Art. divenuto privo d’oggetto, siccome il suo disposto è stato trasferito al cpv. 2 dell’art. 37 - BU 1965,
-79.
-95
-Art. abrogato dalla L 25.3.1965; in vigore dal 1.1.1964 - BU 1965, 79.
-96
-Lett. abrogata dalla L 15.3.1995; in vigore dal 1.9. 1995 (docenti) e 1.1.1996 (impiegati) - BU 1995, 237
-e 297.
-
 5La percentuale d’aumento straordinario di stipendio attualmente concessa a norma dell’art. 7
-
 bis LS decade con l’entrata in vigore della nuova scala stipendi, ritenuto che l’importo
 complessivo dello stipendio sin qui acquisito non deve subire decurtazioni.
 -
@@ -835,8 +846,8 @@ BU 1988, 345 (25 ottobre 1988)
 determinato dall’entrata in vigore della presente modificazione come pure dall’integrazione
 dell’organico docenti nella scala degli stipendi unificata.
 2. Il finanziamento unico è pari al 111% dell’aumento dello stipendio assicurato.
-3. Agli impiegati che svolgono delle funzioni manuali per le quali la pianta e classificazione dei
-dipendenti dello Stato prevede l’attribuzione ad una classe inferiore o uguale alla 21a è
+3. Agli impiegati che svolgono delle funzioni manuali per le quali la pianta e classificazione
+dei dipendenti dello Stato prevede l’attribuzione ad una classe inferiore o uguale alla 21a è
 concessa un’indennità fissa e straordinaria non assicurabile a Cassa pensioni dell’importo
 di fr. 1000.-- annui per gli anni 1988, 1989 e 1990. Tale supplemento sarà versato in
 aggiunta alla 13a mensilità. Il Consiglio di Stato determinerà le funzioni manuali che
