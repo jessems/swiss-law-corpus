@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "440.450"
 title: "Verordnung betreffend die Unveräusserlichkeit des Universitätsgutes"
 lang: "de"
-version: "2014-06-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.450/versions/2973/show_as_json"
+version: "2015-05-24"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/440.450/versions/3446/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3493"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung betreffend die Unveräusserlichkeit des Universitätsgutes
 
-Vom 19. Dezember 2000 (Stand 29. Juni 2014)
+Vom 19. Dezember 2000 (Stand 24. Mai 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
-gestützt auf § 4 des Gesetzes über das Universitätsgut (Universitätsgutsgesetz) vom 16. Juni 1999[^1] sowie auf § 4 des Gesetzes über die Museen des Kantons Basel-Stadt (Museumsgesetz) vom 16. Juni 1999[^2],
+gestützt auf § 4 und § 4a des Gesetzes über das Universitätsgut (Universitätsgutsgesetz) vom 16. Juni 1999[^1] sowie auf § 4 des Gesetzes über die Museen des Kantons Basel-Stadt (Museumsgesetz) vom 16. Juni 1999[^2], \*
 
 beschliesst:
 
@@ -42,6 +42,10 @@ beschliesst:
 - 3. Die zu veräussernden Sammlungsgegenstände weisen weder Unikatscharakter auf noch haben sie einen besonderen Bezug zum Kanton Basel-Stadt bzw. zur Universität Basel;
 - 4. Der Zugriff auf die zusammengeführten Sammlungsgegenstände bleibt für die Benutzerinnen und Benutzer der Bibliotheken der Universität Basel weiterhin gewährleistet.
 
+###### § 3b \*
+
+<sup>1</sup> Die Universität kann beschliessen, einzelne Gegenstände oder Teilbestände der Sammlungen ihrer Bibliotheken in einer anderen Bibliothek, an der die Universität Basel beteiligt ist, dauerhaft aufzubewahren, wenn die Voraussetzungen von § 3a Abs. 1 Ziff. 1 bis 4 sinngemäss erfüllt sind.
+
 ###### § 4 Schlussbestimmungen
 
 <sup>1</sup> Die Verordnung betreffend die Unveräusserlichkeit der Gegenstände der Sammlungen der Universität vom 29. Oktober 1946 wird aufgehoben.
@@ -56,13 +60,17 @@ KB 30.12.2000
 |---|---|---|---|---|
 | 19.12.2000 | 01.01.2001 | Erlass | Erstfassung | KB 30.12.2000 |
 | 24.06.2014 | 29.06.2014 | § 3a | eingefügt | - |
+| 12.05.2015 | 24.05.2015 | Ingress | geändert | KB 23.05.2015 |
+| 12.05.2015 | 24.05.2015 | § 3b | eingefügt | KB 23.05.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.12.2000 | 01.01.2001 | Erstfassung | KB 30.12.2000 |
+| Ingress | 12.05.2015 | 24.05.2015 | geändert | KB 23.05.2015 |
 | § 3a | 24.06.2014 | 29.06.2014 | eingefügt | - |
+| § 3b | 12.05.2015 | 24.05.2015 | eingefügt | KB 23.05.2015 |
 
-[^1]: SG 440.400.
-[^2]: SG 451.100.
+[^1]: SG 440.400
+[^2]: SG 451.100
