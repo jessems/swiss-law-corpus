@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.04"
 title: "Règlement sur la planification financière et le contrôle budgétaire"
 lang: "fr"
-version: "2014-08-27"
-source: "https://www.lexfind.ch/tolv/180278/fr"
+version: "2015-05-27"
+source: "https://www.lexfind.ch/tolv/180279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31963"
 format: "pdf"
 ---
@@ -180,9 +180,9 @@ octroyés.
 états financiers de l’Etat de Genève. Elles sont identifiées dans une liste spécifique.
 Art. 22 Reports de crédits en matière de dépenses générales
 1 En dérogation au principe de la spécialité temporelle, qui prévoit qu’un crédit est échu au terme de l’année concernée, le Conseil d’Etat peut décider de reporter sur l’exercice suivant
-une partie du solde des dépenses générales non utilisé (nature 31) après le bouclement des comptes, à l’exception des réévaluations sur créances (nature 318) et des diverses charges
+une partie du solde des dépenses générales non utilisé, après le bouclement des comptes, à l’exception des diverses charges d’exploitation de nature non monétaire énumérées à
 
-d’exploitation (nature 319).
+l'article 33, alinéa 3, de la loi.(1)
 2 Ces reports de crédits sont autorisés selon la procédure de demande de crédit supplémentaire prévue aux articles 33 et 34 de la loi.
 3 La moitié des montants non dépensés est reportée sur le programme qui a permis l’économie, un quart est reporté sur le programme P01 « Etats-majors départementaux »; le quart
 restant n’est pas reporté.
@@ -266,8 +266,8 @@ figurant dans ces tableaux.
 
 Chapitre VII Systèmes de contrôle interne
 Art. 32 Systèmes de contrôle interne
-1 Les départements et autres entités instaurent et maintiennent les systèmes de contrôle interne définis par les articles 50 et 51 de la loi.
 
+1 Les départements et autres entités instaurent et maintiennent les systèmes de contrôle interne définis par les articles 50 et 51 de la loi.
 2 Les départements et autres entités sont garants de la qualité, de l’exhaustivité, de l’exactitude et de la justification de l’information budgétaire et comptable transmise à la direction
 générale des finances de l’Etat.
 3 Les départements et autres entités mettent en œuvre les activités et contrôles prévus par les directives transversales édictées en matière comptable et financière par la direction
@@ -362,8 +362,8 @@ d’information et de communication, du 26 juin 2013.
 Art. 42 Départements et autres entités
 1 Les départements et autres entités, soit pour eux, en fonction de l’organisation choisie, leur secrétariat général ou leur direction financière, sont notamment responsables :
 a) de l’organisation et de la coordination du processus de planification financière du département ou de l’entité;
-b) du contrôle de la cohérence de leur planification financière avec le programme de législature;
 
+b) du contrôle de la cohérence de leur planification financière avec le programme de législature;
 c) de l’identification de leurs besoins de fonctionnement et de l’estimation adéquate des ressources disponibles;
 d) de la présentation exhaustive de leurs charges et revenus dans le cadre du processus de préparation du budget;
 e) du suivi attentif, de l’évaluation et du contrôle des crédits budgétaires qui leur sont alloués;
@@ -373,8 +373,8 @@ h) du système de contrôle interne au sein du département ou de l’entité et
 i) de la transmission des informations nécessaires aux entités chargées du contrôle interne et du contrôle de gestion transversaux;
 j) de la transmission des informations nécessaires à la planification des risques financiers;
 k) de la validation des éléments nécessaires à l’établissement du coût complet, à savoir :
-1° les informations relatives à la quantité de prestations de moyens consommées par les entités qui leur sont rattachées ou qui sont sous leur surveillance;
-2° l’inventaire des subventions non monétaires (mises à disposition de moyens à des tiers),
+1° les informations relatives à la quantité de prestations de moyens consommées par les entités qui leur sont rattachées ou qui sont sous leur surveillance,
+2° l’inventaire des subventions non monétaires (mises à disposition de moyens à des tiers);
 l) du suivi et du contrôle mensuel des budgets disponibles sous forme de douzièmes provisoires, de l’anticipation de tout dépassement éventuel nécessitant une demande de
 crédit supplémentaire.
 Communication aux entités tierces
@@ -457,8 +457,8 @@ I Justice
 I01 Pouvoir judiciaire
 J Mobilité
 J01 Transports et mobilité
-J02 Infrastructures routières et de transports publics
 
+J02 Infrastructures routières et de transports publics
 K Santé
 K01 Réseau de soins
 K02 Régulation sanitaire
@@ -500,10 +500,17 @@ D 1 05.04
 
 R sur la planification financière et le contrôle budgétaire
 
-Modification : néant
-
 Date d'adoption
-20.08.2014
 
 Entrée en vigueur
+
+20.08.2014
+
 27.08.2014
+
+20.05.2015
+
+27.05.2015
+
+Modification :
+1. n.t. : 22/1
