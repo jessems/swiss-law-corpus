@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2015-05-06"
-source: "https://www.lexfind.ch/tolv/176772/fr"
+version: "2015-05-27"
+source: "https://www.lexfind.ch/tolv/176773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -81,15 +81,19 @@ remplit pas les conditions du droit fédéral.
 Art. 8E(22) Echange de données
 1 Les échanges entre les assureurs et le service se font par fichiers électroniques.
 2 Les fichiers électroniques des assureurs sont compatibles avec ceux du service.
-Art. 9 (22)
 
 Chapitre III Subsides
+Art. 9 (31) Unité économique de référence pour le calcul du revenu déterminant
+En application de l'article 21, alinéas 2 et 3, de la loi, les revenus déterminants des conjoints, respectivement des partenaires enregistrés, sont cumulés.
+Art. 9A (31) Revenu déterminant dont le montant est négatif
+1 Le revenu déterminant des personnes seules, dont le montant est négatif, est considéré comme équivalent à zéro.
+
+2 Il en va de même pour les couples dont le revenu déterminant, calculé en application de l'article 9, aboutit à un résultat négatif.
 Art. 10(16) Assurés présumés ne pas être de condition économique modeste
 Assurés disposant d'une fortune brute ou d'un revenu annuel brut importants
 
 1 Est considérée comme importante au sens de l'article 20, alinéa 2, de la loi la fortune brute qui excède 250 000 F, telle que retenue par l'administration fiscale cantonale sur la base
 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. L'abattement de la valeur fiscale d'immeubles de 4% par année d'occupation continue par le même
-
 propriétaire ou usufruitier – jusqu'à concurrence de 40% – au sens de l'article 50, lettre e, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, n'est pas pris en
 compte. (18)
 2 Est considéré comme important au sens de l'article 20, alinéa 2, de la loi le revenu annuel brut qui dépasse 150 000 F, tel que retenu par l'administration fiscale cantonale sur la base
@@ -101,10 +105,7 @@ Assurés dont le revenu déterminant est inférieur à la limite fixée
 
 4 Sont visés par l'article 20, alinéa 3, lettre a, de la loi les assurés qui ne sont pas au bénéfice de prestations d'aide sociale et dont le revenu déterminant est inférieur aux montants
 suivants :
-Assuré seul, sans charge légale
-
-15 000 F
-
+Assuré seul, sans charge légale 15 000 F
 Couple, sans charge légale
 
 20 000 F
@@ -121,8 +122,8 @@ a) lorsque l'assuré a un domicile commun avec ses parents :
 2° si les parents disposent d'une fortune brute ou d'un revenu annuel brut importants au sens des alinéas 1 ou 2 du présent article, leur revenu déterminant se calcule en
 application de l'alinéa 3,
 3° les limites de revenu fixées à l'article 10B s'appliquent, l'assuré étant considéré comme une charge légale supplémentaire. L'alinéa 9 du présent article est réservé;
-b) lorsque l'assuré n'a pas de domicile commun avec ses parents et que son revenu déterminant, y compris les prestations d'encouragement à la formation et aux études, est
-inférieur à 15 000 F, son droit aux subsides est calculé conformément à la lettre a;
+b) lorsque l'assuré n'a pas de domicile commun avec ses parents et que son revenu déterminant est inférieur à 15 000 F, son droit aux subsides est calculé conformément à la
+lettre a;(31)
 c) lorsque les parents de l'assuré visé par la lettre b sont domiciliés à l'étranger et n'exercent pas d'activité lucrative en Suisse ou sont décédés, son droit au subside est
 déterminé conformément à l'alinéa 6 du présent article;
 d) lorsque les parents de l'assuré visé par la lettre b sont domiciliés à l'étranger et exercent une activité lucrative en Suisse, son droit au subside est calculé conformément à la
@@ -154,11 +155,9 @@ couple, sans charge légale
 
 c) Groupe C
 assuré seul, sans charge légale
-
-38 000 F
-
 couple, sans charge légale
 
+38 000 F
 61 000 F(29)
 
 2 Ces limites sont majorées de 6 000 F par charge légale.
@@ -179,10 +178,7 @@ assuré seul ou couple, avec une charge légale
 77 000 F
 
 c) Groupe D3
-assuré seul ou couple, avec une charge légale
-
-82 000 F(17)
-
+assuré seul ou couple, avec une charge légale 82 000 F(17)
 6 Ces limites sont majorées de 6 000 F par charge légale supplémentaire. (17)
 Art. 11(17) Montant des subsides
 1 Le montant des subsides est de :
@@ -194,10 +190,7 @@ Art. 11(17) Montant des subsides
 
 70 F par mois
 
-– Groupe C
-
-30 F par mois(29)
-
+– Groupe C 30 F par mois(29)
 2 Pour la réduction des primes de chaque enfant mineur à charge, le montant des subsides est le suivant :
 – Groupes A, B, C ou D1 :
 il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
@@ -205,11 +198,11 @@ il couvre le montant de la prime mensuelle, mais s'élève au maximum à :
 100 F par mois
 
 – Groupe D2 :
-– Groupe D3 :
-il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, mais s'élève au
-minimum à :
 
 75 F par mois
+
+– Groupe D3 :
+il est égal à la moitié de la prime moyenne cantonale fixée par le Département fédéral de l'intérieur, arrondie au franc supérieur, mais s'élève au minimum à :
 
 50 F par mois(29)
 
@@ -256,41 +249,48 @@ Art. 12(15) Assurés imposés à la source domiciliés en Suisse : revenu déter
 l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai.
 2 Le revenu déterminant au sens de l'article 24, alinéa 2, de la loi se calcule conformément à l'article 4, alinéa 2, du règlement d'exécution de la loi sur le revenu déterminant unifié, du
 27 août 2014. Les situations visées par les articles 13B à 13E du présent règlement sont réservées.(27)
-Art. 13(26) Assurés domiciliés à l’étranger : revenu déterminant et attribution des subsides
+Art. 13(31) Assurés domiciliés à l’étranger : revenu déterminant et attribution des subsides
 1 La demande prévue par l'article 24A, alinéa 1, de la loi doit être adressée au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
 l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai.
-2 Pour les assurés domiciliés à l'étranger, à l'exception des situations visées par l'alinéa 3 ci-dessous,le revenu déterminant au sens de l’article 24A, alinéa 2, de la loi se calcule
-conformément à l’article 4, alinéa 2, du règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014.(27)
+2 Pour les assurés domiciliés à l'étranger, à l'exception des situations visées par les alinéas 3 et 4,le revenu déterminant au sens de l’article 24A, alinéa 2, de la loi se calcule
+conformément à l’article 4, alinéa 2, du règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014.
 3 Pour les assurés domiciliés à l'étranger, qui sont taxés selon le barème de l'impôt ordinaire ou qui disposent d’une taxation fiscale genevoise au sens de l'article 23, alinéa 1, 2 e
-phrase, de la loi, le revenu déterminant est celui mentionné à l'article 21, alinéa 2, de la loi.
-4 Au revenu ainsi calculé selon les alinéas 2 et 3 est appliqué le facteur de correction tel que défini chaque année par le Département fédéral de l’intérieur pour chaque Etat membre de
-l'Union européenne ainsi que pour l’Islande et la Norvège, en vertu de l’article 6, alinéa 2, de l’ordonnance fédérale concernant la réduction des primes dans l’assurance-maladie en
+phrase, de la loi, le revenu déterminant est celui mentionné à l'article 21, alinéa 2, de la loi. L'alinéa 4 ci-après est réservé.
+4 Les assurés domiciliés à l'étranger qui disposent d'une fortune brute ou d'un revenu annuel brut importants au sens de l'article 20, alinéa 2, de la loi et de l'article 10, alinéas 1 et 2, du
+présent règlement, peuvent obtenir un subside lorsque leur revenu brut réalisé 2 ans avant l'année d'ouverture du droit aux subsides, multiplié par le coefficient 0,95, augmenté du 15e
+de la fortune brute, ne dépasse pas les montants figurant à l'article 10B du présent règlement. Pour le calcul de la fortune brute, l'abattement mentionné à l'article 10, alinéa 1, du
+présent règlement n'est pas pris en compte.
+5 Au revenu ainsi calculé selon les alinéas 2, 3 ou 4 est appliqué le facteur de correction tel que défini chaque année par le Département fédéral de l’intérieur pour chaque Etat membre
+de l'Union européenne ainsi que pour l’Islande et la Norvège, en vertu de l’article 6, alinéa 2, de l’ordonnance fédérale concernant la réduction des primes dans l’assurance-maladie en
 faveur des rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001.
-5 Les situations visées par les articles 13B à 13E du présent règlement sont réservées.
+6 Les situations visées par les articles 13B à 13E du présent règlement sont réservées.
 Art. 13A(26) Nouveaux assurés : revenu déterminant et droit aux subsides
 1 Les personnes nouvellement assujetties à l'assurance obligatoire des soins dans le canton de Genève, domiciliées à l'étranger ou arrivant dans le canton, peuvent solliciter l'octroi de
 subsides par une demande écrite adressée au service.
 2 Le droit au subside est calculé sur la base du revenu brut du groupe familial de l’année d’ouverture du droit aux subsides, multiplié par le coefficient figurant à l’article 4, alinéa 2, du
-règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014. (27)
-3 Pour les assurés domiciliés à l'étranger, au revenu ainsi calculé est appliqué le facteur de correction tel que défini chaque année par le Département fédéral de l’intérieur pour chaque
+règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014. L'alinéa 3 ci-après est réservé.(31)
+3 Les assurés visés par l'alinéa 1 ci-dessus, qui disposent d'une fortune brute ou d'un revenu annuel brut importants au sens de l'article 20, alinéa 2, de la loi et de l'article 10, alinéas 1
+et 2, du présent règlement, peuvent obtenir un subside lorsque leur revenu brut de l'année d'ouverture du droit aux subsides, multiplié par le coefficient 0,95, augmenté du 15e de la
+fortune brute, ne dépasse pas les montants figurant à l'article 10B du présent règlement. Pour le calcul de la fortune brute, l'abattement mentionné à l'article 10, alinéa 1, du présent
+règlement n'est pas pris en compte.(31)
+4 Pour les assurés domiciliés à l'étranger, au revenu ainsi calculé est appliqué le facteur de correction tel que défini chaque année par le Département fédéral de l’intérieur pour chaque
 Etat membre de l'Union européenne ainsi que pour l’Islande et la Norvège, en vertu de l’article 6, alinéa 2, de l’ordonnance fédérale concernant la réduction des primes dans
-l’assurance-maladie en faveur des rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001.
-4 Les demandes doivent être adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides.
+l’assurance-maladie en faveur des rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001. (31)
+5 Les demandes doivent être adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. (31)
 Art. 13B(26) Aggravation de la situation
+
 1 Les assurés non bénéficiaires de subsides et les assurés bénéficiant de subsides en application de l'article 10B, alinéa 3, du présent règlement dont la situation économique s’est
 durablement et notablement aggravée entre l’année de référence pour l’octroi des subsides et l’année d’ouverture du droit aux subsides peuvent solliciter l’octroi de ces derniers par une
 demande écrite adressée au service.
 2 Est considérée comme durable l'aggravation intervenue depuis plus de 6 mois.
 3 Est considérée comme notable l'aggravation qui engendre une diminution de 20% ou plus du revenu déterminant calculé en application de l'alinéa 4 ci‑dessous par rapport au revenu
 déterminant calculé en application de la loi sur le revenu déterminant unifié, du 19 mai 2005. (27)
-4 Dans ce cas, le droit aux subsides est calculé sur la base du revenu brut du groupe familial de l’année d'ouverture du droit aux subsides, multiplié par le coefficient figurant à l’article 4,
-alinéa 2, du règlement d’exécution de la loi sur le revenu déterminant unifié, du 27 août 2014. Il naît le 1er janvier de l’année d'ouverture du droit aux prestations. Les limites de revenus
-fixées à l'article 10B du présent règlement s'appliquent.(27)
+4 Dans ce cas, le droit aux subsides est calculé sur la base du revenu déterminant actualisé du groupe familial, établi conformément à la loi sur le revenu déterminant unifié, du 19 mai
+2005. Il naît le 1er janvier de l'année d'ouverture du droit aux prestations. Les limites de revenus fixées à l'article 10B du présent règlement s'appliquent. (31)
 5 Les demandes doivent être adressées au service avant le 31 décembre de l’année d’ouverture du droit aux subsides. Toutefois, si l’aggravation de la situation financière se produit
 durant le deuxième semestre de l’année, le délai pour le dépôt d’une demande selon l’alinéa 1 court jusqu’au 30 juin de l’année suivante.(22)
 Art. 13C(26) Enfant mineur supplémentaire à charge
 1 Les assurés bénéficiaires de subsides dont le groupe familial s'agrandit en cours d'année d'un ou de plusieurs enfants mineurs à charge peuvent solliciter l'octroi de subsides par une
-
 demande écrite adressée au service.
 2 Le subside suivant est accordé :
 a) pour les assurés bénéficiant de subsides en application de l'article 10B, alinéa 1, il correspond au subside accordé pour la réduction des primes des enfants mineurs des
@@ -311,12 +311,13 @@ et notable.
 notable lorsqu'elle engendre une diminution de 20% ou plus du revenu déterminant calculé en application de l’alinéa 2, lettre a, du présent article, par rapport au revenu déterminant
 calculé en application de l'article 10, alinéa 3, du présent règlement.
 Art. 13E (26) Amélioration de la situation
-1 Les assurés ayant obtenu des subsides en application des articles 13B ou 13D sont tenus d’informer le service sans délai lorsque leur situation s'améliore en cours d'année de
-manière à avoir une incidence sur l'attribution des subsides.
+1 Les assurés ayant obtenu des subsides en application des articles 13A, 13B ou 13D sont tenus d’informer le service sans délai lorsque leur situation s'améliore en cours d'année de
+manière à avoir une incidence sur l'attribution des subsides.(31)
 2 Le service détermine, en application de l'article 13B, alinéa 4, respectivement de l'article 13D, alinéa 2, si le subside est maintenu.
-3 Lorsqu’il s'avère que le revenu déterminant de l’année d'octroi des subsides, calculé en application de la loi sur le revenu déterminant unifié, du 19 mai 2005, dépasse les limites de
-revenus fixées par l'article 10B du présent règlement et qu'il est supérieur d’au moins 10 000 F au revenu calculé selon l'article 13B, alinéa 4, respectivement selon l'article 13D, alinéa
-2, du présent règlement, les subsides sont considérés comme indûment touchés. Le service en demande la restitution conformément à l’article 33 de la loi.(27)
+3 Lorsqu’il s'avère que le revenu déterminant de l’année d'octroi des subsides, calculé en application de la loi sur le revenu déterminant unifié, du 19 mai 2005, respectivement selon les
+dispositions relatives aux assurés disposant d'une fortune brute ou d'un revenu annuel brut importants au sens de l'article 20, alinéa 2, de la loi, dépasse les limites de revenus fixées
+par l'article 10B du présent règlement et qu'il est supérieur d’au moins 10 000 F au revenu calculé selon l'article 13B, alinéa 4, respectivement selon l'article 13D, alinéa 2, du présent
+règlement, les subsides sont considérés comme indûment touchés. Le service en demande la restitution conformément à l’article 33 de la loi.(31)
 Art. 14(6) Versement des subsides aux assureurs
 1 Les subsides sont versés par le service directement aux assureurs pour être intégralement déduits des primes des ayants droit. (22)
 2 Les subsides sont versés aux assureurs en 3 tranches durant l’année en cours, la dernière en septembre. (22)
@@ -359,6 +360,7 @@ Art. 16(7) Effet suspensif
 2 L'organe d'exécution peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai. (12)
 Art. 17(12) Décision sur opposition
 1 L'organe d'exécution n'est pas lié par les conclusions de l'opposant. Il peut modifier la décision à l'avantage ou au détriment de l'opposant.
+
 2 Si l'organe d'exécution envisage de modifier la décision au détriment de l'opposant, il donne à celui-ci l'occasion de retirer son opposition.
 Art. 18(7) Assistance juridique gratuite
 1 L'assistance juridique gratuite mentionnée à l'article 38, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
@@ -371,7 +373,6 @@ c) l'intéressé est dans le besoin.
 justice(21).
 
 Chapitre V(7) Dispositions finales et transitoires(11)
-
 Art. 19(7) Clause abrogatoire
 Le règlement transitoire d’application de la loi fédérale sur l’assurance-maladie, du 22 novembre 1995, est abrogé.
 Art. 20(7) Entrée en vigueur
@@ -473,11 +474,13 @@ Entrée en vigueur
 24.09.2014
 04.02.2015
 29.04.2015
+20.05.2015
 
 06.09.2014
 01.01.2015
 01.01.2015
 06.05.2015
+27.05.2015
 
 Modifications :
 1. n.t. : 11/2
@@ -521,3 +524,5 @@ n.t. : 10/7, 11C/1, 12 (note), 12/2, 13, 13C/3, 13D, 13E
 28. n.t. : 10B/1, 11/1, 11/2, 13C/2a
 29. n.t. : 10B/1, 11/1, 11/2, 13C/2a
 30. n.t. : 1/2
+31. n. : 9, 9A, (d.: 13A/3-4 >> 13A/4-5) 13A/3;
+n.t. : 10/7b, 13, 13A/2, 13B/4, 13E/1, 13E/3
