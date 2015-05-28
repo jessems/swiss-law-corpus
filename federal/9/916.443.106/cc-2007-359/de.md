@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150425/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150425-de-pdf-a.pdf"
+version: "2015-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150529-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 25. April 2015)
+vom 16. Mai 2007 (Stand am 29. Mai 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -255,14 +255,14 @@ Nov. 2013 (AS 2013 4089), vom 11. Dez. 2013 (AS 2013 5345), vom 24. Jan. 2014 (A
 2014 391), vom 18. Febr. 2014 (AS 2014 509), vom 13. März 2014 (AS 2014 705), vom
 15. Mai 2014 (AS 2014 1209), vom 26. Mai 2014 (AS 2014 1265), vom 12. Juni 2014
 (AS 2014 1711), vom 30. Juli 2014 (AS 2014 2469), vom 15. Sept. 2014 (AS 2014 3017),
-vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 10. Nov.
-2014 (AS 2014 4051), vom 4. Dez. 2014 (AS 2014 4517), vom 10. Dez. 2014 (AS 2014
-4679), vom 17. Dez. 2014 (AS 2014 4683), vom 17. Dez. 2014 (AS 2015 43), vom 9.
-Febr. 2015 (AS 2015 561), vom 10. Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS
-2015 633), vom 26. Febr. 2015 (AS 2015 725), vom 5. März 2015 (AS 2015 793), vom
-13. März 2015 (AS 2015 931), vom 1. April 2015 (AS 2015 1047), vom 13. April 2015
-(AS 2015 1107), vom 15. April 2015 (AS 2015 1141), vom 23. April 2015 (AS 2015
-1211) und 23. April 2015, in Kraft seit 25. April 2015 (AS 2015 1215).
+vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 4. Dez.
+2014 (AS 2014 4517), vom 10. Dez. 2014 (AS 2014 4679), vom 17. Dez. 2014 (AS 2014
+4683), vom 17. Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10.
+Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS
+2015 725), vom 5. März 2015 (AS 2015 793), vom 13. März 2015 (AS 2015 931), vom 1.
+April 2015 (AS 2015 1047), vom 13. April 2015 (AS 2015 1107), vom 15. April 2015
+(AS 2015 1141), vom 23. April 2015 (AS 2015 1215) und vom 27. Mai 2015, in Kraft
+seit 29. Mai 2015 (AS 2015 1665).
 
 916.443.106
 
@@ -302,8 +302,7 @@ zuletzt geändert durch Durchführungsbeschluss (EU)
 2015/557, ABl. L 92 vom 8.4.2015, S. 107.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert
-pathogenfreie Eier; Fleisch,
+Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
 Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
@@ -317,7 +316,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/608, ABl. L 101 vom 18.4.2015, S. 1.
+2015/796, ABl. L 127 vom 22.5.2015, S. 9.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -424,10 +423,9 @@ Kategorie
 
 EU-Erlass
 
-12. Landschnecken,
-Froschschenkel, Gelatine,
-Honig und Gelee Royal
-zum menschlichen Verzehr
+12. Landschnecken, Froschschenkel, Gelatine, Honig
+und Gelee Royal zum
+menschlichen Verzehr
 
 Entscheidung 2003/812/EG der Kommission vom 17. November 2003 zur Festlegung der Listen von Drittländern, aus denen
 die Mitgliedstaaten die Einfuhr von bestimmten Erzeugnissen
@@ -817,7 +815,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/608, ABl. L 101 vom 18.4.2015, S. 1.
+2015/796, ABl. L 127 vom 22.5.2015, S. 9.
 
 8. Rinderembryonen
 
@@ -1003,12 +1001,12 @@ Umhüllung
 
 Verordnung (EG) Nr. 999/2001 des Europäischen Parlaments
 und des Rates vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien, ABl. L 147 vom 31.5.2001, S. 1;
-zuletzt geändert durch Verordnung (EU) Nr. 1148/2014,
-ABl. L 308 vom 29.10.2014, S. 66.
+zuletzt geändert durch Verordnung (EU) 2015/728, ABl. L 116
+vom 7.5.2015, S. 1.
 Entscheidung 2003/779/EG der Kommission vom
-31. Oktober 2003 zur Festlegung der Veterinärbedingungen und
-des Veterinärzeugnisses für die Einfuhr von Tierdärmen aus
-Drittländern, ABl. L 285 vom 1.11.2003, S. 38;
+31. Oktober 2003 zur Festlegung der Veterinärbedingungen
+und des Veterinärzeugnisses für die Einfuhr von Tierdärmen
+aus Drittländern, ABl. L 285 vom 1.11.2003, S. 38;
 zuletzt geändert durch Entscheidung 2004/414/EG, ABl. L 151
 vom 30.4.2004, S. 65.
 Entscheidung 2007/453/EG der Kommission vom
