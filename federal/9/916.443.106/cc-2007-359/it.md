@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150425/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150425-it-pdf-a.pdf"
+version: "2015-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150529-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 25 aprile 2015)
+del 16 maggio 2007 (Stato 29 maggio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -257,13 +257,13 @@ del 29 nov. 2012 (RU 2012 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 201
 18 feb. 2014 (RU 2014 509), del 13 mar. 2014 (RU 2014 705), del 15 mag. 2014 (RU
 2014 1209), del 26 mag. 2014 (RU 2014 1265), del 12 giu. 2014 (RU 2014 1711), del 30
 lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 2014
-3139), del 7 ott. 2014 (RU 2014 3191), del 10 nov. 2014 (RU 2014 4051), del 10 dic.
-2014 (RU 2014 4679), del 17 dic. 2014 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517),
-del 17 dic. 2014 (RU 2015 43), del 9 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU
-2015 565), del 17 feb. 2015 (RU 2015 633), del 26 feb. 2015 (RU 2015 725), del 5 mar.
-2015 (RU 2015 793), del 13 mar. 2015 (RU 2015 931), del 1° apr. 2015 (RU 2015 1047),
-del 13 apr. 2015 (RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU
-2015 1211) e del 23 apr. 2015, in vigore dal 25 apr. 2015 (RU 2015 1215).
+3139), del 7 ott. 2014 (RU 2014 3191), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014
+(RU 2014 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9
+feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015
+633), del 26 feb. 2015 (RU 2015 725), del 5 mar. 2015 (RU 2015 793), del 13 mar. 2015
+(RU 2015 931), del 1° apr. 2015 (RU 2015 1047), del 13 apr. 2015 (RU 2015 1107), del
+15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211) e del 27 mag. 2015, in
+vigore dal 29 mag. 2015 (RU 2015 1665).
 
 916.443.106
 
@@ -318,13 +318,13 @@ specifici; carni, carni macinate e carni separate meccanicamente di pollame, rat
 e selvaggina da penna selvatica; uova e ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
-dell’8 agosto 2008, che istituisce un elenco di paesi terzi,
-loro territori, zone o compartimenti da cui sono consentiti le
-importazioni e il transito nella Comunità di pollame e
-prodotti a base di pollame e che definisce le condizioni di
-certificazione veterinaria, GU L 226 del 23.8.2008, pag. 1;
+dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
+territori, zone o compartimenti da cui sono consentiti le
+importazioni e il transito nella Comunità di pollame e prodotti
+a base di pollame e che definisce le condizioni di certificazione
+veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/608, GU L 101 del 18.4.2015, pag. 1.
+2015/796, GU L 127 del 22.5.2015, pag. 9.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -818,13 +818,13 @@ specifici; carni, carni macinate e carni separate meccanicamente di pollame, rat
 e selvaggina da penna selvatica; uova e ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
-dell’8 agosto 2008, che istituisce un elenco di paesi terzi,
-loro territori, zone o compartimenti da cui sono consentiti le
+dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
+territori, zone o compartimenti da cui sono consentiti le
 importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/608, GU L 101 del 18.4.2015, pag. 1.
+2015/796, GU L 127 del 22.5.2015, pag. 9.
 
 8. embrioni di bovini
 
@@ -1021,25 +1021,25 @@ n. 209/2014, GU L 66 del 6.3.2014, pag. 11.
 20. involucri di origine
 animale
 
-Regolamento (CE) n. 999/2001 del Parlamento europeo e
-del Consiglio, del 22 maggio 2001, recante disposizioni per
-la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001,
+Regolamento (CE) n. 999/2001 del Parlamento europeo e del
+Consiglio, del 22 maggio 2001, recante disposizioni per la
+prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001,
 pag. 1;
-modificato in ultimo dal regolamento (UE) n. 1148/2014,
-GU L 308 del 29.10.2014, pag. 66.
+modificato da ultimo dal regolamento (UE) 2015/728,
+GU L 116 del 7.5.2015, pag. 1.
 Decisione 2003/779/CE della Commissione, del
-31 ottobre 2003, che stabilisce le norme di polizia sanitaria e
-di certificazione veterinaria per l’importazione di involucri
-di origine animale da paesi terzi, GU L 285 dell’1.11.2003,
+31 ottobre 2003, che stabilisce le norme di polizia sanitaria e di
+certificazione veterinaria per l’importazione di involucri di
+origine animale da paesi terzi, GU L 285 dell’1.11.2003,
 pag. 38;
-modificata in ultimo dalla decisione 2004/414/CE, GU L 151
+modificata da ultimo dalla decisione 2004/414/CE, GU L 151
 del 30.4.2004, pag. 65.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una
-delle loro regioni sulla base del loro rischio di BSE, GU L 172
-del 30.6.2007, pag. 84;
-modificata in ultimo dalla decisione di esecuzione
+alla BSE di uno Stato membro, di un paese terzo o di una delle
+loro regioni sulla base del loro rischio di BSE, GU L 172 del
+30.6.2007, pag. 84;
+modificata da ultimo dalla decisione di esecuzione
 2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 
 15
