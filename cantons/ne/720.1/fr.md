@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.1"
 title: "Règlement d'exécution de la loi sur les constructions"
 lang: "fr"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/59043/fr"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/59044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11178"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur les constructions (RELConstr.)
 
 Etat au
 er
-1 décembre 2014
+1 juin 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les constructions (LConstr.), du 25 mars 19961);
@@ -2312,6 +2312,24 @@ Art. 68
 Si des décisions spéciales négatives doivent être rendues, elles sont notifiées
 dès que possible au requérant par le service.
 
+Dispositions transitoires du 13 mai 201591)
+Pour les communes de Bevaix, Boudry, Brot-Plamboz, Cortaillod,
+Cressier, La Chaux-du-Milieu, La Sagne, Les Brenets, Neuchâtel, SaintAubin-Sauges et Val-de-Travers
+1Le nouveau droit s'applique à toutes les demandes de permis de construire
+
+pendantes au 1er décembre 2014, sous réserve de l'alinéa suivant.
+2Les demandes de permis de construire peuvent toutefois encore être traitées
+
+selon la procédure prévue pour les autres communes dans les dispositions
+transitoires du 12 novembre 2014:
+a) si elles sont déjà saisies dans un système informatique au 1er juin 2015;
+b) et si elles sont formellement déposées devant l'autorité communale avant le
+1er juillet 2015.
+
+91)
+
+FO 2015 N° 20
+
 31
 
 720.1
@@ -2325,7 +2343,7 @@ Nombre de cases nécessaires
 Habitations
 – habitation individuelle
 
-– 1 case/80 m2 de SBP91) minimum 2 cases
+– 1 case/80 m2 de SBP92) minimum 2 cases
 par habitation
 
 – habitations individuelles
@@ -2361,12 +2379,12 @@ Services
 par établissement
 
 – visiteurs de services
-du groupe 192)
+du groupe 193)
 
 – 0,3 – 0,4 case/place de travail
 
 – visiteurs de services
-du groupe 293)
+du groupe 294)
 
 – 0,1 – 0,3 case/place de travail
 
@@ -2379,32 +2397,32 @@ surface de vente
 
 – 8 cases/100 m2 de surface de vente
 
-94)
+95)
 
 du groupe 1
 
 – visiteurs de magasins
-du groupe 295)
+du groupe 296)
 
 – 3 cases/100 m2 de surface de vente
 
 La surface brute de plancher est calculée conformément à l'article 16 RELCAT
 et la surface de vente conformément à l'article 69 LCAT.
 
-91)
+92)
 
 SBP = surface brute de plancher
 Etablissements recevant un nombreux public: administration publique, banque, poste,
 agence de voyage, cabinet médical, salon de coiffure, etc.
-93)
+94)
 Etablissements ne recevant que peu de visiteurs: études d'avocats, bureaux d'ingénieurs,
 d'architectes, etc.
-94)
+95)
 Magasins recevant une clientèle nombreuse: magasin d'alimentation, grand magasin,
 kiosque, etc.
-95)
+96)
 Autres magasins tels que bijouterie, librairie, articles de ménage.
-92)
+93)
 
 32
 
