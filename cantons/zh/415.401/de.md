@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.401"
 title: "Organisationsreglement der Theologischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/125351/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/125353/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22462"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ auf:
 2. Erteilung, Verlängerung und Entzug der venia legendi,
 3. Verleihung des Titels einer Professorin oder eines Professors an
 Privatdozentinnen und -dozenten,
-1. 1. 10 - 67
+1. 7. 15 - 89
 
 1
 
@@ -120,7 +120,7 @@ andere universitäre Erlasse übertragenen Kompetenzen wahr und ist
 für alle Angelegenheiten der Fakultät zuständig, die keinem anderen
 Organ übertragen sind.
 
-1. 1. 10 - 67
+1. 7. 15 - 89
 
 3
 
@@ -140,10 +140,9 @@ Studienordnungen der Theologischen Fakultät festgelegt.
 
 Fakultätsvorstand
 
-§ 6. 1 Die Dekanin oder der Dekan sowie die Prodekaninnen
-oder Prodekane bilden den Fakultätsvorstand. Die Leiterin oder der
-Leiter der Geschäftsstelle nimmt mit beratender Stimme an den
-Sitzungen teil.
+§ 6. 1 Die Dekanin oder der Dekan, die Prodekaninnen oder Prodekane sowie die Vorsteherinnen oder Vorsteher des Religionswissenschaftlichen und des Theologischen Seminars bilden gemeinsam den
+Fakultätsvorstand. Die Leiterin oder der Leiter der Geschäftsstelle
+nimmt mit beratender Stimme an den Sitzungen teil.4
 2 Der Fakultätsvorstand unterstützt die Dekanin oder den Dekan
 bei der Wahrnehmung der ihr oder ihm übertragenen Aufgaben, insbesondere bei der Erstellung des Entwicklungs- und Finanzplans und
 des Fakultätsbudgets sowie der Zuweisung der Ressourcen.
@@ -152,9 +151,8 @@ Wahl, Amtsdauer und
 Amtsantritt
 des Fakultätsvorstandes
 
-§ 7. 1 Die Dekanin oder der Dekan sowie die Prodekaninnen
-oder Prodekane werden durch die Fakultätsversammlung auf eine
-Amtsdauer von zwei Jahren gewählt. Wiederwahl ist zulässig.
+§ 7. 1 Die Dekanin oder der Dekan sowie die Prodekaninnen oder
+Prodekane werden durch die Fakultätsversammlung auf eine Amtsdauer von zwei Jahren gewählt. Wiederwahl ist zulässig.
 2 Die Dekanin oder der Dekan sowie die Prodekaninnen oder Prodekane treten ihr Amt jeweils am 1. August an.
 
 Ablösung der
@@ -190,23 +188,23 @@ Organisationsreglement der Theologischen Fakultät
 415.401
 
 § 10. 1 Während ihrer Amtsdauer werden die Dekanin oder der Freistellung
-Dekan und die Prodekaninnen oder Prodekane in angemessenem
-Rahmen von Verpflichtungen in Forschung, Lehre und Dienstleistungen freigestellt.
+Dekan und die Prodekaninnen oder Prodekane in angemessenem Rahmen von Verpflichtungen in Forschung, Lehre und Dienstleistungen
+freigestellt.
 2 Die Universitätsleitung entscheidet über den Umfang der Freistellung.
 § 11. 1 Der Fakultätsvorstand sowie die Mitarbeiterinnen und Dekanat
 Mitarbeiter des Fakultätsvorstands bilden das Dekanat.
 2 Die Dekanin oder der Dekan leitet das Dekanat.
 
 3. Abschnitt: Kommissionen
-§ 12. 1 Für wichtige Aufgaben werden ständige Kommissionen ein- Ständige und
+§ 12. 1 Für wichtige Aufgaben werden ständige Kommissionen Ständige und
 nichtständige
-gesetzt.
+eingesetzt.
 Kommissionen
 2 Die Studienkommissionen für die Studiengänge in Theologie und
 Religionswissenschaft zählen als ständige Kommissionen.
 3 Zur Erfüllung befristeter besonderer Aufträge können nichtständige Kommissionen eingesetzt werden.
-§ 13.3 1 Zur Durchführung von Berufungsverfahren bildet die BerufungsFakultätsversammlung unter Beizug mindestens zweier Expertinnen kommissionen
-oder Experten die Berufungskommission.
+§ 13.3 1 Zur Durchführung von Berufungsverfahren bildet die Fa- Berufungskultätsversammlung unter Beizug mindestens zweier Expertinnen oder kommissionen
+Experten die Berufungskommission.
 2 Dem Kirchenrat des Kantons Zürich wird Gelegenheit gegeben,
 zu Berufungsanträgen Stellung zu nehmen.
 
@@ -221,7 +219,7 @@ Fakultätsversammlung statt.
 § 16. Einladungen und Traktandenliste für die Fakultätsversamm- Einberufung
 lung sind spätestens sechs Tage vor dem Sitzungsdatum zu versenden.
 
-1. 1. 10 - 67
+1. 7. 15 - 89
 
 5
 
@@ -234,9 +232,7 @@ Traktanden
 § 17. 1 Anträge auf Behandlung eines Traktandums in der Fakultätsversammlung sind der Dekanin oder dem Dekan bis spätestens
 vierzehn Tage vor Sitzungsbeginn schriftlich einzureichen.
 2 Nichttraktandierte Geschäfte können bei Beginn einer Sitzung in
-die Traktandenliste aufgenommen werden, wenn mindestens drei
-Viertel der stimmberechtigten Mitglieder anwesend sind und sich
-mindestens drei Viertel der Anwesenden für die Traktandierung aussprechen.
+die Traktandenliste aufgenommen werden, wenn mindestens drei Viertel der stimmberechtigten Mitglieder anwesend sind und sich mindestens drei Viertel der Anwesenden für die Traktandierung aussprechen.
 
 Protokoll
 
@@ -269,6 +265,7 @@ Wahlen
 Stimmen.
 2 Wird im zweiten Wahlgang das absolute Mehr nicht erreicht, so
 genügt im dritten Wahlgang das relative Mehr der abgegebenen Stimmen.
+
 6
 
 Organisationsreglement der Theologischen Fakultät
@@ -306,7 +303,7 @@ mien, die Dossiers über Dozierende und Studierende sowie wichtige
 Korrespondenz während zehn Jahren auf. Anschliessend übergibt es
 die Akten dem Universitätsarchiv.
 
-1. 1. 10 - 67
+1. 7. 15 - 89
 
 7
 
@@ -326,6 +323,8 @@ OS 63, 183.
 Von der Erweiterten Universitätsleitung genehmigt am 6. November 2007.
 3 Fassung gemäss B der Fakultätsversammlung vom 12. Dezember 2008 (OS 64,
 627). In Kraft seit 1. November 2009.
+4 Fassung gemäss B der Erweiterten Universitätsleitung vom 24. Februar 2015
+(OS 70, 126; ABl 2015-03-20). In Kraft seit 1. Juni 2015.
 2
 
 8
