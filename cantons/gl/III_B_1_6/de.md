@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "III B/1/6"
 title: "Verordnung über die Kindes- und Erwachsenenschutzbehörde"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/38831/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/38832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7616"
 format: "pdf"
 ---
@@ -12,13 +12,12 @@ format: "pdf"
 III B/1/6
 Verordnung über die Kindes- und
 Erwachsenenschutzbehörde
-Vom 20. November 2012 (Stand 1. Juli 2014)
+Vom 20. November 2012 (Stand 1. Juni 2015)
 
 Der Regierungsrat,
-gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung vom 1. Mai 1988
-sowie die Artikel 63b, 64, 91 und 104a des Gesetzes vom 7. Mai 1911 über
-die Einführung des Schweizerischen Zivilgesetzbuches im Kanton Glarus
-(Einführungsgesetz zum Zivilgesetzbuch; EG ZGB)
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung1), Artikel 63b, 64,
+91 und 104a des Gesetzes über die Einführung des Schweizerischen Zivilge setzbuches im Kanton Glarus (Einführungsgesetz zum Zivilgesetzbuch; EG
+ZGB)2) sowie Artikel 51a des Gesetzes über das Gesundheitswesen 3), *
 verordnet:
 
 1. Allgemeine Bestimmungen
@@ -41,6 +40,9 @@ e.
 die Entschädigung der Beistände und der Vorsorgebeauftragten;
 f.
 die administrative Betreuung der KESB durch die kantonale Verwaltung in den erbrechtlichen Belangen.
+2
+Die KESB ist die nach Artikel 13 Absatz 4 des Bundesgesetzes über die
+Transplantation von Organen, Geweben und Zellen zuständige Instanz. *
 Art. 2
 
 Personenbezeichnungen
@@ -58,12 +60,24 @@ Sitzungen, Konstituierung
 1
 
 Die KESB setzt ihre Sitzungstermine nach Bedarf fest.
+2
 Sie bestimmt an ihrer konstituierenden Sitzung aus ihrem Kreis einen
 1. und einen 2. Vizepräsidenten.
 3
 Der Präsident leitet die Sitzungen der KESB. Im Verhinderungsfall übernimmt der 1. oder 2. Vizepräsident die Leitung.
-2
+1)
+2)
+3)
 
+GS I A/1/1
+GS III B/1/1
+GS VIII A/1/1
+
+SBE XII/5
+
+1
+
+III B/1/6
 Art. 4
 
 Traktandenliste, Besetzung, Aktenauflage
@@ -72,14 +86,7 @@ Traktandenliste, Besetzung, Aktenauflage
 
 Die Anträge sind bis spätestens sieben Tage vor der nächsten Sitzung
 beim Sekretariat der KESB einzureichen.
-
-SBE XII/5
-
-1
-
-III B/1/6
 2
-
 Der Präsident bestimmt die Traktandenliste und die Besetzung, unter dem
 Vorbehalt, dass ein ständiges Mitglied im Einzelfall einen Entscheid in Fünferbesetzung verlangt. Die Traktandenliste ist mindestens fünf Tage vor dem
 Sitzungstermin zuzustellen.
@@ -116,10 +123,9 @@ oder 2. Vizepräsident jeweils zusammen mit dem Protokollführer.
 Bei Einzelzuständigkeiten zeichnet das das Verfahren führende ständige
 Mitglied.
 Art. 7
+1
 
 Unterstützende Dienste
-
-1
 
 Die unterstützenden Dienste sind eine der KESB zugehörige Verwaltungseinheit. Sie stehen ihr für Abklärungen, Beratung, Revisorat und
 Administration zur Seite.
@@ -130,19 +136,18 @@ Verfahrensleitung zugewiesen sind.
 Die KESB bestimmt in der Regel einen Mitarbeitenden der unterstützenden
 Dienste für die Protokollführung.
 
-3. Verfahren
-Art. 8
-1
-
-Verfahrensleitung
-
-Die KESB überträgt in der Regel einem ihrer ständigen Mitglieder die Verfahrensleitung.
-
 2
 
 III B/1/6
-2
+3. Verfahren
+Art. 8
 
+Verfahrensleitung
+
+1
+
+Die KESB überträgt in der Regel einem ihrer ständigen Mitglieder die Verfahrensleitung.
+2
 Dieses führt die ihm zugewiesenen Fälle in Zusammenarbeit mit den unterstützenden Diensten und stellt Antrag an die KESB.
 Art. 9
 
@@ -190,14 +195,16 @@ Unvereinbarkeit
 1
 
 Das Amt als ständiges Mitglied der KESB sowie die Anstellung in den unterstützenden Diensten sind mit dem Amt als Beistand im Kanton Glarus unvereinbar.
-2
-Das Amt als ständiges Mitglied wie auch als weiteres Mitglied der KESB ist
-mit der berufsmässigen Vertretung Dritter vor der KESB des Kantons Glarus
-und den Beschwerdeinstanzen unvereinbar.
 
 3
 
 III B/1/6
+2
+
+Das Amt als ständiges Mitglied wie auch als weiteres Mitglied der KESB ist
+mit der berufsmässigen Vertretung Dritter vor der KESB des Kantons Glarus
+und den Beschwerdeinstanzen unvereinbar.
+
 5. Beistandschaften
 Art. 13
 1
@@ -224,10 +231,9 @@ Sind lediglich illiquide Vermögenswerte vorhanden, kann die KESB die Bevorschus
 4
 Bei Schlussberichten infolge Todes des Verbeiständeten besteht kein Vermögensfreibetrag. *
 Art. 15
+1
 
 Inhalt der Entschädigung
-
-1
 
 Durch die Entschädigung wird der Aufwand der Mandatsträger für die ihnen zugewiesenen Aufgaben abgegolten. Dies sind in der Regel: *
 a.
@@ -246,10 +252,15 @@ Werden Teile dieser Aufgaben an Dritte delegiert, kann die KESB entstehende Kost
 3
 Ausserordentliche Handlungen der Mandatsträger, die nicht zu den ihnen
 übertragenen Aufgaben gehören, werden nach Aufwand und vorausgegangener Absprache mit der KESB entschädigt (z.B. Haushaltliquidation, Wohnungs- und Arbeitswechsel). *
+
+4
+
+III B/1/6
 Art. 16
-1
 
 Höhe der Entschädigung
+
+1
 
 Die Mandatsträger erhalten für die Mandatsführung folgende jährliche Entschädigungspauschalen: *
 a. * Kategorie A
@@ -258,9 +269,6 @@ b. * Kategorie B
 1600 Franken;
 c. * Kategorie C
 2400 Franken;
-4
-
-III B/1/6
 d. * Kategorie D
 3200 Franken;
 e. * Kategorie E
@@ -288,8 +296,8 @@ Spesen
 Spesen werden nach effektivem und belegtem Aufwand entschädigt. Übersteigen die Spesen 200 Franken pro Jahr, ist dies vorgängig mit der KESB
 abzusprechen. *
 2
-Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet. Bei Benützung eines privaten Motorfahrzeugs werden 0.70 Franken pro Kilometer
-vergütet. *
+Für Reisen werden die Fahrspesen für die Bahn 2. Klasse vergütet. Bei
+Benützung eines privaten Motorfahrzeugs werden 0.70 Franken pro Kilome ter vergütet. *
 
 6. Weitere Regelungen
 Art. 18
@@ -302,6 +310,10 @@ Die KESB untersteht der Aufsicht des Departements Volkswirtschaft und
 Inneres.
 2
 Die KESB beaufsichtigt die Beistände.
+
+5
+
+III B/1/6
 Art. 19
 
 Entschädigung der Vorsorgebeauftragten
@@ -316,10 +328,6 @@ entgeltlich ist.
 2
 Die Entschädigung geht vollumfänglich zu Lasten der auftraggebenden
 Person.
-
-5
-
-III B/1/6
 Art. 20
 
 Erbrechtliche Belange
@@ -565,6 +573,26 @@ geändert
 
 SBE 2014 13
 
+19.05.2015
+
+01.06.2015
+
+Ingress
+
+geändert
+
+SBE 2015 10
+
+19.05.2015
+
+01.06.2015
+
+Art. 1 Abs. 2
+
+eingefügt
+
+SBE 2015 10
+
 7
 
 III B/1/6
@@ -579,6 +607,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Ingress
+
+19.05.2015
+
+01.06.2015
+
+geändert
+
+SBE 2015 10
+
+Art. 1 Abs. 2
+
+19.05.2015
+
+01.06.2015
+
+eingefügt
+
+SBE 2015 10
 
 Art. 14 Abs. 1
 
