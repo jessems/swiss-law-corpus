@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/13008/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/13010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Verwaltungsorganisationsgesetz *
-Vom 6. Juni 1983 (Stand 1. Januar 2015)
+Vom 6. Juni 1983 (Stand 1. Juni 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 48 des Gesetzes vom 6. Juni 19831) über die Organisation des
@@ -171,6 +171,7 @@ Schul- und Büromaterialverwaltung und Verlag des Kantons Basel-Landschaft
 36. Steuerverwaltung
 37. Tiefbauamt
 38. Amt für Geoinformation
+39. * Zentrale Informatik
 2
 Ausserdem hat jede Direktion ein Generalsekretariat. *
 § 5
@@ -512,6 +513,26 @@ Name und Inhalt geändert
 
 GS 2014.048
 
+16.04.2015
+
+01.06.2015
+
+§ 4 Abs. 1, lit. 39.
+
+eingefügt
+
+GS 2015.026
+
+16.04.2015
+
+01.06.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -701,6 +722,16 @@ aufgehoben
 
 GS 38.96
 
+§ 4 Abs. 1, lit. 39.
+
+16.04.2015
+
+01.06.2015
+
+eingefügt
+
+GS 2015.026
+
 § 4 Abs. 2
 
 20.09.2001
@@ -741,6 +772,16 @@ Name und Inhalt geändert
 
 GS 2014.048
 
+Anhang 1
+
+16.04.2015
+
+01.06.2015
+
+Inhalt geändert
+
+GS 2015.026
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.448
@@ -766,6 +807,9 @@ In Kraft seit
 
 1. Januar 1984
 
+2
+09.09.1985
+
 > Übersicht Systematische Gesetzessammlung des Kantons BL
 Hinweis: Die Links führen in der Regel zum Landratsprotokoll (2. Lesung),
 woselbst weitere Links auf die entsprechende Landratsvorlage, auf den
@@ -779,6 +823,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+16.04.2015
+
+2015.026
+
+01.06.2015
+
+LRV 2015/069
 
 16.01.2014
 
@@ -906,14 +958,10 @@ Nicht online verfügbar
 
 Nicht online verfügbar
 
-09.09.1985
+Im Zusammenhang mit dem Finanzkontrollgesetz
 
 29.87
 
 01.10.1985
 
 Nicht online verfügbar
-
-Im Zusammenhang mit dem Finanzkontrollgesetz
-
-2
