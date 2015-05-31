@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.13"
 title: "Verordnung über die Entschädigung der nicht fest angestellten Richterinnen und Richter sowie der Mitglieder der Schlichtungsbehörden"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.13/versions/1030/show_as_json"
+version: "2015-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.13/versions/1888/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13823"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Entschädigung der nicht fest angestellten Richterinnen und Richter sowie der Mitglieder der Schlichtungsbehörden (Entschädigungsverordnung)
 
-vom 19.05.2009 (Stand 01.06.2009)
+vom 19.05.2009 (Stand 01.06.2015)
 
 Kantonsgericht und Verwaltungsgericht des Kantons St.Gallen
 
@@ -90,7 +90,7 @@ als Verordnung:[^2]
 
 <sup>1</sup> Kantonsgericht und Verwaltungsgericht setzen für ihren Zuständigkeitsbereich eine feste Entschädigung fest, wenn besondere Gründe diese rechtfertigen.
 
-<sup>2</sup> Die feste Entschädigung richtet sich sachgemäss nach der Besoldungsverordnung vom 27. Februar 1996.[^5]
+<sup>2</sup> Die feste Entschädigung richtet sich sachgemäss nach den Grundsätzen des kantonalen Personalrechts.\*
 
 <sup>3</sup> Kantonsgericht und Verwaltungsgericht bestimmen, wie weit die feste Entschädigung an die Stelle des Taggeldes und der Zuschläge zum Taggeld sowie der Pauschalen tritt.
 
@@ -111,9 +111,16 @@ als Verordnung:[^2]
 - a) von Kreisgericht, Verwaltungsrekurskommission und Versicherungsgericht: Fr. 270.–
 - b) von Kantonsgericht, Handelsgericht, Anklagekammer und Verwaltungsgericht: Fr. 340.–
 
-###### Art. 12 Fallpauschale für Vermittlerin und Vermittler
+###### Art. 12 Fallpauschale für Vermittlerinnen und Vermittler\*
 
-<sup>1</sup> Die Fallpauschale für Vermittlerin und Vermittler beträgt Fr. 200.–. Sie wird anstelle eines Taggeldes ausgerichtet.
+<sup>1</sup> Die ordentliche Fallpauschale für Vermittlerinnen und Vermittler beträgt Fr. 200.–.\*
+
+<sup>2</sup> Die erhöhte Fallpauschale für Vermittlerinnen und Vermittler beträgt:\*
+
+- a) bei einem unbegründeten Entscheid nach Art. 212 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008[^5] oder einem Urteilsvorschlag nach Art. 210 f. ZPO: Fr. 250.–;
+- b) bei einem begründeten Entscheid nach Art. 212 ZPO: Fr. 300.–.
+
+<sup>3</sup> Die Fallpauschale wird anstelle eines Taggeldes ausgerichtet.\*
 
 ###### Art. 13 Taggeld für Mitglieder sowie Präsidentinnen und Präsidenten von Schlichtungsstellen
 
@@ -124,7 +131,7 @@ als Verordnung:[^2]
 
 <sup>2</sup> Art. 4 bis 6 dieses Erlasses werden sachgemäss angewendet.
 
-###### Art. 14 Sekretariat von Kreisgerichten und Schlichtungsbehörden a) Grundsatz
+###### Art. 14 Sekretariat von Schlichtungsbehörden a) Grundsatz\*
 
 <sup>1</sup> Das Sekretariat der Schlichtungsbehörden wird angemessen entschädigt.
 
@@ -171,17 +178,29 @@ nGS 44–93
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 44–93 | 19.05.2009 | 01.06.2009 |
+| Art. 9, Abs. 2 | geändert | 2015-050 | 07.04.2015 | 01.06.2015 |
+| Art. 12 | Artikeltitel geändert | 2015-050 | 07.04.2015 | 01.06.2015 |
+| Art. 12, Abs. 1 | geändert | 2015-050 | 07.04.2015 | 01.06.2015 |
+| Art. 12, Abs. 2 | eingefügt | 2015-050 | 07.04.2015 | 01.06.2015 |
+| Art. 12, Abs. 3 | eingefügt | 2015-050 | 07.04.2015 | 01.06.2015 |
+| Art. 14 | Artikeltitel geändert | 2015-050 | 07.04.2015 | 01.06.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 19.05.2009 | 01.06.2009 | Erlass | Grunderlass | 44–93 |
+| 07.04.2015 | 01.06.2015 | Art. 9, Abs. 2 | geändert | 2015-050 |
+| 07.04.2015 | 01.06.2015 | Art. 12 | Artikeltitel geändert | 2015-050 |
+| 07.04.2015 | 01.06.2015 | Art. 12, Abs. 1 | geändert | 2015-050 |
+| 07.04.2015 | 01.06.2015 | Art. 12, Abs. 2 | eingefügt | 2015-050 |
+| 07.04.2015 | 01.06.2015 | Art. 12, Abs. 3 | eingefügt | 2015-050 |
+| 07.04.2015 | 01.06.2015 | Art. 14 | Artikeltitel geändert | 2015-050 |
 
 [^1]: sGS 941.1.
 [^2]: Im Amtsblatt veröffentlicht am 2 Juni 2009, ABl 2009, 1741 ff.; in Vollzug ab 1. Juni 2009.
 [^3]: sGS 145.1.
 [^4]: sGS 311.5.
-[^5]: sGS 143.2.
+[^5]: SR 272, abgekürzt ZPO.
 [^6]: sGS 143.6.
 [^7]: nGS 38–78 (sGS 941.13).
