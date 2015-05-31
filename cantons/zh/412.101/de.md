@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.101"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://zh.odat.ch/cc/412.101-077.html"
+version: "2015-06-01"
+source: "https://zh.odat.ch/cc/412.101-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23319"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -168,37 +168,73 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 
 ### E. Unterstützende Dienste
 
-###### § 15[^5] Schulpsychologische Dienste (§ 19 VSG)
+###### § 15[^8] Schulpsychologische Dienste (§ 19 VSG)
 
-<sup>1</sup> Die Gemeinden führen die schulpsychologischen Dienste.
+<sup>1</sup> Ein schulpsychologischer Dienst umfasst in der Regel mindestens drei Vollzeitstellen.
 
-<sup>2</sup> Die Bildungsdirektion bestimmt die von diesen Diensten zu erbringenden Leistungen. Sie kann überdies Bestimmungen erlassen über:
+<sup>2</sup> Die Zahl der Stellen richtet sich nach der Zahl der Schülerinnen und Schüler, für die der schulpsychologische Dienst Leistungen gemäss § 19 VSG erbringt. Die Richtgrösse für die Versorgungsdichte beträgt 0,08 Vollzeiteinheiten pro 100 Schülerinnen und Schüler.
 
-- a. Mindestgrösse und Organisation dieser Dienste,
-- b. anzuwendende Verfahren und Methoden,
-- c. Anforderungen an die Aus- und Weiterbildung der Schulpsychologinnen und Schulpsychologen.
+<sup>3</sup> Die Gemeinden können den schulpsychologischen Diensten weitere Aufgaben übertragen.
 
-###### § 16 Schulärztlicher Dienst (§ 20 VSG)
+###### § 16[^8] Schulärztlicher Dienst (§ 20 VSG)
 
 <sup>1</sup> Der schulärztliche Dienst des Kantons Zürich berät und unterstützt die Gemeinden und die Schulärztinnen und Schulärzte. Er erlässt nach Anhören der betroffenen Organisationen verbindliche Richtlinien.
 
-<sup>2</sup> Die Schulärztinnen und Schulärzte arbeiten mit den Gemeinden in Fragen der Gesundheitserziehung, Gesundheitsförderung und Prävention zusammen.
+<sup>2</sup> Die Schulärztinnen und Schulärzte arbeiten mit den Gemeinden, den Schulen sowie den Fachstellen in Fragen der Gesundheitsberatung, Gesundheitserziehung, Gesundheitsförderung und Prävention zusammen.
 
-###### § 17[^5] Schulärztliche Untersuchungen
+<sup>3</sup> Die Schulärztinnen und Schulärzte sind zusammen mit den Gemeinden für die Verhütung und Bekämpfung übertragbarer Krankheiten an Schulen zuständig. Sie sorgen für die notwendigen epidemiologischen Abklärungen und wirken bei der Durchführung von Massnahmen mit.
 
-<sup>1</sup> Die Gemeinden lassen auf ihre Kosten die Schülerinnen und Schüler auf der Kindergartenstufe und auf der Sekundarstufe schulärztlich untersuchen. In der 4. Klasse der Primarstufe wird der Impfstatus überprüft.
+<sup>4</sup> Die Schulärztin oder der Schularzt untersucht auf Gesuch der Schule bei konkretem Verdacht auf Kindesmisshandlung Schülerinnen oder Schüler. Die Zustimmung der Eltern ist nicht nötig.
 
-<sup>2</sup> Lassen die Eltern die Untersuchung auf eigenen Wunsch bei einer Privatärztin oder einem Privatarzt durchführen, tragen sie die Kosten.
+###### § 17[^8] Schulärztliche Untersuchungen – a. Grundsatz
 
-<sup>3</sup> Die Gemeinden können auf die Organisation der schulärztlichen Untersuchungen verzichten. In diesem Fall leisten sie den Eltern eine Kostengutsprache. Die Eltern sind verpflichtet, die Untersuchungen bei einer Privatärztin oder einem Privatarzt durchführen zu lassen.
+<sup>1</sup> Die Schülerinnen und Schüler werden auf der Kindergartenstufe, in der 5. Klasse der Primarstufe und auf der Sekundarstufe schulärztlich untersucht. Auf der Kindergartenstufe erfolgen die Untersuchungen in der Regel durch Privatärztinnen und Privatärzte.
 
-<sup>4</sup> Die Privatärztin oder der Privatarzt teilt der Gemeinde die Durchführung der Untersuchungen mit.
+<sup>2</sup> Die Gemeinden stellen die Durchführung der schulärztlichen Untersuchungen sicher.
 
-###### § 18[^5] Inhalt der Untersuchungen
+###### § 17a[^9] b. Inhalt
 
-<sup>1</sup> Bei den Untersuchungen werden die Grösse und das Gewicht erfasst sowie das Seh- und Hörvermögen und der Impfstatus überprüft. An der Sekundarstufe kann die Untersuchung durch ein Gespräch ergänzt werden.
+<sup>1</sup> Bei den schulärztlichen Untersuchungen werden erhoben:
 
-<sup>2</sup> Die Eltern werden über den Umfang und die Ergebnisse der Untersuchungen informiert.
+- a. Grösse und Gewicht,
+- b. Seh- und Hörvermögen,
+- c. Impfstatus.
+
+<sup>2</sup> Auf der Kindergartenstufe erfolgt zusätzlich eine Entwicklungsbeurteilung.
+
+<sup>3</sup> In der 5. Klasse der Primarstufe und auf der Sekundarstufe kann die Untersuchung durch ein freiwilliges Gespräch ergänzt werden. Es bezweckt in erster Linie die Früherkennung gesundheitlicher Gefährdungen.
+
+###### § 17b[^9] c. Untersuchungsergebnis
+
+<sup>1</sup> Die Schulärztinnen und Schulärzte sowie die Privatärztinnen und Privatärzte erfassen die Ergebnisse der Untersuchungen gemäss § 17 a Abs. 1 in einer Untersuchungskarte, die der schulärztliche Dienst des Kantons Zürich zur Verfügung stellt.
+
+<sup>2</sup> Sie informieren die Eltern über den Umfang und die Ergebnisse der Untersuchungen. Die Eltern informieren die Klassenlehrperson über Ergebnisse, die für die Schule und den Unterricht von Bedeutung sind.
+
+<sup>3</sup> Die Schulärztinnen und Schulärzte sowie die Privatärztinnen und Privatärzte teilen der Gemeinde die Durchführung der Untersuchung mit.
+
+<sup>4</sup> Die Schulärztinnen und Schulärzte sowie die Privatärztinnen und Privatärzte sind für die sichere Aufbewahrung der Untersuchungskarten zuständig.
+
+###### § 17c[^9] d. Kosten
+
+<sup>1</sup> Auf der Kindergartenstufe erfolgt die Abrechnung gemäss der Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung[^10].
+
+<sup>2</sup> Die Gemeinden tragen die Kosten für die Untersuchungen der Schulärztinnen und Schulärzte auf der Primarstufe und auf der Sekundarstufe.
+
+<sup>3</sup> Lassen die Eltern die Untersuchung auf der Primar- oder Sekundarstufe bei einer Privatärztin oder einem Privatarzt durchführen, tragen sie die Kosten.
+
+###### § 18[^8] Impfen
+
+<sup>1</sup> Die Schulärztinnen und Schulärzte beraten die Schülerinnen und Schüler und ihre Eltern in Impffragen.
+
+<sup>2</sup> Die Schülerinnen und Schüler können sich durch die Schulärztin oder den Schularzt impfen lassen.
+
+<sup>3</sup> Für die Schülerinnen und Schüler sind folgende Impfungen kostenlos:
+
+- a. Basisimpfungen gemäss dem Nationalen Impfplan des Bundesamtes für Gesundheit und der Eidgenössischen Kommission für Impffragen,
+- b. FSME-Impfung (Frühsommer-Meningoenzephalitis, Zeckenenzephalitis),
+- c. Impfungen gemäss § 6 der Vollzugsverordnung zur eidgenössischen Epidemiengesetzgebung vom 19. März 1975[^11].
+
+<sup>4</sup> Die Kosten für die Impfungen gemäss Abs. 3 werden über den Kanton mit den Krankenkassen abgerechnet.
 
 ## 2. Abschnitt: Schulbetrieb
 
@@ -304,7 +340,7 @@ Diese Verordnung regelt den Vollzug des Volksschulgesetzes vom 7. Februar 2005 (
 - e. aussergewöhnlicher Förderbedarf von besonderen künstlerischen und sportlichen Begabungen,
 - f. Schnupperlehren und ähnliche Anlässe für die Berufsvorbereitung.
 
-<sup>3</sup> Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei Vorliegen besonderer Umstände möglich.[^8]
+<sup>3</sup> Die Dispensation von einzelnen Fächern ist nur ausnahmsweise und bei Vorliegen besonderer Umstände möglich.[^12]
 
 ###### § 30[^6] Jokertage
 
@@ -419,7 +455,7 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 ###### § 44 Schulpflege (§ 42 VSG)
 
-<sup>1</sup> Jede Lehrperson mit einem Mindestpensum gemäss § 8 der Lehrpersonalverordnung[^9] wird mindestens einmal jährlich von einem Mitglied der Schulpflege während wenigstens einer Lektion besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^3]
+<sup>1</sup> Jede Lehrperson mit einem Mindestpensum gemäss § 8 der Lehrpersonalverordnung[^13] wird mindestens einmal jährlich von einem Mitglied der Schulpflege während wenigstens einer Lektion besucht. Vorbehalten bleiben die Besuche im Rahmen der Mitarbeiterbeurteilung. Die Schulpflege bezeichnet weitere Veranstaltungen oder Anlässe, an denen sie oder einzelne Mitglieder teilnehmen.[^3]
 
 <sup>2</sup> Die Schulpflege kann die in § 42 Abs. 3 VSG aufgeführten Kompetenzen nicht an ein anderes Organ delegieren. Sie kann die Vorbereitung ihrer Geschäfte einer Schulleitung oder mehreren Schulleitungen gemeinsam, dem Schulsekretariat oder einer anderen von ihr angestellten Person übertragen.
 
@@ -441,10 +477,10 @@ Ist aufgrund der Leistung und des Entwicklungsstandes einer Schülerin oder eine
 
 Die Qualitätssicherung erfolgt über
 
-- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^10] vom 1. Juli 2002,
+- a. die Erhebung von Bildungsdaten an der Volksschule gemäss § 6 des Bildungsgesetzes[^14] vom 1. Juli 2002,
 - b. die schulinterne Qualitätssicherung,
 - c. die externe Beurteilung durch die Fachstelle für Schulbeurteilung,
-- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^11][^9].
+- d. die Mitarbeiterbeurteilungen gemäss der Lehrerpersonalgesetzgebung[^15][^13].
 
 ###### § 48[^6] Schulinterne Qualitätssicherung
 
@@ -477,7 +513,7 @@ Die Qualitätssicherung erfolgt über
 
 <sup>2</sup> Die Beurteilungsteams werden so zusammengesetzt, dass die für die Beurteilung notwendigen Qualifikationen wie Erfahrung im Schulbereich, theoretisch-wissenschaftliche Kenntnisse und Evaluationserfahrung angemessen vertreten sind.
 
-###### § 51[^12] c. Berichterstattung
+###### § 51[^16] c. Berichterstattung
 
 <sup>1</sup> Die Fachstelle erstellt einen Bericht über die Ergebnisse der Schulbeurteilung. Dieser wird der Schule und der Schulpflege zugestellt.
 
@@ -491,7 +527,7 @@ Stellt die Fachstelle wesentliche Qualitätsmängel fest, informiert die Schulpf
 
 <sup>1</sup> Lehrpersonen, Schulleitung und Schulpflege arbeiten mit der Fachstelle für Schulbeurteilung zusammen. Sie halten sich insbesondere für Gespräche zur Verfügung und gewähren dem Beurteilungsteam die für die Beurteilung erforderliche Akteneinsicht.
 
-<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^12]
+<sup>2</sup> Die Schulleitung organisiert den für die Beurteilung erforderlichen Einbezug der Eltern, Schülerinnen und Schülern und weiterer Personen. Sie wird dabei von der Fachstelle unterstützt.[^16]
 
 ## 5. Abschnitt: Stellung der Schülerinnen und Schüler sowie der Eltern
 
@@ -670,7 +706,7 @@ Anordnungen der Schulleitung gemäss § 74 VSG, nicht aber deren Begründung, m�
 
 ###### § 76[^5] Aufhebung bisherigen Rechts
 
-Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^13] wird auf den 17. August 2008 aufgehoben.
+Die Verordnung über die Volksschule und die Vorschulstufe vom 31. März 1900[^17] wird auf den 17. August 2008 aufgehoben.
 
 ###### § 77 Inkrafttreten
 
@@ -680,6 +716,16 @@ Diese Verordnung tritt wie folgt in Kraft:
 - b. auf Beginn des Schuljahres 2007/08 (20. August 2007): §§ 5, 21, 22, 25, 26, 30, 47–53, 67–74;
 - c. auf Beginn des Schuljahres 2008/09 (18. August 2008): §§ 4, 15, 17, 18, 65, 76.
 
+# Übergangsbestimmung zur Änderung vom 4. März 2015
+
+(OS 70, 117)
+
+<sup>1</sup> Die Gemeinden setzen die Bestimmungen über die schulpsychologischen Dienste bis 31. Juli 2017 um.
+
+<sup>2</sup> Die Gemeinden bezeichnen bis spätestens 31. Juli 2017 eine Schulärztin oder einen Schularzt.
+
+<sup>3</sup> Die Gemeinde trägt die Kosten der Untersuchung durch eine Privatärztin oder einen Privatarzt gemäss § 17 c Abs. 3, bis sie eine Schulärztin oder einen Schularzt bezeichnet hat.
+
 [^1]: OS 61, 224; Begründung siehe ABl 2006, 796.
 [^2]: LS 412.100.
 [^3]: Fassung gemäss RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
@@ -687,10 +733,14 @@ Diese Verordnung tritt wie folgt in Kraft:
 [^5]: Inkrafttreten: 18. August 2008.
 [^6]: Inkrafttreten: 20. August 2007.
 [^7]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 209; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^8]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
-[^9]: LS 412.311. Heute: Lehrpersonalverordnung.
-[^10]: LS 410.1.
-[^11]: LS 412.31. Heute: Lehrpersonalgesetz.
-[^12]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
-[^13]: LS 412.111.
-[^14]: SR 210.
+[^8]: Fassung gemäss RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
+[^9]: Eingefügt durch RRB vom 4. März 2015 (OS 70, 117; ABl 2015-03-13). In Kraft seit 1. Juni 2015.
+[^10]: SR 832.112.31.
+[^11]: LS 818.11.
+[^12]: Eingefügt durch RRB vom 3. Dezember 2008 (OS 63, 629; ABl 2008, 2292). In Kraft seit 1. Januar 2009.
+[^13]: LS 412.311. Heute: Lehrpersonalverordnung.
+[^14]: LS 410.1.
+[^15]: LS 412.31. Heute: Lehrpersonalgesetz.
+[^16]: Fassung gemäss RRB vom 28. März 2012 (OS 67, 189; ABl 2012, 718). In Kraft seit 1. August 2012.
+[^17]: LS 412.111.
+[^18]: SR 210.
