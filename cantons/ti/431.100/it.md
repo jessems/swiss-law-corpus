@@ -1,596 +1,549 @@
 ---
 jurisdiction: "TI"
 number: "431.100"
-title: "Regolamento delle borse di studio"
+title: "Legge sugli aiuti allo studio"
 lang: "it"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/121123/it"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/121129/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21909"
 format: "pdf"
 ---
 
-5.1.3.1
-Regolamento
-delle borse di studio
-(del 17 aprile 2012)
-IL CONSIGLIO DI STATO
+431.100
+
+Legge
+sugli aiuti allo studio
+(LASt)
+(del 23 febbraio 2015)
+IL GRAN CONSIGLIO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati gli art. 22 e 84 della legge della scuola del 1° febbraio 1990, l’art. 32 cpv. 2 della legge
-sull’orientamento scolastico e professionale e sulla formazione professionale e continua del 4
-febbraio 1998, la legge sui sussidi cantonali del 22 giugno 1994 e il decreto legislativo
-concernente la ratifica dell’accordo intercantonale sull’armonizzazione dei criteri per la
-concessione delle borse di studio del 27 settembre 2011,
+visto il messaggio 25 giugno 2014 n. 6955 e il messaggio aggiuntivo 23 dicembre 2014 n. 6955A
+del Consiglio di Stato,
 decreta:
 Capitolo primo
 Disposizioni generali
-Campo d’applicazione
-1Sono borse di studio:
+Scopo
+1Il Cantone favorisce l’accesso alla formazione scolastica e professionale
 Art. 1
-a) gli assegni e i prestiti di studio previsti dalla legge della scuola del 1° febbraio 1990;
-b) i sussidi per il perfezionamento e gli assegni per la riqualificazione professionale previsti dalla
-legge sull’orientamento scolastico e professionale e sulla formazione professionale e continua
-del 4 febbraio 1998.
-2Le borse di studio coprono le spese di mantenimento e di formazione necessarie nella misura in
-cui superano le prestazioni ragionevolmente esigibili dal richiedente, dai suoi genitori, da altre
-persone legalmente obbligate e da terzi.
-3Non vengono sussidiati anni di ripetizione o di formazione di pari grado.
-Definizioni
-1È assegno di studio il contributo che può essere concesso per la frequenza di una
+postobbligatoria nonché il perfezionamento e la riqualificazione professionali tramite gli aiuti allo
+studio.
+2Essi contemplano i sostegni allo studio, i sostegni della formazione professionale ed altri aiuti alle
+condizioni particolari previste dalla presente legge.
+3Gli aiuti allo studio sono concessi quando la capacità finanziaria della persona interessata, quella
+dei suoi genitori, del coniuge o partner registrato, del partner convivente, così come prestazioni
+provenienti da terzi, è insufficiente.
+Definizioni relative ai sostegni allo studio
+1I sostegni allo studio sono costituiti dalle borse di studio e dai prestiti di studio per
 Art. 2
-scuola di regola a tempo pieno sino al conseguimento di un certificato o titolo di studio, dopo
-l’obbligo scolastico.
+formazioni che si tengono, tranne casi eccezionali, in scuole ticinesi di grado secondario II e in
+istituti di grado terziario. La borsa è la prestazione principale e il prestito quella secondaria.
+2È borsa di studio il contributo che può essere concesso per la frequenza di una scuola, di regola
+a tempo pieno, sino al conseguimento di un certificato o titolo di studio dopo l’obbligo scolastico.
+3È prestito di studio l’aiuto finanziario da rimborsare che può essere concesso in aggiunta ad una
+borsa di studio o in sua sostituzione, di regola solo per gli studi di grado terziario.
+Definizioni relative ai sostegni della
+formazione professionale
+1I sostegni della formazione professionale sono costituiti dagli assegni di tirocinio e
+Art. 3
+dagli assegni di riqualificazione per formazioni che si tengono, tranne casi eccezionali, in scuole e
+aziende ticinesi.
 2È assegno di tirocinio il contributo che può essere concesso per l’assolvimento di un tirocinio
 professionale, sino al conseguimento di un attestato federale di capacità o di un certificato
-federale di formazione pratica oppure per la frequenza di una formazione parificata al tirocinio.
-3È assegno per sportivi d’élite o talenti artistici il contributo che può essere concesso a giovani di
+federale di formazione pratica, oppure per la frequenza di una formazione parificata al tirocinio.
+3È assegno di riqualificazione il contributo che può essere concesso a richiedenti che già hanno
+conseguito un attestato federale di capacità, un certificato federale di formazione pratica, oppure a
+persone non qualificate con un’esperienza lavorativa adeguata e che intendono assolvere un
+nuovo tirocinio professionale (formazione duale in azienda).
+Definizioni relative agli altri aiuti particolari
+1È aiuto sociale speciale il contributo che può essere concesso per la frequenza di
+Art. 4
+scuole dell’obbligo private parificate all’allievo che non è in grado di frequentare la scuola
+dell’obbligo pubblica per comprovati motivi sociali.
+2È assegno per sportivi d’élite o talenti artistici il contributo che può essere concesso a giovani di
 talento che per l’esercizio della loro attività sportiva o artistica sono tenuti a frequentare fuori
 Cantone una scuola pubblica o privata con statuto particolare.
-4È sussidio per il perfezionamento professionale il contributo che può essere concesso, di regola,
-per la frequenza di un corso di perfezionamento previsto dalla legge sull’orientamento scolastico e
-professionale e sulla formazione professionale e continua, se il richiedente già possiede una prima
-qualifica professionale.
-5È prestito per il corso linguistico l’aiuto che può essere concesso per l’apprendimento di una
-1
-lingua straniera.
-6È assegno per la riqualificazione professionale il contributo che può essere concesso a
-richiedenti che già hanno conseguito un attestato federale di capacità, un certificato federale di
-formazione pratica oppure a persone non qualificate con un’esperienza lavorativa adeguata e che
-intendono assolvere un nuovo tirocinio professionale (formazione duale in azienda).
-7È prestito di studio, rimborsabile, l’aiuto finanziario che il Cantone può concedere in aggiunta ad
-un assegno di studio o in sua sostituzione, di regola solo per gli studi di grado terziario.
-8È aiuto allo studio il contributo che può essere concesso per la frequenza di una scuola privata
-elementare o media parificata, se l’allievo non è in grado di frequentare la scuola pubblica per
-comprovate necessità di ordine sociale.
-Limite d’età
-
+3È aiuto al perfezionamento professionale il contributo che può essere concesso, di regola, per la
+frequenza di un corso di perfezionamento previsto dalla legge sull’orientamento scolastico e
+professionale e sulla formazione professionale e continua del 4 febbraio 1998, se il richiedente già
+possiede una prima qualifica professionale.
 1
 
-Cpv. modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
+431.100
+4È aiuto al perfezionamento linguistico il prestito che può essere concesso per l’apprendimento di
 
-1Gli assegni possono essere concessi a richiedenti che, nel corso dell’anno civile
-Art. 3
-d’inizio della formazione per la quale è richiesta la borsa di studio, non hanno ancora compiuto o
-non compiano il quarantesimo anno d’età.
-2Fanno eccezione i richiedenti per una formazione professionale di base o per una riqualificazione
-professionale che non hanno ancora compiuto 50 anni e che possono dimostrare di non aver potuto
-iniziare prima la formazione per ragioni familiari o per motivi giustificati.
-3Il prestito per il corso linguistico può essere concesso al richiedente che non ha ancora compiuto
-2
-50 anni d’età.
-4Il sussidio per il perfezionamento professionale non prevede alcun vincolo d’età.
-
-Domicilio determinante
-1Il domicilio determinante è dato nel Cantone Ticino.
-Art. 4
-2Fa stato quale domicilio determinante per la concessione di una borsa di studio:
-a) il domicilio civile dei genitori o la residenza dell’ultima autorità tutoria competente, con riserva
-della lettera d);
-b) il cantone d’origine, con riserva della lettera d), per i cittadini svizzeri i cui genitori non sono
-domiciliati in Svizzera o per i cittadini svizzeri che vivono all’estero senza i loro genitori solo
-per studi in Svizzera;
-c) il domicilio civile per i rifugiati e gli apolidi maggiorenni riconosciuti dalla Svizzera i cui genitori
-risiedono all’estero oppure per gli orfani;
-d) il cantone nel quale i richiedenti maggiorenni, prima d’iniziare la formazione per la quale
-richiedono una borsa di studio, hanno avuto il domicilio per almeno due anni avendo svolto,
-dopo aver conseguito una prima qualifica professionale, un’attività lucrativa tale da garantirsi
-l’indipendenza finanziaria dai genitori (art. 11).
-3Se i genitori non hanno il loro domicilio civile nello stesso cantone, fa stato il domicilio civile del
-genitore che esercita l’autorità parentale, oppure il domicilio del genitore che ha detenuto per
-ultimo l’autorità parentale; quando questa è esercitata congiuntamente fa stato il domicilio del
-genitore che in modo preponderante convive con il figlio in formazione o il domicilio del genitore
-che ha esercitato l’autorità parentale per ultimo. Se i genitori si sono domiciliati in cantoni differenti
-dopo la maggiore età del richiedente di borsa di studio, fa stato il cantone di domicilio del genitore
-presso cui il richiedente ha la residenza principale.
-4In presenza di più cantoni d’origine, fa stato quello con la cittadinanza più recente.
-5Una volta definito il domicilio determinante, lo stesso resta valido fino alla definizione di uno
-nuovo.
-Limiti di credito
+una lingua seconda.
+Beneficiari
+1Possono beneficiare degli aiuti allo studio, a condizione che il domicilio determinante
 Art. 5
-Quando si prospetti il superamento dei crediti annui per le borse di studio, il
-Dipartimento dell’educazione, della cultura e dello sport può applicare alle domande pendenti o
-successive le seguenti riduzioni:
-a) innalzamento dell’importo minimo sotto il quale non viene versato (art. 10 cpv. 5);
-b) per le formazioni del grado terziario la sostituzione parziale dell’assegno in prestito di studio
-(frazionamento); l’assegno deve tuttavia rappresentare almeno i due terzi della borsa di studio
-concessa;
-c) la sospensione della concessione di prestiti di studio;
-d) la determinazione di un termine ultimo entro il quale presentare la domanda di borsa di studio.
+si trovi nel Cantone Ticino:
+a) le persone di cittadinanza svizzera non domiciliate all’estero;
+b) le persone attinenti del Ticino i cui genitori vivono all’estero o le persone attinenti del Ticino
+che vivono all’estero senza i loro genitori, per formazioni seguite in Svizzera, solo se nel
+luogo di domicilio all’estero non ne hanno diritto per carenza di competenza;
+c) le persone di cittadinanza straniera che in materia di sussidi all’istruzione sono parificate alle
+persone di cittadinanza svizzera in virtù di trattati internazionali, in particolare i cittadini dei
+Paesi dell’Unione europea (UE) e i cittadini dei Paesi dell’Associazione europea di libero
+scambio (AELS);
+d) le persone di cittadinanza straniera al beneficio di un permesso di domicilio o di dimora
+annuale da almeno cinque anni;
+e) i rifugiati o gli apolidi riconosciuti e residenti.
+2Le persone straniere al beneficio di permessi di soggiorno esclusivamente per motivi di
+formazione non hanno diritto agli aiuti allo studio.
+3Il regolamento definisce i dettagli relativi al domicilio determinante ai sensi della presente legge.
 Capitolo secondo
-Criteri di calcolo
-Reddito disponibile semplificato
-1Il reddito disponibile semplificato è utilizzato quale parametro per la concessione di
+Calcolo e criteri determinanti
+Calcolo dell’aiuto
+1L’aiuto allo studio corrisponde alla differenza tra i costi di formazione e la quota di
 Art. 6
-borse di studio ed è calcolato sull’unità di riferimento, composta dal richiedente, dai suoi genitori e
-dai suoi fratelli o sorelle che non hanno ancora concluso una prima formazione.
-2Il reddito disponibile semplificato è composto dal reddito lordo (tutti i redditi secondo la legge
-tributaria del 21 giugno 1994, di seguito LT) e da 1/15 della sostanza netta secondo la LT, meno le
-seguenti voci:
-–
-premio medio di riferimento dell’assicurazione malattia, calcolato annualmente dal Consiglio
-di Stato;
-–
-contributi sociali obbligatori secondo la LT;
-–
-pensioni alimentari pagate secondo la LT;
+partecipazione personale, dei genitori, dell’eventuale coniuge, partner registrato o partner
+convivente, ritenuto un massimo annuo di fr. 16’000.–.
+2Per ogni figlio a carico della persona in formazione l’importo è aumentato di fr. 4’000.–.
+3L’aiuto è versato solo se risulta di almeno fr. 1’000.– per formazioni di grado secondario II e di
+almeno fr. 1’500.– per formazioni di grado terziario.
+Costi di formazione
+Art. 7
+I costi di formazione sono costituiti dai seguenti parametri:
+a) minimo vitale, secondo modalità definite dal regolamento, per il richiedente che durante la
+formazione vive fuori dall’abitazione dell’unità di riferimento;
+b) supplemento d’integrazione, secondo modalità definite dal regolamento, se il richiedente è
+coniugato, convivente o vincolato da un’unione domestica registrata, per il richiedente che
+durante la formazione vive fuori dall’abitazione dell’unità di riferimento;
+c) spesa per l’alloggio, secondo modalità definite dal regolamento;
+d) pranzo fuori casa, secondo modalità definite dal regolamento;
+e) spese di viaggio con modalità più conveniente e con i mezzi pubblici;
+f) tassa scolastica, con un importo massimo definito dal regolamento per studi all’estero;
+g) libri e materiale scolastico, secondo modalità definite dal regolamento.
+Quota di partecipazione
+1Dal reddito disponibile di riferimento viene dedotto il fabbisogno di ogni membro
+Art. 8
+dell’unità di riferimento che vive nell’abitazione familiare, ovvero:
+a) il minimo vitale, secondo modalità definite dal regolamento;
+b) un supplemento d’integrazione, secondo modalità definite dal regolamento;
+c) la spesa per l’alloggio, secondo modalità definite dal regolamento.
+2Dell’ammontare risultante, il Consiglio di Stato decide annualmente con decreto esecutivo la
+quota considerata quale importo a disposizione della famiglia per il finanziamento dell’istruzione
+dei figli secondo i seguenti parametri progressivi:
+a) tra il 20% e il 40% sui primi fr. 30’000.–;
+b) tra il 40% e il 60% sui successivi fr. 50’000.–;
+c) tra il 60% e l’80% sul rimanente.
+3Il regolamento determina la percentuale dell’importo di cui al cpv. 2 che il genitore che non vive
+con il richiedente può destinare ad esso.
+
 2
 
-Cpv. modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
-
-–
-
-spese professionali per salariati secondo la LT, per un massimo di fr. 4’000.– annuali per
-unità di riferimento;
-–
-spese per interessi passivi privati ed aziendali secondo la LT, per un massimo di
-fr. 3’000.– annuali per unità di riferimento.
-3Determinante è l’ultima tassazione annuale emanata, risalente al massimo ai tre anni precedenti
-l’anno scolastico inerente la domanda di borsa di studio oppure i redditi tassati alla fonte.
-4Nel caso di fratelli o sorelle che dovessero presentare le richieste in periodi successivi, fa stato la
-tassazione annuale utilizzata per il primo calcolo.
-5Reddito e sostanza che risultano da situazioni tributarie straordinarie, come pure rendite e
-prestazioni fiscalmente non imponibili, possono essere presi in considerazione per meglio tener
-conto della disponibilità effettiva attuale.
-Calcolo
-1Dal reddito disponibile semplificato viene dedotto il fabbisogno di ogni membro
-Art. 7
-dell’unità di riferimento che vive nell’abitazione familiare, ovvero:
-–
-il minimo vitale (secondo le raccomandazioni della Conferenza svizzera delle istituzioni
-dell’azione sociale - COSAS);
-–
-un supplemento d’integrazione (COSAS);
-–
-i costi per l’alloggio (affitto medio in Svizzera) in base ai dati dell’Ufficio federale di statistica.
-2Dell’ammontare risultante, il Consiglio di Stato decide annualmente con decreto esecutivo la
-percentuale considerata quale importo a disposizione della famiglia per il finanziamento
-dell’istruzione dei figli.
-3Nel caso di genitori divorziati, separati o mai stati sposati appartenenti a due economie
-domestiche, l’importo di cui al cpv. 2 che il genitore che non vive con il richiedente può destinare a
-quest’ultimo corrisponde:
-–
-al 70% per il genitore che vive in modo indipendente senza il legame di una nuova unione
-matrimoniale;
-–
-al 50% per il genitore risposato;
-–
-al 20% per il genitore che ha figli dal secondo matrimonio; il restante 80% è destinato ai figli
-nati dalla nuova unione.
-4Nel caso di richiedenti coniugati, vincolati da un’unione domestica registrata o conviventi, oppure
-richiedenti che seguono una formazione a tempo parziale, il calcolo dell’assegno può essere
-effettuato secondo i criteri previsti all’art. 23 per gli assegni di riqualificazione professionale. In
-questi casi, se può essere ragionevolmente pretesa un’attività lavorativa, è computato un reddito
-netto annuo di fr. 30’000.– per un’occupazione a tempo pieno oppure di fr. 15’000.– se a metà
-tempo.
-5La convivenza è considerata stabile se, alternativamente:
-–
-vi sono figli in comune;
-–
-la convivenza procura gli stessi vantaggi di un matrimonio;
-–
-la convivenza dura da almeno sei mesi.
-Formazione parallela all’attività lavorativa
-Art. 8
-Nel caso di richiedenti che frequentano una scuola superiore a tempo parziale e che
-svolgono contemporaneamente un’attività lavorativa a tempo pieno o parziale, il calcolo
-dell’assegno può essere effettuato secondo i criteri previsti all’art. 23, per gli assegni di
-riqualificazione professionale.
-Calcolo provvisorio e trasformazione
-1Quando non è ancora disponibile una tassazione determinante ai sensi dell’art. 6 cpv.
+431.100
+Reddito disponibile di riferimento
+1Il reddito disponibile di riferimento (RD) è calcolato sull’unità di riferimento (UR),
 Art. 9
-3 o una tassazione che tenga conto della nuova situazione familiare conseguente a divorzio,
-separazione o matrimonio, il calcolo può essere effettuato provvisoriamente sulla base dell’ultima
-tassazione disponibile o dei redditi accertati.
-2Con il calcolo definitivo sulla tassazione determinante, l’assegno o il sussidio provvisoriamente
-calcolato sarà trasformato in prestito di studio per la parte eccedente il dovuto.
-3Assegni o sussidi definitivamente calcolati possono pure essere trasformati d’ufficio in prestiti di
-studio, qualora dalla tassazione successiva risultassero disponibilità di reddito o di sostanza nel
-periodo sussidiato considerevolmente maggiori rispetto a quelle su cui si fondava la tassazione
-determinante.
-Massimi
+composta del richiedente, dei suoi genitori e dei suoi fratelli o sorelle che sono ancora in prima
+formazione.
+2Il RD è costituito dai seguenti elementi:
+a) RL, reddito lordo (somma di tutti i redditi dell’unità di riferimento secondo la legge tributaria
+del 21 giugno 1994 - in seguito: LT);
+b) qSOST, quota parte sostanza pari a 1/15 della sostanza netta secondo LT;
+c) PMR, premio medio di riferimento dell’anno di competenza, con franchigia ordinaria e rischio
+di infortunio incluso secondo la legge di applicazione della legge federale sull’assicurazione
+malattie del 26 giugno 1997 al netto della riduzione dei premi;
+d) CS, Contributi sociali obbligatori secondo LT;
+e) ALIM, Pensioni alimentari pagate per figli ed ex-coniuge secondo LT;
+f) SPPROF, Spese professionali per salariati secondo LT per un importo massimo annuo per
+UR secondo modalità definite dal regolamento;
+g) SPINT, Spese per interessi passivi privati e aziendali secondo LT per un importo massimo
+annuo per UR secondo modalità definite dal regolamento.
+3Esso è stabilito come segue:
+RD = [RL + qSOST] - [PMR + CS + ALIM + SPPROF + SPINT]
+4Di principio il RD è determinato a partire dai dati accertati nel periodo fiscale stabilito dal
+Consiglio di Stato. Il regolamento ne fissa le norme e le modalità di accertamento al di fuori o in
+assenza dei dati relativi al periodo fiscale determinante.
+5Nel caso di fratelli o sorelle che dovessero presentare le richieste in periodi successivi, fanno
+stato i dati fiscali ed economici utilizzati per il primo calcolo.
+Calcolo provvisorio e trasformazione
+1Quando non è ancora disponibile una tassazione ai sensi dell’art. 9 cpv. 4 che tenga
 Art. 10
-
-1I costi di formazione vengono determinati sommando i seguenti fattori:
-
-–
-
-minimo vitale (COSAS), per il richiedente che durante la formazione vive fuori dall’abitazione
-familiare;
-–
-supplemento d’integrazione (COSAS) se il richiedente è coniugato, convivente o vincolato da
-un’unione domestica registrata, per il richiedente che durante la formazione vive fuori
-dall’abitazione familiare;
-–
-spesa per l’alloggio (affitto medio in Svizzera) in base ai dati dell’Ufficio federale di statistica;
-–
-pranzo fuori casa, sino ad un massimo di fr. 2’000.–;
-–
-spese di viaggio con modalità più conveniente, con i mezzi pubblici;
-–
-tassa scolastica, con un massimo di fr. 1’000.– per studi all’estero;
-–
-libri e materiale scolastico, sino ad un massimo di fr. 500.– per scuole di grado secondario II e
-formazione preparatoria e di fr. 1’000.– per studi di grado terziario.
-2Il contributo concesso corrisponde alla differenza tra i costi di formazione di cui al cpv. 1 e il
-contributo personale, dei genitori, dell’eventuale coniuge, partner registrato o partner convivente
-come agli art. 6, 7, 8 e 11.
-3L’assegno annuo massimo è di fr. 16’000.–.
-4Nel caso di coppie con figli a carico, siano essi coniugati, conviventi o vincolati da un’unione
-domestica registrata, il massimo di cui al cpv. 3 è aumentato di fr. 4’000.–. Per ogni figlio a carico
-è inoltre previsto un supplemento di fr. 4’000.–.
-5L’assegno è versato se risulta di almeno fr. 1’000.– per formazioni di grado secondario II e di
-3
-almeno fr. 1’500.– per formazioni di grado terziario.
-Indipendenza dai genitori
+conto della nuova situazione socioeconomica, il calcolo può essere effettuato provvisoriamente
+sulla base dei redditi effettivi accertati secondo modalità definite dal regolamento.
+2Con il calcolo definitivo, la parte eccedente il dovuto del contributo calcolato provvisoriamente
+sarà trasformata in prestito di studio o ne sarà chiesto in rimborso.
+3Contributi definitivamente calcolati possono pure essere trasformati d’ufficio in prestiti di studio,
+qualora dalla tassazione successiva risultassero disponibilità di reddito o di sostanza nel periodo
+sussidiato considerevolmente maggiori rispetto a quelle su cui si fondava la tassazione utilizzata.
+Indipendenza economica dai genitori
 1L’indipendenza economica è riconosciuta al richiedente che cumulativamente:
 Art. 11
-–
-ha concluso una prima formazione postobbligatoria conseguendo un diploma riconosciuto
+a) ha concluso una prima formazione postobbligatoria conseguendo un diploma riconosciuto
 dalla Confederazione o dai Cantoni che abilita all’esercizio di una professione;
-–
-ha lavorato per almeno due anni, prima dell’inizio della nuova formazione, conseguendo un
-salario netto mensile di almeno fr. 2’500.–;
-–
-ha compiuto o compia nell’anno scolastico inerente la richiesta di borsa di studio 25 anni
+b) ha lavorato nel Cantone Ticino per almeno due anni, prima dell’inizio della nuova formazione,
+conseguendo un salario netto mensile secondo modalità definite dal regolamento;
+c) ha compiuto o compia nell’anno scolastico inerente alla richiesta di aiuto allo studio 25 anni
 d’età.
-2Nel caso del richiedente considerato finanziariamente indipendente, la parte del reddito lordo (art.
-6 cpv. 2) dei genitori non inclusa nel calcolo è di fr. 200’000.–.
+2Nel caso del richiedente considerato finanziariamente indipendente, la parte del reddito lordo dei
+genitori non inclusa nel calcolo è di fr. 200’000.–.
 3Quattro anni di attività professionale stabile e duratura, o di cura della famiglia con dei minorenni
 o persone che necessitano di cure, possono essere considerati al pari di una prima formazione.
-Capitolo terzo
-Assegno di studio
-Condizioni
+Casi particolari
+1In deroga all’art. 6, in caso di richiedenti coniugati, vincolati da un’unione domestica
 Art. 12
-Se richiesta quale condizione indispensabile per essere ammessi ad iniziare una
-formazione, l’assegno viene esteso allo stage preformativo e al corso passerella, secondo le
-direttive della scuola interessata.
-Calcolo
-Art. 13
-Per le formazioni di grado terziario, il salario netto del richiedente che eccede fr.
-6’000.– annui viene computato quale suo contributo ai costi dello studio.
-Capitolo quarto
-Assegno di tirocinio
-Condizioni
-Art. 14
-L’assegno di tirocinio è concesso annualmente ai richiedenti che seguono un tirocinio
-nel Cantone Ticino, o per giustificate circostanze fuori Cantone.
-Calcolo
-Art. 15
-Il salario netto del richiedente che eccede fr. 6’000.– annui viene computato quale suo
-contributo ai costi dello studio.
-Capitolo quinto
-Assegno per sportivi d’élite e talenti artistici
+registrata o conviventi, oppure richiedenti che seguono una formazione a tempo parziale, oppure
+richiedenti che percepiscono altre entrate, il calcolo dell’aiuto può essere effettuato secondo i
+criteri previsti per l’assegno di riqualificazione professionale.
+2In questi casi, se può essere ragionevolmente pretesa un’attività lavorativa, è computato un
+reddito netto annuo secondo modalità definite dal regolamento.
+Capitolo terzo
+Sostegni allo studio
+Sezione 1
+In generale
 3
 
-Cpv. modificato dal R 13.5.2014; in vigore con effetto dall’anno scolastico 2014/2015 - BU 2014, 237.
+431.100
 
-Condizioni
-1L’aiuto finanziario può essere concesso per studi fuori Cantone in presenza di
-Art. 16
-comprovate necessità sportive o artistiche che non possono essere soddisfatte con la frequenza in
-Ticino e, per gli sportivi d’élite, di un’attestazione rilasciata dalle federazioni sportive sullo statuto
-di sportivo d’élite.
-2La Divisione della scuola, per il tramite dell’Ufficio dell’educazione fisica scolastica e la Divisione
-della formazione professionale sono competenti per definire la qualifica di sportivo d’élite e per
-accertare la necessità di uno studio fuori Cantone.
-3La Divisione della scuola e la Divisione della formazione professionale sono competenti per
-definire la qualifica di talento artistico e per accertare la necessità di uno studio fuori Cantone.
-Calcolo
-1L’assegno è calcolato secondo i parametri ed i criteri previsti per gli assegni di studio.
-Art. 17
-2Il salario netto del richiedente che eccede fr. 6’000.– annui viene computato quale suo contributo
-ai costi dello studio.
-Capitolo sesto
-Sussidio per il perfezionamento professionale
-Condizioni
-1Il contributo può essere concesso per una qualifica supplementare volta a rinnovare,
-Art. 18
-approfondire e ampliare le qualifiche professionali, che di regola si conclude con l’ottenimento di
-un certificato d’esame.
-2Il sussidio è concesso una volta per l’intero programma di formazione e versato in una o più rate,
-secondo la durata.
-Calcolo
-1Il massimo sussidiabile corrisponde alla sola tassa del corso.
-Art. 19
-2Nel calcolo si considera il fabbisogno effettivo durante la formazione secondo il minimo vitale
-(COSAS), tenendo conto delle entrate dell’economia domestica.
-3Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
-convivente, si tiene conto in misura analoga a quanto previsto nel capitolo II.
-Capitolo settimo
-4
-Prestito per il corso linguistico
-Condizioni
-5
-1Il soggiorno linguistico, di regola per l’apprendimento della lingua inglese, francese o
-Art. 20
-tedesca, può essere finanziato al richiedente che è in possesso di un diploma riconosciuto dalla
-Confederazione o dai Cantoni che abilita all’esercizio di una professione se:
-a) è svolto all’estero;
-b) è di almeno 12 settimane e al massimo 36 settimane;
-c) è di tipo intensivo: almeno 25 lezioni settimanali di 45-50 minuti oppure 20 lezioni settimanali
-di 60 minuti;
-d) a fine corso il richiedente presenta l’attestato di partecipazione e il certificato d’esame
-conseguito;
-e) il corso non è finanziato da altri enti (datore di lavoro, associazioni professionali, enti pubblici
-o privati, ecc.).
-2Il corso linguistico della durata di almeno 4 settimane (3 settimane per chi segue una scuola
-professionale a tempo parziale) può essere finanziato anche durante le vacanze estive oppure
-nella pausa infrasemestrale di studi universitari o universitari professionali. A fine corso il
-richiedente deve presentare unicamente l’attestato di partecipazione al corso.
-3In caso d’interruzione momentanea degli studi, è possibile ricevere un prestito per un corso
-linguistico.
-4Prestiti per corsi linguistici in Svizzera tedesca o romanda (per la lingua tedesca e francese) sono
-possibili unicamente per richiedenti che hanno concluso la scuola media in attesa d’iniziare gli
-studi postobbligatori. Per corsi da 3 a 11 settimane il richiedente deve presentare unicamente
-
-4
-5
-
-Titolo modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
-Art. modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
-
-l’attestato di partecipazione, mentre a partire dalle 12 settimane dovrà documentare anche il
-certificato d’esame conseguito.
-5È inoltre possibile richiedere un prestito per l’assolvimento di uno stage professionale all’estero
-se è concomitante o segue la frequenza di un corso linguistico. La durata del corso linguistico
-deve essere di almeno 12 settimane e la durata totale (stage + corso) non deve superare le 48
-settimane. A fine periodo il richiedente deve documentare l’attestato di partecipazione al corso,
-allo stage ed il certificato d’esame conseguito.
-6La mancata trasmissione della documentazione richiesta comporta la restituzione immediata del
-prestito.
-7Il prestito concesso a un richiedente minorenne deve essere approvato dai genitori e comporta
-per essi un impegno solidale di restituzione.
-8Per quanto non previsto nel presente articolo torna applicabile, per analogia, quanto indicato nel
-capitolo IX.
-Calcolo
-6
-1L’importo massimo del prestito corrisponde alla sola tassa del corso, conteggiata
-Art. 21
-quale unico costo nel calcolo, considerando tuttavia il limite della spesa media previsto per un
-corso equivalente.
-2Il prestito è concesso da un importo minimo di fr. 1'000.– fino ad un massimo di fr. 15'000.– per
-l’assolvimento di uno o più corsi linguistici.
-3Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
-convivente, si tiene conto in misura analoga a quanto previsto nel capitolo II.
-Capitolo ottavo
-Assegno per la riqualificazione professionale
-Condizioni
-1L’assegno è concesso annualmente ai richiedenti che hanno maturato almeno due
-Art. 22
-anni di esperienza lavorativa prima dell’inizio della nuova formazione.
-2Quattro anni d’attività professionale possono essere considerati al pari di un primo attestato
-federale di capacità.
-Calcolo
-1L’assegno per la riqualificazione professionale può essere concesso sino alla
-Art. 23
-copertura dei costi generali e dei costi della formazione, calcolati secondo i seguenti criteri:
-–
-fabbisogno effettivo durante la formazione secondo il minimo vitale (COSAS);
-–
-spesa per l’alloggio (affitto medio in Svizzera) in base ai dati dell’Ufficio federale di statistica;
-–
-assicurazione malattia (obbligatoria di base) al netto dei sussidi;
-–
-spese per l’esercizio professionale dell’eventuale coniuge, partner registrato o partner
-convivente;
-–
-contributi di mantenimento e spese per l’istruzione dei figli;
-–
-spese di formazione del richiedente (art. 10);
-–
-salario netto del richiedente di borsa di studio;
-–
-salario netto dell’eventuale coniuge, partner registrato o partner convivente;
-–
-eventuali alimenti percepiti;
-–
-altre entrate percepite.
-2Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
-convivente, si tiene conto in misura analoga a quanto previsto nel capitolo II.
-Capitolo nono
-Prestito di studio
-Condizioni
+Principi
+1I sostegni allo studio sono concessi anno per anno e per la durata minima del ciclo di
+Art. 13
+studio; di regola, non vengono sussidiati anni di ripetizione o di formazione di pari grado. Per le
+formazioni terziarie essi sono prorogati fino a due semestri oltre la durata minima degli studi. Il
+regolamento può prevedere eccezioni.
+2Il richiedente deve essere in possesso di un certificato di studio adeguato per accedere alla
+formazione o, se la formazione è all’estero, deve adempiere alle condizioni richieste in Svizzera
+per una formazione equivalente.
+3Se richiesta quale condizione indispensabile per essere ammessi ad iniziare una formazione, il
+sostegno viene esteso allo stage preformativo e al corso passerella, secondo le direttive della
+scuola interessata.
+4La formazione deve aver luogo in scuole di grado secondario II e in istituti di grado terziario che
+rilasciano un diploma riconosciuto dallo Stato o da un’autorità statale del Paese in cui operano,
+dalla Confederazione o dai Cantoni.
+5Per la frequenza di scuole, corsi o istituti di grado terziario all’estero il sostegno allo studio viene
+commisurato alla possibilità meno onerosa se esiste una scuola ticinese o svizzera equivalente
+che comporta un onere complessivamente minore per lo Stato.
+Sezione 2
+Borse di studio
+Limiti
+1Le borse di studio possono essere concesse a richiedenti che, nel corso dell’anno
+Art. 14
+civile d’inizio della formazione per la quale è richiesto il sostegno allo studio, non hanno ancora
+compiuto o non compiono il quarantesimo anno d’età.
+2Le borse di studio per i richiedenti che seguono un master possono essere convertite fino a un
+massimo di un terzo in prestiti per decisione del Consiglio di Stato.
+Condizioni particolari
+Art. 15
+Per le formazioni di grado terziario, il salario netto del richiedente che eccede fr.
+6’000.– annui viene computato quale suo contributo ai costi dello studio.
+Sezione 3
+Prestiti di studio
+In generale
 1Il prestito di studio può essere concesso, di regola, solo per studi di grado terziario.
-Art. 24
+Art. 16
 2Il prestito di studio è concesso per:
-–
-il prolungamento del ciclo minimo di studio;
-–
-un secondo ciclo di studio;
-–
-la preparazione di un dottorato;
-–
-corsi postuniversitari;
-6
-
-Art. modificato dal R 9.4.2014; in vigore con effetto dall’anno scolastico 2014/15 - BU 2014, 187.
-
-–
-integrare o supplire l’assegno;
-–
-il richiedente che inizia la formazione dopo il quarantesimo anno d’età.
-3Il prestito di studio è subordinato all’impegno di restituzione da parte del richiedente, approvato
-dai genitori se il richiedente è minorenne e dal coniuge, partner registrato o partner convivente,
-senza che ciò costituisca per loro un impegno solidale.
-4Nello stanziamento del prestito di studio sono presi in considerazione la situazione economica
+a) il prolungamento del ciclo minimo di studio;
+b) un secondo ciclo di studio;
+c) la preparazione di un dottorato;
+d) i corsi postuniversitari;
+e) integrare o supplire la borsa di studio;
+f) i richiedenti che iniziano la formazione dopo il quarantesimo anno d’età.
+3Nello stanziamento del prestito di studio sono presi in considerazione la situazione economica
 personale e della famiglia, le spese da sostenere ed il credito annuo disponibile.
-5Il prestito di studio sommato con l’assegno di studio o altra entrata certa non può superare il
-fabbisogno accertato durante la formazione determinato dagli elementi di spesa di cui all’art. 10 e
-la tassa scolastica eccedente fr. 1’000.– meno l’eventuale importo a disposizione della famiglia per
-il finanziamento dell’istruzione dei figli.
-6Il prestito di studio è concesso per un massimo di tre anni oltre la durata minima prevista per
-l’intero ciclo di formazione, ritenuto che un determinato anno può essere ripetuto o comportare
-una formazione di pari grado una sola volta.
-7Il prestito di studio è concesso da un importo minimo di fr. 1’000.– annuali fino ad un massimo di
-fr. 50’000.– per l’assolvimento dell’intera formazione.
-8Previo rimborso totale del credito ottenuto, è possibile ottenere un ulteriore prestito di studio per
+4Il prestito di studio sommato con la borsa di studio o altra entrata certa non può superare i costi di
+formazione riconosciuti ai sensi della presente legge e la tassa scolastica eccedente l’importo
+massimo riconosciuto per studi all’estero meno l’eventuale importo a disposizione della famiglia
+per il finanziamento dell’istruzione dei figli. Il regolamento può prevedere eccezioni.
+Condizioni
+1Il prestito di studio è concesso per un massimo di tre anni oltre la durata minima
+Art. 17
+prevista per l’intero ciclo di formazione, ritenuto che un determinato anno può essere ripetuto o
+comportare una formazione di pari grado una sola volta.
+2Il prestito di studio è concesso da un importo minimo di fr. 1’000.– annuali fino ad un massimo di
+fr. 50’000.– per l’assolvimento dell’intera formazione. Di regola l’importo annuo non supera i fr.
+10’000.–.
+4
+
+431.100
+3Previo rimborso totale del credito ottenuto, è possibile ottenere un ulteriore prestito di studio per
+
 una nuova formazione.
-9Nel caso in cui un richiedente abbia beneficiato di una trasformazione di un prestito di studio in
-assegno di studio ai sensi dell’art. 25 cpv. 6, è esclusa la concessione di un ulteriore prestito di
+4Nel caso in cui un richiedente abbia beneficiato di una trasformazione di un prestito di studio in
+borsa di studio ai sensi della presente legge, è esclusa la concessione di un ulteriore prestito di
 studio.
+5Il prestito di studio è subordinato all’impegno di restituzione da parte del richiedente, approvato
+dai genitori se il richiedente è minorenne e dal coniuge, partner registrato o partner convivente
+negli altri casi, senza che ciò costituisca per loro un impegno solidale.
 Restituzione
-1A contare dalla conclusione o dall’interruzione degli studi, di regola entro un anno e
-Art. 25
+1A contare dalla conclusione o dall’interruzione degli studi, di regola entro un anno,
+Art. 18
 sentito il beneficiario, sono definiti con decisione formale l’importo da restituire ed i termini di
 restituzione.
-2A contare dal 1° gennaio dell’anno successivo la conclusione o l’interruzione degli studi ed entro
-sette anni, prorogabili fino a dieci per motivi giustificati, deve concludersi la restituzione.
-3A contare dal 1° gennaio dell’anno successivo la conclusione o l’interruzione degli studi:
+2A contare dal 1° gennaio dell’anno successivo alla conclusione o all’interruzione degli studi ed
+entro sette anni, prorogabili fino a dieci per motivi giustificati, la restituzione deve concludersi.
+3A contare dal 1° gennaio dell’anno successivo alla conclusione o all’interruzione degli studi:
 a) i primi due anni sono esenti da interesse;
-b) dal terzo anno viene conteggiato un interesse sull’importo ancora scoperto al tasso preteso
-dalla Banca dello Stato per le vecchie ipoteche di primo rango.
+b) dal terzo anno viene conteggiato un interesse sull’importo ancora scoperto al tasso variabile
+preteso dalla Banca dello Stato per le ipoteche di primo rango.
 4Un periodo di tre anni consecutivi fuori corso viene considerato al pari di un’interruzione degli
 studi.
 5Il reddito percepito durante la formazione può comportare l’inizio del rimborso del prestito di
 studio.
-6Nel caso di oggettive difficoltà economiche il prestito di studio può essere trasformato in assegno
-di studio. La richiesta di trasformazione deve essere presentata al più tardi entro il termine di
+6Nel caso di oggettive difficoltà economiche, il prestito di studio può essere trasformato in borsa di
+studio. La richiesta di trasformazione deve essere presentata al più tardi entro il termine di
 rimborso originariamente definito.
-Capitolo decimo
-Aiuto allo studio
-Condizioni
-1L’aiuto allo studio è concesso alla famiglia per consentire la frequenza scolastica dei
+Capitolo quarto
+Sostegni della formazione professionale
+Sezione 1
+In generale
+Limite d’età
+1I sostegni della formazione professionale possono essere concessi a richiedenti che,
+Art. 19
+nel corso dell’anno civile d’inizio della formazione per la quale è richiesto il sostegno, non hanno
+ancora compiuto o non compiono il quarantesimo anno d’età.
+2Fanno eccezione i richiedenti che non hanno ancora compiuto 50 anni e che possono dimostrare
+di non aver potuto iniziare prima la formazione per ragioni familiari o per motivi giustificati.
+Sezione 2
+Assegno di tirocinio
+Principi
+1L’assegno di tirocinio è concesso annualmente ai richiedenti che seguono un tirocinio
+Art. 20
+nel Cantone Ticino.
+2Eccezionalmente può essere concesso, in giustificate circostanze, per un tirocinio fuori Cantone.
+Condizioni particolari
+1L’assegno di tirocinio viene concesso secondo i parametri ed i criteri previsti al
+Art. 21
+capitolo secondo.
+2Il salario netto del richiedente che eccede fr. 6’000.– annui viene computato quale suo contributo
+ai costi dello studio.
+Sezione 3
+Assegno di riqualificazione professionale
+Principi
+
+5
+
+431.100
+1L’assegno di riqualificazione è concesso annualmente ai richiedenti che hanno
+Art. 22
+maturato almeno due anni di esperienza lavorativa prima dell’inizio della nuova formazione.
+2Quattro anni d’attività professionale possono essere considerati al pari di un primo attestato
+federale di capacità.
+
+Condizioni particolari
+1L’assegno di riqualificazione può essere concesso sino alla copertura dei costi
+Art. 23
+generali e dei costi della formazione, calcolati secondo i seguenti criteri in deroga a quanto
+disposto dal capitolo secondo:
+a) minimo vitale, secondo modalità definite dal regolamento;
+b) spesa per l’alloggio, secondo modalità definite dal regolamento;
+c) assicurazione malattia obbligatoria, al netto delle riduzioni di premio;
+d) spese per l’esercizio professionale dell’eventuale coniuge, partner registrato o partner
+convivente, secondo modalità definite dal regolamento;
+e) contributi di mantenimento e spese per l’istruzione dei figli;
+f) spese di formazione del richiedente;
+g) salario netto dell’eventuale coniuge, partner registrato o partner convivente;
+h) salario netto del richiedente;
+i)
+eventuali alimenti percepiti;
+l)
+altre entrate percepite.
+2Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
+convivente, si tiene conto in misura analoga a quanto previsto nel capitolo secondo.
+Capitolo quinto
+Altri aiuti particolari
+Sezione 1
+Aiuto sociale speciale
+Principi
+1L’aiuto sociale speciale è concesso annualmente alla famiglia per consentire la
+Art. 24
+frequenza scolastica dei propri figli nelle scuole dell’obbligo private parificate nel Cantone in
+seguito a comprovate necessità di ordine sociale.
+2Una speciale commissione esamina e preavvisa le richieste al Dipartimento competente, cui
+spetta la decisione.
+Condizioni particolari
+1L’aiuto sociale speciale viene concesso secondo i parametri ed i criteri previsti al
+Art. 25
+capitolo secondo.
+2L’aiuto sociale speciale non è concesso nei casi in cui la famiglia beneficia di prestazioni
+analoghe previste dalla legge sul sostegno alle attività delle famiglie e di protezione dei minorenni
+del 15 settembre 2003 o dall’assicurazione invalidità.
+Sezione 2
+Assegno per sportivi d’élite o talenti artistici
+Principi
+1L’assegno per sportivi d’élite o talenti artistici può essere concesso annualmente per
 Art. 26
-propri figli nelle scuole elementari e nelle scuole medie private parificate nel Cantone in seguito a
-comprovate necessità di ordine sociale.
-2Una speciale commissione esamina e preavvisa le richieste alla Divisione della scuola, a cui
-spetta la decisione in materia di comprovate necessità di ordine sociale.
-3L’aiuto allo studio viene concesso secondo i parametri ed i criteri previsti nel capitolo II.
-4L’aiuto allo studio non è concesso nei casi in cui la famiglia beneficia di prestazioni analoghe
-previste dalla legge sul sostegno alle attività delle famiglie e di protezione dei minorenni (legge per
-le famiglie) del 15 settembre 2003 o dall’assicurazione invalidità.
-Capitolo undicesimo
-Procedura
-Organi
-1All’Ufficio delle borse di studio e dei sussidi (di seguito Ufficio) competono le decisioni
+studi fuori Cantone in presenza di comprovate necessità sportive o artistiche che non possono
+essere soddisfatte con la frequenza in Ticino e, per gli sportivi d’élite, di un’attestazione rilasciata
+dalle federazioni sportive sullo statuto di sportivo d’élite.
+2Il Dipartimento competente definisce tramite direttive la qualifica di sportivo d’élite e di talento
+artistico e accerta la necessità di uno studio fuori Cantone.
+Condizioni particolari
+1L’assegno per sportivi d’élite o talenti artistici viene concesso secondo i parametri ed i
 Art. 27
-in materia di concessione, trasformazione e restituzione di borse di studio.
+criteri previsti al capitolo secondo.
+2Il salario netto del richiedente che eccede fr. 6’000.– annui viene computato quale suo contributo
+ai costi dello studio.
 
-2Una commissione consultiva nominata dal Dipartimento dell’educazione, della cultura e dello
+6
 
-sport assiste l’Ufficio nell’esame di casi particolari ed esercita il controllo generale sulle finalità e
-sull’efficacia delle borse di studio.
-3L’Ufficio, gli istituti e gli organi scolastici cantonali collaborano per informare i possibili richiedenti
-e le loro famiglie.
-Domanda
-7
-1La domanda di borsa di studio è presentata, mediante l’apposito formulario, dal
+431.100
+
+Sezione 3
+Aiuto al perfezionamento professionale
+Principi
+1L’aiuto al perfezionamento professionale può essere concesso per una qualifica
 Art. 28
-richiedente e dev’essere sottoscritta anche dai suoi genitori, dall’eventuale coniuge, partner
-registrato o partner convivente e altro rappresentante legale. Se il richiedente è minorenne la
-domanda è presentata, in sua vece, dai suoi genitori o da chi detiene l’autorità parentale oppure,
-in caso di tutela, dal tutore.
-2La domanda deve essere presentata prima dell’inizio della formazione per la quale è richiesto il
-contributo. Se la domanda è presentata a formazione iniziata, il contributo sarà calcolato pro rata
-temporis dal primo giorno del mese in cui è presentata. Le domande presentate dopo la
-conclusione della formazione non vengono prese in considerazione.
-3Per le formazioni nel Cantone che iniziano nel mese di agosto il termine è prorogato sino al 30
-settembre dell’anno scolastico in corso.
-Allegati, autorizzazioni e
-8
-accertamenti
-9
-1Alla domanda devono essere allegati l’ultima tassazione fiscale del richiedente, di
+supplementare volta a rinnovare, approfondire e ampliare le qualifiche professionali e di regola si
+conclude con l’ottenimento di un certificato d’esame.
+2L’aiuto è concesso una volta per l’intero programma di formazione e versato in una o più rate,
+secondo la durata.
+3L’aiuto è concesso, di regola, anno per anno. Nel caso in cui la formazione si estende su più anni
+la decisione è resa in forma provvisoria, secondo modalità definite dal regolamento.
+Condizioni particolari
+1L’importo massimo dell’aiuto corrisponde alla sola tassa del corso, ma non supera in
 Art. 29
+ogni caso fr. 16’000.–.
+2Nel calcolo si considera il fabbisogno effettivo durante la formazione secondo il minimo vitale
+definito dal regolamento, tenendo conto delle entrate dell’economia domestica.
+3Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
+convivente, si tiene conto in misura analoga a quanto previsto nel capitolo secondo.
+Sezione 4
+Aiuto al perfezionamento linguistico
+Principi
+1Il soggiorno linguistico, di regola per l’apprendimento della lingua inglese, francese o
+Art. 30
+tedesca, può essere finanziato con la concessione di un prestito al richiedente che è in possesso
+di un diploma riconosciuto dalla Confederazione o dai Cantoni che abilita all’esercizio di una
+professione se:
+a) è svolto all’estero;
+b) è di almeno 12 settimane e al massimo 36 settimane;
+c) è di tipo intensivo, con almeno 25 lezioni settimanali di 45-50 minuti oppure 20 lezioni
+settimanali di 60 minuti;
+d) a fine soggiorno il richiedente presenta l’attestato di partecipazione e il certificato d’esame
+conseguito;
+e) non è finanziato da altri enti (datore di lavoro, associazioni professionali, enti pubblici o privati
+ecc.).
+2In deroga al cpv. 1, per gli studenti in formazione può essere concesso un prestito per il
+soggiorno linguistico della durata di almeno 4 settimane (3 settimane per chi segue una scuola
+professionale a tempo parziale) effettuato durante le vacanze estive previste dal calendario
+scolastico o nella pausa infrasemestrale di studi universitari o universitari professionali.
+3In deroga al cpv. 1, i richiedenti che hanno concluso la scuola media, in attesa d’iniziare gli studi
+postobbligatori possono seguire soggiorni linguistici in Svizzera tedesca o romanda per la lingua
+tedesca e francese. Per soggiorni linguistici da 3 a 11 settimane il richiedente deve presentare
+unicamente l’attestato di partecipazione, mentre a partire dalle 12 settimane dovrà documentare
+anche il certificato d’esame conseguito.
+4È inoltre possibile richiedere un prestito per l’assolvimento di uno stage professionale all’estero
+se è concomitante o segue la frequenza di un soggiorno linguistico. La durata del soggiorno
+linguistico deve essere di almeno 12 settimane e la durata totale (stage + soggiorno) non deve
+superare le 48 settimane. A fine periodo il richiedente deve documentare l’attestato di
+partecipazione al soggiorno, allo stage ed il certificato d’esame conseguito.
+5La mancata trasmissione della documentazione richiesta comporta la restituzione immediata del
+prestito.
+Limite d’età
+Art. 31
+L’aiuto al perfezionamento linguistico può essere concesso a richiedenti che nel corso
+dell’anno civile d’inizio della formazione non hanno ancora compiuto o non compiano il
+cinquantesimo anno d’età.
+Condizioni particolari
+7
+
+431.100
+1L’importo massimo del prestito corrisponde alla sola tassa del corso, conteggiata
+Art. 32
+quale unico costo nel calcolo, considerando tuttavia il limite della spesa media previsto per un
+corso equivalente.
+2Della possibilità di contributo dei genitori, del coniuge, del partner registrato o del partner
+convivente, si tiene conto in misura analoga a quanto previsto al capitolo secondo.
+3Il prestito è concesso in ragione di un importo minimo di fr. 1’000.– fino ad un massimo di fr.
+15’000.– per l’assolvimento di uno o più corsi linguistici.
+4Il prestito concesso a un richiedente minorenne deve essere approvato dai genitori e comporta
+per essi un impegno solidale di restituzione.
+
+Capitolo sesto
+Procedura
+Dipartimento competente
+1Le decisioni in materia di concessione, revoca, trasformazione e restituzione di aiuti
+Art. 33
+allo studio, abbandono di crediti, accertamento e modalità di rimborso, competono al Dipartimento
+designato dal Consiglio di Stato.
+2Una commissione consultiva nominata dal Dipartimento assiste le istanze competenti nell’esame
+di casi particolari ed esercita il controllo generale sulle finalità e sull’efficacia degli aiuti allo studio.
+3Le unità amministrative cantonali competenti, gli istituti e gli organi scolastici collaborano per
+informare i possibili richiedenti e le loro famiglie.
+Richiesta
+1La richiesta di aiuto allo studio è presentata mediante un formulario secondo modalità
+Art. 34
+definite dal regolamento.
+2La richiesta deve essere presentata prima dell’inizio della formazione per la quale è richiesto
+l’aiuto.
+3Se la richiesta è presentata a formazione iniziata, l’aiuto sarà calcolato pro rata temporis dal
+primo giorno del mese in cui è presentata. Le richieste presentate dopo la conclusione della
+formazione non vengono prese in considerazione.
+4Per le formazioni nel Cantone che iniziano nel mese di agosto il termine è prorogato al 30
+settembre dell’anno scolastico in corso.
+Accertamenti
+1Alla richiesta devono essere allegate l’ultima tassazione fiscale del richiedente, di
+Art. 35
 entrambi i genitori, dell’eventuale coniuge, partner registrato o partner convivente.
-2Firmando il formulario di richiesta di borsa di studio, il richiedente, i suoi genitori, l’eventuale
-coniuge, partner registrato o partner convivente e altro rappresentante legale autorizzano l’Ufficio
-ad assumere le informazioni necessarie presso l’autorità tributaria o altro ufficio cantonale o
-comunale e l’istituto scolastico frequentato.
-3Nel caso in cui il formulario di richiesta sia incompleto di documentazione o di autorizzazione, la
-pratica rimane sospesa. L’Ufficio assegna al richiedente un ultimo termine di 30 giorni per
-trasmettere quanto richiesto. Se, scaduto questo termine, la documentazione e le autorizzazioni
-chieste sono ancora insufficienti, la domanda viene respinta, riservato il capoverso 4.
+2Firmando il formulario di richiesta di aiuto allo studio, il richiedente, i suoi genitori, l’eventuale
+coniuge, partner registrato o partner convivente o altro rappresentante legale autorizzano l’autorità
+competente ad assumere le informazioni necessarie presso l’autorità tributaria o altro ufficio
+cantonale o comunale e presso l’istituto scolastico frequentato.
+3Nel caso in cui il formulario di richiesta sia incompleto di documentazione o di autorizzazione,
+l’autorità competente assegna al richiedente un termine di 30 giorni per trasmettere quanto
+richiesto. Se, scaduto questo termine, la documentazione e le autorizzazioni chieste sono ancora
+insufficienti, la richiesta viene respinta, salvo per quanto disposto dal cpv. 4.
 4Ove il richiedente fosse oggettivamente impossibilitato a produrre tutta la documentazione e le
 autorizzazioni chieste, l’Ufficio può chiedere le informazioni mancanti all’autorità tributaria. Qualora
 ciò fosse inattuabile o la richiesta risultasse infruttuosa, a titolo eccezionale la decisione può
-10
 essere presa sulla base dei soli dati disponibili.
-5Il richiedente di borsa di studio ha l’obbligo di comunicare all’Ufficio ogni cambiamento negli studi
-o nella condizione economica.
-Elaborazione dei dati fiscali
-1La protezione dei dati è assicurata da appropriate misure tecniche e organizzative
-Art. 30
-definite in una specifica convenzione d’accesso ai dati fiscali.
-2Allo scopo di garantire l’elaborazione razionale dei dati fiscali, l’Ufficio riceverà, singolarmente
-mediante liste o su supporti elettronici, i dati necessari all’esecuzione dei propri compiti. Tali dati
-possono essere resi accessibili anche mediante una procedura di richiamo.
-3Non è previsto, di regola, un accesso diretto ai dati fiscali, che sono forniti tramite un’interfaccia
-realizzata dal Centro sistemi informativi secondo le specifiche della Divisione delle contribuzioni.
-4Tutte le operazioni di consultazione di dati fiscali ed i nominativi di chi le effettua sono registrati
-dal sistema informatico.
-5Per il resto è applicabile la legge sulla protezione dei dati personali del 9 marzo 1987.
-Diritto applicabile
-1Le decisioni di borsa di studio sono fondate sul diritto in vigore al momento della
-Art. 31
-decisione.
-2A titolo sussidiario sono applicabili le disposizioni del capitolo terzo della legge sui sussidi
-cantonali del 22 giugno 1994.
+5Il richiedente ha l’obbligo di comunicare all’autorità competente ogni cambiamento negli studi o
+nella condizione economica.
+Assistenza amministrativa e procedura di richiamo
+Art. 36
+Le autorità del Cantone e dei Comuni, anche se vincolate dal segreto d’ufficio,
+comunicano, su richiesta scritta e motivata, o rendono accessibili mediante una procedura di
+richiamo, le informazioni necessarie per l’esame delle richieste inerenti agli aiuti di studio
+all’autorità competente per l’esecuzione della presente legge. Il Consiglio di Stato ne disciplina i
+particolari.
+Elaborazione dei dati
 
-7
-
-Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
-Nota marginale modificata dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
-9
-Art. modificato dal R 26.9.2012; in vigore dal 28.9.2012 - BU 2012, 462.
-10
-Cpv. modificato dal R 18.6.2013; in vigore dal 21.6.2013 - BU 2013, 282.
 8
 
+431.100
+1La protezione dei dati è assicurata da appropriate misure tecniche e organizzative
+Art. 37
+definite in una specifica convenzione d’accesso ai dati fiscali.
+2È riservata la legge sulla protezione dei dati personali del 9 marzo 1987.
+
+Diritto applicabile
+1Le decisioni inerenti agli aiuti allo studio sono fondate sul diritto in vigore al momento
+Art. 38
+della decisione.
+2A titolo sussidiario sono applicabili le disposizioni della legge sui sussidi cantonali del 22 giugno
+1994.
 Rimedi di diritto
-1Contro le decisioni dell’Ufficio è dato reclamo con lettera semplice direttamente
-Art. 32
-all’Ufficio, riservate le leggi speciali.
-2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato, riservate le leggi speciali.
-3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo,
-riservate le leggi speciali.
+1Contro la decisione in prima istanza è dato reclamo all’autorità che l’ha emanata entro
+Art. 39
+un termine di 15 giorni.
+2Contro le decisioni su reclamo è dato ricorso al Consiglio di Stato.
+3Contro le decisioni del Consiglio di Stato è dato ricorso al Tribunale cantonale amministrativo.
+4Ai ricorsi è applicabile la legge sulla procedura amministrativa del 24 settembre 2013.
 Riesame
-Art. 33
-Una decisione anteriore, cresciuta in giudicato, è sottoposta a riesame qualora il
+Art. 40
+Una decisione anteriore cresciuta in giudicato è sottoposta a riesame qualora il
 richiedente sia venuto a conoscenza di fatti nuovi rilevanti che non potevano essere prodotti in
 precedenza.
-Capitolo dodicesimo
-Disposizioni transitorie e finali
-Norma transitoria
-1Il richiedente che ha già ricevuto un assegno di studio per una formazione in corso per
-Art. 34
-l’anno 2011/2012 può ottenere dei prestiti speciali di transizione qualora l’assegno calcolato
-secondo il presente regolamento sia inferiore a quello ottenuto per l’anno scolastico 2011/2012.
-2Il prestito speciale di transizione è pari alla differenza tra l’assegno ottenuto per l’anno 2011/2012
-e l’assegno annuale ottenuto secondo il presente regolamento, ritenuta una differenza di almeno
-fr. 2’000.–.
-3Il prestito speciale di transizione può essere richiesto la prima volta per l’anno scolastico
-2012/2013 e per l’ultima volta per l’anno scolastico 2015/2016; in ogni caso fino al termine del
-ciclo di studio iniziato prima dell’entrata in vigore del presente regolamento.
-4L'importo totale del prestito speciale di transizione cumulato al prestito di cui all’art. 24 non potrà
-superare il massimo di fr. 50’000.– (art. 24 cpv. 7).
-Abrogazione
-Art. 35
-
-Il regolamento delle borse di studio dell’8 marzo 1995 è abrogato.
-
+Capitolo settimo
+Disposizioni finali
+Disposizioni esecutive
+Art. 41
+Il Consiglio di Stato emana tramite regolamento le disposizioni di applicazione della
+presente legge.
+Disposizioni transitorie
+Art. 42
+Le richieste presentate dopo l’entrata in vigore della presente legge e del suo
+regolamento di applicazione sono rette dal nuovo diritto.
 Entrata in vigore
-Art. 36
-Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-esecutivi ed entra in vigore il 1° maggio 2012, con effetto per l’anno scolastico 2012/2013.
+1Trascorsi i termini per l’esercizio del diritto di referendum la presente legge è
+Art. 43
+pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+2Il Consiglio di Stato ne fissa l’entrata in vigore.1
 
-Pubblicato nel BU 2012, 158.
+Pubblicata nel BU 2015, 184.
+
+1
+
+Entrata in vigore: 1° giugno 2015 - BU 2015, 184.
+9
