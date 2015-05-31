@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.1"
 title: "Einführungsverordnung zum eidgenössischen Strassenverkehrsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/711.1/versions/1112/show_as_json"
+version: "2015-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/711.1/versions/1939/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14232"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsverordnung<br>zum eidgenössischen Strassenverkehrsgesetz\*
 
-vom 20.11.1979 (Stand 01.01.2013)
+vom 20.11.1979 (Stand 01.06.2015)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -111,15 +111,9 @@ als Verordnung:[^2]
   -  im Rahmen einer Übertragung oder Neustrukturierung des Unternehmens nach den Bestimmungen des eidgenössischen Fusionsgesetzes;[^8]
 - b) einem beliebigen Halter, wenn es wenigstens fünfstellig ist.
 
-###### Art. 9\* Prüfung der Motorfahrräder
+###### Art. 9\* …
 
-<sup>1</sup> Motorfahrräder werden jährlich auf ihre Betriebssicherheit geprüft.
-
-<sup>2</sup> Zu kontrollieren sind insbesondere Lenkung, Bremsen und Beleuchtung.
-
-<sup>3</sup> Die Prüfung kann privaten Fachleuten übertragen werden.
-
-###### Art. 10\* Zulassung der Motorfahrräder[^9]
+###### Art. 10\* Zulassung der Motorfahrräder[^9]\*
 
 <sup>1</sup> …
 
@@ -335,7 +329,9 @@ nGS 14–93
 | Art. 8<sup>bis</sup> | eingefügt | 44–22 | 02.12.2008 | *keine Angabe* |
 | Art. 8<sup>ter</sup> | eingefügt | 44–22 | 02.12.2008 | *keine Angabe* |
 | Art. 9 | geändert | 18–111 | 29.11.1983 | *keine Angabe* |
+| Art. 9 | aufgehoben | 2015-070 | 11.08.2015 | 01.06.2015 |
 | Art. 10 | geändert | 47–140 | 11.09.2012 | 01.01.2013 |
+| Art. 10 | Artikeltitel geändert | 2015-070 | 11.08.2015 | 01.06.2015 |
 | Art. 10<sup>bis</sup> | geändert | 47–140 | 11.09.2012 | 01.01.2013 |
 | Art. 14 | aufgehoben | 42–131 | 09.10.2007 | *keine Angabe* |
 | Art. 15 | geändert | 42–101 | 10.10.2006 | *keine Angabe* |
@@ -391,6 +387,8 @@ nGS 14–93
 | 11.09.2012 | 01.01.2013 | Art. 10<sup>bis</sup> | geändert | 47–140 |
 | 11.09.2012 | 01.01.2013 | Art. 26 | geändert | 47–140 |
 | 11.09.2012 | 01.01.2013 | Art. 32 | geändert | 47–140 |
+| 11.08.2015 | 01.06.2015 | Art. 9 | aufgehoben | 2015-070 |
+| 11.08.2015 | 01.06.2015 | Art. 10 | Artikeltitel geändert | 2015-070 |
 
 [^1]: SR 741.01.
 [^2]: nGS 14–93; nGS 22–63; nGS 28–78. In Vollzug ab 1. Januar 1980.
@@ -400,7 +398,7 @@ nGS 14–93
 [^6]: Art. 40 f. der eidgV über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976, SR 741.51.
 [^7]: Vgl. Art. 104 Abs. 5 des eidg Strassenverkehrsgesetzes vom 19. Dezember 1958, SR 741.01.
 [^8]: SR 221.301.
-[^9]: Art. 34 ff. der eidg Verkehrsversicherungsverordnung vom 20. November 1959, SR 741.31; Art. 90 ff. der eidgV über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976, SR 741.51.
+[^9]: Art. 34 ff. der eidg Verkehrsversicherungsverordnung vom 20. November 1959, SR 741.31; Art. 90 ff. der eidg V über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976, SR 741.51.
 [^10]: Vgl. Art. 20 ff. SVAG, sGS 711.70.
 [^11]: Art. 78 ff. der eidg Verkehrsregelnverordnung vom 13. November 1962, SR 741.11.
 [^12]: Vgl. Art. 20 Abs. 1 der eidg Verkehrsregelnverordnung vom 13. November 1962, SR 741.11.
