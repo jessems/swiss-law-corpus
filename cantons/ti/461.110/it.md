@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "461.110"
 title: "Regolamento della legge sullo sport e l’attività fisica"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/131367/it"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/131369/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23369"
 format: "pdf"
 ---
@@ -94,9 +94,11 @@ Art. 9
 Il Dipartimento:
 a) definisce unitamente al Fondo Sport-toto il sostegno finanziario per la partecipazione di atleti
 ticinesi a campionati europei e mondiali, giochi olimpici e paraolimpici;
-b) rimborsa la tassa di scolarizzazione agli sportivi ticinesi per la frequenza di scuole che offrono
-formazioni specifiche agli allievi superdotati secondo l’accordo intercantonale sulle scuole che
-offrono delle formazioni specifiche per allievi superdotati del 20 febbraio 2003;
+b) decide dell’autorizzazione alla frequenza da parte degli sportivi d’élite ticinesi delle scuole che
+offrono formazioni specifiche agli allievi superdotati con rimborso della tassa di
+scolarizzazione, secondo l’accordo intercantonale sulle scuole che offrono delle formazioni
+2
+specifiche per allievi superdotati del 20 febbraio 2003;
 c) organizza programmi finalizzati a rendere compatibile la scolarizzazione di talenti con l’attività
 sportiva mediante misure come le deroghe all’orario scolastico, gli esoneri da lezioni,
 l’assenza controllata, le convenzioni fra scuole e federazioni sportive, i percorsi scolastici
@@ -108,7 +110,7 @@ Autorità competente per l’autorizzazione
 1Le autorizzazioni previste dalla legge federale concernente l’attività di guida alpina e
 Art. 10
 l’offerta di altre attività a rischio del 17 dicembre 2010 e dalle relative disposizioni esecutive sono
-2
+3
 rilasciate, sospese e/o revocate dall’Ufficio dello sport.
 2Le tasse sono quelle massime previste dalle norme federali.
 3I controlli sulle attività sottoposte ad autorizzazione sono di competenza della Polizia cantonale.
@@ -122,18 +124,21 @@ del fiume a valle dell’impianto quando sono previsti spurghi. Il divieto deve 
 tempo in cui vi è pericolo.
 3L’avviso di divieto di cui al cpv. 2 è preliminarmente comunicato all’Ufficio dello sport, deve
 essere preceduto da adeguate pubblicazioni tramite i media e accompagnato da adeguate
-3
+4
 affissioni in loco.
-Capitolo ottavo
-Disposizioni finali
+
 1
 
 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
-Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
+Lett. modificata dal R 15.4.2015; in vigore dal 1.6.2015 - BU 2015, 199.
 3
+Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
+4
 Cpv. modificato dal R 14.10.2014; in vigore dal 1.1.2015 - BU 2014, 473.
 2
 
+Capitolo ottavo
+Disposizioni finali
 Abrogazione
 Art. 12
 Il regolamento sulle limitazioni di accesso alle zone a valle di impianti idroelettrici per
