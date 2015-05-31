@@ -4,8 +4,8 @@ sr: "814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/748_748_748"
 title: "Verordnung vom 27. Februar 1991 über den Schutz vor Störfällen (Störfallverordnung, StFV)"
 lang: "en"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20130401/en/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20130401-en-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/748_748_748/20150601/en/pdf-a/fedlex-data-admin-ch-eli-cc-1991-748_748_748-20150601-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance
 on Protection against Major Accidents
 (Major Accidents Ordinance, MAO)
-of 27 February 1991 (Status as of 1 April 2013)
-
-Please note: this translation does not yet include the amendments of 1.6.2015
+of 27 February 1991 (Status as of 1 June 2015)
 
 The Swiss Federal Council,
 on the basis of Article 10 paragraph 4 and Article 39 paragraph 1 of the Federal Act
@@ -26,7 +24,7 @@ of 7 October 19831 on the Protection of the Environment (EPA)
 and Article 47 paragraph 1 of the Waters Protection Act of 24 January 19912,3
 ordains:
 
-Section 1:
+Section 1
 
 General Provisions
 
@@ -41,10 +39,14 @@ serious harm or damage resulting from major accidents.
 
 a.4 establishments where the threshold quantities for substances, preparations or
 special wastes specified in Annex 1.1 are exceeded;
-b.5 establishments where an activity involving genetically modified or pathogenic microorganisms is carried out which is to be assigned to Class 3 or
-Class 4 in accordance with the Containment Ordinance of 9 May 20126.
-c.7 railway installations where dangerous goods are transported or transhipped
-in accordance with the Ordinance of 3 December 19968 on the Carriage of
+b. 5 establishments where an activity involving genetically modified or pathogenic organisms or alien microorganisms subject to compulsory containment
+is carried out which is to be assigned to Class 3 or Class 4 in accordance
+with the Containment Ordinance of 9 May 20126;
+c.7 railway installations in accordance with Annex 1.2a;
+d.
+
+transit roads, as defined in the Ordinance of 6 June 19838 on Transit Roads,
+where dangerous goods are transported or transhipped in accordance with
 
 AS 1991 748
 1
@@ -52,63 +54,66 @@ SR 814.01
 2
 SR 814.20
 3
-Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
+Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
 4
-Amended by No II 8 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
+Amended by No II 8 of the O of 18 May 2005 on the Repeal and Amendment of Ordinnances in connection with the Commencement of the Chemicals Act, in force since
 1 Aug. 2005 (AS 2005 2695).
 5
-Amended by Annex 5 No 7 of the Containment Ordinance of 9 May 2012, in force since
-1 June 2012 (AS 2012 2777).
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 6
 SR 814.912
+7
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+8
+[AS 1983 678. SR 741.272 Art. 7]. Now: Transit Roads O of 18 Dec. 1991 (SR 741.272).
 
 1
 
 814.012
 
-Protection of the Ecological Balance
+Protecting the Ecological Balance
 
-Dangerous Goods by Rail and Cableway (RSD) or the relevant international
-agreements;
-d.
-
-transit roads, as defined in the Ordinance of 6 June 19839 on Transit Roads,
-where dangerous goods are transported or transhipped in accordance with
-the Ordinance of 17 April 198510 on the Carriage of Dangerous Goods by
+the Ordinance of 17 April 19859 on the Carriage of Dangerous Goods by
 Road (SDR) or the relevant international agreements;
-
 e.
 
-the Rhine, where dangerous goods are transported or transhipped in accordance with the Ordinance of 29 April 197011 on the Carriage of Dangerous
+the Rhine, where dangerous goods are transported or transhipped in accordance with the Ordinance of 29 April 197010 on the Carriage of Dangerous
 Goods on the Rhine (ADNR);
 
-f.12 pipeline installations as defined in the Pipelines Ordinance of 2 February
-200013 which meet the criteria specified in Annex 1.3.
+f.11 pipeline installations as defined in the Pipelines Ordinance of 2 February
+200012 which meet the criteria specified in Annex 1.3.
+2bis The enforcement authority may exempt establishments under paragraph 2 letter b
+from the scope of this Ordinance that
+
+a.
+
+only carry out Class 3 activities with organisms in accordance with Annex
+1.4 which, due to their properties, cannot spread uncontrollably among the
+public and in the environment; and
+
+b.
+
+due to their hazard potential, cannot seriously harm the public or the environment.13
+
 3 In individual cases, the enforcement authority may make the following establish-
 
 ments, transport routes or pipeline installations subject to this Ordinance if, on
 account of their hazard potential, they could cause serious harm to the public or
 damage to the environment:14
 a.15 establishments handling substances, preparations or special wastes;
-b.
-
-establishments where an activity involving genetically modified or pathogenic microorganisms is carried out which is to be assigned to Class 2 in accordance with the Containment Ordinance, in consultation with the Swiss
-Expert Committee for Biosafety;
-
+b.16 establishments where an activity involving genetically modified or pathogenic organisms or alien microorganisms subject to compulsory containment
+is carried out which is to be assigned to Class 2 in accordance with the Containment Ordinance, in consultation with the Swiss Expert Committee for
+Biosafety;
 c.
 
 transport routes outside establishments, where dangerous goods are transported or transhipped in accordance with paragraph 2;
 
-d.16 pipeline installations as defined in the Pipelines Ordinance of 2 February
-2000 which do not meet the criteria specified in Annex 1.3.17
-7
+d.17 pipeline installations as defined in the Pipelines Ordinance of 2 February
+2000 which do not meet the criteria specified in Annex 1.3.18
 
-8
 9
-10
 
+10
 11
 12
 13
@@ -117,32 +122,24 @@ d.16 pipeline installations as defined in the Pipelines Ordinance of 2 February
 
 16
 17
+18
 
 2
 
-Amended by No II 8 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
-1 Aug. 2005 (AS 2005 2695).
-[AS 1996 3436, 2008 5747 Annex No. 19 5995. AS 2012 6541 Annex 3 No. I]. See now:
-the Ordinance of 31 Oct. 2012 (SR 742.412).
-[AS 1983 678. SR 741.272 Art. 7]. Now: the Transit Roads Ordinance of 18 Dec. 1991
-(SR 741.272).
-[AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Annex 1 No II 11 4866,
-1997 422 No II, 1998 1796 Art. 1 No 18 and Art. 6, 1999 751 No II, 2002 419 1183.
-AS 2002 4212 Art. 29 para. 1]. Now: the Ordinance of 29 Nov. 2002 (SR 741.621).
-[AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Now: the Ordinance of
-29 Nov. 2001 (SR 747.224.141).
-Inserted by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
+[AS 1985 620, 1989 2482, 1994 3006, 1995 4425 Annex 1 No II 11 4866, 1997 422
+No II, 1998 1796 Art. 1 No 18 and Art. 6, 1999 751 No II, 2002 419 1183. AS 2002 4212
+Art. 29 para. 1]. Now: the O of 29 Nov. 2002 (SR 741.621).
+[AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Now: O of 29 Nov. 2001
+(SR 747.224.141).
+Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
 SR 746.11
-Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-Amended by No II 8 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
+Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Amended by No II 8 of the O of 18 May 2005 on the Repeal and Amendment of Ordinnances in connection with the Commencement of the Chemicals Act, in force since
 1 Aug. 2005 (AS 2005 2695).
-Inserted by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-Amended by Annex 5 No 2 of the Containment Ordinance of 25 Aug. 1999, in force since
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Amended by Annex 5 No 2 of the Containment O of 25 Aug. 1999, in force since
 1 Nov. 1999 (AS 1999 2783).
 
 Major Accidents Ordinance
@@ -152,13 +149,13 @@ Major Accidents Ordinance
 4 This Ordinance does not apply to installations and forms of transport which are
 
 subject to legislation on nuclear energy and radiological protection, insofar as the
-associated radiation could cause harm to the public or damage to the environment.18
+associated radiation could cause harm to the public or damage to the environment.19
 5 The provisions of Article 10 EPA are directly applicable to establishments or
 
 transport routes which, in the case of exceptional events, could cause serious harm to
 the public or damage to the environment not arising from substances, preparations,
 special wastes or dangerous goods, or from genetically modified or pathogenic
-microorganisms.19
+organisms or alien organisms subject to compulsory containment.20
 Art. 2
 
 Definitions
@@ -166,18 +163,12 @@ Definitions
 1 An establishment comprises installations as defined in Article 7 paragraph 7 EPA
 
 which have closely related operations and are in close proximity to each other (operating area).
-2 Railway installations are buildings and other fixed installations used directly for
-
-the transport or transhipment of dangerous goods. They include, in particular, tracks
-(open or in stations), private sidings outside an operating area and transhipment
-areas. They do not include, in particular, warehouses.
-3 The hazard potential is the sum of the impacts which could arise from the quanti-
-
-ties and properties of the substances, preparations, special wastes, microorganisms
-or dangerous goods in question.20
+2 …21
+3 The hazard potential is the sum of the effects which could arise from the quantities
+and properties of the substances, preparations, special wastes, organisms or dangerous goods in question. 22
 4 A major accident is an exceptional event occurring in an establishment, on a
 
-transport route or in a pipeline installation which has significant impacts:21
+transport route or in a pipeline installation which has significant effects:23
 a.
 
 outside the operating area;
@@ -186,64 +177,54 @@ b.
 
 on or near the transport route;
 
-c.22 near the pipeline installation.
+c.24 near the pipeline installation.
 5 The risk is determined by the extent of the possible harm to the public or damage
 to the environment resulting from major accidents and the likelihood of their occurrence.
 
-18
-19
-
-20
-
-21
-22
-
-Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-Amended by No II 8 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
-1 Aug. 2005 (AS 2005 2695).
-Amended by No II 8 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
-1 Aug. 2005 (AS 2005 2695).
-Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-Inserted by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-
-3
-
-814.012
-
-Protection of the Ecological Balance
-
-Section 2:
+Section 2
 
 Principles of Prevention
 
 Art. 3
 
-General safety measures
+Safety measures25
 
 1 The person responsible for an establishment, a transport route or a pipeline installa-
 
-tion shall take all appropriate measures to reduce risk that are available in accordance with the state of the art of safety technology, supplemented by personal experience, and which are economically viable. These shall include measures to reduce the
-hazard potential, to prevent major accidents and to limit the impacts thereof.23
+tion shall take all appropriate measures to reduce risk that are available in accordance with the state of the art of safety technology, supplemented by personal experi-
+
+19
+20
+21
+22
+23
+24
+25
+
+Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015
+(AS 2015 1337)
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+
+3
+
+814.012
+
+Protecting the Ecological Balance
+
+ence, and which are economically viable. These shall include measures to reduce the
+hazard potential, to prevent major accidents and to limit the effects thereof.26
 2 When measures are selected, account shall be taken of operational and local factors
 
 which could cause major accidents, as well as actions of unauthorised persons.
-3 When measures are adopted, account shall be taken in particular of the principles
+3 When measures are implemented, account shall be taken in particular of the princi-
 
-laid down in Annex 2.
-Art. 4
-
-Special safety measures for establishments
-
-If the person responsible is clearly required to produce a risk report given the nature
-of the establishment, its hazard potential and the surrounding area, or if the need for
-such an assessment has been determined in accordance with Article 6, the person
-responsible shall, in addition to the general safety measures, adopt the special safety
-measures laid down in Annex 3
+ples laid down in Annex 2, and in particular the measures in accordance with Annexes 2.2–2.5.27
+Art. 428
 Art. 5
 
 Summary report
@@ -256,20 +237,11 @@ a.
 a concise description of the establishment, together with a general plan and
 information on the surrounding area;
 
-b.24 a list of the maximum quantities of the substances, preparations or special
+b.29 a list of the maximum quantities of the substances, preparations or special
 wastes present in the establishment which exceed the threshold quantities
 specified in Annex 1.1, together with the applicable threshold quantities;
-c.25 the risk assessment specified in Article 8 of the Containment Ordinance of
-9 May 201226;
-
-23
-24
-
-25
-26
-
-4
-
+c.30 the risk report specified in Article 8 of the Containment Ordinance of 9 May
+201231;
 d.
 
 documents drawn up in the preparation of any property and corporate liability insurance policies;
@@ -278,26 +250,24 @@ e.
 
 details of safety measures;
 
-Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-Amended by No II 8 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
-1 Aug. 2005 (AS 2005 2695).
-Amended by Annex 5 No 7 of the Containment Ordinance of 9 May 2012, in force since
-1 June 2012 (AS 2012 2777).
-SR 814.912
-
-Major Accidents Ordinance
-
 f.
-
-814.012
 
 an estimate of the extent of possible harm to the public or damage to the environment resulting from major accidents.
 
 2 The person responsible for a transport route shall submit a summary report to the
 
 enforcement authority. It shall include:
+
+26
+27
+28
+29
+
+30
+31
+
+4
+
 a.
 
 a concise description of the structural and technical design of the transport
@@ -310,8 +280,21 @@ data on the volume and structure of traffic on the transport route and accident 
 c.
 
 details of safety measures;
+Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015
+(AS 2015 1337)
+Amended by No II 8 of the O of 18 May 2005 on the Repeal and Amendment of Ordinnances in connection with the Commencement of the Chemicals Act, in force since
+1 Aug. 2005 (AS 2005 2695).
+Amended by Annex 5 No 7 of the Containment O of 9 May 2012, in force since 1 June
+2012 (AS 2012 2777).
+SR 814.912
+
+Major Accidents Ordinance
 
 d.
+
+814.012
 
 an estimate of the likelihood of a major accident causing serious harm to the
 public or damage to the environment.
@@ -336,22 +319,22 @@ details of safety measures;
 d.
 
 an estimate of the likelihood of a major accident causing serious harm to the
-public or damage to the environment.27
+public or damage to the environment.32
 
-4 The person responsible shall update the summary report if substantial changes have
-occurred or relevant new knowledge becomes available.28
+4 …33
+5 The enforcement authority shall exempt the person responsible for a through road
 
+from the duty to submit a summary report if, based on the information available, it is
+able, without a summary report, to assess as valid the assumption that the likelihood
+of major accidents causing serious harm is sufficiently low.34
 Art. 6
 
-Evaluation of the summary report, risk report
+Assessment of the summary report, risk report
 
 1 The enforcement authority shall verify that the summary report is complete and
 
 correct.
 2 In particular, it shall verify:
-
-27
-28
 
 a.
 
@@ -363,57 +346,64 @@ b.
 in the case of transport routes, whether the estimate of the likelihood of a
 major accident causing serious harm or damage (Art. 5 para. 2 let. d) is plausible.
 
-Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-Inserted by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-
-5
-
-814.012
-
-Protection of the Ecological Balance
-
-c.29 in the case of pipeline installations, whether the estimate of the likelihood of
+c.35 in the case of pipeline installations, whether the estimate of the likelihood of
 a major accident causing serious harm or damage (Art. 5 para. 3 let. d) is
 plausible.
-3 Following an on-site inspection, where appropriate, it shall evaluate the validity of
+3 Following an on-site inspection, where appropriate, it shall assess the validity of
 
 the assumption that:
 a.
 
+32
+33
+34
+35
+
 in the case of establishments, serious harm to the public or damage to the
 environment arising from major accidents is not to be expected;
 
+Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Inserted by No I of the O of 13 Feb. 2013 (AS 2013 749). Repealed by No I of the O of
+29 April 2015, with effect from 1 June 2015 (AS 2015 1337)
+Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+
+5
+
+814.012
 b.
+
+Protecting the Ecological Balance
 
 in the case of transport routes, the likelihood of occurrence of a major accident causing serious harm or damage is sufficiently low;
 
-c.30 in the case of pipeline installations, the likelihood of occurrence of a major
+c.36 in the case of pipeline installations, the likelihood of occurrence of a major
 accident causing serious harm or damage is sufficiently low.
-4 If this assumption is not admissible, it shall order the person responsible to prepare
+3bis The enforcement authority shall set out the results of its assessment in writing.37
+4 If the assumption in accordance with paragraph 3 is not valid, it shall order the
 
-a risk report in accordance with Annex 4.
+person responsible to prepare and submit to it a risk report in accordance with Annex 4.38
 Art. 7
 
-Evaluation of the risk report
+Assessment of the risk report
 
-1 The enforcement authority shall review the risk report and evaluate whether the
+1 The enforcement authority shall review the risk report and assess whether the risk
 
-risk is acceptable. It shall set out its evaluation in a regulatory review report.
+is acceptable. It shall set out its assessment in writing.39
 2 When evaluating the acceptability of the risk, it shall take account of local risk
 
 factors and pay particular attention to the fact that the likelihood of occurrence of a
 major accident must be all the lower:
-a.31 the more the need to protect the public or the environment against serious
+a.40 the more the need to protect the public or the environment against serious
 harm or damage arising from major accidents outweighs private and public
 interests in the operation of an establishment, a transport route or a pipeline
 installation;
 b.
 
+the greater the extent of the possible harm to the public or damage to the environment.
+
 Art. 8
 
-the greater the extent of the possible harm to the public or damage to the environment.
 Additional safety measures
 
 1 If the risk is unacceptable, the enforcement authority shall order such additional
@@ -423,100 +413,67 @@ measures as may be required. If necessary, these may include restrictions or pro
 
 forcement authority shall submit appropriate requests to the competent authority. If
 necessary, the Federal Council shall coordinate the adoption of measures.
+Art. 8a41
 
-29
-30
-31
+Change in circumstances
 
-6
+1 If the person responsible has prepared a summary report, but not a risk report and
 
-Inserted by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-Inserted by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
+if the circumstances change significantly thereafter or relevant new findings become
+available, they must amend the summary report and resubmit it to the enforcement
+authority.
 
-Major Accidents Ordinance
-
-Art. 9
-
-814.012
-
-Disclosure of results of regulatory review
-
-On request, the enforcement authority shall disclose the summary of the risk report
-according to Annex 4 and the regulatory review report, subject to legal requirements
-concerning secrecy.
-Art. 10
-
-Information on the transport of dangerous goods
-
-1 The person responsible for railway installations on which dangerous goods are
-
-transported in accordance with the RSD32 shall periodically compile and duly submit
-to the enforcement authority all the data on transport operations which is required to
-determine and evaluate the risk, such as the date of transport, the classification and
-volume of goods, and the place of departure and destination.33
-2 Any transport operator who transports dangerous goods in accordance with SDR34
-
-shall submit the following information to the enforcement authority of the canton
-where he is domiciled or has his place of business:
-a.
-
-his name and address;
-
-b.
-
-on request, all other data on transport operations which is required to determine and evaluate the risk, such as the date of transport, the classification
-and volume of goods, and the place of departure and destination.
-
-3 At the request of the Federal Office for the Environment (Federal Office)35, the
-Directorate of the Federal Military Administration shall ensure that the data specified in paragraph 2 is collected from the sections of the Federal Department of
-Defence, Civil Protection and Sport36 which transport dangerous goods in accordance with the SDR or with the Ordinance of 1 June 198337 on Military Road Traffic.
-4 Any transport operator who transports dangerous goods in accordance with the
-
-ADNR38 shall submit the following information to the enforcement authority:
-
-32
-33
-
-34
-35
 36
 37
 38
+39
+40
+41
 
-a.
+6
 
-his name and address;
+Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Amended by No I. of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 
-b.
-
-on request, all other data on transport operations which is required to determine and evaluate the risk, such as the date of transport, the classification
-and volume of goods, and the place of departure and destination.
-
-[AS 1996 3436, 2008 5747 Annex No. 19 5995. AS 2012 6541 Annex 3 No. I]. See now:
-the Ordinance of 31 Oct. 2012 (SR 742.412)
-Amended by No II 8 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
-1 Aug. 2005 (AS 2005 2695).
-SR 741.621
-The title of the administrative unit was modified in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512.1).
-Title in accordance with unpublished Federal Council Decree dated 19 Dec. 1997.
-[AS 1983 627, 1985 890, 1986 22, 1991 95, 1992 1737. AS 1994 2211 Art. 63 No 1] See
-now the Ordinance of 11 Feb. 2004 (SR 510.710).
-[AS 1971 1957, 1977 768, 1983 486, 1987 1454, 1990 1356]. Now: Ordinance of 29 Nov.
-2001 (SR 747.224.141).
-
-7
+Major Accidents Ordinance
 
 814.012
 
-Section 3:
+2 If the person responsible has prepared a risk report and the circumstances change
 
-Protection of the Ecological Balance
+significantly thereafter or relevant new findings become available, they must:
+a.
+
+amend the risk report and resubmit it to the enforcement authority;
+
+b.
+
+amend the summary report instead of the risk report and resubmit it to the
+enforcement authority if:
+1. serious harm to the public or to the environment from major accidents
+need no longer be expected,
+2. in the case of transport routes and pipeline installations, the probability
+of a major accident causing serious harm is sufficiently low.
+
+Art. 8b42
+
+Inspections
+
+1 In order to verify if the person responsible is fulfilling their duties under this Ordi-
+
+nance, the enforcement authority shall conduct regular on-site inspections. It shall
+set out its assessment in writing.
+2 The enforcement authority shall decide on the frequency of inspection based on the
+
+hazard potential, the type and complexity of the establishment, transport route or
+pipeline installation and the results of earlier inspections.
+Art. 9 and 1043
+
+Section 3
 
 Response to Major Accidents
 
@@ -530,18 +487,22 @@ immediately tackle major accidents and notify the point of contact;
 
 b.
 
-immediately secure the accident site and prevent further impacts;
+immediately secure the accident site and prevent further effects;
 
 c.
 
-remedy any impacts as soon as possible.
+remedy any effects as soon as possible.
 
 3 He shall submit a report to the enforcement authority within three months after the
 
 accident. The report shall include:
+
+42
+43
+
 a.
 
-a description of the course and impacts of the major accident, and of the response provided;
+a description of the course and effects of the major accident, and of the response provided;
 
 b.
 
@@ -551,16 +512,26 @@ c.
 
 an assessment of the accident.
 
+Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015
+(AS 2015 1337)
+
+7
+
+814.012
+
+Protecting the Ecological Balance
+
 4 If the person responsible is unable to draw up the report within the period speci-
 
 fied, he must submit an application for an extension to the enforcement authority,
 stating the reasons, together with an interim report on the state of the investigations.
 
-Section 4:
+Section 4
 
 Responsibilities of the Cantons
 
-Art. 11a39
+Art. 11a44
 
 Coordination with structure and land use plans
 
@@ -574,7 +545,7 @@ and installations may lead to a significant increase in the risk.
 3 Before the competent authority makes a decision on a change to a structure or land
 
 use plan in an area as specified in paragraph 2, it shall obtain an expert opinion from
-the enforcement authority for risk evaluation purposes.
+the enforcement authority for risk assessment purposes.
 Art. 12
 
 Point of contact
@@ -583,32 +554,30 @@ Point of contact
 
 notifications of major accidents at any time and immediately alerting the emergency
 services.
-
-39
-
-8
-
-Inserted by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-
-Major Accidents Ordinance
-
-814.012
-
 2 The cantons shall also ensure that a central office is designated, which immediately
 
 forwards notifications of major accidents to the National Emergency Operations
-Centre (NEOC) Emergency Desk (ASN).40
-Art. 13
+Centre (NEOC) Emergency Desk (ASN).45
+Art. 1346
 
 Information and alerts
 
-1 The cantons shall ensure that, in the event of a major accident, the population
+1 The cantons shall inform the public of:
+
+a.
+
+the geographical location of establishments and transport routes;
+
+b.
+
+the adjoining areas in accordance with Article 11a paragraph 2.
+
+2 The cantons shall ensure that, in the event of a major accident, the population
 
 affected is informed in good time and, if necessary, alerted and advised how to act.
-2 They shall also ensure that neighbouring cantons and states are informed in good
+3 They shall also ensure that neighbouring cantons and states are informed in good
 
-time and, if necessary, alerted, if major accidents could have significant impacts
+time and, if necessary, alerted, if major accidents could have significant effects
 beyond cantonal or national borders.
 Art. 14
 
@@ -616,194 +585,173 @@ Coordination of emergency services
 
 The cantons shall coordinate the emergency services with the responsible persons’
 emergency plans.
-Art. 15
+44
+45
+46
+
+8
+
+Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Amended by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+
+Major Accidents Ordinance
+
+Art. 1547
+
+814.012
 
 Coordination of inspections of establishments
 
-As far as possible, the cantons shall coordinate the inspections of establishments
-which they are required to carry out under this and other legislation.
+As far as possible, the cantons shall coordinate the inspections of establishments and
+transport routes which they are required to carry out under this and other legislation.
 Art. 16
 
-Provision of information to the Federal Office
+Provision of information to the FOEN48
 
-1 The cantons shall periodically provide the Federal Office with information in the
+1 The cantons shall periodically provide the Federal Office for the Environment
 
-form of an overview of the hazard potentials and risks within their territory (risk
-register), together with the measures adopted.
+(FOEN) with information in the form of an overview of the hazard potentials and
+risks within their territory (risk register), together with the measures implemented.49
 2 To this end, the competent federal and cantonal authorities shall make the neces-
 
 sary information available on request.
 3 The above is subject to legal requirements concerning secrecy.
 
-Section 5:
+Section 5
 
 Responsibilities of the Confederation
 
 Art. 17
 
-Data collection by the Federal Office
+Data collection by the FOEN50
 
-1 The competent federal and cantonal authorities shall forward to the Federal Office
+1 The competent federal and cantonal authorities shall forward to the FOEN on
 
-on request any information collected in accordance with this Ordinance.
-2 The Federal Office shall ensure that the data is processed and made available to the
+request any information collected in accordance with this Ordinance.
+2 The FOEN shall ensure that the data is processed and made available to the compe-
 
-competent authorities, insofar as this is necessary for the implementation of this
-Ordinance.
+tent authorities, insofar as this is necessary for the implementation of this Ordinance.
 3 The above is subject to legal requirements concerning secrecy.
 
-40
+Art. 18 and 1951
+Art. 2052
 
-Amended by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
+Information
+
+1 The competent federal authorities shall inform the public of:
+
+a.
+
+the geographical location of establishments, transport routes and pipeline
+installations;
+
+b.
+
+the adjoining areas in accordance with Article 11a paragraph 2.
+
+2 In the event of major accidents which could have significant effects beyond nation-
+
+al borders, the competent federal authorities shall inform the relevant Swiss missions
+abroad and the foreign authorities concerned.
+
+47
+48
+49
+50
+51
+52
+
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+Expression in accordance with No I of the O of 29 April 2015, in force since 1 June 2015
+(AS 2015 1337). This amendment has been made throughout the text.
+Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015
+(AS 2015 1337)
+Amended by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 
 9
 
 814.012
-Art. 18
 
-Protection of the Ecological Balance
+Protecting the Ecological Balance
 
-Data concerning the import, export and transit of dangerous goods
-by road
-
-At the request of the Federal Office, the Customs Administration shall ensure that
-any data concerning the import, export and transit of dangerous goods which is
-required to determine and evaluate the risk is made available to the Federal Office.
-Art. 19
-
-Processing of data concerning the transport of dangerous goods by
-road
-
-The Federal Office shall be responsible for processing data concerning the transport
-of dangerous goods by road (Art. 10 and Art. 18).
-Art. 20
-
-Information
-
-In the event of major accidents which could have significant impacts beyond national borders, the competent federal authorities shall inform the relevant Swiss missions
-abroad and the foreign authorities concerned.
-Art. 21
-
-Expert commissions
-
-1 The Federal Department of the Environment, Transport, Energy and Communica-
-
-tions41 may set up expert commissions, on which interested parties are duly represented, to advise the Federal Office.
-2 The
-
-advisory body for establishments where an activity involving genetically
-modified or pathogenic microorganisms is carried out is the Federal Expert Commission for Biosafety.42
-
+Art. 2153
 Art. 22
 
 Guidelines
 
-The Federal Office shall, as required, publish guidelines which explain the essential
-provisions of the Ordinance; these include, in particular, the provisions concerning
-the scope of the Ordinance, safety measures, the preparation of the summary report
-and risk report, and the review and evaluation thereof.
+The FOEN shall, as required, publish guidelines which explain the essential provisions of the Ordinance; these include, in particular, the provisions concerning the
+scope of the Ordinance, safety measures, the preparation of the summary report and
+risk report, and the review and assessment thereof.
 
-Section 6:
+Section 6
 
 Final Provisions
 
-Art. 2343
+Art. 2354
 
 Enforcement
 
 1 The cantons shall enforce this Ordinance unless responsibility for enforcement is
 
 assigned to the Confederation.
-41
-42
-43
+2 When applying other federal acts or international agreements or resolutions relat-
+
+ing to matters regulated by this Ordinance, federal authorities shall also be responsible for enforcing this Ordinance. Participation of the FOEN and the cantons is
+governed by Article 41 paragraphs 2 and 4 EPA; these provisions are subject to legal
+requirements concerning secrecy.
+3 The FOEN shall specify the minimal geodata models and presentation models for
+
+official geodata in accordance with this Ordinance for which it is designated as the
+competent federal authority in Annex 1 of the Ordinance of 21 May 200855 on
+Geoinformation.56
+Art. 23a57
+
+Amendment of Annexes
+
+1 DETEC may, having consulted the persons concerned and insofar as is required by
+
+the state of the art in safety technology, the hazard potential and the volume of
+hazardous goods, amend Annexes 1.1 No 3 and 1.2a of this Ordinance.
+2 DETEC may, in agreement with the Federal Department of Economic Affairs,
+
+Education and Research and the Federal Department of Home Affairs and having
+consulted the Swiss Expert Committee for Biosafety, amend the list in Annex 1.4 if
+new findings as to the properties of certain organisms so require.
+
+53
+54
+55
+56
+57
 
 10
 
-The title of the administrative unit was modified in application of Art. 16 para. 3 of the
-Publications Ordinance of 17 Nov. 2004 (SR 170.512.1).
-Inserted by Annex 5 No 2 of the Containment Ordinance of 25 Aug. 1999, in force since
-1 Nov. 1999 (SR 814.912).
-Amended by No II 8 of the Ordinance of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-Making Procedures (AS 2000 703).
+Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015
+(AS 2015 1337)
+Amended by No II 8 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and
+Simplification of Decision-Making Procedures (AS 2000 703).
+SR 510.620
+Inserted by Annex 2 No 5 of the O of 21 May 2008 on Geoinformation, in force since
+1 July 2008 (SR 510.620).
+Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 
 Major Accidents Ordinance
 
-814.012
-
-2 When applying other federal acts or international agreements or resolutions relat-
-
-ing to matters regulated by this Ordinance, federal authorities shall also be responsible for enforcing this Ordinance. Participation of the Federal Office and the cantons
-is governed by Article 41 paragraphs 2 and 4 EPA; these provisions are subject to
-legal requirements concerning secrecy.
-3 The Federal Office shall specify the minimal geodata models and presentation
-
-models for official geodata in accordance with this Ordinance for which it is designated as the competent federal authority in Annex 1 of the Ordinance of 21 May
-200844 on Geoinformation.45
 Art. 24
+
+814.012
 
 Amendment of existing legislation
 
-…46
-Art. 25
+…58
+Art. 2559
+Art. 25a60
 
-Transitional provisions
-
-1 The person responsible shall submit the summary report (Art. 5) to the enforce-
-
-ment authority:
-a.
-
-in the case of establishments, by 1 April 1993;
-
-b.
-
-in the case of railway installations used for national and international transit
-traffic such as main lines according to Article 2 of the Railways Act of
-20 December 195747, by 1 April 1993; in the case of other railway installations, by 1 April 1994;
-
-c.
-
-in the case of European roads, motorways and expressways as defined in the
-Ordinance of 6 June 198348 on Transit Roads, by 1 April 1993; in the case of
-other transit roads, by 1 April 1994;
-
-d.
-
-in the case of the Rhine, by 1 April 1993.
-
-2 The information specified in Article 10 paragraph 1 shall be submitted to the
-
-enforcement authority for the first time in respect of 1991; the information specified
-in Article 10 paragraph 2 letter a and paragraph 4 letter a shall be submitted to the
-enforcement authority by 1 October 1991.
-3 The enforcement authority shall waive the requirement to provide information in
-
-accordance with paragraphs 1 and 2 in cases where it already has the necessary
-information.
-
-44
-45
-46
-47
-48
-
-SR 510.620
-Inserted by Annex 2 No 5 of the Ordinance of 21 May 2008 on Geoinformation, in force
-since 1 July 2008 (SR 510.620).
-The amendments may be consulted under AS 1991 748.
-SR 742.101
-Now: the Transit Roads Ordinance of 18 Dec. 1991 (SR 741.272).
-
-11
-
-814.012
-Art. 25a49
-
-Protection of the Ecological Balance
-
-Transitional provisions relating to the amendment of 13 February
-2013
+Transitional provisions relating to the amendment
+of 13 February 2013
 
 1 The person responsible for a pipeline installation shall submit the summary report
 
@@ -811,33 +759,47 @@ Transitional provisions relating to the amendment of 13 February
 2 The enforcement authority shall waive the requirement to provide information in
 
 accordance with paragraph 1 in cases where it already has the necessary information.
+Art. 25b61
+
+Transitional provisions relating to the amendment of 29 April 2015
+
+Persons responsible for establishments that fall within the scope of this Ordinance
+for the first time following the amendment of 29 April 2015 must submit the summary report to the enforcement authority at the latest three years after the said
+amendment to the Ordinance comes into force.
 Art. 26
 
 Commencement
 
 This Ordinance comes into force on 1 April 1991.
 
-49
+58
+59
+60
+61
 
-12
+The amendments may be consulted under AS 1991 748.
+Repealed by No I of the O of 29 April 2015, with effect from 1 June 2015
+(AS 2015 1337)
+Inserted by No I of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
+Inserted by No I of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
 
-Inserted by No I of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-
-Major Accidents Ordinance
+11
 
 814.012
+
+Protecting the Ecological Balance
+
 Annex 1
 
 Scope and summary report
-Annex 1.150
-(Art. 1 and Art. 5)
+Annex 1.162
+(art. 1 and art. 5)
 
 Threshold quantities for substances, preparations or special
 wastes
 1
 
-...
+…
 
 2
 21
@@ -847,17 +809,14 @@ Substances or preparations
 
 1 For substances or preparations listed in the table under number 3, the threshold
 
-quantities specified therein are applicable.
+quantities specified therein apply.
 2 For other substances or preparations, the person responsible shall determine the
 
-threshold quantity using the criteria specified in number 4.
-3 The criteria are classified into three areas (no. 41: toxicity; no. 42: fire and explo-
-
-sion characteristics; no. 43: ecotoxicity). Only one threshold quantity is to be determined in each area, proceeding in the order in which the criteria are listed (letters).
-After a threshold quantity has been determined for one area, one proceeds to the next
-area. The lowest threshold quantity obtained in this manner shall be adopted.
-4 The person responsible need not determine the threshold quantity for a criterion or
-
+threshold quantity using the criteria specified in number 4 in accordance with Annex
+I of Regulation (EC) No 1272/200863 and the criteria specified in number 5 for
+highly active substances and preparations. The lowest threshold quantity determined
+in this way is decisive.
+3 The person responsible need not determine the threshold quantity for a criterion or
 area if he can argue convincingly that the costs of acquiring the data would be disproportionate.
 
 22
@@ -866,45 +825,52 @@ Special wastes
 
 The Federal Department of the Environment, Transport, Energy and Communications (DETEC) shall specify the threshold quantities for special wastes designated as
 such in the waste list issued in accordance with Article 2 of the Ordinance of 22
-June 200551 on Movements of Waste. In doing so, it shall take account of their:
+June 200564 on Movements of Waste. In doing so, it shall take account of their:
 
-50
+62
+63
 
-51
+64
+
+12
 
 a.
 
-toxicity;
+health risks;
 
 b.
 
-fire and explosion characteristics;
+physical risks;
 
 c.
 
-ecotoxicity.
-Revised in accordance with No II 8 of the Ordinance of 18 May 2005 on the Repeal and
-Amendment of Ordinances in connection with the Commencement of the Chemicals Act
-(AS 2005 2695) and Annex 3 No II 2 of the Ordinance of 22 June 2005 on Movements of
-Waste, in force since 1 Jan. 2006 (SR 814.610).
+environmental risks;
+Amended by No II para. 2 of the O of 29 April 2015, in force since 1 June 2015
+(AS 2015 1337).
+Regulation (EC) No 1272/2008 of 16 Dec. 2008 of the European Parliament and of the
+Council on classification, labelling and packaging of substances and mixtures, amending
+and repealing Directives 67/548/EEC and 1999/45/EC, and amending Regulation (EC)
+No 1907/2006, OJ L 353 of 31.12.2008, S. 1; last amended by Regulation (EU)
+No 1297/2014, OJ. L 350 of 6.12.2014, p. 1.
 SR 814.610
-
-13
 
 814.012
 
-Protection of the Ecological Balance
+Major Accidents Ordinance
+
+d.
+
+other risks.
 
 3
 
 Substances and preparations with specified threshold quantities
-(list of exceptions)
 
-No.
+No
 
 Substance name
 
-CAS no.1
+CAS No1
 
 TQ (kg)2
 
@@ -912,6 +878,68 @@ TQ (kg)2
 2
 3
 4
+
+Acetylene
+4-Aminodiphenyl and its salts 3
+Ammonium nitrate fertiliser with a nitrogen content ≥ 25 %
+Ammonium nitrate fertiliser with a nitrogen content ≥ 25 %
+and a verifiable negative detonation and smoulder test
+Arsenic(III) oxide, arsenic(III) acid and their salts
+Arsenic(V) oxide, arsenic(V) acid and/or their salts
+Benzidine and its salts 3
+Gasoline (regular, super)
+Chlorine
+1,2-Dibromo-3-chlorpropane3
+1,2-Dibromethane3
+Diethyl sulfate3
+Dimethylcarbamoyl chloride 3
+1,2-Dimethylhydrazine3
+Ethanol motor fuels4
+Heating oil, diesel
+Hexamethylphosphoric triamide 3
+Hydrazine3
+Kerosene
+Methyl isocyanate
+2-Naphthylamine and its salts 3
+Nickel compounds in inhalable powder form
+4-Nitrodiphenyl3
+1,3-Propane sultone 3
+Sulphur dichloride
+Hydrogen
+
+74-86-2
+
+5 000
+500
+20 000
+200 000
+
+1327-53-3
+1303-28-2
+
+100
+1 000
+500
+200 000
+200
+500
+500
+500
+500
+500
+200 000
+500 000
+500
+500
+200 000
+150
+500
+1 000
+500
+500
+1 000
+5 000
+
 5
 6
 7
@@ -923,65 +951,6 @@ TQ (kg)2
 13
 14
 15
-
-Acetylene
-74-86-2
-4-Aminodiphenyl and its salts
-Arsenic(III) oxide, arsenic(III) acid and their salts
-Arsenic(V) oxide, arsenic(V) acid and/or their salts
-Benzidine and its salts
-Gasoline (regular, super)
-Bis(chloromethyl) ether
-542-88-1
-Chlorine
-7782-50-5
-Chloromethyl methyl ether
-107-30-2
-Dimethylcarbamoyl chloride
-79-44-7
-Dimethylnitrosamine
-62-75-9
-Heating oil, diesel
-Hexamethylphosphoric triamide
-680-31-9
-Kerosene
-4,4’-Methylenebis(2-chloroaniline) and its salts, in
-powder form
-2-Naphthylamine and its salts
-Nickel compounds in inhalable powder form (nickel
-monoxide, nickel dioxide, nickel sulphide, trinickel
-sulphide, dinickel trioxide)
-4-Nitrodiphenyl
-92-93-3
-Methylisocyanate
-624-83-9
-Polychlorodibenzofurans, calculated as
-TCDD-equivalents
-Polychlorodibenzodioxins (including TCDD),
-calculated as TCDD-equivalents
-1,3-Propane sultone
-1120-71-4
-Sulphur dichloride
-10545-99-0
-Hydrogen
-1333-74-0
-
-5 000
-1
-100
-1 000
-1
-200 000
-1
-200
-1
-1
-1
-500 000
-1
-200 000
-10
-
 16
 17
 18
@@ -991,209 +960,572 @@ Hydrogen
 22
 23
 24
+25
+26
 1
 2
+3
+4
 
-14
+7782-50-5
+96-12-8
+106-93-4
+64-67-5
+79-44-7
+540-73-8
 
-Substance identifier in the Chemical Abstracts Service Registry
-Threshold quantity in kg
+680-31-9
+302-01-2
+624-83-9
 
-1
-1 000
-1
-150
-1
-1
-1
-1 000
-5 000
+92-93-3
+1120-71-4
+10545-99-0
+1333-74-0
+
+Substance identifier in the Chemical Abstract system
+TQ (kg)=Threshold quantity in kg
+Carcinogens or preparations that contain these carcinogens in concentrations of over 5 per
+cent by weight
+Ethanol fuels with various percentages of ethanol in gasoline
+
+13
 
 814.012
-
-Major Accidents Ordinance
 
 4
 41
 
 Criteria for determining threshold quantities
-Toxicity
+Health risks
 
 Criteria
 
 Values for criteria
-TQ1 = 200 kg
 
-a. EU classifica- T+
-tion
-b. acute toxicity
-– oral
-< 25
-(mg/kg)
-– dermal
-(mg/kg)
-< 50
-– inhalation
-(mg/l 4h) < 0.5
-c. SDR2 classification
-– Class 8
-– Class 6.1 PG3 I
+Classification/labelling2
+
 1
 2
 3
 
+4
+
+Protecting the Ecological Balance
+
+TQ1 = 200 kg
+
+TQ1 = 2000 kg
+
 TQ1 = 20 000 kg
 
-TQ1 = 200 000 kg
+H330
 
-T, C
+H3003, H310,
 
-Xn
+H3013, H3023,
 
-Xi
-
-25 to  200
-
-200 to  2000
-
-50 to  400
-
-400 to  2000
-
-0.5 to  2
-
-2 to  20
-
-PG3 I, II
-PG3 II
-
-PG3 III
-
-PG3 III
-
-Threshold quantity
-SR 741.621
-Packaging group
-
-42
-
-Fire and explosion characteristics
+Physical risks
 
 Criteria
 
 Values for criteria
 TQ1 = 200 kg
 
-a. Fire risk according
-to SWISSI2
-b. EU classification
-c. Flashpoint (oC)
-d. SDR3 classification
-– Class 3
+Classification/labelling2
+
+TQ1 = 20 000 kg
+
+TQ1 = 50 000 kg
+
+H2003, H2013,
+H2023, H2033,
+H240, H241
+
+H220, H221,
+H224, H225,
+H226, H242,
+H250, H251,
+H252, H260,
+H261, H270,
+H271, H272
+
+H2224, H2234,
+H228
+
+Environmental risks
+
+Criteria
+
+Values for criteria
+TQ1 = 200 kg
+
+Classification/labelling2
+
+14
+
+TQ1 = 2000 kg
+
+TQ (kg) = Threshold quantity in kg
+Chemicals Ordinance, SR 813.11
+The threshold quantity relates to the net quantity of the active explosive substance.
+To determine whether a threshold quantity has been exceeded, the stored quantities of
+flammable aerosol dispensers in the relevant CLP categories must be added together on the
+basis of their net mass.
+
+43
+
+1
+2
+
+H311, H 312,
+H3144, H 332,
+H371
+
+TQ (kg) = Threshold quantity in kg
+Chemicals Ordinance, SR 813.11
+If the substance or preparation is verifiably not toxic through inhalation nor dermally, for
+CLP categories 1+2 (H300), a threshold quantity of 20 000 kg applies and for CLP categories 3+4 (H301/H302), a threshold quantity of 200 000 kg applies.
+Corrosive substances and preparations (H314) that are also categorised and labelled as
+«gases under pressure» (H280/ H281) and/or as oxidising gases, liquids or solids (H270/H
+271/H272) have a threshold quantity of 2000 kg, unless they have a lower threshold quantity due to other criteria.
+
+42
+
 1
 2
 3
 4
 
-TQ1 = 2000 kg
+H331, H370
+
+TQ1 = 200 000 kg
+
+TQ (kg) = Threshold quantity in kg
+Chemicals Ordinance, SR 813.11
 
 TQ1 = 2000 kg
 
 TQ1 = 20 000 kg
 
+H400, H410
+
+H411
+
 TQ1 = 200 000 kg
 
-E1
+814.012
 
-E2, AF, HF, F1,
-F2, O1, O2
-F+, F, O, R10
- 55
+Major Accidents Ordinance
 
-F3, F4, O3
+44
 
->55
+Other risks
 
-PG4 I, II
+Criteria
 
-PG4 III
+Values for criteria
 
-E
+Classification/labelling2
 
-Threshold quantity
-Institute of Safety and Security
-SR 741.621
-Packaging group
+1
+2
+
+TQ1 = 200 kg
+
+TQ1 = 2000 kg
+
+EUH032
+
+EUH014,
+EUH029,
+EUH031
+
+TQ1 = 20 000 kg
+
+TQ1 = 200 000 kg
+
+TQ (kg) = Threshold quantity in kg
+Chemicals Ordinance, SR 813.11
+
+5
+
+Highly active substances (HAS)
+
+Criteria1
+
+Values for criteria
+TQ2= 20 kg
+
+a. Workplace inhalation
+threshold in the air3
+b. Effect dose (ED50)4
+c. CMR substances with
+major accident potential
+1
+
+2
+3
+4
+
+<10 μg/m3
+ 10 mg
+Categories 1
+and 2
+
+The listed criteria apply, and the order of the criteria (letters) denotes their priority, i.e. if
+there is a value under criteria a, criteria b and c are no longer relevant.
+If a person responsible for a substance/preparation that meets one of the criteria concludes
+based on their self-assessment that harm to the public in the event of exposure on one occasion may be excluded or that the more serious effect of the substance/ preparation is not
+relevant to major accidents, the substance/ preparation is not deemed to be an HAS in terms
+of the Major Accidents Ordinance. In order to assess whether an effect is relevant to major
+accidents, the definition of «Temporary Emergency Exposure Limits (TEEL-2)» applies.
+The Major Accidents Ordinance does not apply to establishments that handle HAS only in
+the form of finished products that are intended for their own use or for supply to professional or commercial users or the general public.
+TQ (kg) = Threshold quantity in kg
+MAK, TLV, OEL, IOEL, etc.
+Corresponds to the effect dose ED50 of 0.17 mg/kg at a body weight of 60 kg. The effect
+dose relates to the worst effect of the substance/preparation according to the selfassessment by the person responsible.
 
 15
 
 814.012
 
-43
+Protecting the Ecological Balance
 
-Protection of the Ecological Balance
+Annex 1.265
+(art. 1 and 5)
 
-Ecotoxicity
-
-Criteria
-
-Values for criteria
-TQ1 = 200 kg
-
-TQ1 = 2000 kg
-
-a. acute toxicity
-for Daphnia:
-EC502 (mg/l) after
-1 day
-
- 10
-
-b. acute toxicity for
-fish3:
-LC504 (mg/l) after
-2 to 4 days
-
- 10
-
-1
-2
-3
-4
-
-5
+65
 
 16
 
-TQ1 = 20 000 kg
+Repealed by Annex 5 No 2 of the Containment O of 25 Aug. 1999, with effect from 1
+June 2012 (RO 2012 2777).
 
-Threshold quantity
-Median effective concentration for immobilisation of 50% of Daphnia
-The provisions of animal protection legislation are to be complied with.
-Median lethal concentration
-
-…
-
-TQ1 = 200 000 kg
+814.012
 
 Major Accidents Ordinance
 
-814.012
-Annex 1.252
-(Art. 1 and 5)
+Annex 1.2a66
+(art. 1)
 
-52
+Scope for railway installations
+1
 
-Repealed by Annex 5 No 2 of the Containment Ordinance of 25 Aug. 1999 (SR 814.912).
+Track sections
+
+The Major Accidents Ordinance applies to the following track sections (with the
+exception of sections on foreign territory):
+Track
+
+Section.
+
+Locations/Stops/Operating points
+
+100
+
+1-6
+
+131
+150
+
+1
+2-7
+
+Lausanne – Vevey – St-Maurice – Martigny – Sierre – St. German –
+Visp – Brig – Iselle (-Domodossola)
+St-Maurice – Les Paluds (junction) – Monthey
+Châtelaine (junction) – St-Jean (junction) – Genève – Morges – LonayPréveranges – Denges-Echandens – Lausanne-Triage Est – LausanneTriage Nord – Renens VD – Lausanne
+(Genève – St. Jean-) Châtelaine (junction) – La Plaine-Front. (–
+Bellegarde)
+St-Jean (junction) – Genève La Praille
+Chatelaîne (junction) – Genève La Praille
+Lonay-Préveranges – Lausanne-Triage – Renens VD
+Lausanne-Triage-P1 – Lausanne Triage Sectionnement – Lécheires
+Lausanne-Triage-Est – Bussigny
+Denges-Echandens – Lécheires (junction) – Bussigny
+Renens VD – Bussigny – Daillens (junction) – Chavornay – Yverdon –
+Auvernier – Neuchâtel-Vauseyon – Neuchâtel – Biel/Bienne
+Biel/Bienne – Madretsch (junction) – Busswil – Lyss – Zollikofen
+Biel/Bienne – Biel/Bienne RB – Biel Mett (junction)
+Biel/Bienne RB – Madretsch (junction)
+Ostermundigen – Gümligen/Thun AB – Thun
+Löchligut (junction) – Wankdorf (junction) – Ostermundigen
+Spiez – Wengi-Ey (junction) – Frutigen – Lötschberg-Tunnel – Brig
+Wengi-Ey (junction) – Frutigen Nordportal (junction) – LötschbergBasistunnel – St. German (junction)
+Frutigen – Frutigen Nordportal (junction)
+Thun – Spiez
+Biel/Bienne – Biel Mett (junction) – Lengnau – Solothurn West – Solothurn – Niederbipp – Oensingen – Olten
+Löchligut (junction) – Zollikofen – Mattstetten (junction) – Burgdorf –
+Herzogenbuchsee – Langenthal – Rothrist – Aarburg-Oftringen – Olten
+Löchligut (junction) – Grauholz-Tunnel – Äspli (junction) – NBS –
+Wanzwil (junction) – Rothrist – Born-Tunnel – Olten & Äspli (junction)
+– Mattstetten (junction)
+
+151
+152
+153
+160
+160
+161
+202
+210
+
+1
+1-2
+
+1-2
+1-8
+
+260
+265
+266
+290
+299
+300
+300.1
+
+1-3
+1-2
+
+300.2
+301
+410
+
+1-7
+
+450
+
+2-7
+
+450.1
+
+1-5
+
+66
+
+1-4
+1-2
+2-3
+
+Inserted by No II para. 1 of the O of 29 April 2015, in force since 1 June 2015
+(AS 2015 1337).
 
 17
 
 814.012
 
-Protection of the Ecological Balance
+Protecting the Ecological Balance
 
-Annex 1.353
-(Art. 1)
+Track
+
+Section.
+
+Locations/Stops/Operating points
+
+500
+
+3-6
+
+507
+508
+
+1-4
+
+508.1
+509
+509.1
+510
+
+1-2
+1-3
+
+512
+513
+521
+550
+
+1&3
+1-2
+1-4
+
+600
+
+2-9
+
+630
+631
+637
+
+1
+
+645
+650
+
+Teils.
+1-5
+
+653
+657
+
+1-4
+1-4
+
+658
+700
+
+1-3
+
+704
+
+1-5
+
+705
+710
+
+1-2
+1-4
+
+715
+750
+
+1-2
+1-2 & 4
+
+755
+
+1-4
+
+760
+
+1-6
+
+Basel SBB – Muttenz – Pratteln – Liestal – Sissach – HauensteinBasistunnel – Olten Nord (junction) – Olten
+Basel SBB RB – Birsfelden Hafen
+Basel SBB RB – Gellert (junction) – Basel Bad Bf – Basel Bad Bf RB W
+568 & Basel Bad Bf RB W 568 – Infrastrukturgrenze HBS – Basel
+Kleinhüningen Hafen & Basel Bad Bf RB W 568 – Basel Bad Rbf
+Staatsgrenze
+Muttenz – Gellert (junction)
+Pratteln – Basel SBB RB
+Basel SBB RB – Basel SBB GB – Basel SBB
+Olten – Aarburg-Oftringen – Zofingen – Sursee – Hübeli (junction) –
+Emmenbrücke
+Olten Nord (junction) – VL – Olten Ost (junction) – Dulliken
+Basel SBB – Basel St. Johann – Grenze (–St-Louis)
+Weil am Rhein Staatsgrenze – Basel Bad Bf – Grenzach Staatsgrenze
+Olten – Olten Ost (junction) – Dulliken – Aarau – Rupperswil – Brugg
+AG
+Immensee – Arth-Goldau – Erstfeld – Gotthard-Tunnel – Bellinzona –
+Giubiasco – Galleria Mte Ceneri – Taverne-Torricella – Lugano – Mendrisio – Balerna – Chiasso
+Giubiasco – Cadenazzo
+Cadenazzo – Ranzo-S. A. – Confine (–Pino-T.–Luino)
+Balerna – Chiasso Sm
+Ein, Ausfahrt Chiasso Sm
+Gruemet – Wettingen
+Rupperswil – Lenzburg – Gexi (junction.) – Othmarsingen – Gruemet
+(junction) – Heitersberg-Tunnel – Killwangen-Spreitenbach
+Gexi (junction) – Hendschiken – Wohlen – Rotkreuz – Immensee
+Hendschiken – Othmarsingen – Lupfig – Brugg Süd (junction) – Brugg
+AG
+Brugg Nord (junction) – Brugg Süd (junction)
+Pratteln – Stein-Säckingen – Bözberg-Tunnel – Brugg Nord (junction) –
+Brugg AG
+Würenlos – Killwangen-Spreitenbach – Rangierbahnhof Limmattal –
+Dietikon – Zürich Mülligen – Zürich Altstetten-Hard (junction) – HardOerlikon inkl. Ein/Ausfahrt RBL Feld A
+Eglisau – Rekingen – Koblenz – Laufenburg – Stein-Säckingen
+Brugg AG – Turgi – Wettingen – Killwangen-Spreitenbach – Zürich
+Altstetten
+Zürich Altstetten – Zürich GB – Zürich Aussersihl (junction)
+Winterthur – Effretikon – Hürlistein (junction) – Bassersdorf & Opfikon
+(junction) – Zürich Oerlikon
+Wettingen – Würenlos – Zürich Seebach – Opfikon (junction) – Kloten –
+Bassersdorf
+Schaffhausen – Neuhausen – Eglisau – Bülach – Oberglatt – Glattbrugg –
+Zürich Oerlikon
+
+18
+
+Major Accidents Ordinance
+
+Track
+
+Section.
+
+761
+763
+
+2
+
+820
+822
+830
+840
+850
+880
+881
+900
+901
+
+2
+
+4
+3
+3-5
+1-2
+3
+2-7
+
+814.012
+
+Locations/Stops/Operating points
+
+Glattbrugg – Opfikon Süd (junction) – Zürich Seebach
+Schaffhausen (Infrastrukturgrenze Gemeinschaftsbahnhof) – Thayngen
+(Staatsgrenze)
+Kreuzlingen Hafen – Romanshorn
+Konstanz (Staatsgrenze Infrastrukturgrenze SBB) – Kreuzlingen Hafen
+Weinfelden – Wil
+Weinfelden – Sulgen – Romanshorn West (junction) – Romanshorn
+Winterthur – Winterthur Grüze – Will – Gossau SG
+Buchs SG – Trübbach
+Sargans – Schleife – Trübbach
+Zürich Aussersihl (junction) – Zürich Wiedikon – Thalwil – Wädenswil –
+Pfäffikon SZ – Ziegelbrücke – Kerenzerberg-Tunnel – Sargans – Chur
+Zürich Aussersihl (junction) – Zimmerberg-Basistunnel – Thalwil
+
+Freight installations
+
+The Major Accidents Ordinance applies to the following freight installations:
+–
+
+Basel SBB RB (BSRB)
+
+–
+
+Zürich RB Limmattal (RBL)
+
+–
+
+Lausanne-Triage (LT)
+
+–
+
+Chiasso Smistamento (CHSM)
+
+–
+
+Genève-La-Praille
+
+19
+
+814.012
+
+Protecting the Ecological Balance
+
+Annex 1.367
+(art. 1)
 
 Criteria for pipeline installations
 1 Pipeline installations for the transport of gaseous thermal and motor fuels fall
@@ -1204,368 +1536,427 @@ a.
 the approved operating pressure is greater than 5 bar and less than or equal
 to 25 bar and the product of the approved operating pressure in pascals (Pa)
 and the external diameter in metres is greater than 500,000 Pa m
-(500 bar cm) (“pressure” is to be taken to mean “positive pressure”); or
+(500 bar cm) («pressure» is to be taken to mean «positive pressure»); or
 
 b.
 
 the approved operating pressure is greater than 25 bar and the product of the
-approved operating pressure in pascals (Pa) and the external diameter in metres is greater than 1,000,000 Pa m (1,000 bar cm) (“pressure” is to be taken
-to mean “positive pressure”).
+approved operating pressure in pascals (Pa) and the external diameter in metres is greater than 1,000,000 Pa m (1,000 bar cm) («pressure» is to be taken
+to mean «positive pressure»).
 
 2 Pipeline installations for the transport of liquid thermal and motor fuels fall within
 
 the scope of this Ordinance if, with an approved operating pressure of greater than
 5 bar, the product of the approved operating pressure in pascals (Pa) and the external
-diameter in metres is greater than 200,000 Pa m (200 bar cm) (“pressure” is to be
-taken to mean “positive pressure”).
+diameter in metres is greater than 200,000 Pa m (200 bar cm) («pressure» is to be
+taken to mean «positive pressure»).
 
-53
-
-18
-
-Inserted by No II of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
-
-Major Accidents Ordinance
-
-814.012
-Annex 2
-
-Principles for the adoption of general safety measures
-Annex 2.154
-(Art. 3)
-
-Establishments handling substances, preparations or special
-wastes
-When adopting general safety measures, the person responsible for an establishment
-handling substances, preparations or special wastes shall take into account, in particular, the following principles; he shall:
-
-54
-
-a.
-
-select a suitable site and ensure that appropriate safety distances are maintained;
-
-b.
-
-as far as possible, replace dangerous substances or preparations with less
-dangerous ones, or limit the quantities thereof;
-
-c.
-
-as far as possible, avoid hazardous processes, methods or operating procedures;
-
-d.
-
-design load-bearing structures in such a way that no additional serious impacts arise as a result of the stresses to be expected in the event of a major
-accident;
-
-e.
-
-store substances, preparations or special wastes in an orderly manner, taking
-account of their properties, and keep records of stocks;
-
-f.
-
-install the necessary safety equipment and take the necessary structural,
-technical and organisational protective measures;
-
-g.
-
-install reliable measurement or control systems, which, insofar as required
-for safety reasons, are multiple, of different types and operate independently
-of each other;
-
-h.
-
-install adequate warning and alarm systems;
-
-i.
-
-monitor equipment and the operation of safety-critical components and carry
-out regular servicing;
-
-k.
-
-define responsibilities within the establishment for the adoption and monitoring of safety measures;
-
-l.
-
-collect, evaluate and pass on to the staff concerned any information available
-on high-risk methods and processes used in the establishment;
-
-Revised in accordance with No II 8 of the Ordinance of 18 May 2005 on the Repeal and
-Amendment of Ordinances in connection with the Commencement of the Chemicals Act,
-in force since 1 Aug. 2005 (AS 2005 2695).
-
-19
-
-814.012
-
-Protection of the Ecological Balance
-
-m. deploy a sufficient number of suitably qualified staff and train them to prevent, prepare for and respond to major accidents;
+67
 
 20
 
-n.
+Inserted by No II of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
 
-control access to the establishment;
-
-o.
-
-provide the resources required for the response to major accidents and liaise
-with the emergency services.
+814.012
 
 Major Accidents Ordinance
 
-814.012
-Annex 2.255
-(Art. 3)
+Annex 1.468
+(art. 1 para. 2bis)
 
-Establishments handling microorganisms
-The person responsible for an establishment where an activity involving genetically
-modified or pathogenic microorganisms is carried out shall:
+List of organisms which, due to their properties, cannot spread uncontrollably among the public and in the
+environment
+Deutscher Name
 
-55
+Nom français
 
-56
+Nome italiano
 
-a.
+Virus de l’encéphalite
+Virus dell’encefalite equiÖstliche Pferdeéquine de l’Est
+na dell’Est
+enzephalomyelitis
+Hepatitis B Virus
+Virus de l’hépatite B
+Virus dell’epatite B
+Hepatitis C Virus
+Virus de l’hépatite C
+Virus dell’epatite C
+Virus de l’hépatite D
+Virus dell’epatite D
+Hepatitis D Virus
+Hepatitis E Virus
+Virus de l’hépatite E
+Virus dell’epatite E
+Hepatitis G Virus
+Virus de l’hépatite G
+Virus dell’epatite G
+Humane ImmunVirus de l’immunoVirus dell’immunodefizienz-Virus
+déficience humaine
+deficienza umana
+Gelbfieber-Virus
+Virus de la fièvre jaune
+Virus della febbre gialla
+Trypanosoma
+Trypanosoma
+Trypanosomen
+Plasmodien
+Plasmodium
+Plasmodium
+Humanes T-lymphotropes
+Virus T-lymphotropique
+Virus T-linfotropico
+Virus 1 and 2
+humain 1 et 2
+dell’uomo 1 e 2
+Frühsommer-MeningoVirus de la méningoVirus meningoencefalite
+enzephalitis (FSME)
+encéphalite à tiques, (VMET) da zecche (FSME)
+Encefalopatia spongiforme
+Bovine spongiforme Enzeph- Encéphalopathie spongiforme bovine (ESB)
+bovina (BSE)
+alopathie (BSE)
 
-select a suitable site and ensure that appropriate safety distances are maintained;
-
-b.
-
-as far as possible, replace dangerous microorganisms with less dangerous
-ones;
-
-c.
-
-adopt the safety measures specified in Annex 4 of the Containment Ordinance of 9 May 201256;
-
-d.
-
-establish internal rules for the prevention, control and management of major
-accidents and train staff in the application of these rules;
-
-e.
-
-provide the resources required for the management of major accidents and
-liaise with the emergency services;
-
-f.
-
-collect, evaluate and pass on to the staff concerned any information available
-on high-risk methods and processes used in the establishment.
-
-Amended by Annex 5 No 2 of the Containment Ordinance of 25 Aug. 1999
-(AS 1999 2783). Revised in accordance with Annex 5 No 7 of the Containment Ordinance of 9 May 2012, in force since 1 June 2012 (AS 2012 2777)
-SR 814.912
+68
 
 21
 
+English name
+
+Eastern equine encephalitis
+virus
+Hepatitis B virus
+Hepatitis C virus
+Hepatitis D virus
+Hepatitis E virus
+Hepatitis G virus
+Human immunodeficiency virus
+Yellow fever virus
+Trypanosoma
+Plasmodium
+Human T-lymphotropic
+virus 1 and 2
+Tick-borne encephalitis
+virus (TBE)
+Bovine spongiform encephalopathy (BSE)
+
+Inserted by No II para. 1 of the O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+
+Remarks
+
+Only if not working with insect vectors
+If working with insect vectors
+If working with insect vectors
+
+Only if not working with insect vectors
+
 814.012
 
-Protection of the Ecological Balance
+Protecting the Ecological Balance
 
-Annex 2.3
-(Art. 3)
+Deutscher Name
 
-Transport routes
-When adopting general safety measures, the person responsible for a transport route
-shall take into account, in particular, the following principles; he shall:
+Nom français
+
+Nome italiano
+
+Encefalopatie spongiformi
+Transmissible Spongiforme Encéphalopathies spongiformes transmissibles (EST) trasmissibili (TSE)
+Enzephalopathie (TSE)
+Louping ill Virus
+Louping ill Virus
+Louping ill Virus
 
 22
 
-a.
+English name
 
-select a suitable alignment and appropriate construction standards and ensure
-that the necessary safety distances are maintained;
+Remarks
 
-b.
+Transmissible spongiform
+encephalopathies (TSEs)
+Louping ill virus
 
-design the transport route in such a way that no additional serious impacts
-arise as a result of the stresses to be expected in the event of a major accident;
-
-c.
-
-install the necessary safety equipment and take the necessary structural,
-technical and organisational protective measures;
-
-d.
-
-install adequate warning and alarm systems;
-
-e.
-
-monitor equipment and the operation of safety-critical elements of the
-transport route and carry out regular servicing;
-
-f.
-
-take the necessary traffic management or control measures for the transport
-of dangerous goods;
-
-g.
-
-collect, evaluate and pass on to the staff concerned any information available
-on the transport of dangerous goods;
-
-h.
-
-in cooperation with the emergency services, draw up an emergency plan for
-major accidents and carry out periodic exercises on the basis of this plan.
+Only if not working with insect vectors
 
 814.012
 
 Major Accidents Ordinance
 
-Annex 2.457
-(Art. 3)
+Annex 269
 
-Pipeline installations
-When adopting general safety measures, the person responsible for a pipeline installation shall take into account, in particular, the following principles; he shall:
+Safety Measures
+Annex 2.1
+(art. 3)
 
-57
+Procedure for establishments, transport routes and pipeline
+installations
+When adopting safety measures, the person responsible for an establishment,
+transport route or pipeline installation must:
+
+69
 
 a.
 
-select a suitable alignment/site and ensure that appropriate safety distances
-are maintained;
+select a suitable site or a suitable route and ensure that appropriate safety
+distances are maintained;
 
 b.
 
-taking the surrounding area into account, install the necessary safety equipment and take the necessary structural, technical and organisational protective measures;
+establish the organisational requirements;
 
 c.
 
-collect, evaluate and pass on to interested third parties (e.g. staff, emergency
-services and land owners) any information available on the hazards posed by
-the thermal and motor fuels transported.
+arrange for the training of staff and the provision of information to third parties;
 
-Inserted by No II of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
+d.
+
+establish the procedures for determining and evaluating major accident scenarios;
+
+e.
+
+establish the procedures for planning and implementing measures;
+
+f.
+
+arrange for the monitoring, servicing and review of the safety-critical components;
+
+g.
+
+establish the procedures for emergency planning;
+
+h.
+
+arrange for the systematic review of the organisational requirements and
+procedures and deal with change management (inside and outside the installations);
+
+i.
+
+document the significant results under letters b–h.
+
+Amended by No II para 2 of the O of 29 April 2015, in force since 1 June 2015
+(AS 2015 1337).
 
 23
 
 814.012
 
-Protection of the Ecological Balance
+Protecting the Ecological Balance
 
-Annex 3
+Annex 2.2
+(art. 3)
 
-Special safety measures
-Annex 3.158
-(Art. 4)
-
-Establishments handling substances, preparations or special
-wastes
-The person responsible for an establishment where substances, preparations or
-special wastes are handled shall:
-
-58
+Measures for establishments handling substances, preparations
+or special wastes
+When adopting general safety measures, the person responsible for an establishment
+handling substances, preparations or special wastes must:
 
 24
 
 a.
 
-keep records of the quantities and locations of the substances, preparations
-or special wastes present in the establishment which exceed the threshold
-quantities specified in Annex 1.1; these records are to be updated immediately in the event of significant changes and otherwise once a week;
+as far as possible, replace dangerous substances or preparations with less
+dangerous ones, or limit the quantities thereof and as far as possible, avoid
+hazardous processes, methods or operating procedures;
 
 b.
 
-keep a written record of the safety-related properties of the substances or
-preparations specified in letter a;
+design load-bearing structures in such a way that no additional serious effects arise as a result of the stresses to be expected in the event of a major
+accident;
 
 c.
 
-subject to special provisions, retain the records of regular inspections of
-safety measures for five years;
+install adequate warning and alarm systems;
 
 d.
 
-document any significant operational failures, their causes and the measures
-adopted; the documents are to be retained for the duration of operations, but
-for a maximum of ten years;
+install suitable and reliable measurement or control systems, which, insofar
+as required for safety reasons, are multiple, of different types and operate independently of each other;
 
 e.
 
-retain the data and documents specified in letters a–d in a safe place and, on
-request, provide the enforcement authority with information on the current
-status thereof;
+install the necessary safety equipment and take the necessary structural,
+technical and organisational protective measures;
 
 f.
 
-in cooperation with the emergency services, draw up an emergency plan for
-major accidents and carry out periodic exercises on the basis of this plan;
+monitor equipment and the operation of safety-critical components and carry
+out regular maintenance and inspections and document the checks;
 
 g.
 
-inform staff of the results of the risk report.
+store substances, preparations or special wastes in an orderly manner, taking
+account of their properties, and keep up-to-date records of their quantities
+and location;
 
-Revised in accordance with No II 8 of the Ordinance of 18 May 2005 on the Repeal and
-Amendment of Ordinances in connection with the Commencement of the Chemicals Act,
-in force since 1 Aug. 2005 (AS 2005 2695).
+h.
+
+deploy a sufficient number of suitably qualified staff, inform them about
+high-risk methods and processes used in the establishment, train them to
+prevent, limit and respond to major accidents, and ensure that the level of
+expertise is maintained in the event of staff changes;
+
+i.
+
+document any significant operational failures, their causes and the measures
+adopted, and retain the documents for a sufficient length of time;
+
+j.
+
+control access to the establishment;
+
+k.
+
+provide sufficient own resources for responding to major accidents, draw up
+an emergency plan for major accidents and discuss it with the emergency
+services, and carry out periodic exercises on the basis of this plan.
 
 Major Accidents Ordinance
 
 814.012
-Annex 3.259
-(Art. 4)
+Annex 2.3
+(art. 3)
 
-Establishments handling microorganisms
-The person responsible for an establishment where an activity involving genetically
-modified or pathogenic microorganisms is carried out shall:
-
-59
-
+Measures for establishments handling microorganisms
+When adopting general safety measures, the person responsible for an establishment
+where an activity involving genetically modified or pathogenic alien organisms or
+alien organisms subject to compulsory containment is carried out must:
 a.
 
-keep a list of the microorganisms used in the establishment, together with
-details of where they are used and stored;
+as far as possible, replace dangerous organisms with less dangerous ones;
 
 b.
 
-document any significant operational failures, their causes and the measures
-adopted; the documents are to be retained for the duration of operations, but
-for a maximum of ten years;
+install suitable and reliable measurement or control systems, which, insofar
+as required for safety reasons, are multiple, of different types and operate independently of each other;
 
 c.
 
-retain the data and documents specified in letters a and b in a safe place and,
-on request, provide the enforcement authority with information on the current status thereof;
+install the necessary safety equipment and take the necessary structural,
+technical and organisational protective measures;
 
 d.
 
-in cooperation with the emergency services, draw up an emergency plan for
-major accidents and carry out periodic exercises on the basis of this plan;
+monitor equipment and the operation of safety-critical components and carry
+out regular maintenance and inspections and document the checks
 
 e.
 
-inform staff of the results of the risk report and the emergency plan for major accidents;
+install adequate warning and alarm systems;
 
 f.
 
-periodically, in an appropriate manner, inform the population that could be
-affected by a major accident about the emergency plan and how to act in the
-event of such an accident.
+store organisms or special wastes in an orderly manner, taking account of
+their properties, and keep up-to-date records of their quantities and location;
 
-Revised in accordance with Annex 5 No 2 of the Containment Ordinance of 25 Aug.
-1999, in force since 1 Nov. 1999 (SR 814.912).
+g.
+
+deploy a sufficient number of suitably qualified staff, inform them about
+high-risk methods and processes used in the establishment, train them to
+prevent, limit and respond to major accidents, and ensure that the level of
+expertise is maintained in the event of staff changes;
+
+h.
+
+document any significant operational failures, their causes and the measures
+adopted, and retain the documents for a sufficient length of time;
+
+i.
+
+provide sufficient own resources for responding to major accidents, draw up
+an emergency plan for major accidents and discuss it with the emergency
+services, and carry out periodic exercises on the basis of this plan.
 
 25
 
 814.012
 
-Protection of the Ecological Balance
+Protecting the Ecological Balance
 
+Annex 2.4
+(art. 3)
+
+Measures for transport routes
+When adopting general safety measures, the person responsible for a transport route
+must:
+
+26
+
+a.
+
+design the transport route in such a way that no additional serious effects
+arise as a result of the stresses to be expected in the event of a major accident;
+
+b.
+
+install the necessary safety equipment and take the necessary structural,
+technical and organisational protective measures;
+
+c.
+
+install adequate warning and alarm systems;
+
+d.
+
+monitor equipment and the operation of safety-critical elements of the
+transport route and carry out regular servicing;
+
+e.
+
+take the necessary traffic management or control measures for the transport
+of dangerous goods;
+
+f.
+
+collect, assess and pass on to the staff concerned any information available
+on the transport of dangerous goods;
+
+g.
+
+in cooperation with the emergency services, draw up an emergency plan for
+major accidents and carry out periodic exercises on the basis of this plan.
+
+Major Accidents Ordinance
+
+814.012
+Annex 2.5
+(art. 3)
+
+Measures for pipeline installations
+When adopting general safety measures, the person responsible for a pipeline installation must:
+a.
+
+taking the surrounding area into account, install the necessary safety equipment and take the necessary structural, technical and organisational protective measures;
+
+b.
+
+collect, assess and pass on to interested third parties (e.g. staff, emergency
+services and land owners) any information available on the hazards posed by
+the thermal and motor fuels transported.
+
+27
+
+814.012
+
+Protecting the Ecological Balance
+
+Annex 370
+
+70
+
+28
+
+Repealed by No II para. 3 of the O of 29 April 2015, with effect from 1 June 2015
+(AS 2015 1337)
+
+Major Accidents Ordinance
+
+814.012
 Annex 4
 
 Risk report
-Annex 4.160
-(Art. 6)
+Annex 4.171
+(art. 6)
 
 Establishments handling substances, preparations or special
 wastes
@@ -1575,9 +1966,9 @@ Principles
 
 1 The risk report must contain all the information required by the enforcement au-
 
-thority in order to verify and evaluate, in accordance with Article 7, the risk posed
-by the establishment to the public or the environment. This includes, in particular,
-all the information listed in numbers 2–5.
+thority in order to verify and assess, in accordance with Article 7, the risk posed by
+the establishment to the public or the environment. This includes, in particular, all
+the information listed in numbers 2–5.
 2 In justified cases, certain items of information may be omitted or replaced by
 
 others which are equally valid or more appropriate.
@@ -1595,19 +1986,19 @@ the disposal of the enforcement authority.
 
 Basic data
 Establishment and surrounding area
--
+–
 
 Description of the establishment, together with a site plan, including any licences, planning approvals or concessions;
 
--
+–
 
 characterisation of the establishment (main activities, organisational structure, number of staff, etc.);
 
--
+–
 
 details of the surrounding area, together with a general plan,
 
--
+–
 
 division of the establishment into study units and the reasons for this division.
 
@@ -1615,89 +2006,85 @@ division of the establishment into study units and the reasons for this division
 
 List of substances, preparations or special wastes present in each
 study unit
--
+–
 
-60
-
-26
+71
 
 Designation (chemical name, CAS number, trade name, etc.),
-Revised in accordance with No II 8 of the Ordinance of 18 May 2005 on the Repeal and
-Amendment of Ordinances in connection with the Commencement of the Chemicals Act,
-in force since 1 Aug. 2005 (AS 2005 2695).
+Revised in accordance with No II 8 of the O of 18 May 2005 on the Repeal and Amendment of Ordinnances in connection with the Commencement of the Chemicals Act, in
+force since 1 Aug. 2005 (AS 2005 2695).
 
-Major Accidents Ordinance
+29
 
--
+814.012
+–
 
 maximum quantity,
 
--
+–
 
 location,
 
--
+–
 
 details of physical and chemical properties.
 
--
+–
 
 Structure of buildings,
 
 23
 
-814.012
-
 Description of installations in each study unit
--
+–
 
 methods and processes,
 
--
+–
 
 storage,
 
--
+–
 
 incoming and outgoing shipments,
 
--
+–
 
 provision of supplies and disposal,
 
--
+–
 
 installation-specific major accidents.
 
--
+–
 
 Regulations applied and experience,
 
 24
 
 Safety measures in each study unit
--
+–
 
 measures taken to reduce the hazard potential,
 
--
+–
 
 measures taken to prevent major accidents,
 
--
+–
 
-measures taken to limit the impacts of major accidents.
+measures taken to limit the effects of major accidents.
 
 3
 31
 
 Analysis for each study unit
 Methods
--
+–
 
 Description of the methods used.
 
--
+–
 
 Overview and characterisation of the main hazard potentials.
 
@@ -1707,33 +2094,37 @@ Hazard potentials
 
 33
 331
--
+–
+
+30
+
+Protecting the Ecological Balance
 
 Main major accident scenarios
 Release process
 Possible causes,
 
--
+–
 
 description of significant release processes,
 
--
+–
 
 estimate of the likelihood of occurrence, given the safety measures in place.
 
-27
-
-814.012
+Major Accidents Ordinance
 
 332
 
+814.012
+
 Effects of release
 
--
+–
 
 Description of effects, based on dispersion considerations,
 
--
+–
 
 estimate of the likelihood of occurrence, given the safety measures in place.
 
@@ -1741,65 +2132,63 @@ estimate of the likelihood of occurrence, given the safety measures in place.
 
 Consequences for the public and the environment
 
--
+–
 
 Description of the extent of possible harm to the public or damage to the environment,
 
--
+–
 
 estimate of the likelihood of occurrence, given the safety measures in place.
 
 4
 
 Conclusions
--
+–
 
 Account of the risk for each study unit, given the safety measures in place,
 
--
+–
 
 estimate of the risk posed by the establishment as a whole.
 
 5
 
-28
-
-Protection of the Ecological Balance
-
 Summary of the risk report
--
+–
 
 Characterisation of the establishment and of the main hazard potentials,
 
--
+–
 
 description of the safety measures,
 
--
+–
 
 description of the main major accident scenarios,
 
--
+–
 
 estimate of the risk posed by the establishment as a whole.
 
+31
+
 814.012
 
-Major Accidents Ordinance
+Protecting the Ecological Balance
 
-Annex 4.261
-(Art. 6)
+Annex 4.272
+(art. 6)
 
-Establishments handling microorganisms
+Establishments handling organisms
 1
 
 Principles
 
 1 The risk report must contain all the information required by the enforcement au-
 
-thority in order to verify and evaluate, in accordance with Article 7, the risk posed
-by the establishment to the public or the environment. This includes, in particular,
-all the information listed in numbers 2–5.
+thority in order to verify and assess, in accordance with Article 7, the risk posed by
+the establishment to the public or the environment. This includes, in particular, all
+the information listed in numbers 2–5.
 2 In justified cases, certain items of information may be omitted or replaced by
 
 others which are equally valid or more appropriate.
@@ -1818,66 +2207,62 @@ the disposal of the enforcement authority.
 
 Basic data
 Establishment and surrounding area
--
+–
 
 Description of the establishment, together with a site plan, including any
 permits or planning approvals,
 
--
+–
 
 characterisation of the establishment,
 
--
+–
 
 names of the persons responsible,
 
--
+–
 
 information on the surrounding area, together with a general plan.
 
 22
 
-Activities involving microorganisms
--
+72
 
-61
+73
 
-62
+32
+
+Activities involving organisms
+–
 
 Risk assessment in accordance with Article 8 of the Containment Ordinance
-of 9 May 201262; in particular, the identity and characteristics of the microorganisms and the nature and scale of the activity:
-a. the parental microorganisms or, where applicable, the host-vector system used;
+of 9 May 201273; in particular, the identity and characteristics of the organisms and the nature and scale of the activity,
 
-Revised by Annex 5 No 2 of the Containment Ordinance of 25 Aug. 1999
-(AS 1999 2783) and Annex 5 No 7 of the Containment Ordinance of 9 May 2012, in
-force since 1 June 2012 (AS 2012 2777).
-SR 814.912
-
-29
-
-814.012
-b.
-
-the source and intended function(s) of the genetic material involved in
-the manipulation,
-
--
+–
 
 the purpose of the contained use,
 
--
+–
 
 the culture volumes,
+Revised by Annex 5 No 2 of the Containment O of 25 Aug. 1999 (AS 1999 2783), Annex
+5 No 7 of the Containment O of 9 May 2012 (AS 2012 2777) and No II para. 2 of the
+O of 29 April 2015, in force since 1 June 2015 (AS 2015 1337).
+SR 814.912
+
+Major Accidents Ordinance
 
 *
+
+23
+
+814.012
 
 the nature of the intended product and of any by-products which are or may
 be produced in the course of the activity.
 
-23
-
 Installation
--
+–
 
 Description of the sections of the installation,
 
@@ -1886,11 +2271,11 @@ Description of the sections of the installation,
 the maximum number of persons working in the installation and of persons
 working directly with the microorganisms.
 
--
+–
 
-types and quantities of waste and wastewater arising from the use of microorganisms,
+types and quantities of waste and wastewater arising from the use of organisms,
 
--
+–
 
 ultimate form and destination of inactivated wastes.
 
@@ -1901,106 +2286,102 @@ Waste, wastewater and exhaust air
 25
 
 Safety measures
--
+–
 
-Class of the activity in accordance with the Containment Ordinance of
-9 May 2012
+Class of the activity in accordance with the Containment Ordinance
 
--
+–
 
 measures specified in the Containment Ordinance,
 
--
+–
 
 measures taken to prevent major accidents,
 
--
+–
 
-measures taken to limit the impacts of major accidents.
+measures taken to limit the effects of major accidents.
 
 3
 31
 
 Analysis
 Methods
--
-
-Description of the methods used.
-
--
-
-Overview and characterisation of the main hazard potentials.
+–
 
 32
 
+Description of the methods used.
+
 Hazard potentials
+–
 
-33
+Overview and characterisation of the main hazard potentials.
 
-Main major accident scenarios
--
-
-30
-
-Protection of the Ecological Balance
+–
 
 Possible causes of major accidents,
 
-Major Accidents Ordinance
-
-814.012
-
--
+–
 
 description of significant release events and their effects, based on dispersal
 considerations,
 
--
+–
 
 description of the extent of possible harm to the public or damage to the environment,
 
--
+–
 
 estimate of the likelihood of occurrence, given the safety measures in place.
+
+33
+
+Main major accident scenarios
+
+33
+
+814.012
 
 4
 
 Conclusions
--
+–
 
 Account of the risk, given the safety measures in place,
 
--
+–
 
 estimate of the risk posed by the establishment.
 
 5
 
+34
+
+Protecting the Ecological Balance
+
 Summary of the risk report
--
+–
 
 Characterisation of the establishment and of the main hazard potentials,
 
--
+–
 
 description of the safety measures,
 
--
+–
 
 description of the main major accident scenarios,
 
--
+–
 
 estimate of the risk posed by the establishment.
 
-31
+Major Accidents Ordinance
 
 814.012
-
-Protection of the Ecological Balance
-
 Annex 4.3
-(Art. 6)
+(art. 6)
 
 Transport routes
 1
@@ -2009,9 +2390,9 @@ Principles
 
 1 The risk report must contain all the information required by the enforcement au-
 
-thority in order to verify and evaluate, in accordance with Article 7, the risk posed
-by the transport route to the public or the environment. This includes, in particular,
-all the information listed in numbers 2–5.
+thority in order to verify and assess, in accordance with Article 7, the risk posed by
+the transport route to the public or the environment. This includes, in particular, all
+the information listed in numbers 2–5.
 2 In justified cases, certain items of information may be omitted or replaced by
 
 others which are equally valid or more appropriate.
@@ -2029,33 +2410,33 @@ the disposal of the enforcement authority.
 
 Basic data
 Transport route and surrounding area
--
+–
 
 Description of the transport route, together with a site plan,
 
--
+–
 
 information on the structure of the transport route and technical and organisational data,
 
--
+–
 
 information on safety equipment,
 
--
+–
 
 information on the surrounding area, including a general plan.
 
--
+–
 
 Traffic data, such as the total volume of traffic and the proportion of heavy
 goods traffic,
 
--
+–
 
 data on the volume of dangerous goods traffic as a proportion of total heavy
 goods traffic,
 
--
+–
 
 data on the accident rate, accident black spots and general accident statistics.
 
@@ -2065,62 +2446,58 @@ Volume and structure of traffic and accident statistics
 
 23
 
-32
-
 Safety measures
--
+–
 
 Regulations applied and experience,
 
--
+–
 
 measures taken to reduce the hazard potential,
+35
 
-Major Accidents Ordinance
-
--
+814.012
+–
 
 measures taken to prevent major accidents,
 
--
+–
 
-measures taken to limit the impacts of major accidents.
+measures taken to limit the effects of major accidents.
 
 3
 31
 
-814.012
-
 Analysis
 Methods
--
+–
 
 Description of the methods used,
 
--
+–
 
 description of the survey method used to determine the proportion of dangerous goods traffic.
 
 32
 
 Hazard potentials
--
+–
 
 Overview and characterisation of the main hazard potentials.
 
--
+–
 
 Possible causes of major accidents,
 
--
+–
 
 description of significant release events and their effects, based on dispersion considerations,
 
--
+–
 
 description of the extent of possible harm to the public or damage to the environment,
 
--
+–
 
 estimate of the likelihood of occurrence, given the safety measures in place.
 
@@ -2131,41 +2508,42 @@ Main major accident scenarios
 4
 
 Conclusions
--
+–
 
 Account of the risk, given the safety measures in place,
 
--
+–
 
 estimate of the risk posed by the transport route.
 
 5
 
+36
+
+Protecting the Ecological Balance
+
 Summary of the risk report
--
+–
 
 Characterisation of the transport route and of the main hazard potentials,
 
--
+–
 
 description of the safety measures,
 
--
+–
 
 description of the main major accident scenarios,
 
--
+–
 
 estimate of the risk posed by the transport route.
 
-33
+Major Accidents Ordinance
 
 814.012
-
-Protection of the Ecological Balance
-
-Annex 4.463
-(Art. 6)
+Annex 4.474
+(art. 6)
 
 Pipeline installations
 1
@@ -2174,8 +2552,9 @@ Principles
 
 1 The risk report must contain all the information required by the enforcement au-
 
-thority in order to verify and evaluate, in accordance with Article 7, the risk posed
-by the pipeline installation to the public or the environment. This includes, in particular, all the information listed in numbers 2–5.
+thority in order to verify and assess, in accordance with Article 7, the risk posed by
+the pipeline installation to the public or the environment. This includes, in particular,
+all the information listed in numbers 2–5.
 2 In justified cases, certain items of information may be omitted or replaced by
 
 others which are equally valid or more appropriate.
@@ -2193,63 +2572,60 @@ the disposal of the enforcement authority.
 
 Basic data
 Pipeline installation and surrounding area
--
+–
 
 Description of the pipeline installation, together with a route/site plan,
 
--
+–
 
 information on the structure of the pipeline installation and technical and organisational data,
 
--
+–
 
 information on safety equipment,
 
--
+–
 
 information on the surrounding area, including a general plan.
 
--
+–
 
 Technical standards,
 
--
+–
 
 measures taken to reduce the hazard potential,
 
--
+–
 
 measures taken to prevent major accidents,
 
--
+–
 
-measures taken to limit the impacts of major accidents.
+measures taken to limit the effects of major accidents.
 
 22
 
-63
-
-34
+74
 
 Safety measures
 
-Inserted by No II of the Ordinance of 13 Feb. 2013, in force since 1 April 2013
-(AS 2013 749).
+Inserted by No II of the O of 13 Feb. 2013, in force since 1 April 2013 (AS 2013 749).
 
-Major Accidents Ordinance
+37
+
+814.012
 
 3
 31
 
-814.012
-
 Analysis
 Methods
--
+–
 
 Description of the methods used.
 
--
+–
 
 Overview and characterisation of the main hazard potentials.
 
@@ -2260,56 +2636,52 @@ Hazard potentials
 33
 
 Main major accident scenarios
--
+–
 
 Possible causes of major accidents,
 
--
+–
 
 description of significant release events and their effects, based on dispersion considerations,
 
--
+–
 
 description of the extent of possible harm to the public or damage to the environment,
 
--
+–
 
 estimate of the likelihood of occurrence, given the safety measures in place.
 
 4
 
 Conclusions
--
+–
 
 Account of the risk, given the safety measures in place,
 
--
+–
 
 estimate of the risk posed by the pipeline installation.
 
 5
 
+38
+
+Protecting the Ecological Balance
+
 Summary of the risk report
--
+–
 
 Characterisation of the pipeline installation and of the main hazard potentials,
 
--
+–
 
 description of the safety measures,
 
--
+–
 
 description of the main major accident scenarios,
 
--
+–
 
 estimate of the risk posed by the pipeline installation.
-
-35
-
-814.012
-
-36
-
-Protection of the Ecological Balance
