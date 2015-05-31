@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "711.1"
 title: "Einführungsverordnung zum eidgenössischen Strassenverkehrsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/71916/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/71921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14232"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsverordnung
 zum eidgenössischen Strassenverkehrsgesetz*
-vom 20. November 1979 (Stand 1. Januar 2013)
+vom 20. November 1979 (Stand 1. Juni 2015)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
@@ -206,24 +206,13 @@ b) einem beliebigen Halter, wenn es wenigstens fünfstellig ist.
 
 Art. 9*
 
-Prüfung der Motorfahrräder
-
-1
-
-Motorfahrräder werden jährlich auf ihre Betriebssicherheit geprüft.
-
-2
-
-Zu kontrollieren sind insbesondere Lenkung, Bremsen und Beleuchtung.
-
-3
-
-Die Prüfung kann privaten Fachleuten übertragen werden.
+…
 
 Art. 10*
-1
 
-Zulassung der Motorfahrräder9
+Zulassung der Motorfahrräder9*
+
+1
 
 …
 
@@ -261,7 +250,7 @@ einem Kreuzzügel versehen sein.
 
 SR 221.301.
 Art. 34 ff. der eidg Verkehrsversicherungsverordnung vom 20. November 1959, SR 741.31;
-Art. 90 ff. der eidgV über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr
+Art. 90 ff. der eidg V über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr
 vom 27. Oktober 1976, SR 741.51.
 Vgl. Art. 20 ff. SVAG, sGS 711.70.
 
@@ -451,7 +440,6 @@ das Polizeikommando dies angeordnet hat. In der Stadt St.Gallen sind die Gemeind
 
 Vorbehalten bleiben die Zuständigkeiten:
 a) der politischen Gemeinde für Verfügungen nach Art. 21 dieser Verordnung,
-b) der Bundesbehörden.22
 2
 
 17
@@ -459,7 +447,6 @@ b) der Bundesbehörden.22
 19
 20
 21
-22
 
 Vgl. Art. 3 Abs. 6 des BG über den Strassenverkehr vom 19. Dezember 1958, SR 741.01;
 Art. 107 Abs. 4 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
@@ -467,11 +454,11 @@ Vgl. Art. 107 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21
 Vgl. Art. 7 GGA, sGS 0.1.
 Vgl. Art. 17 Abs. 1 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
 Vgl. Art. 101 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
-Vgl. Art. 104 Abs. 3, Art. 110 Abs. 2 und Art. 111 Abs. 2 der eidg Signalisationsverordnung
 
 7
 
 711.1
+b) der Bundesbehörden.22
 Art. 26*
 
 b) Anbringung
@@ -527,6 +514,7 @@ Grundeigentümerbeitrag
 Der Grundeigentümer, dem ein Signal besondere Vorteile verschafft, kann verpflichtet werden, an die Kosten beizutragen.
 1
 
+22
 23
 24
 25
@@ -534,6 +522,7 @@ Der Grundeigentümer, dem ein Signal besondere Vorteile verschafft, kann verpfli
 
 8
 
+Vgl. Art. 104 Abs. 3, Art. 110 Abs. 2 und Art. 111 Abs. 2 der eidg Signalisationsverordnung
 vom 5. September 1979, SR 741.21.
 Art. 6 und 8 BG über die Nationalstrassen vom 8. März 1960, SR 725.11.
 Vgl. Art. 104 Abs. 5 und Art. 113 Abs. 3 107 der eidg Signalisationsverordnung vom 5. September 1979, SR 741.21.
@@ -700,6 +689,8 @@ Art. 8
 Art. 8bis
 Art. 8ter
 Art. 9
+Art. 9
+Art. 10
 Art. 10
 Art. 10bis
 Art. 14
@@ -720,6 +711,8 @@ Art. 32
 Art. 37, Abs. 4
 Art. 37bis
 
+12
+
 Änderungstyp
 Grunderlass
 geändert
@@ -734,7 +727,9 @@ geändert
 eingefügt
 eingefügt
 geändert
+aufgehoben
 geändert
+Artikeltitel geändert
 geändert
 aufgehoben
 geändert
@@ -768,7 +763,46 @@ nGS-Fundstelle
 44–22
 44–22
 18–111
+2015-070
 47–140
+2015-070
+
+Erlassdatum
+20.11.1979
+10.08.1993
+10.10.2006
+02.12.1980
+08.10.2002
+10.10.2006
+30.06.1987
+10.10.2006
+09.10.2007
+02.12.2008
+02.12.2008
+02.12.2008
+29.11.1983
+11.08.2015
+11.09.2012
+11.08.2015
+
+Vollzugsbeginn
+01.01.1980
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2015
+01.01.2013
+01.06.2015
+
 47–140
 42–131
 42–101
@@ -788,39 +822,81 @@ nGS-Fundstelle
 23–82
 23–82
 
+11.09.2012
+09.10.2007
+10.10.2006
+02.12.1980
+02.12.1980
+09.10.2007
+10.08.1993
+05.12.2000
+30.06.1987
+30.06.1987
+10.08.1993
+09.10.2007
+05.12.2000
+11.09.2012
+30.06.1987
+11.09.2012
+22.11.1988
+22.11.1988
+
+01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+keine Angabe
+01.01.2013
+keine Angabe
+keine Angabe
+
+711.1
+* Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 20.11.1979
-10.08.1993
-10.10.2006
 02.12.1980
+02.12.1980
+02.12.1980
+29.11.1983
+30.06.1987
+30.06.1987
+30.06.1987
+30.06.1987
+22.11.1988
+22.11.1988
+10.08.1993
+10.08.1993
+10.08.1993
+05.12.2000
+05.12.2000
 08.10.2002
 10.10.2006
-30.06.1987
+10.10.2006
+10.10.2006
 10.10.2006
 09.10.2007
+09.10.2007
+09.10.2007
+09.10.2007
 02.12.2008
 02.12.2008
 02.12.2008
-29.11.1983
 11.09.2012
 11.09.2012
-09.10.2007
-10.10.2006
-02.12.1980
-02.12.1980
-09.10.2007
-10.08.1993
-05.12.2000
-30.06.1987
-30.06.1987
-10.08.1993
-09.10.2007
-05.12.2000
 11.09.2012
-30.06.1987
 11.09.2012
-22.11.1988
-22.11.1988
+11.08.2015
+11.08.2015
 
 Vollzugsbeginn
 01.01.1980
@@ -836,113 +912,31 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 01.01.2013
-keine Angabe
 01.01.2013
-keine Angabe
-keine Angabe
-
-Änderungstyp
-Grunderlass
-geändert
-
-nGS-Fundstelle
-14–93
-15–70
-
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
-20.11.1979
-01.01.1980
-02.12.1980
-keine Angabe
-
-12
+01.06.2015
+01.06.2015
 
 Bestimmung
 Erlass
 Art. 3, Abs. 1
-
-711.1
-Erlassdatum
-02.12.1980
-02.12.1980
-29.11.1983
-30.06.1987
-30.06.1987
-30.06.1987
-30.06.1987
-22.11.1988
-22.11.1988
-10.08.1993
-10.08.1993
-10.08.1993
-05.12.2000
-05.12.2000
-08.10.2002
-10.10.2006
-10.10.2006
-10.10.2006
-10.10.2006
-09.10.2007
-09.10.2007
-09.10.2007
-09.10.2007
-02.12.2008
-02.12.2008
-02.12.2008
-11.09.2012
-11.09.2012
-11.09.2012
-11.09.2012
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
-
-Bestimmung
 Art. 17bis
 Art. 17ter
 Art. 9
@@ -973,8 +967,12 @@ Art. 10
 Art. 10bis
 Art. 26
 Art. 32
+Art. 9
+Art. 10
 
 Änderungstyp
+Grunderlass
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1005,8 +1003,12 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+Artikeltitel geändert
 
 nGS-Fundstelle
+14–93
+15–70
 15–70
 15–70
 18–111
@@ -1037,5 +1039,7 @@ nGS-Fundstelle
 47–140
 47–140
 47–140
+2015-070
+2015-070
 
 13
