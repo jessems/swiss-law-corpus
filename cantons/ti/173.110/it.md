@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.110"
 title: "Regolamento dei dipendenti dello Stato"
 lang: "it"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/107002/it"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/107005/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20292"
 format: "pdf"
 ---
@@ -292,7 +292,10 @@ lavorativa è del 100%;
 c) può effettuare periodi di vacanza durante un periodo di malattia e/o infortunio (totale o
 parziale) usufruendo dei propri giorni di vacanza o di gratifica, previa autorizzazione del
 medico curante e per i casi d’infortunio anche dell’assicurazione LAINF, in ogni caso con
-comunicazione al servizio medico del personale;
+comunicazione al servizio medico del personale; i giorni di assenza per il periodo di vacanza
+sono computati quali giorni interi, di vacanza o di gratifica, anche in caso di inabilità lavorativa
+1
+parziale;
 d) deve, se l’assenza supera tre giorni consecutivi (festivi compresi), esibire un certificato
 d’inabilità lavorativa su modulo ufficiale redatto da un medico autorizzato a esercitare in
 Svizzera. Impiegati e docenti devono far pervenire, il modulo ufficiale al Servizio medico del
@@ -316,13 +319,14 @@ dall’assicurazione di base contro le malattie (LAMal); la domanda va presentat
 necessaria documentazione medica almeno 15 giorni prima dell’inizio delle stesse;
 c) decide previa richiesta scritta, con l’allegazione di un certificato medico dal primo giorno della
 presa a carico, il recupero di vacanze o di congedi per gratifica sensibilmente turbati da
+1
+
+Lett. modificata dal R 13.5.2015; in vigore dal 1.6.2015 - BU 2015, 243.
+
 malattia o da infortunio del dipendente, ammesso che ciò abbia causato il rientro anticipato al
 domicilio per problemi di salute o l’ospedalizzazione. Per i docenti il recupero è limitato ai
 congedi per gratifica;
-
-d)
-
-può chiedere al dipendente di voler far pervenire al Medico del personale, tramite il proprio
+d) può chiedere al dipendente di voler far pervenire al Medico del personale, tramite il proprio
 medico curante, un certificato medico particolareggiato o altra documentazione medica che
 specifichi l’inabilità lavorativa;
 e) esegue autonomamente visite mediche di controllo o ne dispone l’esecuzione d’intesa con i
@@ -379,11 +383,11 @@ inizia l’evento.
 2La richiesta dei congedi di cui all’art. 46 cpv. 1 lett. a), b), c), d) LORD deve essere sottoposta
 con ragionevole anticipo al proprio funzionario dirigente, accompagnata dalla relativa attestazione.
 3Il congedo è concesso nella misura in cui sia compatibile con le esigenze di servizio.
+
 4Per gli impiegati i congedi pagati vengono decisi dal servizio centrale su preavviso dei funzionari
+
 dirigenti.
-
 5Per i docenti cantonali i congedi dell’art. 47 e 48 LORD vengono decisi dal servizio centrale su
-
 preavviso del direttore dell’istituto scolastico sede di servizio e del superiore diretto, mentre i
 congedi dell’art. 46 LORD vengono decisi dal direttore dell’istituto scolastico.
 6Per i docenti comunali i congedi dell’art. 46, 47 e 48 LORD vengono decisi dall’autorità di nomina
@@ -443,10 +447,11 @@ una settimana ed è da consumare entro i 5 anni successivi.
 5La decisione relativa alla concessione del congedo pagato compete ai servizi centrali.
 6Per gli impiegati la data e la durata della gratifica devono essere preventivamente autorizzate dal
 funzionario dirigente tenuto conto delle esigenze di servizio e dei desideri dell’interessato.
+
 7La gratifica per anzianità di servizio non può essere compensata in denaro riservati i casi di
+
 cessazione del rapporto d’impiego ove, per esigenze di servizio e senza colpa del dipendente, il
 diritto maturato e non ancora estinto, non ha potuto essere goduto.
-
 Congedi non pagati per aggiornamento
 e perfezionamento
 Art. 39
@@ -503,15 +508,15 @@ di congedo annuale proporzionale alla durata del servizio prestato.
 4Il diritto ai congedi si estingue il 31 agosto dell’anno successivo.
 5I congedi sono ridotti in proporzione di un giorno ogni quattro di assenza.
 Recupero del lavoro straordinario
+
 1Il diritto al ricupero del lavoro straordinario per gli impiegati è riconosciuto dal
 Art. 45
 funzionario dirigente e comunicato dallo stesso ai servizi centrali, al più tardi entro 30 giorni dalla
 prestazione che lo ha originato. Trascorso questo termine il diritto al ricupero decade.
 2Il diritto al recupero decade dopo sei mesi dall’evento che lo ha originato.
-
 3Restano riservate le possibilità di pagamento delle ore di lavoro straordinario alle condizioni di cui
-
 agli articoli 71 cpv. 3 LORD e 17 LStip.
+
 Inchiesta disciplinare
 a) procedura
 1Le informazioni preliminari in materia disciplinare sono raccolte dal funzionario
@@ -565,15 +570,14 @@ hanno raggiunto un accordo.
 4In caso di mancata conciliazione il verbale d’udienza consegnato immediatamente alle parti vale
 quale formale comunicazione.
 Durata e calcolo del diritto allo stipendio
+
 1Il diritto allo stipendio e a eventuali indennità decorre dal giorno dell’entrata in funzione
 Art. 50
 e non dalla nomina o dal conferimento dell’incarico. I giorni festivi e i sabati all’inizio del mese
 sono considerati giorni di servizio effettivo per il dipendente che inizia effettivamente il servizio il
 giorno lavorativo successivo al giorno festivo.
 2Esso si estingue al momento della cessazione del rapporto di impiego.
-
 3Esso è sospeso durante i periodi di sospensione dalla carica, congedo non pagato, assenza per
-
 malattia e infortunio, superiori ai limiti stabiliti dall’art. 23 LStip, o durante le assenze arbitrarie.
 4Per gli impiegati le riduzioni di stipendio sono calcolate nel seguente modo:
 ore effettive di assenza x salario mensile lordo
@@ -584,6 +588,7 @@ giorni di vacanza x 1.4 x stipendio mensile
 6Per i docenti le riduzioni di stipendio sono calcolate nel seguente modo:
 giorni di assenza x stipendio mensile lordo
 giorni dell’anno scolastico/12
+
 Conversione della tredicesima mensilità
 in tempo libero
 1L’impiegato può richiedere la conversione della tredicesima mensilità in un congedo
@@ -629,14 +634,13 @@ Art. 56
 del diritto di regresso segnatamente tramite l’immediata notifica all’Ufficio degli stipendi e delle
 assicurazioni dell’evento e dei fatti rilevanti quali il terzo responsabile e le circostanze
 dell’infortunio, il corretto adempimento degli obblighi di informazione nei confronti delle
+
 assicurazioni, il rifiuto di sottoscrivere transazioni di risarcimento senza il preventivo consenso
 scritto dell’Ufficio degli stipendi e delle assicurazioni e, se richiesto, la cessione dei propri diritti allo
 Stato fino a concorrenza dello stipendio ricevuto.
 2L’omissione colpevole di tali obblighi da parte del dipendente interessato può comportare
 l’obbligo di risarcimento nei confronti dello Stato.
-
 3La surrogazione è limitata alle prestazioni e pretese connesse all’incapacità lavorativa o di
-
 guadagno nella sua funzione o in una funzione sostitutiva del dipendente.
 Aumenti straordinari di stipendio
 1L’aumento straordinario previsto dall’art. 7a cpv. 1 lett. a) LStip è concesso, sulla base
@@ -692,14 +696,14 @@ previste dalla propria funzione.
 2La supplenza degli impiegati è subordinata all’autorizzazione della Sezione delle risorse umane e
 l’indennità è concessa agli impiegati, a contare dal primo giorno, per supplenze effettive di durata
 superiore a 3 mesi.
+
 3Una funzione può essere supplita anche da più impiegati.
 4L’indennità per supplenza non è assicurabile ai fini della previdenza professionale e non crea
+
 diritti acquisiti.
 5Il conferimento dell’indennità di supplenza esclude la sostituzione del supplito e del supplente con
 personale ausiliario.
-
 6Per i docenti restano riservate le disposizioni del regolamento sulle supplenze dei docenti del 13
-
 febbraio 1996 e le altre norme applicabili.
 b) indennità
 1La supplenza temporanea di un dipendente comporta il diritto per il supplente a
@@ -757,16 +761,16 @@ di atti o omissioni legati allo svolgimento delle proprie funzioni, lo Stato pu�
 concorrenza massima di fr. 20’000.- per singolo caso, la copertura delle spese necessarie per la
 difesa del dipendente. Questa disposizione si applica anche in caso di querela penale sporta da
 un pubblico dipendente per danni subiti nell’esercizio della sua funzione.
+
 2La prestazione di cui al cpv. 1 è sempre subordinata all’assenza di possibilità di copertura di tali
+
 spese da parte di terzi privati o assicurazioni, e in particolare dell’assicurazione RC dello Stato o
 della protezione giuridica privata; essa non è cedibile.
 3Le spese di cui al cpv. 1 vengono rimborsate integralmente al momento in cui sono cresciuti in
 giudicato il decreto di non luogo a procedere, il decreto di abbandono o la sentenza di totale
 proscioglimento dall’accusa. In caso di querela penale sporta da un pubblico dipendente, il
 rimborso interviene al momento della decisione definitiva pronunciata nei confronti del querelato.
-
 4In caso di parziale responsabilità del dipendente, se ne tiene conto nel calcolo del rimborso. Lo
-
 stesso vale nei casi in cui la vertenza non si conclude con una decisione giudiziale.
 5È riservata la facoltà del Consiglio di Stato di concedere acconti sulle spese di patrocinio penale.
 6Sono dipendenti dello Stato ai sensi del presente articolo:
