@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.1"
 title: "Gesetz über die Pensionskasse des Staatspersonals"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/24033/fr"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/24035/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5411"
 format: "pdf"
 ---
@@ -192,8 +192,8 @@ mesures d’assainissement. Avant leur adoption, celles-ci sont portées à la
 connaissance du Conseil d’Etat qui donne son avis. Dans ce cadre, le
 Conseil d’Etat peut consulter la Fédération des associations du personnel
 des services publics du canton de Fribourg (ci-après : la FEDE) et
-l’Association des magistrats et des cadres supérieurs de l’Etat de Fribourg.
-L’article 14 est en outre réservé.
+l’Association des cadres supérieurs et magistrats, magistrates de l’Etat de
+Fribourg. L’article 14 est en outre réservé.
 4 Le comité informe l’autorité de surveillance et tient compte de l’avis de
 celle-ci sur les mesures d’assainissement à prendre.
 
@@ -317,18 +317,18 @@ l’Etat, ou en cas de démission, le comité avise l’autorité ou l’organe
 compétent pour la désignation d’une personne remplaçante.
 3 Les personnes salariées sont représentées au comité par six membres, dont
 cinq sont élus par l’intermédiaire de la FEDE et un, par l’intermédiaire de
-l’Association des magistrats et des cadres supérieurs de l’Etat de Fribourg.
+l’Association des cadres supérieurs et magistrats, magistrates de l’Etat de
+Fribourg.
 4 Le conseiller d’Etat-Directeur concerné ou la conseillère d’Etat-Directrice
 concernée et le ou la chef-fe du Service du personnel et d’organisation
 représentent l’employeur. Le Conseil d’Etat désigne les quatre autres
 personnes représentant l’employeur.
-5 La FEDE ainsi que l’Association des magistrats et des cadres supérieurs
-de l’Etat de Fribourg organisent l’élection des personnes qui représentent
-les personnes salariées. Il est tenu compte des diverses catégories de
-personnes salariées et de l’importance numérique de celles-ci ; le Conseil
-d’Etat fixe les règles de répartition. Quatre des membres représentant les
-personnes salariées au moins doivent être des personnes assurées de la
-Caisse.
+5 La FEDE ainsi que l’Association des cadres supérieurs et magistrats,
+magistrates de l’Etat de Fribourg organisent l’élection des personnes qui
+représentent les personnes salariées. Il est tenu compte des diverses
+catégories de personnes salariées et de l’importance numérique de cellesci ; le Conseil d’Etat fixe les règles de répartition. Quatre des membres
+représentant les personnes salariées au moins doivent être des personnes
+assurées de la Caisse.
 6 Les personnes au bénéfice de pensions de retraite de la Caisse élisent un
 représentant ou une représentante parmi les anciens collaborateurs ou
 collaboratrices de l’Etat. Cette personne participe aux séances du comité
@@ -338,13 +338,15 @@ représentant les personnes salariées et un membre représentant
 l’employeur. Le comité peut toutefois prévoir un autre mode d’attribution
 de la présidence.
 Art. 20
+
 b) Tâches générales
+
 1 Le comité est l’organe dirigeant suprême ; il exerce la surveillance et le
+
 contrôle sur la gestion et représente la Caisse à l’extérieur. Il exerce
 notamment les attributions suivantes :
 a) il élit son président ou sa présidente ;
 b) il conclut des conventions d’affiliation ;
-
 7
 
 Caisse de prévoyance du personnel de l'Etat – L
