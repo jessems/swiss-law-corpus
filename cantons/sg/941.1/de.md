@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.1"
 title: "Gerichtsgesetz"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.1/versions/989/show_as_json"
+version: "2015-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.1/versions/1885/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14101"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsgesetz
 
 (GerG)
 
-vom 02.04.1987 (Stand 25.01.2011)
+vom 02.04.1987 (Stand 01.06.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -53,6 +53,16 @@ als Gesetz:[^5]
 
 <sup>2</sup> St.Gallen, Rorschach, Rheintal, See-Gaster, Toggenburg und Wil bilden je einen Gerichtskreis. Werdenberg und Sarganserland bilden zusammen einen Gerichtskreis.
 
+###### Art. 3<sup>bis</sup>\* Richterinnen und Richter
+
+<sup>1</sup> Hauptamtliche Richterinnen oder Richter üben ihre Tätigkeit mit einem Beschäftigungsgrad von wenigstens 75 Prozent aus. Vorbehalten bleibt Art. 31<sup>bis</sup> dieses Erlasses.
+
+<sup>2</sup> Teilamtliche Richterinnen oder Richter üben ihre Tätigkeit mit einem Beschäftigungsgrad von wenigstens 40 Prozent aus.
+
+<sup>3</sup> Nebenamtliche Richterinnen oder Richter üben ihre Tätigkeit ohne feste Anstellung aus.
+
+<sup>4</sup> Ersatzrichterinnen oder Ersatzrichter und Fachrichterinnen oder Fachrichter üben ihre Tätigkeit ohne feste Anstellung aus. Vorbehalten bleibt Art. 41<sup>bis</sup> dieses Erlasses.
+
 # (2.) B. Organisation
 
 ## (2.1.) I. Gerichte\*
@@ -85,8 +95,8 @@ als Gesetz:[^5]
 
 <sup>1</sup> Dem Kreisgericht gehören als Mitglieder in der erforderlichen Zahl an:
 
-- a) hauptamtliche und fest angestellte nebenamtliche Richterinnen oder Richter;
-- b) nebenamtliche Richterinnen oder Richter ohne feste Anstellung.
+- a)\* hauptamtliche und teilamtliche Richterinnen oder Richter;
+- b)\* nebenamtliche Richterinnen oder Richter.
 
 <sup>2</sup> Das Kreisgericht ist in Abteilungen gegliedert. Es spricht Recht in der Besetzung von drei Mitgliedern. Kommt in Straffällen eine Freiheitsstrafe von mehr als fünf Jahren in Betracht, spricht es Recht in der Besetzung von fünf Mitgliedern.
 
@@ -94,7 +104,7 @@ als Gesetz:[^5]
 
 ###### Art. 7\* Einzel- und Familienrichterinnen oder -richter
 
-<sup>1</sup> Als Einzelrichterinnen oder Einzelrichter und als Familienrichterinnen oder Familienrichter amten hauptamtliche und fest angestellte nebenamtliche Richterinnen oder Richter.
+<sup>1</sup> Als Einzelrichterinnen oder Einzelrichter und als Familienrichterinnen oder Familienrichter amten hauptamtliche und teilamtliche Richterinnen oder Richter.\*
 
 ###### Art. 8\* …
 
@@ -151,7 +161,7 @@ als Gesetz:[^5]
 
 ###### Art. 16\* Verwaltungsrekurskommission
 
-<sup>1</sup> Der Verwaltungsrekurskommission gehören als Mitglieder haupt- und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl an. Für die Beurteilung besonderer Streitigkeiten werden ihr Fachrichterinnen oder Fachrichter beigegeben.
+<sup>1</sup> Der Verwaltungsrekurskommission gehören als Mitglieder hauptamtliche, teilamtliche und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl an. Für die Beurteilung besonderer Streitigkeiten werden ihr Fachrichterinnen oder Fachrichter beigegeben.\*
 
 <sup>2</sup> Die Verwaltungsrekurskommission ist in Abteilungen und Kammern gegliedert. Sie spricht Recht in Dreierbesetzung.
 
@@ -159,7 +169,7 @@ als Gesetz:[^5]
 
 ###### Art. 17\* Versicherungsgericht
 
-<sup>1</sup> Dem Versicherungsgericht gehören als Mitglieder haupt- und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl an. Für die Tätigkeit als gesetzliches Schiedsgericht werden ihm Fachrichterinnen oder Fachrichter beigegeben.
+<sup>1</sup> Dem Versicherungsgericht gehören als Mitglieder hauptamtliche, teilamtliche und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl an. Für die Tätigkeit als gesetzliches Schiedsgericht werden ihm Fachrichterinnen oder Fachrichter beigegeben.\*
 
 <sup>2</sup> Das Versicherungsgericht ist in Abteilungen und Kammern gegliedert. Es spricht Recht in Dreierbesetzung. Als Schiedsgericht entscheidet es in Fünferbesetzung. Für einfache Fälle können Einzelrichterentscheide vorgesehen werden.
 
@@ -167,7 +177,7 @@ als Gesetz:[^5]
 
 ###### Art. 18\* Verwaltungsgericht
 
-<sup>1</sup> Dem Verwaltungsgericht gehören als Mitglieder eine hauptamtliche Präsidentin oder ein hauptamtlicher Präsident sowie Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter in der erforderlichen Zahl an. Es spricht Recht in Fünferbesetzung.
+<sup>1</sup> Dem Verwaltungsgericht gehören als Mitglieder eine hauptamtliche Präsidentin oder ein hauptamtlicher Präsident sowie teilamtliche Richterinnen oder Richter, nebenamtliche Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter in der erforderlichen Zahl an. Es spricht Recht in Fünferbesetzung.\*
 
 <sup>2</sup> Die Mitglieder der Verwaltungsrekurskommission und des Versicherungsgerichtes sind ausserordentliche Ersatzrichterinnen oder Ersatzrichter.
 
@@ -177,7 +187,11 @@ als Gesetz:[^5]
 
 ###### Art. 20\* Wahlorgane 1. Stimmberechtigte des Gerichtskreises
 
-<sup>1</sup> Die Stimmberechtigten der politischen Gemeinden des Gerichtskreises wählen die Präsidentin oder den Präsidenten des Kreisgerichtes und die Richterinnen oder Richter des Kreisgerichtes.
+<sup>1</sup> Die Stimmberechtigten der politischen Gemeinden des Gerichtskreises wählen als Mitglieder des Kreisgerichtes:\*
+
+- a)\* die Präsidentin oder den Präsidenten;
+- b)\* die hauptamtlichen und die teilamtlichen Richterinnen oder Richter;
+- c)\* die nebenamtlichen Richterinnen oder Richter.
 
 ###### Art. 21\* …
 
@@ -203,7 +217,7 @@ als Gesetz:[^5]
 - b) die Handelsrichterinnen oder Handelsrichter;
 - c) …
 - d) die Präsidentin oder den Präsidenten und die weiteren Mitglieder der Anklagekammer;
-- e) die haupt- und nebenamtlichen Richterinnen oder Richter sowie die Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes;
+- e)\* die hauptamtlichen, teilamtlichen und nebenamtlichen Richterinnen oder Richter sowie die Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes;
 - f) die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Verwaltungsgerichtes.
 
 ###### Art. 25\* Wahlfähigkeit a) im Allgemeinen
@@ -214,9 +228,9 @@ als Gesetz:[^5]
 
 <sup>3</sup> Fachrichterinnen und Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes müssen nicht im örtlichen Zuständigkeitsbereich wohnen.
 
-###### Art. 26\* b) hauptamtliche und fest angestellte nebenamtliche Mitglieder des Kreisgerichtes
+###### Art. 26\* b) hauptamtliche und teilamtliche Mitglieder des Kreisgerichtes\*
 
-<sup>1</sup> Als hauptamtliches oder fest angestelltes nebenamtliches Mitglied des Kreisgerichtes ist wählbar, wer:
+<sup>1</sup> Als hauptamtliches oder teilamtliches Mitglied des Kreisgerichtes ist wählbar, wer:\*
 
 - a) ein juristisches Studium mit dem Lizentiat oder dem Master einer schweizerischen Hochschule abgeschlossen hat oder im Besitz eines schweizerischen Anwaltspatents ist. Die Voraussetzung erfüllt auch, wer über einen anderen Hochschulabschluss oder Fähigkeitsausweis verfügt, den die Präsidentin oder der Präsident des Kantonsgerichtes als gleichwertig anerkannt hat;
 - b) über wenigstens drei Jahre Berufserfahrung in der Rechtspflege oder Advokatur verfügt.
@@ -267,9 +281,9 @@ als Gesetz:[^5]
 
 ###### Art. 31<sup>bis</sup>\* abis) Herabsetzung des Beschäftigungsgrades
 
-<sup>1</sup> Das Kantonsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Mitglieder um höchstens 20 Prozent und denjenigen der Präsidentin oder des Präsidenten des Kreisgerichtes um höchstens 35 Prozent herabsetzen.
+<sup>1</sup> Das Kantonsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Mitglieder um höchstens 20 Prozent und denjenigen der Präsidentin oder des Präsidenten des Kreisgerichtes um höchstens 25 Prozent herabsetzen.\*
 
-<sup>2</sup> Das Verwaltungsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Präsidentin oder seines hauptamtlichen Präsidenten um höchstens 20 Prozent und denjenigen der hauptamtlichen Richterinnen oder Richter der Verwaltungsrekurskommission sowie des Versicherungsgerichtes um höchstens 35 Prozent herabsetzen.
+<sup>2</sup> Das Verwaltungsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Präsidentin oder seines hauptamtlichen Präsidenten um höchstens 20 Prozent und denjenigen der hauptamtlichen Richterinnen oder Richter der Verwaltungsrekurskommission sowie des Versicherungsgerichtes um höchstens 25 Prozent herabsetzen.\*
 
 <sup>3</sup> Kantonsgericht und Verwaltungsgericht können den herabgesetzten Beschäftigungsgrad im Rahmen des Stellenplans erhöhen.
 
@@ -277,7 +291,7 @@ als Gesetz:[^5]
 
 ###### Art. 33\* c) Kreisgericht
 
-<sup>1</sup> Das Kreisgericht bestimmt im Rahmen des Stellenplans den Beschäftigungsgrad der Richterinnen oder Richter und wählt aus der Mitte der hauptamtlichen und der fest angestellten nebenamtlichen Richterinnen oder Richter:
+<sup>1</sup> Das Kreisgericht bestimmt im Rahmen des Stellenplans den Beschäftigungsgrad der Richterinnen oder Richter und wählt aus der Mitte der hauptamtlichen und der teilamtlichen Richterinnen oder Richter:\*
 
 - a) die Vizepräsidentin oder den Vizepräsidenten des Kreisgerichtes;
 - b) die Präsidentinnen oder Präsidenten einer Abteilung;
@@ -326,31 +340,31 @@ als Gesetz:[^5]
 
 <sup>1</sup> Richterinnen oder Richter, Gerichtsschreiberinnen oder Gerichtsschreiber und Personal dürfen weder mit den Beteiligten noch mit Personen, die sich für diese verwenden, hängige Fälle erörtern, soweit das Gesetz es nicht vorsieht.
 
-###### Art. 40\* Nebenbeschäftigung a) hauptamtliche und fest angestellte nebenamtliche Richterinnen oder Richter
+###### Art. 40\* Nebenbeschäftigung a) hauptamtliche und teilamtliche Richterinnen oder Richter\*
 
-<sup>1</sup> Hauptamtliche und fest angestellte nebenamtliche Richterinnen oder Richter sowie Gerichtsschreiberinnen oder Gerichtsschreiber dürfen keine Nebenbeschäftigung ausüben, welche die Amtsausübung beeinträchtigen kann.
+<sup>1</sup> Hauptamtliche und teilamtliche Richterinnen oder Richter sowie Gerichtsschreiberinnen oder Gerichtsschreiber dürfen keine Nebenbeschäftigung ausüben, welche die Amtsausübung beeinträchtigen kann.\*
 
 <sup>2</sup> Untersagt ist insbesondere:
 
 - a) hauptamtlichen Richterinnen oder Richtern die anwaltliche, sachwalterische und treuhänderische Tätigkeit, die Wirtschafts- oder Rechtsberatung von Unternehmungen und Verbänden sowie die selbständige unternehmerische Tätigkeit;
-- b) fest angestellten nebenamtlichen Richterinnen oder Richtern und Gerichtsschreiberinnen oder Gerichtsschreibern eines Gerichtes die Vertretung von Beteiligten an diesem;
-- c) Richterinnen oder Richtern der Verwaltungsrechtspflege die Tätigkeit im gleichen Sachgebiet in der Staatsverwaltung, für welches das entsprechende Gericht zuständig ist.
+- b)\* teilamtlichen Richterinnen oder Richtern und Gerichtsschreiberinnen oder Gerichtsschreibern eines Gerichtes die Vertretung von Beteiligten an diesem;
+- c)\* hauptamtlichen und teilamtlichen Richterinnen oder Richtern der Verwaltungsrechtspflege die Tätigkeit im gleichen Sachgebiet in der Staatsverwaltung, für welches das entsprechende Gericht zuständig ist.
 
-<sup>3</sup> Hauptamtliche Richterinnen oder Richter bedürfen der Bewilligung der zuständigen Aufsichtsbehörde und fest angestellte nebenamtliche Richterinnen oder Richter sowie Gerichtsschreiberinnen oder Gerichtsschreiber machen dieser Mitteilung, wenn sie:
+<sup>3</sup> Hauptamtliche Richterinnen oder Richter bedürfen der Bewilligung der zuständigen Aufsichtsbehörde und teilamtliche Richterinnen oder Richter sowie Gerichtsschreiberinnen oder Gerichtsschreiber machen dieser Mitteilung, wenn sie:\*
 
 - 1. eine weitere Erwerbstätigkeit ausüben;
 - 2. dem Verwaltungsrat einer Handelsgesellschaft oder einer Genossenschaft mit wirtschaftlichem Zweck angehören.
 
-###### Art. 41\* b) nebenamtliche Richterinnen oder Richter ohne feste Anstellung
+###### Art. 41\* b) nebenamtliche Richterinnen oder Richter\*
 
-<sup>1</sup> Nebenamtliche Mitglieder der Kreisgerichte dürfen in ihrem Gerichtskreis nicht als Anwältin oder Anwalt oder als Rechtsagentin oder Rechtsagent tätig sein.
+<sup>1</sup> Nebenamtliche Richterinnen oder Richter der Kreisgerichte dürfen in ihrem Gerichtskreis nicht als Anwältin oder Anwalt oder als Rechtsagentin oder Rechtsagent tätig sein.\*
 
-###### Art. 41<sup>bis</sup>\* Feste Anstellung nebenamtlicher Richterinnen oder Richter
+###### Art. 41<sup>bis</sup>\* Feste Anstellung von Ersatzrichterinnen oder Ersatzrichtern sowie von Fachrichterinnen oder Fachrichtern\*
 
 <sup>1</sup> Nach den Dienst- und Besoldungsvorschriften für das Staatspersonal können fest angestellt werden:
 
-- a) Ersatzrichterinnen oder Ersatzrichter des Kantonsgerichtes und nebenamtliche Richterinnen oder Richter der Kreisgerichte, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht;
-- b) nebenamtliche Richterinnen oder Richter des Verwaltungsgerichtes sowie nebenamtliche Richterinnen oder Richter und Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht. Das Verwaltungsgericht ist zuständig.
+- a)\* Ersatzrichterinnen oder Ersatzrichter des Kantonsgerichtes, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht;
+- b)\* Ersatzrichterinnen oder Ersatzrichter des Verwaltungsgerichtes sowie Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht. Das Verwaltungsgericht ist zuständig.
 
 ###### Art. 42\* Ergänzendes Recht
 
@@ -567,7 +581,12 @@ als Gesetz:[^5]
 - d) der Handelsrichterinnen oder Handelsrichter;
 - e) der Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter des Verwaltungsgerichtes.
 
-<sup>2</sup> Er legt für jedes Kreisgericht eine Mindestzahl und eine Höchstzahl der Richterinnen oder Richter fest. Das Kantonsgericht bestimmt vor der Wahl die Zahl der zu wählenden Richterinnen oder Richter.
+<sup>2</sup> Er legt für jedes Kreisgericht eine Mindestzahl und eine Höchstzahl der Richterinnen oder Richter fest.\*
+
+<sup>3</sup> Das Kantonsgericht bestimmt vor der Wahl die Zahl der zu wählenden:\*
+
+- a) hauptamtlichen und teilamtlichen Richterinnen oder Richter;
+- b) nebenamtlichen Richterinnen oder Richter.
 
 ###### Art. 98\* b) Verordnung
 
@@ -657,7 +676,7 @@ Vor Vollzugsbeginn dieses Erlasses nach bisherigem Recht angeordnete Prozesshand
 
 3. Für Richter, die bisher fest angestellt waren, gelten die Wählbarkeitsvoraussetzungen nach Art. 26 dieses Erlasses nicht.
 
-Das Kreisgericht kann Richter, die bisher Familienrichter waren und wieder als Richter des Kreisgerichtes gewählt wurden, auch ohne feste Anstellung als Familienrichter wählen.
+Das Kreisgericht kann Richter, die bisher Familienrichter waren und wieder als nebenamtliche Richter des Kreisgerichtes gewählt wurden, als Familienrichter wählen.
 
 nGS 46-39
 
@@ -669,6 +688,7 @@ nGS 46-39
 | Art. 1 | geändert | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 2 | geändert | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 3 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 3<sup>bis</sup> | eingefügt | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Gliederungstitel 2.1. | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Gliederungstitel 2.1.1. | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 4 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
@@ -676,7 +696,10 @@ nGS 46-39
 | Gliederungstitel 2.1.2. | geändert | 38–54 | 07.11.2002 | *keine Angabe* |
 | Art. 5 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 6 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 6, Abs. 1, a) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 6, Abs. 1, b) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 7 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 7, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 8 | aufgehoben | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 9 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 10 | eingefügt | 44–52 | 01.06.2008 | *keine Angabe* |
@@ -687,17 +710,27 @@ nGS 46-39
 | Art. 14 | aufgehoben | 44–52 | 01.06.2008 | 01.01.2011 |
 | Art. 15 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 16 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 16, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 17 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 17, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 18 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 18, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Gliederungstitel 2.2. | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 19 | aufgehoben | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 20 | geändert | 44–52 | 01.01.2008 | *keine Angabe* |
+| Art. 20, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 20, Abs. 1, a) | eingefügt | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 20, Abs. 1, b) | eingefügt | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 20, Abs. 1, c) | eingefügt | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 21 | aufgehoben | 38–54 | 07.11.2002 | *keine Angabe* |
 | Art. 22 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 23 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 24 | geändert | 44–52 | 01.06.2008 | 01.01.2011 |
+| Art. 24, Abs. 1, e) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 25 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 26 | eingefügt | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 26 | Artikeltitel geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 26, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 27 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 27 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 28 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
@@ -705,15 +738,28 @@ nGS 46-39
 | Art. 30 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 31 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 31<sup>bis</sup> | eingefügt | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 31<sup>bis</sup>, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 31<sup>bis</sup>, Abs. 2 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 32 | aufgehoben | 38–54 | 07.11.2002 | *keine Angabe* |
 | Art. 33 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 33, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 34 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 37 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 38 | geändert | 44–52 | 01.06.2008 | 01.01.2011 |
 | Art. 39 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 40 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 40 | Artikeltitel geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 40, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 40, Abs. 2, b) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 40, Abs. 2, c) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 40, Abs. 3 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 41 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 41 | Artikeltitel geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 41, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 41<sup>bis</sup> | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 41<sup>bis</sup> | Artikeltitel geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 41<sup>bis</sup>, Abs. 1, a) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 41<sup>bis</sup>, Abs. 1, b) | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 42 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 43 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 44 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
@@ -771,6 +817,8 @@ nGS 46-39
 | Art. 95 | aufgehoben | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 96 | aufgehoben | 45–99 | 15.06.2010 | *keine Angabe* |
 | Art. 97 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 97, Abs. 2 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
+| Art. 97, Abs. 3 | eingefügt | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 98 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 99 | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 110, Abs. 1, b) | geändert | 30–87 | 22.06.1995 | *keine Angabe* |
@@ -890,6 +938,35 @@ nGS 46-39
 | 15.06.2010 | *keine Angabe* | Art. 96 | aufgehoben | 45–99 |
 | 25.01.2011 | *keine Angabe* | Art. 27 | geändert | 47–31 |
 | 25.01.2011 | *keine Angabe* | Art. 42 | geändert | 47–31 |
+| 29.04.2014 | 01.06.2015 | Art. 3<sup>bis</sup> | eingefügt | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 6, Abs. 1, a) | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 6, Abs. 1, b) | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 7, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 16, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 17, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 18, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 20, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 20, Abs. 1, a) | eingefügt | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 20, Abs. 1, b) | eingefügt | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 20, Abs. 1, c) | eingefügt | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 24, Abs. 1, e) | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 26 | Artikeltitel geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 26, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 31<sup>bis</sup>, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 31<sup>bis</sup>, Abs. 2 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 33, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 40 | Artikeltitel geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 40, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 40, Abs. 2, b) | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 40, Abs. 2, c) | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 40, Abs. 3 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 41 | Artikeltitel geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 41, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 41<sup>bis</sup> | Artikeltitel geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 41<sup>bis</sup>, Abs. 1, a) | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 41<sup>bis</sup>, Abs. 1, b) | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 97, Abs. 2 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 97, Abs. 3 | eingefügt | 2015-049 |
 
 [^1]: ABl 1986, 861.
 [^2]: ABl 1986, 1944.
