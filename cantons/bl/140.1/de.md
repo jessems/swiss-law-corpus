@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.1"
 title: "Dekret zum Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.1/versions/1072/show_as_json"
+version: "2015-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.1/versions/1271/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3199"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>zum Verwaltungsorganisationsgesetz \*
 
-Vom 06.06.1983 (Stand 01.01.2015)
+Vom 06.06.1983 (Stand 01.06.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -113,6 +113,7 @@ beschliesst:
 - 36. Steuerverwaltung
 - 37. Tiefbauamt
 - 38. Amt für Geoinformation
+- 39. \* Zentrale Informatik
 
 <sup>2</sup> Ausserdem hat jede Direktion ein Generalsekretariat. \*
 
@@ -190,7 +191,7 @@ GS 28.448
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/661)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/932)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -217,6 +218,8 @@ GS 28.448
 | 16.01.2014 | 01.01.2015 | § 3a Abs. 1, Bst. e. | geändert | GS 2014.048 |
 | 16.01.2014 | 01.01.2015 | § 3a Abs. 1, Bst. f. | eingefügt | GS 2014.048 |
 | 16.01.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.048 |
+| 16.04.2015 | 01.06.2015 | § 4 Abs. 1, Bst. 39. | eingefügt | GS 2015.026 |
+| 16.04.2015 | 01.06.2015 | Anhang 1 | Inhalt geändert | GS 2015.026 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -239,10 +242,12 @@ GS 28.448
 | § 3a Abs. 2 | 18.10.2012 | 01.07.2013 | geändert | GS 38.338 |
 | § 4 | 17.11.2011 | 01.01.2012 | totalrevidiert | GS 37.879 |
 | § 4 Abs. 1, Bst. 3. | 21.03.2013 | 01.04.2013 | aufgehoben | GS 38.96 |
+| § 4 Abs. 1, Bst. 39. | 16.04.2015 | 01.06.2015 | eingefügt | GS 2015.026 |
 | § 4 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | GS 34.257 |
 | § 12a | 09.09.1985 | 01.10.1985 | eingefügt | GS 29.87 |
 | § 12b | 17.12.1996 | 31.12.1996 | eingefügt | GS 32.721 |
 | Anhang 1 | 16.01.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.048 |
+| Anhang 1 | 16.04.2015 | 01.06.2015 | Inhalt geändert | GS 2015.026 |
 
 [^1]: SGS 140, GS 28.436
 [^2]: GS 18.17, aufgehoben (GS 28.502).
