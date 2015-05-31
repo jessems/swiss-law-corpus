@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo)"
 lang: "it"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20120306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20120306-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 giugno 19522
 Istrumento d’adesione depositato dalla Svizzera il 19 dicembre 1952
 Entrata in vigore per la Svizzera il 19 dicembre 1952
 
-(Stato 6 marzo 2012)
+(Stato 1° giugno 2015)
 
 I Governi firmatari della presente Convenzione,
 considerando l’opportunità di assicurare ai loro regimi doganali la massima concordanza e uniformità e, sopra tutto di studiare i problemi inerenti allo sviluppo e al
@@ -30,6 +30,7 @@ convinti che il promovimento tra i Governi della cooperazione in queste materie,
 tenuto conto dei fattori economici e della tecnica doganale che essa comporta,
 sarebbe vantaggioso per il commercio internazionale,
 hanno convenuto quanto segue:
+
 Art. I
 È istituito un Consiglio di cooperazione doganale, qui di seguito chiamato «Consiglio».
 Art. II
@@ -54,8 +55,7 @@ rappresentino. Questi delegati possono essere assistiti da consiglieri.
 
 RU 1953 42; FF 1952 I 525 ediz. ted. 533 ediz. franc.
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1953 41
 
@@ -64,7 +64,7 @@ RU 1953 41
 0.631.121.2
 d. –
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Il Consiglio può ammettere nel suo seno, come osservatori, rappresentanti di
 paesi non membri o di organizzazioni internazionali.
@@ -131,11 +131,11 @@ tuttavia, nessun Membro del Consiglio sarà tenuto a fornire informazioni confid
 2
 
 RU 1960 307. La Svizzera ha denunciato questa conv. con effetto dal 31 dic. 1988
-(RU 1988 1299). Vedi ora la conv. internazionale del 14 giu. 1983 sul sistema
+(RU 1988 1299). Vedi ora la Conv. internazionale del 14 giu. 1983 sul sistema
 armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
-La Svizzera non ha aderito a questa Convenzione.
+La Svizzera non ha aderito a questa Conv.
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
 0.631.121.2
 
@@ -199,17 +199,17 @@ partecipare alla votazione sulle questioni concernenti l’interpretazione e
 l’applicazione delle Convenzioni in vigore, indicate nell’articolo III, lettera
 d, che precede, se queste non gli sono applicabili, né sugli emendamenti a
 tali convenzioni;
-RU 1960 307. La Svizzera ha denunciato questa conv. con effetto dal 31 dic. 1988
-(RU 1988 1299). Vedi ora la conv. internazionale del 14 giu. 1983 sul sistema
+RU 1960 307. La Svizzera ha denunciato questa Conv. con effetto dal 31 dic. 1988
+(RU 1988 1299). Vedi ora la Conv. internazionale del 14 giu. 1983 sul sistema
 armonizzato di designazione e di codificazione delle merci (RS 0.632.11).
-La Svizzera non ha aderito a questa Convenzione.
+La Svizzera non ha aderito a questa Conv.
 
 3
 
 0.631.121.2
 b. –
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 con riserva dell’articolo VI, lettera b, le decisioni del Consiglio sono prese a
 maggioranza dei due terzi dei membri presenti che dispongono del voto
@@ -272,7 +272,7 @@ abbia adempito i suoi obblighi pecuniari;
 
 4
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
 d. –
 
@@ -334,7 +334,7 @@ I Governi degli Stati che non hanno firmato la presente Convenzione vi possono a
 
 0.631.121.2
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 b. –
 
@@ -388,7 +388,7 @@ tutti i Governi firmatari e aderenti.
 
 6
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
 0.631.121.2
 Allegato
@@ -447,7 +447,7 @@ Gli archivi del Consiglio e, in genere, tutti i documenti di sua proprietà o in
 
 0.631.121.2
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Sezione 6
 Senza essere soggetto a controllo, a regolamento o a moratoria il Consiglio può:
@@ -499,7 +499,7 @@ La corrispondenza ufficiale e le altre comunicazioni ufficiali del consiglio non
 
 8
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
 0.631.121.2
 
@@ -559,7 +559,7 @@ l’immunità può essere tolta senza pregiudizio dello scopo per il quale è st
 
 0.631.121.2
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Sezione 15
 Le disposizioni delle Sezioni 12 e 13 non sono opponibili alle autorità dello Stato di
@@ -618,7 +618,7 @@ del Consiglio e non per il loro profitto personale. Il Segretario generale può 
 
 10
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
 0.631.121.2
 
@@ -678,7 +678,7 @@ Sezione 18, nessuna decisione d’espulsione potrà essere presa senza l’appro
 
 0.631.121.2
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 non potrà concederla prima d’aver udito il Segretario generale del Consiglio;
 quest’ultimo avrà inoltre il diritto d’intervenire a favore della persona contro
@@ -715,7 +715,7 @@ per completare nei rapporti con le stesse le disposizioni del presente Allegato.
 
 12
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
 0.631.121.2
 
@@ -752,7 +752,7 @@ mutasse.
 
 0.631.121.2
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 In fede di che, i sottoscritti, debitamente autorizzati dai loro rispettivi Governi,
 hanno firmato il presente Protocollo.
@@ -765,9 +765,9 @@ Governi firmatari e a tutti i Governi che firmeranno la Convenzione oppure vi ad
 
 0.631.121.2
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
-Campo di applicazione il 6 marzo 20127
+Campo d’applicazione il 1° giugno 20157
 Stati partecipanti
 
 Ratifica
@@ -809,6 +809,9 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
+Cina
+Hong Konga b
+Macaoa c
 
 10 agosto
 31 agosto
@@ -846,6 +849,9 @@ Cile
 1° gennaio
 16 febbraio
 1° luglio
+18 luglio
+1° luglio
+7 luglio
 
 7
 
@@ -887,6 +893,9 @@ Entrata in vigore
 1993 A
 2005 A
 1966 A
+1983 A
+1987
+1993
 
 10 agosto
 31 agosto
@@ -924,6 +933,9 @@ Entrata in vigore
 1° gennaio
 16 febbraio
 1° luglio
+18 luglio
+1° luglio
+7 luglio
 
 2004
 1992
@@ -961,9 +973,12 @@ Entrata in vigore
 1993
 2005
 1966
+1983
+1987
+1993
 
 RU 1974 1455, 1981 542, 1983 1319, 1986 718, 1987 1015, 1989 313, 1990 1492, 1991
-2335, 2004 767, 2005 3895, 2007 1403, 2010 31 e 2012 1657.
+2335, 2004 767, 2005 3895, 2007 1403, 2010 31, 2012 1657 e 2015 1839.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -971,16 +986,13 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.631.121.2
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Cina
-Hong Konga b
-Macaoa c
 Cipro
 Colombia
 Comore
@@ -988,7 +1000,7 @@ Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
@@ -1023,10 +1035,10 @@ Honduras
 India
 Indonesia
 Iran
+Iraq
+Irlanda
+Islanda
 
-18 luglio
-1° luglio
-7 luglio
 31 agosto
 1° luglio
 1° luglio
@@ -1069,14 +1081,14 @@ Iran
 15 febbraio
 30 aprile
 16 ottobre
+6 giugno
+23 settembre
+15 febbraio
 
 16
 
 Entrata in vigore
 
-1983 A
-1987
-1993
 1967 A
 1993 A
 1993 A
@@ -1119,10 +1131,10 @@ Entrata in vigore
 1971 A
 1957 A
 1959 A
+1990 A
+1952 A
+1971
 
-18 luglio
-1° luglio
-7 luglio
 31 agosto
 1° luglio
 1° luglio
@@ -1165,10 +1177,10 @@ Entrata in vigore
 15 febbraio
 30 aprile
 16 ottobre
+6 giugno
+4 novembre
+15 febbraio
 
-1983
-1987
-1993
 1967
 1993
 1993
@@ -1211,19 +1223,21 @@ Entrata in vigore
 1971
 1957
 1959
+1990
+1952
+1971
 
 0.631.121.2
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Iraq
-Irlanda
-Islanda
+Entrata in vigore
+
 Israele
 Italia
 Kazakstan
@@ -1262,10 +1276,14 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Oman
+Paesi Bassi
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Palestina
 
-6 giugno
-23 settembre
-15 febbraio
 23 maggio
 20 novembre
 30 giugno
@@ -1304,12 +1322,9 @@ Oman
 6 agosto
 16 maggio
 11 settembre
+23 gennaio
+1° luglio
 
-Entrata in vigore
-
-1990 A
-1952 A
-1971
 1958 A
 1952
 1992 A
@@ -1348,10 +1363,9 @@ Entrata in vigore
 1951
 1963 A
 2000 A
+1953
+2001
 
-6 giugno
-4 novembre
-15 febbraio
 23 maggio
 20 novembre
 30 giugno
@@ -1390,10 +1404,9 @@ Entrata in vigore
 4 novembre
 16 maggio
 11 settembre
+23 gennaio
+1° luglio
 
-1990
-1952
-1971
 1958
 1952
 1992
@@ -1432,24 +1445,39 @@ Entrata in vigore
 1952
 1963
 2000
+1953
+2001
 
+1° luglio
+1° luglio
+16 novembre
+24 marzo
+
+2001
+2001
+1955 A
+2015 A
+
+1° luglio
+1° luglio
+16 novembre
+24 marzo
+
+2001
+2001
+1955
+2015
 17
 
 0.631.121.2
 
-Ordinamento generale
+Ordinamento generale delle dogane
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Paesi Bassi
-Curaçao
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Sint Maarten
-Pakistan
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -1473,11 +1501,13 @@ Singapore
 Siria
 Slovacchia
 Slovenia
+Somalia
 Spagna
 Sri Lanka
 Stati Uniti*
 Sudafrica
 Sudan
+Sudan del Sud
 Svezia
 Svizzera
 Swaziland
@@ -1489,22 +1519,11 @@ Togo
 Tonga
 Trinidad e Tobago
 Tunisia
+Turchia
+Turkmenistan
+Ucraina
+Uganda
 
-23 gennaio
-1° luglio
-
-1953
-2001
-
-23 gennaio
-1° luglio
-
-1953
-2001
-
-1° luglio
-1° luglio
-16 novembre
 8 marzo
 18 marzo
 3 ottobre
@@ -1528,11 +1547,13 @@ Tunisia
 3 novembre
 1° gennaio
 7 settembre
+4 ottobre
 13 luglio
 29 maggio
 5 novembre
 24 marzo
 8 giugno
+18 luglio
 17 ottobre
 19 dicembre
 15 maggio
@@ -1544,10 +1565,15 @@ Tunisia
 1° luglio
 15 ottobre
 20 luglio
+6 giugno
+17 maggio
+26 giugno
+3 novembre
 
-2001
-2001
-1955 A
+18
+
+Entrata in vigore
+
 1996 A
 2002 A
 1969 A
@@ -1571,11 +1597,13 @@ Tunisia
 1959 A
 1993 A
 1992 A
+2012 A
 1952 A
 1967 A
 1970 A
 1964 A
 1960 A
+2012 A
 1952
 1952 A
 1981 A
@@ -1587,10 +1615,11 @@ Tunisia
 2005 A
 1973 A
 1966 A
+1951 A
+1993 A
+1992 A
+1964 A
 
-1° luglio
-1° luglio
-16 novembre
 8 marzo
 18 marzo
 3 ottobre
@@ -1614,11 +1643,13 @@ Tunisia
 3 novembre
 1° gennaio
 7 settembre
+4 ottobre
 4 novembre
 29 maggio
 5 novembre
 24 marzo
 8 giugno
+18 luglio
 4 novembre
 19 dicembre
 15 maggio
@@ -1630,10 +1661,11 @@ Tunisia
 1° luglio
 15 ottobre
 20 luglio
+4 novembre
+17 maggio
+26 giugno
+3 novembre
 
-2001
-2001
-1955
 1996
 2002
 1969
@@ -1657,11 +1689,13 @@ Tunisia
 1959
 1993
 1992
+2012
 1952
 1967
 1970
 1964
 1960
+2012
 1952
 1952
 1981
@@ -1673,24 +1707,20 @@ Tunisia
 2005
 1973
 1966
-
-18
-
-Entrata in vigore
+1952
+1993
+1992
+1964
 
 0.631.121.2
 
-Consiglio di cooperazione doganale
+Consiglio di cooperazione doganale. Cost. istitutiva
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
-Turchia
-Turkmenistan
-Ucraina
-Uganda
 Ungheria
 Uruguay
 Uzbekistan
@@ -1701,10 +1731,6 @@ Yemen
 Zambia
 Zimbabwe
 
-6 giugno
-17 maggio
-26 giugno
-3 novembre
 16 settembre
 16 settembre
 28 luglio
@@ -1716,13 +1742,13 @@ Zimbabwe
 19 marzo
 
 *
+a
+b
+
+c
 
 Entrata in vigore
 
-1951 A
-1993 A
-1992 A
-1964 A
 1968 A
 1977 A
 1992 A
@@ -1733,10 +1759,6 @@ Entrata in vigore
 1978 A
 1981 A
 
-4 novembre
-17 maggio
-26 giugno
-3 novembre
 16 settembre
 16 settembre
 28 luglio
@@ -1747,10 +1769,6 @@ Entrata in vigore
 27 settembre
 19 marzo
 
-1952
-1993
-1992
-1964
 1968
 1977
 1992
@@ -1764,16 +1782,11 @@ Entrata in vigore
 Riserve e dichiarazioni, vedi qui appresso.
 Ammissione giusta l’art. IIa)ii) della Conv.
 Dal 13 lug. 1987 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
-una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
+dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 Dal 7 lug. 1993 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una
 dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è una
 Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
-
-a
-b
-
-c
 
 Riserve e dichiarazioni
 Australia
@@ -1795,10 +1808,11 @@ Stati Uniti
 Gli Stati Uniti d’America accettano gli obblighi contemplati nell’articolo XIII della
 convenzione e del suo allegato solamente nella misura in cui gli Stati Uniti
 d’America accordano generalmente privilegi e immunità alle organizzazioni pubbliche internazionali designate in virtù della propria legislazione.
+
 19
 
 0.631.121.2
 
 20
 
-Ordinamento generale
+Ordinamento generale delle dogane

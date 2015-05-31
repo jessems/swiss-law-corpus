@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Konvention vom 15. Dezember 1950 betreffend die Gründung eines Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens (mit Anhang und Prot.)"
 lang: "de"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20120306-de-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20150601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19522
 Schweizerische Beitrittsurkunde hinterlegt am 19. Dezember 1952
 In Kraft getreten für die Schweiz am 19. Dezember 1952
 
-(Stand am 6. März 2012)
+(Stand am 1. Juni 2015)
 
 Die Signatarstaaten vorliegender Konvention,
 in Erwägung, dass es zweckmässig sei, in ihren Zollsystemen eine höchstmögliche
@@ -31,6 +31,7 @@ in der Überzeugung, dass es im Interesse des internationalen Handels liegt, die
 zwischenstaatliche Zusammenarbeit auf diesem Gebiet sowohl in Bezug auf die
 wirtschaftlichen Faktoren als auch auf das damit verbundene Zollverfahren zu fördern,
 haben beschlossen:
+
 Art. I
 Es wird ein Rat für die Zusammenarbeit auf dem Gebiete des Zollwesens, in der
 Folge «Zollrat» genannt, geschaffen.
@@ -47,7 +48,6 @@ b. –
 
 Die Regierung eines Zollgebietes, die gemäss Paragraph a (ii) selbständiges
 Mitglied des Zollrates ist, verliert ihre Mitgliedschaft im Zollrat, wenn ihr
-der Rücktritt durch die Vertragspartei mitgeteilt wird, welche für dieses Gebiet hinsichtlich seiner diplomatischen Beziehungen verantwortlich ist.
 
 AS 1953 42; BBl 1952 I 525
 1
@@ -62,6 +62,7 @@ AS 1953 41
 
 Zollordnung im allgemeinen
 
+der Rücktritt durch die Vertragspartei mitgeteilt wird, welche für dieses Gebiet hinsichtlich seiner diplomatischen Beziehungen verantwortlich ist.
 c. –
 
 Jedes Mitglied des Zollrates ernennt einen Delegierten und einen oder mehrere Suppleanten, die seine Vertretung im Zollrat übernehmen. Diesem Delegierten können Berater beigegeben werden.
@@ -111,10 +112,6 @@ g. –
 den beteiligten Regierungen von Amtes wegen oder auf Antrag hin Auskünfte oder Gutachten über jene Zollfragen zu übermitteln, die sich innerhalb des
 Rahmens der allgemeinen Zweckbestimmungen der vorliegenden Konvention bewegen, und diesbezügliche Empfehlungen zu unterbreiten;
 
-h. –
-
-mit den andern zwischenstaatlichen Organisationen in Fragen zusammenzuarbeiten, die in seine Zuständigkeit fallen.
-
 3
 
 4
@@ -126,10 +123,14 @@ AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündig
 Harmonisierte System zur Bezeichnung und Codierung der Waren (SR 0.632.11).
 Die Schweiz ist dieser Vereinbarung nicht beigetreten.
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
+
+h. –
 
 0.631.121.2
+
+mit den andern zwischenstaatlichen Organisationen in Fragen zusammenzuarbeiten, die in seine Zuständigkeit fallen.
 
 Art. IV
 Die Mitglieder des Zollrates sind gehalten, diesem auf Verlangen hin alle Auskünfte
@@ -170,17 +171,11 @@ Generalsekretariat die nötigen Weisungen hinsichtlich seines Finanzgebarens.
 Art. VII
 a. –
 
-Als Sitz des Zollrates wird Brüssel bestimmt;
-
-b. –
-
-der Zollrat, das Ständige Technische Komitee und die durch den Zollrat
-bestellten Komitees können auch an einem andern Orte als dem Sitz des
-Zollrates tagen, sofern der Zollrat dies bestimmt;
-
 5
 
 6
+
+Als Sitz des Zollrates wird Brüssel bestimmt;
 
 AS 1960 295. Die Schweiz hat dieses Abk. mit Wirkung per 31. Dez. 1988 gekündigt
 (AS 1988 1299). Siehe heute das Internationale Übereink. vom 14. Juni 1983 über das
@@ -190,9 +185,16 @@ Die Schweiz ist dieser Vereinbarung nicht beigetreten.
 3
 
 0.631.121.2
-c. –
 
 Zollordnung im allgemeinen
+
+b. –
+
+der Zollrat, das Ständige Technische Komitee und die durch den Zollrat
+bestellten Komitees können auch an einem andern Orte als dem Sitz des
+Zollrates tagen, sofern der Zollrat dies bestimmt;
+
+c. –
 
 der Zollrat tritt mindestens zweimal jährlich zusammen; seine erste Zusammenkunft hat spätestens drei Monate nach Inkrafttreten der vorliegenden
 Konvention stattzufinden.
@@ -238,19 +240,19 @@ das Ständige Technische Komitee tritt mindestens viermal jährlich zusammen.
 Art. XI
 a. –
 
+4
+
 Der Zollrat ernennt einen Generalsekretär und einen Adjunkten des Generalsekretärs und bestimmt deren Befugnisse, Pflichten, Anstellungsbedingungen und die Dauer ihrer Amtstätigkeit;
+
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
 b. –
 
+0.631.121.2
+
 der Generalsekretär ernennt das Verwaltungspersonal des Generalsekretariates. Die Personalbestände und das Beamtenstatut bedürfen der Genehmigung
 des Zollrates.
-
-4
-
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
-
-0.631.121.2
 
 Art. XII
 a. –
@@ -360,8 +362,8 @@ Beitrittsstaaten sowie dem Generalsekretär zur Kenntnis bringen;
 
 6
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
 0.631.121.2
 
@@ -444,8 +446,8 @@ legislativer Zwangsvollstreckung befreit.
 
 8
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
 0.631.121.2
 
@@ -557,8 +559,8 @@ f.
 
 was ihr persönliches Gepäck betrifft, dieselben Immunitäten und Erleichterungen, wie sie ranggleichen Mitgliedern diplomatischer Missionen zugebilligt werden.
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
 0.631.121.2
 
@@ -659,8 +661,8 @@ c.
 
 Unverletzlichkeit aller Drucksachen und Schriftstücke.
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
 0.631.121.2
 
@@ -732,8 +734,8 @@ Bestimmungen des vorliegenden Anhanges ergänzen.
 
 14
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
 0.631.121.2
 
@@ -784,10 +786,10 @@ wird, welche davon beglaubigte Abschriften an alle Signatar- und Beitrittsstaate
 
 0.631.121.2
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
-Geltungsbereich am 6. März 20127
+Geltungsbereich am 1. Juni 20157
 Vertragsstaaten
 
 Ratifikation
@@ -832,6 +834,7 @@ Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
+Dominikanische Republik
 
 10. August
 2004 B
@@ -898,6 +901,8 @@ Deutschland
 19. Oktober
 1951
 4. November 1952
+28. Juli
+2004 B
 
 10. August
 2004
@@ -963,11 +968,13 @@ Deutschland
 2. September 1963
 4. November 1952
 4. November 1952
+28. Juli
+2004
 
 7
 
 AS 1974 1455, 1981 542, 1983 1319, 1986 718, 1987 1015, 1989 313, 1990 1492,
-1991 2335, 2004 767, 2005 3895, 2007 1403, 2010 31 und 2012 1657.
+1991 2335, 2004 767, 2005 3895, 2007 1403, 2010 31, 2012 1657 und 2015 1839.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -984,7 +991,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
@@ -1029,9 +1035,8 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
+Kroatien
 
-28. Juli
-2004 B
 19. März
 2008 B
 16. Dezember 1997 B
@@ -1114,9 +1119,9 @@ Korea (Süd-)
 1972 B
 2. Juli
 1968 B
+1. Juli
+1993 B
 
-28. Juli
-2004
 19. März
 2008
 16. Dezember 1997
@@ -1198,13 +1203,15 @@ Korea (Süd-)
 1972
 2. Juli
 1968
+1. Juli
+1993
 
 18
 
 0.631.121.2
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
 Vertragsstaaten
 
@@ -1213,7 +1220,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Kroatien
 Kuba
 Kuwait
 Laos
@@ -1255,11 +1261,10 @@ Norwegen
 Oman
 Österreich
 Pakistan
+Palästina
 Panama
 Papua-Neuguinea
 
-1. Juli
-1993 B
 11. Juli
 1988 B
 4. Oktober
@@ -1322,8 +1327,6 @@ Papua-Neuguinea
 1. Juli
 2001
 
-1. Juli
-1993
 11. Juli
 1988
 4. Oktober
@@ -1400,6 +1403,8 @@ Papua-Neuguinea
 21. Januar
 1953 B
 16. November 1955 B
+24. März
+2015 B
 8. März
 1996 B
 18. März
@@ -1418,6 +1423,8 @@ Papua-Neuguinea
 21. Januar
 1953
 16. November 1955
+24. März
+2015
 8. März
 1996
 18. März
@@ -1457,11 +1464,13 @@ Simbabwe
 Singapur
 Slowakei
 Slowenien
+Somalia
 Spanien
 Sri Lanka
 St. Lucia
 Südafrika
 Sudan
+Südsudan
 Swasiland
 Syrien
 Tadschikistan
@@ -1478,8 +1487,6 @@ Türkei
 Turkmenistan
 Uganda
 Ukraine
-Ungarn
-Uruguay
 
 3. Oktober
 1969 B
@@ -1520,6 +1527,8 @@ Uruguay
 1. Januar
 1993 B
 7. September 1992 B
+4. Oktober
+2012 B
 13. Juli
 1952 B
 29. Mai
@@ -1530,6 +1539,8 @@ Uruguay
 1964 B
 8. Juni
 1960 B
+18. Juli
+2012 B
 15. Mai
 1981 B
 3. November 1959 B
@@ -1558,8 +1569,6 @@ Uruguay
 3. November 1964 B
 26. Juni
 1992 B
-16. September 1968 B
-16. September 1977 B
 
 3. Oktober
 1969
@@ -1599,6 +1608,8 @@ Uruguay
 1. Januar
 1993
 7. September 1992
+4. Oktober
+2012
 4. November 1952
 29. Mai
 1967
@@ -1608,6 +1619,8 @@ Uruguay
 1964
 8. Juni
 1960
+18. Juli
+2012
 15. Mai
 1981
 3. November 1959
@@ -1635,15 +1648,13 @@ Uruguay
 3. November 1964
 26. Juni
 1992
-16. September 1968
-16. September 1977
 
 20
 
 0.631.121.2
 
-Gründung eines Rates für die Zusammenarbeit
-auf dem Gebiet des Zollwesens
+Gründung eines Rates
+für die Zusammenarbeit auf dem Gebiet des Zollwesens. Konv.
 
 Vertragsstaaten
 
@@ -1652,6 +1663,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ungarn
+Uruguay
 Usbekistan
 Vanuatu
 Venezuela
@@ -1662,6 +1675,8 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+16. September 1968 B
+16. September 1977 B
 28. Juli
 1992 B
 17. November 2009 B
@@ -1678,6 +1693,8 @@ Zypern
 31. August
 1967 B
 
+16. September 1968
+16. September 1977
 28. Juli
 1992
 17. November 2009
@@ -1720,7 +1737,8 @@ bezüglich Artikel VI Abschnitt 17b der Anlage zu der Konvention ist die
 Regierung des Commonwealth von Australien in Übereinstimmung mit ihrer
 Praxis nicht in der Lage, die Beamten des Rates, die Aufenthalter (residents)
 Australiens im Sinne der australischen Einkommensteuergesetzgebung sind,
-von den australischen Steuern auf Gehältern und sonstigen Bezügen, die ihnen vom Rat ausbezahlt werden, zu befreien;
+von den australischen Steuern auf Gehältern und sonstigen Bezügen, die
+ihnen vom Rat ausbezahlt werden, zu befreien;
 
 b.
 
