@@ -3,16 +3,16 @@ jurisdiction: "TG"
 number: "131.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/89467/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/188737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18063"
 format: "pdf"
 ---
 
 131.1
 
-Gesetz über die Gemeinden
-vom 5. Mai 1999 (Stand 1. August 2014)
+Gesetz über die Gemeinden (GemG)
+vom 5. Mai 1999 (Stand 1. Juni 2015)
 
 1. Geltungsbereich
 § 1
@@ -57,7 +57,7 @@ vorsieht;
 
 131.1
 
-Gesetz über die Gemeinden (GemG)
+GemG
 
 6.
 Wahl der Rechnungsprüfungskommission;
@@ -86,8 +86,9 @@ Einladung
 2 Mit der Einladung sind die Traktanden und in der Regel die Anträge der Gemeindebehörde bekanntzugeben.
 § 7
 Vorsitz
-1 Den Vorsitz in der Gemeindeversammlung führt der Gemeindeammann oder die
-Frau Gemeindeammann der Politischen Gemeinde, der Präsident oder die Präsidentin der Schul- oder der Bürgergemeinde.
+1 Den Vorsitz in der Gemeindeversammlung führt der Gemeindepräsident oder die
+Gemeindepräsidentin der Politischen Gemeinde, der Präsident oder die Präsidentin
+der Schul- oder der Bürgergemeinde. *
 2 Der oder die Vorsitzende kann Teilnehmende, welche die ordnungsgemässe Durchführung der Versammlung stören, nach Ermahnung wegweisen.
 3 Der oder die Vorsitzende ist berechtigt, eine Versammlung aufzulösen, wenn die
 ordnungsgemässe Durchführung nicht gewährleistet ist.
@@ -100,7 +101,7 @@ die Einladung zur Versammlung;
 
 2
 
-Gesetz über die Gemeinden (GemG)
+GemG
 
 2.
 3.
@@ -131,7 +132,7 @@ gewähren.
 § 12
 Abstimmungen und Wahlen
 1 Abstimmungen und Wahlen richten sich nach dem Gesetz über das Stimm- und
-Wahlrecht1)
+Wahlrecht (StWG)1)
 2 Die Gemeindebehörde kann zu Angelegenheiten im Kompetenzbereich der
 Gemeinde Konsultativabstimmungen durchführen. Für diese ist das Gesetz über das
 Stimm- und Wahlrecht nicht verbindlich. Der Rechtsmittelweg ist ausgeschlossen. *
@@ -143,16 +144,16 @@ Volksabstimmung unterliegen.
 
 1)
 
-161.1
+RB 161.1
 
 3
 
 131.1
 
-Gesetz über die Gemeinden (GemG)
+GemG
 
-Im übrigen gelten die Vorschriften der Kantonsverfassung 1) und des Gesetzes über
-das Stimm- und Wahlrecht2) betreffend Verfahren bei Volksinitiativen sinngemäss.
+Im übrigen gelten die Vorschriften der Kantonsverfassung (KV) 1) und des StWG
+betreffend Verfahren bei Volksinitiativen sinngemäss.
 2
 
 2.2. Gemeindeparlament
@@ -169,8 +170,8 @@ Stimme und Antragsrecht teil.
 § 16
 Volksabstimmung
 1 Die Gemeindeordnung bestimmt die Beschlüsse des Gemeindeparlamentes, die der
-obligatorischen oder fakultativen Volksabstimmung unterliegen. Der Voranschlag ist
-mindestens der fakultativen Volksabstimmung zu unterstellen.
+obligatorischen oder fakultativen Volksabstimmung unterliegen. Der Voranschlag
+ist mindestens der fakultativen Volksabstimmung zu unterstellen.
 2 Das Begehren um Durchführung einer Volksabstimmung kommt zustande, wenn
 ein Zehntel oder ein in der Gemeindeordnung festgesetzter kleinerer Teil der Stimmberechtigten die Abstimmung verlangt.
 3 Die Gemeindeordnung kann ein Behördenreferendum vorsehen.
@@ -182,27 +183,30 @@ Mitgliederzahl
 2 Das Minimum sind fünf Mitglieder.
 § 18
 Beginn der Amtsdauer
-1 Der Regierungsrat regelt den Beginn der Amtsdauer 3)
+1 Der Regierungsrat regelt den Beginn der Amtsdauer 2)
+
 1)
 2)
-3)
 
 4
 
-101
-161.1
+RB 101
 ABl. 1999, Seite 1867.
-
-Gesetz über die Gemeinden (GemG)
 
 131.1
 
+GemG
+
 § 19
+
 Amtsübergabe
-1 Beim Amtsantritt sind neugewählten Mitgliedern der Gemeindebehörde die Akten
+
+Beim Amtsantritt sind neugewählten Mitgliedern der Gemeindebehörde die Akten
 geordnet zu übergeben.
 2 Über die Amtsübergabe von Vorsitzenden der Gemeindebehörde ist ein Protokoll
 zu erstellen.
+1
+
 § 20
 Befugnisse
 1 Die Gemeindebehörde besorgt alle Gemeindeangelegenheiten, soweit sie nicht
@@ -219,24 +223,24 @@ Haushaltführung
 1 Die Gemeindebehörde führt den Gemeindehaushalt.
 § 23
 Rechnungswesen
-1 Der Regierungsrat erlässt Vorschriften über das Rechnungswesen der Gemeinden 2).
+1 Der Regierungsrat erlässt Vorschriften über das Rechnungswesen der Gemeinden 1).
 § 24
 Rechnungsprüfung
 1 Die Prüfung der Jahresrechnung und der Buchhaltung obliegt einer verwaltungsunabhängigen Rechnungsprüfungskommission.
 2 Die Kommission ist berechtigt, die Vorlage der Bücher und Belege und alle Auskünfte zu verlangen, soweit sie dies für eine einwandfreie Prüfung als notwendig erachtet. Sie hat insbesondere Einsicht in die Staatssteuertabelle und die Rückstandsliste, nicht aber in die Steuerakten.
 § 25 *
 
-2)
+1)
 
 …
 
-131.2
+RB 131.21
 
 5
 
 131.1
 
-Gesetz über die Gemeinden (GemG)
+GemG
 
 2.5. Unternehmen
 § 26
@@ -246,7 +250,7 @@ Organisatorische Verselbständigung
 Öffentlich-rechtliche Unternehmen
 1 Die Politischen Gemeinden können Gemeindeaufgaben öffentlich-rechtlichen Körperschaften, Anstalten oder Stiftungen übertragen.
 2 Der Haushalt richtet sich nach den Vorschriften über das Rechnungswesen der
-Gemeinden1). Das Reglement kann eigene Abschreibungsvorschriften vorsehen.
+Gemeinden. Das Reglement kann eigene Abschreibungsvorschriften vorsehen.
 § 28
 Privatrechtliche Unternehmen
 1 Die Politischen Gemeinden können Gemeindeaufgaben privatrechtlichen Unternehmen übertragen.
@@ -254,7 +258,7 @@ Privatrechtliche Unternehmen
 § 29
 Vertrag
 1 Die Übertragung von Gemeindeaufgaben auf öffentlich-rechtliche oder privatrechtliche Unternehmen ist in einem Vertrag schriftlich zu regeln.
-2 Bestehende Verhältnisse ohne schriftliche Verträge sind innert fünf Jahren seit In krafttreten dieses Gesetzes zu regeln. Kommt innert dieser Frist kein schriftlicher
+2 Bestehende Verhältnisse ohne schriftliche Verträge sind innert fünf Jahren seit Inkrafttreten dieses Gesetzes zu regeln. Kommt innert dieser Frist kein schriftlicher
 Vertrag zustande, trifft das Departement die notwendigen Anordnungen.
 § 30
 Rückübertragung
@@ -266,19 +270,16 @@ die Vorschriften über die Enteignung anwendbar.
 2.6. Weitere Bestimmungen
 § 31
 Bildung einer neuen Gemeinde
-1 Die Stimmberechtigten einer neu zu bildenden Gemeinde können die Gemeinde ordnung verabschieden, bevor die zuständige kantonale Instanz über die Bildung der
+1 Die Stimmberechtigten einer neu zu bildenden Gemeinde können die Gemeindeordnung verabschieden, bevor die zuständige kantonale Instanz über die Bildung der
 neuen Gemeinde befindet.
-1)
 
 6
 
-131.2
-
-Gesetz über die Gemeinden (GemG)
+GemG
 
 131.1
 
-Die Wahl der Gemeindebehörden wird nach dem Beschluss der zuständigen kanto nalen Instanz, aber vor dem Inkrafttreten der Neubildung, durchgeführt.
+Die Wahl der Gemeindebehörden wird nach dem Beschluss der zuständigen kantonalen Instanz, aber vor dem Inkrafttreten der Neubildung, durchgeführt.
 2
 
 § 32
@@ -326,7 +327,7 @@ Archiv
 131.1
 2
 
-Gesetz über die Gemeinden (GemG)
+GemG
 
 Der Regierungsrat erlässt Vorschriften über das Archivwesen 1).
 
@@ -353,7 +354,8 @@ Rechtsnatur
 1 Der Zweckverband ist eine öffentlich-rechtliche Körperschaft zur Erfüllung bestimmter Gemeindeaufgaben.
 § 40
 Statuten
-1 Nebst dem in § 39 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch2) verlangten Mindestinhalt regeln die Statuten:
+1 Nebst dem in § 39 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch
+(EG ZGB)2) verlangten Mindestinhalt regeln die Statuten:
 1.
 Zahl der Delegierten und deren Stimmen;
 2.
@@ -365,10 +367,10 @@ Zusammensetzung des Vorstandes;
 
 8
 
-131.4
-210.1
+RB 131.4
+RB 210.1
 
-Gesetz über die Gemeinden (GemG)
+GemG
 
 131.1
 
@@ -414,22 +416,21 @@ die Behörden oder Vorstände eines Viertels der Verbandsmitglieder;
 2.
 ein Zwanzigstel der Stimmberechtigten des Verbandes.
 2 Die Vorlage ist angenommen, wenn die Mehrheit der Stimmenden und der Verbandsmitglieder zustimmt.
-3 Die Bestimmungen des Gesetzes über das Stimm- und Wahlrecht 1) für Volksbegehren in den Gemeinden gelten sinngemäss.
-
-1)
-
-161.1
+3 Die Bestimmungen des StWG für Volksbegehren in den Gemeinden gelten sinngemäss.
 
 9
 
 131.1
-
-Gesetz über die Gemeinden (GemG)
-
 § 45
+
+GemG
+
 Haushalt
-1 Legen die Statuten keine anderen Grundsätze der Haushaltführung fest, richtet sich
-der Haushalt nach den Vorschriften über das Rechnungswesen der Gemeinden 2).
+
+Legen die Statuten keine anderen Grundsätze der Haushaltführung fest, richtet sich
+der Haushalt nach den Vorschriften über das Rechnungswesen der Gemeinden.
+1
+
 § 46
 Interkantonale Zweckverbände
 1 Interkantonale Zweckverbände können durch die Statuten dem Recht eines anderen
@@ -458,27 +459,26 @@ notwendigen Anordnungen.
 § 49
 Änderungen im Bestand
 1 Änderungen im Bestand der Bürgergemeinden bedürfen der Genehmigung des Regierungsrates.
-
-2)
+§ 50
+Nutzung des Bürgergutes
+1 Die Verwaltung und Nutzung des Bürgergutes richtet sich nach der Ertragskraft
+unter Wahrung der Substanz.
 
 10
 
-131.2
-
-Gesetz über die Gemeinden (GemG)
+GemG
 
 131.1
 
-§ 50
-Nutzung des Bürgergutes
-1 Die Verwaltung und Nutzung des Bürgergutes richtet sich nach der Ertragskraft unter Wahrung der Substanz.
-2 Die Gemeindeordnung legt die weiteren Grundsätze der Verwaltung und Nutzung
+Die Gemeindeordnung legt die weiteren Grundsätze der Verwaltung und Nutzung
 fest.
+2
+
 § 51
 Erwerb des Anteilsrechtes
 1 Wer Bürger oder Bürgerin einer Politischen Gemeinde ist und in dieser wohnt,
 kann bei der entsprechenden Bürgergemeinde das Anteilsrecht erwerben.
-2 Die Einkaufstaxe beträgt Fr. 1000.–, sofern die Gemeindeversammlung nicht eine
+2 Die Einkaufstaxe beträgt Fr. 1'000, sofern die Gemeindeversammlung nicht eine
 tiefere Taxe oder den Verzicht auf eine Taxe beschliesst.
 3 Der Erwerb des Anteilsrechtes durch Ehegatten und volljährig gewordene Kinder
 von Berechtigten richtet sich nach der Gemeindeordnung.
@@ -495,35 +495,33 @@ Rechtes Rekurs erheben gegen:
 1.
 allgemein verbindliche Erlasse aller Gemeindeorgane;
 2.
-Beschlüsse der obersten Gemeindeorgane im Einzelfall, die keine anfechtbaren Entscheide im Sinne des Gesetzes über die Verwaltungsrechtspflege 1) sind.
+Beschlüsse der obersten Gemeindeorgane im Einzelfall, die keine anfechtbaren Entscheide im Sinne des Gesetzes über die Verwaltungsrechtspflege
+(VRG)1) sind.
 2 Im übrigen gelten die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege.
 § 54
 Aufsichtsrechtliche Massnahmen des Departements
 1 Das Departement eröffnet eine aufsichtsrechtliche Untersuchung aufgrund einer
 Aufsichtsbeschwerde, einer Anzeige oder von Amtes wegen.
-
+2 Soweit Anordnungen oder Unterlassungen von Gemeinden nicht im Rahmen ordentlicher Rechtsmittelverfahren zu prüfen sind, kann das Departement:
+1.
+der Gemeinde Weisungen erteilen, wenn ein rechtswidriger Zustand besteht
+oder wesentliche öffentliche Interessen verletzt sind;
 1)
 
-170.1
+RB 170.1
 
 11
 
 131.1
 
-Gesetz über die Gemeinden (GemG)
+GemG
 
-Soweit Anordnungen oder Unterlassungen von Gemeinden nicht im Rahmen ordentlicher Rechtsmittelverfahren zu prüfen sind, kann das Departement:
-1.
-der Gemeinde Weisungen erteilen, wenn ein rechtswidriger Zustand besteht
-oder wesentliche öffentliche Interessen verletzt sind;
 2.
 ersatzweise Anordnungen treffen.
 3 Der Gemeinde ist Gelegenheit zu geben, die Mängel von sich aus zu beheben.
-2
-
 § 55
 Genehmigungspflicht
-1 Reglemente der Gemeinden bedürfen der Genehmigung, soweit dies in der Verfas sung oder einem Gesetz vorgesehen ist.
+1 Reglemente der Gemeinden bedürfen der Genehmigung, soweit dies in der Verfassung oder einem Gesetz vorgesehen ist.
 2 Genehmigungsbedürftige Reglemente können beim Departement zur Vorprüfung
 eingereicht werden.
 
@@ -535,17 +533,19 @@ eingereicht werden.
 § 57
 Anpassung der Gemeindeordnung
 1 Die Gemeinden passen ihre Gemeindeordnungen, soweit diese nicht mit den Bestimmungen dieses Gesetzes übereinstimmen, innert drei Jahren nach dessen Inkrafttreten an.
-§ 58 *
+§ 58
 Sitzansprüche von Gemeindeteilen
-1 Die Gemeindeordnung kann vorsehen, dass einzelnen Gemeindeteilen ein Anspruch auf eine bestimmte Zahl von Sitzen in der Gemeindebehörde zusteht.
+1 Die Gemeindeordnung kann vorsehen, dass einzelnen Gemeindeteilen ein Anspruch auf eine bestimmte Zahl von Sitzen in der Gemeindebehörde zusteht. *
 2 Diese Regelung ist auf die im Zeitpunkt des Zusammenschlusses laufende sowie
-auf die beiden folgenden Amtsdauern beschränkt.
+auf die beiden folgenden Amtsdauern beschränkt. *
 § 58a * Wahlverfahren bei Sitzansprüchen
 1 In Gemeinden mit Sitzansprüchen gelten die Bestimmungen über das Mehrheitswahlverfahren mit folgenden Einschränkungen:
 1.
 Personen aus dem anspruchsberechtigten Gemeindeteil sind auch dann
 gewählt, wenn sie nach den Bestimmungen über das Mehrheitswahlverfahren
 trotz Erreichen des absoluten Mehrs als überzählig ausscheiden würden, soweit sonst der Anspruch nicht gewahrt wäre.
+2.
+Erreichen nicht genügend Personen aus dem anspruchsberechtigten Gemeindeteil das absolute Mehr, erfolgt ein zweiter Wahlgang. Soweit der Sitzanspruch erneut nicht erfüllt wird, gelten die Personen mit der höchsten Stimmenzahl aus dem anspruchsberechtigten Gemeindeteil als gewählt.
 
 1)
 
@@ -553,40 +553,35 @@ trotz Erreichen des absoluten Mehrs als überzählig ausscheiden würden, soweit
 
 Änderung bisherigen Rechtes, ABl. 1999, Seite 982 ff.
 
-Gesetz über die Gemeinden (GemG)
-
-2.
+GemG
 
 3.
 
 131.1
 
-Erreichen nicht genügend Personen aus dem anspruchsberechtigten Gemeindeteil das absolute Mehr, erfolgt ein zweiter Wahlgang. Soweit der Sitzanspruch erneut nicht erfüllt wird, gelten die Personen mit der höchsten Stim menzahl aus dem anspruchsberechtigten Gemeindeteil als gewählt.
 Kann infolge Ablehnung der Wahl ein Sitzanspruch nicht erfüllt werden, entfällt er für den dritten Wahlgang.
 
 § 59
 Inkrafttreten
 1 Dieses Gesetz tritt auf einen durch den Regierungsrat festzusetzenden Zeitpunkt in
-Kraft1).
-
-1)
-
-In Kraft gesetzt auf den 1. Januar 2000.
+Kraft.
 
 13
 
 131.1
 
-Gesetz über die Gemeinden (GemG)
+GemG
 
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
 § 1a
 § 3 Abs. 1, 7.
+§ 7 Abs. 1
 § 12 Abs. 2
 § 25
-§ 58
+§ 58 Abs. 1
+§ 58 Abs. 2
 § 58a
 
 14
@@ -595,8 +590,10 @@ Beschluss
 05.05.1999
 07.05.2003
 20.12.2000
+03.12.2014
 12.02.2014
 31.08.2005
+07.05.2003
 07.05.2003
 07.05.2003
 
@@ -604,8 +601,10 @@ Inkrafttreten
 01.01.2000
 01.01.2004
 01.01.2002
+01.06.2015
 01.08.2014
 01.01.2006
+01.01.2004
 01.01.2004
 01.01.2004
 
@@ -614,22 +613,28 @@ Erstfassung
 eingefügt
 aufgehoben
 geändert
+geändert
 aufgehoben
+geändert
+geändert
+eingefügt
 
 Amtsblatt
 ABl. 36/1999
 ABl. 19/2003
 ABl. 1/2001
+ABl. 50/2014
 ABl. 8/2014
 ABl. 36/2005
 ABl. 19/2003
 ABl. 19/2003
+ABl. 19/2003
+
+GemG
 
 131.1
 
-Anhang:
-(Fassung gemäss G vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar
-2011.)
+Anhang1)
 
 Politische Gemeinden gemäss § 1a
 
@@ -647,6 +652,10 @@ Romanshorn
 Salmsach
 Sommeri
 Uttwil
+
+1)
+
+Fassung gemäss GemG vom 17. Juni 2009, in Kraft gesetzt auf den 1. Januar 2011.
 
 1
 
@@ -679,6 +688,10 @@ Wagenhausen
 Warth-Weiningen
 
 2
+
+GemG
+
+GemG
 
 131.1
 
@@ -741,3 +754,5 @@ Wuppenau
 Zihlschlacht-Sitterdorf
 
 4
+
+GemG
