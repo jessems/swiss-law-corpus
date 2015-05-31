@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "10"
 title: "Stimmrechtsgesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/57004/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/57006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10788"
 format: "pdf"
 ---
 
 Nr. 10
 Stimmrechtsgesetz
-vom 25. Oktober 1988* (Stand 1. Juli 2014)
+vom 25. Oktober 1988* (Stand 1. Juni 2015)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 16. April 1985 1, 2
@@ -3445,8 +3445,7 @@ Der Gesuchsteller hat nur Anspruch auf Entlassung, wenn ein Entlassungsgrund nac
 § 156 Absatz 2a oder c gegeben ist oder wenn die Entlassung im Interesse des Gemeinwesens liegt. 247
 3
 
-Über Entlassungsgesuche von Mitgliedern des Kantonsrates und des Regierungsrates
-entscheidet der Kantonsrat.
+Über Entlassungsgesuche von Mitgliedern des Kantonsrates entscheidet der Kantonsrat. 248
 
 3. Stimmrechtsbeschwerde
 § 158
@@ -3464,19 +3463,22 @@ Die Stimmrechtsbeschwerde ist zulässig gegen Stimmrechtsentscheide der Gemeinde
 
 2
 
-Die Beschwerdefrist beträgt 10 Tage. Vorbehalten bleibt Artikel 77 Absatz 2 des Bundesgesetzes über die politischen Rechte. 248
+Die Beschwerdefrist beträgt 10 Tage. Vorbehalten bleibt Artikel 77 Absatz 2 des Bundesgesetzes über die politischen Rechte. 249
 3
 
 Berechtigt zur Stimmrechtsbeschwerde sind der Betroffene, der Gesuchsteller, die in
 der Gemeinde Stimmberechtigten und die in der Gemeinde organisierten politischen
 Parteien.
 4
+
 Stimmrechtsbeschwerden, die der Regierungsrat bis zum Abstimmungstag nicht entschieden hat, sind wie Beschwerden nach § 160 weiter zu behandeln.
 
 247
 248
+249
 
 Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
+Fassung gemäss Änderung vom 16. März 2015, in Kraft seit dem 1. Juni 2015 (G 2015 161).
 Fassung gemäss Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
 
 Nr. 10
@@ -3506,7 +3508,7 @@ Berechtigt zur Stimmrechtsbeschwerde sind die Stimmberechtigten und die im Kreis
 der Wahl oder Abstimmung organisierten politischen Parteien.
 5
 
-Vorbehalten bleibt Artikel 77 Absatz 2 des Bundesgesetzes über die politischen Rechte. 249
+Vorbehalten bleibt Artikel 77 Absatz 2 des Bundesgesetzes über die politischen Rechte. 250
 
 § 161
 
@@ -3523,7 +3525,7 @@ Die Vorschriften über die Stimmrechtsbeschwerde bei Wahlen und Abstimmungen
 
 § 162
 
-Stimmrechtsbeschwerde bei Volksbegehren und Referenden der Gemeinden 250
+Stimmrechtsbeschwerde bei Volksbegehren und Referenden der Gemeinden 251
 
 1
 
@@ -3534,29 +3536,29 @@ b. gegen die Ungültigerklärung oder Änderung einer Unterschriftenliste bei ih
 c. gegen die Verweigerung einer Stimmrechtsbescheinigung durch den Gemeinderat
 (§ 139),
 
-249
+250
 
 Eingefügt durch Änderung vom 21. März 1994, in Kraft seit dem 1. Oktober 1994 (G 1994 189).
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die
 Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden
 zu den Absätzen 3 und 4.
 
-250
+251
 
 58
 
 Nr. 10
 
 d. gegen Entscheide und Beschlüsse der Behörden von Gemeinden und Gemeindeverbänden, die das Nichtzustandekommen (§ 141), die Ungültigkeit (§ 141; §§ 39 und
-43 des Gemeindegesetzes) oder den Rückzug eines Volksbegehrens (§ 146) feststellen, 251
+43 des Gemeindegesetzes) oder den Rückzug eines Volksbegehrens (§ 146) feststellen, 252
 e. wegen andern Unregelmässigkeiten bei der Behandlung von Volksbegehren.
 2
 
 Bei Referenden der Gemeinden ist die Stimmrechtsbeschwerde zulässig
 a. gegen den Entscheid des Regierungsrates, der das Nichtzustandekommen des Referendums feststellt (§ 146d),
-b. wegen anderen Unregelmässigkeiten bei der Behandlung des Referendums. 252
+b. wegen anderen Unregelmässigkeiten bei der Behandlung des Referendums. 253
 3
-Die Beschwerdefrist beträgt in den Fällen der Absätze 1a und b 10 Tage und im übrigen 20 Tage. 253
+Die Beschwerdefrist beträgt in den Fällen der Absätze 1a und b 10 Tage und im übrigen 20 Tage. 254
 4
 
 Zur Stimmrechtsbeschwerde sind berechtigt
@@ -3566,7 +3568,7 @@ b. wegen Ungültigerklärung oder Änderung einer Unterschriftenliste bei der Vo
 c. wegen Verweigerung der Stimmrechtsbescheinigung der Betroffene und das Initiativ- oder Referendumskomitee,
 d. wegen Feststellung des Nichtzustandekommens, der Ungültigkeit oder des Rückzugs eines Volksbegehrens das Initiativ- oder Referendumskomitee und jeder Unterzeichner,
 e. wegen Unregelmässigkeiten bei der Behandlung des Referendums der Gemeinden
-die betroffenen Gemeinden. 254
+die betroffenen Gemeinden. 255
 
 § 163
 
@@ -3583,13 +3585,9 @@ der öffentlichen Bekanntmachung.
 
 Vorbehalten bleibt ferner § 160 Absatz 2.
 
-251
+252
 
 Fassung gemäss Gemeindegesetz vom 4. Mai 2004, in Kraft seit dem 1. Januar 2005 (G 2004 381).
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die
-Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden
-zu den Absätzen 3 und 4.
-253
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die
 Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden
 zu den Absätzen 3 und 4.
@@ -3597,7 +3595,11 @@ zu den Absätzen 3 und 4.
 Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die
 Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden
 zu den Absätzen 3 und 4.
-252
+255
+Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 247), wurden die
+Sachüberschrift neu gefasst und die Absätze 2 und 4e eingefügt. Die bisherigen Absätze 2 und 3 wurden
+zu den Absätzen 3 und 4.
+253
 
 Nr. 10
 
@@ -3640,25 +3642,25 @@ Bei Aufhebung einer Wahl oder Abstimmung trifft der Regierungsrat die nötigen A
 § 166
 
 Verwaltungsrechtspflegegesetz
-Soweit dieses Gesetz die Stimmrechtsbeschwerden nicht ordnet, gilt das Verwaltungsrechtspflegegesetz 255 sinngemäss.
+Soweit dieses Gesetz die Stimmrechtsbeschwerden nicht ordnet, gilt das Verwaltungsrechtspflegegesetz 256 sinngemäss.
 1
 
 2
 
-Die Stimmrechtsbeschwerde, die Einsprache gemäss § 161 und die Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung. 256
+Die Stimmrechtsbeschwerde, die Einsprache gemäss § 161 und die Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung. 257
 3
 
-Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen gegen Massnahmen des Regierungsrates, welche mit Einsprache gemäss § 161 anfechtbar sind. 257
+Die Verwaltungsgerichtsbeschwerde ist ausgeschlossen gegen Massnahmen des Regierungsrates, welche mit Einsprache gemäss § 161 anfechtbar sind. 258
 
-255
+256
 
 SRL Nr. 40
 Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
 2 neu gefasst und Absatz 3 eingefügt.
-257
+258
 Gemäss Änderung vom 16. Juni 2008, in Kraft seit dem 1. Januar 2009 (G 2008 333), wurde Absatz
 2 neu gefasst und Absatz 3 eingefügt.
-256
+257
 
 60
 
@@ -3666,16 +3668,16 @@ Nr. 10
 
 § 167
 
-Stimmrechtsbeschwerden bei der Neuwahl des Kantonsrates und des Regierungsrates 258
+Stimmrechtsbeschwerden bei der Neuwahl des Kantonsrates und des Regierungsrates 259
 Für Stimmrechtsbeschwerden wegen Unregelmässigkeiten bei der Vorbereitung und
 Durchführung der Neuwahl des Kantonsrates und des Regierungsrates gelten folgende
-Vorschriften: 259
+Vorschriften: 260
 a. Über Stimmrechtsbeschwerden, die der Regierungsrat vor dem Abstimmungstag
-nicht entschieden hat, entscheidet der Kantonsrat nach den Vorschriften des Kantonsratsgesetzes und der Geschäftsordnung 260.
+nicht entschieden hat, entscheidet der Kantonsrat nach den Vorschriften des Kantonsratsgesetzes und der Geschäftsordnung 261.
 b. Gegen Beschwerdeentscheide des Regierungsrates kann bei der Staatskanzlei zuhanden des Kantonsrates Stimmrechtsbeschwerde eingereicht werden.
 
-IX. Kosten 261
-§ 167a 262
+IX. Kosten 262
+§ 167a 263
 1
 
 Für Amtshandlungen aufgrund dieses Gesetzes dürfen keine Kosten erhoben werden.
@@ -3693,56 +3695,56 @@ Aufhebung und Änderung von Gesetzen
 
 Durch dieses Gesetz werden aufgehoben:
 a. Gesetz über die Volksabstimmungen (Abstimmungsgesetz) vom 1. Dezember
-1970 263,
+1970 264,
 b. §§ 3–12, 19, 22–29, 37–47 des Organisations-Gesetzes des Kantons Luzern vom
-8. März 1899 264,
+8. März 1899 265,
 c. Gesetz betreffend Abänderung der Bestimmungen des Organisationsgesetzes vom
 Jahre 1899 über die Verfassungsinitiative und das Gesetzesreferendum vom
-29. Januar 1908 265,
+29. Januar 1908 266,
 
-258
+259
 
 Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 Fassung gemäss Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
-260
-SRL Nr. 31
 261
-Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+SRL Nr. 31
 262
 Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 263
-G XVII 729
+Eingefügt durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
 264
-SRL Nr. 20
+G XVII 729
 265
+SRL Nr. 20
+266
 G IX 45 (SRL Nr. 15)
-259
+260
 
 Nr. 10
 
 61
 
 d. Gesetz über die unmittelbare Ausübung des Gesetzgebungsrechtes durch das Volk
-vom 29. Januar 1908 266.
+vom 29. Januar 1908 267.
 2
 
-Gemäss Anhang 267, der einen Bestandteil dieses Gesetzes bildet, werden geändert:
-a. Gesetz über die Organisation und Geschäftsführung des Grossen Rates (Grossratsgesetz) vom 28. Juni 1976 268,
-b. Gemeindegesetz vom 9. Oktober 1962 269.
+Gemäss Anhang 268, der einen Bestandteil dieses Gesetzes bildet, werden geändert:
+a. Gesetz über die Organisation und Geschäftsführung des Grossen Rates (Grossratsgesetz) vom 28. Juni 1976 269,
+b. Gemeindegesetz vom 9. Oktober 1962 270.
 
-§§ 169 und 169a 270
+§§ 169 und 169a 271
 § 170
 
 Inkrafttreten
 
-Das Gesetz tritt am 1. Januar 1989 in Kraft. Es unterliegt dem fakultativen Volksreferendum 271.
+Das Gesetz tritt am 1. Januar 1989 in Kraft. Es unterliegt dem fakultativen Volksreferendum 272.
 
 Luzern, 25. Oktober 1988
 Im Namen des Grossen Rates
 Der Präsident: Erwin Bachmann
 Der Staatsschreiber: Viktor Baumeler
 
-266
+267
 
 G IX 41 (SRL Nr. 16)
 Die Änderungen des Grossratsgesetzes und des Gemeindegesetzes, die der Grosse Rat am
@@ -3750,20 +3752,20 @@ Die Änderungen des Grossratsgesetzes und des Gemeindegesetzes, die der Grosse R
 2 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am
 31. Dezember 1988 in der Gesetzessammlung veröffentlicht wurde (G 1988 251). Bei der vorliegenden
 Ausgabe wird auf die Wiedergabe dieses Anhanges mit den Gesetzesänderungen verzichtet.
-268
-SRL Nr. 30
 269
-SRL Nr. 150
+SRL Nr. 30
 270
-Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+SRL Nr. 150
 271
+Aufgehoben durch Änderung vom 27. Mai 2002, in Kraft seit dem 1. Oktober 2002 (G 2002 193).
+272
 Die Referendumsfrist lief am 28. Dezember 1988 unbenützt ab (K 1988 1831).
-267
+268
 
 62
 
 Nr. 10
-Anhang 272
+Anhang 273
 
 Zuteilung der Gemeinden zu den Wahlkreisen (§ 95)
 Wahlkreis Luzern-Stadt
@@ -3859,7 +3861,7 @@ Dagmersellen
 Ebersecken
 Egolzwil
 
-272
+273
 Fassung gemäss Änderungen vom 14. Mai 2012 (G 2012 124) bzw. vom 18. Juni 2012
 (G 2012 166, 168, 170), in Kraft seit dem 1. Januar 2013.
 
