@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Ordinanza del 22 novembre 2006 sugli emolumenti e sulle tasse di vigilanza nel settore dell'energia (OE-En)"
 short: "OE-En"
 lang: "it"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20140401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20140401-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dell’energia (OE-En)1
 
 730.05
 
-del 22 novembre 2006 (Stato 1° aprile 2014)
+del 22 novembre 2006 (Stato 1° giugno 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 28 della legge federale del 1° ottobre 20102 sugli impianti di
@@ -427,9 +427,11 @@ delle scorie nucleari;
 
 g.
 
-le attività legate al controllo dei materiali nucleari.
+le attività legate al controllo dei materiali nucleari;
 
-Art. 1225
+h.25 le attività di vigilanza riguardanti il Fondo di disattivazione e il Fondo di
+smaltimento.
+Art. 1226
 
 Tasse di vigilanza nel settore dell’energia nucleare
 
@@ -454,13 +456,20 @@ Art. 13
 Emolumenti nel settore dell’elettricità
 
 L’Ufficio riscuote emolumenti per le approvazioni dei piani.
-Art. 13a26
+Art. 13a27
 
 Emolumenti nel settore dell’approvvigionamento elettrico
 e della produzione di energia
 
 L’Ufficio e la Commissione dell’energia elettrica (ElCom) riscuotono emolumenti
 segnatamente per le decisioni in merito:
+
+25
+26
+27
+
+6
+
 a.
 
 all’approvvigionamento elettrico;
@@ -473,7 +482,18 @@ c.
 
 ai supplementi sui costi di trasporto delle reti ad alta tensione.
 
-Art. 13b27
+Introdotta dal n. I dell’O del 13 mag. 2015, in vigore dal 1° giu. 2015 (RU 2015 1427).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5737).
+Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
+(RU 2008 1223). Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore
+dal 1° gen. 2009 (RU 2008 5739).
+
+Emolumenti e tasse di vigilanza nel settore dell’energia. O
+
+Art. 13b28
+
+730.05
 
 Tassa di vigilanza nel settore dell’approvvigionamento elettrico
 
@@ -481,26 +501,7 @@ L’Ufficio e la ElCom riscuotono la tassa di vigilanza per la collaborazione co
 autorità estere. La tassa di vigilanza comprende in particolare i costi per:
 a.
 
-25
-26
-
-27
-
-6
-
 la partecipazione al forum dei regolatori europei;
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5737).
-Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico
-(RU 2008 1223). Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore
-dal 1° gen. 2009 (RU 2008 5739).
-Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
-in vigore dal 1° apr. 2008 (RU 2008 1223).
-
-Emolumenti e tasse di vigilanza nel settore dell’energia. O
-
-730.05
 
 b.
 
@@ -512,11 +513,11 @@ i contatti con il gruppo dei regolatori europei per l’elettricità e il gas
 (ERGEG), singoli regolatori e la Commissione europea in merito a compiti
 internazionali come standard di sicurezza, procedure per far fronte alle congestioni e indennizzo dei costi di transito.
 
-Art. 13c28
+Art. 13c29
 
 Emolumenti nell’ambito delle convenzioni sugli obiettivi
 
-Le organizzazioni private incaricate dall’Ufficio secondo l’articolo 3oocties capoverso 1 lettere a e c dell’ordinanza del 7 dicembre 199829 sull’energia riscuotono
+Le organizzazioni private incaricate dall’Ufficio secondo l’articolo 3oocties capoverso 1 lettere a e c dell’ordinanza del 7 dicembre 199830 sull’energia riscuotono
 emolumenti per le loro prestazioni.
 Art. 14
 
@@ -534,14 +535,21 @@ i permessi d’esercizio;
 
 c.
 
-le decisioni legate ai progetti di costruzione di terzi.
+le decisioni legate ai progetti di costruzione di terzi;
 
+d.31 le decisioni in relazione all’obbligo di trasporto per terzi.
 2 L’Ispettorato federale degli oleo e gasdotti riscuote emolumenti in particolare per:
+
+28
+29
+30
+31
+32
 
 a.
 
 la vigilanza tecnica sulla costruzione secondo l’articolo 18 dell’ordinanza
-del 2 febbraio 200030 sugli impianti di trasporto in condotta (OITC);
+del 2 febbraio 200032 sugli impianti di trasporto in condotta (OITC);
 
 b.
 
@@ -551,12 +559,25 @@ c.
 
 la partecipazione alla procedura di approvazione dei piani.
 
+Introdotto dal n. 1 dell’all. all’O del 14 mar. 2008 sull’approvvigionamento elettrico,
+in vigore dal 1° apr. 2008 (RU 2008 1223).
+Introdotto dal n. III 1 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
+RS 730.01
+Introdotta dal n. I dell’O del 1° giu. 2015, in vigore dal 13 mag. 2015 (RU 2015 1427).
+RS 746.11
+
+7
+
+730.05
+
+Energia in generale
+
 Sezione 3: Disposizioni finali
 Art. 15
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 30 settembre 198531 sugli emolumenti nel campo dell’energia
+L’ordinanza del 30 settembre 198533 sugli emolumenti nel campo dell’energia
 nucleare è abrogata.
 Art. 16
 
@@ -568,26 +589,22 @@ Art. 17
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
-28
-29
-30
-31
 
-Introdotto dal n. III 1 dell’O del 7 mar. 2014, in vigore dal 1° apr. 2014 (RU 2014 611).
-RS 730.01
-RS 746.11
+33
+
+8
+
 [RU 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 II 43, 1999 15]
-
-7
 
 730.05
 
-Energia in generale
+Emolumenti e tasse di vigilanza nel settore dell’energia. O
 
-Allegato 132
+Allegato 134
 (art. 3 cpv. 1)
 
 Aliquote degli emolumenti
+
 1. Emolumenti per la vigilanza sugli impianti di accumulazione
 Gli emolumenti per la vigilanza sugli impianti di accumulazione e per l’esame dei
 progetti di costruzione di impianti di accumulazione sono calcolati in base al
@@ -632,30 +649,25 @@ Le spese dell’Ispettorato federale degli oleo e gasdotti non sono contenute in
 aliquote e sono riscosse a titolo supplementare. La base di calcolo è data dalle
 aliquote usuali nell’economia privata per lavori equivalenti.
 
-32
-
-8
+34
 
 Aggiornato dai n. I delle O del 12 nov. 2008 (RU 2008 5739) e del 3 feb. 2010, in vigore
 dal 1° mar. 2010 (RU 2010 665).
-
-Emolumenti e tasse di vigilanza nel settore dell’energia. O
-
-730.05
-Allegato 2
-(art. 16)
-
-Modifica del diritto vigente
-…33
-
-33
-
-Le mod. possono essere consultate alla RU 2006 4889.
 
 9
 
 730.05
 
+Energia in generale
+
+Allegato 2
+(art. 16)
+
+Modifica del diritto vigente
+…35
+
+35
+
 10
 
-Energia in generale
+Le mod. possono essere consultate alla RU 2006 4889.
