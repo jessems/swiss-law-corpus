@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordonnance du DFI du 2 mai 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance du DFI sur l'attribution d'organes)"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20130701-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’attribution d’organes destinés à une transplantation
 (Ordonnance du DFI sur l’attribution d’organes)
-du 2 mai 2007 (Etat le 1er juillet 2013)
+du 2 mai 2007 (Etat le 1er juin 2015)
 
 Le Département fédéral de l’intérieur,
 vu l’ordonnance du 16 mars 2007 sur l’attribution d’organes destinés à
@@ -57,7 +57,9 @@ Calcul du temps d’attente
 1 Le temps d’attente est calculé à partir du jour de l’inscription sur la liste d’attente.
 
 Il est déterminé en jours.
+1bis Si l’inscription sur la liste d’attente n’a pas été effectuée en temps voulu pour des
 
+raisons indépendantes de la volonté du patient, le temps d’attente est calculé à partir
 RO 2007 2007
 1
 RS 810.212.4
@@ -71,8 +73,6 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis
 
 Médecine et dignité humaine
 
-1bis Si l’inscription sur la liste d’attente n’a pas été effectuée en temps voulu pour des
-raisons indépendantes de la volonté du patient, le temps d’attente est calculé à partir
 du jour où les conditions d’inscription sont remplies. Le centre de transplantation
 compétent en communique la date au service national des attributions.3
 2 Si
@@ -107,21 +107,6 @@ attendu une transplantation est pris en compte.
 liste établie dans le pays concerné, si le patient produit une attestation écrite de
 l’instance compétente de ce pays certifiant la durée de l’attente.5
 
-3
-4
-5
-
-2
-
-Introduit par le ch. I de l’O du DFI du 3 nov. 2010, en vigueur depuis le 1er déc. 2010
-(RO 2010 5073). Voir aussi les disp. trans. de cette mod. à la fin du texte.
-Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4469).
-Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4469).
-
-Ordonnance du DFI sur l’attribution d’organes
-
 Section 2
 
 Attribution d’un cœur
@@ -130,9 +115,13 @@ Art. 4
 
 Urgence médicale
 
-810.212.41
-
 1 Est considéré comme exposé à un risque de mort immédiate le patient:
+
+3
+4
+5
+
+2
 
 a.
 
@@ -146,8 +135,18 @@ d’assistance ventriculaire;
 c.
 
 qui a fait un rejet aigu d’une greffe cardiaque;
+Introduit par le ch. I de l’O du DFI du 3 nov. 2010, en vigueur depuis le 1er déc. 2010
+(RO 2010 5073). Voir aussi les disp. trans. de cette mod. à la fin du texte.
+Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4469).
+Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4469).
+
+O du DFI sur l’attribution d’organes
 
 d.
+
+810.212.41
 
 qui ne remplit pas les critères visés aux let. a à c, mais pour lequel une transplantation s’impose en raison d’un pronostic vital engagé.
 
@@ -196,12 +195,6 @@ enfin, au patient qui attend la transplantation depuis le plus longtemps.
 cœur est attribué au patient pour lequel l’urgence médicale est la plus grande. Lorsque l’urgence médicale est la même pour plusieurs patients, le cœur est attribué
 selon l’ordre de priorité défini à l’al. 1.
 
-3
-
-810.212.41
-
-Médecine et dignité humaine
-
 Section 3
 
 Attribution d’un poumon
@@ -216,7 +209,13 @@ pour lequel une ventilation assistée invasive en unité de soins intensifs est 
 2 L’urgence médicale dure 28 jours. Elle est prolongée tous les 28 jours lorsqu’elle
 
 est confirmée par le centre de transplantation compétent.
+
+3
+
+810.212.41
 Art. 8
+
+Médecine et dignité humaine
 
 Efficacité de la transplantation du point de vue médical
 
@@ -245,15 +244,6 @@ Attribution en présence de degrés de priorité identiques
 1 Lorsque le degré de priorité est le même pour plusieurs patients, le poumon est
 
 attribué:
-
-6
-7
-8
-9
-10
-
-4
-
 a.
 
 en premier lieu à un patient pour lequel une transplantation multiple est
@@ -263,21 +253,6 @@ b.
 
 en deuxième lieu à un patient en soins intensifs placé sous oxygénation par
 membrane extracorporelle et sous ventilation mécanique invasive;
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
-15 oct. 2008 (RO 2008 4469).
-Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
-1er août 2011 (RO 2011 3377).
-Introduite par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4469).
-Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
-1er août 2011 (RO 2011 3377).
-Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
-15 oct. 2008 (RO 2008 4469).
-
-Ordonnance du DFI sur l’attribution d’organes
-
-810.212.41
 
 c.
 
@@ -294,6 +269,30 @@ poumon est attribué au patient pour lequel l’urgence médicale est la plus gr
 Lorsque l’urgence médicale est la même pour plusieurs patients, le poumon est
 attribué selon l’ordre de priorité défini à l’al. 1.
 
+6
+7
+8
+9
+10
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
+15 oct. 2008 (RO 2008 4469).
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3377).
+Introduite par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4469).
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3377).
+Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
+15 oct. 2008 (RO 2008 4469).
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3377).
+
+O du DFI sur l’attribution d’organes
+
 Section 4
 
 Attribution d’un foie
@@ -301,6 +300,8 @@ Attribution d’un foie
 Art. 10
 
 Urgence médicale
+
+810.212.41
 
 1 Est notamment considéré comme exposé à un risque de mort immédiate le patient:
 
@@ -328,11 +329,12 @@ attribué à un patient dont le groupe sanguin n’est pas compatible, si celui-
 son consentement.
 Art. 1112
 
-Attribution selon un système de points
+Attribution selon le système de points pour les donneurs de moins de
+18 ans
 
-1 Si aucun patient n’est exposé à un risque de mort immédiate au sens de l’art. 10,
+1 Si le patient n’est pas exposé à un risque de mort immédiate au sens de l’art. 10,
 
-al. 1, et que le donneur est âgé de moins de 18 ans, le foie est attribué:
+al. 1, et si le donneur a moins de 18 ans, le foie est attribué:
 a.
 
 en premier lieu à un patient de moins de 12 ans;
@@ -345,32 +347,76 @@ c.
 
 en troisième lieu à un patient âgé de 18 ans ou plus.
 
-2 Si aucun patient n’est exposé à un risque de mort immédiate au sens de l’art. 10,
+2 Si le donneur est du groupe sanguin 0, le foie, à l’intérieur des priorités définies à
 
-al. 1, et que le donneur se situe dans la tranche d’âge de 18 à moins de 50 ans, le foie
-est attribué en premier lieu à un patient pesant 25 kg au maximum.
+l’al. 1, est attribué:
+a.
 
-11
+en premier lieu aux patients du groupe sanguin 0 qui ont obtenu le plus de
+points, mais au minimum 20, selon le système fixé à l’annexe 1;
+
+b.
+
+en deuxième lieu aux patients du groupe sanguin B qui ont obtenu le plus de
+points, mais au minimum 20, selon le système fixé à l’annexe 1;
+
+c.
+
+en troisième lieu aux patients du groupe sanguin A ou AB qui ont obtenu le
+plus de points, mais au minimum 20, selon le système fixé à l’annexe 1;
+
+d.
+
+en quatrième lieu aux patients qui ont obtenu le plus de points, mais moins
+de 20, selon le système fixé à l’annexe 1.
+
+3 Si le donneur est d’un autre groupe sanguin que le groupe 0, le foie, à l’intérieur
+
+des priorités définies à l’al. 1, est attribué au patient qui a obtenu le plus de points
+selon le système fixé à l’annexe 1.
 12
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 1er juil. 2011, en vigueur depuis le
-1er août 2011 (RO 2011 3377).
-Nouvelle teneur selon le ch. I de l’O du DFI du 30 mai 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1709).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1429).
 
 5
 
 810.212.41
+Art. 11a13
 
 Médecine et dignité humaine
 
-3 A l’intérieur des priorités définies aux al. 1 et 2, le foie est attribué au patient qui a
+Attribution selon le système de points pour les donneurs âgés
+de 18 à 49 ans
 
-obtenu le plus de points selon le système fixé à l’annexe 1.
-4 Si aucun patient n’est exposé à un risque de mort immédiate au sens de l’art. 10,
+1 Si le patient n’est pas exposé à un risque de mort immédiate au sens de l’art. 10,
 
-al. 1, et que le donneur est âgé de 50 ans ou plus, le foie est attribué au patient qui a
-obtenu le plus de points selon le système fixé à l’annexe 1.
+al. 1, et que le donneur est âgé de 18 à 49 ans, le foie est attribué en premier lieu au
+patient ayant un poids corporel inférieur à 25 kilogrammes.
+2 Si le donneur est du groupe sanguin 0, le foie, à l’intérieur des priorités définies à
+
+l’al. 1, est attribué selon les priorités définies à l’art. 11, al. 2.
+3 Si le donneur est d’un autre groupe sanguin que le groupe 0, le foie, à l’intérieur
+
+des priorités définies à l’al. 1, est attribué au patient qui a obtenu le plus de points
+selon le système fixé à l’annexe 1.
+Art. 11b14
+
+Attribution selon le système de points pour les donneurs âgé de
+50 ans ou plus
+
+Si le patient n’est pas exposé à un risque de mort immédiate au sens de l’art. 10,
+al. 1, et que le donneur est âgé de 50 ans ou plus, le foie est attribué:
+a.
+
+pour les donneurs du groupe sanguin 0: selon les priorités définies à l’art. 11,
+al. 2;
+
+b.
+
+pour les donneurs d’un autre groupe sanguin que le groupe 0: au patient qui
+a obtenu le plus de points selon le système fixé à l’annexe 1.
+
 Art. 12
 
 Attribution en présence de degrés de priorité identiques
@@ -398,7 +444,22 @@ Urgence médicale
 
 Est notamment considéré comme exposé à un risque de mort immédiate le patient
 qui ne peut pas ou qui ne peut plus être dialysé.
-Art. 13a13
+
+13
+14
+
+6
+
+Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1429).
+Introduit par le ch. I de l’O du DFI du 12 mai 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1429).
+
+O du DFI sur l’attribution d’organes
+
+Art. 13a15
+
+810.212.41
 
 Compatibilité du groupe sanguin et adéquation de l’âge
 
@@ -427,10 +488,6 @@ compatible avec celui du donneur.
 
 2 Si le donneur est âgé de plus de 60 ans, le rein est attribué:
 
-13
-
-6
-
 a.
 
 en premier lieu au patient âgé de 20 ans ou plus, si son groupe sanguin est
@@ -440,13 +497,6 @@ b.
 
 en deuxième lieu au patient âgé de 20 ans ou plus, si son groupe sanguin est
 compatible avec celui du donneur;
-
-Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4469).
-
-Ordonnance du DFI sur l’attribution d’organes
-
-810.212.41
 
 c.
 
@@ -458,7 +508,7 @@ d.
 en quatrième lieu au patient de moins de 20 ans, si son groupe sanguin est
 compatible avec celui du donneur.
 
-Art. 1414
+Art. 1416
 
 Compatibilité tissulaire
 
@@ -491,18 +541,32 @@ calculé de manière à ce que chaque patient puisse bénéficier d’une offre 
 d’au moins 2 % des donneurs potentiels dans son cas. Le calcul est effectué sur la
 base de l’ensemble des données disponibles concernant les donneurs.
 
+15
+16
+
+Introduit par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4469).
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3139).
+
+7
+
+810.212.41
+
+Médecine et dignité humaine
+
 4 Le nombre autorisable d’anticorps anti-HLA spécifiques du donneur est calculé
 
 lors de l’inscription sur la liste d’attente. Il doit être recalculé au début de chaque
 année civile ou lorsque de nouvelles données concernant les anticorps anti-HLA
 d’un patient sont disponibles.
-Art. 1515
+Art. 1517
 
 Statut infectieux
 
 Si le donneur a obtenu un résultat négatif au test de détection du virus d’EpsteinBarr, le rein est attribué en quatrième priorité au patient qui a également obtenu un
 résultat négatif au test de détection du virus d’Epstein-Barr.
-Art. 15a16
+Art. 15a18
 
 Attribution selon un système de points
 
@@ -513,24 +577,6 @@ Art. 16
 Attribution en présence de degrés de priorité identiques
 
 Lorsque le degré de priorité est le même pour plusieurs patients, le rein est attribué:
-14
-15
-16
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juil. 2012 (RO 2012 3139).
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juil. 2012 (RO 2012 3139).
-Introduit par le ch. I de l’O du DFI du 17 sept. 2008 (RO 2008 4469). Nouvelle teneur
-selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012
-(RO 2012 3139).
-
-7
-
-810.212.41
-
-Médecine et dignité humaine
-
 a.
 
 en premier lieu à un patient pour lequel une transplantation multiple est
@@ -560,7 +606,7 @@ puis à un patient qui est en attente d’une première transplantation d’îlo
 pancréatiques ou qui a besoin d’une transplantation additionnelle d’îlots plus
 d’une année après une transplantation d’îlots pancréatiques.
 
-Art. 1817
+Art. 1819
 
 Transplantation combinée d’un pancréas ou d’îlots pancréatiques
 et d’un rein
@@ -568,6 +614,25 @@ et d’un rein
 Le patient qui n’a besoin que d’un rein est prioritaire par rapport au patient pour
 lequel la transplantation d’un pancréas ou d’îlots pancréatiques et d’un rein est
 indiquée:
+17
+18
+
+19
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3139).
+Introduit par le ch. I de l’O du DFI du 17 sept. 2008 (RO 2008 4469). Nouvelle teneur
+selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le 1er juil. 2012
+(RO 2012 3139).
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3139).
+
+O du DFI sur l’attribution d’organes
+
+810.212.41
+
 a.
 
 s’il y a urgence médicale pour lui seul; ou
@@ -605,18 +670,7 @@ en quatrième lieu, au patient dont les caractéristiques tissulaires correspond
 
 2 La compatibilité des caractéristiques tissulaires est évaluée sur la base du système
 
-de points défini à l’annexe 2a.18
-17
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juil. 2012 (RO 2012 3139).
-
-Ordonnance du DFI sur l’attribution d’organes
-
-810.212.41
-
+de points défini à l’annexe 2a.20
 3 Il y a compatibilité du groupe sanguin si:
 
 a.
@@ -647,7 +701,18 @@ Urgence médicale
 
 Est notamment considéré comme exposé à un risque de mort immédiate le patient
 qui ne peut pas ou qui ne peut plus être alimenté par voie parentérale.
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
+1er juil. 2012 (RO 2012 3139).
+
+9
+
+810.212.41
 Art. 21
+
+Médecine et dignité humaine
 
 Attribution en présence de degrés de priorité identiques
 
@@ -665,9 +730,6 @@ puis au patient qui attend la transplantation depuis le plus longtemps.
 2 Lorsque plusieurs patients ne présentent pas d’urgence médicale, l’intestin grêle est
 
 attribué:
-
-18
-
 a.
 
 en premier lieu, à un patient pour lequel une transplantation multiple est
@@ -682,23 +744,14 @@ c.
 
 enfin, au patient qui attend la transplantation depuis le plus longtemps.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juil. 2012 (RO 2012 3139).
-
-9
-
-810.212.41
-
 Chapitre 3
-
-Médecine et dignité humaine
 
 Entrée en vigueur
 
 Art. 22
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-Dispositions transitoires de la modification du 3 novembre 201019
+Dispositions transitoires de la modification du 3 novembre 201021
 1 L’art. 3, al. 1bis, s’applique également aux patients qui figurent sur la liste d’attente
 
 au moment de l’entrée en vigueur de la présente modification.
@@ -708,61 +761,133 @@ sente modification, un point est attribué par mois d’attente précédant le d
 dialyse aux patients figurant sur la liste d’attente ou dont l’inscription n’a pas été
 effectuée en temps voulu au sens de l’art. 3, al. 1bis.
 
-19
+21
 
 10
 
 RO 2010 5073
 
-Ordonnance du DFI sur l’attribution d’organes
-
 810.212.41
-Annexe 120
-(art. 11)
+
+O du DFI sur l’attribution d’organes
+
+Annexe 122
+(art. 11 à 11b)
 
 Système de points pour l’attribution d’un foie
 1.
 
-Le nombre de points décisif pour l’attribution d’un foie conformément à
-l’art. 11 est déterminé sur la base du Model for End-Stage Liver Disease
-(MELD) Scoring System conformément au ch. 3.6.4.1 de l’Organ Distribution Policy: Allocation of Livers (version du 13 décembre 2012)21 de
-l’United Network for Organ Sharing (UNOS).
+Pour les patients âgés de 12 ans ou plus, le nombre de points décisif pour
+l’attribution d’un foie selon les art. 11 à 11b est calculé sur la base des
+chiffres obtenus pour trois paramètres biologiques, à savoir la créatinine
+sérique, la bilirubine sérique et l’International Normalized Ratio (INR).
 
 2.
 
-Pour les patients atteints d’une maladie pour laquelle il n’est pas possible de
-déterminer des points sur la base du système visé au ch. 1, le service national
-des attributions détermine le nombre de points au cas par cas, après consultation d’experts; cette règle vaut notamment pour les patients:
-a. atteints de certaines tumeurs telles qu’un carcinome hépatocellulaire
-(CHC), un carcinome cholangiocellulaire (CCC), des tumeurs neuroendocriniennes et autres tumeurs rares;
-b. présentant un syndrome hépatorénal;
-c. atteints d’hypertension pulmonaire;
-d. souffrant d’atteintes métaboliques du foie;
-e. sous anticoagulation orale prolongée.
+Lorsque les résultats obtenus pour ces trois paramètres sont inférieurs à 1,0,
+ils sont, pour le calcul, relevés à 1,0. Le taux de créatinine sérique est de 4,0
+mg/dl au maximum. Il est de 4,0 mg/dl pour les patients sous dialyse.
 
 3.
 
-Pour les patients de moins de 12 ans, le service national des attributions
-détermine le nombre de points au cas par cas, après consultation d’experts.
+Le nombre de points décisif se calcule comme suit:
+0,957 × loge (créatinine mg/dl) + 0,378 × loge (bilirubine mg/dl) + 1,120 ×
+loge (INR) + 0,643.
+Le total calculé est multiplié par 10, arrondi à l’entier le plus proche et limité
+à 40 au maximum.
 
-20
+4.
 
-Mise à jour selon le ch. II de l’O du DFI du 17 sept. 2008 (RO 2008 4469) et le ch. II de
-l’O du DFI du 30 mai 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1709).
-Le texte de l’Organ Distribution Policy: Allocation of Livers peut être commandé contre
-paiement ou consulté gratuitement auprès de l’OFSP, division Biomédecine, 3003 Berne;
-il peut également être téléchargé à l’adresse Internet: www.ofsp.admin.ch > Thèmes >
-Maladies et médecine > Médecine de la transplantation > Bases légales > Ordonnances.
+5.
 
-21
+Le nombre de points calculé est actualisé comme suit:
+Points
+
+Actualisation après
+
+Résultats d’analyse ne remontant pas à plus de
+
+≥ 25
+
+7 jours
+
+48 h
+
+24 à 19
+
+1 mois
+
+7 jours
+
+18 à 11
+
+3 mois
+
+14 jours
+
+≤ 10
+
+12 mois
+
+30 jours
+
+Pour les patients sous anticoagulation orale prolongée, le nombre de points
+décisif selon les art. 11 à 11b, indépendamment du International Normalized
+Ratio (INR), est calculé comme suit:
+11,76 × Ln (créatinine mg/dl) + 5,11 × Ln (bilirubine mg/dl) + 9,44
+Le total calculé est arrondi à l’entier le plus proche et limité à 40 au maximum.
+
+6.
+
+Les patients qui ont obtenu pour la première fois 20 points au moins selon
+les ch. 3 et 5 ci-dessus reçoivent mensuellement 1,5 point supplémentaire à
+partir du mois suivant le calcul.
+
+7.
+
+Les patients de moins de 12 ans et ceux qui présentent en particulier une des
+pathologies suivantes reçoivent 14 points:
+a. carcinome hépatocellulaire (CHC), carcinome cholangiocellulaire
+(CCC), tumeur neuro-endocrinienne et autres tumeurs rares;
+
+22
+
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 12 mai 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1429).
 
 11
 
 810.212.41
+b.
+c.
+d.
 
 Médecine et dignité humaine
 
-Annexe 222
+syndrome hépatorénal;
+hypertension pulmonaire;
+maladie métabolique du foie.
+
+Ce total est augmenté mensuellement de 1,5 point à partir de la première
+attribution.
+8.
+
+Pour les patients mentionnés au ch. 7, le nombre de points est calculé en plus
+selon les ch. 3 ou 5. Pour l’attribution d’un foie, c’est le nombre de points le
+plus élevé selon les ch. 3 et 5 à 7 qui est déterminant.
+
+9.
+
+Si le nombre de points calculé selon les ch. 3 à 8 ne reflète pas correctement
+l’urgence de la transplantation, le service national des attributions le calcule
+au cas par cas, après consultation d’experts.
+
+12
+
+O du DFI sur l’attribution d’organes
+
+810.212.41
+Annexe 223
 (art. 15a et 18)
 
 Système de points pour l’attribution d’un rein
@@ -799,21 +924,22 @@ possède des anticorps anti-HLA préformés (calcul du pourcentage des anticorps
 réactifs sur le panel).
 2 Pour chaque patient, un nombre de points doit être calculé selon la formule sui-
 
-vante, basée sur le pourcentage des anticorps réactifs sur le panel:
-Nombre de points = 120 × x2 (x = calcul du pourcentage des anticorps réactifs sur le
-panel)
+vante, basée sur le pourcentage d’anticorps réactifs sur le panel:
+Nombre de points = 84 × x2 (x = pourcentage d’anticorps réactifs sur le panel).
 
-22
+23
 
-12
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 23 mai 2012 (RO 2012 3139). Mise
+à jour selon le ch. II al. 2 de l’O du DFI du 12 mai 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1429).
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 23 mai 2012, en vigueur depuis le
-1er juil. 2012 (RO 2012 3139).
-
-Ordonnance du DFI sur l’attribution d’organes
+13
 
 810.212.41
-Annexe 2a23
+
+Médecine et dignité humaine
+
+Annexe 2a24
 (art. 19, al. 2)
 
 Système de points pour l’attribution d’un pancréas
@@ -834,16 +960,16 @@ Pour chaque compatibilité au niveau du locus HLA-A
 
 1
 
-23
+24
+
+14
 
 Introduit par le ch. II al. 2 de l’O du DFI du 23 mai 2012, en vigueur depuis le
 1er juil. 2012 (RO 2012 3139).
 
-13
-
 810.212.41
 
-Médecine et dignité humaine
+O du DFI sur l’attribution d’organes
 
 Annexe 3
 (art. 21, al. 2, let. b)
@@ -889,13 +1015,19 @@ Intestin grêle:
 – syndrome de l’intestin court chez l’enfant ou entéropathie congénitale
 avec malabsorption
 
-14
+0
+1
+2
+3
+0
+1
+2
+3
 
-0
-1
-2
-3
-0
-1
-2
-3
+15
+
+810.212.41
+
+16
+
+Médecine et dignité humaine
