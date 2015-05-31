@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/768"
 title: "Ordinanza del DFI del 25 novembre 2013 sull'entità e l'accreditamento dei cicli di perfezionamento delle professioni psicologiche (OEAc-LPPsi)"
 short: "OEAc-LPPsi"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20140101-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,13 @@ Ordinanza del DFI
 sull’entità e l’accreditamento dei cicli di perfezionamento
 delle professioni psicologiche
 (OEAc-LPPsi)
-del 25 novembre 2013 (Stato 1° gennaio 2014)
+del 25 novembre 2013 (Stato 1° giugno 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 2 e 5 capoversi 1 e 2 dell’ordinanza del 15 marzo 20131
 sulle professioni psicologiche (OPPsi),
 ordina:
+
 Art. 1
 
 Oggetto
@@ -52,13 +53,35 @@ per il settore specialistico della psicoterapia: nell’allegato 1;
 
 b.
 
-per il settore specialistico della psicologia dell’età evolutiva: nell’allegato 2.
+per il settore specialistico della psicologia dell’età evolutiva: nell’allegato 2;
 
+c.3 per il settore specialistico della psicologia della salute: nell’allegato 3;
+d.4 per il settore specialistico della neuropsicologia: nell’allegato 4.
 2 In base agli standard di qualità si esamina se il ciclo di perfezionamento è idoneo,
 
 quanto a contenuti, struttura e procedura, al raggiungimento degli obiettivi di cui
-all’articolo 5 LPPsi3.
+all’articolo 5 LPPsi5.
+
+RU 2013 4319
+1
+RS 935.811
+2
+RS 935.81
+3
+Introdotta dal n. I dell’O del DFI del 22 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1267).
+4
+Introdotta dal n. I dell’O del DFI del 22 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1267).
+5
+RS 935.81
+
+1
+
+935.811.1
 Art. 3
+
+Servizi
 
 Presentazione della domanda di accreditamento
 
@@ -69,20 +92,6 @@ sanità pubblica (UFSP).
 
 ditati ordinariamente devono essere presentate in forma completa al più tardi un
 anno e mezzo prima della scadenza della validità dell’accreditamento.
-RU 2013 4319
-1
-RS 935.811
-2
-RS 935.81
-3
-RS 935.81
-
-1
-
-935.811.1
-
-Servizi
-
 3 Le domande di accreditamento concernenti i cicli di perfezionamento accreditati
 
 provvisoriamente di cui all’allegato 2 OPPsi devono essere presentate in forma
@@ -93,7 +102,7 @@ Trattamento delle domande
 
 1 L’UFSP esamina la completezza della domanda di accreditamento secondo l’arti-
 
-colo 14 LPPsi4.
+colo 14 LPPsi6.
 2 Se la domanda di accreditamento è completa, l’UFSP inoltra la domanda all’orga-
 
 no di accreditamento secondo l’articolo 5 capoverso 3 OPPsi per la valutazione da
@@ -102,7 +111,7 @@ Art. 5
 
 Pubblicazione delle decisioni di accreditamento
 
-L’autorità di accreditamento pubblica su Internet l’elenco dei cicli di perfezionamento accreditati5.
+L’autorità di accreditamento pubblica su Internet l’elenco dei cicli di perfezionamento accreditati7.
 Art. 6
 
 Valutazione della procedura di accreditamento
@@ -119,8 +128,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
-4
-5
+6
+7
 
 2
 
@@ -143,7 +152,7 @@ Il perfezionamento in psicoterapia deve comprendere i seguenti moduli:
 a.
 
 conoscenze e capacità:
-almeno 500 unità6;
+almeno 500 unità8;
 
 b.
 
@@ -154,7 +163,7 @@ formazione pratica:
 almeno 50 in sedute individuali,
 4. unità supplementari di supervisione o esperienza terapeutica sulla propria persona: almeno 50 unità supplementari di supervisione o esperienza terapeutica sulla propria persona, in funzione dell’orientamento
 del ciclo di perfezionamento,
-5. pratica clinica: almeno due anni al 100 per cento in un’istituzione psicosociale, di cui almeno un anno in un’istituzione psicoterapeuticapsichiatrica, ambulatoriale o stazionaria.7
+5. pratica clinica: almeno due anni al 100 per cento in un’istituzione psicosociale, di cui almeno un anno in un’istituzione psicoterapeuticapsichiatrica, ambulatoriale o stazionaria.9
 
 B. Standard di qualità per l’accreditamento
 Principio:
@@ -164,8 +173,8 @@ psicoterapeuta e all’abilitazione a esercitare sotto la propria responsabilit�
 Gli standard di qualità servono a verificare che il ciclo di perfezionamento sia adeguato dal punto di vista contenutistico, strutturale e procedurale a conseguire il suo
 fine.
 
-6
-7
+8
+9
 
 Un’unità corrisponde ad almeno 45 minuti
 In caso di occupazione a tempo parziale, la durata è prorogata corrispondentemente
@@ -194,7 +203,7 @@ Obiettivi del ciclo di perfezionamento
 
 1.2.1. I singoli obiettivi di apprendimento sono formulati e pubblicati. Il loro
 contributo al conseguimento degli obiettivi del ciclo di perfezionamento è
-descritto. Gli obiettivi di apprendimento si fondano sugli obiettivi di perfezionamento formulati nell’articolo 5 LPPsi8.
+descritto. Gli obiettivi di apprendimento si fondano sugli obiettivi di perfezionamento formulati nell’articolo 5 LPPsi10.
 1.2.2. I contenuti del perfezionamento, così come le forme d’insegnamento e di
 apprendimento sono orientati agli obiettivi generali e di apprendimento del
 ciclo di perfezionamento.
@@ -229,7 +238,7 @@ conformemente agli obiettivi e ai requisiti di qualità.
 esigenze attuali e consente l’impiego di diverse forme di insegnamento e
 apprendimento.
 
-8
+10
 
 4
 
@@ -453,14 +462,14 @@ seguenti:
 a.
 
 conoscenze e capacità:
-almeno 500 unità9;
+almeno 500 unità11;
 
 b.
 
 formazione pratica:
 1. attività propria nell’ambito della psicologia dell’età evolutiva: almeno
 due anni all’80 per cento in un’istituzione del settore della psicologia
-dell’età evolutiva10,
+dell’età evolutiva12,
 2. accompagnamento e valutazione della pratica: complessivamente
 almeno 200 unità, di cui almeno 80 consacrate alla supervisione propriamente detta, di cui almeno 20 unità di supervisioni singole. Le unità
 rimanenti possono essere consacrate ad altri modi d’accompagnamento
@@ -476,8 +485,8 @@ sotto la propria responsabilità professionale.
 Gli standard di qualità servono a verificare che il ciclo di perfezionamento sia adeguato dal punto di vista contenutistico, strutturale e procedurale a conseguire il suo
 fine.
 
-9
-10
+11
+12
 
 Un’unità corrisponde ad almeno 45 minuti
 In caso di occupazione a tempo parziale, la durata è prorogata corrispondentemente.
@@ -515,7 +524,7 @@ Obiettivi del ciclo di perfezionamento
 
 I singoli obiettivi di apprendimento sono formulati e pubblicati. Il loro
 contributo al conseguimento degli obiettivi del ciclo di perfezionamento è
-descritto. Gli obiettivi di apprendimento si fondano sugli obiettivi di perfezionamento di cui all’articolo 5 LPPsi11.
+descritto. Gli obiettivi di apprendimento si fondano sugli obiettivi di perfezionamento di cui all’articolo 5 LPPsi13.
 
 1.2.2
 
@@ -569,7 +578,7 @@ singoli elementi conformemente agli obiettivi e ai requisiti di qualità.
 L’infrastruttura tecnica presso le sedi di perfezionamento è adeguata alle
 esigenze attuali e consente l’impiego delle forme d’insegnamento e apprendimento adeguate.
 
-11
+13
 
 10
 
@@ -580,7 +589,10 @@ delle professioni psicologiche. O del DFI
 
 935.811.1
 
-3. Settore d’esame: contenuti del perfezionamento
+3.
+
+Settore d’esame: contenuti del perfezionamento
+
 3.1
 
 Principi
@@ -763,6 +775,717 @@ diplomati e i formatori.
 
 935.811.1
 
+Servizi
+
+Allegato 314
+(art. 2 cpv. 1 lett. c)
+
+Entità del perfezionamento e standard di qualità
+per l’accreditamento nel settore specialistico della psicologia
+della salute
+A. Entità del perfezionamento nella psicologia della salute
+Il perfezionamento in psicologia della salute deve comprendere i seguenti moduli:
+a.
+
+perfezionamento teorico e metodologico:
+almeno 400 unità15 (corsi, seminari, workshop, e-learning ecc.);
+
+b.
+
+formazione pratica:
+1. attività pratica accompagnata di psicologia della salute: almeno un
+anno con un grado di occupazione minimo del 50 per cento presso un
+datore di lavoro rilevante per la salute pubblica e/o individuale o
+un’istituzione del settore della psicologia della salute; oppure almeno
+900 ore nel quadro di un progetto d’intervento o di ricerca nell’ambito
+della psicologia della salute,
+2. ricerca pratica: documentazione, analisi e valutazione della propria
+prassi nell’ambito della psicologia della salute, inclusa una tesi finale
+scritta,
+3. supervisione, accompagnamento e valutazione della pratica: in tutto
+almeno 150 unità di diverse forme di supervisione o accompagnamento
+della pratica (supervisione individuale o di gruppo in senso stretto, studi
+di casistica, seminari di accompagnamento della pratica ecc.)
+
+B. Standard di qualità per l’accreditamento
+Principio:
+Il ciclo di perfezionamento in psicologia della salute mira a fornire ai diplomati le
+qualifiche necessarie per esercitare con competenza tecnica e relazionale la professione di psicologo della salute e per l’abilitazione a esercitare sotto la propria
+responsabilità professionale.
+Gli standard di qualità servono a verificare che il ciclo di perfezionamento sia adeguato dal punto di vista contenutistico, strutturale e procedurale a conseguire il suo
+fine.
+
 14
+15
+
+14
+
+Introdotto dal n. II dell’O del DFI del 22 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1267).
+Un’unità corrisponde ad almeno 45 minuti.
+
+Entità ed accreditamento dei cicli di perfezionamento
+delle professioni psicologiche. O del DFI
+
+935.811.1
+
+1.
+
+Settore d’esame: linee guida e obiettivi
+
+1.1
+
+Linee guida
+
+1.1.1
+
+La filosofia, i principi fondamentali e gli obiettivi dell’organizzazione
+responsabile del ciclo di perfezionamento sono formulati e pubblicati sotto
+forma di linee guida.
+
+1.1.2
+
+Queste ultime indicano pure gli aspetti centrali su cui si basa il ciclo di
+perfezionamento e le motivazioni che stanno a monte.
+
+1.2
+
+Obiettivi del ciclo di perfezionamento
+
+1.2.1
+
+I singoli obiettivi di apprendimento sono formulati e pubblicati. Il loro
+contributo al conseguimento degli obiettivi del ciclo di perfezionamento è
+descritto. Gli obiettivi di apprendimento si fondano sugli obiettivi di perfezionamento formulati nell’articolo 5 LPPsi.
+
+1.2.2
+
+I contenuti del perfezionamento, così come le forme d’insegnamento e di
+apprendimento, sono orientati agli obiettivi generali e di apprendimento del
+ciclo di perfezionamento.
+
+2.
+
+Settore d’esame: condizioni quadro del perfezionamento
+
+2.1
+
+Condizioni d’ammissione, durata e costi
+
+2.1.1
+
+Le condizioni d’ammissione e la durata del perfezionamento sono disciplinate conformemente agli articoli 6 e 7 LPPsi e sono pubblicate.
+
+2.1.2
+
+I costi totali minimi che occorre prevedere per il perfezionamento sono
+indicati e pubblicati in maniera trasparente. La loro suddivisione in costi settoriali e costi totali è indicata in dettaglio.
+
+2.2
+
+Organizzazione
+
+2.2.1
+
+Le diverse responsabilità, funzioni e procedure nel ciclo di perfezionamento
+sono stabilite e risultano comprensibili ai gruppi interessati, segnatamente ai
+perfezionandi.
+
+2.2.2
+
+I diversi ruoli e funzioni dei diversi formatori in un ciclo di perfezionamento
+sono definiti e adeguatamente distinti.
+
+2.3
+
+Risorse
+
+2.3.1
+
+L’organizzazione responsabile garantisce le risorse finanziarie, umane e
+tecniche sufficienti a consentire di dispensare l’integralità della formazione
+conformemente agli obiettivi e ai requisiti di qualità.
+
+2.3.2
+
+L’infrastruttura tecnica presso le sedi di perfezionamento è adeguata alle
+esigenze attuali e consente l’impiego di diverse forme di insegnamento e
+apprendimento.
+
+15
+
+935.811.1
+
+Servizi
+
+3.
+
+Settore d’esame: contenuti del perfezionamento
+
+3.1
+
+Principi
+
+3.1.1
+
+Il perfezionamento trasmette conoscenze e capacità complete, scientificamente fondate ed empiricamente verificate nell’ambito della psicologia della
+salute, fondamentali per la promozione della salute e la prevenzione delle
+malattie, l’analisi e la comprensione dei comportamenti in condizioni di
+salute e di malattia, la consulenza e l’assistenza agli ammalati e ai loro familiari, nonché per l’analisi e il miglioramento della prassi di psicologia della
+salute e del sistema sanitario.
+
+3.1.2
+
+I contenuti del perfezionamento corrispondono allo stato attuale delle conoscenze scientifiche nel settore di specializzazione.
+
+3.2
+
+Moduli del perfezionamento
+
+3.2.1
+
+Il perfezionamento comprende i seguenti moduli: perfezionamento teorico e
+metodologico (conoscenze teoriche e pratiche di psicologia della salute),
+nonché perfezionamento pratico in psicologia della salute.
+
+3.2.2
+
+L’entità dei moduli del perfezionamento corrisponde alla lettera A.
+
+3.3
+
+Conoscenze e capacità
+
+3.3.1
+
+Il perfezionamento trasmette conoscenze teoriche e metodologiche ampie e
+scientificamente fondate, in particolare nei seguenti ambiti:
+a. fondamenti di psicologia della salute (fondamenti psicoaffettivi, biologici, interpersonali, socioculturali);
+b. comportamenti in condizioni di salute e di malattia, loro evoluzione e
+fattori determinanti;
+c. modelli e interventi di promozione della salute e prevenzione delle
+malattie, nonché di consulenza e accompagnamento dei pazienti;
+d. metodi di ricerca e d’intervento nell’ambito della psicologia della
+salute;
+e. sviluppo e valutazione d’interventi di psicologia della salute.
+
+3.3.2
+
+Sono inoltre parte integrante del perfezionamento gli elementi seguenti:
+a. risultati della ricerca nella psicologia della salute e loro implicazioni
+pratiche;
+b. riflessione critica sull’efficacia, sulle possibilità e sui limiti dei modelli
+e dei metodi insegnati;
+c. riflessione su questioni etiche, sul codice deontologico e sugli obblighi
+professionali;
+d. trasmissione di nozioni fondamentali del sistema di assistenza sanitaria;
+e. trasmissione dei fondamenti e delle distinzioni dalle discipline contigue
+(p. es. psicologia clinica, medicina comportamentale, economia
+sanitaria, neuroscienze, antropologia della salute ecc.);
+f. trasmissione di nozioni fondamentali di epidemiologia, cause di
+malattia e di decesso, epidemiologia comportamentale e biostatistica;
+
+16
+
+Entità ed accreditamento dei cicli di perfezionamento
+delle professioni psicologiche. O del DFI
+
+g.
+3.4
+
+935.811.1
+
+trasmissione di nozioni fondamentali sui sistemi giuridico, sociale e
+assicurativo svizzeri e sulle loro istituzioni.
+
+Formazione pratica
+L’organizzazione responsabile provvede affinché ciascun perfezionando
+acquisisca durante il perfezionamento una sufficiente esperienza pratica in
+almeno un aspetto fondamentale della psicologia della salute. Assicura che
+l’esperienza pratica venga acquisita in idonee istituzioni di psicologia della
+salute o nel quadro di progetti di ricerca o d’intervento nell’ambito della psicologia della salute. L’organizzazione formula corrispondenti prescrizioni e
+ne assicura il rispetto.
+
+3.5
+
+Supervisione, accompagnamento e valutazione della pratica
+L’organizzazione responsabile provvede affinché la pratica o il progetto
+d’intervento o di ricerca dei perfezionandi siano regolarmente accompagnati
+e valutati, cioè fatti oggetto di riflessione, diretti e sviluppati. Assicura che la
+supervisione qualificata e altre forme idonee di accompagnamento alla pratica consentano al perfezionando lo sviluppo graduale di una propria pratica
+di psicologia della salute in un ambito sicuro.
+
+4.
+
+Settore d’esame: perfezionandi
+
+4.1
+
+Sistema di valutazione
+
+4.1.1
+
+Il livello e lo sviluppo delle competenze teoriche, pratiche e sociali dei
+perfezionandi sono verificati e valutati mediante un sistema prestabilito e
+trasparente di verifica e valutazione. I perfezionandi sono regolarmente
+informati sul conseguimento degli obiettivi di apprendimento.
+
+4.1.2
+
+Nel quadro di un esame o una valutazione finali si verifica che i perfezionandi abbiano acquisito le competenze teoriche, pratiche e sociali rilevanti
+per il conseguimento degli obiettivi del ciclo di perfezionamento.
+
+4.2
+
+Certificazione delle prestazioni di perfezionamento
+Le prestazioni di perfezionamento fornite e i moduli di perfezionamento
+assolti vengono certificati su richiesta dei perfezionandi.
+
+4.3
+
+Consulenza e sostegno
+
+4.3.1
+
+La consulenza e il sostegno ai perfezionandi in tutte le questioni relative alla
+formazione sono garantiti per tutta la durata del perfezionamento.
+
+4.3.2
+
+I perfezionandi sono sostenuti nella ricerca di posti di lavoro idonei per
+l’attività pratica di psicologi della salute.
+
+5.
+
+Settore d’esame: formatori
+
+5.1
+
+Selezione
+I requisiti che devono soddisfare i formatori e le procedure per la selezione
+di questi ultimi sono definiti.
+
+17
+
+935.811.1
+5.2
+
+Servizi
+
+Qualifiche dei docenti
+I docenti sono tecnicamente qualificati e didatticamente competenti. Di
+regola sono titolari di un diploma universitario e di una formazione postgraduata nel settore di specializzazione.
+
+5.3
+
+Qualifiche dei supervisori
+I supervisori dispongono di norma di un perfezionamento qualificato e
+hanno svolto una successiva attività professionale di almeno cinque anni
+nell’ambito della psicologia della salute.
+
+5.4
+
+Formazione continua
+L’organizzazione responsabile obbliga i formatori ad assolvere regolarmente
+la formazione continua nel settore di specializzazione.
+
+5.5
+
+Valutazione
+I formatori sono valutati periodicamente e informati sui risultati della valutazione. L’organizzazione responsabile provvede ad adottare le misure
+necessarie sulla base dei risultati della valutazione.
+
+6.
+
+Settore d’esame: garanzia della qualità e valutazione
+
+6.1
+
+Sistema di garanzia della qualità
+
+6.1.1
+
+È stato realizzato un sistema trasparente di sviluppo e garanzia della qualità
+del ciclo di perfezionamento.
+
+6.1.2
+
+I perfezionandi e i formatori sono sistematicamente consultati per l’elaborazione e lo sviluppo del ciclo di perfezionamento.
+
+6.2
+
+Valutazione
+
+6.2.1
+
+Il ciclo di perfezionamento è periodicamente valutato. Per lo sviluppo sistematico del ciclo di perfezionamento ci si avvale dei risultati della valutazione.
+
+6.2.2
+
+La valutazione comprende un sondaggio sistematico presso i perfezionandi, i
+diplomati e i formatori.
+
+18
+
+Entità ed accreditamento dei cicli di perfezionamento
+delle professioni psicologiche. O del DFI
+
+935.811.1
+
+Allegato 416
+(art. 2 cpv. 1 lett. d)
+
+Entità del perfezionamento e standard di qualità per
+l’accreditamento nel settore specialistico della neuropsicologia
+A. Entità del perfezionamento nella neuropsicologia
+Il perfezionamento in neuropsicologia deve comprendere i seguenti moduli:
+a.
+
+Perfezionamento teorico:
+conoscenze e capacità: almeno 500 unità17 (corsi, seminari, workshop,
+e-learning);
+
+b.
+
+perfezionamento pratico:
+1. pratica in neuropsicologia clinica: almeno 3600 ore di attività di neuropsicologia clinica supervisionata in almeno due istituzioni, ambulatoriali o stazionarie, nelle quali vengono eseguite diagnosi, terapie e/o
+riabilitazioni su persone con disturbi e patologie neuropsicologici
+diversi,
+2. casi propri di neuropsicologia clinica: almeno 180 casi neuropsicologici diversi di varia eziologia trattati e dimostrati18, di cui almeno 10
+documentati in modo completo (rapporti),
+3. supervisione: almeno 200 unità di supervisione riferita a casi.
+
+B. Standard di qualità per l’accreditamento
+Principio:
+Il ciclo di perfezionamento in neuropsicologia mira a fornire ai diplomandi le qualifiche necessarie per esercitare con competenza tecnica e relazionale la professione di
+neuropsicologo e all’abilitazione a esercitare sotto la propria responsabilità professionale.
+Gli standard di qualità servono a verificare che il ciclo di perfezionamento sia adeguato dal punto di vista contenutistico, strutturale e procedurale a conseguire il suo
+fine.
+
+16
+17
+18
+
+Introdotto dal n. II dell’O del DFI del 22 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1267).
+Un’unità corrisponde ad almeno 45 minuti.
+Tabella con i casi trattati vistata dal/i supervisore/i (elenco anonimizzato con età, sesso,
+diagnosi/eziologia, trattamento).
+
+19
+
+935.811.1
+
+Servizi
+
+1.
+
+Settore d’esame: linee guida e obiettivi
+
+1.1
+
+Linee guida
+
+1.1.1
+
+La filosofia, i principi fondamentali e gli obiettivi dell’organizzazione
+responsabile del ciclo di perfezionamento sono formulati e pubblicati sotto
+forma di linee guida.
+
+1.1.2
+
+Queste ultime indicano pure gli aspetti centrali su cui si basa il ciclo di
+perfezionamento e le motivazioni che stanno a monte.
+
+1.2
+
+Obiettivi del ciclo di perfezionamento
+
+1.2.1
+
+I singoli obiettivi di apprendimento sono formulati e pubblicati. Il loro
+contributo al conseguimento degli obiettivi del ciclo di perfezionamento è
+descritto. Gli obiettivi di apprendimento si fondano sugli obiettivi di perfezionamento formulati nell’articolo 5 LPPsi.
+
+1.2.2
+
+I contenuti del perfezionamento, così come le forme d’insegnamento e di
+apprendimento, sono orientati agli obiettivi generali e di apprendimento del
+ciclo di perfezionamento.
+
+2.
+
+Settore d’esame: condizioni quadro del perfezionamento
+
+2.1
+
+Condizioni d’ammissione, durata e costi
+
+2.1.1
+
+Le condizioni d’ammissione e la durata del perfezionamento sono disciplinate conformemente agli articoli 6 e 7 LPPsi e sono pubblicate.
+
+2.1.2
+
+I costi totali minimi che occorre prevedere per il perfezionamento sono
+indicati e pubblicati in maniera trasparente. La loro suddivisione in costi settoriali e costi totali è indicata in dettaglio.
+
+2.2
+
+Organizzazione
+
+2.2.1
+
+Le diverse responsabilità, funzioni e procedure nel ciclo di perfezionamento
+sono stabilite e risultano comprensibili ai gruppi interessati.
+
+2.2.2
+
+I diversi ruoli e funzioni dei formatori in un ciclo di perfezionamento sono
+definiti e adeguatamente distinti.
+
+2.3
+
+Risorse
+
+2.3.1
+
+L’organizzazione responsabile garantisce le risorse finanziarie, umane e
+tecniche sufficienti a consentire di dispensare l’integralità della formazione
+conformemente agli obiettivi e ai requisiti di qualità.
+
+2.3.2
+
+L’infrastruttura tecnica presso le sedi di perfezionamento è adeguata alle
+esigenze attuali e consente l’impiego di diverse forme di insegnamento e
+apprendimento.
+
+3.
+
+Settore d’esame: contenuti del perfezionamento
+
+3.1
+
+Principi
+
+3.1.1
+
+Il perfezionamento trasmette conoscenze complete, scientificamente fondate
+ed empiricamente verificate sulle interrelazioni tra funzioni cerebrali e vissuto e comportamento umani, nonché competenze complete atte alla diagno-
+
+20
+
+Entità ed accreditamento dei cicli di perfezionamento
+delle professioni psicologiche. O del DFI
+
+935.811.1
+
+si, terapia e riabilitazione neuropsicologiche su persone con vari disturbi
+delle funzioni cerebrali.
+3.1.2
+
+I contenuti del perfezionamento corrispondono allo stato attuale delle conoscenze scientifiche nel settore di specializzazione.
+
+3.2
+
+Moduli del perfezionamento
+
+3.2.1
+
+Il perfezionamento comprende una parte teorica (conoscenze e capacità) e
+una parte pratica (pratica in neuropsicologia clinica, propri casi di neuropsicologia clinica trattati, supervisione).
+
+3.2.2
+
+L’entità dei moduli del perfezionamento corrisponde alla lettera A.
+
+3.3
+
+Conoscenze e capacità
+
+3.3.1
+
+Il perfezionamento trasmette conoscenze e capacità di neuropsicologia
+complete, scientificamente fondate ed empiricamente verificate, in particolare nei seguenti ambiti:
+a. basi di neuropsicologia:
+– sindromi neuropsicologiche dell’intero arco della vita e loro eziologie
+– neuroanatomia funzionale
+– basi biochimiche e neurofisiologiche delle funzioni cerebrali
+– ontogenesi e filogenesi del sistema nervoso centrale
+– sviluppo delle funzioni cognitive
+– plasticità funzionale del sistema nervoso centrale;
+b. diagnostica neuropsicologica clinica:
+– conduzione di un colloquio e strutturazione della relazione terapeutica
+– esplorazione e colloquio anamnestico
+– scelta, applicazione e valutazione di diverse procedure diagnostiche
+– diagnostica elettrofisiologica (EEG e MEG) e per immagini
+(TRM, RMF, PET, TC)
+– rapporti e perizie neuropsicologici;
+c. terapia e riabilitazione neuropsicologiche cliniche:
+– analisi del problema e del comportamento
+– definizione dell’obiettivo e pianificazione del trattamento
+– strategie e tecniche di trattamento neuropsicologiche
+– strutturazione dei colloqui e della relazione terapeutica in diverse
+fasi del trattamento neuropsicologico
+– valutazione del decorso e dei risultati del trattamento.
+
+3.3.2
+
+Sono parte integrante del perfezionamento anche:
+a. conoscenze di base delle principali discipline limitrofe;
+b. conoscenze della ricerca neuropsicologica e sue implicazioni per la pratica;
+c. riflessione critica sulle possibilità e i limiti della diagnostica, terapia e
+riabilitazione neuropsicologiche;
+21
+
+935.811.1
+
+Servizi
+
+d.
+
+conoscenze su contesti demografici, socioeconomici e culturali diversi
+dei pazienti e loro implicazioni per la diagnostica, terapia e riabilitazione neuropsicologiche, nonché relative riflessioni;
+riflessione sul codice deontologico e sugli obblighi della professione;
+riflessione critica su questioni etiche e politico-sociali relative alla neuropsicologia e alle neuroscienze;
+conoscenze di base sui sistemi giuridico, sociale, sanitario e tecnicoassicurative, come pure sulle loro istituzioni;
+riflessione sulle condizioni quadro istituzionali e promovimento della
+collaborazione interdisciplinare.
+
+e.
+f.
+g.
+h.
+3.4
+
+Pratica in neuropsicologia clinica
+L’organizzazione responsabile provvede affinché durante la formazione ogni
+perfezionando possa acquisire la necessaria ampia esperienza nella diagnosi,
+terapia e riabilitazione su persone affette da diversi disturbi o patologie neuropsicologici, garantendo che le varie sedi deputate alla pratica in neuropsicologia clinica siano adeguate allo scopo.
+
+3.5
+
+Supervisione
+L’organizzazione responsabile provvede affinché l’attività neuropsicologica
+dei perfezionandi sia regolarmente supervisionata, ossia analizzata, diretta,
+sorvegliata e sviluppata. Garantisce che supervisori qualificati consentano ai
+perfezionandi di sviluppare progressivamente la propria attività neuropsicologica in un quadro sicuro.
+
+4.
+
+Settore d’esame: perfezionandi
+
+4.1
+
+Sistema di valutazione
+
+4.1.1
+
+Il livello e lo sviluppo delle competenze teoriche, pratiche e sociali dei
+perfezionandi sono verificati e valutati mediante un sistema prestabilito e
+trasparente di verifica e valutazione. I perfezionandi sono regolarmente
+informati sul conseguimento degli obiettivi di apprendimento.
+
+4.1.2
+
+Nel quadro di un esame finale si verifica che i perfezionandi abbiano acquisito le competenze teoriche, pratiche e sociali rilevanti per il conseguimento
+degli obiettivi del ciclo di perfezionamento.
+
+4.2
+
+Certificazione delle prestazioni di perfezionamento
+Le prestazioni di perfezionamento fornite e i moduli di perfezionamento
+assolti vengono certificati su richiesta dei perfezionandi.
+
+4.3
+
+Consulenza e sostegno
+
+4.3.1
+
+La consulenza e il sostegno ai perfezionandi in tutte le questioni relative alla
+formazione sono garantiti per tutta la durata del perfezionamento.
+
+4.3.2
+
+I perfezionandi sono sostenuti nella ricerca di posti di lavoro idonei per la
+pratica in neuropsicologia clinica.
+
+22
+
+Entità ed accreditamento dei cicli di perfezionamento
+delle professioni psicologiche. O del DFI
+
+5.
+
+Settore d’esame: formatori
+
+5.1
+
+Selezione
+
+935.811.1
+
+I requisiti che devono soddisfare i formatori e le procedure per la selezione
+di questi ultimi sono definiti.
+5.2
+
+Qualifiche dei docenti
+I docenti sono tecnicamente qualificati e didatticamente competenti. Di
+regola dispongono di un diploma universitario, di una formazione postgraduata e di un’esperienza professionale pluriennale nel settore di specializzazione.
+
+5.3
+
+Qualifiche dei supervisori
+I supervisori dispongono di norma di un diploma universitario in psicologia,
+un perfezionamento pluriennale qualificato in neuropsicologia e una successiva attività professionale di almeno cinque anni.
+
+5.4
+
+Formazione continua
+L’organizzazione responsabile obbliga i formatori ad assolvere regolarmente
+la formazione continua nel settore di specializzazione.
+
+5.5
+
+Valutazione
+I formatori sono valutati periodicamente e informati sui risultati della valutazione. L’organizzazione responsabile provvede ad adottare le misure
+necessarie sulla base dei risultati della valutazione.
+
+6.
+
+Settore d’esame: garanzia della qualità e valutazione
+
+6.1
+
+Sistema di garanzia della qualità
+
+6.1.1
+
+È stato realizzato un sistema trasparente di sviluppo e garanzia della qualità
+del ciclo di perfezionamento.
+
+6.1.2
+
+I perfezionandi e i formatori sono sistematicamente consultati per l’elaborazione e lo sviluppo del ciclo di perfezionamento.
+
+6.2
+
+Valutazione
+
+6.2.1
+
+Il ciclo di perfezionamento è periodicamente valutato. Per lo sviluppo sistematico del ciclo di perfezionamento ci si avvale dei risultati della valutazione.
+
+6.2.2
+
+La valutazione comprende un sondaggio sistematico presso i perfezionandi, i
+diplomati e i formatori.
+
+23
+
+935.811.1
+
+24
 
 Servizi
