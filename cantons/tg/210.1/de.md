@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "210.1"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/92964/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/92965/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18525"
 format: "pdf"
 ---
@@ -12,12 +12,12 @@ format: "pdf"
 210.1
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch 1)
-vom 3. Juli 1991 (Stand 1. August 2013)
+vom 3. Juli 1991 (Stand 1. Juni 2015)
 
 1. Sachliche Zuständigkeit
 § 1
-Gemeindeammann, Gemeinderatsschreiber
-1 Der Gemeindeammann und der Gemeinderatsschreiber sind zuständig für:
+Gemeindepräsident, Gemeindeschreiber *
+1 Der Gemeindepräsident und der Gemeindeschreiber sind zuständig für: *
 1. * …
 2.
 Beglaubigungen.
@@ -36,8 +36,8 @@ angehören (Artikel 84 Absatz 1 ZGB);
 ZGB).
 § 3*
 Kindes- und Erwachsenenschutzbehörde
-1 Die Kindes- und Erwachsenenschutzbehörde ist für Aufgaben und Entscheide zuständig, die ihr gemäss Bundesrecht zugewiesen sind. Der Regierungsrat bezeichnet
-die einzelnen Aufgaben und Entscheide.
+1 Die Kindes- und Erwachsenenschutzbehörde ist für Aufgaben und Entscheide
+zuständig, die ihr gemäss Bundesrecht zugewiesen sind. Der Regierungsrat bezeichnet die einzelnen Aufgaben und Entscheide.
 2 Zudem beurteilt sie Beschwerden gegen Freiheitsbeschränkungen im Sinne der
 §§ 33c bis e in Verbindung mit § 45 Absatz 2 des Gesetzes über das Gesundheitswesen2).
 
@@ -122,7 +122,8 @@ Zivilstandsamt
 1 Das Zivilstandsamt erfüllt die ihm im Zivilstandswesen übertragenen Aufgaben.
 § 6
 Betreibungsamt
-1 Das Betreibungsamt ist ausserhalb des Schuldbetreibungs- und Konkurswesens zuständig für:
+1 Das Betreibungsamt ist ausserhalb des Schuldbetreibungs- und Konkurswesens
+zuständig für:
 1. * Entgegennahme der Zahlung des Grundpfandschuldners bei unbekanntem
 Wohnsitz des Gläubigers (Artikel 851 Absatz 2 ZGB4));
 2.
@@ -187,7 +188,8 @@ Antrag auf Verschollenenerklärung (Artikel 550 Absatz 1 ZGB);
 13. Aufnahme des öffentlichen Inventars (Artikel 580 folgende ZGB);
 14. Durchführung der amtlichen Liquidation (Artikel 595 ZGB);
 15. Mitwirkung bei der Teilung auf Verlangen eines Gläubigers (Artikel 609 Absatz 1 ZGB);
-16. Anordnung und Durchführung der amtlichen Mitwirkung bei der Teilung gemäss § 65;
+16. Anordnung und Durchführung der amtlichen Mitwirkung bei der Teilung
+gemäss § 65;
 17. Durchführung der Versteigerung von Erbschaftssachen (Artikel 612 Absatz 3
 ZGB);
 18. Aufnahme von Wechselprotesten (Artikel 1033 folgende OR5)).
@@ -329,8 +331,9 @@ der ausserfamiliären Kinderbetreuung tätig sind.
 § 11c *
 Obergericht
 1 Das Obergericht ist gerichtliche Beschwerdeinstanz im Sinne von Artikel 450 Absatz 1 ZGB1).
-2 Es nimmt die fachliche Aufsicht gegenüber den Kindes- und Erwachsenenschutzbehörden wahr. In diesem Zusammenhang erlässt es die nötigen Bestimmungen und
-sorgt für eine einheitliche Rechtsanwendung.
+2 Es
+nimmt die fachliche Aufsicht gegenüber den Kindes- und Erwachsenenschutzbehörden wahr. In diesem Zusammenhang erlässt es die nötigen
+Bestimmungen und sorgt für eine einheitliche Rechtsanwendung.
 3 Das Obergericht ist zuständiges Gericht für Kindesentführungsverfahren (Artikel 7 Absatz 1 BG-KKE2)). Es beauftragt die Generalstaatsanwaltschaft mit dem
 Vollzug (Artikel 12 Absatz 1 BG-KKE).
 § 12
@@ -384,9 +387,10 @@ Erlass von Normalarbeitsverträgen (Artikel 359a Absatz 1 OR1)).
 2.1. Kindes- und Erwachsenenschutzbehörde *
 § 16 *
 Wahl und Stellung
-1 Der Regierungsrat wählt für jeden Bezirk eine Kindes- und Erwachsenenschutzbehörde mit mindestens drei Mitgliedern. Ihr gehören in der Regel beide Geschlechter
-an und ihr kommt gerichtliche Unabhängigkeit zu im Sinne von Artikel 6 Absatz 1
-der Konvention zum Schutze der Menschenrechte und Grundfreiheiten vom 4. November 19502).
+1 Der
+Regierungsrat wählt für jeden Bezirk eine Kindes- und Erwachsenenschutzbehörde mit mindestens drei Mitgliedern. Ihr gehören in der Regel
+beide Geschlechter an und ihr kommt gerichtliche Unabhängigkeit zu im Sinne von
+Artikel 6 Absatz 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten vom 4. November 19502).
 2 Der Regierungsrat ermöglicht den Gemeinden des Bezirks, sich vor der Wahl zu
 den vorgeschlagenen Kandidaten zu äussern.
 3 Als Mitglieder dieser Behörde sind Personen wählbar, die
@@ -440,9 +444,8 @@ Sitz, Büroräumlichkeiten
 in welcher die betroffene Person bei Errichtung der Vormundschaft oder der
 umfassenden Beistandschaft ihren Wohnsitz hat;
 2.
-in welche die Person mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb des eigenen Zuständigkeitsgebietes oder nach Übertragung
-der Massnahme von einer anderen Kindes- und Erwachsenenschutzbehörde
-ihren gewöhnlichen Aufenthalt verlegt.
+in welche die Person mit Zustimmung der Kindes- und Erwachsenenschutzbehörde innerhalb des eigenen Zuständigkeitsgebietes oder
+nach Übertragung der Massnahme von einer anderen Kindes- und Erwachsenenschutzbehörde ihren gewöhnlichen Aufenthalt verlegt.
 2 Der Regierungsrat bestimmt den Ort der Büroräumlichkeiten für die Kindes- und
 Erwachsenenschutzbehörden.
 
@@ -460,7 +463,9 @@ sein.
 Einführungsgesetz zum ZGB (EG ZGB)
 
 § 17a * Aufgaben
-1 Die Berufsbeistandschaft sorgt im Auftrag der Kindes- und Erwachsenenschutzbehörde für die nötige Betreuung. Sie legt verbindliche Standards fest, in welcher Qualität und Quantität die Betreuungsleistungen zu erbringen sind.
+1 Die
+Berufsbeistandschaft sorgt im Auftrag der Kindes- und Erwachsenenschutzbehörde für die nötige Betreuung. Sie legt verbindliche Standards
+fest, in welcher Qualität und Quantität die Betreuungsleistungen zu erbringen sind.
 2 Die Berufsbeistandschaft ist für die Instruktion und Begleitung von Privatbeiständen zuständig.
 3 Sie sorgt für eine fachliche Weiterbildung der Berufs- und Privatbeistände.
 4 Sie führt im Auftrag der Kindes- und Erwachsenenschutzbehörde Sachverhaltsabklärungen durch.
@@ -602,7 +607,8 @@ oder vom Unterzeichner als die seinige erklärt wird.
 
 § 36
 Übrige Veröffentlichungen
-1 Unter Vorbehalt entgegenstehender Vorschriften erfolgen alle übrigen durch das Zivilrecht vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und Ankündigungen im kantonalen Amtsblatt.
+1 Unter Vorbehalt entgegenstehender Vorschriften erfolgen alle übrigen durch das Zivilrecht vorgeschriebenen öffentlichen Bekanntmachungen, Aufforderungen und
+Ankündigungen im kantonalen Amtsblatt.
 
 13
 
@@ -726,8 +732,7 @@ Eltern (Artikel 309 und 308 Absatz 2 ZGB) erübrigt sich, wenn
 1.
 die Anerkennung (Artikel 260 ZGB) innerhalb von drei Monaten seit der Geburt und
 2.
-die Regelung der Unterhaltspflicht durch einen von der Kindes- und Erwachsenenschutzbehörde genehmigten Unterhaltsvertrag (Artikel 287 Absatz 1
-ZGB) innerhalb von sechs Monaten seit der Geburt erfolgt ist.
+die Regelung der Unterhaltspflicht durch einen von der Kindes- und Erwachsenenschutzbehörde genehmigten Unterhaltsvertrag (Artikel 287 Absatz 1 ZGB) innerhalb von sechs Monaten seit der Geburt erfolgt ist.
 § 46 *
 Abfindungsvertrag
 1 Mit der Genehmigung eines Abfindungsvertrages (Artikel 288 Absatz 2 Ziffer 1
@@ -754,7 +759,9 @@ Kindeswohls erfährt, ist zur Meldung an die Kindes- und Erwachsenenschutzbehör
 § 48 *
 Zurückbehaltung in der Klinik
 1 Die vom Regierungsrat bezeichneten Kliniken für Kinder und Jugendliche sind bei
-einer Gefährdung des Kindeswohls befugt, ein Kind gegen den Willen der Eltern zurückzubehalten, bis ein Entscheid der Kindes- und Erwachsenenschutzbehörde vorliegt.
+einer Gefährdung des Kindeswohls befugt, ein Kind gegen den Willen der Eltern
+zurückzubehalten, bis ein Entscheid der Kindes- und Erwachsenenschutzbehörde
+vorliegt.
 
 5.4. Kindesvermögen
 § 49 *
@@ -762,7 +769,8 @@ Inventar
 1 Das Inventar über das Kindesvermögen (Artikel 318 Absatz 2 ZGB1)) ist der Kindes- und Erwachsenenschutzbehörde innert einer von ihr anzusetzenden Frist einzureichen.
 2 Wird die Frist nicht eingehalten, ist das Inventar unvollständig oder fehlerhaft und
 wird der Mangel innert einer Nachfrist nicht behoben, ordnet die Kindes- und Erwachsenenschutzbehörde ein amtliches Inventar an.
-3 Die Steuerbehörden sowie das Notariat sind gegenüber der Kindes- und Erwachsenenschutzbehörde zu Auskünften über die Vermögensverhältnisse des Kindes verpflichtet.
+3 Die Steuerbehörden sowie das Notariat sind gegenüber der Kindes- und Erwachsenenschutzbehörde zu Auskünften über die Vermögensverhältnisse des Kindes
+verpflichtet.
 
 5.5. Beistandschaft *
 § 50 *
@@ -1009,8 +1017,8 @@ Einführungsgesetz zum ZGB (EG ZGB)
 
 § 73
 Einführung des Grundbuches
-1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB1) an. Das Grundbuch kann
-auch für Teile einer Gemeinde eingeführt werden.
+1 Nach Abschluss der Grundbuchvermessung ordnet der Regierungsrat die Einführung des Grundbuches gemäss Artikel 942 folgende ZGB1) an. Das Grundbuch
+kann auch für Teile einer Gemeinde eingeführt werden.
 § 74
 Übertragung, nicht eingetragene Rechte
 1 Die im kantonalen Grundbuch eingetragenen Rechtsverhältnisse werden von Amtes
@@ -1158,6 +1166,8 @@ Einführungsgesetz zum ZGB (EG ZGB)
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§1
+§ 1 Abs. 1
 § 1 Abs. 1, 1.
 § 2 Abs. 1, 3.
 § 2 Abs. 1, 3.
@@ -1198,11 +1208,11 @@ Titel 2.1bis.
 § 22
 § 23
 § 23a
-§ 23b
-§ 23c
 
 Beschluss
 03.07.1991
+03.12.2014
+03.12.2014
 09.06.1999
 09.06.1999
 29.02.2012
@@ -1240,14 +1250,14 @@ Beschluss
 29.02.2012
 29.02.2012
 10.05.2000
-05.05.2004
-05.05.2004
 05.05.2004
 05.05.2004
 05.05.2004
 
 Inkrafttreten
 01.06.1992
+01.06.2015
+01.06.2015
 01.01.2000
 01.01.2000
 01.01.2013
@@ -1285,42 +1295,42 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2001
-01.06.2005
-01.06.2005
 01.06.2005
 01.06.2005
 01.06.2005
 
 Änderung
 Erstfassung
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
+Titel geändert
 geändert
 aufgehoben
 aufgehoben
-aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1332,12 +1342,12 @@ eingefügt
 geändert
 geändert
 geändert
-eingefügt
-eingefügt
 eingefügt
 
 Amtsblatt
 ABl. 7/1992
+ABl. 50/2014
+ABl. 50/2014
 ABl. 23/1999
 ABl. 23/1999
 ABl. 10/2012
@@ -1375,8 +1385,6 @@ ABl. 20/2000
 ABl. 10/2012
 ABl. 10/2012
 ABl. 20/2000
-ABl. 19/2004
-ABl. 19/2004
 ABl. 19/2004
 ABl. 19/2004
 ABl. 19/2004
@@ -1385,6 +1393,8 @@ ABl. 19/2004
 
 210.1
 Element
+§ 23b
+§ 23c
 § 35
 § 37 Abs. 1
 Titel 5.1.
@@ -1428,14 +1438,14 @@ Titel 5.6.
 § 68 Abs. 1, 6a.
 § 68 Abs. 1, 7.
 § 68 Abs. 1, 8.
-§ 68 Abs. 2
-§ 69
 
 28
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
 Beschluss
+05.05.2004
+05.05.2004
 09.09.1999
 26.04.2000
 29.02.2012
@@ -1479,10 +1489,10 @@ Beschluss
 27.03.2013
 25.08.1999
 21.12.2011
-15.12.1993
-29.02.2012
 
 Inkrafttreten
+01.06.2005
+01.06.2005
 01.01.2000
 01.01.2001
 01.01.2013
@@ -1526,10 +1536,10 @@ Inkrafttreten
 01.08.2013
 01.01.2000
 01.01.2013
-01.01.1994
-01.01.2013
 
 Änderung
+eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -1573,10 +1583,10 @@ geändert
 eingefügt
 geändert
 eingefügt
-geändert
-aufgehoben
 
 Amtsblatt
+ABl. 19/2004
+ABl. 19/2004
 ABl. 23/1999
 ABl. 18/2000
 ABl. 10/2012
@@ -1620,14 +1630,14 @@ ABl. 28/2007
 ABl. 14/2013
 ABl. 35/1999
 ABl. 1/2011
-ABl. 50/1993
-ABl. 10/2012
 
 210.1
 
 Einführungsgesetz zum ZGB (EG ZGB)
 
 Element
+§ 68 Abs. 2
+§ 69
 § 71 Abs. 2
 § 71a
 § 71b
@@ -1638,6 +1648,8 @@ Element
 
 Beschluss
 15.12.1993
+29.02.2012
+15.12.1993
 15.12.1993
 29.02.2012
 29.02.2012
@@ -1647,6 +1659,8 @@ Beschluss
 
 Inkrafttreten
 01.01.1994
+01.01.2013
+01.01.1994
 01.01.1994
 01.01.2013
 01.01.2013
@@ -1655,6 +1669,8 @@ Inkrafttreten
 30.06.2012
 
 Änderung
+geändert
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -1664,6 +1680,8 @@ eingefügt
 geändert
 
 Amtsblatt
+ABl. 50/1993
+ABl. 10/2012
 ABl. 50/1993
 ABl. 50/1993
 ABl. 10/2012
