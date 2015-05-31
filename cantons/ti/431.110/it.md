@@ -1,37 +1,236 @@
 ---
 jurisdiction: "TI"
 number: "431.110"
-title: "Decreto esecutivo concernente la percentuale da considerare quale importo a disposizione della famiglia per il finanziamento dell’istruzione dei figli"
+title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2014-05-01"
-source: "https://www.lexfind.ch/tolv/130652/it"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/130655/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
 
 5.1.3.1.1
-Decreto esecutivo
-concernente la percentuale da considerare quale importo
-a disposizione della famiglia per il finanziamento
-dell’istruzione dei figli
-(del 13 maggio 2014)
+Regolamento
+della legge sugli aiuti allo studio
+(del 15 aprile 2015)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-visti gli articoli 21 cpv. 1 della legge della scuola del 1° febbraio 1990 nonché 6 e 7 cpv. 1 e 2 del
-regolamento delle borse di studio del 17 aprile 2012;
-richiamato il messaggio 11 gennaio 2011 n. 6440 che indicava di lasciare al Consiglio di Stato la
-facoltà di fissare la quota parte che dev’essere considerata a dipendenza del budget a
-disposizione e della previsione di spesa per l’anno scolastico successivo;
+vista la legge sugli aiuti allo studio del 23 febbraio 2015 (LASt),
 decreta:
+Capitolo primo
+Disposizioni generali
+Dipartimento competente
+1Il Dipartimento dell’educazione, della cultura e dello sport (di seguito Dipartimento) è
 Art. 1
-Per l’anno scolastico 2014-2015 la percentuale da considerare quale importo a
-disposizione della famiglia per il finanziamento dell’istruzione dei figli è definita secondo i seguenti
-parametri progressivi:
-a) nella misura del 30% sui primi fr. 30’000.–;
-b) nella misura del 50% sui successivi fr. 50’000.–;
-c) nella misura del 70% sul rimanente.
+competente per l’applicazione della legge sugli aiuti allo studio del 23 febbraio 2015 (di seguito
+legge) e delle norme esecutive ad essa relative.
+2Le decisioni in materia di concessione, revoca, trasformazione e restituzione di aiuti allo studio,
+abbandono di crediti, accertamento e modalità di rimborso sono di competenza dell’Ufficio delle
+borse di studio e dei sussidi (di seguito ufficio).
+Domicilio determinante
+1Fa stato quale domicilio determinante per la concessione di aiuti allo studio:
 Art. 2
-Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-ed entra in vigore con effetto al 1° maggio 2014.
+a) il domicilio civile dei genitori o la residenza dell’ultima autorità di protezione competente, con
+riserva della lett. d);
+b) il cantone d’origine, con riserva della lett. d), per i cittadini svizzeri i cui genitori non sono
+domiciliati in Svizzera, per i cittadini svizzeri che vivono all’estero senza i loro genitori o per i
+cittadini svizzeri che vivono con la loro famiglia all’estero, ma solo per studi in Svizzera;
+c) il domicilio civile per i rifugiati e gli apolidi maggiorenni riconosciuti dalla Svizzera i cui genitori
+risiedono all’estero oppure per gli orfani maggiorenni;
+d) il cantone nel quale i richiedenti maggiorenni prima d’iniziare la formazione per la quale
+inoltrano una richiesta hanno avuto il domicilio per almeno due anni avendo svolto, dopo aver
+conseguito una prima qualifica professionale, un’attività lucrativa tale da garantirsi
+l’indipendenza finanziaria dai genitori (art. 11 della legge).
+2Se i genitori non hanno il loro domicilio civile nello stesso cantone, fa stato il domicilio civile del
+genitore che esercita l’autorità parentale, oppure il domicilio del genitore che ha detenuto per
+ultimo l’autorità parentale; quando questa è esercitata congiuntamente fa stato il domicilio del
+genitore che in modo preponderante convive con il figlio in formazione o il domicilio del genitore
+che ha esercitato l’autorità parentale per ultimo. Se i genitori si sono domiciliati in cantoni differenti
+dopo la maggiore età del richiedente, fa stato il cantone di domicilio del genitore presso cui il
+richiedente ha la residenza principale.
+3In presenza di più cantoni d’origine, fa stato quello con la cittadinanza più recente.
+4Una volta definito il domicilio determinante, lo stesso resta valido fino alla definizione di uno
+nuovo.
+Formazioni nel secondario II fuori Cantone
+Art. 3
+Gli aiuti allo studio per formazioni del secondario II possono essere erogati per
+formazioni in altri Cantoni o all’estero solo in presenza dell’autorizzazione alla frequenza e al
+riconoscimento delle spese da parte del Cantone rilasciati dall’autorità competente.
 
-Pubblicato nel BU 2014, 235.
+Capitolo secondo
+Calcolo e criteri determinanti
+Costi di formazione
+Art. 4
+I costi di formazione di cui all’art. 7 della legge sono determinati sommando i seguenti
+fattori:
+
+a)
+
+b)
+
+c)
+
+d)
+e)
+f)
+g)
+
+il minimo vitale definito dalle direttive riguardanti gli importi delle prestazioni assistenziali
+cantonali emanate dal Dipartimento della sanità e della socialità (di seguito direttive DSS) per
+il richiedente che durante la formazione vive fuori dall’abitazione familiare;
+il supplemento d’integrazione definito dalle direttive DSS se il richiedente è coniugato,
+convivente o vincolato da un’unione domestica registrata, per il richiedente che durante la
+formazione vive fuori dall’abitazione familiare;
+la spesa per l’alloggio (importo forfettario) pari alla media tra il massimale della legge
+sull’armonizzazione e il coordinamento delle prestazioni sociali del 5 giugno 2000 (massimale
+Laps) per la quota parte di un alloggio occupato da due persone e da tre persone;
+la spesa per il pranzo fuori casa pari a fr. 2’000.–, ritenuto un tragitto casa-scuola superiore a
+20 minuti;
+le spese di viaggio secondo la modalità più conveniente con i mezzi pubblici, al massimo di fr.
+1’000.– per studi all’estero;
+la tassa scolastica, al massimo di fr. 1’000.– per studi all’estero e per la frequenza di scuole
+private;
+le spese per libri e materiale scolastico pari a fr. 500.– per scuole di grado secondario II e
+formazioni preparatorie e a fr. 1’000.– per studi di grado terziario.
+
+Quota di partecipazione
+1Al fine di calcolare la quota di partecipazione della famiglia in base all’art. 8 cpv. 1
+Art. 5
+della legge:
+a) il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS;
+b) la spesa per l’alloggio per le unità di riferimento composte da una sola persona (importo
+forfettario) è pari al massimale Laps per la persona sola, quello per le unità di riferimento di
+due persone al massimale Laps per due persone, quello per le unità di riferimento di tre o più
+persone al massimale Laps per tre o più persone.
+2Nel caso di genitori divorziati, separati o mai stati sposati appartenenti a due economie
+domestiche, la quota di cui all’art. 8 cpv. 2 della legge che il genitore che non vive con il
+richiedente può destinare a quest’ultimo corrisponde:
+a) al 70% per il genitore che vive in modo indipendente senza il legame di una nuova unione
+matrimoniale;
+b) al 50% per il genitore risposato;
+c) al 20% per il genitore che ha figli dal secondo matrimonio; il restante 80% è destinato ai figli
+nati dalla nuova unione.
+Reddito disponibile di riferimento
+1Nell’ambito del calcolo del reddito di riferimento di cui all’art. 9 della legge, le spese
+Art. 6
+professionali sono riconosciute per un importo annuo forfettario massimo di fr. 4’000.– alle unità di
+riferimento nelle quali almeno un membro esercita un’attività dipendente. Se la somma dei redditi
+netti conseguiti con l’attività dipendente è inferiore all’importo forfettario, le spese professionali
+sono riconosciute unicamente fino all’ammontare di tale reddito.
+2Le spese per interessi passivi privati ed aziendali sono riconosciute per un importo annuo
+forfettario massimo di fr. 3’000.-.
+3Determinante è l’ultima tassazione annuale emanata al momento dell’inoltro della richiesta di
+aiuto allo studio, purché risalga al massimo ai tre anni precedenti l’anno scolastico inerente alla
+richiesta, oppure i redditi tassati alla fonte.
+4Reddito e sostanza che risultano da situazioni tributarie straordinarie, come pure rendite e
+prestazioni fiscalmente non imponibili, possono essere presi in considerazione per meglio tener
+conto della disponibilità effettiva attuale.
+Calcolo provvisorio
+1Quando non è ancora disponibile una tassazione determinante, il calcolo può essere
+Art. 7
+effettuato provvisoriamente sulla base dell’ultima tassazione disponibile o dei redditi accertati.
+2Ciò è possibile segnatamente:
+a) in caso di celebrazione del matrimonio, registrazione dell’unione domestica registrata,
+divorzio, separazione per sentenza giudiziaria o di fatto, scioglimento dell’unione domestica
+registrata o decesso;
+b) in presenza di persone domiciliate che, al momento dell’inoltro della richiesta, non
+dispongono di alcuna tassazione relativa al periodo fiscale determinante.
+3La decisione provvisoria determina il periodo fiscalmente determinante o le entrate determinanti
+che saranno alla base della decisione definitiva.
+
+Reddito ipotetico
+Art. 8
+Nei casi di cui all’art. 12 cpv. 2 della legge, se può essere ragionevolmente pretesa
+un’attività lavorativa, è computato un reddito netto annuo di fr. 30’000.– per un’occupazione a
+tempo pieno oppure di fr. 15’000.– se a metà tempo.
+Partner conviventi
+Art. 9
+La convivenza è considerata stabile se, alternativamente:
+a) vi sono figli in comune;
+b) la convivenza procura gli stessi vantaggi di un matrimonio;
+c) la convivenza dura da almeno sei mesi.
+
+Capitolo terzo
+Sostegni della formazione professionale
+Criteri di calcolo per l’assegno
+di riqualificazione professionale
+Art. 10
+Oltre ai parametri di cui all’art. 5 cpv. 1, le spese per l’esercizio professionale
+dell’eventuale coniuge, partner registrato o partner convivente sono quelle definite dalla
+tassazione determinante.
+
+Capitolo quarto
+Aiuti particolari
+Preavvisi vincolanti
+1Per la concessione dell’aiuto sociale speciale di cui all’art. 24 della legge è necessario
+Art. 11
+il preavviso positivo di una commissione composta dai direttori dell’Ufficio delle scuole comunali,
+dell’Ufficio dell’insegnamento medio e dell’Ufficio dell’aiuto e della protezione del Dipartimento
+sanità e socialità.
+2Per l’accertamento della necessità di uno studio fuori Cantone per gli sportivi d’élite e i talenti
+artistici è necessario il preavviso positivo del Dipartimento.
+Decisione provvisoria per l’aiuto
+al perfezionamento professionale
+1Se la formazione per il perfezionamento professionale si svolge nell’arco di più anni
+Art. 12
+scolastici, la decisione inerente l’aiuto è provvisoria.
+2La decisione sarà resa definitiva solo dopo che il richiedente avrà completato la frequenza della
+formazione durante tutta la sua durata, secondo il calendario del corso, e potrà documentare di
+aver ottenuto il certificato di studio previsto.
+3La situazione finanziaria sarà valutata durante tutto il periodo della formazione. Ogni inizio d’anno
+scolastico il richiedente dovrà perciò trasmettere all’ufficio l’attestato di frequenza e documentare
+la sua situazione economica.
+4Qualora non vi fossero le condizioni per confermare il diritto all’aiuto, segnatamente a seguito
+della mutata situazione finanziaria, oppure qualora il richiedente interrompa la frequenza della
+formazione, oppure ancora non ottenga il certificato finale, la decisione provvisoria potrà essere
+riconsiderata, con l’eventuale revoca dell’aiuto e successiva richiesta di restituzione.
+Minimo vitale per il calcolo dell’aiuto
+al perfezionamento professionale
+Art. 13
+Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive DSS.
+
+Capitolo quinto
+Procedura
+Richiesta
+Art. 14
+La richiesta di aiuto allo studio è presentata mediante l’apposito formulario dal
+richiedente e dev’essere sottoscritta, oltre che dal richiedente, anche dai suoi genitori,
+
+dall’eventuale coniuge, partner registrato o partner convivente e altro rappresentante legale. Se il
+richiedente è minorenne, la richiesta è presentata in sua vece dai suoi genitori o da chi ne detiene
+l’autorità parentale oppure, in caso di tutela, dal tutore.
+Elaborazione dei dati
+1Allo scopo di garantire l’elaborazione razionale dei dati, l’ufficio riceverà,
+Art. 15
+singolarmente mediante liste o su supporti elettronici, i dati necessari all’esecuzione dei propri
+compiti. Essi possono essere resi accessibili anche mediante una procedura di richiamo.
+2Di regola non è previsto un accesso diretto ai dati fiscali, che sono forniti tramite un’interfaccia
+realizzata dal Centro sistemi informativi secondo le indicazioni della Divisione delle contribuzioni.
+3Con l’inoltro della richiesta l’ufficio è autorizzato a consultare i dati fiscali necessari a determinare
+il diritto alla prestazione.
+
+Capitolo sesto
+Disposizioni finali e transitorie
+Commissione
+1È istituita la Commissione sugli aiuti allo studio, composta da 5 membri nominati dal
+Art. 16
+Dipartimento, la quale:
+a) esercita il controllo generale sulle finalità e sull’efficacia degli aiuti allo studio riferendo le
+proprie conclusioni periodicamente al Dipartimento e al Consiglio di Stato;
+b) assiste su richiesta le istanze competenti nell’esame di casi particolari;
+c) assicura per quanto possibile le sinergie tra gli aiuti allo studio pubblici e quelli erogati dai
+privati.
+2Per il resto l’attività della Commissione è disciplinata dalle norme del regolamento concernente le
+commissioni, i gruppi di lavoro e le rappresentanze presso enti di nomina del Consiglio di Stato del
+6 maggio 2008.
+Norma abrogativa e transitoria
+Art. 17
+Il regolamento delle borse di studio del 17 aprile 2012 è abrogato. Rimane applicabile
+per il solo anno scolastico 2015/2016 l’art. 34 relativo al prestito speciale di transizione.
+Entrata in vigore
+Art. 18
+Il presente regolamento, insieme al suo allegato di modifica di altri regolamenti, è
+pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra in vigore il 1° giugno
+2015, con effetto per l’anno scolastico 2015/2016.
+
+Pubblicato nel BU 2015, 195.
