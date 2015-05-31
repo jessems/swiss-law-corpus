@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)"
 short: "UVPV"
 lang: "de"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20131201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20131201-de-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20150601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.011
 
 (UVPV)
-vom 19. Oktober 1988 (Stand am 1. Dezember 2013)
+vom 19. Oktober 1988 (Stand am 1. Juni 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10a Absatz 3, 10c und 39 Absatz 1
@@ -57,11 +57,6 @@ a.
 
 die Anlage nach der Änderung einer Anlage im Anhang entspricht und
 
-b.
-
-über die Änderung im Verfahren entschieden wird, das bei neuen Anlagen
-für die Prüfung massgeblich ist (Art. 5).
-
 AS 1988 1931
 1
 SR 814.01
@@ -77,10 +72,14 @@ Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 1
 
 814.011
+b.
+
 Art. 3
 
 Schutz des ökologischen Gleichgewichts
 
+über die Änderung im Verfahren entschieden wird, das bei neuen Anlagen
+für die Prüfung massgeblich ist (Art. 5).
 Inhalt und Zweck der Prüfung
 
 1 Bei der Prüfung wird festgestellt, ob das Projekt den Vorschriften über den Schutz
@@ -123,9 +122,6 @@ Art. 6
 Mehrstufige Prüfung
 
 Sieht der Anhang oder das kantonale Recht eine mehrstufige Prüfung in verschiedenen Verfahrensschritten vor, so wird die Prüfung bei jedem Verfahrensschritt so weit
-durchgeführt, als die Auswirkungen des Projektes auf die Umwelt für den jeweiligen
-Entscheid bekannt sein müssen.
-
 5
 6
 
@@ -140,6 +136,9 @@ Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 20
 Umweltverträglichkeitsprüfung. V
 
 814.011
+
+durchgeführt, als die Auswirkungen des Projektes auf die Umwelt für den jeweiligen
+Entscheid bekannt sein müssen.
 
 3. Abschnitt:7 UVP im grenzüberschreitenden Rahmen
 Art. 6a
@@ -178,24 +177,11 @@ Pflicht zur Erstellung des Umweltverträglichkeitsberichts
 Wer eine Anlage, die nach dieser Verordnung geprüft werden muss, errichten oder
 ändern will, muss bei der Projektierung einen Umweltverträglichkeitsbericht über die
 Auswirkungen der Anlage auf die Umwelt (Bericht) erstellen.
-Art. 89
-
-Voruntersuchung und Pflichtenheft
-
-1 Der Gesuchsteller erarbeitet:
-
-a.
 
 7
 8
-9
-
-eine Voruntersuchung, die aufzeigt, welche Auswirkungen der Anlage die
-Umwelt voraussichtlich belasten können;
 
 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 4621).
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
@@ -203,9 +189,20 @@ Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 3
 
 814.011
-b.
+Art. 89
 
 Schutz des ökologischen Gleichgewichts
+
+Voruntersuchung und Pflichtenheft
+
+1 Der Gesuchsteller erarbeitet:
+
+a.
+
+eine Voruntersuchung, die aufzeigt, welche Auswirkungen der Anlage die
+Umwelt voraussichtlich belasten können;
+
+b.
 
 ein Pflichtenheft, das aufzeigt, welche Umweltauswirkungen der Anlage im
 Bericht untersucht werden müssen, und das die vorgesehenen Untersuchungsmethoden sowie den örtlichen und zeitlichen Rahmen für die Untersuchungen nennt.
@@ -249,23 +246,17 @@ Richtlinien der Umweltschutzfachstellen
 1 Für die Voruntersuchung, das Pflichtenheft und den Bericht sind als Vollzugshilfe
 
 die Richtlinien des BAFU massgebend, wenn:13
-a.
-
-die Prüfung von einer Bundesbehörde durchgeführt wird;
-
-b.14 der Bericht eine Anlage betrifft, zu der nach dem Anhang das BAFU anzuhören ist; oder
-
+9
 10
 11
 12
 13
-14
 
 4
 
-Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
-(AS 2008 4621).
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
+Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
@@ -276,9 +267,14 @@ Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 
 Umweltverträglichkeitsprüfung. V
 
-c.
+a.
 
 814.011
+
+die Prüfung von einer Bundesbehörde durchgeführt wird;
+
+b.14 der Bericht eine Anlage betrifft, zu der nach dem Anhang das BAFU anzuhören ist; oder
+c.
 
 die kantonale Umweltschutzfachstelle keine eigenen Richtlinien erlassen hat.
 
@@ -319,15 +315,14 @@ Recht die Frist fest, innert der die kantonale Umweltschutzfachstelle zu Vorunte
 
 Voruntersuchung und Pflichtenheft innert zwei Monaten Stellung. Nach Eingang der
 kantonalen Stellungnahme ist dem BAFU mindestens ein Monat für seine Stellungnahme einzuräumen.
-3 Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören ist, nimmt es zu
-
-Voruntersuchung und Pflichtenheft innert zwei Monaten Stellung.
-
+14
 15
 16
 17
 18
 
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
+(AS 2008 4621).
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
@@ -340,9 +335,13 @@ Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 5
 
 814.011
-Art. 12b19
 
 Schutz des ökologischen Gleichgewichts
+
+3 Bei Projekten, zu denen nach dem Anhang das BAFU anzuhören ist, nimmt es zu
+
+Voruntersuchung und Pflichtenheft innert zwei Monaten Stellung.
+Art. 12b19
 
 Behandlungsfristen für den Bericht
 
@@ -378,16 +377,6 @@ ist, nimmt dieses eine summarische Beurteilung vor.21
 Behörde mit; wenn nötig beantragt sie Auflagen und Bedingungen.22
 Art. 13a23
 
-4. Kapitel: Aufgaben der zuständigen Behörde
-1. Abschnitt: Vorbereitung der Prüfung
-Art. 14
-
-Koordination
-
-1 Die zuständige Behörde sorgt für die Koordination der Vorarbeiten, insbesondere
-
-der Aufgaben von Gesuchsteller und Umweltschutzfachstelle.
-
 19
 20
 21
@@ -411,6 +400,15 @@ Umweltverträglichkeitsprüfung. V
 
 814.011
 
+4. Kapitel: Aufgaben der zuständigen Behörde
+1. Abschnitt: Vorbereitung der Prüfung
+Art. 14
+
+Koordination
+
+1 Die zuständige Behörde sorgt für die Koordination der Vorarbeiten, insbesondere
+
+der Aufgaben von Gesuchsteller und Umweltschutzfachstelle.
 2 Sie sorgt dafür, dass die Umweltschutzfachstelle über den Bericht des Gesuchstel-
 
 lers sowie über die weiteren Grundlagen des massgeblichen Verfahrens verfügt, welche dazu dienen, dass die Auswirkungen des Projektes auf die Umwelt beurteilt werden können. Bei einem Projekt, das von einer Bundesbehörde geprüft wird, gehören
@@ -448,6 +446,9 @@ Anordnungen der zuständigen Behörde
 fung erforderlich sind.
 2 Sie entscheidet insbesondere über:
 
+24
+25
+
 a.
 
 die Anträge der Umweltschutzfachstelle;
@@ -455,17 +456,6 @@ die Anträge der Umweltschutzfachstelle;
 b.
 
 die Vornahme ergänzender Abklärungen und den Beizug von Experten;
-
-c.
-
-den Antrag des Gesuchstellers auf Geheimhaltung von Teilen seines Berichts.
-
-3 Sie eröffnet dem Gesuchsteller den Entscheid über die Geheimhaltung von Teilen
-
-seines Berichts, bevor der Bericht öffentlich zugänglich gemacht wird.
-
-24
-25
 
 Satz eingefügt durch Ziff. I der V vom 5. Sept. 1995, in Kraft seit 1. Okt. 1995
 (AS 1995 4261).
@@ -475,8 +465,15 @@ Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 7
 
 814.011
+c.
 
 Schutz des ökologischen Gleichgewichts
+
+den Antrag des Gesuchstellers auf Geheimhaltung von Teilen seines Berichts.
+
+3 Sie eröffnet dem Gesuchsteller den Entscheid über die Geheimhaltung von Teilen
+
+seines Berichts, bevor der Bericht öffentlich zugänglich gemacht wird.
 
 2. Abschnitt:
 Durchführung der Prüfung und Entscheid über die Anlage
@@ -520,11 +517,6 @@ der Umwelt (Art. 3) entspricht.
 2 Entspricht das Projekt diesen Vorschriften nicht, so klärt sie ab, ob es mit Auflagen
 
 oder Bedingungen bewilligt werden kann.
-Art. 19
-
-Berücksichtigung der Prüfergebnisse
-
-Die zuständige Behörde berücksichtigt die Ergebnisse der Prüfung bei ihrem Entscheid über das Gesuch im massgeblichen Verfahren.
 
 26
 27
@@ -546,9 +538,14 @@ SR 172.010
 
 Umweltverträglichkeitsprüfung. V
 
-Art. 20
+Art. 19
 
 814.011
+
+Berücksichtigung der Prüfergebnisse
+
+Die zuständige Behörde berücksichtigt die Ergebnisse der Prüfung bei ihrem Entscheid über das Gesuch im massgeblichen Verfahren.
+Art. 20
 
 Zugänglichkeit des Entscheides
 
@@ -583,16 +580,6 @@ vom 21. Juni 199136 über die Fischerei;
 d.37 Bewilligungen nach Gewässerschutzgesetz vom 24. Januar 199138;
 e.
 
-Deponiebewilligung nach USG.
-
-2 Behörden, die für Bewilligungen nach Absatz 1 zuständig sind, erteilen bei Projek-
-
-ten, die auf ihre Umweltverträglichkeit geprüft werden müssen, die Bewilligung erst
-nach Abschluss der Prüfung (Art. 18).
-3 Hat die Bewilligungsbehörde gegenüber der zuständigen Behörde eine Stellung-
-
-nahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebun-
-
 31
 32
 33
@@ -601,6 +588,8 @@ nahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran geb
 36
 37
 38
+
+Deponiebewilligung nach USG.
 
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
@@ -621,7 +610,13 @@ SR 814.20
 
 Schutz des ökologischen Gleichgewichts
 
-den, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
+2 Behörden, die für Bewilligungen nach Absatz 1 zuständig sind, erteilen bei Projek-
+
+ten, die auf ihre Umweltverträglichkeit geprüft werden müssen, die Bewilligung erst
+nach Abschluss der Prüfung (Art. 18).
+3 Hat die Bewilligungsbehörde gegenüber der zuständigen Behörde eine Stellung-
+
+nahme abgegeben, so ist sie bei der von ihr zu erteilenden Bewilligung daran gebunden, sofern sich die Voraussetzungen für die Beurteilung in der Zwischenzeit nicht
 geändert haben.
 Art. 2239
 
@@ -659,11 +654,6 @@ Art. 2441
 
 Gesuche, die bei Inkrafttreten dieser Änderung hängig sind, werden nach altem
 Recht beurteilt.
-Art. 25
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 1989 in Kraft.
 
 39
 
@@ -678,14 +668,27 @@ Die Änderung kann unter AS 1988 1931 konsultiert werden.
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Dez. 2008
 (AS 2008 4621).
 
+Umweltverträglichkeitsprüfung. V
+
+Art. 25
+
 814.011
 
-Umweltverträglichkeitsprüfung. V
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 1989 in Kraft.
+
+11
+
+814.011
+
+Schutz des ökologischen Gleichgewichts
 
 Anhang42
 (Art. 1, 2, 5, 6, 10, 12, 12a, 12b, 13, 14)
 
 UVP-Anlagen und massgebliche Verfahren
+
 1
 11
 
@@ -706,8 +709,8 @@ Mehrstufige UVP
 1. Stufe:
 Antragstellung durch den Bundesrat
 an die Bundesversammlung betreffend die Genehmigung der allgemeinen Linienführung und die
-Art der zu errichtenden Nationalstrassen (Art. 11 BG vom 8. März
-196043 über die Nationalstrassen)
+Art der zu errichtenden Nationalstrassen (Art. 11 BG vom 8.
+März 196043 über die Nationalstrassen)
 2. Stufe:
 Genehmigung des generellen Projektes durch den Bundesrat
 (Art. 20 BG vom 8. März 1960 über
@@ -720,6 +723,8 @@ Plangenehmigung durch das Departement (Art. 26 Abs. 1 BG vom
 
 43
 
+12
+
 Bereinigt gemäss Art. 47 Ziff. 3 der Technischen Verordnung über Abfälle vom
 10. Dez. 1990 (AS 1991 169), Art. 74 der V vom 23. Nov. 1994 über die Infrastruktur der
 Luftfahrt (AS 1994 3050), Ziff. I der V vom 5. Sept. 1995 (AS 1995 4261), Art. 32 der V
@@ -730,15 +735,14 @@ der Freisetzungsverordnung vom 25. Aug. 1999 (AS 1999 2783), Ziff. II 7 der V vo
 Entscheidverfahren (AS 2000 703), Anhang 7 Ziff. 2 der Kernenergieverordnung vom
 10. Dez. 2004 (AS 2005 601), Art. 71 Ziff. 2 der Seilbahnverordnung vom 21. Dez. 2006
 (AS 2007 39), Ziff. II der V vom 19. Sept. 2008 (AS 2008 4621), Ziff. III 1 der V vom
-13. Mai 2009 (AS 2009 2525) und Anhang 5 Ziff. 6 der Einschliessungsverordnung vom
-9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+13. Mai 2009 (AS 2009 2525), Anhang 5 Ziff. 6 der Einschliessungsverordnung vom 9.
+Mai 2012 (AS 2012 2777), Ziff. III 1 der V vom 29. April 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1337).
 SR 725.11
-
-11
 
 814.011
 
-Schutz des ökologischen Gleichgewichts
+Umweltverträglichkeitsprüfung. V
 
 Nr.
 
@@ -801,12 +805,6 @@ Mehrstufige UVP
 45
 46
 
-12
-
-SR 725.116.2
-SR 742.31
-SR 742.101
-
 1. Stufe:
 a. SBB
 Antragstellung durch den
@@ -822,11 +820,17 @@ Bundesrat betreffend die Erteilung der Konzession (Art. 6 BG
 vom 20. Dez. 1957 über die
 Eisenbahnen)
 
+SR 725.116.2
+SR 742.31
+SR 742.101
+
+13
+
 814.011
 
-Umweltverträglichkeitsprüfung. V
-
 Nr.
+
+Schutz des ökologischen Gleichgewichts
 
 Anlagetyp
 
@@ -907,15 +911,15 @@ Detailprojektierung
 47
 48
 
+14
+
 Die massgeblichen Verfahren für neue Eisenbahnlinien, die dem Alpentransitbeschluss
 vom 4. Okt. 1991 (SR 742.104) unterstehen, richten sich nach diesem Erlass.
 SR 747.201
 
-13
-
 814.011
 
-Schutz des ökologischen Gleichgewichts
+Umweltverträglichkeitsprüfung. V
 
 14
 
@@ -933,8 +937,8 @@ Flughäfen
 
 Plangenehmigungsverfahren
 (Art. 37 Abs. 1 des Luftfahrtgesetzes, LFG vom 21. Dez. 194849)
-und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und
-36d Abs. 1 LFG)a)
+und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und 36d
+Abs. 1 LFG)a)
 
 14.2
 
@@ -943,8 +947,8 @@ Flugfelder (ausgenommen Helikopterflugfelder) mit mehr als
 
 Plangenehmigungsverfahren
 (Art. 37 Abs. 1 LFG)
-und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und
-36d Abs. 1 LFG)a)
+und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und 36d
+Abs. 1 LFG)a)
 
 14.3
 
@@ -953,8 +957,8 @@ Helikopterflugfelder mit mehr als
 
 Plangenehmigungsverfahren
 (Art. 37 Abs. 1 LFG)
-und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und
-36d Abs. 1 LFG)a)
+und Genehmigung des Betriebsreglementes (Art. 36c Abs. 1 und 36d
+Abs. 1 LFG)a)
 
 a)
 
@@ -997,14 +1001,14 @@ Baubewilligungsverfahren
 49
 50
 
-14
-
 SR 748.0
 SR 732.1
 
+15
+
 814.011
 
-Umweltverträglichkeitsprüfung. V
+Schutz des ökologischen Gleichgewichts
 
 Nr.
 
@@ -1016,8 +1020,7 @@ Massgebliches Verfahren
 
 *) Anlagen zur thermischen Energieerzeugung mit einer Feuerungswärmeleistung oder einer
 pyrolytischen Leistung von
-– mehr als 100 MWth bei fossilen
-Energieträgern
+– mehr als 100 MWth bei fossilen Energieträgern
 – mehr als 20 MWth bei erneuerbaren Energieträgern
 – mehr als 20 MWth bei kombinierten Energieträgern (fossil
 und erneuerbar)
@@ -1088,6 +1091,8 @@ bestimmen
 52
 53
 
+16
+
 Durch das kantonale Recht zu
 bestimmen
 
@@ -1097,11 +1102,9 @@ SR 721.80
 Bei Anlagen an internationalen Gewässern: einstufiges Bundesverfahren
 (Art. 62 Abs. 1 WRG)
 
-15
-
 814.011
 
-Schutz des ökologischen Gleichgewichts
+Umweltverträglichkeitsprüfung. V
 
 Nr.
 
@@ -1121,10 +1124,10 @@ bestimmen
 
 a)
 
+22
+
 Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss
 im massgeblichen Verfahren auch das BAFU angehört werden (Art. 12 Abs. 3).
-
-22
 
 Übertragung und Lagerung von Energie
 
@@ -1164,10 +1167,6 @@ bzw. 5000 m3 Flüssigkeit enthalten
 Durch das kantonale Recht zu
 bestimmen
 
-22.4
-
-…
-
 3
 
 Wasserbau
@@ -1191,14 +1190,14 @@ bestimmen
 54
 55
 
-16
-
 SR 746.1
 SR 734.0
 
+17
+
 814.011
 
-Umweltverträglichkeitsprüfung. V
+Schutz des ökologischen Gleichgewichts
 
 Nr.
 
@@ -1296,11 +1295,11 @@ Reststoffdeponien
 Durch das kantonale Recht zu
 bestimmen
 
-17
+18
 
 814.011
 
-Schutz des ökologischen Gleichgewichts
+Umweltverträglichkeitsprüfung. V
 
 Nr.
 
@@ -1381,31 +1380,25 @@ Militärgesetzes)
 
 56
 
-18
+Massgebliches Verfahren
 
 SR 510.10
 
-Massgebliches Verfahren
+19
 
 814.011
 
-Umweltverträglichkeitsprüfung. V
-
 50.4
-
-Anlagen und Objekte der Armee,
-die einem in diesem Anhang
-beschriebenen Anlagetyp entsprechen
-
-50.5
-
-…
 
 6
 
+Schutz des ökologischen Gleichgewichts
+
+Anlagen und Objekte der Armee,
 Plangenehmigung durch das
+die einem in diesem Anhang
 Eidgenössische Departement für
-Verteidigung, Bevölkerungsschutz
+beschriebenen Anlagetyp entsprechen Verteidigung, Bevölkerungsschutz
 und Sport (Art. 126 Abs. 1 des
 Militärgesetzes)
 
@@ -1488,13 +1481,13 @@ bestimmen
 
 57
 
-SR 743.01
+20
 
-19
+SR 743.01
 
 814.011
 
-Schutz des ökologischen Gleichgewichts
+Umweltverträglichkeitsprüfung. V
 
 7
 
@@ -1598,11 +1591,11 @@ Zementfabriken
 Durch das kantonale Recht zu
 bestimmen
 
-20
+21
 
 814.011
 
-Umweltverträglichkeitsprüfung. V
+Schutz des ökologischen Gleichgewichts
 
 Nr.
 
@@ -1642,10 +1635,6 @@ bestimmen
 70.14
 
 Spanplattenwerke
-
-70.15
-
-…
 
 a)
 
@@ -1694,11 +1683,11 @@ einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
 Durch das kantonale Recht zu
 bestimmen
 
-21
+22
 
 814.011
 
-Schutz des ökologischen Gleichgewichts
+Umweltverträglichkeitsprüfung. V
 
 Nr.
 
@@ -1748,23 +1737,17 @@ oder mehr Senderleistung
 Durch das kantonale Recht zu
 bestimmen
 
-80.8
-
-Betriebe, in denen mit gentechnisch veränderten, pathogenen
-oder gebietsfremden Organismen
-eine Tätigkeit der Klasse 3 oder 4
-nach der Einschliessungsverordnung vom 9. Mai 201260 durchgeführt werden soll.
-
-Durch das kantonale Recht zu
-bestimmen
-
 58
 59
-60
-
-22
 
 SR 910.91
 Für die Begriffsbestimmung vergleiche Art. 2 der V vom 14. Juni 2002 über
 Fernmeldeanlagen (SR 784.101.2).
-SR 814.912
+
+23
+
+814.011
+
+24
+
+Schutz des ökologischen Gleichgewichts
