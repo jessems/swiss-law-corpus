@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.1"
 title: "Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/80752/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/80759/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16343"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Einführungsgesetz
 zur Schweizerischen Straf- und Jugendstrafprozessordnung
-vom 3. August 2010 (Stand 25. Januar 2011)
+vom 3. August 2010 (Stand 1. Juni 2015)
 
 Der Kantonsrat des Kantons St.Gallen
 hat von der Botschaft der Regierung vom 20. Oktober 20091 Kenntnis genommen
@@ -357,7 +357,7 @@ können Amtshandlungen im ganzen Kanton St.Gallen vornehmen.
 2
 
 Das Kantonsgericht bezeichnet als Zwangsmassnahmenrichterinnen und -richter
-hauptamtliche oder fest angestellte nebenamtliche Mitglieder der Kreisgerichte, bestimmt ihren Aufgabenbereich und regelt ihren Einsatz. Zuvor hört es Kreisgerichte und Staatsanwaltschaft an.
+hauptamtliche oder teilamtliche Mitglieder der Kreisgerichte, bestimmt ihren Aufgabenbereich und regelt ihren Einsatz. Zuvor hört es Kreisgerichte und Staatsanwaltschaft an.*
 3
 
 Art. 16
@@ -522,7 +522,6 @@ abgekürzt StPO).
 Art. 42 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
 Art. 14 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 Vgl. Art. 7 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
 
 9
 
@@ -579,23 +578,24 @@ um Übernahme der Strafverfolgung oder nimmt Stellung dazu. Sie stellt das Gesuc
 tritt die Strafverfolgung an einen ausländischen Staat ab oder stellt ein entsprechendes Gesuch.
 1
 
-Das zuständige Departement nimmt zum Gesuch eines ausländischen Staates um
-Übernahme der Strafvollstreckung Stellung. Es stellt das Gesuch um Übertragung
-der Strafvollstreckung an einen ausländischen Staat.
-2
-
 41
 42
 43
 
 10
 
+abgekürzt StPO).
 Art. 22 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 Art. 39 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
 Art. 24 Abs. 2 Bst. b der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR
 312.0; abgekürzt StPO).
 
 962.1
+Das zuständige Departement nimmt zum Gesuch eines ausländischen Staates um
+Übernahme der Strafvollstreckung Stellung. Es stellt das Gesuch um Übertragung
+der Strafvollstreckung an einen ausländischen Staat.
+2
+
 Die Anklagekammer entscheidet über die Vollstreckbarerklärung ausländischer
 Strafurteile. Ihr Entscheid kann innert vierzehn Tagen an das Kantonsgericht weitergezogen werden.
 3
@@ -641,6 +641,15 @@ Verfügungen der Beratungsstellen und des zuständigen Departementes können
 beim Versicherungsgericht angefochten werden.
 1
 
+44
+45
+
+Vgl. Art. 58 GerG, sGS 941.1.
+BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
+
+11
+
+962.1
 Art. 33
 
 Mitteilung an andere Behörden46 und an Privatpersonen
@@ -651,18 +660,6 @@ sind und das öffentliche Interesse an der Information gegenüber den Persönlic
 -pflichten aufgrund anderer Gesetze.
 1
 
-44
-45
-46
-
-Vgl. Art. 58 GerG, sGS 941.1.
-BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
-Art. 75 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
-StPO).
-
-11
-
-962.1
 Betreffen Anzeigen und Klagen Bereiche, in denen der Staat oder eine Gemeinde
 Aufsichtsfunktionen wahrnimmt und erscheinen nichtstrafrechtliche Massnahmen
 als notwendig, namentlich zur Sicherstellung eines geordneten Schulbetriebs, machen dem zuständigen Departement, dem Gemeindepräsidium oder dem Schulratspräsidium Mitteilung:
@@ -699,6 +696,16 @@ Die Anklagekammer regelt die Herausgabe von Strafakten und die Erteilung von
 Auskünften nach Abschluss des Strafverfahrens.
 1
 
+46
+47
+
+12
+
+Art. 75 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
+StPO).
+Art. 100 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+
+962.1
 Art. 36
 
 c) Ablieferung
@@ -712,13 +719,6 @@ Das Staatsarchiv kann angewiesen werden, Akten während einer bestimmten
 Zeit, längstens während 50 Jahren, nicht zu vernichten.
 2
 
-47
-
-12
-
-Art. 100 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-
-962.1
 Art. 37
 
 Amtsgeheimnis
@@ -750,22 +750,10 @@ Die Staatsanwaltschaft kann im Einzelfall Mitarbeitende der Fachdienste der Krim
 Kantonspolizei bezeichnete Mitarbeitende mit der Einvernahme von Zeugen beauftragen.
 2
 
-Art. 40
-
-Amtliche Sachverständige52
-
-Amtliche Sachverständige sind die Fachpersonen:
-a) des Instituts für Rechtsmedizin am Kantonsspital St.Gallen für die Bereiche
-der forensischen Medizin;
-b) der Fachbereiche Forensik der Kantonalen Psychiatrischen Dienste für forensisch-psychiatrische Untersuchungen und Begutachtungen;
-c) der Kantonspolizei für forensisch-naturwissenschaftliche Abklärungen;
-1
-
 48
 49
 50
 51
-52
 
 Art. 110 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
 abgekürzt StGB).
@@ -775,14 +763,23 @@ Art. 104 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 
 abgekürzt StPO).
 Art. 142 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
 abgekürzt StPO).
-Art. 183 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
 
 13
 
 962.1
+Art. 40
+
+Amtliche Sachverständige52
+
+Amtliche Sachverständige sind die Fachpersonen:
+a) des Instituts für Rechtsmedizin am Kantonsspital St.Gallen für die Bereiche
+der forensischen Medizin;
+b) der Fachbereiche Forensik der Kantonalen Psychiatrischen Dienste für forensisch-psychiatrische Untersuchungen und Begutachtungen;
+c) der Kantonspolizei für forensisch-naturwissenschaftliche Abklärungen;
 d) des Strassenverkehrs- und Schifffahrtsamtes für Analysen von Unfällen im
 Strassenverkehr.
+1
+
 Art. 41
 
 Belohnung53
@@ -810,6 +807,23 @@ und Betreuung, den Verkehr mit der Aussenwelt, die Aufsicht über die Vollzugsei
 Art. 62 Abs. 2 dieses Erlasses wird auf Personen in Untersuchungs- und Sicherheitshaft sachgemäss angewendet.
 2
 
+52
+53
+54
+55
+
+14
+
+Art. 183 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+abgekürzt StPO).
+Art. 211 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+abgekürzt StPO).
+Art. 219 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+abgekürzt StPO).
+Art. 235 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
+abgekürzt StPO).
+
+962.1
 Art. 44
 
 Vorzeitiger Massnahmenvollzug56
@@ -820,26 +834,6 @@ Die Anordnung des vorzeitigen Massnahmenvollzugs setzt voraus, dass eine geeigne
 Die Verfahrensleitung kann dazu bei der Vollzugsbehörde einen Amtsbericht einholen.
 2
 
-53
-54
-55
-56
-57
-
-14
-
-Art. 211 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 219 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 235 Abs. 5 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
-abgekürzt StPO).
-Art. 236 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
-StPO).
-Vgl. Art. 56 Abs. 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
-abgekürzt StGB).
-
-962.1
 Art. 45
 
 Feststellung der Fahrunfähigkeit58
@@ -870,19 +864,18 @@ nicht ausgeschlossen werden kann, wird unverzüglich die Staatsanwaltschaft bena
 Aussergewöhnlich im Sinn dieses Erlasses ist insbesondere jeder Todesfall:
 a) der plötzlich und unerwartet erfolgte;
 b) bei dem Fremdeinwirkung oder Gewaltanwendung nicht ausgeschlossen werden kann;
-c) mit besonderer Vorgeschichte, in besonderer Situation oder mit besonderen
-Befunden an der Leiche.
 3
 
-Die Polizei nimmt im Auftrag der Staatsanwaltschaft unter Beizug der Amtsärztin
-oder des Amtsarztes eine amtliche Untersuchung des Leichnams vor und erstattet
-der Auftraggeberin Bericht.
-4
-
+56
+57
 58
 59
 60
 
+Art. 236 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
+StPO).
+Vgl. Art. 56 Abs. 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0;
+abgekürzt StGB).
 Art. 251 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
 StPO).
 Art. 10 ff. der eidgV vom 28. März 2007 über die Kontrolle des Strassenverkehrs (SR 741.013;
@@ -893,6 +886,16 @@ StPO).
 15
 
 962.1
+c)
+
+mit besonderer Vorgeschichte, in besonderer Situation oder mit besonderen
+Befunden an der Leiche.
+
+Die Polizei nimmt im Auftrag der Staatsanwaltschaft unter Beizug der Amtsärztin
+oder des Amtsarztes eine amtliche Untersuchung des Leichnams vor und erstattet
+der Auftraggeberin Bericht.
+4
+
 Art. 47
 
 Anzeigerecht61
@@ -920,12 +923,6 @@ vorsätzliche Tötung65, Mord66, Totschlag67, schwere Körperverletzung68, Raub6
 Freiheitsberaubung oder Entführung unter erschwerenden Umständen 70, Geiselnahme71, sexuelle Handlungen mit Kindern 72, sexuelle Nötigung73, Vergewaltigung74 oder Schändung75 beurteilt werden könnte.
 1
 
-Von der Anzeigepflicht ist befreit:
-a) wer die Aussage oder das Zeugnis verweigern könnte76;
-b) das zuständige Departement bei Entschädigungs- und Genugtuungsbegehren
-nach dem eidgenössischen Opferhilfegesetz vom 23. März 200777.
-2
-
 61
 62
 63
@@ -941,8 +938,6 @@ nach dem eidgenössischen Opferhilfegesetz vom 23. März 200777.
 73
 74
 75
-76
-77
 
 16
 
@@ -964,10 +959,14 @@ Art. 187 StGB, SR 311.0.
 Art. 189 StGB, SR 311.0.
 Art. 190 StGB, SR 311.0.
 Art. 191 StGB, SR 311.0.
-Art. 113 Abs. 1, Art. 168, Art. 169 und Art. 180 Abs. 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
 
 962.1
+Von der Anzeigepflicht ist befreit:
+a) wer die Aussage oder das Zeugnis verweigern könnte76;
+b) das zuständige Departement bei Entschädigungs- und Genugtuungsbegehren
+nach dem eidgenössischen Opferhilfegesetz vom 23. März 200777.
+2
+
 Art. 49
 
 Übertretungsstrafverfahren78
@@ -1003,6 +1002,24 @@ Art. 95 Abs. 5 des Schweizerischen Strafgesetzbuches vom 21. Dezember
 b) von der Staatsanwaltschaft in den übrigen Fällen.
 1
 
+76
+77
+78
+79
+80
+81
+
+Art. 113 Abs. 1, Art. 168, Art. 169 und Art. 180 Abs. 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+BG über die Hilfe an Opfer von Straftaten vom 23. März 2007 (SR 312.5; abgekürzt OHG).
+Art. 357 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
+StPO).
+Eidgenössisches Ordnungsbussengesetz vom 24. Juni 1970 (SR 741.03; abgekürzt OBG).
+Art. 363 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+
+17
+
+962.1
 In dringenden Fällen nach Bst. a dieser Bestimmung kann das zuständige Departement die verurteilte Person in Sicherheitshaft setzen, wenn die Gefahr besteht,
 dass diese die öffentliche Sicherheit gefährdet oder sich dem Verfahren entzieht.
 Das weitere Verfahren richtet sich nach Art. 440 der Schweizerischen Strafprozessordnung vom 5. Oktober 200782
@@ -1013,22 +1030,6 @@ vor, die für die nachträgliche richterliche Anordnung von Bedeutung sein könn
 Im Gerichtsverfahren übt die Staatsanwaltschaft die Rechte einer Partei aus.
 3
 
-78
-79
-80
-81
-82
-
-Art. 357 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
-StPO).
-Eidgenössisches Ordnungsbussengesetz vom 24. Juni 1970 (SR 741.03; abgekürzt OBG).
-Art. 363 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-Schweizerische Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-
-17
-
-962.1
 Art. 51
 
 b) Entscheid
@@ -1053,6 +1054,13 @@ Steht bei einer Rückversetzung in den Strafvollzug eine Restfreiheitsstrafe von
 mehr als sechs Monaten zur Diskussion, überweist die Staatsanwaltschaft die Akten mit ihrem Antrag dem Gericht, in dessen Zuständigkeitsbereich die zuletzt beurteilten Straftaten begangen wurden.
 3
 
+82
+
+18
+
+Schweizerische Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+
+962.1
 Art. 52
 
 Stundung und Erlass von Verfahrenskosten83
@@ -1062,15 +1070,6 @@ oder im Urteil ganz oder teilweise erlassen, wenn die:
 a) kostenpflichtige Person eine Notlage nachweist;
 b) Forderung auf Dauer auch auf dem Weg der Zwangsvollstreckung voraussichtlich nicht eingetrieben werden kann.
 1
-
-83
-
-18
-
-Art. 425 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
-StPO).
-
-962.1
 
 IV. Begnadigung84
 Art. 53
@@ -1106,6 +1105,21 @@ Der Entscheid über das Begnadigungsgesuch muss nicht begründet werden. Die
 Begnadigungsbehörde kann bestimmen, bis zu welchem Zeitpunkt ein neues Gesuch nicht zugelassen wird.
 3
 
+83
+84
+85
+86
+
+Art. 425 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt
+StPO).
+Art. 381 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+sGS 951.1.
+
+19
+
+962.1
+
 V. Vollzug
 Art. 55
 
@@ -1120,19 +1134,6 @@ Gegen Verfügungen der Staatsanwaltschaft, des Polizeikommandos und der Leitunge
 zulässig.
 2
 
-84
-85
-86
-87
-
-Art. 381 ff. des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-sGS 951.1.
-sGS 951.1.
-
-19
-
-962.1
 Gegen Verfügungen und Rekursentscheide des zuständigen Departementes ist die
 Beschwerde an die Anklagekammer zulässig. Auf das Beschwerdeverfahren werden Art. 379 ff. der Schweizerischen Strafprozessordnung vom 5. Oktober
 200788sachgemäss angewendet. Ausgenommen ist Art. 381 der Schweizerischen
@@ -1169,6 +1170,19 @@ Anfrage Mitteilung über den Straf- und Massnahmenvollzug, insbesondere über
 Urlaubsgewährung, Entlassung oder Flucht.
 1
 
+87
+88
+89
+90
+
+20
+
+sGS 951.1.
+StPO, SR 312.0.
+StPO, SR 312.0.
+Art. 84 Abs. 6 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+
+962.1
 2
 
 Die Mitteilungen an Behörden richten sich nach Art. 33 Abs. 1 dieses Erlasses.
@@ -1185,17 +1199,6 @@ die Rahmenbedingungen trotz Mahnung missachtet;
 c) beantragt dem Gericht oder der Staatsanwaltschaft die Umwandlung in Geldoder Freiheitsstrafe oder die Vollstreckung der Busse.
 1
 
-88
-89
-90
-
-20
-
-StPO, SR 312.0.
-StPO, SR 312.0.
-Art. 84 Abs. 6 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
-
-962.1
 Art. 59
 
 Freiheitsstrafen und freiheitsentziehende Massnahmen
@@ -1222,6 +1225,14 @@ bedingt zu entlassen oder ob die Massnahme aufzuheben ist;
 i) beantragt dem Richter die nachträgliche Änderung der Sanktion.
 1
 
+91
+
+Art. 439 Abs. 3 und Art. 440 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
+(SR 312.0; abgekürzt StPO).
+
+21
+
+962.1
 Die Arbeit mit der verurteilten Person orientiert sich an deren Delikten, Risikopotenzial und Entwicklungsbedarf.
 2
 
@@ -1235,14 +1246,6 @@ Aufrechterhaltung von Sicherheit und Ordnung in der Vollzugseinrichtung
 gefährdet.
 3
 
-91
-
-Art. 439 Abs. 3 und Art. 440 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007
-(SR 312.0; abgekürzt StPO).
-
-21
-
-962.1
 Art. 60
 
 Ambulante Behandlungen und Weisungen
@@ -1268,6 +1271,16 @@ der Therapie. Ziele, Art, Form und Ablauf der Behandlung werden in einer Vereinb
 orientieren.
 3
 
+92
+93
+
+22
+
+Art. 63 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt
+StGB). oder die Weisung{{fn|Art. 94 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+Art. 63 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+
+962.1
 Art. 61
 
 Medizinische Massnahmen
@@ -1285,18 +1298,6 @@ Behandlungsbedürftigkeit nicht urteilsfähig ist und ohne Behandlung das
 Leben oder die körperliche Integrität von sich selbst oder von Dritten ernsthaft gefährdet.
 2
 
-92
-93
-94
-
-22
-
-Art. 63 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt
-StGB). oder die Weisung{{fn|Art. 94 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-Art. 63 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-
-962.1
 Ist keine Gefahr im Verzug, wird die betroffene Person über die geplante Massnahme aufgeklärt.
 3
 
@@ -1318,10 +1319,19 @@ b) wird an den Kosten der Halbgefangenschaft, des Arbeitsexternats sowie des
 Wohn- und Arbeitsexternats angemessen beteiligt;
 c) trägt die Kosten für Sozialversicherungsbeiträge, eingeschlossen Franchisen
 und Selbstbehalte, besondere Weiterbildungsmassnahmen und Heimschaffung, soweit es ihr möglich und zumutbar ist;
-d) trägt die Kosten von ambulanten Behandlungen und von Weisungen. In besonderen Fällen kann das zuständige Departement den Kanton an den Kosten
-beteiligen.
 3
 
+94
+95
+
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
+
+23
+
+962.1
+d) trägt die Kosten von ambulanten Behandlungen und von Weisungen. In besonderen Fällen kann das zuständige Departement den Kanton an den Kosten
+beteiligen.
 Art. 63
 
 Verordnung
@@ -1335,13 +1345,6 @@ b) dem Schutz der Allgemeinheit, des Vollzugspersonals und der mitgefangenen
 Personen angemessen Rechnung getragen wird.
 1
 
-95
-
-Schweizerisches Strafgesetzbuch vom 21. Dezember 1937 (SR 311.0; abgekürzt StGB).
-
-23
-
-962.1
 Die Vollzugsvorschriften regeln im Rahmen der Richtlinien des Ostschweizer
 Strafvollzugskonkordats insbesondere den Umgang mit gefährlichen Tätern, die
 Beschäftigung und das Arbeitsentgelt sowie die Aus- und Weiterbildung der verurteilten Person, stellen ihre medizinische und soziale Betreuung sicher, regeln die
@@ -1369,6 +1372,10 @@ Sie kann zu diesem Zweck mit Kantonen und Dritten Vereinbarungen über den
 gemeinsamen Betrieb von Bildungseinrichtungen oder gemeinsame Bildungsangebote abschliessen.
 2
 
+24
+
+962.1
+
 VI. Jugendstrafprozess
 Art. 66
 
@@ -1394,13 +1401,6 @@ Die Informationen an andere Behörden und Privatpersonen richten sich nach
 Art. 33 dieses Erlasses.
 2
 
-96
-
-24
-
-Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-
-962.1
 Art. 68
 
 Mediation97
@@ -1428,6 +1428,15 @@ Die Mediatorin oder der Mediator sorgt für einen fairen Ablauf des Mediationsve
 Zieht eine Partei ihr Einverständnis zurück oder nimmt sie am Verfahren unentschuldigt nicht teil, gilt die Mediation als gescheitert.
 2
 
+96
+97
+
+Schweizerische Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+Art. 17 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+
+25
+
+962.1
 Die Mediatorin oder der Mediator erstattet der Jugendanwaltschaft schriftlich Bericht über das Ergebnis des Mediationsverfahrens und reicht eine allfällige Vereinbarung zwischen den Parteien ein. Ohne Zustimmung der Parteien werden keine
 Angaben über Zugeständnisse während des Mediationsverfahrens gemacht.
 3
@@ -1448,13 +1457,6 @@ sind.
 
 Die Einstellungsverfügung enthält die Parteivereinbarung.
 
-97
-
-Art. 17 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-
-25
-
-962.1
 Art. 71
 
 Amtliche Verteidigung98
@@ -1482,6 +1484,16 @@ Der Vollzug an einem anderen Ort ist ausnahmsweise zulässig, sofern die oder
 der Jugendliche getrennt von erwachsenen Gefangenen untergebracht und die persönliche Betreuung durch eine Fachkraft gewährleistet sind.
 2
 
+98
+
+Art. 25 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+99 Art. 26 Bst. c der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1;
+abgekürzt JStPO).
+100 Art. 28 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+
+26
+
+962.1
 Art. 74
 
 Vollzug von Sanktionen101
@@ -1505,17 +1517,6 @@ b) Freiheitsentzug
 
 Der Freiheitsentzug wird in einer geeigneten Einrichtung vollzogen.
 
-98
-
-Art. 25 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-99 Art. 26 Bst. c der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1;
-abgekürzt JStPO).
-100 Art. 28 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-101 Art. 42 f. der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-
-26
-
-962.1
 Der Vollzug in einem st.gallischen Gefängnis ist bei Fluchtgefahr oder Gefährdung der öffentlichen Sicherheit ausnahmsweise zulässig, sofern die oder der Jugendliche getrennt von erwachsenen Gefangenen untergebracht und die persönliche Betreuung durch eine Fachkraft gewährleistet sind.
 2
 
@@ -1535,6 +1536,11 @@ ihm die Akten mit Bericht und Antrag innert drei Monaten überwiesen. Die
 Leitende Jugendanwältin oder der Leitende Jugendanwalt kann die Frist ausnahmsweise auf sechs Monate verlängern.
 2
 
+101 Art. 42 f. der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+
+27
+
+962.1
 Art. 77
 
 d) Vollzugskosten102
@@ -1560,13 +1566,6 @@ eine Hausordnung verfügen;
 b) Gewähr für eine korrekte und konsequente Führung und Betreuung der eingewiesenen Personen bieten.
 1
 
-102 Art. 45 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
-103 Art. 16 Abs. 4 und Art. 27 Abs. 6 des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni
-2003 (SR 311.1; abgekürzt JStG).
-
-27
-
-962.1
 Die Leitung der privaten Einrichtung kann besondere Sicherungsmassnahmen
 wie die Unterbringung in einem besonderen Zimmer oder einer Zelle und Disziplinarmassnahmen wie Zellen- oder Zimmereinschluss bis zu vierzehn Tagen anordnen, wenn:
 1. die eingewiesene Person erhöht fluchtgefährlich ist, sich selbst oder Dritte gefährdet oder die Ordnung in der Einrichtung unmittelbar und schwer stört;
@@ -1581,6 +1580,14 @@ Disziplinarreglement schriftlich festgehalten sind.
 3
 
 Die Einrichtungen unterstehen der Aufsicht des zuständigen Departementes.
+
+102 Art. 45 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009 (SR 312.1; abgekürzt JStPO).
+103 Art. 16 Abs. 4 und Art. 27 Abs. 6 des Bundesgesetzes über das Jugendstrafrecht vom 20. Juni
+2003 (SR 311.1; abgekürzt JStG).
+
+28
+
+962.1
 
 VII. Schlussbestimmungen
 Art. 79
@@ -1627,7 +1634,7 @@ Dieser Erlass wird ab 1. Januar 2011 angewendet.
 108 Art. 448 bis 456 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0;
 abgekürzt StPO).
 
-28
+29
 
 962.1
 
@@ -1636,9 +1643,11 @@ Bestimmung
 Erlass
 Art. 1
 Art. 14
+Art. 15, Abs. 3
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 
@@ -1646,19 +1655,23 @@ nGS-Fundstelle
 45-102
 47–31
 47–31
+2015-049
 
 Erlassdatum
 03.08.2010
 25.01.2011
 25.01.2011
+29.04.2014
 
 Vollzugsbeginn
 01.01.2011
 keine Angabe
 keine Angabe
+01.06.2015
 
 Änderungstyp
 Grunderlass
+geändert
 geändert
 geändert
 
@@ -1666,21 +1679,25 @@ nGS-Fundstelle
 45-102
 47–31
 47–31
+2015-049
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 03.08.2010
 25.01.2011
 25.01.2011
+29.04.2014
+
+30
 
 Vollzugsbeginn
 01.01.2011
 keine Angabe
 keine Angabe
+01.06.2015
 
 Bestimmung
 Erlass
 Art. 1
 Art. 14
-
-29
+Art. 15, Abs. 3
