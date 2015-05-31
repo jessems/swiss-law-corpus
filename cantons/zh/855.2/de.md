@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.2"
 title: "Gesetz über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131981/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/131987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23495"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ IEG
 Gesetz
 über Invalideneinrichtungen für erwachsene
 Personen und den Transport
-von mobilitätsbehinderten Personen (IEG)10
+von mobilitätsbehinderten Personen (IEG)11
 (vom 1. Oktober 2007)1
 Der Kantonsrat,
 nach Einsichtnahme in die Anträge des Regierungsrates vom 18. April
@@ -29,7 +29,7 @@ an Einrichtungen mit Wohn- und Arbeitsplätzen für erwachsene invalide Menschen
 für die Unterbringung, Beschäftigung, Betreuung und Förderung mit
 dem Ziel der Integration der betroffenen Menschen.
 2 Dieses Gesetz gewährleistet zudem in angemessenem Umfang
-den individuellen Transport von mobilitätsbehinderten Personen.9
+den individuellen Transport von mobilitätsbehinderten Personen.10
 3 Das Angebot trägt den Grundsätzen der Qualität, Wirksamkeit
 und Wirtschaftlichkeit Rechnung und erfolgt auf der Grundlage einer
 Bedarfsplanung.
@@ -39,13 +39,13 @@ wesen zuständige Direktion des Regierungsrates.
 § 3. 1 Das Gesetz gilt hinsichtlich § 1 Abs. 1 für Einrichtungen für Geltungsbereich
 erwachsene invalide Menschen. Als Einrichtungen gelten Institutionen im Sinne von Art. 3 des Bundesgesetzes über die Institutionen zur
 Förderung der Eingliederung von invaliden Personen vom 6. Oktober
-2006 (IFEG)7.10
+2006 (IFEG)8.11
 2 Der Regierungsrat kann die Einrichtungen näher umschreiben.
 3 Das Gesetz gilt nicht für Einrichtungen, die dem Sozialhilferecht,
 dem Gesundheitsrecht oder dem Strafvollzugsrecht unterstehen.
 § 4. Der Begriff der Invalidität entspricht demjenigen gemäss Invalidität
 Art. 8 des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG)6.
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 1
 
@@ -62,7 +62,7 @@ einer Betriebsbewilligung der Direktion.
 
 Betriebsbewilligung
 
-§ 6. 1 Die Betriebsbewilligung wird erteilt, wenn die Anerkennungsvoraussetzungen von Art. 5 Abs. 1 IFEG7 erfüllt werden.
+§ 6. 1 Die Betriebsbewilligung wird erteilt, wenn die Anerkennungsvoraussetzungen von Art. 5 Abs. 1 IFEG8 erfüllt werden.
 2 Die Direktion legt fest, welche Angaben die Betriebsbewilligungsgesuche enthalten müssen, und regelt das Nähere zum Verfahren.
 3 Die Betriebsbewilligung wird entzogen, wenn
 a. die Voraussetzungen für die Erteilung der Bewilligung nicht mehr
@@ -136,7 +136,7 @@ Planungsperioden betragen in der Regel drei Jahre.
 2 Die Direktion unterbreitet dem Regierungsrat die Planung zur
 Genehmigung.
 
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 3
 
@@ -194,6 +194,23 @@ schen.
 2 Die Kommission setzt sich aus Vertretungen des Kantons, der
 Gemeinden, der Behindertenorganisationen und der Einrichtungen
 zusammen.
+§ 18 a.12 1 Die Einrichtungen führen für jede von ihnen betreute KlientenPerson eine Klientendokumentation. Diese enthält insbesondere An- dokumentation
+gaben über die Art der Behinderung, den Rentenanspruch, die Ein- und Warteliste
+stufung der Hilflosigkeit sowie den individuellen Betreuungsbedarf.
+2 Die Einrichtungen führen für angemeldete Personen eine Warteliste. Diese enthält insbesondere Angaben über die Art der Behinderung und den Rentenanspruch.
+3 Klientendokumentation und Warteliste enthalten die Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946 über die
+Alters- und Hinterlassenenversicherung7 (Versichertennummer) der
+betreuten und angemeldeten Personen.
+§ 18 b.12 1 Die Direktion erhebt bei den Einrichtungen Daten, ein- Datenerhebung
+schliesslich Personendaten und besondere Personendaten, und bear- und -bearbeitung durch die
+beitet diese insbesondere um
+Direktion
+a. den individuellen Betreuungsbedarf zu beurteilen,
+b. die Leistungsabgeltung zu berechnen und zu überprüfen,
+c. das Angebot der Einrichtungen zu planen und zu steuern.
+2 Sie legt fest, welche Daten ihr zu melden sind, und regelt das Verfahren.
+3 Sie kann bei Erhebung und Bearbeitung gemäss Abs. 1 die Versichertennummer verwenden.
+4 Sobald es der Zweck der Bearbeitung erlaubt, werden die Personendaten und die besonderen Personendaten anonymisiert oder gelöscht.
 
 D. Weitere Bestimmungen
 § 19. Der Kanton kann an Organisationen, die Dienstleistungen Subventionen
@@ -202,24 +219,8 @@ tionen ausrichten.
 § 20. Der Regierungsrat kann interkantonale Verträge über die Interkantonale
 Unterbringung von erwachsenen invaliden Menschen in geeigneten Zusammenarbeit
 Einrichtungen abschliessen.
-§ 21. 1 Um Entscheidungsgrundlagen für die Weiterentwicklung Pilotprojekte
-der Hilfe für erwachsene invalide Menschen zu erhalten, kann der
-Regierungsrat Pilotprojekte bewilligen, die von den Bestimmungen
-dieses Gesetzes abweichen.
-2 Die Projekte werden befristet und evaluiert.
-§ 22. Der Regierungsrat erlässt auf Antrag der Direktion ein Kon- Kantonales
-zept zur Förderung der Eingliederung erwachsener invalider Menschen Konzept
-gemäss Art. 10 IFEG7.
 
-E. Transport mobilitätsbehinderter Personen9
-§ 22 a.9 Personen in bescheidenen wirtschaftlichen Verhältnissen, Grundsatz
-die wegen ihrer Behinderung das Angebot des öffentlichen Verkehrs
-gemäss dem Gesetz über den öffentlichen Personenverkehr vom 6. März
-19883 nicht oder nur eingeschränkt nutzen können (mobilitätsbehinderte Personen), haben Anspruch auf ergänzende individuelle Transportdienstleistungen.
-§ 22 b.9 1 Der Regierungsrat kann die Umsetzung des Anspruchs Umsetzung
-auf ergänzende individuelle Transportdienstleistungen einer Organisation des Privatrechts übertragen (Dachorganisation).
-
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 5
 
@@ -227,6 +228,32 @@ auf ergänzende individuelle Transportdienstleistungen einer Organisation des Pr
 
 IEG
 
+Pilotprojekte
+
+§ 21. 1 Um Entscheidungsgrundlagen für die Weiterentwicklung
+der Hilfe für erwachsene invalide Menschen zu erhalten, kann der
+Regierungsrat Pilotprojekte bewilligen, die von den Bestimmungen
+dieses Gesetzes abweichen.
+2 Die Projekte werden befristet und evaluiert.
+
+Kantonales
+Konzept
+
+§ 22. Der Regierungsrat erlässt auf Antrag der Direktion ein Konzept zur Förderung der Eingliederung erwachsener invalider Menschen
+gemäss Art. 10 IFEG8.
+
+E. Transport mobilitätsbehinderter Personen10
+Grundsatz
+
+§ 22 a.10 Personen in bescheidenen wirtschaftlichen Verhältnissen,
+die wegen ihrer Behinderung das Angebot des öffentlichen Verkehrs
+gemäss dem Gesetz über den öffentlichen Personenverkehr vom 6. März
+19883 nicht oder nur eingeschränkt nutzen können (mobilitätsbehinderte Personen), haben Anspruch auf ergänzende individuelle Transportdienstleistungen.
+
+Umsetzung
+
+§ 22 b.10 1 Der Regierungsrat kann die Umsetzung des Anspruchs
+auf ergänzende individuelle Transportdienstleistungen einer Organisation des Privatrechts übertragen (Dachorganisation).
 2 Die Dachorganisation prüft auf der Grundlage von § 22 a und des
 Ausführungsrechts des Regierungsrates, ob eine Person die Voraussetzungen für individuelle Transportansprüche erfüllt, und setzt den Umfang dieser Ansprüche fest.
 3 Die Erfüllung individueller Transportansprüche kann bei Anbietern von Behindertentransportdiensten eingefordert werden, die der
@@ -241,37 +268,9 @@ gewähren.
 Ausführungsrecht und
 Vollzug
 
-a.
-b.
-
-c.
-d.
-e.
-
-§ 22 c.9 Der Regierungsrat regelt
-die Voraussetzungen, unter denen eine Mobilitätsbehinderung im
+§ 22 c.10 Der Regierungsrat regelt
+a. die Voraussetzungen, unter denen eine Mobilitätsbehinderung im
 Sinne dieses Gesetzes vorliegt,
-die Einkommens- und Vermögensgrenzen, bis zu denen einer mobilitätsbehinderten Person Fahransprüche zustehen; für Personen im
-AHV-Alter berücksichtigt er dabei die Regelungen der Wohnbauförderung,
-den Teil der Kosten, den die mobilitätsbehinderten Personen selbst
-tragen müssen,
-die Rahmenbedingungen, unter denen sich Behindertentransportdienste bei der Dachorganisation anschliessen können,
-die Voraussetzungen für die Beitragsberechtigung der Kosten.
-
-F. Schluss- und Übergangsbestimmungen
-Änderung bisherigen Rechts
-
-§ 23. Die nachstehenden Gesetze werden wie folgt geändert:
-a. Gesetz über die Beitragsleistungen des Staates für Altersheime
-sowie Heime, Eingliederungsstätten und Werkstätten für Invalide
-vom 4. März 19735: . . .8
-b. Sozialhilfegesetz vom 14. Juni 19814: . . .8
-
-Übergangsbestimmung
-
-§ 24. 1 Für Einrichtungen gemäss § 3 Abs. 1, die vor Inkrafttreten
-dieses Gesetzes in Betrieb waren, erfolgt die Erteilung der Betriebsbewilligung und die Feststellung der Beitragsberechtigung in einem
-vereinfachten Verfahren.
 
 6
 
@@ -279,6 +278,22 @@ IEG
 
 855.2
 
+b. die Einkommens- und Vermögensgrenzen, bis zu denen einer mobilitätsbehinderten Person Fahransprüche zustehen; für Personen im
+AHV-Alter berücksichtigt er dabei die Regelungen der Wohnbauförderung,
+c. den Teil der Kosten, den die mobilitätsbehinderten Personen selbst
+tragen müssen,
+d. die Rahmenbedingungen, unter denen sich Behindertentransportdienste bei der Dachorganisation anschliessen können,
+e. die Voraussetzungen für die Beitragsberechtigung der Kosten.
+
+F. Schluss- und Übergangsbestimmungen
+§ 23. Die nachstehenden Gesetze werden wie folgt geändert:
+Änderung bisa. Gesetz über die Beitragsleistungen des Staates für Altersheime herigen Rechts
+sowie Heime, Eingliederungsstätten und Werkstätten für Invalide
+vom 4. März 19735: . . .9
+b. Sozialhilfegesetz vom 14. Juni 19814: . . .9
+§ 24. 1 Für Einrichtungen gemäss § 3 Abs. 1, die vor Inkrafttreten Übergangsdieses Gesetzes in Betrieb waren, erfolgt die Erteilung der Betriebs- bestimmung
+bewilligung und die Feststellung der Beitragsberechtigung in einem
+vereinfachten Verfahren.
 2 Bei den vom Bund nach früherem Recht als beitragsberechtigt
 anerkannten Einrichtungen erfolgen Finanzierung und Kostenbeteiligung mit Inkrafttreten dieses Gesetzes nach dessen Bestimmungen,
 soweit der Bundesgesetzgeber im Rahmen der Übergangsfrist zufolge
@@ -295,16 +310,29 @@ OS 62, 584. Inkrafttreten 1. Januar 2008.
 ABl 2007, 864.
 3 LS 740.1.
 4 LS 851.1.
-5 LS 855.1.
-6 SR 830.1.
-7 SR 831.26.
-8 Text siehe OS 62, 584.
-9 Eingefügt durch G vom 1. November 2010 (OS 66, 867; ABl 2009, 1955). In
-Kraft seit 1. Januar 2012.
-10 Fassung gemäss G vom 1. November 2010 (OS 66, 867; ABl 2009, 1955). In
-Kraft seit 1. Januar 2012.
 2
 
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 7
+
+855.2
+
+5
+
+IEG
+
+LS 855.1.
+SR 830.1.
+7 SR 831.10.
+8 SR 831.26.
+9 Text siehe OS 62, 584.
+10 Eingefügt durch G vom 1. November 2010 (OS 66, 867; ABl 2009, 1955). In
+Kraft seit 1. Januar 2012.
+11 Fassung gemäss G vom 1. November 2010 (OS 66, 867; ABl 2009, 1955). In
+Kraft seit 1. Januar 2012.
+12 Eingefügt durch G vom 24. November 2014 (OS 70, 115; ABl 2013-07-12). In
+Kraft seit 1. Juni 2015.
+6
+
+8
