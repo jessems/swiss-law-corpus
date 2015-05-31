@@ -3,164 +3,116 @@ jurisdiction: "LU"
 number: "155"
 title: "Verordnung über die Schreibweise der Ortsnamen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/56793/de"
+version: "2015-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/155/versions/3016/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10757"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 155
-Verordnung
-über die Schreibweise der Ortsnamen
-vom 15. April 1978* (Stand 1. Januar 2014)
+155
+
+Verordnung<br>über die Schreibweise der Ortsnamen
+
+vom 15.04.1978 (Stand 01.06.2015)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 3 der Verordnung über Orts-, Gemeinde- und Stationsnamen vom
-30. Dezember 1970 1, 2
+
+gestützt auf Artikel 3 der Verordnung über Orts-, Gemeinde- und Stationsnamen vom 30. Dezember 1970[^1], \*
+
 beschliesst:
 
-§ 13
+###### § 1 \* Nomenklaturkommission
 
-Nomenklaturkommission
+<sup>1</sup> Der Regierungsrat ernennt eine Nomenklaturkommission und deren Präsidentin oder Präsidenten.
 
-1
+<sup>2</sup> Die Kommission besteht aus je einer Vertreterin oder einem Vertreter der Dienststelle Raum und Wirtschaft und der Grundbuchverwaltung sowie aus ein bis drei Fachleuten aus dem sprachlichen oder dem historischen Bereich, wobei die Sprachwissenschaft mit mindestens einer Fachperson vertreten sein muss. \*
 
-Der Regierungsrat ernennt eine Nomenklaturkommission und deren Präsidentin oder
-Präsidenten.
-2
+<sup>3</sup> Bei Abstimmungen stimmt die Präsidentin oder der Präsident mit; bei Stimmengleichheit gibt sie oder er den Stichentscheid.
 
-Die Kommission besteht aus je einer Vertreterin oder einem Vertreter der Dienststelle
-Raum und Wirtschaft 4 und des Grundbuchinspektorates oder der Grundbuchverwaltung
-sowie aus ein bis drei Fachleuten aus dem sprachlichen oder dem historischen Bereich,
-wobei die Sprachwissenschaft mit mindestens einer Fachperson vertreten sein muss. 5
-3
+###### § 2 Aufgabe
 
-Bei Abstimmungen stimmt die Präsidentin oder der Präsident mit; bei Stimmengleichheit gibt sie oder er den Stichentscheid.
+<sup>1</sup> Die Nomenklaturkommission setzt die Schreibweise der Ortsnamen fest.
 
-§2
-Aufgabe
-Die Nomenklaturkommission setzt die Schreibweise der Ortsnamen fest.
+###### § 3 \* Erhebung der Ortsnamen
 
-* G 1978 68. Diese Verordnung wurde vom Eidg. Justiz- und Polizeidepartement am 19. Juni 1978 genehmigt.
-1
-SR 510.625
-2
-Fassung des Ingresses gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004
-(G 2004 163).
-3
-Fassung gemäss Änderung vom 15. April 1997, in Kraft seit dem 1. Mai 1997 (G 1997 129).
-4
-Gemäss Änderung vom 29. Oktober 2013, in Kraft seit dem 1. Januar 2014 (G 2013 567), wurde in
-den §§ 1, 3, 5 und 86 die Bezeichnung «Dienststelle Raumentwicklung, Wirtschaftsförderung und Geoinformation» durch «Dienststelle Raum und Wirtschaft» ersetzt.
-5
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 163).
+<sup>1</sup> Im Rahmen der amtlichen Vermessung erhebt die Nachführungsgeometerin oder der Nachführungsgeometer die Ortsnamen nach Rücksprache mit der Gemeinde an Ort und Stelle. \*
 
-2
+<sup>2</sup> Die Nachführungsgeometerin oder der Nachführungsgeometer hält die Ortsnamen in einem Verzeichnis fest und übermittelt dieses der Dienststelle Raum und Wirtschaft zuhanden der Nomenklaturkommission.
 
-§ 36
+<sup>3</sup> In gleicher Weise ist bei Güterzusammenlegungen, bei der Erstellung von Einführungs- und Übersichtsplänen sowie bei andern Planbearbeitungen vorzugehen.
 
-Nr. 155
-Erhebung der Ortsnamen
+###### § 4 \* Festsetzung der Schreibweise
 
-1
+<sup>1</sup> Die Nomenklaturkommission prüft unter Berücksichtigung der ortsüblichen Aussprache und der Regeln der Schreibweise die Ortsnamen auf ihre Richtigkeit, bereinigt das Verzeichnis und stellt es der Gemeinde zu.
 
-Im Rahmen der amtlichen Vermessung erhebt die Nachführungsgeometerin oder der
-Nachführungsgeometer die Ortsnamen nach Rücksprache mit der Gemeinde an Ort und
-Stelle. 7
-2
+<sup>2</sup> Es steht der Gemeinde frei, das Verzeichnis öffentlich bekannt zu machen und den Einwohnerinnen und Einwohnern in angemessener Weise die Möglichkeit einzuräumen, Einwendungen gegen die Schreibweise der Ortsnamen zu erheben.
 
-Die Nachführungsgeometerin oder der Nachführungsgeometer hält die Ortsnamen in
-einem Verzeichnis fest und übermittelt dieses der Dienststelle Raum und Wirtschaft zuhanden der Nomenklaturkommission.
-3
+<sup>3</sup> Die Gemeinde kann innert zwei Monaten nach Erhalt des Verzeichnisses Einwendungen gegen die Schreibweise bei der Nomenklaturkommission erheben.
 
-In gleicher Weise ist bei Güterzusammenlegungen, bei der Erstellung von Einführungsund Übersichtsplänen sowie bei andern Planbearbeitungen vorzugehen.
+<sup>4</sup> Die Nomenklaturkommission entscheidet über die Schreibweise und stellt ihren Entscheid der Gemeinde zu.
 
-§4 8
+<sup>5</sup> Die Gemeinde kann den Entscheid der Nomenklaturkommission nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^2] anfechten.
 
-Festsetzung der Schreibweise
-Die Nomenklaturkommission prüft unter Berücksichtigung der ortsüblichen Aussprache und der Regeln der Schreibweise die Ortsnamen auf ihre Richtigkeit, bereinigt das
-Verzeichnis und stellt es der Gemeinde zu.
+###### § 5 \* Verzeichnis
 
-1
+<sup>1</sup> Die Dienststelle Raum und Wirtschaft erstellt über die Ortsnamen in der festgesetzten Schreibweise ein Verzeichnis und stellt dieses der Leitung der Grundbuchverwaltung und der Nachführungsgeometerin oder dem Nachführungsgeometer zu.
 
-2
-Es steht der Gemeinde frei, das Verzeichnis öffentlich bekannt zu machen und den
-Einwohnerinnen und Einwohnern in angemessener Weise die Möglichkeit einzuräumen,
-Einwendungen gegen die Schreibweise der Ortsnamen zu erheben.
-3
-Die Gemeinde kann innert zwei Monaten nach Erhalt des Verzeichnisses Einwendungen gegen die Schreibweise bei der Nomenklaturkommission erheben.
-4
+###### § 6 Neue Ortsnamen und Änderung bestehender Ortsnamen
 
-Die Nomenklaturkommission entscheidet über die Schreibweise und stellt ihren Entscheid der Gemeinde zu.
+<sup>1</sup> Die Nomenklaturkommission entscheidet auch über die Schreibweise neuer und die Änderung bestehender Ortsnamen.
 
-5
-Die Gemeinde kann den Entscheid der Nomenklaturkommission nach den Vorschriften
-des Gesetzes über die Verwaltungsrechtspflege 9 anfechten.
+<sup>2</sup> In den anerkannten Vermessungswerken sind die Ortsnamen zu überprüfen und nötigenfalls zu ändern.
 
-§ 5 10
+###### § 7 Begutachtung
 
-Verzeichnis
+<sup>1</sup> Auf behördliches Gesuch hin begutachtet die Nomenklaturkommission die Bezeichnung von Strassen und Plätzen.
 
-Die Dienststelle Raum und Wirtschaft erstellt über die Ortsnamen in der festgesetzten
-Schreibweise ein Verzeichnis und stellt dieses dem Grundbuchinspektorat, dem zuständigen Grundbuchamt und der Nachführungsgeometerin oder dem Nachführungsgeometer zu.
+###### § 8 \* Mitteilung an die Bundesbehörde
 
-§6
+<sup>1</sup> Die Dienststelle Raum und Wirtschaft teilt dem Eidgenössischen Justiz- und Polizeidepartement die Namen der bewohnten Orte mit, die im amtlichen Verkehr der Bundesverwaltung verwendet werden.
 
-Neue Ortsnamen und Änderung bestehender Ortsnamen
+###### § 9 \* …
 
-1
+###### § 10 \* …
 
-Die Nomenklaturkommission entscheidet auch über die Schreibweise neuer und die
-Änderung bestehender Ortsnamen.
-6
+###### § 11 Inkrafttreten
 
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 163).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-9
-SRL Nr. 40
-10
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 163).
-7
-8
+<sup>1</sup> Diese Verordnung tritt am 15. April 1978 in Kraft.[^3] Sie ist zu veröffentlichen.
 
-Nr. 155
+G 1978 68
 
-3
+# Änderungstabelle - nach Paragraf
 
-2
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 15.04.1978 | 15.04.1978 | Erstfassung | G 1978 68 |
+| Ingress | 23.03.2004 | 01.04.2004 | geändert | G 2004 163 |
+| § 1 | 15.04.1997 | 01.05.1997 | geändert | G 1997 129 |
+| § 1 Abs. 2 | 19.05.2015 | 01.06.2015 | geändert | G 2015 182 |
+| § 3 | 23.03.2004 | 01.04.2004 | geändert | G 2004 163 |
+| § 3 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 4 | 11.12.2007 | 01.01.2008 | geändert | G 2007 445 |
+| § 5 | 19.05.2015 | 01.06.2015 | geändert | G 2015 182 |
+| § 8 | 23.03.2004 | 01.04.2004 | geändert | G 2004 163 |
+| § 9 | 23.06.1989 | 01.08.1989 | aufgehoben | G 1989 314 |
+| § 10 | 23.03.2004 | 01.04.2004 | aufgehoben | G 2004 163 |
 
-In den anerkannten Vermessungswerken sind die Ortsnamen zu überprüfen und nötigenfalls zu ändern.
+# Änderungstabelle - nach Beschlussdatum
 
-§7
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 15.04.1978 | 15.04.1978 | Erlass | Erstfassung | G 1978 68 |
+| 23.06.1989 | 01.08.1989 | § 9 | aufgehoben | G 1989 314 |
+| 15.04.1997 | 01.05.1997 | § 1 | geändert | G 1997 129 |
+| 23.03.2004 | 01.04.2004 | Ingress | geändert | G 2004 163 |
+| 23.03.2004 | 01.04.2004 | § 3 | geändert | G 2004 163 |
+| 23.03.2004 | 01.04.2004 | § 8 | geändert | G 2004 163 |
+| 23.03.2004 | 01.04.2004 | § 10 | aufgehoben | G 2004 163 |
+| 11.12.2007 | 01.01.2008 | § 3 Abs. 1 | geändert | G 2007 445 |
+| 11.12.2007 | 01.01.2008 | § 4 | geändert | G 2007 445 |
+| 19.05.2015 | 01.06.2015 | § 1 Abs. 2 | geändert | G 2015 182 |
+| 19.05.2015 | 01.06.2015 | § 5 | geändert | G 2015 182 |
 
-Begutachtung
-Auf behördliches Gesuch hin begutachtet die Nomenklaturkommission die Bezeichnung
-von Strassen und Plätzen.
-
-§ 8 11
-
-Mitteilung an die Bundesbehörde
-
-Die Dienststelle Raum und Wirtschaft teilt dem Eidgenössischen Justiz- und Polizeidepartement die Namen der bewohnten Orte mit, die im amtlichen Verkehr der Bundesverwaltung verwendet werden.
-
-§ 9 12
-§ 10 13
-§ 11
-
-Inkrafttreten
-
-Diese Verordnung tritt am 15. April 1978 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 15. April 1978
-Im Namen des Regierungsrates
-Der Schultheiss: Wili
-Der Staatsschreiber: Schwegler
-
-11
-12
-13
-
-Fassung gemäss Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 163).
-Aufgehoben durch Änderung vom 23. Juni 1989, in Kraft seit dem 1. August 1989 (G 1989 314).
-Aufgehoben durch Änderung vom 23. März 2004, in Kraft seit dem 1. April 2004 (G 2004 163).
+[^1]: SR 510.625
+[^2]: SRL Nr. 40
+[^3]: Vom Eidg. Justiz- und Polizeidepartement am 19. Juni 1978 genehmigt.
