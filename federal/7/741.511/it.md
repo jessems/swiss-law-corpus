@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordinanza del 19 giugno 1995 concernente l'approvazione del tipo di veicoli stradali (OATV)"
 short: "OATV"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20140101-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di veicoli stradali
 741.511
 
 (OATV)
-del 19 giugno 1995 (Stato 1° gennaio 2014)
+del 19 giugno 1995 (Stato 1° giugno 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12, 103, 104d capoverso 5 e 106 della legge federale del
@@ -478,8 +478,8 @@ dell’approvazione del tipo.
 41
 42
 
-OETV del 19 giugno 1995 (RS 741.41), OETV 1 del 19 giugno 1995 (RS 741.412),
-OETV 2 del 19 giugno 1995 (RS 741.413), OETV 3 del 2 set. 1998 (RS 741.414).
+OETV del 19 giu. 1995 (RS 741.41), OETV 1 del 19 giu. 1995 (RS 741.412), OETV 2
+del 19 giu. 1995 (RS 741.413), OETV 3 del 2 set. 1998 (RS 741.414).
 Vedi RU 1998 2501.
 Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
 Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 95).
@@ -804,11 +804,9 @@ corrisponde più al tipo approvato.
 
 l’azione di richiamo. Egli è tenuto a richiamare, controllare e riassettare tutti gli
 oggetti dello stesso tipo messi in circolazione o pronti alla vendita.
-3
+3 L’azione di controllo e riassetto va effettuata entro 12 mesi dall’ordine ricevuto.
 
-L’azione di controllo e riassetto va effettuata entro 12 mesi dall’ordine ricevuto.
 L’Ufficio federale è tenuto costantemente al corrente sullo stato dei lavori.
-
 4 L’Ufficio federale può rinunciare a ordinare tale misura ove l’oggetto che diverge
 
 dal tipo approvato soddisfi le prescrizioni svizzere.
@@ -1083,6 +1081,7 @@ Appendice 185
 
 Veicoli e oggetti che sottostanno all’approvazione del tipo
 Sottostanno all’approvazione del tipo i veicoli e oggetti seguenti, fabbricati in serie:
+
 1
 
 Veicoli e telai
@@ -1102,13 +1101,14 @@ Fanno eccezione:
 – monoassi e loro rimorchi;
 – carri a mano provvisti di motore;
 – ciclomotori leggeri;
-– carrozzelle per invalidi, con dispositivo di propulsione elettrica e una
-velocità massima di 10 km/h.
+– sedia a rotelle, con dispositivo di propulsione elettrica e una velocità
+massima di 10 km/h.
 
 2
 
-Sistemi di veicoli, parti staccate di veicoli, accessori
-d’equipaggiamento e dispositivi di protezione per gli utenti dei veicoli
+Sistemi di veicoli, parti staccate di veicoli,
+accessori d’equipaggiamento e dispositivi di protezione
+per gli utenti dei veicoli
 (art. 4 cpv. 7)
 Per l’uso internazionale, il richiedente può chiedere in qualsiasi momento
 un’approvazione del tipo ECE, se l’oggetto è stato esaminato secondo la
@@ -1121,17 +1121,18 @@ regolamentazione ECE e la Svizzera ha ratificato il corrispondente regolamento.
 86
 87
 
-Luci:
+Luci e accessori:
 – dispositivi d’illuminazione e di segnalazione ottica obbligatori e facoltativi;
 – dispositivi automatici di accensione e commutazione delle luci;
-– dispositivi di protezione contro l’abbagliamento e di modificazione dell’effetto luminoso;
+– dispositivi di protezione contro l’abbagliamento e di modificazione
+dell’effetto luminoso;
 Aggiornata dal n. II cpv. 1 dell’O del 2 set. 1998 (RU 1998 2501), dal n. II cpv. 2 dell’O
 del 6 sett. 2000 (RU 2000 2291), dal n. I dell’O del 3 lug. 2002 (RU 2002 3309), dal n. II
 dell’O del 21 ago. 2002 (RU 2002 3310), dall’art. 29 cpv. 2 n. 5 dell’O del 29 nov. 2002
 concernente il trasporto di merci pericolose su strada (RU 2002 4212), dal n. I dell’O del
 29 mar. 2006 (RU 2006 1681), dal n. II cpv. 1 delle O del 29 nov. 2006 (RU 2007 95), del 14
-ott. 2009 (RU 2009 5805) e dal n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4703).
+ott. 2009 (RU 2009 5805), dal n. I dell’O del 29 nov. 2013 (RU 2013 4703) e dai n. I e II
+dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1335).
 RS 510.710
 RS 741.41
 
@@ -1147,12 +1148,16 @@ catarifrangenti prescritti.
 Fanno eccezione:
 – luci, dinamo e catarifrangenti dei velocipedi;
 – luci di lavoro;
-– contrassegni luminosi dei tassì e luci per controllare il tassametro, conformemente all’articolo 110 capoverso 2 lettera b OETV;
-– luci orientabili, conformemente all’articolo 110 capoverso 3 lettera c
+– contrassegni luminosi dei tassì e luci per controllare il tassametro di cui
+all’articolo 110 capoverso 2 lettera b OETV;
+– luci orientabili dei veicoli del servizio antincendio, della polizia, del
+servizio sanitario e del servizio doganale di cui all’articolo 110 capoverso 3 lettera a OETV;
+– iscrizioni illuminate della polizia di cui all’articolo 110 capoverso 3 lettera c OETV;
+– luci di circolazione diurna di ciclomotori di cui all’articolo 18 lettera a
 OETV;
-– iscrizioni illuminate della polizia, conformemente all’articolo 110 capoverso 3 lettera c OETV;
-– luci di circolazione diurna, conformemente all’articolo 179a capoverso 2 lettera f OETV;
-– luci gialle, conformemente all’articolo 193 capoverso 1 lettera s OETV.
+– luci gialle di cui all’articolo 193 capoverso 1 lettera s OETV;
+– luci e catarifrangenti di monopattini elettrici e ciclomotori leggeri; agli
+indicatori di direzione lampeggianti si applica il numero 2.2.
 2.2
 
 Dispositivi di segnalazione
@@ -1181,8 +1186,6 @@ stradale (ONC);
 – limitatori di velocità obbligatori;
 – caschi di protezione per conducenti di motoveicoli e ciclomotori;
 – cinture di sicurezza degli autoveicoli;
-– cabine di sicurezza, telai di sicurezza e archi di sicurezza (dispositivi
-antiribaltamento) su veicoli a motore agricoli;
 
 88
 
@@ -1196,9 +1199,12 @@ Approvazione del tipo di veicoli stradali. O
 –
 –
 –
+–
 
 741.511
 
+cabine di sicurezza, telai di sicurezza e archi di sicurezza (dispositivi
+antiribaltamento) su veicoli a motore agricoli;
 ancoraggi per le cinture di sicurezza;
 estintori prescritti;
 impianti di radiocomunicazione;
@@ -1237,8 +1243,8 @@ Istituto federale di metrologia
 Lindenweg 50
 3084 Wabern
 
-Luci, catarifrangenti, dispositivi di segnalazione nonché limitatori di velocità, odocronografi, registratori di fine percorso e controlli
-di funzionamento di dischi per odocronografi,
+Luci, catarifrangenti, dispositivi di segnalazione nonché limitatori di velocità, odocronografi, registratori di fine percorso e controlli di
+funzionamento di dischi per odocronografi,
 carte e carta da stampa per odocronografi
 digitali nonché trasmissione luminosa e riflessione dei vetri dei veicoli
 
@@ -1436,14 +1442,15 @@ Approvazione del tipo di veicoli stradali. O
 
 4
 
-Emolumenti per le approvazioni del tipo di parti staccate di
-veicoli, sistemi di veicoli, accessori d’equipaggiamento e
+Emolumenti per le approvazioni del tipo di parti
+staccate di veicoli, sistemi di veicoli, accessori
+d’equipaggiamento e
 dispositivi di protezione
 L’emolumento ammonta a:
 
-4.1
-
 Fr.
+
+4.1
 
 Approvazioni del tipo con validità nazionale
 
@@ -1457,9 +1464,9 @@ Approvazioni del tipo con validità internazionale
 
 4.3
 
-Elaborazione di un set dati di silenziatori di sostituzione e catalizzatori di sostituzione con una valutazione della conformità o
-una certificazione della conformità oppure con un’approvazione
-equivalente secondo la legislazione svizzera al fine di registrarlo
+Elaborazione di un set dati di silenziatori di sostituzione e catalizzatori di sostituzione con una valutazione della conformità o una certificazione della
+conformità oppure con un’approvazione equivalente
+secondo la legislazione svizzera al fine di registrarlo
 sull’approvazione del tipo
 Per approvazione del tipo elaborata
 
@@ -1468,21 +1475,20 @@ Per approvazione del tipo elaborata
 50.–
 
 Emolumenti in funzione del tempo impiegato
-Per l’esame amministrativo di giustificativi e documenti l’emolumento varia tra 70 e 120 franchi per ora di lavoro impiegata. Esso
-dipende dal volume e dalla difficoltà del lavoro e si applica alle
-prestazioni che non corrispondono al volume ordinario
-dell’esame.
+Per l’esame amministrativo di giustificativi e documenti l’emolumento varia tra 70 e 120 franchi per ora
+di lavoro impiegata. Esso dipende dal volume e dalla
+difficoltà del lavoro e si applica alle prestazioni che
+non corrispondono al volume ordinario dell’esame.
 
 6
 
 Emolumenti per l’esame della conformità
 L’emolumento ammonta a:
 
-Fr.
-
 6.1
 
-Forfait per esami della conformità della durata fino a 4 ore
+Forfait per esami della conformità della durata fino a 4
+ore
 
 7
 
@@ -1508,8 +1514,8 @@ Emolumento di base per l’allestimento di una banca
 dati specifica del cliente
 Emolumento di base per CD (inclusi al massimo tre
 moduli di banche dati), in funzione del volume dei dati
-Per ogni ulteriore modulo di banca dati, in funzione
-del volume dei dati
+
+Fr.
 
 500.–
 
@@ -1520,12 +1526,13 @@ da 20.– a 100.–
 In funzione del
 tempo impiegato
 da 120.– a 180.–
-da 40.– a 60.–
 
 23
 
 741.511
 
+Per ogni ulteriore modulo di banca dati, in funzione
+del volume dei dati
 8.4
 8.5
 
@@ -1536,6 +1543,8 @@ all’autorità cantonale, per anno (compr. 6 up-date)
 Elaborazioni speciali su liste o supporti di dati
 
 Circolazione stradale
+
+da 40.– a 60.–
 
 150.––
 In funzione del
