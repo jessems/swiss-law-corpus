@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "354.111"
 title: "Polizeiverordnung"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/73601/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/73602/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14565"
 format: "pdf"
 ---
@@ -352,7 +352,7 @@ g) Sachen von erheblichem Wert beschädigt werden könnten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2013
+1/2016
 
 7
 
@@ -404,9 +404,8 @@ Hooliganismus
 8
 
 Die Schaffhauser Polizei vollzieht die Massnahmen gegen Gewaltpropaganda und Gewalt an Sportveranstaltungen gemäss Art.
-13e und Art. 24a ff. des Bundesgesetzes über die Massnahmen zur
-6)
-Wahrung der inneren Sicherheit (BWIS) und des Konkordats über
+13e, Art. 24a und Art. 24c des Bundesgesetzes über die Mass6)
+nahmen zur Wahrung der inneren Sicherheit (BWIS) und des
 1
 
 Schaffhauser Rechtsbuch 1997
@@ -415,8 +414,9 @@ Polizeiverordnung (PolV)
 
 354.111
 
-die Massnahmen gegen Gewalt anlässlich von Sportveranstaltun7)
-gen (Hooligan-Konkordat) .
+Konkordats über die Massnahmen gegen Gewalt anlässlich von
+7) 17)
+Sportveranstaltungen (Hooligan-Konkordat) .
 2 Sie ist insbesondere zuständig für
 a) die Sicherstellung von Gewaltpropagandamaterial (Art. 13e
 BWIS);
@@ -429,7 +429,20 @@ d) die Stellung von Anträgen für Ausreisebeschränkungen (Art.
 e) Verfügungen betreffend Meldeauflagen (Art. 6 und Art. 7 Hooligan-Konkordat);
 f) die Anordnung von Polizeigewahrsam (Art. 8 und Art. 9 Hooligan-Konkordat).
 3 Die kantonalen Strafgerichte melden Strafentscheide im Zusammenhang mit Verstössen gegen Massnahmen nach Art. 13 Abs. 3
-Hooligan-Konkordat dem Bundesamt für Polizei.
+17)
+Bst. b Hooligan-Konkordat dem Bundesamt für Polizei.
+4 Die Gemeinde, auf deren Gebiet die Sportveranstaltung stattfin18)
+det, ist zuständig für:
+a) die Erteilung der Bewilligungen und die weiteren Anordnungen
+gemäss Art. 3a Hooligan-Konkordat;
+b) die Ermächtigung von privaten Sicherheitsunternehmen gemäss Art. 3b Abs. 2 Hooligan-Konkordat.
+5
+Die Gemeinde ist verpflichtet, vor jedem Spiel im Sinne von Art.
+3a Abs. 1 Hooligan-Konkordat eine Gefährdungsbeurteilung bei der
+Schaffhauser Polizei einzuholen, welche gegebenenfalls eine Berechnung der voraussichtlichen ausserordentlichen Einsatzkosten
+der Polizei beinhaltet. Sie hat die Gefährdungsbeurteilung beim
+18)
+Bewilligungsverfahren zu berücksichtigen.
 
 VII. Gefahrenabwehr durch Private
 § 31
@@ -440,19 +453,14 @@ VII. Gefahrenabwehr durch Private
 
 11)
 
-1
-Gesuche um Erteilung einer Bewilligung im Sinne von Art. 27 Abs. Bewilligungs1 i.V.m. Art. 27a PolG sind der Schaffhauser Polizei einzureichen. gesuche
+1 Gesuche um Erteilung einer Bewilligung im Sinne von Art. 27 Abs.
+Bewilligungs1 i.V.m. Art. 27a PolG sind der Schaffhauser Polizei einzureichen. gesuche
 2 Bewilligungsgesuche als Sicherheitsangestellte gemäss Art. 27a
 Abs. 1 PolG haben folgende Unterlagen zu enthalten:
-a) Kopie einer gültigen Identitätskarte bzw. eines gültigen Reisepasses (für Schweizer Staatsangehörige oder Staatsangehörige eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation) oder Kopie eines gültigen
-Reisepasses einschliesslich Kopie eines gültigen Aufenthaltstitels (Niederlassungsbewilligung oder Aufenthaltsbewilligung,
-die vor mindestens zwei Jahren erteilt wurde);
-b) Handlungsfähigkeitszeugnis;
-c) Strafregisterauszug, der höchstens drei Monate vor der Einreichung des Gesuches ausgestellt wurde;
 
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2016
 
 9
 
@@ -460,6 +468,11 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeiverordnung (PolV)
 
+a) Kopie einer gültigen Identitätskarte bzw. eines gültigen Reisepasses (für Schweizer Staatsangehörige oder Staatsangehörige eines Mitgliedstaates der Europäischen Union oder der Europäischen Freihandelsassoziation) oder Kopie eines gültigen
+Reisepasses einschliesslich Kopie eines gültigen Aufenthaltstitels (Niederlassungsbewilligung oder Aufenthaltsbewilligung,
+die vor mindestens zwei Jahren erteilt wurde);
+b) Handlungsfähigkeitszeugnis;
+c) Strafregisterauszug, der höchstens drei Monate vor der Einreichung des Gesuches ausgestellt wurde;
 d) Auszug aus dem Betreibungs- und Konkursregister, der höchstens drei Monate vor der Einreichung des Gesuches ausgestellt
 wurde;
 e) Wohnsitzangaben der letzten fünf Jahre;
@@ -482,45 +495,45 @@ c) Nachweis, dass die Angestellten des Sicherheitsunternehmens
 bzw. der Zweigniederlassung im Besitze einer Bewilligung im
 Sinne von Art. 27 Abs. 1 i.V.m. Art. 27a Abs. 1 PolG sind;
 d) fotodokumentiertes Uniformkonzept.
-§ 31b
-Verweigerung
-der Bewilligung
 
 10
-
-11)
-
-1 Reicht die gesuchstellende Person die verlangten Unterlagen
-gemäss § 31a dieser Verordnung nicht vollständig ein oder steht
-sie in einem laufenden Strafverfahren wegen eines Vergehens oder
-Verbrechens, wird auf das Gesuch nicht eingetreten.
-2 Wer die gesetzlichen Voraussetzungen für die Erteilung einer
-Bewilligung als Sicherheitsangestellte oder -angestellter bzw. als
-Person, die ein Sicherheitsunternehmen oder eine Zweigniederlassung führen will, nicht erfüllt, erhält keine Bewilligung.
-3
-Zudem kann eine Bewilligung verweigert werden, wenn Tatsachen vorliegen, welche die gesuchstellende Person für die Tätigkeit
-als ungeeignet erscheinen lassen (Art. 27a Abs. 1 lit. d bzw. Art.
 
 Schaffhauser Rechtsbuch 1997
 
 Polizeiverordnung (PolV)
 
+§ 31b
+
 354.111
 
+11)
+
+1
+Reicht die gesuchstellende Person die verlangten Unterlagen Verweigerung
+gemäss § 31a dieser Verordnung nicht vollständig ein oder steht der Bewilligung
+sie in einem laufenden Strafverfahren wegen eines Vergehens oder
+Verbrechens, wird auf das Gesuch nicht eingetreten.
+2 Wer die gesetzlichen Voraussetzungen für die Erteilung einer
+Bewilligung als Sicherheitsangestellte oder -angestellter bzw. als
+Person, die ein Sicherheitsunternehmen oder eine Zweigniederlassung führen will, nicht erfüllt, erhält keine Bewilligung.
+3 Zudem kann eine Bewilligung verweigert werden, wenn Tatsachen vorliegen, welche die gesuchstellende Person für die Tätigkeit
+als ungeeignet erscheinen lassen (Art. 27a Abs. 1 lit. d bzw. Art.
 27a Abs. 2 lit. b PolG); dies trifft namentlich zu, wenn die betroffene
 Person
 a) wiederholt die Einleitung eines Strafverfahrens schuldhaft verursacht hat;
 b) fruchtlos gepfändet worden oder in Konkurs gefallen ist.
 4 Sind die gesetzlichen Voraussetzungen für die Erteilung einer Betriebsbewilligung (Sicherheitsunternehmen bzw. Zweigniederlassung) nach Art. 27a Abs. 3 PolG nicht erfüllt, wird diese verweigert.
+
 § 31c
 
 11)
 
-1 Das Gesuch um Verlängerung der Bewilligung ist mindestens 90
-Verlängerung
+1
+Das Gesuch um Verlängerung der Bewilligung ist mindestens 90 Verlängerung
 Tage vor Ablauf der gültigen Bewilligung bei der Schaffhauser Poli- der Bewilligung
 zei einzureichen.
-2 Sicherheitsangestellte bzw. Personen, die ein Sicherheitsunternehmen oder eine Zweigniederlassung führen, sind verpflichtet,
+2
+Sicherheitsangestellte bzw. Personen, die ein Sicherheitsunternehmen oder eine Zweigniederlassung führen, sind verpflichtet,
 folgende Unterlagen mit dem Verlängerungsgesuch einzureichen:
 a) Kopie eines gültigen Reisepasses einschliesslich Kopie eines
 gültigen Aufenthaltstitels;
@@ -533,20 +546,9 @@ Nachweise gemäss § 31a Abs. 4 lit. a – d dieser Verordnung enthalten.
 4 Sind die gesetzlichen und tatsächlichen Voraussetzungen erfüllt,
 wird die betreffende Bewilligung jeweils für drei weitere Jahre erteilt.
 
-§ 31d
-
-11)
-
-1 Die Schaffhauser Polizei entzieht die Bewilligung, wenn die VorEntzug der Beaussetzungen für die Erteilung gemäss Art. 27a PolG nicht mehr willigung
-erfüllt sind.
-2 Erteilte Bewilligungen können unter denselben Voraussetzungen
-wie denjenigen der Verweigerung nach § 31b Abs. 3 dieser Verordnung entzogen werden.
-3 Bei leichten Verstössen gegen Vorschriften der kantonalen Polizeigesetzgebung oder kommunaler Polizeiverordnungen oder gegen Übertretungstatbestände des Straf- und Nebenstrafrechts des
-Kantons oder des Bundes sowie gegen die mit der Bewilligung ver-
-
 Schaffhauser Rechtsbuch 1997
 
-1/2014
+1/2016
 
 11
 
@@ -554,25 +556,24 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeiverordnung (PolV)
 
-fügten Auflagen kann von einem Entzug der betreffenden Bewilligung abgesehen werden und stattdessen eine Verwarnung mit der
+§ 31d
+Entzug der Bewilligung
+
+1
+Die Schaffhauser Polizei entzieht die Bewilligung, wenn die Voraussetzungen für die Erteilung gemäss Art. 27a PolG nicht mehr
+erfüllt sind.
+2
+Erteilte Bewilligungen können unter denselben Voraussetzungen
+wie denjenigen der Verweigerung nach § 31b Abs. 3 dieser Verordnung entzogen werden.
+3 Bei leichten Verstössen gegen Vorschriften der kantonalen Polizeigesetzgebung oder kommunaler Polizeiverordnungen oder gegen Übertretungstatbestände des Straf- und Nebenstrafrechts des
+Kantons oder des Bundes sowie gegen die mit der Bewilligung verfügten Auflagen kann von einem Entzug der betreffenden Bewilligung abgesehen werden und stattdessen eine Verwarnung mit der
 Androhung ausgesprochen werden, die Bewilligung im Wiederholungsfall zu entziehen.
-4
-Der Entzug einer Bewilligung ist mindestens auf sechs Monate zu
+4 Der Entzug einer Bewilligung ist mindestens auf sechs Monate zu
 befristen.
+
 § 31e
 Befristung und
 Kosten
-
-1 Bewilligungen für private Sicherheitsdienstleistungen gemäss Art.
-27 Abs. 1 i.V.m. Art. 27a PolG werden für die Dauer von drei Jahren erteilt.
-2 Die Kosten des Bewilligungsverfahrens für sämtliche Bewilligungsarten, namentlich auch im Falle einer Verweigerung oder
-Verlängerung oder eines Entzugs einer Bewilligung gemäss §§ 31b
-ff. dieser Verordnung, richten sich nach den Bestimmungen der
-Verordnung über die Gebühren in kantonalen Verwaltungsverfah13)
-ren (Verwaltungsgebührenverordnung) .
-
-§ 31f
-Meldepflicht
 
 11)
 
@@ -586,24 +587,30 @@ Schaffhauser Polizei zur Kenntnis zu bringen.
 
 Uniformen
 
-11)
-
-11)
-
-1 Private Sicherheitsunternehmen, die im Rahmen ihrer Auftragserfüllung Uniformen verwenden, sind gestützt auf Art. 27 Abs. 4 lit. c
-PolG verpflichtet, diese für alle ihre Angestellten einheitlich zu gestalten; zudem haben sich die Uniformen, insbesondere bezüglich
-Farbe, deutlich von denjenigen der Schaffhauser Polizei zu unterscheiden.
-2 Das Uniformkonzept ist im Rahmen des Betriebsbewilligungsverfahrens gemäss Art. 27a Abs. 3 PolG i.V.m. § 31a Abs. 4 lit. d PolV
-genehmigen zu lassen.
-
-§ 32
-Einsatz von
-Hunden
-
 12
 
-Der Einsatz von Hunden ist im Rahmen der Erbringung von privaten Sicherheitsdienstleistungen (Art. 27 Abs. 2 PolG) nur zulässig,
-sofern die betroffenen Hunde als Dienst- oder Sporthunde eine
+11)
+
+1
+Bewilligungen für private Sicherheitsdienstleistungen gemäss Art.
+27 Abs. 1 i.V.m. Art. 27a PolG werden für die Dauer von drei Jahren erteilt.
+2
+Die Kosten des Bewilligungsverfahrens für sämtliche Bewilligungsarten, namentlich auch im Falle einer Verweigerung oder
+Verlängerung oder eines Entzugs einer Bewilligung gemäss §§ 31b
+ff. dieser Verordnung, richten sich nach den Bestimmungen der
+Verordnung über die Gebühren in kantonalen Verwaltungsverfah13)
+ren (Verwaltungsgebührenverordnung) .
+
+§ 31f
+Meldepflicht
+
+11)
+
+11)
+
+1
+Private Sicherheitsunternehmen, die im Rahmen ihrer Auftragserfüllung Uniformen verwenden, sind gestützt auf Art. 27 Abs. 4 lit. c
+PolG verpflichtet, diese für alle ihre Angestellten einheitlich zu gestalten; zudem haben sich die Uniformen, insbesondere bezüglich
 
 Schaffhauser Rechtsbuch 1997
 
@@ -611,6 +618,20 @@ Polizeiverordnung (PolV)
 
 354.111
 
+Farbe, deutlich von denjenigen der Schaffhauser Polizei zu unterscheiden.
+2 Das Uniformkonzept ist im Rahmen des Betriebsbewilligungsverfahrens gemäss Art. 27a Abs. 3 PolG i.V.m. § 31a Abs. 4 lit. d PolV
+genehmigen zu lassen.
+§ 31h
+
+18)
+
+Private Sicherheitsunternehmen sind verpflichtet, ihre angebotenen Einsatz von priSicherheitsdienstleistungen (Art. 27 Abs. 2 PolG) ausschliesslich vaten Sicherdurch Angestellte erbringen zu lassen, welche für die betreffende heitsangestellten
+Aufgabe über die erforderliche Bewilligung verfügen bzw. ihren
+Meldepflichten gemäss § 32a Abs. 1 dieser Verordnung nachgekommen sind.
+§ 32
+Der Einsatz von Hunden ist im Rahmen der Erbringung von priva- Einsatz von
+ten Sicherheitsdienstleistungen (Art. 27 Abs. 2 PolG) nur zulässig, Hunden
+sofern die betroffenen Hunde als Dienst- oder Sporthunde eine
 Schutzdienstausbildung gemäss eidgenössischer Tierschutzverordnung erfolgreich durchlaufen haben.
 § 32a
 
@@ -627,27 +648,10 @@ Bundesgesetzes über den Binnenmarkt [BGBM] ), wird im Anschluss an die Meldung 
 ohne Auflagen gewährt.
 3 Gelten im Herkunftskanton keine gleichwertigen Marktzugangsordnungen, was insbesondere dann zutrifft, wenn der Herkunftskanton keine Bewilligungspflicht für private Sicherheitsdienstleistungen kennt, wird die Ausübung der betreffenden Tätigkeit nur unter den Voraussetzungen von Art. 27a PolG gewährt. Der ausserkantonale Sicherheitsdienstleister muss die in § 31a dieser Verordnung aufgeführten Unterlagen der Schaffhauser Polizei zur Prüfung
 einreichen.
-4
-Die Bestimmungen gemäss Art. 27 Abs. 4 PolG sowie §§ 31f, 31g
-und 32 dieser Verordnung gelten auch für ausserkantonale Anbieter.
-5 Eine allfällige Beschränkung bzw. Verweigerung des Marktzugangs ist neben dem Verfügungsadressaten zudem der zur Ergreifung von Rechtsmitteln legitimierten Eidgenössischen Wettbebis
-werbskommission zur Kenntnis zu bringen (Art. 9 Abs. 2 BGBM).
-6 Die Prüfung der Zulassungsvoraussetzungen ausserkantonaler
-Sicherheitsdienstleister hat in einem einfachen, raschen und kostenlosen Verfahren zu erfolgen (Art. 3 Abs. 4 BGBM).
-
-§ 32b
-
-11)
-
-Widerhandlungen gegen Art. 27 PolG sowie darauf gestützt erlas- Strafbestimsene Ausführungsbestimmungen dieser Verordnung werden ge- mung
-mäss Art. 27 des Gesetzes über die Einführung des Schweizeri15)
-vom
-schen Strafgesetzbuches (StGB) vom 22. September 1941
-zuständigen Departement mit Busse bestraft.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2016
 
 13
 
@@ -655,14 +659,39 @@ Schaffhauser Rechtsbuch 1997
 
 Polizeiverordnung (PolV)
 
+4 Die Bestimmungen gemäss Art. 27 Abs. 4 PolG sowie §§ 31f,
+31g, 31h und 32 dieser Verordnung gelten auch für ausserkantona17)
+le Anbieter.
+5 Eine allfällige Beschränkung bzw. Verweigerung des Marktzugangs ist neben dem Verfügungsadressaten zudem der zur Ergreifung von Rechtsmitteln legitimierten Eidgenössischen Wettbebis
+werbskommission zur Kenntnis zu bringen (Art. 9 Abs. 2 BGBM).
+6 Die Prüfung der Zulassungsvoraussetzungen ausserkantonaler
+Sicherheitsdienstleister hat in einem einfachen, raschen und kostenlosen Verfahren zu erfolgen (Art. 3 Abs. 4 BGBM).
+
+§ 32b
+Strafbestimmung
+
+17)
+
+Vom zuständigen Departement wird gemäss Art. 27 des Gesetzes
+über die Einführung des Schweizerischen Strafgesetzbuches
+15)
+(StGB) vom 22. September 1941 mit Busse bestraft, wer:
+a) ohne Bewilligung Tätigkeiten ausübt, für die nach Art. 27 PolG
+eine Bewilligung erforderlich ist;
+b) Vorschriften nach Art. 27 Abs. 4 PolG oder §§ 31f, 31g, 31h, 32
+und 32a Abs. 1 dieser Verordnung verletzt;
+c) die in der Bewilligung enthaltenen Beschränkungen, Auflagen
+und Bedingungen nicht einhält.
+
 VIII. Kostenersatz
 § 33
 Gewahrsam,
 Wegweisung
 oder Fernhaltung
 
-1
-Die Kosten werden in der Regel dem Verursacher bzw. der Verursacherin auferlegt, wenn
+14
+
+1 Die Kosten werden in der Regel dem Verursacher bzw. der Verursacherin auferlegt, wenn
 a) die Polizei gestützt auf Art. 24d PolG Personen in Gewahrsam
 nimmt, welche sich in einem Zustand befinden, in dem diese für
 sich oder andere eine ernsthafte Gefährdung darstellen oder
@@ -673,6 +702,13 @@ unmittelbar gefährdet sind oder Dritte ernsthaft und unmittelbar
 gefährden oder in unzumutbarer Weise belästigen oder behindern;
 c) die Polizei Personen gestützt auf Art. 24e PolG i.V.m. § 26 dieser Verordnung wegweist oder fernhält, welche Einsätze zur
 Wiederherstellung oder Aufrechterhaltung der Sicherheit, Ruhe
+
+Schaffhauser Rechtsbuch 1997
+
+354.111
+
+Polizeiverordnung (PolV)
+
 und Ordnung, insbesondere durch Polizeikräfte, Schadenwehren oder Rettungsdienste, behindern;
 d) die Polizei Personen gestützt auf Art. 24e PolG i.V.m. § 26 dieser Verordnung wegweist oder fernhält, welche die Polizei an
 der Durchsetzung vollstreckbarer Anordnungen hindern.
@@ -683,7 +719,6 @@ erste 2 Stunden
 100 Franken
 jede weitere (ganze) Stunde
 35 Franken
-
 –
 
 Reinigung des Warteraumes
@@ -693,9 +728,6 @@ Bei Wegweisung/Fernhaltung:
 – mündliche (erstmalige) Anordnung
 – schriftliche Verfügung
 § 33a
-Private Grossveranstaltungen
-
-14
 
 120 Franken
 kostenlos
@@ -703,16 +735,10 @@ kostenlos
 
 16)
 
-1 Die Schaffhauser Polizei kann Kostenersatz verlangen, wenn
-durch private Grossveranstaltungen ausserordentliche Polizeiein1)
+1
+Die Schaffhauser Polizei kann Kostenersatz verlangen, wenn Private Grossdurch private Grossveranstaltungen ausserordentliche Polizeiein- veranstaltungen
+1)
 sätze gemäss Art. 26 PolG notwendig werden.
-
-Schaffhauser Rechtsbuch 1997
-
-Polizeiverordnung (PolV)
-
-354.111
-
 2 Bei privaten Grossveranstaltungen, die ganz oder teilweise im öffentlichen Interesse liegen oder einem ideellen Zweck dienen, kann
 der Kostenersatz herabgesetzt oder ganz erlassen werden.
 3 Bei bewilligten Veranstaltungen, die der Ausübung des verfassungsmässig garantierten Demonstrationsrechts dienen, werden
@@ -724,13 +750,25 @@ inklusive Sachaufwand sind kostenlos. Für jede weitere volle Stunde richtet sic
 nach § 34 PolV.
 
 § 34
-1 Zum Ersatz der Kosten wird in der Regel verpflichtet, wer nach
-Leichtfertiges
+1
+Zum Ersatz der Kosten wird in der Regel verpflichtet, wer nach Leichtfertiges
 Art. 28a PolG leichtfertig polizeiliche Massnahmen verursacht oder Handeln oder
 12)
 besondere polibesondere polizeiliche Leistungen beansprucht.
-zeiliche Leis2 Leichtfertig verursachte polizeiliche Massnahmen liegen vor,
-tungen
+
+zeiliche Leistungen
+
+Schaffhauser Rechtsbuch 1997
+
+1/2016
+
+15
+
+354.111
+
+Polizeiverordnung (PolV)
+
+2 Leichtfertig verursachte polizeiliche Massnahmen liegen vor,
 wenn die betroffene Person einen Polizeieinsatz durch ihre vorsätzliche oder fahrlässige Handlungsweise zu verantworten hat.
 3 Besondere polizeiliche Leistungen stellen Aufwendungen dar,
 welche entweder nicht zum polizeilichen Grundauftrag (Sicherheit
@@ -762,16 +800,6 @@ Chauffeurdienste)
 und Stunde
 120 Franken
 
-Schaffhauser Rechtsbuch 1997
-
-1/2015
-
-15
-
-354.111
-
-Polizeiverordnung (PolV)
-
 –
 
 Ausnahmetransporte
@@ -781,10 +809,8 @@ jede weitere Stunde
 pro Mitarbeiter
 
 240 Franken
+
 120 Franken
-
-–
-
 Fahrzeugentschädigung
 pro Kilometer
 2 Franken
@@ -792,6 +818,7 @@ pro Kilometer
 pro Betriebsstunde
 150 Franken
 5 Andere hier nicht aufgeführte Arbeiten bzw. Leistungen sowie allfällige Materialkosten werden dem Verursacher bzw. der Verursacherin nach effektivem Aufwand in Rechnung gestellt.
+–
 
 IX. Schluss- und Übergangsbestimmungen
 § 35
@@ -799,10 +826,18 @@ IX. Schluss- und Übergangsbestimmungen
 bisherigen
 Rechts
 
+16
+
 Die Verordnung zum Bundesgesetz über den Strassenverkehr
 8)
 (Kantonale Strassenverkehrsverordnung) vom 7. Juli 1992 wird
 wie folgt geändert:
+Schaffhauser Rechtsbuch 1997
+
+Polizeiverordnung (PolV)
+
+354.111
+
 § 3 Abs. 2
 2
 Im Rahmen der Zusammenarbeitsvereinbarungen mit der
@@ -813,35 +848,26 @@ Neuhausen am Rheinfall und die Stadtpolizei der Stadt Stein
 am Rhein zum Vollzug des Strassenverkehrsrechtes zuständig.
 
 § 36
-Rückzahlungspflicht
-
-Die Rückzahlungspflicht gemäss § 21 dieser Verordnung gilt unter
-Vorbehalt bestehender vertraglicher Vereinbarungen nur für Ausbildungen, die nach dem Inkrafttreten dieser Verordnung beginnen.
+Die Rückzahlungspflicht gemäss § 21 dieser Verordnung gilt unter RückzahlungsVorbehalt bestehender vertraglicher Vereinbarungen nur für Aus- pflicht
+bildungen, die nach dem Inkrafttreten dieser Verordnung beginnen.
 § 36a
-
-Bewilligungen
-für private Sicherheitsdienstleistungen
 
 11)
 
-Bewilligungen, welche vor Inkrafttreten der Änderung vom 22. Oktober 2013 dieser Verordnung erteilt worden sind, gelten vom Zeitpunkt ihrer Ausstellung an für die Dauer von drei Jahren.
+Bewilligungen, welche vor Inkrafttreten der Änderung vom 22. Ok- Bewilligungen
+tober 2013 dieser Verordnung erteilt worden sind, gelten vom Zeit- für private Sicherheitspunkt ihrer Ausstellung an für die Dauer von drei Jahren.
+
+dienstleistungen
 
 § 37
-1
 Diese Verordnung tritt am 1. November 2012 in Kraft.
 Inkrafttreten und
-Aufhebung bis- 2 Sie ist im Amtsblatt zu veröffentlichen 9) und in die kantonale Geherigen Rechts
+9)
+Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Ge- Aufhebung bisherigen Rechts
 setzessammlung aufzunehmen.
-
-16
-
-Schaffhauser Rechtsbuch 1997
-
-Polizeiverordnung (PolV)
-
-354.111
-
 3 Sie ersetzt die kantonale Polizeiverordnung (PoV) vom 22. Oktober 2002.
+1
+2
 
 Fussnoten:
 1)
@@ -854,12 +880,6 @@ Fussnoten:
 8)
 9)
 10)
-11)
-12)
-13)
-14)
-15)
-16)
 
 SHR 354.100.
 SR 312.0.
@@ -872,26 +892,30 @@ SHR 741.011.
 Amtsblatt 2012, S. 1567.
 Aufgehoben durch RRB vom 22. Oktober 2013, in Kraft getreten am
 1. November 2013 (Amtsblatt 2013, S. 1547).
-Eingefügt durch RRB vom 22. Oktober 2013, in Kraft getreten am
+11) Eingefügt durch RRB vom 22. Oktober 2013, in Kraft getreten am
 1. November 2013 (Amtsblatt 2013, S. 1547).
-Fassung gemäss RRB vom 22. Oktober 2013, in Kraft getreten am
-1. November 2013 (Amtsblatt 2013, S. 1547).
-SHR 172.201.
-SR 943.02.
-SHR 311.100.
-Eingefügt durch RRB vom 1. Juli 2014, in Kraft getreten am 1. Juli
-2014 (Amtsblatt 2014, S. 975).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2016
 
 17
 
 354.111
 
-18
-
 Polizeiverordnung (PolV)
+
+12) Fassung gemäss RRB vom 22. Oktober 2013, in Kraft getreten am
+1. November 2013 (Amtsblatt 2013, S. 1547).
+13) SHR 172.201.
+14) SR 943.02.
+15) SHR 311.100.
+16) Eingefügt durch RRB vom 1. Juli 2014, in Kraft getreten am 1. Juli
+2014 (Amtsblatt 2014, S. 975).
+17) Fassung gemäss RRB vom 19. Mai 2015, in Kraft getreten am 1. Juni 2015 (Amtsblatt 2015, S. 717).
+18) Eingefügt durch RRB vom 19. Mai 2015, in Kraft getreten am 1. Juni
+2015 (Amtsblatt 2015, S. 717).
+
+18
 
 Schaffhauser Rechtsbuch 1997
