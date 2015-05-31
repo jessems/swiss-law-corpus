@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/99971/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/99975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -28,7 +28,7 @@ Gemeinden vom 15. September 2011;
 auf Antrag des Departements für Verkehr, Bau und Umwelt und des
 Departements für Erziehung, Kultur und Sport,
 beschliesst: 1
-Art.1
+Art. 1
 Zweck
 Mit diesem Reglement sollen die Ausbildung der Lernenden und der Schüler
 der allgemeinbildenden Sekundarstufe II (nachstehend: die „Berechtigten“)
@@ -101,7 +101,7 @@ Voraussetzungen
 Damit die Berechtigten in den Genuss der Übernahme der Fahrkosten gemäss
 dieser Verordnung kommen können, müssen sie folgende Voraussetzungen
 kumulativ erfüllen:
-a) im Kanton Wallis wohnhaft sein;
+a) seit einem vollständigen Kalenderjahr im Kanton Wallis wohnhaft sein;3
 b) eine öffentliche oder private Schule der allgemeinbildenden oder
 berufsbildenden Sekundarstufe II besuchen;
 c) mehr als 2,5 km von der besuchten Schule entfernt wohnen;
@@ -193,6 +193,10 @@ und muss beim Kauf der Mehrfachfahrkarten vorgewiesen werden.1, 2
 Der Rail-Check muss gebraucht werden, um ein Abonnement zu kaufen, das
 den Mobilitätsbedürfnissen des Berechtigten am besten entspricht. Allfällige
 Mehrkosten für den gewählten Abonnementstyp gehen zulasten der Eltern.
+2bis
+Mit dem Rail-Check kann ein Jahres-Generalabonnement, ein
+Jahres-Streckenabonnement oder eine Mehrfahrtenkarte erworben werden,
+wobei das dafür notwendige Halbtaxabonnement zulasten der Eltern geht.3
 3
 Die Gültigkeit des Rail-Checks ist zeitlich begrenzt.
 4
@@ -244,12 +248,15 @@ sämtliche
 Rechnungen
 an
 die
-Transportunternehmen innerhalb der gegebenen Frist zu bezahlen.
-Anfechtungen zum Wohnsitz von Berechtigten müssen nachträglich von den
-betroffenen Gemeinden selbstständig geregelt werden.1
 
 400.120
--5Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen
+-5Transportunternehmen innerhalb der gegebenen Frist zu bezahlen.
+Anfechtungen zum Wohnsitz von Berechtigten müssen nachträglich von den
+betroffenen Gemeinden selbstständig geregelt werden.1
+2ter
+Im Streitfall ist der steuerrechtliche Wohnsitz der Eltern ausschlaggebend.3
+3
+Es ist möglich, dass die Gemeinden Rückerstattungsanträge von Personen
 erhalten, die ihren Fahrausweis bereits vor Erhalt des Rail-Checks erworben
 haben. Diese Beträge erstatten die Gemeinden auf Vorweisen der Belege
 zurück. Danach stellen sie an das für Bildung zuständige Departement einen
@@ -261,8 +268,6 @@ gilt das Meldedatum bei der Gemeinde. Die Wohnsitzgemeinde muss die
 entsprechenden Rechnungen fristgerecht bezahlen und sendet daraufhin ihren
 Antrag auf Überweisung des Kantonsanteils an das für Bildung zuständige
 Departement.1
-3
-
 Art. 10
 
 Rückerstattungen der Verkehrsunternehmen
@@ -300,11 +305,11 @@ Rechtsmittel
 Der Entscheid über den Anspruch auf einen Rail-Check kann gemäss den
 Bestimmungen des Gesetzes vom 6. Oktober 1976 über das
 Verwaltungsverfahren und die Verwaltungsrechtspflege mit Beschwerde beim
-Staatsrat angefochten werden; dieser entscheidet endgültig.
-So beschlossen im Staatsrat zu Sitten, den 6. Juni 2012.
 
 400.120
--6Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
+-6Staatsrat angefochten werden; dieser entscheidet endgültig.
+So beschlossen im Staatsrat zu Sitten, den 6. Juni 2012.
+Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
 Der Staatskanzler: Philipp Spörri
 Titel und Änderungen
 Reglement über die Übernahme der
@@ -316,6 +321,8 @@ II vom 6. Juni 2012
 Neuer Titel durch Änderung vom 19.06.2013
 2
 Änderungen vom 28. Mai 2014
+3
+Änderung vom 27. Mai 2015
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -328,7 +335,9 @@ Inkrafftreten
 Abl. Nr. 26/2013
 Abl. Nr. 26/2013
 Abl. Nr. 23/2014
+Abl. Nr. 23/2015
 
 1.06.2013
 1.06.2013
-01.06.14
+01.06.2014
+01.06.2015
