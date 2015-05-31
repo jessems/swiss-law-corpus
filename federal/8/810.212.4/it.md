@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordinanza del 16 marzo 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza sull'attribuzione di organi)"
 lang: "it"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20081015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20081015-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente l’attribuzione di organi per il trapianto
 (Ordinanza sull’attribuzione di organi)
-del 16 marzo 2007 (Stato 15 ottobre 2008)
+del 16 marzo 2007 (Stato 1° giugno 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16 capoverso 2, 18 capoverso 3, 19 capoverso 4, 21 capoversi 1 e 4,
@@ -131,7 +131,8 @@ seguito a un’urgenza medica;
 
 b.
 
-sottostanno all’obbligo d’assicurazione conformemente all’articolo 1 dell’ordinanza del 27 giugno 19954 sull’assicurazione malattie; o
+sottostanno all’obbligo d’assicurazione conformemente all’articolo 1
+dell’ordinanza del 27 giugno 19954 sull’assicurazione malattie; o
 
 c.
 
@@ -151,8 +152,8 @@ le condizioni di cui agli articoli 3 e 4.
 
 2
 
-Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
-Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
+Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4467).
 RS 832.102
 
@@ -375,7 +376,7 @@ donatore e del ricevente.
 
 6
 
-Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
+Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4467).
 
 5
 
@@ -397,16 +398,36 @@ te di età inferiore a 18 anni.
 3 Il DFI disciplina le condizioni che determinano un’urgenza medica nonché la
 
 durata della stessa.
-Art. 19
+Art. 197
 
 Attribuzione secondo un sistema a punti
 
-1 Il fegato è attribuito in seconda priorità al paziente che ne ha bisogno con maggiore
+1 Il fegato è attribuito in seconda priorità al paziente che, senza un trapianto, non è in
 
-urgenza entro i tre mesi successivi.
-2 Il DFI stabilisce criteri per valutare il grado di urgenza; può ponderare questi criteri
+imminente pericolo di morte.
+2 Il DFI stabilisce le priorità per l’attribuzione. Tiene conto:
 
-attribuendo loro un punteggio.
+a.
+
+del grado di urgenza di un trapianto entro i tre mesi successivi;
+
+b.
+
+della possibilità di un trapianto parziale di fegato, in particolare per i pazienti
+giovani;
+
+c.
+
+del fatto che determinati pazienti, a causa del loro gruppo sanguigno, devono
+contare su un tempo d’attesa molto lungo;
+
+d.
+
+del grado di corrispondenza dell’età tra donatore e ricevente.
+
+3 Il DFI può precisare i criteri di cui al capoverso 2 e ponderarli attribuendo loro un
+
+punteggio.
 
 Sezione 5: Attribuzione di un rene
 Art. 20
@@ -418,7 +439,7 @@ Urgenza medica
 imminente pericolo di morte.
 2 Il DFI disciplina le condizioni che determinano un’urgenza medica.
 
-Art. 217
+Art. 218
 
 Attribuzione in mancanza di urgenza medica
 
@@ -426,8 +447,21 @@ Attribuzione in mancanza di urgenza medica
 
 medica. Tiene conto:
 a.
+7
+8
+
+6
 
 della compatibilità del gruppo sanguigno e della corrispondenza dell’età;
+
+Nuovo testo giusta il n. I dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1253).
+Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4467).
+
+O sull’attribuzione di organi
+
+810.212.4
 
 b.
 
@@ -448,18 +482,7 @@ del tempo d’attesa.
 
 2 Il DFI può ponderare i criteri di cui al capoverso 1 attribuendo loro un punteggio.
 
-7
-
-6
-
-Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4467).
-
-O sull’attribuzione di organi
-
-810.212.4
-
-Art. 22 e 238
+Art. 22 e 239
 
 Sezione 6: Attribuzione di un pancreas e di isole di Langerhans
 Art. 24
@@ -490,6 +513,16 @@ Corrispondenza dell’età
 Se il donatore ha meno di 12 anni, l’intestino tenue è attribuito in primo luogo a un
 paziente di età inferiore a 12 anni fra le persone che hanno lo stesso grado di priorità.
 
+9
+
+Abrogati dal n. I dell’O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4467).
+
+7
+
+810.212.4
+
+Medicina e dignità umana
+
 Capitolo 3: Procedura di attribuzione
 Art. 27
 
@@ -504,8 +537,6 @@ prelievo di organi.
 una decisione di attribuzione.
 3 Sono considerati necessari in particolare i seguenti dati:
 
-8
-
 a.
 
 cognome, nome, data di nascita e sesso del donatore;
@@ -513,14 +544,6 @@ cognome, nome, data di nascita e sesso del donatore;
 b.
 
 gruppo sanguigno;
-
-Abrogati dal n. I dell'O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4467).
-
-7
-
-810.212.4
-
-Medicina e dignità umana
 
 c.
 
@@ -575,7 +598,14 @@ un altro paziente.
 4 Il servizio nazionale di attribuzione in caso d’urgenza può rinunciare a consultare i
 
 centri di trapianto.
+
+8
+
+O sull’attribuzione di organi
+
 Art. 29
+
+810.212.4
 
 Trapianto parziale di fegato
 
@@ -597,14 +627,7 @@ il paziente corrispondente al grado di priorità più alto vi consente.
 3 Se non può essere selezionato un ricevente per la seconda parte del fegato, al
 
 paziente corrispondente al grado di priorità più alto viene attribuito il fegato intero.
-
-8
-
-O sull’attribuzione di organi
-
 Art. 30
-
-810.212.4
 
 Attribuzione dell’organo
 
@@ -648,6 +671,13 @@ Comunicazione e documentazione della decisione di attribuzione
 1 Il servizio nazionale di attribuzione comunica la propria decisione di attribuzione
 
 ai centri di trapianto consultati.
+
+9
+
+810.212.4
+
+Medicina e dignità umana
+
 2 Il servizio nazionale di attribuzione per ogni decisione allestisce una pratica, che
 
 contiene:
@@ -670,12 +700,6 @@ un organo attribuito.
 2 Se un trapianto non ha potuto essere effettuato o non ha avuto successo, il centro di
 
 trapianto ne comunica le ragioni al servizio nazionale di attribuzione.
-
-9
-
-810.212.4
-
-Medicina e dignità umana
 
 Capitolo 4: Scambio internazionale di organi
 Art. 35
@@ -719,6 +743,12 @@ di priorità uguale o superiore a quello del ricevente estero.
 
 scambio di organi avviene secondo le condizioni dell’articolo 36.
 
+10
+
+O sull’attribuzione di organi
+
+810.212.4
+
 Capitolo 5: Delega di compiti e protezione dei dati
 Art. 38
 
@@ -732,25 +762,18 @@ nazionale svizzera per il dono e il trapianto di organi (Swisstransplant).
 2 A tale scopo, l’Ufficio federale della sanità pubblica conclude con Swisstransplant
 
 una convenzione, che disciplina in particolare la rimunerazione, da parte della Confederazione, dei compiti delegati.
-
-10
-
-O sull’attribuzione di organi
-
 Art. 39
-
-810.212.4
 
 Protezione dei dati
 
 Il trattamento dei dati personali e la sicurezza dei dati si conformano agli articoli 48
-e 49 dell’ordinanza del 16 marzo 20079 sui trapianti.
+e 49 dell’ordinanza del 16 marzo 200710 sui trapianti.
 
 Capitolo 6: Entrata in vigore
 Art. 40
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-9
+10
 
 RS 810.211
 
