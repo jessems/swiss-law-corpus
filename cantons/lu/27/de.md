@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "27"
 title: "Gesetz über die amtlichen Veröffentlichungen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/55420/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/55422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10432"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 27
 Gesetz
 über die amtlichen Veröffentlichungen
 (Publikationsgesetz)
-vom 20. März 1984* (Stand 1. Januar 2014)
+vom 20. März 1984* (Stand 1. Juni 2015)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 28. Februar 1983 1,
@@ -192,36 +192,28 @@ Zu jedem Jahrgang werden ein Sachregister und ein chronologisches Register erste
 3. Verhandlungen des Kantonsrates des Kantons Luzern 15
 § 11 16
 
-Bezeichnung und Inhalt
-Unter dem Titel «Verhandlungen des Kantonsrates des Kantons Luzern» werden die
-Protokolle der Beratungen des Kantonsrates nach den Vorschriften des Parlamentsrechts
-veröffentlicht.
+Veröffentlichung der Verhandlungen des Kantonsrates
+Die Verhandlungen des Kantonsrates werden nach den Vorschriften des Parlamentsrechts im Internet veröffentlicht.
 
-§ 12
-
-Erscheinungsweise
-Die Verhandlungen des Kantonsrates des Kantons Luzern werden fortlaufend im Internet publiziert. 17
-1
-
-2
-
-Zu jedem Jahrgang wird ein Sachregister erstellt.
+§ 12 17
 
 11
 
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 SRL Nr. 1
+13
 Eingefügt durch Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 14
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 15
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 16
-Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
+Fassung gemäss Änderung des Kantonsratsgesetzes vom 16. März 2015, in Kraft seit dem 1. Juni
+2015 (G 2015 121).
 17
-Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
+Aufgehoben durch Änderung des Kantonsratsgesetzes vom 16. März 2015, in Kraft seit dem 1. Juni
+2015 (G 2015 121).
 12
-13
 
 Nr. 27
 
@@ -237,6 +229,7 @@ Verwaltungsentscheide» (LGVE) Leitentscheide der Gerichts- und Verwaltungsbehö
 1
 
 2
+
 In der Datenbank können auch Weisungen und weitere Entscheide veröffentlicht werden.
 
 § 14 20
@@ -263,9 +256,9 @@ Herausgabe
 
 1
 
-Die Staatskanzlei gibt das Luzerner Kantonsblatt, die Gesetzessammlung des Kantons
-Luzern und die Verhandlungen des Kantonsrates heraus.
+Die Staatskanzlei gibt das Luzerner Kantonsblatt und die Gesetzessammlung des Kantons Luzern heraus und betreibt und pflegt im Internet eine Datenbank zur Veröffentlichung der Verhandlungen des Kantonsrates. 24
 2
+
 Das Kantonsgericht betreibt und pflegt im Internet eine Datenbank zur Veröffentlichung der Luzerner Gerichts- und Verwaltungsentscheide.
 3
 
@@ -275,6 +268,7 @@ Der Regierungsrat legt für den Inseratenteil des Kantonsblattes die Bedingungen
 
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
+20
 Aufgehoben durch Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 21
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
@@ -282,8 +276,10 @@ Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 23
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
+24
+Fassung gemäss Änderung des Kantonsratsgesetzes vom 16. März 2015, in Kraft seit dem 1. Juni
+2015 (G 2015 121).
 19
-20
 
 6
 
@@ -300,7 +296,7 @@ c. Abgabe von Freiexemplaren.
 Der Regierungsrat legt den Abonnementspreis des Kantonsblattes fest und regelt die
 Abgabe von Freiexemplaren.
 
-§ 17 24
+§ 17 25
 
 Auflage zur Einsicht
 
@@ -321,7 +317,7 @@ Alle kantonalen Erlasse mit rechtsetzendem Inhalt und deren Änderungen werden v
 der Staatskanzlei fortlaufend und systematisch geordnet in einem Verzeichnis der geltenden Erlasse festgehalten.
 2
 
-Das Verzeichnis wird im Internet veröffentlicht. 25
+Das Verzeichnis wird im Internet veröffentlicht. 26
 
 2. Einzelausgaben der geltenden Erlasse
 § 19
@@ -332,12 +328,9 @@ Herausgabe
 
 Die Staatskanzlei gibt die geltenden Erlasse mit rechtsetzendem Inhalt einzeln heraus.
 In den Einzelausgaben werden alle Änderungen nachgeführt.
-2
 
-Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement aufgrund von Organisationsentscheiden des Regierungsrates, passt die
-
-24
 25
+26
 
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
@@ -346,12 +339,14 @@ Nr. 27
 
 7
 
+2
+Ändert sich die Bezeichnung eines Verwaltungsorgans oder dessen Zuordnung zu einem Departement aufgrund von Organisationsentscheiden des Regierungsrates, passt die
 Staatskanzlei die Bezeichnungen in den Einzelausgaben der Erlasse an. Eine formelle
-Änderung der entsprechenden Erlasse ist nicht erforderlich. 26
+Änderung der entsprechenden Erlasse ist nicht erforderlich. 27
 3
 
 Die Departemente wirken bei der Nachführung von Erlassen ihres Zuständigkeitsbereichs mit. Sie melden die neuen Bezeichnungen und Zuordnungen umgehend der
-Staatskanzlei. 27
+Staatskanzlei. 28
 
 § 20
 1
@@ -378,9 +373,8 @@ Systematische Rechtssammlung des Kantons Luzern
 
 1
 
-Die Systematische Rechtssammlung des Kantons Luzern besteht aus den im Verzeichnis gemäss § 18 aufgeführten bereinigten Einzelausgaben der Erlasse. 28
+Die Systematische Rechtssammlung des Kantons Luzern besteht aus den im Verzeichnis gemäss § 18 aufgeführten bereinigten Einzelausgaben der Erlasse. 29
 2
-
 Die Erlasse werden nach der Systematik des Verzeichnisses geordnet und in neun Bänden mit der erforderlichen Anzahl Ordner herausgegeben.
 3
 
@@ -391,14 +385,14 @@ Die Systematische Rechtssammlung des Kantons Luzern wird periodisch nachgeführt
 Sie liegt nach ihrem Erscheinen in der Staatskanzlei, im Staatsarchiv und in der Zentralbibliothek zur Einsicht auf. Das Erscheinen und die Auflage werden im Kantonsblatt
 bekanntgegeben.
 
-26
+27
 
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
-27
+28
 Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
 (G 2003 89), wurde ein neuer Absatz 2 eingefügt. Der bisherige Absatz 2 wurde neu gefasst zu Absatz 3.
-28
+29
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 
 8
@@ -411,7 +405,7 @@ Kleine Rechtssammlung des Kantons Luzern
 
 1
 
-Die Kleine Rechtssammlung des Kantons Luzern besteht aus einer Auswahl der wichtigsten Erlasse in bereinigten Einzelausgaben. 29
+Die Kleine Rechtssammlung des Kantons Luzern besteht aus einer Auswahl der wichtigsten Erlasse in bereinigten Einzelausgaben. 30
 2
 
 Die Erlasse werden in Ordnern herausgegeben.
@@ -443,15 +437,15 @@ IV. Schlussbestimmungen
 § 25
 Aufhebung bisherigen Rechts
 Durch dieses Gesetz wird das Gesetz über die amtlichen Bekanntmachungen vom 30.
-Mai 1883 30 aufgehoben.
+Mai 1883 31 aufgehoben.
 § 26
 
 Übergangsbestimmung
 
 Erlasse mit rechtsetzendem Inhalt, welche vor dem Inkrafttreten dieses Gesetzes im vorgeschriebenen Publikationsorgan nicht veröffentlicht wurden, gelten mit dem Erscheinen in der Systematischen Rechtssammlung als veröffentlicht und für jedermann bekannt.
 
-29
 30
+31
 
 Fassung gemäss Änderung vom 11. März 2013, in Kraft seit dem 1. Januar 2014 (G 2013 217).
 G VII 10 und Z I 328
@@ -463,14 +457,14 @@ Nr. 27
 9
 Inkrafttreten
 
-Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum 31.
+Dieses Gesetz tritt am 1. Juli 1984 in Kraft. Es unterliegt dem fakultativen Referendum 32.
 
 Luzern, 20. März 1984
 Im Namen des Grossen Rates
 Der Präsident: Klaus Fellmann
 Der Staatsschreiber: Franz Schwegler
 
-31
+32
 
 Dieses Gesetz wurde am 24. März 1984 im Kantonsblatt publiziert (K 1984 308). Die Referendumsfrist
 lief am 23. Mai 1984 unbenützt ab.
