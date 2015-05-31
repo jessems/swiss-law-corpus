@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "705.1"
 title: "Baugesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/95099/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/95101/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18823"
 format: "pdf"
 ---
@@ -276,7 +276,8 @@ Bewilligung
 durch
 die
 zuständige
-Baubewilligungsbehörde.
+Baubewilligungsbehörde. Die Baubewilligungspflicht für Solaranlagen wird,
+unter Vorbehalt des Bundesrechts, in der Verordnung geregelt.5
 2
 Bauten und Anlagen müssen diesem Gesetz, den gestützt darauf erlassenen
 Bauvorschriften und Nutzungsplänen sowie den übrigen öffentlichrechtlichen
@@ -322,13 +323,13 @@ Anforderungen an das Bauvorhaben
 
 A. Schutz und Gestaltung von Landschaft und Umwelt
 Art. 17
+
 Ortsbild- und Landschaftsschutz
-1
-Bauten und Anlagen müssen sich namentlich hinsichtlich ihrer Grösse,
-Stellung, Form, Material und Farbe in die bauliche und landschaftliche
 
 705.1
--6Umgebung einordnen.
+-6Bauten und Anlagen müssen sich namentlich hinsichtlich ihrer Grösse,
+Stellung, Form, Material und Farbe in die bauliche und landschaftliche
+Umgebung einordnen.
 2
 Bauten und Anlagen sowie ihre Umgebung sind zur Wahrung eines schutzwürdigen Orts- und Landschaftsbildes in gutem Zustand zu erhalten.
 3
@@ -336,6 +337,8 @@ Die zuständige Baubewilligungsbehörde kann verfügen, dass Gebäude oder
 andere Anlagen, die so verfallen sind, dass sie das Landschafts- und Ortsbild
 beeinträchtigen oder für die Öffentlichkeit eine Gefahr darstellen, wieder
 instandgestellt oder beseitigt werden.
+1
+
 Art. 18 1
 
 Besonders schutzwürdige Objekte
@@ -383,17 +386,17 @@ In Gewässern und im geschützten Uferbereich sind nur Bauten und Anlagen
 gestattet, welche für die öffentliche Nutzung und den Unterhalt der Gewässer
 notwendig sind, wie Anlagen für die Schiffahrt und den Bade- und
 Wassersport, Bootshäfen, Strandwege, Uferanlagen und dergleichen.
-2
-Private Anlagen der in Absatz 1 genannten Art können auf privatem Seeoder Flussgrund oder im privaten Uferbereich bewilligt werden, falls keine
-öffentlichen Interessen entgegenstehen.
 
 705.1
--7Uferaufschüttungen und Materialablagerungen zu privaten Zwecken sind
+-7Private Anlagen der in Absatz 1 genannten Art können auf privatem Seeoder Flussgrund oder im privaten Uferbereich bewilligt werden, falls keine
+öffentlichen Interessen entgegenstehen.
+3
+Uferaufschüttungen und Materialablagerungen zu privaten Zwecken sind
 untersagt.
 4
 Vorbehalten sind ferner das Wasserbaurecht und die Gesetzgebung über den
 Gewässerschutz, den Naturschutz, die Fischerei und die Schiffahrt.
-3
+2
 
 Art. 20
 Immissionen, Umweltschutz
@@ -547,12 +550,44 @@ Energierechtliche Bauvorschriften
 Bauten und Anlagen sind energiesparend auszuführen und einzurichten.
 2
 Das Nähere bestimmt die Energiegesetzgebung.
+3
+Bei einem bestehenden Gebäude, welches umgebaut oder erneuert wird, um
+die Anforderungen der Verordnung betreffend die rationelle Energienutzung
+in Bauten und Anlagen zu erfüllen oder um ein Minergie-Label oder ein
+anderes von der zuständigen Kantonsbehörde anerkanntes Label zu erhalten:5
+a) wird die Überschreitung von maximal 20 cm für die Wärmedämmung oder
+Solaranlagen bei der Berechnung insbesondere der Gebäude-, Grenz-,
+Gewässer-, Strassen- oder Parkplatzabstände und bei den Baulinien nicht
+angerechnet;5
+b) wird
+eine
+Zusatzdämmung
+an
+Fassaden,
+einschliesslich
+Aussenverkleidung, bei der Berechnung der Ausnützungsziffer nicht
+5
+angerechnet.
+4
+Die Grundsätze von Absatz 3 gehen den kantonalen oder kommunalen
+Bestimmungen bezüglich Bauabstände, Bauhöhen, Baulinien und Berechnung
+der Ausnützungsziffer vor. Vorbehalten bleiben insbesondere die
+feuerpolizeilichen Vorschriften (Baustoffe) und die Spezialgesetzgebung des
+Heimatschutzes.5
+5
+Bei einem Neubau wird eine Überschreitung bis zu 20 cm der im
+Baureglement der Gemeinde festgelegten maximalen Gebäudehöhe
+zugelassen, vorausgesetzt die Anforderungen an die Wärmedämmung von
+
+705.1
+- 10 Dächern gemäss Bauverordnung sind erfüllt.5
 
 C. Ausnahmen
 Art. 30 1
-1
 
 Grundsätze
+
+1
 
 Ausnahmen von den Nutzungsvorschriften der Bauzonen und von den
 übrigen Bauvorschriften können von der gemäss Artikel 2 zuständigen
@@ -577,15 +612,10 @@ Bewilligungsbehörden im Rahmen ihrer Zuständigkeiten, unter Beachtung der
 Rechte Dritter sowie des Landschafts- und Ortsbildschutzes Ausnahmen von
 den in diesem Gesetz, seinen Ausführungsbestimmungen und in den
 Gemeindebaureglementen festgelegten Vorschriften bewilligen.
-
-705.1
-- 10 Art. 31
-
+Art. 31 1
 1
 
 Ausnahmen nach Art. 24c Abs. 2 RPG und Art. 42 RPV
-
-1
 
 Bestehende Bauten und Anlagen ausserhalb der Bauzone können erneuert,
 teilweise verändert oder wiederaufgebaut werden, wenn sie ihre
@@ -615,10 +645,15 @@ Vorschriften dieses Artikels entsprechen und sind im Vergleich zum
 ursprünglichen Zustand der Baute zu beurteilen.
 5
 Aufgehoben
-Art. 31bis 1
+
+705.1
+- 11 Art. 31bis
+
 1
 
 Ausnahmen nach Art. 24d RPG
+
+1
 
 In landwirtschaftlichen Wohnbauten, die in ihrer Substanz erhalten sind,
 können landwirtschaftsfremde Wohnnutzungen unter den durch Artikel 24d
@@ -640,9 +675,7 @@ e) es ist nur eine geringfügige Erweiterung der bestehenden Einrichtungen
 notwendig und alle zusätzlichen Kosten für die Infrastrukturen und
 öffentlichen Dienste, die durch die totale Änderung der Zweckbestimmung
 entstehen, werden vom Eigentümer übernommen;
-
-705.1
-- 11 f) die landwirtschaftliche Bewirtschaftung der umliegenden Grundstücke ist
+f) die landwirtschaftliche Bewirtschaftung der umliegenden Grundstücke ist
 nicht gefährdet;
 g) es stehen keine überwiegenden Interessen entgegen.
 Art. 32
@@ -675,6 +708,9 @@ Baubeginn im Grundbuch anzumerken.
 
 Baubewilligungsverfahren und Baupolizei
 
+705.1
+- 12 -
+
 A. Allgemeines
 Art. 33 1
 
@@ -703,9 +739,7 @@ Sache der Bauverordnung.
 Sie regelt:
 a) die Bewilligungsfälle nach eidgenössischem und kantonalem Recht sowie
 die bewilligungsfreien baulichen Massnahmen;
-
-705.1
-- 12 b) die Bewilligungsarten, die Zusammensetzung, Organisation und die
+b) die Bewilligungsarten, die Zusammensetzung, Organisation und die
 Aufgaben der kantonalen Baukommission (KBK) sowie des kantonalen
 Bausekretariates (KBS);
 c) die Organisation und die Kompetenzen der konsultativen Kommission für
@@ -734,6 +768,9 @@ des Baugesuches und der weiteren Bewilligungsgesuche notwendig sind.
 Erfordert das Bauvorhaben Ausnahmen, so ist dem Baugesuch das
 begründete Ausnahmegesuch beizufügen.
 
+705.1
+- 13 -
+
 C. Bekanntmachung; öffentliche Planauflage
 Art. 36
 Ordentliches Baubewilligungsverfahren
@@ -758,9 +795,7 @@ die Koordinaten der topographischen Karte, den Namen des
 Grundeigentümers sowie die Art des Bauvorhabens;
 c) die Nutzungszone und den Hinweis auf allenfalls geltende
 Sonderbauvorschriften für Detailnutzungs- oder Quartierpläne;
-
-705.1
-- 13 d) die Angabe darüber, dass das Bauvorhaben Ausnahmen, namentlich
+d) die Angabe darüber, dass das Bauvorhaben Ausnahmen, namentlich
 gemäss Artikel 24 RPG, beansprucht;
 e) die Bekanntgabe von Ort und Zeit der Auflage der Baugesuchsakten, der
 Einsprachemöglichkeit mit Angabe der Einsprachefrist.
@@ -783,19 +818,21 @@ schützenswerten Interessen betroffen sind;
 b) jede andere natürliche oder juristische Person, welche durch das Gesetz
 ermächtigt ist, Einsprache zu erheben.
 Art. 41 2
+1
 
 Frist und Form
 
-1
-
 Die Einsprachefrist beträgt 30 Tage und beginnt mit der Veröffentlichung im
 Amtsblatt zu laufen.
-2
-Die Einsprachen sind schriftlich bei der in der Publikation für zuständig
+
+705.1
+- 14 Die Einsprachen sind schriftlich bei der in der Publikation für zuständig
 genannten Behörde einzureichen. Sie sind zu begründen.
 3
 Bei gemeinsamen Einsprachen ist ein Vertreter zu bezeichnen; fehlt diese
 Bezeichnung, so gilt der Erstunterzeichnete als Vertreter.
+2
+
 Art. 42
 Die Rechtsverwahrung
 1
@@ -820,9 +857,6 @@ Rechtsverwahrungen tun.
 2
 Über das Verhandlungsergebnis und die unerledigten Einsprachen ist ein
 Protokoll zu führen.
-
-705.1
-- 14 -
 
 E. Vorentscheid
 Art. 44
@@ -851,18 +885,18 @@ Bestimmungen der besonderen Gesetzgebung entgegenstehen.
 
 G. Beschwerde
 Art. 46 1
+1
 
 Baubeschwerde; aufschiebende Wirkung
-
-1
 
 Bauentscheide können innert 30 Tagen seit ihrer Eröffnung mit schriftlicher
 und begründeter Beschwerde beim Staatsrat angefochten werden.
 2
 Die Baubeschwerde hat keine aufschiebende Wirkung; diese kann jedoch
 von Amtes wegen oder auf Gesuch hin angeordnet werden.
-3
-Das Gesuch um Gewährung der aufschiebenden Wirkung ist innert der Frist
+
+705.1
+- 15 Das Gesuch um Gewährung der aufschiebenden Wirkung ist innert der Frist
 von zehn Tagen zu stellen. Bis zur rechtskräftigen Erledigung des Gesuches
 betreffend die aufschiebende Wirkung darf mit den Bauarbeiten nicht
 begonnen werden.
@@ -874,6 +908,8 @@ rechtskräftig ist.
 Mit Ausnahme der Entscheide bezüglich der aufschiebenden Wirkung und
 allfälliger vorsorglicher Massnahmen obliegt die Baupolizei während des
 Beschwerdeverfahrens der erstinstanzlichen Behörde.
+3
+
 Art. 47
 Sicherheiten
 1
@@ -884,11 +920,7 @@ Verfahrenskosten und für allfällige Parteientschädigung verlangt werden.
 Werden die Sicherheiten nicht in der von der zuständigen Behörde
 festgelegten Frist geleistet, so wird die verfügte aufschiebende Wirkung
 hinfällig.
-
-705.1
-- 15 Art. 48
-
-1
+Art. 48 1
 
 Schaden
 
@@ -904,10 +936,9 @@ Wohnsitz des Beschwerdeführers zu erheben.
 
 H. Baupolizei
 Art. 49 1
+1
 
 Zuständigkeit; Aufgaben, Oberaufsicht
-
-1
 
 Die Baupolizei ist Aufgabe der zuständigen Baubewilligungsbehörde.
 Der Staatsrat übt die Oberaufsicht über die Baupolizei aus. Für ihn handelt
@@ -928,7 +959,10 @@ früheren Belege über das Objekt verlangen.
 Der Inhaber einer Baubewilligung oder sein Vertreter ist verpflichtet:
 a) am Eingang der Baustelle auf seine Kosten eine Bescheinigung der
 Baubewilligung während der Dauer der Bauarbeiten anzubringen;
-b) der Gemeinde beziehungsweise der Kantonalen Baukommission den
+2
+
+705.1
+- 16 b) der Gemeinde beziehungsweise der Kantonalen Baukommission den
 Baubeginn und die Beendigung der Bauarbeiten mitzuteilen.
 6
 Die Gemeindevertreter und die kantonalen Beamten, die zu diesem Zweck
@@ -938,8 +972,6 @@ ausserhalb der Bauzonen befindlichen Objekten zu informieren, die ohne
 Baubewilligung, in Nichteinhaltung der erteilten Bewilligung oder in
 Verletzung anderer Vorschriften ausgeführt werden. Die Interventionskosten
 der Gemeinden sind dem Kanton in Rechnung zu stellen.
-2
-
 Art. 50
 Weitere Aufgaben
 Den Baupolizeibehörden obliegt insbesondere:
@@ -949,9 +981,7 @@ Bedingungen und Auflagen;
 b) die Beseitigung von Störungen der öffentlichen Ordnung, die von unvollendeten, mangelhaft unterhaltenen oder sonstwie ordnungswidrigen
 Bauten und Anlagen ausgehen;
 c) die Erteilung oder Verweigerung der Wohn- und Betriebsbewilligung;
-
-705.1
-- 16 d) die Verpflichtung, Fehlbare wegen Zuwiderhandlungen gegen die
+d) die Verpflichtung, Fehlbare wegen Zuwiderhandlungen gegen die
 Bauvorschriften anzuzeigen.
 Art. 51
 
@@ -985,7 +1015,9 @@ Für die Wiederherstellung gilt insbesondere:
 a) die Wiederinstandstellungsverfügung wird aufgehoben, wenn der
 Pflichtige innert 30 Tagen seit ihrer Eröffnung ein Gesuch um
 nachträgliche Baubewilligung einreicht. Die Behörde kann die Frist aus
-wichtigen Gründen verlängern. Ein nachträgliches Baugesuch ist
+
+705.1
+- 17 wichtigen Gründen verlängern. Ein nachträgliches Baugesuch ist
 ausgeschlossen, wenn bereits rechtskräftig über das ordentliche
 Bauvorhaben entschieden worden ist;
 b) im nachträglichen Baubewilligungsverfahren ist gegebenenfalls zu prüfen,
@@ -1012,9 +1044,7 @@ Störungen der öffentlichen Ordnung
 1
 Landschaft, Umwelt, Siedlungen, Sicherheit und Gesundheit von Personen
 sowie erhebliche Sachwerte dürfen nicht durch unvollendete, mangelhaft
-
-705.1
-- 17 unterhaltene, beschädigte oder vorschriftswidrig betriebene Bauten und
+unterhaltene, beschädigte oder vorschriftswidrig betriebene Bauten und
 Anlagen beeinträchtigt werden.
 2
 Wer die öffentliche Ordnung in der genannten Weise stört, ist von der
@@ -1053,7 +1083,9 @@ Straftatbestände und Strafandrohungen
 
 Mit einer Busse von 1'000 bis 100'000 Franken wird von der zuständigen
 Behörde bestraft:
-a) wer als Verantwortlicher (insbesondere als Eigentümer, Gesuchsteller ,
+
+705.1
+- 18 a) wer als Verantwortlicher (insbesondere als Eigentümer, Gesuchsteller ,
 Projektverantwortlicher, Bauherr, Architekt, Ingenieur, Bauleiter,
 Bauunternehmer) Bauarbeiten ausführt oder ausführen lässt, ohne im
 Besitze einer Baubewilligung zu sein oder dessen Baubewilligung noch
@@ -1073,9 +1105,8 @@ trotz rechtskräftigem Bauabschlag, bei Verletzung der Vorschriften aus
 Habgier oder im Wiederholungsfall kann die Busse bis auf 200'000 Franken
 erhöht werden. Ausserdem sind widerrechtliche Gewinne gemäss Artikel 58
 des Schweizerischen Strafgesetzbuches einzuziehen.
-
-705.1
-- 18 Darüber hinaus wird eine Busse von mindestens 10'000 Franken gegenüber
+3
+Darüber hinaus wird eine Busse von mindestens 10'000 Franken gegenüber
 demjenigen ausgesprochen, der Bauarbeiten weiterführt oder Bauten und
 Anlagen weiterhin benutzt, obwohl ihm eine Baueinstellung oder ein
 Benutzungsverbot zugestellt wurde.
@@ -1089,8 +1120,6 @@ In leichten Fällen kann die in Absatz 1 vorgesehene Busse reduziert werden.
 6
 Strengere Strafbestimmungen anderer Gesetze und Reglemente bleiben
 vorbehalten.
-3
-
 Art. 55
 Verjährung
 1
@@ -1115,6 +1144,9 @@ sind befugt, auch hinsichtlich des Strafmasses zu appellieren.
 3
 Das Strafverfahren ist durch die kantonale Spezialgesetzgebung geregelt.
 
+705.1
+- 19 -
+
 7. Kapitel:
 
 Übergangs- und Schlussbestimmungen Änderung
@@ -1137,9 +1169,7 @@ d) die Artikel 11, 12 und 13 des Gesetzes vom 18. November 1977 zum
 Schutz gegen Feuer und Naturelemente sowie die Artikel 42, 43, 44, 45
 und 46 des Vollziehungsreglementes vom 4. Oktober 1978 zum Gesetz
 vom 18. November 1977 zum Schutz gegen Feuer und Naturelemente;
-
-705.1
-- 19 e) die Artikel 52 und 53 des Gesetzes vom 21. November 1856 über die
+e) die Artikel 52 und 53 des Gesetzes vom 21. November 1856 über die
 Bergwerke und Steinbrüche.
 Art. 57bis 2
 Abänderung geltenden Rechts
@@ -1174,7 +1204,9 @@ Art. 44
 In dringenden Fällen können die in diesem Gesetz vorgesehenen Fristen auf
 20 Tage herabgesetzt werden, sofern die betroffenen Eigentümer vorgängig
 hierüber informiert werden.
-f) Gesetz über den Wasserbau vom 15. März 2007:
+
+705.1
+- 20 f) Gesetz über den Wasserbau vom 15. März 2007:
 Art. 41 Abs. 5
 5
 Die Frist der öffentlichen Auflage beträgt 20 Tage.
@@ -1191,9 +1223,7 @@ Objekte;
 c) das Baubewilligungsverfahren und die Baupolizei;
 d) die Begriffsbestimmungen sowie Vorschriften über die Berechnungsweise
 und Berechnungsart.
-
-705.1
-- 20 Art. 59
+Art. 59
 Anpassung von Vorschriften
 1
 Die materiellen Vorschriften der Gemeinden und des Kantons sind, soweit
@@ -1221,14 +1251,15 @@ So angenommen in zweiter Lesung im Grossen Rate zu Sitten, am 8. Februar
 1996.
 Der Präsident des Grossen Rates: Jean-René Fournier
 Die Sekretäre: Florian Boisset, Herbert Marty
-Titel und Änderungen
-1
-2
 
-3
+705.1
+- 21 Titel und Änderungen
+1
 
 Änderung vom 4.09.2003
+2
 Änderung vom 12.11.2009
+3
 
 Änderung vom 18.11.2010
 Fassung gemäss Ziff. II Abs. 2 Bst. b der
@@ -1238,11 +1269,16 @@ Heimatschutz vom 14.09.2011
 Änderung vom 16. Mai 2013 (Kantonales
 Gewässerschutzgesetz vom 16. Mai 2013, Art.
 51)
+5
+Änderung vom 18. Dezember 2014
 4
 
 Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
+
+Inkrafftreten
+
 GS/VS 1996, 84
 GS/VS 2004, 2
 GS/VS 2010, 137
@@ -1250,15 +1286,18 @@ und 361
 Abl. Nr. 48/2010
 Abl. Nr. 38/2011
 
-Inkrafftreten
 1.01.1997
 1.07.2004
 1.01.2010
+26.04.2011
+1.01.2012
 
 Abl. Nr. 36/2013,
 Abl. Nr. 52/2013
 
 01.01.14
 
-26.04.2011
-1.01.2012
+Abl. Nr. 4/2015,
+Abl. Nr. 23/2015
+
+01.06.2015
