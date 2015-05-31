@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423"
 title: "Ordinanza del 27 ottobre 1976 sull'ammissione alla circolazione di persone e veicoli (Ordinanza sull'ammissione alla circolazione, OAC)"
 short: "OAC"
 lang: "it"
-version: "2014-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20140819/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20140819-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/2423_2423_2423/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-2423_2423_2423-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione alla circolazione di persone e veicoli
 741.51
 
 (Ordinanza sull’ammissione alla circolazione, OAC)1
-del 27 ottobre 1976 (Stato 19 agosto 2014)
+del 27 ottobre 1976 (Stato 1° giugno 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 12 capoversi 1, 3 e 4, 13 capoversi 2 e 4, 15 capoversi 4–6,
@@ -403,32 +403,30 @@ rimorchi con veicoli di queste categorie speciali;
 f.23 la licenza di condurre della categoria B autorizza a condurre autoveicoli leggeri della sottocategoria D1 per la riparazione di guasti, per il rimorchio, per
 corse di trasferimento e di prova connesse al commercio di veicoli, a riparazioni o a modifiche dei veicoli, per corse di prova di veicoli nuovi da parte
 di fabbricanti e importatori, per collaudi di veicoli da parte di esperti nonché
-per collaudi ufficiali di veicoli e corse effettuate fino al luogo di questi collaudi.
+per collaudi ufficiali di veicoli e corse effettuate fino al luogo di questi collaudi;
+g.24 la licenza di condurre delle categorie B e F autorizza a condurre risciò elettrici.
 6 Qualora il capoverso 5 autorizzi a condurre veicoli vuoti di altre categorie o sotto-
 
 categorie e filobus, è consentito trasportare le persone incaricate di constatare i
-difetti, di controllare le riparazioni nonché di eseguire i collaudi ufficiali dei veicoli.24
+difetti, di controllare le riparazioni nonché di eseguire i collaudi ufficiali dei veicoli.25
 Art. 5
 
 Eccezioni all’obbligo di possedere una licenza
 
 1 Non necessitano di una licenza per allievo conducente:
 
-a.
-
 21
 22
 23
 24
-
-i titolari della licenza di condurre della categoria C o della sottocategoria C1
-che fanno domanda di una licenza di condurre della sottocategoria D1;
+25
 
 Nuovo testo giusta il n. I dell’O del 10 giu. 2005, in vigore dal 1° ott. 2005
 (RU 2005 4191).
 Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
 (RU 2011 4941).
 Introdotta dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
+Introdotta dal n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
 Introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
 
 5
@@ -436,6 +434,11 @@ Introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2
 741.51
 
 Circolazione stradale
+
+a.
+
+i titolari della licenza di condurre della categoria C o della sottocategoria C1
+che fanno domanda di una licenza di condurre della sottocategoria D1;
 
 b.
 
@@ -465,17 +468,16 @@ d.
 
 conducono un ciclomotore leggero;
 
-e.
-
-dipendono dall’uso di una carrozzella per invalidi con dispositivo di propulsione elettrica e una velocità massima di 10 km/h.
-
+e.26 conducono un monopattino elettrico;
+f.27 conducono una sedia a rotelle motorizzata con una velocità massima di
+20 km/h.
 3 Autorizzando
 
 il traffico interno di una impresa conformemente all’articolo 33
-OAV25, l’autorità cantonale può permettere eccezioni in merito alla categoria, alla
+OAV28, l’autorità cantonale può permettere eccezioni in merito alla categoria, alla
 sottocategoria o categoria speciale della licenza di condurre necessaria (art. 3).
 
-1226
+1229
 121
 
 Esame di conducente
@@ -500,37 +502,34 @@ Età minima
 
 1 L’età minima per condurre veicoli a motore è
 
-25
+a.
 26
 27
+28
+29
 
 6
 
-a.
-
 di 14 anni per le categorie speciali G e M;
-
-b.27
-
-per la categoria speciale F:
-1. per i veicoli a motore di lavoro e i trattori la cui velocità massima non
-supera i 45 km/h nonché i carri a motore e i veicoli agricoli: 16 anni,
-2. per gli altri veicoli: 18 anni;
-
+Nuovo testo giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1333).
+Introdotta dal n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
 RS 741.31
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
 (RU 2002 3259).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183).
 
 O sull’ammissione alla circolazione
 
 741.51
 
+b.30 per la categoria speciale F:
+1. per i veicoli a motore di lavoro e i trattori la cui velocità massima non
+supera i 45 km/h nonché i carri a motore e i veicoli agricoli: 16 anni,
+2. per gli altri veicoli: 18 anni;
 c.
 
 per la sottocategoria A1:
-1.28 per i veicoli dotati di un motore ad accensione comandata di cilindrata
+1.31 per i veicoli dotati di un motore ad accensione comandata di cilindrata
 fino a 50 cm3 e per i veicoli dotati di un motore con una potenza nominale o una potenza continua fino a 4 kW: 16 anni,
 2. per gli altri veicoli: 18 anni;
 
@@ -543,7 +542,7 @@ e.
 
 di 21 anni per le categorie D e DE e le sottocategorie D1 e D1E;
 
-f.29
+f.32
 
 per i veicoli a motore per i quali non è necessaria una licenza di condurre:
 16 anni.
@@ -553,10 +552,17 @@ per i veicoli a motore per i quali non è necessaria una licenza di condurre:
 ta ad apprendisti conducenti di autocarri che hanno 17 anni compiuti. Essi possono
 sostenere l’esame di guida di queste categorie al più presto sei mesi prima dell’età
 minima richiesta, ma possono conseguire la licenza di condurre solo dopo aver
-compiuto 18 anni.30
-3 ... 31
-3bis ... 32
+compiuto 18 anni.33
+3 ... 34
+3bis ... 35
 4 L’autorità cantonale può:
+
+30
+31
+32
+33
+34
+35
 
 a.
 
@@ -572,16 +578,8 @@ b.
 
 rilasciare la licenza di condurre della categoria speciale M prima del raggiungimento dell’età minima richiesta, se non si può ragionevolmente esigere l’impiego di un altro mezzo di trasporto.
 
-5 I titolari della licenza di condurre delle categorie speciali G o M che non hanno
-ancora compiuto i 16 anni possono condurre anche veicoli a motore per cui non è
-necessaria una licenza di condurre (art. 5 cpv. 2).
-
-28
-29
-30
-31
-32
-
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
 (RU 2007 2183).
 Introdotta dal n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2183).
@@ -594,9 +592,14 @@ Introdotto dal n. I dell’O del 27 ott. 2004 (RU 2004 5057). Abrogato dal n. I 
 7
 
 741.51
-Art. 7
 
 Circolazione stradale
+
+5 I titolari della licenza di condurre delle categorie speciali G o M che non hanno
+ancora compiuto i 16 anni possono condurre anche veicoli a motore per cui non è
+necessaria una licenza di condurre (art. 5 cpv. 2).
+
+Art. 7
 
 Requisiti medici minimi
 
@@ -611,7 +614,7 @@ avere un campo visivo troppo ridotto.
 3 L’autorità cantonale può derogare ai requisiti medici minimi se il richiedente è
 
 idoneo alla guida secondo l’articolo 14 capoverso 2 LCStr e se un istituto incaricato
-degli esami speciali lo propone.33
+degli esami speciali lo propone.36
 Art. 8
 
 Pratica di guida
@@ -619,7 +622,7 @@ Pratica di guida
 1 Il candidato alla licenza di condurre della categoria D deve dimostrare di aver
 
 condotto regolarmente un autoveicolo della categoria C o un filobus durante un
-anno.34
+anno.37
 2 L’obbligo della pratica di guida secondo il capoverso 1 non concerne chi dimostra
 
 di aver concluso la formazione minima secondo il capoverso 2bis e abbia condotto:
@@ -629,7 +632,7 @@ durante almeno tre mesi un autoveicolo della categoria C o un filobus; o
 
 b.
 
-regolarmente durante almeno due anni autoveicoli della categoria B.35
+regolarmente durante almeno due anni autoveicoli della categoria B.38
 
 2bis Nell'ambito della formazione minima l’allievo conducente deve imparare a
 manovrare correttamente il veicolo e acquisire gli automatismi necessari. A seguito
@@ -638,21 +641,33 @@ utenti della strada nonché di condurre il veicolo in modo autonomo e senza peri
 per gli altri utenti. La formazione minima deve essere seguita presso un maestro
 conducente autorizzato a impartire lezioni di guida con un veicolo a motore o una
 combinazione di veicoli delle categorie C, D, CE e DE nonché delle sottocategorie
-C1, D1, C1E e D1E e che possiede una licenza di condurre della categoria D. 36
+C1, D1, C1E e D1E e che possiede una licenza di condurre della categoria D. 39
 2ter La formazione minima comprende:
-
-33
-34
-35
-36
-37
-
-8
 
 a.
 
+36
+37
+38
+39
+
+8
+
 52 lezioni di guida di almeno 45 minuti, per i candidati titolari di una licenza
 di condurre della categoria B o della sottocategoria C1 o D1;
+
+Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4697).
+Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
+(RU 2003 3719).
+Nuovo testo giusta il n. I dell’O del 15 giu. 2007, in vigore dal 1° set. 2009
+(RU 2007 3533).
+Introdotto dal n. I dell’O del 27 ott. 2004 (RU 2004 5057). Nuovo testo giusta il
+n. I dell’O del 15 giu. 2007, in vigore dal 1° set. 2009 (RU 2007 3533).
+
+O sull’ammissione alla circolazione
+
+741.51
 
 b.
 
@@ -662,24 +677,11 @@ di condurre della categoria C;
 c.
 
 12 lezioni di guida di almeno 45 minuti, per i candidati titolari di una licenza
-di condurre della categoria D limitata al traffico di linea.37
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4697).
-Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
-(RU 2003 3719).
-Nuovo testo giusta il n. I dell’O del 15 giu. 2007, in vigore dal 1° set. 2009
-(RU 2007 3533).
-Introdotto dal n. I dell’O del 27 ott. 2004 (RU 2004 5057). Nuovo testo giusta il
-n. I dell’O del 15 giu. 2007, in vigore dal 1° set. 2009 (RU 2007 3533).
-Introdotto dal n. I dell’O del 15 giu. 2007, in vigore dal 1° set. 2009 (RU 2007 3533).
-
-O sull’ammissione alla circolazione
-
-741.51
+di condurre della categoria D limitata al traffico di linea.40
 
 3 Il candidato alla licenza di condurre della sottocategoria D1 deve aver condotto:
 
-a.38 durante almeno tre mesi un autoveicolo della categoria C o un filobus, o
+a.41 durante almeno tre mesi un autoveicolo della categoria C o un filobus, o
 b.
 
 regolarmente durante almeno un anno autoveicoli della categoria B.
@@ -697,7 +699,7 @@ condurre. Le corse di scuola di guida non valgono come pratica di guida.
 
 dente il rilascio della licenza per allievo conducente o, se detta licenza non è necessaria, l’ammissione all’esame pratico di conducente, il richiedente non deve aver
 commesso con un veicolo a motore infrazioni alle disposizioni del diritto della
-circolazione stradale implicanti la revoca della licenza di condurre.39
+circolazione stradale implicanti la revoca della licenza di condurre.42
 Art. 9
 
 Esame della vista
@@ -706,10 +708,15 @@ Esame della vista
 
 cente o di una licenza di condurre o di un permesso per il trasporto professionale di
 persone, il richiedente deve sottoporsi ad un esame sommario della vista presso un
-medico o un ottico riconosciuto dall’autorità cantonale.40 L’esame avviene conformemente all’allegato 4. Il risultato va allegato alla domanda.
+medico o un ottico riconosciuto dall’autorità cantonale.43 L’esame avviene conformemente all’allegato 4. Il risultato va allegato alla domanda.
 2 Vengono verificate le seguenti funzioni:
 
 a.
+
+40
+41
+42
+43
 
 per una domanda di una licenza per allievo conducente o di una licenza di
 condurre delle categorie A o B, delle sottocategorie A1 o B1 e delle categorie speciali F, G o M:
@@ -717,22 +724,13 @@ condurre delle categorie A o B, delle sottocategorie A1 o B1 e delle categorie s
 – il campo visivo, e
 – la motilità oculare (diplopia);
 
-b.41 per una domanda di una licenza per allievo conducente o di una licenza di
-condurre delle categorie C e D, delle sottocategorie C1 e D1 o di un permesso per il trasporto professionale di persone anche lo strabismo e la pupillomotricità.
-
-38
-39
-40
-41
-
+Introdotto dal n. I dell’O del 15 giu. 2007, in vigore dal 1° set. 2009 (RU 2007 3533).
 Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
 (RU 2003 3719).
 Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
 (RU 2003 3719).
 Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
 (RU 2003 3719).
-Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5013).
 
 9
 
@@ -740,7 +738,9 @@ Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 
 Circolazione stradale
 
-3 L’esame della vista non deve risalire a più di 24 mesi prima.42
+b.44 per una domanda di una licenza per allievo conducente o di una licenza di
+condurre delle categorie C e D, delle sottocategorie C1 e D1 o di un permesso per il trasporto professionale di persone anche lo strabismo e la pupillomotricità.
+3 L’esame della vista non deve risalire a più di 24 mesi prima.45
 
 Art. 10
 
@@ -776,7 +776,8 @@ basi del massaggio cardiaco.
 imposte agli istruttori devono essere approvate dall’USTRA.
 5 Sono dispensati dal corso di pronto soccorso:
 
-42
+44
+45
 
 10
 
@@ -801,6 +802,8 @@ e.
 altre persone non menzionate nelle lettere a-d che possono provare di aver
 ricevuto la formazione in materia di pronto soccorso presso un istituto riconosciuto dall’USTRA.
 
+Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5013).
 Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
 (RU 2003 3719).
 
@@ -826,7 +829,7 @@ a.
 un modulo di domanda debitamente compilato e conforme a verità secondo
 l’allegato 4;
 
-b.43 due fotografie attuali a colori formato passaporto 3545 mm;
+b.46 due fotografie attuali a colori formato passaporto 3545 mm;
 c.
 
 un certificato sulla partecipazione completa a un corso riconosciuto ai sensi
@@ -842,7 +845,7 @@ sonalmente e produrre una carta d’identità valida con fotografia. La persona 
 timbro e firma e trasmette il modulo di domanda all’autorità d’ammissione.
 4 Se è presentata dopo l’annullamento della licenza di condurre in prova, la domanda
 
-deve essere corredata di una perizia di un istituto ufficialmente riconosciuto attestante l’idoneità in materia di psicologia del traffico. La perizia deve essere stata rilasciata non più di tre mesi prima.44
+deve essere corredata di una perizia di un istituto ufficialmente riconosciuto attestante l’idoneità in materia di psicologia del traffico. La perizia deve essere stata rilasciata non più di tre mesi prima.47
 Art. 11a
 
 Certificato di un medico di fiducia o di un istituto
@@ -852,9 +855,9 @@ incaricato degli esami speciali
 
 degli esami speciali designato dall’autorità cantonale per i candidati:
 
-43
-44
-45
+46
+47
+48
 
 a.
 
@@ -865,7 +868,7 @@ b.
 
 al permesso per il trasporto professionale di persone secondo l’articolo 25;
 
-c.45
+c.48
 
 ...
 
@@ -992,10 +995,10 @@ Esame teorico di base
 
 1 L’esame teorico di base permette all’autorità d’ammissione di stabilire se il richie-
 
-dente dispone delle conoscenze di cui all’allegato 11 numero II. 1.46
+dente dispone delle conoscenze di cui all’allegato 11 numero II. 1.49
 1bis Il candidato può sostenere l’esame teorico di base al più presto un mese prima
 
-dell’età minima richiesta.47
+dell’età minima richiesta.50
 2 I Cantoni elaborano le domande d’esame d’intesa con l’USTRA.
 3 Sono dispensate dall’esame teorico di base le persone che si candidano:
 
@@ -1018,8 +1021,8 @@ trattore.
 sostenere un esame teorico di base adattato alla pertinente categoria del veicolo.
 5 Un esame teorico di base superato è valido due anni.
 
-46
-47
+49
+50
 
 Nuovo testo giusta il n. I dell’O del 17 ago. 2005, in vigore dal 1° mar. 2006
 (RU 2005 4519).
@@ -1056,7 +1059,7 @@ a.
 
 le persone che hanno già compiuto 25 anni;
 
-b.48 gli apprendisti meccanici di motoveicoli che sono stati formati da un maestro
+b.51 gli apprendisti meccanici di motoveicoli che sono stati formati da un maestro
 conducente della categoria A;
 c.
 
@@ -1065,7 +1068,7 @@ polizia.
 
 3 Nella licenza per allievo conducente possono essere iscritte le stesse condizioni,
 
-restrizioni e indicazioni supplementari come nella licenza di condurre.49
+restrizioni e indicazioni supplementari come nella licenza di condurre.52
 4 I titolari devono annunciare entro 14 giorni all’autorità, presentando la loro licenza
 
 per allievo conducente, ogni circostanza che richiede una modifica o una sostituzione della licenza.
@@ -1076,7 +1079,7 @@ licenza per allievo conducente. L’autorità invita il titolare della licenza a
 la licenza e gli rilascia, per il rimanente periodo di validità, una licenza per allievo
 conducente della categoria A per motoveicoli con una potenza del motore non
 superiore a 25 kW e un rapporto tra potenza del motore e peso a vuoto non superiore
-a 0,16 kW/kg.50
+a 0,16 kW/kg.53
 Art. 16
 
 Validità
@@ -1084,9 +1087,9 @@ Validità
 1 La licenza per allievo conducente è valida:
 
 a.
-48
-49
-50
+51
+52
+53
 
 14
 
@@ -1122,7 +1125,7 @@ d’ammissione in base a una perizia nega l’idoneità a condurre del candidato
 
 b.
 
-il rapporto di tirocinio è disdetto prima che l’apprendista conducente di autocarri abbia compiuto i 18 anni d’età.51
+il rapporto di tirocinio è disdetto prima che l’apprendista conducente di autocarri abbia compiuto i 18 anni d’età.54
 
 4 Può richiedere una seconda licenza per allievo conducente soltanto chi, in base a
 
@@ -1141,7 +1144,7 @@ re il cui conducente deve essere titolare di una licenza per allievo conducente.
 
 della categoria speciale F autorizza a effettuare corse di scuola di guida senza accompagnatore.
 2bis La licenza per allievo conducente della sottocategoria D1 autorizza a effettuare
-corse di scuola di guida con veicoli della sottocategoria C1, quella della sottocategoria D1E corse di scuola di guida con una combinazione di veicoli della sottocategoria C1E.52
+corse di scuola di guida con veicoli della sottocategoria C1, quella della sottocategoria D1E corse di scuola di guida con una combinazione di veicoli della sottocategoria C1E.55
 3 Il titolare della licenza per allievo conducente delle categorie BE, CE o DE e delle
 
 sottocategorie C1E o D1E può effettuare, senza accompagnatore, corse di scuola di
@@ -1150,14 +1153,14 @@ guida con autotreni se è già in possesso della licenza di condurre per il veic
 
 D1 non possono essere trasportate persone. Sono eccettuati l’accompagnatore ai
 sensi dell’articolo 15 capoverso 1 LCStr, il maestro conducente, l’esperto della
-circolazione e altri allievi conducenti.53
+circolazione e altri allievi conducenti.56
 5 Nella licenza per allievo conducente devono essere iscritte le seguenti autorizza-
 
 zioni e condizioni:
 
-51
-52
-53
+54
+55
+56
 
 Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2853).
@@ -1189,12 +1192,12 @@ guida soltanto se accompagnati da un maestro conducente o da una persona
 autorizzata a formarli. Nelle corse di scuola di guida con un veicolo a motore della categoria B questo accompagnamento è necessario soltanto fino al
 compimento dei 18 anni d’età;
 
-d.54 la licenza per allievo conducente della sottocategoria C1 autorizza a effettuare corse di scuola di guida con un autoveicolo dei servizi antincendio il cui
+d.57 la licenza per allievo conducente della sottocategoria C1 autorizza a effettuare corse di scuola di guida con un autoveicolo dei servizi antincendio il cui
 peso totale supera i 7500 kg e con un autocarro per la scuola guida della categoria C.
 6 Durante le corse di scuola di guida gli allievi conducenti non possono effettuare
 
 trasporti professionali di persone.
-Art. 17a55
+Art. 17a58
 
 Corsa di esercitazione
 
@@ -1213,8 +1216,8 @@ ammesso soltanto durante il tragitto verso il luogo dove si svolge il corso e du
 corso. Gli organizzatori di corsi di guida di trattori possono confermare l’iscrizione
 al più presto un mese prima della data del corso.
 
-54
-55
+57
+58
 
 16
 
@@ -1255,14 +1258,14 @@ Formazione pratica di base degli allievi motociclisti
 
 A1 deve seguire, entro quattro mesi dal rilascio della licenza per allievo conducente,
 la formazione pratica di base presso un maestro conducente in possesso
-dell’abilitazione a maestro conducente della categoria A.56
+dell’abilitazione a maestro conducente della categoria A.59
 2 Durante la formazione pratica di base, l’allievo conducente deve acquisire le cono-
 
 scenze di base della dinamica di guida e della tecnica d’osservazione, necessarie per
 la guida nel traffico, e imparare a servirsi correttamente del veicolo. La formazione
 di base deve inoltre motivare a una condotta di guida difensiva, responsabile e parsimoniosa dal profilo energetico. I candidati alla licenza di condurre della categoria
 A non hanno il diritto di seguire con veicoli della sottocategoria A1 la formazione
-pratica di base.57
+pratica di base.60
 3 La formazione pratica di base dura per il candidato:
 
 a.
@@ -1281,8 +1284,8 @@ alla licenza di condurre della categoria A già titolare della licenza di condur
 
 alla formazione pratica di base e ha raggiunto lo scopo del corso.
 
-56
-57
+59
+60
 
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5013).
@@ -1336,10 +1339,10 @@ Art. 21
 
 il richiedente di una licenza di condurre delle categorie C o D oppure delle sottocategorie C1 o D1 dispone delle conoscenze di cui all’allegato 11 numero II. 2.
 2 I Cantoni elaborano le domande d’esame d’intesa con l’USTRA.
-3 ...58
+3 ...61
 4 Un esame teorico complementare superato è valido due anni.
 
-58
+61
 
 18
 
@@ -1374,7 +1377,7 @@ b.
 
 le persone che vogliono ottenere una licenza di condurre delle categorie speciali G o M. È fatto salvo l’articolo 28 capoverso 2;
 
-c.59 i titolari di una licenza di condurre della categoria C o della sottocategoria
+c.62 i titolari di una licenza di condurre della categoria C o della sottocategoria
 C1 che vogliono ottenere una licenza di condurre della sottocategoria D1.
 4 Se durante l’esame pratico di conducente risulta che il richiedente non conosce
 
@@ -1397,7 +1400,7 @@ l’articolo 16 capoverso 3.
 
 Licenza di condurre
 
-Art. 2460
+Art. 2463
 
 Rilascio
 
@@ -1409,8 +1412,8 @@ tata.
 ria speciale F dopo aver superato l’esame pratico di conducente; per le categorie
 speciali G e M dopo aver superato l’esame teorico di base. È fatto salvo l’articolo 28
 capoverso 2.
-59
-60
+62
+63
 
 Introdotta dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
@@ -1441,7 +1444,7 @@ i titolari di una licenza per allievo conducente per motoveicoli con potenza
 del motore illimitata e che hanno superato l’esame pratico di conducente su
 un motoveicolo a due posti con una potenza del motore di almeno 35 kW;
 
-b.61 gli apprendisti meccanici di motoveicoli che sono stati formati da un maestro
+b.64 gli apprendisti meccanici di motoveicoli che sono stati formati da un maestro
 conducente della categoria A;
 c.
 
@@ -1454,7 +1457,7 @@ del titolare della licenza al più presto due anni dopo il rilascio della licenz
 l’autorità d’ammissione accerta che, nei due anni prima della presentazione della
 domanda, il richiedente non ha commesso nessuna infrazione alle disposizioni del
 diritto della circolazione stradale implicanti la revoca della licenza di condurre.
-Art. 24a62
+Art. 24a65
 
 Licenza di condurre in prova
 
@@ -1466,7 +1469,7 @@ durata illimitata di una di queste categorie.
 condurre in prova, nonché le altre categorie e sottocategorie ottenute durante il
 periodo di prova sono parimenti limitate alla data di scadenza della licenza di condurre in prova.
 
-Art. 24b63
+Art. 24b66
 
 Rilascio della licenza di condurre di durata illimitata
 
@@ -1476,11 +1479,11 @@ scadenza del periodo di prova se il richiedente ha seguito la formazione complem
 è attestata sul modulo di cui all’allegato 4a. L’autorità cantonale può esonerare il
 richiedente dall’obbligo di presentare l’attestato di partecipazione se l’organizzatore
 del corso le conferma per via elettronica che il richiedente ha frequentato i due
-giorni di corso.64
-61
-62
-63
+giorni di corso.67
 64
+65
+66
+67
 
 20
 
@@ -1514,7 +1517,7 @@ licenza di condurre in prova.
 
 zione complementare né durante il periodo di prova né durante la proroga, desidera
 condurre solo veicoli delle categorie speciali, l’autorità d’ammissione può rilasciargli, su domanda, la licenza di condurre di durata illimitata delle categorie speciali.
-Art. 24c65
+Art. 24c68
 
 Iscrizioni di autorizzazioni
 
@@ -1526,7 +1529,7 @@ con indicazione della categoria, sottocategoria o categoria speciale del veicolo
 
 b.
 
-il permesso di condurre filobus secondo l’articolo 17 capoverso 3 dell’ordinanza del 6 luglio 195166 sulle filovie;
+il permesso di condurre filobus secondo l’articolo 17 capoverso 3 dell’ordinanza del 6 luglio 195169 sulle filovie;
 
 c.
 
@@ -1534,19 +1537,19 @@ il permesso di far uso del segno distintivo «medico/urgente» concesso ai
 medici designati per il servizio d’urgenza su proposta della società cantonale
 dei medici;
 
-d.67 il permesso, per i titolari della sottocategoria C1, di condurre autoveicoli dei
+d.70 il permesso, per i titolari della sottocategoria C1, di condurre autoveicoli dei
 servizi antincendio il cui peso totale è superiore a 7500 kg, indipendentemente dal numero di posti, a condizione di aver superato l’esame di guida
 con un autoveicolo dei servizi antincendio il cui peso effettivo è superiore a
 7500 kg o con un autocarro per la scuola guida della categoria C;
-e. 68 il certificato di capacità per il trasporto di persone o di merci giusta
-l’ordinanza del 15 giugno 200769 sull’ammissione degli autisti, con indicazione della categoria o sottocategoria con la quale possono essere effettuati i
+e. 71 il certificato di capacità per il trasporto di persone o di merci giusta
+l’ordinanza del 15 giugno 200772 sull’ammissione degli autisti, con indicazione della categoria o sottocategoria con la quale possono essere effettuati i
 trasporti e della durata di validità.
 
-65
-66
-67
 68
 69
+70
+71
+72
 
 Originario art. 24a.
 RS 744.211
@@ -1558,7 +1561,7 @@ RS 741.521
 21
 
 741.51
-Art. 24d70
+Art. 24d73
 
 Circolazione stradale
 
@@ -1566,7 +1569,7 @@ Iscrizione di condizioni, restrizioni e altri dati supplementari
 
 Per le condizioni, le restrizioni e i dati supplementari che devono essere iscritti nella
 licenza di condurre come decisione, devono essere utilizzati codici o scritte abbreviate. L’USTRA emana le pertinenti istruzioni.
-Art. 24e71
+Art. 24e74
 
 Eliminazione di condizioni, restrizioni e altri dati supplementari
 
@@ -1576,7 +1579,7 @@ della licenza adempie i requisiti per la guida senza restrizioni di veicoli dell
 2 Altri dati supplementari sono stralciati se le condizioni necessarie per la loro
 
 iscrizione non esistono più.
-Art. 24f72
+Art. 24f75
 
 Rilascio di una nuova licenza per allievo conducente o licenza
 di condurre
@@ -1590,18 +1593,18 @@ decade con il rilascio della nuova e deve essere restituita all’autorità.
 allievo conducente o una licenza di condurre soltanto se lo smarrimento è attestato
 per iscritto. Se la licenza sostituita viene ritrovata, deve essere consegnata entro
 14 giorni all’autorità. Alle persone domiciliate all’estero si applica l’articolo 24h
-capoversi 2 e 3.73
-Art. 24g74
+capoversi 2 e 3.76
+Art. 24g77
 
 Obbligo di recare seco le licenze in casi particolari
 
 1 I conducenti di veicoli a motore agricoli non sono obbligati a recare seco la licenza
 
 di condurre o la conferma dell’iscrizione a un corso di guida di trattori riconosciuto,
-se circolano tra la fattoria, i campi o la foresta.75
-2 ...76
+se circolano tra la fattoria, i campi o la foresta.78
+2 ...79
 
-Art. 24h77
+Art. 24h80
 
 Licenze di condurre rilasciate a persone domiciliate all’estero
 
@@ -1609,14 +1612,14 @@ Licenze di condurre rilasciate a persone domiciliate all’estero
 
 licenza di condurre senza essere domiciliate in Svizzera, viene rilasciata una licenza
 
-70
-71
-72
 73
 74
 75
 76
 77
+78
+79
+80
 
 22
 
@@ -1671,32 +1674,30 @@ Art. 25
 
 Permesso
 
-1 Chi vuole trasportare professionalmente persone (art. 3 cpv. 1bis OLR 2) con veico-
+1 Chi vuole trasportare a titolo professionale persone (art. 3 cpv. 1bis OLR 281) con
 
-li delle categorie B o C, delle sottocategorie B1 e C1 oppure della categoria speciale
-F necessita di un permesso per il trasporto professionale di persone.78
+veicoli della categoria B o C, della sottocategoria B1 o C1 oppure della categoria
+speciale F necessita di un permesso per il trasporto professionale di persone. I trasporti professionali di persone con risciò elettrici non sottostanno all’obbligo del
+permesso, nemmeno quando il conducente è titolare di una licenza della categoria B
+o F.82
 2 Il permesso per il trasporto professionale di persone non è necessario per:
-
-78
-79
 
 a.
 
+81
+82
+83
+
 il trasporto professionale di feriti, malati o invalidi in veicoli equipaggiati a
 tale scopo e con particolari dispositivi di avvertimento (art. 82 cpv. 2 e 110
-cpv. 3 lett. a OETV79) se:
+cpv. 3 lett. a OETV83) se:
 1. con un veicolo che appartiene all’azienda vengono trasportate esclusivamente persone ammalate, ferite o disabili dipendenti dell’azienda,
 2. il conducente del veicolo prende parte al traffico stradale nell’ambito
-della sua attività di servizio presso la polizia, l’amministrazione militare, la protezione civile o il servizio antincendio e se l’autorità ne ha
-dato l’autorizzazione;
+della sua attività di servizio presso la polizia, l’amministrazione mili-
 
-b.
-
-trasporti professionali di persone, se il prezzo della corsa è computato con
-altre prestazioni e la tratta non supera i 50 km.
-
-Nuovo testo giusta il n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
-(RU 2003 3719).
+RS 822.222
+Nuovo testo giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1333).
 RS 741.41
 
 23
@@ -1704,6 +1705,13 @@ RS 741.41
 741.51
 
 Circolazione stradale
+
+tare, la protezione civile o il servizio antincendio e se l’autorità ne ha
+dato l’autorizzazione;
+b.
+
+trasporti professionali di persone, se il prezzo della corsa è computato con
+altre prestazioni e la tratta non supera i 50 km.
 
 3 Il permesso per il trasporto professionale di persone è rilasciato al titolare di una
 
@@ -1720,7 +1728,7 @@ b.
 in un esame pratico complementare di guida dimostra di essere in grado di
 trasportare senza rischi persone in un veicolo a motore della corrispondente
 categoria, sottocategoria o categoria speciale anche in situazioni di traffico
-difficili.80
+difficili.84
 
 4 Al titolare di una licenza di condurre della categoria D o della sottocategoria D1 il
 permesso per il trasporto professionale di persone è rilasciato senza ulteriore esame.
@@ -1728,14 +1736,14 @@ permesso per il trasporto professionale di persone è rilasciato senza ulteriore
 della domanda, infrazioni alle disposizioni del diritto della circolazione stradale
 implicanti la revoca della licenza di condurre. Questa regola si applica anche al
 titolare della licenza di condurre della sottocategoria C1, a condizione che abbia
-superato l’esame teorico complementare di cui all’allegato 11 numero 2.81
+superato l’esame teorico complementare di cui all’allegato 11 numero 2.85
 5 Il permesso è valido soltanto insieme alla licenza di condurre.
 
 12a
 
-Obblighi di annunciare e visite di controllo82
+Obblighi di annunciare e visite di controllo86
 
-Art. 2683
+Art. 2687
 
 Obblighi di annunciare
 
@@ -1749,11 +1757,10 @@ della licenza o del permesso.
 
 nuovo indirizzo all’autorità competente del nuovo domicilio. In caso di cambiamento di domicilio all’estero, deve annunciare la partenza all’autorità competente
 fino a quel momento.
-
-80
-81
-82
-83
+84
+85
+86
+87
 
 24
 
@@ -1768,9 +1775,9 @@ O sull’ammissione alla circolazione
 
 741.51
 
-Art. 26a84
-Art. 26b85
-Art. 2786
+Art. 26a88
+Art. 26b89
+Art. 2790
 
 Visita di controllo di un medico di fiducia
 
@@ -1780,8 +1787,8 @@ a.
 
 i seguenti conducenti di veicoli fino al 50° anno d’età, ogni cinque anni, successivamente ogni tre anni:
 1. i titolari di una licenza di condurre delle categorie C e D e delle sottocategorie C1 e D1,
-2.87 i titolari di un permesso per il trasporto professionale di persone secondo l’articolo 25;
-3.88 ...
+2.91 i titolari di un permesso per il trasporto professionale di persone secondo l’articolo 25;
+3.92 ...
 
 b.
 
@@ -1818,11 +1825,11 @@ taluni punti o estesa ad altri, in questi casi il medico non è vincolato ai mod
 
 concernenti l’idoneità della persona da visitare a condurre veicoli a motore.
 
-84
-85
-86
-87
 88
+89
+90
+91
+92
 
 Introdotto dal n. I dell’O del 17 ott. 1979 (RU 1979 1753). Abrogato dal n. I dell’O del
 3 lug. 2002, con effetto dal 1° apr. 2003 (RU 2002 3259).
@@ -1840,7 +1847,7 @@ Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2
 
 Circolazione stradale
 
-12b89
+12b93
 
 Formazione complementare per i titolari di una licenza
 di condurre in prova
@@ -1872,7 +1879,7 @@ Obiettivi
 1 Il primo giorno di corso ha lo scopo di migliorare la capacità dei partecipanti di
 
 prevedere le situazioni di pericolo nella circolazione e di evitarle. Dovrebbe essere
-frequentato entro sei mesi dall’ottenimento della licenza di condurre in prova.90
+frequentato entro sei mesi dall’ottenimento della licenza di condurre in prova.94
 2 Il secondo giorno di corso si prefigge di sviluppare la consapevolezza dei parteci-
 
 panti delle proprie attitudini, di ottimizzare la percezione della circolazione stradale
@@ -1886,16 +1893,18 @@ Contenuto del corso
 pante:
 a.
 
-89
-90
+93
+94
 
 26
 
 durante il primo giorno:
 1. ad analizzare in gruppo gli incidenti, tenendo in particolare conto dei
 comportamenti a rischio tipici dei giovani e delle forze fisiche che influiscono sulla guida;
-2. a rivivere situazioni di guida standardizzate, in condizioni simili alla realtà, per approfondire le sue conoscenze dei principali fattori di incidenti, segnatamente la mancanza di comprensione tra gli utenti della strada,
-gli errori di valutazione della distanza di arresto e della distanza di sicurezza tra i veicoli nonché la velocità eccessiva in curva;
+2. a rivivere situazioni di guida standardizzate, in condizioni simili alla
+realtà, per approfondire le sue conoscenze dei principali fattori di incidenti, segnatamente la mancanza di comprensione tra gli utenti della
+strada, gli errori di valutazione della distanza di arresto e della distanza
+di sicurezza tra i veicoli nonché la velocità eccessiva in curva;
 
 Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
 RU 2005 4633
@@ -1971,7 +1980,7 @@ d.
 offre pubblicamente i corsi di formazione complementare; sono esclusi i
 corsi di formazione complementare dell’esercito;
 
-e.91 ha ottenuto un permesso dell’USTRA se intende impiegare simulatori di
+e.95 ha ottenuto un permesso dell’USTRA se intende impiegare simulatori di
 guida; tale permesso è rilasciato se il richiedente prova che i simulatori di
 guida sono idonei ad insegnare la materia dei corsi di formazione complementare e a raggiungere gli obiettivi prefissati;
 f.
@@ -2014,7 +2023,7 @@ sorvegliano i centri di formazione per animatori.
 
 2 Possono delegare l’esecuzione di questi compiti ad altri servizi.
 
-91
+95
 
 28
 
@@ -2024,12 +2033,12 @@ Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 O sull’ammissione alla circolazione
 
 13
-13193
+13197
 
-Provvedimenti92
+Provvedimenti96
 Nuovo esame di conducente, corsa di controllo,
 esame di verifica dell’idoneità alla guida e
-revoca preventiva 94
+revoca preventiva 98
 
 Art. 28
 
@@ -2039,7 +2048,8 @@ Nuovo esame di conducente
 
 1 Se il conducente ha commesso infrazioni che fanno dubitare della sua capacità di
 
-condurre, l’autorità d’ammissione ordina un nuovo esame teorico o pratico di conducente oppure entrambi gli esami.95
+condurre, l’autorità d’ammissione ordina un nuovo esame teorico o pratico di
+conducente oppure entrambi gli esami.99
 2 L’autorità può ordinare che il richiedente di una licenza di condurre delle categorie
 
 speciali G o M o un conducente di veicoli a motore per i quali non è richiesta una
@@ -2052,7 +2062,7 @@ l’autorità rilascia alla persona interessata una licenza per allievo conducen
 4 Se la persona interessata non supera il nuovo esame, si applica l’articolo 23.
 5 La data del nuovo esame di conducente non è iscritta nella licenza di condurre.
 
-Art. 28a96
+Art. 28a100
 
 Esami di verifica dell’idoneità alla guida
 
@@ -2076,21 +2086,20 @@ VfV.
 2 In presenza di questioni attinenti tanto alla medicina quanto alla psicologia del
 traffico, è necessario un esame eseguito da un medico che risponde ai requisiti di cui
 
-92
-93
-94
-95
 96
 
 Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2853).
+97
 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
 (RU 2002 3259).
+98
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4697).
+99
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4697).
-Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° lug. 2014
+100 Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° lug. 2014
 (RU 2013 4697).
 
 29
@@ -2105,13 +2114,14 @@ Art. 29
 
 Corsa di controllo
 
-1 Se vi sono dubbi sull’idoneità alla guida o sulla capacità di condurre di un condu-
+1 Se
 
-cente, può essere ordinata una corsa di controllo per determinare i provvedimenti
-necessari.97
+vi sono dubbi sull’idoneità alla guida o sulla capacità di condurre di un
+conducente, può essere ordinata una corsa di controllo per determinare i provvedimenti necessari.101
+
 2 Se la persona interessata non supera la corsa di controllo:
 
-a.98 la licenza di condurre è revocata oppure l’uso della licenza di condurre straniera è vietato. La persona interessata può chiedere una licenza per allievo
+a.102 la licenza di condurre è revocata oppure l’uso della licenza di condurre straniera è vietato. La persona interessata può chiedere una licenza per allievo
 conducente;
 b.
 
@@ -2123,13 +2133,13 @@ veicolo a motore per cui non è necessaria una licenza di condurre.
 
 questa è considerata non superata. L’autorità, quando ordina la corsa di controllo,
 deve informare sulle conseguenze dell’omessa partecipazione.
-Art. 3099
+Art. 30103
 
 Revoca preventiva
 
 Se sussistono seri dubbi sull’idoneità alla guida di una persona, la licenza per allievo
 conducente o la licenza di condurre può essere revocata a titolo preventivo.
-Art. 30a100
+Art. 30a104
 
 Notifiche trasmesse da privati in merito a carenze nell’idoneità
 alla guida
@@ -2144,17 +2154,15 @@ essere divulgata neppure nel quadro di un procedimento amministrativo.
 l’autorità cantonale può ordinare, in virtù del suo potere di apprezzamento, un esame
 secondo l’articolo 28a.
 
-97
+101
 
 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4697).
-98
-Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005
+102 Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2853).
-99
-Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
+103 Nuovo testo giusta il n. I dell’O del 29 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 4697).
-100 Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° lug. 2014
+104 Introdotto dal n. I dell’O del 29 nov. 2013, in vigore dal 1° lug. 2014
 (RU 2013 4697).
 
 30
@@ -2163,9 +2171,9 @@ O sull’ammissione alla circolazione
 
 132
 
-Revoca della licenza di condurre101
+Revoca della licenza di condurre105
 
-Art. 31102
+Art. 31106
 
 Obbligo d’informare
 
@@ -2175,19 +2183,19 @@ Se la revoca della licenza per allievo conducente o della licenza di condurre è
 per una durata indeterminata o definitivamente, l’autorità di revoca notifica la sua
 decisione all’interessato informandolo delle condizioni per riottenere la licenza per
 allievo conducente o la licenza di condurre.
-Art. 32103
+Art. 32107
 
 Restituzione volontaria della licenza di condurre
 
 Se la licenza di condurre è restituita volontariamente all’autorità, gli effetti sono gli
 stessi che per la revoca; l’autorità deve dare conferma per scritto.
-Art. 33104
+Art. 33108
 
 Portata della revoca
 
 1 La revoca della licenza per allievo conducente o della licenza di condurre di una
 
-categoria o di una sottocategoria comporta la revoca della licenza per allievo conducente e della licenza di condurre di tutte le categorie e sottocategorie e della categoria speciale F.105
+categoria o di una sottocategoria comporta la revoca della licenza per allievo conducente e della licenza di condurre di tutte le categorie e sottocategorie e della categoria speciale F.109
 2 La revoca della licenza per allievo conducente o della licenza di condurre di una
 
 categoria speciale comporta la revoca della licenza per allievo conducente o della
@@ -2195,7 +2203,7 @@ licenza di condurre di tutte le categorie speciali.
 3 I capoversi 1 e 2 non si applicano se la revoca è decisa per ragioni mediche.
 4 L’autorità di revoca può revocare:
 
-a.106 unitamente alla licenza per allievo conducente o alla licenza di condurre di
+a.110 unitamente alla licenza per allievo conducente o alla licenza di condurre di
 una categoria o di una sottocategoria, anche la licenza di condurre delle categorie speciali G e M;
 b.
 
@@ -2208,12 +2216,12 @@ condurre delle categorie e delle sottocategorie.
 categoria speciale può essere decisa per durate differenti, osservando la durata
 minima stabilita dalla legge, segnatamente se il titolare della licenza:
 
-101
-102
-103
-104
 105
 106
+107
+108
+109
+110
 
 Originario avanti art. 30. Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal
 1° dic. 2005 (RU 2004 5057).
@@ -2244,14 +2252,14 @@ b.
 gode di buona reputazione come conducente di un veicolo a motore della
 categoria, sottocategoria o della categoria speciale per la quale verrebbe ridotta la durata della revoca.
 
-Art. 34107
+Art. 34111
 
-132a108
+132a112
 
 Misure nei confronti dei titolari della licenza di condurre
 in prova
 
-Art. 35109
+Art. 35113
 
 Proroga del periodo di prova
 
@@ -2263,7 +2271,7 @@ condurre in prova. Il nuovo periodo di prova termina un anno dopo la data di sca
 2 Se la revoca della licenza scade dopo il periodo di prova, l’autorità rilascia una
 
 nuova licenza di condurre in prova, la cui validità è limitata a un anno.
-Art. 35a110
+Art. 35a114
 
 Annullamento
 
@@ -2283,21 +2291,21 @@ missione rilascia una licenza di condurre delle categorie speciali.
 
 può nuovamente ottenere una licenza per allievo conducente.
 
-107
-108
-109
+111
+112
+113
 
 Abrogato dal n. I dell’O del 22 ott. 2008, con effetto dal 1° set. 2009 (RU 2008 5569).
 Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
 Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
 (RU 2004 5057).
-110 Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
+114 Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
 
 32
 
 O sull’ammissione alla circolazione
 
-Art. 35b111
+Art. 35b115
 
 741.51
 
@@ -2307,21 +2315,21 @@ Chiunque desideri condurre veicoli a motore dopo l’annullamento della licenza 
 condurre in prova deve chiedere una licenza per allievo conducente. Rimane salvo
 l’articolo 35a capoverso 3.
 
-132b112
+132b116
 
 Divieto di circolare e ammonimento
 
 Art. 36
 
-Divieto di circolare e ammonimento113
+Divieto di circolare e ammonimento117
 
 1 L’autorità amministrativa del Cantone di domicilio deve vietare di circolare con
 
 veicoli a motore per cui non è necessaria la licenza di condurre alle persone che, a
 seguito di malattie o infermità fisiche o psichiche oppure alcoolismo o altre forme di
-tossicomania o per altre ragioni non ne sono idonee.114
+tossicomania o per altre ragioni non ne sono idonee.118
 2 Un divieto di circolare può essere ordinato per al minimo un mese se il conducente,
-violando le norme della circolazione, ha messo in pericolo in modo grave o ripetutamente il traffico o disturbato ripetutamente gli utenti della circolazione. Se rinuncia a un divieto di circolare, l’autorità può impartire un ammonimento.115
+violando le norme della circolazione, ha messo in pericolo in modo grave o ripetutamente il traffico o disturbato ripetutamente gli utenti della circolazione. Se rinuncia a un divieto di circolare, l’autorità può impartire un ammonimento.119
 3 Un divieto di circolare per almeno un mese deve essere deciso nei confronti delle
 
 persone che, con un veicolo a motore per cui non è necessaria una licenza di condurre:
@@ -2349,18 +2357,18 @@ hanno guidato nonostante il divieto di circolare;
 
 f.
 
-si sono date alla fuga dopo aver ferito o ucciso una persona.116
+si sono date alla fuga dopo aver ferito o ucciso una persona.120
 
 4 Un ammonimento può essere impartito se il tasso alcolemico è pari o superiore allo
 
-0,50 per mille, ma inferiore allo 0,80.117
-111
-112
-113
-114
+0,50 per mille, ma inferiore allo 0,80.121
 115
 116
 117
+118
+119
+120
+121
 
 Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
 Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
@@ -2377,7 +2385,7 @@ Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2
 33
 
 741.51
-Art. 37118
+Art. 37122
 
 Circolazione stradale
 
@@ -2386,12 +2394,12 @@ Portata del divieto di circolare
 Il divieto di circolare vale per i tipi di veicoli indicati nella decisione.
 
 133
-Art. 38 e 39119
+Art. 38 e 39123
 
 134
 
 Corsi d’educazione stradale come formazione
-complementare120
+complementare124
 
 Art. 40
 
@@ -2399,10 +2407,10 @@ Disposizioni generali
 
 1 I Cantoni organizzano corsi d’educazione stradale conformemente all’articolo 25
 
-capoverso 3 lettera e LCStr.121
+capoverso 3 lettera e LCStr.125
 2 I partecipanti ai corsi devono essere indotti, mediante una formazione complemen-
 
-tare adeguata, a comportarsi correttamente nella circolazione.122
+tare adeguata, a comportarsi correttamente nella circolazione.126
 3 Possono essere convocati a partecipare ad un corso di insegnamento delle norme
 
 della circolazione i conducenti di veicoli a motore, di ciclomotori e di velocipedi che
@@ -2412,7 +2420,7 @@ delle licenze di condurre.
 4 Oltre all’obbligo di frequentare un corso sulle norme della circolazione, possono
 
 essere decisi altri provvedimenti (ammonimento, revoca della licenza, divieto di
-circolare).123
+circolare).127
 5 Le spese del corso vanno a carico dei partecipanti.
 
 Art. 41
@@ -2421,14 +2429,15 @@ Organizzazione, procedura
 
 1 Chi intende tenere corsi d’educazione stradale necessita del riconoscimento delle
 
-autorità cantonali.124
-118
-119
-120
-121
+autorità cantonali.128
+1bis Il riconoscimento è rilasciato se:
 122
 123
 124
+125
+126
+127
+128
 
 34
 
@@ -2450,8 +2459,6 @@ O sull’ammissione alla circolazione
 
 741.51
 
-1bis Il riconoscimento è rilasciato se:
-
 a.
 
 la direzione si fa garante di uno svolgimento irreprensibile dell’insegnamento;
@@ -2468,26 +2475,25 @@ didattico confacente;
 d.
 
 il programma e le materie di insegnamento garantiscono il raggiungimento
-della formazione prescritta.125
+della formazione prescritta.129
 
 1ter Il riconoscimento per l’organizzazione di corsi d’educazione stradale è valido in
 
-tutta la Svizzera.126
+tutta la Svizzera.130
 2 La durata dei corsi dipende dalla natura e dall’impostazione, ma di norma è di otto
 
-ore.127
+ore.131
 3 Se, durante il corso, si nutrono dubbi circa l’idoneità a condurre di un partecipante,
-
 l’autorità cantonale deve esserne informata. Questa prende i provvedimenti che
 s’impongono; può segnatamente ordinare la ripetizione del corso, lezioni di guida
-oppure un nuovo esame di guida (art. 28).128
+oppure un nuovo esame di guida (art. 28).132
 4 La convocazione al corso deve menzionare come motivo l’infrazione commessa.
 5 Se, senza giustificarsi, l’interessato non dà seguito alla convocazione, l’autorità
 
 cantonale fissa un nuovo termine; l’interessato deve assumersi le spese derivanti
 dalla mancata partecipazione al corso. Non è ammesso il ricorso contro successive
-convocazioni risultanti dal fatto che si è dovuto convenire un altro termine.129
-6 ...130
+convocazioni risultanti dal fatto che si è dovuto convenire un altro termine.133
+6 ...134
 
 14
 
@@ -2501,13 +2507,13 @@ Riconoscimento delle licenze
 
 zera veicoli a motore soltanto se sono titolari:
 
-125
-126
-127
-128
 129
 130
 131
+132
+133
+134
+135
 
 a.
 
@@ -2515,7 +2521,7 @@ di una licenza di condurre nazionale valevole; o
 
 b.
 
-di una licenza di condurre internazionale valevole prescritta dalla Convenzione internazionale del 24 aprile 1926131 per la circolazione degli autovei-
+di una licenza di condurre internazionale valevole prescritta dalla Convenzione internazionale del 24 aprile 1926135 per la circolazione degli autovei-
 
 Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2853).
 Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2853).
@@ -2535,20 +2541,20 @@ RS 0.741.11
 
 Circolazione stradale
 
-coli, dalla Convenzione del 19 settembre 1949132 sulla circolazione stradale
-o dalla Convenzione dell’8 novembre 1968133 sulla circolazione stradale, e
+coli, dalla Convenzione del 19 settembre 1949136 sulla circolazione stradale
+o dalla Convenzione dell’8 novembre 1968137 sulla circolazione stradale, e
 sono in grado di esibire tale licenza unitamente alla corrispondente licenza di
-condurre nazionale.134
+condurre nazionale.138
 2 La licenza di condurre straniera, nazionale o internazionale, autorizza il titolare a
 
 condurre in Svizzera le categorie di veicoli documentate sulla licenza in maniera
-esplicita, comprensibile e in caratteri latini.135
+esplicita, comprensibile e in caratteri latini.139
 3 I conducenti di ciclomotori, di motoleggere, di veicoli a motore agricoli e di veicoli
 
 a motore di lavoro provenienti dall’estero non hanno bisogno di una licenza di
 condurre se essa non è richiesta nel loro Paese d’origine. Questi conducenti devono
 sempre portar seco una carta d’identità con fotografia e possono condurre solo il
-veicolo con cui sono entrati in Svizzera.136
+veicolo con cui sono entrati in Svizzera.140
 3bis Hanno bisogno di una licenza di condurre svizzera:
 
 a.
@@ -2556,12 +2562,12 @@ a.
 i conducenti provenienti dall’estero, residenti in Svizzera da 12 mesi e che
 durante questo periodo non hanno soggiornato per più di tre mesi consecutivi all’estero;
 
-b.137 le persone che conducono a titolo professionale veicoli a motore immatricolati in Svizzera delle categorie C o D oppure delle sottocategorie C1 o D1 o
+b.141 le persone che conducono a titolo professionale veicoli a motore immatricolati in Svizzera delle categorie C o D oppure delle sottocategorie C1 o D1 o
 hanno bisogno di un permesso secondo l’articolo 25.
 3ter Non hanno bisogno di un permesso di condurre svizzero le persone beneficiarie
 
 di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 2 della legge
-del 22 giugno 2007138 sullo Stato ospite, a condizione che:
+del 22 giugno 2007142 sullo Stato ospite, a condizione che:
 a.
 
 siano titolari di un permesso di condurre nazionale valevole;
@@ -2572,20 +2578,20 @@ non possiedano la cittadinanza svizzera o non abbiano avuto la loro residenza pe
 
 c.
 
-siano titolari di una carta di legittimazione rilasciata dal Dipartimento federale degli affari esteri che attesti che sono al beneficio dell’immunità di giurisdizione.139
+siano titolari di una carta di legittimazione rilasciata dal Dipartimento federale degli affari esteri che attesti che sono al beneficio dell’immunità di giurisdizione.143
 
 4 La licenza di condurre straniera che il conducente ha ottenuto eludendo le dispo-
 
 sizioni della presente ordinanza sull’ottenimento della licenza svizzera, o quelle di
 competenza dello Stato dove è domiciliato, non può essere utilizzata in Svizzera.
-132
-133
-134
-135
 136
 137
 138
 139
+140
+141
+142
+143
 
 36
 
@@ -2620,10 +2626,10 @@ conducenti svizzeri.
 
 tori, motoleggere e motoveicoli di una cilindrata di 125 cm3 al massimo, in provenienza dall’estero, sono ammessi a circolare in Svizzera, se hanno raggiunto almeno
 l’età di 16 anni e non vi si oppongono ragioni di esclusione.
-3 In casi fondati, l’USTRA140 può ammettere eccezioni concernenti l’età minima di
+3 In casi fondati, l’USTRA144 può ammettere eccezioni concernenti l’età minima di
 
 conducenti provenienti dall’estero.
-Art. 44141
+Art. 44145
 
 Ottenimento della licenza di condurre svizzera
 
@@ -2634,7 +2640,7 @@ modo sicuro veicoli delle categorie per le quali la licenza è valevole. I condu
 autoveicoli devono effettuare la corsa di controllo con un veicolo della categoria che
 autorizza a condurre tutti i veicoli delle categorie iscritte nella licenza. Se il titolare
 della licenza è inoltre autorizzato a condurre un motoveicolo, non è effettuata nessuna corsa di controllo per quest’ultima categoria. Agli esami medici si applicano
-per analogia l’articolo 7 capoverso 1, 9, 11a capoversi 1 e 2 nonché 27.142
+per analogia l’articolo 7 capoverso 1, 9, 11a capoversi 1 e 2 nonché 27.146
 2 La licenza di condurre svizzera per autisti professionali di veicoli a motore è rila-
 
 sciata a conducenti di veicoli a motore provenienti dall’estero soltanto se, oltre alla
@@ -2650,13 +2656,13 @@ sciate dagli Stati dell’UE o dell’AELS e le restituiscono all’autorità di
 Esse annotano nelle licenze rilasciate da altri Stati la non validità per la Svizzera. È
 registrato il contenuto delle licenze straniere.
 
-140
+144
 
 Nuova espr. giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
 (RU 2002 3259). Di detta mod. è tenuto conto in tutto il presente testo.
-141 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
+145 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
 (RU 1994 726).
-142 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+146 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
 (RU 2002 3259).
 
 37
@@ -2665,7 +2671,7 @@ Nuova espr. giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
 
 Circolazione stradale
 
-Art. 44a143
+Art. 44a147
 
 Licenza di condurre in prova
 
@@ -2719,7 +2725,7 @@ b.
 
 su richiesta quando lascia la Svizzera se il titolare non vi ha il domicilio. Se
 la durata del divieto è illimitata, può essere iscritto nella licenza che essa non
-è valida in Svizzera qualora esista il pericolo di abusi.144
+è valida in Svizzera qualora esista il pericolo di abusi.148
 
 5 Se il divieto di uso della licenza non può essere notificato al titolare in Svizzera,
 
@@ -2727,11 +2733,11 @@ l’USTRA si incarica di farlo notificare per la via dell’assistenza giudiziar
 6 Il divieto di far uso della licenza di condurre, pronunciato perché sono state eluse
 
 le disposizioni svizzere o straniere di competenza, diventa privo di effetti se il titolare della licenza fornisce la prova che egli, da quella data:
-143
+147
 
 Introdotto dal n. I dell’O del 27 ott. 2004 (RU 2004 5057). Nuovo testo giusta il n. I
 dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008 (RU 2007 2183).
-144 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
+148 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
 (RU 1994 726).
 
 38
@@ -2747,7 +2753,7 @@ licenza disconosciuta, oppure
 
 b.
 
-ha ottenuto una licenza valevole nel nuovo Stato dove è domiciliato.145
+ha ottenuto una licenza valevole nel nuovo Stato dove è domiciliato.149
 
 7 Le revoche di licenze di condurre straniere ordinate da autorità straniere devono
 
@@ -2760,20 +2766,20 @@ Licenze di condurre internazionali
 
 una licenza nazionale svizzera o straniera domiciliati in Svizzera. Le licenze di
 condurre internazionali rilasciate in base a licenze svizzere non sono valevoli in
-Svizzera.146
+Svizzera.150
 2 La durata di validità è di tre anni; essa non può superare la durata di validità della
 
-licenza di condurre nazionale.147
+licenza di condurre nazionale.151
 3 Il I Cantoni possono autorizzare associazioni degli utenti della strada a rilasciare
-licenze di condurre internazionali ai titolari di licenze di condurre svizzere.148
+licenze di condurre internazionali ai titolari di licenze di condurre svizzere.152
 4 In caso di revoca o di divieto di far uso di una licenza di condurre nazionale, la
 
 licenza di condurre internazionale deve essere pure revocata per la durata del provvedimento.
 
 15
-Art. 47 a 64149
+Art. 47 a 64153
 
-15a150
+15a154
 
 Animatori di corsi di formazione complementare
 
@@ -2788,12 +2794,12 @@ zione.
 
 zera.
 
-145
-146
-147
-148
 149
 150
+151
+152
+153
+154
 
 Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
 (RU 1994 726).
@@ -2910,7 +2916,7 @@ nota complessiva. In caso di insuccesso, occorre indicare i rimedi giuridici. Il
 
 vo esame le materie nelle quali non ha ottenuto la sufficienza. Se fallisce anche il
 secondo tentativo, il candidato deve superare una seconda volta il modulo principale
-prima di essere ammesso a un terzo e ultimo esame.151
+prima di essere ammesso a un terzo e ultimo esame.155
 Art. 64e
 
 Durata di validità dell’autorizzazione
@@ -2961,7 +2967,7 @@ il programma di insegnamento e le materie proposte garantiscono la formazione pr
 
 adempiute o il centro di formazione non forma più animatori da oltre due anni.
 
-151
+155
 
 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5013).
@@ -2986,9 +2992,10 @@ Art. 65
 
 Esigenze
 
-1 I periodi che procedono agli esami ufficiali di conducente e/o ai controlli ufficiali
+1 Gli esperti della circolazione incaricati degli esami ufficiali di conducente e dei
 
-dei veicoli devono soddisfare alle esigenze prescritte dai capoversi 2 a 5, aver ricevuto la formazione prevista dall’articolo 66 e superato l’esame secondo l’articolo 67.
+controlli ufficiali dei veicoli devono soddisfare le esigenze prescritte dai capoversi
+2–5.156
 2 L’esperto della circolazione incaricato degli esami di conducente e dei controlli dei
 
 veicoli deve:
@@ -3027,7 +3034,19 @@ zione incaricati dei controlli dei veicoli.
 aver esercitato la professione di maestro conducente durante almeno un anno senza
 dare adito a lamentele e avere 24 anni compiuti. Devono completare la loro formazione e superare gli esami nelle materie che non figurano nel programma d’esame di
 maestro conducente.
+
+156
+
+42
+
+Nuovo testo giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1333).
+
+O sull’ammissione alla circolazione
+
 Art. 66
+
+741.51
 
 Formazione
 
@@ -3036,12 +3055,6 @@ Formazione
 cente e/o dei controlli dei veicoli avviene nelle materie menzionate nell’allegato 7.
 L’esperto della circolazione incaricato degli esami di conducente o dei controlli dei
 veicoli che desidera diventare esperto della circolazione per entrambe queste due
-42
-
-O sull’ammissione alla circolazione
-
-741.51
-
 funzioni deve completare la sua formazione nei gruppi di materie per i quali non ha
 ricevuto la formazione.
 2 Quanto alle conoscenze teoriche, la materia da insegnare deve essere adattata
@@ -3059,13 +3072,18 @@ Art. 67
 
 Esame
 
-1 Dopo aver terminato un corso, ma al più presto dopo sei mesi di attività presso
+1 Dopo aver terminato un corso, e dopo almeno sei mesi di attività presso l’ufficio
 
-l’ufficio della circolazione, il futuro esperto della circolazione deve sostenere un
-esame nelle materie indicate nell’allegato 7. L’esperto della circolazione incaricato
-degli esami di conducente o dei controlli dei veicoli che desidera diventare esperto
-della circolazione per le due funzioni deve sostenere un esame che comprende le
-materie nelle quali non è ancora stato esaminato.
+della circolazione, il futuro esperto della circolazione deve sostenere un esame finale
+nelle materie indicate nell’allegato 7. L’esperto della circolazione incaricato degli
+esami di conducente o dei controlli dei veicoli che desidera diventare esperto della
+circolazione per le due funzioni deve sostenere un esame che comprende le materie
+nelle quali non è ancora stato esaminato.157
+1bis L’esame nelle materie di cui all’allegato 7 numeri 12, 22 e 32 può essere suddi-
+
+viso in diversi esami parziali. Gli esami parziali possono essere sostenuti prima della
+conclusione di un corso, ma dopo almeno tre mesi di attività presso un ufficio della
+circolazione.158
 2 Nel giudicare l’esame devono essere tenute in considerazione le note assegnate
 
 durante la formazione.
@@ -3079,24 +3097,12 @@ Art. 68
 Ripetizione dell’esame
 
 1 L’esame di esperto della circolazione può essere sostenuto tre volte.
-2 Chi non ha superato l’esame può essere riammesso non prima della scadenza di un
 
-termine di sei mesi.
-3 Il secondo esame comprende solo le materie per le quali il risultato è stato insuffi-
+157
 
-ciente. Il terzo esame comprende invece tutte le materie del secondo esame.
-Art. 69152
-
-Compiti delle autorità
-
-1 I Cantoni e la competente autorità della Confederazione emanano un regolamento
-
-di formazione e d’esame.
-
-152
-
-Nuovo testo giusta il n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
-Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+Nuovo testo giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1333).
+158 Introdotto dal n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
 
 43
 
@@ -3104,7 +3110,35 @@ Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
 
 Circolazione stradale
 
+2 Chi non ha superato l’esame può essere riammesso non prima della scadenza di un
+
+termine di sei mesi.
+3 Il secondo esame comprende solo le materie per le quali il risultato è stato insuffi-
+
+ciente. Il terzo esame comprende invece tutte le materie del secondo esame.
+Art. 68a159
+
+Impiego degli esperti della circolazione
+
+1 Gli esperti della circolazione sono autorizzati a effettuare esami ufficiali di con-
+
+ducente o controlli ufficiali dei veicoli dopo aver concluso la formazione di cui
+all’articolo 66 e aver superato l’esame di cui all’articolo 67.
+2 Qualora abbiano superato un esame parziale di cui all’articolo 67 capoverso 1bis,
+
+possono effettuare autonomamente esami di conducente o controlli dei veicoli già
+durante la formazione, a condizione che:
+a. attraverso tale esame abbiano acquisito le competenze necessarie; e
+b. siano opportunamente assistiti da un formatore.
+Art. 69160
+
+Compiti delle autorità
+
+1 I Cantoni e la competente autorità della Confederazione emanano un regolamento
+
+di formazione e d’esame.
 2 La formazione degli esperti della circolazione è compito dei Cantoni. Gli esami
+
 sono sostenuti davanti a commissioni cantonali o intercantonali nelle quali sono
 delegati, oltre a capi degli uffici della circolazione, capi esperti della circolazione e
 altri specialisti.
@@ -3125,6 +3159,17 @@ deve tenere un elenco dei locatari. Su richiesta, deve dare la possibilità agli
 controllo di prenderne visione.
 2 Gli elenchi devono essere conservati durante due anni.
 
+159
+160
+
+44
+
+Introdotto dal n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1333).
+Nuovo testo giusta il n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
+Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+
+O sull’ammissione alla circolazione
+
 2
 21
 211
@@ -3137,9 +3182,11 @@ Art. 71
 
 Principi
 
+741.51
+
 1 La licenza di circolazione e le targhe sono rilasciate se:
 
-a.153 l’assicurazione responsabilità civile prescritta è stata stipulata o il detentore
+a.161 l’assicurazione responsabilità civile prescritta è stata stipulata o il detentore
 è dispensato dall’obbligo di assicurazione in virtù dell’articolo 73 capoverso
 1 LCStr;
 b.
@@ -3148,40 +3195,52 @@ il veicolo è conforme alle prescrizioni concernenti la costruzione e l’equipa
 
 c.
 
-il veicolo è assoggettato all’imposta secondo la LIAut154 o esonerato
+il veicolo è assoggettato all’imposta secondo la LIAut162 o esonerato
 dall’imposizione;
 
-d.155 il veicolo fabbricato all’estero è stato oggetto d’imposizione o è stato esonerato dall’imposizione;
-e.156 la tassa e le prestazioni di garanzie eventualmente dovute per il veicolo secondo la legge del 19 dicembre 1997157 sul traffico pesante sono state inte153
-
-Nuovo testo giusta il n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
-Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
-154 RS 641.51
-155 Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-156 Introdotta dal n. II dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 769).
-
-44
-
-O sull’ammissione alla circolazione
-
-741.51
-
-ramente pagate e il veicolo è equipaggiato con l’apparecchio di rilevazione
-prescritto per la riscossione della tassa. 158
-2 Per il rilascio di licenze di circolazione temporanee e licenze di circolazione collettive come anche per rilasciare le corrispondenti targhe (art. 20 a 26 OAV159) non
+d.163 il veicolo fabbricato all’estero è stato oggetto d’imposizione o è stato esonerato dall’imposizione;
+e.164 la tassa e le prestazioni di garanzie eventualmente dovute per il veicolo secondo la legge del 19 dicembre 1997165 sul traffico pesante sono state interamente pagate e il veicolo è equipaggiato con l’apparecchio di rilevazione
+prescritto per la riscossione della tassa. 166
+2 Per il rilascio di licenze di circolazione temporanee e licenze di circolazione collettive come anche per rilasciare le corrispondenti targhe (art. 20 a 26 OAV167) non
 è necessario il permesso dell’amministrazione doganale.
 3 L’immatricolazione provvisoria dei veicoli è retta dagli articoli 16 a 19 OAV.
 4 I conducenti devono sempre portar seco l’originale della licenza di circolazione a
 
 meno che non sia stato loro rilasciato un duplicato. I conducenti dei veicoli a motore
 agricoli non devono portar seco la licenza di circolazione quando effettuano corse
-tra la fattoria, i campi e la foresta; lo stesso dicasi per i rimorchi del servizio antincendio e della protezione civile nelle corse effettuate sul territorio del Comune.160
+tra la fattoria, i campi e la foresta; lo stesso dicasi per i rimorchi del servizio antincendio e della protezione civile nelle corse effettuate sul territorio del Comune.168
 Art. 72
 
 Eccezioni
 
 1 Né la licenza di circolazione né le targhe sono necessarie per:
+161
+162
+163
+164
+165
+166
+167
+168
+
+Nuovo testo giusta il n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
+Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+RS 641.51
+Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Introdotta dal n. II dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 769).
+RS 641.81
+Nuovo testo giusta il n. 5 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli
+autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
+RS 741.31
+Nuovo testo giusta il n. III dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982
+(RU 1982 531).
+
+45
+
+741.51
+
+Circolazione stradale
 
 a.
 
@@ -3191,7 +3250,7 @@ b.
 
 i carri a mano provvisti di motore;
 
-c.161 i rimorchi seguenti, esclusi i rimorchi speciali:
+c.169 i rimorchi seguenti, esclusi i rimorchi speciali:
 1. rimorchi agricoli la cui velocità massima non supera i 30 km/h trainati
 da trattori come anche da veicoli a motore la cui velocità massima non
 supera i 30 km/h,
@@ -3215,40 +3274,50 @@ f.
 
 i carrelli di sostegno;
 
-157
-158
+g.170 casse mobili montate su ruote; il permesso per rimorchiarle dalla o verso la
+stazione di carico è rilasciato per il veicolo trattore ed è limitato a determinati tipi di contenitori;
+h.171 i veicoli a motore trainati;
+i.172 i veicoli che vengono trasportati su un autoveicolo di trasporto o un rimorchio, e guidati durante il loro carico o scarico, purché sia stata stipulata
+un’assicurazione giusta l’articolo 27 capoverso 1 OAV173;
+j.174 i veicoli che vengono spostati da imprese del settore automobilistico su
+un’area interna all’azienda, purché sia stata stipulata un’assicurazione giusta
+l’articolo 27 capoverso 1 OAV;
+k.175 ciclomotori leggeri;
+l.176 sedie a rotelle177 con dispositivo di propulsione elettrica e una velocità massima di 10 km/h.
+169
+170
+171
+172
+173
+174
+175
+176
+177
 
-RS 641.81
-Nuovo testo giusta il n. 5 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli
-autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
-159 RS 741.31
-160 Nuovo testo giusta il n. III dell’O del 7 apr. 1982, in vigore dal 1° mag. 1982
-(RU 1982 531).
-161 Nuovo testo giusta il n. 3 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
+46
+
+Nuovo testo giusta il n. 3 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
 (RU 1998 2352).
+Nuovo testo giusta il n. II 4 dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
+(RU 1994 816).
+Introdotta dal n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 726).
+Introdotta dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
+RS 741.31
+Introdotta dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
+Introdotta dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
+Introdotta dal il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
+Nuova espr. giusta il n. I dell’O del 15 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1333).
 
-45
+O sull’ammissione alla circolazione
 
 741.51
 
-Circolazione stradale
-
-g.162 casse mobili montate su ruote; il permesso per rimorchiarle dalla o verso la
-stazione di carico è rilasciato per il veicolo trattore ed è limitato a determinati tipi di contenitori;
-h.163 i veicoli a motore trainati;
-i.164 i veicoli che vengono trasportati su un autoveicolo di trasporto o un rimorchio, e guidati durante il loro carico o scarico, purché sia stata stipulata
-un’assicurazione giusta l’articolo 27 capoverso 1 OAV165;
-j.166 i veicoli che vengono spostati da imprese del settore automobilistico su
-un’area interna all’azienda, purché sia stata stipulata un’assicurazione giusta
-l’articolo 27 capoverso 1 OAV;
-k.167 ciclomotori leggeri;
-l.168 carrozzelle per invalidi con dispositivo di propulsione elettrica e una velocità
-massima di 10 km/h.
-2 ...169
+2 ...178
 3 Se dispongono di un attestato d’assicurazione valido, i Cantoni, ricorrendo a una
 
 convocazione, possono permettere che un veicolo sia trasferito per la via più breve
-al luogo d’esame.170
+al luogo d’esame.179
 
 212
 
@@ -3259,19 +3328,6 @@ Art. 73
 Generi di licenze
 
 Esistono i seguenti generi di licenze di circolazione:
-
-162
-163
-164
-165
-166
-167
-168
-169
-170
-
-46
-
 a.
 
 la licenza di circolazione per l’immatricolazione normale di veicoli a motore
@@ -3294,49 +3350,51 @@ e.
 
 la licenza per i veicoli di riserva.
 
-Nuovo testo giusta il n. II 4 dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
-(RU 1994 816).
-Introdotta dal n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994 (RU 1994 726).
-Introdotta dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
-RS 741.31
-Introdotta dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
-Introdotta dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
-Introdotta dal il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
-Abrogato dal n. I dell’O del 12 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4941).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007
-(RU 2007 93).
-
-O sull’ammissione alla circolazione
-
 Art. 74
-
-741.51
 
 Rilascio
 
 1 L’autorità d’immatricolazione del Cantone di stanza del veicolo rilascia la licenza
 
-di circolazione al detentore quando essa dispone del rispettivo attestato di assicurazione e dei documenti seguenti:171
+di circolazione al detentore quando essa dispone del rispettivo attestato di assicurazione e dei documenti seguenti:180
 a.
 
 all’atto della prima immatricolazione di un veicolo di provenienza svizzera o
 dell’immatricolazione di un veicolo di provenienza estera:
 1. il rapporto di perizia (mod. 13.20 A), se del caso munito dell’impronta
 del bollo doganale o scortato da un’autorizzazione doganale separata,
-2.172 ...;
+2.181 ...;
 
 b.
 
 all’atto della nuova immatricolazione di un veicolo che ha cambiato Cantone
 di stanza o detentore:
 1. la vecchia licenza di circolazione;
-2.173 in caso di cambiamento del detentore di un veicolo per il quale non vi è
-stata un’imposizione doganale, un’autorizzazione delle autorità doganali intestata al nuovo detentore.174
+2.182 in caso di cambiamento del detentore di un veicolo per il quale non vi è
+stata un’imposizione doganale, un’autorizzazione delle autorità doganali intestata al nuovo detentore.183
+
+178
+179
+
+Abrogato dal n. I dell’O del 12 ott. 2011, con effetto dal 1° gen. 2012 (RU 2011 4941).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007
+(RU 2007 93).
+180 Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007
+(RU 2007 93).
+181 Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal dal 1° gen. 2008
+(RU 2007 2183).
+
+47
+
+741.51
+
+Circolazione stradale
 
 2 Chi richiede la licenza temporanea non ha bisogno di essere detentore del veicolo e
 
-quest’ultimo non deve essere immatricolato nel Cantone di stanza.175
+quest’ultimo non deve essere immatricolato nel Cantone di stanza.184
 3 La licenza di circolazione collettiva è rilasciata dal Cantone nel quale l’azienda ha
+
 la sua sede, al nome dell’azienda o del suo capo responsabile.
 4 La licenza per veicoli di riserva può essere rilasciata anche dal Cantone nel quale il
 
@@ -3357,30 +3415,6 @@ Rapporto di perizia
 
 dall’importatore oppure dal fornitore dispensato dal presentare i veicoli; deve essere
 firmato dal costruttore o dall’importatore.
-
-171
-172
-173
-174
-175
-
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007
-(RU 2007 93).
-Abrogato dal n. I dell’O del 28 mar. 2007, con effetto dal dal 1° gen. 2008
-(RU 2007 2183).
-Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Nuovo testo giusta il n. 5 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli
-autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1387).
-
-47
-
-741.51
-
-Circolazione stradale
-
 2 Il capoverso 1 non è applicabile agli importatori singoli che importano direttamen-
 
 te un veicolo per il loro uso personale. In questo caso l’esperto della circolazione
@@ -3388,7 +3422,7 @@ compila il rapporto di perizia in occasione dell’esame singolo del veicolo.
 3 Per
 
 annunciare modificazioni tecniche apportate a un veicolo (art. 34 cpv. 2
-OETV176) è necessario un rapporto di perizia speciale (modulo 13.20 B).177
+OETV185) è necessario un rapporto di perizia speciale (modulo 13.20 B).186
 
 4 I rapporti di perizia o il loro contenuto, come pure i dati tecnici allegati, devono
 
@@ -3397,15 +3431,41 @@ essere conservati dall’autorità durante 15 anni a far data dalla prima messa 
 
 federale della difesa, della protezione della popolazione e dello sport e la Direzione
 generale delle dogane, stabilisce la forma da dare al rapporto di perizia ed emana le
-istruzioni sul modo di compilarlo.178
-Art. 76179
+istruzioni sul modo di compilarlo.187
+
+182
+183
+184
+185
+186
+187
+
+48
+
+Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Nuovo testo giusta il n. 5 dell’appendice all’O del 20 nov. 1996 sull’imposizione degli
+autoveicoli, in vigore dal 1° gen. 1997 (RU 1996 3058).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1387).
+RS 741.41
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° ott. 2003
+(RU 2003 3373).
+
+O sull’ammissione alla circolazione
+
+Art. 76188
+
+741.51
 
 Controllo dell’imposizione doganale e dell’avvenuta tassazione
 
 1 Il rapporto di perizia (mod. 13.20 A) munito dell’impronta del bollo doganale
 
 serve da prova dell’imposizione doganale e dell’avvenuta tassazione conformemente
-alla LIAut180.
+alla LIAut189.
 2 Il diritto di utilizzare in Svizzera un veicolo per il quale non vi è stata un’impo-
 
 sizione doganale o per il quale non vi è stata una tassazione deve fondarsi su un’autorizzazione delle autorità doganali.
@@ -3423,9 +3483,6 @@ Luogo di stanza
 la notte dopo l’uso.
 2 Il domicilio del detentore vale come luogo di stanza:
 
-176
-177
-
 a.
 
 per i veicoli utilizzati durante la settimana fuori del Cantone di domicilio del
@@ -3440,22 +3497,7 @@ c.
 per i veicoli il cui periodo di stanza è uguale sia all’esterno sia all’interno del
 Cantone di domicilio del detentore.
 
-RS 741.41
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-178 Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° ott. 2003
-(RU 2003 3373).
-179 Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-180 RS 641.51
-
-48
-
-O sull’ammissione alla circolazione
-
 Art. 78
-
-741.51
 
 Detentore
 
@@ -3465,14 +3507,27 @@ in particolare detentore chi effettivamente e durevolmente ha il potere di dispo
 veicolo e lo adopera o lo fa adoperare a proprie spese o nel proprio interesse.
 1bis Se per un veicolo vi sono più detentori, questi ultimi sono tenuti a segnalare
 all’autorità d’ammissione la persona responsabile. Nella licenza di condurre essa
-figurerà quale detentore.181
+figurerà quale detentore.190
 2 L’autorità cantonale deve esaminare la qualità di detentore solo in caso di dubbio,
 
 segnatamente se l’attestato d’assicurazione non è rilasciato al nome di chi richiede la
 licenza di circolazione, se il richiedente non è titolare di una licenza di condurre,
 quando sono rilasciate targhe trasferibili e quando veicoli di una azienda sono messi
 a disposizione di dipendenti.
+
+188
+
+Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+189 RS 641.51
+190 Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2853).
+
+49
+
+741.51
 Art. 79
+
+Circolazione stradale
 
 Validità
 
@@ -3481,7 +3536,7 @@ Validità
 di circolazione collettiva hanno una durata di validità illimitata.
 2 La durata di validità della licenza dei veicoli di riserva, della licenza di circolazio-
 
-ne per l’immatricolazione provvisoria dei veicoli e della licenza temporanea è regolata dalla OAV182. Per quanto concerne la validità dei permessi speciali è determinante la ONC183.
+ne per l’immatricolazione provvisoria dei veicoli e della licenza temporanea è regolata dalla OAV191. Per quanto concerne la validità dei permessi speciali è determinante la ONC192.
 3 Entro i limiti dell’articolo 17 OAV, la durata di validità della licenza di circola-
 
 zione per l’immatricolazione provvisoria dei veicoli non sdoganati può essere fissata
@@ -3504,28 +3559,10 @@ b.
 le iscrizioni che stabiliscono il massimo ammesso per i pesi e le dimensioni
 dei veicoli;
 
-c.184 le iscrizioni relative al numero dei posti.
+c.193 le iscrizioni relative al numero dei posti.
 2 Nella licenza di circolazione è iscritto l’utilizzo di un veicolo per il trasporto pro-
 
-fessionale di persone di cui all’articolo 3 OLR 2, eccettuati i veicoli giusta l’articolo 4 capoverso 1 lettera d OLR 2.185
-
-181
-182
-183
-184
-
-Introdotto dal n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005 (RU 2004 2853).
-RS 741.31
-RS 741.11
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-
-49
-
-741.51
-
-Circolazione stradale
-
+fessionale di persone di cui all’articolo 3 OLR 2, eccettuati i veicoli giusta l’articolo 4 capoverso 1 lettera d OLR 2.194
 3 La licenza di circolazione dei veicoli speciali menziona l’obbligo di possedere un
 
 permesso speciale. Se si tratta di veicoli destinati a trainare rimorchi particolarmente
@@ -3537,11 +3574,30 @@ suo veicolo, può chiedere all’autorità d’immatricolazione, mediante formul
 elettronico ufficiale, che un cambiamento di detentore necessiti della sua approvazione o di quella di un’altra persona fisica o giuridica menzionata nel formulario. Se
 un detentore non può ricorrere al formulario elettronico, può presentare la richiesta
 per iscritto. L’autorità d’immatricolazione iscrive questa limitazione nella licenza di
-circolazione e nel registro centrale dei veicoli e dei detentori (MOFIS) se è in possesso della richiesta al momento dell’immatricolazione.186
-5 L’autorità d’immatricolazione conserva il formulario in originale o riproducibile in
-forma elettronica fintanto che esiste l’iscrizione nonché per i dieci anni seguenti.187
+circolazione e nel registro centrale dei veicoli e dei detentori (MOFIS) se è in possesso della richiesta al momento dell’immatricolazione.195
+191
+192
+193
 
-Art. 81188
+RS 741.31
+RS 741.11
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+194 Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1387).
+195 Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1387). Nuovo testo giusta il n. I
+dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
+
+50
+
+O sull’ammissione alla circolazione
+
+741.51
+
+5 L’autorità d’immatricolazione conserva il formulario in originale o riproducibile in
+forma elettronica fintanto che esiste l’iscrizione nonché per i dieci anni seguenti.196
+
+Art. 81197
 
 Annullamento
 
@@ -3560,35 +3616,11 @@ il rilascio della licenza di circolazione a un nuovo detentore;
 
 b.
 
-la cancellazione dell’iscrizione.189
+la cancellazione dell’iscrizione.198
 
 3 Il rifiuto è nullo se è data l’approvazione scritta o elettronica della persona fisica o
 
-giuridica menzionata nel formulario oppure se vi è una decisione giudiziaria cresciuta in giudicato sui rapporti di proprietà.190
-
-185
-186
-187
-188
-189
-190
-
-50
-
-Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1387).
-Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1387). Nuovo testo giusta il n. I
-dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
-Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1387). Nuovo testo giusta il n. I
-dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
-Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1387).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7149).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7149).
-
-O sull’ammissione alla circolazione
+giuridica menzionata nel formulario oppure se vi è una decisione giudiziaria cresciuta in giudicato sui rapporti di proprietà.199
 
 213
 
@@ -3598,11 +3630,9 @@ Art. 82
 
 Genere di targhe
 
-741.51
-
 1 L’autorità rilascia:
 
-a.191 targhe con lettere e cifre nere su fondo bianco per gli autoveicoli, motoveicoli, quadricicli e tricicli a motore, monoassi e i rimorchi;
+a.200 targhe con lettere e cifre nere su fondo bianco per gli autoveicoli, motoveicoli, quadricicli e tricicli a motore, monoassi e i rimorchi;
 b.
 
 targhe con lettere e cifre nere su fondo celeste per i veicoli da lavoro;
@@ -3611,39 +3641,59 @@ c.
 
 targhe con lettere e cifre nere su fondo marrone chiaro per i veicoli speciali;
 
-d.192 targhe con lettere e cifre nere su fondo verde chiaro per i veicoli agricoli;
-e.193 targhe con lettere e cifre nere su fondo giallo per le motoleggere e i quadricicli a motore;
+d.201 targhe con lettere e cifre nere su fondo verde chiaro per i veicoli agricoli;
+e.202 targhe con lettere e cifre nere su fondo giallo per le motoleggere e i quadricicli a motore;
+196
+197
+198
+199
+200
+201
+202
+
+Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1387). Nuovo testo giusta il n. I
+dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1387).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7149).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7149).
+Nuovo testo giusta il n. 3 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
+(RU 1998 2352).
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+
+51
+
+741.51
 f.
+
+Circolazione stradale
 
 targhe con lettere e cifre bianche su fondo grigio scuro per i veicoli
 dell’esercito; se queste targhe non possono essere applicate in modo adatto,
 lo stemma, le lettere e le cifre devono essere dipinte sulla carrozzeria su fondo grigio scuro;
 
-g.194 ...
+g.203 ...
 2 Le targhe seguenti sono munite di un segno speciale:
+
+le targhe per l’immatricolazione provvisoria secondo l’articolo 18 OAV204;
 
 a.
 
-le targhe per l’immatricolazione provvisoria secondo l’articolo 18 OAV195;
-
-b.196 ...
+b.205 ...
 c.
 
 le targhe professionali portano la lettera «U».
 
-d.197 le targhe dei veicoli dei detentori che beneficiano di privilegi e immunità diplomatiche o consolari che portano il segno «CD», «CC» o «AT» sul fondo
+d.206 le targhe dei veicoli dei detentori che beneficiano di privilegi e immunità diplomatiche o consolari che portano il segno «CD», «CC» o «AT» sul fondo
 verde scuro o blu scuro.
 3 Occorre procedere al cambio delle targhe se cambia la categoria del veicolo e se
 per la nuova categoria è previsto un altro tipo di targhe. Il cambio delle targhe non è
 necessario:
-
-191
-192
-193
-194
-195
-196
-197
 
 a.
 
@@ -3653,26 +3703,7 @@ categoria cambia per un periodo non superiore a sei mesi consecutivi;
 b.
 
 per i restanti veicoli a motore se la categoria cambia per un periodo non
-superiore a tre mesi consecutivi.198
-
-Nuovo testo giusta il n. 3 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
-(RU 1998 2352).
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-Abrogata dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i
-veicoli stradali, con effetto dal 1° ott. 1995 (RU 1995 4425).
-RS 741.31
-Abrogata dal n. I dell’O dell’11 apr. 2001, con effetto dal 1° giu. 2001 (RU 2001 1387).
-Introdotta dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per
-i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-
-51
-
-741.51
-
-Circolazione stradale
+superiore a tre mesi consecutivi.207
 
 Art. 83
 
@@ -3680,18 +3711,44 @@ Materiale; costruzione
 
 1 Le targhe sono di metallo inossidabile; possono essere munite di un rivestimento
 
-riflettente. L’USTRA può ammettere l’impiego di altri materiali adatti e fissare esigenze minime per il materiale riflettente.199
+riflettente. L’USTRA può ammettere l’impiego di altri materiali adatti e fissare esigenze minime per il materiale riflettente.208
 2 Gli stemmi, le lettere e le cifre sono impressi con un rilievo di 1,5 mm. Gli stemmi
 
-devono corrispondere al modello ufficiale.200
+devono corrispondere al modello ufficiale.209
 3 Le targhe, i cui angoli devono essere arrotondati (raggio di 1 cm), hanno le dimen-
 
 sioni seguenti:
 a.
 
+203
+204
+205
+206
+207
+208
+209
+
+52
+
 la targa anteriore degli autoveicoli nonché la targa dei monoassi, dei veicoli
 agricoli e dei rimorchi di lavoro hanno una lunghezza di 30 cm e un’altezza
 di 8 cm;
+Abrogata dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per i
+veicoli stradali, con effetto dal 1° ott. 1995 (RU 1995 4425).
+RS 741.31
+Abrogata dal n. I dell’O dell’11 apr. 2001, con effetto dal 1° giu. 2001 (RU 2001 1387).
+Introdotta dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche per
+i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
+(RU 2012 7149).
+Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
+(RU 1987 628).
+Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
+(RU 1987 628).
+
+741.51
+
+O sull’ammissione alla circolazione
 
 b.
 
@@ -3709,7 +3766,7 @@ d.
 
 la targa delle motoleggere e dei quadricicli leggeri a motore nonché la targa
 dei rispettivi rimorchi hanno una lunghezza di 10 cm e un’altezza di
-14 cm.201
+14 cm.210
 
 4 L’USTRA può fissare un formato differente per le targhe destinate ai veicoli i cui
 
@@ -3729,44 +3786,6 @@ Lucerna
 Uri
 Svitto
 Obvaldo
-198
-
-ZH
-BE
-LU
-UR
-SZ
-OW
-
-Sciaffusa
-Appenzello interno
-Appenzello esterno
-San Gallo
-Grigioni
-Argovia
-
-SH
-AI
-AR
-SG
-GR
-AG
-
-Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 7149).
-199 Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
-(RU 1987 628).
-200 Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
-(RU 1987 628).
-201 Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° lug. 2013
-(RU 2012 7149).
-
-52
-
-741.51
-
-O sull’ammissione alla circolazione
-
 Nidvaldo
 Glarona
 Zugo
@@ -3775,6 +3794,12 @@ Soletta
 Basilea Città
 Basilea Campagna
 
+ZH
+BE
+LU
+UR
+SZ
+OW
 NW
 GL
 ZG
@@ -3783,6 +3808,12 @@ SO
 BS
 BL
 
+Sciaffusa
+Appenzello interno
+Appenzello esterno
+San Gallo
+Grigioni
+Argovia
 Turgovia
 Ticino
 Vaud
@@ -3791,28 +3822,50 @@ Neuchâtel
 Ginevra
 Giura
 
+SH
+AI
+AR
+SG
+GR
+AG
 TG
 TI
 VD
 VS
 NE
 GE
-JU202
+JU211
 
 2 Le targhe degli autoveicoli, dei monoassi e dei rimorchi da una parte, e quelle dei
 
 motoveicoli, delle motoleggere e dei tricicli a motore, dall’altra, come pure ogni
-genere di targa, secondo il colore e le caratteristiche speciali, sono numerate separatamente, di regola a partire dalla cifra 1.203
+genere di targa, secondo il colore e le caratteristiche speciali, sono numerate separatamente, di regola a partire dalla cifra 1.212
+
+210
+
+Nuovo testo giusta il n. I dell’O del 30 nov. 2012, in vigore dal 1° lug. 2013
+(RU 2012 7149).
+211 Cantone introdotto dal n. I dell’O del 15 nov. 1978, in vigore dal 1° gen. 1979
+(RU 1978 1805).
+212 Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+
+53
+
+741.51
+
+Circolazione stradale
+
 3 Le
 
 targhe della Confederazione portano solamente lo stemma federale, con
-l’aggiunta della lettera M se si tratta di targhe militari.204
+l’aggiunta della lettera M se si tratta di targhe militari.213
 
 4 Le targhe per i veicoli i cui detentori sono beneficiari di privilegi e immunità
 
 diplomatiche o consolari non hanno stemmi, ma sono provviste delle lettere in nero
 del Cantone. Le sigle e le lettere possono essere applicate in maniera indelebile
-mediante un processo fotografico.205 Le cifre e il punto in colore nero possono
+mediante un processo fotografico.214 Le cifre e il punto in colore nero possono
 essere applicati mediante lo stesso procedimento o consistere in pezzi di alluminio
 ritagliati e ribaditi sulla targa. Il primo dei due gruppi di cifre separate da un punto
 serve da numero d’ordine per ogni missione, sede, delegazione o organizzazione; il
@@ -3825,24 +3878,35 @@ Disposizione; caratteri
 1 Sulla targa anteriore degli autoveicoli e sulla targa dei monoassi, dei veicoli agri-
 
 coli e dei rimorchi di lavoro devono essere iscritte da sinistra a destra le lettere, un
-punto a mezz’altezza e i numeri.206
+punto a mezz’altezza e i numeri.215
 2 Nella parte superiore della targa posteriore di formato alto degli autoveicoli come
 
 pure della targa dei motoveicoli, delle motoleggere, dei quadricicli leggeri a motore,
 dei quadricicli e dei tricicli a motore, dei rimorchi per trasporto e dei rimorchi speciali devono figurare, da sinistra a destra, lo stemma federale, le lettere e lo stemma
-cantonale e, nella parte inferiore il numero.207 Sulla targa posteriore di formato
+cantonale e, nella parte inferiore il numero.216 Sulla targa posteriore di formato
 lungo degli autoveicoli e dei loro rimorchi devono figurare, da sinistra a destra, lo
-202
-203
-204
-205
-206
-207
+stemma federale, le lettere del Cantone, un punto a mezza altezza, il numero e lo
+stemma cantonale.217
+3 Sulla targa con due righe di iscrizione, ad uso dei rimorchi militari, le prime due
 
-Cantone introdotto dal n. I dell’O del 15 nov. 1978, in vigore dal 1° gen. 1979
-(RU 1978 1805).
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+cifre sono iscritte nella parte superiore, di fianco alla lettera attribuita; sulla targa
+con una sola riga di iscrizione, si lascia uno spazio maggiore tra la seconda e la terza
+cifra.218 Lo stemma è soppresso.
+4 Sulla targa anteriore come su quella posteriore di formato lungo dei veicoli utiliz-
+
+zati dalle rappresentanze diplomatiche o consolari, dalle delegazioni permanenti o
+dalle organizzazioni internazionali, devono figurare, da sinistra a destra, il campo
+nel quale si iscrive l’una delle tre sigle, le lettere del Cantone e i due gruppi di cifre
+separati da un punto. Sulla targa posteriore di formato alto figurano, nella parte
+213
+214
+215
+216
+217
+218
+
+54
+
 Nuovo testo giusta il n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
 Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
 Nuovo testo dei per. 1 e 2 giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le
@@ -3851,32 +3915,21 @@ Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente 
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
+(RU 1987 628).
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
 
-53
+O sull’ammissione alla circolazione
 
 741.51
 
-Circolazione stradale
-
-stemma federale, le lettere del Cantone, un punto a mezza altezza, il numero e lo
-stemma cantonale.208
-3 Sulla targa con due righe di iscrizione, ad uso dei rimorchi militari, le prime due
-
-cifre sono iscritte nella parte superiore, di fianco alla lettera attribuita; sulla targa
-con una sola riga di iscrizione, si lascia uno spazio maggiore tra la seconda e la terza
-cifra.209 Lo stemma è soppresso.
-4 Sulla targa anteriore come su quella posteriore di formato lungo dei veicoli utiliz-
-
-zati dalle rappresentanze diplomatiche o consolari, dalle delegazioni permanenti o
-dalle organizzazioni internazionali, devono figurare, da sinistra a destra, il campo
-nel quale si iscrive l’una delle tre sigle, le lettere del Cantone e i due gruppi di cifre
-separati da un punto. Sulla targa posteriore di formato alto figurano, nella parte
 superiore, la sigla iscritta nel campo colorato e le lettere del Cantone e, nella parte
-inferiore, i due gruppi di cifre.210
+inferiore, i due gruppi di cifre.219
 5 La
 
 forma dei caratteri e le dimensioni delle lettere e delle cifre sono fissate
-dall’USTRA.211
+dall’USTRA.220
 
 Art. 86
 
@@ -3884,14 +3937,14 @@ Sigle CD, CC e AT
 
 1 La sigla «CD» è destinata:
 
-a.
-
 ai veicoli di servizio delle missioni diplomatiche e ai veicoli a motore dei
 membri del personale diplomatico di quelle missioni;
 
-b.212 ai veicoli di servizio delle missioni permanenti o altre rappresentanze presso
+a.
+
+b.221 ai veicoli di servizio delle missioni permanenti o altre rappresentanze presso
 organizzazioni intergovernative e ai veicoli a motore dei membri del personale diplomatico di queste missioni;
-c.213 ai veicoli di servizio dei beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b, i, j, k, l e m della legge del 22 giugno 2007214 sullo Stato ospite e ai veicoli a motore dei funzionari di tali beneficiari istituzionali più elevati di rango che godono in
+c.222 ai veicoli di servizio dei beneficiari istituzionali di privilegi, immunità e facilitazioni di cui all’articolo 2 capoverso 1 lettere a, b, i, j, k, l e m della legge del 22 giugno 2007223 sullo Stato ospite e ai veicoli a motore dei funzionari di tali beneficiari istituzionali più elevati di rango che godono in
 Svizzera dello statuto diplomatico.
 2 La sigla «CC» è destinata ai veicoli di servizio delle sedi consolari dirette da un
 
@@ -3899,34 +3952,6 @@ funzionario di carriera e ai veicoli a motore dei funzionari consolari di carrie
 3 La sigla «AT» è destinata ai veicoli a motore dei membri del personale ammini-
 
 strativo e tecnico delle missioni diplomatiche.
-208
-209
-210
-211
-212
-213
-214
-
-54
-
-Nuovo testo giusta il n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
-(RU 1987 628).
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-Nuovo testo giusta il n. 11 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
-DATEC, in vigore dal 1° gen. 2000, in vigore dal 1° gen. 2000 (RU 2000 243).
-Nuovo testo giusta il n. 11 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
-Nuovo testo giusta il n. 11 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
-1° gen. 2008 (RU 2007 6657).
-RS 192.12
-
-O sull’ammissione alla circolazione
-
-741.51
-
 4 È vietato l’impiego separato delle sigle «CD» o «AT». La sigla «CC» separata è
 
 ammessa al massimo su un unico veicolo di ciascun caposede onorario di sede consolare cui il Consiglio federale abbia attribuito l’exequatur. Sulla licenza di circolazione del veicolo deve esserci la menzione «Sigla CC autorizzata».
@@ -3942,9 +3967,31 @@ revocate per oltre un anno; per il resto, l’attribuzione avviene conformemente
 
 perdita delle targhe deve essere comunicata senza indugio dal detentore
 all’autorità, la quale gli rilascia targhe con un altro numero; essa può pubblicare il
-numero delle targhe perse nel sistema di ricerca informatizzato di polizia
-(RIPOL).215
 
+219
+220
+221
+222
+223
+
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Nuovo testo giusta il n. 11 dell’all. dell’O del 6 dic. 1999 sull’organizzazione del
+DATEC, in vigore dal 1° gen. 2000, in vigore dal 1° gen. 2000 (RU 2000 243).
+Nuovo testo giusta il n. 11 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
+Nuovo testo giusta il n. 11 dell’all. dell’O del 7 dic. 2007 sullo Stato ospite, in vigore dal
+1° gen. 2008 (RU 2007 6657).
+RS 192.12
+
+55
+
+741.51
+
+Circolazione stradale
+
+numero delle targhe perse nel sistema di ricerca informatizzato di polizia
+(RIPOL).224
 3 I fabbricanti non hanno la facoltà di rilasciare targhe direttamente ai detentori.
 4 Le targhe munite delle sigle «CD», «CC» e «AT» sono rilasciate d’intesa con il
 
@@ -3952,7 +3999,7 @@ Dipartimento federale degli affari esteri.
 5 Le targhe restano proprietà dell’autorità eccetto quelle destinate all’immatricola-
 
 zione provvisoria.
-Art. 87a216
+Art. 87a225
 
 Rilascio di targhe munite di rivestimento riflettente
 
@@ -3962,9 +4009,9 @@ o soltanto dietro richiesta del detentore.
 
 22
 
-Veicoli per gli esami217
+Veicoli per gli esami226
 
-Art. 88218
+Art. 88227
 
 Veicoli per gli esami
 
@@ -3974,24 +4021,7 @@ ro V.
 2 I veicoli per gli esami non devono essere provvisti di accessori speciali che facili-
 
 tano la guida.
-
-215
-
-Nuovo testo giusta il n. I 17 dell’O del 15 ott. 2008 (sistemi d’informazione di polizia
-della Confederazione), in vigore dal 5 dic. 2008 (RU 2008 4943).
-216 Introdotto dal n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987 (RU 1987 628).
-217 Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5013).
-218 Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-
-55
-
-741.51
-
-Circolazione stradale
-
-Art. 88a219
+Art. 88a228
 
 Veicoli speciali per gli esami
 
@@ -4003,15 +4033,39 @@ dà diritto a condurre soltanto veicoli corrispondenti.
 
 colo la cui velocità è limitata a 45 km/h dà diritto a condurre soltanto motoveicoli
 corrispondenti.
-3 Le restrizioni devono essere iscritte nella licenza di condurre (art. 24d).220
+3 Le restrizioni devono essere iscritte nella licenza di condurre (art. 24d).229
 
-Art. 89221
+224
+225
+226
+227
+228
+229
+
+56
+
+Nuovo testo giusta il n. I 17 dell’O del 15 ott. 2008 (sistemi d’informazione di polizia
+della Confederazione), in vigore dal 5 dic. 2008 (RU 2008 4943).
+Introdotto dal n. I dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987 (RU 1987 628).
+Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5013).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
+(RU 2004 5057).
+
+O sull’ammissione alla circolazione
+
+741.51
+
+Art. 89230
 
 23
 
 Ciclomotori
 
-Art. 90222
+Art. 90231
 
 Ammissione
 
@@ -4032,7 +4086,7 @@ b.
 
 il veicolo presentato è conforme al tipo riconosciuto;
 
-c.223 è stata fornita la prova che il ciclomotore costruito all’estero è stato oggetto
+c.232 è stata fornita la prova che il ciclomotore costruito all’estero è stato oggetto
 dell’imposizione doganale o ne è esonerato.
 2 La licenza di circolazione è rilasciata sulla base di un esame per gruppi di ciclomo-
 
@@ -4040,34 +4094,10 @@ tori effettuato presso il fabbricante o l’importatore ai sensi dell’articolo
 base di un esame singolo ai sensi dell’articolo 93. La sua validità è illimitata.
 3 In caso di esami per gruppi, l’autorità d’immatricolazione del Cantone dove si
 
-trova l’azienda è competente a rilasciare la licenza di circolazione. ...224
+trova l’azienda è competente a rilasciare la licenza di circolazione. ...233
 4 Il conducente di ciclomotori deve sempre portar seco la licenza di circolazione.
 
-219
-220
-221
-222
-223
-224
-
-56
-
-Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005
-(RU 2004 5057).
-Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5013).
-Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4941).
-Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Per. abrogato dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1387).
-
-O sull’ammissione alla circolazione
-
 Art. 92
-
-741.51
 
 Esami per gruppi
 
@@ -4078,12 +4108,32 @@ il numero del certificato di tipo come pure il marchio di omologazione del motor
 2 L’imposizione
 
 doganale di ciclomotori costruiti all’estero deve essere provata
-mediante il bollo ufficiale della dogana apposto sugli elenchi.225
+mediante il bollo ufficiale della dogana apposto sugli elenchi.234
 
 3 I Cantoni consegnano ai costruttori o gli importatori il numero di licenze di circo-
 
 lazione corrispondente a quello dei ciclomotori indicati sugli elenchi. I costruttori o
-gli importatori devono iscrivere nella licenza di circolazione226 i dati tecnici relativi
+
+230
+231
+
+Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5013).
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4941).
+232 Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+233 Per. abrogato dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1387).
+234 Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+
+57
+
+741.51
+
+Circolazione stradale
+
+gli importatori devono iscrivere nella licenza di circolazione235 i dati tecnici relativi
 a ogni ciclomotore e confermare che esso è conforme al tipo approvato.
 4 I Cantoni tengono dei registri relativi alle licenze di circolazione rilasciate ai
 
@@ -4102,35 +4152,18 @@ Esame singolo
 
 circolazione ufficiale prima di essere ammessi alla circolazione. L’imposizione
 doganale deve essere provata mediante piombo doganale intatto, l’esenzione
-dall’imposizione mediante autorizzazione delle dogane.227
+dall’imposizione mediante autorizzazione delle dogane.236
 2 I ciclomotori usati le cui licenze di circolazione e la cui targa sono state revocate
 
 dall’autorità o la cui licenza di circolazione è andata persa devono essere esaminati
 singolarmente da un esperto della circolazione prima della loro riammissione. Il
 controllo dell’imposizione doganale non è effettuato se il veicolo presenta chiare
 tracce d’uso o se il detentore può provare che il veicolo è stato acquistato in Svizzera
-o nel Principato del Liechtenstein.228
+o nel Principato del Liechtenstein.237
 3 Qualora un motore ausiliario venga montato in un secondo tempo su un veloci-
 
 pede, l’autorità cantonale rilascia la licenza di circolazione se ha costatato, mediante
 esame, che il veicolo è conforme alle esigenze stabilite per i ciclomotori.
-
-225
-
-Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-226 RU 1978 20
-227 Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-228 Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-
-57
-
-741.51
-
-Circolazione stradale
-
 4 Nei casi previsti ai capoversi 1 a 3, l’autorità di immatricolazione apporta tutte le
 iscrizioni necessarie nella licenza di circolazione e attesta che il veicolo è conforme
 al tipo approvato o alle prescrizioni.
@@ -4140,7 +4173,23 @@ licenza di circolazione e della targa se viene fornita la prova che il ciclomoto
 assicurato. Alle stesse condizioni, il Cantone può autorizzare un fornitore, dispensato dall’obbligo di presentare i veicoli, a effettuare corse di prova con ciclomotori
 non provvisti della licenza di circolazione e della targa o a far eseguire tali corse da
 eventuali compratori.
-Art. 94229
+
+235
+236
+
+RU 1978 20
+Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+237 Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+
+58
+
+O sull’ammissione alla circolazione
+
+Art. 94238
+
+741.51
 
 Targa
 
@@ -4148,7 +4197,7 @@ Targa
 
 luogo di stanza, qualora il detentore presenti la licenza di circolazione prevista
 dall’articolo 92 capoverso 3 della presente ordinanza e l’attestato di assicurazione
-richiesto dall’articolo 35 capoverso 2 OAV230.
+richiesto dall’articolo 35 capoverso 2 OAV239.
 2 Se i ciclomotori sono esaminati singolarmente, il Cantone del luogo di stanza
 
 rilascia la targa e la licenza di circolazione, se il detentore presenta l’attestato di
@@ -4170,19 +4219,7 @@ dabile ricoperte di una materia riflettente gialla. Nel terzo superiore a sinist
 in nero e in rilievo.
 7 L’USTRA stabilisce la forma e le dimensioni delle lettere e delle cifre.
 
-229
-
-Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4941).
-230 RS 741.31
-
-58
-
-O sull’ammissione alla circolazione
-
-Art. 95231
-
-741.51
+Art. 95240
 
 Controlli
 
@@ -4198,6 +4235,21 @@ assicurazione.
 3 Se il ciclomotore passa a un altro detentore, questi deve annunciarlo all’autorità
 
 entro 14 giorni. L’autorità iscrive il nuovo detentore nella licenza di circolazione.
+
+238
+
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4941).
+239 RS 741.31
+240 Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4941).
+
+59
+
+741.51
+
+Circolazione stradale
+
 4 Se un ciclomotore è sostituito con un altro e non vi è cambiamento di targa (art. 94
 
 cpv. 5), il detentore deve comunicarlo entro 14 giorni all’autorità. L’autorità iscrive
@@ -4214,8 +4266,8 @@ Ciclomotori della Confederazione e dei Cantoni
 1 Per l’immatricolazione dei ciclomotori della Confederazione, sono applicabili le
 
 norme speciali seguenti:
-a.232 le targhe sono rilasciate dai servizi competenti secondo l’ordinanza del
-23 febbraio 2005233 concernente i veicoli della Confederazione e i loro conducenti (OVCC). La loro durata di validità è illimitata; devono figurare da
+a.241 le targhe sono rilasciate dai servizi competenti secondo l’ordinanza del
+23 febbraio 2005242 concernente i veicoli della Confederazione e i loro conducenti (OVCC). La loro durata di validità è illimitata; devono figurare da
 sinistra a destra, nel terzo superiore, una croce federale e le lettere di cui
 all’OVCC;
 b.
@@ -4230,22 +4282,7 @@ il servizio che le rilascia.
 2 I ciclomotori dei Cantoni, per i quali non è stata stipulata l’assicurazione sulla
 
 responsabilità civile (art. 73 cpv. 2 LCStr), vengono muniti di targhe cantonali ordinarie portanti il numero di una serie speciale fissata dal Cantone.
-
-231
-
-Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4941).
-232 Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4941).
-233 RS 514.31
-
-59
-
-741.51
-
-Circolazione stradale
-
-Art. 97234
+Art. 97243
 
 Rimorchi trainati da ciclomotori
 
@@ -4258,21 +4295,37 @@ una targa o un contrassegno di assicurazione.
 Esami dei veicoli
 ...
 
-Art. 98 a 104235
+Art. 98 a 104244
+
+241
+
+Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4941).
+242 RS 514.31
+243 Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4941).
+244 Abrogati dall’art. 46 dell’O del 19 giu. 1995 concernente l’approvazione del tipo di
+veicoli stradali, con effetto dal 1° ott. 1995 (RU 1995 3997).
+
+60
+
+O sull’ammissione alla circolazione
 
 242
+
+741.51
 
 Esame singolo
 
 Art. 105
 1 Sono considerati esami singoli gli esami che precedono la prima immatricolazione
 
-come pure gli esami successivi.236
-2 e 3 237
-4 Fatti salvi gli articoli 29–31 OETV238, gli esami singoli fatti da un’autorità
+come pure gli esami successivi.245
+2 e 3 246
+4 Fatti salvi gli articoli 29–31 OETV247, gli esami singoli fatti da un’autorità
 d’immatricolazione sono riconosciuti dagli altri. Sono parimenti riconosciuti reciprocamente i controlli dei veicoli effettuati dai fornitori (art. 32 OETV) se questi
 comprovano che sono autorizzati a procedere essi stessi all’esame dal Cantone di
-stanza.239
+stanza.248
 
 25
 251
@@ -4288,35 +4341,10 @@ Motivi della revoca
 
 a.
 
-234
-235
-236
-237
-238
-239
-
-60
-
 le condizioni fissate dalla LCStr o dalle prescrizioni di esecuzione relative al
 rilascio della licenza non sono più adempiute;
 
-Nuovo testo giusta il n. I dell’O del 12 ott. 2011, in vigore dal 1° gen. 2012
-(RU 2011 4941).
-Abrogati dall’art. 46 dell’O del 19 giu. 1995 concernente l’approvazione del tipo di
-veicoli stradali, con effetto dal 1° ott. 1995 (RU 1995 3997).
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-Abrogati dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche
-per i veicoli stradali, con effetto dal 1° ott. 1995 (RU 1995 4425).
-RS 741.41
-Nuovo testo del per giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1387).
-
-O sull’ammissione alla circolazione
-
 b.
-
-741.51
 
 senza motivi sufficienti, il detentore non ottempera all’invito di presentare il
 suo veicolo all’esame.
@@ -4332,17 +4360,40 @@ b.
 
 vi è stato abuso della licenza o delle targhe;
 
-c.240 non sono state pagate le imposte o le tasse dovute per i veicoli del medesimo
+c.249 non sono state pagate le imposte o le tasse dovute per i veicoli del medesimo
 detentore;
-d.241 la tassa o le prestazioni di garanzie eventualmente dovute per il veicolo se-
+d.250 la tassa o le prestazioni di garanzie eventualmente dovute per il veicolo secondo la legge del 19 dicembre 1997251 sul traffico pesante non sono state
+pagate e il detentore è stato invano diffidato oppure il veicolo non è equi245
+246
+247
+248
+249
+250
+251
 
-condo la legge del 19 dicembre 1997242 sul traffico pesante non sono state
-pagate e il detentore è stato invano diffidato oppure il veicolo non è equipaggiato con l’apparecchio di rilevazione prescritto per la riscossione della
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Abrogati dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche
+per i veicoli stradali, con effetto dal 1° ott. 1995 (RU 1995 4425).
+RS 741.41
+Nuovo testo del per giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1387).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+Introdotta dal n. II dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 769).
+RS 641.81
+
+61
+
+741.51
+
+Circolazione stradale
+
+paggiato con l’apparecchio di rilevazione prescritto per la riscossione della
 tassa.
-
 3 La revoca della licenza di circolazione comporta sempre il ritiro delle targhe. Nel
 
-caso di targhe trasferibili, esse possono essere lasciate al detentore per uno dei veicoli. Il sequestro di veicoli è regolato dall’articolo 221 capoversi 3 e 4 OETV243.244
+caso di targhe trasferibili, esse possono essere lasciate al detentore per uno dei veicoli. Il sequestro di veicoli è regolato dall’articolo 221 capoversi 3 e 4 OETV252.253
 Art. 107
 
 Durata e esecuzione
@@ -4372,26 +4423,6 @@ e dei rimedi giuridici.
 
 per ragioni di sicurezza della circolazione o per mancanza dell’assicurazione.
 
-240
-241
-242
-243
-244
-
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-Introdotta dal n. II dell’O del 7 mar. 2008, in vigore dal 1° apr. 2008 (RU 2008 769).
-RS 641.81
-RS 741.41
-Nuovo testo della frase giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le
-esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-
-61
-
-741.51
-
-Circolazione stradale
-
 252
 
 Veicoli senza licenza
@@ -4403,11 +4434,29 @@ Uso vietato
 Se al momento di un esame o di un controllo si costata che dei veicoli, per i quali
 non è necessaria una licenza di circolazione ai sensi dell’articolo 72, non sono in
 perfetto stato di sicurezza o non sono conformi alle prescrizioni, l’autorità può vietarne l’uso finché non siano state eliminate le deficienze. Il sequestro di veicoli è
-regolato dall’articolo 221 capoversi 3 e 4 OETV245.246
-Art. 110247
+regolato dall’articolo 221 capoversi 3 e 4 OETV254.255
+Art. 110256
+
+252
+253
+
+RS 741.41
+Nuovo testo della frase giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le
+esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+254 RS 741.41
+255 Nuovo testo della frase giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le
+esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+256 Abrogato dal n. II 64 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
+
+62
+
+O sull’ammissione alla circolazione
+
+741.51
 
 253
-Art. 111 a 113248
+Art. 111 a 113257
 
 26
 
@@ -4423,7 +4472,7 @@ zera se sono ammessi a circolare nel Paese d’immatricolazione e se sono provvi
 a.
 
 di una licenza nazionale di circolazione valevole o di un certificato internazionale per automobili valevole previsti nella Convenzione internazionale
-del 24 aprile 1926249 per la circolazione degli autoveicoli; e
+del 24 aprile 1926258 per la circolazione degli autoveicoli; e
 
 b.
 
@@ -4432,34 +4481,9 @@ di targhe valevoli, menzionate nel documento di cui alla lettera a.
 2 I ciclomotori, le motoleggere, i motoveicoli con una cilindrata massima di 125 cm3,
 
 i veicoli a motore agricoli, i veicoli a motore di lavoro e i rimorchi che provengono
-dall’estero e per i quali il Paese di provenienza non esige né targhe né licenza di circolazione possono circolare in Svizzera senza targhe.250 Al posto della licenza di circolazione è richiesto un documento contenente le informazioni essenziali in merito
+dall’estero e per i quali il Paese di provenienza non esige né targhe né licenza di circolazione possono circolare in Svizzera senza targhe.259 Al posto della licenza di circolazione è richiesto un documento contenente le informazioni essenziali in merito
 al veicolo e al detentore.
-
-245
-246
-247
-248
-249
-250
-
-62
-
-RS 741.41
-Nuovo testo della frase giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le
-esigenze tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-Abrogato dal n. II 64 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
-giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
-Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2183).
-RS 0.741.11. Vedi anche la Conv. dell’8 nov. 1968 sulla circolazione stradale
-(RS 0.741.10) e l’Acc. europeo del 1° mag. 1971 (RS 0.741.101).
-Nuovo testo giusta il n. I dell’O del 13 nov. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2536).
-
-O sull’ammissione alla circolazione
-
-741.51
-
-3 La targa posteriore basta per i veicoli a motore provenienti da Stati che non rilasciano targhe anteriori.251
+3 La targa posteriore basta per i veicoli a motore provenienti da Stati che non rilasciano targhe anteriori.260
 4 I veicoli stranieri devono essere muniti del segno distintivo dello Stato d’immatri-
 
 colazione.
@@ -4484,7 +4508,24 @@ il detentore che ha il suo domicilio legale in Svizzera risiede durante meno
 di 12 mesi consecutivi all’estero e fa uso del suo veicolo in Svizzera durante
 più di un mese;
 
-d.252 servono a trasportare, contro rimunerazione, persone o merci tra due località
+257
+258
+
+Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2183).
+RS 0.741.11. Vedi anche la Conv. dell’8 nov. 1968 sulla circolazione stradale
+(RS 0.741.10) e l’Acc. europeo del 1° mag. 1971 (RS 0.741.101).
+259 Nuovo testo giusta il n. I dell’O del 13 nov. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2536).
+260 Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+
+63
+
+741.51
+
+Circolazione stradale
+
+d.261 servono a trasportare, contro rimunerazione, persone o merci tra due località
 svizzere (trasporti interni);
 e.
 
@@ -4494,10 +4535,10 @@ se non adempiono le condizioni fissate dall’articolo 114 capoversi 1 e 2.
 
 autorità doganali possono autorizzare l’uso del veicolo in Svizzera durante un periodo massimo di 30 giorni consecutivi; scaduto questo termine, il veicolo deve essere
 immatricolato in Svizzera.
-3 ...253
+3 ...262
 4 I ciclomotori stranieri devono essere immatricolati come motoveicoli o motoleg-
 
-gere fintantoché non siano conformi in tutte le parti a un tipo di ciclomotore riconosciuto in Svizzera.254
+gere fintantoché non siano conformi in tutte le parti a un tipo di ciclomotore riconosciuto in Svizzera.263
 5 Prima di venir immatricolati in Svizzera, i veicoli stranieri devono essere sottoposti
 
 ad un esame ufficiale.
@@ -4506,29 +4547,7 @@ ad un esame ufficiale.
 licenze e le targhe straniere. L’autorità cantonale annulla le licenze e distrugge o
 oblitera le targhe. Essa restituisce le licenze all’autorità d’immatricolazione annunciandole che il veicolo è stato immatricolato in Svizzera e che le targhe sono state
 distrutte o obliterate. Il detentore può esigere la restituzione delle targhe obliterate o
-la conferma scritta che sono state distrutte.255
-251
-252
-253
-254
-255
-
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-Nuovo testo giusta l’art. 59 n. 3 dell’O del 6 mar. 2000 sul traffico pesante, in vigore dal
-1° gen. 2001 (RU 2000 1170).
-Abrogato dal n. I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 726).
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-
-63
-
-741.51
-
-Circolazione stradale
-
+la conferma scritta che sono state distrutte.264
 7 Il capoverso 6 non si applica quando veicoli esteri sono ammessi soltanto tempora-
 
 neamente con una licenza e targhe svizzere o se è necessaria una doppia immatricolazione poiché:
@@ -4542,7 +4561,7 @@ il veicolo estero è utilizzato anche per trasporti all’interno della Svizzera
 
 c.
 
-il luogo di stanza del veicolo si trova alternativamente e per una durata grossomodo equivalente in Svizzera e all’estero.256
+il luogo di stanza del veicolo si trova alternativamente e per una durata grossomodo equivalente in Svizzera e all’estero.265
 
 Art. 116
 
@@ -4551,14 +4570,39 @@ Provvedimenti amministrativi
 1 Il divieto di far uso della licenza di circolazione e delle targhe o il sequestro del
 
 veicolo sono ammessi se si tratta di veicoli stranieri che non offrono manifestamente
-tutte le garanzie di sicurezza e costituiscono un pericolo per il traffico.257
+tutte le garanzie di sicurezza e costituiscono un pericolo per il traffico.266
+
+261
+262
+263
+264
+265
+266
+
+64
+
+Nuovo testo giusta l’art. 59 n. 3 dell’O del 6 mar. 2000 sul traffico pesante, in vigore dal
+1° gen. 2001 (RU 2000 1170).
+Abrogato dal n. I dell’O del 7 mar. 1994, con effetto dal 1° apr. 1994 (RU 1994 726).
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 93).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183).
+
+O sull’ammissione alla circolazione
+
+741.51
+
 2 Il divieto di far uso della licenza di circolazione straniera e delle targhe straniere è
 
 pure ammesso se la licenza o le targhe sono adoperate abusivamente. È riservato
-l’articolo 60 numero 4 secondo periodo OAV258.259
+l’articolo 60 numero 4 secondo periodo OAV267.268
 3 La procedura è retta dall’articolo 108 della presente ordinanza e dall’articolo 221
 
-capoversi 3 e 4 OETV260.261
+capoversi 3 e 4 OETV269.270
 4 Le misure ordinate ai sensi del capoverso 1 devono essere annullate se il veicolo
 
 contestato offre nuovamente tutte le garanzie di sicurezza; altrimenti, è applicabile
@@ -4574,44 +4618,21 @@ Imposizione
 I veicoli stranieri sono tassati dal Cantone di stanza a partire dal giorno in cui sono
 provvisti di una licenza di circolazione svizzera e di targhe svizzere oppure avrebbero dovuto esserne provvisti ai sensi di quest’ordinanza.
 
-256
-257
-258
-259
-260
-261
-
-64
-
-Introdotto dal n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 93).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183).
-RS 741.31
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183).
-RS 741.41
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183).
-
-O sull’ammissione alla circolazione
-
 3
 31
 311
-
-741.51
 
 Notificazione, statistica, controlli della circolazione
 Notificazioni
 ...
 
-Art. 118262
+Art. 118271
 
 312
 
 Notificazione del rilascio di nuove licenze
 
-Art. 119263
+Art. 119272
 Art. 120
 
 Cambiamento del luogo di stanza
@@ -4619,21 +4640,45 @@ Cambiamento del luogo di stanza
 1 Se un veicolo o un rimorchio è immatricolato in un altro Cantone, l’autorità di
 
 immatricolazione invia la licenza di circolazione annullata e le targhe all’autorità del
-precedente Cantone di stanza che le ha rilasciate.264
+precedente Cantone di stanza che le ha rilasciate.273
+267
+268
+269
+270
+271
+272
+273
+
+RS 741.31
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183).
+RS 741.41
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183).
+Abrogato dall’art. 22 dell’O del 18 ott. 2000 sul registro ADMAS, con effetto dal
+1° gen. 2001 (RU 2000 2800).
+Abrogato dal n. I dell’O del 3 lug. 2002, con effetto dal 1° apr. 2003 (RU 2002 3259).
+Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 93).
+
+65
+
+741.51
+
+Circolazione stradale
+
 2 Il Cantone di stanza precedente deve trasmettere, su domanda, al nuovo Cantone di
 
 stanza il rapporto di perizia per il veicolo e per l’eventuale odocronografo o una
 copia autenticata.
-Art. 121265
-
-Art. 122266
+Art. 121274
+Art. 122275
 
 Controllo da parte della Direzione generale delle dogane
 
 1 La Direzione generale delle dogane fissa con i Cantoni le norme da applicare per il
 
 controllo posticipato dell’imposizione doganale e dell’avvenuta tassazione secondo
-la LIAut267, nonché per la tenuta dei controlli in generale. Essa è autorizzata ad
+la LIAut276, nonché per la tenuta dei controlli in generale. Essa è autorizzata ad
 effettuare le rispettive verifiche.
 2 In caso di immatricolazione provvisoria di veicoli per i quali non vi è stata un’im-
 
@@ -4642,33 +4687,11 @@ veicoli i documenti relativi all’esenzione, richiesti dalla Direzione generale
 dogane. D’intesa con il Controllo federale dei veicoli la Direzione generale delle
 dogane può prevedere un sistema elettronico di trasmissione delle informazioni.
 
-262
-263
-264
-265
-266
-267
-
-Abrogato dall’art. 22 dell’O del 18 ott. 2000 sul registro ADMAS, con effetto dal
-1° gen. 2001 (RU 2000 2800).
-Abrogato dal n. I dell’O del 3 lug. 2002, con effetto dal 1° apr. 2003 (RU 2002 3259).
-Nuovo testo giusta il n. I dell’O del 29 nov. 2006, in vigore dal 1° feb. 2007 (RU 2007 93).
-Abrogato dal n. I dell’O del 3 set. 2003, con effetto dal 1° ott. 2003 (RU 2003 3373).
-Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-RS 641.51
-
-65
-
-741.51
-
-Circolazione stradale
-
 313
 
 Notificazione di infrazioni e di altri fatti
 
-Art. 123268
+Art. 123277
 
 Notificazione alle autorità competenti in materia di circolazione
 stradale
@@ -4682,17 +4705,42 @@ le denunce per infrazioni alle norme della circolazione stradale;
 
 b.
 
-su richiesta, nei singoli casi, le condanne per infrazioni alle norme della circolazione stradale.269
+su richiesta, nei singoli casi, le condanne per infrazioni alle norme della circolazione stradale.278
 
 2 L’autorità competente in materia di circolazione stradale distrugge le notificazioni
 
 concernenti denunce e condanne giusta il capoverso 1 se è accertato che queste non
-danno luogo ad alcuna misura.270
+danno luogo ad alcuna misura.279
 3 Se un’autorità penale viene a conoscenza di fatti che possono comportare un rifiuto
 
 o una revoca della licenza, come ad esempio casi di malattia gravi o di tossicomania,
-lo comunica all’autorità competente in materia di circolazione stradale.271
-Art. 124272
+lo comunica all’autorità competente in materia di circolazione stradale.280
+
+274
+275
+276
+277
+278
+279
+
+66
+
+Abrogato dal n. I dell’O del 3 set. 2003, con effetto dal 1° ott. 2003 (RU 2003 3373).
+Nuovo testo giusta il n. 35 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+RS 641.51
+Nuovo testo giusta il n. I dell’O del 13 nov. 1991, in vigore dal 1° gen. 1992
+(RU 1991 2536).
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183).
+Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005
+(RU 2004 2853).
+
+O sull’ammissione alla circolazione
+
+741.51
+
+Art. 124281
 
 314
 
@@ -4713,33 +4761,9 @@ permessi, accertare fatti o giudicare nell’ambito di una procedura penale o am
 
 sono desumere da registri o da controlli, concernenti la propria persona o il proprio
 veicolo.
-4 Le disposizioni del codice penale svizzero273 e dell’ordinanza del 21 dicembre
+4 Le disposizioni del codice penale svizzero282 e dell’ordinanza del 21 dicembre
 
-1973274 sul casellario giudiziale sono applicabili quando si tratta di fornire informa268
-269
-270
-271
-272
-273
-
-66
-
-Nuovo testo giusta il n. I dell’O del 13 nov. 1991, in vigore dal 1° gen. 1992
-(RU 1991 2536).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183).
-Nuovo testo giusta il n. I dell’O del 28 apr. 2004, in vigore dal 1° gen. 2005
-(RU 2004 2853).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183).
-Abrogato dal n. I dell’O del 13 nov. 1991, con effetto dal 1° gen. 1992 (RU 1991 2536).
-RS 311.0
-
-O sull’ammissione alla circolazione
-
-741.51
-
-zioni tolte dai registri delle pene tenuti dalle autorità competenti in materia di circolazione stradale o dai casellari giudiziali.
+1973283 sul casellario giudiziale sono applicabili quando si tratta di fornire informazioni tolte dai registri delle pene tenuti dalle autorità competenti in materia di circolazione stradale o dai casellari giudiziali.
 Art. 126
 
 Informazioni concernenti immatricolazioni di veicoli
@@ -4758,7 +4782,27 @@ di una procedura.
 4 Il Controllo federale dei veicoli comunica, su richiesta, all’Ufficio nazionale di
 
 assicurazione (art. 74 cpv. 1 LCStr.), in vista del chiarimento di incidenti con partecipazione svizzera all’estero, quale assicuratore era obbligato in quale giorno, per
-una determinata targa o veicolo, al risarcimento.275
+una determinata targa o veicolo, al risarcimento.284
+
+280
+281
+282
+283
+284
+
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183).
+Abrogato dal n. I dell’O del 13 nov. 1991, con effetto dal 1° gen. 1992 (RU 1991 2536).
+RS 311.0
+[RU 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565. RU 1999 3509 art. 33].
+Vedi ora l’O del 29 set. 2006 sul casellario giudiziale informatizzato (RS 331).
+Introdotto dal n. II 1 dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
+
+67
+
+741.51
+
+Circolazione stradale
 
 32
 
@@ -4771,7 +4815,7 @@ Statistica dei veicoli
 1 La statistica dei veicoli è tenuta dall’Ufficio federale di statistica.
 2 La statistica dei veicoli comprende:
 
-a.276 l’effettivo dei veicoli a motore in circolazione il 30 settembre;
+a.285 l’effettivo dei veicoli a motore in circolazione il 30 settembre;
 b.
 
 il numero mensile dei veicoli a motore, secondo la lettera a, immatricolati
@@ -4795,30 +4839,34 @@ ogni mese.
 zione per la statistica dei veicoli a motore, giusta il capoverso 2 lettere a e b, è messa
 a disposizione dal Controllo federale dei veicoli, mentre la documentazione per la
 statistica dei rimorchi nonché dei ciclomotori e velocipedi (cpv. 2 lett. c e d), dai
-
-274
-
-[RU 1974 57, 1983 34, 1991 2514, 1996 3111, 1998 1565. RU 1999 3509 art. 33].
-Vedi ora l’O del 29 set. 2006 sul casellario giudiziale informatizzato (RS 331).
-275 Introdotto dal n. II 1 dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996 (RU 1995 5465).
-276 Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
-tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-
-67
-
-741.51
-
-Circolazione stradale
-
 Cantoni e per la statistica dell’importazione (cpv. 2 lett. e), dalla Direzione generale
-delle dogane.277
+delle dogane.286
 4 I moduli necessari per i rilevamenti statistici sono forniti dall’Ufficio federale di
 
 statistica. Su domanda di quell’ufficio l’USTRA può disciplinare diversamente la
 procedura di notificazione.
-Art. 128278
-Art. 129279
-Art. 130 a 142c280
+Art. 128287
+Art. 129288
+Art. 130 a 142c289
+
+285
+286
+287
+288
+289
+
+68
+
+Nuovo testo giusta il n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
+tecniche per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+Nuovo testo giusta il n. II 1 dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
+(RU 1995 5465).
+Abrogato dal n. I dell’O del 14 apr. 2010, con effetto dal 1° gen. 2011 (RU 2010 1651).
+Abrogato dall’art. 22 dell’O del 18 ott. 2000 sul registro ADMAS, con effetto dal
+1° gen. 2001 (RU 2000 2800).
+Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2183).
+
+O sull’ammissione alla circolazione
 
 4
 
@@ -4828,49 +4876,23 @@ Art. 143
 
 Conducenti di veicoli a motore; targhe
 
+741.51
+
 1. Chi conduce, prima di aver raggiunto l’età minima richiesta, un veicolo a motore,
 per il quale non è necessaria la licenza di condurre, è punito con una multa.
 2. Chi conduce, nonostante il divieto di farne uso, un veicolo a motore, per il quale
-non è necessaria la licenza di condurre, è punito con la multa281.
+non è necessaria la licenza di condurre, è punito con la multa290.
 3. Chi, come titolare di una licenza per allievo conducente, di una licenza di condurre, di una licenza di circolazione o di un permesso non annuncia entro il termine i
 fatti che rendono necessaria una modifica o la sostituzione di questi documenti o, in
 caso di cambiamento di domicilio, non annuncia tempestivamente il nuovo indirizzo
-all’autorità competente del nuovo domicilio svizzero,282 chi non restituisce entro il
+all’autorità competente del nuovo domicilio svizzero,291 chi non restituisce entro il
 termine all’autorità il duplicato di una licenza dopo averne ritrovato l’originale,
 è punito con la multa fino a cento franchi.
 4. Chi appone una sigla «CD» o «AT» separata al suo veicolo o fa uso di una sigla
 «CC» separata, senza esserne autorizzato, è punito con la multa fino a cento franchi.
 5. I fabbricanti di targhe che consegnano targhe direttamente a detentori di veicoli
-sono puniti con la multa283.
-
-277
-278
-279
-280
-281
-282
-283
-
-68
-
-Nuovo testo giusta il n. II 1 dell’O del 22 nov. 1995, in vigore dal 1° gen. 1996
-(RU 1995 5465).
-Abrogato dal n. I dell’O del 14 apr. 2010, con effetto dal 1° gen. 2011 (RU 2010 1651).
-Abrogato dall’art. 22 dell’O del 18 ott. 2000 sul registro ADMAS, con effetto dal
-1° gen. 2001 (RU 2000 2800).
-Abrogati dal n. I dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008 (RU 2007 2183).
-Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183). Di detta mod. é tenuto conto in tutto il presente testo.
-
-O sull’ammissione alla circolazione
-
-Art. 144284
-
-741.51
+sono puniti con la multa292.
+Art. 144293
 
 Notifica dell’interruzione del tirocinio
 
@@ -4883,18 +4905,40 @@ Art. 145
 
 Conducenti di ciclomotori
 
-1. e 2. 285
+1. e 2. 294
 3. Chi conduce un ciclomotore senza la licenza di circolazione o la targa necessarie,
 chi permette a terzi di usare un ciclomotore senza targhe o senza licenza di circolazione,
 chi fa uso di un ciclomotore provvisto illegalmente di una licenza di circolazione,
 è punito con la multa.
+290
+291
+292
+293
+294
+
+Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+Nuova espr. giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
+(RU 2004 5057).
+Abrogati dal n. I dell’O del 3 lug. 2002, con effetto dal 1° apr. 2003 (RU 2002 3259).
+
+69
+
+741.51
+
+Circolazione stradale
+
 4. Chi conduce un ciclomotore per il quale non è stata stipulata l’assicurazione prescritta sulla responsabilità civile,
 chi lascia usare ad altri un ciclomotore per il quale non è stata stipulata l’assicurazione prescritta sulla responsabilità civile,
-è punito con la multa.286
+è punito con la multa.295
 5. Il detentore di un ciclomotore che non annuncia entro il termine il cambiamento
 di detentore e la sostituzione del veicolo,
 il titolare di una licenza di condurre per ciclomotori che non notifica tempestivamente una circostanza che esige la modificazione o la sostituzione di questo documento,
-è punito con la multa.287
+è punito con la multa.296
 Art. 146
 
 Insegnamento delle norme della circolazione
@@ -4908,34 +4952,37 @@ Conducenti provenienti dall’estero
 1. Chi conduce con una licenza di condurre straniera, o fa uso di un veicolo provvisto di licenza di circolazione straniera e targhe straniere, sebbene avesse dovuto
 procurarsi licenze e targhe svizzere,
 chi conduce un ciclomotore, una motoleggera, un motoveicolo fino a 125 cm3 di
-284
-
-Nuovo testo giusta il n. I dell’O del 27 ott. 2004, in vigore dal 1° feb. 2005
-(RU 2004 5057).
-285 Abrogati dal n. I dell’O del 3 lug. 2002, con effetto dal 1° apr. 2003 (RU 2002 3259).
-286 Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1387).
-287 Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1387).
-
-69
-
-741.51
-
-Circolazione stradale
-
 cilindrata o un rimorchio in provenienza dall’estero, senza licenza di circolazione e
 senza targhe, sebbene avesse dovuto procurarsi licenze e targhe svizzere,
 chi conduce un veicolo straniero non provvisto del segno distintivo del paese d’immatricolazione,
-è punito con la multa.288
-2. ...289.
-Art. 148290
+è punito con la multa.297
+2. ...298.
+Art. 148299
 Art. 149
 
 Noleggiatori di veicoli a motore
 
 Chiunque cede a nolo a titolo professionale veicoli a motore a persone che li conducono loro stesse e non tiene l’elenco obbligatorio dei locatari o nega agli organi di
 controllo la possibilità di prenderne visione è punito con la multa.
+
+295
+296
+297
+298
+299
+
+70
+
+Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1387).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1387).
+Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
+(RU 1994 726).
+Abrogato dal n. II dell’O del 7 apr. 1982, con effetto dal 1° giu. 1982 (RU 1982 535).
+Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5013).
+
+O sull’ammissione alla circolazione
 
 5
 
@@ -4945,60 +4992,31 @@ Art. 150
 
 Esecuzione
 
+741.51
+
 1 Le autorità cantonali hanno libertà di scegliere la forma da dare ai moduli contenuti
 
-negli allegati 2 a 4.291
+negli allegati 2 a 4.300
 2 L’USTRA emana direttive riguardo alle esigenze concernenti forma, contenuto,
 
-aspetto, materiale e stampa per:292
+aspetto, materiale e stampa per:301
 a.
 
 licenze per allievo conducente;
 
-b.293 licenze di condurre;
+b.302 licenze di condurre;
 c.
 
 licenze di circolazione, incluse licenze di circolazione per ciclomotori;
 
-d.294 abilitazioni a maestro conducente;
-
-288
-289
-290
-291
-292
-293
-294
-295
-
-70
-
+d.303 abilitazioni a maestro conducente;
 e.
 
 permessi per formare apprendisti conducenti di autocarri;
 
 f.
 
-permessi speciali.295
-
-Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
-(RU 1994 726).
-Abrogato dal n. II dell’O del 7 apr. 1982, con effetto dal 1° giu. 1982 (RU 1982 535).
-Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5013).
-Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
-(RU 2007 2183).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5013).
-Nuovo testo giusta il n. 3 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
-(RU 1998 2352).
-
-O sull’ammissione alla circolazione
-
-741.51
+permessi speciali.304
 
 3 Le iscrizioni nelle licenze e nei permessi possono essere fatte solo da autorità o da
 persone autorizzate per iscritto. Le iscrizioni successive che hanno per effetto di giustificare, modificare o sopprimere diritti o obblighi, non fondate su una decisione
@@ -5006,8 +5024,16 @@ firmata e notificata separatamente al titolare, devono essere munite del bollo d
 4 Un duplicato della licenza di circolazione che l’autorità può contrassegnare come
 
 tale può essere rilasciato soltanto se la perdita dell’originale è stata confermata per
-scritto. Il titolare deve restituire il duplicato all’autorità entro 14 giorni dopo il ritrovamento dell’originale.296
-5 L’USTRA può:297
+scritto. Il titolare deve restituire il duplicato all’autorità entro 14 giorni dopo il ritrovamento dell’originale.305
+5 L’USTRA può:306
+
+300
+301
+302
+303
+304
+305
+306
 
 a.
 
@@ -5018,17 +5044,38 @@ b.
 
 pubblicare per i medici di fiducia istruzioni sull’esecuzione degli esami medici destinate all’uso ufficiale;
 
-c.298 fissare un metodo uniforme per le visite secondo gli articoli 9 capoverso 1,
+Nuovo testo giusta il n. I dell’O del 28 mar. 2007, in vigore dal 1° gen. 2008
+(RU 2007 2183).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5013).
+Nuovo testo giusta il n. 3 dell’all. 1 dell’O del 2 set. 1998, in vigore dal 1° ott. 1998
+(RU 1998 2352).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+
+71
+
+741.51
+
+Circolazione stradale
+
+c.307 fissare un metodo uniforme per le visite secondo gli articoli 9 capoverso 1,
 11a e 27;
 d.
 
 fissare le esigenze che i conducenti di veicoli a motore devono soddisfare in
 materia di psicologia del traffico;
 
-e.299 modificare i termini fissati per il riconoscimento delle targhe e delle licenze
+e.308 modificare i termini fissati per il riconoscimento delle targhe e delle licenze
 straniere nonché rinunciare alla corsa di controllo giusta l’articolo 44 capoverso 1 e all’esame teorico giusta l’articolo 44 capoverso 2 nei confronti di
 conducenti di Stati che, in materia di formazione ed esame, pongono esigenze analoghe a quelle che vigono in Svizzera;
-f.300 ...
+f.309 ...
 6 L’USTRA può emanare istruzioni per l’esecuzione della presente ordinanza e, in
 
 casi particolari, permettere deroghe a certe disposizioni. Esso prende decisioni
@@ -5037,34 +5084,9 @@ d’ordine generale, di regola, dopo aver consultato i Cantoni e specialisti del
 
 verso 3 i corsi di perfezionamento durante i quali ai partecipanti sono insegnate la
 necessaria comprensione di base della dinamica di condotta per la guida nella circolazione e la padronanza del veicolo. L’USTRA emana direttive sull’esecuzione di
-questi corsi.301
-296
-297
-298
-299
-300
-301
-
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
-(RU 1994 726).
-Abrogata dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5013).
-Introdotto dal n. 3 dell’all. 1 dell’O del 2 set. 1998 (RU 1998 2352). Nuovo testo giusta
-il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
-
-71
-
-741.51
-
-Circolazione stradale
-
+questi corsi.310
 8 In casi motivati, e in deroga alle disposizioni dell’articolo 115 capoverso 1 lettera d, l’Amministrazione federale delle dogane può autorizzare trasporti interni con
-veicoli esteri, sempre che sia garantita la riscossione della tassa dovuta.302
+veicoli esteri, sempre che sia garantita la riscossione della tassa dovuta.311
 
 Art. 151
 
@@ -5075,16 +5097,40 @@ Disposizioni transitorie
 possono già essere rilasciate a partire dall’entrata in vigore della presente ordinanza;
 a partire dal 1° luglio 1977, il loro rilascio è obbligatorio. Le licenze rilasciate secondo le vecchie prescrizioni danno diritto a condurre veicoli come finora; esse dovranno essere sostituite con licenze conformi all’allegato 10 quando l’autorità lo
 ordina ai detentori; i Cantoni vigileranno a che tutte le licenze rilasciate secondo il
-diritto anteriore siano sostituite entro il 31 dicembre 1995.303 Rilasciando nuove
+diritto anteriore siano sostituite entro il 31 dicembre 1995.312 Rilasciando nuove
 licenze ai vecchi conducenti, si devono osservare le norme seguenti:
 a.
 
+307
+308
+309
+310
+311
+312
+
+72
+
 i titolari di una licenza per allievo conducente, rilasciata secondo le vecchie
 prescrizioni, sostengono l’esame di conducente secondo le norme in vigore
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+Nuovo testo giusta il n. I dell’O del 7 mar. 1994, in vigore dal 1° apr. 1994
+(RU 1994 726).
+Abrogata dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5013).
+Introdotto dal n. 3 dell’all. 1 dell’O del 2 set. 1998 (RU 1998 2352). Nuovo testo giusta
+il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
+Introdotto dall’art. 59 n. 3 dell’O del 6 mar. 2000 sul traffico pesante, in vigore dal
+1° gen. 2001 (RU 2000 1170).
+Nuovo testo del per. 2 giusta il n. III cpv. 3 dell’O del 15 apr. 1987, in vigore dal
+1° mag. 1987 (RU 1987 628).
+
+O sull’ammissione alla circolazione
+
+741.51
+
 fino ad ora; ai candidati che hanno superato l’esame è rilasciata una licenza
 di condurre conforme all’allegato 10 per le corrispondenti nuove categorie di
 veicoli;
-
 b.
 
 le vecchie licenze di condurre devono essere sostituite con nuove licenze che
@@ -5115,20 +5161,6 @@ non sono titolari di una licenza di condurre di una categoria qualsiasi devono e
 in possesso della licenza di condurre per ciclomotori. Coloro che compiono i 14 anni
 avanti il 1° luglio 1977 e che non posseggono una licenza di condurre di una categoria qualsiasi devono procurarsi, entro il 1° gennaio 1980, la licenza di condurre per
 ciclomotori che fino a quella data sarà loro rilasciata senza esame. Trascorso detto
-
-302
-
-Introdotto dall’art. 59 n. 3 dell’O del 6 mar. 2000 sul traffico pesante, in vigore dal
-1° gen. 2001 (RU 2000 1170).
-303 Nuovo testo del per. 2 giusta il n. III cpv. 3 dell’O del 15 apr. 1987, in vigore dal
-1° mag. 1987 (RU 1987 628).
-
-72
-
-O sull’ammissione alla circolazione
-
-741.51
-
 termine, la licenza di condurre per ciclomotori è rilasciata conformemente alle
 disposizioni della presente ordinanza.
 3 Restano valevoli i permessi rilasciati secondo l’attuale diritto a maestri conducenti
@@ -5143,15 +5175,28 @@ targhe munite di un segno speciale entro il termine di tre anni a partire dall�
 vigore della presente ordinanza.
 5 Le targhe di formati anteriori devono essere sostituite quando l’autorità competente
 
-lo ordini ai detentori.304
+lo ordini ai detentori.313
 6 I ciclomotori importati o costruiti in Svizzera dopo il 1° gennaio 1978 devono
 
-essere muniti di una licenza di circolazione e di targhe conformi alla presente ordinanza.305 I ciclomotori importati prima di tale data sono ammessi secondo le norme
+essere muniti di una licenza di circolazione e di targhe conformi alla presente ordinanza.314 I ciclomotori importati prima di tale data sono ammessi secondo le norme
+313
+
+Nuovo testo giusta il n. III cpv. 3 dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
+(RU 1987 628).
+314 Nuovo testo giusta il n. I dell’O del 17 ott. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1753).
+
+73
+
+741.51
+
+Circolazione stradale
+
 del diritto precedente (etichetta, contrassegno trasferibile dell’assicurazione) fino al
 31 dicembre 1983, a condizione che il detentore presenti la licenza rilasciata secondo il precedente diritto o il ciclomotore munito dell’etichetta; a partire dal 1° gennaio 1984, anche questi ciclomotori saranno immatricolati sulla base un esame successivo conforme alla presente ordinanza. I Cantoni possono applicare la presente
 ordinanza già avanti il 1° gennaio 1984 ai ciclomotori ammessi secondo il precedente diritto e contestati in occasione di esami. Se un ciclomotore è stato ammesso
 secondo le norme del diritto precedente in virtù di un certificato di controllo,
-quest’ultimo dev’essere sempre portato seco.306
+quest’ultimo dev’essere sempre portato seco.315
 7 Se ragioni impellenti lo esigono, il DATEC può prorogare i termini fissati dalle
 
 presenti disposizioni transitorie e se necessario emanare norme transitorie per altri
@@ -5159,7 +5204,7 @@ casi.
 8 Se norme in vigore fino ad ora rimangono applicabili in virtù delle disposizioni
 
 transitorie, restano applicabili anche i provvedimenti e le pene in vigore sinora.
-Art. 151a307
+Art. 151a316
 
 Disposizioni transitorie relative alla modificazione
 del 19 giugno 1995
@@ -5168,24 +5213,6 @@ del 19 giugno 1995
 
 beneficiano dei diritti introdotti dalla presente modificazione dell’ordinanza, anche
 senza iscrizione nella licenza.
-
-304
-
-Nuovo testo giusta il n. III cpv. 3 dell’O del 15 apr. 1987, in vigore dal 1° mag. 1987
-(RU 1987 628).
-305 Nuovo testo giusta il n. I dell’O del 17 ott. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1753).
-306 Ultimo per. introdotto dal n. I dell’O del 17 ott. 1979, in vigore dal 1° gen. 1980
-(RU 1979 1753).
-307 Introdotto dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche
-per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
-
-73
-
-741.51
-
-Circolazione stradale
-
 2 I conducenti titolari soltanto della licenza di condurre F possono chiedere all’auto-
 
 rità d’inserirvi un’iscrizione che li autorizzi a condurre veicoli la cui velocità massima non superi i 45 km/h.
@@ -5193,7 +5220,7 @@ rità d’inserirvi un’iscrizione che li autorizzi a condurre veicoli la cui v
 
 immatricolati prima del 1° ottobre 1995 che, giusta il nuovo diritto, sono qualificati
 come quadricicli leggeri a motore, quadricicli a motore o tricicli a motore.
-Art. 151b308
+Art. 151b317
 
 Disposizioni transitorie alla modifica dell’11 aprile 2001
 
@@ -5206,7 +5233,22 @@ La limitazione decade nel traffico interno anche senza cancellazione.
 dall’entrata in vigore dell’articolo 82 capoverso 2 modificato da targhe della serie
 ordinaria. Su richiesta, il detentore può chiedere la cancellazione dell’iscrizione
 «veicolo da noleggio».
-Art. 151c309
+
+315
+
+Ultimo per. introdotto dal n. I dell’O del 17 ott. 1979, in vigore dal 1° gen. 1980
+(RU 1979 1753).
+316 Introdotto dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze tecniche
+per i veicoli stradali, in vigore dal 1° ott. 1995 (RU 1995 4425).
+317 Introdotto dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
+
+74
+
+O sull’ammissione alla circolazione
+
+Art. 151c318
+
+741.51
 
 Disposizioni transitorie relative alla modifica del 15 giugno 2001
 
@@ -5218,8 +5260,8 @@ torpedoni, nella stessa misura che in passato.
 
 stabilita in un esame pratico di guida con un veicolo per l’esame della categoria D
 (all. 12 n. V). A questo esame è ammesso chi ha condotto un siffatto veicolo durante
-un anno nel traffico regionale di linea oppure dimostra di aver concluso la formazione minima secondo l’allegato 10 numero 2.310
-Art. 151d311
+un anno nel traffico regionale di linea oppure dimostra di aver concluso la formazione minima secondo l’allegato 10 numero 2.319
+Art. 151d320
 
 Disposizioni transitorie alla modifica del 3 luglio 2002
 
@@ -5241,22 +5283,6 @@ condurre secondo il diritto anteriore.
 
 durre secondo il diritto anteriore è decisa la revoca dell’autorizzazione a condurre
 veicoli a motore di una categoria o sottocategoria secondo il nuovo diritto, senza che
-308
-309
-310
-
-Introdotto dal n. I dell’O dell’11 apr. 2001, in vigore dal 1° giu. 2001 (RU 2001 1387).
-Introdotto dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1821).
-Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
-(RU 2002 3259).
-311 Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
-
-74
-
-O sull’ammissione alla circolazione
-
-741.51
-
 in pari tempo sia stata vietata la guida di veicoli a motore di categorie speciali,
 l’autorizzazione a condurre veicoli a motore della categoria speciale F rimane valida
 soltanto per i veicoli a motore menzionati nell’articolo 3 capoverso 3.
@@ -5278,12 +5304,24 @@ b.
 eseguire corse di scuola di guida con motoveicoli della categoria A con una
 potenza del motore di oltre 25 kW o un rapporto tra potenza del motore e peso a vuoto superiore a 0,16 kW/kg se hanno già compiuto 25 anni d’età.
 
-6
+318
+319
 
-I veicoli adatti all’esame delle categorie C, D e CE, che adempiono i requisiti
+Introdotto dal n. I dell’O del 15 giu. 2001, in vigore dal 1° ago. 2001 (RU 2001 1821).
+Nuovo testo giusta il n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003
+(RU 2002 3259).
+320 Introdotto dal n. I dell’O del 3 lug. 2002, in vigore dal 1° apr. 2003 (RU 2002 3259).
+
+75
+
+741.51
+
+Circolazione stradale
+
+6 I veicoli adatti all’esame delle categorie C, D e CE, che adempiono i requisiti
+
 secondo il diritto anteriore, devono adempiere i nuovi requisiti entro il 1° gennaio
 2006.
-
 7 La vecchia categoria A1 autorizza, dopo il rilascio della nuova licenza di condurre,
 
 a condurre motoveicoli della nuova categoria A con una potenza del motore non
@@ -5298,39 +5336,43 @@ a condurre veicoli a motore delle nuove sottocategorie C1 e C1E e autoveicoli ad
 
 a condurre veicoli a motore delle nuove sottocategorie C1, C1E, D1 e D1E nonché
 al trasporto professionale di persone secondo l’articolo 25. L’autorizzazione rilasciata anteriormente per la guida di veicoli fino a un peso totale di 3500 kg e con più di
-16 posti a sedere oltre a quello del conducente è iscritta a titolo di indicazione supplementare nella licenza di condurre ed è valida soltanto per il traffico interno.312
+16 posti a sedere oltre a quello del conducente è iscritta a titolo di indicazione supplementare nella licenza di condurre ed è valida soltanto per il traffico interno.321
 10 La vecchia categoria D2 autorizza, dopo il rilascio della nuova licenza di condurre, a condurre veicoli a motore delle nuove sottocategorie D1 e D1E, limitata alla
 guida di furgoncini fino a 3500 kg per il trasporto non professionale di persone. La
 limitazione ai furgoncini fino a 3500 kg non si applica ai titolari di una licenza di
 condurre della vecchia categoria C1. La limitazione viene tolta con l’ottenimento
 della nuova categoria C1. L’obbligo della visita di controllo secondo l’articolo 27
-312
-
-Per. introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
-(RU 2003 3719).
-
-75
-
-741.51
-
-Circolazione stradale
-
 capoverso 1 lettera a numero 1 vige soltanto per titolari di una licenza di condurre
 della sottocategoria D1 non limitata. L’autorizzazione rilasciata anteriormente per la
 guida di veicoli fino a un peso totale di 3500 kg e con più di 16 posti a sedere oltre a
 quello del conducente è iscritta a titolo di indicazione supplementare nella licenza di
-condurre ed è valida soltanto per il traffico interno.313
+condurre ed è valida soltanto per il traffico interno.322
 11 La vecchia categoria F autorizza, dopo il rilascio di una nuova licenza di condurre, a condurre veicoli a motore della nuova categoria speciale F nonché della
 nuova sottocategoria A1, limitata a motoveicoli con una velocità massima di
 45 km/h.
 12 L’obbligo della visita di controllo secondo l’articolo 27 capoverso 1 lettera b non
 si applica alle persone già titolari di una licenza di condurre per ciclomotori.
-13 ...314
+13 ...323
+
+321
+
+Per. introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
+(RU 2003 3719).
+322 Per. introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
+(RU 2003 3719).
+323 Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° nov. 2003 (RU 2003 3719).
+
+76
+
+O sull’ammissione alla circolazione
+
+741.51
+
 14 La vecchia categoria C senza l’autorizzazione di trainare rimorchi della categoria
 E con veicoli a motore della categoria C (vecchia rubrica 09), autorizza, dopo il rilascio della nuova licenza di condurre, a condurre le nuove categorie BE e DE nonché
 le nuove sottocategorie C1E e D1E, qualora sia stata rilasciata una licenza di condurre per il corrispondente veicolo trattore.
 
-Art. 151e315
+Art. 151e324
 
 Disposizioni transitorie relative alla modifica del
 26 settembre 2003
@@ -5343,7 +5385,7 @@ categoria I prima del 1° aprile 2003 possono formare candidati alla licenza di 
 categoria IV prima del 1° aprile 2003 possono dispensare la formazione pratica di
 base ai sensi dell’articolo 19 dopo aver seguito il corso di perfezionamento prescritto
 dall’USTRA.
-Art. 151f316
+Art. 151f325
 
 Disposizioni transitorie della modifica del 27 ottobre 2004
 
@@ -5355,29 +5397,14 @@ del 1° dicembre 2005 e che sono nate prima del 1° dicembre 1987.
 
 che intendono organizzare corsi di formazione complementare, se fino a quel momento sono state attive nella formazione o nel perfezionamento di conducenti di
 veicoli a motore e rendono attendibile che adempiono le condizioni di cui all’articolo 27e. L’autorizzazione provvisoria è valida sino all’ammissione ordinaria in
-
-313
-
-Per. introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003
-(RU 2003 3719).
-314 Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° nov. 2003 (RU 2003 3719).
-315 Introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
-316 Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
-
-76
-
-O sull’ammissione alla circolazione
-
-741.51
-
 qualità di organizzatore dei corsi, ma al massimo per due anni. A partire dal
 1° dicembre 2007 non possono più essere rilasciate autorizzazioni provvisorie.
-Art. 151g317
+Art. 151g326
 
 Disposizioni transitorie relative alla modifica del 23 febbraio 2005
 
 I maestri conducenti della Confederazione devono annunciarsi all’autorità di immatricolazione del loro Cantone di domicilio entro e non oltre il 30 giugno 2005 presentando la licenza per maestro conducente della Confederazione.
-Art. 151h318
+Art. 151h327
 
 Disposizioni transitorie della modifica del 28 marzo 2007
 
@@ -5385,6 +5412,23 @@ Disposizioni transitorie della modifica del 28 marzo 2007
 
 manda per ottenere una licenza per allievo conducente per i veicoli della categoria
 speciale F prima del 1° gennaio 2008 o che a questa data sono titolari della licenza
+324
+325
+326
+
+Introdotto dal n. I dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
+Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
+Introdotto dal n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
+Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
+327 Introdotto dal n. I dell’O del 28 mar. 2007 (RU 2007 2183). Nuovo testo giusta il n. I
+dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5013).
+
+77
+
+741.51
+
+Circolazione stradale
+
 di condurre per i veicoli della categoria speciale F, in deroga all’articolo 6 capoverso 1 lettera b numero 2 possono condurre tutti i veicoli della categoria speciale F
 già prima di aver compiuto 18 anni.
 2 In caso di rilascio della licenza di condurre per veicoli della categoria speciale F a
@@ -5392,7 +5436,7 @@ già prima di aver compiuto 18 anni.
 persone che hanno ottenuto la licenza per allievo conducente ai sensi del capoverso
 1, le autorità incaricate del rilascio delle licenze confermano per iscritto che il titolare è autorizzato a guidare tutti i veicoli della categoria speciale F anche prima del
 compimento dei 18 anni.
-Art. 151i319
+Art. 151i328
 
 Disposizioni transitorie della modifica del 30 novembre 2012
 
@@ -5402,88 +5446,93 @@ Art. 152
 
 Modifica del diritto vigente
 
-...320
+...329
 Art. 153
 
 Abrogazione di disposizioni attuali
 
 Tutte le disposizioni contrarie alla presente ordinanza sono abrogate alla data della
 sua entrata in vigore, in particolare:
+
+328
+329
+330
+331
+332
+333
+334
+335
+
+78
+
 a.
 
-317
-318
-319
-320
-321
-
-Decreto del Consiglio federale del 10 maggio 1957321 concernente la circolazione internazionale degli autoveicoli;
-
-Introdotto dal n. II 4 dell’all. all’O del 23 feb. 2005 concernente i veicoli della
-Confederazione e i loro conducenti, in vigore dal 1° mar. 2005 (RU 2005 1167).
-Introdotto dal n. I dell’O del 28 mar. 2007 (RU 2007 2183). Nuovo testo giusta il n. I
-dell’O del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5013).
-Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
-Le mod. possono essere consultate alla RU 1976 2423.
-[RU 1957 432]
-
-77
-
-741.51
-
-Circolazione stradale
+Decreto del Consiglio federale del 10 maggio 1957330 concernente la circolazione internazionale degli autoveicoli;
 
 b.
 
-Decreto del Consiglio federale del 21 ottobre 1960322 concernente i controlli
+Decreto del Consiglio federale del 21 ottobre 1960331 concernente i controlli
 della circolazione stradale;
 
 c.
 
-Decreto del Consiglio federale del 3 dicembre 1965323 concernente i requisiti ai quali devono soddisfare i veicoli adoperati per le scuole di guida e per
+Decreto del Consiglio federale del 3 dicembre 1965332 concernente i requisiti ai quali devono soddisfare i veicoli adoperati per le scuole di guida e per
 gli esami di guida;
 
 d.
 
-Decreto del Consiglio federale del 28 gennaio 1966324 concernente i veicoli
+Decreto del Consiglio federale del 28 gennaio 1966333 concernente i veicoli
 a motore e i conducenti provenienti dall’estero;
 
 e.
 
-Decreto del Consiglio federale del 10 gennaio 1967325 concernente le licenze
+Decreto del Consiglio federale del 10 gennaio 1967334 concernente le licenze
 per allievo conducente per gli apprendisti conducenti di autocarri;
 
 f.
 
-Decreto del Consiglio federale del 10 novembre 1967326 concernente la forma delle licenze per i veicoli a motore e per i loro conducenti;
+Decreto del Consiglio federale del 10 novembre 1967335 concernente la forma delle licenze per i veicoli a motore e per i loro conducenti;
+
+Introdotto dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7149).
+Le mod. possono essere consultate alla RU 1976 2423.
+[RU 1957 432]
+[RU 1960 1233, 1971 1200]
+[RU 1965 1037]
+[RU 1966 353]
+[RU 1967 45, 1973 949 n. II]
+[RU 1967 1713]
+
+O sull’ammissione alla circolazione
+
+741.51
 
 g.
 
-Decreto del Consiglio federale del 14 febbraio 1968327 concernente
+Decreto del Consiglio federale del 14 febbraio 1968336 concernente
 l’accertamento dell’ebrietà degli utenti della strada;
 
 h.
 
-Decreto del Consiglio federale del 22 gennaio 1969328 concernente le targhe
+Decreto del Consiglio federale del 22 gennaio 1969337 concernente le targhe
 per i veicoli a motore dei beneficiari di privilegi o immunità diplomatiche o
 consolari;
 
 i.
 
-Decreto del Consiglio federale del 2 luglio 1969329 concernente i maestri
+Decreto del Consiglio federale del 2 luglio 1969338 concernente i maestri
 conducenti e le scuole di guida;
 
 k.
 
-Decreto del Consiglio federale del 27 agosto 1969330 concernente le disposizioni amministrative per l’esecuzione della legge federale sulla circolazione
+Decreto del Consiglio federale del 27 agosto 1969339 concernente le disposizioni amministrative per l’esecuzione della legge federale sulla circolazione
 stradale;
 
 l.
 
-Decreto del Consiglio federale del 28 aprile 1971331 concernente i requisiti
+Decreto del Consiglio federale del 28 aprile 1971340 concernente i requisiti
 medici minimi per i conducenti di veicoli e l’esame medico;
 
-m. Articolo 20 dell’ordinanza del 6 luglio 1951332 sulle filovie.
+m. Articolo 20 dell’ordinanza del 6 luglio 1951341 sulle filovie.
 Art. 154
 
 Entrata in vigore
@@ -5493,36 +5542,7 @@ Entrata in vigore
 conducente avanti il 1° marzo 1977.
 2 La presente ordinanza entra in vigore il 1° gennaio 1977.
 
-322
-323
-324
-325
-326
-327
-328
-329
-330
-
-[RU 1960 1233, 1971 1200]
-[RU 1965 1037]
-[RU 1966 353]
-[RU 1967 45, 1973 949 n. II]
-[RU 1967 1713]
-[RU 1968 263]
-[RU 1969 170, 1971 1284]
-[RU 1969 475, 1971 1360]
-[RU 1969 811 1138, 1971 479 art. 10 cpv. 2 716, 1972 535, 670 art. 7 cpv. 2,
-1973 2155 n. II, 1974 57 art. 25]
-331 [RU 1971 479]
-332 RS 744.211
-
-78
-
-O sull’ammissione alla circolazione
-
-741.51
-
-Disposizioni finali della modifica del 15 aprile 1987333
+Disposizioni finali della modifica del 15 aprile 1987342
 1 I Cantoni mettono a disposizione le targhe munite di un rivestimento riflettente al
 
 più tardi a partire dal 1° gennaio 1988.
@@ -5530,11 +5550,37 @@ più tardi a partire dal 1° gennaio 1988.
 
 essere rilasciate conformemente alle prescrizioni attuali.
 
-Disposizioni finali della modifica del 13 febbraio 1991334
+Disposizioni finali della modifica del 13 febbraio 1991343
 1 Le persone che hanno l’età minima richiesta e presentano innanzi il 1° gennaio
 
 1993 una domanda di licenza per allievo conducente delle categorie A, A1, A2, B, C,
 C1 o D2 non sono tenute a seguire il corso di teoria della circolazione conformemente all’articolo 17a o la formazione pratica di base conformemente all’articolo 17b.
+
+336
+337
+338
+339
+340
+341
+342
+343
+
+[RU 1968 263]
+[RU 1969 170, 1971 1284]
+[RU 1969 475, 1971 1360]
+[RU 1969 811 1138, 1971 479 art. 10 cpv. 2 716, 1972 535, 670 art. 7 cpv. 2,
+1973 2155 n. II, 1974 57 art. 25]
+[RU 1971 479]
+RS 744.211
+RU 1987 628
+RU 1991 982
+
+79
+
+741.51
+
+Circolazione stradale
+
 2 Fatta salva la cifra 3, le licenze per maestro conducente rilasciate innanzi il 1° gen-
 
 naio 1992 autorizzano i titolari a impartire lezioni di guida come finora se, nell’ambito del loro perfezionamento professionale, hanno seguito entro il 31 dicembre
@@ -5558,32 +5604,18 @@ del diritto previgente possono essere utilizzati sino al 31 dicembre 1995; tutta
 peso effettivo della combinazione di veicoli utilizzata per l’esame di guida della
 categoria C + E non deve essere inferiore a 15 t.
 
-Disposizioni finali della modifica del 13 novembre 1991335
+Disposizioni finali della modifica del 13 novembre 1991344
 1 Sono
 
 iscritte nel registro dei provvedimenti amministrativi (ADMAS) presso
 l’USTRA le ammonizioni pronunciate a contare dal 1° gennaio 1993. Le autorità
 giudiziarie nelle procedure per reati perpetrati in materia di circolazione stradale e le
 autorità amministrative federali e cantonali competenti per rilasciare e revocare le
-
-333
-334
-335
-
-RU 1987 628
-RU 1991 982
-RU 1991 2536
-
-79
-
-741.51
-
-Circolazione stradale
-
 licenze di circolazione possono, nei singoli casi, chiedere all’autorità competente in
 materia di circolazione stradale del domicilio attuale o precedente del conducente di
 comunicare loro le ammonizioni antecedentemente pronunciate, per consentire la
 valutazione dei precedenti di un conducente.
+
 2 Le iscrizioni fatte secondo il diritto vigente nei registri cantonali in merito a con-
 
 danne per reati in materia di circolazione stradale devono essere radiate entro il
@@ -5591,21 +5623,30 @@ danne per reati in materia di circolazione stradale devono essere radiate entro 
 autorità giudiziarie simili iscrizioni e le autorità competenti in materia di circolazione stradale non possono tenerne conto se sono intercorsi più di cinque anni tra
 l’infrazione attuale e quella precedente.
 
-Disposizione finale della modifica del 7 marzo 1994336
-I Cantoni possono utilizzare ancora per due anni i formulari per permessi speciali
-allestiti conformemente al diritto vigente.
+Disposizione finale della modifica del 7 marzo 1994345
 
-336
+344
+345
 
 80
 
+RU 1991 2536
 RU 1994 726
-
-741.51
 
 O sull’ammissione alla circolazione
 
-Allegato 1337
+741.51
+
+I Cantoni possono utilizzare ancora per due anni i formulari per permessi speciali
+allestiti conformemente al diritto vigente.
+
+81
+
+741.51
+
+Circolazione stradale
+
+Allegato 1346
 (art. 7, 27 e 65)
 
 Esigenze mediche
@@ -5613,9 +5654,9 @@ Esigenze mediche
 1 Statura
 2 Sistema nervoso
 
-337
+346
 
-81
+82
 
 1° gruppo
 
@@ -5671,13 +5712,13 @@ dal n. II cpv. 2 del 28 set. 2007, in vigore dal 1° gen. 2008 (RU 2007 5013).
 
 741.51
 
-Circolazione stradale
+O sull’ammissione alla circolazione
 
 3 Vista
 
 4 Udito
 
-82
+83
 
 1° gruppo
 
@@ -5762,7 +5803,7 @@ non possono guidare veicoli.
 
 741.51
 
-O sull’ammissione alla circolazione
+Circolazione stradale
 
 1° gruppo
 
@@ -5823,7 +5864,7 @@ Assenza di turbe circolatorie grave.
 
 9 Membra
 
-83
+84
 
 Assenza di turbe gravi degli organi del
 ricambio.
@@ -5832,9 +5873,9 @@ paralisi, che non possa essere sufficientemente corretta mediante apparecchiatur
 
 741.51
 
-Circolazione stradale
+O sull’ammissione alla circolazione
 
-Allegato 2338
+Allegato 2347
 (art. 7, 11a e 65)
 
 Certificato medico
@@ -5885,24 +5926,24 @@ Statura (senza scarpe):
 
 Il candidato dà l’impressione di essere sano*/malato*
 
-338
-
-84
-
 Peso (senza indumenti):
+
+*
+
+Sottolineare quanto conviene.
+
+347
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5013).
 
+85
+
 741.51
-
-O sull’ammissione alla circolazione
-
-*
 
 2
 
-Sottolineare quanto conviene.
+Circolazione stradale
 
 Sistema nervoso
 Riflessi:
@@ -5921,13 +5962,13 @@ Acuità visiva:
 a destra
 a sinistra
 
-32
-
 non corr.
 non corr:
 
 corr.
 corr:
+
+32
 
 Senso cromatico:
 
@@ -5939,8 +5980,6 @@ Campo visivo:
 
 Anomalie o malattie degli occhi:
 
-a destra:
-
 35
 
 Visione monoculare:
@@ -5948,6 +5987,14 @@ Visione monoculare:
 4
 
 Udito
+
+a destra:
+
+a sinistra:
+
+congenita:
+dovuta ad infortunio:
+dovuta a malattia:
 
 41
 
@@ -5957,16 +6004,11 @@ Voce di conversazione:
 
 Malattie dell’orecchio interno o medio:
 
+a destra:
+
 5
 
 Gabbia toracica e colonna vertebrale
-
-a sinistra:
-
-congenita:
-dovuta ad infortunio:
-dovuta a malattia:
-a destra:
 
 a sinistra:
 
@@ -6005,12 +6047,6 @@ Tempo di ricupero:
 
 Pressione arteriosa (sistolica e diastolica):
 
-85
-
-741.51
-
-Circolazione stradale
-
 8
 
 Addome e organi del ricambio
@@ -6027,6 +6063,12 @@ di albumina e di zucchero:
 83
 
 Sistema endocrino:
+
+86
+
+741.51
+
+O sull’ammissione alla circolazione
 
 84
 
@@ -6053,21 +6095,20 @@ Luogo e data:
 
 *
 
-86
+Firma del medico:
 
 Sottolineare quanto conviene.
 
-Firma del medico:
+87
 
 741.51
 
-O sull’ammissione alla circolazione
+Circolazione stradale
 
-Allegato 3339
+Allegato 3348
 (art. 7, 11a, 27 e 65)
 
 Rapporto medico
-
 I Per l’autorità che rilascia la licenza
 Confederazione svizzera
 Legge federale del 19 dicembre 1958 sulla circolazione stradale
@@ -6138,22 +6179,22 @@ Il candidato è idoneo come
 
 esperto della circolazione:
 
-339
-
 Sì*/No*
+
+*
+
+Sottolineare quanto conviene.
+
+348
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del 28 set. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5013).
 
-87
+88
 
 741.51
 
-*
-
-Circolazione stradale
-
-Sottolineare quanto conviene.
+O sull’ammissione alla circolazione
 
 3
 
@@ -6173,17 +6214,17 @@ Luogo e data:
 
 *
 
-88
+Firma del medico:
 
 Sottolineare quanto conviene.
 
-Firma del medico:
+89
 
 741.51
 
-O sull’ammissione alla circolazione
+Circolazione stradale
 
-Allegato 4340
+Allegato 4349
 (art. 11)
 
 Domanda di licenza per allievo conducente o di licenza
@@ -6219,16 +6260,16 @@ Firma:
 Campo del modulo
 per lo scanning della firma
 
-340
+349
+
+90
 
 Nuovo testo giusta il n. II dell’O del 3 lug. 2002 (RU 2002 3259). Aggiornato dal n. II
 dell’O del 26 set. 2003, in vigore dal 1° nov. 2003 (RU 2003 3719).
 
-89
-
 741.51
 
-Circolazione stradale
+O sull’ammissione alla circolazione
 
 si candida al rilascio di una licenza per allievo conducente o una licenza di condurre
 della(e) categoria(e):
@@ -6313,8 +6354,6 @@ persone
 Dispone di una pratica di guida con veicoli delle categorie risp. sottocategorie e in caso affermativo da quanto tempo?
 B
 
-90
-
 anni
 
 mesi
@@ -6348,10 +6387,11 @@ Filobus
 anni
 
 mesi
+91
 
 741.51
 
-O sull’ammissione alla circolazione
+Circolazione stradale
 
 4
 
@@ -6385,7 +6425,7 @@ Soffrite di una delle malattie seguenti non completamente guarita:
 – malattia degli organi respiratori? .................................................................
 – malattia cardiaca o dei vasi sanguigni? ........................................................
 – malattia renale? ............................................................................................
-– malattia nervosa?..........................................................................................
+– malattia nervosa? ..........................................................................................
 – malattia degli organi dell’addome? ..............................................................
 – conseguenze di un infortunio? .....................................................................
 
@@ -6424,15 +6464,16 @@ Beneficiate di una rendita per malattia o infortunio? ..........................
 Soffrite di altre malattie o infermità che potrebbero ostacolarvi nella guida
 di un veicolo a motore? .....................................................................................
 
-91
+5.9
+
+Esame della vista (validità: 24 mesi):
+
+92
 
 741.51
 
-5.9
+O sull’ammissione alla circolazione
 
-Circolazione stradale
-
-Esame della vista (validità: 24 mesi):
 Che cosa deve essere esaminato?
 Per tutti i richiedenti: numeri da 1 a 3
 Per i candidati a una licenza di condurre delle categorie C e D e delle sottocategorie C1 e D1 o a un permesso per il trasporto professionale di persone:
@@ -6441,7 +6482,7 @@ anche i numeri 4 e 5.
 
 corretta
 
-D: ............ S: ............. D: ............ S: .............
+D: ............. S: .............. D: ............ S: .............
 2. Campo visivo orizzontale
  140°
 
@@ -6462,7 +6503,7 @@ Diplopia:
 
 no
 
-sì, in che direzione?........................
+sì, in che direzione? .......................
 
 4. Visione stereoscopica
 Vi sono limitazioni importanti?
@@ -6494,13 +6535,13 @@ Osservazioni ...................................................................
 ...........................................................................................................................
 Data: .................................................... Timbro e firma: ...................................
 
-92
+93
 
 741.51
 
-O sull’ammissione alla circolazione
-
 6
+
+Circolazione stradale
 
 Tutela
 Siete minorenni o sotto tutela?
@@ -6550,13 +6591,13 @@ valido (art. 11 cpv. 2 OAC)
 Cittadini stranieri: libretto per stranieri e licenza di condurre
 straniera
 
-93
+94
 
 741.51
 
-Circolazione stradale
+O sull’ammissione alla circolazione
 
-Allegato 4a341
+Allegato 4a350
 (art. 24b cpv. 1)
 
 Domanda di licenza di condurre di durata illimitata
@@ -6581,9 +6622,7 @@ Data di scadenza della licenza di condurre in prova:
 
 Data:
 
-341
-
-94
+350
 
 1° giorno di corso
 
@@ -6599,9 +6638,12 @@ Data:
 
 Introdotto dal n. I dell’O del 27 ott. 2004, in vigore dal 1° dic. 2005 (RU 2004 5057).
 
-O sull’ammissione alla circolazione
+95
 
 741.51
+
+Circolazione stradale
+
 Annesso
 
 Descrizione delle categorie, sottocategorie e categorie speciali
@@ -6674,11 +6716,11 @@ C1 e un rimorchio con un peso totale superiore a 750 kg, a condizione che il
 peso del convoglio sia inferiore a 12 000 kg e il peso totale del rimorchio
 non superi il peso a vuoto del veicolo trattore;
 
-95
+96
+
+O sull’ammissione alla circolazione
 
 741.51
-
-Circolazione stradale
 
 D1E
 
@@ -6701,26 +6743,26 @@ M
 
 Ciclomotori.
 
-96
-
-741.51
-
-O sull’ammissione alla circolazione
-
-Allegati 5 e 6342
-
-342
-
-Abrogati dal n. II cpv. 1 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008
-(RU 2007 5013).
-
 97
 
 741.51
 
 Circolazione stradale
 
-Allegato 7343
+Allegati 5 e 6351
+
+351
+
+98
+
+Abrogati dal n. II cpv. 1 dell’O del 28 set. 2007, con effetto dal 1° gen. 2008
+(RU 2007 5013).
+
+741.51
+
+O sull’ammissione alla circolazione
+
+Allegato 7352
 
 Gruppi di materie per gli esami di esperti della circolazione
 (Art. 66 e 67)
@@ -6750,25 +6792,25 @@ veicoli stradali.
 Modo di osservare la circolazione; ambiente (per quanto concerne la circolazione stradale); dinamica e tattica della circolazione; pericoli e conseguenze
 dell’ingerire alcool, stupefacenti e medicamenti.
 
-343
-
-98
+352
 
 Aggiornato dal n. II 10 dell’all. all’O del 19 giu. 1995 concernente le esigenze
 tecniche per i veicoli stradali (RU 1995 4425) e dal n. II cpv. 2 dell’O del 28 mar. 2007,
 in vigore dal 1° gen. 2008 (RU 2007 2183).
 
-O sull’ammissione alla circolazione
-
-12
+99
 
 741.51
 
+12
+
+Circolazione stradale
+
 Lavori pratici
 6°gruppo di materie: Tenere un esame pratico di conducente, con autoveicolo leggero, e valutazione del candidato.
-
 7°gruppo di materie: Procedere all’esame tecnico di un autoveicolo leggero
 (autofurgone o autoarticolato leggero) e compilazione dei documenti di controllo.
+
 2
 
 Esperti della circolazione incaricati degli esami di conducente
@@ -6804,11 +6846,12 @@ Nozioni di diritto amministrativo; diritti e doveri dell’esperto della circola
 Principi fondamentali sul modo di tenere una conversazione; attività
 dell’esperto della circolazione come compito speciale; rapporto tra esperto
 della circolazione e pubblico.
-99
+
+100
+
+O sull’ammissione alla circolazione
 
 741.51
-
-Circolazione stradale
 
 3°gruppo di materie: Matematica e tecnica dei veicoli
 Operazioni matematiche fondamentali; sistema delle incognite e delle unità;
@@ -6823,42 +6866,42 @@ Lavori pratici
 5°gruppo di materie: Procedere all’esame tecnico di un autoveicolo leggero
 (autofurgone o autoarticolato leggero) e compilazione dei documenti di controllo.
 
-100
-
-741.51
-
-O sull’ammissione alla circolazione
-
-Allegati 8 e 9344
-
-344
-
-Abrogati dal n. II cpv. 1 dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008
-(RU 2007 2183).
-
 101
 
 741.51
 
 Circolazione stradale
 
-Allegato 10345
+Allegati 8 e 9353
 
-345
+353
 
 102
+
+Abrogati dal n. II cpv. 1 dell’O del 28 mar. 2007, con effetto dal 1° gen. 2008
+(RU 2007 2183).
+
+741.51
+
+O sull’ammissione alla circolazione
+
+Allegato 10354
+
+354
 
 Abrogato dal n. II cpv. 1 dell’O del 15 giu. 2007, con effetto dal 1° set. 2009
 (RU 2007 3533).
 
-O sull’ammissione alla circolazione
+103
 
 741.51
-Allegato 11346
+
+Circolazione stradale
+
+Allegato 11355
 (art. 13 e 21)
 
 Verifica delle conoscenze teoriche
-
 I. Conoscenze
 I conducenti di veicoli a motore devono avere sempre le capacità e i comportamenti
 che consentano loro di:
@@ -6909,24 +6952,23 @@ particolare tempi di reazione e cambiamenti nel comportamento del conducente ind
 regole per un utilizzo dei veicoli rispettoso dell’ambiente (guida parsimoniosa ed ecologica, riduzione del rumore), in particolare:
 – utilizzare la marcia più alta possibile
 – passare tempestivamente alla marcia superiore
+– spegnere il motore non appena possibile (soprattutto davanti a passaggi
+a livello chiusi e semafori)
 
-346
+355
+
+104
 
 Introdotto dal n. II dell’O del 3 lug. 2002 (RU 2002 3259). Aggiornato dal n. II dell’O
 del 26 set. 2003 (RU 2003 3719) e dal n. II cpv. 2 dell’O del 15 giu. 2007, in vigore dal
 1° set. 2009 (RU 2007 3533).
 
-103
+O sull’ammissione alla circolazione
+
+–
 
 741.51
 
-Circolazione stradale
-
-–
-–
-
-spegnere il motore non appena possibile (soprattutto davanti a passaggi
-a livello chiusi e semafori)
 conoscenza del principio di sfruttamento della spinta.
 
 1.3
@@ -7010,12 +7052,6 @@ compreso l’impiego dell’odocronografo per trasporti per i quali esso è pres
 
 prescrizioni generali sul trasporto di merci e persone;
 
-104
-
-O sull’ammissione alla circolazione
-
-741.51
-
 2.3
 
 comportamento in caso di incidente; conoscenza delle misure da adottare in
@@ -7025,6 +7061,11 @@ quali l’evacuazione dei passeggeri e degli aiuto conducenti;
 2.4
 
 prescrizioni da adottare in caso di rimozione e sostituzione delle ruote;
+105
+
+741.51
+
+Circolazione stradale
 
 2.5
 
@@ -7079,18 +7120,20 @@ D1;
 
 norme fondamentali in materia di stivaggio.
 
-105
+106
+
+O sull’ammissione alla circolazione
 
 741.51
-
-Circolazione stradale
-
-Allegato 12347
+Allegato 12356
 (art. 22)
 
 Esame pratico di conducente
 I. Requisiti d’ammissione
 Sono ammessi all’esame pratico di conducente:
+
+356
+
 a.
 
 i richiedenti una licenza di condurre della categoria A che
@@ -7131,22 +7174,19 @@ f.
 
 i richiedenti una licenza di condurre della sottocategoria A1 che
 1. sono in possesso di una licenza per allievo conducente valida della sottocategoria A1
-
-347
-
-106
-
 Introdotto dal n. II dell’O del 3 lug. 2002 (RU 2002 3259). Aggiornato dal n. II dell’O
 del 26 set. 2003 (RU 2003 3719, 2011 1937), dal n. II 2 dell’O del 28 apr. 2004
 (RU 2004 2853), dal n. II cpv. 2 dell’O del 15 giu. 2007 (RU 2007 3533) e dal n. II dell’O
 del 29 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4697).
 
-O sull’ammissione alla circolazione
+107
+
+741.51
+
+Circolazione stradale
 
 2.
 3.
-
-741.51
 
 hanno frequentato un corso di teoria della circolazione (art. 18), e
 hanno frequentato la formazione pratica di base degli allievi motociclisti (art. 19),
@@ -7197,11 +7237,11 @@ contribuire alla sicurezza degli altri utenti, in particolare dei più deboli, m
 
 guidare in modo parsimonioso e rispettoso dell’ambiente.
 
-107
+108
+
+O sull’ammissione alla circolazione
 
 741.51
-
-Circolazione stradale
 
 III. Requisiti minimi
 La prova delle capacità e dei comportamenti di cui al numero I è fornita mediante
@@ -7287,13 +7327,12 @@ abbigliamento e casco,
 effettuare un controllo, scelto a caso, dell’interruttore d’emergenza (se
 presente), delle catene e del livello dell’olio,
 
-108
-
-O sull’ammissione alla circolazione
-
-1.3
+109
 
 741.51
+1.3
+
+Circolazione stradale
 
 padroneggiare i fattori di rischio, connessi con le differenti condizioni stradali, in particolare tenendo in considerazione le condizioni di scivolosità su
 coperture di condotte, demarcazioni stradali e rotaie tranviarie.
@@ -7334,7 +7373,8 @@ C.
 Categorie B, BE, C, CE, D e DE e sottocategorie B1, C1, C1E, D1 e D1E
 Preparazione e controllo tecnico del veicolo ai fini della sicurezza stradale:
 – regolazione del sedile nella corretta posizione di guida,
-– regolazione degli specchi retrovisori, delle cinture di sicurezza e di eventuali poggiatesta.
+– regolazione degli specchi retrovisori, delle cinture di sicurezza e di
+eventuali poggiatesta.
 
 D.
 
@@ -7363,11 +7403,11 @@ copertura, chiusura del compartimento merci e della cabina, metodi di carico, fi
 controllo del meccanismo della frizione, dei freni e dei collegamenti elettrici
 (soltanto per la categoria BE).
 
-109
+110
+
+O sull’ammissione alla circolazione
 
 741.51
-
-Circolazione stradale
 
 2
 
@@ -7453,11 +7493,11 @@ pronto soccorso, estintori ed altri dispositivi di sicurezza (soltanto per le ca
 
 lettura di una cartina stradale (facoltativo).
 
-110
-
-O sull’ammissione alla circolazione
+111
 
 741.51
+
+Circolazione stradale
 
 2
 
@@ -7492,8 +7532,8 @@ L’esame deve tener conto delle peculiarità di questa categoria speciale, in
 particolare della ridotta velocità massima:
 – preparazione prima della partenza (dispositivo d’illuminazione, specchio retrovisore, dispositivo di protezione, ecc.),
 – controlli generali: licenza di circolazione, dispositivo d’illuminazione,
-specchio retrovisore, catarifrangenti, indicatori di direzione lampeggianti, pneumatici e cerchioni, carico (tipo, baricentro, sicurezza ed equipaggiamento complementare, ad es. gru), sponde, copertura con telone (ghiaccio, neve), controllo sotto il veicolo, scarico dell’acqua
-condensata dai serbatoi dell’aria compressa,
+specchio retrovisore, catarifrangenti, indicatori di direzione lampeggianti, pneumatici e cerchioni, carico (tipo, baricentro, sicurezza ed
+equipaggiamento complementare, ad es. gru), sponde, copertura con telone (ghiaccio, neve), controllo sotto il veicolo, scarico dell’acqua condensata dai serbatoi dell’aria compressa,
 – controlli funzionali: posizionamento dello specchio retrovisore, indicatori di direzione lampeggianti, dispositivo di avvertimento, cruscotto,
 controllo dei freni (pressione di riserva, spia del sistema di freno a doppio circuito, fuga d’aria), avviamento, odocronografo,
 – tenere particolarmente conto del peso e delle dimensioni del veicolo che
@@ -7512,11 +7552,11 @@ al trasporto di persone
 Si richiede uno stile di guida regolare e fluido con una buona percezione del traffico.
 I requisiti minimi specifici per ogni categoria devono essere ampiamente superati.
 
-111
+112
+
+O sull’ammissione alla circolazione
 
 741.51
-
-Circolazione stradale
 
 IV. Durata dell’esame e distanza percorsa
 La durata dell’esame e la distanza percorsa devono essere sufficienti per consentire
@@ -7531,7 +7571,7 @@ la valutazione della capacità e dei comportamenti conformemente al presente all
 D1E, la categoria speciale F come anche per il permesso per il trasporto professionale di persone giusta l’articolo 25. La corsa d’esame per conseguire il
 certificato di capacità per il trasporto di persone o il certificato di capacità
 per il trasporto di merci giusta l’articolo 14 capoverso 3 dell’ordinanza del
-15 giugno 2007348 sull’ammissione degli autisti può essere effettuata subito
+15 giugno 2007357 sull’ammissione degli autisti può essere effettuata subito
 dopo,
 
 –
@@ -7581,15 +7621,15 @@ un autobus con lunghezza di almeno 10 m e larghezza di
 almeno 2,30 m, che raggiunge una velocità di almeno 80
 km/h;
 
-348
-
-112
+357
 
 RS 741.521
 
-O sull’ammissione alla circolazione
+113
 
 741.51
+
+Circolazione stradale
 
 Categoria BE:
 
@@ -7647,11 +7687,11 @@ ammesso di almeno 4 t e una lunghezza di almeno 5 m, che
 raggiunge una velocità di 80 km/h; può essere utilizzato
 anche un veicolo adatto all’esame della sottocategoria C1;
 
-113
+114
+
+O sull’ammissione alla circolazione
 
 741.51
-
-Circolazione stradale
 
 Sottocategoria C1E
 
@@ -7699,15 +7739,14 @@ nelle diverse zone di circolazione, ponendo in modo particolare l’accento sul 
 VII. Valutazione
 1
 
-114
-
 Per ciascuna delle situazioni di guida, deve essere valutata la padronanza
 dimostrata dall’allievo conducente nel maneggiare i vari comandi del veicolo e nell’affrontare senza impaccio e in piena sicurezza il traffico. L’esperto
 della circolazione deve sentirsi sicuro durante tutto lo svolgimento
-
-O sull’ammissione alla circolazione
+115
 
 741.51
+
+Circolazione stradale
 
 dell’esame. Errori di guida o comportamenti pericolosi che mettono a repentaglio l’incolumità del veicolo, dei passeggeri o degli altri utenti della strada,
 indipendentemente dal fatto che l’esperto della circolazione o l’accompagnatore abbia dovuto intervenire o no, determinano il fallimento della
@@ -7766,16 +7805,17 @@ velocità: rispetto del limite massimo di velocità, adattamento delle velocità
 alle condizioni di traffico e climatiche, guida ad una velocità che permetta
 l’arresto nel tratto di strada visibile e privo di ostacoli; adattamento della velocità a quella degli utenti del traffico del medesimo genere;
 
-115
+116
+
+O sull’ammissione alla circolazione
 
 741.51
-
-Circolazione stradale
 
 3.8
 
 semafori, segnaletica stradale e altre segnalazioni di condizioni particolari:
-corretto comportamento ai semafori; rispetto dei comandi impartiti dagli agenti del traffico; rispetto della segnaletica e della demarcazione stradale;
+corretto comportamento ai semafori; rispetto dei comandi impartiti dagli
+agenti del traffico; rispetto della segnaletica e della demarcazione stradale;
 
 3.9
 
@@ -7789,4 +7829,10 @@ frenata: tempestiva riduzione della velocità, frenate adeguate alle circostanze
 C, D, CE e DE); utilizzo di altri sistemi di riduzione della velocità (soltanto
 per le categorie C, D, CE e DE).
 
-116
+117
+
+741.51
+
+118
+
+Circolazione stradale
