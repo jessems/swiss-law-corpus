@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261.12"
 title: "Anschlussreglement der Bernischen Lehrerversicherungskasse (BLVK)"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/116217/fr"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/116219/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21229"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Règlement
 d'affiliation de la Caisse d'assurance du corps enseignant bernois
 (CACEB)
-Conformément à l'article 5 de la loi sur les publications officielles, le pré-sent acte législatif est publié dans
+Conformément à l'article 5 de la loi sur les publications officielles, le présent acte législatif est publié dans
 le Recueil officiel des lois bernoises sous la forme d'un renvoi.
 Il peut être obtenu à l'adresse suivante:
 Caisse d'assurance du corps enseignant bernois (CACEB)
