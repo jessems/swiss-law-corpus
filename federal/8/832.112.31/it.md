@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20150101-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,12 +17,12 @@ delle cure medico-sanitarie
 832.112.31
 
 (Ordinanza sulle prestazioni, OPre)1
-del 29 settembre 1995 (Stato 1° gennaio 2015)
+del 29 settembre 1995 (Stato 1° giugno 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 33, 36 capoverso 1, 54 capoversi 2–4, 59a, 62, 65 capoverso 3,
-71 capoverso 4, 75, 77 capoverso 4 e 105 capoverso 1bis dell’ordinanza del
-27 giugno 19952 sull’assicurazione malattie (OAMal),3
+65b capoverso 3, 65f capoverso 5, 65g capoverso 3, 70a, 75, 77 capoverso 4 e 104a
+dell’ordinanza del 27 giugno 19952 sull’assicurazione malattie (OAMal),3
 ordina:
 
 Titolo 1: Prestazioni
@@ -51,8 +51,8 @@ Nuovo testo giusta il n. I dell’O del DFI del 7 ott. 2002, in vigore dal 1° g
 2
 RS 832.102
 3
-Nuovo testo giusta il n. I dell’O del DFI del 26 giu. 2008, in vigore dal 1° ago. 2008
-(RU 2008 3553).
+Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
 4
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3088).
@@ -2358,93 +2358,94 @@ Art. 31147
 
 Procedura di ammissione
 
-1 L’UFSP
+1 Previa consultazione della Commissione federale dei medicamenti (CFM), l’UFSP
 
-sottopone le domande di ammissione nell’elenco delle specialità alla
-Commissione federale dei medicamenti (CFM).
-
-2 L’UFSP mette a disposizione della CFM, in occasione della seduta di quest’ultima,
-
-i documenti di cui all’articolo 30a. Può fornire alla CFM altri documenti pertinenti.
-3 La CFM classifica ogni medicamento in una delle categorie seguenti:
-
+decide in merito alle:
 a.
 
-assoluta innovazione medico-terapeutica;
+domande di ammissione di un medicamento nell’elenco delle specialità
+secondo l’articolo 30a;
 
 b.
 
-progresso terapeutico;
+domande di aumento del prezzo secondo l’articolo 67 capoverso 2 OAMal;
 
 c.
 
-diminuzione del costo rispetto ad altri medicamenti;
+domande e conseguenze delle comunicazioni secondo l’articolo 65f OAMal.
 
-d.
+2 Senza consultare la CFM, l’UFSP decide in merito alle:
 
-nessun progresso terapeutico e nessuna diminuzione del costo;
-
-e.
-
-inadeguato per l’assicurazione sociale malattie.
-
-4 L’UFSP può trattare le domande di ammissione senza sottoporle alla CFM qualora
-
-esse riguardino:
 a.
 
-nuove forme galeniche, grandezze d’imballaggio o dosaggi di medicamenti
-che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
+domande di ammissione di nuove forme galeniche, grandezze d’imballaggio
+o dosaggi di medicamenti che figurano già nell’elenco delle specialità,
+all’interno delle indicazioni esistenti;
 
 b.
 
-medicamenti per cui è stata presentata una domanda presso Swissmedic
-giusta l’articolo 12 della legge del 15 dicembre 2000148 sugli agenti terapeutici, se il preparato originale figura già nell’elenco delle specialità;
+domande di ammissione dei medicamenti per cui è stata presentata una
+domanda presso Swissmedic secondo l’articolo 12 della legge del 15 dicembre 2000148 sugli agenti terapeutici e il cui preparato originale figura già
+nell’elenco delle specialità;
 
 c.
 
-medicamenti in co-marketing il cui preparato di base figura già nell’elenco
-delle specialità.
+domande di ammissione di medicamenti in co-marketing il cui preparato di
+base figura già nell’elenco delle specialità.
 
-5 Di regola l’UFSP decide sull’ammissione definitiva nell’elenco delle specialità
+3 L’UFSP può sottoporre alla CFM per consultazione le domande di ammissione di
 
-entro 60 giorni dall’omologazione definitiva di Swissmedic, a condizione che le
-domande di ammissione siano presentate con il preavviso di Swissmedic secondo
-l’articolo 30a capoverso 1 lettera a e corredate dalla documentazione completa.
+cui al capoverso 2, qualora il parere della CFM sia di particolare interesse.
+4 La CFM trasmette all’UFSP una raccomandazione in merito alle domande su cui
 
-146
-
-Abrogata dal n. I dell’O del DFI dell’8 mag. 2013, con effetto dal 1° giu. 2013
-(RU 2013 1357).
-147 Nuovo testo giusta il n. I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013
-(RU 2013 1357).
-148 RS 812.21
-
-36
-
-O sulle prestazioni
-
+viene consultata.
 Art. 31a149
-
-832.112.31
 
 Procedura di ammissione accelerata
 
-1 Se Swissmedic ha già approvato lo svolgimento di una procedura di omologazione
+1 Se Swissmedic ha approvato lo svolgimento di una procedura di omologazione
 
-accelerata giusta l’articolo 5 dell’ordinanza del 17 ottobre 2001150 sui medicamenti,
-l’UFSP esegue una procedura di ammissione accelerata.
-2 Nella procedura di ammissione accelerata una domanda può essere presentata al più
+accelerata secondo l’articolo 5 dell’ordinanza del 17 ottobre 2001150 sui medicamenti, l’UFSP esegue una procedura di ammissione accelerata.
+2 Nella procedura di ammissione accelerata il titolare dell’omologazione può presen-
 
-tardi 20 giorni prima della seduta della CFM durante la quale verrà trattata.
-Art. 32151
+tare una domanda fino a 30 giorni prima della seduta della CFM durante la quale tale
+domanda sarà trattata.
+146
+147
+148
+149
+150
+
+36
+
+Abrogata dal n. I dell’O del DFI dell’8 mag. 2013, con effetto dal 1° giu. 2013
+(RU 2013 1357).
+Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+RS 812.21
+Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n.
+I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+RS 812.212.21
+
+O sulle prestazioni
+
+Art. 31b151
+
+832.112.31
+
+Durata della procedura di ammissione nell’elenco delle specialità
+
+Se le condizioni per l’entrata nel merito della domanda secondo l’articolo 69 capoverso 4 OAMal sono soddisfatte prima dell’omologazione definitiva da parte di
+Swissmedic, l’UFSP decide sull’ammissione nell’elenco delle specialità di norma
+entro 60 giorni dall’omologazione definitiva.
+Art. 32152
 
 Efficacia
 
 Per la valutazione dell’efficacia, l’UFSP si avvale dei documenti su cui si è fondato
-Swissmedic per procedere all’omologazione. Swissmedic può esigere ulteriori
+Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori
 documenti.
-Art. 33152
+Art. 33153
 
 Valore terapeutico
 
@@ -2454,83 +2455,515 @@ composizione è valutato dal profilo clinico-farmatologico e galenico, in rappor
 effetti secondari e al pericolo di abuso.
 2 Per la valutazione del valore terapeutico, l’UFSP si avvale dei documenti su cui si è
 
-fondato Swissmedic per procedere all’omologazione. Swissmedic può esigere ulteriori documenti.153
-Art. 34
+fondato Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori
+documenti.154
+Art. 34155
 
 Economicità
 
-1 …154
-2 Per determinare se un medicamento è economico si terrà conto:
+1 Per valutare l’economicità in base al confronto con altri medicamenti si esamina
 
-149
-150
+quanto segue:
+a.
+
+l’efficacia rispetto ad altri medicamenti con uguale indicazione o effetti analoghi;
+
+b.
+
+il costo giornaliero del medicamento o della cura rispetto a quello di medicamenti con uguale indicazione o effetti analoghi.
+
+2 Per una domanda secondo l’articolo 31 capoverso 2 lettera a l’economicità è valu-
+
+tata in base al confronto con le forme galeniche, le grandezze d’imballaggio o i
+dosaggi del medicamento che già figurano nell’elenco delle specialità.
+3 Il premio all’innovazione secondo l’articolo 65b capoverso 7 OAMal è concesso
+
+per una durata massima di 15 anni.
+
 151
 152
 153
 154
+155
 
-a.
-
-dei prezzi di fabbrica per la consegna praticati all’estero;
-
-b.
-
-dell’efficacia terapeutica rispetto ad altri medicamenti con uguale indicazione o effetti analoghi;
-
-c.
-
-del costo giornaliero o della cura rispetto a quello di medicamenti con uguale
-indicazione o effetti analoghi;
-
-d.
-
-di un premio all’innovazione per una durata massima di 15 anni se si tratta di
-un medicamento ai sensi dell’articolo 31 capoverso 2 lettere a e b; in questo
-
-Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il n.
-I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1357).
-RS 812.212.21
+Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
 Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002
 (RU 2002 3013).
 Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 3088).
-Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002
-(RU 2002 3013).
-Abrogato dal n. I dell’O del DFI del 1° lug. 2009, con effetto dal 1° ott. 2009
-(RU 2009 4251).
+Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
 
 37
+
+832.112.31
+Art. 34a156
+
+Assicurazione contro le malattie e gli infortuni
+
+Confronto con i prezzi praticati all’estero: Stati di riferimento e
+oggetto del confronto
+
+1 L’economicità è valutata in base al confronto con i prezzi praticati in Germania,
+Danimarca, Gran Bretagna, Paesi Bassi, Francia, Austria, Belgio, Finlandia e Svezia.
+Il confronto può essere eseguito anche con altri Stati con strutture economiche paragonabili nel settore farmaceutico purché siano pubblicamente accessibili il prezzo di
+fabbrica per la consegna, il prezzo di costo per le farmacie o il prezzo all’ingrosso.
+2 È preso a paragone il medicamento identico negli Stati di riferimento, indipenden-
+
+temente dalla denominazione del medicamento nello Stato di riferimento, dal titolare
+dell’omologazione nello Stato di riferimento, dal rimborso nello Stato di riferimento
+e dal fatto che il titolare svizzero dell’omologazione possa influenzare il prezzo di
+fabbrica per la consegna nello Stato di riferimento. Sono considerati medicamenti
+identici i preparati originali con la stessa sostanza attiva e la stessa forma galenica.
+3 Eventuali indicazioni differenti in Svizzera e negli Stati di riferimento non sono
+
+prese in considerazione.
+Art. 34b157
+
+Confronto con i prezzi praticati all’estero: margini dei grossisti e
+sconto dei fabbricanti
+
+1 Per il confronto con i prezzi praticati all’estero dal prezzo di costo per le farmacie o
+dal prezzo all’ingrosso sono dedotti i seguenti margini dei grossisti secondo
+l’articolo 65b capoverso 3 OAMal:
+
+a.
+
+Danimarca: 6,5 per cento del prezzo di costo per le farmacie;
+
+b.
+
+Gran Bretagna: 12,5 per cento del prezzo all’ingrosso;
+
+c.
+
+Paesi Bassi: 6,5 per cento del prezzo di costo per le farmacie;
+
+d.
+
+Finlandia: 3 per cento del prezzo di costo per le farmacie;
+
+e.
+
+Svezia: 2,7 per cento del prezzo di costo per le farmacie.
+
+2 Per il confronto con i prezzi praticati all’estero, dal prezzo di fabbrica per la conse-
+
+gna praticato in Germania sono detratti i seguenti sconti vincolanti dei fabbricanti
+secondo l’articolo 65b capoverso 4 OAMal:
+a.
+
+7 per cento sui preparati originali;
+
+b.
+
+16 per cento sui generici e sui preparati originali la cui protezione del
+brevetto è scaduta.
+
+3 Se il titolare dell’omologazione è in grado di dimostrare che il margine effettivo dei
+grossisti diverge dal margine di cui al capoverso 1 o lo sconto effettivo dei fabbricanti diverge dallo sconto di cui al capoverso 2, si detrae il margine effettivo dei
+grossisti o lo sconto effettivo dei fabbricanti.
+
+156
+
+Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+157 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+
+38
+
+O sulle prestazioni
+
+Art. 34c158
+
+832.112.31
+
+Confronto con i prezzi praticati all’estero: calcolo e comunicazione
+dei prezzi di fabbrica per la consegna negli Stati di riferimento
+
+1 Il titolare dell’omologazione deve comunicare all’UFSP i prezzi di fabbrica per la
+
+consegna praticati negli Stati di riferimento. Allega una conferma del prezzo da parte
+del titolare dell’omologazione nello Stato di riferimento, da parte di un’autorità o di
+una federazione. L’UFSP definisce in istruzioni le fonti di informazione determinanti
+nel caso in cui il prezzo di fabbrica per la consegna, il prezzo di costo per le farmacie
+o il prezzo all’ingrosso non possano essere stabiliti inequivocabilmente oppure il
+titolare dell’omologazione si rifiuti di comunicare i prezzi all’UFSP.
+2 I prezzi di fabbrica per la consegna praticati negli Stati di riferimento sono convertiti in franchi svizzeri in base a un tasso di cambio medio calcolato dall’UFSP
+sull’arco di dodici mesi.
+
+Art. 34d159
+
+Riesame delle condizioni di ammissione ogni tre anni: oggetto del
+riesame dell’economicità
+
+1 L’UFSP riesamina i prezzi di fabbrica per la consegna dei medicamenti di cui
+
+all’articolo 65d capoverso 1 OAMal una volta ogni anno civile. Riesamina contemporaneamente i medicamenti che figurano nello stesso gruppo terapeutico (gruppo
+IT) dell’elenco delle specialità.
+2 Sono esclusi dal riesame secondo il capoverso 1 i preparati originali che:
+
+a.
+
+dall’ultimo riesame dell’economicità sono stati sottoposti a un riesame del
+prezzo in base a un’estensione dell’indicazione oppure a una modificazione o
+soppressione di una limitazione ai sensi dell’articolo 65f capoverso 2 OAMal; l’UFSP procede al riesame di questi preparati originali al più presto nel
+secondo anno dopo l’ultimo riesame del prezzo;
+
+b.
+
+il 1° gennaio dell’anno del riesame figurano nell’elenco delle specialità da
+meno di 13 mesi.
+
+Art. 34e160
+
+Riesame delle condizioni di ammissione ogni tre anni: confronto con
+i prezzi praticati all’estero
+
+1 Il
+
+titolare dell’omologazione deve comunicare all’UFSP, entro il 15 febbraio
+dell’anno del riesame, i prezzi di fabbrica per la consegna in vigore il 1° gennaio
+dell’anno del riesame in tutti gli Stati di riferimento nonché i dati aggiornati, con
+indicazione delle informazioni relative al medicamento modificate rispetto al precedente riesame.
+
+2 Su richiesta dell’UFSP il titolare dell’omologazione deve presentare all’UFSP i
+
+seguenti documenti:
+158
+
+Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+159 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+160 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+
+39
 
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
 
-premio sono presi equamente in considerazione i costi di ricerca e di sviluppo. 155
-3 …156
+a.
 
-Art. 35157
+i prezzi di fabbrica per la consegna in vigore il 1° gennaio dell’anno del riesame in tutti gli Stati di riferimento, confermati da una persona con diritto di
+firma all’estero, da un’autorità o da una federazione;
 
-Paragone con il prezzo praticato all’estero
+b.
 
-1 Di
+al momento del primo riesame, il numero di confezioni del preparato originale venduti dopo l’ammissione nell’elenco delle specialità in Svizzera, indicato singolarmente per tutte le forme di commercio.
 
-regola, il prezzo di fabbrica per la consegna di un medicamento, dedotta
-l’imposta sul valore aggiunto, non può superare il relativo prezzo medio di fabbrica
-per la consegna praticato in Stati con strutture economiche comparabili nel settore
-farmaceutico. L’UFSP procede al paragone con Stati in cui il prezzo di fabbrica per
-la consegna può essere determinato inequivocabilmente da disposizioni di autorità o
-di federazioni.
+3 Per
 
-2 Gli Stati presi a paragone sono Germania, Danimarca, Gran Bretagna, Paesi Bassi,
+la determinazione dei prezzi secondo il capoverso 1, il titolare dell’omologazione responsabile della distribuzione del preparato originale deve comunicare
+all’UFSP, per tutte le forme di commercio della medesima sostanza attiva, la confezione che ha generato la maggiore cifra d’affari nel corso dei precedenti 12 mesi in
+Svizzera. L’UFSP può esigere le cifre in questione.
 
-Francia e Austria. Si può eseguire il paragone con ulteriori Stati.158
-3 Il titolare dell’omologazione comunica all’UFSP i prezzi di fabbrica per la conse-
+4 Un prezzo di fabbrica per la consegna in Svizzera inferiore al prezzo medio di
 
-gna praticati negli Stati di riferimento di cui al capoverso 2. Calcola tali prezzi in
-base ai regolamenti di autorità o di federazioni e li fa attestare da un’autorità o da
-una federazione. I prezzi sono convertiti in franchi svizzeri in base a un tasso di
-cambio medio calcolato dall’UFSP sull’arco di dodici mesi.159
-Art. 35a160
+fabbrica per la consegna negli Stati di riferimento non giustifica un suo aumento.
+Art. 34f161 162 Riesame delle condizioni di ammissione ogni tre anni: confronto con
+altri medicamenti
+1 Se è eseguito un confronto con altri preparati originali (art. 65d cpv. 3 OAMal),
+
+sono presi come base i prezzi di fabbrica per la consegna praticati il 1° settembre
+dell’anno del riesame.
+2 Si tiene conto dei preparati originali con uguale indicazione o effetti analoghi (art.
+
+34 cpv. 1 lett. a) che al momento del riesame figurano nell’elenco delle specialità.
+3 Di norma il confronto si basa sulla confezione e sul dosaggio minimi.
+
+Art. 34g163 164 Riesame delle condizioni di ammissione ogni tre anni: riesame
+dell’economicità dei generici
+1 Nel quadro del riesame secondo l’articolo 34d capoverso 1, un generico è considerato economico se il suo prezzo di fabbrica per la consegna è inferiore almeno dei
+seguenti tassi percentuali al prezzo medio del corrispondente preparato originale
+praticato all’estero il 1° gennaio dell’anno del riesame:
+
+a.
+
+10 per cento, nella misura in cui nei tre anni precedenti l’anno del riesame il
+volume del mercato svizzero del preparato originale, del relativo medicamento in co-marketing e del generico non superi 4 milioni di franchi in media all’anno;
+
+b.
+
+20 per cento in tutti gli altri casi.
+
+2 Se il preparato originale è paragonato con altri medicamenti, il prezzo di fabbrica
+
+per la consegna così calcolato è determinante per la valutazione dell’economicità dei
+generici.
+161
+
+Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+162 Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+163 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+164 Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+
+40
+
+O sulle prestazioni
+
+Art. 34h165
+
+832.112.31
+
+Riesame delle condizioni di ammissione ogni tre anni: portata e
+momento della riduzione del prezzo di fabbrica per la consegna
+
+1 Se dal riesame triennale delle condizioni di ammissione risulta una riduzione di
+
+prezzo, il tasso di riduzione calcolato è applicato ai prezzi di fabbrica per la consegna
+di tutte le forme di commercio della medesima sostanza attiva.
+2 L’UFSP riduce il prezzo di fabbrica per la consegna dei medicamenti con effetto
+
+dal 1° settembre dell’anno del riesame.
+Art. 35166
+Art. 35a167
+Art. 35b168
+Art. 35c169
+Art. 36
+
+Riesame dell’economicità durante i primi 15 anni170
+
+1 L’UFSP riesamina i medicamenti oggetto di una domanda d’aumento di prezzo al
+
+fine di verificare se soddisfano ancora le condizioni d’ammissione di cui agli articoli 32 a 35a.171
+2 Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFSP rifiuta la
+
+domanda.
+3 La
+
+CFM può proporre all’UFSP di sopprimere in tutto o in parte il premio
+all’innovazione se le condizioni che ne avevano determinato la concessione non sono
+più soddisfatte.172
+
+165
+166
+167
+168
+
+169
+
+170
+171
+172
+
+Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dal n.
+I dell’O del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+Introdotto dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088). Abrogato dal n. I
+dell’O del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dal n. I
+dell’O del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359). Vedi anche
+le disp. trans. della mod. del 30 giu. 2010 alla fine del presente testo.
+Introdotto dal n. I dell’O del DFI del 30 giu. 2010 (RU 2010 3249). Abrogato dal n. I
+dell’O del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359). Vedi anche
+le disp. trans. di detta mod. alla fine del presente testo.
+Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
+(RU 2006 1757).
+Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
+(RU 2006 1757).
+Nuovo testo giusta il n. I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013
+(RU 2013 1357).
+
+41
+
+832.112.31
+Art. 37173
+
+Assicurazione contro le malattie e gli infortuni
+
+Riesame delle condizioni di ammissione alla scadenza del brevetto
+
+Per il riesame di un preparato originale secondo l’articolo 65e OAMal, il titolare
+dell’omologazione deve comunicare spontaneamente all’UFSP, al più tardi sei mesi
+prima della scadenza della protezione del brevetto, i prezzi praticati in tutti gli Stati
+di riferimento e la cifra d’affari realizzata nei tre anni precedenti la scadenza del
+brevetto secondo l’articolo 65c capoversi 2-4 OAMal.
+Art. 37a174
+
+Estensione dell’indicazione e modificazione della limitazione: documenti da presentare
+
+1 Per il riesame di un preparato originale a seguito di un’estensione dell’indicazione
+secondo l’articolo 65f OAMal, il titolare dell’omologazione, indipendentemente
+dall’eventuale limitazione del preparato originale, deve presentare all’UFSP:
+
+a.
+
+la decisione di omologazione;
+
+b.
+
+l’attestato di omologazione;
+
+c.
+
+l’informazione specializzata definitiva;
+
+d.
+
+i documenti di cui all’articolo 30a capoversi 1 lettere bbis–f e 2.
+
+2 Se il titolare dell’omologazione richiede una modificazione o soppressione della
+limitazione di un preparato originale secondo l’articolo 65f OAMal, deve presentare
+all’UFSP per il riesame i documenti di cui all’articolo 30a.
+3 L’UFSP informa la CFM in merito a ogni estensione dell’indicazione e a ogni
+
+domanda di modificazione della limitazione.
+Art. 37b175
+
+Limitazione dell’indicazione
+
+1 Per il riesame di un preparato originale a seguito di una limitazione dell’indi-
+
+cazione secondo l’articolo 65g OAMal, il titolare dell’omologazione deve presentare
+all’UFSP:
+a.
+
+la decisione di omologazione;
+
+b.
+
+l’attestato di omologazione;
+
+c.
+
+l’informazione specializzata definitiva;
+
+d.
+
+i documenti contenenti informazioni e dati clinici in base ai quali Swissmedic ha deciso una modifica dell’omologazione.
+
+2 L’UFSP può informare la CFM in merito alle limitazioni di un’indicazione.
+
+173
+
+Nuovo testo giusta il n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+174 Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757).Nuovo testo giusta il n.
+I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+175 Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il
+n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+
+42
+
+O sulle prestazioni
+
+832.112.31
+
+Art. 37c176
+Art. 37d177
+
+Portata e momento del riesame
+
+1 I riesami giusta gli articoli 37–37c comprendono tutte le grandezze d’imballaggio, i
+
+dosaggi e le forme galeniche del preparato originale.
+2 ...178
+
+Art. 37e179
+
+Restituzione delle eccedenze
+
+1 L’UFSP esamina se sono state conseguite eccedenze ai sensi dell’articolo 67a
+
+OAMal:
+a.
+
+al momento del primo riesame delle condizioni di ammissione secondo gli
+articoli 34d–34f e 34h;
+
+b.
+
+al termine di una procedura di ricorso;
+
+c.
+
+due anni dopo un’estensione dell’indicazione o una modificazione della limitazione, a seguito della quale il prezzo di fabbrica per la consegna è stato ridotto conformemente all’articolo 65f capoverso 2 primo periodo OAMal.
+
+2 Per la determinazione delle eccedenze sono considerate tutte le forme di commer-
+
+cio di un medicamento.
+3 Per i riesami di cui al capoverso 1 lettere a e b, le eccedenze sono calcolate come
+
+segue:
+a.
+
+dapprima è rilevata la differenza tra il prezzo di fabbrica per la consegna al
+momento dell’ammissione o durante la procedura di ricorso e quello dopo la
+riduzione;
+
+b.
+
+in seguito, tale differenza è moltiplicata per il numero delle confezioni vendute nel periodo intercorso tra l’ammissione e la riduzione del prezzo oppure
+durante la procedura di ricorso.
+
+4 Per il riesame di cui al capoverso 1 lettera c, le eccedenze sono calcolate in base al
+
+numero delle confezioni vendute del medicamento. Se il numero delle confezioni
+vendute supera l’estensione della quantità prevista dal titolare dell’omologazione
+secondo l’articolo 65f capoverso 2 OAMal primo periodo, le eccedenze corrispondono al 35 per cento del risultato del seguente calcolo:
+a.
+
+dapprima è rilevata, per ogni confezione, la differenza tra il numero effettivo
+di confezioni e quello stimato;
+
+176
+
+Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I
+dell’O del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
+177 Introdotto dal n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
+(RU 2006 1757).
+178 Abrogato dal n. I dell’O del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015
+(RU 2015 1359).
+179 Introdotto dal n. I dell’O del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015
+(RU 2015 1359).
+
+43
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+b.
+
+in seguito, per ogni confezione, tale differenza è moltiplicata per il prezzo di
+fabbrica per la consegna della confezione, praticato prima della riduzione del
+prezzo di cui all’articolo 65f capoverso 2 primo periodo OAMal;
+
+c.
+
+infine, gli importi risultanti sono sommati.
+
+5 Per il calcolo delle eccedenze nell’ambito del riesame di cui al capoverso 1 lettera a
+
+sono determinanti i tassi di cambio al momento dell’ammissione del preparato.
+6 Se
+
+nutre sospetti fondati sulla correttezza delle indicazioni fornite dal titolare
+dell’omologazione, l’UFSP può richiedere che l’ufficio di revisione esterno del
+titolare dell’omologazione confermi tali indicazioni per il medicamento in questione.
+
+7 Se riduce volontariamente il prezzo di fabbrica per la consegna del suo preparato
+
+originale prima del 1° settembre dell’anno del riesame adeguandolo al livello medio
+degli Stati di riferimento, il titolare dell’omologazione deve comunicare all’UFSP i
+prezzi medi al momento in cui presenta la domanda di riduzione volontaria del
+prezzo. Se tale riduzione avviene entro i primi 18 mesi successivi all’ammissione del
+preparato originale nell’elenco delle specialità, il titolare dell’omologazione non è
+tenuto a restituire le eccedenze secondo l’articolo 67a capoverso 1 OAMal.
+8 L’UFSP stabilisce nella decisione di restituzione l’ammontare delle eccedenze e il
+
+termine entro cui queste vanno restituite all’istituzione comune.
+Art. 38180
 
 Parte propria alla distribuzione
 
@@ -2553,35 +2986,14 @@ c.
 2 Il supplemento per imballaggio per medicamenti soggetti a prescrizione medica
 
 ammonta a:
+
+180
+
+44
+
 a.
 
-155
-156
-157
-158
-159
-160
-
-38
-
 4 franchi, se il prezzo di fabbrica per la consegna non supera 4.99 franchi;
-
-Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002
-(RU 2002 3013).
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal
-n. I dell’O del DFI del 1° lug. 2009, con effetto dal 1° ott. 2009 (RU 2009 4251).
-Nuovo testo giusta il n. I dell’O del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002
-(RU 2002 3013).
-Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4251).
-Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
-(RU 2012 1769).
-Introdotto dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088). Nuovo testo giusta
-il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009 (RU 2009 4251).
-
-O sulle prestazioni
-
-832.112.31
 
 b.
 
@@ -2597,6 +3009,14 @@ d.
 
 16 franchi, se il prezzo di fabbrica per la consegna è compreso tra 15 franchi
 e 879.99 franchi;
+
+Originario art. 35a. Introdotto dal n. I dell’O del DFI del 27 nov. 2000 (RU 2000 3088).
+Nuovo testo giusta il n. I dell’O del DFI del 1° lug. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4251).
+
+O sulle prestazioni
+
+832.112.31
 
 e.
 
@@ -2614,260 +3034,6 @@ medica ammonta all’80 per cento del prezzo di fabbrica per la consegna.
 4 La parte propria alla distribuzione è fissata in modo uniforme per tutti i fornitori.
 
 L’UFSP può tenere conto di condizioni di distribuzione particolari.
-Art. 35b161 162 Riesame triennale delle condizioni di ammissione
-1 L’UFSP riesamina i prezzi di fabbrica per la consegna dei preparati originali di cui
-
-all’articolo 65d capoverso 1 OAMal una volta ogni anno civile. Nel quadro di questo
-riesame verifica di volta in volta tutti i prezzi di fabbrica per la consegna dei preparati originali ammessi nell’elenco delle specialità ad intervalli di tre anni, in ordine
-cronologico decrescente fino al 1955.
-Il capoverso 1 non si applica ai preparati originali che, dall’ultimo riesame delle
-condizioni di ammissione, sono stati sottoposti a un riesame del prezzo in base a
-un’estensione dell’indicazione oppure a una modificazione o soppressione di una
-limitazione ai sensi dell’articolo 65f capoverso 2 secondo periodo OAMal. L’UFSP
-procede al riesame di questi preparati originali nel corso del terzo anno dopo il
-riesame del prezzo dovuto a un’estensione dell’indicazione oppure a una modificazione o soppressione della limitazione.163
-
-2
-
-3 Per il riesame è determinante la data di ammissione della prima forma di commer-
-
-cio della sostanza attiva contenuta nel preparato originale.
-4 Il
-
-titolare dell’omologazione deve presentare all’UFSP, entro il 31 maggio
-dell’anno del riesame, i seguenti documenti:
-a.
-
-i prezzi di fabbrica per la consegna in vigore il 1° aprile dell’anno del riesame in tutti gli Stati di riferimento di cui all’articolo 35 capoverso 2 confermati da una persona con diritto di firma della rappresentanza competente
-per il titolare dell’omologazione nel rispettivo Paese;
-
-161
-
-Introdotto dal n. I dell’O del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta il
-n. I dell’O del DFI del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3249). Vedi
-anche le disp. trans. della mod. del 30 giu. 2010 alla fine del presente testo.
-162 Vedi anche le disp. trans. della mod. del 21 mar. 2012 alla fine del presente testo.
-163 Nuovo testo giusta il n. I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013
-(RU 2013 1357).
-
-39
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
-b.
-
-al momento del primo riesame, il numero di confezioni del preparato originale vendute in Svizzera dopo l’ammissione nell’elenco delle specialità,
-indicato singolarmente per tutte le forme di commercio;
-
-c.
-
-dati aggiornati, con indicazione delle informazioni relative al medicamento
-modificate rispetto al precedente riesame.
-
-5 Per la fissazione dei prezzi secondo il capoverso 4 lettera a, il titolare dell’omolo-
-
-gazione responsabile della distribuzione del preparato originale oggetto del riesame
-deve comunicare all’UFSP, per tutte le forme di commercio della medesima sostanza
-attiva, la confezione che ha generato la maggiore cifra d’affari nel corso dei precedenti 12 mesi in Svizzera. L’UFSP può esigere le cifre in questione.164
-6 Se dal paragone del prezzo di fabbrica per la consegna della confezione che ha
-
-generato la maggiore cifra d’affari in Svizzera con il prezzo medio di fabbrica per la
-consegna in vigore negli Stati di riferimento risulta che il prezzo deve essere ridotto,
-il tasso di riduzione calcolato è applicato ai prezzi di fabbrica per la consegna di tutte
-le forme di commercio della medesima sostanza attiva.
-7 L’UFSP riduce il prezzo di fabbrica per la consegna di un preparato originale con
-effetto al 1° novembre dell’anno del riesame adeguandolo a quello medio in vigore
-negli Stati di riferimento. Entro il 31 maggio dell’anno del riesame, l’azienda può
-presentare all’UFSP una domanda di riduzione del prezzo di fabbrica per la consegna
-a un prezzo che supera del 3 per cento al massimo il prezzo medio di fabbrica per la
-consegna in vigore negli Stati di riferimento.
-8 Se il prezzo di fabbrica per la consegna in Svizzera è inferiore a quello in vigore
-
-negli Stati di riferimento, ciò non giustifica un suo aumento.
-9 …165
-10 Nel quadro del riesame secondo il capoverso 1, un generico è considerato economico se il suo prezzo di fabbrica per la consegna è inferiore almeno dei seguenti tassi
-percentuali al prezzo medio del corrispondente preparato originale in vigore
-all’estero il 1° aprile dell’anno del riesame:
-
-164
-
-a.
-
-10 per cento, purché il suo prezzo di fabbrica al momento dell’ammissione
-nell’elenco delle specialità soddisfi i requisiti secondo l’articolo 65c capoverso 2 lettera a OAMal;
-
-b.
-
-20 per cento in tutti gli altri casi.166
-
-Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
-(RU 2012 1769).
-165 Abrogato dal n. I dell’O del DFI del 21 mar. 2012, con effetto dal 1° mag. 2012
-(RU 2012 1769).
-166 Nuovo testo giusta il n. I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013
-(RU 2013 1357).
-
-40
-
-O sulle prestazioni
-
-Art. 35c167
-
-832.112.31
-
-Restituzione delle eccedenze
-
-1 Al momento del primo riesame delle condizioni di ammissione secondo l’arti-
-
-colo 35b, l’UFSP esamina se sono state conseguite eccedenze ai sensi dell’articolo 67 capoverso 2ter OAMal.
-2 Per la fissazione dei limiti determinanti per una restituzione ai sensi dell’articolo 67
-
-capoverso 2ter OAMal sono considerate tutte le forme di commercio di un medicamento.
-3 Le eccedenze sono calcolate come segue:
-
-a.
-
-dapprima è rilevata la differenza tra il prezzo di fabbrica per la consegna al
-momento dell’ammissione e quello dopo la riduzione;
-
-b.
-
-in seguito, tale differenza è moltiplicata per il numero delle confezioni vendute nel periodo intercorso tra l’ammissione e la riduzione del prezzo.
-
-4 Per il calcolo delle eccedenze sono determinanti i tassi di cambio al momento
-
-dell’ammissione del preparato.
-5 Se
-
-nutre sospetti fondati sulla correttezza delle indicazioni fornite dal titolare
-dell’omologazione, l’UFSP può richiedere che l’ufficio di revisione esterno
-dell’azienda confermi tali indicazioni per il medicamento in questione.
-
-6 Se riduce volontariamente il prezzo di fabbrica per la consegna del suo preparato
-
-originale prima del 1° novembre dell’anno del riesame adeguandolo al livello medio
-degli Stati di riferimento di cui all’articolo 35 capoverso 2, il titolare dell’omologazione deve comunicare all’UFSP i prezzi medi al momento in cui presenta la
-domanda di riduzione volontaria del prezzo. Se tale riduzione avviene entro i primi
-18 mesi successivi all’ammissione del preparato originale nell’elenco delle specialità, il titolare dell’omologazione non è tenuto a restituire le eccedenze.168
-7 L’UFSP decide l’ammontare delle eccedenze e il termine entro cui queste vanno
-
-restituite all’istituzione comune di cui all’articolo 18 LAMal169.
-Art. 36170
-
-Riesame dell’economicità durante i primi 15 anni171
-
-1 L’UFSP riesamina i medicamenti oggetto di una domanda d’aumento di prezzo al
-
-fine di verificare se soddisfano ancora le condizioni d’ammissione di cui agli articoli 32 a 35a.172
-2 Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFSP rifiuta la
-
-domanda.
-167
-
-168
-169
-170
-171
-172
-
-Introdotto dal n. I dell’O del DFI del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3249). Vedi anche le disp. trans. della mod. del 30 giu. 2010 alla fine
-del presente testo.
-Nuovo testo giusta il n. I dell’O del DFI del 21 mar. 2012, in vigore dal 1° mag. 2012
-(RU 2012 1769). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-RS 832.10
-Vedi anche le disp. trans. della mod. del 21 mar. 2012 alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
-(RU 2006 1757).
-Nuovo testo giusta il n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
-(RU 2006 1757).
-
-41
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
-3 La
-
-CFM può proporre all’UFSP di sopprimere in tutto o in parte il premio
-all’innovazione se le condizioni che ne avevano determinato la concessione non sono
-più soddisfatte.173
-
-Art. 37174 175 Riesame delle condizioni di ammissione alla scadenza della
-protezione del brevetto
-Per il riesame di un preparato originale secondo l’articolo 65e OAMal, il titolare
-dell’omologazione deve notificare spontaneamente all’UFSP, al più tardi sei mesi
-prima della scadenza della protezione del brevetto, i prezzi praticati in tutti gli Stati
-di riferimento di cui all’articolo 35 capoverso 2 e il fatturato realizzato nei quattro
-anni che hanno preceduto la scadenza del brevetto secondo l’articolo 65c capoversi 2–4 OAMal. I prezzi di fabbrica per la consegna medi in vigore negli Stati di
-riferimento sono pubblicati sul sito Internet dell’UFSP.
-Art. 37a176
-Art. 37b177
-
-Estensione dell’indicazione e modificazione della limitazione
-
-1 Per il riesame di un preparato originale a seguito di un’estensione dell’indicazione
-
-secondo l’articolo 65f OAMal, il titolare dell’omologazione deve notificare
-all’UFSP:
-a.
-
-la decisione di omologazione;
-
-b.
-
-l’attestato di omologazione;
-
-c.
-
-l’informazione specializzata definitiva;
-
-d.
-
-i documenti giusta l’articolo 30a capoversi 1 lettere bbis–f e 2.
-
-2 Per il riesame di un preparato originale a seguito di una modificazione o soppressione di una limitazione ai sensi dell’articolo 65f OAMal, il titolare dell’omologazione
-deve notificare all’UFSP i documenti giusta l’articolo 30a capoverso 1 lettere a–f e
-capoverso 2.all’UFSP i documenti giusta l’articolo 30a capoverso 1 lettere a–f e
-capoverso 2.
-
-173
-174
-175
-176
-177
-
-42
-
-Nuovo testo giusta il n. I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013
-(RU 2013 1357).
-Nuovo testo giusta il n. I dell’O del DFI del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3249).
-Vedi anche le disp. trans. della mod. del 21 mar. 2012 alla fine del presente testo.
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I
-dell’O del DFI del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6839).
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta il
-n. I dell’O del DFI dell’8 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1357).
-
-O sulle prestazioni
-
-832.112.31
-
-Art. 37c178
-Art. 37d179
-
-Portata e momento del riesame
-
-1 I riesami giusta gli articoli 37–37c comprendono tutte le grandezze d’imballaggio, i
-
-dosaggi e le forme galeniche del preparato originale.
-2 La data d’ammissione nell’elenco delle specialità della prima grandezza d’imballaggio, del primo dosaggio o della prima forma galenica di un preparato originale
-determina il momento del riesame.
-
-Art. 38180
 
 Sezione 4:181 Aliquota percentuale dei medicamenti
 Art. 38a182
@@ -2892,35 +3058,25 @@ per la consegna adeguandolo al livello di prezzo del generico secondo l’artico
 capoverso 2 OAMal, per tale medicamento si applica nei primi 24 mesi di questa
 riduzione di prezzo un’aliquota percentuale pari al 10 per cento dei costi eccedenti la
 franchigia.
-178
-179
-180
-181
-182
-
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dal n. I
-dell’O del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
-Introdotto dal n. I dell’O del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006
-(RU 2006 1757).
-Abrogato dal n. I dell’O del DFI dell’8 mag. 2013, con effetto dal 1° gen. 2014
-(RU 2013 1357).
-Introdotta dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2006 23).
-Nuovo testo giusta il n. I dell’O del DFI del 2 feb. 2011, in vigore dal 1° mar. 2011
-(RU 2011 657). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
-
-43
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
 5 Se il medico o il chiropratico prescrive esplicitamente, per motivi d’ordine medico,
 
 un preparato originale, il capoverso 1 non è applicabile.
 6 Il medico o il chiropratico informa il paziente dell’esistenza di almeno un generico
 
 figurante nell’elenco delle specialità, idoneo a sostituire il preparato originale.
+
+181
+
+Introdotta dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2006 23).
+182 Nuovo testo giusta il n. I dell’O del DFI del 2 feb. 2011, in vigore dal 1° mar. 2011
+(RU 2011 657). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
+
+45
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
 
 Titolo 2: Condizioni per la fornitura di prestazioni
 Capitolo 1: …
@@ -2932,11 +3088,6 @@ Art. 40
 
 istituti seguenti sono riconosciuti siccome scuole di chiropratica ai sensi
 dell’articolo 44 capoverso 1 lettera a OAMal:
-
-183
-
-44
-
 a.
 
 Canadian Memorial Chiropractic College
@@ -2987,14 +3138,8 @@ j.
 
 Texas Chiropractic College
 5912 Spencer Highway, Pasadena, Texas 77505, USA;
-Abrogato dal n. I dell’O del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002
-(RU 2002 3013).
-
-O sulle prestazioni
 
 k.
-
-832.112.31
 
 Western States Chiropractic College
 2900 N.E. 132nd Avenue, Portland, Oregon 97230, USA.184
@@ -3003,6 +3148,18 @@ Western States Chiropractic College
 
 riconoscere come equivalente un’altra scuola di chiropratica. I Cantoni esaminano la
 scuola e garantiscono l’equivalenza con gli istituti menzionati al capoverso 1.185
+183
+
+Abrogato dal n. I dell’O del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002
+(RU 2002 3013).
+184 Nuovo testo giusta il n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
+(RU 2006 23).
+
+46
+
+O sulle prestazioni
+
+832.112.31
 
 Capitolo 3: …
 Art. 41186
@@ -3044,26 +3201,25 @@ lettera b OAMal quella riconosciuta dall’Associazione svizzera dei direttori d
 clinica o microbiologia medica. Il Dipartimento federale dell’interno (dipartimento)
 decide l’equipollenza di un perfezionamento non rispondente alle norme della
 FAMH.
-184
+4 …188
 
-Nuovo testo giusta il n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
-(RU 2006 23).
-185 Introdotto dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
+185
+
+Introdotto dal n. I dell’O del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006
 (RU 2006 23).
 186 Abrogato dal n. I dell’O del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000
 (RU 1999 2517).
 187 Nuovo testo giusta il n. I dell’O del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014
 (RU 2014 1251).
+188 Abrogato dal n. I dell’O del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007
+(RU 2007 1367).
 
-45
+47
 
 832.112.31
+Art. 43189
 
 Assicurazione contro le malattie e gli infortuni
-
-4 …188
-
-Art. 43189
 
 Esigenze supplementari in materia di genetica medica
 
@@ -3094,15 +3250,15 @@ Abrogazione del diritto previgente
 
 Sono abrogate:
 
-188
 189
 190
 191
 192
 193
 194
+195
 
-46
+48
 
 a.
 
@@ -3126,8 +3282,11 @@ d.
 l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre
 1965194 concernente gli istituti di chiropratica riconosciuti;
 
-Abrogato dal n. I dell’O del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007
-(RU 2007 1367).
+e.
+
+l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre
+1965195 concernente le terapie scientificamente riconosciute che devono
+essere prese a carico dalle casse malati riconosciute;
 Nuovo testo giusta il n. I dell’O del DFI del 17 nov. 2003, in vigore dal 1° gen. 2004
 (RU 2003 5283). Vedi anche le disp. fin. di detta mod. alla fine del presente testo.
 Nuovo testo giusta il n. I dell’O del DFI del 4 apr. 2007, in vigore dal 1° apr. 2007
@@ -3136,16 +3295,11 @@ Nuovo testo giusta il n. I dell’O del DFI del 4 apr. 2007, in vigore dal 1° a
 [RU 1965 423, 1968 968, 1974 688, 1986 891]
 [RU 1965 612, 1986 1487 n. II]
 [RU 1965 1201, 1986 1487 n. II, 1988 973]
+[RU 1965 1202, 1968 754, 1971 1258, 1986 1487 n. II, 1988 2012, 1993 349, 1995 890]
 
 O sulle prestazioni
 
 832.112.31
-
-e.
-
-l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre
-1965195 concernente le terapie scientificamente riconosciute che devono
-essere prese a carico dalle casse malati riconosciute;
 
 f.
 
@@ -3187,7 +3341,9 @@ I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH
 comprendente la genetica medica e che, prima dell’entrata in vigore della presente
 modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2
 possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato
-195
+della FAMH che ne certifichi l’esperienza in genetica medica conformemente al
+punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezio-
+
 196
 197
 198
@@ -3199,7 +3355,6 @@ possono continuare ad eseguirle, a condizione che il direttore disponga di un at
 204
 205
 
-[RU 1965 1202, 1968 754, 1971 1258, 1986 1487 n. II, 1988 2012, 1993 349, 1995 890]
 [RU 1986 87]
 [RU 1991 519, 1994 743 1078, 1995 891]
 [RU 1968 1463, 1986 1487]
@@ -3215,14 +3370,13 @@ Abrogato dal n. I dell’O del DFI del 26 feb. 1996, con effetto dal 1° giu. 19
 (RU 1996 1232).
 RU 2003 5283
 
-47
+49
 
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
 
-della FAMH che ne certifichi l’esperienza in genetica medica conformemente al
-punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001
+namento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001
 (complemento «diagnostica DNA/RNA»)206.
 
 Disposizione finale della modifica del 12 dicembre 2005207
@@ -3256,7 +3410,8 @@ prezzi dei corrispettivi generici.
 
 riesaminato calcola, in base ai disciplinamenti rilasciati dalle relative autorità o
 associazioni, i prezzi di fabbrica per la consegna in Germania, Danimarca, Regno
-206
+Unito e Paesi Bassi degli imballaggi maggiormente venduti in Svizzera. L’azienda
+provvede a far confermare tali prezzi da una persona con potere di firma rappresen206
 207
 208
 209
@@ -3266,7 +3421,7 @@ associazioni, i prezzi di fabbrica per la consegna in Germania, Danimarca, Regno
 213
 214
 
-48
+50
 
 Non pubblicato nella RU. Questo regolamento con le disp. trans. può essere consultato
 presso l’UFSP, Schwarzenburgstr. 165, 3003 Berna.
@@ -3284,8 +3439,7 @@ O sulle prestazioni
 
 832.112.31
 
-Unito e Paesi Bassi degli imballaggi maggiormente venduti in Svizzera. L’azienda
-provvede a far confermare tali prezzi da una persona con potere di firma rappresentante del fabbricante nel rispettivo Paese. L’azienda responsabile della distribuzione
+tante del fabbricante nel rispettivo Paese. L’azienda responsabile della distribuzione
 del corrispettivo generico non è tenuta a presentare all’UFSP alcun confronto di
 prezzi.
 3 L’azienda responsabile della distribuzione di un preparato originale deve comuni-
@@ -3330,18 +3484,18 @@ effettuato nel 2012.
 i prezzi di fabbrica per la consegna dei preparati originali ammessi nell’elenco delle
 specialità nel 2007, e nel 2011 quelli dei preparati originali ammessi nel 2008.
 L’azienda responsabile della distribuzione del preparato originale deve comunicare
+all’UFSP, entro il 31 agosto, i prezzi di fabbrica per la consegna in vigore il 1° luglio
+nei sei Stati di riferimento di cui all’articolo 35 capoverso 2. Un’eventuale riduzione
 215
 
 RU 2010 3249
 
-49
+51
 
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
 
-all’UFSP, entro il 31 agosto, i prezzi di fabbrica per la consegna in vigore il 1° luglio
-nei sei Stati di riferimento di cui all’articolo 35 capoverso 2. Un’eventuale riduzione
 del prezzo entra in vigore rispettivamente il 1° novembre 2010 e il 1° novembre
 2011. Per il resto è determinante l’articolo 35b.
 3 Nell’ambito del riesame dei preparati originali ammessi nell’elenco delle specialità
@@ -3358,19 +3512,34 @@ brica per la consegna è stato ridotto prima del 1° luglio 2009 in un’unica v
 livello di prezzo del generico in vigore allo scadere del brevetto, l’aliquota percentuale secondo l’articolo 38a capoverso 1 è determinata il 1° luglio 2011.
 
 Disposizioni transitorie della modifica del 21 marzo 2012217
+Disposizioni transitorie della modifica del 29 aprile 2015218
+1 Il primo riesame delle condizioni di ammissione secondo gli articoli 34d–34h si
+
+svolge nel 2016.
+2 Le disposizioni della modifica del 29 aprile 2015 si applicano anche alle domande
+
+che al momento dell’entrata in vigore di tale modifica sono pendenti presso l’UFSP.
+3 La
+
+restituzione delle eccedenze per i medicamenti che sono stati ammessi
+nell’elenco delle specialità prima dell’entrata in vigore della modifica del 29 aprile
+2015 e che fino ad allora non sono stati ancora riesaminati conformemente
+all’articolo 65d è valutata in occasione del successivo riesame triennale delle condizioni di ammissione conformemente all’articolo 35c OPre nel suo tenore previgente.
 
 216
 217
+218
 
-50
+52
 
 RU 2011 657
 Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 n. III cpv. 2).
+RU 2015 1359
 
 O sulle prestazioni
 
 832.112.31
-Allegato 1218
+Allegato 1219
 (art. 1)
 
 Rimunerazione da parte dell’assicurazione obbligatoria delle
@@ -3380,7 +3549,7 @@ Il presente allegato si basa sull’articolo 1 dell’ordinanza sulle prestazion
 contiene quindi un’enumerazione esaustiva delle prestazioni mediche a carico o no
 dell’assicurazione. Nello stesso sono registrate:
 
-218
+219
 
 –
 
@@ -3411,7 +3580,7 @@ del 20 dic. 2006 (RU 2006 5769), del 28 giu. 2007 (RU 2007 3581), del 21 nov. 20
 (RU 2013 5329), del 16 mag. 2014 (RU 2014 1251) e del 20 nov. 2014, in vigore dal
 1° gen. 2015 (RU 2014 4393).
 
-51
+53
 
 832.112.31
 
@@ -3510,7 +3679,7 @@ Medicina complementare
 
 Riabilitazione
 
-52
+54
 
 832.112.31
 
@@ -3623,7 +3792,7 @@ Study of Morbid Obesity and Metabolic
 1.1.2011/
 1.1.2014
 
-53
+55
 
 832.112.31
 
@@ -3639,7 +3808,7 @@ valida
 a partire dal
 
 Disorders» (SMOB) del 25 settembre
-2013219.
+2013220.
 Esecuzione in centri che, sulla base della
 loro organizzazione e del personale, sono
 in grado di osservare le direttive dello
@@ -3682,11 +3851,11 @@ isolato
 Trapianto cardiaco
 isolato
 
-219
 220
 221
+222
 
-54
+56
 
 Sì
 
@@ -3694,10 +3863,10 @@ Sono incluse le spese d’operazione sul
 donatore, compreso il trattamento per
 eventuali complicazioni, nonché le
 prestazioni secondo l’articolo 14 capoversi 1 e 2 della legge federale dell’8
-ottobre 2004220 sul trapianto di organi,
+ottobre 2004221 sul trapianto di organi,
 tessuti e cellule (legge sui trapianti) e
 secondo l’articolo 12 dell’ordinanza del
-16 marzo 2007221 concernente il trapianto di organi, tessuti e cellule umani
+16 marzo 2007222 concernente il trapianto di organi, tessuti e cellule umani
 (ordinanza sui trapianti).
 È invece esclusa la responsabilità
 dell’assicuratore del ricevente in caso di
@@ -3849,7 +4018,7 @@ partecipi al registro di SwissTransplant.
 
 1.7.2010
 
-55
+57
 
 832.112.31
 
@@ -3944,7 +4113,7 @@ Indicazione per la scelta del metodo o del
 prodotto secondo le «Direttive per
 l’impiego di cute equivalente in caso di
 ferite di difficile guarigione» del 1° aprile
-2011 della Società svizzera di dermatologia e venereologia e della Schweizerische Gesellschaft für Wundbehandlung222.
+2011 della Società svizzera di dermatologia e venereologia e della Schweizerische Gesellschaft für Wundbehandlung223.
 Esecuzione in centri riconosciuti dalla
 Società svizzera di dermatologia e
 venereologia e dalla Schweizerische
@@ -3954,9 +4123,9 @@ un centro non riconosciuto dalla Società
 svizzera di dermatologia e venereologia e
 dalla Schweizerische Gesellschaft für
 
-222
+223
 
-56
+58
 
 Sì
 
@@ -4008,8 +4177,8 @@ modifiche imminenti dello scheletro,
 segnatamente la ginnastica speciale per
 rafforzare una schiena debole, non sono a
 carico dell’assicurazione.
-Terapia
 No
+Terapia
 dell’artrosi con
 iniezione intraarticolare di un
 lubrificante
@@ -4068,7 +4237,7 @@ go di chondrociti
 1.1.2002/
 1.1.2004
 
-57
+59
 
 832.112.31
 
@@ -4141,16 +4310,16 @@ ESWL),
 frantumazione dei
 calcoli renali
 
-223
+224
 
-58
+60
 
 Fratture recenti e dolorose del corpo
 vertebrale che non rispondono al trattamento analgesico e che evidenziano
 deformità tali da richiedere una correzione.
 Indicazioni secondo le linee guida della
 Società svizzera di chirurgia spinale del
-23.9.2004223.
+23.9.2004224.
 Esecuzione dell’intervento solo da parte
 di un chirurgo qualificato. Si suppone
 che i chirurghi riconosciuti dalla Società
@@ -4295,7 +4464,7 @@ PNE).
 1.1.2005/
 1.1.2008
 
-59
+61
 
 832.112.31
 
@@ -4373,7 +4542,7 @@ Terapia con
 No
 iniezione di ozono
 
-60
+62
 
 Dopo insuccesso di trattamenti conservatori (compresa la riabilitazione).
 Dopo un test di stimolazione (PNE)
@@ -4447,7 +4616,7 @@ eseguita in modo sufficientemente
 rapido o con la debita prudenza. Nei
 centri che soddisfano le «Informazioni per i
 servizi d’emergenza» del Divers Alert
-Network (DAN) e della REGA224.
+Network (DAN) e della REGA225.
 
 1.9.1988
 
@@ -4473,7 +4642,7 @@ Nutrizione enterica a domicilio
 Nutrizione enterica senza sonda a
 domicilio
 
-224
+225
 
 No
 No
@@ -4535,7 +4704,7 @@ Home Care, alimentazione artificiale a
 
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
-61
+63
 
 832.112.31
 
@@ -4550,7 +4719,7 @@ Decisione
 valida
 a partire dal
 
-domicilio»225 del gennaio 2013 (disponibile solo in tedesco e francese).
+domicilio»226 del gennaio 2013 (disponibile solo in tedesco e francese).
 Nutrizione parenterale a domicilio
 Insulinoterapia
 con pompa a
@@ -4568,9 +4737,9 @@ Sì
 No
 No
 
-225
+226
 
-62
+64
 
 Rimunerazione delle spese di noleggio
 della pompa alle condizioni seguenti:
@@ -4656,9 +4825,9 @@ Sì
 
 Sì
 
-226
 227
 228
+229
 
 Esecuzione secondo le normative pubblicate da «The Joint Accreditation Committee- ISCT & EBMT (JACIE)» e dalla
 «Foundation for the Accreditation of
@@ -4666,14 +4835,14 @@ Cellular Therapy (Fact)»: «FACT-JACIE
 International Standards For Cellular
 Therapy Product Collection, Processing
 and Administration», 5a edizione marzo
-2012226.
+2012227.
 Sono incluse le spese d’operazione sul
 donatore, compreso il trattamento di
 eventuali complicazioni, nonché le
 prestazioni secondo l’articolo 14 capoversi 1 e 2 della legge dell’8 ottobre
-2004227 sui trapianti e secondo
+2004228 sui trapianti e secondo
 l’articolo 12 dell’ordinanza del 16 marzo
-2007228 sui trapianti.
+2007229 sui trapianti.
 È invece esclusa la responsabilità
 dell’assicuratore del ricevente in caso di
 morte del donatore.
@@ -4723,7 +4892,7 @@ Il documento può essere consultato al seguente indirizzo Internet: www.bag.admi
 RS 810.21
 RS 810.211
 
-63
+65
 
 832.112.31
 
@@ -4764,7 +4933,7 @@ Poligrafia
 
 Sì
 
-64
+66
 
 –
 –
@@ -4862,8 +5031,8 @@ Sì
 No
 No
 
-229
 230
+231
 
 nel sonno
 – narcolessia, se la diagnosi clinica è
@@ -4876,7 +5045,7 @@ conseguenze terapeutiche.
 Indicazione e esecuzione in centri qualificati, secondo le direttive del
 6 settembre 2001 della Società svizzera
 di ricerca sul sonno, medicina del sonno
-e cronobiologia229.
+e cronobiologia230.
 Esame di routine dell’insonnia passeggera e cronica, della fibrositis e Chronic
 Fatigue Syndrome.
 In caso di forte sospetto di:
@@ -4901,7 +5070,7 @@ conseguenze terapeutiche.
 Indicazione e esecuzione in centri qualificati, secondo le direttive del
 6 settembre 2001 della Società svizzera
 di ricerca sul sonno, medicina del sonno
-e cronobiologia230.
+e cronobiologia231.
 Esame di routine dell’insonnia passeggera e cronica, della fibrositis e Chronic
 fatigue syndrome.
 In valutazione
@@ -4932,7 +5101,7 @@ a partire dal
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
-65
+67
 
 832.112.31
 
@@ -4955,7 +5124,7 @@ sonno.
 Esecuzione: medici specializzati (FMH
 pneumologia) in poligrafia respiratoria
 con esperienza pratica secondo le direttive della Società svizzera di ricerca sul
-sonno, medicina del sonno e cronobiologia del 6 settembre 2001231.
+sonno, medicina del sonno e cronobiologia del 6 settembre 2001232.
 
 Decisione
 valida
@@ -5002,12 +5171,12 @@ No
 
 1.7.2002
 
-231
 232
 233
 234
+235
 
-66
+68
 
 Sì
 
@@ -5022,19 +5191,19 @@ Zertifizierung von ’Zentren für
 Schlafmedizin’ zur Durchführung von
 Polysomnographien» della Società
 svizzera di ricerca sul sonno, medicina
-del sonno e cronobiologia del 1999232.
+del sonno e cronobiologia del 1999233.
 Indicazione ed esecuzione in centri
 riconosciuti, secondo le «Richtlinien zur
 Zertifizierung von ‹Zentren für Schlafmedizin› zur Durchführung von Polysomnographien» della Società svizzera di
 ricerca sul sonno, medicina del sonno e
-cronobiologia del 1999233.
+cronobiologia del 1999234.
 Indicazione ed esecuzione in centri
 qualificati, secondo le «Richtlinien zur
 Zertifizierung von ’Zentren für
 Schlafmedizin’ zur Durchführung von
 Polysomnographien» della Società
 svizzera di ricerca sul sonno,medicina del
-sonno e cronobiologia del 1999234.
+sonno e cronobiologia del 1999235.
 
 1.1.2000
 
@@ -5150,7 +5319,7 @@ sorvegliare l’efficacia della terapia.
 1.1.1996
 13.5.1976
 
-67
+69
 
 832.112.31
 
@@ -5232,9 +5401,9 @@ Sì
 
 1.1.2005
 
-235
+236
 
-68
+70
 
 Sì
 
@@ -5244,7 +5413,7 @@ und perkutaner Katheterablation» del
 Gruppo di lavoro «Stimolazione cardiaca
 ed elettrofisiologica» della Società
 svizzera di cardiologia del 26 maggio
-2000235.
+2000236.
 
 In caso di insufficienza cardiaca
 cronica severa refrattaria al trattamento
@@ -5323,7 +5492,7 @@ operatorio, alle condizioni seguenti
 eseguita secondo le direttive europee
 «Guidelines on the management of
 valvular heart disease (version
-2012)»236.
+2012)»237.
 2. La procedura TAVI può essere
 praticata soltanto nelle istituzioni che
 praticano la cardiochirurgia in sede.
@@ -5355,7 +5524,7 @@ spinale mediante
 status dopo ernia del disco con aderenze
 applicazionedi un
 delle radici e corrispondente perdita di
-236
+237
 
 1.7.2013
 fino al
@@ -5370,7 +5539,7 @@ fino al
 
 I documenti sono disponibili al seguente indirizzo Internet: www.bag.admin.ch /ref
 
-69
+71
 
 832.112.31
 
@@ -5409,14 +5578,12 @@ chirurgici (lesioni
 per radiofrequenza e stimolazioni croniche nel
 pallidum, talamo e
 subtalamo)
-Operazione con
-metodo stereotassico (lesioni
-provocate da
-radiofrequenza e
 
 No
 
-70
+72
+
+Sì
 
 sensibilità nei dermatomi, causalgie e in
 particolare dolori provocati da fibrosi del
@@ -5452,8 +5619,6 @@ a partire dal
 1.7.2013/
 1.7.2014
 
-Sì
-
 Diagnosi stabilita di un morbo di Parkinson idiopatico. Progressione dei sintomi su un minimo di due anni.
 Controllo insufficiente dei sintomi
 mediante il trattamento dopaminergico
@@ -5466,22 +5631,23 @@ funzionale, neurologia, neuroradiologia).
 
 1.7.2000
 
-Sì
-
-Diagnosi stabilita di un tremore cronico
-non causato dal morbo di Parkinson,
-progressione dei sintomi su un minimo di
-due anni; controllo insufficiente dei
-sintomi mediante terapia medicamentosa.
-
-1.7.2002
-
 832.112.31
 
 O sulle prestazioni
 
 Provvedimento
 
+Rimunerazione Condizioni
+obbligatoria
+
+Decisione
+valida
+a partire dal
+
+Operazione con
+metodo stereotassico (lesioni
+provocate da
+radiofrequenza e
 stimolazione
 cronica nel
 talamo) per la
@@ -5494,36 +5660,30 @@ chirurgici
 Elettroneurostimolazione transcutanea (abbreviazione in
 tedesco: TENS)
 
-Rimunerazione Condizioni
-obbligatoria
+Sì
 
+Diagnosi stabilita di un tremore cronico
+non causato dal morbo di Parkinson,
+progressione dei sintomi su un minimo di
+due anni; controllo insufficiente dei
+sintomi mediante terapia medicamentosa.
 Accertamenti ed esecuzione in centri
 specializzati, che dispongono della
 necessaria infrastruttura (neurochirurgia
 funzionale, neurologia, elettrofisiologia
 neurologica, neuroradiologica).
 
+1.7.2002
+
 Sì
+
+23.8.1984
 
 Stimolazione
 nervosa periferica
 dei nervi occipitali
 
 Sì
-
-Terapia con
-baclofene con
-applicazione di un
-dosatore di
-medicamenti
-
-Sì
-
-237
-
-Decisione
-valida
-a partire dal
 
 Se il paziente utilizza personalmente lo
 stimolatore TENS, l’assicuratore gli
@@ -5555,19 +5715,15 @@ alla terapia, secondo i criteri diagnostici
 della International Headache Society
 (International classification of headache
 disorders, 2nd edition, Cephalalgia 2004
-(suppl 1) IHS ICHD-II code 1.5.1237).
-In caso di spasticità resistente alla
-terapia
+(suppl 1) IHS ICHD-II code 1.5.1238).
 
-23.8.1984
+238
 
 1.7.2014
 
-1.1.1996
-
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
-71
+73
 
 832.112.31
 
@@ -5582,6 +5738,11 @@ Decisione
 valida
 a partire dal
 
+Terapia con
+baclofene con
+applicazione di un
+dosatore di
+medicamenti
 Terapia intratecale
 di dolori cronici
 somatici con
@@ -5594,7 +5755,7 @@ esame neurologico specializzato
 
 Sì
 
-1.1.1991
+1.1.1996
 
 Resezione curativa di focolai
 epilettogeni
@@ -5616,24 +5777,19 @@ Operazione risp.
 decompressione
 al laser dell’ernia
 discale
-Terapia
-elettrotermica
-intradiscale
-Crineurolisi
 
 No
 
-1.1.1997
+74
 
-No
-
-1.1.2004
-
-72
+In caso di spasticità resistente alla
+terapia
 
 Sì
 
-No
+Sì
+
+1.1.1991
 
 Diagnosi di malattie neurologiche.
 L’esaminatore responsabile è titolare del
@@ -5666,8 +5822,6 @@ che dispone della necessaria infrastruttura diagnostica segnatamente in elettrof
 esperienza chirurgoterapeutica e di
 possibilità di adeguati trattamenti postoperatori.
 
-Cura dei dolori delle articolazioni intervertebrali lombari.
-
 1.1.1999
 
 1.1.1996/
@@ -5694,6 +5848,15 @@ Decisione
 valida
 a partire dal
 
+Terapia
+elettrotermica
+intradiscale
+Crineurolisi
+
+No
+
+1.1.2004
+
 Denervazione
 delle faccette
 mediante radiofrequenza
@@ -5704,15 +5867,20 @@ trapianto osseo
 
 No
 
-1.1.2004/
-1.1.2005
-
 Protesi del disco
 intervertebrale
 
+No
+
 Sì
 
 Sì
+
+Cura dei dolori delle articolazioni intervertebrali lombari.
+
+1.1.1997
+1.1.2004/
+1.1.2005
 
 Le spese vengono coperte soltanto previa
 garanzia speciale dell’assicuratore e
@@ -5750,11 +5918,6 @@ segmenti contigui
 generali.
 Esecuzione dell’intervento solo da parte
 di un chirurgo qualificato. Si suppone
-che i chirurghi riconosciuti dalla Società
-svizzera di chirurgia spinale, dalla
-Società svizzera d’ortopedia e dalla
-Società svizzera di neurochirurgia siano
-conformemente qualificati.
 
 1.1.1999/
 1.1.2002/
@@ -5771,7 +5934,7 @@ conformemente qualificati.
 fino al
 31.12.2016
 
-73
+75
 
 832.112.31
 
@@ -5781,6 +5944,16 @@ Assicurazione contro le malattie e gli infortuni
 
 Rimunerazione Condizioni
 obbligatoria
+
+Decisione
+valida
+a partire dal
+
+che i chirurghi riconosciuti dalla Società
+svizzera di chirurgia spinale, dalla
+Società svizzera d’ortopedia e dalla
+Società svizzera di neurochirurgia siano
+conformemente qualificati.
 
 Stabilizzazione
 intraspinale e
@@ -5799,7 +5972,7 @@ DYNESYS)
 
 Sì
 
-74
+76
 
 Se l’intervento deve essere eseguito da
 un chirurgo non riconosciuto dalla
@@ -5847,16 +6020,6 @@ Società svizzera di chirurgia spinale,
 dalla Società svizzera d’ortopedia e dalla
 Società svizzera di neurochirurgia va
 precedentemente richiesto il consenso del
-medico di fiducia
-I fornitori di prestazioni forniscono
-all’«Institut für Evaluative Forschung in
-der orthopädischen Chirurgie»
-dell’Università di Berna i dati necessari
-per una valutazione nazionale.
-
-Decisione
-valida
-a partire dal
 
 1.1.2007/
 1.1.2008/
@@ -5884,13 +6047,6 @@ O sulle prestazioni
 
 Provvedimento
 
-Rimunerazione Condizioni
-obbligatoria
-
-Decisione
-valida
-a partire dal
-
 Anestesia generale volta a consentire interventi
 diagnostici o
 terapeutici (incl.
@@ -5901,16 +6057,25 @@ infiltrazione,
 locale e segmentale (terapia neurale
 locale e segmentale)
 
+Rimunerazione Condizioni
+obbligatoria
+
 Sì
 
-1.7.2010
-
+medico di fiducia
+I fornitori di prestazioni forniscono
+all’«Institut für Evaluative Forschung in
+der orthopädischen Chirurgie»
+dell’Università di Berna i dati necessari
+per una valutazione nazionale.
 Nel caso in cui interventi diagnostici e
 terapeutici fossero possibili solo sotto
 anestesia a causa di gravi disabilità
 mentali e fisiche.
 
 Si
+
+1.7.2010
 
 1.7.2011/
 1.7.2012
@@ -5951,6 +6116,10 @@ delle membra con
 ipertermia e
 Tumor-NecrosisFactors (TNF)
 
+Decisione
+valida
+a partire dal
+
 25.3.1971
 
 12.5.1977
@@ -5966,16 +6135,12 @@ In caso di melanomi maligni con esclusiva invasione di un’estremità. In caso 
 sarcomi delle parti molli con esclusiva
 invasione di un’estremità.
 In centri specializzati con esperienza
-nella terapia interdisciplinare di melanomi e sarcomi estesi con questo metodo.
-La terapia è effettuata da un team di
-chirurghi oncologici, chirurghi vascolari,
-ortopedisti, anestesisti especialisti in
-medicina intensiva.
+nella terapia interdisciplinare di mela-
 
 1.1.1997/
 1.1.2001
 
-75
+77
 
 832.112.31
 
@@ -5985,6 +6150,16 @@ Assicurazione contro le malattie e gli infortuni
 
 Rimunerazione Condizioni
 obbligatoria
+
+Decisione
+valida
+a partire dal
+
+nomi e sarcomi estesi con questo metodo.
+La terapia è effettuata da un team di
+chirurghi oncologici, chirurghi vascolari,
+ortopedisti, anestesisti especialisti in
+medicina intensiva.
 
 No
 
@@ -6001,7 +6176,7 @@ Analisi multigenica in caso di
 carcinoma mammario (Breast
 Cancer Assay)
 
-76
+78
 
 La terapia deve essere effettuata in sala
 operatoria, sotto anestesia totale e controllo continuo mediante catetere SwanGanz.
@@ -6016,10 +6191,6 @@ No
 Sì
 
 Sì
-
-Decisione
-valida
-a partire dal
 
 1.1.2001
 
@@ -6048,12 +6219,6 @@ colpiti e
 – i referti convenzionali non consentono una decisione univoca a favore
 della chemioterapia adiuvante.
 Condizioni per l’effettuazione del test:
-Esecuzione da parte di un medico
-specialista in patologia, principalmente in
-patologia molecolare. Se la parte
-concernente la tecnica di laboratorio è
-effettuata in un laboratorio estero, questo
-deve essere conforme ai requisiti della
 
 1.7.2002/
 1.1.2005/
@@ -6078,8 +6243,14 @@ Decisione
 valida
 a partire dal
 
-direttiva IVDD 98/79/CE238 o ISO
-15189 /17025239.
+Esecuzione da parte di un medico
+specialista in patologia, principalmente in
+patologia molecolare. Se la parte
+concernente la tecnica di laboratorio è
+effettuata in un laboratorio estero, questo
+deve essere conforme ai requisiti della
+direttiva IVDD 98/79/CE239 o ISO
+15189 /17025240.
 3
 Ginecologia, ostetricia
 Sì
@@ -6113,19 +6284,13 @@ collo in situ
 Ablazione non
 chirurgica
 dell’endometrio
-Test di Papanicolau per la diagnosi
-precoce del cancro
-del collo
-dell’utero (art. 12e
-lett. b OPre)
 
 Sì
 
-238
 239
+240
 
 Sì
-Si
 
 È fatto salvo l’articolo 13 lettera b OPre
 per i controlli agli ultrasuoni in caso di
@@ -6167,13 +6332,11 @@ deve assumere le spese della sterilizzazione del marito.
 In caso di menorragie funzionali resistenti alla terapia nella premenopausa
 
 1.1.1998
-1.1.1996/
-1.8.2008
 
 Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
 Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
 
-77
+79
 
 832.112.31
 
@@ -6188,6 +6351,11 @@ Decisione
 valida
 a partire dal
 
+Test di Papanicolau per la diagnosi
+precoce del cancro
+del collo
+dell’utero (art. 12e
+lett. b OPre)
 Citologia in strati
 sottili per la
 diagnosi precoce
@@ -6213,6 +6381,11 @@ ecografico
 
 Si
 
+1.1.1996/
+1.8.2008
+
+Si
+
 1.4.2003/
 1.7.2005/
 1.8.2008
@@ -6235,12 +6408,12 @@ Sì
 Secondo la dichiarazione di consenso
 della Società svizzera di senologia e del
 Gruppo di lavoro «Bildgesteuerte minimal invasive Mammaeingriffe»; Senologie – Zeitschrift für Mammadiagnostik
-und -therapie 2009; 6: 181–184240.
+und -therapie 2009; 6: 181–184241.
 – Secondo le raccomandazioni dell’associazione di uro-ginecologia e patologia del pavimento pelvico,
 comunicazione degli esperti, aggiornamento del 27.7.2004 intitolato
 «Tension free Vaginal Tape (TVT)
 per il trattamento dell’incontinenza
-urinaria a sforzo»241.
+urinaria a sforzo»242.
 – L’impianto Reemex® non viene
 pagato.
 
@@ -6259,13 +6432,10 @@ almeno una delle seguenti malatda sovrappeso o
 tie, la cui prognosi è aggravata dal
 obesità
 sovrappeso o costituisce una delle
-cause dell’eccesso ponderale:
-ipertonia, diabete mellito di tipo 2,
-alterata tolleranza al glucosio, disturbi endocrini, sindrome delle
-ovaie policistiche, malattie ortopediche, steatoepatite non alcoli240
 241
+242
 
-78
+80
 
 1.7.2002/
 1.1.2007/
@@ -6297,18 +6467,22 @@ strutturata per
 bambini e adolescenti affetti da
 sovrappeso o
 obesità, in 4 tappe.
-
-242
 243
 244
+245
 
 Sì
 
-ca, malattie respiratorie, glomerulopatia, disturbi alimentari contratti durante un trattamento psichiatrico.
+cause dell’eccesso ponderale:
+ipertonia, diabete mellito di tipo 2,
+alterata tolleranza al glucosio, disturbi endocrini, sindrome delle
+ovaie policistiche, malattie ortopediche, steatoepatite non alcolica, malattie respiratorie, glomerulopatia, disturbi alimentari
+contratti durante un trattamento
+psichiatrico.
 Definizione di obesità, sovrappeso
 e malattie secondo le raccomandazioni pubblicate dalla Società svizzera di pediatria (SSP) nella rivista specializzata «Pediatrica», edizione n.
-6/2006 del 19 dicembre 2006242 e n.
-1/2011 del 4 marzo 2011243.
+6/2006 del 19 dicembre 2006243 e n.
+1/2011 del 4 marzo 2011244.
 2. Programma:
 programma in gruppo medicalmente
 assistito con approccio terapeutico
@@ -6316,7 +6490,7 @@ multiprofessionale secondo le esigenze stabilite dall’Associazione svizzera
 obesità nell’infanzia e
 nell’adolescenza (akj) e pubblicate
 nella rivista specializzata «Pediatrica», edizione n. 2/2007 del 13 aprile
-2007244.
+2007245.
 Si presume che i programmi in gruppi
 medicalmente assistiti riconosciuti
 dalla commissione congiunta della
@@ -6337,10 +6511,6 @@ b. in caso di sovrappeso
 (IMC tra 90 e 97 percentili) e in
 presenza di almeno una delle seguenti malattie, la cui prognosi è
 aggravata dal sovrappeso o costituisce una delle cause dell’eccesso
-ponderale: ipertonia, diabete mellito di tipo 2, alterata tolleranza al
-glucosio, disturbi endocrini, sindrome delle ovaie policistiche,
-malattie ortopediche, steatoepatite
-non alcolica, malattie respiratorie,
 
 Decisione
 valida
@@ -6353,31 +6523,25 @@ Il documento può essere consultato al seguente indirizzo Internet: www.bag.admi
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
-79
+81
 
 832.112.31
 
 Provvedimento
-
-Terapia del gioco
-e della pittura per
-fanciulli
-Terapia
-dell’enuresi con
-apparecchio
-avvertitore
-245
-
-80
 
 Assicurazione contro le malattie e gli infortuni
 
 Rimunerazione Condizioni
 obbligatoria
 
-Sì
-Sì
+Decisione
+valida
+a partire dal
 
+ponderale: ipertonia, diabete mellito di tipo 2, alterata tolleranza al
+glucosio, disturbi endocrini, sindrome delle ovaie policistiche,
+malattie ortopediche, steatoepatite
+non alcolica, malattie respiratorie,
 glomerulopatia, disturbi alimentari contratti durante un trattamento
 psichiatrico.
 Definizione di obesità, sovrappeso e
@@ -6403,7 +6567,7 @@ multiprofessionale secondo le esigenze stabilite dall’Associazione svizzera
 obesità nell’infanzia e
 nell’adolescenza (akj) e pubblicate
 nella rivista specializzata «Pediatrica», edizione n. 2/2007 del 13 aprile
-2007245. Si presume che i programmi
+2007246. Si presume che i programmi
 in gruppi medicalmente assistiti riconosciuti dalla commissione congiunta
 della SSP e dell’akj adempiano questa
 condizione. Se la terapia deve essere
@@ -6412,16 +6576,10 @@ non riconosciuto dalla commissione
 congiunta della SSP e dell’akj, va
 precedentemente richiesto il consenso
 del medico di fiducia.
-Praticata dal medico o sotto la sua
-sorveglianza diretta.
-Dai cinque anni compiuti.
 
-Decisione
-valida
-a partire dal
+246
 
-7.3.1974
-1.1.1993
+82
 
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
@@ -6438,6 +6596,13 @@ Decisione
 valida
 a partire dal
 
+Terapia del gioco
+e della pittura per
+fanciulli
+Terapia
+dell’enuresi con
+apparecchio
+avvertitore
 Elettrostimolazione della vescica
 Ginnastica di
 gruppo per fanciulli obesi
@@ -6458,10 +6623,23 @@ eccessivo
 
 Sì
 
-16.2.1978
+Praticata dal medico o sotto la sua
+sorveglianza diretta.
+
+7.3.1974
+
+Sì
+
+Dai cinque anni compiuti.
+
+1.1.1993
+
+Sì
 
 In caso di disturbi organici della
 minzione.
+
+16.2.1978
 
 No
 
@@ -6492,8 +6670,8 @@ Terapia alla luce
 Sì
 nera (PUVA) delle
 affezioni cutanee
-Sì
 Fototerapia
+Sì
 selettiva agli
 ultravioletti
 (abbreviazione in
@@ -6514,16 +6692,6 @@ No
 dell’acne
 – cheloide
 No
-Terapia climatica
-No
-al Mare Morto
-No
-Balneo-fototerapia
-ambulatoriale
-Stimolazione
-No
-cellulare mediante
-onde acustiche
 
 1.1.2005
 
@@ -6542,19 +6710,29 @@ trattamento chirurgico (escissione).
 1.1.1993
 1.7.2002
 1.1.2004
-1.1.1997/
-1.1.2001
-1.7.2002
-…
 
-1.7.2009
-
-81
+83
 
 832.112.31
 
+Assicurazione contro le malattie e gli infortuni
+
 Provvedimento
 
+Rimunerazione Condizioni
+obbligatoria
+
+Decisione
+valida
+a partire dal
+
+Terapia climatica
+al Mare Morto
+Balneo-fototerapia
+ambulatoriale
+Stimolazione
+cellulare mediante
+onde acustiche
 pulsanti (PACE)
 per il trattamento
 dei disturbi acuti e
@@ -6565,44 +6743,26 @@ Matrice extracellulare e biologica,
 tridimensionale e
 di origine animale
 
+No
+
+1.1.1997/
+1.1.2001
+1.7.2002
+
 Terapia con larve
 Trattamento della
 lipoatrofia facciale
 con materiale di
 riempimento
 
-Assicurazione contro le malattie e gli infortuni
+No
+No
 
-Rimunerazione Condizioni
-obbligatoria
+…
 
-Decisione
-valida
-a partire dal
+1.7.2009
 
 Sì
-
-1.7.2011
-
-Si
-Sì
-
-6
-Oftalmologia
-Ortottica
-Sì
-Potenziali evocati
-visuali nell’ambito
-di esami oftalmologici speciali
-Biometria
-ultrasonica
-dell’occhio, prima
-di un’operazione
-della cataratta
-
-246
-
-82
 
 Per il trattamento di ferite croniche.
 Indicazione per la scelta del metodo o del
@@ -6611,7 +6771,7 @@ Einsatz von azellulären biologisch
 aktiven Materialien bei schwer heilenden
 Wunden» della Società svizzera di
 dermatologia e venereologia e della
-Schweizerische Gesellschaft für Wundbehandlung del 1° luglio 2011246.
+Schweizerische Gesellschaft für Wundbehandlung del 1° luglio 2011247.
 Esecuzione in centri riconosciuti dalla
 Società svizzera di dermatologia e
 venereologia e dalla Schweizerische
@@ -6632,6 +6792,21 @@ Le spese vengono coperte soltanto previa
 garanzia speciale dell’assicuratore e
 previo esplicito accordo del medico di
 fiducia.
+
+1.7.2011
+
+Si
+Sì
+
+6
+Oftalmologia
+Ortottica
+Sì
+
+247
+
+84
+
 Se eseguita dal medico o sotto la sua
 sorveglianza diretta.
 
@@ -6639,14 +6814,6 @@ sorveglianza diretta.
 1.7.2013
 
 27.3.1969
-
-Sì
-
-15.11.1979
-
-Sì
-
-8.12.1983
 
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
@@ -6662,6 +6829,23 @@ obbligatoria
 Decisione
 valida
 a partire dal
+
+Potenziali evocati
+visuali nell’ambito
+di esami oftalmologici speciali
+Biometria
+ultrasonica
+dell’occhio, prima
+di un’operazione
+della cataratta
+
+Sì
+
+15.11.1979
+
+Sì
+
+8.12.1983
 
 Terapia al laser in
 caso di:
@@ -6712,10 +6896,7 @@ con Verteporfin
 
 Sì
 
-Dilatazione per
-stenosi del canale
-lacrimale con
-Lacri-Cath
+Sì
 
 Obbligo di prestazione unicamente
 quando il portatore di occhiali è affetto
@@ -6740,13 +6921,26 @@ fiducia.
 
 1.1.2001
 
-Sì
-
 Forma classica predominante essudativa
 di degenerazione maculare determinata
 dall’età.
 
 1.1.2006
+
+85
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione Condizioni
+obbligatoria
+
+Decisione
+valida
+a partire dal
 
 Sì
 
@@ -6767,21 +6961,12 @@ determinata dall’età.
 1.1.2012
 1.1.2008
 
+Dilatazione per
+stenosi del canale
+lacrimale con
+Lacri-Cath
+
 No
-
-1.1.2003/
-1.1.2005
-
-83
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
-Provvedimento
-
-Rimunerazione Condizioni
-obbligatoria
 
 Dilatazione
 mediante catetere
@@ -6809,6 +6994,9 @@ film lacrimale
 
 Si
 
+1.1.2003/
+1.1.2005
+
 – Sotto controllo radioscopico
 – con o senza impianto Stent
 – esecuzione da parte di esperti di
@@ -6823,10 +7011,6 @@ Esame nel centro in cui deve essere eseguito l’intervento o il trattamento.
 
 No
 Sì
-
-Decisione
-valida
-a partire dal
 
 1.1.2006/
 1.1.2008
@@ -6857,11 +7041,6 @@ Nebulizzatore a
 ultrasuoni
 Terapia mediante
 un «orecchio
-elettronico»
-secondo il metodo
-Tomatis (detta:
-audio- psicofonologia)
-Protesi vocale
 
 Sì
 
@@ -6871,16 +7050,7 @@ No
 
 18.1.1979
 
-Terapia al laser in
-caso di:
-– papillomatosi
-delle vie respiratorie
-
-84
-
-Sì
-
-Sì
+86
 
 Se eseguita dal medico o sotto la sua
 direzione e sorveglianza diretta
@@ -6890,21 +7060,17 @@ direzione e sorveglianza diretta
 
 Logopedia
 
-Applicazione in caso di laringectomia
-totale o dopo una laringectomia totale. Il
-cambiamento di una protesi vocale
-applicata è compreso nella prestazione
-obbligatoria.
-
-1.3.1995
-
-1.1.1993
-
 832.112.31
 
 O sulle prestazioni
 
 Provvedimento
+
+elettronico»
+secondo il metodo
+Tomatis (detta:
+audio- psicofonologia)
+Protesi vocale
 
 Rimunerazione Condizioni
 obbligatoria
@@ -6913,6 +7079,20 @@ Decisione
 valida
 a partire dal
 
+Sì
+
+1.3.1995
+
+Applicazione in caso di laringectomia
+totale o dopo una laringectomia totale. Il
+cambiamento di una protesi vocale
+applicata è compreso nella prestazione
+obbligatoria.
+
+Terapia al laser in
+caso di:
+– papillomatosi
+delle vie respiratorie
 – resezione della
 lingua
 Impianto della
@@ -6921,6 +7101,10 @@ terapia della
 sordità delle due
 orecchie con resti
 uditivi inutilizzabili
+
+Sì
+
+1.1.1993
 
 Sì
 
@@ -6944,11 +7128,6 @@ medio del tipo
 Soundbridge»
 per il trattamento
 di ipoacusie
-neurosensoriali
-Palatoplastica al
-laser
-Litotripsia del
-calcolo salivare
 
 Sì
 
@@ -6981,16 +7160,6 @@ audiologici non sono in grado di usufruire di apparecchi acustici tradizionali
 (per esempio in caso di otite esterna
 cronica, allergie, esostosi, ecc.).
 
-No
-Sì
-
-8
-Psichiatria
-Terapia della
-tossicodipendenza
-– ambulatoria
-Sì
-
 1.4.1994/
 1.7.2002/
 1.1.2004
@@ -7000,7 +7169,54 @@ Sì
 
 1.1.2005
 
+87
+
+832.112.31
+
+Provvedimento
+
+neurosensoriali
+Palatoplastica al
+laser
+Litotripsia del
+calcolo salivare
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione Condizioni
+obbligatoria
+
+Decisione
+valida
+a partire dal
+
+No
+
 1.1.1997
+
+Sì
+
+8
+Psichiatria
+Terapia della
+tossicodipendenza
+– ambulatoria
+Sì
+– ospedaliera
+
+Sì
+
+Terapia sostitutiva
+in caso di dipendenza dagli
+oppiacei
+
+Sì
+
+248
+249
+
+88
+
 Esecuzione in un centro che disponga
 dell’esperienza necessaria (mediamente
 30 primi trattamenti all’anno).
@@ -7014,32 +7230,6 @@ Ammissibile una riduzione delle prestazioni in caso di colpa grave dell’assicu
 
 25.3.1971
 
-85
-
-832.112.31
-
-Assicurazione contro le malattie e gli infortuni
-
-Provvedimento
-
-Rimunerazione Condizioni
-obbligatoria
-
-– ospedaliera
-
-Sì
-
-Terapia sostitutiva
-in caso di dipendenza dagli
-oppiacei
-
-Sì
-
-247
-248
-
-86
-
 1. Osservanza delle direttive e raccomandazioni seguenti:
 a. In caso di terapia con prescrizione
 di metadone, di buprenorfina e di
@@ -7048,14 +7238,14 @@ sostitutiva in caso di dipendenze
 dagli oppiacei oppioidi – Raccomandazioni dell’UFSP, della Società Svizzera di medicina delle
 Dipendenze (SSAM) e dell’Associazione dei medici cantonali della
 Svizzera (VKS)» del luglio
-2013247;
+2013248;
 b. In caso di terapia con prescrizione
 di eroina: le disposizioni dell’ordinanza del 25 maggio 2011 sulla
 dipendenza da stupefacenti e sulle
 altre turbe legate alla dipendenza
 (RS 812.121.6) come pure le direttive e le raccomandazioni del
 manuale dell’UFSP «Richtlinien,
-Empfehlungen, Information», settembre 2000248.
+Empfehlungen, Information», settembre 2000249.
 2. La sostanza o il preparato utilizzati
 devono figurare nell’Elenco dei medicamenti con tariffa (EMT) oppure
 nell’Elenco delle specialità (ES) nel
@@ -7067,18 +7257,6 @@ a. prestazioni mediche:
 – esame d’entrata, inclusa
 l’anamnesi della dipendenza,
 status psichico e somatico con
-attenzione particolare alle turbe legate alla dipendenza e alla
-radice della dipendenza;
-– richiesta d’informazioni supplementari (famiglia, convivente, servizi terapici precedenti);
-– determinazione della diagnosi
-e dell’indicazione;
-– approntamento del piano terapico;
-– procedura di domanda d’autorizzazione e approntamento di
-rapporti destinati agli assicuratori-malattie;
-
-Decisione
-valida
-a partire dal
 
 1.1.2001/
 1.1.2007/
@@ -7106,6 +7284,14 @@ Decisione
 valida
 a partire dal
 
+attenzione particolare alle turbe legate alla dipendenza e alla
+radice della dipendenza;
+– richiesta d’informazioni supplementari (famiglia, convivente, servizi terapici precedenti);
+– determinazione della diagnosi
+e dell’indicazione;
+– approntamento del piano terapico;
+– procedura di domanda d’autorizzazione e approntamento di
+rapporti destinati agli assicuratori-malattie;
 – avvio ed esecuzione della terapia sostitutiva;
 – consegna sorvegliata della sostanza o del preparato a condizione che non avvenga attraverso un farmacista;
 – garanzia della qualità;
@@ -7136,6 +7322,22 @@ destinati alle autorità;
 1.
 5. Per la terapia sostitutiva è possibile
 convenire rimborsi forfettari.
+
+89
+
+832.112.31
+
+Assicurazione contro le malattie e gli infortuni
+
+Provvedimento
+
+Rimunerazione Condizioni
+obbligatoria
+
+Decisione
+valida
+a partire dal
+
 Svezzamento
 ultracorto dagli
 oppiacei (UROD)
@@ -7150,27 +7352,6 @@ dagli oppiacei
 secondo il metodo
 Endorphine
 Stimulated Clean
-
-No
-
-No
-
-No
-
-1.1.1998
-
-In valutazione
-
-1.1.1998
-
-1.1.1999
-
-87
-
-832.112.31
-
-Provvedimento
-
 & Addiction
 Personality
 Enhancement
@@ -7183,19 +7364,23 @@ Terapia mediante
 il gioco e la pittura
 per fanciulli
 Psicodramma
+
+No
+
+1.1.1998
+
 Controllo della
 terapia per video
 Musicoterapia
 9
 
-Assicurazione contro le malattie e gli infortuni
+No
 
-Rimunerazione Condizioni
-obbligatoria
+No
 
-Decisione
-valida
-a partire dal
+1.1.1998
+
+1.1.1999
 
 Sì
 
@@ -7205,10 +7390,6 @@ Sì
 
 Nello studio medico o in ospedale sotto
 sorveglianza diretta del medico.
-
-25.3.1971/
-1.1.1996
-22.3.1973
 
 Sì
 
@@ -7231,6 +7412,10 @@ No
 
 11.12.1980
 
+25.3.1971/
+1.1.1996
+22.3.1973
+
 Radiologia
 
 9.1
@@ -7240,14 +7425,16 @@ Tomografia assiale
 computerizzata
 (scanner)
 Osteodensitometria
-– mediante
 Sì
+– mediante
 assorziometria a
 doppia energia
 ai raggi X
 (DEXA)
 
-88
+90
+
+In valutazione
 
 Esclusi gli esami di routine (Screening)
 
@@ -7268,6 +7455,20 @@ con sindrome di malassorbimento (in
 particolare morbo di Crohn, colite
 ulcerosa, celiachia)
 – In caso di iperparatiroidismo primario (se l’indicazione di operare non è
+
+1.1.1999/
+1.7.2010/
+1.1.2015
+
+832.112.31
+
+O sulle prestazioni
+
+Provvedimento
+
+Rimunerazione Condizioni
+obbligatoria
+
 chiara)
 – In caso di osteogenesis imperfecta
 – HIV.
@@ -7279,52 +7480,19 @@ in caso di terapia medicamentosa
 dell’osteoporosi e al massimo ogni due
 anni.
 
-1.1.1999/
-1.7.2010/
-1.1.2015
-
-1.3.1995
-
-832.112.31
-
-O sulle prestazioni
-
-Provvedimento
-
-Rimunerazione Condizioni
-obbligatoria
-
-Decisione
-valida
-a partire dal
-
 Tomografia con
 emissione di
 positroni
 (TEP, TEP/TC)
 
-Sì
-
-1.1.1994/
-1.4.1994/
-1.1.1997/
-1.1.1999/
-1.1.2001/
-1.1.2004/
-1.1.2005/
-1.1.2006/
-1.8.2006/
-1.1.2009/
-1.1.2011/
-1.7.2013/
-1.7.2014
-
-249
 250
+251
+
+Sì
 
 Esecuzione nei centri che soddisfano le
 direttive amministrative del
-20 giugno 2008249 della Società svizzera
+20 giugno 2008250 della Società svizzera
 di medicina nucleare (SSMN).
 a) Mediante F-2-fluorodesossiglucosio
 (FDG) solo per le indicazioni seguenti:
@@ -7334,7 +7502,7 @@ cardiaco,
 2. in oncologia:
 – secondo le direttive cliniche
 relative alla FDG-TEP del 28
-aprile 2011250 della SSMN,
+aprile 2011251 della SSMN,
 capitolo 1.0,
 3. in neurologia:
 – valutazione preoperatoria in
@@ -7351,6 +7519,45 @@ SPECT.
 4. in valutazione
 nel caso dell’indicazione «effetto
 massa», secondo le direttive cliniche relative alla FDG-PET del 28
+
+Decisione
+valida
+a partire dal
+
+1.3.1995
+
+1.1.1994/
+1.4.1994/
+1.1.1997/
+1.1.1999/
+1.1.2001/
+1.1.2004/
+1.1.2005/
+1.1.2006/
+1.8.2006/
+1.1.2009/
+1.1.2011/
+1.7.2013/
+1.7.2014
+
+1.7.2014
+fino al
+31.12.2017
+
+Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
+Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
+
+91
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione Condizioni
+obbligatoria
+
 aprile 2011 della SSMN, capitolo
 2.0.
 b) Mediante N-13-Ammoniaca, solo per
@@ -7361,28 +7568,6 @@ c) Mediante rubidio-82, solo per
 l’indicazione seguente:
 studio della perfusione miocardica
 (a riposo e sotto sforzo) per la valutazione dell’ischemia del miocardio.
-
-1.7.2014
-fino al
-31.12.2017
-
-1.7.2013
-
-1.7.2013
-
-Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
-Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
-
-89
-
-832.112.31
-
-Provvedimento
-
-Assicurazione contro le malattie e gli infortuni
-
-Rimunerazione Condizioni
-obbligatoria
 
 No
 
@@ -7413,7 +7598,9 @@ b) Mediante 18F-Florbetapir
 c) Con altri isotopi diversi dall’F-2fluoro-desossiglucosio (FDG), 18Ffluorocolina, N-13-Ammoniaca o
 rubidio-82.
 
-90
+1.7.2013
+
+1.7.2013
 
 1.7.2014
 fino al
@@ -7456,35 +7643,40 @@ clinico urgente di una patologia al seno.
 
 1.1.2008
 
-Altri procedimenti di formazione d’immagini
 9.2
+Altri procedimenti di formazione d’immagini
 Sì
 Risonanza
 magnetica nucleare (MRI)
-Sì
-Esecuzione nei centri che soddisfano le
-Tomografia con
-direttive amministrative del
-emissione di
-positroni
-20 giugno 2008251 della Società svizzera
-(TEP, TEP/TC)
-di medicina nucleare (SSMN).
-a) Mediante F-2-fluorodesossiglucosio
-(FDG) solo per le indicazioni seguenti:
-1. in cardiologia:
-– come provvedimento preoperatorio in caso di trapianto
-cardiaco,
-2. in oncologia:
-– secondo le direttive cliniche
-relative alla FDG-TEP del 28
-251
+
+92
 
 Decisione
 valida
 a partire dal
 
 1.1.1999
+
+832.112.31
+
+O sulle prestazioni
+
+Provvedimento
+
+Rimunerazione Condizioni
+obbligatoria
+
+Decisione
+valida
+a partire dal
+
+Tomografia con
+emissione di
+positroni
+(TEP, TEP/TC)
+
+Sì
+
 1.1.1994/
 1.4.1994/
 1.1.1997/
@@ -7499,22 +7691,22 @@ a partire dal
 1.7.2013/
 1.7.2014
 
-Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
-
-832.112.31
-
-O sulle prestazioni
-
-Provvedimento
-
-Rimunerazione Condizioni
-obbligatoria
-
-No
-
 252
+253
 
-aprile 2011252 della SSMN,
+Esecuzione nei centri che soddisfano le
+direttive amministrative del
+20 giugno 2008252 della Società svizzera
+di medicina nucleare (SSMN).
+a) Mediante F-2-fluorodesossiglucosio
+(FDG) solo per le indicazioni seguenti:
+1. in cardiologia:
+– come provvedimento preoperatorio in caso di trapianto
+cardiaco,
+2. in oncologia:
+– secondo le direttive cliniche
+relative alla FDG-TEP del 28
+aprile 2011253 della SSMN,
 capitolo 1.0,
 3. in neurologia:
 – valutazione preoperatoria in
@@ -7538,18 +7730,6 @@ c) Mediante rubidio-82, solo per
 l’indicazione seguente:
 studio della perfusione miocardica
 (a riposo e sotto sforzo) per la valutazione dell’ischemia del miocardio.
-d) Mediante 18F-fluorocolina,
-In valutazione solo per le indicazioni
-seguenti:
-per l’esame di una recidiva biochimica (alterazione del PSA) di un carcinoma prostatico.
-a) Mediante 18F-Fluoride
-b) Mediante 18F-Florbetapir
-c) Con altri isotopi diversi dall’F-2fluoro-desossiglucosio (FDG), 18Ffluorocolina, N-13-Ammoniaca o
-rubidio-82.
-
-Decisione
-valida
-a partire dal
 
 1.7.2014
 fino al
@@ -7558,19 +7738,11 @@ fino al
 1.7.2013
 
 1.7.2013
-
-1.7.2014
-fino al
-31.12.2017
-
-1.1.2013/
-1.7.2014/
-1.1.2015/
-1.1.2011
 
 Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
+Le direttive possono essere consultate al seguente indirizzo Internet: ww.bag.admin.ch/ref
 
-91
+93
 
 832.112.31
 
@@ -7581,19 +7753,25 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione Condizioni
 obbligatoria
 
+No
+
 Riabilitazione di
 pazienti affetti da
 malattie cardiovascolari o da
 diabete
 
-Sì
-
-253
 254
-255
 
-92
+94
 
+d) Mediante 18F-fluorocolina,
+In valutazione solo per le indicazioni
+seguenti:
+per l’esame di una recidiva biochimica (alterazione del PSA) di un carcinoma prostatico.
+a) Mediante 18F-Fluoride
+b) Mediante 18F-Florbetapir
+c) Con altri isotopi diversi dall’F-2fluoro-desossiglucosio (FDG), 18Ffluorocolina, N-13-Ammoniaca o
+rubidio-82.
 Le spese vengono coperte soltanto previa
 garanzia speciale dell’assicuratore e
 previo esplicito accordo del medico di
@@ -7624,23 +7802,21 @@ Riabilitazione cardiaca: profilo di esigenze del Gruppo di lavoro per la riabili
 cardiologia (SSC) per le cliniche e gli
 istituti di riabilitazione ufficialmente
 riconosciuti dalla SSC del 15 marzo
-2011253.
-Riabilitazione in caso di malattia occlusiva arteriosa periferica: profilo delle
-esigenze della Società svizzera
-d’angiologia del 5 marzo 2009254.
-Riabilitazione in caso di diabete: profilo
-delle esigenze della Società svizzera di
-endocrinologia e di diabetologia del
-17 novembre 2010255.
-Indicazioni:
-– Dopo un infarto del miocardio, con o
-senza PTCA
-– dopo bypass-operation
-– dopo altri interventi sul cuore e sui
+2011254.
+Riabilitazione in caso di malattia occlu-
 
 Decisione
 valida
 a partire dal
+
+1.7.2014
+fino al
+31.12.2017
+
+1.1.2013/
+1.7.2014/
+1.1.2015/
+1.1.2011
 
 12.5.1977/
 1.1.1997/
@@ -7653,8 +7829,6 @@ a partire dal
 1.1.2013
 
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
 832.112.31
 
@@ -7666,12 +7840,26 @@ Rimunerazione Condizioni
 obbligatoria
 
 Sì
+
+Sì
 No
 Magnetoencefalografia
 Elastografia a
 ultrasuoni del
 fegato
 
+siva arteriosa periferica: profilo delle
+esigenze della Società svizzera
+d’angiologia del 5 marzo 2009255.
+Riabilitazione in caso di diabete: profilo
+delle esigenze della Società svizzera di
+endocrinologia e di diabetologia del
+17 novembre 2010256.
+Indicazioni:
+– Dopo un infarto del miocardio, con o
+senza PTCA
+– dopo bypass-operation
+– dopo altri interventi sul cuore e sui
 grandi vasi
 – dopo PTCA, in particolare in caso di
 precedente inattività o di molteplici
@@ -7692,10 +7880,6 @@ arteriosa periferica asintomatica, nello stadio I secondo Fontaine.
 
 No
 Sì
-
-Decisione
-valida
-a partire dal
 
 1.7.2009/
 1.1.2013
@@ -7724,16 +7908,12 @@ garanzia speciale dell’assicuratore e
 previo esplicito accordo del medico di
 fiducia.
 Se non è possibile irradiare a sufficienza
-con fotoni a causa di una stretta vicinanza con organi sensibili alle radiazioni, o
-di una particolare esigenza di protezione
-dell’organismo del bambino o
-dell’adolescente.
-Indicazioni:
-– tumori del cranio (chordoma, chondrosarcoma, spinalioma, adenocarcinomi e carcinomi adenocistici, linfoepitelioma, carcinomi
-mucoepidermoidi, neuroestesioblastomi, sarcoma dei tessuti molli e delle ossa, tumori rari come ad esempio
-paragangliomi).
-– tumori del cervello e delle meningi
-(gliomi Low Grade 1 e 2; meningio-
+con fotoni a causa di una stretta vicinan255
+256
+
+Decisione
+valida
+a partire dal
 
 1.1.2012
 
@@ -7745,7 +7925,10 @@ paragangliomi).
 1.1.2011/
 1.7.2011
 
-93
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+
+95
 
 832.112.31
 
@@ -7768,16 +7951,20 @@ Si
 Radiochirurgia
 con LINAC
 
+96
+
 Sì
 
-Radiochirurgia
-con Gamma Knife
-
-No
-
-94
-
-mi).
+za con organi sensibili alle radiazioni, o
+di una particolare esigenza di protezione
+dell’organismo del bambino o
+dell’adolescente.
+Indicazioni:
+– tumori del cranio (chordoma, chondrosarcoma, spinalioma, adenocarcinomi e carcinomi adenocistici, linfoepitelioma, carcinomi
+mucoepidermoidi, neuroestesioblastomi, sarcoma dei tessuti molli e delle ossa, tumori rari come ad esempio
+paragangliomi).
+– tumori del cervello e delle meningi
+(gliomi Low Grade 1 e 2; meningiomi).
 – tumori al di fuori del cranio nelle
 regioni della colonna vertebrale, del
 tronco e delle estremità (sarcoma dei
@@ -7810,17 +7997,6 @@ extratemporali).
 – in caso di metastasi cerebrali del
 volume di 25 cm3 al massimo risp.
 del diametro di 3,5 cm al massimo se
-non sono presenti oltre tre metastasi e
-se l’affezione primaria è sotto controllo (metastasi sistematiche non dimostrabili) in caso di dolori resistenti
-a ogni altra terapia.
-– in caso di tumori maligni cerebrali
-primari del volume di 25 cm3 al massimo risp. del diametro di 3,5 cm al
-massimo se la localizzazione del tumore non permette di operarlo.
-– in caso di metastasi cerebrali del
-volume di 25 cm3 al massimo risp.
-del diametro di 3,5 cm al massimo se
-non sono presenti oltre tre metastasi e
-se l’affezione primaria è sotto controllo (metastasi sistematiche non di-
 
 Decisione
 valida
@@ -7839,11 +8015,6 @@ fino al
 1.1.2000/
 1.1.2003
 
-1.1.1999/
-1.1.2000/
-1.4.2003/
-1.7.2011
-
 832.112.31
 
 O sulle prestazioni
@@ -7852,6 +8023,11 @@ Provvedimento
 
 Rimunerazione Condizioni
 obbligatoria
+
+Radiochirurgia
+con Gamma Knife
+
+No
 
 Radioterapia
 selettiva interna
@@ -7879,7 +8055,17 @@ palloncino biodegradabile
 No
 Sì
 
-mostrabili) in caso di dolori resistenti
+non sono presenti oltre tre metastasi e
+se l’affezione primaria è sotto controllo (metastasi sistematiche non dimostrabili) in caso di dolori resistenti
+a ogni altra terapia.
+– in caso di tumori maligni cerebrali
+primari del volume di 25 cm3 al massimo risp. del diametro di 3,5 cm al
+massimo se la localizzazione del tumore non permette di operarlo.
+– in caso di metastasi cerebrali del
+volume di 25 cm3 al massimo risp.
+del diametro di 3,5 cm al massimo se
+non sono presenti oltre tre metastasi e
+se l’affezione primaria è sotto controllo (metastasi sistematiche non dimostrabili) in caso di dolori resistenti
 a ogni altra terapia.
 – in caso di tumori maligni cerebrali
 primari del volume di 25 cm3 al massimo risp. del diametro di 3,5 cm al
@@ -7896,33 +8082,14 @@ radiologia intervenzionale, medicina
 nucleare e medicina oncologica).
 Per la radiomarcatura della prostata.
 
-1.8.2008
-1.7.2012/
-1.7.2014
-
-Come spaziatore tra prostata e retto
-nell’irradiazione percutanea della
-prostata.
-
-1.1.2015
-
-10
-Medicina complementare
-Agopuntura
-Sì
-Praticata da medici titolari di un attestato
-di formazione complementare in agopuntura rilasciato conformemente al programma di formazione complementare
-del 1° gennaio 1999 «Agopuntura della
-medicina tradizionale cinese (ASA)»,
-riveduto il 24 febbraio 2005256.
-Medicina
-Sì
-In valutazione
-antroposofica
-Praticata da medici titolari di un attestato
-di formazione complementare in medicina antroposofica rilasciato conformemente al programma di formazione comple256
+1.1.1999/
+1.1.2000/
+1.4.2003/
+1.7.2011
 
 1.7.2010
+
+1.8.2008
 
 Con funzione di distanziatore tra prostata
 e retto in caso di irraggiamento della
@@ -7932,6 +8099,15 @@ radiologia con esperienza in tecniche di
 radiologia interventistica.
 Impianto angiografico al passo con i
 tempi.
+
+1.7.2012/
+1.7.2014
+
+Come spaziatore tra prostata e retto
+nell’irradiazione percutanea della
+prostata.
+
+1.1.2015
 
 No
 
@@ -7948,18 +8124,7 @@ a partire dal
 1.1.2013
 1.1.2014
 
-1.7.1999/
-1.1.2012
-
-1.7.1999/
-1.1.2005/
-1.7.2005/
-1.1.2012
-fino al
-
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-
-95
+97
 
 832.112.31
 
@@ -7970,84 +8135,64 @@ Assicurazione contro le malattie e gli infortuni
 Rimunerazione Condizioni
 obbligatoria
 
-Terapia medicamentosa delle
-medicina tradizionale cinese
-Medicina cinese
-
+10
+Medicina complementare
+Agopuntura
 Sì
-
-Omeopatia
-unicista (classica)
-
+Praticata da medici titolari di un attestato
+di formazione complementare in agopuntura rilasciato conformemente al programma di formazione complementare
+del 1° gennaio 1999 «Agopuntura della
+medicina tradizionale cinese (ASA)»,
+riveduto il 24 febbraio 2005257.
+Medicina
 Sì
-
-Fitoterapia
-
-Sì
-
-Terapia del
-campo di disturbo
-(Terapia neurale
-secondo Huneke)
-
-No
-
-11
-Riabilitazione
-Riabilitazione
-Sì
-ospedaliera
-Riabilitazione di
-pazienti affetti da
-malattie cardiovascolari o da
-diabete
-
-257
-258
-259
-
-96
-
-mentare del 1° gennaio 1999 «Persona
+In valutazione
+antroposofica
+Praticata da medici titolari di un attestato
+di formazione complementare in medicina antroposofica rilasciato conformemente al programma di formazione complementare del 1° gennaio 1999 «Persona
 che pratica una medicina antroposofica
 ampliata (ASMOA)», riveduto il
-28 settembre 2006257.
+28 settembre 2006258.
+Terapia medicaSì
 In valutazione
+mentosa delle
 Praticata da medici titolari di un attestato
-di formazione complementare in farmacoterapia della MTC rilasciato conformemente al programma di formazione
+medicina tradidi formazione complementare in farmazionale cinese
+coterapia della MTC rilasciato conforMedicina cinese
+memente al programma di formazione
 complementare del 1° gennaio 1999
 «Agopuntura della medicina tradizionale
 cinese (ASA)», riveduto il 24 febbraio
 2005.
+Omeopatia
+Sì
 In valutazione
+unicista (classica)
 Praticata da medici titolari di un attestato
 di formazione complementare in omeopatia rilasciato conformemente al programma di formazione complementare
 del 1° gennaio 1999 «Omeopatia
 (SSMO)», riveduto il
-14 settembre 2008258.
+14 settembre 2008259.
+Fitoterapia
+Sì
 In valutazione
 Praticata da medici titolari di un attestato
 di formazione complementare in fitoterapia rilasciato conformemente al programma di formazione complementare
-del 1° luglio 2011 «Fitoterapia».259
+del 1° luglio 2011 «Fitoterapia».260
 
-Le spese vengono coperte soltanto previa
-garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
-Le spese vengono coperte soltanto previa
-garanzia speciale dell’assicuratore e
-previo esplicito accordo del medico di
-fiducia.
-La riabilitazione in caso di malattia
-occlusiva arteriosa periferica sintomatica
-e di diabete, quale diagnosi principale, è
-praticata ambulatorialmente. La riabilita-
+257
+258
+259
+260
+
+98
 
 Decisione
 valida
 a partire dal
 
-31.12.2017
+1.7.1999/
+1.1.2012
 
 1.7.1999/
 1.1.2005/
@@ -8066,28 +8211,19 @@ fino al
 1.7.1999/
 1.1.2005/
 1.7.2005/
-1.7.1999/
 1.1.2012
 fino al
 31.12.2017
+
 1.7.1999/
 1.1.2005/
 1.7.2005/
 1.7.1999/
-1.1.2012/
-1.7.2012
-1.1.2003
+1.1.2012
+fino al
+31.12.2017
 
-12.5.1977/
-1.1.1997/
-1.1.2000/
-1.1.2003/
-1.1.2009/
-1.7.2009/
-1.1.2010/
-1.7.2011/
-1.1.2013
-
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
@@ -8101,17 +8237,48 @@ Provvedimento
 Rimunerazione Condizioni
 obbligatoria
 
-Sì
-
-260
-261
-262
-
 Decisione
 valida
 a partire dal
 
-zione cardiaca può essere praticata
+Terapia del
+campo di disturbo
+(Terapia neurale
+secondo Huneke)
+
+No
+
+1.7.1999/
+1.1.2005/
+1.7.2005/
+1.7.1999/
+1.1.2012/
+1.7.2012
+
+11
+Riabilitazione
+Riabilitazione
+Sì
+ospedaliera
+Riabilitazione di
+pazienti affetti da
+malattie cardiovascolari o da
+diabete
+
+261
+
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
+Le spese vengono coperte soltanto previa
+garanzia speciale dell’assicuratore e
+previo esplicito accordo del medico di
+fiducia.
+La riabilitazione in caso di malattia
+occlusiva arteriosa periferica sintomatica
+e di diabete, quale diagnosi principale, è
+praticata ambulatorialmente. La riabilitazione cardiaca può essere praticata
 ambulatorialmente o stazionariamente. I
 seguenti fattori inducono a optare per una
 riabilitazione stazionaria:
@@ -8136,14 +8303,54 @@ Gruppo di lavoro per la riabilitazione
 cardiaca. Società svizzera di cardiologia
 (SSC) per le cliniche e gli istituti di
 riabilitazione ufficialmente riconosciuti
-dalla SSC del 15 marzo 2011260.
+dalla SSC del 15 marzo 2011261.
 Riabilitazione in caso di malattia occlusiva arteriosa periferica: profilo delle
+
+1.1.2003
+
+12.5.1977/
+1.1.1997/
+1.1.2000/
+1.1.2003/
+1.1.2009/
+1.7.2009/
+1.1.2010/
+1.7.2011/
+1.1.2013
+
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+
+99
+
+832.112.31
+
+Provvedimento
+
+Assicurazione contro le malattie e gli infortuni
+
+Rimunerazione Condizioni
+obbligatoria
+
+Sì
+
+Si
+Riabilitazione
+polmonare
+
+262
+263
+264
+
+100
+
+Sì
+
 esigenze della Società svizzera
-d’angiologia del 5 marzo 2009261.
+d’angiologia del 5 marzo 2009262.
 Riabilitazione in caso di diabete: profilo
 delle esigenze della Società svizzera di
 endocrinologia e di diabetologia del
-17 novembre 2010262.
+17 novembre 2010263.
 Indicazioni:
 – Dopo un infarto del miocardio, con o
 senza PTCA
@@ -8157,32 +8364,6 @@ fattori di rischio
 rischio refrattari alla terapia ma con
 buona speranza di vita
 – malattia cronica con cattiva funzione
-
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
-
-97
-
-832.112.31
-
-Provvedimento
-
-Assicurazione contro le malattie e gli infortuni
-
-Rimunerazione Condizioni
-obbligatoria
-
-Si
-Riabilitazione
-polmonare
-
-263
-
-98
-
-Sì
-
 ventricolare
 – pazienti con diabete mellito di tipo II
 (limite: al massimo una volta ogni tre
@@ -8196,7 +8377,7 @@ La terapia può essere ambulatoriale o
 ospedaliera in un’istituzione diretta da
 medici. Lo svolgimento del programma,
 il personale e l’infrastruttura devono
-adempire i requisiti del 2003263 posti
+adempire i requisiti del 2003264 posti
 dalla Società svizzera di pneumologia,
 Commissione per la riabilitazione polmonare. Il responsabile del programma
 deve essere riconosciuto dalla Società
@@ -8218,36 +8399,38 @@ a partire dal
 1.1.2005
 
 Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
+Il documento può essere consultato al seguente indirizzo Internet: www.bag.admin.ch/ref
 
 O sulle prestazioni
 
 832.112.31
-Allegato 2264
+Allegato 2265
 (art. 20a)
 
 Elenco dei mezzi e degli apparecchi (EMAp)
 
-264
+265
 
 Non pubblicato nella RU (art. 20a) (vedi RU 2009 2821 6083, 2010 2755 5837, 2011
 2669 n. II cpv. 2 6491 n. II cpv. 2, 2012 3553 6587, 2013 1925 5329, 2014 1251). Le
 mod. possono essere consultate al seguente indirizzo Internet: www.bag.admin.ch >
 Temi > Assicurazione malattie > Tariffe e prezzi > Elenco dei mezzi e degli apparecchi
 
-99
+101
 
 832.112.31
 
 Assicurazione contro le malattie e gli infortuni
 
-Allegato 3265
+Allegato 3266
 (art. 28)
 
 Elenco delle analisi
 
-265
+266
 
-100
+102
 
 Non pubblicato nella RU (art. 28 cpv. 2) (vedi RU 2009 1669 3173 6083, 2010 2755
 5837, 2011 2669 n. II cpv. 3 6491 n. II cpv. 3, 2012 3553 4347 6587, 2013 1925 5329,
@@ -8258,21 +8441,21 @@ analisi
 O sulle prestazioni
 
 832.112.31
-Allegato 4266
+Allegato 4267
 (art. 29)
 
 Elenco dei medicamenti con tariffa
 
-266
+267
 
 Non pubblicato nella RU (vedi RU 2005 2875). La mod. può essere consultata presso
 l’UFSP al seguente indirizzo Internet:
 www.bag.admin.ch/themen/krankenversicherung/06492/06493/index.html?lang=it
 
-101
+103
 
 832.112.31
 
-102
+104
 
 Assicurazione contro le malattie e gli infortuni
