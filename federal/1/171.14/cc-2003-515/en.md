@@ -4,8 +4,8 @@ sr: "171.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 lang: "en"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20140301/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20140301-en-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20150601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20150601-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,7 @@ provided for information purposes only and has no legal force.
 
 Standing Orders of the Council of States
 (SO-CS)
-of 20 June 2003 (Status as of 1 March 2014)
-
-Please note: this translation does not yet include the amendments of 1.6.2015
+of 20 June 2003 (Status as of 1 June 2015)
 
 The Council of States,
 on the basis of Article 36 of the Parliament Act of 13 December 20021 (ParlA),
@@ -503,10 +501,7 @@ before they are due to come before the Council; this rule does not apply to legi
 
 item of business from the session programme.
 
-Section 2:
-
-Business and Procedure
-
+Section 2: Business and Procedure
 a. Parliamentary Initiatives and Procedural Requests
 Art. 21
 
@@ -599,6 +594,7 @@ Standing Orders of the Council of States
 4 The Bureau may with the consent of its author convert an urgent interpellation into
 
 an urgent question.8
+
 b. Statements
 Art. 27
 
@@ -623,6 +619,7 @@ on foreign or domestic policy matters.
 2 At the request of a member, the Council may decide to hold a discussion on the
 
 statement.
+
 c. Lifting Immunity
 Art. 28a9
 The Legal Affairs Committee is responsible for dealing with requests to lift the
@@ -648,7 +645,6 @@ b.
 for other sittings: at the end of the preceding sitting.
 
 2 The agenda lists all items of business.
-
 8
 
 9
@@ -948,26 +944,46 @@ is excused.
 6 A person is regarded as excused if he or she gives notice of being unable to attend
 
 an entire day's sitting at the latest by the start of the sitting due to an assignment
-from a permanent delegation in accordance with Article 60 ParlA or due to maternity, accident or illness.
+from a permanent delegation in accordance with Article 60 ParlA or due to close
+family bereavement, maternity, accident or illness.16
+6bis A person is regarded as partially excused if he or she gives notice of being
+unable to attend part of a day's sitting at the latest by the start of the sitting due to an
+assignment from a parliamentary body.17
 7 The office may on request authorise a scientific evaluation of unpublished voting
 
 results.
 Art. 45
 
-Voting by a show of hands16
+Voting by a show of hands18
 
 1 When voting by a show of hands in accordance with Article 44 paragraph 2, the
 
-votes need not be counted if the result of the vote is obvious.17
-2 The number of votes cast and the number of abstentions must be counted in every
-
-case in the case of:
-
+votes need not be counted if the result of the vote is obvious.19
 14
 15
 16
 17
+18
 
+Inserted by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force
+since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+SR 101
+Amended by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being
+excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
+Inserted by No I of the Decree of 20 March 2015 (Amendment of the Grounds for being
+excused), in force since 1 June 2015 (AS 2015 1295; BBl 2015 2239).
+Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
+force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
+
+13
+
+171.14
+
+Federal Assembly
+
+2 The number of votes cast and the number of abstentions must be counted in every
+
+case in the case of:
 a.
 
 votes on entire bills;
@@ -976,26 +992,13 @@ b.
 
 final votes;
 
-Inserted by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in force
-since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-SR 101
-Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
-force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
-force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
-
-13
-
-171.14
 c.
 
-Federal Assembly
-
 votes that require the approval of a majority of the members of the Council
-in accordance with Article 159 paragraph 3 of the Federal Constitution 18 in
+in accordance with Article 159 paragraph 3 of the Federal Constitution 20 in
 order to be accepted.
 
-Art. 4619
+Art. 4621
 
 Roll call voting
 
@@ -1025,6 +1028,13 @@ Access to the chamber and its antechambers
 1 The following persons are allowed access to the Chamber and its anterooms (the
 
 Lobby and Antechamber) during the sessions:
+
+19
+20
+21
+
+14
+
 a.
 
 members of the Federal Assembly;
@@ -1050,19 +1060,8 @@ or members of the Federal Supreme Court, as their duties require;
 f.
 
 photographers and camera crew bearing a pass issued by Parliamentary Services.
-
-2 During sessions, accredited journalists and the persons holding an entry pass in
-
-accordance with Article 69 paragraph 2 ParlA also have access to the antechambers.
-3 The gallery is open to the public, while the press gallery is open to accredited
-
-journalists.
-
-18
-19
-
-14
-
+Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
+force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
 SR 101
 Amended by No I of the Decree of 22 March 2013 (Electronic Voting Equipment), in
 force since 1 March 2014 (AS 2014 251; BBl 2012 9463).
@@ -1071,6 +1070,12 @@ Standing Orders of the Council of States
 
 171.14
 
+2 During sessions, accredited journalists and the persons holding an entry pass in
+
+accordance with Article 69 paragraph 2 ParlA also have access to the antechambers.
+3 The gallery is open to the public, while the press gallery is open to accredited
+
+journalists.
 4 In the case of sittings in camera (Art. 4 para. 2 and 3 ParlA), only the persons
 
 specified in paragraph 1 letters a–d have access to the Chamber and to its antechambers. The galleries shall be cleared.
@@ -1105,14 +1110,14 @@ Art. 49
 
 Repeal of current legislation
 
-The Standing Orders of the Council of States of 24 September 198620 are repealed.
+The Standing Orders of the Council of States of 24 September 198622 are repealed.
 Art. 50
 
 Commencement
 
 These Standing Orders come into force together with the Parliament Act on 1 December 2003.
 
-20
+22
 
 [AS 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
 2000 1 and 241]

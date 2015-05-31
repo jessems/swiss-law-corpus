@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 short: "GRS"
 lang: "de"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20140301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20140301-de-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20150601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Geschäftsreglement des Ständerates
 171.14
 
 (GRS)
-vom 20. Juni 2003 (Stand am 1. März 2014)
+vom 20. Juni 2003 (Stand am 1. Juni 2015)
 
 Der Ständerat,
 gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
@@ -53,7 +53,9 @@ Art. 3
 1 Der Rat wählt die Mitglieder des Präsidiums und des Büros einzeln zu Beginn
 
 jeder Wintersession.
+2 Eine unmittelbare Wiederwahl in dasselbe Amt ist ausgeschlossen, ausser in das
 
+Amt gemäss Artikel 5 Absatz 1 Buchstabe d.
 AS 2003 3645
 1
 SR 171.10
@@ -66,9 +68,6 @@ BBl 2003 3508
 
 Bundesversammlung
 
-2 Eine unmittelbare Wiederwahl in dasselbe Amt ist ausgeschlossen, ausser in das
-
-Amt gemäss Artikel 5 Absatz 1 Buchstabe d.
 3 Wird das Amt eines Mitglieds des Büros während der Amtsdauer frei, so nimmt
 
 der Rat für den Rest der Amtsdauer eine Ersatzwahl vor; im Falle der Präsidentin
@@ -128,18 +127,14 @@ Gesetz dem Präsidium zugewiesenen Aufgaben wahr.
 
 gliedern.
 
-2
-
-Geschäftsreglement des Ständerates
-
-171.14
-
 3. Abschnitt: Büro
 Art. 5
 
 Zusammensetzung und Verfahren
 
 1 Das Büro besteht aus:
+
+2
 
 a.
 
@@ -148,6 +143,10 @@ den drei Mitgliedern des Präsidiums;
 b.
 
 einer Stimmenzählerin oder einem Stimmenzähler;
+
+Geschäftsreglement des Ständerates
+
+171.14
 
 c.
 
@@ -214,18 +213,18 @@ j.
 
 Es behandelt weitere Fragen der Organisation und des Verfahrens des Rates.
 
-3
-
-171.14
-
-Bundesversammlung
-
 2 Das Büro hört die Präsidentinnen und Präsidenten der Kommissionen vor Be-
 
 schlüssen nach Absatz 1 Buchstaben b, c und f an.
 3 Bestreitet ein Ratsmitglied innert drei Tagen eine Wahl nach Absatz 1 Buchstabe g
 
 und schlägt es ein anderes Ratsmitglied zur Wahl vor, so entscheidet der Rat.
+
+3
+
+171.14
+
+Bundesversammlung
 
 4. Abschnitt: Kommissionen und Delegationen
 Art. 7
@@ -261,6 +260,12 @@ Delegationen
 Für die ständigen und die nicht ständigen Delegationen gelten die Bestimmungen
 über die Kommissionen des Parlamentsgesetzes und dieses Reglementes sinngemäss, sofern ein Gesetz oder eine Verordnung der Bundesversammlung nichts
 anderes bestimmt.
+Art. 10
+
+Legislaturplanungskommission
+
+Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperiode des Nationalrates als Spezialkommission zur Vorberatung des Berichtes des
+Bundesrates über die Legislaturplanung bestellt.
 
 3
 4
@@ -274,15 +279,9 @@ Fassung gemäss Ziff. I des Beschlusses vom 20. März 2008, in Kraft seit 1. Apr
 
 Geschäftsreglement des Ständerates
 
-Art. 10
+Art. 11
 
 171.14
-
-Legislaturplanungskommission
-
-Die Legislaturplanungskommission wird in der ersten Session einer Legislaturperiode des Nationalrates als Spezialkommission zur Vorberatung des Berichtes des
-Bundesrates über die Legislaturplanung bestellt.
-Art. 11
 
 Subkommissionen
 
@@ -345,6 +344,12 @@ Stellvertretung
 1 Ein Kommissionsmitglied kann sich für eine Sitzung oder einzelne Sitzungstage
 
 vertreten lassen.
+2 Scheidet ein Kommissionsmitglied aus dem Rat aus, so kann seine Fraktion eine
+
+Vertretung bestimmen, solange das Büro den Kommissionssitz nicht neu besetzt hat.
+3 Die Vertretungen nach den Absätzen 1 und 2 werden ohne Verzug dem Kommis-
+
+sionssekretariat gemeldet.
 
 5
 
@@ -352,12 +357,6 @@ vertreten lassen.
 
 Bundesversammlung
 
-2 Scheidet ein Kommissionsmitglied aus dem Rat aus, so kann seine Fraktion eine
-
-Vertretung bestimmen, solange das Büro den Kommissionssitz nicht neu besetzt hat.
-3 Die Vertretungen nach den Absätzen 1 und 2 werden ohne Verzug dem Kommis-
-
-sionssekretariat gemeldet.
 4 Die
 
 Mitglieder der Geschäftsprüfungskommission und einer parlamentarischen
@@ -417,10 +416,6 @@ b.
 
 Wahlvorschläge;
 
-Geschäftsreglement des Ständerates
-
-171.14
-
 c.
 
 Ordnungsanträge;
@@ -429,13 +424,17 @@ d.
 
 Erklärungen des Bundesrates;
 
+Geschäftsreglement des Ständerates
+
 e.
+
+171.14
 
 weitere vom Gesetz oder von diesem Reglement bestimmte Beratungsgegenstände.
 
-2 Auf Ersuchen der Kantone hören die Kommissionen die Kantone zur Vollzugs-
+2 Auf Ersuchen der Kantone hören die Kommissionen die Kantone zur Vollzug-
 
-tauglichkeit der Erlasse der Bundesversammlung an.
+stauglichkeit der Erlasse der Bundesversammlung an.
 3 Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der
 
 Rat dies beschliesst.
@@ -481,6 +480,7 @@ ParlG).
 2 Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der
 
 Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
+
 5
 
 Aufgehoben durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von
@@ -566,6 +566,7 @@ vom Bundesrat in der gleichen Session beantwortet.7
 4 Das Büro kann eine dringliche Interpellation im Einverständnis mit deren Urhebe-
 
 rin oder Urheber in eine dringliche Anfrage umwandeln.8
+
 b. Erklärungen
 Art. 27
 
@@ -591,6 +592,7 @@ lemen der Aussen- oder Innenpolitik abgeben.
 2 Der Rat kann auf Antrag eines Mitgliedes eine Diskussion über die Erklärung
 
 beschliessen.
+
 c. Aufhebung der Immunität
 Art. 28a9
 Die Kommission für Rechtsfragen ist zuständig für die Behandlung von Gesuchen
@@ -764,19 +766,19 @@ Persönliche Erklärung
 Jedes Ratsmitglied kann eine kurze persönliche Erklärung abgeben; mit dieser darf
 es auf eine Äusserung antworten, die sich auf seine Person bezogen hat, oder seine
 eigenen Ausführungen richtig stellen.
-
-11
-
-171.14
 Art. 37
-
-Bundesversammlung
 
 Eintreten und Detailberatung
 
 1 Der Rat kann auf die Eintretensdebatte verzichten, sofern keine Anträge auf Nicht-
 
 eintreten gestellt sind.
+11
+
+171.14
+
+Bundesversammlung
+
 2 Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder
 
 in seiner Gesamtheit zu beraten.
@@ -825,14 +827,7 @@ Fragestellung
 Vor der Abstimmung gibt die Präsidentin oder der Präsident eine kurze Übersicht
 über die vorhandenen Anträge und beantragt dem Rat die Fragestellung und die
 Reihenfolge der Abstimmungen nach den Artikeln 78 und 79 ParlG.
-
-12
-
-Geschäftsreglement des Ständerates
-
 Art. 43
-
-171.14
 
 Stimmenthaltung und Begründung der Stimmabgabe
 
@@ -840,6 +835,13 @@ Stimmenthaltung und Begründung der Stimmabgabe
 2 Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über
 
 einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der
+
+12
+
+Geschäftsreglement des Ständerates
+
+171.14
+
 Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung12
 erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
 Art. 4413
@@ -886,11 +888,6 @@ wenn mindestens zehn Ratsmitglieder dies verlangen.
 
 5 Auf der Namensliste wird für jedes Ratsmitglied vermerkt, ob es:
 
-12
-13
-14
-15
-
 a.
 
 Ja stimmt;
@@ -911,10 +908,22 @@ e.
 
 entschuldigt ist.
 
+6 Als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für einen ganzen
+
+Sitzungstag aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60
+ParlG oder wegen Todesfalls im engen Familienkreis, Mutterschaft, Unfall oder
+Krankheit abgemeldet hat.16
+12
+13
+14
+15
+16
+
 SR 101
 Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
 Eingefügt durch Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
 SR 101
+Fassung gemäss Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
 
 13
 
@@ -922,21 +931,20 @@ SR 101
 
 Bundesversammlung
 
-6 Als entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für einen ganzen
-
-Sitzungstag aufgrund eines Auftrages einer ständigen Delegation gemäss Artikel 60
-ParlG oder wegen Mutterschaft, Unfall oder Krankheit abgemeldet hat.
+6bis Als teilweise entschuldigt gilt, wer sich spätestens bis zu Sitzungsbeginn für
+Teile des Sitzungstages aufgrund eines Auftrages eines parlamentarischen Organes
+abgemeldet hat.17
 7 Das Büro kann auf Gesuch hin eine wissenschaftliche Auswertung der nicht veröf-
 
 fentlichten Abstimmungsergebnisse bewilligen.
 Art. 45
 
-Stimmabgabe durch Handerheben16
+Stimmabgabe durch Handerheben18
 
 1 Bei Stimmabgabe durch Handerheben nach Artikel 44 Absatz 2 kann auf das
 
 Zählen der Stimmen verzichtet werden, wenn das Ergebnis einer Abstimmung
-offensichtlich ist.17
+offensichtlich ist.19
 2 Die Stimmenzahlen und die Enthaltungen sind in jedem Fall zu ermitteln bei:
 
 a.
@@ -950,9 +958,9 @@ Schlussabstimmungen;
 c.
 
 Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder
-gemäss Artikel 159 Absatz 3 der Bundesverfassung18 erforderlich ist.
+gemäss Artikel 159 Absatz 3 der Bundesverfassung20 erforderlich ist.
 
-Art. 4619
+Art. 4621
 
 Namensaufruf
 
@@ -974,13 +982,15 @@ ergebnis mit.
 
 geheime Beratungen.
 
-16
 17
 18
 19
+20
+21
 
 14
 
+Eingefügt durch Ziff. I des Beschlusses vom 20. März 2015 (Anpassung der Entschuldigungsgründe), in Kraft seit 1. Juni 2015 (AS 2015 1295; BBl 2015 2239).
 Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
 Fassung gemäss Ziff. I des Beschlusses vom 22. März 2013 (Elektronische Abstimmungsanlage), in Kraft seit 1. März 2014 (AS 2014 251; BBl 2012 9463).
 SR 101
@@ -1073,7 +1083,7 @@ Art. 49
 
 Aufhebung bisherigen Rechts
 
-Das Geschäftsreglement des Ständerates vom 24. September 198620 wird aufgehoben.
+Das Geschäftsreglement des Ständerates vom 24. September 198622 wird aufgehoben.
 Art. 50
 
 Inkrafttreten
@@ -1081,7 +1091,7 @@ Inkrafttreten
 Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember
 2003 in Kraft.
 
-20
+22
 
 16
 
