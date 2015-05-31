@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.110"
 title: "Regolamento della legge della scuola"
 lang: "it"
-version: "2014-12-30"
-source: "https://www.lexfind.ch/tolv/114172/it"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/114174/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21032"
 format: "pdf"
 ---
@@ -944,19 +944,21 @@ Il Dipartimento pubblica annualmente l’elenco delle scuole private elementari 
 parificate e non parificate.
 65
 
-Aiuto allo studio
-66
 Art. 77
-La concessione dell’aiuto allo studio previsto dall’art. 84 della legge è disciplinata all’art. 26
-del regolamento delle borse di studio del 17 aprile 2012.
+
+…
+
 Art. 78
+
+…
+
 Art. 79
 
-67
+…
 
-…
-68
-…
+66
+
+67
 
 Passaggio di allievi dalle scuole elementari e medie
 non parificate alle scuole obbligatorie pubbliche o
@@ -965,44 +967,41 @@ private parificate (art. 85 cpv. 2 Lsc)
 Art. 80
 obbligatorie pubbliche o private parificate è subordinato al superamento di una prova di accertamento.
 2I criteri della prova sono definiti:
-69
+68
 a) dal collegio degli ispettori per le scuole elementari;
 b) dalla conferenza cantonale dei direttori di scuola media, in collaborazione con gli esperti di
 materia, per la scuola media.
-
+3Le prove di accertamento sono organizzate dall’ispettorato, rispettivamente dalla direzione della
+scuola media interessata, in base alle modalità stabilite dai rispettivi regolamenti di applicazione delle
+69
+leggi speciali.
 64
 
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-Nota marginale modificata dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417.
+Art. abrogato dal R 15.4.2015; in vigore dal 1.6.2015 - BU 2015, 199; precedenti modifiche: BU 2003,
+417; BU 2012, 282.
 66
-Art. modificato dal R 26.6.2012; in vigore dal 1.8.2012 - BU 2012, 282; precedente modifica: BU 2003,
-417.
-67
 Art. abrogato dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417; precedente modifica: BU 1994, 77;
 BU 2002, 76; BU 2003, 369.
-68
+67
 Art. abrogato dal R 2.12.2003; in vigore dal 1.1.2004 - BU 2003, 417.
-69
+68
 Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
 65
 
-3Le prove di accertamento sono organizzate dall’ispettorato, rispettivamente dalla direzione della
-
-scuola media interessata, in base alle modalità stabilite dai rispettivi regolamenti di applicazione delle
-70
-leggi speciali.
 4Il passaggio ha luogo, di regola, alla fine dell’anno scolastico.
+
 Passaggio di allievi dalle scuole medie non parificate e
 dalle scuole medie superiori private alle scuole medie
 superiori pubbliche (art. 85 cpv. 3 Lsc)
 1Il passaggio di allievi dalle scuole medie non parificate e dalle scuole medie superiori
 Art. 81
-71
+70
 private alle scuole medie superiori pubbliche è subordinato al superamento di esami d’ammissione.
 2Gli esami d’ammissione sono organizzati entro la fine di agosto, di regola in ogni istituto di scuola
 media superiore, in base alle modalità stabilite dai rispettivi regolamenti degli studi.
 Insegnamento presso le famiglie
-72
+71
 Art. 81a La concessione dell’autorizzazione di cui all’art. 90 della legge spetta alla Divisione della
 scuola; è data facoltà di reclamo alla stessa Divisione.
 TITOLO IV
@@ -1019,73 +1018,74 @@ b) autorità di ricorso (art. 11 e 27 Lsc)
 3Il ricorso è proponibile:
 a) all’ispettorato, per le valutazioni al termine delle classi elementari di seconda e quinta; all’Ufficio
 delle scuole comunali, per le valutazioni al termine delle classi elementari di prima, terza e
-73
+72
 quarta;
-74
+73
 b) alla direzione di istituto, in tutti gli altri casi;
-75
+74
 c) al Consiglio di Stato contro le decisioni delle due precedenti istanze.
 CAPITOLO 2
 Ricorsi in prima istanza
 Ricorsi all’ispettorato e alla direzione di istituto
-76
+75
 (art. 96 cpv. 2 Lsc)
-1
+1Hanno facoltà di ricorso gli allievi e le allieve personalmente interessate se hanno
 Art. 83
-Hanno facoltà di ricorso gli allievi e le allieve personalmente interessate se hanno
 compiuto il diciottesimo anno d’età, altrimenti i loro genitori o tutori, o i loro rappresentanti legali.
-2…77
-3…78
-70
+2…76
+3…77
+Ricevibilità e irricevibilità (art. 92 Lsc)
+
+69
 
 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
 Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-72
+71
 Art. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
 precedente modifica: BU 2003, 369.
-73
+72
 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340;
 precedenti modifiche: BU 2009, 309; BU 2012, 282.
-74
+73
 Lett. modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-75
+74
 Lett. modificata dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
-76
+75
 Nota marginale modificata dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014,
 340.
+76
+Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
 77
 Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-78
-Cpv. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-71
+70
 
-Ricevibilità e irricevibilità (art. 92 Lsc)
 1I ricorsi che non adempiono ai requisiti di cui all’art. 83 sono rinviati al ricorrente per
 Art. 84
 completazione sotto comminatoria di irricevibilità una volta trascorso il nuovo termine assegnato.
 2Ai ricorsi dichiarati irricevibili è applicabile quanto previsto dall’art. 92 Lsc.
+
 Evasione dei ricorsi
-79
+78
 1I ricorsi sono trasmessi d’ufficio per decisione all’autorità competente secondo la legge
 Art. 85
-80
+79
 (ispettorato o direzione di istituto).
 2L’ispettorato o la direzione di istituto decidono dopo avere accertato i fatti rilevanti e avere dato la
-81
+80
 possibilità al ricorrente e ai docenti di essere sentiti, per iscritto od oralmente.
 3Quando il ricorso concerne decisioni del consiglio di classe, ed esso non può riunirsi compatibilmente
 con l’urgenza di una decisione sul futuro scolastico dell’allievo, in sua vece può essere sentito il solo
 docente di classe.
 4La decisione deve essere motivata, indicare il termine di ricorso al Consiglio di Stato ed essere
-82
+81
 comunicata al ricorrente per lettera raccomandata.
 Art. 86
 Art. 87
 
-83
+82
 
 ...
-84
+83
 ...
 CAPITOLO 3
 Ricorsi in seconda istanza
@@ -1093,17 +1093,17 @@ Ricorsi in seconda istanza
 Art. 88
 Art. 89
 
-85
+84
 
 …
-86
+85
 …
 TITOLO V
 Disposizioni transitorie e finali
 
 Art. 90
 
-87
+86
 
 …
 
@@ -1122,29 +1122,32 @@ Le tasse di cui all’art. 1b si applicano per coloro che richiedono di frequent
 queste scuole a partire dall’anno scolastico 2009/10; per coloro che già frequentano nel 2008/09
 queste scuole si applicano - fino alla conclusione degli studi presso le scuole interessate - le tasse
 precedentemente previste.
-79
+Tasse precedenti:
+a) scuola media
+fr. 4000.-78
 
 Art. modificato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-81
+80
 Cpv. modificato dal R 1.7.2014; in vigore a partire dall’anno scolastico 2014/2015 - BU 2014, 340.
-82
+81
 Cpv. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 309.
+82
+Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
 83
 Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
 84
-Art. abrogato dal R 7.6.1995; in vigore dal 13.6.1995 - BU 1995, 303.
-85
 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118; precedente modifica: BU 2009, 309.
-86
+85
 Art. abrogato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 118.
-87
+86
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 369.
-80
+79
 
-Tasse precedenti:
-a) scuola media
-fr. 4000.-b) scuole medie superiori e scuole speciali da fr. 5000.-- a fr. 7000.-c) scuole professionali
+b)
+c)
+
+scuole medie superiori e scuole speciali da fr. 5000.-- a fr. 7000.-scuole professionali
 da fr. 3000.-- a fr. 7000.--
 
 BU 2009, 179.
