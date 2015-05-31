@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.3"
 title: "Gesetz über die Urnenabstimmungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/80166/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/80171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16194"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gesetz
 über die Urnenabstimmungen
-vom 4. Juli 1971 (Stand 1. Januar 2015)
+vom 4. Juli 1971 (Stand 1. Juni 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 28. Oktober 19691 Kenntnis genommen und
@@ -43,10 +43,6 @@ Abstimmungen im Sinne dieses Erlasses sind sowohl die Wahlen als auch die
 Entscheide über Sachvorlagen.
 2
 
-Die Wahlen der Kreisgerichte unterstehen den Vorschriften über die kantonalen
-Abstimmungen.
-3
-
 1
 2
 3
@@ -61,6 +57,10 @@ Vom Grossen Rat erlassen am 17. Februar 1971; in der Volksabstimmung angenommen 
 nGS 42–84
 
 125.3
+Die Wahlen der Kreisgerichte unterstehen den Vorschriften über die kantonalen
+Abstimmungen.
+3
+
 Art. 2*
 
 b) Übertragung
@@ -107,8 +107,19 @@ Die eidgenössischen und die kantonalen Volksabstimmungen werden in den politisc
 
 2
 
+5
+6
+7
+
+2
+
 In allen Gemeinden ist an den gleichen Tagen abzustimmen.
 
+sGS 173 und 175.
+sGS 111.1.
+Art. 360 ff. ZGB, SR 210.
+
+125.3
 Art. 5
 
 Stimmregister
@@ -119,17 +130,6 @@ eingetragen, die an den Abstimmungen des Bundes, des Kantons und der
 Gemeinde teilzunehmen berechtigt sind.
 1
 
-5
-6
-7
-
-2
-
-sGS 173 und 175.
-sGS 111.1.
-Art. 360 ff. ZGB, SR 210.
-
-125.3
 Über die nur im Bund Stimmberechtigten ist für jede eidgenössische Abstimmung ein besonderes Verzeichnis aufzunehmen.
 2
 
@@ -186,13 +186,14 @@ Weibel sind nicht wählbar.*
 2
 
 Art. 7
+1
 
 b) Urnendienst
 
-1
-
 Der Rat bietet die Stimmenzähler von Fall zu Fall zum Urnendienst auf.*
+3
 
+125.3
 2
 
 Für jede Urne sind mindestens zwei Stimmenzähler aufzubieten.
@@ -201,9 +202,6 @@ Für jede Urne sind mindestens zwei Stimmenzähler aufzubieten.
 
 Präsident und Schreiber des Stimmbüros sind vom Urnendienst ausgeschlossen.
 
-3
-
-125.3
 Art. 8
 
 c) Stimmbüro
@@ -260,16 +258,16 @@ Die Standorte und Öffnungszeiten der Urnen sind vom Rat so anzusetzen, dass
 nach Möglichkeit alle Stimmberechtigten an der Abstimmung teilnehmen können.*
 2
 
+4
+
+125.3
 Art. 12*
 1
-
-4
 
 b) Sonntag
 
 Am Abstimmungssonntag sind die Urnen spätestens um 12.00 Uhr zu schliessen.
 
-125.3
 Art. 13*
 
 c) Vortage
@@ -327,13 +325,13 @@ Blockschrift ein und fügt den Zusatz «im Auftrag» sowie ihre eigene Unterschr
 bei.*
 2
 
+5
+
+125.3
 Stimmkuvert, Erklärung und Stimmausweis werden in ein Zustellkuvert gelegt.
 Vorbehalten bleibt Art. 5ter Abs. 1 Bst. c und Abs. 2 dieses Gesetzes.*
 3
 
-5
-
-125.3
 Das Zustellkuvert wird mit dem Vermerk «Briefliche Stimmabgabe» versehen
 und an die von der Gemeinde bezeichnete Stelle adressiert. Es kann der Post oder
 den Stimmenzählern an der Urne übergeben oder in den vom Rat bezeichneten
@@ -383,16 +381,16 @@ b) Kantonsrat und Regierung;
 c) Parlament und Rat, wenn die Gemeindeordnung keine andere Regelung vorsieht.
 2
 
+6
+
+125.3
 Art. 18
 1
-
-6
 
 Ersatzwahlen
 
 Wird nach der Erneuerungswahl ein Amt frei, so ist eine Ersatzwahl anzuordnen.
 
-125.3
 Das zuständige Departement 8 ordnet die kantonalen Ersatzwahlen, der Rat die
 Ersatzwahlen von Gemeindebehörden an.*
 2
@@ -437,31 +435,32 @@ Art. 20bis*
 Wahlvorschläge
 a) Gültigkeit
 
-Für Behörden, deren Mitglieder im Majorzwahlverfahren gewählt werden, können Wahlvorschläge eingereicht werden. Dem Wahlvorschlag für den Kreisgerichtspräsidenten sind die Belege für die Erfüllung der Wahlvoraussetzungen nach
-Art. 26 des Gerichtsgesetzes beizulegen.
+Für Behörden, deren Mitglieder im Majorzwahlverfahren gewählt werden, können Wahlvorschläge eingereicht werden. Den Wahlvorschlägen für den Kreisgerichtspräsidenten sowie die hauptamtlichen und teilamtlichen Richter des Kreisgerichtes sind die Belege für die Erfüllung der Wahlvoraussetzungen nach Art. 26 des
+Gerichtsgesetzes beizulegen.9*
 1
 
+8
+9
+
+Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
+Siehe jedoch Ziff. 3 der Übergangsbestimmungen des IV. Nachtrags zum Gerichtsgesetz vom
+1. Juni 2008, nGS 44–52.
+
+7
+
+125.3
 Wahlvorschläge sind gültig, wenn sie:
 a) innert der angesetzten Frist der zuständigen Stelle der Gemeinde, bei kantonalen Wahlen dem zuständigen Departement eingereicht werden;
 b) unterzeichnet sind:
 1. von wenigstens 15 Stimmberechtigten des Wahlkreises bei der Wahl in
 Gemeindebehörden und Kreisgerichte;
-2
-
-8
-
-Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
-
-7
-
-125.3
-2.
-
-von wenigstens 15 in kantonalen Angelegenheiten Stimmberechtigten bei
+2. von wenigstens 15 in kantonalen Angelegenheiten Stimmberechtigten bei
 der Wahl von Mitgliedern der Regierung und des Ständerates;
 bbis) höchstens gleich viele Kandidaten enthalten, als Mandate zu vergeben sind;
 c) ausschliesslich wählbare Kandidaten enthalten;
 d) ausschliesslich Kandidaten enthalten, die ihrer Kandidatur zugestimmt haben.
+2
+
 Art. 20bisa* b) Vertreter
 Die Unterzeichner bestimmen einen Vertreter und einen Stellvertreter des Wahlvorschlags. Verzichten sie darauf, gelten die erste und zweite unterzeichnete Person
 als Vertreter und Stellvertreter.
@@ -490,6 +489,9 @@ a) bei der Wahl der Mitglieder von Ständerat und Regierung sowie von Kreisgeric
 b)* bei der Wahl von Gemeindebehörden in den amtlichen Publikationsorganen.
 2
 
+8
+
+125.3
 Art. 21
 
 Abgabe von Adressen
@@ -497,9 +499,6 @@ Abgabe von Adressen
 Der Stimmregisterführer hat die Adressen der Stimmberechtigten gegen Bezahlung der Selbstkosten abzugeben, wenn sie für die Abstimmungswerbung verwendet werden.
 1
 
-8
-
-125.3
 Art. 22*
 
 Stimmmaterial
@@ -546,6 +545,9 @@ Der Stimmzettel enthält bei Sachabstimmungen die Abstimmungsfrage und den
 Raum zur Beantwortung.
 1
 
+9
+
+125.3
 Er enthält bei Majorzwahlen:
 a) die auf den gültigen Wahlvorschlägen aufgeführten Namen in alphabetischer
 Reihenfolge, zuerst die bisherigen Kandidaten, und mit fortlaufender Nummerierung;
@@ -553,13 +555,20 @@ b) leere Linien in der Zahl der zu wählenden Kandidaten;
 c) neben jedem Namen und jeder leeren Linie ein Kästchen zum Ankreuzen.
 2
 
+Art. 23ter*
+
+c) Wahl des Kreisgerichtes
+
+Für die Wahl des Kreisgerichtes werden gesonderte Stimmzettel verwendet für:
+a) Präsidentin oder Präsident;
+b) hauptamtliche und teilamtliche Richterinnen oder Richter;
+c) nebenamtliche Richterinnen oder Richter.
+1
+
 Art. 24*
 
 …
 
-9
-
-125.3
 Art. 24bis*
 
 …
@@ -600,6 +609,9 @@ angekreuzt sind;
 b) Kandidatennamen sowie Namen von anderen wählbaren Personen, die angekreuzt und zugleich gestrichen sind.
 1
 
+10
+
+125.3
 Art. 26*
 
 b) Auflage
@@ -631,9 +643,6 @@ jede Wahl und für jede Sachvorlage legen kann. Dann wirft der Stimmende das
 Kuvert in die Urne.
 2
 
-10
-
-125.3
 Fallen mehrere Abstimmungen zusammen, an denen Stimmende mit unterschiedlicher Stimmberechtigung teilnehmen, so sind Kuverte verschiedener Farbe
 zu verwenden.
 3
@@ -665,6 +674,9 @@ Niemand darf sich länger als nötig im Urnenraum oder bei der Wanderurne
 aufhalten.
 4
 
+11
+
+125.3
 Art. 30
 
 b) ausserhalb der Öffnungszeit
@@ -691,9 +703,6 @@ b) Gaben oder Unterschriften zu sammeln;
 c) Getränke oder Speisen anzubieten.
 2
 
-11
-
-125.3
 4. Ermittlung des Abstimmungsergebnisses
 Art. 32*
 
@@ -728,6 +737,9 @@ Im ersten Wahlgang entscheidet das absolute Mehr. Es ist erreicht, wenn ein Kand
 
 Das absolute Mehr wird für die Wahl jeder Behörde gesondert berechnet.
 
+12
+
+125.3
 Im zweiten Wahlgang ist das relative Mehr massgebend. Gewählt sind die Kandidaten mit den höchsten Stimmenzahlen.
 3
 
@@ -754,12 +766,9 @@ c) Bereinigung der gültigen Stimmzettel
 Auf den Stimmzetteln sind vom Stimmbüro zu streichen:
 a) die Kandidatennamen, soweit sie mehr als einmal geschrieben sind;
 b) Namen, die unleserlich sind oder den Kandidaten nicht genügend klar bezeichnen;
+bbis) Namen von nicht wählbaren Personen.
 1
 
-12
-
-125.3
-bbis) Namen von nicht wählbaren Personen.
 Art. 36
 
 Sachabstimmungen
@@ -789,6 +798,9 @@ d) Gemeindeabstimmungen.
 Das Stimmbüro kann den Beginn der Zählarbeiten auf den Vormittag des Abstimmungssonntags festsetzen. Es stellt sicher, dass keine Teilergebnisse an die Öffentlichkeit gelangen.
 3
 
+13
+
+125.3
 Art. 38
 
 b) Auszählung
@@ -821,9 +833,6 @@ Ein sehr knappes Abstimmungsergebnis ist nachzuzählen, bevor es zu Protokoll
 genommen wird.*
 4
 
-13
-
-125.3
 Art. 40*
 
 d) Protokoll
@@ -854,6 +863,9 @@ rechtskräftigen Erledigung von Beschwerden, wenigstens aber einen Monat lang,
 von der Gemeinde aufzubewahren.
 3
 
+14
+
+125.3
 Art. 41bis*
 
 f) Vorbehalt
@@ -864,32 +876,21 @@ Auszählung abweichend vom Gesetz durch Reglement ordnen.
 
 2
 
-Das Reglement bedarf der Genehmigung des zuständigen Departementes. 9
+Das Reglement bedarf der Genehmigung des zuständigen Departementes. 10
 
 Art. 42*
 
 Kantonales Ergebnis
 
 Das Stimmbüro meldet unverzüglich:
-a) dem zuständigen Departement 10 die Ergebnisse der eidgenössischen und der
+a) dem zuständigen Departement 11 die Ergebnisse der eidgenössischen und der
 kantonalen Abstimmungen;
-b) dem zuständigen Departement11 zuhanden des Wahlbüros die Ergebnisse der
+b) dem zuständigen Departement12 zuhanden des Wahlbüros die Ergebnisse der
 National- und der Kantonsratswahlen;
 c)* …
 1
 
-9
-10
-11
-
-14
-
-Departement des Innern und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
-Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
-
-125.3
-Das zuständige Departement 12 stellt das kantonale Abstimmungsergebnis vorläufig zusammen. Die Regierung lässt es aufgrund der Abstimmungsprotokolle der
+Das zuständige Departement 13 stellt das kantonale Abstimmungsergebnis vorläufig zusammen. Die Regierung lässt es aufgrund der Abstimmungsprotokolle der
 Gemeinden endgültig feststellen.
 2
 
@@ -904,7 +905,7 @@ Das Stimmbüro gibt das Ergebnis von Gemeindeabstimmungen bekannt. Der Rat
 bezeichnet die Form der Bekanntgabe.*
 1
 
-In eidgenössischen und kantonalen Abstimmungen gibt das zuständige Departement13, das vorläufige kantonale Ergebnis bekannt.*
+In eidgenössischen und kantonalen Abstimmungen gibt das zuständige Departement14, das vorläufige kantonale Ergebnis bekannt.*
 2
 
 Die Regierung lässt aufgrund der Protokolle das kantonale Abstimmungsergebnis
@@ -916,10 +917,27 @@ Art. 44
 Wahlanzeige*
 
 Dem vom Volk in eine kantonale Behörde oder in den Ständerat Gewählten zeigt
-das zuständige Departement 14, dem durch die Bürgerschaft einer Gemeinde
+das zuständige Departement 15, dem durch die Bürgerschaft einer Gemeinde
 Gewählten der Rat die Wahl schriftlich an.
 1
 
+10
+11
+12
+13
+14
+15
+
+Departement des Innern und Militär; Art. 22 lit. a GeschR, sGS 141.3.
+Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
+Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
+Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
+Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
+Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
+
+15
+
+125.3
 Art. 45
 
 Wahlablehnung und Rücktritt
@@ -946,17 +964,6 @@ Die Beschwerde ist innert dreier Tage seit Bekanntwerden des Beschwerdegrundes s
 Darstellung des Sachverhaltes und eine Begründung enthalten. Sie ist zu unterzeichnen.*
 2
 
-12
-13
-14
-
-Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
-Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
-Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
-
-15
-
-125.3
 Beschwerdegründe sind Unregelmässigkeiten, die bei der Vorbereitung oder
 Durchführung der Abstimmung vorgekommen sind. Als Kassationsgründe gelten
 sie, wenn sie von entscheidendem Einfluss auf das Abstimmungsergebnis gewesen
@@ -976,10 +983,10 @@ Art. 49*
 
 …
 
-(2.6.)
-
 III. Proporzwahlen
 Art. 50*
+
+(2.6.)
 
 (3.)
 
@@ -992,6 +999,9 @@ Die Stimmberechtigten erhalten mit dem leeren Stimmzettel der Nationalratswahlen
 Zusätzliche amtlich veröffentlichte Wahllisten werden zu den Selbstkosten abgegeben, wenn sie innert gesetzter Frist bestellt werden.
 2
 
+16
+
+125.3
 Art. 51*
 
 b) kantonales Wahlbüro
@@ -1001,7 +1011,7 @@ ein kantonales Wahlbüro. Die politischen Parteien sollen angemessen vertreten
 sein.
 1
 
-Das kantonale Wahlbüro ermittelt unter Mitwirkung des zuständigen Departementes15 die Wahlergebnisse der Wahlkreise und des Kantons.
+Das kantonale Wahlbüro ermittelt unter Mitwirkung des zuständigen Departementes16 die Wahlergebnisse der Wahlkreise und des Kantons.
 2
 
 Art. 52
@@ -1009,17 +1019,8 @@ Art. 52
 
 Nationalrat
 
-Das zuständige Departement 16 leitet das Vorverfahren der Nationalratswahlen.
+Das zuständige Departement 17 leitet das Vorverfahren der Nationalratswahlen.
 
-15
-16
-
-16
-
-Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
-Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
-
-125.3
 Art. 53*
 
 Kantonsrat
@@ -1042,7 +1043,7 @@ b) anwendbares Verfahrensrecht
 
 Die Mitglieder des Kantonsrates werden in sachgemässer Anwendung des in der
 Bundesgesetzgebung über die Wahl des Nationalrates vorgesehenen Verfahrens
-gewählt.17
+gewählt.18
 1
 
 2
@@ -1063,6 +1064,17 @@ cbis) Listenverbindungen
 Unterzeichner von Wahlvorschlägen oder ihre Vertreter können übereinstimmend erklären, dass ihre Wahlvorschläge miteinander eine Listenverbindung bilden. Unterlistenverbindungen sind nicht zulässig.
 1
 
+16
+17
+18
+
+Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
+Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
+Art. 13 bis 30 VV zum UAG, sGS 125.31; vgl. BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1, und eidgV über die politischen Rechte vom 24. Mai 1978, SR 161.11.
+
+17
+
+125.3
 Gültig sind Listenverbindungen zwischen Wahlvorschlägen gleicher Bezeichnung, wenn diese sich nur durch einen Zusatz zur Kennzeichnung des Geschlechtes, der Flügel einer Gruppierung, der Region oder des Alters unterscheiden.
 2
 
@@ -1086,14 +1098,6 @@ Art. 57*
 Verfassungsrat
 
 Für den Verfassungsrat gelten die gleichen Vorschriften wie für den Kantonsrat.
-
-17
-
-Art. 13 bis 30 VV zum UAG, sGS 125.31; vgl. BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1, und eidgV über die politischen Rechte vom 24. Mai 1978, SR 161.11.
-
-17
-
-125.3
 
 IV. Wahl der eidgenössischen Geschworenen
 Art. 58*
@@ -1139,6 +1143,9 @@ d) …
 e) vorsätzlich den Zugang zu den Urnen behindert oder stört.
 1
 
+18
+
+125.3
 In leichten Fällen kann anstelle der Busse eine Verwarnung ausgesprochen werden.
 2
 
@@ -1148,15 +1155,7 @@ Versuch und Gehilfenschaft sind strafbar.
 
 4
 
-Art. 279 ff. des Schweizerischen Strafgesetzbuches 18 bleiben vorbehalten.
-
-18
-
-18
-
-SR 311.0.
-
-125.3
+Art. 279 ff. des Schweizerischen Strafgesetzbuches 19 bleiben vorbehalten.
 
 VI. Schlussbestimmungen
 Art. 65*
@@ -1175,17 +1174,17 @@ c) weitere Vorschriften, soweit sie der Vollzug dieses Gesetzes erfordert.
 
 Art. 66
 
-19
+20
 
 Art. 67
 
-20
+21
 
 Art. 68
 
 Aufhebung bisherigen Rechts
 
-Das Gesetz über die Urnenabstimmungen vom 9. August 1954 21 wird aufgehoben.
+Das Gesetz über die Urnenabstimmungen vom 9. August 1954 22 wird aufgehoben.
 1
 
 Art. 69
@@ -1198,7 +1197,9 @@ Die Regierung bestimmt, wann dieses Gesetz in Vollzug tritt.*
 19
 20
 21
+22
 
+SR 311.0.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 bGS 1, 68; nGS 2, 160.
@@ -1245,7 +1246,7 @@ Art. 18, Abs. 2
 Art. 18, Abs. 3
 Art. 20
 Art. 20bis
-Art. 20bisa
+Art. 20bis, Abs. 1
 
 20
 
@@ -1381,7 +1382,7 @@ keine Angabe
 24–53
 41–63
 44–52
-41–63
+2015-049
 
 11.01.1979
 07.08.2012
@@ -1395,7 +1396,7 @@ keine Angabe
 09.11.1989
 30.05.2006
 01.06.2008
-30.05.2006
+29.04.2014
 
 keine Angabe
 01.01.2013
@@ -1409,10 +1410,11 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
+01.06.2015
 
 125.3
 Bestimmung
+Art. 20bisa
 Art. 20ter
 Art. 20quater
 Art. 20quater, Abs. 2, b)
@@ -1420,6 +1422,7 @@ Art. 22
 Art. 23
 Art. 23, Abs. 3
 Art. 23bis
+Art. 23ter
 Art. 24
 Art. 24bis
 Art. 24ter
@@ -1452,8 +1455,6 @@ Art. 43, Abs. 2
 Art. 43, Abs. 3
 Art. 44
 Art. 46
-Art. 46, Abs. 1
-Art. 46, Abs. 1
 
 Änderungstyp
 geändert
@@ -1461,6 +1462,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 aufgehoben
@@ -1494,11 +1497,10 @@ geändert
 geändert
 geändert
 Artikeltitel geändert
-geändert
-geändert
 geändert
 
 nGS-Fundstelle
+41–63
 44–52
 44–52
 2014-057
@@ -1506,6 +1508,7 @@ nGS-Fundstelle
 41–63
 2014-057
 41–63
+2015-049
 41–63
 41–63
 41–63
@@ -1520,6 +1523,7 @@ nGS-Fundstelle
 2014-057
 
 Erlassdatum
+30.05.2006
 01.06.2008
 01.06.2008
 05.08.2014
@@ -1527,6 +1531,7 @@ Erlassdatum
 30.05.2006
 05.08.2014
 30.05.2006
+29.04.2014
 30.05.2006
 30.05.2006
 30.05.2006
@@ -1543,11 +1548,13 @@ Erlassdatum
 Vollzugsbeginn
 keine Angabe
 keine Angabe
-01.01.2015
-keine Angabe
 keine Angabe
 01.01.2015
 keine Angabe
+keine Angabe
+01.01.2015
+keine Angabe
+01.06.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1622,21 +1629,17 @@ keine Angabe
 keine Angabe
 
 14–9
-15–59
-34–42
 
 11.01.1979
-23.08.1979
-01.04.1999
 
-keine Angabe
-01.01.1981
 keine Angabe
 
 21
 
 125.3
 Bestimmung
+Art. 46, Abs. 1
+Art. 46, Abs. 1
 Art. 46, Abs. 2
 Art. 46, Abs. 3
 Art. 47
@@ -1663,6 +1666,8 @@ Art. 69, Abs. 1
 Änderungstyp
 geändert
 geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1685,6 +1690,8 @@ geändert
 geändert
 
 nGS-Fundstelle
+15–59
+34–42
 14–9
 14–9
 38–39
@@ -1709,6 +1716,8 @@ nGS-Fundstelle
 34–42
 
 Erlassdatum
+23.08.1979
+01.04.1999
 11.01.1979
 11.01.1979
 03.04.2003
@@ -1733,6 +1742,8 @@ Erlassdatum
 01.04.1999
 
 Vollzugsbeginn
+01.01.1981
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1771,7 +1782,6 @@ aufgehoben
 aufgehoben
 geändert
 geändert
-geändert
 
 nGS-Fundstelle
 42–84
@@ -1787,7 +1797,6 @@ nGS-Fundstelle
 14–9
 14–9
 15–59
-24–53
 24–53
 
 * Änderungstabelle - Nach Erlassdatum
@@ -1805,7 +1814,6 @@ Erlassdatum
 11.01.1979
 11.01.1979
 23.08.1979
-09.11.1989
 09.11.1989
 
 22
@@ -1825,7 +1833,6 @@ keine Angabe
 keine Angabe
 01.01.1981
 keine Angabe
-keine Angabe
 
 Bestimmung
 Erlass
@@ -1842,14 +1849,16 @@ Art. 62
 Art. 63
 Art. 46, Abs. 1
 Art. 2
-Art. 3, Abs. 1
 
 125.3
 Erlassdatum Vollzugsbeginn
 09.11.1989
 keine Angabe
+09.11.1989
+keine Angabe
 
 Bestimmung
+Art. 3, Abs. 1
 Art. 5
 
 09.11.1989
@@ -1954,9 +1963,7 @@ Art. 16
 01.04.1999
 01.04.1999
 07.01.2002
-03.04.2003
 
-keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1976,44 +1983,43 @@ Art. 43, Abs. 3
 Art. 46, Abs. 1
 Art. 69, Abs. 1
 Art. 37
-Art. 5bis
 
 Änderungstyp
-Artikeltitel geändert
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
 geändert
 Artikeltitel geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+Artikeltitel geändert
 Artikeltitel geändert
 geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -2021,6 +2027,7 @@ geändert
 geändert
 
 nGS-Fundstelle
+24–53
 24–53
 24–53
 24–53
@@ -2060,12 +2067,12 @@ nGS-Fundstelle
 34–42
 34–42
 38–54
-38–39
 
 23
 
 125.3
 Erlassdatum
+03.04.2003
 03.04.2003
 03.04.2003
 03.04.2003
@@ -2104,8 +2111,8 @@ Erlassdatum
 16.06.2009
 24.04.2012
 07.08.2012
-05.08.2014
-05.08.2014
+29.04.2014
+29.04.2014
 05.08.2014
 05.08.2014
 
@@ -2148,14 +2155,16 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
 01.01.2013
 01.01.2013
-01.01.2015
-01.01.2015
+01.06.2015
+01.06.2015
 01.01.2015
 01.01.2015
 
 Bestimmung
+Art. 5bis
 Art. 15
 Art. 16ter
 Art. 17
@@ -2194,12 +2203,13 @@ Art. 16quater
 Art. 65
 Art. 3bis
 Art. 16bis
+Art. 20bis, Abs. 1
+Art. 23ter
 Art. 5ter, Abs. 1, c)
 Art. 5ter, Abs. 2
-Art. 20quater, Abs. 2, b)
-Art. 23, Abs. 3
 
 Änderungstyp
+geändert
 aufgehoben
 geändert
 geändert
@@ -2239,11 +2249,12 @@ geändert
 eingefügt
 geändert
 geändert
-aufgehoben
-geändert
 eingefügt
+geändert
+aufgehoben
 
 nGS-Fundstelle
+38–39
 38–39
 38–39
 38–39
@@ -2282,34 +2293,46 @@ nGS-Fundstelle
 44–96
 47–149
 47–139
-2014-057
-2014-057
+2015-049
+2015-049
 2014-057
 2014-057
 
 125.3
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 05.08.2014
+05.08.2014
+05.08.2014
+
+Vollzugsbeginn
+01.01.2015
+01.01.2015
 01.01.2015
 
 Bestimmung
+Art. 20quater, Abs. 2, b)
+Art. 23, Abs. 3
 Art. 33
 
 05.08.2014
 05.08.2014
 
+01.01.2015
+01.01.2015
+
 Art. 34, Abs. 3
 Art. 43, Abs. 1
 
-01.01.2015
-01.01.2015
-
 Änderungstyp
+geändert
+eingefügt
 Artikeltitel geändert
 geändert
 geändert
 
 nGS-Fundstelle
+2014-057
+2014-057
 2014-057
 2014-057
 2014-057
