@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Verordnung vom 9. Mai 2012 über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)"
 short: "ESV"
 lang: "de"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20120601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-329-20120601-de-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-329-20150601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,18 +17,18 @@ in geschlossenen Systemen
 814.912
 
 (Einschliessungsverordnung, ESV)
-vom 9. Mai 2012 (Stand am 1. Juni 2012)
+vom 9. Mai 2012 (Stand am 1. Januar 2020)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 29b Absätze 2 und 3, 29f, 38 Absatz 3, 39 Absatz 1,
-41 Absätze 2 und 3, 44 Absatz 3, 46 Absätze 2 und 3, 48 Absatz 2 und 59b
+41 Absätze 2 und 3, 44 Absatz 3, 46 Absätze 2 und 3, 48 Absatz 2 sowie 59b
 des Umweltschutzgesetzes vom 7. Oktober 19831 (USG),
-die Artikel 10 Absatz 2, 14, 19, 20, 24 Absätze 2 und 3, 25 und 34
+auf die Artikel 10 Absatz 2, 14, 19, 20, 24 Absätze 2 und 3, 25 und 34
 des Gentechnikgesetzes vom 21. März 20032 (GTG)
-und die Artikel 29c Absätze 2 und 3 sowie 29d des Epidemiengesetzes
-vom 18. Dezember 19703
+und auf die Artikel 26 Absätze 2 und 3, 29 sowie 78 Absatz 1 des
+Epidemiengesetzes vom 28. September 20123
 sowie in Ausführung der Artikel 8 Buchstaben g, h und l sowie 19 Absatz 4
-des Übereinkommens vom 5. Juni 19924 über die biologische Vielfalt,
+des Übereinkommens vom 5. Juni 19924 über die Biologische Vielfalt,5
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -51,7 +51,7 @@ Systemen.
 men bestimmt sind, gelten nur die Artikel 4, 15 und 25.
 3 Für den Umgang mit Organismen in der Umwelt gilt die Freisetzungsverordnung
 
-vom 10. September 20085.
+vom 10. September 20086.
 AS 2012 2777
 1
 SR 814.01
@@ -62,6 +62,9 @@ SR 818.101
 4
 SR 0.451.43
 5
+Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+6
 SR 814.911
 
 1
@@ -72,23 +75,35 @@ Schutz des ökologischen Gleichgewichts
 
 4 Für den Schutz der Bevölkerung und der Umwelt vor schweren Schädigungen
 
-infolge von Störfällen mit Mikroorganismen gilt die Störfallverordnung vom
-27. Februar 19916.
+infolge von Störfällen mit Organismen gilt die Störfallverordnung vom 27. Februar
+19917.8
 5 Für den Arbeitnehmerschutz beim Umgang mit Mikroorganismen gilt die Verord-
 
-nung vom 25. August 19997 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen.
-6 Diese Verordnung gilt nicht für den Umgang mit Organismen gemäss der Verord-
+nung vom 25. August 19999 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen.
+6 Diese Verordnung gilt nicht für den Umgang mit Organismen:
 
-nung vom 17. Oktober 20018 über klinische Versuche mit Heilmitteln.
+a.
+
+nach der Verordnung vom 20. September 201310 über klinische Versuche in
+der Humanforschung;
+
+b.
+
+bei der Eigenanwendung von Medizinprodukten zur In-vitro-Diagnostik, deren Abgabe nach Artikel 17 Absatz 3 der Medizinprodukteverordnung vom
+17. Oktober 200111 bewilligt ist.12
+
 Art. 3
 
 Begriffe
 
 Im Sinne dieser Verordnung gelten als:
 
-6
 7
 8
+9
+10
+11
+12
 
 2
 
@@ -118,18 +133,27 @@ f.
 
 gebietsfremde Organismen: Organismen einer Art, Unterart oder tieferen
 taxonomischen Einheit, wenn:
-1. deren natürliches Verbreitungsgebiet weder in der Schweiz noch in den
-übrigen EFTA- und den EU-Mitgliedstaaten (ohne Überseegebiete)
-liegt, und
-2. sie nicht für die Verwendung in der Landwirtschaft oder dem produzierenden Gartenbau derart gezüchtet worden sind, dass ihre Überlebensfähigkeit in der Natur vermindert ist;
 
 SR 814.012
+Fassung gemäss Ziff. III 2 der V vom 29. April 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1337).
 SR 832.321
-SR 812.214.2
+SR 810.305
+SR 812.213
+Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
 
 Einschliessungsverordnung
 
+1.
+2.
+
 814.912
+
+deren natürliches Verbreitungsgebiet weder in der Schweiz noch in den
+übrigen EFTA- und den EU-Mitgliedstaaten (ohne Überseegebiete)
+liegt, und
+sie nicht für die Verwendung in der Landwirtschaft oder dem produzierenden Gartenbau derart gezüchtet worden sind, dass ihre Überlebensfähigkeit in der Natur vermindert ist;
 
 g.
 
@@ -149,7 +173,12 @@ oder verhindert;
 i.
 
 Umgang: jede beabsichtigte Tätigkeit mit Organismen, insbesondere das
-Verwenden, Verarbeiten, Vermehren, Verändern, Nachweisen, Transportieren, Lagern oder Entsorgen.
+Verwenden, Verarbeiten, Vermehren, Verändern, Nachweisen, Transportieren, Lagern oder Entsorgen;
+
+j.13 missbräuchliche Verwendung: der Umgang mit einschliessungspflichtigen
+Organismen, bei dem unerlaubt und vorsätzlich Mensch, Tier und Umwelt
+oder die biologische Vielfalt und deren nachhaltige Nutzung gefährdet oder
+beeinträchtigt werden.
 
 2. Kapitel:
 Anforderungen an den Umgang mit Organismen
@@ -174,6 +203,18 @@ die biologische Vielfalt und deren nachhaltige Nutzung nicht beeinträchtigen.
 2 Die entsprechenden Vorschriften sowie die Anweisungen und Empfehlungen der
 
 Abgeberinnen und Abgeber sind zu befolgen.
+
+13
+
+Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+3
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
+
 3 Die Einhaltung der Sorgfaltspflicht ist in nachvollziehbarer Weise zu dokumentie-
 
 ren. Die Dokumentation ist nach Abschluss der Tätigkeit noch während zehn Jahren
@@ -185,23 +226,7 @@ Einschliessungspflicht und vorgängige Beurteilungen
 1 Der Umgang mit folgenden Organismen muss in geschlossenen Systemen erfol-
 
 gen, ausser wenn mit ihnen nach der Freisetzungsverordnung vom 10. September
-20089, der Pflanzenschutzmittelverordnung vom 12. Mai 201010 oder der Biozidprodukteverordnung vom 18. Mai 200511 in der Umwelt umgegangen werden
-darf:
-
-9
-10
-11
-
-SR 814.911
-SR 916.161
-SR 813.12
-
-3
-
-814.912
-
-Schutz des ökologischen Gleichgewichts
-
+200814, der Pflanzenschutzmittelverordnung vom 12. Mai 201015 oder der Biozidprodukteverordnung vom 18. Mai 200516 in der Umwelt umgegangen werden darf:
 a.
 
 gentechnisch veränderte Organismen;
@@ -210,13 +235,14 @@ b.
 
 pathogene Organismen;
 
-c.
-
-gebietsfremde wirbellose Kleintiere, invasive gebietsfremde Organismen
-nach Anhang 2 der Freisetzungsverordnung vom 10. September 2008 sowie
-Organismen, die als besonders gefährliche Schadorganismen nach den Anhängen 1, 2 und 6 der Pflanzenschutzverordnung vom 27. Oktober 201012
-gelten (einschliessungspflichtige gebietsfremde Organismen).
-
+c.17 einschliessungspflichtige gebietsfremde Organismen:
+1. gebietsfremde wirbellose Kleintiere,
+2. invasive gebietsfremde Organismen nach Anhang 2 der Freisetzungsverordnung, und
+3. Organismen, die nach der Verordnung, die das Eidgenössische Departement für Wirtschaft, Bildung und Forschung und das Eidgenössische
+Departement für Umwelt, Verkehr, Energie und Kommunikation gestützt auf die Artikel 4 Absatz 3, 24 Absatz 2 und 29 Absatz 2 der
+Pflanzengesundheitsverordnung vom 31. Oktober 201818 erlassen haben, als besonders gefährliche Schadorganismen gelten, und Organismen, die nach der Verordnung, die das Bundesamt für Landwirtschaft
+(BLW) beziehungsweise das Bundesamt für Umwelt (BAFU) gestützt
+auf Artikel 5 Absatz 2 der Pflanzengesundheitsverordnung erlassen haben, als potenzielle Quarantäneorganismen gelten.
 2 Wer mit Organismen in geschlossenen Systemen umgeht, muss vorher das Risiko,
 
 das vom Vorkommen der Organismen ausgeht, ermitteln und bewerten (Gruppierung der Organismen) und anschliessend das Risiko der geplanten Tätigkeiten mit
@@ -225,6 +251,77 @@ den Organismen ermitteln und bewerten (Klassierung der Tätigkeiten).
 
 umgeht, muss vorher mittels Interessenabwägung nach Artikel 8 GTG sicherstellen,
 dass die Würde der Kreatur nicht missachtet wird.
+Art. 5a19
+
+Primärer Nachweis ausserhalb von geschlossenen Systemen
+
+1 Tritt ein pathogener Organismus mit erheblichem Schädigungspotenzial gehäuft
+
+natürlich auf, wird er beabsichtigt oder unbeabsichtigt freigesetzt oder wird seine
+14
+15
+16
+17
+18
+19
+
+4
+
+SR 814.911
+SR 916.161
+SR 813.12
+Fassung gemäss Anhang 8 Ziff. 4 der Pflanzengesundheitsverordnung vom 31. Okt. 2018,
+in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+SR 916.20
+Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+Einschliessungsverordnung
+
+814.912
+
+Freisetzung vermutet, so darf dessen primärer Nachweis ausnahmsweise ausserhalb
+von geschlossenen Systemen erfolgen, wenn:
+a.
+
+Menschen, Tiere, Umwelt sowie die biologische Vielfalt dadurch nicht gefährdet werden;
+
+b.
+
+die Analysen zur Ergänzung einer Lagebeurteilung vorgenommen werden;
+
+c.
+
+geeignete Sicherheitsmassnahmen eingehalten werden; und
+
+d.
+
+die Zuverlässigkeit der verwendeten Schnellnachweissysteme gewährleistet
+ist.
+
+2 Der Nachweis nach Absatz 1 ist nur den über spezifische Fachexpertise verfügen-
+
+den Mitarbeiterinnen und Mitarbeitern der folgenden zuständigen Behörden erlaubt:
+a.
+
+den kantonalen Ereignisdiensten bei B-Ereignissen nach Artikel 3 Buchstabe
+e der Verordnung vom 29. April 201520 über mikrobiologische Laboratorien;
+
+b.
+
+den seuchenpolizeilichen Organen bei Bekämpfungsmassnahmen nach Artikel 63 der Tierseuchenverordnung vom 27. Juni 199521;
+
+c.
+
+den eidgenössischen oder kantonalen Pflanzenschutzdiensten bei Vorsorgemassnahmen nach Artikel 10, bei Überwachungen nach Artikel 18 und bei
+Erhebungen nach Artikel 19 der Pflanzengesundheitsverordnung vom
+31. Oktober 201822 (PGesV);
+
+d.
+
+den nach Artikel 76 PGesV zugelassenen Betrieben bei Untersuchungen
+nach Artikel 84 PGesV.
+
 Art. 6
 
 Gruppierung der Organismen
@@ -256,6 +353,20 @@ Gruppe 4: Organismen, deren Vorkommen ein hohes Risiko darstellt.
 3 Sind bestimmte Organismen gemäss der Liste nach Artikel 26 bereits gruppiert, so
 
 ist keine neue Risikoermittlung und -bewertung vorzunehmen, ausser wenn Anzeichen eines erhöhten oder verringerten Risikos beim Vorkommen dieser Organismen
+20
+21
+22
+
+SR 818.101.32
+SR 916.401
+SR 916.20
+
+5
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
+
 bestehen. Bei wesentlichen neuen Erkenntnissen muss das Risiko neu ermittelt und
 bewertet werden.
 Art. 7
@@ -266,16 +377,6 @@ Klassierung der Tätigkeiten
 
 im geschlossenen System ausgeht, sind das Ausmass und die Wahrscheinlichkeit
 von schädigenden Wirkungen für Mensch, Tier und Umwelt sowie für die biologische Vielfalt und deren nachhaltige Nutzung abzuschätzen. Dabei sind die Gruppierung der betroffenen Organismen, die Art der geplanten Tätigkeit und die Umweltverhältnisse nach den Kriterien von Anhang 2.2 Ziffer 1 zu berücksichtigen.
-12
-
-4
-
-SR 916.20
-
-Einschliessungsverordnung
-
-814.912
-
 2 Zur Bewertung des ermittelten Risikos ist die geplante Tätigkeit nach den Kriterien
 
 von Anhang 2.2 Ziffer 2 einer der folgenden Klassen zuzuordnen:
@@ -302,7 +403,7 @@ wesentliche neue Erkenntnisse vorliegen.
 
 Mikroorganismen ausgesetzt sein können, so kann die Risikoermittlung und
 -bewertung nach dieser Verordnung mit der Risikobewertung nach den Artikeln 5–7
-der Verordnung vom 25. August 199913 über den Schutz der Arbeitnehmerinnen und
+der Verordnung vom 25. August 199923 über den Schutz der Arbeitnehmerinnen und
 Arbeitnehmer vor Gefährdung durch Mikroorganismen kombiniert werden.
 
 2. Abschnitt:
@@ -319,7 +420,18 @@ ren will, muss diese spätestens mit deren Beginn in globaler Form melden.
 2 Eine Änderung der global gemeldeten Tätigkeiten sowie deren Beendigung ist zu
 
 melden.
+
+23
+
+6
+
+SR 832.321
+
+Einschliessungsverordnung
+
 Art. 9
+
+814.912
 
 Meldung von Tätigkeiten der Klasse 2
 
@@ -334,20 +446,8 @@ diese spätestens mit deren Beginn melden.
 Beendigung sind zu melden.
 3 Ist eine Bewilligung nach Artikel 49 Absatz 2 der Tierseuchenverordnung vom
 
-27. Juni 199514 (TSV) erforderlich, so muss diese vor Beginn der Tätigkeit vorliegen.
-
-13
-14
-
-SR 832.321
-SR 916.401
-
-5
-
-814.912
+27. Juni 199524 (TSV) erforderlich, so muss diese vor Beginn der Tätigkeit vorliegen.
 Art. 10
-
-Schutz des ökologischen Gleichgewichts
 
 Bewilligung von Tätigkeiten der Klassen 3 und 4
 
@@ -371,9 +471,9 @@ des Bundes einzureichen.
 
 ten. In den Angaben können nach Art, Umfang und Zweck zusammengehörige
 Arbeitsschritte und Methoden zusammengefasst werden.
-3 Die Angaben können direkt in die von der Kontaktstelle Biotechnologie des Bun-
+3 Die Angaben sind direkt in die elektronische Datenbank ECOGEN (Art. 27a)
 
-des zur Verfügung gestellte elektronische Datenbank eingegeben werden.
+einzugeben.25
 Art. 12
 
 Sicherheitsmassnahmen
@@ -396,11 +496,24 @@ nicht entweichen können.
 2 Die in Anhang 4 aufgeführten allgemeinen Sicherheitsmassnahmen sowie die nach
 
 Art und Klasse der Tätigkeit erforderlichen besonderen Sicherheitsmassnahmen sind
-zu ergreifen, und ein betriebliches Sicherheitskonzept ist zu erstellen. Die getroffenen Sicherheitsmassnahmen müssen dem im Einzelfall ermittelten Risiko Rechnung
-tragen und dem Stand der Sicherheitstechnik entsprechen.
-3 Das zuständige Bundesamt kann im Einzelfall verfügen, dass:
+24
+25
 
-6
+SR 916.401
+Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+7
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
+
+zu ergreifen, und ein betriebliches Sicherheitskonzept ist zu erstellen. Dieses hat
+auch die allfällige Eignung von Organismen zur missbräuchlichen Verwendung
+angemessen zu berücksichtigen. Die getroffenen Sicherheitsmassnahmen müssen
+dem im Einzelfall ermittelten Risiko Rechnung tragen und dem Stand der Sicherheitstechnik entsprechen.26
+3 Das zuständige Bundesamt kann im Einzelfall verfügen, dass:
 
 a.
 
@@ -417,11 +530,7 @@ wenn solche durch internationale Organisationen oder die Eidgenössische
 Fachkommission für biologische Sicherheit (EFBS) empfohlen worden sind
 und vom zuständigen Bundesamt als erforderlich betrachtet werden.
 
-Einschliessungsverordnung
-
 Art. 13
-
-814.912
 
 Sicherstellung der Haftpflicht
 
@@ -465,6 +574,18 @@ Beginn, Aussetzen und Aufhören der Sicherstellung
 1 Die Person, welche die Haftpflicht sicherstellt, muss Beginn, Aussetzen und Auf-
 
 hören der Sicherstellung der vom Kanton bezeichneten Fachstelle melden.
+
+26
+
+8
+
+Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+Einschliessungsverordnung
+
+814.912
+
 2 Aussetzen
 
 und Aufhören der Sicherstellung werden, sofern diese nicht vorher
@@ -500,12 +621,7 @@ c.
 dass mit den Organismen in geschlossenen Systemen umgegangen werden
 muss.
 
-7
-
-814.912
 Art. 16
-
-Schutz des ökologischen Gleichgewichts
 
 Mitteilung von Vorkommnissen
 
@@ -515,15 +631,27 @@ beim Umgang mit Organismen in geschlossenen Systemen:
 a.
 
 Organismen in die Umwelt gelangt sind, deren Entweichen nach Artikel 12
-Absatz 1 hätte verhindert werden müssen; oder
+Absatz 1 hätte verhindert werden müssen;
 
 b.
 
-die konkrete Gefahr bestand, dass bei Tätigkeiten der Klassen 3 und 4 Organismen in die Umwelt gelangen konnten.
+die konkrete Gefahr bestand, dass bei Tätigkeiten der Klassen 3 und 4 Organismen in die Umwelt gelangen konnten; oder
 
+c.27 der konkrete Verdacht einer missbräuchlichen Verwendung besteht.
 2 Die Kantone informieren das zuständige Bundesamt über die mitgeteilten Vor-
 
 kommnisse.
+
+27
+
+Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+9
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
 
 3. Kapitel: Aufgaben der Behörden
 1. Abschnitt:
@@ -537,14 +665,10 @@ Kontaktstelle Biotechnologie des Bundes
 nologie.
 2 Die Kontaktstelle hat folgende administrative Aufgaben:
 
-15
-
-8
-
 a.
 
 sie nimmt die Meldungen und Bewilligungsgesuche nach den Artikeln
-8–12 sowie die Meldungen nach der Verordnung vom 25. August 199915
+8–12 sowie die Meldungen nach der Verordnung vom 25. August 199928
 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung
 durch Mikroorganismen entgegen;
 
@@ -568,15 +692,12 @@ e.
 
 sie führt die Termin- und Geschäftskontrolle zu den eingegangenen Meldungen und Bewilligungsgesuchen;
 
-f.
+f.29 sie führt die elektronische Datenbank ECOGEN (Art. 27a);
 
-sie führt eine elektronische Datenbank, in welche die Dokumente des Meldeund Bewilligungsverfahrens sowie des Vollzugs aufgenommen werden;
+28
+29
 
-SR 832.321
-
-Einschliessungsverordnung
-
-814.912
+10
 
 g.
 
@@ -598,8 +719,17 @@ Schulungen durchführen;
 
 j.
 
-sie nimmt von den Kantonen Informationen und Berichte über ihre Kontrolltätigkeit nach Artikel 23 entgegen, übermittelt sie unverzüglich den zuständigen Bundesämtern und erstellt jährlich eine Übersicht über die Kontrolltätigkeiten nach dieser Verordnung.
+sie nimmt von den Kantonen Informationen und Berichte über ihre Kontrolltätigkeit nach Artikel 23 entgegen, übermittelt sie unverzüglich den zustän-
 
+SR 832.321
+Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+Einschliessungsverordnung
+
+814.912
+
+digen Bundesämtern und erstellt jährlich eine Übersicht über die Kontrolltätigkeiten nach dieser Verordnung.
 Art. 18
 
 Zuständiges Bundesamt und Fachstellen
@@ -633,25 +763,19 @@ für Tätigkeiten der Klassen 3 und 4 sowie für Gesuche nach Artikel 12 Absatz 
 
 d.
 
-für Tätigkeiten mit tierpathogenen Organismen das Bundesamt für Veterinärwesen (BVET);
+für Tätigkeiten mit tierpathogenen Organismen das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)30;
 
 e.
 
 für Tätigkeiten mit pflanzenpathogenen und einschliessungspflichtigen gebietsfremden Organismen das Bundesamt für Landwirtschaft (BLW).
 
-3 Sind das BAG, das BAFU, das BLW oder das BVET Fachstellen, so entscheidet
+3 Sind das BAG, das BAFU, das BLW oder das BLV Fachstellen, so entscheidet das
 
-das zuständige Bundesamt mit deren Zustimmung, soweit die Vereinbarkeit mit den
-von diesen Stellen zu vollziehenden Gesetzen in Frage steht.
-
-9
-
-814.912
-
-Schutz des ökologischen Gleichgewichts
-
-4 Bei Tätigkeiten mit hochansteckenden Seuchen nach Artikel 2 TSV 16, die ausserhalb des Instituts für Viruskrankheiten und Immunprophylaxe (IVI) durchgeführt
-werden sollen, koordiniert das zuständige Bundesamt seinen Entscheid mit demjenigen des BVET nach Artikel 49 Absatz 2 TSV.
+zuständige Bundesamt mit deren Zustimmung, soweit die Vereinbarkeit mit den von
+diesen Stellen zu vollziehenden Gesetzen in Frage steht.
+4 Bei Tätigkeiten mit hochansteckenden Seuchen nach Artikel 2 TSV31, die ausserhalb des Instituts für Virologie und Immunologie32 (IVI) durchgeführt werden
+sollen, koordiniert das zuständige Bundesamt seinen Entscheid mit demjenigen des
+BLV nach Artikel 49 Absatz 2 TSV.
 
 Art. 19
 
@@ -663,11 +787,28 @@ erfüllt sind. Es berücksichtigt dabei allfällige Stellungnahmen der Fachstell
 2 Das zuständige Bundesamt kann die Tätigkeit ganz oder teilweise verbieten, wenn
 
 Grund zur Annahme besteht, dass die Anforderungen nach den Artikeln 4–7 nicht
+30
+
+31
+32
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+SR 916.401
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Mai 2013 angepasst.
+
+11
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
+
 erfüllt sind. Es übermittelt seinen Entscheid innerhalb von 90 Tagen nach Bestätigung der Vollständigkeit an die meldende Person, die Fachstellen sowie die Kontaktstelle Biotechnologie des Bundes.
 3 Erlässt das zuständige Bundesamt innert Frist keinen Entscheid, so gelten melde-
 
-pflichtige Tätigkeiten der Klasse 1 unter Vorbehalt wesentlicher neuer Erkenntnisse
-als mit dieser Verordnung vereinbar.
+pflichtige Tätigkeiten der Klasse 1 und Änderungen von bereits gemeldeten Tätigkeiten der Klasse 2 unter Vorbehalt wesentlicher neuer Erkenntnisse als mit dieser
+Verordnung vereinbar.33
 Art. 20
 
 Bewilligungsverfahren
@@ -703,18 +844,7 @@ Fachstellen.
 
 zuständige Bundesamt übermittelt seinen Entscheid der gesuchstellenden
 Person, den Fachstellen sowie der Kontaktstelle Biotechnologie des Bundes.
-
-16
-
-10
-
-SR 916.401
-
-Einschliessungsverordnung
-
 Art. 22
-
-814.912
 
 Ordnungsfristen
 
@@ -724,6 +854,18 @@ Angaben nachgereicht werden, so verlängern sich die Ordnungsfristen dieses Absc
 2 Kann das zuständige Bundesamt die nach diesem Abschnitt bestimmte Entscheid-
 
 frist nicht einhalten, so zeigt es dies der meldenden oder gesuchstellenden Person
+
+33
+
+12
+
+Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+Einschliessungsverordnung
+
+814.912
+
 sowie den Fachstellen vor Ablauf der Frist an und teilt mit, bis wann der Entscheid
 voraussichtlich zu erwarten ist.
 
@@ -780,13 +922,7 @@ anderer Erlasse.
 
 ihre Kontrolltätigkeit. Dafür verwenden sie die von der Kontaktstelle zur Verfügung
 gestellte Vorlage.
-
-11
-
-814.912
 Art. 24
-
-Schutz des ökologischen Gleichgewichts
 
 Aufgaben des Bundes
 
@@ -794,6 +930,13 @@ Aufgaben des Bundes
 
 trotz Beanstandung des Kantons nicht eingehalten, so untersagt das zuständige
 Bundesamt nach Stellungnahme des Kantons die Fortführung der gemeldeten Tätigkeit oder entzieht die Bewilligung.
+
+13
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
+
 2 Das zuständige Bundesamt entscheidet nach Information durch den Kanton, ob
 
 eine Tätigkeit, die lediglich dokumentiert ist, nicht doch melde- oder bewilligungspflichtig ist.
@@ -806,22 +949,83 @@ Transportvorschriften.
 
 4. Abschnitt:
 Beschaffung, Verarbeitung und Vertraulichkeit von Daten
-Art. 26
+Art. 2634
 
-Liste der zugeordneten Organismen
+Listen der zugeordneten Organismen
 
-1 Das BAFU führt mit Zustimmung des BAG, des SECO, des BVET, des BLW und
+1 Das BAFU führt mit Zustimmung des BAG, des SECO, des BLV, des BLW und
 
-der SUVA sowie nach Anhörung der EFBS eine öffentlich zugängliche Liste, in der
-Organismen nach den Kriterien von Anhang 2.1 einer der vier Gruppen zugeordnet
-sind.
-2 Es berücksichtigt dabei bestehende Listen, insbesondere diejenigen der Europäischen Union und deren Mitgliedstaaten.
+der SUVA sowie nach Anhörung der EFBS eine öffentlich zugängliche, nicht abschliessende Liste, in der Organismen nach den Kriterien von Anhang 2.1 einer der
+vier Gruppen zugeordnet sind.
+2 Das BAG führt mit Zustimmung des BAFU sowie nach Anhörung des SECO, des
 
+BLV, des BLW, des Bundesamtes für Bevölkerungsschutz, der SUVA und der
+EFBS eine öffentlich zugängliche, nicht abschliessende Liste mit Organismen, die
+sich besonders zur missbräuchlichen Verwendung eignen.
+3 Das BAFU und das BAG berücksichtigen bei der Führung ihrer Listen bestehende
+
+Listen, insbesondere diejenigen der Europäischen Union und von deren Mitgliedstaaten sowie internationaler Organisationen.
 Art. 27
 
 Erhebungen
 
 Das BAFU und das BAG können über alle Tätigkeiten mit gentechnisch veränderten, pathogenen und gebietsfremden Organismen in geschlossenen Systemen Erhebungen durchführen, insbesondere über Art, Anzahl und Zeitplan dieser Tätigkeiten.
+Art. 27a35
+
+Elektronische Datenbank ECOGEN
+
+1 In der elektronischen Datenbank ECOGEN werden Daten erfasst und bearbeitet,
+
+die für die Erfüllung folgender Aufgaben erforderlich sind:
+34
+35
+
+14
+
+Fassung gemäss Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+Eingefügt durch Ziff. I der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+Einschliessungsverordnung
+
+814.912
+
+a.
+
+Durchführung von Melde- und Bewilligungsverfahren nach den Artikeln 19
+und 20;
+
+b.
+
+Meldung von Vorkommnissen nach Artikel 16 Absatz 2;
+
+c.
+
+Übermittlung von Informationen und Berichten über die Kontrolltätigkeit
+nach Artikel 17 Absatz 2 Buchstabe j;
+
+d.
+
+Erteilung von Auskünften nach Artikel 17 Absatz 2 Buchstabe h;
+
+e.
+
+Erfüllung weiterer mit dem Vollzug dieser Verordnung verbundener Aufgaben.
+
+2 Folgende Personen haben Zugang auf ECOGEN und können darin Bearbeitungen
+
+vornehmen:
+a.
+
+die Mitarbeiterinnen und Mitarbeiter der Kontaktstelle Biotechnologie des
+Bundes und der zuständigen Stellen nach Artikel 18 Absätze 1 und 2: im
+Umfang ihrer jeweiligen Aufgaben;
+
+b.
+
+die meldenden oder gesuchstellenden Personen: im Umfang der sie betreffenden Daten.
+
 Art. 28
 
 Vertraulichkeit von Angaben
@@ -834,13 +1038,6 @@ besteht, vertraulich. Sie bezeichnen diese Angaben bei einer allfälligen Weiter
 an andere Behörden.
 
 2 Als schutzwürdig gilt insbesondere das Interesse an der Wahrung des Geschäftsund Fabrikationsgeheimnisses.
-
-12
-
-814.912
-
-Einschliessungsverordnung
-
 3 Wer den Behörden Unterlagen einreicht, muss:
 
 a.
@@ -852,7 +1049,6 @@ b.
 das geltend gemachte Geheimhaltungsinteresse begründen.
 
 4 Will eine Behörde Angaben, deren Geheimhaltung verlangt wird, nicht vertraulich
-
 behandeln, so prüft sie, ob das geltend gemachte Geheimhaltungsinteresse schutzwürdig ist. Weicht ihre Beurteilung vom Antrag der Auskunftgeberin oder des Auskunftgebers ab, so teilt sie dieser oder diesem nach vorgängiger Anhörung durch
 Verfügung mit, bezüglich welcher Angaben sie kein schutzwürdiges Interesse anerkennt.
 5 Folgende Angaben sind in jedem Fall öffentlich:
@@ -872,6 +1068,12 @@ Art der Anlage, Sicherheitsmassnahmen und Abfallentsorgung;
 d.
 
 allgemeine Beschreibung der Organismen und ihrer Eigenschaften;
+
+15
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
 
 e.
 
@@ -897,14 +1099,12 @@ oder des BAG bzw. eine Verfügung dieser Bundesämter nach dieser Verordnung
 veranlasst, muss eine Gebühr bezahlen.
 2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200417.
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200436.
 Art. 30
 
 Gebührenbemessung
 
 1 Die Gebühr beträgt für:
-
-17
 
 Franken
 
@@ -926,14 +1126,6 @@ Prüfung der Bewilligungsgesuche nach Artikel 21
 
 100–4000
 
-SR 172.041.1
-
-13
-
-814.912
-
-Schutz des ökologischen Gleichgewichts
-
 2 Die Gebühr wird nach Aufwand bemessen. Ist der Aufwand ungewöhnlich hoch,
 
 so kann die Gebühr bis zu 50 Prozent erhöht werden.
@@ -948,17 +1140,30 @@ Art. 31
 Auslagen
 
 Als Auslagen gelten die Kosten, die für die einzelne Dienstleistung zusätzlich anfallen, insbesondere:
+
+36
+37
+
+16
+
 a.
 
 Entschädigungen der Mitglieder ausserparlamentarischer Kommissionen
 nach der Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 199818;
+25. November 199837;
 
 b.
 
 Kosten, die durch Beweiserhebung, wissenschaftliche Untersuchungen, besondere Prüfungen oder die Beschaffung von Unterlagen verursacht werden;
 
+SR 172.041.1
+SR 172.010.1
+
+Einschliessungsverordnung
+
 c.
+
+814.912
 
 Kosten für Arbeiten, welche die Kontaktstelle Biotechnologie des Bundes,
 das BAFU oder das BAG von Dritten erstellen lässt.
@@ -982,31 +1187,15 @@ Art. 33
 Aufhebung bisherigen Rechts
 
 Die folgenden Verordnungen werden aufgehoben:
-
-18
-19
-20
-
-14
-
 1.
 
-Einschliessungsverordnung vom 25. August 199919;
+Einschliessungsverordnung vom 25. August 199938;
 
 2.
 
-Verordnung vom 15. Oktober 200120 über die Gebühren für Dienstleistungen nach der Einschliessungsverordnung.
-
-SR 172.010.1
-[AS 1999 2783, 2003 4793 Ziff. I 3, 2006 4705 Ziff. II 82, 2007 4477 Ziff. IV 35,
-2008 4377 Anhang 5 Ziff. 6]
-[AS 2001 2878]
-
-Einschliessungsverordnung
+Verordnung vom 15. Oktober 200139 über die Gebühren für Dienstleistungen nach der Einschliessungsverordnung.
 
 Art. 34
-
-814.912
 
 Änderung bisherigen Rechts
 
@@ -1025,6 +1214,20 @@ sind, müssen von der Melderin oder dem Melder innert fünf Jahren seit Inkraftt
 dieser Verordnung auf ihre Vereinbarkeit mit derselben überprüft und neu gemeldet
 werden, wenn sich aufgrund dieser Verordnung Änderungen an der Tätigkeit oder
 den Sicherheitsmassnahmen ergeben.
+
+38
+39
+
+[AS 1999 2783, 2003 4793 Ziff. I 3, 2006 4705 Ziff. II 82, 2007 4477 Ziff. IV 35,
+2008 4377 Anhang 5 Ziff. 6]
+[AS 2001 2878]
+
+17
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
+
 3 Die Meldung bisheriger Tätigkeiten mit gentechnisch veränderten Organismen der
 
 Klasse 1 ist innert eines Jahres seit Inkrafttreten dieser Verordnung durch eine
@@ -1034,18 +1237,32 @@ globale Meldung nach Artikel 8 zu ersetzen.
 mit einschliessungspflichtigen gebietsfremden Organismen dürfen
 noch während eines Jahres seit Inkrafttreten dieser Verordnung ohne Meldung oder
 Bewilligungsgesuch durchgeführt werden.
+Art. 35a40
+
+Übergangsbestimmung zur Änderung vom 31. Oktober 2018
+
+Für besonders gefährliche Unkräuter nach Anhang 6 der Pflanzenschutzverordnung
+vom 27. Oktober 201041 gilt die Einschliessungspflicht nach Artikel 5 Absatz 1
+Buchstabe c noch bis zum 31. Dezember 2023.
 Art. 36
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juni 2012 in Kraft.
 
-15
+40
+41
+
+18
+
+Eingefügt durch Anhang 8 Ziff. 4 der Pflanzengesundheitsverordnung vom 31. Okt. 2018,
+in Kraft seit 1. Jan. 2020 (AS 2018 4209).
+AS 2010 6167, 2011 3331, 2012 6385, 2014 4009, 2015 4567, 2016 2445 3215,
+2017 6141, 2018 2041
+
+Einschliessungsverordnung
 
 814.912
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang 1
 (Art. 3 Bst. d)
 
@@ -1081,9 +1298,6 @@ Material über natürliche physiologische Prozesse austauschen können.
 Organismen sowie die nachstehenden Verfahren, wenn sie nicht mit dem Einsatz
 von rekombinanten Nukleinsäuremolekülen oder von gentechnisch veränderten
 Organismen verbunden sind:
-
-16
-
 a.
 
 Mutagenese;
@@ -1111,14 +1325,16 @@ f.
 
 Veränderung des Ploidie-Niveaus, einschliesslich der Aneuploidie, und Elimination von Chromosomen.
 
+19
+
 814.912
 
-Einschliessungsverordnung
+Schutz des ökologischen Gleichgewichts
 
 Anhang 2
 
 Ermittlung und Bewertung des Risikos
-Anhang 2.1
+Anhang 2.142
 (Art. 6 und 26)
 
 Gruppierung der Organismen
@@ -1182,6 +1398,10 @@ Virusproduktion und Virusausscheidung bei Zelllinien;
 m. parasitäre Eigenschaften;
 n.
 
+42
+
+20
+
 potenzielle Kontamination mit pathogenen Mikroorganismen;
 
 o.
@@ -1195,13 +1415,17 @@ Organismenarten in der Schweiz oder in andern Ländern (Invasivitätspotenzial);
 
 q.
 
-Verfügbarkeit geeigneter Techniken, um den betroffenen Organismus zu erfassen, nachzuweisen, zu identifizieren, zu überwachen und zu bekämpfen.
+Verfügbarkeit geeigneter Techniken, um den betroffenen Organismus zu erfassen, nachzuweisen, zu identifizieren, zu überwachen und zu bekämpfen;
 
-17
+r.
+
+Eignung zur missbräuchlichen Verwendung.
+Bereinigt gemäss Ziff. II der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+Einschliessungsverordnung
 
 814.912
-
-Schutz des ökologischen Gleichgewichts
 
 2 Zur
 
@@ -1243,7 +1467,64 @@ h.
 
 Selektionsdruck für rekombinantes genetisches Material.
 
+3 Zur
+
+Ermittlung des Risikos, welches vom Vorkommen eines gebietsfremden
+Organismus für Mensch, Tier und Umwelt sowie für die biologische Vielfalt und
+deren nachhaltige Nutzung ausgeht, sind insbesondere folgende Kriterien zu berücksichtigen:
+a.
+
+Lebenszyklus und Fortpflanzung, insbesondere betreffend asexueller Fortpflanzung, Generationszeit und Anzahl Nachkommen;
+
+b.
+
+Vorhandensein von Wirtsorganismen in der Umwelt;
+
+c.
+
+Umweltansprüche und Überlebensfähigkeit, insbesondere betreffend Kältetoleranz und Diapause;
+
+d.
+
+potenzielle Kontamination mit Mikroorganismen, die pathogen für Mensch,
+Tier oder Pflanze sein können;
+
+e.
+
+Invasivität und Verdrängung einheimischer Arten;
+
+f.
+
+Gefährdung der Gesundheit von Menschen, Tieren und Pflanzen durch den
+Organismus aufgrund seiner Allergenität, Pathogenität, Toxizität oder Eigenschaft als Vektor;
+
+g.
+
+Beeinträchtigung anderer Organismen, insbesondere durch Konkurrenz und
+Hybridisierung;
+
+h.
+
+Beeinträchtigung von Stoffkreisläufen;
+
+i.
+
+Auswirkungen auf Funktionen des Ökosystems;
+
+j.
+
+Resistenz oder Empfindlichkeit gegenüber Pestiziden, Herbiziden sowie anderen Agenzien;
+21
+
+814.912
+k.
+
 2
+
+Schutz des ökologischen Gleichgewichts
+
+Verfügbarkeit geeigneter Techniken, um den betroffenen Organismus in der
+Umwelt nachzuweisen und zu bekämpfen.
 
 Risikobewertung
 
@@ -1264,8 +1545,6 @@ solche Schäden nicht schwer sind.
 
 3 Das Risiko ist als gering zu beurteilen (Gruppe 2), falls:
 
-18
-
 a.
 
 ein Organismus bei Menschen, Tieren oder Pflanzen eine Krankheit hervorrufen oder sonstige Schäden in der Umwelt oder an der biologischen Vielfalt
@@ -1283,10 +1562,6 @@ d.
 
 normalerweise wirksame präventive oder therapeutische Massnahmen zur
 Bekämpfung der Krankheit oder Schäden vorhanden sind.
-
-Einschliessungsverordnung
-
-814.912
 
 4 Das Risiko ist als mässig zu beurteilen (Gruppe 3), falls:
 
@@ -1327,13 +1602,13 @@ Krankheit und Schäden, der Wahrscheinlichkeit der Ausbreitung des Organismus
 sowie der Verfügbarkeit wirksamer präventiver oder therapeutischer Bekämpfungsmassnahmen zu bewerten. Im Zweifelsfall ist ein Organismus der höheren von zwei
 Gruppen zuzuordnen.
 
-19
+22
 
 814.912
 
-Schutz des ökologischen Gleichgewichts
+Einschliessungsverordnung
 
-Anhang 2.2
+Anhang 2.243
 (Art. 7)
 
 Klassierung der Tätigkeiten
@@ -1349,7 +1624,10 @@ Art, Umfang und Zweck der Tätigkeit, wie beispielsweise Diagnostik, Forschung, 
 
 b.
 
-bekannte oder vermutete geographische Verbreitung der betroffenen Organismen und gegebenenfalls des betroffenen rekombinanten genetischen Materials in der Schweiz durch Endemität, natürliches Vorkommen, Einwanderung, Fortpflanzung bzw. Gentransfer;
+bekannte oder vermutete geografische Verbreitung und Häufigkeit der betroffenen Organismen oder deren Wirte und Vektoren und gegebenenfalls
+des betroffenen rekombinanten genetischen Materials in der Schweiz durch
+Endemität, natürliches Vorkommen, Einwanderung, Fortpflanzung oder
+Gentransfer;
 
 c.
 
@@ -1365,6 +1643,24 @@ e.
 
 Vorkommen des Wirtes beziehungsweise des Vektors in der Schweiz.
 
+f.
+
+Einfluss der Tätigkeit auf die Pathogenität, Nachweis- und Übertragbarkeit,
+Überlebens- und Verbreitungsfähigkeit, Virulenz, Wirtsspektrum oder Tropismus der verwendeten Organismen;
+
+g.
+
+Einfluss der Tätigkeit auf die Wirksamkeit von Impfstoffen, Antibiotika, antiviralen Mitteln oder anderen Wirkstoffen mit medizinischem oder landwirtschaftlichem Nutzen gegen pathogene Organismen;
+
+h.
+
+Zweck der Tätigkeit, neuartige pathogene Organismen herzustellen oder
+ausgerottete oder ausgestorbene pathogene Organismen wiederherzustellen;
+
+i.
+
+Eignung pathogener Organismen zur missbräuchlichen Verwendung.
+
 2
 2.1
 
@@ -1377,6 +1673,18 @@ men. Die Klasse weicht jedoch dann von der Gruppierung der Organismen ab, wenn
 bei der Risikoermittlung ein gegenüber der Gruppierung der Organismen erheblich
 erhöhtes oder verringertes Risiko aufgrund der Tätigkeit und Umweltverhältnisse
 festgestellt worden ist.
+
+43
+
+Bereinigt gemäss Ziff. II der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+
+23
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
+
 2 Eine Tätigkeit wird der Klasse 1 zugeordnet, wenn sie kein oder ein vernachlässig-
 
 bar kleines Risiko für den Menschen, die Tiere und die Umwelt sowie die biologische Vielfalt und deren nachhaltige Nutzung darstellt, insbesondere wenn beim
@@ -1387,13 +1695,6 @@ Menschen, die Tiere und die Umwelt sowie die biologische Vielfalt und deren
 nachhaltige Nutzung darstellt, insbesondere wenn beim Entweichen von Organismen
 aus dem geschlossenen System ein beschränkter, reversibler Effekt auf diese
 Schutzgüter zu erwarten ist.
-
-20
-
-Einschliessungsverordnung
-
-814.912
-
 4 Eine Tätigkeit wird der Klasse 3 zugeordnet, wenn sie ein mässiges Risiko für den
 
 Menschen, die Tiere und die Umwelt sowie die biologische Vielfalt und deren
@@ -1436,16 +1737,37 @@ Tätigkeiten mit bestimmten Stämmen von Organismen der Gruppe 2, sofern
 diese sich experimentell oder auf Grund langjähriger Erfahrung als ebenso
 sicher wie Organismen der Gruppe 1 erwiesen haben.
 
-2 Analysen von Organismen aus klinischem und anderem biologischem Material zu
+2 Analysen von Organismen aus klinischem und anderem biologischen Material zu
 
 diagnostischen Zwecken mit Ausnahme der Analysen gemäss Absatz 1 sind in der
-Regel der Klasse 2 zuzuordnen. Werden pathogene Organismen der Gruppe 3 zu
-diagnostischen Zwecken angereichert und ist damit ein erhöhtes Risiko für Mensch,
-Tier und Umwelt sowie die biologische Vielfalt und deren nachhaltige Nutzung
-verbunden, so ist diese Tätigkeit der Klasse 3 zuzuordnen. Wird mit Organismen der
-Gruppe 4 gearbeitet, so ist die Tätigkeit in jedem Fall der Klasse 4 zuzuordnen.
+Regel der Klasse 2 zuzuordnen.
+3 Werden pathogene Organismen der Gruppe 3 zu diagnostischen Zwecken angerei-
 
-21
+chert und ist damit ein erhöhtes Risiko für Mensch, Tier und Umwelt sowie die
+24
+
+Einschliessungsverordnung
+
+814.912
+
+biologische Vielfalt und deren nachhaltige Nutzung verbunden, so ist diese Tätigkeit
+der Klasse 3 zuzuordnen.
+4 Wird mit Organismen der Gruppe 4 gearbeitet, so ist die Tätigkeit grundsätzlich
+
+der Klasse 4 zuzuordnen. Wird eine primäre Diagnostik von Organismen der Gruppe 4 aus nicht inaktiviertem klinischen Material durch direkte oder indirekte Methoden ohne Vermehrung durchgeführt, so kann diese Tätigkeit der Klasse 3 zugeordnet
+werden. Werden weitere Untersuchungen mit demselben Ursprungsmaterial, das
+Organismen der Gruppe 4 enthält, durchgeführt, so ist diese Tätigkeit in jedem Fall
+der Klasse 4 zuzuordnen.
+5 Primäre Diagnostik von tierpathogenen Organismen der Gruppe 3 oder 4 kann in
+
+den Ausnahmefällen nach Artikel 49 Absatz 2 TSV44 der Klasse 2 zugeordnet
+werden, wenn davon ausgegangen werden kann, dass mit grosser Wahrscheinlichkeit keine pathogenen Organismen in den Proben vorhanden sind.
+
+44
+
+SR 916.401
+
+25
 
 814.912
 
@@ -1461,9 +1783,9 @@ Angaben für die globale Meldung von Tätigkeiten
 mit gentechnisch veränderten Organismen der Klasse 1
 Die globale Meldung nach Artikel 8 umfasst folgende Angaben:
 
-21
+45
 
-22
+26
 
 a.
 
@@ -1476,19 +1798,20 @@ Standort und Art der Anlagen, in denen die Tätigkeiten durchgeführt werden;
 
 c.
 
-Bestätigung, dass in diesen Anlagen Tätigkeiten der Klasse 1 mit gentechnisch veränderten Organismen durchgeführt werden.
+Bestätigung, dass in diesen Anlagen Tätigkeiten der Klasse 1 mit gentechnisch veränderten Organismen durchgeführt werden;
 
 d.
 
 Bestätigung der Durchführung einer Interessenabwägung nach Artikel 8
-GTG für Tätigkeiten mit gentechnisch veränderten Tieren, die in den Anwendungsbereich der Tierschutzverordnung vom 23. April 200821 fallen.
+GTG für Tätigkeiten mit gentechnisch veränderten Tieren, die in den Anwendungsbereich der Tierschutzverordnung vom 23. April 200845 fallen.
 
 SR 455.1
 
+814.912
+
 Einschliessungsverordnung
 
-814.912
-Anhang 3.2
+Anhang 3.246
 
 Angaben für die Meldung und Bewilligung
 von Tätigkeiten der Klassen 2–4
@@ -1534,11 +1857,12 @@ Bestätigung der Sicherstellung der Haftpflicht für Tätigkeiten mit gentechnis
 f.
 
 Bestätigung der Durchführung einer Interessenabwägung nach Artikel 8
-GTG für Tätigkeiten mit gentechnisch veränderten Tieren, die in den Anwendungsbereich der Tierschutzverordnung vom 23. April 200822 fallen.
+GTG für Tätigkeiten mit gentechnisch veränderten Tieren, die in den Anwendungsbereich der Tierschutzverordnung vom 23. April 200847 fallen.
 
 3
 
-22
+46
+47
 
 Fachliche Angaben
 a.
@@ -1548,23 +1872,24 @@ Organismen und genetischen Materialien, insbesondere auch der Referenzorganismen
 
 b.
 
-Beschreibung der Tätigkeiten, insbesondere der zu verwendenden Methoden;
-
-SR 455.1
-
-23
-
-814.912
-
-24
-
-Schutz des ökologischen Gleichgewichts
+Beschreibung der Tätigkeiten, insbesondere von deren Ziel und der zu verwendenden Methoden;
 
 c.
 
 maximales Volumen der Kulturmedien für die zu verwendenden Organismen;
 
+Bereinigt gemäss Ziff. II der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
+SR 455.1
+
+27
+
+814.912
 d.
+
+28
+
+Schutz des ökologischen Gleichgewichts
 
 nachvollziehbare Aufzeichnung der nach Artikel 7 verlangten Ermittlung
 und Bewertung des Risikos der Tätigkeiten;
@@ -1575,12 +1900,16 @@ Art der Abfälle und ihre Entsorgung;
 
 f.
 
-vorgesehene Sicherheitsstufen und Sicherheitsmassnahmen für die Tätigkeiten und gegebenenfalls einzelne Arbeitsschritte.
+vorgesehene Sicherheitsstufen und Sicherheitsmassnahmen für die Tätigkeiten und gegebenenfalls einzelne Arbeitsschritte;
+
+g.
+
+Informationen zu Zeitpunkt und Ort der Einfuhr von humanpathogenen Organismen der Gruppen 3 und 4.
 
 Einschliessungsverordnung
 
 814.912
-Anhang 4
+Anhang 448
 (Art. 12)
 
 Sicherheitsmassnahmen
@@ -1590,7 +1919,8 @@ Allgemeine Sicherheitsmassnahmen
 
 Folgende Sicherheitsmassnahmen gelten für alle Arten und Klassen von Tätigkeiten:
 
-23
+48
+49
 
 a.
 
@@ -1606,11 +1936,10 @@ Betriebsanweisungen und Verhaltensregeln;
 c.
 
 Einsatz von mindestens einer Person für die Überwachung der biologischen
-Sicherheit; sie muss sowohl in fachlicher Hinsicht als auch in Sicherheitsfragen über ausreichende Kenntnisse zur Erfüllung ihrer Aufgabe verfügen;
-zu ihrer Aufgabe gehört insbesondere die Erstellung, Aufdatierung und Umsetzung des Sicherheitskonzeptes, die Information, Beratung und Schulung
-der Mitarbeiterinnen und Mitarbeiter, die Überprüfung der Einhaltung der
-Biosicherheitsregeln und die Kommunikation mit den Behörden bezüglich
-Meldungen, Bewilligungsgesuchen, Sicherheitsmassnahmen und dem Sicherheitskonzept;
+Sicherheit und zur Prävention vor missbräuchlicher Verwendung von Organismen; die Person muss sowohl in fachlicher Hinsicht als auch in Sicherheitsfragen über ausreichende Kenntnisse und Fähigkeiten zur Erfüllung ihrer Aufgabe verfügen; zu ihrer Aufgabe gehört insbesondere die Erstellung,
+Aufdatierung und Umsetzung des Sicherheitskonzepts, die Information, Beratung und Schulung der Mitarbeiterinnen und Mitarbeiter, die Überprüfung
+der Einhaltung der Biosicherheitsregeln sowie die Kommunikation mit den
+Behörden bezüglich Meldungen, Bewilligungsgesuchen, Sicherheitsmassnahmen und Sicherheitskonzept;
 
 d.
 
@@ -1619,7 +1948,7 @@ Personal;
 
 e.
 
-Einhaltung der Grundsätze der guten mikrobiologischen Praxis nach Anhang 3 Ziffer 1 Absatz 1 der Verordnung vom 25. August 199923 über den
+Einhaltung der Grundsätze der guten mikrobiologischen Praxis nach Anhang 3 Ziffer 1 Absatz 1 der Verordnung vom 25. August 199949 über den
 Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch
 Mikroorganismen, einschliesslich der Bereitstellung von Wasch- und Dekontaminationseinrichtungen für das Personal;
 
@@ -1643,18 +1972,25 @@ Bereitstellung wirksamer Dekontaminations- und Desinfektionsmittel und
 
 j.
 
-Massnahmen gegen allfällige Schädlinge und Ungeziefer.
+Massnahmen gegen allfällige Schädlinge und Ungeziefer;
 
+Bereinigt gemäss Ziff. II der V vom 27. Sept. 2019, in Kraft seit 1. Jan. 2020
+(AS 2019 3131).
 SR 832.321
 
-25
+29
 
 814.912
+k.
 
 2
 2.1
 
 Schutz des ökologischen Gleichgewichts
+
+angemessene Massnahmen zur Minimierung des vorgängig identifizierten
+Risikos einer missbräuchlichen Verwendung der Organismen, wie die Einschränkung des Zugangs zu Räumlichkeiten und die Erfassung von Personen
+mit Zugang zu den verwendeten Organismen.
 
 Besondere Sicherheitsmassnahmen
 Tätigkeiten mit gentechnisch veränderten
@@ -1670,6 +2006,8 @@ b.
 
 dem Stand der Sicherheitstechnik entsprechen müssen;
 
+bbis. der Möglichkeit einer missbräuchlichen Verwendung von Organismen
+Rechnung tragen;
 c.
 
 nach Sicherheitsstufen in bestimmten Anlagen in nachfolgender Tabelle
@@ -1754,32 +2092,7 @@ P L
 G
 V
 
-3
-
-Tierhaltungsräume durch
-verriegelbare Türen abgetrennt
-
-– –
-–
-V
-
-– –
-–
-V
-
-– –
-–
-V
-
-– –
-–
-V
-
-nur in Anlagen nur in Anlagen
-mit Wirbelmit Wirbeltieren
-tieren
-
-26
+30
 
 814.912
 
@@ -1787,10 +2100,49 @@ Einschliessungsverordnung
 
 Nr.
 
+3
+
 Sicherheitsmassnahmen
+
+Tierhaltungsräume durch
+verriegelbare Türen abgetrennt
 
 Sicherheitsstufe
 1
+
+2
+
+3
+
+4
+
+– –
+–
+V
+
+– –
+–
+V
+
+– –
+–
+V
+
+– –
+–
+V
+
+[P] [L]
+[G]
+[V]
+
+P L
+G
+V
+
+nur in Anlagen nur in Anlagen
+mit Wirbelmit Wirbeltieren
+tieren
 
 4
 
@@ -1808,23 +2160,10 @@ sein.
 
 Duscheinrichtungen in Schleuse
 
-2
-
-3
-
-4
-
 – –
 –
 –
 
-[P] [L]
-[G]
-[V]
-
-P L
-G
-V
 Schleusentüren gegenseitig
 verriegelt
 
@@ -1955,6 +2294,25 @@ P L
 G
 V
 
+31
+
+814.912
+
+Nr.
+
+Sicherheitsmassnahmen
+
+Schutz des ökologischen Gleichgewichts
+
+Sicherheitsstufe
+1
+
+2
+
+3
+
+4
+
 11
 
 Arbeitsbereich so abgedichtet,
@@ -1997,25 +2355,6 @@ der unmittelbaren Umgebung
 P L
 G
 V
-
-27
-
-814.912
-
-Nr.
-
-Sicherheitsmassnahmen
-
-Schutz des ökologischen Gleichgewichts
-
-Sicherheitsstufe
-1
-
-2
-
-3
-
-4
 
 13
 
@@ -2145,6 +2484,35 @@ von Organismen verhindern
 Entweichen
 von Organismen verhindern
 
+32
+
+814.912
+
+Einschliessungsverordnung
+
+Nr.
+
+18
+
+Sicherheitsmassnahmen
+
+Der Arbeitsbereich muss so
+belüftet sein, dass die Belastung der Luft mit Organismen
+minimiert wird.
+
+Sicherheitsstufe
+1
+
+2
+
+3
+
+4
+
+– –
+–
+–
+
 [P] –
 –
 –
@@ -2156,35 +2524,6 @@ von Organismen verhindern
 P –
 –
 –
-
-18
-
-28
-
-Der Arbeitsbereich muss so
-belüftet sein, dass die Belastung der Luft mit Organismen
-minimiert wird.
-
-– –
-–
-–
-
-814.912
-
-Einschliessungsverordnung
-
-Nr.
-
-Sicherheitsmassnahmen
-
-Sicherheitsstufe
-1
-
-2
-
-3
-
-4
 
 P L
 G
@@ -2278,12 +2617,23 @@ dies bewilligt
 
 22
 
-23
-
 Massnahmen gegen die die
 Verbreitung von Aerosolen
 
-Autoklav
+23
+
+…
+
+24
+
+Für die jeweilige Tierart
+geeignete Haltungssysteme
+(z.B. Käfige), die leicht zu
+dekontaminieren sind
+
+– –
+–
+–
 
 P L
 G
@@ -2305,61 +2655,6 @@ verhindern
 
 Aerosolverbreitung
 verhindern
-
-[P] [L]
-[G]
-[V]
-
-[P] [L]
-[G]
-[V]
-
-[P] [L]
-[G]
-[V]
-
-P L
-G
-V
-
-verfügbar; bei
-nicht meldepflichtigen
-Tätigkeiten
-kann die
-Massnahme
-auch ohne
-Bewilligung
-des zuständi-
-
-im Gebäude
-
-im Arbeitsbereich
-
-im Arbeitsbereich,
-Durchreicheautoklav
-
-– –
-–
-–
-
-29
-
-814.912
-
-Nr.
-
-Sicherheitsmassnahmen
-
-Schutz des ökologischen Gleichgewichts
-
-Sicherheitsstufe
-1
-
-2
-
-3
-
-4
 
 ––
 –
@@ -2385,17 +2680,24 @@ dekontaminierbar
 
 dekontaminierbar
 
-gen Bundesamts geändert,
-ersetzt oder
-weggelassen
-werden.
+33
 
-24
+814.912
 
-Für die jeweilige Tierart
-geeignete Haltungssysteme
-(z.B. Käfige), die leicht zu
-dekontaminieren sind
+Nr.
+
+Sicherheitsmassnahmen
+
+Schutz des ökologischen Gleichgewichts
+
+Sicherheitsstufe
+1
+
+2
+
+3
+
+4
 
 25
 
@@ -2482,6 +2784,16 @@ Schuhwechsel
 vor dem Betreten bzw.
 Verlassen
 
+27
+
+Arbeitsorganisation
+Geeignete Bekleidung für den
+Arbeitsbereich
+
+28
+
+Persönliche Schutzausrüstungen
+
 P L
 G
 Personenbezogene Schutzmassnahmen V
@@ -2542,18 +2854,68 @@ P L
 G
 V
 
-Arbeitsorganisation
-27
+31
 
-28
+Austritt von kontaminiertem
+Ablaufwasser
 
-Geeignete Bekleidung für den
-Arbeitsbereich
+– –
+[G]
+–
 
-Persönliche Schutzausrüstungen
+– –
+[G]
+–
+
+– –
+G
+–
+
+– –
+G
+–
+
+minimieren
+
+minimieren
+
+verhindern
+
+verhindern
+
+– –
+[G]
+–
+
+– –
+[G]
+–
+
+– –
+G
+–
+
+– –
+G
+–
+
+minimieren
+
+minimieren
+
+verhindern
+
+verhindern
+
 ten Organismen zu treffen.
 
-30
+32
+
+34
+
+Entweichen von reproduktiven
+Pflanzenteilen über die Luft
+oder über Vektoren
 
 814.912
 
@@ -2572,107 +2934,9 @@ Sicherheitsstufe
 
 4
 
-– –
-[G]
-–
+33
 
-– –
-[G]
-–
-
-– –
-G
-–
-
-– –
-G
-–
-
-minimieren
-
-minimieren
-
-verhindern
-
-verhindern
-
-– –
-[G]
-–
-
-– –
-[G]
-–
-
-– –
-G
-–
-
-– –
-G
-–
-
-minimieren
-
-minimieren
-
-verhindern
-
-verhindern
-
-Inaktivierung der Mikroorganismen in kontaminiertem
-Material, Abfall und an kontaminierten Geräten, von Tieren
-und Pflanzen sowie Prozessflüssigkeit bei Produktionstätigkeiten «P»
-
-– –
-–
-–
-
-P L
-G
-V
-
-P L
-G
-V
-
-P L
-G
-V
-
-unschädliche
-Entsorgung
-
-im Gebäude
-(ausser bei
-nach Sicherheitsmassnahme Nr. 23
-bewilligtem
-abweichenden
-Standort eines
-Autoklaven);
-als Sonderabfall entsorgt
-werden
-können:
-a. kontaminiertes
-Material,
-Tierkadaver
-und diagnostische Proben;
-b. feste
-Kulturen,
-wenn das
-zuständige
-Bundesamt
-dies bewilligt
-
-im Arbeitsim Arbeitsbereich; die
-bereich
-Inaktivierung
-kann im
-Gebäude
-erfolgen, wenn
-das zuständige
-Bundesamt
-dies bewilligt
+…
 
 34
 
@@ -2725,26 +2989,86 @@ verhindern
 
 verhindern
 
-31
+P L
+G
+V
 
-32
+[P] [L]
+[G]
+[V]
 
-33
+[P] [L]
+[G]
+[V]
 
-Austritt von kontaminiertem
-Ablaufwasser
+P L
+G
+V
 
-Entweichen von reproduktiven
-Pflanzenteilen über die Luft
-oder über Vektoren
+Unschädliche
+Entsorgung;
+Inaktivierung
+von gentechnisch veränderten Mikroorganismen
+vor Ort oder
+Entsorgung als
+Sonderabfall;
+Inaktivierungsmethoden sind
+zulässig, wenn
+deren Wirksamkeit nachgewiesen ist.
 
-31
+Autoklavierung im
+Gebäude, kann
+ausserhalb
+erfolgen, wenn
+das zuständige
+Bundesamt
+dies bewilligt;
+andere
+gleichwertige
+Inaktivierungsmethoden sind
+zulässig, wenn
+deren Wirksamkeit nachgewiesen ist;
+als Sonderabfall entsorgt
+werden
+können:
+a. kontaminiertes Material, Tierkadaver, diagnostische Proben;
+b. feste Kulturen, wenn
+das zuständige
+Bundesamt
+dies bewilligt
 
-814.912
+Autoklavierung im
+Arbeitsbereich, kann
+anderswo im
+Gebäude
+erfolgen, wenn
+das zuständige
+Bundesamt
+dies bewilligt;
+andere gleichwertige Inaktivierungsmethoden sind
+zulässig, wenn
+sie validiert
+sind;
+der Autoklav
+kann weggelassen werden,
+wenn das
+zuständige
+Bundesamt
+dies bewilligt.
+
+Inaktivierung
+und Durchreicheautoklav im
+Arbeitsbereich
+
+36
 
 2.2
 
-Schutz des ökologischen Gleichgewichts
+Inaktivierung der Mikroorganismen in kontaminiertem
+Material, im Abfall und an
+kontaminierten Geräten, von
+Tieren und Pflanzen sowie
+Prozessflüssigkeit bei Produktionstätigkeiten «P»
 
 Tätigkeiten mit einschliessungspflichtigen gebietsfremden
 Organismen
@@ -2752,6 +3076,13 @@ Organismen
 1 Für Tätigkeiten mit einschliessungspflichtigen gebietsfremden Organismen muss
 
 an sämtlichen möglichen Austrittspfaden durch geeignete besondere Sicherheitsmassnahmen sichergestellt werden, dass ein Entweichen von einschliessungspflichtigen gebietsfremden Organismen:
+
+35
+
+814.912
+
+Schutz des ökologischen Gleichgewichts
+
 a.
 
 bei Tätigkeiten der Klassen 1 und 2 so begrenzt wird, dass der Mensch, die
@@ -2765,7 +3096,7 @@ bei Tätigkeiten der Klassen 3 und 4 verhindert wird.
 
 mäss.
 
-32
+36
 
 Einschliessungsverordnung
 
@@ -2774,16 +3105,16 @@ Anhang 5
 (Art. 34)
 
 Änderung bisherigen Rechts
-…24
+…50
 
-24
+50
 
 Die Änderungen können unter AS 2012 2777 konsultiert werden.
 
-33
+37
 
 814.912
 
-34
+38
 
 Schutz des ökologischen Gleichgewichts
