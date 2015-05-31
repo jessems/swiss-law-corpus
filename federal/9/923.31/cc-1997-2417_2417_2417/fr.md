@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordonnance du DETEC du 9 octobre 1997 sur la pêche dans le lac Supérieur de Constance"
 lang: "fr"
-version: "2013-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20130201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20130201-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur la pêche dans le lac Supérieur de Constance1
 
 923.31
 
-du 9 octobre 1997 (Etat le 1er février 2013)
+du 9 octobre 1997 (Etat le 1er juin 2015)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC)2,
@@ -159,7 +159,7 @@ pour conserver des populations piscicoles riches en espèces;
 Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3581).
 
-Dans le lac Supérieur de Constance
+Pêche dans le lac Supérieur de Constance. O du DETEC
 
 923.31
 
@@ -314,7 +314,7 @@ contrôlé la dimension des mailles, la hauteur du filet et le diamètre du fil,
 plomber provisoirement les filets.
 4
 
-Dans le lac Supérieur de Constance
+Pêche dans le lac Supérieur de Constance. O du DETEC
 
 923.31
 
@@ -454,7 +454,7 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur dep
 Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5377).
 
-Dans le lac Supérieur de Constance
+Pêche dans le lac Supérieur de Constance. O du DETEC
 
 923.31
 
@@ -624,9 +624,9 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur dep
 Nouvelle teneur selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 5377).
 
-923.31
+Pêche dans le lac Supérieur de Constance. O du DETEC
 
-Dans le lac Supérieur de Constance
+923.31
 
 3 Les coubles de filets à truites peuvent être utilisées du 10 janvier à 12 heures au
 
@@ -668,9 +668,9 @@ hauteur maximale du filet: 2 m.
 
 a.28 filets à perches:
 
-du 10 février, 12 heures, au 1er mai, 12
-heures, et du 20 mai, 12 heures,
-au 14 novembre;
+du 10 février, 12 heures, au 20 avril,
+12 heures, et du 10 mai, 12 heures, au
+14 novembre;
 
 b.29 filets à corégones:
 
@@ -694,16 +694,16 @@ des al. 1 et 2:
 
 a.
 
-du 21 mai au 30 septembre, ils doivent être relevés chaque jour;
+du 11 mai au 30 septembre, ils doivent être relevés chaque jour;
 
 b.
 
-du 21 mai au 30 septembre, ils doivent être relevés le samedi au plus tard à
+du 11 mai au 30 septembre, ils doivent être relevés le samedi au plus tard à
 12 heures, et au plus tard à 18 heures les jours ouvrables précédant un jour
 férié;
 
-Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6859).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1217).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3581).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
@@ -715,12 +715,16 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur d
 
 Pêche
 
-du 1er octobre au 30 avril, ils ne doivent pas être relevés le dimanche et les
-jours fériés, excepté pour la pêche de géniteurs des corégones (Gangfische);
-
 c.
 
-d.31 du 21 mai au 30 septembre, ils ne peuvent être tendus qu’à partir de 17 heures le dimanche et les jours fériés.
+du 1er octobre au 20 avril, ils ne doivent pas être relevés le dimanche et les
+jours fériés, excepté pour la pêche de géniteurs des corégones (Gangfische);
+
+d.
+
+du 11 mai au 30 septembre, ils ne peuvent être tendus qu’à partir de
+17 heures le dimanche et les jours fériés.31
+
 4 Le détenteur d’un permis de pêche peut utiliser simultanément au maximum:
 
 a.
@@ -735,13 +739,15 @@ quatre filets à brochets/à sandres.
 
 possible de tendre quatre filets à brochets/à sandres seulement au-delà du littoral et
 s’ils ne mettent pas en danger des sites avérés de frai des sandres.33
-5 Les pêcheurs professionnels qui ont participé à la capture de géniteurs de corégo-
+5 Les pêcheurs professionnels qui ont participé à la capture de géniteurs de coré-
 
-nes peuvent, en dérogation à l’al. 2, tendre en pleine eau deux filets à corégones dont
-les mailles ont une ouverture d’au moins 38 mm et deux filets à corégones dont les
-mailles ont une ouverture d’au moins 42 mm pendant les quatre nuits de capture
-précédant Noël (dernier jour de retrait des filets: le 23 décembre au plus tard).
-L’al. 3, let. c, est applicable.34
+gones peuvent, en dérogation à l’al. 2, tendre en pleine eau et sur le littoral deux
+filets à corégones dont les mailles ont une ouverture d’au moins 38 mm et deux filets
+à corégones dont les mailles ont une ouverture d’au moins 42 mm pendant les quatre
+nuits de capture précédant Noël (dernier jour de retrait des filets: le 23 décembre au
+plus tard). L’al. 3, let. c, est applicable. Les corégones capturés pendant la pêche de
+Noël doivent être vidés de leur frai, qui sera livré aux stations d’incubation avec
+toutes les truites lacustres capturées prêtes à frayer.34
 6 En dérogation aux al. 1, 2 et 4, du 10 janvier au 31 mars, pour la capture ciblée de
 
 la lotte en pleine eau, au maximum trois filets de fond peuvent être remplacés par
@@ -767,6 +773,14 @@ hauteur maximale du filet: 2 m (tendu).
 7 En complément aux al. 1, 2 et 4, il est possible d’utiliser toute l’année au maximum
 
 quatre filets de fond destinés à la capture ciblée de brèmes. Ces filets doivent respecter les dimensions suivantes:
+
+31
+32
+33
+34
+
+10
+
 a.
 
 ouverture minimale des mailles: 80 mm;
@@ -778,36 +792,24 @@ diamètre minimal du fil: 0,20 mm;
 c.
 
 hauteur maximale: 4 m;
-
-d.35 longueur maximale du filet: 100 m.36
-31
-32
-33
-34
-35
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 30 août 1999, en vigueur depuis le 15 sept. 1999
-(RO 1999 2221).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1217).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6859).
 Introduit par le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6859).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2012, en vigueur depuis le
-1er fév. 2013 (RO 2013 53).
-Introduite par le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6859).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le
+1er juin 2015; dans la mesure où cette règle concerne la pose de filets sur le littoral, cette
+disp. est applicable jusqu’au 31 déc. 2015 (RO 2015 1217).
 
-Dans le lac Supérieur de Constance
+Pêche dans le lac Supérieur de Constance. O du DETEC
 
 923.31
 
-7bis En dérogation à l’al. 7, du 1er avril, 12 heures, au 31 mai, 12 heures, il est possi-
-
-ble de tendre les filets seulement au delà du littoral et s’ils ne mettent pas en danger
-des sites avérés de frai des sandres, et du 15 novembre, 12 heures, au 10 janvier,
+d.35 longueur maximale du filet: 100 m.36
+7bis En dérogation à l’al. 7, du 1er avril, 12 heures, au 31 mai, 12 heures, il est possible de tendre les filets seulement au delà du littoral et s’ils ne mettent pas en danger des sites avérés de frai des sandres, et du 15 novembre, 12 heures, au 10 janvier,
 12 heures, ils ne peuvent être tendus qu’en pleine eau.37
+
 Art. 15
 
 Verveux à ailes
@@ -856,12 +858,12 @@ Engins de pêche à la ligne
 
 auxquels seront accrochés, pour pêcher, des appâts naturels ou artificiels. La gambe
 ne peut comporter plus de cinq hameçons.
-2 Un pêcheur n’a pas le droit d’utiliser simultanément plus de deux lignes. Il est
-
-interdit d’utiliser d’autres lignes en plus de la gambe.
+35
 36
 37
 
+Introduite par le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6859).
 Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6859).
 Introduit par le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
@@ -873,6 +875,9 @@ Introduit par le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
 
 Pêche
 
+2 Un pêcheur n’a pas le droit d’utiliser simultanément plus de deux lignes. Il est
+
+interdit d’utiliser d’autres lignes en plus de la gambe.
 3 Pour la pêche à la ligne traînante, on utilisera au maximum huit appâts (hameçons)
 
 par permis de pêche et par bateau.38 Sont autorisés les hameçons à une pointe, avec
@@ -923,7 +928,7 @@ Capture des géniteurs de corégones (Blaufelchen)
 1 Pour capturer des géniteurs de corégones (Blaufelchen), seuls peuvent être utilisés
 
 des filets flottant librement (art. 10). Le filin de ces filets doit avoir une longueur de
-5 m au plus. Chaque filet doit être muni d’au moins quatre bignets placés à intervalles réguliers. Si la capture réglementaire des géniteurs l’exige, les cantons de Saint38
+38
 39
 40
 
@@ -936,11 +941,11 @@ Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur dep
 Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le
 1er janv. 2002 (RO 2001 3581).
 
-Dans le lac Supérieur de Constance
+Pêche dans le lac Supérieur de Constance. O du DETEC
 
 923.31
 
-Gall et de Thurgovie peuvent accorder des dérogations en ce qui concerne la longueur du filin et le nombre des filets.
+5 m au plus. Chaque filet doit être muni d’au moins quatre bignets placés à intervalles réguliers. Si la capture réglementaire des géniteurs l’exige, les cantons de SaintGall et de Thurgovie peuvent accorder des dérogations en ce qui concerne la longueur du filin et le nombre des filets.
 2 …41
 
 Art. 23
@@ -997,12 +1002,6 @@ c.
 
 la détermination de la longueur du filin;
 
-d.43
-
-le remplacement des filets flottants à mailles de 38 mm minimum selon les
-art. 10, al. 1, et 11, al. 1, par des filets à mailles de 40 mm minimum ou de
-44 mm minimum.
-
 Abrogé par le ch. I de l’O du 14 déc. 2012, avec effet au 1er fév. 2013 (RO 2013 53).
 Abrogés par le ch. I de l’O du DETEC du 28 nov. 2003, avec effet au 1er janv. 2004
 (RO 2003 5507).
@@ -1013,11 +1012,13 @@ Abrogés par le ch. I de l’O du DETEC du 28 nov. 2003, avec effet au 1er janv.
 
 Pêche
 
+d.43 le remplacement des filets flottants à mailles de 38 mm minimum selon les
+art. 10, al. 1, et 11, al. 1, par des filets à mailles de 40 mm minimum ou de
+44 mm minimum.
 4 Ces mesures seront assorties d’une durée de validité; elles seront supprimées dès
 
 que le poids de la capture aura baissé à 20 kg par couble et par jour.44
 5 Le membre suisse du comité spécial communique sans tarder les mesures arrêtées
-
 aux cantons de Saint-Gall et de Thurgovie, qui en informent par décision particulière
 les détenteurs d’un permis de pêche professionnelle délivré par ces cantons. D’autres
 restrictions applicables aux cantons de Saint-Gall et de Thurgovie sont réservées.
@@ -1066,17 +1067,40 @@ protection
 espèces de poissons mentionnées ci-après:
 Espèce
 
+a.
+
+43
+44
+45
+
+14
+
+Corégone
+
 Période de protection
 
 Longueur minimale
-
-Corégone
 
 du 15 octobre au 10 janvier
 
 30 cm
 
-b.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6403).
+Nouvelle teneur de la phrase selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur
+depuis le 1er janv. 2007 (RO 2006 5377).
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013
+(RO 2013 53).
+
+923.31
+
+Pêche dans le lac Supérieur de Constance. O du DETEC
+
+Espèce
+
+Période de protection
+
+Longueur minimale
 
 Ombre de rivière
 
@@ -1100,31 +1124,6 @@ Truite arc-en-ciel
 
 –
 
-a.
-
-43
-44
-45
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6403).
-Nouvelle teneur de la phrase selon le ch. I de l’O du DETEC du 6 déc. 2006, en vigueur
-depuis le 1er janv. 2007 (RO 2006 5377).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 2012, en vigueur depuis le 1er fév. 2013
-(RO 2013 53).
-
-923.31
-
-Dans le lac Supérieur de Constance
-
-Espèce
-
-Période de protection
-
-Longueur minimale
-
 e.
 
 Omble chevalier (Rötel) du 1er novembre au 31 décembre 25 cm
@@ -1133,19 +1132,22 @@ f.
 
 Sandre
 
+b.
+
+g.46
+h.
+i.
+j.
+
 du 1er avril au 31 mai
 
 40 cm
 
-g.
-
 Perche
 
-du 1er mai au 20 mai
+du 20 avril au 10 mai
 
 –
-
-h.
 
 Carpe
 
@@ -1153,21 +1155,17 @@ Carpe
 
 25 cm
 
-i.
-
 Tanche
 
 –
 
 20 cm
 
-j.
-
 Anguille
 
 –
 
-50 cm.46
+50 cm.47
 
 2 Les périodes de protection débutent et se terminent toujours le jour fixé à partir de
 
@@ -1180,18 +1178,45 @@ repliée.
 pas atteint la taille minimale ou qui sont capturés pendant leur période de protection
 doivent être soigneusement remis à l’eau. Les dispositions de l’al. 5 et de l’al. 8,
 2e phrase, sont réservés.
-5 Les brochets et les grémilles capturés doivent être ramenés à terre.47
+5 Les brochets et les grémilles capturés doivent être ramenés à terre.48
 6 Les truites matures et le frai recueilli sur les corégones (Coregonus wartmanni et
 Coregonus macrophthalmus) capturés pendant la période de protection doivent être
-remis au service compétent. Les poissons sont rendus aux pêcheurs après prélèvement du frai.48
+remis au service compétent. Les poissons sont rendus aux pêcheurs après prélèvement du frai.49
 7 Lorsqu’il pêche, le pêcheur doit avoir avec lui les moyens auxiliaires appropriés
 
 pour déterminer avec précision les longueurs minimales.
 8 Un pêcheur utilisant des engins de pêche sportive n’a pas le droit de prendre plus
 
-de cinquante perches par jour. Pendant la période allant du 20 mai au 15 octobre, les
+de 50 perches par jour. Pendant la période allant du 11 mai au 15 octobre, les
 perches de plus de 13 cm de long, et en dehors de cette période toutes les perches
-capturées, seront ramenées à terre.49
+capturées, seront ramenées à terre.50
+
+46
+47
+48
+49
+50
+
+Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1217).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6859).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6859).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 6403).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1217).
+
+15
+
+923.31
+
+Pêche
+
+9 Les personnes qui pêchent avec des engins de pêche sportive n’ont pas le droit de
+
+capturer plus de douze corégones par jour.51
 Art. 28
 
 Zones de protection
@@ -1202,31 +1227,11 @@ littoral respectif des zones dans lesquelles les populations de poissons doivent
 protégées pour des raisons relevant de la biologie piscicole. A cet effet, la pêche
 dans ces zones peut être limitée ou interdite pendant une certaine période ou pendant
 toute l’année.
-46
-47
-48
-49
-
-Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6859).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6859).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 14 déc. 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 6403).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 30 août 1999, en vigueur depuis le 15
-sept. 1999 (RO 1999 2221).
-
-15
-
-923.31
-
-Pêche
-
 2 Les cantons de Saint-Gall et de Thurgovie peuvent, avec l’approbation de la Con-
 
 férence plénipotentiaire internationale, également déterminer des zones de protection
-en pleine eau.50
-Art. 2951
+en pleine eau.52
+Art. 2953
 
 Utilisation de poissons d’appât
 
@@ -1266,6 +1271,23 @@ leur embarcation lorsque les gardes-pêche responsables le leur ordonnent.
 
 autorisés ou utilisés en violation des prescriptions ou dont le transport est prohibé,
 les autres moyens de capture et les poissons pêchés avec eux doivent être immédiatement confisqués par les gardes-pêche. Il faudra ensuite estimer la valeur des poissons pêchés avec ces engins. Les engins qui se composent de plusieurs parties sont
+51
+52
+53
+
+16
+
+Introduit par le ch. I de l’O du DETEC du 17 avr. 2015, en vigueur du 1er juin 2015 au
+31 déc. 2015 (RO 2015 1217).
+Introduit par le ch. I de l’O du 30 août 1999, en vigueur depuis le 15 sept. 1999
+(RO 1999 2221).
+Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le
+1er janv. 2002 et depuis le 1er janv. 2003 pour l’al. 2 (RO 2001 3581).
+
+Pêche dans le lac Supérieur de Constance. O du DETEC
+
+923.31
+
 considérés comme un seul engin. Cette mesure s’applique également aux pêcheurs
 étrangers. Dans ce cas, les objets confisqués ainsi que les poissons capturés devront
 être immédiatement remis au garde-pêche du pays dont le pêcheur est ressortissant.
@@ -1280,21 +1302,7 @@ Statistique des immersions et des captures
 
 1 Les autorités cantonales compétentes communiquent à l’Office fédéral de l’envi-
 
-ronnement (OFEV)52, jusqu’au 31 janvier de l’année suivante, le nombre de pois50
-51
-
-16
-
-Introduit par le ch. I de l’O du 30 août 1999, en vigueur depuis le 15 sept. 1999
-(RO 1999 2221).
-Nouvelle teneur selon le ch. I de l’O du DETEC du 15 oct. 2001, en vigueur depuis le
-1er janv. 2002 et depuis le 1er janv. 2003 pour l’al. 2 (RO 2001 3581).
-
-Dans le lac Supérieur de Constance
-
-923.31
-
-sons immergés dans le courant d’une année civile, réparti selon les espèces et les
+ronnement (OFEV)54, jusqu’au 31 janvier de l’année suivante, le nombre de poissons immergés dans le courant d’une année civile, réparti selon les espèces et les
 classes d’âge.
 2 Les pêcheurs professionnels ont l’obligation d’inscrire leurs captures par espèce
 
@@ -1304,7 +1312,7 @@ résultats des captures des pêcheurs professionnels soumis à leur surveillance
 formulaire prévu à cet effet, qu’ils transmettent ensuite aux autorités cantonales au
 plus tard le dixième jour du mois qui suit la fin du trimestre. L’autorité envoie à son
 tour la statistique trimestrielle des captures à l’OFEV au plus tard le quinzième jour
-qui suit la fin du trimestre.53
+qui suit la fin du trimestre.55
 3 Les pêcheurs sportifs tiennent une statistique des captures conformément aux pres-
 
 criptions de l’autorité cantonale compétente. Celle-ci en transmet une récapitulation
@@ -1326,6 +1334,22 @@ sons à l’autorité compétente.
 envoyées au service compétent avec une brève communication portant sur l’espèce,
 la longueur et le poids du poisson, ainsi que le jour et le lieu de sa capture.
 
+54
+
+55
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6859).
+
+17
+
+923.31
+
+Pêche
+
 Chapitre 5
 
 Dispositions finales
@@ -1337,39 +1361,32 @@ Dispositions transitoires
 Les filets de fond d’une hauteur maximale de 2 m ayant une ouverture de maille de
 42 mm et un nombre de mailles de 28 (voir l’annexe) et qui ont été plombés avant le
 26 juin 1996 peuvent continuer à être utilisés.
-Art. 33a54
+Art. 33a56
 
-52
+Disposition transitoire concernant la modification du 17 avril 2015
 
-53
-54
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du DETEC du 1er déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6859).
-Introduit par le ch. I de l’O du 30 août 1999 (RO 1999 2221). Abrogé par le ch. I de l’O
-du DETEC du 1er déc. 2009, avec effet au 1er janv. 2010 (RO 2009 6859).
-
-17
-
-923.31
+En dérogation à l’art. 10, al. 8, let. d, du 1er juillet au 1er août, 12 heures, de 2015 à
+2017, il est possible d’utiliser un filet dont les mailles ont une ouverture d’au moins
+38 mm et trois filets dont les mailles ont une ouverture d’au moins 40 mm.
 Art. 34
-
-Pêche
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 novembre 1997.
 
+56
+
 18
+
+Introduit par le ch. I de l’O du 30 août 1999 (RO 1999 2221). Nouvelle teneur selon le
+ch. I de l’O du DETEC du 17 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1217).
 
 923.31
 
-Dans le lac Supérieur de Constance
+Pêche dans le lac Supérieur de Constance. O du DETEC
 
-Annexe55
+Annexe57
 
 Tableau de calcul de la hauteur du filet
 en fonction du nombre de mailles
@@ -1383,7 +1400,7 @@ Hauteur maximale du filet
 
 7m
 
-55
+57
 
 Ouverture de maille
 en mm
