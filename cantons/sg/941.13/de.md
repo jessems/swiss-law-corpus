@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.13"
 title: "Verordnung über die Entschädigung der nicht fest angestellten Richterinnen und Richter sowie der Mitglieder der Schlichtungsbehörden"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/70067/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/185207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13823"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Verordnung
 über die Entschädigung der nicht fest angestellten Richterinnen
 und Richter sowie der Mitglieder der Schlichtungsbehörden
 (Entschädigungsverordnung)
-vom 19. Mai 2009 (Stand 1. Juni 2009)
+vom 19. Mai 2009 (Stand 1. Juni 2015)
 
 Kantonsgericht und Verwaltungsgericht des Kantons St.Gallen
 erlassen
@@ -39,16 +39,16 @@ d) der Schlichtungsbehörden.
 1
 
 Die Mitglieder der Anwaltskammer sowie der Prüfungskommission für Rechtsanwältinnen und Rechtsanwälte sowie Rechtsagentinnen und Rechtsagenten sind
-den nicht fest angestellten Richterinnen und Richtern des Kantonsgerichtes gleichgestellt.
+den nicht fest angestellten Richterinnen und Richtern des Kantonsgerichtes
+gleichgestellt.
 2
 
 Art. 2
 
 Sonderfälle
 
-Fest angestellte Kreisrichterinnen und Kreisrichter erhalten als Ersatzrichterinnen
-und Ersatzrichter des Kantonsgerichtes eine Entschädigung für Aktenstudium und
-Referat.
+Fest angestellte Kreisrichterinnen und Kreisrichter erhalten als Ersatzrichterinnen und Ersatzrichter des Kantonsgerichtes eine Entschädigung für Aktenstudium
+und Referat.
 1
 
 1
@@ -156,19 +156,19 @@ Kantonsgericht und Verwaltungsgericht setzen für ihren Zuständigkeitsbereich
 eine feste Entschädigung fest, wenn besondere Gründe diese rechtfertigen.
 1
 
-Die feste Entschädigung richtet sich sachgemäss nach der Besoldungsverordnung
-vom 27. Februar 1996.5
+Die feste Entschädigung richtet sich sachgemäss nach den Grundsätzen des
+kantonalen Personalrechts.*
 2
 
-Kantonsgericht und Verwaltungsgericht bestimmen, wie weit die feste Entschädigung an die Stelle des Taggeldes und der Zuschläge zum Taggeld sowie der Pauschalen tritt.
+Kantonsgericht und Verwaltungsgericht bestimmen, wie weit die feste Entschädigung an die Stelle des Taggeldes und der Zuschläge zum Taggeld sowie der
+Pauschalen tritt.
 3
 
 Art. 10
 
 Fallpauschale und Jahrespauschale
 
-Mit der Fallpauschale werden der fallbezogene Zeitaufwand und die fallbezogenen allgemeinen Auslagen abgegolten. Fallbezogene Barauslagen werden zusätzlich
-entschädigt.
+Mit der Fallpauschale werden der fallbezogene Zeitaufwand und die fallbezogenen allgemeinen Auslagen abgegolten. Fallbezogene Barauslagen werden zusätzlich entschädigt.
 1
 
 2
@@ -178,10 +178,6 @@ Für Beweiserhebungen kann eine zusätzliche Fallpauschale ausgerichtet werden.
 Mit der Jahrespauschale (Wartgeld) werden der nicht fallbezogene Zeitaufwand
 und die nicht fallbezogenen Auslagen abgegolten.
 3
-
-5
-
-sGS 143.2.
 
 3
 
@@ -202,10 +198,21 @@ b) von Kantonsgericht, Handelsgericht, Anklagekammer und Verwaltungsgericht: Fr.
 
 Art. 12
 
-Fallpauschale für Vermittlerin und Vermittler
+Fallpauschale für Vermittlerinnen und Vermittler*
 
-Die Fallpauschale für Vermittlerin und Vermittler beträgt Fr. 200.–. Sie wird anstelle eines Taggeldes ausgerichtet.
+Die ordentliche Fallpauschale für Vermittlerinnen und Vermittler beträgt
+Fr. 200.–.*
 1
+
+Die erhöhte Fallpauschale für Vermittlerinnen und Vermittler beträgt:*
+a) bei einem unbegründeten Entscheid nach Art. 212 der Schweizerischen Zivilprozessordnung vom 19. Dezember 20085 oder einem Urteilsvorschlag nach
+Art. 210 f. ZPO: Fr. 250.–;
+b) bei einem begründeten Entscheid nach Art. 212 ZPO: Fr. 300.–.
+2
+
+3
+
+Die Fallpauschale wird anstelle eines Taggeldes ausgerichtet.*
 
 Art. 13
 
@@ -224,8 +231,8 @@ Art. 4 bis 6 dieses Erlasses werden sachgemäss angewendet.
 Art. 14
 1
 
-Sekretariat von Kreisgerichten und Schlichtungsbehörden
-a) Grundsatz
+Sekretariat von Schlichtungsbehörden
+a) Grundsatz*
 
 Das Sekretariat der Schlichtungsbehörden wird angemessen entschädigt.
 
@@ -238,16 +245,19 @@ vom Präsidenten oder der Stellvertreterin oder dem Stellvertreter wahrgenommen
 wird.
 3
 
-Art. 15
-1
+5
 
 4
+
+SR 272, abgekürzt ZPO.
+
+941.13
+Art. 15
+1
 
 b) Festsetzung der Entschädigung
 
 Das Kantonsgericht stellt die Entschädigung auf Antrag des Kreisgerichtes fest.
-
-941.13
 
 III. Spesen
 Art. 16
@@ -292,7 +302,8 @@ Das Taggeld für die Mitglieder des Kassationsgerichtes beträgt Fr. 370.–.
 Die Bestimmungen dieses Erlasses werden sachgemäss angewendet.
 
 Die Regierung setzt die feste Entschädigung der Präsidentin oder des Präsidenten
-sowie der Schreiberin oder des Schreibers des Kassationsgerichtes in analoger Anwendung von Art. 12 Abs. 1 Bst. b der Verordnung über die Entschädigung nebenamtlicher Richter vom 14. Mai 19917 fest.
+sowie der Schreiberin oder des Schreibers des Kassationsgerichtes in analoger Anwendung von Art. 12 Abs. 1 Bst. b der Verordnung über die Entschädigung
+nebenamtlicher Richter vom 14. Mai 19917 fest.
 3
 
 Art. 19
@@ -315,29 +326,100 @@ nGS 38–78 (sGS 941.13).
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 9, Abs. 2
+Art. 12
 
 Änderungstyp
 Grunderlass
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
+
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 12, Abs. 3
+Art. 14
 
 nGS-Fundstelle
 44–93
+2015-050
+2015-050
 
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.05.2009
+07.04.2015
+07.04.2015
+
+Vollzugsbeginn
 01.06.2009
+01.06.2015
+01.06.2015
+
+2015-050
+2015-050
+2015-050
+2015-050
+
+07.04.2015
+07.04.2015
+07.04.2015
+07.04.2015
+
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn
+Erlassdatum
 19.05.2009
-01.06.2009
+07.04.2015
+07.04.2015
 
-6
+Vollzugsbeginn
+01.06.2009
+01.06.2015
+01.06.2015
 
 Bestimmung
 Erlass
+Art. 9, Abs. 2
+Art. 12
+
+07.04.2015
+07.04.2015
+07.04.2015
+07.04.2015
+
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+
+Art. 12, Abs. 1
+Art. 12, Abs. 2
+Art. 12, Abs. 3
+Art. 14
+
+6
 
 Änderungstyp
 Grunderlass
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel geändert
 
 nGS-Fundstelle
 44–93
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
+2015-050
