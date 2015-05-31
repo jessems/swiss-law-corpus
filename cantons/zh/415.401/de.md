@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.401"
 title: "Organisationsreglement der Theologischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2009-11-01"
-source: "https://zh.odat.ch/cc/415.401-067.html"
+version: "2015-06-01"
+source: "https://zh.odat.ch/cc/415.401-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22462"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -114,7 +114,7 @@ Die Theologische Fakultät gliedert sich in das Theologische Seminar, das Religi
 
 ###### § 6 Fakultätsvorstand
 
-<sup>1</sup> Die Dekanin oder der Dekan sowie die Prodekaninnen oder Prodekane bilden den Fakultätsvorstand. Die Leiterin oder der Leiter der Geschäftsstelle nimmt mit beratender Stimme an den Sitzungen teil.
+<sup>1</sup> Die Dekanin oder der Dekan, die Prodekaninnen oder Prodekane sowie die Vorsteherinnen oder Vorsteher des Religionswissenschaftlichen und des Theologischen Seminars bilden gemeinsam den Fakultätsvorstand. Die Leiterin oder der Leiter der Geschäftsstelle nimmt mit beratender Stimme an den Sitzungen teil.[^2]
 
 <sup>2</sup> Der Fakultätsvorstand unterstützt die Dekanin oder den Dekan bei der Wahrnehmung der ihr oder ihm übertragenen Aufgaben, insbesondere bei der Erstellung des Entwicklungs- und Finanzplans und des Fakultätsbudgets sowie der Zuweisung der Ressourcen.
 
@@ -158,7 +158,7 @@ Die Theologische Fakultät gliedert sich in das Theologische Seminar, das Religi
 
 <sup>3</sup> Zur Erfüllung befristeter besonderer Aufträge können nichtständige Kommissionen eingesetzt werden.
 
-###### § 13[^2] Berufungskommissionen
+###### § 13[^3] Berufungskommissionen
 
 <sup>1</sup> Zur Durchführung von Berufungsverfahren bildet die Fakultätsversammlung unter Beizug mindestens zweier Expertinnen oder Experten die Berufungskommission.
 
@@ -255,8 +255,9 @@ Das Dekanat bewahrt die Sitzungsakten der Fakultätsgremien, die Dossiers über 
 
 ###### § 26 Inkrafttreten
 
-Dieses Reglement tritt nach Genehmigung durch die Erweiterte Universitätsleitung[^3] auf den 1. Mai 2008 in Kraft. Auf diesen Zeitpunkt wird das Organisationsreglement der Theologischen Fakultät der Universität Zürich vom 11. April 2000 aufgehoben.
+Dieses Reglement tritt nach Genehmigung durch die Erweiterte Universitätsleitung[^4] auf den 1. Mai 2008 in Kraft. Auf diesen Zeitpunkt wird das Organisationsreglement der Theologischen Fakultät der Universität Zürich vom 11. April 2000 aufgehoben.
 
 [^1]: OS 63, 183.
-[^2]: Fassung gemäss B der Fakultätsversammlung vom 12. Dezember 2008 (OS 64, 627). In Kraft seit 1. November 2009.
-[^3]: Von der Erweiterten Universitätsleitung genehmigt am 6. November 2007.
+[^2]: Fassung gemäss B der Erweiterten Universitätsleitung vom 24. Februar 2015 (OS 70, 126; ABl 2015-03-20). In Kraft seit 1. Juni 2015.
+[^3]: Fassung gemäss B der Fakultätsversammlung vom 12. Dezember 2008 (OS 64, 627). In Kraft seit 1. November 2009.
+[^4]: Von der Erweiterten Universitätsleitung genehmigt am 6. November 2007.
