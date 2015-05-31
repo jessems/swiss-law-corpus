@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "211.1"
 title: "Loi concernant l'introduction du code civil suisse"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/62040/fr"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/62041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11724"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'introduction du code civil suisse (LI-CC)1)
 
 Etat au
 er
-1 août 2013
+1 juin 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -1043,7 +1043,7 @@ déchets (LTD), du 13 octobre 198682).
 Teneur selon L du 4 mai 1920
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011 et L du
 er
-2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+2 octobre 2012 (RSN 805.10; FO 2012 N° 42) avec effet au 1 juin 2015
 77)
 RSN 913.1
 78)
@@ -1053,9 +1053,9 @@ Introduit par L du 7 février 1996 (RSN 861.10)
 80)
 RSN 861.10
 81)
-Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008 et L du 2
+Introduit par L du 19 février 2008 (FO 2008 N° 16) avec effet au 15 août 2008 et modifié par
 er
-octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
+L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
 82)
 RSN 805.30
 76)
@@ -1063,9 +1063,9 @@ RSN 805.30
 16
 
 211.1
-11.83)les frais d'exécution par substitution supportés par l'Etat ou les
-communes, en application de l'article 50 de la loi sur les constructions
-(LConstr.), du 25 mars 199684);
+11.83)les dépenses supportées par l'Etat ou les communes par suite des
+mesures ordonnées par substitution en application de la loi sur la protection
+des eaux (LPGE), du 2 octobre 201284);
 12.85)les lods dus à l'Etat, en application de l'article 20 de la loi sur la
 perception de droits de mutation sur les transferts immobiliers (LDMI), du 20
 novembre 199186);
@@ -1120,8 +1120,11 @@ dans la Feuille officielle.
 
 er
 
-Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
-RSN 720.0
+Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013 et modifié
+er
+par L du 2 octobre 2012 (FO 2012 N° 41) avec effet au 1 juin 2015
+84)
+RSN 805.10
 85)
 er
 Introduit par L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
@@ -1143,10 +1146,6 @@ Teneur selon L du 22 décembre 1954 et L du 2 novembre 2010 (FO 2010 N° 45) ave
 au 1er janvier 2011
 92)
 Abrogé par L du 30 septembre 1991 (RLN XVI 559)
-93)
-o
-Introduit par L du 29 juin 1993 (FO 1993 N 51)
-84)
 
 17
 
@@ -1208,12 +1207,14 @@ Tribunal civil d'ordonner les mesures qui lui permettent de remplir son office.
 4. Procès-verbal
 
 Art. 110102) Il est dressé un procès-verbal sommaire des opérations.
-
-94)
+93)
 
 o
 
 Introduit par L du 29 juin 1993 (FO 1993 N 51)
+o
+Introduit par L du 29 juin 1993 (FO 1993 N 51)
+95)
 Abrogé par D du 20 mars 1970
 96)
 Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
@@ -1229,7 +1230,7 @@ Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 20
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
 102)
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
-95)
+94)
 
 18
 
@@ -1302,7 +1303,6 @@ portés à l'inventaire.
 2Il en est de même des objets revendiqués par des tiers. La revendication est
 
 notée en marge de l'article.
-
 103)
 
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
@@ -1374,11 +1374,7 @@ Art. 145 1Les droits de survie attribués au conjoint par les articles 1204 à
 1223 du code civil neuchâtelois, dépendent du droit de succession et
 conséquemment ne pourront plus être exercés dans les successions qui
 s'ouvriront dès le 1er janvier 1912.
-2
 
-Les renonciations aux droits de survie, qui auraient été stipulées,
-conformément au code civil neuchâtelois, déploieront d'ailleurs leurs effets
-dans les successions ouvertes dès le 1er janvier 1912.
 111)
 
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1er janvier 2011
@@ -1398,6 +1394,11 @@ Abrogés par le code de procédure civile, du 7 avril 1925
 20
 
 211.1
+2
+
+Les renonciations aux droits de survie, qui auraient été stipulées,
+conformément au code civil neuchâtelois, déploieront d'ailleurs leurs effets
+dans les successions ouvertes dès le 1er janvier 1912.
 3
 
 Il en est de même des modifications conventionnelles de ces droits, à moins
