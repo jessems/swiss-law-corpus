@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Verordnung vom 22. November 2006 über Gebühren und Aufsichtsabgaben im Energiebereich (GebV-En)"
 short: "GebV-En"
 lang: "de"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20140401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20140401-de-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20150601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über Gebühren und Aufsichtsabgaben im Energiebereich
 (GebV-En)1
-vom 22. November 2006 (Stand am 1. April 2014)
+vom 22. November 2006 (Stand am 1. Juni 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 28 des Stauanlagengesetzes vom 1. Oktober 20102 (StAG),
@@ -411,9 +411,10 @@ Entsorgungsprogramm;
 
 g.
 
-Tätigkeiten im Zusammenhang mit der Kernmaterialkontrolle.
+Tätigkeiten im Zusammenhang mit der Kernmaterialkontrolle;
 
-Art. 1225
+h.25 Aufsichtstätigkeiten betreffend den Stilllegungs- und den Entsorgungsfonds.
+Art. 1226
 
 Aufsichtsabgaben im Bereich Kernenergie
 
@@ -438,11 +439,18 @@ Art. 13
 Gebühren im Bereich Elektrizität
 
 Das Bundesamt erhebt Gebühren namentlich für die Erteilung von Plangenehmigungen.
-Art. 13a26
+Art. 13a27
 
 Gebühren im Bereich Stromversorgung und Energieproduktion
 
 Das Bundesamt und die Elektrizitätskommission (ElCom) erheben Gebühren namentlich für Verfügungen und Entscheide im Zusammenhang mit:
+
+25
+26
+27
+
+6
+
 a.
 
 der Stromversorgung;
@@ -455,32 +463,27 @@ c.
 
 den Zuschlägen auf die Übertragungskosten der Hochspannungsnetze.
 
-Art. 13b27
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1427).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5737).
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
+(AS 2008 1223). Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 5739).
+
+Gebühren und Aufsichtsabgaben im Energiebereich. V
+
+Art. 13b28
+
+730.05
 
 Aufsichtsabgabe im Bereich Stromversorgung
 
 Das Bundesamt und die ElCom erheben die Aufsichtsabgabe für die Zusammenarbeit mit ausländischen Behörden. Die Aufsichtsabgabe umfasst namentlich die
 Kosten für die:
 a.
-25
-26
-
-27
-
-6
 
 Teilnahme am Forum der europäischen Regulatoren;
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5737).
-Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008
-(AS 2008 1223). Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit
-1. Jan. 2009 (AS 2008 5739).
-Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
-Kraft seit 1. April 2008 (AS 2008 1223).
-
-Gebühren und Aufsichtsabgaben im Energiebereich. V
-
-730.05
 
 b.
 
@@ -488,14 +491,13 @@ Teilnahme an Arbeitsgruppen zu internationalen Aufgaben wie Engpassverfahren;
 
 c.
 
-Kontakte mit der Gruppe der europäischen Elektrizitäts- und Gas-Regulatoren (ERGEG), einzelnen Regulatoren und der Europäischen Kommission
-betreffend internationalen Aufgaben wie Sicherheitsstandards, Engpassverfahren und Transitkostenabgeltung.
+Kontakte mit der Gruppe der europäischen Elektrizitäts- und Gas-Regulatoren (ERGEG), einzelnen Regulatoren und der Europäischen Kommission betreffend internationalen Aufgaben wie Sicherheitsstandards, Engpassverfahren und Transitkostenabgeltung.
 
-Art. 13c28
+Art. 13c29
 
 Gebühren im Bereich Zielvereinbarungen
 
-Die vom Bundesamt nach Artikel 3oocties Absatz 1 Buchstaben a und c der Energieverordnung vom 7. Dezember 199829 beauftragten privaten Organisationen erheben
+Die vom Bundesamt nach Artikel 3oocties Absatz 1 Buchstaben a und c der Energieverordnung vom 7. Dezember 199830 beauftragten privaten Organisationen erheben
 für ihre Dienstleistungen Gebühren.
 Art. 14
 
@@ -513,14 +515,24 @@ Betriebsbewilligungen;
 
 c.
 
-Entscheide im Zusammenhang mit Bauvorhaben Dritter.
+Entscheide im Zusammenhang mit Bauvorhaben Dritter;
+
+d.31
+
+Entscheide im Zusammenhang mit der Transportpflicht für Dritte.
 
 2 Das Eidgenössische Rohrleitungsinspektorat erhebt Gebühren namentlich für:
+
+28
+29
+30
+31
+32
 
 a.
 
 die technische Bauaufsicht gemäss Artikel 18 der Rohrleitungsverordnung
-vom 2. Februar 200030 (RLV);
+vom 2. Februar 200032 (RLV);
 
 b.
 
@@ -530,12 +542,27 @@ c.
 
 die Mitwirkung an Plangenehmigungsverfahren.
 
+Eingefügt durch Anhang Ziff. 1 der Stromversorgungsverordnung vom 14. März 2008, in
+Kraft seit 1. April 2008 (AS 2008 1223).
+Eingefügt durch Ziff. III 1 der V vom 7. März 2014, in Kraft seit 1. April 2014
+(AS 2014 611).
+SR 730.01
+Eingefügt durch Ziff. I der V vom 13. Mai 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1427).
+SR 746.11
+
+7
+
+730.05
+
+Energie im Allgemeinen
+
 3. Abschnitt: Schlussbestimmungen
 Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 30. September 198531 über die Gebühren auf dem Gebiet der
+Die Verordnung vom 30. September 198533 über die Gebühren auf dem Gebiet der
 Kernenergie wird aufgehoben.
 Art. 16
 
@@ -547,24 +574,18 @@ Art. 17
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
-28
-29
-30
-31
 
-Eingefügt durch Ziff. III 1 der V vom 7. März 2014, in Kraft seit 1. April 2014
-(AS 2014 611).
-SR 730.01
-SR 746.11
+33
+
+8
+
 [AS 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 Ziff. II 43, 1999 15]
-
-7
 
 730.05
 
-Energie im Allgemeinen
+Gebühren und Aufsichtsabgaben im Energiebereich. V
 
-Anhang 132
+Anhang 134
 (Art. 3 Abs. 1)
 
 Gebührenansätze
@@ -574,13 +595,11 @@ Bauprojekten für Stauanlagen bemessen sich nach Zeitaufwand. Die jährliche Auf
 Franken
 
 für Stauräume mit einem Speicherinhalt von weniger als 1 Mio. m3
-
-7 000
-
 für Stauräume mit einem Speicherinhalt ab 1 Mio. m3, jedoch
 weniger als 5 Mio. m3
 für Stauräume mit einem Speicherinhalt von 5 Mio. m3 oder mehr
 
+7 000
 10 000
 17 000
 
@@ -611,30 +630,26 @@ Die Aufwendungen des Eidgenössischen Rohrleitungsinspektorats sind in diesen
 Ansätzen nicht enthalten und werden zusätzlich erhoben. Bemessungsgrundlage sind
 die in der Privatwirtschaft üblichen Ansätze für gleichwertige Arbeiten.
 
-32
-
-8
+34
 
 Bereinigt gemäss Ziff. I der V vom 12. Nov. 2008 (AS 2008 5739) und vom
 3. Febr. 2010, in Kraft seit 1. März 2010 (AS 2010 665).
-
-Gebühren und Aufsichtsabgaben im Energiebereich. V
-
-730.05
-Anhang 2
-(Art. 16)
-
-Änderung bisherigen Rechts
-…33
-
-33
-
-Die Änderungen können unter AS 2006 4889 konsultiert werden.
 
 9
 
 730.05
 
+Energie im Allgemeinen
+
+Anhang 2
+(Art. 16)
+
+Änderung bisherigen Rechts
+
+…35
+
+35
+
 10
 
-Energie im Allgemeinen
+Die Änderungen können unter AS 2006 4889 konsultiert werden.
