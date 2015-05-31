@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "842.15"
 title: "Verordnung über Förderungsbeiträge an Organisationen des gemeinnützigen Wohnungsbaus"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/16688/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/16690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3857"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 über Förderungsbeiträge an Organisationen des
 gemeinnützigen Wohnungsbaus
-Vom 10. Mai 2011 (Stand 1. Juni 2014)
+Vom 10. Mai 2011 (Stand 1. Juni 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 und § 106a Absatz 1 der Verfassung des Kantons
@@ -171,11 +171,9 @@ Information
 Das KIGA Baselland sorgt dafür, dass die Gemeinden, die im Kanton domizilierten Organisationen des gemeinnützigen Wohnungsbaus sowie deren Verbände über die Möglichkeit der Ausrichtung von Förderungsbeiträgen informiert
 werden.
 § 11 *
-Schlussbestimmungen
-1
-Diese Verordnung gilt für die Dauer von 4 Jahren.
-2
-Sie tritt am 1. Juni 2011 in Kraft und am 31. Mai 2015 ausser Kraft.
+
+…
+
 1) SGS 842, GS 30.393
 
 * Änderungstabellen am Schluss des Erlasses
@@ -227,6 +225,16 @@ totalrevidiert
 
 GS 2014.050
 
+26.05.2015
+
+01.06.2015
+
+§ 11
+
+aufgehoben
+
+GS 2015.034
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0516
@@ -275,6 +283,16 @@ GS 37.555
 totalrevidiert
 
 GS 2014.050
+
+§ 11
+
+26.05.2015
+
+01.06.2015
+
+aufgehoben
+
+GS 2015.034
 
 * Änderungstabellen am Schluss des Erlasses
 
