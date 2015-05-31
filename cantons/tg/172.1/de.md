@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "172.1"
 title: "Reglement des Regierungsrates"
 lang: "de"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/87327/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/87328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17717"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.1
 
 Reglement des Regierungsrates (Geschäftsreglement)
-vom 19. Dezember 1989 (Stand 1. Juni 2014)
+vom 19. Dezember 1989 (Stand 1. Juni 2015)
 
 1. Regierungsrat
 1.1. Allgemeines
@@ -287,12 +287,15 @@ Inkrafttreten
 01.06.2012
 01.06.2014
 
+Anhang 1
 Anhang 2
 Anhang 2
 
+31.03.2015
 10.12.2013
 29.04.2014
 
+01.06.2015
 01.01.2014
 01.06.2014
 
@@ -328,6 +331,7 @@ geändert
 Name und Inhalt
 geändert
 Inhalt geändert
+Inhalt geändert
 Name und Inhalt
 geändert
 
@@ -359,6 +363,7 @@ ABl. 48/2000
 ABl. 22/2012
 ABl. 22/2012
 ABl. 19/2014
+ABl. 14/2015
 ABl. 50/2013
 ABl. 19/2014
 
@@ -383,10 +388,10 @@ Monika Knill
 Jakob Stark, Dr. phil.
 
 Departement für Justiz und Sicherheit (DJS)
-Chef:
+Chefin:
 Stellvertreterin:
 
-Claudius Graf-Schelling, Dr. iur.
+Cornelia Komposch
 Carmen Haag
 
 Departement für Bau und Umwelt (DBU)
@@ -398,12 +403,12 @@ Kaspar Schläpfer, Dr. iur.
 
 Departement für Finanzen und Soziales (DFS)
 Chef:
-Stellvertreter:
+Stellvertreterin:
 
 Jakob Stark, Dr. phil.
-Claudius Graf-Schelling, Dr. iur.
+Cornelia Komposch
 
-1) Fassung gemäss RRB vom 26. Februar 2014, in Kraft gesetzt auf den 1. Juni 2014.
+1) Fassung gemäss RRB vom 31. März 2015, in Kraft gesetzt auf den 1. Juni 2015.
 
 1
 
