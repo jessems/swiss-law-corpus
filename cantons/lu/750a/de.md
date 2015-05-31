@@ -3,99 +3,104 @@ jurisdiction: "LU"
 number: "750a"
 title: "Gebäudeversicherungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59771/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/59775/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11312"
 format: "pdf"
 ---
 
 Nr. 750a
 Gebäudeversicherungsverordnung
-vom 10. September 1976* (Stand 1. Januar 2011)
+(GVV)
+vom 10. September 1976 (Stand 1. Juni 2015)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf das Gebäudeversicherungsgesetz (GVG) vom 29. Juni 1976 1,
 auf den Antrag des Finanzdepartementes,
 beschliesst:
 
-I. Rechtsstellung und Organisation
-§1
+1 Rechtsstellung und Organisation
+§ 1
 
 Mitwirkung staatlicher Institutionen und der Gemeinden
-Die Gemeinden haben darüber zu wachen, dass alle Gebäude auf ihrem Gebiet versichert sind. Sie können zur Mitwirkung bei der Auszahlung von Entschädigungen verpflichtet werden. 2
+Die Gemeinden haben darüber zu wachen, dass alle Gebäude auf ihrem Gebiet versichert sind. Sie können zur Mitwirkung bei der Auszahlung von Entschädigungen verpflichtet werden. *
 1
 
 2
 
-Die Grundbuchämter und die Hypothekarkanzleien haben der Gebäudeversicherung
-die erforderlichen Grundbuchauszüge zu liefern.
+Die Grundbuchämter haben der Gebäudeversicherung die erforderlichen Grundbuchauszüge zu liefern. *
 3
+
 Die Polizei oder die Feuerwehr haben Schäden unverzüglich der Gebäudeversicherung
-telefonisch zu melden. 3
+telefonisch zu melden. *
 4
 
-Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften. 4
+Die amtliche Untersuchung über die Schadenursache erfolgt nach den strafprozessualen Vorschriften. *
 5
+
 Die Gebäudeversicherung hat dem Kanton und den Gemeinden eine der Inanspruchnahme entsprechende Entschädigung auszurichten.
 
-* G 1976 179; Abkürzung GVV
 1
+
+*
+
 SRL Nr. 750
-2
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-3
-Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
-4
-Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 1976 179
 
 2
 
 Nr. 750a
 
-II. Umfang der Versicherung
-§2
+2 Umfang der Versicherung
+§ 2
 
 Gebäude
 Gebäude im Sinne des Gesetzes ist jede ober- oder unterirdische bauliche Anlage, die
 zur Aufnahme von Menschen, Tieren oder Sachen geeignet und einem bleibenden
 Zweck zu dienen bestimmt ist.
-
 1
 
 2
 
 Nicht als Gebäude im Sinne des Gesetzes gelten:
-a. Fahrnisbauten;
-b. Bauten mit einem Versicherungswert unter 5000 Franken (vgl. § 7);
-c. Bauten mit einem Versicherungswert unter 20000 Franken, wenn sie ohne Baurecht
-auf fremdem Boden erstellt worden sind (vgl. § 7).
+a.
+Fahrnisbauten;
+b.
+Bauten mit einem Versicherungswert unter 5000 Franken (vgl. § 7);
+c.
+Bauten mit einem Versicherungswert unter 20 000 Franken, wenn sie ohne Baurecht auf fremdem Boden erstellt worden sind (vgl. § 7).
 
-§3
+§ 3
 
 Mit dem Gebäude versicherte Einrichtungen
 Mit dem Gebäude sind versichert:
-a. im Wohnhaus: alle Einrichtungen mit Ausnahme der Möblierung und kleinerer
+a.
+im Wohnhaus: alle Einrichtungen mit Ausnahme der Möblierung und kleinerer
 Haushaltapparate sowie mit Ausnahme aller Einrichtungen, die vom Mieter oder
-Pächter installiert worden sind und die nicht ins Eigentum des Gebäudeeigentümers
-übergehen;
-b. in allen andern Gebäuden: die gebäudevollendenden, ortsgebundenen sowie alle
-dem Eigentümer gehörenden und mit dem Gebäude fest verbundenen Einrichtungen,
-mit Ausnahme der ausschliesslich betrieblichen Zwecken dienenden Anlagen wie
-Maschinen und Apparate. Für Wohnungen in derartigen Gebäuden gilt lit. a sinngemäss.
+Pächter installiert worden sind und die nicht ins Eigentum des Gebäudeeigentümers übergehen;
+b.
+in allen andern Gebäuden: die gebäudevollendenden, ortsgebundenen sowie alle
+dem Eigentümer gehörenden und mit dem Gebäude fest verbundenen Einrichtungen, mit Ausnahme der ausschliesslich betrieblichen Zwecken dienenden Anlagen
+wie Maschinen und Apparate. Für Wohnungen in derartigen Gebäuden gilt lit. a
+sinngemäss.
+1
 
-§4
+§ 4
+1
 
 Nummerierung der Gebäude
 Die Gebäude sind zu nummerieren.
 
-§5
+§ 5
 
 Beginn und Ende der Versicherung
 Die Baubewilligungsbehörden haben der Gebäudeversicherung eine Kopie der Baubewilligung oder der Bauanzeige zuzustellen.
-
 1
 
 2
+
 Gestützt darauf sendet die Gebäudeversicherung dem Eigentümer die Versicherungsbestätigung für die Bauversicherung (Versicherung zum steigenden Wert).
 3
 
@@ -112,11 +117,12 @@ Nr. 750a
 3
 
 5
+
 Ein vollständiger oder teilweiser Abbruch eines Gebäudes ist der Gebäudeversicherung
 vom Eigentümer zu melden. Die Gebäudeversicherung kann von der Gemeinde eine
-Bestätigung der Abbruchmeldung verlangen. 5
+Bestätigung der Abbruchmeldung verlangen. *
 
-§6
+§ 6
 
 Ausschluss, Verfahren
 Der Ausschluss eines Gebäudes darf erst verfügt werden, wenn der Eigentümer erfolglos aufgefordert worden ist, den Gefahrenzustand innert angemessener Frist zu beheben.
@@ -134,42 +140,55 @@ ist, hat die Gebäudeversicherung das Gebäude wieder in die Versicherung aufzun
 
 Der Ausschluss und die Wiederaufnahme sind im Kantonsblatt zu veröffentlichen.
 
-§7
+§ 7
+
 Gebäudeähnliche Objekte
 Als gebäudeähnliche Objekte gelten:
-a. selbständige bauliche Anlagen, die aus dauerhaftem Material erstellt sind, wie Brücken, Wasserzisternen, Brunnen, Treppen, Landungsstege, Schwimmbassins, Stützmauern und Einfriedungen;
-b. Bauten gemäss § 2 Abs. 2 lit. b und c.
+a.
+selbständige bauliche Anlagen, die aus dauerhaftem Material erstellt sind, wie
+Brücken, Wasserzisternen, Brunnen, Treppen, Landungsstege, Schwimmbassins,
+Stützmauern und Einfriedungen;
+b.
+Bauten gemäss § 2 Abs. 2 lit. b und c.
+1
 
-III. Versicherungswerte
-§8
+3 Versicherungswerte
+§ 8
 
 Ausnahmen von der Neuwertversicherung
 Wichtige Gründe im Sinne von § 13 Abs. 2 GVG liegen beispielsweise vor, wenn:
-a. der Zeitwert eines Gebäudes weniger als 50 % des Neuwertes beträgt;
-b. ein Gebäude nicht mehr oder wesentlich anders wiederhergestellt wird oder werden
-darf;
-c. es sich um historische und kulturell wertvolle Gebäude handelt.
+a.
+der Zeitwert eines Gebäudes weniger als 50% des Neuwertes beträgt;
+b.
+ein Gebäude nicht mehr oder wesentlich anders wiederhergestellt wird oder werden darf;
+c.
+es sich um historische und kulturell wertvolle Gebäude handelt.
+1
 
-§9
+§ 9
+
 Neuwert
 Als Neuwert gelten die Kosten, die für die Erstellung des Gebäudes in gleicher Art,
 gleicher Grösse und gleichem Ausbau erforderlich sind.
+1
+
 § 10
 
 Zeitwert
 Als Zeitwert gilt der Neuwert abzüglich der Wertverminderung, die seit der Erstellung
 des Gebäudes zufolge Alters und Abnützung eingetreten ist.
-5
-
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+1
 
 4
 
 Nr. 750a
 
 § 11
+1
+
 Baukostenindex
 Die Verwaltungskommission bestimmt den massgebenden Baukostenindex.
+
 § 12
 
 Meldepflicht
@@ -187,6 +206,7 @@ Post übergeben worden ist, gelten die gemeldeten Mehrwerte als versichert.
 
 Schatzungsgrundsatz
 Bei der Ermittlung der Versicherungswerte ist auf mittlere ortsübliche Kosten abzustellen.
+1
 
 § 14
 
@@ -196,28 +216,29 @@ Grund der Akten festsetzen.
 1
 
 2
+
 Fälle, welche die Direktion nicht nach Abs. 1 erledigt, überweist sie zur Ermittlung der
 Versicherungswerte an die zuständigen Gebäudeschätzer.
 
 § 15
+
 Überprüfung der Versicherungswerte
 Der Eigentümer und die Gebäudeversicherung sind jederzeit berechtigt, die Versicherungswerte eines Gebäudes überprüfen zu lassen.
+1
+
 § 16
 
 Kosten
 Der Eigentümer hat die Kosten der Schätzung zu tragen, wenn er eine beschleunigte
-Schätzung wünscht oder die Neubewertung nicht wenigstens 3 % von der bisherigen
-abweicht.
+Schätzung wünscht oder die Neubewertung nicht wenigstens 3 % von der bisherigen abweicht.
+1
 
-IV. Finanzierung
+4 Finanzierung
 § 17
 1
 
-6
-
-Prämien und Prämienrückerstattung6
+Prämien und Prämienrückerstattung *
 Die Gebäude werden nach der Bauart eingeteilt in massive und nichtmassive.
-Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 228).
 
 Nr. 750a
 
@@ -229,11 +250,10 @@ Als massiv gelten Gebäude, deren Umfassungswände, Bedachung und Decken als
 Ganzes zu 80 % aus nichtbrennbaren Bauelementen bestehen. Alle andern Gebäude gelten als nichtmassiv.
 3
 
-Die Prämie beträgt für massive Gebäude 0,59‰ des Versicherungswertes, für nichtmassive 0,72‰. 7
-
+Die Prämie beträgt für massive Gebäude 0,59 ‰ des Versicherungswertes, für nichtmassive 0,72 ‰. *
 4
 
-Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen. 8
+Wenn die finanzielle Lage der Gebäudeversicherung und das Jahresergebnis es erlauben, kann die Verwaltungskommission Prämienrückerstattungen anordnen. *
 
 § 18
 1
@@ -249,13 +269,17 @@ Die Prämienzuschläge sind zu ermässigen, wenn gemessen am Risiko wirksame Feu
 Die Prämienzuschläge sind nach den Richtlinien der Vereinigung kantonaler Feuerversicherungen über die Risikoberechnung festzusetzen.
 
 § 19
+
 Massgebender Versicherungswert
 Die Prämien werden gestützt auf die nach § 13 GVG den Baukosten angepassten Versicherungswerte festgesetzt.
+1
+
 § 20
 
 Bauversicherung, freiwillige Versicherung
 Für die Berechnung der Prämien der Bau- und der freiwilligen Versicherung gelten die
 §§ 17–19 sinngemäss.
+1
 
 § 21
 1
@@ -271,36 +295,32 @@ Die Prämien werden mit der Rechnungsstellung fällig und sind innert 30 Tagen z
 Wird die Prämie nicht fristgerecht bezahlt, so ist der Eigentümer zu mahnen. Wenn die
 Umstände es erfordern, erlässt die Direktion einen Prämienentscheid.
 4
+
 Säumige haben nach Ablauf einer 14tägigen Nachfrist einen angemessenen Verzugszins zu bezahlen. Die Verwaltungskommission bestimmt die Höhe des Zinssatzes.
 
 § 22
+1
 
 Höhe des Reservefonds
-Der Reservefonds ist so lange zu äufnen, bis er 3‰ des Versicherungskapitals erreicht.
-
-7
-8
-
-Fassung gemäss Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 228).
-Eingefügt durch Änderung vom 21. September 2010, in Kraft seit dem 1. Januar 2011 (G 2010 228).
+Der Reservefonds ist so lange zu äufnen, bis er 3 ‰ des Versicherungskapitals erreicht.
 
 6
 
 Nr. 750a
 
-V. Versicherte Gefahren
+5 Versicherte Gefahren
 § 23
+
 Hochwasser und Überschwemmung
 Nicht als Hochwasser- oder Überschwemmungsschäden gelten Schäden, die im Innern
 des Gebäudes durch Rückstau aus Abwasserkanalisationen oder durch Grundwasser entstanden sind.
+1
 
-VI. Versicherungsleistungen
+6 Versicherungsleistungen
 § 24
 
 Wiederherstellung
-Ein Gebäude ist wiederhergestellt, wenn es vom Eigentümer oder von einer ihm
-gleichzustellenden Person am alten Ort oder in der Umgebung, zum gleichen Zweck, in
-wenigstens gleicher Grösse und wenigstens in gleichwertigem Ausbau wiederhergestellt
+Ein Gebäude ist wiederhergestellt, wenn es vom Eigentümer oder von einer ihm gleichzustellenden Person am alten Ort oder in der Umgebung, zum gleichen Zweck, in wenigstens gleicher Grösse und wenigstens in gleichwertigem Ausbau wiederhergestellt
 worden ist.
 1
 
@@ -309,24 +329,29 @@ worden ist.
 Erfolgt der Wiederaufbau an einem andern Ort oder zu einem andern Zweck und erwachsen dem Geschädigten daraus wesentliche wirtschaftliche Vorteile, sind ihm diese
 bei der Festsetzung der Entschädigung angemessen anzurechnen.
 3
-Die Anrechnung unterbleibt, wenn das Gebäude wegen nachträglicher öffentlichrechtlicher Baubeschränkung nicht mehr am alten Ort oder in der Nähe aufgebaut werden darf oder eine Verlegung im öffentlichen Interesse liegt.
+
+Die Anrechnung unterbleibt, wenn das Gebäude wegen nachträglicher öffentlich-rechtlicher Baubeschränkung nicht mehr am alten Ort oder in der Nähe aufgebaut werden
+darf oder eine Verlegung im öffentlichen Interesse liegt.
 
 § 25
 
 Abbruchwert
 Als Abbruchwert gilt der Verkaufswert beschädigter Gebäudeteile, soweit dieser die
 Kosten ihres Abbruchs übersteigt.
+1
 
 § 26
+
 Selbstbehalt
-Bei Elementarschaden hat der Eigentümer 10 % des Schadens, mindestens aber
-Fr. 200.– und höchstens Fr. 2000.– je Gebäude und Ereignis, selbst zu tragen.
+Bei Elementarschaden hat der Eigentümer 10 % des Schadens, mindestens
+aber Fr. 200.– und höchstens Fr. 2000.– je Gebäude und Ereignis, selbst zu tragen.
+1
+
 § 27
 
 Verzinsung
 Entschädigungen über Fr. 10 000.– sind dem Eigentümer in dem Umfang zu verzinsen,
 als er die Wiederaufbaukosten bevorschusst hat, längstens jedoch drei Jahre.
-
 1
 
 2
@@ -338,7 +363,7 @@ Nr. 750a
 
 7
 
-VII. Verfahren im Schadenfall
+7 Verfahren im Schadenfall
 § 28
 
 Festsetzung der Schadensumme
@@ -351,39 +376,46 @@ der Akten festsetzen.
 Schadenfälle, welche die Direktion nicht nach Abs. 1 erledigt, überweist sie zur Festsetzung der Schadensumme an die zuständigen Gebäudeschätzer.
 
 § 29
+
 Verwirkung und Kürzung
-Ist der Schaden rechtskräftig ermittelt, so entscheidet die Direktion über die Verwirkung
-oder Kürzung der Entschädigung.
+Ist der Schaden rechtskräftig ermittelt, so entscheidet die Direktion über die Verwirkung oder Kürzung der Entschädigung.
+1
+
 § 30
 
 Behebung des Schadens
 Ein Schaden gilt als behoben, wenn das Gebäude oder beschädigte Teile davon wiederhergestellt sind.
+1
 
-VIII. Schlussbestimmungen
+8 Schlussbestimmungen
 § 31
 
 Feuerschutzbeiträge
 Feuerschutzbeiträge haben zu entrichten:
-a. die privaten Versicherungsgesellschaften, die im Kanton Luzern Fahrhabe gegen
+a.
+die privaten Versicherungsgesellschaften, die im Kanton Luzern Fahrhabe gegen
 Feuerschaden versichern, und zwar 5 Rappen je 1000 Franken Versicherungssumme;
-b. die Gebäudeversicherung, und zwar 15 Rappen je 1000 Franken Versicherungswert
-der Gebäude.
-1
-
+b.
+die Gebäudeversicherung, und zwar 15 Rappen je 1000 Franken Versicherungswert der Gebäude.
 2
-
 Die Feuerschutzbeiträge der privaten Versicherungsgesellschaften sind der Gebäudeversicherung zu bezahlen. Sie hat über die Feuerschutzbeiträge gesondert Rechnung zu
 führen und über deren Einnahmen und Verwendung jährlich Bericht zu erstatten.
+1
 
 § 32
 
 Verwendung der Feuerschutzbeiträge
 Die Feuerschutzbeiträge sind zu verwenden zur Förderung
-a. des Brandschutzes in Gebäuden;
-b. der Erstellung und des Ausbaus angemessener Löschwassereinrichtungen;
-c. einer guten Ausbildung und Ausrüstung der Feuerwehren;
-d. einer wirksamen Alarmierung der Feuerwehren;
-e. anderer Bestrebungen im Interesse der Schadenverhütung und -bekämpfung.
+a.
+des Brandschutzes in Gebäuden;
+b.
+der Erstellung und des Ausbaus angemessener Löschwassereinrichtungen;
+c.
+einer guten Ausbildung und Ausrüstung der Feuerwehren;
+d.
+einer wirksamen Alarmierung der Feuerwehren;
+e.
+anderer Bestrebungen im Interesse der Schadenverhütung und -bekämpfung.
 1
 
 8
@@ -391,37 +423,161 @@ e. anderer Bestrebungen im Interesse der Schadenverhütung und -bekämpfung.
 Nr. 750a
 
 2
+
 Die Gebäudeversicherung erlässt ein Reglement über die Verwendung der Feuerschutzbeiträge.
 
 § 33
+
 Aufhebung bisherigen Rechts
 Durch diese Verordnung werden aufgehoben:
-a. die Vollziehungsverordnung zum Gesetze über die Brandversicherungsanstalt
-(Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 19229;
-b. die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die ZusatzNeuwertversicherung vom 6. März 196310;
-c. die Verordnung über die Bauversicherung vom 12. Juli 192611;
-d. der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober
-193412;
-e. das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar
-192413.
+a.
+die Vollziehungsverordnung zum Gesetze über die Brandversicherungsanstalt
+(Brandversicherungsgesetz) vom 17. Juli 1922, vom 8. November 19222;
+b.
+die Vollziehungsverordnung zum Brandversicherungsgesetz betreffend die ZusatzNeuwertversicherung vom 6. März 19633;
+c.
+die Verordnung über die Bauversicherung vom 12. Juli 19264;
+d.
+der Beschluss betreffend die Auszahlung der Brandentschädigungen vom 8. Oktober 19345;
+e.
+das Geschäftsreglement der kantonalen Brandversicherungsanstalt vom 12. Januar
+19246.
+1
+
 § 34
+1
+
+2
+3
+4
+5
+6
 
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1977 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 10. September 1976
-Im Namen des Regierungsrates
-Der Schultheiss: Gut
-Der Staatsschreiber: Schwegler
-
-9
-
 G X 415. Änderung: V XIII 530.
 V XVI 630
 V X 259
-12
 V XI 190. Änderung: V XVIII 325.
-13
 V X 77
+
+Nr. 750a
+
+9
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 5 Abs. 5
+§ 17
+§ 17 Abs. 3
+§ 17 Abs. 4
+
+Beschlussdatum
+10.09.1976
+11.12.2007
+19.05.2015
+14.12.2010
+14.12.2010
+11.12.2007
+21.09.2010
+21.09.2010
+21.09.2010
+
+Inkrafttreten
+01.01.1977
+01.01.2008
+01.06.2015
+01.01.2011
+01.01.2011
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+
+Fundstelle G
+G 1976 179
+G 2007 445
+G 2015 189
+G 2010 358
+G 2010 358
+G 2007 445
+G 2010 228
+G 2010 228
+G 2010 228
+
 10
-11
+
+Nr. 750a
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+10.09.1976
+11.12.2007
+11.12.2007
+21.09.2010
+21.09.2010
+21.09.2010
+14.12.2010
+14.12.2010
+19.05.2015
+
+Inkrafttreten
+01.01.1977
+01.01.2008
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.06.2015
+
+Element
+Erlass
+§ 1 Abs. 1
+§ 5 Abs. 5
+§ 17
+§ 17 Abs. 3
+§ 17 Abs. 4
+§ 1 Abs. 3
+§ 1 Abs. 4
+§ 1 Abs. 2
+
+Änderung
+Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 1976 179
+G 2007 445
+G 2007 445
+G 2010 228
+G 2010 228
+G 2010 228
+G 2010 358
+G 2010 358
+G 2015 189
