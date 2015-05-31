@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "952.300"
 title: "Verordnung betreffend die ausnahmsweise Zufahrt in die Innenstad"
 lang: "de"
-version: "2014-08-24"
-source: "https://www.lexfind.ch/tolv/22750/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/22751/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5179"
 format: "pdf"
 ---
@@ -15,11 +15,13 @@ Zufahrt in die Innenstadt: Verordnung
 
 Verordnung betreffend die ausnahmsweise Zufahrt in die
 Innenstadt
-Vom 13. August 2013 (Stand 24. August 2014)
-Der Regierungsrat des Kantons Basel-Stadt, in Vollziehung des
-Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958 1)
-und gestützt auf § 2 Abs. 2 und § 14 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24.
-März 1927 2), beschliesst:
+Vom 13. August 2013 (Stand 1. Juni 2015)
+Der Regierungsrat des Kantons Basel-Stadt,
+in Vollziehung des Bundesgesetzes über den Strassenverkehr vom
+19. Dezember 1958 1) und gestützt auf § 2 Abs. 2 und § 14 des Gesetzes
+über die Inanspruchnahme der Allmend durch die Verwaltung und
+durch Private vom 24. März 1927 2), 3)
+beschliesst:
 
 I. Grundsatz
 § 1.
@@ -43,7 +45,7 @@ II. Bewilligungsfreie Zufahrt
 Ausnahmen vom Fahrverbot
 
 Es gelten die folgenden Ausnahmen vom Fahrverbot:
-a) 3) Güterumschlag: Montag bis Samstag: 05.00 bis 11.00 Uhr;
+a) 4) Güterumschlag: Montag bis Samstag: 05.00 bis 11.00 Uhr;
 aa)
 …
 ab)
@@ -56,12 +58,14 @@ Fahrgästen im Rahmen von Bestellfahrten sowie zu den Taxistandplätzen;
 d)
 Hotelzufahrt für Hotelgäste;
 e)
-Zufahrt zu den Behindertenparkplätzen.
+Zufahrt zu den Behindertenparkplätzen;
 
 SR 741.01.
 Dieses Gesetz ist aufgehoben. Massgebend ist des Gesetz über die Nutzung
 des öffentlichen Raumes (NöRG) vom 16. 10. 2013, (SG 724.100).
 3)
+Fassung vom 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+4)
 § 2 lit. a in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5. 2014); lit.
 aa und ab aufgehoben durch denselben RRB.
 1)
@@ -70,8 +74,16 @@ aa und ab aufgehoben durch denselben RRB.
 1
 
 952.300
+f) 5)
+g) 6)
+h) 7)
 
 Strassenverkehr
+
+Zufahrt zum Bringen und Abholen von gebrechlichen und
+behinderten Personen sowie von Kleinkindern;
+Zufahrt auf offizielle Einladung der Staatskanzlei;
+Zufahrt mit Bewilligung gemäss Verordnung betreffend Messen und Märkte in der Stadt Basel.
 
 III. Bewilligungspflichtige Zufahrt
 § 3.
@@ -83,18 +95,21 @@ Die Behörde erteilt auf Antrag für Zufahrten ausserhalb der Güterumschlagzeit
 Kurzbewilligungen werden für dringliche, nicht aufschiebbare und
 nicht während den Güterumschlagzeiten durchführbare Verrichtungen erteilt.
 2bis
+Kurzbewilligungen werden für Gesellschaftswagen zum Bringen
+und Abholen von Personengruppen im Rahmen von Bestellfahrten
+erteilt. 8)
+2ter
 In Notfällen werden Kurzbewilligungen nach vorgängiger Meldung
-an die Behörde ohne Verzug erteilt. 4)
+an die Behörde ohne Verzug erteilt. 9)
 3
 Dauerbewilligungen werden für die Dauer von höchstens zwölf Monaten erteilt an:
 a)
 Private Organisationen im Bereich des Gesundheitswesens
 und der Sicherheitsdienstleistungen mit regelmässiger Verrichtung in der Kernzone;
-b)
-Marktfahrerinnen und Marktfahrer mit Marktbewilligung;
+b) 10) …
 c)
 Gehbehinderte mit regelmässiger Verrichtung in der Kernzone;
-d) 5) Unternehmen für regelmässige Lieferungen von rasch verderblichen Waren in die Kernzone.
+d) 11) Unternehmen für regelmässige Lieferungen von rasch verderblichen Waren in die Kernzone.
 4
 Kurz- und Dauerbewilligungen erlauben den Güterumschlag sowie
 das für die Auftragserledigung unumgängliche Abstellen des Fahrzeuges auf öffentlichem Grund. Sie beinhalten:
@@ -111,37 +126,47 @@ Sie sind mitzuführen und hinter der Frontscheibe des Fahrzeugs
 sichtbar anzubringen.
 1
 
+Eingefügt am 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+Eingefügt am 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+Eingefügt am 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+8)
+Fassung vom 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+9)
+Eingefügt am 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+10)
+Aufgehoben am 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+11)
+§ 3 Abs. 3 lit. d beigefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8.
+2014).
+5)
+6)
+7)
+
+2
+
+Zufahrt in die Innenstadt: Verordnung
+
 § 4.
+
+952.300
 
 Gebühren
 
 Die Gebühr für eine Kurzbewilligung beträgt CHF 20.
-1bis
 Personen und Unternehmen, die einen regelmässigen Bedarf an
 Kurzbewilligungen nachweisen, können sich bei der Behörde kostenpflichtig registrieren lassen. Die Gebühr für die Eröffnung eines Kundenkontos für Kurzbewilligungen beträgt CHF 100. Die Gebühr für
-eine Kurzbewilligung für registrierte Personen und Unternehmen beträgt CHF 5. 6)
+eine Kurzbewilligung für registrierte Personen und Unternehmen
+beträgt CHF 5. 12)
 2
 Die Gebühr für eine Dauerbewilligung beträgt CHF 100.
 3
 Bewilligungen für Gehbehinderte und gemeinnützige Organisationen im Bereich des Gesundheitswesens sind gebührenfrei.
 1
 
-§ 3 Abs. 2bis eingefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
-§ 3 Abs. 3 lit. d beigefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8.
-2014).
-6)
-§ 4 Abs. 1bis eingefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
-4)
-5)
-
-2
-
-Zufahrt in die Innenstadt: Verordnung
-
-952.300
+1bis
 
 IV. Anwohnerschaft
-§ 5. 7)
+§ 5. 13)
 
 Begriff
 
@@ -162,63 +187,60 @@ Dauer von höchstens zwölf Monaten aus.
 Die Anwohnerschaft kann die mit ihrem Abstellplatz verbundene
 Dauerberechtigung dauerhaft oder nach Zeitfenstern Dritten zur Verfügung stellen. Sie stellt hierfür Berechtigungen nach amtlicher Vorlage aus und ist dafür besorgt, dass zeitgleich nur so viele Berechtigte
 zufahren, wie Abstellplätze verfügbar sind.
+3
+Für Personen, die in der Kernzone wohnen und über einen privaten
+Abstellplatz verfügen, gelten folgende Ausnahmen vom Fahrverbot
+zum Güterumschlag sowie zum Ein- und Aussteigenlassen von Personen: 14)
+a)
+Montag bis Freitag: 20.00 bis 11.00 Uhr des folgenden Tages;
+b)
+Samstag: 20.00 bis Montag 11.00 Uhr.
 1
 
 § 7.
 
 Ohne privaten Abstellplatz
 
-Für Personen ohne privaten Abstellplatz gelten folgende Ausnahmen
-vom Fahrverbot zum Güterumschlag sowie zum Ein- und Aussteigenlassen von Personen: 8)
-a) 9) Montag bis Freitag: 20.00 bis 11.00 Uhr des folgenden Tages;
-b) 10) Samstag 20.00 bis Montag 11.00 Uhr.
-c) 11) …
-2
-Personen, die in der Fussgängerzone wohnhaft sind, erhalten für
-dringliche und nicht aufschiebbare Zufahrten zum Güterumschlag
-ausserhalb der Zeiten gemäss Abs. 1 auf Anmeldung eine gebührenfreie Kurzberechtigung. 12)
-3
-Personen, die in der Tempo-30- und Begegnungszone wohnhaft sind,
-erhalten für Zufahrten zum Güterumschlag ausserhalb der Zeiten gemäss Abs. 1 auf Anmeldung eine gebührenfreie Dauerberechtigung
-für die Dauer von höchstens zwölf Monaten. 13)
-4
-Unternehmen ohne privaten Abstellplatz erhalten für regelmässige
-Zufahrten zum Bringen und Abholen von rasch verderblichen Waren
-eine gebührenfreie Dauerberechtigung für die Dauer von höchstens
-zwölf Monaten. 14)
+Für Personen, die in der Kernzone wohnen und über keinen privaten
+Abstellplatz verfügen, gelten folgende Ausnahmen vom Fahrverbot
+zum Güterumschlag sowie zum Ein- und Aussteigenlassen von Personen: 15)
+a) 16) Montag bis Freitag: 20.00 bis 11.00 Uhr des folgenden Tages;
 1
 
+§ 4 Abs. 1bis eingefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
 § 5 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
-§ 7 Abs. 1 Einleitungssatz in der Fassung des RRB vom 19. 8. 2014 (wirksam
-seit 24. 8. 2014).
-9)
-§ 7 Abs. 1 lit. a in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
-2014).
-10)
-§ 7 Abs. 1 lit. b in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
-2014).
-11)
-§ 7 Abs. 1 lit. c aufgehoben durch RRB vom 13. 5. 2014 (wirksam seit 18. 5.
-2014).
-12)
-§ 7 Abs. 2 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
-13)
-§ 7 Abs. 3 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
 14)
-§ 7 Abs. 4 beigefügt durch RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
-7)
-8)
+Eingefügt am 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+15)
+Fassung vom 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+12)
+13)
 
 3
 
 952.300
-§ 8.
 
 Strassenverkehr
 
+b) 17) Samstag: 20.00 bis Montag 11.00 Uhr.
+c) 18) …
+2
+Personen, die in der Kernzone wohnen, erhalten für Zufahrten zum
+Güterumschlag ausserhalb der Zeiten gemäss Abs. 1 auf Anmeldung
+eine gebührenfreie Dauerberechtigung für die Dauer von höchstens
+zwölf Monaten. 19)
+3
+Unternehmen ohne privaten Abstellplatz erhalten für regelmässige
+Zufahrten zum Bringen und Abholen von rasch verderblichen Waren
+eine gebührenfreie Dauerberechtigung für die Dauer von höchstens
+zwölf Monaten. 20)
+4
+… 21)
+§ 8.
+
 Berechtigungen
 
-Kurz- und Dauerberechtigungen beinhalten:
+Dauerberechtigungen beinhalten: 22)
 a)
 Nummer des Kontrollschildes;
 b)
@@ -232,12 +254,9 @@ Sie sind mitzuführen und hinter der Frontscheibe des Fahrzeugs
 sichtbar anzubringen.
 1
 
-§ 9.
+§ 9. 23)
 
 Besucherinnen und Besucher der Anwohnerschaft
-
-Das Bringen und Abholen von gebrechlichen und behinderten Personen sowie von Kleinkindern zu Besuchszwecken ist in der Tempo30- und Begegnungszone jederzeit gestattet.
-1
 
 V. Sanktionen
 § 10.
@@ -256,8 +275,33 @@ nach den einschlägigen Bestimmungen des schweizerischen Strafgesetzbuches, des 
 des kantonalen Übertretungsstrafgesetzes geahndet.
 1
 
+§ 7 Abs. 1 lit. a in der Fassung des RRB vom 13. 5. 2014 (wirksam seit 18. 5.
+2014).
+17)
+Fassung vom 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+18)
+§ 7 Abs. 1 lit. c aufgehoben durch RRB vom 13. 5. 2014 (wirksam seit 18. 5.
+2014).
+19)
+Fassung vom 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+20)
+Fassung vom 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+21)
+Aufgehoben am 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+22)
+Fassung vom 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+23)
+Aufgehoben am 12. Mai 2015, wirksam seit 1. Juni 2015 (KB 23.05.2015)
+16)
+
+4
+
+Zufahrt in die Innenstadt: Verordnung
+
+952.300
+
 VI. Vollzug
-§ 12. 15)
+§ 12. 24)
 1
 
 Zuständigkeit
@@ -276,20 +320,14 @@ Die Behörde kann in besonderen Fällen temporäre Ausnahmen vom
 Fahrverbot anordnen.
 1
 
-15)
-
-4
-
-§ 12 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
-
-Zufahrt in die Innenstadt: Verordnung
-
-952.300
-
 Diese Verordnung ist zu publizieren. Sie wird auf den 1. Januar 2014
 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend
 die ausnahmsweise Zufahrt in die Innenstadt vom 11. September 2012
 aufgehoben.
+
+24)
+
+§ 12 in der Fassung des RRB vom 19. 8. 2014 (wirksam seit 24. 8. 2014).
 
 5
 
@@ -299,13 +337,16 @@ Anhang 1
 
 952.300
 
-Anhang 1: Übersichtsplan "Motorfahrzeugfreie Kernzone" 1)
+Anhang 1: Übersichtsplan "Motorfahrzeugfreie Kernzone"1)2)
+(ohne Massstab)
 
 1)
 
-Dieser Übersichtsplan wird hier nicht abgedruckt. Er kann unter folgendem
-Link eingesehen werden:
-http://www.polizei.bs.ch/dms/polizei/download/formulare/2014-0813_verkehrskonzept_grundkonzept_und_erweiterung.pdf
+Dieser Übersichtsplan wird hier nicht abgedruckt. Er kann unter folgendem Link
+eingesehen werden:
+http://www.polizei.bs.ch/dms/polizei/download/verkehr/verkehrskonzept/Anhang-bersichtsplan-Kernzone/Anhang%20%C3%9Cbersichtsplan.pdf
+2)
+In der Fassung des RRB vom 12. 5. 2015 (wirksam seit 1. 6. 2015).
 1
 
 Zufahrt in die Innenstadt
@@ -314,8 +355,8 @@ Anhang 2
 
 952.300
 
-Anhang 2 Verzeichnis der Strassenzüge 1
-TEMPO-30-Zonen (ÖV-Achsen)
+Anhang 2: Verzeichnis der Strassenzüge1)2)
+ÖV-ACHSEN (Tempo-30)
 Kleinbasel
 Claraplatz
 Clarastrasse
@@ -324,10 +365,6 @@ Clarastrasse
 
 Greifengasse
 Mittlere Rheinbrücke
-Rebgasse
-
-(zwischen Dolderweg und Claraplatz)
-
 Untere Rebgasse
 
 (zwischen Claraplatz und Webergasse)
@@ -346,6 +383,9 @@ Gerbergasse
 (zwischen Marktplatz und Falknerstrasse)
 
 Kohlenberg
+
+(nördliche Strassenseite, zwischen Barfüsserplatz und Leonhardsgraben)
+
 Marktgasse
 Marktplatz
 
@@ -354,14 +394,14 @@ Marktplatz
 Schifflände
 Steinenberg
 
-1
+(nördliche Strassenseite, zwischen Theaterstrasse und Barfüsserplatz)
 
-(nördliche Hälfte, zwischen St. Alban-Graben
-und Barfüsserplatz)
-(südliche Hälfte, zwischen Barfüsserplatz und
-Theaterstrasse)
+1)
 
-Offensichtliche nicht für den Fahrverkehr geeignete Strassen (z.B. Martinsgässlein, Kellergässlein etc.) werden nicht aufgeführt.
+Offensichtliche nicht für den Fahrverkehr geeignete Strassen (z.B. Martinsgässlein,
+Kellergässlein etc.) werden nicht aufgeführt.
+2)
+In der Fassung des RRB vom 12. 5. 2015 (wirksam seit 1. 6. 2015).
 1
 
 952.300 Anhang 2
@@ -394,6 +434,9 @@ Teichgässlein
 
 Untere Rheingasse
 Unterer Rheinweg
+
+(zwischen Oberer Rheinweg und Klingentalgraben)
+
 Utengasse
 
 (zwischen Nr. 17 und Greifengasse)
@@ -419,22 +462,22 @@ Heuberg
 Leonhardskirchplatz
 Luftgässlein
 Marktplatz
-Martinsgasse
-Martinskirchplatz
-Münsterplatz
-2
 
 (zwischen Gerbergasse und Eisengasse)
 
-Zufahrt in die Innenstadt
-
+Martinsgasse
+Martinskirchplatz
+Münsterplatz
 Nadelberg
+2
+
+(zwischen Peterskirchplatz und Rosshofgasse)
+
+Zufahrt in die Innenstadt
 
 Anhang 2
 
 952.300
-
-(zwischen Peterskirchplatz und Rosshofgasse)
 
 Petersgasse
 Peterskirchplatz
@@ -451,7 +494,6 @@ Spalenberg
 Stadthausgasse
 Stiftsgasse
 Unterer Heuberg
-
 FUSSGÄNGERZONEN
 Kleinbasel
 Klingental
@@ -483,16 +525,18 @@ Kaufhausgasse
 Leonhardsberg
 Münsterberg
 Münzgasse
-3
-
-952.300 Anhang 2
 Nadelberg
-
-Strassenverkehr
 
 (zwischen Spalenberg und Rosshofgasse)
 
 Pfluggässlein
+
+3
+
+952.300 Anhang 2
+
+Strassenverkehr
+
 Ringgässlein
 Rheinsprung
 
@@ -521,4 +565,4 @@ Weisse Gasse
 
 4
 
-(zwischen Birsig-Parkplatz und Barfüssergasse)
+(zwischen Birsig-Parkplatz und Barfüsserplatz)
