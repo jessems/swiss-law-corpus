@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Bundesgesetz vom 23. März 2007 über die Stromversorgung (Stromversorgungsgesetz, StromVG)"
 short: "StromVG"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20120701-de-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20150601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 734.7
 
 (Stromversorgungsgesetz, StromVG)
-vom 23. März 2007 (Stand am 1. Juli 2012)
+vom 23. März 2007 (Stand am 1. Juni 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 89, 91 Absatz 1, 96 und 97 Absatz 1 der Bundesverfassung1,
@@ -74,7 +74,7 @@ BBl 2005 1611
 
 734.7
 
-Energie
+Elektrische Anlagen
 
 Art. 3a3
 
@@ -88,10 +88,6 @@ Art. 4
 Begriffe
 
 1 In diesem Gesetz bedeuten:
-
-3
-
-2
 
 a.
 
@@ -120,6 +116,19 @@ Regelenergie: Automatischer oder von Kraftwerken abrufbarer Einsatz von
 Elektrizität zur Einhaltung des geplanten Elektrizitätsaustausches und zur
 Gewährleistung des sicheren Netzbetriebes;
 
+ebis.4 Bilanzgruppe: rechtlicher Zusammenschluss von Teilnehmern am Elektrizitätsmarkt, um gegenüber der nationalen Netzgesellschaft eine gemeinsame
+Mess- und Abrechnungseinheit innerhalb der Regelzone Schweiz zu bilden;
+eter.5 Ausgleichsenergie: Elektrizität, die zum Ausgleich der Differenz zwischen
+dem effektiven Bezug oder der effektiven Lieferung einer Bilanzgruppe und
+deren Bezug beziehungsweise deren Lieferung nach Fahrplan in Rechnung
+gestellt wird.
+
+3
+4
+5
+
+2
+
 f.
 
 Regelzone: Gebiet, für dessen Netzregelung die nationale Netzgesellschaft
@@ -128,8 +137,20 @@ verantwortlich ist. Die Regelzone wird physikalisch durch Messstellen festgelegt
 g.
 
 Systemdienstleistungen: Die für den sicheren Betrieb der Netze notwendigen
-Hilfsdienste. Diese umfassen insbesondere Systemkoordination, Bilanzmanagement, Primärregelung, Schwarzstart- und Inselbetriebsfähigkeit von Erzeugern, Spannungshaltung (inkl. Anteil Blindenergie), betriebliche Messungen und Ausgleich der Wirkverluste;
+Hilfsdienste. Diese umfassen insbesondere Systemkoordination, Bilanzma-
 
+Eingefügt durch Ziff. I 2 des BG vom 23. Dez. 2011, in Kraft seit 1. Juli 2012
+(AS 2012 3229; BBl 2011 2901 3907).
+Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015
+(AS 2015 1309; BBl 2014 3967 3977).
+Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015
+(AS 2015 1309; BBl 2014 3967 3977).
+
+Stromversorgungsgesetz
+
+734.7
+
+nagement, Primärregelung, Schwarzstart- und Inselbetriebsfähigkeit von Erzeugern, Spannungshaltung (inkl. Anteil Blindenergie), betriebliche Messungen und Ausgleich der Wirkverluste;
 h.
 
 Übertragungsnetz: Elektrizitätsnetz, das der Übertragung von Elektrizität
@@ -140,12 +161,6 @@ i.
 
 Verteilnetz: Elektrizitätsnetz hoher, mittlerer oder niederer Spannung zum
 Zwecke der Belieferung von Endverbrauchern oder Elektrizitätsversorgungsunternehmen.
-Eingefügt durch Ziff. I 2 des BG vom 23. Dez. 2011, in Kraft seit 1. Juli 2012
-(AS 2012 3229; BBl 2011 2901 3907).
-
-Stromversorgungsgesetz
-
-734.7
 
 2 Der Bundesrat kann die Begriffe nach Absatz 1 sowie weitere in diesem Gesetz
 
@@ -162,7 +177,7 @@ Netzgebiete und Anschlussgarantie
 
 ber. Die Zuteilung eines Netzgebietes muss diskriminierungsfrei und transparent
 erfolgen; sie kann mit einem Leistungsauftrag an den Netzbetreiber verbunden
-werden.4
+werden.6
 2 Netzbetreiber sind verpflichtet, in ihrem Netzgebiet alle Endverbraucher innerhalb
 
 der Bauzone und ganzjährig bewohnte Liegenschaften und Siedlungen ausserhalb
@@ -183,6 +198,18 @@ nung von Endverbrauchern zu einer bestimmten Spannungsebene fest. Er kann
 entsprechende Regeln für Elektrizitätserzeuger und Netzbetreiber festlegen. Er kann
 die Endverbraucher und Netzbetreiber beim Wechsel von Anschlüssen zur anteilsmässigen Abgeltung von Kapitalkosten nicht mehr oder nur noch teilweise genutzter
 Anlagen und zeitlich befristet zum Ausgleich der Beeinträchtigung der Netznutzungsentgelte verpflichten.
+
+6
+
+Fassung gemäss Ziff. I 2 des BG vom 23. Dez. 2011, in Kraft seit 1. Juli 2012
+(AS 2012 3229; BBl 2011 2901 3907).
+
+3
+
+734.7
+
+Elektrische Anlagen
+
 Art. 6
 
 Lieferpflicht und Tarifgestaltung für feste Endverbraucher
@@ -198,18 +225,7 @@ anderen Endverbraucher mit einem Jahresverbrauch von weniger als 100 MWh pro
 Verbrauchsstätte.
 3 Die Betreiber der Verteilnetze legen in ihren Netzgebieten für feste Endverbrau-
 
-cher mit gleichartiger Verbrauchscharakteristik, die von der gleichen Spannungsebene Elektrizität beziehen, einen einheitlichen Elektrizitätstarif fest. Die Elektrizitätstarife sind für mindestens ein Jahr fest und sind aufgeschlüsselt nach Netznut4
-
-Fassung gemäss Ziff. I 2 des BG vom 23. Dez. 2011, in Kraft seit 1. Juli 2012
-(AS 2012 3229; BBl 2011 2901 3907).
-
-3
-
-734.7
-
-Energie
-
-zung, Energielieferung, Abgaben und Leistungen an Gemeinwesen zu veröffentlichen.
+cher mit gleichartiger Verbrauchscharakteristik, die von der gleichen Spannungsebene Elektrizität beziehen, einen einheitlichen Elektrizitätstarif fest. Die Elektrizitätstarife sind für mindestens ein Jahr fest und sind aufgeschlüsselt nach Netznutzung, Energielieferung, Abgaben und Leistungen an Gemeinwesen zu veröffentlichen.
 4 Zur Festlegung des Tarifbestandteils für die Netznutzung gelten die Artikel 14
 
 und 15. Für den Tarifbestandteil der Energielieferung hat der Netzbetreiber eine
@@ -220,26 +236,7 @@ Netzzugangs anteilsmässig an die festen Endverbraucher weiterzugeben.
 6 Feste Endverbraucher haben keinen Anspruch auf Netzzugang nach Artikel 13
 
 Absatz 1.
-Art. 7
-
-Wahlmodell abgesicherte Stromversorgung
-
-1 Die Betreiber der Verteilnetze treffen die erforderlichen Massnahmen, damit sie in
-
-ihrem Netzgebiet den Endverbrauchern mit einem Jahresverbrauch von weniger als
-100 MWh pro Verbrauchsstätte, die von ihrem Netzzugang nach Artikel 13 Absatz 1
-keinen Gebrauch machen, jederzeit die gewünschte Menge an Elektrizität mit der
-erforderlichen Qualität zu angemessenen Tarifen liefern können.
-2 Die Betreiber der Verteilnetze legen in ihren Netzgebieten für Endverbraucher
-
-nach Absatz 1 mit gleichartiger Verbrauchscharakteristik, die von der gleichen
-Spannungsebene Elektrizität beziehen, einen einheitlichen Elektrizitätstarif fest. Die
-Elektrizitätstarife sind für mindestens ein Jahr fest und sind aufgeschlüsselt nach
-Netznutzung, Energielieferung, Abgaben und Leistungen an Gemeinwesen zu veröffentlichen.
-3 Zur Festlegung des Tarifbestandteils der Netznutzung gelten die Artikel 14 und 15.
-
-Für den Tarifbestandteil der Energielieferung hat der Netzbetreiber eine Kostenträgerrechnung zu führen.
-4 Der Bundesrat regelt die Einzelheiten, insbesondere die Vertragsmodalitäten.
+Art. 77
 
 2. Abschnitt: Sicherstellung der Versorgung
 Art. 8
@@ -269,7 +266,12 @@ den Netzbetrieb. Sie berücksichtigen dabei internationale Normen und Empfehlung
 2 Sie erstellen Mehrjahrespläne zur Gewährleistung eines sicheren, leistungsfähigen
 
 und effizienten Netzes.
+
+7
+
 4
+
+Noch nicht in Kraft.
 
 Stromversorgungsgesetz
 
@@ -348,7 +350,7 @@ den übrigen Tätigkeitsbereichen sind untersagt.
 
 734.7
 
-Energie
+Elektrische Anlagen
 
 2 Wirtschaftlich sensible Informationen, die aus dem Betrieb der Elektrizitätsnetze
 
@@ -431,10 +433,7 @@ a.
 
 Lieferungen an Endverbraucher nach Artikel 6 Absatz 1;
 
-b.
-
-Lieferungen an Endverbraucher nach Artikel 7 Absatz 1;
-
+b.8 …
 c.
 
 Lieferungen von Elektrizität aus erneuerbaren Energien, insbesondere Wasserkraft.
@@ -465,15 +464,15 @@ c.
 
 Sie müssen im Netz eines Netzbetreibers pro Spannungsebene und Kundengruppe einheitlich sein.
 
-d.
-
-Individuell in Rechnung gestellte Kosten sind auszuschliessen.
-
+d.9 …
 e.
 
 Sie müssen den Zielen einer effizienten Elektrizitätsverwendung Rechnung
 tragen.
 
+3bis Kosten, die die Netzbetreiber individuell in Rechnung stellen, dürfen bei der
+
+Festlegung des Netznutzungsentgelts nicht berücksichtigt werden.10
 4 Die Kantone treffen die geeigneten Massnahmen zur Angleichung unverhältnis-
 
 mässiger Unterschiede der Netznutzungstarife in ihrem Gebiet. Falls diese Massnahmen nicht ausreichen, trifft der Bundesrat andere geeignete Massnahmen. Er
@@ -485,6 +484,23 @@ ab dem Zusammenschluss.
 
 im Zusammenhang mit geltenden Wasserrechtsverleihungen (Konzessionsverträge) vereinbarten Leistungen, insbesondere die Energielieferungen, werden
 durch die Bestimmungen über das Netznutzungsentgelt nicht berührt.
+
+8
+9
+10
+
+Noch nicht in Kraft.
+Aufgehoben durch Ziff. I des BG vom 12. Dez. 2014, mit Wirkung seit 1. Juni 2015
+(AS 2015 1309; BBl 2014 3967 3977).
+Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015
+(AS 2015 1309; BBl 2014 3967 3977).
+
+7
+
+734.7
+
+Elektrische Anlagen
+
 Art. 15
 
 Anrechenbare Netzkosten
@@ -496,13 +512,6 @@ Betriebsgewinn.
 2 Als Betriebskosten gelten die Kosten für die mit dem Betrieb der Netze direkt
 
 zusammenhängenden Leistungen. Dazu zählen insbesondere die Kosten für Systemdienstleistungen sowie für den Unterhalt der Netze.
-
-7
-
-734.7
-
-Energie
-
 3 Die Kapitalkosten müssen auf der Basis der ursprünglichen Anschaffungs- bezie-
 
 hungsweise Herstellkosten der bestehenden Anlagen ermittelt werden. Als Kapitalkosten anrechenbar sind höchstens:
@@ -527,6 +536,21 @@ einheitlichen und verursachergerechten Überwälzung der Kosten sowie der
 Abgaben und Leistungen an Gemeinwesen. Dabei ist der Einspeisung von
 Elektrizität auf unteren Spannungsebenen Rechnung zu tragen.
 
+Art. 15a11
+
+Individuell in Rechnung gestellte Kosten für Ausgleichsenergie
+
+1 Die nationale Netzgesellschaft stellt den Bilanzgruppen die Kosten für die Aus-
+
+gleichsenergie individuell in Rechnung.
+2 Sie legt die Preise für die Ausgleichsenergie so fest, dass ein Anreiz besteht,
+
+gesamtschweizerisch Regelenergie und Regelleistung effizient einzusetzen, und dass
+Missbräuche verhindert werden. Die Preise für die Ausgleichsenergie orientieren
+sich an den Kosten für Regelenergie.
+3 Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, so ist er mit den
+
+Kosten der Systemdienstleistungen zu verrechnen.
 Art. 16
 
 Kosten der Netznutzung durch grenzüberschreitende Lieferungen
@@ -541,6 +565,17 @@ lichen Zusatzkosten der in Anspruch genommenen Netzkapazitäten (long run averag
 linear über eine je nach Anlagekomponente spezifisch festgelegte Zeitdauer. Die für
 den Betrieb notwendigen Vermögenswerte werden zu einem angemessenen Zinssatz
 verzinst.
+11
+
+8
+
+Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015
+(AS 2015 1309; BBl 2014 3967 3977).
+
+Stromversorgungsgesetz
+
+734.7
+
 3 Der Bundesrat kann die Abschreibungsdauer sowie den angemessenen Zinssatz
 
 festlegen und die betriebsnotwendigen Vermögenswerte bezeichnen.
@@ -567,13 +602,6 @@ keine anderen zumutbaren und wirtschaftlich vertretbaren Massnahmen zum Ausgleic
 4 Wird zugeteilte Kapazität nicht in Anspruch genommen, so muss sie erneut nach
 
 marktorientierten Verfahren zugeteilt werden.
-
-8
-
-Stromversorgungsgesetz
-
-734.7
-
 5 Einnahmen aus marktorientierten Zuteilungsverfahren sind zu verwenden für:
 
 a.
@@ -608,6 +636,12 @@ Netzgesellschaft betrieben; diese hat die Rechtsform einer privatrechtlichen Akt
 3 Die Netzgesellschaft muss sicherstellen, dass ihr Kapital und die damit verbunde-
 
 nen Stimmrechte direkt oder indirekt mehrheitlich Kantonen und Gemeinden gehören.
+9
+
+734.7
+
+Elektrische Anlagen
+
 4 Die Kantone, die Gemeinden und schweizerisch beherrschte Elektrizitätsversor-
 
 gungsunternehmen haben ein Vorkaufsrecht an den Aktien der Netzgesellschaft. Die
@@ -629,12 +663,6 @@ Vertreter in den Verwaltungsrat abzuordnen. Sie berücksichtigen dabei eine ausg
 9 Die Vertretung der verschiedenen Erzeuger- und Verbraucherregionen ist in den
 
 Organen sicherzustellen.
-9
-
-734.7
-
-Energie
-
 Art. 19
 
 Statuten der nationalen Netzgesellschaft
@@ -665,6 +693,8 @@ und leistungsfähigen Betrieb des Übertragungsnetzes als wesentliche Grundlage 
 die sichere Versorgung der Schweiz. Sie legt die grenzüberschreitenden Übertragungskapazitäten in Koordination mit den Netzbetreibern der Nachbarländer fest.
 2 Insbesondere hat sie folgende Aufgaben:
 
+10
+
 a.
 
 Sie betreibt und überwacht das gesamtschweizerische Übertragungsnetz und
@@ -674,8 +704,12 @@ Kontrolle des gesamten Übertragungsnetzes.
 b.
 
 Sie ist für das Bilanzmanagement verantwortlich und stellt die weiteren Systemdienstleistungen einschliesslich Bereitstellung von Regelenergie sicher.
-Die zu diesem Zweck benötigten Kraftwerkskapazitäten sind nach transparenten und diskriminierungsfreien Verfahren zu beschaffen.
 
+Stromversorgungsgesetz
+
+734.7
+
+Die zu diesem Zweck benötigten Kraftwerkskapazitäten sind nach transparenten und diskriminierungsfreien Verfahren zu beschaffen.
 c.
 
 Bei Gefährdung des stabilen Netzbetriebs ordnet sie die notwendigen Massnahmen an. Sie regelt die Einzelheiten mit den Kraftwerksbetreibern, den
@@ -695,17 +729,7 @@ und vertritt die Interessen der Schweiz in den entsprechenden Gremien.
 energie vorrangig Elektrizität aus erneuerbarer Energie, insbesondere aus Wasserkraft, einzusetzen.
 4 Die nationale Netzgesellschaft kann zur Erfüllung ihrer Aufgaben im Einzelfall bei
 
-der ElCom die Enteignung beantragen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 19305 über die Enteignung sind nicht anwendbar.
-
-5
-
-10
-
-SR 711
-
-Stromversorgungsgesetz
-
-734.7
+der ElCom die Enteignung beantragen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 193012 über die Enteignung sind nicht anwendbar.
 
 4. Kapitel: Elektrizitätskommission
 Art. 21
@@ -731,6 +755,17 @@ das der Genehmigung des Bundesrates bedarf.
 5 Die Kosten der ElCom werden durch Verwaltungsgebühren gedeckt. Der Bundes-
 
 rat regelt die Einzelheiten.
+
+12
+
+SR 711
+
+11
+
+734.7
+
+Elektrische Anlagen
+
 Art. 22
 
 Aufgaben
@@ -761,13 +796,6 @@ Absatz 5.
 Hinblick auf eine sichere und erschwingliche Versorgung in allen Landesteilen. Sie
 überprüft zu diesem Zweck insbesondere den Zustand und Unterhalt des Übertragungsnetzes sowie die regionale Ausgewogenheit der Investitionen der nationalen
 Netzgesellschaft.
-
-11
-
-734.7
-
-Energie
-
 4 Zeichnet sich mittel- oder langfristig eine erhebliche Gefährdung der inländischen
 
 Versorgungssicherheit ab, unterbreitet die ElCom dem Bundesrat Vorschläge für
@@ -788,7 +816,17 @@ geführt werden.
 5. Kapitel: Internationale Vereinbarungen
 Art. 24
 Der Bundesrat kann unter Vorbehalt von Artikel 7a Absatz 2 des Regierungs- und
-Verwaltungsorganisationsgesetzes vom 21. März 19976 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
+Verwaltungsorganisationsgesetzes vom 21. März 199713 internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
+
+13
+
+12
+
+SR 172.010
+
+Stromversorgungsgesetz
+
+734.7
 
 6. Kapitel:
 Auskunftspflicht, Amts- und Geschäftsgeheimnis, Aufsichtsabgabe
@@ -815,17 +853,7 @@ Amts- und Geschäftsgeheimnis
 Amtsgeheimnis.
 2 Sie dürfen keine Fabrikations- oder Geschäftsgeheimnisse preisgeben.
 
-6
-
-12
-
-SR 172.010
-
-Stromversorgungsgesetz
-
 Art. 27
-
-734.7
 
 Datenschutz
 
@@ -860,6 +888,12 @@ c.
 die kostenrechnungsmässige Entflechtung der Netzbereiche nicht oder falsch
 vornimmt (Art. 11);
 
+13
+
+734.7
+
+Elektrische Anlagen
+
 d.
 
 die Kosten für die Netznutzung in der Rechnung nicht oder falsch ausweist,
@@ -882,17 +916,7 @@ gerichtete Verfügung verstösst.
 2 Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 20 000 Franken.
 3 Das Bundesamt verfolgt und beurteilt Widerhandlungen nach dem Bundesgesetz
 
-vom 22. März 19747 über das Verwaltungsstrafrecht.
-
-7
-
-SR 313.0
-
-13
-
-734.7
-
-Energie
+vom 22. März 197414 über das Verwaltungsstrafrecht.
 
 8. Kapitel: Schlussbestimmungen
 Art. 30
@@ -932,6 +956,17 @@ Tätigkeitsbereichen entflechten.
 2 Die Eigentümer von Übertragungsnetzen stellen die Leistungsfähigkeit und Inter-
 
 operabilität ihrer Netze sicher. Kommen die Eigentümer ihren Aufgaben nicht nach,
+
+14
+
+14
+
+SR 313.0
+
+Stromversorgungsgesetz
+
+734.7
+
 so kann die nationale Netzgesellschaft bei der ElCom beantragen, dass die notwendigen Massnahmen auf Kosten der Eigentümer durchgeführt werden.
 3 Die nationale Netzgesellschaft legt die für die Erfüllung ihrer Aufgaben erforder-
 
@@ -941,24 +976,23 @@ lichen Verfügungsrechte über die Netzanlagen mit den Eigentümern der Übertra
 dem Inkrafttreten dieses Gesetzes das Übertragungsnetz auf gesamtschweizerischer
 Ebene auf die nationale Netzgesellschaft. Dafür werden ihnen Aktien an der Netzgesellschaft und zusätzlich allenfalls andere Rechte zugewiesen. Darüber hinaus
 gehende Wertverminderungen werden von der nationalen Netzgesellschaft ausgeglichen.
-
-14
-
-Stromversorgungsgesetz
-
-734.7
-
 5 Kommen
 
 die Elektrizitätsversorgungsunternehmen ihrer Verpflichtung nach
 Absatz 4 nicht nach, erlässt die ElCom auf Antrag der nationalen Netzgesellschaft
-oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 19308 über die Enteignung sind nicht
+oder von Amtes wegen die erforderlichen Verfügungen. Die Verfahrensbestimmungen des Bundesgesetzes vom 20. Juni 193015 über die Enteignung sind nicht
 anwendbar.
 
 6 Die nach den Absätzen 1 und 4 erforderlichen Umstrukturierungen sind von jeg-
 
 lichen direkten und indirekten Steuern des Bundes, der Kantone und Gemeinden
 befreit.
+Art. 33a16
+
+Übergangsbestimmung zur Änderung vom 12. Dezember 2014
+
+Die Anlastung von Kosten für die Ausgleichsenergie, die gestützt auf das bisherige
+Recht erfolgt ist, behält ihre Gültigkeit.
 Art. 34
 
 Referendum und Inkrafttreten
@@ -969,34 +1003,36 @@ Referendum und Inkrafttreten
 
 dieses Gesetzes durch einen dem fakultativen Referendum unterstehenden Bundesbeschluss in Kraft gesetzt. Im gleichen Bundesbeschluss werden die Artikel 6, 13
 Absatz 3 Buchstabe a und 29 Absatz 1 Buchstabe a aufgehoben.
-Datum des Inkrafttretens:9 1. Januar 2008
+Datum des Inkrafttretens:17 1. Januar 2008
 Art. 21 und 22: 15. Juli 2007
 Anhang Ziff. 2 (Art. 8 Abs. 1 Einleitungssatz und 3): 1. April 2008
 Anhang Ziff. 2 (Art. 7a Abs. 2 und 3): 1. Mai 2008
 Art. 13 Abs. 1 und 2; Anhang Ziff. 2 (restliche Bestimmungen): 1. Januar 2009
 Art. 7 und 13 Abs. 3 Bst. b: zu einem späteren Zeitpunkt
-
-8
-9
+15
+16
+17
 
 SR 711
-BRB vom 27. Juni 2007, V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom 14.
-März 2008 (AS 2008 775)
+Eingefügt durch Ziff. I des BG vom 12. Dez. 2014, in Kraft seit 1. Juni 2015
+(AS 2015 1309; BBl 2014 3967 3977).
+BRB vom 27. Juni 2007, V vom 28. Nov. 2007 (AS 2007 6827, 2008 45) und V vom
+14. März 2008 (AS 2008 775)
 
 15
 
 734.7
 
-Energie
+Elektrische Anlagen
 
 Anhang
 (Art. 31)
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…10
+…18
 
-10
+18
 
 16
 

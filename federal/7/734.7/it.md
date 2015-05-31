@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/418"
 title: "Legge del 23 marzo 2007 sull'approvvigionamento elettrico (LAEl)"
 short: "LAEl"
 lang: "it"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20120701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20120701-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/418/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-418-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.7
 
 (LAEl)
-del 23 marzo 2007 (Stato 1° luglio 2012)
+del 23 marzo 2007 (Stato 1° giugno 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 89, 91 capoverso 1, 96 e 97 capoverso 1 della Costituzione federale1;
@@ -74,7 +74,7 @@ FF 2005 1447
 
 734.7
 
-Energia
+Impianti elettrici
 
 Art. 3a3
 
@@ -87,11 +87,7 @@ Art. 4
 
 Definizioni
 
-1 Nella presente legge s’intendono per:
-
-3
-
-2
+1 Nella presente legge s’intende per:4
 
 a.
 
@@ -121,6 +117,18 @@ energia di regolazione: impiego di energia elettrica automatico o ordinato
 dalle centrali per mantenere lo scambio programmato di energia elettrica e
 garantire la sicurezza della gestione della rete;
 
+ebis.5 gruppo di bilancio: raggruppamento giuridico di operatori del mercato dell’energia elettrica per creare, rispetto alla società nazionale di rete, un’unità
+comune di misurazione e di conteggio all’interno della zona di regolazione
+Svizzera;
+eter.6 energia di compensazione: energia elettrica fatturata per compensare la differenza tra l’acquisto o la fornitura effettivi di un gruppo di bilancio e il relativo acquisto o la relativa fornitura secondo il piano previsionale;
+
+3
+4
+5
+6
+
+2
+
 f.
 
 zona di regolazione: area in cui la regolazione della rete compete alla società
@@ -131,9 +139,22 @@ g.
 prestazioni di servizio relative al sistema: i servizi ausiliari necessari per una
 gestione sicura delle reti. Essi comprendono in particolare il coordinamento
 del sistema, la gestione del bilancio, la regolazione primaria, la capacità di
+
+Introdotto dal n. I 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229;
+FF 2011 2641 3551).
+Nuovo testo giusta il n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015
+(RU 2015 1309; FF 2014 3395 3405).
+Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
+FF 2014 3395 3405).
+Introdotta dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
+FF 2014 3395 3405).
+
+Approvvigionamento elettrico. L
+
+734.7
+
 partenza senza alimentazione di rete e la capacità di servizio isolato dei generatori di energia elettrica, la tenuta della tensione (compresa la quota di energia reattiva), le misurazioni di regime e la compensazione delle perdite di
 potenza;
-
 h.
 
 rete di trasporto: rete elettrica per il trasporto di energia elettrica su lunghe
@@ -144,13 +165,6 @@ i.
 
 rete di distribuzione: rete elettrica ad alta, media o bassa tensione avente lo
 scopo di fornire energia elettrica ai consumatori finali o alle imprese d’approvvigionamento elettrico.
-
-Introdotto dal n. I 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012 (RU 2012 3229;
-FF 2011 2641 3551).
-
-Approvvigionamento elettrico
-
-734.7
 
 2 Il Consiglio federale può precisare le nozioni di cui al capoverso 1 e altre nozioni
 
@@ -165,7 +179,7 @@ Comprensori e garanzia dell’allacciamento
 1 I Cantoni definiscono i comprensori dei gestori di rete che operano sul loro territo-
 
 rio. L’attribuzione di un comprensorio deve essere trasparente e non discriminatoria;
-può essere vincolata a un mandato di prestazioni assegnato al gestore di rete.4
+può essere vincolata a un mandato di prestazioni assegnato al gestore di rete.7
 2 Nel loro comprensorio, i gestori di rete sono tenuti ad allacciare alla rete elettrica
 
 tutti i consumatori finali all’interno della zona edificabile, gli immobili e insediamenti abitati tutto l’anno fuori della zona edificabile e tutte le imprese generatrici di
@@ -183,6 +197,18 @@ analoghe per imprese generatrici di energia elettrica e gestori di rete. In caso
 indennizzare proporzionalmente i costi del capitale degli impianti non più utilizzati o
 utilizzati solo in parte e a compensare temporaneamente la riduzione dei corrispettivi
 per l’utilizzazione della rete.
+
+7
+
+Nuovo testo giusta il n. I 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
+(RU 2012 3229; FF 2011 2641 3551).
+
+3
+
+734.7
+
+Impianti elettrici
+
 Art. 6
 
 Obbligo di fornitura e impostazione tariffale per i consumatori
@@ -199,20 +225,7 @@ di consumo.
 3 I gestori delle reti di distribuzione fissano, nei loro comprensori, un tariffario
 
 unitario per i consumatori fissi finali che hanno un profilo di consumo equivalente e
-ricevono energia elettrica dello stesso livello di tensione. I tariffari per l’energia elet-
-
-4
-
-Nuovo testo giusta il n. I 2 della LF del 23 dic. 2011, in vigore dal 1° lug. 2012
-(RU 2012 3229; FF 2011 2641 3551).
-
-3
-
-734.7
-
-Energia
-
-trica sono fissi per almeno un anno e sono pubblicati suddivisi in «utilizzazione della
+ricevono energia elettrica dello stesso livello di tensione. I tariffari per l’energia elettrica sono fissi per almeno un anno e sono pubblicati suddivisi in «utilizzazione della
 rete», «fornitura di energia», «tasse» e «prestazioni a enti pubblici».
 4 Per determinare la componente tariffaria relativa all’utilizzazione della rete si
 applicano gli articoli 14 e 15. Per la componente tariffaria relativa alla fornitura di
@@ -224,25 +237,7 @@ rete.
 6 I consumatori fissi finali non hanno diritto d’accesso alla rete secondo l’articolo 13
 
 capoverso 1.
-Art. 7
-
-Modello opzionale di approvvigionamento elettrico assicurato
-
-1 I gestori delle reti di distribuzione prendono i provvedimenti necessari affinché, nel
-
-loro comprensorio, possano fornire in ogni momento ai consumatori finali che, con
-un consumo annuo inferiore a 100 MWh per centro di consumo, non fanno uso del
-loro accesso alla rete secondo l’articolo 13 capoverso 1, la quantità desiderata di
-energia elettrica, della qualità necessaria e a tariffe adeguate.
-2 I gestori delle reti di distribuzione fissano, nei loro comprensori, un tariffario uni-
-
-tario per i consumatori finali secondo il capoverso 1 che hanno un profilo di consumo equivalente e ricevono energia elettrica dello stesso livello di tensione. I tariffari
-per l’energia elettrica sono fissi per almeno un anno e sono pubblicati suddivisi in
-«utilizzazione della rete», «fornitura di energia», «tasse» e «prestazioni a enti pubblici».
-3 Per determinare la componente tariffaria relativa all’utilizzazione della rete si
-applicano gli articoli 14 e 15. Per la componente tariffaria relativa alla fornitura di
-energia il gestore di rete tiene una contabilità per unità finali di imputazione.
-4 Il Consiglio federale disciplina i dettagli, in particolare le modalità contrattuali.
+Art. 78
 
 Sezione 2: Garanzia dell’approvvigionamento
 Art. 8
@@ -250,8 +245,6 @@ Art. 8
 Compiti dei gestori di rete
 
 1 I gestori di rete coordinano le loro attività. Essi sono tenuti in particolare a:
-
-4
 
 a.
 
@@ -272,13 +265,19 @@ elaborare requisiti tecnici e aziendali minimi per l’esercizio della rete. A t
 proposito, essi tengono conto delle norme e raccomandazioni internazionali
 emanate da organizzazioni specializzate riconosciute.
 
-Approvvigionamento elettrico
-
-734.7
-
 2 I gestori di rete allestiscono piani pluriennali atti a garantire una rete sicura, per-
 
 formante ed efficiente.
+8
+
+4
+
+Non ancora in vigore.
+
+Approvvigionamento elettrico. L
+
+734.7
+
 3 I gestori di rete informano con scadenza annuale la Commissione dell’energia elet-
 
 trica (ElCom) in merito all’esercizio e al carico delle reti, nonché in merito ad avvenimenti straordinari.
@@ -336,7 +335,7 @@ potenziare o sviluppare le reti ad alta tensione.
 
 734.7
 
-Energia
+Impianti elettrici
 
 Capitolo 3: Utilizzazione della rete
 Sezione 1: Disgiunzione, calcolo dei costi e informazione
@@ -400,7 +399,7 @@ rete.
 
 6
 
-Approvvigionamento elettrico
+Approvvigionamento elettrico. L
 
 734.7
 
@@ -431,10 +430,7 @@ a.
 
 le forniture a consumatori finali secondo l’articolo 6 capoverso 1;
 
-b.
-
-le forniture a consumatori finali secondo l’articolo 7 capoverso 1;
-
+b.9 ...
 c.
 
 le forniture di energia elettrica a partire da energie rinnovabili, in particolare
@@ -465,19 +461,33 @@ c.
 nella rete di un gestore di rete devono essere unitari per livello di tensione e
 gruppo di clienti;
 
-d.
-
-non devono includere costi fatturati individualmente;
-
+d.10 ...
 e.
 
 devono tener conto degli obiettivi di un’utilizzazione efficiente dell’energia
 elettrica.
 
+3bis Nel determinare il corrispettivo per l’utilizzazione della rete non possono essere
+presi in considerazione i costi fatturati individualmente dai gestori di rete.11
 4 I Cantoni adottano adeguati provvedimenti per armonizzare i divari sproporzionati
-
 dei tariffari sul loro territorio. Qualora tali provvedimenti non siano sufficienti, il
 Consiglio federale prende altri provvedimenti adeguati. Esso può in particolare
+9
+10
+11
+
+Non ancora in vigore.
+Abrogata dal n. I della LF del 12 dic. 2014, con effetto dal 1° giu. 2015 (RU 2015 1309;
+FF 2014 3395 3405).
+Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
+FF 2014 3395 3405).
+
+7
+
+734.7
+
+Impianti elettrici
+
 ordinare l’istituzione di un fondo di compensazione con la partecipazione obbligatoria di tutti i gestori di rete. L’efficienza della gestione della rete deve permanere
 garantita. In caso di fusioni di gestori di rete vi è un termine di transizione di cinque
 anni.
@@ -485,12 +495,7 @@ anni.
 
 di concessione), in particolare le forniture di energia rimangono impregiudicate dalle
 disposizioni sul corrispettivo per l’utilizzazione della rete.
-7
-
-734.7
 Art. 15
-
-Energia
 
 Costi di rete computabili
 
@@ -525,7 +530,36 @@ la traslazione unitaria dei costi secondo il principio di causalità, nonché de
 tributi e delle prestazioni agli enti pubblici. Al riguardo occorre tener conto
 dell’immissione di elettricità ai livelli di tensione più bassi.
 
+Art. 15a12
+
+Costi fatturati individualmente per l’energia di compensazione
+
+1 La società nazionale di rete fattura individualmente ai gruppi di bilancio i costi per
+
+l’energia di compensazione.
+2 La società nazionale di rete fissa i prezzi dell’energia di compensazione in modo
+
+tale da incentivare su tutto il territorio svizzero un impiego efficiente dell’energia di
+regolazione e della potenza di regolazione e in modo da evitare abusi. I prezzi dell’energia di compensazione si basano sui costi per l’energia di regolazione13.
+3 Se dalla vendita di energia di compensazione risulta un utile, il relativo importo
+
+deve essere preso in considerazione nel calcolo dei costi per le prestazioni di servizio relative al sistema.
+
+12
+13
+
+8
+
+Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
+FF 2014 3395 3405).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
+RS 171.10).
+
+Approvvigionamento elettrico. L
+
 Art. 16
+
+734.7
 
 Costi derivanti dall’utilizzazione della rete per forniture
 transfrontaliere
@@ -554,13 +588,6 @@ procedura.
 2 Nell’ambito dell’attribuzione di capacità nella rete di trasporto transfrontaliera
 
 sono prioritarie le forniture basate su contratti internazionali di acquisto e di fornitura conclusi prima del 31 ottobre 2002 e quelle secondo l’articolo 13 capoverso 3.
-
-8
-
-Approvvigionamento elettrico
-
-734.7
-
 3 L’utilizzazione della capacità attribuita può essere limitata soltanto se la sicurezza
 della rete di trasporto è minacciata e la società nazionale di rete non può adottare
 altri provvedimenti ragionevolmente esigibili e economicamente accettabili per
@@ -589,6 +616,12 @@ i costi computabili della rete di trasporto secondo l’articolo 15.
 1° gennaio 2005 il Consiglio federale può prevedere eccezioni all’accesso alla rete
 (art. 13) e nel calcolo dei costi di rete computabili (art. 15)
 
+9
+
+734.7
+
+Impianti elettrici
+
 Sezione 3: Rete di trasporto svizzera
 Art. 18
 
@@ -613,13 +646,6 @@ in imprese che sono commercialmente attive in tali settori. Sono ammessi l’acq
 e la fornitura di energia elettrica per necessità di gestione, in particolare per approntare le prestazioni di servizio relative al sistema.
 7 La maggioranza dei membri e il presidente del consiglio di amministrazione, nonché i membri della direzione, non possono appartenere a organi di persone giuridiche che esercitano attività nei settori della generazione o del commercio di energia
 elettrica, né intrattenere rapporti di prestazione di servizi con tali persone giuridiche.
-
-9
-
-734.7
-
-Energia
-
 8 Gli statuti conferiscono ai Cantoni il diritto di delegare due rappresentanti nel con-
 
 siglio di amministrazione. I Cantoni si adoperano per assicurare una rappresentanza
@@ -654,7 +680,13 @@ Compiti della società nazionale di rete
 
 1 La società di rete provvede costantemente all’esercizio non discriminatorio, affida-
 
-bile e performante della rete di trasporto quale base essenziale per l’approvvigionamento sicuro della Svizzera. Essa determina le capacità di trasporto transfrontaliere assicurando il coordinamento con i gestori di rete dei Paesi limitrofi.
+bile e performante della rete di trasporto quale base essenziale per l’approvvigio10
+
+Approvvigionamento elettrico. L
+
+734.7
+
+namento sicuro della Svizzera. Essa determina le capacità di trasporto transfrontaliere assicurando il coordinamento con i gestori di rete dei Paesi limitrofi.
 2 In particolare, la società di rete:
 
 a.
@@ -687,18 +719,10 @@ della Svizzera nei relativi organismi.
 3 Il Consiglio federale può obbligare il gestore della rete di trasporto a impiegare
 
 prioritariamente quale energia di regolazione elettricità generata da energia rinnovabile, in particolare dalla forza idrica.
+4 Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere
 
-10
-
-Approvvigionamento elettrico
-
-734.7
-
-4
-
-Per adempiere i propri compiti, nel singolo caso la società di rete può chiedere
 l’espropriazione alla ElCom. Le disposizioni procedurali della legge federale del
-20 giugno 19305 sull’espropriazione non sono applicabili.
+20 giugno 193014 sull’espropriazione non sono applicabili.
 
 Capitolo 4: Commissione dell’energia elettrica
 Art. 21
@@ -719,6 +743,17 @@ una propria segreteria.
 3 La ElCom può far capo all’Ufficio federale dell’energia (Ufficio federale) nell’ese-
 
 cuzione della presente legge e impartirgli istruzioni.
+
+14
+
+RS 711
+
+11
+
+734.7
+
+Impianti elettrici
+
 4 La ElCom emana un regolamento sulla propria organizzazione e gestione, il quale
 
 deve essere approvato dal Consiglio federale.
@@ -754,16 +789,6 @@ decidere dell’impiego delle entrate secondo l’articolo 17 capoverso 5.
 3 La ElCom osserva e sorveglia l’evoluzione dei mercati dell’energia elettrica in
 
 vista di assicurare un approvvigionamento sicuro e economicamente accettabile in
-5
-
-RS 711
-
-11
-
-734.7
-
-Energia
-
 tutte le regioni del Paese. A tal fine, verifica segnatamente lo stato e la manutenzione della rete di trasporto e accerta se gli investimenti della società nazionale di rete
 sono equilibrati a livello regionale.
 4 Qualora si prospetti una notevole minaccia a medio o lungo termine per la sicurez-
@@ -782,9 +807,15 @@ Tutela giurisdizionale
 Le decisioni della ElCom sono impugnabili con ricorso al Tribunale amministrativo
 federale.
 
+12
+
+Approvvigionamento elettrico. L
+
+734.7
+
 Capitolo 5: Convenzioni internazionali
 Art. 24
-Fatto salvo l’articolo 7a capoverso 2 della legge del 21 marzo 19976 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può concludere
+Fatto salvo l’articolo 7a capoverso 2 della legge del 21 marzo 199715 sull’organizzazione del Governo e dell’Amministrazione, il Consiglio federale può concludere
 convenzioni internazionali che rientrano nel campo d’applicazione della presente
 legge.
 
@@ -809,17 +840,8 @@ Segreto d’ufficio e di affari
 
 d’ufficio.
 2 Esse non possono rivelare segreti di fabbricazione o di affari.
-6
-
-12
-
-RS 172.010
-
-Approvvigionamento elettrico
 
 Art. 27
-
-734.7
 
 Protezione dei dati
 
@@ -837,6 +859,16 @@ A copertura dei costi necessari inerenti alla collaborazione della ElCom e dell�
 federale può riscuotere una tassa di vigilanza adeguata presso la società di rete;
 quest’ultima può computarla nel corrispettivo per l’utilizzazione transfrontaliera
 della rete di trasporto.
+
+15
+
+RS 172.010
+
+13
+
+734.7
+
+Impianti elettrici
 
 Capitolo 7: Disposizioni penali
 Art. 29
@@ -880,17 +912,7 @@ presente articolo.
 2 In caso di infrazione colposa, la pena è della multa fino a 20 000 franchi.
 3 L’Ufficio federale persegue e giudica le infrazioni secondo la legge federale del
 
-22 marzo 19747 sul diritto penale amministrativo.
-
-7
-
-RS 313.0
-
-13
-
-734.7
-
-Energia
+22 marzo 197416 sul diritto penale amministrativo.
 
 Capitolo 8: Disposizioni finali
 Art. 30
@@ -909,7 +931,18 @@ Art. 31
 Modifica del diritto vigente
 
 La modifica del diritto vigente è disciplinata nell’allegato.
+
+16
+
+14
+
+RS 313.0
+
+Approvvigionamento elettrico. L
+
 Art. 32
+
+734.7
 
 Disposizione transitoria concernente le entrate risultanti
 dalle procedure di attribuzione orientate al mercato
@@ -943,59 +976,74 @@ trasporto a livello nazionale. In compenso vengono loro attribuite azioni della 
 le imprese d’approvvigionamento elettrico non adempiono il loro obbligo
 secondo il capoverso 4, la ElCom emana, su richiesta della società nazionale di rete
 o d’ufficio, le decisioni necessarie. Le disposizioni procedurali della legge federale
-del 20 giugno 19308 sull’espropriazione non sono applicabili.
-
-8
-
-14
-
-RS 711
-
-Approvvigionamento elettrico
-
-734.7
+del 20 giugno 193017 sull’espropriazione non sono applicabili.
 
 6 Le ristrutturazioni necessarie secondo i capoversi 1 e 4 sono esenti da qualsiasi
 
 imposta diretta e indiretta federale, cantonale e comunale.
+Art. 33a18
+
+Disposizione transitoria della modifica del 12 dicembre 2014
+
+L’imputazione dei costi per l’energia di compensazione effettuata secondo il diritto
+anteriore mantiene la sua validità.
 Art. 34
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Fatto salvo il capoverso 3, il Consiglio federale ne determina l’entrata in vigore.
+
+17
+18
+
+RS 711
+Introdotto dal n. I della LF del 12 dic. 2014, in vigore dal 1° giu. 2015 (RU 2015 1309;
+FF 2014 3395 3405).
+
+15
+
+734.7
+
+Impianti elettrici
+
 3 Gli articoli 7 e 13 capoverso 3 lettera b saranno messi in vigore cinque anni dopo
 
 l’entrata in vigore della presente legge mediante un decreto federale sottostante a
 referendum facoltativo. Nello stesso decreto verranno abrogati gli articoli 6, 13
 capoverso 3 lettera a e 29 capoverso 1 lettera a.
-Data dell’entrata in vigore:9 1° gennaio 2008
+Data dell’entrata in vigore:19 1° gennaio 2008
 Art. 21 e 22: 15 luglio 2007
 N. 2 dell’all. (art. 8 cpv. 1, frase introduttiva e 3): 1° aprile 2008
 N. 2 dell’all. (art. 7a cpv. 2 e 3): 1° maggio 2008
 Art. 13 cpv. 1 e 2; n. 2 dell’all. (rimanenti disposizioni): 1° gennaio 2009
 Art. 7 e 13 cpv. 3 lett. b: ulteriormente
 
-9
+19
+
+16
 
 DCF del 27 giu 2007, O del 28 nov. 2007 (RU 2007 6827, 2008 45) e del 14 mar. 2008
 (RU 2008 775).
 
-15
+Approvvigionamento elettrico. L
 
 734.7
-
-Energia
-
 Allegato
 (art. 31)
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
-…10
+…20
 
-10
-
-16
+20
 
 Le mod. possono essere consultate alla RU 2007 3425.
+
+17
+
+734.7
+
+18
+
+Impianti elettrici
