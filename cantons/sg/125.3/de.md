@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "125.3"
 title: "Gesetz über die Urnenabstimmungen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.3/versions/1756/show_as_json"
+version: "2015-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/125.3/versions/1886/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16194"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Urnenabstimmungen
 
 (UAG)
 
-vom 04.07.1971 (Stand 01.01.2015)
+vom 04.07.1971 (Stand 01.06.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -239,7 +239,7 @@ als Gesetz:[^4]
 
 ###### Art. 20<sup>bis</sup>\* Wahlvorschläge a) Gültigkeit
 
-<sup>1</sup> Für Behörden, deren Mitglieder im Majorzwahlverfahren gewählt werden, können Wahlvorschläge eingereicht werden. Dem Wahlvorschlag für den Kreisgerichtspräsidenten sind die Belege für die Erfüllung der Wahlvoraussetzungen nach Art. 26 des Gerichtsgesetzes beizulegen.
+<sup>1</sup> Für Behörden, deren Mitglieder im Majorzwahlverfahren gewählt werden, können Wahlvorschläge eingereicht werden. Den Wahlvorschlägen für den Kreisgerichtspräsidenten sowie die hauptamtlichen und teilamtlichen Richter des Kreisgerichtes sind die Belege für die Erfüllung der Wahlvoraussetzungen nach Art. 26 des Gerichtsgesetzes beizulegen.[^9]\*
 
 <sup>2</sup> Wahlvorschläge sind gültig, wenn sie:
 
@@ -310,6 +310,14 @@ als Gesetz:[^4]
 - a) die auf den gültigen Wahlvorschlägen aufgeführten Namen in alphabetischer Reihenfolge, zuerst die bisherigen Kandidaten, und mit fortlaufender Nummerierung;
 - b) leere Linien in der Zahl der zu wählenden Kandidaten;
 - c) neben jedem Namen und jeder leeren Linie ein Kästchen zum Ankreuzen.
+
+###### Art. 23<sup>ter</sup>\* c) Wahl des Kreisgerichtes
+
+<sup>1</sup> Für die Wahl des Kreisgerichtes werden gesonderte Stimmzettel verwendet für:
+
+- a) Präsidentin oder Präsident;
+- b) hauptamtliche und teilamtliche Richterinnen oder Richter;
+- c) nebenamtliche Richterinnen oder Richter.
 
 ###### Art. 24\* …
 
@@ -486,17 +494,17 @@ als Gesetz:[^4]
 
 <sup>1</sup> Gemeinden mit mehr als 10 000 Stimmberechtigten können das Verfahren der Auszählung abweichend vom Gesetz durch Reglement ordnen.
 
-<sup>2</sup> Das Reglement bedarf der Genehmigung des zuständigen Departementes.[^9]
+<sup>2</sup> Das Reglement bedarf der Genehmigung des zuständigen Departementes.[^10]
 
 ###### Art. 42\* Kantonales Ergebnis
 
 <sup>1</sup> Das Stimmbüro meldet unverzüglich:
 
-- a) dem zuständigen Departement[^10] die Ergebnisse der eidgenössischen und der kantonalen Abstimmungen;
-- b) dem zuständigen Departement[^11] zuhanden des Wahlbüros die Ergebnisse der National- und der Kantonsratswahlen;
+- a) dem zuständigen Departement[^11] die Ergebnisse der eidgenössischen und der kantonalen Abstimmungen;
+- b) dem zuständigen Departement[^12] zuhanden des Wahlbüros die Ergebnisse der National- und der Kantonsratswahlen;
 - c)\* …
 
-<sup>2</sup> Das zuständige Departement[^12] stellt das kantonale Abstimmungsergebnis vorläufig zusammen. Die Regierung lässt es aufgrund der Abstimmungsprotokolle der Gemeinden endgültig feststellen.
+<sup>2</sup> Das zuständige Departement[^13] stellt das kantonale Abstimmungsergebnis vorläufig zusammen. Die Regierung lässt es aufgrund der Abstimmungsprotokolle der Gemeinden endgültig feststellen.
 
 ## (2.5.) 5. Bekanntgabe des Abstimmungsergebnisses
 
@@ -504,13 +512,13 @@ als Gesetz:[^4]
 
 <sup>1</sup> Das Stimmbüro gibt das Ergebnis von Gemeindeabstimmungen bekannt. Der Rat bezeichnet die Form der Bekanntgabe.\*
 
-<sup>2</sup> In eidgenössischen und kantonalen Abstimmungen gibt das zuständige Departement[^13], das vorläufige kantonale Ergebnis bekannt.\*
+<sup>2</sup> In eidgenössischen und kantonalen Abstimmungen gibt das zuständige Departement[^14], das vorläufige kantonale Ergebnis bekannt.\*
 
 <sup>3</sup> Die Regierung lässt aufgrund der Protokolle das kantonale Abstimmungsergebnis im Amtsblatt veröffentlichen.\*
 
 ###### Art. 44 Wahlanzeige\*
 
-<sup>1</sup> Dem vom Volk in eine kantonale Behörde oder in den Ständerat Gewählten zeigt das zuständige Departement[^14], dem durch die Bürgerschaft einer Gemeinde Gewählten der Rat die Wahl schriftlich an.
+<sup>1</sup> Dem vom Volk in eine kantonale Behörde oder in den Ständerat Gewählten zeigt das zuständige Departement[^15], dem durch die Bürgerschaft einer Gemeinde Gewählten der Rat die Wahl schriftlich an.
 
 ###### Art. 45 Wahlablehnung und Rücktritt
 
@@ -548,11 +556,11 @@ als Gesetz:[^4]
 
 <sup>1</sup> Die Regierung ernennt für die Nationalratswahlen und die Kantonsratswahlen ein kantonales Wahlbüro. Die politischen Parteien sollen angemessen vertreten sein.
 
-<sup>2</sup> Das kantonale Wahlbüro ermittelt unter Mitwirkung des zuständigen Departementes[^15] die Wahlergebnisse der Wahlkreise und des Kantons.
+<sup>2</sup> Das kantonale Wahlbüro ermittelt unter Mitwirkung des zuständigen Departementes[^16] die Wahlergebnisse der Wahlkreise und des Kantons.
 
 ###### Art. 52 Nationalrat
 
-<sup>1</sup> Das zuständige Departement[^16] leitet das Vorverfahren der Nationalratswahlen.
+<sup>1</sup> Das zuständige Departement[^17] leitet das Vorverfahren der Nationalratswahlen.
 
 ###### Art. 53\* Kantonsrat a) Zahl der Mitglieder
 
@@ -564,7 +572,7 @@ als Gesetz:[^4]
 
 ###### Art. 54\* b) anwendbares Verfahrensrecht
 
-<sup>1</sup> Die Mitglieder des Kantonsrates werden in sachgemässer Anwendung des in der Bundesgesetzgebung über die Wahl des Nationalrates vorgesehenen Verfahrens gewählt.[^17]
+<sup>1</sup> Die Mitglieder des Kantonsrates werden in sachgemässer Anwendung des in der Bundesgesetzgebung über die Wahl des Nationalrates vorgesehenen Verfahrens gewählt.[^18]
 
 <sup>2</sup> Für das Vorverfahren gelten in den Wahlkreisen gleiche Fristen.
 
@@ -620,7 +628,7 @@ als Gesetz:[^4]
 
 <sup>3</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>4</sup> Art. 279 ff. des Schweizerischen Strafgesetzbuches[^18] bleiben vorbehalten.
+<sup>4</sup> Art. 279 ff. des Schweizerischen Strafgesetzbuches[^19] bleiben vorbehalten.
 
 # (6.) VI. Schlussbestimmungen
 
@@ -632,13 +640,13 @@ als Gesetz:[^4]
 - b) die Vorschriften, die aufgrund von Art. 53, 54 und 55<sup>bis</sup> dieses Gesetzes für die Wahl des Kantonsrates gelten;
 - c) weitere Vorschriften, soweit sie der Vollzug dieses Gesetzes erfordert.
 
-###### Art. 66 [^19]
+###### Art. 66 [^20]
 
-###### Art. 67 [^20]
+###### Art. 67 [^21]
 
 ###### Art. 68 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Urnenabstimmungen vom 9. August 1954[^21] wird aufgehoben.
+<sup>1</sup> Das Gesetz über die Urnenabstimmungen vom 9. August 1954[^22] wird aufgehoben.
 
 ###### Art. 69 Vollzugsbeginn
 
@@ -686,6 +694,7 @@ nGS 42–84
 | Art. 18, Abs. 3 | geändert | 24–53 | 09.11.1989 | *keine Angabe* |
 | Art. 20 | geändert | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 20<sup>bis</sup> | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
+| Art. 20<sup>bis</sup>, Abs. 1 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 20<sup>bis</sup>a | geändert | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 20<sup>ter</sup> | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
 | Art. 20<sup>quater</sup> | geändert | 44–52 | 01.06.2008 | *keine Angabe* |
@@ -694,6 +703,7 @@ nGS 42–84
 | Art. 23 | geändert | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 23, Abs. 3 | eingefügt | 2014-057 | 05.08.2014 | 01.01.2015 |
 | Art. 23<sup>bis</sup> | eingefügt | 41–63 | 30.05.2006 | *keine Angabe* |
+| Art. 23<sup>ter</sup> | eingefügt | 2015-049 | 29.04.2014 | 01.06.2015 |
 | Art. 24 | aufgehoben | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 24<sup>bis</sup> | aufgehoben | 41–63 | 30.05.2006 | *keine Angabe* |
 | Art. 24<sup>ter</sup> | aufgehoben | 41–63 | 30.05.2006 | *keine Angabe* |
@@ -848,6 +858,8 @@ nGS 42–84
 | 16.06.2009 | *keine Angabe* | Art. 65 | geändert | 44–96 |
 | 24.04.2012 | 01.01.2013 | Art. 3<sup>bis</sup> | eingefügt | 47–149 |
 | 07.08.2012 | 01.01.2013 | Art. 16<sup>bis</sup> | geändert | 47–139 |
+| 29.04.2014 | 01.06.2015 | Art. 20<sup>bis</sup>, Abs. 1 | geändert | 2015-049 |
+| 29.04.2014 | 01.06.2015 | Art. 23<sup>ter</sup> | eingefügt | 2015-049 |
 | 05.08.2014 | 01.01.2015 | Art. 5<sup>ter</sup>, Abs. 1, c) | geändert | 2014-057 |
 | 05.08.2014 | 01.01.2015 | Art. 5<sup>ter</sup>, Abs. 2 | aufgehoben | 2014-057 |
 | 05.08.2014 | 01.01.2015 | Art. 20<sup>quater</sup>, Abs. 2, b) | geändert | 2014-057 |
@@ -864,16 +876,17 @@ nGS 42–84
 [^6]: sGS 111.1.
 [^7]: Art. 360 ff. ZGB, SR 210.
 [^8]: Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
-[^9]: Departement des Innern und Militär; Art. 22 lit. a GeschR, sGS 141.3.
-[^10]: Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
+[^9]: Siehe jedoch Ziff. 3 der Übergangsbestimmungen des IV. Nachtrags zum Gerichtsgesetz vom 1. Juni 2008, nGS 44–52.
+[^10]: Departement des Innern und Militär; Art. 22 lit. a GeschR, sGS 141.3.
 [^11]: Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
-[^12]: Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
-[^13]: Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
+[^12]: Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
+[^13]: Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
 [^14]: Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
-[^15]: Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
+[^15]: Departement des Innern; Art. 22 Bst. a GeschR, sGS 141.3.
 [^16]: Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
-[^17]: Art. 13 bis 30 VV zum UAG, sGS 125.31; vgl. BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1, und eidgV über die politischen Rechte vom 24. Mai 1978, SR 161.11.
-[^18]: SR 311.0.
-[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: Departement des Innern; Art. 22 lit. a GeschR, sGS 141.3.
+[^18]: Art. 13 bis 30 VV zum UAG, sGS 125.31; vgl. BG über die politischen Rechte vom 17. Dezember 1976, SR 161.1, und eidgV über die politischen Rechte vom 24. Mai 1978, SR 161.11.
+[^19]: SR 311.0.
 [^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^21]: bGS 1, 68; nGS 2, 160.
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^22]: bGS 1, 68; nGS 2, 160.
