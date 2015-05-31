@@ -1,212 +1,213 @@
 ---
 jurisdiction: "VS"
 number: "734.1"
-title: "Ausführungsdekret zum Bundesgesetz über die Stromversorgung"
+title: "Kantonales Gesetz über die Stromversorgung"
 lang: "fr"
-version: "2009-01-16"
-source: "https://www.lexfind.ch/tolv/99161/fr"
+version: "2015-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/734.1/versions/2027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19404"
-format: "pdf"
+format: "lexwork"
 ---
 
 734.1
--1-
 
-Décret
-d'application de la loi fédérale sur
-l'approvisionnement en énergie électrique
-du 12 décembre 2008
+Loi<br>cantonale sur l'approvisionnement en électricité
+
+(LcApEl)
+
+du 17.12.2014 (état 01.06.2015)
+
 Le Grand Conseil du canton du Valais
-vu la loi fédérale sur l'approvisionnement en électricité du 23 mars 2007
-(LApEl);
-vu l'ordonnance sur l'approvisionnement en électricité du 14 mars 2008
-(OApEl);
-vu les articles 32 alinéa 2 et 42 alinéa 3 de la Constitution cantonale;
-vu l'article 42 de la loi sur l'organisation des Conseils et les rapports entre les
-pouvoirsdu 28 mars 1996;
+
+vu les articles 3, 89 et 91 alinéa 1 de la Constitution fédérale;
+
+vu la loi fédérale sur l'approvisionnement en électricité du 23 mars 2007 (LApEl);
+
+vu l'ordonnance fédérale sur l'approvisionnement en électricité du 14 mars 2008 (OApEl);
+
+vu les articles 32 alinéa 2, 42 alinéa 3 et 78 alinéa 3 de la Constitution cantonale;
+
+vu l'article 40 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996;
+
 sur la proposition du Conseil d'Etat,
+
 ordonne:
 
-Chapitre 1: Dispositions générales
-Art. 1
-Objet
-Le présent décret règle les modalités d'application de la loi fédérale sur
-l'approvisionnement en électricité (LApEl).
-Art. 2
-Champ d'application
-1
-Le présent décret s'applique à l'ensemble du territoire valaisan et à tous les
-propriétaires et gestionnaires de réseau actifs dans le canton.
-2
-Il concerne les réseaux électriques à haute, moyenne et basse tension, soit les
-réseaux supra-régionaux, régionaux et locaux, à l'exclusion des installations
-de peu d'étendue se trouvant sur des périmètres industriels.
-Art.3
-Définitions
-1
-Le réseau électrique comprend en tout sept niveaux, soit quatre niveaux de
-tension et trois niveaux de transformation:
-Niveau de réseau 1: réseau de transport (très haute tension: 220/380 kV)
-Niveau de réseau 2: transformation
-Niveau de réseau 3: réseau de distribution suprarégional (haute tension: >36
-kV à <220 kV)
-Niveau de réseau 4: transformation
-Niveau de réseau 5: réseau de distribution régional (moyenne tension: >1
-kV à 36 kV)
-Niveau de réseau 6: transformation
-Niveau de réseau 7: réseau de distribution local (basse tension: 0,4 kV à 1
-kV)
+# 1 Dispositions générales
 
-734.1
--2Les niveaux de réseau 2, 4 et 6 correspondent aux sous-stations et aux
-transformateurs qui assurent la transformation entre les niveaux de tension (1,
-3, 5 et 7).
-2
+###### Art. 1 But
 
-Art. 4
-Collaboration
-1
-L'Etat collabore avec les communes, les propriétaires et les gestionnaires de
-réseau pour la mise en oeuvre du présent décret.
-2
-Sur requête, les communes, les propriétaires et les gestionnaires de réseau
-fournissent au service chargé des questions relatives à l'énergie tous les
-renseignements et les documents nécessaires à l'application du présent décret.
+<sup>1</sup> La présente loi règle l'application de la LApEl et de l'OApEl ainsi que la mise en place d'une société cantonale ayant pour but l'exploitation du réseau électrique de distribution suprarégional.
 
-Chapitre 2: Zones de desserte
-Art. 5
-Attribution des zones de desserte
-1
-Le Conseil d'Etat attribue aux gestionnaires de réseau opérant déjà sur le
-territoire cantonal des zones de desserte correspondant à la situation de
-propriété et d'exploitation du réseau existant à l'entrée en vigueur du présent
-décret.
-2
-L'attribution d'une zone de desserte doit se faire sans discrimination; elle peut
-être assortie d'un mandat de prestations au gestionnaire de réseau.
-3
-Les zones de desserte sont répertoriées dans un registre public régulièrement
-mis à jour par le service chargé des questions relatives à l'énergie, en
-collaboration avec les gestionnaires de réseau.
-4
-Les propriétaires et les gestionnaires de réseau sont tenus de communiquer
-au service toute modification concernant le droit de propriété ou d'exploitation
-du réseau.
+###### Art. 2 Champ d'application
 
-Chapitre 3: Garantie de raccordement
-Art. 6
-Obligation de raccordement
-Dans leur zone de desserte, les gestionnaires de réseau sont tenus de raccorder
-au réseau électrique tous les consommateurs finaux se trouvant en zone à
-bâtir, les biens-fonds et les groupes d'habitation habités à l'année situés en
-dehors de cette zone ainsi que tous les producteurs d'électricité.
-Art. 7
-Hors zone de desserte
-Le Conseil d'Etat peut obliger un gestionnaire de réseau à raccorder des
-consommateurs finaux et des producteurs d'électricité situés en dehors de sa
-zone de desserte. Il veillera toutefois à ce que la rentabilité économique du
-réseau soit assurée.
-Art. 8
-Hors zone à bâtir
-Les conseils municipaux ou les personnes morales chargées de
-l'approvisionnement en électricité peuvent édicter des dispositions
-réglementaires régissant le raccordement en dehors de la zone à bâtir.
+<sup>1</sup> La présente loi s'applique à tous les propriétaires et gestionnaires de réseau actifs dans le canton.
 
-734.1
--3-
+<sup>2</sup> Elle concerne les réseaux électriques de distribution alimentés en courant alternatif de 50Hz.
 
-Chapitre 4: Dispositions particulières
-Art. 9
+###### Art. 3 Collaboration, coordination et planification
 
-Réduction des différences disproportionnées entre les tarifs
-d'utilisation du réseau
-1
-Le Conseil d'Etat est habilité à prendre toutes les mesures structurelles
-propres à réduire les différences disproportionnées entre les tarifs d'utilisation
-du réseau pratiqués sur le territoire cantonal.
-2
-A cet effet et afin de disposer de comparaisons transparentes, les
-gestionnaires de réseaux doivent remplir annuellement la grille tarifaire
-fournie par le service chargé des questions relatives à l'énergie.
-3
-Le Conseil d'Etat s'assure préalablement que les gestionnaires des réseaux
-présentant des tarifs élevés ont entrepris tout ce qui peut être raisonnablement
-exigé d'eux pour réduire ceux-ci.
-Art. 10
+<sup>1</sup> Le canton collabore avec les communes, les propriétaires et les gestionnaires de réseau pour la mise en oeuvre de la présente loi.
 
-Société d'exploitation unique du réseau de distribution
-suprarégionale
-1
-Le réseau valaisan de distribution suprarégionale (niveau 2 et 3) est exploité
-par une société unique; celle-ci revêt la forme d'une société anonyme de droit
-privé ayant son siège en Valais.
-2
-A cet effet, les propriétaires des réseaux de distribution suprarégionaux
-opérant sur le territoire valaisan créent, dans un délai de deux ans à compter
-de l'entrée en vigueur du présent décret, une société d'exploitation.
-3
-Les statuts et leurs modifications ultérieures éventuelles, doivent être soumis
-à l'approbation du Conseil d'Etat.
-Art. 11
-Distribution régionale et locale
-Le Conseil d'Etat prend toute mesure incitative propre à réduire le nombre de
-gestionnaires de réseau de distribution régional et local, après les avoir
-entendus. Au besoin, le Conseil d'Etat peut proposer au Grand Conseil des
-mesures décisionnelles.
-Art. 12
-Tarifs d'électricité
-1
-La fixation et l'adaptation des tarifs d'électricité relatifs à l'utilisation du
-réseau et à la fourniture d'énergie électrique, relèvent de la seule compétence
-des conseils municipaux ou des personnes morales chargées de
-l'approvisionnement en électricité.
-2
-La fixation ainsi que les adaptations des tarifs doivent être strictement
-limitées aux dispositions de la LApEl et de son ordonnance.
-Art. 13
-Approvisionnement en électricité avantageux
-1
-Le canton et les communes s'engagent à assurer un approvisionnement en
-électricité avantageux pour tous les consommateurs.
-2
-A cet effet, ils utilisent les droits dont ils disposent en tant qu'actionnaires des
-sociétés de production et de distribution électrique.
+<sup>2</sup> Il coordonne sa politique énergétique avec celle de la Confédération et collabore, dans la mesure où cela s'avère nécessaire, avec les cantons voisins.
 
-734.1
--4-
+<sup>3</sup> Les gestionnaires de réseau planifient le développement de leur réseau en collaboration avec les autorités communales concernées en tenant compte de la politique énergétique fédérale et cantonale. Ils collaborent étroitement entre eux.
 
-Chapitre 5: Dispositions finales
-Art. 14
-Cas de litige
-Sous réserve des compétences de la Commission de l'électricité (ElCom), le
-Conseil d'Etat est l'instance cantonale décisionnelle chargée de statuer sur les
-litiges liés à l'application du présent décret.
-Art. 15
-Voie de recours
-Les décisions prises en application du présent décret sont sujettes à recours
-conformément à la loi sur la procédure et la juridiction administratives
-(LPJA).
-Art. 16
-Suspension
-Les prescriptions cantonales et communales contraires à la LApEl et à
-l'OApEI, ainsi qu'au présent décret sont suspendues.
-Art. 17
-Durée, référendum et entrée en vigueur
-1
-La durée de validité du présent décret est limitée à cinq ans à dater de son
-entrée en vigueur.
-2
-Seuls les articles 10, 11, 12 et 13 sont soumis au référendum résolutoire.
-3
-Le Conseil d'Etat publie le présent décret et en fixe immédiatement l'entrée
-en vigueur.1
-Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 12
-décembre 2008.
-Le président du Grand Conseil: Paul-André Roux
-Le chef du Service parlementaire: Claude Bumann
+###### Art. 4 Cession de participations financières et d'infrastructures
 
-1
+<sup>1</sup> Les participations financières directes ou indirectes des collectivités publiques valaisannes dans des entreprises d'approvisionnement en électricité doivent, en cas de cession, être prioritairement offertes aux collectivités publiques valaisannes et aux personnes morales dont le capital est détenu majoritairement par une ou des collectivités publiques valaisannes. Demeurent réservées les obligations contractuelles existant avant le 1<sup>er</sup> novembre 2014.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>2</sup> Il en est de même si un propriétaire de réseau entend céder tout ou partie de son infrastructure de réseau électrique de distribution.
 
-Entrée en vigueur le 16 janvier 2009
+###### Art. 5 Obligation de renseigner et secret de fonction
+
+<sup>1</sup> Sur requête du service en charge de l'énergie, les communes, les propriétaires et les gestionnaires de réseau fournissent gratuitement à celui-ci tous les renseignements et les documents nécessaires à l'application de la présente loi.
+
+<sup>2</sup> Les personnes chargées de l'exécution de la présente loi sont soumises au secret de fonction.
+
+# 2 Zones de desserte
+
+###### Art. 6 Désignation et attribution des zones de desserte
+
+<sup>1</sup> Le Conseil d'Etat désigne les zones de desserte et les attribue aux gestionnaires de réseau en tenant compte des rapports de propriété et des rapports contractuels d'exploitation des réseaux électriques.
+
+<sup>2</sup> Les propriétaires, les gestionnaires de réseau et les communes concernés sont préalablement entendus.
+
+<sup>3</sup> Si le propriétaire n'exploite pas lui-même son réseau, il est tenu de tolérer toutes les mesures prises par le gestionnaire pour garantir la sécurité de l'approvisionnement et l'exécution des mandats de prestations au sens de l'alinéa 4.
+
+<sup>4</sup> L'attribution d'une zone de desserte se fait par une décision administrative et peut être assortie d'un mandat de prestations.
+
+###### Art. 7 Registre public des zones de dessertes
+
+<sup>1</sup> Le service en charge de l'énergie établit un cadastre public des zones de desserte permettant d'identifier le gestionnaire auquel une zone de desserte a été attribuée.
+
+<sup>2</sup> Le gestionnaire et le propriétaire d'un réseau communiquent audit service tout changement des conditions de propriété ou de gestion. En cas de changement de gestionnaire, le Conseil d'Etat notifie une nouvelle décision d'attribution. Il attribue la zone de desserte au nouveau gestionnaire pour autant que la sécurité de l'approvisionnement demeure garantie.
+
+# 3 Garantie de raccordement
+
+###### Art. 8 Obligation de raccordement
+
+<sup>1</sup> Dans leur zone de desserte, les gestionnaires de réseau sont tenus de raccorder au réseau électrique tous les consommateurs finaux se trouvant en zone à bâtir, les biens-fonds et les groupes d'habitation habités à l'année situés en dehors de cette zone ainsi que tous les producteurs d'électricité.
+
+###### Art. 9 Obligation de raccordement hors de la zone de desserte attribuée
+
+<sup>1</sup> Lorsque des circonstances particulières le justifient, le Conseil d'Etat peut, sur requête, obliger un gestionnaire à raccorder à son réseau un consommateur final situé hors de sa zone de desserte.
+
+###### Art. 10 Hors zone à bâtir
+
+<sup>1</sup> En dehors de la zone à bâtir, les gestionnaires de réseau sont tenus, dans leur zone de desserte, de raccorder au réseau électrique les consommateurs finaux qui n'ont pas un droit au raccordement en vertu du droit fédéral:
+
+- a) si une solution d'auto-approvisionnement n'est pas possible sur le plan technique ou pas supportable sur le plan économique;
+- b) si le raccordement est techniquement réalisable et économiquement supportable pour le gestionnaire de réseau, et
+- c) si le raccordement du consommateur final revêt un intérêt public.
+
+<sup>2</sup> Les coûts de raccordement et les éventuels coûts de renforcement y afférents sont supportés par le consommateur final.
+
+# 4 Tarifs
+
+###### Art. 11 Tarifs d'électricité
+
+<sup>1</sup> La fixation et l'adaptation des tarifs d'électricité relatifs à l'utilisation du réseau pour tous les consommateurs et à la fourniture d'énergie électrique pour les consommateurs finaux avec approvisionnement de base relèvent de la compétence des gestionnaires de réseau, respectivement de la seule compétence du conseil municipal si la commune est gestionnaire de réseau.
+
+###### Art. 12 Mesures
+
+<sup>1</sup> Le Conseil d'Etat est habilité à prendre toutes les mesures propres à réduire les différences disproportionnées entre les tarifs d'utilisation du réseau pratiqués sur le territoire cantonal.
+
+<sup>2</sup> A cet effet et afin de disposer de comparaisons transparentes, les gestionnaires de réseau doivent transmettre annuellement sous une forme appropriée toutes les indications tarifaires requises par le service en charge de l'énergie.
+
+# 5 Société cantonale du réseau pour les réseaux de distribution électriques suprarégionaux
+
+###### Art. 13 Société cantonale du réseau
+
+<sup>1</sup> Le Conseil d'Etat prend les mesures nécessaires à la mise en place d'une société cantonale ayant pour but l'exploitation du réseau électrique de distribution suprarégional des niveaux 2 et 3 sur le territoire du canton du Valais; celle-ci revêt la forme d'une société anonyme de droit privé ayant son siège en Valais.
+
+<sup>2</sup> Le capital de la société cantonale et les droits de vote en résultant doivent être détenus à la majorité des 2/3, directement ou indirectement, par le canton et les communes.
+
+<sup>3</sup> Le canton et les communes disposent d'un droit de préemption sur les actions de la société cantonale. Les statuts de celle-ci règlent les modalités.
+
+<sup>4</sup> La société cantonale peut acquérir des réseaux de tiers. Pour ce faire, elle peut céder ses propres actions.
+
+<sup>5</sup> La société cantonale ne peut ni exercer d'activité dans les secteurs de la production ou du commerce d'électricité ni détenir de participations dans des sociétés exerçant de telles activités. L'acquisition et la fourniture d'électricité pour les besoins de l'exploitation, notamment pour compenser les pertes sur le réseau, sont admises.
+
+<sup>6</sup> Les statuts de la société cantonale sont soumis à l'approbation du Conseil d'Etat.
+
+<sup>7</sup> Le Conseil d'Etat associe les entreprises d'approvisionnement en électricité concernées à la mise en place de la société cantonale.
+
+###### Art. 14 Tâches de la société cantonale du réseau
+
+<sup>1</sup> Pour assurer l'approvisionnement en électricité du canton, la société cantonale veille continuellement à ce que l'exploitation du réseau dont elle est propriétaire ou qu'elle exploite soit non discriminatoire, fiable et performante.
+
+<sup>2</sup> Pour ses réseaux, la société cantonale a notamment les tâches suivantes:
+
+- a) elle exploite et surveille le réseau de distribution électrique suprarégional;
+- b) elle est responsable de la planification et du développement du réseau de distribution électrique suprarégional sur le territoire du canton du Valais;
+- c) elle collabore avec les cantons voisins pour la planification et le développement des réseaux intercantonaux;
+- d) elle facture les tarifs pour l'utilisation du réseau de distribution suprarégional conformément aux lois et aux ordonnances en vigueur;
+- e) si la stabilité de l'exploitation du réseau est menacée, elle ordonne les mesures nécessaires. Elle règle les modalités avec les exploitants de centrales, les gestionnaires de réseau et les autres parties concernées;
+- f) elle collabore avec la société nationale du réseau de transport, ainsi que les gestionnaires de réseau de distribution régional et les centrales électriques raccordés et représente les intérêts du canton au sein des organes concernés.
+
+<sup>3</sup> Les propriétaires des réseaux des niveaux 2 et 3 sont tenus de transmettre à la société cantonale les informations nécessaires à l'exploitation de ses réseaux.
+
+# 6 Distribution régionale et locale
+
+###### Art. 15 Gestionnaires des réseaux de distribution régionaux et locaux
+
+<sup>1</sup> Le Conseil d'Etat prend toute mesure incitative propre à réduire le nombre de gestionnaires des réseaux de distribution régionaux et locaux, après les avoir entendus. Au besoin, le Conseil d'Etat peut proposer au Grand Conseil des mesures décisionnelles.
+
+# 7 Révocation, voies de droit et dispositions pénales
+
+###### Art. 16 Révocation
+
+<sup>1</sup> Si l'approvisionnement de base ou la sécurité de l'approvisionnement dans une zone de desserte est menacée, le Conseil d'Etat peut révoquer la décision d'attribution de la zone de desserte concernée au gestionnaire de réseau et l'attribuer à un autre gestionnaire de réseau après avoir consulté le propriétaire du réseau et les communes concernés.
+
+###### Art. 17 Cas de litige
+
+<sup>1</sup> Le Conseil d'Etat est l'instance cantonale décisionnelle chargée de statuer sur les litiges liés à l'application de la présente loi.
+
+###### Art. 18 Voies de droit
+
+<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours conformément à la loi sur la procédure et la juridiction administratives (LPJA).
+
+###### Art. 19 Contraventions
+
+<sup>1</sup> Sous réserve des compétences des autorités fédérales est puni d'une amende de 100'000 francs au plus prononcée par le département en charge de l'énergie celui qui, délibérément:
+
+- a) contrevient à la décision d'attribution des zones de desserte;
+- b) enfreint une disposition d'exécution de la présente loi;
+- c) contrevient aux mesures propres à réduire les différences disproportionnées entre les tarifs d'utilisation du réseau.
+
+<sup>2</sup> Si l'auteur de l'infraction agit par négligence, l'amende peut atteindre 20'000 francs.
+
+<sup>3</sup> Sont applicables les dispositions générales de la loi sur la procédure et la juridiction administratives.
+
+# 8 Dispositions finales
+
+###### Art. 20 Exécution
+
+<sup>1</sup> Le Conseil d'Etat arrête les dispositions d'exécution nécessaires à l'application de la présente loi.
+
+<sup>2</sup> Dans les dispositions d'exécution, il peut notamment déclarer obligatoires les directives de la branche et les normes professionnelles.
+
+###### Art. 21 Abrogation
+
+<sup>1</sup> Sont abrogées toutes les dispositions contraires à la présente loi.
+
+###### Art. 22 Entrée en vigueur
+
+<sup>1</sup> Seuls les articles 4, 13, 14 et 15 sont soumis au référendum facultatif.
+
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
+
+RCV BO/Abl. 4/2015, 21/2015
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 17.12.2014 | 01.06.2015 | Acte législatif | première version | BO/Abl. 4/2015, 21/2015 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 17.12.2014 | 01.06.2015 | première version | BO/Abl. 4/2015, 21/2015 |
