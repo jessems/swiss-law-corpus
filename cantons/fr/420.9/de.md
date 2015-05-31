@@ -1,287 +1,341 @@
 ---
 jurisdiction: "FR"
 number: "420.9"
-title: "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen"
+title: "Interkantonale Vereinbarung über Beiträge an die Bildungsgänge der höheren Fachschulen --> 427.2"
 lang: "de"
-version: "2004-06-01"
-source: "https://www.lexfind.ch/tolv/28961/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/28963/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6118"
 format: "pdf"
 ---
 
 420.9
-Interkantonale Fachschulvereinbarung (FSV)
-vom 27. August 1998
+Interkantonale Vereinbarung
+vom 22. März 2012
 
+über Beiträge an die Bildungsgänge der höheren
+Fachschulen (HFSV)
+
+Die
+Schweizerische
+Konferenz
+Erziehungsdirektoren (EDK)
+
+der
+
+kantonalen
+
+gestützt auf Artikel 63a Abs. 3 und 4 der Bundesverfassung (BV);
+
+beschliesst:
 I. Allgemeine Bestimmungen
 Art. 1
-
-Zweck, Geltungsbereich
-
-1 Die Vereinbarung regelt für den Bereich der tertiären Fachschulen (exkl.
-
-Universitäten und Fachhochschulen):
-a) den interkantonalen Zugang,
-b) die Stellung der Studierenden und
-c) die Abgeltung, welche die Wohnsitzkantone der Studierenden den
-Trägern der Fachschulen leisten.
-2 Interkantonale Vereinbarungen, welche die Mitträgerschaft oder
-Mitfinanzierung von Fachschulen oder höhere als die in dieser
-Vereinbarung vorgesehen Abgeltungen für den Fachschulbesuch regeln,
-gehen dieser Vereinbarung vor.
+Zweck
+1 Die Vereinbarung regelt den freien Zugang zu den gemäss Bundesgesetz
+über die Berufsbildung vom 13. Dezember 2002 (Berufsbildungsgesetz,
+BBG) anerkannten Bildungsgängen an höheren Fachschulen und die
+Abgeltung, welche die Wohnsitzkantone der Studierenden den
+Trägerschaften der Bildungsgänge höherer Fachschulen leisten.
+2 Sie fördert damit den interkantonalen Lastenausgleich, die Koordination
+der Angebote sowie die Freizügigkeit für Studierende und dient deren
+finanzieller Entlastung.
 Art. 2
 
-Liste der Schulen und der zahlenden Kantone
-
-1 Die Vereinbarungskantone halten in einer Liste fest:
-
-a) welche Schulen und Studiengänge sie als Standortkanton für den
-interkantonalen Zugang anbieten,
-b) welche Beiträge für den Studienbesuch vom Wohnsitzkanton der
-ausserkantonalen Studierenden zu entrichten sind und
-c) von welchen Angeboten sie als Wohnsitzkanton von Studierenden
-Gebrauch machen.
-2 Die Liste wird als Anhang zu dieser Vereinbarung geführt.
-Art. 3
-
-Wohnsitzkanton
-
-Als Wohnsitzkanton von Studierenden gilt:
-a) der Heimatkanton für Schweizerinnen und Schweizer, deren Eltern im
-Ausland wohnen oder die elternlos im Ausland wohnen; bei mehreren
-Heimatkantonen gilt das zuletzt erworbene Bürgerrecht;
-b) der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die
-elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt
-Buchstabe d;
+Geltungsbereich
 
 1
 
-Interkantonale Fachschulvereinbarung
+Die Vereinbarung gilt für die Bildungsgänge an höheren Fachschulen
+gemäss Artikel 29 BBG.
+2
+Nachdiplomstudien fallen nicht in den Regelungsbereich der
+Vereinbarung.
+3 Zwei oder mehrere Kantone können untereinander von dieser
+Vereinbarung abweichende finanzielle Regelungen treffen.
+II. Beitragsberechtigung
+Art. 3
+Beitragsberechtigte Bildungsgänge
+1 Voraussetzungen für die Beitragsberechtigung eines Bildungsgangs sind:
+1
+
+Höhere Fachschulen, Beiträge an die Bildungsgänge - Vereinbarung
+
+420.9
+
+a) die Anerkennung des Bildungsgangs durch das zuständige Bundesamt,
+b) der Abschluss einer Leistungsvereinbarung zwischen Standortkanton
+und Bildungsanbieter, aus welcher namentlich die Gewährleistung der
+Kostentransparenz ersichtlich ist, und
+c) die Meldung des Standortkantons gemäss Artikel 4.
+2 Bildungsgänge gemäss Artikel 7 bedürfen zusätzlich eines begründeten
+Antrags der zuständigen Fachdirektorenkonferenz.
+3 Allfällige Gewinne, die der Bildungsanbieter bei der Durchführung eines
+Angebots erzielt, sind entweder zur Reduktion der Studiengebühren oder
+zur Weiterentwicklung des Bildungsgangs einzusetzen.
+Art. 4
+
+Liste der beitragsberechtigten Bildungsgänge
+
+1
+
+Die Standortkantone melden der Geschäftsstelle unter Nachweis der
+Voraussetzungen gemäss Artikel 3 und mit dem Hinweis auf den
+Deckungsgrad gemäss den Artikeln 6 oder 7 diejenigen Bildungsgänge,
+welche sie der Vereinbarung unterstellen.
+2
+Die Geschäftsstelle führt eine Liste der beitragsberechtigten
+Bildungsgänge. Diese wird jeweils auf Beginn eines neuen Studienjahres
+angepasst.
+III. Beiträge
+Art. 5
+Zahlungspflichtiger Kanton
+1 Zahlungspflichtig für Beitragsleistungen gemäss den Artikeln 3, 6 und 7
+der Vereinbarung ist der Wohnsitzkanton zum Zeitpunkt des
+Ausbildungsbeginns.
+2 Als Wohnsitzkanton von Studierenden gilt der letzte Kanton, in dem
+mündige Studierende vor Ausbildungsbeginn mindestens zwei Jahre
+ununterbrochen gewohnt haben und, ohne gleichzeitig in Bildung zu sein,
+finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die
+Führung eines Familienhaushaltes und das Leisten von Militär- und
+Zivildienst.
+3 Bei Studierenden, welche die Voraussetzungen von Absatz 2 nicht
+erfüllen, gilt als Wohnsitzkanton:
+a) der Heimatkanton für Schweizerinnen und Schweizer, deren Eltern im
+Ausland wohnen oder die elternlos im Ausland wohnen; bei mehreren
+Heimatkantonen gilt das zuletzt erworbene Bürgerrecht,
+b) der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die
+elternlos sind oder deren Eltern im Ausland wohnen,
+2
+
+Höhere Fachschulen, Beiträge an die Bildungsgänge - Vereinbarung
 
 420.9
 
 c) der Kanton des zivilrechtlichen Wohnsitzes für mündige
 Ausländerinnen und Ausländer, die elternlos sind oder deren Eltern im
-Ausland wohnen; vorbehalten bleibt Buchstabe d, und
-d) der Kanton, in dem mündige Studierende mindestens zwei Jahre
-ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu
-sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten
-auch die Führung eines Familienhaushaltes und das Leisten von
-Militärdienst;
-e) in allen übrigen Fällen der Kanton, in dem sich bei Studienbeginn der
-zivilrechtliche Wohnsitz der Eltern befindet bzw. der Sitz der zuletzt
-zuständigen Vormundschaftsbehörde.
-II. Beiträge
-Art. 4
-
-Festsetzung der Beiträge
-
-1 Die Abgeltungen werden als Beiträge pro Studierende und pro Semester
-
-festgelegt. Sie beziehen sich auf Vollzeitausbildungen (mindestens 18
-Jahreswochenstunden) oder auf Teilzeitausbildungen.
-2 Die Standortkantone legen die Beiträge für die von ihnen angebotenen
-Schulen und Studiengänge fest.
-3 Dabei gelten folgende Grundsätze:
-a) Für die Ermittlung der Beitragshöhe ist von den durchschnittlichen
-Ausbildungskosten auszugehen. Massgeblich sind dabei die
-Betriebskosten, abzüglich der individuellen Studiengebühren, der
-Infrastrukturkosten und allfälliger Bundesbeiträge.
-b) Die Beitragshöhe soll höchstens drei Viertel der durchschnittlichen
-Ausbildungskosten abdecken.
-c) Die Beitragshöhe für ausserkantonale Studierende darf nicht höher sein
-als für Studierende mit Wohnsitz im Kanton.
-4 Eine vom Vorstand der EDK eingesetzte Arbeitsgruppe von fünf
-Mitgliedern überprüft auf Verlangen eines Vereinbarungspartners die
-Beitragshöhe und gibt eine Empfehlung ab. Die Standortkantone sind
-gehalten, auf Verlangen der Arbeitsgruppe die Beitragshöhe zu belegen und
-zu begründen. Die Kosten dieser Abklärungen werden auf die Parteien
-aufgeteilt.
-Art. 5
-
-Modalitäten
-
-1 Die Beiträge werden in die Liste nach Artikel 2 eingetragen.
-
-2
-
-Interkantonale Fachschulvereinbarung
-
-420.9
-
-2 Sie gelten jeweils für eine Periode von zwei Jahren bzw. für den Rest der
-
-Beitragsperiode (Art. 16 Ab. 2).
-III. Studierende
+Ausland wohnen, und
+d) in allen übrigen Fällen der Kanton, in dem sich bei Ausbildungsbeginn
+der zivilrechtliche Wohnsitz der Eltern beziehungsweise der Sitz der
+zuletzt zuständigen Vormundschaftsbehörde befindet.
 Art. 6
 
-Behandlung von Studierenden aus Vereinbarungskantonen
+Höhe der Beiträge
 
-Die Standortkantone bzw. die von ihnen angebotenen Schulen gewähren
-den Studierenden, deren Schulbesuch dieser Vereinbarung untersteht, die
-gleiche Rechtsstellung wie den eigenen Studierenden.
+1 Die
+
+Beiträge werden je Bildungsgang differenziert nach Vollzeit- und
+Teilzeitausbildung in Form von Semesterpauschalen pro Studierende
+beziehungsweise Studierenden festgelegt.
+2 Für die Festlegung der Höhe der Pauschalbeiträge gemäss Absatz 1 gelten
+folgende Grundsätze:
+a) Ermittlung der durchschnittlichen gewichteten Ausbildungskosten
+(Bruttobildungskosten)
+pro
+Bildungsgang
+und
+Studierende
+beziehungsweise Studierenden nach Massgabe der Ausbildungsdauer
+(Anzahl Semester), der Anzahl anrechenbarer Lektionen und der
+durchschnittlichen Klassengrösse, wobei die Konferenz der
+Vereinbarungskantone die maximale Anzahl anrechenbarer Lektionen
+und die minimale Referenzklassengrösse festlegt;
+b) die Beiträge decken 50 Prozent der gemäss Bst. a ermittelten
+durchschnittlichen Kosten.
 Art. 7
 
-Behandlung von Studierenden aus Nichtvereinbarungskantonen
+Höhe der Beiträge bei erhöhtem öffentlichen Interesse
 
 1
 
-Studierende sowie Studienanwärterinnen und -anwärter aus Kantonen,
-welche dieser Vereinbarung nicht beigetreten sind, haben keinen Anspruch
-auf Gleichbehandlung. Sie können zu einem Studiengang zugelassen
-werden, wenn die Studierenden aus den Vereinbarungskantonen Aufnahme
-gefunden haben.
-2 Studierenden aus Kantonen, welche dieser Vereinbarung nicht beigetreten
-sind, wird nebst den Studiengebühren eine Gebühr auferlegt, welche
-mindestens der Abgeltung nach Artikel 4 entspricht.
+In den Fachbereichen Gesundheit, Soziales sowie Land- und
+Waldwirtschaft kann die zuständige Fachdirektorenkonferenz bei der
+Konferenz der Vereinbarungskantone für einzelne Bildungsgänge Beiträge
+in der Höhe von maximal 90 Prozent der ermittelten durchschnittlichen
+Standardkosten pro Studierenden und Semester beantragen. Sie hat hierfür
+ein erhöhtes öffentliches Interesse am entsprechenden Bildungsgang
+nachzuweisen, namentlich im Zusammenhang mit einem gesetzlichen
+Versorgungsauftrag.
+2 Das erhöhte öffentliche Interesse für Beiträge im Sinne von Absatz 1 ist
+von der zuständigen Fachdirektorenkonferenz zuhanden der Konferenz der
+Vereinbarungskantone periodisch, mindestens aber alle fünf Jahre, zu
+überprüfen. Fehlt das erhöhte öffentliche Interesse für einen Bildungsgang,
+gelten für diesen die Beiträge gemäss Artikel 6.
 Art. 8
 
-Studiengebühren
+Auszahlung der Beiträge
 
-1 Die Schulen können von den Studierenden angemessene Studiengebühren
+1 Die Beiträge werden semesterweise pro Bildungsgang und Studierende
 
-erheben.
-Die Studiengebühren pro Studiengang müssen für alle Studierenden,
-deren Schulbesuch unter diese Vereinbarung fällt, eingeschlossen
-diejenigen des Standortkantons, gleich sein.
-
-2
-
-IV. Vollzug
-Art. 9
-Beitragsverfahren
-Der Standortkanton bezeichnet für jede Schule die Zahlstelle.
-Art. 10
-
-Geschäftsstelle und Arbeitsgruppe
-
-1
-
-Das Generalsekretariat der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK) ist Geschäftsstelle dieser Vereinbarung. Ihr
-obliegen insbesondere folgende Aufgaben:
-a) Information der Vereinbarungskantone,
-b) Koordination und
-c) Regelung von Verfahrensfragen.
+beziehungsweise Studierenden an den Bildungsanbieter ausbezahlt.
 
 3
 
-Interkantonale Fachschulvereinbarung
+Höhere Fachschulen, Beiträge an die Bildungsgänge - Vereinbarung
 
 420.9
 
 2
 
-Für die Beratung der Geschäftsstelle sowie für die Erarbeitung von
-Empfehlungen gemäss Artikel 4 Abs. 4 setzt der Vorstand der EDK eine
-Arbeitsgruppe von fünf Mitgliedern ein. Diese setzt sich zusammen aus je
-einer Vertreterin oder einem Vertreter der vier EDK-Regionen sowie einer
-Vertreterin oder einem Vertreter der Finanzdirektorenkonferenz (FDK).
+Der Standortkanton beziehungsweise der Trägerkanton und allfällige
+mitfinanzierende Mitträgerkantone müssen für ihre Studierenden
+mindestens dieselben Leistungen erbringen, wie sie die vorliegende
+Vereinbarung vorsieht.
+Art. 9
+
+Studiengebühren
+
+1 Die Anbieter können angemessene Studiengebühren erheben.
+2 Die Konferenz der Vereinbarungskantone kann für Studiengebühren je
+
+Bildungsgang anrechenbare Mindest- und Höchstbeträge festlegen.
+Übersteigen die Studiengebühren die festgelegte Höchstgrenze, werden die
+Beiträge für den betreffenden Bildungsgang entsprechend gekürzt.
+IV. Studierende
+Art. 10
+Behandlung von Studierenden aus Vereinbarungskantonen
+Die Kantone und die auf ihrem Gebiet befindlichen Schulen gewähren den
+Studierenden, deren Bildungsgang dieser Vereinbarung untersteht, mit
+Bezug auf den Ausbildungszugang die gleiche Rechtsstellung wie den
+eigenen Studierenden.
 Art. 11
 
-Ermittlung der Studierendenzahl
+Behandlung von Studierenden aus Nichtvereinbarungskantonen
 
-Jede Schule erstellt zu Beginn eines Semesters eine Namenliste der
-Studierenden je Studiengang zuhanden des zahlungspflichtigen Kantons.
-Diese enthält den Wohnsitzkanton gemäss Artikel 3 und führt die
-Studierenden des Vollzeit- bzw. berufsbegleitenden Studiums getrennt auf.
+1 Studierende
+
+sowie Studienanwärterinnen und -anwärter aus Kantonen,
+welche dieser Vereinbarung nicht beigetreten sind, haben keinen Anspruch
+auf Gleichbehandlung. Sie können zu einem Bildungsgang zugelassen
+werden, wenn die Studierenden aus den Vereinbarungskantonen Aufnahme
+gefunden haben.
+2 Studierenden aus Kantonen, welche dieser Vereinbarung nicht beigetreten
+sind, werden zusätzlich zu den Studiengebühren Ausbildungsgebühren
+überbunden, die mindestens der Abgeltung nach den Artikeln 6 oder 7
+entsprechen.
+V. Vollzug
 Art. 12
-Vollzugskosten
-Die Kosten der Geschäftsstelle für den Vollzug dieser Vereinbarung sind
-durch die Vereinbarungskantone nach Massgabe der Bevölkerungszahl zu
-tragen. Sie werden ihnen jährlich in Rechnung gestellt. Für besondere
-Abklärungen, die sich nur auf einzelne Kantone und Schulen beziehen,
-können die Kosten auf die betroffenen Kantone abgewälzt werden.
-V. Rechtspflege
-Art. 13
-Schiedsinstanz
-Für allfällige, sich aus der Anwendung oder Auslegung dieser
-Vereinbarung
-ergebende
-Streitigkeiten
-zwischen
-den
-Vereinbarungskantonen wird ein Schiedsgericht eingesetzt.
-2 Dieses setzt sich aus drei Mitgliedern zusammen, welche durch die
-Parteien bestimmt werden. Können sich die Parteien nicht einigen, so wird
-das Schiedsgericht durch den Vorstand der EDK bestimmt.
-3 Die Bestimmungen des Konkordates über die Schiedsgerichtsbarkeit vom
-27. März 1969 (SR 279) finden Anwendung.
-4 Das Schiedsgericht entscheidet endgültig.
+
+Die Konferenz der Vereinbarungskantone
+
 1
 
-VI. Übergangs- und Schlussbestimmungen
-Art. 14
-
-Beitritt
-
-Der Beitritt zu dieser Vereinbarung ist dem Generalsekretariat der EDK
-mitzuteilen. Mit dem Beitritt verpflichten sich die Kantone, die für den
-Vollzug dieser Vereinbarung notwendigen Daten in vorgeschriebener
-Weise zur Verfügung zu stellen.
-
+Die Konferenz der Vereinbarungskantone setzt sich aus den
+Bildungsdirektorinnen und Bildungsdirektoren der Kantone zusammen, die
+der Vereinbarung beigetreten sind.
+2 Sie entscheidet abschliessend über alle Fragen im Zusammenhang mit der
+Vereinbarung, insbesondere:
+a) legt sie die Höhe der Beiträge im Sinne der Artikel 6 und 7 fest,
 4
 
-Interkantonale Fachschulvereinbarung
-
-Art. 15
+Höhere Fachschulen, Beiträge an die Bildungsgänge - Vereinbarung
 
 420.9
 
-Inkrafttreten
+b) legt sie die maximale Anzahl anrechenbarer Lektionen und die
+minimale Referenzklassengrösse gemäss Artikel 6 Absatz 2 Bst. a fest,
+c) legt sie die Mindest- und Höchstbeiträge für Studiengebühren je
+Bildungsgang gemäss Artikel 9 fest, und
+d) genehmigt sie die Berichterstattung der Geschäftsstelle.
+3 Die Beschlüsse gemäss Absatz 2 Bst. a–c bedürfen der Mehrheit von zwei
+Dritteln der Konferenzmitglieder.
+Art. 13
+Geschäftsstelle
+1 Die Geschäftsstelle wird vom Generalsekretariat der Schweizerischen
+Konferenz der kantonalen Erziehungsdirektoren geführt.
+2 Der Geschäftsstelle obliegen insbesondere die folgenden Aufgaben:
+a) die Liste der beitragsberechtigten Bildungsgänge zu führen,
+b) für die Erhebung der Kosten für die Bildungsgänge der höheren
+Fachschulen gemäss Artikel 6 zu sorgen,
+c) die Geschäfte, für deren Entscheid die Konferenz der
+Vereinbarungskantone zuständig ist, vorzubereiten,
+d) Vorschläge für die Anpassung der Beiträge auszuarbeiten und zu
+überprüfen,
+e) Koordinationsaufgaben wahrzunehmen,
+f) Verfahrensfragen zu regeln, darunter namentlich Regelungen betreffend
+die Rechnungslegung, die Beitragszahlung, die Termine und Stichdaten
+festzulegen, und
+g) der Konferenz der Vereinbarungskantone jährlich Bericht zu erstatten.
+3 Die Kosten für den Vollzug dieser Vereinbarung werden durch die
+Vereinbarungskantone nach Massgabe der Bevölkerungszahl getragen. Sie
+werden ihnen jährlich in Rechnung gestellt.
+Art. 14
 
-1 Diese Vereinbarung tritt in Kraft, wenn mindestens fünfzehn Kantone den
+Streitbeilegung
 
-Beitritt erklärt haben, frühestens aber auf den Beginn des Studienjahres
-1999/2000.
-2 Auf den Zeitpunkt des Inkrafttretens wird die Interregionale Vereinbarung
-über Beiträge an Fachschulen im tertiären Bereich vom 17. September 1992
-durch Beschluss der an dieser Vereinbarung beteiligten Kantone
-aufgehoben.
+1 Auf Streitigkeiten, die sich aus der vorliegenden Vereinbarung ergeben,
+
+wird das Streitbeilegungsverfahren gemäss der Rahmenvereinbarung für die
+interkantonale Zusammenarbeit mit Lastenausgleich (Rahmenvereinbarung,
+IRV) vom 24. Juni 2005 angewendet.
+2 Kann die Streitigkeit nicht beigelegt werden, entscheidet auf Klage hin
+das Bundesgericht gemäss Artikel 120 Absatz 1 Bst. b des Bundesgesetzes
+über das Bundesgericht vom 17. Juni 2005 (Bundesgerichtsgesetz; BGG).
+
+5
+
+Höhere Fachschulen, Beiträge an die Bildungsgänge - Vereinbarung
+
+420.9
+
+VI. Schlussbestimmungen
+Art. 15
+Beitritt
+Der Beitritt zu dieser Vereinbarung wird
+Schweizerischen Konferenz der kantonalen
+gegenüber erklärt.
+
+dem Vorstand der
+Erziehungsdirektoren
+
 Art. 16
-
-Revision
-
-1 Die Vereinbarung kann mit Zustimmung einer Zweidrittelmehrheit der
-
-beteiligten Kantone revidiert werden.
-Eine Änderung der Anhänge ist alle zwei Jahre auf Beginn des
-Studienjahres möglich, erstmals frühestens per 1. August 2001.
-Änderungen des Anhanges werden aufgenommen, soweit sie vor Ende des
-dem Änderungstermin vorangehenden Kalenderjahres bei der
-Geschäftsstelle eintreffen. Alle Änderungen treten auf einen gleichen
-Zeitpunkt in Kraft.
-
-2
-
+Inkrafttreten
+1 Der
+Vorstand der Schweizerischen Konferenz der kantonalen
+Erziehungsdirektoren setzt die Vereinbarung in Kraft, wenn ihr 10 Kantone
+beigetreten sind, frühestens aber auf den Beginn des Studienjahres
+2013/2014.
+2 Falls ein Kanton Träger oder Mitträger einer Schule oder Institution ist,
+welche den betreffenden Bildungsgang anbietet, kann er während einer
+Übergangsfrist von 5 Jahren ab Inkrafttreten der Vereinbarung seine
+Beitragsleistung für einen ausserkantonalen Schulbesuch von einer
+Bewilligung abhängig machen.
+3 Das Inkrafttreten ist dem Bund zur Kenntnis zu bringen.
 Art. 17
-
 Kündigung
-
 Die Vereinbarung kann unter Einhaltung einer Frist von zwei Jahren
 jeweils auf den 30. September durch schriftliche Erklärung an die
 Geschäftsstelle gekündigt werden, erstmals jedoch nach fünf
 Beitrittsjahren.
 Art. 18
+
 Weiterdauer der Verpflichtungen
-Kündigt ein Kanton die Vereinbarung oder streicht er einen Studiengang
-eines Kantons aus dem Anhang, bleiben seine Verpflichtungen aus dieser
-Vereinbarung für die zum Zeitpunkt des Austritts eingeschriebenen
-Studierenden weiter bestehen. In gleicher Weise bleibt der Anspruch auf
-Gleichstellung (Art. 6) erhalten.
+
+Kündigt ein Kanton die Vereinbarung, bleiben seine Verpflichtungen aus
+dieser Vereinbarung für die zum Zeitpunkt des Austritts in Ausbildung
+befindlichen Studierenden bestehen.
 Art. 19
+Interkantonale Fachschulvereinbarung vom 27. August 1998
+Mit dem Beitritt eines Kantons zur HFSV werden die höheren
+Fachschulen dieses Kantons automatisch aus dem Anhang der FSV 1998
+gestrichen.
+2 Die Leistungsabgeltungen derjenigen Kantone, die der HFSV nicht oder
+noch nicht beigetreten sind, erfolgen gestützt auf die FSV.
+1
+
+Art. 20
+
 Fürstentum Liechtenstein
+
 Dieser Vereinbarung kann das Fürstentum Liechtenstein auf der Grundlage
 seiner eigenen Gesetzgebung beitreten. Ihm stehen alle Rechte und
-Pflichten der anderen Vereinbarungspartner zu.
+Pflichten eines Vereinbarungskantons zu.
+6
 
-Beitritt durch Dekret vom 23.3.2004
-Inkrafttreten für den Kanton Freiburg: 1.6.2004
-
-5
-
-Interkantonale Fachschulvereinbarung
+Höhere Fachschulen, Beiträge an die Bildungsgänge - Vereinbarung
 
 420.9
 
-6
+Beitritt durch Gesetz vom 17.3.2015
+Inkrafttreten für den Kanton Freiburg: 1.6.2015
+
+7
