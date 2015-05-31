@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2015-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1302/show_as_json"
+version: "2015-06-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1424/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ämterzuteilung
 
-Vom 9. Dezember 1998 (Stand 1. Januar 2015)
+Vom 9. Dezember 1998 (Stand 1. Juni 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -90,12 +90,13 @@ beschliesst:
 - 1. Direktionssekretariat
 - 2. \* Polizei
 - 3. \* Amt für Migration
-- 4. \* Vollzugs- und Bewährungsdienst
-- 5. \* Strafanstalt
+- 4. \* …
+- 5. \* …
 - 6. Amt für Feuerschutz
 - 7. Strassenverkehrsamt
 - 8. \* Amt für Zivilschutz und Militär
 - 9. \* …
+- 10. \* Amt für Justizvollzug
 
 <sup>2</sup> Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
 
@@ -176,6 +177,9 @@ GS 26, 251
 | 30.04.2013 | 04.05.2013 | § 4 Abs. 1, 13. | aufgehoben | GS 2013/014 |
 | 01.04.2014 | 01.01.2015 | § 7 Abs. 1, 2. | geändert | GS 2014/009 |
 | 01.04.2014 | 01.01.2015 | § 7 Abs. 1, 4. | aufgehoben | GS 2014/009 |
+| 12.05.2015 | 01.06.2015 | § 6 Abs. 1, 4. | aufgehoben | GS 2015/013 |
+| 12.05.2015 | 01.06.2015 | § 6 Abs. 1, 5. | aufgehoben | GS 2015/013 |
+| 12.05.2015 | 01.06.2015 | § 6 Abs. 1, 10. | eingefügt | GS 2015/013 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -199,9 +203,12 @@ GS 26, 251
 | § 6 Abs. 1, 2. | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 6 Abs. 1, 3. | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 6 Abs. 1, 4. | 07.12.2010 | 01.01.2011 | geändert | GS 30, 795 |
+| § 6 Abs. 1, 4. | 12.05.2015 | 01.06.2015 | aufgehoben | GS 2015/013 |
 | § 6 Abs. 1, 5. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
+| § 6 Abs. 1, 5. | 12.05.2015 | 01.06.2015 | aufgehoben | GS 2015/013 |
 | § 6 Abs. 1, 8. | 26.09.2006 | 01.01.2007 | geändert | GS 28, 793 |
 | § 6 Abs. 1, 9. | 26.09.2006 | 01.01.2007 | aufgehoben | GS 28, 793 |
+| § 6 Abs. 1, 10. | 12.05.2015 | 01.06.2015 | eingefügt | GS 2015/013 |
 | § 6 Abs. 3 | 26.09.2006 | 01.01.2007 | aufgehoben | GS 28, 793 |
 | § 7 Abs. 1, 2. | 01.04.2014 | 01.01.2015 | geändert | GS 2014/009 |
 | § 7 Abs. 1, 3. | 08.06.2004 | 01.01.2004 | geändert | GS 28, 107 |
