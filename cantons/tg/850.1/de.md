@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "850.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/89498/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/89504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18069"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 850.1
 
 Gesetz über die öffentliche Sozialhilfe (Sozialhilfegesetz)
-vom 29. März 1984 (Stand 1. Januar 2013)
+vom 29. März 1984 (Stand 1. Juni 2015)
 
 1. Zweck und Organisation
 § 1
@@ -29,7 +29,7 @@ Zusammenarbeit
 Gemeinden und führt eine Koordinationsstelle.
 § 3
 Vereinbarungen mit anderen Kantonen
-1 Der Grosse Rat kann Vereinbarungen der Kantone über Einrichtungen der öffentlichen Sozialhilfe beitreten.
+1 Der Grosse Rat kann Vereinbarungen der Kantone über Einrichtungen der öffentli chen Sozialhilfe beitreten.
 § 4
 Zuständigkeit
 1 Zuständig ist die Wohnsitzgemeinde des Hilfsbedürftigen. Die Gemeinde des Aufenthaltsortes ist zuständig, solange die Wohnsitzgemeinde nicht feststeht oder wenn
@@ -62,7 +62,7 @@ Aufsicht
 3 … *
 § 6a *
 Heime
-1 Unter einem Heim ist ein von einer oder mehreren Personen geleiteter Kollektiv haushalt zu verstehen, der bezweckt, mehr als vier Personen für die Dauer von mindestens fünf Tagen in der Woche, in der Regel gegen Entgelt, Unterkunft, Verpfle gung, Betreuung oder weitere Dienstleistungen zu gewähren.
+1 Unter einem Heim ist ein von einer oder mehreren Personen geleiteter Kollektiv haushalt zu verstehen, der bezweckt, mehr als vier Personen für die Dauer von mindestens fünf Tagen in der Woche, in der Regel gegen Entgelt, Unterkunft, Verpflegung, Betreuung oder weitere Dienstleistungen zu gewähren.
 § 6b *
 Bewilligung
 1 Errichtung und Betrieb eines Heimes bedürfen einer Bewilligung des Departementes.
@@ -213,7 +213,8 @@ Beiträge des Kantons
 1.
 Erwerb, Bau oder Betrieb von Einrichtungen für Hilfsbedürftige;
 2.
-anerkannte Hilfswerke, soweit diese der Verhinderung oder Linderung sozialer Not dienen;
+anerkannte Hilfswerke, soweit diese der Verhinderung oder Linderung sozialer
+Not dienen;
 3.
 Ausbildung von Fachpersonal.
 § 21a * Beiträge an stationäre Aufenthalte
@@ -241,13 +242,13 @@ tragen Gemeinde und Kanton die darüber hinausgehenden Kosten je zur Hälfte. *
 AHV-Rente und Ergänzungsleistungen für Heimbewohner gedeckt werden.
 § 21b * Beiträge an Restdefizite
 1 Der Kanton richtet einer pflichtigen Gemeinde ab Eingang ihres Kostengutsprachegesuches Beiträge an die Nettotageskosten abzüglich Kostgeld (Restdefizit) gemäss
-Interkantonaler Vereinbarung über Vergütungen an Betriebsdefizite und die
-Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung)1) aus.
+Interkantonaler Vereinbarung über Vergütungen an Betriebsdefizite und die Zusammenarbeit zugunsten von Kinder- und Jugendheimen sowie von Behinderteneinrichtungen (Heimvereinbarung)1) aus.
 2 § 21a Absatz 2 gilt sinngemäss.
 § 22
 Öffentliche Sammlungen, Betteln
 1 Öffentliche Sammlungen für gemeinnützige oder wohltätige Zwecke bedürfen einer Bewilligung des zuständigen Departementes des Regierungsrates. Beschränkt
-sich die Sammlung auf das Gebiet einer Gemeinde, genügt die Bewilligung des Gemeindeammannes.
+sich die Sammlung auf das Gebiet einer Gemeinde, genügt die Bewilligung des
+Gemeindepräsidenten. *
 2 Betteln ist verboten.
 3 Widerhandlungen werden mit Haft oder Busse bestraft.
 
@@ -311,6 +312,17 @@ Sozialhilfegesetz (SHG)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+
+Beschluss
+29.03.1984
+
+Inkrafttreten
+01.01.1986
+
+Änderung
+Erstfassung
+
 § 1 Abs. 1
 § 1 Abs. 3
 § 4 Abs. 3
@@ -341,14 +353,12 @@ Titel 2.2.1.
 § 21a Abs. 1
 § 21a Abs. 2
 § 21b
+§ 22 Abs. 1
 § 24 Abs. 1
 § 25 Abs. 3
 § 26
 § 27
 
-8
-
-Beschluss
 21.04.1999
 21.04.1999
 17.08.1994
@@ -379,12 +389,12 @@ Beschluss
 21.04.1999
 21.04.1999
 21.04.1999
+03.12.2014
 29.02.2012
 21.04.1999
 21.05.2003
 17.08.1994
 
-Inkrafttreten
 01.01.2000
 01.01.2000
 01.10.1995
@@ -415,12 +425,12 @@ Inkrafttreten
 01.01.2000
 01.01.2000
 01.01.2000
+01.06.2015
 01.01.2013
 01.01.2000
 01.10.2003
 01.10.1995
 
-Änderung
 eingefügt
 eingefügt
 eingefügt
@@ -451,12 +461,17 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 eingefügt
 wieder in Kraft
 
+8
+
 Amtsblatt
+ABl. 4/1985
+ABl. 1/1986
 ABl. 17/1999
 ABl. 17/1999
 ABl. 34/1994
@@ -487,6 +502,7 @@ ABl. 34/1994
 ABl. 17/1999
 ABl. 17/1999
 ABl. 17/1999
+ABl. 50/2014
 ABl. 10/2012
 ABl. 17/1999
 ABl. 21/2003
