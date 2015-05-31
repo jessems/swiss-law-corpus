@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "187.14"
 title: "Geschäftsreglement der Evangelischen Synode des Kantons Thurgau"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.14/versions/907/show_as_json"
+version: "2015-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/187.14/versions/2036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18032"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Geschäftsreglement der Evangelischen Synode des Kantons Thurgau
 
-vom 26.11.2001 (Stand 01.09.2006)
+vom 24.11.2014 (Stand 01.06.2015)
 
-Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau vom 27. November 2000[^1], folgendes Geschäftsreglement:
+Die Evangelische Synode des Kantons Thurgau gibt sich, gestützt auf § 60 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau vom 27. November 2000[^1], folgendes Geschäftsreglement:
 
 # 1. Konstituierung
 
@@ -27,7 +27,7 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>3</sup> Er oder sie bezeichnet vorläufig einen Aktuar oder eine Aktuarin und zwei Stimmenzählende, veranlasst den Namensaufruf und die Wahl des Präsidenten oder der Präsidentin.
 
-<sup>4</sup> Der neugewählte Präsident oder die neugewählte Präsidentin übernimmt den Vorsitz und lässt die weiteren Mitglieder des Büros wählen.
+<sup>4</sup> Der neu gewählte Präsident oder die neu gewählte Präsidentin übernimmt den Vorsitz und lässt die weiteren Mitglieder des Büros wählen.
 
 ###### § 2 Wahlgenehmigung
 
@@ -47,7 +47,9 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>1</sup> Die Synode wählt das Büro. Dieses umfasst das Präsidium, das Vizepräsidium, das Aktuariat mit zwei Mitgliedern und vier Stimmenzählende. Bei ihrer Wahl ist auf eine ausgewogene Vertretung von ordinierten und nicht ordinierten Mitgliedern zu achten.
 
-<sup>2</sup> Personen, die das Präsidium oder Vizepräsidium innehatten, sind nach Ablauf ihrer Amtsdauer nicht sofort wieder für dasselbe Amt wählbar.
+<sup>2</sup> Die Synode wählt zudem ein Ersatzmitglied.
+
+<sup>3</sup> Personen, die das Präsidium oder Vizepräsidium innehatten, sind nach Ablauf ihrer Amtsdauer nicht sofort wieder für dasselbe Amt wählbar.
 
 ###### § 5 Aufgaben des Präsidiums
 
@@ -57,11 +59,15 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>3</sup> Er oder sie vertritt die Synode nach aussen.
 
-###### § 6 Aufgaben des Aktuariates
+###### § 6 Aufgaben des Aktuariats
 
-<sup>1</sup> Die Mitglieder des Aktuariates führen das Protokoll der Synode und des Büros. Sie unterzeichnen gemeinsam mit dem Präsidenten oder der Präsidentin die von der Synode ausgehenden Schriftstücke.
+<sup>1</sup> Die Mitglieder des Aktuariats sind verantwortlich für das Protokoll der Synode und sie führen das Protokoll des Büros.
 
-<sup>2</sup> Sie übermitteln erledigte Synodalakten dem Kirchenrat zur Archivierung.
+<sup>2</sup> Ein Mitglied des Aktuariats unterzeichnet gemeinsam mit dem Präsidenten oder der Präsidentin die von der Synode ausgehenden Schriftstücke.
+
+<sup>3</sup> Die Mitglieder des Aktuariats übermitteln erledigte Synodalakten dem Kirchenrat zur Archivierung.
+
+<sup>4</sup> Das Büro kann weitere Personen mit der Führung des Protokolls der Synode beauftragen.
 
 ###### § 7 Aufgaben der Stimmenzählenden
 
@@ -79,7 +85,9 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>2</sup> Es prüft und genehmigt das Protokoll der Synode.
 
-<sup>3</sup> Es beschliesst nach Absprache mit dem Kirchenrat die Tages- und Geschäftsordnung. \*
+<sup>3</sup> Es beschliesst nach Absprache mit dem Kirchenrat die Tages- und Geschäftsordnung.
+
+<sup>4</sup> Es sucht Kandidaten und Kandidatinnen für die der Synode obliegenden Wahlen und nimmt weitere Kandidaturen entgegen.
 
 # 3. Sitzungen
 
@@ -94,9 +102,9 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 - 3. auf Verlangen des Büros der Synode,
 - 4. auf Verlangen des Kirchenrates.
 
-###### § 10 Einladungen und Geschäftsordnung
+###### § 10 Einladung und Geschäftsordnung
 
-<sup>1</sup> Die Einladung zu den Sitzungen erfolgt durch den Kirchenrat im Einvernehmen mit dem Büro der Synode. Datum, Sitzungsort sowie allfällige Gastreferate werden gemeinsam beschlossen. \*
+<sup>1</sup> Die Einladung zu den Sitzungen erfolgt durch den Kirchenrat im Einvernehmen mit dem Büro der Synode. Datum, Sitzungsort sowie allfällige Gastreferate werden gemeinsam beschlossen.
 
 <sup>2</sup> Einladung und Protokoll sind den Mitgliedern spätestens 20 Tage vor der Sitzung zuzustellen.
 
@@ -104,7 +112,7 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 ###### § 11 Sitzungsort, Organisation
 
-<sup>1</sup> In der Wahl des Sitzungsortes ist ein angemessener Wechsel zu beachten.
+<sup>1</sup> In der Wahl des Sitzungsorts ist ein angemessener Wechsel zu beachten.
 
 <sup>2</sup> Der Kirchenrat sorgt für die Bereitstellung des Sitzungssaales und für die Bedienung der Synode.
 
@@ -112,9 +120,9 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 ###### § 12 Teilnahmepflicht, Entschuldigungen
 
-<sup>1</sup> Die Mitglieder sind zur Teilnahme an den Sitzungen verpflichtet. Wer aus zwingenden Gründen ganz oder teilweise verhindert ist, hat sich möglichst frühzeitig vor oder spätestens innerhalb von zwei Tagen nach der Sitzung beim Präsidium schriftlich zu entschuldigen.
+<sup>1</sup> Die Mitglieder sind zur Teilnahme an den Sitzungen verpflichtet. Wer aus zwingenden Gründen ganz oder teilweise verhindert ist, hat sich möglichst frühzeitig vor oder spätestens innerhalb von zwei Tagen nach jeder Sitzung beim Präsidium schriftlich zu entschuldigen.
 
-<sup>2</sup> Wer verspätet erscheint oder die Sitzung vorzeitig verlässt, hat sich beim Aktuariat zu melden.
+<sup>2</sup> Wer verspätet erscheint oder die Sitzung vorzeitig verlässt, hat sich persönlich beim Aktuariat zumelden.
 
 ###### § 13 Stellung des Kirchenrates
 
@@ -124,11 +132,11 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 ###### § 14 Synodalgottesdienst
 
-<sup>1</sup> Die Sitzungen der Synode beginnen in der Regel mit einem Gottesdienst. Die dafür vom Kirchenrat beauftragte Person muss nicht Mitglied der Synode sein.
+<sup>1</sup> Die Sitzungen der Synode beginnen in der Regel mit einem Gottesdienst. Die dafür vom Kirchenratbeauftragte Person muss nicht Mitglied der Synode sein.
 
 ###### § 15 Glockengeläute
 
-<sup>1</sup> Der Sitzungsbeginn wird mit Glockengeläute angezeigt.
+<sup>1</sup> Der Sitzungsbeginn wird mit Glockengeläut angezeigt.
 
 ###### § 16 Öffentlichkeit
 
@@ -152,11 +160,13 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 # 4. Verhandlungsordnung
 
-## 4.1. Allgemeines
+## A. Allgemeines
 
 ###### § 19 Feststellung der Präsenz
 
-<sup>1</sup> Zu Beginn jeder Sitzung erfolgt der Namensaufruf. Die Feststellung der Präsenz kann auf Beschluss des Büros im Laufe des Tages wiederholt werden. Abwesende Mitglieder werden mit Absenzgrund im Protokoll aufgeführt.
+<sup>1</sup> Zu Beginn der ersten Sitzung jeder Amtsperiode verliest der Aktuar oder die Aktuarin die Namen der Synodalen, wobei sich die Aufgerufenen von ihren Sitzen erheben und antworten.
+
+<sup>2</sup> Zu Beginn jeder weiteren Sitzung erfolgt ein Namensaufruf. Die Feststellung der Präsenz kann auf Beschluss des Büros im Laufe des Tages wiederholt werden. Abwesende Mitglieder werden mit Absenzgrund im Protokoll aufgeführt.
 
 ###### § 20 Beschlussfähigkeit
 
@@ -174,63 +184,71 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>2</sup> Der Kirchenrat oder das Büro der Synode können ein Geschäft einer ständigen oder speziellen Kommission zur Vorberatung übergeben.
 
-<sup>3</sup> Gewichtige Änderungsvorschläge der Kommission werden den Mitgliedern der Synode vor der Sitzung schriftlich bekannt gegeben.
+<sup>3</sup> Gewichtige Änderungsvorschläge der Kommission werden den Mitgliedern der Synode vor der Sitzung schriftlich bekanntgegeben.
 
-###### § 23 Eintreten, Rückweisung, materielle Beratung
+###### § 23 Wahlgeschäfte
+
+<sup>1</sup> Rücktritte aus dem Büro und aus Kommissionen müssen bis spätestens zwölf Wochen vor der nächsten ordentlichen Synode dem Präsidium gemeldet werden, damit die Synodalen darüber informiert und Ersatzwahlen angesetzt werden können. Das Präsidium informiert die Synodalen binnen zwei Wochen nach Ablauf dieser Rücktrittsfrist über die Vakanz.
+
+<sup>2</sup> Für spätere Rücktritte wird die Ersatzwahl eine ordentliche Synode später durchgeführt.
+
+<sup>3</sup> Kandidaturen für die der Synode obliegenden Wahlen werden im Synodalamtsblatt veröffentlicht, sofern sie spätestens sieben Wochen vor der Synode dem Präsidium der Synode bekannt gegeben worden sind.
+
+###### § 24 Eintreten, Rückweisung, materielle Beratung
 
 <sup>1</sup> Bei jedem Geschäft ist zuerst die Frage des Eintretens zu beraten und, sofern Eintreten nicht obligatorisch ist, zu beschliessen.
 
-<sup>1<sup>bis</sup></sup> Eintreten auf die Geschäfte nach § 64, Ziffern 16 und 17 Kirchenverfassung[^2] ist obligatorisch. \*
+<sup>2</sup> Eintreten auf die Geschäfte nach § 64, Ziff. 16 und 17 Kirchenverfassung[^2] ist obligatorisch.
 
-<sup>2</sup> Wird das Wort in der Eintretensdebatte nicht verlangt, ist stillschweigend Eintreten beschlossen.
+<sup>3</sup> Wird das Wort in der Eintretensdebatte nicht verlangt, ist stillschweigend Eintreten beschlossen.
 
-<sup>3</sup> Ist Eintreten beschlossen oder nicht bestritten, folgt die materielle Beratung.
+<sup>4</sup> Ist Eintreten beschlossen oder nicht bestritten, folgt die materielle Beratung.
 
-<sup>4</sup> Beschliesst die Synode Nichteintreten, gilt das Geschäft als erledigt.
+<sup>5</sup> Beschliesst die Synode Nichteintreten, gilt das Geschäft als erledigt.
 
-<sup>5</sup> Nach dem Eintretensbeschluss und in der materiellen Beratung kann die Synode ein Geschäft ganz oder teilweise zur Überarbeitung an den Kirchenrat oder die Kommission zurückweisen. In der materiellen Beratung kann jedes Mitglied Änderungen, Streichungen oder Zusätze beantragen.
+<sup>6</sup> Nach dem Eintretensbeschluss und in der materiellen Beratung kann die Synode ein Geschäft ganz oder teilweise zur Überarbeitung an den Kirchenrat oder die Kommission zurückweisen. In der materiellen Beratung kann jedes Mitglied Änderungen, Streichungen oder Zusätze beantragen.
 
-###### § 24 Diskussion
+###### § 25 Diskussion
 
 <sup>1</sup> Nach einem allfälligen Kommissionsbericht wird die Diskussion eröffnet. Das Präsidium erteilt das Wort in der Reihenfolge der Anmeldungen. Bei Gleichzeitigkeit hat jenes Mitglied den Vorrang, das zum Geschäft noch nicht gesprochen hat. Referate und Voten werden am Mikrophon vorgetragen.
 
-###### § 25 Voten des Präsidiums
+###### § 26 Voten des Präsidiums
 
 <sup>1</sup> Will sich das Präsidium an der Diskussion beteiligen, ist dies anzukündigen. Das Wort wird nach den bereits angemeldeten Rednern oder Rednerinnen ergriffen. Wird dabei ein Antrag gestellt oder ein Kommissionsbericht erstattet, übernimmt das Vizepräsidium die Leitung der Verhandlung.
 
-###### § 26 Anträge
+###### § 27 Anträge
 
 <sup>1</sup> Materielle Anträge sind dem Präsidium schriftlich einzureichen.
 
-###### § 27 Ordnungsanträge
+###### § 28 Ordnungsanträge
 
 <sup>1</sup> Anträge, die das Verfahren betreffen, sind Ordnungsanträge. Ist ein Ordnungsantrag gestellt, wird die Diskussion auf diesen beschränkt und die materielle Beratung erst nach dem Entscheid über den Ordnungsantrag fortgesetzt.
 
 <sup>2</sup> Der Antrag auf Schluss der Diskussion ist ein Ordnungsantrag. Bei seiner Annahme erhält noch das Wort, wer es schon vorher verlangt hat. Die für den Kirchenrat und die Kommission Sprechenden haben Anrecht auf ein Schlusswort.
 
-###### § 28 Beratung
+###### § 29 Beratung
 
 <sup>1</sup> Besteht eine Vorlage aus mehreren Bestimmungen, werden diese einzeln beraten, falls die Synode nicht anders bestimmt.
 
-###### § 29 Schluss der Diskussion
+###### § 30 Schluss der Diskussion
 
 <sup>1</sup> Wird das Wort nicht mehr verlangt, erklärt das Präsidium die Diskussion als geschlossen.
 
 <sup>2</sup> Nach Schluss der Diskussion darf nicht mehr zum Verhandlungsgegenstand gesprochen werden.
 
-###### § 30 Abstimmungsvorbereitung
+###### § 31 Abstimmungsvorbereitung
 
 <sup>1</sup> Nach Schluss der Diskussion stellt das Präsidium die Anträge zusammen und legt dar, wie abgestimmt werden soll. Wird ein anderes Verfahren beantragt und schliesst sich das Präsidium diesem Antrag nicht an, entscheidet die Synode.
 
 <sup>2</sup> Dem Begehren, über eine Frage getrennt abzustimmen, soll grundsätzlich entsprochen werden.
 
-###### § 31 Eventual- und Hauptabstimmung
+###### § 32 Eventual- und Hauptabstimmung
 
-<sup>1</sup> Das Präsidium wiederholt die eingereichten Anträge. Es lässt grundsätzlich einzeln über sie abstimmen, indem es sie der Fassung der Vorlage gegenüberstellt. In Eventualabstimmungen können je zwei Änderungsanträge gegeneinander und der am Schluss obsiegende der Vorlage gegenüber erstellt werden.
+<sup>1</sup> Das Präsidium wiederholt die eingereichten Anträge. Es lässt grundsätzlich einzeln über sie abstimmen, indem es sie der Fassung der Vorlage gegenüber stellt. In Eventualabstimmungen können je zwei Änderungsanträge gegen einander und der am Schluss obsiegende der Vorlage gegenüber gestellt werden.
 
 <sup>2</sup> Die Stellungnahme in einer Abstimmung über Änderungsanträge bindet das einzelne Mitglied für die Hauptabstimmung nicht.
 
-###### § 32 Durchführung der Abstimmung
+###### § 33 Durchführung der Abstimmung
 
 <sup>1</sup> In der Regel wird die Abstimmung offen durchgeführt. Sie geschieht durch Aufstehen. Auf präsidiale Anordnung oder auf Begehren aus der Synode sind die Stimmen zu zählen und ist das Gegenmehr aufzunehmen.
 
@@ -242,21 +260,21 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>5</sup> Auf Verlangen von mindestens 15 Mitgliedern ist mit Namensaufruf abzustimmen. Dabei gibt jedes Mitglied unmittelbar nach dem Aufruf seine Stimme ab. Seine Stellungnahme wird im Protokoll festgehalten.
 
-###### § 33 Stimme des Präsidenten oder der Präsidentin
+###### § 34 Stimme des Präsidenten oder der Präsidentin
 
 <sup>1</sup> Bei Abstimmungen übt der Präsident oder die Präsidentin das Stimmrecht wie die übrigen Mitglieder aus. Ergibt sich bei offenen Abstimmungen Stimmengleichheit, gilt jener Antrag als angenommen, für den der Präsident oder die Präsidentin gestimmt hat. Bei vorheriger Stimmenthaltung fällt er oder sie den Stichentscheid.
 
-###### § 34 Rückkommensanträge
+###### § 35 Rückkommensanträge
 
-<sup>1</sup> Nach Schluss der materiellen Beratung können Rückkommensanträge gestellt werden. Über solche Anträge wird ohne Diskussion abgestimmt. Beschliesst die Synode Rückkommen, wird die Diskussion zum betreffenden Punkt wieder freigegeben.
+<sup>1</sup> Nach Schluss der materiellen Beratung können Rückkommensanträge gestellt werden. Über solche Anträge wird ohne Diskussion abgestimmt. Beschliesst die Synode Rückkommen,wird die Diskussion zum betreffenden Punkt wieder freigegeben.
 
-###### § 35 \* Schlussabstimmung, Bereinigung
+###### § 36 Schlussabstimmung, Bereinigung
 
 <sup>1</sup> Am Schluss der Beratungen findet eine Schlussabstimmung statt.
 
 <sup>2</sup> Das Synodalbüro erstellt auf Grund des Protokolls die bereinigte Fassung des Erlasses.
 
-###### § 35<sup>bis</sup> \* Redaktionslesung
+###### § 37 Redaktionslesung
 
 <sup>1</sup> Die Synode kann einen Erlass einer Redaktionslesung unterstellen.
 
@@ -264,11 +282,11 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>3</sup> Die Schlussabstimmung findet in diesem Fall nach der Redaktionslesung statt.
 
-###### § 35<sup>ter</sup> \* Behördenreferendum
+###### § 38 Behördenreferendum
 
 <sup>1</sup> Wird ein Erlass gemäss § 10 der Kirchenverfassung[^3] angenommen, stellt die Präsidentin oder der Präsident die Frage, wer sich für eine Volksabstimmung ausspreche.
 
-###### § 36 Protokoll
+###### § 39 Protokoll
 
 <sup>1</sup> Das Protokoll gibt Aufschluss über Ort und Zeit der Sitzung, die Teilnehmenden und über den Gang der Verhandlungen. Anträge sind im Wortlaut aufzunehmen. Abstimmungen werden mit ihrem Ergebnis, bei Auszählung mit den Stimmenzahlen protokolliert.
 
@@ -278,45 +296,43 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>4</sup> Wer ein eigenes Votum für unzutreffend protokolliert hält, kann seine Berichtigung dem Präsidium schriftlich einreichen. Das Büro entscheidet über die Aufnahme ins neue Protokoll.
 
-###### § 37 Besondere Beratungsformen
+###### § 40 Besondere Beratungsformen
 
-<sup>1</sup> Erscheinen Beratungsformen am Platz, die von den in diesem Reglement vorgesehenen Verfahren abweichen, beschliesst darüber die Synode von Fall zu Fall.
+<sup>1</sup> Über andere Beratungsformen, die von den in diesem Reglement vorgesehenen Verfahren abweichen, wie Gesprächs- oder Aussprachesynoden, beschliesst die Synode von Fall zu Fall.
 
-## 4.2. Gesetze und Verordnungen
+## B. Gesetze und Verordnungen
 
-###### § 38 Vorberatende Kommission
+###### § 41 Vorberatende Kommission
 
-<sup>1</sup> Vorlagen wie Änderung der Kirchenverfassung[^4] oder der Kirchenordnung[^5] sind durch eine Kommission vorzuberaten. Für die Beratung weiterer Erlasse kann die Synode oder das Büro eine Kommission einsetzen. Diese lässt das Ergebnis ihrer Beratungen den Mitgliedern der Synode spätestens zehn Tage vor der Sitzung zustellen.
+<sup>1</sup> Vorlagen wie Änderung der Kirchenverfassung[^4] oder der Kirchenordnung[^5] sind durch eine Kommission vorzuberaten. Für die Beratung weiterer Erlasse kann die Synode oder das Büro eine vorberatende Kommission einsetzen. Diese lässt das Ergebnis ihrer Beratungen den Mitgliedern der Synode spätestens zehn Tage vor der Sitzung zustellen.
 
-###### § 39 Erste und zweite Lesung
+###### § 42 Erste und zweite Lesung
 
 <sup>1</sup> Änderungen der Kirchenverfassung und der Kirchenordnung werden zweimal beraten, weitere Erlasse auf Beschluss der Synode. Ergeben sich in der ersten Lesung wesentliche Änderungen, ist die neue Fassung zuzustellen. Die vorberatende Kommission kann für die zweite Lesung neue Anträge stellen, die vorgängig ebenfalls zugestellt werden.
 
 <sup>2</sup> Die zweite Lesung findet, sofern nicht Dringlichkeit beschlossen wird, in einer späteren Sitzung statt.
 
-###### § 40 \* …
+## C. Persönliche Vorstösse
 
-## 4.3. Persönliche Vorstösse
-
-###### § 41 Motion: a. Begriff
+###### § 43 Motion: a. Begriff
 
 <sup>1</sup> Den Mitgliedern der Synode steht das Recht zu, durch eine Motion Änderung von Kirchenverfassung oder Kirchenordnung sowie Erlass, Aufhebung oder Änderung von Verordnungen und Beschlüssen vorzuschlagen.
 
-<sup>2</sup> Eine Motion ist dem Präsidium der Synode zusammen mit einer Begründung schriftlich einzureichen. Von mehreren Mitgliedern unterzeichnete Motionen werden vom erstunterzeichnenden Mitglied vertreten. \*
+<sup>2</sup> Eine Motion ist dem Präsidium der Synode zusammen mit einer Begründung schriftlich einzureichen.Von mehreren Mitgliedern unterzeichnete Motionen werden vom erstunterzeichnenden Mitglied vertreten.
 
-###### § 42 Motion: b. Behandlung
+###### § 44 Motion: b. Behandlung
 
-<sup>1</sup> Wird eine Motion mindestens 60 Tage vor der Sitzung der Synode eingereicht, muss sie auf die Geschäftsordnung gesetzt werden. Ihr Text wird den Mitgliedern der Synode mit der Einladung zugestellt. \*
+<sup>1</sup> Wird eine Motion mindestens 60 Tage vor der Sitzung der Synode eingereicht, muss sie auf die Geschäftsordnung gesetzt werden. Ihr Text wird den Mitgliedern der Synode mit der Einladung zugestellt.
 
-<sup>2</sup> Der Kirchenrat nimmt dazu zuhanden der Synodalen bis spätestens 15 Tage vor der Synode schriftlich Stellung. Während der Synodalverhandlung erhält der Motionär und anschliessend der Kirchenrat noch einmal die Gelegenheit für eine Stellungnahme und dann wird über die Erheblicherklärung diskutiert und abgestimmt. \*
+<sup>2</sup> Der Kirchenrat nimmt dazu zuhanden der Synodalen bis spätestens 15 Tage vor der Synode schriftlich Stellung. Während der Synodalverhandlung erhält der Motionär und anschliessend der Kirchenrat noch einmal die Gelegenheit für eine Stellungnahme und dann wird über die Erheblicherklärung diskutiert und abgestimmt.
 
-<sup>3</sup> Wird die Motion erheblich erklärt, erhält der Kirchenrat den Auftrag, über den Gegenstand der Motion in der nächsten Sitzung Bericht oder allenfalls Zwischenbericht zu erstatten und Antrag zu stellen. \*
+<sup>3</sup> Wird die Motion erheblich erklärt, erhält der Kirchenrat den Auftrag, über den Gegenstand der Motion in der nächsten Sitzung Bericht oder allenfalls Zwischenbericht zu erstatten und Antrag zu stellen.
 
 <sup>4</sup> Wird sie dringlich erklärt, so tritt die Synode in der gleichen Sitzung auf die Beratung ein.
 
 <sup>5</sup> Das erstunterzeichnende Mitglied kann die Motion bis zum Abschluss der Beratung zurückziehen; wer mitunterzeichnet hat, kann an der Motion festhalten.
 
-###### § 43 \* Interpellation: a. Begriff
+###### § 45 Interpellation: a. Begriff
 
 <sup>1</sup> Die Mitglieder der Synode haben das Recht, vom Kirchenrat Auskunft über jeden Gegenstand zu verlangen, der in seinen Aufgabenkreis fällt. Solche Interpellationen werden dem Präsidium der Synode zusammen mit einer Begründung schriftlich und unterzeichnet eingereicht.
 
@@ -324,35 +340,35 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>3</sup> Der Kirchenrat nimmt dazu zuhanden der Synodalen bis spätestens 15 Tage vor der Synode schriftlich Stellung.
 
-###### § 44 \* Interpellation: b. Behandlung
+###### § 46 Interpellation: b. Behandlung
 
 <sup>1</sup> Bei der Behandlung des Geschäftes in der Synode erhält zuerst der Interpellant oder die Interpellantin das Wort und erklärt, ob er oder sie von der erhaltenen Auskunft befriedigt sei oder nicht.
 
 <sup>2</sup> Eine Diskussion findet nur statt, wenn sie auf Antrag von der Synode beschlossen wird.
 
-###### § 44<sup>bis</sup> \* Einfache Anfrage
+###### § 47 Einfache Anfrage
 
 <sup>1</sup> Eine Auskunft, wie sie durch eine Interpellation verlangt werden kann, ist vom Kirchenrat auch auf eine Einfache Anfrage hin zu erteilen. Eine solche kann nur durch ein Mitglied der Synode gestellt werden und ist dem Präsidium der Synode schriftlich und unterzeichnet einzureichen. Der Kirchenrat beantwortet Einfache Anfragen schriftlich, in der Regel im nächstmöglichen Synodalamtsblatt. Eine Diskussion findet nicht statt.
 
-###### § 45 Vorschlagsrecht der Kirchgemeinden
+###### § 48 Vorschlagsrecht der Kirchgemeinden
 
-<sup>1</sup> Vorschläge von Kirchgemeinden an die Synode gemäss § 15 Ziffer 20 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau werden wie Motionen behandelt.
+<sup>1</sup> Vorschläge von Kirchgemeinden an die Synode gemäss § 15 Ziff. 20 der Verfassung der Evangelischen Landeskirche des Kantons Thurgau[^6] werden wie Motionen behandelt.
 
 <sup>2</sup> Die Kirchenvorsteherschaft bestimmt, wer den Vorschlag der Kirchgemeinde vertritt. Der Vertreter oder die Vertreterin muss nicht der Synode angehören.
 
-## 4.4. Wahlen
+## D. Wahlen
 
-###### § 46 \* Verfahrensarten, Bekanntgabe
+###### § 49 Verfahrensarten Bekanntgabe
 
 <sup>1</sup> Wahlen werden offen oder geheim durchgeführt. Entscheidend ist das absolute Mehr der massgebenden Stimmen.
 
-<sup>2</sup> Das Präsidium gibt den Wahlgang, die Wahlart und die Wahlvorschläge bekannt.
+<sup>2</sup> Das Präsidium gibt denWahlgang, die Wahlart und die Wahlvorschläge bekannt.
 
-###### § 47 \* Geheime Wahl
+###### § 50 Geheime Wahl
 
 <sup>1</sup> Geheim werden gewählt:
 
-- 1. Das Präsidium, das Vizepräsidium und die zwei Mitglieder des Aktuariats,
+- 1. Das Präsidium und das Vizepräsidium,
 - 2. das Präsidium und die Mitglieder des Kirchenrates,
 - 3. das Präsidium und die Mitglieder der Rekurs- und Beschwerdekommission,
 - 4. der oder die Abgeordnete in die Theologische Konkordatsprüfungsbehörde und der Stellvertreter oder die Stellvertreterin.
@@ -365,15 +381,18 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 <sup>5</sup> Die Wahlzettel eines abgeschlossenen Wahlgangs werden sofort nach der Sitzung durch das Aktuariat in Anwesenheit der Stimmenzählenden vernichtet.
 
-###### § 48 \* Offene Wahl
+###### § 51 Offene Wahl
 
 <sup>1</sup> Offen können gewählt werden:
 
-- 1. Die Stimmenzählenden der Synode,
-- 2. die Vertretung in die Abgeordnetenversammlung des Schweizerischen Evangelischen Kirchenbundes,
-- 3. die Delegierten in die Diakonatskonferenz,
-- 4. die Präsidien und Mitglieder der ständigen Kommissionen der Synode,
-- 5. die Mitglieder weiterer Kommissionen der Synode, sofern diese Wahl nicht dem Büro übertragen wird.
+- 1. Die zwei Mitglieder des Aktuariats,
+- 2. die Stimmenzählenden und das Ersatzmitglied des Büros,
+- 3. die Vertretung in die Abgeordnetenversammlung des Schweizerischen Evangelischen Kirchenbundes,
+- 4. die Delegierten in die Diakonatskonferenz,
+- 5. die Präsidien und Mitglieder der ständigen Kommissionen der Synode,
+- 6. die Mitglieder weiterer Kommissionen der Synode, sofern diese Wahl nicht dem Büro übertragen wird,
+- 7. das Tagespräsidium, das Tagesvizepräsidium, das Tagesaktuariat und die Tagesstimmenzählenden,
+- 8. die Inhaberin oder der Inhaber der Ombudsstelle und zwei Stellvertreter.
 
 <sup>2</sup> Die offene Wahl geschieht durch Aufstehen. Auf präsidiale Anordnung oder auf Begehren der Synode sind die Stimmen zu zählen.
 
@@ -385,97 +404,83 @@ Die Evangelische Synode des Kantons Thurgau gibt sich,gestützt auf § 60 der Ve
 
 # 5. Kommissionen
 
-###### § 49 \* Ständige Kommissionen
+###### § 52 Ständige Kommissionen
 
 <sup>1</sup> Die Synode wählt für eine Amtsdauer von vier Jahren eine Geschäftsprüfungskommission und eine Redaktionskommission. Die Mitglieder sind für zwei weitere Amtsdauern wieder wählbar, für eine Wiederwahl werden Teile einer Amtsdauer nicht angerechnet.
 
-###### § 50 Geschäftsprüfungskommission
+###### § 53 Geschäftsprüfungskommission
 
 <sup>1</sup> Die Geschäftsprüfungskommission besteht aus 7 Mitgliedern.
 
-<sup>2</sup> Die Geschäftsprüfungskommission nimmt zuhanden der Synode Stellung zum kirchenrätlichen Rechenschaftsbericht, zu Voranschlag und Rechnungen sowie zu Sachgeschäften, für die keine Spezialkommission eingesetzt wird.
+<sup>2</sup> Die Geschäftsprüfungskommission nimmt zuhanden der Synode Stellung zum kirchenrätlichen Rechenschaftsbericht, zu Voranschlag und Rechnungen sowie zu Sachgeschäften, für die keine vorberatende Kommission eingesetzt wird.
 
-<sup>3</sup> Sie wählt ein Mitglied der Synode in die Rechnungsprüfungskommission der PERKOS (Pensionskasse evangelisch-reformierter Kirchen in der Ostschweiz).
+<sup>3</sup> Sie wählt ein Mitglied der Evangelischen Landeskirche in die Rechnungsprüfungskommission der PERKOS (Pensionskasse evangelisch-reformierter Kirchen in der Ostschweiz).
 
-###### § 51 Rechnungsprüfung
+###### § 54 Rechnungsprüfung
 
 <sup>1</sup> Die Geschäftsprüfungskommission kann eine Kontrollstelle mit der Prüfung der Rechnungen beauftragen.
 
-###### § 52 Redaktionskommission
+###### § 55 Redaktionskommission
 
 <sup>1</sup> Die Redaktionskommission besteht aus 5 Mitgliedern, wovon eines dem Aktuariat der Synode angehört.
 
-###### § 53 Spezialkommissionen
+###### § 56 Spezialkommissionen, Vorberatende Kommissionen
 
-<sup>1</sup> Für die Vorberatung von Verordnungen und Sachgeschäften kann die Synode Spezialkommissionen einsetzen, deren Mitgliederzahl sie selber bestimmt.
+<sup>1</sup> Die Synode kann Spezialkommissionen und für die Vorberatung von Verordnungen und Sachgeschäften vorberatende Kommissionen einsetzen, deren Mitgliederzahl sie selbst bestimmt.
 
 <sup>2</sup> Die Synode kann die Wahl der Mitglieder dieser Kommissionen dem Büro übertragen.
 
-###### § 54 Konstituierung
+###### § 57 Konstituierung
 
-<sup>1</sup> Die Kommissionen konstituieren sich selber.
+<sup>1</sup> Mit Ausnahme der von der Synode gewählten Präsidien konstituieren sich die Kommissionen selbst.
 
-###### § 55 Sitzungen
+###### § 58 Sitzungen
 
-<sup>1</sup> Das Präsidium lädt zu den Sitzungen ein.
+<sup>1</sup> Das Kommissionspräsidium lädt zu den Sitzungen ein.
 
 <sup>2</sup> Eine Vertretung des Kirchenrates und allenfalls weitere Sachverständige können beigezogen werden. Sie nehmen mit beratender Stimme an den Sitzungen teil.
 
-###### § 56 Arbeitsweise
+###### § 59 Arbeitsweise
 
 <sup>1</sup> Die Kommissionen beraten in der Regel den Entwurf des Kirchenrates.
 
-###### § 57 Protokoll
+###### § 60 Protokoll
 
-<sup>1</sup> Die Kommissionen genehmigen ihre Protokolle selber. Protokolle und Kommissionsberichte sind nach Erledigung durch den Protokollführer oder die Protokollführerin dem Kirchenrat zur Archivierung zuzustellen.
+<sup>1</sup> Die Kommissionen genehmigen ihre Protokolle selbst. Protokolle und Kommissionsberichte sind nach Erledigung durch den Protokollführer oder die Protokollführerin dem Kirchenrat zur Archivierung zuzustellen.
+
+<sup>2</sup> Protokolle von vorberatenden Kommissionen sind zudem dem Synodalpräsidium zur Kenntnisnahme zuzustellen.
 
 # 6. Entschädigungen
 
-###### § 58 Entschädigungen
+###### § 61 Entschädigungen
 
-<sup>1</sup> Die Mitglieder der Synode und ihrer Kommissionen beziehen Entschädigungen gemäss der Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau[^6].
+<sup>1</sup> Die Mitglieder der Synode und ihrer Kommissionen beziehen Entschädigungen gemäss der Verordnung der Synode über Entschädigungen in der Evangelischen Landeskirche des Kantons Thurgau[^7].
 
-<sup>2</sup> Die Entschädigung für besondere Aufträge, wie Ausarbeitung von Berichten und Vorschlägen von Erlassen der Synode, wird von der Kommission im Einvernehmen mit dem Kirchenrat festgelegt.
+<sup>2</sup> Die Entschädigung für das Erstellen von Protokollen der Synode, besondere Aufträge, wie Ausarbeitung von Berichten und Vorschlägen von Erlassen der Synode, wird von der Kommission im Einvernehmen mit dem Kirchenrat festgelegt.
 
-###### § 59 Gesetzessammlung
+###### § 62 Gesetzessammlung
 
 <sup>1</sup> Jedem Mitglied der Synode wird die Gesetzessammlung der Evangelischen Landeskirche des Kantons Thurgau kostenlos zugestellt.
 
 # 7. Schlussbestimmungen
 
-###### § 60 Inkrafttreten
+###### § 63 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement tritt auf den 1. Juni 2002 in Kraft. Es ersetzt das Geschäftsreglement der Evangelischen Synode des Kantons Thurgau vom 29. Juni 1987.
+<sup>1</sup> Dieses Reglement tritt auf den 1. Juni 2015 in Kraft[^8]. Es ersetzt das Geschäftsreglement der Evangelischen Synode des Kantons Thurgau vom 26. November 2001.
 
-keine Angabe
+16/2015 25/2015
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 26.11.2001 | 01.06.2002 | Erstfassung | keine Angabe |
-| § 8 Abs. 3 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 10 Abs. 1 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 23 Abs. 1<sup>bis</sup> | 26.06.2006 | 01.09.2006 | eingefügt | 33/2006 |
-| § 35 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 35<sup>bis</sup> | 26.06.2006 | 01.09.2006 | eingefügt | 33/2006 |
-| § 35<sup>ter</sup> | 26.06.2006 | 01.09.2006 | eingefügt | 33/2006 |
-| § 40 | 26.06.2006 | 01.09.2006 | aufgehoben | 33/2006 |
-| § 41 Abs. 2 | 22.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 42 Abs. 1 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 42 Abs. 2 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 42 Abs. 3 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 43 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 44 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
-| § 44<sup>bis</sup> | 26.06.2006 | 01.09.2006 | eingefügt | 33/2006 |
-| § 46 | 24.11.2003 | *keine Angabe* | geändert | - |
-| § 47 | 24.11.2003 | *keine Angabe* |  | - |
-| § 48 | 24.11.2003 | *keine Angabe* |  | - |
-| § 49 | 26.06.2006 | 01.09.2006 | geändert | 33/2006 |
+| Erlass | 24.11.2014 | 01.06.2015 | Erstfassung | 16/2015 25/2015 |
 
-[^1]: 187.11
-[^2]: 187.11
-[^3]: 187.11
-[^4]: 187.11
-[^5]: 187.12
-[^6]: 187.143
+[^1]: RB 187.11
+[^2]: RB 187.11
+[^3]: RB 187.11
+[^4]: RB 187.11
+[^5]: RB 187.12
+[^6]: RB 187.11
+[^7]: RB 187.143
+[^8]: Von der Synode genehmigt am 24. November 2014.
