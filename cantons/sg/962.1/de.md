@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.1"
 title: "Einführungsgesetz zur Schweizerischen Straf- und Jugendstrafprozessordnung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.1/versions/1736/show_as_json"
+version: "2015-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.1/versions/1887/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16343"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Schweizerischen Straf- und Jugendstrafprozessordnung
 
 (EG-StPO)
 
-vom 03.08.2010 (Stand 25.01.2011)
+vom 03.08.2010 (Stand 01.06.2015)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -172,7 +172,7 @@ als Gesetz:[^4]
 
 <sup>2</sup> Zwangsmassnahmenrichterinnen und -richter entscheiden einzelrichterlich. Sie können Amtshandlungen im ganzen Kanton St.Gallen vornehmen.
 
-<sup>3</sup> Das Kantonsgericht bezeichnet als Zwangsmassnahmenrichterinnen und -richter hauptamtliche oder fest angestellte nebenamtliche Mitglieder der Kreisgerichte, bestimmt ihren Aufgabenbereich und regelt ihren Einsatz. Zuvor hört es Kreisgerichte und Staatsanwaltschaft an.
+<sup>3</sup> Das Kantonsgericht bezeichnet als Zwangsmassnahmenrichterinnen und -richter hauptamtliche oder teilamtliche Mitglieder der Kreisgerichte, bestimmt ihren Aufgabenbereich und regelt ihren Einsatz. Zuvor hört es Kreisgerichte und Staatsanwaltschaft an.\*
 
 ###### Art. 16 Kreisgericht
 
@@ -715,6 +715,7 @@ nGS 45-102
 | Erlass | Grunderlass | 45-102 | 03.08.2010 | 01.01.2011 |
 | Art. 1 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
 | Art. 14 | geändert | 47–31 | 25.01.2011 | *keine Angabe* |
+| Art. 15, Abs. 3 | geändert | 2015-049 | 29.04.2014 | 01.06.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -723,6 +724,7 @@ nGS 45-102
 | 03.08.2010 | 01.01.2011 | Erlass | Grunderlass | 45-102 |
 | 25.01.2011 | *keine Angabe* | Art. 1 | geändert | 47–31 |
 | 25.01.2011 | *keine Angabe* | Art. 14 | geändert | 47–31 |
+| 29.04.2014 | 01.06.2015 | Art. 15, Abs. 3 | geändert | 2015-049 |
 
 [^1]: ABl 2009, 3121 ff.
 [^2]: SR 312.0; AS 1881 ff.
