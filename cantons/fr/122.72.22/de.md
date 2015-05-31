@@ -3,222 +3,166 @@ jurisdiction: "FR"
 number: "122.72.22"
 title: "Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/24185/de"
+version: "2015-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.72.22/versions/6398/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5439"
-format: "pdf"
+format: "lexwork"
 ---
 
 122.72.22
-Reglement
-vom 11. Juni 1991
 
-über das Verfahren zur Bewertung und Einreihung der
-Funktionen des Staatspersonals
+Reglement über das Verfahren zur Bewertung und Einreihung der Funktionen des Staatspersonals
+
+(BEFR)
+
+vom 11.06.1991 (Fassung in Kraft getreten am 01.06.2015)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987
-über die Besoldungen des Staatspersonals (nachstehend GBStP);
-gestützt auf den Beschluss vom 19. November 1990 über die Einreihung
-der Funktionen des Staatspersonals;
-nach Anhören der beratenden Kommission für Personalfragen und des
-Personalamtes;
-auf Antrag der Finanzdirektion und im Einvernehmen mit der Delegation
-des Staatsrates für Personalfragen,
+
+gestützt auf die Artikel 4, 13 und 14 des Gesetzes vom 26. Februar 1987 über die Besoldungen des Staatspersonals (nachstehend GBStP);
+
+gestützt auf den Beschluss vom 19. November 1990 über die Einreihung der Funktionen des Staatspersonals;
+
+nach Anhören der beratenden Kommission für Personalfragen und des Personalamtes;
+
+auf Antrag der Finanzdirektion und im Einvernehmen mit der Delegation des Staatsrates für Personalfragen,
 
 beschliesst:
-1. Organ
-Art. 1
-Schaffung einer ständigen Kommission
-1 Es wird eine ständige beratende Kommission für die Bewertung und
-Einreihung der Funktionen eingesetzt (nachstehend: Kommission).
-2 Die Kommission ist verwaltungsmässig der Finanzdirektion angegliedert.
-Art. 2
 
-Zusammensetzung
+# 1 Organ
 
-1 Die Kommission setzt sich aus sieben Mitgliedern zusammen, und zwar
+###### Art. 1 Schaffung einer ständigen Kommission
 
-dem Chef des Amtes für Personal und Organisation als Präsidenten, drei
-Personalvertretern und drei weiteren Personen, die vom Staatsrat
-bezeichnet werden.
-2 Die drei Personalvertreter, von denen mindestens zwei Staatsangestellte
-sein müssen, werden ausgewählt:
-a) von der ständigen beratenden Kommission für Personalfragen unter den
-sechs Mitgliedern, die in dieser Kommission das Personal vertreten;
+<sup>1</sup> Es wird eine ständige beratende Kommission für die Bewertung und Einreihung der Funktionen eingesetzt (nachstehend: Kommission).
 
-1
+<sup>2</sup> Die Kommission ist verwaltungsmässig der Finanzdirektion angegliedert.
 
-Staatspersonal, Bewertung und Einreihung der Funktionen – B
+###### Art. 2 Zusammensetzung
 
-122.72.22
+<sup>1</sup> Die Kommission setzt sich aus sieben Mitgliedern zusammen, und zwar dem Chef des Amtes für Personal und Organisation als Präsidenten, drei Personalvertretern und drei weiteren Personen, die vom Staatsrat bezeichnet werden.
 
-b) vom Dachverband des Personals öffentlicher Dienste des Kantons
-Freiburg, und
-c) von der Vereinigung der Magistraten und höheren Beamten der
-Kantonsverwaltung Freiburg.
-3 Von den drei vom Staatsrat bezeichneten Personen müssen mindestens
-zwei Staatsangestellte sein.
-4 Das Amt für Personal und Organisation führt das Sekretariat der
-Kommission.
-2. Bewertungssystem
-Art. 3
+<sup>2</sup> Die drei Personalvertreter, von denen mindestens zwei Staatsangestellte sein müssen, werden ausgewählt:
 
-Beschlussverfahren
+- a) von der ständigen beratenden Kommission für Personalfragen unter den sechs Mitgliedern, die in dieser Kommission das Personal vertreten;
+- b) vom Dachverband des Personals öffentlicher Dienste des Kantons Freiburg, und
+- c) von der Vereinigung der höheren Kader und Magistratspersonen des Staates Freiburg Freiburg.
 
-1
+<sup>3</sup> Von den drei vom Staatsrat bezeichneten Personen müssen mindestens zwei Staatsangestellte sein.
 
-Die
-Kommission
-prüft
-die
-verschiedenen
-bestehenden
-Bewertungssysteme; sie trifft eine Vorauswahl und erstellt einen Bericht
-mit ihren Vorschlägen.
-2 Der Bericht wird der Delegation des Staatsrates für Personalfragen
-(nachstehend: Delegation) zugestellt.
-3 Die Delegation prüft den Kommissionsbericht und unterbreitet ihn mit
-ihrer Stellungnahme dem Staatsrat. Dieser genehmigt in der Form eines
-Beschlusses ein allgemeines Bewertungssystem.
-Art. 3a
+<sup>4</sup> Das Amt für Personal und Organisation führt das Sekretariat der Kommission.
 
-Verwaltung
+# 2 Bewertungssystem
 
-Die
-Kommission
-betreut
-das
-angenommene
-System
-zur
-Funktionsbewertung und beantragt dem Staatsrat periodisch Anpassungen
-entsprechend den Entwicklungen in der Arbeitswelt.
-3. Bewertung und Einreihung
-Art. 4
+###### Art. 3 Beschlussverfahren
 
-Auftrag
+<sup>1</sup> Die Kommission prüft die verschiedenen bestehenden Bewertungssysteme; sie trifft eine Vorauswahl und erstellt einen Bericht mit ihren Vorschlägen.
 
-1 Die Kommission wird von der Delegation oder vom Staatsrat beauftragt,
+<sup>2</sup> Der Bericht wird der Delegation des Staatsrates für Personalfragen (nachstehend: Delegation) zugestellt.
 
-die Funktionen zu bewerten und in die in Artikel 4 des Gesetzes vom 26.
-Februar 1987 über die Besoldungen des Staatspersonals festgesetzte
-Gehaltsskala einzureihen.
-2 Der Auftrag wird schriftlich zugestellt und muss ausreichend umschrieben
-sein. Die Kommission kann dem Staatsrat vorschlagen, Vorschriften über
-die Form und den Inhalt des Auftrags zu erlassen.
-3 Die Delegation oder der Staatsrat kann die Kommission über die
-betreffende Direktion beauftragen, die gemeinnützigen Institutionen, deren
+<sup>3</sup> Die Delegation prüft den Kommissionsbericht und unterbreitet ihn mit ihrer Stellungnahme dem Staatsrat. Dieser genehmigt in der Form eines Beschlusses ein allgemeines Bewertungssystem.
 
-2
+###### Art. 3a Verwaltung
 
-122.72.22
+<sup>1</sup> Die Kommission betreut das angenommene System zur Funktionsbewertung und beantragt dem Staatsrat periodisch Anpassungen entsprechend den Entwicklungen in der Arbeitswelt.
 
-Staatspersonal, Bewertung und Einreihung der Funktionen – B
+# 3 Bewertung und Einreihung
 
-Gehaltskosten vom Staat subventioniert werden,
-Funktionsbewertung und -einreihung zu beraten.
-Art. 5
+###### Art. 4 Auftrag
 
-in
+<sup>1</sup> Die Kommission wird von der Delegation oder vom Staatsrat beauftragt, die Funktionen zu bewerten und in die in Artikel 4 des Gesetzes vom 26. Februar 1987 über die Besoldungen des Staatspersonals festgesetzte Gehaltsskala einzureihen.
 
-Fragen
+<sup>2</sup> Der Auftrag wird schriftlich zugestellt und muss ausreichend umschrieben sein. Die Kommission kann dem Staatsrat vorschlagen, Vorschriften über die Form und den Inhalt des Auftrags zu erlassen.
 
-der
+<sup>3</sup> Die Delegation oder der Staatsrat kann die Kommission über die betreffende Direktion beauftragen, die gemeinnützigen Institutionen, deren Gehaltskosten vom Staat subventioniert werden, in Fragen der Funktionsbewertung und -einreihung zu beraten.
 
-Antrag
+###### Art. 5 Antrag
 
-1
+<sup>1</sup> Die Anträge von Mitarbeitern oder Verbänden in Bezug auf die Bewertung und Einreihung der Funktionen sind schriftlich an die betreffenden Direktionen zu richten. Sie sind ausreichend zu begründen.
 
-Die Anträge von Mitarbeitern oder Verbänden in Bezug auf die
-Bewertung und Einreihung der Funktionen sind schriftlich an die
-betreffenden Direktionen zu richten. Sie sind ausreichend zu begründen.
-2 Die betreffende Direktion unterbreitet den Antrag mit ihrer Stellungnahme
-der Delegation und der Kommission. Die Kommission prüft den Antrag
-vorgängig und macht Vorschläge für das weitere Vorgehen. Dabei kann sie
-sich mit den Antragstellerinnen und Antragsteller oder einer Delegation
-von ihnen treffen.
-3 Die Delegation kann den Antrag mit ihrer Stellungnahme entweder in
-Form eines Auftrags an die Kommission weiterleiten oder ihn mit ihrer
-Stellungnahme dem Staatsrat vorlegen. Im letzteren Fall beschliesst der
-Staatsrat, den Antrag in Form eines Auftrags an die Kommission
-weiterzuleiten oder den Antrag abzuweisen.
-Art. 6
+<sup>2</sup> Die betreffende Direktion unterbreitet den Antrag mit ihrer Stellungnahme der Delegation und der Kommission. Die Kommission prüft den Antrag vorgängig und macht Vorschläge für das weitere Vorgehen. Dabei kann sie sich mit den Antragstellerinnen und Antragsteller oder einer Delegation von ihnen treffen.
 
-Bewertung und Kommissionsbericht
+<sup>3</sup> Die Delegation kann den Antrag mit ihrer Stellungnahme entweder in Form eines Auftrags an die Kommission weiterleiten oder ihn mit ihrer Stellungnahme dem Staatsrat vorlegen. Im letzteren Fall beschliesst der Staatsrat, den Antrag in Form eines Auftrags an die Kommission weiterzuleiten oder den Antrag abzuweisen.
 
-1
+###### Art. 6 Bewertung und Kommissionsbericht
 
-Die Kommission bewertet gestützt auf den Auftrag die betreffenden
-Funktionen gemäss dem angenommenen Bewertungssystem.
-2 Sie kann sich an Personen wenden, welche die zu bewertenden
-Funktionen ausüben oder besonders gut kennen, und eine Begleitgruppe mit
-Fachpersonen nach Berufssparten schaffen.
-3 Sie definiert in enger Zusammenarbeit mit der Anstellungsbehörde die
-Auswahl der Funktionsinhabenden, die an der Bewertung teilnehmen. Die
-ausgewählten Personen müssen bei der Bewertung ihrer Funktion
-mitwirken.
-4 Sie sorgt in enger Zusammenarbeit mit den Abteilungen oder
-Dienststellen, in denen eine Bewertung vorgenommen werden soll, für die
-erforderliche interne Information und Ausbildung.
-5 Sie richtet den Bericht an die Delegation. Sind mindestens zwei
-Mitglieder der Kommission anderer Meinung als die Mehrheit, so wird
-diese Meinung als Bericht der Minderheit ebenfalls überwiesen.
-6 Der Bericht enthält das Bewertungsergebnis in nicht gewichteten und
-gewichteten Punkten in den einzelnen Bereichen und schliesst mit einem
-Einreihungsantrag.
+<sup>1</sup> Die Kommission bewertet gestützt auf den Auftrag die betreffenden Funktionen gemäss dem angenommenen Bewertungssystem.
 
-3
+<sup>2</sup> Sie kann sich an Personen wenden, welche die zu bewertenden Funktionen ausüben oder besonders gut kennen, und eine Begleitgruppe mit Fachpersonen nach Berufssparten schaffen.
 
-Staatspersonal, Bewertung und Einreihung der Funktionen – B
+<sup>3</sup> Sie definiert in enger Zusammenarbeit mit der Anstellungsbehörde die Auswahl der Funktionsinhabenden, die an der Bewertung teilnehmen. Die ausgewählten Personen müssen bei der Bewertung ihrer Funktion mitwirken.
 
-Art. 7
+<sup>4</sup> Sie sorgt in enger Zusammenarbeit mit den Abteilungen oder Dienststellen, in denen eine Bewertung vorgenommen werden soll, für die erforderliche interne Information und Ausbildung.
 
-122.72.22
+<sup>5</sup> Sie richtet den Bericht an die Delegation. Sind mindestens zwei Mitglieder der Kommission anderer Meinung als die Mehrheit, so wird diese Meinung als Bericht der Minderheit ebenfalls überwiesen.
 
-Einreihung
+<sup>6</sup> Der Bericht enthält das Bewertungsergebnis in nicht gewichteten und gewichteten Punkten in den einzelnen Bereichen und schliesst mit einem Einreihungsantrag.
 
-1 Der Staatsrat beschliesst gestützt auf den Kommissionsbericht und die
+###### Art. 7 Einreihung
 
-Stellungnahme der Delegation über die Beibehaltung oder die Änderung
-der Einreihung der betreffenden Funktionen oder über ihre erstmalige
-Einreihung. Er ändert gegebenenfalls den Beschluss vom 19. November
-1990 über die Einreihung der Funktionen des Staatspersonals.
-2 Die Kommission macht eine Aufstellung der Bewertungsergebnisse mit
-Angabe der Punkte, die in den einzelnen Bereichen in den betreffenden
-Funktionen erzielt wurden, sowie mit einem Kurzbeschrieb der
-Anforderungen und Belastungen im intellektuellen, psychosozialen und
-physischen Bereich sowie im Bereich der Verantwortung.
-4. Rechtsmittel
-Art. 8
-Antrag auf formellen Entscheid
-1
-Die Mitarbeiter oder gegebenenfalls Berufsverbände (die
-Antragstellenden), die die Einreihung ihrer Funktion beziehungsweise der
-Funktion ihrer Mitglieder anfechten wollen, müssen beim Staatsrat
-beantragen, dass er einen formellen Entscheid darüber fällt, ob der
-Beschluss über die Einreihung der Funktionen auf sie angewendet wird.
-2 Bevor der Staatsrat seinen Entscheid trifft, teilt er den Antrag der
-Kommission mit. Er weist sie an, die Einsichtnahme ins Dossier an ihrem
-Sitz zu organisieren und den Antragstellenden bei Bedarf weitere
-Auskünfte zu erteilen.
-3 Nach Einsichtnahme ins Dossier können die Antragstellenden schriftlich
-innert dreissig Tagen beim Staatsrat ihre Bemerkungen einreichen. In
-derselben Frist können sie auch ihren Antrag zurückziehen.
-4 Wird am Antrag festgehalten, so fällt der Staatsrat einen Entscheid mit
-entsprechender Begründung.
-Art. 9
+<sup>1</sup> Der Staatsrat beschliesst gestützt auf den Kommissionsbericht und die Stellungnahme der Delegation über die Beibehaltung oder die Änderung der Einreihung der betreffenden Funktionen oder über ihre erstmalige Einreihung. Er ändert gegebenenfalls den Beschluss vom 19. November 1990 über die Einreihung der Funktionen des Staatspersonals.
 
-Beschwerde
+<sup>2</sup> Die Kommission macht eine Aufstellung der Bewertungsergebnisse mit Angabe der Punkte, die in den einzelnen Bereichen in den betreffenden Funktionen erzielt wurden, sowie mit einem Kurzbeschrieb der Anforderungen und Belastungen im intellektuellen, psychosozialen und physischen Bereich sowie im Bereich der Verantwortung.
 
-Der im Sinne von Artikel 8 gefällte Entscheid kann gemäss der
-Personalgesetzgebung mit einer Beschwerde an das Kantonsgericht
-angefochten werden.
-Art. 10
-Inkrafttreten und Veröffentlichung
-1 Dieses Reglement tritt am 1. Januar 1992 in Kraft.
-2
-Es ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+# 4 Rechtsmittel
 
-4
+###### Art. 8 Antrag auf formellen Entscheid
+
+<sup>1</sup> Die Mitarbeiter oder gegebenenfalls Berufsverbände (die Antragstellenden), die die Einreihung ihrer Funktion beziehungsweise der Funktion ihrer Mitglieder anfechten wollen, müssen beim Staatsrat beantragen, dass er einen formellen Entscheid darüber fällt, ob der Beschluss über die Einreihung der Funktionen auf sie angewendet wird.
+
+<sup>2</sup> Bevor der Staatsrat seinen Entscheid trifft, teilt er den Antrag der Kommission mit. Er weist sie an, die Einsichtnahme ins Dossier an ihrem Sitz zu organisieren und den Antragstellenden bei Bedarf weitere Auskünfte zu erteilen.
+
+<sup>3</sup> Nach Einsichtnahme ins Dossier können die Antragstellenden schriftlich innert dreissig Tagen beim Staatsrat ihre Bemerkungen einreichen. In derselben Frist können sie auch ihren Antrag zurückziehen.
+
+<sup>4</sup> Wird am Antrag festgehalten, so fällt der Staatsrat einen Entscheid mit entsprechender Begründung.
+
+###### Art. 9 Beschwerde
+
+<sup>1</sup> Der im Sinne von Artikel 8 gefällte Entscheid kann gemäss der Personalgesetzgebung mit einer Beschwerde an das Kantonsgericht angefochten werden.
+
+###### Art. 10 Inkrafttreten und Veröffentlichung
+
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 1992 in Kraft.
+
+<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+BL/AGS 1991 f 302 / d 308
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 11.06.1991 | Erlass | Grunderlass | 01.01.1992 | BL/AGS 1991 f 302 / d 308 |
+| 29.03.1994 | Art. 2 | geändert | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
+| 29.03.1994 | Art. 4 | geändert | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
+| 29.03.1994 | Art. 6 | geändert | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
+| 29.06.1999 | Art. 3a | eingefügt | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| 29.06.1999 | Art. 4 | geändert | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| 29.06.1999 | Art. 5 | geändert | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| 29.06.1999 | Art. 6 | geändert | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| 29.06.1999 | Art. 7 | geändert | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| 29.06.1999 | Abschnitt 4 | geändert | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| 29.06.1999 | Art. 8 | geändert | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| 29.06.1999 | Art. 9 | geändert | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 08.01.2008 | Art. 9 | geändert | 01.01.2008 | 2008_001 |
+| 10.07.2015 | Art. 2 | geändert | 01.06.2015 | 2015_076 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 11.06.1991 | 01.01.1992 | BL/AGS 1991 f 302 / d 308 |
+| Art. 2 | geändert | 29.03.1994 | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
+| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 | geändert | 10.07.2015 | 01.06.2015 | 2015_076 |
+| Art. 3a | eingefügt | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 4 | geändert | 29.03.1994 | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
+| Art. 4 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 5 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 6 | geändert | 29.03.1994 | 29.03.1994 | BL/AGS 1994 f 215 / d 219 |
+| Art. 6 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 7 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Abschnitt 4 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 8 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 9 | geändert | 29.06.1999 | 01.07.1999 | BL/AGS 1999 f 235 / d 238 |
+| Art. 9 | geändert | 08.01.2008 | 01.01.2008 | 2008_001 |
