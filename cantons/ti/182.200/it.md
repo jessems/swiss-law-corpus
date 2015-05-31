@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "182.200"
 title: "Legge sulle aggregazioni e separazioni dei Comuni"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/107684/it"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/107686/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20362"
 format: "pdf"
 ---
@@ -182,15 +182,17 @@ organizzato un ufficio di voto.
 5Per il resto il Consiglio di Stato stabilisce le modalità della votazione consultiva.
 Proroga elezioni generali
 11
-1Se entro la fine del mese di novembre che precede le elezioni generali si è tenuta una
+1Nei Comuni nei quali entro la fine del mese di novembre precedente alle elezioni
 Art. 6a
-votazione consultiva con esito favorevole in tutti i Comuni oppure vi è un decreto di aggregazione
-del Gran Consiglio non ancora definitivo, il Consiglio di Stato può decidere di prescindere dalle
-elezioni generali nei Comuni del comprensorio d’aggregazione.
+generali si è tenuta una votazione consultiva con esito favorevole e in quelli per cui sussiste una
+proposta di aggregazione tramite messaggio governativo oppure un decreto di aggregazione del
+Gran Consiglio ancorché non ancora definitivo, il Consiglio di Stato può decidere di prescindere
+12
+dalle elezioni generali.
 2Le elezioni nel nuovo Comune devono in ogni caso potersi tenere entro un anno dalle elezioni
 generali, riservati i casi in cui è pendente una procedura ricorsuale.
 Proposta del Consiglio di Stato
-12
+13
 1Il Consiglio di Stato sottopone al Gran Consiglio la proposta di aggregazione o di
 Art. 7
 abbandono.
@@ -198,7 +200,7 @@ abbandono.
 votazione consultiva, a condizione che non vi si discosti sostanzialmente.
 Decisione del Gran Consiglio
 a) in generale
-13
+14
 1Tenuto conto dell’interesse generale, degli obiettivi di legge e del Piano cantonale
 Art. 8
 delle aggregazioni, il Gran Consiglio decide sulla proposta di aggregazione con decreto legislativo
@@ -213,8 +215,6 @@ Art. 9
 Con il voto della maggioranza assoluta dei suoi membri, tenuto conto dell’esito della
 votazione consultiva in tutto il comprensorio, il Gran Consiglio può decidere l’aggregazione anche
 quando i preavvisi assembleari non sono favorevoli, in particolare:
-a) quando la pregiudicata struttura finanziaria e le limitate risorse economiche di un Comune
-non gli permettono più di conseguire il pareggio della gestione corrente;
 
 8
 
@@ -226,15 +226,20 @@ Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 201
 11
 Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
 12
-Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
+Cpv. modificato dalla L 24.3.2015; in vigore dal 1.6.2015 - BU 2015, 245.
 13
+Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
+14
 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
 9
 
+a)
 b)
 
 c)
 
+quando la pregiudicata struttura finanziaria e le limitate risorse economiche di un Comune
+non gli permettono più di conseguire il pareggio della gestione corrente;
 se la partecipazione di un Comune alla costituzione di un nuovo Comune è necessaria per
 ragioni geografiche, pianificatorie, territoriali, di sviluppo economico, di funzionalità dei servizi
 e di apporto di risorse umane e finanziarie;
@@ -253,15 +258,15 @@ condizioni:
 a) le frazioni o le parti di territorio che si trovino topograficamente riunite in modo che il nuovo
 Comune costituisca un’entità territoriale coerente;
 b) la costituzione del nuovo Comune soddisfi gli obiettivi di legge e il Piano cantonale delle
-14
+15
 aggregazioni.
-2Sono applicabili per analogia gli art. 4, 4a, 6, 6a, 7, 8. 15
+2Sono applicabili per analogia gli art. 4, 4a, 6, 6a, 7, 8. 16
 Capitolo IV
 Costituzione del nuovo Comune
-16
+17
 
 Elezione dei poteri Comunali
-17
+18
 1Decretata la costituzione del nuovo Comune, il Consiglio di Stato stabilisce la data per
 Art. 11
 la convocazione dell’assemblea per l’elezione dei poteri comunali.
@@ -289,25 +294,24 @@ Le contestazioni circa la definizione dei rapporti patrimoniali nei casi di aggr
 separazione di frazioni o parti di Comuni sono devolute al Tribunale cantonale amministrativo,
 quale istanza unica.
 Rapporti d’impiego
-
-14
+15
 
 Lett. modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
 402.
-15
+16
 Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
 402.
-16
+17
 Nota marginale modificata dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147;
 BU 2013, 402.
-17
+18
 Art. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
 
 1Riservate disposizioni particolari nel decreto di aggregazione, tutti i rapporti di lavoro
 Art. 15
 riguardanti i Comuni aggregati sono automaticamente sciolti per la fine del terzo mese successivo
 all’entrata in carica del Municipio del nuovo Comune; il termine è prorogabile dal Consiglio di Stato
-18
+19
 per giustificati motivi.
 2Il Municipio prende le disposizioni transitorie necessarie.
 3È riservata la corresponsione dell’indennità prevista dalla Legge concernente l’organico dei
@@ -315,7 +319,7 @@ segretari.
 4È riservata la corresponsione di un’indennità per soppressione di funzione agli altri dipendenti
 non riassunti se prevista dai regolamenti organici precedenti.
 5Gli anni di servizio in un Comune aggregato sono cumulati a quelli prestati nel nuovo Comune ai
-19
+20
 fini dei diritti dei dipendenti.
 
 Regolamenti comunali
@@ -339,7 +343,7 @@ termine è prorogabile dal Consiglio di Stato per giustificati motivi.
 2Gli eletti negli organi consortili e negli altri enti pubblici o privati rimangono in carica fino alle
 elezioni generali successive alle aggregazioni e separazioni.
 3Sono inoltre riservate disposizioni particolari del decreto di aggregazione e del Consiglio di
-20
+21
 Stato.
 Capitolo V
 Aiuti finanziari
@@ -362,16 +366,16 @@ delle percentuali di sussidio e di partecipazione degli art. 11 e 12 Legge sulla
 finanziaria intercomunale,
 –
 del calcolo individuale per quanto riguarda la determinazione del contributo di livellamento
-21
+22
 degli art. 4 e 5 Legge sulla perequazione finanziaria intercomunale.
 
-18
+19
 
 Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
 402.
-19
-Cpv. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
 20
+Cpv. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
+21
 Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
 402.
 
@@ -394,12 +398,12 @@ la maggiorazione o la riduzione delle percentuali di sussidio o di partecipazion
 art. 11 e 12 Legge sulla perequazione finanziaria intercomunale per il periodo massimo di un
 quadriennio.
 2Il decreto di aggregazione stabilisce l’entità e le modalità dell’aiuto.
-3...22
+3...23
 4Sono inoltre riservati i disposti della Legge sulla perequazione finanziaria intercomunale.
 Finanziamento degli aiuti
 1Gli aiuti alle aggregazioni previsti all’art. 19 cpv. 1 lett. a e c sono di regola finanziati
 Art. 21
-23
+24
 mediante crediti quadro, da stanziare dal Gran Consiglio con decreto legislativo.
 2La ripartizione del credito sui singoli progetti viene stabilita dal Gran Consiglio nei decreti di
 aggregazione.
@@ -412,10 +416,10 @@ Art. 22
 entrata in vigore, e per le quali il Gran Consiglio non abbia ancora votato il decreto di
 aggregazione al momento della sua entrata in vigore.
 2L’art. 6 cpv. 1 non si applica ai progetti di aggregazione le cui istanze in base all’art. 4 sono già
-24
+25
 state accolte dal Consiglio di Stato al momento della sua entrata in vigore.
 Piano cantonale delle aggregazioni
-25
+26
 Art. 22a 1Il Piano cantonale delle aggregazioni è sottoposto al Gran Consiglio entro un anno
 dall’entrata in vigore degli art. 2a e 2b.
 2La procedura di elaborazione del Piano fino alla sua adozione in Gran Consiglio, non blocca
@@ -423,23 +427,23 @@ l’avvio e la continuazione delle procedure ai sensi dell’art. 4 e segg.
 Entrata in vigore
 Art. 23
 Decorsi i termini per l’esercizio del diritto di referendum, la presente legge è pubblicata
-26
+27
 nel Bollettino ufficiale delle leggi e degli atti esecutivi ed entra immediatamente in vigore.
 
 Pubblicata nel BU 2004, 55.
 
-21
+22
 
 Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
 402.
-22
-Cpv. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
 23
+Cpv. abrogato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
+24
 Cpv. modificato dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013,
 402.
-24
-Cpv. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
 25
-Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
+Cpv. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
 26
+Art. introdotto dalla L 17.3.2011; in vigore dal 1.1.2012 - BU 2011, 503; BU 2012, 147; BU 2013, 402.
+27
 Entrata in vigore: 13 febbraio 2004 - BU 2004, 55.
