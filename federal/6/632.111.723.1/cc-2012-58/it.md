@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordinanza del DFF del 9 gennaio 2012 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20150501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20150501-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 9 gennaio 2012 (Stato 1° maggio 2015)
+del 9 gennaio 2012 (Stato 1° giugno 2015)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 6 capoversi 2–4 e 7 capoverso 1 dell’ordinanza del
@@ -147,24 +147,24 @@ Fattore di
 riduzione
 in %
 
-181.20
-334.45
-686.00
+199.50
+327.90
+703.45
 
 20
 20
 20
 
-Differenza
-di prezzo dopo
+Differenza di
+prezzo dopo
 la riduzione
 
-144.95
-267.55
-548.80
+159.60
+262.30
+562.75
 
-Differenza
-di prezzo massima
+Differenza di
+prezzo massima
 secondo il Prot.
 n. 26
 
@@ -178,7 +178,7 @@ Svizzera e l’UE
 
 79.30
 255.55
-548.80
+562.75
 
  
 
@@ -191,6 +191,7 @@ abbreviata
 MMP
 VMP
 BUT
+
 4
 5
 6
@@ -198,36 +199,33 @@ BUT
 2
 
 Differenza di prezzo
-tra la Svizzera e
-gli altri Paesi
-(fr./100 kg)
-
 Fattore di
+tra la Svizzera e gli
 riduzione
-in %
+altri Paesi (fr./100 kg) in %
 
-Differenza
-di prezzo dopo
-la riduzione
+Differenza di
+prezzo dopo la
+riduzione
 
-Differenza di prezzo determinante
-tra la Svizzera e gli altri Paesi
+Differenza di prezzo determinante tra
+la Svizzera e gli altri Paesi
 
-177.35
-329.65
-697.75
+198.90
+340.55
+710.40
+
+159.10
+272.45
+568.30
+
+159.10
+272.45
+568.30
 
 20
 20
 20
-
-141.90
-263.70
-558.20
-
-141.90
-263.70
-558.20
 
 
 
@@ -236,7 +234,7 @@ tra la Svizzera e gli altri Paesi
 
 
 Nuovo testo giusta il n. I dell’O del DFF del 2 giu. 2014 (RU 2014 1395). Aggiornato
-dal n. I dell’O del DFF del 5 mag. 2015, in vigore dal 1° mag. 2015 (RU 2015 1303).
+dal n. I dell’O del DFF del 16 giu. 2015, in vigore dal 1° giu. 2015 (RU 2015 2061).
 RS 632.10, allegato
 Prot. n. 2 del 22 lug. 1972 riguardante taluni prodotti agricoli trasformati
 (RS 0.632.401.2).
@@ -307,11 +305,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-621.40
+606.50
 
 =
 
-408.60
+459.00
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 4.1 Esportazioni verso gli Stati membri dell’UE
@@ -339,11 +337,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-665.20
+682.50
 
 =
 
-330.40
+312.40
 
 3
 
@@ -376,11 +374,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-676.40
+688.50
 
 =
 
-351.30
+373.80
 
 5. In deroga ai numeri 3–4 di cui sopra, per le seguenti materie prime del latte fanno
 stato le riduzioni delle aliquote qui appresso, sempreché il prodotto agricolo trasformato abbia un tenore, in peso, di acqua eccedente il 60 per cento:
@@ -403,16 +401,16 @@ crema fresca
 
 Le aliquote in deroga ai numeri 3–4 sono ridotte
 come segue:
-Per le esportazioni verso
-gli Stati membri dell’UE
+Per le esportazioni verso gli
+Stati membri dell’UE
 
 Per le esportazioni
 verso altri Paesi
 
-39 %
+41 %
 15 %
 
-35 %
+40 %
 15 %
 
 Aliquote dei contributi all’esportazione dei prodotti agricoli di base.
@@ -422,20 +420,20 @@ B
 
 632.111.723.1
 
-Aliquote dei contributi all’esportazione delle materie
-prime diverse da quelle del latte
+Aliquote dei contributi all’esportazione delle materie prime
+diverse da quelle del latte
 
 Le aliquote dei contributi all’esportazione dei seguenti prodotti agricoli di base
 ammontano a:
 Voce della tariffa doganale8
 
-1101.0043
+1101. 0043
 0048
-1102.9044
-1103.1199
+1102. 9044
+1103. 1199
 ex
 1919
-ex 1104.1919
+ex 1104. 1919
 2913
 ex
 2918
@@ -450,30 +448,30 @@ c
 8
 
 Aliquota (fr./100 kg)
+Per le esportazioni verso gli
+Stati membri dell’UE
+
 Per le esportazioni verso
-gli Stati membri dell’UE
+altri Paesi
 
-Per le esportazioni
-verso altri Paesi
-
-44.10a
-44.10a
-44.10a
-44.10a
-44.10a
-44.10a
-44.10a
-44.10a
+44.70a
+44.70a
+44.70a
+44.70a
+44.70a
+44.70a
+44.70a
+44.70a
 23.05c
 
-41.00b
-41.00b
-41.00b
-41.00b
-41.00b
-41.00b
-41.00b
-41.00b
+41.30b
+41.30b
+41.30b
+41.30b
+41.30b
+41.30b
+41.30b
+41.30b
 23.05c
 
 L’aliquota dei contributi all’esportazione è calcolata in base alla
