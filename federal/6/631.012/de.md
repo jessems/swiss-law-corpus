@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2015-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150501-de-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Mai 2015)
+vom 4. April 2007 (Stand am 1. Juni 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -60,8 +60,6 @@ zu einem bestimmten Zweck zu verwenden, ohne Einschränkung hinsichtlich der Men
 d.
 
 zollbegünstigte Person: Person, die:
-1. für zollbegünstigte Waren eine Verwendungsverpflichtung hinterlegt
-hat, die von der Oberzolldirektion (OZD) genehmigt ist, oder
 
 AS 2007 1633
 1
@@ -74,10 +72,13 @@ SR 632.10
 1
 
 631.012
+1.
 2.
 
 Zollordnung im Allgemeinen
 
+für zollbegünstigte Waren eine Verwendungsverpflichtung hinterlegt
+hat, die von der Oberzolldirektion (OZD) genehmigt ist, oder
 eine mit einem Verwendungsvorbehalt versehene, unveränderte zollbegünstigte Ware im Zollgebiet übernimmt.
 
 2. Kapitel:
@@ -141,10 +142,6 @@ g.
 
 prozentualer Anteil der Verpackung an der ins Zollgebiet verbrachten Ware;
 
-h.
-
-Verkaufspreis der Fertigprodukte je 100 kg Eigenmasse;
-
 Fassung gemäss Anhang 7 Ziff. 2 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
 Kraft seit 1. Jan. 2012 (AS 2011 5325).
 SR 916.01
@@ -154,6 +151,10 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 ang
 Zollerleichterungsverordnung
 
 631.012
+
+h.
+
+Verkaufspreis der Fertigprodukte je 100 kg Eigenmasse;
 
 i.
 
@@ -713,8 +714,8 @@ vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 2071), vom 28. Juli 2014 (AS 2014 2397), vom 21. Aug. 2014 (AS 2014 2637), vom 29.
 Sept. 2014 (AS 2014 3125), vom 24. Okt. 2014 (AS 2014 3681), vom 19. Dez. 2014 (AS
 2015 21), der V des EFD vom 19. Jan. 2015 (AS 2015 309), der V des OZD vom 22. Jan.
-2015 (AS 2015 363), vom 27. März 2015 (AS 2015 995) und vom 23. April 2015, in
-Kraft seit 1. Mai 2015 (AS 2015 1247).
+2015 (AS 2015 363), vom 27. März 2015 (AS 2015 995), vom 23. April 2015 (AS 2015
+1247) und vom 26. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1641).
 
 631.012
 
@@ -1297,10 +1298,10 @@ brutto
 1.50
 frei
 1.50
-5.50
-5.50
-6.50
-5.50
+7.50
+7.50
+7.50
+7.50
 20.—
 20.—
 20.—
@@ -1484,7 +1485,7 @@ brutto
 10.—
 
 10.—
-8.80
+10.60
 —.60
 
 10.—
@@ -1518,7 +1519,7 @@ Futtermittelanfall
 40.—
 ––.35
 10.—
-11.40
+14.40
 10. —
 
 17
