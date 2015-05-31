@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.2"
 title: "Gesetz über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/855.2-075.html"
+version: "2015-06-01"
+source: "https://zh.odat.ch/cc/855.2-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23495"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -165,6 +165,28 @@ Die Einrichtungen orientieren die Direktion frühzeitig über wesentliche Änder
 
 <sup>2</sup> Die Kommission setzt sich aus Vertretungen des Kantons, der Gemeinden, der Behindertenorganisationen und der Einrichtungen zusammen.
 
+###### § 18a[^7] Klientendokumentation und Warteliste
+
+<sup>1</sup> Die Einrichtungen führen für jede von ihnen betreute Person eine Klientendokumentation. Diese enthält insbesondere Angaben über die Art der Behinderung, den Rentenanspruch, die Einstufung der Hilflosigkeit sowie den individuellen Betreuungsbedarf.
+
+<sup>2</sup> Die Einrichtungen führen für angemeldete Personen eine Warteliste. Diese enthält insbesondere Angaben über die Art der Behinderung und den Rentenanspruch.
+
+<sup>3</sup> Klientendokumentation und Warteliste enthalten die Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung[^8] (Versichertennummer) der betreuten und angemeldeten Personen.
+
+###### § 18b[^7] Datenerhebung und -bearbeitung durch die Direktion
+
+<sup>1</sup> Die Direktion erhebt bei den Einrichtungen Daten, einschliesslich Personendaten und besondere Personendaten, und bearbeitet diese insbesondere um
+
+- a. den individuellen Betreuungsbedarf zu beurteilen,
+- b. die Leistungsabgeltung zu berechnen und zu überprüfen,
+- c. das Angebot der Einrichtungen zu planen und zu steuern.
+
+<sup>2</sup> Sie legt fest, welche Daten ihr zu melden sind, und regelt das Verfahren.
+
+<sup>3</sup> Sie kann bei Erhebung und Bearbeitung gemäss Abs. 1 die Versichertennummer verwenden.
+
+<sup>4</sup> Sobald es der Zweck der Bearbeitung erlaubt, werden die Personendaten und die besonderen Personendaten anonymisiert oder gelöscht.
+
 # D. Weitere Bestimmungen
 
 ###### § 19 Subventionen an Organisationen
@@ -189,7 +211,7 @@ Der Regierungsrat erlässt auf Antrag der Direktion ein Konzept zur Förderung d
 
 ###### § 22a[^4] Grundsatz
 
-Personen in bescheidenen wirtschaftlichen Verhältnissen, die wegen ihrer Behinderung das Angebot des öffentlichen Verkehrs gemäss dem Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^7] nicht oder nur eingeschränkt nutzen können (mobilitätsbehinderte Personen), haben Anspruch auf ergänzende individuelle Transportdienstleistungen.
+Personen in bescheidenen wirtschaftlichen Verhältnissen, die wegen ihrer Behinderung das Angebot des öffentlichen Verkehrs gemäss dem Gesetz über den öffentlichen Personenverkehr vom 6. März 1988[^9] nicht oder nur eingeschränkt nutzen können (mobilitätsbehinderte Personen), haben Anspruch auf ergänzende individuelle Transportdienstleistungen.
 
 ###### § 22b[^4] Umsetzung
 
@@ -219,8 +241,8 @@ Der Regierungsrat regelt
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Gesetz über die Beitragsleistungen des Staates für Altersheime sowie Heime, Eingliederungsstätten und Werkstätten für Invalide vom 4. März 1973[^8]: . . .[^9]
-- b. Sozialhilfegesetz vom 14. Juni 1981[^10]: . . .[^9]
+- a. Gesetz über die Beitragsleistungen des Staates für Altersheime sowie Heime, Eingliederungsstätten und Werkstätten für Invalide vom 4. März 1973[^10]: . . .[^11]
+- b. Sozialhilfegesetz vom 14. Juni 1981[^12]: . . .[^11]
 
 ###### § 24 Übergangsbestimmung
 
@@ -236,7 +258,9 @@ Die nachstehenden Gesetze werden wie folgt geändert:
 [^4]: Eingefügt durch G vom 1. November 2010 (OS 66, 867; ABl 2009, 1955). In Kraft seit 1. Januar 2012.
 [^5]: SR 831.26.
 [^6]: SR 830.1.
-[^7]: LS 740.1.
-[^8]: LS 855.1.
-[^9]: Text siehe OS 62, 584.
-[^10]: LS 851.1.
+[^7]: Eingefügt durch G vom 24. November 2014 (OS 70, 115; ABl 2013-07-12). In Kraft seit 1. Juni 2015.
+[^8]: SR 831.10.
+[^9]: LS 740.1.
+[^10]: LS 855.1.
+[^11]: Text siehe OS 62, 584.
+[^12]: LS 851.1.
