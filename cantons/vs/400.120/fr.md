@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.120"
 title: "Reglement über die Übernahme der Fahrkosten im öffentlichen Verkehr der Lernenden und Schüler der Sekundarstufe II"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/99971/fr"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/99975/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19527"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ canton et les communes du 15 septembre 2011;
 sur la proposition du Département des transports, de l’équipement et de
 l’environnement et du Département de l’éducation, de la culture et du sport,
 arrête: 1
-Art.1
+Art. 1
 But
 Le présent règlement a pour but de soutenir la formation des apprentis et des
 étudiants du deuxième degré général (ci-après également « les ayants droit »)
@@ -97,7 +97,7 @@ Art. 3
 Conditions
 Pour bénéficier de la prise en charge prévue dans le présent règlement, les
 ayants droit doivent remplir les conditions cumulatives suivantes:
-a) être domiciliés dans le canton du Valais;
+a) être domiciliés dans le canton du Valais depuis une année civile complète;3
 b) fréquenter un établissement scolaire public ou privé du secondaire du
 deuxième degré général ou professionnel;
 c) habiter à plus de 2,5 km de l’établissement fréquenté;
@@ -193,6 +193,10 @@ l'achat de cartes multicourses.
 Le rail-check doit être utilisé pour acheter un abonnement répondant le
 mieux aux besoins de mobilité de l’ayant droit. Les surcoûts éventuels
 découlant du type d’abonnement choisi sont à la charge des parents.
+2bis
+Le rail-check permet d'acquérir un abonnement général annuel, un
+abonnement de parcours annuel ou des cartes multi-courses, avec demi-tarif
+obligatoire à charge des parents.3
 3
 La validité du rail-check est limitée dans le temps.
 4
@@ -237,19 +241,21 @@ En cas de contestation relative au domicile des ayants droit, les communes
 sont tenues de régler la totalité des factures aux entreprises de transport dans
 les délais requis. Les contestations liées au domicile des ayants droit doivent
 être réglées ensuite entre les communes concernées.1
+2ter
+En cas de litige, le domicile fiscal des parents fait foi.3
 3
 Les communes reçoivent les éventuelles demandes de remboursement de la
 part des ayants droit qui auraient acquis préalablement un titre de transport
 avant la réception du rail-check. Elles effectuent le remboursement sur la base
-des justificatifs requis et transmettent ensuite les demandes de versement de la
+
+400.120
+-5des justificatifs requis et transmettent ensuite les demandes de versement de la
 participation cantonale au Département en charge de la formation.1
 4
 Pour les apprentis et les étudiants arrivant dans le canton en cours d'année,
 les dispositions de l'article 4 sont applicables, la date de référence étant celle
 de l'annonce d'arrivée dans la commune. La commune de domicile est tenue
-
-400.120
--5de payer les factures dans les délais impartis et de transmettre ensuite les
+de payer les factures dans les délais impartis et de transmettre ensuite les
 demandes de versement de la participation cantonale au Département en
 charge de la formation.1
 Art. 10
@@ -304,6 +310,8 @@ Nouveau titre selon modification du
 19.06.2013
 2
 Modification du 28 mai 2014
+3
+Modification du 27 mai 2015
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -321,5 +329,7 @@ BO No 26/2013
 01.06.2013
 
 BO No 23/2014
+BO No 23/2015
 
-01.06.14
+01.06.2014
+01.06.2015
