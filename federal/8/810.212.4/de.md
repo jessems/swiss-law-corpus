@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Verordnung vom 16. März 2007 über die Zuteilung von Organen zur Transplantation (Organzuteilungsverordnung)"
 lang: "de"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20081015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20081015-de-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20150601-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Transplantation
 810.212.4
 
 (Organzuteilungsverordnung)
-vom 16. März 2007 (Stand am 15. Oktober 2008)
+vom 16. März 2007 (Stand am 1. Juni 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 2, 18 Absatz 3, 19 Absatz 4, 21 Absätze 1 und 4,
@@ -62,8 +62,7 @@ Im Sinne dieser Verordnung gelten als:
 a.
 
 Gewebemerkmale: genetisch festgelegte Strukturen an der Oberfläche von
-Körperzellen, anhand deren das Immunsystem zwischen fremd und körpereigen unterscheiden kann und die nach einer Transplantation bei der
-Empfängerin oder beim Empfänger eine Immunreaktion und damit eine
+Körperzellen, anhand deren das Immunsystem zwischen fremd und körpereigen unterscheiden kann und die nach einer Transplantation bei der Empfängerin oder beim Empfänger eine Immunreaktion und damit eine
 Abstossung der transplantierten Organe, Gewebe oder Zellen auslösen können;
 
 b.
@@ -280,18 +279,7 @@ oder eine Mehrfachtransplantation abweichend regeln. Es kann dabei namentlich
 festlegen, dass Patientinnen und Patienten, die nur die Niere benötigen, bevorzugt
 werden, wenn sie wegen einer Immunisierung mit sehr langen Wartezeiten rechnen
 müssen.
-
-5
-
-4
-
-SR 810.211
-
-Organzuteilungsverordnung
-
 Art. 12
-
-810.212.4
 
 Zuteilung bei gleicher Priorität
 
@@ -302,10 +290,18 @@ Transplantation oder eine Mehrfachtransplantation indiziert ist, zu bevorzugen.
 
 dabei:
 a.
+5
+
+4
 
 die medizinische Dringlichkeit;
+SR 810.211
+
+Organzuteilungsverordnung
 
 b.
+
+810.212.4
 
 den Umstand, dass bestimmte Patientinnen und Patienten wegen ihrer Blutgruppe lange auf ein Organ warten müssen;
 
@@ -356,6 +352,15 @@ den grössten medizinischen Nutzen erwarten lässt.
 
 EDI bestimmt den notwendigen Grad an Übereinstimmung von Körpergewicht und Alter.
 
+3. Abschnitt: Zuteilung von Lungen
+Art. 16
+
+Medizinische Dringlichkeit
+
+1 Lungen sind in erster Priorität Patientinnen und Patienten zuzuteilen, deren Leben
+
+ohne Transplantation unmittelbar bedroht ist.
+
 6
 
 Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
@@ -367,14 +372,6 @@ Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
 
 Medizin und Menschenwürde
 
-3. Abschnitt: Zuteilung von Lungen
-Art. 16
-
-Medizinische Dringlichkeit
-
-1 Lungen sind in erster Priorität Patientinnen und Patienten zuzuteilen, deren Leben
-
-ohne Transplantation unmittelbar bedroht ist.
 2 Das EDI regelt die Voraussetzungen für das Vorliegen einer medizinischen Dring-
 
 lichkeit sowie deren Dauer.
@@ -403,16 +400,44 @@ erster Stelle Patientinnen und Patienten unter 18 Jahren zuzuteilen.
 3 Das EDI regelt die Voraussetzungen für das Vorliegen einer medizinischen Dring-
 
 lichkeit sowie deren Dauer.
-Art. 19
+Art. 197
 
 Zuteilung nach Punktesystem
 
-1 Lebern sind in zweiter Priorität Patientinnen und Patienten zuzuteilen, die sie
+1 Lebern sind in zweiter Priorität Patientinnen und Patienten zuzuteilen, deren Leben
 
-innerhalb der nächsten drei Monate am dringlichsten benötigen.
-2 Das EDI legt für die Ermittlung der Dringlichkeit Kriterien fest; es kann diese mit
+ohne Transplantation nicht unmittelbar bedroht ist.
+2 Das EDI regelt die Prioritäten der Zuteilung. Es berücksichtigt dabei:
 
-Punkten gewichten.
+a.
+
+den Grad der Dringlichkeit einer Transplantation innerhalb der nächsten drei
+Monate;
+
+b.
+
+die Möglichkeit einer Leberteiltransplantation insbesondere für junge Patientinnen und Patienten;
+
+c.
+
+den Umstand, dass bestimmte Patientinnen und Patienten wegen ihrer Blutgruppe mit sehr langen Wartezeiten rechnen müssen;
+
+d.
+
+den Grad der Übereinstimmung des Alters der spendenden und der empfangenden Person.
+
+3 Es kann die Kriterien nach Absatz 2 präzisieren und mit Punkten gewichten.
+
+7
+
+6
+
+Fassung gemäss Ziff. I der V vom 29. April 2015, in Kraft seit 1. Juni 2015
+(AS 2015 1253).
+
+Organzuteilungsverordnung
+
+810.212.4
 
 5. Abschnitt: Zuteilung von Nieren
 Art. 20
@@ -425,14 +450,7 @@ ohne Transplantation unmittelbar bedroht ist.
 2 Das EDI regelt die Voraussetzungen für das Vorliegen einer medizinischen Dring-
 
 lichkeit.
-
-6
-
-Organzuteilungsverordnung
-
-Art. 217
-
-810.212.4
+Art. 218
 
 Zuteilung bei fehlender medizinischer Dringlichkeit
 
@@ -462,7 +480,7 @@ die Wartezeit.
 
 2 Es kann die Kriterien nach Absatz 1 mit Punkten gewichten.
 
-Art. 22 und 238
+Art. 22 und 239
 
 6. Abschnitt: Zuteilung von Bauchspeicheldrüsen und Inseln
 Art. 24
@@ -477,6 +495,20 @@ Alters oder des Körpergewichts der Spenderin oder des Spenders deutlich vermind
 
 die Inseln transplantiert werden sollen.
 
+8
+9
+
+Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
+(AS 2008 4467).
+Aufgehoben durch Ziff. I der V vom 10. Sept. 2008, mit Wirkung seit 15. Okt. 2008
+(AS 2008 4467).
+
+7
+
+810.212.4
+
+Medizin und Menschenwürde
+
 7. Abschnitt: Zuteilung von Dünndärmen
 Art. 25
 
@@ -488,21 +520,7 @@ Leben ohne Transplantation unmittelbar bedroht ist.
 2 Das EDI regelt die Voraussetzungen für das Vorliegen einer medizinischen Dring-
 
 lichkeit.
-
-7
-8
-
-Fassung gemäss Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
-(AS 2008 4467).
-Aufgehoben durch Ziff. I der V vom 10. Sept. 2008, mit Wirkung seit 15. Okt. 2008
-(AS 2008 4467).
-
-7
-
-810.212.4
 Art. 26
-
-Medizin und Menschenwürde
 
 Übereinstimmung des Alters
 
@@ -558,7 +576,14 @@ ein Organ zu spenden.
 Transplantationszentren müssen der Nationalen Zuteilungsstelle zusammen
 mit den Daten nach Absatz 3 jede Person melden, die sich bereit erklärt hat, einer ihr
 unbekannten Person zu Lebzeiten ein Organ zu spenden, und bei der die Voraussetzungen für die Organentnahme erfüllt sind.
+
+8
+
+Organzuteilungsverordnung
+
 Art. 28
+
+810.212.4
 
 Ermittlung der Empfängerin oder des Empfängers
 
@@ -570,13 +595,6 @@ Empfängerinnen und Empfänger und stellt unter diesen eine Rangfolge her.
 2 Sie teilt mehrere der ermittelten Patientinnen und Patienten, deren Rangfolge sowie
 
 die Daten der Spenderin oder des Spenders allen Transplantationszentren mit entsprechendem Transplantationsprogramm mit.
-
-8
-
-Organzuteilungsverordnung
-
-810.212.4
-
 3 Die
 
 Transplantationszentren melden der Nationalen Zuteilungsstelle innerhalb
@@ -635,7 +653,12 @@ a.
 das Organ der ermittelten Person nicht mit vernünftigen Erfolgsaussichten
 transplantiert werden kann; oder
 
+9
+
+810.212.4
 b.
+
+Medizin und Menschenwürde
 
 die Transplantation nicht durchgeführt werden konnte oder erfolglos geblieben ist.
 
@@ -643,13 +666,7 @@ die Transplantation nicht durchgeführt werden konnte oder erfolglos geblieben i
 
 Zuteilungsstelle es der Patientin oder dem Patienten mit der höchsten Priorität zu.
 Bei zeitlicher Dringlichkeit kann sie auf eine Konsultation der Transplantationszentren verzichten.
-
-9
-
-810.212.4
 Art. 32
-
-Medizin und Menschenwürde
 
 Zentrumsbedingte Gründe gegen eine Transplantation
 
@@ -698,23 +715,23 @@ Art. 35
 
 Organangebote an das Ausland
 
-Die Nationale Zuteilungsstelle bietet ein Organ, für das in der Schweiz keine
-Empfängerin oder kein Empfänger ermittelt werden kann, zusammen mit den erforderlichen anonymisierten Daten der Spenderin oder des Spenders nach Artikel 27
-Absatz 3 ausländischen Zuteilungsorganisationen an.
+Die Nationale Zuteilungsstelle bietet ein Organ, für das in der Schweiz keine Empfängerin oder kein Empfänger ermittelt werden kann, zusammen mit den erforderlichen anonymisierten Daten der Spenderin oder des Spenders nach Artikel 27 Absatz
+3 ausländischen Zuteilungsorganisationen an.
+
+10
+
+Organzuteilungsverordnung
+
 Art. 36
+
+810.212.4
 
 Organangebote aus dem Ausland
 
 Die Nationale Zuteilungsstelle darf ein Organangebot aus dem Ausland nur annehmen, wenn:
 a.
 
-10
-
 Qualität und Sicherheit des Organs sowie die Rückverfolgbarkeit gewährleistet sind;
-
-Organzuteilungsverordnung
-
-810.212.4
 
 b.
 
@@ -758,13 +775,12 @@ Art. 39
 Datenschutz
 
 Für das Bearbeiten von Personendaten und die Datensicherheit gelten die Artikel 48
-und 49 der Transplantationsverordnung vom 16. März 20079.
+und 49 der Transplantationsverordnung vom 16. März 200710.
 
 6. Kapitel: Inkrafttreten
 Art. 40
 Diese Verordnung tritt am 1. Juli 2007 in Kraft.
-
-9
+10
 
 SR 810.211
 
