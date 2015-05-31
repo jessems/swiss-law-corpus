@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.1"
 title: "Gerichtsgesetz"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/71250/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/71255/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14101"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 941.1
 
 Gerichtsgesetz
-vom 2. April 1987 (Stand 25. Januar 2011)
+vom 2. April 1987 (Stand 1. Juni 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 11. März 19861 und vom Bericht
@@ -83,6 +83,24 @@ St.Gallen, Rorschach, Rheintal, See-Gaster, Toggenburg und Wil bilden je einen
 Gerichtskreis. Werdenberg und Sarganserland bilden zusammen einen Gerichtskreis.
 2
 
+Art. 3bis*
+
+Richterinnen und Richter
+
+Hauptamtliche Richterinnen oder Richter üben ihre Tätigkeit mit einem Beschäftigungsgrad von wenigstens 75 Prozent aus. Vorbehalten bleibt Art. 31bis dieses Erlasses.
+1
+
+Teilamtliche Richterinnen oder Richter üben ihre Tätigkeit mit einem Beschäftigungsgrad von wenigstens 40 Prozent aus.
+2
+
+Nebenamtliche Richterinnen oder Richter üben ihre Tätigkeit ohne feste Anstellung aus.
+3
+
+Ersatzrichterinnen oder Ersatzrichter und Fachrichterinnen oder Fachrichter
+üben ihre Tätigkeit ohne feste Anstellung aus. Vorbehalten bleibt Art. 41bis dieses
+Erlasses.
+4
+
 B. Organisation
 I. Gerichte*
 
@@ -92,14 +110,23 @@ I. Gerichte*
 Art. 4*
 1
 
-(2.)
+6
+7
 
-(2.1.1.)
+2
+
+(2.)
 
 Kreiseinteilung
 
 Das Kreisgericht teilt den Gerichtskreis in Vermittlungskreise ein.
 
+sGS 142.1.
+Art. 37 Abs. 2 KV, sGS 111.1.
+
+(2.1.1.)
+
+941.1
 Art. 4bis*
 
 Vermittlerin oder Vermittler
@@ -123,15 +150,6 @@ b) Einzelrichterin oder Einzelrichter;
 c) Familienrichterin oder Familienrichter.
 1
 
-6
-7
-
-2
-
-sGS 142.1.
-Art. 37 Abs. 2 KV, sGS 111.1.
-
-941.1
 2
 
 Sie oder er ist hauptamtlich tätig.
@@ -141,8 +159,8 @@ Art. 6*
 Kreisgericht
 
 Dem Kreisgericht gehören als Mitglieder in der erforderlichen Zahl an:
-a) hauptamtliche und fest angestellte nebenamtliche Richterinnen oder Richter;
-b) nebenamtliche Richterinnen oder Richter ohne feste Anstellung.
+a)* hauptamtliche und teilamtliche Richterinnen oder Richter;
+b)* nebenamtliche Richterinnen oder Richter.
 1
 
 Das Kreisgericht ist in Abteilungen gegliedert. Es spricht Recht in der Besetzung
@@ -158,13 +176,16 @@ Art. 7*
 
 Einzel- und Familienrichterinnen oder -richter
 
-Als Einzelrichterinnen oder Einzelrichter und als Familienrichterinnen oder Familienrichter amten hauptamtliche und fest angestellte nebenamtliche Richterinnen oder Richter.
+Als Einzelrichterinnen oder Einzelrichter und als Familienrichterinnen oder Familienrichter amten hauptamtliche und teilamtliche Richterinnen oder Richter.*
 1
 
 Art. 8*
 
 …
 
+3
+
+941.1
 Art. 9*
 
 Schlichtungsstelle
@@ -194,9 +215,6 @@ oder dem Präsidenten wirken eine Arbeitgebende oder ein Arbeitgebender und
 eine Arbeitnehmende oder ein Arbeitnehmender mit.
 2
 
-3
-
-941.1
 Art. 10bis*
 
 c) für Klagen nach dem Gleichstellungsgesetz
@@ -225,6 +243,13 @@ Dem Kantonsgericht gehören als Mitglieder hauptamtliche Richterinnen oder
 Richter in der erforderlichen Zahl an.
 1
 
+8
+
+4
+
+SR 151.1.
+
+941.1
 Die hauptamtlichen Mitglieder des Kreisgerichtes sind Ersatzrichterinnen oder
 Ersatzrichter. Weitere Ersatzrichterinnen oder Ersatzrichter werden nach Bedarf
 bestellt.
@@ -251,15 +276,8 @@ oder Kantonsrichtern und drei Handelsrichterinnen oder Handelsrichtern. Vorbehal
 
 Art. 14*
 
-8
-
-4
-
-SR 151.1.
-
 …
 
-941.1
 Art. 15*
 
 Anklagekammer
@@ -280,7 +298,9 @@ Art. 16*
 
 Verwaltungsrekurskommission
 
-Der Verwaltungsrekurskommission gehören als Mitglieder haupt- und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl an. Für die Beurtei lung besonderer Streitigkeiten werden ihr Fachrichterinnen oder Fachrichter beigegeben.
+Der Verwaltungsrekurskommission gehören als Mitglieder hauptamtliche, teilamtliche und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl
+an. Für die Beurteilung besonderer Streitigkeiten werden ihr Fachrichterinnen
+oder Fachrichter beigegeben.*
 1
 
 Die Verwaltungsrekurskommission ist in Abteilungen und Kammern gegliedert.
@@ -290,12 +310,17 @@ Sie spricht Recht in Dreierbesetzung.
 Die Mitglieder des Versicherungsgerichtes sind Ersatzrichterinnen oder Ersatzrichter.
 3
 
+5
+
+941.1
 Art. 17*
 
 Versicherungsgericht
 
-Dem Versicherungsgericht gehören als Mitglieder haupt- und nebenamtliche
-Richterinnen oder Richter in der erforderlichen Zahl an. Für die Tätigkeit als gesetzliches Schiedsgericht werden ihm Fachrichterinnen oder Fachrichter beigegeben.
+Dem Versicherungsgericht gehören als Mitglieder hauptamtliche, teilamtliche
+und nebenamtliche Richterinnen oder Richter in der erforderlichen Zahl an. Für
+die Tätigkeit als gesetzliches Schiedsgericht werden ihm Fachrichterinnen oder
+Fachrichter beigegeben.*
 1
 
 Das Versicherungsgericht ist in Abteilungen und Kammern gegliedert. Es spricht
@@ -312,16 +337,13 @@ Art. 18*
 Verwaltungsgericht
 
 Dem Verwaltungsgericht gehören als Mitglieder eine hauptamtliche Präsidentin
-oder ein hauptamtlicher Präsident sowie Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter in der erforderlichen Zahl an. Es spricht Recht in
-Fünferbesetzung.
+oder ein hauptamtlicher Präsident sowie teilamtliche Richterinnen oder Richter,
+nebenamtliche Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter in der erforderlichen Zahl an. Es spricht Recht in Fünferbesetzung.*
 1
 
 Die Mitglieder der Verwaltungsrekurskommission und des Versicherungsgerichtes sind ausserordentliche Ersatzrichterinnen oder Ersatzrichter.
 2
 
-5
-
-941.1
 II. Wahl der Gerichte*
 Art. 19*
 
@@ -335,8 +357,10 @@ Wahlorgane
 (2.2.)
 
 Die Stimmberechtigten der politischen Gemeinden des Gerichtskreises wählen
-die Präsidentin oder den Präsidenten des Kreisgerichtes und die Richterinnen oder
-Richter des Kreisgerichtes.
+als Mitglieder des Kreisgerichtes:*
+a)* die Präsidentin oder den Präsidenten;
+b)* die hauptamtlichen und die teilamtlichen Richterinnen oder Richter;
+c)* die nebenamtlichen Richterinnen oder Richter.
 1
 
 Art. 21*
@@ -349,11 +373,14 @@ Art. 22*
 
 Das Kreisgericht wählt:
 a) die Präsidentin oder den Präsidenten, die Stellvertreterin oder den Stellvertreter und die Fachleute der Schlichtungsstelle für Miet- und Pachtverhältnisse;
+1
+
+6
+
+941.1
 b) die Präsidentin oder den Präsidenten, die Stellvertreterin oder den Stellvertreter sowie die Arbeitgebenden und Arbeitnehmenden der Schlichtungsstelle
 für Arbeitsverhältnisse;
 c) die Vermittlerin oder den Vermittler und die Stellvertreterin oder den Stellvertreter.
-1
-
 Die Kreisgerichtspräsidentin oder der Kreisgerichtspräsident kann ausserordentliche Ersatzrichterinnen oder Ersatzrichter für die Schlichtungsstellen bestimmen.
 2
 
@@ -374,18 +401,12 @@ Der Kantonsrat wählt:
 a) die Mitglieder, die Ersatzrichterinnen oder Ersatzrichter und aus den Mitgliedern Präsidentin oder Präsident des Kantonsgerichtes;
 b) die Handelsrichterinnen oder Handelsrichter;
 c) …
+d) die Präsidentin oder den Präsidenten und die weiteren Mitglieder der Anklagekammer;
+e)* die hauptamtlichen, teilamtlichen und nebenamtlichen Richterinnen oder
+Richter sowie die Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes;
+f) die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Verwaltungsgerichtes.
 1
 
-9
-
-6
-
-SR 151.1.
-
-941.1
-d) die Präsidentin oder den Präsidenten und die weiteren Mitglieder der Anklagekammer;
-e) die haupt- und nebenamtlichen Richterinnen oder Richter sowie die Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes;
-f) die Präsidentin oder den Präsidenten und die weiteren Mitglieder des Verwaltungsgerichtes.
 Art. 25*
 
 Wahlfähigkeit
@@ -399,16 +420,23 @@ Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter können ihr
 Amt ausüben, wenn sie im örtlichen Zuständigkeitsbereich wohnen. Das zuständige Departement kann für beschränkte Zeit Ausnahmen bewilligen, wenn wichtige Gründe vorliegen und die Erfüllung der Amtspflichten gewährleistet ist.
 2
 
+9
+
+SR 151.1.
+
+7
+
+941.1
 Fachrichterinnen und Fachrichter der Verwaltungsrekurskommission und des
 Versicherungsgerichtes müssen nicht im örtlichen Zuständigkeitsbereich wohnen.
 3
 
 Art. 26*
 
-b) hauptamtliche und fest angestellte nebenamtliche Mitglieder des
-Kreisgerichtes
+b) hauptamtliche und teilamtliche Mitglieder des Kreisgerichtes*
 
-Als hauptamtliches oder fest angestelltes nebenamtliches Mitglied des Kreisgerichtes ist wählbar, wer:
+Als hauptamtliches oder teilamtliches Mitglied des Kreisgerichtes ist wählbar,
+wer:*
 a) ein juristisches Studium mit dem Lizentiat oder dem Master einer schweizerischen Hochschule abgeschlossen hat oder im Besitz eines schweizerischen Anwaltspatents ist. Die Voraussetzung erfüllt auch, wer über einen anderen
 Hochschulabschluss oder Fähigkeitsausweis verfügt, den die Präsidentin oder
 der Präsident des Kantonsgerichtes als gleichwertig anerkannt hat;
@@ -420,18 +448,12 @@ Abs. 1 Bst. a dieser Bestimmung kann innert vierzehn Tagen beim Kantonsgericht
 angefochten werden. Die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege über den Rekurs10 werden sachgemäss angewendet.
 2
 
-10
-
-Art. 40 ff. VRP, sGS 951.1.
-
-7
-
-941.1
 Art. 27*
 
 c) Unvereinbarkeit
 
-Die Mitglieder des Kantonsgerichtes können weder Mitglied noch Gerichtsschreiberin oder Gerichtsschreiber eines anderen kantonalen Gerichtes der Zivilund der Strafrechtspflege sein, die Mitglieder des Verwaltungsgerichtes keinem anderen kantonalen Gericht der Verwaltungsrechtspflege angehören, soweit dieses
+Die Mitglieder des Kantonsgerichtes können weder Mitglied noch Gerichtsschreiberin oder Gerichtsschreiber eines anderen kantonalen Gerichtes der Zivilund der Strafrechtspflege sein, die Mitglieder des Verwaltungsgerichtes keinem
+anderen kantonalen Gericht der Verwaltungsrechtspflege angehören, soweit dieses
 Gesetz keine Ausnahmen vorsieht.
 1
 
@@ -455,6 +477,13 @@ Kantonsgerichtes zwei Jahre.
 
 Die Amtsdauer beginnt am 1. Juni.
 
+10
+
+8
+
+Art. 40 ff. VRP, sGS 951.1.
+
+941.1
 Art. 29*
 
 Vereidigung
@@ -488,9 +517,6 @@ Wer erstmals vom Kantonsrat in ein Gericht gewählt wird, leistet Pflichteid ode
 Handgelübde vor dem Kantonsrat. Vorbehalten bleibt Art. 29 Abs. 3 dieses Gesetzes.
 1
 
-8
-
-941.1
 III. Ergänzende Vorschriften über Organisation und Verwaltung
 Art. 31*
 
@@ -510,12 +536,15 @@ Art. 31bis*
 abis) Herabsetzung des Beschäftigungsgrades
 
 Das Kantonsgericht kann den Beschäftigungsgrad seiner hauptamtlichen Mitglieder um höchstens 20 Prozent und denjenigen der Präsidentin oder des Präsidenten
-des Kreisgerichtes um höchstens 35 Prozent herabsetzen.
+des Kreisgerichtes um höchstens 25 Prozent herabsetzen.*
 1
 
+9
+
+941.1
 Das Verwaltungsgericht kann den Beschäftigungsgrad seiner hauptamtlichen
 Präsidentin oder seines hauptamtlichen Präsidenten um höchstens 20 Prozent und
-denjenigen der hauptamtlichen Richterinnen oder Richter der Verwaltungsrekurskommission sowie des Versicherungsgerichtes um höchstens 35 Prozent herabsetzen.
+denjenigen der hauptamtlichen Richterinnen oder Richter der Verwaltungsrekurskommission sowie des Versicherungsgerichtes um höchstens 25 Prozent herabsetzen.*
 2
 
 Kantonsgericht und Verwaltungsgericht können den herabgesetzten Beschäftigungsgrad im Rahmen des Stellenplans erhöhen.
@@ -531,7 +560,7 @@ c) Kreisgericht
 
 Das Kreisgericht bestimmt im Rahmen des Stellenplans den Beschäftigungsgrad
 der Richterinnen oder Richter und wählt aus der Mitte der hauptamtlichen und
-der fest angestellten nebenamtlichen Richterinnen oder Richter:
+der teilamtlichen Richterinnen oder Richter:*
 a) die Vizepräsidentin oder den Vizepräsidenten des Kreisgerichtes;
 b) die Präsidentinnen oder Präsidenten einer Abteilung;
 c) Einzelrichterinnen oder Einzelrichter;11
@@ -540,23 +569,10 @@ d) Familienrichterinnen oder Familienrichter.12
 
 Es ordnet:
 1. die Organisation des Kreisgerichtes;
-2
-
-11
-12
-
-Art. 7 dieses Erlasses.
-Art. 7 dieses Erlasses.
-
-9
-
-941.1
-2.
-3.
-
-den Einsatz der Präsidentin oder des Präsidenten, der Präsidentinnen oder
+2. den Einsatz der Präsidentin oder des Präsidenten, der Präsidentinnen oder
 Präsidenten einer Abteilung und der Gerichtsschreiberinnen oder Gerichtsschreiber für das Kreisgericht;
-die ausserordentliche Stellvertretung der Vermittlerinnen oder Vermittler.
+3. die ausserordentliche Stellvertretung der Vermittlerinnen oder Vermittler.
+2
 
 Es bezeichnet die Sekretariate der Schlichtungsstelle für Miet- und Pachtverhältnisse sowie der Schlichtungsstelle für Arbeitsverhältnisse.
 3
@@ -579,6 +595,15 @@ Zu Wahlen und Verwaltungsgeschäften des Gerichtes werden die Mitglieder einberu
 
 Zirkulationsbeschlüsse sind zulässig, wenn kein Mitglied eine Sitzung verlangt.
 
+11
+12
+
+10
+
+Art. 7 dieses Erlasses.
+Art. 7 dieses Erlasses.
+
+941.1
 Vorbehalten bleibt die Übertragung von Befugnissen an einen Verwaltungsausschuss.13
 3
 
@@ -613,13 +638,6 @@ Die Präsidentinnen oder Präsidenten des Kantonsgerichtes und des Verwaltungsge
 
 Für die Anklagekammer ist die Präsidentin oder der Präsident zuständig.
 
-13
-
-10
-
-Vgl. GO, sGS 941.21.
-
-941.1
 Vorbehalten bleibt eine allgemeine Regelung der Ausnahmen vom Amtsgeheimnis durch Reglement oder Weisung.
 3
 
@@ -635,21 +653,28 @@ verwenden, hängige Fälle erörtern, soweit das Gesetz es nicht vorsieht.
 Art. 40*
 
 Nebenbeschäftigung
-a) hauptamtliche und fest angestellte nebenamtliche Richterinnen oder
-Richter
+a) hauptamtliche und teilamtliche Richterinnen oder Richter*
 
-Hauptamtliche und fest angestellte nebenamtliche Richterinnen oder Richter sowie Gerichtsschreiberinnen oder Gerichtsschreiber dürfen keine Nebenbeschäftigung ausüben, welche die Amtsausübung beeinträchtigen kann.
+Hauptamtliche und teilamtliche Richterinnen oder Richter sowie Gerichtsschreiberinnen oder Gerichtsschreiber dürfen keine Nebenbeschäftigung ausüben, welche die Amtsausübung beeinträchtigen kann.*
 1
 
+13
+
+Vgl. GO, sGS 941.21.
+
+11
+
+941.1
 Untersagt ist insbesondere:
 a) hauptamtlichen Richterinnen oder Richtern die anwaltliche, sachwalterische
 und treuhänderische Tätigkeit, die Wirtschafts- oder Rechtsberatung von Unternehmungen und Verbänden sowie die selbständige unternehmerische Tätigkeit;
-b) fest angestellten nebenamtlichen Richterinnen oder Richtern und Gerichtsschreiberinnen oder Gerichtsschreibern eines Gerichtes die Vertretung von
-Beteiligten an diesem;
-c) Richterinnen oder Richtern der Verwaltungsrechtspflege die Tätigkeit im gleichen Sachgebiet in der Staatsverwaltung, für welches das entsprechende Gericht zuständig ist.
+b)* teilamtlichen Richterinnen oder Richtern und Gerichtsschreiberinnen oder
+Gerichtsschreibern eines Gerichtes die Vertretung von Beteiligten an diesem;
+c)* hauptamtlichen und teilamtlichen Richterinnen oder Richtern der Verwaltungsrechtspflege die Tätigkeit im gleichen Sachgebiet in der Staatsverwaltung,
+für welches das entsprechende Gericht zuständig ist.
 2
 
-Hauptamtliche Richterinnen oder Richter bedürfen der Bewilligung der zuständigen Aufsichtsbehörde und fest angestellte nebenamtliche Richterinnen oder Richter sowie Gerichtsschreiberinnen oder Gerichtsschreiber machen dieser Mitteilung, wenn sie:
+Hauptamtliche Richterinnen oder Richter bedürfen der Bewilligung der zuständigen Aufsichtsbehörde und teilamtliche Richterinnen oder Richter sowie Gerichtsschreiberinnen oder Gerichtsschreiber machen dieser Mitteilung, wenn sie:*
 1. eine weitere Erwerbstätigkeit ausüben;
 2. dem Verwaltungsrat einer Handelsgesellschaft oder einer Genossenschaft mit
 wirtschaftlichem Zweck angehören.
@@ -657,26 +682,21 @@ wirtschaftlichem Zweck angehören.
 
 Art. 41*
 
-b) nebenamtliche Richterinnen oder Richter ohne feste Anstellung
+b) nebenamtliche Richterinnen oder Richter*
 
-Nebenamtliche Mitglieder der Kreisgerichte dürfen in ihrem Gerichtskreis nicht
-als Anwältin oder Anwalt oder als Rechtsagentin oder Rechtsagent tätig sein.
+Nebenamtliche Richterinnen oder Richter der Kreisgerichte dürfen in ihrem Gerichtskreis nicht als Anwältin oder Anwalt oder als Rechtsagentin oder Rechtsagent tätig sein.*
 1
 
-11
-
-941.1
 Art. 41bis*
 
-Feste Anstellung nebenamtlicher Richterinnen oder Richter
+Feste Anstellung von Ersatzrichterinnen oder Ersatzrichtern sowie von
+Fachrichterinnen oder Fachrichtern*
 
 Nach den Dienst- und Besoldungsvorschriften für das Staatspersonal können fest
 angestellt werden:
-a) Ersatzrichterinnen oder Ersatzrichter des Kantonsgerichtes und nebenamtliche Richterinnen oder Richter der Kreisgerichte, deren Beschäftigungsgrad
-wenigstens 40 Prozent erreicht;
-b) nebenamtliche Richterinnen oder Richter des Verwaltungsgerichtes sowie
-nebenamtliche Richterinnen oder Richter und Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des Versicherungsgerichtes,
-deren Beschäftigungsgrad wenigstens 40 Prozent erreicht. Das Verwaltungsgericht ist zuständig.
+a)* Ersatzrichterinnen oder Ersatzrichter des Kantonsgerichtes, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht;
+b)* Ersatzrichterinnen oder Ersatzrichter des Verwaltungsgerichtes sowie Fachrichterinnen oder Fachrichter der Verwaltungsrekurskommission und des
+Versicherungsgerichtes, deren Beschäftigungsgrad wenigstens 40 Prozent erreicht. Das Verwaltungsgericht ist zuständig.
 1
 
 Art. 42*
@@ -686,6 +706,13 @@ Ergänzendes Recht
 Die Bestimmungen des Personalgesetzes vom 25. Januar 2011 14 werden als ergänzendes Recht sachgemäss angewendet.
 1
 
+14
+
+12
+
+sGS 143.1.
+
+941.1
 V. Aufsicht und Justizverwaltung
 Art. 43*
 
@@ -714,15 +741,6 @@ Entscheide;
 b) legen in ihrem Aufsichtsbereich Wirkungs- und Leistungsvorgaben fest.
 2
 
-14
-15
-
-12
-
-sGS 143.1.
-SR 151.1.
-
-941.1
 Art. 45*
 1
 
@@ -741,6 +759,13 @@ a) Bestand der Gerichte
 Die Regierung wacht über den gesetzmässigen Bestand der richterlichen Behörden.
 1
 
+15
+
+SR 151.1.
+
+13
+
+941.1
 Sie kann ausnahmsweise auf Vorschlag des Kantonsgerichtes, der Anklagekammer oder des Verwaltungsgerichtes ausserordentliche Ersatzrichterinnen oder
 Ersatzrichter eines Gerichtes und die Stellvertretung einer hauptamtlichen Gerichtspräsidentin oder eines hauptamtlichen Gerichtspräsidenten ernennen, wenn
 es die gesetzmässige Besetzung des Gerichtes oder der ordnungsgemässe Geschäftsgang erfordert.
@@ -783,14 +808,8 @@ für:
 a) den Vermittlungsvorstand;
 b) Verhandlungen und Einvernahmen von Kreisgericht und Schlichtungsstellen,
 wenn diese in der Gemeinde zu tagen pflegen;
+c) Beweiserhebungen anderer Gerichte.
 1
-
-13
-
-941.1
-c)
-
-Beweiserhebungen anderer Gerichte.
 
 C. Verfahren
 I. Justizgrundsätze
@@ -804,6 +823,9 @@ Richterliche Unabhängigkeit
 Das Gericht ist in der Rechtsprechung unabhängig und nur an das Recht gebunden.
 1
 
+14
+
+941.1
 Art. 51*
 
 …
@@ -854,13 +876,6 @@ Ist ihnen eine andere Sprache verständlich, so kann das Gericht ihre Verwendung
 zulassen.16
 2
 
-16
-
-14
-
-Vorbehalten bleiben Vorschriften zwischenstaatlicher Vereinbarungen, die Eingaben in einer
-
-941.1
 Art. 59*
 
 …
@@ -873,6 +888,14 @@ Art. 61*
 
 …
 
+16
+
+Vorbehalten bleiben Vorschriften zwischenstaatlicher Vereinbarungen, die Eingaben in einer
+anderen Sprache zulassen.
+
+15
+
+941.1
 Art. 62*
 
 c) Presse
@@ -921,18 +944,8 @@ Sie oder er gibt bei Stimmengleichheit den Stichentscheid.
 
 Art. 66*
 
-17
-18
-
 …
 
-anderen Sprache zulassen.
-Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
-Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
-
-15
-
-941.1
 Art. 67*
 
 Gerichtsschreiberin oder Gerichtsschreiber
@@ -940,11 +953,23 @@ Gerichtsschreiberin oder Gerichtsschreiber
 Die Gerichtsschreiberin oder der Gerichtsschreiber:
 a) leitet die Gerichtskanzlei. Sind in einem Gericht mehrere Gerichtsschreiberinnen oder Gerichtsschreiber tätig, kann ein Kanzleivorstand bezeichnet werden;
 b) hat im Gericht beratende Stimme mit Antragsrecht, führt Protokolle und verfasst die Entscheide;
-c) wirkt auf Verlangen der Präsidentin oder des Präsidenten, beim Kreisgericht
+1
+
+17
+18
+
+16
+
+Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
+Vgl. GO, sGS 941.21; Art. 99 Abs. 1 dieses Erlasses.
+
+941.1
+c)
+
+wirkt auf Verlangen der Präsidentin oder des Präsidenten, beim Kreisgericht
 der Geschäftsleiterin oder des Geschäftsleiters, in Einzelrichterfällen mit.
 Beim Kreisgericht ist die Mitwirkung auf anspruchsvolle und aufwändige Fälle
 beschränkt.
-1
 
 Sie oder er steht unter der unmittelbaren Aufsicht der Gerichtspräsidentin oder
 des Gerichtspräsidenten. Vorbehalten bleibt die fachliche Aufsicht durch die Verfahrensleiterin oder den Verfahrensleiter.
@@ -991,17 +1016,8 @@ Art. 76*
 V. Zeitbestimmungen
 Art. 77*
 
-16
-
 …
 
-(3.3.)
-
-(3.4.)
-
-(3.5.)
-
-941.1
 Art. 78*
 
 …
@@ -1014,6 +1030,15 @@ Art. 80*
 
 …
 
+(3.3.)
+
+(3.4.)
+
+(3.5.)
+
+17
+
+941.1
 Art. 81*
 
 …
@@ -1083,9 +1108,9 @@ Art. 96*
 
 …
 
-(3.6.)
+18
 
-17
+(3.6.)
 
 941.1
 
@@ -1106,9 +1131,13 @@ e) der Richterinnen oder Richter und Ersatzrichterinnen oder Ersatzrichter des
 Verwaltungsgerichtes.
 1
 
-Er legt für jedes Kreisgericht eine Mindestzahl und eine Höchstzahl der Richterinnen oder Richter fest. Das Kantonsgericht bestimmt vor der Wahl die Zahl der
-zu wählenden Richterinnen oder Richter.
+Er legt für jedes Kreisgericht eine Mindestzahl und eine Höchstzahl der Richterinnen oder Richter fest.*
 2
+
+Das Kantonsgericht bestimmt vor der Wahl die Zahl der zu wählenden:*
+a) hauptamtlichen und teilamtlichen Richterinnen oder Richter;
+b) nebenamtlichen Richterinnen oder Richter.
+3
 
 Art. 98*
 
@@ -1130,7 +1159,7 @@ und des Versicherungsgerichtes.
 Vorbehalten bleiben die Befugnisse des Kantonsrates zur Festsetzung von Stellenplan und Voranschlag.
 3
 
-18
+19
 
 941.1
 Art. 99*
@@ -1152,11 +1181,11 @@ Aufsichtsbereich zu.
 20
 21
 
+20
+
 Vgl. GO, sGS 941.21.
 Vgl. Art. 37 f. dieses Erlasses.
 Vgl. Art. 62 Abs. 2 und 3 dieses Erlasses; GO, sGS 941.21.
-
-19
 
 941.1
 Art. 100
@@ -1229,8 +1258,6 @@ c) als Gesamtkantonsgericht in der Besetzung von sieben Richtern.
 29
 30
 
-20
-
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -1240,6 +1267,8 @@ c) als Gesamtkantonsgericht in der Besetzung von sieben Richtern.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 nGS 13–96 (sGS 961.2).
+
+21
 
 941.1
 Art. 111
@@ -1293,19 +1322,20 @@ vorgeschriebene Schlichtungsverfahren werden nicht nachgeholt.
 33
 34
 
+22
+
 nGS 22–56 (sGS 961.1).
 Vgl. Art. 49 Ziff. 4, Art. 54 Ziff. 4 und Art. 359 ff. ZP, nGS 14–90 (sGS 961.1).
 nGS 44–52.
 Überholt.
 
-21
-
 941.1
 3. Für Richter, die bisher fest angestellt waren, gelten die Wählbarkeitsvoraussetzungen nach Art. 26 dieses Erlasses nicht.
 Das Kreisgericht kann Richter, die bisher Familienrichter waren und wieder als
-Richter des Kreisgerichtes gewählt wurden, auch ohne feste Anstellung als Familienrichter wählen.
+nebenamtliche Richter des Kreisgerichtes gewählt wurden, als Familienrichter
+wählen.
 
-22
+23
 
 941.1
 
@@ -1315,6 +1345,7 @@ Erlass
 Art. 1
 Art. 2
 Art. 3
+Art. 3bis
 Gliederungstitel 2.1.
 Gliederungstitel 2.1.1.
 Art. 4
@@ -1322,7 +1353,10 @@ Art. 4bis
 Gliederungstitel 2.1.2.
 Art. 5
 Art. 6
+Art. 6, Abs. 1, a)
+Art. 6, Abs. 1, b)
 Art. 7
+Art. 7, Abs. 1
 Art. 8
 Art. 9
 Art. 10
@@ -1333,33 +1367,35 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
+Art. 16, Abs. 1
 Art. 17
+Art. 17, Abs. 1
 Art. 18
+Art. 18, Abs. 1
 Gliederungstitel 2.2.
 Art. 19
 Art. 20
+Art. 20, Abs. 1
+Art. 20, Abs. 1, a)
+Art. 20, Abs. 1, b)
+Art. 20, Abs. 1, c)
 Art. 21
-Art. 22
-Art. 23
-Art. 24
-Art. 25
-Art. 26
-Art. 27
-Art. 27
-Art. 28
-Art. 29
-Art. 30
-Art. 31
+
+24
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -1377,26 +1413,23 @@ geändert
 geändert
 geändert
 geändert
-aufgehoben
+geändert
+geändert
 geändert
 aufgehoben
-geändert
-geändert
 geändert
 geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+aufgehoben
 
 nGS-Fundstelle
 46-39
 45–99
 45–99
 44–52
+2015-049
 44–52
 44–52
 44–52
@@ -1404,6 +1437,10 @@ nGS-Fundstelle
 38–54
 44–52
 44–52
+2015-049
+2015-049
+44–52
+2015-049
 44–52
 44–52
 44–52
@@ -1414,30 +1451,26 @@ nGS-Fundstelle
 44–52
 44–52
 44–52
+2015-049
+44–52
+2015-049
+44–52
+2015-049
 44–52
 44–52
 44–52
-44–52
-44–52
-44–52
+2015-049
+2015-049
+2015-049
+2015-049
 38–54
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-47–31
-44–52
-44–52
-44–52
-44–52
 
 Erlassdatum
 02.04.1987
 15.06.2010
 15.06.2010
 01.06.2008
+29.04.2014
 01.06.2008
 01.06.2008
 01.06.2008
@@ -1445,6 +1478,10 @@ Erlassdatum
 07.11.2002
 01.06.2008
 01.06.2008
+29.04.2014
+29.04.2014
+01.06.2008
+29.04.2014
 01.06.2008
 01.06.2008
 01.06.2008
@@ -1455,30 +1492,26 @@ Erlassdatum
 01.06.2008
 01.06.2008
 01.06.2008
+29.04.2014
 01.06.2008
+29.04.2014
 01.06.2008
-01.06.2008
+29.04.2014
 01.06.2008
 01.06.2008
 01.01.2008
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
 07.11.2002
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-25.01.2011
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
 
 Vollzugsbeginn
 01.07.1987
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1486,7 +1519,10 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2015
+01.06.2015
 keine Angabe
+01.06.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1497,40 +1533,242 @@ keine Angabe
 01.01.2011
 keine Angabe
 keine Angabe
+01.06.2015
+keine Angabe
+01.06.2015
+keine Angabe
+01.06.2015
 keine Angabe
 keine Angabe
 keine Angabe
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2011
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-23
 
 941.1
 Bestimmung
+Art. 22
+Art. 23
+Art. 24
+Art. 24, Abs. 1, e)
+Art. 25
+Art. 26
+Art. 26
+Art. 26, Abs. 1
+Art. 27
+Art. 27
+Art. 28
+Art. 29
+Art. 30
+Art. 31
 Art. 31bis
+Art. 31bis, Abs. 1
+Art. 31bis, Abs. 2
 Art. 32
 Art. 33
+Art. 33, Abs. 1
 Art. 34
 Art. 37
 Art. 38
 Art. 39
 Art. 40
+Art. 40
+Art. 40, Abs. 1
+Art. 40, Abs. 2, b)
+Art. 40, Abs. 2, c)
+Art. 40, Abs. 3
 Art. 41
+Art. 41
+Art. 41, Abs. 1
 Art. 41bis
+Art. 41bis
+Art. 41bis, Abs. 1, a)
+Art. 41bis, Abs. 1, b)
 Art. 42
 Art. 43
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+
+nGS-Fundstelle
+44–52
+44–52
+44–52
+2015-049
+44–52
+44–52
+2015-049
+
+Erlassdatum
+01.06.2008
+01.06.2008
+01.06.2008
+29.04.2014
+01.06.2008
+01.06.2008
+29.04.2014
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.01.2011
+01.06.2015
+keine Angabe
+keine Angabe
+01.06.2015
+
+2015-049
+44–52
+47–31
+44–52
+44–52
+44–52
+44–52
+44–52
+2015-049
+2015-049
+38–54
+44–52
+2015-049
+44–52
+44–52
+44–52
+44–52
+44–52
+2015-049
+
+29.04.2014
+01.06.2008
+25.01.2011
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+29.04.2014
+29.04.2014
+07.11.2002
+01.06.2008
+29.04.2014
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+29.04.2014
+
+01.06.2015
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2015
+01.06.2015
+keine Angabe
+keine Angabe
+01.06.2015
+keine Angabe
+keine Angabe
+01.01.2011
+keine Angabe
+keine Angabe
+01.06.2015
+
+2015-049
+2015-049
+2015-049
+2015-049
+44–52
+2015-049
+
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+01.06.2008
+29.04.2014
+
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+keine Angabe
+01.06.2015
+
+2015-049
+44–52
+2015-049
+
+29.04.2014
+01.06.2008
+29.04.2014
+
+01.06.2015
+keine Angabe
+01.06.2015
+
+2015-049
+2015-049
+47–31
+44–52
+
+29.04.2014
+29.04.2014
+25.01.2011
+01.06.2008
+
+01.06.2015
+01.06.2015
+keine Angabe
+keine Angabe
+
+25
+
+941.1
+Bestimmung
 Art. 44
 Art. 45
 Art. 46
@@ -1562,22 +1800,22 @@ Art. 71
 Art. 72
 Art. 73
 Art. 74
+Art. 75
+Art. 76
+Art. 77
+Art. 78
+Art. 79
+Art. 80
+Art. 81
+Art. 82
+Art. 83
+Art. 84
+Art. 85
+Art. 86
 
-24
+26
 
 Änderungstyp
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 geändert
@@ -1602,6 +1840,18 @@ aufgehoben
 eingefügt
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
@@ -1612,18 +1862,6 @@ aufgehoben
 
 nGS-Fundstelle
 44–52
-38–54
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-47–31
-44–52
-44–52
 44–52
 44–52
 44–52
@@ -1647,6 +1885,18 @@ nGS-Fundstelle
 44–52
 45–99
 44–52
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
 45–99
 45–99
 45–99
@@ -1657,18 +1907,6 @@ nGS-Fundstelle
 
 Erlassdatum
 01.06.2008
-07.11.2002
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-25.01.2011
-01.06.2008
-01.06.2008
 01.06.2008
 01.06.2008
 01.06.2008
@@ -1692,6 +1930,18 @@ Erlassdatum
 01.06.2008
 15.06.2010
 01.06.2008
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
 15.06.2010
 15.06.2010
 15.06.2010
@@ -1701,18 +1951,6 @@ Erlassdatum
 15.06.2010
 
 Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2011
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 01.01.2011
 01.01.2011
@@ -1744,21 +1982,21 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 941.1
 Bestimmung
-Art. 75
-Art. 76
-Art. 77
-Art. 78
-Art. 79
-Art. 80
-Art. 81
-Art. 82
-Art. 83
-Art. 84
-Art. 85
-Art. 86
 Art. 87
 Art. 88
 Art. 89
@@ -1771,6 +2009,8 @@ Art. 94
 Art. 95
 Art. 96
 Art. 97
+Art. 97, Abs. 2
+Art. 97, Abs. 3
 Art. 98
 Art. 99
 Art. 110, Abs. 1, b)
@@ -1788,19 +2028,9 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1818,19 +2048,9 @@ nGS-Fundstelle
 45–99
 45–99
 45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
 44–52
+2015-049
+2015-049
 44–52
 44–52
 30–87
@@ -1848,19 +2068,9 @@ Erlassdatum
 15.06.2010
 15.06.2010
 15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
 01.06.2008
+29.04.2014
+29.04.2014
 01.06.2008
 01.06.2008
 22.06.1995
@@ -1879,18 +2089,8 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.06.2015
+01.06.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1907,6 +2107,16 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
 
 nGS-Fundstelle
 46-39
@@ -1914,6 +2124,16 @@ nGS-Fundstelle
 38–54
 38–54
 38–54
+44–52
+44–52
+44–52
+44–52
+44–52
+44–52
+44–52
+44–52
+44–52
+44–52
 44–52
 44–52
 44–52
@@ -1932,9 +2152,29 @@ Erlassdatum
 01.06.2008
 01.06.2008
 01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
+01.06.2008
 
 Vollzugsbeginn
 01.07.1987
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -1956,8 +2196,18 @@ Art. 3
 Gliederungstitel 2.1.
 Gliederungstitel 2.1.1.
 Art. 4
+Art. 4bis
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 10bis
+Art. 11
+Art. 12
 
-25
+27
 
 941.1
 Erlassdatum
@@ -2005,19 +2255,9 @@ Erlassdatum
 01.06.2008
 01.06.2008
 
-26
+28
 
 Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
 keine Angabe
 01.01.2011
 keine Angabe
@@ -2051,18 +2291,18 @@ keine Angabe
 01.01.2011
 01.01.2009
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 
 Bestimmung
-Art. 4bis
-Art. 5
-Art. 6
-Art. 7
-Art. 8
-Art. 9
-Art. 10
-Art. 10bis
-Art. 11
-Art. 12
 Art. 13
 Art. 14
 Art. 15
@@ -2096,18 +2336,18 @@ Art. 45
 Art. 46
 Art. 47
 Art. 49
+Art. 54
+Art. 57
+Art. 58
+Art. 62
+Art. 65bis
+Art. 67
+Art. 97
+Art. 98
+Art. 99
+Art. 114
 
 Änderungstyp
-eingefügt
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
 geändert
 aufgehoben
 geändert
@@ -2136,6 +2376,16 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -2189,16 +2439,16 @@ nGS-Fundstelle
 
 941.1
 Erlassdatum
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
-01.06.2008
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
+15.06.2010
 15.06.2010
 15.06.2010
 15.06.2010
@@ -2279,16 +2529,6 @@ keine Angabe
 keine Angabe
 
 Bestimmung
-Art. 54
-Art. 57
-Art. 58
-Art. 62
-Art. 65bis
-Art. 67
-Art. 97
-Art. 98
-Art. 99
-Art. 114
 Art. 1
 Art. 2
 Art. 50
@@ -2322,135 +2562,6 @@ Art. 82
 Art. 83
 Art. 84
 Art. 85
-
-Änderungstyp
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-
-nGS-Fundstelle
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-44–52
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-45–99
-
-27
-
-941.1
-Erlassdatum
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-15.06.2010
-25.01.2011
-25.01.2011
-
-28
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
 Art. 86
 Art. 87
 Art. 88
@@ -2461,26 +2572,51 @@ Art. 92
 Art. 92bis
 Art. 93
 Art. 94
-Art. 95
-Art. 96
-Art. 27
-Art. 42
 
 Änderungstyp
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 geändert
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 nGS-Fundstelle
 45–99
@@ -2495,5 +2631,226 @@ nGS-Fundstelle
 45–99
 45–99
 45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+45–99
+
+29
+
+941.1
+Erlassdatum
+15.06.2010
+15.06.2010
+25.01.2011
+25.01.2011
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+
+Bestimmung
+Art. 95
+Art. 96
+Art. 27
+Art. 42
+Art. 3bis
+Art. 6, Abs. 1, a)
+Art. 6, Abs. 1, b)
+Art. 7, Abs. 1
+Art. 16, Abs. 1
+Art. 17, Abs. 1
+Art. 18, Abs. 1
+Art. 20, Abs. 1
+Art. 20, Abs. 1, a)
+Art. 20, Abs. 1, b)
+Art. 20, Abs. 1, c)
+Art. 24, Abs. 1, e)
+Art. 26
+
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+
+Art. 26, Abs. 1
+Art. 31bis, Abs. 1
+Art. 31bis, Abs. 2
+Art. 33, Abs. 1
+Art. 40
+
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+
+Art. 40, Abs. 1
+Art. 40, Abs. 2, b)
+Art. 40, Abs. 2, c)
+Art. 40, Abs. 3
+Art. 41
+
+29.04.2014
+29.04.2014
+
+01.06.2015
+01.06.2015
+
+Art. 41, Abs. 1
+Art. 41bis
+
+29.04.2014
+29.04.2014
+29.04.2014
+29.04.2014
+
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+
+Art. 41bis, Abs. 1, a)
+Art. 41bis, Abs. 1, b)
+Art. 97, Abs. 2
+Art. 97, Abs. 3
+
+30
+
+Änderungstyp
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+geändert
+Artikeltitel geändert
+geändert
+Artikeltitel geändert
+geändert
+geändert
+geändert
+eingefügt
+
+nGS-Fundstelle
+45–99
+45–99
 47–31
 47–31
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
+2015-049
