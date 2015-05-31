@@ -4,8 +4,8 @@ sr: "814.912"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Verordnung vom 9. Mai 2012 über den Umgang mit Organismen in geschlossenen Systemen (Einschliessungsverordnung, ESV)"
 lang: "en"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20120601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-329-20120601-en-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20150601/en/pdf-a/fedlex-data-admin-ch-eli-cc-2012-329-20150601-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,9 @@ English is not an official language of the Swiss Confederation. This translation
 provided for information purposes only and has no legal force.
 
 Ordinance
-on Handling Organisms
-in Contained Systems
+on Handling Organisms in Contained Systems
 (Containment Ordinance, ContainO)
-of 9 May 2012 (Status as of 1 May 2013)
-
-Please note: this translation does not yet include the amendments of 1.6.2015
+of 9 May 2012 (Status as of 1 June 2015)
 
 The Swiss Federal Council,
 on the basis of Articles 29b paragraphs 2 and 3, 29f, 38 paragraph 3, 39 paragraph 1,
@@ -27,12 +24,13 @@ on the basis of Articles 29b paragraphs 2 and 3, 29f, 38 paragraph 3, 39 paragra
 59b of the Environmental Protection Act of 7 October 19831 (EPA),
 and Articles 10 paragraph 2, 14, 19, 20, 24 paragraphs 2 and 3, 25 and 34 of the
 Gene Technology Act of 21 March 20032 (GTA),
-Article 29c paragraphs 2 and 3 and Article 29d of the Epidemics Act of 18 December 19703
+Article 29c paragraphs 2 and 3 and Article 29d of the Epidemics Act of 18
+December 19703
 and in implementation of Article 8 letters g, h and l and Article 19 paragraph 4
 of the Convention of 5 June 19924 on Biological Diversity,
 ordains:
 
-Chapter 1:
+Chapter 1
 
 General Provisions
 
@@ -55,7 +53,9 @@ modified, pathogenic or alien organisms, in contained systems.
 2 The transport of organisms intended for handling in contained systems is governed
 
 by Articles 4, 15 and 25 only.
+3 Handling organisms in the environment is governed by the Release Ordinance of
 
+10 September 20085.
 AS 2012 2777
 1
 SR 814.01
@@ -72,20 +72,17 @@ SR 0.451.43
 
 Protection of the Ecological Balance
 
-3 Handling organisms in the environment is governed by the Release Ordinance of
-
-10 September 20085.
 4 The protection of people and the environment against serious damage resulting
 
 from major accidents involving microorganisms is regulated by the Major Accidents
-Ordinance of 27 February 19916.
+Ordinance of 27 February 19916.7
 5 The protection of employees when handling microorganisms is governed by the
 
-Ordinance of 25 August 19997 on the Protection of Employees from Dangerous
+Ordinance of 25 August 19998 on the Protection of Employees from Dangerous
 Microorganisms.
 6 This Ordinance does not apply to handling organisms in accordance with the
 
-Ordinance of 17 October 20018 on Clinical Tests with Therapeutic Products.
+Ordinance of 17 October 20019 on Clinical Tests with Therapeutic Products.
 Art. 3
 
 Definitions
@@ -96,6 +93,7 @@ In this Ordinance:
 6
 7
 8
+9
 
 2
 
@@ -139,6 +137,8 @@ a high population density that biological diversity or its sustainable use
 
 SR 814.911
 SR 814.012
+Amended by No III 2 of the Ordinance of 29 April 2015, in force since 1 June 2015
+(AS 2015 1337).
 SR 832.321
 SR 812.214.2
 
@@ -157,9 +157,10 @@ i.
 handling means any deliberate activity involving organisms, and in particular use, processing, propagation, modification, detection, transport, storage
 or disposal.
 
-Chapter 2:
+Chapter 2
 Requirements for Handling Organisms in Contained Systems
-Section 1: General Requirements
+Section 1
+General Requirements
 Art. 4
 
 Duty of care
@@ -189,13 +190,13 @@ Containment obligation and prior assessments
 1 The following organisms must be handled only in contained systems unless they
 
 may be handled in the environment in accordance with the Release Ordinance of
-10 September 20089, the Plant Protection Products Ordinance of 12 May 201010 or
-the Biocidal Products Ordinance of 18 May 200511:
+10 September 200810, the Plant Protection Products Ordinance of 12 May 201011 or
+the Biocidal Products Ordinance of 18 May 200512:
 
-9
 10
 11
 12
+13
 
 a.
 
@@ -208,7 +209,7 @@ pathogenic organisms;
 c.
 
 alien small invertebrates, invasive alien organisms in accordance with Annex 2 of the Release Ordinance of 10 September 2008 and organisms
-deemed particularly hazardous harmful organisms in accordance with Annexes 1, 2 and 6 of the Plant Protection Ordinance of 27 October 201012 (alien organisms subject to a containment obligation).
+deemed particularly hazardous harmful organisms in accordance with Annexes 1, 2 and 6 of the Plant Protection Ordinance of 27 October 201013 (alien organisms subject to a containment obligation).
 SR 814.911
 SR 916.161
 SR 813.12
@@ -306,9 +307,9 @@ Containment Ordinance
 
 mination and assessment in accordance with this Ordinance may be combined with
 the risk assessment in accordance with Articles 5–7 of the Ordinance of 25 August
-199913 on the Protection of Employees from Dangerous Organisms.
+199914 on the Protection of Employees from Dangerous Organisms.
 
-Section 2:
+Section 2
 Requirements for Handling Genetically Modified or Pathogenic
 Organisms or Alien Organisms subject to a Containment Obligation
 Art. 8
@@ -333,7 +334,7 @@ notify this at the latest when beginning the activity.
 must be notified.
 3 If an authorisation is required under Article 49 paragraph 2 of the Epizootic Dis-
 
-eases Ordinance of 27 June 199514 (EzDO), this must be obtained before starting the
+eases Ordinance of 27 June 199515 (EzDO), this must be obtained before starting the
 activity.
 Art. 10
 
@@ -360,8 +361,8 @@ Coordination Centre for Biotechnology.
 Annex 3. In the information, procedures and methods related in their nature, extent
 and purpose may be summarised.
 
-13
 14
+15
 
 SR 832.321
 SR 916.401
@@ -439,22 +440,21 @@ by providing security of equivalent value.
 
 3 The following are exempt from this guarantee of liability:
 
-6
-
-Containment Ordinance
-
-814.912
-
 a.
+
+6
 
 the Confederation, and its public corporations and institutions;
 
-b.
+Containment Ordinance
 
-the cantons, and their public corporations and institutions, provided the cantons cover their liabilities.
+b.
 
 Art. 14
 
+814.912
+
+the cantons, and their public corporations and institutions, provided the cantons cover their liabilities.
 Start, suspension and termination of the guarantee
 
 1 The person who guarantees liability must notify the specialist agency appointed by
@@ -515,8 +515,8 @@ the course of activities in Classes 3 and 4.
 
 Protection of the Ecological Balance
 
-Chapter 3: Duties of the Authorities
-Section 1:
+Chapter 3 Duties of the Authorities
+Section 1
 Examination of Notifications and Authorisation Applications
 Art. 17
 
@@ -527,15 +527,14 @@ Federal Coordination Centre for Biotechnology
 Federal Office for the Environment (FOEN).
 2 The Coordination Centre has the following administrative duties:
 
-15
+16
 
 8
 
 a.
 
-it accepts notifications and authorisation applications under Articles
-8–12 as well as notifications under the Ordinance of 25 August 199915 on
-the Protection of Employees from Dangerous Organisms;
+it accepts notifications and authorisation applications under Articles 8–12 as
+well as notifications under the Ordinance of 25 August 199916 on the Protection of Employees from Dangerous Organisms;
 
 b.
 
@@ -643,8 +642,8 @@ competent federal office decides with their consent in cases where the matter in
 question relates to compliance with the legislation enforced by these agencies.
 4 In the case of activities with highly contagious epizootic diseases under Article 2
 
-EzDO16 that are intended to be carried out outside the Institute for Virology and
-Immunology (IVI) 17, the competent federal office coordinates its decision with that
+EzDO17 that are intended to be carried out outside the Institute for Virology and
+Immunology (IVI) 18, the competent federal office coordinates its decision with that
 of the FVO under Article 49 paragraph 2 EzDO.
 Art. 19
 
@@ -656,8 +655,8 @@ have been met. In doing so, it takes account of any opinions from the specialist
 agencies.
 2 The competent federal office may prohibit the activity entirely or in part if there is
 
-reason to assume that the requirements of Articles 4–7 have not been met. It com16
-17
+reason to assume that the requirements of Articles 4–7 have not been met. It com17
+18
 
 SR 916.401
 The name of this administrative unit was modified in application of Art. 16 para. 3 of the
@@ -726,7 +725,7 @@ is to be expected.
 
 Containment Ordinance
 
-Section 2:
+Section 2
 
 Monitoring in Establishments
 
@@ -795,7 +794,7 @@ whether an activity that is only documented is subject to the notification or au
 
 814.912
 
-Section 3:
+Section 3
 
 Protection of the Ecological Balance
 
@@ -806,8 +805,10 @@ The responsibility for monitoring the transport of genetically modified or patho
 organisms or alien organisms subject to a containment obligation and for ordering
 any measures is governed by the relevant transport regulations.
 
-Section 4:
+Section 4
+
 Obtaining, Processing and Confidentiality of Data
+
 Art. 26
 
 List of classified organisms
@@ -852,19 +853,19 @@ investigate whether the grounds given for confidentiality are justifiable. If it
 authority, after hearing these persons, shall inform them in a ruling which information they do not find worthy of protection.
 5 The following information shall always be accessible to the public:
 
-a.
-
 12
 
+a.
+
 the name of the persons responsible for the activity and for monitoring biological safety;
-
-Containment Ordinance
-
-814.912
 
 b.
 
 address of the establishment and the installation (location of the activity);
+
+Containment Ordinance
+
+814.912
 
 c.
 
@@ -886,7 +887,7 @@ g.
 
 the class of the activity.
 
-Section 5:
+Section 5
 
 Fees
 
@@ -900,7 +901,7 @@ FOEN or the FOPH to provide a service or the offices to issue a ruling under thi
 Ordinance must pay a fee.
 2 Unless this Ordinance contains special regulations, the provisions of the General
 
-Fees Ordinance of 8 September 200418apply.
+Fees Ordinance of 8 September 200419apply.
 Art. 30
 
 Level of fees
@@ -930,14 +931,20 @@ Art. 31
 Outlays
 
 Outlays are the costs additionally incurred for an individual service, and in particular:
-a.
 
-18
 19
+20
+
+a.
 
 remuneration for members of extra-parliamentary committees under the
 Government and Administration Organisation Ordinance of 25 November
-199819;
+199820;
+
+b.
+
+costs incurred in gathering evidence, conducting scientific investigations or
+special examinations or obtaining documents;
 
 SR 172.041.1
 SR 172.010.1
@@ -945,20 +952,14 @@ SR 172.010.1
 13
 
 814.912
+c.
 
 Protection of the Ecological Balance
-
-b.
-
-costs incurred in gathering evidence, conducting scientific investigations or
-special examinations or obtaining documents;
-
-c.
 
 costs of work that the Federal Coordination Centre for Biotechnology, the
 FOEN or the FOPH arranges to be carried out by third parties.
 
-Section 6:
+Section 6
 
 Guidelines, Basic and Continuing Professional Education
 
@@ -974,7 +975,7 @@ safety measures and related quality controls. They consult the specialist agenci
 SECB, that basic and continuing professional education events are held regularly for
 persons who carry out duties under this Ordinance.
 
-Chapter 4:
+Chapter 4
 
 Final Provisions
 
@@ -985,11 +986,11 @@ Repeal of current legislation
 The following ordinances are repealed:
 1.
 
-Containment Ordinance of 25 August 199920;
+Containment Ordinance of 25 August 199921;
 
 2.
 
-Ordinance of 15 October 200121 on Fees for Services under the Containment
+Ordinance of 15 October 200122 on Fees for Services under the Containment
 Ordinance.
 
 Art. 34
@@ -1008,9 +1009,11 @@ law.
 2 Activities that have been properly notified before this Ordinance comes into force
 must within five years of this Ordinance coming into force be reviewed by the
 notifying person to verify compliance herewith. If changes to the activity or the
+safety measures are required due to this Ordinance, they must be notified within the
+same five-year deadline.
 
-20
 21
+22
 
 14
 
@@ -1022,8 +1025,6 @@ Containment Ordinance
 
 814.912
 
-safety measures are required due to this Ordinance, they must be notified within the
-same five-year deadline.
 3 Notification of previous activities with genetically modified organisms in Class 1
 
 must be replaced within one year of this Ordinance coming into force by a global
@@ -1440,7 +1441,7 @@ Information for the global notification of activities with Class 1
 genetically modified organisms
 The global notification under Article 8 includes the following information:
 
-22
+23
 
 22
 
@@ -1460,7 +1461,7 @@ modified organisms are carried out;
 
 d.
 
-confirmation that a weighing of interests under Article 8 GTA has been carried out for activities with genetically modified animals covered by the Animal Protection Ordinance of 23 April 200822.
+confirmation that a weighing of interests under Article 8 GTA has been carried out for activities with genetically modified animals covered by the Animal Protection Ordinance of 23 April 200823.
 
 SR 455.1
 
@@ -1469,9 +1470,8 @@ Containment Ordinance
 814.912
 Annex 3.2
 
-Information for the notification and authorisation
-of activities in Classes 2–4
-
+Information for the notification and authorisation of activities in
+Classes 2–4
 1
 
 Principles
@@ -1510,11 +1510,11 @@ Confirmation of the guarantee of liability for activities with genetically modif
 
 f.
 
-Confirmation that a weighing of interests under Article 8 GTA has been carried out for activities with genetically modified animals covered by the Animal Protection Ordinance of 23 April 200823.
+Confirmation that a weighing of interests under Article 8 GTA has been carried out for activities with genetically modified animals covered by the Animal Protection Ordinance of 23 April 200824.
 
 3
 
-23
+24
 
 Technical information
 a.
@@ -1538,22 +1538,18 @@ e.
 
 The type of waste and method of disposal;
 
+f.
+
+The planned safety levels and safety measures for the activities and, if applicable, the individual procedures.
+
 SR 455.1
 
 23
 
 814.912
-f.
-
-24
 
 Protection of the Ecological Balance
 
-The planned safety levels and safety measures for the activities and, if applicable, the individual procedures.
-
-Containment Ordinance
-
-814.912
 Annex 4
 (Art. 12)
 
@@ -1563,6 +1559,8 @@ Safety Measures
 General safety measures
 
 The following safety measures apply to all species and classes of activity:
+
+25
 
 24
 
@@ -1594,7 +1592,7 @@ issues;
 e.
 
 Compliance with the principles of good microbiological practice in accordance with Annex 3 number 1 paragraph 1 of the Ordinance of 25 August
-199924 on the Protection of Employees from Dangerous Organisms, including the provision of washing and decontamination facilities for the staff;
+199925 on the Protection of Employees from Dangerous Organisms, including the provision of washing and decontamination facilities for the staff;
 
 f.
 
@@ -1622,14 +1620,12 @@ Measures against any pests and vermin.
 
 SR 832.321
 
-25
-
 814.912
+
+Containment Ordinance
 
 2
 2.1
-
-Protection of the Ecological Balance
 
 Special safety measures
 Activities with genetically modified
@@ -1756,15 +1752,15 @@ Only in
 installations
 with vertebrates
 
-26
+25
 
 814.912
-
-Containment Ordinance
 
 No
 
 Safety measures
+
+Protection of the Ecological Balance
 
 Safety level
 1
@@ -2001,9 +1997,11 @@ via HEPA filter
 [G]
 [V]
 
-27
+26
 
 814.912
+
+Containment Ordinance
 
 No
 
@@ -2013,8 +2011,6 @@ Safety measures
 
 Exhaust air outlet from the
 work area via HEPA filter
-
-Protection of the Ecological Balance
 
 Safety level
 1
@@ -2199,17 +2195,15 @@ Equipment
 
 20
 
-28
-
 Surfaces resistant to water,
 acids, alkalis, solvents, disinfectants and decontaminants
 
 Work area with complete,
 independent equipment
 
-814.912
+27
 
-Containment Ordinance
+814.912
 
 No
 
@@ -2220,6 +2214,8 @@ Safety measures
 Microbiological safety cabinet
 (MSC) when working with
 microorganisms
+
+Protection of the Ecological Balance
 
 Safety level
 1
@@ -2269,6 +2265,8 @@ federal office
 24
 
 25
+
+28
 
 Measures against aerosol
 formation and dissemination
@@ -2389,9 +2387,9 @@ Decontaminable
 –
 [V]
 
-29
-
 814.912
+
+Containment Ordinance
 
 No
 
@@ -2401,8 +2399,6 @@ Safety measures
 
 Requirements for seals on
 primary contained systems
-
-Protection of the Ecological Balance
 
 Safety level
 1
@@ -2604,14 +2600,12 @@ Prevent
 
 32
 
-30
-
 Escape of reproductive plant
 parts in the air or via vectors
 
-814.912
+29
 
-Containment Ordinance
+814.912
 
 No
 
@@ -2641,6 +2635,8 @@ Minimise or prevent the escape
 of organisms during internal
 transport between various work
 areas
+
+Protection of the Ecological Balance
 
 Safety level
 1
@@ -2761,15 +2757,10 @@ its sustainable use cannot be harmed;
 b.
 
 is prevented in the case of Class 3 and 4 activities.
-31
-
-814.912
-
-Protection of the Ecological Balance
 
 2 The special safety measures in Annex 4 number 2.1 apply mutatis mutandis.
 
-32
+30
 
 Containment Ordinance
 
@@ -2778,16 +2769,16 @@ Annex 5
 (Art. 34)
 
 Amendment of Current Legislation
-…25
+…26
 
-25
+26
 
 These amendments may be consulted under AS 2012 2777.
 
-33
+31
 
 814.912
 
-34
+32
 
 Protection of the Ecological Balance

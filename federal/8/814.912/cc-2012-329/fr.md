@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/329"
 title: "Ordonnance du 9 mai 2012 sur l'utilisation des organismes en milieu confiné (Ordonnance sur l'utilisation confinée, OUC)"
 short: "OUC"
 lang: "fr"
-version: "2012-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20120601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-329-20120601-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/329/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-329-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,18 @@ sur l’utilisation des organismes en milieu confiné
 814.912
 
 (Ordonnance sur l’utilisation confinée, OUC)
-du 9 mai 2012 (Etat le 1er juin 2012)
+du 9 mai 2012 (Etat le 1er janvier 2020)
 
 Le Conseil fédéral suisse,
 vu les art. 29b, al. 2 et 3, 29f, 38, al. 3, 39, al. 1, 41, al. 2 et 3, 44, al. 3, 46, al. 2 et 3,
 48, al. 2, et 59b de la loi du 7 octobre 1983 sur la protection de l’environnement
 (LPE)1,
-vu les art. 10, al. 2, 14, 19, 20, 24, al. 2 et 3, 25 et 34 de la loi du 21 mars 2003
+vu les art. 10, al. 2, 14, 19, 20, 24, al. 2 et 3, 25, et 34 de la loi du 21 mars 2003
 sur le génie génétique (LGG)2,
-vu les art. 29c, al. 2 et 3, et 29d de la loi du 18 décembre 1970 sur les épidémies3
-et en application des art. 8, let. g, h et l, ainsi que 19, al. 4, de la Convention
-du 5 juin 1992 sur la diversité biologique4,
+vu les art. 26, al. 2 et 3, 29 et 78, al. 1, de la loi du 28 septembre 2012
+sur les épidémies3,
+en exécution des art. 8, let. g, h et l, et 19, al. 4, de la Convention
+du 5 juin 1992 sur la diversité biologique4,5
 arrête:
 
 Chapitre 1
@@ -55,7 +56,7 @@ particulier l’utilisation d’organismes génétiquement modifiés, pathogène
 quement par les art. 4, 15 et 25.
 3 L’utilisation d’organismes dans l’environnement est réglée par l’ordonnance du
 
-10 septembre 2008 sur la dissémination dans l’environnement5.
+10 septembre 2008 sur la dissémination dans l’environnement6.
 
 RO 2012 2777
 1
@@ -67,6 +68,9 @@ RS 818.101
 4
 RS 0.451.43
 5
+Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+6
 RS 814.911
 
 1
@@ -77,24 +81,35 @@ Protection de l’équilibre écologique
 
 4 La protection de la population et de l’environnement des graves dommages résul-
 
-tant d’accidents majeurs avec des microorganismes est réglée par l’ordonnance du
-27 février 1991 sur la protection contre les accidents majeurs6.
+tant d’accidents majeurs impliquant des organismes est régie par l’ordonnance du
+27 février 1991 sur la protection contre les accidents majeurs7.8
 5 La protection des travailleurs qui utilisent des microorganismes est réglée par
 
 l’ordonnance du 25 août 1999 sur la protection des travailleurs contre les risques liés
-aux microorganismes7.
-6 La présente ordonnance ne s’applique pas à l’utilisation d’organismes au sens de
+aux microorganismes9.
+6 La présente ordonnance ne s’applique pas à l’utilisation d’organismes:
 
-l’ordonnance du 17 octobre 2001 sur les essais cliniques de produits thérapeutiques8.
+a.
+
+au sens de l’ordonnance du 20 septembre 2013 sur les essais cliniques10;
+
+b.
+
+dans le cadre d’un usage personnel de dispositifs médicaux destinés au diagnostic in vitro dont la remise est autorisée en vertu de l’art. 17, al. 3, de
+l’ordonnance du 17 octobre 2001 sur les dispositifs médicaux11.12
+
 Art. 3
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 
-6
 7
 8
+9
+10
+11
+12
 
 2
 
@@ -123,25 +138,34 @@ exotiques qui sont aussi génétiquement modifiés;
 e.
 
 organismes pathogènes, les organismes qui peuvent provoquer des maladies
-chez l’être humain, les animaux et les plantes domestiqués, la flore et la faune sauvages ou chez d’autres organismes ainsi que les organismes exotiques
-qui sont aussi pathogènes;
+chez l’être humain, les animaux et les plantes domestiqués, la flore et la
+faune sauvages ou chez d’autres organismes ainsi que les organismes exotiques qui sont aussi pathogènes;
 
 f.
 
 organismes exotiques, les organismes d’une espèce, d’une sous-espèce ou
 d’une unité taxonomique de niveau inférieur:
-1. dont l’aire de répartition naturelle ne se situe ni en Suisse, ni dans les
-autres pays de l’AELE ou dans les Etats membres de l’UE (sans les territoires d’outre-mer), et
-2. qui n’ont pas fait l’objet, pour leur utilisation dans l’agriculture ou
-l’horticulture productrice, d’une sélection telle que leur capacité de survie dans la nature en est diminuée;
 
 RS 814.012
+Nouvelle teneur selon le ch. III 2 de l’O du 29 avr. 2015, en vigueur depuis le
+1er juin 2015 (RO 2015 1337).
 RS 832.321
-RS 812.214.2
+RS 810.305
+RS 812.213
+Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
 
-Utilisation confinée
+O sur l’utilisation confinée
+
+1.
+2.
 
 814.912
+
+dont l’aire de répartition naturelle ne se situe ni en Suisse, ni dans les
+autres pays de l’AELE ou dans les États membres de l’UE (sans les territoires d’outre-mer), et
+qui n’ont pas fait l’objet, pour leur utilisation dans l’agriculture ou
+l’horticulture productrice, d’une sélection telle que leur capacité de survie dans la nature en est diminuée;
 
 g.
 
@@ -159,7 +183,11 @@ avec l’être humain ou l’environnement;
 
 i.
 
-utilisation, toute opération volontaire impliquant des organismes, en particulier l’emploi, le traitement, la multiplication, la modification, la mise en évidence, le transport, le stockage ou l’élimination.
+utilisation, toute opération volontaire impliquant des organismes, en particulier l’emploi, le traitement, la multiplication, la modification, la mise en évidence, le transport, le stockage ou l’élimination;
+
+j.13 utilisation à des fins malveillantes, toute opération impliquant des organismes soumis au confinement obligatoire dans le cadre de laquelle l’être
+humain, les animaux, l’environnement ou la diversité biologique et
+l’utilisation durable de ses éléments sont menacés ou affectés de façon intentionnelle et illicite.
 
 Chapitre 2
 Exigences relatives à l’utilisation d’organismes en milieu confiné
@@ -181,30 +209,14 @@ b.
 ne portent pas atteinte à la diversité biologique ni à l’utilisation durable de
 ses éléments.
 
-2 Il y a lieu de respecter les directives ainsi que les instructions et les recommandati-
+2 Il y a lieu de respecter les directives ainsi que les instructions et les recommanda-
 
-ons des fournisseurs.
-3 Le respect du devoir de diligence doit être attesté par une documentation claire.
+tions des fournisseurs.
 
-Cette documentation doit être conservée pendant les dix ans suivant l’achèvement de
-l’activité et doit être présentée sur demande aux autorités d’exécution.
-Art. 5
+13
 
-Confinement obligatoire et évaluation préalable
-
-1 Les organismes suivants doivent être utilisés en milieu confiné sauf s’ils peuvent
-
-être utilisés dans l’environnement en vertu de l’ordonnance du 10 septembre 2008
-sur la dissémination dans l’environnement9, de l’ordonnance du 12 mai 2010 sur les
-produits phytosanitaires10 ou de l’ordonnance du 18 mai 2005 sur les produits biocides11:
-
-9
-10
-11
-
-RS 814.911
-RS 916.161
-RS 813.12
+Introduite par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
 
 3
 
@@ -212,6 +224,19 @@ RS 813.12
 
 Protection de l’équilibre écologique
 
+3 Le respect du devoir de diligence doit être attesté par une documentation claire.
+Cette documentation doit être conservée pendant les dix ans suivant l’achèvement de
+l’activité et doit être présentée sur demande aux autorités d’exécution.
+
+Art. 5
+
+Confinement obligatoire et évaluation préalable
+
+1 Les organismes suivants doivent être utilisés en milieu confiné sauf s’ils peuvent
+
+être utilisés dans l’environnement en vertu de l’ordonnance du 10 septembre 2008
+sur la dissémination dans l’environnement14, de l’ordonnance du 12 mai 2010 sur les
+produits phytosanitaires15 ou de l’ordonnance du 18 mai 2005 sur les produits biocides16:
 a.
 
 organismes génétiquement modifiés;
@@ -220,14 +245,15 @@ b.
 
 organismes pathogènes;
 
-c.
-
-petits invertébrés exotiques, organismes exotiques envahissants au sens de
-l’annexe 2 de l’ordonnance du 10 septembre 2008 sur la dissémination dans
-l’environnement et organismes nuisibles particulièrement dangereux au sens
-des annexes 1, 2 et 6 de l’ordonnance du 27 octobre 2010 sur la protection
-des végétaux12 (organismes exotiques soumis au confinement obligatoire).
-
+c.17 organismes exotiques soumis au confinement obligatoire:
+1. petits invertébrés exotiques,
+2. organismes exotiques envahissants au sens de l’annexe 2 de l’ordonnance sur la dissémination dans l’environnement, et
+3. organismes qui sont considérés comme des organismes nuisibles particulièrement dangereux au sens de l’ordonnance édictée par le Département fédéral de l’économie, de la formation et de la recherche et par le
+Département fédéral de l’environnement, des transports, de l’énergie et
+de la communication en vertu des art. 4, al. 3, 24, al. 2, et 29, al. 2, de
+l’ordonnance du 31 octobre 2018 sur la santé des végétaux18, et organismes qui sont considérés comme des organismes de quarantaine potentiels au sens de l’ordonnance édictée par l’Office fédéral de
+l’agriculture (OFAG) ou par l’Office fédéral de l’environnement
+(OFEV) en vertu de l’art. 5, al. 2, de l’ordonnance sur la santé des végétaux.
 2 Quiconque utilise des organismes en milieu confiné est tenu d’étudier et d’évaluer
 
 au préalable le risque lié à la présence de ces organismes (attribution des organismes
@@ -237,6 +263,74 @@ impliquant des organismes (classification des activités).
 
 confiné est tenu de s’assurer au préalable, au moyen d’une pesée des intérêts au sens
 de l’art. 8 de la LGG, que l’intégrité des organismes vivants est respectée.
+
+14
+15
+16
+17
+18
+
+4
+
+RS 814.911
+RS 916.161
+RS 813.12
+Nouvelle teneur selon l’annexe 8 ch. 4 de l’O du 31 oct. 2018 sur la santé des végétaux,
+en vigueur depuis le 1er janv. 2020 (RO 2018 4209).
+RS 916.20
+
+O sur l’utilisation confinée
+
+Art. 5a19
+
+814.912
+
+Détection primaire en dehors du milieu confiné
+
+1 En cas d’apparition naturelle répétée ou de dissémination volontaire, involontaire
+
+ou présumée d’un organisme pathogène susceptible de causer un préjudice important, sa détection primaire peut exceptionnellement être effectuée en dehors du
+milieu confiné si:
+a.
+
+elle ne met pas en danger l’être humain, les animaux, l’environnement ou la
+diversité biologique;
+
+b.
+
+les analyses sont réalisées en complément d’une évaluation de la situation;
+
+c.
+
+les mesures de sécurité appropriées sont respectées, et
+
+d.
+
+la fiabilité des systèmes de détection rapide employés est garantie.
+
+2 La détection au sens de l’al. 1 n’est autorisée que pour les collaborateurs justifiant
+
+d’une expertise spécifique des autorités compétentes suivantes:
+a.
+
+les services cantonaux d’intervention en cas d’événements B au sens de
+l’art. 3, let. e, de l’ordonnance du 29 avril 2015 sur les laboratoires de microbiologie20;
+
+b.
+
+les organes de la police des épizooties en cas de mesures de lutte au sens de
+l’art. 63 de l’ordonnance du 27 juin 1995 sur les épizooties21;
+
+c.
+
+les services phytosanitaires fédéraux ou cantonaux en cas de mesures de précaution au sens de l’art. 10, de surveillance au sens de l’art. 18 ou d’enquête
+au sens de l’art. 19 de l’ordonnance du 31 octobre 2018 sur la santé des végétaux (OSaVé)22;
+
+d.
+
+les entreprises agréées en vertu de l’art. 76 OSaVé en cas d’examens au sens
+de l’art. 84 de celle-ci.
+
 Art. 6
 
 Attribution des organismes à des groupes
@@ -251,6 +345,12 @@ ses éléments. On tiendra compte à cet effet des critères énoncés à l’an
 2 Pour évaluer le risque étudié, on attribuera les organismes à l’un des groupes
 
 suivants sur la base des critères énoncés à l’annexe 2.1, ch. 2:
+
+19
+20
+21
+22
+
 a.
 
 groupe 1: organismes dont la présence implique un risque nul ou négligeable;
@@ -263,30 +363,29 @@ c.
 
 groupe 3: organismes dont la présence implique un risque modéré;
 
+Introduit par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+RS 818.101.32
+RS 916.401
+RS 916.20
+
+5
+
+814.912
 d.
+
+Protection de l’équilibre écologique
 
 groupe 4: organismes dont la présence implique un risque élevé.
 
 3 Si certains organismes ont déjà été attribués à des groupes dans la liste prévue à
 
 l’art. 26, il n’est pas nécessaire de procéder une nouvelle fois à une étude et à une
-évaluation du risque, à moins que certains indices ne laissent supposer que la
-présence de ces organismes implique un risque plus important ou moindre qu’estimé
+évaluation du risque, à moins que certains indices ne laissent supposer que la présence de ces organismes implique un risque plus important ou moindre qu’estimé
 précédemment. Lorsque des connaissances nouvelles importantes sont disponibles,
 le risque doit dans tous les cas faire l’objet d’une nouvelle étude et d’une nouvelle
 évaluation.
-
-12
-
-4
-
-RS 916.20
-
-Utilisation confinée
-
 Art. 7
-
-814.912
 
 Classification des activités
 
@@ -322,7 +421,7 @@ naissances nouvelles importantes sont acquises.
 
 l’évaluation du risque au sens de la présente ordonnance peuvent être combinées à
 l’évaluation du risque au sens des art. 5 à 7 de l’ordonnance du 25 août 1999 sur la
-protection des travailleurs contre les risques liés aux microorganismes13.
+protection des travailleurs contre les risques liés aux microorganismes23.
 
 Section 2
 Exigences relatives à l’utilisation d’organismes génétiquement modifiés,
@@ -336,6 +435,16 @@ Notification des activités de classe 1
 
 quement modifiés est tenu de les notifier sous une forme globale au plus tard à leur
 début.
+23
+
+6
+
+RS 832.321
+
+O sur l’utilisation confinée
+
+814.912
+
 2 Toute modification d’activités notifiées sous une forme globale ainsi que leur
 
 cessation doivent être notifiées.
@@ -350,28 +459,18 @@ confinement obligatoire est tenu de la notifier au plus tard à son début.
 2 Toute modification technique ou administrative de l’activité notifiée ainsi que sa
 
 cessation doivent être notifiées.
-13
-
-RS 832.321
-
-5
-
-814.912
-
-Protection de l’équilibre écologique
-
 3 Si une autorisation au sens de l’art. 49, al. 2, de l’ordonnance du 27 juin 1995 sur
 
-les épizooties (OFE)14 est requise, elle doit être disponible avant le début de
+les épizooties (OFE)24 est requise, elle doit être disponible avant le début de
 l’activité.
 Art. 10
 
 Autorisation des activités des classes 3 et 4
 
-1 Quiconque entend réaliser une activité de classe 3 ou 4 avec des organismes
+1 Quiconque entend réaliser une activité de classe 3 ou 4 avec des organismes géné-
 
-génétiquement modifiés, des organismes pathogènes ou des organismes exotiques
-soumis au confinement obligatoire doit demander une autorisation.
+tiquement modifiés, des organismes pathogènes ou des organismes exotiques soumis
+au confinement obligatoire doit demander une autorisation.
 2 Toute modification technique d’une activité autorisée requiert une nouvelle autorisation.
 3 Toute modification administrative doit être notifiée.
 
@@ -387,9 +486,9 @@ Bureau de biotechnologie de la Confédération.
 requises au sens de l’annexe 3. Dans ces informations, les étapes de travail et les
 méthodes apparentées peuvent être réunies en fonction de leur type, de leur ampleur
 et de leur but.
-3 Les informations peuvent être saisies directement dans la base de données électro-
+3 Les informations doivent être saisies directement dans la base de données électro-
 
-niques mise à disposition par le Bureau de biotechnologie de la Confédération.
+niques ECOGEN visée à l’art. 27a.25
 Art. 12
 
 Mesures de sécurité
@@ -399,32 +498,35 @@ Mesures de sécurité
 organismes pathogènes ou des organismes exotiques soumis au confinement obligatoire est tenu:
 a.
 
+24
+25
+
 de garantir, pour les activités des classes 1 et 2, que tout échappement
 d’organismes sera réduit au point de ne pas mettre en danger l’être humain,
-les animaux ou l’environnement ni la diversité biologique et l’utilisation
-durable de ses éléments;
 
+RS 916.401
+Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+
+7
+
+814.912
+
+Protection de l’équilibre écologique
+
+les animaux ou l’environnement ni la diversité biologique et l’utilisation durable de ses éléments;
 b.
 
 de garantir, pour les activités des classes 3 et 4, que ces organismes ne
 s’échapperont pas.
 
-2 Les mesures de sécurité générales prévues à l’annexe 4 ainsi que les mesures de
-sécurité particulières requises selon le type d’installation et la classe d’activité
-doivent être prises et un programme de sécurité de l’entreprise doit être établi. Les
-mesures de sécurité prises doivent tenir compte du risque étudié dans le cas donné et
-correspondre à l’état de la technique en matière de sécurité.
+2 Les mesures de sécurité générales visées à l’annexe 4 et les mesures de sécurité
+
+particulières requises selon le type d’installation et la classe d’activité doivent être
+prises et un programme de sécurité de l’entreprise doit être établi. Celui-ci doit tenir
+compte de manière appropriée de l’éventuel potentiel d’utilisation à des fins malveillantes. Les mesures de sécurité prises doivent tenir compte du risque étudié dans le
+cas donné et correspondre à l’état de la technique en matière de sécurité.26
 3 L’office fédéral compétent peut décider dans certains cas particuliers que:
-
-14
-
-6
-
-RS 916.401
-
-Utilisation confinée
-
-814.912
 
 a.
 
@@ -469,6 +571,10 @@ le dépôt de sûretés d’un montant équivalent.
 
 3 Sont exemptés de l’obligation de fournir des garanties:
 
+26
+
+8
+
 a.
 
 la Confédération et ses collectivités et établissements de droit public;
@@ -478,7 +584,14 @@ b.
 les cantons ainsi que leurs collectivités et établissements de droit public,
 pour autant que les premiers répondent des engagements des seconds.
 
+Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+
+O sur l’utilisation confinée
+
 Art. 14
+
+814.912
 
 Début, suspension et expiration de la garantie
 
@@ -496,17 +609,11 @@ Transport
 1 Quiconque transporte des organismes génétiquement modifiés ou pathogènes doit
 
 observer les dispositions nationales et internationales relatives au transport, notamment celles concernant l’emballage et l’étiquetage.
-2 Lorsqu’un transport d’organismes génétiquement modifiés, d’organismes pathogè-
+2 Lorsqu’un transport d’organismes génétiquement modifiés, d’organismes patho-
 
-nes ou d’organismes exotiques soumis au confinement obligatoire n’est pas régi par
-7
-
-814.912
-
-Protection de l’équilibre écologique
-
-les prescriptions de l’al. 1, il faut garantir que tout échappement d’organismes sera,
-en fonction du risque, réduit ou évité.
+gènes ou d’organismes exotiques soumis au confinement obligatoire n’est pas régi
+par les prescriptions de l’al. 1, il faut garantir que tout échappement d’organismes
+sera, en fonction du risque, réduit ou évité.
 3 Le fournisseur est tenu de communiquer au preneur les informations suivantes:
 
 a.
@@ -530,14 +637,26 @@ Communication des événements
 lors de l’utilisation d’organismes en milieu confiné:
 a.
 
-des organismes sont parvenus dans l’environnement alors que leur échappement aurait dû avoir été empêché conformément à l’art. 12, al. 1; ou
+des organismes sont parvenus dans l’environnement alors que leur échappement aurait dû avoir été empêché conformément à l’art. 12, al. 1;
 
 b.
 
 il y a eu un risque concret que des organismes s’échappent lors d’activités
-des classes 3 et 4.
+des classes 3 et 4, ou
 
+c.27 il existe un soupçon concret d’utilisation à des fins malveillantes.
 2 Les cantons informent l’office fédéral compétent des événements communiqués.
+
+27
+
+Introduite par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+
+9
+
+814.912
+
+Protection de l’équilibre écologique
 
 Chapitre 3 Tâches des autorités
 Section 1
@@ -551,15 +670,11 @@ Bureau de biotechnologie de la Confédération
 l’environnement (OFEV).
 2 Les tâches administratives de ce bureau sont les suivantes:
 
-15
-
-8
-
 a.
 
 recevoir les notifications et les demandes d’autorisation prévues aux art. 8 à
 12 ainsi que les notifications au sens de l’ordonnance du 25 août 1999 sur la
-protection des travailleurs contre les risques liés aux microorganismes15;
+protection des travailleurs contre les risques liés aux microorganismes28;
 
 b.
 
@@ -578,21 +693,17 @@ d.
 publier le dépôt des notifications et des demandes d’autorisation dans la
 Feuille fédérale et rendre accessibles au public les informations non confidentielles;
 
-RS 832.321
-
-Utilisation confinée
-
-814.912
-
 e.
 
 assurer le suivi des dossiers concernant les notifications et les demandes
 d’autorisation;
 
-f.
+f.29 gérer la base de données électroniques ECOGEN visée à l’art. 27a;
 
-gérer une base de données électroniques dans laquelle sont saisis les documents des notifications et des demandes d’autorisation, ainsi que ceux liés à
-l’exécution;
+28
+29
+
+10
 
 g.
 
@@ -617,8 +728,15 @@ j.
 
 recevoir de la part des cantons les informations et les rapports relatifs aux
 contrôles qu’ils effectuent au sens de l’art. 23, les transmettre immédiatement aux offices fédéraux compétents et établir chaque année une vue
-d’ensemble des activités de contrôle menées en vertu de la présente ordonnance.
+RS 832.321
+Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
 
+O sur l’utilisation confinée
+
+814.912
+
+d’ensemble des activités de contrôle menées en vertu de la présente ordonnance.
 Art. 18
 
 Office fédéral compétent et services spécialisés
@@ -642,7 +760,7 @@ a.
 pour toutes les activités, l’OFSP, l’OFEV, la Commission fédérale d’éthique
 pour la biotechnologie dans le domaine non humain (CENH), le service
 compétent désigné par le canton ainsi que, à sa demande, le Secrétariat
-d’Etat à l’économie (SECO);
+d’État à l’économie (SECO);
 
 b.
 
@@ -657,34 +775,51 @@ l’art. 12, al. 3, la CFSB;
 d.
 
 pour les activités impliquant des organismes pathogènes pour les animaux,
-l’Office vétérinaire fédéral (OVF);
+l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+(OSAV)30;
 
-9
-
-814.912
 e.
-
-Protection de l’équilibre écologique
 
 pour les activités impliquant des organismes pathogènes pour les plantes ou
 des organismes exotiques soumis au confinement obligatoire, l’Office fédéral de l’agriculture (OFAG).
 
-3 Lorsque l’OFSP, l’OFEV, l’OFAG ou l’OVF sont des services spécialisés, l’office
+3 Lorsque
 
-fédéral compétent prend la décision avec leur accord pour autant que se pose la
-question de la conformité aux lois à exécuter par ces offices.
+l’OFSP, l’OFEV, l’OFAG ou l’OSAV sont des services spécialisés,
+l’office fédéral compétent prend la décision avec leur accord pour autant que se pose
+la question de la conformité aux lois à exécuter par ces offices.
+
 4 Pour les activités avec des épizooties hautement contagieuses au sens de l’art. 2 de
 
-l’OFE16 qu’il est prévu de réaliser en dehors de l’Institut de virologie et
-d’immunoprophylaxie (IVI), l’office fédéral compétent coordonne sa décision avec
-celle de l’OVF selon l’art. 49, al. 2, OFE.
+l’OFE31 qu’il est prévu de réaliser en dehors de l’Institut de virologie et
+d’immunologie32 (IVI), l’office fédéral compétent coordonne sa décision avec celle
+de l’OSAV selon l’art. 49, al. 2, OFE.
 Art. 19
 
 Procédure de notification
 
-1 L’office fédéral compétent vérifie si les exigences au sens des art. 4 à 7 sont
+1 L’office fédéral compétent vérifie si les exigences au sens des art. 4 à 7 sont rem-
 
-remplies. Ce faisant, il tient compte des avis éventuels des services spécialisés.
+plies. Ce faisant, il tient compte des avis éventuels des services spécialisés.
+
+30
+
+31
+32
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a
+été tenu compte de cette mod. dans tout le texte.
+RS 916.401
+La désignation de l’unité administrative a été adaptée au 1er mai 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+
+11
+
+814.912
+
+Protection de l’équilibre écologique
+
 2 Il peut interdire l’activité entièrement ou partiellement s’il a des raisons de penser
 que les exigences au sens des art. 4 à 7 ne sont pas remplies. Il transmet sa décision
 à l’auteur de la notification, aux services spécialisés et au Bureau de biotechnologie
@@ -692,8 +827,8 @@ de la Confédération dans les 90 jours suivant la confirmation que le dossier e
 complet.
 3 S’il ne rend pas de décision dans le délai fixé, les activités de classe 1 soumises à
 
-notification sont considérées comme compatibles avec la présente ordonnance, sous
-réserve de nouvelles connaissances importantes.
+notification et les modifications d’activités de classe 2 déjà notifiées sont considérées comme compatibles avec la présente ordonnance, sous réserve de nouvelles
+connaissances importantes.33
 Art. 20
 
 Procédure d’autorisation
@@ -701,11 +836,9 @@ Procédure d’autorisation
 1 L’office fédéral compétent vérifie si les exigences au sens des art. 4 à 7 et 13 sont
 
 remplies. Ce faisant, il tient compte des avis émis par les services spécialisés.
-2 Il
+2 Il prend la décision concernant l’autorisation dans les 90 jours qui suivent la con-
 
-prend la décision concernant l’autorisation dans les 90 jours qui suivent la
-confirmation que le dossier est complet. L’autorisation est valable cinq ans au maximum.
-
+firmation que le dossier est complet. L’autorisation est valable cinq ans au maximum.
 3 En cas de danger imminent, en particulier lorsqu’un diagnostic rapide de nouveaux
 
 microorganismes s’impose, l’office fédéral compétent peut, après avoir examiné
@@ -721,17 +854,6 @@ mesures de sécurité particulières
 
 1 L’office fédéral compétent délivre, dans les 90 jours qui suivent la confirmation
 que le dossier est complet, l’autorisation de déroger à certaines mesures de sécurité
-
-16
-
-10
-
-RS 916.401
-
-Utilisation confinée
-
-814.912
-
 particulières si les conditions (art. 12, al. 3, let. a) sont remplies. Pour ce faire, il
 tient compte des avis émis par les services spécialisés.
 2 Il transmet sa décision au requérant, aux services spécialisés ainsi qu’au Bureau de
@@ -750,6 +872,14 @@ présente section sont prolongés en conséquence.
 présente section, il en informe le notifiant ou le requérant ainsi que les services
 spécialisés avant l’expiration du délai et communique la date à laquelle il compte
 rendre sa décision.
+33
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+
+O sur l’utilisation confinée
 
 Section 2
 
@@ -758,6 +888,8 @@ Surveillance dans les entreprises
 Art. 23
 
 Tâche des cantons
+
+814.912
 
 1 Les cantons surveillent le respect du devoir de diligence, de l’obligation de mener
 
@@ -799,13 +931,6 @@ en informe le Bureau de biotechnologie de la Confédération.
 6 Les cantons coordonnent dans la mesure du possible les contrôles résultant de la
 
 présente ordonnance avec ceux d’autres actes législatifs.
-
-11
-
-814.912
-
-Protection de l’équilibre écologique
-
 7 Ils rendent compte chaque année de leurs activités de contrôle au Bureau de bio-
 
 technologie de la Confédération. Ils utilisent pour ce faire le modèle de document
@@ -822,7 +947,13 @@ canton.
 
 activité faisant simplement l’objet d’une documentation doit être notifiée ou autorisée.
 
+13
+
+814.912
+
 Section 3
+
+Protection de l’équilibre écologique
 
 Surveillance du transport
 
@@ -834,18 +965,24 @@ Section 4
 
 Collecte, traitement et confidentialité des informations
 
-Art. 26
+Art. 2634
 
 Liste des organismes classés
 
-1 L’OFEV tient, avec l’approbation de l’OFSP, du SECO, de l’OVF, de l’OFAG et
+1 L’OFEV tient, avec l’approbation de l’OFSP, du SECO, de l’OSAV, de l’OFAG et
 
-de la CNA, et après avoir consulté la CFSB, une liste accessible au public dans
-laquelle figurent les organismes classés dans un des quatre groupes selon les critères
-de l’annexe 2.1.
-2 Ce faisant, il tient compte des listes existantes, en particulier de celles de l’Union
+de la CNA, et après consultation de la CFSB, une liste non exhaustive et accessible
+au public des organismes classés dans un des quatre groupes selon les critères de
+l’annexe 2.1.
+2 L’OFSP tient, avec l’approbation de l’OFEV et après consultation du SECO, de
 
-européenne et de ses Etats membres.
+l’OSAV, de l’OFAG, de l’Office fédéral de la protection de la population, de la
+CNA et de la CFSB, une liste non exhaustive et accessible au public d’organismes
+risquant particulièrement d’être utilisés à des fins malveillantes.
+3 Ce faisant, l’OFEV et l’OFSP tiennent compte des listes existantes, en particulier
+
+de celles de l’Union européenne et de ses États membres ainsi que d’organisations
+internationales.
 Art. 27
 
 Enquêtes
@@ -853,6 +990,61 @@ Enquêtes
 L’OFEV et l’OFSP peuvent mener des enquêtes sur toutes les activités impliquant
 des organismes génétiquement modifiés, pathogènes ou exotiques en milieu confiné,
 en particulier sur la nature, le nombre et le calendrier de ces activités.
+Art. 27a35
+
+Banque de données électroniques ECOGEN
+
+1 Dans la banque de données électroniques ECOGEN sont saisies et traitées les
+
+données nécessaires à la réalisation des tâches suivantes:
+
+34
+35
+
+14
+
+a.
+
+mener des procédures de notification et d’autorisation au sens des art. 19 et
+20;
+
+b.
+
+communiquer des événements au sens de l’art. 16, al. 2;
+
+c.
+
+transmettre des informations et des rapports concernant les contrôles réalisés
+au sens de l’art. 17, al. 2, let. j;
+Nouvelle teneur selon le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+Introduit par le ch. I de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+
+O sur l’utilisation confinée
+
+814.912
+
+d.
+
+fournir des renseignements au sens de l’art. 17, al. 2, let. h;
+
+e.
+
+effectuer d’autres tâches relatives à l’exécution de la présente ordonnance.
+
+2 Les personnes suivantes ont accès à ECOGEN et peuvent y traiter des données:
+
+a.
+
+les collaborateurs du Bureau de biotechnologie de la Confédération et les
+autorités compétentes au sens de l’art. 18, al. 1 et 2: pour ce qui est de leurs
+tâches respectives;
+
+b.
+
+les notifiants et les requérants: pour ce qui est des données qui les concernent.
+
 Art. 28
 
 Confidentialité des informations
@@ -860,13 +1052,6 @@ Confidentialité des informations
 1 Les autorités d’exécution de la présente ordonnance traitent confidentiellement les
 
 informations lorsque le maintien du secret présente un intérêt prépondérant digne de
-
-12
-
-Utilisation confinée
-
-814.912
-
 protection. Elles désignent les informations à traiter confidentiellement en cas de
 transmission à d’autres autorités.
 2 Est
@@ -878,7 +1063,7 @@ d’affaires et de fabrication.
 
 a.
 
-de désigner les informations à traiter confidentiellement; et
+de désigner les informations à traiter confidentiellement, et
 
 b.
 
@@ -922,9 +1107,15 @@ g.
 
 la classe de l’activité.
 
+15
+
+814.912
+
+Protection de l’équilibre écologique
+
 Section 5
 
-Emoluments
+Émoluments
 
 Art. 29
 
@@ -936,18 +1127,8 @@ Bureau de biotechnologie de la Confédération, de l’OFEV ou de l’OFSP, ou u
 décision de ces offices rendue en application de la présente ordonnance.
 2 Dans la mesure où la présente ordonnance ne contient pas de réglementation parti-
 
-culière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments17 s’appliquent.
-
-17
-
-RS 172.041.1
-
-13
-
-814.912
+culière, les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments36 s’appliquent.
 Art. 30
-
-Protection de l’équilibre écologique
 
 Calcul des émoluments
 
@@ -973,9 +1154,9 @@ examen des demandes d’autorisation au sens de l’art. 21
 
 100–4000
 
-2 L’émolument est calculé en fonction du travail fourni. Si le travail fourni est
+2 L’émolument est calculé en fonction du travail fourni. Si le travail fourni est ex-
 
-exceptionnellement important, l’émolument peut être augmenté de 50 % au plus.
+ceptionnellement important, l’émolument peut être augmenté de 50 % au plus.
 3 Pour l’examen de demandes de reconsidération, des émoluments allant jusqu’à
 
 50 % des taux fixés peuvent être perçus.
@@ -988,10 +1169,16 @@ Débours
 
 Sont réputés débours les frais supplémentaires afférents à une prestation donnée,
 notamment:
+
+36
+37
+
+16
+
 a.
 
 les indemnisations des membres des commissions extraparlementaires au
-sens de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration18;
+sens de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration37;
 
 b.
 
@@ -1002,7 +1189,14 @@ c.
 
 les frais afférents aux travaux que le Bureau de biotechnologie de la Confédération, l’OFEV ou l’OFSP confient à des tiers.
 
-Section 6:
+RS 172.041.1
+RS 172.010.1
+
+O sur l’utilisation confinée
+
+814.912
+
+Section 6
 Directives, formation et perfectionnement
 Art. 32
 1 L’OFEV et l’OFSP peuvent édicter ensemble des directives concernant l’exécution
@@ -1016,16 +1210,6 @@ Ils consultent au préalable les services spécialisés (art. 18, al. 2).
 et l’OFSP veillent ensemble, en associant notamment la CFSB, à
 l’organisation périodique de manifestations en vue de la formation et du perfectionnement des personnes qui effectuent des tâches en vertu de la présente ordonnance.
 
-18
-
-14
-
-RS 172.010.1
-
-814.912
-
-Utilisation confinée
-
 Chapitre 4
 
 Dispositions finales
@@ -1037,12 +1221,12 @@ Abrogation du droit en vigueur
 Les ordonnances suivantes sont abrogées:
 1.
 
-ordonnance du 25 août 1999 sur l’utilisation confinée19;
+ordonnance du 25 août 1999 sur l’utilisation confinée38;
 
 2.
 
 ordonnance du 15 octobre 2001 fixant les émoluments pour les prestations
-relevant de l’ordonnance sur l’utilisation confinée20.
+relevant de l’ordonnance sur l’utilisation confinée39.
 
 Art. 34
 
@@ -1067,35 +1251,51 @@ les mesures de sécurité doivent être modifiées en vertu de la présente ordo
 modifiés et menées jusqu’ici doit être remplacée par une notification globale au sens
 de l’art. 8 dans le délai d’un an à compter de l’entrée en vigueur de la présente
 ordonnance.
+
+38
+39
+
+[RO 1999 2783, 2003 4793 ch. I 3, 2006 4705 ch. II 82, 2007 4477 ch. IV 35,
+2008 4377 annexe 5 ch. 6]
+[RO 2001 2878]
+
+17
+
+814.912
+
+Protection de l’équilibre écologique
+
 4 Les activités impliquant des organismes exotiques soumis au confinement obliga-
 
 toire peuvent encore être poursuivies pendant une année à compter de l’entrée en
 vigueur de la présente ordonnance sans notification ni demande d’autorisation.
+Art. 35a40
+
+Disposition transitoire relative à la modification du 31 octobre 2018
+
+S’agissant des mauvaises herbes particulièrement dangereuses au sens de l’annexe 6
+de l’ordonnance du 27 octobre 2010 sur la protection des végétaux41, le confinement
+obligatoire selon l’art. 5, al. 1, let. c, demeurera en vigueur jusqu’au 31 décembre
+2023.
 Art. 36
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juin 2012.
 
-9 mai 2012
+40
+41
 
-Au nom du Conseil fédéral suisse:
-La présidente de la Confédération, Eveline Widmer-Schlumpf
-La chancelière de la Confédération, Corina Casanova
+18
 
-19
-20
+Introduit par l’annexe 8 ch. 4 de l’O du 31 oct. 2018 sur la santé des végétaux, en vigueur
+depuis le 1er janv. 2020 (RO 2018 4209).
+RO 2010 6167, 2011 3331, 2012 6385, 2014 4009, 2015 4567, 2016 2445 3215,
+2017 6141, 2018 2041
 
-[RO 1999 2783, 2003 4793 ch. I 3, 2006 4705 ch. II 82, 2007 4477 ch. IV 35,
-2008 4377 annexe 5 ch. 6]
-[RO 2001 2878]
-
-15
+O sur l’utilisation confinée
 
 814.912
-
-Protection de l’équilibre écologique
-
 Annexe 1
 (art. 3, let. d)
 
@@ -1104,18 +1304,15 @@ Définition des techniques de modification génétique
 
 a.
 
-les techniques de recombinaison de l’acide nucléique impliquant la formation de nouvelles combinaisons de matériel génétique par l’insertion de
-molécules d’acide nucléique produites en dehors d’un organisme, dans un
-virus, dans un plasmide bactérien ou dans tout autre système vecteur, ainsi
-que par leur incorporation dans un organisme récepteur, dans lequel elles ne
-sont pas présentes naturellement, mais où elles peuvent se reproduire;
+les techniques de recombinaison de l’acide nucléique impliquant la formation de nouvelles combinaisons de matériel génétique par l’insertion de molécules d’acide nucléique produites en dehors d’un organisme, dans un virus,
+dans un plasmide bactérien ou dans tout autre système vecteur, ainsi que par
+leur incorporation dans un organisme récepteur, dans lequel elles ne sont pas
+présentes naturellement, mais où elles peuvent se reproduire;
 
 b.
 
-les techniques impliquant l’incorporation directe, dans un organisme, de
-matériel génétique produit à l’extérieur de l’organisme, notamment la
-microinjection, la macroinjection et le microencapsulage, l’électroporation
-ou l’utilisation de microprojectiles;
+les techniques impliquant l’incorporation directe, dans un organisme, de matériel génétique produit à l’extérieur de l’organisme, notamment la microinjection, la macroinjection et le microencapsulage, l’électroporation ou
+l’utilisation de microprojectiles;
 
 c.
 
@@ -1131,9 +1328,6 @@ point de vue phylogénétique et qui peuvent échanger entre elles du matériel 
 sont pas considérés comme des techniques de modification génétique
 l’autoclonage d’organismes non pathogènes ainsi que les techniques suivantes,
 lorsqu’elles ne sont pas liées à l’utilisation de molécules d’acide nucléique recombinant ou d’organismes génétiquement modifiés:
-
-16
-
 a.
 
 la mutagenèse;
@@ -1159,20 +1353,22 @@ f.
 la modification du degré de ploïdie, aneuploïdie comprise, et l’élimination
 de chromosomes.
 
+19
+
 814.912
 
-Utilisation confinée
+Protection de l’équilibre écologique
 
 Annexe 2
 
-Etude et évaluation du risque
-Annexe 2.1
+Étude et évaluation du risque
+Annexe 2.142
 (art. 6 et 26)
 
 Attribution des organismes à des groupes
 1
 
-Etude du risque
+Étude du risque
 
 1 Pour étudier le risque, lié à la présence d’un organisme, pour l’être humain, les
 
@@ -1243,20 +1439,29 @@ organisme ou d’organismes étroitement apparentés (potentiel envahissant);
 q.
 
 l’existence de techniques appropriées pour rechercher, mettre en évidence,
-identifier, surveiller et combattre l’organisme concerné.
+identifier, surveiller et combattre l’organisme concerné;
+
+r.
+
+potentiel d’utilisation à des fins malveillantes.
 
 2 Pour étudier le risque lié à la présence d’un organisme génétiquement modifié, on
 
 tiendra compte tant de l’organisme donneur, de l’organisme récepteur, du matériel
-génétique introduit (insert) et du vecteur ou du système vecteur-récepteur que de
-l’organisme génétiquement modifié lui-même, en se fondant en particulier sur les
-critères suivants:
-17
+42
+
+20
+
+Mise à jour selon le ch. II de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+
+O sur l’utilisation confinée
 
 814.912
 
-Protection de l’équilibre écologique
-
+génétique introduit (insert) et du vecteur ou du système vecteur-récepteur que de
+l’organisme génétiquement modifié lui-même, en se fondant en particulier sur les
+critères suivants:
 a.
 
 la fonction des modifications génétiques;
@@ -1274,9 +1479,7 @@ d’un système de transfert, leur capacité de mobilisation et leur pouvoir inf
 
 d.
 
-les propriétés des séquences de l’acide nucléique, en particulier les effets
-régulateurs sur la croissance des cellules, le cycle cellulaire et le système
-immunitaire;
+les propriétés des séquences de l’acide nucléique, en particulier les effets régulateurs sur la croissance des cellules, le cycle cellulaire et le système immunitaire;
 
 e.
 
@@ -1294,9 +1497,66 @@ h.
 
 la pression de sélection du matériel génétique recombinant.
 
+3 Pour étudier le risque, lié à la présence d’un organisme exotique, pour l’être hu-
+
+main, les animaux et l’environnement, ainsi que pour la diversité biologique et
+l’utilisation durable de ses éléments, on tiendra compte en particulier des critères
+suivants:
+a.
+
+le cycle de vie et la reproduction, en particulier en ce qui concerne la reproduction asexuée, le temps de génération et le nombre de descendants;
+
+b.
+
+l’existence d’organismes hôtes dans l’environnement;
+
+c.
+
+les exigences en matière d’environnement et la capacité de survie, en particulier en ce qui concerne la tolérance au froid et la diapause;
+
+d.
+
+la contamination potentielle par des microorganismes susceptibles d’être pathogènes pour l’être humain, les animaux ou les plantes;
+
+e.
+
+l’invasivité et l’éviction d’espèces indigènes;
+
+f.
+
+le danger que présente l’organisme pour la santé de l’être humain, des animaux et des plantes en raison de son allergénicité, de sa pathogénicité, de sa
+toxicité ou de sa propriété de vecteur;
+
+g.
+
+l’atteinte à d’autres organismes, en particulier par une concurrence et une
+hybridation;
+
+h.
+
+la perturbation des cycles des matières;
+
+i.
+
+les effets sur les fonctions des écosystèmes;
+
+j.
+
+la résistance ou la sensibilité aux pesticides, aux herbicides ainsi qu’à
+d’autres agents;
+21
+
+814.912
+k.
+
 2
 
-Evaluation du risque
+Protection de l’équilibre écologique
+
+l’existence de techniques adéquates pour détecter et combattre l’organisme
+concerné dans l’environnement.
+
+Évaluation du risque
 
 1 Lors de l’évaluation du risque, il faut se fonder en principe sur les effets des orga-
 
@@ -1305,10 +1565,9 @@ nismes sur l’être humain, les animaux et les plantes sains.
 
 a.
 
-s’il est improbable qu’un organisme provoque une maladie chez l’être
-humain, les animaux ou les plantes ou qu’il cause d’autres dommages à
+s’il est improbable qu’un organisme provoque une maladie chez l’être humain, les animaux ou les plantes ou qu’il cause d’autres dommages à
 l’environnement ou à la diversité biologique et à l’utilisation durable de ses
-éléments; et
+éléments, et
 
 b.
 
@@ -1327,7 +1586,7 @@ que cette maladie ou ces dommages sont rarement graves;
 
 c.
 
-qu’une propagation de cet organisme est improbable; et
+qu’une propagation de cet organisme est improbable, et
 
 d.
 
@@ -1337,18 +1596,12 @@ qu’il existe normalement des mesures préventives ou thérapeutiques permettan
 
 a.
 
-18
-
 si un organisme peut provoquer une maladie grave chez l’être humain, les
 animaux ou les plantes ou causer d’autres dommages graves à l’environnement ou à la diversité biologique et à l’utilisation durable de ses éléments;
 
-Utilisation confinée
-
-814.912
-
 b.
 
-qu’une propagation de cet organisme est probable; et
+qu’une propagation de cet organisme est probable, et
 
 c.
 
@@ -1364,7 +1617,7 @@ l’environnement ou à la diversité biologique et à l’utilisation durable d
 
 b.
 
-qu’une propagation de cet organisme est très probable; et
+qu’une propagation de cet organisme est très probable, et
 
 c.
 
@@ -1373,34 +1626,41 @@ qu’il n’existe normalement aucune mesure préventive ou thérapeutique perme
 6 Si l’on ne peut savoir de manière claire, dans un cas particulier, auquel de deux
 groupes un organisme doit être attribué, le risque doit être évalué en pesant à la fois
 la gravité de la maladie et des dommages, la probabilité de la propagation ainsi que
+
+22
+
+O sur l’utilisation confinée
+
+814.912
+
 l’existence ou non de mesures de lutte préventives ou thérapeutiques. En cas de
 doute, l’organisme sera attribué au groupe supérieur.
 
-19
+23
 
 814.912
 
 Protection de l’équilibre écologique
 
-Annexe 2.2
+Annexe 2.243
 (art. 7)
 
 Classification des activités
 1
 
-Etude du risque
+Étude du risque
 
 Pour étudier le risque présenté par les activités prévues impliquant des organismes
 en milieu confiné, on tiendra compte en particulier des critères suivants en se fondant sur les groupes auxquels les organismes sont attribués:
 a.
 
-la nature, l’ampleur et le but de l’activité, par exemple le diagnostic, la
-recherche, la production ou le stockage;
+la nature, l’ampleur et le but de l’activité, par exemple le diagnostic, la recherche, la production ou le stockage;
 
 b.
 
-la dissémination géographique connue ou supposée, en Suisse, des organismes concernés et éventuellement du matériel génétique recombinant, sous
-une forme endémique, de manière naturelle, par colonisation, par reproduction ou par transfert génétique;
+la propagation géographique connue ou supposée et la fréquence, en Suisse,
+des organismes concernés ou de leurs hôtes et vecteurs et éventuellement du
+matériel génétique recombinant, sous une forme endémique, de manière naturelle, par colonisation, par reproduction ou par transfert génétique;
 
 c.
 
@@ -1413,12 +1673,32 @@ l’interaction des organismes concernés avec d’autres organismes et la parti
 
 e.
 
-la présence de l’hôte ou du vecteur en Suisse.
+la présence de l’hôte ou du vecteur en Suisse;
+
+f.
+
+l’influence de l’activité sur la pathogénicité, la détectabilité, la transmissibilité, la capacité de survie et de propagation, la virulence, la gamme d’hôtes
+ou le tropisme des organismes utilisés;
+
+g.
+
+l’influence de l’activité sur l’efficacité des vaccins, des antibiotiques, des
+agents antiviraux ou d’autres principes actifs à usage médical ou agricole
+contre des organismes pathogènes;
+
+h.
+
+le but de l’activité visant à produire de nouveaux organismes pathogènes ou
+de rétablir des organismes pathogènes éradiqués ou disparus;
+
+i.
+
+le potentiel d’utilisation des organismes pathogènes à des fins malveillantes.
 
 2
 2.1
 
-Evaluation du risque
+Évaluation du risque
 De manière générale
 
 1 La classe d’une activité correspond en règle générale au groupe auquel sont attri-
@@ -1427,6 +1707,18 @@ bués les organismes utilisés. Elle diffère toutefois du groupe auquel sont at
 organismes lorsque l’étude du risque met en évidence, en se fondant sur l’activité et
 sur les conditions de l’environnement, un risque sensiblement supérieur ou inférieur
 au groupe auquel ont été attribués les organismes.
+
+43
+
+24
+
+Mise à jour selon le ch. II de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
+
+O sur l’utilisation confinée
+
+814.912
+
 2 Une activité est attribuée à la classe 1 lorsque le risque qu’elle présente pour l’être
 
 humain, les animaux et l’environnement ainsi que pour la diversité biologique et
@@ -1439,13 +1731,6 @@ humain, les animaux et l’environnement ainsi que pour la diversité biologique
 l’utilisation durable de ses éléments est faible, en particulier lorsque l’échappement
 d’organismes hors du milieu confiné fait redouter pour ces biens protégés un effet
 réversible limité.
-
-20
-
-Utilisation confinée
-
-814.912
-
 4 Une activité est attribuée à la classe 3 lorsque le risque qu’elle présente pour l’être
 
 humain, les animaux et l’environnement ainsi que pour la diversité biologique et
@@ -1471,17 +1756,12 @@ En particulier
 a.
 
 les analyses d’échantillons de sol, d’eau, d’air ou de denrées alimentaires
-dans la mesure où il n’y a pas lieu de supposer que ces échantillons sont
-contaminés au point de présenter un risque accru pour l’être humain, les
-animaux ou l’environnement ni pour la diversité biologique et l’utilisation
-durable de ses éléments;
+dans la mesure où il n’y a pas lieu de supposer que ces échantillons sont contaminés au point de présenter un risque accru pour l’être humain, les animaux ou l’environnement ni pour la diversité biologique et l’utilisation durable de ses éléments;
 
 b.
 
 les analyses d’organismes des groupes 1 et 2 issus de matériel biologique
-clinique ou autre, lorsque des organismes y sont décelés en utilisant une
-méthode directe ou indirecte sans multiplication, ou alors en produisant un
-léger enrichissement effectué uniquement dans des récipients fermés;
+clinique ou autre, lorsque des organismes y sont décelés en utilisant une méthode directe ou indirecte sans multiplication, ou alors en produisant un léger enrichissement effectué uniquement dans des récipients fermés;
 
 c.
 
@@ -1492,18 +1772,39 @@ d’une longue pratique, aussi sûres que des organismes du groupe 1.
 2 Les analyses d’organismes issus de matériel biologique clinique ou autre à des fins
 
 de diagnostic, à l’exception des analyses au sens de l’al. 1, sont en règle générale
-attribuées à la classe 2. Si des organismes pathogènes du groupe 3 sont enrichis à
-des fins de diagnostic et qu’il en résulte un risque accru pour l’être humain, les
-animaux et l’environnement ainsi que pour la diversité biologique et l’utilisation
-durable de ses éléments, alors cette activité doit être attribuée à la classe 3. Si l’on
-travaille avec des organismes du groupe 4, l’activité doit être attribuée, dans tous les
-cas, à la classe 4.
+attribuées à la classe 2.
 
-21
+25
 
 814.912
 
 Protection de l’équilibre écologique
+
+3 Si des organismes pathogènes du groupe 3 sont enrichis à des fins de diagnostic et
+
+qu’il en résulte un risque accru pour l’être humain, les animaux et l’environnement
+ainsi que pour la diversité biologique et l’utilisation durable de ses éléments, cette
+activité doit être attribuée à la classe 3.
+4 Si l’on travaille avec des organismes du groupe 4, l’activité doit en principe être
+
+attribuée à la classe 4. Si un diagnostic primaire d’organismes du groupe 4 issus de
+matériel clinique non inactivé est effectué en utilisant une méthode directe ou indirecte sans multiplication, cette activité peut être attribuée à la classe 3. Si des analyses supplémentaires sont réalisées sur le même matériel d’origine que celui qui
+comporte les organismes du groupe 4, l’activité doit être attribuée, dans tous les cas,
+à la classe 4.
+5 Le diagnostic primaire d’organismes pathogènes pour les animaux des groupes 3
+
+ou 4 peut, pour ce qui est des dérogations visées à l’art. 49, al. 2, OFE44, être attribué
+à la classe 2 lorsqu’on peut supposer que les échantillons ne contiennent très probablement pas d’organismes pathogènes.
+
+44
+
+26
+
+RS 916.401
+
+814.912
+
+O sur l’utilisation confinée
 
 Annexe 3
 (art. 11, al. 2)
@@ -1516,9 +1817,7 @@ Informations requises pour la notification globale d’activités
 de classe 1 impliquant des organismes génétiquement modifiés
 La notification globale au sens de l’art. 8 comprend les informations suivantes:
 
-21
-
-22
+45
 
 a.
 
@@ -1537,15 +1836,17 @@ d.
 confirmation qu’une pesée des intérêts au sens de l’art. 8 de la LGG a été
 effectuée, dans le cas des activités impliquant des animaux génétiquement
 modifiés qui tombent dans le champ d’application de l’ordonnance du
-23 avril 2008 sur la protection des animaux21.
+23 avril 2008 sur la protection des animaux45.
 
 RS 455.1
 
+27
+
 814.912
 
-Utilisation confinée
+Protection de l’équilibre écologique
 
-Annexe 3.2
+Annexe 3.246
 
 Informations requises pour la notification et l’autorisation
 d’activités des classes 2 à 4
@@ -1585,19 +1886,21 @@ site et type de l’installation;
 e.
 
 confirmation de la garantie couvrant la responsabilité civile pour les activités
-des classes 3 et 4 impliquant des organismes génétiquement modifiés ou
-pathogènes (art. 13);
+des classes 3 et 4 impliquant des organismes génétiquement modifiés ou pathogènes (art. 13);
 
 f.
 
 confirmation qu’une pesée des intérêts au sens de l’art. 8 de la LGG a été
 effectuée, dans le cas des activités impliquant des animaux génétiquement
 modifiés qui tombent dans le champ d’application de l’ordonnance du
-23 avril 2008 sur la protection des animaux22.
+23 avril 2008 sur la protection des animaux47.
 
 3
 
-22
+46
+47
+
+28
 
 Informations techniques
 a.
@@ -1607,22 +1910,22 @@ et groupe auquel ils sont attribués, notamment aussi des organismes de référe
 
 b.
 
-description des activités, notamment des méthodes qui seront utilisées;
+description des activités, en particulier de leur but et des méthodes qui seront
+utilisées;
 
 c.
 
 volume maximal des milieux de culture pour les organismes à utiliser;
 
+Mise à jour selon le ch. II de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
 RS 455.1
 
-23
+O sur l’utilisation confinée
 
-814.912
 d.
 
-24
-
-Protection de l’équilibre écologique
+814.912
 
 description détaillée de l’étude et de l’évaluation du risque lié aux activités
 prévues, conformément à l’art. 7;
@@ -1634,12 +1937,20 @@ type de déchets et méthode d’élimination de ceux-ci;
 f.
 
 niveau de sécurité et mesures de sécurité prévus pour les activités et, le cas
-échéant, pour les différentes étapes de travail.
+échéant, pour les différentes étapes de travail;
 
-Utilisation confinée
+g.
+
+informations concernant la date et le lieu d’importation d’organismes des
+groupes 3 et 4 pathogènes pour l’homme.
+
+29
 
 814.912
-Annexe 4
+
+Protection de l’équilibre écologique
+
+Annexe 448
 (art. 12)
 
 Mesures de sécurité
@@ -1650,7 +1961,10 @@ Mesures de sécurité générales
 Les mesures de sécurité suivantes sont valables pour tous les types et classes
 d’activité:
 
-23
+48
+49
+
+30
 
 a.
 
@@ -1665,11 +1979,13 @@ de conduite qui s’y rapportent;
 
 c.
 
-l’affectation d’au moins une personne à la surveillance de la sécurité biologique; cette personne doit posséder des connaissances suffisantes, tant dans
-le domaine spécifique qu’en matière de sécurité, pour remplir sa mission;
-font notamment partie de ses tâches la mise en place, la mise à jour et la mise en œuvre du programme de sécurité, l’information, le conseil et la formation dispensés aux employés, la vérification du respect des règles de sécurité
-biologique et la communication avec les autorités pour ce qui concerne les
-notifications, les demandes d’autorisation, les mesures de sécurité et le programme de sécurité;
+l’affectation d’au moins une personne à la surveillance de la sécurité biologique et à la prévention de l’utilisation d’organismes à des fins malveillantes; cette personne doit posséder des connaissances et des compétences
+suffisantes, tant dans le domaine spécifique qu’en matière de sécurité, pour
+remplir sa mission; font notamment partie de ses tâches la mise en place, la
+mise à jour et la mise en œuvre du programme de sécurité, l’information, le
+conseil et la formation dispensés aux employés, la vérification du respect des
+règles de sécurité biologique ainsi que la communication avec les autorités
+pour ce qui concerne les notifications, les demandes d’autorisation, les mesures de sécurité et le programme de sécurité;
 
 d.
 
@@ -1679,7 +1995,7 @@ e.
 
 le respect des principes des bonnes pratiques microbiologiques au sens de
 l’annexe 3, ch. 1, al. 1, de l’ordonnance du 25 août 1999 sur la protection
-des travailleurs contre les risques liés aux microorganismes23, y compris la
+des travailleurs contre les risques liés aux microorganismes49, y compris la
 mise à disposition de douches et de dispositifs de décontamination pour le
 personnel;
 
@@ -1702,20 +2018,25 @@ i.
 
 la mise à disposition de produits et de méthodes de décontamination et de
 désinfection efficaces en cas de dissémination accidentelle d’organismes;
-
-j.
-
-les mesures contre les éventuels parasites et la vermine.
+Mise à jour selon le ch. II de l’O du 27 sept. 2019, en vigueur depuis le 1er janv. 2020
+(RO 2019 3131).
 RS 832.321
 
-25
+O sur l’utilisation confinée
 
 814.912
 
+j.
+
+les mesures contre les éventuels parasites et la vermine;
+
+k.
+
+des mesures appropriées visant à réduire autant que possible le risque préalablement identifié d’utilisation des organismes à des fins malveillantes,
+telles que la restriction de l’accès aux locaux et le recensement des personnes ayant accès aux organismes utilisés.
+
 2
 2.1
-
-Protection de l’équilibre écologique
 
 Mesures de sécurité particulières
 Activités impliquant des organismes génétiquement
@@ -1731,6 +2052,8 @@ b.
 
 qui correspondent aux techniques actuelles en matière de sécurité;
 
+bbis. qui tiennent compte de la possibilité d’une utilisation des organismes à des
+fins malveillantes;
 c.
 
 qui sont présentées dans le tableau ci-après par niveau de sécurité pour des
@@ -1762,9 +2085,16 @@ signifie que la mesure correspondante n’est pas requise.
 PSM II/III signifie «poste de sécurité microbiologique» des classes II/III.
 Filtre HEPA signifie «High Efficiency Particulate Air Filter» (filtre à particules en suspension
 dans l’air à haute efficacité).
+
+31
+
+814.912
+
 N°
 
 Mesures de sécurité
+
+Protection de l’équilibre écologique
 
 Niveau de sécurité
 1
@@ -1817,31 +2147,10 @@ P L
 G
 V
 
-26
-
-814.912
-
-Utilisation confinée
-
-N°
-
 3
-
-4
-
-Mesures de sécurité
 
 Animalerie séparée par une
 porte verrouillable
-
-Niveau de sécurité
-1
-
-2
-
-3
-
-4
 
 – –
 –
@@ -1878,6 +2187,8 @@ vertébrés
 P L
 G
 V
+
+4
 
 Accès à la zone de travail à
 travers un sas (local séparé)
@@ -1986,6 +2297,25 @@ P L
 G
 V
 
+32
+
+814.912
+
+O sur l’utilisation confinée
+
+N°
+
+Mesures de sécurité
+
+Niveau de sécurité
+1
+
+2
+
+3
+
+4
+
 9
 
 Locaux avec sols faciles
@@ -2027,25 +2357,6 @@ V
 P L
 G
 V
-
-27
-
-814.912
-
-N°
-
-Mesures de sécurité
-
-Protection de l’équilibre écologique
-
-Niveau de sécurité
-1
-
-2
-
-3
-
-4
 
 11
 
@@ -2183,10 +2494,29 @@ P –
 –
 –
 
+33
+
+814.912
+
+N°
+
 17
+
+Mesures de sécurité
 
 Exigences relatives à l’air
 sortant de la zone de confinement primaire
+
+Protection de l’équilibre écologique
+
+Niveau de sécurité
+1
+
+2
+
+3
+
+4
 
 – –
 –
@@ -2217,6 +2547,16 @@ empêcher la
 dissémination
 d’organismes
 
+18
+
+Ventilation de la zone de
+travail de manière à réduire
+autant que possible la contamination de l’air par les organismes
+
+– –
+–
+–
+
 [P] –
 –
 –
@@ -2229,34 +2569,13 @@ P –
 –
 –
 
-18
+19
 
-28
-
-Ventilation de la zone de
-travail de manière à réduire
-autant que possible la contamination de l’air par les organismes
-
-– –
-–
-–
-
-814.912
-
-Utilisation confinée
-
-N°
-
-Mesures de sécurité
-
-Niveau de sécurité
-1
-
-2
-
-3
-
-4
+Surfaces résistant à l’eau, aux
+P L
+acides, aux bases, aux solvants, G
+aux désinfectants et aux déconV
+taminants
 
 P L
 G
@@ -2278,14 +2597,8 @@ paillasse, sol,
 plafond et
 murs
 
-Equipement
-19
+Équipement
 
-Surfaces résistant à l’eau, aux
-P L
-acides, aux bases, aux solvants, G
-aux désinfectants et aux déV
-contaminants
 paillasse
 
 20
@@ -2348,14 +2661,33 @@ l’office fédéral
 compétent
 l’autorise.
 
+34
+
+814.912
+
+O sur l’utilisation confinée
+
+N°
+
 22
 
-23
+Mesures de sécurité
 
 Mesures contre la propagation
 d’aérosols
 
-Autoclave
+Niveau de sécurité
+1
+
+2
+
+3
+
+4
+
+– –
+–
+–
 
 P L
 G
@@ -2382,64 +2714,6 @@ empêcher la
 propagation
 d’aérosols
 
-[P] [L]
-[G]
-[V]
-
-[P] [L]
-[G]
-[V]
-
-[P] [L]
-[G]
-[V]
-
-P L
-G
-V
-
-disponible; en
-cas d’activités
-qui ne sont pas
-soumises à
-l’obligation de
-notifier, la
-mesure peut
-
-dans le
-bâtiment
-
-dans la zone
-de travail
-
-dans la zone
-de travail,
-autoclave à
-double entrée
-
-– –
-–
-–
-
-29
-
-814.912
-
-N°
-
-Mesures de sécurité
-
-Protection de l’équilibre écologique
-
-Niveau de sécurité
-1
-
-2
-
-3
-
-4
-
 – –
 –
 V
@@ -2460,13 +2734,9 @@ décontaminable
 
 décontaminable
 
-également être
-modifiée,
-remplacée ou
-omise sans
-autorisation de
-l’office fédéral
-compétent.
+23
+
+…
 
 24
 
@@ -2593,6 +2863,45 @@ P L
 G
 V
 
+Organisation du travail
+27
+
+28
+
+Tenue appropriée dans la zone
+de travail
+
+Équipement de protection
+individuelle
+Des mesures de protection adaptées à
+la personne doivent être prises en
+fonction de l’activité et des organismes
+utilisés.
+
+35
+
+814.912
+
+N°
+
+Mesures de sécurité
+
+Protection de l’équilibre écologique
+
+Niveau de sécurité
+1
+
+2
+
+3
+
+4
+
+29
+
+Désinfection régulière des
+postes de travail
+
 – –
 –
 –
@@ -2608,45 +2917,6 @@ V
 P L
 G
 V
-
-Organisation du travail
-27
-
-28
-
-Tenue appropriée dans la zone
-de travail
-
-Equipement de protection
-individuelle
-Des mesures de protection adaptées à
-la personne doivent être prises en
-fonction de l’activité et des organismes
-utilisés.
-
-29
-
-30
-
-Désinfection régulière des
-postes de travail
-
-814.912
-
-Utilisation confinée
-
-N°
-
-Mesures de sécurité
-
-Niveau de sécurité
-1
-
-2
-
-3
-
-4
 
 30
 
@@ -2727,72 +2997,17 @@ empêcher
 
 empêcher
 
-Inactivation des microorganismes présents dans le
-matériel, les déchets et les
-appareils contaminés, des
-animaux et des plantes ainsi
-que des solutions utilisées dans
-le processus lors d’activités de
-production «P»
+32
 
-– –
-–
-–
+Échappement d’éléments
+reproductifs de plantes par le
+biais de l’air ou de vecteurs
 
-P L
-G
-V
+33
 
-P L
-G
-V
+…
 
-P L
-G
-V
-
-élimination
-inoffensive
-
-dans le
-bâtiment
-(sauf si
-l’autoclave
-se trouve à un
-autre endroit,
-autorisé
-conformément
-à la mesure
-de sécurité
-n° 23);
-peuvent être
-éliminés
-comme
-déchets
-spéciaux:
-a. le matériel,
-les cadavres
-d’animaux et
-les échantillons de
-diagnostics
-contaminés,
-b. les cultures
-solides, avec
-l’autorisation
-de l’office
-fédéral
-compétent
-
-dans la zone
-dans la zone
-de travail; une de travail
-inactivation
-ailleurs dans le
-bâtiment n’est
-possible que si
-l’office fédéral
-compétent
-l’autorise.
+34
 
 Inactivation des milieux de
 culture en quantités importantes avant de les extraire des
@@ -2810,38 +3025,63 @@ P –
 –
 –
 
-32
-
-33
-
-34
-
-Echappement d’éléments
-reproductifs de plantes par le
-biais de l’air ou de vecteurs
-
 P –
 –
 –
 
-31
-
-814.912
-
-N°
-
-Protection de l’équilibre écologique
-
-Mesures de sécurité
-
 35
-
-2.2
 
 Réduire autant que possible ou
 empêcher l’échappement
 d’organismes durant le transport entre zones de travail à
 l’intérieur de l’entreprise
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+P L
+G
+V
+
+réduire autant
+que possible
+
+réduire autant
+que possible
+
+empêcher
+
+empêcher
+
+36
+
+814.912
+
+O sur l’utilisation confinée
+
+N°
+
+Mesures de sécurité
+
+36
+
+2.2
+
+Inactivation des microorganismes présents dans le matériel contaminé, les déchets et
+les appareils contaminés, des
+animaux et des plantes ainsi
+que des solutions utilisées dans
+le processus lors d’activités de
+production «P»
 
 Niveau de sécurité
 1
@@ -2852,31 +3092,92 @@ Niveau de sécurité
 
 4
 
-P L
+PL
 G
 V
 
-P L
-G
-V
+[P] [L]
+[G]
+[V]
 
-P L
-G
-V
+[P] [L]
+[G]
+[V]
 
-P L
-G
-V
+36
 
-réduire autant
-que possible
+Élimination
+inoffensive;
+inactivation de
+microorganismes génétiquement
+modifiés sur
+place ou élimination en tant
+que déchets
+spéciaux;
+les méthodes
+d’inactivation
+sont admises
+lorsque leur
+efficacité est
+démontrée.
 
-réduire autant
-que possible
+Autoclavage
+dans le bâtiment, peut être
+effectué en
+dehors de celui-ci lorsque
+l’office fédéral
+compétent
+l’autorise;
+d’autres
+méthodes
+d’inactivation
+équivalentes
+sont admises
+lorsque leur
+efficacité est
+démontrée;
+peuvent être
+éliminés en
+tant que
+déchets
+spéciaux:
+a. le matériel
+contaminé, les
+cadavres
+d’animaux et
+les échantillons de
+diagnostic,
+b. les cultures
+solides lorsque
+l’office fédéral
+compétent
+l’autorise.
 
-empêcher
-
-empêcher
+Autoclavage
+dans la zone
+de travail, peut
+être effectué
+ailleurs dans
+le bâtiment
+lorsque
+l’office fédéral
+compétent
+l’autorise;
+d’autres
+méthodes
+d’inactivation
+équivalentes
+sont admises
+lorsqu’elles
+sont validées;
+il est possible
+de renoncer à
+l’utilisation de
+l’autoclave
+lorsque
+l’office fédéral
+compétent
+l’autorise.
 
 Activités impliquant des organismes exotiques soumis
 au confinement obligatoire
@@ -2888,8 +3189,7 @@ toutes les voies de dissémination possibles, que l’échappement de ces organi
 a.
 
 sera limité pour les activités des classes 1 et 2, de manière à ne pas mettre en
-danger l’être humain, les animaux ou l’environnement et à ne pas porter
-atteinte à la diversité biologique ni à l’utilisation durable de ses éléments;
+danger l’être humain, les animaux ou l’environnement et à ne pas porter atteinte à la diversité biologique ni à l’utilisation durable de ses éléments;
 
 b.
 
@@ -2899,25 +3199,20 @@ sera empêché pour les activités des classes 3 et 4.
 
 s’appliquent par analogie.
 
-32
-
-Utilisation confinée
+37
 
 814.912
+
+Protection de l’équilibre écologique
+
 Annexe 5
 (art. 34)
 
 Modification du droit en vigueur
-…24
+…50
 
-24
+50
+
+38
 
 Les mod. peuvent être consultées au RO 2012 2777.
-
-33
-
-814.912
-
-34
-
-Protection de l’équilibre écologique
