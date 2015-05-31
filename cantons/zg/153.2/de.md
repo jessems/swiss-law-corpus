@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/108356/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/108360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 1. Januar 2015)
+Vom 9. Dezember 1998 (Stand 1. Juni 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19981),
@@ -65,8 +65,7 @@ Amt für Sport
 6.
 Amt für Kultur
 2
-Administrativ zugeteilt ist der Direktion für Bildung und Kultur die
-Pädagogische Hochschule Zug. *
+Administrativ zugeteilt ist der Direktion für Bildung und Kultur die Pädagogische Hochschule Zug. *
 § 4
 Volkswirtschaftsdirektion
 1
@@ -116,18 +115,19 @@ Die Sicherheitsdirektion gliedert sich in folgende Ämter:
 Direktionssekretariat
 2. * Polizei
 3. * Amt für Migration
-4. * Vollzugs- und Bewährungsdienst
+4. * …
 
 2
 
 153.2
-5. * Strafanstalt
+5. * …
 6.
 Amt für Feuerschutz
 7.
 Strassenverkehrsamt
 8. * Amt für Zivilschutz und Militär
 9. * …
+10. * Amt für Justizvollzug
 2
 Administrativ zugeteilt ist der Sicherheitsdirektion die kantonale Gebäudeversicherung.
 3
@@ -171,11 +171,16 @@ Die Staatskanzlei umfasst:
 Kanzlei
 2.
 Staatsarchiv
+
+3
+
+153.2
 § 10
 Inkrafttreten
 1
 Diese Verordnung tritt gleichzeitig mit dem Organisationsgesetz am 1. Januar 1999 in Kraft.
-3
+
+4
 
 153.2
 
@@ -212,8 +217,9 @@ Beschluss
 30.04.2013
 01.04.2014
 01.04.2014
-
-4
+12.05.2015
+12.05.2015
+12.05.2015
 
 Inkrafttreten
 01.01.1999
@@ -247,6 +253,9 @@ Inkrafttreten
 04.05.2013
 01.01.2015
 01.01.2015
+01.06.2015
+01.06.2015
+01.06.2015
 
 Element
 Erlass
@@ -280,6 +289,9 @@ Erlass
 § 4 Abs. 1, 13.
 § 7 Abs. 1, 2.
 § 7 Abs. 1, 4.
+§ 6 Abs. 1, 4.
+§ 6 Abs. 1, 5.
+§ 6 Abs. 1, 10.
 
 Änderung
 Erstfassung
@@ -313,6 +325,9 @@ eingefügt
 aufgehoben
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 26, 251
@@ -346,6 +361,11 @@ GS 2013/009
 GS 2013/014
 GS 2014/009
 GS 2014/009
+GS 2015/013
+GS 2015/013
+GS 2015/013
+
+5
 
 153.2
 
@@ -369,9 +389,12 @@ Erlass
 § 6 Abs. 1, 2.
 § 6 Abs. 1, 3.
 § 6 Abs. 1, 4.
+§ 6 Abs. 1, 4.
+§ 6 Abs. 1, 5.
 § 6 Abs. 1, 5.
 § 6 Abs. 1, 8.
 § 6 Abs. 1, 9.
+§ 6 Abs. 1, 10.
 § 6 Abs. 3
 § 7 Abs. 1, 2.
 § 7 Abs. 1, 3.
@@ -382,6 +405,8 @@ Erlass
 § 7 Abs. 2
 § 8 Abs. 1, 5.
 § 8 Abs. 2
+
+6
 
 Beschluss
 09.12.1998
@@ -402,9 +427,12 @@ Beschluss
 11.12.2007
 11.12.2007
 07.12.2010
+12.05.2015
 17.12.2002
+12.05.2015
 26.09.2006
 26.09.2006
+12.05.2015
 26.09.2006
 01.04.2014
 08.06.2004
@@ -435,9 +463,12 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2011
+01.06.2015
 01.01.2003
+01.06.2015
 01.01.2007
 01.01.2007
+01.06.2015
 01.01.2007
 01.01.2015
 01.01.2004
@@ -468,9 +499,12 @@ geändert
 geändert
 geändert
 geändert
-geändert
+aufgehoben
 geändert
 aufgehoben
+geändert
+aufgehoben
+eingefügt
 aufgehoben
 geändert
 geändert
@@ -501,9 +535,12 @@ GS 29, 899
 GS 29, 557
 GS 29, 557
 GS 30, 795
+GS 2015/013
 GS 27, 611
+GS 2015/013
 GS 28, 793
 GS 28, 793
+GS 2015/013
 GS 28, 793
 GS 2014/009
 GS 28, 107
@@ -514,5 +551,3 @@ GS 29, 961
 GS 28, 107
 GS 28, 73
 GS 29, 799
-
-5
