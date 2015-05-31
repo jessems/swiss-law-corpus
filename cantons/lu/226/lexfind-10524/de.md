@@ -3,242 +3,172 @@ jurisdiction: "LU"
 number: "226"
 title: "Verordnung über die Organisation des Grundbuchwesens"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/55879/de"
+version: "2015-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/226/versions/2726/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10524"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 226
-Verordnung
-über die Organisation des Grundbuchwesens
+226
+
+Verordnung<br>über die Organisation des Grundbuchwesens
+
 (Kantonale Grundbuchverordnung)
-vom 17. Dezember 2010* (Stand 1. Juni 2013)
+
+vom 17.12.2010 (Stand 01.06.2015)
 
 Das Obergericht des Kantons Luzern,
-gestützt auf die §§ 10 und 31 des Grundbuch-Gesetzes vom 14. Juli 1930 1 und § 56 Absatz 2 des Gesetzes über die Organisation der Gerichte und Behörden in Zivil- und
-Strafverfahren vom 10. Mai 2010 2,
+
+gestützt auf § 93e Absatz 3 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^1] und § 56 Absatz 2 des Justizgesetzes vom 10. Mai 2010[^2], \*
+
 beschliesst:
 
-I. Grundbuchämter
-§1
+# 1 Grundbuchämter
 
-Grundbuchkreise
+###### § 1 \* Grundbuchkreise
 
-Der Kanton Luzern ist eingeteilt in die Grundbuchkreise
-a. Luzern West, umfassend die Gemeinden des Bezirksgerichtskreises Willisau,
-b. Luzern Ost, umfassend die Gemeinden der Bezirksgerichtskreise Luzern, Kriens und
-Hochdorf.
+<sup>1</sup> Die Gemeinden sind den Grundbuchkreisen gemäss dem Kantonsratsbeschluss vom 3. November 2014[^3] zugeteilt.
 
-§2
+###### § 2 Aufgaben
 
-Aufgaben
-Hauptaufgaben der Grundbuchämter sind
-a. die Tagebuchführung,
-b. die Erledigung aller Grundbuchgeschäfte,
-c. das Dokumentenmanagement (Erfassung, Scanning, Verarbeitung, Archivierung,
-Wiederverwendung),
-d. das Zurverfügungstellen von Kapazitäten für die Zentralen Dienste,
-e. die Mitarbeit in Projekten.
+<sup>1</sup> Hauptaufgaben der Grundbuchämter sind
 
-* G 2010 410
-1
-SRL Nr. 225
-2
-SRL Nr. 260 (G 2010 129)
+- a. die Tagebuchführung,
+- b. die Erledigung aller Grundbuchgeschäfte,
+- c. das Dokumentenmanagement (Erfassung, Scanning, Verarbeitung, Archivierung, Wiederverwendung),
+- d. das Zurverfügungstellen von Kapazitäten für die Zentralen Dienste,
+- e. die Mitarbeit in Projekten.
 
-2
+###### § 3 Organe
 
-Nr. 226
+<sup>1</sup> Organe der Grundbuchämter sind
 
-§3
+- a. der Grundbuchverwalter oder die Grundbuchverwalterin,
+- b. der stellvertretende Grundbuchverwalter oder die stellvertretende Grundbuchverwalterin,
+- c. die Substitutinnen und Substituten.
 
-Organe
+###### § 4 Grundbuchverwalter oder Grundbuchverwalterin
 
-Organe der Grundbuchämter sind
-a. der Grundbuchverwalter oder die Grundbuchverwalterin,
-b. der stellvertretende Grundbuchverwalter oder die stellvertretende Grundbuchverwalterin,
-c. die Substitutinnen und Substituten.
+<sup>1</sup> Der Grundbuchverwalter oder die Grundbuchverwalterin führt das Grundbuchamt.
 
-§4
-1
+<sup>2</sup> Er oder sie erfüllt insbesondere folgende Aufgaben:
 
-Grundbuchverwalter oder Grundbuchverwalterin
+- a. Umsetzung der von der Geschäftsleitung festgelegten Rahmenvorgaben und Strategien,
+- b. personelle und fachliche Führung des Grundbuchamts,
+- c. Entscheide in nichtstreitigen Rechtssachen,
+- d. Controlling und Qualitätsmanagement für das Grundbuchamt,
+- e. Bereitstellung von personellen Ressourcen für Projekte der Gruppe,
+- f. Vertretung des Grundbuchamts nach aussen.
 
-Der Grundbuchverwalter oder die Grundbuchverwalterin führt das Grundbuchamt.
+###### § 5 Stellvertretender Grundbuchverwalter oder stellvertretende Grundbuchverwalterin
 
-2
+<sup>1</sup> Der stellvertretende Grundbuchverwalter oder die stellvertretende Grundbuchverwalterin erfüllt folgende Aufgaben:
 
-Er oder sie erfüllt insbesondere folgende Aufgaben:
-a. Umsetzung der von der Geschäftsleitung festgelegten Rahmenvorgaben und Strategien,
-b. personelle und fachliche Führung des Grundbuchamts,
-c. Entscheide in nichtstreitigen Rechtssachen,
-d. Controlling und Qualitätsmanagement für das Grundbuchamt,
-e. Bereitstellung von personellen Ressourcen für Projekte der Gruppe,
-f. Vertretung des Grundbuchamts nach aussen.
+- a. Stellvertretung des Grundbuchverwalters oder der Grundbuchverwalterin,
+- b. fachliche Führung der Mitarbeitenden nach Vorgaben des Grundbuchverwalters oder der Grundbuchverwalterin,
+- c. Entscheide in nichtstreitigen Rechtssachen.
 
-§5
+###### § 6 Substitutinnen und Substituten
 
-Stellvertretender Grundbuchverwalter oder stellvertretende
-Grundbuchverwalterin
+<sup>1</sup> In jedem Grundbuchamt werden mehrere Substitutinnen und Substituten eingesetzt. Sie erfüllen folgende Aufgaben:
 
-Der stellvertretende Grundbuchverwalter oder die stellvertretende Grundbuchverwalterin erfüllt folgende Aufgaben:
-a. Stellvertretung des Grundbuchverwalters oder der Grundbuchverwalterin,
-b. fachliche Führung der Mitarbeitenden nach Vorgaben des Grundbuchverwalters
-oder der Grundbuchverwalterin,
-c. Entscheide in nichtstreitigen Rechtssachen.
+- a. Unterstützung des Grundbuchverwalters oder der Grundbuchverwalterin und des stellvertretenden Grundbuchverwalters oder der stellvertretenden Grundbuchverwalterin in Sachgeschäften,
+- b. Entscheide in nichtstreitigen Rechtssachen.
 
-§6
+<sup>2</sup> Sie können zusätzlich Teamleiterfunktion ausüben.
 
-Substitutinnen und Substituten
+# 2 Leitung des Grundbuchwesens und Aufsicht
 
-1
+## 2.1 Leiter oder Leiterin Grundbuch
 
-In jedem Grundbuchamt werden mehrere Substitutinnen und Substituten eingesetzt. Sie
-erfüllen folgende Aufgaben:
-a. Unterstützung des Grundbuchverwalters oder der Grundbuchverwalterin und des
-stellvertretenden Grundbuchverwalters oder der stellvertretenden Grundbuchverwalterin in Sachgeschäften,
-b. Entscheide in nichtstreitigen Rechtssachen.
-2
+###### § 7 Grundauftrag
 
-Sie können zusätzlich Teamleiterfunktion ausüben.
+<sup>1</sup> Der Leiter oder die Leiterin Grundbuch leitet das Grundbuchwesen und übt die unmittelbare Aufsicht über die Grundbuchämter aus.
 
-Nr. 226
+<sup>2</sup> Nebst den Aufgaben gemäss § 40 der Verordnung zum Gesetz über die Organisation der Gerichte und Behörden in Zivil- und Strafverfahren vom 17. Dezember 2010[^4] obliegen ihm insbesondere
 
-3
+- a. das Verfassen von Stellungnahmen zu den vom Kantonsgericht[^5] vorgelegten Beschwerden und Anfragen grundbuchrechtlicher Natur,
+- b. die Beantwortung allgemein interessierender Anfragen von Notaren, Amtsstellen und Privaten,
+- c. die Beaufsichtigung der Beauftragten für die dinglichen Rechte (§ 69 Kantonale Landwirtschaftsverordnung vom 3. November 1998[^6]),
+- d. die Erarbeitung von grundbuchbezogenen Vernehmlassungen und Botschaften.
 
-II. Leitung des Grundbuchwesens und Aufsicht
-a. Leiter oder Leiterin Grundbuch
+###### § 8 Aufsicht über die Grundbuchämter
 
-§7
+<sup>1</sup> Der Leiter oder die Leiterin Grundbuch sorgt dafür, dass die Grundbuchämter das Recht gesetzeskonform und einheitlich anwenden.
 
-Grundauftrag
-Der Leiter oder die Leiterin Grundbuch leitet das Grundbuchwesen und übt die unmittelbare Aufsicht über die Grundbuchämter aus.
-1
+<sup>2</sup> Die fachliche Aufsicht umfasst namentlich
 
-2
-Nebst den Aufgaben gemäss § 40 der Verordnung zum Gesetz über die Organisation
-der Gerichte und Behörden in Zivil- und Strafverfahren vom 17. Dezember 2010 3 obliegen ihm insbesondere
-a. das Verfassen von Stellungnahmen zu den vom Kantonsgericht 4 vorgelegten Beschwerden und Anfragen grundbuchrechtlicher Natur,
-b. die Beantwortung allgemein interessierender Anfragen von Notaren, Amtsstellen
-und Privaten,
-c. die Beaufsichtigung der Beauftragten für die dinglichen Rechte (§ 69 Kantonale
-Landwirtschaftsverordnung vom 3. November 1998 5),
-d. die Erarbeitung von grundbuchbezogenen Vernehmlassungen und Botschaften.
+- a. die Überwachung der zweckmässigen Organisation und Führung der Grundbuchämter,
+- b. die Überwachung der Einhaltung aller im Zusammenhang mit dem informatisierten Grundbuch erlassenen Vorschriften, namentlich zu Datenschutz und Datensicherheit,
+- c. die Kontrolle der Berechnung und Einziehung der Grundbuchgebühren,
+- d. die Kontrolle über die Verwendung der vorgeschriebenen Formulare,
+- e. die Überwachung der sachgerechten Archivierung,
+- f. die Durchführung der förmlichen Amtsübergabe bei Wechseln von Grundbuchverwalterinnen und -verwaltern.
 
-§8
+<sup>3</sup> Nicht zum Aufgabenbereich des Leiters oder der Leiterin Grundbuch gehört die Prüfung der dem Grundbuchamt eingesandten Pfandtitel. Diese Kontrollen werden, soweit erforderlich, durch die Grundbuchverwalterinnen und -verwalter vorgenommen.
 
-Aufsicht über die Grundbuchämter
-Der Leiter oder die Leiterin Grundbuch sorgt dafür, dass die Grundbuchämter das
-Recht gesetzeskonform und einheitlich anwenden.
-1
+<sup>4</sup> Für den technischen Betrieb und die Sicherheit des informatisierten Grundbuchs sorgt das Kantonsgericht. Es hört den Leiter oder die Leiterin Grundbuch vor wichtigen Entscheidungen an.
 
-2
-Die fachliche Aufsicht umfasst namentlich
-a. die Überwachung der zweckmässigen Organisation und Führung der Grundbuchämter,
-b. die Überwachung der Einhaltung aller im Zusammenhang mit dem informatisierten
-Grundbuch erlassenen Vorschriften, namentlich zu Datenschutz und Datensicherheit,
-c. die Kontrolle der Berechnung und Einziehung der Grundbuchgebühren,
-d. die Kontrolle über die Verwendung der vorgeschriebenen Formulare,
-e. die Überwachung der sachgerechten Archivierung,
-f. die Durchführung der förmlichen Amtsübergabe bei Wechseln von Grundbuchverwalterinnen und -verwaltern.
-3
+###### § 9 Kompetenzen und Weisungsbefugnis
 
-Nicht zum Aufgabenbereich des Leiters oder der Leiterin Grundbuch gehört die Prüfung der dem Grundbuchamt eingesandten Pfandtitel. Diese Kontrollen werden, soweit
-erforderlich, durch die Grundbuchverwalterinnen und -verwalter vorgenommen.
-3
+<sup>1</sup> Der Leiter oder die Leiterin Grundbuch hat direkte Weisungsbefugnis gegenüber den Grundbuchverwalterinnen und -verwaltern und den Grundbuchämtern.
 
-SRL Nr. 262 (G 2010 415)
-Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den
-§§ 7–10 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
-5
-SRL Nr. 903
-4
+<sup>2</sup> Er oder sie ist für die Erstellung verbindlicher Vorlagen für die Grundbuchauszüge sowie die wichtigsten Urkunden und Briefe der Grundbuchämter verantwortlich.
 
-4
-
-Nr. 226
-
-4
-Für den technischen Betrieb und die Sicherheit des informatisierten Grundbuchs sorgt
-das Kantonsgericht. Es hört den Leiter oder die Leiterin Grundbuch vor wichtigen Entscheidungen an.
-
-§9
-
-Kompetenzen und Weisungsbefugnis
-
-1
-
-Der Leiter oder die Leiterin Grundbuch hat direkte Weisungsbefugnis gegenüber den
-Grundbuchverwalterinnen und -verwaltern und den Grundbuchämtern.
-2
-
-Er oder sie ist für die Erstellung verbindlicher Vorlagen für die Grundbuchauszüge sowie die wichtigsten Urkunden und Briefe der Grundbuchämter verantwortlich.
 Er oder sie hört vorher die Geschäftsleitung an.
 
-3
+<sup>3</sup> Er oder sie ist für die Nachführung des Stichwortverzeichnisses der Dienstbarkeiten, Grundlasten, Anmerkungen und Vormerkungen verantwortlich. Er oder sie legt alle Nachführungen periodisch dem Kantonsgericht zur Genehmigung vor.
 
-Er oder sie ist für die Nachführung des Stichwortverzeichnisses der Dienstbarkeiten,
-Grundlasten, Anmerkungen und Vormerkungen verantwortlich. Er oder sie legt alle
-Nachführungen periodisch dem Kantonsgericht zur Genehmigung vor.
-4
+<sup>4</sup> Er oder sie kann Weisungen mit Aussenwirkung erlassen. Diese sind vom Kantonsgericht zu genehmigen. Die Genehmigung wird als Ergebnis einer vorläufigen Prüfung verstanden; der Entscheid des Kantonsgerichtes in einem konkreten Beschwerdeverfahren oder der Erlass von Weisungen durch das Kantonsgericht selber bleiben vorbehalten.
 
-Er oder sie kann Weisungen mit Aussenwirkung erlassen. Diese sind vom Kantonsgericht zu genehmigen. Die Genehmigung wird als Ergebnis einer vorläufigen Prüfung
-verstanden; der Entscheid des Kantonsgerichtes in einem konkreten Beschwerdeverfahren oder der Erlass von Weisungen durch das Kantonsgericht selber bleiben vorbehalten.
+###### § 10 Berichterstattung
 
-§ 10
+<sup>1</sup> Der Leiter oder die Leiterin Grundbuch erstattet dem Kantonsgericht jährlich Bericht über seine oder ihre Tätigkeiten und Feststellungen sowie über die abgegebenen Instruktionen.
 
-Berichterstattung
+<sup>2</sup> Er oder sie erstattet auf Verlangen des Kantonsgerichtes oder nach eigenem Ermessen auch Zwischenberichte.
 
-1
+<sup>3</sup> Das Kantonsgericht orientiert den Leiter oder die Leiterin Grundbuch über seine Rechtsprechung im Gebiet der fachlichen Aufsicht über die Grundbuchämter.
 
-Der Leiter oder die Leiterin Grundbuch erstattet dem Kantonsgericht jährlich Bericht
-über seine oder ihre Tätigkeiten und Feststellungen sowie über die abgegebenen Instruktionen.
-2
+## 2.2 Stellvertretender Leiter oder stellvertretende Leiterin Grundbuch
 
-Er oder sie erstattet auf Verlangen des Kantonsgerichtes oder nach eigenem Ermessen
-auch Zwischenberichte.
-3
+###### § 11 Aufgaben
 
-Das Kantonsgericht orientiert den Leiter oder die Leiterin Grundbuch über seine
-Rechtsprechung im Gebiet der fachlichen Aufsicht über die Grundbuchämter.
+<sup>1</sup> Der stellvertretende Leiter oder die stellvertretende Leiterin Grundbuch vertritt den Leiter oder die Leiterin Grundbuch.
 
-b. Stellvertretender Leiter oder stellvertretende Leiterin Grundbuch
+<sup>2</sup> Er oder sie erledigt die ihm oder ihr vom Leiter oder von der Leiterin Grundbuch zugewiesenen Aufgaben.
 
-§ 11
+# 3 Schlussbestimmungen
 
-Aufgaben
-Der stellvertretende Leiter oder die stellvertretende Leiterin Grundbuch vertritt den
-Leiter oder die Leiterin Grundbuch.
-1
+###### § 12 Aufhebung eines Erlasses
 
-2
+<sup>1</sup> Das Reglement für das Grundbuchinspektorat des Kantons Luzern vom 22. September 2005[^7] wird aufgehoben.
 
-Er oder sie erledigt die ihm oder ihr vom Leiter oder von der Leiterin Grundbuch zugewiesenen Aufgaben.
+###### § 13 Inkrafttreten
 
-Nr. 226
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
 
-5
+G 2010 410
 
-III. Schlussbestimmungen
-§ 12
+# Änderungstabelle - nach Paragraf
 
-Aufhebung eines Erlasses
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 17.12.2010 | 01.01.2011 | Erstfassung | G 2010 410 |
+| Ingress | 18.05.2015 | 01.06.2015 | geändert | G 2015 171 |
+| § 1 | 18.05.2015 | 01.06.2015 | geändert | G 2015 171 |
 
-Das Reglement für das Grundbuchinspektorat des Kantons Luzern vom 22. September
-2005 6 wird aufgehoben.
+# Änderungstabelle - nach Beschlussdatum
 
-§ 13
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 17.12.2010 | 01.01.2011 | Erlass | Erstfassung | G 2010 410 |
+| 18.05.2015 | 01.06.2015 | Ingress | geändert | G 2015 171 |
+| 18.05.2015 | 01.06.2015 | § 1 | geändert | G 2015 171 |
 
-Inkrafttreten
-
-Die Verordnung tritt am 1. Januar 2011 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 17. Dezember 2010
-Im Namen des Obergerichts
-Der Präsident: Kurt Boesch
-Die Generalsekretärin: Ruth Aregger
-
-6
-
-G 2005 364 (SRL Nr. 230)
+[^1]: SRL Nr. 200 (G 2015 1)
+[^2]: SRL Nr. 260
+[^3]: SRL Nr. 224 (G 2015 12)
+[^4]: SRL Nr. 262 (G 2010 415)
+[^5]: Gemäss Änderung vom 26. März 2013, in Kraft seit dem 1. Juni 2013 (G 2013 127), wurde in den §§ 7–10 die Bezeichnung «Obergericht» durch «Kantonsgericht» ersetzt.
+[^6]: SRL Nr. 903
+[^7]: G 2005 364 (SRL Nr. 230)
