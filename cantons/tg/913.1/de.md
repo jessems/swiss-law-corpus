@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "913.1"
 title: "Gesetz über Flur und Garten"
 lang: "de"
-version: "2001-05-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/913.1/versions/696/show_as_json"
+version: "2015-06-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/913.1/versions/2303/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17552"
 format: "lexwork"
 ---
@@ -13,15 +13,15 @@ format: "lexwork"
 
 Gesetz über Flur und Garten
 
-vom 07.02.1996 (Stand 01.05.2001)
+vom 07.02.1996 (Stand 01.06.2015)
 
 # 1. Organe
 
 ###### § 1 Flurkommission
 
-<sup>1</sup> Die Munizipalgemeinde bestellt eine Flurkommission.
+<sup>1</sup> Die Munizipalgemeinde[^1] bestellt eine Flurkommission.
 
-<sup>2</sup> Als Flurkommission amtet der Gemeinderat unter dem Präsidium des Gemeindeammanns.
+<sup>2</sup> Als Flurkommission amtet der Gemeinderat. \*
 
 <sup>3</sup> Der Gemeinderat kann seine Befugnisse einer besonderen Flurkommission übertragen; er wählt den Präsidenten oder die Präsidentin, mindestens zwei weitere Mitglieder sowie zwei Ersatzmitglieder.
 
@@ -33,7 +33,7 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 ###### § 3 Bauten, tote Anlagen
 
-<sup>1</sup> Für Bauten und Anlagen im Sinn des Planungs- und Baugesetzes[^1] gelten die baurechtlichen Bestimmungen sowie das baurechtliche Verfahren des Kantons und der Ortsgemeinde.
+<sup>1</sup> Für Bauten und Anlagen im Sinn des Planungs- und Baugesetzes[^2] gelten die baurechtlichen Bestimmungen sowie das baurechtliche Verfahren des Kantons und der Ortsgemeinde.
 
 <sup>2</sup> Für tote Anlagen, die keinen baurechtlichen Vorschriften unterliegen, gilt ein Grenzabstand von mindestens der Hälfte der Höhe. Vorbehalten bleibt § 4.
 
@@ -41,7 +41,7 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 <sup>1</sup> Licht- und luftdurchlässige tote Einzäunungen bis zu einer Höhe von 1,20 m im Baugebiet oder bis zu einer Höhe von 1,50 m ausserhalb des Baugebietes dürfen an die Grenze gestellt werden.
 
-<sup>2</sup> Für höhere Einzäunungen dieser Art beträgt der Grenzabstand mindestens die Hälfte der Höhe, welche die Masse nach Absatz 1 überrragt.
+<sup>2</sup> Für höhere Einzäunungen dieser Art beträgt der Grenzabstand mindestens die Hälfte der Höhe, welche die Masse nach Abs. 1 überrragt.
 
 <sup>3</sup> Massive Sockel solcher Einzäunungen dürfen höchstens 0,30 m hoch sein.
 
@@ -81,11 +81,11 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 <sup>1</sup> Flurstrassen sind die als Parzellen ausgeschiedenen Strassen, die insbesondere der Zufahrt zu landwirtschaftlichen Grundstücken dienen und nicht zum Netz der Gemeindestrassen und -wege gehören.
 
-<sup>2</sup> Für Flurstrassen, die auch als Fuss- und Wanderwege gemäss Bundesgesetz über Fuss- und Wanderwege[^2] dienen, bleiben die Bestimmungen dieses Bundesgesetzes sowie des Gesetzes über Strassen und Wege[^3] vorbehalten.
+<sup>2</sup> Für Flurstrassen, die auch als Fuss- und Wanderwege gemäss Bundesgesetz über Fuss- und Wanderwege[^3] dienen, bleiben die Bestimmungen dieses Bundesgesetzes sowie des Gesetzes über Strassen und Wege[^4] vorbehalten.
 
 ###### § 11 Entwässerungen
 
-<sup>1</sup> Entwässerungen im Sinn dieses Gesetzes sind jene unterirdischen Entwässerungsanlagen, die nicht in den Geltungsbereich des Gesetzes über den Wasserbau[^4] fallen.
+<sup>1</sup> Entwässerungen im Sinn dieses Gesetzes sind jene unterirdischen Entwässerungsanlagen, die nicht in den Geltungsbereich des Gesetzes über den Wasserbau[^5] fallen.
 
 ## 3.2. Gemeinsame Bestimmungen
 
@@ -93,11 +93,11 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 <sup>1</sup> Flurstrassen und Entwässerungen stehen unter der Aufsicht der Flurkommission.
 
-<sup>2</sup> Sind Flurstrassen oder Entwässerungen gemäss kantonalem Meliorationsrecht[^5] erstellt worden, gelten auch die Aufsichtsbefugnisse der kantonalen Organe.
+<sup>2</sup> Sind Flurstrassen oder Entwässerungen gemäss kantonalem Meliorationsrecht[^6] erstellt worden, gelten auch die Aufsichtsbefugnisse der kantonalen Organe.
 
 ###### § 13 Bau, Korrektion
 
-<sup>1</sup> Beim Bau neuer und bei der Korrektion bestehender Flurstrassen oder Entwässerungen, die nicht gemäss kantonalem Meliorationsrecht erfolgen, kommen die für Anlagen geltenden Bestimmungen des Baugesetzes[^6] zur Anwendung.
+<sup>1</sup> Beim Bau neuer und bei der Korrektion bestehender Flurstrassen oder Entwässerungen, die nicht gemäss kantonalem Meliorationsrecht erfolgen, kommen die für Anlagen geltenden Bestimmungen des Baugesetzes[^7] zur Anwendung.
 
 <sup>2</sup> Im Baubewilligungsverfahren ist die Flurkommission anzuhören.
 
@@ -111,7 +111,7 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 ###### § 15 Kostenbeteiligung
 
-<sup>1</sup> Die Gemeinde kann die Unterhaltskosten ganz oder teilweise übernehmen. § 2 Absatz 2 des Gesetzes über den Finanzausgleich[^7] bleibt anwendbar.
+<sup>1</sup> Die Gemeinde kann die Unterhaltskosten ganz oder teilweise übernehmen. § 2 Abs. 2 des Gesetzes über den Finanzausgleich[^8] bleibt anwendbar.
 
 <sup>2</sup> Ist die Gemeinde Eigentümerin von Anlagen, kann sie die hauptsächlichen Benützer und Benützerinnen an den Unterhaltskosten beteiligen. Sie erlässt ein Reglement.
 
@@ -143,7 +143,7 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 ###### § 20 Abstandsvorschriften
 
-<sup>1</sup> Gegenüber Flurstrassen gelten die Abstandsvorschriften des Gesetzes über Strassen und Wege[^8] sinngemäss.
+<sup>1</sup> Gegenüber Flurstrassen gelten die Abstandsvorschriften des Gesetzes über Strassen und Wege[^9] sinngemäss.
 
 <sup>2</sup> Sofern keine öffentlichen Interessen entgegenstehen, kann die Flurkommission Ausnahmen bewilligen.
 
@@ -165,7 +165,7 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 ###### § 23 Arten
 
-<sup>1</sup> Die Flurstrassen- und Entwässerungskorporationen sowie die Rebkorporationen gelten als öffentlich-rechtliche Körperschaften gemäss § 37 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^9], sofern ihnen mindestens drei Mitglieder dauernd angehören.
+<sup>1</sup> Die Flurstrassen- und Entwässerungskorporationen sowie die Rebkorporationen gelten als öffentlich-rechtliche Körperschaften gemäss § 37 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^10], sofern ihnen mindestens drei Mitglieder dauernd angehören.
 
 ###### § 24 Beitrittspflicht, Neubildung, Zusammenschluss
 
@@ -197,7 +197,7 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 ###### § 29 Grundsatz
 
-<sup>1</sup> Unter Vorbehalt der nachstehenden Bestimmungen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^10].
+<sup>1</sup> Unter Vorbehalt der nachstehenden Bestimmungen gelten die Vorschriften des Gesetzes über die Verwaltungsrechtspflege[^11].
 
 ###### § 30 Örtliche Zuständigkeit
 
@@ -215,7 +215,7 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 <sup>1</sup> In nachbarrechtlichen Streitigkeiten entscheidet die Flurkommission, sofern nachbarrechtliche Bestimmungen dieses Gesetzes anwendbar sind.
 
-<sup>2</sup> Begehren, die sich auf nachbarrechtliche Bestimmungen des Schweizerischen Zivilgesetzbuches[^11] stützen, sind beim zivilen Gericht anhängig zu machen.
+<sup>2</sup> Begehren, die sich auf nachbarrechtliche Bestimmungen des Schweizerischen Zivilgesetzbuches[^12] stützen, sind beim zivilen Gericht anhängig zu machen.
 
 ###### § 33 Vermittlungsversuch
 
@@ -239,7 +239,7 @@ vom 07.02.1996 (Stand 01.05.2001)
 
 ###### § 37 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^12]
+<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^13]
 
 ABl. 7/1996 ABl. 50/1996
 
@@ -248,19 +248,21 @@ ABl. 7/1996 ABl. 50/1996
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 07.02.1996 | 01.01.1997 | Erstfassung | ABl. 7/1996 ABl. 50/1996 |
+| § 1 Abs. 2 | 03.12.2014 | 01.06.2015 | geändert | 50/2014 |
 | Titel 5. | 25.10.2000 | 01.05.2001 | aufgehoben | 44/2000 16/2001 |
 | § 27 | 25.10.2000 | 01.05.2001 | aufgehoben | 44/2000 16/2001 |
 | § 28 | 25.10.2000 | 01.05.2001 | aufgehoben | 44/2000 16/2001 |
 
-[^1]: 700
-[^2]: SR 704
-[^3]: 725.1
-[^4]: 721.1
-[^5]: 913.2; 913.21
-[^6]: 700
-[^7]: 613.1
-[^8]: 725.1
-[^9]: 210.1
-[^10]: 170.1
-[^11]: SR 210
-[^12]: In Kraft gesetzt auf den 1. Januar 1997.
+[^1]: Jetzt Politische Gemeinde.
+[^2]: RB 700
+[^3]: SR 704
+[^4]: RB 725.1
+[^5]: RB 721.1
+[^6]: RB 913.2; RB 913.21
+[^7]: RB 700
+[^8]: RB 613.1
+[^9]: RB 725.1
+[^10]: RB 210.1
+[^11]: RB 170.1
+[^12]: SR 210
+[^13]: In Kraft gesetzt auf den 1. Januar 1997.
