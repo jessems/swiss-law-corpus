@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20140301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20140301-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio degli Stati
 171.14
 
 (RCS)
-del 20 giugno 2003 (Stato 1° marzo 2014)
+del 20 giugno 2003 (Stato 1° giugno 2015)
 
 Il Consiglio degli Stati,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -55,7 +55,9 @@ Art. 3
 1 I membri del Consiglio di presidenza e dell’Ufficio sono eletti singolarmente dalla
 
 Camera all’inizio di ogni sessione invernale.
+2 La rielezione immediata alla stessa carica è esclusa, tranne per la funzione di cui
 
+all’articolo 5 capoverso 1 lettera d.
 RU 2003 3645
 1
 RS 171.10
@@ -68,9 +70,6 @@ FF 2003 2999
 
 Assemblea federale
 
-2 La rielezione immediata alla stessa carica è esclusa, tranne per la funzione di cui
-
-all’articolo 5 capoverso 1 lettera d.
 3 Se un seggio in seno all’Ufficio diventa vacante in corso di mandato, la Camera
 
 procede a un’elezione suppletiva per il periodo restante; per il seggio del presidente,
@@ -147,7 +146,7 @@ c.
 
 di uno scrutatore supplente;
 
-R del Consiglio degli Stati
+Consiglio degli Stati. R
 
 d.
 
@@ -308,7 +307,7 @@ Abrogato dal n. I del D del CS del 20 mar. 2008, con effetto dal 1° apr. 2008
 Nuovo testo giusta il n. I del D del CS del 20 mar. 2008, in vigore dal 1° apr. 2008
 (RU 2008 1215; FF 2008 1585 1587).
 
-R del Consiglio degli Stati
+Consiglio degli Stati. R
 
 Art. 11
 
@@ -425,8 +424,8 @@ non sia disponibile.
 
 Capitolo 3: Procedura
 Sezione 1:
-Esame preliminare, assegnazione e verifica degli oggetti
-in deliberazione
+Esame preliminare, assegnazione e verifica degli oggetti in
+deliberazione
 Art. 17
 
 Esame preliminare
@@ -459,7 +458,7 @@ atti legislativi dell’Assemblea federale.
 
 6
 
-R del Consiglio degli Stati
+Consiglio degli Stati. R
 
 171.14
 
@@ -595,7 +594,7 @@ Nuovo testo giusta il n. I della D del CS del 21 giu. 2013 (Miglioramento
 dell’organizzazione e delle procedure del Parlamento), in vigore dal 25 nov. 2013
 (RU 2013 3695; FF 2011 6049 6085).
 
-R del Consiglio degli Stati
+Consiglio degli Stati. R
 
 171.14
 
@@ -624,6 +623,7 @@ o problemi concernenti la politica estera o la politica interna.
 2 Su proposta di un deputato, la Camera può decidere d’aprire la discussione su una
 
 tale dichiarazione.
+
 c.9 Soppressione dell’immunità
 Art. 28a
 La Commissione degli affari giuridici è competente per trattare le richieste di soppressione dell’immunità di un deputato o di un magistrato e le altre richieste analoghe.
@@ -709,7 +709,10 @@ Presenza
 2 I deputati impediti di partecipare alla seduta ne informano possibilmente in antici-
 
 po il segretario della Camera.
-Art. 33 Abito decoroso
+Art. 33
+
+Abito decoroso
+
 Le persone presenti in aula vestono in modo decoroso.
 Art. 34
 
@@ -739,7 +742,7 @@ Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettr
 vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 RS 101
 
-R del Consiglio degli Stati
+Consiglio degli Stati. R
 
 171.14
 
@@ -865,7 +868,7 @@ RS 101
 Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
 vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
 
-R del Consiglio degli Stati
+Consiglio degli Stati. R
 
 Art. 44a14
 
@@ -921,25 +924,46 @@ e.
 6 È considerato scusato il deputato che, al più tardi entro l’inizio della seduta, ha
 
 annunciato la sua assenza per l’intera giornata a causa di un mandato conferitogli da
-una delegazione permanente conformemente all’articolo 60 LParl o a causa di
-maternità, infortunio o malattia.
+una delegazione permanente conformemente all’articolo 60 LParl, a causa di un
+decesso avvenuto nella stretta cerchia familiare o a causa di maternità, infortunio o
+malattia.16
+6bis Il deputato che, al più tardi entro l’inizio della seduta, ha annunciato la sua
+assenza per una parte della giornata a causa di un mandato conferitogli da un organo
+parlamentare è considerato scusato per quella parte della giornata.17
 7 L’Ufficio
 
 può autorizzare, su richiesta, un’analisi scientifica dei risultati della
 votazione non pubblicati.
 Art. 45
 
-Votazione per alzata di mano16
+Votazione per alzata di mano18
 
 1 Nelle votazioni per alzata di mano di cui all’articolo 44 capoverso 2 si può rinun-
 
-ciare al conteggio dei voti qualora il risultato della votazione sia manifesto.17
-2 I voti e le astensioni sono conteggiati in ogni caso:
-
+ciare al conteggio dei voti qualora il risultato della votazione sia manifesto.19
 14
 15
 16
 17
+18
+
+Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore
+dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+RS 101
+Nuovo testo giusta il n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi
+di impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
+Introdotto dal n. I del D del CS del 20 mar. 2015 (Modifica dell’elenco dei motivi di
+impedimento), in vigore dal 1° giu. 2015 (RU 2015 1295; FF 2015 1889).
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+
+13
+
+171.14
+
+Assemblea federale
+
+2 I voti e le astensioni sono conteggiati in ogni caso:
 
 a.
 
@@ -949,25 +973,12 @@ b.
 
 nelle votazioni finali;
 
-Introdotto dal n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in vigore
-dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-RS 101
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-
-13
-
-171.14
 c.
 
-Assemblea federale
-
 nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale18.
+conformemente all’articolo 159 capoverso 3 della Costituzione federale20.
 
-Art. 4619
+Art. 4621
 
 Votazione per appello nominale
 
@@ -982,9 +993,9 @@ in ordine alfabetico. Questi rispondono dal loro banco con «sì» o «no» oppu
 
 loro chiamata.
 4 Dopo ogni risposta, il segretario della Camera comunica il risultato intermedio.
-5 Il risultato è pubblicato sotto forma di elenco nominativo; sono eccettuate le deli-
+5 Il risultato è pubblicato sotto forma di elenco nominativo; sono eccettuate le de-
 
-berazioni segrete..
+liberazioni segrete..
 
 Capitolo 4: Polizia della Camera
 Art. 47
@@ -992,6 +1003,12 @@ Art. 47
 Accesso all’aula della Camera e alle sale laterali
 
 1 Durante le sessioni hanno accesso all’aula della Camera e alle sale laterali:
+
+19
+20
+21
+
+14
 
 a.
 
@@ -1020,6 +1037,15 @@ f.
 
 i fotografi e i cameraman provvisti di una tessera di legittimazione rilasciata
 dai Servizi del Parlamento.
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+RS 101
+Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
+vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
+
+Consiglio degli Stati. R
+
+171.14
 
 2 Durante la sessione hanno inoltre diritto di accedere alle sale laterali i giornalisti
 
@@ -1027,19 +1053,6 @@ accreditati e le persone provviste di una tessera di libero accesso ai sensi del
 3 Per il pubblico è a disposizione un’apposita tribuna; per i giornalisti accreditati, la
 
 tribuna per la stampa.
-18
-19
-
-14
-
-RS 101
-Nuovo testo giusta il n. I del D del CS del 22 mar. 2013 (Sistema di voto elettronico), in
-vigore dal 1° mar. 2014 (RU 2014 251; FF 2012 8313).
-
-R del Consiglio degli Stati
-
-171.14
-
 4 In caso di deliberazione segreta (art. 4 cpv. 2 e 3 LParl) hanno accesso all’aula e
 
 alle sale laterali soltanto le persone di cui al capoverso 1 lettere a–d. Le tribune
@@ -1072,7 +1085,7 @@ Art. 49
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 198620 è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 198622 è abrogato.
 Art. 50
 
 Entrata in vigore
@@ -1080,7 +1093,7 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-20
+22
 
 [RU 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
 2000 1 e 241]

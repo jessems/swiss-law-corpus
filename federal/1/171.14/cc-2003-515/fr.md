@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des États du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20140301-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Règlement du Conseil des Etats
 171.14
 
 (RCE)
-du 20 juin 2003 (Etat le 1er mars 2014)
+du 20 juin 2003 (Etat le 1er juin 2015)
 
 Le Conseil des Etats,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -51,6 +51,16 @@ promesse solennelle.
 
 mots: «Je le jure», celui qui fait la promesse solennelle, les mots: «Je le promets».
 
+Chapitre 2
+Section 1
+
+Organes
+Election du collège présidentiel et du bureau
+
+Art. 3
+1 Au début de chaque session d’hiver, le conseil élit un par un les membres du col-
+
+lège présidentiel et du bureau.
 RO 2003 3645
 1
 RS 171.10
@@ -63,16 +73,6 @@ FF 2003 3101
 
 Assemblée fédérale
 
-Chapitre 2
-Section 1
-
-Organes
-Election du collège présidentiel et du bureau
-
-Art. 3
-1 Au début de chaque session d’hiver, le conseil élit un par un les membres du col-
-
-lège présidentiel et du bureau.
 2 Un membre du collège présidentiel ou du bureau ne peut être reconduit immédia-
 
 tement dans la même fonction, sauf dans le cas visé à l’art. 5, al. 1, let. d.
@@ -136,10 +136,6 @@ exercent avec le président les attributions dévolues par la loi au collège pr
 
 membres au moins.
 
-2
-
-R du Conseil des Etats
-
 Section 3
 
 Bureau
@@ -148,13 +144,17 @@ Art. 5
 
 Composition et procédure
 
-171.14
-
 1 Le bureau se compose:
 
 a.
 
+2
+
 des trois membres du collège présidentiel;
+
+Conseil des Etats. R
+
+171.14
 
 b.
 
@@ -231,16 +231,15 @@ est compétent pour toutes autres questions touchant l’organisation et les rè
 2 Le bureau entend les présidents des commissions avant de prendre une décision sur
 
 les points visés à l’al. 1, let. b, c et f.
+3 Les députés peuvent contester les nominations prévues à l’al. 1, let. g, dans un dé-
+
+lai de trois jours et proposer la nomination d’un autre député; le conseil tranche.
 
 3
 
 171.14
 
 Assemblée fédérale
-
-3 Les députés peuvent contester les nominations prévues à l’al. 1, let. g, dans un dé-
-
-lai de trois jours et proposer la nomination d’un autre député; le conseil tranche.
 
 Section 4
 
@@ -280,6 +279,12 @@ Délégations
 
 Sauf disposition contraire de la loi ou d’une ordonnance de l’Assemblée fédérale, les
 dispositions de la loi sur le Parlement et du présent règlement s’appliquent par analogie aux délégations permanentes et aux délégations non permanentes.
+Art. 10
+
+Commission chargée de l’examen du programme de la législature
+
+A la première session de chaque législature du Conseil national, il est institué une
+commission spéciale chargée de procéder à l’examen préalable du rapport du Conseil fédéral sur le programme de la législature.
 
 3
 4
@@ -291,17 +296,11 @@ Abrogé par le ch. I de la D du CE du 20 mars 2008, avec effet au 1er avril 2008
 Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2008, en vigueur depuis le
 1er avril 2008 (RO 2008 1215; FF 2008 1681 1679).
 
-R du Conseil des Etats
+Conseil des Etats. R
 
-Art. 10
+Art. 11
 
 171.14
-
-Commission chargée de l’examen du programme de la législature
-
-A la première session de chaque législature du Conseil national, il est institué une
-commission spéciale chargée de procéder à l’examen préalable du rapport du Conseil fédéral sur le programme de la législature.
-Art. 11
 
 Sous-commissions
 
@@ -365,13 +364,6 @@ pour certains jours de séance.
 
 peut désigner un remplaçant, qui restera en fonction tant que le bureau n’aura pas
 repourvu le siège.
-
-5
-
-171.14
-
-Assemblée fédérale
-
 3 Le nom des remplaçants visés aux al. 1 et 2 est immédiatement communiqué au
 
 secrétariat de la commission.
@@ -379,6 +371,13 @@ secrétariat de la commission.
 
 d’enquête parlementaire ne peuvent se faire remplacer, ni en commission, ni en
 sous-commission.
+
+5
+
+171.14
+
+Assemblée fédérale
+
 5 Les membres des sous-commissions ne peuvent se faire remplacer que par un
 
 membre de la commission dont dépend la sous-commission dont ils font partie.
@@ -418,9 +417,6 @@ Examen préalable
 1 Les commissions compétentes procèdent à l’examen préalable des objets soumis à
 
 délibération au sens de l’art. 71 LParl, à l’exception:
-
-6
-
 a.
 
 des interventions déposées par les députés;
@@ -437,11 +433,7 @@ d.
 
 des déclarations du Conseil fédéral;
 
-R du Conseil des Etats
-
 e.
-
-171.14
 
 des autres objets visés par la loi ou par le présent règlement.
 
@@ -451,6 +443,12 @@ blée fédérale, s’ils en font la demande.
 3 Une intervention peut être soumise à examen préalable si la commission compé-
 
 tente ou le conseil en décident ainsi.
+6
+
+Conseil des Etats. R
+
+171.14
+
 4 …5
 
 Art. 18
@@ -493,18 +491,6 @@ aux projets d’acte examinés par les deux conseils au cours de la même sessio
 
 bureau décide de l’opportunité de le retirer ou non du programme de la session.
 
-5
-
-Abrogé par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
-matière d’examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011
-(RO 2011 4635; FF 2010 6719 6759).
-
-7
-
-171.14
-
-Assemblée fédérale
-
 Section 2
 Objets soumis à délibération et examen
 a. Initiatives parlementaires et interventions
@@ -514,7 +500,19 @@ Dépôt
 
 Tout député peut déposer par écrit une initiative parlementaire ou une intervention
 pendant la séance du conseil.
+
+5
+
+Abrogé par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
+matière d’examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011
+(RO 2011 4635; FF 2010 6719 6759).
+
+7
+
+171.14
 Art. 22
+
+Assemblée fédérale
 
 Développement
 
@@ -559,19 +557,6 @@ Procédure d’urgence
 
 1 Une interpellation ou une question peuvent être déclarées urgentes.
 2 La déclaration d’urgence est prononcée par le bureau.
-
-6
-
-8
-
-Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
-l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
-(RO 2013 3695; FF 2011 6261 6297).
-
-R du Conseil des Etats
-
-171.14
-
 3 Une interpellation urgente ou une question urgente doit avoir été déposée au plus
 
 tard au début de la troisième séance d’une session de trois semaines. Le Conseil
@@ -579,6 +564,23 @@ fédéral y répond au cours de la même session.7
 4 Avec l’accord de son auteur, le bureau peut transformer une interpellation urgente
 
 en une question urgente.8
+
+6
+
+7
+
+8
+
+Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+
+Conseil des Etats. R
+
+171.14
 
 b. Déclarations
 Art. 27
@@ -608,28 +610,6 @@ La Commission des affaires juridiques a compétence pour examiner les requêtes
 visant à lever l’immunité d’un député ou d’un magistrat et les requêtes de nature
 analogue.
 
-7
-
-8
-
-9
-
-Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
-l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
-(RO 2013 3695; FF 2011 6261 6297).
-Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
-l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
-(RO 2013 3695; FF 2011 6261 6297).
-Introduite par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
-matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le
-5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
-
-9
-
-171.14
-
-Assemblée fédérale
-
 Section 3
 
 Organisation des séances du conseil
@@ -650,6 +630,24 @@ b.
 pour chacune des autres séances: à la fin de la séance précédente.
 
 2 L’ordre du jour indique l’ensemble des objets soumis à délibération.
+
+8
+
+9
+
+Nouvelle teneur selon le ch. I de la D du CE du 21 juin 2013 (Amélioration de
+l’organisation et des procédures du Parlement), en vigueur depuis le 25 nov. 2013
+(RO 2013 3695; FF 2011 6261 6297).
+Introduite par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
+matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le
+5 déc. 2011 (RO 2011 4635; FF 2010 6719 6759).
+
+9
+
+171.14
+
+Assemblée fédérale
+
 3 Le président peut allonger l’ordre du jour en cours de séance, à titre exceptionnel et
 
 notamment pour permettre l’élimination de divergences ou l’examen d’objets ajournés.
@@ -701,21 +699,7 @@ Présence
 2 Le député qui est empêché en informe le secrétaire du conseil, si possible avant la
 
 séance.
-
-10
-11
-
-10
-
-Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
-électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
-RS 101
-
-R du Conseil des Etats
-
 Art. 33
-
-171.14
 
 Tenue
 
@@ -727,6 +711,11 @@ Rappel à l’ordre
 
 1 Le président rappelle à l’ordre les personnes:
 
+10
+11
+
+10
+
 a.
 
 qui prononcent des paroles offensantes, qui s’écartent du sujet ou qui contreviennent de toute autre manière aux règles de procédure;
@@ -734,6 +723,14 @@ qui prononcent des paroles offensantes, qui s’écartent du sujet ou qui contre
 b.
 
 qui troublent par leur comportement les délibérations du conseil.
+
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+RS 101
+
+Conseil des Etats. R
+
+171.14
 
 2 Si le rappel à l’ordre demeure sans effet, le président peut prendre une mesure dis-
 
@@ -786,12 +783,7 @@ Entrée en matière et discussion par article
 2 Il peut décider de procéder à l’examen d’un objet article par article, chapitre par
 
 chapitre ou en bloc.
-11
-
-171.14
 Art. 38
-
-Assemblée fédérale
 
 Propositions
 
@@ -803,7 +795,13 @@ concerné.
 3 Une proposition est soumise à l’examen préalable de la commission si le conseil en
 
 décide ainsi.
+
+11
+
+171.14
 Art. 39
+
+Assemblée fédérale
 
 Motion d’ordre
 
@@ -845,18 +843,6 @@ Abstention et motivation du vote
 
 1 Aucun député n’est obligé de voter.
 
-12
-13
-
-12
-
-RO 2009 6919
-RO 2009 6919
-
-R du Conseil des Etats
-
-171.14
-
 2 Chaque député peut motiver brièvement son vote ou son abstention aussi bien
 
 avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un
@@ -867,6 +853,24 @@ Art. 4415
 Mode de scrutin
 
 1 Chaque député vote de sa place, au moyen du système électronique.
+
+12
+13
+14
+15
+
+12
+
+RO 2009 6919
+RO 2009 6919
+RS 101
+Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
+électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+
+Conseil des Etats. R
+
+171.14
+
 2 Lorsque les délibérations ont lieu à huis clos ou que le système électronique tombe
 
 en panne, le vote a lieu à main levée ou par appel nominal.
@@ -926,20 +930,28 @@ excusé.
 6 Le député qui, avant le début de la séance, a annoncé son absence pour une journée
 
 entière en raison d’un mandat qui lui a été confié par une délégation permanente au
-sens de l’art. 60 LParl ou pour cause de maternité, d’accident ou de maladie est
-considéré comme excusé.
+sens de l’art. 60 LParl ou pour cause de décès d’un parent proche, de maternité,
+d’accident ou de maladie est considéré comme excusé.18
+6bis Le député qui, avant le début de la séance, a annoncé son absence pour une
+partie de la journée en raison d’un mandat qui lui a été confié par un organe parlementaire est considéré comme excusé pour cette partie de la journée.19
+7 Le bureau peut autoriser, sur demande, l’exploitation scientifique des résultats des
 
-14
-15
+votes non publiés.
+
 16
 17
+18
 
-RS 101
-Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
-électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
+19
+
 Introduit par le ch. ch. I de la D du CE du 22 mars 2013 (Système de vote électronique),
 en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
 RS 101
+Nouvelle teneur selon le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des
+motifs d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295;
+FF 2015 2073).
+Introduit par le ch. I de la D du CE du 20 mars 2015 (Modification de la liste des motifs
+d’empêchement), en vigueur depuis le 1er juin 2015 (RO 2015 1295; FF 2015 2073).
 
 13
 
@@ -947,16 +959,13 @@ RS 101
 
 Assemblée fédérale
 
-7 Le bureau peut autoriser, sur demande, l’exploitation scientifique des résultats des
-
-votes non publiés.
 Art. 45
 
-Vote à main levée18
+Vote à main levée20
 
 1 Lorsqu’un vote a lieu à main levée selon l’art. 44, al. 2, et que son résultat est
 
-évident, le comptage des voix est facultatif.19
+évident, le comptage des voix est facultatif.21
 2 Les voix et les abstentions sont toujours comptées:
 
 a.
@@ -971,9 +980,9 @@ c.
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution20.
+la Constitution22.
 
-Art. 4621
+Art. 4623
 
 Vote par appel nominal
 
@@ -1004,10 +1013,10 @@ Accès à la salle du conseil et aux salles adjacentes
 
 réservé:
 
-18
-19
 20
 21
+22
+23
 
 14
 
@@ -1019,6 +1028,14 @@ b.
 
 aux membres du Conseil fédéral et au chancelier de la Confédération;
 
+c.
+
+au membre du Tribunal fédéral qui représente les tribunaux de la Confédération pour les objets visés à l’art. 162, al. 2, LParl;
+
+d.
+
+aux collaborateurs des Services du Parlement, dans la mesure où leur fonction l’exige;
+
 Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
 électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
 Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
@@ -1027,17 +1044,9 @@ RS 101
 Nouvelle teneur selon le ch. I de la D du CE du 22 mars 2013 (Système de vote
 électronique), en vigueur depuis le 1er mars 2014 (RO 2014 251; FF 2012 8733).
 
-R du Conseil des Etats
+Conseil des Etats. R
 
 171.14
-
-c.
-
-au membre du Tribunal fédéral qui représente les tribunaux de la Confédération pour les objets visés à l’art. 162, al. 2, LParl;
-
-d.
-
-aux collaborateurs des Services du Parlement, dans la mesure où leur fonction l’exige;
 
 e.
 
@@ -1090,9 +1099,15 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil des Etats du 24 septembre 198622 est abrogé.
+Le règlement du Conseil des Etats du 24 septembre 198624 est abrogé.
+Art. 50
 
-22
+Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
+loi sur le Parlement.
+
+24
 
 [RO 1987 2, 1991 2340, 1994 2151, 1995 4360, 1997 1475, 1998 785, 1999 2614,
 2000 1 241]
@@ -1100,13 +1115,7 @@ Le règlement du Conseil des Etats du 24 septembre 198622 est abrogé.
 15
 
 171.14
-Art. 50
-
-Assemblée fédérale
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
-loi sur le Parlement.
 
 16
+
+Assemblée fédérale
