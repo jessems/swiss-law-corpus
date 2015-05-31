@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.73.1"
 title: "Gesetz über die Pensionskasse des Staatspersonals"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/24033/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/24035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5411"
 format: "pdf"
 ---
@@ -221,9 +221,9 @@ Umstände fest, unter denen solche Massnahmen ergriffen werden müssen.
 dem anerkannten Experten über Sanierungsmassnahmen. Diese müssen
 zuvor dem Staatsrat zur Stellungnahme unterbreitet werden. Der Staatsrat
 kann dabei die Föderation der Personalverbände der Staatsangestellten des
-Kantons Freiburg (FEDE) und die Vereinigung der Magistraten und
-höheren Beamten der Freiburger Kantonsverwaltung konsultieren. Im
-Übrigen bleibt Artikel 14 vorbehalten.
+Kantons Freiburg (FEDE) und die Vereinigung der höheren Kader und
+Magistratspersonen des Staates Freiburg konsultieren. Im Übrigen bleibt
+Artikel 14 vorbehalten.
 4 Der Vorstand informiert die Aufsichtsbehörde; er berücksichtigt deren
 Stellungnahme zu den notwendigen Sanierungsmassnahmen.
 Art. 11
@@ -348,20 +348,16 @@ Vorstand die zuständige Behörde oder das zuständige Organ, damit ein
 Ersatz bezeichnet werden kann.
 3 Von den sechs Vorstandsmitgliedern, die die Arbeitnehmenden vertreten,
 werden fünf Mitglieder über die FEDE und ein Mitglied über die
-Vereinigung der Magistraten und höheren Beamten der Kantonverwaltung
+Vereinigung der höheren Kader und Magistratspersonen des Staates
 Freiburg gewählt.
 4
 Die zuständige Direktionsvorsteherin oder der zuständige
 Direktionsvorsteher und die Chefin oder der Chef des Amtes für Personal
 und Organisation vertreten den Arbeitgeber. Der Staatsrat bezeichnet die
 vier weiteren Arbeitgebervertreter.
-5 Die FEDE und die Vereinigung der Magistraten und höheren Beamten der
-Freiburger
-Kantonsverwaltung
-organisieren
-die
-Wahl
-der
+5
+Die FEDE und die Vereinigung der höheren Kader und
+Magistratspersonen des Staates Freiburg organisieren die Wahl der
 Vorstandsmitglieder, die die Arbeitnehmenden vertreten. Dabei sind die
 7
 
