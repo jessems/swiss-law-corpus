@@ -1,0 +1,58 @@
+---
+jurisdiction: "LU"
+number: "224"
+title: "Kantonsratsbeschluss über die Grundbuchkreise"
+lang: "de"
+version: "2015-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/224/versions/2175/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/11880"
+format: "lexwork"
+---
+
+224
+
+Kantonsratsbeschluss<br>über die Grundbuchkreise
+
+vom 03.11.2014 (Stand 01.06.2015)
+
+Der Kantonsrat des Kantons Luzern,
+
+gestützt auf § 93e Absatz 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 20. November 2000[^1],
+
+nach Einsicht in die Botschaft des Regierungsrates vom 15. April 2014[^2],
+
+beschliesst:
+
+###### § 1 Grundbuchkreis Luzern West
+
+<sup>1</sup> Der Grundbuchkreis Luzern West umfasst die Gemeinden Alberswil, Altbüron, Altishofen, Beromünster, Büron, Buttisholz, Dagmersellen, Doppleschwand, Ebersecken, Egolzwil, Eich, Entlebuch, Escholzmatt-Marbach, Ettiswil, Fischbach, Flühli, Gettnau, Geuensee, Grossdietwil, Grosswangen, Hasle, Hergiswil, Hildisrieden, Knutwil, Luthern, Mauensee, Menznau, Nebikon, Neuenkirch, Nottwil, Oberkirch, Pfaffnau, Reiden, Rickenbach, Roggliswil, Romoos, Ruswil, Schenkon, Schlierbach, Schötz, Schüpfheim, Sempach, Sursee, Triengen, Ufhusen, Wauwil, Werthenstein, Wikon, Willisau, Wolhusen und Zell.
+
+<sup>2</sup> Die Grundbuchverwaltung des Grundbuchkreises hat ihren Sitz in Schüpfheim.
+
+###### § 2 Grundbuchkreis Luzern Ost
+
+<sup>1</sup> Der Grundbuchkreis Luzern Ost umfasst die Gemeinden Aesch, Adligenswil, Altwis, Ballwil, Buchrain, Dierikon, Ebikon, Emmen, Ermensee, Eschenbach, Gisikon, Greppen, Hitzkirch, Hochdorf, Hohenrain, Honau, Horw, Inwil, Kriens, Luzern, Malters, Meggen, Meierskappel, Rain, Römerswil, Rothenburg, Root, Schongau, Schwarzenberg, Udligenswil, Vitznau und Weggis.
+
+<sup>2</sup> Die Grundbuchverwaltung des Grundbuchkreises hat ihren Sitz im Raum Luzern.
+
+###### § 3 Inkrafttreten
+
+<sup>1</sup> Der Beschluss tritt zusammen mit der Änderung des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch vom 3. November 2014[^3] am 1. Juni 2015 in Kraft. Er ist zu veröffentlichen.
+
+K 2014 3131 | G 2015 12
+
+# Änderungstabelle - nach Paragraf
+
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 03.11.2014 | 01.06.2015 | Erstfassung | K 2014 3131 \| G 2015 12 |
+
+# Änderungstabelle - nach Beschlussdatum
+
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 03.11.2014 | 01.06.2015 | Erlass | Erstfassung | K 2014 3131 \| G 2015 12 |
+
+[^1]: SRL Nr. 200 (G 2015 1)
+[^2]: KR 2015 1301
+[^3]: G 2015 1 (SRL Nr. 200)
