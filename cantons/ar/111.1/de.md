@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "111.1"
 title: "Verfassung des Kantons Appenzell A.Rh."
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/8622/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/191396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2368"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Appenzell A.Rh.
-vom 30. April 1995 (Stand 1. Januar 2011)
+vom 30. April 1995 (Stand 1. Juni 2015)
 
 Von der Landsgemeinde erlassen am 30. April 1995
 Im Vertrauen auf Gott wollen wir, Frauen und Männer von Appenzell Ausserrhoden, die Schöpfung in ihrer Vielfalt achten.
@@ -698,7 +698,8 @@ die Schaffung und Erhaltung von Arbeitsplätzen ein.
 Sie können Organisationen unterstützen, welche die wirtschaftliche Entwicklung fördern.
 3
 
-Sie sorgen im Rahmen ihrer Möglichkeiten für die Milderung von Wirtschaftskrisen und deren Folgen.
+Sie sorgen im Rahmen ihrer Möglichkeiten für die Milderung von
+Wirtschaftskrisen und deren Folgen.
 Art. 44
 
 b) Land- und Forstwirtschaft
@@ -753,7 +754,8 @@ d)
 
 Wasserregal,
 Jagd- und Fischereiregal,
-Bergregal, einschliesslich Lagerung von Stoffen im Erdinnern und Nutzung der Erdwärme,
+Bergregal, einschliesslich Lagerung von Stoffen im Erdinnern und
+Nutzung der Erdwärme,
 Salzregal.
 
 2
@@ -930,41 +932,32 @@ Bei Verfassungs- und Gesetzesvorlagen sowie bei anderen wichtigen Geschäften si
 Die Ergebnisse des Vernehmlassungsverfahrens sind zu veröffentlichen.
 
 7. Die Stimmberechtigten *
-Art. 58 *
-
-…
-
-Art. 59 *
-
-…
-
+Art. 58–59 *
 Art. 60
-
-Obligatorisches Referendum und Wahlen *
-
 1
 
 (7.)
 
+…
+
+Obligatorisches Referendum und Wahlen *
+
 Die Stimmberechtigten entscheiden über *
 
 a)
-b) *
-c) *
-d)
-e)
-f) *
-g) *
-
 die Total- oder Teilrevision der Verfassung;
-…
-…
+b)–c) * …
+d)
 Grundsatzbeschlüsse;
+e)
 Ausgaben, welche die Zuständigkeit des Kantonsrates übersteigen;
+f) *
 …
+g) *
 Initiativen, denen der Kantonsrat nicht zustimmt oder denen er einen
 Gegenvorschlag gegenüberstellt;
-h) * Beschlüsse des Kantonsrates, die gemäss Art. 60bis dem fakultativen
+h) *
+Beschlüsse des Kantonsrates, die gemäss Art. 60bis dem fakultativen
 Referendum unterliegen, wenn ein Drittel der anwesenden Mitglieder
 dies verlangt.
 2
@@ -972,19 +965,14 @@ dies verlangt.
 Die Stimmberechtigten wählen *
 
 a)
+b) *
+c)
 
 die Mitglieder des Regierungsrates und aus deren Mitte die Person,
 die das Landammannamt bekleidet;
-b) * die Mitglieder des Obergerichtes;
-c)
+die Mitglieder des Obergerichtes;
 den Vertreter oder die Vertreterin des Kantons im Ständerat auf eine
 Amtsdauer von vier Jahren.
-
-15
-
-111.1
-
-Ausserrhodische Gesetzessammlung
 
 Art. 60bis * Fakultatives Referendum
 1
@@ -992,9 +980,16 @@ Art. 60bis * Fakultatives Referendum
 Wenn wenigstens 300 Stimmberechtigte dies innert 60 Tagen nach der
 amtlichen Publikation verlangen, so entscheiden die Stimmberechtigten über
 a)
-b)
 
 den Erlass, die Aufhebung oder Änderung von Gesetzen;
+
+15
+
+111.1
+b)
+
+Ausserrhodische Gesetzessammlung
+
 interkantonale und internationale Verträge mit gesetzgebendem Charakter.
 
 8. Behörden
@@ -1009,13 +1004,22 @@ Gewaltenteilung
 
 1
 
-Kantonsrat, Regierungsrat und Gerichte erfüllen ihre Aufgaben getrennt.
-Keine dieser Behörden darf in den Kompetenzbereich der anderen eingreifen.
+Kantonsrat, Regierungsrat und Gerichte sind nach dem Grundsatz der
+Gewaltenteilung organisiert. *
 2
+
+Die Behörden wirken zusammen und stimmen ihre Tätigkeiten aufeinander
+ab. *
+3
+
+…*
+
+Art. 61bis * Rechtsstaatliche Grundsätze
+1
 
 Wer öffentliche Aufgaben wahrnimmt, ist an Verfassung und Gesetz gebunden. Er handelt im öffentlichen Interesse nach Treu und Glauben, willkürfrei
 und nach dem Grundsatz der Verhältnismässigkeit.
-3
+2
 
 Kantonale Erlasse, die übergeordnetem Recht widersprechen, dürfen vom
 Regierungsrat und von den Gerichten nicht angewendet werden.
@@ -1035,23 +1039,34 @@ Unvereinbarkeit
 Niemand kann gleichzeitig angehören
 
 a)
+b) *
+
 dem Kantonsrat, dem Regierungsrat und einem kantonalen Gericht;
-b) * dem Ober- oder Kantonsgericht und einem Gemeinderat oder dem
-Personal des Kantons und seiner Anstalten;
-c)
-dem Regierungsrat und einem Gemeindeparlament oder einem
-Gemeinderat;
-d) * dem Kantonsgericht und dem Obergericht;
+einem kantonalen Gericht und einem Gemeinderat oder dem Personal des Kantons und seiner Anstalten;
+bis
+b ) * dem Kantonsrat und dem Personal des Kantons und seiner Anstalten
+in einer durch das Gesetz bezeichneten leitenden oder den Regierungsrat unmittelbar unterstützenden Stellung;
 16
 
 Ausserrhodische Gesetzessammlung
 
+c)
+d) *
+e) *
+
 111.1
 
-e) * als Mitglied einer Schlichtungsbehörde einem kantonalen Gericht.
+dem Regierungsrat und einem Gemeindeparlament oder einem
+Gemeinderat;
+dem Kantonsgericht und dem Obergericht;
+als Mitglied einer Schlichtungsbehörde einem kantonalen Gericht.
+
 2
 
-Ausser dem Kantonsrat dürfen der gleichen Behörde nicht gleichzeitig angehören: Eltern und Kinder, Geschwister, Ehegatten sowie Partner und Partnerinnen einer eingetragenen Partnerschaft oder einer faktischen Lebensgemeinschaft. *
+Ausser dem Kantonsrat dürfen der gleichen Behörde nicht gleichzeitig
+angehören: Eltern und Kinder, Geschwister, Ehegatten sowie Partner und
+Partnerinnen einer eingetragenen Partnerschaft oder einer faktischen
+Lebensgemeinschaft. *
 Art. 64
 
 Ausstand
@@ -1076,13 +1091,10 @@ Die Amtsdauer der kantonalen Behörden beträgt vier Jahre. *
 
 Alle Wahlen erfolgen für eine Amtsdauer oder für den Rest einer solchen.
 
-Art. 66
+Art. 66 *
 
-Altersbeschränkung
+…
 
-1
-
-Wer als Mitglied des Regierungsrates oder des Obergerichtes das 65. Altersjahr erreicht hat, scheidet auf Ende Mai aus dem Amte aus. *
 Art. 67
 
 Informationspflicht, Öffentlichkeit
@@ -1097,30 +1109,33 @@ Die offizielle Information über Abstimmungsvorlagen soll eine freie Meinungsbil
 3
 
 Die Verhandlungen des Kantonsrates und der Gerichte sind öffentlich. Ausnahmen regelt das Gesetz.
+4
+
+Die Mitglieder des Kantonsrates und des Regierungsrates legen ihre Interessenbindungen offen. *
+
+17
+
+111.1
 Art. 68
+
+Ausserrhodische Gesetzessammlung
 
 Delegationen
 
 1
 
-Die Stimmberechtigten können Befugnisse an den Kantonsrat oder an den
-Regierungsrat übertragen, falls die Delegation auf ein bestimmtes Gebiet
-beschränkt ist und das Gesetz ihren Rahmen festlegt. Die direkte Delegation
-an andere Behörden ist ausgeschlossen. *
-
-17
-
-111.1
-
-Ausserrhodische Gesetzessammlung
-
+Das Gesetz kann Befugnisse an den Kantonsrat oder an den Regierungsrat übertragen, falls die Delegation auf ein bestimmtes Gebiet beschränkt ist
+und das Gesetz ihren Rahmen festlegt. Die direkte Delegation an andere
+Behörden ist ausgeschlossen. *
 2
 
 Unter den gleichen Voraussetzungen können Befugnisse des Kantonsrates
 an den Regierungsrat übertragen werden.
 3
 
-Der Regierungsrat darf seine Befugnisse auf Direktionen und andere Organe übertragen, wenn ihn der Kantonsrat dazu ermächtigt. Befugnisse der Direktionen darf er ohne Ermächtigung im Gesetz übertragen.
+Der Regierungsrat darf seine Befugnisse auf Departemente und andere
+Organe übertragen, wenn ihn der Kantonsrat dazu ermächtigt. Befugnisse
+der Departemente darf er ohne Ermächtigung übertragen. *
 Art. 69
 
 Rechtsetzungsformen
@@ -1161,23 +1176,30 @@ werden kann, den Schaden selber zu tragen.
 Das Gesetz regelt die Haftung der Behördenmitglieder und Angestellten
 gegenüber dem Kanton und den anderen Körperschaften, die öffentliche
 Aufgaben wahrnehmen.
-8.2 Der Kantonsrat
-Art. 71
-1
 
 18
 
+Ausserrhodische Gesetzessammlung
+
+8.2 Der Kantonsrat
+
+111.1
+(8.2.)
+
+Art. 70bis * Stellung
+1
+
+Der Kantonsrat ist die gesetzgebende Behörde des Kantons und führt die
+Oberaufsicht.
+Art. 71
+
 Zusammensetzung, Wahl
+
+1
 
 Der Kantonsrat besteht aus 65 Mitgliedern.
 
-(8.2.)
-
-Ausserrhodische Gesetzessammlung
-
 2
-
-111.1
 
 Jede Gemeinde hat mindestens einen Sitz.
 
@@ -1214,46 +1236,60 @@ Der Kantonsrat wählt
 
 a)
 
-den Kantonsratspräsidenten oder die Kantonsratspräsidentin sowie die
-übrigen Mitglieder des kantonsrätlichen Büros jeweils für ein Jahr;
-abis) * den Präsidenten oder die Präsidentin und die Vizepräsidenten oder die
-Vizepräsidentinnen des Obergerichtes;
-b) * den Präsidenten oder die Präsidentin und die Vizepräsidenten oder die
-Vizepräsidentinnen und die weiteren Mitglieder des Kantonsgerichtes;
+den Kantonsratspräsidenten oder die Kantonsratspräsidentin sowie
+die übrigen Mitglieder des kantonsrätlichen Büros jeweils für ein Jahr;
+bis
+a ) * den Präsidenten oder die Präsidentin und die Vizepräsidenten oder
+die Vizepräsidentinnen des Obergerichtes;
+b) *
+den Präsidenten oder die Präsidentin und die Vizepräsidenten oder
+die Vizepräsidentinnen und die weiteren Mitglieder des Kantonsgerichtes;
 bbis) * die Präsidenten oder die Präsidentinnen und die weiteren Mitglieder
 der Schlichtungsbehörden;
-c) * auf Vorschlag des Regierungsrates: den Ratschreiber oder die Ratschreiberin;
+19
+
+111.1
+c) *
 d)
-den Leiter oder die Leiterin des Parlamentsdienstes;
 e)
-die Finanzkontrolle;
 f)
+
+Ausserrhodische Gesetzessammlung
+
+auf Vorschlag des Regierungsrates: den Ratschreiber oder die Ratschreiberin;
+den Leiter oder die Leiterin des Parlamentsdienstes;
+die Finanzkontrolle;
 das Datenschutz-Kontrollorgan.
+
 2
 
 Durch Gesetz können dem Kantonsrat weitere Wahlbefugnisse übertragen
 werden.
-
-19
-
-111.1
 Art. 74
-
-Ausserrhodische Gesetzessammlung
 
 c) Rechtsetzung
 
 1
 
-Der Kantonsrat bereitet die Vorlagen zuhanden der Stimmberechtigten vor.
-Er kann ihnen Eventualanträge stellen. *
+Der Kantonsrat beschliesst über Vorlagen zur Revision der Kantonsverfassung zuhanden der Stimmberechtigten. Er kann Eventualanträge stellen. *
 2
 
-Er erlässt Gesetze unter Vorbehalt des fakultativen Referendums
-(Art. 60bis) sowie Verordnungen im Rahmen von Verfassung und Gesetz. *
+Er erlässt Gesetze unter dem Vorbehalt des fakultativen Referendums sowie Verordnungen im Rahmen von Verfassung und Gesetz. *
 3
 
-Er genehmigt oder kündigt interkantonale oder internationale Verträge, soweit nicht die Stimmberechtigten (Art. 60bis) oder der Regierungsrat zuständig sind. *
+…*
+
+Art. 74bis * cbis) Aussenbeziehungen
+1
+
+Der Kantonsrat wirkt an der Gestaltung der Aussenbeziehungen mit.
+
+2
+
+Er genehmigt oder kündigt interkantonale und internationale Verträge. Vorbehalten bleibt das fakultative Referendum.
+3
+
+Er begleitet Vorhaben zur interkantonalen oder internationalen Zusammenarbeit.
 Art. 75
 
 d) Planung
@@ -1275,62 +1311,70 @@ Voranschlag und den Steuerfuss.
 Unter Vorbehalt abweichender gesetzlicher Bestimmungen beschliesst er
 über:
 a)
+
+20
+
+neue einmalige Ausgaben für den gleichen Gegenstand im Betrag
+von 1 % bis 5 % einer Steuereinheit;
+
+Ausserrhodische Gesetzessammlung
+
 b)
 
-neue einmalige Ausgaben für den gleichen Gegenstand im Betrag von
-1 % bis 5 % einer Steuereinheit;
 neue wiederkehrende Ausgaben im Betrag von 0,5 % bis 1 % einer
 Steuereinheit.
 
 Art. 77
 1
 
+111.1
+
 f) Weitere Befugnisse
 
 Der Kantonsrat
 
 a)
+b)
+c)
+d)
+e) *
 
 übt die den Kantonen von der Bundesverfassung eingeräumten Mitwirkungsrechte aus;
-b)
 fasst Grundsatzbeschlüsse im Rahmen seiner Zuständigkeiten;
-c)
 beschliesst über Begnadigungen;
-d)
-entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen
-Behörden;
-e) * genehmigt die Staatsrechnung.
+entscheidet Zuständigkeitskonflikte zwischen den obersten kantonalen Behörden;
+genehmigt die Staatsrechnung.
+
+1bis
+
+Ist ein Mitglied des Regierungsrates offensichtlich und dauerhaft nicht
+mehr in der Lage, sein Amt auszuüben, kann der Kantonsrat mit einer Mehrheit von drei Viertel der anwesenden Ratsmitglieder die Amtsunfähigkeit
+feststellen. *
 2
 
 Der Kantonsrat kann den Regierungsrat mit der Vorbereitung seiner Geschäfte beauftragen.
-20
-
-Ausserrhodische Gesetzessammlung
-
 3
-
-111.1
 
 Durch Gesetz können ihm weitere Aufgaben übertragen werden.
 
 Art. 78
 
-Geschäftsordnung, Organisation
+Organisation
+a) Grundsätze *
 
 1
 
-Der Kantonsrat erlässt eine Geschäftsordnung.
-
+Das Gesetz regelt die Grundzüge der Organisation und des Geschäftsverkehrs des Kantonsrates. *
 2
 
-Er verfügt über einen Parlamentsdienst.
+Der Kantonsrat verfügt über einen Parlamentsdienst. *
 
 3
 
 Die kantonale Verwaltung steht dem Kantonsrat zur Erfüllung seiner Aufgaben zur Seite.
 Art. 79
 
-Kommissionen
+b) Kommissionen *
 
 1
 
@@ -1339,9 +1383,20 @@ Der Kantonsrat kann ständige Kommissionen einsetzen und mit der Vorbereitung ei
 
 Regierungsrat und Verwaltung erteilen den Kommissionen alle Auskünfte,
 die sie für ihre Tätigkeit benötigen.
+
+21
+
+111.1
+
+Ausserrhodische Gesetzessammlung
+
+3
+
+Das Gesetz kann den Kommissionen einzelne untergeordnete Befugnisse
+übertragen. Die Delegation von rechtsetzenden Befugnissen ist ausgeschlossen. *
 Art. 80
 
-Stellung des Regierungsrates
+c) Stellung des Regierungsrates *
 
 1
 
@@ -1353,7 +1408,7 @@ Sie haben beratende Stimme und das Antragsrecht.
 
 Art. 81
 
-Immunität
+d) Immunität, Instruktionsverbot *
 
 1
 
@@ -1361,6 +1416,10 @@ Die Mitglieder des Kantonsrates und des Regierungsrates sind in ihren
 Äusserungen im Rat und in den Kommissionen frei und können dafür nur
 strafrechtlich verfolgt oder zivilrechtlich belangt werden, wenn zwei Drittel
 der anwesenden Ratsmitglieder dazu ihre Ermächtigung erteilen.
+2
+
+Die Mitglieder des Kantonsrates stimmen und beraten ohne Instruktion. *
+
 8.3 Der Regierungsrat
 Art. 82
 
@@ -1375,42 +1434,45 @@ Der Regierungsrat ist die oberste leitende, planende und vollziehende Behörde d
 
 Er führt die kantonale Verwaltung und beaufsichtigt gemäss Gesetz die
 Staatsanwaltschaft und die Gemeinden. *
-
-21
-
-111.1
 Art. 83
 1
 
-Ausserrhodische Gesetzessammlung
+Sitzzahl, Vollamt, Wiederwahl *
 
-Sitzzahl, Hauptamt
+Der Regierungsrat besteht aus fünf vollamtlichen Mitgliedern. *
 
-Der Regierungsrat besteht aus sieben hauptamtlichen Mitgliedern.
+1bis
+
+) Eine Wiederwahl ist dreimal möglich. *
 
 2
 
-Das Gesetz bestimmt, welche Tätigkeiten mit dem Amt nicht vereinbar
-sind.
+…*
+
 3
 
 Der Kantonsrat regelt die Besoldung und die berufliche Vorsorge.
 
 Art. 84
+1
 
 Das Landammannamt
 
-1
-
 Wer das Landammannamt innehat, präsidiert den Regierungsrat.
 
+22
+
+Ausserrhodische Gesetzessammlung
+
 2
+
+111.1
 
 Er oder sie leitet, plant und koordiniert die Arbeit des Regierungsrates.
 
 3
 
-Die Wahl ins Landammannamt findet alle vier Jahre statt. Nach Ablauf einer vollen Amtsdauer ist für mindestens ein Jahr auszusetzen. *
+Die Wahl ins Landammannamt findet alle zwei Jahre statt. Nach Ablauf einer vollen Amtsdauer ist für eine Amtsdauer auszusetzen. *
 Art. 85 *
 
 …
@@ -1438,8 +1500,8 @@ b) Rechtsetzung
 Der Regierungsrat entwirft zuhanden des Kantonsrates Erlasse und Beschlüsse.
 2
 
-Er schliesst und kündigt interkantonale und internationale Verträge über
-Gegenstände, die im Rahmen seiner ordentlichen Zuständigkeiten liegen.
+…*
+
 3
 
 Er erlässt im Rahmen der Verfassung und der Gesetzgebung Verordnungen.
@@ -1447,13 +1509,31 @@ Er erlässt im Rahmen der Verfassung und der Gesetzgebung Verordnungen.
 
 Bei zeitlicher Dringlichkeit kann er, soweit dies zur Einführung übergeordneten Rechts nötig ist, Verordnungen erlassen; diese sind ohne Verzug ins
 ordentliche Recht überzuführen.
-22
+5
+
+Zum Vollzug übergeordneten Rechts kann er die notwendigen Bestimmungen erlassen, soweit sich diese auf die Organisation und die Aufgaben der
+kantonalen Behörden beschränken. *
+Art. 87bis * Aussenbeziehungen
+1
+
+Der Regierungsrat gestaltet die Zusammenarbeit mit dem Bund, mit anderen Kantonen und mit dem Ausland und vertritt den Kanton nach aussen.
+2
+
+Er schliesst und kündigt interkantonale und internationale Verträge über
+Gegenstände, die im Rahmen seiner ordentlichen Zuständigkeit liegen.
+3
+
+Er setzt sich für die kantonalen Interessen gegenüber dem Bund ein.
+23
+
+111.1
+4
 
 Ausserrhodische Gesetzessammlung
 
-Art. 88
+Er wahrt die Mitwirkungsrechte des Kantonsrates.
 
-111.1
+Art. 88
 
 c) Finanzkompetenzen
 
@@ -1488,36 +1568,36 @@ anderen Stelle zugewiesen sind.
 Insbesondere obliegen ihm
 
 a)
-b)
+b) *
 c)
 d)
-e)
+e) *
 f)
 g)
 h)
+3
 
 die Verantwortung für die öffentliche Ordnung und Sicherheit;
-die Wahrung der kantonalen Interessen gegenüber dem Bund;
+…
 die Abfassung von Vernehmlassungen zuhanden der Bundesbehörden;
 der Entscheid über die Ergreifung oder die Unterstützung des Standesreferendums in dringlichen Fällen;
-der Vollzug der Gesetze, der Verordnungen und Beschlüsse des
-Kantonsrates sowie der rechtskräftigen Urteile;
+der Vollzug der Gesetzgebung sowie der rechtskräftigen Urteile;
 die Erteilung des Landrechts;
-die Wahl der Angehörigen der kantonalen Verwaltung, soweit dafür keine andere Stelle zuständig ist;
+die Wahl der Angehörigen der kantonalen Verwaltung, soweit dafür
+keine andere Stelle zuständig ist;
 die Erstellung eines jährlichen Rechenschaftsberichtes an den
 Kantonsrat.
-
-3
 
 Durch die Gesetzgebung können dem Regierungsrat weitere Befugnisse
 übertragen werden.
 
-23
-
-111.1
-Art. 90
+24
 
 Ausserrhodische Gesetzessammlung
+
+Art. 90
+
+111.1
 
 e) Ausserordentliche Lagen
 
@@ -1569,20 +1649,25 @@ Gerichtliche Organe
 
 Die Gerichtsbarkeit wird ausgeübt durch:
 
-a) * die Schlichtungsbehörden in Zivilsachen;
-b) * …
-c) * das Kantonsgericht zur Beurteilung von Zivil- und Strafsachen in erster
-Instanz;
+a) *
+b) *
+c) *
 
-24
+die Schlichtungsbehörden in Zivilsachen;
+…
+das Kantonsgericht zur Beurteilung von Zivil- und Strafsachen in erster Instanz;
+
+25
+
+111.1
+d) *
+e) *
+2
 
 Ausserrhodische Gesetzessammlung
 
-111.1
-
-d) * das Obergericht als einzige oder Rechtsmittelinstanz in Zivil-, Strafund Verwaltungssachen;
-e) * …
-2
+das Obergericht als einzige oder Rechtsmittelinstanz in Zivil-, Strafund Verwaltungssachen;
+…
 
 Das Gesetz regelt Organisation, Verfahren und Zuständigkeiten.
 
@@ -1638,17 +1723,18 @@ b)
 c)
 d)
 
+26
+
 durch die Erhebung von Steuern und anderen Abgaben;
 aus Vermögenserträgen;
 aus Leistungen des Bundes und Dritter;
 durch die Aufnahme von Darlehen und Anleihen.
 
-25
+Ausserrhodische Gesetzessammlung
 
-111.1
 Art. 98
 
-Ausserrhodische Gesetzessammlung
+111.1
 
 Steuern und Abgaben
 
@@ -1701,18 +1787,19 @@ kantonale und das eidgenössische Recht bestimmt.
 Alle kantonalen Organe wahren eine möglichst grosse Selbständigkeit der
 Gemeinden.
 Art. 102
-1
 
 Organisation
+
+1
 
 Die Gemeinden legen ihre Organisation im Rahmen von Verfassung und
 Gesetz in einer Gemeindeordnung fest.
 
-26
-
-Ausserrhodische Gesetzessammlung
+27
 
 111.1
+
+Ausserrhodische Gesetzessammlung
 
 2
 
@@ -1777,12 +1864,13 @@ nur als allgemeine Anregung zulässig.
 
 Die Artikel 51 Abs. 1, 52, 54 und 55 gelten im übrigen sinngemäss.
 
-27
-
-111.1
-Art. 107
+28
 
 Ausserrhodische Gesetzessammlung
+
+Art. 107
+
+111.1
 
 Gemeindegesetz
 
@@ -1820,20 +1908,23 @@ Die kirchlichen Körperschaften regeln ihre inneren Angelegenheiten selbständig
 Beschlüsse und Verfügungen kirchlicher Organe können nicht an staatliche
 Stellen weitergezogen werden.
 Art. 110
-1
 
 b) Zugehörigkeit
 
-Die Zugehörigkeit zu einer Kirche regelt sich nach deren Verfassung. Das
-Recht, durch schriftliche Erklärung aus einer Kirche auszutreten, ist gewährleistet.
+1
 
-28
+Die Zugehörigkeit zu einer Kirche regelt sich nach deren Verfassung. Das
+Recht, durch schriftliche Erklärung aus einer Kirche auszutreten, ist
+gewährleistet.
+
+29
+
+111.1
 
 Ausserrhodische Gesetzessammlung
 
 12.2 Andere Religionsgemeinschaften
 
-111.1
 (12.2.)
 
 Art. 111
@@ -1876,15 +1967,14 @@ Der Kantonsrat prüft in Zeitabständen von jeweils 20 Jahren nach Inkrafttreten
 
 Die Frage, ob eine Totalrevision durchzuführen sei, ist den Stimmberechtigten vorzulegen. Diese entscheiden ferner, ob der Kantonsrat oder ein Verfassungsrat die Revision vorbereiten soll. *
 
-29
-
-111.1
+30
 
 Ausserrhodische Gesetzessammlung
 
 14. Schluss- und Übergangsbestimmungen
 Art. 115
 
+111.1
 (14.)
 
 Bürgergemeinden
@@ -1904,8 +1994,10 @@ Kirchliche Gebäulichkeiten
 
 In den Gemeinden, in denen die kirchlichen Gebäulichkeiten im Eigentum
 der Einwohnergemeinde stehen, ist innert einer Frist von fünf Jahren seit Inkrafttreten dieser Verfassung eine Sicherung der bisherigen Mitbenutzungsrechte sowie eine Vereinbarung über Benutzung und Unterhalt zu treffen.
-Art. 117 * …
-Art. 117bis * …
+Art. 117–117bis *
+
+…
+
 Art. 117ter * Amtsdauer
 1
 
@@ -1919,30 +2011,31 @@ Die für die laufende Amtsdauer gewählten Mitglieder des Verwaltungsgerichtes w
 Die von den Stimmberechtigten der Gemeinden gewählten Vermittler und
 Vermittlerinnen behandeln die bei ihnen bis zum 31. Dezember 2010 eingehenden Vermittlungsbegehren bis zum Ende der laufenden Amtsdauer.
 Art. 118
-1
 
 Inkrafttreten; aufgehobenes Recht
 
+1
+
 Diese Verfassung tritt nach ihrer Gewährleistung durch die Bundesversammlung am 1. Mai 1996 in Kraft.
-30
-
-Ausserrhodische Gesetzessammlung
-
-111.1
-
 2
 
 Auf diesen Zeitpunkt wird die Verfassung für den Kanton Appenzell A.Rh.
 vom 26. April 1908 aufgehoben.
-
-Von den eidgenössischen Räten gewährleistet am 3. Juni 1996 (Ständerat)
-und am 16. September 1996 (Nationalrat)
 
 31
 
 111.1
 
 Ausserrhodische Gesetzessammlung
+
+Von den eidgenössischen Räten gewährleistet am 3. Juni 1996 (Ständerat)
+und am 16. September 1996 (Nationalrat)
+
+32
+
+Ausserrhodische Gesetzessammlung
+
+111.1
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1996,8 +2089,6 @@ Beschluss
 13.06.2010
 13.06.2010
 
-32
-
 Inkrafttreten
 27.04.1997
 27.04.1997
@@ -2154,19 +2245,19 @@ aufgehoben
 Lf. Nr. / Abl.
 640 / 1997, S. 140
 640 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
 695 / 1998, S. 675
 695 / 1998, S. 675
 695 / 1998, S. 675
@@ -2195,49 +2286,6 @@ Lf. Nr. / Abl.
 1165 / 2010, S. 522
 1165 / 2010, S. 522
 1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-
-Ausserrhodische Gesetzessammlung
-
-Beschluss
-13.06.2010
-13.06.2010
-13.06.2010
-13.06.2010
-13.06.2010
-13.06.2010
-
-Inkrafttreten
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-Element
-Art. 94 Abs. 1, c)
-Art. 94 Abs. 1, d)
-Art. 94 Abs. 1, e)
-Art. 94 Abs. 3
-Art. 117ter
-Anhang 1
-
-Änderung
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-Inhalt geändert
-
-111.1
-Lf. Nr. / Abl.
 1165 / 2010, S. 522
 1165 / 2010, S. 522
 1165 / 2010, S. 522
@@ -2248,8 +2296,223 @@ Lf. Nr. / Abl.
 33
 
 111.1
+Beschluss
+13.06.2010
+13.06.2010
+13.06.2010
+13.06.2010
+13.06.2010
+13.06.2010
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+
+34
 
 Ausserrhodische Gesetzessammlung
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+
+Element
+Art. 94 Abs. 1, c)
+Art. 94 Abs. 1, d)
+Art. 94 Abs. 1, e)
+Art. 94 Abs. 3
+Art. 117ter
+Anhang 1
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 61 Abs. 3
+Art. 61bis
+Art. 63 Abs. 1, b)
+Art. 63 Abs. 1, bbis)
+Art. 66
+Art. 67 Abs. 4
+Art. 68 Abs. 1
+Art. 68 Abs. 3
+Art. 70bis
+Art. 74 Abs. 1
+Art. 74 Abs. 2
+Art. 74 Abs. 3
+Art. 74bis
+Art. 77 Abs. 1bis
+Art. 78
+Art. 78 Abs. 1
+Art. 78 Abs. 2
+Art. 79
+Art. 79 Abs. 3
+Art. 80
+Art. 81
+Art. 81 Abs. 2
+Art. 83
+Art. 83 Abs. 1
+Art. 83 Abs. 1bis)
+Art. 83 Abs. 2
+Art. 84 Abs. 3
+Art. 87 Abs. 2
+Art. 87 Abs. 5
+Art. 87bis
+Art. 89 Abs. 2, b)
+Art. 89 Abs. 2, e)
+
+Änderung
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Inhalt geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+
+Lf. Nr. / Abl.
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+
+Ausserrhodische Gesetzessammlung
+
+111.1
 
 Änderungstabelle - Nach Artikel
 Element
@@ -2269,41 +2532,39 @@ Art. 60 Abs. 2
 Art. 60 Abs. 2, b)
 Art. 60 Abs. 2, b)
 Art. 60bis
+Art. 61 Abs. 1
+Art. 61 Abs. 2
+Art. 61 Abs. 3
+Art. 61bis
 Art. 63 Abs. 1, b)
+Art. 63 Abs. 1, b)
+Art. 63 Abs. 1, bbis)
 Art. 63 Abs. 1, d)
 Art. 63 Abs. 1, e)
 Art. 63 Abs. 2
 Art. 65 Abs. 1
+Art. 66
 Art. 66 Abs. 1
 Art. 66 Abs. 1
 Art. 66 Abs. 1
+Art. 67 Abs. 4
 Art. 68 Abs. 1
+Art. 68 Abs. 1
+Art. 68 Abs. 3
+Art. 70bis
 Art. 73 Abs. 1, abis)
 Art. 73 Abs. 1, abis)
 Art. 73 Abs. 1, b)
 Art. 73 Abs. 1, bbis)
 Art. 73 Abs. 1, c)
 Art. 74 Abs. 1
+Art. 74 Abs. 1
+Art. 74 Abs. 2
 Art. 74 Abs. 2
 Art. 74 Abs. 3
 Art. 74 Abs. 3
-Art. 77 Abs. 1, e)
-Art. 82 Abs. 2
-Art. 84 Abs. 3
-Art. 85
-Art. 86 Abs. 1
-Art. 94 Abs. 1, a)
-Art. 94 Abs. 1, b)
-Art. 94 Abs. 1, c)
-Art. 94 Abs. 1, d)
-Art. 94 Abs. 1, e)
-Art. 94 Abs. 3
-Art. 114 Abs. 2
-Art. 117
-Art. 117bis
-Art. 117bis
-
-34
+Art. 74 Abs. 3
+Art. 74bis
 
 Beschluss
 28.09.1997
@@ -2322,39 +2583,39 @@ Beschluss
 27.09.1998
 13.06.2010
 21.05.2000
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
 13.06.2010
+18.05.2014
+18.05.2014
 13.06.2010
 13.06.2010
 13.06.2010
 27.09.1998
+18.05.2014
 28.09.1997
 27.09.1998
 13.06.2010
+18.05.2014
 28.09.1997
+18.05.2014
+18.05.2014
+18.05.2014
 27.09.1998
 13.06.2010
 13.06.2010
 13.06.2010
 13.06.2010
+28.09.1997
+18.05.2014
+21.05.2000
+18.05.2014
 28.09.1997
 21.05.2000
-28.09.1997
-21.05.2000
-21.05.2000
-13.06.2010
-27.09.1998
-27.09.1998
-28.09.1997
-13.06.2010
-13.06.2010
-13.06.2010
-13.06.2010
-13.06.2010
-13.06.2010
-28.09.1997
-27.09.1998
-27.04.1997
-27.09.1998
+18.05.2014
+18.05.2014
 
 Inkrafttreten
 28.09.1997
@@ -2373,39 +2634,39 @@ Inkrafttreten
 01.11.1998
 01.01.2011
 01.06.2000
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
 01.01.2011
+01.06.2015
+01.06.2015
 01.01.2011
 01.01.2011
 01.01.2011
 01.11.1998
+01.06.2015
 28.09.1997
 01.11.1998
 01.01.2011
+01.06.2015
 28.09.1997
+01.06.2015
+01.06.2015
+01.06.2015
 01.11.1998
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+28.09.1997
+01.06.2015
+01.06.2000
+01.06.2015
 28.09.1997
 01.06.2000
-28.09.1997
-01.06.2000
-01.06.2000
-01.01.2011
-01.11.1998
-01.11.1998
-28.09.1997
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-28.09.1997
-01.11.1998
-27.04.1997
-01.11.1998
+01.06.2015
+01.06.2015
 
 Änderung
 geändert
@@ -2426,92 +2687,127 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
 aufgehoben
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 geändert
 aufgehoben
 geändert
 geändert
-aufgehoben
+geändert
 eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 aufgehoben
 eingefügt
-aufgehoben
 
 Lf. Nr. / Abl.
-665 / 1997, S. 140
+665 / 1997, S. 779
 729 / 2000, S. 192
-665 / 1997, S. 140
-665 / 1997, S. 140
-665 / 1997, S. 140
+665 / 1997, S. 779
+665 / 1997, S. 779
+665 / 1997, S. 779
 729 / 2000, S. 192
-665 / 1997, S. 140
-729 / 2000, S. 192
-729 / 2000, S. 192
+665 / 1997, S. 779
 729 / 2000, S. 192
 729 / 2000, S. 192
 729 / 2000, S. 192
-665 / 1997, S. 140
+729 / 2000, S. 192
+729 / 2000, S. 192
+665 / 1997, S. 779
 695 / 1998, S. 675
 1165 / 2010, S. 522
 729 / 2000, S. 192
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
 1165 / 2010, S. 522
+1268 / 2014, S. 231
+1268 / 2014, S. 231
 1165 / 2010, S. 522
 1165 / 2010, S. 522
 1165 / 2010, S. 522
 695 / 1998, S. 675
-665 / 1997, S. 140
+1268 / 2014, S. 231
+665 / 1997, S. 779
 695 / 1998, S. 675
 1165 / 2010, S. 522
-665 / 1997, S. 140
+1268 / 2014, S. 231
+665 / 1997, S. 779
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
 695 / 1998, S. 675
 1165 / 2010, S. 522
 1165 / 2010, S. 522
 1165 / 2010, S. 522
 1165 / 2010, S. 522
-665 / 1997, S. 140
+665 / 1997, S. 779
+1268 / 2014, S. 231
 729 / 2000, S. 192
-665 / 1997, S. 140
+1268 / 2014, S. 231
+665 / 1997, S. 779
 729 / 2000, S. 192
-729 / 2000, S. 192
-1165 / 2010, S. 522
-695 / 1998, S. 675
-695 / 1998, S. 675
-665 / 1997, S. 140
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-1165 / 2010, S. 522
-665 / 1997, S. 140
-695 / 1998, S. 675
-640 / 1997, S. 140
-695 / 1998, S. 675
+1268 / 2014, S. 231
+1268 / 2014, S. 231
 
-Ausserrhodische Gesetzessammlung
+35
 
+111.1
 Element
+Art. 77 Abs. 1, e)
+Art. 77 Abs. 1bis
+Art. 78
+Art. 78 Abs. 1
+Art. 78 Abs. 2
+Art. 79
+Art. 79 Abs. 3
+Art. 80
+Art. 81
+Art. 81 Abs. 2
+Art. 82 Abs. 2
+Art. 83
+Art. 83 Abs. 1
+Art. 83 Abs. 1bis)
+Art. 83 Abs. 2
+Art. 84 Abs. 3
+Art. 84 Abs. 3
+Art. 85
+Art. 86 Abs. 1
+Art. 87 Abs. 2
+Art. 87 Abs. 5
+Art. 87bis
+Art. 89 Abs. 2, b)
+Art. 89 Abs. 2, e)
+Art. 94 Abs. 1, a)
+Art. 94 Abs. 1, b)
+Art. 94 Abs. 1, c)
+Art. 94 Abs. 1, d)
+Art. 94 Abs. 1, e)
+Art. 94 Abs. 3
+Art. 114 Abs. 2
+Art. 117
+Art. 117bis
+Art. 117bis
 Art. 117ter
 Anhang 1
 Anhang 1
@@ -2519,7 +2815,45 @@ Anhang 1
 Anhang 1
 Anhang 1
 
+36
+
+Ausserrhodische Gesetzessammlung
+
 Beschluss
+21.05.2000
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+13.06.2010
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+27.09.1998
+18.05.2014
+27.09.1998
+28.09.1997
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+18.05.2014
+13.06.2010
+13.06.2010
+13.06.2010
+13.06.2010
+13.06.2010
+13.06.2010
+28.09.1997
+27.09.1998
+27.04.1997
+27.09.1998
 13.06.2010
 27.04.1997
 28.09.1997
@@ -2528,6 +2862,40 @@ Beschluss
 13.06.2010
 
 Inkrafttreten
+01.06.2000
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.01.2011
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.11.1998
+01.06.2015
+01.11.1998
+28.09.1997
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.06.2015
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+28.09.1997
+01.11.1998
+27.04.1997
+01.11.1998
 01.01.2011
 27.04.1997
 28.09.1997
@@ -2537,22 +2905,87 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+Titel geändert
+eingefügt
+Titel geändert
+Titel geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 
-111.1
 Lf. Nr. / Abl.
+729 / 2000, S. 192
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1165 / 2010, S. 522
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+695 / 1998, S. 675
+1268 / 2014, S. 231
+695 / 1998, S. 675
+665 / 1997, S. 779
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1268 / 2014, S. 231
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+1165 / 2010, S. 522
+665 / 1997, S. 779
+695 / 1998, S. 675
+640 / 1997, S. 140
+695 / 1998, S. 675
 1165 / 2010, S. 522
 640 / 1997, S. 140
-665 / 1997, S. 140
+665 / 1997, S. 779
 695 / 1998, S. 675
 729 / 2000, S. 192
 1165 / 2010, S. 522
-
-35
 
 Inhaltsverzeichnis
 
