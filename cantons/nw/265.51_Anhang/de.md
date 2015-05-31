@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif)"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/181257/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/181258/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32134"
 format: "pdf"
 ---
@@ -2276,10 +2276,6 @@ im Minimum
 
 7.8
 
-7.9
-
-7.10
-
 200.–
 
 250.–
@@ -2328,15 +2324,11 @@ bis
 400.–
 
 Bewilligung gemäss Spielgesetzgebung:
-7.8.1
+7.8.1 7
 
-Lottomatch
+7.9
 
-50.–
-
-bis
-
-500.–
+7.10
 
 7.8.2
 
@@ -2440,3 +2432,7 @@ Fassung gemäss Regierungsratsbeschluss vom 25. November 2014, A 2014, 2144; in 
 6
 
 NG 611.1
+
+7
+
+Fassung gemäss Regierungsratsbeschluss vom 5. Mai 2015, A 2015, 773; in Kraft seit 1. Juni 2015
