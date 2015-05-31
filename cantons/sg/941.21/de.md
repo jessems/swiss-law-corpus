@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.21"
 title: "Gerichtsordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.21/versions/881/show_as_json"
+version: "2015-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.21/versions/1889/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14641"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gerichtsordnung
 
 (GO)
 
-vom 09.12.2010 (Stand 01.01.2011)
+vom 09.12.2010 (Stand 01.06.2015)
 
 Das Kantonsgericht des Kantons St.Gallen
 
@@ -35,11 +35,11 @@ als Gerichtsordnung:[^2]
 
 <sup>1</sup> Kreisgerichtspräsidentin oder Kreisgerichtspräsident und Richterinnen und Richter bilden das Gesamtgericht.
 
-<sup>2</sup> Richterinnen und Richter mit einem Beschäftigungsgrad von wenigstens 65 Prozent sind hauptamtliche Richterinnen und Richter.
+<sup>2</sup> …\*
 
-<sup>3</sup> Richterinnen und Richter mit einem Beschäftigungsgrad von wenigstens 40 Prozent sind fest angestellte nebenamtliche Richterinnen und Richter.
+<sup>3</sup> …\*
 
-<sup>4</sup> Nicht fest angestellte Richterinnen und Richter üben ihre Tätigkeit ohne festes Pensum aus.
+<sup>4</sup> …\*
 
 ###### Art. 2 Abteilungen und Kammern a) Grundsatz
 
@@ -51,13 +51,13 @@ als Gerichtsordnung:[^2]
 
 ###### Art. 3 b) Zugehörigkeit
 
-<sup>1</sup> Den Abteilungen und Kammern gehören die Kreisgerichtspräsidentin oder der Kreisgerichtspräsident, haupt- und nebenamtliche Richterinnen und Richter, Einzelrichterinnen und Einzelrichter und Familienrichterinnen und Familienrichter in der erforderlichen Zahl an.
+<sup>1</sup> Den Abteilungen und Kammern gehören Richterinnen und Richter in der erforderlichen Zahl an.\*
 
 <sup>2</sup> Die Richterinnen und Richter einer Abteilung oder einer Kammer wirken bei Bedarf in andern Abteilungen oder Kammern mit.
 
 ###### Art. 4 c) Präsidium
 
-<sup>1</sup> Abteilungen und Kammern werden von der Kreisgerichtspräsidentin oder vom Kreisgerichtspräsidenten, einer hauptamtlichen Richterin oder einem hauptamtlichen Richter oder einer fest angestellten nebenamtlichen Richterin oder einem fest angestellten nebenamtlichen Richter präsidiert.
+<sup>1</sup> Abteilungen und Kammern werden von der Kreisgerichtspräsidentin oder vom Kreisgerichtspräsidenten, einer hauptamtlichen Richterin oder einem hauptamtlichen Richter oder einer teilamtlichen Richterin oder einem teilamtlichen Richter präsidiert.\*
 
 ###### Art. 5 Organisatorische Beschlüsse
 
@@ -68,7 +68,7 @@ als Gerichtsordnung:[^2]
 - a) wählt die Vizepräsidentin oder den Vizepräsidenten des Kreisgerichtes sowie die Abteilungs- und Kammerpräsidentinnen oder -präsidenten;
 - b) bestimmt Einzelrichterinnen und -richter sowie Familienrichterinnen und -richter;
 - c) legt die Organisation des Kreisgerichtes fest;
-- d) bestimmt den Einsatz der Kreisgerichtspräsidentin oder des Kreisgerichtspräsidenten sowie der Abteilungs- und Kammerpräsidentinnen und -präsidenten sowie der Gerichtsschreiberinnen und Gerichtsschreiber. Es regelt deren Stellvertretung und sorgt für den Belastungsausgleich unter den Richterinnen und Richtern;
+- d)\* bestimmt den Einsatz der Kreisgerichtspräsidentin oder des Kreisgerichtspräsidenten sowie der Abteilungs- und Kammerpräsidentinnen und -präsidenten. Es regelt deren Stellvertretung und sorgt für den Belastungsausgleich unter den Richterinnen und Richtern;
 - e) legt den Beschäftigungsgrad der Richterinnen und Richter fest;
 - f) beschliesst über wichtige Verwaltungsgeschäfte.
 
@@ -120,7 +120,7 @@ als Gerichtsordnung:[^2]
 
 ###### Art. 10 Verwaltungskommission a) Bestand
 
-<sup>1</sup> Die Kreisgerichtspräsidentin oder der Kreisgerichtspräsident, die Vizepräsidentin oder der Vizepräsident und eine hauptamtliche Richterin oder ein hauptamtlicher Richter bilden die Verwaltungskommission.
+<sup>1</sup> Die Kreisgerichtspräsidentin oder der Kreisgerichtspräsident, die Vizepräsidentin oder der Vizepräsident und eine hauptamtliche oder teilamtliche Richterin oder ein hauptamtlicher oder teilamtlicher Richter bilden die Verwaltungskommission.\*
 
 <sup>2</sup> Die übrigen Richterinnen und Richter sind Ersatzmitglieder.
 
@@ -166,7 +166,7 @@ als Gerichtsordnung:[^2]
 
 - a) eine Strafkammer für Straffälle;
 - b) eine I. Zivilkammer für Fälle aus dem Bereich des Personen-, Erb- und Sachenrechts;
-- c) eine II. Zivilkammer für Fälle aus dem Bereich des Familienrechts und des Vormundschaftsrechts;
+- c)\* eine II. Zivilkammer für Fälle aus dem Bereich des Familienrechts;
 - d) eine III. Zivilkammer für die übrigen Fälle, namentlich aus dem Bereich des Obligationenrechts, die öffentlich-rechtlichen Klagen, die Klagen in Schuldbetreibungs- und Konkurssachen und die Beschwerden gegen Entscheide der Prüfungskommissionen für Rechtsanwälte und Rechtsagenten;
 - e) die kantonale Aufsichtsbehörde für Schuldbetreibung und Konkurs und über das Handelsregister.
 
@@ -175,7 +175,7 @@ als Gerichtsordnung:[^2]
 - 1. Schiedsgerichtssachen;
 - 2. Rechtshilfesachen;
 - 3. Beschwerden gegen Entscheide im summarischen Verfahren in Rechtsöffnungs-, Konkurs-, Arrest- und Nachlasssachen;
-- 4. Berufungen gegen Entscheide im summarischen Verfahren sowie Beschwerden: im Bereich des Personen-, Erb- und Sachenrechts; im Bereich des Familien- und Vormundschaftsrechts; im Bereich des Obligationenrechts einschliesslich Beschwerden aus dem vereinfachten Verfahren im Bereich des Schuldbetreibungs- und Konkursrechts.
+- 4.\* Berufungen gegen Entscheide im summarischen Verfahren sowie Beschwerden: im Bereich des Personen-, Erb- und Sachenrechts; im Bereich des Familienrechts; in den übrigen Fällen, namentlich aus dem Bereich des Obligationenrechts und des vereinfachten Verfahrens nach Schuldbetreibungs- und Konkursrecht.
 
 ###### Art. 15 Konstituierung
 
@@ -239,7 +239,7 @@ als Gerichtsordnung:[^2]
 - i) ordnet die ausserordentliche Stellvertretung für die Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz;
 - j) übt die Aufsicht über die Schlichtungsstelle für Klagen nach dem Gleichstellungsgesetz aus;
 - k) bezeichnet gerichtskreisübergreifende Stellvertretungen und die Zwangsmassnahmenrichterinnen und die Zwangsmassnahmenrichter;
-- l) behandelt Beschwerden gegen Entscheide der Kantonsgerichtspräsidentin oder des Kantonsgerichtspräsidenten über die Wählbarkeitsvoraussetzungen der festangestellten Richterinnen oder Richter der Kreisgerichte;
+- l)\* behandelt Beschwerden gegen Entscheide der Kantonsgerichtspräsidentin oder des Kantonsgerichtspräsidenten über die Wählbarkeitsvoraussetzungen der hauptamtlichen oder teilamtlichen Richterinnen oder Richter der Kreisgerichte;
 - m) ist unter Zuzug zweier weiterer Mitglieder Disziplinarbehörde.
 
 ###### Art. 21 Protokoll
@@ -347,33 +347,42 @@ als Gerichtsordnung:[^2]
 
 <sup>1</sup> Journalistinnen und Journalisten, die regelmässig für Medien tätig sind, können als Gerichtsberichterstatterinnen bzw. Gerichtsberichterstatter zugelassen werden.
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär bewilligt die Zulassung für vier Jahre, die Richterin oder der Richter, die oder der in der Hauptsache zuständig ist, im Einzelfall.
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär bewilligt die Zulassung für vier Jahre, die Verfahrensleitung[^7] im Einzelfall.\*
 
 ###### Art. 31 Rechte
 
-<sup>1</sup> Die Gerichtsberichterstatterin oder der Gerichtsberichterstatter kann Entscheide, in Strafsachen zusätzlich Anklageschriften sowie in Zivilsachen mit Zustimmung der Parteien Akten beim Gericht einsehen. Vorbehalten bleibt der Ausschluss der Öffentlichkeit.
+<sup>1</sup> Gerichtsberichterstatterinnen oder Gerichtsberichterstatter erhalten auf Anfrage:\*
 
-<sup>2</sup> Die Richterin oder der Richter kann der Gerichtsberichterstatterin oder dem Gerichtsberichterstatter vor oder nach der Parteiverhandlung Bildaufnahmen im Gerichtssaal erlauben. Art. 71 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^7] bleibt vorbehalten.
+- a)\* den Amtsbericht der kantonalen Gerichte;
+- b)\* Medienmitteilungen;
+- c)\* die Tagesordnungen mit den Angaben zu den Gerichtsverhandlungen (Termine, Gegenstände, Verfahrensparteien, voraussichtliche Besetzung etc.);
+- d)\* Einsicht beim Gericht in Entscheide, in Strafsachen zusätzlich in Anklageschriften sowie in Zivilsachen mit Zustimmung der Parteien zusätzlich in Akten;
+- e)\* einen reservierten Platz im Gerichtssaal, sofern die räumlichen Verhältnisse dies erlauben;
+- f)\* die Erlaubnis, vor oder nach der Parteiverhandlung Bild- und Tonaufnahmen im Gerichtssaal zu machen.
+
+<sup>2</sup> Vorbehalten bleiben Einschränkungen und Ausschluss der Öffentlichkeit sowie von Bild- und Tonaufnahmen.[^8]\*
+
+<sup>3</sup> Dokumente nach Abs. 1 Bst. a bis c dieser Bestimmung werden soweit angezeigt elektronisch übermittelt. Von Dokumenten nach Abs. 1 Bst. d werden auf Verlangen Kopien zugestellt. Für Kopien kann eine Gebühr erhoben werden.[^9]\*
 
 ###### Art. 32 Pflichten
 
-<sup>1</sup> Die Gerichtsberichterstatterin oder der Gerichtsberichterstatter:
+<sup>1</sup> Die Gerichtsberichterstatterin oder der Gerichtsberichterstatter wahrt die Persönlichkeitsrechte der Beteiligten und insbesondere die Unschuldsvermutung. Massgebend sind namentlich die Richtlinien des Schweizer Presserats zur Erklärung der Pflichten und Rechte der Journalistinnen und Journalisten.\*
 
-- a) wahrt die Persönlichkeitsrechte der Beteiligten;
-- b) verwertet die Aktenkenntnis nicht vor Beginn der Parteiverhandlung;
-- c) berichtet nicht aktenwidrig.
+- a)\* …
+- b)\* …
+- c)\* …
 
-<sup>2</sup> Im Übrigen ist die Gerichtsberichterstatterin oder der Gerichtsberichterstatter in der Berichterstattung frei.
+<sup>2</sup> Die aufgrund der Zulassung erhaltenen Dokumente nach Art. 31 Abs. 1 Bst. c und d dieses Erlasses sind ausschliesslich zum persönlichen Gebrauch bestimmt und dürfen Dritten nicht weitergegeben werden. Solche Dokumente sind nach Gebrauch zu vernichten oder zu löschen.\*
 
 ###### Art. 33 Entzug der Zulassung
 
-<sup>1</sup> Die Zulassung wird durch die Verwaltungskommission entzogen, wenn die Gerichtsberichterstatterin oder der Gerichtsberichterstatter seine Pflichten grob oder wiederholt verletzt.
+<sup>1</sup> Die Zulassung wird durch die Verwaltungskommission entzogen, wenn die Gerichtsberichterstatterin oder der Gerichtsberichterstatter ihre oder seine Pflichten grob oder wiederholt verletzt.\*
 
 ### (2.2.2.) 2. Eröffnung und Veröffentlichung der Entscheide
 
 ###### Art. 34 Eröffnung
 
-<sup>1</sup> Erfolgt keine mündliche Eröffnung, kann der nicht anonymisierte Rechtsspruch in öffentlichen Verfahren während vierzehn Tagen bei der Gerichtskanzlei eingesehen werden. Die Öffentlichkeit wird in geeigneter Form darauf aufmerksam gemacht.[^8]
+<sup>1</sup> Erfolgt keine mündliche Eröffnung, kann der nicht anonymisierte Rechtsspruch in öffentlichen Verfahren während vierzehn Tagen bei der Gerichtskanzlei eingesehen werden. Die Öffentlichkeit wird in geeigneter Form darauf aufmerksam gemacht.[^10]
 
 ###### Art. 35 Veröffentlichung
 
@@ -437,7 +446,7 @@ als Gerichtsordnung:[^2]
 <sup>1</sup> Akten werden aufbewahrt:
 
 - a) in Zivilsachen vom Kreisgericht, beim Weiterzug mit Berufung vom Kantonsgericht;
-- b) in Strafsachen von der Staatsanwaltschaft;[^9]
+- b) in Strafsachen von der Staatsanwaltschaft;[^11]
 - c) in Nachlasssachen vom Konkursamt;
 - d) in Sachen des Zwangsmassnahmengerichtes ausserhalb eines Straf- oder Zivilverfahrens vom Kreisgericht.
 
@@ -445,9 +454,9 @@ als Gerichtsordnung:[^2]
 
 ###### Art. 41 Vermittlungsamt und Schlichtungsstellen
 
-<sup>1</sup> Die Schlichtungsbehörden liefern dem Staatsarchiv Entscheide[^10] und rechtskräftig gewordene Urteilsvorschläge[^11], die sie in Anwendung der Zivilprozessordnung erlassen, in der Regel nach fünfzehn Jahren in geeigneter Form ab.
+<sup>1</sup> Die Schlichtungsbehörden liefern dem Staatsarchiv Entscheide[^12] und rechtskräftig gewordene Urteilsvorschläge[^13], die sie in Anwendung der Zivilprozessordnung erlassen, in der Regel nach zehn Jahren in geeigneter Form ab.\*
 
-<sup>2</sup> Im Übrigen können Akten und Geschäftsregister nach fünfzehn Jahren selbständig unter Wahrung der Vertraulichkeit vernichtet werden.
+<sup>2</sup> Im Übrigen können Akten und Geschäftsregister nach zehn Jahren selbständig unter Wahrung der Vertraulichkeit vernichtet werden.\*
 
 ###### Art. 42 Gerichte
 
@@ -465,13 +474,13 @@ als Gerichtsordnung:[^2]
 
 ###### Art. 43 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Gerichtsordnung vom 19. April 1991[^12] wird aufgehoben.
+<sup>1</sup> Die Gerichtsordnung vom 19. April 1991[^14] wird aufgehoben.
 
 ###### Art. 44 Vollzugsbeginn
 
 <sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
 
-<sup>2</sup> Vorbehalten bleiben Verfahren, auf die übergangsrechtlich das kantonale Zivilprozessgesetz vom 20. Dezember 1990[^13] oder die kantonale Strafprozessordnung vom 1. Juli 1999[^14] anwendbar bleiben. Auf diese Verfahren wird das bisherige Recht angewendet.
+<sup>2</sup> Vorbehalten bleiben Verfahren, auf die übergangsrechtlich das kantonale Zivilprozessgesetz vom 20. Dezember 1990[^15] oder die kantonale Strafprozessordnung vom 1. Juli 1999[^16] anwendbar bleiben. Auf diese Verfahren wird das bisherige Recht angewendet.
 
 nGS 46–43
 
@@ -480,12 +489,68 @@ nGS 46–43
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 46–43 | 09.12.2010 | 01.01.2011 |
+| Art. 1, Abs. 2 | aufgehoben | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 1, Abs. 3 | aufgehoben | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 1, Abs. 4 | aufgehoben | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 3, Abs. 1 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 4, Abs. 1 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 5, Abs. 2, d) | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 10, Abs. 1 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 14, Abs. 1, c) | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 14, Abs. 2, 4. | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 20, Abs. 1, l) | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 30, Abs. 2 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 1 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 1, a) | eingefügt | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 1, b) | eingefügt | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 1, c) | eingefügt | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 1, d) | eingefügt | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 1, e) | eingefügt | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 1, f) | eingefügt | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 2 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 31, Abs. 3 | eingefügt | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 32, Abs. 1 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 32, Abs. 1, a) | aufgehoben | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 32, Abs. 1, b) | aufgehoben | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 32, Abs. 1, c) | aufgehoben | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 32, Abs. 2 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 33, Abs. 1 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 41, Abs. 1 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
+| Art. 41, Abs. 2 | geändert | 2015-051 | 27.03.2015 | 01.06.2015 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 09.12.2010 | 01.01.2011 | Erlass | Grunderlass | 46–43 |
+| 27.03.2015 | 01.06.2015 | Art. 1, Abs. 2 | aufgehoben | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 1, Abs. 3 | aufgehoben | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 1, Abs. 4 | aufgehoben | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 3, Abs. 1 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 4, Abs. 1 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 5, Abs. 2, d) | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 10, Abs. 1 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 14, Abs. 1, c) | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 14, Abs. 2, 4. | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 20, Abs. 1, l) | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 30, Abs. 2 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 1 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 1, a) | eingefügt | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 1, b) | eingefügt | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 1, c) | eingefügt | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 1, d) | eingefügt | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 1, e) | eingefügt | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 1, f) | eingefügt | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 2 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 31, Abs. 3 | eingefügt | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 32, Abs. 1 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 32, Abs. 1, a) | aufgehoben | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 32, Abs. 1, b) | aufgehoben | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 32, Abs. 1, c) | aufgehoben | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 32, Abs. 2 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 33, Abs. 1 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 41, Abs. 1 | geändert | 2015-051 |
+| 27.03.2015 | 01.06.2015 | Art. 41, Abs. 2 | geändert | 2015-051 |
 
 [^1]: sGS 941.1.
 [^2]: Abgekürzt GO. Im Amtsblatt veröffentlicht am 27. Dezember 2010, ABl 2010, 4054; in Vollzug ab 1. Januar 2011.
@@ -493,11 +558,13 @@ nGS 46–43
 [^4]: Art. 154 ZPO.
 [^5]: Art. 329 StPO.
 [^6]: Art. 80 Abs. 2 und Art. 335 StPO.
-[^7]: SR 312.0.
-[^8]: Für den Strafprozess vgl. Art. 70 Abs. 4 StPO.
-[^9]: Art. 34 des EG-StPO, sGS 962.1.
-[^10]: Art. 212 ZPO.
-[^11]: Art. 210 f. ZPO.
-[^12]: nGS 38–88 (sGS 941.21).
-[^13]: nGS 42–80 (sGS 961.2).
-[^14]: nGS 42–31 (sGS 962.1).
+[^7]: Für den Strafprozess vgl. Art. 102 Abs. 1 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 (SR 312.0; abgekürzt StPO).
+[^8]: Für den Strafprozess vgl. Art. 70 Abs. 1 bis 4 und Art. 71 StPO sowie Art. 14 der Schweizerischen Jugendstrafprozessordnung vom 20. März 2009, SR 312.1; für den Zivilprozess vgl. Art. 54 Abs. 3 und 4 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008, SR 272.
+[^9]: Für den Strafprozess vgl. Art. 102 Abs. 3 StPO; Art. 5 Abs. 2 und Art. 28 der Gerichtskostenverordnung vom 9. Dezember 2010, sGS 941.12.
+[^10]: Für den Strafprozess vgl. Art. 70 Abs. 4 StPO.
+[^11]: Art. 34 des EG-StPO, sGS 962.1.
+[^12]: Art. 212 ZPO.
+[^13]: Art. 210 f. ZPO.
+[^14]: nGS 38–88 (sGS 941.21).
+[^15]: nGS 42–80 (sGS 961.2).
+[^16]: nGS 42–31 (sGS 962.1).
