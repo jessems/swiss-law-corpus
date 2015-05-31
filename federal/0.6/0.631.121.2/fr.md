@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convention du 15 décembre 1950 portant création d'un conseil de coopération douanière (avec annexe et protocole)"
 lang: "fr"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20120306-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 juin 19521
 Instrument d’adhésion déposé par la Suisse le 19 décembre 1952
 Entrée en vigueur pour la Suisse le 19 décembre 1952
 
-(Etat le 6
-
-mars 2012)
+(Etat le 1er juin 2015)
 
 Les Gouvernements signataires de la présente Convention,
 considérant qu’il convient d’assurer à leurs régimes douaniers le plus haut degré
@@ -32,6 +30,7 @@ convaincus qu’il y aurait intérêt pour le commerce international à promouvo
 les Gouvernements la coopération en ces matières, compte tenu à la fois des facteurs
 économiques et de la technique douanière qu’elle comporte,
 sont convenus de ce qui suit:
+
 Art. I
 Il est créé un Conseil de Coopération douanière dénommé ci-après «Conseil».
 Art. II
@@ -39,8 +38,7 @@ a. –
 
 Sont Membres du Conseil:
 (i) les Parties Contractantes à la présente Convention;
-(ii) le Gouvernement de tout territoire douanier autonome en ce qui concerne ses relations commerciales extérieures qui est proposé par la Partie
-Contractante ayant la responsabilité officielle des relations
+(ii) le Gouvernement de tout territoire douanier autonome en ce qui concerne ses relations commerciales extérieures qui est proposé par la Partie Contractante ayant la responsabilité officielle des relations
 diplomatiques dudit territoire et dont l’admission en tant que membre
 distinct est agréée par le Conseil.
 
@@ -57,10 +55,6 @@ Chaque Membre du Conseil nomme un délégué et un ou plusieurs délégués
 suppléants pour le représenter au Conseil. Ces délégués peuvent être assistés
 de conseillers.
 
-d. –
-
-Le Conseil peut admettre en son sein, en qualité d’observateurs, des représentants de pays non membres ou d’organismes internationaux.
-
 RO 1953 42; FF 1952 I 533
 1
 RO 1953 41
@@ -68,8 +62,11 @@ RO 1953 41
 1
 
 0.631.121.2
+d. –
 
-Régime général
+Régime général douanier
+
+Le Conseil peut admettre en son sein, en qualité d’observateurs, des représentants de pays non membres ou d’organismes internationaux.
 
 Art. III
 Le Conseil est chargé:
@@ -122,11 +119,6 @@ h. –
 de coopérer avec les autres organisations intergouvernementales au sujet des
 matières relevant de sa compétence.
 
-Art. IV
-Les Membres du Conseil fourniront à celui-ci, sur sa demande, les renseignements et
-la documentation nécessaires à l’accomplissement de sa mission; toutefois, aucun
-Membre du Conseil ne sera tenu de fournir des informations confidentielles dont la
-divulgation entraverait l’application de la loi, serait contraire à l’intérêt public ou
 2
 
 3
@@ -134,14 +126,18 @@ divulgation entraverait l’application de la loi, serait contraire à l’inté
 2
 
 RO 1960 311. Cette Conv. a été dénoncée par la Suisse avec effet le 31 déc. 1988
-(RO 1988 1299). Voir actuellement la Conv. internationale du 14 juin 1983 sur le
-Système harmonisé de désignation et de codification des marchandises (RS 0.632.11).
+(RO 1988 1299). Voir actuellement la Conv. internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (RS 0.632.11).
 La Suisse n’est pas partie à cette Conv..
 
-Création d’un conseil de coopération douanière
+Création d’un conseil de coopération douanière. Conv.
 
 0.631.121.2
 
+Art. IV
+Les Membres du Conseil fourniront à celui-ci, sur sa demande, les renseignements et
+la documentation nécessaires à l’accomplissement de sa mission; toutefois, aucun
+Membre du Conseil ne sera tenu de fournir des informations confidentielles dont la
+divulgation entraverait l’application de la loi, serait contraire à l’intérêt public ou
 porterait préjudice aux intérêts commerciaux légitimes des entreprises publiques ou
 privées.
 Art. V
@@ -161,9 +157,8 @@ c. –
 Il institue un Comité de la Nomenclature, conformément aux dispositions de
 la Convention sur la Nomenclature pour la Classification des Marchandises
 dans les Tarifs douaniers4, ainsi qu’un Comité de la Valeur, conformément
-aux dispositions de la Convention sur la Valeur en douane des Marchandises5. Il peut en outre instituer tous autres comités qu’il juge nécessaire pour
-l’application des Conventions visées à l’art. Ill d, ou pour tout autre objet
-relevant de sa compétence.
+aux dispositions de la Convention sur la Valeur en douane des Marchandises5. Il peut en outre instituer tous autres comités qu’il juge nécessaire
+pour l’application des Conventions visées à l’art. Ill d, ou pour tout autre objet relevant de sa compétence.
 
 d. –
 
@@ -191,29 +186,29 @@ c. –
 Le Conseil se réunit au moins deux fois par an; sa première réunion aura lieu
 au plus tard trois mois après l’entrée en vigueur de la présente Convention.
 
-Art. VIII
-a. –
-
 4
 
 5
+
+RO 1960 311. Cette Conv. a été dénoncée par la Suisse avec effet le 31 déc. 1988
+(RO 1988 1299). Voir actuellement la Conv. internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (RS 0.632.11).
+La Suisse n’est pas partie à cette Conv.
+
+3
+
+0.631.121.2
+
+Régime général douanier
+
+Art. VIII
+a. –
 
 Chaque Membre du Conseil dispose d’une voix, toutefois aucun Membre ne
 peut participer au vote sur les questions relatives à l’interprétation et à
 l’application des Conventions en vigueur, visées à l’art. Ill d ci-dessus qui ne
 lui sont pas applicables, ni sur les amendements relatifs à ces conventions.
 
-RO 1960 311. Cette Conv. a été dénoncée par la Suisse avec effet le 31 déc. 1988
-(RO 1988 1299). Voir actuellement la Conv. internationale du 14 juin 1983 sur le
-Système harmonisé de désignation et de codification des marchandises (RS 0.632.11).
-La Suisse n’est pas partie à cette Conv.
-
-3
-
-0.631.121.2
 b. –
-
-Régime général
 
 Sous réserve de l’art. VIb, les décisions du Conseil sont prises à la majorité
 des deux tiers des membres présents ayant voix délibératives. Le Conseil ne
@@ -267,22 +262,23 @@ b. –
 
 Les dépenses du Conseil sont supportées par ses Membres et réparties suivant le barème fixé par le Conseil.
 
+4
+
+Création d’un conseil de coopération douanière. Conv.
+
+0.631.121.2
+
 c. –
 
 Le Conseil peut suspendre le droit de vote de tout membre qui ne
 s’acquitterait pas de ses obligations financières dans un délai de trois mois
 après que le montant de sa contribution lui ait été notifié.
 
-4
-
-Création d’un conseil de coopération douanière
-
 d. –
 
-0.631.121.2
-
 Chaque Membre du Conseil est tenu de verser intégralement sa quote-part
-annuelle dans les dépenses de l’exercice au cours duquel il est devenu Membre du Conseil ainsi que celui au cours duquel son retrait devient effectif.
+annuelle dans les dépenses de l’exercice au cours duquel il est devenu
+Membre du Conseil ainsi que celui au cours duquel son retrait devient effectif.
 
 Art. XIII
 a. –
@@ -316,8 +312,7 @@ La présente Convention sera ratifiée.
 
 b. –
 
-Les instruments de ratification seront déposés auprès du Ministère des Affaires Etrangères de Belgique qui notifiera ce dépôt à tous les Gouvernements
-signataires et adhérents ainsi qu’au Secrétaire général.
+Les instruments de ratification seront déposés auprès du Ministère des Affaires Etrangères de Belgique qui notifiera ce dépôt à tous les Gouvernements signataires et adhérents ainsi qu’au Secrétaire général.
 
 Art. XVII
 a. –
@@ -335,7 +330,7 @@ instrument de ratification.
 
 0.631.121.2
 
-Régime général
+Régime général douanier
 
 Art. XVIII
 a. –
@@ -380,9 +375,9 @@ c. –
 Un amendement entrera en vigueur trois mois après que les notifications
 d’acceptation de toutes les Parties Contractantes auront été reçues par le
 Ministère des Affaires Etrangères de Belgique. Lorsqu’un amendement aura
-été ainsi accepté par toutes les Parties Contractantes, le Ministère des Affaires Etrangères de Belgique en avisera tous les Gouvernements signataires et
-adhérents, ainsi que le Secrétaire général, en leur faisant connaître la date de
-son entrée en vigueur.
+été ainsi accepté par toutes les Parties Contractantes, le Ministère des Affaires Etrangères de Belgique en avisera tous les Gouvernements signataires
+et adhérents, ainsi que le Secrétaire général, en leur faisant connaître la date
+de son entrée en vigueur.
 
 d. –
 
@@ -392,7 +387,7 @@ amendement.
 
 6
 
-Création d’un conseil de coopération douanière
+Création d’un conseil de coopération douanière. Conv.
 
 0.631.121.2
 
@@ -407,7 +402,7 @@ les Gouvernements signataires et adhérents.
 
 0.631.121.2
 
-Régime général
+Régime général douanier
 
 Annexe
 
@@ -424,8 +419,7 @@ Aux fins de l’art. III, les mots «biens et avoirs» s’appliquent également
 biens et fonds administrés par le Conseil dans l’exercice de ses attributions
 organiques.
 
-(ii) Aux fins de l’art. V, l’expression «représentants des membres» est considérée comme comprenant tous les représentants, représentants suppléants,
-conseillers, experts techniques et secrétaires de délégations.
+(ii) Aux fins de l’art. V, l’expression «représentants des membres» est considérée comme comprenant tous les représentants, représentants suppléants, conseillers, experts techniques et secrétaires de délégations.
 Art. II
 
 Personnalité juridique
@@ -462,7 +456,7 @@ Les archives du Conseil et, d’une manière générale, tous les documents lui 
 
 8
 
-Création d’un conseil de coopération douanière
+Création d’un conseil de coopération douanière. Conv.
 
 0.631.121.2
 
@@ -525,7 +519,7 @@ qu’en matière de tarifs de presse pour les informations à la presse et à la
 
 0.631.121.2
 
-Régime général
+Régime général douanier
 
 Section 11
 La correspondance officielle et les autres communications officielles du Conseil ne
@@ -538,10 +532,9 @@ Art. V
 Représentants des membres
 
 Section 12
-Aux réunions du Conseil, du Comité Technique permanent et des Comités du
-Conseil, les représentants de ses Membres jouissent pendant l’exercice de leurs
-fonctions et au cours de leurs voyages à destination ou en provenance du lieu de la
-réunion, des privilèges et immunités suivants:
+Aux réunions du Conseil, du Comité Technique permanent et des Comités du Conseil, les représentants de ses Membres jouissent pendant l’exercice de leurs fonctions
+et au cours de leurs voyages à destination ou en provenance du lieu de la réunion,
+des privilèges et immunités suivants:
 a.
 
 Immunité d’arrestation ou de détention et de saisie de leurs bagages personnels et, en ce qui concerne les actes accomplis par eux en leur qualité officielle (y compris leurs paroles et écrits), immunité de toute juridiction;
@@ -574,12 +567,10 @@ que celles qui sont accordées aux Membres de missions diplomatiques d’un
 rang comparable.
 
 Section 13
-En vue d’assurer aux représentants des membres du Conseil aux réunions du
-Conseil, du Comité technique permanent et des Comités du Conseil une complète
-liberté de parole et une complète indépendance dans l’accomplissement de leurs
-fonctions, l’immunité de juridiction en ce qui concerne les paroles, les écrits ou les
-actes émanant d’eux dans l’accomplissement de leurs fonctions continuera à leur
-être accordée même après que le mandat de ces personnes aura pris fin.
+En vue d’assurer aux représentants des membres du Conseil aux réunions du Conseil, du Comité technique permanent et des Comités du Conseil une complète liberté
+de parole et une complète indépendance dans l’accomplissement de leurs fonctions,
+l’immunité de juridiction en ce qui concerne les paroles, les écrits ou les actes émanant d’eux dans l’accomplissement de leurs fonctions continuera à leur être accordée
+même après que le mandat de ces personnes aura pris fin.
 Section 14
 Les privilèges et immunités sont accordés aux représentants des Membres, non pour
 leur bénéfice personnel, mais dans le but d’assurer en toute indépendance l’exercice
@@ -587,7 +578,7 @@ de leurs fonctions en ce qui concerne le Conseil. Par conséquent, un Membre a n
 seulement le droit, mais le devoir de lever l’immunité de son représentant dans tous
 10
 
-Création d’un conseil de coopération douanière
+Création d’un conseil de coopération douanière. Conv.
 
 0.631.121.2
 
@@ -595,7 +586,7 @@ les cas où, à son avis, l’immunité empêcherait que justice ne soit faite e
 Section 15
 Les dispositions des sections 12 et 13 ne sont pas opposables aux autorités de l’Etat
 dont la personne est ressortissante ou dont elle est ou a été le représentant.
-Art.VI
+Art. VI
 
 Fonctionnaires du Conseil
 
@@ -650,7 +641,7 @@ Le Secrétaire général adjoint jouira des privilèges, immunités, exemptions 
 
 0.631.121.2
 
-Régime général
+Régime général douanier
 
 Section 19
 Les privilèges et immunités sont accordés aux fonctionnaires uniquement dans
@@ -704,15 +695,14 @@ ci-après:
 
 12
 
-Création d’un conseil de coopération douanière
+Création d’un conseil de coopération douanière. Conv.
 
 (i)
 
 0.631.121.2
 
 Les représentants des membres du Conseil ou les personnes jouissant de
-l’immunité diplomatique aux termes de la Section 18 ne seront pas
-contraints de quitter le pays si ce n’est conformément à la procédure diplomatique applicable aux envoyés diplomatiques accrédités dans ce pays.
+l’immunité diplomatique aux termes de la Section 18 ne seront pas contraints de quitter le pays si ce n’est conformément à la procédure diplomatique applicable aux envoyés diplomatiques accrédités dans ce pays.
 
 (ii) Dans le cas d’un fonctionnaire auquel ne s’applique pas la Section 18,
 aucune décision d’expulsion ne sera prise sans l’approbation du Ministère
@@ -755,20 +745,20 @@ ou ces Parties Contractantes, les dispositions de la présente Annexe.
 
 0.631.121.2
 
-Régime général
+Régime général douanier
 
 Protocole relatif
 au Groupe d’Etudes pour l’Union Douanière Européenne
 Les Gouvernements signataires du présent Protocole,
-Considérant la mission du Groupe d’Etudes pour l’Union Douanière Européenne,
+considérant la mission du Groupe d’Etudes pour l’Union Douanière Européenne,
 dénommé ci-après «Groupe d’Etudes», telle qu’elle est fixée dans la déclaration faite
 par certains Gouvernements au Comité de Coopération Economique Européenne, le
 12 septembre 1947,
-Désireux de décharger le Gouvernement belge des dépenses afférentes au Groupe
+désireux de décharger le Gouvernement belge des dépenses afférentes au Groupe
 d’Etudes,
-Considérant la Convention portant création d’un Conseil de Coopération Douanière
+considérant la Convention portant création d’un Conseil de Coopération Douanière
 ouvert à la signature à Bruxelles en date de ce jour, dénommé ci-après «Convention»,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 1. Sous réserve des dispositions du par. 2 ci-dessous, les dépenses du Groupe
 d’Etudes encourues à partir du 1er janvier 1951 seront portées au budget du Conseil
 de Coopération Douanière établi en vertu de la Convention.
@@ -788,7 +778,7 @@ modifié soit par fusion avec un autre organisme, soit de toute autre manière.
 
 14
 
-Création d’un conseil de coopération douanière
+Création d’un conseil de coopération douanière. Conv.
 
 0.631.121.2
 
@@ -803,9 +793,9 @@ les Gouvernements signataires et à tous les Gouvernements qui signeront la Conv
 
 0.631.121.2
 
-Régime général
+Régime général douanier
 
-Champ d’application le 6 mars 20126
+Champ d’application le 1er juin 20156
 Etats parties
 
 Ratification
@@ -1018,13 +1008,13 @@ Entrée en vigueur
 1993
 
 RO 1974 1455, 1981 542, 1983 1319, 1986 718, 1987 1015, 1989 313, 1990 1492, 1991
-2335, 2004 767, 2005 3895, 2007 1403, 2010 31 et 2012 1657.
+2335, 2004 767, 2005 3895, 2007 1403, 2010 31, 2012 1657, 2015 1839.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.631.121.2
 
-Création d’un conseil de coopération douanière
+Création d’un conseil de coopération douanière. Conv.
 
 Etats parties
 
@@ -1266,7 +1256,7 @@ Entrée en vigueur
 
 0.631.121.2
 
-Régime général
+Régime général douanier
 
 Etats parties
 
@@ -1314,6 +1304,7 @@ Oman
 Ouganda
 Ouzbékistan
 Pakistan
+Palestine
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
@@ -1359,6 +1350,7 @@ Paraguay
 3 novembre
 28 juillet
 16 novembre
+24 mars
 8 mars
 18 mars
 3 octobre
@@ -1408,6 +1400,7 @@ Entrée en vigueur
 1964 A
 1992 A
 1955 A
+2015 A
 1996 A
 2002 A
 1969 A
@@ -1453,6 +1446,7 @@ Entrée en vigueur
 3 novembre
 28 juillet
 16 novembre
+24 mars
 8 mars
 18 mars
 3 octobre
@@ -1498,13 +1492,14 @@ Entrée en vigueur
 1964
 1992
 1955
+2015
 1996
 2002
 1969
 
 0.631.121.2
 
-Création d’un conseil de coopération douanière
+Création d’un conseil de coopération douanière. Conv.
 
 Etats parties
 
@@ -1514,7 +1509,6 @@ Adhésion (A)
 Entrée en vigueur
 
 Pays-Bas
-Antilles néerlandaises
 Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
@@ -1541,7 +1535,9 @@ Sierra Leone
 Singapour
 Slovaquie
 Slovénie
+Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
@@ -1557,22 +1553,17 @@ Tonga
 Trinité-et-Tobago
 Tunisie
 Turkménistan
-Turquie
 
 23 janvier
-1er juillet
 1er juillet
 
 1953
 2001
-2001
 
 23 janvier
 1er juillet
-1er juillet
 
 1953
-2001
 2001
 
 1er juillet
@@ -1599,7 +1590,9 @@ Turquie
 9 juillet
 1er janvier
 7 septembre
+4 octobre
 8 juin
+18 juillet
 29 mai
 17 octobre
 19 décembre
@@ -1615,7 +1608,6 @@ Turquie
 15 octobre
 20 juillet
 17 mai
-6 juin
 
 2001
 2001
@@ -1641,7 +1633,9 @@ Turquie
 1975 A
 1993 A
 1992 A
+2012 A
 1960 A
+2012 A
 1967 A
 1952
 1952 A
@@ -1657,7 +1651,6 @@ Turquie
 1973 A
 1966 A
 1993 A
-1951 A
 
 1er juillet
 1er juillet
@@ -1683,7 +1676,9 @@ Turquie
 9 juillet
 1er janvier
 7 septembre
+4 octobre
 8 juin
+18 juillet
 29 mai
 4 novembre
 19 décembre
@@ -1699,7 +1694,6 @@ Turquie
 15 octobre
 20 juillet
 17 mai
-4 novembre
 
 2001
 2001
@@ -1725,7 +1719,9 @@ Turquie
 1975
 1993
 1992
+2012
 1960
+2012
 1967
 1952
 1952
@@ -1741,18 +1737,18 @@ Turquie
 1973
 1966
 1993
-1952
 19
 
 0.631.121.2
 
-Régime général
+Régime général douanier
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Turquie
 Ukraine
 Uruguay
 Vanuatu
@@ -1762,6 +1758,7 @@ Yémen
 Zambie
 Zimbabwe
 
+6 juin
 26 juin
 16 septembre
 17 novembre
@@ -1779,6 +1776,7 @@ c
 
 Entrée en vigueur
 
+1951 A
 1992 A
 1977 A
 2009 A
@@ -1788,6 +1786,7 @@ Entrée en vigueur
 1978 A
 1981 A
 
+4 novembre
 26 juin
 16 septembre
 17 novembre
@@ -1797,6 +1796,7 @@ Entrée en vigueur
 27 septembre
 19 mars
 
+1952
 1992
 1977
 2009
@@ -1812,9 +1812,8 @@ Du 13 juillet 1987 au 30 juin 1997, la Convention était applicable à Hong Kong
 sur la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir
 du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS)
 de la République populaire de Chine.
-Du 7 juillet 1993 au 19 déc. 1999, la Convention était applicable à Macao sur la base
-d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+Du 7 juillet 1993 au 19 déc. 1999, la Convention était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
 
 Réserves et déclarations
 Australie
