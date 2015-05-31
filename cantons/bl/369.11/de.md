@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "369.11"
 title: "Verordnung über den Swisslos Sportfonds"
 lang: "de"
-version: "2014-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/369.11/versions/1284/show_as_json"
+version: "2015-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/369.11/versions/1290/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2607"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Swisslos Sportfonds \*
 
-Vom 20.01.2009 (Stand 01.01.2014)
+Vom 20.01.2009 (Stand 01.06.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -72,7 +72,7 @@ beschliesst:
 
 <sup>1</sup> Beiträge können geleistet werden an:
 
-- a. Kantonale Sportverbände oder Sportorganisationen und ihre Vereine mit Sitz im Kanton Basel-Landschaft, sofern 2/3 ihrer Mitglieder ihren Wohnsitz im Kanton Basel-Landschaft haben oder mehr als 50% der sportlichen Aktivitäten (Trainings, Wettkämpfe) im Kanton Basel-Landschaft stattfinden;
+- a. \* Kantonale Sportverbände oder Sportorganisationen und ihre Vereine mit Sitz im Kanton Basel-Landschaft, sofern 2/3 ihrer Mitglieder ihren Wohnsitz im Kanton Basel-Landschaft haben oder mehr als 50% der sportlichen Aktivitäten (Trainings, Wettkämpfe) im Kanton Basel-Landschaft stattfinden und sie der Swiss Olympic Association angeschlossen sind;
 - b. Regionale Sportverbände oder Sportorganisationen sofern aus der Namensgebung der Bezug zum Kanton Basel-Landschaft klar hervorgeht;
 - c. \* ...
 - d. \* Einzelpersonen mit zivilrechtlichem Wohnsitz im Kanton Basel-Landschaft;
@@ -209,6 +209,7 @@ GS 36.0917
 | 22.02.2011 | 01.01.2011 | § 13a | eingefügt | GS 37.398 |
 | 22.02.2011 | 01.01.2011 | § 13b | eingefügt | GS 37.398 |
 | 24.06.2014 | 01.01.2014 | § 2 Abs. 1<sup>bis</sup> | eingefügt | GS 2014.065 |
+| 12.05.2015 | 01.06.2015 | § 6 Abs. 1, Bst. a. | geändert | GS 2015.029 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -224,6 +225,7 @@ GS 36.0917
 | § 4 Abs. 1, Bst. b. | 22.02.2011 | 01.01.2011 | geändert | GS 37.398 |
 | § 4 Abs. 1, Bst. f. | 22.02.2011 | 01.01.2011 | geändert | GS 37.398 |
 | § 4 Abs. 1, Bst. h. | 22.02.2011 | 01.01.2011 | eingefügt | GS 37.398 |
+| § 6 Abs. 1, Bst. a. | 12.05.2015 | 01.06.2015 | geändert | GS 2015.029 |
 | § 6 Abs. 1, Bst. c. | 22.02.2011 | 01.01.2011 | aufgehoben | GS 37.398 |
 | § 6 Abs. 1, Bst. d. | 22.02.2011 | 01.01.2011 | geändert | GS 37.398 |
 | § 8 | 22.02.2011 | 01.01.2011 | totalrevidiert | GS 37.398 |
