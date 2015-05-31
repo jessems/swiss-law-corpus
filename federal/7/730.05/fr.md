@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/762"
 title: "Ordonnance du 22 novembre 2006 sur les émoluments et les taxes de surveillance dans le domaine de l'énergie (Oémol-En)"
 short: "Oémol-En"
 lang: "fr"
-version: "2014-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20140401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20140401-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/762/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-762-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ dans le domaine de l’énergie (Oémol-En)1
 
 730.05
 
-du 22 novembre 2006 (Etat le 1er avril 2014)
+du 22 novembre 2006 (Etat le 1er juin 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 28 de la loi fédérale du 1er octobre 2010 sur les ouvrages d’accumulation
@@ -49,7 +49,7 @@ tations ainsi que pour les activités de surveillance:
 RO 2006 4889
 1
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
+en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 2
 RS 721.10
 3
@@ -138,17 +138,17 @@ motifs.17
 2
 
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
+en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
+en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 RS 172.041.1
 RS 730.01
 Introduit par le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
+électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
+en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
+en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 
 Emoluments et taxes de surveillance dans le domaine de l’énergie. O
 
@@ -213,17 +213,16 @@ Adaptation au renchérissement
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 communication (DETEC) peut adapter, pour le début de l’année suivante, le tarif des
-émoluments et le tarif-cadre à l’augmentation de l’indice suisse des prix à la
-18
+émoluments et le tarif-cadre à l’augmentation de l’indice suisse des prix à la con18
 19
 20
 
 Introduit par le ch. I de l’O du 3 fév. 2010, en vigueur depuis le 1er mars 2010
 (RO 2010 665).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
+en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
+en électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
 
 3
 
@@ -231,8 +230,7 @@ en électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
 
 Energie en général
 
-consommation lorsque cette augmentation est d’au moins 5 % depuis l’entrée en
-vigueur ou la dernière adaptation de la présente ordonnance.
+sommation lorsque cette augmentation est d’au moins 5 % depuis l’entrée en vigueur ou la dernière adaptation de la présente ordonnance.
 
 Section 2
 
@@ -427,9 +425,10 @@ de gestion des déchets nucléaires;
 
 g.
 
-les activités liées au contrôle des matières nucléaires.
+les activités liées au contrôle des matières nucléaires;
 
-Art. 1226
+h.26 les activités de surveillance du fonds de désaffectation et du fonds de gestion.
+Art. 1227
 
 Taxes de surveillance dans le domaine de l’énergie nucléaire
 
@@ -454,7 +453,25 @@ Art. 13
 Emoluments dans le domaine de l’électricité
 
 L’office perçoit des émoluments pour les approbations de plans.
-Art. 13a27
+
+25
+26
+27
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5737).
+Introduite selon le ch. I de l’O du 13 mai 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1427).
+Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 5737).
+
+Emoluments et taxes de surveillance dans le domaine de l’énergie. O
+
+Art. 13a28
+
+730.05
 
 Emoluments dans le domaine de l’approvisionnement en électricité
 et de la production d’énergie
@@ -462,24 +479,8 @@ et de la production d’énergie
 L’office et la Commission de l’électricité (ElCom) perçoivent des émoluments,
 notamment pour les mesures et les décisions prises dans le cadre:
 a.
-25
-26
-27
-
-6
 
 de l’approvisionnement en électricité;
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5737).
-Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 5737).
-Introduit par le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en
-vigueur depuis le 1er janv. 2009 (RO 2008 5739).
-
-Emoluments et taxes de surveillance dans le domaine de l’énergie. O
-
-730.05
 
 b.
 
@@ -489,7 +490,7 @@ c.
 
 des suppléments sur les coûts de transport des réseaux à haute tension.
 
-Art. 13b28
+Art. 13b29
 
 Taxe de surveillance dans le domaine de l’approvisionnement
 en électricité
@@ -513,18 +514,24 @@ concernant des tâches internationales telles que l’élaboration de standards 
 sécurité, de procédures en cas de congestion et de compensation des coûts de
 transit.
 
-Art. 13c29
+Art. 13c30
 
 Emoluments dans le domaine des conventions d’objectifs
 
 Les organisations privées mandatées par l’office conformément à l’art. 3oocties, al. 1,
-let. a et c, de l’ordonnance du 7 décembre 1998 sur l’énergie30 prélèvent des émoluments pour leurs prestations de service.
+let. a et c, de l’ordonnance du 7 décembre 1998 sur l’énergie31 prélèvent des émoluments pour leurs prestations de service.
 Art. 14
 
 Emoluments dans le domaine des installations de transport
 par conduites
 
 1 L’office perçoit des émoluments notamment pour:
+
+28
+
+29
+30
+31
 
 a.
 
@@ -536,19 +543,30 @@ les autorisations d’exploiter;
 
 c.
 
-les décisions liées aux projets de construction de tiers.
+les décisions liées aux projets de construction de tiers;
 
+Introduit par le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en
+vigueur depuis le 1er janv. 2009 (RO 2008 5739).
+Introduit par le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er avr. 2008 (RO 2008 1223).
+Introduit par le ch. III 1 de l’O du 7 mars 2014, en vigueur depuis le 1er avr. 2014
+(RO 2014 611).
+RS 730.01
+
+7
+
+730.05
+
+Energie en général
+
+d.32 les décisions liées à l’obligation de transport pour des tiers.
 2 L’Inspection fédérale des pipelines perçoit des émoluments notamment pour:
-
-28
-29
-30
-31
 
 a.
 
 la surveillance technique de la construction selon l’art. 18 de l’ordonnance
-du 2 février 2000 sur les installations de transport par conduites (OITC)31;
+du 2 février 2000 sur les installations de transport par conduites (OITC)33;
 
 b.
 
@@ -557,19 +575,6 @@ la surveillance technique de l’exploitation selon l’art. 24 OITC;
 c.
 
 la participation à la procédure d’approbation de plans.
-
-Introduit par le ch. 1 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er avril 2008 (RO 2008 1223).
-Introduit par le ch. III 1 de l’O du 7 mars 2014, en vigueur depuis le 1er avril 2014
-(RO 2014 611).
-RS 730.01
-RS 746.11
-
-7
-
-730.05
-
-Energie en général
 
 Section 3
 
@@ -580,7 +585,7 @@ Art. 15
 Abrogation du droit en vigueur
 
 L’ordonnance du 30 septembre 1985 sur les émoluments dans le domaine de
-l’énergie nucléaire32 est abrogée.
+l’énergie nucléaire34 est abrogée.
 Art. 16
 
 Modification du droit en vigueur
@@ -593,16 +598,21 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 32
+33
+34
 
 8
 
+Introduite selon le ch. I de l’O du 13 mai 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1427).
+RS 746.11
 [RO 1985 1477, 1993 2598, 1995 4959, 1997 2128 2779 ch. II 43, 1999 15]
 
 730.05
 
 Emoluments et taxes de surveillance dans le domaine de l’énergie. O
 
-Annexe 133
+Annexe 135
 (art. 3, al. 1)
 
 Tarif des émoluments
@@ -614,13 +624,11 @@ al. 2, ne peut dépasser, contrôle quinquennal inclus:
 francs
 
 pour les retenues d’une capacité inférieure à 1 million de m3
-
-7 000
-
 pour les retenues d’une capacité égale ou supérieure à 1 million
 de m3 mais inférieure à 5 millions de m3
 pour les retenues d’une capacité égale à 5 millions de m3 ou plus
 
+7 000
 10 000
 17 000
 
@@ -652,7 +660,7 @@ Les frais de l’Inspection fédérale des pipelines ne sont pas inclus dans les
 tarifs et sont prélevés séparément. Les calculs sont effectués sur la base des tarifs
 pratiqués habituellement dans l’économie privée pour des travaux équivalents.
 
-33
+35
 
 Mise à jour selon le ch. I des O du 12 nov. 2008 (RO 2008 5739) et du 3 fév. 2010,
 en vigueur depuis le 1er mars 2010 (RO 2010 665).
@@ -667,9 +675,9 @@ Annexe 2
 (art. 16)
 
 Modification du droit en vigueur
-…34
+…36
 
-34
+36
 
 10
 
