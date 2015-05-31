@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "369.11"
 title: "Verordnung über den Swisslos Sportfonds"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/9376/de"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/9377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2607"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über den Swisslos Sportfonds *
-Vom 20. Januar 2009 (Stand 1. Januar 2014)
+Vom 20. Januar 2009 (Stand 1. Juni 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 der Kantonsverfassung vom 17. Mai 19841),
@@ -107,10 +107,9 @@ Sportkommission unterbreitet dem Regierungsrat jeweils einen Vorschlag
 Beitragsberechtigung
 1
 Beiträge können geleistet werden an:
-a.
-Kantonale Sportverbände oder Sportorganisationen und ihre Vereine mit
+a. * Kantonale Sportverbände oder Sportorganisationen und ihre Vereine mit
 Sitz im Kanton Basel-Landschaft, sofern 2/3 ihrer Mitglieder ihren Wohnsitz im Kanton Basel-Landschaft haben oder mehr als 50% der sportlichen Aktivitäten (Trainings, Wettkämpfe) im Kanton Basel-Landschaft
-stattfinden;
+stattfinden und sie der Swiss Olympic Association angeschlossen sind;
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -516,6 +515,16 @@ eingefügt
 
 GS 2014.065
 
+12.05.2015
+
+01.06.2015
+
+§ 6 Abs. 1, lit. a.
+
+geändert
+
+GS 2015.029
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.0917
@@ -634,6 +643,16 @@ GS 37.398
 eingefügt
 
 GS 37.398
+
+§ 6 Abs. 1, lit. a.
+
+12.05.2015
+
+01.06.2015
+
+geändert
+
+GS 2015.029
 
 § 6 Abs. 1, lit. c.
 
