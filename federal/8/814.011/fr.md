@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordonnance du 19 octobre 1988 relative à l'étude de l'impact sur l'environnement (OEIE)"
 short: "OEIE"
 lang: "fr"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20131201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20131201-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative à l’étude de l’impact sur l’environnement
 814.011
 
 (OEIE)
-du 19 octobre 1988 (Etat le 1er décembre 2013)
+du 19 octobre 1988 (Etat le 1er juin 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 10a, al. 3, 10c, et 39, al. 1, de la loi du 7 octobre 1983 sur la protection
@@ -173,7 +173,8 @@ l’Office fédéral de l’environnement (OFEV):
 b.
 
 l’autorité compétente au sens de l’art. 5, al. 1, qui statuerait sur le projet en
-Suisse, pour ce qui est des autres droits et obligations; si l’autorité compétente au sens de l’art. 5, al. 1, est une autorité cantonale, les cantons peuvent désigner une autre compétence.
+Suisse, pour ce qui est des autres droits et obligations; si l’autorité compétente au sens de l’art. 5, al. 1, est une autorité cantonale, les cantons peuvent
+désigner une autre compétence.
 
 2 Lorsqu’une autorité compétente au sens de l’art. 5, al. 1, statue sur un projet dont il
 
@@ -253,9 +254,9 @@ besoin pour apprécier le projet au sens de l’art. 3.
 
 bles à la réalisation du projet et les évaluer aussi bien isolément que collectivement
 et dans leur action conjointe.
-4 Il doit également présenter la manière dont les résultats des études environnementa-
+4 Il doit également présenter la manière dont les résultats des études environnemen-
 
-les effectuées dans le cadre de l’aménagement du territoire sont pris en compte.12
+tales effectuées dans le cadre de l’aménagement du territoire sont pris en compte.12
 
 9
 10
@@ -812,12 +813,14 @@ Mise à jour selon l’art. 47 ch. 3 de l’O du 10 déc. 1990 sur le traitement
 (RO 1994 3050), le ch. I de l’O du 5 sept. 1995 (RO 1995 4261), l’art. 32 de l’O du
 25 sept. 1995 concernant les permis de construire militaires (RO 1995 4784), le ch. II 28
 de l’O du 25 nov. 1998 (RO 1999 704), le ch. 1 de l’annexe 5 à l’O du 25 août 1999 sur
-l’utilisation confinée (RO 1999 2783), le ch. II 7 de l’O 2 fév. 2000 relative à la loi fédérale sur la coordination et la simplification des procédures de décision (RO 2000 703), le
-ch. 2 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire (RO 2005 601),
+l’utilisation confinée (RO 1999 2783), le ch. II 7 de l’O du 2 fév. 2000 relative à la loi
+fédérale sur la coordination et la simplification des procédures de décision (RO 2000 703),
+le ch. 2 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire (RO 2005 601),
 l’art. 71 ch. 2 de l’O du 21 déc. 2006 sur les installations à câbles (RO 2007 39), le ch. II
-de l’O du 19 sept. 2008 (RO 2008 4621) et le ch. III 1 de l'O du 13 mai 2009
-(RO 2009 2525) et le ch. 6 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée, en
-vigueur depuis le 1er juin 2012 (RO 2012 2777).
+de l’O du 19 sept. 2008 (RO 2008 4621), le ch. III 1 de l’O du 13 mai 2009
+(RO 2009 2525), le ch. 6 de l’annexe 5 à l’O du 9 mai 2012 sur l’utilisation confinée
+(RO 2012 2777) et le ch. III 1 de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1337).
 RS 725.11
 
 814.011
@@ -859,10 +862,10 @@ A déterminer par le droit cantonal
 
 a
 
-12
-
 Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit
 être consulté dans le cadre de la procédure décisive (art. 12, al. 3).
+
+12
 
 Trafic ferroviaire
 
@@ -881,11 +884,6 @@ et 6 LF du 20 déc. 1957 sur les
 chemins de fer49)
 
 EIE par étapes
-
-47
-48
-49
-
 1re étape:
 a. CFF
 Le Conseil fédéral propose à
@@ -898,8 +896,17 @@ b. Entreprises de chemins de fer
 concessionnaires
 Le Conseil fédéral décide
 d’accorder une concession
-(art. 6 LF du 20 déc. 1957 sur les
-chemins de fer)
+(art. 6 LF du 20 déc. 1957 sur
+les chemins de fer)
+2e étape:
+approbation des plans par l’autorité
+d’approbation50 (art. 18, al. 1, LF
+du 20 déc. 1957 sur les chemins de
+fer)
+
+47
+48
+49
 
 RS 725.116.2
 RS 742.31
@@ -909,19 +916,14 @@ RS 742.101
 
 814.011
 
-No
-
 Protection de l’équilibre écologique
+
+No
 
 Type d’installation
 
 Procédure décisive
 
-2e étape:
-approbation des plans par l’autorité
-d’approbation50 (art. 18, al. 1, LF
-du 20 déc. 1957 sur les chemins de
-fer)
 12.2
 
 Autres installations destinées
@@ -941,11 +943,8 @@ ou
 à l’un des types d’installation
 mentionnés dans la présente
 annexe
-12.3
 
 13
-
-…
 
 Navigation
 
@@ -982,6 +981,17 @@ d’amarrage dans les cours d’eau
 
 A déterminer par le droit cantonal
 
+13.4
+
+Voies navigables
+
+EIE par étapes
+1re étape:
+approbation du projet général par le
+Conseil fédéral
+2e étape:
+projet de détail
+
 50
 
 51
@@ -996,23 +1006,6 @@ RS 747.201
 814.011
 
 Etude de l’impact sur l’environnement. O
-
-No
-
-Type d’installation
-
-Procédure décisive
-
-13.4
-
-Voies navigables
-
-EIE par étapes
-1re étape:
-approbation du projet général par le
-Conseil fédéral
-2e étape:
-projet de détail
 
 14
 
@@ -1059,24 +1052,14 @@ a
 
 b
 
-52
-
 Lorsque la procédure d’approbation des plans est menée conjointement avec la procédure
 d’approbation du règlement d’exploitation ou lorsqu’une seule procédure est menée, il en
 va de même pour l’EIE.
 Par mouvement, on entend chaque atterrissage et chaque décollage; les procédures
 atterrissage-décollage immédiat comptent pour deux mouvements.
 
-RS 748.0
-
-15
-
-814.011
-
 2
 21
-
-Protection de l’équilibre écologique
 
 Energie
 Production d’énergie
@@ -1104,12 +1087,30 @@ l’énergie nucléaire53)
 procédure d’autorisation de construire (art. 15 ss loi du 21 mars
 2003 sur l’énergie nucléaire)
 
+52
+53
+
+RS 748.0
+RS 732.1
+
+15
+
+814.011
+
+Protection de l’équilibre écologique
+
+No
+
+Type d’installationa
+
+Procédure décisive
+
 21.2
 
 * Installations destinées à la
 production d’énergie d’une puissance thermique ou pyrolytique
-– supérieure à 100 MWth pour les
-énergies fossiles
+– supérieure à 100 MWth pour
+les énergies fossiles
 – supérieure à 20 MWth pour les
 énergies renouvelables
 – supérieure à 20 MWth pour les
@@ -1142,30 +1143,7 @@ sur l’utilisation des forces
 hydrauliques, LFH55)
 2e étape:
 à déterminer par le droit cantonal56
-
-53
-54
-55
-56
-
-16
-
-RS 732.1
-Pour les installations sur les cours d’eau internationaux: procédure fédérale en une étape
-(art. 62, al. 1, LFH)
-RS 721.80
-Pour les installations sur les cours d’eau internationaux: procédure fédérale en une étape
-(art. 62, al. 1, LFH)
-
-814.011
-
-Etude de l’impact sur l’environnement. O
-
-No
-
-Type d’installationa
-
-Procédure décisive
+A déterminer par le droit cantonal
 
 21.4
 
@@ -1174,8 +1152,6 @@ Installations géothermiques
 chaleur des eaux souterraines)
 d’une puissance supérieure
 à 5 MWth
-
-A déterminer par le droit cantonal
 
 21.5
 
@@ -1203,11 +1179,33 @@ installée supérieure à 5 MW
 
 A déterminer par le droit cantonal
 
+54
+55
+56
+
+16
+
+Pour les installations sur les cours d’eau internationaux: procédure fédérale en une étape
+(art. 62, al. 1, LFH)
+RS 721.80
+Pour les installations sur les cours d’eau internationaux: procédure fédérale en une étape
+(art. 62, al. 1, LFH)
+
+814.011
+
+Etude de l’impact sur l’environnement. O
+
+No
+
+Type d’installationa
+
+Procédure décisive
+
 21.9
 
 Installations photovoltaïques
-d’une puissance installée supérieure à 5 MW, qui ne sont pas fixées
-sur des bâtiments
+d’une puissance installée supérieure à 5 MW, qui ne sont pas
+fixées sur des bâtiments
 
 A déterminer par le droit cantonal
 
@@ -1251,24 +1249,6 @@ d’approbation (art. 16, al. 1, loi du
 24 juin 1902 sur les installations
 électriques58)
 
-57
-58
-
-RS 746.1
-RS 734.0
-
-17
-
-814.011
-
-Protection de l’équilibre écologique
-
-No
-
-Type d’installation
-
-Procédure décisive
-
 22.3
 
 Réservoirs destinés au stockage de
@@ -1280,11 +1260,19 @@ normales, à 50 000 m3 de gaz ou
 
 A déterminer par le droit cantonal
 
-22.4
+57
+58
 
-…
+RS 746.1
+RS 734.0
+
+17
+
+814.011
 
 3
+
+Protection de l’équilibre écologique
 
 Constructions hydrauliques
 
@@ -1336,12 +1324,6 @@ prévention des crues)
 
 A déterminer par le droit cantonal
 
-18
-
-814.011
-
-Etude de l’impact sur l’environnement. O
-
 4
 
 Elimination des déchets
@@ -1366,6 +1348,12 @@ l’entreposage d’éléments
 combustibles usés ainsi que pour
 le conditionnement ou l’entreposage de déchets radioactifs
 
+40.3
+
+18
+
+…
+
 1re étape:
 procédure d’autorisation générale
 (art. 12 ss. loi du 21 mars 2003 sur
@@ -1375,9 +1363,15 @@ procédure d’autorisation de
 construire (art. 15 ss. loi du 21 mars
 2003 sur l’énergie nucléaire)
 
-40.3
+814.011
 
-…
+Etude de l’impact sur l’environnement. O
+
+No
+
+Type d’installation
+
+Procédure décisive
 
 40.4
 
@@ -1430,12 +1424,6 @@ usées d’une capacité supérieure
 
 A déterminer par le droit cantonal
 
-19
-
-814.011
-
-Protection de l’équilibre écologique
-
 5
 
 Constructions et installations militaires
@@ -1469,6 +1457,22 @@ fédéral de la défense, de la protection de la population et des sports
 sur l’armée et l’administration
 militaire)
 
+59
+
+RS 510.10
+
+19
+
+814.011
+
+Protection de l’équilibre écologique
+
+No
+
+Type d’installation
+
+Procédure décisive
+
 50.3
 
 Aérodromes militaires
@@ -1493,10 +1497,6 @@ protection de la population et des
 sports (art. 126, al. 1, LF du
 3 fév. 1995 sur l’armée et
 l’administration militaire)
-
-50.5
-
-…
 
 6
 
@@ -1525,24 +1525,6 @@ différents domaines de sports
 d’hiver
 
 A déterminer par le droit cantonal
-
-59
-60
-
-20
-
-RS 510.10
-RS 743.01
-
-814.011
-
-Etude de l’impact sur l’environnement. O
-
-No
-
-Type d’installation
-
-Procédure décisive
 
 60.3
 
@@ -1581,6 +1563,22 @@ plus
 
 A déterminer par le droit cantonal
 
+60
+
+20
+
+RS 743.01
+
+814.011
+
+Etude de l’impact sur l’environnement. O
+
+No
+
+Type d’installation
+
+Procédure décisive
+
 60.8
 
 Pistes pour véhicules motorisés
@@ -1597,6 +1595,8 @@ No
 
 Type d’installationa
 
+Procédure décisive
+
 70.1
 
 * Usines d’aluminium
@@ -1608,8 +1608,6 @@ A déterminer par le droit cantonal
 Aciéries
 
 A déterminer par le droit cantonal
-
-Procédure décisive
 
 70.3
 
@@ -1634,18 +1632,6 @@ par an pour la synthèse de produits
 chimiques
 
 A déterminer par le droit cantonal
-
-21
-
-814.011
-
-Protection de l’équilibre écologique
-
-No
-
-Type d’installationa
-
-Procédure décisive
 
 70.5a
 
@@ -1689,6 +1675,18 @@ Fabriques d’explosifs et fabriques
 de munitions
 
 A déterminer par le droit cantonal
+
+21
+
+814.011
+
+Protection de l’équilibre écologique
+
+No
+
+Type d’installationa
+
+Procédure décisive
 
 70.9
 
@@ -1737,22 +1735,12 @@ A déterminer par le droit cantonal
 Usines fabriquant des panneaux
 d’aggloméré
 
-70.15
-
-…
-
 a
-
-22
 
 A déterminer par le droit cantonal
 
 Lorsque le projet concerne un type d’installation marqué d’un astérisque *, l’OFEV doit
 être consulté dans le cadre de la procédure décisive (art. 12, al. 3).
-
-814.011
-
-Etude de l’impact sur l’environnement. O
 
 8
 
@@ -1768,8 +1756,9 @@ Procédure décisive
 
 Améliorations foncières générales:
 a. améliorations foncières générales de plus de 400 ha
-b. améliorations foncières générales avec irrigation ou drainage
-de terres agricoles d’une superficie supérieure à 20 ha, ou
+b. améliorations foncières générales avec irrigation ou drainage de terres agricoles d’une
+superficie supérieure à 20 ha,
+ou
 modifications de terrain supérieures à 5 ha
 c. projets généraux de desserte
 agricole concernant une zone
@@ -1784,6 +1773,18 @@ concernant une zone supérieure
 à 400 ha
 
 A déterminer par le droit cantonal
+
+22
+
+814.011
+
+Etude de l’impact sur l’environnement. O
+
+No
+
+Type d’installation
+
+Procédure décisive
 
 80.3
 
@@ -1819,22 +1820,6 @@ supérieure à 7500 m2
 
 A déterminer par le droit cantonal
 
-61
-
-RS 910.91
-
-23
-
-814.011
-
-Protection de l’équilibre écologique
-
-No
-
-Type d’installation
-
-Procédure décisive
-
 80.6
 
 Places de transbordement des
@@ -1855,21 +1840,17 @@ plus
 
 A déterminer par le droit cantonal
 
-80.8
-
-Entreprises dans lesquelles doit
-être réalisée une activité impliquant des organismes génétiquement modifiés, pathogènes ou
-exotiques des classes 3 ou 4 au
-sens de l’ordonnance du 9 mai
-2012 sur l’utilisation confinée63
-
-A déterminer par le droit cantonal
-
+61
 62
-63
+
+RS 910.91
+Pour les définitions, voir l’art. 2 de l’O du 14 juin 2002 sur les installations de
+télécommunication (RS 784.101.2).
+
+23
+
+814.011
 
 24
 
-Pour les définitions, voir l’art. 2 de l’O du 14 juin 2002 sur les installations de
-télécommunication (RS 784.101.2).
-RS 814.912
+Protection de l’équilibre écologique

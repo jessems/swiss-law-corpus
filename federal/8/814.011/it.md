@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931"
 title: "Ordinanza del 19 ottobre 1988 concernente l'esame dell'impatto sull'ambiente (OEIA)"
 short: "OEIA"
 lang: "it"
-version: "2013-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20131201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20131201-it-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1931_1931_1931/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1931_1931_1931-20150601-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’esame dell’impatto sull’ambiente
 814.011
 
 (OEIA)
-del 19 ottobre 1988 (Stato 1° dicembre 2013)
+del 19 ottobre 1988 (Stato 1° giugno 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10a capoverso 3, 10c e 39 capoverso 1 della legge del
@@ -736,8 +736,8 @@ sull’impiego confinato (RU 1999 2783), dal n. II 7 dell’O del 2 feb. 2000 re
 piani (RU 2000 703), dal n. 2 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare
 (RU 2005 601), dall’art. 71 n. 2 dell’O sugli impianti a fune del 21 dic. 2006 (RU 2007
 39), dal n. II dell’O del 19 set. 2008 (RU 2008 4621), dal n. III 1 dell’O del 13 mag. 2009
-(RU 2009 2525) e dal n. 6 all’all. 5 all’O del 9 mag. 2012 sull’impiego confinato, in
-vigore dal 1° giu. 2012 (RU 2012 2777).
+(RU 2009 2525), dal n. 6 all’all. 5 all’O del 9 mag. 2012 sull’impiego confinato (RU 2012
+2777) e dal n. III 1 dell’O del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1337).
 RS 725.11
 
 11
@@ -855,9 +855,6 @@ oppure
 – che corrispondono a un tipo
 d’impianto descritto nel
 presente allegato
-12.3
-
-…
 
 13
 
@@ -915,9 +912,9 @@ RS 747.201
 
 814.011
 
-Protezione dell’equilibrio ecologico
-
 14
+
+Protezione dell’equilibrio ecologico
 
 Navigazione aerea
 
@@ -959,14 +956,14 @@ a)
 
 b)
 
+2
+21
+
 Se la procedura d’approvazione dei piani e la procedura d’approvazione del regolamento
 d’esercizio sono svolte congiuntamente o se viene svolta una sola procedura, lo stesso
 vale anche per l’EIA.
 Sono considerati movimenti di volo ogni atterraggio e ogni decollo; le manovre di
 riattaccata contano come due movimenti di volo.
-
-2
-21
 
 Energia
 Produzione d’energia
@@ -1117,10 +1114,10 @@ Determinata dal diritto cantonale
 
 a)
 
+22
+
 Se il progetto concerne un tipo d’impianto contrassegnato con*), nella procedura decisiva
 deve essere sentito anche l’UFAM (art. 12 cpv. 3).
-
-22
 
 Trasporto e deposito d’energia
 
@@ -1162,10 +1159,6 @@ gas o 5000 m3 di liquido in
 condizioni normali
 
 Determinata dal diritto cantonale
-
-22.4
-
-…
 
 3
 
@@ -1403,10 +1396,6 @@ difesa, della protezione della popolazione e dello sport approva i piani
 (art. 126 cpv. 1 della legge militare
 del 3 feb. 1995)
 
-50.5
-
-…
-
 6
 
 Sport, turismo e tempo libero
@@ -1485,9 +1474,9 @@ RS 743.01
 
 814.011
 
-Protezione dell’equilibrio ecologico
-
 7
+
+Protezione dell’equilibrio ecologico
 
 Industria
 
@@ -1633,18 +1622,14 @@ Determinata dal diritto cantonale
 
 Fabbrica di pannelli di masonite
 
-70.15
-
-…
-
 a)
-
-8
 
 Determinata dal diritto cantonale
 
 Se il progetto concerne un tipo d’impianto contrassegnato con *), nella procedura decisiva
 deve essere sentito anche l’UFAM (art. 12 cpv. 3).
+
+8
 
 Altri impianti
 
@@ -1658,10 +1643,9 @@ Procedura
 
 Miglioramento fondiario generale:
 a. miglioramento fondiario generale di più di 400 ha
-b. miglioramento fondiario generale con irrigazione o drenaggio
-di terre agricole di più di 20 ha
-o modificazioni del terreno di
-più di 5 ha
+b. miglioramento fondiario generale con irrigazione o drenaggio di terre agricole di più di 20
+ha o modificazioni del terreno
+di più di 5 ha
 c. progetti di bonifica agraria
 generale di più di 400 ha
 
@@ -1735,23 +1719,11 @@ fissi59 (soltanto impianti di trasmissione) con una potenza irradiata pari o sup
 
 Determinata dal diritto cantonale
 
-80.8
-
-Aziende in cui, mediante organismi geneticamente modificati,
-patogeni o alloctoni viene eseguita
-un’attività della classe 3 o 4
-secondo l’ordinanza del 9 maggio
-201260 sull’impiego confinato.
-
-Secondo il diritto cantonale
-
 58
 59
-60
 
 22
 
 RS 910.91
 Per le definizioni vedi l’art. 2 dell’O del 14 giu. 2002 sugli impianti di telecomunicazione
 (RS 784.101.2).
-RS 814.912
