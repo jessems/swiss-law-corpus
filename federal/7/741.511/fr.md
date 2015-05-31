@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997"
 title: "Ordonnance du 19 juin 1995 sur la réception par type des véhicules routiers (ORT)"
 short: "ORT"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20140101-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3997_3997_3997/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3997_3997_3997-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la réception par type des véhicules routiers
 741.511
 
 (ORT)
-du 19 juin 1995 (Etat le 1er janvier 2014)
+du 19 juin 1995 (Etat le 1er juin 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 12, 103, 104d, al. 5, et 106 de la loi fédérale du 19 décembre 1958
@@ -90,9 +90,7 @@ selon laquelle un véhicule déterminé est en tous points conforme à la récep
 
 f.6
 
-déclaration de conformité: la déclaration écrite du constructeur, selon laquelle un composant de véhicule, un système de véhicule, un objet d’équipement
-ou un dispositif de protection satisfait aux exigences techniques spécifiques
-requises pour l’admission en Suisse;
+déclaration de conformité: la déclaration écrite du constructeur, selon laquelle un composant de véhicule, un système de véhicule, un objet d’équipement ou un dispositif de protection satisfait aux exigences techniques spécifiques requises pour l’admission en Suisse;
 
 g.
 
@@ -174,7 +172,7 @@ a.
 
 une réception générale CE a été établie sur la base de prescriptions aux
 moins équivalentes à celles qui sont en vigueur en Suisse en matière
-d’équipement et d’expertise, et si
+d’équipement et d’expertise; et si
 
 b.
 
@@ -205,7 +203,7 @@ Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1
 (RO 1998 2501).
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4193).
@@ -387,7 +385,7 @@ s’il y a lieu de modifier la réception par type ou d’en délivrer une nouve
 
 b
 
-si un nouveau contrôle s’impose, ou
+si un nouveau contrôle s’impose; ou
 
 c.
 
@@ -412,7 +410,7 @@ b.
 
 des réceptions partielles-CE;
 
-c.32 des déclarations de conformité du constructeur avec rapport d’expertise selon l’art. 14, ou
+c.32 des déclarations de conformité du constructeur avec rapport d’expertise selon l’art. 14; ou
 d.
 
 des réceptions étrangères ou internationales selon l’art. 15.
@@ -716,15 +714,15 @@ a.
 reconnaît le résultat du contrôle et s’il s’engage à lancer une action de rappel, de contrôle et de remise en état au sens de l’art. 31b; ou s’il
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2501).
 Introduit par le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 
 Réception par type des véhicules routiers. O
@@ -781,16 +779,16 @@ plus être remis sur le marché. L’office fédéral en informera les autorité
 64
 65
 
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Abrogé par le ch. I de l'O du 14 oct. 2009, avec effet au 1er avril 2010 (RO 2009 5805).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Abrogé par le ch. I de l'O du 14 oct. 2009, avec effet au 1er avr. 2010 (RO 2009 5805).
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l’O du 29 nov. 2006, en vigueur depuis le 1er fév. 2007
 (RO 2007 95).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 
 11
@@ -856,15 +854,15 @@ rent du type réceptionné, satisfait aux prescriptions suisses.
 
 12
 
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
 (RO 1998 2501).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 
 Réception par type des véhicules routiers. O
@@ -926,7 +924,7 @@ a.74 à la demande dûment motivée du requérant, les actes sont traités excep
 73
 74
 
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avr. 2010
 (RO 2009 5805).
 Nouvelle teneur selon le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 1er oct. 2000
 (RO 2000 2291).
@@ -1160,7 +1158,7 @@ diplomatiques;
 – les monoaxes et leurs remorques;
 – les voitures à bras équipées d’un moteur.
 – les cyclomoteurs légers;
-– les chaises d’invalide à propulsion électrique dont la vitesse maximale
+– les fauteuils roulants à propulsion électrique dont la vitesse maximale
 n’excède pas 10 km/h.
 
 2
@@ -1179,7 +1177,7 @@ base d’un règlement CEE ratifié par la Suisse.
 86
 87
 
-Feux:
+Feux et accessoires:
 – les dispositifs d’éclairage et avertisseurs optiques, tant obligatoires que
 facultatifs;
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
@@ -1187,8 +1185,8 @@ l’O du 6 sept. 2000 (RO 2000 2291), le ch. I de l’O du 3 juil. 2002 (RO 2002
 II de l’O du 21 août 2002 (RO 2002 3310), l’art. 29 al. 2 ch. 5 de l’O du 29 nov. 2002
 relative au transport des marchandises dangereuses par route (RO 2002 4212), le ch. I de
 l’O du 29 mars 2006 (RO 2006 1681), le ch. II al. 1 des O du 29 nov. 2006 (RO 2007 95)
-et du 14 oct. 2009 (RO 2009 5805) et le ch. I de l’O du 29 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4703).
+et du 14 oct. 2009 (RO 2009 5805), le ch. I de l’O du 29 nov. 2013 (RO 2013 4703) et les
+ch. I et II de l’O du 15 avr. 2015, en vigueur depuis le 1er juin 2015 (RO 2015 1335).
 RS 510.710
 RS 741.41
 
@@ -1214,11 +1212,15 @@ Font exception:
 – les lampes de travail;
 – les enseignes lumineuses des taxis et les lampes permettant de contrôler
 l’utilisation du taximètre, au sens de l’art. 110, al. 2, let. b, OETV;
-– les feux orientables visés à l’art. 110, al. 3, let. a, OETV;
+– les feux orientables des véhicules du service du feu, de la police, du
+service d’ambulances et de la douane visés à l’art. 110, al. 3, let. a,
+OETV;
 – les inscriptions éclairées des véhicules de la police, au sens de
 l’art. 110, al. 3, let. c, OETV;
-– les feux de circulation diurne visés à l’art. 179a, al. 2, let. f, OETV;
-– les feux jaunes visés à l’art. 193, al. 1, let. s, OETV.
+– les feux de circulation diurne des cyclomoteurs visés à l’art. 18, let. a,
+OETV;
+– les feux jaunes visés à l’art. 193, al. 1, let. s, OETV;
+– les feux et les catadioptres des gyropodes électriques et des cyclomoteurs légers; le ch. 2.2 s’applique aux clignoteurs de direction.
 2.2
 
 Dispositifs de signalisation:
@@ -1244,9 +1246,6 @@ fixations pour le fonctionnement du véhicule;
 – les dispositifs antidérapants reconnus comme chaînes à neige;
 – les dispositifs de retenue pour enfants selon l’art. 3a, al. 4, l’O du 13
 novembre 1962 sur la circulation routière88;
-– les limiteurs de vitesse obligatoires;
-– les casques pour motocyclistes et cyclomotoristes;
-– les ceintures de sécurité pour voitures automobiles;
 
 88
 
@@ -1261,9 +1260,15 @@ Réception par type des véhicules routiers. O
 –
 –
 –
+–
+–
+–
 
 741.511
 
+les limiteurs de vitesse obligatoires;
+les casques pour motocyclistes et cyclomotoristes;
+les ceintures de sécurité pour voitures automobiles;
 les cabines de sécurité, les cadres de sécurité et les arceaux de sécurité
 (dispositifs anti-renversement) des véhicules automobiles agricoles;
 les points d’ancrage des ceintures de sécurité;
@@ -1336,15 +1341,12 @@ des émissions de gaz d’échappement et
 de fumées et mesure de la consommation
 de carburant
 
+Equipements de secours pour les véhicules
 ECO SWISS
-Service administratif et
-d’inspection
+Service administratif et d’inspection transportant des liquides dangereux dans des
+citernes
 Spanweidstrasse 3
 8006 Zurich
-
-Equipements de secours pour les véhicules
-transportant des liquides dangereux dans des
-citernes
 
 89
 90
@@ -1352,29 +1354,25 @@ citernes
 20
 
 Nouvelle teneur selon le ch. II al. 2 de l'O du 14 oct. 2009, en vigueur depuis le
-1er avril 2010 (RO 2009 5805).
+1er avr. 2010 (RO 2009 5805).
 RS 741.41
 
 Réception par type des véhicules routiers. O
 
-741.511
-
 Organes d’expertise:
+
+741.511
 
 Compétents pour:
 
 Station de recherche Agroscope
-Reckenholz-Tänikon ART
-Tänikon
-8356 Ettenhausen
-
 Cabines de sécurité, arceaux de sécurité,
-cadres de sécurité (dispositifs de protection
+Reckenholz-Tänikon ARTTänikon cadres de sécurité (dispositifs de protection
+8356 Ettenhausen
 en cas de renversement) et expertise de la
 puissance des moteurs et des émissions de
 fumées et de gaz d’échappement des véhicules
 automobiles agricoles
-
 Association pour la sauvegarde
 de l’hygiène de l’eau et de l’air
 (ASHEA)
@@ -1520,7 +1518,7 @@ déclaration de douane.
 Mise à jour selon le ch. II al. 1 de l’O du 2 sept. 1998 (RO 1998 2501), le ch. II al. 2 de
 l’O du 6 sept. 2000 (RO 2000 2291), le ch. II des O du 21 août 2002 (RO 2002 3310) et
 du 10 juin 2005 (RO 2005 4193), le ch. II al. 1 des O du 29 nov. 2006 (RO 2007 95) et du
-14 oct. 2009, en vigueur depuis le 1er avril 2010 (RO 2009 5805).
+14 oct. 2009, en vigueur depuis le 1er avr. 2010 (RO 2009 5805).
 RS 741.51
 
 741.511
@@ -1621,7 +1619,6 @@ banque de données spécifique du client
 
 Selon le volume
 de travail
-
 23
 
 741.511
