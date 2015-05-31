@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "731.111.2"
 title: "Verzeichnis der Kantonsstrassen"
 lang: "de"
-version: "2011-07-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/731.111.2/versions/552/show_as_json"
+version: "2015-06-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/731.111.2/versions/913/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2013"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verzeichnis<br>der Kantonsstrassen
 
-vom 31.05.2011 (Stand 01.07.2011)
+vom 31.05.2011 (Stand 01.06.2015)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -98,10 +98,12 @@ Total 53102 m.
 
 <sup>1</sup>
 
+\*
+
 - 4.3 Herisau, Güterstrasse (Kreuzung Bahnhofstrasse–Busdepot–"Fluora") 688 m
 - 19 Heiden, Freihof–Hinterergeten (Freihof–Freihofstrasse–Poststrasse–Kirchplatz–Bahnhofstrasse–Bahnhof–Brunnhalde–Hinterergeten) 751 m
 - 19.1 Heiden, Freihof–Poststrasse (Freihof–Poststrasse) 97 m
-- 20.1 Herisau, Schmiedgasse–neue Steig (Platz–Schmiedgasse–neue Steig–Schwänliplatz) 597 m
+- 20.1 \* …
 - 21.1 Herisau, Buchenstrasse ("Migros-Kreisel"–Buchenstrasse–Ebnet) 359 m
 - 21.2 Herisau, Schützenstrasse (Ebnet–Schützenstrasse–Alter Zoll) 1184 m
 - 21.3 Herisau, Waisenhausstrasse (Ebnet–Busdepot) 599 m
@@ -136,18 +138,18 @@ Total 53102 m.
 - 64 Urnäsch–Schönengrund (Kronenkreuzung Urnäsch–Teufenberg–Schönengrund) 5498 m
 - 65 Stein–Haslen (Sägehüsli–List–Kantonsgrenze Al) 648 m
 
-Total 87083 m.
+Total 86486 m.
 
 ###### Ziff. 6
 
-<sup>1</sup> Gesamtlänge Kantonsstrassennetz:
+<sup>1</sup> Gesamtlänge Kantonsstrassennetz: \*
 
 - 1. Hochleistungsstrassen
 - 2. Hauptverkehrsstrassen
 - 3. Regionalverbindungsstrassen
-- 4. Lokalverbindungsstrassen
+- 4. \* Lokalverbindungsstrassen
 
-Total 227283 m.
+Total 226686 m.
 
 <sup>2</sup> Dieses Verzeichnis tritt am 1. Juli 2011 in Kraft. Es ersetzt das Verzeichnis der Staatsstrassen vom 17. August 1993[^2].
 
@@ -158,12 +160,20 @@ Lf. Nr. / Abl. 1192/2011, S. 700
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 31.05.2011 | 01.07.2011 | Erlass | Erstfassung | 1192/2011, S. 700 |
+| 24.02.2015 | 01.06.2015 | Ziff. 5 Abs. 1 | geändert | RRB-2015-79 |
+| 24.02.2015 | 01.06.2015 | Ziff. 5 Abs. 1, 20.1 | aufgehoben | RRB-2015-79 |
+| 24.02.2015 | 01.06.2015 | Ziff. 6 Abs. 1 | geändert | RRB-2015-79 |
+| 24.02.2015 | 01.06.2015 | Ziff. 6 Abs. 1, 4. | geändert | RRB-2015-79 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 31.05.2011 | 01.07.2011 | Erstfassung | 1192/2011, S. 700 |
+| Ziff. 5 Abs. 1 | 24.02.2015 | 01.06.2015 | geändert | RRB-2015-79 |
+| Ziff. 5 Abs. 1, 20.1 | 24.02.2015 | 01.06.2015 | aufgehoben | RRB-2015-79 |
+| Ziff. 6 Abs. 1 | 24.02.2015 | 01.06.2015 | geändert | RRB-2015-79 |
+| Ziff. 6 Abs. 1, 4. | 24.02.2015 | 01.06.2015 | geändert | RRB-2015-79 |
 
 [^1]: StrG (bGS 731.111)
 [^2]: lf. Nr. 453/Abl. 1993, S. 669
