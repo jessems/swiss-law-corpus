@@ -4,8 +4,8 @@ sr: "810.212.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/281"
 title: "Ordonnance du 16 mars 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance sur l'attribution d'organes)"
 lang: "fr"
-version: "2008-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20081015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20081015-fr-pdf-a.pdf"
+version: "2015-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/281/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-281-20150601-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur l’attribution d’organes destinés à une transplantation
 (Ordonnance sur l’attribution d’organes)
-du 16 mars 2007 (Etat le 15 octobre 2008)
+du 16 mars 2007 (Etat le 1er juin 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 16, al. 2, 18, al. 3, 19, al. 4, 21, al. 1 et 4, 22, al. 1, et 50, al. 2, de la loi
@@ -161,7 +161,7 @@ Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 1
 (RO 2008 4467).
 RS 832.102
 
-Ordonnance sur l’attribution d’organes
+O sur l’attribution d’organes
 
 Art. 6
 
@@ -319,7 +319,7 @@ de la compatibilité des caractéristiques tissulaires.
 
 RS 810.211
 
-Ordonnance sur l’attribution d’organes
+O sur l’attribution d’organes
 
 Art. 13
 
@@ -414,16 +414,37 @@ patient de moins de 18 ans.
 3 Le DFI fixe les conditions qui déterminent l’existence d’une urgence médicale,
 ainsi que sa durée.
 
-Art. 19
+Art. 197
 
 Attribution selon un système de points
 
-1 Le foie est attribué en deuxième priorité au patient qui en a le besoin le plus urgent
+1 Les foies sont attribués en deuxième priorité aux patients qui ne sont pas exposés à
 
-dans les trois mois qui suivent.
-2 Le DFI fixe les critères applicables à l’établissement du degré d’urgence; il peut
+un risque de mort immédiate s’ils ne bénéficient pas d’une transplantation.
+2 Le DFI règle les priorités de l’attribution. Pour ce faire, il tient compte:
 
-pondérer ces critères en leur attribuant des points.
+a.
+
+du degré d’urgence qu’il y a à effectuer une transplantation dans les trois
+mois qui suivent;
+
+b.
+
+de la possibilité de transplanter un greffon hépatique partiel, en particulier
+chez les jeunes patients;
+
+c.
+
+du fait que certains patients doivent compter avec un délai d’attente très long
+en raison de leur groupe sanguin;
+
+d.
+
+du degré de similarité de l’âge entre le donneur et le receveur.
+
+3 Il peut préciser les critères figurant à l’al. 2 et les pondérer en leur attribuant des
+
+points.
 
 Section 5
 
@@ -438,7 +459,7 @@ Urgence médicale
 immédiate s’il ne bénéficie pas d’une transplantation.
 2 Le DFI fixe les conditions qui déterminent l’existence d’une urgence médicale.
 
-Art. 217
+Art. 218
 
 Attribution d’organes en l’absence d’urgence médicale
 
@@ -446,8 +467,20 @@ Attribution d’organes en l’absence d’urgence médicale
 
 urgence médicale. Pour ce faire, il tient compte:
 a.
+7
+8
+
+6
 
 de la compatibilité du groupe sanguin et de l’adéquation de l’âge;
+Nouvelle teneur selon le ch. I de l’O du 29 avr. 2015, en vigueur depuis le 1er juin 2015
+(RO 2015 1253).
+Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
+(RO 2008 4467).
+
+O sur l’attribution d’organes
+
+810.212.4
 
 b.
 
@@ -468,18 +501,7 @@ du temps d’attente.
 
 2 Il peut pondérer les critères définis à l’al. 1 en leur attribuant des points.
 
-7
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du 10 sept. 2008, en vigueur depuis le 15 oct. 2008
-(RO 2008 4467).
-
-Ordonnance sur l’attribution d’organes
-
-810.212.4
-
-Art. 22 et 238
+Art. 22 et 239
 
 Section 6
 
@@ -517,6 +539,17 @@ Si le donneur est âgé de moins de 12 ans, l’intestin grêle est attribué en
 à un patient de moins de 12 ans parmi les personnes présentant le même degré de
 priorité.
 
+9
+
+Abrogés par le ch. I de l’O du 10 sept. 2008, avec effet au 15 oct. 2008
+(RO 2008 4467).
+
+7
+
+810.212.4
+
+Médecine et dignité humaine
+
 Chapitre 3
 
 Procédure d’attribution
@@ -530,18 +563,6 @@ Communication des données concernant les donneurs
 service national des attributions le décès de toute personne remplissant les conditions du prélèvement d’organes.
 2 Ils joignent à leur communication toutes les données concernant cette personne qui
 sont nécessaires à la décision d’attribution.
-
-8
-
-Abrogés par le ch. I de l’O du 10 sept. 2008, avec effet au 15 oct. 2008
-(RO 2008 4467).
-
-7
-
-810.212.4
-
-Médecine et dignité humaine
-
 3 Sont notamment considérées comme nécessaires les données suivantes:
 
 a.
@@ -606,7 +627,14 @@ autre patient.
 4 Le service national des attributions peut renoncer à consulter les centres de trans-
 
 plantation dans les cas d’urgence.
+
+8
+
+O sur l’attribution d’organes
+
 Art. 29
+
+810.212.4
 
 Transplantation d’un greffon hépatique partiel
 
@@ -614,13 +642,6 @@ Transplantation d’un greffon hépatique partiel
 
 que l’âge et le poids du donneur laissent présumer que le foie peut être divisé, le
 service national des attributions entreprend immédiatement les vérifications nécessaires avec les centres de transplantation entrant en ligne de compte.
-
-8
-
-Ordonnance sur l’attribution d’organes
-
-810.212.4
-
 2 Le foie peut être divisé:
 
 a.
@@ -685,6 +706,12 @@ centres de transplantation qu’il a consultés.
 
 2 Il documente chaque décision en rendant compte:
 
+9
+
+810.212.4
+
+Médecine et dignité humaine
+
 a.
 
 de manière transparente et compréhensible des motifs qui ont présidé à
@@ -695,12 +722,7 @@ b.
 des éventuelles objections émises par les centres de transplantation contre la
 décision d’attribution.
 
-9
-
-810.212.4
 Art. 34
-
-Médecine et dignité humaine
 
 Communications requises de la part des centres de transplantation
 
@@ -734,7 +756,8 @@ la qualité, la sécurité et la traçabilité de l’organe sont garanties;
 
 b.
 
-le prélèvement de l’organe a eu lieu dans des conditions comparables à celles appliquées en Suisse;
+le prélèvement de l’organe a eu lieu dans des conditions comparables à
+celles appliquées en Suisse;
 
 c.
 
@@ -757,6 +780,10 @@ identique ou supérieur à celui du receveur étranger.
 
 l’échange d’organes est conforme aux dispositions de l’art. 36.
 
+10
+
+O sur l’attribution d’organes
+
 Chapitre 5
 
 Délégation de tâches et protection des données
@@ -765,24 +792,20 @@ Art. 38
 
 Délégation de tâches à Swisstransplant
 
+810.212.4
+
 1 Les tâches du service national des attributions sont déléguées à la Fondation natio-
 
 nale suisse pour le don et la transplantation d’organes (Swisstransplant).
 2 L’Office fédéral de la santé publique conclut avec Swisstransplant un accord qui
 
 règle notamment la rémunération, par la Confédération, des tâches déléguées.
-10
-
-Ordonnance sur l’attribution d’organes
-
 Art. 39
-
-810.212.4
 
 Protection des données
 
 Le traitement des données personnelles et la sécurité des données sont régis par les
-art. 48 et 49 de l’ordonnance du 16 mars 2007 sur la transplantation9.
+art. 48 et 49 de l’ordonnance du 16 mars 2007 sur la transplantation10.
 
 Chapitre 6
 
@@ -791,7 +814,7 @@ Entrée en vigueur
 Art. 40
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-9
+10
 
 RS 810.211
 
