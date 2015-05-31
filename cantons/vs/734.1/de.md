@@ -1,221 +1,213 @@
 ---
 jurisdiction: "VS"
 number: "734.1"
-title: "Ausführungsdekret zum Bundesgesetz über die Stromversorgung"
+title: "Kantonales Gesetz über die Stromversorgung"
 lang: "de"
-version: "2009-01-16"
-source: "https://www.lexfind.ch/tolv/99161/de"
+version: "2015-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/734.1/versions/2027/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19404"
-format: "pdf"
+format: "lexwork"
 ---
 
 734.1
--1-
 
-Ausführungsdekret
-zum Bundesgesetz über die Stromversorgung
-vom 12. Dezember 2008
+Kantonales Gesetz über die Stromversorgung
+
+(kStromVG)
+
+vom 17.12.2014 (Stand 01.06.2015)
+
 Der Grosse Rat des Kantons Wallis
-eingesehen das Bundesgesetz über die Stromversorgung vom 23. März 2007
-(StromVG);
+
+eingesehen die Artikel 3, 89 und 91 Absatz 1 der Bundesverfassung;
+
+eingesehen das Bundesgesetz über die Stromversorgung vom 23. März 2007 (StromVG);
+
 eingesehen die Stromversorgungsverordnung vom 14. März 2008 (StromVV);
-eingesehen die Artikel 32 Absatz 2 und 42 Absatz 3 der Kantonsverfassung;
-eingesehen den Artikel 42 des Gesetzes über die Organisation der Räte und
-die Beziehungen zwischen den Gewalten vom 28. März 1996;
-auf Antrag des Staatsrates,
-verordnet:
 
-1. Kapitel:
+eingesehen die Artikel 32 Absatz 2, 42 Absatz 3 und 78 Absatz 3 der Kantonsverfassung;
 
-Allgemeine Bestimmungen
+eingesehen den Artikel 40 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
 
-Art. 1
-Zweck
-Das vorliegende Dekret regelt den Vollzug des Bundesgesetzes über die
-Stromversorgung (StromVG).
-Art. 2
-Geltungsbereich
-1
-Das vorliegende Dekret gilt für den gesamten Kanton Wallis und für alle
-innerhalb des Kantons tätigen Netzeigentümer und -betreiber.
-2
-Es betrifft die Elektrizitätsnetze hoher, mittlerer und niederer Spannung, also
-die überregionalen, regionalen und lokalen Netze. Hiervon ausgenommen sind
-Elektrizitätsleitungen
-mit
-kleiner
-räumlicher
-Ausdehnung
-auf
-Industriearealen.
-Art. 3
-Begriffe
-1
-Das Elektrizitätsnetz umfasst insgesamt sieben Netzebenen, nämlich vier
-Spannungsebenen und drei Ebenen der Transformierung:
-Netzebene 1: Übertragungsnetz (Höchstspannung: 220 kV/380 kV)
-Netzebene 2: Transformierung
-Netzebene 3: überregionales Verteilnetz (Hochspannung: >36 kV bis <220
-kV)
-Netzebene 4: Transformierung
-Netzebene 5: regionales Verteilnetz (Mittelspannung: >1 kV bis 36 kV)
-Netzebene 6: Transformierung
-Netzebene 7: lokales Verteilnetz (Niederspannung: 0.4 kV bis 1 kV)
-2
-Die Netzebenen 2, 4 und 6 umfassen Unterstationen und Transformatoren
-zur Transformierung zwischen den Spannungsebenen (1, 3, 5 und 7).
+auf Vorschlag des Staatsrats,
 
-734.1
--2Art. 4
-Zusammenarbeit
-1
-Für die Umsetzung des vorliegenden Dekrets arbeitet der Kanton mit den
-Gemeinden sowie den Netzeigentümern und -betreibern zusammen.
-2
-Auf Antrag haben die Gemeinden sowie die Netzeigentümer und -betreiber
-die notwendigen Auskünfte und Dokumente zum Vollzug des vorliegenden
-Dekrets der für die Energie zuständigen Dienststelle zur Verfügung zu stellen.
+beschliesst:
 
-2. Kapitel:
+# 1 Allgemeine Bestimmungen
 
-Netzgebiete
+###### Art. 1 Zweck
 
-Art. 5
-Zuteilung der Netzgebiete
-1
-Der Staatsrat teilt die Netzgebiete den innerhalb des Kantons tätigen
-Netzbetreibern zu. Die Zuteilung erfolgt entsprechend der bei Inkrafttreten des
-vorliegenden Dekrets bestehenden Betriebs- und Eigentumsverhältnissen.
-2
-Die Zuteilung der Netzgebiete muss diskriminierungsfrei erfolgen; sie kann
-mit einem Leistungsauftrag an den Netzbetreiber verbunden werden.
-3
-Die für die Energie zuständige Dienststelle registriert in Zusammenarbeit mit
-den Netzbetreibern in einem öffentlichen Verzeichnis die Netzgebiete und
-aktualisiert dieses regelmässig.
-4
-Die Netzeigentümer und -betreiber sind verpflichtet, jegliche Änderung
-hinsichtlich Eigentumsrecht oder Netzbetrieb der zuständigen Dienststelle
-mitzuteilen.
+<sup>1</sup> Das vorliegende Gesetz regelt die Anwendung des StromVG und der StromVV sowie die Schaffung einer kantonalen Gesellschaft zum Zweck des Betriebs des überregionalen elektrischen Verteilnetzes.
 
-3. Kapitel:
+###### Art. 2 Geltungsbereich
 
-Anschlussgarantie
+<sup>1</sup> Das vorliegende Gesetz findet auf alle im Kanton tätigen Netzeigentümer und Netzbetreiber Anwendung.
 
-Art. 6
-Anschlusspflicht
-Die Netzbetreiber sind verpflichtet, in ihrem Netzgebiet alle Endverbraucher
-innerhalb der Bauzone, ganzjährig bewohnte Liegenschaften und Siedlungen
-ausserhalb der Bauzone sowie alle Elektrizitätserzeuger an das
-Elektrizitätsnetz anzuschliessen.
-Art. 7
-Ausserhalb des Netzgebietes
-Der Staatsrat kann einen Netzbetreiber dazu verpflichten, Endverbraucher und
-Elektrizitätserzeuger ausserhalb seines Netzgebietes an das Netz
-anzuschliessen. Er achtet insbesondere darauf, dass die Wirtschaftlichkeit des
-Netzes gewährleistet ist.
-Art. 8
-Ausserhalb der Bauzone
-Die Gemeinderäte oder die mit der Elektrizitätsversorgung beauftragten
-juristischen Personen sind ermächtigt, Vorschriften bezüglich des
-Netzanschlusses für Gebiete ausserhalb der Bauzone zu erlassen.
+<sup>2</sup> Es gilt für die elektrischen Verteilnetze, die mit 50Hz Wechselstrom betrieben werden.
 
-4. Kapitel:
-Art. 9
+###### Art. 3 Zusammenarbeit, Koordination und Planung
 
-Besondere Bestimmungen
+<sup>1</sup> Der Kanton arbeitet für die Umsetzung des vorliegenden Gesetzes mit den Gemeinden sowie den Netzeigentümern und Netzbetreibern zusammen.
 
-Angleichung unverhältnismässiger Unterschiede bei den
-Netznutzungstarifen
-1
-Der Staatsrat ist befugt, alle geeigneten strukturellen Massnahmen zur
-Angleichung unverhältnismässiger Unterschiede bei den Netznutzungstarifen
+<sup>2</sup> Er koordiniert seine Energiepolitik mit jener des Bundes und arbeitet, sofern sich dies als notwendig erweist, mit den Nachbarkantonen zusammen.
 
-734.1
--3auf Kantonsebene zu treffen.
-2
-Zu diesem Zweck und um transparente Vergleiche erstellen zu können,
-müssen die Netzbetreiber jährlich eine Tariftabelle ausfüllen, welche von der
-für die Energie zuständigen Dienststelle zur Verfügung gestellt wird.
-3
-Der Staatsrat stellt vorgängig sicher, dass Netzbetreiber mit überhöhten
-Tarifen alle zumutbaren Massnahmen für einen kostengünstigen Netzbetrieb
-unternommen haben.
-Art. 10
-Betriebsgesellschaft für überregionale Verteilnetze
-1
-Der Betrieb der überregionalen Verteilnetze (Netzebenen 2 und 3) wird
-innerhalb des Kantons durch eine einzige Betriebsgesellschaft in Form einer
-privatrechtlichen Aktiengesellschaft mit Sitz im Kanton Wallis gewährleistet.
-2
-Zu diesem Zweck bilden die auf kantonalem Gebiet tätigen Eigentümer der
-überregionalen Verteilnetze innerhalb einer Frist von zwei Jahren nach
-Inkrafttreten des vorliegenden Dekrets eine Betriebsgesellschaft.
-3
-Die Statuten und ihre etwaigen Abänderungen sind vom Staatsrat zu
-genehmigen.
-Art. 11
-Regionale und lokale Verteilung
-Der Staatsrat trifft sämtliche Anreizmassnahmen zur Verringerung der Anzahl
-der Betreiber von regionalen und lokalen Verteilnetzen, nach Anhörung der
-Betreiber. Bei Bedarf kann der Staatsrat dem Grossen Rat Massnahmen zum
-Entscheid unterbreiten.
-Art. 12
-Elektrizitätstarife
-1
-Die Festsetzung und Anpassung der Elektrizitätstarife betreffend
-Netznutzung und Energielieferung fallen in die alleinige Zuständigkeit der
-Gemeinderäte oder der mit der Elektrizitätsversorgung beauftragten
-juristischen Personen.
-2
-Bei der Festsetzung und Anpassung der Tarife müssen die Bestimmungen
-des StromVG und seiner Verordnung strikt eingehalten werden.
-Art. 13
-Kostengünstige Stromversorgung
-1
-Der Kanton und die Gemeinden setzen sich für eine kostengünstige
-Belieferung aller Stromkonsumenten ein.
-2
-Sie machen dabei insbesondere von ihren Rechten als Aktionäre von
-Elektrizitätsproduktions- und Verteilgesellschaften Gebrauch.
+<sup>3</sup> Die Netzbetreiber planen unter Berücksichtigung der eidgenössischen und kantonalen Energiepolitik den Ausbau ihrer Netze in Zusammenarbeit mit den betroffenen Gemeindebehörden. Sie arbeiten eng untereinander zusammen.
 
-5. Kapitel:
+###### Art. 4 Veräusserung finanzieller Beteiligungen und Infrastrukturen
 
-Schlussbestimmungen
+<sup>1</sup> Die direkten oder indirekten finanziellen Beteiligungen der öffentlichen Walliser Gemeinwesen an Stromversorgungsunternehmen müssen, im Falle der Veräusserung, prioritär an die öffentlichen Walliser Gemeinwesen oder an juristische Personen, deren Kapital mehrheitlich von einer oder von mehreren öffentlichen Walliser Gemeinwesen gehalten wird, angeboten werden. Vorbehalten bleiben die vor dem 1. November 2014 bestehenden vertraglichen Verpflichtungen.
 
-Art. 14
-Streitigkeiten
-Unter Vorbehalt der Kompetenzen der Elektrizitätskommission (ElCom)
-entscheidet der Staatsrat als kantonale Instanz in Streitigkeiten im
-Zusammenhang mit der Anwendung des vorliegenden Dekrets.
+<sup>2</sup> Dasselbe gilt, wenn ein Netzeigentümer beabsichtigt, seine Infrastruktur des elektrischen Verteilnetzes ganz oder teilweise zu veräussern.
 
-734.1
--4Art. 15
-Rechtsmittel
-Die in Anwendung des vorliegenden Dekrets getroffenen Entscheide
-unterliegen den Bestimmungen des Gesetzes über das Verwaltungsverfahren
-und die Verwaltungsrechtspflege (VVRG).
-Art. 16
-Suspendierung
-Alle dem StromVG, der StromVV sowie dem vorliegenden Dekret
-widersprechenden kantonalen und kommunalen Bestimmungen sind
-suspendiert.
-Art. 17
-Dauer, Referendum und Inkrafttreten
-1
-Die Gültigkeitsdauer des vorliegenden Dekrets ist begrenzt auf fünf Jahre
-nach dessen Inkraftsetzung.
-2
-Einzig die Artikel 10, 11, 12 und 13 unterstehen dem Resolutivreferendum.
-3 Der Staatsrat veröffentlicht das vorliegende Dekret und legt die
-Inkraftsetzung unmittelbar fest.1
-So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 12.
-Dezember 2008.
-Der Präsident des Grossen Rates: Paul-André Roux
-Der Chef des Parlamentsdienstes: Claude Bumann
+###### Art. 5 Auskunftspflicht und Amtsgeheimnis
 
-1
+<sup>1</sup> Auf Ersuchen der für die Energie zuständigen Dienststelle geben die Gemeinden sowie die Netzeigentümer und Netzbetreiber dieser unentgeltlich alle für die Anwendung des vorliegenden Gesetzes notwendigen Auskünfte und stellen die dafür erforderlichen Unterlagen zur Verfügung.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>2</sup> Die mit dem Vollzug des vorliegenden Gesetzes beauftragten Personen unterstehen dem Amtsgeheimnis.
 
-Inkrafttreten am 16. Januar 2009
+# 2 Netzgebiete
+
+###### Art. 6 Bezeichnung und Zuteilung von Netzgebieten
+
+<sup>1</sup> Der Staatsrat bezeichnet die Netzgebiete und teilt sie den Netzbetreibern unter Berücksichtigung der Eigentumsverhältnisse sowie der vertraglichen Verhältnisse betreffend den Betrieb der Elektrizitätsnetze zu.
+
+<sup>2</sup> Die Netzeigentümer, die Netzbetreiber sowie die betroffenen Gemeinden werden vorgängig angehört.
+
+<sup>3</sup> Wenn der Eigentümer nicht selbst sein Netz betreibt, hat er alle Massnahmen des Netzbetreibers zur Gewährleistung der Versorgungssicherheit und der Erfüllung von Leistungsaufträgen im Sinne von Absatz 4 zu dulden.
+
+<sup>4</sup> Die Zuteilung eines Netzgebietes erfolgt in der Form eines Verwaltungsentscheids und kann mit einem Leistungsauftrag verbunden werden.
+
+###### Art. 7 Öffentliches Register der Netzgebiete
+
+<sup>1</sup> Die für die Energie zuständige Dienststelle erstellt einen öffentlichen Kataster der Netzgebiete, der es erlaubt, die Betreiber zu bestimmen, denen ein Netzgebiet zugeteilt wurde.
+
+<sup>2</sup> Der Netzbetreiber und der Netzeigentümer teilen dieser Dienststelle jede Änderung der Eigentums- oder Betriebsverhältnisse mit. Im Falle des Wechsels eines Netzbetreibers eröffnet der Staatsrat einen neuen Zuteilungsentscheid. Er teilt das Netzgebiet dem neuen Netzbetreiber zu, sofern die Sicherheit der Versorgung garantiert bleibt.
+
+# 3 Anschlussgarantie
+
+###### Art. 8 Anschlusspflicht
+
+<sup>1</sup> In ihrem Netzgebiet sind die Netzbetreiber verpflichtet, alle Endverbraucher innerhalb der Bauzone, die ganzjährig bewohnten Liegenschaften und Siedlungen ausserhalb der Bauzone sowie alle Elektrizitätserzeuger anzuschliessen.
+
+###### Art. 9 Anschlusspflicht ausserhalb des zugeteilten Netzgebiets
+
+<sup>1</sup> Wenn es besondere Umstände rechtfertigen, kann der Staatsrat auf Ersuchen einen Netzbetreiber verpflichten, einen ausserhalb seines Netzgebietes liegenden Endverbraucher an sein Netz anzuschliessen.
+
+###### Art. 10 Ausserhalb der Bauzone
+
+<sup>1</sup> Ausserhalb der Bauzone sind die Netzbetreiber verpflichtet, innerhalb ihres Netzgebietes Endverbraucher, die kein Anschlussrecht nach Bundesrecht haben, an ihr Elektrizitätsnetz anzuschliessen, wenn:
+
+- a) eine Lösung für eine Eigenversorgung technisch nicht möglich oder wirtschaftlich nicht zumutbar ist;
+- b) ein Anschluss für den Netzbetreiber technisch machbar und wirtschaftlich tragbar ist; und
+- c) wenn für den Anschluss des Endverbrauchers ein öffentliches Interesse besteht.
+
+<sup>2</sup> Die Anschlusskosten und die allfälligen Kosten einer damit verbundenen Netzverstärkung sind vom Endverbraucher zu tragen.
+
+# 4 Tarife
+
+###### Art. 11 Elektrizitätstarife
+
+<sup>1</sup> Die Netzbetreiber beziehungsweise allein der Gemeinderat, falls eine Gemeinde Netzbetreiberin ist, sind zuständig für die Festsetzung und Anpassung der Tarife für die Netznutzung gegenüber allen Verbrauchern und der Tarife für die Energielieferung gegenüber den Endverbrauchern mit Grundversorgung.
+
+###### Art. 12 Massnahmen
+
+<sup>1</sup> Der Staatsrat ist ermächtigt, alle Massnahmen zu ergreifen, die geeignet sind, unverhältnismässige Unterschiede der Netznutzungstarife auf kantonalem Gebiet anzugleichen.
+
+<sup>2</sup> Zu diesem Zweck und um über eine transparente Vergleichsbasis zu verfügen, müssen die Netzbetreiber jährlich in geeigneter Form alle von der für die Energie zuständigen Dienststelle angeforderten tarifbezogenen Informationen übermitteln.
+
+# 5 Kantonale Netzgesellschaft für das überregionale elektrische Verteilnetz
+
+###### Art. 13 Kantonale Netzgesellschaft
+
+<sup>1</sup> Der Staatsrat ergreift alle notwendigen Massnahmen für die Einrichtung einer kantonalen Netzgesellschaft zum Zweck des Betriebs des überregionalen elektrischen Verteilnetzes der Ebenen 2 und 3 auf dem Gebiet des Kantons Wallis; diese hat die Rechtsform einer privatrechtlichen Aktiengesellschaft mit Sitz im Wallis.
+
+<sup>2</sup> Das Kapital der kantonalen Gesellschaft und die daraus resultierenden Stimmrechte sind mit einer Mehrheit von 2/3, direkt oder indirekt, im Besitz des Kantons und der Gemeinden.
+
+<sup>3</sup> Der Kanton und die Gemeinden verfügen über ein Vorkaufsrecht an den Aktien der kantonalen Gesellschaft. Deren Statuten regeln die Einzelheiten.
+
+<sup>4</sup> Die kantonale Gesellschaft kann Netze von Dritten erwerben. Dazu kann sie eigene Aktien ausgeben.
+
+<sup>5</sup> Die kantonale Gesellschaft darf weder Tätigkeiten in den Bereichen Elektrizitätserzeugung oder -handel ausüben noch Beteiligungen an Unternehmen besitzen, die in diesen Bereichen tätig sind. Der Bezug und die Lieferung von Elektrizität aus betriebsnotwendigen Gründen, insbesondere zur Kompensation der Netzverluste, sind zulässig.
+
+<sup>6</sup> Die Statuten der kantonalen Gesellschaft müssen vom Staatsrat genehmigt werden.
+
+<sup>7</sup> Der Staatsrat beteiligt die betroffenen Stromversorgungsunternehmen an der Einrichtung der kantonalen Gesellschaft.
+
+###### Art. 14 Aufgaben der kantonalen Netzgesellschaft
+
+<sup>1</sup> Als wesentliche Grundlage für die sicherer Versorgung des Kantons sorgt die kantonale Gesellschaft dauernd für einen diskriminierungsfreien, zuverlässigen und leistungsfähigen Betrieb des Netzes, welches ihr gehört oder welches sie betreibt.
+
+<sup>2</sup> Für ihre Netze hat die kantonale Gesellschaft insbesondere folgende Aufgaben:
+
+- a) sie betreibt und überwacht das überregionale elektrische Verteilnetz;
+- b) sie hat die Verantwortung für die Planung und den Ausbau des überregionalen elektrischen Verteilnetzes auf dem Gebiet des Kantons Wallis;
+- c) sie arbeitet mit den Nachbarkantonen für die Planung und den Ausbau der interkantonalen Netze zusammen;
+- d) sie berechnet die Tarife für die Nutzung des überregionalen Verteilnetzes gemäss den geltenden Gesetzen und Verordnungen;
+- e) bei Gefährdung des stabilen Netzbetriebs ordnet sie die notwendigen Massnahmen an. Sie regelt die Einzelheiten mit den Kraftwerksbetreibern, den Netzbetreibern und weiteren Beteiligten;
+- f) sie arbeitet mit der nationalen Netzgesellschaft und den angeschlossenen Verteilnetzbetreibern und Kraftwerken zusammen und vertritt die Interessen des Kantons in den entsprechenden Gremien.
+
+<sup>3</sup> Die Eigentümer der Netzebenen 2 und 3 müssen der kantonalen Gesellschaft die für den Betrieb ihrer Netze notwendigen Informationen übermitteln.
+
+# 6 Regionale und lokale Verteilung
+
+###### Art. 15 Regionale und lokale Verteilnetzbetreiber
+
+<sup>1</sup> Der Staatsrat trifft sämtliche Anreizmassnahmen zur Verringerung der Anzahl der Betreiber von regionalen und lokalen Verteilnetzen, nach Anhörung der Betreiber. Bei Bedarf kann der Staatsrat dem Grossen Rat Massnahmen zum Entscheid unterbreiten.
+
+# 7 Widerruf, Rechtsweg und Strafbestimmungen
+
+###### Art. 16 Widerruf
+
+<sup>1</sup> Wenn die Gewährleistung der Grundversorgung oder die Sicherstellung der Versorgung in einem Netzgebiet gefährdet ist, kann der Staatsrat nach Anhörung des Netzeigentümers und der betroffenen Gemeinden den Entscheid über die Zuteilung des Netzgebiets widerrufen und das Netzgebiet einem anderen Netzbetreiber zuteilen.
+
+###### Art. 17 Streitfälle
+
+<sup>1</sup> Der Staatsrat ist die kantonale Entscheidinstanz, um in Streitfällen betreffend die Anwendung des vorliegenden Gesetzes zu befinden.
+
+###### Art. 18 Rechtsweg
+
+<sup>1</sup> Die in Anwendung des vorliegenden Gesetzes getroffenen Entscheide unterliegen der Beschwerde entsprechend dem Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG).
+
+###### Art. 19 Zuwiderhandlungen
+
+<sup>1</sup> Vorbehaltlich der Zuständigkeiten von Bundesbehörden wird durch das für die Energie zuständige Departement mit einer Busse bis zu 100'000 Franken bestraft, wer vorsätzlich:
+
+- a) gegen einen Entscheid über die Zuteilung eines Netzgebietes;
+- b) gegen eine Vollzugsbestimmung dieses Gesetzes, oder
+- c) gengen Massnahmen zur Angleichung unverhältnismässiger Unterschiede der Netznutzungstarife verstösst.
+
+<sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe bis zu 20'000 Franken.
+
+<sup>3</sup> Die allgemeinen Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege sind anwendbar.
+
+# 8 Schlussbestimmungen
+
+###### Art. 20 Vollzug
+
+<sup>1</sup> Der Staatsrat erlässt die zur Anwendung des vorliegenden Gesetzes erforderlichen Ausführungsbestimmungen.
+
+<sup>2</sup> In den Ausführungsbestimmungen kann er insbesondere die Richtlinien der Branche und die Berufsnormen für verbindlich erklären.
+
+###### Art. 21 Aufhebung
+
+<sup>1</sup> Alle dem vorliegenden Gesetz widersprechenden Bestimmungen sind aufgehoben.
+
+###### Art. 22 Inkrafttreten
+
+<sup>1</sup> Nur die Artikel 4, 13, 14 und 15 unterliegen dem fakultativen Referendum.
+
+<sup>2</sup> Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes.
+
+CSW BO/Abl. 4/2015, 21/2015
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 17.12.2014 | 01.06.2015 | Erlass | Erstfassung | BO/Abl. 4/2015, 21/2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 17.12.2014 | 01.06.2015 | Erstfassung | BO/Abl. 4/2015, 21/2015 |
