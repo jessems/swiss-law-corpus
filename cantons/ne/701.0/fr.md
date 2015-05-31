@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.0"
 title: "Loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/57593/fr"
+version: "2015-06-01"
+source: "https://www.lexfind.ch/tolv/57594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10901"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ cantonale sur l'aménagement du territoire (LCAT)
 
 Etat au
 er
-1 décembre 2014
+1 juin 2015
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 21 août 1991,
@@ -309,13 +309,13 @@ canton, du 14 février 19668);
 b) par rapport à une vigne, par les articles 8 et 9a de la loi sur la viticulture, du
 30 juin 19769);
 c) par rapport aux routes, par les articles 56 et 56a de la loi sur les routes et
-voies publiques, du 21 août 184910).
+voies publiques, du 21 août 184910);
+d) par rapport aux lacs et cours d’eau, par l’article 129, lettre b, de la loi sur la
+protection et la gestion des eaux (LPGE), du 2 octobre 201211).
 2
 
-Sous réserve d'aménagements liés à l'objet protégé, la distance par rapport
-aux cours d'eau est de 10 mètres, à partir du bord supérieur de la berge; une
-dérogation peut être octroyée par le département si elle ne porte pas atteinte à
-un intérêt public important et si des circonstances particulières la justifient.
+Abrogé.
+
 3
 
 Les plans d'aménagement, les plans spéciaux et les plans de quartier
@@ -325,7 +325,9 @@ différentes par des limites de construction.
 5)
 
 Introduit par L du 12 novembre 1996 (FO 1996 N° 87)
-Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
+Teneur selon L du 25 mars 1996 (RSN 805.10; FO 1996 N° 26) et L du 2 octobre 2012 (RSN
+er
+805.10; FO 2012 N° 41) avec effet au 1 juin 2015
 7)
 er
 RLN I 333; actuellement L du 6 février 1996 (RSN 921.1) avec effet au 1 janvier 1997
@@ -335,6 +337,8 @@ RSN 461.303
 RSN 916.120
 10)
 RSN 735.10
+11)
+RSN 805.10
 6)
 
 4
@@ -396,7 +400,7 @@ ou cantonale.
 Section 3: Plans d'affectation cantonaux
 Plans d'alignement cantonaux, zones réservées cantonales et
 mesures de substitution cantonales
-Plans d'alignement Art. 2211) 1Les dispositions régissant les plans d'alignement communaux (art.
+Plans d'alignement Art. 2212) 1Les dispositions régissant les plans d'alignement communaux (art.
 cantonaux
 71 ss), y compris celles relatives aux dérogations, sont applicables par
 
@@ -407,18 +411,18 @@ les travaux de construction ou de correction d'une route s'exécutent à
 l'intérieur d'alignements cantonaux existants, la procédure de permis de
 construire ne s'applique pas et l'adoption des plans routiers cantonaux selon la
 procédure définie aux articles 29 et suivants de la loi sur les routes et voies
-publiques (LRVP), du 21 août 184912), est suffisante.
+publiques (LRVP), du 21 août 184913), est suffisante.
 3
 
 Pour les constructions nouvelles de peu d'importance, les transformations et
 les agrandissements de constructions existantes, les conventions de précarité
 sont signées avec le Conseil d'Etat.
-11)
+12)
 
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26) et L du 27 mars 2012 (FO 2012 N° 15)
 er
 avec effet au 1 décembre 2014
-12)
+13)
 RSN 735.10
 
 5
@@ -455,7 +459,7 @@ a) Elaboration et
 mise à
 l'enquête
 
-Art. 2513) 1Les plans d'affectation cantonaux sont établis par le service chargé
+Art. 2514) 1Les plans d'affectation cantonaux sont établis par le service chargé
 de l'aménagement du territoire et les plans d'alignement par le service désigné
 par le Conseil d'Etat; ils sont signés par le département désigné par le Conseil
 d'Etat après avoir été mis en circulation auprès des communes concernées et
@@ -476,7 +480,7 @@ L’information à la population est assurée par le département.
 
 b) Opposition
 
-Art. 2614) 1Les intéressés et les communes touchées par le plan peuvent faire
+Art. 2615) 1Les intéressés et les communes touchées par le plan peuvent faire
 une opposition écrite et motivée au Conseil d’Etat.
 2
 
@@ -489,29 +493,29 @@ Le Conseil d’Etat et les autorités chargées de délivrer les décisions spé
 statuent sur les oppositions dans un délai de trois mois.
 c) Coordination
 
-Art. 26a15) Les décisions du Conseil d’Etat et celles des autorités chargées
+Art. 26a16) Les décisions du Conseil d’Etat et celles des autorités chargées
 de délivrer des décisions spéciales doivent être coordonnées et notifiées
 simultanément.
 
 d) Modifications
 du projet
 
-Art. 2716) Si des modifications sont apportées au plan à la suite des
+Art. 2717) Si des modifications sont apportées au plan à la suite des
 oppositions ou des recours, les secteurs touchés font l'objet d'une nouvelle
 procédure d'adoption.
 
-13)
+14)
 
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 30 août 2005 (FO 2005 N°
 er
 70) avec effet au 1 janvier 2006
-14)
-er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 15)
 er
-Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 16)
+er
+Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+17)
 er
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 
@@ -527,7 +531,7 @@ e) Sanction et
 caractère
 obligatoire
 
-Art. 2817) 1Une fois que les oppositions ont été levées par le Conseil d’Etat et
+Art. 2818) 1Une fois que les oppositions ont été levées par le Conseil d’Etat et
 par les autorités chargées de délivrer les décisions spéciales, et que toutes les
 décisions ont acquis force de chose jugée, le Conseil d’Etat procède à la
 sanction du plan.
@@ -541,7 +545,7 @@ Les zones réservées entrent en vigueur dès le premier avis de mise à
 l'enquête.
 f) Caducité
 
-Art. 2918)
+Art. 2919)
 
 g) Révision
 
@@ -555,7 +559,7 @@ parcellaire
 a) Introduction de
 la procédure
 
-Art. 3119) Si l'utilisation judicieuse du sol à des fins d'aménagement est
+Art. 3120) Si l'utilisation judicieuse du sol à des fins d'aménagement est
 compromise par une répartition parcellaire défavorable, une procédure de
 remaniement parcellaire peut être introduite par décision de la majorité des
 propriétaires fonciers concernés possédant plus de la moitié des terrains, ou
@@ -563,8 +567,8 @@ par décision du Conseil communal ou du département.
 
 b) Renvoi
 
-Art. 31a20) 1La procédure prévue par la loi sur les améliorations structurelles
-dans l'agriculture, du 10 novembre 199921), pour les remaniements parcellaires
+Art. 31a21) 1La procédure prévue par la loi sur les améliorations structurelles
+dans l'agriculture, du 10 novembre 199922), pour les remaniements parcellaires
 ordonnés d'office est applicable par analogie.
 2
 
@@ -575,7 +579,7 @@ contractuel au sens de la loi précitée.
 c) Obligation de
 planifier
 
-Art. 31b22) Parallèlement au remaniement parcellaire, un plan spécial ou un
+Art. 31b23) Parallèlement au remaniement parcellaire, un plan spécial ou un
 plan de quartier doit être adopté pour le secteur remanié.
 
 Rectification de
@@ -584,42 +588,42 @@ a) Définition et
 introduction de
 la procédure
 
-Art. 31c23) Si l'implantation rationnelle de bâtiments sur un bien-fonds ou un
+Art. 31c24) Si l'implantation rationnelle de bâtiments sur un bien-fonds ou un
 groupe de parcelles est rendue difficile ou impossible par un tracé défavorable
 des limites, une rectification de limites est ordonnée par le Conseil communal,
 d'office ou à la requête d'un des propriétaires intéressés.
-17)
+18)
 
 er
 
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 er
 Abrogé par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-19)
-Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
 20)
-Teneur selon L du 10 novembre 1999 (FO 1999 N° 89)
+Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
 21)
-RSN 913.1
+Teneur selon L du 10 novembre 1999 (FO 1999 N° 89)
 22)
-Introduit par L du 25 mars 1996 (FO 1996 N° 26)
+RSN 913.1
 23)
 Introduit par L du 25 mars 1996 (FO 1996 N° 26)
-18)
+24)
+Introduit par L du 25 mars 1996 (FO 1996 N° 26)
+19)
 
 7
 
 701.0
 b) Conditions
 
-Art. 31d24) La cession de 3 ares de terrain au plus peut être exigée s'il est
+Art. 31d25) La cession de 3 ares de terrain au plus peut être exigée s'il est
 ainsi possible d'améliorer les conditions d'implantation des bâtiments et que
 l'échange ou la cession apparaissent supportables pour le propriétaire.
 
 c) Principes de
 compensation
 
-Art. 31e25)
+Art. 31e26)
 
 1
 
@@ -631,7 +635,7 @@ Toutefois, lorsqu'un échange de terrain ne permettrait pas une utilisation
 conforme à l'affectation de la zone, une pleine indemnité est payée.
 d) Procédure
 
-Art. 31f26)
+Art. 31f27)
 
 1
 
@@ -648,7 +652,7 @@ foncier sur la base d'un plan du géomètre cantonal, à la requête du Conseil
 communal.
 e) Frais
 
-Art. 31g27) 1Les plans de mutation sont établis aux frais des intéressés selon
+Art. 31g28) 1Les plans de mutation sont établis aux frais des intéressés selon
 le tarif en vigueur pour les mensurations cadastrales.
 2
 
@@ -692,15 +696,15 @@ b) Décision
 
 Art. 36 Le département arrête le montant de la plus-value et celui de la
 contribution au moment où la mesure d'aménagement entre en vigueur.
-24)
+25)
 
 Introduit par L du 25 mars 1996 (FO 1996 N° 26)
 Introduit par L du 25 mars 1996 (FO 1996 N° 26)
-26)
-Introduit par L du 25 mars 1996 (FO 1996 N° 26)
 27)
 Introduit par L du 25 mars 1996 (FO 1996 N° 26)
-25)
+28)
+Introduit par L du 25 mars 1996 (FO 1996 N° 26)
+26)
 
 8
 
@@ -767,7 +771,7 @@ Section 1
 Généralités
 Principe
 
-Art. 4328) 1Les communes élaborent leurs plans d'affectation dans le cadre du
+Art. 4329) 1Les communes élaborent leurs plans d'affectation dans le cadre du
 plan directeur et en tenant compte des mesures cantonales.
 2
 
@@ -776,7 +780,7 @@ Les plans d'affectation communaux comprennent:
 a) les plans d'aménagement communaux;
 b) les plans spéciaux;
 c) les plans d'alignement;
-28)
+29)
 
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 
@@ -792,7 +796,7 @@ abrogés selon la procédure prévue par les articles 89 et suivants ainsi que 1
 et suivants.
 Plans directeurs
 
-Art. 4429) 1Les communes peuvent établir des plans directeurs sur tout ou
+Art. 4430) 1Les communes peuvent établir des plans directeurs sur tout ou
 partie de leur territoire.
 2
 
@@ -861,7 +865,7 @@ est indispensable à l'activité d'une exploitation.
 
 Le propriétaire exploitant peut, avec l'accord de la commune et à son profit,
 faire inscrire au registre foncier une servitude de non-bâtir d'une durée de
-29)
+30)
 
 10
 
@@ -895,7 +899,7 @@ tiers ont sur les terrains situés dans cette zone.
 c) Droit de
 préemption
 
-Art. 5130) 1Dans les zones d'utilité publique et dans le cadre de ses tâches
+Art. 5131) 1Dans les zones d'utilité publique et dans le cadre de ses tâches
 d'aménagement, la commune dispose d'un droit de préemption légal en cas de
 transfert d'un immeuble ou d'un droit immobilier.
 2
@@ -950,7 +954,7 @@ en matière de logement.
 
 Les constructions conformes à la zone viticole sont définies à l'article 7 de la
 loi sur la viticulture.
-30)
+31)
 
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 
@@ -982,7 +986,7 @@ particulières avec l'accord du Conseil d'Etat.
 Zone d'ancienne
 localité
 
-Art. 57a31) 1Les zones d'ancienne localité et les zones similaires font l'objet
+Art. 57a32) 1Les zones d'ancienne localité et les zones similaires font l'objet
 d'un plan de site.
 2
 
@@ -1005,7 +1009,7 @@ cantonaux doivent être reportées sur le plan d'aménagement.
 Dispositions du
 plan
 
-Art. 5932)
+Art. 5933)
 
 1
 
@@ -1015,7 +1019,7 @@ a) l'affectation des différentes zones;
 b) le degré maximal d'utilisation des terrains;
 c) les gabarits;
 d) les degrés de sensibilité au bruit, conformément à l'ordonnance sur la
-protection contre le bruit (OPB)33).
+protection contre le bruit (OPB)34).
 2
 
 Il peut contenir des dispositions concernant:
@@ -1028,13 +1032,13 @@ e) la répartition déterminée entre les locaux commerciaux ou administratifs e
 les locaux d'habitation devant être respectée lors de la construction ou
 d'une transformation importante d'immeubles situés au centre de la localité;
 f) l'importance des résidences secondaires;
-31)
+32)
 
 Introduit par L du 25 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
-33)
+34)
 RS 814.01
-32)
+33)
 
 12
 
@@ -1062,7 +1066,7 @@ nouveaux.
 
 A défaut, le Conseil d'Etat invite la commune à procéder à cette adaptation
 dans un délai convenable.
-Art. 6134)
+Art. 6135)
 Constructions ou
 installations hors
 de la zone
@@ -1108,20 +1112,20 @@ approbation ou en violation de sa décision.
 
 d) Emoluments
 
-34)
+35)
 
 Abrogé par L du 25 mars 1996 (FO 1996 N° 26)
 
 13
 
 701.0
-Art. 64a35) Les décisions du département sont soumises à émoluments.
+Art. 64a36) Les décisions du département sont soumises à émoluments.
 
 Section 3
 Plans spéciaux
 Définition
 
-Art. 6536) 1Les
+Art. 6537) 1Les
 communal.
 
 plans
@@ -1153,7 +1157,7 @@ Les frais d'élaboration du plan peuvent être mis à la charge du propriétaire
 
 Contenu
 
-Art. 6737) 1Les plans spéciaux peuvent déroger aux plans d'aménagement
+Art. 6738) 1Les plans spéciaux peuvent déroger aux plans d'aménagement
 ainsi qu'aux distances visées à l'article 17 et aux gabarits.
 2
 
@@ -1196,13 +1200,13 @@ locaux de vente accessibles au public.
 
 Ils font l'objet d'un plan spécial.
 
-35)
+36)
 
 Introduit par L du 25 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
-37)
+38)
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
-36)
+37)
 
 14
 
@@ -1235,7 +1239,7 @@ Obligation
 d'adopter un plan
 d'alignement
 
-Art. 7238) 1Un plan d'alignement est nécessaire pour la construction d'une
+Art. 7239) 1Un plan d'alignement est nécessaire pour la construction d'une
 nouvelle voie de communication, ainsi que pour l'agrandissement et le
 déplacement d'une voie existante, au-delà des alignements.
 2Si
@@ -1252,7 +1256,7 @@ b) de la protection de l'environnement bâti et non bâti.
 
 Contenu
 
-Art. 7439) 1Les plans d'alignement indiquent obligatoirement la limite des
+Art. 7440) 1Les plans d'alignement indiquent obligatoirement la limite des
 constructions en bordure des voies de communication.
 2
 
@@ -1270,8 +1274,8 @@ pour piétons, des passages souterrains, des ouvrages antibruit, des
 routier); dans un tel cas, la procédure du permis de construire ne s'applique
 pas.
 
-38)
 39)
+40)
 
 er
 
@@ -1286,7 +1290,7 @@ Effets
 a) Constructions
 nouvelles
 
-Art. 7540) 1Dès l'entrée en vigueur du plan, les terrains entre les alignements
+Art. 7541) 1Dès l'entrée en vigueur du plan, les terrains entre les alignements
 sont frappés d'une interdiction de bâtir.
 2
 
@@ -1360,7 +1364,7 @@ des constructions
 
 Art. 80 Le regroupement des constructions est autorisé aux mêmes
 conditions que pour les plans spéciaux (art. 68).
-40)
+41)
 
 16
 
@@ -1420,7 +1424,7 @@ même date.
 b) Mention au
 registre foncier
 
-Art. 8541) 1Les restrictions de propriété fondées sur la présente loi, de même
+Art. 8542) 1Les restrictions de propriété fondées sur la présente loi, de même
 que les indemnités versées ensuite d'une expropriation matérielle consécutive
 à son application, peuvent faire l'objet d'une mention au registre foncier à la
 requête:
@@ -1432,7 +1436,7 @@ La demande d'inscription peut être faite à partir de l'adoption d'un nouveau
 plan d'affectation ou dès l'entrée en vigueur de la présente loi si la mesure lui
 est antérieure.
 
-41)
+42)
 
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
 
@@ -1487,7 +1491,7 @@ montants payés pour les dépenses nécessaires et utiles ainsi que l'intérêt
 Section 7
 Procédure d'adoption et de sanction des plans d'affectation
 Plans
-Art. 8942) Les projets de plans d'aménagement, de plans spéciaux et de plans
+Art. 8943) Les projets de plans d'aménagement, de plans spéciaux et de plans
 d'aménagement,
 d'alignement doivent être établis et signés par une personne autorisée au sens
 plans spéciaux et
@@ -1496,13 +1500,13 @@ a) Personnes
 autorisées à
 établir des
 plans
-b) Envoi des plans Art. 9043) Ils sont signés par le Conseil communal qui les envoie ensuite au
+b) Envoi des plans Art. 9044) Ils sont signés par le Conseil communal qui les envoie ensuite au
 
 service en les accompagnant d'un rapport justificatif et, le cas échéant, d'un
 plan du réseau routier.
 
-42)
 43)
+44)
 
 18
 
@@ -1515,11 +1519,11 @@ c) Circulation du
 dossier et
 approbation
 
-Art. 9144) Après avoir été mis en circulation, aux fins de préavis, auprès des
+Art. 9145) Après avoir été mis en circulation, aux fins de préavis, auprès des
 services ou départements intéressés, le dossier est préavisé par le
 département compétent, puis restitué à la commune.
 
-d) Vote du Conseil Art. 9245) 1Lorsque le projet de plan a été préavisé favorablement par le
+d) Vote du Conseil Art. 9246) 1Lorsque le projet de plan a été préavisé favorablement par le
 général
 département, il est soumis au vote du Conseil général.
 2
@@ -1534,7 +1538,7 @@ nouveau plan.
 e) Mise à
 l'enquête
 
-Art. 9346) 1Lorsque le plan n'a pas fait l'objet d'un référendum, ou a été
+Art. 9347) 1Lorsque le plan n'a pas fait l'objet d'un référendum, ou a été
 accepté en votation communale, il est mis à l'enquête publique pendant trente
 jours au bureau communal simultanément avec les demandes de décisions
 spéciales.
@@ -1553,7 +1557,7 @@ Le Conseil communal informe la population.
 
 f) Opposition
 
-Art. 9447) 1Pendant le délai de mise à l'enquête, les intéressés et les
+Art. 9448) 1Pendant le délai de mise à l'enquête, les intéressés et les
 communes touchées peuvent adresser une opposition écrite et motivée au
 Conseil communal qui a l’obligation de la transmettre aux autorités chargées
 de délivrer les autorisations spéciales.
@@ -1568,7 +1572,7 @@ A défaut, le Conseil communal et les autorités chargées de délivrer les
 décisions spéciales statuent sur les oppositions dans les trois mois.
 g) Coordination
 
-Art. 94a48) 1Les décisions du Conseil communal et celles des autorités
+Art. 94a49) 1Les décisions du Conseil communal et celles des autorités
 chargées de délivrer des décisions spéciales doivent être coordonnées et
 notifiées simultanément.
 2
@@ -1579,14 +1583,11 @@ spéciale qu’elle a rendue.
 
 Le Conseil communal procède à la notification des décisions.
 
-44)
+45)
 
 er
 
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-46)
 er
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 47)
@@ -1594,8 +1595,11 @@ er
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 48)
 er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+49)
+er
 Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-45)
+46)
 
 19
 
@@ -1603,7 +1607,7 @@ Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 h) Modification du
 projet
 
-Art. 9549) 1Si des modifications sont apportées au plan à la suite des
+Art. 9550) 1Si des modifications sont apportées au plan à la suite des
 oppositions ou des recours, les secteurs touchés font l'objet d'une nouvelle
 procédure d'adoption.
 2
@@ -1619,7 +1623,7 @@ Dans tous les autres cas, le Conseil général est appelé à se prononcer.
 i) Recours et
 approbation
 
-Art. 9650) 1Le Conseil d’Etat approuve le plan, conformément à l’article 26 de
+Art. 9651) 1Le Conseil d’Etat approuve le plan, conformément à l’article 26 de
 la loi fédérale sur l’aménagement du territoire, du 22 juin 1979.
 2
 
@@ -1630,7 +1634,7 @@ j) Caractère
 obligatoire et
 sanction
 
-Art. 96a51) 1A la fin de la procédure, le Conseil d’Etat constate que toutes les
+Art. 96a52) 1A la fin de la procédure, le Conseil d’Etat constate que toutes les
 décisions sont devenues exécutoires et sanctionne le plan, sur demande du
 Conseil communal.
 2
@@ -1643,17 +1647,17 @@ Le Conseil communal peut différer cette entrée en vigueur qui sera publiée
 dans la Feuille officielle.
 k) Autres plans
 
-Art. 9752) Dans la règle, les plans d'équipement et d'alignement devront être
+Art. 9753) Dans la règle, les plans d'équipement et d'alignement devront être
 établis ou adaptés aussitôt après l'adoption du plan d'aménagement.
 
 l) Caducité du
 plan
 
-Art. 9853)
+Art. 9854)
 
 m) Révision
 
-Art. 9954) Un plan en vigueur ne peut être révisé, complété, modifié ou abrogé
+Art. 9955) Un plan en vigueur ne peut être révisé, complété, modifié ou abrogé
 qu'en suivant la procédure prévue pour son adoption.
 
 n) Interdiction
@@ -1661,7 +1665,7 @@ temporaire de
 bâtir
 Principe
 
-Art. 10055) 1S'il estime opportun d'établir, de réviser, de compléter ou de
+Art. 10056) 1S'il estime opportun d'établir, de réviser, de compléter ou de
 modifier un plan, le Conseil communal peut interdire temporairement, sans
 obligation d'indemniser, dans le quartier visé ou dans la localité, toute
 construction, transformation ou réparation d'immeuble de nature à entraver ou
@@ -1677,29 +1681,29 @@ Art. 101 1Cette interdiction doit faire l'objet de deux publications dans la
 Feuille officielle et dans les journaux locaux ou être signifiée par avis personnel
 aux propriétaires intéressés s'ils sont peu nombreux et pour autant que leur
 adresse soit connue.
-49)
+50)
 
 er
 
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 er
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-51)
-er
-Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 52)
 er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 53)
 er
-Abrogé par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 54)
 er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+Abrogé par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 55)
 er
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-50)
+56)
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+51)
 
 20
 
@@ -1719,25 +1723,25 @@ autorisées à
 établir des
 plans
 
-Art. 10256) Les projets de plans de quartier doivent être établis et signés par
+Art. 10257) Les projets de plans de quartier doivent être établis et signés par
 une personne autorisée au sens de la loi sur le registre.
 
 b) Frais
 d'élaboration
 
-Art. 10357) Les plans de quartier sont élaborés aux frais des propriétaires.
+Art. 10358) Les plans de quartier sont élaborés aux frais des propriétaires.
 
 c) Circulation du
 dossier
 
-Art. 10458) Après avoir été mis en circulation, aux fins de préavis, auprès des
+Art. 10459) Après avoir été mis en circulation, aux fins de préavis, auprès des
 services ou départements intéressés, le dossier est préavisé par le
 département désigné au sens de l'article 4, puis restitué à la commune
 
 d) Mise à
 l'enquête
 
-Art. 10559) 1Le plan adopté par le Conseil communal est mis à l’enquête
+Art. 10560) 1Le plan adopté par le Conseil communal est mis à l’enquête
 publique pendant trente jours au bureau communal simultanément avec les
 demandes de décisions spéciales.
 2
@@ -1751,7 +1755,7 @@ La population est informée par le Conseil communal.
 
 e) Opposition
 
-Art. 10660) 1Pendant le délai de mise à l'enquête, les intéressés et les
+Art. 10661) 1Pendant le délai de mise à l'enquête, les intéressés et les
 communes touchées peuvent adresser une opposition écrite et motivée au
 Conseil communal qui a l’obligation de la transmettre aux autorités chargées
 de délivrer les autorisations spéciales.
@@ -1766,7 +1770,7 @@ A défaut, le Conseil communal et les autorités chargées de délivrer les
 décisions spéciales statuent sur les oppositions dans les trois mois.
 f) Modifications
 
-Art. 10761) 1Si des modifications sont apportées au plan à la suite des
+Art. 10762) 1Si des modifications sont apportées au plan à la suite des
 oppositions ou des recours, les secteurs touchés font l'objet d'une nouvelle
 procédure d'adoption.
 2
@@ -1775,32 +1779,32 @@ Dans les cas de modification de minime importance ne portant aucun
 préjudice aux propriétaires voisins et, après avoir consulté le service, le
 Conseil communal modifie le plan sans nouvelle mise à l'enquête.
 
-56)
+57)
 
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
-58)
+59)
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 30 août 2005 (FO 2005 N°
 er
 70) avec effet au 1 janvier 2006
-59)
-er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 60)
 er
 Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 61)
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+62)
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87) et L du 30 août 2005 (FO 2005 N°
 er
 70) avec effet au 1 janvier 2006
-57)
+58)
 
 21
 
 701.0
 g) Coordination
 
-Art. 107a62) 1Les décisions du Conseil communal et celles des autorités
+Art. 107a63) 1Les décisions du Conseil communal et celles des autorités
 chargées de délivrer des décisions spéciales doivent être coordonnées et
 notifiées simultanément.
 2
@@ -1814,7 +1818,7 @@ Le Conseil communal procède à la notification des décisions.
 h) Recours et
 approbation
 
-Art. 107b63) 1Le Conseil d’Etat approuve le plan, conformément à l’article 26
+Art. 107b64) 1Le Conseil d’Etat approuve le plan, conformément à l’article 26
 de la loi fédérale sur l’aménagement du territoire, du 22 juin 1979.
 2
 
@@ -1824,7 +1828,7 @@ i) Caractère
 obligatoire et
 sanction
 
-Art. 107c64) 1A la fin de la procédure, le Conseil d’Etat constate que toutes les
+Art. 107c65) 1A la fin de la procédure, le Conseil d’Etat constate que toutes les
 décisions sont devenues exécutoires et sanctionne le plan, sur demande du
 Conseil communal.
 2
@@ -1840,18 +1844,18 @@ matière du
 Conseil
 communal
 
-Art. 107d65) 1Si le Conseil communal n'entre pas en matière sur le plan de
+Art. 107d66) 1Si le Conseil communal n'entre pas en matière sur le plan de
 quartier, il doit rendre une décision pouvant faire l'objet d'un recours au Conseil
 d'Etat.
 2
 
 Avant de rendre sa décision, il requiert le préavis du département et met le
 plan à l'enquête.
-66)
+67)
 
 k) Effets
 
-Art. 10867) Si, à l'échéance d'un délai de cinq ans, les constructions et les
+Art. 10868) Si, à l'échéance d'un délai de cinq ans, les constructions et les
 infrastructures prévues ne sont pas réalisées, le plan de quartier sera
 réexaminé.
 
@@ -1861,7 +1865,7 @@ Equipement de la
 zone d'urbanisation
 a) Principe
 
-Art. 10968) 1La commune équipe la zone d'urbanisation en voies d'accès en
+Art. 10969) 1La commune équipe la zone d'urbanisation en voies d'accès en
 énergie, en amenée et évacuation des eaux, dans les délais prévus par le
 programme d'équipement.
 2
@@ -1869,16 +1873,13 @@ programme d'équipement.
 Elle établit:
 
 – l'aperçu de l'état de l'équipement, en application de l'article 31 de
-l'ordonnance sur l'aménagement du territoire69);
+l'ordonnance sur l'aménagement du territoire70);
 – le programme d'équipement;
-62)
+63)
 
 er
 
 Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-er
-Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
-64)
 er
 Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 65)
@@ -1886,14 +1887,17 @@ er
 Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 66)
 er
-Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
+Introduit par L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 67)
-Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
+er
+Teneur selon L du 30 août 2005 (FO 2005 N° 70) avec effet au 1 janvier 2006
 68)
-Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+Teneur selon L du 25 mars 1996 (FO 1996 N° 26)
 69)
+Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
+70)
 RS 700.1
-63)
+64)
 
 22
 
@@ -1907,7 +1911,7 @@ b) Equipement de
 base et de
 détail
 
-Art. 11070) 1L'équipement de base est constitué par les routes principales et
+Art. 11071) 1L'équipement de base est constitué par les routes principales et
 collectrices et les chemins pour piétons, les collecteurs principaux d'eaux
 usées, les réseaux publics principaux de distribution d'eau et d'énergie.
 2
@@ -1925,7 +1929,7 @@ entretenus par leurs propriétaires et à leurs frais.
 
 La commune peut imposer des conditions à leur réalisation.
 
-Plan d'équipement Art. 11271)
+Plan d'équipement Art. 11272)
 
 1
 
@@ -1942,7 +1946,7 @@ d'équipement. Pour le surplus, le contenu est fixé par le Conseil d'Etat.
 Programme
 d'équipement
 
-Art. 112a72) 1Les plans d'équipement définissent l'équipement de base et de
+Art. 112a73) 1Les plans d'équipement définissent l'équipement de base et de
 détail dans la zone d'urbanisation.
 2
 
@@ -1955,7 +1959,7 @@ plans d'aménagement.
 Construction par
 les propriétaires
 
-Art. 112b73) 1La commune peut charger par contrat écrit les propriétaires de
+Art. 112b74) 1La commune peut charger par contrat écrit les propriétaires de
 faire construire les équipements nécessaires à la desserte de leurs immeubles
 conformément aux plans communaux.
 2
@@ -1983,15 +1987,15 @@ frais
 
 Les articles 111 et 112 sont réservés.
 
-70)
+71)
 
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
 Teneur selon L du 12 novembre 1996 (FO 1996 N° 87)
-72)
-Introduit par L du 12 novembre 1996 (FO 1996 N° 87)
 73)
 Introduit par L du 12 novembre 1996 (FO 1996 N° 87)
-71)
+74)
+Introduit par L du 12 novembre 1996 (FO 1996 N° 87)
+72)
 
 23
 
@@ -2076,13 +2080,13 @@ construire.
 Droit des
 propriétaires
 
-Art. 11974) 1Si l'équipement n'est pas réalisé dans les délais prévus par le
+Art. 11975) 1Si l'équipement n'est pas réalisé dans les délais prévus par le
 programme d'équipement, les propriétaires fonciers mettent la commune en
 demeure de le réaliser. Si la commune ne donne pas suite, ils peuvent
 demander à l'autorité cantonale qu'elle les autorise à avancer les frais
 d'équipement ou qu'elle élabore les plans nécessaires à l'équipement du
 secteur concerné (art. 24).
-74)
+75)
 
 24
 
@@ -2106,7 +2110,7 @@ concernés. La part de la commune est exigible dès le moment où les
 installations d'équipement sont réalisées.
 Contrôle
 
-Art. 120 La commune tient un contrôle des contributions et taxes
+Art. 120 La commune tient un contrôle des contributions
 d'équipement perçues.
 
 Cas particuliers
@@ -2114,6 +2118,9 @@ Cas particuliers
 Art. 121 1Le financement de l'équipement des zones de constructions basses
 est réglé dans le décret concernant la protection des sites naturels du canton,
 du 14 février 1966.
+
+et taxes
+
 2
 
 Celui de l'équipement des zones spécifiques et des centres d'achat est réglé
@@ -2126,11 +2133,11 @@ CHAPITRE 4
 Hypothèques légales
 Conditions
 
-Art. 12375) Les contributions d'équipement et les taxes d'équipement dues à
+Art. 12376) Les contributions d'équipement et les taxes d'équipement dues à
 la commune et les contributions de plus-value dues à l'Etat peuvent être
 garanties par une hypothèque légale inscrite au registre foncier conformément
-aux articles 836 du code civil suisse76) et 99 de la loi concernant l'introduction
-du code civil suisse (LI-CC), du 22 mars 191077).
+aux articles 836 du code civil suisse77) et 99 de la loi concernant l'introduction
+du code civil suisse (LI-CC), du 22 mars 191078).
 
 Information
 
@@ -2144,28 +2151,28 @@ Recours
 Autorités de
 recours
 
-Art. 12578) 1Les décisions des communes et des autorités chargées de
+Art. 12579) 1Les décisions des communes et des autorités chargées de
 délivrer les décisions spéciales en matière de plans d’affectation sont
 susceptibles d’un recours au Conseil d’Etat puis au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197979).
-75)
+du 27 juin 197980).
+76)
 
 er
 
 Teneur selon L du 2 octobre 2012 (FO 2012 N° 42) avec effet au 1 février 2013
 RS 2010
-77)
-RSN 211.1
 78)
+RSN 211.1
+79)
 Teneur selon L du 25 mars 1996 (FO 1996 N° 26), L du 30 août 2005 (FO 2005 N° 70) avec
 er
 er
 effet au 1 janvier 2006 et L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier
 2011
-79)
+80)
 RSN 152.130
-76)
+77)
 
 25
 
@@ -2226,7 +2233,7 @@ l'élaboration de la conception directrice et du plan directeur.
 2
 
 Le décret concernant le financement des mesures prises par l'Etat en vue de
-l'aménagement du territoire, du 5 septembre 196680), est applicable.
+l'aménagement du territoire, du 5 septembre 196681), est applicable.
 3
 
 Les subventions fédérales sont réservées.
@@ -2245,17 +2252,17 @@ Art. 132 L'Etat peut, seul ou avec l'aide de la Confédération, et
 conformément à la loi sur les finances, contribuer au versement d'indemnités
 incombant aux communes, par suite de mesures importantes d'aménagement
 du territoire qu'elles ont prises.
-80)
+81)
 
 26
 
 RSN 702.0
 
 701.0
-Art. 133 à 14181)
+Art. 133 à 14182)
 Abrogation
 
-Art. 142 La loi cantonale sur l'aménagement du territoire, du 24 juin 198682),
+Art. 142 La loi cantonale sur l'aménagement du territoire, du 24 juin 198683),
 est abrogée.
 
 Référendum
@@ -2276,19 +2283,19 @@ par le Département fédéral de justice et police le 20 janvier 1992.
 Loi promulguée par le Conseil d'Etat, le 1er avril 1992 avec entrée en vigueur
 immédiate.
 
-Disposition transitoire à la modification du 30 août 200583)
+Disposition transitoire à la modification du 30 août 200584)
 Les procédures d'adoption de plans d'affectation déjà engagées au moment de
 l'entrée en vigueur de la présente loi sont soumises au nouveau droit.
 
-81)
+82)
 
 er
 
 Abrogés par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RLN XII 51
-83)
+84)
 FO 2005 N° 70
-82)
+83)
 
 27
 
