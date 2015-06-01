@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/768"
 title: "Ordonnance du DFI du 25 novembre 2013 sur l'étendue et l'accréditation des filières de formation postgrade des professions de la psychologie (AccredO-LPsy)"
 short: "AccredO-LPsy"
 lang: "fr"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150601-fr-pdf-a.pdf"
+version: "2015-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150602/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150602-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI
 sur l’étendue et l’accréditation des filières de formation
 postgrade des professions de la psychologie
 (AccredO-LPsy)
-du 25 novembre 2013 (Etat le 1er juin 2015)
+du 25 novembre 2013 (Etat le 2 juin 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 2 et 5, al. 1 et 2, de l’ordonnance du 15 mars 2013 sur les professions
@@ -1261,13 +1261,15 @@ Les standards de qualité servent à vérifier si le contenu, la structure et le
 inhérents à la filière de formation postgrade permettent d’atteindre ce but.
 
 16
+
 17
 18
 
 20
 
 Introduite par le ch. II de l’O du DFI du 22 avr. 2015, en vigueur depuis le 1er juin 2015
-(RO 2015 1267).
+(RO 2015 1267). Erratum du 2 juin 2015, ne concerne que le texte italien
+(RO 2015 1621).
 Une unité correspond à 45 minutes au minimum.
 Tableau anonyme des cas traités, avec visa du ou des superviseurs, comprenant les
 données suivantes: l’âge, le sexe, le diagnostic/l’étiologie, le traitement.

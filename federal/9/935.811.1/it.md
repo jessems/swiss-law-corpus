@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/768"
 title: "Ordinanza del DFI del 25 novembre 2013 sull'entità e l'accreditamento dei cicli di perfezionamento delle professioni psicologiche (OEAc-LPPsi)"
 short: "OEAc-LPPsi"
 lang: "it"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150601-it-pdf-a.pdf"
+version: "2015-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150602/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150602-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI
 sull’entità e l’accreditamento dei cicli di perfezionamento
 delle professioni psicologiche
 (OEAc-LPPsi)
-del 25 novembre 2013 (Stato 1° giugno 2015)
+del 25 novembre 2013 (Stato 2 giugno 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 2 e 5 capoversi 1 e 2 dell’ordinanza del 15 marzo 20131
@@ -1138,7 +1138,8 @@ Allegato 416
 Entità del perfezionamento e standard di qualità per
 l’accreditamento nel settore specialistico della neuropsicologia
 A. Entità del perfezionamento nella neuropsicologia
-Il perfezionamento in neuropsicologia deve comprendere i seguenti moduli:
+Di regola, il perfezionamento in neuropsicologia dura almeno quattro anni. Esso
+deve comprendere i seguenti moduli:
 a.
 
 Perfezionamento teorico:
@@ -1166,8 +1167,8 @@ fine.
 17
 18
 
-Introdotto dal n. II dell’O del DFI del 22 apr. 2015, in vigore dal 1° giu. 2015
-(RU 2015 1267).
+Introdotto dal n. II dell’O del DFI del 22 apr. 2015 (RU 2015 1267). Aggiornato dalla
+correzione del 2 giu. 2015, in vigore dal 2 giu. 2015 (RU 2015 1621).
 Un’unità corrisponde ad almeno 45 minuti.
 Tabella con i casi trattati vistata dal/i supervisore/i (elenco anonimizzato con età, sesso,
 diagnosi/eziologia, trattamento).
