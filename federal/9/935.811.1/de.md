@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/768"
 title: "Verordnung des EDI vom 25. November 2013 über Umfang und Akkreditierung der Weiterbildungsgänge der Psychologieberufe (AkkredV-PsyG)"
 short: "AkkredV-PsyG"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150601-de-pdf-a.pdf"
+version: "2015-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/768/20150602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-768-20150602-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Weiterbildungsgänge der Psychologieberufe
 935.811.1
 
 (AkkredV-PsyG)
-vom 25. November 2013 (Stand am 1. Juni 2015)
+vom 25. November 2013 (Stand am 2. Juni 2015)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 2 und 5 Absätze 1 und 2 der Psychologieberufeverordnung
@@ -668,6 +668,15 @@ des Fachgebiets der Kinder- und Jugendpsychologie anwendbar ist.
 Die Inhalte der Weiterbildung entsprechen dem aktuellen wissenschaftlichen
 Erkenntnisstand im Fachgebiet.
 
+3.2
+
+Weiterbildungsteile
+
+3.2.1
+
+Die Weiterbildung umfasst die folgenden Weiterbildungsteile: Wissen und
+Können (theoretisches und praktisches Fachwissen) und praktische Ausbildung.
+
 13
 
 10
@@ -678,15 +687,6 @@ Umfang und Akkreditierung der Weiterbildungsgänge
 der Psychologieberufe. V des EDI
 
 935.811.1
-
-3.2
-
-Weiterbildungsteile
-
-3.2.1
-
-Die Weiterbildung umfasst die folgenden Weiterbildungsteile: Wissen und
-Können (theoretisches und praktisches Fachwissen) und praktische Ausbildung.
 
 3.2.2
 
@@ -724,18 +724,20 @@ Jugendlichen (z. B. Familie, Schule, Medien, Freizeit/Spiel, Heterogenität, Mul
 j. Auseinandersetzung mit historischen, juristischen, politischen und sozialen Aspekten im Zusammenhang mit Kindern und Jugendlichen,
 Familie, Schule, psychosozialer Versorgung usw.
 
-11
-
-935.811.1
 3.4
-
-Dienstleistungsgewerbe
 
 Eigene kinder- und jugendpsychologische Tätigkeit
 Die verantwortliche Organisation achtet darauf, dass jede und jeder Weiterzubildende während der Weiterbildung genügend praktische psychologische
 Erfahrung mit Kindern und Jugendlichen mit verschiedenen Problemstellungen sammelt. Die praktische Tätigkeit beinhaltet psychologische
-Arbeit in den Bereichen Exploration, Urteilsbildung, Interventionen, Beratung und Behandlung. Die verantwortliche Organisation formuliert entsprechende Vorschriften und sorgt für ihre Einhaltung.
+Arbeit in den Bereichen Exploration, Urteilsbildung, Interventionen, Bera-
 
+11
+
+935.811.1
+
+Dienstleistungsgewerbe
+
+tung und Behandlung. Die verantwortliche Organisation formuliert entsprechende Vorschriften und sorgt für ihre Einhaltung.
 3.5
 
 Praxisbegleitung und -evaluation
@@ -793,14 +795,7 @@ Auswahl
 Die Anforderungen an die Weiterbildnerinnen und Weiterbildner sowie die
 Prozesse für deren Auswahl sind definiert.
 
-12
-
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
-
 5.2
-
-935.811.1
 
 Qualifikationen der Dozentinnen und Dozenten
 Die Dozentinnen und Dozenten sind fachlich qualifiziert und didaktisch
@@ -809,12 +804,19 @@ eine postgraduale Weiterbildung im Fachgebiet der Weiterbildungstätigkeit.
 
 5.3
 
+12
+
 Qualifikationen der Supervisorinnen und Supervisoren
+
+Umfang und Akkreditierung der Weiterbildungsgänge
+der Psychologieberufe. V des EDI
+
+935.811.1
+
 Die Supervisorinnen und Supervisoren verfügen in der Regel über eine
 qualifizierte Weiterbildung und eine mindestens fünfjährige Berufserfahrung
 im Fachgebiet Kinder- und Jugendpsychologie. Sie verfügen in der Regel
 über eine Spezialisierung in Supervision.
-
 5.4
 
 Fortbildung
@@ -896,6 +898,13 @@ Zielsetzung des Weiterbildungsgangs in Gesundheitspsychologie ist die Qualifizie
 kompetenten Gesundheitspsychologinnen und -psychologen sowie ihre Befähigung
 zur eigenverantwortlichen Berufsausübung.
 Anhand der Qualitätsstandards wird überprüft, ob der Weiterbildungsgang inhaltlich, strukturell und prozedural geeignet ist, diese Zielsetzung zu erreichen.
+1
+
+Prüfbereich: Leitbild und Ziele
+
+1.1
+
+Leitbild
 
 14
 15
@@ -910,14 +919,6 @@ Umfang und Akkreditierung der Weiterbildungsgänge
 der Psychologieberufe. V des EDI
 
 935.811.1
-
-1
-
-Prüfbereich: Leitbild und Ziele
-
-1.1
-
-Leitbild
 
 1.1.1
 
@@ -991,12 +992,6 @@ der gesamten Weiterbildung mit ihren einzelnen Teilen erlaubt.
 Die technische Infrastruktur an den Weiterbildungsorten ist zeitgemäss. Sie
 erlaubt den Einsatz geeigneter Lehr- und Lernformen.
 
-15
-
-935.811.1
-
-Dienstleistungsgewerbe
-
 3
 
 Prüfbereich: Inhalte der Weiterbildung
@@ -1011,9 +1006,15 @@ Die Weiterbildung vermittelt umfassendes, wissenschaftlich fundiertes und
 empirisch gesichertes Wissen und Können auf dem Gebiet der Gesundheitspsychologie, welches für Gesundheitsförderung und Krankheitsprävention,
 die Analyse und das Verständnis von Gesundheits- und Krankheitsverhalten,
 für die Beratung und Begleitung Kranker und ihrer Angehörigen sowie für
+
+15
+
+935.811.1
+
+Dienstleistungsgewerbe
+
 die Analyse und die Verbesserung der gesundheitspsychologischen Praxis
 und des Gesundheitssystems grundlegend ist.
-
 3.1.2
 
 Die Inhalte der Weiterbildung entsprechen dem aktuellen wissenschaftlichen
@@ -1058,23 +1059,19 @@ und Grenzen der vermittelten Modelle und Methoden;
 c. Auseinandersetzung mit ethischen Fragen, dem Berufskodex und den
 Berufspflichten;
 d. Vermittlung grundlegender Kenntnisse des Gesundheitsversorgungssystems;
+e. Vermittlung der Grundlagen und Abgrenzungen von Nachbardisziplinen (z. B. klinische Psychologie, Verhaltensmedizin, Gesundheitsökonomie, Neurowissenschaften, Gesundheitsanthropologie etc.);
+f. Vermittlung grundlegender Kenntnisse der Epidemiologie, Krankheitsund Todesursachen, der Verhaltensepidemiologie und der Biostatistik;
+g. Vermittlung von Grundkenntnissen über das schweizerische Rechts-,
+Sozial- und Versicherungswesen und seine Institutionen.
 
 16
 
 Umfang und Akkreditierung der Weiterbildungsgänge
 der Psychologieberufe. V des EDI
 
-e.
-f.
-g.
 3.4
 
 935.811.1
-
-Vermittlung der Grundlagen und Abgrenzungen von Nachbardisziplinen (z. B. klinische Psychologie, Verhaltensmedizin, Gesundheitsökonomie, Neurowissenschaften, Gesundheitsanthropologie etc.);
-Vermittlung grundlegender Kenntnisse der Epidemiologie, Krankheitsund Todesursachen, der Verhaltensepidemiologie und der Biostatistik;
-Vermittlung von Grundkenntnissen über das schweizerische Rechts-,
-Sozial- und Versicherungswesen und seine Institutionen.
 
 Praktische Ausbildung
 Die verantwortliche Organisation achtet darauf, dass jede/r Weiterzubildende während der Weiterbildung genügend gesundheitspsychologische Praxiserfahrung in mindestens einem Schwerpunkt der Gesundheitspsychologie
@@ -1116,12 +1113,6 @@ Bescheinigung von Weiterbildungsleistungen
 Erbrachte Weiterbildungsleistungen und absolvierte Weiterbildungsteile
 werden auf Verlangen der Weiterzubildenden bescheinigt.
 
-17
-
-935.811.1
-
-Dienstleistungsgewerbe
-
 4.3
 
 Beratung und Unterstützung
@@ -1135,6 +1126,9 @@ Die Beratung und Begleitung der Weiterzubildenden in allen die Weiterbildung bet
 Die Weiterzubildenden werden bei der Suche nach geeigneten Arbeitsstellen
 für die praktische Tätigkeit als Gesundheitspsychologinnen oder -psychologen unterstützt.
 
+17
+
+935.811.1
 5
 
 Prüfbereich: Weiterbildnerinnen und Weiterbildner
@@ -1142,9 +1136,11 @@ Prüfbereich: Weiterbildnerinnen und Weiterbildner
 5.1
 
 Auswahl
+
+Dienstleistungsgewerbe
+
 Die Anforderungen an die Weiterbildnerinnen und Weiterbildner sowie die
 Prozesse für deren Auswahl sind definiert.
-
 5.2
 
 Qualifikationen der Dozentinnen und Dozenten
@@ -1190,13 +1186,6 @@ Entwicklung der Qualität des Weiterbildungsgangs.
 Die Weiterzubildenden und die Weiterbildnerinnen und Weiterbildner
 werden systematisch in die Gestaltung und Weiterentwicklung des Weiterbildungsgangs einbezogen.
 
-18
-
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
-
-935.811.1
-
 6.2
 
 Evaluation
@@ -1210,11 +1199,12 @@ Evaluation werden für die systematische Weiterentwicklung des Weiterbildungsgan
 
 Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehemaliger Absolventinnen und Absolventen sowie der Weiterbildnerinnen und Weiterbildner.
 
-19
+18
 
 935.811.1
 
-Dienstleistungsgewerbe
+Umfang und Akkreditierung der Weiterbildungsgänge
+der Psychologieberufe. V des EDI
 
 Anhang 416
 (Art. 2 Abs. 1 Bst. d)
@@ -1250,21 +1240,22 @@ in eigener fachlicher Verantwortung.
 Anhand der Qualitätsstandards wird überprüft, ob der Weiterbildungsgang inhaltlich, strukturell und prozedural geeignet ist, diese Zielsetzung zu erreichen.
 
 16
+
 17
 18
 
-20
-
 Eingefügt durch Ziff. II der V des EDI vom 22. April 2015, in Kraft seit 1. Juni 2015
-(AS 2015 1267).
+(AS 2015 1267). Die Berichtigung vom 2. Juni 2015 betrifft nur den italienischen Text
+(AS 2015 1621).
 Eine Einheit entspricht mind. 45 Minuten
 Tabellarischer, vom/von den SupervisorInnen visierter Nachweis der behandelten Fälle
 (anonymisierte Listung von Alter und Geschlecht, Diagnose/Ätiologie, Behandlung)
 
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
+19
 
 935.811.1
+
+Dienstleistungsgewerbe
 
 1
 
@@ -1346,12 +1337,6 @@ Teilen erlaubt.
 Die technische Infrastruktur an den Weiterbildungsorten ist zeitgemäss. Sie
 erlaubt den Einsatz verschiedener Lehr- und Lernformen.
 
-21
-
-935.811.1
-
-Dienstleistungsgewerbe
-
 3
 
 Prüfbereich: Inhalte der Weiterbildung
@@ -1363,9 +1348,17 @@ Grundsätze
 3.1.1
 
 Die Weiterbildung vermittelt umfassendes, wissenschaftlich fundiertes und
-empirisch gesichertes Wissen über die Zusammenhänge zwischen Hirnfunktionen und menschlichem Erleben und Verhalten sowie umfassende Kompetenzen in der neuropsychologischen Diagnostik, Therapie und Rehabilitation
-von Menschen mit verschiedenen Hirnfunktionsstörungen.
+empirisch gesichertes Wissen über die Zusammenhänge zwischen Hirnfunktionen und menschlichem Erleben und Verhalten sowie umfassende Kompe-
 
+20
+
+Umfang und Akkreditierung der Weiterbildungsgänge
+der Psychologieberufe. V des EDI
+
+935.811.1
+
+tenzen in der neuropsychologischen Diagnostik, Therapie und Rehabilitation
+von Menschen mit verschiedenen Hirnfunktionsstörungen.
 3.1.2
 
 Die Inhalte der Weiterbildung entsprechen dem aktuellen wissenschaftlichen
@@ -1416,30 +1409,38 @@ c. klinisch-neuropsychologische Therapie und Rehabilitation:
 neuropsychologischen Behandlung,
 – Evaluation von Behandlungsverlauf und -ergebnissen.
 
-22
-
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
-
-935.811.1
-
 3.3.2
 
 Feste Bestandteile der Weiterbildung sind weiter:
 a. grundlegende Kenntnisse der wesentlichen Nachbardisziplinen;
 b. Erkenntnisse der neuropsychologischen Forschung und deren Implikationen für die Praxis;
-c. kritische Auseinandersetzung mit den Möglichkeiten und Grenzen der
+
+21
+
+935.811.1
+
+Dienstleistungsgewerbe
+
+c.
+
+kritische Auseinandersetzung mit den Möglichkeiten und Grenzen der
 neuropsychologischen Diagnostik, Therapie und Rehabilitation;
-d. Kenntnis von und Auseinandersetzung mit unterschiedlichen demografischen, sozioökonomischen und kulturellen Kontexten der Patientinnen
+Kenntnis von und Auseinandersetzung mit unterschiedlichen demografischen, sozioökonomischen und kulturellen Kontexten der Patientinnen
 und Patienten und ihren Implikationen für die neuropsychologische
 Diagnostik, Therapie und Rehabilitation;
-e. Auseinandersetzung mit dem Berufskodex und den Berufspflichten;
-f. kritische Auseinandersetzung mit ethischen und gesellschaftspolitischen Fragen im Zusammenhang mit der Neuropsychologie und den
+Auseinandersetzung mit dem Berufskodex und den Berufspflichten;
+kritische Auseinandersetzung mit ethischen und gesellschaftspolitischen Fragen im Zusammenhang mit der Neuropsychologie und den
 Neurowissenschaften;
-g. Grundkenntnisse des Rechts-, Sozial-, Gesundheits- und Versicherungswesens und ihrer Institutionen;
-h. Auseinandersetzung mit den institutionellen Rahmenbedingungen und
+Grundkenntnisse des Rechts-, Sozial-, Gesundheits- und Versicherungswesens und ihrer Institutionen;
+Auseinandersetzung mit den institutionellen Rahmenbedingungen und
 Förderung der interdisziplinären Zusammenarbeit.
 
+d.
+
+e.
+f.
+g.
+h.
 3.4
 
 Klinisch-neuropsychologische Praxis
@@ -1473,12 +1474,6 @@ Stand und Entwicklung der Wissens-, Handlungs- und Sozialkompetenzen
 der Weiterzubildenden werden mit festgelegten, transparenten Verfahren
 erfasst und beurteilt. Die Weiterzubildenden erhalten regelmässig Rückmeldung über die Erreichung der Lernziele.
 
-23
-
-935.811.1
-
-Dienstleistungsgewerbe
-
 4.1.2
 
 Im Rahmen einer Schlussprüfung wird überprüft, ob die Weiterzubildenden
@@ -1492,8 +1487,14 @@ Erbrachte Weiterbildungsleistungen und absolvierte Weiterbildungsteile
 werden auf Verlangen der Weiterzubildenden bescheinigt.
 
 4.3
+22
 
 Beratung und Unterstützung
+
+Umfang und Akkreditierung der Weiterbildungsgänge
+der Psychologieberufe. V des EDI
+
+935.811.1
 
 4.3.1
 
@@ -1541,13 +1542,6 @@ Die Weiterbildnerinnen und Weiterbildner werden periodisch evaluiert und
 über die Evaluationsergebnisse in Kenntnis gesetzt. Die verantwortliche
 Organisation sorgt für die Umsetzung der aufgrund der Evaluationsergebnisse notwendigen Massnahmen.
 
-24
-
-Umfang und Akkreditierung der Weiterbildungsgänge
-der Psychologieberufe. V des EDI
-
-935.811.1
-
 6
 
 Prüfbereich: Qualitätssicherung und Evaluation
@@ -1575,14 +1569,13 @@ Evaluation
 Der Weiterbildungsgang wird periodisch evaluiert. Die Ergebnisse der
 Evaluation werden für die systematische Weiterentwicklung des Weiterbildungsgangs verwendet.
 
-6.2.2
-
-Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehemaliger Absolventinnen und Absolventen sowie der Weiterbildnerinnen und Weiterbildner
-
-25
+23
 
 935.811.1
+6.2.2
 
-26
+24
 
 Dienstleistungsgewerbe
+
+Die Evaluation beinhaltet die systematische Befragung der Weiterzubildenden, ehemaliger Absolventinnen und Absolventen sowie der Weiterbildnerinnen und Weiterbildner
