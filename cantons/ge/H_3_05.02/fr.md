@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 3 05.02"
 title: "Règlement concernant l’exécution de la loi fédérale sur l’aviation"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/171048/fr"
+version: "2015-06-03"
+source: "https://www.lexfind.ch/tolv/171050/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31002"
 format: "pdf"
 ---
@@ -20,11 +20,10 @@ du 9 novembre 1951
 (Entrée en vigueur : 14 novembre 1951)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi fédérale sur l’aviation, du 21 décembre 1948 (LA) (7);(1)
-vu l’ordonnance fédérale sur l’aviation, du 14 novembre 1973 (OSAv) (7);(1)
+vu la loi fédérale sur l’aviation, du 21 décembre 1948 (LA) (7);
+vu l’ordonnance fédérale sur l’aviation, du 14 novembre 1973 (OSAv) (7);
 vu l’ordonnance fédérale concernant les règles de l’air applicables aux aéronefs, du 4 mai 1981 (ORA); (3)
-vu l’ordonnance fédérale sur les restrictions applicables à certains appareils volants et projectiles, du 14 mars 1988 (ORV); (5)
-vu l’ordonnance fédérale sur les planeurs de pente et certains autres aéronefs, du 14 mars 1988 (OPP), (5)
+vu l'ordonnance du DETEC sur les aéronefs de catégories spéciales, du 24 novembre 1994 (OACS), (9)
 arrête :
 
 Chapitre I Pouvoirs de surveillance particuliers et procédures administratives
@@ -48,9 +47,9 @@ b) les jets d’objets en provenance d’un aéronef;
 c) les vols d’acrobatie; étant rappelé que la hauteur minimum de vol au cours des vols de virtuosité doit être de 500 m au-dessus du sol avec des avions à moteur et de 300 m
 avec des planeurs et que ces vols sont interdits au-dessus des agglomérations, des grands rassemblements de personnes et dans les zones désignés comme voies aériennes
 (art. 11, ORA);(3)
-d) les ascensions de cerfs-volants, parachutes ascensionnels et ballons captifs (art. 2, ORV); (5)
-e) les ascensions de ballons libres (art. 3, ORV); (5)
-f) les modèles réduits d’aéronefs (art. 4, ORV); (5)
+d) les ascensions de cerfs-volants, parachutes ascensionnels et ballons captifs (art. 11, OACS); (9)
+e) les ascensions de ballons libres (art. 16, OACS); (9)
+f) les aéronefs sans occupant d'un poids allant jusqu'à 30 kg (art. 17, OACS). (9)
 2 En tout état de cause, la police et la direction de l’aéroport établissent, dans les cas ci-dessus énumérés, un rapport complet et circonstancié sur leurs constatations et l’adressent, dès
 que possible, à l’Office fédéral de l’aviation civile.(3)
 3 Les prescriptions de police générale et des douanes sont réservées en ce qui concerne l’alinéa 1, lettre b, du présent article.
@@ -82,6 +81,17 @@ canton.(3)
 2 L’enquête administrative est menée par l’Office fédéral de l’aviation civile en liaison avec la police cantonale et la direction de l’aéroport. (3)
 3 Sont réservées les attributions de la police judiciaire.
 
+Chapitre III(9) Aéronefs sans occupant d'un poids allant jusqu'à 30 kg
+Art. 10(9)
+1 L'utilisation d'aéronefs sans occupant d'un poids allant jusqu'à 30 kg (art. 2a, OSAv) est interdite à une distance de moins de 300 mètres des bâtiments publics, et notamment des
+établissements pénitentiaires et autres lieux de détention, du palais de justice et autres bâtiments utilisés par le pouvoir judiciaire, des bâtiments et postes de police et des organisations
+internationales. Des dérogations exceptionnelles peuvent être accordées par la police pour autant que la sécurité des personnes et des biens le permette.
+2 Le département de la sécurité et de l'économie peut en outre décréter, sous forme d'arrêté publié dans la Feuille d'avis officielle, d'autres zones d'interdiction temporaire, notamment :
+a) en cas de conférences internationales ou de grands rassemblements de personnes;
+b) à proximité de certaines missions diplomatiques, sur recommandation de l'autorité fédérale.
+Art. 11(9)
+Celui qui contrevient aux interdictions prévues à l'article 10 sera puni de l'amende.
+
 RSG
 
 Intitulé
@@ -111,12 +121,14 @@ Entrée en vigueur
 22.12.1993
 03.09.2012
 25.06.2014
+27.05.2015
 
 18.06.1988
 08.09.1988
 01.01.1994
 03.09.2012
 02.07.2014
+03.06.2015
 
 Modifications :
 1. n. : 2°-3°cons.; n.t. : 1°cons., 3/1c-f, 4-6, 8
@@ -128,3 +140,6 @@ Modifications :
 6. n.t. : dénomination du département (5/2, 6, 8/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1°cons., 2°cons., 5/1, 5/2, 6, 7, 8/1, 8/2)
 8. n.t. : 5/2, 6, 8
+9. n. : chap. III, 10, 11;
+n.t. : 4°cons., 3/1d, 3/1e, 3/1f;
+a. : 5°cons.
