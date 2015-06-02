@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.44"
 title: "Règlement de l’école d’ingénieurs de Genève"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/170434/fr"
+version: "2015-06-03"
+source: "https://www.lexfind.ch/tolv/170435/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30943"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu l’ordonnance fédérale relative à la création et la gestion des Hautes �
 vu l’ordonnance concernant l’organisation, les conditions d’admission, la promotion et l’examen final de l’école professionnelle supérieure, du 8 février 1983;
 vu la loi sur l’instruction publique, du 6 novembre 1940, en particulier ses articles 45 et 161;
 vu la loi sur la formation professionnelle, du 15 juin 2007 (ci-après : loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (3)
-vu le règlement de l’enseignement secondaire, du 18 mai 1975;
+vu le règlement de l’enseignement secondaire, du 14 octobre 1998 (ci-après : règlement de l’enseignement secondaire); (5)
 vu le règlement relatif à la maturité professionnelle, du 11 janvier 1995,
 arrête :
 
@@ -94,8 +94,8 @@ e) les groupes d’études mandatés par la direction.
 Art. 21 Ecole d’enseignement technique – Coordination externe
 1 Pour l’école d’enseignement technique, la coordination externe est assurée par la direction en liaison avec les milieux professionnels en général par une commission consultative
 instaurée conformément à l’article 139 de la loi sur la formation professionnelle.
-2 Le conseil central interprofessionnel, institué conformément à l’article 137 de la loi sur la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, donne des avis à
 
+2 Le conseil central interprofessionnel, institué conformément à l’article 137 de la loi sur la formation professionnelle et le travail des jeunes gens, du 21 juin 1985, donne des avis à
 l’intention du conseiller ou de la conseillère d’Etat chargé du département sur les questions générales relatives à la maturité technique. Il est en particulier consulté sur le plan d’études
 ainsi que sur les conditions générales de stage en entreprise.
 
@@ -115,12 +115,9 @@ Art. 23 Assurances accidents et maladie
 déroulent et pour en revenir. La prime annuelle est à la charge de l’élève.
 2 L’office des assurances de l’Etat est seul habilité à dispenser du paiement de la prime l’élève au bénéfice d’une assurance-accidents privée.
 3 Les élèves doivent être assurés contre les risques de maladie couvrant les frais médicaux et pharmaceutiques, auprès d’une caisse-maladie agréée par l’Etat de Genève.
-Art. 24 Gratuité des études – Taxes
-1 Les étudiants et élèves qui remplissent les conditions de l’article 10 de la loi sur l’encouragement aux études bénéficient de la gratuité de la formation.
-2 Les autres étudiants et élèves paient une taxe semestrielle de 500 F.
-3 Les étudiants et élèves dont les parents ou le répondant ne sont pas domiciliés dans le canton doivent s’acquitter en un seul versement de leurs taxes pour toute l’année. Celles-ci
-sont payables au début de l’année scolaire.
-4 Des exonérations de taxes sont accordées conformément aux articles 9 à 12 de la loi sur l’encouragement aux études et de son règlement d’application.
+Art. 24(5) Taxes
+1 Les étudiants et élèves paient une taxe semestrielle de 500 F.
+2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire.
 Art. 25 Dépôt de garantie
 1 A son entrée à l’école, l’élève doit effectuer un dépôt de garantie fixé par le règlement interne de l’école.
 2 Au début de chaque année, l’élève doit compléter la caution déposée si des prélèvements ont été faits pour la réparation de dégâts commis aux bâtiments, au mobilier ou au matériel
@@ -178,14 +175,17 @@ Entrée en vigueur
 02.11.2005
 17.03.2008
 30.06.2010
+27.05.2015
 
 25.05.2000
 15.10.2005
 01.04.2008
 30.08.2010
+03.06.2015
 
 Modifications :
 1. n.t. : 28; a. : 29
 2. a. : chap. II, 3-8, 12/2, 16-19, 27/3, 28
 3. n.t. : 2°cons., 6°cons.
 4. n.t. : 30; a. :31
+5. n.t. : 7°cons., 24
