@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.03"
 title: "Règlement d’application de certaines dispositions de la loi sur l’instruction publique"
 lang: "fr"
-version: "2015-01-21"
-source: "https://www.lexfind.ch/tolv/171215/fr"
+version: "2015-06-03"
+source: "https://www.lexfind.ch/tolv/171216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31018"
 format: "pdf"
 ---
@@ -184,8 +184,8 @@ de la loi sur l'instruction publique, du 6 novembre 1940, et de l'article 11 de 
 
 2 La direction générale de la HES-GE est compétente pour prononcer les amendes conformément à l'article 39A de la loi cantonale sur les Hautes écoles spécialisées, du 19 mars
 1998.
-3 La direction générale de l'office pour l'orientation, la formation professionnelle et continue est compétente pour prononcer les amendes conformément à l'article 50 de la loi sur
-l'encouragement aux études, du 4 octobre 1989.
+3 La direction générale de l'office pour l'orientation, la formation professionnelle et continue est compétente pour prononcer les amendes conformément à l'article 29 de la loi sur les
+bourses et prêts d'études, du 17 décembre 2009.(5)
 
 Chapitre V(1) Dispositions finales et transitoires
 Art. 22(1) Clause abrogatoire
@@ -211,14 +211,17 @@ R d’application de certaines dispositions de la loi sur l’instruction publiq
 15.05.2014
 25.06.2014
 14.01.2015
+27.05.2015
 
 29.12.2011
 15.05.2014
 25.08.2014
 21.01.2015
+03.06.2015
 
 Modifications :
 1. n. : (d. : chap. III-IV >> chap. IV-V) chap. III, section 1 du chap. III, ( d. : 15-18 >> 20-23) 15, 16, section 2 du chap. III, 17, 18, section 3 du chap. III, 19
 2. n.t. : rectification selon 7C/1, B 2 05 (18/1c)
 3. n.t. : 8/1c phr. 1, 20/1, 21/1
 4. n.t. : 12/1 2°
+5. n.t. : 21/3
