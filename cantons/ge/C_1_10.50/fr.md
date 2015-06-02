@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2011-11-10"
-source: "https://www.lexfind.ch/tolv/171462/fr"
+version: "2015-06-03"
+source: "https://www.lexfind.ch/tolv/171463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
@@ -353,7 +353,7 @@ b) établir un classement des candidates et candidats qui présentent les qualif
 3 La commission décide l’admission des candidates et candidats dans l’ordre du classement établi jusqu’à concurrence du contingent fixé. (13)
 Art. 32A(12) Participation aux frais
 Une participation aux frais d’élaboration des dossiers est demandée aux candidates et candidats conformément à la convention intercantonale concernant la formation aux professions
-de la santé (professions médicales exceptées) et son financement, du 4 mars 1996.
+de la santé (professions médicales exceptées) et son financement du 4 mars 1996.
 Art. 33 Refus d’admission
 1 Le candidat refusé peut consulter ses travaux écrits dans le mois qui suit la décision de non-admission. Il peut se renseigner auprès de la direction sur ses résultats ainsi que sur sa
 position dans le classement final.(7)
@@ -438,10 +438,9 @@ Chapitre VI Dispositions diverses
 Art. 48(7) Mesures en cours d’année
 Lorsque les absences d’un étudiant dépassent 20 jours ouvrables par an et que ces absences sont de nature à compromettre sa promotion en fin d’année ou l’obtention du diplôme, la
 direction de l’école lui impose le complément de formation adéquat.
-Art. 49(7) Taxe semestrielle
-1 Les étudiantes et étudiants qui ne bénéficient pas de la gratuité des études aux termes des articles 10 et 11 de la loi sur l’encouragement aux études, du 4 octobre 1989, paient une
-taxe scolaire semestrielle de 500 F.(16)
-2 Le Conseil d’Etat peut, par règlement, adapter périodiquement au coût de la vie le montant de la taxe semestrielle.
+Art. 49(23) Taxes
+1 Les étudiantes et étudiants paient une taxe semestrielle de 500 F.
+2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire, du 14 octobre 1998.
 Art. 50 Règlement d’études
 1 Chaque école possède un règlement d’études soumis au préavis de la commission consultative et à celui du conseil de direction. Il doit être approuvé, en outre, par la conseillère ou
 le conseiller d’Etat chargé du département. (13)
@@ -449,14 +448,16 @@ le conseiller d’Etat chargé du département. (13)
 3 Le règlement d’études doit être remis aux étudiants au début de leur formation au plus tard. (7)
 
 Titre III(16) Ecoles professionnelles
+
 Chapitre I(16) Admissions
 Art. 51(16) Conditions de domicile
 1 Peuvent être admis dans les formations professionnelles initiales du niveau secondaire II :
 a) les élèves mineurs dont les parents ou le répondant sont domiciliés dans le canton;
 b) les élèves genevois, quel que soit leur domicile ou celui de leurs parents ou de leur répondant;
 c) les élèves majeurs domiciliés dans le canton et dont les parents ou le répondant, domiciliés dans le canton, pourvoient à leur entretien selon la loi;
-d) les élèves majeurs domiciliés dans le canton sans leurs parents ou leur répondant, lorsqu’ils sont économiquement indépendants au sens de la loi sur l’encouragement aux
-études, du 4 octobre 1989 (art. 19), et qu’ils ont déposé leur acte d’origine ou qu’ils sont au bénéfice d’un permis d’établissement.
+d) les élèves majeurs domiciliés dans le canton sans leurs parents ou leur répondant et qui sont économiquement indépendants. Sont considérés comme économiquement
+indépendants les élèves qui, grâce à une activité rémunérée exercée au moins à mi-temps sans interruption, ont subvenu seuls à leur entretien pendant au moins 2 ans avant le
+dépôt de la demande d’admission dans l'enseignement secondaire II et qui ne sont pas reconnus comme charge dans la déclaration fiscale d’un tiers.(23)
 Réserves
 
 2 Demeurent réservées les dispositions concernant :
@@ -608,10 +609,12 @@ R du centre de formation professionnelle santé-social
 11.11.2008
 30.06.2010
 02.11.2011
+27.05.2015
 
 11.11.2008
 30.08.2010
 10.11.2011
+03.06.2015
 
 Modifications :
 1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
@@ -647,3 +650,4 @@ a. : 7/2, 17 (sous-notes), 17/3, 17/4, 17/5
 20. n.t. : rectification selon 7C/1, B 2 05 (1/3, 11/1)
 21. n.t. : 22, 23; a. : 24
 22. a. : 62/3
+23. n.t. : 49, 51/1d
