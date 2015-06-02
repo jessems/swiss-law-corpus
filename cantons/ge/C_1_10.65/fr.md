@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.65"
 title: "Règlement du centre de Lullier"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/176036/fr"
+version: "2015-06-03"
+source: "https://www.lexfind.ch/tolv/176037/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31472"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu l’ordonnance fédérale sur la formation professionnelle agricole, du 13 d�
 vu la loi sur l’enseignement professionnel supérieur, du 19 mars 1998;
 vu la loi la formation professionnelle, du 15 juin 2007 (ci-après : la loi sur la formation professionnelle) et son règlement d'application, du 17 mars 2008; (5)
 vu les articles 76 et 77 de la loi sur l’instruction publique, du 6 novembre 1940;
-vu le règlement de l’enseignement secondaire, du 14 octobre 1998;
+vu le règlement de l’enseignement secondaire, du 14 octobre 1998 (ci-après : règlement de l’enseignement secondaire), (8)
 arrête :
 
 Titre I Le centre de Lullier
@@ -131,12 +131,9 @@ de l’année scolaire.
 3 Aucune réduction ou dégrèvement de cette prime ne peut être accordé.
 Art. 19 Maladie
 En cas de maladie ou d’intervention chirurgicale s’imposant immédiatement, le directeur prend les mesures de prophylaxie et d’admission à l’hôpital, selon préavis du médecin traitant.
-Art. 20 Gratuité des études, taxes
-1 Les élèves qui remplissent les conditions de l’article 10 de la loi sur l’encouragement aux études bénéficient de la gratuité de la formation.
-2 Les autres élèves domiciliés dans le canton paient une taxe semestrielle de 500 F.
-3 Les élèves dont les parents ou le répondant ne sont pas domiciliés dans le canton, doivent s’acquitter en un seul versement de leur taxe pour toute l’année. Celle-ci est payable au
-début de l’année scolaire.
-4 Des exonérations de taxes sont accordées conformément aux articles 9 à 12 de la loi sur l’encouragement aux études et de son règlement d’application.
+Art. 20(8) Taxes
+1 Les élèves paient une taxe semestrielle de 500 F.
+2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire.
 Art. 21 Dépôt de garantie
 1 A son entrée à l’école, l’élève doit effectuer un dépôt de garantie fixé par le règlement interne de l’école.
 2 Au début de chaque année, l’élève doit compléter la caution déposée si des prélèvements ont été faits pour la réparation de dégâts commis aux bâtiments, au mobilier ou au matériel
@@ -171,9 +168,9 @@ note de stage, excepté pour les élèves préparant la maturité professionnell
 seront sanctionnées par une note de garde.
 
 Chapitre II Diplôme d’horticulteur complet
-
 Art. 27 Titre délivré
 1 L’école délivre à l’élève qui a subi avec succès les examens, un diplôme de l’école d’horticulture de Lullier.
+
 2 L’élève diplômé porte le titre « horticulteur complet qualifié » reconnu par les autorités fédérales comme équivalant à un certificat fédéral de capacité.
 3 Les autorités compétentes délivrent un certificat de maturité professionnelle technico-agricole à l’élève qui a subi avec succès les examens réglementaires.
 Art. 28 Organisation
@@ -249,10 +246,10 @@ portant la mention « avec approbation » et ceux dont la moyenne n’est pas in
 Art. 39 Classement final
 Le classement des candidats au diplôme est déterminé par le total général des moyennes annuelles des 4 années et des examens, divisé par 5; il est arrondi à une décimale près.
 Art. 40 Possibilité de refaire un examen ou l’année
-
 1 L’élève qui obtient une note inférieure à 4 dans une des disciplines professionnelles a la possibilité de se représenter à cet examen à la session suivante, à la condition que sa
 moyenne générale des 4 années d’études (théorie et pratique combinées) ne soit pas inférieure à la note 4.
 2 L’élève qui obtient une note inférieure à 4 dans plusieurs disciplines professionnelles et à la condition que sa moyenne générale des 4 années d’études (théorie et pratique combinées)
+
 ne soit pas inférieure à la note 4, a la possibilité :
 a) de recommencer la 4 e année et de se représenter à tous les examens finals prévus pour le diplôme;
 b) de se représenter en candidat libre aux examens finals. Dans ce cas, les examens pour lesquels il a obtenu une note supérieure ou égale à 5 à la session précédente, sont
@@ -301,11 +298,13 @@ Entrée en vigueur
 17.03.2008
 18.05.2010
 04.03.2013
+27.05.2015
 
 15.10.2005
 01.04.2008
 18.05.2010
 04.03.2013
+03.06.2015
 
 Modifications :
 1. n. : 10°cons., 1/2, 5/2, 28A, 37A;
@@ -319,3 +318,4 @@ n.t. : 13/1
 5. n.t. : 5°cons.
 6. n.t. : rectification selon 7C/1, B 2 05 (1/3, 13/1)
 7. n.t. : rectification selon 7C/1, B 2 05 (24/2, 25, 33/2, 34)
+8. n.t. : 7°cons., 20
