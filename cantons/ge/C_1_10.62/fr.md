@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.62"
 title: "Règlement de l’école des arts décoratifs"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/170766/fr"
+version: "2015-06-03"
+source: "https://www.lexfind.ch/tolv/170767/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30981"
 format: "pdf"
 ---
@@ -213,17 +213,12 @@ Le certificat de maturité professionnelle d’orientation artistique est régi 
 
 Chapitre XI Ecole des arts décoratifs – Gratuité – Taxes, fournitures et matériel, travaux des étudiants et
 élèves
-Art. 37 Gratuité des études – Taxes
-1 Les étudiants et élèves qui remplissent les conditions de l’article 10 de la loi sur l’encouragement aux études, du 4 octobre 1989, bénéficient de la gratuité de la formation.
-2 Les autres étudiants et élèves paient une taxe semestrielle de 500 F.
-3 Les étudiants et élèves dont les parents ou le répondant ne sont pas domiciliés dans le canton, doivent s’acquitter en un seul versement de leur taxe pour toute l’année. Celle-ci est
-payable au début de l’année scolaire.
-4 Des exonérations de taxes sont accordées conformément aux articles 9 à 12 de la loi sur l’encouragement aux études, du 4 octobre 1989, et de son règlement d’application.
+Art. 37(8) Taxes
+1 Les étudiants et élèves paient une taxe semestrielle de 500 F.
+2 Les conditions d'exonération et les modalités de paiement sont fixées par le règlement de l'enseignement secondaire, du 14 octobre 1998.
 Art. 38 Fourniture et matériel scolaire
-1 Un émolument pour les fournitures et matériel scolaire mis à disposition des étudiants de la haute école d’arts appliqués peut être perçu selon l’article 51 de la loi sur l’instruction
+Un émolument pour les fournitures et matériel scolaire mis à disposition des étudiants de la haute école d’arts appliqués peut être perçu selon l’article 51 de la loi sur l’instruction
 publique, du 6 novembre 1940.
-2 La mise à disposition de fournitures et de matériel scolaire pour les élèves de l’école d’arts appliqués est réglée par l’article 25, alinéas 3 et 4, du règlement de l’enseignement
-secondaire, du 14 octobre 1998.
 Art. 39 Travaux des étudiants et élèves
 1 Les travaux, les œuvres littéraires et artistiques, les inventions et les dessins et modèles industriels réalisés par les étudiants ou élèves dans le cadre de l’enseignement ou d’un
 mandat de recherche confié à leur école, restent propriété du canton; sont réservés les droits des tiers en cas de participation de l’école à des programmes communs de recherche et de
@@ -275,6 +270,7 @@ Entrée en vigueur
 17.03.2008
 18.05.2010
 30.06.2010
+27.05.2015
 
 25.05.2000
 26.06.2003
@@ -283,6 +279,7 @@ Entrée en vigueur
 01.04.2008
 18.05.2010
 30.08.2010
+03.06.2015
 
 Modifications :
 1. n.t. : 40; a. : 41
@@ -292,3 +289,4 @@ Modifications :
 5. n.t. : 2°cons., 6°cons.
 6. n.t. : rectification selon 7C/1, B 2 05 (11/2)
 7. n.t. : 13, 42; a. : 43
+8. n.t. : 37; a. : 38/2
