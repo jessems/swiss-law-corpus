@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2015-02-11"
-source: "https://www.lexfind.ch/tolv/172724/fr"
+version: "2015-06-03"
+source: "https://www.lexfind.ch/tolv/172725/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -176,26 +176,28 @@ Les directions, le personnel et l’ensemble des collaborateurs de l’Etat et d
 filière ou d’une filière comparable dans les écoles publiques et privées du canton, de la Confédération, voire de l’étranger dans l’esprit ou la lettre de l’accord intercantonal sur la
 reconnaissance des diplômes de fin d’études, du 18 février 1993.
 Art. 15 Conditions de domicile
-1 Sont admis dans l’enseignement secondaire II : (19)
+1 Sont admis dans l'enseignement secondaire II et dans les formations subséquentes : (21)
 a) les élèves mineurs dont les parents ou le répondant sont domiciliés dans le canton;
 b) les élèves genevois, quel que soit leur domicile ou celui de leurs parents ou de leur répondant;
 c) les élèves majeurs domiciliés dans le canton et dont les parents ou le répondant, domiciliés dans le canton, pourvoient à leur entretien selon la loi;
-d) les élèves majeurs domiciliés dans le canton sans leurs parents ou leur répondant, lorsqu’ils sont économiquement indépendants au sens de la loi sur l’encouragement aux
-études (art. 19) et qu’ils ont déposé leur acte d’origine ou qu’ils sont au bénéfice d’un permis d’établissement.
+d) les élèves majeurs domiciliés dans le canton sans leurs parents ou leur répondant et qui sont économiquement indépendants. Sont considérés comme économiquement
+indépendants les élèves qui, grâce à une activité rémunérée exercée au moins à mi-temps sans interruption, ont subvenu seuls à leur entretien pendant au moins 2 ans avant le
+dépôt de la demande d’admission dans l'enseignement secondaire II et dans les formations subséquentes et qui ne sont pas reconnus comme charge dans la déclaration fiscale
+d'un tiers.(21)
 Réserves
 
 2 Demeurent réservées les dispositions concernant :
+
 a) les apprentis au bénéfice d’un contrat d’apprentissage dans une entreprise qui ont l’obligation de fréquenter l’enseignement professionnel obligatoire;
 b) les conventions entre la République et canton de Genève et les autres cantons suisses relatives à l’admission dans leurs écoles publiques respectives d’élèves domiciliés sur
-
 le territoire de l’autre canton;(8)
 c) les élèves dont l’un des répondants au moins jouit du statut de frontalier, assujetti à Genève à l’impôt sur le revenu de l’activité rémunérée qu’il exerce de manière permanente
 dans le canton;
 d) les personnes qui remplissent les conditions particulières d’admission dans une filière professionnelle ou spécifique pour adultes.
 Exception
 
-3 Les élèves ne remplissant pas les conditions des alinéas 1 et 2 du présent article peuvent être admis dans l’enseignement secondaire II dans la limite des places disponibles et pour
-autant qu’ils s’acquittent du coût de leur formation prévu par les conventions.(19)
+3 Les élèves ne remplissant pas les conditions des alinéas 1 et 2 peuvent être admis dans l’enseignement secondaire II ou dans les formations subséquentes dans la limite des places
+disponibles et pour autant qu’ils s’acquittent du coût de leur formation.(21)
 4 A titre exceptionnel, un élève non domicilié dans le canton peut être admis dans une école pour des motifs impérieux et avec l’accord préalable de la direction générale de
 l’enseignement secondaire II.(19)
 Art. 16(4) Modalités d'admission des élèves du cycle d'orientation au 12 e degré(19)
@@ -270,8 +272,8 @@ Art. 23A(8) Transfert
 1 Sous réserve des places disponibles, un transfert d’une filière à l’autre est possible.
 2 Un transfert peut entraîner des examens et/ou un rattrapage spécifique à la charge de l'élève.
 3 Les conditions de transfert sont réglées par des dispositions internes publiées chaque année par la direction générale de l’enseignement secondaire II. (19)
-Art. 24 Elèves quittant l’école
 
+Art. 24 Elèves quittant l’école
 1 L’école offre aide et conseil à l’élève qui interrompt ses études et quitte l’école dans sa recherche d’une nouvelle intégration scolaire ou professionnelle en collaboration avec les
 services compétents.
 2 L'année scolaire de l'élève qui a quitté l'école avant le 30 septembre n'est pas prise en considération dans l'application de l'article 22. (19)
@@ -303,9 +305,9 @@ tous les examens.
 
 Section 5 Voies de droit
 Art. 29(14) Recours hiérarchique
-1 Les décisions d'une direction d'établissement d'enseignement secondaire II (ci-après : établissement), d'une direction d'école de formation professionnelle (ci-après : école) ou d'une
-direction d'un centre de formation professionnelle (ci-après : centre) peuvent faire l'objet d'un recours en première instance à la direction générale de l'enseignement secondaire II. Le
-recours lui est adressé par écrit dans un délai de 30 jours dès la communication de la décision.(19)
+1 Les décisions d'une direction d'un établissement de l'enseignement secondaire II ou dispensant une formation subséquente (ci-après : établissement), d'une direction d'école de
+formation professionnelle (ci-après : école) ou d'une direction d'un centre de formation professionnelle (ci-après : centre) peuvent faire l'objet d'un recours en première instance à la
+direction générale de l'enseignement secondaire II. Le recours lui est adressé par écrit dans un délai de 30 jours dès la communication de la décision.(21)
 2 Demeurent réservées les voies de droit relatives aux décisions de l’office pour l’orientation, la formation professionnelle et continue, prévues aux articles 48, 82, alinéa 6, et 83 de la
 loi sur la formation professionnelle, du 15 juin 2007.
 3 Les notes scolaires ainsi que l'évaluation, chiffrée ou non, d'un travail ou d'un stage ne peuvent être revues par l'autorité de recours. Elles ne peuvent pas faire l'objet d'un recours,
@@ -352,9 +354,9 @@ d) la remise en état des lieux, des locaux et du matériel.
 3 Les interventions pédagogiques sont cumulables entre elles et peuvent être assorties d'une sanction prise par la direction de l'établissement, de l'école ou du centre ou par le conseil
 de discipline.
 4 Même cumulées, les interventions pédagogiques ne sont pas sujettes à recours.
+
 Art. 34B(14) Sanctions disciplinaires
 1 Sont de la compétence de la direction d'un établissement ou d'une école (ou d'un centre si celui-ci ne comporte pas de direction d'école) les sanctions suivantes :
-
 a) une retenue dans l'établissement ou l'école, d’une durée maximum de 4 heures;
 b) une activité d'intérêt général hors du temps scolaire et dans le cadre de l'établissement ou de l'école, d’une durée maximum de 2 semaines;
 c) l'exclusion d'un ou de plusieurs cours, d'une durée d'une demi-journée à un maximum de 30 jours scolaires d'affilée.
@@ -392,25 +394,37 @@ Recours à la chambre administrative de la Cour de justice
 4 Les décisions prises en première instance par la direction générale de l'enseignement secondaire II ainsi que les décisions du conseil de discipline peuvent faire l'objet d’un recours
 auprès de la chambre administrative de la Cour de justice. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.(19)
 
-Titre IV Gratuité des études, taxes et fournitures scolaires, fonds spéciaux, prix et concours
-Art. 35 Enseignement secondaire, gratuité des études, taxes
-1 Bénéficient de la gratuité de la formation :
-a) les élèves du cycle d’orientation domiciliés dans le canton de Genève;
-b) les élèves genevois quel que soit le domicile de leurs parents ou de leur répondant;
-c) les apprentis en entreprise qui suivent la formation professionnelle selon la loi fédérale sur la formation professionnelle;
-d) les élèves de l’enseignement secondaire II et les apprentis en école à plein temps qui remplissent les conditions de l’article 10 de la loi sur l’encouragement aux études; (19)
-e) les élèves de l’enseignement secondaire II et les apprentis en école à plein temps, dont le répondant ou son conjoint bénéficie de l’immunité fiscale en matière internationale,
-pour autant que l’administration fiscale genevoise perçoive un impôt sur la part des revenus du couple qui provient d’une activité rémunérée imposable, exercée de manière
-permanente dans le canton; (19)
-f) les élèves, étudiants et apprentis dont les parents sont domiciliés dans un autre canton suisse dont le canton de résidence paie un écolage en vertu des accords
-intercantonaux.(8)
-2 Les élèves de l’enseignement secondaire II et les apprentis en école à plein temps domiciliés dans le canton et qui ne remplissent pas les conditions de l’article 10 de la loi sur
-l’encouragement aux études paient une taxe semestrielle de 500 F.(19)
-3 Lorsqu’un élève non domicilié dans le canton est admis exceptionnellement au cycle d’orientation, bien qu’il ne soit ni genevois, ni frontalier, ni régi par la convention entre le canton
-de Vaud et la République et canton de Genève, ses parents ou son répondant sont astreints à payer une taxe scolaire annuelle, dont le montant correspond à celui qui est imposé aux
-parents d’élèves selon la convention précitée.
-4 Les élèves majeurs ou les parents ou le répondant des élèves mineurs domiciliés hors du canton doivent s’acquitter d’un seul versement de leur taxe pour toute l’année. Celle-ci est
-payable au début de l’année scolaire.
+Titre IV(21) Taxes, assurance-accidents, fournitures scolaires, fonds spéciaux, prix et concours
+Art. 35(21) Taxe de formation
+1 Une taxe de formation de 500 F par semestre est perçue par le département.
+2 Sont exonérés du paiement de la taxe de formation les élèves remplissant les conditions posées aux articles 35A à 35D.
+Art. 35A(21) Elèves de l’enseignement secondaire I (cycle d’orientation)
+Sont exonérés du paiement de la taxe de formation les élèves du cycle d’orientation remplissant les conditions de l'article 26 du règlement du cycle d'orientation, du 9 juin 2010.
+Art. 35B(21) Elèves de l’enseignement secondaire II – Formation générale
+Sont exonérés du paiement de la taxe de formation les élèves suivants de l’enseignement secondaire II poursuivant une formation générale :
+a) l'élève genevois, quel que soit le lieu de son domicile ou celui de ses parents ou de son répondant;
+b) l'élève non genevois dont les parents ou le répondant sont domiciliés dans le canton;
+c) l'élève non genevois et non domicilié dans le canton, mais dont le canton de domicile accorde la réciprocité aux élèves domiciliés sur le territoire genevois;
+d) l'élève majeur confédéré ou visé par les accords de libre circulation des personnes, domicilié sur le territoire genevois et économiquement indépendant, au sens de l'article 15,
+alinéa 1, lettre d, depuis au moins 2 ans, sans interruption, avant qu'il n'entreprenne la formation;
+e) l'élève confédéré ou visé par les accords de libre circulation domicilié sur le territoire genevois, lorsqu'il est orphelin de père et de mère;
+f) l'élève étranger non visé par les accords de libre circulation des personnes, qui, après l'âge de 18 ans, a été domicilié en Suisse et indépendant économiquement, au sens de
+l'article 15, alinéa 1, lettre d, pendant 5 ans au moins, dont les 2 dernières années passées sans interruption dans le canton avant qu'il n'entreprenne la formation;
+g) l'élève jouissant du statut de frontalier assujetti à Genève à l'impôt sur le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton ou dont l’un des
+parents ou répondant jouit dudit statut;
+h) l'élève domicilié dans le canton qui jouit du statut de réfugié après avoir été demandeur d'asile dans le canton, ou au bénéfice d'un permis N ou F, et dont les parents ou le
+répondant ne sont pas domiciliés en Suisse;
+i) l'élève qui exerce une fonction permanente au service de la Confédération, à l'Etat de Genève, dans une commune genevoise ou dans une institution genevoise de droit public;
+j) l'élève boursier de la Confédération ou assistant à l'université;
+k) l’élève dont les parents ou le répondant sont domiciliés dans un autre canton suisse, dont le canton de résidence paie un écolage en vertu des accords intercantonaux;
+l) l’élève dont le répondant ou son conjoint bénéficie de l’immunité fiscale en matière internationale, pour autant que l’administration fiscale genevoise perçoive un impôt sur la
+part des revenus du répondant ou du couple qui provient d’une activité rémunérée imposable, exercée de manière permanente dans le canton.
+Art. 35C(21) Elèves de l’enseignement secondaire II – Formation professionnelle initiale
+Sont exonérés du paiement de la taxe de formation les élèves admis aux filières professionnelles initiales au sens de la loi fédérale sur la formation professionnelle, du 13 décembre
+2002.
+Art. 35D(21) Elèves de l’enseignement tertiaire ne relevant pas des hautes écoles
+Sont exonérés du paiement des frais de formation les élèves admis dans une filière de formation ne relevant pas des hautes écoles, au sens de l’article 44B de la loi sur l’instruction
+publique, du 6 novembre 1940, et qui remplissent les conditions posées par l’article 35B du présent règlement.
 Art. 36 Changement d’école
 1 Les élèves qui quittent l’école publique dans le courant du premier mois de l’année scolaire ou du semestre sont dispensés de la taxe.
 2 Les élèves qui, au cours d’un semestre, passent d’une école secondaire dans une autre, paient la taxe semestrielle de l’école où ils sont entrés en dernier lieu.
@@ -426,6 +440,7 @@ secondaire.
 2 Ces fonds peuvent être alimentés par le produit de :
 a) spectacles, concerts et autres manifestations;
 b) dons, legs ou contributions modestes des membres du personnel et des élèves, pour autant qu’ils ne soient pas assortis de charges ou de conditions incompatibles avec la
+
 mission de l’école ou du service. Ces fonds, legs et contributions ne peuvent être utilisés à d’autres fins que celles pour lesquelles ils ont été créés.
 3 Des dispositions internes fixent les modalités relatives à l’ouverture, l’alimentation, la gestion et le contrôle de ces fonds. Ces dispositions, ainsi que leurs modifications, sont
 préalablement approuvées par la direction générale des services administratifs et financiers du département.
@@ -441,7 +456,6 @@ Art. 42 Regroupement de plusieurs prix
 1 Lorsque le montant disponible ne permet plus l’attribution d’un prix par année, le conseiller ou la conseillère d’Etat chargé du département peut autoriser le regroupement du prix avec
 un ou plusieurs autres qui poursuivent un but analogue.
 2 Des dispositions internes fixent les modalités relatives à la gestion du prix regroupé et à son contrôle. Ces dispositions ainsi que leurs modifications sont préalablement approuvées
-
 par la direction générale des services administratifs et financiers du département.
 Art. 43 Prix occasionnels
 1 Ces dispositions ne concernent pas les sociétés ou entreprises qui offrent occasionnellement un livre, un objet, un bon d’achat ou un prix en espèces attribués selon les dispositions
@@ -498,6 +512,11 @@ Les règlements internes communs relatifs à une filière de formation ainsi que
 directions générales respectives.
 Art. 53 Clause abrogatoire
 Le règlement de l’enseignement secondaire, du 28 mai 1975, est abrogé.
+Art. 54(21) Dispositions transitoires
+1 La limitation à une dérogation et à un redoublement par filière prévue respectivement aux articles 21, alinéa 3, et 22, alinéa 2, ne s'applique qu'aux élèves qui entrent pour la première
+fois dans une formation générale de l'enseignement secondaire II durant l'année scolaire 2014-2015.
+2 Les élèves entrés dans une formation générale de l’enseignement secondaire II avant l'année scolaire 2014-2015 sont soumis à l'ancienne réglementation relative à la limitation du
+nombre de dérogations et de redoublements, soit celle en vigueur jusqu'au 25 août 2014, jusqu'au terme de leur parcours dans cette filière de formation.
 
 RSG
 
@@ -562,8 +581,10 @@ R de l’enseignement secondaire
 25.08.2014
 
 04.02.2015
+27.05.2015
 
 11.02.2015
+03.06.2015
 
 Modifications :
 1. n.t. : 29-30, 33/6-7
@@ -591,3 +612,5 @@ n.t. : 20, 28/1, 29, 30, 31, 32/2, 32/3, 33, 34
 n.t. : 3°cons., chap. II du titre II, 13, 15/1 phr. 1, 15/3, 15/4, 16 (note), 16/1, 16/3, 17 (note), 17/3, 17/4, 18, 21/3, 23A/3, 24/2, 24/3, 28/1, 29/1, 30, 34E/1, 34E/2,
 34E/4, 35/1d, 35/1e, 35/2, 44, 45/1
 20. n.t. : 34C/1
+21. n. : 35A, 35B, 35C, 35D, 54;
+n.t. : 15/1 phr. 1, 15/1d, 15/3, 29/1, titre IV, 35
