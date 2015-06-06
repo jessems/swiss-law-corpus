@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 750.100"
 title: "Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20750.100/versions/3228/show_as_json"
+version: "2015-06-07"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20750.100/versions/3487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5207"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die
 
 (Strassen- und Kanalisationsordnung)
 
-Vom 30. September 2014 (Stand 1. Januar 2015)
+Vom 30. September 2014 (Stand 7. Juni 2015)
 
 Die Gemeindeversammlung Bettingen,
 
@@ -140,11 +140,15 @@ beschliesst:
 
 <sup>2</sup> Die Bewilligungspflicht und das Verfahren für Kanalisationsbewilligungen richten sich nach dem kantonalen Recht.
 
-<sup>3</sup> ...[^5] Wird über die Gebäude- und Grundstückentwässerung im Rahmen des Baubewilligungsverfahrens entschieden, ist die Kanalisationsbewilligung Teil des Verfahrens.
+<sup>3</sup> Für die Erteilung der Kanalisationsbewilligungen ist der Gemeinderat zuständig. Wird über die Gebäude- und Grundstückentwässerung im Rahmen des Baubewilligungsverfahrens entschieden, ist die Kanalisationsbewilligung Teil des Verfahrens. \*
 
 <sup>4</sup> Die Bewilligung kann an Bedingungen und Auflagen geknüpft werden.
 
-###### § 16 ...[^6]
+###### § 16 Gebühren für die Kanalisationsbewilligungen \*
+
+<sup>1</sup> Das Bewilligungsverfahren ist gebührenpflichtig. Die Gebühr schuldet, wer die Bewilligung beantragt. \*
+
+<sup>2</sup> Der Gemeinderat legt die Gebühren und Einzelheiten des Gebühreneinzugs in einem Reglement fest. \*
 
 # V. Verfahrens- und Schlussbestimmungen
 
@@ -170,7 +174,7 @@ beschliesst:
 
 *Schlussbestimmung*
 
-Diese Ordnung ist zu publizieren; sie unterliegt der Genehmigung durch den Regierungsrat.[^7]. Sie wird am 1. Januar 2015 wirksam.[^8]. Auf den gleichen Zeitpunkt werden die Ordnung über die Beiträge an die Erstellungskosten von Gemeindestrassen vom 23. September 1986 sowie das Reglement über die Ausführung des Gesetzes betreffend die Kanalisation im Kantonsgebiet vom 28. März 1912 in der Gemeinde Bettingen vom 18. August 1955 aufgehoben.
+Diese Ordnung ist zu publizieren; sie unterliegt der Genehmigung durch den Regierungsrat.[^5] Sie wird am 1. Januar 2015 wirksam.[^6] Auf den gleichen Zeitpunkt werden die Ordnung über die Beiträge an die Erstellungskosten von Gemeindestrassen vom 23. September 1986 sowie das Reglement über die Ausführung des Gesetzes betreffend die Kanalisation im Kantonsgebiet vom 28. März 1912 in der Gemeinde Bettingen vom 18. August 1955 aufgehoben.
 
 KB 10.01.2015
 
@@ -179,18 +183,24 @@ KB 10.01.2015
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 30.09.2014 | 01.01.2015 | Erlass | Erstfassung | KB 10.01.2015 |
+| 28.04.2015 | 07.06.2015 | § 15 Abs. 3 | geändert | KB 06.06.2015 |
+| 28.04.2015 | 07.06.2015 | § 16 | Titel geändert | KB 06.06.2015 |
+| 28.04.2015 | 07.06.2015 | § 16 Abs. 1 | eingefügt | KB 06.06.2015 |
+| 28.04.2015 | 07.06.2015 | § 16 Abs. 2 | eingefügt | KB 06.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.09.2014 | 01.01.2015 | Erstfassung | KB 10.01.2015 |
+| § 15 Abs. 3 | 28.04.2015 | 07.06.2015 | geändert | KB 06.06.2015 |
+| § 16 | 28.04.2015 | 07.06.2015 | Titel geändert | KB 06.06.2015 |
+| § 16 Abs. 1 | 28.04.2015 | 07.06.2015 | eingefügt | KB 06.06.2015 |
+| § 16 Abs. 2 | 28.04.2015 | 07.06.2015 | eingefügt | KB 06.06.2015 |
 
 [^1]: SG 730.100.
 [^2]: SG 783.200.
 [^3]: SG 153.800.
 [^4]: BeE 111.100.
-[^5]: § 15 Abs. 3, 1. Satz wird hier nicht abgedruckt, da vom Regierungsrat des Kantons Basel-Stadt nicht genehmigt.
-[^6]: § 16 wird hier nicht abgedruckt, da vom Regierungsrat des Kantons Basel-Stadt nicht genehmigt.
-[^7]: Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 16. 12. 2014 mit Ausnahme von § 15 Abs. 3, 1. Satz und § 16).
-[^8]: Publiziert am 10. 1. 2015.
+[^5]: Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 16. 12. 2014 mit Ausnahme von § 15 Abs. 3, 1. Satz und § 16).
+[^6]: Publiziert am 10. 1. 2015.
