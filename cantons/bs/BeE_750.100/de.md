@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 750.100"
 title: "Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie Gebühren für die Ableitung von Abwasser"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/22871/de"
+version: "2015-06-07"
+source: "https://www.lexfind.ch/tolv/22875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5207"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ BeE 750.100
 Ordnung betreffend Strassen- und Kanalisationsbeiträge sowie
 Gebühren für die Ableitung von Abwasser (Strassen- und
 Kanalisationsordnung)
-Vom 30. September 2014 (Stand 1. Januar 2015)
+Vom 30. September 2014 (Stand 7. Juni 2015)
 Die Gemeindeversammlung Bettingen,
 auf Antrag des Gemeinderates sowie gestützt auf das Bau- und Planungsgesetz (BPG) vom 17. November 1999 1), auf die Kantonale
 Gewässerschutzverordnung vom 12. Dezember 2000 2), auf das Gesetz
@@ -25,7 +25,7 @@ Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 4)
 beschliesst:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1
 1
 
 Geltungsbereich
@@ -42,7 +42,7 @@ die Zuständigkeit der Grundeigentümerinnen und Grundeigentümer für die Erste
 d)
 die Erteilung von Kanalisationsbewilligungen.
 
-§ 2.
+§ 2
 
 Massgeblichkeit des kantonalen Rechts
 
@@ -67,7 +67,7 @@ Bettingen: Einwohnergemeinde
 
 II. Strassen- und Kanalisationsbeiträge,
 Abwasserableitungsgebühren
-§ 3.
+§ 3
 
 Beitragspflicht und Verfahren zur Festsetzung der Abgaben
 
@@ -92,7 +92,7 @@ Festsetzung der Abgaben in einem Reglement.
 1
 
 A. Strassenbeiträge
-§ 4.
+§ 4
 An die Erstellung von öffentlichen Gemeindestrassen haben die
 Eigentümerinnen und Eigentümer der an die Strasse anstossenden
 Grundstücke innerhalb der Bauzone oder der über diese zu erschliessenden, hinterliegenden Grundstücke innerhalb der Bauzone einen
@@ -103,7 +103,7 @@ Die Gesamtheit der betroffenen Grundeigentümerinnen und Grundeigentümer hat 50
 Die restlichen Anteile inklusive die Kosten für den Deckbelag werden von der Gemeinde übernommen.
 1
 
-§ 5.
+§ 5
 
 Sonderfälle
 
@@ -128,7 +128,7 @@ Gemeinde den betreffenden Grundeigentümerinnen und Grundeigentümern die vorfin
 Rechnung.
 3
 
-§ 6.
+§ 6
 
 Massgebliche Erstellungskosten
 
@@ -141,7 +141,7 @@ Gestaltung des Strassenraums sowie die Vermarkungs- und Vermessungskosten. Nicht
 Werkleitungen, Kabelnetz, öffentliche Beleuchtung und Kanalisation.
 1
 
-§ 7.
+§ 7
 
 Bemessung der Beiträge
 
@@ -154,7 +154,7 @@ Nicht an die Grundstücksfläche angerechnet werden Grundstücksteile, die zur A
 1
 
 B. Kanalisationsbeiträge
-§ 8.
+§ 8
 
 Grundlage
 
@@ -164,7 +164,7 @@ Bei nachträglichem Um- oder Ausbau einer bestehenden Baute wird
 nach Massgabe von § 9 Abs. 2 lit. b eine weitere Abgabe erhoben.
 1
 
-§ 9.
+§ 9
 
 Bemessung der Beiträge
 
@@ -193,7 +193,7 @@ Abgabe aus.
 3
 
 C. Abwasserableitungsgebühren
-§ 10.
+§ 10
 
 Grundlage der Bemessung
 
@@ -209,7 +209,7 @@ Erneuerung der Anlage sowie eine angemessene Verzinsung
 des investierten Kapitals berücksichtigt.
 1
 
-§ 11.
+§ 11
 
 Festlegung der Gebühr
 
@@ -217,7 +217,7 @@ Der Gemeinderat legt die Gebühren und die Einzelheiten des Gebühreneinzugs in 
 1
 
 III. Kanalisationsanschlussleitungen
-§ 12.
+§ 12
 
 Erstellung, Unterhalt, Erneuerung und Beseitigung der
 Kanalisationsanschlussleitungen
@@ -241,7 +241,7 @@ durch die Gemeinde nach Fristansetzung zu Lasten der Eigentümerschaft saniert.
 
 Strassen und Kanalisation: Ordnung
 
-§ 13.
+§ 13
 
 BeE 750.100
 
@@ -252,7 +252,7 @@ Kanalisationsanschlussleitungen werden durch die Gemeinde überwacht.
 1
 
 IV. Kanalisationsbewilligungen
-§ 15.
+§ 15
 
 Bewilligungspflicht und Zuständigkeit
 
@@ -260,17 +260,23 @@ Die Einleitung von Abwasser in die öffentliche Kanalisation ist bewilligungspfl
 2
 Die Bewilligungspflicht und das Verfahren für Kanalisationsbewilligungen richten sich nach dem kantonalen Recht.
 3
-... 5) Wird über die Gebäude- und Grundstückentwässerung im Rahmen des Baubewilligungsverfahrens entschieden, ist die Kanalisationsbewilligung Teil des Verfahrens.
+Für die Erteilung der Kanalisationsbewilligungen ist der Gemeinderat zuständig. Wird über die Gebäude- und Grundstückentwässerung
+im Rahmen des Baubewilligungsverfahrens entschieden, ist die Kanalisationsbewilligung Teil des Verfahrens. 5)
 4
 Die Bewilligung kann an Bedingungen und Auflagen geknüpft werden.
 1
 
-§ 16.
+§ 16
 
-... 6)
+Gebühren für die Kanalisationsbewilligungen 6)
+
+Das Bewilligungsverfahren ist gebührenpflichtig. Die Gebühr schuldet, wer die Bewilligung beantragt. 7)
+2
+Der Gemeinderat legt die Gebühren und Einzelheiten des Gebühreneinzugs in einem Reglement fest. 8)
+1
 
 V. Verfahrens- und Schlussbestimmungen
-§ 17.
+§ 17
 
 Fälligkeit der Abgaben, Zinsausgleich und Haftung der
 Grundstücke
@@ -287,7 +293,21 @@ Die Modalitäten der kommunalen Gebühren richten sich nach dem
 kommunalen Reglement.
 1
 
-§ 18.
+Fassung vom 28. April 2015, wirksam seit 7. Juni 2015 (KB 06.06.2015)
+Fassung vom 28. April 2015, wirksam seit 7. Juni 2015 (KB 06.06.2015)
+Eingefügt am 28. April 2015, wirksam seit 7. Juni 2015 (KB 06.06.2015)
+8)
+Eingefügt am 28. April 2015, wirksam seit 7. Juni 2015 (KB 06.06.2015)
+5)
+6)
+7)
+
+5
+
+BeE 750.100
+§ 18
+
+Bettingen: Einwohnergemeinde
 
 Zwangsmassnahmen
 
@@ -298,20 +318,7 @@ kantonalen Recht, insbesondere nach dem Übertretungsstrafrecht und
 der Gewässerschutzverordnung.
 1
 
-5)
-
-6)
-
-§ 15 Abs. 3, 1. Satz wird hier nicht abgedruckt, da vom Regierungsrat des
-Kantons Basel-Stadt nicht genehmigt.
-§ 16 wird hier nicht abgedruckt, da vom Regierungsrat des Kantons Basel-Stadt nicht genehmigt.
-
-5
-
-BeE 750.100
-§ 19.
-
-Bettingen: Einwohnergemeinde
+§ 19
 
 Rekursverfahren
 
@@ -319,7 +326,7 @@ Das Rekursverfahren richtet sich nach § 60 der Gemeindeordnung
 und nach den Bestimmungen des kantonalen Rechts.
 1
 
-§ 20.
+§ 20
 
 Übergangsbestimmung
 
@@ -328,7 +335,7 @@ Für die Festsetzung der Beiträge kommt das zum Zeitpunkt der Entstehung der Be
 
 Schlussbestimmung
 Diese Ordnung ist zu publizieren; sie unterliegt der Genehmigung
-durch den Regierungsrat. 7). Sie wird am 1. Januar 2015 wirksam. 8). Auf
+durch den Regierungsrat. 9) Sie wird am 1. Januar 2015 wirksam. 10) Auf
 den gleichen Zeitpunkt werden die Ordnung über die Beiträge an die
 Erstellungskosten von Gemeindestrassen vom 23. September 1986 sowie das Reglement über die Ausführung des Gesetzes betreffend die
 Kanalisation im Kantonsgebiet vom 28. März 1912 in der Gemeinde
@@ -336,8 +343,8 @@ Bettingen vom 18. August 1955 aufgehoben.
 
 Vom Regierungsrat des Kantons Basel-Stadt genehmigt am 16. 12. 2014 mit
 Ausnahme von § 15 Abs. 3, 1. Satz und § 16).
-8)
+10)
 Publiziert am 10. 1. 2015.
-7)
+9)
 
 6
