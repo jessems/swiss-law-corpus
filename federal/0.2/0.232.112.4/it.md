@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocollo del 27 giugno 1989 relativo all'Accordo di Madrid per la registrazione internazionale dei marchi"
 lang: "it"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20130503/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20130503-it-pdf-a.pdf"
+version: "2015-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20150608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20150608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 1° ottobre 19962
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 3 maggio 2013)
+(Stato 8 giugno 2015)
 
 Elenco degli articoli del Protocollo
 Articolo 1:
@@ -43,6 +43,7 @@ Articolo 9ter:
 Articolo 9quater:
 Articolo 9quinquies:
 Articolo 9sexies:
+Articolo 10:
 
 Appartenenza all’Unione di Madrid
 Ottenimento della protezione attraverso la registrazione internazionale
@@ -69,11 +70,11 @@ Trasformazione di una registrazione internazionale in domande
 nazionali o regionali
 Relazioni fra gli Stati partecipi sia del presente Protocollo sia
 dell’Accordo di Madrid (Stoccolma)
+Assemblea
 
 RU 1997 2350; FF 1996 II 1273
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’edizione franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Art. 1 cpv. 1 lett. a del DAF del 1° ott. 1996 (RU 1997 2283).
 
@@ -83,13 +84,11 @@ Art. 1 cpv. 1 lett. a del DAF del 1° ott. 1996 (RU 1997 2283).
 
 Proprietà industriale
 
-Articolo 10:
 Articolo 11:
 Articolo 12:
 Articolo 13:
 Articolo 14:
 
-Assemblea
 Ufficio internazionale
 Finanze
 Modificazione di taluni articoli del Protocollo
@@ -951,7 +950,7 @@ ogni notificazione di denuncia e dichiarazione prevista nel presente Protocollo.
 
 Proprietà industriale
 
-Campo d’applicazione il 3 maggio 201313
+Campo d’applicazione l’8 giugno 201513
 Stati partecipanti
 
 Ratifica
@@ -971,6 +970,7 @@ Bhutan
 Bosnia ed Erzegovina
 Botswana
 Bulgaria*
+Cambogia
 Ceca, Repubblica
 Cinaa *
 Cipro
@@ -995,7 +995,6 @@ India*
 Iran
 Irlanda*
 Islanda*
-Israele*
 
 30 aprile
 17 dicembre
@@ -1010,6 +1009,7 @@ Israele*
 27 ottobre
 5 settembre
 2 luglio
+5 marzo
 25 giugno
 1° settembre
 4 agosto
@@ -1034,7 +1034,6 @@ Israele*
 25 settembre
 19 luglio
 15 gennaio
-31 maggio
 
 13
 
@@ -1055,6 +1054,7 @@ Entrata in vigore
 2008 A
 2006 A
 2001 A
+2015 A
 1996 A
 1995 A
 2003 A
@@ -1079,7 +1079,6 @@ Entrata in vigore
 2003 A
 2001
 1997 A
-2010 A
 
 30 luglio
 17 marzo
@@ -1094,6 +1093,7 @@ Entrata in vigore
 27 gennaio
 5 dicembre
 2 ottobre
+5 giugno
 25 settembre
 1° dicembre
 4 novembre
@@ -1118,7 +1118,6 @@ Entrata in vigore
 25 dicembre
 19 ottobre
 15 aprile
-1° settembre
 
 2003
 2000
@@ -1133,6 +1132,7 @@ Entrata in vigore
 2009
 2006
 2001
+2015
 1996
 1995
 2003
@@ -1157,10 +1157,9 @@ Entrata in vigore
 2003
 2001
 1997
-2010
 
-RU 1997 2350, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299 e
-2013 1471.
+RU 1997 2350, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299,
+2013 1471 e 2015 2123.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1176,6 +1175,7 @@ Successione (S)
 
 Entrata in vigore
 
+Israele*
 Italia*
 Kazakistan
 Kenya*
@@ -1199,6 +1199,8 @@ Namibia*
 Norvegia*
 Nuova Zelanda*
 Oman
+Organizzazione africana della
+propriétà intellettuale (OAPI)
 Paesi Bassi*
 Curaçao
 Parte caraibica (Bonaire,
@@ -1209,6 +1211,7 @@ Portogallo
 Regno Unito*
 Isola di Man*
 Romania
+Ruanda
 Russia
 San Marino*
 São Tomé e Príncipe
@@ -1216,11 +1219,8 @@ Serbia
 Sierra Leone
 Singapore*
 Siria*
-Slovacchia*
-Slovenia
-Spagna
-Stati Uniti*
 
+31 maggio
 17 gennaio
 8 settembre
 26 marzo
@@ -1244,9 +1244,8 @@ Stati Uniti*
 29 dicembre
 10 settembre
 16 luglio
-28 novembre
-28 gennaio
 
+2010 A
 2000
 2010 A
 1998 A
@@ -1270,9 +1269,8 @@ Stati Uniti*
 1995 A
 2012 A
 2007 A
-1997
-2003
 
+1° settembre
 17 aprile
 8 dicembre
 26 giugno
@@ -1296,9 +1294,8 @@ Stati Uniti*
 29 marzo
 10 dicembre
 16 ottobre
-1° aprile
-28 aprile
 
+2010
 2000
 2010
 1998
@@ -1322,6 +1319,20 @@ Stati Uniti*
 1996
 2012
 2007
+
+5 dicembre
+28 novembre
+28 gennaio
+
+2014 A
+1997
+2003
+
+5 marzo
+1° aprile
+28 aprile
+
+2015
 1998
 2003
 
@@ -1332,6 +1343,7 @@ Stati Uniti*
 6 aprile
 6 aprile
 28 aprile
+17 maggio
 10 marzo
 12 giugno
 8 settembre
@@ -1339,10 +1351,6 @@ Stati Uniti*
 28 settembre
 31 luglio
 5 maggio
-13 giugno
-12 dicembre
-17 aprile
-2 agosto
 
 2003
 2003
@@ -1351,6 +1359,7 @@ Stati Uniti*
 1995
 1995
 1998
+2013 A
 1997
 2007 A
 2008 A
@@ -1358,10 +1367,6 @@ Stati Uniti*
 1999 A
 2000 A
 2004 A
-1997 A
-1997 A
-1991
-2003 A
 
 28 aprile
 28 aprile
@@ -1370,6 +1375,7 @@ Stati Uniti*
 1° dicembre
 1° dicembre
 28 luglio
+17 agosto
 10 giugno
 12 settembre
 8 dicembre
@@ -1377,10 +1383,6 @@ Stati Uniti*
 28 dicembre
 31 ottobre
 5 agosto
-13 settembre
-12 marzo
-1° dicembre
-2 novembre
 
 2003
 2003
@@ -1389,6 +1391,7 @@ Stati Uniti*
 1995
 1995
 1998
+2013
 1997
 2007
 2008
@@ -1396,10 +1399,6 @@ Stati Uniti*
 1999
 2000
 2004
-1997
-1998
-1995
-2003
 19
 
 0.232.112.4
@@ -1412,11 +1411,16 @@ Ratifica
 Adesione (A)
 Successione (S)
 
+Slovacchia*
+Slovenia
+Spagna
+Stati Uniti*
 Sudan
 Svezia*
 Svizzera*
 Swaziland
 Tagikistan*
+Tunisia
 Turchia*
 Turkmenistan*
 Ucraina*
@@ -1425,12 +1429,18 @@ Unione euroepa*
 Uzbekistan*
 Vietnam*
 Zambia
+Zimbabwe
 
+13 giugno
+12 dicembre
+17 aprile
+2 agosto
 16 novembre
 30 dicembre
 1° febbraio
 14 settembre
 31 marzo
+16 luglio
 1° ottobre
 28 giugno
 29 settembre
@@ -1439,14 +1449,26 @@ Zambia
 27 settembre
 11 aprile
 15 agosto
+11 dicembre
+
+*
+
+a
+b
+c
 
 Entrata in vigore
 
+1997 A
+1997 A
+1991
+2003 A
 2009 A
 1994
 1997
 1998 A
 2011 A
+2013 A
 1998 A
 1999 A
 2000 A
@@ -1455,12 +1477,18 @@ Entrata in vigore
 2006 A
 2006 A
 2001 A
+2014 A
 
+13 settembre
+12 marzo
+1° dicembre
+2 novembre
 16 febbraio
 1° dicembre
 1° maggio
 14 dicembre
 30 giugno
+16 ottobre
 1° gennaio
 28 settembre
 29 dicembre
@@ -1469,12 +1497,18 @@ Entrata in vigore
 27 dicembre
 11 luglio
 15 novembre
+11 marzo
 
+1997
+1998
+1995
+2003
 2010
 1995
 1997
 1998
 2011
+2013
 1999
 1999
 2000
@@ -1483,18 +1517,18 @@ Entrata in vigore
 2006
 2006
 2001
+2015
 
-* Riserve e dichiarazioni.
-
-Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-mondiale della proprietà intellettuale: www.wipo.int/treaties/fr/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP),
-Sezione Trattati internazionali, 3003 Berna.
-a Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate
+nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione mondiale della proprietà intellettuale: www.wipo.int/treaties/fr/ oppure
+ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
+Non applicabile alla Regione amministrativa speciale di Hong Kong e alla Regione
 amministrativa speciale di Macao.
-b Non applicabile né alle Isole Faeröer.
-c Applicabile ai dipartimenti e territori d'oltremare.
+Non applicabile né alle Isole Faeröer.
+Applicabile ai dipartimenti e territori d’oltremare.
 
 Riserve e dichiarazioni
 Svizzera

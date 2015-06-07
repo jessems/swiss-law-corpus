@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protokoll vom 27. Juni 1989 zum Madrider Abkommen über die internationale Registrierung von Marken"
 lang: "de"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20130503/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20130503-de-pdf-a.pdf"
+version: "2015-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20150608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20150608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997
 In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 3. Mai 2013)
+(Stand am 8. Juni 2015)
 
 Verzeichnis der Artikel des Protokolls
 Artikel 1:
@@ -137,7 +137,7 @@ Wohnsitz oder eine tatsächliche und nicht nur zum Schein bestehende gewerbliche
 
 SR 0.232.112.3
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 ii)
 
@@ -238,7 +238,7 @@ Gesuch um «territoriale Ausdehnung»
 
 4
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 0.232.112.4
 
@@ -342,7 +342,7 @@ Frist von 18 Monaten eingelegt werden können, und
 
 SR 0.232.04
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 0.232.112.4
 
@@ -431,7 +431,7 @@ i)
 
 ein Rechtsmittel gegen eine Entscheidung, welche die Wirkung des Basisgesuchs zurückweist,
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 ii)
 
@@ -524,7 +524,7 @@ Betrag um die Einsparungen verringert wird, die sich aus dem internationalen Ver
 
 10
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 i)
 ii)
@@ -637,7 +637,7 @@ Gebührenvorschriften entspricht.
 
 12
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 Art. 9sexies 11
 
@@ -707,8 +707,7 @@ Gewerblicher Rechtsschutz
 iii) sie beschliesst und ändert die Bestimmungen der Ausführungsordnung über
 die Durchführung dieses Protokolls;
 iv) sie nimmt sonstige Aufgaben wahr, die sich aus diesem Protokoll ergeben.
-(3) a) Jede Vertragspartei hat in der Versammlung eine Stimme. In Angelegenheiten, die nur Länder betreffen, die Vertragsparteien des Madrider Abkommens (Stockholmer Fassung) sind, haben Vertragsparteien, die nicht Vertragsparteien jenes Abkommens sind, kein Stimmrecht, während in Angelegenheiten, die nur die Vertragsparteien betreffen, nur diese Stimmrecht
-haben.
+(3) a) Jede Vertragspartei hat in der Versammlung eine Stimme. In Angelegenheiten, die nur Länder betreffen, die Vertragsparteien des Madrider Abkommens (Stockholmer Fassung) sind, haben Vertragsparteien, die nicht Vertragsparteien jenes Abkommens sind, kein Stimmrecht, während in Angelegenheiten, die nur die Vertragsparteien betreffen, nur diese Stimmrecht haben.
 b)
 
 Die Hälfte der Mitglieder der Versammlung, die in einer bestimmten Angelegenheit Stimmrecht haben, bildet das Quorum für die Zwecke der Abstimmung über diese Angelegenheit.
@@ -748,7 +747,7 @@ ausserordentlichen Tagung wird vom Generaldirektor vorbereitet.
 
 14
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 Art. 11
 
@@ -856,7 +855,7 @@ auf sie nicht ausgedehnt werden kann.
 
 SR 0.232.04
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 Art. 15
 
@@ -917,17 +916,13 @@ Notifikation einer Kündigung und jede in dem Protokoll vorgesehene Erklärung.
 
 0.232.112.4
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
-Geltungsbereich am 3. Mai 201314
+Geltungsbereich am 8. Juni 201514
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
+Afrikanische Organisation
+für Geistiges Eigentum
 Ägypten
 Albanien
 Antigua und Barbuda
@@ -959,13 +954,20 @@ Island*
 Israel*
 Italien*
 Japan*
+Kambodscha
 Kasachstan
 Kenia*
 Kolumbien*
 Kirgisistan*
-Korea (Nord-)
-Korea (Süd-)*
+14
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+5. Dezember 2014 B
 3. Juni
 2009
 30. April
@@ -1018,6 +1020,8 @@ Korea (Süd-)*
 17. Januar
 2000
 14. Dezember 1999 B
+5. März
+2015 B
 8. September 2010 B
 26. März
 1998 B
@@ -1025,11 +1029,9 @@ Korea (Süd-)*
 2012 B
 17. März
 2004 B
-3. Juli
-1996
-10. Januar
-2003 B
 
+5. März
+2015
 3. September 2009
 30. Juli
 2003
@@ -1083,6 +1085,8 @@ Korea (Süd-)*
 2000
 14. März
 2000
+5. Juni
+2015
 8. Dezember 2010
 26. Juni
 1998
@@ -1090,15 +1094,10 @@ Korea (Süd-)*
 2012
 17. Juni
 2004
-3. Oktober
-1996
-10. April
-2003
 
-14
-
-AS 1997 2350, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299 und
-2013 1471. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1997 2350, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299,
+2013 1471 und 2015 2123. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 19
 
@@ -1114,6 +1113,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Korea (Nord-)
+Korea (Süd-)*
 Kroatien
 Kuba
 Lesotho
@@ -1144,6 +1145,7 @@ Oman
 Philippinen*
 Polen*
 Portugal
+Ruanda
 Rumänien
 Russland
 Sambia
@@ -1153,12 +1155,13 @@ Schweden*
 Schweiz*
 Serbien
 Sierra Leone
+Simbabwe
 Singapur*
-Slowakei*
-Slowenien
-Spanien
-Sudan
 
+3. Juli
+1996
+10. Januar
+2003 B
 23. Oktober
 2003 B
 26. September 1995 B
@@ -1193,6 +1196,10 @@ Sudan
 28. Januar
 2003
 
+3. Oktober
+1996
+10. April
+2003
 23. Januar
 2004
 26. Dezember 1995
@@ -1243,6 +1250,8 @@ Sudan
 2012 B
 4. Dezember 1996 B
 20. Dezember 1996
+17. Mai
+2013 B
 28. April
 1998
 10. März
@@ -1257,14 +1266,9 @@ Sudan
 1997
 17. November 1997
 28. September 1999 B
+11. Dezember 2014 B
 31. Juli
 2000 B
-13. Juni
-1997 B
-12. Dezember 1997 B
-17. April
-1991
-16. November 2009 B
 
 28. April
 2003
@@ -1282,6 +1286,8 @@ Sudan
 1997
 20. März
 1997
+17. August
+2013
 28. Juli
 1998
 10. Juni
@@ -1295,20 +1301,16 @@ Sudan
 17. Februar
 1998
 28. Dezember 1999
+11. März
+2015
 31. Oktober
 2000
-13. September 1997
-12. März
-1998
-1. Dezember 1995
-16. Februar
-2010
 
 20
 
 0.232.112.4
 
-Internationale Registrierung von Marken. Protokoll
+Internationale Registrierung von Marken. Prot. zum Madrider Abk.
 
 Vertragsstaaten
 
@@ -1318,10 +1320,15 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Slowakei*
+Slowenien
+Spanien
+Sudan
 Swasiland
 Syrien*
 Tadschikistan*
 Tschechische Republik
+Tunesien
 Türkei*
 Turkmenistan*
 Ukraine*
@@ -1333,6 +1340,12 @@ Insel Man*
 Vietnam*
 Zypern
 
+13. Juni
+1997 B
+12. Dezember 1997 B
+17. April
+1991
+16. November 2009 B
 14. September 1998 B
 5. Mai
 2004 B
@@ -1340,6 +1353,8 @@ Zypern
 2011 B
 25. Juni
 1996 B
+16. Juli
+2013 B
 1. Oktober
 1998 B
 28. Juni
@@ -1359,12 +1374,20 @@ Zypern
 4. August
 2003 B
 
+13. September 1997
+12. März
+1998
+1. Dezember 1995
+16. Februar
+2010
 14. Dezember 1998
 5. August
 2004
 30. Juni
 2011
 25. September 1996
+16. Oktober
+2013
 1. Januar
 1999
 28. September 1999
