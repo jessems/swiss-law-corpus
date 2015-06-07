@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 132.100"
 title: "Ordnung der politischen Rechte in der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2003-10-31"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20132.100/versions/3247/show_as_json"
+version: "2015-06-08"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20132.100/versions/3467/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4837"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 132.100
 
 Ordnung der politischen Rechte in der Einwohnergemeinde Riehen
 
-Vom 24. April 1996 (Stand 31. Oktober 2003)
+Vom 24. April 1996 (Stand 8. Juni 2015)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -35,7 +35,7 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 
 ###### § 3 Voraussetzungen
 
-<sup>1</sup> Stimmberechtigt sind die über 18 Jahre alten Schweizer Bürgerinnen und Bürger, die in der Gemeinde wohnen und angemeldet und nicht nach Art. 369 des Schweizerischen Zivilgesetzbuches entmündigt sind.
+<sup>1</sup> Stimmberechtigt sind die über 18 Jahre alten Schweizer Bürgerinnen und Bürger, die in der Gemeinde wohnen und angemeldet sind, und die nicht wegen dauernder Urteilsunfähigkeit unter umfassender Beistandschaft stehen oder durch eine vorsorgebeauftragte Person vertreten werden. \*
 
 ## II.B. Stimmregister
 
@@ -63,13 +63,15 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 
 <sup>2</sup> Es müssen die amtlichen Wahl- und Stimmzettel verwendet werden.
 
+<sup>2<sup>bis</sup></sup> Werden sie auf einem amtlichen Stimmbogen zusammengefasst, muss dieser verwendet werden. Die Bestimmungen zum amtlichen Wahl- und Stimmzettel gelten für den Stimmbogen sinngemäss, sofern dieser nicht speziell geregelt wird. \*
+
 <sup>3</sup> Das Stimmgeheimnis ist zu wahren.
 
 ###### § 8 Persönliche Stimmabgabe
 
 <sup>1</sup> Die persönliche Stimmabgabe an der Urne erfolgt in Wahllokalen.
 
-<sup>2</sup> Die Stimmberechtigten geben ihren Stimmrechtsausweis ab und legen die abgestempelten Wahl- und Stimmzettel in die Urne.
+<sup>2</sup> Die Stimmberechtigten geben ihren Stimmrechtsausweis ab und legen die abgestempelten Wahl- und Stimmzettel bzw. den Stimmbogen in die Urne. \*
 
 ###### § 9 Briefliche Stimmabgabe
 
@@ -77,20 +79,23 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 
 ###### § 10 Stimmabgabe durch Dritte
 
-<sup>1</sup> Stimmberechtigte, die infolge einer körperlichen Behinderung nicht in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl-bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
+<sup>1</sup> Stimmberechtigte, die infolge einer körperlichen Behinderung oder dauernd aus einem anderen Grund nicht in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- bzw. Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen. \*
 
 <sup>2</sup> Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
+
+<sup>3</sup> Der Gemeinderat regelt die Modalitäten der Stimmabgabe durch Dritte. \*
 
 ## II.D. Fehlerhafte Stimmabgabe
 
 ###### § 11 Ungültige Wahl- und Stimmzettel
 
-<sup>1</sup> Wahl- und Stimmzettel sind ungültig, wenn sie:
+<sup>1</sup> Wahl- und Stimmzettel sind ungültig, wenn: \*
 
-- 1. nicht amtlich sind;
-- 2. im Vervielfältigungsverfahren ausgefüllt sind;
-- 3. bei persönlicher Stimmabgabe an der Urne vom Wahlbüro nicht abgestempelt sind;
-- 4. ehrverletzende Bemerkungen enthalten.
+- 1. \* sie nicht amtlich sind;
+- 2. \* sie im Vervielfältigungsverfahren ausgefüllt sind;
+- 3. \* sie bzw. der Stimmbogen bei persönlicher Stimmabgabe an der Urne vom Wahlbüro nicht abgestempelt sind;
+- 4. \* sie ehrverletzende Bemerkungen enthalten;
+- 5. \* bei Majorzwahlen die Zahl der auf den Stimmbogen angekreuzten und die auf die leeren Linien geschriebenen Namen die Zahl der zu besetzenden Ämter übersteigt.
 
 ###### § 12 Ungültige Stimmen
 
@@ -101,7 +106,9 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 
 ###### § 13 Leere Wahl- und Stimmzettel
 
-<sup>1</sup> Wahl- und Stimmzettel sind leer, wenn sie überhaupt nicht ausgefüllt worden sind.
+<sup>1</sup> Wahl- und Stimmzettel sind leer, wenn sie überhaupt nicht ausgefüllt worden sind oder vollständig durchgestrichen sind. \*
+
+<sup>1<sup>bis</sup></sup> Bei Majorzwahlen gelten Wahlzettel als leer, wenn sämtliche gemäss § 66 angekreuzten und auf die leeren Linien geschriebenen Namen wieder durchgestrichen sind. \*
 
 <sup>2</sup> Leere Wahlzettel bei Majorzwahlen sind gültig.
 
@@ -138,6 +145,16 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 <sup>2</sup> Dem Wahlbüro wird die nötige Anzahl Sekretärinnen und Sekretäre aus dem Personal der Gemeindeverwaltung zugeteilt.
 
 <sup>3</sup> Das Wahlbüro trifft seine Entscheidungen nach Stimmenmehrheit der anwesenden Mitglieder. Bei Stimmengleichheit hat der Vorstand den Stichentscheid. Die Sekretärinnen und Sekretäre haben beratende Stimme.
+
+###### § 17a \* Technische Hilfsmittel und Stimmbogen
+
+<sup>1</sup> Zur Ermittlung des Wahl- und Abstimmungsergebnisses können technische Hilfsmittel eingesetzt werden.
+
+<sup>2</sup> In diesem Zusammenhang können die einzelnen Wahl- bzw. Abstimmungszettel fortlaufend nummeriert auf einem Stimmbogen zusammengeführt werden.
+
+<sup>3</sup> Kommunale Stimmzettel können zusammen mit denjenigen eidgenössischer und kantonaler Abstimmungen auf demselben Stimmbogen aufgeführt werden. Stimmzettel für Abstimmungsvorlagen des Bundes werden auf dem Stimmbogen an erster Stelle, kantonale Stimmzettel an zweiter und kommunale Stimmzettel an dritter Stelle aufgeführt.
+
+<sup>4</sup> Bei der Ausgestaltung eines beidseitig bedruckten Stimmbogens ist darauf zu achten, dass bei der persönlichen Stimmabgabe das Stimmgeheimnis gewahrt wird.
 
 ###### § 18 Aufgaben und Befugnisse
 
@@ -184,6 +201,10 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 ###### § 24 Amtliche Erläuterungen
 
 <sup>1</sup> Den Abstimmungsunterlagen sind kurze, sachliche Erläuterungen des Gemeinderates zur Vorlage beizulegen, die auch den gegnerischen Auffassungen Rechnung tragen.
+
+###### § 24a \* Amtliche Stimmzettel
+
+<sup>1</sup> Der amtliche Stimmzettel enthält die Abstimmungsfragen und neben jeder Frage Felder zum Ankreuzen der möglichen Antworten.
 
 ###### § 25 Bedingte Eventualabstimmung
 
@@ -509,13 +530,29 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 
 ###### § 65 Veröffentlichung, Zustellung
 
-<sup>1</sup> Für die Veröffentlichung und Zustellung der Wahlvorschläge gelten die Bestimmungen von § 58 sinngemäss.
+<sup>1</sup> Der Gemeinderat veröffentlicht die bereinigten Wahlvorschläge im Kantonsblatt. \*
+
+<sup>2</sup> Die amtlichen Wahlzettel werden zusammen mit dem Stimmrechtsausweis den Stimmberechtigten mindestens drei und frühestens vier Wochen vor dem Urnengangzugestellt. \*
+
+###### § 65a \* Amtliche Wahlzettel
+
+<sup>1</sup> Der amtliche Wahlzettel enthält
+
+- 1. die bereinigten Wahlvorschläge in der Reihenfolge der ihnen zugewiesenen Ordnungsnummern und mit ihren Bezeichnungen;
+- 2. leere Linien in der Zahl der zu wählenden Kandidatinnen und Kandidaten;
+- 3. neben jedem Namen und jeder leeren Linie ein Feld zum Ankreuzen.
 
 ###### § 66 Stimmabgabe
 
-<sup>1</sup> Bei der Wahl des Gemeindepräsidenten oder der Gemeindepräsidentin können die Wählenden einen bedruckten oder einen leeren Wahlzettel verwenden.
+<sup>1</sup> Die Stimmberechtigten haben so viele Stimmen, wie Ämter zu besetzen sind. \*
 
-<sup>2</sup> Bei der Wahl der weiteren Mitglieder des Gemeinderates können die Wählenden so viele Stimmen abgeben, als Mitglieder zu wählen sind. Aus den ihnen zugestellten Wahlzetteln wählen sie einen aus und geben damit ihre Stimmen ab. Sie können ihren Wahlzettel unverändert einlegen oder darauf nach Belieben Namen streichen und andere an ihre Stelle setzen. Leere Linien können sie beliebig ausfüllen. Auf dem Wahlzettel darf der gleiche Name nur einmal stehen.
+<sup>2</sup> Für die Wahl der Gemeinderatspräsidentin oder des Gemeinderatspräsidenten bzw. für die Wahl der Gemeinderatsmitglieder darf für jede Kandidatin und für jeden Kandidaten nur eine Stimme abgegeben werden. \*
+
+<sup>3</sup> Die Stimmberechtigten können auf dem Wahlzettel: \*
+
+- 1. vorgedruckte Namen von Kandidatinnen und Kandidaten ankreuzen;
+- 2. Namen von wählbaren Personen auf die leeren Linien schreiben;
+- 3. angekreuzte vorgedruckte Namen oder auf leere Linien geschriebene Namen wieder durchstreichen.
 
 ###### § 67 Erster Wahlgang
 
@@ -581,9 +618,9 @@ erlässt, auf Antrag des Gemeinderates und gestützt auf § 9 des Gemeindegesetz
 
 ###### § 78 Ausübung des Mandates
 
-<sup>1</sup> Bei der Wahl des Einwohnerrates haben die gemäss § 61 Gewählten bis zur Ungültigerklärung der Wahl Sitz und Stimme.
+<sup>1</sup> Bei der Wahl des Einwohnerrates haben die gemäss § 61 Gewählten bis zur Ungültigerklärung der Wahl und sofern einer Beschwerde nicht ausdrücklich die aufschiebende Wirkung erteilt wird, Sitz und Stimme. \*
 
-<sup>2</sup> Bei Majorzwahlen können die Gewählten ihre Funktionen erst ausüben, wenn ihre Wahl rechtskräftig für gültig erklärt worden ist.
+<sup>2</sup> Bei Majorzwahlen üben die Gewählten ihre Funktionen aus, sofern der gemäss § 79 erhobenen Beschwerde nicht die aufschiebende Wirkung erteilt wird. \*
 
 # V. Rechtsmittel
 
@@ -636,15 +673,61 @@ KB 06.07.1996
 | 24.09.2003 | 31.10.2003 | § 32 | totalrevidiert | - |
 | 24.09.2003 | 31.10.2003 | § 37 | totalrevidiert | - |
 | 24.09.2003 | 31.10.2003 | § 38 | totalrevidiert | - |
+| 29.04.2015 | 08.06.2015 | § 3 Abs. 1 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 7 Abs. 2<sup>bis</sup> | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 8 Abs. 2 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 10 Abs. 1 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 10 Abs. 3 | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 11 Abs. 1 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 11 Abs. 1, lit. 1. | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 11 Abs. 1, lit. 2. | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 11 Abs. 1, lit. 3. | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 11 Abs. 1, lit. 4. | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 11 Abs. 1, lit. 5. | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 13 Abs. 1 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 13 Abs. 1<sup>bis</sup> | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 17a | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 24a | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 65 Abs. 1 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 65 Abs. 2 | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 65a | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 66 Abs. 1 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 66 Abs. 2 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 66 Abs. 3 | eingefügt | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 78 Abs. 1 | geändert | KB 09.05.2015 |
+| 29.04.2015 | 08.06.2015 | § 78 Abs. 2 | geändert | KB 09.05.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.04.1996 | 06.08.1996 | Erstfassung | KB 06.07.1996 |
+| § 3 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 7 Abs. 2<sup>bis</sup> | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
+| § 8 Abs. 2 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 10 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 10 Abs. 3 | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
+| § 11 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 11 Abs. 1, lit. 1. | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 11 Abs. 1, lit. 2. | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 11 Abs. 1, lit. 3. | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 11 Abs. 1, lit. 4. | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 11 Abs. 1, lit. 5. | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
+| § 13 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 13 Abs. 1<sup>bis</sup> | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
+| § 17a | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
+| § 24a | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
 | § 32 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
 | § 37 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
 | § 38 | 24.09.2003 | 31.10.2003 | totalrevidiert | - |
+| § 65 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 65 Abs. 2 | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
+| § 65a | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
+| § 66 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 66 Abs. 2 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 66 Abs. 3 | 29.04.2015 | 08.06.2015 | eingefügt | KB 09.05.2015 |
+| § 78 Abs. 1 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
+| § 78 Abs. 2 | 29.04.2015 | 08.06.2015 | geändert | KB 09.05.2015 |
 
 [^1]: SG 170.100.
 [^2]: § 82: Diese Änderung wird hier nicht abgedruckt.
