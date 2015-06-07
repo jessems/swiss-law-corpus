@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone (con allegati, protocolli e atto finale)"
 short: "ALC"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150101-it-pdf-a.pdf"
+version: "2015-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150608/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150608-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 1° gennaio 2015)
+(Stato 8 giugno 2015)
 
 La Confederazione svizzera
 da una parte,
@@ -332,22 +332,12 @@ prestazione di servizi) non sono soggetti al controllo della priorità concessa 
 essere mantenute specifiche qualifiche per le carte di soggiorno di durata inferiore a
 quattro mesi9 e per i prestatori di servizi nei quattro settori sopramenzionati di cui
 all’articolo 5, paragrafo 1 dell’accordo.
-Prima del 31 maggio 2007, il Comitato misto esamina il funzionamento delle misure
-transitorie contenute nel presente paragrafo sulla base di una relazione elaborata da
-ognuna delle parti contraenti che le applica. Al termine di questo esame, ed entro il
-31 maggio 2007, la parte contraente che ha applicato le misure transitorie contenute
-nel presente paragrafo e ha comunicato al Comitato misto l’intenzione di continuare
-ad applicarle, può continuare a farlo fino al 31 maggio 200910. In assenza di una tale
-comunicazione, il periodo transitorio cesserà il 31 maggio 2007.
-Alla fine del periodo transitorio definito nel presente paragrafo, cessano di applicarsi
-tutte le restrizioni di cui sopra al presente paragrafo.
 
 7
 
 8
 
 9
-10
 
 6
 
@@ -360,12 +350,20 @@ pag. 1), modificato in ultimo dal R (CE) n. 29/2002 della Commissione, del 19 di
 (GU L 6 del 10.1.2002, pag. 3).
 I lavoratori possono chiedere carte di soggiorno di breve durata nel quadro dei contingenti
 menzionati al paragrafo 3a anche per un periodo inferiore ai quattro mesi.
-Misure prorogate fino a questa data giusta la notifica del 29 mag. 2007 (RU 2008 573).
 
 Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
+Prima del 31 maggio 2007, il Comitato misto esamina il funzionamento delle misure
+transitorie contenute nel presente paragrafo sulla base di una relazione elaborata da
+ognuna delle parti contraenti che le applica. Al termine di questo esame, ed entro il
+31 maggio 2007, la parte contraente che ha applicato le misure transitorie contenute
+nel presente paragrafo e ha comunicato al Comitato misto l’intenzione di continuare
+ad applicarle, può continuare a farlo fino al 31 maggio 200910. In assenza di una tale
+comunicazione, il periodo transitorio cesserà il 31 maggio 2007.
+Alla fine del periodo transitorio definito nel presente paragrafo, cessano di applicarsi
+tutte le restrizioni di cui sopra al presente paragrafo.
 (2b.)11 Durante i due anni successivi all’entrata in vigore del Protocollo al presente
 Accordo relativo alla partecipazione, in qualità di parti contraenti, della Repubblica
 di Bulgaria e della Romania, la Svizzera, la Repubblica di Bulgaria e la Romania
@@ -387,20 +385,14 @@ prestatori di servizi, di cui all’articolo 5, paragrafo 1 dell’Accordo, nei 
 sopramenzionati.
 Entro i due anni successivi all’entrata in vigore del Protocollo al presente Accordo
 relativo alla partecipazione, in qualità di parti contraenti, della Repubblica di Bulgaria e della Romania, il Comitato misto esamina il funzionamento delle misure transitorie contenute nel presente paragrafo sulla base di una relazione elaborata da ognuna delle parti contraenti che le applica. Al termine di questo esame, ed entro due
-anni dall’entrata in vigore del suddetto Protocollo, la parte contraente che ha applicato le misure transitorie contenute nel presente paragrafo e ha comunicato al Comitato misto l’intenzione di continuare ad applicarle, può continuare a farlo fino a
-cinque anni dopo l’entrata in vigore del suddetto Protocollo. In assenza di una tale
-comunicazione, il periodo transitorio cessa alla fine del periodo di due anni di cui
-nel primo comma.14
-Alla fine del periodo transitorio definito nel presente paragrafo, cessano di applicarsi
-tutte le restrizioni di cui al presente paragrafo.
-
+anni dall’entrata in vigore del suddetto Protocollo, la parte contraente che ha appli10
 11
 
 12
 
 13
-14
 
+Misure prorogate fino a questa data giusta la notifica del 29 mag. 2007 (RU 2008 573).
 Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
 e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
 e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
@@ -410,8 +402,6 @@ del 24.10.1990, pag.1), modificato da ultimo dal regolamento (CE) n. 1882/2003 d
 Parlamento europeo e del Consiglio, del 29 set. 2003 (GU L 284 del 31.10.2003, pag. 1).
 I lavoratori possono chiedere carte di soggiorno di breve durata nel quadro dei contingenti
 menzionati al paragrafo 3b anche per un periodo inferiore ai quattro mesi.
-Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del
-27 mag. 2011 (RU 2011 4127).
 
 7
 
@@ -419,6 +409,12 @@ Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del
 
 Migrazione
 
+cato le misure transitorie contenute nel presente paragrafo e ha comunicato al Comitato misto l’intenzione di continuare ad applicarle, può continuare a farlo fino a
+cinque anni dopo l’entrata in vigore del suddetto Protocollo. In assenza di una tale
+comunicazione, il periodo transitorio cessa alla fine del periodo di due anni di cui
+nel primo comma.14
+Alla fine del periodo transitorio definito nel presente paragrafo, cessano di applicarsi
+tutte le restrizioni di cui al presente paragrafo.
 (3) A decorrere dall’entrata in vigore del presente Accordo, e al massimo fino al
 termine del quinto anno, la Svizzera riserva ogni anno, nell’ambito dei suoi contingenti globali, i seguenti quantitativi minimi di nuove carte di soggiorno a lavoratori
 dipendenti e autonomi della Comunità europea: 15 000 carte di soggiorno di durata
@@ -459,21 +455,15 @@ anno
 19 200
 22 600
 
-(3b.)17 Dall’entrata in vigore del Protocollo al presente Accordo relativo alla partecipazione, in qualità di parti contraenti, della Repubblica di Bulgaria e della Romania e fino alla fine del periodo definito al paragrafo 1b, la Svizzera riserva su base
-annuale (pro rata temporis), nell’ambito dei suoi contingenti globali per i Paesi
-terzi, per i lavoratori dipendenti in Svizzera e per i lavoratori autonomi che sono
-cittadini di questi nuovi Stati membri, un quantitativo minimo di nuovi permessi di
-soggiorno18 conformemente alla tabella seguente:
+14
 15
 
 16
 
-17
-
-18
-
 8
 
+Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del
+27 mag. 2011 (RU 2011 4127).
 Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
 libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il
 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
@@ -482,18 +472,16 @@ all’art. 10 dell’Acc., riservati ai lavoratori dipendenti e autonomi che son
 Stati membri al momento della firma dell’Acc. (21 giu. 1999) o cittadini della Repubblica
 di Cipro o della Repubblica di Malta. Queste carte di soggiorno sono anche in aggiunta rispetto alle carte di soggiorno concesse in base ad accordi bilaterali esistenti di scambi di
 tirocinanti.
-Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
-e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
-e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
-Questi permessi sono rilasciati in aggiunta rispetto ai contingenti di cui all’art. 10
-dell’accordo, riservati ai lavoratori dipendenti e autonomi che sono cittadini degli Stati
-membri al momento della firma dell’accordo (21 giu. 1999) o degli Stati membri che sono
-diventati parti contraenti del presente accordo in virtù del protocollo del 2004. Questi
 
 0.142.112.681
 
 Libera circolazione delle persone. Acc. con la CE
 
+(3b.)17 Dall’entrata in vigore del Protocollo al presente Accordo relativo alla partecipazione, in qualità di parti contraenti, della Repubblica di Bulgaria e della Romania e fino alla fine del periodo definito al paragrafo 1b, la Svizzera riserva su base
+annuale (pro rata temporis), nell’ambito dei suoi contingenti globali per i Paesi
+terzi, per i lavoratori dipendenti in Svizzera e per i lavoratori autonomi che sono
+cittadini di questi nuovi Stati membri, un quantitativo minimo di nuovi permessi di
+soggiorno18 conformemente alla tabella seguente:
 Fino al
 
 Numero di permessi di soggiorno
@@ -537,24 +525,25 @@ inferiore a un anno.
 (4a)19 Alla fine del periodo descritto al paragrafo 1a e nel presente paragrafo, e fino
 a 12 anni dopo l’entrata in vigore dell’accordo, sono applicabili le disposizioni
 dell’articolo 10, paragrafo 4 dell’accordo.
-In caso di gravi perturbazioni del mercato del lavoro o di un rischio in tal senso, la
-Svizzera e ogni nuovo Stato membro che ha applicato misure transitorie comunica
-tali circostanze al Comitato misto entro il 31 maggio 2009. In tal caso, il paese che
-ha effettuato tale comunicazione può continuare ad applicare ai lavoratori impiegati
-sul suo territorio le misure di cui ai paragrafi 1a, 2a e 3a fino al 30 aprile 201120.
-In questo caso il numero annuo di carte di soggiorno di cui al paragrafo 1a è il
-seguente:
+
+17
+
+18
 
 19
 
-20
-
+Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
+e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
+e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
+Questi permessi sono rilasciati in aggiunta rispetto ai contingenti di cui all’art. 10
+dell’accordo, riservati ai lavoratori dipendenti e autonomi che sono cittadini degli Stati
+membri al momento della firma dell’accordo (21 giu. 1999) o degli Stati membri che sono
+diventati parti contraenti del presente accordo in virtù del protocollo del 2004. Questi
 permessi sono anche in aggiunta rispetto a quelli concessi in base ad accordi bilaterali
 esistenti di scambi di tirocinanti, conclusi tra la Svizzera e i nuovi Stati membri.
 Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
 libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il
 17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
-Prorogato fino a detta data dalla notifica del 29 mag 2009 (RU 2009 3075).
 
 9
 
@@ -562,6 +551,13 @@ Prorogato fino a detta data dalla notifica del 29 mag 2009 (RU 2009 3075).
 
 Migrazione
 
+In caso di gravi perturbazioni del mercato del lavoro o di un rischio in tal senso, la
+Svizzera e ogni nuovo Stato membro che ha applicato misure transitorie comunica
+tali circostanze al Comitato misto entro il 31 maggio 2009. In tal caso, il paese che
+ha effettuato tale comunicazione può continuare ad applicare ai lavoratori impiegati
+sul suo territorio le misure di cui ai paragrafi 1a, 2a e 3a fino al 30 aprile 201120.
+In questo caso il numero annuo di carte di soggiorno di cui al paragrafo 1a è il
+seguente:
 Fino al
 
 Numero di carte di soggiorno
@@ -603,6 +599,26 @@ comunicazione può continuare ad applicare ai lavoratori impiegati sul suo terri
 le misure di cui ai paragrafi 1b, 2b e 3b fino a sette anni dall’entrata in vigore del
 suddetto Protocollo. In questo caso, il numero annuo di permessi di soggiorno di cui
 al paragrafo 1b è il seguente:
+
+20
+21
+
+22
+
+10
+
+Prorogato fino a detta data dalla notifica del 29 mag 2009 (RU 2009 3075).
+Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
+libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il
+17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
+Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
+e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
+e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
+
+0.142.112.681
+
+Libera circolazione delle persone. Acc. con la CE
+
 Fino al
 
 Numero di permessi di soggiorno
@@ -625,24 +641,7 @@ settimo anno
 (5) Le disposizioni transitorie dei paragrafi da 1 a 4, segnatamente quelle del paragrafo 2 relative alla priorità concessa al lavoratore integrato nel mercato regolare del
 lavoro e al controllo delle condizioni di retribuzione e di lavoro, non si applicano ai
 lavoratori dipendenti e autonomi che, all’entrata in vigore del presente Accordo,
-sono autorizzati ad esercitare un’attività economica sul territorio delle parti con21
-
-22
-
-10
-
-Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
-libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il
-17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
-Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
-e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
-e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
-traenti. Questi ultimi godono, in particolare, di una mobilità geografica e professionale. I titolari di una carta di soggiorno di durata inferiore a un anno hanno diritto al
+sono autorizzati ad esercitare un’attività economica sul territorio delle parti contraenti. Questi ultimi godono, in particolare, di una mobilità geografica e professionale. I titolari di una carta di soggiorno di durata inferiore a un anno hanno diritto al
 rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
 l’esaurimento dei contingenti. I titolari di una carta di soggiorno di durata uguale o
 superiore a un anno hanno automaticamente diritto alla proroga della propria carta di
@@ -663,17 +662,7 @@ particolare nell’articolo 7.
 (5b.)24 Le disposizioni transitorie dei paragrafi 1b, 2b, 3b e 4c, segnatamente quelle
 del paragrafo 2b relative alla priorità concessa al lavoratore integrato nel mercato
 regolare del lavoro e al controllo delle condizioni di retribuzione e di lavoro, non si
-applicano ai lavoratori dipendenti e autonomi che, all’entrata in vigore del Protocollo al presente Accordo relativo alla partecipazione, in qualità di parti contraenti,
-della Repubblica di Bulgaria e della Romania, sono autorizzati ad esercitare
-un’attività economica sul territorio delle parti contraenti. Questi lavoratori godono,
-in particolare, di una mobilità geografica e professionale.
-I titolari di un permesso di soggiorno di durata inferiore a un anno hanno diritto al
-rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
-l’esaurimento dei limiti quantitativi. I titolari di un permesso di soggiorno di durata
-uguale o superiore a un anno hanno automaticamente diritto alla proroga del proprio
-permesso di soggiorno. Di conseguenza, a decorrere dall’entrata in vigore del suddetto Protocollo, questi lavoratori, dipendenti e autonomi, godranno dei diritti con-
-
-23
+applicano ai lavoratori dipendenti e autonomi che, all’entrata in vigore del Proto23
 
 24
 
@@ -690,7 +679,15 @@ e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 
 Migrazione
 
-nessi alla libera circolazione delle persone stabilite specificati nelle disposizioni di
+collo al presente Accordo relativo alla partecipazione, in qualità di parti contraenti,
+della Repubblica di Bulgaria e della Romania, sono autorizzati ad esercitare
+un’attività economica sul territorio delle parti contraenti. Questi lavoratori godono,
+in particolare, di una mobilità geografica e professionale.
+I titolari di un permesso di soggiorno di durata inferiore a un anno hanno diritto al
+rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
+l’esaurimento dei limiti quantitativi. I titolari di un permesso di soggiorno di durata
+uguale o superiore a un anno hanno automaticamente diritto alla proroga del proprio
+permesso di soggiorno. Di conseguenza, a decorrere dall’entrata in vigore del suddetto Protocollo, questi lavoratori, dipendenti e autonomi, godranno dei diritti connessi alla libera circolazione delle persone stabilite specificati nelle disposizioni di
 base del presente Accordo, in particolare all’articolo 7.
 (6) La Svizzera comunica regolarmente e tempestivamente al Comitato misto le statistiche e le informazioni utili, comprese le misure d’applicazione delle disposizioni
 del paragrafo 2. Ciascuna delle parti contraenti può chiedere che la situazione venga
@@ -726,18 +723,17 @@ Comitato misto
 (1) Viene istituito un Comitato misto, composto dai rappresentanti delle parti contraenti, responsabile della gestione e della corretta applicazione dell’Accordo. Esso
 formula raccomandazioni a tal fine e prende decisioni nei casi previsti dall’Accordo.
 Il Comitato misto si pronuncia all’unanimità.
-(2) In caso di gravi difficoltà di ordine economico o sociale, il Comitato misto si
-riunisce, su richiesta di una delle parti contraenti, al fine di esaminare le misure adeguate per porre rimedio alla situazione. Il Comitato misto può decidere le misure da
-adottare entro 60 giorni dalla data della richiesta. Tale termine può essere prorogato
-dal Comitato misto. La portata e la durata delle misure si limitano a quanto strettamente indispensabile per porre rimedio alla situazione. Le misure prescelte devono
-perturbare il meno possibile il funzionamento del presente Accordo.
-
 12
 
 Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
+(2) In caso di gravi difficoltà di ordine economico o sociale, il Comitato misto si
+riunisce, su richiesta di una delle parti contraenti, al fine di esaminare le misure adeguate per porre rimedio alla situazione. Il Comitato misto può decidere le misure da
+adottare entro 60 giorni dalla data della richiesta. Tale termine può essere prorogato
+dal Comitato misto. La portata e la durata delle misure si limitano a quanto strettamente indispensabile per porre rimedio alla situazione. Le misure prescelte devono
+perturbare il meno possibile il funzionamento del presente Accordo.
 (3) Ai fini della corretta esecuzione dell’Accordo, le parti contraenti procedono
 regolarmente a scambi di informazioni e, su richiesta di una di esse, si consultano in
 sede di Comitato misto.
@@ -776,6 +772,12 @@ modifica della propria normativa interna, o non appena sopravvenga un cambiament
 ricorso giurisdizionale di diritto interno in un settore disciplinato dal presente
 Accordo, la parte contraente in questione ne informa l’altra attraverso il Comitato
 misto.
+13
+
+0.142.112.681
+
+Migrazione
+
 (2) Il Comitato misto procede a uno scambio di opinioni sulle implicazioni di una
 siffatta modifica per il corretto funzionamento dell’Accordo.
 Art. 18
@@ -784,12 +786,6 @@ Riesame
 
 Qualora una parte contraente desideri un riesame del presente Accordo, presenta una
 proposta a tal fine al Comitato misto. Le modifiche del presente Accordo entrano in
-13
-
-0.142.112.681
-
-Migrazione
-
 vigore dopo la conclusione delle rispettive procedure interne, ad eccezione delle
 modifiche degli allegati II e III, che sono decise dal Comitato misto e possono
 entrare in vigore subito dopo la decisione.
@@ -829,7 +825,14 @@ delle imposte o a prevenire l’evasione fiscale conformemente alle disposizioni
 normativa tributaria nazionale di una parte contraente o agli accordi tra la Svizzera,
 da un lato, e uno o più Stati membri della Comunità europea, dall’altro, volti ad
 evitare la doppia imposizione, oppure di altre intese fiscali.
+
+14
+
+Libera circolazione delle persone. Acc. con la CE
+
 Art. 22
+
+0.142.112.681
 
 Relazione con gli accordi bilaterali in settori diversi dalla sicurezza
 sociale e dalla doppia imposizione
@@ -838,13 +841,6 @@ sociale e dalla doppia imposizione
 sugli accordi tra la Svizzera, da un lato, e uno o più Stati membri della Comunità
 europea, dall’altro, quali ad esempio quelli riguardanti i privati, gli operatori economici, la cooperazione transfrontaliera o il piccolo traffico frontaliero, nella misura
 in cui gli stessi siano compatibili con il presente Accordo.
-
-14
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 (2) In caso di incompatibilità tra tali accordi e il presente Accordo, prevale quest’ultimo.
 Art. 23
 
@@ -895,18 +891,12 @@ Accordo su alcuni aspetti relativi agli appalti pubblici29,
 Accordo sulla cooperazione scientifica e tecnologica30.
 
 (2) Il presente Accordo è concluso per un periodo iniziale di sette anni. Esso è rinnovato per un periodo indeterminato a meno che la Comunità europea o la Svizzera
-non notifichino il contrario all’altra parte contraente prima che scada il periodo iniziale31. In caso di notifica, si applicano le disposizioni del paragrafo 4.
-(3) La Comunità europea e la Svizzera possono denunciare il presente Accordo
-notificando la decisione all’altra parte contraente. In caso di notifica, si applicano le
-disposizioni del paragrafo 4.
-
 25
 26
 27
 28
 29
 30
-31
 
 RS 0.748.127.192.68
 RS 0.740.72
@@ -914,8 +904,6 @@ RS 0.916.026.81
 RS 0.946.526.81
 RS 0.172.052.68
 RS 0.420.513.1
-Questo Accordo è rinnovato per un periodo indeterminato (vedi l’art. 1 del DF del
-13 giu. 2008 – RU 2009 2411).
 
 15
 
@@ -923,13 +911,22 @@ Questo Accordo è rinnovato per un periodo indeterminato (vedi l’art. 1 del DF
 
 Migrazione
 
+non notifichino il contrario all’altra parte contraente prima che scada il periodo iniziale31. In caso di notifica, si applicano le disposizioni del paragrafo 4.
+(3) La Comunità europea e la Svizzera possono denunciare il presente Accordo
+notificando la decisione all’altra parte contraente. In caso di notifica, si applicano le
+disposizioni del paragrafo 4.
 (4) I sette accordi di cui al paragrafo 1 cessano di applicarsi dopo sei mesi dal ricevimento della notifica relativa al mancato rinnovo di cui al paragrafo 2 o alla denuncia di cui al paragrafo 3.
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove, in duplice
 esemplare, nelle lingue danese, finlandese, francese, greca, inglese, italiana, olandese, portoghese, spagnola, svedese e tedesca, ciascun testo facente ugualmente
 fede.
 (Seguono le firme)
 
+31
+
 16
+
+Questo Accordo è rinnovato per un periodo indeterminato (vedi l’art. 1 del DF del
+13 giu. 2008 – RU 2009 2411).
 
 Libera circolazione delle persone. Acc. con la CE
 
@@ -2770,11 +2767,11 @@ recante modifica dell’allegato II della direttiva 2005/36/CE del Parlamento eu
 52
 
 Nuovo testo giusta l’art. 1 della Dec. n. 2/2011 del Comitato misto UE-Svizzera, del
-30 set. 2011, approvata dall’AF il 14 dic. 2012, in vigore a titolo provvisorio dal
-1° nov. 2011 ed in vigore definitivamente dal 1° set. 2013 (RU 2011 4859, 2013 2415
-3033; FF 2012 3915). La Svizzera applica senza restrizione i diritti acquisiti previsti dalla
-direttiva 2005/36/CE alle condizioni stabilite nella presente Dec. e nell’all. (art. 2 di detta
-Dec.).
+30 set. 2011, approvata dall’AF il 14 dic. 2012 (RU 2011 4859, 2013 2415 3033; FF 2012
+3915). La Svizzera applica senza restrizione i diritti acquisiti previsti dalla direttiva
+2005/36/CE alle condizioni stabilite nella presente Dec. e nell’all. (art. 2 di detta Dec.)
+Aggiornato dall’art. 1 della Dec. n. 1/2015 del Comitato misto UE-Svizzera, dell’8 giu.
+2015, in vigore dall’8 giu. 2015 (RU 2015 2497).
 
 Libera circolazione delle persone. Acc. con la CE
 
@@ -2841,6 +2838,16 @@ professionali (GU L 271 del 16.10.2007, pag. 18),
 
 0.142.112.681
 –
+–
+
+–
+
+–
+–
+–
+–
+–
+–
 
 b.
 
@@ -2850,6 +2857,25 @@ Migrazione
 
 rettifica della direttiva 2005/36/CE del Parlamento europeo e del Consiglio, del 7 settembre 2005, relativa al riconoscimento delle qualifiche
 professionali (GU L 93 del 4.4.2008, pag. 28).
+regolamento (UE) n. 623/2012 della Commissione, dell’11 luglio 2012,
+che modifica l’allegato II della direttiva 2005/36/CE del Parlamento
+europeo e del Consiglio relativa al riconoscimento delle qualifiche professionali (GU L 180 del 12.7.2012, pag. 9),
+comunicazione della Commissione – Notifica delle associazioni o degli
+organismi professionali che soddisfano le condizioni dell’articolo 3,
+paragrafo 2, elencati all’allegato I della direttiva 2005/36/CE (GU
+C 182 del 23.6.2011, pag. 1),
+comunicazione della Commissione – Notifica dei titoli di formazione –
+direttiva 2005/36/CE relativa al riconoscimento delle qualifiche professionali (allegato V) (GU C 183 del 24.6.2011, pag. 1),
+comunicazione della Commissione – Notifica dei titoli di formazione –
+direttiva 2005/36/CE relativa al riconoscimento delle qualifiche professionali (allegato V) (GU C 367 del 16.12.2011, pag. 5),
+comunicazione della Commissione – Notifica dei titoli di formazione –
+direttiva 2005/36/CE relativa al riconoscimento delle qualifiche professionali (allegato V) (GU C 244 del 14.8.2012, pag. 1),
+comunicazione della Commissione – Notifica dei titoli di formazione –
+direttiva 2005/36/CE relativa al riconoscimento delle qualifiche professionali (allegato V) (GU C 396 del 21.12.2012, pag. 1),
+comunicazione della Commissione – Notifica dei titoli di formazione –
+direttiva 2005/36/CE relativa al riconoscimento delle qualifiche professionali (allegato V) (GU C 183 del 28.6.2013, pag. 4),
+comunicazione della Commissione – Notifica dei titoli di formazione –
+direttiva 2005/36/CE relativa al riconoscimento delle qualifiche professionali (allegato V) (GU C 301 del 17.10.2013, pag. 1).
 
 Ai fini del presente accordo, la direttiva 2005/36/CE è così adattata:
 1. le procedure di cui ai seguenti articoli della direttiva non si applicano
@@ -2864,7 +2890,22 @@ tra una prova attitudinale o un tirocinio d’adattamento,
 – articolo 15, paragrafi 2 e 5 – procedura di adozione o di revoca di
 piattaforme comuni,
 – articolo 20 – procedura di modifica dell’allegato IV della direttiva,
-– articolo 21, paragrafo 6, secondo comma – procedura di aggiornamento delle conoscenze e delle competenze,
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
+–
+
+2.
+
+3.
+
+4.
+
+c.
+
+articolo 21, paragrafo 6, secondo comma – procedura di aggiornamento delle conoscenze e delle competenze,
 – articolo 21, paragrafo 7 – procedura di modifica dell’allegato V
 della direttiva,
 – articolo 25, paragrafo 5 – procedura di aggiornamento della durata
@@ -2882,21 +2923,9 @@ l’aggiornamento della formazione dei farmacisti,
 – articolo 46, paragrafo 2 – procedura per l’aggiornamento delle
 conoscenze e delle competenze degli architetti,
 – Articolo 61 – clausola di deroga
-2. L’articolo 56, paragrafi 3 e 4, è attuato come segue:
+L’articolo 56, paragrafi 3 e 4, è attuato come segue:
 La Commissione comunica agli Stati membri le informazioni relative
-alle autorità competenti designate dalla Svizzera, non appena la Sviz-
-
-Libera circolazione delle persone. Acc. con la CE
-
-3.
-
-4.
-
-c.
-
-0.142.112.681
-
-zera abbia informato la Commissione, inviando copia al Comitato
+alle autorità competenti designate dalla Svizzera, non appena la Svizzera abbia informato la Commissione, inviando copia al Comitato
 misto.
 L’articolo 57, secondo comma, è attuato come segue:
 Il coordinatore designato dalla Svizzera informa la Commissione ed
@@ -2912,36 +2941,41 @@ Il ciclo di formazione ha una durata di almeno 17 anni, di cui almeno
 9 anni di istruzione di base, quattro anni di istruzione e di formazione
 professionale, in parte acquisita sul posto di lavoro e in parte dispensata
 da un istituto d’insegnamento professionale, seguiti da quattro anni di
-apprendistato o tirocinio, di cui due possono essere dedicati a seguire
-un corso di insegnamento privato a tempo pieno, con un esame finale di
-formazione professionale superiore. Il titolare di tale diploma è autorizzato ad adattare lenti a contatto o a svolgere esami della vista, sia a
-titolo di lavoro autonomo che di lavoro dipendente.
-– Audioprotesista con attestato professionale federale, HörgeräteAkustiker mit eidg. Fachausweis, audioprothésiste avec brevet fédéral
-Il ciclo di formazione ha una durata di almeno 15 anni, di cui almeno
-nove anni di istruzione di base, almeno tre anni di istruzione e di formazione professionale, in parte acquisita sul posto di lavoro e in parte
-dispensata da un istituto d’insegnamento professionale, seguiti da tre
-anni di apprendistato o tirocinio, comprensivo di un corso di insegnamento privato, e con un esame finale di formazione professionale. Il
-titolare di tale attestato può esercitare questa professione, sia come
-lavoratore autonomo che dipendente.
-– Calzolaio ortopedico diplomato, diplomierter Orthopädie-Schuhmachermeister, bottier-orthopédiste diplômé
-Il ciclo di formazione ha una durata di almeno 17 anni, di cui almeno
-nove anni di istruzione di base, quattro anni di istruzione e di formazione professionale, in parte acquisita sul posto di lavoro e in parte
-dispensata da un istituto d’insegnamento professionale, seguiti da quattro anni di apprendistato o tirocinio, comprensivo di un corso di insegnamento privato, e con un esame finale di formazione professionale. Il
-titolare di tale diploma può esercitare questa professione, sia come
-lavoratore autonomo che dipendente.
-– Odontotecnico, maestro, diplomierter Zahntechnikermeister, technicien
-dentiste, maître
-
 55
 
 0.142.112.681
 
 –
 
-d.
+–
+
+–
+
+–
+
+56
 
 Migrazione
 
+apprendistato o tirocinio, di cui due possono essere dedicati a seguire
+un corso di insegnamento privato a tempo pieno, con un esame finale di
+formazione professionale superiore. Il titolare di tale diploma è autorizzato ad adattare lenti a contatto o a svolgere esami della vista, sia a
+titolo di lavoro autonomo che di lavoro dipendente.
+Audioprotesista con attestato professionale federale, HörgeräteAkustiker mit eidg. Fachausweis, audioprothésiste avec brevet fédéral
+Il ciclo di formazione ha una durata di almeno 15 anni, di cui almeno
+nove anni di istruzione di base, almeno tre anni di istruzione e di formazione professionale, in parte acquisita sul posto di lavoro e in parte
+dispensata da un istituto d’insegnamento professionale, seguiti da tre
+anni di apprendistato o tirocinio, comprensivo di un corso di insegnamento privato, e con un esame finale di formazione professionale. Il
+titolare di tale attestato può esercitare questa professione, sia come
+lavoratore autonomo che dipendente.
+Calzolaio ortopedico diplomato, diplomierter Orthopädie-Schuhmachermeister, bottier-orthopédiste diplômé
+Il ciclo di formazione ha una durata di almeno 17 anni, di cui almeno
+nove anni di istruzione di base, quattro anni di istruzione e di formazione professionale, in parte acquisita sul posto di lavoro e in parte
+dispensata da un istituto d’insegnamento professionale, seguiti da quattro anni di apprendistato o tirocinio, comprensivo di un corso di insegnamento privato, e con un esame finale di formazione professionale. Il
+titolare di tale diploma può esercitare questa professione, sia come
+lavoratore autonomo che dipendente.
+Odontotecnico, maestro, diplomierter Zahntechnikermeister, technicien
+dentiste, maître
 Il ciclo di formazione ha una durata di almeno 18 anni, di cui almeno
 nove anni di istruzione di base, quattro anni di istruzione e di formazione professionale, in parte acquisita sul posto di lavoro e in parte
 dispensata da un istituto d’insegnamento professionale, seguiti da cinque anni di apprendistato o tirocinio, comprensivo di un corso di insegnamento privato, e con un esame finale di formazione professionale
@@ -2953,6 +2987,12 @@ nove anni di istruzione di base, quattro anni di istruzione e di formazione prof
 dispensata da un istituto d’insegnamento professionale, seguiti da cinque anni di apprendistato o tirocinio, comprensivo di un corso di insegnamento privato, e con un esame finale di formazione professionale
 superiore. Il titolare di tale attestato può esercitare questa professione,
 sia come lavoratore autonomo che dipendente.»
+
+Libera circolazione delle persone. Acc. con la CE
+
+d.
+
+0.142.112.681
 
 All’allegato II, punto 4, della direttiva è aggiunto il testo seguente:
 «in Svizzera:
@@ -2968,12 +3008,6 @@ Il ciclo di formazione ha una durata di almeno 15 anni, di cui almeno
 nove anni di istruzione di base, quattro anni di istruzione e di formazione professionale, in parte acquisita sul posto di lavoro e in parte dispensata da un istituto d’insegnamento professionale, oppure
 un’esperienza professionale di quattro anni, seguiti da due anni di corsi
 di studio e di esperienza a titolo di apprendistato e da un esame professionale finale. Il titolare di tale attestato può esercitare questa professione a titolo indipendente.»
-
-56
-
-0.142.112.681
-
-Libera circolazione delle persone. Acc. con la CE
 
 e.
 
@@ -3042,27 +3076,41 @@ Svizzera
 Diploma di medico
 specialista
 
-Dipartimento federale
-dell’interno e Federazione
+Dipartimento federale dell’interno 1° giugno
+e Federazione
+2002
 dei medici svizzeri
 
-1° giugno
-2002
+57
+
+0.142.112.681
+
+Paese
+
+Migrazione
+
+Titolo di formazione
+
+Ente che rilascia il titolo
+di formazione
 
 Diplom als Facharzt
 
-Eidgenössisches Departement des Innern und
-Verbindung der Schweizer
-Ärztinnen und Ärzte
+Eidgenössisches Departement des
+Innern und
+Verbindung der Schweizer Ärztinnen und Ärzte
 
 Diplôme de médecin
 spécialiste
 
-Département fédéral de
-l’intérieur et Fédération
+Département fédéral de l’intérieur
+et Fédération
 des médecins suisses
-»
 
+Data di
+riferimento
+
+»
 g.
 
 Nell’allegato V, punto 5.1.3., della direttiva è aggiunto il testo seguente:
@@ -3079,19 +3127,9 @@ Svizzera
 Anestesiologia
 Anästhesiologie
 Anesthésiologie
-
-57
-
-0.142.112.681
-
-Paese
-
-Migrazione
-
-Denominazione
-
 Chirurgia generale
 Durata minima della specializzazione: 5 anni
+
 Svizzera
 
 Chirurgia
@@ -3113,14 +3151,24 @@ Svizzera
 Ginecologia e ostetricia
 Gynäkologie und Geburtshilfe
 Gynécologie et obstétrique
-Medicina interna
+Medicina interna generale
 Durata minima della specializzazione: 5 anni
+
+58
+
+Libera circolazione delle persone. Acc. con la CE
+
+Paese
 
 Svizzera
 
-Medicina interna
-Innere Medizin
-Médecine interne
+0.142.112.681
+
+Denominazione
+
+Medicina interna generale
+Allgemeine Innere Medizin
+Médecine interne générale
 Oftalmologia
 Durata minima della specializzazione: 3 anni
 
@@ -3138,27 +3186,16 @@ Otorinolaringoiatria
 Oto-Rhino-Laryngologie
 Oto-rhino-laryngologie
 Pediatria
-
 Durata minima della specializzazione: 4 anni
 
 Svizzera
 
-58
-
 Pediatria
 Kinder- und Jugendmedizin
 Pédiatrie
-
-Libera circolazione delle persone. Acc. con la CE
-
-Paese
-
-0.142.112.681
-
-Denominazione
-
 Malattie dell’apparato respiratorio
 Durata minima della specializzazione: 4 anni
+
 Svizzera
 
 Pneumologia
@@ -3174,6 +3211,16 @@ Urologie
 Urologie
 Ortopedia
 Durata minima della specializzazione: 5 anni
+
+59
+
+0.142.112.681
+
+Migrazione
+
+Paese
+
+Denominazione
 
 Svizzera
 
@@ -3212,19 +3259,9 @@ Svizzera
 Radiologia
 Radiologie
 Radiologie
-
-59
-
-0.142.112.681
-
-Paese
-
-Migrazione
-
-Denominazione
-
 Radioterapia
 Durata minima della specializzazione: 4 anni
+
 Svizzera
 
 Radio-oncologia/radioterapia
@@ -3233,14 +3270,24 @@ Radio-oncologie/radiothérapie
 Chirurgia plastica
 Durata minima della specializzazione: 5 anni
 
+60
+
+Libera circolazione delle persone. Acc. con la CE
+
+Paese
+
+Denominazione
+
 Svizzera
 
 Chirurgia plastica, ricostruttiva ed estetica
+
+0.142.112.681
+
 Plastische, Rekonstruktive und Ästhetische Chirurgie
 Chirurgie plastique, reconstructive et esthétique
 Chirurgia toracica
 Durata minima della specializzazione: 5 anni
-
 Svizzera
 
 Chirurgia del cuore e dei vasi toracici
@@ -3275,23 +3322,23 @@ Durata minima della specializzazione: 4 anni
 
 Svizzera
 
-60
-
 Reumatologia
 Rheumatologie
 Rhumatologie
+Ematologia generale
+Durata minima della specializzazione: 3 anni
 
-Libera circolazione delle persone. Acc. con la CE
-
-Paese
+61
 
 0.142.112.681
 
-Denominazione
+Paese
 
-Ematologia generale
-Durata minima della specializzazione: 3 anni
 Svizzera
+
+Migrazione
+
+Denominazione
 
 Ematologia
 Hämatologie
@@ -3339,22 +3386,22 @@ Psychiatrie et psychothérapie d’enfants et d’adolescents
 Malattie renali
 Durata minima della specializzazione: 4 anni
 
-Svizzera
+62
 
-Nefrologia
-Nephrologie
-Néphrologie
-
-61
-
-0.142.112.681
+Libera circolazione delle persone. Acc. con la CE
 
 Paese
 
-Migrazione
-
 Denominazione
 
+Svizzera
+
+Nefrologia
+
+0.142.112.681
+
+Nephrologie
+Néphrologie
 Malattie infettive
 Durata minima della specializzazione: 4 anni
 Svizzera
@@ -3397,7 +3444,17 @@ Allergologie et immunologie clinique
 Medicina nucleare
 Durata minima della specializzazione: 4 anni
 
+63
+
+0.142.112.681
+
+Paese
+
 Svizzera
+
+Migrazione
+
+Denominazione
 
 Medicina nucleare
 Nuklearmedizin
@@ -3411,14 +3468,24 @@ Svizzera
 Chirurgia oro-maxillo-facciale
 Mund-, Kiefer- und Gesichtschirurgie
 Chirurgie orale et maxillo-faciale
+Oncologia medica
+Durata minima della specializzazione: 5 anni
+
+Svizzera
+
+Oncologia medica
+Medizinische Onkologie
+Oncologie médicale
+Genetica medica
+Durata minima della specializzazione: 4 anni
+
+Svizzera
+
+Genetica medica
+Medizinische Genetik
+Génétique médicale
+
 »
-
-62
-
-0.142.112.681
-
-Libera circolazione delle persone. Acc. con la CE
-
 h.
 
 Nell’allegato V, punto 5.1.4., della direttiva è aggiunto il testo seguente:
@@ -3452,7 +3519,14 @@ Diplôme de médecin
 praticien
 
 Médecin praticien
+
 »
+
+64
+
+0.142.112.681
+
+Libera circolazione delle persone. Acc. con la CE
 
 i.
 
@@ -3478,12 +3552,6 @@ diplomato
 
 Scuole che propongono dei cicli di
 formazione riconosciuti dallo Stato
-Schulen, die staatlich anerkannte
-Bildungsgänge
-durchführen
-Ecoles qui proposent des filières de
-formation reconnues
-par l’Etat
 
 Infermiera,
 infermiere
@@ -3491,45 +3559,101 @@ infermiere
 1° giugno
 2002
 
-Scuole che propongono dei cicli di
-formazione riconosciuti dallo Stato
+Diplomierte
+Pflegefachfrau,
+diplomierter
+Pflegefachmann
+
 Schulen, die staatlich anerkannte
 Bildungsgänge
 durchführen
+
+Pflegefachfrau,
+Pflegefachmann
+
+Infirmière diplômée et infirmier
+diplômé
+
+Ecoles qui proposent des filières de
+formation reconnues
+par l’Etat
+
+Infirmière,
+infirmier
+
+2. Bachelor
+of Science in cure
+infermieristiche
+
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
+
+Infermiera,
+infermiere
+
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+
+Pflegefachfrau,
+Pflegefachmann
+
 Ecoles qui proposent des filières
 de formation
 reconnues par
 l’Etat
 
+Infirmière,
+infirmier
+
+Scuole specializzate
+superiori che
+propongono dei cicli
+di formazione
+riconosciuti dallo
+Stato
+
 Infermiera,
 infermiere
 
-Diplomierte
-Pflegefachfrau,
-diplomierter
-Pflegefachmann
-Infirmière diplômée et infirmier
-diplômé
-2. Bachelor
-of Science in cure
-infermieristiche
+Svizzera
 
-Pflegefachfrau,
-Pflegefachmann
-Infirmière,
-infirmier
+3. Infermiera
+diplomata SSS,
+infermiere diplomato
+SSS
+
+Diplomierte
+Pflegefachfrau HF,
+diplomierter Pflegefachmann HF
+Infirmière diplômée
+ES, infirmier
+diplômé ES
+
+Höhere Fachschulen,
+die staatlich
+anerkannte
+Bildungsgänge
+durchführen
+Ecoles supérieures
+qui proposent des
+filières de formation
+reconnues par l’Etat
 
 30 settembre
 2011
 
+1° giugno
+2002
+
 Pflegefachfrau,
 Pflegefachmann
-Infirmière,
-infirmier
+
+Infirmière, infirmier
 
 »
 
-63
+65
 
 0.142.112.681
 j.
@@ -3620,21 +3744,13 @@ Diplom für
 Kieferorthopädie
 
 Eidgenössisches Departement
-des Innern und Schweizerische
-Zahnärzte-Gesellschaft
+des Innern und Schweizerische Zahnärzte-Gesellschaft
 
 Diplôme fédéral
 d’orthodontiste
 
 Département fédéral de
-l’intérieur et Société Suisse
-d’Odonto-stomatologie
-
-64
-
-0.142.112.681
-
-Libera circolazione delle persone. Acc. con la CE
+l’intérieur et Société Suisse d’Odontostomatologie
 
 Chirurgia odontostomatologica
 Paese
@@ -3662,16 +3778,21 @@ Diplom für
 Oralchirurgie
 
 Eidgenössisches Departement
-des Innern und Schweizerische
-Zahnärzte-Gesellschaft
+des Innern und Schweizerische Zahnärzte-Gesellschaft
 
 Diplôme fédéral
 de chirurgie orale
 
 Département fédéral de
-l’intérieur et Société Suisse
-d’Odonto-stomatologie
+l’intérieur et Société Suisse d’Odontostomatologie
+
 »
+
+66
+
+0.142.112.681
+
+Libera circolazione delle persone. Acc. con la CE
 
 l.
 
@@ -3716,13 +3837,6 @@ riferimento
 2002
 
 »
-
-65
-
-0.142.112.681
-
-Migrazione
-
 m. Nell’allegato V, punto 5.5.2., della direttiva è aggiunto il testo seguente:
 «
 Paese
@@ -3739,17 +3853,14 @@ riferimento
 
 Svizzera
 
-Levatrice
+1. Levatrice
 diplomata
 
-Scuole che propongono dei cicli di
-formazione riconosciuti dallo Stato
-Schulen, die staatlich anerkannte
-Bildungsgänge
-durchführen
-Ecoles qui proposent des filières de
-formation reconnues
-par l’Etat
+Scuole che
+propongono dei
+cicli di formazione
+riconosciuti dallo
+Stato
 
 Levatrice
 
@@ -3761,7 +3872,63 @@ Hebamme
 Sage-femme
 diplômée
 
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+Ecoles qui proposent des filières de
+formation reconnues par l’Etat
+
 Hebamme
+
+Sage-femme
+
+2. [Bachelor of
+Levatrice
+Scuole che
+Science [Name of the propongono dei
+UAS] in Midwifery] cicli di formazione
+riconosciuti dallo
+«Bachelor of Science Stato
+HES-SO de Sagefemme» (Bachelor of Schulen, die staatlich anerkannte
+Science HES-SO in
+Bildungsgänge
+Midwifery)
+durchführen
+«Bachelor of Science
+Hebamme
+Ecoles qui
+BFH Hebamme»
+(Bachelor of Science proposent des
+filières de
+BFH in Midwifery)
+formation
+«Bachelor of Science reconnues par l’Etat
+ZFH Hebamme»
+
+1° giugno
+2002
+
+67
+
+0.142.112.681
+
+Paese
+
+Titolo di formazione
+
+Migrazione
+
+Ente che rilascia il titolo
+di formazione
+
+(Bachelor of Science
+ZHAW in
+Midwifery)
+
+Titolo professionale
+
+Data di
+riferimento
 
 Sage-femme
 
@@ -3807,13 +3974,6 @@ riferimento
 2002
 
 »
-
-66
-
-0.142.112.681
-
-Libera circolazione delle persone. Acc. con la CE
-
 o.
 
 Nell’allegato V, punto 5.7.1., della direttiva è aggiunto il testo seguente:
@@ -3825,14 +3985,6 @@ Titolo di formazione
 
 Ente che rilascia il titolo
 di formazione
-
-Certificato che
-accompagna il titolo
-di formazione
-
-Anno
-accademico di
-riferimento
 
 Svizzera
 
@@ -3877,6 +4029,16 @@ Fachhochschule (BFH)
 
 2007–2008
 
+68
+
+Certificato che
+accompagna il titolo
+di formazione
+
+Anno
+accademico di
+riferimento
+
 Master of Arts FHNW Fachhochschule
 in Architektur
 Nordwestschweiz
@@ -3896,9 +4058,34 @@ Fachhochschule Zentralschweiz (FHZ)
 2007–2008
 
 Master of Arts ZFH
-in Architektur
 
 Zürcher Fachhochschule (ZFH),
+
+–
+
+2007–2008
+
+0.142.112.681
+
+Libera circolazione delle persone. Acc. con la CE
+
+Paese
+
+Titolo di formazione
+
+Ente che rilascia il titolo
+di formazione
+
+Certificato che
+accompagna il titolo
+di formazione
+
+Anno
+accademico di
+riferimento
+
+in Architektur
+
 Zürcher Hochschule
 für Angewandte
 Wissenschaften
@@ -3908,36 +4095,26 @@ Architektur,
 Gestaltung und
 Bauingenieurwesen
 
-–
-
-2007–2008
-
 Master of Science
 MSc in Architecture,
-Architecte (arch.
-dipl. EPF)
 
 Ecole Polytechnique
 Fédérale de Lausanne
 
 2007–2008
 
-Master of Science
-ETH in Architektur,
-«MSc ETH Arch»
-
 Eidgenössische Technische Hochschule Zürich
 
 2007–2008
 
+Architecte (arch.
+dipl. EPF)
+Master of Science
+ETH in Architektur,
+«MSc ETH Arch»
+
 »
-
-67
-
-0.142.112.681
 p.
-
-Migrazione
 
 Nell’allegato VI della direttiva è aggiunto il testo seguente:
 
@@ -3952,20 +4129,21 @@ di riferimento
 Svizzera
 
 1. arch. dipl. PF
-Dipl. Arch. ETH,
-arch. dipl. EPF,
 
 2004–2005
 
+Dipl. Arch. ETH,
+arch. dipl. EPF,
 2. Architecte diplômé EAUG
 
 2004–2005
 
 3. Architetto REG A
-Architekt REG A
-Architecte REG A
 
 2004–2005
+
+Architekt REG A
+Architecte REG A
 
 »
 2 a.
@@ -3978,40 +4156,43 @@ modificata da:
 – 1 85 I: Atto relativo alle condizioni di adesione del Regno di Spagna e
 della Repubblica portoghese ed agli adattamenti dei trattati (GU L 302
 del 15.11.1985, pag. 160),
-– Decisione 95/1/CE, Euratom, CECA del Consiglio dell’Unione europea, del 1º gennaio 1995, recante adattamento degli Atti relativi all’adesione di nuovi Stati membri all’Unione europea (GU L 1 dell’1.1.1995,
+– Decisione 95/1/CE, Euratom, CECA del Consiglio dell’Unione europea, del 1º gennaio 1995, recante adattamento degli Atti relativi all’ade-
+
+69
+
+0.142.112.681
+
+–
+
+–
+
+Migrazione
+
+sione di nuovi Stati membri all’Unione europea (GU L 1 dell’1.1.1995,
 pag. 1),
-– 1 2003 T: Atto relativo alle condizioni di adesione della Repubblica
+1 2003 T: Atto relativo alle condizioni di adesione della Repubblica
 ceca, della Repubblica di Estonia, della Repubblica di Cipro, della
 Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica
 di Ungheria, della Repubblica di Malta, della Repubblica di Polonia,
 della Repubblica di Slovenia e della Repubblica slovacca e agli adattamenti dei trattati sui quali si fonda l’Unione europea (GU L 236 del
 23.9.2003, pag. 33),
-– Direttiva 2006/100/CE del Consiglio, del 20 novembre 2006, che adegua determinate direttive sulla libera circolazione delle persone, a
+Direttiva 2006/100/CE del Consiglio, del 20 novembre 2006, che adegua determinate direttive sulla libera circolazione delle persone, a
 motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 20.12.2006, pag. 141).
 
 b.
 
-68
-
 Ai fini del presente accordo, la direttiva 77/249/CEE è così modificata:
 1) all’articolo 1, paragrafo 2, è aggiunto il testo seguente:
 «Svizzera:
 Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
-
-Libera circolazione delle persone. Acc. con la CE
-
-2)
-
-3 a.
-
-0.142.112.681
-
 Avocat
 Avvocato».
-L’articolo 8 non si applica. Tuttavia, il coordinatore svizzero designato
+2) L’articolo 8 non si applica. Tuttavia, il coordinatore svizzero designato
 dalla Svizzera conformemente all’articolo 56 della direttiva
 2005/36/CE informa la Commissione, inviandone una copia al Comitato misto, delle leggi adottate sulla base della direttiva 77/249/CEE.
+
+3 a.
 
 398 L 0005: Direttiva 98/5/CE del Parlamento europeo e del Consiglio, del
 16 febbraio 1998, volta a facilitare l’esercizio della professione di avvocato
@@ -4030,16 +4211,27 @@ motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 
 b.
 
+70
+
 Ai fini del presente accordo, la direttiva 98/5/CE è così modificata:
 1) all’articolo 1, paragrafo 2, lettera a), è aggiunto il testo seguente:
 «Svizzera:
 Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
+
+Libera circolazione delle persone. Acc. con la CE
+
+2)
+
+3)
+
+0.142.112.681
+
 Avocat
 Avvocato».
-2) Gli articoli 16 e 17 non si applicano. Tuttavia, il coordinatore svizzero
+Gli articoli 16 e 17 non si applicano. Tuttavia, il coordinatore svizzero
 designato dalla Svizzera conformemente all’articolo 56 della direttiva
 2005/36/CE informa la Commissione, inviandone una copia al Comitato misto, delle leggi adottate sulla base della direttiva 98/5/CE.
-3) L’articolo 14 è così attuato:
+L’articolo 14 è così attuato:
 La Commissione comunica agli Stati membri le informazioni relative
 alle autorità competenti designate dalla Svizzera, non appena la Svizzera abbia informato la Commissione, inviando copia al Comitato
 misto.
@@ -4054,23 +4246,14 @@ intermediari (GU L 307 del 18.11.1974, pag. 1).
 b.
 
 Ai fini del presente accordo, la direttiva 74/556/CEE è così modificata:
-69
-
-0.142.112.681
-1)
-
-2)
-
-5 a.
-
-Migrazione
-
-all’articolo 4, il paragrafo 3 è così modificato:
+1) all’articolo 4, il paragrafo 3 è così modificato:
 La Commissione comunica agli Stati membri le informazioni relative
 alle autorità competenti designate dalla Svizzera, non appena la Svizzera abbia informato la Commissione, inviando copia al Comitato
 misto.
-L’articolo 7 non si applica. Tuttavia, il coordinatore svizzero designato dalla Svizzera conformemente all’articolo 56 della direttiva
+2) L’articolo 7 non si applica. Tuttavia, il coordinatore svizzero designato dalla Svizzera conformemente all’articolo 56 della direttiva
 2005/36/CE informa la Commissione, inviandone una copia al Comitato misto, delle leggi adottate sulla base della direttiva 74/556/CEE.
+
+5 a.
 
 374 L 0557: Direttiva 74/557/CEE del Consiglio, del 4 giugno 1974, relativa
 all’attuazione della libertà di stabilimento e della libera prestazione di servizi
@@ -4087,13 +4270,19 @@ Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica
 di Ungheria, della Repubblica di Malta, della Repubblica di Polonia,
 della Repubblica di Slovenia e della Repubblica slovacca e agli adattamenti dei trattati sui quali si fonda l’Unione europea (GU L 236 del
 23.9.2003, pag. 33),
-– Direttiva 2006/101/CE del Consiglio, del 20 novembre 2006, che adegua le direttive 73/239/CEE, 74/557/CEE e 2002/83/CE sulla libera
+
+71
+
+0.142.112.681
+–
+
+Migrazione
+
+Direttiva 2006/101/CE del Consiglio, del 20 novembre 2006, che adegua le direttive 73/239/CEE, 74/557/CEE e 2002/83/CE sulla libera
 prestazione dei servizi, a motivo dell’adesione della Bulgaria e della
 Romania (GU L 363 del 20.12.2006, pag. 238).
 
 b.
-
-70
 
 Ai fini del presente accordo, la direttiva 74/557/CEE è così modificata:
 1) in Svizzera:
@@ -4105,19 +4294,16 @@ La Commissione comunica agli Stati membri le informazioni relative
 alle autorità competenti designate dalla Svizzera, non appena la Svizzera abbia informato la Commissione, inviando copia al Comitato
 misto.
 3) L’articolo 8 non si applica. Tuttavia, il coordinatore svizzero designato dalla Svizzera conformemente all’articolo 56 della direttiva
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 2005/36/CE informa la Commissione, inviandone una copia al Comitato misto, delle leggi adottate sulla base della direttiva 74/557/CEE.
-6 a.
 
-b.
+6 a.
 
 386 L 0653: Direttiva 86/653/CEE del Consiglio, del 18 dicembre 1986,
 relativa al coordinamento dei diritti degli Stati Membri concernenti gli
 agenti commerciali indipendenti (GU L 382 del 31.12.1986, pag. 17).
+
+b.
+
 Ai fini del presente accordo, la direttiva 86/653/CEE è così modificata:
 L’articolo 22 non si applica. Tuttavia, il coordinatore svizzero designato
 dalla Svizzera conformemente all’articolo 56 della direttiva 2005/36/CE
@@ -4138,11 +4324,17 @@ Comunità europea, concernente l’acquisto di beni immobili in Danimarca, si ap
 anche al presente Accordo relativamente all’acquisto in Danimarca di residenze
 secondarie da parte di cittadini svizzeri.
 
+72
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 Protocollo concernente le Isole Åland
 Le Parti contraenti convengono che il Protocollo n. 2 dell’Atto di adesione della
 Finlandia all’Unione europea, concernente le Isole Åland, si applica anche al presente Accordo.
 
-71
+73
 
 0.142.112.681
 
@@ -4178,7 +4370,7 @@ Dichiarazione relativa alla partecipazione della Svizzera ai comitati.
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove.
 (Seguono le firme)
 
-72
+74
 
 Libera circolazione delle persone. Acc. con la CE
 
@@ -4222,7 +4414,7 @@ degli Stati membri delle Comunità europee, firmata a Dublino il 15 giugno 1990)
 
 RS 0.632.401.2
 
-73
+75
 
 0.142.112.681
 
@@ -4269,6 +4461,6 @@ dell’articolo 100 dell’accordo SEE103.
 
 103
 
-74
+76
 
 FF 1992 IV 481
