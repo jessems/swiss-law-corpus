@@ -4,8 +4,8 @@ sr: "0.232.112.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350"
 title: "Protocole du 27 juin 1989 relatif à l'Arrangement de Madrid concernant l'enregistrement international des marques"
 lang: "fr"
-version: "2013-05-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20130503/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20130503-fr-pdf-a.pdf"
+version: "2015-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2350_2350_2350/20150608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2350_2350_2350-20150608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 1er octobre 19961
 Instrument de ratification déposé par la Suisse le 1er février 1997
 Entré en vigueur pour la Suisse le 1er mai 1997
 
-(Etat le 3
+(Etat le 8
 
-mai 2013)
+juin 2015)
 
 Liste des articles du Protocole
 Art. 1
@@ -57,18 +57,17 @@ Requête en «extension territoriale»
 Effets de l’enregistrement international
 Remplacement d’un enregistrement national ou régional par un
 enregistrement international
-Refus et invalidation des effets de l’enregistrement international
-à l’égard de certaines parties contractantes
-Pièces justificatives de la légitimité d’usage de certains éléments
-de la marque
+Refus et invalidation des effets de l’enregistrement international à
+l’égard de certaines parties contractantes
+Pièces justificatives de la légitimité d’usage de certains éléments de
+la marque
 Copie des mentions figurant au registre international; recherches
 d’antériorité; extraits du registre international
-Durée de validité de l’enregistrement international; dépendance
-et indépendance de l’enregistrement international
+Durée de validité de l’enregistrement international; dépendance et
+indépendance de l’enregistrement international
 Renouvellement de l’enregistrement international
 Taxes pour la demande internationale et l’enregistrement international
-Inscription d’un changement de titulaire de l’enregistrement
-international
+Inscription d’un changement de titulaire de l’enregistrement international
 Certaines inscriptions concernant un enregistrement international
 Taxes pour certaines inscriptions
 Office commun de plusieurs Etats contractants
@@ -94,12 +93,14 @@ Art. 13
 Art. 14
 Art. 15
 Art. 16
-Art. 1
 
 Modification de certains articles du Protocole
 Modalités pour devenir partie au Protocole; entrée en vigueur
 Dénonciation
 Signature; langues; fonctions de dépositaire
+
+Art. 1
+
 Appartenance à l’Union de Madrid
 
 Les Etats parties au présent Protocole (dénommés ci-après «les Etats contractants»),
@@ -127,11 +128,10 @@ que,
 
 i)
 
-lorsque la demande de base a été déposée auprès de l’Office d’un Etat
-contractant ou lorsque l’enregistrement de base a été effectué par un tel
-Office, la personne qui est le déposant de cette demande ou le titulaire de cet
-enregistrement soit un ressortissant de cet Etat contractant ou soit domiciliée, ou ait un établissement industriel ou commercial effectif et sérieux,
-dans ledit Etat contractant;
+lorsque la demande de base a été déposée auprès de l’Office d’un Etat contractant ou lorsque l’enregistrement de base a été effectué par un tel Office,
+la personne qui est le déposant de cette demande ou le titulaire de cet enregistrement soit un ressortissant de cet Etat contractant ou soit domiciliée, ou
+ait un établissement industriel ou commercial effectif et sérieux, dans ledit
+Etat contractant;
 
 ii)
 
@@ -142,7 +142,7 @@ contractante ou soit domiciliée, ou ait un établissement industriel ou commerc
 
 RS 0.232.112.3
 
-Enregistrement international des marques – Protocole
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
 0.232.112.4
 
@@ -165,7 +165,7 @@ certifiera que les indications qui figurent dans la demande internationale corre
 l’enregistrement de base, selon le cas. En outre, ledit Office indiquera,
 i)
 
-dans le cas d’une demande de base, la date et le numéro de cette demande,
+dans le cas d’une demande de base, la date et le numéro de cette demande;
 
 ii)
 
@@ -235,7 +235,7 @@ de l’enregistrement international auquel elle se rapporte.
 
 4
 
-Enregistrement international des marques – Protocole
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
 Art. 4
 
@@ -332,7 +332,7 @@ Une telle déclaration peut en outre préciser que, lorsqu’un refus de protect
 être notifié au Bureau international par l’Office de ladite partie contractante
 après l’expiration du délai de 18 mois. Un tel Office peut, à l’égard d’un
 enregistrement international donné, notifier un refus de protection après
-l’expiration du délai de 18 mois, mais seulement si
+l’expiration du délai de 18 mois, mais seulement si:
 i) il a, avant l’expiration du délai de 18 mois, informé le Bureau international de la possibilité que des oppositions soient déposées après
 l’expiration du délai de 18 mois, et que
 ii)7 la notification du refus fondé sur une opposition est effectuée dans un
@@ -360,7 +360,7 @@ RS 0.232.04
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 3 oct. 2006
 (RO 2007 2867).
 
-Enregistrement international des marques – Protocole
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
 0.232.112.4
 
@@ -437,7 +437,7 @@ compter de la date de l’enregistrement international, la demande de base ou l�
 d’un retrait, a expiré ou a fait l’objet d’une renonciation ou d’une décision finale de
 rejet, de révocation, de radiation ou d’invalidation, à l’égard de l’ensemble ou de
 certains des produits et des services énumérés dans l’enregistrement international. Il
-en sera de même si
+en sera de même si:
 i)
 
 un recours contre une décision refusant les effets de la demande de base,
@@ -460,7 +460,7 @@ enregistrement fasse l’objet d’une procédure visée au point i), ii) ou iii
 procédure ait commencé avant l’expiration de ladite période.
 8
 
-Enregistrement international des marques – Protocole
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
 0.232.112.4
 
@@ -557,7 +557,7 @@ la déclaration prend effet ou est postérieure à cette date.
 
 10
 
-Enregistrement international des marques – Protocole
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
 Art. 9
 
@@ -568,8 +568,8 @@ international
 
 A la requête de la personne au nom de laquelle est inscrit l’enregistrement international, ou à la requête d’un Office intéressé faite d’office ou sur demande d’une
 personne intéressée, le Bureau international inscrit au registre international tout
-changement de titulaire de cet enregistrement, à l’égard de l’ensemble ou de certaines des parties contractantes sur le territoire desquelles ledit enregistrement a effet et
-à l’égard de tout ou partie des produits et des services énumérés dans l’enregistrement, sous réserve que le nouveau titulaire soit une personne qui, selon
+changement de titulaire de cet enregistrement, à l’égard de l’ensemble ou de certaines des parties contractantes sur le territoire desquelles ledit enregistrement a effet
+et à l’égard de tout ou partie des produits et des services énumérés dans l’enregistrement, sous réserve que le nouveau titulaire soit une personne qui, selon
 l’art. 2.1), est habilitée à déposer des demandes internationales.
 Art. 9bis
 
@@ -591,8 +591,7 @@ iv) toute renonciation, radiation ou invalidation de l’enregistrement internat
 à l’égard de l’ensemble ou de certaines des parties contractantes,
 v)
 
-toute autre donnée pertinente, identifiée dans le règlement d’exécution,
-concernant les droits sur une marque qui fait l’objet d’un enregistrement
+toute autre donnée pertinente, identifiée dans le règlement d’exécution, concernant les droits sur une marque qui fait l’objet d’un enregistrement
 international.
 
 Art. 9ter
@@ -676,7 +675,7 @@ auront le droit de prendre part au vote de l’Assemblée.
 Nouvelle teneur selon la D de l’Assemblée de l’Union de Madrid du 12 nov. 2007,
 en vigueur depuis le 1er sept. 2008 (RO 2009 287).
 
-Enregistrement international des marques – Protocole
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
 Art. 10
 
@@ -805,7 +804,7 @@ propriété industrielle11.
 
 RS 0.232.04
 
-Enregistrement international des marques – Protocole
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
 Art. 13
 
@@ -914,7 +913,7 @@ habilité à déposer des demandes internationales selon l’art. 2.1).
 
 16
 
-Enregistrement international des marques – Protocole
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
 Art. 16
 
@@ -954,7 +953,7 @@ notification de dénonciation et toute déclaration prévue dans le présent Pro
 
 Propriété industrielle
 
-Champ d’application le 3 mai 201313
+Champ d’application le 8 juin 201513
 Etats parties
 
 Ratification
@@ -976,6 +975,7 @@ Bhoutan
 Bosnie et Herzégovine
 Botswana
 Bulgarie*
+Cambodge
 Chine* a
 Chypre
 Colombie*
@@ -998,7 +998,6 @@ Inde*
 Iran
 Irlande*
 Islande*
-Israël*
 
 30 avril
 20 décembre
@@ -1014,6 +1013,7 @@ Israël*
 27 octobre
 5 septembre
 2 juillet
+5 mars
 1er septembre
 4 août
 29 mai
@@ -1036,7 +1036,6 @@ Israël*
 25 septembre
 19 juillet
 15 janvier
-31 mai
 
 13
 
@@ -1058,6 +1057,7 @@ Entrée en vigueur
 2008 A
 2006 A
 2001 A
+2015 A
 1995 A
 2003 A
 2012 A
@@ -1080,7 +1080,6 @@ Entrée en vigueur
 2003 A
 2001
 1997 A
-2010 A
 
 30 juillet
 20 mars
@@ -1096,6 +1095,7 @@ Entrée en vigueur
 27 janvier
 5 décembre
 2 octobre
+5 juin
 1er décembre
 4 novembre
 29 août
@@ -1118,7 +1118,6 @@ Entrée en vigueur
 25 décembre
 19 octobre
 15 avril
-1er septembre
 
 2003
 1996
@@ -1134,6 +1133,7 @@ Entrée en vigueur
 2009
 2006
 2001
+2015
 1995
 2003
 2012
@@ -1156,16 +1156,15 @@ Entrée en vigueur
 2003
 2001
 1997
-2010
 
 RO 1997 2366, 2003 3889, 2004 4131, 2007 1331, 2008 3703, 2010 1519, 2011 3299,
-2013 1471.
+2013 1471, 2015 2123.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-0.232.112.4
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
 
-Enregistrement international des marques – Protocole
+0.232.112.4
 
 Etats parties
 
@@ -1176,6 +1175,7 @@ succession (S)
 
 Entrée en vigueur
 
+Israël*
 Italie*
 Japon*
 Kazakhstan
@@ -1200,6 +1200,8 @@ Namibie*
 Norvège*
 Nouvelle-Zélande*
 Oman
+Organisation africaine de la
+propriété intellectuelle (OAPI)
 Ouzbékistan*
 Pays-Bas*
 Antilles néerlandaises
@@ -1215,12 +1217,10 @@ Roumanie
 Royaume-Uni*
 Ile de Man*
 Russie
+Rwanda
 Saint-Marin*
-Sao Tomé-et-Principe
-Serbie
-Sierra Leone
-Singapour*
 
+31 mai
 17 janvier
 14 décembre
 8 septembre
@@ -1245,11 +1245,8 @@ Singapour*
 29 décembre
 10 septembre
 16 juillet
-27 septembre
-28 novembre
-28 janvier
-28 janvier
 
+2010 A
 2000
 1999 A
 2010 A
@@ -1274,11 +1271,8 @@ Singapour*
 1995 A
 2012 A
 2007 A
-2006 A
-1997
-2003
-2003
 
+1er septembre
 17 avril
 14 mars
 8 décembre
@@ -1303,11 +1297,8 @@ Singapour*
 29 mars
 10 décembre
 16 octobre
-27 décembre
-1er avril
-28 avril
-28 avril
 
+2010
 2000
 2000
 2010
@@ -1332,6 +1323,26 @@ Singapour*
 1996
 2012
 2007
+
+5 décembre
+27 septembre
+28 novembre
+28 janvier
+28 janvier
+
+2014 A
+2006 A
+1997
+2003
+2003
+
+5 mars
+27 décembre
+1er avril
+28 avril
+28 avril
+
+2015
 2006
 1998
 2003
@@ -1347,11 +1358,8 @@ Singapour*
 6 avril
 6 avril
 10 mars
+17 mai
 12 juin
-8 septembre
-17 novembre
-28 septembre
-31 juillet
 
 2003
 2003
@@ -1363,11 +1371,8 @@ Singapour*
 1995
 1995
 1997
+2013 A
 2007 A
-2008 A
-1997
-1999 A
-2000 A
 
 28 avril
 28 avril
@@ -1379,11 +1384,8 @@ Singapour*
 1er décembre
 1er décembre
 10 juin
+17 août
 12 septembre
-8 décembre
-17 février
-28 décembre
-31 octobre
 
 2003
 2003
@@ -1395,11 +1397,8 @@ Singapour*
 1995
 1995
 1997
+2013
 2007
-2008
-1998
-1999
-2000
 19
 
 0.232.112.4
@@ -1413,6 +1412,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sao Tomé-et-Principe
+Serbie
+Sierra Leone
+Singapour*
 Slovaquie*
 Slovénie
 Soudan
@@ -1421,13 +1424,19 @@ Suisse*
 Swaziland
 Syrie*
 Tadjikistan*
+Tunisie
 Turkménistan*
 Turquie*
 Ukraine*
 Union européenne*
 Vietnam*
 Zambie
+Zimbabwe
 
+8 septembre
+17 novembre
+28 septembre
+31 juillet
 13 juin
 12 décembre
 16 novembre
@@ -1436,21 +1445,21 @@ Zambie
 14 septembre
 5 mai
 31 mars
+16 juillet
 28 juin
 1er octobre
 29 septembre
 1er juillet
 11 avril
 15 août
-
-*
-
-a
-b
-c
+11 décembre
 
 Entrée en vigueur
 
+2008 A
+1997
+1999 A
+2000 A
 1997 A
 1997 A
 2009 A
@@ -1459,13 +1468,19 @@ Entrée en vigueur
 1998 A
 2004 A
 2011 A
+2013 A
 1999 A
 1998 A
 2000 A
 2004 A
 2006 A
 2001 A
+2014 A
 
+8 décembre
+17 février
+28 décembre
+31 octobre
 13 septembre
 12 mars
 16 février
@@ -1474,13 +1489,19 @@ Entrée en vigueur
 14 décembre
 5 août
 30 juin
+16 octobre
 28 septembre
 1er janvier
 29 décembre
 1er octobre
 11 juillet
 15 novembre
+11 mars
 
+2008
+1998
+1999
+2000
 1997
 1998
 2010
@@ -1489,23 +1510,31 @@ Entrée en vigueur
 1998
 2004
 2011
+2013
 1999
 1999
 2000
 2004
 2006
 2001
+2015
 
-Réserves et déclarations.
+* Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
-RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
-de l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/treaties/fr ou
-obtenus à la Direction du droit international public (DDIP), Section des traités
-internationaux, 3003 Berne.
-Non applicable à la région administrative spéciale de Hong Kong et à la région
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de
+l’Organisation mondiale de la propriété intellectuelle: www.wipo.int/treaties/fr ou obtenus à
+la Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne.
+a Non applicable à la région administrative spéciale de Hong Kong et à la région
 administrative spéciale de Macao.
-Non applicable aux Iles Féroé.
-Applicable aux départements et territoires d’outre-mer.
+b Non applicable aux Iles Féroé.
+c Applicable aux départements et territoires d’outre-mer.
+
+20
+
+Enregistrement international des marques. Prot. à l’Ar. de Madrid
+
+0.232.112.4
 
 Réserves et déclarations
 Suisse
@@ -1519,4 +1548,10 @@ d’un tel enregistrement international, elle veut recevoir, au lieu d’une par
 provenant des émoluments supplémentaires et des compléments d’émoluments, une
 taxe individuelle.
 
-20
+21
+
+0.232.112.4
+
+22
+
+Propriété industrielle
