@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150101-fr-pdf-a.pdf"
+version: "2015-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150608-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er janvier 2015)
+(Etat le 8 juin 2015)
 
 La Confédération suisse,
 d’une part,
@@ -2793,11 +2793,10 @@ modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et du 
 101
 
 Nouvelle teneur selon l’art. 1 de la D no 2/2011 du Comité mixte UE-CH du
-30 sept. 2011, approuvé par l’Ass. féd. le 14 déc. 2012, appliquée provisoirement depuis
-le 1er nov. 2011, en vigueur depuis le 1er sept. 2013 (RO 2011 4859, 2013 2415 3033;
-FF 2012 4103). La Suisse applique sans restrictions les droits acquis en vertu de la
-directive 2005/36/CE, conformément aux conditions énoncées dans la présente D et dans
-son annexe (art. 2 de cette D).
+30 sept. 2011, approuvée par l’Ass. féd. le 14 déc. 2012 (RO 2011 4859, 2013 2415 3033;
+FF 2012 4103). La Suisse applique sans restrictions les droits acquis en vertu de la directive 2005/36/CE, conformément aux conditions énoncées dans la présente D et dans son
+annexe (art. 2 de cette D). Mise à jour selon l’art. 1 de la D no 1/2015 du Comité mixte
+UE-CH du 8 juin 2015, en vigueur depuis le 8 juin 2015 (RO 2015 2497).
 
 51
 
@@ -2859,6 +2858,16 @@ Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications pro
 Libre circulation des personnes. Ac. avec la CE
 
 –
+–
+
+–
+
+–
+–
+–
+–
+–
+–
 
 b.
 
@@ -2866,6 +2875,18 @@ b.
 
 le rectificatif à la directive 2005/36/CE du Parlement européen et du
 Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 93 du 4.4.2008, p. 28),
+le règlement (UE) no 623/2012 de la Commission du 11 juillet 2012
+modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et du Conseil relative à la reconnaissance des qualifications professionnelles (JO L 180 du 12.07.2012, p. 9),
+la communication de la Commission – Notification des associations ou
+organisations professionnelles qui remplissent les conditions de l’art. 3,
+par. 2, et figurant à l’annexe I de la directive 2005/36/CE (JO C 182 du
+23.6.2011, p. 1),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 183 du 24.6.2011, p. 1),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 367 du 16.12.2011, p. 5),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 244 du 14.8.2012, p. 1),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 396 du 21.12.2012, p. 1),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 183 du 28.6.2013, p. 4),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 301 du 17 octobre 2013, p. 1).
 
 Aux fins du présent accord, la directive 2005/36/CE est adaptée comme suit:
 1. Les procédures visées aux articles suivants de la directive ne s’appliquent pas entre les parties contractantes:
@@ -2880,7 +2901,23 @@ et un test d’aptitude,
 – l’art. 15, par. 2 et 5 – procédure d’adoption ou de révocation des
 plates-formes communes,
 – l’art. 20 – procédure de modification de l’annexe IV de la directive,
-– l’art. 21, par. 6, al. 2 – procédure d’actualisation des connaissances
+53
+
+0.142.112.681
+
+Migration
+
+–
+
+2.
+
+3.
+
+4.
+
+c.
+
+l’art. 21, par. 6, al. 2 – procédure d’actualisation des connaissances
 et des compétences,
 – l’art. 21, par. 7 – procédure d’actualisation de l’annexe V de la
 directive,
@@ -2902,21 +2939,8 @@ pharmacien,
 – l’art. 46, par. 2 – procédure d’actualisation des connaissances et
 des compétences relatives au métier d’architecte,
 – l’art. 61 – clause de dérogation.
-2. A l’art. 56, les par. 3 et 4 sont mis en œuvre comme suit:
+A l’art. 56, les par. 3 et 4 sont mis en œuvre comme suit:
 La Commission communique aux Etats membres les informations relatives aux autorités compétentes et au coordonnateur désignés par la
-
-53
-
-0.142.112.681
-
-3.
-
-4.
-
-c.
-
-Migration
-
 Suisse dès que cette dernière l’en a informée, en mettant le Comité
 mixte en copie.
 A l’art. 57, le deuxième alinéa est mis en œuvre comme suit:
@@ -2933,25 +2957,7 @@ Requiert au minimum 17 ans d’enseignement consistant en au moins
 9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
 un établissement professionnel, suivis d’un apprentissage ou d’un stage
 de 4 ans, dont 2 ans peuvent être consacrés à suivre un enseignement
-privé à plein temps, le tout sanctionné par un examen de formation professionnelle supérieure. Le détenteur de ce diplôme est autorisé à adapter des lentilles de contact ou à pratiquer des examens de la vue, soit à
-titre d’indépendant, soit à titre salarié.
-– Audioprothésiste avec brevet fédéral, Hörgeräte-Akustiker mit eidg.
-Fachausweis, audioprotesista con attestato professionale federale
-Requiert au minimum 15 ans d’enseignement consistant en au moins
-9 ans d’enseignement général, au moins 3 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par un établissement professionnel, suivis d’un apprentissage ou
-d’un stage de 3 ans, dont un enseignement privé, le tout sanctionné par
-un examen de formation professionnelle. Le détenteur de ce diplôme est
-autorisé à exercer sa profession, soit à titre d’indépendant, soit à titre
-salarié.
-– Bottier-orthopédiste diplômé, diplomierter Orthopädie-Schuhmachermeister, calzolaio ortopedico diplomato
-Requiert au minimum 17 ans d’enseignement consistant en au moins
-9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
-un établissement professionnel, suivis d’un apprentissage ou d’un stage
-de 4 ans, dont un enseignement privé, le tout sanctionné par un examen
-de formation professionnelle supérieure. Le détenteur de ce diplôme est
-autorisé à exercer sa profession, soit à titre d’indépendant, soit à titre
-salarié.
-– Technicien dentiste, maître, diplomierter Zahntechnikermeister, odontotecnico, maestro
+privé à plein temps, le tout sanctionné par un examen de formation pro-
 
 54
 
@@ -2959,10 +2965,35 @@ Libre circulation des personnes. Ac. avec la CE
 
 –
 
+–
+
+–
+
+–
+
 d.
 
 0.142.112.681
 
+fessionnelle supérieure. Le détenteur de ce diplôme est autorisé à adapter des lentilles de contact ou à pratiquer des examens de la vue, soit à
+titre d’indépendant, soit à titre salarié.
+Audioprothésiste avec brevet fédéral, Hörgeräte-Akustiker mit eidg.
+Fachausweis, audioprotesista con attestato professionale federale
+Requiert au minimum 15 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, au moins 3 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par un établissement professionnel, suivis d’un apprentissage ou
+d’un stage de 3 ans, dont un enseignement privé, le tout sanctionné par
+un examen de formation professionnelle. Le détenteur de ce diplôme est
+autorisé à exercer sa profession, soit à titre d’indépendant, soit à titre
+salarié.
+Bottier-orthopédiste diplômé, diplomierter Orthopädie-Schuhmachermeister, calzolaio ortopedico diplomato
+Requiert au minimum 17 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
+un établissement professionnel, suivis d’un apprentissage ou d’un stage
+de 4 ans, dont un enseignement privé, le tout sanctionné par un examen
+de formation professionnelle supérieure. Le détenteur de ce diplôme est
+autorisé à exercer sa profession, soit à titre d’indépendant, soit à titre
+salarié.
+Technicien dentiste, maître, diplomierter Zahntechnikermeister, odontotecnico, maestro
 Requiert au minimum 18 ans d’enseignement consistant en au moins
 9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
 un établissement professionnel, suivis d’un apprentissage ou d’un stage
@@ -2981,11 +3012,23 @@ salarié.»
 
 L’annexe II, point 4, de la directive est complétée par le texte suivant:
 «en Suisse:
-– Guide de montagne avec brevet fédéral, Bergführer mit eidg. Fachausweis, guida alpina con attestato professionale federale
+
+55
+
+0.142.112.681
+–
+
+–
+
+e.
+
+Migration
+
+Guide de montagne avec brevet fédéral, Bergführer mit eidg. Fachausweis, guida alpina con attestato professionale federale
 Requiert au minimum 13 ans d’enseignement consistant en au moins
 9 ans d’enseignement général, 4 ans de formation professionnelle dispensée sous le contrôle d’un professionnel qualifié, dont un enseignement privé, le tout sanctionné par un examen de formation professionnelle. Le détenteur de ce diplôme est autorisé à exercer sa profession à
 titre d’indépendant.
-– Professeur de sports de neige avec brevet fédéral, Schneesportlehrer mit
+Professeur de sports de neige avec brevet fédéral, Schneesportlehrer mit
 eidg. Fachausweis, Maestro di sport sulla neve con attestato professionale federale
 Requiert au minimum 15 ans d’enseignement consistant en au moins
 9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
@@ -2994,13 +3037,6 @@ suivis d’un enseignement et d’une expérience d’apprentissage de 2 ans,
 le tout sanctionné par un examen de formation professionnelle. Le
 détenteur de ce diplôme est autorisé à exercer sa profession à titre
 d’indépendant.»
-
-55
-
-0.142.112.681
-e.
-
-Migration
 
 L’annexe V, point 5.1.1., de la directive, est complétée par le texte suivant:
 
@@ -3075,10 +3111,17 @@ des médecins suisses
 
 Diplom als Facharzt
 
-Eidgenössisches Departement des Innern und
+Eidgenössisches Departe-
+
+56
+
+Libre circulation des personnes. Ac. avec la CE
+
+0.142.112.681
+
+ment des Innern und
 Verbindung der Schweizer
 Ärztinnen und Ärzte
-
 Diploma di medico
 specialista
 
@@ -3100,22 +3143,12 @@ Anesthésiologie
 Durée minimale de formation: 3 ans
 Suisse
 
-56
-
 Anesthésiologie
 Anästhesiologie
 Anestesiologia
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-0.142.112.681
-
-Dénomination
-
 Chirurgie générale
 Durée minimale de formation: 5 ans
+
 Suisse
 
 Chirurgie
@@ -3142,11 +3175,21 @@ Durée minimale de formation: 5 ans
 
 Suisse
 
-Médecine interne
-Innere Medizin
-Medicina interna
+Médecine interne générale
+Allgemeine Innere Medizin
+Medicina interna generale
 Ophtalmologie
 Durée minimale de formation: 3 ans
+
+57
+
+0.142.112.681
+
+Migration
+
+Pays
+
+Dénomination
 
 Suisse
 
@@ -3171,15 +3214,6 @@ Kinder- und Jugendmedizin
 Pediatria
 Pneumologie
 Durée minimale de formation: 4 ans
-57
-
-0.142.112.681
-
-Migration
-
-Pays
-
-Dénomination
 
 Suisse
 
@@ -3213,14 +3247,24 @@ Patologia
 Neurologie
 Durée minimale de formation: 4 ans
 
+58
+
+Libre circulation des personnes. Ac. avec la CE
+
+Pays
+
+Dénomination
+
 Suisse
 
 Neurologie
 Neurologie
 Neurologia
+
+0.142.112.681
+
 Psychiatrie
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Psychiatrie et psychothérapie
@@ -3237,24 +3281,14 @@ Radiologia
 Radiothérapie
 Durée minimale de formation: 4 ans
 
-58
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-Dénomination
-
 Suisse
 
 Radio-oncologie/radiothérapie
 Radio-Onkologie/Strahlentherapie
 Radio-oncologia/radioterapia
-
-0.142.112.681
-
 Chirurgie esthétique
 Durée minimale de formation: 5 ans
+
 Suisse
 
 Chirurgie plastique, reconstructive et esthétique
@@ -3279,6 +3313,16 @@ Chirurgia pediatrica
 Cardiologie
 Durée minimale de formation: 4 ans
 
+59
+
+0.142.112.681
+
+Migration
+
+Pays
+
+Dénomination
+
 Suisse
 
 Cardiologie
@@ -3302,16 +3346,6 @@ Rheumatologie
 Reumatologia
 Hématologie générale
 Durée minimale de formation: 3 ans
-
-59
-
-0.142.112.681
-
-Migration
-
-Pays
-
-Dénomination
 
 Suisse
 
@@ -3345,14 +3379,24 @@ Dermatologia e venerologia
 Médecine tropicale
 Durée minimale de formation: 4 ans
 
+60
+
+Libre circulation des personnes. Ac. avec la CE
+
+Pays
+
+Dénomination
+
 Suisse
 
 Médecine tropicale et médecine des voyages
 Tropen- und Reisemedizin
 Medicina tropicale e medicina di viaggio
+
+0.142.112.681
+
 Psychiatrie infantile
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Psychiatrie et psychothérapie d’enfants et d’adolescents
@@ -3369,24 +3413,14 @@ Nefrologia
 Maladies contagieuses
 Durée minimale de formation: 4 ans
 
-60
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-Dénomination
-
 Suisse
 
 Infectiologie
 Infektiologie
 Malattie infettive
-
-0.142.112.681
-
 Santé publique et médecine sociale
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Prévention et santé publique
@@ -3411,6 +3445,16 @@ Medicina del lavoro
 Allergologie
 Durée minimale de formation: 3 ans
 
+61
+
+0.142.112.681
+
+Migration
+
+Pays
+
+Dénomination
+
 Suisse
 
 Allergologie et immunologie clinique
@@ -3433,6 +3477,22 @@ Suisse
 Chirurgie orale et maxillo-faciale
 Mund-, Kiefer- und Gesichtschirurgie
 Chirurgia oro-maxillo-facciale
+Oncologie médicale
+Durée minimale de formation: 5 ans
+
+Suisse
+
+Oncologie médicale
+Medizinische Onkologie
+Oncologia medica
+Génétique médicale
+Durée minimale de formation: 4 ans
+
+Suisse
+
+Génétique médicale
+Medizinische Genetik
+Genetica medica
 »
 
 h.
@@ -3440,12 +3500,6 @@ h.
 L’annexe V, point 5.1.4, de la directive, est complétée par le texte suivant:
 
 «
-61
-
-0.142.112.681
-
-Migration
-
 Pays
 
 Titre de formation
@@ -3476,6 +3530,12 @@ generico
 Medico generico
 »
 
+62
+
+0.142.112.681
+
+Libre circulation des personnes. Ac. avec la CE
+
 i.
 
 L’annexe V, point 5.2.2, de la directive, est complétée par le texte suivant:
@@ -3490,22 +3550,94 @@ le titre de formation
 
 Titre professionnel
 
-Date de
-référence
-
 Suisse
 
 Infirmière diplômée et infirmier
 diplômé
 
-Ecoles qui proposent des filières de
+Ecoles qui propo- Infirmière,
+sent des filières de infirmier
 formation reconnues
 par l’Etat
+
+1. Diplomierte
+Pflegefachfrau,
+diplomierter
+Pflegefachmann
+
 Schulen, die staatlich anerkannte
 Bildungsgänge
 durchführen
-Scuole che propongono dei cicli di
+
+Infermiera diplomata e infermiere
+diplomato
+
+Scuole che propon- Infermiera,
+infermiere
+gono dei cicli di
 formazione riconosciuti dallo Stato
+
+2. Bachelor of
+Science en soins
+infirmiers
+
+Ecoles qui proposent des filières
+de formation
+reconnues par
+l’Etat
+
+Infirmière,
+infirmier
+
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+
+Pflegefachfrau,
+Pflegefachmann
+
+Date de
+référence
+
+1er juin
+2002
+
+Pflegefachfrau,
+Pflegefachmann
+
+30
+septembre
+2011
+
+Scuole che propon- Infermiera,
+infermiere
+gono dei cicli di
+formazione riconosciuti dallo Stato
+Suisse
+
+3. Infirmière
+diplômée ES,
+infirmier diplômé
+ES
+
+Diplomierte
+Pflegefachfrau HF,
+diplomierter
+Pflegefachmann
+HF
+
+Ecoles supérieures
+qui proposent des
+filières de
+formation
+reconnues par
+l’Etat
+Höhere
+Fachschulen,
+die staatlich
+anerkannte
+Bildungsgänge
+durchführen
 
 Infirmière,
 infirmier
@@ -3513,50 +3645,42 @@ infirmier
 1er juin
 2002
 
-Ecoles qui proposent des filières
-de formation
-reconnues par
-l’Etat
-Schulen, die staatlich anerkannte
-Bildungsgänge
-durchführen
-Scuole che propongono dei cicli di
-formazione riconosciuti dallo Stato
-
-Infirmière,
-infirmier
-
-1. Diplomierte
-Pflegefachfrau,
-diplomierter
-Pflegefachmann
-Infermiera diplomata e infermiere
-diplomato
-2. Bachelor of
-Science en soins
-infirmiers
-
 Pflegefachfrau,
 Pflegefachmann
-Infermiera,
-infermiere
 
-30 septembre
-2011
-
-Pflegefachfrau,
-Pflegefachmann
-Infermiera,
-infermiere
-
-»
-
-62
+Scuole
+63
 
 0.142.112.681
 
-Libre circulation des personnes. Ac. avec la CE
+Pays
 
+Migration
+
+Titre de formation
+
+Organisme qui délivre
+le titre de formation
+
+Titre professionnel
+
+Date de
+référence
+
+specializzate
+superiori che
+Infermiera,
+propongono dei
+cicli di formazione infermiere
+riconosciuti dallo
+Stato
+
+Infermiera
+diplomata SSS,
+infermiere
+diplomato SSS
+
+»
 j.
 
 L’annexe V, point 5.3.2, de la directive, est complétée par le texte suivant:
@@ -3575,10 +3699,6 @@ Suisse
 Diplôme
 fédéral de
 médecindentiste
-Eidgenössisches Zahnarztdiplom
-Diploma
-federale di
-medicodentista
 
 Certificat qui
 accompagne le
@@ -3599,14 +3719,22 @@ Médecindentiste
 1er juin
 2002
 
+Eidgenössisches Zahnarztdiplom
+
 Eidgenössisches
 Departement
 des Innern
+
+Zahnarzt
+
+Diploma
+federale di
+medicodentista
+
 Dipartimento
 federale
 dell’interno
 
-Zahnarzt
 Medicodentista
 
 »
@@ -3652,14 +3780,21 @@ Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
 
-Oralchirurgie/Mundchirurgie
+64
+
+0.142.112.681
+
+Libre circulation des personnes. Ac. avec la CE
+
+Chirurgie buccale
 Pays
 
 Titre de formation
 
 Organisme qui délivre le titre de formation
 
-Stichtag
+Date de
+référence
 
 Suisse
 
@@ -3683,23 +3818,9 @@ des Innern und Schweizerische
 Zahnärzte-Gesellschaft
 Dipartimento federale
 dell’interno e Società Svizzera
-63
-
-0.142.112.681
-
-Migration
-
-Oralchirurgie/Mundchirurgie
-Pays
-
-Titre de formation
-
-Organisme qui délivre le titre de formation
-
-Stichtag
-
 di Odontologia e Stomatologia
 »
+
 l.
 
 L’annexe V, point 5.4.2, de la directive, est complétée par le texte suivant:
@@ -3720,17 +3841,20 @@ de vétérinaire
 Département
 fédéral de
 l’intérieur
-Eidgenössisches
-Departement des
-Innern
-Dipartimento
-federale
-dell’interno
 
 Eidgenössisches
 Tierarztdiplom
+
+Eidgenössisches
+Departement des
+Innern
+
 Diploma federale
 di veterinario
+
+Dipartimento
+federale
+dell’interno
 
 Certificat qui accompagne
 le titre de formation
@@ -3758,17 +3882,11 @@ référence
 
 Suisse
 
-Sage-femme
+1. Sage-femme
 diplômée
 
 Ecoles qui proposent des filières de
-formation reconnues
-par l’Etat
-Schulen, die staatlich anerkannte
-Bildungsgänge
-durchführen
-Scuole che propongono dei cicli di
-formazione riconosciuti dallo Stato
+formation reconnues par l’Etat
 
 Sage-femme
 
@@ -3777,13 +3895,87 @@ Sage-femme
 
 Diplomierte
 Hebamme
-Levatrice
-diplomata
+
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
 
 Hebamme
 
 Levatrice
 
+Scuole che
+
+Levatrice
+65
+
+0.142.112.681
+
+Pays
+
+Migration
+
+Titre de formation
+
+Organisme qui délivre
+le titre de formation
+
+diplomata
+
+propongono dei
+cicli di formazione
+riconosciuti dallo
+Stato
+
+2. [Bachelor of
+Science [Name of
+the UAS] in
+Midwifery]
+«Bachelor of
+Science HES-SO
+de Sage-femme»
+(Bachelor of
+Science HES-SO
+in Midwifery)
+«Bachelor of
+Science BFH
+Hebamme»
+(Bachelor of
+Science BFH in
+Midwifery)
+
+Titre professionnel
+
+Date de
+référence
+
+Ecoles qui proposent des filières de
+formation reconnues par l’Etat
+
+Sage-femme
+
+1er juin
+2002
+
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+
+Hebamme
+
+Scuole che
+Levatrice
+propongono dei
+cicli di formazione
+riconosciuti dallo
+Stato
+
+«Bachelor of
+Science ZFH
+Hebamme»
+(Bachelor of
+Science ZHAW in
+Midwifery)
 »
 n.
 
@@ -3802,16 +3994,21 @@ Suisse
 
 Diplôme fédéral
 de pharmacien
-Eidgenössisches
-Apothekerdiplom
 
 Département fédéral
 de l’intérieur
+
+Eidgenössisches
+Apothekerdiplom
+
 Eidgenössisches
 Departement des
 Innern
 
-64
+Diploma federale
+di farmacista
+
+Dipartimento federale dell’interno
 
 Certificat qui accompagne
 le titre de formation
@@ -3822,31 +4019,14 @@ référence
 1er juin
 2002
 
+»
+
+66
+
 0.142.112.681
 
 Libre circulation des personnes. Ac. avec la CE
 
-Pays
-
-Titre
-de formation
-
-Organisme qui délivre
-le titre de formation
-
-Diploma federale
-di farmacista
-
-Dipartimento federale
-dell’interno
-
-Certificat qui accompagne
-le titre de formation
-
-Date de
-référence
-
-»
 o.
 
 L’annexe V, point 5.7.1, de la directive, est complétée par le texte suivant:
@@ -3888,50 +4068,45 @@ Master of Arts
 BFH/HES-SO
 in Architecture
 
+Haute école
 –
-Haute école
 spécialisée de Suisse
-occidentale (HES-SO)
-zusammen mit der
-Berner Fachhochschule (BFH)
+occidentale (HESSO) zusammen mit
+der Berner Fachhochschule (BFH)
 
 2007–2008
 
-Master of Arts BFH/
-HES-SO in Architektur, Master of Arts
-BFH/HES-SO in
+Master of Arts BFH/ Haute école
+HES-SO in Architek- spécialisée de Suisse
+tur, Master of Arts occidentale (HESBFH/HES-SO in
+SO) zusammen mit
 Architecture
-
-Haute école
-spécialisée de Suisse
-occidentale (HES-SO)
-zusammen mit der
-Berner Fachhochschule (BFH)
+der Berner Fachhochschule (BFH)
 
 2007–2008
 
-Master of Arts FHNW Fachhochschule
-Nordwestschweiz
-in Architektur
+Master of Arts
+Fachhochschule
+FHNW in Architek- Nordwestschweiz
+tur
 FHNW
 
 –
 
 2007–2008
 
-Master of Arts FHZ
+Master of Arts FHZ Fachhochschule
 in Architektur
-
-Fachhochschule Zentralschweiz (FHZ)
+Zentralschweiz
+(FHZ)
 
 –
 
 2007–2008
 
-Master of Arts ZFH
+Master of Arts ZFH Zürcher Fachhoch- –
 in Architektur
-
-Zürcher Fachhochschule (ZFH),
+schule (ZFH),
 Zürcher Hochschule
 für Angewandte
 Wissenschaften
@@ -3941,28 +4116,9 @@ Architektur,
 Gestaltung und
 Bauingenieurwesen
 
-–
-
 2007–2008
 
-Master of Science
-MSc in Architecture,
-Architecte (arch.
-dipl. EPF)
-
-Ecole Polytechnique
-Fédérale de Lausanne
-
-2007–2008
-
-Master of Science
-ETH in Architektur,
-
-Eidgenössische Technische Hochschule Zürich
-
-2007–2008
-
-65
+67
 
 0.142.112.681
 
@@ -3979,11 +4135,23 @@ Certificat qui
 accompagne le titre
 de formation
 
+Ecole Polytechnique
+Master of Science
+MSc in Architecture, Fédérale de Lausanne
+
 Année
 académique de
 référence
 
-«MSc ETH Arch»
+2007–2008
+
+Architecte (arch.
+dipl. EPF)
+Master of Science
+Eidgenössische
+ETH in Architektur, Technische Hoch«MSc ETH Arch» schule Zürich
+
+2007–2008
 
 »
 p.
@@ -4032,21 +4200,24 @@ l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
 du 1.1.1995, p. 1),
 – 1 2003 T: acte relatif aux conditions d’adhésion de la République
 tchèque, de la République d’Estonie, de la République de Chypre, de la
+
+68
+
+Libre circulation des personnes. Ac. avec la CE
+
+–
+
+0.142.112.681
+
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
 de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
-– la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
 adaptation de certaines directives dans le domaine de la libre circulation
-
-66
-
-Libre circulation des personnes. Ac. avec la CE
-
-0.142.112.681
-
 des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
 (JO L 363 du 20.12.2006, p. 141).
+
 b.
 
 Aux fins du présent accord, la directive 77/249/CEE est adaptée comme suit:
@@ -4089,17 +4260,19 @@ Avocat
 Avvocato.».
 2. Les art. 16 et 17 ne s’appliquent pas. Toutefois, le coordonnateur
 suisse désigné par la Suisse conformément à l’art. 56 de la directive
-2005/36/CE informe la Commission, en mettant le Comité mixte en
-copie, de la législation adoptée sur la base de la directive 98/5/CE.
-3. L’art. 14 est mis en œuvre comme suit:
-La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
-dernière l’en a informée, en mettant le Comité mixte en copie.
-
-67
+69
 
 0.142.112.681
 
+3.
+
 Migration
+
+2005/36/CE informe la Commission, en mettant le Comité mixte en
+copie, de la législation adoptée sur la base de la directive 98/5/CE.
+L’art. 14 est mis en œuvre comme suit:
+La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
+dernière l’en a informée, en mettant le Comité mixte en copie.
 
 4 a.
 
@@ -4143,23 +4316,25 @@ la Bulgarie et de la Roumanie (JO L 363 du 20.12.2006, p. 238).
 
 b.
 
-68
+70
 
 Aux fins du présent accord, la directive 74/557/CEE est adaptée comme suit:
 1. en Suisse:
-Tous les produits et substances toxiques visés dans la loi sur les
-toxiques [compilation classifiée de la législation fédérale (RS 813.1)],
-et notamment ceux figurant dans les ordonnances y afférentes (RS 813)
-et les substances toxiques pour l’environnement (RS 814.812.31,
-814.812.32 et 814.812.33).
-2. A l’art. 7, le par. 5 est mis en œuvre comme suit:
 
 Libre circulation des personnes. Ac. avec la CE
+
+2.
 
 3.
 
 0.142.112.681
 
+Tous les produits et substances toxiques visés dans la loi sur les
+toxiques [compilation classifiée de la législation fédérale (RS 813.1)],
+et notamment ceux figurant dans les ordonnances y afférentes (RS 813)
+et les substances toxiques pour l’environnement (RS 814.812.31,
+814.812.32 et 814.812.33).
+A l’art. 7, le par. 5 est mis en œuvre comme suit:
 La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
 dernière l’en a informée, en mettant le Comité mixte en copie.
 L’art. 8 ne s’applique pas. Toutefois, le coordonnateur suisse désigné
@@ -4199,7 +4374,7 @@ Les Parties contractantes conviennent que le Protocole no 2 de l’Acte d’Adh�
 Finlande à l’Union Européenne concernant les îles Åland s’applique également à cet
 accord.
 
-69
+71
 
 0.142.112.681
 
@@ -4235,7 +4410,7 @@ Déclaration relative à la participation de la Suisse aux Comités.
 Fait à Luxembourg, le vingt et un juin de l’an mil neuf cent quatre-vingt-dix-neuf.
 (Suivent les signatures)
 
-70
+72
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -4276,7 +4451,7 @@ la détermination de l’Etat responsable de l’examen d’une demande d’asil
 
 RS 0.632.401.2
 
-71
+73
 
 0.142.112.681
 
@@ -4331,7 +4506,7 @@ la formule de l’art. 100 de l’accord EEE103.
 
 103
 
-72
+74
 
 FF 1992 IV 655
 
@@ -4355,10 +4530,10 @@ durée, au sens de l’art. 10, par. 1, de l’accord, en faveur de citoyens des
 Etats membres, à compter de la date de signature du présent protocole. Ces contingents sont de 282 permis de longue durée et de 1006 permis de courte durée par an.
 En outre, 2011 travailleurs de courte durée sont admis, par an, pour un séjour inférieur à quatre mois.
 
-73
+75
 
 0.142.112.681
 
-74
+76
 
 Migration

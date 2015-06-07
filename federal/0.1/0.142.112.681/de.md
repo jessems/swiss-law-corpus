@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)"
 short: "FZA"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150101-de-pdf-a.pdf"
+version: "2015-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20150608/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20150608-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Januar 2015)
+(Stand am 8. Juni 2015)
 
 Die Schweizerische Eidgenossenschaft
 einerseits
@@ -533,7 +533,7 @@ Ist nach Ablauf eines Zeitraums von fünf Jahren und bis 12 Jahre nach Inkrafttr
 des Abkommens in einem bestimmten Jahr die Zahl der neuen Aufenthaltserlaubnisse einer der Kategorien nach Absatz 1, die Arbeitnehmern und Selbstständigen
 der Europäischen Gemeinschaft erteilt wurden, um 10 % höher als der Durchschnitt
 der drei vorangegangenen Jahre, so kann die Schweiz für das folgende Jahr die Zahl
-der neuen Aufenthaltserlaubnisse dieser Kategorie für Arbeitnehmer und Selbststän17
+17
 
 18
 
@@ -555,7 +555,7 @@ werden.
 
 Migration
 
-dige der Europäischen Gemeinschaft einseitig auf den Durchschnitt der drei vorangegangenen Jahre plus 5 % begrenzen. Im darauffolgenden Jahr kann diese Zahl auf
+der neuen Aufenthaltserlaubnisse dieser Kategorie für Arbeitnehmer und Selbstständige der Europäischen Gemeinschaft einseitig auf den Durchschnitt der drei vorangegangenen Jahre plus 5 % begrenzen. Im darauffolgenden Jahr kann diese Zahl auf
 die gleiche Höhe begrenzt werden.
 Ungeachtet des Unterabsatzes 1 darf für Arbeitnehmer und Selbstständige der Europäischen Gemeinschaft die Zahl der neuen Aufenthaltserlaubnisse mit einer Gültigkeitsdauer von einem Jahr oder mehr nicht auf weniger als 15 000 pro Jahr bzw. die
 Zahl der Aufenthaltserlaubnisse mit einer Gültigkeitsdauer von mehr als vier Monaten und weniger als einem Jahr nicht auf weniger als 115 500 pro Jahr begrenzt
@@ -2309,7 +2309,6 @@ Fälle aus der Vergangenheit betroffen sind.
 Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 197268 über die
 Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der
 Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie
-deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwan-
 
 62
 63
@@ -2333,7 +2332,7 @@ Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-dern, zuletzt geändert durch die Verordnung (EG) Nr. 120/2009 der Kommission vom 9. Februar 200969 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden
+deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 120/2009 der Kommission vom 9. Februar 200969 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden
 Fassung, soweit darauf in den Verordnungen (EG) Nr. 883/2004 oder (EG)
 Nr. 987/2009 Bezug genommen wird oder Fälle aus der Vergangenheit betroffen sind.
 5.
@@ -2372,7 +2371,7 @@ gemäss Artikel 4 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments 
 5.
 
 Beschluss Nr. F1 der Verwaltungskommission für die Koordinierung der
-Systeme der sozialen Sicherheit vom 12. Juni 200975 zur Auslegung des Artikels 68 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
+Systeme der sozialen Sicherheit vom 12. Juni 200975 zur Auslegung des Ar-
 
 69
 70
@@ -2396,6 +2395,7 @@ ABl. C 106 vom 24.4.2010, S.11.
 
 Migration
 
+tikels 68 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
 und des Rates hinsichtlich der Prioritätsregeln beim Zusammentreffen von
 Familienleistungen.
 6.
@@ -2762,10 +2762,12 @@ Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L
 54
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses
-EU-Schweiz vom 30. Sept. 2011, von der BVers genehmigt am 14. Dez, 2012,
-vorläufig angewendet ab 1. Nov. 2011 und in Kraft seit 1. Sept. 2013 (AS 2011 4859,
-2013 2415 3033; BBl 2012 4401). Die Schweiz wendet die erworbenen Rechte, die in der
-Richtlinie 2005/36/EG vorgesehen sind, gemäss der in diesem Beschluss und seinem Anhang festgelegten Bedingungen uneingeschränkt an (Art. 2 des genannten Beschlusses).
+EU-Schweiz vom 30. Sept. 2011, von der BVers genehmigt am 14. Dez, 2012
+(AS 2011 4859, 2013 2415 3033; BBl 2012 4401). Die Schweiz wendet die erworbenen
+Rechte, die in der Richtlinie 2005/36/EG vorgesehen sind, gemäss der in diesem Beschluss und seinem Anhang festgelegten Bedingungen uneingeschränkt an (Art. 2 des
+genannten Beschlusses).
+Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/2015 des Gemischten Ausschusses vom
+8. Juni 2015, in Kraft seit 8. Juni 2015 (AS 2015 2497).
 
 Freizügigkeit. Abk. mit der EG
 
@@ -2830,6 +2832,16 @@ Berufsqualifikationen (ABl. L 271 vom 16.10.2007, S. 18),
 
 0.142.112.681
 –
+–
+
+–
+
+–
+–
+–
+–
+–
+–
 
 b.
 
@@ -2839,7 +2851,25 @@ Migration
 
 Berichtigung der Richtlinie 2005/36/EG des Europäischen Parlaments
 und des Rates vom 7. September 2005 über die Anerkennung von
-Berufsqualifikationen (ABl. L 93 vom 4.4.2008, S. 28).
+Berufsqualifikationen (ABl. L 93 vom 4.4.2008, S. 28),
+Verordnung (EG) Nr. 623/2012 der Kommission vom 11. Juli 2012 zur
+Änderung von Anhang II der Richtlinie 2005/36/EG des Europäischen
+Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 180 vom 12.7.2012, S. 9),
+Mitteilung der Kommission – Bekanntmachung der in Anhang I der
+Richtlinie 2005/36/EG aufgelisteten Berufsverbände oder -organisationen, die die Bedingungen des Artikels 3 Absatz 2 erfüllen (ABl. C 182
+vom 23.6.2011, S. 1),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 183 vom 24.6.2011, S. 1),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 367 vom 16.12.2011, S. 5),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 244 vom 14.8.2012, S. 1),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 396 vom 21.12.2012, S. 1),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 183 vom 28.6.2013, S. 4),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 301 vom 17.10.2013, S. 1).
 
 Die Richtlinie 2005/36/EG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
 1. Die in den folgenden Artikeln der Richtlinie festgelegten Verfahren
@@ -2853,7 +2883,22 @@ einer Abweichung von der für die Antragsteller bestehenden
 Wahlmöglichkeit zwischen Anpassungslehrgang und Eignungsprüfung,
 – Artikel 15 Absätze 2 und 5 – Verfahren für die Annahme oder den
 Widerruf gemeinsamer Plattformen,
-– Artikel 20 – Verfahren für die Änderung von Anhang IV der
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+–
+
+2.
+
+3.
+
+4.
+
+c.
+
+Artikel 20 – Verfahren für die Änderung von Anhang IV der
 Richtlinie,
 – Artikel 21 Absatz 6 Unterabsatz 2 – Verfahren für die Aktualisierung der Kenntnisse und Fähigkeiten,
 – Artikel 21 Absatz 7 – Verfahren für die Aktualisierung von Anhang V der Richtlinie,
@@ -2868,19 +2913,6 @@ der Mindestdauer der Ausbildung zum Fachzahnarzt,
 – Artikel 44 Absatz 2 Unterabsatz 2 – Verfahren für die Aktualisierung der Ausbildung des Apothekers,
 – Artikel 46 Absatz 2 – Verfahren für die Aktualisierung der Kenntnisse und Fähigkeiten des Architekten,
 – Artikel 61 – Ausnahmebestimmung.
-
-Freizügigkeit. Abk. mit der EG
-
-2.
-
-3.
-
-4.
-
-c.
-
-0.142.112.681
-
 Artikel 56 Absätze 3 und 4 werden wie folgt durchgeführt:
 Die Kommission unterrichtet die Mitgliedstaaten über die von der
 Schweiz benannten zuständigen Behörden und den von ihr benannten
@@ -2894,18 +2926,7 @@ wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über di
 Anhang II Nummer 1 der Richtlinie wird wie folgt ergänzt:
 «in der Schweiz:
 – diplomierter Augenoptiker, Opticien diplômé, ottico diplomato
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung, einer vierjährigen beruflichen Ausbildung, die zum
-Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, vier Jahren Lehrausbildung oder Berufspraktikum,
-von denen zwei im Anschluss an eine Privatausbildung auf Vollzeitbasis absolviert werden können, sowie einer höheren Fachprüfung. Das
-Bestehen dieser Prüfung berechtigt den Inhaber des Diploms, als Selbständiger oder abhängig Beschäftigter Kontaktlinsenanpassungen und
-Sehtests durchzuführen.
-– Hörgeräte-Akustiker mit eidg. Fachausweis, Audioprothésiste avec brevet fédéral, audioprotesista con attestato professionale federale
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer dreijährigen beruflichen Ausbildung, die
-zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie drei Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer Berufsprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
-Fachausweises, diesen Beruf als Selbständiger oder abhängig Beschäftigter auszuüben.
-– diplomierter Orthopädie-Schuhmachermeister, Bottier-orthopédiste diplômé, calzolaio ortopedico diplomato
-Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
-zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie vier Jahren Lehrausbildung oder Be57
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemei57
 
 0.142.112.681
 
@@ -2913,11 +2934,26 @@ zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolv
 
 –
 
-d.
+–
+
+–
+
+58
 
 Migration
 
-rufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
+nen Schulbildung, einer vierjährigen beruflichen Ausbildung, die zum
+Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, vier Jahren Lehrausbildung oder Berufspraktikum,
+von denen zwei im Anschluss an eine Privatausbildung auf Vollzeitbasis absolviert werden können, sowie einer höheren Fachprüfung. Das
+Bestehen dieser Prüfung berechtigt den Inhaber des Diploms, als Selbständiger oder abhängig Beschäftigter Kontaktlinsenanpassungen und
+Sehtests durchzuführen.
+Hörgeräte-Akustiker mit eidg. Fachausweis, Audioprothésiste avec brevet fédéral, audioprotesista con attestato professionale federale
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer dreijährigen beruflichen Ausbildung, die
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie drei Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer Berufsprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
+Fachausweises, diesen Beruf als Selbständiger oder abhängig Beschäftigter auszuüben.
+diplomierter Orthopädie-Schuhmachermeister, Bottier-orthopédiste diplômé, calzolaio ortopedico diplomato
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie vier Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
 Fachprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
 Diploms, diesen Beruf als Selbständiger oder abhängig Beschäftigter
 auszuüben.
@@ -2929,10 +2965,17 @@ Diploms, diesen Beruf als Selbständiger oder abhängig Beschäftigter
 auszuüben.
 diplomierter Orthopädist, Orthopédiste diplômé, ortopedista diplomato
 Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 18 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
-zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie fünf Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Ein-
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
+
+richtung absolviert wird, sowie fünf Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
 Fachprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
 Diploms, diesen Beruf als Selbständiger oder abhängig Beschäftigter
 auszuüben.»
+d.
 
 Anhang II Nummer 4 der Richtlinie wird wie folgt ergänzt:
 «in der Schweiz:
@@ -2946,14 +2989,8 @@ avec brevet fédéral, Maestro di sport sulla neve con attestato professionale f
 Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
 zum Teil im Unternehmen und zum Teil an einer berufsbildenden Einrichtung absolviert wird, bzw. eine vierjährige Berufserfahrung sowie
 eine zweijährige Lehrausbildung und eine Berufsprüfung. Das Bestehen
-
-58
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
 dieser Prüfung berechtigt den Inhaber des Fachausweises zur unabhängigen Ausübung dieses Berufes.»
+
 e.
 
 Anhang V Ziffer 5.1.1 der Richtlinie wird wie folgt ergänzt:
@@ -2973,20 +3010,17 @@ Arztdiplom
 Eidgenössisches
 Departement
 des Innern
-
-Diplôme fédéral
-de médecin
-
 Département
 fédéral de
 l’intérieur
-
-Diploma federale
-di medico
-
 Dipartimento
 federale
 dell’interno
+
+Diplôme fédéral
+de médecin
+Diploma federale
+di medico
 
 Zusätzliche
 Bescheinigung
@@ -3001,6 +3035,12 @@ f.
 
 Anhang V Ziffer 5.1.2 der Richtlinie wird wie folgt ergänzt:
 
+59
+
+0.142.112.681
+
+Migration
+
 «
 Land
 
@@ -3008,34 +3048,28 @@ Ausbildungsnachweis
 
 Ausstellende Stelle
 
-Stichtag
-
 Schweiz
 
 Diplom als Facharzt
 
-Eidgenössisches Departement des Innern und
-Verbindung der Schweizer
-Ärztinnen und Ärzte
-
-1. Juni
-2002
+Eidgenössisches Departement des 1. Juni 2002
+Innern und
+Verbindung der Schweizer Ärztinnen und Ärzte
+Département fédéral de l’intérieur
+et Fédération
+des médecins suisses
+Dipartimento federale dell’interno
+e Federazione
+dei medici svizzeri
 
 Diplôme de médecin
 spécialiste
-
-Département fédéral de
-l’intérieur et Fédération
-des médecins suisses
-
 Diploma di medico
 specialista
 
-Dipartimento federale
-dell’interno e Federazione
-dei medici svizzeri
-»
+Stichtag
 
+»
 g.
 
 Anhang V Ziffer 5.1.3 der Richtlinie wird wie folgt ergänzt:
@@ -3043,288 +3077,282 @@ Anhang V Ziffer 5.1.3 der Richtlinie wird wie folgt ergänzt:
 «
 Land
 
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+60
+
 Bezeichnung
 
 Anästhesiologie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-Schweiz
-
 Anästhesiologie
 Anesthésiologie
 Anestesiologia
-
-59
-
-0.142.112.681
-
-Land
-
-Migration
-
-Bezeichnung
-
 Chirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-Schweiz
-
 Chirurgie
 Chirurgie
 Chirurgia
 Neurochirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-
-Schweiz
-
 Neurochirurgie
 Neurochirurgie
 Neurochirurgia
 Geburtshilfe und Frauenheilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Gynäkologie und Geburtshilfe
 Gynécologie et obstétrique
 Ginecologia e ostetricia
 Allgemeine (innere) Medizin
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-
-Schweiz
-
-Innere Medizin
-Médecine interne
-Medicina interna
+Allgemeine Innere Medizin
+Médecine interne générale
+Medicina interna generale
 Augenheilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-
-Schweiz
-
 Ophthalmologie
 Ophtalmologie
 Oftalmologia
-Hals-Nasen-Ohren-Heilkunde
-Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-
-Schweiz
-
-Oto-Rhino-Laryngologie
-Oto-rhino-laryngologie
-Otorinolaringoiatria
-Kinderheilkunde
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
-Kinder- und Jugendmedizin
-Pédiatrie
-Pediatria
-Lungen- und Bronchialheilkunde
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-60
 
 Freizügigkeit. Abk. mit der EG
 
 Land
 
-Bezeichnung
+Schweiz
 
 Schweiz
 
-Pneumologie
-Pneumologie
-Pneumologia
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
 
 0.142.112.681
 
+Bezeichnung
+
+Hals-Nasen-Ohren-Heilkunde
+Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
+Oto-Rhino-Laryngologie
+Oto-rhino-laryngologie
+Otorinolaringoiatria
+Kinderheilkunde
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+Kinder- und Jugendmedizin
+Pédiatrie
+Pediatria
+Lungen- und Bronchialheilkunde
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+Pneumologie
+Pneumologie
+Pneumologia
 Urologie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-Schweiz
-
 Urologie
 Urologie
 Urologia
 Orthopädie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-
-Schweiz
-
 Orthopädische Chirurgie und Traumatologie des Bewegungsapparates
 Chirurgie orthopédique et traumatologie de l’appareil locomoteur
 Chirurgia ortopedica e traumatologia del sistema motorio
 Pathologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Pathologie
 Pathologie
 Patologia
 Neurologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Neurologie
 Neurologie
 Neurologia
 Psychiatrie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Psychiatrie und Psychotherapie
 Psychiatrie et psychothérapie
 Psichiatria e psicoterapia
 Diagnostische Radiologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Radiologie
 Radiologie
 Radiologia
 Strahlentherapie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
-Schweiz
-
-Radio-Onkologie/Strahlentherapie
 61
 
 0.142.112.681
 
-Land
-
 Migration
+
+Land
 
 Bezeichnung
 
+Schweiz
+
+Radio-Onkologie/Strahlentherapie
 Radio-oncologie/radiothérapie
 Radio-oncologia/radioterapia
 Plastische Chirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-Schweiz
-
 Plastische, Rekonstruktive und Ästhetische Chirurgie
 Chirurgie plastique, reconstructive et esthétique
 Chirurgia plastica, ricostruttiva ed estetica
 Thoraxchirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-
-Schweiz
-
 Herz- und thorakale Gefässchirurgie
 Chirurgie cardiaque et vasculaire thoracique
 Chirurgia del cuore e dei vasi toracici
 Kinderchirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-
-Schweiz
-
 Kinderchirurgie
 Chirurgie pédiatrique
 Chirurgia pediatrica
 Kardiologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Kardiologie
 Cardiologie
 Cardiologia
 Gastroenterologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Gastroenterologie
 Gastroentérologie
 Gastroenterologia
 Rheumatologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Rheumatologie
 Rhumatologie
 Reumatologia
 Allgemeine Hämatologie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-
-Schweiz
-
-62
-
 Hämatologie
 Hématologie
 Ematologia
-
-Freizügigkeit. Abk. mit der EG
-
-Land
-
-0.142.112.681
-
-Bezeichnung
-
 Endokrinologie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-Schweiz
-
 Endokrinologie-Diabetologie
 Endocrinologie-diabétologie
 Endocrinologia-diabetologia
 Physiotherapie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-
-Schweiz
-
 Physikalische Medizin und Rehabilitation
 Médecine physique et réadaptation
 Medicina fisica e riabilitazione
-Haut- und Geschlechtskrankheiten
-Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+62
+
+Freizügigkeit. Abk. mit der EG
+
+Land
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
+0.142.112.681
+
+Bezeichnung
+
+Haut- und Geschlechtskrankheiten
+Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 Dermatologie und Venerologie
 Dermatologie et vénéréologie
 Dermatologia e venerologia
 Tropenmedizin
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Tropen- und Reisemedizin
 Médecine tropicale et médecine des voyages
 Medicina tropicale e medicina di viaggio
 Kinder- und Jugendpsychiatrie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Kinder - und Jugendpsychiatrie und -psychotherapie
 Psychiatrie et psychothérapie d’enfants et d’adolescents
 Psichiatria e psicoterapia infantile e dell’adolescenza
 Nierenkrankheiten
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Nephrologie
 Néphrologie
 Nefrologia
 Ansteckende Krankheiten
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Infektiologie
 Infectiologie
 Malattie infettive
 Öffentliches Gesundheitswesen und Sozialmedizin
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+Prävention und Gesundheitswesen
+Prévention et santé publique
+Prevenzione e salute pubblica
+Pharmakologie
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+Klinische Pharmakologie und Toxikologie
+Pharmacologie et toxicologie cliniques
+Farmacologia e tossicologia cliniche
+Arbeitsmedizin
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+Arbeitsmedizin
+Médecine du travail
+Medicina del lavoro
+Allergologie
+Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
+Allergologie und klinische Immunologie
+Allergologie et immunologie clinique
+Allergologia e immunologia clinica
+Nuklearmedizin
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
 63
 
 0.142.112.681
@@ -3337,58 +3365,33 @@ Bezeichnung
 
 Schweiz
 
-Prävention und Gesundheitswesen
-Prévention et santé publique
-Prevenzione e salute pubblica
-Pharmakologie
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
-Klinische Pharmakologie und Toxikologie
-Pharmacologie et toxicologie cliniques
-Farmacologia e tossicologia cliniche
-Arbeitsmedizin
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
-Arbeitsmedizin
-Médecine du travail
-Medicina del lavoro
-Allergologie
-Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-
-Schweiz
-
-Allergologie und klinische Immunologie
-Allergologie et immunologie clinique
-Allergologia e immunologia clinica
-Nuklearmedizin
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Nuklearmedizin
 Médecine nucléaire
 Medicina nucleare
 Zahn-, Mund-, Kiefer- und Gesichtschirurgie
 (Grundausbildung des Arztes und des Zahnarztes)
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
 Mund-, Kiefer- und Gesichtschirurgie
 Chirurgie orale et maxillo-faciale
 Chirurgia oro-maxillo-facciale
+Medizinische Onkologie
+Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
+Medizinische Onkologie
+Oncologie médicale
+Oncologia medica
+Humangenetik/Medizinische Genetik
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+Medizinische Genetik
+Génétique médicale
+Genetica medica
+
+Schweiz
+
+Schweiz
+
+Schweiz
+
 »
-
-64
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
 h.
 
 Anhang V Ziffer 5.1.4 der Richtlinie wird wie folgt ergänzt:
@@ -3406,26 +3409,28 @@ Schweiz
 
 Diplom als praktischer
 Arzt/praktische Ärztin
-
-Praktischer Arzt
-
-1. Juni
-2002
-
 Diplôme de médecin
 praticien
-
-Médecin praticien
-
 Diploma di medico
 generico
 
-Medico generico
-»
+Praktischer Arzt
 
+1. Juni 2002
+
+Médecin praticien
+Medico generico
+
+»
 i.
 
+64
+
 Anhang V Ziffer 5.2.2 der Richtlinie wird wie folgt ergänzt:
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
 
 «
 Land
@@ -3471,14 +3476,41 @@ reconnues par
 l’État
 Scuole che propongono dei cicli di
 formazione riconosciuti dallo Stato
+Höhere Fachschulen,
+die staatlich anerkannte Bildungsgänge durchführen
 
 Pflegefachfrau,
 Pflegefachmann
+
+Infirmière diplômée ES, infirmier
+diplômé ES
+
+Ecoles supérieures
+qui proposent des
+filières de formation
+reconnues par l’Etat
+
+Infirmière, infirmier
+
+Infermiera diplomata
+SSS, infermiere
+diplomato SSS
+
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
+
+Infermiera, infermiere
 
 Infermiera diplomata e infermiere
 diplomato
 2. Bachelor of
 Science in Pflege
+
+Schweiz
+
+3. Diplomierte
+Pflegefachfrau HF,
+diplomierter Pflegefachmann HF
 
 Infirmière,
 infirmier
@@ -3493,17 +3525,22 @@ infirmier
 
 Infermiera,
 infermiere
+Pflegefachfrau,
+Pflegefachmann
+
+1. Juni
+2002
 
 »
+j.
+
+Anhang V Ziffer 5.3.2 der Richtlinie wird wie folgt ergänzt:
 
 65
 
 0.142.112.681
-j.
 
 Migration
-
-Anhang V Ziffer 5.3.2 der Richtlinie wird wie folgt ergänzt:
 
 «
 Land
@@ -3563,49 +3600,33 @@ Ausbildungsnachweis
 
 Ausstellende Stelle
 
-Stichtag
-
 Schweiz
 
 Diplom für
 Kieferorthopädie
 
+1. Juni 2002
 Eidgenössisches Departement
-des Innern und Schweizerische
-Zahnärzte-Gesellschaft
-
-1. Juni
-2002
-
-Diplôme fédéral
-d’orthodontiste
-
+des Innern und Schweizerische Zahnärzte-Gesellschaft
 Département fédéral de
-l’intérieur et Société Suisse
-d’Odonto-stomatologie
-
-Diploma di
-ortodontista
-
+l’intérieur et Société Suisse d’Odontostomatologie
 Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
 
+Diplôme fédéral
+d’orthodontiste
+Diploma di
+ortodontista
+
+Stichtag
+
 Oralchirurgie/Mundchirurgie
-
-66
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
 Land
 
 Ausbildungsnachweis
 
 Ausstellende Stelle
-
-Stichtag
 
 Schweiz
 
@@ -3613,28 +3634,32 @@ Diplom für
 Oralchirurgie
 
 Eidgenössisches Departement
-des Innern und Schweizerische
-Zahnärzte-Gesellschaft
-
 30. April
-2004
+des Innern und Schweizerische Zahnärz-2004
+te-Gesellschaft
+Département fédéral de
+l’intérieur et Société Suisse d’Odontostomatologie
+Dipartimento federale
+dell’interno e Società Svizzera
+di Odontologia e Stomatologia
 
 Diplôme fédéral
 de chirurgie orale
 Diploma di
 chirurgia orale
 
-Département fédéral de
-l’intérieur et Société Suisse
-d’Odonto-stomatologie
-Dipartimento federale
-dell’interno e Società Svizzera
-di Odontologia e Stomatologia
-»
+Stichtag
 
+»
 l.
 
+66
+
 Anhang V Ziffer 5.4.2 der Richtlinie wird wie folgt ergänzt:
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
 
 «
 Land
@@ -3679,8 +3704,7 @@ Land
 
 Ausbildungsnachweis
 
-Ausstellende
-Stelle
+Ausstellende Stelle
 
 Berufsbezeichnung
 
@@ -3688,15 +3712,15 @@ Stichtag
 
 Schweiz
 
-Diplomierte
+1. Diplomierte
 Hebamme
 
-Schulen, die staatlich anerkannte
-Bildungsgänge
-durchführen
-Ecoles qui proposent des filières de
+Schulen, die staatlich
+anerkannte Bildungsgänge durchführen
+Ecoles qui proposent
+des filières de
 formation reconnues
-par l’État
+par l’Etat
 Scuole che propongono dei cicli di
 formazione riconosciuti dallo Stato
 
@@ -3705,10 +3729,36 @@ Hebamme
 1. Juni
 2002
 
-Sage-femme
-diplômée
+2. [Bachelor of
+Schulen, die staatlich
+Science [Name of the anerkannte BilUAS] in Midwifery] dungsgänge durchführen
+«Bachelor of Science Ecoles qui proposent
+HES-SO de Sagedes filières de
+femme» (Bachelor of formation reconnues
+par l’Etat
+Science HES-SO in
+Midwifery)
+«Bachelor of Science Scuole che propongono dei cicli di
+BFH Hebamme»
+(Bachelor of Science formazione riconosciuti dallo Stato
+BFH in Midwifery)
+«Bachelor of Science
+ZFH Hebamme»
+(Bachelor of Science
+ZHAW in Midwifery)
+
+Hebamme
+
+Sage-femme diplômée
 Levatrice
 diplomata
+
+Sage-femme
+
+Levatrice
+
+1. Juni
+2002
 
 Sage-femme
 
@@ -3718,14 +3768,13 @@ Levatrice
 n.
 
 Anhang V Ziffer 5.6.2 der Richtlinie wird wie folgt ergänzt:
-
-«
 67
 
 0.142.112.681
 
 Migration
 
+«
 Land
 
 Ausbildungsnachweis
@@ -3858,14 +3907,6 @@ Bauingenieurwesen
 
 2007–2008
 
-Master of Science
-MSc in Architecture,
-
-Ecole Polytechnique
-Fédérale de Lausanne
-
-2007–2008
-
 0.142.112.681
 
 Freizügigkeit. Abk. mit der EG
@@ -3883,8 +3924,16 @@ Bescheinigung
 Akademisches
 Bezugsjahr
 
+Master of Science
+MSc in Architecture,
 Architecte (arch.
 dipl. EPF)
+
+Ecole Polytechnique
+Fédérale de Lausanne
+
+2007–2008
+
 Master of Science
 ETH in Architektur,
 «MSc ETH Arch»
@@ -3909,21 +3958,21 @@ Bezugsjahr
 Schweiz
 
 1. Dipl. Arch. ETH,
+arch. dipl. EPF,
+arch. dipl. PF
 
 2004–2005
 
-arch. dipl. EPF,
-arch. dipl. PF
 2. Architecte diplômé EAUG
 
 2004–2005
 
 3. Architekt REG A
+Architecte REG A
+Architetto REG A
 
 2004–2005
 
-Architecte REG A
-Architetto REG A
 »
 2 a.
 
@@ -3942,6 +3991,7 @@ vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer Mit
 Republik, der Republik Estland, der Republik Zypern, der Republik
 Lettland, der Republik Litauen, der Republik Ungarn, der Republik
 Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl. L 236 vom 23.9.2003, S. 33),
+
 69
 
 0.142.112.681
@@ -4045,27 +4095,32 @@ Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik 
 Bereich freier Dienstleistungsverkehr anlässlich des Beitritts Bulgariens
 und Rumäniens (ABl. L 363 vom 20.12.2006, S. 238).
 
-71
-
-0.142.112.681
-
-Migration
-
 b.
 
 Die Richtlinie 74/557/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-1. in der Schweiz:
+71
+
+0.142.112.681
+1.
+
+2.
+
+3.
+
+Migration
+
+in der Schweiz:
 Alle Giftstoffe und Produkte, die im Chemikaliengesetz aufgeführt sind
 (systematische Sammlung des Bundesrechts (SR 813.1)), insbesondere
 diejenigen, die in den betreffenden Verordnungen (SR 813) und in
 den Verordnungen über umweltgefährdende Stoffe (SR 814.812.31,
 814.812.32 und 814.812.33) aufgeführt sind.
-2. Artikel 7 Absatz 5 wird wie folgt durchgeführt:
+Artikel 7 Absatz 5 wird wie folgt durchgeführt:
 Die Kommission unterrichtet die Mitgliedstaaten über die von der
 Schweiz benannten zuständigen Behörden, sobald die Schweiz die
 Kommission hiervon – mit Kopie an den Gemischten Ausschuss – in
 Kenntnis gesetzt hat.
-3. Artikel 8 findet keine Anwendung. Der Schweizer Koordinator, der
+Artikel 8 findet keine Anwendung. Der Schweizer Koordinator, der
 gemäss Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt
 wird, unterrichtet die Kommission mit Kopie an Gemischten Ausschuss
 über die Rechtsvorschriften, die auf der Grundlage der Richtlinie
