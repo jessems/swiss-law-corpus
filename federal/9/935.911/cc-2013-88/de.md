@@ -4,8 +4,8 @@ sr: "935.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/88"
 title: "Verordnung vom 30. November 2012 über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten (Risikoaktivitätenverordnung)"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/88/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-88-20141001-de-pdf-a.pdf"
+version: "2015-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/88/20150609/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-88-20150609-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Anbieten weiterer Risikoaktivitäten
 935.911
 
 (Risikoaktivitätenverordnung)
-vom 30. November 2012 (Stand am 1. Oktober 2014)
+vom 30. November 2012 (Stand am 9. Juni 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 1 Absatz 3, 4 Absatz 2, 5 Absatz 2, 6 Absatz 2, 7 Absatz 4,
@@ -35,7 +35,7 @@ a.
 
 die Tätigkeit als Bergführer-Aspirantin oder Bergführer-Aspirant;
 
-b.
+b.2
 
 die Tätigkeit als Kletterlehrerin oder Kletterlehrer;
 
@@ -61,24 +61,28 @@ von mehr als 2300 Franken pro Jahr erzielt.
 Art. 3
 1 Für das Anbieten folgender Aktivitäten ist eine Bewilligung erforderlich:
 
-a.
-
-Hochtouren ab dem Schwierigkeitsgrad L nach Anhang 2 Ziffer 1;
-
 AS 2013 447
 1
 SR 935.91
+2
+Die Berichtigung vom 9. Juni 2015 betrifft nur den französischen und italienischen Text
+(AS 2015 1691).
 
 1
 
 935.911
-b.
 
 Dienstleistungsgewerbe
 
+a.
+
+Hochtouren ab dem Schwierigkeitsgrad L nach Anhang 2 Ziffer 1;
+
+b.
+
 Alpinwandern ab dem Schwierigkeitsgrad T4 nach Anhang 2 Ziffer 2;
 
-c.2 Ski- und Snowboardtouren oberhalb der Waldgrenze;
+c.3 Ski- und Snowboardtouren oberhalb der Waldgrenze;
 d.
 
 Schneeschuhtouren oberhalb der Waldgrenze ab dem Schwierigkeitsgrad
@@ -97,7 +101,7 @@ g.
 
 Eisfall- und Steileisklettern;
 
-h.3 Klettern in Felsen mit mehr als einer Seillänge;
+h.4 Klettern in Felsen mit mehr als einer Seillänge;
 i.
 
 Canyoning;
@@ -105,7 +109,7 @@ Canyoning;
 j.
 
 River-Rafting auf Fliessgewässern ab dem Schwierigkeitsgrad Wildwasser
-III nach Anhang 3 mit einem Raft im Sinne von Artikel 2 Buchstabe a Ziffer 12 der Binnenschifffahrtsverordnung vom 8. November 19784;
+III nach Anhang 3 mit einem Raft im Sinne von Artikel 2 Buchstabe a Ziffer 12 der Binnenschifffahrtsverordnung vom 8. November 19785;
 
 k.
 
@@ -115,7 +119,7 @@ einem Kanu, Kajak, Hydrospeed, Funyak oder Tube;
 l.
 
 Bungee-Jumping mit Ausnahme von Aktivitäten von Schaustellergewerben,
-die über eine Bewilligung nach Artikel 25 der Verordnung vom 4. September 20025 über das Gewerbe der Reisenden verfügen.
+die über eine Bewilligung nach Artikel 25 der Verordnung vom 4. September 20026 über das Gewerbe der Reisenden verfügen.
 
 2 Als Variantenabfahrten gelten Abfahrten, die mit Bergbahnen erschlossen sind,
 
@@ -135,11 +139,10 @@ Bergführerinnen und Bergführer
 1 Die Bewilligung für Bergführerinnen und Bergführer berechtigt zum Führen von
 
 Kundinnen und Kunden im Rahmen von Aktivitäten nach Artikel 3 Absatz 1 Buchstaben a–h.
-
-2
 3
 4
 5
+6
 
 2
 
@@ -199,7 +202,7 @@ Gesetzes und Artikel 20 dieser Verordnung verpflichtet.
 Durchführen von Canyoning, sofern die Bergführer-Aspirantin oder der BergführerAspirant über eine Zusatzausbildung des SBV oder der IVBV verfügt und die Aktivität unter der direkten oder indirekten Aufsicht und der Mitverantwortung einer
 Bergführerin oder eines Bergführers mit einer Bewilligung nach Artikel 4 Absatz 3
 durchgeführt wird.
-Art. 6
+Art. 67
 
 Kletterlehrerinnen und Kletterlehrer
 
@@ -208,19 +211,23 @@ Kletterlehrerinnen und Kletterlehrer
 von Kundinnen und Kunden im Rahmen von Aktivitäten nach Artikel 3 Absatz 1
 Buchstabe h, unter der Voraussetzung, dass der Zu- oder Abstieg:
 a.
+7
 
 maximal dem Schwierigkeitsgrad T3 nach Anhang 2 Ziffer 2 entspricht;
+Die Berichtigung vom 9. Juni 2015 betrifft nur den französischen und italienischen Text
+(AS 2015 1691).
+
+3
+
+935.911
+
+Dienstleistungsgewerbe
 
 b.
 
 keine Überquerung von Gletschern erfordert; und
 
-3
-
-935.911
 c.
-
-Dienstleistungsgewerbe
 
 keine Verwendung von technischen Hilfsmitteln wie Pickel oder Steigeisen
 erfordert.
@@ -231,7 +238,7 @@ a.
 
 «Kletterlehrerin mit eidgenössischem Fachausweis» oder «Kletterlehrer mit
 eidgenössischem Fachausweis» nach Artikel 43 des Berufsbildungsgesetzes
-vom 13. Dezember 20026 (BBG) ist oder einen vom SBFI als gleichwertig
+vom 13. Dezember 20028 (BBG) ist oder einen vom SBFI als gleichwertig
 anerkannten ausländischen Fähigkeitsausweis erworben hat;
 
 b.
@@ -285,8 +292,7 @@ verwendet werden müssen.
 2 Dem Abschluss als «Schneesportlehrerin mit eidgenössischem Fachausweis» oder
 
 «Schneesportlehrer mit eidgenössischem Fachausweis» gleichgestellt sind:
-
-6
+8
 
 4
 
@@ -344,7 +350,7 @@ Steigeisen oder Seile verwendet werden müssen.
 a.
 
 «Wanderleiterin mit eidgenössischem Fachausweis» oder «Wanderleiter mit
-eidgenössischem Fachausweis» nach Artikel 43 BBG7 ist oder einen vom
+eidgenössischem Fachausweis» nach Artikel 43 BBG9 ist oder einen vom
 SBFI als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat;
 
 b.
@@ -360,7 +366,7 @@ und Verantwortung einer Person mit einer Bewilligung für Schneeschuhtouren nach
 Artikel 3 Absatz 1 Buchstabe d eine solche Aktivität durchführen, sofern dies für die
 weitere Ausbildung erforderlich ist.
 
-7
+9
 
 SR 412.10
 
@@ -386,7 +392,7 @@ Art. 10
 
 Anforderungen an die Zertifizierungsstelle
 
-Die Zertifizierung muss durch eine nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19968 akkreditierte Stelle vorgenommen werden.
+Die Zertifizierung muss durch eine nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199610 akkreditierte Stelle vorgenommen werden.
 Art. 11
 
 Sicherheitsmanagementsysteme
@@ -414,8 +420,7 @@ Es sieht Anforderungen an die Ausbildung und Vorgaben für die Sicherstellung vo
 d.
 
 Es sieht vor, dass bei der Zusammenarbeit eines Anbieters mit Dritten diese
-entweder selbst über eine Bewilligung nach dieser Verordnung verfügen
-oder vertraglich in das Sicherheitskonzept des Betriebs eingebunden sind.
+entweder selbst über eine Bewilligung nach dieser Verordnung verfügen oder vertraglich in das Sicherheitskonzept des Betriebs eingebunden sind.
 
 e.
 
@@ -430,7 +435,7 @@ innert einer festgelegten Frist behoben werden müssen.
 3 Das VBS veröffentlicht den Anerkennungsbeschluss im Bundesblatt.
 4 Die Anerkennung gilt für fünf Jahre.
 
-8
+10
 
 6
 
@@ -452,13 +457,13 @@ lung geeigneter Sicherheitsmanagementsysteme für die Sicherheit im Bereich Risi
 ab.
 
 4. Abschnitt:
-Meldepflicht für Personen aus der EU oder aus EFTA-Staaten9
+Meldepflicht für Personen aus der EU oder aus EFTA-Staaten11
 Art. 13
 1 Für Personen mit Wohnsitz oder Sitz in der Europäischen Union (EU) oder in
 
 Staaten der Europäischen Freihandelsassoziation (EFTA) besteht eine Meldepflicht
 nach der Gesetzgebung über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten
-Berufen.10
+Berufen.12
 2 Keine Meldepflicht besteht für eine Person nach Absatz 1, wenn sie folgende
 
 Voraussetzungen erfüllt:
@@ -490,8 +495,8 @@ ihrer hauptsächlichen Tätigkeit einzureichen.
 3 Die Kantone können verlangen, dass ein von ihnen erstelltes Formular verwendet
 
 wird.
-9
-10
+11
+12
 
 Fassung gemäss Ziff. I der V vom 13. Aug. 2014, in Kraft seit 1. Okt. 2014
 (AS 2014 2767).
@@ -514,7 +519,7 @@ punkt, in dem das Gesuch vollständig vorliegt.
 5bis Die Artikel 8 Absatz 2 und 9 Absatz 1 des Gesetzes gelten sinngemäss für Berg-
 
 führer-Aspirantinnen und -Aspiranten, für Kletterlehrerinnen und Kletterlehrer
-sowie für Wanderleiterinnen und Wanderleiter.11
+sowie für Wanderleiterinnen und Wanderleiter.13
 6 Im Übrigen richtet sich das Verfahren nach dem kantonalen Verfahrensrecht.
 
 Art. 15
@@ -566,7 +571,7 @@ Verzeichnis der Bewilligungen
 Artikeln 4–9.
 2 Das Verzeichnis enthält folgende Daten:
 
-11
+13
 
 8
 
@@ -674,7 +679,7 @@ die Anerkennung von ausländischen Diplomen und Ausweisen werden gesondert
 berechnet und zusätzlich zu den Gebührenansätzen in Rechnung gestellt.
 4 Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom
 
-8. September 200412.
+8. September 200414.
 
 3. Kapitel: Versicherungs- und Informationspflicht
 Art. 20
@@ -721,7 +726,7 @@ Art. 22
 Die Kantone können auf ihrem Gebiet Touren und Abfahrten in einem Inventar
 zusammenfassen, das die für das Anbieten der jeweiligen Tour oder Abfahrt notwendige Ausbildung bezeichnet.
 
-12
+14
 
 10
 
@@ -732,13 +737,13 @@ Risikoaktivitätenverordnung
 935.911
 
 5. Kapitel: Anwendbarkeit der Strafbestimmungen des Gesetzes
-Art. 23
+Art. 2315
 Artikel 15 des Gesetzes ist auch auf Bergführer-Aspirantinnen und -Aspiranten,
 Kletterlehrerinnen und Kletterlehrer sowie Wanderleiterinnen und Wanderleiter
 anwendbar.
 
 6. Kapitel: Schlussbestimmungen
-Art. 24
+Art. 2416
 
 Anwendbarkeit der Übergangsbestimmungen des Gesetzes
 
@@ -761,13 +766,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 
+15
+16
+
+Die Berichtigung vom 9. Juni 2015 betrifft nur den französischen und italienischen Text
+(AS 2015 1691).
+Die Berichtigung vom 9. Juni 2015 betrifft nur den französischen und italienischen Text
+(AS 2015 1691).
+
 11
 
 935.911
 
 Dienstleistungsgewerbe
 
-Anhang 113
+Anhang 117
 (Art. 14 Abs. 2)
 
 Angaben und Unterlagen im Bewilligungsverfahren
@@ -823,7 +836,7 @@ Buchstabe i beantragen: eine Kopie des Ausweises über eine anerkannte Zusatzaus
 2. Angaben und Unterlagen für juristische Personen und Einzelfirmen
 1 Das Gesuch muss folgende Angaben enthalten:
 
-13
+17
 
 12
 
@@ -844,7 +857,8 @@ d.
 verantwortliche Person.
 
 Bereinigt gemäss Ziff. I der V vom 13. Aug. 2014, in Kraft seit 1. Okt. 2014
-(AS 2014 2767).
+(AS 2014 2767). Die Berichtigung vom 9. Juni 2015 betrifft nur den französischen und
+italienischen Text (AS 2015 1691).
 
 Risikoaktivitätenverordnung
 
@@ -959,15 +973,14 @@ Im Allgemeinen nicht befahrbar, bei bestimmten Wasserständen eventuell befahrba
 
 Dienstleistungsgewerbe
 
-Anhang 414
+Anhang 418
 (Art. 4 Abs. 2 Bst. a, 6 Abs. 3 und 7 Abs. 2 Bst. a)
 
 Altrechtliche Patente
 1. Bergführerinnen und Bergführer
 1.
 
-Bündner Bergführerpatent, das vor dem 26. November 2000 erworben
-wurde;
+Bündner Bergführerpatent, das vor dem 26. November 2000 erworben wurde;
 
 2.
 
@@ -976,9 +989,10 @@ Berner Bergführerpatent, das vor dem 1. Januar 2001 erworben wurde.
 2. Kletterlehrerinnen und Kletterlehrer
 Abschluss als «SBV Kletterlehrerin» oder «SBV Kletterlehrer», der vor dem
 31. Dezember 2011 erworben wurde.
+
 3. Schneesportlehrerinnen und Schneesportlehrer
 
-14
+18
 
 16
 
@@ -1002,8 +1016,7 @@ Berner Skilehrerpatent, das vor dem 1. Juli 1999 erworben wurde;
 
 5.
 
-Walliser Skilehrer-Diplom, das vor dem 31. Dezember 2003 erworben
-wurde.
+Walliser Skilehrer-Diplom, das vor dem 31. Dezember 2003 erworben wurde.
 
 Bereinigt gemäss Ziff. I der V vom 13. Aug. 2014, in Kraft seit 1. Okt. 2014
 (AS 2014 2767).
