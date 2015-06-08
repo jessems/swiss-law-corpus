@@ -4,8 +4,8 @@ sr: "935.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/88"
 title: "Ordinanza del 30 novembre 2012 concernente l'attività di guida alpina e l'offerta di altre attività a rischio (Ordinanza sulle attività a rischio)"
 lang: "it"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/88/20141001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-88-20141001-it-pdf-a.pdf"
+version: "2015-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/88/20150609/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-88-20150609-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e l’offerta di altre attività a rischio
 935.911
 
 (Ordinanza sulle attività a rischio)
-del 30 novembre 2012 (Stato 1° ottobre 2014)
+del 30 novembre 2012 (Stato 9 giugno 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 4 capoverso 2, 5 capoverso 2, 6 capoverso 2,
@@ -36,10 +36,7 @@ a.
 
 l’attività di aspirante guida alpina;
 
-b.
-
-l’attività di istruttore di arrampicata;
-
+b.2 l’attività di maestro di arrampicata;
 c.
 
 l’attività di accompagnatore di escursionismo;
@@ -59,6 +56,8 @@ superiore a 2300 franchi l’anno.
 RU 2013 447
 1
 RS 935.91
+2
+Correzione del 9 giu. 2015 (RU 2015 1691).
 
 1
 
@@ -81,7 +80,7 @@ b.
 gite escursionistiche a partire dal grado di difficoltà T4 secondo l’allegato 2
 numero 2;
 
-c.2 gite con gli sci o lo snowboard al di sopra del limite della vegetazione;
+c.3 gite con gli sci o lo snowboard al di sopra del limite della vegetazione;
 d.
 
 escursioni con le racchette da neve, al di sopra del limite della vegetazione, a
@@ -100,7 +99,7 @@ g.
 
 arrampicata su ghiaccio e su cascate di ghiaccio;
 
-h.3
+h.4
 
 arrampicata su roccia per più di una lunghezza di corda;
 
@@ -112,7 +111,7 @@ j.
 
 rafting in acque vive a partire dal grado di difficoltà III secondo l’allegato 3
 con un gommone ai sensi dell’articolo 2 lettera a numero 12 dell’ordinanza
-dell’8 novembre 19784 sulla navigazione interna;
+dell’8 novembre 19785 sulla navigazione interna;
 
 k.
 
@@ -124,7 +123,7 @@ l.
 
 bungee jumping, escluse le attività di baracconisti che dispongono di
 un’autorizzazione ai sensi dell’articolo 25 dell’ordinanza del 4 settembre
-20025 sul commercio ambulante.
+20026 sul commercio ambulante.
 
 2 Sono considerate discese fuori pista le discese servite dagli impianti di risalita ma
 
@@ -135,10 +134,10 @@ di corsi d’acqua che offrono scarse vie di fuga.
 4 È considerato bungee jumping il salto nel vuoto in caduta libera di una persona
 
 assicurata a una corda elastica o il salto a pendolo.
-2
 3
 4
 5
+6
 
 2
 
@@ -218,16 +217,16 @@ ai sensi dell’articolo 4 capoverso 3.
 3
 
 935.911
-Art. 6
+Art. 67
 
 Servizi
 
-Istruttori di arrampicata
+Maestro di arrampicata
 
-1 L’autorizzazione per gli istruttori di arrampicata abilita ad accompagnare clienti
+1 L’autorizzazione per i maestri di arrampicata abilita ad accompagnare clienti nel
 
-nel quadro di attività ai sensi dell’articolo 3 capoverso 1 lettera h, sempre che
-l’ascesa o la discesa:
+quadro di attività ai sensi dell’articolo 3 capoverso 1 lettera h, sempre che l’ascesa o
+la discesa:
 a.
 
 presenti un grado di difficoltà massimo T3 secondo l’allegato 2 numero 2;
@@ -240,30 +239,28 @@ c.
 
 non richieda l’uso di materiale tecnico ausiliario come piccozze o ramponi.
 
-2 L’autorizzazione viene concessa se l’istruttore di arrampicata:
+2 L’autorizzazione viene concessa se il maestro di arrampicata:
 
 a.
 
-è «istruttore di arrampicata con attestato professionale federale» a norma
-dell’articolo 43 della legge federale del 13 dicembre 20026 sulla formazione
+è «maestro di arrampicata con attestato professionale federale» a norma
+dell’articolo 43 della legge federale del 13 dicembre 20028 sulla formazione
 professionale (LFPr) o ha conseguito un certificato di capacità estero riconosciuto come equivalente dalla SEFRI;
 
 b.
 
 offre garanzia di osservare gli obblighi di cui alla legge e alla presente ordinanza.
 
-3 Al titolo di «istruttore di arrampicata con attestato professionale federale» è equi-
-
-parato il titolo acquisito secondo il diritto anteriore conformemente all’allegato 4
+3 Al titolo di «maestro di arrampicata con attestato professionale federale» è equiparato il titolo acquisito secondo il diritto anteriore conformemente all’allegato 4
 numero 2, sempre che il titolare abbia praticato regolarmente la professione e
 dimostri di aver seguito una formazione continua adeguata.
-4 Gli istruttori di arrampicata sono tenuti a conclude un’assicurazione di responsabi-
+4 I maestri di arrampicata sono tenuti a conclude un’assicurazione di responsabilità
 
-lità civile professionale ai sensi dell’articolo 13 della legge e dell’articolo 20 della
+civile professionale ai sensi dell’articolo 13 della legge e dell’articolo 20 della
 presente ordinanza.
-5 Gli istruttori di arrampicata in fase di formazione possono, sotto la vigilanza diretta
+5 I maestri di arrampicata in fase di formazione possono, sotto la vigilanza diretta e
 
-e la responsabilità di una persona titolare dell’autorizzazione per attività secondo
+la responsabilità di una persona titolare dell’autorizzazione per attività secondo
 l’articolo 3 capoverso 1 lettera h, svolgere una tale attività se è necessario per continuare la formazione.
 Art. 7
 
@@ -274,7 +271,8 @@ Maestri di sport sulla neve
 nel quadro di attività ai sensi dell’articolo 3 capoverso 1 lettere c–e, a condizione
 che:
 
-6
+7
+8
 
 4
 
@@ -290,17 +288,19 @@ b.
 
 non vengano attraversati ghiacciai;
 
-c.
-
-una corretta valutazione della situazione eseguita per il caso concreto dal
-maestro di sport sulla neve sulla base delle conoscenze attuali riveli, al massimo, un debole rischio di valanghe nella zona interessata;
+Correzione del 9 giu. 2015 (RU 2015 1691).
 RS 412.10
 
 O sulle attività a rischio
 
-d.
-
 935.911
+
+c.
+
+una corretta valutazione della situazione eseguita per il caso concreto dal
+maestro di sport sulla neve sulla base delle conoscenze attuali riveli, al massimo, un debole rischio di valanghe nella zona interessata;
+
+d.
 
 eccettuati attrezzi di sport sulla neve, pelli di foca, coltelli da ghiaccio e racchette da neve, non sia necessario l’uso di altro materiale tecnico ausiliario
 come piccozze, ramponi o corde.
@@ -354,7 +354,7 @@ tecnico ausiliario come piccozze, ramponi e corde.
 a.
 
 è « accompagnatore di escursionismo con attestato professionale federale» a
-norma dell’articolo 43 LFPr 7 o ha conseguito un certificato di capacità estero riconosciuto come equivalente dalla SEFRI;
+norma dell’articolo 43 LFPr 9 o ha conseguito un certificato di capacità estero riconosciuto come equivalente dalla SEFRI;
 
 b.
 
@@ -363,21 +363,23 @@ offre garanzia di osservare gli obblighi di cui alla legge e alla presente ordin
 3 Gli accompagnatori di escursionismo sono tenuti a concludere un’assicurazione di
 
 responsabilità civile professionale ai sensi dell’articolo 13 della legge e dell’articolo 20 della presente ordinanza.
-4 Gli accompagnatori di escursionismo in fase di formazione possono, sotto la vigi-
 
-lanza diretta e la responsabilità di una persona titolare dell’autorizzazione per attività
-secondo l’articolo 3 capoverso 1 lettera d, svolgere una tale attività se è necessario
-per continuare la formazione.
-7
+9
 
 RS 412.10
 
 5
 
 935.911
-Art. 9
 
 Servizi
+
+4 Gli accompagnatori di escursionismo in fase di formazione possono, sotto la vi-
+
+gilanza diretta e la responsabilità di una persona titolare dell’autorizzazione per
+attività secondo l’articolo 3 capoverso 1 lettera d, svolgere una tale attività se è
+necessario per continuare la formazione.
+Art. 9
 
 Offerenti secondo l’articolo 6 della legge
 
@@ -385,9 +387,10 @@ Offerenti secondo l’articolo 6 della legge
 
 gere le attività a norma dell’articolo 3 capoverso 1 lettere i–l per le quali gli offerenti
 dispongono di una certificazione.
-2 Essa legittima inoltre il titolare a svolgere un’attività ai sensi dell’articolo 3 capo-
+2 Essa
 
-verso 1 lettere a–h, sempre che questi disponga della relativa certificazione.
+legittima inoltre il titolare a svolgere un’attività ai sensi dell’articolo 3
+capoverso 1 lettere a–h, sempre che questi disponga della relativa certificazione.
 
 Sezione 3: Certificazione
 Art. 10
@@ -395,7 +398,7 @@ Art. 10
 Requisiti per l’organismo di certificazione
 
 La certificazione deve essere rilasciata da un organismo accreditato in conformità
-all’ordinanza del 17 giugno 19968 sull’accreditamento e sulla designazione.
+all’ordinanza del 17 giugno 199610 sull’accreditamento e sulla designazione.
 Art. 11
 
 Sistemi di gestione della sicurezza
@@ -407,6 +410,10 @@ essere considerato dal Servizio d’accreditamento svizzero (SAS) come base idon
 per concedere la certificazione e riconosciuto dal Dipartimento federale della difesa,
 della protezione della popolazione e dello sport (DDPS).
 2 Il sistema di gestione della sicurezza deve soddisfare i criteri seguenti:
+
+10
+
+6
 
 a.
 
@@ -433,7 +440,13 @@ e.
 
 prevedere che la certificazione venga rilasciata sulla base sia di una documentazione scritta, come il manuale del sistema di gestione, sia di un controllo della prassi seguita dall’offerente;
 
+RS 946.512
+
+O sulle attività a rischio
+
 f.
+
+935.911
 
 prevedere che il controllo sia eseguito a scadenza annuale e che le lacune
 rilevate siano eliminate entro un termine stabilito.
@@ -441,17 +454,7 @@ rilevate siano eliminate entro un termine stabilito.
 3 Il DDPS pubblica la decisione relativa al riconoscimento nel Foglio federale.
 4 Il riconoscimento ha una validità di cinque anni.
 
-8
-
-6
-
-RS 946.512
-
-O sulle attività a rischio
-
 Art. 12
-
-935.911
 
 Fondazione «Safety in adventures»
 
@@ -465,16 +468,20 @@ zione.
 
 Sezione 4:
 Obbligo di notifica per persone provenienti da Stati dell’UE o
-dell’AELS9
+dell’AELS11
 Art. 13
 1 Per le persone con domicilio o sede nell’Unione europea (UE) o in uno Stato
 
 dell’Associazione europea di libero scambio (AELS) sussiste l’obbligo di notifica ai
 sensi della legislazione sull’obbligo di dichiarazione e sulla verifica delle qualifiche
-professionali dei prestatori di servizi nelle professioni regolamentate.10
+professionali dei prestatori di servizi nelle professioni regolamentate.12
 2 Non sussiste l’obbligo di notifica per le persone di cui al capoverso 1 che adempi-
 
 ono i seguenti presupposti:
+
+11
+12
+
 a.
 
 in un anno civile svolgono sul territorio della Confederazione Svizzera le
@@ -491,6 +498,17 @@ beneficiano di un’autorizzazione ufficiale allo svolgimento dell’attività a
 titolo professionale in almeno uno degli Stati membri dell’UE o dell’AELS o
 possiedono un diploma dell’UIAGM.
 
+Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2767).
+Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014
+(RU 2014 2767).
+
+7
+
+935.911
+
+Servizi
+
 Sezione 5: Procedura
 Art. 14
 
@@ -504,21 +522,6 @@ inoltrata all’autorità cantonale del luogo in cui è svolta l’attività pri
 3 I Cantoni possono esigere che venga utilizzato un apposito modulo da essi elabo-
 
 rato.
-
-9
-10
-
-Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2767).
-Nuovo testo giusta il n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014
-(RU 2014 2767).
-
-7
-
-935.911
-
-Servizi
-
 4 L’autorità esamina la domanda e i documenti allegati entro dieci giorni dal ricevi-
 
 mento. Se la domanda è lacunosa o incompleta, la rinvia al mittente con l’indicazione di una scadenza per porre rimedio alle imprecisioni. Se la scadenza non è
@@ -529,7 +532,7 @@ data in cui è disponibile la domanda completa in ogni sua parte.
 5bis Gli articoli 8 capoverso 2 e 9 capoverso 1 della legge si applicano per analogia
 
 agli aspiranti guida alpina, agli istruttori di arrampicata e agli accompagnatori di
-escursionismo.11
+escursionismo.13
 6 Per il resto, alla procedura si applica il diritto procedurale cantonale.
 
 Art. 15
@@ -555,6 +558,11 @@ Notifica di cambiamenti
 1 Il titolare di un’autorizzazione è tenuto a comunicare entro 30 giorni alla compe-
 
 tente autorità cantonale i seguenti cambiamenti:
+
+13
+
+8
+
 a.
 
 cambiamenti nei dati di cui all’allegato 1;
@@ -563,7 +571,13 @@ b.
 
 mancata proroga della certificazione;
 
+Introdotto dal n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2767).
+
+O sulle attività a rischio
+
 c.
+
+935.911
 
 modifiche intervenute in relazione all’assicurazione di responsabilità civile
 professionale secondo l’articolo 13 della legge e l’articolo 20 della presente
@@ -583,16 +597,8 @@ coli 4–9.
 2 Il registro contiene i seguenti dati:
 
 a.
-11
-
-8
 
 cognome e nome o ragione sociale della ditta del titolare dell’autorizzazione;
-Introdotto dal n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2767).
-
-O sulle attività a rischio
-
-935.911
 
 b.
 
@@ -648,7 +654,13 @@ l’autorizzazione.
 
 della legge o della presente ordinanza sono tenute a darne comunicazione all’autorità
 cantonale competente per il rilascio dell’autorizzazione.
+
+9
+
+935.911
 Art. 19
+
+Servizi
 
 Emolumenti
 
@@ -674,16 +686,9 @@ frazione di mezzora conta come mezzora intera.
 
 per il riconoscimento di diplomi e certificati esteri sono calcolati separatamente e
 fatturati in aggiunta all’ammontare degli emolumenti.
-
-9
-
-935.911
-
-Servizi
-
 4 Per il resto si applicano le disposizioni dell’ordinanza generale sugli emolumenti
 
-dell’8 settembre 200412.
+dell’8 settembre 200414.
 
 Capitolo 3: Obbligo di assicurazione e di informazione
 Art. 20
@@ -717,6 +722,11 @@ Obbligo di informazione
 
 Chi beneficia di un’autorizzazione secondo la legge è tenuto a informare i propri
 clienti riguardo alla propria assicurazione o alle garanzie che le sono equiparate:
+
+14
+
+10
+
 a.
 
 nei contratti e nelle condizioni generali di contratto;
@@ -729,34 +739,30 @@ c.
 
 nel sito Internet.
 
-Capitolo 4: Inventario cantonale delle attività fuori pista
-Art. 22
-I Cantoni possono allestire un inventario delle escursioni e delle discese fuori pista
-sul proprio territorio indicando per ciascuna di esse la formazione necessaria per
-offrirla.
-
-12
-
-10
-
 RS 172.041.1
 
 O sulle attività a rischio
 
 935.911
 
+Capitolo 4: Inventario cantonale delle attività fuori pista
+Art. 22
+I Cantoni possono allestire un inventario delle escursioni e delle discese fuori pista
+sul proprio territorio indicando per ciascuna di esse la formazione necessaria per
+offrirla.
+
 Capitolo 5: Applicabilità delle disposizioni penali della legge
-Art. 23
-L’articolo 15 della legge si applica anche agli aspiranti guida alpina, agli istruttori di
+Art. 2315
+L’articolo 15 della legge si applica anche agli aspiranti guida alpina, ai maestri di
 arrampicata e agli accompagnatori di escursionismo.
 
 Capitolo 6: Disposizioni finali
-Art. 24
+Art. 2416
 
 Applicabilità delle disposizioni transitorie della legge
 
 L’articolo 19 capoversi 1 e 2 della legge si applica per analogia agli aspiranti guida
-alpina, agli istruttori di arrampicata e agli accompagnatori di escursionismo.
+alpina, ai maestri di arrampicata e agli accompagnatori di escursionismo.
 Art. 25
 
 Disposizioni transitorie
@@ -776,13 +782,19 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2014.
 
+15
+16
+
+Correzione del 9 giu. 2015 (RU 2015 1691).
+Correzione del 9 giu. 2015 (RU 2015 1691).
+
 11
 
 935.911
 
 Servizi
 
-Allegato 113
+Allegato 117
 (art. 14 cpv. 2)
 
 Dati e documenti per la procedura di autorizzazione
@@ -819,7 +831,7 @@ l’attestazione dell’iscrizione nel relativo registro estero;
 
 c.
 
-per guide alpine, istruttori di arrampicata, maestri di sport sulla neve e
+per guide alpine, maestri di arrampicata, maestri di sport sulla neve e
 accompagnatori di escursionismo: copia dell’attestato professionale federale
 o certificato che attesti una formazione riconosciuta come equivalente;
 
@@ -858,13 +870,14 @@ persona responsabile.
 
 a.
 
-13
+17
 
 12
 
 per le persone giuridiche con sede in Svizzera: un estratto del registro di
 commercio non più vecchio di due mesi;
-Aggiornato dal n. I dell’O del 13 ago. 2014, in vigore dal 1° ott. 2014 (RU 2014 2767).
+Aggiornato dal n. I dell’O del 13 ago. 2014 (RU 2014 2767) e dalla correzione del
+9 giu. 2015 (RU 2015 1691).
 
 O sulle attività a rischio
 
@@ -975,7 +988,7 @@ d’acqua.
 
 O sulle attività a rischio
 
-Allegato 414
+Allegato 418
 (art. 4 cpv. 2 lett. a, 6 cpv. 3 e 7 cpv. 2 lett. a)
 
 Patenti rilasciate secondo il diritto anteriore
@@ -992,7 +1005,7 @@ Patente bernese di guida alpina ottenuta prima del 1° gennaio 2001
 Attestato di «Istruttore di arrampicata ASGM» ottenuto prima del 31 dicembre 2011
 3. Maestri di sport sulla neve
 
-14
+18
 
 1.
 
