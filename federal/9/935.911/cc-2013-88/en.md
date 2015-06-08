@@ -4,8 +4,8 @@ sr: "935.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/88"
 title: "Verordnung vom 30. November 2012 über das Bergführerwesen und Anbieten weiterer Risikoaktivitäten (Risikoaktivitätenverordnung)"
 lang: "en"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/88/20141001/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-88-20141001-en-pdf-a.pdf"
+version: "2015-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/88/20150609/en/pdf-a/fedlex-data-admin-ch-eli-cc-2013-88-20150609-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ provided for information purposes only and has no legal force.
 Ordinance on Mountain Guides and Organisers of other
 High-Risk Activities
 (High-Risk Activities Ordinance)
-of 30 November 2012 (Status as of 1 October 2014)
-
-Please note: this translation does not yet include the amendments of 9.6.2015
+of 30 November 2012 (Status as of 9 June 2015)
 
 The Swiss Federal Council,
 on the basis of Articles 1 paragraph 3, 4 paragraph 2, 5 paragraph 2, 6 paragraph 2, 7
@@ -38,10 +36,7 @@ a.
 
 the activities of aspiring mountain guides;
 
-b.
-
-the activities of climbing instructors;
-
+b.2 the activities of climbing instructors;
 c.
 
 the activities of hiking guides;
@@ -61,6 +56,8 @@ Swiss Confederation is considered to be carrying on a commercial activity.
 AS 2013 447
 1
 SR 935.91
+2
+The correction of 9 June 2015 relates only to the French and Italian texts (AS 2015 1691).
 
 1
 
@@ -82,7 +79,7 @@ b.
 alpine hiking from difficulty level "T4" in accordance with Annex 2 section
 2;
 
-c.2 ski touring and snowboard touring above the tree line;
+c.3 ski touring and snowboard touring above the tree line;
 d.
 
 snowshoe tours above the treeline from difficulty level "WT3" in accordance
@@ -101,7 +98,7 @@ g.
 
 climbing frozen waterfalls and steep ice climbing;
 
-h.3 multi-pitch rock climbing;
+h.4 multi-pitch rock climbing;
 i.
 
 canyoning;
@@ -109,7 +106,7 @@ canyoning;
 j.
 
 river-rafting on flowing water from difficulty level "White water III" in accordance with Annex 3 with a raft as defined in Article 2 letter a section 12
-of the Inland Navigation Ordinance of 8 November 19784;
+of the Inland Navigation Ordinance of 8 November 19785;
 
 k.
 
@@ -121,7 +118,7 @@ l.
 
 bungee jumping, with the exception of activities performed by exhibitors
 who are licensed in accordance with Article 25 of the Ordinance on Itinerant
-Trade of 4 September 20025.
+Trade of 4 September 20026.
 
 2 Off-piste skiing is considered to be downhill skiing using snow sports equipment
 
@@ -133,10 +130,10 @@ limited escape options for which swimming or climbing techniques are required.
 4 Bungee jumping is considered to be jumping from heights in a free fall while
 
 attached to an elastic cord, or a pendulum jump.
-2
 3
 4
 5
+6
 
 2
 
@@ -210,7 +207,13 @@ ant has completed additional training with the Swiss Mountain Guide Association 
 the IFMGA and conducts the activity under the direct or indirect supervision of and
 in joint responsibility with a mountain guide licensed in accordance with Article 4
 paragraph 3.
-Art. 6
+
+3
+
+935.911
+Art. 67
+
+Service Industry
 
 Climbing instructors
 
@@ -218,12 +221,6 @@ Climbing instructors
 
 of the activities defined in Article 3 paragraph 1 letter h on condition that the ascent
 or descent:
-3
-
-935.911
-
-Service Industry
-
 a.
 
 corresponds at a maximum to difficulty level "T3" in accordance with Annex 2 section 2;
@@ -241,7 +238,7 @@ does not require the use of technical aids such as ice axes or crampons.
 a.
 
 is a Climbing Instructor with Federal PET Diploma as defined in Article 43
-of the Vocational and Professional Training Act of 13 December 20026
+of the Vocational and Professional Training Act of 13 December 20028
 (VPETA) or has earned a foreign professional qualification recognised by
 SERI as equivalent;
 
@@ -270,6 +267,12 @@ Snow sports instructors
 
 scope of the activities defined in Article 3 paragraph 1 letters c–e on the following
 conditions:
+
+7
+8
+
+4
+
 a.
 
 the tour corresponds at a maximum to the following difficulty levels:
@@ -287,23 +290,20 @@ an appropriate overall assessment by the snow sports instructor establishes
 in each case for the affected area that there is at most a low risk of avalanche
 in accordance with current knowledge;
 
+The correction of 9 June 2015 relates only to the French and Italian texts (AS 2015 1691).
+SR 412.10
+
+High-Risk Activities Ordinance
+
 d.
+
+935.911
 
 apart from snow sports equipment, skins, ski crampons and snowshoes, no
 other technical aids such as ice axes, crampons or ropes have to be used.
 
 2 The following are considered to be equivalent to a Snow Sports Instructor with
 Federal PET Diploma:
-
-6
-
-4
-
-SR 412.10
-
-High-Risk Activities Ordinance
-
-935.911
 
 a.
 
@@ -349,7 +349,7 @@ ropes have to be used.
 a.
 
 is a Hiking Guide with Federal PET Diploma as defined in Article 43
-VPETA7 or has earned a foreign professional qualification recognised as
+VPETA9 or has earned a foreign professional qualification recognised as
 equivalent by the State Secretariat for Education, Research and Innovation;
 
 b.
@@ -370,11 +370,7 @@ Businesses under Article 6 of the Act
 1 Under Article 6 of the Act, businesses are licensed to conduct those activities
 
 defined in Article 3 paragraph 1 letters i–l for which the business is certified.
-2 The business is also authorised to conduct activities defined in Article 3 para-
-
-graph 1 letters a–h if it is certified for them.
-
-7
+9
 
 SR 412.10
 
@@ -384,13 +380,15 @@ SR 412.10
 
 Service Industry
 
+2 The business is also authorised to conduct activities defined in Article 3 paragraph 1 letters a–h if it is certified for them.
+
 Section 3: Certification
 Art. 10
 
 Requirements for the certification body
 
 Certification must be undertaken by a body accredited under the Accreditation and
-Designation Ordinance of 17 June 19968.
+Designation Ordinance of 17 June 199610.
 Art. 11
 
 Safety management systems
@@ -446,8 +444,7 @@ high-risk activities.
 2 For this purpose, it shall conclude a service agreement with the "Safety in adven-
 
 tures" Foundation.
-
-8
+10
 
 6
 
@@ -458,12 +455,12 @@ High-Risk Activities Ordinance
 935.911
 
 Section 4:
-Compulsory registration for persons from the EU and EFTA states9
+Compulsory registration for persons from the EU and EFTA states11
 Art. 13
 1 For persons resident in the European Union (EU) or European Free Trade Associa-
 
 tion (EFTA) states, there is a compulsory registration requirement in accordance
-with legislation governing the compulsory registration and verification of professional qualifications for service providers in regulated professions.10
+with legislation governing the compulsory registration and verification of professional qualifications for service providers in regulated professions.12
 2 There is no reporting obligation as defined in the aforementioned paragraph 1 for a
 
 person who fulfils the following conditions:
@@ -503,18 +500,13 @@ not met, the application is considered to be withdrawn.
 5 The authority makes a decision on the application within 10 days of the point in
 
 time at which the application is available in a complete and correct form.
-5bis Article 8 paragraph 2 and Article 9 paragraph 1 of the Ordinance also apply by
 
-analogy to aspirant mountain guides, rock climbing instructors and hiking guides.11
-9
-10
 11
+12
 
 Amended by No I of the Ordinance of 13 Aug. 2014, in force since 1 Oct. 2014
 (AS 2014 2767).
 Amended by No I of the Ordinance of 13 Aug. 2014, in force since 1 Oct. 2014
-(AS 2014 2767).
-Inserted by No I of the Ordinance of 13 Aug. 2014, in force since 1 Oct. 2014
 (AS 2014 2767).
 
 7
@@ -523,6 +515,9 @@ Inserted by No I of the Ordinance of 13 Aug. 2014, in force since 1 Oct. 2014
 
 Service Industry
 
+5bis Article 8 paragraph 2 and Article 9 paragraph 1 of the Ordinance also apply by
+
+analogy to aspirant mountain guides, rock climbing instructors and hiking guides.13
 6 In all other respects the procedure is governed by cantonal procedural law.
 
 Art. 15
@@ -595,16 +590,22 @@ internet website of licence holder if the holder has made this information
 available voluntarily.
 
 3 Data is entered in this list by the responsible cantonal authority.
-4 FOSPO and the responsible cantonal authority may edit the data.
-5 The data may only be used for the purpose foreseen in Article 12 of the Act.
+
+13
 
 8
 
+Inserted by No I of the Ordinance of 13 Aug. 2014, in force since 1 Oct. 2014
+(AS 2014 2767).
+
 High-Risk Activities Ordinance
 
-Art. 18
-
 935.911
+
+4 FOSPO and the responsible cantonal authority may edit the data.
+5 The data may only be used for the purpose foreseen in Article 12 of the Act.
+
+Art. 18
 
 Measures in the event of a failure to observe provisions
 
@@ -662,18 +663,9 @@ commenced is charged as a full half hour.
 the recognition of foreign qualifications shall be calculated separately and invoiced
 in addition to the basic fee schedule.
 4 In all other respects, the provisions of the General Fees Ordinance of 8 September
-2004 apply12.
+2004 apply14.
 
-Chapter 3: Insurance and Duty to Provide Information
-Art. 20
-
-Compulsory insurance
-
-1 The minimum cover provided by the licence holder's professional indemnity insur-
-
-ance as outlined in Article 13 of the Act must amount to CHF 5 million annually.
-
-12
+14
 
 SR 172.041.1
 
@@ -683,6 +675,14 @@ SR 172.041.1
 
 Service Industry
 
+Chapter 3: Insurance and Duty to Provide Information
+Art. 20
+
+Compulsory insurance
+
+1 The minimum cover provided by the licence holder's professional indemnity insur-
+
+ance as outlined in Article 13 of the Act must amount to CHF 5 million annually.
 2 The following security is considered to be equivalent to professional indemnity
 
 insurance:
@@ -721,12 +721,22 @@ Cantons may list tours and downhill ski runs on their territory in an inventory 
 describes the training necessary for offering the respective tour or downhill ski run.
 
 Chapter 5: Applicability of Criminal Provisions of the Act
-Art. 23
+Art. 2315
 Article 15 of the Act also applies to aspiring mountain guides, climbing instructors
 and hiking guides.
 
-Chapter 6: Final provisions
-Art. 24
+15
+
+10
+
+The correction of 9 June 2015 relates only to the French and Italian texts (AS 2015 1691).
+
+High-Risk Activities Ordinance
+
+935.911
+
+Chapter 6: Final Provisions
+Art. 2416
 
 Applicability of transitional provisions of the Act
 
@@ -741,12 +751,6 @@ Transitional provisions
 adventures" Foundation at the time the Act comes into force must submit a licence
 application to the responsible cantonal authority by 31 March 2014. They shall
 receive a licence on condition that certification be submitted within one year.
-10
-
-High-Risk Activities Ordinance
-
-935.911
-
 2 Until a certification body is accredited, the DDPS shall specify the bodies entitled
 
 to issue certification.
@@ -756,13 +760,17 @@ Commencement
 
 This Ordinance comes into force on 1 January 2014.
 
+16
+
+The correction of 9 June 2015 relates only to the French and Italian texts (AS 2015 1691).
+
 11
 
 935.911
 
 Service Industry
 
-Annex 113
+Annex 117
 (Art. 14 para. 2)
 
 Information and documents required in the licence procedure
@@ -838,13 +846,13 @@ d.
 Name of responsible person.
 
 2 The application must be accompanied by the following documents:
-
-13
+17
 
 12
 
 Revised by No I of the Ordinance of 13 Aug. 2014, in force since 1 Oct. 2014
-(AS 2014 2767).
+(AS 2014 2767). The correction of 9 June 2015 relates only to the French and Italian texts
+(AS 2015 1691).
 
 High-Risk Activities Ordinance
 
@@ -958,7 +966,7 @@ Generally not passable, possibly passable at specific water levels
 
 Service Industry
 
-Annex 414
+Annex 418
 (Art. 4 para. 2 let. a, 6 para. 3 and 7 para. 2 let. a)
 
 Licences issued under previous laws
@@ -977,7 +985,7 @@ Swiss Mountain Guide Association Climbing Instructor diploma acquired before
 
 3. Snow sports instructors
 
-14
+18
 
 16
 
