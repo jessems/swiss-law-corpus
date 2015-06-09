@@ -4,8 +4,8 @@ sr: "0.515.07"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439"
 title: "Convenzione del 10 aprile 1972 che vieta la messa a punto, la fabbricazione e lo stoccaggio delle armi batteriologiche (biologiche) o a tossine e che disciplina la loro distruzione"
 lang: "it"
-version: "2011-06-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20110614/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20110614-it-pdf-a.pdf"
+version: "2015-06-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1438_1439_1439/20150610/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1438_1439_1439-20150610-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 26 giugno 19732
 Istrumento di ratificazione depositato dalla Svizzera il 4 maggio 1976
 Entrata in vigore per la Svizzera il 4 maggio 1976
 
-(Stato 14 giugno 2011)
+(Stato 10 giugno 2015)
 
 Gli Stati partecipi della presente Convenzione,
 Decisi di operare per l’attuazione di progressi effettivi sulla via dei disarmo completo, compreso il divieto e la soppressione di tutti i tipi d’armi di distruzione di
@@ -42,11 +42,15 @@ Desiderosi di contribuire ad accrescere la fiducia fra i popoli e a sanare in ge
 clima internazionale,
 Desiderosi parimente di contribuire al conseguimento degli scopi e all’attuazione dei
 principi della Carta delle Nazioni Unite4,
+Convinti dell’importanza e dell’urgenza d’escludere dagli arsenali degli Stati, con
+provvedimenti efficaci, le armi di distruzione di massa pericolose come quelle
+implicanti l’impiego di agenti chimici o batteriologici (biologici),
+Riconoscendo che un’intesa sul divieto delle armi batteriologiche (biologiche) o a
+tossine rappresenta una prima tappa possibile verso l’attuazione di un accordo su
 
 RU 1976 1439; FF 1973 I 285
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1976 1429
 3
@@ -58,13 +62,8 @@ RS 0.120
 
 0.515.07
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Convinti dell’importanza e dell’urgenza d’escludere dagli arsenali degli Stati, con
-provvedimenti efficaci, le armi di distruzione di massa pericolose come quelle
-implicanti l’impiego di agenti chimici o batteriologici (biologici),
-Riconoscendo che un’intesa sul divieto delle armi batteriologiche (biologiche) o a
-tossine rappresenta una prima tappa possibile verso l’attuazione di un accordo su
 efficaci provvedimenti intesi a vietare parimente la messa in punto, la fabbricazione
 e lo stoccaggio di armi chimiche, e essendo decisi a proseguire negoziati a tal fine,
 Decisi, nell’interesse di tutta l’umanità ad escludere totalmente la possibilità di veder
@@ -98,18 +97,18 @@ Ciascuno Stato partecipe della presente Convenzione s’impegna a non trasferire
 direttamente né indirettamente, uno qualsiasi degli agenti, tossine, armi, equipaggiamenti o vettori di cui all’articolo I della Convenzione e a non aiutare, incoraggiare o incitare in qualsiasi modo uno Stato, un gruppo di Stati o un’organizzazione
 internazionale a fabbricare o a acquistare altrimenti uno qualsiasi di detti agenti,
 tossine, armi, equipaggiamenti o vettori.
-
-2
-
-Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
-
-0.515.07
-
 Art. IV
 Ciascuno Stato partecipe della presente Convenzione s’impegna a prendere, secondo
 le procedure previste nella sua costituzione, i provvedimenti necessari per vietare e
 impedire la messa in punto, la fabbricazione, lo stoccaggio, l’acquisto o la conservazione degli agenti, delle tossine, delle armi, degli equipaggiamenti e dei vettori di cui
 all’articolo I della Convenzione, sul territorio di un tale Stato, sotto la sua giurisdizione o sotto il suo controllo in qualsiasi luogo.
+2
+
+Divieto della messa a punto, della fabbricazione e dello stoccaggio
+delle armi batteriologiche (biologiche) o a tossine e loro distruzione. Conv.
+
+0.515.07
+
 Art. V
 Gli Stati partecipi della presente Convenzione s’impegnano a consultarsi e a cooperare reciprocamente per risolvere tutti i problemi che potrebbero sorgere quanto agli
 scopi della Convenzione o quanto all’applicazione delle sue disposizioni. La consultazione e la cooperazione previste dal presente articolo potranno parimente essere
@@ -129,21 +128,6 @@ Ciascuno Stato partecipe della presente Convenzione s’impegna a fornire un’a
 faccia domanda se il Consiglio di sicurezza decide che quest’ultima è stata esposta a
 pericolo per effetto di una violazione della Convenzione, ovvero a facilitare
 l’assistenza fornita a questa Parte.
-
-5
-6
-7
-
-RS 0.120
-RS 0.120
-RS 0.120
-
-3
-
-0.515.07
-
-Prevenzione della guerra
-
 Art. VIII
 Nessuna disposizione della presente Convenzione sarà interpretata come restringente
 o sminuente un impegno qualsiasi assunto da uno Stato in virtù del Protocollo concernente la proibizione di usare in guerra gas asfissianti, tossici o simili e mezzi
@@ -153,6 +137,22 @@ Ciascuno Stato partecipe della presente Convenzione afferma di riconoscere lo
 scopo di un divieto efficace delle armi chimiche e, a tal fine, s’impegna a proseguire,
 in spirito di buona volontà, negoziati per giungere prossimamente a un accordo su
 efficaci provvedimenti intesi a vietarne la messa in punto, la fabbricazione e lo
+5
+6
+7
+8
+
+RS 0.120
+RS 0.120
+RS 0.120
+RS 0.515.105
+
+3
+
+0.515.07
+
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
+
 stoccaggio nonché a disciplinarne la distruzione, e su appropriati provvedimenti
 concernenti l’equipaggiamento e i vettori specialmente destinati alla fabbricazione o
 all’impiego d’agenti chimici a scopi d’armamento.
@@ -173,17 +173,6 @@ Art. XI
 Ciascuna Parte può proporre emendamenti alla presente Convenzione. Questi emendamenti entreranno in vigore, per ciascuno Stato che li avrà accettati, alla loro
 accettazione da parte della maggioranza degli Stati partecipi della presente Convenzione e, successivamente, per ciascuna delle altre Parti, al momento in cui queste li
 avranno accettati.
-
-8
-
-4
-
-RS 0.515.105
-
-Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
-
-0.515.07
-
 Art. XII
 Cinque anni dopo l’entrata in vigore della presente Convenzione, o prima di questa
 data se una maggioranza delle Parti lo richieda facendone proposta ai governi depositari, si terrà a Ginevra (Svizzera) una conferenza degli Stati partecipi della
@@ -193,6 +182,14 @@ tenuto conto di tutte le nuove realizzazioni scientifiche e tecniche in rapporto
 Convenzione.
 Art. XIII
 1. La presente Convenzione è conclusa per una durata illimitata.
+
+4
+
+Divieto della messa a punto, della fabbricazione e dello stoccaggio
+delle armi batteriologiche (biologiche) o a tossine e loro distruzione. Conv.
+
+0.515.07
+
 2. Ciascuno Stato partecipe della presente Convenzione ha, nell’esercizio della sua
 sovranità nazionale, il diritto di recedere dalla Convenzione qualora ritenga che
 avvenimenti straordinari connessi col contenuto della medesima abbiano esposto a
@@ -219,6 +216,11 @@ della data di ciascuna firma, della data del deposito di ciascuno strumento di r
 anche di qualsiasi altra comunicazione ricevuta.
 6. La presente Convenzione è registrata dai governi depositari conformemente
 all’art. 102 della Carta delle Nazioni Unite9.
+Art. XV
+La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo fanno
+ugualmente fede, è depositata negli archivi dei governi depositari. Copie debitamente certificate della Convenzione saranno inviate dai governi depositari ai governi
+degli Stati firmatari o aderenti.
+
 9
 
 RS 0.120
@@ -227,12 +229,8 @@ RS 0.120
 
 0.515.07
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Art. XV
-La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo fanno
-ugualmente fede, è depositata negli archivi dei governi depositari. Copie debitamente certificate della Convenzione saranno inviate dai governi depositari ai governi
-degli Stati firmatari o aderenti.
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente
 Convenzione.
 Fatto in tre esemplari, a Londra, Mosca e Washington, il dieci aprile millenovecentosettantadue.
@@ -240,11 +238,12 @@ Fatto in tre esemplari, a Londra, Mosca e Washington, il dieci aprile millenovec
 
 6
 
+Divieto della messa a punto, della fabbricazione e dello stoccaggio
+delle armi batteriologiche (biologiche) o a tossine e loro distruzione. Conv.
+
 0.515.07
 
-Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
-
-Campo d’applicazione il 14 giugno 201110
+Campo d’applicazione il 10 giugno 201510
 Stati partecipanti
 
 Ratifica
@@ -278,7 +277,9 @@ Brasile
 Brunei
 Bulgaria
 Burkina Faso
+Burundi
 Cambogia
+Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
@@ -314,7 +315,9 @@ Colombia
 31 gennaio
 2 agosto
 17 aprile
+18 ottobre
 9 marzo
+18 gennaio
 18 settembre
 20 ottobre
 24 marzo
@@ -354,7 +357,9 @@ Entrata in vigore
 1991 A
 1972
 1991 A
+2011
 1983
+2013 A
 1972
 1977 A
 1993 S
@@ -390,7 +395,9 @@ Entrata in vigore
 31 gennaio
 26 marzo
 17 aprile
+18 ottobre
 9 marzo
+18 gennaio
 26 marzo
 20 ottobre
 1° gennaio
@@ -426,7 +433,9 @@ Entrata in vigore
 1991
 1975
 1991
+2011
 1983
+2013
 1975
 1977
 1993
@@ -436,16 +445,16 @@ Entrata in vigore
 1973
 1983
 
-RU 1976 1444, 1979 956, 1981 80, 1982 1316, 1983 1196, 1985 747, 1987 872, 1991
-1031, 2004 1381, 2007 4771, 2008 3755 e 2011 3549.
+RU 1976 1439, 1979 956, 1981 80, 1982 1316, 1983 1196, 1985 747, 1987 872, 1991
+1031, 2004 1381, 2007 4771, 2008 3755, 2011 3549 e 2015 2129.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 7
 
 0.515.07
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
 Stati partecipanti
 
@@ -486,6 +495,7 @@ Grenada
 Guatemala
 Guinea equatoriale
 Guinea-Bissau
+Guyana
 Honduras
 India
 Indonesia
@@ -496,6 +506,7 @@ Italia
 Kazakstan
 Kenya
 Kuwait
+Laos
 
 23 ottobre
 16 settembre
@@ -529,6 +540,7 @@ Kuwait
 19 settembre
 16 gennaio
 20 agosto
+26 marzo
 14 marzo
 15 luglio
 19 febbraio
@@ -539,6 +551,7 @@ Kuwait
 15 giugno
 7 gennaio
 18 luglio
+20 marzo
 
 8
 
@@ -576,6 +589,7 @@ Entrata in vigore
 1973
 1989 A
 1976 A
+2013
 1979
 1974
 1992
@@ -586,6 +600,7 @@ Entrata in vigore
 2007 A
 1976 A
 1972
+1973
 
 23 ottobre
 16 settembre
@@ -619,6 +634,7 @@ Entrata in vigore
 26 marzo
 16 gennaio
 20 agosto
+26 marzo
 14 marzo
 26 marzo
 19 febbraio
@@ -628,6 +644,7 @@ Entrata in vigore
 30 maggio
 15 giugno
 7 gennaio
+26 marzo
 26 marzo
 
 1978
@@ -662,6 +679,7 @@ Entrata in vigore
 1975
 1989
 1976
+2013
 1979
 1975
 1992
@@ -672,10 +690,12 @@ Entrata in vigore
 2007
 1976
 1975
+1975
+
+Divieto della messa a punto, della fabbricazione e dello stoccaggio
+delle armi batteriologiche (biologiche) o a tossine e loro distruzione. Conv.
 
 0.515.07
-
-Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
 
 Stati partecipanti
 
@@ -684,7 +704,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Laos
+Entrata in vigore
+
 Lesotho
 Lettonia
 Libano
@@ -694,11 +715,14 @@ Lituania
 Lussemburgo
 Macedonia
 Madagascar
+Malawi
 Malaysia
 Maldive
 Mali
 Malta
 Marocco
+Marshall, Isole
+Mauritania
 Maurizio
 Messico
 Moldova
@@ -706,6 +730,8 @@ Monaco
 Mongolia
 Montenegro
 Mozambico
+Myanmar
+Nauru
 Nicaragua
 Niger
 Nigeria
@@ -715,18 +741,15 @@ Oman
 Paesi Bassi
 Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan
 Palau
 Panama
 Papua Nuova Guinea
 Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
 
-20 marzo
 6 settembre
 6 febbraio
 26 marzo
@@ -736,11 +759,14 @@ Qatar
 23 marzo
 26 dicembre
 7 marzo
+2 aprile
 6 settembre
 1° luglio
 25 novembre
 7 aprile
 21 marzo
+15 novembre
+28 gennaio
 7 agosto
 8 aprile
 28 gennaio
@@ -748,6 +774,8 @@ Qatar
 5 settembre
 9 gennaio
 29 marzo
+1° dicembre
+5 marzo
 7 agosto
 23 giugno
 3 luglio
@@ -757,20 +785,7 @@ Qatar
 22 giugno
 1° gennaio
 22 giugno
-22 giugno
-25 settembre
-20 febbraio
-20 marzo
-27 ottobre
-9 giugno
-5 giugno
-25 gennaio
-15 maggio
-17 aprile
 
-Entrata in vigore
-
-1973
 1977
 1997 A
 1975
@@ -780,18 +795,23 @@ Entrata in vigore
 1976
 1996 S
 2008
+2013
 1991
 1993 A
 2002
 1975
 2002
+2012 A
+2015 A
 1972
 1974
 2005 A
-1999 S
+1999 A
 1972
 2007 S
 2011 A
+2014
+2013 A
 1975
 1972
 1973
@@ -801,18 +821,7 @@ Entrata in vigore
 1981
 1986
 1981
-1981
-1974
-2003 A
-1974
-1980 A
-1976 A
-1985
-1973
-1975
-1975
 
-26 marzo
 6 settembre
 6 febbraio
 26 marzo
@@ -822,11 +831,14 @@ Entrata in vigore
 23 marzo
 17 settembre
 7 marzo
+2 aprile
 6 settembre
 1° luglio
 25 novembre
 7 aprile
 21 marzo
+15 novembre
+28 gennaio
 26 marzo
 26 marzo
 28 gennaio
@@ -834,6 +846,8 @@ Entrata in vigore
 26 marzo
 3 giugno
 29 marzo
+1° dicembre
+5 marzo
 7 agosto
 26 marzo
 26 marzo
@@ -843,18 +857,7 @@ Entrata in vigore
 22 giugno
 22 giugno
 22 giugno
-22 giugno
-26 marzo
-20 febbraio
-26 marzo
-27 ottobre
-9 giugno
-5 giugno
-26 marzo
-15 maggio
-17 aprile
 
-1975
 1977
 1997
 1975
@@ -864,11 +867,14 @@ Entrata in vigore
 1976
 1991
 2008
+2013
 1991
 1993
 2002
 1975
 2002
+2012
+2015
 1975
 1975
 2005
@@ -876,6 +882,8 @@ Entrata in vigore
 1975
 2006
 2011
+2014
+2013
 1975
 1975
 1975
@@ -885,127 +893,164 @@ Entrata in vigore
 1981
 1981
 1981
+
+22 giugno
+22 giugno
+25 settembre
+20 febbraio
+20 marzo
+27 ottobre
+9 giugno
+
+1981
+1981
+1974
+2003 A
+1974
+1980 A
+1976 A
+
+22 giugno
+22 giugno
+26 marzo
+20 febbraio
+26 marzo
+27 ottobre
+9 giugno
+
+1981
 1981
 1975
 2003
 1975
 1980
 1976
-1985
-1975
-1975
-1975
-
 9
 
 0.515.07
 
-Stati partecipanti
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
 
-Prevenzione della guerra
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Perù
+Polonia
+Portogallo
+Qatar
 Regno Unito
-26 marzo
 Nuove Ebridi (Condominio
 franco-britannico)
-26 marzo
-Territori sotto la sovranità territoriale del Regno Unito
-26 marzo
+Territori sotto la sovranità
+territoriale del Regno Unito
 Romania
-25 luglio
 Ruanda
-20 maggio
 Russia
-26 marzo
 Saint Kitts e Nevis
-2 aprile
 Saint Lucia
-26 novembre
 Saint Vincent e Grenadine
-13 maggio
 Salomone, Isole
-17 giugno
 San Marino
-11 marzo
 Santa Sede
-7 gennaio
 São Tomé e Príncipe
-24 agosto
 Seicelle
-11 ottobre
 Senegal
-26 marzo
 Serbia
-25 ottobre
 Sierra Leone
-29 giugno
 Singapore
-2 dicembre
 Slovacchia
-17 maggio
 Slovenia
-7 aprile
 Spagna
-20 giugno
 Sri Lanka
-18 novembre
 Stati Uniti
-26 marzo
 Sudafrica
-3 novembre
 Sudan
-17 ottobre
 Suriname
-6 gennaio
 Svezia
-5 febbraio
 Svizzera*
-4 maggio
 Swaziland
-18 giugno
 Tagikistan
-27 giugno
 Taiwan (Taipei cinese)
-9 febbraio
 Thailandia
-28 maggio
 Timor-Leste
-5 maggio
 Togo
-10 novembre
 Tonga
-28 settembre
 Trinidad e Tobago
-19 luglio
 Tunisia
-18 maggio
 Turchia
-25 ottobre
-Turkmenistan
-11 gennaio
-Ucraina
+
+5 giugno
+25 gennaio
+15 maggio
+17 aprile
 26 marzo
 
-10
+1985
+1973
+1975
+1975
+1975
 
-Entrata in vigore
+5 giugno
+26 marzo
+15 maggio
+17 aprile
+26 marzo
 
+1985
+1975
+1975
+1975
 1975
 
 26 marzo
-
-1975
 
 1975 A
 
 26 marzo
 
 1975
+
+26 marzo
+25 luglio
+20 maggio
+26 marzo
+2 aprile
+26 novembre
+13 maggio
+17 giugno
+11 marzo
+7 gennaio
+24 agosto
+11 ottobre
+26 marzo
+25 ottobre
+29 giugno
+2 dicembre
+17 maggio
+7 aprile
+20 giugno
+18 novembre
+26 marzo
+3 novembre
+17 ottobre
+6 gennaio
+5 febbraio
+4 maggio
+18 giugno
+27 giugno
+9 febbraio
+28 maggio
+5 maggio
+10 novembre
+28 settembre
+19 luglio
+18 maggio
+25 ottobre
 
 1975 A
 1979
@@ -1043,8 +1088,6 @@ Entrata in vigore
 2007 A
 1973
 1974
-1996 A
-1975
 
 26 marzo
 26 luglio
@@ -1081,8 +1124,6 @@ Entrata in vigore
 28 settembre
 19 luglio
 26 marzo
-26 marzo
-11 gennaio
 26 marzo
 
 1975
@@ -1121,12 +1162,13 @@ Entrata in vigore
 2007
 1975
 1975
-1996
-1975
 
-0.515.07
+10
 
-Messa a punto, fabbricazione e stoccaggio delle armi batteriologiche
+Entrata in vigore
+
+Divieto della messa a punto, della fabbricazione e dello stoccaggio
+delle armi batteriologiche (biologiche) o a tossine e loro distruzione. Conv.
 
 Stati partecipanti
 
@@ -1135,6 +1177,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turkmenistan
+Ucraina
 Uganda
 Ungheria
 Uruguay
@@ -1145,6 +1189,8 @@ Yemen
 Zambia
 Zimbabwe
 
+11 gennaio
+26 marzo
 12 maggio
 27 dicembre
 6 aprile
@@ -1157,8 +1203,12 @@ Zimbabwe
 
 *
 
+0.515.07
+
 Entrata in vigore
 
+1996 A
+1975
 1992 A
 1972
 1981 A
@@ -1169,6 +1219,8 @@ Entrata in vigore
 2008 A
 1990 A
 
+11 gennaio
+26 marzo
 12 maggio
 26 marzo
 6 aprile
@@ -1179,6 +1231,8 @@ Entrata in vigore
 15 gennaio
 5 novembre
 
+1996
+1975
 1992
 1975
 1981
@@ -1217,4 +1271,4 @@ detta disposizione nella convenzione (o in un altro accordo).
 
 12
 
-Prevenzione della guerra
+Prevenzione della guerra. Diritto e consuetudini della guerra. Neutralità
