@@ -4,8 +4,8 @@ sr: "0.451.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/153"
 title: "Convention des Nations Unies du 17 juin 1994 sur la lutte contre la désertification dans les pays gravement touchés par la sécheresse et/ou la désertification, en particulier en Afrique (avec annexes)"
 lang: "fr"
-version: "2011-01-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20110126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20110126-fr-pdf-a.pdf"
+version: "2015-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/153/20150611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-153-20150611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19951
 Instrument de ratification déposé par la Suisse le 19 janvier 1996
 Entrée en vigueur pour la Suisse le 26 décembre 1996
 
-(Etat le 26
+(Etat le 11
 
-janvier 2011)
+juin 2015)
 
 Les Parties à la présente Convention,
 affirmant que les êtres humains dans les zones touchées ou menacées sont au centre
@@ -99,7 +99,7 @@ en particulier en Afrique, des moyens efficaces, notamment des ressources financ
 
 RS 0.120
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -221,7 +221,7 @@ compétence à l’égard des questions régies par la présente Convention et q
 a été dûment habilitée, selon ses procédures internes, à signer, ratifier,
 accepter ou approuver la Convention ou à y adhérer;
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 k)
 
@@ -352,7 +352,7 @@ b)
 
 à établir des stratégies et des priorités, dans le cadre des plans ou des politiques de développement durable, pour lutter contre la désertification et atténuer les effets de la sécheresse;
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -470,7 +470,7 @@ d’action.
 
 8
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 Art. 10
 
@@ -518,8 +518,8 @@ f)
 prévoir la participation effective aux niveaux local, national et régional
 d’organisations non gouvernementales et des populations locales, et en particulier des utilisateurs des ressources, notamment des cultivateurs et des
 pasteurs et des organisations qui les représentent, en faisant une place aussi
-large aux femmes qu’aux hommes, à la planification des politiques, à la prise des décisions ainsi qu’à la mise en œuvre et à l’examen des programmes
-d’action nationaux; et
+large aux femmes qu’aux hommes, à la planification des politiques, à la
+prise des décisions ainsi qu’à la mise en œuvre et à l’examen des programmes d’action nationaux; et
 
 g)
 
@@ -590,7 +590,7 @@ scientifique, à la collecte et à la diffusion d’informations et aux ressourc
 
 10
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 Art. 13
 
@@ -716,7 +716,7 @@ g)
 sous réserve des dispositions de leur législation et/ou de leurs politiques
 nationales, échangent des informations sur les connaissances traditionnelles
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -830,7 +830,7 @@ favoriser la mise au point, le transfert, l’acquisition et l’adaptation de t
 dispositions pour assurer une protection adéquate et effective des droits de
 propriété intellectuelle.
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -966,7 +966,7 @@ c)
 
 encouragent la création d’association qui contribuent à sensibiliser le public;
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -1079,7 +1079,7 @@ financières aux pays en développement touchés Parties.
 
 18
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -1125,9 +1125,9 @@ e)
 renforcer les fonds et mécanismes financiers existants aux niveaux sousrégional et régional, en particulier en Afrique, pour appuyer plus efficacement la mise en œuvre de la Convention.
 
 2. La Conférence des Parties encourage aussi l’apport, par l’intermédiaire des divers
-mécanismes du système des Nations Unies et des institutions financières multilatérales, d’un appui aux niveaux national, sous-régional et régional pour les activités qui
-permettent aux pays en développement Parties de s’acquitter des obligations qui leur
-incombent en vertu de la Convention.
+mécanismes du système des Nations Unies et des institutions financières multilatérales, d’un appui aux niveaux national, sous-régional et régional pour les activités
+qui permettent aux pays en développement Parties de s’acquitter des obligations qui
+leur incombent en vertu de la Convention.
 3. Les pays en développement touchés Parties utilisent et, si nécessaire, établissent
 et/ou renforcent des mécanismes nationaux de coordination intégrés dans les programmes nationaux de développement et à même d’assurer l’emploi rationnel de
 toutes les ressources financières disponibles. Ils ont aussi recours à des processus
@@ -1171,8 +1171,7 @@ coordination entre elles; et
 
 d)
 
-fasse rapport à la Conférence des Parties sur ses activités à partir de la
-deuxième session ordinaire de celle-ci.
+fasse rapport à la Conférence des Parties sur ses activités à partir de la deuxième session ordinaire de celle-ci.
 
 6. La Conférence des Parties prend, à sa première session, avec l’organisation
 qu’elle a identifiée pour y installer le Mécanisme mondial, des dispositions appropriées pour les opérations administratives de ce dernier, en faisant appel, dans la mesure du possible, aux ressources budgétaires et humaines existantes.
@@ -1182,7 +1181,7 @@ la base de cet examen, elle envisage et prend les mesures appropriées.
 
 20
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -1307,7 +1306,7 @@ d)
 coordonner ses activités avec celles des secrétariats des autres organismes et
 conventions internationaux pertinents;
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -1411,7 +1410,7 @@ financier pour compiler et communiquer les informations visées au présent arti
 
 24
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -1505,14 +1504,14 @@ proposés et adoptés selon la procédure prévue à l’art. 30 pour les amende
 Convention, étant entendu toutefois que toute nouvelle annexe concernant la mise en
 œuvre au niveau régional ou tout amendement à une annexe concernant la mise en
 œuvre au niveau régional doit, pour être adopté, recueillir la majorité des deux tiers
+des voix des Parties de la région concernée présentes et votantes comme le prévoit
 
 26
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
-des voix des Parties de la région concernée présentes et votantes comme le prévoit
 cet article. L’adoption ou l’amendement d’une annexe est notifié à toutes les Parties
 par le dépositaire.
 2. Toute annexe, autre qu’une nouvelle annexe concernant la mise en œuvre au
@@ -1554,6 +1553,7 @@ d’une voix.
 2. Dans les domaines relevant de leur compétence, les organisations d’intégration
 économique régionale disposent, pour exercer leur droit de vote, d’un nombre de
 voix égal au nombre de leurs Etats membres qui sont Parties à la Convention. Ces
+
 27
 
 0.451.1
@@ -1599,7 +1599,7 @@ instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
 
 28
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 Art. 35
 
@@ -1666,13 +1666,13 @@ Fait à Paris, le 17 juin mil neuf cent quatre-vingt-quatorze.
 
 30
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 Annexe I
 
-Annexe concernant la mise en œuvre au niveau régional
-pour l’Afrique
+Annexe concernant la mise en œuvre au niveau régional pour
+l’Afrique
 Art. 1
 
 Portée
@@ -1732,13 +1732,13 @@ des difficultés socio-économiques exacerbées par la détérioration et la flu
 f)
 
 des populations qui, pour assurer leur subsistance, sont lourdement tributaires des ressources naturelles, ce qui, aggravé par les effets des tendances et
-des facteurs démographiques, la faiblesse de la base technologique et les
 31
 
 0.451.1
 
 Protection de la nature et du paysage
 
+des facteurs démographiques, la faiblesse de la base technologique et les
 pratiques de production non durables, contribue à une inquiétante dégradation des ressources;
 g)
 
@@ -1804,7 +1804,7 @@ supplémentaires et de développer, en priorité, les moyens et mécanismes
 disponibles au niveau national pour mobiliser des ressources financières
 internes.
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 Art. 5
 
@@ -1914,7 +1914,7 @@ assurant l’accès aux moyens de production, et
 des pratiques commerciales favorisant la croissance;
 iii) définir et appliquer des politiques en matière de population et de migration propres à réduire la pression démographique sur les terres;
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -2013,7 +2013,7 @@ facilite, conçoit et met au point des projets d’activités basés sur des app
 de déterminer et de classer par ordre de priorité les besoins en matière
 d’assistance financière et de coopération technique;
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -2160,7 +2160,7 @@ c)
 recherche, avec la communauté internationale, de solutions aux problèmes
 économiques et sociaux mondiaux qui ont des incidences sur les zones touchées, compte tenu du par. 2 b) de l’art. 4 de la Convention;
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -2277,7 +2277,7 @@ Coordination et accords de partenariat
 
 40
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -2373,13 +2373,13 @@ au niveau régional, de mécanismes définis conformément aux dispositions
 pertinentes du Traité instituant la Communauté économique africaine et d’un
 comité consultatif scientifique et technique africain.
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 Annexe II
 
-Annexe concernant la mise en œuvre au niveau régional
-pour l’Asie
+Annexe concernant la mise en œuvre au niveau régional pour
+l’Asie
 Art. 1
 
 Objet
@@ -2436,7 +2436,6 @@ politiques nationales de développement durable élaborées par les pays touché
 Parties de la région.
 2. Les pays touchés Parties élaborent, selon qu’il convient, des programmes
 d’action nationaux en vertu des art. 9 à 11 de la Convention, en accordant une attention spéciale au par. 2f) de l’art. 10. S’il y a lieu, des organismes de coopération
-
 43
 
 0.451.1
@@ -2507,7 +2506,7 @@ reposant sur des mécanismes participatifs et sur l’intégration de stratégie
 diversité des zones touchées de la région dont il est question au par. a) de l’art. 2.
 44
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 Art. 5
 
@@ -2643,7 +2642,7 @@ c)
 
 promotion de la coopération scientifique, technique, technologique et financière conformément aux art. 5 à 7;
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 d)
 
@@ -2657,10 +2656,11 @@ suivi et évaluation de la mise en œuvre des programmes d’action.
 
 2. Les pays touchés Parties, agissant par l’intermédiaire des organes appropriés
 désignés en vertu du par. 1a) de l’art. 4, et les autres Parties de la région peuvent
-aussi, selon qu’il convient, tenir des consultations et assurer une coordination
-concernant les programmes d’action nationaux, sous-régionaux et communs. Ils
-peuvent associer à ce processus, selon qu’il convient, d’autres Parties et des organisations intergouvernementales et non gouvernementales compétentes. Cette coordination vise, entre autres, à parvenir à la conclusion d’un accord sur les possibilités
-de coopération internationale conformément aux art. 20 et 21 de la Convention, à
+aussi, selon qu’il convient, tenir des consultations et assurer une coordination concernant les programmes d’action nationaux, sous-régionaux et communs. Ils peuvent
+associer à ce processus, selon qu’il convient, d’autres Parties et des organisations
+intergouvernementales et non gouvernementales compétentes. Cette coordination
+vise, entre autres, à parvenir à la conclusion d’un accord sur les possibilités de
+coopération internationale conformément aux art. 20 et 21 de la Convention, à
 renforcer la coopération technique et à affecter les ressources de manière qu’elles
 soient utilisées efficacement.
 3. Les pays touchés Parties de la région organisent périodiquement des réunions de
@@ -2735,7 +2735,7 @@ Programmes d’action
 nationale de développement, les pays touchés Parties de la région élaborent et exécutent, selon qu’il convient, des programmes d’action nationaux destinés à lutter
 contre la désertification et à atténuer les effets de la sécheresse qui font partie inté48
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -2888,7 +2888,7 @@ ii) la coordination des activités aux niveaux sous-régional et régional,
 iii) la promotion de la coopération technique, scientifique, technologique et
 financière,
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 0.451.1
 
@@ -2918,8 +2918,8 @@ Protection de la nature et du paysage
 
 Annexe IV
 
-Annexe concernant la mise en œuvre au niveau régional
-pour la Méditerranée septentrionale
+Annexe concernant la mise en œuvre au niveau régional pour la
+Méditerranée septentrionale
 Art. 1
 
 Objet
@@ -2981,7 +2981,7 @@ niveau local, en application du par. 2f) de l’art. 10 de la Convention.
 
 52
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 Art. 4
 
@@ -3097,8 +3097,8 @@ d’action nationaux.
 
 Art. 8
 
-Coordination des programmes d’action sous-régionaux,
-régionaux et conjoints
+Coordination des programmes d’action sous-régionaux, régionaux et
+conjoints
 
 Les pays touchés Parties élaborant un programme d’action sous-régional, régional
 ou conjoint peuvent créer un comité de coordination composé de représentants de
@@ -3125,9 +3125,9 @@ de l’Afrique du Nord.
 
 0.451.1
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
-Champ d'application le 26 janvier 2011, complément5
+Champ d’application le 11 juin 2015, complément5
 Etats parties
 
 Ratification
@@ -3168,12 +3168,12 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
 Cap-Vert
 Chili
 Chine
 Chypre
 Colombie
+Comores
 
 1er novembre 1995 A
 30 septembre 1997
@@ -3236,7 +3236,6 @@ Colombie
 1997
 29 mai
 1997
-1er décembre 1995
 8 mai
 1995
 11 novembre 1997
@@ -3246,6 +3245,8 @@ Colombie
 2000 A
 8 juin
 1999
+3 mars
+1998
 
 26 décembre
 29 décembre
@@ -3281,11 +3282,11 @@ Colombie
 16 novembre
 27 août
 26 décembre
-26 décembre
 9 mars
 19 mai
 27 juin
 6 septembre
+1er juin
 
 5
 
@@ -3323,15 +3324,15 @@ Colombie
 1997
 1997
 1996
-1996
 1998
 1997
 2000
 1999
+1998
 
-RO 2003 843, 2008 623 et 2011 695.
+RO 2003 843, 2008 623, 2011 695, 2015 2127.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 55
 
@@ -3344,7 +3345,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
@@ -3362,6 +3362,7 @@ Emirats arabes unis
 Equateur
 Erythrée
 Espagne
+Estonie*
 Etats-Unis*
 Ethiopie
 Fidji
@@ -3390,7 +3391,6 @@ Iran
 Irlande
 Islande
 
-3 mars
 12 juillet
 12 septembre
 29 décembre
@@ -3408,6 +3408,7 @@ Islande
 6 septembre
 14 août
 30 janvier
+8 février
 17 novembre
 27 juin
 26 août
@@ -3440,7 +3441,6 @@ Islande
 
 Entrée en vigueur
 
-1998
 1999
 1997
 2003 A
@@ -3458,6 +3458,7 @@ Entrée en vigueur
 1995
 1996
 1996
+2012 A
 2000
 1997
 1998 A
@@ -3486,8 +3487,6 @@ Entrée en vigueur
 1997
 1997 A
 
-1er juin
-1998
 10 octobre
 1999
 11 décembre 1997
@@ -3513,6 +3512,8 @@ Entrée en vigueur
 26 décembre 1996
 26 décembre 1996
 26 décembre 1996
+8 mai
+2012
 15 février
 2001
 25 septembre 1997
@@ -3554,7 +3555,7 @@ Entrée en vigueur
 
 0.451.1
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 Etats parties
 
@@ -3844,10 +3845,10 @@ Slovaquie
 Slovénie
 Somalie
 Soudan
+Soudan du Sud
 Sri Lanka
 Suède
 Suisse
-Suriname
 
 7 septembre
 23 juillet
@@ -3890,10 +3891,10 @@ Suriname
 28 juin
 24 juillet
 24 novembre
+17 février
 9 décembre
 12 décembre
 19 janvier
-1er juin
 
 58
 
@@ -3940,10 +3941,10 @@ Entrée en vigueur
 2001 A
 2002 A
 1995
+2014 A
 1998 A
 1995
 1996
-2000 A
 
 26 décembre
 23 septembre
@@ -3985,10 +3986,10 @@ Entrée en vigueur
 26 septembre
 22 octobre
 26 décembre
+18 mai
 9 mars
 26 décembre
 26 décembre
-30 août
 
 1996
 1997
@@ -4030,20 +4031,21 @@ Entrée en vigueur
 2001
 2002
 1996
+2014
 1999
 1996
 1996
-2000
 
 0.451.1
 
-Lutte contre la désertification - Conv. des Nations Unies
+Lutte contre la désertification. Conv. des Nations Unies
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Suriname
 Swaziland
 Syrie
 Tadjikistan
@@ -4068,6 +4070,7 @@ Yémen
 Zambie
 Zimbabwe
 
+1er juin
 7 octobre
 10 juin
 16 juillet
@@ -4092,12 +4095,9 @@ Zimbabwe
 19 septembre
 23 septembre
 
-*
-a
-b
-
 Entrée en vigueur
 
+2000 A
 1996
 1997
 1997 A
@@ -4122,6 +4122,7 @@ Entrée en vigueur
 1996
 1997
 
+30 août
 5 janvier
 8 septembre
 14 octobre
@@ -4146,6 +4147,7 @@ Entrée en vigueur
 26 décembre
 22 décembre
 
+2000
 1997
 1997
 1997
@@ -4170,168 +4172,17 @@ Entrée en vigueur
 1996
 1997
 
-Réserves et déclarations, voir ci-après.
-La convention ne s'applique pas à Tokélaou.
-La convention s'applique au Royaume en Europe.
-
-Réserves et déclarations
-Algérie
-L’Algérie ne se considère pas comme liée par les dispositions de l’art. 28, par. 2, de
-Convention qui prévoient le renvoi obligatoire de tout différend à la Cour Internationale de Justice.
-L’Algérie déclare que pour qu’un différend soit soumis à la Cour Internationale de
-Justice, l’accord de toutes les parties en cause sera dans chaque cas nécessaire.
-Autriche
-L’Autriche déclare conformément à l’art. 28 qu’elle accepte les deux modes de
-règlement des différends mentionnés dans le par. 2 comme obligatoire en regard de
-toute partie considérant comme obligatoire l’un ou l’autre des modes de règlement
-ci-mentionnés, ou les deux.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/
+ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La convention ne s'applique pas à Tokélaou.
+b La convention s'applique au Royaume en Europe.
 
 59
 
 0.451.1
 
-Protection de la nature et du paysage
-
-Liste des actes législatifs et des actions communautaires contribuant à
-la lutte contre la désertification
-Instruments généraux
-Résolution du Conseil et des représentants des gouvernements des Etats membres
-réunis au sein du Conseil, du 1er février 1993, concernant un programme communautaire de politique et d’action en matière d’environnement et de développement
-durable (JO C 138 du 17.5.1993, p. 1)
-Communication de la Commission au Conseil et au Parlement européen concernant
-la politique de coopération au développement à l’horizon 2000 [SEC(92) 915 final]
-Instruments financiers
-Règlement (CEE) no 4254/88 du Conseil, du 19 décembre 1988, portant dispositions
-d’application du règlement (CEE) no 2052/88 en ce qui concerne le Fonds européen
-de développement régional (JO L 374 du 31.12.1988, p. 15)
-Règlement (CEE) no 4256/88 du Conseil, du 19 décembre 1988, portant dispositions
-d’application du règlement (CEE) no 2052/88 en ce qui concerne le Fonds européen
-d’orientation et de garantie agricole (FEOGA), section «orientation» (JO L 374 du
-31.12.1988, p. 25)
-Règlement (CEE) no 443/92 du Conseil, du 25 février 1992, relatif à l’aide financière et technique et à la coopération économique avec les pays en développement
-d’Amérique latine et d’Asie (JO L 52 du 27.2.1992, p. 1)
-Règlement (CEE) no 1762/92 du Conseil, du 29 juin 1992, concernant l’application
-des protocoles relatifs à la coopération financière et technique conclus par la Communauté avec les pays tiers méditerranéens (JO L 181 du 1.7.1992, p. 1)
-Règlement (CEE) no 1763/92 du Conseil, du 29 juin 1992, relatif à la coopération
-financière intéressant l’ensemble des pays tiers méditerranéens (JO L 181 du
-1.7.1992, p. 5)
-Règlement (CEE) no 1973/92 du Conseil, du 21 mai 1992, portant création d’un
-instrument financier pour l’environnement (Life) (JO L 206 du 22.7.1992, p. 1)
-Règlement (CE) no 1164/94 du Conseil, du 16 mai 1994, instituant le Fonds de
-cohésion (JO L 130 du 25.5.1994, p. 1)
-Règlement (CE) no 3062/95 du Conseil, du 20 décembre 1995, relatif à des actions
-dans le domaine des forêts tropicales (JO L 327 du 30.12.1995, p. 9)
-Décision du Conseil et de la Commission, du 25 février 1991, concernant la conclusion de la quatrième convention ACP-CEE. Décision 91/400/CECA, CEE (JO L 229
-du 7.8.1991, p. 1)
-Communication de la Commission conformément au règlement (CEE) no 1973/92
-du Conseil, du 21 mai 1992, portant création d’un instrument financier pour
-l’environnement (Life), relative aux actions prioritaires à mettre en œuvre en 1995
-(JO C 139 du 21.5.1994, p. 4)
-
 60
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
-Règlement (CE) no 722/97 du Conseil, du 22 avril 1997, relatif à des actions réalisées dans les pays en développement dans le domaine de l’environnement dans le
-contexte du développement durable (JO L 108 du 25.4.1997, p. 1)
-Règlement (CEE) no 1118/88 du Conseil, du 25 avril 1988, concernant des mesures
-spécifiques pour encourager le développement de l’agriculture dans certaines
-régions d’Espagne
-Règlement (CEE) no 1610/89 du Conseil, du 29 mai 1989, concernant le développement et la mise en valeur des forêts dans les zones rurales de la Communauté
-Règlement (CEE) no 3906/89 du Conseil, du 18 décembre 1989, relatif à l’aide économique en faveur de certains pays d’Europe centrale et orientale (JO L 375 du
-23.12.1989)
-Règlement (CEE) no 2078/92 du Conseil, du 30 juin 1992, concernant des méthodes
-de production agricole compatibles avec les exigences de la protection de l’environnement ainsi que de l’entretien de l’espace naturel (JO L 215 du 30.7.1992,
-p. 85)
-Règlement (CEE) no 2080/92 du Conseil, du 30 juin 1992, instituant un régime
-communautaire d’aides aux mesures forestières en agriculture (JO L 215 du
-30.7.1992, p. 96)
-Règlement (CEE) no 2158/92 du Conseil, du 23 juillet 1992, concernant la protection des forêts dans la Communauté contre les incendies (JO L 217 du 31.7.1992,
-p. 3)
-Programmes spécifiques de recherche
-Décision 89/625/CEE du Conseil, du 20 novembre 1989, adoptant deux programmes
-spécifiques de recherche et de développement technologique dans le domaine de
-l’environnement – Step et Epoch (JO L 359 du 8.12.1989, p. 9)
-Décision 91/354/CEE du Conseil, du 7 juin 1991, adoptant un programme spécifique de recherche et de développement technologique dans le domaine de
-l’environnement (JO L 192 du 16.7.1991, p. 9)
-Décision 94/911/CE du Conseil, du 15 décembre 1994, arrêtant un programme spécifique de recherche, de développement technologique et de démonstration dans le
-domaine de l’environnement et du climat (1994–1998) (JO L 361 du 31.12.1994,
-p. 1)
-Etats-Unis d’Amérique
-Ententes:
-1. Aide étrangère. – En tant que «pays développé» au sens de l’art. 6 de la convention et de ses annexes, les Etats-Unis considèrent qu’ils ne sont tenus d’aucune obligation particulière de fournir des fonds ou d’autres ressources quelles qu’elles
-soient, y compris technologiques, aux «pays touchés » tels que ceux-ci sont définis à
-l’art. 1 de la convention. Les Etats-Unis considèrent que la ratification de la convention ne modifie pas leurs mécanismes juridiques internes de détermination des
-financements ou programmes relatifs à l’aide étrangère.
-61
-
-0.451.1
-
-Protection de la nature et du paysage
-
-2. Ressources et mécanismes financiers. – Les Etats-Unis interprètent les dispositions des art. 20 et 21 de la Convention comme n’imposant aucune obligation de
-fournir des niveaux spécifiques de financement au Fonds pour l’environnement
-mondial, ou au Mécanisme mondial, en vue de réaliser les objectifs de la Convention, ou à toute autre fin.
-3. Gestion foncière aux Etats-Unis. – Les Etats-Unis se définissent comme un «pays
-développé Partie » aux sens de l’art. 1 de la Convention et ne s’estiment pas tenus
-d’élaborer un programme d’action national en application de la section 1 de la troisième partie de la Convention. Les Etats-Unis considèrent également que le respect
-des obligations énoncées aux art. 4 ou 5 de la Convention n’exige aucune modification de leurs pratiques et programmes de gestion foncière actuellement en vigueur.
-4. Procédure d’amendement à la Convention. – Conformément au par. 4 de l’art. 34,
-toute nouvelle annexe à la Convention concernant la mise en œuvre au niveau régional ou tout amendement à une nouvelle annexe à la Convention concernant la mise
-en œuvre au niveau régional n’entrera en vigueur à l’égard des Etats-Unis qu’après
-le dépôt de leur instrument de ratification, d’acceptation, d’approbation ou d’adhésion.
-5. Règlement des différends. – Les Etats-Unis ne reconnaissent comme obligatoire
-aucun des deux moyens de règlement des différends visés au par. 2 de l’art. 28 et
-considèrent qu’ils ne seront pas liés par les résultats d’une procédure de conciliation
-engagée en vertu du par. 6 de l’art. 28 ni par les constatations, conclusions ou
-recommandations formulées dans le cadre d’une telle procédure. Les Etats-Unis ne
-reconnaissent ni n’acceptent la compétence de la Cour internationale de Justice pour
-aucun différend découlant de la présente Convention.
-Guatemala
-La République du Guatemala déclare que, pour le règlement de tout différent concernant l’interprétation ou la mise en œuvre de la convention, elle reconnaît comme
-obligatoire, dans ses relations avec toute partie acceptant la même obligation,
-l’arbitrage conformément à la procédure adoptée, aussitôt que possible, par la Conférence des Parties dans une annexe. La présente déclaration demeurera en vigueur
-jusqu’à l’expiration d’un délai de trois mois à compter du dépôt, auprès du dépositaire, de la notification écrite de sa révocation.
-Koweït
-Une nouvelle annexe concernant la mise en œuvre au niveau régional ou un amendement à une nouvelle annexe concernant la mise en œuvre au niveau régional
-entrera en vigueur à l’égard de l’état de Koweït, qu’après le dépôt de son instrument
-de ratification ou d’adhésion de ladite annexe ou dudit amendement.
-Nouvelle-Zélande
-Le Gouvernement néo-zélandais déclare que toute annexe supplémentaire visant
-l’application de la Convention au niveau régional ou toute modification à une
-annexe visant l’application de la Convention au niveau régional n’entrera en vigueur
-en ce qui concerne la Nouvelle-Zélande que lorsque le Gouvernement néo-zélandais
-
-62
-
-Lutte contre la désertification - Conv. des Nations Unies
-
-0.451.1
-
-aura déposé son instrument de ratification, d’acceptation, d’approbation ou d’adhésion à cet égard.
-Pays-Bas
-Le Royaume des Pays-Bas déclare, conformément au par. 2 de l’art. 28 de la convention, qu’il accepte de considérer comme obligatoires les deux moyens de règlement mentionnés dans ledit paragraphe dans ses relations avec toute partie acceptant
-l’un des deux ou les deux moyens de règlement.
-Union Européenne
-Conformément aux dispositions du traité instituant la Communauté économique
-européenne, tel qu’il a été modifié par l’Acte unique européen et le traité sur l’Union
-européenne, la Communauté est compétente pour prendre des mesures portant sur la
-protection de l’environnement, et notamment pour la lutte contre la désertification.
-La Communauté est également compétente dans le domaine de l’agriculture. Elle est
-compétente pour signer des accords internationaux dans ces domaines et dans le
-cadre de la coopération au développement. Cette compétence est exclusive dans le
-domaine du commerce. La liste des actes législatifs et des actions communautaires
-énumérés ci-après illustre les compétences de la Communauté.
-À l’avenir, la Communauté pourra prendre des responsabilités supplémentaires en
-adoptant des instruments législatifs ou de coopération plus spécifiques portant sur la
-lutte contre la désertification.
-
-63
-
-0.451.1
-
-64
 
 Protection de la nature et du paysage
