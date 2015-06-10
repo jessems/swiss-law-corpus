@@ -3,21 +3,21 @@ jurisdiction: "BS"
 number: "RiE 725.100"
 title: "Ordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2014-06-09"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20725.100/versions/2961/show_as_json"
+version: "2015-06-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20725.100/versions/3787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5174"
 format: "lexwork"
 ---
 
 RiE 725.100
 
-Ordnung über die Parkraumbewirtschaftung
+Ordnung über die Parkraumbewirtschaftung[^1]
 
-Vom 30. Januar 2013 (Stand 9. Juni 2014)
+Vom 30. Januar 2013 (Stand 11. Juni 2015)
 
 Der Einwohnerrat Riehen
 
-erlässt auf Antrag des Gemeinderats und der Sachkommission Mobilität und Versorgung sowie gestützt auf § 4 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24. März 1927[^1] und auf die Gemeindeordnung vom 27. Februar 2002[^2]
+erlässt auf Antrag des Gemeinderats und der Sachkommission Mobilität und Versorgung sowie gestützt auf § 4 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24. März 1927[^2] und auf die Gemeindeordnung vom 27. Februar 2002[^3]
 
 folgende Ordnung:
 
@@ -44,13 +44,17 @@ folgende Ordnung:
 - c) Weisse Zone mit zeitlich beschränktem, gebührenfreiem Parkieren;
 - d) Übrige Zonen: Zeitlich unbeschränktes, gebührenfreies Parkieren, räumlich durch Parkfelder begrenzt oder räumlich unbegrenzt im Rahmen der gesetzlichen Vorschriften.
 
-<sup>2</sup> Die Parkierzonen ergeben sich aus dem Plan «Parkraumbewirtschaftung Riehen» im Anhang[^3] zu dieser Ordnung. \*
+<sup>2</sup> Die Parkierzonen ergeben sich aus dem Plan «Parkraumbewirtschaftung Riehen» im Anhang[^4] zu dieser Ordnung. \*
+
+<sup>3</sup> Die Kompetenz zur Änderung des Plans "Parkraumbewirtschaftung Riehen" wird an den Gemeinderat delegiert. \*
 
 ###### § 3 Gebühren
 
-<sup>1</sup> Der Einwohnerrat setzt die Höhe der Gebühren für die Erteilung der Anwohner- und der Angestelltenparkkarte sowie für das Parkieren in der Zone «Parkieren gegen Gebühr» fest.
+<sup>1</sup> Der Einwohnerrat setzt die Höhe der Gebühren für die Erteilung der Anwohner- und der Angestelltenparkkarte fest. \*
 
-<sup>2</sup> Die Benützungs- und Bearbeitungsgebühren für die Anwohner- und Angestelltenparkkarte werden so bemessen, dass sie den Verwaltungsaufwand decken.
+<sup>2</sup> Der Gemeinderat setzt die Höhe der Gebühren für das Parkieren in der Zone „Parkieren gegen Gebühr“ fest. \*
+
+<sup>3</sup> Die Benützungs- und Bearbeitungsgebühren für die Anwohner- und Angestelltenparkkarte werden so bemessen, dass sie den Verwaltungsaufwand decken. \*
 
 # B. Parkieren in der blauen Zone mit Parkkarten und Sonderbewilligungen
 
@@ -66,7 +70,7 @@ folgende Ordnung:
 
 ###### § 5 Kantonale Parkkarten und Sonderbewilligungen
 
-<sup>1</sup> Die für das ganze Kantonsgebiet ausgestellten Parkkarten, insbesondere die Gewerbeparkkarten[^4] sowie die Tages- oder Halbtages-Besucherparkkarten gelten auch in Riehen. Für sie kommt das kantonale Recht zur Anwendung.
+<sup>1</sup> Die für das ganze Kantonsgebiet ausgestellten Parkkarten, insbesondere die Gewerbeparkkarten[^5] sowie die Tages- oder Halbtages-Besucherparkkarten gelten auch in Riehen. Für sie kommt das kantonale Recht zur Anwendung.
 
 <sup>2</sup> Das Gleiche gilt für die Sonderbewilligungen für diensthabende Ärztinnen und Ärzte sowie für gehbehinderte Personen.
 
@@ -82,7 +86,7 @@ folgende Ordnung:
 
 ###### § 7 Parkkarten für Angestellte
 
-<sup>1</sup> In Riehen ansässige Arbeitgeberinnen und Arbeitgeber können für ihre Angestellten für einen auf deren Namen und deren Adresse eingelösten leichten Motorwagen eine Parkkarte beantragen. Die Parkkarte ist auf den Betrieb auszustellen.
+<sup>1</sup> In Riehen ansässige Arbeitgeberinnen und Arbeitgeber oder solche, die in Riehen eine Filiale haben, können für ihre Angestellten für einen auf deren Adresse und deren Namen oder auf den Namen einer im gleichen Haushalt lebenden Person eingelösten leichten Motorwagen eine Parkkarte beantragen. Die Parkkarte ist auf den Betrieb auszustellen. \*
 
 <sup>2</sup> Für das Ausstellen der Angestelltenparkkarte wird eine Bearbeitungsgebühr von CHF 50 erhoben.
 
@@ -100,7 +104,7 @@ folgende Ordnung:
 
 ###### § 10 Ausgabe der Anwohner- und Angestelltenparkkarten
 
-<sup>1</sup> Die Anwohner- und Angestelltenparkkarten werden von der Gemeindeverwaltung ausgestellt, sofern die Voraussetzungen gemäss §§ 6 oder 7 dieser Ordnung erfüllt sind. Die Anspruchsberechtigung ist von der Antragstellerin oder dem Antragsteller mit geeigneten Mitteln nachzuweisen.
+<sup>1</sup> Die Anwohner- und Angestelltenparkkarten werden ausgestellt, sofern die Voraussetzungen gemäss den §§ 6 oder 7 dieser Ordnung erfüllt sind. Die Anspruchsberechtigung ist von der Antragstellerin oder dem Antragsteller mit geeigneten Mitteln nachzuweisen. \*
 
 <sup>2</sup> Parkkarten, welche nicht mehr gebraucht werden oder für deren Besitz die Voraussetzungen nicht mehr erfüllt sind, sind der Ausgabestelle zurückzugeben.
 
@@ -122,10 +126,7 @@ folgende Ordnung:
 
 <sup>2</sup> Die Bemessung der Benützungsgebühr in den Zonen «Parkieren gegen Gebühr» richtet sich nach der Örtlichkeit der jeweiligen Parkflächen.
 
-<sup>2<sup>bis</sup></sup> Für das längerdauernde Parkieren werden Parkgebühren in zwei Tarifstufen erhoben: \*
-
-- a) Gebiet A: hoher Parkierdruck
-- b) Gebiet B: niedriger Parkierdruck
+<sup>2<sup>bis</sup></sup> … \*
 
 <sup>3</sup> Der Gemeinderat kann dabei eine gewisse Zeiteinheit des Parkierens von der Gebührenpflicht ausnehmen.
 
@@ -135,7 +136,7 @@ folgende Ordnung:
 
 ###### § 14 Parkflächen mit zeitlicher Beschränkung
 
-<sup>1</sup> Der Einwohnerrat legt für bestimmte Gebiete in der weissen Zone Parkflächen fest, auf welchen das Parkieren gebührenfrei, aber zeitlich nur beschränkt zugelassen ist. \*
+<sup>1</sup> Der Gemeinderat legt für bestimmte Gebiete in der Weissen Zone Parkflächen fest, auf welchen das Parkieren gebührenfrei, aber zeitlich nur beschränkt zugelassen ist. \*
 
 <sup>2</sup> Die entsprechenden Parkplätze werden speziell signalisiert.
 
@@ -153,7 +154,7 @@ folgende Ordnung:
 
 Publikation und Wirksamkeit
 
-Diese Ordnung wird publiziert. Sie unterliegt dem Referendum. Der Gemeinderat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^5]
+Diese Ordnung wird publiziert. Sie unterliegt dem Referendum. Der Gemeinderat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^6]
 
 KB 06.02.2013
 
@@ -165,6 +166,14 @@ KB 06.02.2013
 | 29.05.2013 | 18.11.2013 | § 2 Abs. 2 | geändert | - |
 | 29.05.2013 | 18.11.2013 | § 14 Abs. 1 | geändert | - |
 | 29.04.2014 | 09.06.2014 | § 13 Abs. 2<sup>bis</sup> | geändert | - |
+| 25.03.2015 | 11.06.2015 | § 2 Abs. 3 | eingefügt | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 3 Abs. 1 | geändert | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 3 Abs. 2 | geändert | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 3 Abs. 3 | eingefügt | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 7 Abs. 1 | geändert | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 10 Abs. 1 | geändert | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 13 Abs. 2<sup>bis</sup> | aufgehoben | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 14 Abs. 1 | geändert | KB 01.04.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -172,11 +181,20 @@ KB 06.02.2013
 |---|---|---|---|---|
 | Erlass | 30.01.2013 | 18.11.2013 | Erstfassung | KB 06.02.2013 |
 | § 2 Abs. 2 | 29.05.2013 | 18.11.2013 | geändert | - |
+| § 2 Abs. 3 | 25.03.2015 | 11.06.2015 | eingefügt | KB 01.04.2015 |
+| § 3 Abs. 1 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
+| § 3 Abs. 2 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
+| § 3 Abs. 3 | 25.03.2015 | 11.06.2015 | eingefügt | KB 01.04.2015 |
+| § 7 Abs. 1 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
+| § 10 Abs. 1 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
 | § 13 Abs. 2<sup>bis</sup> | 29.04.2014 | 09.06.2014 | geändert | - |
+| § 13 Abs. 2<sup>bis</sup> | 25.03.2015 | 11.06.2015 | aufgehoben | KB 01.04.2015 |
 | § 14 Abs. 1 | 29.05.2013 | 18.11.2013 | geändert | - |
+| § 14 Abs. 1 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
 
-[^1]: SG 724.100.
-[^2]: RiE 111.100.
-[^3]: § 2 Abs. 2: Dieser Anhang wird hier nicht abgedruckt; er kann auf der Internetseite der Gemeinde Riehen www.riehen.ch eingesehen werden.
-[^4]: § 5 Abs. 1: Die kantonalrechtlichen Grundlagen für die regionale Gewerbeparkkarte liegen derzeit noch nicht vor.
-[^5]: Wirksam seit 18. 11. 2013.
+[^1]: Ordnung sowie Änderungen vom 29. 5. 2013, 29. 4. 2014 und 25. 3. 2015 vom Regierungsrat genehmigt am 12. 4. 2016.
+[^2]: SG 724.100.
+[^3]: RiE 111.100.
+[^4]: § 2 Abs. 2: Dieser Anhang wird hier nicht abgedruckt; er kann auf der Internetseite der Gemeinde Riehen www.riehen.ch eingesehen werden.
+[^5]: § 5 Abs. 1: Die kantonalrechtlichen Grundlagen für die regionale Gewerbeparkkarte liegen derzeit noch nicht vor.
+[^6]: Wirksam seit 18. 11. 2013.
