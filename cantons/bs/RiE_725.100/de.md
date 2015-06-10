@@ -3,297 +3,198 @@ jurisdiction: "BS"
 number: "RiE 725.100"
 title: "Ordnung über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2014-06-09"
-source: "https://www.lexfind.ch/tolv/22724/de"
+version: "2015-06-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20725.100/versions/3787/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5174"
-format: "pdf"
+format: "lexwork"
 ---
 
-Parkraumbewirtschaftung: Ordnung
-
 RiE 725.100
 
-Ordnung über die Parkraumbewirtschaftung
-Vom 30. Januar 2013 (Stand 9. Juni 2014)
+Ordnung über die Parkraumbewirtschaftung[^1]
+
+Vom 30. Januar 2013 (Stand 11. Juni 2015)
+
 Der Einwohnerrat Riehen
-erlässt auf Antrag des Gemeinderats und der Sachkommission Mobilität und Versorgung sowie gestützt auf § 4 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private
-vom 24. März 1927 1) und auf die Gemeindeordnung vom 27. Februar
-2002 2)
+
+erlässt auf Antrag des Gemeinderats und der Sachkommission Mobilität und Versorgung sowie gestützt auf § 4 des Gesetzes über die Inanspruchnahme der Allmend durch die Verwaltung und durch Private vom 24. März 1927[^2] und auf die Gemeindeordnung vom 27. Februar 2002[^3]
+
 folgende Ordnung:
 
-A. Allgemeines
-§ 1.
-
-Zweck
-
-Das Parkieren von Motorwagen auf Gemeindegebiet wird in bestimmten Zonen unter Berücksichtigung der örtlichen Verhältnisse
-und in Anwendung der bundesrechtlichen Vorschriften zeitlich beschränkt und teilweise für gebührenpflichtig erklärt.
-2
-Die Parkraumbewirtschaftung bezweckt
-a)
-die Reduktion des Pendler- und Suchverkehrs zum Schutz der
-Anwohnerinnen und Anwohner vor Strassenverkehrslärm
-und Luftverschmutzung;
-b)
-eine zweckmässige Nutzung des vorhandenen öffentlichen
-Parkraums;
-c)
-die Privilegierung der Anwohnerinnen und Anwohner und
-anderer Berechtigter bezüglich Nutzung der Parkplätze.
-1
-
-§ 2.
-1
-
-1)
-2)
-
-Parkierzonen
+# A. Allgemeines
 
-Das Gemeindegebiet wird in folgende Parkierzonen unterteilt:
-a)
-Blaue Zone:
-1.
-Zeitlich beschränktes, gebührenfreies Parkieren mit
-Parkscheibe gemäss den Bestimmungen der Signalisationsverordnung des Bundes;
-2.
-Zeitlich unbeschränktes Parkieren mit Parkkarten
-oder Sonderbewilligung;
-b)
-Parkieren gegen Gebühr: Zeitlich beschränktes, gebührenpflichtiges Parkieren; Bewirtschaftung mit Parkingmetern
-oder andern Kontrollmitteln;
-c)
-Weisse Zone mit zeitlich beschränktem, gebührenfreiem Parkieren;
-
-SG 724.100.
-RiE 111.100.
-
-1
-
-RiE 725.100
-
-Riehen: Einwohnergemeinde
-
-d)
-
-Übrige Zonen: Zeitlich unbeschränktes, gebührenfreies Parkieren, räumlich durch Parkfelder begrenzt oder räumlich unbegrenzt im Rahmen der gesetzlichen Vorschriften.
-2
-Die Parkierzonen ergeben sich aus dem Plan «Parkraumbewirtschaftung Riehen» im Anhang 3) zu dieser Ordnung. 4)
-§ 3.
-
-Gebühren
-
-Der Einwohnerrat setzt die Höhe der Gebühren für die Erteilung
-der Anwohner- und der Angestelltenparkkarte sowie für das Parkieren in der Zone «Parkieren gegen Gebühr» fest.
-2
-Die Benützungs- und Bearbeitungsgebühren für die Anwohner- und
-Angestelltenparkkarte werden so bemessen, dass sie den Verwaltungsaufwand decken.
-1
+###### § 1 Zweck
 
-B. Parkieren in der blauen Zone mit Parkkarten und
-Sonderbewilligungen
-§ 4.
-
-Grundsatz
-
-Die Parkkarten berechtigen zum Überschreiten der mit Parkscheibe
-erlaubten Parkzeit in der blauen Zone.
-2
-Parkkarten werden ausschliesslich für leichte Motorwagen erteilt.
-3
-Die Parkkarten geben keinen Anspruch auf einen Parkplatz; sie befreien nicht von der Bezahlung von Parkgebühren auf gebührenpflichtigen Parkfeldern, sofern nichts anderes signalisiert ist.
-4
-Temporär verfügte Parkierungsbeschränkungen bleiben vorbehalten.
-1
+<sup>1</sup> Das Parkieren von Motorwagen auf Gemeindegebiet wird in bestimmten Zonen unter Berücksichtigung der örtlichen Verhältnisse und in Anwendung der bundesrechtlichen Vorschriften zeitlich beschränkt und teilweise für gebührenpflichtig erklärt.
 
-§ 5.
+<sup>2</sup> Die Parkraumbewirtschaftung bezweckt
 
-Kantonale Parkkarten und Sonderbewilligungen
+- a) die Reduktion des Pendler- und Suchverkehrs zum Schutz der Anwohnerinnen und Anwohner vor Strassenverkehrslärm und Luftverschmutzung;
+- b) eine zweckmässige Nutzung des vorhandenen öffentlichen Parkraums;
+- c) die Privilegierung der Anwohnerinnen und Anwohner und anderer Berechtigter bezüglich Nutzung der Parkplätze.
 
-Die für das ganze Kantonsgebiet ausgestellten Parkkarten, insbesondere die Gewerbeparkkarten 5) sowie die Tages- oder Halbtages-Besucherparkkarten gelten auch in Riehen. Für sie kommt das kantonale
-Recht zur Anwendung.
-2
-Das Gleiche gilt für die Sonderbewilligungen für diensthabende Ärztinnen und Ärzte sowie für gehbehinderte Personen.
-1
+###### § 2 Parkierzonen
 
-§ 6.
+<sup>1</sup> Das Gemeindegebiet wird in folgende Parkierzonen unterteilt:
 
-Anwohnerparkkarte
+- a) Blaue Zone:
+  -  Zeitlich beschränktes, gebührenfreies Parkieren mit Parkscheibe gemäss den Bestimmungen der Signalisationsverordnung des Bundes;
+  -  Zeitlich unbeschränktes Parkieren mit Parkkarten oder Sonderbewilligung;
+- b) Parkieren gegen Gebühr: Zeitlich beschränktes, gebührenpflichtiges Parkieren; Bewirtschaftung mit Parkingmetern oder andern Kontrollmitteln;
+- c) Weisse Zone mit zeitlich beschränktem, gebührenfreiem Parkieren;
+- d) Übrige Zonen: Zeitlich unbeschränktes, gebührenfreies Parkieren, räumlich durch Parkfelder begrenzt oder räumlich unbegrenzt im Rahmen der gesetzlichen Vorschriften.
 
-Die nachstehenden Personen und Betriebe haben Anspruch auf eine
-Anwohnerparkkarte:
-a)
-Einwohnerinnen und Einwohner der Gemeinde Riehen für
-jeden auf ihren Namen und ihre Riehener Adresse eingelösten leichten Motorwagen;
-1
+<sup>2</sup> Die Parkierzonen ergeben sich aus dem Plan «Parkraumbewirtschaftung Riehen» im Anhang[^4] zu dieser Ordnung. \*
 
-§ 2 Abs. 2: Dieser Anhang wird hier nicht abgedruckt; er kann auf der Inter netseite der Gemeinde Riehen www.riehen.ch eingesehen werden.
-§ 2 Abs. 2 in der Fassung des ERB vom 29. 5. 2013 (wirksam seit 18. 11. 2013).
-5)
-§ 5 Abs. 1: Die kantonalrechtlichen Grundlagen für die regionale Gewerbeparkkarte liegen derzeit noch nicht vor.
-3)
+<sup>3</sup> Die Kompetenz zur Änderung des Plans "Parkraumbewirtschaftung Riehen" wird an den Gemeinderat delegiert. \*
 
-4)
+###### § 3 Gebühren
 
-2
+<sup>1</sup> Der Einwohnerrat setzt die Höhe der Gebühren für die Erteilung der Anwohner- und der Angestelltenparkkarte fest. \*
 
-Parkraumbewirtschaftung: Ordnung
+<sup>2</sup> Der Gemeinderat setzt die Höhe der Gebühren für das Parkieren in der Zone „Parkieren gegen Gebühr“ fest. \*
 
-b)
-c)
+<sup>3</sup> Die Benützungs- und Bearbeitungsgebühren für die Anwohner- und Angestelltenparkkarte werden so bemessen, dass sie den Verwaltungsaufwand decken. \*
 
-d)
-e)
+# B. Parkieren in der blauen Zone mit Parkkarten und Sonderbewilligungen
 
-§ 7.
+###### § 4 Grundsatz
 
-RiE 725.100
+<sup>1</sup> Die Parkkarten berechtigen zum Überschreiten der mit Parkscheibe erlaubten Parkzeit in der blauen Zone.
 
-in der Gemeinde Riehen ansässige Betriebe für jeden auf ihren Namen und die entsprechende Riehener Adresse eingelösten leichten Motorwagen;
-weitere Personengruppen, welche von der Parkraumbewirtschaftung in gleichem Mass betroffen sind wie die Anspruchsberechtigten gemäss Bst. a. Der Gemeinderat legt den Kreis
-der Personengruppen fest.
-Für das Ausstellen der Anwohnerparkkarte wird eine Bearbeitungsgebühr von CHF 40 erhoben.
-Die Anwohnerparkkarte wird für eine 5-jährige Gültigkeitsdauer ausgestellt.
-Parkkarten für Angestellte
+<sup>2</sup> Parkkarten werden ausschliesslich für leichte Motorwagen erteilt.
 
-In Riehen ansässige Arbeitgeberinnen und Arbeitgeber können für
-ihre Angestellten für einen auf deren Namen und deren Adresse eingelösten leichten Motorwagen eine Parkkarte beantragen. Die Parkkarte ist auf den Betrieb auszustellen.
-2
-Für das Ausstellen der Angestelltenparkkarte wird eine Bearbeitungsgebühr von CHF 50 erhoben.
-3
-Die Angestelltenparkkarte wird für eine 1-jährige Gültigkeitsdauer
-ausgestellt.
-1
+<sup>3</sup> Die Parkkarten geben keinen Anspruch auf einen Parkplatz; sie befreien nicht von der Bezahlung von Parkgebühren auf gebührenpflichtigen Parkfeldern, sofern nichts anderes signalisiert ist.
 
-§ 8.
+<sup>4</sup> Temporär verfügte Parkierungsbeschränkungen bleiben vorbehalten.
 
-Umfang der Parkierungsbewilligung
+###### § 5 Kantonale Parkkarten und Sonderbewilligungen
 
-Die Anwohnerparkkarten und die Parkkarten für Angestellte berechtigen zum zeitlich unbeschränkten Parkieren in der blauen Zone
-der Gemeinde Riehen (Postleitzahl 4125).
-1
+<sup>1</sup> Die für das ganze Kantonsgebiet ausgestellten Parkkarten, insbesondere die Gewerbeparkkarten[^5] sowie die Tages- oder Halbtages-Besucherparkkarten gelten auch in Riehen. Für sie kommt das kantonale Recht zur Anwendung.
 
-§ 9.
+<sup>2</sup> Das Gleiche gilt für die Sonderbewilligungen für diensthabende Ärztinnen und Ärzte sowie für gehbehinderte Personen.
 
-Form und Benutzung
+###### § 6 Anwohnerparkkarte
 
-Die Anwohner- und Angestelltenparkkarten werden mit der Nummer des Kontrollschilds versehen und dienen als Nachweis für die
-Parkierungsbewilligung in der Zone 4125.
-2
-Sie sind gut sichtbar hinter der Frontscheibe anzubringen.
-1
+<sup>1</sup> Die nachstehenden Personen und Betriebe haben Anspruch auf eine Anwohnerparkkarte:
 
-§ 10.
+- a) Einwohnerinnen und Einwohner der Gemeinde Riehen für jeden auf ihren Namen und ihre Riehener Adresse eingelösten leichten Motorwagen;
+- b) in der Gemeinde Riehen ansässige Betriebe für jeden auf ihren Namen und die entsprechende Riehener Adresse eingelösten leichten Motorwagen;
+- c) weitere Personengruppen, welche von der Parkraumbewirtschaftung in gleichem Mass betroffen sind wie die Anspruchsberechtigten gemäss Bst. a. Der Gemeinderat legt den Kreis der Personengruppen fest.
+- d) Für das Ausstellen der Anwohnerparkkarte wird eine Bearbeitungsgebühr von CHF 40 erhoben.
+- e) Die Anwohnerparkkarte wird für eine 5-jährige Gültigkeitsdauer ausgestellt.
 
-Ausgabe der Anwohner- und Angestelltenparkkarten
+###### § 7 Parkkarten für Angestellte
 
-Die Anwohner- und Angestelltenparkkarten werden von der
-Gemeindeverwaltung ausgestellt, sofern die Voraussetzungen gemäss
-§§ 6 oder 7 dieser Ordnung erfüllt sind. Die Anspruchsberechtigung
-ist von der Antragstellerin oder dem Antragsteller mit geeigneten
-Mitteln nachzuweisen.
-2
-Parkkarten, welche nicht mehr gebraucht werden oder für deren Besitz die Voraussetzungen nicht mehr erfüllt sind, sind der Ausgabestelle zurückzugeben.
-1
+<sup>1</sup> In Riehen ansässige Arbeitgeberinnen und Arbeitgeber oder solche, die in Riehen eine Filiale haben, können für ihre Angestellten für einen auf deren Adresse und deren Namen oder auf den Namen einer im gleichen Haushalt lebenden Person eingelösten leichten Motorwagen eine Parkkarte beantragen. Die Parkkarte ist auf den Betrieb auszustellen. \*
 
-3
+<sup>2</sup> Für das Ausstellen der Angestelltenparkkarte wird eine Bearbeitungsgebühr von CHF 50 erhoben.
 
-RiE 725.100
-§ 11.
+<sup>3</sup> Die Angestelltenparkkarte wird für eine 1-jährige Gültigkeitsdauer ausgestellt.
 
-Riehen: Einwohnergemeinde
+###### § 8 Umfang der Parkierungsbewilligung
 
-Verweigerung der Parkierungsbewilligung und Entzug
+<sup>1</sup> Die Anwohnerparkkarten und die Parkkarten für Angestellte berechtigen zum zeitlich unbeschränkten Parkieren in der blauen Zone der Gemeinde Riehen (Postleitzahl 4125).
 
-Die Gemeindeverwaltung verweigert das Ausstellen einer Parkkarte
-oder entzieht diese, wenn die Voraussetzungen für die Erteilung der
-Parkierungsbewilligung nicht oder nicht mehr bestehen.
-2
-Bei missbräuchlicher Verwendung einer Parkkarte kann die entsprechende Bewilligung für die Dauer von bis zu einem Jahr entzogen
-werden.
-1
+###### § 9 Form und Benutzung
 
-§ 12.
+<sup>1</sup> Die Anwohner- und Angestelltenparkkarten werden mit der Nummer des Kontrollschilds versehen und dienen als Nachweis für die Parkierungsbewilligung in der Zone 4125.
 
-Änderung der Voraussetzungen
+<sup>2</sup> Sie sind gut sichtbar hinter der Frontscheibe anzubringen.
 
-Änderungen der auf der Anwohner- oder Angestelltenparkkarte vermerkten Tatsachen sind innert 14 Tagen der Ausgabestelle zu melden.
-1
+###### § 10 Ausgabe der Anwohner- und Angestelltenparkkarten
 
-C. Parkieren in der Zone «Parkieren gegen Gebühr»
-§ 13.
+<sup>1</sup> Die Anwohner- und Angestelltenparkkarten werden ausgestellt, sofern die Voraussetzungen gemäss den §§ 6 oder 7 dieser Ordnung erfüllt sind. Die Anspruchsberechtigung ist von der Antragstellerin oder dem Antragsteller mit geeigneten Mitteln nachzuweisen. \*
 
-Zeitliche Beschränkungen und Bemessung der Parkinggebühren
+<sup>2</sup> Parkkarten, welche nicht mehr gebraucht werden oder für deren Besitz die Voraussetzungen nicht mehr erfüllt sind, sind der Ausgabestelle zurückzugeben.
 
-Der Gemeinderat legt die zeitlichen Beschränkungen für das Parkieren in der Zone «Parkieren gegen Gebühr » fest.
-2
-Die Bemessung der Benützungsgebühr in den Zonen «Parkieren gegen Gebühr» richtet sich nach der Örtlichkeit der jeweiligen Parkflächen.
-2bis
-Für das längerdauernde Parkieren werden Parkgebühren in zwei
-Tarifstufen erhoben: 6)
-a)
-Gebiet A: hoher Parkierdruck CHF 1.00 für jede weitere halbe Stunde
-b)
-Gebiet B: niedriger Parkierdruck
-CHF 0.50 ab der zweiten
-halben Stunde
-3
-Der Gemeinderat kann dabei eine gewisse Zeiteinheit des Parkierens von der Gebührenpflicht ausnehmen.
-4
-Parkkarten befreien nicht vom Entrichten der Parkinggebühren. Vorbehalten bleiben Ausnahmeregelungen gemäss kantonalen Bestimmungen.
-1
+###### § 11 Verweigerung der Parkierungsbewilligung und Entzug
 
-D. Parkieren in der weissen Zone
-§ 14.
+<sup>1</sup> Die Gemeindeverwaltung verweigert das Ausstellen einer Parkkarte oder entzieht diese, wenn die Voraussetzungen für die Erteilung der Parkierungsbewilligung nicht oder nicht mehr bestehen.
 
-Parkflächen mit zeitlicher Beschränkung
+<sup>2</sup> Bei missbräuchlicher Verwendung einer Parkkarte kann die entsprechende Bewilligung für die Dauer von bis zu einem Jahr entzogen werden.
 
-Der Einwohnerrat legt für bestimmte Gebiete in der weissen Zone
-Parkflächen fest, auf welchen das Parkieren gebührenfrei, aber zeitlich
-nur beschränkt zugelassen ist. 7)
-2
-Die entsprechenden Parkplätze werden speziell signalisiert.
-1
+###### § 12 Änderung der Voraussetzungen
 
-§ 13 Abs. 2bis (eingefügt durch ERB vom 29. 5. 2013) in der Fassung des ERB
-vom 29. 4. 2014 (wirksam seit 9. 6. 2014).
-7)
-§ 14 Abs. 1 in der Fassung des ERB vom 29. 5. 2013 (wirksam seit 18. 11.
-2013).
-6)
+<sup>1</sup> Änderungen der auf der Anwohner- oder Angestelltenparkkarte vermerkten Tatsachen sind innert 14 Tagen der Ausgabestelle zu melden.
 
-4
+# C. Parkieren in der Zone «Parkieren gegen Gebühr»
 
-Parkraumbewirtschaftung: Ordnung
+###### § 13 Zeitliche Beschränkungen und Bemessung der Parkinggebühren
 
-RiE 725.100
+<sup>1</sup> Der Gemeinderat legt die zeitlichen Beschränkungen für das Parkieren in der Zone «Parkieren gegen Gebühr » fest.
 
-E. Schlussbestimmungen
-§ 15.
-1
+<sup>2</sup> Die Bemessung der Benützungsgebühr in den Zonen «Parkieren gegen Gebühr» richtet sich nach der Örtlichkeit der jeweiligen Parkflächen.
 
-Ausführungsbestimmungen
+<sup>2<sup>bis</sup></sup> … \*
 
-Der Gemeinderat regelt alles Weitere in einem Reglement.
+<sup>3</sup> Der Gemeinderat kann dabei eine gewisse Zeiteinheit des Parkierens von der Gebührenpflicht ausnehmen.
 
-§ 16.
+<sup>4</sup> Parkkarten befreien nicht vom Entrichten der Parkinggebühren. Vorbehalten bleiben Ausnahmeregelungen gemäss kantonalen Bestimmungen.
 
-Rechtsmittel
+# D. Parkieren in der weissen Zone
 
-Gegen Verfügungen, die sich auf diese Ordnung stützen, kann Rekurs beim Gemeinderat erhoben werden.
-2
-Der Rekurs ist innert 10 Tagen nach der Eröffnung der Verfügung
-schriftlich anzumelden. Binnen 30 Tagen, vom gleichen Zeitpunkt an
-gerechnet, ist eine schriftliche Rekursbegründung einzureichen.
-1
+###### § 14 Parkflächen mit zeitlicher Beschränkung
+
+<sup>1</sup> Der Gemeinderat legt für bestimmte Gebiete in der Weissen Zone Parkflächen fest, auf welchen das Parkieren gebührenfrei, aber zeitlich nur beschränkt zugelassen ist. \*
+
+<sup>2</sup> Die entsprechenden Parkplätze werden speziell signalisiert.
+
+# E. Schlussbestimmungen
+
+###### § 15 Ausführungsbestimmungen
+
+<sup>1</sup> Der Gemeinderat regelt alles Weitere in einem Reglement.
+
+###### § 16 Rechtsmittel
+
+<sup>1</sup> Gegen Verfügungen, die sich auf diese Ordnung stützen, kann Rekurs beim Gemeinderat erhoben werden.
+
+<sup>2</sup> Der Rekurs ist innert 10 Tagen nach der Eröffnung der Verfügung schriftlich anzumelden. Binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet, ist eine schriftliche Rekursbegründung einzureichen.
 
 Publikation und Wirksamkeit
-Diese Ordnung wird publiziert. Sie unterliegt dem Referendum. Der
-Gemeinderat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt
-der Wirksamkeit. 8)
 
-8)
+Diese Ordnung wird publiziert. Sie unterliegt dem Referendum. Der Gemeinderat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^6]
 
-Wirksam seit 18. 11. 2013.
+KB 06.02.2013
 
-5
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 30.01.2013 | 18.11.2013 | Erlass | Erstfassung | KB 06.02.2013 |
+| 29.05.2013 | 18.11.2013 | § 2 Abs. 2 | geändert | - |
+| 29.05.2013 | 18.11.2013 | § 14 Abs. 1 | geändert | - |
+| 29.04.2014 | 09.06.2014 | § 13 Abs. 2<sup>bis</sup> | geändert | - |
+| 25.03.2015 | 11.06.2015 | § 2 Abs. 3 | eingefügt | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 3 Abs. 1 | geändert | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 3 Abs. 2 | geändert | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 3 Abs. 3 | eingefügt | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 7 Abs. 1 | geändert | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 10 Abs. 1 | geändert | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 13 Abs. 2<sup>bis</sup> | aufgehoben | KB 01.04.2015 |
+| 25.03.2015 | 11.06.2015 | § 14 Abs. 1 | geändert | KB 01.04.2015 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 30.01.2013 | 18.11.2013 | Erstfassung | KB 06.02.2013 |
+| § 2 Abs. 2 | 29.05.2013 | 18.11.2013 | geändert | - |
+| § 2 Abs. 3 | 25.03.2015 | 11.06.2015 | eingefügt | KB 01.04.2015 |
+| § 3 Abs. 1 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
+| § 3 Abs. 2 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
+| § 3 Abs. 3 | 25.03.2015 | 11.06.2015 | eingefügt | KB 01.04.2015 |
+| § 7 Abs. 1 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
+| § 10 Abs. 1 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
+| § 13 Abs. 2<sup>bis</sup> | 29.04.2014 | 09.06.2014 | geändert | - |
+| § 13 Abs. 2<sup>bis</sup> | 25.03.2015 | 11.06.2015 | aufgehoben | KB 01.04.2015 |
+| § 14 Abs. 1 | 29.05.2013 | 18.11.2013 | geändert | - |
+| § 14 Abs. 1 | 25.03.2015 | 11.06.2015 | geändert | KB 01.04.2015 |
+
+[^1]: Ordnung sowie Änderungen vom 29. 5. 2013, 29. 4. 2014 und 25. 3. 2015 vom Regierungsrat genehmigt am 12. 4. 2016.
+[^2]: SG 724.100.
+[^3]: RiE 111.100.
+[^4]: § 2 Abs. 2: Dieser Anhang wird hier nicht abgedruckt; er kann auf der Internetseite der Gemeinde Riehen www.riehen.ch eingesehen werden.
+[^5]: § 5 Abs. 1: Die kantonalrechtlichen Grundlagen für die regionale Gewerbeparkkarte liegen derzeit noch nicht vor.
+[^6]: Wirksam seit 18. 11. 2013.
