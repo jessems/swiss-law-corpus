@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 725.110"
 title: "Reglement über die Parkraumbewirtschaftung"
 lang: "de"
-version: "2014-06-02"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20725.110/versions/2943/show_as_json"
+version: "2015-06-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20725.110/versions/3485/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5169"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 725.110
 
 Reglement über die Parkraumbewirtschaftung
 
-Vom 29. Oktober 2013 (Stand 2. Juni 2014)
+Vom 29. Oktober 2013 (Stand 11. Juni 2015)
 
 Der Gemeinderat Riehen erlässt gestützt auf §§ 6 Abs. 1 lit. c, 13 Abs. 1 und 15 der Ordnung über die Parkraumbewirtschaftung vom 30. Januar 2013[^1] folgendes Reglement:
 
@@ -33,6 +33,13 @@ Der Gemeinderat Riehen erlässt gestützt auf §§ 6 Abs. 1 lit. c, 13 Abs. 1 un
 
 <sup>3</sup> Auf dem Parkplatz vor dem Naturbad ist das Parkieren auf 6 Stunden beschränkt. \*
 
+###### § 3 \* Gebühren für das Parkieren in der Zone "Parkieren gegen Gebühr"
+
+<sup>1</sup> Beim Parkieren in der Zone "Parkieren gegen Gebühr" werden nach Ablauf der von der Gebührenpflicht ausgenommenen Zeitdauer Parkgebühren in zwei Tarifstufen erhoben:
+
+- a) Gebiet A: Hoher Parkierdruck: CHF 1.00 für jede halbe Stunde.
+- b) Gebiet B: Niedriger Parkierdruck: CHF 0.50 für jede halbe Stunde.
+
 Dieses Reglement wird publiziert; es wird am 18. November 2013 wirksam.
 
 KB 02.11.2013
@@ -45,6 +52,7 @@ KB 02.11.2013
 | 04.02.2014 | 10.02.2014 | § 2 Abs. 2 | geändert | - |
 | 20.05.2014 | 02.06.2014 | § 2 Abs. 1 | geändert | - |
 | 20.05.2014 | 02.06.2014 | § 2 Abs. 3 | eingefügt | - |
+| 02.06.2015 | 11.06.2015 | § 3 | eingefügt | KB 10.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -54,5 +62,6 @@ KB 02.11.2013
 | § 2 Abs. 1 | 20.05.2014 | 02.06.2014 | geändert | - |
 | § 2 Abs. 2 | 04.02.2014 | 10.02.2014 | geändert | - |
 | § 2 Abs. 3 | 20.05.2014 | 02.06.2014 | eingefügt | - |
+| § 3 | 02.06.2015 | 11.06.2015 | eingefügt | KB 10.06.2015 |
 
 [^1]: RiE 725.100.
