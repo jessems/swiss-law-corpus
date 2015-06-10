@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 132.110"
 title: "Reglement der politischen Rechte in der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20132.110/versions/3054/show_as_json"
+version: "2015-06-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20132.110/versions/3899/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4937"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ RiE 132.110
 
 Reglement der politischen Rechte in der Einwohnergemeinde Riehen
 
-Vom 18. März 1997 (Stand 1. Januar 2011)
+Vom 18. März 1997 (Stand 11. Juni 2015)
 
 Der Gemeinderat Riehen,
 
-gestützt auf die Ordnung der politischen Rechte in der Einwohnergemeinde Riehen vom 24. April 1996[^1],
+gestützt auf die Ordnung der politischen Rechte in der Einwohnergemeinde Riehen vom 24. April 1996[^1], \*
 
 beschliesst:
 
@@ -26,6 +26,14 @@ beschliesst:
 ###### § 1 \* Stimmabgabe
 
 <sup>1</sup> Die Stimmabgabe ist im Wahllokal Gemeindehaus sowie brieflich möglich.
+
+###### § 1a \* Stimmabgabe durch Dritte
+
+<sup>1</sup> Die Stimmabgabe durch Dritte gemäss § 10 der Ordnung erfolgt mit einem besonderen Stimmrechtsausweis, der von der Gemeindeverwaltung unter Angabe des Hinderungsgrundes anzufordern ist.
+
+<sup>2</sup> Die mit der Stimmabgabe betraute Drittperson hat ihren Namen, ihre Wohnadresse sowie ihre Unterschrift auf dem besonderen Stimmrechtsausweis gemäss Abs. 1 zu vermerken und die Wahl- und Stimmzettel nach Anweisung der bzw. des Stimmberechtigten auszufüllen.
+
+<sup>3</sup> Die Drittperson bewahrt Stillschweigen über den Inhalt der empfangenen Anweisung.
 
 ###### § 2 \* Öffnungszeiten des Wahllokals
 
@@ -80,13 +88,43 @@ beschliesst:
 
 <sup>1</sup> Die Wahlkabine ist gut sichtbar und zugänglich aufzustellen.
 
-###### § 10 Wiederhandlung gegen eine Verfügung des Büros
+###### § 10 Widerhandlung gegen eine Verfügung des Büros
 
 <sup>1</sup> Leistet jemand einer Verfügung des Büros nicht Folge, so ist ihm strafrechtliche Ahndung gemäss Art. 292 des Strafgesetzbuches anzudrohen.
 
 ###### § 11 Verkehr mit den Stimmenden
 
-<sup>1</sup> Die Büromitglieder nehmen von den Stimmenden den Stimmrechtsausweis entgegen, stempeln den Stimm-bzw. den Wahlzettel auf der Rückseite ab und händigen ihnen diesen zum Einwurf in die Urne wieder aus.
+<sup>1</sup> Die Mitglieder des Wahlbüros überwachen die persönliche Stimmabgabe und die Wahrung des Stimmgeheimnisses. \*
+
+<sup>2</sup> Nach Entgegennahme der Stimmrechtsausweise werden die Wahl- und Stimmzettel bzw. Stimmbogen gemäss § 17a der Ordnung abgestempelt und von den Stimmberechtigten in die Urnen gelegt. \*
+
+<sup>3</sup> Wollen Stimmberechtigte ihre Wahl- und Stimmzettel durch einen Dritten ausfüllen lassen, muss sich ein Mitglied des Wahlbüros von ihrer Einschränkung im Sinn von § 10 der Ordnung überzeugen. \*
+
+###### § 11a \* Öffnung der Urnen
+
+<sup>1</sup> Nach der Schliessung des Wahllokals am Abstimmungssonntag werden die Wahl- und Stimmzettel bzw. Stimmbogen gemäss § 17a der Ordnung den Urnen entnommen und die Stempel überprüft.
+
+###### § 11b \* Ermittlung der brieflichen Stimmabgabe
+
+<sup>1</sup> Am Abstimmungssamstag werden die brieflich eingegangenen Wahl- und Stimmzettel bzw. Stimmbogen gemäss § 17a der Ordnung ab 08.00 Uhr dem Stimmrechtsausweis entnommen und die Ergebnisse der brieflichen Stimmabgabe ermittelt und protokolliert.
+
+<sup>2</sup> Bei der Öffnung der Stimmrechtsausweise wird geprüft, ob pro Wahl oder Abstimmung nur je ein Wahl- und Stimmzettel enthalten ist.
+
+<sup>3</sup> Sind mehrere Wahl- und Stimmzettel zu einer Wahl oder Abstimmung mit gleichem Inhalt vorhanden, so wird nur ein Wahl- und Stimmzettel berücksichtigt. Der überzählige Wahl- und Stimmzettel wird als nicht berücksichtigt gekennzeichnet.
+
+<sup>4</sup> Ist der Inhalt der Wahl- und Stimmzettel ungleich, so werden alle betroffenen Wahl- und Stimmzettel im Sinn von § 12 der Ordnung als eine ungültige Stimme behandelt.
+
+###### § 11c \* Zweifelsfälle
+
+<sup>1</sup> Ergeben sich anlässlich der Wahl- und Abstimmungshandlung Unklarheiten oder Zweifelsfragen bezüglich der Stimmrechtsausweise und der Wahl- und Stimmzettel bzw. Stimmbogen gemäss § 17a der Ordnung, so entscheidet die Leitung des Wahlbüros darüber.
+
+<sup>2</sup> In wichtigen Fragen trifft das ganze Büro mit Stimmenmehrheit den Entscheid. Bei Stimmengleichheit entscheidet die Leitung.
+
+<sup>3</sup> Die Entscheide nach Abs. 1 und 2 werden protokolliert.
+
+<sup>4</sup> Es wird jeweils ein Duplikat für die gemäss Abs. 1 und 2 als gültig erklärten Wahl- und Stimmzettel bzw. Stimmbogen erstellt, welches in der Ermittlung des Stimmergebnisses berücksichtigt und separat abgelegt wird.
+
+<sup>5</sup> Ungültige Stimm- und Wahlzettel bzw. Stimmbogen gemäss § 17a der Ordnung werden als solche gekennzeichnet und in einem unverschlossenen Couvert dem Schlussprotokoll beigelegt.
 
 ###### § 12 \* Protokoll
 
@@ -174,17 +212,15 @@ beschliesst:
 
 ###### § 28 Gültige Wahlzettel
 
-<sup>1</sup> Gültig sind alle Wahlzettel, die den Namen einer oder eines Wählbaren enthalten. Finden sich auf den Wahlzetteln undeutlich geschriebene Namen, so hat bei der Entscheidung als Regel zu gelten, dass ausschliesslich solche Namen als gültige Stimmen zu zählen sind, die eindeutig eine bestimmte wählbare Person bezeichnen.
+<sup>1</sup> Gültig sind alle Wahlzettel, die den Namen einer oder eines Wählbaren enthalten bzw. deren Namen auf den Stimmbogen gemäss § 17a der Ordnung angekreuzt oder auf den leeren Linien eingetragen sind. Finden sich auf den Wahlzetteln undeutlich geschriebene Namen, werden ausschliesslich solche Namen als gültige Stimmen gezählt, die eindeutig eine bestimmte wählbare Person bezeichnen. \*
 
 <sup>2</sup> Nicht näher bezeichnete Namen, die auf mehrere Wählbare bezogen werden können, sind nur dann als gültige Stimmen zu zählen, wenn nur eine Wählbare oder ein Wählbarer dieses Namens für die betreffende Wahl vorgeschlagen ist.
 
 <sup>3</sup> Wenn z.B. mehrere «Müller» vorgeschlagen sind, so ist eine Stimme, die nur auf «Müller» lautet, ungültig; ist dagegen nur eine Person namens «Müller» vorgeschlagen, so ist eine solche Stimme gültig.
 
-<sup>4</sup> Leere Wahlzettel bei Majorzwahlen sind gültig.
+<sup>4</sup> … \*
 
-###### § 29 Ungültige Wahlzettel
-
-<sup>1</sup> Die gemäss § 11 der Ordnung der politischen Rechte ungültigen Wahlzettel sind als solche zu überschreiben und in einem unverschlossenen Couvert dem Schlussprotokoll beizulegen.
+###### § 29 \* …
 
 ###### § 30 Leere Wahlzettel
 
@@ -256,7 +292,7 @@ beschliesst:
 
 ###### § 43 Feststellung der Stimmenzahl
 
-<sup>1</sup> Das Wahlbüro hat festzustellen, wieviele Stimmen auf jeden Namen entfallen sind. Enthält ein Wahlzettel weniger gültige Stimmen, als Behördenmitglieder zu wählen sind, so werden alle aufgeführten gültigen Namen als Stimmen gezählt; enthält er mehr gültige Namen, als Behördenmitglieder zu wählen sind, so werden die überzähligen Namen gestrichen.
+<sup>1</sup> Das Wahlbüro stellt fest, wie viele Stimmen auf jeden Namen entfallen sind. Enthält ein Wahlzettel weniger gültige Stimmen, als Behördenmitglieder zu wählen sind, so werden alle aufgeführten gültigen Namen als Stimmen gezählt. Enthält ein Wahlzettel mehr gültige Namen, als Behördenmitglieder zu wählen sind, ist er ungültig. \*
 
 <sup>2</sup> Die Feststellung der überzähligen Stimmen hat in der Weise zu geschehen, dass die auf den Wahlzetteln aufgeführten Namen von oben nach unten gezählt werden, bis die Zahl der zu wählenden Behördenmitglieder erreicht ist.
 
@@ -305,19 +341,39 @@ KB 23.04.1997
 | 30.11.2010 | 01.01.2011 | § 6 Abs. 1<sup>bis</sup> | eingefügt | - |
 | 30.11.2010 | 01.01.2011 | § 12 | aufgehoben | - |
 | 30.11.2011 | 01.01.2011 | § 6 Abs. 1 | geändert | - |
+| 26.05.2015 | 11.06.2015 | Ingress | geändert | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 1a | eingefügt | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 11 Abs. 1 | geändert | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 11 Abs. 2 | eingefügt | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 11 Abs. 3 | eingefügt | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 11a | eingefügt | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 11b | eingefügt | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 11c | eingefügt | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 28 Abs. 1 | geändert | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 28 Abs. 4 | aufgehoben | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 29 | aufgehoben | KB 10.06.2015 |
+| 26.05.2015 | 11.06.2015 | § 43 Abs. 1 | geändert | KB 10.06.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.03.1997 | 24.04.1997 | Erstfassung | KB 23.04.1997 |
+| Ingress | 26.05.2015 | 11.06.2015 | geändert | KB 10.06.2015 |
 | § 1 | 06.12.2005 | 01.01.2006 | totalrevidiert | - |
+| § 1a | 26.05.2015 | 11.06.2015 | eingefügt | KB 10.06.2015 |
 | § 2 | 30.11.2010 | 01.01.2011 | totalrevidiert | - |
 | § 6 Abs. 1 | 30.11.2011 | 01.01.2011 | geändert | - |
 | § 6 Abs. 1<sup>bis</sup> | 30.11.2010 | 01.01.2011 | eingefügt | - |
 | § 8 Abs. 1 | 06.12.2005 | 01.01.2006 | geändert | - |
 | § 8 Abs. 4 | 06.12.2005 | 01.01.2006 | geändert | - |
 | § 8 Abs. 5 | 06.12.2005 | 01.01.2006 | geändert | - |
+| § 11 Abs. 1 | 26.05.2015 | 11.06.2015 | geändert | KB 10.06.2015 |
+| § 11 Abs. 2 | 26.05.2015 | 11.06.2015 | eingefügt | KB 10.06.2015 |
+| § 11 Abs. 3 | 26.05.2015 | 11.06.2015 | eingefügt | KB 10.06.2015 |
+| § 11a | 26.05.2015 | 11.06.2015 | eingefügt | KB 10.06.2015 |
+| § 11b | 26.05.2015 | 11.06.2015 | eingefügt | KB 10.06.2015 |
+| § 11c | 26.05.2015 | 11.06.2015 | eingefügt | KB 10.06.2015 |
 | § 12 | 30.11.2010 | 01.01.2011 | aufgehoben | - |
 | § 13 Abs. 1 | 06.12.2005 | 01.01.2006 | geändert | - |
 | § 18 | 06.12.2005 | 01.01.2006 | aufgehoben | - |
@@ -325,7 +381,11 @@ KB 23.04.1997
 | § 20 | 06.12.2005 | 01.01.2006 | aufgehoben | - |
 | § 21 | 06.12.2005 | 01.01.2006 | aufgehoben | - |
 | § 22 | 06.12.2005 | 01.01.2006 | aufgehoben | - |
+| § 28 Abs. 1 | 26.05.2015 | 11.06.2015 | geändert | KB 10.06.2015 |
+| § 28 Abs. 4 | 26.05.2015 | 11.06.2015 | aufgehoben | KB 10.06.2015 |
+| § 29 | 26.05.2015 | 11.06.2015 | aufgehoben | KB 10.06.2015 |
+| § 43 Abs. 1 | 26.05.2015 | 11.06.2015 | geändert | KB 10.06.2015 |
 
-[^1]: SG RiE 132.100.
+[^1]: RiE 132.100.
 [^2]: § 14 Abs 1 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
 [^3]: Wirksam seit 24. 4. 1997.
