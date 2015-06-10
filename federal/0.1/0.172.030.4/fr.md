@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2013-04-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20130410/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20130410-fr-pdf-a.pdf"
+version: "2015-06-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20150611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20150611-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 10 avril 2013)
+(Etat le 11 juin 2015)
 
 Les Etats signataires de la présente Convention,
 Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des
@@ -72,7 +72,7 @@ Art. 1 al. 1 de l’AF du 27 avril 1972 (RO 1973 346)
 
 0.172.030.4
 
-Légalisation
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
 La légalisation au sens de la présente Convention ne recouvre que la formalité par
 laquelle les agents diplomatiques ou consulaires du pays sur le territoire duquel
@@ -109,7 +109,8 @@ autorités.
 
 2
 
-Suppression pour les actes publics étrangers
+Suppression de l’exigence de la légalisation
+pour les actes publics étrangers. Conv.
 
 0.172.030.4
 
@@ -123,7 +124,8 @@ le numéro d’ordre et la date de l’apostille,
 b)
 
 le nom du signataire de l’acte public et la qualité en laquelle il a agi, ou, pour
-les actes non signés, l’indication de l’autorité qui a apposé le sceau ou timbre.
+les actes non signés, l’indication de l’autorité qui a apposé le sceau ou
+timbre.
 
 A la demande de tout intéressé, l’autorité qui a délivré l’apostille est tenue de vérifier si les inscriptions portées sur l’apostille correspondent à celles du registre ou du
 fichier.
@@ -153,7 +155,7 @@ auprès du Ministère des Affaires Etrangères des Pays-Bas.
 
 0.172.030.4
 
-Légalisation
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
 L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats
 contractants qui n’auront pas élevé d’objection à son encontre dans les six mois
@@ -202,7 +204,8 @@ c)
 la date à laquelle la présente Convention entrera en vigueur conformément
 aux dispositions de l’art. 11, al. 1;
 
-Suppression pour les actes publics étrangers
+Suppression de l’exigence de la légalisation
+pour les actes publics étrangers. Conv.
 
 d)
 
@@ -231,7 +234,7 @@ l’Irlande, à l’Islande, au Liechtenstein et à la Turquie.
 
 0.172.030.4
 
-Légalisation
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
 Annexe
 
@@ -283,14 +286,17 @@ Sceau/timbre:
 
 0.172.030.4
 
-Suppression pour les actes publics étrangers
+Suppression de l’exigence de la légalisation
+pour les actes publics étrangers. Conv.
 
 Liste des autorités de la Suisse compétentes pour délivrer l’apostille
 prévue par la Convention supprimant l’exigence de la légalisation des
 actes publics étrangers
 Approuvée par le Conseil fédéral le 21 décembre 1972
+
 A. Autorité de la Confédération:
 La Chancellerie fédérale
+
 B. Autorités cantonales:
 Canton de Zurich:
 Canton de Berne:
@@ -349,23 +355,23 @@ La Chancellerie d’Etat
 
 RO 1973 354, 1982 155, 2003 2401, 2008 85, 2009 1657
 2
-La désignation a été adaptée en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur
+La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
 les publications officielles (RS 170.512).
 3
-La désignation a été adaptée en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur
+La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
 les publications officielles (RS 170.512).
 4
-La désignation a été adaptée en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur
+La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
 les publications officielles (RS 170.512).
 5
-La désignation a été adaptée en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur
+La désignation a été adaptée en application de l’art. 12 al. 2 de la loi du 18 juin 2004 sur
 les publications officielles (RS 170.512).
 
 7
 
 0.172.030.4
 
-Légalisation
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
 Liste des autorités étrangères compétentes pour délivrer l’apostille
 en vertu de l’art. 3, al. 1, de la Convention6
@@ -382,9 +388,10 @@ Direction du droit international public (DDIP), Section des traités internation
 
 0.172.030.4
 
-Suppression pour les actes publics étrangers
+Suppression de l’exigence de la légalisation
+pour les actes publics étrangers. Conv.
 
-Champ d’application le 10 avril 20137
+Champ d’application le 11 juin 20157
 Etats parties
 
 Ratification
@@ -403,6 +410,7 @@ Australie*
 Autriche
 Azerbaïdjan b
 Bahamas
+Bahreïn*
 Barbade
 Bélarus
 Belgique
@@ -411,23 +419,22 @@ Bosnie et Herzégovine*
 Botswana
 Brunéi
 Bulgarie
+Burundi c
 Cap-Vert
 Chine
-Hong Kong* c
-Macao d
+Hong Kong* d
+Macao e
 Chypre
 Colombie*
 Corée (Sud)
 Costa Rica
 Croatie
-Danemark e
+Danemark f
 Dominique
 El Salvador
 Equateur*
 Espagne*
 Estonie
-Etats-Unis*
-Fidji
 
 3 août
 3 septembre
@@ -440,6 +447,7 @@ Fidji
 14 novembre
 13 mai
 10 mai
+10 avril
 30 août
 16 juin
 11 décembre
@@ -448,6 +456,7 @@ Fidji
 16 septembre
 23 février
 1er août
+10 juin
 7 mai
 
 1994 A
@@ -461,6 +470,7 @@ Fidji
 1967
 2004 A
 1976 S
+2013 A
 1995 S
 1992 S
 1975
@@ -469,6 +479,7 @@ Fidji
 1968 S
 1987 A
 2000 A
+2014 A
 2009 A
 
 30 avril
@@ -482,6 +493,7 @@ Fidji
 13 janvier
 2 mars
 10 juillet
+31 décembre
 30 novembre
 31 mai
 9 février
@@ -490,6 +502,7 @@ Fidji
 30 septembre
 3 décembre
 29 avril
+13 février
 13 février
 
 1995
@@ -503,6 +516,7 @@ Fidji
 1968
 2005
 1973
+2013
 1966
 1992
 1976
@@ -511,6 +525,7 @@ Fidji
 1966
 1987
 2001
+2015
 2010
 
 12 juin
@@ -526,8 +541,6 @@ Fidji
 2 juillet
 27 juillet
 11 décembre
-24 décembre
-29 mars
 
 1985
 1999
@@ -542,8 +555,6 @@ Fidji
 2004 A
 1978
 2000 A
-1980 A
-1971 S
 
 1er juillet
 20 décembre
@@ -558,8 +569,6 @@ Fidji
 2 avril
 25 septembre
 30 septembre
-15 octobre
-10 octobre
 
 1997
 1999
@@ -574,8 +583,6 @@ Fidji
 2005
 1978
 2001
-1981
-1970
 
 7
 
@@ -583,7 +590,7 @@ Entrée en vigueur
 
 RO 1973 352, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175, 1986
 175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345,
-2010 4609, 2010 783, 2011 4609, 2013 1235.
+2010 4609, 2010 783, 2011 4609, 2013 1235, 2015 2121.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -591,20 +598,24 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.172.030.4
 
-Etats parties
+Légalisation. Responsabilité de l’Etat. Marchés publics
 
-Légalisation
+Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
+Etats-Unis*
+24 décembre
+Fidji
+29 mars
 Finlande
 27 juin
 France
 25 novembre
-Comores f
+Comores g
 25 novembre
 Guadeloupe
 25 novembre
@@ -616,7 +627,7 @@ Martinique
 25 novembre
 Nouvelle-Calédonie
 25 novembre
-Nouvelles Hébrides f
+Nouvelles Hébrides g
 (condominium
 franco-britannique)
 17 décembre
@@ -631,7 +642,7 @@ française des Somalis
 (aussi territoire français des Afars
 et des Issas ou Djibouti)
 25 novembre
-Géorgie* g
+Géorgie* h
 21 août
 Grèce
 19 mars
@@ -645,7 +656,7 @@ Iles Cook
 13 juillet
 Iles Marshall
 18 novembre
-Inde h
+Inde i
 26 octobre
 Irlande
 8 janvier
@@ -659,13 +670,13 @@ Japon
 28 mai
 Kazakhstan*
 5 avril
-Kirghizistan i
+Kirghizistan j
 15 novembre
 Lesotho
 24 avril
 Lettonie
 11 mai
-Libéria j
+Libéria k
 24 mai
 Liechtenstein
 19 juillet
@@ -679,14 +690,12 @@ Malawi
 24 février
 Malte
 12 juin
-Maurice
-20 décembre
-Mexique
-1er décembre
 10
 
 Entrée en vigueur
 
+1980 A
+1971 S
 1985
 1964
 1964
@@ -696,6 +705,8 @@ Entrée en vigueur
 1964
 1964
 
+15 octobre
+10 octobre
 26 août
 24 janvier
 24 janvier
@@ -705,6 +716,8 @@ Entrée en vigueur
 24 janvier
 24 janvier
 
+1981
+1970
 1985
 1965
 1965
@@ -754,8 +767,6 @@ Entrée en vigueur
 1993 S
 1967 A
 1967 A
-1968 S
-1994 A
 
 24 janvier
 14 mai
@@ -782,8 +793,6 @@ Entrée en vigueur
 17 septembre
 2 décembre
 3 mars
-12 mars
-14 août
 
 1965
 2007
@@ -810,12 +819,11 @@ Entrée en vigueur
 1991
 1967
 1968
-1968
-1995
 
 0.172.030.4
 
-Suppression pour les actes publics étrangers
+Suppression de l’exigence de la légalisation
+pour les actes publics étrangers. Conv.
 
 Etats parties
 
@@ -826,9 +834,11 @@ succession (S)
 
 Entrée en vigueur
 
-Moldova k
+Maurice
+Mexique
+Moldova l
 Monaco
-Mongolie l
+Mongolie m
 Monténégro
 Namibie
 Nicaragua
@@ -836,41 +846,40 @@ Nioué
 Norvège
 Nouvelle-Zélande*
 Oman
-Ouzbékistan m
+Ouzbékistan n
 Panama
+Paraguay o
 Pays-Bas
 Aruba
 Curaçao
 Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
-Pérou n
+Pérou p
 Pologne
 Portugal
 Territoires portugais
-République dominicaine o
+République dominicaine q
 République tchèque
 Roumanie
 Royaume-Uni
 Anguilla
 Bermudes
-Gibraltar p
+Gibraltar r
 Guernesey
-Guyane britannique f
+Guyane britannique g
 Ile de Man
 Iles Cayman
 Iles Falkland
-Iles Gilbert et Ellice f
-Iles Salomon britanniques f
+Iles Gilbert et Ellice g
+Iles Salomon britanniques g
 Iles Turques et Caïques
 Iles Vierges britanniques
 Jersey
 Montserrat
-Nouvelles-Hébrides f
-(condominium
-franco-britannique)
-Rhodésie du Sud f
 
+20 décembre
+1er décembre
 19 juin
 24 avril
 2 avril
@@ -883,10 +892,13 @@ Rhodésie du Sud f
 12 mai
 25 juillet
 30 octobre
+10 décembre
 9 août
 1er mars
 1er mars
 
+1968 S
+1994 A
 2006 A
 2002 A
 2009 A
@@ -899,10 +911,13 @@ Rhodésie du Sud f
 2011 A
 2011 A
 1990 A
+2013 A
 1965
 1967 A
 1967 A
 
+12 mars
+14 août
 16 mars
 1er novembre
 31 décembre
@@ -915,10 +930,13 @@ Rhodésie du Sud f
 30 janvier
 15 avril
 4 août
+30 août
 8 octobre
 30 avril
 30 avril
 
+1968
+1995
 2007
 2002
 2009
@@ -931,6 +949,7 @@ Rhodésie du Sud f
 2012
 2012
 1991
+2014
 1965
 1967
 1967
@@ -1034,24 +1053,23 @@ Rhodésie du Sud f
 1965
 1965
 1965
-
-24 février
-24 février
-
-1965 A
-1965 A
-
-25 avril
-25 avril
-
-1965
-1965
 11
 
 0.172.030.4
 
+Légalisation. Responsabilité de l’Etat. Marchés publics
+
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Nouvelles-Hébrides g
+(condominium
+franco-britannique)
+Rhodésie du Sud g
 Sainte-Hélène et dépendances
 (Ascension et Tristan da Cunha)
 Territoire antarctique
@@ -1078,24 +1096,20 @@ Ukraine
 Uruguay
 Vanuatu
 Venezuela
-*
-
-a
-b
-c
-
-d
-
-12
-
-Légalisation
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
 
 Entrée en vigueur
+
+24 février
+24 février
+
+1965 A
+1965 A
+
+25 avril
+25 avril
+
+1965
+1965
 
 24 février
 
@@ -1201,43 +1215,28 @@ Entrée en vigueur
 1980
 1999
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de la Conférence de la Haye:
 http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne et
-la Grèce.
-L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne.
-Du 25 avril 1965 jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur
-la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
-1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
-République populaire de Chine. En vertu de la déclaration chinoise du 12 juin 1985,
-la Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 4 février 1969 au 19 décembre 1999, la Convention était applicable à Macao sur la
-base d'une déclaration d'extension territoriale du Portugal. A partir du 20 décembre 1999,
-Macao est devenue une Régio administrative spéciale (RAS) de la République populaire
-de Chine. En vertu d’une déclaration de la République populaire de Chine du 10 déc.
-1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à
-partir du 20 déc. 1999.
+a L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne et la
+Grèce.
+b L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne.
+c L’adhésion du Burundi n’a pas été acceptée par l’Allemagne, l’Autriche, la Pologne et la
+République tchèque.
+d Du 25 avril 1965 jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la
+base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er
+juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
+République populaire de Chine. En vertu de la déclaration chinoise du 12 juin 1985, la
+Convention est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 
-Suppression pour les actes publics étrangers
+12
+
+Suppression de l’exigence de la légalisation
+pour les actes publics étrangers. Conv.
 
 Etats parties
-
-e
-f
-
-g
-h
-i
-j
-k
-l
-m
-n
-o
-p
 
 Ratification
 Adhésion (A)
@@ -1248,29 +1247,37 @@ succession (S)
 
 Entrée en vigueur
 
-La Convention ne s’applique pas au Groeland ni aux Iles Féroé.
-Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le maintien en
-vigueur de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
-République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les
-Iles Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues respectivement
-Kiribati (12 juillet 1979) et Tuvalu (1er oct. 1978); les Nouvelles Hébrides sont devenues
-la République de Vanuatu (30 juillet 1980); Sainte-Lucie (22 février 1979); la Rhodésie
-du Sud est devenue la République du Zimbabwe (18 avril 1980).
-L’adhésion de la Géorgie n’a pas été acceptée par la Grèce.
-L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne.
-L’adhésion du Kirghizistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche
+e
+
+Du 4 février 1969 au 19 décembre 1999, la Convention était applicable à Macao sur la base
+d'une déclaration d'extension territoriale du Portugal. A partir du 20 décembre 1999, Macao
+est devenue une Régio administrative spéciale (RAS) de la République populaire de Chine.
+En vertu d’une déclaration de la République populaire de Chine du 10 déc. 1999, la
+Convention est applicable à la Région administrative spéciale (RAS) de Macao à partir du
+20 déc. 1999.
+f La Convention ne s’applique pas au Groeland ni aux Iles Féroé.
+g Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le maintien en vigueur
+de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
+République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les Iles
+Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues respectivement Kiribati
+(12 juillet 1979) et Tuvalu (1er oct. 1978); les Nouvelles Hébrides sont devenues la
+République de Vanuatu (30 juillet 1980); Sainte-Lucie (22 février 1979); la Rhodésie du
+Sud est devenue la République du Zimbabwe (18 avril 1980).
+h L’adhésion de la Géorgie n’a pas été acceptée par la Grèce.
+i L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne.
+j L’adhésion du Kirghizistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche et
+la Grèce.
+k L’adhésion du Libéria n’a pas été acceptée par l’Allemagne et la Belgique.
+l L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
+m L’adhésion de la Mongolie n’a pas été acceptée par l’Allemagne, l’Autriche, la Belgique, la
+Finlande et la Grèce.
+n L’adhésion de l’Ouzbékistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche
 et la Grèce.
-L’adhésion du Libéria n’a pas été acceptée par l’Allemagne, la Belgique et les
-Etats-Unis.
-L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
-L’adhésion de la Mongolie n’a pas été acceptée par l’Allemagne, l’Autriche, la Belgique,
-la Finlande et la Grèce.
-L’adhésion de l’Ouzbékistan n’a pas été acceptée par la Belgique, l’Allemagne,
-l’Autriche et la Grèce.
-L’adhésion du Pérou n’a pas été acceptée par l’Allemagne et la Grèce.
-L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne,
-l’Autriche, la Belgique et les Pays-Bas.
-L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
+o L’adhésion du Paraguay n’a pas été acceptée par l’Allemagne.
+p L’adhésion du Pérou n’a pas été acceptée par la Grèce.
+q L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne, l’Autriche,
+la Belgique et les Pays-Bas.
+r L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
 
 13
 
@@ -1278,4 +1285,4 @@ L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
 
 14
 
-Légalisation
+Légalisation. Responsabilité de l’Etat. Marchés publics
