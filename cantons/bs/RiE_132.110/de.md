@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 132.110"
 title: "Reglement der politischen Rechte in der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/21650/de"
+version: "2015-06-11"
+source: "https://www.lexfind.ch/tolv/21654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4937"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ RiE 132.110
 
 Reglement der politischen Rechte in der Einwohnergemeinde
 Riehen
-Vom 18. März 1997 (Stand 1. Januar 2011)
+Vom 18. März 1997 (Stand 11. Juni 2015)
 Der Gemeinderat Riehen,
-gestützt auf die Ordnung der politischen Rechte in der Einwohnergemeinde Riehen vom 24. April 1996 1),
+gestützt auf die Ordnung der politischen Rechte in der Einwohnergemeinde Riehen vom 24. April 1996 1), 2)
 beschliesst:
 
 A. Allgemeine Bestimmungen
-§ 1. 2)
+§ 1. 3)
 
 Stimmabgabe
 
@@ -29,7 +29,20 @@ Die Stimmabgabe ist im Wahllokal Gemeindehaus sowie brieflich
 möglich.
 1
 
-§ 2. 3)
+§ 1a. 4)
+
+Stimmabgabe durch Dritte
+
+Die Stimmabgabe durch Dritte gemäss § 10 der Ordnung erfolgt mit
+einem besonderen Stimmrechtsausweis, der von der Gemeindeverwaltung unter Angabe des Hinderungsgrundes anzufordern ist.
+2
+Die mit der Stimmabgabe betraute Drittperson hat ihren Namen,
+ihre Wohnadresse sowie ihre Unterschrift auf dem besonderen Stimmrechtsausweis gemäss Abs. 1 zu vermerken und die Wahl- und Stimmzettel nach Anweisung der bzw. des Stimmberechtigten auszufüllen.
+3
+Die Drittperson bewahrt Stillschweigen über den Inhalt der empfangenen Anweisung.
+1
+
+§ 2. 5)
 
 Öffnungszeiten des Wahllokals
 
@@ -42,10 +55,29 @@ von 10.00 bis 12.00 Uhr geöffnet.
 Briefliche Stimmabgabe
 
 Die briefliche Stimmabgabe ist ab Erhalt der Wahl- und Abstimmungsunterlagen zulässig.
-2
+1
+
+RiE 132.100.
+Fassung vom 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+§ 1 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+4)
+Eingefügt am 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+5)
+§ 2 samt Titel in der Fassung des GB vom 30. 11. 2010 (wirksam seit 1. 1.
+2011).
+1)
+2)
+3)
+
+1
+
+RiE 132.110
+
+Riehen: Einwohnergemeinde
+
 Die Wahl- und Stimmzettel müssen bis 12.00 Uhr des Tages vor dem
 Wahl- und Abstimmungssonntag bei der Gemeindeverwaltung eingetroffen sein. Später eintreffende Wahl- und Stimmzettel bleiben unberücksichtigt.
-1
+2
 
 § 4.
 
@@ -56,21 +88,7 @@ Eintreffen bei der Gemeindeverwaltung bis zur Ermittlung der Wahlund Abstimmungs
 aufbewahrt.
 1
 
-1)
-2)
-3)
-
-SG RiE 132.100.
-§ 1 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-§ 2 samt Titel in der Fassung des GB vom 30. 11. 2010 (wirksam seit 1. 1.
-2011).
-
-1
-
-RiE 132.110
 § 5.
-
-Riehen: Einwohnergemeinde
 
 Anwesenheit der Mitglieder sowie der Sekretärinnen und
 Sekretäre des Wahlbüros
@@ -83,7 +101,7 @@ Die Gemeindeverwaltung verständigt sich rechtzeitig mit den Mitgliedern, den Se
 Entschädigung
 
 Die Mitglieder des Wahlbüros, die Sekretärinnen und Sekretäre sowie das Abwartspersonal werden für ihre Mitarbeit bei Wahlen und
-Abstimmungen wie folgt entschädigt: 4)
+Abstimmungen wie folgt entschädigt: 6)
 a)
 Mitglieder: pro Stunde CHF 35
 b)
@@ -91,7 +109,7 @@ Sekretärinnen, Sekretäre und Abwartspersonal für deren Mitarbeit ausserhalb d
 CHF 50
 1bis
 Die obligatorischen Sozialversicherungsleistungen werden von der
-Gemeinde übernommen. 5)
+Gemeinde übernommen. 7)
 2
 Die vom Gemeinderat als Vorstand bezeichneten Mitglieder und bei
 deren Verhinderung die Stellvertreterinnen und Stellvertreter werden
@@ -110,12 +128,24 @@ Ausbleiben der Sekretär oder die Sekretärin des Wahlbüros sorgt für
 die pünktliche Öffnung und Schliessung des Wahllokals.
 1
 
+6)
+7)
+
+2
+
+§ 6 Abs. 1 in der Fassung des GB vom 30. 11. 2011 (wirksam seit 1. 1. 2011).
+§ 6 Abs. 1bis eingefügt durch GB vom 30. 11. 2010 (wirksam seit 1. 1. 2011).
+
+Politische Rechte: Reglement
+
 § 8.
+
+RiE 132.110
 
 Ordnung im Wahllokal, unzulässige Beeinflussung der
 Stimmberechtigten
 
-Das Büro sorgt für die Ordnung im Wahllokal und in den unmittelbar dazu führenden Räumlichkeiten, einschliesslich Vorplatz. 6)
+Das Büro sorgt für die Ordnung im Wahllokal und in den unmittelbar dazu führenden Räumlichkeiten, einschliesslich Vorplatz. 8)
 2
 Es achtet darauf, dass die Stimmabgabe an der Urne durch die Berechtigten persönlich und geheim vor sich geht.
 3
@@ -125,31 +155,13 @@ Stimmhandlung und erstattet darüber dem Gemeinderat Bericht.
 Das Wahllokal ist so einzurichten, dass das Wahlgeheimnis strikte
 gewährt bleibt. Bei zu grossem Andrang der Wählerinnen und Wähler
 kann das Büro den Zutritt durch zeitweise Schliessung der Türen oder
-auf andere Weise unterbrechen. 7)
+auf andere Weise unterbrechen. 9)
 5
-Jede Propaganda sowie das Sammeln von Unterschriften für Initiativbegehren, Referenden usw. in und unmittelbar vor dem Wahllokal ist untersagt. 8)
-1
-
-§ 6 Abs. 1 in der Fassung des GB vom 30. 11. 2011 (wirksam seit 1. 1. 2011).
-§ 6 Abs. 1bis eingefügt durch GB vom 30. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 8 Abs. 1 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-7)
-§ 8 Abs. 4 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-8)
-§ 8 Abs. 5 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-4)
-5)
-6)
-
-2
-
-Politische Rechte: Reglement
-
-RiE 132.110
-
+Jede Propaganda sowie das Sammeln von Unterschriften für Initiativbegehren, Referenden usw. in und unmittelbar vor dem Wahllokal ist untersagt. 10)
+6
 Die Stimmenden dürfen nicht länger im Wahllokal verweilen, als zur
 Stimmabgabe nötig.
-6
+1
 
 § 9.
 1
@@ -160,7 +172,7 @@ Die Wahlkabine ist gut sichtbar und zugänglich aufzustellen.
 
 § 10.
 
-Wiederhandlung gegen eine Verfügung des Büros
+Widerhandlung gegen eine Verfügung des Büros
 
 Leistet jemand einer Verfügung des Büros nicht Folge, so ist ihm
 strafrechtliche Ahndung gemäss Art. 292 des Strafgesetzbuches anzudrohen.
@@ -170,12 +182,84 @@ strafrechtliche Ahndung gemäss Art. 292 des Strafgesetzbuches anzudrohen.
 
 Verkehr mit den Stimmenden
 
-Die Büromitglieder nehmen von den Stimmenden den Stimmrechtsausweis entgegen, stempeln den Stimm-bzw. den Wahlzettel auf der
-Rückseite ab und händigen ihnen diesen zum Einwurf in die Urne
-wieder aus.
+Die Mitglieder des Wahlbüros überwachen die persönliche Stimmabgabe und die Wahrung des Stimmgeheimnisses. 11)
+2
+Nach Entgegennahme der Stimmrechtsausweise werden die Wahlund Stimmzettel bzw. Stimmbogen gemäss § 17a der Ordnung abgestempelt und von den Stimmberechtigten in die Urnen gelegt. 12)
+3
+Wollen Stimmberechtigte ihre Wahl- und Stimmzettel durch einen
+Dritten ausfüllen lassen, muss sich ein Mitglied des Wahlbüros von ihrer Einschränkung im Sinn von § 10 der Ordnung überzeugen. 13)
 1
 
-§ 12. 9)
+§ 11a. 14)
+
+Öffnung der Urnen
+
+Nach der Schliessung des Wahllokals am Abstimmungssonntag werden die Wahl- und Stimmzettel bzw. Stimmbogen gemäss § 17a der
+Ordnung den Urnen entnommen und die Stempel überprüft.
+1
+
+§ 8 Abs. 1 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+§ 8 Abs. 4 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+§ 8 Abs. 5 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+11)
+Fassung vom 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+12)
+Eingefügt am 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+13)
+Eingefügt am 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+14)
+Eingefügt am 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+8)
+9)
+
+10)
+
+3
+
+RiE 132.110
+§ 11b. 15)
+
+Riehen: Einwohnergemeinde
+
+Ermittlung der brieflichen Stimmabgabe
+
+Am Abstimmungssamstag werden die brieflich eingegangenen Wahlund Stimmzettel bzw. Stimmbogen gemäss § 17a der Ordnung ab
+08.00 Uhr dem Stimmrechtsausweis entnommen und die Ergebnisse
+der brieflichen Stimmabgabe ermittelt und protokolliert.
+2
+Bei der Öffnung der Stimmrechtsausweise wird geprüft, ob pro Wahl
+oder Abstimmung nur je ein Wahl- und Stimmzettel enthalten ist.
+3
+Sind mehrere Wahl- und Stimmzettel zu einer Wahl oder Abstimmung mit gleichem Inhalt vorhanden, so wird nur ein Wahl- und
+Stimmzettel berücksichtigt. Der überzählige Wahl- und Stimmzettel
+wird als nicht berücksichtigt gekennzeichnet.
+4
+Ist der Inhalt der Wahl- und Stimmzettel ungleich, so werden alle
+betroffenen Wahl- und Stimmzettel im Sinn von § 12 der Ordnung als
+eine ungültige Stimme behandelt.
+1
+
+§ 11c. 16)
+
+Zweifelsfälle
+
+Ergeben sich anlässlich der Wahl- und Abstimmungshandlung Unklarheiten oder Zweifelsfragen bezüglich der Stimmrechtsausweise
+und der Wahl- und Stimmzettel bzw. Stimmbogen gemäss § 17a der
+Ordnung, so entscheidet die Leitung des Wahlbüros darüber.
+2
+In wichtigen Fragen trifft das ganze Büro mit Stimmenmehrheit den
+Entscheid. Bei Stimmengleichheit entscheidet die Leitung.
+3
+Die Entscheide nach Abs. 1 und 2 werden protokolliert.
+4
+Es wird jeweils ein Duplikat für die gemäss Abs. 1 und 2 als gültig erklärten Wahl- und Stimmzettel bzw. Stimmbogen erstellt, welches in
+der Ermittlung des Stimmergebnisses berücksichtigt und separat abgelegt wird.
+5
+Ungültige Stimm- und Wahlzettel bzw. Stimmbogen gemäss § 17a der
+Ordnung werden als solche gekennzeichnet und in einem unverschlossenen Couvert dem Schlussprotokoll beigelegt.
+1
+
+§ 12. 17)
 
 Protokoll
 
@@ -184,7 +268,7 @@ Protokoll
 Schlussprotokoll
 
 Nach Auszählung der Stimm- und Wahlzettel wird für das Wahllokal
-Gemeindehaus und für die brieflich Stimmenden sowie für jede Abstimmungsvorlage und jede Wahl getrennt ein Schlussprotokoll erstellt. 10)
+Gemeindehaus und für die brieflich Stimmenden sowie für jede Abstimmungsvorlage und jede Wahl getrennt ein Schlussprotokoll erstellt. 18)
 2
 Das Schlussprotokoll enthält:
 a)
@@ -197,9 +281,27 @@ d)
 die Anzahl der ungültigen Wahl- und Stimmzettel;
 e)
 die Anzahl der gültigen Wahl- und Stimmzettel;
+1
+
+Eingefügt am 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+Eingefügt am 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+§ 12 aufgehoben durch GB vom 30. 11. 2010 (wirksam seit 1. 1. 2011).
+18)
+§ 13 Abs. 1 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+15)
+16)
+17)
+
+4
+
+Politische Rechte: Reglement
+
+RiE 132.110
+
 f)
-die Anzahl der Ja- und Nein-Stimmen bei Abstimmungen;
 g)
+
+die Anzahl der Ja- und Nein-Stimmen bei Abstimmungen;
 das Ergebnis der Stichfrage bei Eventualabstimmungen nach
 § 25 der Ordnung der politischen Rechte;
 h)
@@ -211,24 +313,11 @@ Bei Majorzwahlen werden nicht vorgeschlagene Personen nur dann
 namentlich aufgeführt, wenn auf sie mindestens 20 Stimmen entfallen.
 4
 Das Schlussprotokoll ist vom Vorstand und einer Sekretärin oder einem Sekretär zu unterschreiben.
-1
-
-9)
-10)
-
-§ 12 aufgehoben durch GB vom 30. 11. 2010 (wirksam seit 1. 1. 2011).
-§ 13 Abs. 1 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-
-3
-
-RiE 132.110
 § 14.
-
-Riehen: Einwohnergemeinde
 
 Gesamtprotokoll
 
-Aus den Schlussprotokollen werden die Resultate zu einem Gesamtprotokoll zusammengezogen. 11)
+Aus den Schlussprotokollen werden die Resultate zu einem Gesamtprotokoll zusammengezogen. 19)
 2
 Die zusammengezogenen Resultate der Schlussprotokolle werden im
 Gesamtprotokoll ergänzt um die Angabe der Zahl der Stimmberechtigten und die errechnete Stimmbeteiligung.
@@ -264,38 +353,35 @@ einen besonderen Zusatz, der von mindestens drei Mitgliedern und einer Sekretär
 Weiterleiten der Wahl- und Abstimmungsakten
 
 Das Original des Schlussprotokolls sowie die verpackten und versiegelten Stimmrechtsausweise und Wahl- und Stimmzettel werden sofort nach Unterzeichnung des Schlussprotokolls der Gemeindeverwaltung zugestellt. Das Schlussprotokoll wird archiviert, die übrigen Unterlagen, namentlich die Wahl- und Stimmzettel, werden nach Validierung der Ergebnisse vernichtet.
-2
-Bei eidgenössischen und kantonalen Abstimmungen werden die Unterlagen gemäss den jeweiligen Weisungen der Staatskanzlei weiterbehandelt.
 1
 
-§ 18. 12)
-
-Urnen, Urnenschlüssel, Kontrollmarken
-
-§ 19. 13)
+19)
 
 § 14 Abs 1 in der Fassung des GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-§ 18 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-13)
-§ 19 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-11)
-12)
 
-4
-
-Politische Rechte: Reglement
+5
 
 RiE 132.110
 
-§ 20. 14)
+Riehen: Einwohnergemeinde
+
+Bei eidgenössischen und kantonalen Abstimmungen werden die Unterlagen gemäss den jeweiligen Weisungen der Staatskanzlei weiterbehandelt.
+2
+
+§ 18. 20)
+
+Urnen, Urnenschlüssel, Kontrollmarken
+
+§ 19. 21)
+§ 20. 22)
 
 Aufbewahrung der Urne
 
-§ 21. 15)
+§ 21. 23)
 
 Kontrollstempel
 
-§ 22. 16)
+§ 22. 24)
 
 Rückgabe der Urnenschlüssel, Kontrollstempel und
 Kontrollmarken
@@ -324,7 +410,24 @@ als zweite Vertreterin bzw. zweiter Vertreter. Jede Vertreterin bzw. jeder Vertr
 der Unterzeichnenden die zur Beseitigung von Anständen erforderlichen Erklärungen rechtsverbindlich abzugeben.
 1
 
+§ 18 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+§ 19 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+§ 20 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+23)
+§ 21 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+24)
+§ 22 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
+20)
+21)
+22)
+
+6
+
+Politische Rechte: Reglement
+
 § 25.
+
+RiE 132.110
 
 Gleiche Listenbezeichnungen
 
@@ -333,19 +436,7 @@ Vorschläge auf, die notwendigen Unterscheidungen anzubringen. Geschieht dies ni
 weitere besondere Ordnungsnummer unterschieden.
 1
 
-§ 20 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-§ 21 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-16)
-§ 22 aufgehoben durch GB vom 6. 12. 2005 (wirksam seit 1. 1. 2006).
-14)
-15)
-
-5
-
-RiE 132.110
 § 26.
-
-Riehen: Einwohnergemeinde
 
 Prüfung
 
@@ -372,7 +463,9 @@ Besondere Entscheide sind auf dem betreffenden Wahlzettel zu vermerken.
 
 Gültige Wahlzettel
 
-Gültig sind alle Wahlzettel, die den Namen einer oder eines Wählbaren enthalten. Finden sich auf den Wahlzetteln undeutlich geschriebene Namen, so hat bei der Entscheidung als Regel zu gelten, dass ausschliesslich solche Namen als gültige Stimmen zu zählen sind, die eindeutig eine bestimmte wählbare Person bezeichnen.
+Gültig sind alle Wahlzettel, die den Namen einer oder eines Wählbaren enthalten bzw. deren Namen auf den Stimmbogen gemäss § 17a
+der Ordnung angekreuzt oder auf den leeren Linien eingetragen sind.
+Finden sich auf den Wahlzetteln undeutlich geschriebene Namen, werden ausschliesslich solche Namen als gültige Stimmen gezählt, die eindeutig eine bestimmte wählbare Person bezeichnen. 25)
 2
 Nicht näher bezeichnete Namen, die auf mehrere Wählbare bezogen
 werden können, sind nur dann als gültige Stimmen zu zählen, wenn
@@ -381,18 +474,26 @@ nur eine Wählbare oder ein Wählbarer dieses Namens für die betreffende Wahl v
 Wenn z.B. mehrere «Müller» vorgeschlagen sind, so ist eine Stimme,
 die nur auf «Müller» lautet, ungültig; ist dagegen nur eine Person namens «Müller» vorgeschlagen, so ist eine solche Stimme gültig.
 4
-Leere Wahlzettel bei Majorzwahlen sind gültig.
+… 26)
 1
 
-§ 29.
+§ 29. 27)
 
 Ungültige Wahlzettel
 
-Die gemäss § 11 der Ordnung der politischen Rechte ungültigen
-Wahlzettel sind als solche zu überschreiben und in einem unverschlossenen Couvert dem Schlussprotokoll beizulegen.
-1
+Fassung vom 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+Aufgehoben am 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+27)
+Aufgehoben am 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+25)
+26)
 
+7
+
+RiE 132.110
 § 30.
+
+Riehen: Einwohnergemeinde
 
 Leere Wahlzettel
 
@@ -401,13 +502,7 @@ noch auf der Rückseite den Namen einer oder eines Wählbaren enthalten, sondern
 einen Strich oder eine Null angebracht hat.
 1
 
-6
-
-Politische Rechte: Reglement
-
 § 31.
-
-RiE 132.110
 
 Anzeige der Wahl
 
@@ -431,7 +526,8 @@ die zum Zwecke der mehrfachen Eintragung eines Kandidatennamens eine Wiederholun
 
 Änderung der Listenbezeichnung
 
-Den Wählerinnen und Wählern ist es auch gestattet, gedruckte Listenbezeichnungen und Ordnungsnummern zu streichen und durch andere zu ersetzen.
+Den Wählerinnen und Wählern ist es auch gestattet, gedruckte Listenbezeichnungen und Ordnungsnummern zu streichen und durch
+andere zu ersetzen.
 2
 Stimmen die Listennummern und die Listenbezeichnungen eines
 Wahlzettels nicht überein, so ist die angeführte Listenbezeichnung
@@ -458,28 +554,32 @@ festzustellen und zu protokollieren:
 die Zahl der abgegebenen Stimmrechtsausweise,
 2.
 die Zahl der gültigen, ungültigen und leeren Wahlzettel,
+1
+
+8
+
+Politische Rechte: Reglement
+
 3.
+
+§ 36.
+
+RiE 132.110
+
 die Zahl der gültigen Wahlzettel mit gleicher Überschrift und
 gleicher Ordnungsnummer, unterteilt nach unveränderten
 und veränderten Listen sowie die Gesamtzahl der Freien Listen.
-1
-
-7
-
-RiE 132.110
-§ 36.
-
-Riehen: Einwohnergemeinde
-
 Feststellung der Stimmenzahl
 
 Das Wahlbüro hat festzustellen, wieviele Stimmen auf jeden Namen
 entfallen sind. Enthält eine Liste weniger gültige Stimmen, als Mitglieder des Einwohnerrates zu wählen sind, so wird die Zahl der fehlenden Stimmen ermittelt und der von der Wählerin oder vom Wähler
 gewählten Liste als Listenstimmen zugezählt, sofern sie eine Listenbezeichnung oder Ordnungsnummer trägt.
 2
-Enthält eine Liste mehr gültige Stimmen, als Mitglieder des Einwohnerrates zu wählen sind, so werden die überzähligen Stimmen
-nicht gezählt. Die Feststellung der überzähligen Stimmen hat in der
-Weise zu geschehen, dass die auf den Wahlzetteln aufgeführten Namen nach Vertikalreihen, und zwar mit der ersten Reihe links begin nend, von oben nach unten gezählt werden, bis die Zahl der zu Wählenden erreicht ist.
+Enthält eine Liste mehr gültige Stimmen, als Mitglieder des Einwohnerrates zu wählen sind, so werden die überzähligen Stimmen nicht
+gezählt. Die Feststellung der überzähligen Stimmen hat in der Weise
+zu geschehen, dass die auf den Wahlzetteln aufgeführten Namen nach
+Vertikalreihen, und zwar mit der ersten Reihe links beginnend, von
+oben nach unten gezählt werden, bis die Zahl der zu Wählenden erreicht ist.
 3
 Stimmen für nicht auf einem Wahlvorschlag stehende Personen sind
 ungültig. Die entsprechenden Linien zählen als Listenstimmen, sofern
@@ -518,11 +618,11 @@ Gewählten auf, sich für das eine oder andere Amt sofort zu entscheiden. Für d
 des Einwohnerrates während der Amtsdauer gemäss § 62 der Ordnung der politischen Rechte.
 1
 
-8
-
-Politische Rechte: Reglement
+9
 
 RiE 132.110
+
+Riehen: Einwohnergemeinde
 
 III. Wahl der Gemeindepräsidentin oder des
 Gemeindepräsidenten und der weiteren Mitglieder des
@@ -547,10 +647,8 @@ kontrollieren.
 
 Feststellung der Stimmenzahl
 
-Das Wahlbüro hat festzustellen, wieviele Stimmen auf jeden Namen
-entfallen sind. Enthält ein Wahlzettel weniger gültige Stimmen, als Behördenmitglieder zu wählen sind, so werden alle aufgeführten gültigen
-Namen als Stimmen gezählt; enthält er mehr gültige Namen, als Be hördenmitglieder zu wählen sind, so werden die überzähligen Namen
-gestrichen.
+Das Wahlbüro stellt fest, wie viele Stimmen auf jeden Namen entfallen sind. Enthält ein Wahlzettel weniger gültige Stimmen, als Behördenmitglieder zu wählen sind, so werden alle aufgeführten gültigen
+Namen als Stimmen gezählt. Enthält ein Wahlzettel mehr gültige Namen, als Behördenmitglieder zu wählen sind, ist er ungültig. 28)
 2
 Die Feststellung der überzähligen Stimmen hat in der Weise zu geschehen, dass die auf den Wahlzetteln aufgeführten Namen von oben
 nach unten gezählt werden, bis die Zahl der zu wählenden Behördenmitglieder erreicht ist.
@@ -576,12 +674,17 @@ Für den zweiten Wahlgang werden den Stimmberechtigten neue
 Stimmrechtsausweise zugestellt zusammen mit einem leeren Wahlzettel und Wahlzetteln, auf welchen die Namen der rechtzeitig vorgeschlagenen Kandidatinnen und Kandidaten gedruckt sind.
 1
 
-9
+28)
 
-RiE 132.110
+Fassung vom 26. Mai 2015, wirksam seit 11. Juni 2015 (KB 10.06.2015)
+
+10
+
+Politische Rechte: Reglement
+
 § 45.
 
-Riehen: Einwohnergemeinde
+RiE 132.110
 
 Unvereinbarkeit
 
@@ -605,10 +708,10 @@ September 1986 aufgehoben.
 
 Inkrafttreten
 
-Dieses Reglement ist zu publizieren; es wird sofort wirksam. 17)
+Dieses Reglement ist zu publizieren; es wird sofort wirksam. 29)
 
-17)
+29)
 
 Wirksam seit 24. 4. 1997.
 
-10
+11
