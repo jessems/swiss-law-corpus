@@ -4,24 +4,76 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordinanza del 5 dicembre 2014 che istituisce provvedimenti nei confronti dello Yemen"
 lang: "it"
-version: "2015-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150505/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150505-it-pdf-a.pdf"
+version: "2015-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150612/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150612-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.179.8
 Ordinanza
 che istituisce provvedimenti nei confronti dello Yemen
-del 5 dicembre 2014 (Stato 5 maggio 2015)
+del 5 dicembre 2014 (Stato 12 giugno 2015)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge del 22 marzo 2002 sugli embarghi (LEmb)1;
-in esecuzione della risoluzione 2140 (2014)2 del Consiglio di sicurezza delle
-Nazioni Unite,
+visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
+in esecuzione delle risoluzioni 2140 (2014) e 2216 (2015)2 del
+Consiglio di sicurezza delle Nazioni Unite,3
 ordina:
 
 Sezione 1: Misure coercitive
-Art. 1
+Art. 14
+
+Divieto di fornire materiale d’armamento e materiale affine
+
+1 Sono vietati la vendita, la fornitura, l’esportazione e il transito di materiale d’arma-
+
+mento di ogni genere, comprese armi e munizioni, veicoli ed equipaggiamento
+militari, attrezzature paramilitari nonché relativi accessori e pezzi di ricambio:
+a.
+
+alle persone fisiche e giuridiche, ai gruppi e alle organizzazioni menzionati
+nell’allegato;
+
+b.
+
+alle persone fisiche e giuridiche, ai gruppi e alle organizzazioni che agiscono
+in nome o per conto delle persone, dei gruppi o delle organizzazioni di cui
+alla lettera a.
+
+2 Sono vietati la fornitura di servizi di ogni genere, compresi i servizi finanziari, i
+
+servizi di mediazione e la consulenza tecnica, così come la concessione di mezzi
+finanziari in relazione con la vendita, la fornitura, l’esportazione, il transito, la
+fabbricazione o l’impiego di materiale d’armamento di ogni genere, nonché la
+concessione di mezzi finanziari in relazione ad attività militari, compresa la messa a
+disposizione di mercenari armati alle persone fisiche e giuridiche, ai gruppi e alle
+organizzazioni di cui al capoverso 1.
+3 Sono fatte salve le disposizioni della legge del 13 dicembre 19965 sul controllo dei
+beni a duplice impiego e della legge del 13 dicembre 19966 sul materiale bellico.
+
+RU 2014 4555
+1
+RS 946.231
+2
+I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite possono essere
+consultati online all’indirizzo Internet: www.un.org > Peace and Security > Security
+Council > Documents > Resolutions.
+3
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
+(RU 2015 2031).
+4
+Introdotto dal n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015 (RU 2015 2031).
+5
+RS 946.202
+6
+RS 514.51
+
+1
+
+946.231.179.8
+Art. 1a7
+
+Commercio con l’estero
 
 Blocco degli averi e delle risorse economiche
 
@@ -69,21 +121,6 @@ tutelare interessi svizzeri.
 
 competenti del Dipartimento federale degli affari esteri e del Dipartimento federale
 delle finanze nonché, se del caso, previa notificazione al competente Comitato del
-
-RU 2014 4555
-1
-RS 946.231
-2
-I testi delle risoluzioni del Consiglio di sicurezza delle Nazioni Unite sono consultabili
-online all’indirizzo Internet: www.un.org > Peace and Security > Security Council >
-Documents > Resolutions
-
-1
-
-946.231.179.8
-
-Commercio con l’estero
-
 Consiglio di sicurezza dell’ONU e, se applicabili, in conformità delle decisioni di
 tale Comitato.
 Art. 2
@@ -91,6 +128,11 @@ Art. 2
 Definizioni
 
 Ai sensi della presente ordinanza si intende per:
+
+7
+
+2
+
 a.
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
@@ -103,6 +145,12 @@ b.
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
 l’utilizzazione degli averi, fatte salve le normali operazioni amministrative
 effettuate dagli istituti finanziari;
+
+Originario art. 1.
+
+Provvedimenti nei confronti dello Yemen. O
+
+946.231.179.8
 
 c.
 
@@ -125,7 +173,7 @@ Divieto di entrata e di transito
 o il transito in Svizzera sono vietati alle persone fisiche elencate
 nell’allegato.
 
-2 La Segreteria di Stato della migrazione (SEM)3 può concedere deroghe:
+2 La Segreteria di Stato della migrazione (SEM)8 può concedere deroghe:
 
 a.
 
@@ -141,21 +189,7 @@ Art. 4
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione del blocco degli averi e delle risorse economiche
-
-di cui all’articolo 1.
-3
-
-2
-
-La desigazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
-1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
-
-Provvedimenti nei confronti dello Yemen. O
-
-946.231.179.8
-
+1 La SECO sorveglia l’esecuzione delle misure di cui agli articoli 1 e 1a.9
 2 La SEM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 3.
@@ -171,10 +205,30 @@ Art. 5
 
 Dichiarazioni obbligatorie
 
-1 Le persone fisiche e le istituzioni che detengono o amministrano averi oppure sono
+1 Le persone e le istituzioni che detengono o amministrano averi oppure sono a
 
-a conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 1 capoverso 1, sono tenute a dichiararli senza
-indugio alla SECO.
+conoscenza di risorse economiche presumibilmente rientranti nel campo d’applicazione del blocco di cui all’articolo 1a capoverso 1 sono tenute a dichiararlo senza
+indugio alla SECO.10
+
+8
+
+9
+10
+
+La desigazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
+(RU 2015 2031).
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
+(RU 2015 2031).
+
+3
+
+946.231.179.8
+
+Commercio con l’estero
+
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
 
 averi e delle risorse economiche bloccati.
@@ -182,7 +236,7 @@ Art. 6
 
 Disposizioni penali
 
-1 Chiunque viola gli articoli 1 o 3 è punito conformemente all’articolo 9 LEmb.
+1 Chiunque viola gli articoli 1, 1a o 3 è punito conformemente all’articolo 9 LEmb.11
 2 Chiunque viola l’articolo 5 è punito conformemente all’articolo 10 LEmb.
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
@@ -201,24 +255,35 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 5 dicembre 2014 alle ore 18.00.
 
-3
+11
+
+4
+
+Nuovo testo giusta il n. I dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
+(RU 2015 2031).
+
+Provvedimenti nei confronti dello Yemen. O
+
+946.231.179.8
+Allegato12
+(art. 1 cpv. 1 e 2, 1a cpv. 1 e 3 cpv. 1)
+
+Persone fisiche e giuridiche, gruppi e organizzazioni soggetti alle
+sanzioni finanziarie, al divieto di entrata e di transito e al divieto
+di fornire materiale d’armamento
+
+12
+
+Aggiornato dal n. II dell’O del 12 giu. 2015, in vigore dal 12 giu. 2015
+(RU 2015 2031). L’all. e le sue mod. non è pubblicato nella RU (RU 2014 4555, 2015
+1281). È possibile ordinare il contenuto dell’all presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+
+5
 
 946.231.179.8
 
+6
+
 Commercio con l’estero
-
-Allegato4
-(art. 1 cpv. 1 e art. 3 cpv. 1)
-
-Persone fisiche soggette alle sanzioni finanziarie e al
-divieto di entrata e di transito, nonché imprese e organizzazioni
-soggette alle sanzioni finanziarie
-
-4
-
-4
-
-L’all. e le sue mod. non è pubblicato nella RU (RU 2014 4555 e 2015 1281). È possibile
-ordinare il contenuto dell’all presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi.
