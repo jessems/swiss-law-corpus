@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Ordonnance du 5 décembre 2014 instituant des mesures à l'encontre du Yémen"
 lang: "fr"
-version: "2015-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150505/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150505-fr-pdf-a.pdf"
+version: "2015-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150612-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,18 +14,73 @@ instituant des mesures à l’encontre du Yémen
 
 946.231.179.8
 
-du 5 décembre 2014 (Etat le 5 mai 2015)
+du 5 décembre 2014 (Etat le 12 juin 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
-en exécution de la résolution 2140 (2014)2 du Conseil de sécurité des Nations Unies,
+en exécution des résolutions 2140 (2014) et 2216 (2015)2 du Conseil de sécurité
+des Nations Unies,3
 arrête:
 
 Section 1
 
 Mesures de coercition
 
-Art. 1
+Art. 14
+
+Interdiction de fournir de l’équipement militaire et
+des biens similaires
+
+1 La vente, la fourniture, l’exportation et le transit de biens d’équipement militaires
+de toute sorte, y compris les armes et les munitions, les véhicules et les équipements
+militaires, le matériel paramilitaire, de même que leurs accessoires et pièces de
+rechange sont interdits:
+
+a.
+
+aux personnes physiques et morales, groupes et entités cités dans l’annexe;
+
+b.
+
+aux personnes physiques et morales, groupes et entités agissant au nom ou
+sur instruction des personnes physiques et morales, groupes et entités visés à
+la let. a.
+
+2 La fourniture de services de toute sorte, y compris les services financiers, les
+
+services de courtage et la formation technique, ainsi que l’octroi de moyens financiers liés à la vente, à la fourniture, à l’exportation, au transit, à la fabrication ou à
+l’utilisation de biens d’équipement militaires de toute sorte, de même que l’octroi de
+moyens financiers liés à des activités militaires, y compris la mise à disposition de
+mercenaires armés, aux personnes physiques et morales, groupes et entités visés à
+l’al. 1 sont interdits.
+3 Les dispositions de la loi du 13 décembre 1996 sur le contrôle des biens5 et de la
+
+loi fédérale du 13 décembre 1996 sur le matériel de guerre6 sont réservées.
+
+RO 2014 4555
+1
+RS 946.231
+2
+Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en
+ligne à l’adresse: www.un.org/fr > Paix et sécurité > Conseil de sécurité > Documents >
+Résolutions.
+3
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015
+(RO 2015 2031).
+4
+Introduit par le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015
+(RO 2015 2031).
+5
+RS 946.202
+6
+RS 514.51
+
+1
+
+946.231.179.8
+Art. 1a7
+
+Commerce extérieur
 
 Gel des avoirs et des ressources économiques
 
@@ -72,25 +127,16 @@ de sauvegarder les intérêts de la Suisse.
 4 Le SECO délivre les autorisations au sens de l’al. 3, après avoir consulté les offices
 
 compétents du Département fédéral des affaires étrangères et du Département fédéral des finances, et, le cas échéant, après notification au comité compétent du Conseil de sécurité de l’ONU et en conformité avec les décisions dudit comité.
-
-RO 2014 4555
-1
-RS 946.231
-2
-Les textes des résolutions du Conseil de sécurité des Nations Unies sont accessibles en
-ligne à l’adresse: www.un.org/fr > Paix et sécurité > Conseil de sécurité > Documents >
-Résolutions.
-
-1
-
-946.231.179.8
 Art. 2
-
-Commerce extérieur
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
+
+7
+
+2
+
 a.
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
@@ -108,6 +154,12 @@ gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
 l’utilisation des avoirs, à l’exception des actions administratives normales
 effectuées par des instituts financiers;
 
+Anciennement art. 1
+
+Mesures à l’encontre du Yémen. O
+
+946.231.179.8
+
 c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
@@ -124,7 +176,7 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 1 L’entrée en Suisse et le transit par la Suisse sont interdits aux personnes physiques
 
 citées dans l’annexe.
-2 Le Secrétariat d’Etat aux migrations (SEM)3 peut accorder des dérogations:
+2 Le Secrétariat d’Etat aux migrations (SEM)8 peut accorder des dérogations:
 
 a.
 
@@ -143,22 +195,7 @@ Art. 4
 
 Contrôle et exécution
 
-1 Le SECO surveille l’exécution du gel des avoirs et des ressources économiques
-
-prévu à l’art. 1.
-
-3
-
-2
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RS 170.512.1). Il a
-été tenu compte de cette mod. dans tout le texte.
-
-Mesures à l’encontre du Yémen. O
-
-946.231.179.8
-
+1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 et 1a.9
 2 Le
 
 SEM surveille l’exécution de l’interdiction d’entrée et de transit prévue à
@@ -176,18 +213,36 @@ Déclaration obligatoire
 1 Les personnes ou les institutions qui détiennent ou gèrent des avoirs ou qui ont
 
 connaissance de ressources économiques dont il faut admettre qu’ils tombent sous le
-coup du gel des avoirs prévu à l’art. 1, al. 1, doivent les déclarer sans délai au
-SECO.
+coup du gel des avoirs prévu à l’art. 1a, al. 1, doivent le déclarer sans délai au
+SECO.10
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
+8
+
+9
+10
+
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2014 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015
+(RO 2015 2031).
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015
+(RO 2015 2031).
+
+3
+
+946.231.179.8
 Art. 6
+
+Commerce extérieur
 
 Dispositions pénales
 
-1 Quiconque viole les dispositions des art. 1 ou 3 est puni conformément à l’art. 9
+1 Quiconque viole les dispositions des art. 1, 1a ou 3 est puni conformément à
 
-LEmb.
+l’art. 9 LEmb.11
 2 Quiconque viole les dispositions de l’art. 5 est puni conformément à l’art. 10
 
 LEmb.
@@ -211,23 +266,35 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 5 décembre 2014 à 18 heures.
 
-3
+11
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015
+(RO 2015 2031).
+
+Mesures à l’encontre du Yémen. O
+
+946.231.179.8
+Annexe12
+(art. 1, al. 1 et 2, 1a, al. 1, et 3, al. 1)
+
+Personnes physiques et morales, groupes et entités visés par les
+sanctions financières, par l’interdiction d’entrée et de transit et
+par l’interdiction de fournir de l’équipement militaire
+
+12
+
+Mise à jour selon le ch. II de l’O du 12 juin 2015, en vigueur depuis le 12 juin 2015
+(RO 2015 2031). Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 4555,
+2015 1281 2031). Le texte de l’annexe peut être commandé au SECO, secteur Sanctions,
+Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique
+économique extérieure > Sanctions/Embargos.
+
+5
 
 946.231.179.8
 
+6
+
 Commerce extérieur
-
-Annexe4
-(art. 1, al. 1, et 3, al. 1)
-
-Personnes physiques visées par les sanctions financières et par
-l’interdiction d’entrée et de transit, et entreprises et entités visées
-par les sanctions financières
-
-4
-
-4
-
-Cette annexe et ses mod. ne sont pas publiées au RO (RO 2014 4555, 2015 1281). Le
-texte de l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36,
-3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions/Embargos.
