@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "414.110"
 title: "Regolamento della Legge sulle scuole medie superiori"
 lang: "it"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/124751/it"
+version: "2015-06-12"
+source: "https://www.lexfind.ch/tolv/124759/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22386"
 format: "pdf"
 ---
@@ -25,8 +25,8 @@ Direzione generale dell’insegnamento
 Direzione generale dell’insegnamento
 3
 Art. 1
-La direzione generale delle scuole medie superiori (SMS) spetta al Consiglio di Stato che la
-esercita per mezzo del Dipartimento competente (detto in seguito Dipartimento). Nell’ambito del
+La direzione generale delle scuole medie superiori (SMS) spetta al Consiglio di Stato che
+la esercita per mezzo del Dipartimento competente (detto in seguito Dipartimento). Nell’ambito del
 Dipartimento, l’Ufficio dell’insegnamento medio superiore (UIMS) della Divisione della scuola svolge in
 particolare le seguenti funzioni:
 a) sovrintende all’insegnamento nelle SMS;
@@ -111,10 +111,10 @@ c) vigilanza di carattere scientifico e didattico sull’insegnamento svolto dai
 Compiti
 Art. 11
 Per lo svolgimento delle loro funzioni gli esperti:
-a) seguono regolarmente l’attività dei docenti ed esaminano con loro i problemi dell’insegnamento; le
-visite in classe sono seguite da un colloquio con il docente;
-b) promuovono incontri con i gruppi disciplinari per lo scambio di informazioni e di esperienze e per il
-coordinamento dell’attività didattica;
+a) seguono regolarmente l’attività dei docenti ed esaminano con loro i problemi dell’insegnamento;
+le visite in classe sono seguite da un colloquio con il docente;
+b) promuovono incontri con i gruppi disciplinari per lo scambio di informazioni e di esperienze e per
+il coordinamento dell’attività didattica;
 c) contribuiscono all’aggiornamento scientifico dei docenti, in particolare promovendo corsi di cui
 assicurano la direzione scientifica;
 d) redigono alla fine dell’anno scolastico un rapporto sui docenti incaricati, a norma di legge; il
@@ -159,11 +159,14 @@ Il piano degli studi e le norme specifiche relative all’ammissione e alla prom
 contenuti nei regolamenti degli studi dei singoli istituti e precisamente:
 Regolamento degli studi liceali,
 Regolamento degli studi della Scuola cantonale di commercio.
+Convitti e mense
+Art. 15a8 Il Dipartimento adotta le direttive necessarie alla gestione di convitti, case dello studente e
+mense.
 TITOLO III
 I docenti
 Art. 16
 
-8
+9
 
 …
 
@@ -173,7 +176,7 @@ Qualità
 1È considerato studente di scuola media superiore chi è iscritto ad un istituto in qualità di
 Art. 17
 studente regolare, di uditore o di ospite.
-2…9
+2…10
 Diritti
 Art. 18
 Nello spirito e nelle forme istituzionali e organizzative previste dalle leggi e dai regolamenti,
@@ -185,24 +188,26 @@ lavoro e dell’intera comunità scolastica.
 Art. 19
 quanto concerne la sua situazione scolastica, di ottenere una valutazione equa e motivata del suo
 profitto, nonché di chiedere alla direzione di intervenire nel caso in cui gli sia stato recato pregiudizio.
-2Egli può contestare le note finali e la mancata promozione secondo la procedura prevista dalla Legge
-10
-della scuola ed il relativo Regolamento di applicazione.
-
-Doveri
 
 6
 
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 8
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Art. introdotto dal R 10.6.2015; in vigore dal 12.6.2015 - BU 2015, 302.
 9
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 10
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 7
 
+2Egli può contestare le note finali e la mancata promozione secondo la procedura prevista dalla Legge
+
+della scuola ed il relativo Regolamento di applicazione.
+
+11
+
+Doveri
 Art. 20
 Lo studente è tenuto all’osservanza delle leggi, dei regolamenti e delle disposizioni
 dell’autorità scolastica. Egli è inoltre tenuto ad una condotta e a un comportamento corretti nei
@@ -213,18 +218,19 @@ Un allievo è ammesso in qualità di studente regolare quando è in possesso dei
 dei titoli di studio previsti dalla legge e dai regolamenti o quando, in mancanza dei titoli di studio, ha
 superato gli esami di ammissione prescritti dai regolamenti dei singoli istituti.
 Uditore:
-11
-a) statuto di uditore
 12
-1Il Dipartimento, sentita la direzione dell’istituto, può concedere lo statuto di uditore,
-Art. 22
-limitatamente ai primi tre anni delle scuole medie superiori, a studenti in possesso dei requisiti formali
-previsti per l’accesso agli esami di ammissione, ma che per il precedente curricolo scolastico non sono
+a) statuto di uditore
 13
-in grado di affrontarli o superarli.
+1
+Art. 22
+Il Dipartimento, sentita la direzione dell’istituto, può concedere lo statuto di uditore,
+limitatamente ai primi tre anni delle scuole medie superiori, a studenti in possesso dei requisiti formali
+previsti per l’accesso agli esami di ammissione, ma che per il precedente curricolo scolastico non
+14
+sono in grado di affrontarli o superarli.
 2Lo statuto di uditore può essere concesso dall’Ufficio dell’insegnamento medio superiore anche a
 giovani con un curricolo scolastico particolare, non previsto dai regolamenti degli studi liceali e della
-14
+15
 Scuola cantonale di commercio.
 3Lo studente in possesso dei requisiti previsti dai regolamenti per l’iscrizione agli esami di ammissione
 può essere ammesso dalla direzione dell’istituto, in qualità di uditore, alla classe che precede quella
@@ -236,43 +242,46 @@ l’uditorato anche nella quarta classe.
 5Lo studente ammesso quale uditore al terzo o al quarto anno deve sostenere, entro fine maggio, un
 esame scritto e/o orale nelle materie nelle quali è già stata assegnata la nota di maturità.
 b) obblighi dell’uditore
-15
-Art. 22a L’uditore è tenuto agli stessi obblighi di frequenza e di lavoro scolastico previsti per gli allievi
-regolari e la sua prestazione è valutata nello stesso modo.
-c) passaggio alla classe precedente
 16
+Art. 22a L’uditore è tenuto agli stessi obblighi di frequenza e di lavoro scolastico previsti per gli
+allievi regolari e la sua prestazione è valutata nello stesso modo.
+c) passaggio alla classe precedente
+17
 Art. 22b Il consiglio di classe, nel corso dei primi mesi di scuola, considera con l’uditore di cui ai
 capoversi 1, 2 e 4 del presente articolo l’opportunità di passare alla classe precedente a quella nella
 quale è stato iscritto.
 La decisione spetta alla direzione, sentito il consiglio di classe.
 d) passaggio allo statuto di studente regolare
-17
+18
 Art. 22c 1L’uditore che risulta promosso viene iscritto alla classe successiva in qualità di studente
 regolare.
 2L’uditore che non risulta promosso può ripetere l’anno in qualità di studente regolare.
-Ospite
-1Può essere iscritto in qualità di studente ospite presso un istituto di scuola media superiore
-Art. 23
-lo studente proveniente da un altro Cantone della Svizzera o da un’altra nazione intenzionato:
-a) a fare un’esperienza di studio nel Ticino;
 11
 
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 Nota marginale modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014,
 330; precedente modifica: BU 1992, 227.
-12
-Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 13
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 14
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+15
 Cpv. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 330;
 precedente modifica: BU 2003, 382.
-15
-Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 16
 Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 17
 Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+18
+Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+12
 
+Ospite
+1Può essere iscritto in qualità di studente ospite presso un istituto di scuola media
+Art. 23
+superiore lo studente proveniente da un altro Cantone della Svizzera o da un’altra nazione
+intenzionato:
+a) a fare un’esperienza di studio nel Ticino;
 b) a presentarsi agli esami di ammissione previsti dai regolamenti.
 2Lo studente ospite può essere accettato anche nel corso dell’anno. La direzione concorderà con lui il
 piano degli studi, il periodo di frequenza e gli obblighi ivi connessi. Allo studente ospite non viene
@@ -287,74 +296,70 @@ Termini
 1Le iscrizioni devono pervenire alla segreteria dell’istituto entro il 30 giugno. Il termine vale
 Art. 25
 anche nel caso in cui soltanto più tardi potranno essere adempiute tutte le condizioni per la conferma
-dell’iscrizione, in particolare nel caso in cui il richiedente debba presentarsi agli esami di ammissione di
-fine agosto.
+dell’iscrizione, in particolare nel caso in cui il richiedente debba presentarsi agli esami di ammissione
+di fine agosto.
 2Le richieste motivate di cambiamento di scuola, di tipo e di curricolo ammesse dai Regolamenti degli
 studi, devono essere presentate per iscritto alle direzioni entro la prima settimana di settembre. La
 decisione spetta alle direzioni.
-3…18
+3…19
 Obbligo di frequenza
-19
+20
 Art. 26
 Lo studente è tenuto a frequentare regolarmente:
 a) i corsi obbligatori previsti dal piano delle lezioni settimanali secondo l’orario della propria classe;
 b) i corsi facoltativi o complementari ai quali si è iscritto;
-20
-c) …
 21
+c) …
+22
 d) le attività di approfondimento, culturali e speciali organizzate dall’istituto.
 Art. 27
 
-22
+23
 
 ...
 
 Dispensa dalle lezioni di educazione fisica
 1Lo studente può essere dispensato dalle lezioni di educazione fisica soltanto sulla base di
 Art. 28
-un certificato medico attestante, per motivi di salute, l’inidoneità o la temporanea incapacità a seguire il
-corso.
+un certificato medico attestante, per motivi di salute, l’inidoneità o la temporanea incapacità a seguire
+il corso.
 2La richiesta di dispensa, sia annuale, semestrale o temporanea, dev’essere presentata alla direzione
 dell’istituto accompagnata dal relativo certificato medico.
-3…23
+3…24
 Esonero dai corsi facoltativi o complementari
 Art. 29
 La direzione può autorizzare lo studente, su richiesta scritta e motivata, a interrompere la
 frequenza dei corsi facoltativi o complementari.
+
+19
+
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+21
+Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; precedente modifica: BU 1992,
+277.
+22
+Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; precedente modifica: BU
+1992, 277.
+23
+Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+24
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+20
+
 Assenze
 Art. 30
 La gestione delle assenze avviene secondo modalità stabilite dalle direzioni dei singoli
 istituti, fermo restando che:
 a) tutte le assenze devono essere registrate;
 b) in caso di assenza superiore ai 14 giorni è richiesto il certificato medico; per assenze inferiori o
-24
+25
 frequenti può essere richiesto il certificato medico.
-18
-
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
-20
-Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; precedente modifica: BU 1992,
-277.
-21
-Lett. modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; precedente modifica: BU 1992,
-277.
-22
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-23
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-19
-
-c)
-d)
-e)
-
-alla fine di ogni mese il docente di classe comunica per iscritto ai detentori dell’autorità parentale
+c) alla fine di ogni mese il docente di classe comunica per iscritto ai detentori dell’autorità parentale
 degli allievi minorenni le indicazioni relative alle assenze registrate nel mese trascorso;
-l’autorità parentale è tenuta a controfirmare la comunicazione delle assenze;
-a fine semestre il totale delle assenze viene iscritto nella pagella scolastica e nel registro della
+d) l’autorità parentale è tenuta a controfirmare la comunicazione delle assenze;
+e) a fine semestre il totale delle assenze viene iscritto nella pagella scolastica e nel registro della
 scuola.
-
 Assenze ripetute o prolungate
 Art. 31
 Il docente di classe considera con lo studente i problemi posti dalle ripetute o prolungate
@@ -371,7 +376,7 @@ Anno scolastico
 1L’anno scolastico ha la durata prevista dal calendario scolastico stabilito dal Dipartimento.
 Art. 33
 2Esso è diviso in due semestri; il primo da settembre a dicembre, il secondo da gennaio a giugno.
-3...25
+3...26
 Orario settimanale
 1La distribuzione delle lezioni e delle materie sull’arco della settimana è stabilita dal
 Art. 34
@@ -387,7 +392,7 @@ Art. 36
 I docenti di classe sono designati dal Consiglio di direzione.
 Art. 37
 
-26
+27
 
 …
 
@@ -399,24 +404,22 @@ a) durata
 1Nel corso dell’anno scolastico le direzioni possono autorizzare uscite culturali o sportive
 Art. 39
 fino a un massimo complessivo di 5 giorni di scuola per classe.
-2…27
-b) programma
-
-24
+25
 
 Lett. modificata dal R 23.5.2000; in vigore dal 26.5.2000 - BU 2000, 205.
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-26
+27
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; precedente modifica: BU 1992,
 277.
-27
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-25
+26
 
+2…28
+
+b) programma
 Art. 40
-Il programma delle uscite culturali o sportive viene presentato per approvazione dal docente
-responsabile al Consiglio di direzione con un congruo anticipo, corredato delle necessarie indicazioni
-culturali e delle informazioni organizzative.
+Il programma delle uscite culturali o sportive viene presentato per approvazione dal
+docente responsabile al Consiglio di direzione con un congruo anticipo, corredato delle necessarie
+indicazioni culturali e delle informazioni organizzative.
 c) autorizzazione e regolamento
 1Il Consiglio di direzione autorizza le uscite culturali o sportive sulla base della loro
 Art. 41
@@ -430,71 +433,70 @@ limite massimo di spesa per ogni allievo per tutto il ciclo di studi;
 numero dei docenti accompagnatori;
 presentazione di un rapporto consuntivo.
 d) lezioni di educazione fisica fuori sede
-28
+29
 Art. 41a Per l’insegnamento obbligatorio delle parti del programma di educazione fisica le cui attività
 devono essere svolte fuori sede sono concessi due giorni per ogni anno e per ogni classe,
 indipendentemente dalle uscite previste all’art. 39, cpv. 1.
-29
+30
 
 e) indennità ai docenti accompagnatori
-30
+31
 Art. 42
 Le indennità ai docenti accompagnatori vengono corrisposte in base al credito annuale
 stabilito nel preventivo.
 Capitolo II
 Organizzazione degli esami
 Esami di ammissione al primo anno
-31
-1Gli esami di ammissione al primo anno sono organizzati annualmente in uno o più istituti in
+32
+1Gli esami di ammissione al primo anno sono organizzati annualmente in uno o più istituti
 Art. 43
-conformità con le disposizioni dei relativi regolamenti degli studi.
+in conformità con le disposizioni dei relativi regolamenti degli studi.
 2La domanda d’iscrizione agli esami di ammissione dev’essere presentata, entro il 30 giugno alla
 direzione dell’istituto che lo studente intende frequentare.
 3Gli esami vertono sul programma di quarta media.
 4La durata degli esami scritti è di 3 ore; gli esami orali hanno una durata di circa 15 minuti.
 5Ogni esame orale è condotto da un docente della materia con l’assistenza di un altro docente
 dell’istituto.
-6Le note degli esami sono assegnate dai docenti esaminatori, tenendo equamente conto dello scritto e
-dell’orale.
+6Le note degli esami sono assegnate dai docenti esaminatori, tenendo equamente conto dello scritto
+e dell’orale.
 Art. 44
 
-32
+33
 
 …
 
 Esami di ammissione alle classi intermedie
-33
+34
 1Gli esami di ammissione agli anni intermedi del liceo e della SCC sono organizzati
 Art. 45
 dall’istituto cui è chiesta l’ammissione in conformità con le disposizioni dei relativi regolamenti degli
-34
+35
 studi.
-2La domanda d’iscrizione all’esame di ammissione dev’essere presentata, entro il 30 giugno, alla
-direzione dell’istituto che lo studente intende frequentare.
 28
 
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 Art. introdotto dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+30
 Nota marginale modificata dal R 26.8.1992; in vigore a partire dall’ anno scolastico 1992/93 - BU 1992,
 277.
-30
-Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 31
 Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
 32
-Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-33
 Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
-34
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+33
+Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 29
 
+2La domanda d’iscrizione all’esame di ammissione dev’essere presentata, entro il 30 giugno, alla
+
+direzione dell’istituto che lo studente intende frequentare.
 3Le modalità d’esame sono quelle previste all’art. 43, cpv. 4-6.
-35
+36
 
 Esami integrativi per cambiamenti di curricolo liceale
 1Gli esami integrativi per cambiamenti di curricolo liceale sono organizzati dall’istituto nel
 Art. 46
-36
+37
 quale viene chiesto il cambiamento.
 2Gli esami sono scritti e orali.
 3Gli esami vengono valutati da due docenti esaminatori che giudicano l’idoneità dello studente a
@@ -528,39 +530,42 @@ Le note dell’esame scritto e orale sono concordate tra gli esaminatori; in cas
 decide l’esperto.
 Esami di attestato federale di capacità
 e di maturità commerciale:
-37
-a) organizzazione
 38
-1Gli esami di attestato federale di capacità si svolgono sulla base delle vigenti disposizioni
+a) organizzazione
+39
+1
 Art. 52
+Gli esami di attestato federale di capacità si svolgono sulla base delle vigenti disposizioni
 federali e di specifiche decisioni della Divisione della formazione professionale, in particolare per la
-definizione di equivalenze tra alcune note di maturità commerciale e le corrispondenti note di attestato
-federale di capacità; tali norme specifiche vengono riprese nel regolamento della Scuola cantonale di
-commercio del 30 agosto 2000.
+definizione di equivalenze tra alcune note di maturità commerciale e le corrispondenti note di
+attestato federale di capacità; tali norme specifiche vengono riprese nel regolamento della Scuola
+cantonale di commercio del 30 agosto 2000.
 2Gli esami di maturità commerciale vengono organizzati annualmente, in base agli articoli seguenti, in
 conformità con le disposizioni del regolamento della Scuola cantonale di commercio, sotto la
 responsabilità della direzione e con la sovrintendenza, nelle singole materie, dei rispettivi esperti.
 b) ...
+34
+
+Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+36
+Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+37
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+38
+Nota marginale modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014,
+330.
+39
+Art. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 330.
+35
+
 Art. 53
 
-39
+40
 
 …
 
 c) esame scritto
-35
-
-Nota marginale modificata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-37
-Nota marginale modificata dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014,
-330.
-38
-Art. modificato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 330.
-39
-Art. abrogato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 330.
-36
-
 Art. 54
 I temi degli esami scritti e i sussidi ausiliari vengono proposti dai singoli docenti e discussi
 nell’ambito del gruppo disciplinare con i colleghi che insegnano nelle classi terminali, approvati
@@ -581,7 +586,7 @@ f) note d’esame
 Art. 57
 Le note dell’esame scritto, dell’esame orale e la nota finale sono concordate tra gli
 esaminatori. In caso di disaccordo decide l’esperto.
-40
+41
 
 Art. 58-59 …
 
@@ -592,7 +597,7 @@ sull’organizzazione, lo svolgimento e i risultati degli esami.
 Capitolo III
 Organizzazione dell’attività didattica
 Programmazione dell’attività didattica
-41
+42
 1Ogni docente ha l’obbligo di programmare il proprio insegnamento e di esporre il proprio
 Art. 61
 piano alla classe all’inizio dell’anno scolastico.
@@ -601,7 +606,7 @@ all’esperto e alla direzione della scuola.
 3In qualsiasi momento dell’anno scolastico, il docente dev’essere in grado di documentare lo stato
 raggiunto nello svolgimento del programma, nonché gli elementi di valutazione di cui dispone.
 Coordinamento dell’attività didattica
-42
+43
 1Allo scopo di coordinare l’attività didattica fra i docenti della stessa materia, il gruppo
 Art. 62
 disciplinare esamina e discute periodicamente tutti i problemi relativi all’interpretazione dei contenuti
@@ -612,24 +617,27 @@ Valutazione
 1Nel corso dell’anno il docente valuta periodicamente il profitto di ogni allievo mediante
 Art. 63
 elementi di verifica scritti e orali.
-2Ogni allievo ha diritto a una valutazione individuale; anche qualora l’oggetto della valutazione sia frutto
-della collaborazione di più allievi, il docente deve essere in grado di accertare l’apporto individuale dei
-singoli partecipanti.
+2Ogni allievo ha diritto a una valutazione individuale; anche qualora l’oggetto della valutazione sia
+frutto della collaborazione di più allievi, il docente deve essere in grado di accertare l’apporto
+individuale dei singoli partecipanti.
+
+40
+
+Art. abrogato dal R 24.6.2014; in vigore a partire dall’anno scolastico 2014/15 - BU 2014, 330.
+Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
+42
+Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+43
+Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
+41
+
 3Le prove di verifica devono essere tali da garantire la fondatezza del giudizio semestrale, per il quale
+
 si terrà anche conto dei progressi dell’allievo.
 4Ogni valutazione deve essere comunicata con chiarezza all’allievo. In particolare la valutazione degli
 elaborati scritti deve essere espressa sotto forma di nota. Lo studente deve conoscere i motivi della
 valutazione e ricevere indicazioni utili per migliorare il proprio profitto.
-40
-
-Art. abrogati dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
-42
-Art. modificato dal R 26.8.1992; in vigore a partire dall’anno scolastico 1992/93 - BU 1992, 277.
-41
-
 5La correzione degli elaborati scritti deve avvenire a breve termine dal loro svolgimento, e comunque
-
 in tempo utile perché gli allievi possano tenerne conto prima delle successive prove di verifica. Il testo
 dell’elaborato scritto resta in consegna dello studente.
 6Le prove scritte e le interrogazioni orali che comportano il riesame di interi capitoli del programma
@@ -641,9 +649,9 @@ Note
 1Le note vengono assegnate alla fine di ogni semestre (note semestrali) e al termine
 Art. 64
 dell’anno scolastico (nota finale).
-2Le note vanno dall’1 al 6; la nota 6 rappresenta il meglio, la nota 4 la sufficienza. È concesso l’uso dei
-mezzi punti.
-3...43
+2Le note vanno dall’1 al 6; la nota 6 rappresenta il meglio, la nota 4 la sufficienza. È concesso l’uso
+dei mezzi punti.
+3...44
 
 Scrutini
 1Alla metà e alla fine di ogni semestre il Consiglio di classe esamina la situazione della
@@ -659,7 +667,7 @@ singoli allievi.
 2La pagella dev’essere firmata dai detentori dell’autorità parentale.
 3Il registro della scuola è conservato nell’archivio dell’istituto.
 Diplomi finali
-44
+45
 Art. 67
 Ai licenziati delle scuole medie superiori il Dipartimento rilascia i rispettivi certificati finali
 previsti dalla legge.
@@ -670,45 +678,45 @@ direzione e dietro pagamento di una tassa di fr. 30.-.
 TITOLO VI
 Sanzioni disciplinari
 Sanzioni
-45
+46
 1Un comportamento riprovevole da parte di uno studente è oggetto di un colloquio
 Art. 69
 chiarificatore con gli insegnanti, i quali, considerata la natura e la gravità del caso, richiedono
 l’intervento del docente di classe, della direzione o dei detentori dell’autorità parentale.
 2In casi gravi d’indisciplina la direzione, sentito il Consiglio di classe, avverte per iscritto i detentori
 dell’autorità parentale.
-3La direzione, sentito se del caso il parere del Consiglio di classe, adotta, secondo la gravità, una delle
-seguenti sanzioni disciplinari:
-ammonizione con comunicazione scritta ai detentori dell’autorità parentale;
-sospensione dalla scuola fino a 10 giorni, con comunicazione scritta ai detentori dell’autorità
-parentale e all’UIMS. Durante le giornate di sospensione l’allievo deve svolgere attività di carattere
-educativo secondo le disposizioni della direzione.
-4Le sanzioni disciplinari sono annotate sul registro della scuola e sulla pagella dell’allievo.
-43
+3La direzione, sentito se del caso il parere del Consiglio di classe, adotta, secondo la gravità, una
+delle seguenti sanzioni disciplinari:
+44
 
 Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
-45
+46
 Art. modificato dal R 7.7.2009; in vigore dal 7.7.2009 - BU 2009, 310; precedente modifica: BU 2007, 703.
-44
+45
 
-5In
-
-casi ripetuti di grave indisciplina, e dopo aver fatto ricorso a quanto stabilito dai capoversi
+ammonizione con comunicazione scritta ai detentori dell’autorità parentale;
+sospensione dalla scuola fino a 10 giorni, con comunicazione scritta ai detentori dell’autorità
+parentale e all’UIMS. Durante le giornate di sospensione l’allievo deve svolgere attività di
+carattere educativo secondo le disposizioni della direzione.
+4Le sanzioni disciplinari sono annotate sul registro della scuola e sulla pagella dell’allievo.
+5In casi ripetuti di grave indisciplina, e dopo aver fatto ricorso a quanto stabilito dai capoversi
 precedenti, la direzione, sentito il parere del Consiglio di classe, può proporre l’esclusione definitiva
-dall’istituto che è di competenza dell’UIMS con facoltà di reclamo. Lo studente escluso non può essere
-iscritto in nessun altro istituto scolastico cantonale senza il consenso del Dipartimento.
+dall’istituto che è di competenza dell’UIMS con facoltà di reclamo. Lo studente escluso non può
+essere iscritto in nessun altro istituto scolastico cantonale senza il consenso del Dipartimento.
+-
+
 Azioni illecite durante gli esami
 1La direzione esclude dagli esami, per una o più materie, gli studenti colpevoli di azioni
 Art. 70
 illecite durante le prove.
 2L’esclusione da un esame comporta la ripetizione dello stesso che sarà predisposta dalla direzione
 entro l’inizio dell’anno scolastico successivo.
-3Nei casi particolarmente gravi il Dipartimento può decretare l’espulsione definitiva da tutti gli esami. In
-questo caso gli esami sono considerati non superati.
+3Nei casi particolarmente gravi il Dipartimento può decretare l’espulsione definitiva da tutti gli esami.
+In questo caso gli esami sono considerati non superati.
 TITOLO VII
 Procedura di ricorso in materia di promozione
-46
+47
 
 Art. 71
 La procedura di ricorso in materia di promozione e di ottenimento del certificato finale è
@@ -717,7 +725,7 @@ TITOLO VIII
 Disposizioni finali
 Art. 72
 
-47
+48
 
 ...
 
@@ -728,9 +736,9 @@ ed entra in vigore a partire dall’anno scolastico 1987/88.
 
 Pubblicato nel BU 1987, 275.
 
-46
+47
 
 Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382.
 Art. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 382; precedente modifica: BU 1988,
 57.
-47
+48
