@@ -4,8 +4,8 @@ sr: "946.231.179.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/761"
 title: "Verordnung vom 5. Dezember 2014 über Massnahmen gegenüber Jemen"
 lang: "de"
-version: "2015-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150505/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150505-de-pdf-a.pdf"
+version: "2015-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/761/20150612/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-761-20150612-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,21 +14,76 @@ Verordnung
 
 946.231.179.8
 
-vom 5. Dezember 2014 (Stand am 5. Mai 2015)
+vom 5. Dezember 2014 (Stand am 12. Juni 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
-in Ausführung der Resolution 2140 (2014)2 des Sicherheitsrats der
-Vereinten Nationen,
+in Ausführung der Resolutionen 2140 (2014) und 2216 (2015)2 des Sicherheitsrats
+der Vereinten Nationen,3
 verordnet:
 
 1. Abschnitt: Zwangsmassnahmen
-Art. 1
+Art. 14
 
-Sperrung von Geldern und wirtschaftlichen Ressourcen
+Verbot der Lieferung von Rüstungsgütern und verwandtem Material
 
+1 Der Verkauf, die Lieferung, die Ausfuhr und die Durchfuhr von Rüstungsgütern
+
+jeder Art, einschliesslich Waffen und Munition, Militärfahrzeugen und -ausrüstung,
+paramilitärischer Ausrüstung sowie Zubehör und Ersatzteilen dafür, an folgende
+Personen, Gruppen und Organisationen ist verboten:
+a.
+
+im Anhang aufgeführte natürliche und juristische Personen, Gruppen und
+Organisationen;
+
+b.
+
+natürliche und juristische Personen, Gruppen und Organisationen, die im
+Namen oder auf Anweisung von Personen, Gruppen und Organisationen
+nach Buchstabe a handeln.
+
+2 Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleis-
+
+tungen, Vermittlungsdiensten und technischer Beratung, sowie die Gewährung von
+Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der Ausfuhr, der
+Durchfuhr, der Herstellung und der Verwendung von Rüstungsgütern jeder Art
+sowie die Gewährung von Finanzmitteln im Zusammenhang mit militärischen
+Aktivitäten, einschliesslich der Bereitstellung bewaffneter Söldner, zugunsten von
+natürlichen und juristische Personen, Gruppen und Organisationen nach Absatz 1
+sind verboten.
+3 Vorbehalten
+
+bleiben die Bestimmungen des Güterkontrollgesetzes vom
+13. Dezember 19965 und des Kriegsmaterialgesetzes vom 13. Dezember 19966.
+
+AS 2014 4555
+1
+SR 946.231
+2
+Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im
+Internet unter folgender Adresse abgerufen werden: www.un.org > Peace and Security >
+Security Council > Documents > Resolutions.
+3
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
+(AS 2015 2031).
+4
+Eingefügt durch Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
+(AS 2015 2031).
+5
+SR 946.202
+6
+SR 514.51
+
+1
+
+946.231.179.8
+Art. 1a7
 1 Gesperrt
 
+Aussenhandel
+
+Sperrung von Geldern und wirtschaftlichen Ressourcen
 sind Gelder und wirtschaftliche Ressourcen im Eigentum oder unter
 
 Kontrolle:
@@ -67,19 +122,7 @@ Erfüllung von Forderungen, die Gegenstand einer bestehenden gerichtlichen,
 administrativen oder schiedsgerichtlichen Massnahme oder Entscheidung
 sind; oder
 
-AS 2014 4555
-1
-SR 946.231
-2
-Die Texte der Resolutionen des Sicherheitsrats der Vereinten Nationen können im Internet unter folgender Adresse abgerufen werden: www.un.org > Peace and Security >
-Security Council > Documents > Resolutions.
-
-1
-
-946.231.179.8
 d.
-
-Aussenhandel
 
 Wahrung schweizerischer Interessen.
 
@@ -95,6 +138,10 @@ Begriffsbestimmungen
 In dieser Verordnung bedeuten:
 a.
 
+7
+
+2
+
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine,
@@ -103,6 +150,11 @@ Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+Ursprünglich: Art. 1.
+
+Massnahmen gegenüber Jemen. V
+
+946.231.179.8
 
 b.
 
@@ -127,11 +179,7 @@ Ein- und Durchreiseverbot
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den im
 
 Anhang aufgeführten natürlichen Personen verboten.
-2 Das Staatssekretariat für Migration (SEM)3 kann Ausnahmen gewähren:
-
-3
-
-2
+2 Das Staatssekretariat für Migration (SEM)8 kann Ausnahmen gewähren:
 
 a.
 
@@ -143,36 +191,42 @@ b.
 in Übereinstimmung mit Paragraph 16 der Resolution 2140 (2014) und den
 Beschlüssen des zuständigen Komitees des Sicherheitsrats der Vereinten Nationen.
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
-angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
-
-Massnahmen gegenüber Jemen. V
-
-946.231.179.8
-
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 4
 
 Kontrolle und Vollzug
 
-1 Das SECO überwacht den Vollzug der Sperrung von Geldern und wirtschaftlichen
-
-Ressourcen nach Artikel 1.
+1 Das SECO überwacht den Vollzug der Massnahmen nach den Artikeln 1 und 1a.9
 2 Das SEM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 3.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
 rung wirtschaftlicher Ressourcen notwendigen Massnahmen, zum Beispiel die
 Anmerkung einer Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
+
+8
+
+9
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015
+angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
+(AS 2015 2031).
+
+3
+
+946.231.179.8
 Art. 5
+
+Aussenhandel
 
 Meldepflichten
 
-1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaft-
+1 Personen und Institutionen, die Gelder halten oder verwalten oder von wirtschaftli-
 
-lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
-nach Artikel 1 Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.
+chen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
+nach Artikel 1a Absatz 1 fallen, müssen diese dem SECO unverzüglich melden.10
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -180,7 +234,7 @@ Art. 6
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1 oder 3 verstösst, wird nach Artikel 9 EmbG bestraft.
+1 Wer gegen Artikel 1, 1a oder 3 verstösst, wird nach Artikel 9 EmbG bestraft.11
 2 Wer gegen Artikel 5 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
@@ -199,23 +253,38 @@ Inkrafttreten
 
 Diese Verordnung tritt am 5. Dezember 2014 um 18.00 Uhr in Kraft.
 
-3
+10
+11
+
+4
+
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
+(AS 2015 2031).
+Fassung gemäss Ziff. I der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
+(AS 2015 2031).
+
+Massnahmen gegenüber Jemen. V
+
+946.231.179.8
+Anhang12
+(Art. 1 Abs. 1 und 2, 1a Abs. 1 sowie 3 Abs. 1)
+
+Natürliche und juristische Personen, Gruppen und
+Organisationen, gegen die sich die Finanzsanktionen,
+das Ein- und Durchreiseverbot und das Verbot der Lieferung
+von Rüstungsgütern richten
+
+12
+
+Bereinigt gemäss Ziff. II der V vom 12. Juni 2015, in Kraft seit 12. Juni 2015
+(AS 2015 2031). Dieser Anhang und seine Änd. sind in der AS nicht veröffentlicht
+(AS 2014 4555, 2015 1281). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern bestellt oder unter www.seco.admin.ch > Themen >
+Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
+
+5
 
 946.231.179.8
 
+6
+
 Aussenhandel
-
-Anhang4
-(Art. 1 Abs. 1 und 3 Abs. 1)
-
-Natürliche Personen, gegen die sich die Finanzsanktionen und
-das Ein- und Durchreiseverbot richten, sowie Unternehmen und
-Organisationen, gegen die sich die Finanzsanktionen richten
-
-4
-
-4
-
-Dieser Anhang und seine Änd. sind in der AS nicht veröffentlicht (AS 2014 4555, 2015
-1281). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36,
-3003 Bern bestellt oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
