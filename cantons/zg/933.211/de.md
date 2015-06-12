@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.211"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/112203/de"
+version: "2015-06-13"
+source: "https://www.lexfind.ch/tolv/112211/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20812"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Kanton Zug
 
 Verordnung
 über die Fischerei
-Vom 12. Dezember 1995 (Stand 1. Januar 2012)
+Vom 12. Dezember 1995 (Stand 13. Juni 2015)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Gesetzes über die Fischerei vom 26. Januar 19951) sowie
-gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung2)
+gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung2), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -76,6 +76,9 @@ a) von Samstag, 12.00 Uhr, bis Sonntag, 15.00 Uhr;
 b) an staatlich anerkannten Feiertagen von 09.00 bis 15.00 Uhr.
 3
 An Sonntagen dürfen keine Netze gehoben werden, ausgenommen Trappnetze.
+4
+Die Angelfischerei ist verboten, wenn die Licht- und Sichtverhältnisse
+nicht ausreichen, um die verwendeten Gerätschaften zu beaufsichtigen. *
 § 4a *
 Anforderungen an die Fischereiberechtigung
 1
@@ -83,7 +86,7 @@ Wer eine Fischereiberechtigung erwerben will, muss ausreichende Kenntnisse über
 2
 Die ausreichenden Kenntnisse nach Abs. 1 werden durch einen Sachkundenachweis erbracht.
 3
-Die Patentausgabestellen anerkennen nur Sachkundenachweise, die aufgrund einer erfolgreich absolvierten Prüfung ausgestellt worden sind.
+…*
 4
 Keinen Sachkundenachweis braucht, wer eine Fischereiberechtigung von
 weniger als einem Monat Gültigkeitsdauer erwerben will.
@@ -114,7 +117,7 @@ Für Fische und Krebse der nachgenannten Arten gelten folgende Fangmindestmasse:
 a) Forelle in stehenden Gewässern: 40 cm
 b) Forelle in Fliessgewässern und in Stauhaltungen: 24 cm
 c) Rötel: 22 cm
-d) Felchen: 28 cm
+d) * Felchen im Zugersee: 28 cm; Felchen im Ägerisee: 26 cm
 e) Äsche: 30 cm
 f)
 Hecht: 50 cm
@@ -164,16 +167,10 @@ Die Bewilligung wird erteilt, wenn die Besatzmassnahmen nach fischökologischen 
 Zulässige Netzgeräte und Bären
 1
 Das Amt für Wald und Wild kann für die Netz- und Bärenfischerei Gerätschaften mit folgenden Dimensionierungen bewilligen: *
-Fanggerät
-
-max. Länge
-(in m)
-
-Schwebnetze 90
 
 4
 
-max. Höhe
+Fanggerät max. Länge (in m) max. Höhe
 (in m)
 
 Mindestmaschenweiten
@@ -183,20 +180,19 @@ Zulässige
 Dichte für den
 Ägerisee
 
-8
+Schwebnetze
 
 ab 32
 
 2 pro km² der
 Fischenze
 
+90
+
+8
+
 933.211
-Fanggerät
-
-max. Länge
-(in m)
-
-max. Höhe
+Fanggerät max. Länge (in m) max. Höhe
 (in m)
 
 Mindestmaschenweiten
@@ -206,9 +202,8 @@ Zulässige
 Dichte für den
 Ägerisee
 
-Bodennetze
-
-90
+Bodennet- 90
+ze
 
 6
 
@@ -229,9 +224,7 @@ ab 12
 
 fallweise festzulegen
 
-Trappnetze
-
-–
+Trappnetze –
 
 –
 
@@ -318,8 +311,8 @@ Netze, Garne und Bären darf nur verwenden, wer die Fischerei berufsmässig aus�
 Die ausgelegten Netze sind mit mindestens zwei Schwimmern so zu kennzeichnen, dass Dritte Standort und Lage der Netze erkennen können.
 Schwimmer haben eine Mindestgrösse von 2,5 l Volumen aufzuweisen. Der
 seeseitig äusserste Schwimmer muss rot, der landseitig innerste weiss sein;
-beide müssen die Initialen der oder des Fischereiberechtigten tragen. Während dem Rötellaichfischfang kann ein Rötelplatz mit nur einem einzelnen
-orangen Schwimmer derselben Mindestgrösse angezeigt werden. *
+beide müssen die Initialen der oder des Fischereiberechtigten tragen.
+Während dem Rötellaichfischfang kann ein Rötelplatz mit nur einem einzelnen orangen Schwimmer derselben Mindestgrösse angezeigt werden. *
 3
 Die Oberleine der Netze muss sich mindestens 50 cm unter der Wasseroberfläche befinden, ausgenommen beim Laichfischfang sowie bei der Fangausübung mit Trappnetzen.
 
@@ -357,29 +350,31 @@ b) die Zapfenfischerei mit der Angelrute mit bis zu fünf einfachen Angelhaken o
 c) die Spinnfischerei mit der Angelrute mit einem Löffel, Spinner oder
 Blinker mit bis zu drei mehrendigen Haken;
 d) die Flugfischerei mit der Fliegenrute mit einem einfachen Angelhaken;
-e) die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs
+e) * die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs
 an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen
-Angelhaken, mit oder ohne Widerhaken;
+Angelhaken;
 f)
 die Juckerfischerei mit einem mehrendigen Haken;
-g) die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal
-drei mehrendigen Haken, mit oder ohne Widerhaken;
-h) die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf
-Schnüren zu je einem Köder mit maximal drei mehrendigen Haken,
-mit oder ohne Widerhaken.
+g) * die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal
+drei mehrendigen Haken;
+h) * die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf
+Schnüren zu je einem Köder mit maximal drei mehrendigen Haken;
+
 7
 
 933.211
+i) * die Schleppangelfischerei mit maximal vier Rutenhunden pro Boot
+und je einem Köder und maximal drei mehrendigen Haken.
 2
-
-Die Verwendung von Angelhaken mit Widerhaken bei der Hegenen- und
-bei der Schleppangelfischerei ist nur jenen Anglerinnen und Anglern erlaubt, die über einen Sachkundenachweis nach § 4a verfügen.
+Die Verwendung von Angelhaken mit Widerhaken ist nur in den Seen und
+nur jenen Anglerinnen und Anglern erlaubt, die über einen Sachkundenachweis verfügen und den patentpflichtigen Fischfang ausüben. In Fliessgewässern ist die Verwendung von Angelhaken mit Widerhaken verboten. *
 3
 Als Hilfsgerät dürfen nur der Feumer zur Anlandung von Fischen, Geräte
 zur Ortung von Fischen sowie zur Bestimmung der Gewässertiefen verwendet werden.
 4
-In stehenden Gewässern darf jede Patentinhaberin oder jeder Patentinhaber
-gleichzeitig maximal zwei der in Absatz 1 beschriebenen Gerätschaften einsetzen. Bei der Fischerei in Fliessgewässern sowie beim Angeln mit dem Jugendpatent ohne Sachkundenachweis ist nur eine Gerätschaft erlaubt.
+Mit Ausnahme der pro Boot limitieren Fischerei mit Rutenhunden, darf in
+stehenden Gewässern jede Patentinhaberin oder jeder Patentinhaber gleichzeitig maximal zwei der in Absatz 1 beschriebenen Gerätschaften einsetzen.
+Bei der Fischerei in Fliessgewässern sowie beim Angeln mit dem Jugendpatent ohne Sachkundenachweis ist nur eine Gerätschaft erlaubt. *
 5
 Erlaubt sind künstliche oder natürliche Köder, ausgenommen lebende Köderfische.
 § 14 *
@@ -402,16 +397,15 @@ b) die Abflussverhältnisse von Gewässern zu verändern,
 c) den Durchzug der Fische zu erschweren oder zu verhindern.
 2
 Für die Elektrofischerei dürfen nur Gleichstromanlagen und -geräte verwendet werden.
-§ 16
-Tierschutz
-1
-Angelgeräte sind dauernd zu beaufsichtigen. Fische dürfen mit einem Angelgerät nicht absichtlich an einem anderen Körperteil als dem Maul gefangen werden. *
 
 8
 
 933.211
+§ 16
+Tierschutz
+1
+Angelgeräte sind dauernd zu beaufsichtigen. Fische dürfen mit einem Angelgerät nicht absichtlich an einem anderen Körperteil als dem Maul gefangen werden. *
 2
-
 Gefangene, noch lebende Tiere sind schonend zu behandeln. Sie sind entweder sofort zu töten oder fachgerecht zu hältern oder mit nassen Händen
 ins Gewässer zurückzuversetzen.
 
@@ -439,11 +433,6 @@ berechtigt, die Fischerei in Begleitung einer Inhaberin oder eines Inhabers eine
 Die Patente sind nicht auf andere Personen übertragbar.
 3
 Das Amt für Wald und Wild organisiert die Patentausgabe. *
-§ 19
-Patent für die Berufsfischerei
-1
-Das Patent für die Berufsfischerei berechtigt zur Fangausübung mit Netzen, Bären und Angelgeräten nach Massgabe der Konkordatsvorschriften.
-Arten und Anzahl der verwendbaren Netze und Bären werden mit der Patenterteilung festgelegt.
 
 1)
 
@@ -452,8 +441,12 @@ BGS 933.11
 9
 
 933.211
+§ 19
+Patent für die Berufsfischerei
+1
+Das Patent für die Berufsfischerei berechtigt zur Fangausübung mit Netzen, Bären und Angelgeräten nach Massgabe der Konkordatsvorschriften.
+Arten und Anzahl der verwendbaren Netze und Bären werden mit der Patenterteilung festgelegt.
 2
-
 Das Patent für die Berufsfischerei berechtigt zum Bezug eines Hilfspersonenpatentes. Das Hilfspersonenpatent ermöglicht die stellvertretende Fangausübung durch eine Drittperson im Umfang des zugrunde liegenden Berufsfischereipatentes.
 3
 Das Patent für die Berufsfischerei ist nicht auf andere Personen übertragbar.
@@ -480,21 +473,21 @@ mit einer Gültigkeitsdauer von mehr als zwei Wochen einen Zuschlag von
 3
 Die Verhinderung an der Ausübung der Fischerei begründet keinen Anspruch auf Rückerstattung der bezahlten Gebühren.
 
+10
+
+933.211
 5. Schlussbestimmungen
 § 21
 Übergangsbestimmung für die Ausübung der Berufsfischerei
 1
-Wer die Fischerei im Kanton Zug bereits unter dem bisherigen Recht berufsmässig ausgeübt hat und Gewähr für eine fachkundige und ordnungsgemässe Berufsausübung bietet, kann von der Direktion des Innern die Bewilligung zur Verwendung von Netzen, Garnen und Bären sowie zum Laichfischfang erhalten. *
-
-10
-
-933.211
+Wer die Fischerei im Kanton Zug bereits unter dem bisherigen Recht berufsmässig ausgeübt hat und Gewähr für eine fachkundige und ordnungsgemässe Berufsausübung bietet, kann von der Direktion des Innern die Bewilligung zur Verwendung von Netzen, Garnen und Bären sowie zum
+Laichfischfang erhalten. *
 § 21a *
-Sachkundenachweis
 1
-Sachkundenachweise, die aufgrund eines bezogenen Patentes ausgestellt
-wurden, berechtigen während einer Übergangsfrist bis zum 31. Dezember
-2010 zum Erwerb einer Berechtigung zum Fang von Fischen oder Krebsen.
+…*
+
+Sachkundenachweis
+
 § 22
 Fischerei in der Reuss
 1
@@ -720,6 +713,17 @@ Beschluss
 08.03.2011
 08.03.2011
 08.03.2011
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
 
 Inkrafttreten
 01.01.2012
@@ -729,6 +733,17 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
 
 Element
 § 10 Abs. 1
@@ -738,6 +753,17 @@ Element
 § 14 Abs. 3
 § 15 Abs. 1
 § 18 Abs. 3
+Ingress
+§ 4 Abs. 4
+§ 4a Abs. 3
+§ 6 Abs. 1, d)
+§ 13 Abs. 1, e)
+§ 13 Abs. 1, g)
+§ 13 Abs. 1, h)
+§ 13 Abs. 1, i)
+§ 13 Abs. 2
+§ 13 Abs. 4
+§ 21a Abs. 1
 
 Änderung
 geändert
@@ -747,6 +773,17 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 31, 71
@@ -756,6 +793,17 @@ GS 31, 71
 GS 31, 71
 GS 31, 71
 GS 31, 71
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
 
 13
 
@@ -764,10 +812,14 @@ GS 31, 71
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ingress
 § 2 Abs. 2
+§ 4 Abs. 4
 § 4a
+§ 4a Abs. 3
 § 5 Abs. 1, g)
 § 5 Abs. 2
+§ 6 Abs. 1, d)
 § 6 Abs. 2
 § 8 Abs. 3
 § 8 Abs. 4
@@ -784,11 +836,174 @@ Erlass
 § 12a Abs. 2
 § 12a Abs. 3
 § 13
+§ 13 Abs. 1, e)
+§ 13 Abs. 1, g)
+§ 13 Abs. 1, h)
+§ 13 Abs. 1, i)
+§ 13 Abs. 2
+§ 13 Abs. 4
 § 14
 § 14 Abs. 3
 § 15 Abs. 1
 § 16 Abs. 1
 § 18 Abs. 1, a)
+
+14
+
+Beschluss
+12.12.1995
+17.02.2015
+08.03.2011
+17.02.2015
+23.09.2008
+17.02.2015
+23.09.2008
+23.09.2008
+17.02.2015
+23.09.2008
+08.03.2011
+23.09.2008
+23.09.2008
+08.03.2011
+23.09.2008
+08.03.2011
+08.03.2011
+08.03.2011
+08.03.2011
+23.09.2008
+23.09.2008
+23.09.2008
+23.09.2008
+23.09.2008
+23.09.2008
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+17.02.2015
+23.09.2008
+08.03.2011
+08.03.2011
+23.09.2008
+23.09.2008
+
+Inkrafttreten
+01.01.1996
+13.06.2015
+01.01.2012
+13.06.2015
+01.01.2009
+13.06.2015
+01.01.2009
+01.01.2009
+13.06.2015
+01.01.2009
+01.01.2012
+01.01.2009
+01.01.2009
+01.01.2012
+01.01.2009
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+01.01.2009
+01.01.2012
+01.01.2012
+01.01.2009
+01.01.2009
+
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 25, 211
+GS 2015/017
+GS 31, 71
+GS 2015/017
+GS 29, 1019
+GS 2015/017
+GS 29, 1019
+GS 29, 1019
+GS 2015/017
+GS 29, 1019
+GS 31, 71
+GS 29, 1019
+GS 29, 1019
+GS 31, 71
+GS 29, 1019
+GS 31, 71
+GS 31, 71
+GS 31, 71
+GS 31, 71
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 2015/017
+GS 29, 1019
+GS 31, 71
+GS 31, 71
+GS 29, 1019
+GS 29, 1019
+
+933.211
+Element
 § 18 Abs. 1, b)
 § 18 Abs. 1, c)
 § 18 Abs. 1, d)
@@ -799,163 +1014,6 @@ Erlass
 § 20 Abs. 1, b), 1.
 § 20 Abs. 1, b), 2.
 § 20 Abs. 1, b), 3.
-
-14
-
-Beschluss
-12.12.1995
-08.03.2011
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-08.03.2011
-23.09.2008
-23.09.2008
-08.03.2011
-23.09.2008
-08.03.2011
-08.03.2011
-08.03.2011
-08.03.2011
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-08.03.2011
-08.03.2011
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-08.03.2011
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-23.09.2008
-
-Inkrafttreten
-01.01.1996
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2012
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-01.01.2009
-
-Änderung
-Erstfassung
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 25, 211
-GS 31, 71
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 31, 71
-GS 29, 1019
-GS 29, 1019
-GS 31, 71
-GS 29, 1019
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 31, 71
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 31, 71
-GS 31, 71
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 31, 71
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-GS 29, 1019
-
-933.211
-Element
 § 20 Abs. 1, b), 4.
 § 20 Abs. 1, c)
 § 20 Abs. 1, d)
@@ -963,8 +1021,19 @@ Element
 § 20 Abs. 2
 § 21 Abs. 1
 § 21a
+§ 21a Abs. 1
 
 Beschluss
+23.09.2008
+23.09.2008
+23.09.2008
+23.09.2008
+08.03.2011
+23.09.2008
+23.09.2008
+23.09.2008
+23.09.2008
+23.09.2008
 23.09.2008
 23.09.2008
 23.09.2008
@@ -972,8 +1041,19 @@ Beschluss
 23.09.2008
 22.12.1998
 23.09.2008
+17.02.2015
 
 Inkrafttreten
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2012
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
@@ -981,8 +1061,19 @@ Inkrafttreten
 01.01.2009
 01.01.1999
 01.01.2009
+13.06.2015
 
 Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -990,8 +1081,19 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 
 GS Fundstelle
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
+GS 31, 71
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
+GS 29, 1019
 GS 29, 1019
 GS 29, 1019
 GS 29, 1019
@@ -999,5 +1101,6 @@ GS 29, 1019
 GS 29, 1019
 GS 26, 191
 GS 29, 1019
+GS 2015/017
 
 15
