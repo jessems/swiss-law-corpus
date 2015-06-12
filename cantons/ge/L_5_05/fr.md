@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2015-03-21"
-source: "https://www.lexfind.ch/tolv/171258/fr"
+version: "2015-06-13"
+source: "https://www.lexfind.ch/tolv/171259/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -39,27 +39,30 @@ g) abattre un arbre d’une essence protégée.
 2 Les travaux projetés à l’intérieur d’une villa isolée ou en ordre contigu ne sont pas soumis à autorisation de construire,
 pour autant qu’ils ne modifient pas la surface habitable du bâtiment. Demeurent réservées les dispositions relatives à la
 protection du patrimoine.(31)
+3 Les installations solaires situées en zone à bâtir et en zone agricole qui sont suffisamment adaptées aux toits, les
 
-3 En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 4 n’est pas soumise à
+installations solaires situées en zone à bâtir sur des toits plats et toutes celles qui sont situées en zone industrielle ne sont
+pas soumises à autorisation de construire. Elles sont obligatoirement annoncées au département. Demeurent réservées les
+dispositions relatives à la protection du patrimoine applicables à un immeuble ou un site.(61)
 
-autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.(31)
-4 Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
+4 En zone à bâtir, l’édification de constructions de très peu d’importance telles que définies par l’alinéa 4 n’est pas soumise à
+autorisation de construire. Demeurent réservées les dispositions relatives à la protection du patrimoine.(61)
+5 Sont réputées constructions de très peu d'importance au sens de l'alinéa précédent :
 a) les cabanes amovibles de dimension modeste, soit de l'ordre de 5 m2 au sol et 2 m de hauteur;
 
 b) les pergolas non couvertes;
 c) les antennes paraboliques dont le diamètre n'excède pas 90 cm pour les installations individuelles et 130 cm pour
 les installations collectives;
-d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(31)
+d) en cinquième zone, la création de jours inclinés en toiture d’une surface totale inférieure à 1 m2.(61)
 
-5 Dès que les conditions légales sont réunies, le département de l’aménagement, du logement et de l’énergie(58) (ci-
+6 Dès que les conditions légales sont réunies, le département de l’aménagement, du logement et de l’énergie(58) (ci-
 
-après : département) est tenu de délivrer l'autorisation de construire.(33)
-6 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne
-peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(33)
+après : département) est tenu de délivrer l'autorisation de construire.(61)
+7 Aucun travail ne doit être entrepris avant que l’autorisation ait été délivrée. Si les travaux portent sur une démolition, ils ne
+peuvent commencer avant l’entrée en force de l’autorisation s’y rapportant.(61)
 
 Art. 2 Demande d’autorisation
 1 Les demandes d’autorisation sont adressées au département(37).
-
 2 Le règlement d’application détermine les pièces qui doivent être déposées par le demandeur et les indications que celui-ci
 doit fournir concernant les objets destinés à occuper le sous-sol de façon permanente.
 3 Les plans et autres documents joints à toute demande d’autorisation publiée dans la Feuille d’avis officielle doivent être
@@ -91,6 +94,7 @@ Autorisations
 
 5 Les autorisations sont publiées dans la Feuille d’avis officielle. Il est fait mention, le cas échéant, des dérogations
 accordées. Les personnes qui ont fait des observations en sont informées par simple avis.(17)
+
 Etendue de l’autorisation
 
 6 Restent réservées les dispositions légales et réglementaires édictées par la Confédération, le canton et les communes ainsi
@@ -184,6 +188,7 @@ Conversion
 
 2 Le département peut traiter une demande définitive comme une demande préalable si la nature ou l’importance du projet
 justifient cette mesure. Le requérant en est avisé par écrit.
+
 Procédure ordinaire
 
 3 L’article 2, alinéas 1, 2 et 3, l’article 3, alinéas 1 à 5, ainsi que l’article 4, alinéas 1, 2 et 3, sont applicables, par analogie, à
@@ -275,13 +280,12 @@ sur les constructions.
 Chapitre II Règlements spéciaux
 Art. 10 Règlements spéciaux
 1 Dans un périmètre délimité, le Conseil d’Etat peut édicter, sur préavis de la commission d’urbanisme et de la commission
-
 d’architecture, et après consultation de la commune, des règlements concernant la limitation du degré d’occupation des
+
 terrains, les dimensions, le caractère architectural, le genre et la destination des constructions afin de conserver ou d’assurer
 le caractère, l’harmonie ou l’aménagement de certains quartiers. Dans les zones protégées, le préavis de la commission des
 monuments, de la nature et des sites est requis en lieu et place de celui de la commission d’architecture.
 2 Ces règlements peuvent prescrire des hauteurs inférieures ou supérieures à celles qui sont prévues par la présente loi. Ils
-
 peuvent de même imposer l’obligation d’atteindre la hauteur maximum autorisée par la loi ou prescrite par son règlement
 d’application.
 3 Le Conseil d’Etat peut édicter des règlements interdisant l’édification de construction qui, par leur nature, leur situation ou
@@ -361,11 +365,11 @@ a) la base de l’ouverture ne doit pas être située à plus de 1,50 m du sol;
 b) le sommet de l’ouverture ne doit pas être situé à moins de 1,80 m du sol;
 c) ce type de jour ne peut être créé que sur un toit dont la pente est égale ou supérieure à 30°;
 d) les surfaces cumulées des projections verticales des ouvertures d’une pièce ne peuvent être inférieures au dixième
+
 de la surface de cette dernière;
 e) pour les lucarnes, dans les 4 premières zones de constructions, la longueur de la projection au sol ne dépassera pas
 la moitié de celle de la façade. Après préavis de la commission d'architecture, ou de la commission des monuments, de
 la nature et des sites, les lucarnes peuvent être regroupées.
-
 Art. 13 Autres dérogations
 Les conditions des dérogations quant à la destination des constructions et aux constructions en limite de zone ou dans les
 hameaux situés en zone agricole sont fixées conformément aux articles 22, 25 et 27 de la loi d’application de la loi fédérale
@@ -443,7 +447,6 @@ la distance fixée entre alignements
 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m; restent toutefois réservées les dispositions
 
 des articles 10 et 11 et celles des plans localisés de quartier au sens de la loi sur l’extension des voies de communication et
-
 l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de développement, du 29 juin
 1957 (H ≤ 24).(7)
 
@@ -500,8 +503,8 @@ des cartes indicatives, par quartier, des immeubles susceptibles d'être suréle
 
 application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la carte applicable à l'immeuble concerné.(41)
 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de plus de 6 m la
-
 distance fixée entre alignements (H ≤ D + 6). La hauteur du gabarit est calculée, par rapport aux limites de propriétés
+
 privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 6).(41)
 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la construction de
 logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du gabarit ne peut dépasser nulle part
@@ -513,6 +516,7 @@ voies de communication et l'aménagement des quartiers ou localités, du 9 mars 
 développement, du 29 juin 1957.(41)
 
 Section 2 Rapport des constructions avec les limites de propriétés
+
 Art. 24 Constructions à la limite de propriétés
 1 Les constructions peuvent être édifiées à la limite de deux propriétés privées.
 
@@ -576,10 +580,10 @@ logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne v
 
 applicables, de même que celles des articles 10 et 11, des plans localisés de quartier au sens de la loi sur l'extension des
 voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929, et de la loi générale sur les zones de
+
 développement, du 29 juin 1957.(41)
 
 Section 2 Rapport des constructions avec les limites de propriétés
-
 Art. 28 Constructions à la limite de propriétés
 1 Les constructions ne peuvent être édifiées au-dessus du sol, à la limite de propriétés privées, que sur une profondeur de
 
@@ -647,10 +651,10 @@ par le demandeur d’un plan d’ensemble dont l’exécution soit assurée dans
 consultation de la commission d'architecture, déroger aux dispositions du présent article, pourvu qu'il n'en résulte pas
 d'inconvénient quant à la salubrité des habitations et à l'aspect des localités. L'article 4, alinéa 1, de la loi sur les commissions
 d'urbanisme et d'architecture, du 24 février 1961, est réservé.(36)
+
 Art. 34 Distances aux limites de propriétés
 1 Lorsqu’une construction n’est pas édifiée à la limite de propriétés privées, la distance entre cette construction et la limite
 doit être au moins égale à la hauteur du gabarit diminuée de 1 m (D ≥ H – 1).(56)
-
 2 Sous réserve des dispositions des articles 33, 42 et 43, la distance entre une construction et une limite de propriété ne
 peut en aucun cas être inférieure à 5 m (D ≥ 5).(56)
 3 Les alinéas 4 et 5 de l’article 21 sont applicables pour le surplus.
@@ -718,13 +722,12 @@ du terrain, il est exigé un rapport géotechnique dont le contenu est précisé
 Section 4 Distances entre constructions
 Art. 45 Distances entre constructions
 1 Les distances entre 2 constructions ne peuvent être inférieures à la somme des distances qui seraient exigibles entre
-
 chacune de ces constructions et une limite de propriété passant entre elles.
+
 2 Toutefois, cette disposition n’est pas applicable lorsqu’il existe, sur la propriété voisine, une construction autorisée avant le
 
 1er mai 1940 et qui ne bénéficie pas d’une servitude sur le fonds où s’élève la nouvelle construction.
 3 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier adoptés conformément à la
-
 loi sur l’extension des voies de communications et l’aménagement des quartiers ou localités, du 9 mars 1929, et de la loi
 générale sur les zones de développement, du 29 juin 1957; restent également réservées, en ce qui concerne la 4e zone, les
 dispositions des articles 33 et 43.
@@ -794,8 +797,8 @@ dégagent des vapeurs doivent être munis d’un moyen de ventilation autre que 
 Art. 55 Fumée et suie
 1 Toutes les mesures nécessaires doivent être prises pour que la fumée, la suie et les produits de combustion ne puissent
 nuire ni aux habitants d’un immeuble, ni aux voisins.
-2 Les installations de chauffage doivent répondre aux conditions d’hygiène fixées par le règlement d’application.
 
+2 Les installations de chauffage doivent répondre aux conditions d’hygiène fixées par le règlement d’application.
 Art. 56 Cheminées
 1 Les canaux de fumée collectifs, desservant plusieurs appareils situés à des étages différents ou plusieurs appartements,
 
@@ -879,10 +882,10 @@ installations d’intérêt général dont l’emplacement est imposé par leur 
 Section 2 Gabarit de hauteur des constructions
 Art. 60 Gabarit
 1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale de façade
+
 dont la hauteur est définie à l’article 61.(60)
 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 Art. 61 Dimensions du gabarit
-
 1 (60)
 2 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser la moitié de la distance fixée
 
@@ -961,7 +964,6 @@ inscrite au registre foncier.
 
 Section 4 Vues droites
 Art. 72 Baies et vues droites
-
 Les pièces servant à l’habitation de jour ou de nuit, les cuisines et les locaux où l’on travaille en permanence doivent être
 pourvus de baies ouvrant directement sur l’extérieur et disposant d’un champ de vue libre dénommé vue droite.
 Art. 73 Calcul des vues droites
@@ -1037,10 +1039,10 @@ présente loi.
 
 le département ne peut délivrer une autorisation qu’avec l’accord, exprimé sous forme d’un préavis, du département chargé
 de l’agriculture; de même, sur préavis dudit département, la caducité d’une autorisation, au sens de l’article 40, alinéa 5, de
+
 cette ordonnance, pourra être constatée.(32)
 
 Chapitre IX Zones protégées
-
 Section 1 Vieille-Ville et secteur sud des anciennes fortifications
 Art. 83 Principe
 1 L’aménagement et le caractère architectural original des quartiers de la Vieille-Ville et du secteur sud des anciennes
@@ -1116,11 +1118,11 @@ Art. 92 Reconstruction
 Principe
 
 1 Afin de conserver l’homogénéité de l’architecture, la hauteur des corniches et le nombre de niveaux des immeubles
+
 reconstruits au sein des ensembles visés à l’article 89 doivent être maintenus.
 Dérogation
 
 2 Une dérogation quant au nombre de niveaux peut être accordée par le département si l’esthétique de l’ensemble le justifie.
-
 Art. 93(36) Préavis
 1 Les demandes d'autorisation, ainsi que les travaux de réfection de façades et de toitures concernant des immeubles visés
 à l'article 89 sont soumis, pour préavis, à la commission des monuments, de la nature et des sites.
@@ -1268,13 +1270,12 @@ conforme aux exigences du plan directeur des transports, et s’il n’en résul
 l’environnement, le voisinage ou la circulation. Elles doivent en outre ne pas nuire au bon fonctionnement des transports
 publics.
 2 Le département peut demander au requérant de produire un rapport d’impact établissant que le projet répond aux
-
 exigences précitées.
+
 3 L’édification d’un garage collectif en excavation peut être imposée par le département à l’occasion de la construction d’un
 
 immeuble d’habitation ou d’activités professionnelles, notamment s’il en résulte une amélioration sensible de l’environnement
 ou de la circulation.
-
 Art. 109(9) Accessibilité des constructions et installations(49)
 1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière à en
 permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à s’orienter, à se mouvoir
@@ -1353,12 +1354,12 @@ Art. 115 Installations de chauffage
 1 Les installations de chauffage doivent être dimensionnées conformément à la nature et à la destination de la construction
 et munies d’une régulation adéquate, permettant notamment une adaptation automatique de la température du fluide à la
 température extérieure, aux horaires naturels et aux horaires d’utilisation.
+
 2 En règle générale, les corps de chauffe doivent être munis de vannes thermostatiques agréées par le département.
 3 Les installations de chauffage doivent être révisées régulièrement, conformément aux dispositions de la loi sur le
 
 ramonage et les contrôles spécifiques des émanations de fumées, afin de déterminer notamment si elles respectent les
 prescriptions de sécurité et de rendement thermique optimal.
-
 Art. 116(30) Dispositions spéciales
 Au surplus, les dispositions de la loi sur l’énergie, du 18 septembre 1986, sont réservées.
 [Art. 117, 118, 119](30)
@@ -1428,13 +1429,13 @@ Art. 127 Logements en sous-sol
 
 Art. 128 Stockage des résidus
 1 Tout immeuble destiné à l’habitation ou au travail doit être pourvu de locaux réservés à la remise de conteneurs. Ces
-
 locaux doivent en principe être dimensionnés de manière à permettre un tri et une collecte sélective des déchets.(25)
+
 2 Les dimensions des locaux sont fonction de la surface habitable, de la destination de l’immeuble, du volume des
+
 conteneurs et du mode de conditionnement des résidus.
 3 Les locaux doivent être conçus de manière à permettre un maniement aisé des conteneurs. Ils doivent disposer d’un accès
 satisfaisant à la voie publique.
-
 4 Le règlement d’application fixe les normes relatives aux dimensions et à l’aménagement des locaux.
 
 Titre V Mesures administratives
@@ -1513,7 +1514,6 @@ Art. 138 Procès-verbaux
 l’observation de la loi.
 
 Art. 139 Redevance
-
 1 Lorsqu’une construction ou une installation n’est pas conforme à l’autorisation donnée ou si, entreprise sans autorisation,
 
 elle n’est pas conforme aux prescriptions légales, le Conseil d’Etat peut la laisser subsister, à titre précaire, si elle ne nuit pas
@@ -2069,3 +2069,9 @@ n.t. : 3A/2, 4/1
 23.01.2015
 
 21.03.2015
+
+61. n. : (d. : 1/3-6 >> 1/4-7) 1/3
+
+17.04.2015
+
+13.06.2015
