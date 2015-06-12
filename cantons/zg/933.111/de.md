@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.111"
 title: "Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/933.111/versions/560/show_as_json"
+version: "2015-06-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/933.111/versions/1433/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20263"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee
 
-Vom 23. Mai 1996 (Stand 1. Januar 2009)
+Vom 23. Mai 1996 (Stand 13. Juni 2015)
 
 Die Konkordatskommission,
 
@@ -70,6 +70,8 @@ erlässt folgende Ausführungsbestimmungen:
 - b) an den staatlich anerkannten Feiertagen von 09.00 bis 15.00 Uhr.
 
 <sup>3</sup> An Sonntagen dürfen nur Trappnetze und Bären gehoben werden.
+
+<sup>4</sup> Die Fischerei ist verboten, wenn die Licht- und Sichtverhältnisse nicht ausreichen, um die verwendeten Gerätschaften zu überwachen. \*
 
 ## 2.2. Schonbestimmungen
 
@@ -144,7 +146,7 @@ erlässt folgende Ausführungsbestimmungen:
 
 ###### § 13 Freiangelfischerei
 
-<sup>1</sup> Patentfrei ist der Fischfang vom Ufer aus mit einer Angelrute und mit einem einzigen, einfachen Angel mit Schwimmer und einem natürlichen Köder, jedoch ohne Köderfisch, Löffel, Spinner und dergleichen.
+<sup>1</sup> Patentfrei ist der Fischfang vom Ufer aus mit einer Angelrute und mit einem einzigen, einfachen Angel ohne Widerhaken mit Schwimmer und einem natürlichen Köder, jedoch ohne Köderfisch, Löffel, Spinner und dergleichen. \*
 
 ###### § 13a \*
 
@@ -158,18 +160,19 @@ erlässt folgende Ausführungsbestimmungen:
 - b) die Zapfenfischerei mit der Angelrute mit bis zu fünf einfachen Angelhaken oder einem mehrendigen Haken;
 - c) die Spinnfischerei mit der Angelrute mit einem Löffel, Spinner oder Blinker mit bis zu drei mehrendigen Haken;
 - d) die Flugfischerei mit der Fliegenrute mit einem einfachen Angelhaken;
-- e) die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken, mit oder ohne Widerhaken;
+- e) \* die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken;
 - f) die Juckerfischerei mit einem mehrendigen Haken;
-- g) die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal drei mehrendigen Haken, mit oder ohne Widerhaken;
-- h) die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf Schnüren zu je einem Köder mit maximal drei mehrendigen Haken, mit oder ohne Widerhaken.
+- g) \* die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal drei mehrendigen Haken;
+- h) \* die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf Schnüren zu je einem Köder mit maximal drei mehrendigen Haken;
+- i) \* die Schleppangelfischerei mit maximal vier Rutenhunden pro Boot mit je einem Köder und maximal drei mehrendigen Haken.
 
-<sup>2</sup> Jede Patentinhaberin oder jeder Patentinhaber darf gleichzeitig maximal zwei der oben beschriebenen Gerätschaften einsetzen.
+<sup>2</sup> Mit Ausnahme der pro Boot limitierten Fischerei mit Rutenhunden, darf jede Patentinhaberin oder jeder Patentinhaber gleichzeitig maximal zwei der oben beschriebenen Gerätschaften einsetzen. \*
 
 <sup>3</sup> Erlaubt sind künstliche oder natürliche Köder, ausgenommen lebende Köderfische.
 
 <sup>4</sup> Als Hilfsgeräte dürfen nur der Feumer zur Anlandung von Fischen sowie elektronische Geräte zur Ortung von Fischen verwendet werden.
 
-<sup>5</sup> Die Verwendung von Angelhaken mit Widerhaken bei der Hegenen- und bei der Schleppangelfischerei ist nur Anglerinnen und Anglern erlaubt, die über einen Sachkundenachweis verfügen.
+<sup>5</sup> Die Verwendung von Angelhaken mit Widerhaken ist Anglerinnen und Anglern erlaubt, die über einen Sachkundenachweis verfügen und den patentpflichtigen Fischfang ausüben. \*
 
 ###### § 15 Geräte für den Fang von Köderfischen
 
@@ -248,6 +251,14 @@ GS 25, 311
 | 25.06.2007 | 01.01.2008 | § 17 Abs. 4 | geändert | GS 29, 591 |
 | 25.06.2007 | 01.01.2008 | § 18 Abs. 1 | geändert | GS 29, 591 |
 | 03.11.2008 | 01.01.2009 | § 14 | totalrevidiert | GS 29, 1025 |
+| 11.06.2014 | 13.06.2015 | § 6 Abs. 4 | eingefügt | GS 2015/018 |
+| 11.06.2014 | 13.06.2015 | § 13 Abs. 1 | geändert | GS 2015/018 |
+| 11.06.2014 | 13.06.2015 | § 14 Abs. 1, e) | geändert | GS 2015/018 |
+| 11.06.2014 | 13.06.2015 | § 14 Abs. 1, g) | geändert | GS 2015/018 |
+| 11.06.2014 | 13.06.2015 | § 14 Abs. 1, h) | geändert | GS 2015/018 |
+| 11.06.2014 | 13.06.2015 | § 14 Abs. 1, i) | eingefügt | GS 2015/018 |
+| 11.06.2014 | 13.06.2015 | § 14 Abs. 2 | geändert | GS 2015/018 |
+| 11.06.2014 | 13.06.2015 | § 14 Abs. 5 | geändert | GS 2015/018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,6 +267,7 @@ GS 25, 311
 | Erlass | 23.05.1996 | 01.06.1996 | Erstfassung | GS 25, 311 |
 | § 2 Abs. 1 | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
 | § 3 Abs. 3 | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
+| § 6 Abs. 4 | 11.06.2014 | 13.06.2015 | eingefügt | GS 2015/018 |
 | § 7 Abs. 1, e) | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
 | § 7 Abs. 2 | 25.06.2007 | 01.01.2008 | aufgehoben | GS 29, 591 |
 | § 8 Abs. 1 | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
@@ -264,8 +276,15 @@ GS 25, 311
 | § 11 | 25.06.2007 | 01.01.2008 | totalrevidiert | GS 29, 591 |
 | § 12 Abs. 2 | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
 | § 12 Abs. 4 | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
+| § 13 Abs. 1 | 11.06.2014 | 13.06.2015 | geändert | GS 2015/018 |
 | § 13a | 25.06.2007 | 01.01.2008 | totalrevidiert | GS 29, 591 |
 | § 14 | 03.11.2008 | 01.01.2009 | totalrevidiert | GS 29, 1025 |
+| § 14 Abs. 1, e) | 11.06.2014 | 13.06.2015 | geändert | GS 2015/018 |
+| § 14 Abs. 1, g) | 11.06.2014 | 13.06.2015 | geändert | GS 2015/018 |
+| § 14 Abs. 1, h) | 11.06.2014 | 13.06.2015 | geändert | GS 2015/018 |
+| § 14 Abs. 1, i) | 11.06.2014 | 13.06.2015 | eingefügt | GS 2015/018 |
+| § 14 Abs. 2 | 11.06.2014 | 13.06.2015 | geändert | GS 2015/018 |
+| § 14 Abs. 5 | 11.06.2014 | 13.06.2015 | geändert | GS 2015/018 |
 | § 15 Abs. 1 | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
 | § 15 Abs. 2 | 25.06.2007 | 01.01.2008 | eingefügt | GS 29, 591 |
 | § 16 Abs. 1 | 25.06.2007 | 01.01.2008 | geändert | GS 29, 591 |
