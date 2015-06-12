@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.111"
 title: "Ausführungsbestimmungen zum Konkordat über die Fischerei im Zugersee"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/106675/de"
+version: "2015-06-13"
+source: "https://www.lexfind.ch/tolv/106683/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20263"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen zum Konkordat über die
 Fischerei im Zugersee
-Vom 23. Mai 1996 (Stand 1. Januar 2009)
+Vom 23. Mai 1996 (Stand 13. Juni 2015)
 
 Die Konkordatskommission,
 gestützt auf § 20 des Konkordates über die Fischerei im Zugersee vom
@@ -92,7 +92,9 @@ a) von Samstag 12.00 bis Sonntag 15.00 Uhr;
 b) an den staatlich anerkannten Feiertagen von 09.00 bis 15.00 Uhr.
 3
 An Sonntagen dürfen nur Trappnetze und Bären gehoben werden.
-
+4
+Die Fischerei ist verboten, wenn die Licht- und Sichtverhältnisse nicht
+ausreichen, um die verwendeten Gerätschaften zu überwachen. *
 2
 
 933.111
@@ -140,9 +142,10 @@ Der Berufsfischer mit dem grösseren Fanggerät hat das Platzvorrecht gegenüber
 Zulässige Netze und Bären
 1
 Für die Netz- und Bärenfischerei können Gerätschaften mit folgenden Dimensionierungen bewilligt werden:
-Fanggerät
 
 2
+
+Fanggerät
 
 max. Länge
 (in m)
@@ -155,7 +158,9 @@ dest-Maschen pro Satz / Anweite (in mm) zahl Sätze pro
 Kanton / Anzahl Geräte
 pro berechtigte Person
 
-Schwebnetze 90
+Schwebnetze
+
+90
 
 8
 
@@ -169,6 +174,8 @@ Schwyz 3 Sätze / Kt. Luzern
 
 Bodennetze
 
+90
+
 6
 
 ab 24 (Egli) /
@@ -179,8 +186,6 @@ ab 32 (Felchen) / ab 45
 max. 20 Netze
 pro Berufsfischerin oder
 Berufsfischer
-
-90
 
 Bären
 
@@ -220,9 +225,8 @@ Schwimmer haben eine Mindestgrösse von 2,5 l Volumen aufzuweisen. Der
 seeseitig äusserste Schwimmer muss rot, der landseitig innerste weiss sein,
 beide müssen die Initialen des oder der Fischereiberechtigten tragen. *
 3
-Die Oberleine der Netze muss mindestens 50 cm unter der Wasseroberfläche liegen, ausgenommen beim Laichfischfang sowie bei der Fangausübung
-mit dem Trappnetz. Schwebnetze dürfen nicht näher als 100 m zum Ufer
-gesetzt werden.
+Die Oberleine der Netze muss mindestens 50 cm unter der Wasseroberfläche liegen, ausgenommen beim Laichfischfang sowie bei der Fangausübung mit dem Trappnetz. Schwebnetze dürfen nicht näher als 100 m zum
+Ufer gesetzt werden.
 4
 Mit Netzen und Bären gefangene tote oder nicht mehr lebensfähige Fische
 oder Krebse dürfen nicht mehr in den See zurückversetzt werden. In Trappnetzen und Bären gefangene lebensfähige Tiere, die unter die Schonbestimmungen fallen, müssen unverzüglich wieder zurückversetzt werden. *
@@ -234,8 +238,7 @@ täglich, in der übrigen Zeit innert 48 Stunden zu leeren.
 § 13
 Freiangelfischerei
 1
-Patentfrei ist der Fischfang vom Ufer aus mit einer Angelrute und mit einem einzigen, einfachen Angel mit Schwimmer und einem natürlichen Köder, jedoch ohne Köderfisch, Löffel, Spinner und dergleichen.
-
+Patentfrei ist der Fischfang vom Ufer aus mit einer Angelrute und mit einem einzigen, einfachen Angel ohne Widerhaken mit Schwimmer und einem natürlichen Köder, jedoch ohne Köderfisch, Löffel, Spinner und dergleichen. *
 5
 
 933.111
@@ -251,39 +254,39 @@ b) die Zapfenfischerei mit der Angelrute mit bis zu fünf einfachen Angelhaken o
 c) die Spinnfischerei mit der Angelrute mit einem Löffel, Spinner oder
 Blinker mit bis zu drei mehrendigen Haken;
 d) die Flugfischerei mit der Fliegenrute mit einem einfachen Angelhaken;
-e) die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs
+e) * die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs
 an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen
-Angelhaken, mit oder ohne Widerhaken;
+Angelhaken;
 f)
 die Juckerfischerei mit einem mehrendigen Haken;
-g) die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal
-drei mehrendigen Haken, mit oder ohne Widerhaken;
-h) die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf
-Schnüren zu je einem Köder mit maximal drei mehrendigen Haken,
-mit oder ohne Widerhaken.
+g) * die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal
+drei mehrendigen Haken;
+h) * die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf
+Schnüren zu je einem Köder mit maximal drei mehrendigen Haken;
+i) * die Schleppangelfischerei mit maximal vier Rutenhunden pro Boot
+mit je einem Köder und maximal drei mehrendigen Haken.
 2
-Jede Patentinhaberin oder jeder Patentinhaber darf gleichzeitig maximal
-zwei der oben beschriebenen Gerätschaften einsetzen.
+Mit Ausnahme der pro Boot limitierten Fischerei mit Rutenhunden, darf
+jede Patentinhaberin oder jeder Patentinhaber gleichzeitig maximal zwei der
+oben beschriebenen Gerätschaften einsetzen. *
 3
 Erlaubt sind künstliche oder natürliche Köder, ausgenommen lebende Köderfische.
 4
 Als Hilfsgeräte dürfen nur der Feumer zur Anlandung von Fischen sowie
 elektronische Geräte zur Ortung von Fischen verwendet werden.
 5
-Die Verwendung von Angelhaken mit Widerhaken bei der Hegenen- und
-bei der Schleppangelfischerei ist nur Anglerinnen und Anglern erlaubt, die
-über einen Sachkundenachweis verfügen.
+Die Verwendung von Angelhaken mit Widerhaken ist Anglerinnen und
+Anglern erlaubt, die über einen Sachkundenachweis verfügen und den patentpflichtigen Fischfang ausüben. *
+
+6
+
+933.111
 § 15
 Geräte für den Fang von Köderfischen
 1
 Für den Fang von Köderfischen dürfen das Quadratnetz (Senknetz) mit einer Netzfläche von höchstens einem Quadratmeter sowie die Köderflasche
 verwendet werden. *
-
-6
-
-933.111
 2
-
 Köderfische dürfen nur tagsüber für den Eigenbedarf gefangen werden.
 Der Handel mit Köderfischen ist verboten. *
 § 16
@@ -328,7 +331,8 @@ Technische Eingriffe
 Bei technischen Eingriffen oder im Rahmen spezieller Renaturierungsprojekte sind zur Erhaltung der natürlichen Fischfauna des Zugersees insbesondere die Fortpflanzungs- und Aufwuchsgebiete sowie die freie Fischwanderung zu erhalten, zu verbessern oder wiederherzustellen.
 2
 Die Erteilung der fischereirechtlichen Bewilligung für technische Eingriffe
-im Sinne von Art. 8 des Bundesgesetzes über die Fischerei ist Sache der zuständigen kantonalen Behörde.
+im Sinne von Art. 8 des Bundesgesetzes über die Fischerei ist Sache der
+zuständigen kantonalen Behörde.
 § 20
 Pflichten der Inhaber der Privatfischenzen
 1
@@ -374,6 +378,14 @@ Beschluss
 25.06.2007
 25.06.2007
 03.11.2008
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
 
 Inkrafttreten
 01.06.1996
@@ -395,6 +407,14 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2009
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
 
 Element
 Erlass
@@ -416,6 +436,14 @@ Erlass
 § 17 Abs. 4
 § 18 Abs. 1
 § 14
+§ 6 Abs. 4
+§ 13 Abs. 1
+§ 14 Abs. 1, e)
+§ 14 Abs. 1, g)
+§ 14 Abs. 1, h)
+§ 14 Abs. 1, i)
+§ 14 Abs. 2
+§ 14 Abs. 5
 
 Änderung
 Erstfassung
@@ -437,6 +465,14 @@ geändert
 geändert
 geändert
 totalrevidiert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 25, 311
@@ -458,6 +494,14 @@ GS 29, 591
 GS 29, 591
 GS 29, 591
 GS 29, 1025
+GS 2015/018
+GS 2015/018
+GS 2015/018
+GS 2015/018
+GS 2015/018
+GS 2015/018
+GS 2015/018
+GS 2015/018
 
 9
 
@@ -468,6 +512,7 @@ Element
 Erlass
 § 2 Abs. 1
 § 3 Abs. 3
+§ 6 Abs. 4
 § 7 Abs. 1, e)
 § 7 Abs. 2
 § 8 Abs. 1
@@ -476,8 +521,15 @@ Erlass
 § 11
 § 12 Abs. 2
 § 12 Abs. 4
+§ 13 Abs. 1
 § 13a
 § 14
+§ 14 Abs. 1, e)
+§ 14 Abs. 1, g)
+§ 14 Abs. 1, h)
+§ 14 Abs. 1, i)
+§ 14 Abs. 2
+§ 14 Abs. 5
 § 15 Abs. 1
 § 15 Abs. 2
 § 16 Abs. 1
@@ -491,6 +543,7 @@ Beschluss
 23.05.1996
 25.06.2007
 25.06.2007
+11.06.2014
 25.06.2007
 25.06.2007
 25.06.2007
@@ -499,8 +552,15 @@ Beschluss
 25.06.2007
 25.06.2007
 25.06.2007
+11.06.2014
 25.06.2007
 03.11.2008
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
+11.06.2014
 25.06.2007
 25.06.2007
 25.06.2007
@@ -512,6 +572,7 @@ Inkrafttreten
 01.06.1996
 01.01.2008
 01.01.2008
+13.06.2015
 01.01.2008
 01.01.2008
 01.01.2008
@@ -520,8 +581,15 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+13.06.2015
 01.01.2008
 01.01.2009
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
+13.06.2015
 01.01.2008
 01.01.2008
 01.01.2008
@@ -533,6 +601,7 @@ Inkrafttreten
 Erstfassung
 geändert
 geändert
+eingefügt
 geändert
 aufgehoben
 geändert
@@ -541,8 +610,15 @@ eingefügt
 totalrevidiert
 geändert
 geändert
+geändert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -554,6 +630,7 @@ GS Fundstelle
 GS 25, 311
 GS 29, 591
 GS 29, 591
+GS 2015/018
 GS 29, 591
 GS 29, 591
 GS 29, 591
@@ -562,8 +639,15 @@ GS 29, 591
 GS 29, 591
 GS 29, 591
 GS 29, 591
+GS 2015/018
 GS 29, 591
 GS 29, 1025
+GS 2015/018
+GS 2015/018
+GS 2015/018
+GS 2015/018
+GS 2015/018
+GS 2015/018
 GS 29, 591
 GS 29, 591
 GS 29, 591
