@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.211"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/933.211/versions/318/show_as_json"
+version: "2015-06-13"
+source: "https://bgs.zg.ch/api/de/texts_of_law/933.211/versions/1432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20812"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Fischerei
 
-Vom 12. Dezember 1995 (Stand 1. Januar 2012)
+Vom 12. Dezember 1995 (Stand 13. Juni 2015)
 
 Der Regierungsrat des Kantons Zug,
 
-in Vollziehung des Gesetzes über die Fischerei vom 26. Januar 1995[^1] sowie gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^2]
+in Vollziehung des Gesetzes über die Fischerei vom 26. Januar 1995[^1] sowie gestützt auf § 47 Abs. 1 Bst. d der Kantonsverfassung[^2], \*
 
 beschliesst:
 
@@ -55,13 +55,15 @@ beschliesst:
 
 <sup>3</sup> An Sonntagen dürfen keine Netze gehoben werden, ausgenommen Trappnetze.
 
+<sup>4</sup> Die Angelfischerei ist verboten, wenn die Licht- und Sichtverhältnisse nicht ausreichen, um die verwendeten Gerätschaften zu beaufsichtigen. \*
+
 ###### § 4a \* Anforderungen an die Fischereiberechtigung
 
 <sup>1</sup> Wer eine Fischereiberechtigung erwerben will, muss ausreichende Kenntnisse über Fische und Krebse und die tierschutzgerechte Ausübung der Fischerei nachweisen.
 
 <sup>2</sup> Die ausreichenden Kenntnisse nach Abs. 1 werden durch einen Sachkundenachweis erbracht.
 
-<sup>3</sup> Die Patentausgabestellen anerkennen nur Sachkundenachweise, die aufgrund einer erfolgreich absolvierten Prüfung ausgestellt worden sind.
+<sup>3</sup> … \*
 
 <sup>4</sup> Keinen Sachkundenachweis braucht, wer eine Fischereiberechtigung von weniger als einem Monat Gültigkeitsdauer erwerben will.
 
@@ -88,7 +90,7 @@ beschliesst:
 - a) Forelle in stehenden Gewässern: 40 cm
 - b) Forelle in Fliessgewässern und in Stauhaltungen: 24 cm
 - c) Rötel: 22 cm
-- d) Felchen: 28 cm
+- d) \* Felchen im Zugersee: 28 cm; Felchen im Ägerisee: 26 cm
 - e) Äsche: 30 cm
 - f) Hecht: 50 cm
 - g) Egli: 15 cm
@@ -193,16 +195,17 @@ beschliesst:
 - b) die Zapfenfischerei mit der Angelrute mit bis zu fünf einfachen Angelhaken oder einem mehrendigen Haken;
 - c) die Spinnfischerei mit der Angelrute mit einem Löffel, Spinner oder Blinker mit bis zu drei mehrendigen Haken;
 - d) die Flugfischerei mit der Fliegenrute mit einem einfachen Angelhaken;
-- e) die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken, mit oder ohne Widerhaken;
+- e) \* die Hegenenfischerei mit der Angelrute (Hegene) mit höchstens sechs an der Leitschnur angebrachten Seitenschnüren mit je einem einfachen Angelhaken;
 - f) die Juckerfischerei mit einem mehrendigen Haken;
-- g) die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal drei mehrendigen Haken, mit oder ohne Widerhaken;
-- h) die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf Schnüren zu je einem Köder mit maximal drei mehrendigen Haken, mit oder ohne Widerhaken.
+- g) \* die Schleppangelfischerei mit einer gesteckten Rute oder einem Seehund mit höchstens fünf Köderleinen zu je einem Köder mit maximal drei mehrendigen Haken;
+- h) \* die Schleppangelfischerei mit der Tiefseeschleike mit höchstens fünf Schnüren zu je einem Köder mit maximal drei mehrendigen Haken;
+- i) \* die Schleppangelfischerei mit maximal vier Rutenhunden pro Boot und je einem Köder und maximal drei mehrendigen Haken.
 
-<sup>2</sup> Die Verwendung von Angelhaken mit Widerhaken bei der Hegenen- und bei der Schleppangelfischerei ist nur jenen Anglerinnen und Anglern erlaubt, die über einen Sachkundenachweis nach § 4a verfügen.
+<sup>2</sup> Die Verwendung von Angelhaken mit Widerhaken ist nur in den Seen und nur jenen Anglerinnen und Anglern erlaubt, die über einen Sachkundenachweis verfügen und den patentpflichtigen Fischfang ausüben. In Fliessgewässern ist die Verwendung von Angelhaken mit Widerhaken verboten. \*
 
 <sup>3</sup> Als Hilfsgerät dürfen nur der Feumer zur Anlandung von Fischen, Geräte zur Ortung von Fischen sowie zur Bestimmung der Gewässertiefen verwendet werden.
 
-<sup>4</sup> In stehenden Gewässern darf jede Patentinhaberin oder jeder Patentinhaber gleichzeitig maximal zwei der in Absatz 1 beschriebenen Gerätschaften einsetzen. Bei der Fischerei in Fliessgewässern sowie beim Angeln mit dem Jugendpatent ohne Sachkundenachweis ist nur eine Gerätschaft erlaubt.
+<sup>4</sup> Mit Ausnahme der pro Boot limitieren Fischerei mit Rutenhunden, darf in stehenden Gewässern jede Patentinhaberin oder jeder Patentinhaber gleichzeitig maximal zwei der in Absatz 1 beschriebenen Gerätschaften einsetzen. Bei der Fischerei in Fliessgewässern sowie beim Angeln mit dem Jugendpatent ohne Sachkundenachweis ist nur eine Gerätschaft erlaubt. \*
 
 <sup>5</sup> Erlaubt sind künstliche oder natürliche Köder, ausgenommen lebende Köderfische.
 
@@ -287,7 +290,7 @@ beschliesst:
 
 ###### § 21a \* Sachkundenachweis
 
-<sup>1</sup> Sachkundenachweise, die aufgrund eines bezogenen Patentes ausgestellt wurden, berechtigen während einer Übergangsfrist bis zum 31. Dezember 2010 zum Erwerb einer Berechtigung zum Fang von Fischen oder Krebsen.
+<sup>1</sup> … \*
 
 ###### § 22 Fischerei in der Reuss
 
@@ -350,16 +353,31 @@ GS 25, 211
 | 08.03.2011 | 01.01.2012 | § 14 Abs. 3 | geändert | GS 31, 71 |
 | 08.03.2011 | 01.01.2012 | § 15 Abs. 1 | geändert | GS 31, 71 |
 | 08.03.2011 | 01.01.2012 | § 18 Abs. 3 | geändert | GS 31, 71 |
+| 17.02.2015 | 13.06.2015 | Ingress | geändert | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 4 Abs. 4 | eingefügt | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 4a Abs. 3 | aufgehoben | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 6 Abs. 1, d) | geändert | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 13 Abs. 1, e) | geändert | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 13 Abs. 1, g) | geändert | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 13 Abs. 1, h) | geändert | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 13 Abs. 1, i) | eingefügt | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 13 Abs. 2 | geändert | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 13 Abs. 4 | geändert | GS 2015/017 |
+| 17.02.2015 | 13.06.2015 | § 21a Abs. 1 | aufgehoben | GS 2015/017 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.12.1995 | 01.01.1996 | Erstfassung | GS 25, 211 |
+| Ingress | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
 | § 2 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 4 Abs. 4 | 17.02.2015 | 13.06.2015 | eingefügt | GS 2015/017 |
 | § 4a | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
+| § 4a Abs. 3 | 17.02.2015 | 13.06.2015 | aufgehoben | GS 2015/017 |
 | § 5 Abs. 1, g) | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 5 Abs. 2 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
+| § 6 Abs. 1, d) | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
 | § 6 Abs. 2 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
 | § 8 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 8 Abs. 4 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
@@ -376,6 +394,12 @@ GS 25, 211
 | § 12a Abs. 2 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
 | § 12a Abs. 3 | 23.09.2008 | 01.01.2009 | aufgehoben | GS 29, 1019 |
 | § 13 | 23.09.2008 | 01.01.2009 | totalrevidiert | GS 29, 1019 |
+| § 13 Abs. 1, e) | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
+| § 13 Abs. 1, g) | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
+| § 13 Abs. 1, h) | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
+| § 13 Abs. 1, i) | 17.02.2015 | 13.06.2015 | eingefügt | GS 2015/017 |
+| § 13 Abs. 2 | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
+| § 13 Abs. 4 | 17.02.2015 | 13.06.2015 | geändert | GS 2015/017 |
 | § 14 | 23.09.2008 | 01.01.2009 | totalrevidiert | GS 29, 1019 |
 | § 14 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 15 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
@@ -398,6 +422,7 @@ GS 25, 211
 | § 20 Abs. 2 | 23.09.2008 | 01.01.2009 | geändert | GS 29, 1019 |
 | § 21 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 21a | 23.09.2008 | 01.01.2009 | eingefügt | GS 29, 1019 |
+| § 21a Abs. 1 | 17.02.2015 | 13.06.2015 | aufgehoben | GS 2015/017 |
 
 [^1]: BGS 933.21
 [^2]: BGS 111.1
