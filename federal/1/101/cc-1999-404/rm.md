@@ -4,8 +4,8 @@ sr: "101"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999"
 lang: "rm"
-version: "2014-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20140518/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20140518-rm-pdf-a.pdf"
+version: "2015-06-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20150614/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1999-404-20150614-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -452,9 +452,9 @@ Restricziuns dals dretgs fundamentals
 
 giantas ston esser previsas en la lescha sezza. Exceptads èn cas d’in privel serius,
 direct che n’è betg d’evitar en autra maniera.
-2 Restricziuns da dretgs fundamentals ston esser giustifitgads tras in interess public u
+2 Restricziuns da dretgs fundamentals ston esser giustifitgadas tras in interess public
 
-tras la protecziun da dretgs fundamentals da terzas persunas.
+u tras la protecziun da dretgs fundamentals da terzas persunas.
 3 Restricziuns da dretgs fundamentals ston esser en proporziun.
 4 Il cuntegn essenzial dals dretgs fundamentals è inviolabel.
 
