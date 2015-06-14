@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordinanza del 12 dicembre 1977 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20130101-it-pdf-a.pdf"
+version: "2015-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20150615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20150615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e l’aiuto umanitario internazionali
 
 974.01
 
-del 12 dicembre 1977 (Stato 1° gennaio 2013)
+del 12 dicembre 1977 (Stato 15 giugno 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 15 della legge federale del 19 marzo 19761 su la cooperazione allo
@@ -29,8 +29,7 @@ Uffici federali
 
 1 Gli uffici federali seguenti sono incaricati dell’esecuzione della legge:
 
-a.2 la Direzione dello sviluppo e della cooperazione (DSC) del Dipartimento
-federale degli affari esteri (DFAE);
+a.2 la Direzione dello sviluppo e della cooperazione (DSC) del Dipartimento federale degli affari esteri (DFAE);
 b.
 
 la Segreteria di Stato dell’economia (SECO)3 del Dipartimento federale
@@ -146,7 +145,7 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 198
 Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 873). Di detta mod. è tenuto conto in tutto il presente testo.
 
-Sviluppo e aiuto umanitario internazionali
+Cooperazione allo sviluppo e aiuto umanitario internazionali. O
 
 974.01
 
@@ -256,9 +255,6 @@ Art. 14
 Provvedimenti
 
 1 La DSC è competente per i provvedimenti d’aiuto umanitario.8
-2 Per l’aiuto umanitario operativo la DSC dispone del Corpo svizzero per l’aiuto in
-caso di catastrofe all’estero (ASC). Questo Corpo è diretto dal Delegato per l’aiuto
-in caso di catastrofe all’estero.9
 
 7
 8
@@ -270,10 +266,13 @@ Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 198
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988
 (RU 1988 959).
 
-Sviluppo e aiuto umanitario internazionali
+Cooperazione allo sviluppo e aiuto umanitario internazionali. O
 
 974.01
 
+2 Per l’aiuto umanitario operativo la DSC dispone del Corpo svizzero per l’aiuto in
+caso di catastrofe all’estero (ASC). Questo Corpo è diretto dal Delegato per l’aiuto
+in caso di catastrofe all’estero.9
 3 Sono riservate le competenze secondo il decreto del Consiglio federale del 26 gen-
 
 naio 197210 per l’esecuzione dell’accordo internazionale sui cereali del 1971 (Convenzione concernente l’aiuto alimentare).
@@ -311,7 +310,6 @@ Superamento dei costi
 Se le spese d’attuazione di provvedimenti previsti non superano il credito concesso
 di più di un quarto, i costi suppletivi possono essere decretati dai dipartimenti o dagli
 uffici federali competenti, nell’ambito delle loro competenze finanziarie.
-
 9
 10
 
@@ -370,20 +368,18 @@ mettono a disposizione dei compartecipanti o degli intermediari.
 circa l’impiego dei fondi, in collaborazione con il Controllo federale delle finanze.
 
 Sezione 5: Esecuzione
-Art. 21
+Art. 2117
 
 Conclusione d’accordi
 
 1 Se la natura dei provvedimenti lo consente, sono conclusi, con i compartecipanti e
 
 gli intermediari, accordi d’attuazione.
-2 Gli uffici federali competenti possono concludere accordi di diritto pubblico o pri-
+2 Gli uffici federali competenti possono concludere accordi di diritto internazionale
 
-vato, come anche di diritto internazionale, purché i crediti siano stati stanziati.17
-3 Gli accordi di diritto internazionale, disciplinanti i principi generali della coopera-
-
-zione con uno o più Stati o con un’organizzazione internazionale, sono esclusi dalla
-predetta competenza.
+di portata limitata, come anche accordi di diritto pubblico o privato, purché i crediti
+siano stati stanziati. Gli accordi di diritto internazionale che non sono di portata
+limitata e si riferiscono a progetti o programmi possono essere conclusi dal Dipartimento competente purché i crediti siano stati stanziati.
 Art. 22
 
 Personale
@@ -398,6 +394,7 @@ Acquisto di materiale
 All’acquisto di materiale è applicabile l’ordinanza dell’8 dicembre 197518 sugli
 acquisti. Occorre tener conto delle condizioni esistenti nello Stato compartecipante e
 dell’effetto generale sullo sviluppo.
+
 16
 17
 18
@@ -406,12 +403,12 @@ dell’effetto generale sullo sviluppo.
 
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988
 (RU 1988 959).
-Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988
-(RU 1988 959).
+Nuovo testo giusta il n. I dell’O del 27 mag. 2015, in vigore dal 15 giu. 2015
+(RU 2015 1683).
 [RU 1975 2373, 1976 504, 1988 1206, 1993 2525. RU 1996 518 art. 71. let. b]. Vedi ora
 l’O dell’11 dic. 1995 sugli acquisti pubblici (RS 172.056.11).
 
-Sviluppo e aiuto umanitario internazionali
+Cooperazione allo sviluppo e aiuto umanitario internazionali. O
 
 974.01
 
@@ -446,8 +443,7 @@ un’importanza fondamentale;
 
 c.
 
-prendere decisioni, in caso di dubbio, circa l’esecuzione dell’ordinanza,
-tenuto conto che i temi rilevanti sono sottoposti al Consiglio federale;
+prendere decisioni, in caso di dubbio, circa l’esecuzione dell’ordinanza, tenuto conto che i temi rilevanti sono sottoposti al Consiglio federale;
 
 d.
 
@@ -459,20 +455,20 @@ Svizzera.
 dei servizi rappresentati nel CISCI può chiedere la convocazione d’una seduta.
 Art. 25
 
-Commissione consultiva per lo sviluppo e la cooperazione
-internazionali22
+Commissione consultiva per la cooperazione internazionale22
 
 1 La
 
-Commissione consultiva per lo sviluppo e la cooperazione internazionali
-(Commissione consultiva) è composta al massimo di 25 membri. Questi ultimi non
-devono fare parte dell’Amministrazione federale.23
+Commissione consultiva per la cooperazione internazionale (Commissione
+consultiva) è composta al massimo di 25 membri. Questi ultimi non devono fare
+parte dell’Amministrazione federale.23
 
 19
 20
 
 21
 22
+
 23
 
 Nuova denominazione giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
@@ -482,8 +478,9 @@ dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (R
 con effetto dal 1° gen. 2013.
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 873).
-Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
-(RU 1998 873).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I 1.1 dell’O del 9 nov. 2011 (verifica delle commissioni
 extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
@@ -558,7 +555,7 @@ extraparlamentari), con effetto dal 1° gen. 2008 (RU 2007 4525).
 Nuovo testo giusta il n. I dell’O del 29 apr. 1987, in vigore dal 1° lug. 1988
 (RU 1988 959).
 
-Sviluppo e aiuto umanitario internazionali
+Cooperazione allo sviluppo e aiuto umanitario internazionali. O
 
 974.01
 
@@ -648,8 +645,7 @@ Disposizioni transitorie della modifica del 5 marzo 201031
 
 a.
 
-prepara le basi contrattuali necessarie per la partecipazione della Confederazione alla società e presenta una proposta al Consiglio federale; provvede
-affinché gli obblighi della società (art. 30c cpv. 2) siano stabiliti contrattualmente;
+prepara le basi contrattuali necessarie per la partecipazione della Confederazione alla società e presenta una proposta al Consiglio federale; provvede affinché gli obblighi della società (art. 30c cpv. 2) siano stabiliti contrattualmente;
 
 b.
 
@@ -682,24 +678,20 @@ RU 2010 933
 
 974.01
 
-Sviluppo e aiuto umanitario internazionali
+Cooperazione allo sviluppo e aiuto umanitario internazionali. O
 
 Allegato 132
 (art. 15)
 
 Competenze finanziarie nel settore della cooperazione allo sviluppo
-Importo degli Competenza
+Importo degli Competenza finan- Competenza finanziaria
 impegni
-finanziaria per
-provvedimenti di
-cooperazione
-tecnica (art. 6)
-
-Competenza finanziaria
-per provvedimenti
-d’aiuto finanziario
+ziaria per provvedi- per provvedimenti
+menti di cooperazio- d’aiuto finanziario
+ne
 bilaterale, per i quali è
 competente la DSC
+tecnica (art. 6)
 (art. 7 cpv. 1)
 
 Competenza finanziaria
@@ -717,9 +709,9 @@ d’aiuto finanziario
 d’aiuto finanziario
 politica commerciale e
 multilaterale, per i quali multilaterale, per i quali per promuovere
+l’impiego di mezzi
 la DSC assicura la
 la SECO assicura la
-l’impiego di mezzi
 dell’economia privata
 coordinazione
 coordinazione
