@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Übereinkommen vom 29. März 1972 über die völkerrechtliche Haftung für Schäden durch Weltraumgegenstände"
 lang: "de"
-version: "2011-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20111121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20111121-de-pdf-a.pdf"
+version: "2015-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20150615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20150615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 26. November 19732
 Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1974
 In Kraft getreten für die Schweiz am 22. Januar 1974
 
-(Stand am 21. November 2011)
+(Stand am 15. Juni 2015)
 
 Die Vertragsstaaten,
 in Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken;
@@ -37,12 +37,6 @@ in der Überzeugung, dass die Schaffung solcher Regeln und Verfahren zur Stärku
 der internationalen Zusammenarbeit auf dem Gebiet der Erforschung und Nutzung
 des Weltraums zu friedlichen Zwecken beitragen wird,
 sind wie folgt übereingekommen:
-Art. I
-Im Sinne dieses Übereinkommens
-a)
-
-bedeutet der Ausdruck «Schaden» Tod, Körperverletzung oder sonstige Gesundheitsbeeinträchtigung sowie Verlust oder Schädigung des Vermögens
-eines Staates oder einer natürlichen oder juristischen Person oder des Vermögens einer internationalen zwischenstaatlichen Organisation;
 
 AS 1974 784; BBl 1973 I 1289
 1
@@ -59,6 +53,13 @@ SR 0.790
 0.790.2
 
 Weltraumrecht
+
+Art. I
+Im Sinne dieses Übereinkommens
+a)
+
+bedeutet der Ausdruck «Schaden» Tod, Körperverletzung oder sonstige Gesundheitsbeeinträchtigung sowie Verlust oder Schädigung des Vermögens
+eines Staates oder einer natürlichen oder juristischen Person oder des Vermögens einer internationalen zwischenstaatlichen Organisation;
 
 b)
 
@@ -88,6 +89,9 @@ Art. IV
 1. Verursacht ein Weltraumgegenstand eines Startstaats anderswo als auf der Erdoberfläche einen Schaden an einem Weltraumgegenstand eines anderen Startstaats
 oder einen Personen- oder Sachschaden an Bord eines solchen Weltraumgegenstands und entsteht dadurch einem dritten Staat oder dessen natürlichen oder juristischen Personen ein Schaden, so haften die beiden erstgenannten Staaten dem dritten
 Staat solidarisch in folgendem Umfang:
+
+2
+
 a)
 
 ist der Schaden dem dritten Staat auf der Erdoberfläche oder an einem Luftfahrzeug im Flug entstanden, so haften sie dem dritten Staat unbedingt;
@@ -98,16 +102,13 @@ ist der Schaden an einem Weltraumgegenstand des dritten Staates oder ist
 der Personen- oder Sachschaden an Bord eines solchen Weltraumgegenstands anderswo als auf der Erdoberfläche entstanden, so haften sie dem dritten Staat bei Verschulden eines der beiden erstgenannten Staaten oder bei
 Verschulden von Personen, für die einer von ihnen verantwortlich ist.
 
-2. In allen Fällen der solidarischen Haftung im Sinne des Absatzes 1 wird die Schadenersatzlast zwischen den beiden erstgenannten Staaten entsprechend dem Ausmass ihres jeweiligen Verschuldens aufgeteilt; kann das Ausmass des Verschuldens
-jedes dieser Staaten nicht festgestellt werden, so haften sie zu gleichen Teilen. Diese
-Aufteilung lässt das Recht des dritten Staates unberührt, den gesamten Schadenersatz nach diesem Übereinkommen von einzelnen oder allen der solidarisch haftenden Startstaaten zu fordern.
-
-2
-
 Völkerrechtliche Haftung für Schäden durch Weltraumgegenstände
 
 0.790.2
 
+2. In allen Fällen der solidarischen Haftung im Sinne des Absatzes 1 wird die Schadenersatzlast zwischen den beiden erstgenannten Staaten entsprechend dem Ausmass ihres jeweiligen Verschuldens aufgeteilt; kann das Ausmass des Verschuldens
+jedes dieser Staaten nicht festgestellt werden, so haften sie zu gleichen Teilen. Diese
+Aufteilung lässt das Recht des dritten Staates unberührt, den gesamten Schadenersatz nach diesem Übereinkommen von einzelnen oder allen der solidarisch haftenden Startstaaten zu fordern.
 Art. V
 1. Starten zwei oder mehr Staaten einen Weltraumgegenstand gemeinsam, so haften
 sie solidarisch für jeden daraus entstehenden Schaden.
@@ -130,6 +131,9 @@ Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung des Weltra
 Art. VII
 Dieses Übereinkommen findet keine Anwendung auf Schäden, die durch einen
 Weltraumgegenstand eines Startstaats folgenden Personen zugefügt werden:
+
+4
+
 a)
 
 Angehörigen dieses Startstaats;
@@ -140,13 +144,6 @@ Ausländern, während sie am Betrieb des Weltraumgegenstands zu irgendeiner Zeit
 während sie sich auf Grund einer Einladung des Startstaats in unmittelbarer
 Nähe eines vorgesehenen Start- oder Bergungsgebiets befinden.
 
-Art. VIII
-1. Ein Staat, der einen Schaden erleidet oder dessen natürliche oder juristische
-Personen einen Schaden erleiden, kann gegen den Startstaat einen Anspruch auf
-Ersatz dieses Schadens geltend machen.
-
-4
-
 SR 0.120
 
 3
@@ -155,6 +152,10 @@ SR 0.120
 
 Weltraumrecht
 
+Art. VIII
+1. Ein Staat, der einen Schaden erleidet oder dessen natürliche oder juristische
+Personen einen Schaden erleiden, kann gegen den Startstaat einen Anspruch auf
+Ersatz dieses Schadens geltend machen.
 2. Hat der Heimatstaat keinen Anspruch geltend gemacht, so kann ein anderer Staat
 wegen Schäden, die natürliche oder juristische Personen in seinem Hoheitsgebiet
 erlitten haben, gegen den Startstaat einen Anspruch geltend machen.
@@ -185,9 +186,7 @@ Schadens nicht bekannt ist. In diesem Fall ist jedoch der anspruchstellende Staa
 berechtigt, nach Ablauf der betreffenden Frist innerhalb eines Jahres nach Bekanntwerden des vollen Ausmasses des Schadens seinen Anspruch zu ändern und zusätzliche Unterlagen vorzulegen.
 Art. XI
 1. Die Geltendmachung eines Schadenersatzanspruchs gegen einen Startstaat nach
-diesem Übereinkommen setzt nicht die Erschöpfung der innerstaatlichen Rechtsmittel voraus, die einem anspruchstellenden Staat oder den von ihm vertretenen
-natürlichen oder juristischen Personen zur Verfügung stehen.
-2. Dieses Übereinkommen hindert einen Staat oder eine von ihm vertretene natürliche oder juristische Person nicht daran, vor den Gerichten oder Verwaltungsbehörden eines Startstaats einen Anspruch zu verfolgen. Ein Staat ist jedoch nicht berech-
+diesem Übereinkommen setzt nicht die Erschöpfung der innerstaatlichen Rechts-
 
 4
 
@@ -195,7 +194,9 @@ Völkerrechtliche Haftung für Schäden durch Weltraumgegenstände
 
 0.790.2
 
-tigt, einen Anspruch nach diesem Übereinkommen wegen eines Schadens geltend zu
+mittel voraus, die einem anspruchstellenden Staat oder den von ihm vertretenen
+natürlichen oder juristischen Personen zur Verfügung stehen.
+2. Dieses Übereinkommen hindert einen Staat oder eine von ihm vertretene natürliche oder juristische Person nicht daran, vor den Gerichten oder Verwaltungsbehörden eines Startstaats einen Anspruch zu verfolgen. Ein Staat ist jedoch nicht berechtigt, einen Anspruch nach diesem Übereinkommen wegen eines Schadens geltend zu
 machen, dessentwegen bereits vor den Gerichten oder Verwaltungsbehörden eines
 Startstaats oder nach einer anderen, die betreffenden Staaten bindenden internationalen Übereinkunft ein Anspruch verfolgt wird.
 Art. XII
@@ -220,17 +221,18 @@ dem Antrag auf Einsetzung der Schadenskommission.
 2. Kommt innerhalb von vier Monaten nach dem Antrag auf Einsetzung der Kommission eine Einigung über die Person des Vorsitzenden nicht zustande, so kann
 jede Partei den Generalsekretär der Vereinten Nationen ersuchen, den Vorsitzenden
 innerhalb einer weiteren Frist von zwei Monaten zu bestellen.
-Art. XVI
-1. Bestellt eine Partei ihr Mitglied nicht innerhalb der vorgeschriebenen Frist, so
-besteht auf Antrag der anderen Partei die Schadenskommission nur aus dem Vorsitzenden.
-2. Wird ein Sitz in der Kommission aus irgendeinem Grunde frei, so wird er nach
-dem für die ursprüngliche Bestellung angewendeten Verfahren neu besetzt.
+
 5
 
 0.790.2
 
 Weltraumrecht
 
+Art. XVI
+1. Bestellt eine Partei ihr Mitglied nicht innerhalb der vorgeschriebenen Frist, so
+besteht auf Antrag der anderen Partei die Schadenskommission nur aus dem Vorsitzenden.
+2. Wird ein Sitz in der Kommission aus irgendeinem Grunde frei, so wird er nach
+dem für die ursprüngliche Bestellung angewendeten Verfahren neu besetzt.
 3. Die Kommission regelt ihr Verfahren selbst.
 4. Die Kommission bestimmt den oder die Orte, an denen sie zusammentritt, und
 ordnet alle sonstigen Verwaltungsangelegenheiten.
@@ -257,9 +259,6 @@ Die Kommission legt die Gründe für ihre Entscheidung oder ihren Spruch dar.
 spätestens jedoch ein Jahr nach ihrer Einsetzung, sofern sie nicht eine Verlängerung
 dieser Frist für notwendig erachtet.
 4. Die Kommission veröffentlicht ihre Entscheidung oder ihren Spruch. Sie übermittelt jeder Partei und dem Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift ihrer Entscheidung oder ihres Spruches.
-Art. XX
-Die Kosten der Schadenskommission werden von den Parteien zu gleichen Teilen
-getragen, sofern die Kommission nicht etwas anderes beschliesst.
 
 6
 
@@ -267,6 +266,9 @@ Völkerrechtliche Haftung für Schäden durch Weltraumgegenstände
 
 0.790.2
 
+Art. XX
+Die Kosten der Schadenskommission werden von den Parteien zu gleichen Teilen
+getragen, sofern die Kommission nicht etwas anderes beschliesst.
 Art. XXI
 Stellt der von einem Weltraumgegenstand verursachte Schaden eine Gefahr grossen
 Ausmasses für Menschenleben dar oder beeinträchtigt er ernsthaft die Lebensbedingungen der Bevölkerung oder das Funktionieren lebenswichtiger Zentren, so prüfen
@@ -300,8 +302,6 @@ kann, wenn die Organisation innerhalb von sechs Monaten den als Schadenersatz ve
 Organisation entstanden sind, die eine Erklärung nach Absatz 1 abgegeben hat, sind
 von einem Mitgliedstaat der Organisation geltend zu machen, der Vertragsstaat
 dieses Übereinkommens ist.
-Art. XXIII
-1. Dieses Übereinkommen lässt andere in Kraft befindliche internationale Übereinkünfte insoweit unberührt, als es sich um die Beziehungen zwischen den Vertragsstaaten dieser Übereinkünfte handelt.
 
 7
 
@@ -309,6 +309,8 @@ Art. XXIII
 
 Weltraumrecht
 
+Art. XXIII
+1. Dieses Übereinkommen lässt andere in Kraft befindliche internationale Übereinkünfte insoweit unberührt, als es sich um die Beziehungen zwischen den Vertragsstaaten dieser Übereinkünfte handelt.
 2. Dieses Übereinkommen hindert Staaten nicht daran, internationale Übereinkünfte
 zu seiner Bestätigung, Ergänzung oder Erweiterung zu schliessen.
 Art. XXIV
@@ -336,9 +338,6 @@ mit der Annahme durch diesen in Kraft.
 Art. XXVI
 Zehn Jahre nach Inkrafttreten dieses Übereinkommens wird die Frage der Oberprüfung des Übereinkommens auf die vorläufige Tagesordnung der Generalversammlung der Vereinten Nationen gesetzt, um angesichts der Anwendung des Übereinkommens bis zu diesem Zeitpunkt zu prüfen, ob es einer Revision bedarf. Nachdem
 das Übereinkommen fünf Jahre in Kraft gewesen ist, wird jedoch auf Antrag eines
-Drittels der Vertragsstaaten und mit Zustimmung der Mehrheit der Vertragsstaaten
-eine Konferenz der Vertragsstaaten zur Überprüfung dieses Übereinkommens einberufen.
-
 5
 
 8
@@ -349,6 +348,8 @@ Völkerrechtliche Haftung für Schäden durch Weltraumgegenstände
 
 0.790.2
 
+Drittels der Vertragsstaaten und mit Zustimmung der Mehrheit der Vertragsstaaten
+eine Konferenz der Vertragsstaaten zur Überprüfung dieses Übereinkommens einberufen.
 Art. XXVII
 Jeder Vertragsstaat kann von diesem Übereinkommen ein Jahr nach dessen Inkrafttreten durch eine schriftliche, an die Depositarregierungen gerichtete Notifikation
 zurücktreten. Der Rücktritt wird ein Jahr nach Eingang dieser Notifikation wirksam.
@@ -368,13 +369,12 @@ Geschehen zu London, Moskau und Washington am 29. März 1972 in drei Urschriften
 
 Weltraumrecht
 
-Geltungsbereich am 21. November 20116
+Geltungsbereich am 15. Juni 20156
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Algerien
 17. Oktober
@@ -413,9 +413,6 @@ China*a
 Hongkong
 3. Juni
 1997
-China (Taiwan)
-9. Februar
-1973
 Dänemark*
 1. April
 1977
@@ -539,8 +536,10 @@ Inkrafttreten
 20. Februar
 1975
 
-AS 1974 793, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219, 1990
-1996, 2005 2085, 2007 2055 und 2011 431. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 1974 784, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219,
+1990 1996, 2005 2085, 2007 2055, 2012 431 und 2015 2575.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.790.2
 
@@ -550,14 +549,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Kasachstan
 Katar
 Kenia
+Kolumbien
 Korea (Süd-)
 Kuba
 Kuwait*
@@ -565,6 +564,7 @@ Laos
 Libanon
 Libyen
 Liechtenstein
+Litauen
 Luxemburg
 Mali
 Malta
@@ -595,16 +595,16 @@ Saudi-Arabien
 Schweden*
 Schweiz
 Senegal
+Serbien
 Seychellen
-Singapur
-Slowakei
-Slowenien
 
 11. Juli
 1998 B
 11. Januar
 1974 B
 25. September 1975 B
+2. Juli
+2014
 14. Januar
 1980
 25. November 1982 B
@@ -617,6 +617,8 @@ Slowenien
 20. April
 2010 B
 24. Dezember 1979 B
+25. März
+2013 B
 18. Oktober
 1983
 9. Juni
@@ -644,6 +646,8 @@ Slowenien
 11. Januar
 1974
 25. September 1975
+2. Juli
+2014
 14. Januar
 1980
 25. November 1982
@@ -656,6 +660,8 @@ Slowenien
 20. April
 2010
 24. Dezember 1979
+25. März
+2013
 18. Oktober
 1983
 1. September 1972
@@ -709,14 +715,10 @@ Slowenien
 1974
 26. März
 1975
+20. Oktober
+1975 B
 5. Januar
 1978 B
-19. August
-1975
-7. April
-2006 N
-27. Mai
-1992 N
 
 17. Februar
 1981
@@ -749,14 +751,10 @@ Slowenien
 1974
 26. März
 1975
+20. Oktober
+1975
 5. Januar
 1978
-19. August
-1975
-1. Januar
-1993
-25. Juni
-1991
 11
 
 0.790.2
@@ -767,14 +765,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Singapur
+Slowakei
+Slowenien
 Spanien
 Sri Lanka
 St. Vincent und die Grenadinen
+Südafrika
 Syrien
 Togo
 Trinidad und Tobago
@@ -794,12 +795,19 @@ Souveräntiät des
 Vereinigten Königreichs
 Zypern
 
+19. August
+1975
+7. April
+2006 N
+27. Mai
+1992 N
 2. Januar
 1980
 9. April
 1973 B
 13. Mai
 1999 B
+14. Dezember 2011
 6. Februar
 1980 B
 26. April
@@ -827,12 +835,19 @@ Zypern
 9. Oktober
 1973 B
 
+19. August
+1975
+1. Januar
+1993
+25. Juni
+1991
 2. Januar
 1980
 9. April
 1973
 13. Mai
 1999
+14. Dezember 2011
 6. Februar
 1980
 26. April
@@ -875,12 +890,13 @@ Zypern
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
-englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
-Bern bezogen werden.
-a Vom 9. Okt. 1973 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
-bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
-Grund der chinesischen Erklärung vom 11. Juni 1997 ist das Übereink. seit dem 1. Juli 1997
-auch in der SAR Hongkong anwendbar.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
+a
 
 12
+
+Vom 9. Okt. 1973 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 11. Juni 1997 ist das Übereink. seit dem 1. Juli
+1997 auch in der SAR Hongkong anwendbar.

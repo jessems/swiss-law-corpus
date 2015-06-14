@@ -4,14 +4,13 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convention du 29 mars 1972 sur la responsabilité internationale pour les dommages causés par des objets spatiaux"
 lang: "fr"
-version: "2011-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20111121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20111121-fr-pdf-a.pdf"
+version: "2015-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20150615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20150615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.790.2
+Texte original
 
 Convention
 sur la responsabilité internationale
@@ -21,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 26 novembre 19731
 Instrument de ratification déposé par la Suisse le 22 janvier 1974
 Entrée en vigueur pour la Suisse le 22 janvier 1974
 
-(Etat le 21
+(Etat le 15
 
-novembre 2011)
+juin 2015)
 
 Les Etats parties à la présente Convention,
 reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
@@ -40,15 +39,13 @@ convaincus que l’établissement de telles règles et procédures contribuera �
 la coopération internationale dans le domaine de l’exploration et de l’utilisation de
 l’espace extra-atmosphérique à des fins pacifiques,
 sont convenus de ce qui suit:
+
 Art. I
 Aux fins de la présente Convention,
 a)
 
-Le terme «dommage» désigne la perte de vies humaines, les lésions corporelles ou autres atteintes à, la santé, ou la perte de biens d’Etat ou de personnes, physiques ou morales, ou de biens d’organisations internationales intergouvernementales, ou les dommages causés auxdits biens;
-
-b)
-
-Le terme «lancement» désigne également la tentative de lancement;
+le terme «dommage» désigne la perte de vies humaines, les lésions corporelles ou autres atteintes à, la santé, ou la perte de biens d’Etat ou de personnes,
+physiques ou morales, ou de biens d’organisations internationales intergouvernementales, ou les dommages causés auxdits biens;
 
 RO 1974 784; FF 1973 I 1241
 1
@@ -62,17 +59,21 @@ RS 0.790
 
 Droit spatial
 
+b)
+
+le terme «lancement» désigne également la tentative de lancement;
+
 c)
 
-L’expression «Etat de lancement» désigne:
-i) Un Etat qui procède ou fait procéder au lancement d’un objet spatial;
-ii) Un Etat dont le territoire ou les installations servent au lancement d’un
+l’expression «Etat de lancement» désigne:
+i) un Etat qui procède ou fait procéder au lancement d’un objet spatial;
+ii) un Etat dont le territoire ou les installations servent au lancement d’un
 objet spatial;
 
 d)
 
-L’expression «objet spatial» désigne également les éléments constitutifs
-d’un objet spatial, ainsi que son lanceur et les éléments de ce dernier.
+l’expression «objet spatial» désigne également les éléments constitutifs d’un
+objet spatial, ainsi que son lanceur et les éléments de ce dernier.
 
 Art. II
 Un Etat de lancement a la responsabilité absolue de verser réparation pour le dommage causé par son objet spatial à la surface de la Terre ou aux aéronefs en vol.
@@ -88,11 +89,11 @@ objet spatial, par un objet spatial d’un autre Etat de lancement, et en cas de
 tiers dans les limites indiquées ci-après:
 a)
 
-Si le dommage a été causé à l’Etat tiers à la surface de la Terre ou à un aéronef en vol, leur responsabilité envers l’Etat est absolue;
+si le dommage a été causé à l’Etat tiers à la surface de la Terre ou à un aéronef en vol, leur responsabilité envers l’Etat est absolue;
 
 b)
 
-Si le dommage a été causé à un objet spatial d’un Etat tiers ou à des personnes ou à des biens se trouvant à bord d’un tel objet spatial, ailleurs qu’à la
+si le dommage a été causé à un objet spatial d’un Etat tiers ou à des personnes ou à des biens se trouvant à bord d’un tel objet spatial, ailleurs qu’à la
 surface de la Terre, leur responsabilité envers l’Etat tiers est fondée sur la
 faute de l’un d’eux ou sur la faute de personnes dont chacun d’eux doit répondre.
 
@@ -103,11 +104,10 @@ quelle mesure chacun de ces Etats était en faute, la charge de la réparation e
 l’Etat tiers de chercher à obtenir de l’un quelconque des Etats de lancement ou de
 tous les Etats de lancement qui sont solidairement responsables la pleine et entière
 réparation due en vertu de la présente Convention.
-
 2
 
 Responsabilité internationale pour les dommages causés
-par des objets spatiaux
+par des objets spatiaux. Conv.
 
 0.790.2
 
@@ -139,11 +139,11 @@ par un objet spatial d’un Etat de lancement:
 
 a)
 
-Aux ressortissants de cet Etat de lancement;
+aux ressortissants de cet Etat de lancement;
 
 b)
 
-Aux ressortissants étrangers pendant qu’ils participent aux opérations de
+aux ressortissants étrangers pendant qu’ils participent aux opérations de
 fonctionnement de cet objet spatial à partir du moment de son lancement ou
 à une phase ultérieure quelconque jusqu’à sa chute, ou pendant qu’ils se
 trouvent à proximité immédiate d’une zone envisagée comme devant servir
@@ -194,7 +194,7 @@ où l’étendue du dommage est exactement connue.
 4
 
 Responsabilité internationale pour les dommages causés
-par des objets spatiaux
+par des objets spatiaux. Conv.
 
 0.790.2
 
@@ -269,7 +269,7 @@ foi. La Commission motive sa décision ou sa sentence.
 6
 
 Responsabilité internationale pour les dommages causés
-par des objets spatiaux
+par des objets spatiaux. Conv.
 
 0.790.2
 
@@ -304,13 +304,13 @@ dommage aux termes des dispositions de la présente Convention, cette organisati
 et ceux de ses membres qui sont des Etats parties à la présente Convention sont solidairement responsables, étant entendu toutefois que:
 a)
 
-Toute demande en réparation pour ce dommage doit être présentée d’abord à
+toute demande en réparation pour ce dommage doit être présentée d’abord à
 l’organisation; et
 
 b)
 
-Seulement dans le cas où l’organisation n’aurait pas versé dans le délai de
-six mois la somme convenue ou fixée comme réparation pour le dommage,
+seulement dans le cas où l’organisation n’aurait pas versé dans le délai de six
+mois la somme convenue ou fixée comme réparation pour le dommage,
 l’Etat demandeur peut invoquer la responsabilité des membres qui sont des
 Etats parties à la présente Convention pour le paiement de ladite somme.
 
@@ -345,11 +345,9 @@ d’adhésion à la présente Convention, de la date d’entrée en vigueur de l
 6. La présente Convention sera enregistrée par les gouvernements dépositaires
 conformément à l’art. 102 de la Charte des Nations Unies4.
 Art. XXV
-Tout Etat partie à la présente Convention peut proposer des amendements à la
-Convention. Les amendements prendront effet à l’égard de chaque Etat partie à la
-Convention acceptant les amendements dès qu’ils auront été acceptés par la majorité
-des Etats parties à la Convention et, par la suite, pour chacun des autres Etats parties
-à la Convention, à la date de son acceptation desdits amendements.
+Tout Etat partie à la présente Convention peut proposer des amendements à la Convention. Les amendements prendront effet à l’égard de chaque Etat partie à la Convention acceptant les amendements dès qu’ils auront été acceptés par la majorité des
+Etats parties à la Convention et, par la suite, pour chacun des autres Etats parties à la
+Convention, à la date de son acceptation desdits amendements.
 4
 
 8
@@ -357,7 +355,7 @@ des Etats parties à la Convention et, par la suite, pour chacun des autres Etat
 RS 0.120
 
 Responsabilité internationale pour les dommages causés
-par des objets spatiaux
+par des objets spatiaux. Conv.
 
 0.790.2
 
@@ -388,7 +386,7 @@ Fait en trois exemplaires, à Londres, Moscou et Washington, le 29 mars 1972.
 
 Droit spatial
 
-Champ d’application le 21 novembre 20115
+Champ d’application le 15 juin 20155
 Etats parties
 
 Ratification
@@ -396,6 +394,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afrique du Sud
 Agence spatiale européenne (ASE)
 Algérie
 Allemagne
@@ -416,6 +415,7 @@ Chili
 Chine*
 Hong Kong a
 Chypre
+Colombie
 Corée (Sud)*
 Cuba
 Danemark*
@@ -432,9 +432,8 @@ Grèce
 Hongrie
 Inde
 Indonésie
-Iran
-Iraq
 
+14 décembre
 23 septembre
 17 octobre
 18 décembre
@@ -455,6 +454,7 @@ Iraq
 20 décembre
 3 juin
 15 mai
+2 juillet
 14 janvier
 25 novembre
 1er avril
@@ -471,8 +471,6 @@ Iraq
 27 décembre
 9 juillet
 18 juin
-13 février
-4 octobre
 
 5
 
@@ -480,6 +478,7 @@ Iraq
 
 Entrée en vigueur
 
+2011
 1976 A
 2006
 1975 A
@@ -500,6 +499,7 @@ Entrée en vigueur
 1988 A
 1997
 1973
+2014
 1980
 1982 A
 1977
@@ -516,9 +516,8 @@ Entrée en vigueur
 1972
 1979 A
 1996 A
-1974
-1972 A
 
+14 décembre
 23 septembre
 17 octobre
 18 décembre
@@ -539,6 +538,7 @@ Entrée en vigueur
 20 décembre
 1er juillet
 15 mai
+2 juillet
 14 janvier
 25 novembre
 1er avril
@@ -555,9 +555,8 @@ Entrée en vigueur
 27 décembre
 9 juillet
 18 juin
-13 février
-4 octobre
 
+2011
 1976
 2006
 1975
@@ -578,6 +577,7 @@ Entrée en vigueur
 1988
 1997
 1973
+2014
 1980
 1982
 1977
@@ -594,17 +594,16 @@ Entrée en vigueur
 1972
 1979
 1996
-1974
-1972
 
 RO 1974 793, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219, 1990
-1996, 2005 2085, 2007 2055 et 2012 431.Une version du champ d’application mise à jour
-est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+1996, 2005 2085, 2007 2055, 2012 431, 2015 2575.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.790.2
 
 Responsabilité internationale pour les dommages causés
-par des objets spatiaux
+par des objets spatiaux. Conv.
 
 Etats parties
 
@@ -615,6 +614,8 @@ succession (S)
 
 Entrée en vigueur
 
+Iran
+Iraq
 Irlande*
 Israël
 Italie
@@ -626,6 +627,7 @@ Laos
 Liban
 Libye
 Liechtenstein
+Lituanie
 Luxembourg
 Mali
 Malte
@@ -655,9 +657,9 @@ Qatar
 République dominicaine
 République tchèque
 Roumanie
-Royaume-Uni*
-Anguilla
 
+13 février
+4 octobre
 29 juin
 21 juin
 22 février
@@ -669,6 +671,7 @@ Anguilla
 23 mai
 20 avril
 24 décembre
+25 mars
 18 octobre
 9 juin
 13 janvier
@@ -681,6 +684,8 @@ Anguilla
 3 avril
 30 octobre
 
+1974
+1972 A
 1972
 1977 A
 1983
@@ -692,6 +697,7 @@ Anguilla
 2006
 2010 A
 1979 A
+2013 A
 1983
 1972
 1978 A
@@ -704,6 +710,8 @@ Anguilla
 1995
 1974
 
+13 février
+4 octobre
 1er septembre
 21 juin
 22 février
@@ -715,6 +723,7 @@ Anguilla
 23 mai
 20 avril
 24 décembre
+25 mars
 18 octobre
 1er septembre
 13 janvier
@@ -727,6 +736,8 @@ Anguilla
 3 avril
 30 octobre
 
+1974
+1972
 1972
 1977
 1983
@@ -738,6 +749,7 @@ Anguilla
 2006
 2010
 1979
+2013
 1983
 1972
 1978
@@ -790,8 +802,6 @@ Anguilla
 23 février
 24 septembre
 5 mars
-9 octobre
-9 octobre
 
 1981
 1981
@@ -801,8 +811,6 @@ Anguilla
 1973
 1993 S
 1980
-1973
-1973 A
 
 17 février
 17 février
@@ -812,8 +820,6 @@ Anguilla
 23 février
 1er janvier
 5 mars
-9 octobre
-9 octobre
 
 1981
 1981
@@ -823,15 +829,23 @@ Anguilla
 1973
 1993
 1980
-1973
-1973
-
 11
 
 0.790.2
 
+Droit spatial
+
 Etats parties
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Royaume-Uni*
+Anguilla
 Territoires sous
 souveraineté territoriale du
 Royaume-Uni
@@ -855,15 +869,18 @@ Ukraine
 Uruguay
 Venezuela
 Zambie
-* Réserves et déclarations.
-** Objections.
 
-Droit spatial
+9 octobre
+9 octobre
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
+1973
+1973 A
+
+9 octobre
+9 octobre
+
+1973
+1973
 
 9 octobre
 9 octobre
@@ -886,8 +903,6 @@ succession (S)
 7 janvier
 1er août
 20 août
-
-Entrée en vigueur
 
 1973 A
 1973
@@ -955,14 +970,18 @@ Entrée en vigueur
 1978
 1973
 
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+* Réserves et déclarations.
+** Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-a Du 9 oct. 1973 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
+a
+
+12
+
+Du 9 oct. 1973 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 11 juin 1997, la convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-
-12
