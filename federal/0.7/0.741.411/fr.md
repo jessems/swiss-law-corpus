@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2014-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140617-fr-pdf-a.pdf"
+version: "2015-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20150615/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20150615-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,9 +27,9 @@ Entré en vigueur pour la Suisse le 28 août 1973
 Amendements adoptés le 18 août 1994
 Entrés en vigueur le 16 octobre 1995
 
-(Etat le 17
+(Etat le 15
 
-juin 2014)
+juin 2015)
 
 Préambule
 Les Parties contractantes,
@@ -262,8 +262,7 @@ après réception de cette notification par le Secrétaire général.
 2. Toute nouvelle Partie contractante aux termes de l’art. 6 du présent Accord qui a
 fait, conformément au paragraphe 1 du présent article, une déclaration ayant pour
 effet de rendre le présent Accord applicable à un territoire qu’elle représente sur le
-plan international peut, conformément à l’art. 8, dénoncer l’Accord en ce qui
-concerne ledit territoire.
+plan international peut, conformément à l’art. 8, dénoncer l’Accord en ce qui concerne ledit territoire.
 
 6
 
@@ -382,8 +381,7 @@ l’art. 12;
 Art. 15
 1. Si à la date d’entrée en vigueur des dispositions ci-dessus, les procédures prévues
 aux par. 3 et 4 de l’article premier de l’Accord non modifié sont en cours aux fins de
-l’adoption d’un nouveau règlement, le nouveau règlement entrera en vigueur
-conformément aux dispositions du par. 5 dudit article.
+l’adoption d’un nouveau règlement, le nouveau règlement entrera en vigueur conformément aux dispositions du par. 5 dudit article.
 2. Si à la date d’entrée en vigueur des dispositions ci-dessus, les procédures prévues
 au par. 1 de l’art. 12 de l’Accord non modifié sont en cours aux fins de l’adoption
 d’un amendement à un règlement, l’amendement entrera en vigueur conformément
@@ -478,9 +476,7 @@ l’objet de l’enregistrement.
 
 1.4.
 
-Dès réception d’une demande émanant de l’autorité d’une autre Partie
-contractante, l’autorité d’homologation envoie la déclaration de conformité
-visée dans la dernière phrase du par. 1.2., ou indique qu’elle n’est pas en mesure de fournir une telle déclaration.
+Dès réception d’une demande émanant de l’autorité d’une autre Partie contractante, l’autorité d’homologation envoie la déclaration de conformité visée dans la dernière phrase du par. 1.2., ou indique qu’elle n’est pas en mesure de fournir une telle déclaration.
 
 2.
 
@@ -912,13 +908,12 @@ Mis en application par la Suisse le 2 février 1996
 
 16
 
-Le texte des R suivants et de leur champ d’application n’est pas publié dans le RO. Il peut
-être obtenu auprès de l’Office fédéral des routes, 3003 Berne.
-Le texte des R peut être consulté à l’adresse du site Internet des Nations Unies:
-www.unece.org/trans/main/wp29/wp29regs.html
-Leur champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
-www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-(voir RO 2005 3765, 2011 891, 2014 2611).
+Le texte et le champ d’application des R suivants ne sont pas publiés au RO. Le texte peut
+être obtenu auprès de l’Office fédéral des routes, 3003 Berne, ou consulté à l’adresse du
+site Internet des Nations Unies: www.unece.org/trans/main/wp29/wp29regs.html.
+Le champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
+www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.htm
+(voir RO 2005 3765, 2011 891, 2014 2611, 2015 2435).
 
 Adoption de prescriptions techniques uniformes applicables aux
 véhicules à roues, aux équipements et au pièces susceptibles d’être
@@ -1533,3 +1528,38 @@ ce qui concerne leur aptitude à la réutilisation, au recyclage et à la valori
 Mis en application par la Suisse le 17 juin 2014
 
 32
+
+Adoption de prescriptions techniques uniformes applicables aux
+véhicules à roues, aux équipements et au pièces susceptibles d’être
+montés ou utilisés sur un véhicule à roues et conditions de reconnaissance
+réciproque des homologations. Ac.
+
+0.741.411
+
+Règlement no 134 annexé à l’Accord6
+Prescriptions uniformes relatives à l’homologation des véhicules automobiles
+et de leurs composants en ce qui concerne les prescriptions de sécurité des
+véhicules fonctionnant à l’hydrogène
+Mis en application par la Suisse le 15 juin 2015
+
+Règlement no 135 annexé à l’Accord
+Prescriptions uniformes concernant l’homologation des véhicules en ce qui
+concerne leur comportement lors des essais de choc latéral contre un poteau
+Mis en application par la Suisse le 15 juin 2015
+
+6
+
+Le texte et le champ d’application des règlements suivants ne sont pas publiés au RO. Le
+texte peut être obtenu auprès de l’Office fédéral des routes, 3003 Berne, ou consulté à
+l’adresse du site Internet des Nations Unies:
+www.unece.org/trans/main/wp29/wp29regs.html
+Le champ d’application peut être consulté à l’adresse du site Internet des Nations Unies:
+www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
+
+33
+
+0.741.411
+
+34
+
+Circulation routière
