@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convenzione del 29 marzo 1972 sulla responsabilità internazionale per danni cagionati da oggetti spaziali"
 lang: "it"
-version: "2011-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20111121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20111121-it-pdf-a.pdf"
+version: "2015-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20150615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20150615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,23 +21,24 @@ Approvata dall’Assemblea federale il 26 novembre 19732
 Ratificata dalla Svizzera con strumento depositato il 22 gennaio 1974
 Entrata in vigore per la Svizzera il 22 gennaio 1974
 
-(Stato 21 novembre 2011)
+(Stato 15 giugno 2015)
 
 Gli Stati partecipi della presente convenzione,
 Riconoscendo l’interesse comune dell’umanità intera di favorire l’esplorazione e
-l’utilizzazione dello spazio extra-atmosferico per scopi pacifici,
+l’utilizzazione dello spazio extra-atmosferico per scopi pacifici;
 Richiamando il trattato3 sulle norme per l’esplorazione e l’utilizzazione dello spazio
-extra-atmosferico, compresi la Luna e gli altri corpi celesti,
+extra-atmosferico, compresi la Luna e gli altri corpi celesti;
 Considerando che, nonostante le misure precauzionali che gli Stati e gli enti internazionali sogliono prendere nel lanciare oggetti spaziali, questi possono nondimeno
-cagionare dei danni,
+cagionare dei danni;
 Riconoscendo la necessità di mettere in punto norme procedurali internazionali
 efficienti, concernenti la responsabilità per i danni cagionati da oggetti spaziali,
 nonché segnatamente di assicurare il versamento tempestivo, giusta la presente
-convenzione, di una indennità totale ed equa alle vittime dei predetti danni,
+convenzione, di una indennità totale ed equa alle vittime dei predetti danni;
 Convinti che la definizione di tali norme procedurali contribuirà a rafforzare la
 cooperazione internazionale nel settore dell’esplorazione e dell’utilizzazione dello
 spazio extra-atmosferico per scopi pacifici,
 Hanno convenuto quanto segue:
+
 Art. I
 Nella presente convenzione,
 a)
@@ -47,10 +48,17 @@ menomazioni della salute, la perdita di beni di Stato o appartenenti a persone
 fisiche o giuridiche oppure ad enti internazionali, i danni cagionati ai detti
 beni;
 
+b)
+
+Il termine «lancio» designa parimente anche ogni tentativo di lancio;
+
+c)
+
+L’espressione «Stato di lancio» designa:
+
 RU 1974 784; FF 1973 1045
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 1974 783
 3
@@ -62,17 +70,12 @@ RS 0.790
 
 Diritto spaziale
 
-b)
-
-Il termine «lancio» designa parimente anche ogni tentativo di lancio;
-
-c)
-
-L’espressione «Stato di lancio» designa:
-i) Uno Stato che procede o fa procedere al lancio di un oggetto spaziale;
-ii) Uno Stato il cui territorio o i cui impianti servono al lancio di un oggetto spaziale;
-
+i)
+ii)
 d)
+
+Uno Stato che procede o fa procedere al lancio di un oggetto spaziale;
+Uno Stato il cui territorio o i cui impianti servono al lancio di un oggetto spaziale;
 
 L’espressione «oggetto spaziale» designa pure gli elementi costitutivi di un
 oggetto spaziale, nonché il suo vettore e gli stadi del medesimo.
@@ -109,19 +112,18 @@ va ripartito tra essi in modo uguale. Questa ripartizione non deve ledere il dir
 dello Stato terzo di ottenere, dall’uno qualunque degli Stati di lancio o da tutti gli
 Stati di lancio solidalmente responsabili, il pieno ed intero risarcimento dovuto in
 virtù della presente convenzione.
-
-2
-
-Responsabilità internazionale per danni cagionati da oggetti spaziali
-
-0.790.2
-
 Art. V
 1. Allorché due o più Stati procedono in comune al lancio di un oggetto spaziale,
 essi divengono solidalmente responsabili di qualunque danno ne risultasse.
 2. Uno Stato di lancio che ha risarcito il danno ha un diritto di regresso contro gli
 altri partecipanti al lancio comune. I partecipanti possono conchiudere accordi
 concernenti la ripartizione dell’onere finanziario derivante dalla responsabilità
+2
+
+Responsabilità internazionale per danni cagionati da oggetti spaziali. Conv.
+
+0.790.2
+
 solidale. Detti accordi non devono però ledere il diritto di uno Stato, cui sia stato
 cagionato un danno, di ottenere, dall’uno qualunque degli Stati di lancio o da tutti i
 responsabili solidali, il pieno ed intero risarcimento dovuto in virtù della presente
@@ -156,7 +158,12 @@ Art. VIII
 1. Lo Stato che subisce un danno, o le cui persone fisiche o giuridiche subiscono un
 danno, può presentare a uno Stato di lancio una domanda di riparazione per il danno
 stesso.
-
+2. Se lo Stato, di cui le persone fisiche o giuridiche posseggono la nazionalità, non
+ha presentato domanda alcuna di risarcimento, un altro Stato può, per il danno subito
+sul suo territorio da una persona fisica o giuridica, presentare la domanda a uno
+Stato di lancio.
+3. Se né lo Stato di cui le persone fisiche o giuridiche posseggono la nazionalità, né
+lo Stato sul cui territorio il danno è stato inferto presentano una domanda di risarcimento o notificano la loro intenzione di presentarne, un altro Stato può, in ragione
 4
 
 RS 0.120
@@ -167,12 +174,6 @@ RS 0.120
 
 Diritto spaziale
 
-2. Se lo Stato, di cui le persone fisiche o giuridiche posseggono la nazionalità, non
-ha presentato domanda alcuna di risarcimento, un altro Stato può, per il danno subito
-sul suo territorio da una persona fisica o giuridica, presentare la domanda a uno
-Stato di lancio.
-3. Se né lo Stato di cui le persone fisiche o giuridiche posseggono la nazionalità, né
-lo Stato sul cui territorio il danno è stato inferto presentano una domanda di risarcimento o notificano la loro intenzione di presentarne, un altro Stato può, in ragione
 del danno inferto a suoi residenti permanenti, presentare la domanda a uno Stato di
 lancio.
 Art. IX
@@ -198,13 +199,6 @@ Art. XI
 presente convezione, non presuppone l’esaurimento dei mezzi di ricorso interni
 aperti allo Stato attore o alle persone fisiche o giuridiche di cui rappresenta gli
 interessi.
-
-4
-
-Responsabilità internazionale per danni cagionati da oggetti spaziali
-
-0.790.2
-
 2. Nessuno disposto della presente Convenzione impedisce a uno Stato, o persona
 fisica o giuridica da esso rappresentata, di adire le istanze giurisdizionali o gli organi
 amministrativi di uno Stato di lancio. Ma se vi è tale addizione, come anche se è
@@ -214,6 +208,12 @@ Art. XII
 L’ammontare della riparazione che lo Stato di lancio è tenuto a versare per il danno,
 in applicazione della presente convenzione, dovrà essere determinato conformemente al diritto internazionale ed ai principi della giustizia e dell’equità, in modo che la
 riparazione del danno risulti tale da porre la persona fisica o giuridica, lo Stato o
+4
+
+Responsabilità internazionale per danni cagionati da oggetti spaziali. Conv.
+
+0.790.2
+
 l’ente internazionale attore nella situazione che sarebbe esistita qualora il danno non
 si fosse prodotto.
 Art. XIII
@@ -234,13 +234,6 @@ termine suppletivo di due mesi.
 Art. XVI
 1. Se una delle Parti non procede nel termine previsto alla designazione che le spetta, il presidente, a domanda dell’altra Parte, costituirà da solo la Commissione di
 regolamento.
-
-5
-
-0.790.2
-
-Diritto spaziale
-
 2. Se, per una qualsiasi ragione, sopravvenisse una vacanza in seno alla Commissione, vi sarà posto rimedio giusta la procedura adottata per la designazione iniziale.
 3. La Commissione determina la propria procedura.
 4. La Commissione decide dei luoghi di seduta nonché di qualunque altro tema
@@ -251,6 +244,12 @@ Art. XVII
 La Commissione di regolamento non va ampliata allorché due o più Stati attori o
 due o più Stati convenuti partecipano alla procedura. Gli Stati attori nominano
 congiuntamente un sol membro, nello stesso modo e nelle stesse condizioni come se
+5
+
+0.790.2
+
+Diritto spaziale
+
 vi fosse un solo Stato attore. Se due o più Stati convenuti partecipano alla procedura,
 anch’essi nominano congiuntamente un sol membro, nello stesso modo. Se gli Stati
 attori o gli Stati convenuti non procedono nei termini previsti alla designazione loro
@@ -271,13 +270,6 @@ delle Nazioni Unite.
 Art. XX
 Le spese relative alla Commissione di regolamento vanno ripartite tra le Parti, a
 meno che la Commissione decida altrimenti.
-
-6
-
-Responsabilità internazionale per danni cagionati da oggetti spaziali
-
-0.790.2
-
 Art. XXI
 Se il danno cagionato da un oggetto spaziale mette in pericolo, su grande scala, vite
 umane o compromette seriamente le condizioni della popolazione o il funzionamento di centri vitali, gli Stati partecipanti, segnatamente lo Stato di lancio, esamineranno la possibilità di fornire un’assistenza appropriata e tempestiva allo Stato leso,
@@ -289,6 +281,12 @@ Stati si applicano ad ogni ente internazionale che svolga attività spaziali, qu
 detto ente dichiari di accettare i diritti e gli obblighi convenzionali e qualora la
 maggioranza degli Stati membri dell’ente siano partecipi della presente convenzione
 o del trattato sulle norme per l’esplorazione e l’utilizzazione dello spazio extraatmosferico, compresi la Luna e gli altri corpi celesti.
+6
+
+Responsabilità internazionale per danni cagionati da oggetti spaziali. Conv.
+
+0.790.2
+
 2. Gli Stati membri di un tale ente e partecipi della presente convenzione devono
 prendere tutti i provvedimenti necessari affinché l’ente faccia una dichiarazione
 conforme al paragrafo precedente.
@@ -312,13 +310,6 @@ Art. XXIII
 1. I disposti della presente convenzione non toccano gli altri accordi internazionali
 vigenti tra gli Stati partecipi ai medesimi.
 2. Nessun disposto della presente convenzione può impedire agli Stati di conchiudere accordi internazionali che ne confermino, ne completino o ne sviluppino le norme.
-
-7
-
-0.790.2
-
-Diritto spaziale
-
 Art. XXIV
 1. La presente Convenzione è aperta alla firma di tutti gli Stati. Uno Stato che non
 abbia firmato la presente Convenzione prima dell’entrata in vigore, giusta il paragrafo 3 del presente articolo, potrà aderirvi in ogni momento.
@@ -333,6 +324,13 @@ deposito del rispettivo strumento di ratificazione o di adesione.
 presente Convenzione, e a quelli che vi avranno aderito, la data di ogni firma, la data
 del deposito di ogni strumento di ratifica o di adesione, la data d’entrata in vigore
 della Convenzione, nonché ogni altra informazione.
+
+7
+
+0.790.2
+
+Diritto spaziale
+
 6. La presente Convenzione sarà registrata dai governi depositari giusta l’articolo
 102 della Carta delle Nazioni Unite5.
 Art. XXV
@@ -350,17 +348,7 @@ stessi e con l’assenso della maggioranza dei medesimi, al fine di riesaminare 
 convenzione.
 Art. XXVII
 Ogni Stato partecipe della presente convenzione può, un anno dopo l’entrata in
-vigore della medesima, comunicare la sua intenzione di recederne, mediante notifi5
-
-8
-
-RS 0.120
-
-Responsabilità internazionale per danni cagionati da oggetti spaziali
-
-0.790.2
-
-cazione scritta indirizzata ai governi depositari. Questa notificazione prenderà effetto un anno dopo la data della sua ricezione.
+vigore della medesima, comunicare la sua intenzione di recederne, mediante notificazione scritta indirizzata ai governi depositari. Questa notificazione prenderà effetto un anno dopo la data della sua ricezione.
 Art. XXVIII
 La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo fanno
 parimente fede, sarà depositata negli archivi dei governi depositari. Copie debitamente certificate ne saranno indirizzate, dai governi depositari, ai governi degli Stati
@@ -370,11 +358,15 @@ Convenzione.
 Fatto in tre esemplari a Londra, Mosca e Washington il 29 marzo 1972.
 (Seguono le firme)
 
-9
+5
+
+8
+
+RS 0.120
+
+Responsabilità internazionale per danni cagionati da oggetti spaziali. Conv.
 
 0.790.2
-
-Diritto spaziale
 
 Campo d’applicazione 21 novembre 20116
 Stati partecipanti
@@ -403,6 +395,7 @@ Cile
 Cina*
 Hong Konga
 Cipro
+Colombia
 Corea (Sud)
 Cuba
 Danimarca*
@@ -420,7 +413,6 @@ Francia
 Gabon
 Germania
 Giappone
-Grecia
 
 17 ottobre
 26 dicembre
@@ -441,6 +433,7 @@ Grecia
 20 dicembre
 3 giugno
 15 maggio
+2 luglio
 14 gennaio
 25 novembre
 1° aprile
@@ -470,6 +463,7 @@ Grecia
 1988 A
 1997
 1973
+2014
 1980
 1982 A
 1977
@@ -510,6 +504,8 @@ Grecia
 1997
 15 maggio
 1973
+2 luglio
+2014
 14 gennaio
 1980
 25 novembre 1982
@@ -530,7 +526,6 @@ Grecia
 5 febbraio
 18 dicembre
 20 giugno
-27 aprile
 
 1973 A
 1977
@@ -538,7 +533,6 @@ Grecia
 1982 A
 1975 A
 1983 A
-1977
 
 4 aprile
 1° febbraio
@@ -546,11 +540,8 @@ Grecia
 5 febbraio
 18 dicembre
 20 giugno
-27 aprile
 
 6
-
-10
 
 Entrata in vigore
 
@@ -560,16 +551,17 @@ Entrata in vigore
 1982
 1975
 1983
-1977
 
 RU 1974 793, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219, 1990
-1996, 2005 2085, 2007 2055 e 2012 431.
+1996, 2005 2085, 2007 2055, 2012 431, 2015 2575 .
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
+9
+
 0.790.2
 
-Responsabilità internazionale per danni cagionati da oggetti spaziali
+Diritto spaziale
 
 Stati partecipanti
 
@@ -578,8 +570,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Grecia
 India
 Indonesia
 Iran
@@ -594,6 +585,7 @@ Laos
 Libano
 Libia
 Liechtenstein
+Lituania
 Lussemburgo
 Mali
 Malta
@@ -621,9 +613,8 @@ Regno Unito*
 Anguilla
 Territori sotto la sovranità
 territoriale del Regno Unito
-Romania
-Russia**
 
+27 aprile
 9 luglio
 18 giugno
 13 febbraio
@@ -638,6 +629,7 @@ Russia**
 23 maggio
 20 aprile
 24 dicembre
+25 marzo
 18 ottobre
 9 giugno
 13 gennaio
@@ -653,6 +645,7 @@ Russia**
 17 febbraio
 17 febbraio
 
+1977
 1979 A
 1996 A
 1974
@@ -667,6 +660,7 @@ Russia**
 2006
 2010 A
 1979 A
+2013 A
 1983
 1972
 1978 A
@@ -682,6 +676,7 @@ Russia**
 1981
 1981
 
+27 aprile
 9 luglio
 18 giugno
 13 febbraio
@@ -696,6 +691,7 @@ Russia**
 23 maggio
 20 aprile
 24 dicembre
+25 marzo
 18 ottobre
 1° settembre
 13 gennaio
@@ -711,6 +707,7 @@ Russia**
 17 febbraio
 17 febbraio
 
+1977
 1979
 1996
 1974
@@ -725,6 +722,7 @@ Russia**
 2006
 2010
 1979
+2013
 1983
 1972
 1978
@@ -788,23 +786,11 @@ Russia**
 1973
 1973
 
-5 marzo
-9 ottobre
+10
 
-1980
-1973
+Entrata in vigore
 
-5 marzo
-9 ottobre
-
-1980
-1973
-
-11
-
-0.790.2
-
-Diritto spaziale
+Responsabilità internazionale per danni cagionati da oggetti spaziali. Conv.
 
 Stati partecipanti
 
@@ -813,6 +799,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Romania
+Russia**
 Saint Vincent e Grenadine
 Seicelle
 Senegal
@@ -824,6 +812,7 @@ Slovenia
 Spagna
 Sri Lanka
 Stati Uniti
+Sudafrica
 Svezia*
 Svizzera
 Togo
@@ -836,6 +825,8 @@ Uruguay
 Venezuela
 Zambia
 
+5 marzo
+9 ottobre
 13 maggio
 5 gennaio
 26 marzo
@@ -847,6 +838,7 @@ Zambia
 2 gennaio
 9 aprile
 9 ottobre
+14 dicembre
 14 giugno
 22 gennaio
 26 aprile
@@ -859,8 +851,14 @@ Zambia
 1° agosto
 20 agosto
 
+*
+
+0.790.2
+
 Entrata in vigore
 
+1980
+1973
 1999 A
 1978 A
 1975
@@ -872,6 +870,7 @@ Entrata in vigore
 1980
 1973 A
 1973
+2011
 1976 A
 1974
 1976
@@ -884,6 +883,8 @@ Entrata in vigore
 1978
 1973 A
 
+5 marzo
+9 ottobre
 13 maggio
 5 gennaio
 26 marzo
@@ -895,6 +896,7 @@ Entrata in vigore
 2 gennaio
 9 aprile
 9 ottobre
+14 dicembre
 14 giugno
 22 gennaio
 26 aprile
@@ -907,6 +909,8 @@ Entrata in vigore
 1° agosto
 20 agosto
 
+1980
+1973
 1999
 1978
 1975
@@ -918,6 +922,7 @@ Entrata in vigore
 1980
 1973
 1973
+2011
 1976
 1974
 1976
@@ -932,8 +937,6 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 
-*
-
 ** Obiezioni.
 
 Riserve, dichiarazione ed obiezioni non sono pubblicate nella RU. I testi inglesi si possono
@@ -944,4 +947,10 @@ una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In v
 dichiarazione cinese dell’11 giugno 1997, la Convenzione è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
 
+11
+
+0.790.2
+
 12
+
+Diritto spaziale
