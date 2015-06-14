@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20130101-de-pdf-a.pdf"
+version: "2015-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20150615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20150615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die internationale Entwicklungszusammenarbeit
 und humanitäre Hilfe
-vom 12. Dezember 1977 (Stand am 1. Januar 2013)
+vom 12. Dezember 1977 (Stand am 15. Juni 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15 des Bundesgesetzes vom 19. März 19761 über die
@@ -52,8 +52,7 @@ die Verwaltung der Rahmenkredite;
 
 c.
 
-die Vorbereitung und Verhandlung einzelner Massnahmen, die autonom
-oder mit Partnern und Vermittlern durchgeführt werden;
+die Vorbereitung und Verhandlung einzelner Massnahmen, die autonom oder mit Partnern und Vermittlern durchgeführt werden;
 
 d.
 
@@ -374,7 +373,7 @@ Zusammenarbeit mit der Eidgenössischen Finanzkontrolle wenn nötig besondere
 Vorschriften.
 
 5. Abschnitt: Vollzug
-Art. 21
+Art. 2118
 
 Vertragliche Regelung
 
@@ -383,10 +382,11 @@ Vertragliche Regelung
 soweit es deren Art erlaubt, Vereinbarungen getroffen.
 2 Unter dem Vorbehalt der Kreditbewilligung können die zuständigen Bundesämter
 
-privat- oder öffentlich-rechtliche sowie völkerrechtliche Vereinbarungen treffen.18
-3 Völkerrechtliche Vereinbarungen, die allgemeine Grundsätze der Zusammenarbeit
-
-mit einem oder mehreren Staaten oder mit einer internationalen Organisation betreffen, sind von dieser Abschlusskompetenz ausgenommen.
+völkerrechtliche Vereinbarungen von beschränkter Tragweite sowie privat- oder
+öffentlich-rechtliche Vereinbarungen treffen. Völkerrechtliche Vereinbarungen, die
+nicht von beschränkter Tragweite sind und die sich auf Projekte oder Programme
+beziehen, können unter dem Vorbehalt der Kreditbewilligung vom zuständigen
+Departement getroffen werden.
 
 16
 17
@@ -398,8 +398,8 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 (AS 1988 959).
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 (AS 1988 959).
-Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
-(AS 1988 959).
+Fassung gemäss Ziff. I der V vom 27. Mai 2015, in Kraft seit 15. Juni 2015
+(AS 2015 1683).
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
@@ -481,13 +481,12 @@ Schweiz.
 
 Art. 25
 
-Beratende Kommission für internationale Entwicklung und
-Zusammenarbeit23
+Beratende Kommission für internationale Zusammenarbeit23
 
-1 Die beratende Kommission für internationale Entwicklung und Zusammenarbeit
+1 Die Beratende Kommission für internationale Zusammenarbeit (beratende Kom-
 
-(beratende Kommission) setzt sich aus höchstens 25 Mitgliedern zusammen. Diese
-dürfen nicht der Bundesverwaltung angehören.24
+mission) setzt sich aus höchstens 25 Mitgliedern zusammen. Diese dürfen nicht der
+Bundesverwaltung angehören.24
 2 Die beratende Kommission
 
 a.
@@ -512,14 +511,15 @@ Sitzungen.
 Art. 2626
 
 23
+
 24
 25
 26
 
 8
 
-Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
-(AS 1998 873).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I 1.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 873).
