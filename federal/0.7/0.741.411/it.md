@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2014-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140617/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140617-it-pdf-a.pdf"
+version: "2015-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20150615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20150615-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ Entrato in vigore per la Svizzera il 28 agosto 1973
 Emendamenti adottati il 18 agosto 1994
 Entrata in vigore il 16 ottobre 1995
 
-(Stato 17 giugno 2014)
+(Stato 15 giugno 2015)
 
 Preambolo
 Le Parti contraenti,
@@ -47,8 +47,7 @@ Art. 1
 1. Le Parti contraenti stabiliscono, mediante un Comitato d’amministrazione composto da tutte le Parti contraenti conformemente al regolamento interno riprodotto
 nell’appendice 1, e sulla base delle disposizioni dei paragrafi e degli articoli seguenti, regolamenti concernenti i veicoli a ruote, gli equipaggiamenti e i pezzi che possoRU 1996 2158
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 Titolo precedente: Acc. del 20 mar. 1958 concernente l’accettazione di condizioni
 uniformi d’omologazione e il riconoscimento reciproco dell’omologazione degli
@@ -285,16 +284,12 @@ Accordo è regolata dalle disposizioni seguenti:
 1.
 
 Gli emendamenti ai regolamenti sono decisi dal Comitato d’amministrazione
-conformemente alle disposizioni del paragrafo 2 dell’articolo 1 e alla procedura indicata nell’appendice 1. Un emendamento può permettere, all’occorrenza, di mantenere prescrizioni esistenti a titolo di variante. Le Parti contraenti precisano quali varianti applicheranno. Le Parti contraenti che applicano
-la/le variante/i nel quadro di un regolamento non sono tenute ad accettare le
-omologazioni in virtù di una/di variante/i anteriore/i dello stesso regolamento. Le Parti contraenti che applicano solo gli emendamenti più recenti non
-sono tenute ad accettare le omologazioni in virtù d’emendamenti anteriori o
-di regolamenti non modificati. Tutte le parti contraenti che applicano un
-regolamento sono tenute ad accettare le omologazioni accordate secondo
-l’emendamento più recente anche nel caso in cui applicassero uno solo degli
-emendamenti anteriori a questo regolamento. Dopo essere stato deciso, ogni
-emendamento o regolamento è trasmesso dal Comitato d’amministrazione al
-Segretario generale. Questi notifica al più presto l’emendamento in questione alle Parti contraenti che applicano il regolamento.
+conformemente alle disposizioni del paragrafo 2 dell’articolo 1 e alla procedura indicata nell’appendice 1. Un emendamento può permettere, all’occorrenza, di mantenere prescrizioni esistenti a titolo di variante. Le Parti contraenti precisano quali varianti applicheranno. Le Parti contraenti che
+applicano la/le variante/i nel quadro di un regolamento non sono tenute ad
+accettare le omologazioni in virtù di una/di variante/i anteriore/i dello stesso
+regolamento. Le Parti contraenti che applicano solo gli emendamenti più recenti non sono tenute ad accettare le omologazioni in virtù d’emendamenti
+anteriori o di regolamenti non modificati. Tutte le parti contraenti che applicano un regolamento sono tenute ad accettare le omologazioni accordate secondo l’emendamento più recente anche nel caso in cui applicassero uno solo degli emendamenti anteriori a questo regolamento. Dopo essere stato
+deciso, ogni emendamento o regolamento è trasmesso dal Comitato d’amministrazione al Segretario generale. Questi notifica al più presto l’emendamento in questione alle Parti contraenti che applicano il regolamento.
 
 2.
 
@@ -617,7 +612,6 @@ Paesi Bassi
 Polonia*
 Portogallo
 Regno Unito
-Romania*
 
 6 settembre 2011 A
 25 febbraio
@@ -676,7 +670,6 @@ Romania*
 1980 A
 15 gennaio
 1963 A
-23 dicembre 1976 A
 
 5 novembre
 25 aprile
@@ -711,7 +704,6 @@ Romania*
 13 marzo
 29 marzo
 16 marzo
-21 febbraio
 
 5
 
@@ -748,7 +740,6 @@ Romania*
 1979
 1980
 1963
-1977
 
 RU 1973 1475, 1977 767, 1980 673, 1987 1185, 1996 2172, 2005 1235, 2007 4401, 2010
 4213, 2011 891 e 2014 891.
@@ -770,6 +761,7 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Romania*
 Russia*
 Serbia
 Slovacchia
@@ -785,6 +777,7 @@ Ucraina*
 Ungheria*
 Unione europea*
 
+23 dicembre
 19 dicembre
 12 marzo
 28 maggio
@@ -806,6 +799,7 @@ Unione europea*
 
 Entrata in vigore
 
+1976 A
 1986 A
 2001 S
 1993 S
@@ -821,6 +815,7 @@ Entrata in vigore
 1960
 1998 A
 
+21 febbraio
 17 febbraio
 27 aprile
 1° gennaio
@@ -836,6 +831,7 @@ Entrata in vigore
 2 luglio
 24 marzo
 
+1977
 1987
 1992
 1993
@@ -852,10 +848,9 @@ Entrata in vigore
 1998
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e in
-inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e in inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Accettazione di prescrizioni tecniche uniformi per i veicoli a ruote,
 gli equipaggiamenti e i pezzi che possono essere installati o usati in
@@ -891,13 +886,14 @@ Applicato dalla Svizzera dal 2 febbraio 1996
 
 6
 
-Il testo dei reg. e dei loro campi d’applicazione non sono pubblicati nella RU. Il testo può
+Il testo dei Reg. e dei loro campi d’applicazione non sono pubblicati nella RU. Il testo può
 essere richiesto all’Ufficio federale delle strade (USTRA), 3003 Berna o essere consultato
 sul sito Internet dell’Organizzazione delle Nazioni Unite:
 www.unece.org/trans/main/wp29/wp29regs.html
-I campi d’applicazione possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite:
+I campi d’applicazione possono essere consultati sul sito Internet dell’Organizzazione
+delle Nazioni Unite:
 www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-(vedi RU 2005 3765, 2011 891, 2014 2611).
+(RU 2005 3765, 2011 891, 2014 2611 e 2015 2435).
 
 17
 
@@ -1475,12 +1471,10 @@ Regolamento n. 129 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione dei sistemi di ritenuta per
 fanciulli ulteriormente sviluppati (ECRS)
 Applicato dalla Svizzera dal 9 luglio 2013
-Campo d’applicazione del regolamento n. 129
 
 Prescrizioni uniformi relative all’omologazione di veicoli a motore per quanto
 concerne il sistema d’avviso di deviazione dalla corsia di marcia (LDWS)
 Applicato dalla Svizzera dal 9 luglio 2013
-Campo d’applicazione del regolamento n. 130
 
 Regolamento n. 131 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione di veicoli a motore per quanto
@@ -1507,6 +1501,17 @@ Regolamento n. 133 allegato all’accordo
 Prescrizioni uniformi relative all’omologazione di veicoli a motore per quanto
 concerne loro riutilizzabilità, riciclabilità e recuperabilità
 Applicato dalla Svizzera dal 17 giugno 2014
+
+Regolamento n. 134 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli a motore e loro
+componenti per quanto concerne la normativa di sicurezza dei veicoli
+alimentati a idrogeno
+Applicato dalla Svizzera dal 15 giugno 2015
+
+Regolamento n. 135 allegato all’accordo
+Prescrizioni uniformi relative all’omologazione dei veicoli per quanto concerne
+il loro comportamento in caso d’urto laterale contro un palo
+Applicato dalla Svizzera dal 15 giugno 2015
 
 33
 

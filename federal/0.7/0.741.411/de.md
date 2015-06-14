@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Übereinkommen vom 20. März 1958 der Vereinten Nationen über die Annahme harmonisierter technischer Regelungen für Radfahrzeuge, Ausrüstungsgegenstände und Teile, die in Radfahrzeuge eingebaut oder dafür verwendet werden können, und die Bedingungen für die gegenseitige Anerkennung von Genehmigungen, die nach diesen Regelungen erteilt wurden (mit R und Anhängen)"
 lang: "de"
-version: "2014-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20140617/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20140617-de-pdf-a.pdf"
+version: "2015-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20150615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20150615-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -27,7 +27,7 @@ In Kraft getreten für die Schweiz am 28. August 1973
 Änderungen angenommen am 18. August 1994
 In Kraft getreten am 16. Oktober 1995
 
-(Stand am 17. Juni 2014)
+(Stand am 15. Juni 2015)
 
 Präambel
 Die Vertragsparteien
@@ -667,6 +667,7 @@ Polen*
 Portugal
 Rumänien*
 Russland*
+Schweden
 
 6. September 2011 B
 5. Dezember 2012 B
@@ -725,6 +726,8 @@ Russland*
 1980 B
 23. Dezember 1976 B
 19. Dezember 1986 B
+21. April
+1959 B
 
 5. November 2011
 3. Februar
@@ -785,6 +788,8 @@ Russland*
 1977
 17. Februar
 1987
+20. Juni
+1959
 
 5
 
@@ -809,7 +814,6 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Schweden
 Schweiz
 Serbien
 Slowakei
@@ -824,8 +828,6 @@ Ukraine*
 Ungarn*
 Vereinigtes Königreich
 
-21. April
-1959 B
 29. Juni
 1973 B
 12. März
@@ -850,7 +852,6 @@ Vereinigtes Königreich
 15. Januar
 1963 B
 
-20. Juni
 28. August
 27. April
 1. Januar
@@ -867,7 +868,6 @@ Vereinigtes Königreich
 
 *
 
-1959
 1973
 1992
 1993
@@ -885,8 +885,7 @@ Vereinigtes Königreich
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 17
 
@@ -921,14 +920,12 @@ Angewendet durch die Schweiz seit dem 2. Februar 1996
 
 18
 
-Der Text der Reglemente wird in der AS nicht veröffentlicht. Er kann auf der Internetseite
-der Vereinten Nationen: http://www.unece.org/trans/main/wp29/wp29regs.html
-eingesehen oder beim Bundesamt für Strassen, 3003 Bern, bezogen werden.
-Die Geltungsbereiche der Reglemente werden in der AS nicht veröffentlicht.
-Sie können auf der Internetseite der Vereinten Nationen:
-http://www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html
-eingesehen oder beim Bundesamt für Strassen, 3003 Bern, bezogen werden
-(siehe AS 2011 891, 2014 2611).
+Text und Geltungsbereich der Reglemente werden in der AS nicht veröffentlicht. Der
+Text kann beim Bundesamt für Strassen, 3003 Bern bezogen oder auf der Internetseite der
+Vereinten Nationen eingesehen werden: www.unece.org/trans/main/wp29/wp29regs.html
+Der Geltungsbereich ist auf der Internetseite der Vereinten Nationen einsehbar:
+www.unece.org/trans/main/wp29/wp29wgs/wp29gen/wp29fdocstts.html (siehe
+AS 2011 891, 2014 2611, 2015 2435).
 
 0.741.411
 Annahme einheitlicher technischer Vorschriften für Radfahrzeuge,
@@ -1515,6 +1512,19 @@ Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen
 hinsichtlich ihrer Wiederverwendbarkeit, Rezyklierbarkeit und
 Verwertbarkeit
 Angewendet durch die Schweiz seit dem 17. Juni 2014
+
+Reglement Nr. 134 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Motorfahrzeugen und ihrer
+Bauteile hinsichtlich den Sicherheitsvorschriften für wasserstoffbetriebene
+Fahrzeuge
+Angewendet durch die Schweiz seit dem 15. Juni 2015
+Geltungsbereich des Reglements Nr. 134
+
+Reglement Nr. 135 zum Übereinkommen
+Einheitliche Vorschriften für die Genehmigung von Fahrzeugen hinsichtlich
+ihres Verhaltens bei Seitenaufprall-Tests gegen einen Pfahl
+Angewendet durch die Schweiz seit dem 15. Juni 2015
+Geltungsbereich des Reglements Nr. 135
 
 35
 
