@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2014-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20140219/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20140219-it-pdf-a.pdf"
+version: "2015-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20150616/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20150616-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ Convenzione
 sulla protezione e la promozione
 della diversità delle espressioni culturali
 Conclusa a Parigi il 20 ottobre 2005
-Approvata dall'Assemblea federale il 20 marzo 20082
+Approvata dall’Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 19 febbraio 2014)
+(Stato 16 giugno 2015)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -44,11 +44,12 @@ Millennio dell’ONU (2000), che mette in rilievo lo sradicamento della povertà
 considerando che la cultura assume forme diverse nel tempo e nello spazio e che
 questa diversità è riflessa nell’originalità e nella pluralità delle identità, così come
 nelle espressioni culturali delle società e dei popoli umani,
-
+riconoscendo l’importanza del sapere tradizionale quale fonte di ricchezza immateriale e materiale e, segnatamente, dei sistemi di conoscenza dei popoli indigeni, il
+loro contributo positivo a favore di uno sviluppo sostenibile nonché la necessità di
+garantire loro protezione e promozione in modo adeguato,
 RU 2008 4823; FF 2007 6617
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2008 4821
 
@@ -58,9 +59,6 @@ RU 2008 4821
 
 Arti. Cultura
 
-riconoscendo l’importanza del sapere tradizionale quale fonte di ricchezza immateriale e materiale e, segnatamente, dei sistemi di conoscenza dei popoli indigeni, il
-loro contributo positivo a favore di uno sviluppo sostenibile nonché la necessità di
-garantire loro protezione e promozione in modo adeguato,
 consapevole della necessità di prendere misure volte a proteggere la diversità delle
 espressioni culturali e i loro contenuti, in particolare nei casi in cui le espressioni
 culturali possono essere minacciate di estinzione o soggette a gravi alterazioni,
@@ -93,17 +91,16 @@ squilibrio fra Paesi ricchi e Paesi poveri.
 consapevole del mandato specifico attribuito all’UNESCO, di garantire il rispetto
 della diversità culturale e di raccomandare gli accordi internazionali che ritiene utili
 per facilitare la libera circolazione delle idee nelle parole e nelle immagini,
+riferendosi alle disposizioni degli strumenti internazionali adottati dall’UNESCO
+riguardanti la diversità culturale e l’esercizio dei diritti culturali, in particolar modo
+la Dichiarazione universale sulla diversità culturale del 2001,
+adotta la presente Convenzione il 20 ottobre 2005:
 
 2
 
 Protezione e promozione della diversità delle espressioni culturali. Conv.
 
 0.440.8
-
-riferendosi alle disposizioni degli strumenti internazionali adottati dall’UNESCO
-riguardanti la diversità culturale e l’esercizio dei diritti culturali, in particolar modo
-la Dichiarazione universale sulla diversità culturale del 2001,
-adotta la presente Convenzione il 20 ottobre 2005:
 
 I. Scopi e principi fondamentali
 Art. 1
@@ -167,16 +164,17 @@ Principi fondamentali
 La protezione e la promozione della diversità culturale presuppongono il rispetto dei
 diritti umani, delle libertà fondamentali quali la libertà di espressione, d’informazione e di comunicazione nonché la possibilità degli individui di scegliere le proprie
 espressioni culturali. Le disposizioni della presente Convenzione non possono essere
+invocate al fine di pregiudicare le libertà fondamentali e i diritti umani, sanciti dalla
+Dichiarazione universale dei diritti dell'uomo o dal diritto internazionale, oppure di
+limitarne la portata.
+2. Principio di sovranità
+
 3
 
 0.440.8
 
 Arti. Cultura
 
-invocate al fine di pregiudicare le libertà fondamentali e i diritti umani, sanciti dalla
-Dichiarazione universale dei diritti dell'uomo o dal diritto internazionale, oppure di
-limitarne la portata.
-2. Principio di sovranità
 In conformità allo Statuto delle Nazioni Unite3 e ai principi del diritto internazionale, gli Stati possono far valere il loro diritto sovrano per adottare misure e politiche
 volte a proteggere e a promuovere la diversità delle espressioni culturali sul proprio
 territorio.
@@ -1034,7 +1032,7 @@ Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazi
 
 Arti. Cultura
 
-Campo d’applicazione il 19 febbraio 20146
+Campo d’applicazione il 16 giugno 20156
 Stati partecipanti
 
 Ratifica
@@ -1042,6 +1040,7 @@ Adesione (A)
 
 Afghanistan
 Albania
+Algeria
 Andorra
 Angola
 Antigua e Barbuda
@@ -1051,10 +1050,12 @@ Australia*
 Austria
 Autorità palestinese
 Azerbaigian
+Bahama
 Bangladesh
 Barbados
 Belarus
 Belgio
+Belize
 Benin
 Bolivia
 Bosnia ed Erzegovina
@@ -1076,12 +1077,10 @@ Cipro
 Colombia
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Sud)
-Costa Rica
 
 30 marzo
 17 novembre
+26 febbraio
 6 febbraio
 7 febbraio
 25 aprile
@@ -1091,10 +1090,12 @@ Costa Rica
 18 dicembre
 8 dicembre
 15 febbraio
+29 dicembre
 31 maggio
 2 ottobre
 6 settembre
 9 agosto
+24 marzo
 20 dicembre
 4 agosto
 27 gennaio
@@ -1116,9 +1117,6 @@ Costa Rica
 19 marzo
 20 novembre
 22 ottobre
-28 settembre
-1° aprile
-15 marzo
 
 6
 
@@ -1128,6 +1126,7 @@ Entrata in vigore
 
 2009
 2006 A
+2015
 2007 A
 2012 A
 2013
@@ -1137,10 +1136,12 @@ Entrata in vigore
 2006
 2011
 2010 A
+2014
 2007
 2008 A
 2006
 2013
+2015
 2007
 2006
 2009
@@ -1162,12 +1163,10 @@ Entrata in vigore
 2013
 2013
 2008
-2010
-2010
-2011
 
 30 giugno
 18 marzo
+26 maggio
 6 maggio
 7 maggio
 25 luglio
@@ -1177,10 +1176,12 @@ Entrata in vigore
 18 marzo
 8 dicembre
 15 maggio
+29 marzo
 31 agosto
 2 gennaio
 18 marzo
 9 novembre
+24 giugno
 20 marzo
 18 marzo
 27 aprile
@@ -1202,16 +1203,14 @@ Entrata in vigore
 19 giugno
 20 febbraio
 22 febbraio
-28 dicembre
-1° luglio
-15 giugno
 
-RU 2008 4823, 2010 715, 2012 109, 2013 277 e 2014 549.
+RU 2008 4823, 2010 715, 2012 109, 2013 277, 2014 549 e 2015 2125.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
 2009
 2007
+2015
 2007
 2012
 2013
@@ -1221,10 +1220,12 @@ DFAE (www.dfae.admin.ch/trattati).
 2007
 2012
 2010
+2015
 2007
 2009
 2007
 2013
+2015
 2008
 2007
 2009
@@ -1246,9 +1247,6 @@ DFAE (www.dfae.admin.ch/trattati).
 2013
 2014
 2009
-2010
-2010
-2011
 
 Protezione e promozione della diversità delle espressioni culturali. Conv.
 
@@ -1257,7 +1255,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Côte d'Ivoire
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
@@ -1299,10 +1300,10 @@ Lettonia
 Lituania
 Lussemburgo
 Macedonia
-Madagascar
-Malawi
-Mali
 
+28 settembre
+1° aprile
+15 marzo
 16 aprile
 31 agosto
 29 maggio
@@ -1345,14 +1346,14 @@ Mali
 18 dicembre
 18 dicembre
 22 maggio
-11 settembre
-16 marzo
-9 novembre
 
 0.440.8
 
 Entrata in vigore
 
+2010
+2010
+2011
 2007
 2006
 2007
@@ -1395,10 +1396,10 @@ Entrata in vigore
 2006 A
 2006
 2007
-2006
-2010
-2006
 
+28 dicembre
+1° luglio
+15 giugno
 16 luglio
 18 marzo
 29 agosto
@@ -1441,10 +1442,10 @@ Entrata in vigore
 18 marzo
 18 marzo
 22 agosto
-18 marzo
-16 giugno
-18 marzo
 
+2010
+2010
+2011
 2007
 2007
 2007
@@ -1487,9 +1488,6 @@ Entrata in vigore
 2007
 2007
 2007
-2007
-2010
-2007
 21
 
 0.440.8
@@ -1501,8 +1499,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Madagascar
+Malawi
+Mali
 Malta
 Marocco
+Mauritania
 Maurizio
 Messico*
 Moldova
@@ -1542,13 +1544,13 @@ Svizzera
 Swaziland
 Tagikistan
 Tanzania
-Togo
-Trinidad e Tobago
-Tunisia
-Ucraina
 
+11 settembre
+16 marzo
+9 novembre
 18 dicembre
 4 giugno
+24 marzo
 29 marzo
 5 luglio
 5 ottobre
@@ -1588,17 +1590,17 @@ Ucraina
 30 ottobre
 24 ottobre
 18 ottobre
-5 settembre
-26 luglio
-15 febbraio
-10 marzo
 
 22
 
 Entrata in vigore
 
+2006
+2010
+2006
 2006 A
 2013
+2015
 2006
 2006
 2006
@@ -1638,13 +1640,13 @@ Entrata in vigore
 2012
 2007
 2011
-2006
-2010
-2007
-2010
 
 18 marzo
+16 giugno
+18 marzo
+18 marzo
 4 settembre
+24 giugno
 18 marzo
 18 marzo
 18 marzo
@@ -1684,13 +1686,13 @@ Entrata in vigore
 30 gennaio
 24 gennaio
 18 gennaio
-18 marzo
-26 ottobre
-15 maggio
-10 giugno
 
 2007
+2010
+2007
+2007
 2013
+2015
 2007
 2007
 2007
@@ -1730,10 +1732,6 @@ Entrata in vigore
 2013
 2008
 2012
-2007
-2010
-2007
-2010
 
 Protezione e promozione della diversità delle espressioni culturali. Conv.
 
@@ -1742,6 +1740,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Togo
+Trinidad e Tobago
+Tunisia
+Ucraina
+Uganda
 Ungheria
 Unione europea*
 Uruguay
@@ -1749,6 +1752,11 @@ Venezuela
 Vietnam*
 Zimbabwe
 
+5 settembre
+26 luglio
+15 febbraio
+10 marzo
+8 aprile
 9 maggio
 18 dicembre
 18 gennaio
@@ -1760,6 +1768,11 @@ Zimbabwe
 
 Entrata in vigore
 
+2006
+2010
+2007
+2010
+2015
 2008
 2006 A
 2007
@@ -1767,6 +1780,11 @@ Entrata in vigore
 2007
 2008
 
+18 marzo
+26 ottobre
+15 maggio
+10 giugno
+8 luglio
 9 agosto
 18 marzo
 18 aprile
@@ -1774,6 +1792,11 @@ Entrata in vigore
 7 novembre
 15 agosto
 
+2007
+2010
+2007
+2010
+2015
 2008
 2007
 2007
@@ -1782,9 +1805,9 @@ Entrata in vigore
 2008
 
 * Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione,
-la scienza e la cultura (UNESCO): http://portal.unesco.org
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite per
+l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org
 (vedi «Conventions et recommandations») oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna
 a La Conv. non vale per Tokelau.

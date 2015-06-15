@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2014-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20140219/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20140219-de-pdf-a.pdf"
+version: "2015-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20150616/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20150616-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 19. Februar 2014)
+(Stand am 16. Juni 2015)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -152,14 +152,16 @@ die besondere Natur von kulturellen Aktivitäten, Gütern und Dienstleistungen a
 h)
 
 das souveräne Recht der Staaten zu bekräftigen, die Politik und die Massnahmen beizubehalten, zu beschliessen und umzusetzen, die sie für den
-Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen in ihrem
-Hoheitsgebiet für angemessen erachten;
+
 3
 
 0.440.8
-i)
 
 Kunst.Kultur
+
+Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen in ihrem
+Hoheitsgebiet für angemessen erachten;
+i)
 
 die internationale Zusammenarbeit und Solidarität in einem Geist der Partnerschaft zu stärken, um insbesondere die Fähigkeiten der Entwicklungsländer zum Schutz und zur Förderung der Vielfalt kultureller Ausdrucksformen zu erhöhen.
 
@@ -192,7 +194,6 @@ diese gerade entsteht oder bereits länger besteht.
 Entwicklung
 Da die Kultur eine der Hauptantriebskräfte der Entwicklung ist, sind die kulturellen
 Aspekte der Entwicklung ebenso wichtig wie ihre wirtschaftlichen Aspekte; Einzelpersonen und Völker haben das Grundrecht, an ihnen teilzuhaben und sie zu geniessen.
-
 3
 
 4
@@ -368,9 +369,8 @@ Massnahmen zur Förderung kultureller Ausdrucksformen
 1. Die Vertragsparteien bemühen sich, in ihrem Hoheitsgebiet ein Umfeld zu schaffen, in dem Einzelpersonen und gesellschaftliche Gruppen darin bestärkt werden:
 a)
 
-ihre eigenen kulturellen Ausdrucksformen zu schaffen, herzustellen, zu
-verbreiten, zu vertreiben und Zugang zu ihnen zu haben, wobei die besonderen Bedingungen und Bedürfnisse von Frauen sowie von verschiedenen gesellschaftlichen Gruppen, einschliesslich der Personen, die Minderheiten
-oder indigenen Völkern angehören, gebührend berücksichtigt werden;
+ihre eigenen kulturellen Ausdrucksformen zu schaffen, herzustellen, zu verbreiten, zu vertreiben und Zugang zu ihnen zu haben, wobei die besonderen
+Bedingungen und Bedürfnisse von Frauen sowie von verschiedenen gesellschaftlichen Gruppen, einschliesslich der Personen, die Minderheiten oder indigenen Völkern angehören, gebührend berücksichtigt werden;
 
 b)
 
@@ -593,9 +593,7 @@ Mitteln;
 c)
 
 Beiträgen, Spenden und Vermächtnissen anderer Staaten, Organisationen
-und Programme des Systems der Vereinten Nationen, anderer regionaler
-oder internationaler Organisationen sowie Einrichtungen des öffentlichen
-oder privaten Rechts oder von Einzelpersonen;
+und Programme des Systems der Vereinten Nationen, anderer regionaler oder internationaler Organisationen sowie Einrichtungen des öffentlichen oder privaten Rechts oder von Einzelpersonen;
 
 d)
 
@@ -691,6 +689,7 @@ b)
 
 die Berichte der Vertragsparteien des Übereinkommens, die ihr vom Zwischenstaatlichen Komitee übermittelt werden, entgegenzunehmen und zu
 prüfen;
+
 13
 
 0.440.8
@@ -1048,7 +1047,7 @@ Schutz und Förderung der Vielfalt kultureller Ausdrucksformen. Übereink.
 
 0.440.8
 
-Geltungsbereich am 19. Februar 20146
+Geltungsbereich am 16. Juni 20156
 Vertragsstaaten
 
 Ratifikation
@@ -1059,6 +1058,7 @@ Inkrafttreten
 Afghanistan
 Ägypten
 Albanien
+Algerien
 Andorra
 Angola
 Antigua und Barbuda
@@ -1068,10 +1068,12 @@ Armenien
 Aserbaidschan
 Äthiopien
 Australien*
+Bahamas
 Bangladesch
 Barbados
 Belarus
 Belgien
+Belize
 Benin
 Bolivien
 Bosnien und Herzegowina
@@ -1092,15 +1094,14 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Europäische Union*
-Finnland
-Frankreich
 
 30. März
 2009
 23. August
 2007
 17. November 2006 B
+26. Februar
+2015
 6. Februar
 2007 B
 7. Februar
@@ -1117,6 +1118,7 @@ Frankreich
 2010 B
 2. September 2008
 18. September 2009 B
+29. Dezember 2014
 31. Mai
 2007
 2. Oktober
@@ -1124,6 +1126,8 @@ Frankreich
 6. September 2006
 9. August
 2013
+24. März
+2015
 20. Dezember 2007
 4. August
 2006
@@ -1157,15 +1161,14 @@ Frankreich
 2. Juli
 2013
 18. Dezember 2006
-18. Dezember 2006 B
-18. Dezember 2006
-18. Dezember 2006 B
 
 30. Juni
 2009
 23. November 2007
 18. März
 2007
+26. Mai
+2015
 6. Mai
 2007
 7. Mai
@@ -1181,6 +1184,8 @@ Frankreich
 2010
 2. Dezember 2008
 18. Dezember 2009
+29. März
+2015
 31. August
 2007
 2. Januar
@@ -1188,6 +1193,8 @@ Frankreich
 18. März
 2007
 9. November 2013
+24. Juni
+2015
 20. März
 2008
 18. März
@@ -1227,16 +1234,10 @@ Frankreich
 2013
 18. März
 2007
-18. März
-2007
-18. März
-2007
-18. März
-2007
 
 6
 
-AS 2008 4823, 2010 715, 2012 109, 2013 277 und 2014 549.
+AS 2008 4823, 2010 715, 2012 109, 2013 277, 2014 549 und 2015 2125.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -1253,6 +1254,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Europäische Union*
+Finnland
+Frankreich
 Gabun
 Gambia
 Georgien
@@ -1294,10 +1298,11 @@ Malawi
 Mali
 Malta
 Marokko
-Mauritius
-Mazedonien
-Mexiko*
+Mauretanien
 
+18. Dezember 2006 B
+18. Dezember 2006
+18. Dezember 2006 B
 15. Mai
 2007
 26. Mai
@@ -1366,13 +1371,15 @@ Mexiko*
 18. Dezember 2006 B
 4. Juni
 2013
-29. März
-2006
-22. Mai
-2007
-5. Juli
-2006
+24. März
+2015
 
+18. März
+2007
+18. März
+2007
+18. März
+2007
 15. August
 2007
 26. August
@@ -1450,12 +1457,8 @@ Mexiko*
 18. März
 2007
 4. September 2013
-18. März
-2007
-22. August
-2007
-18. März
-2007
+24. Juni
+2015
 
 22
 
@@ -1470,6 +1473,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mauritius
+Mazedonien
+Mexiko*
 Moldau
 Monaco
 Mongolei
@@ -1512,10 +1518,13 @@ Togo
 Trinidad und Tobago
 Tschad
 Tschechische Republik
-Tunesien
-Ukraine
-Ungarn
 
+29. März
+2006
+22. Mai
+2007
+5. Juli
+2006
 5. Oktober
 2006
 31. Juli
@@ -1589,13 +1598,13 @@ Ungarn
 2008
 12. August
 2010 B
-15. Februar
-2007
-10. März
-2010
-9. Mai
-2008
 
+18. März
+2007
+22. August
+2007
+18. März
+2007
 18. März
 2007
 18. März
@@ -1672,12 +1681,6 @@ Ungarn
 2010
 17. September 2008
 12. November 2010
-15. Mai
-2007
-10. Juni
-2010
-9. August
-2008
 23
 
 0.440.8
@@ -1691,6 +1694,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Tunesien
+Uganda
+Ukraine
+Ungarn
 Venezuela
 Vereinigte Arabische Emirate*
 Uruguay
@@ -1699,6 +1706,14 @@ Vietnam*
 Vereinigte Arabische Emirate*
 Zypern
 
+15. Februar
+2007
+8. April
+2015
+10. März
+2010
+9. Mai
+2008
 28. Mai
 2013
 6. Juni
@@ -1712,6 +1727,14 @@ Zypern
 2012 B
 19. Dezember 2006
 
+15. Mai
+2007
+8. Juli
+2015
+10. Juni
+2010
+9. August
+2008
 28. August
 2013
 6. September 2012
@@ -1724,15 +1747,13 @@ Zypern
 19. März
 2007
 
-*
-
+* Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französi-schen
+und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen
+für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org (siehe «Conventions et
+recommandations») eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 a
 
 24
 
-Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten
-Nationen für Bildung, Wissenschaft und Kultur (UNESCO): www.unesco.org (siehe
-«Conventions et recommandations») eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für Tokelau.
