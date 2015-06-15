@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2014-02-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20140219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20140219-fr-pdf-a.pdf"
+version: "2015-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20150616/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20150616-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 20 mars 20081
 Instrument de ratification suisse déposé le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 19
+(Etat le 16
 
-février 2014)
+juin 2015)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -51,7 +51,7 @@ que cette diversité s’incarne dans l’originalité et la pluralité des iden
 dans les expressions culturelles des peuples et des sociétés qui constituent
 l’humanité,
 reconnaissant l’importance des savoirs traditionnels en tant que source de richesse
-immatérielle et matérielle, et en particulier des systèmes de connaissance des peu-
+immatérielle et matérielle, et en particulier des systèmes de connaissance des
 
 RO 2008 4823; FF 2007 6881
 1
@@ -63,8 +63,8 @@ RO 2008 4821
 
 Arts. Culture
 
-ples autochtones, et leur contribution positive au développement durable, ainsi que
-la nécessité d’assurer leur protection et promotion de façon adéquate,
+peuples autochtones, et leur contribution positive au développement durable, ainsi
+que la nécessité d’assurer leur protection et promotion de façon adéquate,
 reconnaissant la nécessité de prendre des mesures pour protéger la diversité des
 expressions culturelles, y compris de leurs contenus, en particulier dans des situations où les expressions culturelles peuvent être menacées d’extinction ou de graves
 altérations,
@@ -139,7 +139,8 @@ l’esprit de bâtir des passerelles entre les peuples;
 
 e)
 
-de promouvoir le respect de la diversité des expressions culturelles et la prise de conscience de sa valeur aux niveaux local, national et international;
+de promouvoir le respect de la diversité des expressions culturelles et la
+prise de conscience de sa valeur aux niveaux local, national et international;
 
 f)
 
@@ -154,7 +155,10 @@ en tant que porteurs d’identité, de valeurs et de sens;
 
 h)
 
-de réaffirmer le droit souverain des Etats de conserver, d’adopter et de mettre en œuvre les politiques et mesures qu’ils jugent appropriées pour la protection et la promotion de la diversité des expressions culturelles sur leur territoire;
+de réaffirmer le droit souverain des Etats de conserver, d’adopter et de
+mettre en œuvre les politiques et mesures qu’ils jugent appropriées pour la
+protection et la promotion de la diversité des expressions culturelles sur leur
+territoire;
 
 i)
 
@@ -169,16 +173,15 @@ Principes directeurs
 La diversité culturelle ne peut être protégée et promue que si les droits de l’homme
 et les libertés fondamentales telles que la liberté d’expression, d’information et de
 communication, ainsi que la possibilité pour les individus de choisir les expressions
-culturelles, sont garantis. Nul ne peut invoquer les dispositions de la présente
-Convention pour porter atteinte aux droits de l’homme et aux libertés fondamentales
+culturelles, sont garantis. Nul ne peut invoquer les dispositions de la présente Convention pour porter atteinte aux droits de l’homme et aux libertés fondamentales tels
 3
 
 0.440.8
 
 Arts. Culture
 
-tels que consacrés par la Déclaration universelle des droits de l’homme ou garantis
-par le droit international, ou pour en limiter la portée.
+que consacrés par la Déclaration universelle des droits de l’homme ou garantis par le
+droit international, ou pour en limiter la portée.
 2. Principe de souveraineté
 Les Etats ont, conformément à la Charte des Nations Unies2 et aux principes du droit
 international, le droit souverain d’adopter des mesures et des politiques pour protéger et promouvoir la diversité des expressions culturelles sur leur territoire.
@@ -382,10 +385,10 @@ Mesures destinées à protéger les expressions culturelles
 
 1. Sans préjudice des dispositions des art. 5 et 6, une Partie peut diagnostiquer
 l’existence de situations spéciales où les expressions culturelles, sur son territoire,
-sont soumises à un risque d’extinction, à une grave menace, ou nécessitent de quelque façon que ce soit une sauvegarde urgente.
+sont soumises à un risque d’extinction, à une grave menace, ou nécessitent de
+quelque façon que ce soit une sauvegarde urgente.
 2. Les Parties peuvent prendre toutes les mesures appropriées pour protéger et
-préserver les expressions culturelles dans les situations mentionnées au par. 1
-conformément aux dispositions de la présente Convention.
+préserver les expressions culturelles dans les situations mentionnées au par. 1 conformément aux dispositions de la présente Convention.
 3. Les Parties font rapport au Comité intergouvernemental visé à l’art. 23 sur toutes
 les mesures prises pour faire face aux exigences de la situation, et le Comité peut
 formuler des recommandations appropriées.
@@ -466,8 +469,7 @@ renforcer les partenariats avec la société civile, les organisations non gouve
 
 d)
 
-promouvoir l’utilisation des nouvelles technologies et encourager les partenariats afin de renforcer le partage de l’information et la compréhension
-culturelle, et de favoriser la diversité des expressions culturelles;
+promouvoir l’utilisation des nouvelles technologies et encourager les partenariats afin de renforcer le partage de l’information et la compréhension culturelle, et de favoriser la diversité des expressions culturelles;
 
 e)
 
@@ -478,8 +480,8 @@ Art. 13
 Intégration de la culture dans le développement durable
 
 Les Parties s’emploient à intégrer la culture dans leurs politiques de développement,
-à tous les niveaux, en vue de créer des conditions propices au développement durable et, dans ce cadre, de favoriser les aspects liés à la protection et à la promotion de
-la diversité des expressions culturelles.
+à tous les niveaux, en vue de créer des conditions propices au développement durable et, dans ce cadre, de favoriser les aspects liés à la protection et à la promotion
+de la diversité des expressions culturelles.
 Art. 14
 
 Coopération pour le développement
@@ -648,8 +650,7 @@ b)
 
 lorsqu’elles interprètent et appliquent les autres traités auxquels elles sont
 parties ou lorsqu’elles souscrivent à d’autres obligations internationales, les
-Parties prennent en compte les dispositions pertinentes de la présente
-Convention.
+Parties prennent en compte les dispositions pertinentes de la présente Convention.
 
 2. Rien dans la présente Convention ne peut être interprété comme modifiant les
 droits et obligations des Parties au titre d’autres traités auxquels elles sont parties.
@@ -657,8 +658,8 @@ Art. 21
 
 Concertation et coordination internationales
 
-Les Parties s’engagent à promouvoir les objectifs et principes de la présente
-Convention dans d’autres enceintes internationales. A cette fin, les Parties se consultent, s’il y a lieu, en gardant à l’esprit ces objectifs et ces principes.
+Les Parties s’engagent à promouvoir les objectifs et principes de la présente Convention dans d’autres enceintes internationales. A cette fin, les Parties se consultent,
+s’il y a lieu, en gardant à l’esprit ces objectifs et ces principes.
 
 VI. Organes de la Convention
 Art. 22
@@ -713,8 +714,7 @@ directives de la Conférence des Parties et lui rend compte.
 4. Le nombre des membres du Comité intergouvernemental sera porté à 24 dès lors
 que le nombre de Parties à la Convention atteindra 50.
 5. L’élection des membres du Comité intergouvernemental est basée sur les principes de la répartition géographique équitable et de la rotation.
-6. Sans préjudice des autres attributions qui lui sont conférées par la présente
-Convention, les fonctions du Comité intergouvernemental sont les suivantes:
+6. Sans préjudice des autres attributions qui lui sont conférées par la présente Convention, les fonctions du Comité intergouvernemental sont les suivantes:
 a)
 
 promouvoir les objectifs de la présente Convention, encourager et assurer le
@@ -1047,7 +1047,7 @@ celle-ci décide si elle est ou non compétente.
 
 Arts. Culture
 
-Champ d’application le 19 février 20145
+Champ d’application le 16 juin 20155
 Etats parties
 
 Ratification
@@ -1056,6 +1056,7 @@ Adhésion (A)
 Afghanistan
 Afrique du Sud
 Albanie
+Algérie
 Allemagne
 Andorre
 Angola
@@ -1066,10 +1067,12 @@ Australie*
 Autorité palestinienne
 Autriche
 Azerbaïdjan
+Bahamas
 Bangladesh
 Barbade
 Bélarus
 Belgique
+Belize
 Bénin
 Bolivie
 Bosnie et Herzégovine
@@ -1089,13 +1092,11 @@ Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
 
 30 mars
 21 décembre
 17 novembre
+26 février
 12 mars
 6 février
 7 février
@@ -1106,10 +1107,12 @@ Côte d’Ivoire
 8 décembre
 18 décembre
 15 février
+29 décembre
 31 mai
 2 octobre
 6 septembre
 9 août
+24 mars
 20 décembre
 4 août
 27 janvier
@@ -1129,9 +1132,6 @@ Côte d’Ivoire
 20 novembre
 22 octobre
 28 septembre
-1er avril
-15 mars
-16 avril
 
 5
 
@@ -1142,6 +1142,7 @@ Entrée en vigueur
 2009
 2006
 2006 A
+2015
 2007
 2007 A
 2012 A
@@ -1152,10 +1153,12 @@ Entrée en vigueur
 2011
 2006
 2010 A
+2014
 2007
 2008 A
 2006
 2013
+2015
 2007
 2006
 2009
@@ -1175,13 +1178,11 @@ Entrée en vigueur
 2013
 2008
 2010
-2010
-2011
-2007
 
 30 juin
 21 mars
 18 mars
+26 mai
 18 mars
 6 mai
 7 mai
@@ -1192,10 +1193,12 @@ Entrée en vigueur
 8 décembre
 18 mars
 15 mai
+29 mars
 31 août
 2 janvier
 18 mars
 9 novembre
+24 juin
 20 mars
 18 mars
 27 avril
@@ -1215,17 +1218,11 @@ Entrée en vigueur
 20 février
 22 février
 28 décembre
-1er juillet
-15 juin
-16 juillet
-
-RO 2008 4842, 2010 715, 2012 109, 2013 277, 2014 549. Une version du champ
-d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
 
 2009
 2007
 2007
+2015
 2007
 2007
 2012
@@ -1236,10 +1233,12 @@ d’application mise à jour est publiée sur le site web du DFAE
 2012
 2007
 2010
+2015
 2007
 2009
 2007
 2013
+2015
 2008
 2007
 2009
@@ -1259,9 +1258,10 @@ d’application mise à jour est publiée sur le site web du DFAE
 2014
 2009
 2010
-2010
-2011
-2007
+
+RO 2008 4842, 2010 715, 2012 109, 2013 277, 2014 549, 2015 2125.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 Protection et promotion de la diversité des expressions culturelles. Conv.
 
@@ -1270,6 +1270,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -1312,10 +1315,10 @@ Lituanie
 Luxembourg
 Macédoine
 Madagascar
-Malawi
-Mali
-Malte
 
+1er avril
+15 mars
+16 avril
 31 août
 29 mai
 18 décembre
@@ -1358,14 +1361,14 @@ Malte
 18 décembre
 22 mai
 11 septembre
-16 mars
-9 novembre
-18 décembre
 
 0.440.8
 
 Entrée en vigueur
 
+2010
+2011
+2007
 2006
 2007
 2006
@@ -1408,10 +1411,10 @@ Entrée en vigueur
 2006
 2007
 2006
-2010
-2006
-2006 A
 
+1er juillet
+15 juin
+16 juillet
 18 mars
 29 août
 18 mars
@@ -1454,10 +1457,10 @@ Entrée en vigueur
 18 mars
 22 août
 18 mars
-16 juin
-18 mars
-18 mars
 
+2010
+2011
+2007
 2007
 2007
 2007
@@ -1500,9 +1503,6 @@ Entrée en vigueur
 2007
 2007
 2007
-2010
-2007
-2007
 21
 
 0.440.8
@@ -1514,8 +1514,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Malawi
+Mali
+Malte
 Maroc
 Maurice
+Mauritanie
 Mexique*
 Moldova
 Monaco
@@ -1529,6 +1533,7 @@ Nigéria
 Norvège
 Nouvelle-Zélande* a
 Oman
+Ouganda
 Panama
 Paraguay
 Pays-Bas
@@ -1554,14 +1559,13 @@ Suisse
 Swaziland
 Syrie
 Tadjikistan
-Tanzanie
-Tchad
-Togo
-Trinité-et-Tobago
-Tunisie
 
+16 mars
+9 novembre
+18 décembre
 4 juin
 29 mars
+24 mars
 5 juillet
 5 octobre
 31 juillet
@@ -1575,6 +1579,7 @@ Tunisie
 17 janvier
 5 octobre
 16 mars
+8 avril
 22 janvier
 30 octobre
 9 octobre
@@ -1600,18 +1605,17 @@ Tunisie
 30 octobre
 5 février
 24 octobre
-18 octobre
-17 juin
-5 septembre
-26 juillet
-15 février
 
 22
 
 Entrée en vigueur
 
+2010
+2006
+2006 A
 2013
 2006
+2015
 2006
 2006
 2006
@@ -1625,6 +1629,7 @@ Entrée en vigueur
 2007
 2007 A
 2007
+2015
 2007
 2007
 2009 A
@@ -1650,14 +1655,13 @@ Entrée en vigueur
 2012
 2008 A
 2007
-2011
-2008
-2006
-2010
-2007
 
+16 juin
+18 mars
+18 mars
 4 septembre
 18 mars
+24 juin
 18 mars
 18 mars
 18 mars
@@ -1671,6 +1675,7 @@ Entrée en vigueur
 17 avril
 5 janvier
 16 juin
+8 juillet
 22 avril
 30 janvier
 9 janvier
@@ -1696,14 +1701,13 @@ Entrée en vigueur
 30 janvier
 5 mai
 24 janvier
-18 janvier
-17 septembre
-18 mars
-26 octobre
-15 mai
 
+2010
+2007
+2007
 2013
 2007
+2015
 2007
 2007
 2007
@@ -1717,6 +1721,7 @@ Entrée en vigueur
 2007
 2008
 2007
+2015
 2007
 2008
 2010
@@ -1742,11 +1747,6 @@ Entrée en vigueur
 2013
 2008
 2008
-2012
-2008
-2007
-2010
-2007
 
 Protection et promotion de la diversité des expressions culturelles. Conv.
 
@@ -1755,6 +1755,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Tanzanie
+Tchad
+Togo
+Trinité-et-Tobago
+Tunisie
 Ukraine
 Union européenne (UE)*
 Uruguay
@@ -1762,6 +1767,11 @@ Venezuela
 Vietnam*
 Zimbabwe
 
+18 octobre
+17 juin
+5 septembre
+26 juillet
+15 février
 10 mars
 18 décembre
 18 janvier
@@ -1769,14 +1779,15 @@ Zimbabwe
 7 août
 15 mai
 
-*
-
-a
-
 0.440.8
 
 Entrée en vigueur
 
+2011
+2008
+2006
+2010
+2007
 2010
 2006 A
 2007
@@ -1784,6 +1795,11 @@ Entrée en vigueur
 2007
 2008
 
+18 janvier
+17 septembre
+18 mars
+26 octobre
+15 mai
 10 juin
 18 mars
 18 avril
@@ -1791,6 +1807,11 @@ Entrée en vigueur
 7 novembre
 15 août
 
+2012
+2008
+2007
+2010
+2007
 2010
 2007
 2007
@@ -1798,13 +1819,12 @@ Entrée en vigueur
 2007
 2008
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
-Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
-«Conventions et recommandations ») ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas au Tokélaou.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour
+l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir «Conventions
+et recommandations ») ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+a La Convention ne s’applique pas au Tokélaou.
 
 23
 
