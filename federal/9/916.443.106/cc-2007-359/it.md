@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150529/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150529-it-pdf-a.pdf"
+version: "2015-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150620-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 29 maggio 2015)
+del 16 maggio 2007 (Stato 20 giugno 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -261,9 +261,9 @@ lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 
 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9
 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015
 633), del 26 feb. 2015 (RU 2015 725), del 5 mar. 2015 (RU 2015 793), del 13 mar. 2015
-(RU 2015 931), del 1° apr. 2015 (RU 2015 1047), del 13 apr. 2015 (RU 2015 1107), del
-15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211) e del 27 mag. 2015, in
-vigore dal 29 mag. 2015 (RU 2015 1665).
+(RU 2015 931), del 13 apr. 2015 (RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del
+22 apr. 2015 (RU 2015 1211), del 27 mag. 2015 (RU 2015 1665) e del 18 giu. 2015, in
+vigore dal 20 giu. 2015 (RU 2015 2069).
 
 916.443.106
 
@@ -285,7 +285,7 @@ vesciche e intestini trattati destinati al consumo umano e
 abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
 pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
-2015/536, GU L 86 del 31.3.2015, pag. 154.
+2015/911, GU L 148 del 13.6.2015, pag. 25.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -314,17 +314,20 @@ modificata in ultimo dalla decisione di esecuzione (UE)
 4. pollame; pulcini di un
 giorno; uova da cova; uova
 esenti da organismi patogeni
-specifici; carni, carni macinate e carni separate meccanicamente di pollame, ratiti
-e selvaggina da penna selvatica; uova e ovoprodotti
+specifici; carni, carni
+macinate e carni separate
+meccanicamente di pollame,
+ratiti e selvaggina da penna
+selvatica; uova e
+ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
-territori, zone o compartimenti da cui sono consentiti le
-importazioni e il transito nella Comunità di pollame e prodotti
-a base di pollame e che definisce le condizioni di certificazione
+territori, zone o compartimenti da cui sono consentiti le importazioni e il transito nella Comunità di pollame e prodotti a base
+di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/796, GU L 127 del 22.5.2015, pag. 9.
+2015/908, GU L 148 del 13.6.2015, pag. 11.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -814,8 +817,11 @@ modificata in ultimo dalla decisione di esecuzione
 7. pollame; pulcini di un
 giorno; uova da cova; uova
 esenti da organismi patogeni
-specifici; carni, carni macinate e carni separate meccanicamente di pollame, ratiti
-e selvaggina da penna selvatica; uova e ovoprodotti
+specifici; carni, carni
+macinate e carni separate
+meccanicamente di pollame,
+ratiti e selvaggina da penna
+selvatica; uova e ovoprodotti
 
 Regolamento (CE) n. 798/2008 della Commissione,
 dell’8 agosto 2008, che istituisce un elenco di paesi terzi, loro
@@ -824,7 +830,7 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/796, GU L 127 del 22.5.2015, pag. 9.
+2015/908, GU L 148 del 13.6.2015, pag. 11.
 
 8. embrioni di bovini
 
@@ -962,12 +968,13 @@ umano
 
 Decisione 2007/777/CE della Commissione, del
 29 novembre 2007, che definisce le condizioni sanitarie e di
-polizia sanitaria nonché i modelli dei certificati per le importazioni da paesi terzi di prodotti a base di carne e stomaci,
-vesciche e intestini trattati destinati al consumo umano e
-abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
-pag. 49;
+polizia sanitaria nonché i modelli dei certificati per le
+importazioni da paesi terzi di prodotti a base di carne e
+stomaci, vesciche e intestini trattati destinati al consumo
+umano e abroga la decisione 2005/432/CE, GU L 312 del
+30.11.2007, pag. 49;
 modificata da ultimo dalla decisione di esecuzione (UE)
-2015/536, GU L 86 del 31.3.2015, pag. 154.
+2015/911, GU L 148 del 13.6.2015, pag. 25.
 
 17. preparazioni di carni
 
