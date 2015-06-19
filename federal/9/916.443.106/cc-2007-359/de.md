@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150529/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150529-de-pdf-a.pdf"
+version: "2015-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150620-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 29. Mai 2015)
+vom 16. Mai 2007 (Stand am 20. Juni 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -234,13 +234,6 @@ vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2014/355/EU,
 ABl. L 175 vom 14.6.2014, S. 32.
 
-2. Fleischerzeugnisse;
-behandelte Mägen, Blasen
-und Därme für den menschlichen Verzehr
-
-Entscheidung 2007/777/EG der Kommission vom 29. November 2007 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der Musterveterinärbescheinigungen für die
-Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen, Blasen und Därme für den menschlichen Verzehr aus
-
 20
 
 4
@@ -259,10 +252,9 @@ vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 4. Dez.
 2014 (AS 2014 4517), vom 10. Dez. 2014 (AS 2014 4679), vom 17. Dez. 2014 (AS 2014
 4683), vom 17. Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10.
 Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS
-2015 725), vom 5. März 2015 (AS 2015 793), vom 13. März 2015 (AS 2015 931), vom 1.
-April 2015 (AS 2015 1047), vom 13. April 2015 (AS 2015 1107), vom 15. April 2015
-(AS 2015 1141), vom 23. April 2015 (AS 2015 1215) und vom 27. Mai 2015, in Kraft
-seit 29. Mai 2015 (AS 2015 1665).
+2015 725), vom 5. März 2015 (AS 2015 793), vom 13. März 2015 (AS 2015 931), vom
+13. April 2015 (AS 2015 1107), vom 15. April 2015 (AS 2015 1141), vom 27. Mai 2015
+(AS 2015 1665) und vom 18. Juni 2015, in Kraft seit 20. Juni 2015 (AS 2015 2069).
 
 916.443.106
 
@@ -270,19 +262,26 @@ EDAV-Kontrollverordnung
 
 Kategorie
 
-3. Equiden; Equidensperma,
--eizellen und -embryonen
-
 EU-Erlass
 
+2. Fleischerzeugnisse;
+behandelte Mägen, Blasen
+und Därme für den
+menschlichen Verzehr
+
+Entscheidung 2007/777/EG der Kommission vom
+29. November 2007 zur Festlegung der Tiergesundheits- und
+Hygienebedingungen und der Musterveterinärbescheinigungen
+für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
+Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsbeschluss (EU)
-2015/536, ABl. L 86 vom 31.3.2015, S. 154.
-Entscheidung 2007/453/EG der Kommission vom 29. Juni
-2007 zur Festlegung des BSE-Status von Mitgliedstaaten,
-Drittländern oder Gebieten davon nach ihrem BSE-Risiko,
-ABl. L 172 vom 30.6.2007, S. 84;
+2015/911, ABl. L 148 vom 13.6.2015, S. 25.
+Entscheidung 2007/453/EG der Kommission vom
+29. Juni 2007 zur Festlegung des BSE-Status von
+Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
+BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
 ABl. L 217 vom 13.8.2013, S. 37.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
@@ -291,6 +290,10 @@ Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
 zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
 ABl. L 353 vom 10.12.2014, S. 17.
+
+3. Equiden; Equidensperma,
+-eizellen und -embryonen
+
 Entscheidung 2004/211/EG der Kommission vom
 6. Januar 2004 zur Erstellung der Liste von Drittländern und
 Teilen von Drittländern, aus denen die Mitgliedstaaten die
@@ -302,7 +305,8 @@ zuletzt geändert durch Durchführungsbeschluss (EU)
 2015/557, ABl. L 92 vom 8.4.2015, S. 107.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Bruteier; spezifiziert
+pathogenfreie Eier; Fleisch,
 Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
@@ -316,7 +320,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/796, ABl. L 127 vom 22.5.2015, S. 9.
+2015/908, ABl. L 148 vom 13.6.2015, S. 11.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -330,19 +334,19 @@ Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur Aufhebung der Entscheidung
 2005/217/EG, ABl. L 57 vom 28.2.2006, S. 19;
-zuletzt geändert durch Durchführungsbeschluss 2013/309/EU,
-ABl. L 172 vom 25.6.2013, S. 32.
 
 5
 
 916.443.106
 
-Landwirtschaftliche Produktion
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
+zuletzt geändert durch Durchführungsbeschluss 2013/309/EU,
+ABl. L 172 vom 25.6.2013, S. 32.
 6. Rindersperma
 
 Durchführungsbeschluss 2011/630/EU der Kommission vom
@@ -410,8 +414,6 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
-ABl. L 353 vom 10.12.2014, S. 17.
 
 6
 
@@ -423,6 +425,8 @@ Kategorie
 
 EU-Erlass
 
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
 12. Landschnecken, Froschschenkel, Gelatine, Honig
 und Gelee Royal zum
 menschlichen Verzehr
@@ -479,19 +483,19 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
-ABl. L 353 vom 10.12.2014, S. 17.
 
 7
 
 916.443.106
 
-Landwirtschaftliche Produktion
-
 Kategorie
+
+Landwirtschaftliche Produktion
 
 EU-Erlass
 
+zuletzt geändert durch Durchführungsbeschluss 2014/891/EU,
+ABl. L 353 vom 10.12.2014, S. 17.
 15. Fische, Weichtiere und
 Krebstiere der Aquakultur
 und ihre Erzeugnisse sowie
@@ -815,7 +819,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/796, ABl. L 127 vom 22.5.2015, S. 9.
+2015/908, ABl. L 148 vom 13.6.2015, S. 11.
 
 8. Rinderembryonen
 
@@ -940,14 +944,18 @@ Nr. 191/2013, ABl. L 62 vom 6.3.2013, S. 22.
 
 16. Fleischerzeugnisse;
 behandelte Mägen, Blasen
-und Därme für den menschlichen Verzehr
+und Därme für den
+menschlichen Verzehr
 
-Entscheidung 2007/777/EG der Kommission vom 29. November 2007 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der Musterveterinärbescheinigungen für die
-Einfuhr bestimmter Fleischerzeugnisse und behandelter Mägen,
-Blasen und Därme für den menschlichen Verzehr aus Drittländern sowie zur Aufhebung der Entscheidung 2005/432/EG,
-ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Durchführungsbeschluss (EU) 2015/536,
-ABl. L 86 vom 31.3.2015, S. 154.
+Entscheidung 2007/777/EG der Kommission vom
+29. November 2007 zur Festlegung der Tiergesundheits- und
+Hygienebedingungen und der Musterveterinärbescheinigungen
+für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
+Mägen, Blasen und Därme für den menschlichen Verzehr aus
+Drittländern sowie zur Aufhebung der Entscheidung
+2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
+zuletzt geändert durch Durchführungsbeschluss (EU) 2015/911,
+ABl. L 148 vom 13.6.2015, S. 25.
 
 17. Fleischzubereitungen
 

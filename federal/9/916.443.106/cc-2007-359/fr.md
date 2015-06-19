@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-05-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150529/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150529-fr-pdf-a.pdf"
+version: "2015-06-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150620-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 29 mai 2015)
+du 16 mai 2007 (Etat le 20 juin 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -267,10 +267,10 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 (RO 2014 4679), du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du
 17 déc. 2014 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015
 565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015
-(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 13 mars 2015 (RO 2015 931),
-du 1er avr. 2015 (RO 2015 1047), du 13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO
-2015 1141), du 22 avr. 2015 (RO 2015 1211) et du 27 mai 2015, en vigueur depuis le
-29 mai 2015 (RO 2015 1665).
+(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 13 mars 2015 (RO 2015 931), du
+13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141), du 22 avr. 2015
+(RO 2015 1211), du 27 mai 2015 (RO 2015 1665) et du 18 juin 2015, en vigueur depuis
+le 20 juin 2015 (RO 2015 2069).
 
 916.443.106
 
@@ -289,10 +289,12 @@ Décision 2007/777/CE de la Commission du
 29 novembre 2007 établissant les conditions sanitaires et de
 police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
-d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
-décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
+d’estomacs, vessies et boyaux traités destinés à la
+consommation humaine en provenance de pays tiers et
+abrogeant la décision 2005/432/CE, JO L 312 du 30.11.2007,
+p. 49;
 modifiée en dernier lieu par la décision d’exécution (UE)
-2015/536, JO L 86 du 31.3.2015, p. 154.
+2015/911, JO L 148 du 13.6.2015, p. 25.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -320,12 +322,13 @@ modifiée en dernier lieu par la décision d’exécution (UE)
 
 4. volailles; poussins d’un
 jour; œufs à couver; œufs
-exempts de micro-organismes pathogènes spécifiés;
-viandes, viandes hachées et
-séparées mécaniquement de
-volailles, y compris viandes
-de ratites et de gibier à
-plumes sauvage, œufs et
+exempts de microorganismes pathogènes
+spécifiés; viandes, viandes
+hachées et séparées
+mécaniquement de volailles,
+y compris viandes de ratites
+et de gibier à plumes
+sauvage, œufs et
 ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
@@ -336,7 +339,7 @@ Communauté et transiter par celle-ci ainsi que les règles en
 matière de certification vétérinaire, JO L 226 du 23.8.2008,
 p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/796, JO L 127 du 22.5.2015, p. 9.
+2015/908, JO L 148 du 13.6.2015, p. 11.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -847,12 +850,13 @@ modifiée en dernier lieu par la décision d’exécution
 
 7. volailles; poussins d’un
 jour; œufs à couver; œufs
-exempts de micro-organismes pathogènes spécifiés;
-viandes, viandes hachées et
-séparées mécaniquement de
-volailles, y compris viandes
-de ratites et de gibier à
-plumes sauvage, œufs et
+exempts de microorganismes pathogènes
+spécifiés; viandes, viandes
+hachées et séparées
+mécaniquement de volailles,
+y compris viandes de ratites
+et de gibier à plumes
+sauvage, œufs et
 ovoproduits
 
 Règlement (CE) no 798/2008 de la Commission du 8 août 2008
@@ -863,7 +867,7 @@ Communauté et transiter par celle-ci ainsi que les règles en
 matière de certification vétérinaire, JO L 226 du 23.8.2008,
 p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/796, JO L 127 du 22.5.2015, p. 9.
+2015/908, JO L 148 du 13.6.2015, p. 11.
 
 8. embryons d’animaux de
 l’espèce bovine
@@ -1002,10 +1006,12 @@ Décision 2007/777/CE de la Commission du
 29 novembre 2007 établissant les conditions sanitaires et
 de police sanitaire ainsi que les modèles de certificats pour
 l’importation de certains produits à base de viande et
-d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
-décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
+d’estomacs, vessies et boyaux traités destinés à la
+consommation humaine en provenance de pays tiers et
+abrogeant la décision 2005/432/CE, JO L 312 du 30.11.2007,
+p. 49;
 modifiée en dernier lieu par la décision d’exécution (UE)
-2015/536, JO L 86 du 31.3.2015, p. 154.
+2015/911, JO L 148 du 13.6.2015, p. 25.
 
 17. préparations de viandes
 
