@@ -3,20 +3,20 @@ jurisdiction: "AI"
 number: "812.001"
 title: "Standeskommissionsbeschluss über den Verkehr mit Heilmitteln"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/5653/de"
+version: "2015-06-23"
+source: "https://www.lexfind.ch/tolv/5656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1493"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 1
 
 812.001
 
 Standeskommissionsbeschluss
 über den Verkehr mit Heilmitteln
-vom 16. Dezember 2008
+vom 16. Dezember 20081
 
 Die Standeskommission des Kantons Appenzell I.Rh., gestützt auf Art. 9 Abs. 2 der
 Verordnung zum Gesundheitsgesetz vom 27. März 2000,
@@ -48,38 +48,34 @@ Art. 4
 Für die Bewilligung zum Versandhandel gemäss Art. 10 Abs. 1 der Verordnung zum
 Gesundheitsgesetz gelten die Voraussetzungen der Bundesgesetzgebung.
 
+1 Mit Revision vom 23. Juni 2015.
+
 Versandhandel
 
-Art. 5
-Die Bewilligung zur Lagerung von Blut oder Blutprodukten wird Betrieben erteilt,
-welche nachweisen, dass
-
-Lagerung von
-Blutprodukten
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 
 812.001
 
-a)
-
-b)
-c)
-
 2
 
-die geeigneten qualitätssichernden Massnahmen gewährleistet sind, um den
+Art. 5
+Lagerung von
+Blutprodukten
+
+Die Bewilligung zur Lagerung von Blut oder Blutprodukten wird Betrieben erteilt,
+welche nachweisen, dass
+a) die geeigneten qualitätssichernden Massnahmen gewährleistet sind, um den
 sachgemässen Umgang mit Blut und Blutprodukten nach Art. 37 des Bundesgesetzes über Arzneimittel und Medizinprodukte vom 15. Dezember 2000
 (HMG) sicherzustellen;
-dem Betrieb eine verantwortliche Person vorsteht, welche die unmittelbare Aufsicht ausübt und über die notwendige Sachkenntnis und Erfahrung verfügt;
-geeignete Räumlichkeiten und Einrichtungen vorhanden sind.
-Art. 6
+b) dem Betrieb eine verantwortliche Person vorsteht, welche die unmittelbare Aufsicht ausübt und über die notwendige Sachkenntnis und Erfahrung verfügt;
+c) geeignete Räumlichkeiten und Einrichtungen vorhanden sind.
 
 Meldung von
 Arzneimitteln
 
 1
 
+Art. 6
 Nach eigener Formel in kleinen Mengen hergestellte Arzneimittel gemäss Art. 9
 Abs. 2 HMG sind unter Angabe der dafür verwendeten Anpreisungen (Packungstexten, Gebrauchsanweisungen usw.) vor Inverkehrbringung dem Departement zu
 melden. Eine Meldung berechtigt zum Inverkehrbringen während zehn Jahren.
@@ -111,18 +107,18 @@ Strafbehörden.
 
 Es erlässt die notwendigen Weisungen.
 
-III. Detailhandelsbetriebe
-A. Allgemeine Bestimmungen
-Art. 10
-Qualitätssicherung
-
-Jeder Detailhandelsbetrieb hat ein geeignetes Qualitätssicherungssystem zu unterhalten, das der Art, der Bedeutung und dem Umfang der durchzuführenden Arbeiten
-und Dienstleistungen angemessen ist.
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 3
 
 812.001
+
+III. Detailhandelsbetriebe
+A. Allgemeine Bestimmungen
+Art. 10
+Jeder Detailhandelsbetrieb hat ein geeignetes Qualitätssicherungssystem zu unterhalten, das der Art, der Bedeutung und dem Umfang der durchzuführenden Arbeiten
+und Dienstleistungen angemessen ist.
+
+Qualitätssicherung
 
 Art. 11
 Detailhandelsbetriebe müssen über die erforderlichen Räumlichkeiten und Einrichtungen verfügen. Sie müssen derart ausgestaltet sein, dass eine fachgerechte Beschaffung, Lagerung, Herstellung, Prüfung und Abgabe der Heilmittel und der übrigen Produkte stattfinden kann.
@@ -159,8 +155,6 @@ Die Führung einer öffentlichen Apotheke bedarf einer Detailhandelsbewilligung.
 
 Diese lautet auf den verantwortlichen Apotheker und ist nicht übertragbar.
 
-Öffentliche Apotheke
-
 Ist der verantwortliche Apotheker nicht Inhaber* der Apotheke, so weist er mit dem
 Bewilligungsgesuch nach, dass er die Apotheke fachlich unabhängig vom Inhaber
 führt.
@@ -170,7 +164,20 @@ führt.
 
 Im Weiteren gelten die Bestimmungen des Standeskommissionsbeschlusses über
 die medizinischen Berufe (Art. 25 ff.).
+
+* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
+
+Öffentliche Apotheke
+
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
+
+812.001
+
+4
+
 Art. 15
+Privatapotheke
+
 1
 
 Die Führung einer Privatapotheke durch einen Arzt, Zahnarzt oder Tierarzt bedarf
@@ -182,17 +189,6 @@ Die Abgabe von Arzneimitteln hat unter der unmittelbaren Aufsicht und Verantwort
 
 Die zur Abgabe berechtigten Personen dürfen Arzneimittel nur an Patienten und
 Tiere abgeben, die bei ihnen in Behandlung stehen. Die besonderen Vorschriften
-
-* Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
-
-Privatapotheke
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-
-812.001
-
-4
-
 der Verordnung über die Tierarzneimittel vom 18. August 2004 (TAMV) bleiben vorbehalten.
 Art. 16
 Spital- und
@@ -239,21 +235,21 @@ Dem Inhaber einer Bewilligung nach Art. 17 kann die Bewilligung erteilt werden, 
 nicht verschreibungspflichtigen Arzneimittel abzugeben, sofern sich in derselben
 Ortschaft keine Apotheke befindet und wenn die nächste Apotheke mit öffentlichen
 Verkehrsmitteln nicht innerhalb einer halben Stunde Fahrzeit erreichbar ist.
+
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
+5
+
+812.001
+
 D. Weitere Detailhandelsbetriebe
 Art. 19
-
-Nicht verschreibungspflichtige
-Arzneimittel
-
 Die Bewilligung zur Abgabe von nicht verschreibungspflichtigen Arzneimitteln wird
 den in Art. 25a VAM und Art. 9 TAMV genannten Personen erteilt, sofern sie die
 Anforderungen an einen sorgfältigen und sachgerechten Umgang mit Arzneimitteln
 gewährleisten.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-5
-
-812.001
+Nicht verschreibungspflichtige
+Arzneimittel
 
 IV. Klinische Versuche mit Heilmitteln
 Art. 20
@@ -263,12 +259,11 @@ dürfen nur mit Zustimmung der Kantonalen Ethikkommission durchgeführt werden.
 Zustimmung der
 Ethikkommission
 
-Art. 21
+Art. 211
 1
 
-Die Standeskommission wählt die aus sechs bis 15 Mitgliedern bestehende Kantonale Ethikkommission. Ihre Zusammensetzung richtet sich nach den Bestimmungen
-der Verordnung über klinische Versuche mit Heilmitteln vom 17. Oktober 2001
-(VKlin).
+Die Standeskommission wählt die Mitglieder der Kantonalen Ethikkommission. Die
+Zusammensetzung der Kommission richtet sich nach den Bestimmungen des Bundes.
 
 Wahl und Zusammensetzung
 
@@ -292,30 +287,30 @@ Art. 23
 Die Kantonale Ethikkommission kann darüber hinaus vom Departement mit der Beurteilung weiterer medizinischer und ethischer Fragen im Bereich des gesamten
 Gesundheitswesens beauftragt werden.
 
+1 Abgeändert (Abs. 1) durch StKB vom 23. Juni 2015.
+
 Weitere Aufgaben
 
-V. Schlussbestimmungen
-
-A. Vollzug
-Art. 24
-1
-
-Die Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher
-Art sowie mit Auflagen verbunden werden. Sie fallen dahin, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind und insbesondere, wenn der Bewilligungsinhaber über keine gültige Berufsausübungs- oder Betriebsbewilligung mehr verfügt
-oder die Tätigkeit aufgibt.
-2
-
-Veränderungen, die eine Anpassung der Bewilligung erforderlich machen, sind
-meldepflichtig.
-
-Bewilligungen
-
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 
 812.001
 
 6
 
+V. Schlussbestimmungen
+
+A. Vollzug
+Art. 24
+Bewilligungen
+
+1
+
+Die Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie mit Auflagen verbunden werden. Sie fallen dahin, wenn die Bewilligungsvoraussetzungen nicht mehr erfüllt sind und insbesondere, wenn der Bewilligungsinhaber über keine gültige Berufsausübungs- oder Betriebsbewilligung mehr
+verfügt oder die Tätigkeit aufgibt.
+2
+
+Veränderungen, die eine Anpassung der Bewilligung erforderlich machen, sind
+meldepflichtig.
 Art. 25
 Befugnisse der
 Kontrollorgane
@@ -327,8 +322,7 @@ menschlichen Lebewesen oder Teilen davon mitwirkt, hat den Kontrollorganen Ausku
 Betriebs-, Lager- und Praxisräumen zu gewähren.
 2
 
-Die Kontrollorgane sind befugt, jederzeit unangemeldet Kontrollen und Inspektionen
-durchzuführen, Beweismittel zu erheben und zu widerrechtlicher Tätigkeit verwendete Räumlichkeiten zu verschliessen.
+Die Kontrollorgane sind befugt, jederzeit unangemeldet Kontrollen und Inspektionen durchzuführen, Beweismittel zu erheben und zu widerrechtlicher Tätigkeit verwendete Räumlichkeiten zu verschliessen.
 Art. 26
 Gebühren
 
@@ -348,24 +342,24 @@ Bestehende Bewilligungen
 
 Vor Inkrafttreten dieses Standeskommissionsbeschlusses erteilte Bewilligungen zur
 Führung einer Drogerie, einer öffentlichen oder einer Privatapotheke sowie betreffend Abgabe und Anwendung von Heilmitteln bleiben noch fünf Jahre nach Inkrafttreten dieses Beschlusses gültig.
+
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
+7
+
+812.001
+
 Art. 29
+Im Kanton Appenzell A.Rh. registrierte Arzneimittel dürfen noch so lange abgegeben und angewandt werden, wie der Bundesgesetzgeber die entsprechende Übergangsfrist angesetzt hat. Dazu berechtigt sind jene Personen und Betriebe, die dies
+bereits vor dem Inkrafttreten dieses Beschlusses waren.
 
 Ausserkantonal
 registrierte Arzneimittel
 
-Im Kanton Appenzell A.Rh. registrierte Arzneimittel dürfen noch so lange abgegeben und angewandt werden, wie der Bundesgesetzgeber die entsprechende Übergangsfrist angesetzt hat. Dazu berechtigt sind jene Personen und Betriebe, die dies
-bereits vor dem Inkrafttreten dieses Beschlusses waren.
-
 C. Inkrafttreten sowie Aufhebung und Änderung bisherigen Rechts
 Art. 30
-Inkrafttreten
-
 Dieser Beschluss tritt auf den 1. Januar 2009 in Kraft.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2009
-7
-
-812.001
+Inkrafttreten
 
 Art. 31
 Mit Inkrafttreten dieses Beschlusses werden folgende Erlasse geändert:
