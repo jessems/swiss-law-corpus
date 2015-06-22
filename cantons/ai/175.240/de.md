@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "175.240"
 title: "Grossratsbeschluss über Grenzbeschriebe der Kirchgemeinden des Kantons Appenzell I. Rh."
 lang: "de"
-version: "2014-12-01"
-source: "https://www.lexfind.ch/tolv/2203/de"
+version: "2015-06-23"
+source: "https://www.lexfind.ch/tolv/2207/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/778"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 1
 
 175.240
@@ -38,11 +38,11 @@ dann der Sitter entlang bis zur Einmündung des Sägibaches und diesem entlang
 aufwärts zu den Grundstücken Untere und Obere Liten, Schau, Unter- und OberBuch, Fähnrichs, Bildstock, Wees, Steigerhaus, Korofel, Eugst, Obere Linde,
 1 Mit Revisionen vom 31. Mai 1937, 25. November 1940, 1.Juni 1970 (GrRB vom 31. Mai 1937 über
 die Einverleibung des Gebietes von Leimensteig zum Kirchkreis Schlatt ausser Kraft gesetzt),
-22. Oktober 2007 und 1. Dezember 2014.
+22. Oktober 2007, 6. Februar 2012 und 1. Dezember 2014.
 2 Ingress abgeändert durch GrRB vom 1. Dezember 2014.
 3 Abgeändert durch GrRB vom 1. Juni 1970. Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 
 175.240
 
@@ -72,7 +72,7 @@ Appenzell der Kantonsgrenze bis zum Markstein Nr. 3 auf der Nusshalde, zieht sic
 sodann dem Grat entlang über die zu Gonten gehörigen Weiden Klein-Betten und
 Dorwies auf den höchsten Punkt des Kronberges (1666), von wo der Grenzbeschrieb begonnen wurde.
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 3
 
 175.240
@@ -105,7 +105,7 @@ Kirch- und Schulgemeinde Brülisau einen einmaligen Abfindungsbetrag von je Fr.
 1 Abschnitt eingefügt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 2 Titel Ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 
 175.240
 
@@ -141,7 +141,7 @@ Buchbaches. Von hier ab bildet die Sitter die Grenze zwischen der Kirchgemeinde
 1 Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 2 Revidiert durch GrRB vom 31. Mai 1937. Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 5
 
 175.240
@@ -176,7 +176,7 @@ Landmark Nr. 93 beim hölzernen Kreuz und über die Landmark Nr. 94 auf Neu1 Tit
 4 Ergänzt durch GrRB vom 1. Juni 1970.
 5 Titel ergänzt durch GrRB vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
 
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
+Gesetzessammlung Appenzell I. Rh. – Juni 2015
 
 175.240
 
@@ -200,41 +200,9 @@ Bezirksgrenze entlang bis zur Landmark Nr. 45, bzw. zum Punkt 1095, und von da
 zur Landmark Nr. 46 bzw. Punkt 1178 auf Brandegg, von wo der Grenzbeschrieb
 begonnen wurde.
 Römisch-katholische Kirchgemeinde Oberegg1
-Die Kirchgemeinde Oberegg bildet mit Einbezug der appenzell-ausserrhodischen
-Weiler in der Gemeinde Reute ein zusammenhängendes Ganzes, mit Ausschluss
-aber der in den benannten Weilern von Katholiken bewohnten Gehöfte bildet die
-Kirchgemeinde Oberegg drei durch Gebietsteile der Gemeinde Reute voneinander
-getrennte Kreise: der südliche, der nördliche und der östliche.
-1. Der südliche Teil mit Anfang bei der Liegenschaft zum «Grünen Baum» in Steingacht. Die Grenze zieht sich in südlicher Richtung entlang der Kantonsgrenze nach
-Faulenschwendi, dann in westlicher bzw. nördlicher Richtung bis Fegg und dann in
-westlicher Richtung über Herren und Kuser bis nach Gonzern, wo die Kantonsgrenze südöstlich sich wendet, während die Grenze der Kirchgemeinde sich direkt südlich auf den Buschel oder Hoh-Altstätten zieht und den angrenzenden obereggerischen Weiler Boden der Kirchgemeinde Marbach zuscheidet. Vom Buschel zieht
-sich die Grenze in gerader Richtung westlich bis zur Landmark, der Kantonsgrenze
-folgend. Mit der Kantonsgrenze folgt die Grenze der Kirchgemeinde von der Landmark in nördlicher Richtung über Sägliweid, Hinterweid nach St. Anton, Punkt 1125
-und von da über Grauenstein, Hintereschen, Bänsoll nach Reutegg, dann östlich
-über Hinterladern nach der March, Riethof, Schitter, Rickenbach, Sägen, Schwellmühle bis zum Ausgangspunkte beim «Grünen Baum» in Steingacht.
+Die römisch-katholische Kirchgemeinde Oberegg umfasst das gesamte Gebiet des
+Bezirks Oberegg.2
+
 1 Abgeändert durch GrRB vom 9. Dezember 1968 und 22. Oktober 2007. Titel ergänzt durch GrRB
 vom 6. Februar 2012 (Inkrafttreten: 14. Februar 2012).
-
-Gesetzessammlung Appenzell I. Rh. – Dezember 2014
-7
-
-175.240
-
-2. Der nördliche Teil mit Anfang bei der grossen Strassenbrücke im Reutetobel
-zieht seine Grenze über die Landstrasse und folgt dem Plateaurande nach Wannen
-und Eschenmoos der Grenze der Kirchgemeinde Berneck entlang weiter folgend
-nach Sulzhalde, letztere zur Kirchgemeinde Oberegg gehörend. Von Sulzhalde
-wendet sich die Grenze aufwärts in westlicher Richtung gegen Bühl, dann nördlich
-oberhalb Loch und Spielberg nach Möser, wo die untere Liegenschaft zur Kirchgemeinde Berneck, die obere aber der Kirchgemeinde Oberegg zugehört. Von der
-Möser wendet sich die Grenze westlich bergaufwärts und erreicht oberhalb Hofstatt
-die Kantonsgrenze, folgt dieser über Eggen, Rank, Dorfnest, Najenberg, Najen,
-Rank, Blatten, Schwendehalden nach Geigershaus zum Ausgangspunkt bei der
-grossen Brücke, 684.
-3. Der östliche Teil umfasst die Weiler Mitlehn, Ausserfeld sowie Vogelegg und ist
-begrenzt östlich durch die Weiler Bechtenreute und Grund Oberegg, während die
-südliche und die westliche Grenze durch die Kantonsgrenze gebildet wird. Die nördliche Grenze geht den obereggerischen Weilern Mitlehn und Strick entlang und fällt
-mit den Liegenschaftsgrenzen zusammen.
-In die Kirchgemeinde Berneck fallen nachstehend verzeichnete Weiler und Ortschaften des Bezirkes Oberegg: Katzenmoos, Eisenbühl, Tobelmühle, Büriswilen
-mit Acker und Riesslen, Sonder, Ebni, untere Möser, Määss, Hüsli, Spielberg, Loch,
-Sulzbach, Sonderegg, Hof, Strick, Bechtenreute, Grund und Klee.
-In die Kirchgemeinde Marbach fallen: die Weiler Boden und Kapf.
+2 Neue Fassung durch GrRB vom 6. Februar 2012 (Inkrafttreten: 23. Juni 2015).
