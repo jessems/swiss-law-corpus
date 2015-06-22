@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut des Internationalen Gerichtshofs vom 26. Juni 1945"
 lang: "de"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20120125-de-pdf-a.pdf"
+version: "2015-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20150623/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20150623-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 12. März 19482
 Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 1948
 In Kraft getreten für die Schweiz am 28. Juli 1948
 
-(Stand am 25. Januar 2012)
+(Stand am 23. Juni 2015)
 
 Art. 1
 Der durch die Satzung der Vereinten Nationen3 als richterliches Hauptorgan der
@@ -44,7 +44,7 @@ den nationalen Gruppen des Ständigen Schiedshofs aufgestellten Liste gewählt.
 
 AS 1948 1048; BBl 1947 II 510
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 AS 1948 1045
 3
@@ -626,13 +626,13 @@ SR 0.120
 
 Statut des Internationalen Gerichtshofes
 
-Geltungsbereich am 25. Januar 20129
+Geltungsbereich am 23. Juni 20159
 Teilnehmerstaaten
 
 Teilnahme seit
 
 Afghanistan
-Ägypten*
+Ägypten
 Albanien
 Algerien
 Andorra
@@ -665,6 +665,8 @@ Chile
 China
 Hongkongb
 Macauc
+Costa Rica* **
+Côte d’Ivoire
 
 19. November 1946
 24. Oktober
@@ -713,14 +715,15 @@ Macauc
 1. Juli
 1997
 20. Dezember 1999
+2. November 1945
+20. September 1960
 
 9
 
 Datum der Hinterlegung der
 letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
+Anerkennung der obligatorischen Gerichtsbarkeit ge
+mäss Artikel 36 des Statuts
 
 22. Juli
 
@@ -746,9 +749,15 @@ des Statuts
 
 1992
 
+20. Februar
+29. August
+
+1973
+2001
+
 AS 1970 1336, 1971 1811, 1974 985, 1975 451, 1976 2859, 1978 452, 1982 439,
 1983 1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561,
-1991 900, 1994 1149, 2005 993, 2008 89, 2010 3453 und 2012 615.
+1991 900, 1994 1149, 2005 993, 2008 89, 2010 3453, 2012 615 und 2015 2433.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (www.eda.admin.ch/vertraege).
 
@@ -764,12 +773,9 @@ Teilnahme seit
 
 Datum der Hinterlegung der
 letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
+Anerkennung der obligatorischen Gerichtsbarkeit ge
+mäss Artikel 36 des Statuts
 
-Costa Rica* **
-Côte d’Ivoire
 Dänemark
 Deutschland*
 Dominica*
@@ -801,7 +807,7 @@ Iran
 Irland
 Island
 Israelh
-Italien
+Italien*
 Jamaika
 Japan*
 Jemend
@@ -810,9 +816,10 @@ Kambodscha*
 Kamerun*
 Kanada
 Kap Verde
+Kasachstan
+Katar
+Kenia*
 
-2. November 1945
-20. September 1960
 24. Oktober
 1945
 18. September 1973
@@ -866,11 +873,11 @@ Kap Verde
 20. September 1960
 9. November 1945
 16. September 1975
+2. März
+1992
+21. September 1971
+16. Dezember 1963
 
-20. Februar
-1973
-29. August
-2001
 10. Dezember 1956
 1. Mai
 2008
@@ -896,9 +903,9 @@ Kap Verde
 1966
 1995
 
-10. Januar
+14. Januar
 
-1994
+2015
 
 4. Dezember 1998
 7. August
@@ -910,7 +917,7 @@ Kap Verde
 15. September 1974
 
 15. Dezember 2011
-
+25. November 2014
 9. Juli
 
 2007
@@ -921,6 +928,10 @@ Kap Verde
 10. Mai
 1994
 
+19. April
+
+1965
+
 0.193.501
 
 Statut des Internationalen Gerichtshofes
@@ -929,9 +940,6 @@ Teilnehmerstaaten
 
 Teilnahme seit
 
-Kasachstan
-Katar
-Kenia*
 Kirgisistan
 Kolumbieni
 Komoren
@@ -949,7 +957,7 @@ Libanon
 Liberia*
 Libyen
 Liechtenstein*
-Litauen
+Litauen*
 Luxemburg*
 Madagaskar*
 Malawi*
@@ -958,7 +966,7 @@ Malediven
 Mali
 Malta*
 Marokko
-Marshallinseln
+Marshallinseln*
 Mauretanien
 Mauritius*
 Mazedoniena
@@ -970,11 +978,12 @@ Mongolei
 Montenegro*
 Mosambik
 Myanmar
+Namibia
+Nauru*
+Nepal
+Neuseeland*
+Nicaragua*
 
-2. März
-1992
-21. September 1971
-16. Dezember 1963
 2. März
 1992
 5. November 1945
@@ -1029,16 +1038,20 @@ Myanmar
 16. September 1975
 19. April
 1948
+23. April
+1990
+29. Januar
+1988
+14. Dezember 1955
+24. Oktober
+1945
+24. Oktober
+1945
 
 Datum der Hinterlegung der
 letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
-
-19. April
-
-1965
+Anerkennung der obligatorischen Gerichtsbarkeit ge
+mäss Artikel 36 des Statuts
 
 8. Februar
 
@@ -1050,15 +1063,17 @@ des Statuts
 1952
 
 29. März
-
 1950
-
+26. September 2012
 15. September 1930
 2. Juli
 1992
 12. Dezember 1966
 
 1. September 1983
+24. April
+
+2013
 
 23. September 1968
 28. Oktober
@@ -1069,6 +1084,13 @@ des Statuts
 
 1999
 
+29. Januar
+
+1993
+
+22. September 1977
+24. April
+1929
 19
 
 0.193.501
@@ -1079,11 +1101,11 @@ Teilnehmerstaaten
 
 Teilnahme seit
 
-Namibia
-Nauru*
-Nepal
-Neuseeland*
-Nicaragua*
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der obligatorischen Gerichtsbarkeit ge
+mäss Artikel 36 des Statuts
+
 Niederlande*
 Niger
 Nigeria*
@@ -1100,7 +1122,7 @@ Philippinen*
 Polen*
 Portugal*
 Ruanda
-Rumänien
+Rumänien*
 Russland
 Salomoninseln
 Sambia
@@ -1121,16 +1143,13 @@ Sloweniena
 Somalia*
 Spanien*
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrikaj
+Sudan*
+Suriname*
 
-23. April
-1990
-29. Januar
-1988
-14. Dezember 1955
-24. Oktober
-1945
-24. Oktober
-1945
 10. Dezember 1945
 20. September 1960
 7. Oktober
@@ -1182,29 +1201,24 @@ Sri Lanka
 20. September 1960
 14. Dezember 1955
 14. Dezember 1955
+23. September 1983
+18. September 1979
+16. September 1980
+7. November 1945
+12. November 1956
+4. Dezember 1975
 
-20
-
-Datum der Hinterlegung der
-letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
-
-29. Januar
-
-1993
-
-22. September 1977
-24. April
-1929
 1. August
+
 1956
+
 30. April
 24. Juni
 
 1998
 1996
+
+20
 
 19. Mai
 1971
@@ -1222,6 +1236,9 @@ des Statuts
 1996
 25. Februar
 2005
+23. Juni
+
+2015
 
 6. April
 28. Juli
@@ -1243,6 +1260,12 @@ des Statuts
 1963
 1990
 
+2. Januar
+31. August
+
+1958
+1987
+
 0.193.501
 
 Statut des Internationalen Gerichtshofes
@@ -1251,17 +1274,17 @@ Teilnehmerstaaten
 
 Teilnahme seit
 
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrikaj
-Sudan*
-Suriname*
+Datum der Hinterlegung der
+letzten Erklärung über die
+Anerkennung der obligatorischen Gerichtsbarkeit ge
+mäss Artikel 36 des Statuts
+
 Swasiland*
 Syrien
 Tadschikistan
 Tansania
 Thailandf
+Timor-Leste*
 Togo*
 Trinidad und Tobago
 Tschad
@@ -1278,17 +1301,11 @@ Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staatenl
-Vereinigtes Königreich* m
+Vereinigtes Königreich*
 Vietnam
 Zentralafrikanische Republik
 Zypern*
 
-23. September 1983
-18. September 1979
-16. September 1980
-7. November 1945
-12. November 1956
-4. Dezember 1975
 24. September 1968
 24. Oktober
 1945
@@ -1297,6 +1314,7 @@ Zypern*
 26. April
 1964
 16. Dezember 1946
+27. September 2002
 20. September 1960
 18. September 1962
 20. September 1960
@@ -1326,27 +1344,14 @@ Zypern*
 20. September 1960
 20. September 1960
 
-*
-**
-
-a
-
-Datum der Hinterlegung der
-letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
-
-2. Januar
-31. August
 26. Mai
 
-1958
-1987
 1969
 
+4. Oktober
 24. Oktober
 
+2012
 1979
 
 3. Oktober
@@ -1359,31 +1364,35 @@ des Statuts
 1992
 1921
 
-5. Juli
+*
 
-2004
+a
 
+b
+
+c
+
+31. Dezember 2014
 3. September 2002
 
-Vorbehalte und Erklärungen, sowie Erklärungen gemäss Art. 36.
-Einwendungen.
+Vorbehalte und Erklärungen sowie Erklärungen nach Art. 36 des Statuts.
 Die Vorbehalte, Erklärungen und Einwendungen sowie die Erklärungen nach Artikel 36
 des Statuts werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die
 französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Am 28. Mai 1999 haben die Regierungen von Bosnien und Herzegowina, Kroatien,
-Slowenien und Mazedonien eine Mitteilung betreffend die Erklärung der Bundesrepublik
-Jugoslawien (heute: Serbien) betreffend Art. 36 Abs. 2 vom 25. April 1999 gemacht.
+https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Am 28. Mai 1999 haben die Regierungen von Bosnien und Herzegowina, Kroatien, Slowenien und Mazedonien eine Mitteilung betreffend die Erklärung der Bundesrepublik Jugoslawien (heute: Serbien) betreffend Art. 36 Abs. 2 vom 25. April 1999 gemacht.
+Vom 20. Juni 1997 bis zum 30. Juni 1997 war das Statut auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet
+Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
+der chinesischen Erklärung vom 20. Juni 1997 ist das Statut seit dem 1. Juli 1997 auch in
+der SAR Hongkong anwendbar.
+Vom 13. Dez. 1999 bis zum 19. Dez. 1999 war das Statut auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 13. Dez. 1999 ist das Statut seit dem 20. Dez. 1999 auch in der SAR Macau
+anwendbar.
 
 21
 
 0.193.501
 
 Teilnehmerstaaten
-
-b
-
-c
 
 d
 e
@@ -1398,7 +1407,6 @@ i
 j
 k
 l
-m
 
 Regelung internationaler Streitigkeiten
 
@@ -1406,44 +1414,29 @@ Teilnahme seit
 
 Datum der Hinterlegung der
 letzten Erklärung über die
-Anerkennung der
-obligatorischen Gerichtsbarkeit gemäss Artikel 36
-des Statuts
+Anerkennung der obligatorischen Gerichtsbarkeit ge
+mäss Artikel 36 des Statuts
 
-Vom 20. Juni 1997 bis zum 30. Juni 1997 war das Statut auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Statut
-seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
-Vom 13. Dez. 1999 bis zum 19. Dez. 1999 war das Statut auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet
-Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund
-der chinesischen Erklärung vom 13. Dez. 1999 ist das Statut seit dem 20. Dez. 1999 auch
-in der SAR Macau anwendbar.
-22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der
-Demokratischen Volksrepublik Jemen zur Republik Jemen.
-Die Sozialistische Föderative Republik Jugoslawien war bis zu ihrer Aufteilung eines
-der ursprünglichen Mitglieder der Vereinten Nationen nach Artikel 3 der Charta
-(RS 0.120 Ratifikation: 19.10.1945/In-Kraft-Treten: 24.10.1945) und dieses Statuts
-(Teilnahme seit 24.10.1945). Am 04.02.2003 wird die Bundesrepublik Jugoslawien zu
-Serbien und Montenegro.
+22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen
+Volksrepublik Jemen zur Republik Jemen.
+Die Sozialistische Föderative Republik Jugoslawien war bis zu ihrer Aufteilung eines der
+ursprünglichen Mitglieder der Vereinten Nationen nach Artikel 3 der Charta (RS 0.120 Ratifikation: 19.10.1945/In-Kraft-Treten: 24.10.1945) und dieses Statuts (Teilnahme seit
+24.10.1945). Am 04.02.2003 wird die Bundesrepublik Jugoslawien zu Serbien und Montenegro.
 Die von Bolivien, Brasilien, Guatemala (in der AS nicht veröffentlicht) und Thailand
-(AS 1959 296) befristet abgegebenen Erklärungen sind infolge Zeitablaufs gegenstandslos geworden.
+(AS 1959 296) befristet abgegebenen Erklärungen sind infolge Zeitablaufs gegenstandslos
+geworden.
 Die französische Regierung hat am 10. Januar 1974 dem Generalsekretär der Vereinten
 Nationen die Aufhebung ihrer Erklärung vom 20. Mai 1966 (AS 1970 1340) notifiziert.
 Diese Aufhebung ist am 10. Januar 1974 in Kraft getreten.
 Die Erklärung von Israel vom 17. Okt. 1956 (AS 1959 281, 1984 977) wurde am
 19. Nov. 1985 mit Wirkung vom gleichen Tag zurückgezogen.
-Die kolumbianische Regierung hat am 5. Dezember 2001 dem Generalsekretär der
-Vereinten Nationen die Aufhebung ihrer Erklärung vom 30. Oktober 1937
-(AS 1970 1340) notifiziert. Diese Aufhebung ist am 5. Dezember 2001 in Kraft getreten.
-Die Erklärung der Südafrikanischen Union vom 12. September 1955 (AS 1959 295)
-wurde am 12. April 1967 mit Wirkung vom gleichen Tag zurückgezogen.
+Die kolumbianische Regierung hat am 5. Dezember 2001 dem Generalsekretär der Vereinten Nationen die Aufhebung ihrer Erklärung vom 30. Oktober 1937 (AS 1970 1340) notifiziert. Diese Aufhebung ist am 5. Dezember 2001 in Kraft getreten.
+Die Erklärung der Südafrikanischen Union vom 12. September 1955 (AS 1959 295) wurde
+am 12. April 1967 mit Wirkung vom gleichen Tag zurückgezogen.
 Die von der Türkei (AS 1959, 992, 1970 1339) befristet abgegebenen Erklärungen sind
 infolge Zeitablaufs gegenstandslos geworden.
 Die Erklärung der Vereinigten Staaten von Amerika vom 26. Aug. 1946 (AS 1959 298,
 1984 977) wurde am 7. Okt. 1985 mit Wirkung ab 7. April 1986 zurückgezogen.
-Das Vereinigte Königreich hat die Erklärung vom 1. Januar 1969 (AS 1970 1336) mit
-Wirkung ab 5. Juli 2004 geändert.
 
 Erklärungen gemäss Artikel 36 des Statuts
 Schweiz
@@ -1451,17 +1444,12 @@ Der Schweizerische Bundesrat, zu diesem Zwecke durch einen am 12. März 194810
 von der Bundesversammlung der Schweizerischen Eidgenossenschaft gefassten
 Bundesbeschluss, der am 17. Juni 1948 in Kraft getreten ist, gehörig ermächtigt,
 erklärt hiermit, dass die Schweizerische Eidgenossenschaft von Rechts wegen und
-ohne besonderes Abkommen gegenüber jedem in gleicher Weise sich verpflichten10
+ohne besonderes Abkommen gegenüber jedem in gleicher Weise sich verpflichtenden Staat die Gerichtsbarkeit des Internationalen Gerichtshofes in allen nachfolgenden Arten von Streitigkeiten rechtlicher Natur als obligatorisch anerkennt:
+
+10
 
 22
 
-AS 1948 1045
-
-Statut des Internationalen Gerichtshofes
-
-0.193.501
-
-den Staat die Gerichtsbarkeit des Internationalen Gerichtshofes in allen nachfolgenden Arten von Streitigkeiten rechtlicher Natur als obligatorisch anerkennt:
 a.
 
 die Auslegung eines Staatsvertrags;
@@ -1475,7 +1463,13 @@ c.
 die Existenz einer Tatsache, die, wenn sie bewiesen wäre, der Verletzung
 einer internationalen Verpflichtung gleichkommen würde;
 
+AS 1948 1045
+
+Statut des Internationalen Gerichtshofes
+
 d.
+
+0.193.501
 
 die Art oder der Umfang einer wegen Verletzung einer internationalen Verpflichtung geschuldeten Wiedergutmachung.
 
