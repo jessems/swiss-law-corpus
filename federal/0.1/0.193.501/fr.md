@@ -4,14 +4,14 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut de la Cour internationale de Justice, du 26 juin 1945"
 lang: "fr"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20120125-fr-pdf-a.pdf"
+version: "2015-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20150623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20150623-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.193.501
+
+Texte original
 
 Statut de la Cour internationale de Justice
 du 26 juin 1945
@@ -19,14 +19,16 @@ Approuvé par l'Assemblée fédérale le 12 mars 19481
 Instrument d’adhésion déposé par la Suisse le 28 juillet 1948
 Entré en vigueur pour la Suisse le 28 juillet 1948
 
-(Etat le 25 janvier 2012)
+(Etat le 23 juin 2015)
 
 Art. 1
 La Cour internationale de Justice instituée par la Charte des Nations Unies2 comme
 organe judiciaire principal de l’Organisation sera constituée et fonctionnera conformément aux dispositions du présent Statut.
 
 Chapitre I
+
 Organisation de la Cour
+
 Art. 2
 La Cour est un corps de magistrats indépendants, élus, sans égard à leur nationalité,
 parmi les personnes jouissant de la plus haute considération morale, et qui réunissent
@@ -83,8 +85,7 @@ l’étude du droit.
 Art. 7
 1. Le Secrétaire général dresse, par ordre alphabétique, une liste de toutes les personnes ainsi désignées; seules ces personnes sont éligibles, sauf le cas prévu à
 l’art. 12, par. 2.
-2. Le Secrétaire général communique cette liste à l’Assemblée générale et au
-Conseil de Sécurité.
+2. Le Secrétaire général communique cette liste à l’Assemblée générale et au Conseil de Sécurité.
 Art. 8
 L’Assemblée générale et le Conseil de Sécurité procèdent indépendamment l’un de
 l’autre à l’élection des membres de la Cour.
@@ -95,7 +96,7 @@ l’autre à l’élection des membres de la Cour.
 
 RS 0.193.212
 
-Statut de la Cour internationale de Justice
+Cour internationale de Justice. Statut
 
 0.193.501
 
@@ -107,8 +108,7 @@ des principaux systèmes juridiques du monde.
 Art. 10
 1. Sont élus ceux qui ont réuni la majorité absolue des voix dans l’Assemblée générale et dans le Conseil de Sécurité.
 2. Le vote au Conseil de Sécurité, soit pour l’élection des juges, soit pour la nomination des membres de la commission visée à l’art. 12 ci-après, ne comportera
-aucune distinction entre membres permanents et membres non permanents du
-Conseil de Sécurité.
+aucune distinction entre membres permanents et membres non permanents du Conseil de Sécurité.
 3. Au cas où le double scrutin de l’Assemblée générale et du Conseil de Sécurité se
 porterait sur plus d’un ressortissant du même Etat, le plus âgé est seul élu.
 Art. 11
@@ -170,7 +170,7 @@ requises.
 
 4
 
-Statut de la Cour internationale de Justice
+Cour internationale de Justice. Statut
 
 0.193.501
 
@@ -245,7 +245,7 @@ ses chambres, sans droit de vote.
 
 6
 
-Statut de la Cour internationale de Justice
+Cour internationale de Justice. Statut
 
 0.193.501
 
@@ -290,8 +290,7 @@ Les frais de la Cour sont supportés par les Nations Unies de la manière que l�
 
 Règlements des conflits internationaux
 
-Chapitre II
-Compétence de la Cour
+Chapitre II Compétence de la Cour
 Art. 34
 1. Seuls les Etats ont qualité pour se présenter devant la Cour.
 2. La Cour, dans les conditions prescrites par son Règlement, pourra demander aux
@@ -340,7 +339,7 @@ international.
 
 RS 0.120
 
-Statut de la Cour internationale de Justice
+Cour internationale de Justice. Statut
 
 0.193.501
 
@@ -393,8 +392,7 @@ auxiliaire de détermination des règles de droit.
 
 Règlements des conflits internationaux
 
-Chapitre III
-Procédure
+Chapitre III Procédure
 Art. 39
 1. Les langues officielles de la Cour sont le français et l’anglais. Si les parties sont
 d’accord pour que toute la procédure ait lieu en français, le jugement sera prononcé
@@ -422,18 +420,17 @@ Art. 42
 2. Elles peuvent se faire assister devant la Cour par des conseils ou des avocats.
 3. Les agents, conseils et avocats des parties devant la Cour jouiront des privilèges
 et immunités nécessaires à l’exercice indépendant de leurs fonctions.
-
-10
-
-Statut de la Cour internationale de Justice
-
-0.193.501
-
 Art. 43
 1. La procédure a deux phases: l’une écrite, l’autre orale.
 2. La procédure écrite comprend la communication à juge et à partie des mémoires,
 des contre-mémoires, et, éventuellement, des répliques, ainsi que de toute pièce et
 document à l’appui.
+10
+
+Cour internationale de Justice. Statut
+
+0.193.501
+
 3. La communication se fait par l’entremise du Greffier dans l’ordre et les délais
 déterminés par la Cour.
 4. Toute pièce produite par l’une des parties doit être communiquée à l’autre en
@@ -460,15 +457,16 @@ La Cour rend des ordonnances pour la direction du procès, la détermination des
 les mesures que comporte l’administration des preuves.
 Art. 49
 La Cour peut, même avant tout débat, demander aux agents de produire tout document et de fournir toutes explications. En cas de refus, elle en prend acte.
+Art. 50
+A tout moment, la Cour peut confier une enquête ou une expertise à toute personne,
+corps, bureau, commission ou organe de son choix.
+
 11
 
 0.193.501
 
 Règlements des conflits internationaux
 
-Art. 50
-A tout moment, la Cour peut confier une enquête ou une expertise à toute personne,
-corps, bureau, commission ou organe de son choix.
 Art. 51
 Au cours des débats, toutes questions utiles sont posées aux témoins et experts dans
 les conditions que fixera la Cour dans le règlement visé à l’art. 30.
@@ -496,16 +494,16 @@ Art. 56
 Art. 57
 Si l’arrêt n’exprime pas en tout ou en partie l’opinion unanime des juges, tout juge
 aura le droit d’y joindre l’exposé de son opinion individuelle.
-
-12
-
-Statut de la Cour internationale de Justice
-
-0.193.501
-
 Art. 58
 L’arrêt est signé par le Président et par le Greffier. Il est lu en séance publique, les
 agents dûment prévenus.
+
+12
+
+Cour internationale de Justice. Statut
+
+0.193.501
+
 Art. 59
 La décision de la Cour n’est obligatoire que pour les parties en litige et dans le cas
 qui a été- décidé.
@@ -533,6 +531,8 @@ Art. 63
 d’autres Etats que les parties en litige, le Greffier les avertit sans délai.
 2. Chacun d’eux a le droit d’intervenir au procès, et s’il exerce cette faculté,
 l’interprétation contenue dans la sentence est également obligatoire à son égard.
+Art. 64
+S’il n’en est autrement décidé par la Cour, chaque partie supporte ses frais de procédure.
 
 13
 
@@ -540,11 +540,7 @@ l’interprétation contenue dans la sentence est également obligatoire à son 
 
 Règlements des conflits internationaux
 
-Art. 64
-S’il n’en est autrement décidé par la Cour, chaque partie supporte ses frais de procédure.
-
-Chapitre IV
-Avis consultatifs
+Chapitre IV Avis consultatifs
 Art. 65
 1. La Cour peut donner un avis consultatif sur toute question juridique, à la demande de tout organe ou institution qui aura été autorisé par la Charte des Nations
 Unies6 ou conformément à ses dispositions, à demander cet avis.
@@ -568,6 +564,10 @@ pas, par le Président. A cet effet, le Greffier communique, en temps voulu, les
 Art. 67
 La Cour prononcera ses avis consultatifs en audience publique, le Secrétaire général
 et les représentants des Membres des Nations Unies, des autres Etats et des organisations internationales directement intéressés étant prévenus.
+Art. 68
+Dans l’exercice de ses attributions consultatives, la Cour s’inspirera en outre des
+dispositions du présent Statut qui s’appliquent en matière contentieuse, dans la
+mesure où elle les reconnaîtra applicables.
 
 6
 
@@ -575,17 +575,11 @@ et les représentants des Membres des Nations Unies, des autres Etats et des org
 
 RS 0.120
 
-Statut de la Cour internationale de Justice
+Cour internationale de Justice. Statut
 
 0.193.501
 
-Art. 68
-Dans l’exercice de ses attributions consultatives, la Cour s’inspirera en outre des
-dispositions du présent Statut qui s’appliquent en matière contentieuse, dans la
-mesure où elle les reconnaîtra applicables.
-
-Chapitre V
-Amendements
+Chapitre V Amendements
 Art. 69
 Les amendements au présent Statut seront effectués par la même procédure que celle
 prévue pour les amendements à la Charte des Nations Unies7, sous réserve des
@@ -607,7 +601,8 @@ RS 0.120
 
 Règlements des conflits internationaux
 
-Champ d’application 25 janvier 20128
+Champ d’application 23 juin 20158
+
 Etats parties
 
 Participation dès le
@@ -767,13 +762,13 @@ l’art. 36 du Statut
 
 RO 1970 1332, 1971 1816, 1974 985, 1975 449, 1976 2859, 1978 452, 1982 439, 1983
 1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561, 1991 900,
-1994 1149, 2005 993, 2008 89, 2010 3453, 2012 615.
+1994 1149, 2005 993, 2008 89, 2010 3453, 2012 615, 2015 2433.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 0.193.501
 
-Statut de la Cour internationale de Justice
+Cour internationale de Justice. Statut
 
 Etats parties
 
@@ -917,7 +912,9 @@ l’art. 36 du Statut
 1945
 1955
 
-3 septembre 2002
+3 septembre
+
+2002
 
 8 février
 
@@ -957,9 +954,9 @@ l’art. 36 du Statut
 1966
 1995
 
-10 janvier
+14 janvier
 
-1994
+2015
 
 4 décembre
 
@@ -986,6 +983,7 @@ Etats parties
 
 Participation dès le
 
+Iles Marshall*
 Inde*
 Indonésie
 Iran
@@ -993,7 +991,7 @@ Iraq
 Irlande
 Islande
 Israël i
-Italie
+Italie*
 Jamaïque
 Japon*
 Jordanie
@@ -1008,7 +1006,7 @@ Liban
 Libéria*
 Libye
 Liechtenstein*
-Lituanie
+Lituanie*
 Luxembourg*
 Macédoine c
 Madagascar*
@@ -1018,7 +1016,6 @@ Maldives
 Mali
 Malte*
 Maroc
-Marshall, Iles
 Maurice*
 Mauritanie
 Mexique*
@@ -1030,6 +1027,7 @@ Monténégro*
 Mozambique
 Myanmar
 
+13 septembre
 30 octobre
 28 septembre
 24 octobre
@@ -1062,7 +1060,6 @@ Myanmar
 28 septembre
 1er décembre
 12 novembre
-13 septembre
 24 avril
 27 octobre
 7 novembre
@@ -1082,6 +1079,7 @@ de reconnaissance
 obligatoire selon
 l’art. 36 du Statut
 
+1991
 1945
 1950
 1945
@@ -1114,7 +1112,6 @@ l’art. 36 du Statut
 1960
 1964
 1956
-1991
 1968
 1961
 1945
@@ -1126,11 +1123,17 @@ l’art. 36 du Statut
 1975
 1948
 
+24 avril
+2013
 15 septembre 1974
 
 15 décembre
 
 2011
+
+25 novembre
+
+2014
 
 9 juillet
 
@@ -1146,9 +1149,8 @@ l’art. 36 du Statut
 1952
 
 29 mars
-
 1950
-
+26 septembre 2012
 15 septembre 1930
 2 juillet
 
@@ -1170,7 +1172,7 @@ l’art. 36 du Statut
 
 0.193.501
 
-Statut de la Cour internationale de Justice
+Cour internationale de Justice. Statut
 
 Etats parties
 
@@ -1201,8 +1203,8 @@ Qatar
 République centrafricaine
 République dominicaine*
 République tchèque
-Roumanie
-Royaume-Uni* j
+Roumanie*
+Royaume-Uni*
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
@@ -1213,7 +1215,7 @@ Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal*
-Serbie* k
+Serbie* j
 Seychelles
 Sierra Leone
 Singapour
@@ -1351,9 +1353,11 @@ l’art. 36 du Statut
 2005
 
 30 septembre 1924
-5 juillet
+23 juin
+31 décembre
 
-2004
+2015
+2014
 
 22 octobre
 25 avril
@@ -1387,17 +1391,18 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande b
+Timor-Leste*
 Togo*
 Trinité-et-Tobago
 Tunisie
 Turkménistan
-Turquie l
+Turquie k
 Ukraine
 Uruguay*
 Vanuatu
 Venezuela
 Vietnam
-Yémen m
+Yémen l
 Zambie
 Zimbabwe
 
@@ -1413,6 +1418,7 @@ Zimbabwe
 26 avril
 20 septembre
 16 décembre
+27 septembre
 20 septembre
 18 septembre
 12 novembre
@@ -1426,17 +1432,6 @@ Zimbabwe
 30 septembre
 1er décembre
 25 août
-
-*
-**
-
-a
-b
-c
-
-d
-
-20
 
 Date du dépôt de la
 dernière déclaration
@@ -1456,6 +1451,7 @@ l’art. 36 du Statut
 1964
 1960
 1946
+2002
 1960
 1962
 1956
@@ -1486,35 +1482,41 @@ l’art. 36 du Statut
 1987
 1969
 
+4 octobre
 24 octobre
 
+2012
 1979
 
 19 janvier
 
 1921
 
-Réserves et déclarations ainsi que déclarations concernant l’art. 36 du Statut.
-Objections.
-Les réserves, déclarations et les objections ainsi que les déclarations concernant l’art. 36
-du Statut, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en
-français et en anglais pourront être consultés à l’adresse du site Internet des Nations
-Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
-La déclaration de l’Union sud-africaine du 12 sept. 1955 (RO 1959 310) a été retirée le
+* Réserves et déclarations ainsi que déclarations concernant l’art. 36 du Statut.
+** Objections.
+Les réserves, déclarations et les objections ainsi que les déclarations concernant l’art. 36 du
+Statut, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en
+français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+https://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
+a La déclaration de l’Union sud-africaine du 12 sept. 1955 (RO 1959 310) a été retirée le
 12 avril 1967; ce retrait prend effet à compter de la même date.
-Les déclarations de la Bolivie, du Brésil, du Guatemala (non publiées au RO) et de la
+b Les déclarations de la Bolivie, du Brésil, du Guatemala (non publiées au RO) et de la
 Thaïlande (RO 1959 310), faites pour des durées limitées, sont venues à expiration.
-Le 28 mai 1999 les Gouvernements de Bosnie-Herzégovine, de Croatie, de Slovénie et
-de Macédoine ont déposé une communication concernant la déclaration selon l’art. 36
-de la République fédéral de Yougoslavie (aujourd’hui Serbie) daté du 25 avril 1999.
-Du 20 juin 1997 au 30 juin 1997, le Statut était applicable à Hong Kong sur la base d’une
+c Le 28 mai 1999 les Gouvernements de Bosnie-Herzégovine, de Croatie, de Slovénie et de
+Macédoine ont déposé une communication concernant la déclaration selon l’art. 36 de la
+République fédéral de Yougoslavie (aujourd’hui Serbie) daté du 25 avril 1999.
+d Du 20 juin 1997 au 30 juin 1997, le Statut était applicable à Hong Kong sur la base d’une
 déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
-Kong est devenue une Région administrative spéciale (RAS) de la République populaire
-de Chine. En vertu de la déclaration chinoise du 20 juin 1997, le Statut est également
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire de
+Chine. En vertu de la déclaration chinoise du 20 juin 1997, le Statut est également
 applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 
-Statut de la Cour internationale de Justice
+20
+
+0.193.501
+
+Cour internationale de Justice. Statut
 
 Etats parties
 
@@ -1527,14 +1529,11 @@ h
 
 i
 j
-k
 
+k
 l
-m
 
 Participation dès le
-
-0.193.501
 
 Date du dépôt de la
 dernière déclaration
@@ -1557,11 +1556,9 @@ Unies l’abrogation de sa déclaration du 20 mai 1966 (RO 1970 1337). Cette abr
 pris effet le 10 janv. 1974.
 La déclaration d’Israël du 17 oct. 1956 (RO 1959 298, 1984 977) a été retirée le
 19 nov. 1985; ce retrait prend effet à compter de la même date.
-Le Royaume-Uni a amendé sa déclaration du 1er janvier 1969 (RO 1970 1332) avec effet
-au 5 juillet 2004.
 Jusqu’à son démembrement, la République fédérale de Yougoslavie fut l’un des membres
 originaires des Nations Unies selon l’art. 3 de la Charte (RS 0.120, ratification:
-19.10.1945 / entrée en vigueur: 24.10.1945) et du présent Statut (participation dès le
+19.10.1945/entrée en vigueur: 24.10.1945) et du présent Statut (participation dès le
 24.10.1945). Le 4 fév. 2003, la République fédérale socialiste de Yougoslavie devient la
 Serbie-et-Monténégro.
 La déclaration de la Turquie (RO 1959 1031, 1970 1335), faite pour une durée limitée, est

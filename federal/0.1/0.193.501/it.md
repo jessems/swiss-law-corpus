@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statuto della Corte internazionale di Giustizia, del 26 giugno 1945"
 lang: "it"
-version: "2012-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20120125-it-pdf-a.pdf"
+version: "2015-06-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20150623/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20150623-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,17 +16,17 @@ Traduzione1
 Statuto
 della Corte internazionale di Giustizia del 26 giugno 1945
 Atto d’adesione depositato dalla Svizzera il 28 luglio 1948
-Approvato dall'AF il 12 marzo 19482
+Approvato dall’AF il 12 marzo 19482
 Entrato in vigore per la Svizzera il 28 luglio 1948
 
-(Stato 25 gennaio 2012)
+(Stato 23 giugno 2015)
 
 Art. 1
 La Corte internazionale di Giustizia istituita dalla Carta delle Nazioni Unite3 come
 organo giudiziario principale dell’Organizzazione è costituita e svolge la sua attività
 conformemente alle disposizioni del presente Statuto.
 
-Capo I
+Capo I:
 Organizzazione della Corte
 Art. 2
 La Corte è un consesso di magistrati indipendenti, eletti, senza riguardo alla loro
@@ -46,8 +46,7 @@ permanente d’Arbitrato, in conformità delle seguenti disposizioni.
 
 RU 1948 1010; FF 1947 II 510 ediz. ted. 525 ediz. franc.
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
-Raccolta
+Dal testo originale francese.
 2
 RU 1948 1007
 3
@@ -298,7 +297,7 @@ Art. 33
 Le spese della Corte vengono sostenute dalle Nazioni Unite nel modo che sarà
 stabilito dall’Assemblea generale.
 
-Capo II
+Capo II:
 Competenza della Corte
 Art. 34
 1. Solo gli Stati hanno il diritto di adire la Corte.
@@ -400,7 +399,7 @@ et bono se le parti vi consentono.
 
 Componimento di conflitti internazionali
 
-Capo III
+Capo III:
 Procedura
 Art. 39
 1. Le lingue ufficiali della Corte sono la francese e l’inglese. Se le parti sono
@@ -557,7 +556,7 @@ l’interpretazione contenuta nella sentenza è obbligatoria anche in suo confro
 Art. 64
 Salvo contraria decisione della Corte, ogni parte sostiene le proprie spese di procedura.
 
-Capo IV
+Capo IV:
 Parere consultivo
 Art. 65
 1. La Corte può dare un parere consultivo su ogni questione giuridica, a richiesta di
@@ -601,7 +600,7 @@ Art. 68
 Nell’esercizio delle sue attribuzioni consultive, la Corte si ispirerà inoltre alle disposizioni dello Statuto che si applicano in materia contenziosa, nei limiti in cui essa le
 reputerà applicabili.
 
-Capo V
+Capo V:
 Emendamenti
 Art. 69
 Gli emendamenti al presente Statuto saranno eseguiti seguendo una procedura analoga a quella prevista per gli emendamenti alla Carta delle Nazioni Unite8, con
@@ -623,7 +622,7 @@ RS 0.120
 
 Componimento di conflitti internazionali
 
-Campo d’applicazione il 25 gennaio 20129
+Campo d’applicazione il 23 giugno 20159
 Stati partecipanti
 
 Dal
@@ -660,9 +659,6 @@ Burundi
 Cambogia*
 Camerun*
 Canada
-Capo Verde
-Ciad
-Cile
 
 19 novembre 1946
 14 dicembre 1955
@@ -706,10 +702,6 @@ Cile
 14 dicembre 1955
 20 settembre 1960
 9 novembre 1945
-16 settembre 1975
-20 settembre 1960
-24 ottobre
-1945
 
 9
 
@@ -752,7 +744,7 @@ dello Statuto
 
 RU 1970 1333, 1971 1816, 1974 985, 1975 449, 1976 2859, 1978 452, 1982 439, 1983
 1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561, 1991 900,
-1994 1149, 2005 993, 2008 89, 2010 3453 e 2012 615.
+1994 1149, 2005 993, 2008 89, 2010 3453, 2012 615 e 2015 2433.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -764,6 +756,9 @@ Stati partecipanti
 
 Dal
 
+Capo Verde
+Ciad
+Cile
 Cina
 Hong Kongb
 Macaoc
@@ -775,9 +770,9 @@ Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica* **
+Côte d’Ivoire
 Croaziaa
 Cuba
-Côte d’Ivoire
 Danimarca
 Dominica*
 Ecuador
@@ -800,13 +795,10 @@ Giamaica
 Giappone*
 Gibuti*
 Giordania
-Grecia*
-Grenada
-Guatemalaf
-Guinea
-Guinea equatoriale
-Guinea-Bissau
 
+16 settembre
+20 settembre
+24 ottobre
 25 ottobre
 1° luglio
 20 dicembre
@@ -818,9 +810,9 @@ Guinea-Bissau
 13 settembre
 13 settembre
 2 novembre
+20 settembre
 22 maggio
 24 ottobre
-20 settembre
 24 ottobre
 18 dicembre
 21 dicembre
@@ -843,18 +835,15 @@ Guinea-Bissau
 18 dicembre
 20 settembre
 14 dicembre
-25 ottobre
-17 settembre
-21 novembre
-12 dicembre
-12 novembre
-17 settembre
 
 Data del deposito dell’ultima
 dichiarazione di riconoscimento della giurisdizione
 obbligatoria giusta l’art. 36
 dello Statuto
 
+1975
+1960
+1945
 1971
 1997
 1999
@@ -866,9 +855,9 @@ dello Statuto
 1991
 1991
 1945
+1960
 1992
 1945
-1960
 1945
 1978
 1945
@@ -891,12 +880,6 @@ dello Statuto
 1956
 1977
 1955
-1945
-1974
-1945
-1958
-1968
-1974
 
 3 settembre
 
@@ -907,14 +890,14 @@ dello Statuto
 1889
 
 20 febbraio
+29 agosto
 
 1973
+2001
 
-29 agosto
 10 dicembre
 24 marzo
 
-2001
 1956
 2006
 
@@ -948,17 +931,6 @@ dello Statuto
 2007
 2005
 
-10 gennaio
-
-1994
-
-4 dicembre
-
-1998
-
-7 agosto
-
-1989
 17
 
 0.193.501
@@ -969,6 +941,12 @@ Stati partecipanti
 
 Dal
 
+Grecia*
+Grenada
+Guatemalaf
+Guinea
+Guinea equatoriale
+Guinea-Bissau
 Guyana
 Haiti*
 Honduras*
@@ -978,9 +956,8 @@ Iran
 Iraq
 Irlanda
 Islanda
-Isole Marshall
 Israelei
-Italia
+Italia*
 Kazakstan
 Kenya*
 Kirghizistan
@@ -992,7 +969,7 @@ Libano
 Liberia*
 Libia
 Liechtenstein*
-Lituania
+Lituania*
 Lussemburgo*
 Macedoniaa
 Madagascar*
@@ -1002,16 +979,13 @@ Maldive
 Mali
 Malta*
 Marocco
-Mauritania
-Maurizio*
-Messico*
-Micronesia
-Moldova
-Monaco
-Mongolia
-Montenegro*
-Mozambico
 
+25 ottobre
+17 settembre
+21 novembre
+12 dicembre
+12 novembre
+17 settembre
 20 settembre
 24 ottobre
 17 dicembre
@@ -1021,7 +995,6 @@ Mozambico
 21 dicembre
 14 dicembre
 19 novembre
-13 settembre
 11 maggio
 14 dicembre
 2 marzo
@@ -1045,15 +1018,6 @@ Mozambico
 28 settembre
 1° dicembre
 12 novembre
-27 ottobre
-24 aprile
-7 novembre
-13 settembre
-2 marzo
-28 maggio
-27 ottobre
-28 giugno
-16 settembre
 
 18
 
@@ -1062,6 +1026,12 @@ dichiarazione di riconoscimento della giurisdizione
 obbligatoria giusta l’art. 36
 dello Statuto
 
+1945
+1974
+1945
+1958
+1968
+1974
 1966
 1945
 1945
@@ -1071,7 +1041,6 @@ dello Statuto
 1945
 1955
 1946
-1991
 1949
 1955
 1992
@@ -1095,15 +1064,18 @@ dello Statuto
 1960
 1964
 1956
-1961
-1968
-1945
-1991
-1992
-1993
-1961
-2006
-1975
+
+14 gennaio
+
+2015
+
+4 dicembre
+
+1998
+
+7 agosto
+
+1989
 
 4 ottobre
 6 giugno
@@ -1116,6 +1088,10 @@ dello Statuto
 15 dicembre
 
 2011
+
+25 novembre
+
+2014
 
 19 aprile
 
@@ -1130,11 +1106,11 @@ dello Statuto
 1952
 
 29 marzo
-
-1950
-
+26 settembre
 15 settembre
 
+1950
+2012
 1930
 
 2 luglio
@@ -1144,15 +1120,6 @@ dello Statuto
 1966
 
 1° settembre 1983
-23 settembre
-28 ottobre
-
-1968
-1947
-
-25 aprile
-
-1999
 
 0.193.501
 
@@ -1162,6 +1129,16 @@ Stati partecipanti
 
 Dal
 
+Marshall, Isole*
+Mauritania
+Maurizio*
+Messico*
+Micronesia
+Moldova
+Monaco
+Mongolia
+Montenegro*
+Mozambico
 Myanmar
 Namibia
 Nauru*
@@ -1182,95 +1159,111 @@ Perù*
 Polonia*
 Portogallo*
 Qatar
-Regno Unito* j
+Regno Unito*
 Rep. Centrafricana
 Repubblica Ceca
 Repubblica Dominicana*
-Romania
+Romania*
 Ruanda
 Russia
 Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-San Marino
-Seicelle
-Senegal*
-Serbia* d
-Sierra Leone
-Singapore
-Siria
-Slovacchia*
-Sloveniaa
-Somalia*
 
-19 aprile
-1948
-23 aprile
-1990
-29 gennaio
-1988
-14 dicembre 1955
-24 ottobre
-1945
-20 settembre 1960
-7 ottobre
-1960
-27 novembre 1945
-24 ottobre
-1945
-7 ottobre
-1971
-10 dicembre 1945
-30 settembre 1947
-15 dicembre 1994
-13 novembre 1945
-10 ottobre
-1975
-24 ottobre
-1945
-31 ottobre
-1945
-24 ottobre
-1945
-14 dicembre 1955
-21 settembre 1971
-24 ottobre
-1945
-20 settembre 1960
-19 gennaio
-1993
-24 ottobre
-1945
-14 dicembre 1955
-18 settembre 1962
-24 ottobre
-1945
-23 settembre 1983
-18 settembre 1979
-16 settembre 1980
-19 settembre 1978
-15 dicembre 1976
+13 settembre
+27 ottobre
+24 aprile
+7 novembre
+13 settembre
 2 marzo
-1992
-21 settembre 1976
-28 settembre 1960
-1° novembre 2000
-27 settembre 1961
-21 settembre 1965
+28 maggio
+27 ottobre
+28 giugno
+16 settembre
+19 aprile
+23 aprile
+29 gennaio
+14 dicembre
 24 ottobre
-1945
+20 settembre
+7 ottobre
+27 novembre
+24 ottobre
+7 ottobre
+10 dicembre
+30 settembre
+15 dicembre
+13 novembre
+10 ottobre
+24 ottobre
+31 ottobre
+24 ottobre
+14 dicembre
+21 settembre
+24 ottobre
+20 settembre
 19 gennaio
-1993
-22 maggio
-1992
-20 settembre 1960
+24 ottobre
+14 dicembre
+18 settembre
+24 ottobre
+23 settembre
 
 Data del deposito dell’ultima
 dichiarazione di riconoscimento della giurisdizione
 obbligatoria giusta l’art. 36
 dello Statuto
+
+1991
+1961
+1968
+1945
+1991
+1992
+1993
+1961
+2006
+1975
+1948
+1990
+1988
+1955
+1945
+1960
+1960
+1945
+1945
+1971
+1945
+1947
+1994
+1945
+1975
+1945
+1945
+1945
+1955
+1971
+1945
+1960
+1993
+1945
+1955
+1962
+1945
+1983
+
+24 aprile
+
+2013
+
+23 settembre
+28 ottobre
+
+1968
+1947
+
+25 aprile
+
+1999
 
 29 gennaio
 
@@ -1308,13 +1301,131 @@ dello Statuto
 1996
 2005
 
-5 luglio
+31 dicembre
 
-2004
+2014
 
 30 settembre
+23 giugno
 
 1924
+2015
+
+19
+
+0.193.501
+
+Componimento di conflitti internazionali
+
+Stati partecipanti
+
+Dal
+
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+San Marino
+São Tomé e Príncipe
+Seicelle
+Senegal*
+Serbia* d
+Sierra Leone
+Singapore
+Siria
+Slovacchia*
+Sloveniaa
+Somalia*
+Spagna*
+Sri Lanka
+Stati Unitij
+Sudafricak
+Sudan*
+Suriname*
+Svezia*
+Svizzera*
+Swaziland*
+Tagikistan
+Tanzania
+Thailandiaf
+Timor Est*
+Togo*
+Trinidad e Tobago
+Tunisia
+Turchial
+Turkmenistan
+Ucraina
+Uganda*
+Ungheria*
+Uruguay*
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemene
+
+18 settembre 1979
+16 settembre 1980
+19 settembre 1978
+15 dicembre 1976
+2 marzo
+1992
+16 settembre 1975
+21 settembre 1976
+28 settembre 1960
+1° novembre 2000
+27 settembre 1961
+21 settembre 1965
+24 ottobre
+1945
+19 gennaio
+1993
+22 maggio
+1992
+20 settembre 1960
+14 dicembre 1955
+14 dicembre 1955
+24 ottobre
+1945
+7 novembre 1945
+12 novembre 1956
+4 dicembre 1975
+19 novembre 1946
+28 luglio
+1948
+24 settembre 1968
+2 marzo
+1992
+26 aprile
+1964
+16 dicembre 1946
+27 settembre 2002
+20 settembre 1960
+18 settembre 1962
+12 novembre 1956
+24 ottobre
+1945
+2 marzo
+1992
+24 ottobre
+1945
+25 ottobre
+1962
+14 dicembre 1955
+18 dicembre 1945
+2 marzo
+1992
+15 settembre 1981
+15 novembre 1945
+20 settembre 1977
+30 settembre 1947
+
+20
+
+Data del deposito dell’ultima
+dichiarazione di riconoscimento della giurisdizione
+obbligatoria giusta l’art. 36
+dello Statuto
 
 2 ottobre
 25 aprile
@@ -1327,124 +1438,9 @@ dello Statuto
 2004
 
 11 aprile
-
-1963
-19
-
-0.193.501
-
-Componimento di conflitti internazionali
-
-Stati partecipanti
-
-Dal
-
-Spagna*
-Sri Lanka
-Stati Unitik
-Sudafrical
-Sudan*
-Suriname*
-Svezia*
-Svizzera*
-Swaziland*
-São Tomé e Príncipe
-Tagikistan
-Tanzania
-Thailandiaf
-Togo*
-Trinidad e Tobago
-Tunisia
-Turchiam
-Turkmenistan
-Ucraina
-Uganda*
-Ungheria*
-Uruguay*
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-Yemene
-Zambia
-Zimbabwe
-
-14 dicembre
-14 dicembre
-24 ottobre
-7 novembre
-12 novembre
-4 dicembre
-19 novembre
-28 luglio
-24 settembre
-16 settembre
-2 marzo
-26 aprile
-16 dicembre
-20 settembre
-18 settembre
-12 novembre
-24 ottobre
-2 marzo
-24 ottobre
-25 ottobre
-14 dicembre
-18 dicembre
-2 marzo
-15 settembre
-15 novembre
-20 settembre
-30 settembre
-1° dicembre
-25 agosto
-
-*
-**
-
-a
-
-b
-
-20
-
-Data del deposito dell’ultima
-dichiarazione di riconoscimento della giurisdizione
-obbligatoria giusta l’art. 36
-dello Statuto
-
-1955
-1955
-1945
-1945
-1956
-1975
-1946
-1948
-1968
-1975
-1992
-1964
-1946
-1960
-1962
-1956
-1945
-1992
-1945
-1962
-1955
-1945
-1992
-1981
-1945
-1977
-1947
-1964
-1980
-
 29 ottobre
 
+1963
 1990
 
 2 gennaio
@@ -1459,8 +1455,10 @@ dello Statuto
 1948
 1969
 
+4 ottobre
 24 ottobre
 
+2012
 1979
 
 3 ottobre
@@ -1471,79 +1469,70 @@ dello Statuto
 1992
 1921
 
-Riserve e dichiarazioni, nonché dichiarazioni previste dall’art. 36.
-Obiezioni
-Le riserve, dichiarazioni e obiezioni, nonché le dichiarazioni previste dall’art. 36 dello
-Statuto non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
-Unite: http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Il 28 mag. 1999 i Governi di Bosnia ed Erzegovina, Croazia, Slovenia e Macedonia hanno
-depositato una comunicazione concernente la dichiarazione prevista dall’art. 36 par. 2
-fatta dalla Repubblica federale di Jugoslavia (oggi Serbia) il 25 apr. 1999.
-Dal 20 giu. 1997 al 30 giu. 1997 lo Statuto era applicabile a Hong Kong in base a una
-dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
-diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
-Cinese. In virtù della dichiarazione cinese del 20 giu. 1997 lo Statuto è applicabile dal
-1° lug. 1997 anche alla RAS Hong Kong.
-
-0.193.501
-
 Statuto della Corte internazionale di Giustizia
 
 Stati partecipanti
 
-c
-
 Dal
+
+Zambia
+Zimbabwe
+
+1° dicembre 1964
+25 agosto
+1980
+
+0.193.501
 
 Data del deposito dell’ultima
 dichiarazione di riconoscimento della giurisdizione
 obbligatoria giusta l’art. 36
 dello Statuto
 
-Dal 13 dic. 1999 al 19 dic. 1999 lo Statuto era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione cinese del 13 dic. 1999 lo Statuto è applicabile dal 20 dic. 1999 anche alla
-RAS Macao.
-Fino alla sua dissoluzione, la Repubblica federale socialista di Jugoslavia è stata uno dei
+* Riserve.
+** Dichiarazioni e obiezioni.
+Le riserve, dichiarazioni e obiezioni, nonché le dichiarazioni previste dall’art. 36 dello
+Statuto non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi francese
+e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
+Unite: https://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a Il 28 mag. 1999 i Governi di Bosnia ed Erzegovina, Croazia, Slovenia e Macedonia hanno
+depositato una comunicazione concernente la dichiarazione prevista dall’art. 36 par. 2 fatta
+dalla Repubblica federale di Jugoslavia (oggi Serbia) il 25 apr. 1999.
+b Dal 20 giu. 1997 al 30 giu. 1997 lo Statuto era applicabile a Hong Kong in base a una
+dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
+Cinese. In virtù della dichiarazione cinese del 20 giu. 1997 lo Statuto è applicabile dal
+1° lug. 1997 anche alla RAS Hong Kong.
+c Dal 13 dic. 1999 al 19 dic. 1999 lo Statuto era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 13 dic. 1999 lo Statuto è applicabile dal 20 dic. 1999 anche alla RAS
+Macao.
+d Fino alla sua dissoluzione, la Repubblica federale socialista di Jugoslavia è stata uno dei
 membri originari delle Nazioni Unite secondo l’art. 3 dello Statuto (RS 0.120,
 ratifica: 19.10.1945/entrata in vigore: 24.10.1945) e uno dei membri originari del
 presente Statuto (partecipazione: dal 24.10.1945). Il 4 feb. 2003 la Repubblica federale di
 Jugoslavia è diventata Serbia e Montenegro.
-22 mag. 1990: Unificazione della Repubblica araba dello Yemen e della Repubblica
-democratica popolare dello Yemen che diventano Repubblica dello Yemen.
-Le dichiarazioni di Bolivia, Brasile, Guatemala (non pubblicate nella RU) e Thailandia
-(RU 1959 288), limitate nel tempo, sono giunte a scadenza.
-Il 5 dic. 2001, il Governo columbiano ha notificato al Segretario generale delle Nazioni
+e 22 mag. 1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano Repubblica dello Yemen.
+f Le dichiarazioni di Bolivia, Brasile, Guatemala (non pubblicate nella RU) e Thailandia (RU
+1959 288), limitate nel tempo, sono giunte a scadenza.
+g Il 5 dic. 2001, il Governo columbiano ha notificato al Segretario generale delle Nazioni
 Unite l’abrogazione della sua dichiarazione del 30 ott. 1937 (RU 1970 1337).
 L’abrogazione ha preso effetto il 5 dic. 2001.
-Il 10 gen. 1974, il Governo francese ha notificato al Segretario generale delle Nazioni
-Unite l’abrogazione della sua dichiarazione del 20 mag. 1966 (RU 1970 1337).
-L’abrogazione ha preso effetto il 10 gen. 1974.
-La dichiarazione d’Israele del 17 ott. 1956 (RU 1959 285, 1984 977) è stata ritirata il 19
+h Il 10 gen. 1974, il Governo francese ha notificato al Segretario generale delle Nazioni Unite
+l’abrogazione della sua dichiarazione del 20 mag. 1966 (RU 1970 1337). L’abrogazione ha
+preso effetto il 10 gen. 1974.
+i La dichiarazione d’Israele del 17 ott. 1956 (RU 1959 285, 1984 977) è stata ritirata il 19
 nov. 1985 con effetto dalla stessa data.
-Il Regno-Unito (RU 1970 1333) ha emendato la dichiarazione del 1° gen. 1969 con
-effetto il 5 lug. 2004.
-La dichiarazione degli Stati Uniti del 26 ago. 1946 (RU 1959 287, 1984 977) è stata
-ritirata il 7 ott. 1985 con effetto dal 7 apr. 1986.
-La dichiarazione dell’Unione Sudafricana del 12 set. 1955 (RU 1959 288) è stata revocata
-il 12 apr. 1967 con effetto immediato.
-La dichiarazione della Turchia (RU 1959 1019, 1970 1336), limitata nel tempo, è giunta a
+j La dichiarazione degli Stati Uniti del 26 ago. 1946 (RU 1959 287, 1984 977) è stata ritirata
+il 7 ott. 1985 con effetto dal 7 apr. 1986.
+k La dichiarazione dell’Unione Sudafricana del 12 set. 1955 (RU 1959 288) è stata revocata il
+12 apr. 1967 con effetto immediato.
+l La dichiarazione della Turchia (RU 1959 1019, 1970 1336), limitata nel tempo, è giunta a
 scadenza.
 
-d
+21
 
-e
-f
-g
+0.193.501
 
-h
-
-i
-j
-k
-l
-m
+Componimento di conflitti internazionali
 
 Riserve e dichiarazioni, obiezioni e dichiarazioni previste
 dall’articolo 36
@@ -1556,17 +1545,7 @@ stesso obbligo, la giurisdizione della Corte internazionale di giustizia su tutt
 divergenze di ordine giuridico aventi per oggetto:
 a.
 
-10
-
 l’interpretazione di un trattato;
-
-RU 1948 1007
-
-21
-
-0.193.501
-
-Componimento di conflitti internazionali
 
 b.
 
@@ -1585,4 +1564,8 @@ La Confederazione sarà vincolata da questa dichiarazione che è fondata sull'ar
 tempo indeterminato, contando dal 28 luglio 1948, sino al decorso di un termine di 1
 anno a contare dalla data della notificazione della disdetta.
 
+10
+
 22
+
+RU 1948 1007
