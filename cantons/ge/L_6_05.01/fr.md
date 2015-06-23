@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2014-02-15"
-source: "https://www.lexfind.ch/tolv/173393/fr"
+version: "2015-06-24"
+source: "https://www.lexfind.ch/tolv/173394/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -450,14 +450,26 @@ intercantonal sur les marchés publics, du 12 juin 1997.
 prépondérant ne s'y oppose.
 
 Titre VI Dispositions finales et transitoires
-Art. 59 Commissions consultatives
-1 Les questions de principe que pose l'application du présent règlement sont soumises à des commissions consultatives composées notamment de représentants des autorités
-adjudicatrices et des associations professionnelles reconnues.
-2 Pour les marchés et les mandats liés à la construction, la commission consultative est présidée par le chef du département de l’aménagement, du logement et de l’énergie (9) ou par
-un haut fonctionnaire désigné par lui et comprend des représentants des associations d'entrepreneurs et de mandataires de la construction et des syndicats de travailleurs.
-3 Pour les fournitures et services non liés à la construction, la commission consultative est présidée par le chef du département des finances ou par un haut fonctionnaire désigné par
-lui.
-4 Les commissions fixent elles-mêmes leurs règles de fonctionnement.
+Art. 59(10) Commission consultative
+1 Il est institué une commission consultative chargée de traiter des thématiques liées à l'application du droit des marchés publics dans les domaines des fournitures, des services et de
+la construction. Elle constitue une plateforme d'échange en la matière et formule toute proposition utile à l'attention du Conseil d'Etat.
+2 La commission se compose :
+a) de 4 membres proposés par les services concernés de l'Etat, à savoir les représentants des principales autorités adjudicatrices, respectivement de l'autorité de contrôle des
+conditions de travail :
+1° l'office des bâtiments,
+2° la centrale commune d'achats,
+3° la direction générale du génie civil,
+4° la direction générale de l'office cantonal de l'inspection et des relations du travail;
+b) d'un membre proposé par la Ville de Genève;
+c) d'un membre proposé par l'Association des communes genevoises;
+d) d'un membre proposé par l'Aéroport international de Genève;
+e) d'un membre proposé par le secrétariat des fondations immobilières de droit public;
+f) d'un membre proposé par les Services industriels de Genève;
+g) de 5 membres proposés par l'Union des associations patronales genevoises;
+h) de 5 membres proposés par la Communauté genevoise d'action syndicale.
+3 La commission consultative est présidée par le conseiller d’Etat chargé du département des finances ou par un haut fonctionnaire désigné par lui.
+4 La commission fixe ses règles de fonctionnement conformément à la loi sur les commissions officielles, du 18 septembre 2009.
+5 Les membres visés à l'alinéa 2, lettres g et h, sont rémunérés.
 Art. 60 Clause abrogatoire
 Sont abrogés :
 a) le règlement sur la passation des marchés publics en matière de construction, du 19 novembre 1997;
@@ -510,16 +522,11 @@ Seuils en F (Euros) selon les dispositions de l'Accord bilatéral entre la Commu
 Marchés de
 Autorités adjudicatrices
 
-Communes
-
 Marchés
 de
 
 Marchés
 de
-
-(valeur totale
-de l'ouvrage)
 
 fournitures
 
@@ -531,16 +538,23 @@ services
 
 350 000 F
 
-construction
+(6 000 000 €)
 
-(6 000 000 €) (240 000 €) (240 000 €)
-8 700 000 F
+(240 000 €) (240 000 €)
+
+construction
+(valeur totale de
+l'ouvrage)
+
+Communes
 
 Entreprises privées ayant des droits spéciaux ou exclusifs dans les secteurs de l’eau, de l’énergie et du transport
 
-8 000 000 F
 Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur du transport ferroviaire et dans le secteur
 énergétique (approvisionnement en gaz et en chaleur)
+
+Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications 1
+1 Ce secteur est exempté (ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
 
 ANNEXE 2
 Seuils en F pour des procédures applicables aux marchés non soumis aux traités internationaux
@@ -557,11 +571,45 @@ procédure
 
 fournitures
 
-services
-
 œuvre
 
 et génie civil
+
+services
+
+8 700 000 F
+
+700 000 F
+
+(6 000 000 €)
+
+(480 000 €) (480 000 €)
+
+700 000 F
+
+8 000 000 F
+
+640 000 F
+
+(5 000 000 €)
+
+(400 000 €) (400 000 €)
+
+8 000 000 F
+
+960 000 F
+
+(5 000 000 €)
+
+(600 000 €) (600 000 €)
+
+640 000 F
+
+960 000 F
+
+Procédure de gré à gré
+
+Procédure sur invitation
 
 jusqu’à
 
@@ -591,10 +639,6 @@ jusqu’à
 
 500 000 F
 
-Procédure de gré à gré
-
-Procédure sur invitation
-
 dès
 Procédure ouverte /
 Procédure sélective
@@ -609,28 +653,6 @@ dès
 
 dès
 500 000 F
-
-700 000 F
-
-640 000 F
-
-640 000 F
-
-(5 000 000 €) (400 000 €) (400 000 €)
-8 000 000 F
-
-Entreprises publiques ou privées ayant des droits spéciaux ou exclusifs dans le secteur des télécommunications Ce secteur est exempté
-(ordonnance du DETEC sur l’exemption du droit des marchés publics, spécialement annexe – RS 172.056.111).
-
-700 000 F
-
-(6 000 000 €) (480 000 €) (480 000 €)
-
-960 000 F
-
-960 000 F
-
-(5 000 000 €) (600 000 €) (600 000 €)
 
 ANNEXE 3
 Liste des marchés de construction soumis aux traités internationaux
@@ -700,9 +722,7 @@ satellite)
 
 6. Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à l'émission, à la vente, à l'achat ou au transfert de
 titres ou d'autres instruments financiers, ainsi que des services fournis par des banques centrales
-
 811, 812, 814
-
 7. Services informatiques et services connexes
 
 84
@@ -732,9 +752,11 @@ concernant des projets de construction
 
 867
 
-14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques pour
-autant qu'ils ne concernent pas des projets de construction
+14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques
+pour autant qu'ils ne concernent pas des projets de construction
+
 867
+
 15. Publicité, information et relations publiques
 
 871
@@ -792,6 +814,10 @@ Entrée en vigueur
 
 15.02.2014
 
+17.06.2015
+
+24.06.2015
+
 Modifications :
 1. n. : 42/1f
 2. n.t. : 42/1f
@@ -804,3 +830,4 @@ Modifications :
 n.t. : 20/1, 20/3, 35/1
 9. n.t. : rectification selon 7C/1, B 2 05
 (42/1f 2°, 59/2)
+10. n.t. : 59
