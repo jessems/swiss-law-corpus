@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30.01"
 title: "Règlement d’application de la loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2014-05-15"
-source: "https://www.lexfind.ch/tolv/177000/fr"
+version: "2015-06-24"
+source: "https://www.lexfind.ch/tolv/177001/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31559"
 format: "pdf"
 ---
@@ -94,8 +94,20 @@ modifications. L’adoption du plan fait l’objet d’une publication dans la F
 6 Le Conseil d’Etat est compétent pour abroger ou modifier le plan des surfaces d’assolement. Dans l’une ou l’autre de ces hypothèses, les alinéas 1 à 3 ne sont pas applicables. La
 décision est publiée dans la Feuille d’avis officielle. (4)
 
-Chapitre III(6) Dispositions finales et transitoires
-Art. 10(6) Entrée en vigueur
+Chapitre III(11) Zones réservées
+Art. 10(11) Zones réservées
+1 Lorsque la sauvegarde des buts et principes régissant l'aménagement du territoire l'exige, notamment lorsqu'une modification des normes d'une zone est envisagée en vue d'une
+meilleure utilisation de terrains à bâtir, le Conseil d'Etat peut, à titre provisoire et pour une durée de 5 ans, adopter un plan portant création d'une zone réservée au sens de l'article 27
+de la loi fédérale sur l'aménagement du territoire, du 22 juin 1979.
+2 A l'intérieur de celle-ci, rien ne doit être entrepris qui soit de nature à compromettre des objectifs d'urbanisme ou la réalisation d'équipements publics. A cet effet, le département peut
+refuser l'autorisation de construire sollicitée en vertu de l'article 1 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
+3 La procédure, prévue à l'article 20, alinéa 7, de laloi, pour l'adoption, la modification ou l'abrogation des plans localisés agricoles est applicable par analogie, à l'exception de l'article 5,
+alinéa 10, de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9 mars 1929.
+4 Si les circonstances le justifient, le Conseil d'Etat peut modifier ou abroger une zone réservée avant l'expiration du délai prévu à l'alinéa 1; la procédure est identique à celle prévue à
+l'alinéa 3.
+
+Chapitre IV(11) Dispositions finales et transitoires
+Art. 11(11) Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
 RSG
@@ -124,6 +136,7 @@ Entrée en vigueur
 19.12.2012
 29.05.2013
 15.05.2014
+17.06.2015
 
 25.09.1993
 01.01.1994
@@ -135,6 +148,7 @@ Entrée en vigueur
 29.12.2012
 05.06.2013
 15.05.2014
+24.06.2015
 
 Modifications :
 1. n.t. : 2
@@ -147,3 +161,4 @@ Modifications :
 8. n. : 3A
 9. n.t. : 3, 5
 10. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2/1a, 2/1b, 2/3, 3, 5, 9/1)
+11. n. : (d. : chap. III >> chap. IV) chap. III, ( d. : 10 >> 11) 10
