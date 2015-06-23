@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2015-05-20"
-source: "https://www.lexfind.ch/tolv/179769/fr"
+version: "2015-06-24"
+source: "https://www.lexfind.ch/tolv/179770/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -142,7 +142,8 @@ q) la commission d'attribution du fonds de compensation agricole;
 r) la commission consultative d'experts du cadastre viticole;
 s) la commission interprofessionnelle des vins de Genève;
 t) la commission de dégustation des AOC;
-u) la commission de dégustation chargée de procéder à la contre-expertise.
+u) la commission de dégustation chargée de procéder à la contre-expertise;
+v) le conseil du transport privé professionnel de marchandises. (32)
 Art. 7 (23) Département de l’emploi, des affaires sociales et de la santé
 Dépendent du département de l’emploi, des affaires sociales et de la santé :
 a) la commission de réinsertion professionnelle;
@@ -199,8 +200,8 @@ alinéa 6, de la loi.
 Art. 13 Budget
 Le fonctionnement de la commission émarge au budget du département auquel elle est rattachée.
 Art. 14 Règlement interne
-Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 
+Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
 La présidence de la commission :
 a) assure la planification des tâches et leur suivi;
@@ -280,8 +281,8 @@ Art. 28 Remboursement de frais
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
 3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 10 (31).
-Art. 29 Membres de la fonction publique
 
+Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
 Est considérée comme institution subventionnée, au sens de l’article 16, alinéa 3, lettre b, de la loi, celle qui perçoit une aide financière ou une indemnité au sens de la loi sur les
@@ -380,6 +381,7 @@ Entrée en vigueur
 29.04.2015
 13.05.2015
 15.05.2015
+17.06.2015
 
 29.08.2012
 01.01.2013
@@ -400,6 +402,7 @@ Entrée en vigueur
 06.05.2015
 20.05.2015
 15.05.2015
+24.06.2015
 
 Modifications :
 1. n. : 7/k
@@ -437,3 +440,4 @@ a. : 6/a, 6/b, 6/c, 6/d, 6/j
 29. n. : 5/o
 30. n. : 3/w
 31. n.t. : rectification selon 7C/1, B 2 05 (25/4, 28/3)
+32. n. : 6/v
