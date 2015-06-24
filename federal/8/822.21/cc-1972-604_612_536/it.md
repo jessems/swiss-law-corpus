@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/604_612_536"
 title: "Legge federale dell'8 ottobre 1971 sul lavoro nelle imprese di trasporti pubblici (Legge sulla durata del lavoro, LDL)"
 short: "LDL"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20121001-it-pdf-a.pdf"
+version: "2015-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20150625/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20150625-it-pdf-a.pdf"
 format: "pdf"
 ---
 
