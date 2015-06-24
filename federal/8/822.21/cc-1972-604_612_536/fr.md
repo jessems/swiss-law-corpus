@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/604_612_536"
 title: "Loi fédérale du 8 octobre 1971 sur le travail dans les entreprises de transports publics (Loi sur la durée du travail, LDT)"
 short: "LDT"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20121001-fr-pdf-a.pdf"
+version: "2015-06-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/604_612_536/20150625/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-604_612_536-20150625-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
