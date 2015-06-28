@@ -4,917 +4,482 @@ sr: "0.515.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/26/429_338_411"
 title: "Abkommen vom 18. Oktober 1907 betreffend die Gesetze und Gebräuche des Landkriegs (mit Ordnung)"
 lang: "de"
-version: "1985-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/429_338_411/19851101/de/pdf-a/fedlex-data-admin-ch-eli-cc-26-429_338_411-19851101-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/26/429_338_411/20150629/de/xml/fedlex-data-admin-ch-eli-cc-26-429_338_411-20150629-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.515.112
 
-Abkommen
-betreffend die Gesetze und Gebräuche
-des Landkriegs2
-Abgeschlossen in Den Haag am 18. Oktober 1907
-Von der Bundesversammlung genehmigt am 4. April 19103
-Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910
-In Kraft getreten für die Schweiz am 11. Juli 1910
+BS **11** 409; BBl **1909** I 1
 
-Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der
-Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik;
-Seine Majestät der Kaiser von Österreich, König von Böhmen usw.,
-und Apostolischer König von Ungarn; Seine Majestät der König der Belgier;
-der Präsident der Republik Bolivien; der Präsident der Republik der Vereinigten
-Staaten von Brasilien; Seine Königliche Hoheit der Fürst von Bulgarien;
-der Präsident der Republik Chile; der Präsident der Republik Kolumbien;
-der einstweilige Gouverneur der Republik Kuba; Seine Majestät der König
-von Dänemark; der Präsident der Dominikanischen Republik; der Präsident
-der Republik Ecuador; der Präsident der Französischen Republik; Seine Majestät
-der König des Vereinigten Königreichs von Grossbritannien und Irland und
-der Britischen überseeischen Lande, Kaiser von Indien; Seine Majestät der König
-der Hellenen; der Präsident der Republik Guatemala; der Präsident der Repbulik
-Haiti; Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan;
-Seine Königliche Hoheit der Grossherzog von Luxemburg, Herzog zu Nassau;
-der Präsident der Vereinigten Staaten von Mexiko; Seine Königliche Hoheit
-der Fürst von Montenegro; Seine Majestät der König von Norwegen; der Präsident
-der Republik Panama; der Präsident der Republik Paraguay; Ihre Majestät
-die Königin der Niederlande; der Präsident der Republik Peru; Seine Kaiserliche
-Majestät der Schah von Persien; Seine Majestät der König von Portugal und
-Algarbien usw.; Seine Majestät der König von Rumänien; Seine Majestät der Kaiser
-aller Reussen; der Präsident der Republik Salvador; Seine Majestät der König von
-Serbien; Seine Majestät der König von Siam; Seine Majestät der König von
-Schweden; der Schweizerische Bundesrat; Seine Majestät der Kaiser der Osmanen;
-der Präsident des Orientalischen Freistaats Uruguay; der Präsident der Vereinigten
-Staaten von Venezuela,
-in der Erwägung, dass bei allem Bemühen, Mittel zu suchen, um den Frieden zu
-sichern und bewaffnete Streitigkeiten zwischen den Völkern zu verhüten, es doch
+Übersetzung*[^1]*
 
-BS 11 409; BBl 1909 I 1
-1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
-2
-Sogenanntes IV. Abkommen der Haager Friedenskonferenz von 1907. Die Schlussakte
-dieser Konferenz siehe in SR 0.193.212 am Schluss.
-3
-BS 11 229
+Abkommen<br>betreffend die Gesetze und Gebräuche<br>des Landkriegs**<sup>[^2]</sup>**
 
-1
+Abgeschlossen in Den Haag am 18. Oktober 1907<br>Von der Bundesversammlung genehmigt am 4. April 1910[^3]<br>Schweizerische Ratifikationsurkunde hinterlegt am 12. Mai 1910<br>In Kraft getreten für die Schweiz am 11. Juli 1910
 
-0.515.112
+(Stand am 29. Juni 2015)
 
-Gesetze und Gebräuche des Krieges
+Seine Majestät der Deutsche Kaiser, König von Preussen; der Präsident der<br>Vereinigten Staaten von Amerika; der Präsident der Argentinischen Republik;<br>Seine Majestät der Kaiser von Österreich, König von Böhmen usw.,<br>und Apostolischer König von Ungarn; Seine Majestät der König der Belgier;<br>der Präsident der Republik Bolivien; der Präsident der Republik der Vereinigten Staaten von Brasilien; Seine Königliche Hoheit der Fürst von Bulgarien;<br>der Präsident der Republik Chile; der Präsident der Republik Kolumbien;<br>der einstweilige Gouverneur der Republik Kuba; Seine Majestät der König<br>von Dänemark; der Präsident der Dominikanischen Republik; der Präsident<br>der Republik Ecuador; der Präsident der Französischen Republik; Seine Majestät der König des Vereinigten Königreichs von Grossbritannien und Irland und<br>der Britischen überseeischen Lande, Kaiser von Indien; Seine Majestät der König der Hellenen; der Präsident der Republik Guatemala; der Präsident der Repbulik Haiti; Seine Majestät der König von Italien; Seine Majestät der Kaiser von Japan; Seine Königliche Hoheit der Grossherzog von Luxemburg, Herzog zu Nassau;<br>der Präsident der Vereinigten Staaten von Mexiko; Seine Königliche Hoheit<br>der Fürst von Montenegro; Seine Majestät der König von Norwegen; der Präsident der Republik Panama; der Präsident der Republik Paraguay; Ihre Majestät<br>die Königin der Niederlande; der Präsident der Republik Peru; Seine Kaiserliche Majestät der Schah von Persien; Seine Majestät der König von Portugal und<br>Algarbien usw.; Seine Majestät der König von Rumänien; Seine Majestät der Kaiser aller Reussen; der Präsident der Republik Salvador; Seine Majestät der König von Serbien; Seine Majestät der König von Siam; Seine Majestät der König von<br>Schweden; der Schweizerische Bundesrat; Seine Majestät der Kaiser der Osmanen; der Präsident des Orientalischen Freistaats Uruguay; der Präsident der Vereinigten Staaten von Venezuela,
 
-von Wichtigkeit ist, den Fall ins Auge zu fassen, wo ein Ruf zu den Waffen durch
-Ereignisse herbeigeführt wird, die ihre Fürsorge nicht hat abwenden können,
-von dem Wunsche beseelt, selbst in diesem äussersten Falle den Interessen der
-Menschlichkeit und den sich immer steigernden Forderungen der Zivilisation zu
-dienen,
-in der Meinung, dass es zu diesem Zweck von Bedeutung ist, die allgemeinen
-Gesetze und Gebräuche des Krieges einer Durchsicht zu unterziehen, sei es, um sie
-näher zu bestimmen, sei es, um ihnen gewisse Grenzen zu ziehen, damit sie soviel
-wie möglich von ihrer Schärfe verlieren,
-haben eine Vervollständigung und in gewissen Punkten eine bestimmtere Fassung
-des Werkes der ersten Friedenskonferenz für nötig befunden, die im Anschluss an
-die Brüsseler Konferenz von 1874, ausgehend von diesen durch eine weise und
-hochherzige Fürsorge eingegebenen Gedanken, Bestimmungen zur Feststellung und
-Regelung der Gebräuche des Landkriegs angenommen hat.
-Nach der Auffassung der hohen vertragschliessenden Teile sollen diese Bestimmungen, deren Abfassung durch den Wunsch angeregt wurde, die Leiden des Krieges zu
-mildern, soweit es die militärischen Interessen gestatten, den Kriegführenden als
-allgemeine Richtschnur für ihr Verhalten in den Beziehungen untereinander und mit
-der Bevölkerung dienen.
-Es war indessen nicht möglich, sich schon jetzt über Bestimmungen zu einigen, die
-sich auf alle in der Praxis vorkommenden Fälle erstrecken.
-Andererseits konnte es nicht in der Absicht der hohen vertragschliessenden Teile
-liegen, dass die nicht vorgesehenen Fälle in Ermangelung einer schriftlichen Abrede
-der willkürlichen Beurteilung der militärischen Befehlshaber überlassen bleiben.
-In der Erwartung, dass später ein vollständigeres Kriegsgesetzbuch festgestellt
-werden könne, halten es die hohen vertragschliessenden Teile für zweckmässig,
-festzusetzen, dass in den Fällen, die in den Bestimmungen der von ihnen angenommenen Ordnung nicht einbegriffen sind, die Bevölkerung und die Kriegführenden
-unter dem Schutze und der Herrschaft der Grundsätze des Völkerrechts bleiben, wie
-sie sich ergeben aus den unter gesitteten Völkern feststehenden Gebräuchen, aus den
-Gesetzen der Menschlichkeit und aus den Forderungen des öffentlichen Gewissens.
-Sie erklären, dass namentlich die Artikel 1 und 2 der angenommenen Ordnung in
-diesem Sinne zu verstehen sind.
+in der Erwägung, dass bei allem Bemühen, Mittel zu suchen, um den Frieden zu sichern und bewaffnete Streitigkeiten zwischen den Völkern zu verhüten, es doch von Wichtigkeit ist, den Fall ins Auge zu fassen, wo ein Ruf zu den Waffen durch Ereignisse herbeigeführt wird, die ihre Fürsorge nicht hat abwenden können,
+
+von dem Wunsche beseelt, selbst in diesem äussersten Falle den Interessen der Menschlichkeit und den sich immer steigernden Forderungen der Zivilisation zu dienen,
+
+in der Meinung, dass es zu diesem Zweck von Bedeutung ist, die allgemeinen Gesetze und Gebräuche des Krieges einer Durchsicht zu unterziehen, sei es, um sie näher zu bestimmen, sei es, um ihnen gewisse Grenzen zu ziehen, damit sie soviel wie möglich von ihrer Schärfe verlieren,
+
+haben eine Vervollständigung und in gewissen Punkten eine bestimmtere Fassung des Werkes der ersten Friedenskonferenz für nötig befunden, die im Anschluss an die Brüsseler Konferenz von 1874, ausgehend von diesen durch eine weise und hochherzige Fürsorge eingegebenen Gedanken, Bestimmungen zur Feststellung und Regelung der Gebräuche des Landkriegs angenommen hat.
+
+Nach der Auffassung der hohen vertragschliessenden Teile sollen diese Bestimmungen, deren Abfassung durch den Wunsch angeregt wurde, die Leiden des Krieges zu mildern, soweit es die militärischen Interessen gestatten, den Kriegführenden als allgemeine Richtschnur für ihr Verhalten in den Beziehungen untereinander und mit der Bevölkerung dienen.
+
+Es war indessen nicht möglich, sich schon jetzt über Bestimmungen zu einigen, die sich auf alle in der Praxis vorkommenden Fälle erstrecken.
+
+Andererseits konnte es nicht in der Absicht der hohen vertragschliessenden Teile liegen, dass die nicht vorgesehenen Fälle in Ermangelung einer schriftlichen Abrede der willkürlichen Beurteilung der militärischen Befehlshaber überlassen bleiben.
+
+In der Erwartung, dass später ein vollständigeres Kriegsgesetzbuch festgestellt werden könne, halten es die hohen vertragschliessenden Teile für zweckmässig, festzusetzen, dass in den Fällen, die in den Bestimmungen der von ihnen angenommenen Ordnung nicht einbegriffen sind, die Bevölkerung und die Kriegführenden unter dem Schutze und der Herrschaft der Grundsätze des Völkerrechts bleiben, wie sie sich ergeben aus den unter gesitteten Völkern feststehenden Gebräuchen, aus den Gesetzen der Menschlichkeit und aus den Forderungen des öffentlichen Gewissens.
+
+Sie erklären, dass namentlich die Artikel 1 und 2 der angenommenen Ordnung in diesem Sinne zu verstehen sind.
+
 Die hohen vertragschliessenden Teile, die hierüber ein neues Abkommen abzuschliessen wünschen, haben zu ihren Bevollmächtigten ernannt:
+
 (Es folgen die Namen der Bevollmächtigten)
-welche, nachdem sie ihre Vollmachten hinterlegt und diese in guter und gehöriger
-Form befunden haben, über folgende Bestimmungen übereingekommen sind:
 
-2
+welche, nachdem sie ihre Vollmachten hinterlegt und diese in guter und gehöriger Form befunden haben, über folgende Bestimmungen übereingekommen sind:
 
-Abkommen von 1907
+###### Art. 1
 
-0.515.112
+Die Vertragsmächte werden ihren Landheeren Verhaltungsmassregeln geben, welche der dem vorliegenden Abkommen beigefügten Ordnung der Gesetze und Gebräuche des Landkriegs entsprechen.
 
-Art. 1
-Die Vertragsmächte werden ihren Landheeren Verhaltungsmassregeln geben, welche der dem vorliegenden Abkommen beigefügten Ordnung der Gesetze und
-Gebräuche des Landkriegs entsprechen.
-Art. 2
-Die Bestimmungen der im Artikel 1 angeführten Ordnung sowie des vorliegenden
-Abkommens finden nur zwischen den Vertragsmächten Anwendung und nur dann,
-wenn die Kriegführenden sämtlich Vertragsparteien sind.
-Art. 3
-Die Kriegspartei, welche die Bestimmungen der bezeichneten Ordnung verletzen
-sollte, ist gegebenen Falles zum Schadenersatze verpflichtet. Sie ist für alle Handlungen verantwortlich, die von den zu ihrer bewaffneten Macht gehörenden Personen begangen werden.
-Art. 4
-Dieses Abkommen tritt nach seiner Ratifikation für die Beziehungen zwischen den
-Vertragsmächten an die Stelle des Abkommens vom 29. Juli 18994 betreffend die
-Gesetze und Gebräuche des Landkriegs.
+###### Art. 2
+
+Die Bestimmungen der im Artikel 1 angeführten Ordnung sowie des vorliegenden Abkommens finden nur zwischen den Vertragsmächten Anwendung und nur dann, wenn die Kriegführenden sämtlich Vertragsparteien sind.
+
+###### Art. 3
+
+Die Kriegspartei, welche die Bestimmungen der bezeichneten Ordnung verletzen sollte, ist gegebenen Falles zum Schadenersatze verpflichtet. Sie ist für alle Handlungen verantwortlich, die von den zu ihrer bewaffneten Macht gehörenden Personen begangen werden.
+
+###### Art. 4
+
+Dieses Abkommen tritt nach seiner Ratifikation für die Beziehungen zwischen den Vertragsmächten an die Stelle des Abkommens vom 29. Juli 1899[^4] betreffend die Gesetze und Gebräuche des Landkriegs.
+
 Das Abkommen von 1899 bleibt in Kraft für die Beziehungen zwischen den Mächten, die es unterzeichnet haben, die aber das vorliegende Abkommen nicht gleichermassen ratifizieren sollten.
-Art. 5
+
+###### Art. 5
+
 Dieses Abkommen soll möglichst bald ratifiziert werden.
+
 Die Ratifikationsurkunden sollen in Den Haag hinterlegt werden.
+
 Die erste Hinterlegung von Ratifikationsurkunden wird durch ein Protokoll festgestellt, das von den Vertretern der daran teilnehmenden Mächte und von dem niederländischen Minister der auswärtigen Angelegenheiten unterzeichnet wird.
-Die späteren Hinterlegungen von Ratifikationsurkunden erfolgen mittels einer
-schriftlichen, an die Regierung der Niederlande gerichteten Anzeige, der die Ratifikationsurkunde beizufügen ist.
-Beglaubigte Abschrift des Protokolls über die erste Hinterlegung von Ratifikationsurkunden, der im vorstehenden Absatz erwähnten Anzeigen sowie der Ratifikationsurkunden wird durch die Regierung der Niederlande unverzüglich den zur zweiten
-Friedenskonferenz eingeladenen Mächten sowie den anderen Mächten, die dem
-Abkommen beigetreten sind, auf diplomatischem Wege mitgeteilt werden. In den
-Fällen des vorstehenden Absatzes wird die bezeichnete Regierung ihnen zugleich
-bekanntgeben, an welchem Tage sie die Anzeige erhalten hat.
-4
 
-SR 0.515.111
+Die späteren Hinterlegungen von Ratifikationsurkunden erfolgen mittels einer schriftlichen, an die Regierung der Niederlande gerichteten Anzeige, der die Ratifikationsurkunde beizufügen ist.
 
-3
+Beglaubigte Abschrift des Protokolls über die erste Hinterlegung von Ratifikationsurkunden, der im vorstehenden Absatz erwähnten Anzeigen sowie der Ratifikationsurkunden wird durch die Regierung der Niederlande unverzüglich den zur zweiten Friedenskonferenz eingeladenen Mächten sowie den anderen Mächten, die dem Abkommen beigetreten sind, auf diplomatischem Wege mitgeteilt werden. In den Fällen des vorstehenden Absatzes wird die bezeichnete Regierung ihnen zugleich bekanntgeben, an welchem Tage sie die Anzeige erhalten hat.
 
-0.515.112
+###### Art. 6
 
-Gesetze und Gebräuche des Krieges
-
-Art. 6
 Die Mächte, die nicht unterzeichnet haben, können diesem Abkommen später beitreten.
-Die Macht, die beizutreten wünscht, hat ihre Absicht der Regierung der Niederlande
-schriftlich anzuzeigen und ihr dabei die Beitrittsurkunde zu übersenden, die im
-Archive der bezeichneten Regierung hinterlegt werden wird.
-Diese Regierung wird unverzüglich allen anderen Mächten beglaubigte Abschrift
-der Anzeige wie der Beitrittsurkunde übersenden und zugleich angeben, an welchem
-Tage sie die Anzeige erhalten hat.
-Art. 7
-Dieses Abkommen wird wirksam für die Mächte, die an der ersten Hinterlegung von
-Ratifikationsurkunden teilgenommen haben, sechzig Tage nach dem Tage, an dem
-das Protokoll über diese Hinterlegung aufgenommen worden ist, und für die später
-ratifizierenden oder beitretenden Mächte sechzig Tage, nachdem die Regierung der
-Niederlande die Anzeige von ihrer Ratifikation oder von ihrem Beitritt erhalten hat.
-Art. 8
-Sollte eine der Vertragsmächte dieses Abkommen kündigen wollen, so soll die
-Kündigung schriftlich der Regierung der Niederlande erklärt werden, die unverzüglich beglaubigte Abschrift der Erklärung allen anderen Mächten mitteilt und ihnen
-zugleich bekanntgibt, an welchem Tage sie die Erklärung erhalten hat.
-Die Kündigung soll nur in Ansehung der Macht wirksam sein, die sie erklärt hat,
-und erst ein Jahr, nachdem die Erklärung bei der Regierung der Niederlande eingegangen ist.
-Art. 9
-Ein im niederländischen Ministerium der auswärtigen Angelegenheiten geführtes
-Register soll den Tag der gemäss Artikel 5 Absätze 3 und 4 erfolgten Hinterlegung
-von Ratifikationsurkunden angeben sowie den Tag, an dem die Anzeigen von dem
-Beitritt (Artikel 6 Absatz 2) oder von der Kündigung (Artikel 8 Absatz 1) eingegangen sind.
-Jede Vertragsmacht hat das Recht, von diesem Register Kenntnis zu nehmen und
-beglaubigte Auszüge daraus zu verlangen.
 
-4
+Die Macht, die beizutreten wünscht, hat ihre Absicht der Regierung der Niederlande schriftlich anzuzeigen und ihr dabei die Beitrittsurkunde zu übersenden, die im Archive der bezeichneten Regierung hinterlegt werden wird.
 
-Abkommen von 1907
+Diese Regierung wird unverzüglich allen anderen Mächten beglaubigte Abschrift der Anzeige wie der Beitrittsurkunde übersenden und zugleich angeben, an welchem Tage sie die Anzeige erhalten hat.
 
-0.515.112
+###### Art. 7
 
-Zu Urkund dessen haben die Bevollmächtigten dieses Abkommen mit ihren Unterschriften versehen.
-Geschehen in Den Haag, am achtzehnten Oktober neunzehnhundertsieben in einer
-einzigen Ausfertigung, die im Archive der Regierung der Niederlande hinterlegt
-bleiben soll und wovon beglaubigte Abschriften den zu der zweiten Friedenskonferenz eingeladenen Mächten auf diplomatischem Wege übergeben werden sollen.
+Dieses Abkommen wird wirksam für die Mächte, die an der ersten Hinterlegung von Ratifikationsurkunden teilgenommen haben, sechzig Tage nach dem Tage, an dem das Protokoll über diese Hinterlegung aufgenommen worden ist, und für die später ratifizierenden oder beitretenden Mächte sechzig Tage, nachdem die Regierung der Niederlande die Anzeige von ihrer Ratifikation oder von ihrem Beitritt erhalten hat.
+
+###### Art. 8
+
+Sollte eine der Vertragsmächte dieses Abkommen kündigen wollen, so soll die Kündigung schriftlich der Regierung der Niederlande erklärt werden, die unverzüglich beglaubigte Abschrift der Erklärung allen anderen Mächten mitteilt und ihnen zugleich bekanntgibt, an welchem Tage sie die Erklärung erhalten hat.
+
+Die Kündigung soll nur in Ansehung der Macht wirksam sein, die sie erklärt hat, und erst ein Jahr, nachdem die Erklärung bei der Regierung der Niederlande eingegangen ist.
+
+###### Art. 9
+
+Ein im niederländischen Ministerium der auswärtigen Angelegenheiten geführtes Register soll den Tag der gemäss Artikel 5 Absätze 3 und 4 erfolgten Hinterlegung von Ratifikationsurkunden angeben sowie den Tag, an dem die Anzeigen von dem Beitritt (Artikel 6 Absatz 2) oder von der Kündigung (Artikel 8 Absatz 1) eingegangen sind.
+
+Jede Vertragsmacht hat das Recht, von diesem Register Kenntnis zu nehmen und beglaubigte Auszüge daraus zu verlangen.
+
+*Zu Urkund dessen* haben die Bevollmächtigten dieses Abkommen mit ihren Unterschriften versehen.
+
+Geschehen in Den Haag, am achtzehnten Oktober neunzehnhundertsieben in einer einzigen Ausfertigung, die im Archive der Regierung der Niederlande hinterlegt bleiben soll und wovon beglaubigte Abschriften den zu der zweiten Friedenskonferenz eingeladenen Mächten auf diplomatischem Wege übergeben werden sollen.
+
 (Es folgen die Unterschriften)
-
-5
-
-0.515.112
-
-Gesetze und Gebräuche des Krieges
 
 Anlage
 
-Ordnung
-der Gesetze und Gebräuche des Landkriegs
-I. Abschnitt
-Kriegführende
-I. Kapitel
-Begriff des Kriegführenden
-Art. 1
-Die Gesetze, die Rechte und die Pflichten des Krieges gelten nicht nur für das Heer,
-sondern auch für die Milizen und Freiwilligenkorps, wenn sie folgende Bedingungen
-erfüllen:
-1.
+# Ordnung<br>der Gesetze und Gebräuche des Landkriegs
 
-wenn jemand an ihrer Spitze steht, der für seine Untergebenen verantwortlich ist,
+## I. Abschnitt Kriegführende
 
-2.
+### I. Kapitel Begriff des Kriegführenden
 
-wenn sie ein festes, aus der Ferne erkennbares Abzeichen tragen,
+###### Art. 1
 
-3.
+Die Gesetze, die Rechte und die Pflichten des Krieges gelten nicht nur für das Heer, sondern auch für die Milizen und Freiwilligenkorps, wenn sie folgende Bedingungen erfüllen:
 
-wenn sie die Waffen offen führen und
+- 1. wenn jemand an ihrer Spitze steht, der für seine Untergebenen verantwortlich ist,
+- 2. wenn sie ein festes, aus der Ferne erkennbares Abzeichen tragen,
+- 3. wenn sie die Waffen offen führen und
+- 4. wenn sie bei ihren Unternehmungen die Gesetze und Gebräuche des Krieges beobachten.
 
-4.
+In den Ländern, wo Milizien oder Freiwilligenkorps das Heer oder einen Bestandteil des Heeres bilden, sind diese unter der Bezeichnung «Heer» inbegriffen.
 
-wenn sie bei ihren Unternehmungen die Gesetze und Gebräuche des Krieges
-beobachten.
+###### Art. 2
 
-In den Ländern, wo Milizien oder Freiwilligenkorps das Heer oder einen Bestandteil
-des Heeres bilden, sind diese unter der Bezeichnung «Heer» inbegriffen.
-Art. 2
-Die Bevölkerung eines nicht besetzten Gebiets, die beim Herannahen des Feindes
-aus eigenem Antriebe zu den Waffen greift, um die eindringenden Truppen zu
-bekämpfen, ohne Zeit gehabt zu haben, sich nach Artikel 1 zu organisieren, wird als
-kriegführend betrachtet, wenn sie die Waffen offen führt und die Gesetze und
-Gebräuche des Krieges beobachtet.
-Art. 3
-Die bewaffnete Macht der Kriegsparteien kann sich zusammensetzen aus Kombattanten und Nichtkombattanten. Im Falle der Gefangennahme durch den Feind haben
-die einen wie die anderen Anspruch auf Behandlung als Kriegsgefangene.
+Die Bevölkerung eines nicht besetzten Gebiets, die beim Herannahen des Feindes aus eigenem Antriebe zu den Waffen greift, um die eindringenden Truppen zu bekämpfen, ohne Zeit gehabt zu haben, sich nach Artikel 1 zu organisieren, wird als kriegführend betrachtet, wenn sie die Waffen offen führt und die Gesetze und Gebräuche des Krieges beobachtet.
 
-6
+###### Art. 3
 
-Abkommen von 1907
+Die bewaffnete Macht der Kriegsparteien kann sich zusammensetzen aus Kombattanten und Nichtkombattanten. Im Falle der Gefangennahme durch den Feind haben die einen wie die anderen Anspruch auf Behandlung als Kriegsgefangene.
 
-0.515.112
+### II. Kapitel Kriegsgefangene<sup>[^5]</sup>
 
-II. Kapitel
-Kriegsgefangene5
-Art. 4
-Die Kriegsgefangenen unterstehen der Gewalt der feindlichen Regierung, aber nicht
-der Gewalt der Personen oder der Korps, die sie gefangengenommen haben.
+###### Art. 4
+
+Die Kriegsgefangenen unterstehen der Gewalt der feindlichen Regierung, aber nicht der Gewalt der Personen oder der Korps, die sie gefangengenommen haben.
+
 Sie sollen mit Menschlichkeit behandelt werden.
-Alles, was ihnen persönlich gehört, verbleibt ihr Eigentum mit Ausnahme von
-Waffen, Pferden und Schriftstücken militärischen Inhalts.
-Art. 5
-Die Kriegsgefangenen können in Städten, Festungen, Lagern oder an anderen Orten
-untergebracht werden mit der Verpflichtung, sich nicht über eine bestimmte Grenze
-hinaus zu entfernen; dagegen ist ihre Einschliessung nur statthaft als unerlässliche
-Sicherungsmassregel und nur während der Dauer der diese Massregel notwendig
-machenden Umstände.
-Art. 6
-Der Staat ist befugt, die Kriegsgefangenen, mit Ausnahme der Offiziere, nach ihrem
-Dienstgrad und nach ihren Fähigkeiten als Arbeiter zu verwenden. Diese Arbeiten
-dürfen nicht übermässig sein und in keiner Beziehung zu den Kriegsunternehrnungen stehen.
+
+Alles, was ihnen persönlich gehört, verbleibt ihr Eigentum mit Ausnahme von Waffen, Pferden und Schriftstücken militärischen Inhalts.
+
+###### Art. 5
+
+Die Kriegsgefangenen können in Städten, Festungen, Lagern oder an anderen Orten untergebracht werden mit der Verpflichtung, sich nicht über eine bestimmte Grenze hinaus zu entfernen; dagegen ist ihre Einschliessung nur statthaft als unerlässliche Sicherungsmassregel und nur während der Dauer der diese Massregel notwendig machenden Umstände.
+
+###### Art. 6
+
+Der Staat ist befugt, die Kriegsgefangenen, mit Ausnahme der Offiziere, nach ihrem Dienstgrad und nach ihren Fähigkeiten als Arbeiter zu verwenden. Diese Arbeiten dürfen nicht übermässig sein und in keiner Beziehung zu den Kriegsunternehrnungen stehen.
+
 Den Kriegsgefangenen kann gestattet werden, Arbeiten für öffentliche Verwaltungen oder für Privatpersonen oder für ihre eigene Rechnung auszuführen.
-Arbeiten für den Staat werden nach den Sätzen bezahlt, die für Militärpersonen des
-eigenen Heeres bei Ausführung der gleichen Arbeiten gelten, oder, falls solche Sätze
-nicht bestehen, nach einem Satze, wie er den geleisteten Arbeiten entspricht.
-Werden die Arbeiten für Rechnung anderer öffentlicher Verwaltungen oder für
-Privatpersonen ausgeführt, so werden die Bedingungen im Einverständnisse mit der
-Militärbehörde festgestellt.
-Der Verdienst der Kriegsgefangenen soll zur Besserung ihrer Lage verwendet und
-der Überschuss nach Abzug der Unterhaltungskosten ihnen bei der Freilassung
-ausgezahlt werden.
-Art. 7
-Die Regierung, in deren Gewalt sich die Kriegsgefangenen befinden, hat für ihren
-Unterhalt zu sorgen.
 
-5
+Arbeiten für den Staat werden nach den Sätzen bezahlt, die für Militärpersonen des eigenen Heeres bei Ausführung der gleichen Arbeiten gelten, oder, falls solche Sätze nicht bestehen, nach einem Satze, wie er den geleisteten Arbeiten entspricht.
 
-Die Genfer Abkommen von 1929 (SR 0.518.41 Art. 89) und von 1949
-(SR 0.518.42 Art. 135) über die Behandlung der Kriegsgefangenen ergänzen dieses
-Kapitel in den Beziehungen zwischen den vertragschliessenden Mächten.
+Werden die Arbeiten für Rechnung anderer öffentlicher Verwaltungen oder für Privatpersonen ausgeführt, so werden die Bedingungen im Einverständnisse mit der Militärbehörde festgestellt.
 
-7
+Der Verdienst der Kriegsgefangenen soll zur Besserung ihrer Lage verwendet und der Überschuss nach Abzug der Unterhaltungskosten ihnen bei der Freilassung ausgezahlt werden.
 
-0.515.112
+###### Art. 7
 
-Gesetze und Gebräuche des Krieges
+Die Regierung, in deren Gewalt sich die Kriegsgefangenen befinden, hat für ihren Unterhalt zu sorgen.
 
-In Ermangelung einer besonderen Verständigung zwischen den Kriegführenden sind
-die Kriegsgefangenen in Beziehung auf Nahrung, Unterkunft und Kleidung auf
-demselben Fusse zu behandeln wie die Truppen der Regierung, die sie gefangengenommen hat.
-Art. 8
-Die Kriegsgefangenen unterstehen den Gesetzen, Vorschriften und Befehlen, die in
-dem Heere des Staates gelten, in dessen Gewalt sie sich befinden. Jede Unbotmässigkeit kann mit der erforderlichen Strenge geahndet werden.
-Entwichene Kriegsgefangene, die wieder ergriffen werden, bevor es ihnen gelungen
-ist, ihr Heer zu erreichen, oder bevor sie das Gebiet verlassen haben, das von den
-Truppen, welche sie gefangengenommen hatten, besetzt ist, unterliegen disziplinarischer Bestrafung.
+In Ermangelung einer besonderen Verständigung zwischen den Kriegführenden sind die Kriegsgefangenen in Beziehung auf Nahrung, Unterkunft und Kleidung auf demselben Fusse zu behandeln wie die Truppen der Regierung, die sie gefangengenommen hat.
+
+###### Art. 8
+
+Die Kriegsgefangenen unterstehen den Gesetzen, Vorschriften und Befehlen, die in dem Heere des Staates gelten, in dessen Gewalt sie sich befinden. Jede Unbotmässigkeit kann mit der erforderlichen Strenge geahndet werden.
+
+Entwichene Kriegsgefangene, die wieder ergriffen werden, bevor es ihnen gelungen ist, ihr Heer zu erreichen, oder bevor sie das Gebiet verlassen haben, das von den Truppen, welche sie gefangengenommen hatten, besetzt ist, unterliegen disziplinarischer Bestrafung.
+
 Kriegsgefangene, die nach gelungener Flucht von neuem gefangengenommen werden, können für die frühere Flucht nicht bestraft werden.
-Art. 9
-Jeder Kriegsgefangene ist verpflichtet, auf Befragen seinen wahren Namen und
-Dienstgrad anzugeben; handelt er gegen diese Vorschrift, so können ihm die Vergünstigungen, die den Kriegsgefangenen seiner Klasse zustehen, entzogen werden.
-Art. 10
-Kriegsgefangene können gegen Ehrenwort freigelassen werden, wenn die Gesetze
-ihres Landes sie dazu ermächtigen; sie sind alsdann bei ihrer persönlichen Ehre
-verbunden, die übernommenen Verpflichtungen sowohl ihrer eigenen Regierung als
-auch dem Staate gegenüber, der sie zu Kriegsgefangenen gemacht hat, gewissenhaft
-zu erfüllen.
-Ihre Regierung ist in solchem Falle verpflichtet, keinerlei Dienste zu verlangen oder
-anzunehmen, die dem gegebenen Ehrenwort widersprechen.
-Art. 11
-Ein Kriegsgefangener kann nicht gezwungen werden, seine Freilassung gegen
-Ehrenwort anzunehmen; ebensowenig ist die feindliche Regierung verpflichtet, dem
-Antrag eines Kriegsgefangenen auf Entlassung gegen Ehrenwort zu entsprechen.
-Art. 12
-Jeder gegen Ehrenwort entlassene Kriegsgefangene, der gegen den Staat, dem
-gegenüber er die Ehrenverpflichtung eingegangen ist, oder gegen dessen Verbündete
-die Waffen trägt und wieder ergriffen wird, verliert das Recht der Behandlung als
-Kriegsgefangener und kann vor Gericht gestellt werden.
 
-8
+###### Art. 9
 
-Abkommen von 1907
+Jeder Kriegsgefangene ist verpflichtet, auf Befragen seinen wahren Namen und Dienstgrad anzugeben; handelt er gegen diese Vorschrift, so können ihm die Vergünstigungen, die den Kriegsgefangenen seiner Klasse zustehen, entzogen werden.
 
-0.515.112
+###### Art. 10
 
-Art. 13
-Personen, die einem Heere folgen, ohne ihm unmittelbar anzugehören, wie Kriegskorrespondenten, Zeitungsberichterstatter, Marketender und Lieferanten, haben,
-wenn sie in die Hand des Feindes geraten und diesem ihre Festhaltung zweckmässig
-erscheint, das Recht auf Behandlung als Kriegsgefangene, vorausgesetzt, dass sie
-sich im Besitz eines Ausweises der Militärbehörde des Heeres befinden, das sie
-begleiteten.
-Art. 14
-Beim Ausbruch der Feindseligkeiten wird in jedem der kriegführenden Staaten und
-eintretenden Falles in den neutralen Staaten, die Angehörige eines der Kriegführenden in ihr Gebiet aufgenommen haben, eine Auskunftstelle über die Kriegsgefangenen errichtet. Diese ist berufen, alle die Kriegsgefangenen betreffenden Anfragen zu
-beantworten, und erhält von den zuständigen Dienststellen alle Angaben über die
-Unterbringung und deren Wechsel, über Freilassungen gegen Ehrenwort, über
-Austausch, über Entweichungen, über Aufnahme in die Hospitäler und über Sterbefälle sowie sonstige Auskünfte, die nötig sind, um über jeden Kriegsgefangenen ein
-Personalblatt anzulegen und auf dem laufenden zu erhalten. Die Auskunftstelle
-verzeichnet auf diesem Personalblatte die Matrikelnummer, den Vor- und Zunamen,
-das Alter, den Heimatort, den Dienstgrad, den Truppenteil, die Verwundungen, den
-Tag und Ort der Gefangennahme, der Unterbringung, der Verwundungen und des
-Todes sowie alle besonderen Bemerkungen. Das Personalblatt wird nach dem Friedensschlusse der Regierung des anderen Kriegführenden übermittelt.
-Die Auskunftstelle sammelt ferner alle zum persönlichen Gebrauche dienenden
-Gegenstände, Wertsachen, Briefe usw., die auf den Schlachtfeldern gefunden oder
-von den gegen Ehrenwort entlassenen, ausgetauschten, entwichenen oder in Hospitälern oder Feldlazaretten gestorbenen Kriegsgefangenen hinterlassen werden, und
-stellt sie den Berechtigten zu.
-Art. 15
-Die Hilfsgesellschaften für Kriegsgefangene, die ordnungsmässig nach den Gesetzen
-ihres Landes gebildet worden sind und den Zweck verfolgen, die Vermittler der
-mildtätigen Nächstenhilfe zu sein, erhalten von den Kriegführenden für sich und ihre
-ordnungsmässig beglaubigten Agenten jede Erleichterung innerhalb der durch die
-militärischen Notwendigkeiten und die Verwaltungsvorschriften gezogenen Grenzen, um ihre menschenfreundlichen Bestrebungen wirksam ausführen zu können.
-Den Delegierten dieser Gesellschaften kann auf Grund einer ihnen persönlich von
-der Militärbehörde erteilten Erlaubnis und gegen die schriftliche Verpflichtung, sich
-allen von dieser etwa erlassenen Ordnungs- und Polizeivorschriften zu fügen, gestattet werden, an den Unterbringungsstellen sowie an den Rastorten der in die Heimat
-zurückkehrenden Gefangenen Liebesgaben zu verteilen.
+Kriegsgefangene können gegen Ehrenwort freigelassen werden, wenn die Gesetze ihres Landes sie dazu ermächtigen; sie sind alsdann bei ihrer persönlichen Ehre verbunden, die übernommenen Verpflichtungen sowohl ihrer eigenen Regierung als auch dem Staate gegenüber, der sie zu Kriegsgefangenen gemacht hat, gewissenhaft zu erfüllen.
 
-9
+Ihre Regierung ist in solchem Falle verpflichtet, keinerlei Dienste zu verlangen oder anzunehmen, die dem gegebenen Ehrenwort widersprechen.
 
-0.515.112
+###### Art. 11
 
-Gesetze und Gebräuche des Krieges
+Ein Kriegsgefangener kann nicht gezwungen werden, seine Freilassung gegen Ehrenwort anzunehmen; ebensowenig ist die feindliche Regierung verpflichtet, dem Antrag eines Kriegsgefangenen auf Entlassung gegen Ehrenwort zu entsprechen.
 
-Art. 16
-Die Auskunftstellen geniessen Portofreiheit. Briefe, Postanweisungen, Geldsendungen und Postpakete, die für die Kriegsgefangenen bestimmt sind oder von ihnen
-abgesandt werden, sind sowohl im Land der Aufgabe als auch im Bestimmungsland
-und in den Zwischenländern von allen Postgebühren befreit.
-Die als Liebesgaben und Beihilfen für Kriegsgefangene bestimmten Gegenstände
-sind von allen Eingangszöllen und anderen Gebühren sowie von den Frachtkosten
-auf Staatseisenbahnen befreit.
-Art. 17
-Die gefangenen Offiziere erhalten dieselbe Besoldung, wie sie den Offizieren gleichen Dienstgrades in dem Lande zusteht, wo sie gefangen gehalten werden; ihre
-Regierung ist zur Erstattung verpflichtet.
-Art. 18
-Den Kriegsgefangenen wird in der Ausübung ihrer Religion mit Einschluss der
-Teilnahme am Gottesdienst volle Freiheit gelassen unter der einzigen Bedingung,
-dass sie sich den Ordnungs- und Polizeivorschriften der Militärbehörden fügen.
-Art. 19
+###### Art. 12
+
+Jeder gegen Ehrenwort entlassene Kriegsgefangene, der gegen den Staat, dem gegenüber er die Ehrenverpflichtung eingegangen ist, oder gegen dessen Verbündete die Waffen trägt und wieder ergriffen wird, verliert das Recht der Behandlung als Kriegsgefangener und kann vor Gericht gestellt werden.
+
+###### Art. 13
+
+Personen, die einem Heere folgen, ohne ihm unmittelbar anzugehören, wie Kriegskorrespondenten, Zeitungsberichterstatter, Marketender und Lieferanten, haben, wenn sie in die Hand des Feindes geraten und diesem ihre Festhaltung zweckmässig erscheint, das Recht auf Behandlung als Kriegsgefangene, vorausgesetzt, dass sie sich im Besitz eines Ausweises der Militärbehörde des Heeres befinden, das sie begleiteten.
+
+###### Art. 14
+
+Beim Ausbruch der Feindseligkeiten wird in jedem der kriegführenden Staaten und eintretenden Falles in den neutralen Staaten, die Angehörige eines der Kriegführenden in ihr Gebiet aufgenommen haben, eine Auskunftstelle über die Kriegsgefangenen errichtet. Diese ist berufen, alle die Kriegsgefangenen betreffenden Anfragen zu beantworten, und erhält von den zuständigen Dienststellen alle Angaben über die Unterbringung und deren Wechsel, über Freilassungen gegen Ehrenwort, über Austausch, über Entweichungen, über Aufnahme in die Hospitäler und über Sterbefälle sowie sonstige Auskünfte, die nötig sind, um über jeden Kriegsgefangenen ein Personalblatt anzulegen und auf dem laufenden zu erhalten. Die Auskunftstelle verzeichnet auf diesem Personalblatte die Matrikelnummer, den Vor‑ und Zunamen, das Alter, den Heimatort, den Dienstgrad, den Truppenteil, die Verwundungen, den Tag und Ort der Gefangennahme, der Unterbringung, der Verwundungen und des Todes sowie alle besonderen Bemerkungen. Das Personalblatt wird nach dem Friedensschlusse der Regierung des anderen Kriegführenden übermittelt.
+
+Die Auskunftstelle sammelt ferner alle zum persönlichen Gebrauche dienenden Gegenstände, Wertsachen, Briefe usw., die auf den Schlachtfeldern gefunden oder von den gegen Ehrenwort entlassenen, ausgetauschten, entwichenen oder in Hospitälern oder Feldlazaretten gestorbenen Kriegsgefangenen hinterlassen werden, und stellt sie den Berechtigten zu.
+
+###### Art. 15
+
+Die Hilfsgesellschaften für Kriegsgefangene, die ordnungsmässig nach den Gesetzen ihres Landes gebildet worden sind und den Zweck verfolgen, die Vermittler der mildtätigen Nächstenhilfe zu sein, erhalten von den Kriegführenden für sich und ihre ordnungsmässig beglaubigten Agenten jede Erleichterung innerhalb der durch die militärischen Notwendigkeiten und die Verwaltungsvorschriften gezogenen Grenzen, um ihre menschenfreundlichen Bestrebungen wirksam ausführen zu können. Den Delegierten dieser Gesellschaften kann auf Grund einer ihnen persönlich von der Militärbehörde erteilten Erlaubnis und gegen die schriftliche Verpflichtung, sich allen von dieser etwa erlassenen Ordnungs‑ und Polizeivorschriften zu fügen, gestattet werden, an den Unterbringungsstellen sowie an den Rastorten der in die Heimat zurückkehrenden Gefangenen Liebesgaben zu verteilen.
+
+###### Art. 16
+
+Die Auskunftstellen geniessen Portofreiheit. Briefe, Postanweisungen, Geldsendungen und Postpakete, die für die Kriegsgefangenen bestimmt sind oder von ihnen abgesandt werden, sind sowohl im Land der Aufgabe als auch im Bestimmungsland und in den Zwischenländern von allen Postgebühren befreit.
+
+Die als Liebesgaben und Beihilfen für Kriegsgefangene bestimmten Gegenstände sind von allen Eingangszöllen und anderen Gebühren sowie von den Frachtkosten auf Staatseisenbahnen befreit.
+
+###### Art. 17
+
+Die gefangenen Offiziere erhalten dieselbe Besoldung, wie sie den Offizieren gleichen Dienstgrades in dem Lande zusteht, wo sie gefangen gehalten werden; ihre Regierung ist zur Erstattung verpflichtet.
+
+###### Art. 18
+
+Den Kriegsgefangenen wird in der Ausübung ihrer Religion mit Einschluss der Teilnahme am Gottesdienst volle Freiheit gelassen unter der einzigen Bedingung, dass sie sich den Ordnungs‑ und Polizeivorschriften der Militärbehörden fügen.
+
+###### Art. 19
+
 Die Testamente der Kriegsgefangenen werden unter denselben Bedingungen entgegengenommen oder errichtet wie die der Militärpersonen des eigenen Heeres.
+
 Das gleiche gilt für die Sterbeurkunden sowie für die Beerdigung von Kriegsgefangenen, wobei deren Dienstgrad und Rang zu berücksichtigen ist.
-Art. 20
-Nach dem Friedensschlusse sollen die Kriegsgefangenen binnen kürzester Frist in
-ihre Heimat entlassen werden.
 
-III. Kapitel
-Kranke und Verwundete
-Art. 21
-Die Pflichten der Kriegführenden in Ansehung der Behandlung von Kranken und
-Verwundeten bestimmen sich nach dem Genfer Abkommen.
+###### Art. 20
 
-10
+Nach dem Friedensschlusse sollen die Kriegsgefangenen binnen kürzester Frist in ihre Heimat entlassen werden.
 
-Abkommen von 1907
+### III. Kapitel Kranke und Verwundete
 
-0.515.112
+###### Art. 21
 
-II. Abschnitt
-Feindseligkeiten6
-1. Kapitel
-Mittel zur Schädigung des Feindes, Belagerungen und Beschiessungen
-Art. 22
-Die Kriegführenden haben kein unbeschränktes Recht in der Wahl der Mittel zur
-Schädigung des Feindes.
-Art. 23
-Abgesehen von den durch Sonderverträge aufgestellten Verboten, ist namentlich
-untersagt:
-a)
+Die Pflichten der Kriegführenden in Ansehung der Behandlung von Kranken und Verwundeten bestimmen sich nach dem Genfer Abkommen.
 
-die Verwendung von Gift oder vergifteten Waffen,
+## II. Abschnitt Feindseligkeiten<sup>[^6]</sup>
 
-b)
+### 1. Kapitel Mittel zur Schädigung des Feindes, Belagerungen und Beschiessungen
 
-die meuchlerische Tötung oder Verwundung von Angehörigen des feindlichen Volkes oder Heeres,
+###### Art. 22
 
-c)
+Die Kriegführenden haben kein unbeschränktes Recht in der Wahl der Mittel zur Schädigung des Feindes.
 
-die Tötung oder Verwundung eines die Waffen streckenden oder wehrlosen
-Feindes, der sich auf Gnade oder Ungnade ergeben hat,
+###### Art. 23
 
-d)
+Abgesehen von den durch Sonderverträge aufgestellten Verboten, ist namentlich untersagt:
 
-die Erklärung, dass kein Pardon gegeben wird,
+- a) die Verwendung von Gift oder vergifteten Waffen,
+- b) die meuchlerische Tötung oder Verwundung von Angehörigen des feindlichen Volkes oder Heeres,
+- c) die Tötung oder Verwundung eines die Waffen streckenden oder wehrlosen Feindes, der sich auf Gnade oder Ungnade ergeben hat,
+- d) die Erklärung, dass kein Pardon gegeben wird,
+- e) der Gebrauch von Waffen, Geschossen oder Stoffen, die geeignet sind, unnötige Leiden zu verursachen,
+- f) der Missbrauch der Parlamentärflagge, der Nationalflagge oder der militärischen Abzeichen oder der Uniform des Feindes sowie der besonderen Abzeichen des Genfer Abkommens,
+- g) die Zerstörung oder Wegnahme feindlichen Eigentums ausser in den Fällen, wo diese Zerstörung oder Wegnahme durch die Notwendigkeiten des Krieges dringend erheischt wird,
+- h) die Aufhebung oder zeitweilige Ausserkraftsetzung der Rechte und Forderungen von Angehörigen der Gegenpartei oder die Ausschliessung ihrer Klagbarkeit.
 
-e)
+Den Kriegführenden ist ebenfalls untersagt, Angehörige der Gegenpartei zur Teilnahme an den Kriegsunternehmungen gegen ihr Land zu zwingen; dies gilt auch für den Fall, dass sie vor Ausbruch des Krieges angeworben waren.
 
-der Gebrauch von Waffen, Geschossen oder Stoffen, die geeignet sind,
-unnötige Leiden zu verursachen,
+###### Art. 24
 
-f)
+Kriegslisten und die Anwendung der notwendigen Mittel, um sich Nachrichten über den Gegner und das Gelände zu verschaffen, sind erlaubt.
 
-der Missbrauch der Parlamentärflagge, der Nationalflagge oder der militärischen Abzeichen oder der Uniform des Feindes sowie der besonderen
-Abzeichen des Genfer Abkommens,
+###### Art. 25
 
-g)
-
-die Zerstörung oder Wegnahme feindlichen Eigentums ausser in den Fällen,
-wo diese Zerstörung oder Wegnahme durch die Notwendigkeiten des Krieges dringend erheischt wird,
-
-h)
-
-die Aufhebung oder zeitweilige Ausserkraftsetzung der Rechte und Forderungen von Angehörigen der Gegenpartei oder die Ausschliessung ihrer
-Klagbarkeit.
-
-Den Kriegführenden ist ebenfalls untersagt, Angehörige der Gegenpartei zur Teilnahme an den Kriegsunternehmungen gegen ihr Land zu zwingen; dies gilt auch für
-den Fall, dass sie vor Ausbruch des Krieges angeworben waren.
-Art. 24
-Kriegslisten und die Anwendung der notwendigen Mittel, um sich Nachrichten über
-den Gegner und das Gelände zu verschaffen, sind erlaubt.
-
-6
-
-Das Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten
-(SR 0.518.51) ergänzt diesen Abschnitt in den Beziehungen zwischen den vertragschliessenden Mächten (Art. 154 des erwähnten Abkommens).
-
-11
-
-0.515.112
-
-Gesetze und Gebräuche des Krieges
-
-Art. 25
 Es ist untersagt, unverteidigte Städte, Dörfer, Wohnstätten oder Gebäude, mit welchen Mitteln es auch sei, anzugreifen oder zu beschiessen.
-Art. 26
-Der Befehlshaber einer angreifenden Truppe soll vor Beginn der Beschiessung, den
-Fall eines Sturmangriffes ausgenommen, alles, was an ihm liegt, tun, um die Behörden davon zu benachrichtigen.
-Art. 27
-Bei Belagerungen und Beschiessungen sollen alle erforderlichen Vorkehrungen
-getroffen werden, um die dem Gottesdienste, der Kunst, der Wissenschaft und der
-Wohltätigkeit gewidmeten Gebäude, die geschichtlichen Denkmäler, die Hospitäler
-und Sammelplätze für Kranke und Verwundete soviel wie möglich zu schonen,
-vorausgesetzt, dass sie nicht gleichzeitig zu einem militärischen Zwecke Verwendung finden.
-Pflicht der Belagerten ist es, diese Gebäude oder Sammelplätze mit deutlichen
-besonderen Zeichen zu versehen und diese dem Belagerer vorher bekanntzugeben.
-Art. 28
-Es ist untersagt, Städte oder Ansiedlungen, selbst wenn sie im Sturme genommen
-sind, der Plünderung preiszugeben.
 
-II. Kapitel
-Spione
-Art. 29
-Als Spion gilt nur, wer heimlich oder unter falschem Vorwand in dem Operationsgebiet eines Kriegführenden Nachrichten einzieht oder einzuziehen sucht in der
-Absicht, sie der Gegenpartei mitzuteilen.
-Demgemäss sind Militärpersonen in Uniform, die in das Operationsgebiet des feindlichen Heeres eingedrungen sind, um sich Nachrichten zu verschaffen, nicht als
-Spione zu betrachten. Desgleichen gelten nicht als Spione: Militärpersonen und
-Nichtmilitärpersonen, die den ihnen erteilten Auftrag, Mitteilungen an ihr eigenes
-oder an das feindliche Heer zu überbringen, offen ausführen. Dahin gehören ebenfalls Personen, die in Luftschiffen befördert werden, um Mitteilungen zu überbringen oder um überhaupt Verbindungen zwischen den verschiedenen Teilen eines
-Heeres oder eines Gebiets aufrechtzuerhalten.
+###### Art. 26
 
-12
+Der Befehlshaber einer angreifenden Truppe soll vor Beginn der Beschiessung, den Fall eines Sturmangriffes ausgenommen, alles, was an ihm liegt, tun, um die Behörden davon zu benachrichtigen.
 
-Abkommen von 1907
+###### Art. 27
 
-0.515.112
+Bei Belagerungen und Beschiessungen sollen alle erforderlichen Vorkehrungen getroffen werden, um die dem Gottesdienste, der Kunst, der Wissenschaft und der Wohltätigkeit gewidmeten Gebäude, die geschichtlichen Denkmäler, die Hospitäler und Sammelplätze für Kranke und Verwundete soviel wie möglich zu schonen, vorausgesetzt, dass sie nicht gleichzeitig zu einem militärischen Zwecke Verwendung finden.
 
-Art. 30
-Der auf der Tat ertappte Spion darf nicht ohne vorausgegangenes Urteil bestraft
-werden.
-Art. 31
-Ein Spion, welcher zu dem Heere, dem er angehört, zurückgekehrt ist und später
-vom Feinde gefangen genommen wird, ist als Kriegsgefangener zu betrachten und
-kann für früher begangene Spionage nicht verantwortlich gemacht werden.
+Pflicht der Belagerten ist es, diese Gebäude oder Sammelplätze mit deutlichen besonderen Zeichen zu versehen und diese dem Belagerer vorher bekanntzugeben.
 
-III. Kapitel
-Parlamentäre
-Art. 32
-Als Parlamentär gilt, wer von einem der Kriegführenden bevollmächtigt ist, mit dem
-anderen in Unterhandlungen zu treten, und sich mit der weissen Fahne zeigt. Er hat
-Anspruch auf Unverletzlichkeit, ebenso der ihn begleitende Trompeter, Hornist oder
-Trommler, Fahnenträger und Dolmetscher.
-Art. 33
-Der Befehlshaber, zu dem ein Parlamentär gesandt wird, ist nicht verpflichtet, ihn
-unter allen Umständen zu empfangen.
-Er kann alle erforderlichen Massregeln ergreifen, um den Parlamentär zu verhindern,
-seine Sendung zur Einziehung von Nachrichten zu benutzen.
-Er ist berechtigt, bei vorkommendem Missbrauch den Parlamentär zeitweilig
-zurückzuhalten.
-Art. 34
-Der Parlamentär verliert seinen Anspruch auf Unverletzlichkeit, wenn der bestimmte, unwiderlegbare Beweis vorliegt, dass er seine bevorrechtigte Stellung dazu
-benutzt hat, um Verrat zu üben oder dazu anzustiften.
+###### Art. 28
 
-IV. Kapitel
-Kapitulationen
-Art. 35
-Die zwischen den abschliessenden Parteien vereinbarten Kapitulationen sollen den
-Forderungen der militärischen Ehre Rechnung tragen.
-Einmal abgeschlossen, sollen sie von beiden Parteien gewissenhaft beobachtet
-werden.
+Es ist untersagt, Städte oder Ansiedlungen, selbst wenn sie im Sturme genommen sind, der Plünderung preiszugeben.
 
-13
+### II. Kapitel Spione
 
-0.515.112
+###### Art. 29
 
-Gesetze und Gebräuche des Krieges
+Als Spion gilt nur, wer heimlich oder unter falschem Vorwand in dem Operationsgebiet eines Kriegführenden Nachrichten einzieht oder einzuziehen sucht in der Absicht, sie der Gegenpartei mitzuteilen.
 
-V. Kapitel: Waffenstillstand
-Art. 36
-Der Waffenstillstand unterbricht die Kriegsunternehmungen kraft eines wechselseitigen Übereinkommens der Kriegsparteien. Ist eine bestimmte Dauer nicht vereinbart worden, so können die Kriegsparteien jederzeit die Feindseligkeiten wieder
-aufnehmen, doch nur unter der Voraussetzung, dass der Feind, gemäss den Bedingungen des Waffenstillstandes, rechtzeitig benachrichtigt wird.
-Art. 37
-Der Waffenstillstand kann ein allgemeiner oder ein örtlich begrenzter sein. Der
-erstere unterbricht die Kriegsunternehmungen der kriegführenden Staaten allenthalben, der letztere nur für bestimmte Teile der kriegführenden Heere und innerhalb
-eines bestimmten Bereichs.
-Art. 38
-Der Waffenstillstand muss in aller Form und rechtzeitig den zuständigen Behörden
-und den Truppen bekanntgemacht werden. Die Feindseligkeiten sind sofort nach der
-Bekanntmachung oder zu dem festgesetzten Zeitpunkt einzustellen.
-Art. 39
-Es ist Sache der abschliessenden Parteien, in den Bedingungen des Waffenstillstandes festzusetzen, welche Beziehungen sie auf dem Kriegsschauplatze untereinander
-und mit der Bevölkerung unterhalten können.
-Art. 40
-Jede schwere Verletzung des Waffenstillstandes durch eine der Parteien gibt der
-andern das Recht, ihn zu kündigen und in dringenden Fällen sogar die Feindseligkeiten unverzüglich wieder aufzunehmen.
-Art. 41
-Die Verletzung der Bedingungen des Waffenstillstandes durch Privatpersonen, die
-aus eigenem Antrieb handeln, gibt nur das Recht, die Bestrafung der Schuldigen und
-gegebenenfalls einen Ersatz für den erlittenen Schaden zu fordern.
+Demgemäss sind Militärpersonen in Uniform, die in das Operationsgebiet des feindlichen Heeres eingedrungen sind, um sich Nachrichten zu verschaffen, nicht als Spione zu betrachten. Desgleichen gelten nicht als Spione: Militärpersonen und Nichtmilitärpersonen, die den ihnen erteilten Auftrag, Mitteilungen an ihr eigenes oder an das feindliche Heer zu überbringen, offen ausführen. Dahin gehören ebenfalls Personen, die in Luftschiffen befördert werden, um Mitteilungen zu überbringen oder um überhaupt Verbindungen zwischen den verschiedenen Teilen eines Heeres oder eines Gebiets aufrechtzuerhalten.
 
-14
+###### Art. 30
 
-Abkommen von 1907
+Der auf der Tat ertappte Spion darf nicht ohne vorausgegangenes Urteil bestraft werden.
 
-0.515.112
+###### Art. 31
 
-III. Abschnitt:
-Militärische Gewalt auf besetztem feindlichen Gebiete7
-Art. 42
-Ein Gebiet gilt als besetzt, wenn es sich tatsächlich in der Gewalt des feindlichen
-Heeres befindet.
-Die Besetzung erstreckt sich nur auf die Gebiete, wo diese Gewalt hergestellt ist und
-ausgeübt werden kann.
-Art. 43
-Nachdem die gesetzmässige Gewalt tatsächlich in die Hände des Besetzenden übergegangen ist, hat dieser alle von ihm abhängenden Vorkehrungen zu treffen, um
-nach Möglichkeit die öffentliche Ordnung und das öffentliche Leben wiederherzustellen und aufrechtzuerhalten, und zwar, soweit kein zwingendes Hindernis besteht,
-unter Beachtung der Landesgesetze.
-Art. 44
-Einem Kriegführenden ist es untersagt, die Bevölkerung eines besetzten Gebiets zu
-zwingen, Auskünfte über das Heer des anderen Kriegführenden oder über dessen
-Verteidigungsmittel zu geben.
-Art. 45
+Ein Spion, welcher zu dem Heere, dem er angehört, zurückgekehrt ist und später vom Feinde gefangen genommen wird, ist als Kriegsgefangener zu betrachten und kann für früher begangene Spionage nicht verantwortlich gemacht werden.
+
+### III. Kapitel Parlamentäre
+
+###### Art. 32
+
+Als Parlamentär gilt, wer von einem der Kriegführenden bevollmächtigt ist, mit dem anderen in Unterhandlungen zu treten, und sich mit der weissen Fahne zeigt. Er hat Anspruch auf Unverletzlichkeit, ebenso der ihn begleitende Trompeter, Hornist oder Trommler, Fahnenträger und Dolmetscher.
+
+###### Art. 33
+
+Der Befehlshaber, zu dem ein Parlamentär gesandt wird, ist nicht verpflichtet, ihn unter allen Umständen zu empfangen.
+
+Er kann alle erforderlichen Massregeln ergreifen, um den Parlamentär zu verhindern, seine Sendung zur Einziehung von Nachrichten zu benutzen.
+
+Er ist berechtigt, bei vorkommendem Missbrauch den Parlamentär zeitweilig zurückzuhalten.
+
+###### Art. 34
+
+Der Parlamentär verliert seinen Anspruch auf Unverletzlichkeit, wenn der bestimmte, unwiderlegbare Beweis vorliegt, dass er seine bevorrechtigte Stellung dazu benutzt hat, um Verrat zu üben oder dazu anzustiften.
+
+### IV. Kapitel Kapitulationen
+
+###### Art. 35
+
+Die zwischen den abschliessenden Parteien vereinbarten Kapitulationen sollen den Forderungen der militärischen Ehre Rechnung tragen.
+
+Einmal abgeschlossen, sollen sie von beiden Parteien gewissenhaft beobachtet werden.
+
+### V. Kapitel: Waffenstillstand
+
+###### Art. 36
+
+Der Waffenstillstand unterbricht die Kriegsunternehmungen kraft eines wechselseitigen Übereinkommens der Kriegsparteien. Ist eine bestimmte Dauer nicht vereinbart worden, so können die Kriegsparteien jederzeit die Feindseligkeiten wieder aufnehmen, doch nur unter der Voraussetzung, dass der Feind, gemäss den Bedingungen des Waffenstillstandes, rechtzeitig benachrichtigt wird.
+
+###### Art. 37
+
+Der Waffenstillstand kann ein allgemeiner oder ein örtlich begrenzter sein. Der erstere unterbricht die Kriegsunternehmungen der kriegführenden Staaten allenthalben, der letztere nur für bestimmte Teile der kriegführenden Heere und innerhalb eines bestimmten Bereichs.
+
+###### Art. 38
+
+Der Waffenstillstand muss in aller Form und rechtzeitig den zuständigen Behörden und den Truppen bekanntgemacht werden. Die Feindseligkeiten sind sofort nach der Bekanntmachung oder zu dem festgesetzten Zeitpunkt einzustellen.
+
+###### Art. 39
+
+Es ist Sache der abschliessenden Parteien, in den Bedingungen des Waffenstillstandes festzusetzen, welche Beziehungen sie auf dem Kriegsschauplatze untereinander und mit der Bevölkerung unterhalten können.
+
+###### Art. 40
+
+Jede schwere Verletzung des Waffenstillstandes durch eine der Parteien gibt der andern das Recht, ihn zu kündigen und in dringenden Fällen sogar die Feindseligkeiten unverzüglich wieder aufzunehmen.
+
+###### Art. 41
+
+Die Verletzung der Bedingungen des Waffenstillstandes durch Privatpersonen, die aus eigenem Antrieb handeln, gibt nur das Recht, die Bestrafung der Schuldigen und gegebenenfalls einen Ersatz für den erlittenen Schaden zu fordern.
+
+## III. Abschnitt: Militärische Gewalt auf besetztem feindlichen Gebiete<sup>[^7]</sup>
+
+###### Art. 42
+
+Ein Gebiet gilt als besetzt, wenn es sich tatsächlich in der Gewalt des feindlichen Heeres befindet.
+
+Die Besetzung erstreckt sich nur auf die Gebiete, wo diese Gewalt hergestellt ist und ausgeübt werden kann.
+
+###### Art. 43
+
+Nachdem die gesetzmässige Gewalt tatsächlich in die Hände des Besetzenden übergegangen ist, hat dieser alle von ihm abhängenden Vorkehrungen zu treffen, um nach Möglichkeit die öffentliche Ordnung und das öffentliche Leben wiederherzustellen und aufrechtzuerhalten, und zwar, soweit kein zwingendes Hindernis besteht, unter Beachtung der Landesgesetze.
+
+###### Art. 44
+
+Einem Kriegführenden ist es untersagt, die Bevölkerung eines besetzten Gebiets zu zwingen, Auskünfte über das Heer des anderen Kriegführenden oder über dessen Verteidigungsmittel zu geben.
+
+###### Art. 45
+
 Es ist untersagt, die Bevölkerung eines besetzten Gebiets zu zwingen, der feindlichen Macht den Treueid zu leisten.
-Art. 46
-Die Ehre und die Rechte der Familie, das Leben der Bürger und das Privateigentum
-sowie die religiösen Überzeugungen und gottesdienstlichen Handlungen sollen
-geachtet werden.
+
+###### Art. 46
+
+Die Ehre und die Rechte der Familie, das Leben der Bürger und das Privateigentum sowie die religiösen Überzeugungen und gottesdienstlichen Handlungen sollen geachtet werden.
+
 Das Privateigentum darf nicht eingezogen werden.
-Art. 47
+
+###### Art. 47
+
 Die Plünderung ist ausdrücklich untersagt.
-Art. 48
-Erhebt der Besetzende in dem besetzten Gebiete die zugunsten des Staates bestehenden Abgaben, Zölle und Gebühren, so soll er es möglichst nach Massgabe der für die
-7
 
-Das Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten
-(SR 0.518.51) ergänzt diesen Abschnitt in den Beziehungen zwischen den vertragschliessenden Mächten (Art. 154 des erwähnten Abkommens).
+###### Art. 48
 
-15
+Erhebt der Besetzende in dem besetzten Gebiete die zugunsten des Staates bestehenden Abgaben, Zölle und Gebühren, so soll er es möglichst nach Massgabe der für die Ansetzung und Verteilung geltenden Vorschriften tun; es erwächst damit für ihn die Verpflichtung, die Kosten der Verwaltung des besetzten Gebiets in dem Umfange zu tragen, wie die gesetzmässige Regierung hierzu verpflichtet war.
 
-0.515.112
+###### Art. 49
 
-Gesetze und Gebräuche des Krieges
+Erhebt der Besetzende in dem besetzten Gebiet ausser den im vorstehenden Artikel bezeichneten Abgaben andere Auflagen in Geld, so darf dies nur zur Deckung der Bedürfnisse des Heeres oder der Verwaltung dieses Gebiets geschehen.
 
-Ansetzung und Verteilung geltenden Vorschriften tun; es erwächst damit für ihn die
-Verpflichtung, die Kosten der Verwaltung des besetzten Gebiets in dem Umfange zu
-tragen, wie die gesetzmässige Regierung hierzu verpflichtet war.
-Art. 49
-Erhebt der Besetzende in dem besetzten Gebiet ausser den im vorstehenden Artikel
-bezeichneten Abgaben andere Auflagen in Geld, so darf dies nur zur Deckung der
-Bedürfnisse des Heeres oder der Verwaltung dieses Gebiets geschehen.
-Art. 50
-Keine Strafe in Geld oder anderer Art darf über eine ganze Bevölkerung wegen der
-Handlungen Einzelner verhängt werden, für welche die Bevölkerung nicht als mitverantwortlich angesehen werden kann.
-Art. 51
+###### Art. 50
+
+Keine Strafe in Geld oder anderer Art darf über eine ganze Bevölkerung wegen der Handlungen Einzelner verhängt werden, für welche die Bevölkerung nicht als mitverantwortlich angesehen werden kann.
+
+###### Art. 51
+
 Zwangsauflagen können nur auf Grund eines schriftlichen Befehls und unter Verantwortlichkeit eines selbständig kommandierenden Generals erhoben werden.
-Die Erhebung soll soviel wie möglich nach den Vorschriften über die Ansetzung und
-Verteilung der bestehenden Abgaben erfolgen.
+
+Die Erhebung soll soviel wie möglich nach den Vorschriften über die Ansetzung und Verteilung der bestehenden Abgaben erfolgen.
+
 Über jede auferlegte Leistung wird den Leistungspflichtigen eine Empfangsbestätigung erteilt.
-Art. 52
-Naturalleistungen und Dienstleistungen können von Gemeinden oder Einwohnern
-nur für die Bedürfnisse des Besetzungsheers gefordert werden. Sie müssen im Verhältnisse zu den Hilfsquellen des Landes stehen und solcher Art sein, dass sie nicht
-für die Bevölkerung die Verpflichtung enthalten, an Kriegsunternehmungen gegen
-ihr Vaterland teilzunehmen.
-Derartige Natural- und Dienstleistungen können nur mit Ermächtigung des Befehlshabers der besetzten Örtlichkeit gefordert werden.
-Die Naturalleistungen sind soviel wie möglich bar zu bezahlen. Andernfalls sind
-dafür Empfangsbestätigungen auszustellen; die Zahlung der geschuldeten Summen
-soll möglichst bald bewirkt werden.
-Art. 53
-Das ein Gebiet besetzende Heer kann nur mit Beschlag belegen: das bare Geld und
-die Wertbestände des Staates sowie die dem Staate zustehenden eintreibbaren Forderungen, die Waffenniederlagen, Beförderungsmittel, Vorratshäuser und Lebensmittelvorräte sowie überhaupt alles bewegliche Eigentum des Staates, das geeignet ist,
-den Kriegsunternehmungen zu dienen.
 
-16
+###### Art. 52
 
-Abkommen von 1907
+Naturalleistungen und Dienstleistungen können von Gemeinden oder Einwohnern nur für die Bedürfnisse des Besetzungsheers gefordert werden. Sie müssen im Verhältnisse zu den Hilfsquellen des Landes stehen und solcher Art sein, dass sie nicht für die Bevölkerung die Verpflichtung enthalten, an Kriegsunternehmungen gegen ihr Vaterland teilzunehmen.
 
-0.515.112
+Derartige Natural‑ und Dienstleistungen können nur mit Ermächtigung des Befehlshabers der besetzten Örtlichkeit gefordert werden.
 
-Alle Mittel, die zu Lande, zu Wasser und in der Luft zur Weitergabe von Nachrichten und zur Beförderung von Personen oder Sachen dienen, mit Ausnahme der durch
-das Seerecht geregelten Fälle, sowie die Waffenniederlagen und überhaupt jede Art
-von Kriegsvorräten können, selbst wenn sie Privatpersonen gehören, mit Beschlag
-belegt werden. Sie müssen aber zurückgegeben werden; die Entschädigungen sind
-beim Friedensschluss zu regeln.
-Art. 54
-Die unterseeischen Kabel, die ein besetztes Gebiet mit einem neutralen Gebiete
-verbinden, dürfen nur im Falle unbedingter Notwendigkeit mit Beschlag belegt oder
-zerstört werden. Sie müssen gleichfalls zurückgegeben und die Entschädigungen
-beim Friedensschluss geregelt werden.
-Art. 55
-Der besetzende Staat hat sich nur als Verwalter und Nutzniesser der öffentlichen
-Gebäude, Liegenschaften, Wälder und landwirtschaftlichen Betriebe zu betrachten,
-die dem feindlichen Staate gehören und sich in dem besetzten Gebiete befinden. Er
-soll den Bestand dieser Güter erhalten und sie nach den Regeln des Niessbrauchs
-verwalten.
-Art. 56
-Das Eigentum der Gemeinden und der dem Gottesdienste, der Wohltätigkeit, dem
-Unterrichte, der Kunst und der Wissenschaft gewidmeten Anstalten, auch wenn
-diese dem Staate gehören, ist als Privateigentum zu behandeln.
-Jede Beschlagnahme, jede absichtliche Zerstörung oder Beschädigung von derartigen Anlagen, von geschichtlichen Denkmälern oder von Werken der Kunst und
-Wissenschaft ist untersagt und soll geahndet werden.
+Die Naturalleistungen sind soviel wie möglich bar zu bezahlen. Andernfalls sind dafür Empfangsbestätigungen auszustellen; die Zahlung der geschuldeten Summen soll möglichst bald bewirkt werden.
 
-17
+###### Art. 53
 
-0.515.112
+Das ein Gebiet besetzende Heer kann nur mit Beschlag belegen: das bare Geld und die Wertbestände des Staates sowie die dem Staate zustehenden eintreibbaren Forderungen, die Waffenniederlagen, Beförderungsmittel, Vorratshäuser und Lebensmittelvorräte sowie überhaupt alles bewegliche Eigentum des Staates, das geeignet ist, den Kriegsunternehmungen zu dienen.
 
-Gesetze und Gebräuche des Krieges
+Alle Mittel, die zu Lande, zu Wasser und in der Luft zur Weitergabe von Nachrichten und zur Beförderung von Personen oder Sachen dienen, mit Ausnahme der durch das Seerecht geregelten Fälle, sowie die Waffenniederlagen und überhaupt jede Art von Kriegsvorräten können, selbst wenn sie Privatpersonen gehören, mit Beschlag belegt werden. Sie müssen aber zurückgegeben werden; die Entschädigungen sind beim Friedensschluss zu regeln.
 
-Geltungsbereich des Abkommens am 1. April 1986
-Vertragsstaaten
+###### Art. 54
 
-Ratifikation oder
-Beitritt
-Nachfolgeerkl. (N)
+Die unterseeischen Kabel, die ein besetztes Gebiet mit einem neutralen Gebiete verbinden, dürfen nur im Falle unbedingter Notwendigkeit mit Beschlag belegt oder zerstört werden. Sie müssen gleichfalls zurückgegeben und die Entschädigungen beim Friedensschluss geregelt werden.
 
-Äthiopien
-5. August
-1935
-Belgien
-8. August
-1910
-Bolivien
-27. November 1909
-Brasilien
-5. Januar
-1914
-China
-10. Mai
-1916
-Dänemark
-27. November 1909
-Deutschland*
-27. November 1909
-Dominikanische Republik
-16. Mai
-1958
-EI Salvador
-27. November 1909
-Fidschi
-26. Januar
-1973 N
-Finnland
-9. Juni
-1922
-Frankreich
-7. Oktober
-1910
-Grossbritannien
-27. November 1909
-Guatemala
-13. April
-1910
-Haiti
-2. Februar
-1910
-Japan*
-13. Dezember 1911
-Kuba
-22. Februar
-1912
-Liberia
-4. Februar
-1914
-Luxemburg
-5. September 1912
-Mexiko
-27. November 1909
-Nicaragua
-16. Dezember 1909
-Niederlande
-27. November 1909
-Norwegen
-19. September 1910
-Österreich*
-27. November 1909
-Panama
-11. September 1911
-Polen
-7. Mai
-1925
-Portugal
-13. April
-1911
-Rumänien
-1. März
-1912
-Schweden
-27. November 1909
-Schweiz
-12. Mai
-1910
-Sowjetunion*
-27. November 1909
-Südafrika
-10. März
-1978 N
-Thailand
-12. März
-1910
-Ungarn*
-27. November 1909
-Vereinigte Staaten von Amerika 27. November 1909
-*
+###### Art. 55
 
-18
+Der besetzende Staat hat sich nur als Verwalter und Nutzniesser der öffentlichen Gebäude, Liegenschaften, Wälder und landwirtschaftlichen Betriebe zu betrachten, die dem feindlichen Staate gehören und sich in dem besetzten Gebiete befinden. Er soll den Bestand dieser Güter erhalten und sie nach den Regeln des Niessbrauchs verwalten.
 
-Vorbehalte siehe hiernach.
+###### Art. 56
 
-Inkrafttreten
+Das Eigentum der Gemeinden und der dem Gottesdienste, der Wohltätigkeit, dem Unterrichte, der Kunst und der Wissenschaft gewidmeten Anstalten, auch wenn diese dem Staate gehören, ist als Privateigentum zu behandeln.
 
-4. Oktober
-7. Oktober
-26. Januar
-6. März
-9. Juli
-26. Januar
-26. Januar
-15. Juli
-26. Januar
-10. Oktober
-8. August
-6. Dezember
-26. Januar
-12. Juni
-3. April
-11. Februar
-22. April
-5. April
-4. November
-26. Januar
-14. Februar
-26. Januar
-18. November
-26. Januar
-10. November
-6. Juli
-12. Juni
-30. April
-26. Januar
-11. Juli
-26. Januar
-31. Mai
-11. Mai
-26. Januar
-26. Januar
+Jede Beschlagnahme, jede absichtliche Zerstörung oder Beschädigung von derartigen Anlagen, von geschichtlichen Denkmälern oder von Werken der Kunst und Wissenschaft ist untersagt und soll geahndet werden.
 
-1935
-1910
-1910
-1914
-1917
-1910
-1910
-1958
-1910
-1970
-1922
-1910
-1910
-1910
-1910
-1912
-1912
-1914
-1912
-1910
-1910
-1910
-1910
-1910
-1911
-1925
-1911
-1912
-1910
-1910
-1910
-1910
-1910
-1910
-1910
+Geltungsbereich des Abkommens am 29. Juni 2015
 
-Abkommen von 1907
+| Vertragsstaaten | Ratifikation oder<br>Beitritt (B)<br>Nachfolgeerkl. (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Äthiopien | 5. August | 1935 B | 4. Oktober | 1935 |
+| Belgien | 8. August | 1910 | 7. Oktober | 1910 |
+| Bolivien | 27. November | 1909 | 26. Januar | 1910 |
+| Brasilien | 5. Januar | 1914 | 6. März | 1914 |
+| China | 10. Mai | 1916 B | 9. Juli | 1917 |
+| Dänemark | 27. November | 1909 | 26. Januar | 1910 |
+| Deutschland | 27. November | 1909 | 26. Januar | 1910 |
+| Dominikanische Republik | 16. Mai | 1958 | 15. Juli | 1958 |
+| EI Salvador | 27. November | 1909 | 26. Januar | 1910 |
+| Fidschi | 26. Januar | 1973 N | 10. Oktober | 1970 |
+| Finnland | 9. Juni | 1922 B | 8. August | 1922 |
+| Frankreich | 7. Oktober | 1910 | 6. Dezember | 1910 |
+| Guatemala | 13. April | 1910 | 12. Juni | 1910 |
+| Haiti | 2. Februar | 1910 | 3. April | 1910 |
+| Indien | 29. Juli | 1950 N | 15. August | 1947 |
+| Island | 8. Dezember | 1955 N | 17. Juni | 1944 |
+| Japan | 13. Dezember | 1911 | 11. Februar | 1912 |
+| Kanada* | 27. November | 1909 | 26. Januar | 1910 |
+| Kuba | 22. Februar | 1912 | 22. April | 1912 |
+| Laos | 18. Juli | 1955 N | 18. Juli | 1955 |
+| Liberia | 4. Februar | 1914 B | 5. April | 1914 |
+| Luxemburg | 5. September | 1912 | 4. November | 1912 |
+| Mexiko | 27. November | 1909 | 26. Januar | 1910 |
+| Nicaragua | 16. Dezember | 1909 B | 14. Februar | 1910 |
+| Niederlande Aruba Curaçao Karibische Gebiete (Bonaire, Sint Eustatius und Saba) Sint Maarten | 27. November 27. November 27. November 27. November | 1909 1909 1909 1909 | 26. Januar 26. Januar 26. Januar 26. Januar | 1910 1910 1910 1910 |
+| Norwegen | 19. September | 1910 | 18. November | 1910 |
+| Österreich | 27. November | 1909 | 26. Januar | 1910 |
+| Pakistan | 5. August | 1950 N | 15. August | 1947 |
+| Palästina | 2. April | 2014 B | 1. Juni | 2014 |
+| Panama | 11. September | 1911 | 10. November | 1911 |
+| Polen | 7. Mai | 1925 B | 6. Juli | 1925 |
+| Portugal | 13. April | 1911 | 12. Juni | 1911 |
+| Rumänien | 1. März | 1912 | 30. April | 1912 |
+| Russland* | 27. November | 1909 | 26. Januar | 1910 |
+| Schweden | 27. November | 1909 | 26. Januar | 1910 |
+| Schweiz | 12. Mai | 1910 | 11. Juli | 1910 |
+| Sowjetunion* | 27. November | 1909 | 26. Januar | 1910 |
+| Südafrika | 10. März | 1978 N | 31. Mai | 1910 |
+| Thailand | 12. März | 1910 | 11. Mai | 1910 |
+| Ungarn* | 27. November | 1909 | 26. Januar | 1910 |
+| Ukraine | 29. Mai | 2015 N | 24. August | 1991 |
+| Vereinigtes Königreich | 27. November | 1909 | 26. Januar | 1910 |
+| Vereinigte Staaten* | 27. November | 1909 | 26. Januar | 1910 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Niederländischen Regierung: https://treatydatabase.overheid.nl/eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 
-0.515.112
-
-Vorbehalte
-Deutschland
-Mit folgendem Vorbehalt zu Art. 44 der Anlage:
-«Die deutsche Delegation kann den Art. 44a8 nicht annehmen, und ich erlaube mir
-mit einigen Worten unsere ablehnende Haltung zu begründen. Der Art. 22a9, der auf
-deutschen Vorschlag hin eingefügt wurde, lautet:
-‹Den Kriegführenden ist es untersagt, Angehörige der Gegenpartei zur Teilnahme an
-den Kriegsunternehmungen gegen ihr Land zu zwingen; dies gilt auch für den Fall,
-dass sie vor Ausbruch des Krieges angeworben waren.›
-Man muss zugeben, dass die Worte ‹Teilnahme an den Kriegsunternehmungen›
-verschieden ausgelegt werden können. Eine genauere Umschreibung erscheint uns
-aber unmöglich. Wenn man die auf Grund von Art. 22a10 verbotenen Handlungen
-genauer umschreiben will, wie dies Art. 44a11 möchte, besteht die Gefahr, dass
-dadurch entweder die Freiheit zu militärischen Handlungen über das richtige Mass
-hinaus eingeengt wird, oder aber, dass man zu einer Auslegung kommt, wonach
-dann gemäss dem Sprichwort «qui dicit de uno negat de altro» alle Handlungen
-erlaubt wären, die im Abkommen nicht ausdrücklich verboten werden. Wir wollen
-weder das eine noch das andere. Auf keinen Fall könnten wir eine Auslegung annehmen, durch die tatsächlich der Gedanke der Menschlichkeit und Zivilisation
-bedeutend abgeschwächt werden könnte. Von jenem Gedanken aber liessen wir uns
-leiten, als wir den Art. 22a12 vorschlugen. Aus diesen Gründen werden wir gegen
-den Art. 44a13 stimmen.» (Übersetzung des französischen Originaltextes)
-Japan
-Unter Vorbehalt von Art. 44 der Anlage.
-Österreich
-Mit folgendem Vorbehalt zu Art. 44 der Anlage:
-«Nachdem die Delegation von Österreich-Ungarn den neuen Art. 22a14 unter der
-Bedingung angenommen hat, dass Art. 44 der heute geltenden Übereinkunft15
-8
-9
-10
-11
-12
-13
-14
-15
-
-Es handelt sich um Art. 44a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 44.
-Es handelt sich um Art. 22a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 23 Abs. 2.
-Es handelt sich um Art. 22a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 23 Abs. 2.
-Es handelt sich um Art. 44a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 44.
-Es handelt sich um Art. 22a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 23 Abs. 2.
-Es handelt sich um Art. 44a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 44.
-Es handelt sich um Art. 22a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 23 Abs. 2.
-Gemeint ist Art. 44 des R vom 29. Juli 1899 betreffend die Gesetze und Gebräuche des
-Landkriegs (SR 0.5 15.111 Beilage).
-
-19
-
-0.515.112
-
-Gesetze und Gebräuche des Krieges
-
-unverändert beibehalten werde, kann sie dem von der Zweiten Kommission vorgeschlagenen Art. 44a16 nicht zustimmen.» (Übersetzung des französischen Originaltextes)
-Sowjetunion
-Mit folgendem Vorbehalt zu Art. 44 der Anlage:
-«Die russische Delegation hat die Ehre, zu erklären, dass sie, nachdem sie den
-neuen, von der deutschen Delegation vorgeschlagenen Art. 22a17 in der Meinung
-angenommen hat, er ersetze den heutigen Art. 44 des Reglementes von 189918,
-Vorbehalte anbringt in bezug auf die neue Fassung des erwähnten Art. 44a19 Übersetzung des französischen Originaltextes)
-Ungarn
-Gleicher Vorbehalt wie Österreich.
-
-16
-17
-18
-19
-
-20
-
-Es handelt sich um Art. 44a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 44.
-Es handelt sich um Art. 22a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 23 Abs. 2.
-SR 0.515.111 Beilage
-Es handelt sich um Art. 44a des Entwurfes. In der endgültigen Fassung hiervor ist es
-Art. 44
+[^1]: Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
+[^2]: Sogenanntes IV. Abkommen der Haager Friedenskonferenz von 1907. Die Schlussakte dieser Konferenz siehe in SR 0.193.212 am Schluss.
+[^3]: BS 11 229
+[^4]: SR 0.515.111
+[^5]: Die Genfer Abkommen von 1929 (SR 0.518.41 Art. 89) und von 1949 (SR 0.518.42 Art. 135) über die Behandlung der Kriegsgefangenen ergänzen dieses Kapitel in den Beziehungen zwischen den vertragschliessenden Mächten.
+[^6]: Das Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten (SR 0.518.51) ergänzt diesen Abschnitt in den Beziehungen zwischen den vertragschliessenden Mächten (Art. 154 des erwähnten Abkommens).
+[^7]: Das Genfer Abk. vom 12. Aug. 1949 über den Schutz von Zivilpersonen in Kriegszeiten (SR 0.518.51) ergänzt diesen Abschnitt in den Beziehungen zwischen den vertragschliessenden Mächten (Art. 154 des erwähnten Abkommens).
