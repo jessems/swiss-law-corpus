@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Zusatzprotokoll vom 8. Dezember 2005 zu den Genfer Abkommen vom 12. August 1949 über die Annahme eines zusätzlichen Schutzzeichens (Protokoll III)"
 lang: "de"
-version: "2014-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20140718/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20140718-de-pdf-a.pdf"
+version: "2015-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20150630/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20150630-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Juli 2006
 In Kraft getreten für die Schweiz am 14. Januar 2007
 
-(Stand am 18. Juli 2014)
+(Stand am 30. Juni 2015)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -37,11 +37,12 @@ Vertragsparteien nicht berührt, die Zeichen weiter zu verwenden, die sie in Üb
 Genfer Abkommen und ihre Zusatzprotokolle geschützten Personen und Objekte aus
 dem Schutz ergibt, den ihnen das Völkerrecht gewährt, und nicht von der Verwendung der Schutzzeichen, Kennzeichen oder Erkennungssignale abhängig ist,
 (PP5) unter Betonung der Tatsache, dass den Schutzzeichen keine religiöse, ethnische, rassische, regionale oder politische Bedeutung zukommen soll,
-
+(PP6) unter Hervorhebung der Notwendigkeit, die uneingeschränkte Einhaltung der
+Verpflichtungen zu gewährleisten, die mit den durch die Genfer Abkommen und,
+soweit anwendbar, ihre Zusatzprotokolle anerkannten Schutzzeichen verbunden sind,
 AS 2007 189; BBl 2006 1929
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden
-Ausgabe dieser Sammlung.
+Übersetzung des französischen Originaltexts.
 2
 Art. 1 Abs. 1 des BB vom 24. März 2006 (AS 2007 185)
 3
@@ -61,9 +62,6 @@ SR 0.518.522
 
 Schutz der Kriegsopfer
 
-(PP6) unter Hervorhebung der Notwendigkeit, die uneingeschränkte Einhaltung der
-Verpflichtungen zu gewährleisten, die mit den durch die Genfer Abkommen und,
-soweit anwendbar, ihre Zusatzprotokolle anerkannten Schutzzeichen verbunden sind,
 (PP7) eingedenk dessen, dass Artikel 44 des I. Genfer Abkommens zwischen der
 Verwendung der Schutzzeichen zum Schutz und ihrer Verwendung zur Bezeichnung
 unterscheidet,
@@ -101,13 +99,14 @@ im Anhang zu diesem Protokoll. In diesem Protokoll wird dieses Schutzzeichen als
 «Zeichen des III. Protokolls» bezeichnet.
 3. Die Bedingungen für die Verwendung und Achtung des Zeichens des III. Protokolls sind die gleichen wie die durch die Genfer Abkommen und, soweit anwendbar,
 die Zusatzprotokolle von 1977 für die Schutzzeichen festgelegten Bedingungen.
+4. Die Sanitätsdienste und das Seelsorgepersonal der Streitkräfte der Hohen Vertragsparteien können alle in Absatz 1 bezeichneten Schutzzeichen unbeschadet ihrer
+
 2
 
 Annahme eines zusätzlichen Schutzzeichens. Prot. III
 
 0.518.523
 
-4. Die Sanitätsdienste und das Seelsorgepersonal der Streitkräfte der Hohen Vertragsparteien können alle in Absatz 1 bezeichneten Schutzzeichen unbeschadet ihrer
 gegenwärtigen Zeichen vorübergehend verwenden, sofern dadurch ihr Schutz erhöht
 werden kann.
 Art. 3
@@ -210,18 +209,18 @@ Beitritt
 Dieses Protokoll steht für jede Vertragspartei der Genfer Abkommen, die es nicht
 unterzeichnet hat, zum Beitritt offen. Die Beitrittsurkunden werden beim Depositar
 hinterlegt.
+Art. 11
+
+Inkrafttreten
+
+1. Dieses Protokoll tritt sechs Monate nach Hinterlegung von zwei Ratifikationsoder Beitrittsurkunden in Kraft.
 
 4
 
 Annahme eines zusätzlichen Schutzzeichens. Prot. III
 
-Art. 11
-
 0.518.523
 
-Inkrafttreten
-
-1. Dieses Protokoll tritt sechs Monate nach Hinterlegung von zwei Ratifikationsoder Beitrittsurkunden in Kraft.
 2. Für jede Vertragspartei der Genfer Abkommen, die dieses Protokoll zu einem
 späteren Zeitpunkt ratifiziert oder ihm beitritt, tritt es sechs Monate nach Hinterlegung ihrer eigenen Ratifikations- oder Beitrittsurkunde in Kraft.
 Art. 12
@@ -261,18 +260,18 @@ allen Hohen Vertragsparteien.
 oder der Besetzung von der kündigenden Vertragspartei nach diesem Protokoll bereits
 eingegangenen Verpflichtungen in Bezug auf eine vor dem Wirksamwerden der
 Kündigung begangene Handlung.
-
-5
-
-0.518.523
 Art. 15
-
-Schutz der Kriegsopfer
 
 Notifikationen
 
 Der Depositar unterrichtet die Hohen Vertragsparteien sowie die Vertragsparteien der
 Genfer Abkommen, gleichviel ob sie dieses Protokoll unterzeichnet haben oder nicht:
+5
+
+0.518.523
+
+Schutz der Kriegsopfer
+
 a)
 
 von den Unterzeichnungen dieses Protokolls und der Hinterlegung von Ratifikations- und Beitrittsurkunden nach den Artikeln 8, 9 und 10;
@@ -338,7 +337,7 @@ Einfügung in Übereinstimmung mit Art. 3
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 18. Juli 20149
+Geltungsbereich am 30. Juni 20159
 Vertragsstaaten
 
 Ratifikation
@@ -351,6 +350,7 @@ Argentinien*
 Armenien
 Australien
 Belarus
+Belgien
 Belize
 Brasilien
 Bulgarien
@@ -380,10 +380,9 @@ Kroatien
 Lettland
 Liechtenstein
 Litauen
+Luxemburg
 Mazedonien
 Mexiko
-Moldau*
-Monaco
 
 6. Februar
 2008 B
@@ -395,6 +394,8 @@ Monaco
 2009
 31. März
 2011 B
+12. Mai
+2015
 3. April
 2007 B
 28. August
@@ -445,14 +446,12 @@ Monaco
 24. August
 2006
 28. November 2007
+27. Januar
+2015
 14. Oktober
 2008
 7. Juli
 2008
-19. August
-2008
-12. März
-2007
 
 6. August
 2008
@@ -462,6 +461,7 @@ Monaco
 15. Januar
 2010
 30. September 2011
+12. November 2015
 3. Oktober
 2007
 28. Februar
@@ -513,21 +513,20 @@ Monaco
 2007
 28. Mai
 2008
+27. Juli
+2015
 14. April
 2009
 7. Januar
 2009
-19. Februar
-2009
-12. September 2007
 
 9
 
 8
 
 AS 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811,
-2013 2095 und 2014 2415. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
-der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2013 2095, 2014 2415, 2015 2507). Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.518.523
 
@@ -540,6 +539,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Moldau*
+Monaco
 Nauru
 Neuseeland
 Nicaragua
@@ -551,12 +552,15 @@ Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
 Norwegen
 Österreich
+Palästina
 Panama
 Paraguay
 Philippinen
 Polen
 Portugal
+Rumänien
 San Marino
+Schweden
 Schweiz
 Serbien
 Spanien
@@ -571,7 +575,7 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
-Vereinigte Staaten
+Vereinigte Staaten*
 Vereinigtes Königreich
 Akrotiri und Dhekelia
 Anguilla
@@ -580,12 +584,11 @@ Britische Jungferninseln
 Britisches Antarktis-Territorium
 Britisches Territorium im
 Indischen Ozean
-Falklandinseln
-Guernsey
-Insel Man
-Jersey
-Kaimaninseln
 
+19. August
+2008
+12. März
+2007
 4. Dezember 2012
 23. Oktober
 2013
@@ -596,19 +599,31 @@ Kaimaninseln
 13. Dezember 2006
 13. Dezember 2006
 
+19. Februar
+2009
+12. September 2007
 4. Juni
+2013
 23. April
+2014
 2. Oktober
+2009
 13. Juni
+2007
 13. Juni
+2007
 13. Juni
+2007
 13. Juni
+2007
 
 13. Dezember 2006
 13. Juni
 2006
 3. Juni
 2009
+4. Januar
+2015 B
 30. April
 2012
 13. Oktober
@@ -619,8 +634,12 @@ Kaimaninseln
 2009
 22. April
 2014
+15. Mai
+2015
 22. Juni
 2007
+21. August
+2014
 14. Juli
 2006
 18. August
@@ -655,6 +674,8 @@ Kaimaninseln
 14. Januar
 2007
 3. Dezember 2009
+4. Januar
+2015
 30. Oktober
 2012
 13. April
@@ -665,7 +686,10 @@ Kaimaninseln
 2010
 22. Oktober
 2014
+15. November 2015
 22. Dezember 2007
+21. Februar
+2015
 14. Januar
 2007
 18. Februar
@@ -710,35 +734,10 @@ Kaimaninseln
 15. Dezember 2011
 
 15. Juni
-15. Juni
-15. Juni
-15. Juni
-7. Januar
-15. Juni
 
-2011
-2011
-2011
-2011
-2013
 2011
 
 15. Dezember 2011
-15. Dezember 2011
-15. Dezember 2011
-15. Dezember 2011
-7. Juli
-2013
-15. Dezember 2011
-
-2013
-2014
-2009
-2007
-2007
-2007
-2007
-
 9
 
 0.518.523
@@ -750,6 +749,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Falklandinseln
+Guernsey
+Insel Man
+Jersey
+Kaimaninseln
 Montserrat
 Pitcairn-Inseln (Ducie, Oeno,
 Henderson und Pitcairn)
@@ -762,9 +768,25 @@ Turks- und Caicosinseln
 Zypern
 
 15. Juni
+15. Juni
+15. Juni
+7. Januar
+15. Juni
+15. Juni
 
 2011
+2011
+2011
+2013
+2011
+2011
 
+15. Dezember 2011
+15. Dezember 2011
+15. Dezember 2011
+7. Juli
+2013
+15. Dezember 2011
 15. Dezember 2011
 
 15. Juni
@@ -790,16 +812,9 @@ Zypern
 27. Mai
 2008
 
-*
-
-a
+* Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+Texte können auf der der Internetseite des EDA: www.dfae.admin.ch/depositaire eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 10
-
-Inkrafttreten
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können
-auf der Internetseite des Depositars www.eda.admin.ch/depositar eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Für das Königreich in Europa.

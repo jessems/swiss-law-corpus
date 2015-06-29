@@ -4,8 +4,8 @@ sr: "0.518.523"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/38"
 title: "Protocole additionnel du 8 décembre 2005 aux Conventions de Genève du 12 août 1949 relatif à l'adoption d'un signe distinctif additionnel (Protocole III) (avec annexe)"
 lang: "fr"
-version: "2014-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20140718/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20140718-fr-pdf-a.pdf"
+version: "2015-06-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/38/20150630/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-38-20150630-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 14 juillet 2006
 Entré en vigueur pour la Suisse le 14 janvier 2007
 
-(Etat le 18 juillet 2014)
+(Etat le 30 juin 2015)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -30,21 +30,21 @@ Les Hautes Parties contractantes,
 particulier les art. 26, 38, 42 et 44 de la 1re Convention de Genève3) et, le cas
 échéant, de leurs Protocoles additionnels du 8 juin 19774 (en particulier les art. 18 et
 38 du Protocole additionnel I5 et l’art. 12 du Protocole additionnel II6), concernant
-l’utilisation des signes distinctifs;
+l’utilisation des signes distinctifs,
 (PP2) souhaitant compléter les dispositions mentionnées ci-dessus afin de renforcer
-leur valeur protectrice et leur caractère universel;
+leur valeur protectrice et leur caractère universel,
 (PP3) notant que le présent Protocole ne porte pas atteinte au droit reconnu des
 Hautes Parties contractantes de continuer à utiliser les emblèmes qu’elles utilisent
 conformément aux obligations qui leur incombent en vertu des Conventions de
-Genève et, le cas échéant, de leurs Protocoles additionnels;
+Genève et, le cas échéant, de leurs Protocoles additionnels,
 (PP4) rappelant que l’obligation de respecter les personnes et les biens protégés par
 les Conventions de Genève et leurs Protocoles additionnels découle de la protection
-que leur accorde le droit international et ne dépend pas de l’utilisation des emblèmes, des signes ou des signaux distinctifs;
+que leur accorde le droit international et ne dépend pas de l’utilisation des emblèmes, des signes ou des signaux distinctifs,
 (PP5) soulignant que les signes distinctifs ne sont pas censés avoir de signification
-religieuse, ethnique, raciale, régionale ou politique;
+religieuse, ethnique, raciale, régionale ou politique,
 (PP6) insistant sur la nécessité de garantir le plein respect des obligations liées aux
 signes distinctifs reconnus dans les Conventions de Genève et, le cas échéant, dans
-leurs Protocoles additionnels;
+leurs Protocoles additionnels,
 
 RO 2007 189; FF 2006 1889
 1
@@ -67,16 +67,16 @@ RS 0.518.522
 Protection des victimes de la guerre
 
 (PP7) rappelant que l’art. 44 de la 1re Convention de Genève établit la distinction
-entre l’usage protecteur et l’usage indicatif des signes distinctifs;
+entre l’usage protecteur et l’usage indicatif des signes distinctifs,
 (PP8) rappelant en outre que les Sociétés nationales qui entreprennent des activités
-sur le territoire d’un autre Etat doivent s’assurer que les emblèmes qu’elles prévoient
-d’utiliser dans le cadre de ces activités peuvent être utilisés dans le pays où se déroulent ces activités ainsi que dans le ou les pays de transit;
+sur le territoire d’un autre État doivent s’assurer que les emblèmes qu’elles prévoient
+d’utiliser dans le cadre de ces activités peuvent être utilisés dans le pays où se déroulent ces activités ainsi que dans le ou les pays de transit,
 (PP9) reconnaissant les difficultés que l’utilisation des signes distinctifs existants
-peut poser à certains Etats et à certaines Sociétés nationales;
+peut poser à certains États et à certaines Sociétés nationales,
 (PP10) notant la détermination du Comité international de la Croix-Rouge, de la
 Fédération internationale des Sociétés de la Croix-Rouge et du Croissant-Rouge et
 du Mouvement international de la Croix-Rouge et du Croissant-Rouge de conserver
-leurs noms et leurs signes distinctifs actuels;
+leurs noms et leurs signes distinctifs actuels,
 sont convenues de ce qui suit:
 
 Art. 1
@@ -86,9 +86,9 @@ Respect et champ d’application du présent Protocole
 1. Les Hautes Parties contractantes s’engagent à respecter et à faire respecter le
 présent Protocole en toutes circonstances.
 2. Le présent Protocole réaffirme et complète les dispositions des quatre Conventions de Genève du 12 août 1949 (ci-après «les Conventions de Genève») et, le cas
-échéant, de leurs deux Protocoles additionnels du 8 juin 1977 (ci-après «les Protocoles additionnels de 1977») relatives aux signes distinctifs, à savoir la croix rouge, le
-croissant rouge et le lion et soleil rouge, et s’applique dans les mêmes situations que
-celles auxquelles il est fait référence dans ces dispositions.
+échéant, de leurs deux Protocoles additionnels du 8 juin 1977 (ci-après «les Protocoles additionnels de 1977») relatives aux signes distinctifs, à savoir la croix rouge,
+le croissant rouge et le lion et soleil rouge, et s’applique dans les mêmes situations
+que celles auxquelles il est fait référence dans ces dispositions.
 Art. 2
 
 Signes distinctifs
@@ -124,7 +124,7 @@ conformément à la législation nationale pertinente, choisir d’y incorporer,
 indicatif:
 a)
 
-un signe distinctif reconnu par les Conventions de Genève ou une combinaison de ces emblèmes; ou
+un signe distinctif reconnu par les Conventions de Genève ou une combinaison de ces emblèmes, ou
 
 b)
 
@@ -157,7 +157,7 @@ Art. 5
 Missions placées sous les auspices des Nations Unies
 
 Les services sanitaires et le personnel religieux participant à des opérations placées
-sous les auspices des Nations Unies peuvent, avec l’accord des Etats participants,
+sous les auspices des Nations Unies peuvent, avec l’accord des États participants,
 utiliser l’un des signes distinctifs mentionnés aux art. 1 et 2.
 Art. 6
 
@@ -236,7 +236,8 @@ du présent Protocole
 Protocole, les Conventions s’appliquent telles qu’elles sont complétées par le présent
 Protocole.
 2. Si l’une des Parties au conflit n’est pas liée par le présent Protocole, les Parties au
-présent Protocole resteront néanmoins liées par celui-ci dans leurs rapports réciproques. Elles seront liées en outre par le présent Protocole envers ladite Partie, si celleci en accepte et en applique les dispositions.
+présent Protocole resteront néanmoins liées par celui-ci dans leurs rapports réciproques. Elles seront liées en outre par le présent Protocole envers ladite Partie, si
+celle-ci en accepte et en applique les dispositions.
 Art. 13
 
 Amendement
@@ -296,8 +297,7 @@ Art. 16
 Enregistrement
 
 1. Après son entrée en vigueur, le présent Protocole sera transmis par le dépositaire
-au Secrétariat des Nations Unies aux fins d’enregistrement et de publication,
-conformément à l’art. 102 de la Charte des Nations Unies7.
+au Secrétariat des Nations Unies aux fins d’enregistrement et de publication, conformément à l’art. 102 de la Charte des Nations Unies7.
 2. Le dépositaire informera également le Secrétariat des Nations Unies de toutes les
 ratifications, adhésions et dénonciations qu’il pourra recevoir au sujet du présent
 Protocole.
@@ -340,8 +340,8 @@ Incorporation selon l’art. 3
 
 Protection des victimes de la guerre
 
-Champ d’application le 18 juillet 20148
-Etats parties
+Champ d’application le 30 juin 20158
+États parties
 
 Ratification
 Adhésions (A)
@@ -353,6 +353,7 @@ Arménie
 Australie
 Autriche
 Bélarus
+Belgique
 Belize
 Brésil
 Bulgarie
@@ -365,7 +366,7 @@ Danemark
 El Salvador
 Espagne
 Estonie
-Etats-Unis
+États-Unis*
 Fidji
 Finlande
 France
@@ -375,7 +376,7 @@ Guatemala
 Guyana
 Honduras
 Hongrie
-Iles Cook
+Îles Cook
 Islande
 Israël*
 Italie
@@ -383,7 +384,6 @@ Kazakhstan
 Kenya
 Lettonie
 Liechtenstein
-Lituanie
 
 6 février
 17 juin
@@ -392,6 +392,7 @@ Lituanie
 15 juillet
 3 juin
 31 mars
+12 mai
 3 avril
 28 août
 13 septembre
@@ -422,7 +423,6 @@ Lituanie
 28 octobre
 2 avril
 24 août
-28 novembre
 
 8
 
@@ -437,6 +437,7 @@ Entrée en vigueur
 2009
 2009
 2011 A
+2015
 2007 A
 2009
 2006
@@ -467,7 +468,6 @@ Entrée en vigueur
 2013
 2007
 2006
-2007
 
 6 août
 17 décembre
@@ -476,6 +476,7 @@ Entrée en vigueur
 15 janvier
 3 décembre
 30 septembre
+12 novembre
 3 octobre
 28 février
 13 mars
@@ -506,7 +507,6 @@ Entrée en vigueur
 28 avril
 2 octobre
 24 février
-28 mai
 
 2008
 2009
@@ -515,6 +515,7 @@ Entrée en vigueur
 2010
 2009
 2011
+2015
 2007
 2010
 2007
@@ -545,10 +546,9 @@ Entrée en vigueur
 2014
 2007
 2007
-2008
 
-RO 2007 196 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811,
-2013 2095, 2014 2415.
+RO 2007 189 3929, 2008 665, 2009 2547, 2010 29 3529, 2011 3681, 2012 3811,
+2013 2095, 2014 2415, 2015 2507.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -556,97 +556,79 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 Adoption d’un signe distinctif additionnel. Prot. III
 
-Etats parties
+Entrée en vigueur
+
+États parties
 
 Ratification
 Adhésions (A)
 
+Lituanie
+Luxembourg
 Macédoine
-14 octobre
 Mexique
-7 juillet
 Moldova*
-19 août
 Monaco
-12 mars
 Nauru
-4 décembre
 Nicaragua
-2 avril
 Norvège
-13 juin
 Nouvelle-Zélande
-23 octobre
 Ouganda
-21 mai
+Palestine
 Panama
-30 avril
 Paraguay
-13 octobre
 Pays-Bas a
-13 décembre
 Aruba
-13 décembre
 Curaçao
-13 décembre
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
-13 décembre
 Sint Maarten
-13 décembre
 Philippines
-22 août
 Pologne
-26 octobre
 Portugal
-22 avril
 République dominicaine
-1er avril
 République tchèque
-23 mai
+Roumanie
 Royaume-Uni
-23 octobre
 Akrotiri et Dhekelia
-15 juin
 Anguilla
-15 juin
 Bermudes
-15 juin
 Guernesey
-15 juin
 Géorgie du Sud et
-Iles Sandwich du Sud
-15 juin
-Ile de Man
-15 juin
-Iles Cayman
-15 juin
-Iles Falkland
-15 juin
-Iles Pitcairn (Ducie, Oeno,
+Îles Sandwich du Sud
+Île de Man
+Îles Cayman
+Îles Falkland
+Îles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
-15 juin
-Iles Turques et Caïques
-15 juin
-Iles Vierges britanniques
-15 juin
+Îles Turques et Caïques
+Îles Vierges britanniques
 Jersey
-7 janvier
 Montserrat
-15 juin
 Sainte-Hélène et dépendances
 (Ascension et Tristan da
 Cunha)
-15 juin
-Territoire antarctique britannique 15 juin
-Territoire britannique de l’Océan
-Indien
-15 juin
-Saint-Marin
-22 juin
 
-Entrée en vigueur
+28 novembre
+27 janvier
+14 octobre
+7 juillet
+19 août
+12 mars
+4 décembre
+2 avril
+13 juin
+23 octobre
+21 mai
+4 janvier
+30 avril
+13 octobre
+13 décembre
+13 décembre
+13 décembre
 
+2007
+2015
 2008
 2008
 2008
@@ -656,12 +638,15 @@ Entrée en vigueur
 2006
 2013
 2008 A
+2015 A
 2012
 2008
 2006
 2006
 2006
 
+28 mai
+27 juillet
 14 avril
 7 janvier
 19 février
@@ -671,12 +656,15 @@ Entrée en vigueur
 14 janvier
 23 avril
 21 novembre
+4 janvier
 30 octobre
 13 avril
 13 juin
 13 juin
 13 juin
 
+2008
+2015
 2009
 2009
 2009
@@ -686,11 +674,26 @@ Entrée en vigueur
 2007
 2014
 2008
+2015
 2012
 2009
 2007
 2007
 2007
+
+13 décembre
+13 décembre
+22 août
+26 octobre
+22 avril
+1er avril
+23 mai
+15 mai
+23 octobre
+15 juin
+15 juin
+15 juin
+15 juin
 
 2006
 2006
@@ -699,6 +702,7 @@ Entrée en vigueur
 2014
 2009
 2007
+2015
 2009
 2011
 2011
@@ -712,6 +716,7 @@ Entrée en vigueur
 22 octobre
 1er octobre
 23 novembre
+15 novembre
 23 avril
 15 décembre
 15 décembre
@@ -725,12 +730,18 @@ Entrée en vigueur
 2014
 2009
 2007
+2015
 2010
 2011
 2011
 2011
 2011
 
+15 juin
+15 juin
+15 juin
+15 juin
+
 2011
 2011
 2011
@@ -745,6 +756,12 @@ Entrée en vigueur
 2011
 2011
 2011
+
+15 juin
+15 juin
+15 juin
+7 janvier
+15 juin
 
 2011
 2011
@@ -764,80 +781,83 @@ Entrée en vigueur
 2013
 2011
 
-2011
+15 juin
+
 2011
 
 15 décembre
-15 décembre
 
 2011
-2011
-
-2011
-2007
-
-15 décembre
-22 décembre
-
-2011
-2007
 9
 
 0.518.523
 
+États parties
+
 Protection des victimes de la guerre
 
-Etats parties
+Entrée en vigueur
 
 Ratification
 Adhésions (A)
 
+Territoire antarctique britannique 15 juin
+Territoire britannique de l’Océan
+Indien
+15 juin
+Saint-Marin
+22 juin
 Serbie
-Singapour
-Slovaquie
-Slovénie
-Soudan du Sud
-Suisse
-Suriname
-Timor-Leste
-Ukraine
-Uruguay
-
 18 août
+Singapour
 7 juillet
+Slovaquie
 30 mai
+Slovénie
 10 mars
+Soudan du Sud
 25 janvier
+Suède
+21 août
+Suisse
 14 juillet
+Suriname
 25 juin
+Timor-Leste
 29 juillet
+Ukraine
 19 janvier
+Uruguay
 19 octobre
 
-*
+2011
 
-a
+15 décembre
 
-10
+2011
 
-Entrée en vigueur
-
+2011
+2007
 2010
 2008
 2007
 2008
 2013 A
+2014
 2006
 2013 A
 2011
 2010
 2012
 
+15 décembre
+22 décembre
 18 février
 7 janvier
 30 novembre
 10 septembre
 25 janvier
+21 février
 14 janvier
 25 décembre
 29 janvier
@@ -845,19 +865,24 @@ Entrée en vigueur
 19 avril
 
 2011
+2007
+2011
 2009
 2007
 2008
 2013
+2015
 2007
 2013
 2012
 2010
 2013
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés
-à l’adresse du site web du dépositaire www.dfae.admin.ch/depositaire ou obtenus auprès
-de la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
-Pour le Royaume en Europe.
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés à
+l’adresse du site web du dépositaire www.dfae.admin.ch/depositaire ou obtenus auprès de
+la Direction du droit international public (DDIP), Section des traités internationaux, 3003
+Berne.
+a Pour le Royaume en Europe.
+
+10
