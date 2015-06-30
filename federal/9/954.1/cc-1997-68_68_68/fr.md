@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Loi fédérale du 24 mars 1995 sur les bourses et le commerce des valeurs mobilières (Loi sur les bourses, LBVM)"
 short: "LBVM"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20150101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les bourses et le commerce des valeurs mobilières
 954.1
 
 (Loi sur les bourses, LBVM)
-du 24 mars 1995 (Etat le 1er janvier 2015)
+du 24 mars 1995 (Etat le 1er juillet 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, 98, al. 1, et 122 de la Constitution1,2
@@ -65,7 +65,7 @@ Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 3
 FF 1993 I 1269
 4
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 23 mars 2007 sur
+Nouvelle teneur selon le ch. 4 de l’annexe à la L du 23 mars 2007 sur
 l’approvisionnement en électricité, en vigueur depuis le 1er janv. 2008 (RO 2007 3425;
 FF 2005 1493).
 
@@ -141,12 +141,12 @@ gères qui veulent opérer en Suisse mais n’ont pas de siège en Suisse.
 
 Introduite par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 1103; FF 2011 6329).
-Introduit par le ch. 4 de l’annexe à la loi du 23 mars 2007 sur l’approvisionnement en
+Introduit par le ch. 4 de l’annexe à la L du 23 mars 2007 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2008 (RO 2007 3425; FF 2005 1493).
-Nouvelle expression selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la
+Nouvelle expression selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la
 surveillance des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207
 5205; FF 2006 2741). Il a été tenu compte de cette mod. dans tout le texte.
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 
@@ -281,7 +281,7 @@ détermine notamment le montant du capital minimum requis pour les personnes
 4
 
 RS 221.302
-Introduit par le ch. 2 de l’annexe à la loi du 16 déc. 2005 sur la surveillance de la révision,
+Introduit par le ch. 2 de l’annexe à la L du 16 déc. 2005 sur la surveillance de la révision,
 en vigueur depuis le 1er sept. 2007 (RO 2007 3971; FF 2004 3745)
 
 954.1
@@ -343,9 +343,9 @@ b.
 un devoir de diligence; il assure en particulier la meilleure exécution possible de leurs ordres et veille à ce qu’ils puissent la reconstituer;
 
 RS 952.0
-Nouvelle teneur selon le ch. II 7 de l’annexe à la loi du 17 déc. 2004 sur la surveillance
-des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la Banque nationale, en
+Nouvelle teneur selon le ch. II 7 de l’annexe à la L du 17 déc. 2004 sur la surveillance des
+assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+Introduit par le ch. II 6 de l’annexe à la L du 3 oct. 2003 sur la Banque nationale, en
 vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
 RS 951.11
 
@@ -415,13 +415,13 @@ de communication.
 
 6
 
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 Cet art. est abrogé. Voir actuellement: la LF du 3 oct. 2008 sur les titres intermédiés
 (RS 957.1).
 RS 952.0
-Nouvelle teneur selon le ch. II 7de l’annexe à la loi du 17 déc. 2004 sur la surveillance
-des assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
+Nouvelle teneur selon le ch. II 7 de l’annexe à la L du 17 déc. 2004 sur la surveillance des
+assurances, en vigueur depuis le 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
 RS 952.0
 
 954.1
@@ -487,11 +487,11 @@ vigueur depuis le 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 Nouvelle teneur selon le ch. 8 de l’annexe à la LF du 23 déc. 2011 (Droit comptable), en
 vigueur depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
 RS 952.0
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 RS 952.0
-Abrogés par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Abrogés par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 
 7
@@ -643,7 +643,7 @@ Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 1103; FF 2011 6329).
 RS 220
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 
@@ -713,7 +713,7 @@ a.
 
 l’annonce d’une offre avant sa publication;
 
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
@@ -792,7 +792,7 @@ Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 20 juin 2014 (Concentra
 surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
 1er janv. 2015 (RO 2014 4073; FF 2013 6147).
 RS 221.302
-Introduite par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Introduite par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 
@@ -866,7 +866,7 @@ ou dans une procédure d’exécution forcée.
 
 Nouvelle teneur selon le ch. I de la LF du 22 juin 2007, en vigueur depuis le 1er déc. 2007
 (RO 2007 5291; FF 2006 2741).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 
@@ -940,7 +940,7 @@ Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 1103; FF 2011 6329).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 1103; FF 2011 6329).
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 
 13
@@ -1014,12 +1014,12 @@ transmet alors ses dossiers à la FINMA.
 
 14
 
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 RS 172.021
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 1103; FF 2011 6329).
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
@@ -1096,7 +1096,7 @@ diffuse publiquement des informations dont elle sait ou doit savoir qu’elles
 donnent des signaux inadéquats ou trompeurs sur l’offre, la demande ou le
 cours de valeurs mobilières admises au négoce d’une bourse ou d’une organisation analogue à une bourse en Suisse;
 
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 RS 173.32
@@ -1173,13 +1173,13 @@ a.
 16
 
 suspendre son droit de vote et les droits qui en découlent;
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 1103; FF 2011 6329).
 RS 956.1
-Anciennement art. 34bis. Introduit par le ch. II 6 de l’annexe à la loi du 3 oct. 2003 sur la
+Anciennement art. 34bis. Introduit par le ch. II 6 de l’annexe à la L du 3 oct. 2003 sur la
 Banque nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 1103; FF 2011 6329).
@@ -1236,12 +1236,12 @@ Les art. 25 à 37l de la loi sur les banques67 sont applicables par analogie.
 
 67
 
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 RS 952.0
@@ -1317,7 +1317,7 @@ Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er
 (RO 2006 197; FF 2004 6341).
 RS 172.021
 Nouvelle teneur selon le ch. I 17 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux disp. de la loi sur le TF et de la loi sur le TAF,
+l’adaptation d’actes législatifs aux disp. de la L sur le TF et de la L sur le TAF,
 en vigueur depuis le 1er janv. 2007 (RO 2006 5599; FF 2006 7351).
 
 954.1
@@ -1385,10 +1385,10 @@ en l’exploitant pour recommander à un tiers l’achat ou la vente de valeurs
 mobilières admises au négoce d’une bourse ou d’une organisation analogue
 
 Introduit par l’annexe à la LF du 22 avril 1999 (RO 1999 2405; FF 1998 3349). Nouvelle
-teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 RS 172.021
-Abrogé par le ch. 145 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+Abrogé par le ch. 145 de l’annexe à la L du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai
 2013 (RO 2013 1103; FF 2011 6329).
@@ -1443,6 +1443,12 @@ Violation des obligations de déclarer
 1 Est puni d’une amende de 10 millions de francs au plus quiconque, intentionnelle-
 
 ment:
+
+75
+76
+
+20
+
 a.
 
 omet de déclarer sa participation qualifiée dans une société cotée en bourse
@@ -1454,12 +1460,6 @@ omet de déclarer l’acquisition ou la vente de titres d’une société visée
 tant que propriétaire d’une participation qualifiée dans cette société
 (art. 31).76
 
-2 …77
-75
-76
-
-20
-
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 1103; FF 2011 6329).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
@@ -1469,6 +1469,7 @@ Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 
 L sur les bourses
 
+2 …77
 3 Si l’auteur agit par négligence, il est puni d’une amende de 1 000 000 de francs au
 
 plus.78
@@ -1520,7 +1521,6 @@ enfreint les obligations de déclarer imposées à l’art. 15.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
 
 l’amende est de 10 000 francs au moins.
-
 77
 78
 
@@ -1532,14 +1532,14 @@ l’amende est de 10 000 francs au moins.
 
 Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103;
 FF 2011 6329).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
-Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+Introduit par le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des marchés
 financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 Introduit par le ch. I de la LF du 28 sept. 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 1103; FF 2011 6329).
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
 marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
 FF 2006 2741).
 Introduit par le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
@@ -1562,8 +1562,13 @@ a.84 en sa qualité de membre d’un organe, d’employé, de mandataire ou de l
 a eu connaissance dans le cadre de ses fonctions;
 b.
 
-incite autrui à violer le secret professionnel.
+incite autrui à violer le secret professionnel;
 
+c.85 révèle un secret qui lui a été confié au sens de la let. a ou exploite ce secret à
+son profit ou au profit d’un tiers.
+1bis Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine
+pécuniaire celui qui obtient pour lui-même ou pour un tiers un avantage pécuniaire
+en agissant selon l’al. 1, let. a ou c.86
 2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force, la
 
@@ -1574,8 +1579,8 @@ l’emploi ou l’exercice de la profession a pris fin.
 5 Les dispositions de la législation fédérale et cantonale sur l’obligation de renseigner l’autorité et de témoigner en justice sont réservées.
 6 La poursuite et le jugement des infractions réprimées par la présente disposition
 
-incombent aux cantons. Les dispositions générales du code pénal85 sont applicables.
-Art. 4486
+incombent aux cantons. Les dispositions générales du code pénal87 sont applicables.
+Art. 4488
 
 Compétence
 
@@ -1583,6 +1588,39 @@ Compétence
 
 soumis à la juridiction fédérale.
 2 La délégation de cette compétence aux autorités cantonales est exclue.
+
+83
+
+84
+
+85
+
+86
+
+87
+88
+
+22
+
+Nouvelle teneur selon le ch. 16 de l’annexe à la L du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 20 juin 2014 (Concentration de la
+surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
+1er janv. 2015 (RO 2014 4073; FF 2013 6147).
+Introduite par le ch. I 3 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en
+matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
+(RO 2015 1535; FF 2014 5997 6007).
+Introduit par le ch. I 3 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en
+matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
+(RO 2015 1535; FF 2014 5997 6007).
+RS 311.0
+Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
+1er mai 2013 (RO 2013 1103; FF 2011 6329).
+
+954.1
+
+L sur les bourses
 
 Section 10
 
@@ -1597,38 +1635,12 @@ Art. 46
 
 Modification du code pénal
 
-…87
-
-83
-
-84
-
-85
-86
-87
-
-22
-
-Nouvelle teneur selon le ch. 16 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 20 juin 2014 (Concentration de la
-surveillance des entreprises de révision et des sociétés d’audit), en vigueur depuis le
-1er janv. 2015 (RO 2014 4073; FF 2013 6147).
-RS 311.0
-Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
-1er mai 2013 (RO 2013 1103; FF 2011 6329).
-La mod. peut être consultée au RO 1997 68
-
-954.1
-
-L sur les bourses
-
+…89
 Art. 47
 
 Modification de la loi sur les banques
 
-…88
+…90
 Art. 48
 
 Lois cantonales
@@ -1669,7 +1681,20 @@ ans dès l’entrée en vigueur de la présente loi.
 
 ciant étranger ou sous le contrôle de personnes domiciliées à l’étranger, n’est pas
 tenu de remplir la condition de réciprocité au sens de l’art. 37.
-Art. 5189
+
+89
+90
+
+La mod. peut être consultée au RO 1997 68.
+La mod. peut être consultée au RO 1997 68.
+
+23
+
+954.1
+
+Bourses et commerce des valeurs mobilières
+
+Art. 5191
 Art. 52
 
 Obligation de présenter une offre
@@ -1679,19 +1704,7 @@ indirectement ou de concert avec des tiers, des titres qui lui confèrent plus d
 33 1/3 %, mais moins de 50 % des droits de vote d’une société visée, doit, si cette
 personne acquiert des titres lui faisant dépasser le seuil de 50 % des droits de vote,
 présenter une offre portant sur tous les titres cotés de cette société.
-88
-89
-
-La mod. peut être consultée au RO 1997 68
-Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103;
-FF 2011 6329).
-
-23
-
-954.1
-Art. 5390
-
-Bourses et commerce des valeurs mobilières
+Art. 5392
 
 Dispositions transitoires de la modification du 28 septembre 2012
 
@@ -1703,7 +1716,7 @@ déclarer sa participation dans un délai d’un an.
 
 modification du 28 septembre 2012, n’étaient pas régies par la section 5 (Offres
 publiques d’acquisition).
-Art. 5491
+Art. 5493
 Art. 55
 
 Référendum et entrée en vigueur
@@ -1711,18 +1724,21 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 199792
+Date de l’entrée en vigueur: 1er février 199794
 Art. 2, let. e, 20, al. 1 à 4 et 6, 21, 22, 23, al. 3 à 5, 24 à 27, 29, al. 1 et 2, 30, al. 1,
 31, al. 1 à 4, 32, al. 1 à 5 et 7, 33, 35, al. 2, let. d et e, 41, al. 1, let. a et b et 2, 42 et 51 à 54:
-1er janvier 199893
+1er janvier 199895
 
-90
 91
 92
 93
+94
+95
 
 24
 
+Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103;
+FF 2011 6329).
 Nouvelle teneur selon le ch. I de la LF du 28 sept. 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 1103; FF 2011 6329).
 Abrogé par le ch. I de la LF du 28 sept. 2012, avec effet au 1er mai 2013 (RO 2013 1103;
