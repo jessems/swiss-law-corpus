@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.419"
 title: "Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/414.419-087.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/414.419-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23654"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -68,7 +68,7 @@ Die PHZH verpflichtet sich zu einem vertraulichen Umgang mit vertraulichen Infor
 
 ###### § 7 Zulassung zu einem ZLG/CAS
 
-<sup>1</sup> Voraussetzung für die ordentliche Zulassung zu einem ZLG/ CAS sind ein von der EDK anerkanntes Lehrdiplom oder ein Hochschulabschluss sowie eine mindestens dreijährige Berufserfahrung im Umfang von mindestens fünfzig Stellenprozenten. Bei ausgewählten Angeboten kann in der Ausschreibung die Aufnahme auf eine bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.[^4]
+<sup>1</sup> Voraussetzung für die ordentliche Zulassung zu einem ZLG/ CAS sind ein von der EDK anerkanntes Lehrdiplom oder ein Hochschulabschluss sowie eine mindestens dreijährige Berufserfahrung im Umfang von mindestens fünfzig Stellenprozenten. Bei ausgewählten Angeboten kann in der Ausschreibung die Aufnahme auf eine bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden. Zudem können für die Zulassung ausreichende Deutschkenntnisse verlangt werden.[^5]
 
 <sup>2</sup> Personen, die nicht über einen Hochschulabschluss oder ein von der EDK anerkanntes Lehrdiplom verfügen oder nicht der in der Ausschreibung bestimmten Zielgruppe angehören, können «sur dossier» zugelassen werden, sofern sich die Befähigung zur Teilnahme aus einem anderen Nachweis ergibt. Das Prorektorat Weiterbildung und Forschung kann bei einzelnen ZLG/CAS eine anteilsmässige Beschränkung der «sur dossier»-Aufnahmen vornehmen. Ansonsten gelten die gleichen Voraussetzungen wie für die ordentliche Zulassung.
 
@@ -78,7 +78,7 @@ Die PHZH verpflichtet sich zu einem vertraulichen Umgang mit vertraulichen Infor
 
 ###### § 8 Zulassung zu Modulen, Kursen und weiteren Veranstaltungen
 
-<sup>1</sup> Die Teilnahme an Modulen, Kursen und Weiterbildungsveranstaltungen gemäss § 1 Abs. 2 steht grundsätzlich allen interessierten Personen ab dem 17. Altersjahr offen. Bei ausgewählten Angeboten kann die Aufnahme in der Ausschreibung auf eine bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.[^3]
+<sup>1</sup> Die Teilnahme an Modulen, Kursen und Weiterbildungsveranstaltungen gemäss § 1 Abs. 2 steht grundsätzlich allen interessierten Personen ab dem 17. Altersjahr offen. Bei ausgewählten Angeboten kann die Aufnahme in der Ausschreibung auf eine bestimmte Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden. Zudem können für die Zulassung ausreichende Deutschkenntnisse verlangt werden.[^5]
 
 <sup>2</sup> Vorbehalten bleibt die Nichtaufnahme wegen beschränkter Platzzahl (vgl. § 11).
 
@@ -100,9 +100,11 @@ Auf Antrag der Abteilungs- oder Zentrumsleitung kann das zuständige Mitglied de
 
 <sup>2</sup> Die Abteilungs- oder Zentrumsleitung kann den Entscheid gemäss Abs. 1 delegieren.
 
-<sup>3</sup> Mit der schriftlichen oder elektronischen Bestätigung der Anmeldung ist die Aufnahme definitiv. Vorbehalten bleiben Absagen wegen Nichterreichung der Mindestzahl von Teilnehmerinnen und Teilnehmern (vgl. § 12).[^4]
+<sup>3</sup> Die Abteilungs- oder Zentrumsleitung kann für die einzelnen Angebote das Niveau der Deutschkenntnisse und die Zertifikate festlegen, mit denen der Nachweis erbracht werden kann. Für Teilnehmerinnen und Teilnehmer ohne deutschsprachigen Vorbildungsausweis auf Sekundarstufe II kann sie zusätzlich eine interne Deutschprüfung anordnen.[^6]
 
-<sup>4</sup> Die Aufnahme berechtigt zur Teilnahme an der Weiterbildungsveranstaltung. Es erfolgt keine Immatrikulation.
+<sup>4</sup> Mit der schriftlichen oder elektronischen Bestätigung der Anmeldung ist die Aufnahme definitiv. Vorbehalten bleiben Absagen wegen Nichterreichung der Mindestzahl von Teilnehmerinnen und Teilnehmern (vgl. § 12).[^4]
+
+<sup>5</sup> Die Aufnahme berechtigt zur Teilnahme an der Weiterbildungsveranstaltung. Es erfolgt keine Immatrikulation.
 
 ###### § 12 Entscheid über die Durchführung
 
@@ -197,7 +199,7 @@ Die Inhalte der Weiterbildungsveranstaltungen werden von der Abteilungs- oder Ze
 
 <sup>3</sup> Der Präsenzunterricht eines Einzelmoduls sowie eines Kurses muss vollständig besucht werden, damit sie als absolviert gelten.
 
-<sup>4</sup> Die Abs. 1 und 2 gelten auch für Weiterbildungsveranstaltungen gemäss § 1 Abs. 2, sofern die Ausschreibung keine andere Präsenzpflicht vorsieht.[^5]
+<sup>4</sup> Die Abs. 1 und 2 gelten auch für Weiterbildungsveranstaltungen gemäss § 1 Abs. 2, sofern die Ausschreibung keine andere Präsenzpflicht vorsieht.[^7]
 
 ###### § 23[^4] Urheberrechtserklärung
 
@@ -243,7 +245,7 @@ Die Zertifikatsarbeit oder ein anderer schriftlicher Leistungsnachweis, der eine
 
 # F. Schlussbestimmungen
 
-###### § 27[^6]
+###### § 27[^8]
 
 ###### § 28 Inkrafttreten
 
@@ -253,5 +255,7 @@ Diese Weisung tritt auf den 1. Juli 2010 in Kraft und wird in der kantonalen Ges
 [^2]: LS 414.10.
 [^3]: Fassung gemäss B vom 17. September 2014 (OS 69, 510; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
 [^4]: Fassung gemäss B vom 19. Dezember 2012 (OS 68, 114; ABl 2013-01-18). In Kraft seit 1. April 2013.
-[^5]: Eingefügt durch B vom 17. September 2014 (OS 69, 510; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
-[^6]: Aufgehoben durch B vom 19. Dezember 2012 (OS 68, 114; ABl 2013-01-18). In Kraft seit 1. April 2013.
+[^5]: Fassung gemäss B vom 25. März 2015 (OS 70, 177; ABl 2015-04-10). In Kraft seit 1. Juli 2015.
+[^6]: Eingefügt durch B vom 25. März 2015 (OS 70, 177; ABl 2015-04-10). In Kraft seit 1. Juli 2015.
+[^7]: Eingefügt durch B vom 17. September 2014 (OS 69, 510; ABl 2014-09-26). In Kraft seit 1. Januar 2015.
+[^8]: Aufgehoben durch B vom 19. Dezember 2012 (OS 68, 114; ABl 2013-01-18). In Kraft seit 1. April 2013.
