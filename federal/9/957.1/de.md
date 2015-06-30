@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Bundesgesetz vom 3. Oktober 2008 über Bucheffekten (Bucheffektengesetz, BEG)"
 short: "BEG"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20100101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 957.1
 
 (Bucheffektengesetz, BEG)
-vom 3. Oktober 2008 (Stand am 1. Januar 2010)
+vom 3. Oktober 2008 (Stand am 1. Juli 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 98 Absatz 1 und 122 Absatz 1 der Bundesverfassung1,
@@ -60,6 +60,9 @@ b.
 
 über welche die Kontoinhaberinnen und Kontoinhaber nach den Vorschriften dieses Gesetzes verfügen können.
 
+2 Die Bucheffekte ist der Verwahrungsstelle und jedem Dritten gegenüber wirksam;
+
+sie ist dem Zugriff der weiteren Gläubigerinnen und Gläubiger der Verwahrungsstelle entzogen.
 AS 2009 3577
 1
 SR 101
@@ -72,13 +75,9 @@ die sprachliche Gleichbehandlung verzichtet.
 1
 
 957.1
+Art. 4
 
 Bucheffekten
-
-2 Die Bucheffekte ist der Verwahrungsstelle und jedem Dritten gegenüber wirksam;
-
-sie ist dem Zugriff der weiteren Gläubigerinnen und Gläubiger der Verwahrungsstelle entzogen.
-Art. 4
 
 Verwahrungsstellen
 
@@ -140,6 +139,7 @@ In diesem Gesetz gelten als:
 8
 9
 10
+
 11
 
 2
@@ -153,22 +153,6 @@ b.
 Kontoinhaberin oder Kontoinhaber: eine Person oder Personengesamtheit,
 auf deren Namen eine Verwahrungsstelle ein Effektenkonto führt;
 
-SR 952.0
-Weil es sich bei den Effektenhändlern hauptsächlich um juristische Personen handelt,
-wird auf die sprachliche Gleichbehandlung verzichtet.
-SR 954.1
-SR 951.31
-Weil es sich bei den Betreibern hauptsächlich um juristische Personen handelt, wird auf
-die sprachliche Gleichbehandlung verzichtet
-SR 951.11
-SR 783.1
-Weil es sich bei den Finanzintermediären hauptsächlich um juristische Personen handelt,
-wird auf die sprachliche Gleichbehandlung verzichtet.
-
-957.1
-
-Bundesgesetz
-
 c.
 
 Anlegerin oder Anleger: eine Kontoinhaberin oder ein Kontoinhaber, die
@@ -179,8 +163,26 @@ d.
 
 qualifizierte Anlegerin oder qualifizierter Anleger: eine Verwahrungsstelle;
 eine beaufsichtigte Versicherungseinrichtung; eine öffentlich-rechtliche
-Körperschaft, eine Vorsorgeeinrichtung oder ein Unternehmen mit professioneller Tresorerie;
 
+SR 952.0
+Weil es sich bei den Effektenhändlern hauptsächlich um juristische Personen handelt,
+wird auf die sprachliche Gleichbehandlung verzichtet.
+SR 954.1
+SR 951.31
+Weil es sich bei den Betreibern hauptsächlich um juristische Personen handelt, wird auf
+die sprachliche Gleichbehandlung verzichtet.
+SR 951.11
+[AS 1997 2465, 2000 2355 Anhang Ziff. 22, 2001 707Art. 31. Ziff. 3, 2003 3385,
+2007 4703. AS 2012 5043 Anhang Ziff. I]. Siehe heute: das Postorganisationsgesetz vom
+17. Dez. 2010 (SR 783.1).
+Weil es sich bei den Finanzintermediären hauptsächlich um juristische Personen handelt,
+wird auf die sprachliche Gleichbehandlung verzichtet.
+
+Bucheffektengesetz
+
+957.1
+
+Körperschaft, eine Vorsorgeeinrichtung oder ein Unternehmen mit professioneller Tresorerie;
 e.
 
 sammelverwahrte Wertpapiere: Wertpapiere im Sinne von Artikel 973a des
@@ -237,6 +239,11 @@ der beiden anderen Formen umwandeln. Er trägt dafür die Kosten.
 langen, für die Bucheffekten, die durch Hinterlegung einer Globalurkunde oder
 durch Eintragung von Wertrechten in ein Hauptregister entstehen, Wertpapiere
 gleicher Zahl und Gattung auszustellen, sofern die Ausgabebedingungen oder
+Gesellschaftsstatuten es vorsehen. Sie tragen dafür die Kosten, es sei denn, die
+Ausgabebedingungen oder Gesellschaftsstatuten bestimmen etwas anderes.
+3 Die Verwahrungsstelle stellt sicher, dass durch eine Umwandlung die Gesamtzahl
+
+der ausgegebenen Forderungs- oder Mitgliedschaftsrechte nicht verändert wird.
 
 12
 
@@ -245,15 +252,9 @@ SR 220
 3
 
 957.1
+Art. 8
 
 Bucheffekten
-
-Gesellschaftsstatuten es vorsehen. Sie tragen dafür die Kosten, es sei denn, die
-Ausgabebedingungen oder Gesellschaftsstatuten bestimmen etwas anderes.
-3 Die Verwahrungsstelle stellt sicher, dass durch eine Umwandlung die Gesamtzahl
-
-der ausgegebenen Forderungs- oder Mitgliedschaftsrechte nicht verändert wird.
-Art. 8
 
 Auslieferung und Untergang
 
@@ -305,12 +306,6 @@ Effektenkonto gutgeschrieben hat.
 2 Untersteht die Drittverwahrung nicht diesem Gesetz, so erwirbt die Kontoinhaberin
 oder der Kontoinhaber mit der Gutschrift zumindest Rechte entsprechend den Rechten, welche die Verwahrungsstelle aus der Drittverwahrung erhält.
 
-4
-
-957.1
-
-Bundesgesetz
-
 Art. 11
 
 Verfügbare Bucheffekten
@@ -319,6 +314,13 @@ Verfügbare Bucheffekten
 
 Bucheffekten verfügbar, deren Zahl und Gattung mindestens der Summe der in den
 Effektenkonten ihrer Kontoinhaberinnen und Kontoinhaber als Guthaben ausgewiesenen Bucheffekten (Effektenguthaben) entspricht.
+
+4
+
+Bucheffektengesetz
+
+957.1
+
 2 Ist die Menge der verfügbaren Bucheffekten kleiner als die Summe der Effekten-
 
 guthaben, so muss die Verwahrungsstelle ohne Verzug Bucheffekten im Umfang des
@@ -357,8 +359,7 @@ nicht als Partei beigetreten ist;
 
 b.
 
-Pfand-, Rückbehalts- und Verwertungsrechte der Drittverwahrungsstelle
-oder von Dritten, denen die Kontoinhaberin oder der Kontoinhaber nicht
+Pfand-, Rückbehalts- und Verwertungsrechte der Drittverwahrungsstelle oder von Dritten, denen die Kontoinhaberin oder der Kontoinhaber nicht
 zugestimmt hat.
 
 2 Die Verwahrungsstelle kann über Bucheffekten einer Kontoinhaberin oder eines
@@ -377,16 +378,16 @@ Grundsatz
 1 Die Entstehung von Bucheffekten lässt die Rechte der Anlegerinnen und Anleger
 
 gegenüber dem Emittenten unberührt.
-5
-
-957.1
-
-Bucheffekten
-
 2 Die Kontoinhaberinnen und Kontoinhaber können ihre Rechte an Bucheffekten nur
 
 über ihre Verwahrungsstelle ausüben, sofern dieses Gesetz nichts anderes bestimmt.
+
+5
+
+957.1
 Art. 14
+
+Bucheffekten
 
 Pfändung und Arrest
 
@@ -441,10 +442,6 @@ Amtes wegen ab:
 
 6
 
-957.1
-
-Bundesgesetz
-
 a.
 
 Bucheffekten, die einem Effektenkonto der Verwahrungsstelle bei einer
@@ -455,7 +452,11 @@ b.
 bei der Verwahrungsstelle sammelverwahrte Wertpapiere, Globalurkunden
 oder Wertrechte, die in ihrem Hauptregister eingetragen sind; und
 
+Bucheffektengesetz
+
 c.
+
+957.1
 
 frei verfügbare Ansprüche der Verwahrungsstelle gegenüber Dritten auf Lieferung von Bucheffekten aus Kassageschäften, abgelaufenen Termingeschäften, Deckungsgeschäften oder Emissionen für Rechnung der Kontoinhaberinnen oder Kontoinhaber.
 
@@ -505,18 +506,20 @@ von den Bucheffekten ihrer Kontoinhaberinnen und Kontoinhaber verwahrt werden.
 vollständig befriedigt, so tragen die Kontoinhaberinnen und Kontoinhaber den
 Unterbestand im Verhältnis ihrer Effektenguthaben der betreffenden Gattung. In
 diesem Umfang steht jeder Kontoinhaberin und jedem Kontoinhaber eine Ersatzforderung gegen die Verwahrungsstelle zu.
-
-7
-
-957.1
 Art. 20
-
-Bucheffekten
 
 Endgültigkeit von Weisungen
 
 Die Weisung einer Verwahrungsstelle, die an einem Effektenabrechnungs- und
--abwicklungssystem teilnimmt, ist auch im Falle eines Zwangsvollstreckungsverfahrens gegen diese Verwahrungsstelle rechtlich verbindlich und Dritten gegenüber
+-abwicklungssystem teilnimmt, ist auch im Falle eines Zwangsvollstreckungsverfah-
+
+7
+
+957.1
+
+Bucheffekten
+
+rens gegen diese Verwahrungsstelle rechtlich verbindlich und Dritten gegenüber
 wirksam, wenn sie:
 a.
 
@@ -569,17 +572,31 @@ derselben Zahl und Gattung rückerstatten.
 
 Sicherungsrecht und werden so behandelt, als wären sie zum selben Zeitpunkt wie
 das ursprüngliche Sicherungsrecht bestellt worden.
-
-8
-
-957.1
-
-Bundesgesetz
-
 3 Soweit
 
 im Sicherungsvertrag mit der Kontoinhaberin oder dem Kontoinhaber
 vorgesehen, kann die Verwahrungsstelle die Bucheffekten, statt sie zurückzuerstatten, nach Artikel 31 verwerten.
+
+8
+
+Bucheffektengesetz
+
+Art. 23a13
+
+957.1
+
+Weiterleitung von Informationen
+
+Die von einer Aktiengesellschaft nach Artikel 697i Absatz 4 oder Artikel 697j
+Absatz 3 des Obligationenrechts14 bezeichnete Verwahrungsstelle muss sicherstellen, dass ihr die in der Kette nachgelagerten Verwahrungsstellen auf Anfrage die
+folgenden Informationen weiterleiten:
+a.
+
+Vor- und Nachname oder Firma sowie Adresse der Aktionärin oder des Aktionärs; und
+
+b.
+
+Vor- und Nachname sowie Adresse der wirtschaftlich berechtigten Person.
 
 5. Kapitel:
 Verfügung über Bucheffekten und Wirkung gegenüber Dritten
@@ -624,8 +641,21 @@ Mitwirkung der Kontoinhaberin oder des Kontoinhabers auszuführen hat.
 2 Die Sicherheit kann sich beziehen auf:
 
 a.
+13
+
+14
 
 bestimmte Bucheffekten;
+Eingefügt durch Ziff. I 8 des BG vom 12. Dez. 2014 zur Umsetzung der 2012 revidierten
+Empfehlungen der Groupe d'action financière, in Kraft seit 1. Juli 2015 (AS 2015 1389;
+BBl 2014 605).
+SR 220
+
+9
+
+957.1
+
+Bucheffekten
 
 b.
 
@@ -636,12 +666,6 @@ c.
 einen wertmässig bestimmten Anteil der Bucheffekten, die einem Effektenkonto gutgeschrieben sind.
 
 3 Für die Bestellung einer Nutzniessung an Bucheffekten gilt Absatz 1 sinngemäss.
-
-9
-
-957.1
-
-Bucheffekten
 
 Art. 26
 
@@ -676,7 +700,7 @@ deren oder dessen Vertreterin oder Vertreter stammt,
 wurde, oder
 4. wegen eines Erklärungsirrtums oder eines Übermittlungsfehlers, wegen
 absichtlicher Täuschung oder begründeter Furcht angefochten wurde;
-Artikel 26 des Obligationenrechts13 bleibt vorbehalten;
+Artikel 26 des Obligationenrechts15 bleibt vorbehalten;
 
 c.
 
@@ -691,6 +715,17 @@ Mangel der Weisung nicht kannte und trotz Anwendung von zumutbaren Massnahmen un
 3 Durch Stornierung wird die Kontoinhaberin oder der Kontoinhaber gestellt, wie
 wenn die Belastung nie stattgefunden hätte. Schadenersatzansprüche nach den
 Vorschriften des Obligationenrechts bleiben vorbehalten.
+
+15
+
+10
+
+SR 220
+
+Bucheffektengesetz
+
+957.1
+
 4 Die Ansprüche nach diesem Artikel verjähren mit Ablauf eines Jahres nach der
 
 Entdeckung des Mangels, in jedem Fall jedoch mit Ablauf von fünf Jahren seit dem
@@ -698,17 +733,6 @@ Tag der Belastung.
 5 Kontoinhaberinnen oder Kontoinhaber, die qualifizierte Anlegerinnen oder Anle-
 
 ger sind, können mit ihrer Verwahrungsstelle abweichende Vereinbarungen treffen.
-
-13
-
-10
-
-SR 220
-
-957.1
-
-Bundesgesetz
-
 Art. 28
 
 Stornierung einer Gutschrift
@@ -758,20 +782,12 @@ des Veräusserers storniert worden ist.
 
 2 Ist der Erwerb nicht geschützt, so ist die Erwerberin oder der Erwerber nach den
 
-Vorschriften des Obligationenrechts14 über die ungerechtfertigte Bereicherung zur
+Vorschriften des Obligationenrechts16 über die ungerechtfertigte Bereicherung zur
 Rückerstattung von Bucheffekten derselben Zahl und Gattung verpflichtet. Rechte
 Dritter werden dadurch nicht berührt. Weitere Ansprüche nach den Vorschriften des
 Obligationenrechts bleiben vorbehalten.
-3 Wird
 
-über die rückerstattungspflichtige Erwerberin oder den rückerstattungspflichtigen Erwerber ein Zwangsvollstreckungsverfahren zum Zwecke der Generalexekution eröffnet, so kann die berechtigte Person Bucheffekten derselben Zahl und
-Gattung aussondern, sofern sich solche Bucheffekten in der Masse befinden.
-
-4 Ansprüche nach Absatz 2 verjähren mit Ablauf eines Jahres, nachdem die berech-
-
-tigte Person von ihrem Anspruch und von der Person ihrer Schuldnerin oder ihres
-Schuldners Kenntnis erhalten hat, in jedem Fall aber mit Ablauf von zehn Jahren seit
-14
+16
 
 SR 220
 
@@ -781,6 +797,15 @@ SR 220
 
 Bucheffekten
 
+3 Wird
+
+über die rückerstattungspflichtige Erwerberin oder den rückerstattungspflichtigen Erwerber ein Zwangsvollstreckungsverfahren zum Zwecke der Generalexekution eröffnet, so kann die berechtigte Person Bucheffekten derselben Zahl und
+Gattung aussondern, sofern sich solche Bucheffekten in der Masse befinden.
+
+4 Ansprüche nach Absatz 2 verjähren mit Ablauf eines Jahres, nachdem die berech-
+
+tigte Person von ihrem Anspruch und von der Person ihrer Schuldnerin oder ihres
+Schuldners Kenntnis erhalten hat, in jedem Fall aber mit Ablauf von zehn Jahren seit
 dem Tag der Belastung. Artikel 60 Absatz 2 des Obligationenrechts bleibt vorbehalten.
 5 Sind die Stornierungsvoraussetzungen nach Artikel 28 erfüllt, so steht der Erwer-
 
@@ -829,6 +854,12 @@ sich die Bucheffekten aneignet und ihren Wert mit der gesicherten Forderung verr
 2 Diese Befugnis bleibt auch in einem Zwangsvollstreckungsverfahren gegen die
 
 Sicherungsgeberin oder den Sicherungsgeber sowie bei Anordnung von Sanierungsoder Schutzmassnahmen jeglicher Art bestehen.
+12
+
+Bucheffektengesetz
+
+957.1
+
 3 Die Verwahrungsstelle hat weder das Recht noch die Pflicht zu prüfen, ob die
 
 Voraussetzungen für die Verwertung der Bucheffekten erfüllt sind.
@@ -836,13 +867,6 @@ Voraussetzungen für die Verwertung der Bucheffekten erfüllt sind.
 
 Bucheffekten, ohne dass die Voraussetzungen dafür gegeben sind, so haftet sie oder
 er der Sicherungsgeberin oder dem Sicherungsgeber für den entstandenen Schaden.
-
-12
-
-957.1
-
-Bundesgesetz
-
 Art. 32
 
 Ankündigung und Abrechnung
@@ -861,7 +885,7 @@ herauszugeben.
 Art. 33
 1 Für Schäden aus der Verwahrung oder der Übertragung von Bucheffekten haftet
 
-die Verwahrungsstelle der Kontoinhaberin oder dem Kontoinhaber nach den Vorschriften des Obligationenrechts15, soweit dieser Artikel nichts anderes bestimmt.
+die Verwahrungsstelle der Kontoinhaberin oder dem Kontoinhaber nach den Vorschriften des Obligationenrechts17, soweit dieser Artikel nichts anderes bestimmt.
 2 Lässt die Verwahrungsstelle Bucheffekten befugterweise bei einer Drittverwah-
 
 rungsstelle verwahren, so haftet sie für gehörige Sorgfalt bei der Wahl und Instruktion der Drittverwahrungsstelle sowie bei der Überwachung der dauernden Einhaltung der Auswahlkriterien.
@@ -886,23 +910,23 @@ mit der Verwahrungsstelle eine wirtschaftliche Einheit bildet.
 Abreden sind nur unter Verwahrungsstellen oder zugunsten der
 Anlegerin oder des Anlegers wirksam.
 
-8. Kapitel: Schlussbestimmungen
-Art. 34
-
-Änderung bisherigen Rechts
-
-Die Änderung bisherigen Rechts wird im Anhang geregelt.
-
-15
+17
 
 SR 220
 
 13
 
 957.1
-Art. 35
 
 Bucheffekten
+
+8. Kapitel: Schlussbestimmungen
+Art. 34
+
+Änderung bisherigen Rechts
+
+Die Änderung bisherigen Rechts wird im Anhang geregelt.
+Art. 35
 
 Übergangsbestimmungen
 
@@ -924,81 +948,33 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten:16 1. Januar 2010
+Inkrafttreten:18 1. Januar 2010
 Art. 470 Abs. 2bis des Obligationenrechts (Ziff. 3 des Anhang): 1. Oktober 2009
 
-16
+18
 
 14
 
-BRB vom 6. Mai 2009 (AS 2009 3589)
+BRB vom 6. Mai 2009
+
+Bucheffektengesetz
 
 957.1
-
-Bundesgesetz
-
 Anhang
 (Art. 34)
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
+…19
 
-1. Zivilgesetzbuch17
-Art. 901 Abs. 3
-…
-
-2. Pfandbriefgesetz vom 25. Juni 193018
-Art. 7
-…
-Art. 8
-…
-Art. 9
-…
-
-3. Obligationenrecht19
-Art. 470 Abs. 2bis
-…
-Art. 622 Abs. 1
-…
-Art. 627 Ziff. 14
-…
-
-17
-18
 19
 
-SR 210. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 211.423.4. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2009 3577 konsultiert werden.
 
 15
 
 957.1
 
-Bucheffekten
-
-Art. 973a
-…
-Art. 973b
-…
-Art. 973c
-…
-
-4. Bundesgesetz vom 11. April 188920
-über Schuldbetreibung und Konkurs
-Art. 287 Abs. 3
-…
-
-5. Bankengesetz vom 8. November 193421
-Achter Abschnitt (Art. 17)
-Aufgehoben
-Art. 37d
-…
-
-20
-21
-
 16
 
-SR 281.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 952.0. Die hiernach aufgeführte Änd. sind eingefügt im genannten Erlass.
+Bucheffekten
