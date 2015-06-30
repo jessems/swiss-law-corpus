@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accordo internazionale sui cereali del 1995"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20130701-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Accordo internazionale sui cereali
 del 1995
-(Stato 1° luglio 2013)
+(Stato 1° luglio 2015)
 
 Preambolo
 I firmatari del presente Accordo,
@@ -41,8 +41,7 @@ ratifica, all’accettazione o all’approvazione dei governi interessati.
 
 RU 1996 2642; FF 1995 IV 1588
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 [RU 1949 1656, 1953 611, 1957 553], [RU 1959 646], [RU 1963 71], [RU 1968 655],
 [RU 1972 419]
@@ -57,7 +56,7 @@ presente Raccolta.
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 Convenzione
 sul commercio dei cereali del 1995
@@ -128,7 +127,7 @@ c)
 
 RU 1996 2641
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 0.916.111.311
 
@@ -194,7 +193,7 @@ scambio di informazioni nonché, se del caso, la preparazione di studi speciali.
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 relazioni, scambi di informazione e studi riguardano i cereali e vertono essenzialmente:
 a)
@@ -250,7 +249,7 @@ le vendite per le quali i fondi necessari all’operazione sono ottenuti dal
 governo del membro esportatore sotto forma di prestito vincolato
 all’acquisto dei cereali;
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 0.916.111.311
 
@@ -308,7 +307,7 @@ del Paese beneficiario, in particolare della situazione della sua bilancia dei p
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 3. I membri che effettuano operazioni di esportazione a condizioni di favore devono
 consultarsi con i membri esportatori, le cui vendite commerciali potrebbero risentire
@@ -357,7 +356,7 @@ cui al presente articolo. Detto regolamento determina la frequenza e le modalit�
 base alle quali tali notifiche devono essere effettuate e definisce gli obblighi dei
 6
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 0.916.111.311
 
@@ -407,7 +406,7 @@ impegnano a fornirgliele, con riserva delle disposizioni dell’articolo 7 parag
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 4. Il Consiglio può, con votazione speciale, delegare ad uno qualsiasi dei propri
 comitati o al direttore esecutivo l’esercizio di poteri o funzioni diversi dai poteri e
@@ -483,12 +482,11 @@ presente articolo e delle modalità connesse del regolamento interno.
 
 Conferenza delle Nazioni Unite per il commercio e lo sviluppo.
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 0.916.111.311
 
-3. Ogniqualvolta la presente Convenzione è prorogata in virtù dell’articolo 33 paragrafo 2, il Consiglio riesamina e adegua il numero dei voti dei membri conformemente al presente articolo. Questi adeguamenti intendono fare in modo che la ripartizione dei voti rifletta più fedelmente la struttura degli scambi di cereali del
-momento e sono effettuati secondo i metodi stipulati nel regolamento interno.
+3. Ogniqualvolta la presente Convenzione è prorogata in virtù dell’articolo 33 paragrafo 2, il Consiglio riesamina e adegua il numero dei voti dei membri conformemente al presente articolo. Questi adeguamenti intendono fare in modo che la ripartizione dei voti rifletta più fedelmente la struttura degli scambi di cereali del momento e sono effettuati secondo i metodi stipulati nel regolamento interno.
 4. Se il Consiglio decide che la struttura degli scambi mondiali di cereali ha subito
 una modifica profonda, può riesaminare i voti dei membri e procedere al loro adeguamento. Tali adeguamenti sono assimilati a emendamenti apportati alla presente
 Convenzione e sono sottoposti alle disposizioni dell’articolo 32, fermo restando che
@@ -523,7 +521,7 @@ virtù dell’articolo 33 paragrafo 2.
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 bri esportatori all’elenco dei membri importatori o dall’elenco dei membri importatori all’elenco dei membri esportatori, secondo il caso.
 6. Il Consiglio riesamina la ripartizione dei voti dei membri esportatori e quella dei
@@ -564,7 +562,7 @@ spettanti ai membri importatori è necessaria per costituire il quorum.
 
 10
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 Art. 14
 
@@ -609,7 +607,7 @@ Comitato per la situazione del mercato
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 2. Anche i rappresentanti di governi non membri o di organizzazioni internazionali
 possono essere invitati, in qualità di osservatori, a partecipare alle riunioni del comitato per la situazione del mercato, se il presidente del comitato lo ritiene opportuno.
@@ -652,7 +650,7 @@ Fondo comune per i prodotti di base e il Programma alimentare mondiale.
 
 12
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 0.916.111.311
 
@@ -709,7 +707,7 @@ adottato il preventivo dell’esercizio considerato.
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 3. Il Consiglio, nel corso di una delle sessioni che tiene nel secondo semestre di
 ogni esercizio, vota il proprio preventivo per l’esercizio successivo e fissa la quota di
@@ -751,7 +749,7 @@ Depositario
 depositario della presente Convenzione.
 14
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 0.916.111.311
 
@@ -802,7 +800,7 @@ dei membri elencati nell’allegato, ogni membro il cui governo ha aderito alla 
 0.916.111.311
 Art. 28
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 Entrata in vigore
 
@@ -849,7 +847,7 @@ Emendamento
 1. Il Consiglio può, con votazione speciale, raccomandare ai membri un emendamento della presente Convenzione. L’emendamento ha effetto 100 giorni dopo che il
 depositario ha ricevuto notifiche di accettazione da membri esportatori che dispon16
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 0.916.111.311
 
@@ -885,23 +883,23 @@ fine alla presente Convenzione a decorrere dalla data e alle condizioni da esso 
 tempo necessario per procedere alla sua liquidazione, e a quel momento dispone dei
 poteri e esercita le funzioni necessarie a tale scopo.
 5. Il Consiglio notifica al depositario qualsiasi decisione adottata ai sensi del paragrafo 2 o paragrafo 3 del presente articolo.
-
 8
 
 Prorogata fino al 30 giu. 2007 dalla Dec. del Consiglio internazionale dei cereali dei
 13/14 giu. 2005 (RU 2005 2597), fino al 30 giu. 2009 dalla Dec. del Consiglio
-internazionale dei cereali dell'11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2011 dalla
-Dec. del Consiglio internazionale dei cereali dell'8 giu. 2009 (RU 2009 5385), fino al
+internazionale dei cereali dell’11 giu. 2007 (RU 2007 3349), fino al 30 giu. 2011 dalla
+Dec. del Consiglio internazionale dei cereali dell’8 giu. 2009 (RU 2009 5385), fino al
 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali del 6 giu. 2011 (RU 2011
-3313) e fino al 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali dei 10/11
-giu. 2013 (RU 2013 2313).
+3313), fino al 30 giu. 2013 dalla Dec. del Consiglio internazionale dei cereali dei 10/11
+giu. 2013 (RU 2013 2313) e fino al 30 giu. 2017 dalla Dec. del Consiglio internazionale
+dei cereali dell’8 giu. 2015 (RU 2015 2577).
 
 17
 
 0.916.111.311
 Art. 34
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 Rapporti tra il preambolo e la Convenzione
 
@@ -918,7 +916,7 @@ fede.
 
 0.916.111.311
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 Allegato
 
@@ -1004,7 +1002,7 @@ Yemen (Repubblica dello)
 
 0.916.111.311
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 Sezione B
 Bangladesh
@@ -1144,7 +1142,7 @@ Comunità europea
 Il campo d’applicazione dettagliato sarà pubblicato all’entrata in vigore definitiva della
 Conv.
 
-Acc. internazionale sui cereali
+Cereali. Acc. internazionale del 1995
 
 0.916.111.311
 
@@ -1165,4 +1163,4 @@ La Conv. sull’assistenza alimentare del 25 apr. 2012, entra in vigore il 1° g
 
 22
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola

@@ -4,18 +4,17 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Accord international sur les céréales de 1995"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20130701-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.916.111.311
+Texte original
 
 Accord international
 sur les céréales de 1995
-(Etat le 1er juillet 2013)
+(Etat le 1er juillet 2015)
 
 Préambule
 Les signataires du présent Accord,
@@ -53,7 +52,7 @@ RO 1996 2642; FF 1995 IV 1674
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 Convention
 sur le commerce des céréales de 1995
@@ -111,7 +110,7 @@ RO 1996 2641
 
 2
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 0.916.111.311
 
@@ -174,7 +173,7 @@ rendre possible un échange de vues plus complet aux sessions du Conseil et d’
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 ciales. Ces rapports, échanges de renseignements et études ont trait aux céréales et
 portent essentiellement sur:
@@ -227,7 +226,7 @@ a)
 
 les ventes à crédit dans lesquelles, par suite d’une intervention gouvernementale, le taux d’intérêt, le délai de paiement ou d’autres conditions connexes ne sont pas conformes aux taux, aux délais ou aux conditions habituellement pratiqués dans le commerce sur le marché mondial;
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 0.916.111.311
 
@@ -293,7 +292,7 @@ excédents ainsi qu’aux obligations des membres de la FAO en matière de consu
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 globale par ce pays. En formulant ou en ajustant ce niveau, il conviendra de tenir
 pleinement compte du volume des importations commerciales au cours d’une période représentative, des tendances récentes de l’utilisation et des importations, ainsi
@@ -348,7 +347,7 @@ d’origine sur le pays de destination finale. Dans le cas d’une revente, les 
 
 6
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 0.916.111.311
 
@@ -400,7 +399,7 @@ Pouvoirs et fonctions du Conseil
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 3) Afin de pouvoir s’acquitter de ses fonctions en vertu de la présente Convention,
 le Conseil peut demander les statistiques et les renseignements dont il a besoin, et les
@@ -474,7 +473,7 @@ aux termes du par. 1 de l’art. 28 sont basés sur les voix dénombrées dans l
 
 8
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 0.916.111.311
 
@@ -517,7 +516,7 @@ membre importateur. Il n’y a pas de fraction de voix.
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 leurs échanges de céréales. Il est également procédé à un tel réexamen toutes les fois
 que cette Convention est prorogée en vertu du par. 2 de l’art. 33.
@@ -559,7 +558,7 @@ importateurs est nécessaire pour constituer le quorum.
 
 10
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 Art. 14
 
@@ -606,7 +605,7 @@ du Comité de la situation du marché, si le Président du Comité le juge oppor
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 3) Le Comité examine en permanence tous les facteurs qui influent sur l’économie
 mondiale des céréales et communique ses conclusions aux membres. Le Comité tient
@@ -646,7 +645,7 @@ base, la tiendra, selon qu’il convient, au courant de ses activités et de ses
 
 12
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 0.916.111.311
 
@@ -684,8 +683,8 @@ Art. 21
 Dispositions financières
 
 1) Les dépenses des délégations au Conseil et des représentants à ses comités et
-groupes de travail sont à la charge des gouvernements représentés. Les autres dépenses qu’entraîne l’application de la présente Convention sont couvertes par voie des
-cotisations annuelles de tous les membres. La cotisation de chaque membre pour
+groupes de travail sont à la charge des gouvernements représentés. Les autres dépenses qu’entraîne l’application de la présente Convention sont couvertes par voie
+des cotisations annuelles de tous les membres. La cotisation de chaque membre pour
 chaque exercice est fixée en proportion du nombre de voix qui lui est attribué dans
 l’annexe par rapport au total des voix détenues par les membres nommés dans l’annexe, étant entendu que le nombre de voix attribué à chaque membre est ajusté, conformément aux dispositions de l’art. 11, en fonction de la composition du Conseil au
 moment où le budget de l’exercice considéré est adopté.
@@ -698,7 +697,7 @@ membre pour ledit exercice.
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 4) La cotisation initiale de tout membre qui adhère à la présente Convention conformément aux dispositions du par. 2 de l’art. 27 est fixée sur la base du nombre de
 voix convenu avec le Conseil comme condition de son adhésion et en fonction de la
@@ -707,9 +706,9 @@ période de l’exercice restant à courir au moment de l’adhésion; toutefois
 6) Si un membre ne verse pas intégralement sa cotisation dans un délai de six mois
 à compter de la date à laquelle sa cotisation est exigible en vertu du par. 5 du présent
 article, le Directeur exécutif lui demande d’en effectuer le paiement le plus tôt
-possible. Si, à expiration d’un délai de six mois à compter de la date de cette demande du Directeur exécutif, ledit membre n’a toujours pas versé sa cotisation, ses droits
-de vote au Conseil et au Comité exécutif sont suspendus jusqu’au versement intégral
-de la cotisation.
+possible. Si, à expiration d’un délai de six mois à compter de la date de cette demande du Directeur exécutif, ledit membre n’a toujours pas versé sa cotisation, ses
+droits de vote au Conseil et au Comité exécutif sont suspendus jusqu’au versement
+intégral de la cotisation.
 7) Un membre dont les droits de vote ont été suspendus conformément au par. 6 du
 présent article n’est privé d’aucun de ses autres droits ni déchargé d’aucune de ses
 obligations découlant de la présente Convention, à moins que le Conseil n’en décide
@@ -743,7 +742,7 @@ présente Convention et toute adhésion, ainsi que toute notification et tout pr
 reçus conformément aux dispositions de l’art. 29 et de l’art. 32.
 14
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 Art. 24
 
@@ -797,7 +796,7 @@ au moins 88 % du total des voix dénombrées dans la section A de l’annexe ont
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 déposé des instruments de ratification, d’acceptation, d’approbation ou d’adhésion
 ou des déclarations d’application à titre provisoire.
@@ -847,7 +846,7 @@ délai pour faire savoir au dépositaire qu’ils acceptent l’amendement; si l
 
 16
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 0.916.111.311
 
@@ -891,16 +890,16 @@ céréales de 1995.
 6
 
 Prorogée par les D du Conseil international des céréales des 13/14 juin 2005, jusqu’au
-30 juin 2007 (RO 2005 2597), D du 11 juin 2007, jusqu’au 30 juin 2009 (RO 2007 3349),
-D du 8 juin 2009, jusqu’au 30 juin 2011 (RO 2009 5385), D du 6 juin 2011, jusqu’au
-30 juin 2013 (RO 2011 3313) et D des 10/11 juin 2013, jusqu’au 30 juin 2015
-(RO 2013 2313).
+30 juin 2007 (RO 2005 2597), du 11 juin 2007, jusqu’au 30 juin 2009 (RO 2007 3349),
+du 8 juin 2009, jusqu’au 30 juin 2011 (RO 2009 5385), du 6 juin 2011, jusqu’au
+30 juin 2013 (RO 2011 3313), des 10/11 juin 2013 (RO 2013 2313) et du 8 juin 2015,
+jusqu'au 30 juin 2017 (RO 2015 2577).
 
 17
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet par leur gouvernement,
 ont signé la présente Convention à la date qui figure en regard de leur signature.
@@ -912,7 +911,7 @@ et russe faisant également foi.
 
 0.916.111.311
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 Annexe de la Convention sur le commerce des céréales de 1995
 
@@ -996,7 +995,7 @@ Yémen (République du)
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 Section B
 Bangladesh
@@ -1096,7 +1095,7 @@ Uruguay
 
 0.916.111.311
 
-Ac. international sur les céréales
+Céréales. Ac. international de 1995
 
 Venezuela
 Vietnam
@@ -1144,7 +1143,7 @@ définitif de l’accord.
 
 0.916.111.311
 
-Agriculture
+Production agricole
 
 Convention
 relative à l’aide alimentaire de 19998

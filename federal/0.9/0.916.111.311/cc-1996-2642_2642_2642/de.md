@@ -4,8 +4,8 @@ sr: "0.916.111.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642"
 title: "Internationales Getreideabkommen von 1995"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20130701-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/2642_2642_2642/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-2642_2642_2642-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Internationales Getreide-Abkommen
 von 1995
-(Stand am 1. Juli 2013)
+(Stand am 1. Juli 2015)
 
 Präambel
 Die Unterzeichnerstaaten dieses Abkommens,
@@ -58,7 +58,7 @@ Ausgabe dieser Sammlung.
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Getreidehandels-Übereinkommen von 1995
 Abgeschlossen in London am 7. Dezember 1994
@@ -125,7 +125,7 @@ d)
 
 AS 1996 2641
 
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 0.916.111.311
 
@@ -138,8 +138,7 @@ f)
 
 i) «Kauf»: je nach Sachlage ein Kauf von Getreide zur Einfuhr oder die
 Menge des so gekauften Getreides;
-ii) «Verkauf»: je nach Sachlage ein Verkauf von Getreide zur Ausfuhr
-oder die Menge des so verkauften Getreides;
+ii) «Verkauf»: je nach Sachlage ein Verkauf von Getreide zur Ausfuhr oder die Menge des so verkauften Getreides;
 iii) wenn im Übereinkommen von «Kauf» oder «Verkauf» die Rede ist,
 sind darunter nicht nur Käufe oder Verkäufe zwischen den betreffenden
 Regierungen, sondern auch zwischen Privathändlern und zwischen einem Privathändler und der betreffenden Regierung zu verstehen.
@@ -189,7 +188,7 @@ auf den internationalen Markt;
 0.916.111.311
 c)
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Entwicklungen betreffend der Verbesserung und Ausweitung des Handels,
 der Verwendung, der Lagerung und des Transportes, insbesondere in den
@@ -241,7 +240,7 @@ c)
 Verkäufe gegen Zahlungsmittel des Einfuhrmitglieds, die nicht transferierbar
 und weder in Zahlungsmittel noch in Waren zur Verwendung im Ausfuhrland konvertierbar oder austauschbar sind;
 
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 0.916.111.311
 
@@ -293,7 +292,7 @@ Organisation der Vereinten Nationen für Ernährung und Landwirtschaft.
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 (3) Mitglieder, die Vorzugs-Ausfuhrgeschäfte tätigen, führen, vor Abschluss derartiger Abmachungen mit Empfängerländern, möglichst eingehende Konsultationen
 mit denjenigen Ausfuhrländern, deren kommerzielle Verkäufe durch diese Geschäfte
@@ -338,7 +337,7 @@ Anwendung, wenn das Getreide während des betreffenden Erntejahres im Ursprungsl
 diese Meldungen zu erfolgen haben, und welche Pflichten den Mitgliedern diesbezüglich obliegen. Der Rat sorgt ferner für die Änderung der von ihm geführten
 Unterlagen und Aufstellungen sowie für die Beilegung etwaiger in diesem Zusam6
 
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 0.916.111.311
 
@@ -389,7 +388,7 @@ Mitglieder verpflichten sich vorbehältlich von Artikel 7 Absatz 2, sie ihm zur 
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 (4) Der Rat kann durch besondere Abstimmung die Ausübung von Befugnissen
 oder Aufgaben mit Ausnahme der folgenden auf einen seiner Ausschüsse oder auf
@@ -463,7 +462,7 @@ der Mitglieder auf den im Anhang angegebenen Stimmen; jedoch gelten die Bestimmu
 
 Konferenz der Vereinten Nationen für Handel und Entwicklung.
 
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 0.916.111.311
 
@@ -503,7 +502,7 @@ der Einfuhrmitglieder auf die Liste der Ausfuhrmitglieder übertragen wird.
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 (6) Die Verteilung der Stimmen der Ausfuhr- und Einfuhrmitglieder wird vom Rat
 überprüft, sobald die Listen der Ausfuhr- und Einfuhrmitglieder nach Absatz 4
@@ -545,7 +544,7 @@ und Durchführung seiner Agrar- und Preispolitik verpflichtet sich jedes Mitglie
 sämtliche aufgrund dieses Übereinkommens vom Rat gefassten Beschlüsse als bindend anzuerkennen.
 10
 
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 Art. 15
 
@@ -591,7 +590,7 @@ Angaben.
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 (5) Der Ausschuss nimmt nach Massgabe der einschlägigen Artikel dieses Übereinkommens sowie zu allen Fragen Stellung, die der Rat oder der Exekutivausschuss an
 ihn verweist.
@@ -635,7 +634,7 @@ Anwendung.
 
 12
 
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 Art. 20
 
@@ -692,7 +691,7 @@ für das laufende Rechnungsjahr verbleibenden Zeitabschnitt festgesetzt, ohne da
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 jedoch die für das laufende Rechnungsjahr für die anderen Mitglieder festgesetzten
 Beiträge geändert werden.
@@ -735,7 +734,7 @@ alle nach den Artikeln 29 und 32 eingegangenen Notifikationen und Anzeigen.
 
 14
 
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 Art. 24
 
@@ -786,7 +785,7 @@ Inkrafttreten
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Regierungen hinterlegt worden sind, die über mindestens 88 v. H. aller in Teil A des
 Anhangs angegebenen Stimmen verfügen.
@@ -833,7 +832,7 @@ zwei Drittel der Stimmen der Ausfuhrmitglieder verfügen, und von Einfuhrmitglie
 
 16
 
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 0.916.111.311
 
@@ -868,15 +867,16 @@ Verlängert durch den Beschluss des Internationalen Getreiderats vom 13./14. Jun
 (AS 2005 2597) bis zum 30. Juni 2007, durch den Beschluss vom 11. Juni 2007
 (AS 2007 3349) bis zum 30. Juni 2009, durch den Beschluss vom 8. Juni 2009
 (AS 2009 5385) bis zum 30. Juni 2011, durch den Beschluss vom 6. Juni 2011
-(AS 2011 3313) bis zum 30. Juni 2013 und durch den Beschluss vom 10./11. Juni 2013
-(AS 2013 2313) bis zum 30. Juni 2015.
+(AS 2011 3313) bis zum 30. Juni 2013, durch den Beschluss vom 10./11. Juni 2013
+(AS 2013 2313) bis zum 30. Juni 2015 und durch den Beschluss vom 8. Juni 2015
+(AS 2015 2577) bis zum 30. Juni 2017.
 
 17
 
 0.916.111.311
 Art. 34
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Verhältnis der Präambel zum Übereinkommen
 
@@ -888,10 +888,9 @@ englische, der französische, der russische und der spanische Wortlaut dieses Ü
 
 18
 
+Internationales Getreide-Abkommen von 1995
+
 0.916.111.311
-
-Internationales Getreide-Abkommen
-
 Anhang
 
 Stimmen der Mitglieder nach Artikel 11
@@ -976,7 +975,7 @@ Vereinigte Staaten von Amerika
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Teil B
 Äthiopien
@@ -1073,15 +1072,15 @@ Usbekistan
 5
 14
 
-0.916.111.311
-
-Internationales Getreide-Abkommen
+Internationales Getreide-Abkommen von 1995
 
 Venezuela
 Vietnam
 Zaire
 Zimbabwe
 Zypern
+
+0.916.111.311
 
 13
 5
@@ -1123,7 +1122,7 @@ Der ausführliche Geltungsbereich wird mit dem endgültigen Inkrafttreten dieses
 
 0.916.111.311
 
-Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+Landwirtschaftliche Produktion
 
 Nahrungsmittelhilfe-Übereinkommen von 199911
 
