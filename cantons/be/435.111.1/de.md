@@ -3,515 +3,572 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/115001/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/115059/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
 
-6. April 2006
+1
+
+435.111.1
 
 Direktionsverordnung
-über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerDV)
+über die Berufsbildung, die Weiterbildung und die Berufsberatung
+(BerDV)
+vom 06.04.2006 (Stand 01.07.2015)
 
 Die Erziehungsdirektion des Kantons Bern,
-gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung
+gestützt auf Artikel 141 der Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV 1)),
 beschliesst:
-1. Allgemeines
-Art. 1
 
-Soweit nachfolgend die Abteilungen Betriebliche Bildung bzw. Berufsfachschulen für zuständig erklärt werden, ist für französisch
-12. 12. 2014] die französischsprachige Abteilung des Mittelschul- und Berufsbildungsamts zuständig.
+1 Allgemeines
+Art. 1 *
+Zuständigkeit für den französischsprachigen Kantonsteil
+1
+Soweit nachfolgend die Abteilungen Betriebliche Bildung bzw. Berufsfachschulen für zuständig erklärt werden, ist für französischsprachige Lernende und
+Schulen die französischsprachige Abteilung des Mittelschul- und Berufsbildungsamts zuständig.
 
-2. Grundbildung
+2 Grundbildung
 2.1 Brückenangebote
-2.1.1 Berufsvorbereitendes Schuljahr [Eingefügt am 12. 12. 2014]
-Art. 2 [Fassung vom 12. 12. 2014]
+2.1.1 Berufsvorbereitendes Schuljahr *
+Art. 2 *
 Angebot
-Das berufsvorbereitende Schuljahr (BVS) wird mit folgenden Schwerpunkten angeboten:
+1
+Das berufsvorbereitende Schuljahr (BVS) wird mit folgenden Schwerpunkten
+angeboten:
 a
-
-Integration (BSI),
-
 b
-
-praktische Ausbildung (BSP),
-
 c
 
-Allgemeinbildung (BSA) und
+Praxis und Integration (BPI),
+Praxis und Allgemeinbildung (BPA) und
+Persönlichkeitsentwicklung (BVS Plus).
 
-d
-
-Persönlichkeitsentwicklung und Praxis (BS Plus).
-
-Art. 3 [Fassung vom 12. 12. 2014]
+Art. 3 *
 Aufnahmekriterien
-1 In das entsprechende BVS kann aufgenommen werden, wer:
-
+1
+In das entsprechende BVS kann aufgenommen werden, wer:
 a
+1)
 
 in der Regel die obligatorische Schulzeit abgeschlossen hat und höchstens 22 Jahre alt ist,
 
+BSG 435.111
+* Änderungstabellen am Schluss des Erlasses
+06-45
+
+2
+
+435.111.1
+
 b
+c
+d
+e*
 
 über keinen Abschluss der Sekundarstufe II verfügt,
-
-c
-
 sich aktiv am Berufswahlprozess beteiligt hat,
-
-d
-
 einen Bildungsbedarf hat,
-
-e
-
-Berufswahlunreife, Motivation und Förderbedarf in den überfachlichen Kompetenzen aufweist und
-
+Berufswahlbereitschaft, Motivation und Förderbedarf in den überfachlichen
+Kompetenzen aufweist und
 f
-
 gemäss Artikel 4 empfohlen wird.
+2
+In ein BPI wird aufgenommen, wer sich seit weniger als drei Jahren in der
+Schweiz aufhält. *
+3
 
-2 In ein BSI wird aufgenommen, wer sich seit weniger als drei Jahren in der Schweiz aufhält.
-
-3 Erfüllen mehr Kandidatinnen und Kandidaten die Aufnahmebedingungen als Ausbildungsplätze zur Verfügung stehen, erfolgt d
-
-Bildungsbedarf und Berufswahlunreife, der Motivation und des Förderbedarfs in den überfachlichen Kompetenzen.
-Art. 4 [Fassung vom 12. 12. 2014]
+Erfüllen mehr Kandidatinnen und Kandidaten die Aufnahmebedingungen als
+Ausbildungsplätze zur Verfügung stehen, erfolgt die Aufnahme nach Massgabe
+des Umfangs an Bildungsbedarf, an Motivation und an Berufswahlbereitschaft. *
+Art. 4 *
 Empfehlungs- und Aufnahmeverfahren
-1 Die zuständige Behörde der Volksschule beurteilt die Eignung für den Besuch eines BVS mit einem standardisierten Bericht.
-2 Die kantonale Fachstelle Begleitung und Integration der Berufs-, Studien und Laufbahnberatung beurteilt die Eignung, wenn
+1
+Die zuständige Behörde der Volksschule beurteilt die Eignung für den Besuch
+eines BVS mit einem standardisierten Bericht.
+2
 
+Die kantonale Fachstelle Begleitung und Integration der Berufs-, Studien und
+Laufbahnberatung beurteilt die Eignung, wenn
 a
 
-die zuständige Behörde der Volksschule zusätzlichen Abklärungsbedarf feststellt,
-
+die zuständige Behörde der Volksschule zusätzlichen Abklärungsbedarf
+feststellt,
 b
-
 die zuständige Behörde der Volksschule die Eignung verneint,
+c * die Berufsfachschule zusätzlichen Abklärungsbedarf feststellt,
+d * eine Aufnahme in ein BVS Plus beurteilt werden muss oder
+e * die Kandidatinnen und Kandidaten nicht direkt aus der Volksschule kommen.
+3
+Die Schulleitung verfügt die Aufnahme, in Fällen von Absatz 2 aufgrund der
+Zustimmung der Fachstelle Begleitung und Integration der Berufs-, Studienund Laufbahnberatung.
+4
 
-c
-
-eine Aufnahme in ein BS Plus beurteilt werden muss oder
-
-d
-
-die Kandidatinnen und Kandidaten nicht direkt aus der Volksschule kommen.
-
-3 Die Schulleitung verfügt die Aufnahme, in Fällen von Absatz 2 aufgrund der Zustimmung der Fachstelle Begleitung und Integra
-
-Laufbahnberatung.
-4 Der Aufnahmeentscheid berechtigt zum Unterrichtsbeginn im direkt folgenden Schuljahr.
-
-Art. 4a [Eingefügt am 12. 12. 2014]
+Der Aufnahmeentscheid berechtigt zum Unterrichtsbeginn im direkt folgenden
+Schuljahr.
+Art. 4a *
 Abschlussbeurteilung
+1
+In der Abschlussbeurteilung des BPI und des BPA werden die Sachkompetenz
+in den einzelnen Fächern und die überfachlichen Kompetenzen beurteilt. *
+2
 
-1 In der Abschlussbeurteilung des BSI, BSP und BSA werden die Sachkompetenz in den einzelnen Fächern und die überfachlich
+In der Abschlussbeurteilung des BVS Plus werden die Kompetenzen in den
+Fächern erste Landessprache, Mathematik sowie die überfachlichen Kompetenzen beurteilt. *
 
-2 In der Abschlussbeurteilung des BS Plus werden die Kompetenzen in den Fächern erste Landessprache, Mathematik sowie die
+3
 
-Art. 4b [Eingefügt am 12. 12. 2014]
+435.111.1
+
+Art. 4b *
 Wiederholung
-1 Das BVS kann nicht wiederholt werden.
+1
+Das BVS kann nicht wiederholt werden.
+2
 
-2 Die Schulleitung bewilligt aufgrund der Zustimmung der kantonalen Fachstelle Begleitung und Integration der Berufs–, Studien–
-
-Art. 4c [Eingefügt am 12. 12. 2014]
+Die Schulleitung bewilligt aufgrund der Zustimmung der kantonalen Fachstelle
+Begleitung und Integration der Berufs-, Studien- und Laufbahnberatung Ausnahmen.
+Art. 4c *
 Zweites BVS
-1 Lernende, die das BSI absolvieren, können im Anschluss daran ein zweites BVS besuchen.
-2 Die Schulleitung entscheidet aufgrund der Abschlussbeurteilung des ersten Jahres.
+1
+Lernende, die das BPI absolvieren, können im Anschluss daran ein zweites
+BVS besuchen. *
+2
 
-2.1.2 Vorlehren [Eingefügt am 12. 12. 2014]
-Art. 4d [Eingefügt am 12. 12. 2014]
+Die Schulleitung entscheidet aufgrund der Abschlussbeurteilung des ersten
+Jahres.
+
+2.1.2 Vorlehren *
+Art. 4d *
 Aufnahme
+1
+Vorlehren bereiten Jugendliche ohne Lehrstelle und Erwachsene ohne Abschluss auf der Sekundarstufe II auf die berufliche Grundbildung vor. Sie bestehen aus einem kleineren Anteil Unterricht und einem grösseren Anteil Praxis in
+einem Vorlehrbetrieb.
+2
 
-1 Vorlehren bereiten Jugendliche ohne Lehrstelle und Erwachsene ohne Abschluss auf der Sekundarstufe II auf die berufliche Gr
-
-kleineren Anteil Unterricht und einem grösseren Anteil Praxis in einem Vorlehrbetrieb.
-2 In eine Vorlehre für Jugendliche wird aufgenommen, wer
+In eine Vorlehre für Jugendliche wird aufgenommen, wer
 
 a
 
 in der Regel die obligatorische Schulzeit abgeschlossen hat und höchstens 25 Jahre alt ist,
-
 b
-
 während höchstens zwei Jahren ein anderes Brückenangebot besucht hat,
-
 c
-
 über genügend Kenntnisse in der Unterrichtssprache verfügt und
-
 d
-
 einen Vorlehrvertrag abgeschlossen hat.
-
-3 Die Schulleitung verfügt die Aufnahme.
-
-Art. 4e [Eingefügt am 12. 12. 2014]
+3
+Die Schulleitung verfügt die Aufnahme.
+Art. 4e *
 Abschlussbeurteilung
+1
+In der Abschlussbeurteilung der Vorlehre werden die Kompetenzen in den allgemeinbildenden Bereichen und die überfachlichen Kompetenzen beurteilt.
+2
 
-1 In der Abschlussbeurteilung der Vorlehre werden die Kompetenzen in den allgemeinbildenden Bereichen und die überfachliche
-2 Wurde der Unterricht in der Vorlehre zu weniger als 75 Prozent besucht, wird nur der Schulbesuch bestätigt.
-
-Art. 4f [Eingefügt am 12. 12. 2014]
+Wurde der Unterricht in der Vorlehre zu weniger als 75 Prozent besucht, wird
+nur der Schulbesuch bestätigt.
+Art. 4f *
 Wiederholung
-1 Eine Vorlehre kann nicht wiederholt werden.
+1
+Eine Vorlehre kann nicht wiederholt werden.
 
-2 Die Schulleitung bewilligt Ausnahmen aufgrund der Zustimmung der kantonalen Fachstelle Begleitung und Integration der Beru
+4
 
-2.1.3 Vorlehre 25 Plus [Eingefügt am 12. 12. 2014]
-Art. 5 [Fassung vom 12. 12. 2014]
+435.111.1
+
+2
+
+Die Schulleitung bewilligt Ausnahmen aufgrund der Zustimmung der kantonalen Fachstelle Begleitung und Integration der Berufs-, Studien- und Laufbahnberatung.
+
+2.1.3 Vorlehre 25 Plus *
+Art. 5 *
 Aufnahme
-1 In eine Vorlehre 25 Plus kann aufgenommen werden, wer
-
+1
+In eine Vorlehre 25 Plus kann aufgenommen werden, wer
 a
+b
+c
+d
 
 in der Regel mindestens 25 Jahre alt ist,
-
-b
-
 über genügend Kenntnisse in der Unterrichtssprache verfügt,
-
-c
-
 einen Vorlehr- oder einen Arbeitsvertrag abgeschlossen hat und
-
-d
-
 über keinen Abschluss der Sekundarstufe II verfügt.
+2
+Die Schulleitung verfügt die Aufnahme aufgrund eines Aufnahmegesprächs.
+3
 
-2 Die Schulleitung verfügt die Aufnahme aufgrund eines Aufnahmegesprächs.
+Erfüllen mehr Kandidatinnen und Kandidaten die Aufnahmebedingungen als
+Ausbildungsplätze zur Verfügung stehen, erfolgt die Aufnahme nach Massgabe
+des Umfangs an Bildungsbedarf, an Motivation und an Berufswahlbereitschaft. *
+Art. 5a *
 
-3 Erfüllen mehr Kandidatinnen und Kandidaten die Aufnahmebedingungen als Ausbildungsplätze zur Verfügung stehen, erfolgt d
+...
 
-Bildungsbedarf und Berufswahlunreife sowie der Motivation und des Förderbedarfs in den überfachlichen Kompetenzen.
-Art. 5a [Eingefügt am 27. 5. 2011]
-Aufnahme in das berufsvorbereitende Schuljahr
-1 Der Bericht der abgebenden Schule gemäss Artikel 17 Absatz 3 BerV erfolgt mittels eines standardisierten Fragebogens.
-
-2 Falls notwendig kann zusätzlich zum Aufnahmegespräch ein Bericht der Berufs-, Studien- und Laufbahnberatung oder einer an
-
-werden.
-3 Wer aufgrund der beschränkten Anzahl Plätze nicht aufgenommen wird, kommt auf eine Warteliste.
-
-Art. 6 [Fassung vom 12. 12. 2014]
+Art. 6 *
 Abschlussbeurteilung
-
-In der Abschlussbeurteilung der Vorlehre 25 Plus werden die Kompetenzen in den Fächern erste Landessprache und Mathemati
-beurteilt.
-Art. 6a [Eingefügt am 12. 12. 2014]
+1
+In der Abschlussbeurteilung der Vorlehre 25 Plus werden die Kompetenzen in
+den Fächern erste Landessprache und Mathematik sowie die überfachlichen
+Kompetenzen beurteilt.
+Art. 6a *
 Wiederholung
-1 Eine Vorlehre 25 Plus kann nicht wiederholt werden.
+1
+Eine Vorlehre 25 Plus kann nicht wiederholt werden.
+2
 
-2 Die Schulleitung bewilligt aufgrund der Zustimmung der kantonalen Fachstelle Begleitung und Integration der Berufs–, Studien–
+Die Schulleitung bewilligt aufgrund der Zustimmung der kantonalen Fachstelle
+Begleitung und Integration der Berufs-, Studien-, und Laufbahnberatung Ausnahmen.
 
 2.2 Bildung in beruflicher Praxis
 Art. 7
 Massnahmen
+1
+Massnahmen zur Lehrstellenförderung im Bereich Gesundheitsberufe sind mit
+der Gesundheits- und Fürsorgedirektion abzusprechen.
+Art. 8 *
 
-Massnahmen zur Lehrstellenförderung im Bereich Gesundheitsberufe sind mit der Gesundheits- und Fürsorgedirektion abzuspre
-Art. 8
-... [Aufgehoben am 27. 5. 2011]
+…
+
+5
+
+435.111.1
+
 2.3 Berufsfachschulen
 Art. 9
 Aufgaben der Schulleitung
-1 Die Schulleitung
-
+1
+Die Schulleitung
 a
+b*
 
 organisiert und pflegt die Zusammenarbeit mit dem Schulrat,
-
-b
-
-schliesst mit dem Mittelschul- und Berufsbildungsamt die Leistungsvereinbarung ab, [Fassung vom 27. 5. 2011]
-
+schliesst mit dem Mittelschul- und Berufsbildungsamt die Leistungsvereinbarung ab,
 c
-
 erarbeitet die Finanz- und Investitionsplanung,
-
 d
-
 ist zuständig für die Aufbau- und Ablauforganisation,
-
 e
-
 sorgt für eine geeignete interne und externe Kommunikation,
-
 f
-
 sorgt für die Schul- und Qualitätsentwicklung nach den kantonalen Vorgaben,
-
-g
-
-stellt die Mitarbeitenden und die Lehrkräfte an, [Fassung vom 27. 5. 2011]
-
+g * stellt die Mitarbeitenden und die Lehrkräfte an,
 h
-
-ist verantwortlich für die Personalplanung, den Personaleinsatz und die Personalentwicklung,
-
+ist verantwortlich für die Personalplanung, den Personaleinsatz und die
+Personalentwicklung,
 i
-
 berät und führt die Lehrkräfte in fachlicher und pädagogischer Hinsicht,
-
 k
-
 schliesst bei Vollzeitausbildungen die Ausbildungsverträge mit den Auszubildenden ab,
-
 l
-
 rekrutiert Praktikumsbetriebe und überwacht ihre Ausbildungstätigkeit,
-
 m erlässt Stellenbeschreibungen,
 n
-
 ist verantwortlich für die Unterrichtsorganisation und den Stundenplan,
-
 o
-
-ist verantwortlich für die Überprüfung der Voraussetzungen für die Zulassung zum Berufsfachschulunterricht und die Zulassu
-Hospitanten,
-
-p
-
-stellt der zuständigen Berufsschulinspektorin oder dem zuständigen Berufsschulinspektor Antrag auf Wiederholung eines ber
-[Fassung vom 27. 5. 2011]
-
+ist verantwortlich für die Überprüfung der Voraussetzungen für die Zulassung zum Berufsfachschulunterricht und die Zulassung von Hospitantinnen und Hospitanten,
+p * stellt der zuständigen Berufsschulinspektorin oder dem zuständigen
+Berufsschulinspektor Antrag auf Wiederholung eines berufsvorbereitenden
+Schuljahrs,
 q
-
 ist zuständig für die Ferienordnung,
-
 r
-
-regelt die Benutzung der Schulanlagen und sorgt in Zusammenarbeit mit den zuständigen kantonalen Stellen für deren Unter
-
+regelt die Benutzung der Schulanlagen und sorgt in Zusammenarbeit mit
+den zuständigen kantonalen Stellen für deren Unterhalt,
 s
-
 ist zuständiges Organ für die Erhebung von Gebühren,
-
 t
-
-ist zuständiges Organ für Aufnahme- und Promotionsentscheide sowie für Semester- und Abschlusszeugnisse,
-
+ist zuständiges Organ für Aufnahme- und Promotionsentscheide sowie für
+Semester- und Abschlusszeugnisse,
 u
-
 ist zuständiges Organ für Dispensations- und Disziplinarentscheide,
-
 v
-
 ist verantwortlich für die ordnungsgemässe Aufbewahrung der Akten,
-
 w
+arbeitet mit anderen berufsbildungsrelevanten öffentlichen und privaten
+Gremien zusammen.
+2
+Die Schulleitung ist zudem für alle Geschäfte zuständig, die nicht explizit einem andern Organ zugeordnet sind.
 
-arbeitet mit anderen berufsbildungsrelevanten öffentlichen und privaten Gremien zusammen.
+6
 
-2 Die Schulleitung ist zudem für alle Geschäfte zuständig, die nicht explizit einem andern Organ zugeordnet sind.
+435.111.1
 
-3 Die Gesamtverantwortung der Schulleitung kann auf höchstens zwei Personen aufgeteilt werden. Die Aufgaben, Verantwortung
+3
 
-Stellenbeschreibungen geregelt.
+Die Gesamtverantwortung der Schulleitung kann auf höchstens zwei Personen aufgeteilt werden. Die Aufgaben, Verantwortungen und Kompetenzen werden in individuellen Stellenbeschreibungen geregelt.
+4
 
-4 Aufgaben und Kompetenzen gemäss Absatz 1 Buchstaben h bis w [Fassung vom 12. 12. 2014] können an die Abteilungsleitung
-5 Hoheitliche Befugnisse müssen im Schulreglement an die Abteilungsleitung delegiert werden. [Eingefügt am 12. 12. 2014]
+Aufgaben und Kompetenzen gemäss Absatz 1 Buchstaben h bis w können an
+die Abteilungsleitung delegiert werden. *
+5
 
+Hoheitliche Befugnisse müssen im Schulreglement an die Abteilungsleitung
+delegiert werden. *
 Art. 10
 Unterrichtsorganisation
+1
+Das Schuljahr dauert für die Lernenden in der Regel 38 Schulwochen. Bei
+spezieller Unterrichtsorganisation wie Basislehrjahr oder Blockunterricht gelten
+die Vorgaben sinngemäss.
+2
 
-1 Das Schuljahr dauert für die Lernenden in der Regel 38 Schulwochen. Bei spezieller Unterrichtsorganisation wie Basislehrjahr o
+Das Mittelschul- und Berufsbildungsamt kann in begründeten Fällen Ausnahmen bewilligen.
+3
 
-sinngemäss.
-2 Das Mittelschul- und Berufsbildungsamt kann in begründeten Fällen Ausnahmen bewilligen.
-
-3 Es kann im Interesse einer kantonalen und interkantonalen Koordination Termine für den Ferienbeginn oder für das Ferienende
-
-Art. 10a [Eingefügt am 27. 5. 2008]
-Ausfall von Lektionen
-
-Die Schulleitung kann Lektionen ausfallen lassen, um in besonderen Fällen schulorganisatorisch sinnvolle Lösungen zu treffen. D
-werden.
+Es kann im Interesse einer kantonalen und interkantonalen Koordination Termine für den Ferienbeginn oder für das Ferienende festlegen.
+Art. 10a * Ausfall von Lektionen
+1
+Die Schulleitung kann Lektionen ausfallen lassen, um in besonderen Fällen
+schulorganisatorisch sinnvolle Lösungen zu treffen. Der Bildungserfolg darf dadurch nicht gefährdet werden.
 Art. 11
 Schuljahresbeginn
-1 An Berufsfachschulen beginnt das Schuljahr administrativ in der Regel am 1. August.
+1
+An Berufsfachschulen beginnt das Schuljahr administrativ in der Regel am 1.
+August.
+2
 
-2 Die Schulleitung kann für Lehrgänge der höheren Berufsbildung den Schuljahresbeginn auf einen anderen Zeitpunkt festsetzen
+Die Schulleitung kann für Lehrgänge der höheren Berufsbildung den Schuljahresbeginn auf einen anderen Zeitpunkt festsetzen.
+3
 
-3 Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts kann für besondere Ausbildungsmodelle der Sekund
-
+Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts
+kann für besondere Ausbildungsmodelle der Sekundarstufe II Ausnahmen bewilligen.
 Art. 12
 Unterrichtssprache
-1 Der Unterricht an Berufsfachschulen und Vollzeitschulen erfolgt in der Standardsprache.
+1
+Der Unterricht an Berufsfachschulen und Vollzeitschulen erfolgt in der Standardsprache.
+2
 
-2 Der Sportunterricht und der berufspraktische Unterricht an Lehrwerkstätten und berufsvorbereitenden Schuljahren sind davon a
+Der Sportunterricht und der berufspraktische Unterricht an Lehrwerkstätten
+und berufsvorbereitenden Schuljahren sind davon ausgenommen.
+
+7
+
+435.111.1
 
 Art. 13
 Klassenbestände
-1 Die Anzahl Lernender pro Klasse in berufsvorbereitenden Schuljahren ist im entsprechenden Lehrplan geregelt.
+1
+Die Anzahl Lernender pro Klasse in berufsvorbereitenden Schuljahren ist im
+entsprechenden Lehrplan geregelt.
+2
 
-2 In den übrigen Brückenangeboten und in der beruflichen Grundbildung werden in der Regel Klassen mit höchstens 24 Lernend
+In den übrigen Brückenangeboten und in der beruflichen Grundbildung werden in der Regel Klassen mit höchstens 24 Lernenden gebildet. Die Abteilung
+Berufsfachschulen des Mittelschul- und Berufsbildungsamts entscheidet über
+Ausnahmen. *
+3
 
-des Mittelschul- und Berufsbildungsamts entscheidet über Ausnahmen. [Fassung vom 27. 5. 2011]
+Sind weniger als 10 Lernende in einer Klasse, so bedarf die Schule einer Ausnahmebewilligung der Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts. Diese prüft, ob interkantonale Lösungen gefunden oder ob Klassen pro Berufsfeld oder mit mehreren Jahrgängen geführt werden können.
+4
 
-3 Sind weniger als 10 Lernende in einer Klasse, so bedarf die Schule einer Ausnahmebewilligung der Abteilung Berufsfachschule
+In der beruflichen Grundbildung mit Berufsattest (EBA) werden Klassen mit in
+der Regel 12 bis 15 Lernenden geführt. *
+5
 
-Diese prüft, ob interkantonale Lösungen gefunden oder ob Klassen pro Berufsfeld oder mit mehreren Jahrgängen geführt werden
-
-4 In der beruflichen Grundbildung mit Berufsattest (EBA) werden Klassen mit in der Regel 12 bis 15 Lernenden geführt. [Fassung
-5 ... [Aufgehoben am 12. 12. 2014]
+…*
 
 Art. 14
 Umteilung von Lernenden
+1
+Sind zur Optimierung von Klassenbeständen Umteilungen von Lernenden notwendig, werden Lernende aus anderen Kantonen gleich behandelt wie solche
+aus dem Kanton Bern.
+2
 
-1 Sind zur Optimierung von Klassenbeständen Umteilungen von Lernenden notwendig, werden Lernende aus anderen Kantonen
-
-Bern.
-
-2 Liegen für einen Schulort mehr Gesuche vor als Plätze verfügbar sind, so wird die Erreichbarkeit der Schulen von den Wohnort
-
-für die Umteilung hinzugezogen.
-3 Die Reisezeiten des öffentlichen Verkehrs vom Wohnort zum Schulort dienen als Entscheidungsgrundlage.
-
-Art. 15
-Ausserkantonaler Schulbesuch
-
-Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts bewilligt Lernenden auf begründetes Gesuch hin den a
-für die Betroffenen eine wesentliche Erleichterung bedeutet.
-Art. 16
-Dispensation vom Sportunterricht
-Die Schulleitung kann Lernende, die eine Zweitausbildung absolvieren, vom Besuch des Sportunterrichts dispensieren.
-Art. 17
-Leistungsbeurteilung
-
-1 Die Leistungen werden in Semester- und Abschlusszeugnissen mit ganzen und halben Noten von 6 bis 1 bewertet. Noten unte
-
-2 Die Semesternoten errechnen sich aufgrund erteilter Einzelnoten in schriftlichen oder mündlichen Arbeiten. Arbeiten, die trotz M
-
-ausgeführt oder nicht fristgerecht abgegeben worden sind, werden mit der Note 1 bewertet.
-
-3 In Fächern mit einer Wochenlektion müssen mindestens zwei Einzelnoten und in Fächern mit mehr als einer Wochenlektion mi
-4 Bei spezieller Unterrichtsorganisation wie Blockunterricht gelten die Vorgaben sinngemäss.
-
-Art. 18
-Information der Lehrbetriebe
-1 Die Berufsfachschule bedient den Lehrbetrieb mit einer Kopie des Schulzeugnisses.
-
-2 Informationen der Berufsfachschulen an den Lehrbetrieb gemäss Artikel 19 des Gesetzes vom 14. Juni 2005 über die Berufsbil
-
-Berufsberatung (BerG [BSG 435.11]) sind zu dokumentieren.
+Liegen für einen Schulort mehr Gesuche vor als Plätze verfügbar sind, so wird
+die Erreichbarkeit der Schulen von den Wohnorten der Lernenden als Entscheidungsgrundlage für die Umteilung hinzugezogen.
 3
 
+Die Reisezeiten des öffentlichen Verkehrs vom Wohnort zum Schulort dienen
+als Entscheidungsgrundlage.
+Art. 15
+Ausserkantonaler Schulbesuch
+1
+Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts bewilligt Lernenden auf begründetes Gesuch hin den ausserkantonalen Schulbesuch, sofern dieser für die Betroffenen eine wesentliche Erleichterung bedeutet.
+Art. 16
+Dispensation vom Sportunterricht
+1
+Die Schulleitung kann Lernende, die eine Zweitausbildung absolvieren, vom
+Besuch des Sportunterrichts dispensieren.
+Art. 17
+Leistungsbeurteilung
+1
+Die Leistungen werden in Semester- und Abschlusszeugnissen mit ganzen
+und halben Noten von 6 bis 1 bewertet. Noten unter 4 sind ungenügend.
+
+8
+
+435.111.1
+
+2
+
+Die Semesternoten errechnen sich aufgrund erteilter Einzelnoten in schriftlichen oder mündlichen Arbeiten. Arbeiten, die trotz Mahnung und ohne zwingende Gründe nicht ausgeführt oder nicht fristgerecht abgegeben worden sind,
+werden mit der Note 1 bewertet.
+3
+
+In Fächern mit einer Wochenlektion müssen mindestens zwei Einzelnoten und
+in Fächern mit mehr als einer Wochenlektion mindestens drei Einzelnoten vorliegen.
+4
+
+Bei spezieller Unterrichtsorganisation wie Blockunterricht gelten die Vorgaben
+sinngemäss.
+Art. 18
+Information der Lehrbetriebe
+1
+Die Berufsfachschule bedient den Lehrbetrieb mit einer Kopie des Schulzeugnisses.
+2
+
+Informationen der Berufsfachschulen an den Lehrbetrieb gemäss Artikel 19
+des Gesetzes vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und
+die Berufsberatung (BerG1)) sind zu dokumentieren.
 Art. 19
+
 Informationsaustausch zwischen Berufsfachschulen und Volksschulen
-Die Berufsfachschulen pflegen den regelmässigen Informationsaustausch mit den Lehrkräften der Sekundarstufe I.
+1
+Die Berufsfachschulen pflegen den regelmässigen Informationsaustausch mit
+den Lehrkräften der Sekundarstufe I.
+
+1)
+
+BSG 435.11
+
+9
+
+435.111.1
+
 Art. 20
 Voraussetzungen für den Berufsfachschulbesuch
-1 Lernende benötigen zum Berufsfachschulbesuch einen genehmigten Lehr- oder Vorlehrvertrag. [Fassung vom 27. 5. 2011]
+1
+Lernende benötigen zum Berufsfachschulbesuch einen genehmigten Lehroder Vorlehrvertrag. *
+2
 
-2 Erwachsene Lernende gemäss Artikel 32 der Verordnung über die Berufsbildung (BBV [SR 412.101]) müssen zum Berufsfachs
+Erwachsene Lernende gemäss Artikel 32 der Verordnung über die Berufsbildung (BBV1)) müssen zum Berufsfachschulbesuch eine Bewilligung der Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts vorweisen.
+3
 
-Betriebliche Bildung des Mittelschul- und Berufsbildungsamts vorweisen.
+Bei einem Lehrabbruch kann eine Lernende oder ein Lernender die Berufsfachschule während höchstens drei Monaten oder während des ganzen letzten
+Semesters vor der Abschlussprüfung weiterhin besuchen. Über weitergehende
+Ausnahmen im Einzelfall entscheidet die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts.
+4
 
-3 Bei einem Lehrabbruch kann eine Lernende oder ein Lernender die Berufsfachschule während höchstens drei Monaten oder w
-
-Abschlussprüfung weiterhin besuchen. Über weitergehende Ausnahmen im Einzelfall entscheidet die Abteilung Betriebliche Bildu
-
-4 Lernende in der Vorlehre können nach Auflösung eines Vorlehrvertrags noch während höchstens sechs Schulwochen [Fassung
-
-besuchen. Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts entscheidet über Ausnahmen. [Eingefügt a
-Art. 21 [Fassung vom 12. 12. 2014]
-
+Lernende in der Vorlehre können nach Auflösung eines Vorlehrvertrags noch
+während höchstens sechs Schulwochen die Berufsfachschule besuchen. Die
+Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts entscheidet über Ausnahmen. *
+Art. 21 *
 Freikurse, Stützkurse
+1
+Für Schulen beträgt die Summe der Lektionen für Stütz- und Freikurse pro
+Schuljahr höchstens sechs Prozent der Lektionen in der Grundbildung.
+2
 
-1 Für Schulen beträgt die Summe der Lektionen für Stütz- und Freikurse pro Schuljahr höchstens sechs Prozent der Lektionen in
+Für Schulen mit Berufsmaturität (BM) beträgt die Summe der Lektionen für
+Stütz- und Freikurse pro Schuljahr höchstens drei Prozent der Lektionen
+Grundbildung ohne BM plus drei Prozent der Lektionen Grundausbildung inklusive Lektionen der BM 1 und der BM 2. *
+3
 
-2 Für Schulen mit Berufsmaturität (BM) beträgt die Summe der Lektionen für Stütz- und Freikurse pro Schuljahr höchstens drei P
+Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts entscheidet über Ausnahmen.
+4
 
-plus drei Prozent der Lektionen der BM 1 und der BM 2.
-3 Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts entscheidet über Ausnahmen.
+Lernende, die einen Stützkurs besuchen, können in der Regel keine Freikurse
+belegen. Die Schulleitung entscheidet über Ausnahmen.
 
-4 Lernende, die einen Stützkurs besuchen, können in der Regel keine Freikurse belegen. Die Schulleitung entscheidet über Ausn
+2.3.1 Kurse für Erweiterte Allgemeinbildung (EA-Kurse) *
+Art. 21a * Angebot
+1
+Die Berufsfachschulen können während der Grundbildung EAKurse anbieten.
+In der Grundbildung zum EFZ Kaufleute (E-Profil) gibt es keine EA-Kurse.
+2
 
-2.3.1 Kurse für Erweiterte Allgemeinbildung (EA-Kurse) [Eingefügt am 12. 12. 2014]
-Art. 21a [Eingefügt am 12. 12. 2014]
-Angebot
+In den Fächern erste und zweite Landessprache, Englisch und Mathematik
+wird der Stoff des Lehrplans für die Sekundarstufe I auf Sekundarschulniveau
+bzw. Niveau B unterrichtet.
+1)
 
-1 Die Berufsfachschulen können während der Grundbildung EAKurse anbieten. In der Grundbildung zum EFZ Kaufleute (E-Profil
+SR 412.101
 
-2 In den Fächern erste und zweite Landessprache, Englisch und Mathematik wird der Stoff des Lehrplans für die Sekundarstufe I
+10
 
-unterrichtet.
+435.111.1
 
-3 Der erfolgreiche Besuch des EA-Kurses wird mit einem EA-Zertifikat abgeschlossen und berechtigt zum prüfungsfreien Übertrit
+3
 
-Typ Wirtschaft.
-Art. 21b [Eingefügt am 12. 12. 2014]
-Aufnahme
+Der erfolgreiche Besuch des EA-Kurses wird mit einem EA-Zertifikat abgeschlossen und berechtigt zum prüfungsfreien Übertritt in eine BM 2; davon ausgenommen ist der Typ Wirtschaft.
+Art. 21b * Aufnahme
+1
+Aufgenommen werden Lernende, die in der Berufsfachschule am Ende des
+Semesters vor dem Eintritt ein genügendes Zeugnis aufweisen und deren Lehrbetrieb mit dem Besuch einverstanden ist.
+2
 
-1 Aufgenommen werden Lernende, die in der Berufsfachschule am Ende des Semesters vor dem Eintritt ein genügendes Zeugni
+Die Aufnahme ins erste Semester erfolgt provisorisch.
 
-Besuch einverstanden ist.
-2 Die Aufnahme ins erste Semester erfolgt provisorisch.
+Art. 21c * Sprachdiplome
+1
+Die Schulleitung kann Lernende vom Unterricht in den Fächern zweite Landessprache oder Englisch dispensieren, wenn sie im Besitze eines internationalen Sprachdiploms sind.
+2
 
-Art. 21c [Eingefügt am 12. 12. 2014]
-Sprachdiplome
+Für die Zeugnisnote wird die Bewertung des Sprachdiploms gemäss der Tabelle in Anhang 2 in Noten umgerechnet.
+Art. 21d * Promotion und Abschluss
+1
+Für die Promotion ins nächste Semester muss der auf eine Dezimalstelle gerundete Notendurchschnitt in den unterrichteten Fächern mindestens 4,0 betragen. Die Note im Fach Mathematik zählt doppelt.
+2
 
-1 Die Schulleitung kann Lernende vom Unterricht in den Fächern zweite Landessprache oder Englisch dispensieren, wenn sie im
-
-sind.
-2 Für die Zeugnisnote wird die Bewertung des Sprachdiploms gemäss der Tabelle in Anhang 2 in Noten umgerechnet.
-
-Art. 21d [Eingefügt am 12. 12. 2014]
-Promotion und Abschluss
-
-1 Für die Promotion ins nächste Semester muss der auf eine Dezimalstelle gerundete Notendurchschnitt in den unterrichteten Fä
-
-Fach Mathematik zählt doppelt.
-2 Aus dem EA-Kurs ausgeschlossen wird, wer
+Aus dem EA-Kurs ausgeschlossen wird, wer
 
 a
 
-am Ende des ersten Semesters die Promotionsbedingungen nicht erfüllt oder
-
+am Ende des ersten Semesters die Promotionsbedingungen nicht erfüllt
+oder
 b
+nach dem ersten Semester die Promotionsbedingungen mehr als einmal
+nicht erfüllt.
+3
+Wenn in einem Fach der EA-Kurs nicht besucht wird, weil im Pflichtunterricht
+der Grundbildung der Unterrichtsstoff des EA-Kurses bereits vermittelt wird,
+wird für dieses Fach die Note des Pflichtunterrichts in das EA-Zeugnis übernommen.
+Art. 21e * EA-Zertifikat
+1
+Zur Erlangung des EA-Zertifikats muss der Notendurchschnitt des dritten und
+vierten Semesters mindestens 4,0 betragen.
 
-nach dem ersten Semester die Promotionsbedingungen mehr als einmal nicht erfüllt.
+11
 
-3 Wenn in einem Fach der EA-Kurs nicht besucht wird, weil im Pflichtunterricht der Grundbildung der Unterrichtsstoff des EA-Kur
+435.111.1
 
-die Note des Pflichtunterrichts in das EA-Zeugnis übernommen.
-Art. 21e [Eingefügt am 12. 12. 2014]
-EA-Zertifikat
-Zur Erlangung des EA-Zertifikats muss der Notendurchschnitt des dritten und vierten Semesters mindestens 4,0 betragen.
-2.4 Handelsmittelschulen (HMS) ohne Berufsmaturität (BM) [Titel Fassung vom 12. 12. 2014]
+2.4 Handelsmittelschulen (HMS) ohne Berufsmaturität (BM) *
 2.4.1 Aufnahmeverfahren
 Art. 22
-Prüfungsfreie Aufnahme für Kandidatinnen und Kandidaten aus dem deutschsprachigen Kantonsteil [Fassung vom 12. 12. 2014]
 
-1 Unter Vorbehalt von Artikel 27 wird prüfungsfrei in eine HMS aufgenommen, wer am Ende des ersten Semesters des 9. Schulja
-
+Prüfungsfreie Aufnahme für Kandidatinnen und Kandidaten aus
+dem deutschsprachigen Kantonsteil *
+1
+Unter Vorbehalt von Artikel 27 wird prüfungsfrei in eine HMS aufgenommen,
+wer am Ende des ersten Semesters des 9. Schuljahrs
 a
-
-den gymnasialen Unterricht besucht oder
-
 b
 
-bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und Lernverhalten in den Fächern Deutsch, Französisch, M
-im Hinblick auf den Unterricht an einer HMS als geeignet beurteilt wird.
+den gymnasialen Unterricht besucht oder
+bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und
+Lernverhalten in den Fächern Deutsch, Französisch, Mathematik und Natur–Mensch–Mitwelt im Hinblick auf den Unterricht an einer HMS als geeignet beurteilt wird.
+2
+Die zuständige Behörde der Volksschule beurteilt die Eignung für den Besuch
+einer HMS und eröffnet ihren Entscheid mit einer Verfügung.
+3
 
-2 Die zuständige Behörde der Volksschule beurteilt die Eignung für den Besuch einer HMS und eröffnet ihren Entscheid mit einer
+Die Beurteilung erfolgt sinngemäss derjenigen für den Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgesetzgebung. *
+4
 
-3 Die Beurteilung erfolgt sinngemäss derjenigen für den Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschul
+Erfolgt keine prüfungsfreie Aufnahme, kann die gesetzliche Vertretung die
+Schülerin oder den Schüler zur Aufnahmeprüfung an eine HMS anmelden.
+5
 
-4 Erfolgt keine prüfungsfreie Aufnahme, kann die gesetzliche Vertretung die Schülerin oder den Schüler zur Aufnahmeprüfung an
+Schülerinnen und Schüler mit ausserkantonalem Wohnsitz werden prüfungsfrei aufgenommen, wenn sie den gymnasialen Unterricht besucht haben.
+Art. 22a *
 
-5 Schülerinnen und Schüler mit ausserkantonalem Wohnsitz werden prüfungsfrei aufgenommen, wenn sie den gymnasialen Unte
-
-Art. 22a [Fassung vom 12. 12. 2014]
-Prüfungsfreie Aufnahme für Kandidatinnen und Kandidaten aus dem französischsprachigen Kantonsteil
-
-1 Unter Vorbehalt von Artikel 27 wird prüfungsfrei in eine HMS aufgenommen, wer am Ende des ersten Semesters des 9. Schulja
-
-Fächern Französisch, Deutsch und Mathematik mindestens folgende Punktzahl erreicht:
+Prüfungsfreie Aufnahme für Kandidatinnen und Kandidaten aus
+dem französischsprachigen Kantonsteil
+1
+Unter Vorbehalt von Artikel 27 wird prüfungsfrei in eine HMS aufgenommen,
+wer am Ende des ersten Semesters des 9. Schuljahres in einer öffentlichen
+Schule in den Fächern Französisch, Deutsch und Mathematik mindestens folgende Punktzahl erreicht:
 1. Niveau AAA:
 11,0 Punkte
 2. Niveau AAB:
@@ -526,335 +583,417 @@ Fächern Französisch, Deutsch und Mathematik mindestens folgende Punktzahl erre
 13,0 Punkte
 7. Niveau BBC:
 13,0 Punkte
+2
+Erfolgt keine prüfungsfreie Aufnahme, kann die Schülerin oder der Schüler
+von der gesetzlichen Vertretung zur Aufnahmeprüfung angemeldet werden.
 
-2 Erfolgt keine prüfungsfreie Aufnahme, kann die Schülerin oder der Schüler von der gesetzlichen Vertretung zur Aufnahmeprüfu
+12
 
-Art. 22b [Eingefügt am 12. 12. 2014]
-Altersgrenzen
+435.111.1
 
-1 An eine HMS werden Lernende zugelassen, die das 18. Altersjahr nicht vor dem 1. Mai desjenigen Jahres vollendet haben, in d
+Art. 22b * Altersgrenzen
+1
+An eine HMS werden Lernende zugelassen, die das 18. Altersjahr nicht vor
+dem 1. Mai desjenigen Jahres vollendet haben, in dem sie in das erste Handelsmittelschuljahr eintreten wollen.
+2
 
-eintreten wollen.
-2 In begründeten Fällen kann die Schulleitung Ausnahmen bewilligen.
+In begründeten Fällen kann die Schulleitung Ausnahmen bewilligen.
 
 Art. 23
-Prüfungsfreie Aufnahme aus Privatschulen [Fassung vom 12. 12. 2014]
+Prüfungsfreie Aufnahme aus Privatschulen *
+1
+Die zuständigen Organe von Privatschulen können Schülerinnen und Schüler
+für den Besuch der HMS ohne BM zum prüfungsfreien Übertritt empfehlen,
+wenn die Voraussetzungen von Artikel 22b und 22 bzw. 22a erfüllt sind. *
+2
 
-1 Die zuständigen Organe von Privatschulen können Schülerinnen und Schüler für den Besuch der HMS ohne BM zum prüfungs
-
-Voraussetzungen von Artikel 22b und 22 bzw. 22a erfüllt sind. [Fassung vom 12. 12. 2014]
-
-2 Zum Zeitpunkt der Beurteilung muss die Schülerin bzw. der Schüler mindestens während den drei vorangehenden Semestern d
-
+Zum Zeitpunkt der Beurteilung muss die Schülerin bzw. der Schüler mindestens während den drei vorangehenden Semestern die betreffende Privatschule
+besucht haben.
 Art. 24
-Aufnahmeprüfung [Fassung vom 12. 12. 2014]
+Aufnahmeprüfung *
+1
+Die HMS führen eine schriftliche Aufnahmeprüfung in den Fächern erste Landessprache, zweite Landessprache und Mathematik durch. Die Prüfungspensen richten sich nach dem Sekundarschulniveau des Lehrplans für die Volksschule und berücksichtigen die Ziele und Inhalte für das 9. Schuljahr. Sie werden jeweils zu Beginn des Schuljahres im Amtlichen Schulblatt publiziert. *
+2
 
-1 Die HMS führen eine schriftliche Aufnahmeprüfung in den Fächern erste Landessprache, zweite Landessprache und Mathemat
+Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Fachnoten
+mindestens 4,0 beträgt und nicht mehr als eine ungenügende Fachnote erzielt
+wird.
+3
 
-nach dem Sekundarschulniveau des Lehrplans für die Volksschule und berücksichtigen die Ziele und Inhalte für das 9. Schuljahr.
-im Amtlichen Schulblatt publiziert. [Fassung vom 12. 12. 2014]
-
-2 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Fachnoten mindestens 4,0 beträgt und nicht mehr als eine un
-3 Die Schulleitung der HMS eröffnet ihren Entscheid mit einer Verfügung.
+Die Schulleitung der HMS eröffnet ihren Entscheid mit einer Verfügung.
 
 Art. 25
-Provisorische Aufnahme [Fassung vom 12. 12. 2014]
-
+Provisorische Aufnahme *
+1
 Die Aufnahme erfolgt provisorisch für ein Semester.
-Art. 26
-... [Aufgehoben am 12. 12. 2014]
+Art. 26 *
+
+…
+
 Art. 27
 Aufnahmekapazität
+1
+Wenn die Zahl der prüfungsfrei aufzunehmenden Lernenden die Kapazität der
+HMS übersteigt und keine Umteilung in eine andere HMS der gleichen Sprachregion möglich ist, wird unter Vorbehalt der Absätze 2 und 3 eine Aufnahmeprüfung für alle durchgeführt. *
+2
 
-1 Wenn die Zahl der prüfungsfrei aufzunehmenden Lernenden die Kapazität der HMS übersteigt und keine Umteilung in eine and
+Ausgenommen von der Aufnahmeprüfung wird im deutschsprachigen
+Kantonsteil, wer im ersten Semester des 9. Schuljahrs den gymnasialen Unterricht besucht.
 
-ist, wird unter Vorbehalt der Absätze 2 und 3 eine Aufnahmeprüfung für alle durchgeführt. [Fassung vom 27. 5. 2011]
+13
 
-2 Ausgenommen von der Aufnahmeprüfung wird im deutschsprachigen Kantonsteil, wer im ersten Semester des 9. Schuljahrs de
+435.111.1
 
-3 Ausgenommen von der Aufnahmeprüfung wird im französischsprachigen Kantonsteil, wer eine Klasse/Abteilung p besucht und
+3
 
-des ersten Semesters des 9. Schuljahres die Promotionsbedingungen erfüllt.
+Ausgenommen von der Aufnahmeprüfung wird im französischsprachigen
+Kantonsteil, wer eine Klasse/Abteilung p besucht und aufgrund des Beurteilungsberichts am Ende des ersten Semesters des 9. Schuljahres die Promotionsbedingungen erfüllt.
 Art. 28
 Ausserordentliche Aufnahmen
+1
+Bei Kandidatinnen und Kandidaten aus anderen Ausbildungsgängen der Sekundarstufe II entscheidet die Schulleitung gestützt auf die Vorbildung über die
+Aufnahme in eine bestehende HMS-Klasse, sofern freie Plätze vorhanden
+sind. *
+2
 
-1 Bei Kandidatinnen und Kandidaten aus anderen Ausbildungsgängen der Sekundarstufe II entscheidet die Schulleitung gestützt
-
-bestehende HMS-Klasse, sofern freie Plätze vorhanden sind. [Fassung vom 18. 6. 2013]
-2 Die Aufnahme erfolgt provisorisch für ein Semester.
+Die Aufnahme erfolgt provisorisch für ein Semester.
 
 2.4.2 Promotionen
-Art. 29 [Fassung vom 27. 5. 2011]
+Art. 29 *
 Promotionsfächer
+1
+Der eidgenössische Bildungsplan für die schulisch organisierte Grundbildung
+des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) und der
+kantonale Lehrplan legen die Promotionsfächer fest. Die Schulen können im
+Schullehrplan ein oder zwei zusätzliche Promotionsfächer bestimmen. *
+2
 
-1 Der eidgenössische Bildungsplan für die schulisch organisierte Grundbildung des Staatssekretariats für Bildung, Forschung und
+Für die Promotion zählen im ersten Ausbildungsjahr zehn, im zweiten neun
+und im dritten acht Fächer.
+3
 
-und der kantonale Lehrplan legen die Promotionsfächer fest. Die Schulen können im Schullehrplan ein oder zwei zusätzliche Prom
-2 Für die Promotion zählen im ersten Ausbildungsjahr zehn, im zweiten neun und im dritten acht Fächer.
-3 Im Fach Sport und in den Freifächern werden Zeugnisnoten erteilt, die jedoch für die Promotion nicht zählen.
-
+Im Fach Sport und in den Freifächern werden Zeugnisnoten erteilt, die jedoch
+für die Promotion nicht zählen.
 Art. 30
 Definitive Aufnahme
+1
 Definitiv aufgenommen wird, wer am Ende des Probesemesters die Promotionsbedingungen gemäss Artikel 32 erfüllt.
 Art. 31
 Verlängerung des Provisoriums bzw. Ausschluss
-1 Die Schulleitung kann das Provisorium in begründeten Fällen um ein Semester verlängern. Andernfalls erfolgt der Ausschluss.
-2 Werden die Promotionsbedingungen nach der Verlängerung des Provisoriums nicht erfüllt, erfolgt der Ausschluss.
+1
+Die Schulleitung kann das Provisorium in begründeten Fällen um ein Semester verlängern. Andernfalls erfolgt der Ausschluss.
+2
+
+Werden die Promotionsbedingungen nach der Verlängerung des Provisoriums
+nicht erfüllt, erfolgt der Ausschluss.
+
+14
+
+435.111.1
 
 Art. 32
 Promotion
-Für die Promotion ins nächste Semester müssen folgende Bedingungen erfüllt sein:
-a
-
-der auf eine Dezimalstelle gerundete Durchschnitt aller für die Promotion zählenden Noten beträgt mindestens 4,0, [Fassung
-
-b
-
-es sind höchstens zwei Fachnoten ungenügend und [Fassung vom 27. 5. 2011]
-
+1
+Für die Promotion ins nächste Semester müssen folgende Bedingungen erfüllt
+sein: *
+a*
+b*
 c
 
+der auf eine Dezimalstelle gerundete Durchschnitt aller für die Promotion
+zählenden Noten beträgt mindestens 4,0,
+es sind höchstens zwei Fachnoten ungenügend und
 die Differenz der ungenügenden Fachnoten zur Note 4,0 übersteigt gesamthaft den Wert von 2,0 nicht.
 
 Art. 33
+
 Provisorische Promotion bzw. Nichtpromotion, Repetition und Ausschluss
+1
+Bei Nichterfüllen der Promotionsbedingungen erfolgt am Ende eines Semesters eine provisorische Promotion. Dies ist letztmals ein halbes Jahr vor Abschluss der Ausbildung möglich.
+2
 
-1 Bei Nichterfüllen der Promotionsbedingungen erfolgt am Ende eines Semesters eine provisorische Promotion. Dies ist letztmals
+Wer zum zweiten Mal die Promotionsbedingungen nicht erfüllt, wird nicht promoviert und muss die letzten zwei Semester repetieren. Eine Verlängerung des
+Provisoriums gemäss Artikel 31 wird nicht mitberücksichtigt. *
+3
 
-möglich.
+Während der Ausbildungszeit kann nur ein Schuljahr repetiert werden.
 
-2 Wer zum zweiten Mal die Promotionsbedingungen nicht erfüllt, wird nicht promoviert und muss die letzten zwei Semester repet
+4
 
-gemäss Artikel 31 wird nicht mitberücksichtigt. [Fassung vom 27. 5. 2011]
-3 Während der Ausbildungszeit kann nur ein Schuljahr repetiert werden.
+Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterricht ausgeschlossen.
+5
 
-4 Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterricht ausgeschlossen.
-5 Die Schulleitung kann in begründeten Fällen gemäss Absatz 2 bis 4 Ausnahmen beschliessen.
+Die Schulleitung kann in begründeten Fällen gemäss Absatz 2 bis 4 Ausnahmen beschliessen.
 
-2.4.3 ... [Aufgehoben am 18. 6. 2013]
-Art. 33a bis 33i
-... [Aufgehoben am 18. 6. 2013]
-2.4a Informatikmittelschule (IMS) [Eingefügt am 18. 6. 2013]
-Art. 33k [Eingefügt am 18. 6. 2013]
-Aufnahme
-1 In eine IMS wird aufgenommen, wer am Ende des ersten Semesters des 9. Schuljahres
+2.4.3 … *
+Art. 33a *
 
+…
+
+Art. 33b *
+
+…
+
+Art. 33c *
+
+…
+
+Art. 33d *
+
+…
+
+Art. 33e *
+
+…
+
+Art. 33f *
+
+…
+
+Art. 33g *
+
+…
+
+Art. 33h *
+
+…
+
+15
+Art. 33i *
+
+435.111.1
+…
+
+2.4a Informatikmittelschule (IMS) *
+Art. 33k * Aufnahme
+1
+In eine IMS wird aufgenommen, wer am Ende des ersten Semesters des 9.
+Schuljahres
 a
 
-den gymnasialen Unterricht im 9. Schuljahr besucht und ein genügendes Zeugnis vorweist oder
-
+den gymnasialen Unterricht im 9. Schuljahr besucht und ein genügendes
+Zeugnis vorweist oder
 b
-
-bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und Lernverhalten in den Fächern Deutsch, Französisch, M
-im Hinblick auf den Unterricht an einer IMS von der zuständigen Behörde der Volksschule als geeignet beurteilt wird, wobei s
-den Bestimmungen für die Empfehlung für den Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgese
-
+bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und
+Lernverhalten in den Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick auf den Unterricht an einer IMS von der zuständigen Behörde der Volksschule als geeignet beurteilt wird, wobei sich
+die Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung
+für den Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgesetzgebung richtet und
 c
-
 die Eignungsprüfung bestanden hat.
+2
+Wer die Voraussetzungen gemäss Absatz 1 nicht erfüllt, absolviert eine Aufnahme- und eine Eignungsprüfung.
+3
 
-2 Wer die Voraussetzungen gemäss Absatz 1 nicht erfüllt, absolviert eine Aufnahme- und eine Eignungsprüfung.
+Für Lernende aus Privatschulen gilt das Empfehlungsverfahren gemäss Absatz 1 Buchstabe b, falls sie zum Zeitpunkt der Anmeldung mindestens während den drei vorangehenden Semestern die betreffende Privatschule besucht
+haben.
+Art. 33l * Altersgrenzen
+1
+An eine IMS wird nur zugelassen, wer bis zum 30. April des Jahres, in dem er
+in das erste Ausbildungsjahr der IMS eintreten will, das 18. Altersjahr noch nicht
+vollendet hat.
+Art. 33m * Eignungsprüfung
+1
+An der Eignungsprüfung werden IT-Grundwissen, Konzentration, Logik und
+räumliche Wahrnehmung geprüft. Die Prüfung dauert 60 bis 90 Minuten. *
+2
 
-3 Für Lernende aus Privatschulen gilt das Empfehlungsverfahren gemäss Absatz 1 Buchstabe b, falls sie zum Zeitpunkt der Anm
+Die Eignungsprüfung ist bestanden, wenn mindestens die Note 4,0 erreicht
+wird.
 
-vorangehenden Semestern die betreffende Privatschule besucht haben.
-Art. 33l [Eingefügt am 18. 6. 2013]
-Altersgrenzen
+16
 
-An eine IMS wird nur zugelassen, wer bis zum 30. April des Jahres, in dem er in das erste Ausbildungsjahr der IMS eintreten will
-Art. 33m [Eingefügt am 18. 6. 2013]
-Eignungsprüfung
+435.111.1
 
-1 An der Eignungsprüfung werden IT-Grundwissen, Konzentration, Logik und räumliche Wahrnehmung geprüft. Die Prüfung daue
-
-2014]
-2 Die Eignungsprüfung ist bestanden, wenn mindestens die Note 4,0 erreicht wird.
-
-Art. 33n [Fassung vom 12. 12. 2014]
-Aufnahmeprüfung
-1 Die Aufnahmeprüfung umfasst je eine schriftliche Prüfung in den folgenden Fächern und über die folgende Dauer:
-
+Art. 33n * Aufnahmeprüfung
+1
+Die Aufnahmeprüfung umfasst je eine schriftliche Prüfung in den folgenden
+Fächern und über die folgende Dauer:
 a
+b
+c
+d
 
 erste Landessprache (Dauer: 75 Minuten),
-
-b
-
 zweite Landessprache (Dauer: 45 Minuten),
-
-c
-
 Englisch (Dauer: 45 Minuten),
-
-d
-
 Mathematik (Dauer: 75 Minuten).
+2
+Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Prüfungsnoten mindestens 4,0 beträgt.
+3
 
-2 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Prüfungsnoten mindestens 4,0 beträgt.
-3 Die Notengewichtung richtet sich nach den Vorschriften für die Aufnahme in die BM Typ Wirtschaft.
+Die Notengewichtung richtet sich nach den Vorschriften für die Aufnahme in
+die BM Typ Wirtschaft.
+Art. 33o * Prüfungsstoff
+1
+Der Prüfungsstoff für die Aufnahme- und die Eignungsprüfung richtet sich
+nach dem Sekundarschulniveau des Lehrplans für die Sekundarstufe I. Er wird
+zu Beginn des Schuljahres im Amtlichen Schulblatt bekannt gegeben.
+Art. 33p * Aufnahme
+1
+Die Schulleitung verfügt über die Aufnahme und eröffnet den Entscheid mit einem Notenausweis und mit einer Rechtsmittelbelehrung.
+2
 
-Art. 33o [Eingefügt am 18. 6. 2013]
-Prüfungsstoff
-Der Prüfungsstoff für die Aufnahme- und die Eignungsprüfung richtet sich nach dem Sekundarschulniveau des Lehrplans für die
-Schuljahres im Amtlichen Schulblatt bekannt gegeben.
-Art. 33p [Eingefügt am 18. 6. 2013]
-Aufnahme
+Der Aufnahmeentscheid berechtigt zum Unterrichtsbeginn im direkt folgenden
+Schuljahr.
+3
 
-1 Die Schulleitung verfügt über die Aufnahme und eröffnet den Entscheid mit einem Notenausweis und mit einer Rechtsmittelbele
+Die Aufnahme erfolgt provisorisch für ein Semester.
 
-2 Der Aufnahmeentscheid berechtigt zum Unterrichtsbeginn im direkt folgenden Schuljahr.
-3 Die Aufnahme erfolgt provisorisch für ein Semester.
+4
 
-4 Erfüllen mehr Kandidatinnen und Kandidaten die Aufnahmebedingungen als Ausbildungsplätze zur Verfügung stehen, erfolgt d
+Erfüllen mehr Kandidatinnen und Kandidaten die Aufnahmebedingungen als
+Ausbildungsplätze zur Verfügung stehen, erfolgt die Aufnahme nach dem Ergebnis der Eignungsprüfung.
+Art. 33q * Entscheid bei Ende des Probesemesters
+1
+Definitiv aufgenommen wird, wer am Ende des Probesemesters die Promotionsbedingungen gemäss Artikel 33r erfüllt.
+2
+3
 
-Eignungsprüfung.
-Art. 33q [Eingefügt am 18. 6. 2013]
-Entscheid bei Ende des Probesemesters
-1 Definitiv aufgenommen wird, wer am Ende des Probesemesters die Promotionsbedingungen gemäss Artikel 33r erfüllt.
-2 Wer die Promotionsbedingungen nicht erfüllt, wird ausgeschlossen.
-3 Die Schulleitung kann das Provisorium in begründeten Fällen um ein Semester verlängern.
+Wer die Promotionsbedingungen nicht erfüllt, wird ausgeschlossen.
 
-Art. 33r [Eingefügt am 18. 6. 2013]
-Promotion
-1 Folgende Fächer gelten für die Promotion:
+Die Schulleitung kann das Provisorium in begründeten Fällen um ein Semester verlängern.
 
+17
+
+435.111.1
+
+Art. 33r * Promotion
+1
+Folgende Fächer sind für die Promotion relevant:
 a
-
 Deutsch,
-
 b
-
 Französisch,
-
 c
-
 Englisch,
-
 d
-
 Finanz- und Rechnungswesen,
-
-e
-
-Wirtschaft und Recht, [Fassung vom 12. 12. 2014]
-
+e * Wirtschaft und Recht,
 f
-
 Informatik,
-
 g
-
 Mathematik,
-
 h
-
 Geschichte,
-
-i
-
-Technik und Umwelt. [Fassung vom 12. 12. 2014]
-
-2 Die Promotion ins nächste Semester setzt voraus, dass
-
+i * Technik und Umwelt.
+2
+Die Promotion ins nächste Semester setzt voraus, dass
 a
-
-der Durchschnitt aller für die Promotion zählenden Noten mindestens 4,0 beträgt, wobei das Fach Informatik für den Durchsc
-
 b
-
-höchstens zwei Fachnoten ungenügend sind und
-
 c
 
-die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert von 2,0 nicht übersteigt.
+der Durchschnitt aller für die Promotion zählenden Noten mindestens 4,0
+beträgt, wobei das Fach Informatik für den Durchschnitt doppelt zählt,
+höchstens zwei Fachnoten ungenügend sind und
+die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den
+Wert von 2,0 nicht übersteigt.
 
-Art. 33s [Eingefügt am 18. 6. 2013]
+Art. 33s *
+
 Provisorische Promotion bzw. Nichtpromotion, Repetition und Ausschluss
+1
+Wer am Ende eines Semesters die Promotionsbedingungen nicht erfüllt, wird
+provisorisch promoviert. Dies ist letztmals ein halbes Jahr vor Abschluss der
+Ausbildung möglich.
+2
 
-1 Wer am Ende eines Semesters die Promotionsbedingungen nicht erfüllt, wird provisorisch promoviert. Dies ist letztmals ein halb
+Wer zum zweiten Mal die Promotionsbedingungen nicht erfüllt, wird nicht promoviert und muss die letzten zwei Semester repetieren. Eine Verlängerung des
+Provisoriums gemäss Artikel 33q Absatz 3 wird nicht mitberücksichtigt.
+3
 
-möglich.
+Während der Ausbildungszeit kann nur einmal repetiert werden.
 
-2 Wer zum zweiten Mal die Promotionsbedingungen nicht erfüllt, wird nicht promoviert und muss die letzten zwei Semester repet
+4
 
-gemäss Artikel 33q Absatz 3 wird nicht mitberücksichtigt.
-3 Während der Ausbildungszeit kann nur einmal repetiert werden.
-4 Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterricht ausgeschlossen.
-5 Die Schulleitung kann in begründeten Fällen Ausnahmen von Absatz 2 bis 4 beschliessen.
+Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterricht ausgeschlossen.
+5
 
-Art. 33t [Eingefügt am 18. 6. 2013]
-Qualifikationsverfahren und Berufsmaturitätsprüfung
-
-Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Informatiker/-in mit Schwerpunkt Applikati
+Die Schulleitung kann in begründeten Fällen Ausnahmen von Absatz 2 bis 4
+beschliessen.
+Art. 33t * Qualifikationsverfahren und Berufsmaturitätsprüfung
+1
+Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Informatiker/-in mit Schwerpunkt Applikationsentwicklung sowie die
 Berufsmaturitätsprüfungen richten sich nach den massgebenden Bestimmungen des Bundes und des Kantons.
+
+18
+
+435.111.1
+
 2.5 Aufnahmeverfahren in Lehrwerkstätten
 Art. 34
-1 In eine Lehrwerkstätte wird im Rahmen der verfügbaren Ausbildungsplätze aufgenommen, wer
-
+1
+In eine Lehrwerkstätte wird im Rahmen der verfügbaren Ausbildungsplätze
+aufgenommen, wer
 a
 
-in einer Schnupperlehre ein standardisiertes Lehrprogramm mit Erfolg absolviert hat oder in einem Aufnahmeverfahren genü
-entsprechende Grundbildung nachweist und
-
+in einer Schnupperlehre ein standardisiertes Lehrprogramm mit Erfolg absolviert hat oder in einem Aufnahmeverfahren genügende Kenntnisse für
+die entsprechende Grundbildung nachweist und
 b
-
 ein Aufnahmegespräch absolviert hat.
+2
+…*
+3
 
-2 ... [Aufgehoben am 27. 5. 2011]
-
-3 Prüfungsinhalt, -umfang und -dauer werden in einem Aufnahmereglement geregelt. Es wird von der Erziehungsdirektion geneh
+Prüfungsinhalt, -umfang und -dauer werden in einem Aufnahmereglement geregelt. Es wird von der Erziehungsdirektion genehmigt. *
 
 2.6 Berufsmaturität (BM)
-
-2.6.1 Aufnahme in den lehrbegleitenden Berufsmaturitätsunterricht (BM 1) und in die Handelsmittelschule mit Berufsmat
-vom 12. 12. 2014]
-
+2.6.1 Aufnahme in den lehrbegleitenden Berufsmaturitätsunterricht (BM
+1) und in die Handelsmittelschule mit Berufsmaturitätsunterricht (HMS
+mit BM) *
 Art. 35
 Prüfungsfreie Aufnahme in eine lehrbegleitende BM 1
+1
+Prüfungsfrei in eine BM 1 aufgenommen wird, wer am Ende des ersten Semesters des 9. Schuljahres *
+a*
 
-1 Prüfungsfrei in eine BM 1 [Fassung vom 12. 12. 2014] aufgenommen wird, wer am Ende des ersten Semesters des 9. Schuljahre
+im deutschsprachigen Kantonsteil den gymnasialen Unterricht besucht
+und ein genügendes Zeugnis vorweist,
+b * im deutschsprachigen Kantonsteil bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und Lernverhalten in den Fächern Deutsch,
+Französisch, Mathematik und Natur – Mensch – Mitwelt im Hinblick auf
+den Unterricht an einer BMS als geeignet beurteilt wird, wobei sich die Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung für den
+Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgesetzgebung richtet,
+c * im französischsprachigen Kantonsteil eine «section préparant aux écoles
+de maturité (section p)» besucht.
+2
+Im deutschsprachigen Kantonsteil beurteilt die zuständige Behörde der Volksschule die Eignung im Hinblick auf den Unterricht an einer BM 1 und eröffnet ihren Entscheid mit Verfügung. *
+3
 
-a
+Erfolgt keine prüfungsfreie Aufnahme, kann die gesetzliche Vertretung die
+Schülerin oder den Schüler zur Aufnahmeprüfung an eine BM 1 anmelden. *
 
-im deutschsprachigen Kantonsteil den gymnasialen Unterricht besucht und ein genügendes Zeugnis vorweist, [Fassung vom
+19
 
-b
+435.111.1
 
-im deutschsprachigen Kantonsteil bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und Lernverhalten in den
-Mathematik und Natur – Mensch – Mitwelt im Hinblick auf den Unterricht an einer BMS als geeignet beurteilt wird, wobei sich
-Bestimmungen für die Empfehlung für den Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgesetzgeb
+4
 
-c
+Für den Eintritt in die BM Typ Gestaltung und Kunst muss eine Eignungsprüfung bestanden werden. *
+Art. 35a *
 
-im französischsprachigen Kantonsteil eine «section préparant aux écoles de maturité (section p)» besucht. [Fassung vom 27.
-
-2 Im deutschsprachigen Kantonsteil beurteilt die zuständige Behörde der Volksschule die Eignung im Hinblick auf den Unterricht
-
-eröffnet ihren Entscheid mit Verfügung.
-
-3 Erfolgt keine prüfungsfreie Aufnahme, kann die gesetzliche Vertretung die Schülerin oder den Schüler zur Aufnahmeprüfung an
-
-anmelden.
-
-4 Für den Eintritt in die BM Typ Gestaltung und Kunst [Fassung vom 12. 12. 2014] muss eine Eignungsprüfung bestanden werden
-
-Art. 35a [Eingefügt am 12. 12. 2014]
 Prüfungsfreie Aufnahme in eine HMS mit BM im deutschsprachigen Kantonsteil
-1 Die prüfungsfreie Aufnahme in eine HMS mit BM im deutschsprachigen Kantonsteil richtet sich nach Artikel 35.
+1
+Die prüfungsfreie Aufnahme in eine HMS mit BM im deutschsprachigen
+Kantonsteil richtet sich nach Artikel 35.
+2
 
-2 Wenn die Zahl der prüfungsfrei aufzunehmenden Schülerinnen und Schüler die zur Verfügung stehenden Plätze übersteigt, wir
+Wenn die Zahl der prüfungsfrei aufzunehmenden Schülerinnen und Schüler
+die zur Verfügung stehenden Plätze übersteigt, wird eine Aufnahmeprüfung für
+alle durchgeführt. Ausgenommen davon ist, wer im ersten Semester des 9.
+Schuljahres den gymnasialen Unterricht besucht und ein genügendes Zeugnis
+aufweist.
+Art. 35b *
 
-Ausgenommen davon ist, wer im ersten Semester des 9. Schuljahres den gymnasialen Unterricht besucht und ein genügendes Z
-Art. 35b [Eingefügt am 12. 12. 2014]
 Prüfungsfreie Aufnahme in eine HMS mit BM im französischsprachigen Kantonsteil
+1
+Prüfungsfrei in eine dreijährige HMS mit BM im französischsprachigen
+Kantonsteil wird aufgenommen, wer die Promotionsbedingungen der „section
+préparant aux écoles de maturité“ am Ende des ersten Semesters des 9. Schuljahres einer öffentlichen Schule erfüllt.
+2
 
-1 Prüfungsfrei in eine dreijährige HMS mit BM im französischsprachigen Kantonsteil wird aufgenommen, wer die Promotionsbedi
-
-maturité“ am Ende des ersten Semesters des 9. Schuljahres einer öffentlichen Schule erfüllt.
-
-2 Prüfungsfrei in eine vierjährige HMS mit BM im französischsprachigen Kantonsteil wird aufgenommen, wer am Ende des ersten
-
-öffentlichen Schule in den Fächern Französisch, Deutsch und Mathematik mindestens folgende Punktzahl erreicht hat:
+Prüfungsfrei in eine vierjährige HMS mit BM im französischsprachigen
+Kantonsteil wird aufgenommen, wer am Ende des ersten Semesters des 9.
+Schuljahres in einer öffentlichen Schule in den Fächern Französisch, Deutsch
+und Mathematik mindestens folgende Punktzahl erreicht hat:
 1. Niveau AAA:
 12,0 Punkte
 2. Niveau AAB:
@@ -865,63 +1004,79 @@ maturité“ am Ende des ersten Semesters des 9. Schuljahres einer öffentlichen
 13,0 Punkte
 5. Niveau BBB:
 14,0 Punkte
+3
+Wenn die Zahl der prüfungsfrei aufzunehmenden Schülerinnen und Schüler in
+eine dreijährige HMS mit BM die zur Verfügung stehenden Plätze übersteigt,
+wird eine Aufnahmeprüfung für alle durchgeführt.
+4
 
-3 Wenn die Zahl der prüfungsfrei aufzunehmenden Schülerinnen und Schüler in eine dreijährige HMS mit BM die zur Verfügung s
+Wenn die Zahl der prüfungsfrei aufzunehmenden Schülerinnen und Schüler in
+eine vierjährige HMS mit BM die zur Verfügung stehenden Plätze übersteigt,
+wird eine Aufnahmeprüfung für alle durchgeführt. Ausgenommen davon ist, wer
+die Aufnahmebedingungen für eine dreijährige HMS mit BM erfüllt.
 
-Aufnahmeprüfung für alle durchgeführt.
+20
 
-4 Wenn die Zahl der prüfungsfrei aufzunehmenden Schülerinnen und Schüler in eine vierjährige HMS mit BM die zur Verfügung s
+435.111.1
 
-Aufnahmeprüfung für alle durchgeführt. Ausgenommen davon ist, wer die Aufnahmebedingungen für eine dreijährige HMS mit BM
 Art. 36
 Prüfungsfreie Aufnahme aus Privatschulen
+1
+Die zuständigen Organe von Privatschulen können Schülerinnen und Schüler
+für den Besuch der BM zum prüfungsfreien Übertritt empfehlen, wenn die Voraussetzungen nach Artikel 35, 35a bzw. 35b erfüllt sind. *
+2
 
-1 Die zuständigen Organe von Privatschulen können Schülerinnen und Schüler für den Besuch der BM zum prüfungsfreien Über
-
-nach Artikel 35, 35a bzw. 35b erfüllt sind. [Fassung vom 12. 12. 2014]
-
-2 Zum Zeitpunkt der Beurteilung muss die Schülerin bzw. der Schüler mindestens während den drei vorangehenden Semestern d
-
+Zum Zeitpunkt der Beurteilung muss die Schülerin bzw. der Schüler mindestens während den drei vorangehenden Semestern die betreffende Privatschule
+besucht haben.
 Art. 37
+
 Aufnahmeprüfung
 1. Prüfungsfächer
-1 Die Aufnahmeprüfung umfasst für alle BM-Typen die Fächer [Fassung vom 12. 12. 2014]
-
+1
+Die Aufnahmeprüfung umfasst für alle BM-Typen die Fächer *
 a
 
-Deutsch (bei Kandidatinnen und Kandidaten französischer Muttersprache: Französisch),
-
+Deutsch (bei Kandidatinnen und Kandidaten französischer Muttersprache:
+Französisch),
 b
-
 Französisch oder Italienisch (bei Kandidatinnen und Kandidaten französischer Muttersprache: Deutsch oder Italienisch),
-
 c
-
 Englisch,
+d * Mathematik.
+2
+…*
+3
 
-d
-
-Mathematik. [Fassung vom 12. 12. 2014]
-
-2 ... [Aufgehoben am 12. 12. 2014]
-
-3 Für die Aufnahme in die BM Typ Gestaltung und Kunst [Fassung vom 12. 12. 2014] wird zusätzlich eine Eignungsprüfung im Fac
-
+Für die Aufnahme in die BM Typ Gestaltung und Kunst wird zusätzlich eine
+Eignungsprüfung im Fach Zeichnen/Gestalten durchgeführt. *
 Art. 38
 2. Prüfungsstoff
+1
+Der Prüfungsstoff richtet sich nach dem Sekundarschulniveau des Lehrplans
+inkl. Mittelschulvorbereitung im deutschsprachigen Kantonsteil bzw. nach Niveau B im französischsprachigen Kantonsteil (jeweils bis Ende des ersten Semesters des 9. Schuljahres).
+2
 
-1 Der Prüfungsstoff richtet sich nach dem Sekundarschulniveau des Lehrplans inkl. Mittelschulvorbereitung im deutschsprachigen
+Die Prüfungspensen werden jeweils zu Beginn des Schuljahres im Amtlichen
+Schulblatt publiziert.
+3
 
-französischsprachigen Kantonsteil (jeweils bis Ende des ersten Semesters des 9. Schuljahres).
-2 Die Prüfungspensen werden jeweils zu Beginn des Schuljahres im Amtlichen Schulblatt publiziert.
-3 Die Schulen stellen die Gleichwertigkeit ihrer Prüfungen in Form und Inhalt untereinander sicher. [Eingefügt am 12. 12. 2014]
-
-Art. 39 [Fassung vom 12. 12. 2014]
+Die Schulen stellen die Gleichwertigkeit ihrer Prüfungen in Form und Inhalt untereinander sicher. *
+Art. 39 *
 3. Prüfungsart
+1
 Die Prüfung wird in allen Fächern schriftlich durchgeführt.
-Art. 40 [Fassung vom 12. 12. 2014]
+Art. 40 *
 4. Prüfungsdauer
-1 Für die schriftliche Prüfung wird die Prüfungsdauer für die einzelnen Fächer wie folgt festgelegt:
+1
+Für die schriftliche Prüfung wird die Prüfungsdauer wie folgt festgelegt:
+
+21
+
+435.111.1
+
+Fach
+
+Prüfungsdauer
 
 erste Landessprache
 
@@ -939,445 +1094,778 @@ Mathematik
 
 75 Minuten
 
-2 Die Eignungsprüfung im Fach Zeichnen/Gestalten für die BM Typ Gestaltung und Kunst dauert 360 Minuten.
+2
 
-Art. 41 [Fassung vom 12. 12. 2014]
+Die Eignungsprüfung im Fach Zeichnen/Gestalten für die BM Typ Gestaltung
+und Kunst dauert 360 Minuten.
+Art. 41 *
 5. Notengewichtung
+1
 Die Noten der Aufnahmeprüfung werden wie folgt gewichtet:
+BM Ausrichtung
 
-Art. 42 [Fassung vom 12. 12. 2014]
+1. Landessprache
+
+2. Landessprache
+
+Englisch
+
+Mathematik
+
+Zeichnen /
+Gestalten
+
+Technik, Archi- 1
+tektur, Life
+Sciences
+
+1
+
+1
+
+3
+
+–
+
+Natur, Landschaft und
+Lebensmittel
+
+1
+
+1
+
+1
+
+2
+
+–
+
+Wirtschaft und 1
+Dienstleistungen Typ
+Wirtschaft
+
+1
+
+1
+
+2
+
+–
+
+Wirtschaft und 1
+Dienstleistungen Typ
+Dienstleistungen
+
+1
+
+1
+
+2
+
+–
+
+Gestaltung
+und Kunst
+
+1
+
+1
+
+1
+
+2
+
+3
+
+Gesundheit
+und Soziales
+
+1
+
+1
+
+1
+
+2
+
+–
+
+22
+
+435.111.1
+
+Art. 42 *
 6. Bestehensnorm
-1 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller gewichteten Fachnoten mindestens 4,0 beträgt.
-2 Für die Aufnahme in die BM Typ Gestaltung und Kunst muss zusätzlich die Eignungsprüfung bestanden werden.
+1
+Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller gewichteten
+Fachnoten mindestens 4,0 beträgt.
+2
 
-Art. 43
-... [Aufgehoben am 12. 12. 2014] .
+Für die Aufnahme in die BM Typ Gestaltung und Kunst muss zusätzlich die
+Eignungsprüfung bestanden werden.
+Art. 43 *
+
+…
+
 Art. 44
 Ausserordentliche Aufnahmen
+1
+Bei Kandidatinnen und Kandidaten aus anderen Ausbildungsgängen der Sekundarstufe II entscheidet die Schulleitung gestützt auf die Vorbildung über die
+teilweise oder ganze Dispensation von einer Aufnahmeprüfung. Die prüfungsfreie Aufnahme erfolgt provisorisch für ein Semester.
+2
 
-1 Bei Kandidatinnen und Kandidaten aus anderen Ausbildungsgängen der Sekundarstufe II entscheidet die Schulleitung gestützt
-
-ganze Dispensation von einer Aufnahmeprüfung. Die prüfungsfreie Aufnahme erfolgt provisorisch für ein Semester.
-
-2 Kandidatinnen und Kandidaten mit ausserkantonalem Wohnsitz, die in ihrem Wohnsitzkanton die Zulassungsbedingungen für e
-
-2014] erfüllen, werden ohne Prüfung aufgenommen.
-
+Kandidatinnen und Kandidaten mit ausserkantonalem Wohnsitz, die in ihrem
+Wohnsitzkanton die Zulassungsbedingungen für einen Eintritt in eine BM erfüllen, werden ohne Prüfung aufgenommen. *
 Art. 45
 Aufnahmeentscheid
+1
+Die Schulleitung verfügt über die Aufnahme und eröffnet den Entscheid mit
+dem Notenausweis und mit einer Rechtsmittelbelehrung.
+2
 
-1 Die Schulleitung verfügt über die Aufnahme und eröffnet den Entscheid mit dem Notenausweis und mit einer Rechtsmittelbeleh
+Der Aufnahmeentscheid aufgrund einer Prüfung oder des Empfehlungsverfahrens berechtigt zum Unterrichtsbeginn in den folgenden zwei Jahren. *
 
-2 Der Aufnahmeentscheid aufgrund einer Prüfung oder des Empfehlungsverfahrens berechtigt zum Unterrichtsbeginn in den folg
-
-2.6.2 Aufnahme in die Berufsmaturitätsschule für gelernte Berufsleute (BM 2 [Fassung vom 12. 12. 2014] )
-Art. 46 [Fassung vom 12. 12. 2014]
+2.6.2 Aufnahme in die Berufsmaturitätsschule für gelernte Berufsleute
+(BM 2 2) *
+Art. 46 *
 Prüfungsfreie Aufnahme
+1
+In eine BM 2 Typ Wirtschaft wird prüfungsfrei aufgenommen, wer im 5. Semester der Grundbildung zum EFZ Kaufleute (E-Profil) in den Fächern Deutsch,
+Französisch, Englisch und Wirtschaft und Gesellschaft (zählt doppelt) einen
+Durchschnitt von mindestens 4,8 aufweist. Wird eine Sprache im 5. Semester
+nicht mehr unterrichtet, so zählt die Note des 4. Semesters.
+2
 
-1 In eine BM 2 Typ Wirtschaft wird prüfungsfrei aufgenommen, wer im 5. Semester der Grundbildung zum EFZ Kaufleute (E-Prof
+In eine BM 2 der übrigen Typen wird prüfungsfrei aufgenommen, wer ein EAZertifikat besitzt oder die Bedingungen gemäss Absatz 1 erfüllt. Vorbehalten
+bleibt die Eignungsprüfung für die BM Typ Gestaltung und Kunst.
+3
 
-Englisch und Wirtschaft und Gesellschaft (zählt doppelt) einen Durchschnitt von mindestens 4,8 aufweist. Wird eine Sprache im 5
-Note des 4. Semesters.
+Die prüfungsfreie Aufnahme ist innerhalb von drei Jahren ab Erwerb der Berechtigung zum prüfungsfreien Eintritt möglich.
 
-2 In eine BM 2 der übrigen Typen wird prüfungsfrei aufgenommen, wer ein EAZertifikat besitzt oder die Bedingungen gemäss Ab
+23
 
-Eignungsprüfung für die BM Typ Gestaltung und Kunst.
-3 Die prüfungsfreie Aufnahme ist innerhalb von drei Jahren ab Erwerb der Berechtigung zum prüfungsfreien Eintritt möglich.
-4 Die Schulleitung entscheidet bei verwandten Berufsgruppen über die prüfungsfreie Aufnahme und die zu prüfenden Fächer.
+435.111.1
 
+4
+
+Die Schulleitung entscheidet bei verwandten Berufsgruppen über die prüfungsfreie Aufnahme und die zu prüfenden Fächer.
 Art. 47
-Aufnahmeprüfung [Fassung vom 12. 12. 2014]
-1 ... [Aufgehoben am 12. 12. 2014]
-2 Die Aufnahme in eine BM 2 erfolgt mit einer Aufnahmeprüfung in den folgenden Fächern und mit folgender Gewichtung:
+1
+…*
 
-3 Für die Aufnahmeprüfung gilt Artikel 42. [Eingefügt am 6. 3. 2007]
+Aufnahmeprüfung *
 
+2
+
+Die Aufnahme in eine BM 2 erfolgt mit einer Aufnahmeprüfung in den folgenden Fächern und mit folgender Gewichtung: *
+BM Ausrichtung
+
+1. Landessprache
+
+2. Landessprache
+
+Englisch
+
+Mathematik Wirtschaft Zeichnen /
+und Gesell- Gestalten
+schaft
+
+Technik,
+Architektur,
+Life
+Sciences
+
+1
+
+1
+
+1
+
+3
+
+–
+
+–
+
+Natur, Land- 1
+schaft und
+Lebensmittel
+
+1
+
+1
+
+2
+
+–
+
+–
+
+Wirtschaft
+und Dienstleistungen
+Typ
+Wirtschaft
+
+1
+
+1
+
+1
+
+–
+
+2
+
+–
+
+Wirtschaft
+und Dienstleistungen
+Typ Dienstleistungen
+
+1
+
+1
+
+1
+
+2
+
+–
+
+–
+
+Gestaltung
+und Kunst
+
+1
+
+1
+
+1
+
+2
+
+–
+
+3
+
+Gesundheit
+und Soziales
+
+1
+
+1
+
+1
+
+2
+
+–
+
+–
+
+3
+
+Für die Aufnahmeprüfung gilt Artikel 42. *
+
+Art. 47a * Prüfungsdauer
+1
+Für die schriftliche Aufnahmeprüfung wird die Prüfungsdauerwie folgt festgelegt:
+
+24
+
+435.111.1
+
+Fach
+
+Prüfungsdauer Typ
+Wirtschaft
+
+übrige Ausrichtungen
+
+erste Landessprache
+
+90 Minuten
+
+75 Minuten
+
+zweite Landessprache
+
+60 Minuten
+
+45 Minuten
+
+Englisch
+
+60 Minuten
+
+45 Minuten
+
+Mathematik
+
+–
+
+75 Minuten
+
+Wirtschaft und Gesellschaft
+
+90 Minuten
+
+–
+
+2
+
+Die Eignungsprüfung im Fach Zeichnen/Gestalten für die BM TypGestaltung
+und Kunst dauert 360 Minuten.
 Art. 48
 Ausserordentliche Aufnahme
+1
+Die Schulleitung kann gestützt auf die Vorbildung Kandidatinnen und Kandidaten ganz oder teilweise von der Aufnahmeprüfung befreien.
+2
 
-1 Die Schulleitung kann gestützt auf die Vorbildung Kandidatinnen und Kandidaten ganz oder teilweise von der Aufnahmeprüfung
-2 ... [Aufgehoben am 6. 3. 2007]
+…*
 
 Art. 49
 Aufnahme
-1 Die Aufnahme in eine BM [Fassung vom 12. 12. 2014] erfolgt immer provisorisch für ein Semester.
-2 Im Übrigen richtet sich das Verfahren nach den Bestimmungen für die Aufnahme in die BM 1 [Fassung vom 12. 12. 2014]
+1
+Die Aufnahme in eine BM erfolgt immer provisorisch für ein Semester. *
+2
+
+Im Übrigen richtet sich das Verfahren nach den Bestimmungen für die Aufnahme in die BM 1. *
 
 2.6.3 Promotion
-Art. 50 [Fassung vom 12. 12. 2014]
+Art. 50 *
 1. BM 1 inkl. HMS
+1
+Für die Promotion an der BM 1 gelten die Bestimmungen von Artikel 17 Absatz 4 und 5 Buchstabe a der Verordnung des Bundesrates vom 24. Juni 2009
+über die Berufsmaturität (Berufsmaturitätsverordnung, BMV 1)).
+2
 
-1 Für die Promotion an der BM 1 gelten die Bestimmungen von Artikel 17 Absatz 4 und 5 Buchstabe a der Verordnung des Bund
+Die Promotionsfächer sind im Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18. Dezember 2012 für die Berufsmaturität (RLP–BM)2) festgelegt.
+3
 
-Berufsmaturität (Berufsmaturitätsverordnung, BMV [SR 412.103.1]).
+Die zusätzlichen Promotionsfächer für die HMS mit BM sind im kantonalen
+Lehrplan HMS festgelegt.
 
-2 Die Promotionsfächer sind im Rahmenlehrplan des Staatssekretariats für Bildung, Forschung und Innovation (SBFI) vom 18. D
+1)
+2)
 
-BM) [http://www.sbfi.admin.ch/themen/01366/01379/01571/index.html?lang=de] festgelegt.
-3 Die zusätzlichen Promotionsfächer für die HMS mit BM sind im kantonalen Lehrplan HMS festgelegt.
+SR 412.103.1
+http://www.sbfi.admin.ch/themen/01366/01379/01571/index.html?lang=de
 
-4 Im Fach Sport und in den Freifächern werden an der HMS mit BM Zeugnisnoten erteilt, die jedoch für die Promotion nicht zähle
+25
 
-Art. 51 [Fassung vom 12. 12. 2014]
+435.111.1
+
+4
+
+Im Fach Sport und in den Freifächern werden an der HMS mit BM Zeugnisno ten erteilt, die jedoch für die Promotion nicht zählen.
+Art. 51 *
 2. BM 2
+1
+Die Präsenz im BM-Unterricht muss in jedem Semester je Fach mindestens
+80 Prozent betragen. Das Nichterfüllen dieser Bedingung ist gleichbedeutend
+wie das Nichterfüllen der Promotionsbestimmungen. Über Ausnahmen entscheidet die Schulleitung.
 
-Die Präsenz im BM-Unterricht muss in jedem Semester je Fach mindestens 80 Prozent betragen. Das Nichterfüllen dieser Bedin
-der Promotionsbestimmungen. Über Ausnahmen entscheidet die Schulleitung.
 2.6.4 Berufsmaturitätsprüfung (BMP)
 Art. 52
 Zulassung
-1 Zur Berufsmaturitätsprüfung wird zugelassen, wer
+1
+Zur Berufsmaturitätsprüfung wird zugelassen, wer
+a*
 
-a
-
-an der BM 2 [Fassung vom 12. 12. 2014] bis zum Notenschluss in jedem Fach mindestens 80 Prozent des Unterrichts besuch
-
+an der BM 2 bis zum Notenschluss in jedem Fach mindestens 80 Prozent
+des Unterrichts besucht und
 b
-
 eine bewertbare interdisziplinäre Projektarbeit (IDPA) fristgerecht abgeliefert hat.
-
-2 Die Schulleitung entscheidet. Sie kann aus wichtigen Gründen Ausnahmen gewähren.
-
-Art. 53 [Fassung vom 12. 12. 2014]
+2
+Die Schulleitung entscheidet. Sie kann aus wichtigen Gründen Ausnahmen
+gewähren.
+Art. 53 *
 Prüfungsfächer und – dauer, Öffentlichkeit
+1
+Die Bestimmungen über die Prüfungsfächer und die Prüfungsdauer der einzelnen Berufsmaturitätsrichtungen finden sich im RLP–BM.
+2
 
-1 Die Bestimmungen über die Prüfungsfächer und die Prüfungsdauer der einzelnen Berufsmaturitätsrichtungen finden sich im RL
-
-2 Die Prüfungen sind nicht öffentlich. Für die Interdisziplinäre Projektarbeit (IDPA) kann die Schulleitung eine abweichende Rege
-
+Die Prüfungen sind nicht öffentlich. Für die Interdisziplinäre Projektarbeit
+(IDPA) kann die Schulleitung eine abweichende Regelung festlegen.
 Art. 54
 Vorgezogene Prüfungen
-
-Vorgezogene Prüfungen finden an der BM 1 [Fassung vom 12. 12. 2014] frühestens nach dem zweiten Ausbildungsjahr, an der BM
-dem ersten Ausbildungsjahr, statt. Die Kantonale Berufsmaturitätskommission (KBMK) legt auf Antrag der Schulleitung diejenigen
-abgeschlossen werden können.
-Art. 55 [Fassung vom 12. 12. 2014]
+1
+Vorgezogene Prüfungen finden an der BM 1 frühestens nach dem zweiten
+Ausbildungsjahr, an der BM 2 frühestens nach dem ersten Ausbildungsjahr,
+statt. Die Kantonale Berufsmaturitätskommission (KBMK) legt auf Antrag der
+Schulleitung diejenigen Prüfungsfächer fest, die vorzeitig abgeschlossen werden können. *
+Art. 55 *
 Leistungsbewertung und Notenberechnung
-Für die Leistungsbewertung und Notenberechnung gelten die Bestimmungen von Artikel 16 BMV.
+1
+Für die Leistungsbewertung und Notenberechnung gelten die Bestimmungen
+von Artikel 16 BMV.
 Art. 56
-... [Aufgehoben am 12. 12. 2014] .
-Art. 57 [Fassung vom 12. 12. 2014]
-Internationale Sprachdiplome
 
-Ersetzt der Erwerb eines internationalen Sprachdiploms die entsprechende Berufsmaturitätsprüfung, so wird das Ergebnis gemä
-umgerechnet und berücksichtigt.
-Art. 58
-... [Aufgehoben am 12. 12. 2014]
+…
+
+26
+
+435.111.1
+
+Art. 57 *
+Internationale Sprachdiplome
+1
+Ersetzt der Erwerb eines internationalen Sprachdiploms die entsprechende
+Berufsmaturitätsprüfung, so wird das Ergebnis gemäss Vorgaben des Bundes
+in Noten umgerechnet und berücksichtigt.
+Art. 58 *
+
+…
+
 Art. 59
 Aufbewahrung der Prüfungsarbeiten
+1
+Die schriftlichen Arbeiten und die Protokolle der mündlichen Prüfungen werden bis zum Ablauf der Beschwerdefrist bzw. bis zur rechtskräftigen Erledigung
+allfälliger Beschwerden von der Schule aufbewahrt.
+Art. 60 *
 
-Die schriftlichen Arbeiten und die Protokolle der mündlichen Prüfungen werden bis zum Ablauf der Beschwerdefrist bzw. bis zur r
-Beschwerden von der Schule aufbewahrt.
-Art. 60
-... [Aufgehoben am 12. 12. 2014]
+…
+
 Art. 61
-Fernbleiben von der Prüfung und Unregelmässigkeiten während der Prüfung
-Die Bestimmungen von Artikel 83 BerV gelten sinngemäss.
-Art. 62 [Fassung vom 12. 12. 2014]
-Nichtbestehen der BM-Prüfung Typ Wirtschaft
 
-Wird die BM-Prüfung Typ Wirtschaft nicht bestanden, können die BM-Fachnoten als Fachnoten für das Qualifikationsverfahren ü
+Fernbleiben von der Prüfung und Unregelmässigkeiten während
+der Prüfung
+1
+Die Bestimmungen von Artikel 83 BerV gelten sinngemäss.
+Art. 62 *
+Nichtbestehen der BM-Prüfung Typ Wirtschaft
+1
+Wird die BM-Prüfung Typ Wirtschaft nicht bestanden, können die BM-Fachnoten als Fachnoten für das Qualifikationsverfahren übernommen werden.
 Art. 63
 Prüfungswiederholung
-1 Die Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 26 BMV [Fassung vom 12. 12. 2014] .
-2 Die Prüfung kann in der Regel nach einem Jahr wiederholt werden. Über Ausnahmen entscheidet die KBMK.
-3 ... [Aufgehoben am 12. 12. 2014]
+1
+Die Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 26
+BMV. *
+2
+
+Die Prüfung kann in der Regel nach einem Jahr wiederholt werden. Über Ausnahmen entscheidet die KBMK.
+3
+
+…*
 
 2.7 Evaluation der Aufnahmeverfahren
 Art. 64
+1
+Die Berufsfachschulen stellen die Aufgaben für die schriftliche Aufnahmeprüfung den vorbereitenden Schulen nach der Prüfung zur Verfügung und orientieren diese nach dem ersten Semester über die Leistungen der aus ihren Klassen übergetretenen Schülerinnen und Schüler.
 
-Die Berufsfachschulen stellen die Aufgaben für die schriftliche Aufnahmeprüfung den vorbereitenden Schulen nach der Prüfung z
-ersten Semester über die Leistungen der aus ihren Klassen übergetretenen Schülerinnen und Schüler.
+27
+
+435.111.1
 
 2.8 Qualifikationsverfahren und Ausweise
-2.8.1 Qualifikationsverfahren [Titel Fassung vom 12. 12. 2014]
+2.8.1 Qualifikationsverfahren
 Art. 65
 Prüfungsleitung
-Die Prüfungsleitung der Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts
+1
+Die Prüfungsleitung der Abteilung Betriebliche Bildung des Mittelschul- und
+Berufsbildungsamts
 a
-
-führt das Sekretariat der Kantonalen Prüfungskommission,
-
-b
-
-organisiert und koordiniert die Qualifikationsverfahren [Fassung vom 12. 12. 2014] in Zusammenarbeit mit der Chefexpertin od
-Prüfungsgruppen und den betroffenen Berufsfachschulen,
-
+b*
 c
 
-stellt den Ausbildungsbetrieben sowie den Kandidatinnen und Kandidaten ohne Lehrvertrag das Prüfungsaufgebot zu oder ü
-Chefexpertin oder des Chefexperten und erstellt das Kandidatenverzeichnis und
+d*
 
-d
-
-führt das Sekretariat des kantonalen Validierungsorgans. [Eingefügt am 27. 5. 2011]
+führt das Sekretariat der Kantonalen Prüfungskommission,
+organisiert und koordiniert die Qualifikationsverfahren in Zusammenarbeit
+mit der Chefexpertin oder dem Chefexperten der Prüfungsgruppen und
+den betroffenen Berufsfachschulen,
+stellt den Ausbildungsbetrieben sowie den Kandidatinnen und Kandidaten
+ohne Lehrvertrag das Prüfungsaufgebot zu oder überwacht die Aufgebote
+der Chefexpertin oder des Chefexperten und erstellt das Kandidatenverzeichnis und
+führt das Sekretariat des kantonalen Validierungsorgans.
 
 Art. 66
 Chefexpertin, Chefexperte
+1
 Die Chefexpertin oder der Chefexperte
-a
-
-ist verantwortlich für die Vorbereitung und die Durchführung der Qualifikationsverfahren gemäss den Anweisungen der Prüfu
-zugewiesenen Kandidatinnen und Kandidaten, [Fassung vom 12. 12. 2014]
-
+a*
 b
-
-regelt ihre oder seine Stellvertretung,
-
 c
-
-bestimmt die Expertinnen und Experten,
-
-d
-
-ist für die Kontrolle der Material- und Spesenaufwände der Qualifikationsverfahren [Fassung vom 12. 12. 2014] verantwortlich,
-
+d*
 e
-
-regelt die Beschaffung von Prüfungsaufgaben und -material und
-
 f
+g*
+h*
 
+ist verantwortlich für die Vorbereitung und die Durchführung der Qualifikationsverfahren gemäss den Anweisungen der Prüfungsleitung für die ihr
+oder ihm zugewiesenen Kandidatinnen und Kandidaten,
+regelt ihre oder seine Stellvertretung,
+bestimmt die Expertinnen und Experten,
+ist für die Kontrolle der Material- und Spesenaufwände der Qualifikationsverfahren verantwortlich,
+regelt die Beschaffung von Prüfungsaufgaben und -material und
 sorgt für einheitliche Bewertungskriterien,
-
-g
-
 sorgt bei Beschwerden gegen den Prüfungsentscheid für die Stellungnahme zu Handen der Prüfungskommission und
-
-h
-
-sorgt bei Beschwerden gegen die Lernleistungsbestätigung im Validierungsverfahren für die Stellungnahme zu Handen des V
-2011]
+sorgt bei Beschwerden gegen die Lernleistungsbestätigung im Validierungsverfahren für die Stellungnahme zu Handen des Validierungsorgans.
 
 Art. 67
 Expertin, Experte
+1
+Der Einsatz der Expertin oder des Experten richtet sich nach den Anweisungen der Chefexpertin oder des Chefexperten und der Prüfungsleitung.
 
-1 Der Einsatz der Expertin oder des Experten richtet sich nach den Anweisungen der Chefexpertin oder des Chefexperten und de
+28
 
-2 Die Expertin oder der Experte hält ihre bzw. seine Feststellungen betreffend ungenügender Ausbildung der Kandidatin oder des
+435.111.1
 
-im Lehrbetrieb auf dem Notenformular oder in einem separaten Bericht fest.
+2
 
-3 Die Expertinnen und Experten sowie die Fachvorgesetzten besuchen die angebotenen Aus- und Weiterbildungskurse. [Fassun
+Die Expertin oder der Experte hält ihre bzw. seine Feststellungen betreffend
+ungenügender Ausbildung der Kandidatin oder des Kandidaten oder fehlender
+Voraussetzungen im Lehrbetrieb auf dem Notenformular oder in einem separaten Bericht fest.
+3
 
+Die Expertinnen und Experten sowie die Fachvorgesetzten besuchen die angebotenen Aus- und Weiterbildungskurse. *
 Art. 68
 Mündliche Prüfung
-
-Die mündliche Prüfung erfolgt im Beisein von zwei Expertinnen oder Experten. In einem Prüfungsprotokoll werden die Kenntnisse
-festgehalten.
+1
+Die mündliche Prüfung erfolgt im Beisein von zwei Expertinnen oder Experten.
+In einem Prüfungsprotokoll werden die Kenntnisse der Kandidatin oder des
+Kandidaten festgehalten.
 Art. 69
 Schriftliche Prüfung
+1
 Die schriftliche Prüfung ist von zwei Expertinnen oder Experten zu bewerten.
-Art. 70 [Fassung vom 27. 5. 2011]
+Art. 70 *
+
 Qualifikationsverfahren in der Allgemeinbildung
 1. Allgemeines
-1 Das Qualifikationsverfahren in der Allgemeinbildung richtet sich nach der Verordnung des SBFI [Fassung vom 12. 12. 2014]
+1
+Das Qualifikationsverfahren in der Allgemeinbildung richtet sich nach der Verordnung des SBFI vom 27. April 2006 über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung1) und nach den folgenden Bestimmungen. *
+2
 
-Allgemeinbildung in der beruflichen Grundbildung [SR 412.101.241] und nach den folgenden Bestimmungen.
+Die unterrichtenden Lehrkräfte sind verantwortlich für die Vorbereitung, die
+Bewertung und die Durchführung des Qualifikationsverfahrens in der Allgemeinbildung. So weit nötig ziehen sie Expertinnen und Experten bei.
+Art. 70a * 2. Erfahrungsnote
+1
+Die Erfahrungsnote berechnet sich aus dem auf eine ganze oder halbe Zahl
+gerundeten Durchschnitt aller Semesternoten in den Lernbereichen «Gesellschaft» und «Sprache und Kommunikation».
+2
 
-2 Die unterrichtenden Lehrkräfte sind verantwortlich für die Vorbereitung, die Bewertung und die Durchführung des Qualifikations
-
-nötig ziehen sie Expertinnen und Experten bei.
-Art. 70a [Fassung vom 27. 5. 2011]
-2. Erfahrungsnote
-
-1 Die Erfahrungsnote berechnet sich aus dem auf eine ganze oder halbe Zahl gerundeten Durchschnitt aller Semesternoten in de
-
-und Kommunikation».
-2 Im Semester, in dem die Vertiefungsarbeit durchgeführt wird, gibt es keine Semesternoten.
-
+Im Semester, in dem die Vertiefungsarbeit durchgeführt wird, gibt es keine Semesternoten.
 Art. 70b
-... [Aufgehoben am 27. 5. 2011]
-Art. 70c [Fassung vom 27. 5. 2011]
-4. Schlussprüfung
-1 Die Schlussprüfung ist als schriftliche Einzelprüfung von 120 bis 180 Minuten Dauer abzulegen.
 
-Art. 70d bis Art. 70i
-... [Aufgehoben am 27. 5. 2011]
+…
+
+Art. 70c * 4. Schlussprüfung
+1
+Die Schlussprüfung ist als schriftliche Einzelprüfung von 120 bis 180 Minuten
+Dauer abzulegen.
+1)
+
+SR 412.101.241
+
+29
+
+435.111.1
+
+Art. 70d *
+
+…
+
+Art. 70e *
+
+…
+
+Art. 70f *
+
+…
+
+Art. 70g *
+
+…
+
+Art. 70h *
+
+…
+
+Art. 70i *
+
+…
+
 2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
 Art. 71
-Anrechnung der Berufspraxis bei einem Qualifikationsverfahren ohne Lehrvertrag [Fassung vom 12. 12. 2014]
 
-1 Liegt bereits ein eidgenössisch anerkannter Abschluss [Fassung vom 12. 12. 2014] vor, so wird dies bei der Berechnung der gef
+Anrechnung der Berufspraxis bei einem Qualifikationsverfahren
+ohne Lehrvertrag *
+1
+Liegt bereits ein eidgenössisch anerkannter Abschluss vor, so wird dies bei
+der Berechnung der geforderten Berufspraxis angemessen berücksichtigt. *
+2
 
-berücksichtigt.
-2 Eine allfällige Lehrzeit im gleichen Berufsfeld wird als Berufspraxis angemessen angerechnet. [Fassung vom 27. 5. 2011]
+Eine allfällige Lehrzeit im gleichen Berufsfeld wird als Berufspraxis angemessen angerechnet. *
+3
 
-3 In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich geleisteten Beschäftigungsgrad als Berufspraxis
-4 ... [Aufgehoben am 27. 5. 2011]
+In begründeten Fällen wird Teilzeitarbeit zu einem höheren als dem tatsächlich
+geleisteten Beschäftigungsgrad als Berufspraxis angerechnet.
+4
 
-Art. 72 [Fassung vom 12. 12. 2014]
+…*
+
+Art. 72 *
 Allgemeine Zulassungsvoraussetzungen
-
-Kandidatinnen und Kandidaten müssen belegen, dass sie über die erforderlichen Kenntnisse der ersten Landessprache verfügen
-verlangt.
+1
+Kandidatinnen und Kandidaten müssen belegen, dass sie über die erforderlichen Kenntnisse der ersten Landessprache verfügen, andernfalls wird eine
+Sprachstandanalyse verlangt.
 Art. 73
 Zuständigkeit
+1
+Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts
+koordiniert das Qualifikationsverfahren bei nicht formal erworbener Bildung zum
+Erwerb eines eidgenössisch anerkannten Abschlusses. Die Organisationen der
+Arbeitswelt, die Berufsfachschulen und die Abteilung Weiterbildung sind beizuziehen. *
+2
 
-1 Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts koordiniert das Qualifikationsverfahren bei nicht for
+Es gelten die Qualitätsvorgaben des Bundes oder die interkantonal vereinbarten Vorgaben.
 
-eidgenössisch anerkannten Abschlusses. Die Organisationen der Arbeitswelt, die Berufsfachschulen und die Abteilung Weiterbild
-2014]
-2 Es gelten die Qualitätsvorgaben des Bundes oder die interkantonal vereinbarten Vorgaben.
+30
 
-3. Weiterbildung
+435.111.1
+
+3 Weiterbildung
 Art. 74
-Allgemeine Bestimmungen [Fassung vom 18. 6. 2013]
-1 Geförderte Angebote
-
+Allgemeine Bestimmungen *
+1
+Geförderte Angebote
 a
 
-werden von Institutionen angeboten, welche die konfessionelle, politische und wirtschaftliche Unabhängigkeit des Angebots g
-
+werden von Institutionen angeboten, welche die konfessionelle, politische
+und wirtschaftliche Unabhängigkeit des Angebots gewährleisten,
 b
-
-richten sich vorwiegend an Bewohnerinnen und Bewohner des Kantons Bern,
-
+richten sich vorwiegend an Bewohnerinnen und Bewohner des Kantons
+Bern,
 c
-
 werden in der Regel öffentlich ausgeschrieben und sind allgemein zugänglich,
-
 d
-
 dauern mindestens 6 Stunden oder entsprechend der festgelegten Mindestdauer und
-
 e
-
 dauern pro Tag höchstens 8 Stunden.
+2
+Die Mindestzahl der Teilnehmenden wird von der Abteilung Weiterbildung festgelegt.
+3
 
-2 Die Mindestzahl der Teilnehmenden wird von der Abteilung Weiterbildung festgelegt.
+Ein allfälliger Nettoertragsüberschuss der Institution darf fünf Prozent der Gesamtkosten des geförderten Angebots nicht übersteigen. Er ist zweckgebunden
+für die Belange des geförderten Angebots einzusetzen. Die Anbieterorganisation legt über dessen Verwendung Rechenschaft ab. *
+Art. 75 *
 
-3 Ein allfälliger Nettoertragsüberschuss der Institution darf fünf Prozent der Gesamtkosten des geförderten Angebots nicht überst
-
-des geförderten Angebots einzusetzen. Die Anbieterorganisation legt über dessen Verwendung Rechenschaft ab. [Eingefügt am 1
-Art. 75... [Aufgehoben am 15. 1. 2008]
+…
 
 Art. 76
-Zielgruppenspezifische Angebote gemäss Artikel 104 Absatz 1 Buchstaben a, b und c BerV
 
-1 Mit einem Beitrag von höchstens 80 Prozent an die Gesamtkosten, jedoch mit höchstens 200 Franken [Fassung vom 18. 6. 2013
-
-folgende Zielgruppen unterstützt:
+Zielgruppenspezifische Angebote gemäss Artikel 104 Absatz 1
+Buchstaben a, b und c BerV
+1
+Mit einem Beitrag von höchstens 80 Prozent an die Gesamtkosten, jedoch mit
+höchstens 200 Franken je Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt: *
 a
 
 Bildungsbenachteiligte, wie Personen mit erschwertem Zugang zur Bildung oder mit Lücken in den Basisqualifikationen,
-
 b
-
-Personen ohne Erstabschluss auf Sekundarstufe II zur Vorbereitung eines solchen,
-
+Personen ohne Erstabschluss auf Sekundarstufe II zur Vorbereitung eines
+solchen,
 c
-
 Personen im Integrationsprozess und
-
 d
-
 wirtschaftlich benachteiligte Personen.
-
-2 Mit einem Beitrag von höchstens 60 Prozent an die Gesamtkosten, jedoch mit höchstens 190 Franken [Fassung vom 18. 6. 2013
-
-folgende Zielgruppen unterstützt:
+2
+Mit einem Beitrag von höchstens 60 Prozent an die Gesamtkosten, jedoch mit
+höchstens 190 Franken je Kursstunde à 60 Minuten, werden folgende Zielgruppen unterstützt: *
 a
 
-Personen mit einer Beeinträchtigung durch Behinderung, Krankheit oder Abhängigkeiten,
+Personen mit einer Beeinträchtigung durch Behinderung, Krankheit oder
+Abhängigkeiten,
+
+31
+
+435.111.1
 
 b
+c
+d
 
 Wiedereinsteigerinnen und Wiedereinsteiger,
-
-c
-
 Umsteigerinnen und Umsteiger,
-
-d
-
-Personen, welche von tief greifenden wirtschaftlichen und technologischen Veränderungen betroffen sind, und
-
+Personen, welche von tief greifenden wirtschaftlichen und technologischen
+Veränderungen betroffen sind, und
 e
-
 Personen, welche in der Weiterbildung tätig sind.
+3
+Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag je Kursstunde kann um 40
+Franken pro Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr
+muss auch einen Beitrag an die Kinderbetreuung beinhalten.
+4
 
-3 Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag
-
-Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr muss auch einen Beitrag an die Kinderbetreuung beinhalten.
-4 ... [Aufgehoben am 18. 6. 2013]
+…*
 
 Art. 77
-Themenspezifische Angebote gemäss Artikel 104 Absatz 1 Buchstabe d BerV
-1 Veranstaltungen, die sich auf die nachfolgenden Sachgebiete und Inhalte beziehen, sind beitragsberechtigt:
 
+Themenspezifische Angebote gemäss Artikel 104 Absatz 1 Buchstabe d BerV
+1
+Veranstaltungen, die sich auf die nachfolgenden Sachgebiete und Inhalte beziehen, sind beitragsberechtigt:
 a
+b
 
 Alters-, Generationen-, Jugend- und Familienfragen,
-
-b
-
-Grundwissen in Alltagsgestaltung (Haushaltführung, Konsum, Gesundheit),
-
+Grundwissen
+in
+Alltagsgestaltung
+(Haushaltführung,
+Konsum,
+Gesundheit),
 c
-
 Vereinbarkeit der Lebens- und Arbeitswelten (work-life-balance),
-
 d
-
-gesellschaftlicher Wandel und seine Auswirkungen (Technologie, Wirtschaft, Migration, Werte und Normen),
-
+gesellschaftlicher Wandel und seine Auswirkungen (Technologie,
+Wirtschaft, Migration, Werte und Normen),
 e
-
-Angebote, welche zum interkulturellen Austausch und zur kulturellen Identität beitragen, um die Integration in die Gesellscha
-unterstützen,
-
+Angebote, welche zum interkulturellen Austausch und zur kulturellen Identität beitragen, um die Integration in die Gesellschaft und in die Arbeitswelt
+zu unterstützen,
 f
-
 Kommunikation und Konfliktbewältigung,
-
 g
-
 Bildung zu Fragen nachhaltiger Entwicklung,
-
 h
-
 politische Bildung und Partizipation,
-
 i
-
 Weiterbildung für freiwillige bzw. ehrenamtliche Tätigkeiten und
-
 k
-
-Grundlagen (basic skills) gemäss geltendem Volksschullehrplan in den Bereichen Mathematik, Informatik und Sprachen, inkl
-Französischsprachige.
-
-2 Es werden höchstens 40 Prozent an die Kosten oder folgende Pauschalbeiträge je Kursstunde zu 60 Minuten geleistet:
-
+Grundlagen (basic skills) gemäss geltendem Volksschullehrplan in den Bereichen Mathematik, Informatik und Sprachen, inkl. Mundartkurse für Französischsprachige.
+2
+Es werden höchstens 40 Prozent an die Kosten oder folgende Pauschalbeiträge je Kursstunde zu 60 Minuten geleistet: *
 a
+b
+c
 
 60 Franken bei einem Kursleitenden und mindestens acht Teilnehmenden,
-
-b
-
 105 Franken bei zwei Kursleitenden und mindestens 16 Teilnehmenden,
-
-c
-
 150 Franken bei drei Kursleitenden und mindestens 24 Teilnehmenden.
 
-3 Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag
+32
 
-Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr muss auch einen Beitrag an die Kinderbetreuung beinhalten.
+435.111.1
 
+3
+
+Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts kann begleitende Kinderbetreuung bewilligen. Der Beitrag je Kursstunde kann um 40
+Franken pro Person, welche die Kinder betreut, erhöht werden. Die Kursgebühr
+muss auch einen Beitrag an die Kinderbetreuung beinhalten.
 Art. 78
 
-Beiträge an Massnahmen zum Ausgleich regionaler Unterschiede im Weiterbildungsangebot gemäss Artikel 104 Absatz 1 Buchst
-
-1 In Regionen mit geringer Bevölkerungsdichte werden themenspezifische Angebote ab sechs Teilnehmenden subventioniert. Ge
-
-erhalten einen zusätzlichen Beitrag von 80 Prozent der Kursgebühr (KG) gemäss folgender Tabelle:
+Beiträge an Massnahmen zum Ausgleich regionaler Unterschiede
+im Weiterbildungsangebot gemäss Artikel 104 Absatz 1 Buchstabe
+e BerV
+1
+In Regionen mit geringer Bevölkerungsdichte werden themenspezifische Angebote ab sechs Teilnehmenden subventioniert. Geförderte Kurse mit schwacher Belegung erhalten einen zusätzlichen Beitrag von 80 Prozent der Kursgebühr (KG) gemäss folgender Tabelle:
 Anzahl Kursteilnehmende
 
 Zielgruppenspezifische Angebote
 
-Themenspezifis
+Themenspezifische Angebote
 
 6
 
@@ -1409,381 +1897,2834 @@ Themenspezifis
 
 –
 
-2 Als Regionen mit geringer Bevölkerungsdichte gelten die Verwaltungskreise Berner Jura, Obersimmental-Saanen, Frutigen-Nie
+2
 
-der Verwaltungskreis Emmental ohne die Agglomeration Burgdorf. Massgebend ist der Kursort. [Fassung vom 27. 5. 2011]
+Als Regionen mit geringer Bevölkerungsdichte gelten die Verwaltungskreise
+Berner Jura, Obersimmental-Saanen, Frutigen-Niedersimmental und InterlakenOberhasli sowie der Verwaltungskreis Emmental ohne die Agglomeration Burgdorf. Massgebend ist der Kursort. *
 Art. 79
 1. Beiträge an Beratung von Fachgruppen und Organisationen
-
-1 An Institutionen und Fachgruppen aus Organisationen, die in der Weiterbildung tätig sind, können auf Gesuch hin für den Beizu
-
-Beratungspersonen für die Qualitätsentwicklung Beiträge gesprochen werden.
-2 Es sind folgende Bedingungen einzuhalten:
+1
+An Institutionen und Fachgruppen aus Organisationen, die in der Weiterbildung tätig sind, können auf Gesuch hin für den Beizug von qualifizierten externen Beratungspersonen für die Qualitätsentwicklung Beiträge gesprochen werden.
+2
 
 a
-
-Die Beratungsperson erhält ihren Auftrag von der zu beratenden Gruppierung. Letztere handelt mit der Beratungsperson Ziel
-und Beratungshonorar aus.
-
 b
 
+Es sind folgende Bedingungen einzuhalten:
+Die Beratungsperson erhält ihren Auftrag von der zu beratenden Gruppierung. Letztere handelt mit der Beratungsperson Ziele, Inhalte, Vorgehensweise, Termine und Beratungshonorar aus.
 Am Beratungsprozess beteiligt sind mindestens sechs Personen (exklusive Beratungsperson).
 
+33
+
+435.111.1
+
 c
 
-Die Dauer der Beratung ist auf maximal 20 Stunden begrenzt (inklusive Vorgespräch).
-
+Die Dauer der Beratung ist auf maximal 20 Stunden begrenzt (inklusive
+Vorgespräch).
 d
-
-Ein Abbruch der Beratung setzt eine Auswertung zwischen Ratsuchenden und Beratungsperson voraus.
-
+Ein Abbruch der Beratung setzt eine Auswertung zwischen Ratsuchenden
+und Beratungsperson voraus.
 e
-
-Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts wird bei der Abrechnung über das Ergebnis der Beratu
+Die Abteilung Weiterbildung des Mittelschul- und Berufsbildungsamts wird
+bei der Abrechnung über das Ergebnis der Beratung, nicht aber über den
 Beratungsprozess informiert.
-
-3 Der Beitrag beträgt 80 Prozent der Honorarkosten der Beratung bis zu einem Maximalbeitrag von 150 Franken pro Beratungsst
-
-öffentlichen Verkehrsmittel 2. Klasse.
+3
+Der Beitrag beträgt 80 Prozent der Honorarkosten der Beratung bis zu einem
+Maximalbeitrag von 150 Franken pro Beratungsstunde sowie die Fahrspesen
+bis zur Höhe der öffentlichen Verkehrsmittel 2. Klasse.
 Art. 80
 2. Beiträge an die Publikation eines regionalen Kursprogramms
-
-1 An Institutionen, die ein regionales Kursprogramm herausgeben, können Druckkostenbeiträge gesprochen werden, wenn folge
-
+1
+An Institutionen, die ein regionales Kursprogramm herausgeben, können
+Druckkostenbeiträge gesprochen werden, wenn folgende Bedingungen eingehalten sind:
 a
 
-Auf der Titelseite ist ersichtlich, dass es sich um ein regionales Kursprogramm verschiedener Anbieter handelt (Erscheinungs
-
+Auf der Titelseite ist ersichtlich, dass es sich um ein regionales Kursprogramm verschiedener Anbieter handelt (Erscheinungsbild).
 b
-
-Alle gemeinnützigen Anbieter einer Region einschliesslich der Berufsfachschulen erhalten die Möglichkeit und werden aufgef
-einzubringen oder zumindest ihre Adressen und Schwerpunkte auszuschreiben. Diese Möglichkeit muss nachgewiesen werd
-Angebote in den Regionalprogrammen auch ausschreiben.
-
+Alle gemeinnützigen Anbieter einer Region einschliesslich der Berufsfachschulen erhalten die Möglichkeit und werden aufgefordert, ihre Angebote
+für Erwachsene einzubringen oder zumindest ihre Adressen und Schwerpunkte auszuschreiben. Diese Möglichkeit muss nachgewiesen werden.
+Kommerzielle Anbieter können ihre Angebote in den Regionalprogrammen
+auch ausschreiben.
 c
-
-Von den ausgeschriebenen Kursen werden in der Regel weniger als 60 Prozent durch die gleiche Trägerschaft angeboten.
-
+Von den ausgeschriebenen Kursen werden in der Regel weniger als 60
+Prozent durch die gleiche Trägerschaft angeboten.
 d
-
-Die Publikation enthält in der Regel über 50 Kursangebote und ein nach Themen gegliedertes Inhaltsverzeichnis mit den ents
-
+Die Publikation enthält in der Regel über 50 Kursangebote und ein nach
+Themen gegliedertes Inhaltsverzeichnis mit den entsprechenden Seitenzahlen.
 e
+Die Kursausschreibungen innerhalb der Publikation sind gleich strukturiert
+und nach Themenbereichen aufgelistet. Innerhalb dieser sind sie chronologisch aufgeführt.
+f* …
+2
+Es werden höchstens 70 Prozent an die Druckkosten bis höchstens 170 Franken pro Seite ausgerichtet. Inserateseiten werden nicht berücksichtigt. Flugblätter werden in Seiten aufgeteilt. Das anrechenbare Mindestmass pro Seite beträgt 10,5×21 cm (entspricht Format A 6/5). *
+3
 
-Die Kursausschreibungen innerhalb der Publikation sind gleich strukturiert und nach Themenbereichen aufgelistet. Innerhalb
-aufgeführt.
+Es können Beiträge an die Publikation regionaler Kursprogramme im Internet
+ausgerichtet werden.
 
-f
+34
 
-... [Aufgehoben am 27. 5. 2011]
-
-2 Es werden höchstens 70 Prozent an die Druckkosten bis höchstens 170 Franken pro Seite ausgerichtet. Inserateseiten werden
-
-Seiten aufgeteilt. Das anrechenbare Mindestmass pro Seite beträgt 10,5×21 cm (entspricht Format A 6/5 [Fassung vom 27. 5. 201
-3 Es können Beiträge an die Publikation regionaler Kursprogramme im Internet ausgerichtet werden.
+435.111.1
 
 Art. 81
-3. Beiträge an weitere begleitende Massnahmen [Fassung vom 18. 6. 2013]
+3. Beiträge an weitere begleitende Massnahmen *
+1
+Die weiteren begleitenden Massnahmen umfassen insbesondere Leistungen
+wie Bildungsberatung, Entwicklungsarbeiten sowie Sensibilisierungskampagnen. *
+2
 
-1 Die weiteren begleitenden Massnahmen umfassen insbesondere Leistungen wie Bildungsberatung, Entwicklungsarbeiten sowi
-
-18. 6. 2013]
-2 Die Beiträge werden situationsbezogen gemäss Artikel 131 Absatz 1 Buchstabe d BerV bewilligt.
-
-Art. 81a [Eingefügt am 18. 6. 2013]
-Priorisierung
+Die Beiträge werden situationsbezogen gemäss Artikel 131 Absatz 1 Buchstabe d BerV bewilligt.
+Art. 81a * Priorisierung
+1
 Reichen die vorhandenen Kredite nicht für alle Beitragsgesuche aus, so erfolgt eine Priorisierung nach den Kriterien
 a
-
-inhaltliche Dringlichkeit,
-
 b
-
-regionale Dringlichkeit,
-
 c
-
-Leistungsausweis der Trägerorganisation,
-
 d
-
-Innovationscharakter und
-
 e
 
+inhaltliche Dringlichkeit,
+regionale Dringlichkeit,
+Leistungsausweis der Trägerorganisation,
+Innovationscharakter und
 Kosten des Angebots für den Kanton.
 
-4. Berufs-, Studien- und Laufbahnberatung
-Art. 82
-... [Aufgehoben am 18. 6. 2013]
-Art. 83 [Fassung vom 18. 6. 2013]
+4 Berufs-, Studien- und Laufbahnberatung *
+Art. 82 *
+
+…
+
+Art. 83 *
 Erweitertes Angebot
-Zum erweiterten Angebot der Berufs-, Studien- und Laufbahnberatung gemäss Artikel 112 BerV gehören insbesondere
+1
+Zum erweiterten Angebot der Berufs-, Studien-, und Laufbahnberatung gemäss Artikel 112 BerV gehören insbesondere
 a
+
+b
+c
+d
 
 die persönliche Beratung von Erwachsenen mit folgenden Ausnahmen:
 1. Kurzgespräche in den Infotheken,
 2. die Beratung vor und während einer Erstausbildung auf Sekundarstufe II,
-
-3. die Beratung während einer tertiären Vollzeiterstausbildung bis zum vollendeten 26. Altersjahr, [Fassung vom 12. 12. 201
+3. * die Beratung während einer tertiären Vollzeiterstausbildung bis zum
+vollendeten 26. Altersjahr,
 4. die Beratung von Personen in wirtschaftlich schwierigen Verhältnissen,
-b
-
-erweiterte Leistungen für Jugendliche und Erwachsene wie Lernberatung, Coaching, Potenzialanalysen, Assessments, wobe
-Management Berufsbildung ausgenommen sind,
-
-c
-
-die Beratung von Kundengruppen, die durch die regionalen Arbeitsvermittlungen (RAV) oder durch andere Institutionen zuge
-entsprechende vertragliche Abmachungen vorliegen,
-
-d
-
+erweiterte Leistungen für Jugendliche und Erwachsene wie Lernberatung,
+Coaching, Potenzialanalysen, Assessments, wobei die Leistungen des
+Case Management Berufsbildung ausgenommen sind,
+die Beratung von Kundengruppen, die durch die regionalen Arbeitsvermittlungen (RAV) oder durch andere Institutionen zugewiesen werden, mit denen entsprechende vertragliche Abmachungen vorliegen,
 weitere Dienstleistungen im Auftrag Dritter.
 
-5. Übertragung an private Anbieter
+35
+
+435.111.1
+
+5 Übertragung an private Anbieter
 5.1 Ausschreibungsverfahren
 Art. 84
+1
+Für das Ausschreibungsverfahren von Bildungsangeboten gelten die Schwellenwerte und Verfahrensarten für Dienstleistungen des Gesetzes vom 11. Juni
+2002 über das öffentliche Beschaffungswesen (ÖBG1)).
+2
 
-1 Für das Ausschreibungsverfahren von Bildungsangeboten gelten die Schwellenwerte und Verfahrensarten für Dienstleistungen
+Eine Ausschreibung erfolgt im Amtlichen Schulblatt und in den geeigneten
+Fachzeitschriften.
+3
 
-öffentliche Beschaffungswesen (ÖBG [BSG 731.2]).
-2 Eine Ausschreibung erfolgt im Amtlichen Schulblatt und in den geeigneten Fachzeitschriften.
-3 Ein Zuschlag erfolgt nach den Kriterien Qualität und Preis.
-4 Der Zuschlag wird schriftlich eröffnet und begründet. Er kann nicht mit einem ordentlichen Rechtsmittel angefochten werden.
+Ein Zuschlag erfolgt nach den Kriterien Qualität und Preis.
 
-6. Übrige Finanzierungsbestimmungen
+4
+
+Der Zuschlag wird schriftlich eröffnet und begründet. Er kann nicht mit einem
+ordentlichen Rechtsmittel angefochten werden.
+
+6 Übrige Finanzierungsbestimmungen
 6.1 Budget und Jahresrechnung von subventionierten Angeboten
 Art. 85
 Kontenplan, Bruttoprinzip
+1
+Der Kontenplan der Finanzbuchhaltung richtet sich nach dem Harmonisierten
+Rechnungsmodell der öffentlichen Haushalte (HRM).
+2
 
-1 Der Kontenplan der Finanzbuchhaltung richtet sich nach dem Harmonisierten Rechnungsmodell der öffentlichen Haushalte (HR
-
-2 Es gilt das Bruttoprinzip. Alle Aufwände sind in einem Aufwandkonto und alle Erträge in einem Ertragskonto zu verbuchen. Aufw
-
-wenn die Korrekturen im selben Jahr erfolgen und denselben Gegenstand betreffen.
-
+Es gilt das Bruttoprinzip. Alle Aufwände sind in einem Aufwandkonto und alle
+Erträge in einem Ertragskonto zu verbuchen. Aufwand- und Ertragsminderungen sind möglich, wenn die Korrekturen im selben Jahr erfolgen und denselben
+Gegenstand betreffen.
 Art. 86
 Mietverträge
-Die Mietkosten werden als Betriebskosten anerkannt. Für die Anerkennung der Kosten sind folgende Unterlagen einzureichen:
+1
+Die Mietkosten werden als Betriebskosten anerkannt. Für die Anerkennung
+der Kosten sind folgende Unterlagen einzureichen: *
 a
-
-Mietvertragsentwurf,
-
 b
-
-Bedarfsnachweis und Belegung,
-
 c
-
-Baujahr des Gebäudes,
-
 d
-
-Situationsplan,
-
 e
-
-Grundrisse sowie
-
 f
 
+1)
+
+Mietvertragsentwurf,
+Bedarfsnachweis und Belegung,
+Baujahr des Gebäudes,
+Situationsplan,
+Grundrisse sowie
 m2-Zahlen und Angabe der lichten Höhe je Raum.
+
+BSG 731.2
+
+36
+
+435.111.1
 
 Art. 87
 Spesen der Lehrkräfte
-1 Spesen werden höchstens im Rahmen der kantonalen Ansätze anerkannt.
-2 Bei bezahlten Bildungsurlauben werden keine Spesen anerkannt.
+1
+Spesen werden höchstens im Rahmen der kantonalen Ansätze anerkannt.
+2
+
+Bei bezahlten Bildungsurlauben werden keine Spesen anerkannt.
 
 Art. 88
 Akontozahlungen
-Das Mittelschul- und Berufsbildungsamt leistet Anbietern von subventionierten Angeboten Akontozahlungen.
+1
+Das Mittelschul- und Berufsbildungsamt leistet Anbietern von subventionierten
+Angeboten Akontozahlungen.
+
 6.2 Mensen und Internate
 Art. 89
-1 Zum Entscheid, ob eine Mensa kostendeckend geführt werden kann, werden folgende Kennzahlen erhoben:
-
+1
+Zum Entscheid, ob eine Mensa kostendeckend geführt werden kann, werden
+folgende Kennzahlen erhoben: *
 a
+b
+c*
 
 Warenaufwand im Verhältnis zum Umsatz,
-
-b
-
 Personalaufwand im Verhältnis zum Umsatz und
+Aufwand Unternehmungsführung und Unternehmensgewinn im Verhältnis
+zum Umsatz.
+2
+Die Werte der Kennzahlen müssen in den branchenüblichen Bandbreiten liegen. Lokale Besonderheiten können berücksichtigt werden. *
+3
 
-c
+Die Berechnung des Kostendeckungsgrades ist gemäss einem vorgegebenen
+Kalkulationsschema einzureichen. *
 
-Aufwand Unternehmungsführung und Unternehmensgewinn im Verhältnis zum Umsatz. [Fassung vom 27. 5. 2011]
+6.3 Vorgaben für die höhere Berufsbildung *
+Art. 90 *
+1
+In der höheren Berufsbildung muss für die Berechnung der Kurs- und Studien gebühren gemäss Artikel 134 Absatz 1 Buchstaben c und d BerV von 18 Studierenden ausgegangen werden.
+2
 
-2 Die Werte der Kennzahlen müssen in den branchenüblichen Bandbreiten liegen. Lokale Besonderheiten können berücksichtigt
+Bei den vorbereitenden Kursen, die besonders gefördert werden, wird bei der
+Berechnung der erhöhten Pauschale gemäss Artikel 130a Absatz 3 Buchstabe
+b BerV von zwölf Studierenden ausgegangen.
+3
 
-3 Die Berechnung des Kostendeckungsgrades ist gemäss einem vorgegebenen Kalkulationsschema einzureichen. [Eingefügt am
+Es müssen mindestens zwölf Studierende verbindlich angemeldet sein, damit
+ein vorbereitender Kurs stattfinden darf.
 
-6.3 Vorgaben für die höhere Berufsbildung [Titel Fassung vom 12. 12. 2014]
-Art. 90 [Fassung vom 12. 12. 2014]
+37
 
-1 In der höheren Berufsbildung muss für die Berechnung der Kurs- und Studiengebühren gemäss Artikel 134 Absatz 1 Buchstabe
-
-ausgegangen werden.
-
-2 Bei den vorbereitenden Kursen, die besonders gefördert werden, wird bei der Berechnung der erhöhten Pauschale gemäss Art
-
-Studierenden ausgegangen.
-3 Es müssen mindestens zwölf Studierende verbindlich angemeldet sein, damit ein vorbereitender Kurs stattfinden darf.
+435.111.1
 
 6.4 Entschädigungen
 Art. 91
+
 1. Mitglieder der KPK und Fachpersonen aus der beruflichen Praxis
+1
+Die Entschädigung für Mitglieder der kantonalen Prüfungskommission (KPK)
+sowie für Fachpersonen aus der beruflichen Praxis beträgt 30 Franken pro
+Stunde. Die Reisezeit wird mitberücksichtigt.
+2
 
-1 Die Entschädigung für Mitglieder der kantonalen Prüfungskommission (KPK) sowie für Fachpersonen aus der beruflichen Praxi
+Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen.
 
-wird mitberücksichtigt.
-2 Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen.
-3 Für den Ersatz der übrigen Spesen gelten die Bestimmungen für das Kantonspersonal.
+3
 
+Für den Ersatz der übrigen Spesen gelten die Bestimmungen für das Kantonspersonal.
 Art. 92
+
 2. Chefexpertinnen und Chefexperten sowie Expertinnen und Experten
+1
+Die Entschädigung der Chefexpertinnen und Chefexperten sowie der Expertinnen und Experten beträgt 30 Franken pro Stunde. Die Reisezeit wird mitberücksichtigt.
+2
 
-1 Die Entschädigung der Chefexpertinnen und Chefexperten sowie der Expertinnen und Experten beträgt 30 Franken pro Stunde
-2 Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen.
-3 Für den Ersatz der übrigen Spesen gelten die Bestimmungen für das Kantonspersonal.
-
-Art. 93
-3. BM-Prüfungen
-
-1 Die Entschädigung der BM-Expertinnen und BM-Experten beträgt bei schriftlichen Prüfungen pro Kandidatin oder Kandidat pro
-
-massgebende Prüfungsdauer richtet sich nach dem RLP-BM. Es wird mindestens der Betrag für acht Prüfungen zu zwei Stunden
-
-2 Die Entschädigung der BM-Expertinnen und -Experten beträgt für alle mündlich geprüften Fächer pro Kandidatin oder Kandidat
-
-für acht Prüfungen pro Halbtag oder zwölf Prüfungen pro Tag ausgerichtet.
-
-3 Die Entschädigung der BM-Expertinnen und -Experten für die Teilnahme an der Schlusssitzung oder an Besprechungen beträg
-
-Prüfungen beteiligt waren und dafür entschädigt werden. In den übrigen Fällen richtet sich die Entschädigung der Expertinnen un
-Taggelder und die Reiseentschädigung der Mitglieder staatlicher Kommissionen. [Fassung vom 18. 6. 2013]
-
-4 Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal. [Die Absätze 4 bis 6 entsprechen den bisherigen A
-5 Sofern Hauptexpertinnen und Hauptexperten Dozierende der Berner Fachhochschule sind, werden sie von dieser entschädigt.
-
-erhalten eine Pauschale, welche sich nach der Entschädigung der Berner Fachhochschule richtet. [Die Absätze 4 bis 6 entsprechen
-
-6 Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BM-Hauptexpertinnen und -Hauptexperten die kantonalen
-
-Reiseentschädigungen der Mitglieder staatlicher Kommissionen. [Die Absätze 4 bis 6 entsprechen den bisherigen Absätzen 3 bis 5]
-Art. 94
-4. Lehrkräfte
-
-1 Die Mitarbeit der Lehrkräfte als Examinatorinnen und Examinatoren oder als Expertinnen und Experten an schulinternen Aufna
-
-Lehrerauftrags.
-
-2 Erfolgt ein Einsatz ausserhalb der ordentlichen Jahresarbeitszeit, wird die zusätzliche Arbeitszeit in der Individuellen Pensenbu
-
-Lehreranstellungsgesetzgebung berücksichtigt, sofern eine solche geführt wird.
-Art. 95
-5. Übrige Entschädigungen
-Es werden folgende übrige Entschädigungen ausgerichtet:
+Die Chefexpertinnen und Chefexperten erhalten für erweiterte Aufgaben,
+Kompetenzen und Verantwortungen folgenden zeitlichen Aufwand nach Anzahl
+Kandidatinnen und Kandidaten zusätzlich entschädigt: *
 a
-
-Präsidentin bzw. Präsident KBMK: 3000 Franken pro Jahr,
-
 b
 
-Präsidentin bzw. Präsident Konferenz der Berufsfachschulen des Kantons Bern (KBB): 3000 Franken pro Jahr.
+vier Stunden pro Teil- und pro Hauptprüfung sowie
+Anzahl Stunden gemäss Tabelle im Anhang 3.
+3
+Verpflegungsspesen sind in der Entschädigung gemäss Absatz 1 inbegriffen. *
+4
 
-7. Übergangs- und Schlussbestimmungen
+Für den Ersatz der übrigen Spesen gelten die Bestimmungen für das Kantonspersonal. *
+Art. 93
+3. BM-Prüfungen
+1
+Die Entschädigung der BM-Expertinnen und BM-Experten beträgt bei schriftlichen Prüfungen pro Kandidatin oder Kandidat pro halbe Prüfungsstunde drei
+Franken. Die massgebende Prüfungsdauer richtet sich nach dem RLP-BM. Es
+wird mindestens der Betrag für acht Prüfungen zu zwei Stunden ausgerichtet. *
+2
+
+Die Entschädigung der BM-Expertinnen und -Experten beträgt für alle mündlich geprüften Fächer pro Kandidatin oder Kandidat 15 Franken. Es wird mindestens der Betrag für acht Prüfungen pro Halbtag oder zwölf Prüfungen pro
+Tag ausgerichtet.
+
+38
+
+435.111.1
+
+3
+
+Die Entschädigung der BM-Expertinnen und -Experten für die Teilnahme an
+der Schlusssitzung oder an Besprechungen beträgt 15 Franken, sofern sie gleichentags an den Prüfungen beteiligt waren und dafür entschädigt werden. In
+den übrigen Fällen richtet sich die Entschädigung der Expertinnen und Experten nach der Verordnung über die Taggelder und die Reiseentschädigung der
+Mitglieder staatlicher Kommissionen. *
+4
+
+Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal.1)
+5
+
+Sofern Hauptexpertinnen und Hauptexperten Dozierende der Berner Fachhochschule sind, werden sie von dieser entschädigt. Andere Hauptexpertinnen
+und -experten erhalten eine Pauschale, welche sich nach der Entschädigung
+der Berner Fachhochschule richtet.2)
+6
+
+Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BMHauptexpertinnen und -Hauptexperten die kantonalen Bestimmungen über die
+Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen.3)
+Art. 94
+4. Lehrkräfte
+1
+Die Mitarbeit der Lehrkräfte als Examinatorinnen und Examinatoren oder als
+Expertinnen und Experten an schulinternen Aufnahme- und Abschlussprüfungen ist Teil des Lehrerauftrags.
+2
+
+Erfolgt ein Einsatz ausserhalb der ordentlichen Jahresarbeitszeit, wird die zusätzliche Arbeitszeit in der Individuellen Pensenbuchhaltung gemäss den Bestimmungen der Lehreranstellungsgesetzgebung berücksichtigt, sofern eine
+solche geführt wird.
+Art. 95
+5. Übrige Entschädigungen
+1
+Es werden folgende übrige Entschädigungen ausgerichtet:
+a
+b
+
+1)
+2)
+3)
+
+Präsidentin bzw. Präsident KBMK: 3000 Franken pro Jahr,
+Präsidentin bzw. Präsident Konferenz der Berufsfachschulen des Kantons
+Bern (KBB): 3000 Franken pro Jahr.
+
+Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
+Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
+Absätze 4 - 6 entsprechen den bisherigen Absätzen 3 - 5
+
+39
+
+435.111.1
+
+7 Übergangs- und Schlussbestimmungen
 Art. 96
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-1. Direktionsverordnung vom 18. Oktober 2002 über die Förderung der Erwachsenenbildung (EFDV) (BSG 434.112)
-2. Direktionsverordnung vom 15. Januar 2001 über die Berufsbildung und die Berufsberatung (BerDV) (BSG 435.111.1)
+1.
+2.
+
+Direktionsverordnung vom 18. Oktober 2002 über die Förderung der Erwachsenenbildung (EFDV) (BSG 434.112)
+Direktionsverordnung vom 15. Januar 2001 über die Berufsbildung und die
+Berufsberatung (BerDV) (BSG 435.111.1)
+
 Art. 97
 Übergangsbestimmung
+1
 Für die BM-Prüfungen des Schuljahres 2005/06 gelten die bisherigen Bestimmungen.
 Art. 98
 Inkrafttreten
-1 Der Entschädigungsansatz gemäss Artikel 91 und 92 gilt rückwirkend ab 1. Januar 2006.
-2 Die Aufnahmebestimmungen in die Berufsmaturitätsschulen gemäss Artikel 35 bis 49 gelten ab 1. August 2006.
-3 Die übrigen Bestimmungen der Direktionsverordnung treten auf den 1. Juni 2006 in Kraft.
+1
+Der Entschädigungsansatz gemäss Artikel 91 und 92 gilt rückwirkend ab 1.
+Januar 2006.
+2
+
+Die Aufnahmebestimmungen in die Berufsmaturitätsschulen gemäss Artikel 35
+bis 49 gelten ab 1. August 2006.
+3
+
+Die übrigen Bestimmungen der Direktionsverordnung treten auf den 1. Juni
+2006 in Kraft.
+
+T1 Übergangsbestimmungen der Änderung vom 27.05.2011 *
+Art. T1-1 *
+1
+Für Lernende an der HMS, die das Handelsdiplom nach bisherigem Recht erwerben, gelten die Artikel 29 und der dazu gehörende Anhang 1 sowie Artikel
+32 in der bisherigen Fassung. Für Lernende mit BM-Qualifikation gelten weiterhin zusätzlich die Promotionsbestimmungen des eidgenössischen Rahmenlehrplans für die Berufsmaturität kaufmännischer Richtung vom 4. Februar 2003.
+Die Anzahl der Promotionsfächer von Artikel 50 Absatz 2 kommt nicht zur Anwendung.
+2
+
+Lernende des letzten Ausbildungsgangs nach bisherigem Recht treten bei einer Repetition in die neurechtliche Ausbildung ein. Fehlende Ausbildungsteile
+müssen nachgeholt werden.
+3
+
+Lernende des letzten Ausbildungsgangs nach bisherigem Recht, die die Diplomprüfung nicht bestehen, wiederholen die Diplomprüfung nach bisherigem
+Recht.
+
+40
+
+435.111.1
+
+T2 Übergangsbestimmungen der Änderung vom 18.06.2013 *
+Art. T2-1 *
+1
+Auf den 1. August 2013 wird in eine kaufmännische BMS 2 prüfungsfrei aufgenommen, wer
+a
+
+im Zeugnis des 5. Semesters einer Berufsfachschule in den Fächern
+Deutsch, Französisch, Englisch sowie Wirtschaft und Gesellschaft (zählt
+doppelt) einen Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser
+Noten ungenügend ist oder
+b
+im Zeugnis des 5. Semesters einer Handelsmittelschule mit Diplomlehrgang in den Fächern Deutsch, Französisch, Englisch, Rechnungswesen
+und Wirtschaftswissenschaften (Recht, Betriebswirtschaft, Volkswirtschaft)
+einen Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser Noten
+ungenügend ist.
+2
+Gehaltene Kursstunden im Jahr 2014 werden wie folgt unterstützt:
+1.
+2.
+3.
+
+Angebote gemäss Artikel 76 Absatz 1 mit bis zu 225 Franken,
+Angebote gemäss Artikel 76 Absatz 2 mit bis zu 195 Franken,
+Angebote gemäss Artikel 77 Absatz 2
+a
+mit bis zu 65 Franken bei einem Kursleitenden und mindestens acht
+Teilnehmenden,
+b
+mit bis zu 115 Franken bei zwei Kursleitenden und mindestens 16
+Teilnehmenden,
+c
+mit bis zu 165 Franken bei drei Kursleitenden und mindestens 24
+Teilnehmenden.
+
+T3 Übergangsbestimmungen der Änderung vom 12.12.2014 *
+Art. T3-1 *
+1
+Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
+2
+
+Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2019 nach bisherigem Recht statt.
+3
+
+Für die prüfungsfreie Aufnahme in eine BM 2 Typ Wirtschaft nach Artikel 46
+gilt für Personen, die das EFZ oder ein Handelsdiplom vor 2015 erworben haben, das bisherige Recht bis 30. Juni 2020.
+4
+
+Für Bildungsgänge an höheren Fachschulen mit Beginn vor 1. August 2015
+gelten die Gebühren nach bisherigem Recht.
+
+41
+
+435.111.1
+
+5
+
+Für vorbereitende Kurse mit Beginn vor 1. Januar 2015 gelten die Gebühren
+nach bisherigem Recht.
+
+T4 Übergangsbestimmungen der Änderung vom 1.5.2015 *
+Art. T4-1 *
+1
+Die Bestimmungen zum Angebot, zur Aufnahme und zur Abschlussbeurteilung
+für die BVS gelten im Hinblick auf das Schuljahr 2016/17.
+2
+
+Die neuen Entschädigungsregelungen für Chefexpertinnen und Chefexperten
+gelten erstmals für die Qualifikationsverfahren 2015.
 
 Bern, 6. April 2006
 
 Der Erziehungsdirektor: Annoni
 
-Anhang 1 [Aufgehoben am 27. 5. 2011]
-Anhang 2 [Fassung vom 12. 12. 2014]
-zu Artikel 21c
-Anrechnung Sprachdiplome für EA-Kurse, Niveau A2
+42
 
-Anhang 3
-6.4.2006 DV
-BAG 06–45, in Kraft am 1. 1. 2006 bzw. 1. 6. 2006 und 1. 8. 2006
-Änderungen
-6.3.2007 DV
+435.111.1
 
-BAG 07–38, in Kraft am 1. 4. 2007
-15.1.2008 DV
-BAG 08–13, in Kraft am 1. 3. 2008
-27.5.2008 V
-Mittelschuldirektionsverordnung, BAG 08–65 (Art. 149), in Kraft am 1. 8. 2008
-27.5.2011 DV
-BAG 11–87, in Kraft am 1. 8. 2011
-Übergangsbestimmungen
-
-1. Für Lernende an der HMS, die das Handelsdiplom nach bisherigem Recht erwerben, gelten die Artikel 29 und der dazu gehö
-bisherigen Fassung. Für Lernende mit BM-Qualifikation gelten weiterhin zusätzlich die Promotionsbestimmungen des eidgen
-Berufsmaturität kaufmännischer Richtung vom 4. Februar 2003. Die Anzahl der Promotionsfächer von Artikel 50 Absatz 2 kom
-
-2. Lernende des letzten Ausbildungsgangs nach bisherigem Recht treten bei einer Repetition in die neurechtliche Ausbildung ei
-nachgeholt werden.
-
-3. Lernende des letzten Ausbildungsgangs nach bisherigem Recht, die die Diplomprüfung nicht bestehen, wiederholen die Diplo
-18.6.2013 DV
-BAG 13–57, in Kraft am 1. 8. 2013 bzw. 1. 1. 2014 und 1. 8. 2014
-Übergangsbestimmungen
-1. Auf den 1. August 2013 wird in eine kaufmännische BMS 2 prüfungsfrei aufgenommen, wer
-a
-
-im Zeugnis des 5. Semesters einer Berufsfachschule in den Fächern Deutsch, Französisch, Englisch sowie Wirtschaft u
-einen Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser Noten ungenügend ist oder
-
-b
-
-im Zeugnis des 5. Semesters einer Handelsmittelschule mit Diplomlehrgang in den Fächern Deutsch, Französisch, Engli
-Wirtschaftswissenschaften (Recht, Betriebswirtschaft, Volkswirtschaft) einen Durchschnitt von mindestens 4,8 erzielt, wo
-ungenügend ist.
-
-2. Gehaltene Kursstunden im Jahr 2014 werden wie folgt unterstützt:
-2.1 Angebote gemäss Artikel 76 Absatz 1 mit bis zu 225 Franken,
-2.2 Angebote gemäss Artikel 76 Absatz 2 mit bis zu 195 Franken,
-2.3 Angebote gemäss Artikel 77 Absatz 2
-a
-
-mit bis zu 65 Franken bei einem Kursleitenden und mindestens acht Teilnehmenden,
-
-b
-
-mit bis zu 115 Franken bei zwei Kursleitenden und mindestens 16 Teilnehmenden,
-
-c
-
-mit bis zu 165 Franken bei drei Kursleitenden und mindestens 24 Teilnehmenden.
+Änderungstabelle - nach Beschluss
+Beschluss
+06.04.2006
+06.03.2007
+06.03.2007
+15.01.2008
+15.01.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2008
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
 
 Inkrafttreten
-1. Diese Änderung tritt unter Vorbehalt der Ziffern 2 bis 5 am 1. August 2013 in Kraft.
-2. Die Aufhebung von Unterabschnitt 2.4.3 und von Artikel 33a bis 33i tritt am 1. August 2014 in Kraft.
-3. Die Aufhebung von Artikel 60 tritt am 1. August 2018 in Kraft.
-4. Die Änderung der Artikel 46 Absatz 1 und 62 Absatz 1 und 2 tritt am 1. August 2014 in Kraft.
-5. Die Änderung der Artikel 74, 76, 77, 81 und 81a tritt am 1. Januar 2014 in Kraft.
-12.12.2014 DV
-BAG 15–8, in Kraft am 1. 1. 2015
-Übergangsbestimmungen
+01.01.2006
+01.04.2007
+01.04.2007
+01.03.2008
+01.03.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
 
-1. Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen hab
-2. Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2019 nach bisherigem Recht statt.
+Element
+Erlass
+Art. 47 Abs. 3
+Art. 48 Abs. 2
+Art. 34 Abs. 3
+Art. 75
+Art. 10a
+Art. 22 Abs. 3
+Art. 35 Abs. 1, b
+Art. 35 Abs. 1, c
+Art. 5a
+Art. 8
+Art. 9 Abs. 1, b
+Art. 9 Abs. 1, g
+Art. 9 Abs. 1, p
+Art. 9 Abs. 4
+Art. 13 Abs. 2
+Art. 20 Abs. 1
+Art. 20 Abs. 4
+Art. 27 Abs. 1
+Art. 29
+Art. 32 Abs. 1
+Art. 32 Abs. 1, b
+Art. 33 Abs. 2
+Art. 34 Abs. 2
+Art. 65 Abs. 1, d
+Art. 66 Abs. 1, d
+Art. 66 Abs. 1, g
+Art. 66 Abs. 1, h
+Art. 67 Abs. 3
+Art. 70
+Art. 70a
+Art. 70b Abs. 1
+Art. 70c
+Art. 70d
+Art. 70e
+Art. 70f
+Art. 70g
+Art. 70h
+Art. 70i
+Art. 71 Abs. 2
+Art. 71 Abs. 4
+Art. 78 Abs. 2
 
-3. Für die prüfungsfreie Aufnahme in eine BM 2 Typ Wirtschaft nach Artikel 46 gilt für Personen, die das EFZ oder ein Handelsd
-bisherige Recht bis 30. Juni 2020.
-4. Für Bildungsgänge an höheren Fachschulen mit Beginn vor 1. August 2015 gelten die Gebühren nach bisherigem Recht.
-5. Für vorbereitende Kurse mit Beginn vor 1. Januar 2015 gelten die Gebühren nach bisherigem Recht.
+Änderung
+Erstfassung
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+06-45
+07-38
+07-38
+08-13
+08-13
+08-65
+08-65
+08-65
+08-65
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+
+43
+Beschluss
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+
+435.111.1
+Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2013
+01.08.2013
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Element
+Art. 80 Abs. 1, f
+Art. 80 Abs. 2
+Titel 4
+Art. 86 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 1, c
+Art. 89 Abs. 2
+Art. 89 Abs. 3
+Titel T1
+Art. T1-1
+Anhang 1
+Art. 28 Abs. 1
+Art. 32 Abs. 1, a
+Titel 2.4.3
+Art. 33a
+Art. 33b
+Art. 33c
+Art. 33d
+Art. 33e
+Art. 33f
+Art. 33g
+Art. 33h
+Art. 33i
+Titel 2.4a
+Art. 33k
+Art. 33l
+Art. 33m
+Art. 33n
+Art. 33o
+Art. 33p
+Art. 33q
+Art. 33r
+Art. 33s
+Art. 33t
+Art. 35 Abs. 1, a
+Art. 52 Abs. 1, a
+Art. 74
+Art. 74 Abs. 3
+Art. 76 Abs. 1
+Art. 76 Abs. 2
+Art. 76 Abs. 4
+Art. 77 Abs. 2
+Art. 81
+Art. 81 Abs. 1
+Art. 81a
+
+Änderung
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+
+BAG-Fundstelle
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+
+44
+Beschluss
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+
+435.111.1
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Art. 82
+Art. 83
+Art. 93 Abs. 3
+Titel T2
+Art. T2-1
+Art. 1
+Titel 2.1.1
+Art. 2
+Art. 3
+Art. 4
+Art. 4a
+Art. 4b
+Art. 4c
+Titel 2.1.2
+Art. 4d
+Art. 4e
+Art. 4f
+Titel 2.1.3
+Art. 5
+Art. 6
+Art. 6a
+Art. 9 Abs. 4
+Art. 9 Abs. 5
+Art. 13 Abs. 4
+Art. 13 Abs. 5
+Art. 20 Abs. 4
+Art. 21
+Titel 2.3.1
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 21e
+Titel 2.4
+Art. 22
+Art. 22a
+Art. 22b
+Art. 23
+Art. 23 Abs. 1
+Art. 24
+Art. 24 Abs. 1
+Art. 25
+Art. 26
+Art. 29 Abs. 1
+Art. 33m Abs. 1
+
+Änderung
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+13-57
+13-57
+13-57
+13-57
+13-57
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+
+45
+Beschluss
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+
+435.111.1
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Element
+Art. 33n
+Art. 33r Abs. 1, e
+Art. 33r Abs. 1, i
+Titel 2.6.1
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 35a
+Art. 35b
+Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 1, d
+Art. 37 Abs. 2
+Art. 37 Abs. 3
+Art. 38 Abs. 3
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 43
+Art. 44 Abs. 2
+Titel 2.6.2
+Art. 46
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47a
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 50
+Art. 51
+Art. 52 Abs. 1, a
+Art. 53
+Art. 54 Abs. 1
+Art. 55
+Art. 56 Abs. 2
+Art. 57
+Art. 58
+Art. 60
+Art. 62
+Art. 63 Abs. 1
+Art. 63 Abs. 3
+Art. 65 Abs. 1, b
+Art. 66 Abs. 1, a
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+
+46
+
+435.111.1
+
+Beschluss
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+
+Inkrafttreten
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+01.05.2015
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+
+Element
+Art. 66 Abs. 1, d
+Art. 70 Abs. 1
+Art. 71
+Art. 71 Abs. 1
+Art. 72
+Art. 73 Abs. 1
+Art. 83 Abs. 1, a,
+3.
+Titel 6.3
+Art. 90
+Art. 93 Abs. 1
+Titel T3
+Art. T3-1
+Anhang 2
+Art. 2
+Art. 3 Abs. 1, e
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4 Abs. 2, c
+Art. 4 Abs. 2, d
+Art. 4 Abs. 2, e
+Art. 4a Abs. 1
+Art. 4a Abs. 2
+Art. 4c Abs. 1
+Art. 5 Abs. 3
+Art. 5a
+Art. 21 Abs. 2
+Art. 45 Abs. 2
+Art. 92 Abs. 2
+Art. 92 Abs. 3
+Art. 92 Abs. 4
+Titel T4
+Art. T4-1
+Anhang 3
+
+Änderung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Inhalt geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+15-39
+
+47
+
+435.111.1
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1
+Titel 2.1.1
+Art. 2
+Art. 2
+Art. 3
+Art. 3 Abs. 1, e
+Art. 3 Abs. 2
+Art. 3 Abs. 3
+Art. 4
+Art. 4 Abs. 2, c
+Art. 4 Abs. 2, d
+Art. 4 Abs. 2, e
+Art. 4a
+Art. 4a Abs. 1
+Art. 4a Abs. 2
+Art. 4b
+Art. 4c
+Art. 4c Abs. 1
+Titel 2.1.2
+Art. 4d
+Art. 4e
+Art. 4f
+Titel 2.1.3
+Art. 5
+Art. 5 Abs. 3
+Art. 5a
+Art. 5a
+Art. 6
+Art. 6a
+Art. 8
+Art. 9 Abs. 1, b
+Art. 9 Abs. 1, g
+Art. 9 Abs. 1, p
+Art. 9 Abs. 4
+Art. 9 Abs. 4
+Art. 9 Abs. 5
+Art. 10a
+Art. 13 Abs. 2
+Art. 13 Abs. 4
+Art. 13 Abs. 5
+Art. 20 Abs. 1
+
+Beschluss
+06.04.2006
+12.12.2014
+12.12.2014
+12.12.2014
+01.05.2015
+12.12.2014
+01.05.2015
+01.05.2015
+01.05.2015
+12.12.2014
+01.05.2015
+01.05.2015
+01.05.2015
+12.12.2014
+01.05.2015
+01.05.2015
+12.12.2014
+12.12.2014
+01.05.2015
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+01.05.2015
+27.05.2011
+01.05.2015
+12.12.2014
+12.12.2014
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+27.05.2008
+27.05.2011
+12.12.2014
+12.12.2014
+27.05.2011
+
+Inkrafttreten
+01.01.2006
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2015
+01.01.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2015
+01.07.2015
+01.07.2015
+01.01.2015
+01.01.2015
+01.07.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2015
+01.08.2011
+01.07.2015
+01.01.2015
+01.01.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.08.2008
+01.08.2011
+01.01.2015
+01.01.2015
+01.08.2011
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+06-45
+15-8
+15-8
+15-8
+15-39
+15-8
+15-39
+15-39
+15-39
+15-8
+15-39
+15-39
+15-39
+15-8
+15-39
+15-39
+15-8
+15-8
+15-39
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-39
+11-87
+15-39
+15-8
+15-8
+11-87
+11-87
+11-87
+11-87
+11-87
+15-8
+15-8
+08-65
+11-87
+15-8
+15-8
+11-87
+
+48
+Element
+Art. 20 Abs. 4
+Art. 20 Abs. 4
+Art. 21
+Art. 21 Abs. 2
+Titel 2.3.1
+Art. 21a
+Art. 21b
+Art. 21c
+Art. 21d
+Art. 21e
+Titel 2.4
+Art. 22
+Art. 22 Abs. 3
+Art. 22a
+Art. 22b
+Art. 23
+Art. 23 Abs. 1
+Art. 24
+Art. 24 Abs. 1
+Art. 25
+Art. 26
+Art. 27 Abs. 1
+Art. 28 Abs. 1
+Art. 29
+Art. 29 Abs. 1
+Art. 32 Abs. 1
+Art. 32 Abs. 1, a
+Art. 32 Abs. 1, b
+Art. 33 Abs. 2
+Titel 2.4.3
+Art. 33a
+Art. 33b
+Art. 33c
+Art. 33d
+Art. 33e
+Art. 33f
+Art. 33g
+Art. 33h
+Art. 33i
+Titel 2.4a
+Art. 33k
+Art. 33l
+Art. 33m
+Art. 33m Abs. 1
+Art. 33n
+
+435.111.1
+Beschluss
+27.05.2011
+12.12.2014
+12.12.2014
+01.05.2015
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+27.05.2008
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+27.05.2011
+18.06.2013
+27.05.2011
+12.12.2014
+27.05.2011
+18.06.2013
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+12.12.2014
+18.06.2013
+
+Inkrafttreten
+01.08.2011
+01.01.2015
+01.01.2015
+01.07.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2008
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2011
+01.08.2013
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2013
+01.08.2011
+01.08.2011
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2014
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2015
+01.08.2013
+
+Änderung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+Titel geändert
+geändert
+Titel geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+BAG-Fundstelle
+11-87
+15-8
+15-8
+15-39
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+08-65
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+11-87
+13-57
+11-87
+15-8
+11-87
+13-57
+11-87
+11-87
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+13-57
+15-8
+13-57
+
+49
+Element
+Art. 33n
+Art. 33o
+Art. 33p
+Art. 33q
+Art. 33r
+Art. 33r Abs. 1, e
+Art. 33r Abs. 1, i
+Art. 33s
+Art. 33t
+Art. 34 Abs. 2
+Art. 34 Abs. 3
+Titel 2.6.1
+Art. 35 Abs. 1
+Art. 35 Abs. 1, a
+Art. 35 Abs. 1, b
+Art. 35 Abs. 1, c
+Art. 35 Abs. 2
+Art. 35 Abs. 3
+Art. 35 Abs. 4
+Art. 35a
+Art. 35b
+Art. 36 Abs. 1
+Art. 37 Abs. 1
+Art. 37 Abs. 1, d
+Art. 37 Abs. 2
+Art. 37 Abs. 3
+Art. 38 Abs. 3
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 43
+Art. 44 Abs. 2
+Art. 45 Abs. 2
+Titel 2.6.2
+Art. 46
+Art. 47
+Art. 47 Abs. 1
+Art. 47 Abs. 2
+Art. 47 Abs. 3
+Art. 47a
+Art. 48 Abs. 2
+Art. 49 Abs. 1
+Art. 49 Abs. 2
+Art. 50
+
+435.111.1
+Beschluss
+12.12.2014
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+12.12.2014
+12.12.2014
+18.06.2013
+18.06.2013
+27.05.2011
+15.01.2008
+12.12.2014
+12.12.2014
+18.06.2013
+27.05.2008
+27.05.2008
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+01.05.2015
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+06.03.2007
+12.12.2014
+06.03.2007
+12.12.2014
+12.12.2014
+12.12.2014
+
+Inkrafttreten
+01.01.2015
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2015
+01.01.2015
+01.08.2013
+01.08.2013
+01.08.2011
+01.03.2008
+01.01.2015
+01.01.2015
+01.08.2013
+01.08.2008
+01.08.2008
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.07.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.04.2007
+01.01.2015
+01.04.2007
+01.01.2015
+01.01.2015
+01.01.2015
+
+Änderung
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+15-8
+13-57
+13-57
+13-57
+13-57
+15-8
+15-8
+13-57
+13-57
+11-87
+08-13
+15-8
+15-8
+13-57
+08-65
+08-65
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-39
+15-8
+15-8
+15-8
+15-8
+15-8
+07-38
+15-8
+07-38
+15-8
+15-8
+15-8
+
+50
+Element
+Art. 51
+Art. 52 Abs. 1, a
+Art. 52 Abs. 1, a
+Art. 53
+Art. 54 Abs. 1
+Art. 55
+Art. 56 Abs. 2
+Art. 57
+Art. 58
+Art. 60
+Art. 62
+Art. 63 Abs. 1
+Art. 63 Abs. 3
+Art. 65 Abs. 1, b
+Art. 65 Abs. 1, d
+Art. 66 Abs. 1, a
+Art. 66 Abs. 1, d
+Art. 66 Abs. 1, d
+Art. 66 Abs. 1, g
+Art. 66 Abs. 1, h
+Art. 67 Abs. 3
+Art. 70
+Art. 70 Abs. 1
+Art. 70a
+Art. 70b Abs. 1
+Art. 70c
+Art. 70d
+Art. 70e
+Art. 70f
+Art. 70g
+Art. 70h
+Art. 70i
+Art. 71
+Art. 71 Abs. 1
+Art. 71 Abs. 2
+Art. 71 Abs. 4
+Art. 72
+Art. 73 Abs. 1
+Art. 74
+Art. 74 Abs. 3
+Art. 75
+Art. 76 Abs. 1
+Art. 76 Abs. 2
+Art. 76 Abs. 4
+Art. 77 Abs. 2
+
+435.111.1
+Beschluss
+12.12.2014
+18.06.2013
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+12.12.2014
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+18.06.2013
+18.06.2013
+15.01.2008
+18.06.2013
+18.06.2013
+18.06.2013
+18.06.2013
+
+Inkrafttreten
+01.01.2015
+01.08.2013
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.01.2014
+01.01.2014
+01.03.2008
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+Titel geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+
+BAG-Fundstelle
+15-8
+13-57
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+15-8
+11-87
+15-8
+11-87
+15-8
+11-87
+11-87
+11-87
+11-87
+15-8
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+15-8
+15-8
+11-87
+11-87
+15-8
+15-8
+13-57
+13-57
+08-13
+13-57
+13-57
+13-57
+13-57
+
+51
+Element
+Art. 78 Abs. 2
+Art. 80 Abs. 1, f
+Art. 80 Abs. 2
+Art. 81
+Art. 81 Abs. 1
+Art. 81a
+Titel 4
+Art. 82
+Art. 83
+Art. 83 Abs. 1, a,
+3.
+Art. 86 Abs. 1
+Art. 89 Abs. 1
+Art. 89 Abs. 1, c
+Art. 89 Abs. 2
+Art. 89 Abs. 3
+Titel 6.3
+Art. 90
+Art. 92 Abs. 2
+Art. 92 Abs. 3
+Art. 92 Abs. 4
+Art. 93 Abs. 1
+Art. 93 Abs. 3
+Titel T1
+Art. T1-1
+Titel T2
+Art. T2-1
+Titel T3
+Art. T3-1
+Titel T4
+Art. T4-1
+Anhang 1
+Anhang 2
+Anhang 3
+
+435.111.1
+Beschluss
+27.05.2011
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+18.06.2013
+27.05.2011
+18.06.2013
+18.06.2013
+12.12.2014
+
+Inkrafttreten
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2014
+01.01.2014
+01.01.2014
+01.08.2011
+01.08.2013
+01.08.2013
+01.01.2015
+
+Änderung
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+
+BAG-Fundstelle
+11-87
+11-87
+11-87
+13-57
+13-57
+13-57
+11-87
+13-57
+13-57
+15-8
+
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
+12.12.2014
+01.05.2015
+01.05.2015
+01.05.2015
+12.12.2014
+18.06.2013
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+12.12.2014
+12.12.2014
+01.05.2015
+01.05.2015
+27.05.2011
+12.12.2014
+01.05.2015
+
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
+01.01.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2015
+01.08.2013
+01.08.2011
+01.08.2011
+01.08.2013
+01.08.2013
+01.01.2015
+01.01.2015
+01.07.2015
+01.07.2015
+01.08.2011
+01.01.2015
+01.07.2015
+
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+Inhalt geändert
+eingefügt
+
+11-87
+11-87
+11-87
+11-87
+11-87
+15-8
+15-8
+15-39
+15-39
+15-39
+15-8
+13-57
+11-87
+11-87
+13-57
+13-57
+15-8
+15-8
+15-39
+15-39
+11-87
+15-8
+15-39
+
+1
+Anhang 2 zu Artikel 21c
+(Stand 01.01.2015)
+
+Anrechnung Sprachdiplome für EA-Kurse, Niveau A2
+
+435.111.1-A2
+
+1
+
+435.111.1-A3
+
+Anhang 3 zu Artikel 92
+(Stand 01.07.2015)
+
+Nach Anzahl Kandidatinnen und Kandidaten entschädigte Stunden
+für Chefexpertinnen und Chefexperten
+Anzahl Kandidatinnen/Kandidaten
+1+2
+3+4
+5+6
+7+8
+9+10
+11–15
+16–20
+21–25
+26–30
+31–35
+36–40
+41–50
+51–60
+61–70
+71–80
+81–90
+91–100
+101–115
+116–130
+131–145
+146–160
+161–175
+176–190
+191–205
+206–220
+221–240
+241–260
+261–280
+281–300
+301–320
+321–340
+341–360
+361–380
+381–400
+401–425
+426–450
+451–475
+476–500
+501–525
+526–550
+551–575
+576–600
+
+Anzahl zusätzlich vergütete Stunden
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+
+2
+
+435.111.1-A3
+Anzahl Kandidatinnen/Kandidaten
+601–630
+631–660
+661–690
+691–720
+721–750
+781–820
+821–860
+861–900
+901–940
+901–940
+941–980
+981–1020
+>1021
+
+Anzahl zusätzlich vergütete Stunden
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
