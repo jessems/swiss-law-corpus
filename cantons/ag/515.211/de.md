@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "515.211"
 title: "Verordnung über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/4452/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/4453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1251"
 format: "pdf"
 ---
@@ -14,15 +14,17 @@ format: "pdf"
 Verordnung
 über den Bevölkerungsschutz und den Zivilschutz im
 Kanton Aargau (BZV-AG)
-Vom 22. November 2006 (Stand 1. März 2012)
+Vom 22. November 2006 (Stand 1. Juli 2015)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf §§ 3, 4, 5, 8, 14, 20, 22, 33, 35, 38, 40, 43 und 52 des Gesetzes über den
-Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungs- und
-Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006 1), §§ 13 Abs. 2 und 27 des
-Gesetzes über die Organisation des Regierungsrats und der kantonalen Verwaltung
-(Organisationsgesetz) vom 26. März 1985 2), § 2 des Dekrets über die durch den
-Staat zu beziehenden Gebühren vom 23. November 1977 3) und § 1 Abs. 6 der Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und Anlagen vom 22. März 2001 4).
+gestützt auf die §§ 3, 4, 5, 8, 14, 20, 22, 33, 35, 38, 40, 43 und 52 des Gesetzes über
+den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau (Bevölkerungs- und
+Zivilschutzgesetz Aargau, BZG-AG) vom 4. Juli 2006 1), die §§ 13 Abs. 2 und 27
+des Gesetzes über die Organisation des Regierungsrats und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 2), § 7 des Dekrets über Spesen,
+Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 3), § 2 des Dekrets
+über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 4) und
+§ 1 Abs. 6 der Verordnung über die Gebühren und die Benutzung von kantonalen
+Gebäuden und Anlagen vom 22. März 2001 5). *
 beschliesst:
 
 1. Allgemeines
@@ -34,17 +36,16 @@ zuständige kantonale Stelle im Sinne des BZG-AG die Abteilung Militär und Bev�
 2
 Die AMB ist zuständig für die Zusammenarbeit mit dem Bund, den Kantonen, den
 Regionen, den Gemeinden und dem grenznahen Ausland.
-3
-Werden vom Bund neue oder zusätzliche Aufgaben an den Kanton delegiert, so ist
-die AMB dafür besorgt, dass die zuständigen kantonalen Stellen die entsprechenden
-Massnahmen treffen.
+
 1)
 2)
 3)
 4)
+5)
 
 SAR 515.200
 SAR 153.100
+SAR 165.170
 SAR 661.110
 SAR 661.153
 
@@ -54,11 +55,16 @@ AGS 2006 S. 271
 1
 
 515.211
+3
+
+Werden vom Bund neue oder zusätzliche Aufgaben an den Kanton delegiert, so ist
+die AMB dafür besorgt, dass die zuständigen kantonalen Stellen die entsprechenden
+Massnahmen treffen.
+
 2. Bevölkerungsschutz
 2.1. Verantwortung und Aufgaben des Kantons
 § 2
 Bevölkerungsschutzregionen; Koordinationsstelle Bevölkerungsschutz
-1
 Die Bevölkerungsschutzregionen ergeben sich aus Anhang 1.
 2
 Die Kantonale Koordinationsstelle für den Bevölkerungsschutz ist die AMB. Sie
@@ -92,15 +98,22 @@ l)
 Koordination der Aus- und Weiterbildung des Bundes für die Partner des
 Bevölkerungsschutzes,
 m) Vollzug der Aufgaben im Bereich Requisition.
+1
+
 § 3
 Kantonaler Führungsstab
-1
 Struktur und Grösse des KFS ergeben sich aus Anhang 2.
 2
 Für die Mitglieder des KFS, für die durch den KFS aufgebotenen Angehörigen der
 Staatsverwaltung und der selbständigen staatlichen Institutionen sowie für extern
 beigezogene Spezialisten wird eine Unfall- und Haftpflichtversicherung abgeschlossen. Der Vollzug erfolgt durch die AMB.
+1
+
+2
+
+515.211
 3
+
 Der KFS kann aufgeboten werden durch
 a)
 die Nationale Alarmzentrale,
@@ -108,11 +121,7 @@ b)
 den Regierungsrat,
 c)
 die Vorsteherin oder den Vorsteher des Departements Gesundheit und Soziales,
-2
-
-515.211
 d)
-
 die Kommandantin oder den Kommandanten der Kantonspolizei, die Stellvertretung oder den Pikettoffizier,
 e)
 die Chefin beziehungsweise den Chef oder die Stabschefin beziehungsweise
@@ -120,8 +129,8 @@ den Stabschef des KFS,
 f)
 die Einsatzleitung.
 4
-Der KFS stellt seine Erreichbarkeit, rasche Einsatzbereitschaft und Stellvertretungen sicher. Er muss über die kantonale Feuerwehr–Alarmstelle aufgeboten
-werden können.
+Der KFS stellt seine Erreichbarkeit, rasche Einsatzbereitschaft und Stellvertretungen sicher. Er muss über die kantonale Feuerwehr–Alarmstelle aufgeboten werden
+können.
 5
 Die Mitglieder des KFS haben jedem Aufgebot für Einsätze und Ausbildungen
 Folge zu leisten.
@@ -129,7 +138,7 @@ Folge zu leisten.
 Sofortmassnahmen zur Hilfeleistung bis zum Betrag von Fr. 250'000.– pro Ereignis kann der KFS in eigener Kompetenz beschliessen. Er hat dem Regierungsrat
 darüber Rechenschaft abzulegen und Antrag auf Kompensation zu stellen.
 § 4
-Entschädigung
+Entschädigung KFS-Mitglieder *
 Die Mitglieder des KFS werden über die entsprechenden Departemente beziehungsweise Abteilungen entschädigt. Für die Entschädigung gilt das Dekret über
 Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 1) und die
 dazugehörige Vollziehungsverordnung vom 31. Januar 2001 2).
@@ -145,19 +154,13 @@ soweit möglich vorgängig vereinbart.
 
 § 5
 Kantonales Katastrophen Einsatzelement
+1
 Struktur und Grösse des Kantonalen Katastrophen Einsatzelementes (KKE) ergeben sich aus Anhang 3. Der Regierungsrat wählt die Kommandantin oder den
 Kommandanten des KKE.
 2
 Das KKE wird durch den Regierungsrat oder den KFS aufgeboten. Das Personal
 der mobilen Sanitätshilfsstellen sowie des Care-Teams Aargau als Teile des KKE
 kann auch von den zuständigen Alarmstellen aufgeboten werden.
-3
-Zivilschutz- und Koordinationsstelle für das KKE ist die AMB.
-4
-Die Verrechnung von Leistungen zu Gunsten von Gemeinden oder Dritten erfolgt
-auf der Basis einer Vollkostenrechnung. Der Regierungsrat entscheidet über Ausnahmen.
-1
-
 1)
 2)
 
@@ -167,9 +170,33 @@ SAR 165.171
 3
 
 515.211
+3
+
+Zivilschutz- und Koordinationsstelle für das KKE ist die AMB.
+Die Verrechnung von Leistungen zu Gunsten von Gemeinden oder Dritten erfolgt
+auf der Basis einer Vollkostenrechnung. Der Regierungsrat entscheidet über Ausnahmen.
+4
+
+§ 5a * Entschädigung KKE-Mitglieder
+1
+Mitglieder des KKE, die keinen Anspruch auf eine Entschädigung gemäss Bundesgesetz über den Erwerbsersatz für Dienstleistende und bei Mutterschaft (Erwerbsersatzgesetz, EOG) vom 25. September 1952 1) haben, erhalten für den Besuch
+von Aus- und Weiterbildungen eine Pauschale von Fr. 240.– pro Tag. Verpflegungsund Fahrkosten werden nicht separat entschädigt.
+2
+Mitglieder des KKE erhalten für Ernstfalleinsätze zusätzlich zur Entschädigung
+gemäss dem Erwerbsersatzgesetz oder zur Pauschale von Fr. 240.– pro Tag eine
+Entschädigung für entstandene Verpflegungs- und Fahrkosten gemäss dem Dekret
+über Spesen, Sitzungsgelder und übrige Entschädigungen.
+3
+Nicht der kantonalen Verwaltung angehörige Teilnehmende von Sitzungen der
+Führung des KKE, des Care-Teams Aargau oder der Samariterleiterfunktionäre
+erhalten pro aufgewendete Stunde eine Entschädigung von Fr. 30.–. Nach demselben Ansatz werden die vom Kommandanten des KKE angeordneten Arbeiten entschädigt. Verpflegungs- und Fahrkosten werden separat gemäss dem Dekret über
+Spesen, Sitzungsgelder und übrige Entschädigungen entschädigt.
+4
+Die Figurantinnen und Figuranten, die an einer Aus- und Weiterbildung des KKE
+gemäss den §§ 5 und 11 BZG-AG teilnehmen, erhalten eine Pauschalentschädigung
+von Fr. 60.–. Verpflegungs- und Fahrkosten werden nicht separat entschädigt.
 § 6
 Kantonales Personal
-1
 Der KFS ist berechtigt, Angehörige der kantonalen Verwaltung und der selbstständigen staatlichen Institutionen auch für Ausbildungen und Planungsarbeiten aufzubieten.
 2
 Die Angehörigen der kantonalen Verwaltung und der selbstständigen staatlichen
@@ -179,7 +206,15 @@ Die im Rahmen eines Aufgebots erbrachte Leistung gilt als Arbeitszeit im Sinne
 der arbeitszeitrechtlichen Bestimmungen des Kantons.
 4
 Die Entschädigung richtet sich nach § 4 Abs. 1.
+1
 
+1)
+
+4
+
+SR 834.1
+
+515.211
 2.2. Verantwortung und Aufgaben der Gemeinden *
 § 7
 Gemeinden
@@ -208,11 +243,6 @@ h)
 Sicherstellung der Alarmierung und Einsatzbereitschaft des RFO,
 i)
 Regelung der Entschädigung der Mitglieder des RFO.
-
-4
-
-515.211
-
 § 8
 Regionale Führungsorgane
 1
@@ -239,7 +269,11 @@ Die RFO stellen ihre Erreichbarkeit, rasche Einsatzbereitschaft und Stellvertret
 5
 Die Mitglieder der RFO haben jedem Aufgebot für Einsätze und Ausbildungen
 Folge zu leisten.
+5
+
+515.211
 6
+
 Bei einem Ernsteinsatz haben die RFO die Einsatzzentrale der Kantonspolizei zu
 informieren und ihre Verbindung sicherzustellen. Die Einsatzzentrale der Kantonspolizei ihrerseits informiert die AMB beziehungsweise den KFS über ein solches
 Aufgebot.
@@ -256,10 +290,6 @@ Zuständigkeit im Gesundheitswesen
 Zuständige Stelle für den Bereich Gesundheitswesen im Bevölkerungsschutz ist
 der Kantonsärztliche Dienst der Abteilung Gesundheitsdienste (KAD). Er erlässt die
 erforderlichen Weisungen.
-
-5
-
-515.211
 § 10
 Ereignisse mit grossem Patientenanfall
 1
@@ -267,15 +297,33 @@ Die Bewältigung eines Ereignisses mit grossem Patientenanfall baut auf den Stru
 Kantonsspital Aarau.
 § 11
 Verantwortlichkeiten des Kantons
+1
 Bei Ereignissen mit grossem Patientenanfall stellt der KAD den öffentlichen Rettungsdiensten zusätzliches Material zur Verfügung.
 2
 Dem KAD obliegt die sanitätsdienstliche Vorbereitung auf Ereignisse mit grossem
 Patientenanfall. Grundlagen bilden die Richtlinien des Interverbandes für Rettungswesen (IVR) 1) und das Konzept KSD 96 2) des Bundes.
+2bis
+Das im Gesundheitswesen tätige Personal, das gemäss § 14 BZG-AG an den
+vom KAD durchgeführten Aus- und Weiterbildungen teilnimmt, erhält eine Pauschale von Fr. 240.– pro Tag. Verpflegungs- und Fahrkosten werden nicht separat
+entschädigt. *
+2ter
+Die Figurantinnen und Figuranten, die an einer Aus- und Weiterbildung gemäss
+§ 14 BZG-AG teilnehmen, erhalten eine Pauschalentschädigung von Fr. 60.–. Verpflegungs- und Fahrkosten werden nicht separat entschädigt. *
 3
 Der KAD erlässt die erforderlichen Weisungen zur psychologischen Betreuung
 von verletzten und unverletzten Betroffenen.
-1
 
+1)
+
+2)
+
+6
+
+Richtlinien zur Organisation des Sanitätsdienstes bei Grossereignissen und Katastrophen
+(www.ivr.ch)
+Konzept 96; Koordinierter Sanitätsdienst vom 26. März 1997 (1996 d) (www.vbs.admin.ch)
+
+515.211
 § 12
 Verantwortlichkeiten Dritter
 Die Einsatzleitstelle ELS 144 betreibt den rückwärtigen Kommandoposten Sanität.
@@ -289,7 +337,7 @@ Die Spitäler bereiten sich auf Ereignisse mit grossem Patientenanfall mit der B
 Die geschützten Spitäler dienen dem Gesundheitswesen bei Ereignissen mit grossem Patientenanfall als Standort für die Betreuung und Pflege von Patientinnen und
 Patienten oder zur kurzfristigen Unterbringung von obdachlosen und schutzsuchenden Personen.
 5
-Die Einzelheiten werden in den entsprechenden Verträgen gemäss den Bestimmungen des Spitalgesetzes (SpiG) vom 25. Februar 2003 3) vereinbart.
+Die Einzelheiten werden in den entsprechenden Verträgen gemäss den Bestimmungen des Spitalgesetzes (SpiG) vom 25. Februar 2003 1) vereinbart.
 6
 Die Bezirksärztinnen und -ärzte und ihre Stellvertretungen sind verpflichtet, sich
 im Hinblick auf Ereignisse mit grossem Patientenanfall ausbilden zu lassen und
@@ -298,24 +346,9 @@ einem Aufgebot zur Hilfeleistung Folge zu leisten.
 
 § 13
 Sanitätsdienstliche Führung
+1
 Der KAD kann für die sanitätsdienstliche Führung bei Ereignissen mit grossem
 Patientenanfall spezielle Fachpersonen ernennen und sie ausbilden.
-
-1
-
-1)
-
-2)
-3)
-
-6
-
-Richtlinien zur Organisation des Sanitätsdienstes bei Grossereignissen und Katastrophen
-(www.ivr.ch)
-Konzept 96; Koordinierter Sanitätsdienst vom 26. März 1997 (1996 d) (www.vbs.admin.ch)
-SAR 331.200
-
-515.211
 § 14
 Koordinierter Sanitätsdienst
 1
@@ -324,25 +357,29 @@ Die AMB erstellt das Dispositiv für die Schutzanlagen und Einrichtungen des Koo
 Jede Gemeinde wird nach Anhörung einer sanitätsdienstlichen Anlage zugewiesen.
 § 15
 Kommunikation
+1
 Der KAD sorgt im Hinblick auf Ereignisse mit grossem Patientenanfall für die
 Sicherstellung der notwendigen Kommunikation und Verbindungen.
-
-1
-
 § 16
 Geschützte Spitäler
+1
 Bereitstellung, Betrieb und Unterhalt der geschützten Spitäler obliegt den Spitälern
 und sind nach den Vorgaben der AMB auszuführen. Für den Unterhalt kann das
 Spital bei der AMB Personal des Zivilschutzes beantragen.
 2
 Die AMB führt periodische Anlagekontrollen durch.
-1
 
+1)
+
+SAR 331.200
+
+7
+
+515.211
 3. Zivilschutz
 3.1. Organisation und Aufgaben
 § 17
 Strukturen und Mittel
-1
 Koordinationsstelle des Zivilschutzes ist die AMB.
 2
 Die Grundstrukturen des Zivilschutzes werden in drei Organisationstypen festgelegt:
@@ -355,19 +392,17 @@ Typ 3: über 20'000 Einwohner/-innen.
 3
 Die Fachbereiche und Formationen, die minimalen Bestandeszahlen und die Mittel
 ergeben sich aus Anhang 4.
+1
+
 § 18
 Zusätzliche Aufgaben des Zivilschutzes
+1
 Der Zivilschutz erfüllt als Partnerorganisation des Bevölkerungsschutzes insbesondere folgende zusätzliche Aufgaben:
 a)
 Bereitstellung der Schutzinfrastruktur und der Mittel zur Alarmierung der
 Bevölkerung,
 b)
 Beschaffung und Bereitstellung des Materials für die Bewältigung von Katastrophen und Notlagen.
-1
-
-7
-
-515.211
 § 19
 Einsätze bei Katastrophen und Notlagen
 1
@@ -388,18 +423,22 @@ Das RFO kann Teile der Führungsunterstützung kurzfristig für Einsätze und
 Übungen aufbieten.
 § 20
 Einsätze zu Gunsten der Gemeinschaft auf kantonaler Ebene
+1
 Gesuche für Gemeinschaftseinsätze für Anlässe von kantonaler und kommunaler
 Bedeutung sind der AMB mindestens ein Jahr im Voraus einzureichen. *
 2
 Mit der Bewilligung legt die AMB die Rahmenbedingungen sowie Koordination
 und Leitung des Gemeinschaftseinsatzes fest.
+8
+
+515.211
 3
+
 Die Kosten für Sold, Transport, Verpflegung und allenfalls Unterkunft im Rahmen
 des Gemeinschaftseinsatzes gehen zu Lasten des Gesuchstellers.
-1
-
 § 21
 Strafverfolgung
+1
 Die AMB ist zuständig für die Anzeigeerstattung bei Widerhandlungen:
 a)
 gegen die Art. 68 und 69 des Bundesgesetzes über den Bevölkerungsschutz
@@ -415,21 +454,10 @@ gegen die Art. 68 und 69 BZG während der von der ZSO durchgeführten
 Dienstanlässe,
 b)
 gegen Art. 10 VABS.
-1
 
-1)
-2)
-
-8
-
-SR 520.1
-SR 520.15
-
-515.211
 3.2. Aus- und Weiterbildung
 § 22
 Zivilschutzausbildung
-1
 Die ZSO melden gemäss Vorgaben der AMB jährlich ihren Ausbildungsbedarf.
 2
 Die AMB legt das Ausbildungsangebot fest, erlässt eine jährliche Kursübersicht
@@ -437,48 +465,58 @@ und führt die Grund-, Zusatz-, Kader- und Weiterbildungskurse sowie entsprechen
 3
 Die AMB ist zuständig für die Erstellung der Lehrpläne.
 4
-Die AMB berechnet jährlich die Kurskosten auf der Basis der Gesamtaufwendungen für die regionalen Kurse des Ausbildungszentrums Eiken. Massgebend für die Kostentragung durch die Gemeinden im Sinne von § 46 Abs. 1 BZGAG sind die Einwohnerzahlen am 31. Dezember des Vorjahres.
+Die AMB berechnet jährlich die Kurskosten auf der Basis der Gesamtaufwendungen für die regionalen Kurse des Ausbildungszentrums Eiken. Massgebend für die
+Kostentragung durch die Gemeinden im Sinne von § 46 Abs. 1 BZG-AG sind die
+Einwohnerzahlen am 31. Dezember des Vorjahres.
+1
+
 § 23
 Aufgebote gemäss Art. 33 bis 37 BZG
+1
 Die Aufgebote für Ausbildungsdienste erfolgen schriftlich.
 2
 Der Inhalt der Aufgebote für Dienstleistungen richtet sich nach den kantonalen
 Weisungen über das Administrations- und Abrechnungswesen im Zivilschutz
 (KAZ).
-1
 
+1)
+2)
+
+SR 520.1
+SR 520.15
+
+9
+
+515.211
 § 24
 Anmeldung der Wiederholungskurse
 Die ZSO melden die Wiederholungskurse mindestens 12 Wochen vorher mit dem
 entsprechenden Formular der AMB. Der Anmeldung sind das Arbeitsprogramm und
 das Aufgebot beizulegen.
-
 1
 
 § 25
 Vororientierung
+1
 Die Daten von Zivilschutzanlässen im Folgejahr sind den Teilnehmenden bis
 31. Oktober des Vorjahres bekannt zu geben.
 2
 Die ZSO können ihre Dienstanlässe im Sinne der Vororientierung entsprechend
 publizieren.
-1
-
 § 26
 Ernennung, Beförderung
-1
 Die AMB ernennt Schutzdienstpflichtige in Funktionen und befördert Kaderangehörige nach der Absolvierung der entsprechenden Ausbildung. Die AMB kann in
 begründeten Fällen ein abgekürztes Verfahren bewilligen.
+
+1
+
 § 27
 Infrastrukturen
-1
 Die Gebühren für die Benützung des Ausbildungszentrums richten sich nach der
 Verordnung über die Gebühren und die Benutzung von kantonalen Gebäuden und
 Anlagen vom 22. März 2001 sowie Anhang 5.
+1
 
-9
-
-515.211
 3.3. Schutzbauten
 § 28
 
@@ -501,16 +539,20 @@ Der Entscheid über die Erstellung eines kleineren Schutzraumes erfolgt durch di
 AMB aufgrund des entsprechenden Baugesuchs.
 § 29
 Steuerung im Schutzraumbau
+1
 Ein gedeckter Schutzplatzbedarf liegt vor, wenn für mindestens 110% der ständigen Wohnbevölkerung in einem Gebiet (Gemeinde oder Teil einer Gemeinde) vollwertige Schutzplätze vorhanden sind.
+10
+
+515.211
 2
+
 Bei einem gedeckten Schutzplatzbedarf kann die pflichtige Person wahlweise auch
 den gleichwertigen Ersatzbeitrag leisten. Das Wahlrecht gilt solange, als der Deckungsgrad nicht unter 100% fällt. Liegt der Deckungsgrad unter 100%, wird das
 Wahlrecht erst dann neu ausgelöst, wenn der Deckungsgrad wieder 110% erreicht
 hat.
-1
-
 § 30
 Ersatzbeiträge
+1
 Die Höhe des Ersatzbeitrags entspricht dem Minimum des Bandbreitenmodells des
 Bundes 1). *
 2
@@ -527,20 +569,9 @@ a)
 Vorfinanzierung für den Bau oder die Sanierung von öffentlichen Schutzanlagen,
 b)
 Unterhalt und Sicherstellung der Betriebsbereitschaft der öffentlichen Schutzanlagen,
-1
-
-1)
-
-10
-
-Vorgabe des Bundes für die Festlegung der Höhe der Ersatzbeiträge vom 15. Dezember
-2003
-
-515.211
 c)
-d)
-
 Beschaffung, Unterhalt und Betrieb von Telematik- und Alarmierungsmitteln,
+d)
 Beschaffung, Unterhalt und Betrieb von Hard- und Software für Aufgaben des
 Zivilschutzes,
 e)
@@ -554,7 +585,17 @@ h)
 i)
 Beschaffung und Unterhalt der Ausrüstung für den Führungsstandort des
 RFO.
+
+1)
+
+Vorgabe des Bundes für die Festlegung der Höhe der Ersatzbeiträge vom 15. Dezember
+2003
+
+11
+
+515.211
 5
+
 Die weitere Verwendung der durch den Kanton verwalteten Ersatzbeiträge hat
 nach folgenden Prioritäten zu erfolgen: *
 a)
@@ -587,13 +628,10 @@ Der Bedarf an Schutzanlagen ergibt sich aus Anhang 6.
 4. Kulturgüterschutz
 § 33
 Zuständigkeit und Aufgaben
-1
 Für den Vollzug der Bundesgesetzgebung über den Schutz von Kulturgütern ist die
 Abteilung Kultur zuständig. Sie arbeitet dabei mit der AMB zusammen.
+1
 
-11
-
-515.211
 § 34
 Ausbildung
 1
@@ -603,10 +641,13 @@ Zusatzausbildung in Kulturgüterschutz.
 5. Wirtschaftliche Landesversorgung
 § 35
 Zuständigkeit
-1
 Die Kantonale Zentralstelle für die Wirtschaftliche Landesversorgung ist die
 AMB.
+1
 
+12
+
+515.211
 6. Schlussbestimmungen
 § 36
 Publikation und Inkrafttreten
@@ -622,7 +663,7 @@ WERNLI
 Staatsschreiber
 DR. GRÜNENFELDER
 
-12
+13
 
 515.211
 
@@ -637,6 +678,13 @@ Beschluss
 14.12.2011
 14.12.2011
 14.12.2011
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+
+14
 
 Inkrafttreten
 01.01.2009
@@ -648,6 +696,11 @@ Inkrafttreten
 01.03.2012
 01.03.2012
 01.03.2012
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
 
 Element
 Titel 2.2.
@@ -659,6 +712,11 @@ Titel 2.2.
 § 30 Abs. 2
 § 30 Abs. 4
 § 30 Abs. 5
+Ingress
+§4
+§ 5a
+§ 11 Abs. 2bis
+§ 11 Abs. 2ter
 
 Änderung
 geändert
@@ -669,6 +727,11 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+Titel geändert
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -681,30 +744,41 @@ AGS 2012/1-6
 AGS 2012/1-6
 AGS 2012/1-6
 AGS 2012/1-6
-
-13
+AGS 2015/3-17
+AGS 2015/3-17
+AGS 2015/3-17
+AGS 2015/3-17
+AGS 2015/3-17
 
 515.211
 
 Änderungstabelle - Nach Paragraph
 Element
+Ingress
+§4
+§ 5a
 Titel 2.2.
 § 8 Abs. 3, lit. f)
 § 8 Abs. 7
 § 8 Abs. 8
+§ 11 Abs. 2bis
+§ 11 Abs. 2ter
 § 20 Abs. 1
 § 30 Abs. 1
 § 30 Abs. 2
 § 30 Abs. 4
 § 30 Abs. 5
 
-14
-
 Beschluss
+20.05.2015
+20.05.2015
+20.05.2015
 12.11.2008
 12.11.2008
 12.11.2008
 12.11.2008
+20.05.2015
+20.05.2015
 12.11.2008
 14.12.2011
 14.12.2011
@@ -712,10 +786,15 @@ Beschluss
 14.12.2011
 
 Inkrafttreten
+01.07.2015
+01.07.2015
+01.07.2015
 01.01.2009
 01.01.2009
 01.01.2009
 01.01.2009
+01.07.2015
+01.07.2015
 01.01.2009
 01.03.2012
 01.03.2012
@@ -724,9 +803,14 @@ Inkrafttreten
 
 Änderung
 geändert
+Titel geändert
+eingefügt
+geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
@@ -734,15 +818,22 @@ geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2015/3-17
+AGS 2015/3-17
+AGS 2015/3-17
 AGS 2008 S. 513
 AGS 2008 S. 513
 AGS 2008 S. 513
 AGS 2008 S. 513
+AGS 2015/3-17
+AGS 2015/3-17
 AGS 2008 S. 513
 AGS 2012/1-6
 AGS 2012/1-6
 AGS 2012/1-6
 AGS 2012/1-6
+
+15
 
 Anhang 1
 
