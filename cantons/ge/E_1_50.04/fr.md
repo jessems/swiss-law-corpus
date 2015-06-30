@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.04"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/176503/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/176504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31519"
 format: "pdf"
 ---
@@ -46,7 +46,7 @@ descriptifs, des plans de servitudes et de la géométrie des lots de propriét�
 2 Le plan du registre foncier est un document numérique, dont le contenu et la forme sont définis par l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, et
 produit dynamiquement à partir du système d'information de la mensuration officielle géré par la direction de la mensuration officielle.(1)
 3 Ce plan peut être utilisé à d'autres fins dont les conditions d'utilisation sont fixées par l'ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992, et le règlement sur la
-direction de la mensuration officielle, du 9 juin 1997. (1)
+mensuration officielle et les cadastres des restrictions de droit public à la propriété foncière, du sous-sol et 3D, du 24 juin 2015.(2)
 Art. 7 Registres accessoires
 1 Le registre foncier tient des registres accessoires :
 a) de personnes enregistrées dans sa base de données à titre de requérants ou bénéficiaires de droits inscrits, annotés ou mentionnés au registre foncier;
@@ -149,8 +149,11 @@ Entrée en vigueur
 05.06.2013
 
 25.06.2014
+24.06.2015
 
 02.07.2014
+01.07.2015
 
 Modifications :
 1. n.t. : 1, 2/2, 6/2, 6/3, 7/1, 8, 9/2, 10/1, 10/3, 11, 13/3, 14/1, 14/2, 14/3, 15, 16/3, 17/1, 18/1, 19/1
+2. n.t. : 6/3
