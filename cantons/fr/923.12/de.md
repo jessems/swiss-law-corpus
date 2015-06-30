@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.12"
 title: "Reglement über die Ausübung der Patentfischerei in den Jahren 2013, 2014 und 2015"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/22953/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/22955/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement
 vom 21. August 2012
 
 über die Ausübung der Patentfischerei in den Jahren 2013,
-2014 und 2015
+2014 und 2015 (FischR)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 21. Juni 1991 über die Fischerei und die
@@ -1337,12 +1337,22 @@ Massstab mit Skala
 
 Jeder Fischer ist verpflichtet, einen mit einer Skala versehenen Massstab,
 der mindestens in Zentimeter unterteilt ist, auf sich zu tragen.
+Xa. KAPITEL
+Ordnungsbussen
+Art. 41a
+
+Ordnungsbussen (Art. 45b FischG)
+
+Widerhandlungen gegen die Bestimmungen der Artikel 18–38, 40 und 41
+dieses Reglements und gegen die Bestimmungen der Artikel 15 Abs. 2, 24,
+27 Abs. 2, 34 und 35 FischG werden mit einer Ordnungsbusse im Sinne
+von Artikel 45b FischG bestraft.
+Art. 41b Pauschalbetrag der Ordnungsbussen
+Die Pauschalbeträge der Ordnungsbussen werden in Anhang 6 aufgeführt.
 11. KAPITEL
 Strafurteile
 Art. 42
-
 Übermittlung der Strafbefehle und Urteile
-
 Die zuständige Strafbehörde übermittelt dem Amt eine Kopie des
 erlassenen Strafbefehls oder Strafurteils.
 12. KAPITEL
@@ -1358,6 +1368,12 @@ anordnen, dass die Fischerei in den folgenden Wasserläufen und Seen
 wieder zugelassen ist:
 a) in der Saane, von ihrer Einmündung in den Pérolles-See bis zur Brücke
 «Pont de l’Hôtel» in Altenryf;
+26
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 b) in der Glane, unterhalb des Stauwehrs von Matelec (Sainte-Apolline);
 c) in der Ärgera, unterhalb der Einmündung des «Ruisseau de Copy» in
 Marly;
@@ -1366,13 +1382,6 @@ d) im Pérolles-See.
 3 Bevor sie die Fischerei in gewissen Abschnitten von Wasserläufen oder
 Seen wieder zulässt, holt sie die Stellungnahme der Direktion für
 Gesundheit und Soziales ein.
-
-26
-
-Ausübung der Patentfischerei – R
-
-923.12
-
 13. KAPITEL
 Schlussbestimmungen
 Art. 44
@@ -1406,6 +1415,12 @@ Beauregard;
 abgegeben.
 3 Die Weisungen und Empfehlungen zu gewissen Abschnitten von
 Wasserläufen oder Seen können in gegenseitigem Einverständnis der
+27
+
+Ausübung der Patentfischerei – R
+
+923.12
+
 Direktion der Institutionen und der Land- und Forstwirtschaft und der
 Direktion für Gesundheit und Soziales aufgehoben oder geändert werden.
 Art. 46
@@ -1413,12 +1428,6 @@ Art. 46
 Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2013 in Kraft.
-
-27
-
-Ausübung der Patentfischerei – R
-
-923.12
 
 Genehmigung
 Der durch Verordnung vom 21.1.2014 geänderte Artikel 31 ist am 9.4.2014
@@ -1790,422 +1799,502 @@ ANHANG 3
 
 Ausübung der Patentfischerei – R
 
-10.–
-10.–
+923.12
 
-Wochenpatent A
+Ausübung der Patentfischerei – R
 
-Jahrespatent F
-5.–
-
-20.–
-
-Halbjahrespatente A, B oder C
-
-Halbjahrespatent F
-
-40.–
+ANHANG 4
+Wiederbevölkerungstaxe (Art. 9 Abs. 1)
+FISCHEREIPATENT
 
 Wiederbevölkerungstaxe
 Fr.
 
 Jahrespatente A, B oder C
 
-FISCHEREIPATENT
+40.–
 
-Wiederbevölkerungstaxe (Art. 9 Abs. 1)
+Halbjahrespatente A, B oder C
 
-ANHANG 4
+20.–
 
-Ausübung der Patentfischerei – R
+Wochenpatent A
+
+10.–
+
+Jahrespatent F
+
+10.–
+
+Halbjahrespatent F
+
+5.–
 
 32
 
 923.12
 
-Barbe
+Ausübung der Patentfischerei – R
 
-Blicke
-
-Nase
-
-Karpfen
-
-Brème bordelière
-
-Nase
-
-Carpe
-
-Ablette
-
-Barbeau
-
-Schneider
-
-Laube
-
-Spirlin
-
-Brachsmen
-
-Groppe
-
-Felchen
-
-Dorngrundel
-
-Aal
-
-Name deutsch/
-lokal
-
-Brème
-
-Cyprinidae :
-
-Chabot
-
-Cottidae :
-
-Corégones
-
-Coregonidae :
-
-Loche de rivière
-
-Cobitidae :
-
-Anguille
-
-Anguillidae :
-
+ANHANG 5
+Im Kanton Freiburg heimische Arten von Fischen und Krebsen
 Nom vernaculaire/
 local
 
-Cyprinus carpio
-
-Chondrostoma nasus
-
-Blicca bjoerkna
-
-Barbus barbus
-
-Alburnus alburnus
-
-Alburnoides bipunctatus
-
-Abramis brama
-
-Cottus gobio
-
-Coregonus spp.
-
-Cobitis taenia
-
-Anguilla anguilla
+Name deutsch/
+lokal
 
 Name
 wissenschaftlich
 
+Gefährdungsstatus 1)
+
+Anguillidae :
+Anguille
+
+Aal
+
+Anguilla anguilla
+
 3
 
-1, E
+Dorngrundel
 
-4
-
-4
-
-NG
+Cobitis taenia
 
 3, E
 
-NG
+Felchen
 
-4
+Coregonus spp.
 
 4, E
 
-3, E
+Groppe
 
-3
-
-Gefährdungsstatus 1)
-
-Im Kanton Freiburg heimische Arten von Fischen und Krebsen
-
-ANHANG 5
-
-Ausübung der Patentfischerei – R
-
-33
-
-923.12
-
-Alet
-
-Strömer
-
-Schleie
-
-Rotengle
-
-Chevaine
-
-Blageon
-
-Tanche
-
-Loche franche
-
-Nemacheilidae :
-
-Epinoche
-
-Gasterosteidae :
-
-Lotte
-
-Gadidae :
-
-Brochet
-
-Schmerle,
-Bartgrundel
-
-Stichling
-
-Trüsche
-
-Hecht
-
-Rotfeder
-
-Gardon, Vengeron
-
-Esocidae :
-
-Bitterling
-
-Rotauge
-
-Bouvière
-
-Hasel
-
-Elritze
-
-Vairon
-
-Moderlieschen
-
-Vandoise
-
-Gründling
-
-Able de Stymphale
-
-Name deutsch/
-lokal
-
-Goujon
-
-Nom vernaculaire/
-local
-
-Ausübung der Patentfischerei – R
-
-Barbatula barbatula
-
-Gasterosteus gymnurus
-
-Lota lota
-
-Esox lucius
-
-Tinca tinca
-
-Telestes souffia
-
-NG
+Cottus gobio
 
 4
 
-NG
+Brachsmen
+
+Abramis brama
 
 NG
 
-NG
+Spirlin
+
+Schneider
+
+Alburnoides bipunctatus
 
 3, E
 
-NG
+Ablette
+
+Laube
+
+Alburnus alburnus
 
 NG
+
+Cobitidae :
+Loche de rivière
+Coregonidae :
+Corégones
+Cottidae :
+Chabot
+Cyprinidae :
+Brème
+
+Barbeau
+
+Barbe
+
+Barbus barbus
+
+4
+
+Brème bordelière
+
+Blicke
+
+Blicca bjoerkna
+
+4
+
+Nase
+
+Nase
+
+Chondrostoma nasus
+
+1, E
+
+Carpe
+
+Karpfen
+
+Cyprinus carpio
+
+3
+
+Goujon
+
+Gründling
+
+Gobio gobio
+
+NG
+
+Able de Stymphale
+
+Moderlieschen
+
+Leucaspius delineatus
+
+4, E
+
+Vandoise
+
+Hasel
+
+Leuciscus leuciscus
+
+NG
+
+Vairon
+
+Elritze
+
+Phoxinus phoxinus
+
+NG
+
+Bouvière
+
+Bitterling
+
+Rhodeus amarus
+
+2, E
+
+Gardon, Vengeron
+
+Rotauge
+
+Rutilus rutilus
+
+NG
+
+Rotengle
+
+Rotfeder
+
+Scardinius
+erythrophthalmus
+
+NG
+
+Chevaine
+
+Alet
 
 Squalius cephalus
 
 NG
 
-Scardinius
-erythrophthalmus
+Blageon
 
-2, E
+Strömer
+
+Telestes souffia
+
+3, E
+
+Tanche
+
+Schleie
+
+Tinca tinca
 
 NG
 
-NG
+33
 
-4, E
+923.12
 
-NG
+Ausübung der Patentfischerei – R
 
-Gefährdungsstatus 1)
+Nom vernaculaire/
+local
 
-Rutilus rutilus
-
-Rhodeus amarus
-
-Phoxinus phoxinus
-
-Leuciscus leuciscus
-
-Leucaspius delineatus
-
-Gobio gobio
+Name deutsch/
+lokal
 
 Name
 wissenschaftlich
 
-34
+Gefährdungsstatus 1)
 
-923.12
+Esocidae :
+Brochet
 
-1)
+Hecht
 
-Seesaibling
+Esox lucius
 
-Äsche
+NG
+
+Trüsche
+
+Lota lota
+
+NG
+
+Stichling
+
+Gasterosteus gymnurus
+
+4
+
+Schmerle,
+Bartgrundel
+
+Barbatula barbatula
+
+NG
+
+Grémille
+
+Kaulbarsch
+
+Gymnocephalus cernua
+
+NG
+
+Perche
+
+Flussbarsch, Egli
+
+Perca fluviatilis
+
+NG
+
+Bachneunauge
+
+Lampetra planeri
+
+2, E
+
+Truite de rivière
+
+Bachforelle
+
+Salmo trutta fario
+
+4
+
+Truite lacustre
+
+Seeforelle
+
+Salmo trutta lacustris
+
+2
 
 Omble-chevalier
 
+Seesaibling
+
+Salvelinus umbla
+
+3
+
 Ombre de rivière
 
-Dohlenkrebs
+Äsche
+
+Thymallus thymallus
+
+3, E
+
+Wels
+
+Silurus glanis
+
+4, E
+
+Ecrevisse à pattes
+rouges
+
+Edelkrebs
+
+Astacus astacus
+
+3, E
 
 Ecrevisse à pattes
 blanches
+
+Dohlenkrebs
+
+Austropotamobius
+pallipes
+
+2, E
+
+Gadidae :
+Lotte
+Gasterosteidae :
+Epinoche
+Nemacheilidae :
+Loche franche
+Percidae :
+
+Petromyzontidae :
+Petite lamproie
+Salmonidae :
+
+Siluridae :
+Silure glâne
+Astacidae :
+
+1)
 
 Gefährdungsstatus der Art:
 1 = vom Aussterben bedroht
 2 = stark gefährdet
 3 = gefährdet
-
-Edelkrebs
-
-Ecrevisse à pattes
-rouges
-
-Astacidae :
-
-Silure glâne
-
-Wels
-
-Seeforelle
-
-Truite lacustre
-
-Siluridae :
-
-Bachforelle
-
-Truite de rivière
-
-Salmonidae :
-
-Petite lamproie
-
-Bachneunauge
-
-Flussbarsch, Egli
-
-Perche
-
-Petromyzontidae :
-
-Kaulbarsch
-
-Name deutsch/
-lokal
-
-Grémille
-
-Percidae :
-
-Nom vernaculaire/
-local
-
-Ausübung der Patentfischerei – R
-
-Austropotamobius
-pallipes
-
-Astacus astacus
-
-Silurus glanis
-
-Thymallus thymallus
-
-Salvelinus umbla
-
-Salmo trutta lacustris
-
-Salmo trutta fario
-
-Lampetra planeri
-
-Perca fluviatilis
-
-Gymnocephalus cernua
-
-Name
-wissenschaftlich
-
-2, E
-
-3, E
-
-4, E
-
-3, E
-
-3
-
-2
-
-4
-
-2, E
-
-NG
-
-NG
-
-Gefährdungsstatus 1)
-
-35
-
-923.12
-
-Nach Anhang 1 der Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei
-
 4 = potenziell gefährdet
 NG = nicht gefährdet
 E = europäisch geschützt nach Berner Konvention.
 
-Ausübung der Patentfischerei – R
-
-36
+34
 
 923.12
+
+Ausübung der Patentfischerei – R
+
+Nach Anhang 1 der Verordnung vom 24. November 1993 zum Bundesgesetz über die
+Fischerei
+
+ANHANG 6
+Ordnungsbussen (Art. 41b)
+Pauschalbetrag
+Fr.
+
+Nr.
+
+Widerhandlungen
+
+FR 301
+
+Fischen vom Boot aus und bei vereisten
+Seen
+(Art. 18 und 19 FischR)
+
+100.–
+
+FR 302
+
+Fischen an verbotenen Stellen
+(Art. 20, 21 und 22 FischR)
+
+150.–
+
+FR 303
+
+Fischen in Schonzeiten
+(Art. 23 FischR)
+
+150.–
+
+FR 304
+
+Fischen ausserhalb der erlaubten Zeiten
+(Art. 24 FischR)
+
+150.–
+
+FR 305
+
+Fangmindestmasse
+(Art. 25 FischR)
+
+150.–
+
+FR 306
+
+Überschreiten der Fangzahl
+und Übertreten des Fangverbots
+(Art. 26 FischR)
+
+150.–
+
+FR 307
+
+Verbotene Fanggeräte, Fischereimethoden
+und Köder
+(Art. 24 FischG / Art. 27–35 FischR)
+
+100.–
+
+FR 308
+
+Behandlung der Fische
+(Art. 36 und 37 FischR)
+
+100.–
+
+FR 309
+
+Patent und Kontrollheft
+(Art. 15 Abs. 2, Art. 27 Abs. 2 FischG/
+Art. 38 FischR)
+
+100.–
+
+FR 310
+
+Identitätsausweis
+(Art. 40 FischR)
+
+50.–
+
+FR 311
+
+Massstab mit Skala
+(Art. 41 FischR)
+
+50.–
+35
+
+923.12
+
+Ausübung der Patentfischerei – R
+
+Pauschalbetrag
+Fr.
+
+Nr.
+
+Widerhandlungen
+
+FR 312
+
+Verkehr oder Aufenthalt in
+Regalgewässern
+(Art. 34 FischG)
+
+150.–
+
+FR 313
+
+Freies Herumlaufen von Haustieren
+in Regalgewässern
+(Art. 35 FischG)
+
+150.–
+
+36
