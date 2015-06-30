@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150601-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juni 2015)
+vom 4. April 2007 (Stand am 1. Juli 2015)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -715,7 +715,8 @@ vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
 Sept. 2014 (AS 2014 3125), vom 24. Okt. 2014 (AS 2014 3681), vom 19. Dez. 2014 (AS
 2015 21), der V des EFD vom 19. Jan. 2015 (AS 2015 309), der V des OZD vom 22. Jan.
 2015 (AS 2015 363), vom 27. März 2015 (AS 2015 995), vom 23. April 2015 (AS 2015
-1247) und vom 26. Mai 2015, in Kraft seit 1. Juni 2015 (AS 2015 1641).
+1247), vom 26. Mai 2015 (AS 2015 1641) und vom 25. Juni 2015, in Kraft seit 1. Juli
+2015 (AS 2015 2257).
 
 631.012
 
@@ -1298,10 +1299,10 @@ brutto
 1.50
 frei
 1.50
-7.50
-7.50
-7.50
-7.50
+9.00
+9.00
+8.00
+9.00
 20.—
 20.—
 20.—
@@ -1485,7 +1486,7 @@ brutto
 10.—
 
 10.—
-10.60
+11.80
 —.60
 
 10.—
@@ -1519,7 +1520,7 @@ Futtermittelanfall
 40.—
 ––.35
 10.—
-14.40
+15.00
 10. —
 
 17
