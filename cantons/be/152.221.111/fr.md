@@ -3,602 +3,1241 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/127867/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/127882/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
 
+1
+
 152.221.111
-18 octobre 1995
 
 Ordonnance
 sur l'organisation et les tâches de la Direction de l'économie publique
 (Ordonnance d'organisation ECO, OO ECO)
+du 18.10.1995 (état au 01.07.2015)
+
 Le Conseil-exécutif du canton de Berne,
-vu les articles 21, 25, 27 et 50, lettre b de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de
-l'administration (loi d'organisation, LOCA) [RSB 152.01],
+vu les articles 21, 25, 27 et 50, lettre b de la loi du 20 juin 1995 sur
+l'organisation du Conseil-exécutif et de l'administration (loi d'organisation,
+LOCA)1),
 sur proposition de la Direction de l'économie publique,
 arrête:
-I. Tâches de la Direction de l'économie publique
+
+1 Tâches de la Direction de l'économie publique
 Art. 1
-1 La Direction de l'économie publique accomplit, sous réserve de la compétence d'autres Directions,
-
-toutes les tâches qui relèvent [Teneur du 20. 9. 2000]
+1
+La Direction de l'économie publique accomplit, sous réserve de la compétence
+d'autres Directions, toutes les tâches qui relèvent *
 a
 
-de l'agriculture, de la formation et de la vulgarisation agricoles, des améliorations structurelles,
-des affaires vétérinaires et de la protection des animaux,
+de l'agriculture, de la formation et de la vulgarisation agricoles, des
+améliorations structurelles, des affaires vétérinaires et de la protection des
+animaux,
+b
+des forêts en général et de la gestion des forêts domaniales, de la
+prévention des dommages causés par les éléments ainsi que des régales
+de la chasse et de la pêche,
+c * de la politique économique et de la police économique dans les domaines
+du développement économique, du tourisme, du logement, de la politique
+régionale, du marché du travail, de l'assurance-chômage et des conditions
+de travail,
+d * de l'environnement, notamment l'air, le rayonnement non ionisant, le sol, la
+nature, la pêche, la chasse et la régénération des eaux, ainsi que de la
+protection contre le bruit et de la prévention des accidents majeurs dans
+les entreprises industrielles et artisanales.
+2
+La Direction de l'économie publique *
+a*
+1)
+
+coordonne les activités des Directions dans les domaines de l'économie,
+de l'agriculture, de la nature et de la forêt;
+
+RSB 152.01
+* Tableaux des modifications à la fin du document
+95-93
+
+2
+
+152.221.111
 
 b
 
-des forêts en général et de la gestion des forêts domaniales, de la prévention des dommages
-causés par les éléments ainsi que des régales de la chasse et de la pêche,
+est chargée d'assurer la coordination intercantonale ainsi que la liaison
+avec les autorités fédérales dans son propre domaine d'activité;
+…
+statue dans tous les cas relevant de son domaine d'activité qui n'ont pas
+été délégués expressément au Conseil-exécutif, au Grand Conseil ou à
+une autre autorité.
 
-c
-
-de la politique économique et de la police économique dans les domaines du développement
-économique, du tourisme, du logement, de la politique régionale [Teneur du 18. 9. 2013] , du
-marché du travail, de l'assurance-chômage et des conditions de travail, [Teneur du 27. 10. 2004]
-
+c*
 d
 
-de l'environnement, notamment l'air, le rayonnement non ionisant, le sol, la nature, la pêche, la
-chasse et la régénération des eaux, ainsi que de la protection contre le bruit et de la prévention
-des accidents majeurs dans les entreprises industrielles et artisanales. [Teneur du 20. 9. 2000]
-
-2 La Direction de l'économie publique [Teneur du 8. 11. 2006]
-
-a
-
-coordonne les activités des Directions dans les domaines de l'économie, de l'agriculture, de la
-nature [Teneur du 18. 9. 2013] et de la forêt [Teneur du 8. 11. 2006] ;
-
-b
-
-est chargée d'assurer la coordination intercantonale ainsi que la liaison avec les autorités
-fédérales dans son propre domaine d'activité;
-
-c
-
-... [Abrogée le 22. 12. 1999]
-
-d
-
-statue dans tous les cas relevant de son domaine d'activité qui n'ont pas été délégués
-expressément au Conseil-exécutif, au Grand Conseil ou à une autre autorité.
-
-II. Structure
+2 Structure
 Art. 2
 Secrétariat général et offices
-1 La Direction de l'économie publique comprend le Secrétariat général (SG ECO) et les offices suivants:
+1
+La Direction de l'économie publique comprend le Secrétariat général (SG
+ECO) et les offices suivants: *
+a * Office de l'agriculture et de la nature (OAN),
+b * Office des forêts (OFO),
+c* …
+d * Office de l'économie bernoise (beco),
+e* …
+2
+Le Secrétariat général et les offices se subdivisent, au besoin, en étatsmajors, divisions, sous-divisions et services.
+3
 
-[Alinéa 1 selon teneur du 11. 12. 1996]
-
-a
-
-Office de l'agriculture et de la nature (OAN), [Teneur du 22. 10. 2003]
-
-b
-
-Office des forêts (OFO),
-
+Des bureaux décentralisés sont constitués pour accomplir les tâches relevant
+des domaines suivants:
+a*
+b*
 c
-
-... [Abrogée le 22. 10. 2003]
-
 d
 
-Office de l'économie bernoise (beco), [Teneur du 26. 2. 2003]
-
-e
-
-... [Abrogée le 26. 2. 2003]
-
-2 Le Secrétariat général et les offices se subdivisent, au besoin, en états-majors, divisions, sous-divisions
-
-et services.
-
-3 Des bureaux décentralisés sont constitués pour accomplir les tâches relevant des domaines suivants:
-
-a
-
-la vulgarisation agricole, [Teneur du 8. 11. 2006]
-
-b
-
-les forêts, la chasse, la pêche, la protection de la nature et les affaires vétérinaires, [Teneur du
-18. 9. 2013]
-
-c
-
-le développement économique des régions et la promotion de l'économie et de la technologie et
-
-d
-
+la vulgarisation agricole,
+les forêts, la chasse, la pêche, la protection de la nature et les affaires
+vétérinaires,
+le développement économique des régions et la promotion de l'économie
+et de la technologie et
 le service régional de placement.
 
 Art. 3
 Entreprises et institutions
-1 Les entreprises et institutions de droit public suivantes déploient leur activité dans les domaines relevant
-
-de la Direction de l'économie publique:
+1
+Les entreprises et institutions de droit public suivantes déploient leur activité
+dans les domaines relevant de la Direction de l'économie publique:
 a
-
 la Fondation bernoise de crédit agricole (CAB),
-
 b
-
 l'Assurance immobilière (AIB) et
+c* …
+2
+La Direction de l'économie publique représente le canton envers ces
+entreprises et institutions. Elle veille à informer le Conseil-exécutif en temps
+utile de toutes les questions essentielles et présente les propositions
+nécessaires.
 
-c
+3
 
-... [Abrogée le 8. 11. 2006]
+152.221.111
 
-2 La Direction de l'économie publique représente le canton envers ces entreprises et institutions. Elle
+3
 
-veille à informer le Conseil-exécutif en temps utile de toutes les questions essentielles et présente les
-propositions nécessaires.
-3 La Direction de l'économie publique gère les participations du canton qui lui sont attribuées dans les
-
-entreprises et institutions de droit privé. Le 2e alinéa s'applique par analogie.
+La Direction de l'économie publique gère les participations du canton qui lui
+sont attribuées dans les entreprises et institutions de droit privé. Le 2 e alinéa
+s'applique par analogie.
 Art. 4
 Commissions
-1 Les commissions permanentes suivantes instituées par la législation spéciale sont attribuées à la
-
-Direction de l'économie publique:
+1
+Les commissions permanentes suivantes instituées par la législation spéciale
+sont attribuées à la Direction de l'économie publique:
 a
+b*
+c*
+d*
+e
+f*
+g*
+h
+i
+k*
+l*
+m*
+n*
 
 Commission d'économie générale,
-
-b
-
-... [Abrogée le 18. 9. 2013]
-
-c
-
-Collège de la promotion économique, [Teneur du 20. 9. 2000]
-
-d
-
-Commission cantonale du marché du travail, [Teneur du 22. 10. 2003]
-
-e
-
+…
+Collège de la promotion économique,
+Commission cantonale du marché du travail,
 Chambres de conciliation,
-
-f
-
-Commission de la chasse et de la protection de la faune sauvage, [Teneur du 22. 10. 2003]
-
-g
-
-Commission bernoise pour les examens de chasse, [Teneur du 22. 10. 2003]
-
-h
-
+Commission de la chasse et de la protection de la faune sauvage,
+Commission bernoise pour les examens de chasse,
 Commission de la pêche,
-
-i
-
 Commission pour la protection de la nature,
-
-k
-
-... [Abrogée le 22. 10. 2003]
-
-l
-
-... [Abrogée le 22. 10. 2003]
-
-m ... [Abrogée le 8. 11. 2006]
-n
-
-Conseil d'école pour la formation en agriculture et en économie familiale rurale et la vulgarisation
-agricole, [Teneur du 18. 9. 2013]
-
-o
-
-Commission spécialisée des cultures fruitières, [Teneur du 20. 9. 2000]
-
-p
-
-... [Abrogée le 20. 9. 2000]
-
-q
-
-... [Abrogée le 8. 11. 2006]
-
+…
+…
+…
+Conseil d’école pour la formation en agriculture et en économie familiale
+rurale et la vulgarisation agricole,
+o * Commission spécialisée des cultures fruitières,
+p* …
+q* …
 r
-
 Commission des fermages,
-
-s
-
-... [Abrogée le 20. 9. 2000]
-
-t
-
-... [Abrogée le 20. 9. 2000]
-
+s* …
+t* …
 u
-
 Commission pour la protection des animaux,
-
 v
-
 Commission des expériences sur animaux,
+w* …
+2
+Le Conseil-exécutif et la Direction de l'économie publique peuvent instituer
+d'autres commissions consultatives non permanentes.
 
-w
+4
 
-... [Abrogée le 20. 9. 2000]
+152.221.111
 
-2 Le Conseil-exécutif et la Direction de l'économie publique peuvent instituer d'autres commissions
-
-consultatives non permanentes.
-III. Conduite
+3 Conduite
 Art. 5
 Directeur ou directrice
-1 Le directeur ou la directrice est à la tête de la Direction et prend toutes les décisions du ressort de celle-
+1
+Le directeur ou la directrice est à la tête de la Direction et prend toutes les
+décisions du ressort de celle-ci pour autant que la compétence de décision n'ait
+pas été déléguée au Secrétariat général, à un office ou à une autre unité
+administrative par la législation ou le règlement de la Direction.
+2
 
-ci pour autant que la compétence de décision n'ait pas été déléguée au Secrétariat général, à un office ou
-à une autre unité administrative par la législation ou le règlement de la Direction.
-2 Il ou elle édicte le règlement de la Direction et règle les détails de l'organisation de celle-ci, en particulier
-
+Il ou elle édicte le règlement de la Direction et règle les détails de
+l'organisation de celle-ci, en particulier
 a
+b
+c
+d
+e
 
 la subdivision des offices en états-majors et divisions,
-
-b
-
 l'attribution des tâches aux états-majors et divisions,
-
-c
-
 les pouvoirs de représentation et le droit de signature,
-
-d
-
 les suppléances,
-
-e
-
 la communication d'informations à l'intérieur et à l'extérieur de la Direction.
-
-3 Il ou elle édicte les descriptifs des postes de tous les collaborateurs et collaboratrices qui lui sont
-
-directement subordonnés et approuve les règlements au sens de l'article 6, 2e alinéa.
+3
+Il ou elle édicte les descriptifs des postes de tous les collaborateurs et
+collaboratrices qui lui sont directement subordonnés et approuve les
+règlements au sens de l'article 6, 2e alinéa.
 Art. 6
 Chefs d'office
-1 Le secrétaire général ou la secrétaire générale et les chefs d'office veillent à l'accomplissement des
+1
+Le secrétaire général ou la secrétaire générale et les chefs d'office veillent à
+l'accomplissement des tâches attribuées à leur unité administrative. Ils
+collaborent dans la mesure requise avec les autres unités administratives de la
+Direction et de l'administration ainsi qu'avec les services externes à celle-ci. *
+2
 
-tâches attribuées à leur unité administrative. Ils collaborent dans la mesure requise avec les autres unités
-administratives de la Direction et de l'administration ainsi qu'avec les services externes à celle-ci. [Teneur
-du 18. 9. 2013]
-2 Ils fixent les tâches, les compétences et les responsabilités de leurs collaborateurs et collaboratrices par
+Ils fixent les tâches, les compétences et les responsabilités de leurs
+collaborateurs et collaboratrices par écrit et définissent l'organisation et la
+marche des affaires de leur unité administrative dans un règlement qui
+complète dans la mesure requise celui de la Direction.
+3
 
-écrit et définissent l'organisation et la marche des affaires de leur unité administrative dans un règlement
-qui complète dans la mesure requise celui de la Direction.
-3 Les présentes dispositions s'appliquent par analogie aux chefs des états-majors, divisions et bureaux
+Les présentes dispositions s'appliquent par analogie aux chefs des étatsmajors, divisions et bureaux décentralisés.
 
-décentralisés.
-IV. Tâches des unités administratives
+4 Tâches des unités administratives
 Art. 7
 Secrétariat général (SG ECO)
-1 Le Secrétariat général
-
+1
+Le Secrétariat général
 a
-
-conseille et seconde le directeur ou la directrice dans l'exécution de ses tâches;
-
 b
 
-examine, sauf disposition contraire, les propositions, les affaires et les projets soumis à la
-Direction par les offices;
+conseille et seconde le directeur ou la directrice dans l'exécution de ses
+tâches;
+examine, sauf disposition contraire, les propositions, les affaires et les
+projets soumis à la Direction par les offices;
+
+5
+
+152.221.111
 
 c
+d
+e
 
 coordonne les activités inter-offices au sein de la Direction;
-
-d
-
 s'occupe, sauf disposition contraire, de l'établissement des corapports;
-
-e
-
-s'occupe de l'élaboration des réponses aux interventions parlementaires, veille à leur exécution
-et prépare les affaires parlementaires;
-
+s'occupe de l'élaboration des réponses aux interventions parlementaires,
+veille à leur exécution et prépare les affaires parlementaires;
 f
-
-assure la liaison avec le Conseil-exécutif, la Chancellerie d'Etat, les organes du Grand Conseil,
-les Directions ainsi que les autorités de la Confédération et d'autres cantons dans la mesure où
-cette tâche n'est pas attribuée à un autre service;
-
+assure la liaison avec le Conseil-exécutif, la Chancellerie d'Etat, les
+organes du Grand Conseil, les Directions ainsi que les autorités de la
+Confédération et d'autres cantons dans la mesure où cette tâche n'est pas
+attribuée à un autre service;
 g
-
-gère le Service juridique de la Direction et représente celle-ci, de même que le Conseil-exécutif,
-dans les limites des compétences de la Direction, devant les instances de recours et tribunaux
-cantonaux et fédéraux;
-
+gère le Service juridique de la Direction et représente celle-ci, de même
+que le Conseil-exécutif, dans les limites des compétences de la Direction,
+devant les instances de recours et tribunaux cantonaux et fédéraux;
 h
-
-coordonne les activités ayant trait aux finances, à la comptabilité, au personnel, au bilinguisme, à
-l'informatique, au contrôle de gestion, ainsi que d'autres tâches inter-offices;
-
-i
-
-... [Abrogée le 27. 10. 2004]
-
+coordonne les activités ayant trait aux finances, à la comptabilité, au
+personnel, au bilinguisme, à l'informatique, au contrôle de gestion, ainsi
+que d'autres tâches inter-offices;
+i* …
 k
-
 assure la liaison avec l'Assurance immobilière du canton de Berne.
-
-2 ... [Abrogé le 22. 12. 1999]
-
+2
+…*
 Art. 8
-Office de l'agriculture et de la nature (OAN) [Teneur du 22. 10. 2003]
-1 L'Office de l'agriculture et de la nature [Teneur du 22. 10. 2003] s'occupe notamment
-
+Office de l'agriculture et de la nature (OAN) *
+1
+L'Office de l'agriculture et de la nature s'occupe notamment *
 a
+b*
+c*
+d
+e
+f*
+
+g*
+h*
 
 de l'exécution des mesures de politique agricole,
-
-b
-
-des améliorations structurelles agricoles ainsi que de la promotion de l'innovation et des ventes,
-[Teneur du 18. 9. 2013]
-
-c
-
-du perfectionnement et de la vulgarisation [Teneur du 8. 11. 2006] en matière d'agriculture et
+des améliorations structurelles agricoles ainsi que de la promotion de
+l’innovation et des ventes,
+du perfectionnement et de la vulgarisation en matière d'agriculture et
 d'économie ménagère rurale,
-
-d
-
-de la culture des champs, de l'arboriculture, de la culture maraîchère et de la viticulture ainsi que
-des mesures phytosanitaires agricoles,
-
-e
-
+de la culture des champs, de l'arboriculture, de la culture maraîchère et de
+la viticulture ainsi que des mesures phytosanitaires agricoles,
 du contrôle et de la consultation en matière d'économie laitière,
+de la production animale, de la santé et de la protection des animaux, de
+l’exercice de la profession vétérinaire, des médicaments vétérinaires, des
+affaires canines, de l’hygiène des viandes, de l’assurance et du commerce
+du bétail,
+de la direction spécialisée de la protection du sol et de la mise en œuvre
+de cette dernière dans les domaines de l’agriculture et de l’exploitation
+forestière,
+du droit foncier agricole, du droit en matière de bail à ferme agricole, de
+l’aménagement du territoire et de la construction en zone agricole ainsi
+que de la réparation des dommages causés par les éléments,
 
-f
+6
 
-de la production animale, de la santé et de la protection des animaux, de l'exercice de la
-profession vétérinaire, des médicaments vétérinaires, des affaires canines, de l'hygiène des
-viandes, de l'assurance et du commerce du bétail, [Teneur du 18. 9. 2013]
-
-g
-
-de la direction spécialisée de la protection du sol et de la mise en œuvre de cette dernière dans
-les domaines de l'agriculture et de l'exploitation forestière, [Teneur du 29. 10. 2008]
-
-h
-
-du droit foncier agricole, du droit en matière de bail à ferme agricole, de l'aménagement du
-territoire et de la construction en zone agricole ainsi que de la réparation des dommages causés
-par les éléments, [Teneur du 29. 10. 2008]
+152.221.111
 
 i
 
-de la conservation de la variété des plantes et des animaux sauvages dans leur milieu naturel,
-[Anciennes lettres h à n]
-
+de la conservation de la variété des plantes et des animaux sauvages
+dans leur milieu naturel,1)
 k
-
-de la protection de la nature, notamment de la protection des espèces et des biotopes, des mises
-sous protection et de la compensation écologique, [Anciennes lettres h à n]
-
+de la protection de la nature, notamment de la protection des espèces et
+des biotopes, des mises sous protection et de la compensation
+écologique,2)
 l
-
-de la pêche et de la chasse, notamment de la protection et de l'exploitation des effectifs des
-poissons et du gibier ainsi que de la gestion des régales, [Anciennes lettres h à n]
-
-m de la régénération des eaux publiques, [Anciennes lettres h à n]
+de la pêche et de la chasse, notamment de la protection et de l'exploitation
+des effectifs des poissons et du gibier ainsi que de la gestion des
+régales,3)
+m de la régénération des eaux publiques,4)
 n
-
-des tâches de police ayant trait à la protection de la nature, à la pêche et à la chasse, [Anciennes
-lettres h à n]
-
+des tâches de police ayant trait à la protection de la nature, à la pêche et à
+la chasse,5)
 o
+des activités ayant trait aux finances, à la comptabilité, au personnel, à
+l'informatique, au contrôle de gestion, ainsi que d'autres tâches interoffices
+relevant de sa compétence.6)
+2
+Les centres de formation et de vulgarisation en matière d'agriculture et
+d'économie ménagère rurale sont subordonnés à l'Office de l'agriculture et de la
+nature. *
+3
 
-des activités ayant trait aux finances, à la comptabilité, au personnel, à l'informatique, au contrôle
-de gestion, ainsi que d'autres tâches interoffices relevant de sa compétence. [Anciennes lettres h
-à n]
-
-2 Les centres de formation et de vulgarisation en matière d'agriculture et d'économie ménagère rurale
-
-sont subordonnés à l'Office de l'agriculture et de la nature. [Teneur du 22. 10. 2003]
-3 La Fondation bernoise de crédit agricole est rattachée administrativement à l'Office de l'agriculture et de
-
-la nature. [Teneur du 22. 10. 2003]
+La Fondation bernoise de crédit agricole est rattachée administrativement à
+l'Office de l'agriculture et de la nature. *
 Art. 9
-Office des forêts (OFO) [Teneur du 11. 12. 1996]
-L'Office des forêts s'occupe notamment
-a
-
-de la conservation des forêts et des fonctions de celle-ci, [Teneur du 11. 12. 1996]
-
+Office des forêts (OFO) *
+1
+L'Office des forêts s'occupe notamment *
+a*
 b
+c*
+d*
+e*
+f*
+g*
 
+1)
+2)
+3)
+4)
+5)
+6)
+
+de la conservation des forêts et des fonctions de celle-ci,
 de l'économie forestière et de la gestion des forêts domaniales,
+des améliorations foncières forestières et d'autres améliorations
+forestières de même que de la prévention des dommages causés par les
+éléments,
+…
+…
+de tâches de police ayant trait aux forêts,
+des activités ayant trait aux finances, à la comptabilité, au personnel, à
+l'informatique, au contrôle de gestion, ainsi que d'autres tâches interoffices
+relevant de sa compétence.
 
-c
+Anciennes lettres h à n
+Anciennes lettres h à n
+Anciennes lettres h à n
+Anciennes lettres h à n
+Anciennes lettres h à n
+Anciennes lettres h à n
 
-des améliorations foncières forestières et d'autres améliorations forestières [Teneur du 8. 11.
-2006] de même que de la prévention des dommages causés par les éléments,
+7
+Art. 9a *
 
-d
+152.221.111
+…
 
-... [Abrogée le 11. 12. 1996]
-
-e
-
-... [Abrogée le 11. 12. 1996]
-
-f
-
-de tâches de police ayant trait aux forêts, [Teneur du 11. 12. 1996]
-
-g
-
-des activités ayant trait aux finances, à la comptabilité, au personnel, à l'informatique, au contrôle
-de gestion, ainsi que d'autres tâches interoffices relevant de sa compétence. [Teneur du 26. 2.
-2003]
-
-Art. 9a
-... [Abrogé le 22. 10. 2003]
-Art. 10 [Teneur du 26. 2. 2003]
-Office de l'économie bernoise (beco) [Teneur du 26. 2. 2003]
-1 L'Office de l'économie bernoise s'occupe notamment
-
+Art. 10 *
+Office de l'économie bernoise (beco)
+1
+L'Office de l'économie bernoise s'occupe notamment
 a
 
-du développement économique sous les aspects régional et structurel ainsi que de la promotion
-de l'économie et de la technologie;
-des relations économiques extérieures et de l’application des prescriptions de police économique
-ayant un rapport avec l’étranger; [Teneur du 14. 5. 2008]
-
+du développement économique sous les aspects régional et structurel
+ainsi que de la promotion de l'économie et de la technologie;
+b * des relations économiques extérieures et de l’application des prescriptions
+de police économique ayant un rapport avec l’étranger;
 c
-
-du tourisme, à savoir du développement de l'infrastructure touristique et de la réglementation des
-métiers du tourisme; [Anciennes lettres b à i]
-
+du tourisme, à savoir du développement de l'infrastructure touristique et de
+la réglementation des métiers du tourisme;
 d
-
-de la surveillance du marché dans l'ensemble du droit régissant le commerce et l'industrie,
-notamment l'ouverture des magasins, les crédits à la consommation, les poids et mesures, la
-déclaration des prix et l'hôtellerie et la restauration; [Anciennes lettres b à i]
-
+de la surveillance du marché dans l'ensemble du droit régissant le
+commerce et l'industrie, notamment l'ouverture des magasins, les crédits à
+la consommation, les poids et mesures, la déclaration des prix et
+l'hôtellerie et la restauration;
 e
-
-du logement, à savoir de l'encouragement à la construction et l'accession à la propriété de
-logements ainsi que du maintien des locaux d'habitation; [Anciennes lettres b à i]
-
+du logement, à savoir de l'encouragement à la construction et l'accession
+à la propriété de logements ainsi que du maintien des locaux d'habitation;
 f
-
-du marché du travail, à savoir de l'admission de travailleurs étrangers, de l'exécution des
-mesures d'accompagnement à la libre circulation des personnes, de l'autorisation du placement
-et de la location de services, de la lutte contre le travail au noir, de la surveillance des chambres
-de conciliation ainsi que de l'exécution de l'assurance-chômage fédérale et des mesures
-cantonales complémentaires; [Anciennes lettres b à i]
-
-g
-
-de l'exécution des prescriptions sur la protection de l'air et la protection contre le rayonnement
-non ionisant, ainsi que des domaines de la protection contre le bruit et de la prévention des
-accidents majeurs dans les entreprises industrielles et artisanales; [Anciennes lettres b à i]
-
+du marché du travail, à savoir de l'admission de travailleurs étrangers, de
+l'exécution des mesures d'accompagnement à la libre circulation des
+personnes, de l'autorisation du placement et de la location de services, de
+la lutte contre le travail au noir, de la surveillance des chambres de
+conciliation ainsi que de l'exécution de l'assurance-chômage fédérale et
+des mesures cantonales complémentaires;
+g * de l'exécution des prescriptions sur la protection de l'air et la protection
+contre le rayonnement non ionisant, ainsi que des domaines de la
+protection contre le bruit et de la prévention des accidents majeurs dans
+les entreprises industrielles et artisanales;
 h
-
-de la surveillance du travail, à savoir de l'exécution du droit du travail, de la sécurité et de la
-santé sur le lieu de travail, de la sécurité des installations et appareils techniques ainsi que du
-travail à domicile; [Anciennes lettres b à i]
-
+de la surveillance du travail, à savoir de l'exécution du droit du travail, de
+la sécurité et de la santé sur le lieu de travail, de la sécurité des
+installations et appareils techniques ainsi que du travail à domicile;
 i
-
-de la statistique et de l'observation des développements relevant de sa compétence; [Anciennes
-lettres b à i]
-
+de la statistique et de l'observation des développements relevant de sa
+compétence;
 k
+des activités ayant trait aux finances, à la comptabilité, au personnel, à
+l'informatique, au contrôle de gestion, ainsi que d'autres tâches interoffices
+relevant de sa compétence.
+2
+…*
+3
 
-des activités ayant trait aux finances, à la comptabilité, au personnel, à l'informatique, au contrôle
-de gestion, ainsi que d'autres tâches interoffices relevant de sa compétence. [Anciennes lettres b
-à i]
+L'Office de l'économie bernoise assure la gestion des offices régionaux de
+placement (ORP), du service de logistique des mesures de marché du travail
+(LMMT), de la Caisse cantonale de chômage et du Bureau de contrôle des
+chronomètres. *
 
-2 ... [Abrogé le 14. 5. 2008]
-3 L'Office de l'économie bernoise assure la gestion des offices régionaux de placement (ORP), du service
+8
 
-de logistique des mesures de marché du travail (LMMT), de la Caisse cantonale de chômage et du Bureau
-de contrôle des chronomètres. [Teneur du 22. 10. 2003]
-Art. 11
-... [Abrogé le 26. 2. 2003]
-V. Personnel
+152.221.111
+
+Art. 11 *
+
+…
+
+5 Personnel
 Art. 12
-1 La Direction dispose des postes de cadres suivants:
-
+1
+La Direction dispose des postes de cadres suivants:
 a
+b*
 
 un secrétaire général ou une secrétaire générale,
+deux secrétaires généraux suppléants ou secrétaires
+suppléantes, et
+c * trois chefs d'office.
+d* …
+2
+Le règlement de la Direction énumère les autres postes de cadre.
 
-b
+générales
 
-deux secrétaires généraux suppléants ou secrétaires générales suppléantes, et [Teneur du 29.
-10. 1997]
-
-c
-
-trois chefs d'office. [Teneur du 22. 10. 2003]
-
-d
-
-... [Abrogée le 29. 10. 1997]
-
-2 Le règlement de la Direction énumère les autres postes de cadre.
-
-VI. Dispositions finales
+6 Dispositions finales
 Art. 13
 Modification d'actes législatifs
+1
 Les actes législatifs suivants sont modifiés:
-1. ordonnance du 18 novembre 1992 sur la commission de l'économie générale, [RSB
-152.221.111.1]
+1.
+2.
+3.
 
-2. ordonnance du 24 avril 1985 portant introduction de la législation fédérale sur la protection des
-animaux, [Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB
-916.812]
-
-3. ordonnance du 25 septembre 1985 concernant la Commission des expériences sur animaux.
-[Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812]
+ordonnance du 18 novembre 1992 sur la commission de l'économie
+générale,1)
+ordonnance du 24 avril 1985 portant introduction de la législation fédérale
+sur la protection des animaux,2)
+ordonnance du 25 septembre 1985 concernant la Commission des
+expériences sur animaux.3)
 
 Art. 14
 Entrée en vigueur
+1
 La présente ordonnance entre en vigueur le 1er janvier 1996.
+
+T1 Disposition transitoire de la modification du 21.02.2001 *
+Art. T1-1 *
+1
+Les affaires pour lesquelles des subventions ont été promises avant le 1 er
+janvier 2001 en vertu de la loi fédérale du 20 mars 1970 sur l'amélioration du
+logement dans les régions de montagne 4) restent dans la compétence de
+l'Office du développement économique.
+
+1)
+2)
+3)
+4)
+
+RSB 152.221.111.1
+Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+Abrogée par O cantonale du 21. 1. 2009 sur la protection des animaux (OCPA); RSB 916.812
+RS 844
+
+9
 Berne, 18 octobre 1995
+
+152.221.111
 Au nom du Conseil-exécutif,
 la présidente: Schaer
 le chancelier: Nuspliger
-Annexe I
-(article 2) [Teneur du 8. 11. 2006]
 
-Appendice
-18.10.1995 O
-ROB 95–93; en vigueur dès le 1. 1. 1996
-Modifications
-11.12.1996 O
-ROB 97–11; en vigueur dès le 1. 1. 1998
-29.10.1997 O
+10
 
-ROB 97–104; en vigueur dès le 1. 1. 1998
-22.12.1999 O
-ROB 00–10 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat; en vigueur dès le 1. 3. 2000
-20.9.2000 O
-ROB 00–85; en vigueur dès le 1. 12. 2000
-21.2.2001 O
-ROB 01–25; en vigueur dès le 1. 5. 2001
-II.
-Disposition transitoire
-Les affaires pour lesquelles des subventions ont été promises avant le 1er janvier 2001 en vertu de la loi
-fédérale du 20 mars 1970 sur l'amélioration du logement dans les régions de montagne [RS 844] restent
-dans la compétence de l'Office du développement économique.
-26.2.2003 O
-ROB 03–31; en vigueur dès le 1. 5. 2003
-22.10.2003 O
-ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
-publiques dans les domaines de compétence de la Direction de l'économie publique; en vigueur dès le 1.
-1. 2004
-27.10.2004 O
-ROB 04–91 (art. 60); O sur la protection de la population (OPP); en vigueur dès le 1. 1. 2005
-8.11.2006 O
-ROB 07–8; en vigueur dès le 1. 2. 2007
-14.5.2008 O
-ROB 08–60 (II.); O sur l'organisation et les tâches de la Direction de la police et des affaires militaires (O
-d'organisation POM, OO POM); en vigueur dès le 1. 8. 2008
-29.10.2008 O
-ROB 08–125 (II.); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et
-de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
-21.9.2011 O
-ROB 11–111 (art. 17); O cantonale sur les médicaments vétérinaires (OCMédV); en vigueur dès le 1. 1.
-2012
-18.9.2013 O
-ROB 13–73; en vigueur dès le 1. 1. 2014
+152.221.111
+
+Tableau des modifications par date de décision
+Décision
+18.10.1995
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+29.10.1997
+29.10.1997
+22.12.1999
+22.12.1999
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+21.02.2001
+21.02.2001
+26.02.2003
+26.02.2003
+26.02.2003
+26.02.2003
+26.02.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+
+Entrée en
+vigueur
+01.01.1996
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.03.2000
+01.03.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.05.2001
+01.05.2001
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. 2 al. 1
+Art. 2 al. 1, b
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 1, a
+Art. 9 al. 1, d
+Art. 9 al. 1, e
+Art. 9 al. 1, f
+Art. 12 al. 1, b
+Art. 12 al. 1, d
+Art. 1 al. 2, c
+Art. 7 al. 2
+Art. 1 al. 1
+Art. 1 al. 1, d
+Art. 4 al. 1, c
+Art. 4 al. 1, o
+Art. 4 al. 1, p
+Art. 4 al. 1, s
+Art. 4 al. 1, t
+Art. 4 al. 1, w
+Titre T1
+Art. T1-1
+Art. 2 al. 1, d
+Art. 2 al. 1, e
+Art. 9 al. 1, g
+Art. 10
+Art. 11
+Art. 2 al. 1, a
+Art. 2 al. 1, c
+Art. 4 al. 1, d
+Art. 4 al. 1, f
+Art. 4 al. 1, g
+Art. 4 al. 1, k
+Art. 4 al. 1, l
+Art. 8
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 9a
+Art. 10 al. 3
+Art. 12 al. 1, c
+
+première version
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+modifié
+abrogé
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+
+95-93
+97-11
+97-11
+97-11
+97-11
+97-11
+97-11
+97-11
+97-11
+97-104
+97-104
+00-10
+00-10
+00–85
+00–85
+00–85
+00–85
+00–85
+00–85
+00–85
+00–85
+01-25
+01-25
+03-31
+03-31
+03-31
+03-31
+03-31
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+
+11
+Décision
+27.10.2004
+27.10.2004
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+14.05.2008
+14.05.2008
+29.10.2008
+29.10.2008
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+24.06.2015
+24.06.2015
+
+152.221.111
+Entrée en
+vigueur
+01.01.2005
+01.01.2005
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.08.2008
+01.08.2008
+01.01.2009
+01.01.2009
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2015
+01.07.2015
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 1 al. 1, c
+Art. 7 al. 1, i
+Art. 2 al. 3, a
+Art. 3 al. 1, c
+Art. 4 al. 1, m
+Art. 4 al. 1, q
+Art. 8 al. 1
+Art. 8 al. 1, c
+Art. 9 al. 1, c
+Annexe 1
+Art. 10 al. 1, b
+Art. 10 al. 2
+Art. 8 al. 1, g
+Art. 8 al. 1, h
+Art. 1 al. 1, c
+Art. 1 al. 2
+Art. 1 al. 2, a
+Art. 2 al. 3, b
+Art. 4 al. 1, b
+Art. 4 al. 1, n
+Art. 6 al. 1
+Art. 8 al. 1, b
+Art. 8 al. 1, f
+Art. 1 al. 1, d
+Art. 10 al. 1, g
+
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+modifié
+Contenu modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+
+04-91
+04-91
+07-8
+07-8
+07-8
+07-8
+07-8
+07-8
+07-8
+07-8
+08-60
+08-60
+08-125
+08-125
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+15-50
+15-50
+
+12
+
+152.221.111
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+Art. 1 al. 1
+Art. 1 al. 1, c
+Art. 1 al. 1, c
+Art. 1 al. 1, d
+Art. 1 al. 1, d
+Art. 1 al. 2
+Art. 1 al. 2, a
+Art. 1 al. 2, c
+Art. 2 al. 1
+Art. 2 al. 1, a
+Art. 2 al. 1, b
+Art. 2 al. 1, c
+Art. 2 al. 1, d
+Art. 2 al. 1, e
+Art. 2 al. 3, a
+Art. 2 al. 3, b
+Art. 3 al. 1, c
+Art. 4 al. 1, b
+Art. 4 al. 1, c
+Art. 4 al. 1, d
+Art. 4 al. 1, f
+Art. 4 al. 1, g
+Art. 4 al. 1, k
+Art. 4 al. 1, l
+Art. 4 al. 1, m
+Art. 4 al. 1, n
+Art. 4 al. 1, o
+Art. 4 al. 1, p
+Art. 4 al. 1, q
+Art. 4 al. 1, s
+Art. 4 al. 1, t
+Art. 4 al. 1, w
+Art. 6 al. 1
+Art. 7 al. 1, i
+Art. 7 al. 2
+Art. 8
+Art. 8 al. 1
+Art. 8 al. 1, b
+Art. 8 al. 1, c
+Art. 8 al. 1, f
+
+18.10.1995
+20.09.2000
+27.10.2004
+18.09.2013
+20.09.2000
+24.06.2015
+18.09.2013
+18.09.2013
+22.12.1999
+11.12.1996
+22.10.2003
+11.12.1996
+22.10.2003
+26.02.2003
+26.02.2003
+08.11.2006
+18.09.2013
+08.11.2006
+18.09.2013
+20.09.2000
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+08.11.2006
+18.09.2013
+20.09.2000
+20.09.2000
+08.11.2006
+20.09.2000
+20.09.2000
+20.09.2000
+18.09.2013
+27.10.2004
+22.12.1999
+22.10.2003
+08.11.2006
+18.09.2013
+08.11.2006
+18.09.2013
+
+Entrée en
+vigueur
+01.01.1996
+01.12.2000
+01.01.2005
+01.01.2014
+01.12.2000
+01.07.2015
+01.01.2014
+01.01.2014
+01.03.2000
+01.01.1998
+01.01.2004
+01.01.1998
+01.01.2004
+01.05.2003
+01.05.2003
+01.02.2007
+01.01.2014
+01.02.2007
+01.01.2014
+01.12.2000
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.02.2007
+01.01.2014
+01.12.2000
+01.12.2000
+01.02.2007
+01.12.2000
+01.12.2000
+01.12.2000
+01.01.2014
+01.01.2005
+01.03.2000
+01.01.2004
+01.02.2007
+01.01.2014
+01.02.2007
+01.01.2014
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+abrogé
+abrogé
+titre modifié
+modifié
+modifié
+modifié
+modifié
+
+95-93
+00–85
+04-91
+13-73
+00–85
+15-50
+13-73
+13-73
+00-10
+97-11
+03-97
+97-11
+03-97
+03-31
+03-31
+07-8
+13-73
+07-8
+13-73
+00–85
+03-97
+03-97
+03-97
+03-97
+03-97
+07-8
+13-73
+00–85
+00–85
+07-8
+00–85
+00–85
+00–85
+13-73
+04-91
+00-10
+03-97
+07-8
+13-73
+07-8
+13-73
+
+13
+
+152.221.111
+
+Elément
+
+Décision
+
+Art. 8 al. 1, g
+Art. 8 al. 1, h
+Art. 8 al. 2
+Art. 8 al. 3
+Art. 9
+Art. 9 al. 1
+Art. 9 al. 1, a
+Art. 9 al. 1, c
+Art. 9 al. 1, d
+Art. 9 al. 1, e
+Art. 9 al. 1, f
+Art. 9 al. 1, g
+Art. 9a
+Art. 10
+Art. 10 al. 1, b
+Art. 10 al. 1, g
+Art. 10 al. 2
+Art. 10 al. 3
+Art. 11
+Art. 12 al. 1, b
+Art. 12 al. 1, c
+Art. 12 al. 1, d
+Titre T1
+Art. T1-1
+Annexe 1
+
+29.10.2008
+29.10.2008
+22.10.2003
+22.10.2003
+11.12.1996
+11.12.1996
+11.12.1996
+08.11.2006
+11.12.1996
+11.12.1996
+11.12.1996
+26.02.2003
+22.10.2003
+26.02.2003
+14.05.2008
+24.06.2015
+14.05.2008
+22.10.2003
+26.02.2003
+29.10.1997
+22.10.2003
+29.10.1997
+21.02.2001
+21.02.2001
+08.11.2006
+
+Entrée en
+vigueur
+01.01.2009
+01.01.2009
+01.01.2004
+01.01.2004
+01.01.1998
+01.01.1998
+01.01.1998
+01.02.2007
+01.01.1998
+01.01.1998
+01.01.1998
+01.05.2003
+01.01.2004
+01.05.2003
+01.08.2008
+01.07.2015
+01.08.2008
+01.01.2004
+01.05.2003
+01.01.1998
+01.01.2004
+01.01.1998
+01.05.2001
+01.05.2001
+01.02.2007
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+modifié
+modifié
+abrogé
+introduit
+introduit
+Contenu modifié
+
+08-125
+08-125
+03-97
+03-97
+97-11
+97-11
+97-11
+07-8
+97-11
+97-11
+97-11
+03-31
+03-97
+03-31
+08-60
+15-50
+08-60
+03-97
+03-31
+97-104
+03-97
+97-104
+01-25
+01-25
+07-8
+
+1
+Annexe 1 à l'article 2
+(état au 01.02.2007)
+
+152.221.111-A1

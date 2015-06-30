@@ -3,565 +3,1181 @@ jurisdiction: "BE"
 number: "152.221.111"
 title: "Verordnung über die Organisation und die Aufgaben der Volkswirtschaftsdirektion"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/127867/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/127882/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22801"
 format: "pdf"
 ---
 
-18. Oktober 1995
+1
+
+152.221.111
 
 Verordnung
 über die Organisation und die Aufgaben der Volkswirtschaftsdirektion
 (Organisationsverordnung VOL; OrV VOL)
+vom 18.10.1995 (Stand 01.07.2015)
 
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 21, Artikel 25, Artikel 27 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation de
-Regierungsrates und der Verwaltung [BSG 152.01] (Organisationsgesetz, OrG),
+gestützt auf Artikel 21, Artikel 25, Artikel 27 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der
+Verwaltung1) (Organisationsgesetz, OrG),
 auf Antrag der Volkswirtschaftsdirektion,
 beschliesst:
-I. Aufgaben der Volkswirtschaftsdirektion
+
+1 Aufgaben der Volkswirtschaftsdirektion
 Art. 1
-
-1 Die Volkswirtschaftsdirektion erfüllt unter Vorbehalt der Zuständigkeit anderer Direktionen alle Aufgaben [Fassung vom 20. 9. 20
-
+1
+Die Volkswirtschaftsdirektion erfüllt unter Vorbehalt der Zuständigkeit anderer
+Direktionen alle Aufgaben *
 a
 
-im Bereich der Landwirtschaft, der landwirtschaftlichen Bildung und Beratung, der Strukturverbesserung, des Veterinärwesen
-des Tierschutzes,
-
+im Bereich der Landwirtschaft, der landwirtschaftlichen Bildung und Beratung, der Strukturverbesserung, des Veterinärwesens und des Tierschutzes,
 b
+in den Bereichen allgemeines Forstwesen, Staatswaldbewirtschaftung,
+Naturgefahren sowie Jagd- und Fischereiregalverwaltung,
+c * wirtschaftspolitischer und wirtschaftspolizeilicher Art in den Bereichen
+wirtschaftliche Entwicklung, Tourismus, Wohnungswesen, Regionalpolitik,
+sowie Arbeitsmarkt, Arbeitslosenversicherung und Arbeitsbedingungen,
+d * in den Umweltbereichen Luft, nichtionisierende Strahlung, Boden, Natur,
+Fischerei, Jagd und Renaturierung von Gewässern sowie Lärmschutz bei
+Industrie- und Gewerbebetrieben.
+2
+Die Volkswirtschaftsdirektion *
+a*
+b
+c*
+1)
 
-in den Bereichen allgemeines Forstwesen, Staatswaldbewirtschaftung, Naturgefahren sowie Jagd- und Fischereiregalverwalt
+koordiniert die Tätigkeiten der Direktionen in den Bereichen Wirtschaft,
+Landwirtschaft, Natur und Wald,
+ist verantwortlich für die interkantonale Koordination sowie für den Verkehr
+mit den Bundesbehörden im eigenen Geschäftsbereich,
+…
 
-c
+BSG 152.01
+* Änderungstabellen am Schluss des Erlasses
+95-93
 
-wirtschaftspolitischer und wirtschaftspolizeilicher Art in den Bereichen wirtschaftliche Entwicklung, Tourismus, Wohnungswes
-Regionalpolitik [Fassung vom 18. 9. 2013] , sowie Arbeitsmarkt, Arbeitslosenversicherung und Arbeitsbedingungen, [Fassung v
-10. 2004]
+2
+
+152.221.111
 
 d
 
-in den Umweltbereichen Luft, nichtionisierende Strahlung, Boden, Natur, Fischerei, Jagd und Renaturierung von Gewässern
-Lärm und Störfallvorsorge bei Industrie- und Gewerbebetrieben. [Fassung vom 20. 9. 2000]
+entscheidet in ihrem Geschäftsbereich in allen Fällen, die nicht ausdrücklich dem Grossen Rat, dem Regierungsrat oder einer anderen Behörde
+übertragen sind.
 
-2 Die Volkswirtschaftsdirektion [Fassung vom 18. 9. 2013]
-
-a
-
-koordiniert die Tätigkeiten der Direktionen in den Bereichen Wirtschaft, Landwirtschaft, Natur [Fassung vom 18. 9. 2013]
-
-b
-
-ist verantwortlich für die interkantonale Koordination sowie für den Verkehr mit den Bundesbehörden im eigenen Geschäftsbe
-
-c
-
-... [Aufgehoben am 22. 12. 1999]
-
-d
-
-entscheidet in ihrem Geschäftsbereich in allen Fällen, die nicht ausdrücklich dem Grossen Rat, dem Regierungsrat oder eine
-anderen Behörde übertragen sind.
-
-II. Gliederung
+2 Gliederung
 Art. 2
 Generalsekretariat und Ämter
-1 Die Volkswirtschaftsdirektion gliedert sich in das Generalsekretariat (GS VOL) und folgende Ämter: [Fassung vom 11. 12. 1996]
+1
+Die Volkswirtschaftsdirektion gliedert sich in das Generalsekretariat (GS VOL)
+und folgende Ämter: *
+a * Amt für Landwirtschaft und Natur (LANAT),
+b * Amt für Wald (KAWA),
+c* …
+d * Amt für Berner Wirtschaft (beco).
+e* …
+2
+Das Generalsekretariat und die Ämter gliedern sich je nach Bedarf in Stäbe,
+Abteilungen, Unterabteilungen und Dienststellen.
+3
 
-a
-
-Amt für Landwirtschaft und Natur (LANAT), [Fassung vom 22. 10. 2003]
-
-b
-
-Amt für Wald (KAWA), [Fassung vom 11. 12. 1996]
-
+Für die folgenden Sachgebiete werden dezentralisierte Zweigstellen der
+Zentralverwaltung gebildet:
+a*
+b*
 c
-
-... [Aufgehoben am 22. 10. 2003]
-
 d
 
-Amt für Berner Wirtschaft (beco). [Fassung vom 26. 2. 2003]
-
-e
-
-... [Aufgehoben am 26. 2. 2003]
-
-2 Das Generalsekretariat und die Ämter gliedern sich je nach Bedarf in Stäbe, Abteilungen, Unterabteilungen und Dienststellen.
-3 Für die folgenden Sachgebiete werden dezentralisierte Zweigstellen der Zentralverwaltung gebildet:
-
-a
-
-landwirtschaftliche Beratung, [Fassung vom 8. 11. 2006]
-
-b
-
-Forst-, Jagd-, Fischerei-, Naturschutz- und Veterinärwesen, [Fassung vom 18. 9. 2013]
-
-c
-
-regionale wirtschaftliche Entwicklung sowie Förderung der Wirtschaft und der Technologie sowie
-
-d
-
+landwirtschaftliche Beratung,
+Forst-, Jagd-, Fischerei-, Naturschutz- und Veterinärwesen,
+regionale wirtschaftliche Entwicklung sowie Förderung der Wirtschaft und
+der Technologie sowie
 regionale Arbeitsvermittlung.
 
 Art. 3
 Unternehmen und Institutionen
-1 Im Aufgabengebiet der Volkswirtschaftsdirektion sind folgende öffentlichrechtliche Unternehmen und Institutionen tätig:
-
+1
+Im Aufgabengebiet der Volkswirtschaftsdirektion sind folgende öffentlichrechtliche Unternehmen und Institutionen tätig:
 a
-
 Bernische Stiftung für Agrarkredite (BAK),
-
 b
-
 Gebäudeversicherung (GVB) und
+c* …
+2
+Die Volkswirtschaftsdirektion vertritt den Kanton gegenüber diesen Unternehmen und Institutionen in allen Belangen. Sie sorgt für die rechtzeitige Information des Regierungsrates über wesentliche Fragen und stellt die notwendigen
+Anträge.
+3
 
-c
+Die Volkswirtschaftsdirektion betreut die ihr zugeteilten Beteiligungen des
+Kantons an privatrechtlich organisierten Unternehmen und Institutionen. Absatz
+2 gilt sinngemäss.
 
-... [Aufgehoben am 8. 11. 2006]
+3
 
-2 Die Volkswirtschaftsdirektion vertritt den Kanton gegenüber diesen Unternehmen und Institutionen in allen Belangen. Sie sorgt
+152.221.111
 
-rechtzeitige Information des Regierungsrates über wesentliche Fragen und stellt die notwendigen Anträge.
-
-3 Die Volkswirtschaftsdirektion betreut die ihr zugeteilten Beteiligungen des Kantons an privatrechtlich organisierten Unternehme
-
-Institutionen. Absatz 2 gilt sinngemäss.
 Art. 4
 Kommissionen
-
-1 Der Volkswirtschaftsdirektion sind die folgenden, durch die besondere Gesetzgebung eingesetzten ständigen Kommissionen zu
-
+1
+Der Volkswirtschaftsdirektion sind die folgenden, durch die besondere Gesetzgebung eingesetzten ständigen Kommissionen zugeordnet:
 a
+b*
+c*
+d*
+e
+f*
+g*
+h
+i
+k*
+l*
+m*
+n*
 
 Volkswirtschaftskommission,
-
-b
-
-… [Aufgehoben am 18. 9. 2013]
-
-c
-
-Beirat der Wirtschaftsförderung, [Fassung vom 20. 9. 2000]
-
-d
-
-Kantonale Arbeitsmarktkommission, [Fassung vom 22. 10. 2003]
-
-e
-
+…
+Beirat der Wirtschaftsförderung,
+Kantonale Arbeitsmarktkommission,
 Einigungsämter,
-
-f
-
-Kommission für Jagd und Wildtierschutz, [Fassung vom 22. 10. 2003]
-
-g
-
-Berner Jagdprüfungskommission, [Fassung vom 22. 10. 2003]
-
-h
-
+Kommission für Jagd und Wildtierschutz,
+Berner Jagdprüfungskommission,
 Fischereikommission,
-
-i
-
 Fachkommission Naturschutz,
-
-k
-
-... [Aufgehoben am 22. 10. 2003] ,
-
-l
-
-... [Aufgehoben am 22. 10. 2003] ,
-
-m ... [Aufgehoben am 8. 11. 2006]
-n
-
-Schulrat für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Bildung und Beratung, [Fassung vom 18. 9. 2013]
-
-o
-
-Fachkommission für Obst und Beeren [Fassung vom 20. 9. 2000]
-
-p
-
-... [Aufgehoben am 20. 9. 2000]
-
-q
-
-... [Aufgehoben am 8. 11. 2006]
-
+…
+…
+…
+Schulrat für die landwirtschaftliche und bäuerlich-hauswirtschaftliche Bildung und Beratung,
+o * Fachkommission für Obst und Beeren
+p* …
+q* …
 r
-
 Pachtkommission,
-
-s
-
-... [Aufgehoben am 20. 9. 2000]
-
-t
-
-... [Aufgehoben am 20. 9. 2000]
-
+s* …
+t* …
 u
-
 Kommission für Tierschutz,
-
 v
-
 Kommission für Tierversuche und
+w* …
+2
+Der Regierungsrat und die Volkswirtschaftsdirektion können weitere, nichtständige beratende Kommissionen einsetzen.
 
-w
-
-... [Aufgehoben am 20. 9. 2000]
-
-2 Der Regierungsrat und die Volkswirtschaftsdirektion können weitere, nichtständige beratende Kommissionen einsetzen.
-
-III. Führung
+3 Führung
 Art. 5
 Direktorin oder Direktor
-1 Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die
+1
+Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen
+im Aufgabengebiet der Direktion, soweit die Entscheidungsbefugnis nicht durch
+die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat, einem
+Amt oder einer anderen Organisationseinheit übertragen ist.
 
-Entscheidungsbefugnis nicht durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat, einem Amt oder einer
-Organisationseinheit übertragen ist.
-2 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Direktion im einzelnen, insbesondere
+4
 
+152.221.111
+
+2
+
+Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Direktion im einzelnen, insbesondere
 a
+b
+c
+d
+e
 
 die Gliederung der Ämter in Stäbe und Abteilungen,
-
-b
-
 die Zuweisung der einzelnen Aufgaben an die Stäbe und Abteilungen,
-
-c
-
 die Vertretungsbefugnisse und Unterschriftenberechtigung,
-
-d
-
 die Stellvertretung,
-
-e
-
 die Information nach innen und aussen.
-
-3 Die Direktorin oder der Direktor erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mi
-
-genehmigt die Reglemente gemäss Artikel 6 Absatz 2.
+3
+Die Direktorin oder der Direktor erlässt die Stellenbeschreibungen aller ihr
+oder ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter und genehmigt die
+Reglemente gemäss Artikel 6 Absatz 2.
 Art. 6
 Vorsteherinnen und Vorsteher
+1
+Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und
+Vorsteher der Ämter sorgen für die Erfüllung der Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion und der Verwaltung sowie mit verwaltungsexternen Stellen zusammen. *
+2
 
-1 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und Vorsteher der Ämter sorgen für die Erfüllung der A
+Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen
+und Mitarbeiter schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung
+der Ergänzung bedarf.
+3
 
-Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion und der Verwa
-mit verwaltungsexternen Stellen zusammen. [Fassung vom 18. 9. 2013]
+Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher
+von Stäben, Abteilungen und dezentralisierten Zweigstellen.
 
-2 Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest und umschreiben die
-
-und die Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung der Ergänzung bedarf.
-
-3 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben, Abteilungen und dezentralisierten Z
-
-IV. Aufgaben der Organisationseinheiten
+4 Aufgaben der Organisationseinheiten
 Art. 7
 Generalsekretariat (GS VOL)
-1 Das Generalsekretariat
-
+1
+Das Generalsekretariat
 a
-
-berät und unterstützt die Direktorin oder den Direktor bei der Erfüllung der Aufgaben;
-
 b
-
-prüft Anträge, Geschäfte und Vorlagen, welche die Ämter der Direktion unterbreiten, sofern nichts anderes festgelegt wird;
-
 c
-
-koordiniert die amtsübergreifende Tätigkeit innerhalb der Direktion;
-
 d
-
-betreut das Mitberichtsverfahren, soweit nichts anderes festgelegt wird;
-
 e
 
-sorgt für die Bearbeitung der Antworten auf parlamentarische Vorstösse, überwacht deren Vollzug und betreut die Vorbereitu
-parlamentarischer Geschäfte;
+berät und unterstützt die Direktorin oder den Direktor bei der Erfüllung der
+Aufgaben;
+prüft Anträge, Geschäfte und Vorlagen, welche die Ämter der Direktion unterbreiten, sofern nichts anderes festgelegt wird;
+koordiniert die amtsübergreifende Tätigkeit innerhalb der Direktion;
+betreut das Mitberichtsverfahren, soweit nichts anderes festgelegt wird;
+sorgt für die Bearbeitung der Antworten auf parlamentarische Vorstösse,
+überwacht deren Vollzug und betreut die Vorbereitung parlamentarischer
+Geschäfte;
+
+5
+
+152.221.111
 
 f
 
-vermittelt den Verkehr mit dem Regierungsrat, der Staatskanzlei, den Organen des Grossen Rates, den Direktionen sowie de
-Behörden des Bundes und anderer Kantone, soweit er nicht einer anderen Dienststelle übertragen ist;
-
+vermittelt den Verkehr mit dem Regierungsrat, der Staatskanzlei, den Organen des Grossen Rates, den Direktionen sowie den Behörden des Bundes und anderer Kantone, soweit er nicht einer anderen Dienststelle übertragen ist;
 g
-
-betreut den Rechtsdienst der Direktion und vertritt diese sowie den Regierungsrat im Rahmen der Zuständigkeit der Direktion
-kantonalen und eidgenössischen Gerichten und Rechtsmittelinstanzen;
-
+betreut den Rechtsdienst der Direktion und vertritt diese sowie den Regierungsrat im Rahmen der Zuständigkeit der Direktion vor kantonalen und
+eidgenössischen Gerichten und Rechtsmittelinstanzen;
 h
-
-koordiniert das Finanz-, Rechnungs- und Personalwesen, die Zweisprachigkeit, die Informatik, das Controlling und andere
-Querschnittsaufgaben der Direktion;
-
+koordiniert das Finanz-, Rechnungs- und Personalwesen, die Zweisprachigkeit, die Informatik, das Controlling und andere Querschnittsaufgaben
+der Direktion;
+i* …
+k
+vermittelt den Verkehr mit der Gebäudeversicherung des Kantons Bern.
+2
+…*
+Art. 8
+Amt für Landwirtschaft und Natur (LANAT) *
+1
+Das Amt für Landwirtschaft und Natur befasst sich insbesondere mit Fragen *
+a
+b*
+c*
+d
+e
+f*
+g*
+h*
 i
-
-... [Aufgehoben am 27. 10. 2004]
-
 k
 
-vermittelt den Verkehr mit der Gebäudeversicherung des Kantons Bern.
-
-2 ... [Aufgehoben am 22. 12. 1999]
-
-Art. 8
-Amt für Landwirtschaft und Natur (LANAT) [Fassung vom 22. 10. 2003]
-1 Das Amt für Landwirtschaft und Natur befasst sich insbesondere mit Fragen [Einleitungssatz Fassung vom 8. 11. 2006]
-
-a
+1)
+2)
 
 des Vollzugs der agrarpolitischen Massnahmen,
-
-b
-
-der landwirtschaftlichen Strukturverbesserungen und der Innovations- und Absatzförderung, [Fassung vom 18. 9. 2013]
-
-c
-
-des landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Weiterbildungs- und Beratungswesens, [Fassung vom 8. 11. 2006
-
-d
-
-des Acker-, Obst-, Gemüse- und Rebbaus und des landwirtschaftlichen Pflanzenschutzes,
-
-e
-
+der landwirtschaftlichen Strukturverbesserungen und der Innovations- und
+Absatzförderung,
+des landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Weiterbildungs- und Beratungswesens,
+des Acker-, Obst-, Gemüse- und Rebbaus und des landwirtschaftlichen
+Pflanzenschutzes,
 des milchwirtschaftlichen Kontroll- und Beratungswesens,
+der Tierproduktion, der Tiergesundheit, der tierärztlichen Berufsausübung,
+der Tierarzneimittel, des Tierschutzes, des Hundewesens, der Fleischhygiene, der Tierversicherung und des Viehhandels,
+der fachlichen Leitung des Bodenschutzes und dessen Umsetzung im
+land- und forstwirtschaftlichen Bereich,
+des landwirtschaftlichen Boden- und Pachtrechts, der Raumplanung und
+des Bauens in der Landwirtschaftszone sowie der Entschädigung von Naturschäden,
+der Erhaltung der Vielfalt an wild lebenden Pflanzen und Tieren in ihren ursprünglichen Lebensräumen,1)
+des Naturschutzes wie Artenschutz, Biotopschutz, Unterschutzstellungen
+und ökologischer Ausgleich,2)
 
-f
+Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
+Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
 
-der Tierproduktion, der Tiergesundheit, der tierärztlichen Berufsausübung, der Tierarzneimittel, des Tierschutzes, des
-Hundewesens, der Fleischhygiene, der Tierversicherung und des Viehhandels, [Fassung vom 18. 9. 2013]
+6
 
-g
-
-der fachlichen Leitung des Bodenschutzes und dessen Umsetzung im land- und forstwirtschaftlichen Bereich, [Fassung vom 2
-2008]
-
-h
-
-des landwirtschaftlichen Boden- und Pachtrechts, der Raumplanung und des Bauens in der Landwirtschaftszone sowie der
-Entschädigung von Naturschäden, [Fassung vom 29. 10. 2008]
-
-i
-
-der Erhaltung der Vielfalt an wild lebenden Pflanzen und Tieren in ihren ursprünglichen Lebensräumen, [Die Buchstaben i bis
-entsprechen den bisherigen Buchstaben h bis n]
-
-k
-
-des Naturschutzes wie Artenschutz, Biotopschutz, Unterschutzstellungen und ökologischer Ausgleich, [Die Buchstaben i bis o
-entsprechen den bisherigen Buchstaben h bis n]
+152.221.111
 
 l
 
-der Fischerei und der Jagd, insbesondere des Schutzes, der Hege und der Bewirtschaftung der Fisch- und Wildbestände
-einschliesslich der Verwaltung der Regale, [Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n]
-
-m der Renaturierung von öffentlichen Gewässern, [Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n]
+der Fischerei und der Jagd, insbesondere des Schutzes, der Hege und der
+Bewirtschaftung der Fisch- und Wildbestände einschliesslich der Verwaltung der Regale,3)
+m der Renaturierung von öffentlichen Gewässern,4)
 n
-
-der Naturschutz-, Fischerei- und Jagdpolizei, [Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n]
-
+der Naturschutz-, Fischerei- und Jagdpolizei, 5)
 o
+des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.6)
+2
+Dem Amt für Landwirtschaft und Natur sind die landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Bildungs- und Beratungszentren unterstellt. *
+3
 
-des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in sein
-Zuständigkeitsbereich. [Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n]
-
-2 Dem Amt für Landwirtschaft und Natur sind die landwirtschaftlichen und bäuerlich-hauswirtschaftlichen Bildungs- und Beratung
-
-unterstellt. [Fassung vom 22. 10. 2003]
-
-3 Dem Amt für Landwirtschaft und Natur ist die Bernische Stiftung für Agrarkredite administrativ angegliedert. [Fassung vom 22. 1
-
+Dem Amt für Landwirtschaft und Natur ist die Bernische Stiftung für Agrarkredite administrativ angegliedert. *
 Art. 9
-Amt für Wald (KAWA) [Fassung vom 11. 12. 1996]
-Das Amt für Wald befasst sich insbesondere mit Fragen [Fassung vom 11. 12. 1996]
-a
-
-der Erhaltung des Waldes und seiner Funktionen, [Fassung vom 11. 12. 1996]
-
+Amt für Wald (KAWA) *
+1
+Das Amt für Wald befasst sich insbesondere mit Fragen *
+a*
 b
+c*
+d*
+e*
+f*
+g*
 
+der Erhaltung des Waldes und seiner Funktionen,
 der Waldwirtschaft und der Staatswaldbewirtschaftung,
+der forstlichen Bodenverbesserungen, anderer Waldverbesserungen und
+des Schutzes vor Naturgefahren,
+…
+…
+der Forstpolizei,
+des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.
 
-c
+Art. 9a *
 
-der forstlichen Bodenverbesserungen, anderer Waldverbesserungen [Fassung vom 8. 11. 2006] und des Schutzes vor
-Naturgefahren,
+…
 
-d
-
-... [Aufgehoben am 11. 12. 1996]
-
-e
-
-... [Aufgehoben am 11. 12. 1996]
-
-f
-
-der Forstpolizei, [Fassung vom 11. 12. 1996]
-
-g
-
-des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in sein
-Zuständigkeitsbereich. [Fassung vom 26. 2. 2003]
-
-Art. 9a
-... [Aufgehoben am 22. 10. 2003]
-Art. 10 [Fassung vom 26. 2. 2003]
+Art. 10 *
 Amt für Berner Wirtschaft (beco)
-1 Das Amt für Berner Wirtschaft befasst sich insbesondere mit Fragen
-
+1
+Das Amt für Berner Wirtschaft befasst sich insbesondere mit Fragen
 a
+b*
 
-der regionalen und strukturellen wirtschaftlichen Entwicklung sowie der Förderung der Wirtschaft und der Technologie,
+3)
+4)
+5)
+6)
 
-b
+der regionalen und strukturellen wirtschaftlichen Entwicklung sowie der
+Förderung der Wirtschaft und der Technologie,
+der wirtschaftlichen Aussenbeziehungen und des Vollzugs von wirtschaftspolizeilichen Vorschriften im Zusammenhang mit dem Ausland,
 
-der wirtschaftlichen Aussenbeziehungen und des Vollzugs von wirtschaftspolizeilichen Vorschriften im Zusammenhang mit d
-Ausland, [Fassung vom 14. 5. 2008]
+Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
+Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
+Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
+Die Buchstaben i bis o entsprechen den bisherigen Buchstaben h bis n
+
+7
+
+152.221.111
 
 c
 
-des Tourismus wie der Förderung der touristischen Infrastruktur und Regelung touristischer Berufe, [Die Buchstaben c bis k
-entsprechen den bisherigen Buchstaben b bis i]
-
+des Tourismus wie der Förderung der touristischen Infrastruktur und Regelung touristischer Berufe,1)
 d
-
-der Marktaufsicht im allgemeinen Gewerberecht, namentlich in den Bereichen Ladenöffnung, Konsumkredit, Messwesen,
-Preisbekanntgabe und Gastgewerbe, [Die Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i]
-
+der Marktaufsicht im allgemeinen Gewerberecht, namentlich in den Bereichen Ladenöffnung, Konsumkredit, Messwesen, Preisbekanntgabe und
+Gastgewerbe,2)
 e
-
-der Wohnbau- und Eigentumsförderung, [Die Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i]
-
+der Wohnbau- und Eigentumsförderung,3)
 f
-
-des Arbeitsmarktes wie Zulassung ausländischer Erwerbstätiger, Vollzug der flankierenden Massnahmen zur Personenfreizü
-Bewilligung zur Arbeitsvermittlung und zum Personalverleih, Bekämpfung der Schwarzarbeit, Aufsicht über die Einigungsämt
-sowie Vollzug der eidgenössischen Arbeitslosenversicherung und der ergänzenden kantonalen Massnahmen, [Die Buchstabe
-k entsprechen den bisherigen Buchstaben b bis i]
-
-g
-
-des Vollzugs der Vorschriften zur Reinhaltung der Luft und des Schutzes vor nichtionisierenden Strahlen sowie der Bereiche
-Lärmschutz und Störfallvorsorge bei Industrie- und Gewerbebetrieben, [Die Buchstaben c bis k entsprechen den bisherigen Buch
-b bis i]
-
+des Arbeitsmarktes wie Zulassung ausländischer Erwerbstätiger, Vollzug
+der flankierenden Massnahmen zur Personenfreizügigkeit, Bewilligung zur
+Arbeitsvermittlung und zum Personalverleih, Bekämpfung der Schwarzarbeit, Aufsicht über die Einigungsämter sowie Vollzug der eidgenössischen
+Arbeitslosenversicherung und der ergänzenden kantonalen Massnahmen,4)
+g * des Vollzugs der Vorschriften zur Reinhaltung der Luft und des Schutzes
+vor nichtionisierenden Strahlen sowie des Bereichs Lärmschutz bei Industrie- und Gewerbebetrieben,5)
 h
-
-der Arbeitsaufsicht wie Vollzug des Arbeitsrechts, Sicherheit und Gesundheit am Arbeitsplatz, Sicherheit von technischen
-Einrichtungen und Geräten sowie Heimarbeit, [Die Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i]
-
+der Arbeitsaufsicht wie Vollzug des Arbeitsrechts, Sicherheit und Gesundheit am Arbeitsplatz, Sicherheit von technischen Einrichtungen und Geräten sowie Heimarbeit,6)
 i
-
-der Statistik und Beobachtung der Entwicklungen in seinem Zuständigkeitsbereich, [Die Buchstaben c bis k entsprechen den bi
-Buchstaben b bis i]
-
+der Statistik und Beobachtung der Entwicklungen in seinem Zuständigkeitsbereich,7)
 k
+des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in seinem Zuständigkeitsbereich.8)
+2
+…*
+3
 
-des Finanz-, Rechnungs-, Personal- und Informatikwesens, des Controllings sowie mit weiteren Querschnittsaufgaben in sein
-Zuständigkeitsbereich. [Die Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i]
+Das Amt für Berner Wirtschaft führt die Regionalen Arbeitsvermittlungszentren
+(RAV), die Logistikstelle für arbeitsmarktliche Massnahmen (LAM), die kantonale Arbeitslosenkasse und das Uhrenbeobachtungsbüro. *
+Art. 11 *
 
-2 ... [Aufgehoben am 14. 5. 2008]
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
 
-3 Das Amt für Berner Wirtschaft führt die Regionalen Arbeitsvermittlungszentren (RAV), die Logistikstelle für arbeitsmarktliche Ma
+…
 
-(LAM), die kantonale Arbeitslosenkasse und das Uhrenbeobachtungsbüro. [Fassung vom 22. 10. 2003]
-Art. 11
-... [Aufgehoben am 26. 2. 2003]
-V. Personal
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
+ie Buchstaben c bis k entsprechen den bisherigen Buchstaben b bis i
+
+8
+
+152.221.111
+
+5 Personal
 Art. 12
-1 Die Direktion verfügt über folgende Kaderstellen:
-
+1
+Die Direktion verfügt über folgende Kaderstellen:
 a
-
 eine Generalsekretärin oder einen Generalsekretär,
+b * zwei stellvertretende Generalsekretärinnen oder Generalsekretäre und
+c * drei Amtsvorsteherinnen oder Amtsvorsteher.
+d* …
+2
+Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
 
-b
-
-zwei stellvertretende Generalsekretärinnen oder Generalsekretäre und [Fassung vom 29. 10. 1997]
-
-c
-
-drei Amtsvorsteherinnen oder Amtsvorsteher. [Fassung vom 22. 10. 2003]
-
-d
-
-... [Aufgehoben am 29. 10. 1997]
-
-2 Die Geschäftsordnung bezeichnet die übrigen Kaderstellen.
-
-VI. Schlussbestimmungen
+6 Schlussbestimmungen
 Art. 13
 Änderung von Erlassen
+1
 Folgende Erlasse werden geändert:
-1. Die Verordnung vom 18. November 1992 über die Volkswirtschaftskommission
-[BSG 152.221.111.1] :
-2. Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung
-[Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812] :
-3. Verordnung vom 25. September 1985 über die Kommission für Tierversuche
-[Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812] :
+1.
+2.
+3.
+
+Die Verordnung vom 18. November 1992 über die Volkswirtschaftskommission 1):
+Einführungsverordnung vom 24. April 1985 zur eidgenössischen Tierschutzgesetzgebung 2):
+Verordnung vom 25. September 1985 über die Kommission für Tierversuche 3):
 
 Art. 14
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
+
+T1 Übergangsbestimmung der Änderung vom 21.02.2001 *
+Art. T1-1 *
+1
+Geschäfte, für welche vor dem 1. Januar 2001 Beiträge gestützt auf das Bundesgesetz vom 20. März 1970 über die Verbesserung der Wohnverhältnisse in
+Berggebieten4) zugesprochen wurden, bleiben in der Zuständigkeit des Amtes
+für wirtschaftliche Entwicklung.
+
+1)
+2)
+3)
+4)
+
+BSG 152.221.111.1
+Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
+Aufgehoben durch Kantonale Tierschutzverordnung vom 21. 1. 2009; BSG 916.812
+SR 844
+
+9
 Bern, 18. Oktober 1995
+
+152.221.111
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
-Anhang I:
-(Artikel 2) [Fassung vom 8. 11. 2006]
 
-Anhang II
-18.10.1995 V
-BAG 95–93, in Kraft am 1. 1. 1996
-Änderungen
-11.12.1996 V
-BAG 97–11, in Kraft am 1. 1. 1998
-29.10.1997 V
-BAG 97–104, in Kraft am 1. 1. 1998
-22.12.1999 V
-über die Organisation und die Aufgaben der Staatskanzlei, BAG 00–10, in Kraft am 1. 3. 2000
-20.9.2000 V
-BAG 00–85, in Kraft am 1. 12. 2000
-21.2.2001 V
+10
 
-BAG 01–25, in Kraft am 1. 5. 2001
-Übergangsbestimmung
-Geschäfte, für welche vor dem 1. Januar 2001 Beiträge gestützt auf das Bundesgesetz vom 20. März 1970 über die Verbesserun
-Wohnverhältnisse in Berggebieten [SR 844] zugesprochen wurden, bleiben in der Zuständigkeit des Amtes für wirtschaftliche Ent
-26.2.2003 V
-BAG 03–31, in Kraft am 1. 5. 2003
-22.10.2003 V
-BAG 03–97, in Kraft am 1. 1. 2004
-27.10.2004 V
-Kantonale Verordnung über den Bevölkerungsschutz, BAG 04–91 (Art. 60), in Kraft am 1. 1. 2005
+152.221.111
 
-8.11.2006 V
-BAG 07–8, in Kraft am 1. 2. 2007
-14.5.2008 V
-über die Organisation und die Aufgaben der Polizei- und Militärdirektion, BAG 08–60 (II.), in Kraft am 1. 8. 2008
-29.10.2008 V
-über die Organisation und die Aufgaben der Bau-, Verkehrs- und Energiedirektion, BAG 08–125 (II.), in Kraft am 1. 1. 2009
-21.9.2011 V
-Kantonale Verordnung über die Tierarzneimittel, BAG 11–111 (Art. 17), in Kraft am 1. 1. 2012
-18.9.2013 V
-BAG 13–73, in Kraft am 1. 1. 2014
+Änderungstabelle - nach Beschluss
+Beschluss
+18.10.1995
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+11.12.1996
+29.10.1997
+29.10.1997
+22.12.1999
+22.12.1999
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+20.09.2000
+21.02.2001
+21.02.2001
+26.02.2003
+26.02.2003
+26.02.2003
+26.02.2003
+26.02.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+27.10.2004
+
+Inkrafttreten
+01.01.1996
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.01.1998
+01.03.2000
+01.03.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.12.2000
+01.05.2001
+01.05.2001
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.05.2003
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2005
+
+Element
+Erlass
+Art. 2 Abs. 1
+Art. 2 Abs. 1, b
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, d
+Art. 9 Abs. 1, e
+Art. 9 Abs. 1, f
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, d
+Art. 1 Abs. 2, c
+Art. 7 Abs. 2
+Art. 1 Abs. 1
+Art. 1 Abs. 1, d
+Art. 4 Abs. 1, c
+Art. 4 Abs. 1, o
+Art. 4 Abs. 1, p
+Art. 4 Abs. 1, s
+Art. 4 Abs. 1, t
+Art. 4 Abs. 1, w
+Titel T1
+Art. T1-1
+Art. 2 Abs. 1, d
+Art. 2 Abs. 1, e
+Art. 9 Abs. 1, g
+Art. 10
+Art. 11
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, c
+Art. 4 Abs. 1, d
+Art. 4 Abs. 1, f
+Art. 4 Abs. 1, g
+Art. 4 Abs. 1, k
+Art. 4 Abs. 1, l
+Art. 8
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 9a
+Art. 10 Abs. 3
+Art. 12 Abs. 1, c
+Art. 1 Abs. 1, c
+
+Änderung
+Erstfassung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+95-93
+97-11
+97-11
+97-11
+97-11
+97-11
+97-11
+97-11
+97-11
+97-104
+97-104
+00-10
+00-10
+00–85
+00–85
+00–85
+00–85
+00–85
+00–85
+00–85
+00–85
+01-25
+01-25
+03-31
+03-31
+03-31
+03-31
+03-31
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+03-97
+04-91
+
+11
+Beschluss
+27.10.2004
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+08.11.2006
+14.05.2008
+14.05.2008
+29.10.2008
+29.10.2008
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+18.09.2013
+24.06.2015
+24.06.2015
+
+152.221.111
+Inkrafttreten
+01.01.2005
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.02.2007
+01.08.2008
+01.08.2008
+01.01.2009
+01.01.2009
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2015
+01.07.2015
+
+Element
+Art. 7 Abs. 1, i
+Art. 2 Abs. 3, a
+Art. 3 Abs. 1, c
+Art. 4 Abs. 1, m
+Art. 4 Abs. 1, q
+Art. 8 Abs. 1
+Art. 8 Abs. 1, c
+Art. 9 Abs. 1, c
+Anhang 1
+Art. 10 Abs. 1, b
+Art. 10 Abs. 2
+Art. 8 Abs. 1, g
+Art. 8 Abs. 1, h
+Art. 1 Abs. 1, c
+Art. 1 Abs. 2
+Art. 1 Abs. 2, a
+Art. 2 Abs. 3, b
+Art. 4 Abs. 1, b
+Art. 4 Abs. 1, n
+Art. 6 Abs. 1
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, f
+Art. 1 Abs. 1, d
+Art. 10 Abs. 1, g
+
+Änderung
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+Inhalt geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+04-91
+07-8
+07-8
+07-8
+07-8
+07-8
+07-8
+07-8
+07-8
+08-60
+08-60
+08-125
+08-125
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+13-73
+15-50
+15-50
+
+12
+
+152.221.111
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 1 Abs. 1
+Art. 1 Abs. 1, c
+Art. 1 Abs. 1, c
+Art. 1 Abs. 1, d
+Art. 1 Abs. 1, d
+Art. 1 Abs. 2
+Art. 1 Abs. 2, a
+Art. 1 Abs. 2, c
+Art. 2 Abs. 1
+Art. 2 Abs. 1, a
+Art. 2 Abs. 1, b
+Art. 2 Abs. 1, c
+Art. 2 Abs. 1, d
+Art. 2 Abs. 1, e
+Art. 2 Abs. 3, a
+Art. 2 Abs. 3, b
+Art. 3 Abs. 1, c
+Art. 4 Abs. 1, b
+Art. 4 Abs. 1, c
+Art. 4 Abs. 1, d
+Art. 4 Abs. 1, f
+Art. 4 Abs. 1, g
+Art. 4 Abs. 1, k
+Art. 4 Abs. 1, l
+Art. 4 Abs. 1, m
+Art. 4 Abs. 1, n
+Art. 4 Abs. 1, o
+Art. 4 Abs. 1, p
+Art. 4 Abs. 1, q
+Art. 4 Abs. 1, s
+Art. 4 Abs. 1, t
+Art. 4 Abs. 1, w
+Art. 6 Abs. 1
+Art. 7 Abs. 1, i
+Art. 7 Abs. 2
+Art. 8
+Art. 8 Abs. 1
+Art. 8 Abs. 1, b
+Art. 8 Abs. 1, c
+Art. 8 Abs. 1, f
+Art. 8 Abs. 1, g
+
+Beschluss
+18.10.1995
+20.09.2000
+27.10.2004
+18.09.2013
+20.09.2000
+24.06.2015
+18.09.2013
+18.09.2013
+22.12.1999
+11.12.1996
+22.10.2003
+11.12.1996
+22.10.2003
+26.02.2003
+26.02.2003
+08.11.2006
+18.09.2013
+08.11.2006
+18.09.2013
+20.09.2000
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+22.10.2003
+08.11.2006
+18.09.2013
+20.09.2000
+20.09.2000
+08.11.2006
+20.09.2000
+20.09.2000
+20.09.2000
+18.09.2013
+27.10.2004
+22.12.1999
+22.10.2003
+08.11.2006
+18.09.2013
+08.11.2006
+18.09.2013
+29.10.2008
+
+Inkrafttreten
+01.01.1996
+01.12.2000
+01.01.2005
+01.01.2014
+01.12.2000
+01.07.2015
+01.01.2014
+01.01.2014
+01.03.2000
+01.01.1998
+01.01.2004
+01.01.1998
+01.01.2004
+01.05.2003
+01.05.2003
+01.02.2007
+01.01.2014
+01.02.2007
+01.01.2014
+01.12.2000
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.02.2007
+01.01.2014
+01.12.2000
+01.12.2000
+01.02.2007
+01.12.2000
+01.12.2000
+01.12.2000
+01.01.2014
+01.01.2005
+01.03.2000
+01.01.2004
+01.02.2007
+01.01.2014
+01.02.2007
+01.01.2014
+01.01.2009
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+
+BAG-Fundstelle
+95-93
+00–85
+04-91
+13-73
+00–85
+15-50
+13-73
+13-73
+00-10
+97-11
+03-97
+97-11
+03-97
+03-31
+03-31
+07-8
+13-73
+07-8
+13-73
+00–85
+03-97
+03-97
+03-97
+03-97
+03-97
+07-8
+13-73
+00–85
+00–85
+07-8
+00–85
+00–85
+00–85
+13-73
+04-91
+00-10
+03-97
+07-8
+13-73
+07-8
+13-73
+08-125
+
+13
+Element
+Art. 8 Abs. 1, h
+Art. 8 Abs. 2
+Art. 8 Abs. 3
+Art. 9
+Art. 9 Abs. 1
+Art. 9 Abs. 1, a
+Art. 9 Abs. 1, c
+Art. 9 Abs. 1, d
+Art. 9 Abs. 1, e
+Art. 9 Abs. 1, f
+Art. 9 Abs. 1, g
+Art. 9a
+Art. 10
+Art. 10 Abs. 1, b
+Art. 10 Abs. 1, g
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11
+Art. 12 Abs. 1, b
+Art. 12 Abs. 1, c
+Art. 12 Abs. 1, d
+Titel T1
+Art. T1-1
+Anhang 1
+
+152.221.111
+Beschluss
+29.10.2008
+22.10.2003
+22.10.2003
+11.12.1996
+11.12.1996
+11.12.1996
+08.11.2006
+11.12.1996
+11.12.1996
+11.12.1996
+26.02.2003
+22.10.2003
+26.02.2003
+14.05.2008
+24.06.2015
+14.05.2008
+22.10.2003
+26.02.2003
+29.10.1997
+22.10.2003
+29.10.1997
+21.02.2001
+21.02.2001
+08.11.2006
+
+Inkrafttreten
+01.01.2009
+01.01.2004
+01.01.2004
+01.01.1998
+01.01.1998
+01.01.1998
+01.02.2007
+01.01.1998
+01.01.1998
+01.01.1998
+01.05.2003
+01.01.2004
+01.05.2003
+01.08.2008
+01.07.2015
+01.08.2008
+01.01.2004
+01.05.2003
+01.01.1998
+01.01.2004
+01.01.1998
+01.05.2001
+01.05.2001
+01.02.2007
+
+Änderung
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+Inhalt geändert
+
+BAG-Fundstelle
+08-125
+03-97
+03-97
+97-11
+97-11
+97-11
+07-8
+97-11
+97-11
+97-11
+03-31
+03-97
+03-31
+08-60
+15-50
+08-60
+03-97
+03-31
+97-104
+03-97
+97-104
+01-25
+01-25
+07-8
+
+1
+Anhang 1 zu Artikel 2
+(Stand 01.02.2007)
+
+152.221.111-A1
