@@ -4,8 +4,8 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordinanza dell'Assemblea federale del 13 dicembre 2002 concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale amministrativo federale, dei giudici ordinari del Tribunale penale federale e dei giudici ordinari del Tribunale federale dei brevetti (Ordinanza sui giudici)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20140101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ concernente i rapporti di lavoro e la retribuzione dei giudici del
 Tribunale amministrativo federale, dei giudici ordinari del Tribunale
 penale federale e dei giudici ordinari del Tribunale federale dei brevetti
 (Ordinanza sui giudici)1
-del 13 dicembre 2002 (Stato 1° gennaio 2014)
+del 13 dicembre 2002 (Stato 1° luglio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 46 capoverso 3 della legge del 19 marzo 20102 sull’organizzazione
@@ -40,8 +40,8 @@ e dei giudici ordinari del Tribunale federale dei brevetti.
 RU 2003 2159
 1
 Nuovo testo giusta l’art. 2 n. 2 dell’O dell’AF del 13 dic. 2013 sulle diarie e le indennità
-dei giudici non di carriera del Tribunale penale federale, in vigore dal 1° gen. 2014
-(RU 2013 5379; FF 2013 2501 2515).
+dei giudici non di carriera del Tribunale penale federale, in vigore dal 1° gen. 2014 (RU
+2013 5379; FF 2013 2501 2515).
 2
 RS 173.71
 3
@@ -60,8 +60,8 @@ Aggiornato dal n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 
 (RU 2010 1213; FF 2010 1525 1535).
 9
 Nuovo testo giusta l’art. 2 n. 2 dell’O dell’AF del 13 dic. 2013 sulle diarie e le indennità
-dei giudici non di carriera del Tribunale penale federale, in vigore dal 1° gen. 2014
-(RU 2013 5379; FF 2013 2501 2515).
+dei giudici non di carriera del Tribunale penale federale, in vigore dal 1° gen. 2014 (RU
+2013 5379; FF 2013 2501 2515).
 
 1
 
@@ -124,8 +124,8 @@ luglio 2001 sul personale federale.12 13
 Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2009 sui giudici del Tribunale federale dei
 brevetti, in vigore dal 1° mar. 2010 (RU 2010 529; FF 2008 349).
 RS 172.220.111.3
-Nuovo testo del per. giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr.
-2012 (RU 2012 1461; FF 2011 7975 7993).
+Nuovo testo del per. giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal
+1° apr. 2012 (RU 2012 1461; FF 2011 7975 7993).
 Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
 
@@ -247,9 +247,8 @@ Tempo di lavoro
 
 dalle disposizioni concernenti i rapporti di lavoro del personale dell’Amministrazione federale. Le deroghe al versamento di un’indennità in contanti devono essere
 approvate dalla commissione amministrativa o dalla direzione del Tribunale.
-2
+2 Per il computo del tempo di lavoro parziale si parte da una durata settimanale
 
-Per il computo del tempo di lavoro parziale si parte da una durata settimanale
 ordinaria del lavoro di 42 ore.
 
 23
@@ -366,14 +365,37 @@ conoscenza nell’esercizio della loro funzione e che sono per loro natura confi
 superiore competente per sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice
 penale28).29
 
-Sezione 8: Disposizione finale
-Art. 16
-La presente ordinanza dell’Assemblea federale entra in vigore simultaneamente alla
-legge federale del 4 ottobre 2002 sul Tribunale penale federale il 1° agosto 2003.
+Sezione 7a:30 Indennità in caso di risoluzione del rapporto di lavoro
+Art. 15a
+1 In caso di risoluzione del rapporto di lavoro, e se la situazione lo giustifica, la
 
-Disposizione transitoria della modifica del 6 ottobre 200630
-Per i giudici del Tribunale penale federale che sono stati eletti dall’Assemblea federale il 1° ottobre 2003 l’articolo 5 capoverso 3 nel tenore del 6 ottobre 2006 vale
-soltanto a partire dall’inizio del secondo mandato.
+commissione amministrativa o la direzione del Tribunale può versare al giudice
+un’indennità pari al massimo a uno stipendio annuo. Tiene conto in particolare
+dell’età, della situazione personale e professionale, della durata dell’impiego e delle
+circostanze della risoluzione del rapporto di lavoro.
+2 Il versamento dell’indennità necessita dell’approvazione della Delegazione delle
+
+finanze delle Camere federali.
+3 Il versamento di un’indennità è escluso se il giudice:
+
+a.
+
+lascia la funzione poiché raggiunge l’età legale di pensionamento;
+
+b.
+
+è stato destituito o non è stato rieletto per aver violato gravemente i doveri
+d’ufficio; o
+
+c.
+
+di propria iniziativa ha disdetto il rapporto di lavoro o non si candida alla
+rielezione.
+
+4 L’indennità è versata sotto forma di prestazione in capitale.
+5 Il beneficiario deve restituire tutta o parte dell’indennità se:
+
+a.
 
 28
 29
@@ -381,7 +403,42 @@ soltanto a partire dall’inizio del secondo mandato.
 
 6
 
+inizia un nuovo rapporto di lavoro entro un anno dalla risoluzione del rapporto di lavoro; e
+
 RS 311.0
 Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
 (RU 2012 1461; FF 2011 7975 7993).
+Introdotta dal n. I 1 dell’O dell’AF del 19 giu. 2015 concernente l’indennità in caso di
+risoluzione del rapporto di lavoro, in vigore dal 1° lug. 2015 e applicabile per la prima
+volta alle elezioni a partire dal 2015 (RU 2015 2057; FF 2015 1861 1885).
+
+O sui giudici
+
+b.
+
+173.711.2
+
+la commissione amministrativa o la direzione del Tribunale ritiene opportuno chiederne la restituzione tenendo conto dell’ammontare dell’indennità,
+del numero di mesi trascorsi senza rapporto di lavoro e dell’importo del
+nuovo stipendio.
+
+Sezione 8: Disposizione finale
+Art. 16
+La presente ordinanza dell’Assemblea federale entra in vigore simultaneamente alla
+legge federale del 4 ottobre 2002 sul Tribunale penale federale il 1° agosto 2003.
+
+Disposizione transitoria della modifica del 6 ottobre 200631
+Per i giudici del Tribunale penale federale che sono stati eletti dall’Assemblea federale il 1° ottobre 2003 l’articolo 5 capoverso 3 nel tenore del 6 ottobre 2006 vale
+soltanto a partire dall’inizio del secondo mandato.
+
+31
+
 RU 2006 4217; FF 2006 2021
+
+7
+
+173.711.2
+
+8
+
+Autorità giudiziarie federali
