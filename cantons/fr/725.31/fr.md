@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/30141/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/30144/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -586,8 +586,95 @@ million de francs par cas, avec une franchise de 500 francs à la charge de la
 personne lésée.
 2 La prime d’assurance est répartie entre tous les détenteurs et toutes les
 détentrices de chiens soumis à l’impôt cantonal.
+CHAPITRE IIIa
+Sanctions pénales (art. 44ss LDCh)
+Art. 51a Amendes d’ordre (art. 44a LDCh)
+Les infractions aux articles 20 al. 2, 35 al. 2, 36 al. 1 et 38 al. 1 et 2 de la
+loi du 2 novembre 2006 sur la détention des chiens ainsi qu’à l’article 49 al.
 
 12
+
+Détention des chiens – R
+
+725.31
+
+1 du présent règlement sont passibles d’une amende d’ordre au sens de
+l’article 44a LDCh.
+Art. 51b
+
+Montant forfaitaire des amendes d’ordre
+
+Le montant forfaitaire des amendes d’ordre est le suivant :
+Montant
+forfaitaire
+Fr.
+
+No
+
+Infractions
+
+FR 101
+
+Introduction d’une durée supérieure à la
+limite légale, dans le canton, d’un chien
+interdit détenu de manière non conforme
+(sans port de la laisse et/ou ni de la
+muselière)
+(art. 20 al. 2 LDCh)
+
+300.–
+
+FR 102
+
+Introduction jusqu’à la limite légale, dans le
+canton, d’un chien interdit détenu de manière
+non conforme (sans port de la laisse et/ou ni
+de la muselière)
+(art. 20 al. 2 LDCh)
+
+250.–
+
+FR 103
+
+Introduction d’une durée supérieure à la
+limite légale, dans le canton, d’un chien
+interdit détenu de manière conforme (port de
+la laisse et/ou de la muselière)
+(art. 20 al. 2 LDCh)
+
+200.–
+
+FR 104
+
+Animal mal éduqué et hors de contrôle
+(art. 35 al. 2 LDCh)
+
+100.–
+
+FR 105
+
+Exercice de pratiques interdites
+(art. 36 al. 1 LDCh)
+
+250.–
+
+FR 106
+
+Chien portant préjudice aux exploitations
+agricoles, à la nature et aux autres animaux
+(art. 38 al. 1 LDCh)
+
+150.–
+
+FR 107
+
+Infraction aux prescriptions sur les accès
+autorisés sous conditions
+(art. 38 al. 2 LDCh / art. 49 al. 1 RDCh)
+
+150.–
+
+13
 
 Détention des chiens – R
 
@@ -638,7 +725,7 @@ Celle-ci est délivrée par :
 a) le Service pour les chiens d’aide et les chiens de prévention des
 accidents par morsure ;
 
-13
+14
 
 Détention des chiens – R
 
@@ -680,7 +767,7 @@ données enregistrées dans la banque de données ANIS.
 ou proportionnelles inférieures à celles qui sont prévues à l’alinéa 1 du
 présent article.
 
-14
+15
 
 Détention des chiens – R
 
@@ -728,7 +815,7 @@ recours au Tribunal cantonal, section administrative.
 3 Le code de procédure et de juridiction administrative est applicable pour
 le surplus.
 
-15
+16
 
 Détention des chiens – R
 
@@ -778,7 +865,7 @@ Abrogations
 Sont abrogés :
 a) l’arrêté du 21 décembre 1982 relatif à l’impôt sur les chiens (RSF
 635.5.11) ;
-16
+17
 
 Détention des chiens – R
 
@@ -793,4 +880,4 @@ Entrée en vigueur
 Le présent règlement entre en vigueur avec effet rétroactif au 1er janvier
 2008.
 
-17
+18
