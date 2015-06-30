@@ -4,8 +4,8 @@ sr: "915.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/827"
 title: "Ordonnance du 14 novembre 2007 sur la vulgarisation agricole et la vulgarisation en économie familiale rurale (Ordonnance sur la vulgarisation agricole)"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/827/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-827-20080101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/827/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-827-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la vulgarisation en économie familiale rurale
 915.1
 
 (Ordonnance sur la vulgarisation agricole)
-du 14 novembre 2007 (Etat le 1er janvier 2008)
+du 14 novembre 2007 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 136, al. 4 et 5, et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture
@@ -62,6 +62,7 @@ Objectifs de la vulgarisation
 1 La vulgarisation soutient les personnes au sens de l’art. 136, al. 1, LAgr dans leurs
 
 efforts visant à:
+
 RO 2007 6215
 1
 RS 910.1
@@ -70,7 +71,7 @@ RS 910.1
 
 915.1
 
-Agriculture
+Formation professionnelle et recherche agricoles
 
 a.
 
@@ -162,7 +163,7 @@ c.
 
 traitement d’informations et de résultats provenant de la recherche, de la pratique, de l’administration publique, des marchés et des organisations, collecte et diffusion. Elaboration, transmission et distribution de la documentation et de moyens auxiliaires;
 
-Ordonnance sur la vulgarisation agricole
+O sur la vulgarisation agricole
 
 915.1
 
@@ -254,7 +255,7 @@ manière contraignante.
 
 915.1
 
-Agriculture
+Formation professionnelle et recherche agricoles
 
 Art. 7
 
@@ -320,37 +321,42 @@ de décision.
 art. 4 et 5. Elle est versée durant l’année au cours de laquelle les prestations sont
 fournies. Les bénéficiaires présentent à l’OFAG, durant l’année qui suit, un rapport
 sur les prestations fournies.
-Art. 10
+Art. 102
 
-Aides financières pour l’étude préliminaire de projets collectifs
+Aides financières pour l’étude préliminaire des projets collectifs
 
 1 Pour l’encadrement professionnel lors de l’étude préliminaire de projets collectifs,
 
-les prestations demandées et la contribution maximale sont réglées par contrat pour
-chaque demande. L’étude préliminaire achevée, les documents ci-dessous doivent
-notamment être disponibles:
+les prestations demandées et l’aide financière allouée pour fournir les prestations
+sont réglées par contrat.
+2
 
 4
 
-Ordonnance sur la vulgarisation agricole
+Nouvelle teneur selon le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1757).
+
+O sur la vulgarisation agricole
 
 915.1
 
+2 L’étude préliminaire achevée, les documents ci-dessous doivent notamment être
+
+disponibles:
 a.
 
-une analyse du contexte indiquant les besoins et les potentiels de développement de la région ainsi qu’une estimation du potentiel de création de
+une analyse du contexte indiquant les besoins et le potentiel de développement au plan régional ainsi qu’une estimation du potentiel de création de
 valeur ou de l’effet écologique;
 
 b.
 
-un plan d’activités ou un plan de réalisation indiquant les objectifs du projet,
+un plan d’affaires ou un plan de réalisation détaillant les objectifs du projet,
 les mesures prévues, les promoteurs, les modalités de financement ainsi que
 la rentabilité ou l’utilité écologique.
 
-2 L’aide financière allouée sur la base d’un contrat portant sur l’étude préliminaire
+3 L’aide financière allouée pour fournir les prestations réglées par contrat s’élève à
 
-d’un projetcollectif se monte à 50 % du coût imputable, mais au maximum à 20 000
-francs.
+un montant forfaitaire de 20 000 francs.
 
 Section 5
 
@@ -360,14 +366,14 @@ Art. 11
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 26 novembre 2003 sur la vulgarisation agricole2 est abrogée.
+L’ordonnance du 26 novembre 2003 sur la vulgarisation agricole3 est abrogée.
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2008.
 
-2
+3
 
 [RO 2003 4893, 2006 2497]
 
@@ -377,4 +383,4 @@ La présente ordonnance entre en vigueur le 1er janvier 2008.
 
 6
 
-Agriculture
+Formation professionnelle et recherche agricoles
