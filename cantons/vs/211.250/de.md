@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95531/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/95532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -502,6 +502,59 @@ Vorbehalten bleibt das Gesetz über die Information der Öffentlichkeit, den
 Datenschutz und die Archivierung.
 2
 
+Kapitel 5bis:
+Art. 32a
+
+1
+
+Entlöhnung des Beistandes
+
+Entlöhnung und Spesenentschädigung des Beistandes
+
+1
+
+Die Entlöhnung und Spesenentschädigung des privaten oder
+Berufsbeistandes werden ganz oder teilweise vom Vermögen der betroffenen
+Person entnommen, sofern diese nicht bedürftig ist.
+2
+Ist die betroffene Person bedürftig, werden diese Beträge von ihrer
+Wohngemeinde vorgeschossen.
+3
+Die Entlöhnung des Beistandes oder des Vormundes eines Minderjährigen
+und seine Spesenentschädigung werden in der Jugendgesetzgebung geregelt.
+Art. 32b 1 Ermitteln der Bedürftigkeit
+1
+
+Die Bedürftigkeit der betroffenen Person wird sinngemäss zu den
+Bestimmungen über den gerichtlichen Rechtsbeistand ermittelt.
+2
+Ist die betroffene Person Sozialhilfeempfängerin, gilt die Bedürftigkeit als
+erwiesen.
+Art. 32c 1 Rückerstattung an die Gemeinde
+1
+
+Die betroffene Person ist zur Rückerstattung des Vorschusses der
+Wohngemeinde verpflichtet, sobald sie zu neuem Vermögen kommt.
+2
+Die Forderung der Gemeinde verjährt zehn Jahre nach der Erbringung der
+letzten Leistung.
+3
+Die Forderung der Gemeinde wird nicht als Sozialhilfeleistung anerkannt.
+Unter Vorbehalt der Rückerstattung durch die betroffene Person, bleibt sie
+vollständig zu Lasten der Gemeinde.
+4
+Ansonsten gelten sinngemäss die Bestimmungen des Gesetzes über die
+Eingliederung und die Sozialhilfe.
+Art. 32d 1 Entscheid der KESB
+Stellt die KESB die Entlöhnung und Spesenentschädigung des Beistandes ein,
+entweder grundsätzlich durch einen Genehmigungsentscheid betreffend den
+Tätigkeitsbericht und die Konten, bezeichnet sie ebenfalls den Schuldner der
+Entlöhnung (die betroffene Person oder die Gemeinde) und gegebenenfalls
+sogar den Grundsatz der Rückerstattungspflicht an die Wohngemeinde.
+
+211.250
+- 10 -
+
 6. Kapitel:
 
 Verschiedene Bestimmungen, Übergangs- und
@@ -554,15 +607,18 @@ Gründe der Massnahme enthält. Im Notfall wird die durch eine fürsorgerische
 Unterbringung zu platzierende Person ohne besonderes Verfahren in der durch
 eine Weisung der Dienststelle für Sozialwesen bestimmten Einrichtung für die
 in dieser Weisung festgelegte Maximaldauer aufgenommen.
-
-211.250
-- 10 Art. 37
+Art. 37
 Zentrum für Indikation und Weiterbehandlung
 1
-Das ZIW ist das zuständige Organ für den Vollzug der
+Das ZIW ist das zuständige Organ für den
 Unterbringungsentscheide im Sinne des Artikels 36 Absatz 2.
-2
-Es umfasste zwei Zentren, für das Ober- und Unterwallis, bestehend aus
+
+Vollzug
+
+der
+
+211.250
+- 11 Es umfasste zwei Zentren, für das Ober- und Unterwallis, bestehend aus
 Vertretern:
 a) der Dienststelle für Sozialwesen;
 b) der Spezialeinrichtungen;
@@ -583,6 +639,8 @@ Anhand des GTar erlässt der Staatsrat Weisungen über die
 Untersuchungskosten des ZIW und der mit der Beurteilung beauftragten
 Fachorganisation (Abs. 3). Das ZIW wacht über das Inkasso der Kosten durch
 die KESB.
+2
+
 Art. 38
 Aufsicht über Wohn- und Pflegeeinrichtungen
 Die Aufsicht über Wohn- und Pflegeeinrichtungen, in denen urteilsunfähige
@@ -614,15 +672,15 @@ a) die Personen, welche eine Massnahme zur Einschränkung der
 Bewegungsfreiheit anordnen können;
 b) die verschiedenen zur Verfügung stehenden Massnahmen zur
 Einschränkung;
-
-211.250
-- 11 c) die Abstände, nach welchen die angeordnete Massnahme auf ihre
+c) die Abstände, nach welchen die angeordnete Massnahme auf ihre
 Berechtigung hin überprüft werden muss.
 2
 Für die dem Departement für Gesundheitswesen unterstellten
 Krankenanstalten und –institutionen sind subsidiär die Bestimmungen des
 Gesundheitsgesetzes über die Zwangsmassnahmen anwendbar.
-Art. 41
+
+211.250
+- 12 Art. 41
 Begutachtung – Kostenvorschuss
 1
 Die KESB erforscht den Sachverhalt von Amtes wegen und leistet für die
@@ -653,5 +711,20 @@ So beschlossen im Staatsrat zu Sitten, den 22. August 2012.
 Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
 Der Staatskanzler: Philipp Spörri
 Meldung an das Bundesamt für Justiz am 24. August 2012
+Titel und Änderungen
+Verordnung über den Kindes- und
+Erwachsenenschutz
+1
+Änderung vom 27. Mai 2015
 
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+Abl. Nr. 39/2012
+
+Inkrafftreten
+01.01.2013
+
+Abl. Nr. 23/2015
+
+01.07.2015
