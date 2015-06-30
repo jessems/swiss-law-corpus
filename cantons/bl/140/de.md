@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/13037/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/13039/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3204"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz)
-Vom 6. Juni 1983 (Stand 1. Januar 2015)
+Vom 6. Juni 1983 (Stand 1. Juli 2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst: 1)
 
@@ -269,12 +269,13 @@ der Veröffentlichung angesetzt werden.
 
 GS 28.436
 
+6
+
 140
 
-6
-2 Die Landeskanzlei und weitere Stabsstellen des Regierungsrates
+2 Landeskanzlei, der Rechtsdienst von Regierungsrat und Landrat und
+weitere Stabstellen des Regierungsrates *
 2.1 Die Landeskanzlei
-
 § 26
 Aufgaben
 1
@@ -283,8 +284,14 @@ des Landrates, die für ihre Bereiche die Aufgaben festlegen.
 § 27
 Leitung
 1
-Die Landeskanzlei wird vom Landschreiber geleitet. Sein Stellvertreter ist der
-2. Landschreiber.
+Die Landeskanzlei wird vom Landschreiber bzw. von der Landschreiberin geleitet. Sein Stellvertreter bzw. seine Stellvertreterin ist der 2. Landschreiber
+bzw. die 2. Landschreiberin. *
+2.1 bis Rechtsdienst von Regierungsrat und Landrat *
+§ 27a * Aufgaben
+1
+Der Rechtsdienst von Regierungsrat und Landrat ist die Stabstelle des Regierungsrates und des Landrats in rechtlichen Belangen.
+2
+Regierungsrat und Landrat legen für ihre Bereiche die Aufgaben fest.
 2.2 Weitere Stabsstellen des Regierungsrates
 § 28
 Besondere Stabsstellen
@@ -297,6 +304,14 @@ Besondere Stabsstellen können dauernd oder auf Zeit bestellt werden. Sie inform
 Aussenstehende Berater
 1
 Der Regierungsrat kann Sachkundige beiziehen, die nicht der kantonalen Verwaltung angehören.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
+
+7
+
+140
 
 3 Die Direktionen
 3.1 Grundsätze der Organisation
@@ -311,17 +326,7 @@ Die Aufgaben sind so zu verteilen, dass sowohl die Sachzusammenhänge gewahrt un
 3
 Eine Dienststelle soll nicht als Kontrollinstanz bei Aufgaben, die sie selbst
 ausgeführt hat, eingesetzt werden.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.436
-
-7
-
-140
-
 4
-
 Vorbehalten bleibt die gesetzliche Zuweisung von Verwaltungsaufgaben an
 kantonale Anstalten und Betriebe sowie an öffentlichrechtliche Einrichtungen
 oder Private.
@@ -355,7 +360,16 @@ der zugeordneten Dienststellen Bereiche bestimmen.
 Der Regierungsrat
 a.
 ordnet die Dienststellen zu,
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
+
+140
+
+8
 b.
+
 ordnet bei Direktionen mit Bereichsstruktur die Dienststellen den Bereichen zu.
 3
 Die Direktionsvorsteherin oder der Direktionsvorsteher bezeichnet die Bereichsleiterinnen und die Bereichsleiter aus dem Kreis der Dienststellenleiterinnen und der Dienststellenleiter.
@@ -367,15 +381,6 @@ Jeder Direktionsvorsteher ist für seinen Zuständigkeitsbereich im Rahmen der
 vom Regierungsrat beschlossenen Ziele für die Planung, Durchführung und
 Kontrolle aller Geschäfte sowie für die Koordination mit anderen Direktionen
 und der Landeskanzlei verantwortlich.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.436
-
-140
-
-8
-
 § 34
 Leitung
 1
@@ -405,6 +410,14 @@ Mitberichtsverfahren
 1
 Berührt ein Geschäft den Bereich mehrerer Direktionen, muss die federführende Direktion vor der Beschlussfassung die Stellungnahmen der beteiligten
 Direktionen einholen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
+
+140
+
+9
+
 § 38
 Koordinierende Stellen
 1
@@ -422,13 +435,6 @@ auch aussenstehende Sachverständige berufen werden. *
 
 …
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.436
-
-140
-
-9
 § 40 *
 
 …
@@ -465,6 +471,24 @@ GS 28.436
 
 …
 
+4 bis Beteiligungen *
+§ 47a * Beteiligungen
+1
+Der Regierungsrat legt die Eigentümerziele für folgende Beteiligungen fest:
+a.
+Öffentlich-rechtliche Körperschaften und Anstalten;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 28.436
+
+10
+
+140
+
+b.
+
+privatrechtliche Institutionen, sofern sie vom Kanton kapital- und stimmenmässig beherrscht werden oder für den Kanton von grosser strategischer Bedeutung sind.
+
 5 Schlussbestimmungen
 § 48
 Verordnungskompetenz
@@ -483,98 +507,81 @@ und der Bezirke (Organisationsgesetz) wird wie folgt geändert: ...2)
 Änderung des Bürgerrechtsgesetzes
 1
 Das Gesetz vom 3. Juni 19653) betreffend Erwerb und Verlust des Gemeindeund des Kantonsbürgerrechts (Bürgerrechtsgesetz) wird wie folgt geändert: ... 4)
-1)
-2)
-3)
-4)
-
-GS 21.303
-GS 28.444
-GS 23.174
-GS 28.444
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 28.436
-
-140
-
-10
-
 § 52
 Änderung des Gemeindegesetzes
 1
-Das Gesetz vom 28. Mai 19701) über die Organisation und die Verwaltung der
-Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...2)
+Das Gesetz vom 28. Mai 19705) über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...6)
 § 53
 Änderung des Beamtengesetzes
 1
-Das Gesetz vom 5. Juni 1978 3) über den öffentlichen Dienst (Beamtengesetz)
-wird wie folgt geändert: ...4)
+Das Gesetz vom 5. Juni 1978 7) über den öffentlichen Dienst (Beamtengesetz)
+wird wie folgt geändert: ...8)
 § 54
 Änderung des Ladenschlussgesetzes
 1
-Das Ladenschlussgesetz vom 6. September 1976 5) wird wie folgt geändert: ...6)
-§ 55
-Änderung des Gesundheitsgesetzes
-1
-Das Gesetz vom 10. Dezember 19737) über das Gesundheitswesen wird wie
-folgt geändert: ...8)
-§ 56
-Änderung des Einführungsgesetzes zum ZGB
-1
-Das Gesetz vom 30. Mai 1911 9) betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert: ... 10)
-§ 57
-Änderung des Gerichtsverfassungsgesetzes
-1
-Das Gesetz vom 30. Oktober 1941 11) betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ... 12)
-§ 58
-Änderung des Einführungsgesetzes zum StGB
-1
-Im Gesetz vom 30. Oktober 194113) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird das Wort «Untersuchungsbeamter», durch
-«Statthalter» ersetzt.
-§ 59
-
-Änderung der Strafprozessordnung
-
-1) GS 24.293
+Das Ladenschlussgesetz vom 6. September 1976 9) wird wie folgt geändert: ...10)
+1) GS 21.303
 2) GS 28.444
-3) GS 26.784
-4) GS 28.445
-5) GS 26.235
-6) GS 28.445
-7) GS 25.379
+3) GS 23.174
+4) GS 28.444
+5) GS 24.293
+6) GS 28.444
+7) GS 26.784
 8) GS 28.445
-9) GS 16.104
-10) GS 28.446
-11) GS 18.672
-12) GS 28.447
-13) GS 18.592
+9) GS 26.235
+10) GS 28.445
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.436
 
-11
-
 140
 
-Im Gesetz vom 30. Oktober 1941 1) betreffend die Strafprozessordnung (StPO)
-wird das Wort «Untersuchungsbeamter» durch «Statthalter» ersetzt.
-1
+11
 
+§ 55
+Änderung des Gesundheitsgesetzes
+1
+Das Gesetz vom 10. Dezember 19731) über das Gesundheitswesen wird wie
+folgt geändert: ...2)
+§ 56
+Änderung des Einführungsgesetzes zum ZGB
+1
+Das Gesetz vom 30. Mai 1911 3) betreffend die Einführung des Schweizerischen Zivilgesetzbuches wird wie folgt geändert: ... 4)
+§ 57
+Änderung des Gerichtsverfassungsgesetzes
+1
+Das Gesetz vom 30. Oktober 19415) betreffend die Organisation der richterlichen Behörden (Gerichtsverfassungsgesetz) wird wie folgt geändert: ... 6)
+§ 58
+Änderung des Einführungsgesetzes zum StGB
+1
+Im Gesetz vom 30. Oktober 19417) betreffend die Einführung des Schweizerischen Strafgesetzbuches wird das Wort «Untersuchungsbeamter», durch
+«Statthalter» ersetzt.
+§ 59
+Änderung der Strafprozessordnung
+1
+Im Gesetz vom 30. Oktober 1941 8) betreffend die Strafprozessordnung (StPO)
+wird das Wort «Untersuchungsbeamter» durch «Statthalter» ersetzt.
 § 60
 Aufhebung bisherigen Rechts
 1
-Das Gesetz vom 2. März 1865 2) über die Militärorganisation des Kantons Basel-Landschaft wird aufgehoben.
+Das Gesetz vom 2. März 1865 9) über die Militärorganisation des Kantons Basel-Landschaft wird aufgehoben.
 § 61
 Inkrafttreten
 1
-Der Regierungsrat beschliesst das Inkrafttreten3) dieses Gesetzes.
+Der Regierungsrat beschliesst das Inkrafttreten10) dieses Gesetzes.
 
-1) GS 18.609
-2) GS 8.585
-3) Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
+1) GS 25.379
+2) GS 28.445
+3) GS 16.104
+4) GS 28.446
+5) GS 18.672
+6) GS 28.447
+7) GS 18.592
+8) GS 18.609
+9) GS 8.585
+10) Vom RR auf den 1. Januar 1984 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -845,6 +852,76 @@ Name und Inhalt geändert
 
 GS 2014.067
 
+10.04.2014
+
+01.07.2015
+
+Titel 2
+
+geändert
+
+GS 2014.099
+
+10.04.2014
+
+01.07.2015
+
+§ 27 Abs. 1
+
+geändert
+
+GS 2014.099
+
+10.04.2014
+
+01.07.2015
+
+Titel 2.1bis
+
+eingefügt
+
+GS 2014.099
+
+10.04.2014
+
+01.07.2015
+
+§ 27a
+
+eingefügt
+
+GS 2014.099
+
+10.04.2014
+
+01.07.2015
+
+Titel 4bis
+
+eingefügt
+
+GS 2014.099
+
+10.04.2014
+
+01.07.2015
+
+§ 47a
+
+eingefügt
+
+GS 2014.099
+
+10.04.2014
+
+01.07.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2014.099
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 28.436
@@ -903,6 +980,46 @@ wg. GS 37.1165
 eingefügt
 
 GS 32.75
+
+Titel 2
+
+10.04.2014
+
+01.07.2015
+
+geändert
+
+GS 2014.099
+
+§ 27 Abs. 1
+
+10.04.2014
+
+01.07.2015
+
+geändert
+
+GS 2014.099
+
+Titel 2.1bis
+
+10.04.2014
+
+01.07.2015
+
+eingefügt
+
+GS 2014.099
+
+§ 27a
+
+10.04.2014
+
+01.07.2015
+
+eingefügt
+
+GS 2014.099
 
 § 31
 
@@ -1094,6 +1211,26 @@ aufgehoben
 
 GS 37.1080
 
+Titel 4bis
+
+10.04.2014
+
+01.07.2015
+
+eingefügt
+
+GS 2014.099
+
+§ 47a
+
+10.04.2014
+
+01.07.2015
+
+eingefügt
+
+GS 2014.099
+
 § 49
 
 21.11.1995
@@ -1113,6 +1250,16 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2014.067
+
+Anhang 1
+
+10.04.2014
+
+01.07.2015
+
+Inhalt geändert
+
+GS 2014.099
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1148,6 +1295,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+10.04.2014
+
+2014.099
+
+01.07.2015
+
+LRV 2012/018
 
 13.02.2014
 
