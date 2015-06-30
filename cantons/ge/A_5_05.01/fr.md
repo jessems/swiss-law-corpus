@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2015-02-11"
-source: "https://www.lexfind.ch/tolv/172978/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/172979/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -62,9 +62,15 @@ d'une campagne de votation ou d'élection des listes de données personnelles co
 domicile.(20)
 2 La communication a lieu moyennant un émolument calculé en application de l’article 33, alinéa 1.
 Art. 3C(13) Nombre de signatures pour une initiative populaire ou un référendum
-Le nombre de signatures pour une initiative populaire ou un référendum figure en annexe 5.
+1 Le nombre de signatures pour une initiative populaire ou un référendum figure en annexe 5.
+2 Lorsqu'une demande de référendum portant sur le même objet est déposée par plusieurs comités référendaires, toutes les signatures reconnues valables sont
+additionnées pour déterminer si le nombre de signatures exigées par la constitution de la République et canton de Genève, du 14 octobre 2012, est atteint.(23)
 Art. 3D(20) Mandataire d'un comité d'initiative ou référendaire
-Seul le mandataire désigné conformément à l'article 86, alinéa 1, lettre b, de la loi peut agir au nom du comité d'initiative ou référendaire.
+1 Seul le mandataire désigné conformément à l'article 86, alinéa 1, lettre b, de la loi peut agir au nom du comité d'initiative ou référendaire.
+2 En cas d'aboutissement du référendum déposé par plusieurs comités référendaires en application de l'article 3C, alinéa 2, ceux-ci doivent désigner un
+mandataire commun et en informer le service.(23)
+3 A défaut d'entente, le mandataire reconnu par le service est celui du comité référendaire ayant déposé le plus grand nombre de signatures valables à l'appui de
+la demande de référendum.(23)
 
 Chapitre III(11) Dépôt des prises de position, des listes de candidats et des comptes
 Art. 4 Dispositions générales
@@ -73,18 +79,19 @@ votations et des listes de candidats pour les élections.(9)
 Formules
 
 2 Les partis politiques, autres associations ou groupements peuvent obtenir auprès du service les formules officielles sous forme d'un dossier de dépôt.
-
-(9)
-
 3 Les dépôts des prises de position et des listes de candidats doivent s’effectuer exclusivement sur les formules officielles.
 Mandataires
 
 4 Pour le premier tour d'une élection, les signataires de chaque liste de candidats désignent parmi eux un mandataire ainsi qu'un remplaçant, seuls
 interlocuteurs reconnus par les autorités.(20)
 5 Pour le second tour d'une élection au sens de l'article 100, alinéa 2, de la loi, les mandataires et leur remplaçant sont les suivants :
-a) ceux désignés lors du premier tour lorsque la dénomination de la liste est identique à celle du premier tour;
+a) ceux désignés lors du premier tour; (23)
 b) ceux désignés par l'ensemble des mandataires des listes du premier tour en cas de regroupement de celles-ci. (20)
+6 Le remplaçant du mandataire n'intervient qu'en cas d'indisponibilité du mandataire. (23)
 Art. 4A(11) Dépôt des comptes
+
+(9)
+
 Compétences (art. 29A, al. 1, 3, 5 et 7, de la loi)
 
 1 Les partis politiques, associations ou groupements soumis à l’obligation de déposer leurs comptes conformément à l’article 29A, alinéas 1 et 5, de la loi
@@ -96,7 +103,6 @@ Procédure
 3 A l’issue du contrôle et lorsque ce dernier a un impact financier, la direction en informe, par voie de décision sujette à recours, le parti, l’association ou le
 groupement concerné.
 4 En vue de la mise en œuvre de l’article 47, alinéa 5, de la loi portant règlement du Grand Conseil, du 13 septembre 1985, une copie des décisions relatives aux
-
 partis politiques représentés au Grand Conseil est transmise au secrétariat général du Grand Conseil.
 Consultation (art. 29A, al. 8, de la loi)
 
@@ -123,8 +129,7 @@ e) l’acceptation de cadeaux de valeur ou d’avantages particuliers.
 Attestation d’indépendance
 
 4 L’organe de contrôle atteste par écrit qu’il respecte la condition de l’indépendance.
-Art. 4C(11) Modèle de comptes des partis politiques
-(art. 29A, al. 3, de la loi)
+Art. 4C(11) Modèle de comptes des partis politiques (art. 29A, al. 3, de la loi)
 1 Les partis politiques, groupements et associations au sens de l’article 29A, alinéa 1, de la loi établissent leurs comptes selon les principes et méthodes
 comptables figurant à l’article 662a du code des obligations. Ils tiennent notamment compte des principes suivants :
 a) l’intégralité des comptes annuels;
@@ -137,23 +142,28 @@ f) l’interdiction de compensation entre actifs et passifs ainsi qu’entre cha
 3 Les documents remis par les partis politiques, groupements et associations au service comprennent au minimum :
 a) un bilan;
 b) un compte de fonctionnement;
-c) une liste exhaustive des donateurs;
-d) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a;
-e) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4B, alinéa 4;
-f) l’attestation de conformité, établie par l’organe de contrôle.
+c) une liste exhaustive des donateurs.
 4 Le bilan comprend au minimum les rubriques figurant dans l’annexe 1. Le compte de fonctionnement comprend au minimum les rubriques figurant dans
 l’annexe 2. Les frais politiques comprennent toutes les charges directement imputables à une activité politique.
-Art. 4D(11) Modèle de comptes des groupements et associations
-(art. 29A, al. 7, de la loi)
+5 Lorsque les dépenses annuelles des partis politiques, groupements et associations atteignent le seuil de matérialité prévu à l'article 29A, alinéa 1, de la loi, les
+documents remis par ces derniers comprennent également :
+a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a, du présent
+règlement;
+b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4B, alinéa 4, du présent règlement;
+c) l’attestation de conformité, établie par l’organe de contrôle. (23)
+Art. 4D(11) Modèle de comptes des groupements et associations (art. 29A, al. 7, de la loi)
 1 Les groupements au sens de l’article 29A, alinéa 5, de la loi tiennent une comptabilité de caisse.
 2 Les documents remis par les groupements au service comprennent au minimum :
 a) un compte de fonctionnement;
-b) une liste exhaustive des donateurs;
-c) une confirmation officielle que le réviseur effectuant le contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a;
-d) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4B, alinéa 4;
-e) l’attestation de conformité, établie par l’organe de contrôle.
+b) une liste exhaustive des donateurs.
 3 Le compte de fonctionnement comprend au minimum les rubriques figurant dans l’annexe 3. Les charges de campagne comprennent toutes les charges
 directement imputables à une activité politique.
+4 Lorsque les dépenses totales d'un groupement pour toutes les opérations électorales se tenant à une même date atteignent le seuil de matérialité prévu à
+l'article 29A, alinéa 5, de la loi, les documents remis par ce dernier comprennent également :
+a) une confirmation officielle que l’organe de contrôle est agréé par l’autorité fédérale de surveillance, au sens de l’article 4B, alinéa 1, lettre a, du présent
+règlement;
+b) l’attestation d’indépendance de l’organe de contrôle, au sens de l’article 4B, alinéa 4, du présent règlement;
+c) l’attestation de conformité, établie par l’organe de contrôle. (23)
 
 Chapitre IV Locaux de vote, date des opérations électorales et heures de scrutin
 Art. 5 Locaux de vote
@@ -171,6 +181,7 @@ Art. 7 Scrutin anticipé
 Scrutin normal
 
 3 Le scrutin est ouvert dans tout le canton le dimanche de 10 h à 12 h. (20)
+
 Art. 8(12)
 
 Chapitre IVA(6) Information aux électeurs par les autorités communales
@@ -180,7 +191,6 @@ part.
 2 La notice explicative pour les élections communales comporte une brève description du système électoral.
 Art. 8B(6) Commentaire des autorités
 1 Le commentaire des autorités communales est rédigé par l’exécutif.
-
 2 Il exprime de façon objective le point de vue du Conseil municipal, et indique le résultat du vote en mentionnant, le cas échéant, l’avis d’importantes minorités.
 3 Il peut comporter des graphiques explicatifs et recourir à d’autres modes d’expression pour autant qu’ils n’induisent pas en erreur, restent discrets et ne
 remplacent pas le texte écrit.
@@ -235,13 +245,8 @@ L’article 10A s’applique par analogie à l’affichage lors des élections.
 
 Chapitre VI Organisation du scrutin
 Section 1(12) Vote au local
-Art. 11 Présidence des locaux de vote
-Indemnités
-
-1 Les présidents et vice-présidents reçoivent une indemnité de 100 F au minimum, versée par la commune. (12)
-Limite d’âge
-
-2 La limite d’âge est fixée à 70 ans.
+Art. 11(23) Indemnité pour la présidence des locaux de vote
+Les présidents et vice-présidents reçoivent une indemnité de 100 F au minimum, versée par la commune.
 Art. 12 Jurés électoraux
 Convocation
 
@@ -255,6 +260,7 @@ Dispense sur demande
 
 3 Peuvent être dispensés de la fonction de juré, sur leur demande écrite, les électeurs qui justifient d’un empêchement majeur. Les dispenses sont accordées,
 selon les possibilités, par le président ou par le service.
+
 Exemption d’office
 
 4 Sont exemptés d’office de la fonction de juré les électeurs âgés de plus de 65 ans, les députés aux Chambres fédérales, les membres du Grand Conseil, les
@@ -265,7 +271,6 @@ Art. 13 Délégués désignés par le service(9)
 le vice-président du local de vote.
 2 Dans le cadre du dépouillement des votations ou élections spéciales et sur autorisation de la chancellerie d’Etat (10), des membres du service sont désignés
 pour fonctionner comme délégués auprès des institutions concernées pour procéder et diriger le dépouillement.
-
 Art. 14 Instructions
 Des instructions relatives à l’organisation et au dépouillement du scrutin sont adressées par le service aux responsables des locaux de vote, lors de chaque
 opération électorale.
@@ -312,16 +317,12 @@ Art. 17 Urnes rouges et jaunes
 4 A l’issue du dépouillement, les urnes rouges et jaunes restent dans les locaux de vote.
 
 Chapitre VIII Composition et impression des bulletins
-Art. 18 Bulletins de vote
-Pour les votations fédérales, cantonales et communales, les bulletins doivent mentionner l’objet et la date de l’opération électorale, ainsi que le nom de la
-commune en matière municipale.
-Art. 19 Bulletins électoraux
-1 Les bulletins électoraux mentionnent l'objet et la date de l'opération électorale. Ils portent la dénomination de la liste, le numéro d'ordre et les indications
-relatives aux candidats.(12)
-2 Pour les élections cantonales, les indications relatives aux candidats comprennent notamment le nom, le prénom et la commune de domicile. (8)
-3 Les bulletins électoraux sont imprimés en noir sur papier identique à celui du bulletin officiel. Ils présentent la même composition graphique, la même police et
-taille de caractères, le même format et la même qualité de papier que le bulletin officiel conformément aux instructions concernant l'impression des bulletins
-électoraux éditées par le service à chaque élection.(20)
+Art. 18(23)
+Art. 19(23) Bulletins électoraux
+1 Les bulletins électoraux des partis, associations ou groupements sont imprimés conformément aux directives relatives à l’impression des bulletins électoraux
+éditées par le service à chaque élection et figurant dans le dossier de dépôt des candidatures.
+2 Les bulletins doivent figurer sur un papier identique à celui du bulletin officiel, présenter la même composition graphique que celui-ci, une police et une taille
+de caractères uniformes et un format identique au bulletin officiel.
 
 Chapitre IX Exercice du droit de vote
 Section 1 Carte de vote
@@ -332,19 +333,24 @@ Obligatoire
 2 Nul ne peut exercer son droit de vote s’il n’est pas titulaire de sa carte de vote.
 Duplicata
 
-3 En cas de perte de sa carte de vote, l’électeur peut en obtenir un duplicata auprès du service pendant les heures de bureau et les heures de scrutin.
+3 En cas de perte de sa carte de vote, l’électeur peut en obtenir un duplicata auprès du service pendant les heures de bureau et les heures de scrutin. Le
+duplicata permet à l’électeur de voter par correspondance ou au local de vote. (23)
 
 Section 2 Vote par correspondance
 Art. 21(20) Vote par correspondance
-
-(9)
-
 1 L’électeur peut exercer son vote par correspondance dès réception du matériel électoral. Pour ce faire, il doit signer sa carte de vote et inscrire sa date de
 naissance complète, puis l’expédier au service accompagnée de son ou de ses enveloppes de vote fermées contenant le ou les bulletins.
 Contrôle
 
-2 A la réception du vote par correspondance, le service vérifie la qualité d’électeur, enregistre l’électeur au moyen de sa carte de vote et introduit son ou ses
-enveloppes de vote dans la ou les boîtes grises de son arrondissement. Après chaque introduction, les boîtes grises sont scellées.
+2 A la réception du vote par correspondance, le service vérifie la qualité d’électeur et enregistre l’électeur au moyen de sa carte de vote.
+3 Afin de garantir le secret du vote, les cartes de vote sont dissociées des votes, classées et conservées dans un local spécifique.
+
+(23)
+
+(23)
+
+4 Les votes sont introduits dans la ou les boîtes grises des arrondissements électoraux, qui sont entreposées dans des locaux sécurisés. Ces locaux sont scellés
+après chaque traitement des votes et un registre des scellés utilisés est tenu à jour.(23)
 Art. 22(5) Vote des malades
 Les patients des hôpitaux qui n’ont pas accès à leur matériel électoral expédié à leur domicile peuvent obtenir un duplicata de la carte de vote et un nouveau
 matériel électoral auprès du service, sur demande écrite. Le service fait parvenir le duplicata et le nouveau matériel électoral aux patients, par l’intermédiaire des
@@ -357,7 +363,7 @@ Art. 24 Local de vote
 1 L’électeur se rend au local de vote de l’arrondissement de son domicile politique.
 Isoloirs
 
-2 Des bulletins sont mis, dans les isoloirs, à la disposition des électeurs qui ne les auraient pas préalablement préparés.
+2 Des isoloirs sont à disposition des électeurs. (23)
 Carte de vote
 
 3 L'électeur n'obtient l'accès à l'urne pour y déposer son ou ses enveloppes de vote contenant son ou ses bulletins que contre remise de sa carte de vote dûment
@@ -381,15 +387,16 @@ correspondance ou à l’urne.
 
 Chapitre X Dépouillement
 Section 1 Dispositions générales
-Art. 25(12) Votes anticipés (art. 67 de la loi)
-1 Lors des votations, le dépouillement des votes par correspondance est effectué par le service au moyen de lecteurs optiques dès le dimanche matin à 0 h 01.
+Art. 25(12) Votes anticipés (art. 67 et 68 de la loi)(23)
+1 Le dépouillement des votes par correspondance et des votes électroniques est effectué dès le dimanche matin à 0 h 01. (23)
 2 La commission électorale centrale vérifie le bon fonctionnement des lecteurs optiques en effectuant un dépouillement de contrôle avant le scrutin.
-3 Les membres de la commission électorale centrale et du personnel du service sont tenus de garder le secret sur toutes les opérations de dépouillement jusqu'à
-la fin du scrutin.
-4 Le service doit prendre toutes les mesures utiles pour empêcher l'accès aux données.
-Art. 25A(12) Votes annulés
-1 Si lors de l’ouverture de l’enveloppe, celle-ci contient plus d’un bulletin de vote pour le même sujet, la totalité de l’enveloppe est considérée comme nulle. (5)
-2 Toutes les enveloppes sans bulletin et tous les bulletins non introduits dans l’enveloppe, trouvés dans l’urne rouge et jaune lors du dépouillement, sont
+3 Les membres de la commission électorale centrale et les personnes chargées du dépouillement sont tenus de garder le secret sur toutes les opérations de
+dépouillement jusqu'à la fin du scrutin.(23)
+4 Le service responsable du dépouillement prend toutes les mesures utiles pour empêcher l'accès aux données. (23)
+Art. 25A(23) Bulletins nuls (art. 64, al. 1, lettre h, de la loi)
+Si plusieurs bulletins ont été introduits dans une enveloppe de vote, un seul bulletin est comptabilisé dans les bulletins nuls.
+Art. 25B(23) Destruction du matériel de vote incomplet
+Toutes les enveloppes sans bulletin et tous les bulletins non introduits dans l’enveloppe, trouvés dans l’urne rouge et jaune lors du dépouillement, sont
 immédiatement détruits par la présidence du local de vote.
 Art. 26 Procès-verbal
 1 Un procès-verbal du résultat de l’opération électorale doit être dressé en double exemplaire et signé par le président et le vice-président du local de vote. Un
@@ -411,9 +418,10 @@ b) le total des cartes de vote rentrées;
 c) le total des enveloppes de vote rentrées. (20)
 Art. 26A(12) Divergence sur un candidat
 1 En cas de divergence entre le nom et le prénom d’un candidat à une élection, le nom du candidat est seul pris en considération.
+
 2 Cette règle ne s’applique pas lorsque plusieurs candidats portent le même nom.
 3 Dans les cas d'homonymie, les suffrages peuvent être attribués uniquement s'il n'y a aucune ambiguïté sur la volonté de l'électeur. (20)
-Art. 26B(20) Jurés
+Art. 26B(20) Jurés du dépouillement centralisé(23)
 1 La chancellerie d’Etat désigne les personnes chargées de diriger, de surveiller ou de participer à la préparation des opérations électorales et au dépouillement
 – à l'exception des jurés électoraux qui sont désignés conformément à la procédure prévue par l'article 37 de la loi – selon les catégories suivantes :
 a) les jurés de dépouillement, qui sont chargés principalement du dépouillement des bulletins de vote et exercent leurs droits politiques dans le canton de
@@ -421,7 +429,6 @@ Genève;
 b) les jurés professionnels, dont l'activité liée au dépouillement relève de leur cahier des charges au sein de l’administration cantonale;
 c) les jurés miliciens – qui exercent leurs droits politiques à Genève, dans un autre canton ou à l'étranger –, dont l'activité de préparation et d'aide au
 déroulement du dépouillement (support, organisation, etc.) s'exerce sans contact direct avec les bulletins de vote.
-
 2 Les jurés doivent avoir entre 18 ans et 65 ans révolus. Font exception :
 a) les jurés de dépouillement et miliciens âgés de 65 ans révolus mais dont la présence est indispensable au bon fonctionnement du service (par exemple
 pour les fonctions techniques ou d'encadrement en cas d'absence d'un remplaçant formé);
@@ -476,18 +483,13 @@ b) si les noms ne sont pas tous numérotés, selon l’ordre suivant :
 3° noms inscrits dans les colonnes suivantes, de droite à gauche,
 puis les noms numérotés, dans l’ordre prévu à la lettre a.
 3 L’alinéa 1 s’applique également aux élections majoritaires.
-Art. 28 Répartition
-1 Les bulletins sont répartis de la manière suivante :
-a) les listes de candidats avec dénomination de partis politiques, autres associations ou groupements, chacun pris séparément;
-b) les listes de candidats sans dénomination;
-c) les listes blanches;
-d) les listes nulles.
-Elections au Conseil national
-
-2 Lors des élections au Conseil national, seules sont valables les listes sur lesquelles figure au moins le nom d’un candidat.
+Art. 28(23)
 Art. 29 Divergence sur la dénomination
 1 En cas de divergence entre la dénomination de liste et le numéro d’ordre porté sur le bulletin, la dénomination est seule prise en considération.
-2 Si plusieurs dénominations figurent sur le bulletin, celui-ci est considéré comme sans dénomination. (20)
+2 Pour les élections cantonales et communales, si plusieurs dénominations figurent sur le bulletin, celui-ci est considéré comme sans dénomination.
+
+(23)
+
 Art. 30(20)
 Art. 31 Décompte des bulletins
 Les bulletins doivent être comptés en tenant compte des catégories suivantes :
@@ -501,23 +503,15 @@ Chapitre XI Participation de l’Etat aux frais électoraux
 Art. 32(12) Montants
 1 La participation de l’Etat aux frais électoraux des partis politiques, autres associations ou groupements prenant part à une élection, dont les listes remplissent
 les conditions fixées par la loi, est fixée comme suit :
-a) élections au Conseil des Etats
+a) élection du Grand Conseil
 
 10 000 F
 
-b) élections du Conseil d’Etat et du Grand Conseil
-
-10 000 F
-
-c) élections des magistrats du pouvoir judiciaire
+b) élections des magistrats du pouvoir judiciaire
 
 1 000 F
 
-d) élections des magistrats de la Cour des comptes
-
-1 000 F
-
-e) élections des juges prud’hommes des groupes employeurs et salariés :
+c) élections des juges prud’hommes des groupes employeurs et salariés :
 1° jusqu’à 500 électeurs
 
 150 F
@@ -534,11 +528,11 @@ e) élections des juges prud’hommes des groupes employeurs et salariés :
 
 600 F
 
-f) élections communales de la Ville de Genève
+d) élections des conseillers municipaux de la Ville de Genève
 
-2 000 F(20)
+2 000 F
 
-g) élections communales dans les autres communes :
+e) élections des conseillers municipaux dans les autres communes :
 1° communes jusqu’à 500 électeurs
 
 100 F
@@ -553,7 +547,7 @@ g) élections communales dans les autres communes :
 
 4° communes de plus de 5 000 électeurs
 
-400 F(20)
+400 F(23)
 
 Paiement
 
@@ -652,7 +646,10 @@ Céligny
 
 Plan-les-Ouates
 
-Chêne-Bougeries Pregny-Chambésy
+Chêne-Bougeries
+
+Pregny-Chambésy
+
 Chêne-Bourg
 
 Presinge
@@ -665,7 +662,10 @@ Collex-Bossy
 
 Satigny
 
-Collonge-Bellerive Soral
+Collonge-Bellerive
+
+Soral
+
 Cologny
 
 Thônex
@@ -702,11 +702,10 @@ Nombre d’électeurs Pourcentage
 
 246 778
 
-Nombre de
-signatures
-
 4%
 
+Nombre de
+signatures
 9 871
 
 2. Initiative populaire législative cantonale
@@ -717,11 +716,10 @@ Nombre d’électeurs Pourcentage
 
 246 778
 
-Nombre de
-signatures
-
 3%
 
+Nombre de
+signatures
 7 403
 
 3. Référendum cantonal
@@ -731,11 +729,10 @@ Nombre d’électeurs Pourcentage
 
 246 778
 
-Nombre de
-signatures
-
 3%
 
+Nombre de
+signatures
 7 403
 
 4. Initiative populaire communale ou référendum communal
@@ -743,15 +740,13 @@ signatures
 Le nombre des électeurs et électrices au 31 décembre 2014 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un
 référendum communal sont les suivants :
 Communes
+Aire-la-Ville
 
 Nombre d’électeurs
 
 Pourcentage
 
-Nombre de
-signatures
-
-Aire-la-Ville
+Nombre de signatures
 
 802
 
@@ -909,11 +904,11 @@ Dardagny
 
 208
 
-Choulex
-
 Genève
 
-118 802 5%, mais au minimum 3 000 et au maximum 4 000
+118 802
+
+5%, mais au minimum 3 000 et au maximum 4 000
 
 4 000
 
@@ -964,6 +959,8 @@ Laconnex
 20%
 
 97
+
+Choulex
 
 Lancy
 
@@ -1111,8 +1108,8 @@ Veyrier
 
 ANNEXE 6(13)
 Nombre minimal d’emplacements d’affichage par commune (art. 10A)
-
 Le nombre minimal d’emplacements d’affichage par commune est le suivant :
+
 Affichages temporaires en
 grappes
 
@@ -1739,6 +1736,14 @@ a. : 30
 04.02.2015
 
 11.02.2015
+
+23. n. : 3C/2, 3D/2, 3D/3, 4/6, 4C/5, 4D/4, 21/3, 21/4, 25B;
+n.t. : 4/5a, 11, 19, 20/3, 21/2, 24/2, 25 (note), 25/1, 25/3, 25/4, 25A, 26B (note), 29/2, 32/1;
+a. : 4C/3d, 4C/3e, 4C/3f, 4D/2c, 4D/2d, 4D/2e, 18, 28
+
+24.06.2015
+
+01.07.2015
 
 Modifications :
 
