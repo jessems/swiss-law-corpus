@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordonnance du 3 mars 1997 sur la prévoyance professionnelle obligatoire des chômeurs"
 lang: "fr"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20100601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20100601-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ des chômeurs
 
 837.174
 
-du 3 mars 1997 (Etat le 1er juin 2010)
+du 3 mars 1997 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 22a, al. 3, de la loi du 25 juin 1982 sur l’assurance-chômage (LACI) 1,
 vu l’art. 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance
 professionnelle vieillesse, survivants et invalidité (LPP)2,
 arrête:
+
 Art. 1
 
 Personnes assurées
@@ -67,7 +68,8 @@ RS 837.0
 2
 RS 831.40
 3
-Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006 (RO 2006 739).
+Nouvelle teneur selon le ch. I de l’O du 22 fév. 2006, en vigueur depuis le 1er mars 2006
+(RO 2006 739).
 4
 RS 831.20
 
@@ -146,7 +148,7 @@ Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
 
-Prévoyance professionnelle obligatoire des chômeurs
+Prévoyance professionnelle obligatoire des chômeurs. O
 
 837.174
 
@@ -173,12 +175,12 @@ Art. 7
 Cessation de l’affiliation des chômeurs à l’assurance obligatoire
 
 En cas de cessation de l’affiliation à l’assurance obligatoire des chômeurs (art. 2,
-al. 1bis, LPP), le maintien de la prévoyance pour les risques décès et invalidité n’est
-possible que si les assurés:
+al. 1bis, LPP12), le maintien de la prévoyance pour les risques décès et invalidité
+n’est possible que si les assurés:
 a.
 
-ne sont pas soumis à l’assurance obligatoire selon l’art. 2, al. 1 ou 1bis, LPP;
-ou
+ne sont pas soumis à l’assurance obligatoire selon l’art. 2, al. 1 ou 1bis 13,
+LPP; ou
 
 b.
 
@@ -188,25 +190,30 @@ Art. 8
 
 Fixation du taux de cotisation
 
-1 Pour les risques de décès et d’invalidité, le taux de cotisation se monte à 2,5 % du
+1 Pour les risques de décès et d’invalidité, le taux de cotisation se monte à 1,5 % du
 
-salaire journalier coordonné.12
+salaire journalier coordonné.14
 2 L’institution supplétive contrôle régulièrement si le taux de cotisation couvre les
 
 frais et fait rapport à l’organe de compensation de l’assurance-chômage, au moins
 une fois par an. Si le taux de cotisation doit être adapté en raison de l’évolution du
-risque, l’institution supplétive présente à l’organe de compensation de l’assurancechômage une proposition d’adaptation à transmettre au Conseil fédéral.13
+risque, l’institution supplétive présente à l’organe de compensation de l’assurancechômage une proposition d’adaptation à transmettre au Conseil fédéral.15
 
 10
 11
 12
 13
+14
+15
 
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
-Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001 (RO 2002 202).
-Nouvelle teneur selon le ch. I de l'O du 19 mai 2010, en vigueur depuis le 1er juin 2010
-(RO 2010 2177).
+Nouvelle teneur selon le ch. I de l’O du 19 déc. 2001, en vigueur depuis le 1er janv. 2002
+(RO 2002 202).
+Actuellement «art. 2, al. 3, LPP»
+Actuellement «ou 3»
+Nouvelle teneur selon le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1663).
 Nouvelle teneur selon le ch. I de l’O du 15 sept. 1999, en vigueur depuis le 1er janv. 2000
 (RO 1999 2551).
 
@@ -218,7 +225,7 @@ Assurance-chômage
 
 3 La proposition d’adaptation du taux de cotisation doit être transmise à l’organe de
 compensation de l’assurance-chômage au plus tard trois mois avant la date effective
-de l’adaptation.14
+de l’adaptation.16
 4 L’institution supplétive établit une statistique des risques de décès et d’invalidité
 des chômeurs.
 
@@ -242,7 +249,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1997.
 
-14
+16
 
 4
 
