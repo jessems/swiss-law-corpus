@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Verordnung vom 3. März 1997 über die obligatorische berufliche Vorsorge von arbeitslosen Personen"
 lang: "de"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20100601-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,14 @@ von arbeitslosen Personen
 
 837.174
 
-vom 3. März 1997 (Stand am 1. Juni 2010)
+vom 3. März 1997 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 22a Absatz 3 des Arbeitslosenversicherungsgesetzes1 (AVIG)
 und auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19822
 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG),
 verordnet:
+
 Art. 1
 
 Versicherte Personen
@@ -68,7 +69,8 @@ SR 837.0
 2
 SR 831.40
 3
-Fassung gemäss Ziff. I der V vom 22. Febr. 2006 (AS 2006 739).
+Fassung gemäss Ziff. I der V vom 22. Febr. 2006, in Kraft seit 1. März 2006
+(AS 2006 739).
 4
 SR 831.20
 
@@ -147,7 +149,7 @@ Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2551).
 
-Obligatorische berufliche Vorsorge von arbeitslosen Personen
+Obligatorische berufliche Vorsorge von arbeitslosen Personen. V
 
 837.174
 
@@ -176,11 +178,11 @@ Versicherung
 
 Die Weiterführung der Vorsorge für die Risiken Tod und Invalidität für Versicherte,
 die aus der obligatorischen Versicherung der arbeitslosen Personen (Art. 2 Abs. 1bis
-BVG) ausscheiden, ist nur möglich, solange die Versicherten:
+BVG12) ausscheiden, ist nur möglich, solange die Versicherten:
 a.
 
 nicht der obligatorischen Versicherung nach Artikel 2 Absatz 1 oder erneut
-Absatz 1bis BVG unterstehen; oder
+Absatz 1bis 13 BVG unterstehen; oder
 
 b.
 
@@ -190,26 +192,30 @@ Art. 8
 
 Festsetzung des Beitragssatzes
 
-1 Der Beitragssatz für die Risiken Tod und Invalidität beträgt 2,5 Prozent des koor-
+1 Der Beitragssatz für die Risiken Tod und Invalidität beträgt 1,5 Prozent des koor-
 
-dinierten Tageslohnes.12
+dinierten Tageslohnes.14
 2 Die Auffangeinrichtung prüft regelmässig, ob der Beitragssatz kostendeckend ist
 
 und erstattet der Ausgleichsstelle der Arbeitslosenversicherung mindestens einmal
 jährlich Bericht. Ist auf Grund des Risikoverlaufs der Beitragssatz anzupassen, stellt
 die Auffangeinrichtung der Ausgleichsstelle der Arbeitslosenversicherung zuhanden
-des Bundesrates Antrag auf Anpassung.13
-
+des Bundesrates Antrag auf Anpassung.15
 10
 11
 12
 13
+14
+15
 
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2551).
-Fassung gemäss Ziff. I der V vom 19. Dez. 2001 (AS 2002 202).
-Fassung gemäss Ziff. I der V vom 19. Mai 2010, in Kraft seit 1. Juni 2010
-(AS 2010 2177).
+Fassung gemäss Ziff. I der V vom 19. Dez. 2001, in Kraft seit 1. Jan. 2002
+(AS 2002 202).
+Heute: Art. 2 Abs. 3 BVG.
+Heute: erneut Abs. 3.
+Fassung gemäss Ziff. I der V vom 27. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1663).
 Fassung gemäss Ziff. I der V vom 15. September 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 2551).
 
@@ -222,7 +228,7 @@ Arbeitslosenversicherung
 3 Der Antrag auf Änderung des Beitragssatzes ist der Ausgleichsstelle der Arbeits-
 
 losenversicherung spätestens drei Monate vor dem Zeitpunkt einzureichen, auf den
-die Anpassung wirksam werden soll.14
+die Anpassung wirksam werden soll.16
 4 Die Auffangeinrichtung führt eine Statistik über die Risiken Tod und Invalidität
 
 der arbeitslosen Personen.
@@ -249,7 +255,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1997 in Kraft.
 
-14
+16
 
 4
 
