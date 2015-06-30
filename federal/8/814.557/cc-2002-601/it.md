@@ -4,17 +4,17 @@ sr: "814.557"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/601"
 title: "Ordinanza del 3 settembre 2002 sulle scorie radioattive che devono essere consegnate"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20070101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 814.557
 Ordinanza
 sulle scorie radioattive che devono essere consegnate
-del 3 settembre 2002 (Stato 25 luglio 2006)
+del 3 settembre 2002 (Stato 1° luglio 2015)
 
-Il Dipartimento federale dell’interno,
+Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 87 capoverso 4 dell’ordinanza del 22 giugno 19941
 sulla radioprotezione (ORaP),2
 ordina:
@@ -56,6 +56,7 @@ Scorie reattive e tossiche
 accresciuto al momento della raccolta, dell’imballaggio, della spedizione e della
 successiva lavorazione presso l’IPS devono essere prese, d’intesa con l’IPS, misure
 di protezione adeguate prima della loro collocazione nei contenitori.
+
 RU 2002 3898
 1
 RS 814.501
@@ -67,12 +68,12 @@ Nuovo testo giusta n. I dell’O del DFI del 20 giu. 2006, in vigore dal 1° gen
 
 814.557
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-2 Le scorie chimicamente tossiche che non possono essere rese innocue e sono
+2 Le scorie chimicamente tossiche che non possono essere rese innocue e considerate
 
-particolarmente pericolose ai sensi dell’articolo 76 dell’ordinanza del 18 maggio
-20053 sui prodotti chimici, nonché le scorie infettive o putrescibili devono essere
+sostanze o preparati dei gruppi 1 o 2 conformemente all’ordinanza del 5 giugno
+20153 sui prodotti chimici, nonché le scorie infettive o putrescibili devono essere
 trattate nelle aziende, d’intesa con l’IPS, e consegnate separate dagli altri rifiuti.4
 
 Sezione 3: Consegna e dichiarazione
@@ -125,10 +126,10 @@ to in cui sono state prodotte.
 2
 
 RS 813.11
-Nuovo testo giusta n. I dell’O del DFI del 20 giu. 2006, in vigore dal 1° gen. 2007
-(RU 2006 2947).
+Nuovo testo giusta il n. 4 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
+dal 1° lug. 2015 (RU 2015 1903).
 
-Scorie radioattive che devono essere consegnate
+Scorie radioattive che devono essere consegnate. O del DFI
 
 814.557
 
@@ -163,9 +164,9 @@ Nuovo testo giusta n. I dell’O del DFI del 20 giu. 2006, in vigore dal 1° gen
 
 814.557
 
-Protezione dell'equilibrio ecologico
+Protezione dell’equilibrio ecologico
 
-Allegato 1
+Allegato
 (art. 2 cpv. 2)
 
 Tipi e classi di scorie radioattive
@@ -183,11 +184,11 @@ G
 
 Ra-226*
 Am-241
-tutti gli altri emettitori α
+tutti gli altri emettitori 
 H-3
 C-14
-emettitori β/γ (tempo di dimezzamento > 60 giorni,
-ivi comprese le sorgenti β e γ)
+emettitori / (tempo di dimezzamento > 60 giorni,
+ivi comprese le sorgenti  e )
 sorgenti di neutroni
 
 Classe

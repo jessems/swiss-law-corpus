@@ -4,8 +4,8 @@ sr: "814.557"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/601"
 title: "Verordnung vom 3. September 2002 über die ablieferungspflichtigen radioaktiven Abfälle"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20070101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ radioaktiven Abfälle
 
 814.557
 
-vom 3. September 2002 (Stand am 25. Juli 2006)
+vom 3. September 2002 (Stand am 1. Juli 2015)
 
-Das Eidgenössische Departement des Innern,
+Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 87 Absatz 4 der Strahlenschutzverordnung vom 22. Juni 19941
 (StSV),2
 verordnet:
@@ -50,6 +50,14 @@ Trennung und Sammlung
 packungen abzulegen, die zu keinem anderen Zweck verwendet werden.
 3 Die Behandlung und das Verpacken sind mit dem PSI abzusprechen.
 
+Art. 3
+
+Reaktive und toxische Abfälle
+
+1 Für Abfälle, deren chemische Eigenschaften ein erhöhtes Gefahrenpotential bei
+
+Sammlung, Verpackung, Versand und der weiteren Verarbeitung beim PSI darstellen, müssen in Absprache mit dem PSI vor dem Einbringen in die Verpackungen
+geeignete Schutzmassnahmen getroffen werden.
 AS 2002 3898
 1
 SR 814.501
@@ -60,21 +68,14 @@ Fassung gemäss Ziff. I der V des EDI vom 20. Juni 2006, in Kraft seit 1. Jan. 2
 1
 
 814.557
-Art. 3
 
 Schutz des ökologischen Gleichgewichts
 
-Reaktive und toxische Abfälle
-
-1 Für Abfälle, deren chemische Eigenschaften ein erhöhtes Gefahrenpotential bei
-
-Sammlung, Verpackung, Versand und der weiteren Verarbeitung beim PSI darstellen, müssen in Absprache mit dem PSI vor dem Einbringen in die Verpackungen
-geeignete Schutzmassnahmen getroffen werden.
 2 Chemisch toxische Abfälle, die nicht in ungiftige Stoffe umgewandelt werden
 
-können und welche als besonders gefährlich gemäss Artikel 76 der Chemikalienverordnung vom 18. Mai 20053 gelten, sowie infektiöse oder faulende Abfälle sind, in
-Absprache mit dem PSI, in den Betrieben zu behandeln und getrennt von anderen
-Abfällen abzuliefern.4
+können und welche als Stoffe oder Zubereitungen der Gruppen 1 oder 2 gemäss
+Artikel 61 der Chemikalienverordnung vom 5. Juni 20153 gelten, sowie infektiöse
+oder faulende Abfälle sind, in Absprache mit dem PSI, in den Betrieben zu behandeln und getrennt von anderen Abfällen abzuliefern.4
 
 3. Abschnitt: Ablieferung und Deklaration
 Art. 4
@@ -107,19 +108,6 @@ Kennzeichnung
 hen.
 2 Es sind die von BAG und PSI vorgegebenen Kennzeichen zu verwenden.
 
-3
-4
-
-2
-
-SR 813.11
-Fassung gemäss Ziff. I der V des EDI vom 20. Juni 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 2947).
-
-Ablieferungspflichtige radioaktive Abfälle
-
-814.557
-
 4. Abschnitt: Sammelaktion
 Art. 7
 1 Das Bundesamt für Gesundheit (BAG) führt in Absprache mit dem PSI in der
@@ -129,6 +117,20 @@ durch.
 2 In begründeten Fällen können, nach Absprache mit dem BAG und dem PSI, Abfäl-
 
 le auch ausserhalb der Sammelaktion abgeliefert werden.
+
+3
+4
+
+2
+
+SR 813.11
+Fassung gemäss Anhang 6 Ziff. 4 der Chemikalienverordnung vom 5. Juni 2015, in Kraft
+seit 1. Juli 2015 (AS 2015 1903).
+
+Ablieferungspflichtige radioaktive Abfälle. V des EDI
+
+814.557
+
 3 Die radioaktiven Abfälle müssen in der Regel innert drei Jahren nach ihrer Entste-
 
 hung abgeliefert werden.
