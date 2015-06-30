@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2015-06-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150603/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150603-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 3 giugno 2015)
+del 2 ottobre 2000 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -294,10 +294,10 @@ finanziarie e al divieto di fornire armamenti
 
 L’all., e le sue mod,. non sono pubblicate nella RU (RU 2013 255 465 691 819 1217 1365
 2069 2445 2705 3201 3281 4097 5493, 2014 393 631 933 1407 2149 2471 2801 3053
-3265 4417 4687, 2015 373 637 801 983 1013 1143 1367 e 1679). È possibile ordinare il
-contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
-Berna oppure consultarlo al seguente indirizzo In-ternet: www.seco.admin.ch > Temi >
-Politica economica esterna > Sanzioni / Em-barghi.
+3265 4417 4687, 2015 373 637 801 983 1013 1143 1367 1679 e 2225). È possibile
+ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg
+36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
+Temi > Politica economica esterna > Sanzioni / Embarghi.
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban. O
