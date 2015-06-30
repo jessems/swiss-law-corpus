@@ -4,8 +4,8 @@ sr: "915.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/827"
 title: "Verordnung vom 14. November 2007 über die landwirtschaftliche und die bäuerlich-hauswirtschaftliche Beratung (Landwirtschaftsberatungsverordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/827/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-827-20080101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/827/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-827-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ und die bäuerlich-hauswirtschaftliche Beratung
 915.1
 
 (Landwirtschaftsberatungsverordnung)
-vom 14. November 2007 (Stand am 1. Januar 2008)
+vom 14. November 2007 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 136 Absätze 4 und 5 und 177 Absatz 1
@@ -46,16 +46,6 @@ d.
 die Finanzhilfe des Bundes an Interessengruppen oder Organisationen für
 die fachliche Begleitung bei der Vorabklärung ihrer gemeinschaftlichen Projektinitiativen.
 
-AS 2007 6215
-1
-SR 910.1
-
-1
-
-915.1
-
-Landwirtschaft
-
 2. Abschnitt: Ziele und Aufgaben der Beratung
 Art. 2
 
@@ -64,6 +54,17 @@ Ziele der Beratung
 1 Die Beratung unterstützt die Personen nach Artikel 136 Absatz 1 LwG in ihren
 
 Bestrebungen:
+
+AS 2007 6215
+1
+SR 910.1
+
+1
+
+915.1
+
+Landwirtschaftliches Bildungs- und Forschungswesen
+
 a.
 
 gesunde und qualitativ hochwertige Nahrungsmittel zu produzieren;
@@ -122,8 +123,6 @@ Aufgaben der Beratungszentralen
 
 1 Die Beratungszentralen unterstützen:
 
-2
-
 a.
 
 die kantonalen Beratungsdienste;
@@ -137,11 +136,9 @@ c.
 weitere Organisationen, die im Rahmen von Artikel 136 Absatz 1 LwG tätig
 sind.
 
-Landwirtschaftsberatungsverordnung
-
-915.1
-
 2 Sie haben dabei die folgenden Aufgaben:
+
+2
 
 a.
 
@@ -155,8 +152,12 @@ unterstützen sie in ihrer Qualifizierung.
 c.
 
 Sie arbeiten Informationen und Erkenntnisse aus Forschung, Praxis, öffentlicher Verwaltung, Märkten und Organisationen auf, stellen sie zusammen
-und verbreiten sie weiter. Sie entwickeln, vermitteln und vertreiben Dokumentationen und Hilfsmittel.
 
+Landwirtschaftsberatungsverordnung
+
+915.1
+
+und verbreiten sie weiter. Sie entwickeln, vermitteln und vertreiben Dokumentationen und Hilfsmittel.
 d.
 
 Sie unterstützen die Beratungsdienste und weitere Organisationen in deren
@@ -222,12 +223,6 @@ e.
 
 Unterstützung bei der Durchführung von Projekten und Prozessen.
 
-3
-
-915.1
-
-Landwirtschaft
-
 3. Abschnitt: Mindestanforderungen
 Art. 6
 
@@ -246,6 +241,13 @@ Beratungsdienste von Organisationen
 
 An Beratungsdienste von Organisationen werden Finanzhilfen ausgerichtet, wenn
 sie:
+
+3
+
+915.1
+
+Landwirtschaftliches Bildungs- und Forschungswesen
+
 a.
 
 in mindestens einer ganzen Sprachregion oder gesamtschweizerisch tätig
@@ -294,54 +296,57 @@ d.
 die Berichterstattung.
 
 2 Bei Gesuchen um einmalige Leistungen entscheidet das BLW durch Verfügung.
-
-4
-
-Landwirtschaftsberatungsverordnung
-
-915.1
-
 3 Die Finanzhilfe wird aufgrund der zu erbringenden Leistungen nach den Artikeln 4
 
 und 5 bemessen. Sie wird im Verlauf des Leistungsjahrs ausbezahlt. Die Empfänger
 legen dem BLW im Folgejahr einen Bericht über die erbrachten Leistungen vor.
-Art. 10
+Art. 102
 
 Finanzhilfen für die Vorabklärung gemeinschaftlicher
 Projektinitiativen
 
 1 Für die fachliche Begleitung bei der Vorabklärung gemeinschaftlicher Projekt-
 
-initiativen werden die geforderten Leistungen und der maximale Beitrag für jedes
-Gesuch vertraglich vereinbart. Mit dem Abschluss einer Vorabklärung müssen
-insbesondere vorliegen:
+initiativen werden die geforderten Leistungen und die Finanzhilfe für die Erbringung
+der Leistungen vertraglich vereinbart.
+2 Mit dem Abschluss einer Vorabklärung müssen insbesondere vorliegen:
+
 a.
+
+2
+
+4
 
 eine Umfeldanalyse zur Erfassung der regionalen Bedürfnisse und Entwicklungspotenziale sowie eine Abschätzung des Wertschöpfungspotenzials oder
 der ökologischen Wirkung;
+Fassung gemäss Ziff. I der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1757).
+
+Landwirtschaftsberatungsverordnung
 
 b.
 
-ein Business- oder Umsetzungsplan mit Darlegungen zu Projektzielen,
-vorgesehenen Massnahmen, Projektträgerschaft, Finanzierung sowie Wirtschaftlichkeit oder ökologischem Nutzen.
+915.1
 
-2 Die Finanzhilfe beträgt 50 Prozent der anrechenbaren Kosten, höchstens jedoch
+ein Business- oder Umsetzungsplan mit Darlegungen zu Projektzielen, vorgesehenen Massnahmen, Projektträgerschaft, Finanzierung sowie Wirtschaftlichkeit oder ökologischem Nutzen.
 
-20 000 Franken.
+3 Die Finanzhilfe für die Erbringung der vertraglich vereinbarten Leistungen beträgt
+
+pauschal 20 000 Franken.
 
 5. Abschnitt: Schlussbestimmungen
 Art. 11
 
 Aufhebung bisherigen Rechts
 
-Die Landwirtschaftsberatungsverordnung vom 26. November 20032 wird aufgehoben.
+Die Landwirtschaftsberatungsverordnung vom 26. November 20033 wird aufgehoben.
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-2
+3
 
 [AS 2003 4893, 2006 2497]
 
@@ -351,4 +356,4 @@ Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
 6
 
-Landwirtschaft
+Landwirtschaftliches Bildungs- und Forschungswesen
