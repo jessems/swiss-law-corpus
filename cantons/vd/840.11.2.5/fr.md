@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "840.11.2.5"
 title: "RÈGLEMENT sur les conditions d'occupation des logements à loyers modérés"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/30f0caed-9712-45a8-ba08-ee64b5a2eb31/html"
+version: "2015-07-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/86fdf345-a164-4ced-850e-2bdc5dc01353/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24152"
 format: "portal-html"
 ---
@@ -58,9 +58,9 @@ arrête
 <sup>1</sup> Un logement à loyer modéré peut être loué :
 
 - a. à une personne physique majeure ou à un ménage comprenant au moins une personne physique majeure ;
-- b. à titre exceptionnel, à une personne morale selon les articles 52 et suivants du Code civil suisse , à charge pour celle-ci d'attribuer le logement à une personne ou à un groupe de personnes âgées, au sens de la législation fédérale sur l'assurance-vieillesse et survivants[^8] ou à un ou plusieurs étudiants ou apprentis majeurs pour autant que ces personnes ou ces groupes de personnes remplissent les conditions d'occupation fixées dans le présent règlement.
+- b. à titre exceptionnel, à une personne morale selon les articles 52 et suivants du Code civil suisse[^8] , à charge pour celle-ci d'attribuer le logement à une personne ou à un groupe de personnes âgées, au sens de la législation fédérale sur l'assurance-vieillesse et survivants[^9] ou à un ou plusieurs étudiants ou apprentis majeurs pour autant que ces personnes ou ces groupes de personnes remplissent les conditions d'occupation fixées dans le présent règlement.
 
-###### Art. 5 Sous-location[^9]
+###### Art. 5 Sous-location[^10]
 
 <sup>1</sup> La sous-location, complète ou partielle, d'un logement à loyer modéré est soumise à autorisation.
 
@@ -71,16 +71,16 @@ arrête
 
 <sup>3</sup> L'autorité compétente contrôle le loyer net du logement ou des chambres sous-loués. Celui-ci ne peut être modifié sans le consentement de ladite autorité.
 
-<sup>4</sup> L'article 262 du Code des obligations[^10] est réservé.
+<sup>4</sup> L'article 262 du Code des obligations[^11] est réservé.
 
-###### Art. 6 Revenu déterminant et limites de revenu[^11]
+###### Art. 6 Revenu déterminant et limites de revenu[^12]
 
 <sup>1</sup> Le revenu déterminant au sens du présent règlement est constitué comme suit :
 
 - a. la somme des revenus déterminants unifiés au sens du règlement d'application de la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[^4] de chaque personne qui occupe le logement, y compris les prestations catégorielles octroyées au sens de cette loi,
-- b. les prestations octroyées en application de la loi sur les prestations cantonales pour les familles et les prestations cantonales de la rente-pont[^12] sont déduites du montant obtenu selon la lettre a.
+- b. les prestations octroyées en application de la loi sur les prestations cantonales pour les familles et les prestations cantonales de la rente-pont[^13] sont déduites du montant obtenu selon la lettre a.
 
-<sup>2</sup> Le revenu déterminant calculé selon l'alinéa 1 ne doit pas dépasser les limites fixées par le département en charge du logement (ci-après : le département) dans un barème établi en fonction du loyer net du logement (sans les frais de chauffage et d'eau chaude).
+<sup>2</sup> Le revenu déterminant calculé selon l'alinéa 1 ne doit pas dépasser les limites fixées par le département en charge du logement (ci-après : le département)[^14] dans un barème établi en fonction du loyer net du logement (sans les frais de chauffage et d'eau chaude).
 
 <sup>3</sup> Dans les cas de sous-location complète, les alinéas précédents sont applicables pour le calcul du revenu déterminant du sous-locataire.
 
@@ -88,26 +88,27 @@ arrête
 
 <sup>5</sup> ...
 
-###### Art. 7 …[^13]
+###### Art. 7 …[^15]
 
-###### Art. 8 …[^14]
+###### Art. 8 …[^16]
 
-###### Art. 9 …[^15]
+###### Art. 9 …[^17]
 
-###### Art. 10 Degré d'occupation du logement[^16]
+###### Art. 10 Degré d'occupation du logement[^18]
 
-<sup>1</sup> Le nombre de personnes minimum par logement est fixé comme il suit :
+<sup>1</sup> Le nombre de personnes minimum par logement est fixé comme suit :
 
-| Logement de : |  |
+| Nombre de pièces | Nombre de personnes |
 |---|---|
-| 1 et 2 pièces | 1 personne |
-| 3 pièces | 3 personnes |
+| 1 pièce | 1 personne |
+| 2 pièces | 1 personne |
+| 3 pièces | 2 personnes |
 | 4 pièces | 4 personnes |
 | 5 pièces | 5 personnes |
 
-<sup>2</sup> Pour les familles monoparentales, le degré d'occupation est fixé comme il suit :
+<sup>2</sup> Pour les familles monoparentales, le nombre de presonnes minimum par logement est fixé comme suit :
 
-| Logement de : |  |
+| Nombre de pièces | Nombre de personnes |
 |---|---|
 | 3 pièces | 2 personnes |
 | 4 pièces | 3 personnes |
@@ -119,7 +120,7 @@ arrête
 
 <sup>1</sup> Le transfert de bail à un tiers ainsi que l'utilisation à des fins commerciales d'une ou plusieurs pièces du logement, sont, en principe, interdits.
 
-<sup>2</sup> L'application de la loi du 4 mars 1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation[^17] est réservée.
+<sup>2</sup> L'application de la loi du 4 mars 1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation[^19] est réservée.
 
 ###### Art. 12 Dérogations
 
@@ -129,7 +130,7 @@ arrête
 
 <sup>1</sup> Si la situation locale justifie des mesures différentes de celles prévues dans le règlement, la commune peut édicter des prescriptions spéciales applicables sur l'ensemble du territoire communal, pour autant qu'elle participe pour les immeubles en cause à l'abaissement des loyers.
 
-<sup>2</sup> Les prescriptions communales peuvent compléter les règles cantonales ou se substituer à celles-ci, après avoir été approuvées par le chef du département en charge du logement (ci-après : le département) .
+<sup>2</sup> Les prescriptions communales peuvent compléter les règles cantonales ou se substituer à celles-ci, après avoir été approuvées par le chef du département en charge du logement (ci-après : le département)[^14] .
 
 <sup>3</sup> Le service veille à l'harmonisation des mesures prises par les communes d'une même agglomération ou d'une même région.
 
@@ -137,13 +138,13 @@ arrête
 
 ## Section I Location
 
-###### Art. 14 Présentation des candidatures[^18]
+###### Art. 14 Présentation des candidatures[^20]
 
 <sup>1</sup> Les candidatures des locataires pour un logement à loyer modéré sont présentées par le bailleur à l'autorité compétente.
 
 <sup>2</sup> Lorsque le logement se situe dans une commune qui a édicté des règles communales spéciales et qui n'a pas un office communal du logement, la commune transmet au service les candidatures des locataires accompagnées du préavis communal portant sur le respect des conditions communales spéciales.
 
-<sup>3</sup> La procédure de demande pour les prestations circonstancielles prévues dans le règlement d'application de la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[^12] est applicable.
+<sup>3</sup> La procédure de demande pour les prestations circonstancielles prévues dans le règlement d'application de la loi sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises[^5] est applicable.
 
 ###### Art. 15 Examen des candidatures
 
@@ -151,7 +152,7 @@ arrête
 
 <sup>2</sup> La situation déterminante pour l'examen est celle du moment de la présentation de la requête.
 
-###### Art. 16 Décision[^19]
+###### Art. 16 Décision[^21]
 
 <sup>1</sup> L'autorité compétente communique sa décision sur le respect des conditions d'occupation par les candidats au bailleur.
 
@@ -165,7 +166,7 @@ arrête
 
 <sup>1</sup> La demande d'autorisation de sous-location, accompagnée du consentement écrit du bailleur, est présentée par le locataire à l'autorité compétente.
 
-###### Art. 18 Décision[^20]
+###### Art. 18 Décision[^22]
 
 <sup>1</sup> L'autorité compétente examine la proposition de sous-location.
 
@@ -181,41 +182,43 @@ arrête
 
 <sup>2</sup> Elle peut s'assurer en tout temps que les locataires des logements à loyers modérés satisfont aux exigences du présent règlement.
 
-###### Art. 20 Obligation des locataires[^21]
+###### Art. 20 Obligation des locataires[^23]
 
 <sup>1</sup> Le locataire doit informer le bailleur de toute modification de revenu déterminant et du degré d'occupation du logement dans le mois qui suit la modification.
 
 <sup>2</sup> Le bailleur communique à l'autorité compétente toutes les modifications au sens de l'alinéa premier qui sont portées à sa connaissance.
 
-###### Art. 21 Non respect des limites de revenu[^22]
+###### Art. 21 Non respect des limites de revenu[^24]
 
 <sup>1</sup> Lorsque le revenu déterminant du locataire dépasse de 20% la limite de revenu fixée dans le barème cantonal, les aides sont supprimées et le bail est résilié.
 
 <sup>2</sup> L'autorité compétente transmet au bailleur la décision sur la suppression des aides et la résiliation de bail au sens de l'alinéa 1.
 
-<sup>3</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la hausse de loyer consécutive à la suppression des aides. Cette hausse de loyer prend effet le 1er jour du cinquième mois suivant la décision de l'autorité.
+<sup>3</sup> Le bailleur doit notifier au locataire la hausse de loyer consécutive à la suppression des aides dans les 30 jours dès la décision de l'autorité. Les aides sont supprimées à la fin du sixième mois suivant la date de la décision. La hausse de loyer consécutive entre elle en vigueur le 1er jour du septième mois.
 
 <sup>4</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la formule officielle de résiliation de bail agréée par le canton. La résiliation doit parvenir au locataire avant le début du délai légal de congé de 3 mois pour les termes usuels cantonaux.
 
 <sup>5</sup> Le service établit une directive applicable pour les cas où le non respect de la limite de revenu est la conséquence de circonstances d'exception.
 
-###### Art. 22 Non respect du degré d'occupation[^23]
+###### Art. 22 Non respect du degré d'occupation[^25]
 
-<sup>1</sup> Pour les logements de 3 pièces et plus, lorsque le nombre d'occupants est inférieur de 1 par rapport au nombre de pièces déterminant, l'autorité compétente informe le locataire qu'il bénéficie du logement en dérogation aux règles de l'article 10 du règlement.
+<sup>1</sup> Lorsqu'un logement de 3 pièces est occupé par une personne, les aides sont supprimées et le bail est résilié, sauf si le locataire qui demeure dans le logement est au bénéfice d'une rente vieillesse au sens de la LAVS[^26] .
 
-<sup>2</sup> Lorsque le nombre d'occupants est inférieur de 2 par rapport au nombre de pièces déterminant, les aides sont supprimées et le bail est résilié.
+<sup>2</sup> Pour les logements de 4 pièces et plus, lorsque le nombre d'occupants est inférieur de 1 par rapport au nombre de pièces admis selon l'article 10 du règlement, l'autorité compétente informe le locataire qu'il bénéficie des aides et du logement en dérogation aux règles de l'article 10.
 
-<sup>3</sup> L'autorité compétente transmet au bailleur la décision sur la suppression des aides et la résiliation de bail au sens de l'alinéa 2.
+<sup>3</sup> Pour les logements de 4 pièces et plus, lorsque le nombre d'occupants est inférieur de 2 par rapport au nombre de pièces admis selon l'article 10 du règlement, les aides sont supprimées et le bail est résilié.
 
-<sup>4</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la hausse de loyer consécutive à la suppression des aides. Cette hausse de loyer prend effet le 1er jour du cinquième mois suivant la décision de l'autorité.
+<sup>4</sup> L'autorité compétente transmet au bailleur la décision sur la suppression des aides et la résiliation de bail.
 
-<sup>5</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la formule officielle de résiliation de bail agréée par le canton. La résiliation doit parvenir au locataire avant le début du délai légal de congé de 3 mois pour les termes usuels cantonaux.
+<sup>5</sup> Le bailleur doit notifier au locataire la hausse de loyer consécutive à la suppression des aides dans les 30 jours dès la décision de l'autorité. Les aides sont supprimées à la fin du sixième mois suivant la date de la décision. La hausse de loyer consécutive entre elle en vigueur le 1er jour du septième mois.
+
+<sup>6</sup> Le bailleur doit notifier au locataire, dans les 30 jours dès la décision de l'autorité, la formule officielle de résiliation de bail agréée par le canton. La résiliation doit parvenir au locataire avant le début du délai légal de congé de 3 mois pour les termes usuels cantonaux.
 
 ## Section II Dérogations en cours de bail
 
-###### Art. 23 …[^24]
+###### Art. 23 …[^27]
 
-###### Art. 24 Maintien des aides[^25]
+###### Art. 24 Maintien des aides[^28]
 
 <sup>1</sup> Lorsque le contrat de bail a été résilié en vertu de l'article 22, que le locataire respecte les limites de revenu et qu'il a déposé une requête de prolongation de bail, l'autorité compétente peut, sur requête du locataire, maintenir les aides pour une année au plus.
 
@@ -223,17 +226,17 @@ arrête
 
 <sup>1</sup> Les dispositions du présent chapitre sont applicables en cas de sous-location.
 
-# Chapitre IV Recours et sanctions[^26]
+# Chapitre IV Recours et sanctions[^29]
 
-###### Art. 26 Décisions des offices communaux du logement[^27]
+###### Art. 26 Décisions des offices communaux du logement[^30]
 
-<sup>1</sup> Les décisions des offices communaux du logement qui agissent en vertu de l'article 3 du règlement peuvent faire l'objet d'un recours adressé à l'autorité dont ceux-ci dépendent dans les 30 jours dès leur communication. La loi sur la procédure administrative[^28] est applicable.
+<sup>1</sup> Les décisions des offices communaux du logement qui agissent en vertu de l'article 3 du règlement peuvent faire l'objet d'un recours adressé à l'autorité dont ceux-ci dépendent dans les 30 jours dès leur communication. La loi sur la procédure administrative[^31] est applicable.
 
 <sup>2</sup> …
 
-###### Art. 27 Décisions du service[^29]
+###### Art. 27 Décisions du service[^32]
 
-<sup>1</sup> Les décisions du service peuvent faire l'objet d'un recours auprès du département dans les 30 jours dès leur communication. La loi sur la procédure administrative[^28] est applicable.
+<sup>1</sup> Les décisions du service peuvent faire l'objet d'un recours auprès du département dans les 30 jours dès leur communication. La loi sur la procédure administrative[^31] est applicable.
 
 ###### Art. 28 Sanctions
 
@@ -260,29 +263,29 @@ arrête
 [^5]: Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la coordination de l’octroi des prestations sociales et d’aide à la formation et au logement cantonales vaudoises (BLV 850.03.1)
 [^6]: Règlement du 24.07.1991 sur les conditions d'occupation des logements construits ou rénovés avec l'appui financier des pouvoirs publics (BLV 840.11.2)
 [^7]: Historique: Modif. 4 du 19.03.2025 (Introduction Al. 2bis; entrée en vigueur au 19.03.2025)
-[^8]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-[^9]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 2 b; entrée en vigueur au 01.01.2013)
-[^10]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^11]: Historique: Modif. 2 du 12.12.2012 (Modification Al. t,1-4; entrée en vigueur au 01.01.2013; Abrogation Al. 5; entrée en vigueur au 01.01.2013)
-[^12]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
-[^13]: Historique: Modif. 2 du 12.12.2012 (Abrogation Art. 7; entrée en vigueur au 01.01.2013)
-[^14]: Historique: Modif. 2 du 12.12.2012 (Abrogation Art. 8; entrée en vigueur au 01.01.2013)
-[^15]: Historique: Modif. 2 du 12.12.2012 (Abrogation Art. 9; entrée en vigueur au 01.01.2013)
-[^16]: Historique: Modif. 2 du 12.12.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013) / Modif. 3 du 29.04.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015; Introduction Art. 22, Al. 6; entrée en vigueur au 01.07.2015)
-[^17]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
-[^18]: Historique: Modif. 2 du 12.12.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013)
-[^19]: Historique: Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 3; entrée en vigueur au 19.03.2025)
-[^20]: Historique: Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 2; entrée en vigueur au 19.03.2025)
-[^21]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^22]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 5; entrée en vigueur au 01.01.2013) / Modif. 3 du 29.04.2015 (Modification Al. 3; entrée en vigueur au 01.07.2015; Introduction Art. 22, Al. 6; entrée en vigueur au 01.07.2015)
-[^23]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 4; entrée en vigueur au 01.01.2009) / Modif. 3 du 29.04.2015 (Modification Al. 1-5; entrée en vigueur au 01.07.2015; Introduction Al. 6; entrée en vigueur au 01.07.2015)
-[^24]: Historique: Modif. 1 du 28.01.2009 (Abrogation Art. 23; entrée en vigueur au 01.01.2009)
-[^25]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
-[^26]: Historique: Modif. 4 du 19.03.2025 (Modification ; entrée en vigueur au 19.03.2025)
-[^27]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013) / Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification tArt; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
-[^28]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^29]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
-[^30]: Voir l'organigramme de l'Etat de Vaud
-[^31]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
-[^32]: Code des obligations du 30 mars 1911, RS 220
-[^33]: Code civil suisse du 10 décembre 1907, RS 210
+[^8]: Code civil suisse du 10 décembre 1907, RS 210
+[^9]: Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[^10]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 2 b; entrée en vigueur au 01.01.2013)
+[^11]: Code des obligations du 30 mars 1911, RS 220
+[^12]: Historique: Modif. 2 du 12.12.2012 (Modification Al. t,1-4; entrée en vigueur au 01.01.2013; Abrogation Al. 5; entrée en vigueur au 01.01.2013)
+[^13]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
+[^14]: Voir l'organigramme de l'Etat de Vaud
+[^15]: Historique: Modif. 2 du 12.12.2012 (Abrogation Art. 7; entrée en vigueur au 01.01.2013)
+[^16]: Historique: Modif. 2 du 12.12.2012 (Abrogation Art. 8; entrée en vigueur au 01.01.2013)
+[^17]: Historique: Modif. 2 du 12.12.2012 (Abrogation Art. 9; entrée en vigueur au 01.01.2013)
+[^18]: Historique: Modif. 2 du 12.12.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013) / Modif. 3 du 29.04.2015 (Modification Al. 1,2; entrée en vigueur au 01.07.2015)
+[^19]: Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (BLV 840.15)
+[^20]: Historique: Modif. 2 du 12.12.2012 (Introduction Al. 3; entrée en vigueur au 01.01.2013)
+[^21]: Historique: Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 3; entrée en vigueur au 19.03.2025)
+[^22]: Historique: Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 2; entrée en vigueur au 19.03.2025)
+[^23]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^24]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 3; entrée en vigueur au 01.01.2009) / Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Introduction Al. 5; entrée en vigueur au 01.01.2013) / Modif. 3 du 29.04.2015 (Modification Al. 3; entrée en vigueur au 01.07.2015)
+[^25]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 4; entrée en vigueur au 01.01.2009) / Modif. 3 du 29.04.2015 (Modification Al. 1-5; entrée en vigueur au 01.07.2015; Introduction Al. 6; entrée en vigueur au 01.07.2015)
+[^26]: Loi fédérale du 25.06.1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité (RS 831.40)
+[^27]: Historique: Modif. 1 du 28.01.2009 (Abrogation Art. 23; entrée en vigueur au 01.01.2009)
+[^28]: Historique: Modif. 1 du 28.01.2009 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013)
+[^29]: Historique: Modif. 4 du 19.03.2025 (Modification ; entrée en vigueur au 19.03.2025)
+[^30]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013; Abrogation Al. 2; entrée en vigueur au 01.01.2013) / Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification tArt; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
+[^31]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^32]: Historique: Modif. 2 du 12.12.2012 (Modification Al. 1; entrée en vigueur au 01.01.2013) / Modif. 4 du 19.03.2025 (Introduction Art. 3, Al. 2bis; entrée en vigueur au 19.03.2025; Modification Al. 1; entrée en vigueur au 19.03.2025)
+[^33]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
