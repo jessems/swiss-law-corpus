@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "211.100"
 title: "Legge di applicazione e complemento del Codice civile svizzero"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/103685/it"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/103690/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19958"
 format: "pdf"
 ---
@@ -43,8 +43,8 @@ della filiazione
 Art. 8
 2L’Autorità di vigilanza sullo stato civile è l’autorità competente per proporre d’ufficio l’azione di
 nullità del matrimonio nei casi previsti dagli art. 105 e 106 CCS.
-3La facoltà di cui al cpv. 2 può essere esercitata anche dalla municipalità dei Comuni di attinenza e
-di domicilio, i quali hanno diritto di stare in causa per conto proprio.
+3La facoltà di cui al cpv. 2 può essere esercitata anche dalla municipalità dei Comuni di attinenza
+e di domicilio, i quali hanno diritto di stare in causa per conto proprio.
 Azioni di annullamento e
 di scioglimento dell’unione
 domestica registrata
@@ -54,15 +54,15 @@ Art. 8a
 2L’autorità di vigilanza sullo stato civile è l’autorità competente per proporre d’ufficio l’azione di
 annullamento dell’unione domestica registrata nel caso previsto dall’art. 9 cpv. 2 della legge
 federale del 18 giugno 2004 sull’unione domestica registrata.
-3La facoltà di cui al cpv. 2 può essere esercitata anche dalla municipalità dei Comuni di attinenza e
-di domicilio, i quali hanno diritto a stare in causa per conto proprio.
+3La facoltà di cui al cpv. 2 può essere esercitata anche dalla municipalità dei Comuni di attinenza
+e di domicilio, i quali hanno diritto a stare in causa per conto proprio.
 VII. Autorità competenti in materia
 7
 provvisionale del CO
 8
 Art. 9
-Il pretore è l’autorità competente prevista dagli art. 435, 444 cpv. 2, 445 cpv. 1 e 453 del
-Libro V del CCS (CO).
+Il pretore è l’autorità competente prevista dagli art. 435, 444 cpv. 2, 445 cpv. 1 e 453
+del Libro V del CCS (CO).
 Il suo intervento dovrà chiedersi colla procedura dei giudizi provvisionali.
 Art. 10
 
@@ -135,8 +135,9 @@ La municipalità locale è competente per i seguenti oggetti:
 18
 3. ...
 4. proibire l’accesso a pascoli o boschi nell’interesse della coltura (699);
+5. introdurre azione di contestazione di riconoscimento (art. 259 cpv. 2 n. 3, 260 a cpv. 1
 19
-5. introdurre azione di contestazione di riconoscimento (art. 259 cpv. 2 n. 3, 260 a cpv. 1 CCS);
+CCS);
 6. esser convenuta nelle azioni di accertamento della filiazione paterna ove il padre sia morto ed
 20
 i suoi ascendenti, discendenti e collaterali manchino (art. 261 cpv. 2 CCS).
@@ -152,8 +153,6 @@ La municipalità del luogo di attinenza è competente per i seguenti oggetti:
 1. ...
 24
 2. ...
-25
-3. contestazione del riconoscimento (art. 259 cpv. 2 cifra 3, 260 a cpv. 1 CCS);
 9
 
 Art. abrogato dalla L 24.6.2010 in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1925,
@@ -164,10 +163,11 @@ Nota marginale modificata dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 
 Numero e art. modificati dalla L 28.1.2002; in vigore dal 29.3.2002 - BU 2002, 80; precedenti
 modifiche: BU 1970, 163; BU 1993, 25.
 12
-Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1988,
-64; BU 2002, 80.
+Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU
+1988, 64; BU 2002, 80.
 13
-Cifra abrogata dalla L 24.10.1988; in vigore dal 6.12.1988 (materialmente dal 1.1.1998 - BU 1988, 335.
+Cifra abrogata dalla L 24.10.1988; in vigore dal 6.12.1988 (materialmente dal 1.1.1998 - BU 1988,
+335.
 14
 Cpv. introdotto dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
 15
@@ -189,9 +189,10 @@ Cpv. abrogato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265; preced
 Cpv. introdotto dalla L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
 23
 Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
-24
-Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
 
+25
+
+3. contestazione del riconoscimento (art. 259 cpv. 2 cifra 3, 260 a cpv. 1 CCS);
 4. promovimento della dichiarazione di scomparsa (550).
 La municipalità del luogo di domicilio può pure compiere questi atti quando ad essa possa
 incombere l’obbligo dell’assistenza o quando agisca nell’interesse di una successione o di una
@@ -247,15 +248,11 @@ e) per la domanda di adempimento di un onere accettato da un donatario, quando d
 risulti a vantaggio di più comuni, di uno o più distretti o del Cantone (art. 246 cpv. 2 CO).
 2...38
 b) ...
-Art. 16a
+24
 
-25
-
-39
-
-...
-
+Cifra abrogata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
 Cifra modificata dalla L 20.12.1977; in vigore dal 1.1.1978 - BU 1978, 25.
+26
 Art. abrogato dalla L 29.11.2011; in vigore dal 1.1.2012 - BU 2012, 8; precedenti modifiche: BU 1978,
 25; BU 1997, 47.
 27
@@ -279,8 +276,8 @@ Cpv. abrogato dalla L 20.4.2010; in vigore dal 1.1.2011 - BU 2010, 254; preceden
 34
 Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 35
-Art. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti modifiche: BU 1966,
-128; BU 1973, 201; BU 1989, 265; BU 1994, 143.
+Art. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precedenti modifiche: BU
+1966, 128; BU 1973, 201; BU 1989, 265; BU 1994, 143.
 36
 Lett. abrogata dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000 R
 provvisorio - BU 1999, 358).
@@ -289,7 +286,13 @@ Lett. modificata dalla L 2.12.2008; in vigore dal 27.1.2009 - BU 2009, 26.
 38
 Cpv. abrogato dalla L 29.11.1999; in vigore dal 4.2.2000 - BU 2000, 25 (dal 1.1.2000 al 3.2.2000 R
 provvisorio - BU 1999, 358).
-26
+25
+
+Art. 16a
+
+39
+
+...
 
 c) in materia di mediazione matrimoniale
 40
@@ -320,11 +323,12 @@ B. Atti pubblici ed autenticazioni
 (Art. 55 Tit. fin. CCS)
 I. In genere
 1. atti pubblici
+42
 Art. 19
 Gli istrumenti, i brevetti e gli inventari notarili sono atti pubblici.
 Sono pure atti pubblici i contratti di vendita e permuta di beni immobili stesi da un segretario
-42
-comunale a norma della legge 20 aprile 1914, quando il loro valore non supera i fr. 2000.--.
+comunale a norma della legge del 26 novembre 2013 sugli atti pubblici stesi dai segretari
+comunali, quando il loro valore non supera i 2’000 franchi.
 2. istromento
 Art. 20
 La forma del pubblico istromento, quale è prevista dalla legge notarile vigente, è
@@ -351,8 +355,6 @@ III. Autenticazione
 Art. 24
 Quando la legge prescrive solo l’autenticazione delle firme o della data, questa viene
 fatta dal notaio secondo le norme stabilite dalla legge notarile.
-L’autenticazione di firme può essere fatta anche dal segretario comunale o da altro dipendente
-comunale espressamente designato dal Municipio, se cumulativamente:
 39
 
 Art. abrogato dalla L 29.11.2011; in vigore dal 1.1.2012 - BU 2012, 8; precedenti modifiche: BU 1997,
@@ -364,8 +366,8 @@ provvisorio - BU 1999, 358).
 Art. modificato dalla L 27.9.2005; in vigore dal 1.7.2006 - BU 2005, 392; precedente modifica: BU
 1988, 125.
 42
-Cpv. modificato dal DL 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 509; precedenti modifiche: BU
-1963, 3; BU 1985, 217.
+Art. modificato dalla L 26.11.2013; in vigore dal 1.7.2015 - BU 2015, 165; precedenti modifiche: BU
+1963, 3; BU 1985, 217; BU 2006, 509.
 43
 Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 44
@@ -375,14 +377,16 @@ Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
 46
 Art. modificato dalla L 26.1.2004; in vigore dal 5.4.2004 - BU 2004, 169.
 
+L’autenticazione di firme può essere fatta anche dal segretario comunale o da altro dipendente
+comunale espressamente designato dal Municipio, se cumulativamente:
 le parti sono domiciliate nel comune,
 il segretario o il dipendente le conosce personalmente.
 La legalizzazione va menzionata al protocollo delle risoluzioni municipali o in un apposito registro
-delle autenticazioni, a pena di nullità. L’autenticazione dichiara che il tal giorno mese ed anno sono
-comparse le tali persone, domiciliate nel rispettivo comune e personalmente conosciute, le quali in
-sua presenza hanno fatto le premesse firme (o hanno dichiarato di averle fatte), dichiara pure che
-dell’autenticazione è stata presa nota al protocollo delle risoluzioni municipali o nell’apposito
-registro delle autenticazioni.
+delle autenticazioni, a pena di nullità. L’autenticazione dichiara che il tal giorno mese ed anno
+sono comparse le tali persone, domiciliate nel rispettivo comune e personalmente conosciute, le
+quali in sua presenza hanno fatto le premesse firme (o hanno dichiarato di averle fatte), dichiara
+pure che dell’autenticazione è stata presa nota al protocollo delle risoluzioni municipali o
+nell’apposito registro delle autenticazioni.
 IV. Rubrica dei brevetti
 47
 Art. 25
@@ -391,23 +395,20 @@ firme fatte in forma privata, indicandone la data, la natura dell’atto ed il n
 Vi menzioneranno pure tutti gli inventari di cui fossero richiesti o che fossero affidati alla loro
 custodia, nonché l’iscrizione di tutti gli altri atti ricevuti in forma di brevetto.
 Tutte queste iscrizioni ed annotazioni devono portare un numero d’ordine progressivo.
-V. Lingua dell’atto
-48
+V. ...
 Art. 26
-Gli atti ricevuti dal notaio nella forma del pubblico istromento devono essere in lingua
-italiana.
-I testamenti pubblici, i contratti successori ed i vitalizi possono essere stesi anche in altra lingua,
-limitatamente all’indicazione di ultima volontà o della volontà contrattuale.
-Gli altri atti pubblici possono essere interamente stesi anche in altra lingua, purché il notaio, le parti
-e i testi la conoscano.
-Per le traduzioni fa stato l’art. 48 della legge notarile.
+
+48
+
+…
+
 C. Pubblicazioni
 I. In genere
 Art. 27
-Le pubblicazioni prescritte dal CCS si fanno a mezzo del Foglio ufficiale cantonale e, nei
-casi previsti dalla legge, anche nel Foglio federale di commercio.
-L’autorità competente a fare un atto che deve essere pubblicato è sempre competente a procedere
-d’ufficio alla sua pubblicazione.
+Le pubblicazioni prescritte dal CCS si fanno a mezzo del Foglio ufficiale cantonale e,
+nei casi previsti dalla legge, anche nel Foglio federale di commercio.
+L’autorità competente a fare un atto che deve essere pubblicato è sempre competente a
+procedere d’ufficio alla sua pubblicazione.
 Essa può disporre a norma dei singoli casi per una maggiore pubblicità.
 II. Doppia pubblicazione
 Art. 28
@@ -439,11 +440,15 @@ Il Consiglio di Stato definisce mediante regolamento i circondari dello Stato ci
 le sedi degli uffici regionali e stabilisce la ripartizione delle competenze operative tra gli stessi e
 l’ufficio centrale.
 1. gestione dei circondari
+52
+Art. 31a La gestione degli uffici circondariali dello Stato civile è amministrata e coordinata
+dall’ufficio centrale.
 
 47
 
 Art. modificato dalla L 19.1.1967; in vigore dal 4.8.1967 - BU 1967, 150.
-Art. modificato dalla L 23.2.1983; in vigore dal 1.6.1985 - BU 1985, 217.
+Art. abrogato dalla L 26.11.2013; in vigore dal 1.7.2015 - BU 2015, 165; precedente modifica: BU
+1985, 217.
 49
 Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 50
@@ -451,12 +456,10 @@ Nota marginale modificata dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 1
 51
 Art. modificato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modifiche: BU
 1925, 19; BU 1954, 171; BU 1999, 358; BU 2000, 25.
+52
+Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
 48
 
-52
-
-Art. 31a La gestione degli uffici circondariali dello Stato civile è amministrata e coordinata
-dall’ufficio centrale.
 2. ufficiali dello Stato civile e supplenti
 53
 Art. 31b L’Ufficio centrale e le sedi circondariali dello Stato civile comprendono un ufficiale dello
@@ -515,15 +518,17 @@ I consorzi di comuni, per qualsiasi fine d’interesse pubblico, i consorzi di p
 fondi o di bestiame, per determinati fini prescritti nell’interesse pubblico (arginatura,
 raggruppamento, miglioramento del suolo, assicurazione, ecc.), conseguono la personalità
 giuridica per il fatto della loro costituzione ed approvazione da parte dell’autorità competente.
-Questa vigila, in conformità di legge, alla costituzione della loro rappresentanza, ed in mancanza di
-disposizioni applicabili prescrive, caso per caso, le norme necessarie per l’organizzazione e la
+Questa vigila, in conformità di legge, alla costituzione della loro rappresentanza, ed in mancanza
+di disposizioni applicabili prescrive, caso per caso, le norme necessarie per l’organizzazione e la
 rappresentanza del consorzio.
-
-52
+III. Consorzi facoltativi d’utilità pubblica
+Art. 37
+I consorzi e le associazioni di utilità pubblica di carattere facoltativo, che ricevono dallo
+Stato un sussidio subordinato all’approvazione dei loro statuti, conseguono la personalità giuridica
+con questa approvazione da parte del Consiglio di Stato.
+53
 
 Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
-Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
-54
 Art. introdotto dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188.
 55
 Art. introdotto dalla L 22.2.2005; in vigore dal 15.4.2005 - BU 2005, 140.
@@ -537,18 +542,13 @@ modifica: BU 1997, 47.
 Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU
 1954, 171; BU 1978, 25; BU 1997, 47; BU 1999, 358; BU 2000, 25.
 59
-Art. abrogato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modifiche: BU 1954,
-171; BU 1979, 31.
+Art. abrogato dalla L 26.1.2004; in vigore dal 1.6.2004 - BU 2005, 188; precedenti modifiche: BU
+1954, 171; BU 1979, 31.
 60
-Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1954,
-171; BU 1978, 25; BU 1997, 47; BU 1999, 358; BU 2000, 25.
-53
+Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU
+1954, 171; BU 1978, 25; BU 1997, 47; BU 1999, 358; BU 2000, 25.
+54
 
-III. Consorzi facoltativi d’utilità pubblica
-Art. 37
-I consorzi e le associazioni di utilità pubblica di carattere facoltativo, che ricevono dallo
-Stato un sussidio subordinato all’approvazione dei loro statuti, conseguono la personalità giuridica
-con questa approvazione da parte del Consiglio di Stato.
 Capitolo III
 Del diritto di famiglia
 61
@@ -561,7 +561,7 @@ I. Competenza
 1Il Dipartimento delle istituzioni è competente per pronunciare l’adozione (art. 268
 Art. 38
 CCS).
-2Contro il diniego dell’adozione è dato ricorso al Tribunale di appello entro trenta giorni.64
+2Contro il diniego dell’adozione è dato ricorso al Tribunale di appello entro trenta giorni. 64
 II. …
 Art. 38a
 
@@ -578,11 +578,12 @@ possibilità di prescindere dal consenso del genitore all’adozione sono impugn
 al Tribunale di appello entro trenta giorni.
 IV. Vigilanza sul collocamento degli adottandi
 68
-Art. 38c 1Il Consiglio di Stato provvede alla vigilanza sul collocamento degli adottandi minorenni.
+Art. 38c 1Il Consiglio di Stato provvede alla vigilanza sul collocamento degli adottandi
+minorenni.
 2Chi si occupa di questi collocamenti a titolo professionale o non professionale o in relazione alla
 sua professione deve avere un'autorizzazione rilasciata dall'autorità designata dal regolamento.
-3Sono stabilite in via di regolamento le condizioni per il collocamento degli adottandi e quelle per la
-concessione dell'autorizzazione agli enti e alle persone di cui al secondo capoverso.
+3Sono stabilite in via di regolamento le condizioni per il collocamento degli adottandi e quelle per
+la concessione dell'autorizzazione agli enti e alle persone di cui al secondo capoverso.
 V. Ricorso
 69
 Art. 38d Le decisioni del Consiglio di Stato in materia di collocamento in vista d’adozione e di
@@ -604,7 +605,9 @@ legge.
 73
 Art. 39a L'autorità di vigilanza sulle tutele e curatele, uditi i genitori, il minorenne capace di
 discernimento, la persona o l'autorità che ha chiesto la misura e assunte le informazioni del caso,
-
+se ricorrono i motivi legali, pronuncia, con giudizio motivato, la privazione dell'autorità parentale;
+uguale competenza spetta alla delegazione tutoria nei casi previsti dall'art. 312 CCS.
+II. Misure provvisionali e spese
 61
 
 Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
@@ -615,8 +618,8 @@ Art. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47; precede
 64
 Cpv. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 65
-Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU 1973,
-201; BU 1997, 47.
+Art. abrogato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedenti modifiche: BU
+1973, 201; BU 1997, 47.
 66
 Nota marginale modificata dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; precedente
 modifica: BU 1997, 47.
@@ -633,18 +636,16 @@ Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 71
 Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 72
-Art. modificato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367. Precedenti modifiche: BU 1951,
-87; BU 1973, 201; BU 1978, 25; BU 1997, 47.
+Art. modificato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367. Precedenti modifiche: BU
+1951, 87; BU 1973, 201; BU 1978, 25; BU 1997, 47.
 73
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 62
 
-se ricorrono i motivi legali, pronuncia, con giudizio motivato, la privazione dell'autorità parentale;
-uguale competenza spetta alla delegazione tutoria nei casi previsti dall'art. 312 CCS.
-II. Misure provvisionali e spese
 74
-Art. 39b 1L'autorità di vigilanza sulle tutele e curatele può adottare d'ufficio o a istanza di parte le
-misure provvisionali richieste dalle circostanze; in questo ambito essa può decidere misure
+
+Art. 39b 1L'autorità di vigilanza sulle tutele e curatele può adottare d'ufficio o a istanza di parte
+le misure provvisionali richieste dalle circostanze; in questo ambito essa può decidere misure
 normalmente di competenza della delegazione tutoria.
 2L'autorità che ha pronunciato la decisione statuisce sulle spese.
 III. Ripristino dell'autorità parentale
@@ -662,11 +663,11 @@ mediante ricorso al Tribunale di appello entro trenta giorni.
 2Tanto in prima istanza quanto in sede di ricorso, l’autorità competente può pronunciare la
 privazione della custodia parentale, la curatela educativa o altre misure opportune anche quando
 fosse chiesta la privazione dell’autorità parentale o la revoca della stessa.
-79
-
 Art. 40-42bis
 
 ...
+
+79
 
 C. Ricerca della paternità
 (Art. 307 CCS)
@@ -699,9 +700,8 @@ Art. 48
 ...
 87
 ...
-88
-
 E. Tutela dei condannati, volontaria e inabilitazione
+
 Art. 49
 
 89
@@ -709,9 +709,17 @@ Art. 49
 ...
 
 F. Dell’organizzazione della tutela
+(Art. 361 CCS)
+Art. 50
 74
 
+88
+
 90
+
+91
+
+...
 
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 Art. introdotto dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
@@ -751,14 +759,12 @@ Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 89
 Art. abrogati dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1951,
 87; BU 1997, 47.
+90
+Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 75
 
-(Art. 361 CCS)
-91
-
-Art. 50
-...
 92
+
 Art. 51
 ...
 93
@@ -819,9 +825,13 @@ Art. 68
 ...
 111
 Art. 69-73 ...
-90
+112
+Art. 74
+...
+113
+Art. 74a ...
+91
 
-Sottotitolo modificato dalla L 27.6.1973; in vigore dal 1.7.1973 - BU 1973, 201.
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
 357 e 359.
 92
@@ -866,29 +876,23 @@ Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedent
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
 19; BU 1993, 357 e 359.
 107
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modifica: BU 1925,
-19.
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modifica: BU
+1925, 19.
 108
 Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357.
 109
-Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modifica: BU 1925,
-19.
+Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedente modifica: BU
+1925, 19.
 110
 Art. abrogato dalla L 17.5.1993; in vigore dal 1.1.1993 - BU 1993, 357; precedenti modifiche: BU
 1925, 19; BU 1978, 25.
 111
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
 357 e 359.
-91
-
-Art. 74
-Art. 74a
-
 112
+Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
+19; BU 1978, 25; BU 1982, 111; BU 1993, 357 e 359.
 
-...
-113
-...
 114
 
 I. Asili di famiglia
@@ -917,12 +921,12 @@ formazione di base e di una specializzazione teorica e pratica nel campo della c
 famiglia;
 la collaborazione con altri specialisti esterni al consultorio e con i servizi attivi nel campo;
 il rispetto della coscienza e delle convinzioni etiche e religiose degli utenti;
-il diritto degli utenti di mantenere l’anonimato e l’obbligo degli operatori di mantenere il segreto
-professionale;
+il diritto degli utenti di mantenere l’anonimato e l’obbligo degli operatori di mantenere il
+segreto professionale;
 la gratuità delle consultazioni degli operatori, fatto salvo l’art. 75c.
-2Il Consiglio di Stato stabilisce i requisiti di un’adeguata formazione di base e della specializzazione
-degli operatori, fissa eventuali ulteriori condizioni sul personale e le modalità di lavoro dei
-consultori.
+2Il Consiglio di Stato stabilisce i requisiti di un’adeguata formazione di base e della
+specializzazione degli operatori, fissa eventuali ulteriori condizioni sul personale e le modalità di
+lavoro dei consultori.
 Gratuità delle consultazioni
 119
 Art. 75c 1La consultazione preliminare è gratuita.
@@ -943,12 +947,13 @@ b) tutte le entrate d’esercizio
 c) il contributo globale dello Stato.
 Sussidi per l’esercizio e
 per l’acquisto di arredamento
-
-112
-
-Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1925,
-19; BU 1978, 25; BU 1982, 111; BU 1993, 357 e 359.
+122
+Art. 75f 1Il finanziamento delle spese d’esercizio, di quelle relative all’arredamento, alle
+attrezzature dei consultori come pure al loro eventuale rinnovamento, delle spese di formazione,
+aggiornamento e specializzazione dei consulenti matrimoniali è assicurato da tutte le entrate
+d’esercizio nonché dal contributo globale dello Stato.
 113
+
 Art. abrogato dalla L 8.3.1999; in vigore dal 1.1.2001 - BU 2000, 367; precedenti modifiche: BU 1993,
 357 e 359.
 114
@@ -968,20 +973,15 @@ Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 121
 Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
-
 122
+Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
 
-1Il finanziamento delle spese d’esercizio, di quelle relative all’arredamento, alle
-Art. 75f
-attrezzature dei consultori come pure al loro eventuale rinnovamento, delle spese di formazione,
-aggiornamento e specializzazione dei consulenti matrimoniali è assicurato da tutte le entrate
-d’esercizio nonché dal contributo globale dello Stato.
 2Il sussidio corrisponde ad un contributo globale annuo, calcolato dal Consiglio di Stato sulla base
+
 dei compiti attribuiti all’ente sussidiato mediante contratto di prestazione e della relativa attività.
 3Le spese per il personale sono computabili sulla base delle disposizioni vigenti per gli impiegati
 dello Stato.
 4Il contributo globale è fisso e rimane acquisito all’ente sussidiato. Esso viene versato a rate.
-
 Autorità di vigilanza
 123
 Art. 75g Il Consiglio di Stato è l’autorità di vigilanza superiore sui consultori.
@@ -1037,21 +1037,19 @@ Il pretore legge il testamento, o lo fa leggere dal notaio, il quale redige l’
 pubblicazione.
 L’istrumento di pubblicazione ed il testamento sono firmati dal pretore, dal notaio e dagli eredi
 presenti.
-122
-
-Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
-Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
-124
-Art. abrogato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
-125
-Art. modificato dalla L 1.12.1921; in vigore dal 20.1.1922 - BU 1922, 21.
-123
-
 IV. Copie alle parti ed all’archivio
 Art. 83
 Di tutti i testamenti pubblicati il notaio rilascia una copia all’archivio ed una copia od un
 estratto ad ogni interessato indicatogli dal pretore.
 Provvede inoltre alle pubblicazioni per i beneficati d’ignota dimora (558).
+123
+
+Art. introdotto dalla L 16.10.2006; in vigore dal 1.1.2008 - BU 2006, 564.
+Art. abrogato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
+125
+Art. modificato dalla L 1.12.1921; in vigore dal 20.1.1922 - BU 1922, 21.
+124
+
 V. Testamenti orali
 1. ricevimento
 Art. 84
@@ -1111,6 +1109,11 @@ Art. 87b 1Il verbale dell’apposizione dei sigilli deve contenere:
 2. i motivi dell’apposizione;
 3. l’indicazione delle persone intervenute e del loro domicilio;
 4. la designazione dei locali e dei mobili che vengono sigillati;
+5. una sommaria descrizione degli oggetti che non sono posti sotto sigillo.
+2Il pretore decide se lasciare agli eredi o ai membri della comunione domestica del defunto l’uso o
+la proprietà di qualche mobile reclamato facendone menzione nel verbale ed esige, se lo ritiene
+necessario, garanzie per la consegna.
+3Le chiavi sono custodite dal pretore.
 126
 
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
@@ -1123,11 +1126,6 @@ Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 127
 
-5. una sommaria descrizione degli oggetti che non sono posti sotto sigillo.
-2Il pretore decide se lasciare agli eredi o ai membri della comunione domestica del defunto l’uso o
-la proprietà di qualche mobile reclamato facendone menzione nel verbale ed esige, se lo ritiene
-necessario, garanzie per la consegna.
-3Le chiavi sono custodite dal pretore.
 d. Norma per l’apposizione
 131
 Art. 87c 1Se il pretore trova chiusa la casa dove devono apporsi i sigilli, o se incontra
@@ -1182,6 +1180,13 @@ f) la descrizione e la stima dei semoventi e, su richiesta di parte o per ordine
 beni mobili;
 g) la designazione della quantità e della specie delle monete per il denaro contante;
 h) l’indicazione dei titoli di valore, dei crediti e dei debiti;
+i)
+la descrizione delle carte, delle scritture, delle note, concernenti lo stato attivo e passivo, che
+devono essere sottoscritte in principio ed in fine dal notaio; lo stato dei libri e dei registri deve
+essere accertato sommariamente;
+l)
+l’indicazione del modo con cui si è provveduto alla custodia e alla conservazione dei
+documenti e degli oggetti inventariati.
 131
 
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
@@ -1199,22 +1204,15 @@ Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
 132
 
-i)
-
-la descrizione delle carte, delle scritture, delle note, concernenti lo stato attivo e passivo, che
-devono essere sottoscritte in principio ed in fine dal notaio; lo stato dei libri e dei registri deve
-essere accertato sommariamente;
-l)
-l’indicazione del modo con cui si è provveduto alla custodia e alla conservazione dei
-documenti e degli oggetti inventariati.
 2Se l’inventario non può essere compiuto in una sola seduta, è tenuto in forma di verbale e datato
+
 e firmato, ad ogni ripresa, dal notaio e dalle parti intervenute.
 Constatazioni necessarie
 138
 Art. 88d 1Gli eredi e i detentori della sostanza da inventariare devono permettere al notaio tutte
 le constatazioni necessarie.
-2In caso di resistenza il notaio può valersi di mezzi coercitivi, ma solo con l’intervento del sindaco o
-di un municipale.
+2In caso di resistenza il notaio può valersi di mezzi coercitivi, ma solo con l’intervento del sindaco
+o di un municipale.
 Giuramento di manifestazione
 139
 Art. 88e 1Ciascuno degli interessati può chiedere che sia deferito il giuramento a coloro che
@@ -1224,9 +1222,8 @@ stessi erano collocati.
 veduto asportare, né sanno essere stato asportato o nascosto alcun oggetto o valore.
 3Si applicano per il resto le norme sul giuramento di edizione.
 Custodia dei beni
-140 1
-Art. 88f
-Le parti o, in difetto di accordo, il pretore ad istanza di una delle parti o del notaio
+140
+Art. 88f 1Le parti o, in difetto di accordo, il pretore ad istanza di una delle parti o del notaio
 designano la persona alla quale vanno consegnati in custodia i mobili, i semoventi, le carte, il
 denaro e i valori.
 2Il notaio provvede in ogni caso alla custodia e amministrazione delle cose che possono essere
@@ -1243,8 +1240,8 @@ Art. 88h Terminate le operazioni di inventario, il notaio lo chiude e ne dà com
 pretore entro quindici giorni.
 2. fiscale
 Art. 89
-L’inventario obbligatorio al decesso, compilato in esecuzione delle leggi fiscali, dispensa
-da quello previsto nell’articolo precedente.
+L’inventario obbligatorio al decesso, compilato in esecuzione delle leggi fiscali,
+dispensa da quello previsto nell’articolo precedente.
 III. ...
 1. ...
 Art. 90
@@ -1256,6 +1253,7 @@ Art. 91
 144
 
 2. ...
+
 3. Grida per beneficio d’inventario
 a) contenuto
 145 1
@@ -1264,6 +1262,12 @@ L’inventario successorale per l’adizione di eredità con beneficio d’inven
 pubblicata dal pretore ad istanza dell’erede legittimato (art. 580 cpv. 1 CC) o del Consiglio di Stato
 in caso di successione vacante (art. 77 della presente legge) e deve contenere:
 a) il nome, cognome e domicilio del defunto e possibilmente la sua paternità e il luogo di origine;
+b) la diffida a tutti i creditori e debitori del defunto, compresi i creditori per fidejussione, di
+notificare per iscritto i loro debiti e crediti, nel termine indicato, alla cancelleria della pretura;
+c) la comminatoria che i crediti non notificati saranno soggetti alle conseguenze previste dall’art.
+590 CC;
+d) l’indicazione del giorno della scadenza.
+
 138
 
 Art. introdotto dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320.
@@ -1283,14 +1287,8 @@ Art. modificato dalla L 24.6.2010; in vigore dal 1.1.2011 - BU 2010, 320; preced
 1971, 267.
 139
 
-b)
-
-la diffida a tutti i creditori e debitori del defunto, compresi i creditori per fidejussione, di
-notificare per iscritto i loro debiti e crediti, nel termine indicato, alla cancelleria della pretura;
-c) la comminatoria che i crediti non notificati saranno soggetti alle conseguenze previste dall’art.
-590 CC;
-d) l’indicazione del giorno della scadenza.
 2L’inventario deve contenere l’indicazione dei crediti e dei debiti da iscrivere d’ufficio ai sensi
+
 dell’articolo 583 CC.
 3Sono dispensati dalla contraddizione i crediti apparenti dai pubblici registri o che risultano già
 inventariati (art. 583 CC).
@@ -1348,6 +1346,11 @@ a) designazione
 Art. 99
 La designazione dei terreni interessati da spostamenti di terreno permanenti (art. 660a
 CCS) avviene a norma della legge sui territori soggetti a pericoli naturali.
+b) nuova determinazione confini
+149
+Art. 99a La determinazione, entro il perimetro della zona in movimento permanente, dei nuovi
+confini a norma dell’art. 660b CCS avviene secondo le disposizioni della legge sul
+raggruppamento e la permuta dei terreni, applicabile per analogia.
 146
 
 Art. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.;
@@ -1356,27 +1359,22 @@ Frase modificata dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366.
 Art. modificato dalla L 14.3.1994; in vigore dal 17.5.1994 - BU 1994, 143. Cfr. art. 99b.
 147
 
-b) nuova determinazione confini
-149
-Art. 99a La determinazione, entro il perimetro della zona in movimento permanente, dei nuovi
-confini a norma dell’art. 660b CCS avviene secondo le disposizioni della legge sul raggruppamento
-e la permuta dei terreni, applicabile per analogia.
 Cose di dominio pubblico
 150
-Art. 99b Le cose senza padrone e quelle di dominio pubblico soggette alla sovranità del Cantone
-sono disciplinate dalla legge sul demanio pubblico e da leggi speciali.
+Art. 99b Le cose senza padrone e quelle di dominio pubblico soggette alla sovranità del
+Cantone sono disciplinate dalla legge sul demanio pubblico e da leggi speciali.
 Le cose appartenenti al demanio pubblico dei Comuni, Patriziati, Consorzi, Parrocchie ed altri enti
 pubblici minori sono disciplinate dalle rispettive leggi organiche e dai regolamenti locali.
 Trasferimento per legge
-Art. 100 I terreni di origine patriziale, o vicinale, che con l’estendersi delle costruzioni e dei traffici
-hanno assunto la destinazione di strade e piazze pubbliche, si intendono trapassati, di diritto, nel
-dominio pubblico di giurisdizione comunale.
+Art. 100 I terreni di origine patriziale, o vicinale, che con l’estendersi delle costruzioni e dei
+traffici hanno assunto la destinazione di strade e piazze pubbliche, si intendono trapassati, di
+diritto, nel dominio pubblico di giurisdizione comunale.
 II. Posa dei termini
 Art. 101 La posa dei termini (669) è di competenza del giudice di pace, riservate le disposizioni
 sull’introduzione del registro fondiario.
 Sorgendo contestazione sulla proprietà, il giudice di pace, se trova che essa eccede per valore la
-sua competenza, ne stende un processo verbale e rimette le parti a proporre le rispettive domande
-al pretore.
+sua competenza, ne stende un processo verbale e rimette le parti a proporre le rispettive
+domande al pretore.
 Capitolo II
 Rapporti di vicinato
 A. Regole edilizie e distanze
@@ -1400,33 +1398,33 @@ Art. 105 Se i fondi non sono allo stesso livello, il muro si presume appartenere
 fondo sostenuto dal muro medesimo (303 § 1 CCT).
 c) per la specie della coltura
 Art. 106 Il muro situato fra un giardino o una vigna ed un altro fondo di diversa natura, è
-presunto di ragione del proprietario del giardino o della vigna, e così del campo o del prato anziché
-del zerbo o del bosco (303 § 2 CCT).
+presunto di ragione del proprietario del giardino o della vigna, e così del campo o del prato
+anziché del zerbo o del bosco (303 § 2 CCT).
 d) per rapporto con altre opere
 Art. 107 Il muro fra due fondi si ritiene del proprietario di quello che è già cinto da altri lati, o di
 quello verso cui sono poste delle morse o altro dei segni indicati nell’art. 104 (303 § 3 CCT).
 e) per dislivello degli edifici
 Art. 108 Se il muro è divisorio di due edifici non egualmente elevati, la parte di muro che
 oltrepassa l’edificio più basso si reputa di ragione del proprietario dell’edificio più elevato,
-149
-
-Art. introdotto dalla L 14.3.1994; in vigore dal 17.5.1994 - BU 1994, 143.
-Corrisponde al vecchio art. 99, modificato dalla L 14.3.1994 - BU 1994, 143; precedenti modifiche: BU
-1969, 153; BU 1987, 221.
-151
-Codice civile del Cantone Ticino del 15.11.1882 - BU 1882, 249.
-150
-
 eccettoché il muro non apparisca fatto in tutta la sua altezza nella primitiva costruzione, salvo
 quanto è disposto nel paragrafo dell’art. 116 (304 CCT).
 3. manutenzione
 Art. 109 Le riparazioni e ricostruzioni del muro comune sono a carico di tutti quelli che vi hanno
 diritto e in proporzione del diritto di ciascuno.
+149
+
+Art. introdotto dalla L 14.3.1994; in vigore dal 17.5.1994 - BU 1994, 143.
+Corrisponde al vecchio art. 99, modificato dalla L 14.3.1994 - BU 1994, 143; precedenti modifiche:
+BU 1969, 153; BU 1987, 221.
+151
+Codice civile del Cantone Ticino del 15.11.1882 - BU 1882, 249.
+150
+
 Potrà tuttavia il comproprietario di un muro comune esimersi dall’obbligo di concorrere alle spese
 delle riparazioni o ricostruzioni, rinunciando al diritto di comunione, purché il muro comune non
 sostenga un edificio di sua spettanza (305 CCT).
-La rinuncia però non libera il rinunciante dall’obbligo delle riparazioni e ricostruzioni cui avesse dato
-causa col fatto proprio.
+La rinuncia però non libera il rinunciante dall’obbligo delle riparazioni e ricostruzioni cui avesse
+dato causa col fatto proprio.
 4. appoggio di fabbriche
 Art. 110 Ogni comproprietario può fabbricare appoggiando ad un muro comune e immettervi
 travi fino alla metà della grossezza del muro.
@@ -1460,8 +1458,8 @@ Art. 115 Ogni comproprietario può far innalzare il muro comune, ma sono a di lu
 dell’innalzamento e le riparazioni pel mantenimento dell’alzata superiore al muro comune (310
 CCT).
 b) se non lo sopporta
-Art. 116 Se il muro comune non è atto a sostenere l’alzamento, quegli che vuol alzare è tenuto a
-farlo ricostruire per intero a sue spese e sul proprio suolo quanto alla maggior grossezza.
+Art. 116 Se il muro comune non è atto a sostenere l’alzamento, quegli che vuol alzare è tenuto
+a farlo ricostruire per intero a sue spese e sul proprio suolo quanto alla maggior grossezza.
 §. Il vicino che non ha contribuito all’alzamento può acquistare la comunione pagando la metà del
 valore così dell’alzamento come della maggior grossezza (311 CCT).
 7. sotto fondazione
@@ -1469,22 +1467,24 @@ Art. 117 Ogni comproprietario del muro comune può, all’oggetto di crearsi il 
 cantina od altro sotterraneo, fare l’escavazione necessaria e spingere le fondamenta del muro
 comune alla profondità che gli è conveniente, prestando però all’altro comproprietario una
 adeguata cauzione per la sicurezza della casa, ossia per il compenso dei danni contingibili in
-causa della suddetta escavazione e pagando questi danni nel caso che si verificassero (312 CCT).
+causa della suddetta escavazione e pagando questi danni nel caso che si verificassero (312
+CCT).
 III. Riparazioni obbligatorie
 Art. 118 Venendo a cadere muri o terrapieni o piante da un fondo più elevato sopra il terreno del
 vicino è obbligo del proprietario di ricostruire i muri, togliere ilmateriale e le piante ed il tutto
-152
-
-Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366.
-
 rimettere per quanto è possibile nel primiero stato, riservata l’azione di danno a norma del diritto
 delle obbligazioni.
 Gli è però lecito, previa partecipazione e mediante indennizzo, di passare sul fondo vicino per
 riporvi il materiale necessario alla riparazione (295 CCT).
+
+152
+
+Art. modificato dalla L 4.6.2012; in vigore dal 10.8.2012 - BU 2012, 366.
+
 IV. Diritto di riposizione
 Art. 119 Al proprietario che non può altrimenti costruire o riparare il proprio muro od edificio, è
-lecito, previa partecipazione e mediante indennità, passare pel fondo del vicino e riporvi il materiale
-necessario durante la costruzione o riparazione (314 CCT e 695 CCS).
+lecito, previa partecipazione e mediante indennità, passare pel fondo del vicino e riporvi il
+materiale necessario durante la costruzione o riparazione (314 CCT e 695 CCS).
 V. Nuove fabbriche
 1. in confine
 a) in genere
@@ -1493,8 +1493,8 @@ confine del fondo altrui, aperto o semplicemente cinto (330 § 1 CCT).
 b) appoggio ad altra fabbrica
 Art. 121 Al muro di stillicidio e senza porte o finestre, piantato sul confine, può il vicino
 appoggiarsi con altra fabbrica, pagando la metà del valore del muro stesso e del terreno su cui è
-piantato, a stima di periti. Il muro diventa comune divisorio, ed allo stesso sono applicabili i disposti
-degli art. 115, 116 e 117 (330 § 4 CCT).
+piantato, a stima di periti. Il muro diventa comune divisorio, ed allo stesso sono applicabili i
+disposti degli art. 115, 116 e 117 (330 § 4 CCT).
 c) riscatto di area intermedia
 Art. 122 Quand’anche non si fabbrichi sul confine, se non si lascia la distanza almeno di un
 metro e mezzo, il vicino può chiedere la comunione del muro e fabbricare sin contro il medesimo,
@@ -1535,15 +1535,13 @@ Art. 127 Queste finestre a luce non possono aprirsi che all’altezza di metri d
 pavimento o suolo della camera che si vuole illuminare, se questa è a pianterreno, e di metri uno e
 cinquanta centimetri al disopra dei pavimenti se essa è ai piani superiori (333 CCT).
 c) maniera
-Art. 128
-
-Le finestre a semplice luce devono essere munite di ferriate o grate di ferro, infisse.
-
+Art. 128 Le finestre a semplice luce devono essere munite di ferriate o grate di ferro, infisse.
 Le aperture delle ferriate non saranno maggiori di dodici centimetri e mezzo; le grate saranno a
 maglia minuta non più larga di due centimetri e mezzo (334 CCT).
 VII. Riduzione delle distanze
 Art. 129 Le distanze stabilite dai precedenti articoli sono ridotte di un quarto ove trattasi di
 veduta obliqua; ove trattasi di vedute laterali sono ridotte della metà (335 CCT).
+
 VIII. Rapporti con l’area pubblica
 Art. 130 Il diritto di costruire edifici in confine a strade e piazze pubbliche o di fare aperture
 prospicienti sulle medesime è soggetto alle sole prescrizioni dei regolamenti edilizi.
@@ -1557,7 +1555,8 @@ terreno, o compatibilmente coi regolamenti edilizi, sulla via pubblica; egli non
 fondo del vicino (336 CCT).
 2. per convenzione
 Art. 132 Può nondimeno essere imposta per convenzione la servitù dello stillicidio, consistente
-nell’obbligo del fondo serviente di ricevere le acque che vi cadono dal fondo dominante (337 CCT).
+nell’obbligo del fondo serviente di ricevere le acque che vi cadono dal fondo dominante (337
+CCT).
 B. Opere di cinta
 (art. 697 CCS)
 I. Norma
@@ -1593,11 +1592,11 @@ Gli alberi situati nella siepe comune appartengono per indiviso ai due proprieta
 può chiedere che siano abbattuti (317 CCT).
 3. siepi vive
 a) distanza
-
 Art. 139 Nessuno può nè piantare nè mantenere siepe viva se non alla distanza di centimetri
 cinquanta dal fondo vicino.
 Per la siepe di gelsi la distanza è di un metro dal confine ed i gelsi devono distare due metri l’uno
 dall’altro (326 CCT).
+
 Le siepi di robinia non si possono piantare che in confine con strade maestre o comunali, con
 pasture pubbliche, con boschi e selve ed altri simili luoghi incolti e lungo le sponde dei fiumi (318
 CCT).
@@ -1605,8 +1604,8 @@ b) manutenzione
 Art. 140 Le siepi vive, escluse quelle di gelsi, devono essere tagliate e rimondate ogni anno,
 onde siano conservate nella distanza ed altezza prescritte e dovranno pure tagliarsi ogni anno i
 rami delle siepi di gelso sporgenti sul fondo del vicino.
-Se ciò non viene eseguito dal proprietario, potranno i vicini, dopo un avviso anche privato, farlo a di
-lui spese.
+Se ciò non viene eseguito dal proprietario, potranno i vicini, dopo un avviso anche privato, farlo a
+di lui spese.
 La siepe viva non può elevarsi più di metri uno e centimetri venticinque dalla superficie del terreno
 più alto.
 Quella dei gelsi potrà alzarsi fino a metri due e cinquanta centimetri (319 CCT).
@@ -1652,11 +1651,11 @@ Con ciò non acquista il diritto di proprietà del canale, ma solo il diritto di
 per lo spurgo e le riparazioni.
 Tale diritto dovrà essere inscritto nel registro fondiario (731 CCS).
 2. presunzione di proprietà
-
 Art. 149 Le rogge, gli acquedotti ecc., quando non consti direttamente da altro titolo, si
 presumono appartenere a chi servono.
 Quando pure non consti diversamente, si presumono avere la ragione di un’arginatura della
 larghezza corrispondente da ambe le parti alla metà della roggia, acquedotto ecc., a pelo d’acqua
+
 ordinaria, e le piantagioni esistenti sopra le arginature appartenere al proprietario della roggia (325
 CCT).
 3. trasferimento
@@ -1690,13 +1689,13 @@ danneggiata o pericolante del suo fondo (294 CCT).
 D. Piantagioni
 I. Distanze
 1. piante di alto fusto
-Art. 155 Non è permesso di piantare o lasciar crescere alberi di alto fusto non fruttiferi e neppure
-roveri, castagni e noci, se non alla distanza di m. 8 dalle abitazioni, orti, giardini e vigne, e di metri
-6 dagli altri fabbricati e fondi coltivi.
+Art. 155 Non è permesso di piantare o lasciar crescere alberi di alto fusto non fruttiferi e
+neppure roveri, castagni e noci, se non alla distanza di m. 8 dalle abitazioni, orti, giardini e vigne, e
+di metri 6 dagli altri fabbricati e fondi coltivi.
 2. piante fruttifere
 Art. 156 Gli altri alberi da frutta, i gelsi e le piante ornamentali di mezz’asta possono essere
-piantati alla distanza di metri 4 dalle abitazioni, orti, giardini e vigne, e di metri 3 dagli altri fabbricati
-e fondi coltivi. Per i peschi basta la distanza di 2 metri.
+piantati alla distanza di metri 4 dalle abitazioni, orti, giardini e vigne, e di metri 3 dagli altri
+fabbricati e fondi coltivi. Per i peschi basta la distanza di 2 metri.
 3. piante di basso fusto
 Art. 157 Gli alberi da frutta di basso fusto, come le spalliere innestate sul cotogno, dolcino o
 biancospino, come pure gli arbusti ornamentali, possono essere piantati fino a mezzo metro dal
@@ -1708,11 +1707,11 @@ per quanto riguarda le pergole in confine.
 Art. 159 Se il fondo vicino è allo stato di bosco o selva, si può piantare ogni sorta di piante fino a
 mezzo metro dal confine, ritenuta la reciprocità in favore del vicino.
 II. Tolleranza decennale
-
 Art. 160 Qualora siano state piantate o lasciate crescere senza diritto delle piante ad una
-distanza minore di quella prevista dai precedenti articoli, ma il vicino danneggiato non vi abbia fatto
-opposizione entro il termine di 10 anni, egli sarà obbligato a tollerare senza indennità. Quando
-l’albero fosse tolto, rinasce il diritto del vicino.
+distanza minore di quella prevista dai precedenti articoli, ma il vicino danneggiato non vi abbia
+fatto opposizione entro il termine di 10 anni, egli sarà obbligato a tollerare senza indennità.
+Quando l’albero fosse tolto, rinasce il diritto del vicino.
+
 III. Rami, radici e frutti
 Art. 161 Il diritto del vicino sui rami, le radici ed i frutti che sporgono sul suo fondo, è regolato
 dall’art. 687 CCS.
@@ -1726,9 +1725,9 @@ in via amministrativa.
 E. Restrizioni di diritto pubblico
 I. ...
 1. ...
-153
-
 Art. 164...
+
+153
 
 2. per sè stanti
 Art. 165 Anche indipendentemente da un piano regolatore, i comuni potranno ottenere tali
@@ -1754,8 +1753,8 @@ sanitaria, contenute nei regolamenti locali, quelle delle leggi e regolamenti sp
 sulle arginature e simili materie di pubblica utilità (702), prevalgono a qualsiasi disposizione di
 diritto privato.
 IV. Consorzi per bonifiche
-Art. 169 La procedura ed il “quorum” prescritto per il raggruppamento dei terreni si applicano per
-analogia anche ad altri consorzi di miglioramento del suolo, correzione di corsi d’acqua (non
+Art. 169 La procedura ed il “quorum” prescritto per il raggruppamento dei terreni si applicano
+per analogia anche ad altri consorzi di miglioramento del suolo, correzione di corsi d’acqua (non
 soggetti alla legge sulle arginature), prosciugamenti, rimboschimenti e simili (703).
 V. Procedura di espropriazione
 Art. 170 Alla cessione di sorgenti, fontane o rivi per servizio di acque potabili, idranti od altre
@@ -1763,15 +1762,15 @@ imprese di pubblica utilità (art. 711) è applicabile la legge cantonale sull�
 pubblica.
 F. Diritti di passaggio
 I. Norme di esercizio Usi locali
+Art. 171 Chi ha il semplice diritto di passo non può passare con bestiame, nè con carro o
+carretto.
+Nel diritto di condur bestie è compreso l’uso dei carretti a mano e nel diritto di passaggio con
+carro, quello del carro a due o più bestie (297 CCT).
+Per quanto non è previsto da questa disposizione è riservato ogni altro uso e regolamento locale.
 153
 
 Art. abrogato dalla L 15.1.1940; in vigore dal 1.1.1941 - BU 1940, 241.
 
-Art. 171 Chi ha il semplice diritto di passo non può passare con bestiame, nè con carro o
-carretto.
-Nel diritto di condur bestie è compreso l’uso dei carretti a mano e nel diritto di passaggio con carro,
-quello del carro a due o più bestie (297 CCT).
-Per quanto non è previsto da questa disposizione è riservato ogni altro uso e regolamento locale.
 Raccolta di funghi bacche e simili
 154
 Art. 171a
@@ -1783,8 +1782,8 @@ Diritti di pegno
 A. Interesse legale
 155
 
-Art. 172 Il tasso massimo dell’interesse per i crediti garantiti da pegno immobiliare è fissato al 10
-(dieci) per cento.
+Art. 172 Il tasso massimo dell’interesse per i crediti garantiti da pegno immobiliare è fissato al
+10 (dieci) per cento.
 B. Pegno immobiliare
 (Art. da 796 a 828 CCS)
 I. Limitazione per gli enti pubblici
@@ -1792,8 +1791,8 @@ I. Limitazione per gli enti pubblici
 Art. 173 Di regola i beni del demanio pubblico, dei comuni, patriziati ed altre corporazioni di
 diritto pubblico non sono soggetti ad ipoteca.
 Eccezionalmente, l’ipoteca può essere consentita dal Consiglio di Stato, nell’interesse dell’ente
-pubblico, quando ciò sia per provvedere i fondi per la costruzione, ampliamento e miglioramenti dei
-beni ipotecati.
+pubblico, quando ciò sia per provvedere i fondi per la costruzione, ampliamento e miglioramenti
+dei beni ipotecati.
 Sono beni del demanio pubblico quelli che sono vincolati ad un servizio pubblico obbligatorio per il
 comune, patriziato o corporazione, come le case scolastiche, o ad un’opera di beneficenza
 pubblica, come gli ospedali.
@@ -1819,12 +1818,16 @@ a) notificazione ai creditori
 Art. 177 L’ufficiale notifica ai creditori iscritti, ai relativi fidejussori ed al proprietario precedente:
 1. la data e la natura del titolo di acquisto;
 2. la qualità e situazione dei beni, come risultano dal titolo stesso;
-3. il prezzo stipulato od il valore che gli sarà dichiarato se si tratta di fondi ceduti a titolo gratuito o
-senza determinazione di prezzo;
+3. il prezzo stipulato od il valore che gli sarà dichiarato se si tratta di fondi ceduti a titolo gratuito
+o senza determinazione di prezzo;
 4. uno stato in tre colonne di tutte le iscrizioni ipotecarie sopra i detti beni, prese contro i
 precedenti proprietari, anteriormente all’acquisto od alla cessione.
 Nella prima colonna sarà dichiarata la data delle inscrizioni, nella seconda il nome e cognome dei
 creditori, nella terza l’importo dei crediti inscritti.
+La notificazione dovrà inoltre contenere l’offerta, in nome del compratore o concessionario, di
+pagare il prezzo od il valore dichiarato ai creditori aventi grado utile, e la dichiarazione di
+acconsentire alla vendita ove ne sia fatta domanda a norma dell’articolo seguente.
+b) domanda di vendita
 154
 
 Art. introdotto dalla L 28.4.1992; in vigore dal 1.1.1995 - BU 1994, 523.
@@ -1834,14 +1837,10 @@ Art. modificato dalla L 25.2.1992; in vigore dal 3.4.1992 - BU 1992, 129; preced
 Art. modificato dalla L 20.6.1989; in vigore dal 10.10.1989 - BU 1989, 265.
 155
 
-La notificazione dovrà inoltre contenere l’offerta, in nome del compratore o concessionario, di
-pagare il prezzo od il valore dichiarato ai creditori aventi grado utile, e la dichiarazione di
-acconsentire alla vendita ove ne sia fatta domanda a norma dell’articolo seguente.
-b) domanda di vendita
-Art. 178 Entro il termine di un mese dalla detta notificazione, qualunque dei creditori inscritti il cui
-credito cogli accessori non sia intieramente coperto dal prezzo o dal valore dichiarato, o qualunque
-dei relativi fidejussori, ha diritto di far vendere i beni all’incanto, purché adempia alle seguenti
-condizioni:
+Art. 178 Entro il termine di un mese dalla detta notificazione, qualunque dei creditori inscritti il
+cui credito cogli accessori non sia intieramente coperto dal prezzo o dal valore dichiarato, o
+qualunque dei relativi fidejussori, ha diritto di far vendere i beni all’incanto, purché adempia alle
+seguenti condizioni:
 1. che la richiesta scritta sia notificata per mezzo di usciere all’ufficiale d’esecuzione;
 2. che sia sottoscritta dal richiedente o dal suo procuratore munito di mandato speciale;
 3. che il richiedente anticipi le spese della successiva procedura.
@@ -1849,8 +1848,8 @@ L’omissione di alcune di queste condizioni produce nullità della richiesta.
 c) graduazione
 Art. 179 Se l’incanto non è domandato nel tempo e nei modi voluti dal precedente articolo, il
 valore dell’immobile rimane definitivamente stabilito nel prezzo stipulato o dichiarato.
-Lo stesso immobile resta liberato dalle ipoteche relative ai crediti che non possono venir soddisfatti
-col detto prezzo.
+Lo stesso immobile resta liberato dalle ipoteche relative ai crediti che non possono venir
+soddisfatti col detto prezzo.
 Riguardo alle altre ipoteche la liberazione avviene a misura del pagamento dei creditori utilmente
 graduati o mediante deposito giudiziale.
 La graduatoria è allestita dall’ufficiale d’esecuzione, previa ingiunzione agli interessati di notificargli
@@ -1869,30 +1868,35 @@ dell’art. 829 CCS.
 La liberazione delle ipoteche a favore del compratore all’incanto ha luogo in conformità dell’art.
 179.
 f) desistenza
-Art. 182 La desistenza del creditore che lo ha richiesto non può impedire l’incanto, eccetto che vi
-annuiscano tutti i creditori inscritti.
+Art. 182 La desistenza del creditore che lo ha richiesto non può impedire l’incanto, eccetto che
+vi annuiscano tutti i creditori inscritti.
 III. Ipoteca legale
 157
 1. Principio
 158
-Art. 183 I crediti di diritto pubblico cantonale a favore dello Stato, dei Comuni, delle corporazioni,
-dei consorzi e di altri enti di diritto pubblico cantonale aventi una relazione particolare con immobili
-siti nel Cantone, sono assistiti da ipoteca legale di diritto pubblico solo se il diritto cantonale lo
-prevede; a meno che esso disponga diversamente, valgono le disposizioni che seguono.
+Art. 183 I crediti di diritto pubblico cantonale a favore dello Stato, dei Comuni, delle
+corporazioni, dei consorzi e di altri enti di diritto pubblico cantonale aventi una relazione particolare
+con immobili siti nel Cantone, sono assistiti da ipoteca legale di diritto pubblico solo se il diritto
+cantonale lo prevede; a meno che esso disponga diversamente, valgono le disposizioni che
+seguono.
 2. Oggetto e iscrizione dell’ipoteca legale
 159
-1L’ipoteca legale sorge unitamente al credito da essa garantito, indipendentemente
+1L’ipoteca
 Art. 183a
-dall’iscrizione nel registro fondiario, e grava l’immobile al quale essa si riferisce. In presenza di più
-immobili, il pegno è collettivo.
+legale sorge unitamente al credito da essa garantito,
+indipendentemente dall’iscrizione nel registro fondiario, e grava l’immobile al quale essa si
+riferisce. In presenza di più immobili, il pegno è collettivo.
 2L’ipoteca legale a garanzia di importi superiori a 1’000 franchi in capitale non è opponibile a terzi
 in buona fede se non è iscritta a registro fondiario entro quattro mesi dall’esigibilità del credito
 garantito, rispettivamente entro due anni dalla sua nascita, conformemente all’articolo 836
 capoverso 2 CC.
-3Per crediti d’imposta garantiti inferiori o pari a 1’000 franchi, non è richiesta l’iscrizione nel registro
-fondiario.
+3Per crediti d’imposta garantiti inferiori o pari a 1’000 franchi, non è richiesta l’iscrizione nel
+registro fondiario.
 4L’ipoteca legale prevale sugli altri pegni solamente nei casi previsti espressamente dalla legge. I
 pegni che prevalgono su tutti gli altri, tra di loro occupano il medesimo rango. Le altre ipoteche
+legali ottengono il grado a dipendenza della loro costituzione; esse avanzano di grado a
+dipendenza dell’estinzione di un diritto reale anteriore.
+3. Effetti
 157
 
 Nota marginale modificata dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
@@ -1902,15 +1906,14 @@ Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467; preced
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
 158
 
-legali ottengono il grado a dipendenza della loro costituzione; esse avanzano di grado a
-dipendenza dell’estinzione di un diritto reale anteriore.
-3. Effetti
 160
-1L’iscrizione dell’ipoteca legale di diritto pubblico non rende imprescrittibile il credito
+
+1L’iscrizione dell’ipoteca legale di diritto pubblico non rende imprescrittibile il
 Art. 183b
-garantito. Per il resto valgono le disposizioni del CC.
+credito garantito. Per il resto valgono le disposizioni del CC.
 2Qualora il debitore non si identifichi con il proprietario del pegno, egli non potrà invocare l’articolo
 41 capoverso 1bis della legge federale dell’11 aprile 1889 sulla esecuzione e sul fallimento.
+
 4. Estinzione
 161
 Art. 183c
@@ -1967,6 +1970,10 @@ Tali istituti sono obbligati a tenere una contabilità da cui risulti il princip
 loro operazione di pegno.
 Il Consiglio di Stato fissa mediante regolamento i requisiti per il rilascio dell'autorizzazione e le
 condizioni per la revoca della stessa, le disposizioni circa l'esercizio del prestito a pegno, le
+esigenze della contabilità e le relative modalità di controllo, la vigilanza da parte del Dipartimento
+competente, le misure disciplinari, la tassa di autorizzazione, per un massimo di fr. 1000.- e la
+168
+tassa annua di esercizio, per un massimo di fr. 500.-.
 160
 
 Art. introdotto dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
@@ -1983,12 +1990,10 @@ Art. abrogato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 467.
 Cpv. modificato dal L 14.1.1925; in vigore dal 30.1.1925 - BU 1925, 19.
 167
 Nota marginale modificata dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+168
+Cpv. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
 161
 
-esigenze della contabilità e le relative modalità di controllo, la vigilanza da parte del Dipartimento
-competente, le misure disciplinari, la tassa di autorizzazione, per un massimo di fr. 1000.- e la
-168
-tassa annua di esercizio, per un massimo di fr. 500.-.
 2. Ricorso
 169
 Art. 187a
@@ -2016,8 +2021,9 @@ Art. 190
 
 II. Provvedimenti d’urgenza
 Art. 191 Così l’attore come il convenuto possono chiedere al pretore delle misure provvisionali,
-in ispecie per la conservazione dello stato di fatto, per la rimozione di un pericolo, per la provvisoria
-continuazione o sospensione dei lavori verso garanzia, o per la prova a futura memoria.
+in ispecie per la conservazione dello stato di fatto, per la rimozione di un pericolo, per la
+provvisoria continuazione o sospensione dei lavori verso garanzia, o per la prova a futura
+memoria.
 Il pretore deve aggiungere alle sue ordinanze provvisionali le sanzioni civili e penali indicate dalle
 circostanze.
 Quando il pretore abbia ordinato il contradditorio sopra una misura provvisionale, tutte le domande
@@ -2050,9 +2056,14 @@ prescritti dalla legge devono essere preceduti da sufficienti pubblicazioni, sec
 dell’affare ed avvengono a mezzo di usciere.
 Quando la vendita esiga l’atto pubblico, l’avviso degli incanti deve aver luogo a mezzo del Foglio
 ufficiale e mediante affissione all’albo del comune dove si trovano i beni e dei due viciniori.
-168
+2. ...
+Art. 197
+169
 
-Cpv. modificato dalla L 30.9.1996; in vigore dal 1.3.1997 - BU 1997, 47.
+174
+
+...
+
 Art. modificato dalla L 24.9.2013; in vigore dal 1.3.2014 - BU 2013, 473; precedente modifica: BU
 1997, 47.
 170
@@ -2063,21 +2074,15 @@ Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 Art. abrogato dalla L 17.2.1971; in vigore dal 1.2.1972 - BU 1971, 267.
 173
 Art. modificato dalla L 24.10.1988; in vigore dal 1.1.1990 - BU 1989, 337.
-169
-
-2. ...
-Art. 197
-
 174
-
-...
+Art. abrogato dalla LF 21.12.1937 (CPS); in vigore dal 1.1.1942 - RS 311.0
 
 III. ...
 Art. 197bis
 
-175
-
 ...
+
+175
 
 TITOLO V
 Disposizioni transitorie
@@ -2113,8 +2118,8 @@ III. Diritti successori fra i coniugi
 1. in genere
 Art. 202 I diritti di successione attribuiti al coniuge superstite dagli art. da 402 a 404 del Codice
 civile ticinese non sono considerati come attinenti al regime dei beni matrimoniali.
-Di conseguenza i diritti successori del coniuge superstite, nel caso di morte di uno dei coniugi dopo
-il 31 dicembre 1911, saranno regolati dalle disposizioni del Codice civile svizzero (462).
+Di conseguenza i diritti successori del coniuge superstite, nel caso di morte di uno dei coniugi
+dopo il 31 dicembre 1911, saranno regolati dalle disposizioni del Codice civile svizzero (462).
 2. imputazione dei lucri dotali, ecc
 Art. 203 Se tuttavia esiste fra i coniugi un contratto dotale od altra convenzione matrimoniale, i
 quali spieghino i loro effetti anche dopo l’entrata in vigore del CCS, il coniuge superstite deve
@@ -2129,17 +2134,17 @@ municipalità da parte del curatore.
 In tutti i casi previsti dall’art. 290 CCS, la delegazione tutoria si fa consegnare un inventario della
 sostanza dei figli.
 Il Consiglio di Stato provvederà per l’esecuzione di questo articolo.
-174
+B. Diritti reali ed ipoteche preesistenti
 
-Art. abrogato dalla LF 21.12.1937 (CPS); in vigore dal 1.1.1942 - RS 311.0
-Art. abrogato dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415; introdotto dal DL 15.6.1937 BU 1937, 205.
+175
+
+Art. abrogato dalla L 9.11.1992; in vigore dal 22.12.1992 - BU 1992, 415; introdotto dal DL 15.6.1937
+- BU 1937, 205.
 176
 Art. modificato dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
 177
 Art. introdotto dalla L 23.11.1987; in vigore dal 1.5.1988 - BU 1988, 125.
-175
 
-B. Diritti reali ed ipoteche preesistenti
 Art. 205
 
 178
@@ -2149,9 +2154,9 @@ Art. 205
 Riscatto
 179
 Art. 206 Qualora una parte di edificio non abbia i requisiti dell’art. 712 b del Codice civile
-svizzero, abbia inoltre un valore di poca entità e rappresenti per il suo proprietario un’utilità minima,
-il proprietario della parte principale può domandarne all’ufficiale del registro fondiario il riscatto al
-giusto valore.
+svizzero, abbia inoltre un valore di poca entità e rappresenti per il suo proprietario un’utilità
+minima, il proprietario della parte principale può domandarne all’ufficiale del registro fondiario il
+riscatto al giusto valore.
 L’ufficiale del registro fondiario decide dopo aver fatto allestire, se necessario, i piani dal geometra
 e dopo aver proceduto ad un esperimento di conciliazione. La decisione dell’ufficiale del registro
 fondiario può essere impugnata entro 30 giorni davanti al Pretore che giudica secondo la
@@ -2167,13 +2172,13 @@ essere costituiti secondo il CCS, come l’anticresi, il livello e le piantagion
 Tit. fin.), sono mantenuti fino alla loro estinzione e regolati, in difetto di titolo, secondo la
 consuetudine.
 2. loro iscrizione
-Art. 208 Tutti questi diritti devono essere menzionati nel registro fondiario e nei registri provvisori
-equipollenti, sia d’officio, sia a richiesta di parte, senza di che non sono opponibili ai terzi di buona
-fede (45 cpv. 1 Tit. fin.).
+Art. 208 Tutti questi diritti devono essere menzionati nel registro fondiario e nei registri
+provvisori equipollenti, sia d’officio, sia a richiesta di parte, senza di che non sono opponibili ai
+terzi di buona fede (45 cpv. 1 Tit. fin.).
 I. Censi
 Art. 209 I titoli di censo (art. 810 ss. del CCT) dovranno essere convertiti, entro cinque anni
-dall’entrata in vigore del CCS, in rendita fondiaria ad istanza dell’una o dell’altra parte, senza di che
-il credito corrispondente alla rendita capitalizzata al 4 per cento perderà la garanzia sui fondi
+dall’entrata in vigore del CCS, in rendita fondiaria ad istanza dell’una o dell’altra parte, senza di
+che il credito corrispondente alla rendita capitalizzata al 4 per cento perderà la garanzia sui fondi
 gravanti (33 Tit. fin.).
 Questa rendita fondiaria non è soggetta alla limitazione del valore del pegno (848) della quale
 circostanza sarà fatta speciale menzione sul nuovo titolo.
@@ -2182,15 +2187,16 @@ II. Servitù preesistenti
 Art. 210 Le servitù che potevano acquistarsi per prescrizioni a norma della legge anteriore, ma
 che non lo possono sotto l’impero del CCS, sono mantenute solo in quanto la prescrizione si fosse
 compiuta prima dell’entrata in vigore del medesimo.
-§. Tuttavia, se esse si riferiscono a costruzioni di aperture eseguite senza che il vicino danneggiato
-vi abbia fatto opposizione entro un congruo termine, benché fossero riconoscibili, il giudice potrà,
-se le circostanze lo esigono, accordare mediante equa indennità, al possessore di buona fede il
-riconoscimento del diritto posseduto, a titolo di servitù.
+§. Tuttavia, se esse si riferiscono a costruzioni di aperture eseguite senza che il vicino
+danneggiato vi abbia fatto opposizione entro un congruo termine, benché fossero riconoscibili, il
+giudice potrà, se le circostanze lo esigono, accordare mediante equa indennità, al possessore di
+buona fede il riconoscimento del diritto posseduto, a titolo di servitù.
 Questa norma vale anche per i diritti di passo, di acquedotto e simili, per l’esercizio dei quali
 esistono delle opere visibili e permanenti.
 2. piantagioni
-Art. 211 Gli oppi, i peschi e i salici innestati piantati alla distanza dell’art. 326 CCT, anteriormente
-all’entrata in vigore della presente legge, potranno essere conservati ma non sostituiti.
+Art. 211 Gli oppi, i peschi e i salici innestati piantati alla distanza dell’art. 326 CCT,
+anteriormente all’entrata in vigore della presente legge, potranno essere conservati ma non
+sostituiti.
 III. Ipoteche preesistenti
 1. in genere
 Art. 212 Le iscrizioni ipotecarie valevoli esistenti al 31 dicembre 1911 conserveranno la loro
@@ -2201,6 +2207,7 @@ obbligazioni ipotecarie rappresentanti delle quote determinate in un prestito ip
 parificate in genere ai titoli di prestito con garanzia immobiliare disciplinati dagli art. 875 CCS e
 181
 seguenti con le conseguenze previste dall’art. 33 del titolo finale del Codice stesso
+
 178
 
 Art. abrogato dalla L 20.4.1966; in vigore dal 1.7.1966 - BU 1966, 365.
