@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20130401-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,15 @@ relative au traitement de données personnelles
 142.314
 
 (Ordonnance 3 sur l’asile, OA 3)
-du 11 août 1999 (Etat le 1er avril 2013)
+du 11 août 1999 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile (LAsi)1,
 arrête:
-Art. 12
 
 Champ d’application
+
+Art. 12
 
 1 La présente ordonnance est applicable dans la mesure où les accords d’association
 
@@ -35,12 +36,12 @@ Art. 1a3
 Systèmes d’information
 (art. 96 et 99a à 102 LAsi; art. 2 LDEA4)
 
-L’Office fédéral des migrations (ODM) exploite les systèmes d’information suivants
-dans le cadre de l’exécution de ses tâches légales:
+Le Secrétariat d’Etat aux migrations (SEM)5 exploite les systèmes d’information
+suivants dans le cadre de l’exécution de ses tâches légales:
 a.
 
 le système d’information central sur la migration (SYMIC) conformément à
-l’ordonnance SYMIC du 12 avril 20065;
+l’ordonnance SYMIC du 12 avril 20066;
 
 b.
 
@@ -70,10 +71,6 @@ h.
 
 la banque de données LINGUA;
 
-i.
-
-le système d’information destiné aux centres d’enregistrement et de procédure et aux logements dans les aéroports (MIDES);
-
 RO 1999 2351
 1
 RS 142.31
@@ -88,18 +85,27 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1e
 LF du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et
 de l’asile (RS 142.51).
 5
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+6
 RS 142.513
 
 142.314
-j.
 
 Migration
 
-le système d’information AURORA visé à l’art. 12 de l’ordonnance du
-11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers6;
+i.
 
-k.7 la banque de données sur le pool d’interprètes (DOPO).
-Art. 1b8
+le système d’information destiné aux centres d’enregistrement et de procédure et aux logements dans les aéroports (MIDES);
+
+j.
+
+le système d’information AURORA visé à l’art. 12 de l’ordonnance du
+11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers7;
+
+k.8 la banque de données sur le pool d’interprètes (DOPO).
+Art. 1b9
 
 Banque de données Artis
 
@@ -110,12 +116,12 @@ sur les pays de provenance des requérants d’asile.
 
 ne provenant pas d’une source publique contient des noms de personnes, il est rendu
 anonyme avant d’être saisi dans la banque de données.
-3 Tous les collaborateurs de l’ODM et du Tribunal administratif fédéral ont accès
+3 Tous les collaborateurs du SEM et du Tribunal administratif fédéral ont accès aux
 
-aux données.
-4 L’ODM
+données.
+4 Le
 
-peut rendre accessibles, par une procédure d’appel, les informations
+SEM peut rendre accessibles, par une procédure d’appel, les informations
 contenues dans Artis:
 a.
 
@@ -130,30 +136,29 @@ c.
 
 aux autorités d’Etats étrangers et aux organisations internationales avec lesquelles la Suisse entretient un échange institutionnalisé d’informations.
 
-Art. 1c9
+Art. 1c10
 
 Administration des prêts
 
 1 L’administration des prêts recense les prêts accordés aux réfugiés reconnus.
-2 Les collaborateurs de l’ODM chargés de l’administration des prêts ont accès aux
+2 Les collaborateurs du SEM chargés de l’administration des prêts ont accès aux
 
 données.
-Art. 1d10
+Art. 1d11
 
 Collection de documents judiciaires turcs
 
-1 La collection de documents judiciaires turcs est une banque de données de référen-
+1 La collection de documents judiciaires turcs est une banque de données de réfé-
 
-ce comportant les documents judiciaires turcs qui ont été présentés par des requérants d’asile et dont l’authenticité a été confirmée.
-2 Les collaborateurs de l’ODM spécialisés dans l’analyse de documents judiciaires
+rence comportant les documents judiciaires turcs qui ont été présentés par des requérants d’asile et dont l’authenticité a été confirmée.
+2 Les collaborateurs du SEM spécialisés dans l’analyse de documents judiciaires ont
 
-ont accès aux données.
-
-6
+accès aux données.
 7
 8
 9
 10
+11
 
 2
 
@@ -171,27 +176,26 @@ Introduit par le ch. I 5 de l’O du 22 oct. (Schengen et Dublin), en vigueur de
 
 O 3 sur l’asile
 
-Art. 1e11
+Art. 1e12
 
 Banque de données Finasi
 
 1 La banque de données Finasi contient les données nécessaires au versement des
 
 forfaits conformément aux art. 20, 22, 24, 26, 28 et 31 de l’ordonnance 2 du 11 août
-1999 sur l’asile (OA 2)12 et à l’art. 18 de l’ordonnance du 24 octobre 2007 sur
-l’intégration des étrangers (OIE)13.
+1999 sur l’asile (OA 2)13 et à l’art. 18 de l’ordonnance du 24 octobre 2007 sur
+l’intégration des étrangers (OIE)14.
 2 Y figurent les données personnelles de requérants d’asile, de personnes admises à
 
 titre provisoire, de réfugiés et d’apatrides, à savoir leurs nom, prénom, date de
 naissance, nationalité, activité lucrative, numéro personnel, numéro d’assuré AVS et
-numéro OFS de leur commune de domicile.14
+numéro OFS de leur commune de domicile.15
 3 Ces données sont conservées pendant trois ans à des fins de contrôle. Ensuite,
 
 lorsque les Archives fédérales les jugent sans valeur archivistique, elles sont effacées.
-4 Les collaborateurs de l’ODM chargés du versement des forfaits ont accès aux
+4 Les collaborateurs du SEM chargés du versement des forfaits ont accès aux données.
 
-données.
-Art. 1f15
+Art. 1f16
 
 Banque de données sur les cas médicaux
 
@@ -199,19 +203,19 @@ Banque de données sur les cas médicaux
 
 sions concernant les cas médicaux. Elle permet la mise en place d’une procédure
 uniforme pour le traitement des cas médicaux.
-2 Les collaborateurs de l’ODM chargés des cas médicaux ont accès aux données.
+2 Les collaborateurs du SEM chargés des cas médicaux ont accès aux données.
 
-Art. 1g16
+Art. 1g17
 
 Banque de données Aide au retour individuelle
 
 1 La banque de données «Aide au retour individuelle» contient le décompte des
 
 sommes versées aux requérants au titre de l’aide au retour individuelle.
-2 Les collaborateurs de l’ODM chargés de la surveillance en matière d’aide au retour
+2 Les collaborateurs du SEM chargés de la surveillance en matière d’aide au retour
 
 individuelle et de son évaluation ont accès à cette banque de données.
-Art. 1h17
+Art. 1h18
 
 Banque de données LINGUA
 
@@ -220,19 +224,19 @@ Banque de données LINGUA
 d’asile pour lesquels une expertise LINGUA a été établie. Le contenu de l’expertise
 ne figure pas dans la banque de données.
 
-11
 12
 13
 14
 15
 16
 17
+18
 
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 RS 142.312
 RS 142.205
-Nouvelle teneur selon le ch. III de l’O du 7 déc. 2012, en vigueur depuis le 1er avril 2013
+Nouvelle teneur selon le ch. III de l’O du 7 déc. 2012, en vigueur depuis le 1er avr. 2013
 (RO 2012 6951).
 Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -247,10 +251,10 @@ Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigue
 
 Migration
 
-2 Ont accès à cette banque de données tous les collaborateurs de l’ODM travaillant
+2 Ont accès à cette banque de données tous les collaborateurs du SEM travaillant au
 
-au sein de l’unité LINGUA.
-Art. 1i18
+sein de l’unité LINGUA.
+Art. 1i19
 
 Système d’information MIDES
 (art. 99a, al. 3, 99b, 99c et 99d, al. 1, LAsi)
@@ -260,12 +264,12 @@ personnes à protéger.
 2 L’annexe 5 définit l’ensemble des données contenues dans MIDES, les niveaux
 
 d’accès et les autorisations de traitement des données.
-3 L’ODM fixe dans un règlement de traitement en particulier les mesures organisa-
+3 Le SEM fixe dans un règlement de traitement en particulier les mesures organisa-
 
 tionnelles et techniques à prendre pour éviter le traitement non autorisé des données
 et règle la journalisation automatique du traitement des données et la sécurité des
 données.
-Art. 1j19
+Art. 1j20
 
 Banque de données DOPO
 
@@ -290,16 +294,16 @@ suivantes:
 4. les experts LINGUA, et
 5. les collaborateurs LINGUA chargés des auditions.
 
-2 Ont accès à ces données les collaborateurs de l’ODM qui sont chargés de planifier
+2 Ont accès à ces données les collaborateurs du SEM qui sont chargés de planifier et
 
-et de mener les auditions, ainsi que de verser les rémunérations conformément à
-l’al. 1, let. c.
+de mener les auditions, ainsi que de verser les rémunérations conformément à l’al. 1,
+let. c.
 3 Les personnes suivantes peuvent accéder uniquement à leurs propres plans d’inter-
 
 vention:
 
-18
 19
+20
 
 4
 
@@ -343,7 +347,7 @@ b.
 le système d’information concernant le personnel de l’administration fédérale BV PLUS pour prélever les données nécessaires au versement des
 rémunérations conformément à l’al. 1, let. c.
 
-Art. 220
+Art. 221
 
 Interdiction de communiquer des données
 (art. 97, al. 1 et 2 LAsi)
@@ -351,8 +355,9 @@ Interdiction de communiquer des données
 Les autorités fédérales et cantonales qui envisagent de communiquer à l’Etat
 d’origine ou de provenance des données relatives à un requérant d’asile, un réfugié
 reconnu ou une personne à protéger résidant en Suisse doivent au préalable s’assurer
-auprès de l’ODM que la demande d’asile a été rejetée en première instance ou
-qu’une décision de non-entrée en matière a été rendue ou encore que la communication de ces données ne met en danger ni l’intéressé ni ses proches.
+auprès du SEM que la demande d’asile a été rejetée en première instance ou qu’une
+décision de non-entrée en matière a été rendue ou encore que la communication de
+ces données ne met en danger ni l’intéressé ni ses proches.
 Art. 3
 
 Communication de données en vue d’obtenir des documents
@@ -362,16 +367,16 @@ de voyage
 S’il s’avère nécessaire de transmettre les empreintes digitales d’une personne à son
 Etat d’origine ou de provenance aux fins d’assurer l’exécution du renvoi, il ne doit
 pas transparaître que la personne concernée a déposé une demande d’asile en Suisse.
-Art. 421
+Art. 422
 
 Collaboration avec des autorités de poursuite pénale
 (art. 98a LAsi)
 
 Lorsqu’il y a de sérieuses raisons de soupçonner un crime aux termes de l’art. 1,
-par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés22,
-l’ODM transmet aux autorités de poursuite pénale compétentes les informations et
+par. F, let. a et c, de la Convention du 28 juillet 1951 relative au statut des réfugiés23,
+le SEM transmet aux autorités de poursuite pénale compétentes les informations et
 les moyens de preuve dont il dispose.
-Art. 523
+Art. 524
 
 Données biométriques
 (art. 98b LAsi)
@@ -381,10 +386,10 @@ Données biométriques
 tés compétentes peuvent relever les données biométriques suivantes:
 a.
 
-20
 21
 22
 23
+24
 
 empreintes digitales;
 
@@ -407,13 +412,13 @@ photographies.
 
 2 L’accès aux données énumérées à l’al. 1 est réglementé à l’annexe 1 de l’ordon-
 
-nance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)24. Les données biométriques sont enregistrées dans le Système
+nance du 12 avril 2006 sur le système d’information central sur la migration (ordonnance SYMIC)25. Les données biométriques sont enregistrées dans le Système
 automatique d’identification des empreintes digitales (AFIS), lequel ne contient
 aucune donnée sur la personne.
-Art. 625
+Art. 626
 
 Relevé et traitement des données biométriques
-(art. 99 LAsi et art. 13, al. 2, LDEA26)
+(art. 99 LAsi et art. 13, al. 2, LDEA27)
 
 1 Aucune donnée biométrique concernant des enfants de moins de 14 ans accompa-
 
@@ -425,29 +430,29 @@ gnés de l’un de leurs parents ne sera relevée.
 
 dans les cantons leur sont soumises, les autorités compétentes sur place relèvent les
 données biométriques.
-4 Lorsque la requête émane d’un détenu, l’ODM demande à l’Office fédéral de la
+4 Lorsque la requête émane d’un détenu, le SEM demande à l’Office fédéral de la
 
 police (fedpol) le formulaire dactyloscopique établi par la police. Il y appose un
 numéro de contrôle de la procédure d’asile avant de le renvoyer à fedpol en vue d’un
 enregistrement séparé comme formulaire d’asile.
-5 L’ODM peut charger des entreprises privées de relever et de traiter des données
+5 Le SEM peut charger des entreprises privées de relever et de traiter des données
 
 biométriques dans les centres d’enregistrement et dans les aéroports, dans la mesure
 où ces entreprises peuvent garantir qu’elles respecteront les dispositions relatives à
 la protection des données.
-6 L’ODM met à la disposition des services de police chargés d’une enquête les
+6 Le SEM met à la disposition des services de police chargés d’une enquête les
 
 données biométriques dont il dispose, si cela s’avère nécessaire pour élucider des
-délits. Les services de police ne sont habilités à transmettre ces données à des autorités étrangères qu’avec l’accord de l’ODM.
+délits. Les services de police ne sont habilités à transmettre ces données à des autorités étrangères qu’avec l’accord du SEM.
 7 Lorsque les données biométriques relevées par des services de police étrangers
 
-(INTERPOL) concordent avec celles enregistrées par l’ODM, ce dernier décide, en
+(INTERPOL) concordent avec celles enregistrées par le SEM, ce dernier décide, en
 vertu de l’art. 97, al. 1, LAsi, s’il est licite de transmettre les résultats à des autorités
 étrangères.
 
-24
 25
 26
+27
 
 6
 
@@ -460,10 +465,10 @@ RS 142.51
 
 O 3 sur l’asile
 
-Art. 6a27
+Art. 6a28
 
-Communication de données personnelles à un Etat non lié
-par un des accords d’association à Dublin
+Communication de données personnelles à un Etat non lié par un des
+accords d’association à Dublin
 (art. 102c, al. 3 et 4, LAsi)
 
 Il y a protection adéquate de la personne concernée au sens de l’art. 102c, al. 3, LAsi
@@ -512,60 +517,117 @@ la sécurité des données est garantie;
 
 k.
 
-la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière illicite.
+la personne concernée a le droit de saisir en justice une autorité indépendante si elle estime que ses données personnelles ont été traitées de manière
+illicite.
 
-Art. 7 et 828
+Art. 6b29
+
+Communication de données à un Etat Dublin
+
+1 Dans le cadre de l’application des accords d’association à Dublin30, avant de
+
+transférer un requérant d’asile vers l’Etat responsable lié par un de ces accords (Etat
+Dublin), le SEM doit transmettre à cet Etat les données suivantes:
+
+28
+29
+
+30
+
+Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
+12 déc. 2008 (RO 2008 5421).
+Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
+(RO 2015 1849).
+Les accords d’association à Dublin sont mentionnés à l’annexe 4.
+
+7
+
+142.314
+
+Migration
+
+a.
+
+les données personnelles mentionnées à l’annexe VI du règlement (CE)
+n° 1560/200331; et
+
+b.
+
+pour les personnes qui nécessitent des soins médicaux ou un traitement, les
+informations concernant leur état de santé physique et psychique conformément à l’annexe IX du règlement (CE) n° 1560/2003.
+
+2 Les informations de l’al. 1, let. b, peuvent être transmises uniquement entre profes-
+
+sionnels de la santé ou personnes soumises à un secret professionnel équivalent et
+seulement avec le consentement exprès de la personne concernée ou de son représentant. Si la personne concernée n’est pas en mesure de donner son consentement
+pour des raisons physiques ou légales, des données la concernant peuvent exceptionnellement être transmises sans son consentement exprès si la protection de ses
+intérêts vitaux ou de ceux d’un tiers l’exige.
+3 La procédure est régie par les art. 31 et 32 du règlement (UE) n° 604/201332 et les
+
+art. 8, par. 3, et 15a du règlement (CE) n° 1560/2003.
+Art. 7 et 833
 Art. 9
 
 Communication dans des cas particuliers
 
-1 Dans des cas particuliers, l’ODM peut communiquer aux autorités de la Confédé-
+1 Dans des cas particuliers, le SEM peut communiquer aux autorités de la Confédé-
 
 ration, des cantons et des communes ainsi qu’à des organisations privées, les données personnelles dont elles ont besoin pour s’acquitter de leurs tâches légales.
 2 D’une manière générale, les données personnelles ne sont pas communiquées aux
 
 particuliers. A titre exceptionnel, l’adresse d’une personne peut être communiquée
 lorsque la personne requérante est à même de prouver qu’elle en a besoin pour exercer des droits lui revenant ou pour défendre d’autres intérêts dignes de protection.
-
-27
-28
-
-Introduit par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5421).
-Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
-central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-
-7
-
-142.314
 Art. 10
-
-Migration
 
 Communication de listes
 
-1 L’ODM peut communiquer des listes comportant des données personnelles aux
+1 Le SEM peut communiquer des listes comportant des données personnelles aux
 
 autorités de la Confédération, des cantons et des communes ainsi qu’à des organisations privées si elles en ont besoin pour l’accomplissement de leurs tâches légales et que le traitement auquel procède l’autorité requérante est compatible avec
 l’objectif défini en la matière par la loi.
+
+31
+
+32
+
+33
+
+8
+
+R (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités
+d’application du R (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de
+détermination de l’État membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers,
+JO L 222 du 5.9.2003, p. 3; règlement modifié en dernier lieu par le R (UE) n° 118/2014,
+JO L 39 du 8.2.2014, p. 1.
+R (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les
+critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une
+demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
+Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+
+142.314
+
+O 3 sur l’asile
+
 2 La communication de listes comportant des données personnelles à des particuliers
 
 n’est pas autorisée.
-Art. 1129
+Art. 1134
 Art. 12
 
 Sécurité des données
 
-1 L’ODM prend les mesures organisationnelles et techniques appropriées confor-
+1 Le SEM prend les mesures organisationnelles et techniques appropriées confor-
 
 mément aux dispositions sur la protection des données pour prévenir la perte, la
 falsification, la destruction et le traitement non autorisé des données.
-2 …30
+2 …35
 3 Lors du transport ou de la transmission des données personnelles, il y a lieu de
 
 s’assurer qu’il n’est pas possible de les lire, de les copier, de les modifier ou de les
 effacer sans autorisation.
-4 et 5 …31
+4 et 5 …36
 
 Art. 13
 
@@ -576,39 +638,32 @@ Art. 14
 
 Statistiques, planification et recherche
 
-1 …32
-2 L’ODM peut communiquer aux autorités, aux universités et à leurs instituts ainsi
+1 …37
+2 Le SEM peut communiquer aux autorités, aux universités et à leurs instituts ainsi
 
 qu’à des organisations privées des données personnelles à des fins relevant de la
 recherche et de la planification. Le nom des personnes concernées ne doit pas être
 fourni, dans la mesure où le but du traitement le permet. Les résultats doivent être
-publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment de l’ODM.
-
-29
-30
-31
-32
-
-8
-
-Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
-central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
-central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
-central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
-central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-
-142.314
-
-O 3 sur l’asile
-
+publiés de façon qu’il soit impossible de déterminer qui sont les personnes concernées. La transmission de ces données n’est licite qu’avec l’assentiment du SEM.
 Art. 15
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
+
+34
+35
+36
+37
+
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
+central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
 
 9
 
@@ -616,13 +671,13 @@ La présente ordonnance entre en vigueur le 1er octobre 1999.
 
 Migration
 
-Annexes 1 et 233
+Annexes 1 et 238
 
-33
+38
 
 10
 
-Abrogées par le ch. 5 de l’annexe 3 à l’O du 12 avril 2006 sur le système d’information
+Abrogées par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
 central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
 
 O 3 sur l’asile
@@ -631,9 +686,9 @@ O 3 sur l’asile
 Annexe 3
 
 Modification du droit en vigueur
-…34
+…39
 
-34
+39
 
 Les mod. peuvent être consultées au RO 1999 2351.
 
@@ -643,17 +698,17 @@ Les mod. peuvent être consultées au RO 1999 2351.
 
 Migration
 
-Annexe 435
+Annexe 440
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-35
-36
-37
-38
-39
+40
+41
+42
+43
+44
 
 12
 
@@ -662,7 +717,7 @@ a.
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)36;
+Etat membre ou en Suisse (AAD)41;
 
 b.
 
@@ -670,21 +725,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège37;
+d’asile introduite en Suisse, en Islande ou en Norvège42;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse38;
+présentée dans un Etat membre ou en Suisse43;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse39.
+Membre ou en Suisse44.
 
 Introduite par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -697,11 +752,11 @@ RS 0.142.395.141
 
 O 3 sur l’asile
 
-Annexe 540
+Annexe 545
 (art. 1i)
 
-Niveaux d’accès et autorisations de traitement des données
-dans le système d’information MIDES
+Niveaux d’accès et autorisations de traitement des données dans
+le système d’information MIDES
 Légende
 Niveaux d’accès:
 A:
@@ -712,10 +767,7 @@ B:
 
 Traiter
 
-Vide:
-
-Pas d’accès
-
+Vide: Pas d’accès
 Unités organisationnelles:
 AFIS:
 
@@ -726,9 +778,13 @@ Flupo:
 
 Police aéroportuaire
 
-ODM:
+Sécurité:
 
-Office fédéral des migrations
+Collaborateurs externes du domaine Sécurité
+
+SEM:
+
+Secrétariat d’Etat aux migrations
 
 – I:
 
@@ -766,11 +822,7 @@ Domaine Saisie et mise à jour des données
 
 Domaine Analyses linguistiques
 
-Sécurité:
-
-Collaborateurs externes du domaine Sécurité
-
-40
+45
 
 Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5775).
@@ -802,11 +854,12 @@ Deuxième langue
 Etat civil
 Représentant légal
 Personne de confiance
+
 14
 
-ODM
+SEM
 
-Partenaires de l’ODM
+Partenaires du SEM
 
 I
 
@@ -1036,9 +1089,9 @@ O 3 sur l’asile
 
 Champs de données MIDES
 
-ODM
+SEM
 
-Partenaires de l’ODM
+Partenaires du SEM
 
 I
 
@@ -1126,17 +1179,21 @@ Date prévue pour le transfert
 Transfert effectué
 Lieu avant transfert
 Date du transfert
+Date d’arrivée du transfert
 
 B
 B
 B
 B
-
-B
-B
-B
 B
 
+B
+B
+B
+B
+B
+
+A
 A
 A
 A
@@ -1226,12 +1283,15 @@ A
 A
 A
 A
-
-A
-A
-A
 A
 
+A
+A
+A
+A
+A
+
+A
 A
 A
 A
@@ -1241,7 +1301,9 @@ B
 B
 B
 B
+B
 
+A
 A
 A
 A
@@ -1257,9 +1319,9 @@ Migration
 
 Champs de données MIDES
 
-ODM
+SEM
 
-Partenaires de l’ODM
+Partenaires du SEM
 
 I
 
@@ -1267,13 +1329,10 @@ II
 
 III
 
-Date d’arrivée du transfert
 Remarque transfert
 
 B
-B
 
-B
 B
 
 Disparition
@@ -1297,6 +1356,7 @@ Synchronisation SYMIC
 Possible affaire SYMIC
 Date de l’événement (audition)
 Genre de règlement
+Date du règlement
 16
 
 IV
@@ -1306,25 +1366,24 @@ V
 VI
 
 A
-A
-
-A
-A
-
-B
 
 A
 
 B
-B
-B
-B
+
+A
 
 B
 B
 B
 B
 
+B
+B
+B
+B
+
+B
 B
 B
 B
@@ -1346,15 +1405,11 @@ Sécurité
 Encadrement
 
 A
-A
 
-A
 A
 
 B
-B
 
-A
 A
 
 A
@@ -1419,6 +1474,7 @@ B
 B
 B
 B
+B
 
 A
 A
@@ -1428,14 +1484,6 @@ A
 A
 A
 A
-
-A
-A
-A
-A
-A
-A
-A
 A
 
 A
@@ -1446,7 +1494,19 @@ A
 A
 A
 A
+A
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
 A
 A
 A
@@ -1464,9 +1524,9 @@ O 3 sur l’asile
 
 Champs de données MIDES
 
-ODM
+SEM
 
-Partenaires de l’ODM
+Partenaires du SEM
 
 I
 
@@ -1474,7 +1534,6 @@ II
 
 III
 
-Date du règlement
 Type d’annulation
 Date de l’annulation
 Désactivation de l’annulation
@@ -1490,7 +1549,6 @@ B
 B
 B
 B
-B
 
 B
 B
@@ -1499,9 +1557,7 @@ B
 B
 B
 B
-B
 
-A
 A
 A
 A
@@ -1534,22 +1590,27 @@ A
 A
 A
 
+B
+B
+B
+B
+
+B
+B
+B
+B
+
+A
+A
+A
+A
+
 6. Décisions de non-entrée en matière/Gestion des délais
 Date de notification NEM
 Ultime délai de recours
 Date de la disparition
-
-B
-B
-B
-
-B
-B
-B
-
-A
-A
-A
+Date d’entrée du recours au Tribunal administratif fédéral
+(TAF)
 
 17
 
@@ -1566,9 +1627,7 @@ A
 A
 A
 A
-A
 
-A
 A
 A
 A
@@ -1583,7 +1642,9 @@ B
 A
 A
 A
+A
 
+A
 A
 A
 A
@@ -1613,15 +1674,15 @@ A
 A
 A
 A
+
+B
+B
+B
+
+B
+B
+B
 A
-
-B
-B
-B
-
-B
-B
-B
 A
 A
 A
@@ -1634,9 +1695,9 @@ Migration
 
 Champs de données MIDES
 
-ODM
+SEM
 
-Partenaires de l’ODM
+Partenaires du SEM
 
 I
 
@@ -1644,8 +1705,10 @@ II
 
 III
 
-B
+Date pour l’arrêt du TAF
+Entrée en force de l’arrêt du TAF
 
+B
 B
 
 B
@@ -1658,6 +1721,14 @@ Langue de l’audition
 Indications sur la feuille d’information
 Indications sur la représentation légale
 Indications sur l’interprète
+
+B
+B
+B
+B
+B
+B
+
 1. Identité
 Clan/tribu/caste
 Nom de jeune fille
@@ -1667,11 +1738,19 @@ Deuxième nationalité
 Nationalité à la naissance
 Code de provenance
 Etat civil depuis:
+Indications sur le partenaire
+Religion
 
-Date d’entrée du recours au Tribunal administratif fédéral
-(TAF)
-Date pour l’arrêt du TAF
-Entrée en force de l’arrêt du TAF
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
 18
 
@@ -1688,17 +1767,6 @@ VIII IX
 Flupo
 
 A
-
-A
-
-A
-
-A
-
-B
-B
-
-A
 A
 
 A
@@ -1709,13 +1777,6 @@ A
 
 A
 A
-
-B
-B
-B
-B
-B
-B
 
 A
 A
@@ -1752,15 +1813,8 @@ B
 B
 B
 
-B
-B
-B
-B
-B
-B
-B
-B
-
+A
+A
 A
 A
 A
@@ -1778,16 +1832,22 @@ A
 A
 A
 A
-
-A
-A
-A
-A
-A
-A
 A
 A
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
 B
 B
 B
@@ -1797,6 +1857,8 @@ B
 B
 B
 
+B
+B
 B
 B
 B
@@ -1818,8 +1880,6 @@ O 3 sur l’asile
 
 Champs de données MIDES
 
-Indications sur le partenaire
-Religion
 Identité secondaire
 Indications sur le père
 Indications sur la mère
@@ -1839,11 +1899,12 @@ Séjour antérieur à l’étranger (hors Suisse)
 Demande d’asile antérieure dans un pays tiers/
 représentation pays tiers
 Demande d’asile antérieure en Suisse/représentation suisse
+
 19
 
-ODM
+SEM
 
-Partenaires de l’ODM
+Partenaires du SEM
 
 I
 
@@ -1862,11 +1923,7 @@ B
 B
 B
 B
-B
-B
 
-A
-A
 A
 A
 A
@@ -1909,11 +1966,7 @@ A
 A
 A
 A
-A
-A
 
-A
-A
 A
 A
 A
@@ -1937,11 +1990,7 @@ B
 B
 B
 B
-B
-B
 
-B
-B
 B
 B
 B
@@ -2006,9 +2055,9 @@ Migration
 
 Champs de données MIDES
 
-ODM
+SEM
 
-Partenaires de l’ODM
+Partenaires du SEM
 
 I
 
@@ -2187,9 +2236,9 @@ Retraduction du procès-verbal, langue de l’audition
 
 21
 
-ODM
+SEM
 
-Partenaires de l’ODM
+Partenaires du SEM
 
 I
 
