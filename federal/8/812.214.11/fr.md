@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150401-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er avril 2015)
+du 9 novembre 2001 (Etat le 1er juillet 2015)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’Institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -37,13 +37,8 @@ a.
 la Pharmacopoea Europaea, 8e édition7 (Ph. Eur. 8), de novembre 2012, le
 supplément 8.1 à la Pharmacopoea Europaea de mars 2013, le supplément
 8.2 à la Pharmacopoea Europaea de juin 2013, le supplément 8.3 à la
-Pharmacopoea Europaea de novembre 2013 et le supplément 8.4 à la
-Pharmacopoea Europaea de mars 2014;
-
-b.
-
-la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012 et
-supplément 11.1 à la Pharmacopoea Helvetica de juin 2013.
+Pharmacopoea Europaea de novembre 2013, le supplément 8.4 à la Pharmacopoea Europaea de mars 2014 et le supplément 8.5 à la Pharmacopoea
+Europaea de juin 2014;
 
 RO 2001 3008
 1
@@ -60,26 +55,28 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
-Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 28 nov. 2014, en vigueur
-depuis le 1er avr. 2015 (RO 2015 235).
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’Institut du 8 mai 2015, en vigueur
+depuis le 1er juil. 2015 (RO 2015 1591).
 7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
-l’Europe. L’édition originale française peut être obtenue auprès de l’OFCL, Vente des
-publications fédérales, 3003 Berne, www.publicationsfederales.ch, aux conditions fixées
-par l’ordonnance du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11).
-Jusqu’à la publication de la version allemande, les épreuves des textes en langue
-allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse
-des produits thérapeutiques.
-8
-La Pharmacopoea Helvetica est publiée par l’Institut suisse des produits thérapeutiques;
-elle peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne,
+l’Europe. L’édition originale française peut être obtenue auprès de l’Office fédéral des
+constructions et de la logistique (OFCL), Vente des publications fédérales, 3003 Berne,
+www.publicationsfederales.admin.ch, aux conditions fixées par l’ordonnance du
+19 nov. 2014 sur les émoluments relatifs aux publications (OEmol-Publ; RS 172.041.11).
+Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des
+produits thérapeutiques.
 
 1
 
 812.214.11
-Art. 1a9
+b.
 
 Substances thérapeutiques
+
+la Pharmacopoea Helvetica, 11e édition8 (Ph. Helv. 11), de mars 2012 et le
+supplément 11.1 à la Pharmacopoea Helvetica de juin 2013.
+
+Art. 1a9
 
 Pharmacopées reconnues
 
@@ -91,12 +88,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
+8
+
 9
 
 2
 
-www.publicationsfederales.ch, aux conditions fixées par l’ordonnance du 23 nov. 2005
-sur les émoluments des publications (RS 172.041.11).
+La Pharmacopoea Helvetica est publiée par l’Institut suisse des produits thérapeutiques;
+elle peut être obtenue auprès de l’OFCL, Vente des publications fédérales, 3003 Berne,
+www.publicationsfederales.admin.ch, aux conditions fixées par l’OEmol-Publ.
 Introduit par le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006 (RO 2006 3641).
 
 Ediction de la pharmacopée et reconnaissance d’autres pharmacopées.
