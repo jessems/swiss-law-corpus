@@ -4,8 +4,8 @@ sr: "814.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150101-en-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,9 +18,9 @@ on the Rotterdam Convention on the Prior Informed
 Consent Procedure for Certain Chemicals
 in International Trade
 (PIC Ordinance, ChemPICO)
-of 10 November 2004 (Status as of 1 January 2015)
+of 10 November 2004 (Status as of 1 July 2015)
 
-Please note: this translation does not yet include the amendments of 1.7.2015
+Please note: this translation does not yet include the amendments of 01.07.2016
 
 The Swiss Federal Council,
 based on Article 19 paragraph 2 letters a and d and Art. 38 of the Chemicals Act of
@@ -180,11 +180,10 @@ i.
 
 the likely export date;
 
-j.
+j.5
 
-5the safety data sheet in accordance with Article 53 of the Chemicals Ordi-
+the safety data sheet in accordance with Article 20 of the Chemicals Ordinance of 18 May 20056 (ChemO).
 
-nance of 18 May 20056 (ChemO).
 2 No export notification is required if:
 
 a.
@@ -236,13 +235,12 @@ Accompanying information
 them at least with the following information, taking into account the relevant international standards:
 a.
 5
-
 6
 
 name of the manufacturer;
-Amended by No II 7 of the Ordinance of 18 May 2005 on the Repeal and Amendment of
-Ordinances in connection with the Commencement of the Chemicals Act, in force since
-1 August 2005 (AS 2005 2695).
+
+Amended by Annex 6 No 5 of the Chemicals Ordinance of 5 June 2015, in force since
+1 July 2015 (AS 2015 1903).
 SR 813.11
 
 3
@@ -492,8 +490,8 @@ Protection of the Ecological Balance
 Annex 113
 (Art. 2 para 1 let. a)
 
-Substances and preparations that are banned or subject
-to severe restrictions in Switzerland
+Substances and preparations that are banned or subject to
+severe restrictions in Switzerland
 Substances and preparations marked with the symbol # in this Annex are also substances and preparations that are subject to the PIC procedure (Annex 2).
 Substance/preparation
 

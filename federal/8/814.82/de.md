@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Verordnung vom 10. November 2004 zum Rotterdamer Übereinkommen über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte Chemikalien im internationalen Handel (PIC-Verordnung, ChemPICV)"
 short: "ChemPICV"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ zum Rotterdamer Übereinkommen über das Verfahren
 der vorherigen Zustimmung nach Inkenntnissetzung
 für bestimmte Chemikalien im internationalen Handel
 (PIC-Verordnung, ChemPICV)
-vom 10. November 2004 (Stand am 1. Januar 2015)
+vom 10. November 2004 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 19 Absatz 2 Buchstaben a und d sowie 38
@@ -175,8 +175,8 @@ das voraussichtliche Ausfuhrdatum;
 
 j.5
 
-das Sicherheitsdatenblatt nach Artikel 53 der Chemikalienverordnung vom
-18. Mai 20056.
+das Sicherheitsdatenblatt nach Artikel 20 der Chemikalienverordnung vom
+5. Juni 20156.
 
 2 Keine Ausfuhrmeldung ist nötig, wenn:
 
@@ -231,13 +231,13 @@ Begleitinformationen
 
 unter Berücksichtigung der einschlägigen internationalen Normen mindestens mit
 folgenden Angaben kennzeichnen:
+a.
 5
-
 6
 
-Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Name der Herstellerin;
+Fassung gemäss Anhang 6 Ziff. 5 der Chemikalienverordnung vom 5. Juni 2015, in Kraft
+seit 1. Juli 2015 (AS 2015 1903).
 SR 813.11
 
 3
@@ -245,10 +245,6 @@ SR 813.11
 814.82
 
 Schutz des ökologischen Gleichgewichts
-
-a.
-
-Name der Herstellerin;
 
 b.
 
@@ -303,6 +299,13 @@ Einfuhrbeschränkungen
 
 Die Importeure müssen die Einfuhrentscheide der Schweiz nach Artikel 14 einhalten.
 
+3. Abschnitt: Aufgaben der Behörden
+Art. 8
+
+Bezeichnete nationale Behörde der Schweiz
+
+Die bezeichnete nationale Behörde nach Artikel 4 der PIC-Konvention ist für die
+Schweiz das BAFU.
 7
 
 4
@@ -313,13 +316,6 @@ SR 946.202.1
 
 PIC-Verordnung
 
-3. Abschnitt: Aufgaben der Behörden
-Art. 8
-
-Bezeichnete nationale Behörde der Schweiz
-
-Die bezeichnete nationale Behörde nach Artikel 4 der PIC-Konvention ist für die
-Schweiz das BAFU.
 Art. 9
 
 Zusammenarbeit der Behörden
@@ -364,8 +360,6 @@ bezeichneten Behörde die Ausfuhr. Die Ausfuhrnotifikation muss die in Anlage V
 der PIC-Konvention aufgeführten Informationen enthalten.
 2 Die Notifikation der Ausfuhr hat zu erfolgen:
 
-8
-
 a.
 
 bei der erstmaligen Ausfuhr, nachdem der Stoff oder die Zubereitung in Anhang 1 aufgenommen worden ist: spätestens 15 Tage vor der Ausfuhr;
@@ -373,6 +367,12 @@ bei der erstmaligen Ausfuhr, nachdem der Stoff oder die Zubereitung in Anhang 1 
 b.
 
 bei späteren Ausfuhren: spätestens 15 Tage vor der ersten Ausfuhr eines jeden Kalenderjahres.
+
+3 Trifft innert 30 Tagen nach Absendung der Ausfuhrnotifikation keine Bestätigung
+
+durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wiederholt das BAFU die Notifikation.
+
+8
 
 Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
@@ -383,9 +383,6 @@ Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 
 Schutz des ökologischen Gleichgewichts
 
-3 Trifft innert 30 Tagen nach Absendung der Ausfuhrnotifikation keine Bestätigung
-
-durch die bezeichnete Behörde der einführenden PIC-Vertragspartei ein, so wiederholt das BAFU die Notifikation.
 Art. 13
 
 Empfangsbestätigung
@@ -440,6 +437,7 @@ gen erlassen.
 
 ganz oder teilweise geeigneten öffentlich-rechtlichen Körperschaften oder Privaten
 übertragen.
+
 9
 
 6
@@ -483,9 +481,8 @@ Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 Fassung gemäss Anhang 4 Ziff. 46 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
 SR 813.153.1
-Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005 über die Aufhebung und Änderung
-von Verordnungen im Zusammenhang mit dem Inkrafttreten des Chemikaliengesetzes,
-in Kraft seit 1. Aug. 2005 (AS 2005 2695).
+Fassung gemäss Ziff. II 7 der V vom 18. Mai 2005, in Kraft seit 1. Aug. 2005
+(AS 2005 2695).
 
 7
 
@@ -578,6 +575,8 @@ Pestizid
 und ihre Salze
 2-(2,4,5-Trichlorphenoxy)-propionylverbindungen
 
+Industriechemikalie
+
 Asbest:
 – Aktinolith #
 – Anthophyllith #
@@ -586,17 +585,22 @@ Asbest:
 – Tremolit #
 – Chrysotil
 
-13
-
-8
-
-Industriechemikalie
 77536-66-4
 77536-67-5
 12172-73-5
 12001-28-4
 77536-68-6
 12001-29-5
+
+Atrazin
+
+1912-24-9
+
+13
+
+8
+
+Pestizid
 
 Fassung gemäss Ziff. I der V des BAFU vom 1. Dez. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4503).
@@ -610,12 +614,6 @@ Stoff/Zubereitung
 Relevante CASNummer(n)
 
 Kategorie
-
-Atrazin
-
-1912-24-9
-
-Pestizid
 
 Bensultap
 
@@ -672,19 +670,18 @@ Chloroform
 
 Industriechemikalie
 
-Cholinchlorid
+21725-46-2
 
 Pestizid
 
+Cholinchlorid
 Cyanazin
 
-21725-46-2
+Pestizid
 
 DDD
 
 72-54-8
-
-Pestizid
 
 DDE
 
@@ -757,14 +754,14 @@ Ethylenoxid #
 
 75-21-8
 
+Pestizid
+
 FCKW: Alle vollständig halogenierten
 Fluorchlorkohlenwasserstoffe mit
 bis zu 3 C-Atomen
-
-Pestizid
-Industriechemikalie
-
 Fenitrothion
+
+Industriechemikalie
 
 122-14-5
 
@@ -781,23 +778,24 @@ Flurenol
 467-69-6
 
 Pestizid
-9
-
-814.82
-
-Schutz des ökologischen Gleichgewichts
-
-Stoff/Zubereitung
-
-Relevante CASNummer(n)
-
-Kategorie
 
 Furathiocarb
 
 65907-30-4
 
 Pestizid
+
+9
+
+814.82
+
+Stoff/Zubereitung
+
+Schutz des ökologischen Gleichgewichts
+
+Relevante CASNummer(n)
+
+Kategorie
 
 Halogenierte Naphthaline (C10HnX8-n mit
 X=Halogen und 0  n  7)
@@ -905,13 +903,14 @@ Monomethyldibromdiphenylmethan
 
 99688-47-8
 
-Monomethyldichlordiphenylmethan
-Monomethyltetrachlordiphenylmethan
-
-Industriechemikalie
 Industriechemikalie
 
 76253-60-6
+
+Industriechemikalie
+
+Monomethyldichlordiphenylmethan
+Monomethyltetrachlordiphenylmethan
 
 Industriechemikalie
 
@@ -929,6 +928,11 @@ Octabromdiphenylether#
 
 Industriechemikalie
 
+Octylphenol
+
+Pestizid,
+Industriechemikalie
+
 10
 
 814.82
@@ -939,14 +943,9 @@ Stoff/Zubereitung
 
 Relevante CASNummer(n)
 
-Kategorie
-
-Octylphenol
-
-Pestizid,
-Industriechemikalie
-
 Octylphenolethoxylate
+
+Kategorie
 
 Pestizid,
 Industriechemikalie
@@ -1045,18 +1044,6 @@ Strobane
 
 Pestizid
 
-11
-
-814.82
-
-Schutz des ökologischen Gleichgewichts
-
-Stoff/Zubereitung
-
-Relevante CASNummer(n)
-
-Kategorie
-
 Teeröle
 
 8001-58-9,
@@ -1071,6 +1058,18 @@ Teeröle
 
 Industriechemikalie
 
+11
+
+814.82
+
+Schutz des ökologischen Gleichgewichts
+
+Stoff/Zubereitung
+
+Relevante CASNummer(n)
+
+Kategorie
+
 Telodrin
 
 297-78-9
@@ -1083,6 +1082,8 @@ Tetrachlorkohlenstoff
 
 Industriechemikalie
 
+Tetrachlorphenol und seine Salze sowie
+Tetrachlorphenoxyverbindungen
 Toxaphen (Camphechlor) #
 
 8001-35-2
@@ -1100,9 +1101,6 @@ Tris(2,3-dibrompropyl)phosphat #
 126-72-7
 
 Industriechemikalie
-
-Tetrachlorphenol und seine Salze sowie
-Tetrachlorphenoxyverbindungen
 
 Tris-azidirinyl-phosphinoxid
 
@@ -1283,6 +1281,12 @@ Hexachlorbenzol
 
 Pestizid
 
+Lindan
+
+58-89-9
+
+Pestizid
+
 14
 
 Fassung gemäss Ziff. I der V des BAFU vom 1. Dez. 2014, in Kraft seit 1. Jan. 2015
@@ -1292,16 +1296,12 @@ Fassung gemäss Ziff. I der V des BAFU vom 1. Dez. 2014, in Kraft seit 1. Jan. 2
 
 814.82
 
-Schutz des ökologischen Gleichgewichts
-
 Stoff/Zubereitung
+
+Schutz des ökologischen Gleichgewichts
 
 Relevante
 CAS-Nummer(n)
-
-Lindan
-
-58-89-9
 
 Quecksilberverbindungen, einschliesslich
 anorganischer Quecksilberverbindungen,
@@ -1312,13 +1312,10 @@ Arylquecksilberverbindungen
 Kategorie
 
 Pestizid
-Pestizid
 
 Monocrotophos
 
 6923-22-4
-
-Pestizid
 
 Parathion
 
@@ -1336,8 +1333,6 @@ Toxaphen
 
 8001-35-2
 
-Pestizid
-
 Alle Tributylzinn-Verbindungen,
 einschliesslich:
 – Tributylzinnoxid
@@ -1354,6 +1349,10 @@ Kombination enthalten von:
 – Thiram 15 % oder mehr
 
 Pestizid
+
+Pestizid
+Pestizid
+
 56-35-9
 1983-10-4
 2155-70-6
@@ -1492,6 +1491,7 @@ Polychlorierte Terphenyle (PCT)
 61788-33-8
 
 Industriechemikalie
+
 15
 
 814.82
