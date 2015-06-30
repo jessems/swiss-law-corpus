@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "784.111"
 title: "Gebührenordnung für die Schifffahrt"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/81596/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/81600/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16553"
 format: "pdf"
 ---
@@ -76,15 +76,13 @@ Nachkontrolle beanstandeter Schiffe
 Abnahme zusätzlicher Motoren
 Zuschlag für die erstmalige Zulassung nicht typengeprüfter
 Schiffe ohne oder mit Maschinenantrieb
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 15.30.Innenbord
 Fr.
 80.95.130.150.180.80.-
 
-170.220.260.120.80.60.20.50.-
-
-1
+170.220.260.120.80.60.20.50.1
 
 784.111
 Zuschlag für die Durchführung einer Geräuschmessung
@@ -110,6 +108,12 @@ Auflagen oder technischen Daten, Ablauf der Gültigkeitsdauer
 Erteilung von Wasserungsbewilligungen
 Erteilung von Ausnahmebewilligungen für Schiffführerprüfungen in einem anderen Kanton
 Ausfertigung von Bescheinigungen über Schiffsführerprüfungen ausserkantonaler Bewerber
+Verfügungen (Fahrzeugausweis- und/oder Schilderentzug)
+Erteilung Einzugsauftrag von Ausweis und/oder Schildern
+an die Polizei
+Administrativmassnahmen (Entzüge, Verweigerungen,
+Aberkennungen, Fahrverbote, Verwarnungen, Aufhebungen
+usw.)
 besondere Bewilligungen
 
 Fr.
@@ -117,7 +121,7 @@ Fr.
 
 §24
 
-50.30.30.15.- bis 300.-
+50.30.30.80.120.50.- bis 750.15.- bis 300.-
 
 Besondere Untersuchungen
 
@@ -139,13 +143,13 @@ Schiffe vor, so wird die Gebühr vom zweiten Schiff an um einen Viertel ermässi
 
 Verspätung oder Nichterscheinen zur Prüfung
 
-Schiffshalter und Prüfungskandidaten, welche einem Aufgebot zur Prüfung nicht
-Folge leisten können, haben sich 48 Stunden vor der angesetzten Prüfung beim
-Verkehrsamt abzumelden. Bei unentschuldigtem Fernbleiben ist die volle Gebühr
-zu entrichten.
+Schiffshalter und Prüfungskandidaten haben die volle Prüfungsgebühr zu entrichten, wenn sie:
 2
 
 784.111
+a) sich nicht spätestens drei Wochen vor dem angesetzten Prüfungstermin beim
+Schiffsinspektorat abmelden bzw. diesen Termin verschieben;
+b) unentschuldigt fernbleiben.
 §68
 
 Gebührenbezug
@@ -154,7 +158,7 @@ Die Gebühren werden durch das Verkehrsamt eingezogen.
 Es kann die Aushändigung der Ausweise und Bewilligungen von der vorherigen
 Bezahlung der Gebühren abhängig machen.
 3
-Für jede Mahnung wird eine Gebühr von Fr. 20.-- erhoben.
+Für die zweite Mahnung wird eine Gebühr von Fr. 20.-- erhoben.
 
 1
 2
@@ -172,32 +176,33 @@ aufgenommen.
 
 1
 
-GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (GS 20192), vom 16. Dezember 2003 (GS 20-474), vom 19. Dezember 2006 (GS 21-110) und vom 17.
-Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+GS 18-95 mit Änderungen vom 31. Mai 1994 (GS 18-414), vom 11. Dezember 2001 (GS 20192), vom 16. Dezember 2003 (GS 20-474), vom 19. Dezember 2006 (GS 21-110), vom 17.
+Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 23. Juni 2015
+(GS 24-37).
 2
 SRSZ 784.210.
 3
+Bst. a und b in der Fassung vom 17. Dezember 2013; Bst. c in der Fassung vom 23. Juni 2015.
+4
 
-Fassung vom 17. Dezember 2013.
 Fassung vom 19. Dezember 2006.
-5
 Fassung vom 17. Dezember 2013.
 6
 SRSZ 784.210.
 7
-Fassung vom 19. Dezember 2006.
+Fassung vom 23. Juni 2015.
 8
-Abs. 1 in der Fassung vom 19. Dezember 2006 und Abs. 3 neu eingefügt am 11. Dezember
-2001.
+Abs. 1 in der Fassung vom 19. Dezember 2006 und Abs. 3 in der Fassung vom 23. Juni 2015.
 9
 22. Februar 1991 (Abl 1991 221); Änderungen vom 31. Mai 1994 am 1. Januar 1995 (Abl
 1994 844) vom 11. Dezember 2001 am 1. Januar 2002 (Abl 2001 2012), vom 16. Dezember
-2003 am 1. Januar 2004, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2301) und
-vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+2003 am 1. Januar 2004, vom 19. Dezember 2006 am 1. Januar 2007 (Abl 2006 2301), vom
+17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 23. Juni 2015 am 1. Juli
+2015 (Abl 2015 1433) in Kraft getreten.
 10
 GS 17-219.
-4
+5
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
