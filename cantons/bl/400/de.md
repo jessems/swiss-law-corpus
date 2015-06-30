@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/1075/show_as_json"
+version: "2015-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/400/versions/1331/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Raumplanungs- und Baugesetz
 
 (RBG)
 
-Vom 08.01.1998 (Stand 01.01.2015)
+Vom 08.01.1998 (Stand 01.07.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -1080,6 +1080,16 @@ beschliesst:[^2]
 
 <sup>4</sup> Bewilligungsbehörde ist der Gemeinderat.
 
+###### § 105a \* Aushangdauer von Wahl- und Abstimmungsplakaten
+
+<sup>1</sup> Wahl- und Abstimmungsplakate für kantonale sowie eidgenössische Wahlen und Abstimmungen dürfen frühestens 6 Wochen vor dem Urnengang aufgestellt werden und müssen spätestens 1 Woche nach dem Urnengang vollständig entfernt sein.
+
+<sup>2</sup> Bei Widerhandlungen gegen Absatz 1 können die Wahl- und Abstimmungsplakate von der zuständigen Gemeindebehörde ohne vorherige Androhung der Ersatzvornahme unverzüglich auf Kosten der verantwortlichen Person oder Organisation entfernt werden.
+
+<sup>3</sup> Für kommunale Wahlen und Abstimmungen können die Gemeinden eigene Regelungen über die Aushangdauer von Wahl- und Abstimmungsplakaten erlassen.
+
+<sup>4</sup> Verzichten die Gemeinden auf den Erlass eigener Regelungen, gelten die Absätze 1 und 2 sinngemäss auch für kommunale Wahlen und Abstimmungen.
+
 ## 4.5 Ausstattung der Bauten und Anlagen
 
 ###### § 106 Abstellplätze
@@ -1526,8 +1536,8 @@ GS 33.0289
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/705)
-- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/706)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1110)
+- [Anhang 2: Skizzen IVHB-RBG](https://bl.clex.ch/api/annex_document_dictionaries/1111)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1574,6 +1584,8 @@ GS 33.0289
 | 22.05.2014 | 01.01.2015 | § 139a | eingefügt | GS 2014.105 |
 | 22.05.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.105 |
 | 22.05.2014 | 01.01.2015 | Anhang 2 | eingefügt | GS 2014.105 |
+| 18.09.2014 | 01.07.2015 | § 105a | eingefügt | GS 2015.040 |
+| 18.09.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2015.040 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1603,6 +1615,7 @@ GS 33.0289
 | § 97 Abs. 5 | 05.02.2004 | 01.07.2004 | geändert | GS 35.170 |
 | § 104a | 09.12.2009 | 01.10.2010 | eingefügt | GS 37.37 |
 | § 104b | 27.06.2013 | 01.10.2013 | eingefügt | GS 38.256 |
+| § 105a | 18.09.2014 | 01.07.2015 | eingefügt | GS 2015.040 |
 | § 113 Abs. 1, Bst. h. | 22.05.2014 | 01.01.2015 | geändert | GS 2014.105 |
 | § 113 Abs. 4 | 05.02.2004 | 01.07.2004 | eingefügt | GS 35.170 |
 | § 115 | 08.06.2006 | 01.09.2006 | totalrevidiert | GS 35.954 |
@@ -1619,6 +1632,7 @@ GS 33.0289
 | § 138 Abs. 1 | 16.10.2008 | 01.02.2009 | geändert | GS 36.889 |
 | § 139a | 22.05.2014 | 01.01.2015 | eingefügt | GS 2014.105 |
 | Anhang 1 | 22.05.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.105 |
+| Anhang 1 | 18.09.2014 | 01.07.2015 | Inhalt geändert | GS 2015.040 |
 | Anhang 2 | 22.05.2014 | 01.01.2015 | eingefügt | GS 2014.105 |
 
 [^1]: GS 29.276, SGS 100
