@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/855/show_as_json"
+version: "2015-07-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/611.11/versions/1166/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt
 
-vom 29.11.2011 (Stand 01.01.2012)
+vom 29.11.2011 (Stand 01.07.2015)
 
 # 1. Allgemeines und Grundsätze
 
@@ -175,15 +175,19 @@ Für die Verfügung über Budgetkredite ab Fr. 100 000.– ist grundsätzlich de
 
 <sup>1</sup> Die Departemente und die Staatskanzlei stellen in ihrem Verantwortungsbereich ein systematisches Controlling sicher. Auf Mitte und Ende Jahr ist dem Regierungsrat ein interner Gesamtcontrollingbericht zur Genehmigung vorzulegen.
 
-###### § 25 Risikominimierung
+###### § 25 Finanzielles Risikomanagement \*
 
-<sup>1</sup> Die Departemente und die Staatskanzlei verlangen von allen Ämtern und Betrieben eine kontinuierliche Risikobeurteilung und erstatten dem Regierungsrat jeweils mit dem Controllingbericht per Ende Jahr darüber Bericht.
+<sup>1</sup> Instrumente des finanziellen Risikomanagements sind insbesondere: \*
 
-<sup>2</sup> Das Departement für Finanzen und Soziales erlässt für die Risikobeurteilung Richtlinien.
+- 1. \* Risikoportfolio und -landkarte;
+- 2. \* Internes Kontrollsystem (IKS);
+- 3. \* Controllingbericht.
 
-###### § 26 Internes Kontrollsystem
+<sup>2</sup> Das Departement definiert Richtlinien über die Organisation und die Umsetzung des Risikomanagements. Der Regierungsrat genehmigt die Richtlinien. \*
 
-<sup>1</sup> Die Departemente und die Staatskanzlei überprüfen jährlich die Angemessenheit der in ihrem Verantwortungsbereich eingesetzten internen Kontrollsysteme.
+###### § 26 Überprüfung \*
+
+<sup>1</sup> Die Ämter und Betriebe überprüfen jährlich die Angemessenheit und Effizienz der in ihrem Verantwortungsbereich eingesetzten Instrumente des Risikomanagements. \*
 
 ###### § 27 Geldmittelbewirtschaftung
 
@@ -282,6 +286,14 @@ ABl. 49/2011
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 29.11.2011 | 01.01.2012 | Erstfassung | ABl. 49/2011 |
+| § 25 | 26.05.2015 | 01.07.2015 | Titel geändert | 22/2015 |
+| § 25 Abs. 1 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
+| § 25 Abs. 1, 1. | 26.05.2015 | 01.07.2015 | eingefügt | 22/2015 |
+| § 25 Abs. 1, 2. | 26.05.2015 | 01.07.2015 | eingefügt | 22/2015 |
+| § 25 Abs. 1, 3. | 26.05.2015 | 01.07.2015 | eingefügt | 22/2015 |
+| § 25 Abs. 2 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
+| § 26 | 26.05.2015 | 01.07.2015 | Titel geändert | 22/2015 |
+| § 26 Abs. 1 | 26.05.2015 | 01.07.2015 | geändert | 22/2015 |
 
 [^1]: 611.1
 [^2]: 101
