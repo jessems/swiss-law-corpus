@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.416.2"
 title: "Verordnung über den Weiterbildungsstudiengang «LL. M. in International Tax Law» an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/133333/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/133335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23760"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ der praktischen Anwendung,
 3. Wissensverwertung, d.h. Behandlung und Lösung aktueller Problemstellungen von Rechtsfragen im Bereich des internationalen
 Steuerrechts.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 1
 
@@ -105,13 +105,10 @@ f. Unterbreitung von Vorschlägen an die Trägerfakultät für die Bestellung de
 g. Genehmigung des jährlichen Rechenschaftsberichts,
 h. Antrag an die Fakultät zur Verleihung des Titels «LL. M. UZH in
 International Taxation Law».
-5 Die Studienkommission kann zur inhaltlichen Unterstützung
-einen Beirat aus mindestens drei namhaften Persönlichkeiten auf dem
-Gebiet des internationalen Steuerrechtes wählen.
+5 Die Studienkommission kann zur inhaltlichen Unterstützung einen
+Beirat aus mindestens drei namhaften Persönlichkeiten auf dem Gebiet des internationalen Steuerrechtes wählen.
 § 8. 1 Der Beirat besteht aus mindestens drei erfahrenen Persön- Beirat
-lichkeiten aus dem Bereich des internationalen Steuerrechts. Die
-Amtszeit der gewählten Mitglieder beträgt vier Jahre. Wiederwahl ist
-zulässig. Der Beirat konstituiert sich selbst.
+lichkeiten aus dem Bereich des internationalen Steuerrechts. Die Amtszeit der gewählten Mitglieder beträgt vier Jahre. Wiederwahl ist zulässig. Der Beirat konstituiert sich selbst.
 2 Der Beirat hat beratende Funktion und unterstützt die Studienkommission sowie die Studiengangleiterin oder den Studiengangleiter.
 § 9. 1 Der Leitende Ausschuss setzt sich aus der Präsidentin oder Leitender
 dem Präsidenten der Studienkommission als der oder dem Vorsitzen- Ausschuss
@@ -125,7 +122,7 @@ b. Überwachung des Budgets und der Jahresrechnung,
 c. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich § 14 des Finanzreglements der Universität Zürich1,
 d. Entscheid über die Zulassung von Teilnehmerinnen und Teilnehmern zum Weiterbildungsstudiengang,
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 3
 
@@ -152,8 +149,7 @@ der Präsidentin oder dem Präsidenten des Leitenden Ausschusses vertritt sie od
 3 Die Studiengangleiterin oder der Studiengangleiter ist insbesondere verantwortlich für:
 a. Organisation und Durchführung des Studiengangs,
 b. Durchführung der Leistungsnachweise in Zusammenarbeit mit den
-für den jeweiligen Fachbereich zuständigen Dozentinnen und
-Dozenten,
+für den jeweiligen Fachbereich zuständigen Dozentinnen und Dozenten,
 c. Pflege des Kontaktes mit den gegenwärtigen und künftigen Dozentinnen und Dozenten und Förderung der Zusammenarbeit untereinander,
 d. Entwicklung von Lehrkonzepten,
 e. Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter des
@@ -198,7 +194,7 @@ ausländischen Programm.
 weis besteht insbesondere aus:
 a. mündlichen oder schriftlichen Prüfungen über den Stoff eines
 Moduls,
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 5
 
@@ -215,10 +211,10 @@ Dozenten festgelegt.
 4 Ein ungenügender Leistungsnachweis kann einmal wiederholt
 werden. Die Wiederholung muss am nächstmöglichen Termin, frühestens aber einen Monat ab Mitteilung des Nichtbestehens stattfinden.
 Ansonsten gilt der Leistungsnachweis als definitiv nicht bestanden.
-5 Die Studierenden erhalten am Ende des Semesters eine Aufstellung über die bisher erworbenen Kreditpunkte. Diese Mitteilung
-unterliegt bezüglich der neuen Leistungsausweise der Einsprache an
-den Leitenden Ausschuss. Die Einsprache ist innert 30 Tagen einzureichen. Der Einspracheentscheid des Leitenden Ausschusses unterliegt
-dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+5 Die Studierenden erhalten am Ende des Semesters eine Aufstellung über die bisher erworbenen Kreditpunkte. Diese Mitteilung unterliegt bezüglich der neuen Leistungsausweise der Einsprache an den
+Leitenden Ausschuss. Die Einsprache ist innert 30 Tagen einzureichen.
+Der Einspracheentscheid des Leitenden Ausschusses unterliegt dem
+Rekurs an die Rekurskommission der Zürcher Hochschulen.
 Abschlussarbeit
 
 § 14. 1 Die Studierenden verfassen eine Abschlussarbeit.
@@ -253,8 +249,8 @@ Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise
 werden mit dem Prädikat «bestanden» oder «nicht bestanden» bewertet.
 2 Die Schlussnote errechnet sich aus dem gewichteten Mittel der
 Einzelnoten.
-3 Die Schlussnote bestimmt das Prädikat wie folgt: über 5,5 summa
-cum laude (vorzüglich), über 5 magna cum laude (sehr gut).
+3 Die Schlussnote bestimmt das Prädikat wie folgt: ab 5,5 summa
+cum laude (vorzüglich), ab 5 magna cum laude (sehr gut).3
 § 17. Zu jedem Abschluss wird ein Diploma Supplement in deut- Diploma
 Supplement
 scher und englischer Sprache ausgestellt.
@@ -281,7 +277,7 @@ V. Finanzen
 Studiengangleiterin oder der Studiengangleiter setzt zur Erreichung
 der Kostendeckung die in jedem Semester minimal erforderliche Zahl
 von Neueintretenden fest. Wird diese Zahl nicht erreicht, wird im betreffenden Semester keine neue Durchführung angeboten.
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 7
 
@@ -315,9 +311,11 @@ VI. Schlussbestimmung
 Inkrafttreten
 
 1
-2
-
-8
 
 OS 65, 276.
 LS 415.112.
+3 Fassung gemäss URB vom 7. April 2015 (OS 70, 186; ABl 2015-04-24). In
+Kraft seit 1. Juli 2015.
+2
+
+8
