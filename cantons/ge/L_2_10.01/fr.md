@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 10.01"
 title: "Règlement sur l’occupation des eaux publiques"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/179387/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/179388/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31806"
 format: "pdf"
 ---
@@ -41,10 +41,10 @@ b) par le département pour tous les autres ouvrages de moindre importance.
 2 Dans le premier cas, l'enquête publique de 30 jours aux frais du requérant est obligatoire; dans le second cas, elle est facultative. Le département sollicite, en cas de besoin, le
 préavis des divers intéressés, soit, cas échéant, celui des autres départements, de la commune du lieu de situation, des entreprises assurant un service public, des professionnels de la
 navigation et des Services industriels de Genève. (6)
-Art. 4 (16) Cadastre
-Les ouvrages prévus à l’article 3, alinéa 1, lettre a, sont cadastrés par les soins d’un spécialiste en mensuration au sens de l’article 3 du règlement sur la direction de la mensuration
-officielle, du 9 juin 1997, aux frais du requérant, dès l’achèvement des travaux. Une copie du tableau de cadastration est remise au département, afin de permettre le calcul de la
-redevance.
+Art. 4 (18) Cadastre
+Les ouvrages prévus à l’article 3, alinéa 1, lettre a, sont cadastrés par les soins d’un spécialiste en mensuration au sens de l’article 2 du règlement sur la mensuration officielle et les
+cadastres des restrictions de droit public à la propriété foncière, du sous-sol et 3D, du 24 juin 2015, aux frais du requérant, dès l’achèvement des travaux. Une copie du tableau de
+cadastration est remise au département, afin de permettre le calcul de la redevance.
 Art. 5 (2) Redevances
 1 Les installations faites sur les eaux publiques sont soumises au paiement des redevances suivantes :
 Redevances annuelles
@@ -190,6 +190,7 @@ Entrée en vigueur
 15.05.2014
 25.06.2014
 25.02.2015
+24.06.2015
 
 03.09.2012
 01.01.2013
@@ -198,6 +199,7 @@ Entrée en vigueur
 15.05.2014
 02.07.2014
 01.01.2015
+01.07.2015
 
 Modifications et commentaire :
 1. n. : 5/2
@@ -222,3 +224,4 @@ n.t. : 5/1, 5/2
 15. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 16. n.t. : 4
 17. n.t. : 5/4
+18. n.t. : 4
