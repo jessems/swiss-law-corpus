@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.32"
 title: "Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich mit Anschluss an die 2. Klasse der Sekundarstufe"
 lang: "de"
-version: "2014-08-18"
-source: "https://www.lexfind.ch/tolv/131192/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/131195/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23328"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ nen oder Bewerber einzureichen. Anmeldetermin ist der 15. Januar. Anmeldetermin
 zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 
-1. 10. 14 - 86
+1. 7. 15 - 89
 
 1
 
@@ -128,25 +128,39 @@ erreicht, kann aufgenommen werden. Die übrigen Kandidatinnen und
 Kandidaten werden abgewiesen.
 
 2. Prüfungsfreier Übertritt
-§ 16. 1 Auf eine Aufnahmeprüfung wird bei Schülerinnen und Übertritt aus
-Schülern der 2. Klasse kantonalzürcherischer Gymnasien mit Anschluss Gymnasien
-an die 6. Klasse der Primarschule verzichtet, sofern sie an ihrer angestammten Schulabteilung in die 3. Klasse übertreten könnten. Eine
-allfällige Repetition wird angerechnet.
+§ 16.9 1 Schülerinnen und Schüler der 2. Klasse kantonalzürche- Übertritt aus
+rischer Gymnasien mit Anschluss an die 6. Klasse der Primarschule kantonalkönnen mit dem gleichen Promotionsstand ohne Aufnahmeprüfung zürcherischen
+Gymnasien
+übernommen werden, sofern sie an ihrer angestammten Schulabteilung in die 3. Klasse übertreten könnten. Eine Repetition wird angerechnet.
 2 Nach dem reglementarischen 9. Schuljahr können Schülerinnen
-und Schüler kantonalzürcherischer Maturitätsschulen prüfungsfrei und
-definitiv in die 1. Klasse übernommen werden, wenn sie an ihrer angestammten Schulabteilung noch repetieren könnten. Ein solcher Übertritt gilt als Repetition. Eine allfällige Versetzung ins Provisorium am
+und Schüler kantonalzürcherischer Gymnasien ohne Aufnahmeprüfung und definitiv in die 1. Klasse übernommen werden, wenn sie an
+ihrer angestammten Schulabteilung noch repetieren könnten. Ein solcher Übertritt gilt als Repetition. Eine Versetzung ins Provisorium am
 Ende des 1. Semesters des reglementarischen 9. Schuljahres wird angerechnet.
-3 Für Schülerinnen und Schüler anderer schweizerisch anerkannter
-Gymnasien mit eigenem Unterbau gilt diese Regelung sinngemäss.
-Die übrigen Mittelschülerinnen und Mittelschüler haben sich den
-gleichen Bedingungen zu unterziehen wie die Kandidatinnen und Kandidaten gemäss § 15.
-1. 10. 14 - 86
+
+1. 7. 15 - 89
 
 3
 
 413.250.32
 
 Aufnahme in die K+S Klassen am Gymnasium Rämibühl
+
+3 Schülerinnen und Schüler kantonalzürcherischer Gymnasien können im 10. oder 11. Schuljahr auf eigenen Wunsch eine Aufnahmeprüfung ablegen, wenn sie ohne Anrechnung einer Repetition oder provisorischen Promotion in die K+S Klasse übertreten wollen oder wenn
+ein Übertritt ohne Aufnahmeprüfung infrage gestellt ist. Bestehen sie
+die Aufnahmeprüfung nach § 15 und erhalten sie einen positiven Aufnahmebescheid gemäss §§ 17 f., werden sie gemäss § 19 in eine Probezeit aufgenommen. Für sie gelten die Promotionsbestimmungen für
+Schülerinnen und Schüler, die aus der Sekundarstufe übertreten.
+
+Übertritt aus
+anderen
+Gymnasien
+
+§ 16 a.8 1 Schülerinnen und Schüler anderer eidgenössisch anerkannter Gymnasien mit eigenem Unterbau können mit dem gleichen
+Promotionsstand ohne Aufnahmeprüfung übernommen werden, sofern
+sie an ihrer angestammten Schule in die nächste Klasse übertreten könnten und der Schulwechsel wegen eines Wohnortswechsels der Inhaber
+der elterlichen Sorge notwendig ist.
+2 Für die Anrechnung einer Repetition oder provisorischen Promotion gilt § 16 Abs. 1 und 2 sinngemäss.
+3 Die Schülerinnen und Schüler können auf eigenen Wunsch eine
+Aufnahmeprüfung entsprechend § 16 Abs. 3 ablegen.
 
 3. Eignungsabklärung
 § 17. 1 Alle Kandidatinnen und Kandidaten haben sich einer
@@ -162,9 +176,13 @@ Wahl gezogen werden, können zu einem Gespräch eingeladen werden.6
 4 Die Kommissionen beantragen der Schulleitung Aufnahme oder
 Nichtaufnahme der einzelnen Kandidatinnen und Kandidaten.
 
-4. Aufnahmeentscheid
-Aufnahmeentscheid
+4
 
+Aufnahme in die K+S Klassen am Gymnasium Rämibühl
+
+413.250.32
+
+4. Aufnahmeentscheid
 § 18. 1 Die Schulleitung entscheidet über die Aufnahme aufgrund
 der Aufnahmeprüfung, der Eignungsabklärung im musikalischen, tänzerischen bzw. sportlichen Bereich und nach Massgabe der verfügbaren
 Plätze.
@@ -174,23 +192,15 @@ bestanden haben, sind im Falle einer Abweisung berechtigt, in ein kantonales Gym
 einzutreten.6
 
 5. Probezeit
-Probezeit
-
 § 19. 1 Die Aufnahme von Schülerinnen und Schülern erfolgt auf
 eine Probezeit. Sie dauert bis zum Ende des ersten Semesters. Nach
 ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.
-2 Schülerinnen und Schüler, die gemäss § 16 prüfungsfrei aufgenommen wurden, haben keine Probezeit.
+2 Schülerinnen und Schüler, die gemäss §§ 16 und 16 a prüfungsfrei aufgenommen wurden, haben keine Probezeit zu bestehen.9
 3 Schülerinnen und Schüler, welche die Aufnahmeprüfung an die
 K+S Klassen, nicht aber die Probezeit bestanden haben, können sich
 im darauf folgenden Jahr prüfungsfrei wieder für eine K+S Klasse
 anmelden, sofern sie die Altersgrenze gemäss § 4 nicht überschritten
 haben.
-4
-
-Aufnahme in die K+S Klassen am Gymnasium Rämibühl
-
-413.250.32
-
 4 Ein positiver Aufnahmeentscheid gemäss § 18 berechtigt zum Eintritt in die Probezeit nur im unmittelbar folgenden Schuljahr und nach
 Massgabe der verfügbaren Plätze.
 
@@ -199,31 +209,47 @@ des Schuljahres
 § 20. Schülerinnen und Schüler, die in eine höhere Klasse oder Vorausnach Beginn des Schuljahres in die 1. Klasse eintreten wollen, müssen setzungen
 sich über eine entsprechende Vorbildung und Eignung im musikalischen, tänzerischen bzw. sportlichen Bereich ausweisen. Der Eintritt
 in eine K+S Klasse kann spätestens bis auf Beginn der 4. Klasse erfolgen.
-§ 21. 1 Schülerinnen und Schüler aus schweizerisch annerkannten AufnahmeGymnasien können in eine K+S Klasse bis zum Ende der 3. Klasse mit bedingungen
-dem gleichen Promotionsstand ohne Prüfung in den wissenschaftlichen Fächern übernommen werden, sofern kein Profilwechsel vorliegt, sie sich mit Erfolg einer Eignungsabklärung im musikalischen,
-tänzerischen bzw. sportlichen Bereich unterzogen haben und freie
-Plätze vorhanden sind.
-2 Der Übertritt an eine K+S Klasse nach einer Nichtpromotion darf
-nur mit Repetition erfolgen. Repetitionen und Provisorien in den
-Klassenstufen, die den K+S Klassen entsprechen, werden angerechnet.
-3 Alle anderen Schülerinnen und Schüler haben eine Prüfung nach
-Anordnung der Schulleitung abzulegen. Repetitionen und Provisorien
-in den Klassenstufen, die den K+S Klassen entsprechen, werden angerechnet.
-§ 22. Die Aufnahme in höhere Klassen und in die 1. Klasse im Probezeit
-Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel
-einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent
-gemäss Promotionsreglement über die endgültige Aufnahme.
-§ 23. Schülerinnen und Schüler, die ausgetreten sind, haben bei Wiedereintritt
-ihrem Wiedereintritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung zu bestehen. Eine allfällige Repetition und
-allfällige Provisorien werden angerechnet.
 
-1. 10. 14 - 86
+1. 7. 15 - 89
 
 5
 
 413.250.32
 
 Aufnahme in die K+S Klassen am Gymnasium Rämibühl
+
+Aufnahmebedingungen
+
+§ 21.9 1 Schülerinnen und Schüler aus eidgenössisch anerkannten
+Gymnasien können bis zum Ende der 3. Klasse mit dem gleichen Promotionsstand in eine K+S Klasse übernommen werden, ohne eine Prüfung in den schulischen Fächern ablegen zu müssen, wenn
+a. sie das Profil nicht wechseln,
+b. der Schulwechsel wegen eines Wohnortswechsels der Inhaber der
+elterlichen Sorge notwendig ist,
+c. sie sich mit Erfolg einer Eignungsabklärung im musikalischen, tänzerischen bzw. sportlichen Bereich gemäss § 17 Abs. 1 unterzogen
+haben und
+d. freie Plätze vorhanden sind.
+2 Der Übertritt an eine K+S Klasse nach einer Nichtpromotion
+darf nur mit Repetition erfolgen. Repetitionen und Provisorien in den
+Klassenstufen, die den K+S Klassen entsprechen, werden angerechnet.
+3 Bei Übertritten aus Mittelschulen, die dem kantonalzürcherischen
+Gymnasium mit Anschluss an die 6. Klasse der Primarschule entsprechen, werden frühere Repetitionen und Provisorien gemäss § 16 berücksichtigt. Auf die Anrechnung solcher Promotionsentscheide wird
+verzichtet, wenn sich die Schülerin oder der Schüler einer Aufnahmeprüfung unterzieht.
+4 Alle anderen Schülerinnen und Schüler haben eine Prüfung nach
+Anordnung der Schulleitung abzulegen. Repetitionen und Provisorien
+in den Klassenstufen, die den K+S Klassen entsprechen, werden angerechnet.
+
+Probezeit
+
+§ 22.9 Die Aufnahme in die 1. Klasse im Laufe des Schuljahres
+oder in höhere Klassen erfolgt auf eine Probezeit von in der Regel
+einem Semester. Nach deren Ablauf entscheidet der Klassenkonvent
+gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleibt § 21 Abs. 1.
+
+Wiedereintritt
+
+§ 23. Schülerinnen und Schüler, die ausgetreten sind, haben bei
+ihrem Wiedereintritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung zu bestehen. Eine allfällige Repetition und
+allfällige Provisorien werden angerechnet.
 
 D. Besondere Bestimmungen
 Freie
@@ -233,10 +259,17 @@ Würdigung
 Entscheid über die Aufnahme besonderen Umständen angemessen
 Rechnung tragen.
 
-E.
-§ 25.
+6
 
-F. Schlussbestimmung
+Aufnahme in die K+S Klassen am Gymnasium Rämibühl
+
+413.250.32
+
+§ 25.9 Die Schulleitung ist berechtigt, Schülerinnen und Schüler Hospitanten
+in besonderen Fällen ohne Aufnahmeprüfung oder Eignungsabklärung für eine beschränkte Zeit als Hospitantinnen und Hospitanten
+aufzunehmen. Diese unterstehen nicht den Promotionsbestimmungen.
+
+E.9 Schlussbestimmung
 § 26. Dieses Reglement tritt am 1. Januar 2000 in Kraft3.
 
 Inkrafttreten
@@ -255,6 +288,12 @@ seit 22. August 2011.
 Kraft seit 18. August 2014.
 7 Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 143; ABl 2012, 289). In
 Kraft seit 18. August 2014.
+8 Eingefügt durch RRB vom 25. März 2015 (OS 70, 156; ABl 2015-04-02). In
+Kraft seit 1. Juli 2015.
+9 Fassung gemäss RRB vom 25. März 2015 (OS 70, 156; ABl 2015-04-02). In
+Kraft seit 1. Juli 2015.
 2
 
-6
+1. 7. 15 - 89
+
+7
