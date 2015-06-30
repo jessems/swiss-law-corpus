@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "890.700"
 title: "Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialleistungen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.700/versions/2941/show_as_json"
+version: "2015-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/890.700/versions/3725/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Harmonisierung und Koordination von bedarfsabhängigen Sozialle
 
 (Harmonisierungsgesetz Sozialleistungen, SoHaG)
 
-Vom 25. Juni 2008 (Stand 1. Januar 2013)
+Vom 25. Juni 2008 (Stand 1. Juli 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -47,7 +47,7 @@ beschliesst:
 - c) die zentrale Datenbank, die Zugriffsrechte, die Schweigepflicht sowie das für die Datenbank zuständige Organ;
 - d) das Verfahren;
 - e) den Datenschutz;
-- f) die Verwendung und Veröffentlichung von Daten zu statistischen Zwecken.
+- f) \* die Bekanntgabe von Daten zu statistischen und weiteren nicht personenbezogenen Zwecken.
 
 ###### § 3 Geltungsbereich
 
@@ -157,7 +157,7 @@ beschliesst:
 
 ###### § 11 Zugriffsrechte
 
-<sup>1</sup> Die Durchführungsorgane von Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes haben Zugriff auf die zentrale Datenbank gemäss § 9 dieses Gesetzes sowie auf weitere zur Erfüllung ihrer Aufgaben notwendigen Daten wie Steuer-, Personen- und Ereignisdaten. Vorbehalten bleibt § 10 Abs. 2 des Gesetzes über den Schutz von Personendaten im Kanton Basel-Stadt vom 18. März 1992 (nachfolgend DSG BS).
+<sup>1</sup> Die Durchführungsorgane von Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes haben Zugriff auf die zentrale Datenbank gemäss § 9 dieses Gesetzes sowie auf weitere zur Erfüllung ihrer Aufgaben notwendigen Daten wie Steuer-, Personen- und Ereignisdaten. \*
 
 <sup>2</sup> Die Durchführungsorgane von Verbilligungen gemäss § 1 Abs. 1 lit. f dieses Gesetzes haben Zugriff auf einzelne zur Erfüllung ihrer Aufgaben notwendigen Daten aus der zentralen Datenbank gemäss § 9 dieses Gesetzes.
 
@@ -203,7 +203,7 @@ beschliesst:
 
 <sup>1</sup> Sofern überwiegende Privatinteressen gewahrt bleiben, steht die Akteneinsicht zu:
 
-- a) der anspruchsberechtigten Person für die sie betreffenden Daten;
+- a) \* der antragstellenden oder anspruchsberechtigten Person.
 - b) Rechtsmittelinstanzen für die Beurteilung von Verfügungen und Entscheidungen im Zusammenhang mit Leistungen gemäss § 1 Abs. 1 lit. a bis e dieses Gesetzes.
 
 ###### § 19 Rechtsmittelverfahren
@@ -214,7 +214,7 @@ beschliesst:
 
 ###### § 20 Bearbeiten von Personendaten
 
-<sup>1</sup> Die mit der Durchführung und Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, die Personendaten, einschliesslich besonders schützenswerter Daten und Persönlichkeitsprofile, zu bearbeiten oder bearbeiten zu lassen, die sie benötigen um namentlich:
+<sup>1</sup> Die mit der Durchführung und Kontrolle oder der Beaufsichtigung der Durchführung dieses Gesetzes betrauten Organe sind befugt, Personendaten zu bearbeiten oder bearbeiten zu lassen, die sie benötigen um namentlich: \*
 
 - a) Leistungs- und Verbilligungsansprüche zu beurteilen sowie Leistungen und Verbilligungen gemäss § 1 Abs. 1 lit. a bis f zu berechnen und zu gewähren;
 - b) die Aufsicht über die Durchführung dieses Gesetzes auszuüben;
@@ -224,15 +224,15 @@ beschliesst:
 
 <sup>1</sup> Der Austausch von Datenbeständen zwischen den zuständigen Durchführungsorganen beziehungsweise dem Organ gemäss § 13 dieses Gesetzes einerseits und anderen Behörden und Institutionen sowie privaten Dritten andererseits findet entweder elektronisch oder mittels einem geeigneten Datenträger statt. Im Kontakt mit ausserkantonalen Behörden und Institutionen sowie privaten Dritten hat der Austausch von Datenbeständen in verschlüsselter Form zu erfolgen. Der Regierungsrat regelt die Einzelheiten.
 
-###### § 22 Bekanntgabe der Daten an öffentliche Organe resp. private Personen
+###### § 22 \* Bekanntgabe von Personendaten
 
-<sup>1</sup> Die Bekanntgabe von in der zentralen Datenbank gemäss § 9 dieses Gesetzes enthaltenen Daten an öffentliche Organe resp. private Personen richtet sich nach den §§ 10 und 11 DSG BS.
+<sup>1</sup> Die Bekanntgabe von in der zentralen Datenbank gemäss § 9 dieses Gesetzes enthaltenen Personendaten richtet sich nach dem Gesetz über die Information und den Datenschutz vom 9. Juni 2010 (nachfolgend IDG).
 
-###### § 23 Recht der betroffenen Personen auf Auskunft und Einsicht in ihre Daten
+###### § 23 Rechte der betroffenen Personen \*
 
-<sup>1</sup> Das Recht der betroffenen Personen auf Auskunft und Einsicht in ihre Daten richtet sich nach den §§ 19 und 20 DSG BS.
+<sup>1</sup> Die Rechte der betroffenen Personen, wie insbesondere der Zugang zu den eigenen Personendaten und der Schutz der eigenen Personendaten, richten sich nach dem IDG. \*
 
-<sup>2</sup> Das Recht auf Berichtigung unrichtiger Personendaten richtet sich nach § 21 DSG BS.
+<sup>2</sup> … \*
 
 ###### § 24 Datenschutzrechtliche Ausführungsbestimmungen zur zentralen Datenbank
 
@@ -242,21 +242,19 @@ beschliesst:
 - b) die Dauer der Aufbewahrung der Daten;
 - c) die Anonymisierung und Vernichtung der Personendaten nach Ablauf der Aufbewahrungsdauer.
 
-# VI. Kapitel: Verwenden und veröffentlichen der Daten für statistische Zwecke
+# VI. Kapitel: Bekanntgabe von Daten für nicht personenbezogene Zwecke \*
 
-###### § 25 Verwenden der Daten für statistische Zwecke
+###### § 25 \* Bekanntgabe von Daten aus der zentralen Datenbank für statistische und weitere nicht personenbezogene Zwecke
 
-<sup>1</sup> Um dem statistischen Amt sowie weiteren Ämtern und Institutionen des Kantons Basel-Stadt sowie den statistischen Ämtern des Bundes, der anderen Kantone und der Gemeinden die Durchführung statistischer Auswertungen zu ermöglichen, kann das gemäss § 13 dieses Gesetzes zuständige Organ auf Anfrage die Daten ohne Personenbezeichnung und ohne Versichertennummer weitergeben oder durch Abrufverfahren einen Zugriff auf diese Daten erlauben. Ein abweichendes Vorgehen bei der Datenweitergabe ist durch den Regierungsrat in Absprache mit dem kantonalen Datenschutzbeauftragten zu genehmigen.
+<sup>1</sup> Die Bekanntgabe von Daten an die zentrale Statistikstelle des Kantons richtet sich nach den Bestimmungen des Gesetzes über die öffentliche Statistik (StatG) vom 21. Mai 2014.
 
-<sup>2</sup> Das gemäss § 13 dieses Gesetzes zuständige Organ kann die Daten auf Anfrage ohne Personenbezeichnungen und ohne Versichertennummer anderen Organen des Bundes, der Kantone und der Gemeinden sowie Privaten für Zwecke der Statistik, Forschung und Planung zur Verfügung stellen.
+<sup>2</sup> Die Bekanntgabe von Daten für einen nicht personenbezogenen Zweck, namentlich für Planung, Wissenschaft und Forschung, an andere öffentliche Organe im Kanton sowie an öffentliche Organe in anderen Kantonen oder des Bundes richtet sich nach § 22 IDG.
 
-<sup>3</sup> Die Empfängerinnen und Empfänger nach Abs. 2 müssen die erhaltenen Daten nach Abschluss der Arbeiten dem zuständigen Organ zurückgeben oder diesem die Vernichtung der Daten schriftlich bestätigen. Eine Weitergabe der Daten durch die Empfängerinnen und Empfänger nach Abs. 2 an Dritte ist nur mit schriftlicher Zustimmung des zuständigen Organs gemäss § 13 dieses Gesetzes zulässig.
+<sup>3</sup> Die Bekanntgabe von Daten an Private kann zum Zweck der Wissenschaft und Forschung ausschliesslich in anonymisierter Form erfolgen.
 
-<sup>4</sup> Das zuständige Organ gemäss § 13 dieses Gesetzes gibt die Daten nur weiter, wenn der Datenschutz sichergestellt ist und die notwendigen vertraglichen Vereinbarungen getroffen worden sind.
+<sup>4</sup> Anfragen für die Bekanntgabe von Daten sind an das für die zentrale Datenbank zuständige Organ gemäss § 13 dieses Gesetzes zu richten.
 
-###### § 26 Veröffentlichung der Daten für Statistik, Forschung und Planung
-
-<sup>1</sup> Die Ergebnisse von Auswertungen dürfen nur so veröffentlicht werden, dass die betroffenen Personen nicht bestimmbar sind.
+###### § 26 \* …
 
 # VII. Kapitel: Übergangs- und Schlussbestimmungen
 
@@ -298,6 +296,17 @@ KB 28.06.2008
 | 11.01.2012 | 26.02.2012 | § 6 Abs. 2, lit. d) | geändert | - |
 | 11.01.2012 | 26.02.2012 | § 6 Abs. 2, lit. e) | geändert | - |
 | 11.01.2012 | 26.02.2012 | § 10 Abs. 2, lit. j<sup>bis</sup>) | eingefügt | - |
+| 21.05.2014 | 01.07.2015 | § 2 Abs. 1, lit. f) | geändert | - |
+| 21.05.2014 | 01.07.2015 | § 11 Abs. 1 | geändert | - |
+| 21.05.2014 | 01.07.2015 | § 18 Abs. 1, lit. a) | geändert | - |
+| 21.05.2014 | 01.07.2015 | § 20 Abs. 1 | geändert | - |
+| 21.05.2014 | 01.07.2015 | § 22 | totalrevidiert | - |
+| 21.05.2014 | 01.07.2015 | § 23 | Titel geändert | - |
+| 21.05.2014 | 01.07.2015 | § 23 Abs. 1 | geändert | - |
+| 21.05.2014 | 01.07.2015 | § 23 Abs. 2 | aufgehoben | - |
+| 21.05.2014 | 01.07.2015 | Titel VI. Kapitel: | geändert | - |
+| 21.05.2014 | 01.07.2015 | § 25 | totalrevidiert | - |
+| 21.05.2014 | 01.07.2015 | § 26 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -305,17 +314,28 @@ KB 28.06.2008
 |---|---|---|---|---|
 | Erlass | 25.06.2008 | 01.01.2009 | Erstfassung | KB 28.06.2008 |
 | § 1 Abs. 1, lit. b) | 11.01.2012 | 26.02.2012 | aufgehoben | - |
+| § 2 Abs. 1, lit. f) | 21.05.2014 | 01.07.2015 | geändert | - |
 | § 6 Abs. 2, lit. b) | 11.01.2012 | 26.02.2012 | aufgehoben | - |
 | § 6 Abs. 2, lit. c) | 11.01.2012 | 26.02.2012 | geändert | - |
 | § 6 Abs. 2, lit. d) | 11.01.2012 | 26.02.2012 | geändert | - |
 | § 6 Abs. 2, lit. e) | 11.01.2012 | 26.02.2012 | geändert | - |
 | § 10 Abs. 2, lit. j<sup>bis</sup>) | 11.01.2012 | 26.02.2012 | eingefügt | - |
+| § 11 Abs. 1 | 21.05.2014 | 01.07.2015 | geändert | - |
+| § 18 Abs. 1, lit. a) | 21.05.2014 | 01.07.2015 | geändert | - |
+| § 20 Abs. 1 | 21.05.2014 | 01.07.2015 | geändert | - |
+| § 22 | 21.05.2014 | 01.07.2015 | totalrevidiert | - |
+| § 23 | 21.05.2014 | 01.07.2015 | Titel geändert | - |
+| § 23 Abs. 1 | 21.05.2014 | 01.07.2015 | geändert | - |
+| § 23 Abs. 2 | 21.05.2014 | 01.07.2015 | aufgehoben | - |
+| Titel VI. Kapitel: | 21.05.2014 | 01.07.2015 | geändert | - |
+| § 25 | 21.05.2014 | 01.07.2015 | totalrevidiert | - |
+| § 26 | 21.05.2014 | 01.07.2015 | aufgehoben | - |
 
 [^1]: SG 111.100.
 [^2]: Verordnung über das Inkasso und die Bevorschussung von Unterhaltsforderungen (Alimentenbevorschussungsverordnung, ABVV) vom 25. November 2008 (SG 212.200).
 [^3]: Gesetz über die Ausrichtung von Mietzinsbeiträgen an Familien mit Kindern (Mietbeitragsgesetz, MBG) vom 21. November 1990 (SG 890.500).
 [^4]: Gesetz über die Krankenversicherung im Kanton Basel-Stadt vom 15. November 1989 (SG 834.400).
-[^5]: Gesetz betreffend die Tagesbetreuung von Kindern vom 17. September 2003 (SG 815.100).
+[^5]: Gesetz betreffend die Tagesbetreuung von Kindern vom 17. September 2003 (SG 815.100). Mit Änderung vom 17. 9. 2015 ist § 10 des Tagesbetreuungsgesetzes per 1. 1. 2016 aufgehoben worden. Diese Bestimmung war Grundlage für die Ausrichtung von Betreuungsbeiträgen, die somit seither nicht mehr ausgerichtet werden.
 [^6]: Verordnung über Beiträge an die Betreuung von Kindern und Jugendlichen in Heimen und Pflegefamilien vom 25. Oktober 1988 (SG 212.470; Fussnote in der Fassung von § 27 Abs. 2 lit. q des Kindes- und Erwachsenenschutzgesetzes vom 12. 9. 2012 (wirksam seit 1. 1. 2013, SG 212.400; Geschäftsnr. 11.0811).
 [^7]: § 6: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern und -buchstaben.
 [^8]: § 10 Abs. 1 lit. a: Dieser Artikel ist aufgehoben. Massgeblich ist jetzt Art. 50c.
