@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/95531/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/95532/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "pdf"
 ---
@@ -458,6 +458,55 @@ moyen d'un support informatique.
 Demeure réservée la loi sur l’information du public, la protection des
 données et l’archivage.
 
+Chapitre 5bis:
+
+Rémunération du curateur
+
+Art. 32a 1 Rémunération et remboursement des frais du curateur
+1
+
+La rémunération et le remboursement des frais du curateur privé ou du
+curateur professionnel sont prélevés totalement ou en partie sur les biens de la
+personne concernée, pour autant que celle-ci ne soit pas indigente.
+2
+Si la personne concernée est indigente, ces montants sont avancés par sa
+commune de domicile.
+3
+La rémunération du curateur ou du tuteur d'un mineur et le remboursement
+de ses frais sont réglés dans la législation sur la jeunesse.
+Art. 32b 1 Etablissement de l'indigence
+1
+
+L'indigence de la personne concernée s'établit par analogie avec les
+dispositions sur l'assistance judiciaire.
+2
+Si la personne concernée est au bénéfice de l'aide sociale, son indigence est
+réputée établie.
+Art. 32c 1 Remboursement de la commune
+1
+
+La personne concernée est tenue de rembourser l'avance effectuée par la
+commune de domicile dès son retour à meilleure fortune.
+
+211.250
+-9La créance de la commune se prescrit dix ans après le versement de la
+dernière prestation.
+3
+La créance de la commune n'est pas reconnue comme prestation d'assistance
+sociale. Sous réserve de son remboursement par la personne concernée, elle
+reste donc à l'entière charge de la commune.
+4
+Pour le reste, les dispositions de la loi sur l'intégration et l'aide sociale
+s'appliquent par analogie.
+2
+
+Art. 32d 1 Décision de l'APEA
+Lorsque l'APEA arrête la rémunération du curateur et le remboursement de
+ses frais, soit en principe dans la décision d'approbation du rapport d'activité et
+des comptes, elle désigne également le débiteur de la rémunération (personne
+concernée ou commune) et, le cas échéant, le principe même de l'obligation de
+rembourser à la commune de domicile.
+
 Chapitre 6: Dispositions diverses, transitoires et finales
 Art. 33
 Valeurs et placements
@@ -482,9 +531,7 @@ par le code civil suisse.
 2
 Une demande d'assistance administrative doit être faite en la forme écrite et
 être motivée.
-
-211.250
--9Art. 36
+Art. 36
 
 Admission dans l'institution appropriée pour le placement à des
 fins d'assistance
@@ -499,7 +546,9 @@ pour garantir une admission dans l'établissement le plus approprié.
 2
 Lorsque le placement est ordonné pour un autre motif au sens de l'article 426
 CCS à l'égard d'une personne adulte, l'APEA contacte le centre d'indication et
-de suivi (CIS) par l'intermédiaire du service de l'action sociale et lui transmet
+
+211.250
+- 10 de suivi (CIS) par l'intermédiaire du service de l'action sociale et lui transmet
 un dossier complet donnant tous renseignements utiles sur la personne à
 placer et les motifs de la mesure. En cas d'urgence, la personne à placer à des
 fins d'assistance est admise, sans procédure particulière, dans l'établissement
@@ -542,9 +591,7 @@ Surveillance des institutions socio-thérapeutiques et sociales
 Les institutions socio-thérapeutiques et sociales qui accueillent des personnes
 incapables de discernement reçoivent la visite d’un représentant qualifié de
 l’APEA aussi souvent que cela est nécessaire, mais au moins une fois tous les
-
-211.250
-- 10 deux ans.
+deux ans.
 2
 Le représentant de l'autorité doit se renseigner de manière appropriée,
 notamment à l'occasion d'entretiens, sur l'état des pensionnaires et sur la
@@ -558,7 +605,9 @@ Mesures limitant la liberté de mouvement
 1
 Chaque établissement médico-social ou home au sens des articles 382 et
 suivants CCS ainsi que chaque institution appropriée pour le placement à des
-fins d'assistance (art. 426ss CCS) a l'obligation de désigner:
+
+211.250
+- 11 fins d'assistance (art. 426ss CCS) a l'obligation de désigner:
 a) les personnes autorisées à ordonner une mesure limitant la liberté de
 mouvement;
 b) les différentes mesures de contention physique à disposition;
@@ -598,4 +647,22 @@ La présidente du Conseil d'Etat: Esther Waeber-Kalbermatten
 Le chancelier d'Etat: Philipp Spörri
 Porté à la connaissance de l'Office fédéral de la justice le 24 août 2012.
 
+211.250
+- 12 Intitulé et modifications
+Ordonnance sur la protection de l'enfant et
+de l'adulte
+1
+Modification du 27 mai 2015
+
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+BO No 39/2012
+
+Entrée en
+vigueur
+01.01.2013
+
+BO No 23/2015
+
+01.07.2015
