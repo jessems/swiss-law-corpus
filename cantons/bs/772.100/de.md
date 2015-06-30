@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.100"
 title: "Energiegesetz"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.100/versions/2845/show_as_json"
+version: "2015-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.100/versions/3451/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3685"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnG)
 
-Vom 9. September 1998 (Stand 26. Januar 2014)
+Vom 9. September 1998 (Stand 1. Juli 2015)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -275,7 +275,7 @@ beschliesst:
 
 ###### § 29
 
-<sup>1</sup> Der Kanton ist zu Erhebungen über den Energieverbrauch ermächtigt.
+<sup>1</sup> Die zentrale Statistikstelle kann zu statistischen Zwecken Befragungen bei natürlichen und juristischen Personen zum Energieverbrauch durchführen. \*
 
 <sup>2</sup> Der Kanton führt regelmässig Erfolgskontrollen über die eingeleiteten Massnahmen durch, wie etwa Kosten-/Nutzen-Analysen, Fristen, Ist/Soll-Vergleiche, und berichtet darüber.
 
@@ -355,6 +355,7 @@ KB 26.09.1998
 | 11.02.2009 | 01.01.2010 | § 7 Abs. 4 | geändert | - |
 | 14.03.2012 | 29.04.2012 | § 16 Abs. 3 | geändert | - |
 | 11.12.2013 | 26.01.2014 | § 15 Abs. 2 | geändert | - |
+| 21.05.2014 | 01.07.2015 | § 29 Abs. 1 | geändert | - |
 
 # Änderungstabelle - Nach Artikel
 
@@ -381,6 +382,7 @@ KB 26.09.1998
 | § 23 Abs. 2 | 14.11.2001 | 30.12.2001 | aufgehoben | - |
 | § 24 Abs. 1 | 14.11.2001 | 30.12.2001 | eingefügt | - |
 | § 24 Abs. 1<sup>bis</sup> | 14.11.2001 | 30.12.2001 | eingefügt | - |
+| § 29 Abs. 1 | 21.05.2014 | 01.07.2015 | geändert | - |
 
 [^1]: SR 734.71.
 [^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchstaben.
