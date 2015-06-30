@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879"
 title: "Verordnung vom 6. Oktober 1997 über die Adressierungselemente im Fernmeldebereich (AEFV)"
 short: "AEFV"
 lang: "de"
-version: "2015-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20150113/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20150113-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2879_2879_2879/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2879_2879_2879-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Fernmeldebereich
 784.104
 
 (AEFV)
-vom 6. Oktober 1997 (Stand am 1. Januar 2015)
+vom 6. Oktober 1997 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 12b, 28 Absätze 2 und 2bis, 59 Absatz 3, 62 und 64 Absatz 2
@@ -177,6 +177,7 @@ Schweiz bezeichnen, an welche insbesondere Mitteilungen, Vorladungen und Verfüg
 5 Ein Anspruch auf die Zuteilung eines bestimmten Adressierungselementes besteht
 
 nicht.15
+Art. 4a16
 
 8
 9
@@ -186,6 +187,7 @@ nicht.15
 13
 14
 15
+16
 
 SR 431.03
 Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
@@ -202,15 +204,15 @@ Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4173).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Fassung gemäss Ziff. I
 der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4173).
+Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch
+Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
 
 3
 
 784.104
+Art. 5
 
 Fernmeldeverkehr
-
-Art. 4a16
-Art. 5
 
 Gemeinsame Nutzung
 
@@ -259,22 +261,22 @@ Informationen über die Adressierungselemente
 
 1 Das BAKOM macht Informationen über die von ihm zugeteilten Adressierungs-
 
-elemente und deren Nutzungszweck, über den Namen und die Adresse ihrer Inhaberinnen und Inhaber sowie, falls ihr Sitz im Ausland ist, über ihre Korrespondenz16
+elemente und deren Nutzungszweck, über den Namen und die Adresse ihrer Inhaberinnen und Inhaber sowie, falls ihr Sitz im Ausland ist, über ihre Korrespondenzadresse in der Schweiz der Öffentlichkeit zugänglich. Es kann diese Informationen
+durch Abrufverfahren zugänglich machen.18
 17
+18
 
 4
 
-Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch
-Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
 Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
 (AS 2007 1039).
+Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005
+(AS 2005 691).
 
 Adressierungselemente im Fernmeldebereich. V
 
 784.104
 
-adresse in der Schweiz der Öffentlichkeit zugänglich. Es kann diese Informationen
-durch Abrufverfahren zugänglich machen.18
 2 Im Bereich der einzeln zugeteilten Nummern gilt der Grundsatz der Öffentlichkeit
 
 nicht für die Nummernkategorie 0878.19
@@ -307,17 +309,16 @@ liess, um die Zuteilung an andere Interessierte zu verhindern;
 c.24 die Inhaberin oder der Inhaber alle oder einen Teil der ihr oder ihm zugeteilten Adressierungselemente nicht mehr oder nicht hauptsächlich in der
 Schweiz verwendet;
 d.25 die Inhaberin oder der Inhaber die fälligen Verwaltungsgebühren nicht bezahlt;
-18
+
 19
 20
 21
 22
 23
+
 24
 25
 
-Fassung gemäss Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005
-(AS 2005 691).
 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Fassung gemäss
 Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. April 2003 (AS 2003 397).
 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
@@ -327,7 +328,8 @@ Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4173).
 Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4173).
+(AS 2014 4173). Die Berichtigung vom 13. Jan. 2015 betrifft nur den italienischen Text
+(AS 2015 183).
 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4173).
 Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
@@ -384,6 +386,7 @@ regelt notwendigenfalls die Einzelheiten des Übertragungsverfahrens. Diese
 müssen den Grundsätzen der Objektivität, der Nichtdiskriminierung und der Trans-
 
 26
+
 27
 28
 29
@@ -392,7 +395,8 @@ müssen den Grundsätzen der Objektivität, der Nichtdiskriminierung und der Tra
 6
 
 Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Jan. 2015
-(AS 2014 4173).
+(AS 2014 4173). Die Berichtigung vom 13. Jan. 2015 betrifft nur den italienischen Text
+(AS 2015 183).
 Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
 (AS 2007 1039).
 Fassung gemäss Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
@@ -1100,7 +1104,7 @@ Vorschriften.
 erhoben.
 
 2b. Abschnitt: Zuteilung von Einzelnummern67
-Art. 24b 68
+Art. 24b68
 
 Allgemeine Bestimmungen
 
@@ -1168,7 +1172,7 @@ Inhaberin oder der Inhaber einer zugeteilten Einzelnummer muss dem
 BAKOM auf Anfrage bekannt geben, welche Dienstleistungen zu einem gegebenen
 Zeitpunkt erbracht wurden.75
 
-Art. 24d 76
+Art. 24d76
 
 Alphanumerische Bezeichnung
 
@@ -1184,7 +1188,7 @@ Bezeichnung einer Nummer richtet sich nach den zivilrechtlichen Bestimmungen.
 die bei deren Zuteilung gemeldete alphanumerische Bezeichnung nutzen. Für die
 Bekanntgabe der Nummer kann sie oder er diese Bezeichnung am Ende mit weiteren
 alphanumerischen Zeichen ergänzen. Die Fernmeldedienstanbieterinnen sind verpflichtet, die ergänzten Zeichen beim Verbindungsaufbau zu ignorieren.
-Art. 24e 78
+Art. 24e78
 
 Nutzungsbedingungen
 
@@ -1192,11 +1196,9 @@ Nutzungsbedingungen
 
 grammen dürfen keine Verbindungen zu 090x-Nummern hergestellt werden, um
 Waren und Dienstleistungen in Rechnung zu stellen.79
-2 Die Verbindungen zu den nationalen Nummern des Typs 0800 und den inter-
+2 Die Verbindungen zu den nationalen Nummern des Typs 0800 und zu den interna-
 
-nationalen Nummern des Typs 00800 müssen für die Anrufenden kostenlos sein.
-Vorbehalten bleiben allfällige Gebühren für die Benutzung eines Anschlusses ohne
-
+tionalen Nummern des Typs 00800 müssen für die Anrufenden kostenlos sein.80
 73
 74
 75
@@ -1204,6 +1206,7 @@ Vorbehalten bleiben allfällige Gebühren für die Benutzung eines Anschlusses o
 77
 78
 79
+80
 
 18
 
@@ -1221,18 +1224,21 @@ Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005
 (AS 2005 691).
 Fassung gemäss Ziff. I der V vom 22. Juni 2005, in Kraft seit 1. Aug. 2005
 (AS 2005 3385).
+Fassung gemäss Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Juli 2015
+(AS 2014 4173).
 
 Adressierungselemente im Fernmeldebereich. V
 
 784.104
 
-Abonnementsvertrag, beispielsweise einer öffentlichen Sprechstelle oder eines
-Mobilanschlusses mit vorausbezahlten Gesprächskosten.
+2bis Für Verbindungen zu Nummern des Typs 084x und 0878 darf den Anrufenden
+maximal die Gebühr nach Artikel 39a Absatz 1 der Verordnung vom 9. März 200781
+über Fernmeldedienste in Rechnung gestellt werden.82
 3 Das BAKOM legt die weiteren Bedingungen für die Nutzung der einzeln zugeteil-
 
 ten Nummern fest und erlässt gegebenenfalls die notwendigen technischen und
 administrativen Vorschriften.
-Art. 24f 80
+Art. 24f83
 
 In- und Ausserbetriebnahme
 
@@ -1250,9 +1256,9 @@ melden. Wird eine einzeln zugeteilte Nummer nicht spätestens 30 Tage nach einer
 Ausserbetriebnahme wieder durch eine Fernmeldedienstanbieterin in Betrieb genommen, so gilt sie als widerrufen und kann vom BAKOM neu zugeteilt werden.
 Diese Bestimmung ist nicht anwendbar auf Ausserbetriebnahmen nach Artikel 11
 Absatz 2.
-Art. 24g 81
+Art. 24g84
 
-Art. 24h 82
+Art. 24h85
 
 Sperrung durch die Fernmeldedienstanbieterinnen
 
@@ -1268,10 +1274,15 @@ Nummern, die automatisch mittels PC- oder Web-Dialer gewählt werden, sperren.
 Sie müssen mindestens alle 30 Tage überprüfen, ob die Sperrung noch gerechtfertigt
 ist.
 
-80
 81
 82
+83
+84
+85
 
+SR 784.101.1
+Eingefügt durch Ziff. I der V vom 5. Nov. 2014, in Kraft seit 1. Juli 2015
+(AS 2014 4173).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005
 (AS 2005 691).
 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch Ziff. I
@@ -1282,7 +1293,7 @@ Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005
 19
 
 784.104
-Art. 24i83
+Art. 24i86
 
 Fernmeldeverkehr
 
@@ -1298,7 +1309,7 @@ Zuteilungsbedingungen
 1 Das BAKOM kann für einen der in den Artikeln 28–32 aufgeführten Dienste eine
 
 Kurznummer zuteilen, wenn der entsprechende Dienst jederzeit in der gesamten
-Schweiz und in den drei Amtssprachen zur Verfügung steht.84
+Schweiz und in den drei Amtssprachen zur Verfügung steht.87
 2 Wollen mehrere Dienstanbieterinnen einen ähnlichen Dienst anbieten, müssen sie
 
 die gleiche Kurznummer gemeinsam nutzen.
@@ -1308,14 +1319,14 @@ landesweiten Verfügbarkeit oder die Verwendung der gleichen Kurznummer eine
 unverhältnismässige Härte darstellen würde.
 4 Es kann für die Inbetriebnahme der Kurznummer eine Frist vorsehen. Diese Frist
 
-wird in der Zuteilungsverfügung festgelegt.85
+wird in der Zuteilungsverfügung festgelegt.88
 Art. 26
 
 Format und technische Anforderungen
 
 Die Kurznummern bestehen grundsätzlich aus drei Ziffern, von denen die erste eine
 1 ist (Format=1xx). Das BAKOM kann sie um eine oder zwei Zusatzziffern erweitern.
-Art. 2786
+Art. 2789
 
 Kommunikationsfähigkeit und Bereitstellung für die
 Teilnehmerinnen und Teilnehmer
@@ -1330,10 +1341,10 @@ Inbetriebnahme neuer Kurznummern mindestens 60 Tage im Voraus mitteilen.
 Teilnehmern den Zugang zu den Kurznummern spätestens auf den mitgeteilten
 Zeitpunkt der Inbetriebnahme bereitstellen.
 
-83
-84
-85
 86
+87
+88
+89
 
 20
 
@@ -1357,7 +1368,7 @@ Notrufdienste
 1 Für die Notrufdienste stehen die folgenden Kurznummern zur Verfügung; sie sind
 
 von Organisationen zu betreiben, die von den zuständigen Behörden anerkannt
-sind:87
+sind:90
 a.
 
 112: Europäische Notrufnummer;
@@ -1378,11 +1389,11 @@ e.
 
 144: Sanitätsnotruf;
 
-f.88 147: Telefonhilfe für Kinder und Jugendliche.
+f.91 147: Telefonhilfe für Kinder und Jugendliche.
 2 Für die Zuteilung und Verwaltung dieser Kurznummern werden keine Verwal-
 
 tungsgebühren erhoben.
-Art. 2989
+Art. 2992
 
 Rettungsdienste und Pannendienste
 
@@ -1397,23 +1408,23 @@ Sicherheits-Informationsdienste
 1 Das BAKOM kann der Gesuchstellerin eine Kurznummer zuteilen, wenn diese
 
 Informationsdienste für die öffentliche Sicherheit anbieten will, die die Anrufenden
-bei konkreten Gefahrensituationen informieren oder beraten.90
+bei konkreten Gefahrensituationen informieren oder beraten.93
 2 Die Gesuchstellerin muss bei der Eingabe ihres Gesuchs glaubwürdig darlegen,
 
 dass ihr Dienst pro Jahr mindestens 1 Million Male angerufen wird.
 3 Wird
 
 die erforderliche Anzahl Anrufe während zweier aufeinander folgender
-Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.91
+Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.94
 
-4 …92
+4 …95
 
-87
-88
-89
 90
 91
 92
+93
+94
+95
 
 Fassung gemäss Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000
 (AS 2000 1093).
@@ -1434,8 +1445,8 @@ Aufgehoben durch Ziff. I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015
 
 Fernmeldeverkehr
 
-Art. 3193
-Art. 31a 94
+Art. 3196
+Art. 31a 97
 
 Auskunftsdienste über die Verzeichnisse
 
@@ -1444,21 +1455,21 @@ Auskunftsdienste über die Verzeichnisse
 Auskunftsdienste über die schweizerischen Teilnehmerverzeichnisse des öffentlichen Telefondienstes anbieten will.
 1bis Die zugeteilte Nummer kann für die Bereitstellung von auf Auskunftsdiensten
 aufbauenden Mehrwertdiensten (verbundene Dienste) genutzt werden. Das BAKOM
-legt die genehmigten verbundenen Dienste fest.95
+legt die genehmigten verbundenen Dienste fest.98
 2 Die Gesuchstellerin muss bei der Eingabe ihres Gesuchs glaubwürdig darlegen,
 
 dass ihr Dienst pro Jahr eine Anzahl Anrufe verzeichnet, die mindestens 1 % der
-Gesamtzahl jährlicher Anrufe auf die zur Erbringung von Verzeichnisauskunftsdiensten zugeteilten Kurznummern entspricht.96
+Gesamtzahl jährlicher Anrufe auf die zur Erbringung von Verzeichnisauskunftsdiensten zugeteilten Kurznummern entspricht.99
 3 Wird
 
 die erforderliche Anzahl Anrufe während zweier aufeinander folgender
-Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.97
+Kalenderjahre nicht erreicht, so kann die Kurznummer widerrufen werden.100
 
-3bis …98
+3bis …101
 4 Das BAKOM erlässt die notwendigen administrativen und technischen Vorschrif-
 
 ten.
-Art. 31b 99
+Art. 31b 102
 
 Kurznummern für europäisch harmonisierte Dienste
 
@@ -1475,47 +1486,44 @@ Schweiz erbringen will.
 für europäisch harmonisierte Dienste können in Bezug auf die
 Anzahl Ziffern vom Format nach Artikel 26 abweichen.
 
-93
-94
-95
 96
-97
-98
-99
-
-22
 
 Aufgehoben durch Ziff. I der V vom 5. Dez. 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 4775).
+97
 Eingefügt durch Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001
 (AS 2001 2726).
+98
 Eingefügt durch Ziff. I der V vom 9. März 2007, in Kraft seit 1. April 2007
 (AS 2007 1039).
+99
 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5845).
-Fassung gemäss Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. März 2003
+100 Fassung gemäss Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. März 2003
 (AS 2003 397).
-Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch Ziff.
+101 Eingefügt durch Ziff. I der V vom 9. März 2007 (AS 2007 1039). Aufgehoben durch Ziff.
 I der V vom 5. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4173).
-Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005
+102 Eingefügt durch Ziff. I der V vom 19. Jan. 2005, in Kraft seit 1. Febr. 2005
 (AS 2005 691).
+
+22
 
 Adressierungselemente im Fernmeldebereich. V
 
 784.104
 
-3bis Verbindungen zu Kurznummern für europäisch harmonisierte Dienste von sozialem Wert müssen für die Anrufenden kostenlos sein.100
+3bis Verbindungen zu Kurznummern für europäisch harmonisierte Dienste von sozialem Wert müssen für die Anrufenden kostenlos sein.103
 4 Das BAKOM kann für Kurznummern für europäisch harmonisierte Dienste Nut-
 
 zungsbedingungen erlassen.
-Art. 32101
+Art. 32104
 
 Verzeichnis und Vermittlungsdienst für Sehbehinderte und
 Personen mit eingeschränkter Mobilität
 
 1 Der Zugang zum Verzeichnis und zum Vermittlungsdienst für Sehbehinderte und
 
-Personen mit eingeschränkter Mobilität im Sinne von Artikel 15 Absatz 1 Buchstabe g der Verordnung vom 9. März 2007102 über Fernmeldedienste muss über die
+Personen mit eingeschränkter Mobilität im Sinne von Artikel 15 Absatz 1 Buchstabe g der Verordnung vom 9. März 2007105 über Fernmeldedienste muss über die
 Kurznummer 1145 sichergestellt sein.
 2 Für die Zuteilung und die Verwaltung der Kurznummer 1145 wird keine Verwal-
 
@@ -1533,20 +1541,20 @@ Informationspflicht
 1 Die Inhaberinnen von Kurznummern, ausgenommen die Inhaberinnen von Kurz-
 
 nummern zur Identifikation der Anbieterin (Auswahlcodes), müssen dem BAKOM
-auf Ende jedes Kalenderjahres die Anzahl Anrufe pro Jahr bekannt geben.103
+auf Ende jedes Kalenderjahres die Anzahl Anrufe pro Jahr bekannt geben.106
 2 Das BAKOM
 
 kann von der Anbieterin von Fernmeldediensten, mit deren Unterstützung die Inhaberin der Kurznummer ihren Dienst betreibt, verlangen, die Anzahl
 Anrufe pro Jahr zu bescheinigen.
 
-100
+103
 
 Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5845).
-101 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+104 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5845).
-102 SR 784.101.1
-103 Fassung gemäss Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. März 2003
+105 SR 784.101.1
+106 Fassung gemäss Ziff. I der V vom 19. Febr. 2003, in Kraft seit 1. März 2003
 (AS 2003 397).
 
 23
@@ -1556,7 +1564,7 @@ Eingefügt durch Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 Fernmeldeverkehr
 
 3. Kapitel:
-Adressierungselemente des Nummerierungsplans X.121104 (DNIC)
+Adressierungselemente des Nummerierungsplans X.121107 (DNIC)
 Art. 35
 
 Zuteilung
@@ -1594,7 +1602,7 @@ kann einen DNIC effektiv zwischen mehreren Inhaberinnen aufteilen, sobald 75 Pro
 5 Es bearbeitet die Gesuche für die Zuteilung eines Zehntel-DNIC in der Reihen-
 
 folge ihres Eingangs und solange für die Schweiz zugeteilte DNIC vorhanden
-sind.105
+sind.108
 Art. 36
 
 Neuzuteilung
@@ -1617,11 +1625,11 @@ dieser Name noch keiner anderen Fernmeldedienstanbieterin in der Schweiz zugetei
 
 verwenden.
 
-104
+107
 
 Empfehlung der ITU-T. Sie kann bei der Internationalen Fernmeldeunion, Place des
 Nations, 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-105 Fassung gemäss Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000
+108 Fassung gemäss Ziff. I der V vom 5. April 2000, in Kraft seit 1. Mai 2000
 (AS 2000 1093).
 
 24
@@ -1690,18 +1698,18 @@ Zuteilung von NSAP-Adressen
 
 1 Das BAKOM kann einer Gesuchstellerin eine NSAP-Adresse nach dem Format
 
-ISO-DCC oder ISO-ICD zuteilen, wie sie in der ITU-T-Empfehlung X.213106
-ISO/IEC-Norm 8348107 definiert ist.
+ISO-DCC oder ISO-ICD zuteilen, wie sie in der ITU-T-Empfehlung X.213109
+ISO/IEC-Norm 8348110 definiert ist.
 2 Grundlage für die Zuteilung von ISO-DCC NSAP-Adressen bildet die Schweizer
 
-Norm SN 074 020108.
-106
+Norm SN 074 020111.
+109
 
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
-107 Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation,
+110 Diese Norm kann beim Zentralsekretariat der internationalen Normierungsorganisation,
 1, rue de Varembé, 1211 Genève 20, bezogen werden.
-108 Die Texte dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
+111 Die Texte dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
 für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 25
@@ -1727,14 +1735,14 @@ Adressen eindeutig sind.
 3 Sie kann nur mit Systemen kommunizieren, deren NSAP-Adressen vorschrifts-
 
 mässig innerhalb der Hierarchie von NSAP-Adressen zugeteilt wurden, die in der
-ITU-T-Empfehlung X.213109 ISO/IEC-Norm 8348110, Anhang A, erwähnt ist.111
+ITU-T-Empfehlung X.213112 ISO/IEC-Norm 8348113, Anhang A, erwähnt ist.114
 Art. 42
 
 Zuteilung eines ICD
 
-1 Wer einen ICD-Code nach der ISO/IEC-Norm 6523112 benutzen will, muss diesen
+1 Wer einen ICD-Code nach der ISO/IEC-Norm 6523115 benutzen will, muss diesen
 
-beim BAKOM beantragen.113
+beim BAKOM beantragen.116
 2 Erfüllt das Gesuch die erforderlichen Bedingungen, leitet es das BAKOM an die
 
 für die Zuteilung zuständige internationale Stelle weiter.
@@ -1752,19 +1760,19 @@ dieser nach den internationalen Normen benutzt wird;
 b.
 
 der Gesuchstellerin nicht bereits ein anderer Schweizer Objektbezeichner
-des gleichen Typs zugeteilt worden ist.114
+des gleichen Typs zugeteilt worden ist.117
 
 2 Es definiert die Struktur der Objektbezeichner, die von den der Schweiz zugeteilten
 
-Knoten abhängen.115
+Knoten abhängen.118
 
-109
-110
-111
 112
 113
 114
 115
+116
+117
+118
 
 26
 
@@ -1789,18 +1797,18 @@ Adressierungselemente im Fernmeldebereich. V
 
 3 Die Grundlagen betreffend die Zuteilung von Objektbezeichnern bilden die ITU-T-
 
-Empfehlung X.680116 ISO/IEC-Norm 8824117 und die Vorschriften des BAKOM.118
+Empfehlung X.680119 ISO/IEC-Norm 8824120 und die Vorschriften des BAKOM.121
 Art. 44
 
 Zuteilung einer IIN
 
-1 Wer einen IIN-Code nach der ITU-T-Empfehlung E.118119 benutzen will, muss
+1 Wer einen IIN-Code nach der ITU-T-Empfehlung E.118122 benutzen will, muss
 
-diesen beim BAKOM beantragen.120
+diesen beim BAKOM beantragen.123
 2 Erfüllt das Gesuch die erforderlichen Bedingungen, so leitet es das BAKOM an die
 
 für die Zuteilung zuständige internationale Stelle weiter.
-Art. 45121
+Art. 45124
 
 Zuteilung eines ISPC
 
@@ -1808,11 +1816,11 @@ Zuteilung eines ISPC
 
 Fernmeldedienstes, der seinerseits mit andern gleichwertigen internationalen Diensten verbunden ist, einen ISPC zu.
 1bis Es kann der Betreiberin eines privaten GSM-R-Funknetzes einen ISPC zuteilen,
-wenn diese keinen internationalen öffentlichen Fernmeldedienst anbietet.122
+wenn diese keinen internationalen öffentlichen Fernmeldedienst anbietet.125
 2 Es bearbeitet die Gesuche für die Zuteilung eines ISPC in der Reihenfolge ihres
 
 Eingangs und solange für die Schweiz zugeteilte ISPC vorhanden sind.
-3 Die Zuteilung erfolgt nach der ITU-T-Empfehlung Q.708123.
+3 Die Zuteilung erfolgt nach der ITU-T-Empfehlung Q.708126.
 
 Art. 46
 
@@ -1823,17 +1831,17 @@ Zuteilung eines NSPC
 Zwischennetzes (NI=11) zu.
 2 Die Betreiberin einer Fernmeldeanlage verwaltet die Signalisierungspunkt-Codes
 
-ihres eigenen Netzes (NI=10) nach der ITU-T-Empfehlung Q.705124.
+ihres eigenen Netzes (NI=10) nach der ITU-T-Empfehlung Q.705127.
 
-116
-117
-118
 119
 120
 121
 122
 123
 124
+125
+126
+127
 
 Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 1211 Genève 20, bezogen werden; siehe auch: www.itu.int/rec/T-REC-E/en
@@ -1857,7 +1865,7 @@ Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 27
 
 784.104
-Art. 47125
+Art. 47128
 
 Fernmeldeverkehr
 
@@ -1866,7 +1874,7 @@ Zuteilung eines MNC
 1 Auf
 
 Antrag teilt das BAKOM einer Anbieterin von Fernmeldediensten einen
-Mobile Network Code (MNC) nach der ITU-T-Empfehlung E.212126 zu, sofern die
+Mobile Network Code (MNC) nach der ITU-T-Empfehlung E.212129 zu, sofern die
 Anbieterin:
 a.
 
@@ -1875,39 +1883,39 @@ Mobilfunktechnik verfügt; oder
 
 b.
 
-mit einer Inhaberin einer Funkkonzession nach Buchstabe a eine Vereinbarung über die Nutzung von deren schweizerischem Mobilfunknetz (nationales Roaming) abgeschlossen hat.127
+mit einer Inhaberin einer Funkkonzession nach Buchstabe a eine Vereinbarung über die Nutzung von deren schweizerischem Mobilfunknetz (nationales Roaming) abgeschlossen hat.130
 
 1bis Das BAKOM kann der Betreiberin eines Fernmeldenetzes einen MNC zuteilen,
 wenn dies bei der Zusammenschaltung mit in- oder ausländischen Anbieterinnen für
-die Identifikation des Netzes nötig ist.128
+die Identifikation des Netzes nötig ist.131
 2 Es kann einer Betreiberin eines privaten Funknetzes GSM-R einen MNC zuteilen,
 
-wenn diese keine Fernmeldedienste anbietet.129
+wenn diese keine Fernmeldedienste anbietet.132
 3 Es bearbeitet die Gesuche um Zuteilung eines MNC in der Reihenfolge ihres
 
-Eingangs und solange für die Schweiz zugeteilte MNC vorhanden sind.130
-Art. 47a131
+Eingangs und solange für die Schweiz zugeteilte MNC vorhanden sind.133
+Art. 47a134
 
 Zuteilung eines Sechzehntel-CUG Interlock Codes
 
 1 Auf
 
-Antrag teilt das BAKOM einer Anbieterin von Fernmeldediensten Sechzehntel-CUG Interlock Codes nach der ITU-T-Empfehlung Q.763132 zu.
+Antrag teilt das BAKOM einer Anbieterin von Fernmeldediensten Sechzehntel-CUG Interlock Codes nach der ITU-T-Empfehlung Q.763135 zu.
 
 2 Es bearbeitet die Gesuche für die Zuteilung von Sechzehntel-CUG Interlock Codes
 
 in der Reihenfolge ihres Eingangs und solange für die Schweiz zugeteilte CUG
 Interlock Codes vorhanden sind.
 
-125
-126
-
-127
 128
 129
+
 130
 131
 132
+133
+134
+135
 
 28
 
@@ -1930,7 +1938,7 @@ Diese Empfehlung kann bei der Internationalen Fernmeldeunion, Place des Nations,
 
 Adressierungselemente im Fernmeldebereich. V
 
-Art. 47b133
+Art. 47b136
 
 784.104
 
@@ -1938,29 +1946,29 @@ Zuteilung eines T-MNC für die PMR/PAMR-Funknetze
 
 1 Auf Antrag teilt das BAKOM einer Anbieterin von Fernmeldediensten einen Tetra
 
-Mobile Network Code nach der ETS-Norm 300 392-1 des ETSI134 zu.
+Mobile Network Code nach der ETS-Norm 300 392-1 des ETSI137 zu.
 2 Es bearbeitet die Gesuche für die Zuteilung eines T-MNC in der Reihenfolge ihres
 
 Eingangs und solange für die Schweiz zugeteilte T-MNC vorhanden sind.
-Art. 47c135
+Art. 47c138
 
 Zuteilung von Rufzeichen für die Übertragung von Daten
 auf den Frequenzen des Jedermannsfunks
 
 Auf Antrag teilt das BAKOM ein Rufzeichen nach Anhang 42 des Radioreglements
-vom 17. November 1995136 für die Übertragung von Daten auf den Frequenzen des
+vom 17. November 1995139 für die Übertragung von Daten auf den Frequenzen des
 Jedermannsfunks zu, wie es das Datenfunk-Protokoll (Packet Radio) verlangt.
 Art. 48
 
 Zuteilung eines Hersteller-Codes
 
 Auf Antrag teilt das BAKOM einen Hersteller-Code nach der ITU-T-Empfehlung
-T.35137 zu.
-Art. 49138
+T.35140 zu.
+Art. 49141
 
 Zuteilung eines Unternehmer-Codes
 
-1 Wer einen Unternehmer-Code nach der ITU-T Empfehlung M.1400139 benutzen
+1 Wer einen Unternehmer-Code nach der ITU-T Empfehlung M.1400142 benutzen
 
 will, muss diesen beim BAKOM beantragen.
 2 Erfüllt das Gesuch die erforderlichen Bedingungen, leitet es das BAKOM an die
@@ -1980,13 +1988,13 @@ Meldepflicht
 
 teilten Kommunikationsparameter nicht mehr benutzt.
 
-133
-134
-135
 136
 137
 138
 139
+140
+141
+142
 
 Eingefügt durch Ziff. I der V vom 31. Okt. 2001, in Kraft seit 15. Nov. 2001
 (AS 2001 2726).
@@ -2022,17 +2030,17 @@ Normen und Empfehlungen für die Schweiz gilt.
 2 Es kann internationale Vereinbarungen technischen und administrativen Inhalts,
 
 die in den Anwendungsbereich dieser Verordnung fallen, abschliessen.
-3 …140
+3 …143
 
 2. Abschnitt: Übergangsbestimmungen
-Art. 53141
+Art. 53144
 
 Anpassung der allgemeinen Bedingungen der Registerbetreiberin
 für die der Domain «.ch» untergeordneten Domain-Namen
 
 Die Registerbetreiberin passt die allgemeinen Bedingungen ihres Dienstleistungsangebots an und legt sie dem BAKOM innert drei Monaten nach Inkrafttreten von
 Artikel 14f Absatz 3bis und Artikel 14fbis zur Genehmigung vor (Art. 14c Abs. 2).
-Art. 54142
+Art. 54145
 
 Kurznummern
 
@@ -2043,17 +2051,17 @@ Wird innerhalb eines Kalenderjahres die Zahl von 500 000 Anrufen nicht erreicht,
 wird die betreffende Nummer innert Jahresfrist endgültig ausser Betrieb gesetzt. Die
 Nummern dürfen weder übernommen noch auf andere Inhaberinnen übertragen
 werden.
-Art. 54a143
+Art. 54a146
 
-140
+143
 
 Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007
 (AS 2007 1039).
-141 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+144 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5845).
-142 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
+145 Fassung gemäss Ziff. I der V vom 4. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5845).
-143 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Aufgehoben durch
+146 Eingefügt durch Ziff. I der V vom 5. April 2000 (AS 2000 1093). Aufgehoben durch
 Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
 
 30
@@ -2062,21 +2070,21 @@ Adressierungselemente im Fernmeldebereich. V
 
 784.104
 
-Art. 55 und 56 144
-Art. 56a 145
-Art. 56b und 56c 146
+Art. 55 und 56 147
+Art. 56a 148
+Art. 56b und 56c 149
 
 3. Abschnitt: Inkrafttreten
 Art. 57
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.
 
-144
+147
 
 Aufgehoben durch Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007
 (AS 2007 1039).
-145 Eingefügt durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 273). Aufgehoben durch
+148 Eingefügt durch Ziff. I der V vom 19. Dez. 2001 (AS 2002 273). Aufgehoben durch
 Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
-146 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch
+149 Eingefügt durch Ziff. I der V vom 19. Jan. 2005 (AS 2005 691). Aufgehoben durch
 Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
 
 31
@@ -2085,7 +2093,7 @@ Ziff. I der V vom 9. März 2007, mit Wirkung seit 1. April 2007 (AS 2007 1039).
 
 Fernmeldeverkehr
 
-Anhang147
+Anhang150
 (Art. 1)
 
 Begriffe und Abkürzungen
@@ -2117,7 +2125,7 @@ Telefax-Geräte der Gruppe 3 (keine normalisierten Mittel) verwendet wird und
 dessen Struktur in der ITU-T-Empfehlung T.35a spezifiziert ist.
 ICD (International Code Designator): Bezeichnung des Formats einer NSAPAdresse für multinationale OSI-Netzwerke.
 
-147
+150
 
 32
 
