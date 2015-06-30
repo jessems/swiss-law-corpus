@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.626"
 title: "Verordnung über den Weiterbildungsstudiengang «Master of Advanced Studies in Real Estate» an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-04-01"
-source: "https://zh.odat.ch/cc/415.626-069.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/415.626-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23754"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -173,13 +173,11 @@ Die Trägerschaft obliegt der Wirtschaftswissenschaftlichen Fakultät der Univer
 
 <sup>4</sup> Bleibt eine Studierende oder ein Studierender der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt der Leistungsnachweis als nicht bestanden.
 
-###### § 15 Benotung
+###### § 15[^3] Benotung
 
-<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden mit den Noten 1–6 bewertet. Viertelnoten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit dem Prädikat «bestanden» oder «nicht bestanden» bewertet.
+<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
 
 <sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Einzelnoten.
-
-<sup>3</sup> Die Schlussnote bestimmt das Prädikat wie folgt: ab 5,5 summa cum laude (hervorragend); ab 5 magna cum laude (gut); ab 4,5 cum laude (befriedigend); ab 4 rite (ausreichend).
 
 ###### § 16 Betrugshandlungen
 
@@ -223,3 +221,4 @@ Die vorliegende Verordnung tritt am 1. April 2010 in Kraft.
 
 [^1]: OS 65, 226.
 [^2]: LS 415.112.
+[^3]: Fassung gemäss URB vom 7. April 2015 (OS 70, 231; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
