@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "104"
 title: "Gesetz über die Gewaltentrennung"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/15739/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/15743/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3684"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Gesetz
 über die Gewaltentrennung
-Vom 23. Juni 1999 (Stand 1. Januar 2015)
-
+Vom 23. Juni 1999 (Stand 1. Juli 2015)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 51 Absatz 3 der Kantonsverfassung1),
 beschliesst:2)
@@ -41,9 +40,10 @@ a.
 dem direkten Weisungsrecht des Direktionsvorstehers oder der Direktionsvorsteherin unterstehen;
 b.
 regelmässig an Vorlagen des Regierungsrates an den Landrat mitarbeiten;
+*
 c.
-den Parlamentsdiensten des Landrates (Landeskanzlei, Finanzkontrolle,
-Rechtsdienst des Regierungsrates) angehören.
+den Parlamentsdiensten des Landrats (Landeskanzlei, Finanzkontrolle,
+Rechtsdienst von Regierungsrat und Landrat) angehören.
 
 1) GS 29.276, SGS 100
 2) In der Volksabstimmung vom 26. September 1999 angenommen.
@@ -55,8 +55,6 @@ GS 33.0823
 2
 
 104
-
-2
 
 Insbesondere können dem Landrat nicht angehören:
 a.
@@ -73,6 +71,8 @@ e.
 der Chief Controller oder die Chief Controllerin;
 f.
 die Direktionscontroller und Direktionscontrollerinnen.
+2
+
 § 4
 Dekret
 1
@@ -140,11 +140,22 @@ GS 38.0273
 
 Anhang 1
 
-Name und Inhalt geändert
+Name und Inhalt ge-
 
 GS 38.0273
 
+ändert
+10.04.2014
+
+01.07.2015
+
+§ 3 Abs. 1, lit. c.
+
 * Änderungstabellen am Schluss des Erlasses
+
+geändert
+
+GS 2014.099
 
 GS 33.0823
 
@@ -183,15 +194,27 @@ geändert
 
 GS 38.0273
 
+§ 3 Abs. 1, lit. c.
+
+10.04.2014
+
+01.07.2015
+
+geändert
+
+GS 2014.099
+
 Anhang 1
 
 16.05.2013
 
 01.01.2015
 
-Name und Inhalt geändert
+Name und Inhalt geän-
 
 GS 38.0273
+
+dert
 
 * Änderungstabellen am Schluss des Erlasses
 
