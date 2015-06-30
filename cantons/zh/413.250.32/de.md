@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.32"
 title: "Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich mit Anschluss an die 2. Klasse der Sekundarstufe"
 lang: "de"
-version: "2014-08-18"
-source: "https://zh.odat.ch/cc/413.250.32-086.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/413.250.32-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23328"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -105,13 +105,21 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 ## 2. Prüfungsfreier Übertritt
 
-###### § 16 Übertritt aus Gymnasien
+###### § 16[^6] Übertritt aus kantonalzürcherischen Gymnasien
 
-<sup>1</sup> Auf eine Aufnahmeprüfung wird bei Schülerinnen und Schülern der 2. Klasse kantonalzürcherischer Gymnasien mit Anschluss an die 6. Klasse der Primarschule verzichtet, sofern sie an ihrer angestammten Schulabteilung in die 3. Klasse übertreten könnten. Eine allfällige Repetition wird angerechnet.
+<sup>1</sup> Schülerinnen und Schüler der 2. Klasse kantonalzürcherischer Gymnasien mit Anschluss an die 6. Klasse der Primarschule können mit dem gleichen Promotionsstand ohne Aufnahmeprüfung übernommen werden, sofern sie an ihrer angestammten Schulabteilung in die 3. Klasse übertreten könnten. Eine Repetition wird angerechnet.
 
-<sup>2</sup> Nach dem reglementarischen 9. Schuljahr können Schülerinnen und Schüler kantonalzürcherischer Maturitätsschulen prüfungsfrei und definitiv in die 1. Klasse übernommen werden, wenn sie an ihrer angestammten Schulabteilung noch repetieren könnten. Ein solcher Übertritt gilt als Repetition. Eine allfällige Versetzung ins Provisorium am Ende des 1. Semesters des reglementarischen 9. Schuljahres wird angerechnet.
+<sup>2</sup> Nach dem reglementarischen 9. Schuljahr können Schülerinnen und Schüler kantonalzürcherischer Gymnasien ohne Aufnahmeprüfung und definitiv in die 1. Klasse übernommen werden, wenn sie an ihrer angestammten Schulabteilung noch repetieren könnten. Ein solcher Übertritt gilt als Repetition. Eine Versetzung ins Provisorium am Ende des 1. Semesters des reglementarischen 9. Schuljahres wird angerechnet.
 
-<sup>3</sup> Für Schülerinnen und Schüler anderer schweizerisch anerkannter Gymnasien mit eigenem Unterbau gilt diese Regelung sinngemäss. Die übrigen Mittelschülerinnen und Mittelschüler haben sich den gleichen Bedingungen zu unterziehen wie die Kandidatinnen und Kandidaten gemäss § 15.
+<sup>3</sup> Schülerinnen und Schüler kantonalzürcherischer Gymnasien können im 10. oder 11. Schuljahr auf eigenen Wunsch eine Aufnahmeprüfung ablegen, wenn sie ohne Anrechnung einer Repetition oder provisorischen Promotion in die K+S Klasse übertreten wollen oder wenn ein Übertritt ohne Aufnahmeprüfung infrage gestellt ist. Bestehen sie die Aufnahmeprüfung nach § 15 und erhalten sie einen positiven Aufnahmebescheid gemäss §§ 17 f., werden sie gemäss § 19 in eine Probezeit aufgenommen. Für sie gelten die Promotionsbestimmungen für Schülerinnen und Schüler, die aus der Sekundarstufe übertreten.
+
+###### § 16a[^7] Übertritt aus anderen Gymnasien
+
+<sup>1</sup> Schülerinnen und Schüler anderer eidgenössisch anerkannter Gymnasien mit eigenem Unterbau können mit dem gleichen Promotionsstand ohne Aufnahmeprüfung übernommen werden, sofern sie an ihrer angestammten Schule in die nächste Klasse übertreten könnten und der Schulwechsel wegen eines Wohnortswechsels der Inhaber der elterlichen Sorge notwendig ist.
+
+<sup>2</sup> Für die Anrechnung einer Repetition oder provisorischen Promotion gilt § 16 Abs. 1 und 2 sinngemäss.
+
+<sup>3</sup> Die Schülerinnen und Schüler können auf eigenen Wunsch eine Aufnahmeprüfung entsprechend § 16 Abs. 3 ablegen.
 
 ## 3. Eignungsabklärung
 
@@ -127,7 +135,7 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 ## 4. Aufnahmeentscheid
 
-###### § 18 Aufnahmeentscheid
+###### § 18
 
 <sup>1</sup> Die Schulleitung entscheidet über die Aufnahme aufgrund der Aufnahmeprüfung, der Eignungsabklärung im musikalischen, tänzerischen bzw. sportlichen Bereich und nach Massgabe der verfügbaren Plätze.
 
@@ -135,11 +143,11 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 ## 5. Probezeit
 
-###### § 19 Probezeit
+###### § 19
 
 <sup>1</sup> Die Aufnahme von Schülerinnen und Schülern erfolgt auf eine Probezeit. Sie dauert bis zum Ende des ersten Semesters. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.
 
-<sup>2</sup> Schülerinnen und Schüler, die gemäss § 16 prüfungsfrei aufgenommen wurden, haben keine Probezeit.
+<sup>2</sup> Schülerinnen und Schüler, die gemäss §§ 16 und 16 a prüfungsfrei aufgenommen wurden, haben keine Probezeit zu bestehen.[^6]
 
 <sup>3</sup> Schülerinnen und Schüler, welche die Aufnahmeprüfung an die K+S Klassen, nicht aber die Probezeit bestanden haben, können sich im darauf folgenden Jahr prüfungsfrei wieder für eine K+S Klasse anmelden, sofern sie die Altersgrenze gemäss § 4 nicht überschritten haben.
 
@@ -151,17 +159,24 @@ Die Prüfungsfächer sind Deutsch, Französisch und Mathematik.
 
 Schülerinnen und Schüler, die in eine höhere Klasse oder nach Beginn des Schuljahres in die 1. Klasse eintreten wollen, müssen sich über eine entsprechende Vorbildung und Eignung im musikalischen, tänzerischen bzw. sportlichen Bereich ausweisen. Der Eintritt in eine K+S Klasse kann spätestens bis auf Beginn der 4. Klasse erfolgen.
 
-###### § 21 Aufnahmebedingungen
+###### § 21[^6] Aufnahmebedingungen
 
-<sup>1</sup> Schülerinnen und Schüler aus schweizerisch annerkannten Gymnasien können in eine K+S Klasse bis zum Ende der 3. Klasse mit dem gleichen Promotionsstand ohne Prüfung in den wissenschaftlichen Fächern übernommen werden, sofern kein Profilwechsel vorliegt, sie sich mit Erfolg einer Eignungsabklärung im musikalischen, tänzerischen bzw. sportlichen Bereich unterzogen haben und freie Plätze vorhanden sind.
+<sup>1</sup> Schülerinnen und Schüler aus eidgenössisch anerkannten Gymnasien können bis zum Ende der 3. Klasse mit dem gleichen Promotionsstand in eine K+S Klasse übernommen werden, ohne eine Prüfung in den schulischen Fächern ablegen zu müssen, wenn
+
+- a. sie das Profil nicht wechseln,
+- b. der Schulwechsel wegen eines Wohnortswechsels der Inhaber der elterlichen Sorge notwendig ist,
+- c. sie sich mit Erfolg einer Eignungsabklärung im musikalischen, tänzerischen bzw. sportlichen Bereich gemäss § 17 Abs. 1 unterzogen haben und
+- d. freie Plätze vorhanden sind.
 
 <sup>2</sup> Der Übertritt an eine K+S Klasse nach einer Nichtpromotion darf nur mit Repetition erfolgen. Repetitionen und Provisorien in den Klassenstufen, die den K+S Klassen entsprechen, werden angerechnet.
 
-<sup>3</sup> Alle anderen Schülerinnen und Schüler haben eine Prüfung nach Anordnung der Schulleitung abzulegen. Repetitionen und Provisorien in den Klassenstufen, die den K+S Klassen entsprechen, werden angerechnet.
+<sup>3</sup> Bei Übertritten aus Mittelschulen, die dem kantonalzürcherischen Gymnasium mit Anschluss an die 6. Klasse der Primarschule entsprechen, werden frühere Repetitionen und Provisorien gemäss § 16 berücksichtigt. Auf die Anrechnung solcher Promotionsentscheide wird verzichtet, wenn sich die Schülerin oder der Schüler einer Aufnahmeprüfung unterzieht.
 
-###### § 22 Probezeit
+<sup>4</sup> Alle anderen Schülerinnen und Schüler haben eine Prüfung nach Anordnung der Schulleitung abzulegen. Repetitionen und Provisorien in den Klassenstufen, die den K+S Klassen entsprechen, werden angerechnet.
 
-Die Aufnahme in höhere Klassen und in die 1. Klasse im Laufe des Schuljahres erfolgt auf eine Probezeit von in der Regel einem Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme.
+###### § 22[^6] Probezeit
+
+Die Aufnahme in die 1. Klasse im Laufe des Schuljahres oder in höhere Klassen erfolgt auf eine Probezeit von in der Regel einem Semester. Nach deren Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die endgültige Aufnahme. Vorbehalten bleibt § 21 Abs. 1.
 
 ###### § 23 Wiedereintritt
 
@@ -173,20 +188,22 @@ Schülerinnen und Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt
 
 Schulleitung oder zuständige Konvente können bei ihrem Entscheid über die Aufnahme besonderen Umständen angemessen Rechnung tragen.
 
-# E.
+###### § 25[^6] Hospitanten
 
-###### § 25
+Die Schulleitung ist berechtigt, Schülerinnen und Schüler in besonderen Fällen ohne Aufnahmeprüfung oder Eignungsabklärung für eine beschränkte Zeit als Hospitantinnen und Hospitanten aufzunehmen. Diese unterstehen nicht den Promotionsbestimmungen.
 
-# F. Schlussbestimmung
+# E.[^6] Schlussbestimmung
 
 ###### § 26 Inkrafttreten
 
-Dieses Reglement tritt am 1. Januar 2000 in Kraft[^6].
+Dieses Reglement tritt am 1. Januar 2000 in Kraft[^8].
 
 [^1]: Fassung gemäss RRB vom 8. Februar 2012 (OS 67, 143; ABl 2012, 289). In Kraft seit 18. August 2014.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
 [^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 571; ABl 2011, 1952). In Kraft seit 22. August 2011.
 [^5]: Aufgehoben durch RRB vom 8. Februar 2012 (OS 67, 143; ABl 2012, 289). In Kraft seit 18. August 2014.
-[^6]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom 17. November 1999.
-[^7]: OS 65, 92; Begründung siehe ABl 2010, 118.
+[^6]: Fassung gemäss RRB vom 25. März 2015 (OS 70, 156; ABl 2015-04-02). In Kraft seit 1. Juli 2015.
+[^7]: Eingefügt durch RRB vom 25. März 2015 (OS 70, 156; ABl 2015-04-02). In Kraft seit 1. Juli 2015.
+[^8]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom 17. November 1999.
+[^9]: OS 65, 92; Begründung siehe ABl 2010, 118.
