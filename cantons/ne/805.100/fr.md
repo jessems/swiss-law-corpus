@@ -1,788 +1,1239 @@
 ---
 jurisdiction: "NE"
 number: "805.100"
-title: "Règlement d'exécution de la loi sur la protection des eaux"
+title: "Règlement d'exécution de la loi sur la protection et la gestion des eaux"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59566/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/254576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11275"
 format: "pdf"
 ---
 
 805.100
-18
-février
-1987
+10
+juin
+2015
 
 Règlement d'exécution
-de la loi sur la protection des eaux (RLCPE)
+de la loi sur la protection et la gestion des eaux (RLPGE)
 
 Etat au
-er
-1 août 2013
+1er juillet 2015
+Voir page 16
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la protection des eaux contre la pollution, du 8 octobre
-19711), et ses ordonnances d'application;
-vu la loi sur la protection des eaux, du 15 octobre 19842);
-sur la proposition du conseiller d'Etat, chef du département des Travaux
-publics,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi sur la protection et la gestion des eaux (LPGE), du 2 octobre 20121);
+sur la proposition du conseiller d'Etat, chef du département du développement
+territorial et de l'environnement,
 arrête:
 
 CHAPITRE PREMIER
-Dispositions générales
-Section 1: Compétences
-Exécution
-a) département
+Autorités compétentes
+Département
 
-Article premier3) 1Le Département du développement territorial et de
-l'environnement (ci-après: le département) est chargé de veiller à l'application
-de la législation fédérale et cantonale sur la protection des eaux.
+Article premier 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l’application de la
+législation fédérale et cantonale en matière de protection et de gestion intégrée
+des eaux.
 2
 
-Il a notamment pour tâche de:
+Il peut notamment établir des directives.
 
-a) établir le plan cantonal d'assainissement et entreprendre les études
-générales en matière de protection des eaux;
-b) organiser l'inspection des installations d'entreposage et de transport par
-conduite des liquides pouvant altérer les eaux et autoriser les entreprises
-habilitées à procéder aux révisions;
-c) fixer aux particuliers des mesures de protection des eaux et leur délai
-d'exécution sous réserve des compétences communales;
-d) approuver les projets d'installations et d'ouvrages de protection des eaux
-établis par les communes et par les particuliers, sous réserve des
-compétences communales;
-e) approuver les projets d'installations et d'ouvrages de protection des eaux
-pour lesquels des subventions sont demandées;
-f) édicter des directives concernant l'équipement, la maintenance, le contrôle
-et l'exploitation des installations de protection des eaux en général, qu'elles
-soient publiques ou privées.
+Services
 
-RLN XII 29
-1)
-RS 814.20
-2)
-RSN 805.10
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+Art. 2 1Le service de l'énergie et de l'environnement (ci-après: SENE) est
+l'organe d'exécution du département en matière de la protection des eaux et des
+mesures d'adduction. Dans l'exécution des tâches découlant de la loi, il se
+coordonne avec les autres services concernés.
+2
+
+Le service de la consommation et des affaires vétérinaires (ci-après: SCAV) est
+l'organe d'exécution du département, compétent en matière de l'application du
+droit alimentaire de l'eau potable et des eaux de baignade.
+3
+
+Le service de l'agriculture (ci-après: SAGR) est compétent en matière de
+protection des eaux en agriculture.
+4
+
+Le service des ponts et chaussées (ci-après: SPCH), par le bureau des ouvrages
+d'art et de l'économie des eaux (ci-après: BOAE), l'office selon la loi, est l'organe
+d'exécution du département en matière d'aménagement, de correction, de
+protection contre les crues, de revitalisation et d'entretien des cours d'eau,
+d'entretien constructif des rives des lacs du domaine public cantonal, de la
+surveillance des ouvrages d'accumulation et de l'usage des eaux. Il détermine
+l'espace réservé aux cours d'eaux (largeur).
+5
+
+Le service cantonal de l'aménagement du territoire (ci-après: SCAT) est l'organe
+d'exécution du département compétent pour déterminer l'espace réservé aux
+étendues d'eau (largeur) et pour mettre en œuvre l'espace réservé aux eaux, et
+octroyer des dérogations à l'espace réservé aux eaux, conformément au droit
+fédéral.
+6
+
+Le service de la faune, des forêts et de la nature (ci-après: SFFN) est l'organe
+d'exécution du département compétent pour veiller au maintien du rôle protecteur
+FO 2015 No 23
+1) RSN 805.10
 
 1
 
 805.100
-b) service de
-Art. 24) 1Le service de l'énergie et de l'environnement (ci-après: le service) est
-l'énergie et de l'organe d'exécution du département.
-l'environnement
+de la forêt quant à la qualité des eaux souterraines, l'effet tampon assuré par les
+forêts sur le régime des eaux et contre les dangers naturels. Il est l'organe
+compétent pour la planification et l'exécution des revitalisations des étendues
+d'eau. Il contribue à la renaturation des cours d'eau et des étendues d'eau,
+protège et régule la faune et veille à l'entretien de la végétation des rives des lacs
+et des cours d'eau. Il est l'organe compétent pour gérer les concessions
+accordées sur les grèves des lacs et cours d'eau faisant partie du domaine de
+l'Etat.
+7
+
+Le service de géomatique et du registre foncier (SGRF) est l'organe chargé de
+saisir et mettre à jour les géodonnées et les géo-informations concernant le
+domaine de l'eau, conformément au droit fédéral et cantonal relatifs aux
+mensurations et aux géodonnées.
+Communes
+
+Art. 3 1Les communes exécutent les tâches qui leurs sont confiées par la loi et
+le présent règlement.
 2
 
-Il a notamment pour tâche de:
+Elles ont notamment pour tâches de:
 
-a) préaviser les demandes de sanction de plans et de règlement communaux,
-ainsi que les demandes d'autorisation à l'intention du Conseil d'Etat et du
-département;
-b) surveiller la construction, l'exploitation et l'entretien des ouvrages et
-installations d'épuration communaux ou intercommunaux;
-c) inspecter ou s'assurer que soient inspectées les installations d'entreposage
-et de transport par conduite des liquides pouvant altérer les eaux;
-d) conduire les recherches et les études dans le domaine de la protection des
-eaux;
-e) veiller à l'exécution des tâches confiées aux communes.
-c) communes
+a) veiller à l'application de la réglementation relative à l'utilisation des biens-fonds
+en zones et périmètre de protection des eaux;
+b) établir un plan général d'évacuation des eaux (PGEE) et mettre en œuvre les
+mesures nécessaires, selon un calendrier;
+c) s'assurer du bon fonctionnement et de la mise en conformité des installations
+d'épuration centralisées (STEP (inter)-communales), pour qu'elles répondent
+aux normes de rejet;
+d) contrôler la réalisation, l'exploitation et l'entretien des installations privées de
+traitement des eaux, y compris séparateurs d'hydrocarbures et fosses de
+décantation. Pour les installations artisanales ou industrielles, elles se
+coordonnent avec le SENE;
+e) surveiller l'épandage des engrais de ferme, conformément aux dispositions
+relatives à la protection des eaux en agriculture;
+f) planifier les investissements en matière d'adduction en eau potable et pourvoir
+à leur réalisation;
+g) planifier les mesures de protection contre les crues en collaboration avec le
+BOAE et pourvoir à leur réalisation;
+h) mettre en œuvre les mesures de revitalisation des cours d'eau en domanialité
+communale prévues dans le plan directeur cantonal.
+Plateforme de
+coordination
 
-Art. 35) 1Les communes assurent sur leur territoire la police de la protection
-des eaux et informent le service des mesures prises en cas d'infractions. Cas
-échéant, le service en informe le service de l’agriculture (SAGR).
+Art. 4 1Afin de coordonner les travaux des différentes autorités cantonales
+concernées, le département organise une plateforme, dédiées à toutes les
+problématiques de la protection et de la gestion des eaux.
 2
 
-Les communes ont notamment pour tâche de:
-
-a) établir un plan directeur des égouts et les projets d'installations d'épuration;
-b) veiller au respect des zones et périmètres de protection;
-c) établir un plan directeur des égouts et les projets d'installations d'épuration;
-d) construire, exploiter et entretenir les ouvrages et installations communaux
-servant à la protection des eaux, ainsi qu'à l'évacuation et à l'épuration des
-eaux usées;
-e) contrôler la construction, l'exploitation et l'entretien des installations privées
-de protection des eaux telles que stations d'épuration, séparateurs
-d'hydrocarbures et fosses de décantation notamment, y compris
-l'évacuation des boues et des vidanges;
-f) contrôler la construction, l'entretien et l'exploitation des installations de
-stockage des engrais de ferme;
-g) surveiller l'épandage des engrais de ferme.
-Autorisation
-a) département
-
-Art. 4 Une autorisation particulière du département, indépendante de la
-procédure concernant l'octroi du permis de construire, est nécessaire dans les
-cas suivants:
-a) forage dans le sol;
-b) installation et exploitation de conduites de transport ou de canalisations
-contenant des liquides pouvant altérer les eaux, y compris les liquides
-caloporteurs;
-c) élimination exceptionnelle de matières polluantes par infiltration;
-d) déversement d'eau usée dans les eaux superficielles;
-e) exploitation d'une entreprise de révision des installations d'entreposage;
-4)
-5)
-
-2
-
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
-
-805.100
-f) exploitation d'installations de neutralisation, détoxication ou recyclage des
-eaux usées et liquides résiduaires de l'industrie et de l'artisanat;
-g) introduction de matières solides dans les eaux ou dépôt dans leur
-voisinage;
-h) construction et transformation d'entreprises artisanales et industrielles et
-exécution des travaux dans des régions considérées comme
-particulièrement menacées;
-i) exploitation de graviers, de sables ou d'autres matériaux à ciel ouvert ou
-dans des eaux superficielles;
-j) installation de systèmes de conditionnement et de traitement des eaux
-destinées à l'usage artisanal ou industriel.
-b) communes
-
-Art. 5 Les communes, sous réserve de l'approbation du département,
-statuent sur les demandes d'autorisation dans les domaines suivants:
-a) déversement des eaux usées dans une canalisation;
-b) construction, transformation de bâtiments et d'installations dans le périmètre
-du plan directeur des égouts et hors de celui-ci;
-c) construction, transformation et agrandissement des installations
-d'entreposage, ainsi que des installations servant au transvasement et au
-traitement des matières qui peuvent altérer les eaux.
-
-c) requête
-
-Art. 6 1La requête d'autorisation est adressée à l'autorité compétente
-accompagnée de tous les plans et documents nécessaires à sa
-compréhension.
-2
-
-Elle doit notamment contenir des renseignements suffisants pour apprécier
-les risques de pollution des eaux superficielles ou souterraines liés au projet et
-l'efficacité des moyens prévus pour y parer.
-3
-
-L'autorité peut exiger la production de pièces complémentaires qu'elle estime
-nécessaires à la prise de sa décision.
-Approbation
-
-Art. 7 1Le département est consulté pour approbation lors de la procédure de
-sanction de plans selon la loi sur les constructions dans la mesure où il
-n'accorde pas lui-même les autorisations et sous réserve des compétences
-exclusives des communes.
-2
-
-En cas de délégation de compétences à une commune selon les articles 5,
-alinéa 2, ou 32, alinéa 2, de la loi, le département est néanmoins informé des
-autorisations accordées.
-Service technique
-communal
-
-Art. 8 1Une commune dispose d'un service technique qualifié au sens de
-l'article 5, alinéa 2, de la loi, lorsque celui-ci est doté de moyens suffisants en
-personnel qualifié et en matériel.
-2
-
-Le département détermine le niveau de qualification du personnel, son
-membre, ainsi que le matériel qui doit être mis à sa disposition.
-Exécution par
-substitution
-
-Art. 9 En cas d'inexécution totale ou partielle de mesures de protection des
-eaux, le département ou la commune peut ordonner, après sommation restée
-sans effet, l'exécution aux frais de ceux qui en avaient la charge.
+La plateforme-eaux se réunit périodiquement sous la direction du département.
 
 3
 
-805.100
-Définitions
+En tant qu'organe de coordination opérationnelle, elle est chargée de la
+planification des activités entre les services et du suivi de leur mise en œuvre.
 
-Art. 106) 1Les eaux usées sont celles qui, en raison de leur nature, de leur
-quantité ou de leur provenance, doivent être collectées, évacuées et traitées
-aux fins de répondre aux exigences fixées pour leur déversement dans les
-eaux.
-2
-
-Ne sont pas considérées comme eaux usées:
-
-a) les eaux claires qui comprennent notamment les eaux pluviales et les eaux
-claires permanentes;
-b) les résidus solides et liquides d'élevage d'animaux et les résidus de nature
-comparable.
-Normes
-techniques
-
-Art. 11 Les ouvrages de collecte, d'évacuation et d'épuration doivent être
-réalisés selon les directives publiées par l'Association suisse des
-professionnels de l'épuration des eaux (ASPEE).
-
-Section 2: Zones et secteurs de protection
-Secteurs de
-protection des
-eaux
-
-Art. 12 Le service délimite les secteurs A, B et C de protection des eaux qui
-font l'objet d'un plan, puis sont adoptés par le Conseil d'Etat.
-
-Carte de la
-protection des
-eaux
-
-Art. 13
-
-1
-
-Une carte de la protection des eaux est éditée par le département.
-
-2
-
-Elle est périodiquement tenue à jour selon les données les plus récentes et
-peut être consultée auprès du service.
-3
-
-Elle indique:
-
-a) les secteurs A, B et C de protection des eaux;
-b) les zones S et les périmètres de protection des eaux souterraines;
-c) les captages et émergences d'eaux souterraines.
-Zones S
-
-Art. 14 1Dans un délai de cinq ans dès l'entrée en vigueur du présent
-règlement, les propriétaires de captages publics (communes ou services
-publics d'approvisionnement en eau) délimitent les zones S de protection des
-eaux souterraines sur la base d'examens hydrogéologiques.
-2
-
-Le département fixe les délais en tenant compte de l'ordre d'urgence que
-présente chaque cas.
-3
-
-Les zones de protection et leur règlement sont adoptés après mise à
-l'enquête publique et sont soumis à la sanction du Conseil d'Etat.
-4
-
-Les communes veillent à ce que la même procédure soit engagée par les
-propriétaires de captages privés destinés à l'approvisionnement en eau de
-boisson de tierces personnes.
-5
-
-Le département édicte des directives concernant la détermination des zones
-S en milieu calcaire.
-Périmètres de
-protection des
-eaux souterraines
-
-Art. 15 1Le service détermine les périmètres de protection des eaux
-souterraines encore inexploitées qui jouent un rôle important pour l'utilisation
-future ou pour un éventuel enrichissement des nappes souterraines.
-
-6)
-
-4
-
-er
-
-Teneur selon A du 24 mars 2003 (FO 2003 No 25) avec effet rétroactif au 1 janvier 2003
-
-805.100
-2
-
-Les périmètres de protection des eaux font l'objet d'une mise à l'enquête
-publique avant leur adoption par le Conseil d'Etat.
-Mesures
-d'urgence
-
-Art. 16 1Lorsqu'un captage d'eaux souterraines ou de source pour lequel une
-zone de protection doit être établie se trouve mis en danger par un projet, celui
-qui en a la jouissance ou son propriétaire doit former opposition, de même que
-le service en cas d'inaction de ce dernier.
-2
-
-L'opposition suspend la procédure de délivrance du permis de construire.
-
-3
-
-Le propriétaire du captage ou de la source doit, dans un délai de trois mois
-dès le terme de la procédure de mise à l'enquête publique, engager une
-procédure en vue de l'établissement d'une zone de protection.
-4
-
-Durant la procédure d'établissement d'une zone de protection, il ne peut être
-pris, dans les zones concernées, aucune mesure qui puisse entraver ou rendre
-plus onéreuse sa réalisation ou diminuer son efficacité.
-Régions
-particulièrement
-menacées
-
-Art. 17 Sont considérées comme particulièrement menacées les régions
-situées dans le secteur A et les zones S, ainsi que dans les périmètres de
-protection des eaux souterraines.
-
-Section 3: Plan directeur des égouts
-Principes
-
-Art. 18 1Le plan directeur des égouts est établi par la commune qui tient
-compte du plan cantonal d'assainissement et des secteurs, zones et
-périmètres de protection des eaux.
-2
-
-Le plan directeur des égouts doit être tenu à jour; il est revu entièrement ou
-partiellement lors de modifications importantes du périmètre des constructions.
-3
-
-Dans toute la mesure du possible, le système séparatif doit être préféré au
-système unitaire.
-Contenu
-
-Art. 19 1La zone d'urbanisation délimitée sur les plans de zones est
-déterminante pour fixer le périmètre du plan directeur des égouts.
-2
-
-Le plan directeur des égouts conforme aux règles de la technique contient
-notamment:
-a) le relevé des égouts existants;
-b) la détermination des quantités et de la nature des eaux usées domestiques,
-industrielles ou pluviales à évacuer, ainsi que l'accroissement présumé de
-ces quantités dans l'avenir;
-c) le relevé des ouvrages et installations privés de protection des eaux;
-d) les tracés, pentes et diamètres définitifs des collecteurs à créer et
-l'emplacement de la station centrale d'épuration.
-Adoption
-
-Art. 20 1Le plan directeur est adopté par le Conseil général selon la
-procédure prévue pour les plans et règlement d'aménagement.
-2
-
-Il est soumis à la sanction du Conseil d'Etat.
-
-5
-
-805.100
 CHAPITRE 2
-Elimination des eaux usées
-Section 1: Ouvrages d'évacuation et d'épuration publics
-Principes
+Gestion intégrée des eaux
+Bassins versants
 
-Art. 21 1Les communes établissent des réseaux de canalisations publiques
-conformément au plan directeur des égouts sanctionné par le Conseil d'Etat.
 2
 
-Elles construisent, exploitent et entretiennent les ouvrages et installations
-communaux servant à l'évacuation et à l'épuration des eaux usées.
+Art. 5 Le canton est subdivisé en cinq bassins versants hydrologiques
+principaux:
+
+805.100
+a) Doubs;
+b) l'Areuse;
+c) Seyon et de la Serrière;
+d) affluents du lac de Neuchâtel;
+e) affluents du lac de Bienne.
+Plan de gestion:
+a) établissement
+
+Art. 6 1Le SENE, en collaboration avec les autres services concernés, ainsi que
+les communes comprises dans le périmètre du bassin versant, établissent le plan
+de la gestion intégrée des eaux par bassin versant.
+2
+
+Ils consultent les milieux concernés.
+
 3
 
-A l'intérieur d'un périmètre de construction, dans des cas particuliers et
-exceptionnellement, des installations privées d'épuration peuvent être
-construites et exploitées par les intéressés sous la surveillance de la commune
-et sur autorisation du Conseil d'Etat.
-Droits de passage
+Le plan de gestion intégrée des eaux est adopté par le Conseil d'Etat.
 
-Art. 22 1Par décision du Conseil d'Etat, les communes peuvent être tenues
-de laisser passer sur leur territoire ou de recevoir dans leurs égouts les eaux
-usées provenant d'autres communes.
+b)
+
+contenu
+
+Art. 7 1Le plan de gestion intégrée des eaux par bassin versant explicite les
+objectifs à atteindre, les mesures à prendre et fixe les moyens de contrôle de leur
+efficacité.
 2
 
-Les communes ou les particuliers qui évacuent des eaux usées dans les
-ouvrages d'une autre commune sont appelés à participer aux frais
-occasionnés.
-Egouts
+Il est présenté sous forme d'un rapport, incluant un volet stratégique et un volet
+opérationnel.
+3
 
-Art. 23
+Il intègre les mesures de protection contre les crues planifiées par les
+communes.
+4
 
-1
+Le SENE assure le suivi de la mise à jour du plan de gestion intégrée des eaux
+par bassin versant.
 
-Les égouts à ciel ouvert sont interdits.
+CHAPITRE 3
+Police de la protection des eaux
+Compétences
+
+Art. 8 1Les communes assurent la police de la protection des eaux sur leur
+territoire.
+2
+
+Le canton assure la police de la protection des eaux sur le lac de Neuchâtel et
+la partie neuchâteloise du lac de Bienne et du lac des Brenets.
+Risques de
+pollutions
+
+Art. 9 1Toute personne constatant un risque de pollution est tenue d'en informer
+la commune concernée.
+2
+
+Cette dernière prend les mesures qui s'imposent, au besoin en recourant au
+service de secours ou à la police neuchâteloise.
+3
+
+Elle signale immédiatement tout risque de pollution au SENE, qui en informe les
+autres services concernés, notamment la section faune du SFFN.
+Dénonciation
+
+Art. 10 Les communes peuvent dénoncer au Ministère public, tous les cas
+avérés ainsi que tous risques de pollution des eaux.
+
+CHAPITRE 4
+Usage commun et usage réservé des eaux
+Usages
+
+Art. 11 On entend par:
+a) usage de l'eau potable: utilisation de l'eau pour la consommation et à des fins
+domestiques;
+
+3
+
+805.100
+b) usage agricole: utilisation de l'eau pour de l'arrosage de cultures, de jardins,
+de terrains de sport, etc., ainsi que l'alimentation des bassins d'agrément et
+des fontaines;
+c) usage piscicole: utilisation de l'eau pour l'élevage de la faune aquatique;
+d) usage industriel: usage de l'eau destiné aux processus industriels, notamment
+à des fins de refroidissement des machines;
+e) usage de la force hydraulique: utilisation de la force de l'eau pour produire de
+la force motrice, de l'électricité et pour des installations d'agrément;
+f) usage hydrothermique: production de chaud et/ou de froid par l'intermédiaire
+d'un échangeur thermique pour réguler la température de locaux.
+Prélèvements
+d'eaux
+souterraines
+
+Art. 12 1Tout prélèvement d'eaux souterraines fait l'objet d'une demande de
+permis d'étude puis d'une concession.
+2
+
+Le requérant s'adresse au SENE qui étudie la demande et délivre, cas échéant,
+un permis d'étude au requérant, sous forme d'autorisation de forage avec essais
+de pompage.
+3
+
+L'étude fait l'objet d'un rapport hydrogéologique, caractérisant notamment
+l'influence du prélèvement envisagé sur d'éventuelles autres concessions
+accordées dans la même nappe. L'étude devra être jointe à la demande de
+concession.
+4
+
+Les demandes de concession pour prélèvement d'eaux souterraines, doivent
+être déposées au BOAE.
+Prélèvements
+d'eaux de surface
+
+Art. 13 1Les prélèvements d'eaux publiques de surface sont libres si les
+quantités puisées sont modestes et opérées sans moyen mécanique.
+2
+
+Tous les autres prélèvements d'eau de surface sont soumis à:
+
+a) annonce: pour l'usage agricole en ce qui concerne les prélèvements d'eaux de
+surface publiques, jusqu'à concurrence d'un débit de 50 litres à la minute;
+b) autorisation: dans le cas d'un usage agricole ou piscicole uniquement, et pour
+autant que le prélèvement s'opère dans un cours d'eau privé, ou de façon
+temporaire dans les autres eaux de surface;
+c) concession: pour tous les usages dans les autres cas.
+Débits résiduels
+
+Art. 14 1Les débits de dotation d'eau de surface ne doivent pas compromettre
+les débits résiduels des cours d'eau calculés conformément au droit fédéral.
+2
+
+Le SENE veille au respect des débits résiduels conformément au droit fédéral,
+dans les cours d'eau à débit permanent.
+Annonce
+
+Art. 15 1Tout prélèvement d'eaux publiques de surface pour l'usage agricole,
+opéré à l'aide d'un moyen mécanique et d'une quantité inférieure à 50 litres à la
+minute, est soumis à annonce.
+2
+
+Le prélèvement doit être annoncé au BOAE.
+
+3
+
+L'intéressé doit préciser le débit équipé, la surface et le type de culture
+concernés.
+4
+
+Pour les cours d'eaux publiques, le BOAE vérifie que le prélèvement annoncé,
+cumulé à ceux déjà opérés, respecte le débit résiduel.
+5
+
+Tout prélèvement d'eau soumis à annonce est gratuit.
+
+4
+
+805.100
+Autorisation
+
+Art. 16 1Tout prélèvement d'eaux de surface ou d'eaux souterraines soumis à
+autorisation selon l'article 59 de la LPGE, opéré à l'aide d'un moyen mécanique
+est limité dans le temps; il ne peut pas avoir une durée cumulée de plus de trois
+mois.
+2
+
+Il n'y a pas de reconduction annuelle de l'autorisation.
+
+3
+
+La demande d'autorisation est déposée auprès du BOAE.
+
+4
+
+La demande d'autorisation fait l'objet d'une consultation auprès des services
+concernés.
+5
+
+Pour les cours d'eaux publiques, le BOAE vérifie que le prélèvement, cumulé à
+ceux déjà opérés, respecte le débit résiduel minimum.
+6
+
+L'autorisation, sous réserve d'un préavis défavorable des services concernés,
+est délivrée sous la forme d'une décision du DDTE.
+7
+
+Tout prélèvement sujet à autorisation est soumis à une taxe.
+
+Permis d'étude
+
+Art. 17 1Un permis d'étude est requis pour tous prélèvements d'eau de surface
+ou souterraine, soumis à concession selon l'article 64 de la LPGE.
+2
+
+La délivrance d'un permis d'étude ne garantit pas une issue favorable de la
+demande de concession.
+Demande de
+concession
+
+Art. 18 1Les demandes de concession sur les eaux publiques cantonales
+doivent être déposées auprès du BOAE, qui les soumet cas échéant à la
+Confédération.
+2
+Le service compétent vérifie que la demande de prélèvement respecte les
+exigences légales, l'impact quantitatif et qualitatif sur les eaux souterraines et de
+surface, notamment quant au maintien du débit résiduel.
+3
+Les demandes de concession sur les eaux communales sont déposées auprès
+de la commune concernée. La concession de la commune est régie par les
+mêmes règles que celle de l'Etat.
+4
+Pour toute transformation ou modification d'installation existante nécessaire à
+l'exploitation de l'eau, l'autorité compétente peut exiger le dépôt d'une nouvelle
+demande de concession.
+
+Octroi de la
+concession
+
+Art. 19 1Jusqu'à trois cents litres à la minute, le prélèvement est concédé par le
+département et, au-delà de cette quantité, par le Conseil d'Etat.
+2
+
+La demande de concession est soumise au préavis des services compétents et
+des communes concernées. Elle fait l'objet d'une mise à l'enquête publique.
+3
+
+La concession peut être refusée en cas de préavis négatif des services
+compétents ou des Communes concernées.
+Forme:
+a) annonce et
+demande
+d'autorisation
+
+Art. 20 1L'autorité compétente met à la disposition des usagers, des formulaires
+officiels de demande de prélèvement d'eau qui peuvent être téléchargés sur le
+site du SPCH.
+2
+
+Le dossier d'annonce ou de demande d'autorisation inclut le formulaire officiel
+dûment complété. Il est au minimum accompagné d'un plan de situation des
+installations fixes ou mobiles, indiquant précisément le point de prélèvement
+d'eau et celui de son rejet.
+
+5
+
+805.100
+b) demande de
+permis d'étude
+et de
+concession
+
+Art. 21 1Le dossier de demande de permis d'étude inclut le formulaire officiel
+dûment complété, accompagné d'un extrait du registre foncier, de plans et d'un
+rapport technique indiquant au moins:
+a) le débit et la durée du prélèvement;
+b) les caractéristiques techniques de
+d'aménagements, etc.).
+
+l'installation
+
+(type
+
+d'appareillage,
 
 2
 
-Les canalisations sont réalisées conformément à la norme N° 190 de la
-Société suisse des ingénieurs et des architectes (SIA); elles sont, sauf
-impossibilité, placées à un niveau inférieur aux conduites d'eau potables
-adjacentes.
-Collecteurs de
-décharge
+Le dossier de demande de concession s'appuie sur les résultats de l'étude, et
+comprend au minimum:
+a) les données hydrauliques, et l'évaluation de l'impact quantitatif et qualitatif sur
+les eaux souterraines et de surface, notamment quant au maintien du débit
+résiduel;
+b) la méthode de suivi proposée pour contrôler les impacts sur le milieu.
+3
 
-Art. 24 1L'évacuation des eaux de décharge provenant des déversoirs
-d'orage n'est autorisée que par l'intermédiaire des collecteurs d'eaux pluviales.
+L'autorité compétente peut requérir, au besoin, une étude complémentaire.
+
+CHAPITRE 5
+Alimentation en eau potable
+Vente d'eau
+potable par des
+particuliers
+
+Art. 22 1Le prix de vente de l'eau potable issue de concession d'eaux publiques
+par des particuliers, au sens des articles 106 et 107 LPGE doit être fixé de
+manière à couvrir:
+a) les frais d'amortissement, calculés selon les dispositions de l'article 23, alinéa
+5;
+b) les frais d'entretien résultant de contrats de maintenance conclus avec des
+entreprises spécialisées et;
+c) des charges d'intérêt de 4% sur le demi-capital investi.
 2
 
-Exceptionnellement et pour autant que leur dimensionnement soit suffisant,
-des collecteurs de drainage peuvent être utilisés à cet effet s'il n'en résulte
-aucun inconvénient.
+Les coûts doivent être couverts par une redevance fixe à raison de 50% au
+minimum et de 80% au maximum.
+3
+
+Les dispositions du présent article s'appliquent également aux ventes d'eau
+provenant de sources privées dans les bâtiments reliés à un réseau de
+distribution d'eau potable, au sens de l'article 123, alinéa 1 LPGE.
+Compte communal Art. 23 1La commune tient un
+de l'eau potable
+l'approvisionnement en eau potable.
+a) Principes de
+2
+calcul
+Les charges de ce compte sont:
+
+compte de financement distinct pour
+
+a) les amortissements des investissements nets;
+b) les intérêts sur le demi-capital investi;
+c) les charges d'exploitation nettes, lesquelles comprennent les mesures utiles à
+la protection de la ressource.
+3
+
+Les revenus de ce compte sont:
+
+a) la taxes forfaitaire;
+b) la taxe au volume;
+c) les éventuelles autres recettes régulières découlant de la fourniture de
+prestations au moyen des installations d'approvisionnement en eau potable.
+4
+
+Les investissements nets sont calculés en retranchant des investissements bruts
+les subventions reçues et les contributions d'équipement.
+5
+
+L'amortissement est calculé par application au coût d'investissement de chaque
+partie des installations d'approvisionnement en eau potable d'un taux fixe, adapté
+à la durée d'utilisation de cette partie.
+6
+
+805.100
+6
+
+Le taux d'intérêt applicable est le taux moyen de la dette de la commune.
+
+b) Planification
+
+Art. 24 1La commune élabore une planification à 15 ans au moins qui prend en
+compte:
+a) les investissements nécessaires;
+b) l'évolution des charges et des revenus;
+c) l'évolution de la fortune du fonds de l'approvisionnement en eau potable, s'il y
+a lieu et;
+d) les modifications de taxes nécessaires à garantir l'équilibre du compte.
+2
+
+La planification est mise à jour à intervalles de 4 ans au plus.
+
+3
+
+La commune communique sa planification au SENE qui la valide sur préavis du
+SCAV et du service des communes (ci-après: SCOM).
+4
+
+Si la planification n'est pas conforme au principe de l'autofinancement ou
+n'intègre pas des investissements nécessaires à assurer la sécurité
+d'approvisionnement, le SENE en requiert la modification.
+c) Fonds
+
+Art. 25 1Le fonds de l'approvisionnement en eau potable a pour but de permettre
+à la commune d'amortir les fluctuations du compte de l'eau potable, et de
+préfinancer les augmentations d'amortissements liées à des investissements
+importants sans devoir procéder à de fortes modifications des taxes.
+2
+
+Le fonds ne peut être créé qu'une fois la planification, selon l'article 24, établie.
+
+3
+
+L'excédent de recettes du compte de l'eau potable est bonifié au fonds.
+
+4
+
+L'excédent de charges du compte de l'eau potable est prélevé au fonds, jusqu'à
+concurrence de sa fortune.
+5
+
+La fortune du fonds ne peut être négative.
+
+d) Equilibre
+
+Art. 26 1La commune tient un compte de pertes et profits reportés du compte de
+l'eau potable.
+2
+
+Les pertes ou profits sont déterminés après bonification ou prélèvement au fonds
+de l'approvisionnement en eau potable, s'il y a lieu.
+3
+
+Les pertes reportées ne peuvent excéder 50% des charges de l'année
+précédente.
+4
+
+En l'absence de fonds de l'approvisionnement en eau potable, le bénéfice
+reporté ne peut excéder 50% des charges de l'année précédente.
+5
+
+La fortune du fonds ne peut excéder:
+
+a) 50% des charges de l'année précédente ou,
+b) si ce montant est supérieur, les amortissements supplémentaires prévus par
+la planification pour les 10 années suivantes, comparés à ceux de l'année en
+cours.
+e) Mesures en cas Art. 27 1Si les critères d'équilibre énoncés à l'article 112, alinéa2 de la LPGE ne
+de déséquilibre sont plus respectés, la commune procède dans les six mois à l'adaptation des
+
+taxes.
+2
+
+A défaut, le Conseil d'Etat arrête les taxes.
+
+7
+
+805.100
+3
+
+L'adaptation doit permettre le rétablissement de l'équilibre au sens de l'article
+112 alinéa 2 de la LPGE dans un délai de deux ans au plus et son maintien pour
+cinq ans au moins.
+Installations
+intérieures
+
+Art. 28 1Les installations intérieures ne doivent pas créer de risque d'altération
+de l'eau des installations d'approvisionnement en eau potable.
+2
+
+Si une installation intérieure crée un tel risque, le distributeur peut faire installer
+un disconnecteur de protection de l'installation d'approvisionnement en eau
+potable.
+3
+
+Les frais de pose et de maintenance du disconnecteur peuvent être facturés par
+le distributeur au propriétaire de l'installation intérieure.
+4
+
+Le propriétaire d'une installation intérieure doit la concevoir et l'entretenir de
+manière à ce qu'elle n'altère pas la potabilité de l'eau qu'il fournit à des tiers.
+5
+
+A défaut, le SCAV ordonne une mise en conformité.
+
+Annonce de
+modifications
+d'installations
+
+Art. 29 1Les modifications suivantes des installations d'approvisionnement en
+eau potable doivent être annoncées au SCAV.
+a) modification de captages et de réservoirs;
+b) modification des revêtements intérieurs en contact avec l'eau potable;
+c) modification des mesures de sécurité limitant l'accès aux captages et
+réservoirs;
+d) modification ou remplacement du traitement de l'eau;
+e) pose ou remplacement de conduites sur plus de 50 mètres.
+2
+
+Le SCAV peut prescrire l'annonce par voie électronique.
+
+3
+
+L'annonce doit être faite:
+
+a) au moment de l'élaboration des plans si l'intervention est soumise à permis de
+construire;
+b) au moins 7 jours à l'avance dans les autres cas d'intervention planifiée;
+c) avant le début des travaux en cas d'intervention d'urgence non planifiée.
+Restrictions
+
+Art. 30 1Le consommateur au sens de l'article 116, alinéa 2 de la loi est la
+personne qui utilise l'eau pour ses propres besoins.
+2
+
+La quantité minimale d'eau potable que doit fournir le distributeur à un
+consommateur qui ne s'acquitte pas de ses obligations est celle prescrite à partir
+du sixième jour de crise par l'ordonnance du 20 novembre 1991 sur la garantie
+de l’approvisionnement en eau potable en temps de crise (OAEC)2).
+3
+
+Les frais de restriction de fourniture peuvent être facturés par le distributeur au
+consommateur qui en est la cause.
+Procédure en cas
+d'interruption
+
+Art. 31 1Si le distributeur doit interrompre la fourniture d'eau potable, il doit
+informer par écrit les consommateurs concernés au moins 24 heures à l'avance
+en indiquant:
+a) l'heure de début et de fin de l'interruption;
+b) les précautions à prendre;
+2)
+
+8
+
+RS 531.32
+
+805.100
+c) les conséquences prévues du rétablissement de la fourniture.
+2
+
+Le distributeur dispose en tout temps de matériel d'information prêt à l'emploi.
+
+3
+
+L'information peut être notifiée par voie électronique aux consommateurs qui y
+ont consenti.
+4
+
+Demeurent réservés les cas d'urgence.
+
+Jets formant des
+aérosols
+
+Art. 32 L'eau des jets formant des aérosols dans les lieux accessibles au public
+doit être conforme aux valeurs de tolérance microbiologiques suivantes:
+a) Pseudomonas aeruginosa: non-détectable dans 100 ml;
+b) Legionella spp: au maximum 1 dans 100 ml.
+
+Autocontrôle
+
+Art. 33 L'autocontrôle des distributeurs est établi conformément à la législation
+fédérale sur les denrées alimentaires. Il comprend au moins:
+a) une description de l'organisation du distributeur avec une liste des
+responsabilités et des cahiers des charges;
+b) un schéma des installations d'approvisionnement en eau potable;
+c) une analyse des dangers et des risques;
+d) un inventaire des points critiques et des mesures de maîtrise;
+e) les instructions de maintenance;
+f) un journal des travaux de maintenance;
+g) un plan d'échantillonnage et d'analyses;
+h) les résultats des contrôles et analyses;
+i) si de l'eau potable est reçue d'un autre distributeur ou fournie à un autre
+distributeur: des données de traçabilité;
+j) les procédures en cas de pollution ou d'interruption de fourniture;
+k) le plan d'approvisionnement en temps de crise.
+
+CHAPITRE 6
+Aménagement et entretien des lacs et cours d'eau
+Entretien
+
+Art. 34 1Sauf dispositions contraires, le BOAE assure, en collaboration avec les
+services compétents, l'entretien des cours d'eau cantonaux et des ouvrages de
+protection contre l'érosion des rives de lacs situées en domaine public cantonal.
+2
+
+Il veille à ce que les communes et les privés fassent de même sur leurs cours
+d'eau et plans d'eau.
+Protection contre
+les crues
+
+Art. 35 1La planification des mesures de protection contre les crues relève de la
+compétence des communes, d'entente avec le BOAE et en coordination avec les
+services cantonaux concernés et l'ECAP.
+2
+
+Par mesures de protection contre les crues, on entend:
+
+a) les mesures d'entretien visant à maintenir le gabarit hydraulique du lit du cours
+d'eau;
+b) les mesures d'aménagement du territoire visant, par le biais de la planification,
+une utilisation et une affectation, permettant d'éviter, limiter, voire réduire
+
+9
+
+805.100
+l'exposition de personnes et de biens matériels importants aux dangers
+naturels;
+c) les mesures constructives envisagées uniquement lorsque toutes les autres
+mesures ne suffisent pas;
+d) les mesures d'urgence à prendre en cas d'événements majeurs.
+Mise en œuvre
+des mesures de
+protection contre
+les crues
+
+Art. 36 1Les mesures d'aménagement du territoire et les mesures constructives
+propres à prévenir les inondations sont mises en œuvre par les communes, avec
+le soutien des services compétents.
+2
+
+Les mesures d'urgence relèvent de la compétence des sapeurs-pompiers
+professionnels (SIS).
+Prise en charge
+des mesures de
+protection contre
+les crues
+
+Art. 37 1Les dépenses liées à la protection contre les crues des cours d'eau de
+domanialité communale sont à la charge des communes.
+2
+
+Le canton peut octroyer une subvention, conformément à la loi.
+
+3
+
+Les communes qui tirent un avantage de la protection contre les crues d'un cours
+d'eau cantonal, prennent en charge jusqu'à 30%des dépenses, en complément
+de la part cantonale et de la contribution fédérale.
+Revitalisation des
+cours d'eau:
+a) planification
+stratégique
+
+Art. 38 1La planification stratégique de la revitalisation des cours d'eau incombe
+au canton, en coordination avec les cantons voire les régions limitrophes de pays
+voisins. Elle est intégrée au plan directeur cantonal et aux planifications
+sectorielles.
+Le canton et les communes mettent en œuvre des projets de revitalisation des
+eaux, après consultation des entités concernées (propriétaires fonciers riverains,
+ONG, etc).
+2
+
+3
+
+La validation et la coordination des projets relèvent de la compétence du canton.
+
+b) Prise en charge Art. 39 1Les dépenses liées à la revitalisation et à la renaturation des cours
+des mesures de d'eau de domanialité communale sont à la charge des communes.
+revitalisation
+des cours d'eau 2Le Conseil d'Etat fixe par arrêté le taux de la participation financière cantonale.
+Coordination
+
+Art. 40 L'ensemble des planifications et des mesures ayant un impact sur les
+cours d'eau sont coordonnées entre elles.
+
+Services d'alerte
+
+Art. 41 1Le BOAE met en place et exploite un équipement de veille
+hydrologique, doté de systèmes d'alerte.
+2
+
+En cas de danger potentiel, le BOAE en informe les autorités compétentes.
+
+CHAPITRE 7
+Sauvegarde de la qualité des eaux et évacuation des eaux
+PGEE et PGEER
+
+10
+
+Art. 42 Le plan général d'évacuation des eaux (PGEE) ou le plan général
+d'évacuation des eaux régional (PGEER) doit être tenu à jour; il est revu
+entièrement ou partiellement lors de modifications importantes de la zone
+d'urbanisation.
+
+805.100
+Directives
+spécifiques
+d'évacuation des
+eaux
+
+Art. 43 Le SENE peut établir des directives spécifiques en matière de protection
+et d'évacuation des eaux notamment pour l'industrie, l'artisanat, les chantiers et
+la branche automobile
+
 Financement:
 a) évacuation et
 épuration des
 eaux usées
 
-Art. 24a7) 1Les taxes prévues à l'article 25 de la loi sont perçues auprès des
-propriétaires d'immeubles raccordés au réseau d'égouts; ils peuvent, le cas
-échéant, les répercuter sur leurs locataires.
+Art. 44 1Les taxes prévues à l'article 167 de la LPGE peuvent comprendre une
+taxe forfaitaire et une taxe au volume. Elles sont perçues auprès des propriétaires
+d'immeubles raccordés au réseau d'égouts; ils peuvent, le cas échéant, les
+répercuter sur leurs locataires.
 2
 
-Elles sont fixées en fonction de l'eau consommée ou des factures d'eau.
-
+Les taxes fixées en fonction du volume d'eau usées produit, sont calculées sur
+la base de l'eau consommée, qu'elle provienne du réseau, qu'elle soit pluviale,
+de source, ou captée, et mesurée par un compteur.
 3
 
-Une part de la taxe, qui ne doit en principe pas dépasser le montant
-nécessaire à la couverture des charges financières, peut toutefois être fixée en
-fonction d'autres critères agréés par le service.
+La taxe forfaitaire qui ne doit en principe pas dépasser le montant nécessaire à
+la couverture des charges financières, peut toutefois être fixée en fonction
+d'autres critères agréés par le service des communes.
 4
 
 Parmi ces critères, sont admis en particulier la surface des logements, le taux
 d'occupation au sol et les équivalents-habitants; en revanche, sont notamment
 exclus l'impôt ainsi que les valeurs cadastrales ou d'assurance incendie des
 immeubles.
-
-7)
-
-6
-
-er
-
-Introduit par A du 28 juin 2000 (FO 2000 N° 50) avec effet au 1 janvier 2001; teneur selon A
-er
-du 21 septembre 2005 (FO 2005 No 74) avec effet au 1 janvier 2006
-
-805.100
-b) évacuation des
+b) évacuation et
+traitement des
 eaux claires
 
-Art. 24b8) 1En vertu de l’article 10, alinéa 2, lettre a, du présent règlement,
-l’évacuation des eaux claires est financée, en principe, par l’impôt.
+Art. 45 1L’évacuation et le traitement des eaux claires sont financés, en principe,
+par l’impôt.
 2
 
-Si une commune le souhaite, elle peut toutefois financer cette évacuation par
-la taxe prévue à l’article 24a.
+Si une commune le souhaite, elle peut toutefois financer cette évacuation par les
+taxes prévues à l’article ci-dessus.
 3
 
-En revanche, le financement mixte, impôt et taxe, est exclu.
+En revanche, le financement mixte, impôt et taxes, est exclu.
 
 4
 
-Dans tous les cas, la comptabilisation doit distinguer les charges et les
-revenus de l’évacuation et de l’épuration des eaux usées de ceux de
-l’évacuation des eaux claires.
+Dans tous les cas, la comptabilisation doit distinguer les charges et les revenus
+de l’évacuation et de l’épuration des eaux usées de ceux de l’évacuation des eaux
+claires.
+En cas de financement par les taxes, la charge nette du chapitre de l’évacuation
+des eaux claires est transférée, par imputation interne, à celui de l’évacuation et
+de l’épuration des eaux usées.
 5
 
-En cas de financement par la taxe, la charge nette du chapitre de l’évacuation
-des eaux claires est transférée, par imputation interne, à celui de l’évacuation
-et de l’épuration des eaux usées.
+Compte
+d'épuration
 
-Section 2: Ouvrages d'évacuation et d'épuration privés
-Obligation de
-raccordement
+Art. 46 Les principes comptables concernant l'eau potable sont applicables par
+analogie aux comptes d'épuration.
 
-Art. 25 1Dans le périmètre directeur des égouts, les eaux usées de tout
-immeuble sont évacuées aux frais du propriétaire dans les canalisations
-publiques.
+Fonds
+communaux
+
+Art. 47 Le fonds d'évacuation des eaux usées a pour but de permettre aux
+communes d'amortir les fluctuations du compte relatif aux eaux usées et de
+préfinancer les augmentations d'amortissements liées à des investissements
+importants sans devoir procéder à de fortes modifications des taxes.
 2
 
-Les fosses sont supprimées aux frais de leur propriétaire dès que les égouts
-sont raccordés à une station d'épuration centrale.
+Le fonds ne peut être créé qu'après l'établissement du plan général d'évacuation
+des eaux (PGEE ou PGEER).
 3
 
-Hors du périmètre directeur des égouts, les eaux usées provenant de
-bâtiments isolés sont traitées aux frais de leur propriétaire par des méthodes
-particulières imposées par la commune avec l'approbation du département.
-Obligation
-d'équiper
+L'excédent de recettes du compte est bonifié au fonds des eaux usées.
 
-Art. 26 1Dans le périmètre directeur des égouts, tout bâtiment est pourvu des
-conduites et ouvrages nécessaires à l'évacuation des eaux usées,
-conformément au plan directeur des égouts.
-2
+4
 
-Lorsque les circonstances le permettent, la commune exige la séparation des
-eaux usées des autres eaux.
-3
+L'excédent de charges du compte des eaux usées est prélevé au fonds, jusqu'à
+concurrence de sa fortune.
+5
 
-Les canalisations sont exécutées conformément à la norme SIA N° 190; elles
-sont, sauf impossibilité, placées à un niveau inférieur aux conduites d'eau
-potable adjacentes.
-Agriculture
-
-Art. 27 Dans le périmètre directeur des égouts, les bâtiments agricoles avec
-garde d'animaux ne sont soumis à l'obligation de raccordement des eaux
-usées domestiques que si la capacité des fosses à purin existantes ou les
-surfaces d'épandage sont insuffisantes.
-
-Infiltration
-
-Art. 28 1Les eaux non polluées telles que les eaux de pluies s'écoulant des
-toits et des aires de circulation et les eaux de refroidissement sont infiltrées
-dans le sol.
-2
-
-Si les conditions locales ne permettent pas l'infiltration, les eaux non polluées
-doivent être déversées dans une eau superficielle selon les directives du
-département.
-
-8)
-
-er
-
-Introduit par A du 21 septembre 2005 (FO 2005 No 74) avec effet au 1 janvier 2006
-
-7
-
-805.100
-Evacuation d'eaux
-usées
-a) dans les
-collecteurs de
-drainage
-
-Art. 29 L'évacuation des eaux usées, de même que de tout déchet liquide ou
-solide, est interdite dans les collecteurs de drainage, sur les voies publiques et
-dans les canalisations d'eaux pluviales.
-
-b) dans le sol
-
-Art. 30 1L'évacuation directe des eaux usées dans le sol, par puits perdu ou
-par épandage souterrain, est interdite.
-2
-
-Les puits perdus existants doivent être abandonnés dans un délai fixé par le
-département sous réserve de leur affectation à l'évacuation des eaux épurées
-et pluviales.
-Ouvrages
-communs
-
-Art. 31 1Les particuliers ont la faculté de s'entendre pour l'établissement
-d'égouts ou d'ouvrages d'épuration communs.
-2
-
-Tout propriétaire peut être tenu, contre paiement d'une indemnité ou d'une
-taxe annuelle, de recevoir dans ses ouvrages d'évacuation ou d'épuration, les
-eaux usées d'immeubles autres que les siens, s'il n'en résulte pour lui aucun
-inconvénient grave.
-Artisanat et
-industrie
-
-Art. 32 1Les eaux usées de nature particulière provenant notamment
-d'établissements industriels ou artisanaux, d'hôtels, garages, abattoirs et
-boucheries, sont traitées spécialement aux frais de leur producteur avant leur
-déversement dans les égouts.
-2
-
-Les communes ne peuvent autoriser le raccordement aux canalisations
-publiques ou d'intérêt public de canalisations d'eaux usées artisanales,
-industrielles ou de nature semblable que si elles ne portent pas atteinte aux
-installations d'évacuation et d'épuration ou à leur fonctionnement et satisfont
-aux exigences (valeurs limites) fixées par la législation fédérale.
-3
-
-L'adjonction d'eaux de refroidissement ou d'eaux industrielles non polluées
-aux eaux usées dans le but de respecter les valeurs limites est interdite.
-Conditions plus
-sévères
-
-Art. 33 Le département fixe des conditions plus sévères pour le déversement
-d'eaux usées dans une canalisation publique lorsque:
-a) le fonctionnement d'une installation d'épuration risque d'être ou est entravé;
-b) les boues d'épuration destinées à être mises en valeur ont une teneur
-excessive en métaux lourds.
-
-Exceptions
-
-Art. 34 Le département peut exceptionnellement:
-a) fixer, avec l'accord de l'Office fédéral de la protection de l'environnement,
-des valeurs limites moins strictes que celles qui sont prescrites pour le
-déversement des eaux usées dans les eaux, en particulier lorsque cette
-mesure permet de réduire la charge polluante et n'entraîne aucun danger
-pour les eaux;
-b) fixer des valeurs limites moins strictes pour le déversement d'eaux usées
-dans une canalisation publique lorsque les canalisations et les conditions
-d'exploitation des stations d'épuration, ainsi que le traitement et la
-réutilisation des boues le permettent.
-
-Exploitation de
-matériaux
-
-8
-
-Art. 35 Les eaux usées provenant du lavage dans les exploitations de
-matériaux à ciel ouvert et dans les eaux ne peuvent être réintroduites dans le
-
-805.100
-sol ou les eaux qu'après un traitement les rendant conformes aux exigences
-de la législation fédérale.
-Garages
-
-Art. 36 Les garages professionnels doivent notamment être équipés
-d'installations de traitement des eaux huileuses en fonction de leur système
-d'exploitation (nettoyage des châssis et des moteurs) conformément aux
-directives du département.
-
-Section 3: Evacuation des boues
-Art. 37 1Les boues des ouvrages d'épuration, liquides, déshydratées ou
-compostées peuvent être utilisées comme engrais, tant qu'elles ne menacent
-pas de polluer le sol ou les eaux souterraines et superficielles et respectent les
-exigences de la législation fédérale.
-2
-
-A défaut, elles sont éliminées conformément aux directives du département.
-
-Section 4: Surveillance
-Contrôle
-
-Art. 38 1Le service contrôle régulièrement l'entretien et l'exploitation des
-ouvrages d'épuration publics.
-2
-
-Les communes contrôlent régulièrement l'entretien et l'exploitation de tous les
-ouvrages d'épuration ou de pré-épuration des eaux sur l'ensemble du territoire
-communal, ainsi que la construction des ouvrages d'évacuation des eaux
-usées.
-3
-
-Les résidus provenant de ces ouvrages sont évacués selon les directives du
-département sous la surveillance des communes.
-Personnel
-
-Art. 39 Les exploitants d'installations publiques et d'installations de l'artisanat
-et de l'industrie servant à l'évacuation et à l'épuration des eaux usées sont
-tenus de les faire exploiter et entretenir par du personnel technique ayant reçu
-la formation professionnelle voulue.
-
-Section 5: Droit à l'égout nécessaire
-Domaine privé
-
-Art. 40 1Le droit à l'égout nécessaire, qui relie un bâtiment à l'égout collecteur
-en passant par les biens-fonds d'autrui, est régi par les dispositions du code
-civil.
-2
-
-La servitude fait l'objet d'une inscription au registre foncier et sa constitution
-est communiquée à la commune.
-Domaine public
-
-Art. 41 Le passage par les biens-fonds du domaine public est franc et aucune
-collectivité publique ne peut exiger plus que les frais de pose et de remise en
-état des lieux.
-
-9
-
-805.100
-CHAPITRE 3
-Agriculture
-Stockage des
-engrais de ferme
-
-Art. 429) 1Les exploitations agricoles pratiquant la garde d'animaux de rente
-doivent disposer d'installations de stockage d'engrais de ferme d'une capacité
-suffisante permettant notamment d'éviter que des épandages doivent être
-entrepris en violation des instructions pratiques pour la protection des eaux
-dans l'agriculture, édictées par la Confédération.
-2
-
-Les exigences de capacité sont fixées par le SAGR.
-
-Silos
-
-Art. 43 1Tous les silos doivent faire l'objet d'une demande de permis de
-construire.
-2
-
-Exceptionnellement, les silos provisoires peuvent être autorisés par la
-commune sur préavis du service.
-3
-
-Les eaux résiduaires et les jus de silos à fourrage vert sont recueillis dans des
-fosses à purin ou des fosses intermédiaires étanches et évacués selon les
-directives édictées par le département.
-Utilisation des
-engrais de ferme
-
-Art. 44 L'utilisation des engrais de ferme doit être faite selon les instructions
-pratiques pour la protection des eaux dans l'agriculture édictées par la
-Confédération.
-
-Interdictions
-
-Art. 4510) Sont notamment interdits:
-a) l'entreposage provisoire de fumier sur des fonds non étanches en zone S
-de protection des eaux et à moins de 20 mètres d'une eau superficielle;
-b) l'épandage de lisier dans les zones S1 et S2 de protection des eaux;
-c) le déversement de purin dans une canalisation ou dans les eaux;
-d) l'épandage d'engrais de ferme sur sol saturé d’eau, gelé, couvert de neige
-ou desséché.
-
-Epandage
-d'urgence
-
-Art. 4611) 1En cas de conditions météorologiques exceptionnelles et sur
-préavis du SAGR, le service peut accorder des dérogations à l'interdiction de
-l'épandage d'engrais de ferme sur sol gelé ou enneigé dans le respect des
-conditions suivantes:
-a) l'épandage d'engrais de ferme sur des sols dépourvus de couverture
-végétales est interdit;
-b) l'épandage de purin à moins de 20 mètres de la rive d'un cours d'eau ou
-d'un lac et aux endroits comportant un danger de ruissellement dans les
-eaux (par exemple sur des sols inclinés ou en présence de drainages peu
-profonds) est interdit;
-c) l'épandage doit être restreint à un minimum dans l'attente de meilleures
-conditions;
-d) le volume de lisier répandu ne doit pas être supérieur à 10 m3 à l'hectare;
-
-9)
-
-Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
-Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
-11)
-Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
-10)
-
-10
-
-805.100
-e) l'épandage ne peut être fait que sur des sols peu ou pas inclinés disposant
-d'une couverture végétale.
-2
-
-Les exigences particulières des règlements des zones de protection des eaux
-sont réservées.
-
-CHAPITRE 4
-Dispositions pénales et finales
-Section 1: Dispositions pénales
-Art. 47 Toute infraction aux dispositions du présent règlement est passible
-des pénalités prévues par le droit fédéral et cantonal.
-
-Section 2: Dispositions finales
-Abrogation
-
-Art. 48 Sont abrogés:
-– l'arrêté d'application des législations fédérale et cantonale relatives à la
-protection des eaux, du 20 février 198512);
-– l'arrêté concernant la révision périodique des réservoirs d'hydrocarbures et
-autres liquides toxiques, du 21 janvier 196613);
-– les articles 1 à 10, 36 à 76, 87 et 88 du règlement de la police sanitaire des
-eaux, du 24 mars 195914);
-– l'arrêté concernant le plan directeur des égouts, du 28 novembre 195815).
-
-Entrée en vigueur
-
-Art. 4916) Le département est chargé de l'application du présent arrêté qui
-entre immédiatement en vigueur. Il sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
-
-12)
-
-RLN X 527
-RLN III 682
-14)
-RSN 805.11
-15)
-RLN II 750
-16)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-13)
+La fortune du fonds ne peut être négative.
 
 11
+
+805.100
+CHAPITRE 8
+Zones et secteurs de protection des eaux
+Régions
+particulièrement
+menacées
+
+Art. 48 Sont considérées comme particulièrement menacées les régions
+situées dans le secteur A et les zones S, ainsi que dans les périmètres de
+protection des eaux souterraines.
+
+Secteurs de
+protection des
+eaux
+
+Art. 49 1Le SENE délimite les secteurs de protection des eaux (Au, Ao, Ub), les
+aires d'alimentation (Zu, Zo) au sens de la législation fédérale, qui font l'objet de
+plans.
+2
+
+Les plans des secteurs de protection des eaux sont adoptés par le Conseil d'Etat.
+
+Zones de
+protection des
+eaux
+
+Art. 50 1Les propriétaires de captages publics délimitent les zones S de
+protection des eaux souterraines, conformément au droit fédéral, sur la base
+d'études hydrogéologiques, avec l'appui du SENE.
+2
+
+Le règlement d'utilisation des biens-fonds en zone S est établi par le SENE,
+conformément au droit fédéral.
+3
+
+Par précaution, dès que la délimitation des zones S de protection des eaux est
+établie, le règlement est applicable.
+4
+
+Les zones de protection et leur règlement sont adoptés après mise à l'enquête
+publique et sont soumis à la sanction du Conseil d'Etat.
+5
+
+Les zones non encore sanctionnées doivent l'être dans un délai de cinq ans à
+partir de l'entrée en vigueur du présent règlement.
+6
+
+Les communes veillent à ce que les propriétaires de captages privés destinés à
+l'approvisionnement en eau de boisson de tierces personnes, effectuent les
+études nécessaires pour délimiter les zones de protection des eaux.
+7
+
+Le département édicte des directives concernant la détermination des zones S
+en milieu calcaire.
+Périmètre de
+protection des
+eaux souterraines
+
+Art. 51 1Le SENE détermine les périmètres de protection des eaux souterraines
+(P) pour protéger des aquifères encore inexploités qui jouent un rôle important
+pour l'alimentation future.
+2
+
+Les périmètres de protection des eaux font l'objet d'une mise à l'enquête
+publique avant leur adoption par le Conseil d'Etat.
+Protection des
+zones S1
+
+Art. 52 1Les zones de protection S1 doivent être protégées par une clôture qui
+y empêche l'accès.
+2
+
+La protection peut être allégée voire omise s'il n'y a manifestement aucun risque
+d'atteinte à la zone de protection.
+Publicité
+
+Art. 53 Une carte de la protection des eaux indiquant les secteurs et les zones
+peut être consultée sur le guichet cartographique.
+
+CHAPITRE 9
+Exigences concernant les liquides de nature à polluer les eaux
+Installations
+soumises à
+autorisation
+
+12
+
+Art. 54 1Une autorisation est obligatoire pour les réservoirs de plus de 2000
+litres, contenant des liquides de nature à polluer les eaux, situés en secteur de
+
+805.100
+protection des eaux particulièrement menacé (zones S, périmètres P, Aires Zu,
+Aires Zo).
+2
+
+En ce qui concerne les réservoirs d'une capacité inférieure à 2000 litres, une
+autorisation est obligatoire uniquement si ces derniers se trouvent en zones S ou
+Aire Zu.
+3
+
+Une autorisation est également requise pour le changement d'emplacement des
+réservoirs ou d'un réservoir par un autre. Elle est également requise pour la
+transformation d'un réservoir enterré, notamment la pose d'une coque
+autoportante ou d'une enveloppe souple à l'intérieur du réservoir.
+Installations
+soumises à
+notification
+
+Art. 55 1Les installations d'entreposage, non soumises à autorisation (en
+secteur Üb), doivent être notifiées, lorsque leur volume utile total est de plus de
+450 litres.
+2
+
+Fait également l'objet d'une notification l'adaptation d'un bassin de rétention.
+
+Installations mises
+hors service
+
+Art. 56 Toute mise hors service d'installations doit être notifiée au SENE par le
+détenteur ou l'entreprise spécialisée.
+
+Procédure
+
+Art. 57 1Toute demande d'autorisation ou de notification doit être conforme aux
+directives relatives au stockage des hydrocarbures élaborées par le SENE.
+2
+
+L'autorisation est délivrée par le service, sous la forme d'une décision.
+
+Registre cantonal
+des réservoirs
+
+Art. 58 Le SENE tient un registre de l'ensemble des installations de stockage
+d'hydrocarbures.
+
+Devoir d'entretien
+des réservoirs et
+appareillage
+
+Art. 59 1Les installations d'entreposage soumises à autorisation doivent être
+contrôlées tous les dix ans au moins.
+2
+
+Selon le danger qu'elles représentent pour les eaux, certaines installations font
+l'objet de contrôles plus fréquents.
+3
+
+Le fonctionnement des systèmes de détection de fuites des installations doit être
+contrôlé tous les deux ans.
+4
+
+Tout contrôle ou entretien fait l'objet d'un rapport qui est envoyé au service dans
+les trente jours qui suivent l'exécution des travaux.
+Remplissage des
+réservoirs
+
+Art. 60 1Les réservoirs d'entreposage peuvent être remplis à condition que le
+contrôle obligatoire soit effectué et que les défauts éventuels soient corrigés.
+2
+
+Ils ne peuvent être remplis que jusqu'au niveau correspondant à leur volume
+utile.
+
+CHAPITRE 10
+Exploitation des sols et mesures applicables aux eaux
+Érosion
+
+Art. 61 1Le SAGR veille à ce que l'exploitation agricole des sols n'altère pas sa
+capacité de filtration, en application du droit fédéral.
+2
+
+Il encourage la mise en place de mesures utiles pour pallier les effets de l'érosion
+et des tassements.
+
+13
+
+805.100
+3
+
+Il veille à ce qu'une formation en matière de protection des eaux soit donnée aux
+agriculteurs, par les associations professionnelles.
+Nombre d'UGBF
+
+Art. 62 1Le nombre d'unité de gros bétail-fumure (UGBF) par hectare de
+surfaces agricoles utiles fertilisables est limité comme suit:
+Zones de production (selon l'ordonnance sur les
+zones agricoles du 7 décembre 1998, RS 912.1)
+
+Charge maximale
+d'UGBF/ha
+
+Zone de plaine
+
+2.5
+
+Zone des collines
+
+2.1
+
+Zone de montagne I
+
+1.8
+
+Zone de montagne II
+
+1.5
+
+Zone de montagne III
+
+1.2
+
+Zone de montagne IV
+
+1.1
+
+2
+
+Pour tout dépassement de ces valeurs limites, ou, afin de répondre aux
+exigences des règles techniques en matière de prestations écologiques requises
+ou d'agriculture biologique, des contrats de prise en charge des engrais de ferme
+doivent être conclu.
+Contrats de prise
+en charge des
+engrais de ferme
+
+Art. 63 1Les contrats de prise en charge des engrais de ferme ne peuvent pas
+dépasser 50 % de la charge maximale d'UGBF/ha définie à l'article 62, alinéa 1
+et calculée pour l'exploitation.
+2
+
+Les contrats de prise en charge des engrais de ferme doivent être conclus à
+l'intérieur du rayon d'exploitation normal pour la localité.
+3
+
+Le rayon d'exploitation normal pour la localité comprend les surfaces agricoles
+utiles fertilisables situées dans un rayon maximal de 10 km des bâtiments où sont
+produits les engrais de ferme.
+4
+
+Pour tenir compte des conditions locales d'exploitation, l'autorité cantonale peut
+réduire cette distance, ou l'augmenter de 2 km au plus.
+5
+
+Les livraisons et reprises des engrais doivent être saisies dans l'application
+fédérale HODUFLU.
+6
+
+Dans les cas de nouvelle construction, les contrats de prise en charge des
+engrais de ferme doivent être conclus pour une période minimale de 5 ans. Le
+producteur est responsable du renouvellement des contrats.
+7
+
+Le SAGR approuve et contrôle les contrats de prise en charge d'engrais de
+ferme, ainsi que les échanges et le bilan des engrais de ferme sur HODUFLU.
+8
+
+Il peut autoriser des exceptions concernant les productions avicole, porcine et
+équine ou pour les entreprises pratiquant le recyclage de déchets.
+Plan de fumure
+
+Art. 64 1Les exploitations agricoles pratiquant la garde d'animaux soumises à
+une étude de l'impact sur l'environnement (EIE) doivent fournir un plan de fumure,
+intégré au rapport d'impact.
+2
+
+Le SENE d'entente avec le SAGR peut exiger l'établissement d'un plan de
+fumure annuel pour toute exploitation agricole, notamment située en tout ou partie
+en zone S de protection des eaux, ainsi que dans les cas où la charge du sol en
+polluants fait courir un risque environnemental.
+
+14
+
+805.100
+Engrais et produits Art. 65 1Le SENE est l'autorité compétente pour faire appliquer le droit fédéral
+phytosanitaires
+et cantonal en matière d'engrais et de produits phytosanitaires.
+2
+
+Le SFFN contrôle le respect des dispositions relatives à l'application des produits
+phytosanitaires et d'engrais en forêt et dans les pâturages boisés.
+3
+
+Le SAGR, contrôle le respect des dispositions relatives à l'utilisation des produits
+phytosanitaires en agriculture et horticulture productive.
+4
+
+Le SAGR vérifie la capacité d'entreposage et contrôle périodiquement le
+fonctionnement des installations d'entreposage des engrais de ferme et ordonne
+les mises en conformité.
+Épandage
+
+Art. 66 Le SENE est l'autorité compétente pour autoriser les exceptions
+d'épandage d'engrais de ferme, notamment dans les cas suivants:
+a) épandage d'urgence en dehors de la période de végétation;
+b) épandage en zones S2.
+
+CHAPITRE 11
+Dispositions transitoires et finales
+Concessions
+
+Art. 67 Les demandes d'autorisation ou de concession pendantes au moment
+de l'entrée en vigueur du présent règlement, sont, cas échéant, adaptées ou
+complétées, de manière à répondre aux présentes dispositions.
+
+Mise en conformité Art. 68
+
+Un délai d'une année, dès l'entrée en vigueur du présent règlement, est
+fixé pour les adaptations utiles à l'application des articles 62 et 63.
+
+Abrogation
+
+Art. 69 Les actes juridiques suivants sont abrogés:
+a) Règlement d'exécution de la loi sur la protection des eaux (RLCPE), du 18
+février 19873);
+b) Arrêté sur le prélèvement d'eau d'usage industriel ou agricole, du 12 janvier
+19544);
+c) Arrêté concernant l'utilisation en forêt de produits de traitement des plantes et
+d'engrais et l'octroi du permis "forêt", du 24 février 19935).;
+
+Modification du
+droit en vigueur
+
+Art. 70 Le règlement d'organisation du Département du développement
+territorial et de l'environnement (RO-DDTE), du 13 novembre 2013, est modifié
+comme suit:
+Art. 6, al. 1, let. b)
+b) l'application de la législation en matière d'aménagement du territoire,
+d'espace réservé aux eaux et de l'information, (… suite inchangée)
+Art. 8, al. 1, let. c)
+c) l'étude et la direction des travaux d'endiguements, de correction, de
+revitalisation et d'entretien des cours d'eau, d'entretien constructif des
+3)
+4)
+5)
+
+RLN XII 29
+RLN II 509
+FO 1993 N° 16
+
+15
+
+805.100
+rives des lacs du domaine public cantonal, de la surveillance des
+ouvrages d'accumulation et de l'usage des eaux et des concessions
+hydrauliques. Il détermine l'espace réservé aux cours d'eaux.
+Art. 11, al. 2, let. i) (nouvelle)
+i) veiller à la protection des eaux en agriculture.
+Entrée en vigueur
+
+Art. 71
+2
+
+1
+
+Le présent règlement entre en vigueur le 1er juillet 2015.
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+16
