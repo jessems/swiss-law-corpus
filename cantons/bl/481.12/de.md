@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.12"
 title: "Verordnung über Reklamen"
 lang: "de"
-version: "1997-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/481.12/versions/1319/show_as_json"
+version: "2015-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/481.12/versions/1320/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2394"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über Reklamen
 
-Vom 29.10.1996 (Stand 01.01.1997)
+Vom 29.10.1996 (Stand 01.07.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -154,7 +154,9 @@ beschliesst:
 
 <sup>3</sup> Wahl- und Abstimmungsplakate gelten als temporäre Eigenreklamen. Sie sind innerorts und ausserorts zulässig und unterliegen keiner zahlenmässigen Beschränkung.
 
-<sup>4</sup> Sind temporäre Reklamen nicht spätestens zehn Tage nach dem Veranstaltungstermin vollständig entfernt, können sie von der Bewilligungsbehörde ohne vorherige Androhung der Ersatzvornahme unverzüglich auf Kosten der verantwortlichen Person oder Organisation beseitigt werden.
+<sup>3<sup>bis</sup></sup> Für die Aushangdauer von Wahl- und Abstimmungsplakaten gilt § 105a des Raumplanungs- und Baugesetzes (RBG)[^3]. \*
+
+<sup>4</sup> Sind temporäre Reklamen nicht spätestens 1 Woche nach dem Veranstaltungstermin vollständig entfernt, können sie von der zuständigen Gemeindebehörde ohne vorherige Androhung der Ersatzvornahme unverzüglich auf Kosten der verantwortlichen Person oder Organisation beseitigt werden. \*
 
 <sup>5</sup> An öffentlichen Bauten und Anlagen ist das Anbringen von temporären Reklamen nur zulässig, soweit die zuständige Behörde dies gestattet.
 
@@ -182,7 +184,7 @@ beschliesst:
 
 ###### § 18 Widerhandlungen
 
-<sup>1</sup> Stellt die Bewilligungsbehörde Widerhandlungen gegen Reklamevorschriften fest und verlangen Sicherheitsgründe nicht die sofortige Entfernung der Reklame, so verfügt sie unter Hinweis auf die Strafdrohung von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB)[^3] und Androhung der Ersatzvornahme die Wiederherstellung des rechtmässigen Zustands innert angemessener Frist.
+<sup>1</sup> Stellt die Bewilligungsbehörde Widerhandlungen gegen Reklamevorschriften fest und verlangen Sicherheitsgründe nicht die sofortige Entfernung der Reklame, so verfügt sie unter Hinweis auf die Strafdrohung von Artikel 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937 (StGB)[^4] und Androhung der Ersatzvornahme die Wiederherstellung des rechtmässigen Zustands innert angemessener Frist.
 
 <sup>2</sup> Wer der Verfügung keine Folge leistet, wird gemäss Artikel 292 StGB bestraft, sofern nicht besondere Strafbestimmungen Anwendung finden.
 
@@ -196,7 +198,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1997 in Kraft.
 
-<sup>2</sup> Die Regierungsratsverordnung vom 18. Februar 1969[^4] über Reklamen und Signale wird aufgehoben.
+<sup>2</sup> Die Regierungsratsverordnung vom 18. Februar 1969[^5] über Reklamen und Signale wird aufgehoben.
 
 GS 32.602
 
@@ -205,14 +207,19 @@ GS 32.602
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 29.10.1996 | 01.01.1997 | Erlass | Erstfassung | GS 32.602 |
+| 16.06.2015 | 01.07.2015 | § 14 Abs. 3<sup>bis</sup> | eingefügt | GS 2015.039 |
+| 16.06.2015 | 01.07.2015 | § 14 Abs. 4 | geändert | GS 2015.039 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 29.10.1996 | 01.01.1997 | Erstfassung | GS 32.602 |
+| § 14 Abs. 3<sup>bis</sup> | 16.06.2015 | 01.07.2015 | eingefügt | GS 2015.039 |
+| § 14 Abs. 4 | 16.06.2015 | 01.07.2015 | geändert | GS 2015.039 |
 
 [^1]: SGS 100, GS 29.276
 [^2]: SR 741.21
-[^3]: SR 311.0
-[^4]: GS 24.62, SGS 481.12
+[^3]: SGS 400, GS 33.0289
+[^4]: SR 311.0
+[^5]: GS 24.62, SGS 481.12
