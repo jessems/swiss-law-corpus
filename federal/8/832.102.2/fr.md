@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Ordonnance du DFI du 13 novembre 2012 sur l'échange de données relatif à la réduction des primes (OEDRP-DFI)"
 short: "OEDRP-DFI"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20140101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’échange de données relatif à la réduction des primes
 (OEDRP-DFI)
-du 13 novembre 2012 (Etat le 1er janvier 2014)
+du 13 novembre 2012 (Etat le 1er juillet 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 106c, al. 2, et 106d, al. 2, de l’ordonnance du 27 juin 1995
@@ -24,6 +24,7 @@ primes dans l’assurance-maladie en faveur des rentiers qui résident dans un E
 membre de la Communauté européenne, en Islande ou en Norvège (ORPMCE)2,
 vu l’art. 54a, al. 6, de l’ordonnance du 15 janvier 1971 sur les prestations complémentaires à l’assurance-vieillesse, survivants et invalidité3,
 arrête:
+
 Art. 1
 
 Objet
@@ -49,7 +50,6 @@ Art. 3
 Réseau
 
 Les services cantonaux au sens de l’art. 106b, al. 1, OAMal et les assureurs constituent un groupe fermé d’utilisateurs (réseau).
-
 RO 2012 6853
 1
 RS 832.102
@@ -75,10 +75,12 @@ Assurance en cas de maladie et d’accidents
 
 Plateforme d’échange de données
 
-1 Les services cantonaux au sens de l’art. 106b, al. 1, OAMal et les assureurs (mem-
+1 Les
 
-bres du réseau) échangent leurs données par la plateforme sedex de l’Office fédéral
-de la statistique.
+services cantonaux au sens de l’art. 106b, al. 1, OAMal et les assureurs
+(membres du réseau) échangent leurs données par la plateforme sedex de l’Office
+fédéral de la statistique.
+
 2 Ils sont responsables des communications, doivent en assurer le chiffrement et la
 
 traçabilité tout au long du processus de transmission et prennent en charge les coûts
@@ -125,8 +127,8 @@ l’art. 5, al. 1, les membres du réseau doivent respecter les prescriptions re
 structure et à la sémantique des données (format des communications), aux actions,
 réactions et options des membres du réseau (comportement) et aux bases techniques
 pour le raccordement au réseau (transmission des communications) définies dans le
-document «Concept Echange de données sur la réduction des primes», version 2.2
-du 15 juillet 2013 (procédure RP)8.9
+document «Concept Echange de données sur la réduction des primes», version 2.3
+du 31 juillet 2014 (procédure RP)8.9
 2 Le ch. 3.2.4 de la procédure RP n’est pas applicable, à moins que le droit cantonal
 
 ne prévoie une restriction temporelle au sens de ce chiffre.
@@ -143,9 +145,9 @@ communication visés à l’art. 5, al. 1; ces données sont définies dans la p
 
 2
 
-Ce document peut être consulté à l’adresse www.bag.admin.ch/oedrp
-Nouvelle teneur selon le ch. I de l’O du DFI du 27 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 4525).
+Ce document peut être consulté à l’adresse www.bag.admin.ch/oedrp.
+Nouvelle teneur selon le ch. I de l’O du DFI du 19 mai 2015, en vigueur depuis le
+1er juil. 2015 (RO 2015 1661).
 
 Echange de données relatif à la réduction des primes. O du DFI
 

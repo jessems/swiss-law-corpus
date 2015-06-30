@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Ordinanza del DFI del 13 novembre 2012 sullo scambio di dati relativi alla riduzione dei premi (OSDRP-DFI)"
 short: "OSDRP-DFI"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20140101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DFI
 sullo scambio di dati relativi alla riduzione dei premi
 (OSDRP-DFI)
-del 13 novembre 2012 (Stato 1° gennaio 2014)
+del 13 novembre 2012 (Stato 1° luglio 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 106c capoverso 2 e 106d capoverso 2 dell’ordinanza del
@@ -26,6 +26,7 @@ visto l’articolo 54a capoverso 6 dell’ordinanza del 15 gennaio 19713 sulle
 prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e
 l’invalidità,
 ordina:
+
 Art. 1
 
 Oggetto
@@ -127,7 +128,7 @@ notifiche), le azioni, reazioni e opzioni dei membri della rete (comportamento) 
 requisiti tecnici per collegarsi al gruppo (trasmissione delle notifiche) secondo il
 «Concept Echange de données sur la réduction des primes» (progetto di scambio di
 dati relativi alla riduzione dei premi, disponibile unicamente in francese e tedesco),
-versione 2.2 del 15 luglio 20138 (standard RP).9
+versione 2.3 del 31 luglio 20148 (standard RP).9
 2 Il numero 3.2.4 degli standard RP non è applicabile, a meno che il diritto cantonale
 
 non preveda una limitazione temporale ai sensi del suddetto numero.
@@ -137,9 +138,9 @@ non preveda una limitazione temporale ai sensi del suddetto numero.
 
 2
 
-Consultabile all’indirizzo www.bag.admin.ch/osdrp.
-Nuovo testo giusta il n. I dell’O del DFI del 27 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4525).
+Consultabile all’indirizzo www.bag.admin.ch/osdrp
+Nuovo testo giusta il n. I dell’O del DFI del 19 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1661).
 
 Scambio di dati relativi alla riduzione dei premi. O del DFI
 
