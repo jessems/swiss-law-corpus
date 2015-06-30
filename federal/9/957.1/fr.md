@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Loi fédérale du 3 octobre 2008 sur les titres intermédiés (LTI)"
 short: "LTI"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20100101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-sur les titres intermédiés∗
+sur les titres intermédiés
 
 957.1
 
 (LTI)
-du 3 octobre 2008 (Etat le 1er janvier 2010)
+du 3 octobre 2008 (Etat le 1er juillet 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 98, al. 1, et 122, al. 1, de la Constitution1,
@@ -67,7 +67,7 @@ le titulaire du compte peut en disposer selon la présente loi.
 soustraits à la mainmise des autres créanciers du dépositaire.
 
 RO 2009 3577
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -77,10 +77,9 @@ FF 2006 8817
 1
 
 957.1
+Art. 4
 
 Titres intermédiés
-
-Art. 4
 
 Dépositaires
 
@@ -134,7 +133,6 @@ Dans la présente loi, on entend par:
 5
 6
 7
-8
 
 2
 
@@ -162,17 +160,17 @@ de prévoyance ou une entreprise disposant d’une trésorerie gérée à titre 
 e.
 
 papiers-valeurs en dépôt collectif: des papiers-valeurs conservés conformément à l’art. 973a du code des obligations8;
-
 RS 952.0
 RS 954.1
 RS 951.31
 RS 951.11
-RS 783.1
-RS 220
+[RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385,
+2007 4703. RO 2012 5043 annexe ch. I]. Voir actuellement la L du 17 déc. 2010 sur
+l’organisation de la Poste (RS 783.1).
+
+Titres intermédiés. LF
 
 957.1
-
-Loi fédérale
 
 f.
 
@@ -230,6 +228,10 @@ l’émetteur n’en disposent autrement.
 
 des créances et des droits sociaux émis.
 
+8
+
+RS 220
+
 3
 
 957.1
@@ -252,9 +254,9 @@ b.
 
 s’il a droit à l’établissement de papiers-valeurs conformément à l’art. 7, al. 2.
 
-2 Le titulaire du compte a droit à ce que lui soient remis des papiers-valeurs confor-
+2 Le titulaire du compte a droit à ce que lui soient remis des papiers-valeurs con-
 
-mes aux usages du marché sur lequel ces titres sont négociés.
+formes aux usages du marché sur lequel ces titres sont négociés.
 3 Le dépositaire s’assure que la remise des papiers-valeurs n’intervienne que lorsque
 
 des titres intermédiés dont le nombre et le genre correspondent aux papiers-valeurs
@@ -299,9 +301,9 @@ inscrits au crédit des comptes, le dépositaire acquiert sans délai des titres
 
 4
 
-957.1
+Titres intermédiés. LF
 
-Loi fédérale
+957.1
 
 3 Sont des titres disponibles:
 
@@ -435,9 +437,9 @@ sous-dépositaire qui résultent de la conservation des titres intermédiés ou 
 
 6
 
-957.1
+Titres intermédiés. LF
 
-Loi fédérale
+957.1
 
 4 Les titres distraits et les prétentions à la remise de titres sont:
 
@@ -508,9 +510,10 @@ au crédit du compte de titres d’un autre titulaire d’un compte.
 7
 
 957.1
-Art. 22
 
 Titres intermédiés
+
+Art. 22
 
 Droit d’utilisation
 
@@ -536,6 +539,20 @@ comme s’ils avaient été acquis au même moment que les titres originaux.
 3 Si le contrat constitutif de la sûreté conclu avec le titulaire du compte le stipule, le
 
 dépositaire peut réaliser les titres conformément à l’art. 31 au lieu de les restituer.
+Art. 23a9
+
+Transmission des informations
+
+Le dépositaire désigné par une société anonyme en vertu des art. 697i, al. 4, ou 697j,
+al. 3, du code des obligations10 doit veiller à ce que les dépositaires situés en aval de
+la chaîne lui transmettent, sur demande, les informations suivantes:
+a.
+
+nom et prénom ou raison sociale et adresse de l’actionnaire;
+
+b.
+
+nom, prénom et adresse de l’ayant droit économique.
 
 Chapitre 5
 Actes de disposition sur les titres intermédiés et effets à l’égard des tiers
@@ -558,6 +575,21 @@ par l’inscription des titres au crédit du compte de l’acquéreur (bonificat
 2 L’acte de disposition est parfait au moment de la bonification. Simultanément, le
 
 titulaire du compte perd ses droits sur les titres intermédiés.
+9
+
+10
+
+8
+
+Introduit par le ch. I 8 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+RS 220
+
+Titres intermédiés. LF
+
+957.1
+
 3 Les dispositions relatives à l’acquisition par succession universelle ou par exécu-
 
 tion forcée sont réservées.
@@ -574,13 +606,6 @@ tiers soit conformément à l’art. 24, soit par une convention conclue entre l
 d’un compte et le dépositaire, par laquelle le dépositaire s’engage irrévocablement à
 exécuter les instructions du bénéficiaire de la sûreté sans nouveau consentement ni
 concours du titulaire du compte.
-
-8
-
-957.1
-
-Loi fédérale
-
 2 La sûreté peut porter:
 
 a.
@@ -620,6 +645,8 @@ Extourne d’un débit
 
 1 Le débit de titres intermédiés dans un compte de titres peut être extourné:
 
+11
+
 a.
 
 s’il a été effectué sans instruction;
@@ -631,8 +658,16 @@ s’il a été effectué sur la base d’une instruction:
 2. n’émanant pas du titulaire du compte ni de son représentant,
 3. révoquée en temps utile par le titulaire du compte,
 4. invalidée en raison d’une erreur de déclaration ou de transmission, d’un
-dol ou d’une crainte fondée; l’art. 26 du code des obligations9 est
+dol ou d’une crainte fondée; l’art. 26 du code des obligations11 est
 réservé;
+
+RS 220
+
+9
+
+957.1
+
+Titres intermédiés
 
 c.
 
@@ -647,17 +682,6 @@ bien qu’il ait mis en œuvre à cette fin des mesures et des procédures raiso
 3 Par l’extourne, le titulaire du compte est traité comme si le débit n’avait jamais été
 
 effectué. Des dommages-intérêts fondés sur le code des obligations sont réservés.
-
-9
-
-RS 220
-
-9
-
-957.1
-
-Titres intermédiés
-
 4 Les prétentions fondées sur le présent article se prescrivent par un an à compter de
 
 la découverte du défaut, et dans tous les cas par cinq ans à compter de la date du
@@ -707,6 +731,9 @@ Protection de l’acquéreur de bonne foi
 
 droits sur des titres intermédiés conformément aux art. 24, 25 ou 26 est protégé dans
 son acquisition même:
+
+10
+
 a.
 
 si l’aliénateur n’avait pas le pouvoir de disposer des titres intermédiés;
@@ -716,22 +743,15 @@ b.
 si la bonification des titres intermédiés a été extournée dans le compte de
 l’aliénateur.
 
-2 Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des
-
-titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations10 sur l’enrichissement illégitime. Les droits de tiers ne
-sont pas affectés. D’autres prétentions fondées sur le code des obligations sont
-réservées.
-
-10
-
-10
-
-RS 220
+Titres intermédiés. LF
 
 957.1
 
-Loi fédérale
+2 Si l’acquéreur n’est pas protégé dans son acquisition, il est tenu de restituer des
 
+titres intermédiés en même nombre et de même genre conformément aux dispositions du code des obligations12 sur l’enrichissement illégitime. Les droits de tiers ne
+sont pas affectés. D’autres prétentions fondées sur le code des obligations sont
+réservées.
 3 Si l’acquéreur tenu à la restitution fait l’objet d’une procédure d’exécution forcée
 tendant à l’exécution générale, l’ayant droit peut exiger à son profit la distraction de
 titres intermédiés en même nombre et de même genre dans la mesure où de tels titres
@@ -776,6 +796,9 @@ Droit de réalisation
 1 Le bénéficiaire d’une sûreté portant sur des titres intermédiés négociés sur un
 
 marché représentatif peut les réaliser aux conditions stipulées dans le contrat constitutif de la sûreté:
+
+12
+
 a.
 
 en vendant les titres intermédiés et en compensant leur prix avec la créance
@@ -784,6 +807,14 @@ garantie;
 b.
 
 en s’appropriant les titres et en imputant leur valeur sur la créance garantie.
+
+RS 220
+
+11
+
+957.1
+
+Titres intermédiés
 
 2 Ce droit subsiste lorsque le constituant de la sûreté fait l’objet d’une procédure
 
@@ -794,13 +825,6 @@ sation sont remplies.
 4 Le bénéficiaire de la sûreté qui réalise des titres intermédiés alors que les condi-
 
 tions ne sont pas remplies est responsable du dommage causé.
-
-11
-
-957.1
-
-Titres intermédiés
-
 Art. 32
 
 Avertissement et décompte
@@ -819,7 +843,7 @@ Responsabilité
 Art. 33
 1 Le dépositaire répond des dommages causés au titulaire d’un compte en rapport
 
-avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations11, pour autant que le présent article n’en dispose pas
+avec la conservation ou le transfert des titres intermédiés conformément aux dispositions du code des obligations13, pour autant que le présent article n’en dispose pas
 autrement.
 2 Le
 
@@ -853,7 +877,18 @@ Art. 34
 Modification du droit en vigueur
 
 Les modifications du droit en vigueur sont réglées en annexe.
+
+13
+
+12
+
+RS 220
+
+Titres intermédiés. LF
+
 Art. 35
+
+957.1
 
 Dispositions transitoires
 
@@ -861,17 +896,6 @@ Dispositions transitoires
 
 dépositaire doit ouvrir un registre principal chez ce dépositaire et y faire inscrire les
 droits-valeurs dans les six mois suivant l’entrée en vigueur de la présente loi.
-
-11
-
-12
-
-RS 220
-
-957.1
-
-Loi fédérale
-
 2 Si, avant l’entrée en vigueur de la présente loi, des papiers-valeurs en dépôt collectif, des certificats globaux ou des droits-valeurs ont fait l’objet d’un acte de disposition qui ne répond pas aux exigences de la présente loi, le droit ainsi créé prime tout
 droit constitué après l’entrée en vigueur, pour autant que l’ayant droit procède ou
 fasse procéder aux inscriptions prévues dans les douze mois suivant l’entrée en
@@ -884,12 +908,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur:12 1er janvier 2010
+Date de l'entrée en vigueur:14 1er janvier 2010
 art. 470, al. 2bis, du code des obligations (ch. 3 de l’annexe): 1er octobre 2009
 
-12
+14
 
-ACF du 6 mai 2009 (RO 2009 3589)
+ACF du 6 mai 2009
 
 13
 
@@ -902,69 +926,10 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
+…15
 
-1. Code civil13
-Art. 901, al. 3
-…
-
-2. Loi du 25 juin 1930 sur l’émission de lettres de gage14
-Art. 7
-…
-Art. 8
-…
-Art. 9
-…
-
-3. Code des obligations15
-Art. 470, al. 2bis
-…
-Art. 622, al. 1
-…
-Art. 627, ch. 14
-…
-
-13
-14
 15
 
 14
 
-RS 210. La modification mentionnée ci-dessous est insérée dans ledit code.
-RS 211.423.4. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 220. Les modifications mentionnées ci-dessous sont insérées dans ledit code.
-
-Loi fédérale
-
-957.1
-
-Art. 973a
-…
-Art. 973b
-…
-Art. 973c
-…
-
-4. Loi fédérale du 11 avril 1889 sur la poursuite pour dettes
-et la faillite16
-Art. 287, al. 3
-…
-
-5. Loi du 8 novembre 1934 sur les banques17
-Chapitre 8 (art. 17)
-Abrogé
-Art. 37d
-…
-
-16
-17
-
-RS 281.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 952.0. La modification mentionnée ci-dessous est insérée dans ladite loi.
-
-15
-
-957.1
-
-16
-
-Titres intermédiés
+Les mod. peuvent être consultées au RO 2009 3577.

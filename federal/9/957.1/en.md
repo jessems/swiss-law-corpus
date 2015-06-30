@@ -4,8 +4,8 @@ sr: "957.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Bundesgesetz vom 3. Oktober 2008 über Bucheffekten (Bucheffektengesetz, BEG)"
 lang: "en"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20100101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20100101-en-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20150701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20150701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Intermediated Securities
 (Federal Intermediated Securities Act, FISA)
-of 3 October 2008 (Status as of 1 January 2010)
+of 3 October 2008 (Status as of 1 July 2015)
 
-Please note: this translation does not yet include the amendments of 1.7.2015
+Please note: this translation does not yet include the amendments of 01.01.2016
 
 The Federal Assembly of the Swiss Confederation,
-based on Article 98 paragraph 1 and Article 122 paragraph 1 of the Federal Constitution1,
+based on Article 98 paragraph 1 and Article 122 paragraph 1 of the Federal
+Constitution1,
 and having considered the Federal Council Dispatch dated 15 November 20062,
 decrees:
 
@@ -55,7 +56,7 @@ Art. 3
 Intermediated securities
 
 Intermediated securities within the meaning of this Act are personal or corporate
-rights of a fungible nature against an issuer which:
+rights of a fungible nature against an issuer which3:
 1
 
 a.
@@ -67,6 +68,8 @@ AS 2009 3577
 SR 101
 2
 BBl 2006 9315
+3
+Footnote not relevant to the English text.
 
 1
 
@@ -97,21 +100,21 @@ name of persons or groups of persons.
 The following are deemed to be custodians:
 a.
 
-banks within the meaning of the Banking Act of 8 November 19343;
+banks within the meaning of the Banking Act of 8 November 19344;
 
 b.
 
-securities dealers within the meaning of the Stock Exchange Act of 24
-March 19954;
+securities dealers5 within the meaning of the Stock Exchange Act of 24
+March 19956;
 
 c.
 
-fund management companies within the meaning of the Collective Investment Schemes Act of 23 June 20065, insofar as they maintain unit accounts;
+fund management companies within the meaning of the Collective Investment Schemes Act of 23 June 20067, insofar as they maintain unit accounts;
 
 d.
 
-operators of a securities clearing or settlement systems within the meaning
-of Article 20 paragraph 2 of the National Bank Act of 3 October 20036, provided such system is relevant to the stability of the financial system;
+operators8 of a securities clearing or settlement systems within the meaning
+of Article 20 paragraph 2 of the National Bank Act of 3 October 20039, provided such system is relevant to the stability of the financial system;
 
 e.
 
@@ -121,11 +124,11 @@ October 2003; and
 f.
 
 Swiss Post within the meaning of the Postal Services Organisation Act of 30
-April 19977.
+April 199710.
 
 Foreign banks, securities dealers, central securities depositories and other financial
-intermediaries that maintain securities accounts in the course of their business activity are also deemed custodians.
-
+intermediaries11 that maintain securities accounts in the course of their business
+activity are also deemed custodians.
 3
 
 Art. 5
@@ -134,11 +137,15 @@ Definitions
 
 In this Act:
 
-3
 4
 5
 6
 7
+8
+9
+10
+
+11
 
 2
 
@@ -151,20 +158,25 @@ b.
 
 account holder means a person or group of persons in whose name a custodian maintains a securities account;
 
-c.
-
-investor means an account holder other than a custodian, or a custodian
-holding intermediated securities for its own account;
-
 SR 952.0
+Footnote not relevant to the English text.
 SR 954.1
 SR 951.31
+Footnote not relevant to the English text.
 SR 951.11
-SR 783.1
+[AS 1997 2465, 2000 2355 Annex No 22, 2001 707, Art. 31. No 3, 2003 3385,
+2007 4703. AS 2012 5043 Annex No I]. See now: the Postal Service Organisation Act of
+17 Dec. 2010 (SR 783.1).
+Footnote not relevant to the English text.
 
 957.1
 
 Federal Act
+
+c.
+
+investor means an account holder other than a custodian, or a custodian
+holding intermediated securities for its own account;
 
 d.
 
@@ -179,7 +191,7 @@ within the meaning of Article 973a of the Code of Obligations;
 f.
 
 global certificate means a certificated security within the meaning of Article
-973b of the Code of Obligations8;
+973b of the Code of Obligations12;
 
 g.
 
@@ -233,20 +245,21 @@ of issue or the issuer’s articles of association provide otherwise.
 
 2
 
-The custodian shall ensure that the conversion of the securities does not alter the
-total number of the personal and corporate rights issued.
-3
-
-8
+12
 
 SR 220
 
 3
 
 957.1
-Art. 8
 
 Intermediated Securities
+
+3
+The custodian shall ensure that the conversion of the securities does not alter the
+total number of the personal and corporate rights issued.
+
+Art. 8
 
 Extinction and delivery
 
@@ -263,14 +276,14 @@ b.
 
 the account holder is entitled to delivery of certificated securities under Article 7 paragraph 2.
 
+2
 The account holder shall be entitled to the delivery of certificated securities in
 accordance with the custom and usage of the market on which the securities are
 traded.
-2
 
-3
 The custodian shall ensure that the delivery to the account holder occurs only after
 the corresponding securities have been debited to the latter’s securities account.
+3
 
 Chapter 3: Sub-Custody and Availability of Intermediated Securities
 Art. 9
@@ -281,9 +294,9 @@ A custodian may hold intermediated securities, certificated securities and uncer
 consent is not required.
 1
 
+2
 The account holder’s express consent is nonetheless required where the foreign
 sub-custodian is not subject to adequate regulatory supervision.
-2
 
 Art. 10
 
@@ -294,10 +307,10 @@ securities credited to its own securities account with a sub-custodian.
 
 1
 
+2
 If the custody of securities with a sub-custodian is not governed by this Act, the
 credit confers upon the account holder rights that are at least equal to the rights
 acquired by the custodian with the sub-custodian.
-2
 
 Art. 11
 
@@ -314,18 +327,18 @@ extent of the shortfall.
 
 2
 
+4
+
+957.1
+
+Federal Act
+
 3
 
 The following are deemed to be available securities:
 a.
 
-4
-
 intermediated securities credited to a securities account held by the custodian with a sub-custodian;
-
-957.1
-
-Federal Act
 
 b.
 
@@ -357,10 +370,9 @@ b.
 
 any right of pledge, retention, or foreclosure of the sub-custodian or of another person to which the account holder has not consented.
 
+2
 The custodian may dispose of an account holder’s intermediated securities only
 after having them transferred to its own account by exercising its right of use.
-2
-
 3
 
 Any agreement to the contrary shall be invalid.
@@ -395,18 +407,17 @@ holder in the hands of a sub-custodian shall be void.
 
 2
 
+5
+
+957.1
 Art. 15
+
+Intermediated Securities
 
 Instructions
 
 A custodian shall carry out the account holder’s instructions to dispose of intermediated securities pursuant to the contract between both parties.
 1
-
-5
-
-957.1
-
-Intermediated Securities
 
 The custodian shall not be obliged or entitled to verify the legal grounds for the
 instruction.
@@ -452,17 +463,17 @@ readily available claims of the custodian to receive delivery of intermediated
 securities from third parties resulting from spot transactions, expired futures
 transactions, hedging transactions, or issues on behalf of account holders.
 
+2
 If the custodian does not hold its own securities and that of its account holders in
 separate securities accounts with a sub-custodian, the securities credited to those
 accounts shall be presumed to belong to the custodian’s account holders.
-2
 
 The liquidator of a custodian shall satisfy claims of sub-custodians arising out of
 the custody of the intermediated securities or the financing of their acquisition.
 3
 
-4
 Intermediated securities and claims for delivery of intermediated securities excluded from the custodian’s estate shall be:
+4
 
 5
 
@@ -581,6 +592,21 @@ instead of returning them.
 
 3
 
+Art. 23a13
+
+Passing on of information
+
+The custodian designated by a company limited by shares under Article 697i paragraph 4 or Article 697j paragraph 3 of the Code of Obligations14 must ensure that on
+request downstream custodians pass on the following information:
+a.
+
+the first name and surname or business name and address of the shareholder;
+and
+
+b.
+
+the first name and surname and address of the beneficial owner.
+
 Chapter 5: Disposition of Intermediated Securities and Effectiveness
 against Third Parties
 Section 1: Disposition of Intermediated Securities
@@ -604,6 +630,21 @@ securities.
 
 2
 
+13
+
+14
+
+8
+
+Inserted by No I 8 of the Federal Act of 12 Dec. 2014 on the Implementation of the
+revised recommendations 2012 of the Financial Action Task Force, in force since 1 July
+2015 (AS 2015 1389; BBl 2014 605).
+SR 220
+
+957.1
+
+Federal Act
+
 The foregoing is without prejudice to the provisions governing acquisition by
 virtue of universal succession or debt enforcement.
 
@@ -625,18 +666,12 @@ carry out instructions from the secured party without any further consent or coo
 
 2
 
+3
+
 A security interest may pertain to:
 a.
 
-8
-
 specific intermediated securities;
-
-957.1
-
-Federal Act
-
-3
 
 b.
 
@@ -670,6 +705,9 @@ Art. 27
 Reversal of a debit
 
 A debit to a securities account must be reversed if:
+
+15
+
 a.
 
 it was made without instructions;
@@ -681,7 +719,15 @@ it was made on the basis of an instruction that:
 2. was not issued by the account holder or the latter’s agent;
 3. was revoked in due time by the account holder; or
 4. was voided on the ground of mistake, erroneous transmission, fraud or
-duress; Article 26 of the Code of Obligations9 is reserved;
+duress; Article 26 of the Code of Obligations15 is reserved;
+
+SR 220
+
+9
+
+957.1
+
+Intermediated Securities
 
 c.
 
@@ -703,16 +749,6 @@ Claims based on this Article become time-barred one year after the defect is dis
 5
 An account holder who is a qualified investor may derogate from this Article by
 entering into an agreement with the custodian.
-
-9
-
-SR 220
-
-9
-
-957.1
-
-Intermediated Securities
 
 Art. 28
 
@@ -743,11 +779,12 @@ disposing of them.
 
 3
 
-4
 Claims based on this Article become time-barred one year after the defect is discovered, or at the latest five years after the day the credit was made.
-5
+4
+
 An account holder who is a qualified investor may derogate from this Article by
 entering into an agreement with the custodian.
+5
 
 Section 3: Effectiveness against Third Parties
 Art. 29
@@ -761,7 +798,13 @@ value and in good faith shall be protected in respect of the acquisition even wh
 
 a.
 
+10
+
 the transferor had no power or authority to transfer the intermediated securities; or
+
+957.1
+
+Federal Act
 
 b.
 
@@ -770,7 +813,7 @@ was reversed.
 
 2
 An acquirer who is not so protected is under a duty to make restitution of intermediated securities in the same quantity and of the same kind pursuant to the provisions
-of the Code of Obligations10 on unjust enrichment. The rights of third parties are not
+of the Code of Obligations16 on unjust enrichment. The rights of third parties are not
 affected. The foregoing is without prejudice to other claims based on the Code of
 Obligations.
 
@@ -784,16 +827,6 @@ Claims based on this Article become time barred one year after the holder of the
 debited account becomes aware of its rights and of the identity of its debtor, or at the
 latest ten years after the debit date.
 4
-
-10
-
-10
-
-SR 220
-
-957.1
-
-Federal Act
 
 5
 Where the conditions for reversal of a credit under Article 28 are met, the acquirer
@@ -835,6 +868,16 @@ representative market, the secured party may realise the intermediate securities
 according to the terms and conditions stipulated in the security agreement by:
 1
 
+16
+
+SR 220
+
+11
+
+957.1
+
+Intermediated Securities
+
 a.
 
 selling the intermediated securities and offsetting the proceeds against the
@@ -867,12 +910,6 @@ The secured party shall give notice to the provider of the security interest bef
 realisation. A provider of a security interest who is a custodian or a qualified investor may waive the notice requirement.
 1
 
-11
-
-957.1
-
-Intermediated Securities
-
 The secured party shall account to the provider of the security interest and remit to
 the latter any excess proceeds of the realisation.
 
@@ -882,7 +919,7 @@ Chapter 7: Liability
 Art. 33
 A custodian shall be liable for the loss caused to an account holder in relation to the
 custody or transfer of intermediated securities, pursuant to the provisions of the
-Code of Obligations11, unless otherwise provided in this Article.
+Code of Obligations17, unless otherwise provided in this Article.
 
 1
 
@@ -913,6 +950,16 @@ made in favour of investors.
 
 5
 
+17
+
+12
+
+SR 220
+
+957.1
+
+Federal Act
+
 Chapter 8: Final Provisions
 Art. 34
 
@@ -936,16 +983,6 @@ them to be effected within 12 months after the commencement date hereof.
 
 2
 
-11
-
-12
-
-SR 220
-
-957.1
-
-Federal Act
-
 Art. 36
 
 Referendum and commencement
@@ -958,10 +995,10 @@ This Act is subject to an optional referendum.
 
 The Federal Council shall set the commencement date.
 
-Commencement Date:12 1 January 2010
+Commencement Date:18 1 January 2010
 Art. 470 para. 2bis of the Code of Obligations (No. 3 of Annex): 1 October 2009
 
-12
+18
 
 Federal Council Decree of 6 May 2009 (AS 2009 3589)
 
@@ -976,68 +1013,10 @@ Annex
 
 Amendment of Current Legislation
 The federal acts below are amended as follows:
+…19
 
-1. Civil Code13
-Art. 901 para. 3
-…
-
-2. Mortgage Bond Act of 25 June 193014
-Art. 7
-…
-Art. 8
-…
-Art. 9
-…
-
-3. Code of Obligations15
-Art. 470 para. 2bis
-…
-Art. 622 para. 1
-…
-Art. 627 no. 14
-…
-13
-14
-15
+19
 
 14
 
-SR 210. The following amendment is inserted in the said enactment.
-SR 211.423.4. The following amendments are inserted in the said enactment.
-SR 220. The following amendments are inserted in the said enactment.
-
-957.1
-
-Federal Act
-
-Art. 973a
-…
-Art. 973b
-…
-Art. 973c
-…
-
-4. Federal Act of 11 April 188916
-on Debt Collection and Bankruptcy
-Art. 287 para. 3
-…
-
-5. Banking Act of 8 November 193417
-Section Eight (Art. 17)
-Repealed
-Art. 37d
-…
-
-16
-17
-
-SR 281.1. The following amendment is inserted in the said enactment.
-SR 952.0. The following amendments are inserted in the said enactment.
-
-15
-
-957.1
-
-16
-
-Intermediated Securities
+The amendments may be consulted under AS 2009 3577.
