@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.12"
 title: "Reglement über die Ausübung der Patentfischerei in den Jahren 2013, 2014 und 2015"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/22953/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/22955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5218"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Règlement
 du 21 août 2012
 
 concernant l’exercice de la pêche concédé par permis en
-2013, 2014 et 2015
+2013, 2014 et 2015 (RPêche)
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 21 juin 1991 sur la pêche et son ordonnance
@@ -1288,12 +1288,22 @@ Mesure graduée
 
 Tout pêcheur est tenu de porter sur lui une mesure graduée indiquant au
 minimum les centimètres.
+CHAPITRE Xa
+Amendes d’ordre
+Art. 41a
+
+Amendes d’ordre (art. 45b LPêche)
+
+Les infractions aux dispositions des articles 18 à 38, 40 et 41 du présent
+règlement et aux dispositions des articles 15 al. 2, 24, 27 al. 2, 34 et 35
+LPêche sont passibles d’une amende d’ordre au sens de l’article 45b
+LPêche.
+Art. 41b Montant forfaitaire des amendes d’ordre
+Le montant forfaitaire des amendes d’ordre figure dans l’annexe 6.
 CHAPITRE XI
 Condamnations pénales
 Art. 42
-
 Transmission des ordonnances pénales et des jugements
-
 L’autorité pénale concernée transmet au Service une copie de l’ordonnance
 pénale ou du jugement pénal rendu.
 CHAPITRE XII
@@ -1309,31 +1319,29 @@ permettent, la réouverture de la pêche sur les cours d’eau et lacs suivants 
 a) dans la Sarine, entre son embouchure dans le lac de Pérolles et le pont
 de l’Hôtel, à Hauterive ;
 b) dans la Glâne, en aval du barrage de Matelec (Sainte-Apolline) ;
-c) dans la Gérine en aval de l’embouchure du ruisseau de Copy à Marly ;
-d) dans le lac de Pérolles.
-2 Elle fixe, par la même occasion, les modalités de cette réouverture.
-3 Avant d’ordonner la réouverture de certains tronçons de cours d’eau ou de
-lacs, elle requiert l’avis de la Direction de la santé et des affaires sociales.
-
 25
 
 Exercice de la pêche concédé par permis – R
 
 923.12
 
+c) dans la Gérine en aval de l’embouchure du ruisseau de Copy à Marly ;
+d) dans le lac de Pérolles.
+2 Elle fixe, par la même occasion, les modalités de cette réouverture.
+3 Avant d’ordonner la réouverture de certains tronçons de cours d’eau ou de
+lacs, elle requiert l’avis de la Direction de la santé et des affaires sociales.
 CHAPITRE XIII
 Dispositions finales
 Art. 44
+
 Dispositions transitoires
+
 Les personnes qui ont acquis de 2004 à 2008 un permis annuel ou un demipermis sont, en vertu d’une solution transitoire, reconnues comme pêcheurs
 ayant acquis les connaissances suffisantes (SaNa) en vertu de l’article 5a
 OLFP.
 Art. 45
-
 Contamination aux PCB (PolyChloroBiphényles)
-
 1 Les directives et recommandations en matière de santé publique et de
-
 consommation émanant de la Direction de la santé et des affaires sociales et
 de la Direction des institutions, de l’agriculture et des forêts relatives à la
 remise à des tiers de poissons et à leur consommation demeurent réservées
@@ -1354,17 +1362,18 @@ l’acquisition du permis.
 d’eau ou de lacs peuvent être supprimées ou modifiées d’un commun
 accord entre la Direction des institutions, de l’agriculture et des forêts et la
 Direction de la santé et des affaires sociales.
-Art. 46
-
-Entrée en vigueur
-
-Ce règlement entre en vigueur le 1er janvier 2013.
 
 26
 
 Exercice de la pêche concédé par permis – R
 
+Art. 46
+
 923.12
+
+Entrée en vigueur
+
+Ce règlement entre en vigueur le 1er janvier 2013.
 
 Approbation
 L’article 31 modifié par l’ordonnance du 21.1.2014 a été approuvé par le
@@ -1373,15 +1382,12 @@ la communication le 9.4.2014.
 
 27
 
-72.–
 62.–
 52.–
 110.–
 
 20.–
 (Exclus)
-
-144.–
 
 124.–
 
@@ -1394,8 +1400,6 @@ la communication le 9.4.2014.
 40.–
 
 50.–
-
-A (lacs et rivières)
 
 B (rivières)
 
@@ -1410,6 +1414,14 @@ F (Bibera et canal
 de la Broye)
 
 G (hôte)
+
+28
+
+72.–
+
+144.–
+
+A (lacs et rivières)
 
 60.–
 
@@ -1506,7 +1518,7 @@ Fr.
 
 JOURNALIER
 
-28
+923.12
 
 923.12
 
@@ -1537,24 +1549,27 @@ D (traîne)
 
 E (embarcation non
 mue volontairement)
-40.–
-50.–
 
-F (Bibera et canal
-de la Broye)
+50.–
 
 G (hôte)
 
+29
+
+40.–
+
+F (Bibera et canal
+de la Broye)
 20.–
 
 (Exclus)
 
 DEMI-PERMIS
 
-ANNUEL
-
 GENRE
 DE PERMIS
+
+ANNUEL
 
 (Exclus)
 
@@ -1580,24 +1595,17 @@ Fr.
 
 JOURNALIER
 
-29
-
-923.12
-
 Pêcheurs domiciliés dans le canton de Fribourg au bénéfice d’une rente AVS ou AI complète (art. 7 al. 2)
 
 ANNEXE 2
 
 Exercice de la pêche concédé par permis – R
 
-124.–
 104.–
 220.–
 
 40.–
 (Exclus)
-
-248.–
 
 208.–
 
@@ -1608,8 +1616,6 @@ Exercice de la pêche concédé par permis – R
 80.–
 
 100.–
-
-B (rivières)
 
 C (lacs)
 
@@ -1622,6 +1628,14 @@ F (Bibera et canal
 de la Broye)
 
 G (hôte)
+
+30
+
+124.–
+
+248.–
+
+B (rivières)
 
 120.–
 
@@ -1706,6 +1720,8 @@ Fr.
 
 5.–
 
+923.12
+
 5.–
 
 10.–
@@ -1717,10 +1733,6 @@ Fr.
 Mineurs
 Fr.
 
-30
-
-923.12
-
 JOURNALIER
 
 Pêcheurs domiciliés hors canton, sauf pêcheurs domiciliés dans le canton de Vaud (art. 7 al. 3)
@@ -1729,423 +1741,503 @@ ANNEXE 3
 
 Exercice de la pêche concédé par permis – R
 
-40.–
-20.–
-10.–
-10.–
-5.–
+Exercice de la pêche concédé par permis – R
 
-Demi-permis A, B ou C
+923.12
 
-Permis A hebdomadaire
-
-Permis F annuel
-
-Demi-permis F
+ANNEXE 4
+Taxe de repeuplement (art. 9 al. 1)
+GENRE DE PERMIS
 
 Taxe de repeuplement
 Fr.
 
 Permis A, B ou C annuels
 
-GENRE DE PERMIS
+40.–
 
-Taxe de repeuplement (art. 9 al. 1)
+Demi-permis A, B ou C
 
-ANNEXE 4
+20.–
 
-Exercice de la pêche concédé par permis – R
+Permis A hebdomadaire
+
+10.–
+
+Permis F annuel
+
+10.–
+
+Demi-permis F
+
+5.–
 
 31
 
 923.12
 
-Barbe
+Exercice de la pêche concédé par permis – R
 
-Blicke
-
-Nase
-
-Karpfen
-
-Nase
-
-Carpe
-
-Laube
-
-Ablette
-
-Brème bordelière
-
-Schneider
-
-Spirlin
-
-Barbeau
-
-Brachsmen
-
-Groppe
-
-Felchen
-
-Dorngrundel
-
-Aal
-
-Name deutsch/
-lokal
-
-Brème
-
-Cyprinidae :
-
-Chabot
-
-Cottidae :
-
-Corégones
-
-Coregonidae :
-
-Loche de rivière
-
-Cobitidae :
-
-Anguille
-
-Anguillidae :
-
+ANNEXE 5
+Espèces indigènes de poissons et d’écrevisses dans le canton de Fribourg
 Nom vernaculaire/
 local
 
-Cyprinus carpio
-
-Chondrostoma nasus
-
-Blicca bjoerkna
-
-Barbus barbus
-
-Alburnus alburnus
-
-Alburnoides bipunctatus
-
-Abramis brama
-
-Cottus gobio
-
-Coregonus spp.
-
-Cobitis taenia
-
-Anguilla anguilla
+Name deutsch/
+lokal
 
 Dénomination
 scientifique
 
-3
-
-1, E
-
-4
-
-4
-
-NM
-
-3, E
-
-NM
-
-4
-
-4, E
-
-3, E
-
-3
-
 Statut de
 menace 1)
 
-Espèces indigènes de poissons et d’écrevisses dans le canton de Fribourg
+Anguillidae :
+Anguille
 
-ANNEXE 5
+Aal
 
-Exercice de la pêche concédé par permis – R
+Anguilla anguilla
 
-32
+3
 
-923.12
+Dorngrundel
 
-Alet
-
-Strömer
-
-Schleie
-
-Rotengle
-
-Chevaine
-
-Blageon
-
-Tanche
-
-Loche franche
-
-Nemacheilidae :
-
-Epinoche
-
-Gasterosteidae :
-
-Lotte
-
-Gadidae :
-
-Brochet
-
-Schmerle,
-Bartgrundel
-
-Stichling
-
-Trüsche
-
-Hecht
-
-Rotfeder
-
-Gardon, Vengeron
-
-Esocidae :
-
-Bitterling
-
-Rotauge
-
-Bouvière
-
-Hasel
-
-Elritze
-
-Vairon
-
-Moderlieschen
-
-Vandoise
-
-Gründling
-
-Able de Stymphale
-
-Name deutsch/
-lokal
-
-Goujon
-
-Nom vernaculaire/
-local
-
-Exercice de la pêche concédé par permis – R
-
-Barbatula barbatula
-
-Gasterosteus gymnurus
-
-Lota lota
-
-Esox lucius
-
-Tinca tinca
-
-Telestes souffia
-
-NM
-
-4
-
-NM
-
-NM
-
-NM
+Cobitis taenia
 
 3, E
 
-NM
+Felchen
+
+Coregonus spp.
+
+4, E
+
+Groppe
+
+Cottus gobio
+
+4
+
+Brème
+
+Brachsmen
+
+Abramis brama
 
 NM
+
+Spirlin
+
+Schneider
+
+Alburnoides bipunctatus
+
+3, E
+
+Ablette
+
+Laube
+
+Alburnus alburnus
+
+NM
+
+Cobitidae :
+Loche de rivière
+Coregonidae :
+Corégones
+Cottidae :
+Chabot
+Cyprinidae :
+
+Barbeau
+
+Barbe
+
+Barbus barbus
+
+4
+
+Brème bordelière
+
+Blicke
+
+Blicca bjoerkna
+
+4
+
+Nase
+
+Nase
+
+Chondrostoma nasus
+
+1, E
+
+Carpe
+
+Karpfen
+
+Cyprinus carpio
+
+3
+
+Goujon
+
+Gründling
+
+Gobio gobio
+
+NM
+
+Able de Stymphale
+
+Moderlieschen
+
+Leucaspius delineatus
+
+4, E
+
+Vandoise
+
+Hasel
+
+Leuciscus leuciscus
+
+NM
+
+Vairon
+
+Elritze
+
+Phoxinus phoxinus
+
+NM
+
+Bouvière
+
+Bitterling
+
+Rhodeus amarus
+
+2, E
+
+Gardon, Vengeron
+
+Rotauge
+
+Rutilus rutilus
+
+NM
+
+Rotengle
+
+Rotfeder
+
+Scardinius
+erythrophthalmus
+
+NM
+
+Chevaine
+
+Alet
 
 Squalius cephalus
 
 NM
 
-Scardinius
-erythrophthalmus
+Blageon
 
-2, E
+Strömer
+
+Telestes souffia
+
+3, E
+
+Tanche
+
+Schleie
+
+Tinca tinca
 
 NM
 
-NM
+32
 
-4, E
+923.12
 
-NM
+Exercice de la pêche concédé par permis – R
 
-Statut de
-menace 1)
+Nom vernaculaire/
+local
 
-Rutilus rutilus
-
-Rhodeus amarus
-
-Phoxinus phoxinus
-
-Leuciscus leuciscus
-
-Leucaspius delineatus
-
-Gobio gobio
+Name deutsch/
+lokal
 
 Dénomination
 scientifique
 
-33
+Statut de
+menace 1)
 
-923.12
+Esocidae :
+Brochet
 
-1)
+Hecht
 
-Seesaibling
+Esox lucius
 
-Äsche
+NM
+
+Trüsche
+
+Lota lota
+
+NM
+
+Stichling
+
+Gasterosteus gymnurus
+
+4
+
+Schmerle,
+Bartgrundel
+
+Barbatula barbatula
+
+NM
+
+Grémille
+
+Kaulbarsch
+
+Gymnocephalus cernua
+
+NM
+
+Perche
+
+Flussbarsch, Egli
+
+Perca fluviatilis
+
+NM
+
+Bachneunauge
+
+Lampetra planeri
+
+2, E
+
+Truite de rivière
+
+Bachforelle
+
+Salmo trutta fario
+
+4
+
+Truite lacustre
+
+Seeforelle
+
+Salmo trutta lacustris
+
+2
 
 Omble-chevalier
 
+Seesaibling
+
+Salvelinus umbla
+
+3
+
 Ombre de rivière
 
-Dohlenkrebs
+Äsche
+
+Thymallus thymallus
+
+3, E
+
+Wels
+
+Silurus glanis
+
+4, E
+
+Ecrevisse à pattes
+rouges
+
+Edelkrebs
+
+Astacus astacus
+
+3, E
 
 Ecrevisse à pattes
 blanches
+
+Dohlenkrebs
+
+Austropotamobius
+pallipes
+
+2, E
+
+Gadidae :
+Lotte
+Gasterosteidae :
+Epinoche
+Nemacheilidae :
+Loche franche
+Percidae :
+
+Petromyzontidae :
+Petite lamproie
+Salmonidae :
+
+Siluridae :
+Silure glâne
+Astacidae :
+
+1)
 
 Statut de menace de l’espèce :
 1 = menacée d’extinction
 2 = fortement menacée
 3 = menacée
+4 = potentiellement menacée
+NM = non menacée
+E = protégée à l’échelle européenne selon la Convention de Berne.
+Selon annexe 1 de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche
 
-Edelkrebs
+33
 
-Ecrevisse à pattes
-rouges
-
-Astacidae :
-
-Silure glâne
-
-Wels
-
-Seeforelle
-
-Truite lacustre
-
-Siluridae :
-
-Bachforelle
-
-Truite de rivière
-
-Salmonidae :
-
-Petite lamproie
-
-Bachneunauge
-
-Flussbarsch, Egli
-
-Perche
-
-Petromyzontidae :
-
-Kaulbarsch
-
-Name deutsch/
-lokal
-
-Grémille
-
-Percidae :
-
-Nom vernaculaire/
-local
+923.12
 
 Exercice de la pêche concédé par permis – R
 
-Austropotamobius
-pallipes
+ANNEXE 6
+Amendes d’ordre (art. 41b)
+Montant
+forfaitaire
+Fr.
 
-Astacus astacus
+No
 
-Silurus glanis
+Infractions
 
-Thymallus thymallus
+FR 301
 
-Salvelinus umbla
+Pêche depuis une embarcation et en cas de
+gel
+(art. 18 et 19 RPêche)
 
-Salmo trutta lacustris
+100.–
 
-Salmo trutta fario
+FR 302
 
-Lampetra planeri
+Pêche dans des lieux interdits
+(art. 20, 21 et 22 RPêche)
 
-Perca fluviatilis
+150.–
 
-Gymnocephalus cernua
+FR 303
 
-Dénomination
-scientifique
+Pêche en période de protection
+(art. 23 RPêche)
 
-2, E
+150.–
 
-3, E
+FR 304
 
-4, E
+Pêche en dehors des heures admises
+(art. 24 RPêche)
 
-3, E
+150.–
 
-3
+FR 305
 
-2
+Longueurs minimales
+(art. 25 RPêche)
 
-4
+150.–
 
-2, E
+FR 306
 
-NM
+Dépassement du nombre de captures
+et interdiction de capture
+(art. 26 RPêche)
 
-NM
+150.–
 
-Statut de
-menace 1)
+FR 307
+
+Engins, modes de pêche et appâts interdits
+(art. 24 LPêche / art. 27 à 35 RPêche)
+
+100.–
+
+FR 308
+
+Manipulation du poisson
+(art. 36 et 37 RPêche)
+
+100.–
+
+FR 309
+
+Permis et carnet de contrôle
+(art. 15 al. 2 et 27 al. 2 LPêche / art. 38
+RPêche)
+
+100.–
+
+FR 310
+
+Pièce d’identité
+(art. 40 RPêche)
+
+50.–
+
+FR 311
+
+Mesure graduée
+(art. 41 RPêche)
+
+50.–
+
+FR 312
+
+Circulation ou stationnement dans les eaux
+(art. 34 LPêche)
+
+150.–
 
 34
 
 923.12
 
-Selon annexe 1 de l’ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche
-
-4 = potentiellement menacée
-NM = non menacée
-E = protégée à l’échelle européenne selon la Convention de Berne.
-
 Exercice de la pêche concédé par permis – R
 
-35
+No
 
-923.12
+Infractions
+
+FR 313
+
+Divagation d’animaux domestiques
+dans les eaux (art. 35 LPêche)
+
+Montant
+forfaitaire
+Fr.
+
+150.–
+
+35
