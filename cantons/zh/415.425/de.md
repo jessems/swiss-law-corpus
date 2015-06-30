@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.425"
 title: "Verordnung über den Weiterbildungsstudiengang Executive Master of Business Administration (Executive MBA) an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/127054/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/127055/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22701"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ mit einem Hochschulbachelor sowie langjähriger Managementerfahrung oder mit ein
 Über die Gleichwertigkeit entscheidet der Leitende Ausschuss «sur
 dossier» und abschliessend.
 
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 1
 
@@ -125,7 +125,7 @@ g. Regelung der Qualitätssicherung, insbesondere Bestimmung der
 Evaluationskriterien und der zu erreichenden Leistungsnachweise
 bzw. Festlegung der Kreditpunkte für die einzelnen Module,
 
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 3
 
@@ -195,7 +195,7 @@ abgelehnt, gilt der Leistungsnachweis als nicht bestanden.
 sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
 4 Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 5
 
@@ -206,9 +206,9 @@ Executive Master of Business Administration – Verordnung
 Benotung
 
 § 12. 1 Die Leistungsnachweise sowie die Abschlussarbeit werden
-in der Regel mit den Noten 1 bis 6 bewertet. Viertelnoten sind zulässig.
+in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig.
 Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise
-werden mit «bestanden» oder «nicht bestanden» bewertet.
+werden mit «bestanden» oder «nicht bestanden» bewertet.4
 2 Die Schlussnote errechnet sich aus dem gewichteten Mittel der
 Noten der bestandenen Module.
 
@@ -279,8 +279,10 @@ In Härtefällen entscheidet die Direktorin oder der Direktor.
 OS 66, 555; Begründung siehe ABl 2011, 1962.
 Inkrafttreten: 1. Oktober 2011.
 3 LS 415.112.
+4 Fassung gemäss URB vom 7. April 2015 (OS 70, 187; ABl 2015-04-24). In
+Kraft seit 1. Juli 2015.
 2
 
-1. 1. 12 - 75
+1. 7. 15 - 89
 
 7
