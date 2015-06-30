@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/1849/show_as_json"
+version: "2015-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/2123/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz 
 
 (EG ZGB)
 
-Vom 27.03.1911 (Stand 01.08.2013)
+Vom 27.03.1911 (Stand 01.07.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -355,42 +355,66 @@ beschliesst:
 
 ###### § 60b \* Einzelzuständigkeiten
 
-<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident entscheidet in Einzelzuständigkeit über vorsorgliche Massnahmen, Auskunftsbegehren (451 Abs. 2) und Vollstreckungen (450g).
+<sup>1</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident entscheidet in Einzelzuständigkeit über folgende Geschäfte: \*
+
+- a) \* Anordnung der Inventaraufnahme, der periodischen Rechnungsstellung und der Berichterstattung (318 Abs. 3, 322 Abs. 2 sowie 405 Abs. 2 und 3),
+- b) \* Anordnung der Hinterlegung und der Sicherheitsleistung (324 Abs. 2),
+- c) \* Feststellung der Beendigung einer Massnahme aus gesetzlichen Gründen,
+- d) \* Ernennung der Beiständin oder des Beistands (400, 401, 402 und 403) sowie Entlassung aus dem Amt (422 und 423),
+- e) \* Festsetzung der Entschädigung der beauftragten Person (366 Abs. 1) und der Beiständin oder des Beistands (404 Abs. 2),
+- f) \* Prüfung und Genehmigung der Rechnung und des Berichts (415 Abs. 1 und 2 sowie 425 Abs. 2),
+- g) \* Erteilung der Zustimmung gemäss Art. 416 und 417 ZGB,
+- h) \* Übertragung der bestehenden Massnahme an die Behörden des neuen Wohnsitzes sowie Übernahme einer bestehenden Massnahme von der Behörde des bisherigen Wohnsitzes (442 Abs. 5),
+- i) \* Entscheid über Zuständigkeitsfragen (444),
+- j) \* Entbindung von der Pflicht zur Ablage des Schlussberichts und der Schlussrechnung (425 Abs. 1),
+- k) \* vorsorgliche Massnahmen (445),
+- l) \* Auskunftsbegehren (451 Abs. 2),
+- m) \* Vollstreckungen (450g),
+- n) \* Antragstellung auf Anordnung eines Erbschaftsinventars (553),
+- o) \* Erhebung des Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuchs [StGB] vom 21. Dezember 1937[^8]).
 
 <sup>2</sup> In die Einzelzuständigkeit fallen ferner folgende Geschäfte des Kindesschutzes:
 
-- a) Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen Sorge bei Einigkeit der Eltern (134 Abs. 3 und 287),
+- a) \* Neuregelung der elterlichen Sorge und der Obhut bei Einigkeit der Eltern und Genehmigung von Unterhaltsverträgen (134 Abs. 3, 179 Abs. 1, 287, 298d und 315b Abs. 2),
+- a<sup>bis</sup>) \* Neuregelung des persönlichen Verkehrs oder der Betreuungsanteile in nichtstreitigen Fällen ohne Neubeurteilung der elterlichen Sorge oder des Unterhalts (134 Abs. 4, 179 Abs. 1 und 298d),
+- a<sup>ter</sup>) \* Zustimmung zum Wechsel des Aufenthaltsorts des Kindes (301a Abs. 2),
 - b) Zustimmung zur Adoption des bevormundeten Kindes (265 Abs. 3),
 - c) Entgegennahme der Zustimmungserklärung von Vater und Mutter zur Adoption (265a Abs. 2),
-- d) Übertragung der elterlichen Sorge von einem Elternteil auf den anderen auf gemeinsamen Antrag der unverheirateten Eltern (298 Abs. 3),
-- e) Übertragung der gemeinsamen elterlichen Sorge auf gemeinsamen Antrag (298a Abs. 1),
-- f) Ernennung der Beiständin oder des Beistands zur Vaterschaftsabklärung und zur Sicherstellung der Regelung der Unterhaltspflicht des Vaters (309 Abs. 1 und 308 Abs. 2),
-- g) Anordnung der Inventaraufnahme sowie der periodischen Rechnungsstellung und Berichterstattung über das Kindesvermögen (318 Abs. 3 und 322 Abs. 2),
+- c<sup>bis</sup>) \* Entscheid über den Namen des Kindes bei Uneinigkeit der Eltern (270 ff.),
+- d) \* Ernennung des Vormunds (298 Abs. 3),
+- e) \* Entgegennahme der Erklärung der unverheirateten Eltern betreffend die gemeinsame elterliche Sorge (298a Abs. 4),
+- e<sup>bis</sup>) \* Anordnung einer Beistandschaft für das Kind (306 Abs. 2),
+- f) \* Anordnung einer Beistandschaft bei der Feststellung der Vaterschaft und bei der Wahrung des Unterhaltsanspruchs (308 Abs. 2),
+- g) \* …
 - h) Entgegennahme des Kindesvermögensinventars nach Tod eines Elternteils (318 Abs. 2),
 - i) Bewilligung zur Anzehrung des Kindesvermögens (320 Abs. 2),
 - k) Anordnung einer Vertretungsbeistandschaft für das ungeborene Kind zur Wahrung erbrechtlicher Ansprüche (544 Abs. 1<sup>bis</sup>),
-- l) Berichtsprüfung, wenn die angeordnete Massnahme in der Einzelzuständigkeit liegt (Vaterschaftsregelung, 309).
+- l) \* …
+- m) \* Regelung über die Anrechnung der Erziehungsgutschriften (Art. 52f<sup>bis</sup> der Verordnung über die Alters- und Hinterlassenenversicherung [AHVV] vom 31. Oktober 1947[^9]).
 
 <sup>3</sup> In die Einzelzuständigkeit fallen ferner folgende Geschäfte des Erwachsenenschutzes:
 
 - a) Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrags und Einweisung der beauftragten Person in ihre Pflichten (363 und 364),
 - b) Prüfung der Kündigung des Vorsorgeauftrags (367),
 - c) Zustimmung zu Rechtshandlungen des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (374 Abs. 3),
-- d) Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (381 Abs. 2 und 3, 382 Abs. 3),
-- e) Aufnahme eines Inventars und Anordnung zur Aufnahme eines öffentlichen Inventars (405 Abs. 2 und 3),
-- f) Prüfung der Rechnung und des Berichts (415 Abs. 1 und 2, 425 Abs. 2),
-- g) Entbindung von der Pflicht zur Ablage des Schlussberichts und der Schlussrechnung (425 Abs. 1 Satz 2),
-- h) Antragstellung auf Anordnung eines Erbschaftsinventars (553 Abs. 1),
-- i) Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (442 und 444),
-- k) Erhebung des Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuchs [StGB] vom 21. Dezember 1937[^8]).
+- c<sup>bis</sup>) \* Prüfung der Voraussetzungen zur Vertretungsbefugnis des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners und Ausstellung einer Urkunde über die Vertretungsbefugnis (376 Abs. 1),
+- d) \* Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (381 und 382 Abs. 3).
+- e) \* …
+- f) \* …
+- g) \* …
+- h) \* …
+- i) \* …
+- k) \* …
 
-<sup>4</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident kann die Angelegenheiten gemäss § 60b Abs. 1–3 dem Kollegium zur Beurteilung überweisen, wenn es die rechtlichen oder tatbeständlichen Verhältnisse rechtfertigen.
+<sup>4</sup> Angelegenheiten gemäss den Absätzen 1–3 können durch das Kollegium entschieden werden, wenn prozessökonomische Gründe oder die Wichtigkeit beziehungsweise Komplexität der rechtlichen oder tatbeständlichen Verhältnisse dies verlangen. \*
 
-###### § 60c \* Verfahrensart; Fristenstillstand
+###### § 60c \* Summarisches Verfahren, Fristenstillstand, Novenrecht \*
 
-<sup>1</sup> Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008[^9] anwendbar.
+<sup>1</sup> Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008[^10] anwendbar.
 
 <sup>2</sup> Der Fristenstillstand gemäss den Art. 145 f. ZPO gilt weder in erster noch in zweiter Instanz.
+
+<sup>3</sup> Art. 446 Abs. 1 ZGB und Art. 229 Abs. 3 ZPO gelten vor den Beschwerdeinstanzen sinngemäss. \*
 
 ###### § 61 Beiladung \*
 
@@ -600,6 +624,8 @@ beschliesst:
 
 <sup>4</sup> In Einrichtungen ohne ärztliche Leitung richtet sich die Nachbetreuung nach § 67m. \*
 
+<sup>5</sup> Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig. \*
+
 ###### § 67m \* Nachbetreuung bei Entlassung durch die Kindes- und Erwachsenenschutzbehörde \*
 
 <sup>1</sup> Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, entscheidet sie gestützt auf die ärztliche Beurteilung über die Anordnung der Nachbetreuung. Sie lässt ihren Entscheid gegebenenfalls der Beiständin oder dem Beistand zukommen. \*
@@ -607,6 +633,8 @@ beschliesst:
 <sup>2</sup> Die Nachbetreuung ist auf höchstens zwölf Monate zu befristen. Sie fällt spätestens mit Ablauf der festgelegten Dauer dahin, wenn keine neue Anordnung der Kindes- und Erwachsenenschutzbehörde vorliegt. \*
 
 <sup>3</sup> Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde ihren begründeten Antrag bezüglich der Entlassung und der Nachbetreuung zukommen. \*
+
+<sup>4</sup> Für eine vorzeitige Aufhebung oder eine Änderung der Nachbetreuung ist die Kindes- und Erwachsenenschutzbehörde zuständig. \*
 
 ###### § 67n \* Ambulante Massnahmen \*
 
@@ -671,7 +699,7 @@ beschliesst:
 
 <sup>2</sup> Bei widerrechtlichen Handlungen einer von einer Gemeinde oder einem Gemeindeverband angestellten oder beauftragten Person oder weiteren Stelle kann der Kanton auch dann Rückgriff auf das betroffene Gemeinwesen nehmen, wenn die Person oder weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Gemeinwesens auf die Person oder weitere Stelle richtet sich nach kantonalem Haftungsrecht.
 
-<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^10] sind Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
+<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^11] sind Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
 
 # 3. Ausführungsvorschriften zum Erbrecht
 
@@ -697,7 +725,7 @@ beschliesst:
 
 ###### § 73
 
-<sup>1</sup> Die Gemeinderäte haben dem Gerichtspräsidenten[^11] von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
+<sup>1</sup> Die Gemeinderäte haben dem Gerichtspräsidenten[^12] von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
 
 ###### § 74
 
@@ -709,7 +737,7 @@ beschliesst:
 
 ###### § 75
 
-<sup>1</sup> Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident[^12] in allen Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
+<sup>1</sup> Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident[^13] in allen Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
 
 ###### § 76
 
@@ -1027,7 +1055,7 @@ beschliesst:
 
 ###### § 149 \*
 
-<sup>1</sup> Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern[^13].
+<sup>1</sup> Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern[^14].
 
 ###### § 150 \* …
 
@@ -1075,7 +1103,7 @@ beschliesst:
 
 <sup>1</sup> Die Grundbuchverwalter sind dem Staat verantwortlich für die Führung der Interimregister, die Durchführung der Bereinigung und die Anlegung des Grundbuches. Ihre Haftung ist dieselbe wie nachher für die Führung des Grundbuches (955 Abs. 2).
 
-<sup>2</sup> Das Rückgriffsrecht für Schadenfälle, die vor Inkrafttreten des Haftungsgesetzes (HG)[^14] vom 24. März 2009 eingetreten sind, richtet sich nach den §§ 12 ff. HG. \*
+<sup>2</sup> Das Rückgriffsrecht für Schadenfälle, die vor Inkrafttreten des Haftungsgesetzes (HG)[^15] vom 24. März 2009 eingetreten sind, richtet sich nach den §§ 12 ff. HG. \*
 
 ###### § 158
 
@@ -1109,7 +1137,7 @@ beschliesst:
 
 ###### § 161a \*
 
-<sup>1</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^15] wird wie folgt geändert:
+<sup>1</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^16] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1139,7 +1167,7 @@ beschliesst:
 
 ###### § 165a \*
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht vom 27. Dezember 1911[^16] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht vom 27. Dezember 1911[^17] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1607,6 +1635,46 @@ Bd. 1 S. 603
 | 06.12.2011 | 01.01.2013 | § 160b | eingefügt | 2012/6-03 |
 | 15.01.2013 | 01.08.2013 | § 37 | aufgehoben | 2013/4-01 |
 | 15.01.2013 | 01.08.2013 | § 38 | aufgehoben | 2013/4-01 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1 | geändert | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. a) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. b) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. c) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. d) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. e) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. f) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. g) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. h) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. i) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. j) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. k) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. l) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. m) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. n) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 1, lit. o) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. a) | geändert | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. a<sup>bis</sup>) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. a<sup>ter</sup>) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. c<sup>bis</sup>) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. d) | geändert | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. e) | geändert | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. e<sup>bis</sup>) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. f) | geändert | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. g) | aufgehoben | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. l) | aufgehoben | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 2, lit. m) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 3, lit. c<sup>bis</sup>) | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 3, lit. d) | geändert | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 3, lit. e) | aufgehoben | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 3, lit. f) | aufgehoben | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 3, lit. g) | aufgehoben | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 3, lit. h) | aufgehoben | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 3, lit. i) | aufgehoben | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 3, lit. k) | aufgehoben | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60b Abs. 4 | geändert | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60c | Titel geändert | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 60c Abs. 3 | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 67l Abs. 5 | eingefügt | 2015/3-19 |
+| 02.06.2015 | 01.07.2015 | § 67m Abs. 4 | eingefügt | 2015/3-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1759,7 +1827,45 @@ Bd. 1 S. 603
 | § 60a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | Titel 2.3.1<sup>bis</sup>. | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 60b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 60b Abs. 1 | 02.06.2015 | 01.07.2015 | geändert | 2015/3-19 |
+| § 60b Abs. 1, lit. a) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. b) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. c) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. d) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. e) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. f) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. g) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. h) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. i) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. j) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. k) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. l) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. m) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. n) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 1, lit. o) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 2, lit. a) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-19 |
+| § 60b Abs. 2, lit. a<sup>bis</sup>) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 2, lit. a<sup>ter</sup>) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 2, lit. c<sup>bis</sup>) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 2, lit. d) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-19 |
+| § 60b Abs. 2, lit. e) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-19 |
+| § 60b Abs. 2, lit. e<sup>bis</sup>) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 2, lit. f) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-19 |
+| § 60b Abs. 2, lit. g) | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 60b Abs. 2, lit. l) | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 60b Abs. 2, lit. m) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 3, lit. c<sup>bis</sup>) | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
+| § 60b Abs. 3, lit. d) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-19 |
+| § 60b Abs. 3, lit. e) | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 60b Abs. 3, lit. f) | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 60b Abs. 3, lit. g) | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 60b Abs. 3, lit. h) | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 60b Abs. 3, lit. i) | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 60b Abs. 3, lit. k) | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
+| § 60b Abs. 4 | 02.06.2015 | 01.07.2015 | geändert | 2015/3-19 |
 | § 60c | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 60c | 02.06.2015 | 01.07.2015 | Titel geändert | 2015/3-19 |
+| § 60c Abs. 3 | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
 | § 61 | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
 | § 61 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 61 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
@@ -1868,11 +1974,13 @@ Bd. 1 S. 603
 | § 67l Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 67l Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67l Abs. 4 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67l Abs. 5 | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
 | § 67m | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 67m | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
 | § 67m Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 67m Abs. 2 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
 | § 67m Abs. 3 | 06.12.2011 | 01.01.2013 | eingefügt | 2012/6-03 |
+| § 67m Abs. 4 | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-19 |
 | § 67n | 28.10.1980 | 01.03.1981 | eingefügt | Bd. 10 S. 305 |
 | § 67n | 06.12.2011 | 01.01.2013 | Titel geändert | 2012/6-03 |
 | § 67n Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
@@ -2030,11 +2138,12 @@ Bd. 1 S. 603
 [^6]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
 [^7]: SR 211.222.32
 [^8]: SR 311.0
-[^9]: SR 272.0
-[^10]: SAR 150.200
-[^11]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+[^9]: SR 831.101
+[^10]: SR 272.0
+[^11]: SAR 150.200
 [^12]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^13]: Heute: Departement Volkswirtschaft und Inneres
-[^14]: SAR 150.200
-[^15]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378 (SAR 221.100)
-[^16]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387 (SAR 210.200)
+[^13]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+[^14]: Heute: Departement Volkswirtschaft und Inneres
+[^15]: SAR 150.200
+[^16]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378 (SAR 221.100)
+[^17]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387 (SAR 210.200)
