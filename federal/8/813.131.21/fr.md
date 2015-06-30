@@ -4,588 +4,289 @@ sr: "813.131.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/496"
 title: "Ordonnance du DFI du 28 juin 2005 sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses"
 lang: "fr"
-version: "2012-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20121201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-496-20121201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/496/20150701/fr/xml/fedlex-data-admin-ch-eli-cc-2005-496-20150701-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance du DFI
-sur les connaissances techniques requises
-pour la remise de certaines substances
-et préparations dangereuses1
-
 813.131.21
 
-du 28 juin 2005 (Etat le 1er décembre 2012)
+Ordonnance du DFI <br>sur les connaissances techniques requises pour la remise de certaines substances et préparations dangereuses[^1]
+
+du 28 juin 2005 (État le 1<sup>er</sup> juillet 2015)
 
 Le Département fédéral de l’intérieur (DFI),
-vu l’art. 81 de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)2,
+
+vu l’art. 66, al. 2, de l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)[^2],[^3]
+
 arrête:
-Art. 13
 
-Connaissances techniques
+###### Art. 1[^4] Connaissances techniques
 
-1 Doit posséder des connaissances techniques celui qui, à titre commercial, remet:
+<sup>1</sup>
 
-a.
+Doit posséder des connaissances techniques celui qui, à titre commercial, remet:
 
-des substances ou des préparations du groupe 1 définies à l’annexe 6, ch. 1.1
-ou 2.1, OChim à un utilisateur final professionnel;
+- a. des substances ou des préparations du groupe 1 définies à l’annexe 5, ch. 1.1 ou 2.1, OChim à une personne qui se les procure à des fins professionnelles sans les mettre sur le marché sous une autre forme;
+- b. des substances ou des préparations du groupe 2 définies à l’annexe 5, ch. 1.2 ou 2.2, OChim à un utilisateur privé;
+- c. des substances ou des préparations destinées à l’autodéfense selon l’art. 69 OChim à un utilisateur privé.[^5]
 
-b.
+<sup>2</sup>
 
-des substances ou des préparations du groupe 2 définies à l’annexe 6, ch. 1.2
-ou 2.2, OChim au grand public;
+Sont réputées connaissances techniques:
 
-c.
+- a. les connaissances spécifiques de la substance ou de la préparation considérée (connaissances spécifiques);
+- b. les connaissances de base relatives aux dispositions pertinentes de la législation sur les produits chimiques et à l’interprétation des fiches de données de sécurité.
 
-des substances ou des préparations destinées à l’autodéfense selon l’art. 83a
-OChim au grand public.
+<sup>3</sup>
 
-2 Sont réputées connaissances techniques:
+Si la remise s’effectue sous les instructions d’une personne dont les connaissances techniques satisfont aux exigences visées à l’al. 1, le remettant doit seulement posséder:
 
-a.
+- a. les connaissances spécifiques;
+- b.[^6] les connaissances de base relatives aux dispositions des art. 64 et 65 OChim concernant la remise.
 
-les connaissances spécifiques de la substance ou de la préparation considérée
-(connaissances spécifiques);
+<sup>4</sup> La remise de carburants à moteur ne requiert aucune connaissance technique.
 
-b.
+###### Art. 2 Connaissances spécifiques
 
-les connaissances de base relatives aux dispositions pertinentes de la législation sur les produits chimiques et à l’interprétation des fiches de données de
-sécurité.
+Toute personne à même de fournir à l’acquéreur des informations suffisantes pour l’utilisation correcte d’une substance ou d’une préparation est réputée disposer des connaissances spécifiques requises. Ces connaissances portent sur:
 
-3 Si la remise s’effectue sous les instructions d’une personne dont les connaissances
+- a. l’emploi auquel la substance ou la préparation est destinée par le fabricant;
+- b. la manipulation correcte de la substance ou de la préparation (dosage, mesures de protection);
+- c. les risques particuliers liés à la substance ou à la préparation, notamment en ce qui concerne ses propriétés et son emploi;
+- d. l’entreposage de la substance ou de la préparation;
+- e. l’élimination correcte de la substance ou de la préparation;
+- f. les mesures de premiers secours et les numéros d’appel d’urgence.
 
-techniques satisfont aux exigences visées à l’al. 1, le remettant doit seulement posséder:
-a.
+###### Art. 3 Connaissances de base
 
-les connaissances spécifiques;
+<sup>1</sup> Les connaissances de base requises englobent les aptitudes et connaissances définies à l’annexe 1.
 
-b.
+<sup>2</sup>
 
-les connaissances de base relatives aux dispositions des art. 79 et 80 OChim
-concernant la remise.
+Est réputée disposer des connaissances de base requises toute personne:
 
-4 La remise de carburants à moteur ne requiert aucune connaissance technique.
+- a. qui a achevé avec succès une formation professionnelle de base ou une formation continue reconnues comme telles;
+- b. qui dispose d’une expérience professionnelle suffisante; ou
+- c. qui est titulaire d’un certificat délivré par un organe d’examen reconnu;
+- d.[^7] …
 
-RO 2005 3405
-1
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2012, en vigueur depuis le
-1er déc. 2012 (RO 2012 6157).
-2
-RS 813.11
-3
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2012, en vigueur depuis le
-1er déc. 2012 (RO 2012 6157).
+###### Art. 4 Formations professionnelles de base et formations continues reconnues
 
-1
+<sup>1</sup> L’Office fédéral de la santé publique (OFSP) reconnaît les formations professionnelles de base et les formations continues permettant d’acquérir les connaissances de base requises à l’annexe 1.
 
-813.131.21
-Art. 2
+<sup>2</sup> Il tient une liste des formations professionnelles de base et des formations continues reconnues comme telles.
 
-Produits chimiques
+<sup>3</sup> Il vérifie régulièrement si les formations professionnelles de base et les formations continues reconnues comme telles remplissent toujours la condition visée à l’al. 1.
 
-Connaissances spécifiques
+###### Art. 5 Expérience professionnelle suffisante
 
-Toute personne à même de fournir à l’acquéreur des informations suffisantes pour
-l’utilisation correcte d’une substance ou d’une préparation est réputée disposer des
-connaissances spécifiques requises. Ces connaissances portent sur:
-a.
+<sup>1</sup> Est réputée suffisante toute expérience professionnelle satisfaisant aux exigences visées à l’annexe 2.
 
-l’emploi auquel la substance ou la préparation est destinée par le fabricant;
+<sup>2</sup> L’OFSP délivre à toute personne qui en fait la demande une attestation justifiant d’une expérience professionnelle suffisante, sur présentation des justificatifs établis en Suisse ou de la confirmation officielle d’un pays membre de l’UE ou de l’AELE.
 
-b.
+<sup>3</sup> L’OFSP entend les autorités cantonales d’exécution.[^8]
 
-la manipulation correcte de la substance ou de la préparation (dosage, mesures de protection);
+###### Art. 5a[^9] Refus de la reconnaissance
 
-c.
+<sup>1</sup> L’autorité compétente peut, pour de justes motifs, refuser la reconnaissance des connaissances de base même lorsque les exigences de l’art. 5 sont formellement remplies. Cela vaut en particulier lorsque l’autorité compétente arrive à la conviction qu’une personne ne dispose pas des connaissances de base qu’elle fait valoir ou ne sait pas les mettre en pratique.
 
-les risques particuliers liés à la substance ou à la préparation, notamment en
-ce qui concerne ses propriétés et son emploi;
+<sup>2</sup> La personne a le droit d’être entendue avant qu’une décision soit rendue.
 
-d.
+###### Art. 6 Acquisition des connaissances de base et examen
 
-l’entreposage de la substance ou de la préparation;
+<sup>1</sup>
 
-e.
+Pour les personnes ne pouvant pas justifier des connaissances de base visées aux art. 4 ou 5, l’OFSP veille à ce que:
 
-l’élimination correcte de la substance ou de la préparation;
+- a. des cours de formation leur permettent d’acquérir les connaissances de base;
+- b. des moyens d’étude autodidacte leur soient disponibles;
+- c. des examens sanctionnent l’acquisition des connaissances de base.
 
-f.
+<sup>2</sup> Les connaissances de base faisant l’objet de l’examen englobent les aptitudes et connaissances définies à l’annexe 1.
 
-les mesures de premiers secours et les numéros d’appel d’urgence.
+<sup>3</sup> Le déroulement de l’examen est régi par le règlement visé à l’annexe 3.
 
-Art. 3
+<sup>4</sup> La réussite de l’examen est sanctionnée par un certificat.
 
-Connaissances de base
+<sup>5</sup> Les organes d’examen tiennent une liste non publiée des certificats qu’ils délivrent. Ils doivent conserver les doubles de ces certificats pendant 10 ans.
 
-1 Les connaissances de base requises englobent les aptitudes et connaissances défi-
+###### Art. 7 Reconnaissance des organes d’examen
 
-nies à l’annexe 1.
-2 Est réputée disposer des connaissances de base requises toute personne:
+<sup>1</sup> Les organes d’examen souhaitant faire reconnaître leurs examens doivent adresser à l’OFSP une demande écrite.
 
-a.
+<sup>2</sup>
 
-qui a achevé avec succès une formation professionnelle de base ou une formation continue reconnues comme telles;
+La demande doit être accompagnée de documents précisant:
 
-b.
+- a. la matière de l’examen;
+- b. la qualification professionnelle des examinateurs;
+- c. le tarif des émoluments et sa base de calcul.
 
-qui dispose d’une expérience professionnelle suffisante; ou
+<sup>3</sup> Les organes d’examen étrangers doivent soumettre leur règlement d’examen en sus des documents visés à l’al. 2.
 
-c.
+<sup>4</sup> Pour pouvoir être reconnu, un organe d’examen doit satisfaire aux conditions visées à l’art. 6, al. 2 et 3.
 
-qui est titulaire d’un certificat délivré par un organe d’examen reconnu;
+<sup>5</sup>
 
-d.4 ...
-Art. 4
+L’OFSP tient une liste:
 
-Formations professionnelles de base et formations continues
-reconnues
+- a. des organes d’examen reconnus;
+- b. des examens et des programmes de formation publiés.
 
-1 L’Office fédéral de la santé publique (OFSP) reconnaît les formations profession-
+<sup>6</sup> Il vérifie régulièrement si les organes d’examen reconnus remplissent toujours les conditions de reconnaissance.
 
-nelles de base et les formations continues permettant d’acquérir les connaissances de
-base requises à l’annexe 1.
-2 Il tient une liste des formations professionnelles de base et des formations conti-
+###### Art. 8 Emoluments
 
-nues reconnues comme telles.
-3 Il vérifie régulièrement si les formations professionnelles de base et les formations
+<sup>1</sup> Les émoluments perçus par les organes d’examen sanctionnant les connaissances de base sont régis par l’annexe 3, ch. 5.
 
-continues reconnues comme telles remplissent toujours la condition visée à l’al. 1.
-Art. 5
+<sup>2</sup> Les émoluments perçus pour l’exécution des autres dispositions de la présente ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs aux produits chimiques[^10].
 
-Expérience professionnelle suffisante
+###### Art. 9[^11]
 
-1 Est réputée suffisante toute expérience professionnelle satisfaisant aux exigences
+###### Art. 10[^12]
 
-visées à l’annexe 2.
-4
+###### Art. 11 Entrée en vigueur
 
-2
+La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2005.
 
-Abrogée par le ch. I de l’O du DFI du 7 nov. 2012, avec effet au 1er déc. 2012
-(RO 2012 6157).
+Annexe 1
 
-Connaissances techniques requises pour la remise de certaines
-substances et préparations dangereuses
-
-813.131.21
-
-2 L’OFSP délivre à toute personne qui en fait la demande une attestation justifiant
-
-d’une expérience professionnelle suffisante, sur présentation des justificatifs établis
-en Suisse ou de la confirmation officielle d’un pays membre de l’UE ou de l’AELE.
-3 L’OFSP entend les autorités cantonales d’exécution.5
-
-Art. 5a6
-
-Refus de la reconnaissance
-
-1 L’autorité compétente peut, pour de justes motifs, refuser la reconnaissance des
-
-connaissances de base même lorsque les exigences de l’art. 5 sont formellement
-remplies. Cela vaut en particulier lorsque l’autorité compétente arrive à la conviction
-qu’une personne ne dispose pas des connaissances de base qu’elle fait valoir ou ne
-sait pas les mettre en pratique.
-2 La personne a le droit d’être entendue avant qu’une décision soit rendue.
-
-Art. 6
-
-Acquisition des connaissances de base et examen
-
-1 Pour les personnes ne pouvant pas justifier des connaissances de base visées aux
-
-art. 4 ou 5, l’OFSP veille à ce que:
-a.
-
-des cours de formation leur permettent d’acquérir les connaissances de base;
-
-b.
-
-des moyens d’étude autodidacte leur soient disponibles;
-
-c.
-
-des examens sanctionnent l’acquisition des connaissances de base.
-
-2 Les connaissances de base faisant l’objet de l’examen englobent les aptitudes et
-
-connaissances définies à l’annexe 1.
-3 Le déroulement de l’examen est régi par le règlement visé à l’annexe 3.
-4 La réussite de l’examen est sanctionnée par un certificat.
-5 Les organes d’examen tiennent une liste non publiée des certificats qu’ils délivrent.
-
-Ils doivent conserver les doubles de ces certificats pendant 10 ans.
-Art. 7
-
-Reconnaissance des organes d’examen
-
-1 Les organes d’examen souhaitant faire reconnaître leurs examens doivent adresser
-
-à l’OFSP une demande écrite.
-2 La demande doit être accompagnée de documents précisant:
-
-5
-6
-
-a.
-
-la matière de l’examen;
-
-b.
-
-la qualification professionnelle des examinateurs;
-
-c.
-
-le tarif des émoluments et sa base de calcul.
-
-Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
-(RO 2009 445).
-Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009
-(RO 2009 445).
-
-3
-
-813.131.21
-
-Produits chimiques
-
-3 Les organes d’examen étrangers doivent soumettre leur règlement d’examen en sus
-
-des documents visés à l’al. 2.
-4 Pour pouvoir être reconnu, un organe d’examen doit satisfaire aux conditions
-
-visées à l’art. 6, al. 2 et 3.
-5 L’OFSP tient une liste:
-
-a.
-
-des organes d’examen reconnus;
-
-b.
-
-des examens et des programmes de formation publiés.
-
-6 Il vérifie régulièrement si les organes d’examen reconnus remplissent toujours les
-
-conditions de reconnaissance.
-Art. 8
-
-Emoluments
-
-1 Les émoluments perçus par les organes d’examen sanctionnant les connaissances
-
-de base sont régis par l’annexe 3, ch. 5.
-2 Les émoluments perçus pour l’exécution des autres dispositions de la présente
-
-ordonnance sont régis par l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques7.
-Art. 98
-Art. 109
-
-Disposition transitoire de la modification du 7 novembre 2012
-
-Toute personne qui, à titre commercial, remet à un utilisateur final professionnel des
-substances ou des préparations du groupe 1 définies à l’annexe 6, ch. 1.1 ou 2.1
-OChim doit posséder les connaissances techniques requises conformément à l’art. 1,
-al. 1, dès le 1er juin 2015.
-Art. 11
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er août 2005.
-
-7
-8
-9
-
-4
-
-RS 813.153.1
-Abrogé par le ch. V 8 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
-Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2012, en vigueur depuis le
-1er déc. 2012 (RO 2012 6157).
-
-Connaissances techniques requises pour la remise de certaines
-substances et préparations dangereuses
-
-813.131.21
-
-Annexe 110
 (art. 3, al. 1, 4, al. 1, et 6, al. 2)
 
-Connaissances de base
-Les connaissances de base requises selon l’art. 1, al. 1, pour la remise de certaines
-substances et préparations dangereuses englobent les aptitudes et les connaissances
-suivantes:
+# Connaissances de base
 
-1
+Les connaissances de base requises selon l’art. 1, al. 1, pour la remise de certaines substances et préparations dangereuses englobent les aptitudes et les connaissances suivantes:
 
-Bases légales
+## 1 Bases légales
 
-1.1
+- 1.1 Expliquer la systématique de la législation sur les produits chimiques et phytosanitaires (connaissance générale des actes législatifs) et connaître concrètement les champs d’application.
+- 1.2 Définir et expliquer les notions (substances, préparations, produits phytosanitaires, produits biocides, utilisation).
+- 1.3 Expliquer le devoir de diligence et les mesures de protection générales en rapport avec l’utilisation des produits chimiques.
+- 1.4 Mentionner les devoirs particuliers liés à la remise en vertu de l’OChim, de l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^13], de l’ordonnance du 18 mai 2005 sur les produits biocides[^14] et de l’ordonnance du 18 mai 2005 sur les produits phytosanitaires[^15].
+- 1.5 Citer les exigences relatives aux connaissances techniques.
+- 1.6 Enumérer les devoirs envers les autorités d’exécution.
 
-Expliquer la systématique de la législation sur les produits chimiques et
-phytosanitaires (connaissance générale des actes législatifs) et connaître
-concrètement les champs d’application.
+## 2 Etiquetage des substances et préparations dangereuses
 
-1.2
+- 2.1 Citer les risques liés à l’utilisation des substances et préparations dangereuses.
+- 2.2 Expliquer le système de classification et d’étiquetage des substances et préparations dangereuses.
+- 2.3 Citer et expliquer les exigences supplémentaires relatives à l’étiquetage des produits phytosanitaires et des produits biocides.
 
-Définir et expliquer les notions (substances, préparations, produits phytosanitaires, produits biocides, utilisation).
+## 3 Fiches de données de sécurité
 
-1.3
+- 3.1 Expliquer les objectifs de la fiche de données de sécurité.
+- 3.2 Citer et expliquer le contenu de la fiche de données de sécurité et son importance pour l’utilisateur.
 
-Expliquer le devoir de diligence et les mesures de protection générales en
-rapport avec l’utilisation des produits chimiques.
+## 4 Connaissances spécifiques (principes)
 
-1.4
-
-Mentionner les devoirs particuliers liés à la remise en vertu de l’OChim, de
-l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits
-chimiques11, de l’ordonnance du 18 mai 2005 sur les produits biocides12 et
-de l’ordonnance du 18 mai 2005 sur les produits phytosanitaires13.
-
-1.5
-
-Citer les exigences relatives aux connaissances techniques.
-
-1.6
-
-Enumérer les devoirs envers les autorités d’exécution.
-
-2
-
-Etiquetage des substances et préparations dangereuses
-
-2.1
-
-Citer les risques liés à l’utilisation des substances et préparations dangereuses.
-
-2.2
-
-Expliquer le système de classification et d’étiquetage des substances et
-préparations dangereuses.
-
-2.3
-
-Citer et expliquer les exigences supplémentaires relatives à l’étiquetage des
-produits phytosanitaires et des produits biocides.
-
-10
-11
-12
-13
-
-Mise à jour selon le ch. II de l’O du DFI du 7 nov. 2012, en vigueur depuis le
-1er déc. 2012 (RO 2012 6157).
-RS 814.81
-RS 813.12
-RS 916.161 [RO 2005 3035 4097 4479 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4
-ch. 54 4541 6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe ch. 3 2845.
-RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mai 2010 (RS 916.161).
-
-5
-
-813.131.21
-
-3
-
-Produits chimiques
-
-Fiches de données de sécurité
-
-3.1
-
-Expliquer les objectifs de la fiche de données de sécurité.
-
-3.2
-
-Citer et expliquer le contenu de la fiche de données de sécurité et son importance pour l’utilisateur.
-
-4
-
-Connaissances spécifiques (principes)
-
-4.1
-
-Expliquer l’importance des connaissances spécifiques (art. 1, al. 1, let. a) et
-citer les exigences auxquelles le remettant doit satisfaire (art. 2).
-
-4.2
-
-Citer les sources auxquelles il faut se référer pour les connaissances spécifiques (p.ex. fiche de données de sécurité, mode d’emploi, informations ou
-indications complémentaires du fabricant).
-
-4.3
-
-Expliquer les propriétés dangereuses fondamentales des groupes de produits
-(p. ex. produits irritants, sprays, solvants, produits cancérogènes, mutagènes
-et toxiques pour la reproduction).
-
-6
-
-Connaissances techniques requises pour la remise de certaines
-substances et préparations dangereuses
-
-813.131.21
+- 4.1 Expliquer l’importance des connaissances spécifiques (art. 1, al. 1, let. a) et citer les exigences auxquelles le remettant doit satisfaire (art. 2).
+- 4.2 Citer les sources auxquelles il faut se référer pour les connaissances spécifiques (p. ex. fiche de données de sécurité, mode d’emploi, informations ou indications complémentaires du fabricant).
+- 4.3 Expliquer les propriétés dangereuses fondamentales des groupes de produits (p. ex. produits irritants, sprays, solvants, produits cancérogènes, mutagènes et toxiques pour la reproduction).
 
 Annexe 2
+
 (art. 5, al. 1)
 
-Expérience professionnelle suffisante
-1. Toute personne faisant valoir qu’elle dispose des connaissances de base du fait de
-son expérience professionnelle en Suisse ou dans un pays membre de l’UE ou de
-l’AELE doit satisfaire aux exigences visées à l’art. 2 de la directive 74/556/CEE du
-Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le
-domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y
-compris les activités d’intermédiaires14.
-2. Est réputée suffisante l’expérience professionnelle correspondant à l’exercice de
-l’activité considérée:
+# Expérience professionnelle suffisante
 
-14
+1. Toute personne faisant valoir qu’elle dispose des connaissances de base du fait de son expérience professionnelle en Suisse ou dans un pays membre de l’UE ou de l’AELE doit satisfaire aux exigences visées à l’art. 2 de la directive 74/556/CEE du Conseil du 4 juin 1974 relative aux modalités des mesures transitoires dans le domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires[^16].
 
-a.
+2. Est réputée suffisante l’expérience professionnelle correspondant à l’exercice de l’activité considérée:
 
-pendant cinq années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise, cette activité ne devant pas avoir pris fin depuis plus de
-deux années à la date du dépôt de la demande;
+- a. pendant cinq années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise, cette activité ne devant pas avoir pris fin depuis plus de deux années à la date du dépôt de la demande;
+- b. pendant deux années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise lorsque le bénéficiaire est titulaire, pour l’activité en question, d’un certificat d’aptitude et de capacité qui l’habilite à exercer les activités relevant du commerce et de la distribution des produits toxiques;
+- c. pendant trois années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise, lorsque le bénéficiaire prouve qu’il a reçu, pour l’activité en question, une formation préalable sanctionnée par un certificat officiellement reconnu ou jugée pleinement valable par un organisme professionnel compétent;
+- d. pendant trois années consécutives à titre dépendant lorsque le bénéficiaire est titulaire, pour l’activité en question, d’un certificat d’aptitude et de capacité qui l’habilite à exercer les activités relevant du commerce et de la distribution des produits toxiques;
+- e. pendant quatre années consécutives à titre dépendant lorsque le bénéficiaire prouve qu’il a reçu, pour l’activité en question, une formation préalable sanctionnée par un certificat officiellement reconnu ou jugée pleinement valable par un organisme professionnel compétent.
 
-b.
+3. Est considérée comme exerçant une activité de dirigeant d’entreprise au sens du ch. 1 toute personne ayant exercé dans un établissement industriel ou commercial dont les activités relèvent de la branche professionnelle correspondante:
 
-pendant deux années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise lorsque le bénéficiaire est titulaire, pour l’activité en question, d’un certificat d’aptitude et de capacité qui l’habilite à exercer les activités relevant du commerce et de la distribution des produits toxiques;
-
-c.
-
-pendant trois années consécutives à titre indépendant ou en qualité de dirigeant d’entreprise, lorsque le bénéficiaire prouve qu’il a reçu, pour l’activité
-en question, une formation préalable sanctionnée par un certificat officiellement reconnu ou jugée pleinement valable par un organisme professionnel
-compétent;
-
-d.
-
-pendant trois années consécutives à titre dépendant lorsque le bénéficiaire
-est titulaire, pour l’activité en question, d’un certificat d’aptitude et de capacité qui l’habilite à exercer les activités relevant du commerce et de la distribution des produits toxiques;
-
-e.
-
-pendant quatre années consécutives à titre dépendant lorsque le bénéficiaire
-prouve qu’il a reçu, pour l’activité en question, une formation préalable
-sanctionnée par un certificat officiellement reconnu ou jugée pleinement
-valable par un organisme professionnel compétent.
-
-JOCE no L 307 du 18.11.1974, p. 1. Le texte de cette directive peut être commandé contre
-facture ou consulté gratuitement auprès de l’organe de réception des notifications pour les
-produits chimiques, 3003 Berne; il peut également être consulté à l’adresse suivante:
-www.cheminfo.ch.
-
-7
-
-813.131.21
-
-Produits chimiques
-
-3. Est considérée comme exerçant une activité de dirigeant d’entreprise au sens du
-ch. 1 toute personne ayant exercé dans un établissement industriel ou commercial
-dont les activités relèvent de la branche professionnelle correspondante:
-
-8
-
-a.
-
-soit la fonction de chef d’entreprise ou de chef d’une succursale;
-
-b.
-
-soit la fonction d’adjoint à l’entrepreneur ou au chef d’entreprise, si cette
-fonction implique une responsabilité correspondant à celle de l’entrepreneur
-ou du chef d’entreprise dont il est le suppléant;
-
-c.
-
-soit une fonction de cadre supérieur chargé de tâches dans le commerce et la
-distribution des produits toxiques et responsable d’au moins un département
-de l’entreprise, soit une fonction de cadre supérieur responsable de l’emploi
-desdits produits.
-
-Connaissances techniques requises pour la remise de certaines
-substances et préparations dangereuses
-
-813.131.21
+- a. soit la fonction de chef d’entreprise ou de chef d’une succursale;
+- b. soit la fonction d’adjoint à l’entrepreneur ou au chef d’entreprise, si cette fonction implique une responsabilité correspondant à celle de l’entrepreneur ou du chef d’entreprise dont il est le suppléant;
+- c. soit une fonction de cadre supérieur chargé de tâches dans le commerce et la distribution des produits toxiques et responsable d’au moins un département de l’entreprise, soit une fonction de cadre supérieur responsable de l’emploi desdits produits.
 
 Annexe 3
+
 (art. 6, al. 3, 8, al. 1)
 
-Règlement d’examen
-1. Objet
-Le présent règlement définit les droits et les obligations de l’organe d’examen et des
-candidats en rapport avec l’examen sanctionnant les connaissances de base qui font
-partie des connaissances techniques requises pour la remise des substances et des
-préparations particulièrement dangereuses selon l’art. 1, al. 1.
+# Règlement d’examen
 
-2. Fréquence et langue des examens
+## 1. Objet
+
+Le présent règlement définit les droits et les obligations de l’organe d’examen et des candidats en rapport avec l’examen sanctionnant les connaissances de base qui font partie des connaissances techniques requises pour la remise des substances et des préparations particulièrement dangereuses selon l’art. 1, al. 1.
+
+## 2. Fréquence et langue des examens
+
 Les examens ont lieu au gré des besoins, en français, en italien ou en allemand.
 
-3. Publication des dates d’examen
-Les dates d’examen doivent être publiées au moins trois mois à l’avance, sous une
-forme appropriée.
+## 3. Publication des dates d’examen
 
-4. Inscription
-1 Toute personne désirant se soumettre à un examen doit s’inscrire par écrit ou par
+Les dates d’examen doivent être publiées au moins trois mois à l’avance, sous une forme appropriée.
 
-voie électronique au moins deux mois à l’avance et verser l’émolument d’examen au
-moins un mois avant l’examen. L’organe d’examen est libre de prendre en compte
-les inscriptions remises après l’échéance du délai.
-2 Les candidats reçoivent la confirmation de l’examen dans les deux semaines qui
+## 4. Inscription
 
-suivent l’échéance du délai d’inscription. Le règlement d’examen est joint à cette
-confirmation.
+<sup>1</sup> Toute personne désirant se soumettre à un examen doit s’inscrire par écrit ou par voie électronique au moins deux mois à l’avance et verser l’émolument d’examen au moins un mois avant l’examen. L’organe d’examen est libre de prendre en compte les inscriptions remises après l’échéance du délai.
 
-5. Emolument
-1 L’émolument prélevé pour l’examen doit tout au plus couvrir les frais. Il doit être
+<sup>2</sup> Les candidats reçoivent la confirmation de l’examen dans les deux semaines qui suivent l’échéance du délai d’inscription. Le règlement d’examen est joint à cette confirmation.
 
-raisonnable par rapport aux prestations.
-2 L’émolument peut être remboursé en tout ou partie dans les cas dûment motivés.
+## 5. Émolument
 
-6. Forme et durée
+<sup>1</sup> L’émolument prélevé pour l’examen doit tout au plus couvrir les frais. Il doit être raisonnable par rapport aux prestations.
+
+<sup>2</sup> L’émolument peut être remboursé en tout ou partie dans les cas dûment motivés.
+
+## 6. Forme et durée
+
 L’examen a lieu par écrit et dure au minimum une heure, au maximum deux heures.
 
-9
+## 7. Moyens auxiliaires autorisés
 
-813.131.21
+L’organe d’examen communique en temps utile les moyens auxiliaires autorisés à l’examen.
 
-Produits chimiques
+## 8. Prise en charge
 
-7. Moyens auxiliaires autorisés
-L’organe d’examen communique en temps utile les moyens auxiliaires autorisés à
-l’examen.
-
-8. Prise en charge
 L’examen doit être pris en charge par au moins un examinateur.
 
-9. Evaluation
-1 Les examinateurs attribuent à chaque épreuve d’examen une note allant de 6 à 1,
+## 9. Évaluation
 
-6 étant la meilleure note. Les demi-notes sont également possibles.
-2 L’examen est réputé réussi lorsque la note est au moins égale à 4,0.
-3 Les examens jugés juste suffisants ou insuffisants doivent être évalués par un
-second examinateur.
+<sup>1</sup> Les examinateurs attribuent à chaque épreuve d’examen une note allant de 6 à 1, 6 étant la meilleure note. Les demi-notes sont également possibles.
 
-10. Exclusion
-1 L’organe d’examen exclut de l’examen les candidats qui ont recours à des moyens
+<sup>2</sup> L’examen est réputé réussi lorsque la note est au moins égale à 4,0.
 
-auxiliaires illicites durant l’examen ou qui tentent de tromper les examinateurs.
-2 Dans ce cas, l’examen est réputé non réussi.
+<sup>3</sup> Les examens jugés juste suffisants ou insuffisants doivent être évalués par un second examinateur.
 
-11. Certificat
-1 Les personnes qui ont réussi l’examen reçoivent un certificat.
-2 Les certificats doivent être infalsifiables et indélébiles.
+## 10. Exclusion
 
-12. Droit de consultation
-1 Toute personne ayant échoué à l’examen a le droit de consulter ses résultats auprès
+<sup>1</sup> L’organe d’examen exclut de l’examen les candidats qui ont recours à des moyens auxiliaires illicites durant l’examen ou qui tentent de tromper les examinateurs.
 
-de l’organe d’examen dans les 20 jours qui suivent la notification de la décision.
-2 L’organe d’examen fixe la date de consultation, en tenant compte des disponibili-
+<sup>2</sup> Dans ce cas, l’examen est réputé non réussi.
 
-tés de la personne concernée.
+## 11. Certificat
 
-10
+<sup>1</sup> Les personnes qui ont réussi l’examen reçoivent un certificat.
+
+<sup>2</sup> Les certificats doivent être infalsifiables et indélébiles.
+
+## 12. Droit de consultation
+
+<sup>1</sup> Toute personne ayant échoué à l’examen a le droit de consulter ses résultats auprès de l’organe d’examen dans les 20 jours qui suivent la notification de la décision.
+
+<sup>2</sup> L’organe d’examen fixe la date de consultation, en tenant compte des disponibilités de la personne concernée.
+
+[^1]: Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6157).
+[^2]: RS 813.11
+[^3]: Nouvelle teneur selon le ch. II 2 de l’O du DFI du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1981).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFI du 7 nov. 2012, en vigueur depuis le 1er déc. 2012 (RO 2012 6157).
+[^5]: Nouvelle teneur selon le ch. II 2 de l’O du DFI du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1981).
+[^6]: Nouvelle teneur selon le ch. II 2 de l’O du DFI du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1981).
+[^7]: Abrogée par le ch. I de l’O du DFI du 7 nov. 2012, avec effet au 1er déc. 2012 (RO 2012 6157).
+[^8]: Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009 (RO 2009 445).
+[^9]: Introduit par le ch. I de l’O du DFI du 9 déc. 2008, en vigueur depuis le 1er fév. 2009 (RO 2009 445).
+[^10]: RS 813.153.1
+[^11]: Abrogé par le ch. V 8 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^12]: Abrogé par le ch. II 2 de l’O du DFI du 5 juin 2015, avec effet au 1er juil. 2015 (RO 2015 1981).
+[^13]: RS 814.81
+[^14]: RS 813.12
+[^15]: RS 916.161 [RO 2005 3035 4097 4479 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4 ch. 54 4541 6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe ch. 3 2845. RO 2010 2331 art. 84]. Voir actuellement l’O du 12 mai 2010 (RS 916.161).
+[^16]: JOCE no L 307 du 18.11.1974, p. 1. Le texte de cette directive peut être commandé contre facture ou consulté gratuitement auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne; il peut également être consulté à l’adresse suivante: www.cheminfo.ch.
