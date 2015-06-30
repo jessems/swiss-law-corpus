@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Loi fédérale du 8 novembre 1934 sur les banques et les caisses d'épargne (Loi sur les banques, LB)"
 short: "LB"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20150101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les banques et les caisses d’épargne
 952.0
 
 (Loi sur les banques, LB)1
-du 8 novembre 1934 (Etat le 1er janvier 2015)
+du 8 novembre 1934 (Etat le 1er juillet 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 34ter, 64 et 64bis de la constitution2,
@@ -50,7 +50,7 @@ administrer les fonds de leurs clients sans exercer d’activité bancaire.
 
 RO 51 121 et RS 10 325
 1
-Nouvelle teneur selon le ch. I de la LF du 22 avril 1999, en vigueur depuis le 1er oct. 1999
+Nouvelle teneur selon le ch. I de la LF du 22 avr. 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2405; FF 1998 3349).
 2
 [RS 1 3; RO 1976 2001]
@@ -2127,8 +2127,14 @@ son emploi;
 
 b.
 
-incite autrui à violer le secret professionnel.
+incite autrui à violer le secret professionnel;
 
+c.157 révèle un secret qui lui a été confié au sens de la let. a ou exploite ce secret à
+son profit ou au profit d’un tiers.
+1bis Est puni d’une peine privative de liberté de cinq ans au plus ou d’une peine
+
+pécuniaire celui qui obtient pour lui-même ou pour un tiers un avantage pécuniaire
+en agissant selon l’al. 1, let. a ou c.158
 2 Si l’auteur agit par négligence, il est puni d’une amende de 250 000 francs au plus.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force, la
 
@@ -2141,15 +2147,45 @@ l’emploi ou l’exercice de la profession a pris fin.
 ner l’autorité et de témoigner en justice sont réservées.
 6 La poursuite et le jugement des infractions réprimées par la présente disposition
 
-incombent aux cantons. Les dispositions générales du code pénal157 sont applicables.
-Art. 48158
-Art. 49159
+incombent aux cantons. Les dispositions générales du code pénal159 sont applicables.
+Art. 48160
+Art. 49161
 1 Est puni d’une amende de 500 000 francs au plus celui qui, intentionnellement:
 
 a.
+156
+
+157
+
+158
+
+159
+160
+161
+
+32
 
 utilise indûment dans sa raison sociale, dans la désignation de son but social
 ou dans sa publicité, le terme de «banque», de «banquier» ou d’«épargne»;
+Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+Introduite selon le ch. I 2 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en
+matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
+(RO 2015 1535; FF 2014 5997 6007).
+Introduit selon le ch. I 2 de la LF du 12 déc. 2014 sur l’extension de la punissabilité en
+matière de violation du secret professionnel, en vigueur depuis le 1er juil. 2015
+(RO 2015 1535; FF 2014 5997 6007).
+RS 311.0
+Abrogé par le ch. 15 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
+Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
+
+L sur les banques
+
+952.0
 
 b.
 
@@ -2164,32 +2200,13 @@ public sans bénéficier de l’autorisation imposée par la loi.
 3 En cas de récidive dans les cinq ans suivant une condamnation entrée en force,
 
 l’amende est de 10 000 francs au moins.
-
-156
-
-Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-157 RS 311.0
-158 Abrogé par le ch. 15 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
-159 Nouvelle teneur selon le ch. 15 de l’annexe à la LF du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
-FF 2006 2741).
-
-32
-
-L sur les banques
-
-952.0
-
-Art. 50160
-Art. 50bis 161
-Art. 51162
-Art. 51bis 163
+Art. 50162
+Art. 50bis 163
+Art. 51164
+Art. 51bis 165
 
 Chapitre XV Dispositions transitoires et finales
-Art. 52164
+Art. 52166
 Au plus tard trois ans après l’entrée en vigueur de la modification du 30 septembre
 2011 des chapitres V et VI, et par la suite tous les deux ans, le Conseil fédéral examine les dispositions concernées en comparant leur mise en œuvre avec celle des
 normes internationales correspondantes à l’étranger. Il en fait rapport à l’Assemblée
@@ -2198,24 +2215,15 @@ modifiées.
 Art. 53
 1 A l’entrée en vigueur de la présente loi sont abrogés:
 
-a.165 les dispositions cantonales sur les banques, à l’exception toutefois de celles
+a.167 les dispositions cantonales sur les banques, à l’exception toutefois de celles
 qui visent les banques cantonales, de celles qui régissent le commerce, à titre
-professionnel, des papiers-valeurs et de celles qui règlent la surveillance de
-l’application des prescriptions de droit cantonal contre les abus en matière
-d’intérêts;
-b.
-
-160
-161
-
 162
 163
 
 164
 165
-166
 
-l’art. 57 du tit. fin. du code civil suisse166.
+166
 
 Abrogé par le ch. 15 de l’annexe à la LF du 22 juin 2007 sur la surveillance des marchés
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
@@ -2229,9 +2237,6 @@ par le ch. 15 de l’annexe à la LF du 22 juin 2007 sur la surveillance des mar
 financiers, avec effet au 1er janv. 2009 (RO 2008 5207 5205; FF 2006 2741).
 Nouvelle teneur selon le ch. I de la LF du 30 sept. 2011 (Renforcement de la stabilité dans
 le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811; FF 2011 4365).
-Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis
-le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
-RS 210
 
 33
 
@@ -2239,20 +2244,27 @@ RS 210
 
 Banques et caisses d’épargne
 
+professionnel, des papiers-valeurs et de celles qui règlent la surveillance de
+l’application des prescriptions de droit cantonal contre les abus en matière
+d’intérêts;
+b.
+
+l’art. 57 du tit. fin. du code civil suisse168.
+
 2 Les dispositions cantonales sur le privilège légal en faveur des dépôts d’épargne
 
 cessent leur effet si elles n’ont pas été remplacées, dans les trois ans à partir de
 l’entrée en vigueur de la présente loi, par de nouvelles dispositions conformes aux
 art. 15 et 16.
-Art. 54167
-Art. 55168
+Art. 54169
+Art. 55170
 Art. 56
 Le Conseil fédéral fixera la date de l’entrée en vigueur de la présente loi et édictera
 les prescriptions nécessaires à son exécution.
-Date de l’entrée en vigueur: 1er mars 1935169
+Date de l’entrée en vigueur: 1er mars 1935171
 
-Dispositions finales de la modification du 11 mars 1971170
-1 Les banques et les sociétés financières fondées avant l’entrée en vigueur de la présente loi171 ne sont pas tenues de solliciter une nouvelle autorisation pour poursuivre
+Dispositions finales de la modification du 11 mars 1971172
+1 Les banques et les sociétés financières fondées avant l’entrée en vigueur de la présente loi173 ne sont pas tenues de solliciter une nouvelle autorisation pour poursuivre
 leur activité.
 2 Les sociétés financières qui sont désormais soumises à la présente loi s’annonce-
 
@@ -2261,12 +2273,6 @@ vigueur.
 3 Les banques et les sociétés financières sont tenues de s’adapter, dans les deux ans
 
 qui suivent l’entrée en vigueur de la présente loi, aux prescriptions de l’art. 3, al. 2,
-let. a, c et d, ainsi qu’à celles de l’art. 3bis, al. 1, let. c172. A défaut, l’autorisation peut
-leur être retirée.
-4 A l’effet de tenir compte du caractère propre aux sociétés financières et aux caisses
-
-de crédit à terme différé, le Conseil fédéral est autorisé à édicter des prescriptions
-particulières.
 
 167
 168
@@ -2274,9 +2280,13 @@ particulières.
 170
 171
 172
+173
 
 34
 
+Nouvelle teneur selon le ch. 17 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis
+le 1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
+RS 210
 Abrogé par le ch. 17 de l’annexe à la LF du 16 déc. 1994, avec effet au 1er janv. 1997
 (RO 1995 1227; FF 1991 III 1).
 Abrogé par le ch. I de la LF du 11 mars 1971, avec effet au 1er juil. 1971 (RO 1971 808;
@@ -2285,16 +2295,22 @@ ACF du 26 fév. 1935
 RO 1971 808; FF 1970 I 1157
 Cette loi est entrée en vigueur le 1er juil. 1971 (art. 1 de l’ACF du 24 juin 1971;
 RO 1971 825).
-Cette disp. est abrogée.
 
 L sur les banques
 
 952.0
 
-Dispositions finales de la modification du 18 mars 1994173
+let. a, c et d, ainsi qu’à celles de l’art. 3bis, al. 1, let. c174. A défaut, l’autorisation peut
+leur être retirée.
+4 A l’effet de tenir compte du caractère propre aux sociétés financières et aux caisses
+
+de crédit à terme différé, le Conseil fédéral est autorisé à édicter des prescriptions
+particulières.
+
+Dispositions finales de la modification du 18 mars 1994175
 1 Les personnes physiques ou morales qui, au moment de l’entrée en vigueur de la
 
-modification du 18 mars 1994174 de la présente loi, détiennent des dépôts du public
+modification du 18 mars 1994176 de la présente loi, détiennent des dépôts du public
 de façon non conforme à l’art. 1, al. 2, doivent les rembourser dans le délai de deux
 ans dès l’entrée en vigueur de la présente modification. La Commission des banques
 peut, le cas échéant, prolonger ou raccourcir ce délai lorsque des circonstances particulières le justifient.
@@ -2308,7 +2324,7 @@ vigueur de la présente modification.
 let. cbis et d, et de l’art. 4, al. 2bis.
 4 Dans un délai de trois ans à compter de l’entrée en vigueur de la présente modifi-
 
-cation, les cantons doivent assurer le respect des dispositions de l’art. 3a175, al. 1, et
+cation, les cantons doivent assurer le respect des dispositions de l’art. 3a177, al. 1, et
 de l’art. 18, al. 1. Lorsque la surveillance au sens de l’art. 3a, al. 2, est transférée à la
 Commission des banques avant l’expiration de ce délai, la condition requise à
 l’art. 18, al. 1 doit être remplie au moment du transfert.
@@ -2325,22 +2341,15 @@ présente modification.
 compter de l’entrée en vigueur de la présente modification, communiquer à la
 Commission des banques toutes les filiales, succursales, agences et représentations
 qu’elles ont créées à l’étranger.
-
-Dispositions finales de la modification du 22 avril 1999176
-1 Les banques cantonales qui étaient entièrement soumises à la surveillance de la
-
-Commission des banques au moment de l’entrée en vigueur de la présente loi sont
-considérées comme ayant obtenu l’autorisation conformément à l’art. 3.
-
-173
 174
 175
 176
+177
 
+Cette disp. est abrogée.
 RO 1995 246; FF 1993 I 757
 RO 1995 246
 Cet art. a actuellement une nouvelle teneur.
-RO 1999 2405; FF 1998 3349
 
 35
 
@@ -2348,6 +2357,11 @@ RO 1999 2405; FF 1998 3349
 
 Banques et caisses d’épargne
 
+Dispositions finales de la modification du 22 avril 1999178
+1 Les banques cantonales qui étaient entièrement soumises à la surveillance de la
+
+Commission des banques au moment de l’entrée en vigueur de la présente loi sont
+considérées comme ayant obtenu l’autorisation conformément à l’art. 3.
 2 En ce qui concerne la banque cantonale de Zoug, le canton n’est pas soumis à
 
 l’obligation de détenir plus d’un tiers des voix prévue à l’art. 3a, pour autant que le
@@ -2357,7 +2371,7 @@ décisions importantes ne puissent en aucun cas être prises sans l’accord du 
 
 assimilée à la participation du canton au sens de l’art. 3a, pour autant que la participation existante du canton ne soit pas réduite.
 
-Dispositions finales de la modification du 3 octobre 2003177
+Dispositions finales de la modification du 3 octobre 2003179
 1 Le système d’autorégulation est soumis à l’approbation de la Commission des
 
 banques dans l’année qui suit l’entrée en vigueur de la présente modification.
@@ -2366,7 +2380,7 @@ banques dans l’année qui suit l’entrée en vigueur de la présente modifica
 vigueur de cette modification, la faillite, le sursis bancaire ou le sursis concordataire
 sont régis par l’ancien droit.
 
-Dispositions finales de la modification du 17 décembre 2004178
+Dispositions finales de la modification du 17 décembre 2004180
 1 Quiconque dirige de fait depuis la Suisse, sans détenir une banque en Suisse, un
 
 groupe financier ou un conglomérat financier, doit s’annoncer auprès de la Commission des banques dans les trois mois à compter de l’entrée en vigueur de la présente
@@ -2382,23 +2396,39 @@ en vigueur de la présente modification.
 requête motivée, déposée avant l’échéance du délai, la Commission des
 banques peut prolonger celui-ci.
 
-Dispositions transitoires de la modification du 30 septembre 2011179
+Dispositions transitoires de la modification du 30 septembre 2011181
 La première adoption des dispositions visées à l’art. 10, al. 4, est soumise à
 l’approbation de l’Assemblée fédérale.
 
-Disposition transitoire de la modification du 22 mars 2013180
+178
+179
+180
+181
+
+36
+
+RO 1999 2405; FF 1998 3349
+RO 2004 2767; FF 2002 7476
+RO 2005 5269; FF 2003 3353
+RO 2012 811; FF 2011 4365
+
+L sur les banques
+
+952.0
+
+Disposition transitoire de la modification du 22 mars 2013182
 Pour les avoirs en déshérence qui n’ont pas été réclamés depuis plus de 50 ans, à
 l’entrée en vigueur de la modification du 22 mars 2013 de la présente loi, le délai de
 publication est de cinq ans.
 
-177
-178
-179
-180
+182
 
-36
-
-RO 2004 2767; FF 2002 7476
-RO 2005 5269; FF 2003 3353
-RO 2012 811; FF 2011 4365
 RO 2014 1267; FF 2010 6853
+
+37
+
+952.0
+
+38
+
+Banques et caisses d’épargne
