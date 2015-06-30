@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Verordnung vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE)"
 short: "VZAE"
 lang: "de"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20150301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20150301-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Erwerbstätigkeit
 142.201
 
 (VZAE)
-vom 24. Oktober 2007 (Stand am 1. März 2015)
+vom 24. Oktober 2007 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 16. Dezember 20051 über die Ausländerinnen
@@ -30,12 +30,14 @@ Art. 14
 
 Geltungsbereich
 
-1 Diese Verordnung gilt, soweit die Schengen-Assoziierungsabkommen keine ab-
+1 Diese
 
-weichenden Bestimmungen enthalten.
+Verordnung gilt, soweit die Schengen- und die Dublin-Assoziierungsabkommen keine abweichenden Bestimmungen enthalten.5
+
 2 Die Schengen-Assoziierungsabkommen sind in Anhang 3 aufgeführt.
+3 Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.6
 
-Art. 1a5
+Art. 1a7
 
 Unselbstständige Erwerbstätigkeit
 (Art. 11 Abs. 2 AuG)
@@ -47,9 +49,6 @@ oder vorübergehend ausgeübt wird.
 2 Als unselbstständige Erwerbstätigkeit gilt namentlich auch die Tätigkeit als Ler-
 
 nende oder Lernender, Praktikantin oder Praktikant, Volontärin oder Volontär,
-Sportlerin oder Sportler, Sozialhelferin oder Sozialhelfer, Missionar oder Missionarin, religiöse Betreuungsperson, Künstlerin oder Künstler sowie Au-pair-Angestellte
-oder Au-pair-Angestellter.6
-
 AS 2007 5497
 1
 SR 142.20
@@ -62,18 +61,26 @@ Fassung gemäss Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraf
 Fassung gemäss Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
 5
+Fassung gemäss Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+6
+Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+7
 Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
-6
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6273, 2009 349).
 
 1
 
 142.201
-Art. 2
 
 Migration
+
+Sportlerin oder Sportler, Sozialhelferin oder Sozialhelfer, Missionar oder Missionarin, religiöse Betreuungsperson, Künstlerin oder Künstler sowie Au-pair-Angestellte
+oder Au-pair-Angestellter.8
+Art. 2
 
 Selbstständige Erwerbstätigkeit
 
@@ -101,27 +108,28 @@ Entscheid über die Erwerbstätigkeit
 
 Stelle entscheidet, ob die Tätigkeit einer Ausländerin oder eines Ausländers als
 Erwerbstätigkeit nach Artikel 11 Absatz 2 AuG gilt.
-2 Zweifelsfälle sind dem Staatssekretariat für Migration (SEM)7 zum Entscheid zu
+2 Zweifelsfälle sind dem Staatssekretariat für Migration (SEM)9 zum Entscheid zu
 
 unterbreiten.
 
 2. Kapitel: Anmelde- und Bewilligungsverfahren
 1. Abschnitt: Allgemeine Verfahrensbestimmungen
-Art. 58
+Art. 510
 
 Einreiseerlaubnis
 
 Wird ein Gesuch um eine Kurzaufenthalts- oder Aufenthaltsbewilligung mit Erwerbstätigkeit von der zuständigen Behörde gutgeheissen und befindet sich die betroffene
 Person noch im Ausland, so ermächtigt die zuständige Behörde die Auslandvertretung zur Visumausstellung. Besteht keine Visumpflicht, so stellt die zuständige
-Behörde der betroffenen Person auf Gesuch hin eine Zusicherung der Bewilligung
-aus.
-
-7
 
 8
+9
+
+10
 
 2
 
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6273, 2009 349).
 Die Bezeichnung der Verwaltungseinheit wurde in der Anwendung von Art. 16 Abs. 3
 der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan 2015
 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
@@ -130,9 +138,11 @@ Fassung gemäss Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraf
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Art. 6
-
 142.201
+
+Behörde der betroffenen Person auf Gesuch hin eine Zusicherung der Bewilligung
+aus.
+Art. 6
 
 Bewilligungsverfahren
 
@@ -191,14 +201,13 @@ b.
 von den betroffenen Personen nicht verlangt werden kann, dass sie sich bei
 den zuständigen Behörden ihres Heimat- oder Herkunftsstaates um die Ausstellung oder Verlängerung eines Ausweispapiers bemühen (Art. 89 und 90
 Bst. c AuG);
-
 3
 
 142.201
 
 Migration
 
-c.9 die Ausländerin oder der Ausländer einen vom SEM ausgestellten Pass gemäss Artikel 4 Absatz 1 und 2 der Verordnung vom 14. November 201210
+c.11 die Ausländerin oder der Ausländer einen vom SEM ausgestellten Pass gemäss Artikel 4 Absatz 1 und 2 der Verordnung vom 14. November 201212
 über die Ausstellung von Reisedokumenten für ausländische Personen
 (RDV) besitzt;
 d.
@@ -245,8 +254,8 @@ Monaten einreisen und ihnen eine Einreiseerlaubnis (Art. 5) ausgestellt wurde.
 bewilligungsfreien Aufenthalts (Art. 9) anmelden, wenn sie nach der Einreise den
 Aufenthaltszweck ändern wollen.
 
-9
-10
+11
+12
 
 4
 
@@ -280,7 +289,7 @@ Kurzfristige Erwerbstätigkeit
 einer Erwerbstätigkeit oder einer grenzüberschreitenden Dienstleistung in der
 Schweiz von insgesamt vier Monaten innerhalb eines Zeitraumes von 12 Monaten
 erhalten haben (Art. 19 Abs. 4 Bst. a und 19a Abs. 2) müssen sich nicht anmelden.
-Ausgenommen sind Cabaret-Tänzerinnen und -Tänzer nach Artikel 34.11
+Ausgenommen sind Cabaret-Tänzerinnen und -Tänzer nach Artikel 34.13
 2 Personen, die eine Einreiseerlaubnis (Art. 5) zur Ausübung einer Erwerbstätigkeit
 
 von insgesamt mehr als vier Monaten innerhalb eines Zeitraumes von 12 Monaten in
@@ -312,7 +321,7 @@ Tätigkeit länger als acht Tage innerhalb eines Kalenderjahrs dauert.
 
 acht Tagen eine Anmeldung erforderlich. Nach der Anmeldung kann die Erwerbs-
 
-11
+13
 
 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5959).
@@ -341,13 +350,13 @@ c.
 
 d.
 
-Reisendengewerbe nach Artikel 2 Absatz 1 Buchstaben a und b des Bundesgesetzes vom 23. März 200112 über das Gewerbe der Reisenden;
+Reisendengewerbe nach Artikel 2 Absatz 1 Buchstaben a und b des Bundesgesetzes vom 23. März 200114 über das Gewerbe der Reisenden;
 
 e.
 
 Erotikgewerbe;
 
-f.13 Garten- und Landschaftsbau.
+f.15 Garten- und Landschaftsbau.
 
 4. Abschnitt: Allgemeine Anmelde- und Abmeldebestimmungen
 Art. 15
@@ -378,8 +387,8 @@ Wochenaufenthalt länger als drei Monate im Kalenderjahr dauert.
 
 der zuständigen Stelle nach Artikel 17 abmelden.
 
-12
-13
+14
+15
 
 6
 
@@ -413,7 +422,7 @@ unterschriebene Liste.
 
 3. Kapitel: Zulassung
 1. Abschnitt: Zulassung zu einem Aufenthalt mit Erwerbstätigkeit
-Art. 18a14
+Art. 18a16
 
 Kurzaufenthaltsbewilligungen und Aufenthaltsbewilligungen
 
@@ -423,24 +432,24 @@ mit Erwerbstätigkeit bis zu einem Jahr erteilt werden.
 2 Aufenthaltsbewilligungen nach Anhang 2 können für Aufenthalte mit Erwerbs-
 
 tätigkeit, die länger als ein Jahr dauern, erteilt werden.
-Art. 1915
+Art. 1917
 
-Höchstzahlen für Kurzaufenthaltsbewilligungen16
+Höchstzahlen für Kurzaufenthaltsbewilligungen18
 
 1 Für Ausländerinnen und Ausländer, die nicht vom Geltungsbereich des Abkom-
 
-mens vom 21. Juni 199917 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits
-über die Freizügigkeit (FZA) oder des Übereinkommens vom 4. Januar 196018 zur
+mens vom 21. Juni 199919 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits
+über die Freizügigkeit (FZA) oder des Übereinkommens vom 4. Januar 196020 zur
 Errichtung der Europäischen Freihandelsassoziation (EFTA-Übereinkommen)
 erfasst werden, können die Kantone Kurzaufenthaltsbewilligungen im Rahmen der
-Höchstzahlen nach Anhang 1 Ziffer 1 Buchstabe a erteilen.19
+Höchstzahlen nach Anhang 1 Ziffer 1 Buchstabe a erteilen.21
 
-14
-15
 16
 17
 18
 19
+20
+21
 
 Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5959).
@@ -484,11 +493,11 @@ der Schweiz aufhalten und tätig sind als Künstlerinnen und Künstler auf den
 Gebieten der Musik oder Literatur, der darstellenden oder bildenden Kunst
 sowie als Zirkus- und Variétéartistinnen und -artisten.
 
-Art. 19a20
+Art. 19a22
 
 Höchstzahlen für Kurzaufenthaltsbewilligungen
 für das Erbringen von Dienstleistungen im Rahmen des FZA
-oder des EFTA-Übereinkommens21
+oder des EFTA-Übereinkommens23
 
 1 Für
 
@@ -498,13 +507,13 @@ Höchstzahlen nach Anhang 1 Ziffern 4 und 5 erteilen, wenn:
 a.
 
 die Dienstleistung im Rahmen des
-Übereinkommens23 erbracht wird; und
+Übereinkommens25 erbracht wird; und
 
-FZA22
+FZA24
 
 b.
 
-der Aufenthalt mehr als 90 Tage beziehungsweise, wenn die Voraussetzungen von Absatz 2 erfüllt sind, mehr als 120 Tage dauert.24
+der Aufenthalt mehr als 90 Tage beziehungsweise, wenn die Voraussetzungen von Absatz 2 erfüllt sind, mehr als 120 Tage dauert.26
 
 oder
 
@@ -516,14 +525,17 @@ EFTA-
 
 Ausländer, die innerhalb von zwölf Monaten insgesamt längstens vier Monate in der
 Schweiz erwerbstätig sind, sofern:
+a.
 
-20
-21
 22
 23
 24
+25
+26
 
 8
+
+die Dauer und der Zweck des Aufenthaltes von vornherein feststehen; und
 
 Eingefügt durch Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5959).
@@ -536,51 +548,47 @@ Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-142.201
-
-a.
-
-die Dauer und der Zweck des Aufenthaltes von vornherein feststehen; und
-
 b.
+
+142.201
 
 die Zahl der kurzfristig beschäftigten Ausländerinnen und Ausländer nur in
 begründeten Ausnahmefällen einen Viertel des gesamten Personalbestandes
 im Betrieb überschreitet.
 
-Art. 2025
+Art. 2027
 
-Höchstzahlen für Aufenthaltsbewilligungen26
+Höchstzahlen für Aufenthaltsbewilligungen28
 
-1 Für Ausländerinnen und Ausländer, die nicht vom Geltungsbereich des FZA27 oder
+1 Für Ausländerinnen und Ausländer, die nicht vom Geltungsbereich des FZA29 oder
 
-des EFTA-Übereinkommens28 erfasst werden, können die Kantone Aufenthaltsbewilligungen im Rahmen der Höchstzahlen nach Anhang 2 Ziffer 1 Buchstabe a
-erteilen.29
+des EFTA-Übereinkommens30 erfasst werden, können die Kantone Aufenthaltsbewilligungen im Rahmen der Höchstzahlen nach Anhang 2 Ziffer 1 Buchstabe a
+erteilen.31
 2 Die Höchstzahl für den Bund ist in Anhang 2 Ziffer 1 Buchstabe b aufgeführt. Sie
 
 dient dem Ausgleich der wirtschaftlichen und arbeitsmarktlichen Bedürfnisse zwischen den Kantonen.
 3 Das SEM kann die Höchstzahl des Bundes auf Gesuch hin unter den Kantonen
 
 aufteilen. Es berücksichtigt dabei die Bedürfnisse der Kantone und das gesamtwirtschaftliche Interesse während der in Anhang 2 festgesetzten Kontingentsperiode.
-Art. 20a30
+Art. 20a32
 
 Höchstzahlen für Aufenthaltsbewilligungen
 für Staatsangehörige aus Mitgliedstaaten der EU oder der EFTA
 (Dienstleistungserbringer)
 
 Für Staatsangehörige aus Mitgliedstaaten der EU oder der EFTA sowie für Personen
-nach Artikel 2 Absatz 3 der Verordnung vom 22. Mai 200231 über die Einführung
+nach Artikel 2 Absatz 3 der Verordnung vom 22. Mai 200233 über die Einführung
 des freien Personenverkehrs können die Kantone Aufenthaltsbewilligungen im
-Rahmen der Höchstzahlen nach Anhang 2 Ziffern 4 und 5 erteilen, wenn:32
+Rahmen der Höchstzahlen nach Anhang 2 Ziffern 4 und 5 erteilen, wenn:34
 
-25
-26
 27
 28
 29
 30
 31
 32
+33
+34
 
 a.
 
@@ -614,7 +622,7 @@ Migration
 Keine Anrechnung an die Höchstzahlen
 (Art. 20 AuG)
 
-Eine Anrechnung an die Höchstzahlen (Art. 19–20a) erfolgt nicht, wenn die Ausländerin oder der Ausländer:33
+Eine Anrechnung an die Höchstzahlen (Art. 19–20a) erfolgt nicht, wenn die Ausländerin oder der Ausländer:35
 a.
 
 auf die bewilligte Erwerbstätigkeit in der Schweiz verzichtet;
@@ -645,7 +653,7 @@ Diese Dokumente müssen Angaben zur Dauer der Erwerbstätigkeit, zu den Anstellu
 2. Abschnitt: Aus- und Weiterbildung
 Art. 23
 
-Voraussetzungen für die Aus- und Weiterbildung34
+Voraussetzungen für die Aus- und Weiterbildung36
 (Art. 27 AuG)
 
 1 Die
@@ -653,8 +661,8 @@ Voraussetzungen für die Aus- und Weiterbildung34
 notwendigen finanziellen Mittel für eine Aus- und Weiterbildung können
 namentlich belegt werden durch:
 
-33
-34
+35
+36
 
 10
 
@@ -667,6 +675,10 @@ b.
 die Bestätigung einer in der Schweiz zugelassenen Bank über ausreichende
 Vermögenswerte der Gesuchstellerin oder des Gesuchstellers;
 
+c.
+
+die verbindliche Zusicherung von ausreichenden Stipendien oder Ausbildungsdarlehen.
+
 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5959).
 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
@@ -674,22 +686,18 @@ Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-c.
-
 142.201
-
-die verbindliche Zusicherung von ausreichenden Stipendien oder Ausbildungsdarlehen.
 
 2 Die persönlichen Voraussetzungen (Art. 27 Abs. 1 Bst. d AuG) sind namentlich
 
 erfüllt, wenn keine früheren Aufenthalte und Gesuchsverfahren oder keine anderen
 Umstände darauf hinweisen, dass die angestrebte Aus- oder Weiterbildung lediglich
 dazu dient, die allgemeinen Vorschriften über die Zulassung und den Aufenthalt von
-Ausländerinnen und Ausländern zu umgehen.35
+Ausländerinnen und Ausländern zu umgehen.37
 3 Aus- oder Weiterbildungen werden in der Regel für längstens acht Jahre bewilligt.
 
 Ausnahmen sind möglich, wenn sie einer zielgerichteten Aus- oder Weiterbildung
-dienen.36
+dienen.38
 4 Die Ausübung einer Erwerbstätigkeit richtet sich nach den Artikeln 3840.
 
 Art. 24
@@ -717,9 +725,6 @@ Art. 25
 55 Jahre.
 2 Besondere persönliche Beziehungen zur Schweiz liegen insbesondere vor, wenn:
 
-35
-36
-
 a.
 
 längere frühere Aufenthalte in der Schweiz, namentlich Ferien, Ausbildung
@@ -729,6 +734,13 @@ b.
 
 enge Beziehungen zu nahen Verwandten in der Schweiz bestehen (Eltern,
 Kinder, Enkelkinder oder Geschwister).
+
+3 Im In- oder Ausland darf mit Ausnahme der Verwaltung des eigenen Vermögens
+
+keine Erwerbstätigkeit ausgeübt werden.
+
+37
+38
 
 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5959).
@@ -741,14 +753,11 @@ Fassung gemäss Ziff. I der V vom 4. Dez. 2009, in Kraft seit 1. Jan. 2010
 
 Migration
 
-3 Im In- oder Ausland darf mit Ausnahme der Verwaltung des eigenen Vermögens
-
-keine Erwerbstätigkeit ausgeübt werden.
 4 Die notwendigen finanziellen Mittel liegen vor, wenn sie den Betrag übersteigen,
 
 der einen Schweizer oder eine Schweizerin und allenfalls seine oder ihre Familienangehörigen zum Bezug von Ergänzungsleistungen nach dem Bundesgesetz vom
-6. Oktober 200637 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung berechtigt.38
+6. Oktober 200639 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
+Invalidenversicherung berechtigt.40
 
 4. Abschnitt: Abweichungen von den Zulassungsvoraussetzungen
 Art. 26
@@ -782,7 +791,7 @@ Familienangehörige mit Anspruch auf Erwerbstätigkeit
 (Art. 46 AuG)
 
 Ehegatten und Kinder mit Anspruch auf die Ausübung einer Erwerbstätigkeit können diese ohne zusätzliches Bewilligungsverfahren aufnehmen.
-Art. 2839
+Art. 2841
 Art. 29
 
 Ausländische Kinder von Schweizerinnen und Schweizern
@@ -792,9 +801,12 @@ Ausländische Kinder von Schweizerinnen und Schweizern
 
 Bestimmungen über den Familiennachzug nach Artikel 42 AuG berufen können,
 kann eine Aufenthaltsbewilligung erteilt werden, wenn die Möglichkeit der Wiedereinbürgerung oder der erleichterten Einbürgerung im Sinne von Artikel 21 Absatz 2,
-37
-38
+31b Absatz 1, 58a Absätze 1 und 3 und 58c Absatz 2 Bürgerrechtsgesetz vom
+29. September 195242 (BüG) besteht.
 39
+40
+41
+42
 
 12
 
@@ -803,13 +815,12 @@ Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
 (AS 2013 4371).
 Aufgehoben durch Ziff. I der V vom 4. Dez. 2009, mit Wirkung seit 1. Jan. 2010
 (AS 2009 6413).
+SR 141.0
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
 
-31b Absatz 1, 58a Absätze 1 und 3 und 58c Absatz 2 Bürgerrechtsgesetz vom
-29. September 195240 (BüG) besteht.
 2 Die Ausübung einer Erwerbstätigkeit kann bewilligt werden, wenn die Vorausset-
 
 zungen von Artikel 31 Absatz 3 oder 4 erfüllt sind.
@@ -821,7 +832,7 @@ Ehemalige Schweizerinnen und Schweizer
 1 An
 
 Personen, die aus dem Schweizer Bürgerrecht entlassen wurden (Art. 23
-BüG41), kann eine Aufenthaltsbewilligung erteilt werden, wenn sie mit der Schweiz
+BüG43), kann eine Aufenthaltsbewilligung erteilt werden, wenn sie mit der Schweiz
 eng verbunden sind.
 2 Die Ausübung einer Erwerbstätigkeit kann bewilligt werden, wenn die Vorausset-
 
@@ -829,7 +840,7 @@ zungen von Artikel 31 Absätze 3 oder 4 erfüllt sind.
 3 Für Personen, deren Bürgerrecht gestützt auf Artikel 41 des BüG nichtig erklärt
 
 oder gestützt auf Artikel 48 des BüG entzogen wurde, gelten die allgemeinen Zulassungsvoraussetzungen des AuG.
-Art. 30a42
+Art. 30a44
 
 Berufliche Grundbildung
 (Art. 30 Abs. 1 Bst. b AuG; Art. 14 AsylG)
@@ -872,11 +883,9 @@ die Voraussetzungen nach Artikel 31 erfüllt sind.
 
 bewilligung erteilt werden, wenn sie die Voraussetzungen nach Artikel 31 erfüllen.
 
-40
-41
-42
+43
+44
 
-SR 141.0
 SR 141.0
 Eingefügt durch Ziff. I der V vom 7. Dez. 2012, in Kraft seit 1. Febr. 2013
 (AS 2012 7267).
@@ -968,8 +977,6 @@ berücksichtigen:
 
 14
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
 a.
 
 bedeutende kulturelle Anliegen;
@@ -977,6 +984,8 @@ bedeutende kulturelle Anliegen;
 b.
 
 staatspolitische Gründe;
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
 
@@ -1017,7 +1026,7 @@ sie nachweisen können, dass sie ein Engagement für mindestens vier aufeinander
 c.
 
 ihre Vermittlung durch eine Agentur erfolgt, die nach dem Bundesgesetz
-vom 6. Oktober 198943 über die Arbeitsvermittlung und den Personalverleih
+vom 6. Oktober 198945 über die Arbeitsvermittlung und den Personalverleih
 (AVG) zur Vermittlung von Arbeitnehmerinnen und Arbeitnehmern berechtigt ist.
 
 2 Unabhängig von den in Anhang 1 festgelegten Höchstzahlen können die Kantone
@@ -1034,8 +1043,11 @@ durch eine andere Person, die aus dem Ausland einreist, wird nur bewilligt, wenn
 durch die Arbeitgeberin oder den Arbeitgeber der Nachweis erbracht wird, dass die
 ursprünglich vorgesehene Person vor ihrer Einreise in die Schweiz auf den Stellenantritt verzichtet hat und wenn das Ersatzgesuch vor dem geplanten Datum der
 Aufnahme der Arbeit eingereicht worden ist.
+5 Die kantonalen Ausländerbehörden (Art. 88 Abs. 1) legen gemäss den Weisungen
 
-43
+des SEM die Höchstzahl von Cabaret-Tänzerinnen und - Tänzern pro Betrieb fest.
+
+45
 
 SR 823.11
 
@@ -1045,9 +1057,6 @@ SR 823.11
 
 Migration
 
-5 Die kantonalen Ausländerbehörden (Art. 88 Abs. 1) legen gemäss den Weisungen
-
-des SEM die Höchstzahl von Cabaret-Tänzerinnen und - Tänzern pro Betrieb fest.
 Sie kontrollieren die festgelegten Lohn- und Arbeitsbedingungen sowie die bedarfsgerechte Wohnung nach Artikel 24 AuG.
 6 Das SEM ist zuständig für die Genehmigung der Höchstzahlen für Betriebe, die
 
@@ -1055,7 +1064,7 @@ mehr als sechs Cabaret-Tänzerinnen und -Tänzer anstellen.
 Art. 35
 
 Erholungs- und Bedenkzeit für Opfer sowie Zeuginnen und Zeugen
-von Menschenhandel44
+von Menschenhandel46
 (Art. 30 Abs. 1 Bst. e AuG)
 
 1 Bestehen begründete Hinweise, dass es sich bei einer Ausländerin oder einem
@@ -1066,20 +1075,13 @@ Zeugen von Menschenhandel handelt, so gewährt die kantonale Ausländerbehörde
 Person erholen kann und einen Entscheid über die weitere Zusammenarbeit mit den
 Behörden treffen muss. Während dieser Zeitspanne wird von ausländerrechtlichen
 Vollzugshandlungen abgesehen. Die Dauer der von der kantonalen Behörde angesetzten Erholungs- und Bedenkzeit richtet sich nach den Bedürfnissen im Einzelfall;
-sie beträgt mindestens 30 Tage.45
+sie beträgt mindestens 30 Tage.47
 2 Die Erholungs- und Bedenkzeit endet bereits vor Ablauf der angesetzten Frist,
 
 wenn die betroffene Person ihre Bereitschaft zur Zusammenarbeit mit den Behörden
 bekundet und bestätigt, alle Verbindungen zu den verdächtigten Tätern abgebrochen
-zu haben.46
-3 Die Erholungs- und Bedenkzeit endet zudem, wenn die betroffene Person:47
-
-44
-45
-46
-47
-
-16
+zu haben.48
+3 Die Erholungs- und Bedenkzeit endet zudem, wenn die betroffene Person:49
 
 a.
 
@@ -1100,6 +1102,24 @@ d.
 in schwerwiegender Weise gegen die öffentliche Sicherheit und Ordnung
 verstösst.
 
+Art. 36
+
+Aufenthalt von Opfern und Zeuginnen und Zeugen von
+Menschenhandel
+(Art. 30 Abs. 1 Bst. e AuG)
+
+1 Die
+
+für die polizeilichen Ermittlungen oder ein Gerichtsverfahren zuständigen
+Behörden teilen der kantonalen Ausländerbehörde (Art. 88 Abs. 1) vor Ablauf der
+
+46
+47
+48
+49
+
+16
+
 Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
 Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
 Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
@@ -1111,25 +1131,14 @@ Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Art. 36
-
 142.201
 
-Aufenthalt von Opfern und Zeuginnen und Zeugen von
-Menschenhandel
-(Art. 30 Abs. 1 Bst. e AuG)
-
-1 Die
-
-für die polizeilichen Ermittlungen oder ein Gerichtsverfahren zuständigen
-Behörden teilen der kantonalen Ausländerbehörde (Art. 88 Abs. 1) vor Ablauf der
 Bedenkzeit (Art. 35) mit, ob und wie lange eine weitere Anwesenheit erforderlich
 ist.
-
 2 Die Ausländerbehörde des Kantons, in dem die Tat begangen wurde, erteilt für die
 
 voraussichtliche Dauer der polizeilichen Ermittlung oder des Gerichtsverfahrens
-eine Kurzaufenthaltsbewilligung. Werden in mehreren Kantonen polizeiliche Ermittlungen durchgeführt, so ist jener Kanton für die Erteilung der Kurzaufenthaltsbewilligung zuständig, in dem sich die Person zuletzt aufgehalten hat.48
+eine Kurzaufenthaltsbewilligung. Werden in mehreren Kantonen polizeiliche Ermittlungen durchgeführt, so ist jener Kanton für die Erteilung der Kurzaufenthaltsbewilligung zuständig, in dem sich die Person zuletzt aufgehalten hat.50
 3 Die Bewilligung kann aus den in Artikel 35 Absatz 3 genannten Gründen wider-
 
 rufen oder nicht verlängert werden.
@@ -1154,7 +1163,7 @@ Aufenthalt im Rahmen des Ermittlungs- und Gerichtsverfahrens, muss die betroffen
 
 licher Härtefall vorliegt (Art. 31). Die besondere Situation von Opfern sowie Zeuginnen und Zeugen von Menschenhandel ist zu berücksichtigen. Vorbehalten bleibt
 die Anordnung einer vorläufigen Aufnahme (Art. 83 AuG).
-Art. 36a49
+Art. 36a51
 
 Aufenthalt von Ausländerinnen und Ausländern im Rahmen des
 ausserprozessualen Zeugenschutzes
@@ -1165,12 +1174,21 @@ ausserprozessualen Zeugenschutzes
 schutzes eine Aufenthaltsbewilligung erteilt:
 a.
 
-48
-49
-50
-
 bei Vorliegen eines rechtskräftigen Entscheides über die Durchführung eines
-Zeugenschutzprogramms nach Artikel 8 des Bundesgesetzes vom 23. Dezember 201150 über den ausserprozessualen Zeugenschutz (ZeugSG); oder
+Zeugenschutzprogramms nach Artikel 8 des Bundesgesetzes vom 23. Dezember 201152 über den ausserprozessualen Zeugenschutz (ZeugSG); oder
+
+b.
+
+bei Vorliegen einer Vereinbarung über die Übernahme einer zu schützenden
+Person aus dem Ausland nach Artikel 28 ZeugSG.
+
+2 Zuständig für die Erteilung der Aufenthaltsbewilligung an Ausländerinnen und
+
+Ausländer im Rahmen des ausserprozessualen Zeugenschutzes ist die Ausländerbehörde des Kantons, in dem die Ausländerin oder der Ausländer untergebracht
+wird. Die Erteilung erfolgt nach Rücksprache mit der Zeugenschutzstelle.
+50
+51
+52
 
 Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
 Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
@@ -1181,17 +1199,9 @@ SR 312.2
 17
 
 142.201
-b.
 
 Migration
 
-bei Vorliegen einer Vereinbarung über die Übernahme einer zu schützenden
-Person aus dem Ausland nach Artikel 28 ZeugSG.
-
-2 Zuständig für die Erteilung der Aufenthaltsbewilligung an Ausländerinnen und
-
-Ausländer im Rahmen des ausserprozessualen Zeugenschutzes ist die Ausländerbehörde des Kantons, in dem die Ausländerin oder der Ausländer untergebracht
-wird. Die Erteilung erfolgt nach Rücksprache mit der Zeugenschutzstelle.
 3 Die Ausübung einer Erwerbstätigkeit kann bewilligt werden, wenn die Vorausset-
 
 zungen nach Artikel 31 Absatz 3 oder 4 erfüllt sind.
@@ -1253,10 +1263,6 @@ absolvieren, kann eine Erwerbstätigkeit im Rahmen eines obligatorischen Praktik
 
 18
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 a.
 
 die Erwerbstätigkeit die Hälfte der gesamten Ausbildungsdauer nicht überschreitet;
@@ -1273,7 +1279,11 @@ d.
 
 die Gesuchstellerin oder der Gesuchsteller über eine bedarfsgerechte Wohnung nach Artikel 24 AuG verfügt.
 
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
 Art. 40
+
+142.201
 
 Erwerbstätigkeit während der Weiterbildung an einer Hochschule
 oder Fachhochschule
@@ -1332,14 +1342,9 @@ Stagiaires
 1 Das Verfahren und die Bewilligungserteilung richten sich nach den Stagiaires-
 
 Abkommen und zwischenstaatlichen Verwaltungsvereinbarungen.
+2 Das SEM kann, zulasten der in den Stagiaires-Abkommen vereinbarten Höchstzah-
 
-19
-
-142.201
-
-Migration
-
-2 Das SEM kann, zulasten der in den Stagiaires-Abkommen vereinbarten Höchstzahlen, für Aufenthalte von höchstens 18 Monaten Verfügungen für Bewilligungen an
+len, für Aufenthalte von höchstens 18 Monaten Verfügungen für Bewilligungen an
 Stagiaires erlassen.
 3 Stagiairesbewilligungen können aufgrund einer Verfügung des SEM im Rahmen
 
@@ -1352,6 +1357,13 @@ Zulassung für besondere internationale Funktionen
 1 Die Zulassungsvoraussetzungen des AuG gelten für folgende Ausländerinnen und
 
 Ausländer nicht, solange sie ihre Funktion ausüben:
+
+19
+
+142.201
+
+Migration
+
 a.
 
 Angehörige diplomatischer und ständiger Missionen und konsularischer Posten, die eine vom Eidgenössischen Departement für auswärtige Angelegenheiten (EDA) ausgestellte Legitimationskarte besitzen;
@@ -1400,14 +1412,7 @@ zusammenwohnen. Sie erhalten eine vom EDA ausgestellte Legitimationskarte.
 
 die Kinder unter 21 Jahren werden für die Dauer der Funktion von Personen nach
 Absatz 1 Buchstabe c im Familiennachzug zugelassen, wenn sie mit ihnen zusammenwohnen. Sie erhalten eine vom EDA ausgestellte Legitimationskarte.
-
-20
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
 Art. 44
-
-142.201
 
 Nebenerwerbstätigkeit von Personen mit besonderen internationalen
 Funktionen
@@ -1415,6 +1420,9 @@ Funktionen
 
 Weisen die folgenden Personen einen Arbeitsvertrag oder eine verbindliche Offerte
 vor, kann ihnen eine Nebenerwerbstätigkeit bewilligt werden, solange sie ihre Funktion ausüben als:
+
+20
+
 a.
 
 Angehörige diplomatischer und ständiger Missionen und konsularischer Posten, die eine vom EDA ausgestellte Legitimationskarte besitzen;
@@ -1423,6 +1431,10 @@ b.
 
 Beamte internationaler Organisationen mit Sitz in der Schweiz, die eine vom
 EDA ausgestellte Legitimationskarte besitzen;
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
 
 c.
 
@@ -1473,13 +1485,8 @@ die Lohn- und Arbeitsbedingungen nach Artikel 22 AuG eingehalten werden;
 e.
 
 die Gesuchstellerin oder der Gesuchsteller über eine bedarfsgerechte Wohnung nach Artikel 24 AuG verfügt.
-21
 
-142.201
-
-Migration
-
-Art. 4751
+Art. 4753
 Art. 48
 
 Au-Pair-Angestellte
@@ -1487,9 +1494,20 @@ Au-Pair-Angestellte
 
 1 An Au-Pair-Angestellte können Kurzaufenthaltsbewilligungen erteilt werden, wenn:
 
+53
+
+Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
+(AS 2010 5959).
+
+21
+
+142.201
+
+Migration
+
 a.
 
-ihre Vermittlung durch eine Organisation erfolgt, die nach dem AVG52 zur
+ihre Vermittlung durch eine Organisation erfolgt, die nach dem AVG54 zur
 Vermittlung von Arbeitnehmerinnen und Arbeitnehmern berechtigt ist;
 
 b.
@@ -1537,18 +1555,11 @@ und nicht nur vorübergehender Natur (Art. 34 Abs. 5 AuG) war; und
 
 b.
 
-ihre freiwillige Ausreise aus der Schweiz nicht länger als zwei Jahre zurückliegt.53
+ihre freiwillige Ausreise aus der Schweiz nicht länger als zwei Jahre zurückliegt.55
 
 2 Die Ausübung einer unselbstständigen Erwerbstätigkeit kann bewilligt werden,
 
 wenn:
-
-51
-52
-53
-
-22
-
 a.
 
 das Gesuch eines Arbeitgebers nach Artikel 18 Buchstabe b AuG vorliegt;
@@ -1560,23 +1571,27 @@ die Lohn- und Arbeitsbedingungen nach Artikel 22 AuG eingehalten werden;
 c.
 
 die Gesuchstellerin oder der Gesuchsteller über eine bedarfsgerechte Wohnung nach Art. 24 AuG verfügt.
-Aufgehoben durch Ziff. I der V vom 3. Dez. 2010, mit Wirkung seit 1. Jan. 2011
-(AS 2010 5959).
-SR 823.11
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6273).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 Art. 50
-
-142.201
 
 Wiedereinreise nach Auslandaufenthalt zu Erwerbs- oder
 Ausbildungszwecken
 (Art. 30 Abs. 1 Bst. k AuG)
 
 An Ausländerinnen und Ausländer, die sich vorübergehend im Auftrag des Arbeitgebers oder zu Weiterbildungszwecken für höchstens vier Jahre im Ausland aufgehalten haben, können Aufenthaltsbewilligungen erteilt werden, wenn:
+54
+55
+
+22
+
+SR 823.11
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6273).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 a.
 
 die kantonale Ausländerbehörde (Art. 88 Abs. 1) vor der Ausreise die Wiedereinreise zugesichert hat;
@@ -1643,13 +1658,7 @@ der Vorrang nach Artikel 21 AuG eingehalten wird.
 2 Für Asylsuchende, die an einem Beschäftigungsprogramm teilnehmen (Art. 43
 
 AsylG), gelten die in diesem Beschäftigungsprogramm festgesetzten Bedingungen.
-
-23
-
-142.201
-Art. 5354
-
-Migration
+Art. 5356
 
 Vorläufig Aufgenommene und Schutzbedürftige
 (Art. 30 Abs. 1 Bst. l AuG)
@@ -1658,10 +1667,18 @@ Vorläufig Aufgenommene und Schutzbedürftige
 
 kann eine unselbstständige Erwerbstätigkeit bewilligt werden, wenn:
 a.
+56
 
 das Gesuch eines Arbeitgebers nach Artikel 18 Buchstabe b AuG vorliegt;
+Fassung gemäss Ziff. I der V vom 4. Dez. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 6413).
 
+23
+
+142.201
 b.
+
+Migration
 
 die Lohn- und Arbeitsbedingungen nach Artikel 22 AuG eingehalten werden.
 
@@ -1701,18 +1718,6 @@ Erneuerung
 
 res Mal erteilt werden (Art. 32 Abs. 4 AuG). Ausnahmen sind in begründeten Einzelfällen möglich, wenn es sich beispielsweise um eine jährlich wiederkehrende
 Tätigkeit handelt. Vorbehalten bleibt Absatz 2.
-
-54
-
-24
-
-Fassung gemäss Ziff. I der V vom 4. Dez. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6413).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 2 Zwischen zwei Kurzaufenthaltsbewilligungen bis zu vier Monaten nach Artikel 19
 
 Absatz 4 Buchstabe a muss sich die Ausländerin oder der Ausländer mindestens
@@ -1721,7 +1726,14 @@ zwei Monate im Ausland aufhalten.
 
 bewilligung für einen Aufenthalt als Au-Pair (Art. 48), für eine Aus- und Weiterbildung (Art. 23 und 24) oder für Stagiaires (Art. 42) erteilt werden. Ausnahmen sind
 in begründeten Einzelfällen möglich.
+
+24
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
 Art. 57
+
+142.201
 
 Aneinanderreihung
 
@@ -1775,12 +1787,6 @@ Ausnahmen sind in begründeten Einzelfällen möglich.
 das Verlängerungsgesuch eingereicht, darf sich die betroffene Person
 während des Verfahrens in der Schweiz aufhalten, sofern keine abweichende Verfügung getroffen wurde.
 
-25
-
-142.201
-
-Migration
-
 3. Abschnitt: Niederlassungsbewilligungen
 Art. 60
 
@@ -1789,7 +1795,13 @@ Erteilung der Niederlassungsbewilligung
 
 Vor Erteilung der Niederlassungsbewilligung sind das bisherige Verhalten der
 Gesuchstellerin oder des Gesuchstellers sowie der Grad der Integration zu prüfen.
+
+25
+
+142.201
 Art. 61
+
+Migration
 
 Vorzeitige Erteilung der Niederlassungsbewilligung
 (Art. 34 Abs. 3 AuG)
@@ -1813,7 +1825,7 @@ die rechtsstaatliche Ordnung und die Werte der Bundesverfassung respektiert;
 b.
 
 in der am Wohnort gesprochenen Landessprache mindestens das Referenzniveau A2 des gemeinsamen europäischen Referenzrahmens für Sprachen
-des Europarates55 erreicht; in begründeten Fällen können auch Kenntnisse
+des Europarates57 erreicht; in begründeten Fällen können auch Kenntnisse
 einer anderen Landessprache berücksichtigt werden;
 
 c.
@@ -1824,7 +1836,7 @@ den Willen zur Teilnahme am Wirtschaftsleben und zum Erwerb von Bildung bekundet
 
 gung wird der Integrationsgrad der Familienangehörigen berücksichtigt, die älter als
 zwölf Jahre sind.
-Art. 6356
+Art. 6358
 
 Gesuch um Verlängerung der Gültigkeitsdauer des Ausweises für
 die Niederlassungsbewilligung
@@ -1833,19 +1845,6 @@ die Niederlassungsbewilligung
 Der Ausweis für Personen mit Niederlassungsbewilligung muss spätestens 14 Tage
 vor Ablauf der Laufzeit der kantonalen Ausländerbehörde (Art. 88 Abs. 1) zur
 Verlängerung vorgelegt oder abgegeben werden. Die Verlängerung erfolgt frühestens drei Monate vor Ablauf der Laufzeit; Ausnahmen sind in begründeten Einzelfällen möglich.
-
-55
-56
-
-26
-
-www.coe.int/T/DG4/Portfolio/?L=E&M=/main_pages/levels.html
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6273).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
 
 4. Abschnitt:
 Erwerbstätige Asylsuchende, vorläufig Aufgenommene,
@@ -1856,6 +1855,18 @@ Stellenwechsel
 (Art. 30 Abs. 1 Bst. l AuG und Art. 43 AsylG)
 
 1 Der Stellenwechsel von Asylsuchenden (Art. 52) kann bewilligt werden, wenn:
+57
+58
+
+26
+
+http://www.coe.int/t/dg4/education/elp/Default_EN.asp
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6273).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
 
 a.
 
@@ -1901,15 +1912,9 @@ bewilligungspflichtiger Kantonswechsel vor.
 oder Niederlassungsbewilligung benötigen für vorübergehende Aufenthalte in einem
 anderen Kanton bis zu drei Monaten im Kalenderjahr keine Bewilligung, und eine
 Anmeldung ist nicht erforderlich (Art. 37 Abs. 4 AuG). Die Regelung des Wochenaufenthalts richtet sich nach Artikel 16.
-
-27
-
-142.201
 Art. 68
 
-Migration
-
-Aufenthalt ohne Kantonswechsel57
+Aufenthalt ohne Kantonswechsel59
 
 1 Hält sich eine Ausländerin oder ein Ausländer zur medizinischen Behandlung oder
 
@@ -1917,8 +1922,19 @@ Betreuung ausserhalb des Bewilligungskantons auf (zum Beispiel in Spitälern, He
 nicht als Kantonswechsel.
 2 Gleiches gilt für Ausländerinnen und Ausländer, die in Anwendung von Artikel 36
 
-Absatz 2 für die voraussichtliche Dauer der polizeilichen Ermittlung oder des Gerichtsverfahrens eine Kurzaufenthaltsbewilligung erhalten und sich ausserhalb des
-Bewilligungskantons aufhalten.58
+Absatz 2 für die voraussichtliche Dauer der polizeilichen Ermittlung oder des Ge59
+
+Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
+Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
+
+27
+
+142.201
+
+Migration
+
+richtsverfahrens eine Kurzaufenthaltsbewilligung erhalten und sich ausserhalb des
+Bewilligungskantons aufhalten.60
 Art. 69
 
 Zuständigkeit bei einer Vormundschaft
@@ -1933,8 +1949,8 @@ Strafvollzug, Massnahmenvollzug und zivilrechtliche Unterbringung
 Ausländerinnen und Ausländer im Bewilligungskanton oder in einem
 anderen Kanton in ein Untersuchungsgefängnis oder in eine Strafanstalt eingewiesen
 oder befinden sie sich im stationären oder ambulanten Massnahmenvollzug nach den
-Artikeln 59–61, 63 oder 64 des Strafgesetzbuches59 oder werden sie in einer Anstalt
-nach Artikel 397a des Zivilgesetzbuchs60 untergebracht, so bleibt die bisherige
+Artikeln 59–61, 63 oder 64 des Strafgesetzbuches61 oder werden sie in einer Anstalt
+nach Artikel 397a des Zivilgesetzbuchs62 untergebracht, so bleibt die bisherige
 Bewilligung bis zur ihrer Entlassung gültig.
 2 Das Anwesenheitsverhältnis ist spätestens auf den Zeitpunkt der bedingten oder
 
@@ -1943,7 +1959,7 @@ Unterbringung neu zu regeln. Besteht die Möglichkeit, die betroffene Person zum
 Vollzug eines Strafurteils in den Heimatstaat zu überstellen, ist sofort über das
 Anwesenheitsverhältnis zu entscheiden.
 
-5. Kapitel:61 Ausländerausweis
+5. Kapitel:63 Ausländerausweis
 Art. 71
 
 Ausländerausweise nach Artikel 41 Absatz 1 AuG
@@ -1954,16 +1970,20 @@ Ausländerinnen und Ausländer, die einer Bewilligungspflicht unterstehen,
 erhalten einen Ausländerausweis nach Artikel 41 Absatz 1 AuG. Diese Ausweise
 gelten als Bestätigung für eine Kurzaufenthaltsbewilligung (Ausweis L), eine Aufenthaltsbewilligung (Ausweis B) oder eine Niederlassungsbewilligung (Ausweis C).
 
-57
-58
-59
+2 Der Bewilligungspflicht unterstehende Ausländerinnen und Ausländer, die inner-
+
+halb eines Zeitraums von zwölf Monaten während höchstens vier Monaten eine
+Erwerbstätigkeit ausüben (Art. 12 Abs. 1), erhalten anstelle eines Ausländerausweises eine Einreiseerlaubnis.
+3 Cabaret-Tänzerinnen und -Tänzer (Art. 34) sowie monatlich engagierte Künstlerinnen und Künstler und Musikerinnen und Musiker (Art. 19 Abs. 4 Bst. b) erhalten
+zur Regelung ihres Aufenthalts unabhängig von der Aufenthaltsdauer eine Arbeitsbestätigung und einen Ausländerausweis, sofern das Engagement länger als drei
+Monate dauert.
 60
 61
+62
+63
 
 28
 
-Fassung gemäss Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
-Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
 Eingefügt durch Anhang Ziff. 2 der V vom 7. Nov. 2012 über den ausserprozessualen
 Zeugenschutz, in Kraft seit 1. Jan. 2013 (AS 2012 6731).
 SR 311.0
@@ -1973,17 +1993,9 @@ Fassung gemäss Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-142.201
-
-2 Der Bewilligungspflicht unterstehende Ausländerinnen und Ausländer, die inner-
-
-halb eines Zeitraums von zwölf Monaten während höchstens vier Monaten eine
-Erwerbstätigkeit ausüben (Art. 12 Abs. 1), erhalten anstelle eines Ausländerausweises eine Einreiseerlaubnis.
-3 Cabaret-Tänzerinnen und -Tänzer (Art. 34) sowie monatlich engagierte Künstlerinnen und Künstler und Musikerinnen und Musiker (Art. 19 Abs. 4 Bst. b) erhalten
-zur Regelung ihres Aufenthalts unabhängig von der Aufenthaltsdauer eine Arbeitsbestätigung und einen Ausländerausweis, sofern das Engagement länger als drei
-Monate dauert.
-
 Art. 71a
+
+142.201
 
 Weitere Ausländerausweise
 
@@ -2014,7 +2026,7 @@ e.
 Personen, die die Personen nach Absatz 2 begleiten und:
 1. in den Genuss von Vorrechten, Immunitäten und Erleichterungen
 kommen,
-2. nach Artikel 22 der Gaststaatverordnung vom 7. Dezember 200762
+2. nach Artikel 22 der Gaststaatverordnung vom 7. Dezember 200764
 (V-GSG) einen erleichterten Zugang zum schweizerischen Arbeitsmarkt erhalten, und
 3. tatsächlich eine Erwerbstätigkeit auf dem schweizerischen Arbeitsmarkt
 ausüben (Ausweis Ci).
@@ -2030,19 +2042,13 @@ Nicht biometrischer Ausländerausweis
 
 biometrische Ausländerausweise:
 
-62
-
-SR 192.121
-
-29
-
-142.201
-
-Migration
+64
+65
+66
 
 a.
 
-den Staatsangehörigen der Mitgliedstaaten der EFTA und den Staatsangehörigen der Vertragsstaaten des Abkommens vom 21. Juni 199963 zwischen
+den Staatsangehörigen der Mitgliedstaaten der EFTA und den Staatsangehörigen der Vertragsstaaten des Abkommens vom 21. Juni 199965 zwischen
 der Schweizerischen Eidgenossenschaft einerseits und der Europäischen
 Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit
 (FZA);
@@ -2056,11 +2062,22 @@ entsandt wurden;
 
 c.
 
-den Personen nach Artikel 71a Absatz 1.64
+den Personen nach Artikel 71a Absatz 1.66
+
+SR 192.121
+SR 0.142.112.681
+Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+
+29
+
+142.201
+
+Migration
 
 2 Bei der Legitimationskarte, die den Personen mit Vorrechten, Immunitäten und
 
-Erleichterungen vom EDA nach Artikel 17 Absatz 1 V-GSG65 ausgestellt wird,
+Erleichterungen vom EDA nach Artikel 17 Absatz 1 V-GSG67 ausgestellt wird,
 handelt es sich um einen nicht biometrischen Ausländerausweis.
 3 Ein
 
@@ -2078,8 +2095,8 @@ Art. 71c
 
 Biometrischer Ausländerausweis
 
-In Einklang mit der Verordnung (EG) Nr. 1030/200266 ist der biometrische Ausländerausweis mit einem Datenchip ausgerüstet, der ein Gesichtsbild, zwei Fingerabdrücke sowie die im maschinenlesbaren Bereich eingetragenen Daten zur Inhaberin oder zum Inhaber enthält.
-Art. 71d67
+In Einklang mit der Verordnung (EG) Nr. 1030/200268 ist der biometrische Ausländerausweis mit einem Datenchip ausgerüstet, der ein Gesichtsbild, zwei Fingerabdrücke sowie die im maschinenlesbaren Bereich eingetragenen Daten zur Inhaberin oder zum Inhaber enthält.
+Art. 71d69
 
 Empfängerinnen und Empfänger des biometrischen
 Ausländerausweises
@@ -2087,33 +2104,8 @@ Ausländerausweises
 1 Staatsangehörige von Staaten, die nicht Mitgliedstaaten der EU oder der EFTA
 
 sind, erhalten einen biometrischen Ausländerausweis, mit Ausnahme von Arbeitnehmerinnen und Arbeitnehmern, die von einem Unternehmen mit Sitz in einem
-Mitgliedstaat der EFTA oder einem Vertragsstaat des FZA68 für mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz entsandt wurden, sowie
+Mitgliedstaat der EFTA oder einem Vertragsstaat des FZA70 für mehr als 90 Arbeitstage innerhalb eines Kalenderjahres in die Schweiz entsandt wurden, sowie
 Personen nach Artikel 71a Absatz 1.
-
-63
-64
-65
-66
-
-67
-68
-
-30
-
-SR 0.142.112.681
-Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 3683).
-SR 192.121
-Verordnung (EG) Nr. 1030/2002 des Rates vom 13. Juni 2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatenangehörige, ABl. L 157 vom 15.6.2002, S. 1;
-zuletzt geändert durch Verordnung (EG) Nr. 380/2008, ABl. L 115 vom 29.4.2008, S. 1.
-Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
-(AS 2013 3683).
-SR 0.142.112.681
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 2 Staatsangehörige von Staaten, die Mitgliedstaat der EU, aber nicht Vertragsstaat
 
 des FZA sind, erhalten einen biometrischen Ausländerausweis mit der Anmerkung
@@ -2128,14 +2120,35 @@ eines EU- oder EFTA-Mitgliedstaates, die Gebrauch von ihrem Recht auf Freizügig
 Anmerkung «Familienmitglied eines Bürgers der EU/EFTA».
 5 Staatsangehörige nach Absatz 4, die gestützt auf Anhang I Artikel 4 FZA oder
 
-Anhang K Anlage 1 Artikel 4 des Übereinkommens vom 4. Januar 196069 zur Errichtung der Europäischen Freihandelsassoziation ein Verbleiberecht erwerben,
+Anhang K Anlage 1 Artikel 4 des Übereinkommens vom 4. Januar 196071 zur Errichtung der Europäischen Freihandelsassoziation ein Verbleiberecht erwerben,
+67
+68
+
+69
+70
+71
+
+30
+
+SR 192.121
+Verordnung (EG) Nr. 1030/2002 des Rates vom 13. Juni 2002 zur einheitlichen Gestaltung des Aufenthaltstitels für Drittstaatenangehörige, ABl. L 157 vom 15.6.2002, S. 1;
+zuletzt geändert durch Verordnung (EG) Nr. 380/2008, ABl. L 115 vom 29.4.2008, S. 1.
+Fassung gemäss Ziff. I der V vom 13. Nov. 2013, in Kraft seit 1. Dez. 2013
+(AS 2013 3683).
+SR 0.142.112.681
+SR 0.632.31
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 erhalten einen biometrischen Ausländerausweis mit der Anmerkung «persönliches
 Verbleiberecht» ergänzend zur Anmerkung «Familienmitglied eines Bürgers der
 EU/EFTA». Beim Tod der oder des EU/EFTA-Staatsangehörigen erhalten sie einen
 biometrischen Ausländerausweis, der lediglich die Anmerkung «persönliches Verbleiberecht» enthält.
 6 Staatsangehörige nach den Absätzen 1 und 4, die entweder Inhaberinnen oder
 
-Inhaber einer nicht biometrischen, nach dem 12. Dezember 2008 gemäss den Anforderungen der Verordnung (EG) Nr. 1030/200270 ausgestellten Karte oder eines
+Inhaber einer nicht biometrischen, nach dem 12. Dezember 2008 gemäss den Anforderungen der Verordnung (EG) Nr. 1030/200272 ausgestellten Karte oder eines
 anderen Dokuments in Papierform sind, können diese Karte oder dieses Dokument
 bis zum Ablauf der Gültigkeit behalten.
 Art. 71e
@@ -2160,20 +2173,6 @@ grafie vorzulegen. Die ausstellende Behörde überprüft, ob die Fotografie die 
 in Form des flachen Abdrucks des linken und des rechten Zeigefingers. Bei Fehlen
 eines Zeigefingers, ungenügender Qualität des Fingerabdrucks oder Verletzungen
 der Fingerkuppe wird ersatzweise zuerst der flache Abdruck des Mittelfingers und
-69
-70
-
-SR 0.632.31
-Verordnung (EG) Nr. 1030/2002 des Rates vom 13. Juni 2002 zur einheitlichen
-Gestaltung des Aufenthaltstitels für Drittstaatenangehörige, Fassung gemäss ABl. L 157
-vom 15.6.2002, S. 1.
-
-31
-
-142.201
-
-Migration
-
 ergänzend dazu jener des Ringfingers oder des Daumens erfasst. Können die Fingerabdrücke der einen Hand nicht erfasst werden, werden zwei Fingerabdrücke der
 anderen Hand erfasst.
 5 Die Fingerabdrücke werden ab dem Alter von sechs Jahren erfasst.
@@ -2193,10 +2192,22 @@ Persönliche Vorsprache bei der Behörde
 
 der ersten Ausstellung des Ausländerausweises muss die gesuchstellende
 Person persönlich bei der ausstellenden Behörde vorsprechen. Die Kantone können
+
+72
+
+Verordnung (EG) Nr. 1030/2002 des Rates vom 13. Juni 2002 zur einheitlichen
+Gestaltung des Aufenthaltstitels für Drittstaatenangehörige, Fassung gemäss ABl. L 157
+vom 15.6.2002, S. 1.
+
+31
+
+142.201
+
+Migration
+
 vorsehen, dass die Gesuche um Ausstellung eines Ausländerausweises bei der
 Wohngemeinde gestellt werden. In diesem Fall muss die gesuchstellende Person bei
 der Gemeinde persönlich vorsprechen.
-
 2 Die
 
 ausstellende Behörde kann Gesuchstellerinnen und Gesuchsteller, die an
@@ -2230,13 +2241,6 @@ Vorweisung und Entzug des Ausländerausweises
 1 Alle Ausländerinnen und Ausländer sind verpflichtet, den Behörden den Auslän-
 
 derausweis auf Verlangen sofort vorzuweisen oder abzugeben. Ist dies nicht möglich, so wird dafür eine angemessene Frist festgelegt.
-
-32
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 2 Die zuständige Ausländerbehörde kann den Ausländerausweis entziehen, wenn die
 
 Voraussetzungen für den Aufenthalt nicht mehr erfüllt sind.
@@ -2248,6 +2252,9 @@ Lesen der Fingerabdrücke
 
 unternehmen und die Flughafenbetreiber, die bei der Kontrolle der Flugpassagiere
 vor dem Einsteigen zum Lesen der auf dem Datenchip gespeicherten Fingerabdrücke berechtigt sind; dabei stützt es sich auf folgende Kriterien:
+
+32
+
 a.
 
 das für bestimmte Flüge oder Abflugsorte beobachtete Risiko illegaler Migration;
@@ -2260,7 +2267,11 @@ c.
 
 die Zuverlässigkeit der von Staaten ausserhalb der EU oder der EFTA ausgestellten Reise- und Identitätsdokumente;
 
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
 d.
+
+142.201
 
 die Beobachtung betrügerischer Verhaltensweisen oder neuer Vorgehensweisen, die das Lesen der Fingerabdrücke erfordern.
 
@@ -2281,7 +2292,7 @@ c.
 
 den Unternehmen und Betreibern nach Absatz 1.
 
-5a. Kapitel:71
+5a. Kapitel:73
 Stelle zur Ausfertigung des biometrischen Ausländerausweises
 Art. 72b
 
@@ -2292,18 +2303,6 @@ Nachweis des guten Rufes
 Ausländerausweises betrauten Stelle kann das SEM nach Artikel 41b AuG neben der
 Anordnung einer Personensicherheitsprüfung namentlich die folgenden Unterlagen
 von natürlichen oder von juristischen Personen oder deren Organen einfordern:
-
-71
-
-Eingefügt durch Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
-(AS 2011 99).
-
-33
-
-142.201
-
-Migration
-
 a.
 
 Auszug aus dem Zentralstrafregister;
@@ -2338,6 +2337,17 @@ von Personen einverlangen, deren direkte oder indirekte Beteiligung weniger als
 3 Hatte eine der Personen nach den Absätzen 1 und 2 in den letzten zehn Jahren Sitz
 
 oder Wohnsitz im Ausland, so sind gleichwertige ausländische Dokumente vorzulegen.
+73
+
+Eingefügt durch Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
+(AS 2011 99).
+
+33
+
+142.201
+
+Migration
+
 4 Das SEM kann verlangen, dass die mit der Ausfertigung des biometrischen Aus-
 
 länderausweises betraute Stelle nach Artikel 41b AuG den guten Ruf der betroffenen
@@ -2350,9 +2360,6 @@ Einreichungs- und Prüfungspflicht
 1 Das SEM kann von der Stelle nach Artikel 41b AuG sowie gegebenenfalls von den
 
 Mitgliedern der Unternehmensgruppe namentlich die folgenden Unterlagen einfordern:
-
-34
-
 a.
 
 geprüfte Jahresrechnung;
@@ -2379,15 +2386,11 @@ f.
 
 Beschrieb der Massnahmen, die zur Erlangung, Aufrechterhaltung und Weiterentwicklung des Fachwissens und der Qualifikationen im Ausweisschriftenbereich getroffen wurden.
 
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
 2 Die Jahresrechnung ist jährlich von einer wirtschaftlich und rechtlich unabhängi-
 
 gen Revisionsstelle im Rahmen einer ordentlichen Revision prüfen zu lassen. Als
 Revisionsstelle können Revisionsunternehmen tätig sein, die über eine Zulassung als
-Revisionsexperte nach der Revisionsaufsichtsverordnung vom 22. August 200772
+Revisionsexperte nach der Revisionsaufsichtsverordnung vom 22. August 200774
 verfügen. Für Gesellschaften mit Sitz im Ausland sind gleichwertige ausländische
 Anforderungen anwendbar.
 3 Die mit der Ausfertigung des biometrischen Ausländerausweises betraute Stelle
@@ -2403,6 +2406,17 @@ Aufenthaltsbewilligung
 1 Gesuche um Familiennachzug von Ehegatten und Kindern von Personen mit einer
 
 Aufenthaltsbewilligung müssen innerhalb von fünf Jahren eingereicht werden. Das
+
+74
+
+34
+
+SR 221.302.3
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 Gesuch für den Nachzug von Kindern über zwölf Jahren muss innerhalb von zwölf
 Monaten eingereicht werden.
 2 Die Fristen nach Absatz 1 beginnen mit der Erteilung der Aufenthaltsbewilligung
@@ -2433,17 +2447,6 @@ den Familiennachzug gegeben sind.
 Absatz 7 AuG erfüllt, muss das Gesuch um Einbezug in die vorläufige Aufnahme
 innerhalb von fünf Jahren eingereicht werden. Das Gesuch für den Nachzug von
 Kindern über zwölf Jahren muss innerhalb von zwölf Monaten nach diesem Zeitpunkt eingereicht werden. Entsteht das Familienverhältnis erst nach Ablauf der
-
-72
-
-SR 221.302.3
-
-35
-
-142.201
-
-Migration
-
 gesetzlichen Frist von Artikel 85 Absatz 7 AuG, beginnen diese Fristen zu diesem
 späteren Zeitpunkt zu laufen.
 4 Ein nachträglicher Familiennachzug kann nur bewilligt werden, wenn wichtige
@@ -2454,7 +2457,7 @@ Regel bei der Schweizerischen Vertretung am Aufenthaltsort statt.
 5 Der besonderen Situation von vorläufig aufgenommenen Flüchtlingen ist beim
 
 Entscheid über die Gewährung des Familiennachzugs Rechnung zu tragen. Für
-Familienangehörige vorläufig aufgenommener Flüchtlinge gilt Artikel 37 der Asylverordnung 1 vom 11. August 199973 sinngemäss.
+Familienangehörige vorläufig aufgenommener Flüchtlinge gilt Artikel 37 der Asylverordnung 1 vom 11. August 199975 sinngemäss.
 6 Die Bestimmungen in den Absätzen 1–5 gelten für die eingetragene Partnerschaft
 
 gleichgeschlechtlicher Paare sinngemäss.
@@ -2466,7 +2469,16 @@ Wichtige familiäre Gründe für einen späteren Nachzug von Kindern
 Wichtige familiäre Gründe nach Artikel 47 Absatz 4 AuG und Artikel 73 Absatz 3
 und 74 Absatz 4 liegen vor, wenn das Kindswohl nur durch einen Nachzug in die
 Schweiz gewahrt werden kann.
+75
+
+SR 142.311
+
+35
+
+142.201
 Art. 76
+
+Migration
 
 Ausnahmen vom Erfordernis des Zusammenwohnens
 (Art. 49 AuG)
@@ -2492,21 +2504,7 @@ wichtige persönliche Gründe einen weiteren Aufenthalt in der Schweiz erforderl
 
 2 Wichtige persönliche Gründe nach Absatz 1 Buchstabe b können namentlich
 vorliegen, wenn die Ehegattin oder der Ehegatte Opfer ehelicher Gewalt wurde oder
-die Ehe nicht aus freiem Willen geschlossen hat oder wenn die soziale Wiedereingliederung im Herkunftsland stark gefährdet erscheint.74
-
-73
-74
-
-36
-
-SR 142.311
-Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
-(AS 2013 1041).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
+die Ehe nicht aus freiem Willen geschlossen hat oder wenn die soziale Wiedereingliederung im Herkunftsland stark gefährdet erscheint.76
 3 Die Frist zur Erteilung der Niederlassungsbewilligung richtet sich nach Artikel 34
 
 AuG.
@@ -2529,6 +2527,11 @@ Absatz 2 AuG geltend gemacht, können die zuständigen Behörden entsprechende
 Nachweise verlangen.
 6 Als Hinweise für eheliche Gewalt gelten insbesondere:
 
+76
+77
+
+36
+
 a.
 
 Arztzeugnisse;
@@ -2543,17 +2546,23 @@ Strafanzeigen;
 
 d.
 
-Massnahmen im Sinne von Artikel 28b des Zivilgesetzbuches75; oder
+Massnahmen im Sinne von Artikel 28b des Zivilgesetzbuches77; oder
 
 e.
 
 entsprechende strafrechtliche Verurteilungen.
+Fassung gemäss Ziff. I der V vom 27. März 2013, in Kraft seit 1. Juli 2013
+(AS 2013 1041).
+SR 210
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
 
 6bis Bei der Prüfung der wichtigen persönlichen Gründe nach Absatz 1 Buchstabe b
-
 sowie Artikel 50 Absatz 1 Buchstabe b AuG werden die Hinweise und Auskünfte
-von spezialisierten Fachstellen mit berücksichtigt.76
-7 Die Bestimmungen in den Absätzen 1–6bis gelten für die eingetragene Partnerschaft gleichgeschlechtlicher Paare sinngemäss.77
+von spezialisierten Fachstellen mit berücksichtigt.78
+7 Die Bestimmungen in den Absätzen 1–6bis gelten für die eingetragene Partnerschaft gleichgeschlechtlicher Paare sinngemäss.79
 
 7. Kapitel: Beendigung des Aufenthalts
 Art. 78
@@ -2565,26 +2574,9 @@ Rückehr- und Wiedereingliederungshilfe
 
 ständigen und pflichtgemässen Ausreise in den Heimat-, Herkunfts- oder in einen
 Drittstaat.
-2 Die Artikel 62–78 der Asylverordnung 2 vom 11. August 199978 gelten sinngemäss.
+2 Die Artikel 62–78 der Asylverordnung 2 vom 11. August 199980 gelten sinngemäss.
 
-75
-76
-77
-78
-
-SR 210
-Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5855).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5855).
-SR 142.312
-
-37
-
-142.201
 Art. 79
-
-Migration
 
 Erlöschen der Bewilligung
 (Art. 61 AuG)
@@ -2618,6 +2610,22 @@ der Bevölkerung aufstachelt.
 2 Eine Gefährdung der öffentlichen Sicherheit und Ordnung liegt vor, wenn konkrete
 
 Anhaltspunkte dafür bestehen, dass der Aufenthalt der betroffenen Person in der
+78
+79
+80
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5855).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5855).
+SR 142.312
+
+37
+
+142.201
+
+Migration
+
 Schweiz mit erheblicher Wahrscheinlichkeit zu einem Verstoss gegen die öffentliche
 Sicherheit und Ordnung führt.
 Art. 81
@@ -2643,15 +2651,7 @@ rechtswidrig in der Schweiz aufhält.
 2 Die Zivilstands-, Vormundschafts- und Gerichtsbehörden melden der zuständigen
 
 kantonalen Ausländerbehörde unaufgefordert und in jedem Fall Eheschliessungen,
-Verweigerungen der Eheschliessung, Ungültigerklärungen, Trennungen und Schei-
-
-38
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
-dungen von Ausländerinnen und Ausländern sowie vormundschaftliche Massnahmen.
+Verweigerungen der Eheschliessung, Ungültigerklärungen, Trennungen und Scheidungen von Ausländerinnen und Ausländern sowie vormundschaftliche Massnahmen.
 3 Die beteiligten Behörden geben der zuständigen kantonalen Ausländerbehörde im
 
 Zusammenhang mit einer Meldung nach Absatz 2 Tatsachen bekannt, die auf eine
@@ -2665,12 +2665,24 @@ schaft gleichgeschlechtlicher Paare sinngemäss.
 
 der zuständigen kantonalen Ausländerbehörde unaufgefordert den Bezug von Sozialhilfe durch Ausländerinnen und Ausländer. Eine Meldung erfolgt nicht, wenn die
 betroffene Person eine Niederlassungsbewilligung besitzt und sich seit mehr als
-15 Jahren in der Schweiz aufhält (Art. 63 Abs. 2 AuG).79
+15 Jahren in der Schweiz aufhält (Art. 63 Abs. 2 AuG).81
 6 Zur Prüfung des Anspruchs auf Aufenthalt melden die Durchführungsorgane der
 
 Arbeitslosenversicherung den kantonalen Ausländerbehörden unaufgefordert den
 Namen, die Vornamen, das Geburtsdatum, die Staatsangehörigkeit und die Adresse
 der Staatsangehörigen aus Mitgliedstaaten der EU oder der EFTA:
+
+81
+
+38
+
+Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6273).
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
+
 a.
 
 die sich im ersten Aufenthaltsjahr in der Schweiz bei einem Arbeitsamt zur
@@ -2686,11 +2698,68 @@ denen die Vermittlungsfähigkeit aberkannt wird;
 
 d.
 
-für welche die Auszahlung der Arbeitslosenentschädigung endet.80
+für welche die Auszahlung der Arbeitslosenentschädigung endet.82
 
 7 Absatz 6 ist nicht anwendbar, wenn die betroffenen Personen eine Niederlassungs-
 
-bewilligung besitzen.81
+bewilligung besitzen.83
+Art. 82a84
+
+Bekanntgabe von Daten an einen Dublin-Staat
+
+1 Das
+
+SEM übermittelt im Rahmen der Anwendung der Dublin-Assoziierungsabkommen85 vor der Überstellung einer ausländischen Person in den zuständigen
+Staat, der durch eines der Dublin-Assoziierungsabkommen gebunden ist (DublinStaat), die folgenden Daten:
+a.
+
+die Personendaten gemäss Anhang VI der Verordnung (EG) Nr.
+1560/200386; und
+
+b.
+
+die Informationen über den körperlichen und geistigen Gesundheitszustand
+der betroffenen Person gemäss Anhang IX der Verordnung (EG)
+Nr. 1560/2003, wenn diese Informationen für die medizinische Versorgung
+oder Behandlung erforderlich sind
+
+2 Die Informationen gemäss Absatz 1 Buchstabe b dürfen nur zwischen Angehö-
+
+rigen der Gesundheitsberufe oder Personen, die einem entsprechenden Berufsgeheimnis unterliegen, und nur mit ausdrücklicher Einwilligung der betroffenen Person oder ihres Vertreters oder ihrer Vertreterin übermittelt werden. Ist die betroffene
+Person aus physischen oder rechtlichen Gründen ausserstande, ihre Einwilligung zu
+geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der
+betroffenen Person oder einer Drittperson erfordert.
+3 Das Verfahren der Datenübermittlung richtet sich nach den Artikeln 31 und 32 der
+
+Verordnung (EU) Nr. 604/201387 und nach den Artikeln 8 Absatz 3 und 15a der
+Verordnung (EG) Nr. 1560/2003.
+
+82
+83
+84
+
+85
+86
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4371).
+Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
+(AS 2013 4371).
+Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+Die Dublin-Assoziierungsabkommen sind in Anhang 4 aufgeführt.
+Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der Kriterien
+und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem
+Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig ist,
+ABl. L 222 vom 5.9.2003, S. 3; zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 118/2014, ABl. L 39 vom 8.2.2014, S. 1.
+
+39
+
+142.201
+
+Migration
 
 9. Kapitel:
 Arbeitsmarktlicher Vorentscheid und Zustimmungsverfahren
@@ -2703,24 +2772,6 @@ Arbeitsmarktlicher Vorentscheid
 
 zur Erwerbstätigkeit entscheidet die kantonale Behörde (Art. 88 Abs. 1), ob die
 Voraussetzungen erfüllt sind:
-
-79
-80
-81
-
-Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6273).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4371).
-Eingefügt durch Ziff. I der V vom 29. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4371).
-
-39
-
-142.201
-
-Migration
-
 a.
 
 zur Ausübung einer selbstständigen oder unselbstständigen Erwerbstätigkeit
@@ -2748,53 +2799,52 @@ Erwerbstätigkeit in der Schweiz.
 4 Im Einvernehmen mit dem SEM kann anstelle von Entscheiden im Einzelfall nach
 
 Absatz 1 Buchstabe c und Absatz 2 eine Pauschalzustimmung für bestimmte Personen- und Gesuchskategorien erteilt werden.
-Art. 83a82
+Art. 83a88
 
 Anerkennung von ausländischen Wegweisungsverfügungen
 
-1 Ausländerinnen und Ausländer, die bereits aus einem Staat, der durch eines der
+1 Ausländerinnen und Ausländer können von den kantonalen Ausländerbehörden
 
-Schengen-Assoziierungsabkommen83 gebunden ist, weggewiesen wurden, weil sie
-die Einreisevoraussetzungen nach Artikel 5 Absatz 1 des Schengener Grenzkodex84
-nicht erfüllen, werden gestützt auf die Richtlinie 2001/40/EG85 von den kantonalen
-Ausländerbehörden formlos zur Ausreise aus der Schweiz aufgefordert und nötigenfalls ausgeschafft.86
-2 Die Ausgleichung der Vollzugskosten, die im Rahmen dieses Verfahrens entste-
+nach den Voraussetzungen der Richtlinie 2001/40/EG89 in ihren Heimat- oder Herkunftsstaat ausgeschafft werden, wenn ein rechtskräftiger Wegweisungsentscheid
+eines Staats, der durch eines der Schengen-Assoziierungsabkommen90 gebunden ist,
 
-hen, richtet sich nach Artikel 7 der Richtlinie 2001/40/EG und nach der Entscheidung 2004/191/EG87. Das SEM ist die Kontaktstelle im Sinn dieser Entscheidung.
-
-82
-83
-84
-
-85
-
-86
 87
+
+88
+
+89
+
+90
 
 40
 
-Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-Die Schengen-Assoziierungsabkommen sind in Anhang 3 aufgeführt.
-Verordnung (EG) Nr. 562/2006 des Europäischen Parlaments und des Rates vom
-15. März 2006 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch
-Personen (Schengener Grenzkodex), ABl. L 105 vom 13.4.2006, S. 1; zuletzt geändert
-durch Verordnung (EU) Nr. 1051/2013, ABl. L 295 vom 6.11.2013, S. 1.
+Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni
+2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats,
+der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem
+Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung),
+Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
+Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin)
+(AS 2008 5421). Fassung gemäss Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung
+von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
 Richtlinie 2001/40/EG des Rates vom 28. Mai 2001 über die gegenseitige Anerkennung
 von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss
 ABl. L 149 vom 2.6.2001, S. 34.
-Fassung gemäss Ziff. I der V vom 11. Febr. 2015, in Kraft seit 1. März 2015
-(AS 2015 539).
-Entscheidung 2004/191/EG des Rates vom 23. Febr. 2004 zur Festlegung der Kriterien
-und praktischen Einzelheiten zum Ausgleich finanzieller Ungleichgewichte aufgrund der
-Anwendung der Richtlinie 2001/40/EG über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen (ABl. L 60 vom 27.2.2004,
-S. 55).
+Die Schengen-Assoziierungsabkommen sind in Anhang 3 aufgeführt.
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Art. 84
-
 142.201
+
+feststellt, dass die Einreisevoraussetzungen nach Artikel 5 Absatz 1 des Schengener
+Grenzkodex91 nicht erfüllt sind.
+2 Die Kantone prüfen, ob der Vollzug der Wegweisung in den Heimat- oder Her-
+
+kunftsstaat weiterhin zulässig, zumutbar und möglich ist, und erlassen eine Verfügung.
+3 Die Kosten für den Wegweisungsvollzug werden nach Artikel 7 der Richtlinie
+
+2001/40/EG und nach der Entscheidung 2004/191/EG92 zurückerstattet. Das SEM
+ist die Kontaktstelle im Sinne dieser Entscheidung.
+Art. 84
 
 Gültigkeit der arbeitsmarktlichen Vorentscheide
 
@@ -2836,7 +2886,25 @@ Cabaret-Tänzerinnen und -Tänzer (Art. 34).
 
 kantonalen Entscheid für die Überprüfung der bundesrechtlichen Voraussetzungen
 zur Zustimmung unterbreiten.
+91
+
+92
+
+Verordnung (EG) Nr. 562/2006 des Europäischen Parlaments und des Rates vom
+15. März 2006 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch
+Personen (Schengener Grenzkodex), ABl. L 105 vom 13.4.2006, S. 1; zuletzt geändert
+durch Verordnung (EU) Nr. 1051/2013, ABl. L 295 vom 6.11.2013, S. 1.
+Entscheidung 2004/191/EG des Rates vom 23. Februar 2004 zur Festlegung der Kriterien
+und praktischen Einzelheiten zum Ausgleich finanzieller Ungleichgewichte aufgrund der
+Anwendung der Richtlinie 2001/40/EG über die gegenseitige Anerkennung von Entscheidungen über die Rückführung von Drittstaatsangehörigen, Fassung gemäss ABl. L 60
+vom 27.2.2004, S. 55.
+
+41
+
+142.201
 Art. 86
+
+Migration
 
 Zustimmungsverfahren
 
@@ -2859,15 +2927,7 @@ Verlängerung einer Aufenthaltsbewilligung, wenn:
 der Schweiz hat,
 2. die Zulassungsvoraussetzungen nicht mehr erfüllt werden,
 3. Widerrufsgründe nach Artikel 62 AuG vorliegen, oder
-
-41
-
-142.201
-4.
-
-Migration
-
-die betroffene Person sich nicht mehr an den im Gesuchsverfahren angegebenen Zweck ihres Aufenthalts hält, ohne dass eine Änderung des
+4. die betroffene Person sich nicht mehr an den im Gesuchsverfahren angegebenen Zweck ihres Aufenthalts hält, ohne dass eine Änderung des
 Aufenthaltszwecks nachträglich bewilligt wurde.
 
 3 Das SEM stellt die Einreiseerlaubnis (Art. 5) aus, wenn es die Zustimmung zu
@@ -2896,13 +2956,23 @@ Fotos;
 
 c.
 
-DNA-Profile gemäss Artikel 33 des Bundesgesetzes vom 8. Oktober 200488
+DNA-Profile gemäss Artikel 33 des Bundesgesetzes vom 8. Oktober 200493
 über genetische Untersuchungen beim Menschen.
 
 1bis Die Fingerabdrücke und Fotos nach Absatz 1 Buchstaben a und b können
 zwecks Aufnahme in das automatisierte Fingerabdruck-Identifikationssystem
 (AFIS) des Bundesamtes für Polizei abgenommen oder erstellt werden, sofern die
 betroffene Person:
+
+93
+
+42
+
+SR 810.12
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
 
 a.
 
@@ -2924,75 +2994,56 @@ gefälschte oder verfälschte Belege einreicht;
 e.
 
 rechtswidrig in die Schweiz ein- oder aus der Schweiz ausreist oder sich
-rechtswidrig in der Schweiz aufhält.89
+rechtswidrig in der Schweiz aufhält.94
 
 1ter Zur Feststellung und Sicherung der Identität der betroffenen Person können die
 
 Behörden nach Artikel 4 Absatz 1 Buchstabe e der Verordnung vom 6. Dezember
-
-88
-89
-
-42
-
-SR 810.12
-Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
-142.201
-
-201390 über die Bearbeitung biometrischer erkennungsdienstlicher Daten die biometrischen erkennungsdienstlichen Daten in das AFIS aufnehmen lassen.91
+201395 über die Bearbeitung biometrischer erkennungsdienstlicher Daten die biometrischen erkennungsdienstlichen Daten in das AFIS aufnehmen lassen.96
 1quater Das SEM kann einer Behörde nach Artikel 4 Absatz 1 Buchstabe h der Verordnung vom 6. Dezember 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten (auftraggebende Behörde) gestatten, im AFIS Datenabgleiche
 vorzunehmen. Die auftraggebende Behörde stellt dem SEM vorgängig einen schriftlichen Antrag, in dem sie darlegt, dass die Datenabgleiche für die Erfüllung ihrer
-Tätigkeit erforderlich sind.92
+Tätigkeit erforderlich sind.97
 1quinquies Es bereitet das Ergebnis eines Abgleichs nach Absatz 1quater, das ihm der für
-die Führung des AFIS zuständige Dienst übermittelt hat, auf und leitet es der auftraggebenden Behörde zu.93
+die Führung des AFIS zuständige Dienst übermittelt hat, auf und leitet es der auftraggebenden Behörde zu.98
 1sexies Die biometrischen erkennungsdienstlichen Daten, die von den Behörden nach
 Artikel 4 Absatz 1 Buchstabe h der Verordnung vom 6. Dezember 2013 über die
 Bearbeitung biometrischer erkennungsdienstlicher Daten erhoben worden sind,
-werden nicht in das AFIS aufgenommen.94
+werden nicht in das AFIS aufgenommen.99
 2 Die Übermittlung und Speicherung der Fingerabdrücke sowie die Bearbeitung der
 
 zugehörigen Personendaten richten sich nach der Verordnung vom 6. Dezember
-2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten. Die Fingerabdrücke werden zwei Jahre nach der erkennungsdienstlichen Erfassung gelöscht.95
+2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten. Die Fingerabdrücke werden zwei Jahre nach der erkennungsdienstlichen Erfassung gelöscht.100
 3 Für die Bearbeitung, Bekanntgabe und Speicherung der Daten und für die Daten-
 
 sicherheit gelten die massgebenden Bestimmungen der Verordnung vom 12. April
-200696 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung), insbesondere die Artikel 2, 4, 9, 11 sowie 16–19 ZEMIS-Verordnung.
-4 Die Fingerabdrücke der zwei Finger und das Gesichtsbild werden zur Ausstellung
 
-eines Ausländerausweises nach Massgabe der Verordnung (EG) Nr. 1030/200297
-verwendet. Der Zugriff auf diese Daten ist in Anhang 1 der ZEMIS-Verordnung
-geregelt.98
-
-90
-91
-92
-93
 94
-95
-96
-97
-98
 
+Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+95
 SR 361.3
+96
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+97
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+98
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
+99
 Eingefügt durch Anhang Ziff. 1 der V vom 6. Dez. 2013 über die Bearbeitung biometrischer erkennungsdienstlicher Daten, in Kraft seit 1. Sept. 2014 (AS 2014 163).
-Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
+100 Fassung gemäss Ziff. I der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4441).
-SR 142.513
-Siehe Fussnote zu Art. 71c.
-Eingefügt durch Ziff. I der V vom 17. Dez. 2010, in Kraft seit 24. Jan. 2011
-(AS 2011 99).
 
 43
 
 142.201
 
 Migration
+
+2006101 über das Zentrale Migrationsinformationssystem (ZEMIS-Verordnung), insbesondere die Artikel 2, 4, 9, 11 sowie 16–19 ZEMIS-Verordnung.
+4 Das Gesichtsbild und die zwei Fingerabdrücke nach Artikel 71c zur Ausstellung
+eines Ausländerausweises werden nach Massgabe der Verordnung (EG)
+Nr. 1030/2002102 verwendet. Der Zugriff auf diese Daten ist in Anhang 1 der
+ZEMIS-Verordnung geregelt.103
 
 11. Kapitel: Zuständigkeiten, Mitteilungen und Fristen
 Art. 88
@@ -3010,7 +3061,7 @@ Art. 89
 Weisungen des SEM
 
 Das SEM erlässt die für den Vollzug dieser Verordnung erforderlichen Weisungen.
-Art. 89a99
+Art. 89a104
 
 Bekanntgabe von Personendaten an einen Staat, der durch keines
 der Schengen-Assoziierungsabkommen gebunden ist
@@ -3019,9 +3070,9 @@ Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 111d AuG
 liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer Bearbeitung
 Folgendes gewährleisten:
 
-99
-
-44
+101
+102
+103
 
 a.
 
@@ -3042,6 +3093,20 @@ Die zur Bearbeitung ermächtigten Behörden werden klar bezeichnet.
 e.
 
 Die Weitergabe der Daten an andere Staaten, welche kein angemessenes Datenschutzniveau gewährleisten, ist verboten.
+
+SR 142.513
+Siehe Fussnote zu Art. 71c.
+Eingefügt durch Ziff. I der V vom 17. Dez. 2010 (AS 2011 99). Fassung gemäss Ziff. I 1
+der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015
+(AS 2015 1849).
+104 Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+
+44
+
+Zulassung, Aufenthalt und Erwerbstätigkeit. V
+
+142.201
 
 f.
 
@@ -3070,20 +3135,13 @@ k.
 Die betroffene Person hat das Recht, eine unabhängige Behörde anzurufen,
 wenn sie der Auffassung ist, die Bearbeitung ihrer Daten sei unzulässig.
 
-Eingefügt durch Ziff. I 3 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-
-Zulassung, Aufenthalt und Erwerbstätigkeit. V
-
 Art. 90
-
-142.201
 
 Fristenberechnung
 
 Bei der Berechnung von Anmeldefristen wird der Tag der Einreise mitgezählt.
 
-11a. Kapitel:100 Strafbestimmungen
+11a. Kapitel:105 Strafbestimmungen
 Art. 90a
 (Art. 120 Abs. 2 AuG)
 
@@ -3097,55 +3155,44 @@ Art. 91
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
-
-100
-101
-
-102
-103
-104
-105
-
 1.
 
-Vollziehungsverordnung vom 1. März 1949101 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer;
+Vollziehungsverordnung vom 1. März 1949106 zum Bundesgesetz über Aufenthalt und Niederlassung der Ausländer;
 
 2.
 
-Verordnung vom 20. April 1983102 über das Zustimmungsverfahren im Ausländerrecht;
+Verordnung vom 20. April 1983107 über das Zustimmungsverfahren im Ausländerrecht;
 
 3.
 
-Verordnung vom 20. Januar 1971103 über die Meldung wegziehender Ausländer;
+Verordnung vom 20. Januar 1971108 über die Meldung wegziehender Ausländer;
 
-4.
-
-Verordnung vom 19. Januar 1965104 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt;
-
-5.
-
-Verordnung vom 6. Oktober 1986105 über die Begrenzung der Zahl der Ausländer.
+105
 
 Eingefügt durch Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6273).
-[AS 1949 228, 1980 1730 Art. 16, 1983 534, 1986 1791 Art. 57 Abs. 2, 1987 1669
+106 [AS 1949 228, 1980 1730 Art. 16, 1983 534, 1986 1791 Art. 57 Abs. 2, 1987 1669
 Art. 13 Ziff. 2, 1989 2234 Art. 57 Abs. 2, 1996 2243 Ziff. I 31, 2006 965 Anhang Ziff. 2
 4705 Anhang Ziff. II 2]
-[AS 1983 535, 1986 1482, 1996 2243 Ziff. I 32, 1998 846, 2002 1769 Ziff. III 2,
+107 [AS 1983 535, 1986 1482, 1996 2243 Ziff. I 32, 1998 846, 2002 1769 Ziff. III 2,
 2006 1945 Anhang 3 Ziff. I]
-[AS 1971 69, 1996 2243 Ziff. I 33]
-[AS 1965 62, 1996 2243 Ziff. I 34, 2002 1741 Art. 35 Ziff. 1]
-[AS 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
-1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
-2002 1769 1778 3571 4167 Ziff. II , 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3
-Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
+108 [AS 1971 69, 1996 2243 Ziff. I 33]
 
 45
 
 142.201
-Art. 91a106
 
 Migration
+
+4.
+
+Verordnung vom 19. Januar 1965109 über die Zusicherung der Aufenthaltsbewilligung zum Stellenantritt;
+
+5.
+
+Verordnung vom 6. Oktober 1986110 über die Begrenzung der Zahl der Ausländer.
+
+Art. 91a111
 
 Übergangsbestimmung zu den autonomen Vorauskontingenten
 für Staatsangehörige von Kroatien
@@ -3172,18 +3219,24 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-106
+109
+110
+
+[AS 1965 62, 1996 2243 Ziff. I 34, 2002 1741 Art. 35 Ziff. 1]
+[AS 1986 1791, 1987 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
+1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
+2002 1769 1778 3571 4167 Ziff. II , 2004 4389 5397, 2005 4841, 2006 1945 Anhang 3
+Ziff. 12 4225 4705 Ziff. II 87 4739 Ziff. I 4 4869 Ziff. I 6, 2007 4967]
+111 Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Fassung gemäss Ziff. I
+der V vom 29. Nov. 2013, in Kraft seit 1. Juli 2014 (AS 2013 4371, 2014 997).
 
 46
-
-Eingefügt durch Ziff. I der V vom 18. Juni 2008 (AS 2008 2737). Fassung gemäss Ziff. I
-der V vom 29. Nov. 2013, in Kraft seit 1. Juli 2014 (AS 2013 4371, 2014 997).
 
 142.201
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
-Anhang 1107
+Anhang 1112
 (Art. 19 und 19a)
 
 Höchstzahlen für Kurzaufenthaltsbewilligungen
@@ -3254,7 +3307,7 @@ Höchstzahl für den Bund: 2000
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2015 bis zum 31. Dezember
 2015.
-3. Die durch die Änderung vom 29. November 2013108 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+3. Die durch die Änderung vom 29. November 2013113 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Kurzaufenthaltsbewilligungen für Personen nach Artikel 19a werden insgesamt auf 2000 festgesetzt:
 1. Januar–31. März
@@ -3277,11 +3330,11 @@ werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 2015 und werden quartalsweise freigegeben.
 6. Die durch die Änderung vom 29. November 2013 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
-107
+112
 
 Fassung gemäss Ziff. II der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4441).
-108 AS 2013 4371
+113 AS 2013 4371
 
 47
 
@@ -3289,7 +3342,7 @@ Fassung gemäss Ziff. II der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
 
 Migration
 
-Anhang 2109
+Anhang 2114
 (Art. 20 und 20a)
 
 Höchstzahlen für Aufenthaltsbewilligungen
@@ -3360,7 +3413,7 @@ Höchstzahl für den Bund: 1250
 
 2. Die Höchstzahlen gelten für die Zeit vom 1. Januar 2015 bis zum 31. Dezember
 2015.
-3. Die durch die Änderung vom 29. November 2013110 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
+3. Die durch die Änderung vom 29. November 2013115 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden der Höchstzahl des Bundes (Ziff. 1 Bst. b) angerechnet.
 4. Die Höchstzahlen für Aufenthaltsbewilligungen für Personen nach Artikel 20a
 werden insgesamt auf 250 festgesetzt:
@@ -3384,55 +3437,55 @@ werden insgesamt auf 250 festgesetzt:
 2015 und werden quartalsweise freigegeben.
 6. Die durch die Änderung vom 29. November 2013 dieser Verordnung freigegebenen, aber noch nicht ausgeschöpften Kontingente können weiterhin beansprucht
 werden. Sie werden auf das erste Quartal des Folgejahres übertragen.
-109
+114
 
 Fassung gemäss Ziff. II der V vom 28. Nov. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 4441).
-110 AS 2013 4371
+115 AS 2013 4371
 
 48
 
 Zulassung, Aufenthalt und Erwerbstätigkeit. V
 
 142.201
-Anhang 3111
+Anhang 3116
 (Art. 1 Abs. 2)
 
 Schengen-Assoziierungsabkommen
 Die Schengen-Assoziierungsabkommen umfassen:
 
-111
-112
-113
-114
-115
 116
+117
+118
+119
+120
+121
 
 a.
 
-Abkommen vom 26. Oktober 2004112 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
+Abkommen vom 26. Oktober 2004117 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
 und Entwicklung des Schengen-Besitzstands (SAA);
 
 b.
 
-Abkommen vom 26. Oktober 2004113 in Form eines Briefwechsels zwischen
+Abkommen vom 26. Oktober 2004118 in Form eines Briefwechsels zwischen
 dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
 
 c.
 
-Übereinkommen vom 17. Dezember 2004114 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004119 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 d.
 
-Abkommen vom 28. April 2005115 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
+Abkommen vom 28. April 2005120 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
 und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
 
 e.
 
-Protokoll vom 28. Februar 2008116 zwischen der Europäischen Union, der
+Protokoll vom 28. Februar 2008121 zwischen der Europäischen Union, der
 Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
 dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
 Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
@@ -3449,6 +3502,52 @@ SR 0.362.311
 
 142.201
 
+Migration
+
+Anhang 4122
+(Art. 1 Abs. 3)
+
+Dublin-Assoziierungsabkommen
+Die Dublin-Assoziierungsabkommen umfassen:
+
+122
+
+123
+124
+125
+126
+
 50
 
-Migration
+a.
+
+Abkommen vom 26. Oktober 2004123 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
+
+b.
+
+Übereinkommen vom 17. Dezember 2004124 zwischen der Schweizerischen
+Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
+die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
+und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+
+c.
+
+Protokoll vom 28. Februar 2008125 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
+der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
+Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+
+d.
+
+Protokoll vom 28. Februar 2008126 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
+Schweiz gestellten Asylantrags.
+
+Eingefügt durch Ziff. I 1 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+1. Juli 2015 (AS 2015 1849).
+SR 0.142.392.68
+SR 0.362.32
+SR 0.142.393.141
+SR 0.142.395.141
