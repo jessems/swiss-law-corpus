@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.622"
 title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied History an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/133251/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/133252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23738"
 format: "pdf"
 ---
@@ -43,10 +43,9 @@ für die berufliche Praxis relevante Potenzial zu erschliessen.
 2 In ihren Kursen orientiert sie sich an folgenden Massgaben:
 a. Einführung in Techniken fachwissenschaftlichen Arbeitens und
 theoretische Konzepte der Geschichtswissenschaft mit internationaler Perspektive,
-b. Vermittlung fundierter Fachkenntnisse in verschiedenen historischen
-Gegenstandsbereichen,
+b. Vermittlung fundierter Fachkenntnisse in verschiedenen historischen Gegenstandsbereichen,
 
-1. 4. 10 - 68
+1. 7. 15 - 89
 
 1
 
@@ -131,7 +130,7 @@ Der Beirat konstituiert sich selbst.
 § 8. 1 Die Studiengangleiterin oder der Studiengangleiter ist ver- Studiengangantwortlich für die operationelle Führung. Zusammen mit der Präsi- leiterin oder
 dentin oder dem Präsidenten des Leitenden Ausschusses vertritt sie Studiengangleiter
 oder er die Studiengänge nach aussen.
-1. 4. 10 - 68
+1. 7. 15 - 89
 
 3
 
@@ -213,24 +212,19 @@ Bei Fernbleiben gilt der Leistungsnachweis als nicht bestanden.
 Kolloquium werden mit den Noten 1 bis 6 bewertet. Halbe Noten sind
 zulässig. Noten unter 4 sind ungenügend.
 2 Die Schlussnote errechnet sich aus dem mit den jeweiligen Kreditpunkten gewichteten Mittel der Einzelnoten.
-3 Die Schlussnote bestimmt das Prädikat wie folgt: 6,0 summa cum
-laude (ausgezeichnet); ab 5,5 insigni cum laude (sehr gut); ab 5 magna
-cum laude (gut); ab 4,5 cum laude (befriedigend); ab 4 rite (genügend).
+3 . . .3
+§ 14. Das Diploma Supplement gibt Aufschluss über die Quali- Diploma
+Supplement
+fikation, den Inhalt und den Umfang der Studienleistungen.
 
-1. 4. 10 - 68
+1. 7. 15 - 89
 
 5
 
 415.622
+Betrugshandlungen
 
 CAS, DAS und MAS in Applied History
-
-Diploma
-Supplement
-
-§ 14. Das Diploma Supplement gibt Aufschluss über die Qualifikation, den Inhalt und den Umfang der Studienleistungen.
-
-Betrugshandlungen
 
 § 15. 1 Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, sich während der Durchführung eines
 Leistungsnachweises unerlaubterweise unterhält, die Abschlussarbeit
@@ -259,8 +253,7 @@ Studies
 
 § 17. 1 Der DAS-Studiengang umfasst 30 bis 40 Studientage und
 dauert in der Regel drei bis vier Semester.
-2 Es kann zusätzlich die Schwerpunktrichtung «Asien» gewählt
-werden.
+2 Es kann zusätzlich die Schwerpunktrichtung «Asien» gewählt werden.
 3 Das Diplom wird verliehen, wenn mindestens 90% der Studientage absolviert, mindestens 30 ECTS-Punkte erworben wurden, die
 Abschlussarbeit angenommen wurde sowie die Studiengebühren vollumfänglich geleistet wurden.
 4 Studierende, denen das Diplom nicht verliehen wird, erhalten
@@ -274,6 +267,8 @@ Applied History
 
 § 18. 1 Der MAS-Studiengang umfasst 70 bis 90 Studientage und
 dauert in der Regel vier Semester.
+2 Der Titel «Master of Advanced Studies in Applied History» wird
+verliehen, wenn mindestens 90% der Studientage absolviert, mindestens 60 ECTS-Punkte erworben wurden, die Abschlussarbeit angenommen und mit Erfolg im Kolloquium präsentiert wurde sowie die Studiengebühren vollumfänglich geleistet wurden.
 
 6
 
@@ -281,8 +276,6 @@ CAS, DAS und MAS in Applied History
 
 415.622
 
-2 Der Titel «Master of Advanced Studies in Applied History» wird
-verliehen, wenn mindestens 90% der Studientage absolviert, mindestens 60 ECTS-Punkte erworben wurden, die Abschlussarbeit angenommen und mit Erfolg im Kolloquium präsentiert wurde sowie die Studiengebühren vollumfänglich geleistet wurden.
 3 Studierende, denen der Titel nicht verliehen wird, erhalten einen
 Nachweis über die im Masterstudiengang erbrachten Leistungen oder
 gegebenenfalls ein Zertifikat oder Diplom.
@@ -313,20 +306,19 @@ Modulen legt der Leitende Ausschuss ein angemessenes Kursgeld fest.
 5 Im Studiengeld sind sämtliche Gebühren eingeschlossen.
 6 Die Rechnungsführung richtet sich nach dem Finanzreglement
 der Universität Zürich2.
+§ 22. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von Rücktritt
+zehn Tagen vom Studiengang ohne Kostenfolge zurückgetreten werden.
+Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem
+späteren Rücktritt werden die Studiengebühren nicht zurückerstattet.
 
-1. 4. 10 - 68
+1. 7. 15 - 89
 
 7
 
 415.622
-Rücktritt
 
 CAS, DAS und MAS in Applied History
 
-§ 22. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von
-zehn Tagen vom Studiengang ohne Kostenfolge zurückgetreten werden.
-Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem
-späteren Rücktritt werden die Studiengebühren nicht zurückerstattet.
 2 Kursgebühren für den Besuch von Modulgruppen oder einzelnen
 Modulen werden bei schriftlicher Abmeldung bis zum Ablauf der
 Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum
@@ -338,9 +330,11 @@ VI. Schlussbestimmungen
 Inkrafttreten
 
 1
-2
-
-8
 
 OS 65, 71.
 LS 415.112.
+3 Aufgehoben durch URB vom 7. April 2015 (OS 70, 218; ABl 2015-04-24). In
+Kraft seit 1. Juli 2015.
+2
+
+8
