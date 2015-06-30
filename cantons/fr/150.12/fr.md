@@ -3,191 +3,176 @@ jurisdiction: "FR"
 number: "150.12"
 title: "Tarif der Verfahrenskosten und Entschädigungen in der Verwaltungsjustiz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/29431/fr"
+version: "2015-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/150.12/versions/8524/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6190"
-format: "pdf"
+format: "lexwork"
 ---
 
 150.12
-Tarif
-du 17 décembre 1991
 
-des frais de procédure et des indemnités en matière de
-juridiction administrative
-Le Conseil d’Etat du canton de Fribourg
-Vu les articles 127 à 148 du code du 23 mai 1991 de procédure et de
-juridiction administrative (CPJA) ;
-Sur la proposition de la Direction de la justice, de la police et des affaires
-militaires, et après consultation du Tribunal administratif,
+Tarif des frais de procédure et des indemnités en matière de juridiction administrative
 
-Arrête :
-I. Frais de procédure
-Art. 1
+(Tarif JA)
 
-Emoluments
-a) Limites
-1 L’émolument de juridiction administrative est compris entre 50 et 50 000
-francs.
-2 Dans les affaires d’une ampleur ou d’une complexité particulière, le
-maximum de l’émolument est de 100 000 francs.
-Art. 2
+du 17.12.1991 (version entrée en vigueur le 01.07.2015)
 
-b) Fixation du montant
+Le Conseil d'Etat du canton de Fribourg
 
-Le montant de l’émolument est fixé compte tenu du temps et du travail
-requis, de l’importance de l’affaire ainsi que, dans les affaires de nature
-pécuniaire, de la valeur litigieuse en cause.
-Art. 3
+Vu les articles 127 à 148 du code du 23 mai 1991 de procédure et de juridiction administrative (CPJA);
 
-Débours
-a) Contenu
-1 Les débours sont les frais occasionnés à l’autorité pour instruire et statuer
-sur une affaire.
-2 Ils comprennent, notamment :
+Sur la proposition de la Direction de la justice, de la police et des affaires militaires, et après consultation du Tribunal administratif,
 
-a) les honoraires des experts, des traducteurs et des interprètes ;
-b) les indemnités de témoins ;
-1
+Arrête:
 
-Juridiction administrative, frais de procédure et indemnités – T
+# 1 Frais de procédure
 
-150.12
+###### Art. 1 Emoluments – Limites
 
-c) les indemnités de déplacement des membres des autorités.
-Art. 4
-b) Honoraires des experts, des traducteurs et des interprètes
-Les honoraires des experts, des traducteurs et des interprètes sont fixés par
-l’autorité, sur la base de la facture présentée et des normes usuellement
-admises pour la profession.
-Art. 5
-c) Indemnités de témoins
-Les indemnités de témoins sont fixées de manière équitable par l’autorité.
-Elles comprennent notamment les frais de déplacement et la compensation
-d’une éventuelle perte de gain.
-Art. 6
+<sup>1</sup> L'émolument de juridiction administrative est compris entre 50 et 50'000 francs. L'émolument minimal perçu par le Tribunal cantonal est de 100 francs.
 
-d) Indemnités de déplacement
+<sup>2</sup> Dans les affaires d'une ampleur ou d'une complexité particulière, le maximum de l'émolument est de 100'000 francs.
 
-Les indemnités de déplacement sont calculées conformément aux
-dispositions applicables en la matière aux membres de l’autorité concernée.
-2 Pour les membres du Tribunal cantonal, les indemnités de déplacement
-sont calculées à raison de 74 centimes par kilomètre parcouru par le trajet le
-plus direct si l’intéressé utilise sa voiture privée ou selon les frais effectifs
-s’il utilise un autre moyen de transport.
-1
+###### Art. 2 Emoluments – Fixation du montant
 
-Art. 7
+<sup>1</sup> Le montant de l'émolument est fixé compte tenu du temps et du travail requis, de l'importance de l'affaire ainsi que, dans les affaires de nature pécuniaire, de la valeur litigieuse en cause.
 
-Frais de chancellerie
+###### Art. 3 Débours – Contenu
 
-1 L’émolument perçu pour les photocopies est de 1 franc par copie (format
+<sup>1</sup> Les débours sont les frais occasionnés à l'autorité pour instruire et statuer sur une affaire.
 
-A4). Ce montant peut être réduit si le nombre des photocopies tirées
-simultanément le justifie.
-2 L’émolument pour la consultation du dossier d’une affaire liquidée
-s’élève à 10 francs. Lorsque la consultation du dossier exige des recherches
-particulières, un émolument supérieur peut être demandé.
-II. Indemnités de partie
-Art. 8
+<sup>2</sup> Ils comprennent, notamment:
 
-Frais de représentation ou d’assistance
-a) Honoraires
-1 Les honoraires alloués pour la représentation ou l’assistance de la partie
-sont fixés entre 200 et 10 000 francs. Dans les affaires d’une ampleur ou
-d’une complexité particulière, le maximum s’élève à 40 000 francs.
-2 En cas d’action, les honoraires sont fixés conformément aux articles 66 et
-67 du règlement sur la justice.
-Art. 9
+- a) les honoraires des experts, des traducteurs et des interprètes;
+- b) les indemnités de témoins;
+- c) les indemnités de déplacement des membres des autorités.
 
-b) Débours
+###### Art. 4 Débours – Honoraires des experts, des traducteurs et des interprètes
 
-1 Les débours nécessaires à la conduite de l’affaire sont remboursés au prix
+<sup>1</sup> Les honoraires des experts, des traducteurs et des interprètes sont fixés par l'autorité, sur la base de la facture présentée et des normes usuellement admises pour la profession.
 
-coûtant, sous réserve des alinéas 2 et 3.
+###### Art. 5 Débours – Indemnités de témoins
 
-2
+<sup>1</sup> Les indemnités de témoins sont fixées de manière équitable par l'autorité. Elles comprennent notamment les frais de déplacement et la compensation d'une éventuelle perte de gain.
 
-Juridiction administrative, frais de procédure et indemnités – T
+###### Art. 6 Débours – Indemnités de déplacement
 
-150.12
+<sup>1</sup> Les indemnités de déplacement sont calculées conformément aux dispositions applicables en la matière aux membres de l'autorité concernée.
 
-Pour les photocopies effectuées par le mandataire, il est calculé 40
-centimes par copie isolée (format A4) ; lorsque de nombreuses photocopies
-pouvaient être réalisées ensemble, l’autorité peut réduire ce montant par
-copie.
-3 Les indemnités de déplacement, englobant tous les frais (transport, repas,
-etc.) ainsi que le temps consacré au déplacement, sont fixées conformément
-aux articles 76 et suivants du règlement sur la justice.
-2
+<sup>2</sup> Pour les juges du Tribunal cantonal, les indemnités de déplacement sont calculées à raison de 74 centimes par kilomètre parcouru par le trajet le plus direct si l'intéressé utilise sa voiture privée ou selon les frais effectifs s'il utilise un autre moyen de transport.
 
-Art. 10
+###### Art. 7 Frais de chancellerie
 
-Autres frais de la partie
+<sup>1</sup> L'émolument perçu pour les photocopies est de 1 franc par copie (format A4). Ce montant peut être réduit si le nombre des photocopies tirées simultanément le justifie.
 
-L’indemnité pour les autres frais de la partie est fixée de manière équitable
-par l’autorité. Elle comprend notamment les frais de déplacement et la
-compensation d’une éventuelle perte de gain.
-Art. 11
-Fixation
-1 Celui qui demande une indemnité doit faire parvenir à l’autorité un
-récapitulatif des opérations effectuées et, au besoin, les pièces justificatives
-des débours engagés. Si l’autorité ne reçoit pas ce récapitulatif avant le
-prononcé de la décision, elle fixe l’indemnité d’office et selon sa libre
-appréciation.
-2 Le montant des honoraires est fixé compte tenu du temps et du travail
-requis, de l’importance de l’affaire ainsi que, dans les affaires de nature
-pécuniaire, de la valeur litigieuse en cause.
-III. Indemnité du défenseur désigné
-Art. 12
-1 Le défenseur désigné a droit à une indemnité qui correspond à 75 % du
+<sup>2</sup> L'émolument pour la consultation du dossier d'une affaire liquidée s'élève à 10 francs. Lorsque la consultation du dossier exige des recherches particulières, un émolument supérieur peut être demandé.
 
-montant qui serait fixé, à titre d’honoraires, en application de l’article 8. Il
-a droit en outre au remboursement de ses débours.
-1bis En cas de fixation sur la base d’une liste de frais détaillée, l’indemnité
-horaire est de 180 francs.
-2 Pour le surplus, les articles 9 et 11 sont applicables.
+# 2 Indemnités de partie
 
-IV. Dispositions finales
-Art. 13
+###### Art. 8 Frais de représentation ou d'assistance – Honoraires
 
-Tarifs spéciaux
+<sup>1</sup> Les honoraires alloués pour la représentation ou l'assistance de la partie sont fixés entre 200 et 10'000 francs. Dans les affaires d'une ampleur ou d'une complexité particulière, le maximum s'élève à 40'000 francs. La fixation des honoraires dus à titre de dépens a lieu sur la base d'un tarif horaire de 250 francs.
 
-Sont réservés les tarifs spéciaux, notamment ceux qui sont relatifs à la
-Commission d’expropriation et aux tribunaux arbitraux en matière
-d’assurances sociales.
+<sup>2</sup> En cas d'action, les honoraires sont fixés conformément aux articles 66 et 67 du règlement sur la justice[^1].
 
-3
+###### Art. 9 Frais de représentation ou d'assistance – Débours
 
-Juridiction administrative, frais de procédure et indemnités – T
+<sup>1</sup> Les débours nécessaires à la conduite de l'affaire sont remboursés au prix coûtant, sous réserve des alinéas 2 et 3.
 
-150.12
+<sup>2</sup> Pour les photocopies effectuées par le mandataire, il est calculé 40 centimes par copie isolée (format A4); lorsque de nombreuses photocopies pouvaient être réalisées ensemble, l'autorité peut réduire ce montant par copie.
 
-Art. 14
+<sup>3</sup> Les indemnités de déplacement, englobant tous les frais (transport, repas, etc.) ainsi que le temps consacré au déplacement, sont fixées conformément aux articles 76 et suivants du règlement sur la justice[^2].
 
-Modification
-a) du tarif des émoluments administratifs
-Le tarif du 9 janvier 1968 des émoluments administratifs est modifié
-comme il suit :
+###### Art. 10 Autres frais de la partie
+
+<sup>1</sup> L'indemnité pour les autres frais de la partie est fixée de manière équitable par l'autorité. Elle comprend notamment les frais de déplacement et la compensation d'une éventuelle perte de gain.
+
+###### Art. 11 Fixation
+
+<sup>1</sup> Celui qui demande une indemnité doit faire parvenir à l'autorité un récapitulatif des opérations effectuées et, au besoin, les pièces justificatives des débours engagés. Si l'autorité ne reçoit pas ce récapitulatif avant le prononcé de la décision, elle fixe l'indemnité d'office et selon sa libre appréciation. Elle en fait de même si le récapitulatif ne répond pas aux exigences fixées en la matière.
+
+<sup>2</sup> Le montant des honoraires est fixé compte tenu du temps et du travail requis, de l'importance de l'affaire ainsi que, dans les affaires de nature pécuniaire, de la valeur litigieuse en cause. En matière d'assurances sociales et en particulier de prévoyance professionnelle, il n'est pas tenu compte de la valeur litigieuse.
+
+<sup>3</sup> L'indemnité est fixée de manière globale dans les cas suivants:
+
+- a) en droit de la circulation routière;
+- b) en droit des étrangers;
+- c) en droit de l'assurance-chômage;
+- d) dans les affaires relevant de la compétence présidentielle en droit fiscal;
+- e) dans les affaires relevant de la compétence présidentielle en droit des constructions.
+
+<sup>4</sup> En cas de fixation globale, l'avocat peut présenter une liste détaillée.
+
+# 3 Indemnité du défenseur désigné
+
+###### Art. 12
+
+<sup>1</sup> Le défenseur désigné a droit à une indemnité qui correspond à 75% du montant qui serait fixé, à titre d'honoraires, en application de l'article 8. Il a droit en outre au remboursement de ses débours.
+
+<sup>1<sup>bis</sup></sup> En cas de fixation sur la base d'une liste de frais détaillée, l'indemnité horaire est de 180 francs.
+
+<sup>2</sup> Pour le surplus, les articles 9 et 11 sont applicables.
+
+# 4 Dispositions finales
+
+###### Art. 13 Tarifs spéciaux
+
+<sup>1</sup> Sont réservés les tarifs spéciaux, notamment ceux qui sont relatifs à la Commission d'expropriation et aux tribunaux arbitraux en matière d'assurances sociales.
+
+###### Art. 14 Modification du tarif des émoluments administratifs
+
+<sup>1</sup> Le tarif du 9 janvier 1968 des émoluments administratifs est modifié comme il suit:
+
 ...
-Art. 15
 
-b) du tarif des dépens en matière civile
+###### Art. 15 Modification du tarif des dépens en matière civile
 
-Le tarif du 28 juin 1988 des honoraires et débours d’avocat dus à titre de
-dépens en matière civile est modifié comme il suit :
+<sup>1</sup> Le tarif du 28 juin 1988 des honoraires et débours d'avocat dus à titre de dépens en matière civile est modifié comme il suit:
+
 ...
-Art. 16
 
-Droit transitoire
+###### Art. 16 … (droit transitoire devenu sans objet)
 
-…
-Art. 17
-Entrée en vigueur
-1 Le présent tarif entre en vigueur à la même date que le code du 23 mai
-1991 de procédure et de juridiction administrative (CPJA). 1)
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
-1) Date d'entrée en vigueur du code : 1er janvier 1992.
+###### Art. 17 Entrée en vigueur
 
-4
+<sup>1</sup> Le présent tarif entre en vigueur à la même date que le code du 23 mai 1991 de procédure et de juridiction administrative (CPJA).[^3]
+
+<sup>2</sup> Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et imprimé en livrets.
+
+BL/AGS 1991 f 847 / d 861
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 17.12.1991 | Acte | acte de base | 01.01.1992 | BL/AGS 1991 f 847 / d 861 |
+| 30.11.2010 | Art. 1 | modifié | 01.01.2011 | 2010_153 |
+| 30.11.2010 | Art. 8 | modifié | 01.01.2011 | 2010_153 |
+| 30.11.2010 | Art. 9 | modifié | 01.01.2011 | 2010_153 |
+| 30.11.2010 | Art. 12 | modifié | 01.01.2011 | 2010_153 |
+| 14.12.2010 | Art. 6 | modifié | 01.01.2011 | 2010_142 |
+| 18.12.2012 | Art. 1 | modifié | 01.01.2013 | 2012_129 |
+| 22.06.2015 | Art. 1 | modifié | 01.07.2015 | 2015_057 |
+| 22.06.2015 | Art. 6 | modifié | 01.07.2015 | 2015_057 |
+| 22.06.2015 | Art. 8 | modifié | 01.07.2015 | 2015_057 |
+| 22.06.2015 | Art. 11 | modifié | 01.07.2015 | 2015_057 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 17.12.1991 | 01.01.1992 | BL/AGS 1991 f 847 / d 861 |
+| Art. 1 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 1 | modifié | 18.12.2012 | 01.01.2013 | 2012_129 |
+| Art. 1 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
+| Art. 6 | modifié | 14.12.2010 | 01.01.2011 | 2010_142 |
+| Art. 6 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
+| Art. 8 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 8 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
+| Art. 9 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+| Art. 11 | modifié | 22.06.2015 | 01.07.2015 | 2015_057 |
+| Art. 12 | modifié | 30.11.2010 | 01.01.2011 | 2010_153 |
+
+[^1]: RSF 130.11
+[^2]: RSF 130.11
+[^3]: Date d'entrée en vigueur du code: 1<sup>er</sup> janvier 1992.
