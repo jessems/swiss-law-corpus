@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordinanza del DFI del 4 settembre 2013 sui controlli della circolazione delle specie di fauna e di flora protette (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2015-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20150203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20150203-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-602-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ e di flora protette
 453.1
 
 (Ordinanza sui controlli CITES)
-del 4 settembre 2013 (Stato 3 febbraio 2015)
+del 4 settembre 2013 (Stato 1° luglio 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 2, 9 capoverso 2, 10 capoverso 3, 11 capoversi 2 e 3 e
@@ -1552,39 +1552,6 @@ Falco cherrug
 
 N. 2014/039 (12 ago. 2014)
 
-Myrmecophila tibicinis
-Pandinus imperator
-Hippopotamus amphibius
-Phelsuma comorensis;
-Phelsuma v-nigra
-Poicephalus robustus;
-Stigmochelys pardalis
-Pericopsis elata
-Pandinus imperator
-Strombus gigas
-Balearica pavonina
-Psittacus erithacus
-Trioceros feae
-Prunus africana
-Strombus gigas
-Corucia zebrata
-Ornithoptera urvillianus
-Ornithoptera victoriae
-Huso huso
-Cuora galbinifrons
-Heosemys annandalii
-Heosemys grandis
-Naja spp. (= N. atra,
-N. kaouthia, N. siamensis)
-Dendrobium nobile
-
-N. 2014/039 (12 ago. 2014)
-N. 2014/039 (12 ago. 2014)
-N. 2014/039 (12 ago. 2014)
-N. 2014/039 (12 ago. 2014)
-
-Congo
-(Repubblica democratica)
 Costa d’Avorio
 Ghana
 Grenada
@@ -1597,28 +1564,65 @@ Isole Salomone
 Kazakistan
 Laos (Repubblica Popolare
 Democratica del)
+Madagascar
 
 13
 14
 
 22
 
+Myrmecophila tibicinis
 N. 2014/039 (12 ago. 2014)
+Pandinus imperator
 N. 2014/039 (12 ago. 2014)
+Hippopotamus amphibius
+N. 2014/039 (12 ago. 2014)
+Phelsuma comorensis;
+N. 2014/039 (12 ago. 2014)
+Phelsuma v-nigra
+Pericopsis elata
+N. 2014/039 (12 ago. 2014)
+Pandinus imperator
 N. 2014/039 (12. ago. 2014)
+Strombus gigas
 N. 2014/039 (12 ago. 2014)
+Balearica pavonina
 N. 2014/039 (12 ago. 2014)
+Psittacus erithacus
 N. 2014/039 (12 ago. 2014)
+Trioceros feae
+Prunus africana
+Strombus gigas
+N. 2014/039 (12 ago. 2014)
+Corucia zebrata
+N. 2014/039 (12 ago. 2014)
+Ornithoptera urvillianus
+Ornithoptera victoriae
+Huso huso
+N. 2014/039 (12 ago. 2014)
+Esemplari di tutte le specie di
+N. 2015/013 (19 mar. 2015)
+cui agli allegati I-III CITES
+Coracopis vasa
+N. 2014/039 (12 ago. 2014)
+Calumma spp. e Furcifer spp.
+N. 2014/039 (12 ago. 2014)
+(eccetto C. andringitraense,
+C. boettgeri, C. brevicorne,
+C. crypticum, C. fallax, C. gallus,
+C. gastrotaenia, C. glawi,
+C. globifer, C. guillaumeti,
+C. malthe, C. marojezense,
+C. nausutum, C. oshaughnessyi,
+C. parsonii, C. vencesi, F. antimena, F. bifidus, F. campani,
+F. lateralis, F. minor, F. oustaleti,
+F. pardalis, F. petteri,
+F. rhinoceratus, F. verrucosus e
+F. willsii)
 
-N. 2014/039 (12 ago. 2014)
-N. 2014/039 (12 ago. 2014)
-
-N. 2014/039 (12 ago. 2014)
-N. 2014/039 (12 ago. 2014)
-
-Nuovo testo giusta il n. I cpv. 2 dellʼO dellʼUSAV dellʼ11 nov. 2014, in vigore dal
-1° dic. 2014 (RU 2014 3813).
-Le notifiche sono consultabili sul sito internet del Segretariato CITES: www.cites.org >
+Nuovo testo giusta il n. I dellʼO del DFI del 10 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1891).
+Le notifiche sono consultabili sul sito Internet del Segretariato CITES: www.cites.org >
 Français > Documents > Notifications aux Parties.
 
 453.1
@@ -1627,20 +1631,11 @@ O sui controlli CITES
 
 Paese
 
-Animale, pianta, prodotto
-
-Notifica14
-
-Madagascar
-
-Coracopis vasa
-
-N. 2014/039 (12 ago. 2014)
-
 Mali
 Mozambico
 
 Niger
+Nigeria
 Ruanda
 Russia (Federazione)
 Sudan
@@ -1650,20 +1645,10 @@ Tanzania
 Togo
 Vietnam
 
-Calumma spp. e Furcifer spp.
-N. 2014/039 (12 ago. 2014)
-(eccetto C. andringitraense,
-C. boettgeri, C. brevicorne, C.
-crypticum, C. fallax, C. gallus, C.
-gastrotaenia, C. glawi,
-C. globifer, C. guillaumeti,
-C. malthe, C. marojezense,
-C. nausutum, C. oshaughnessyi,
-C. parsonii, C. vencesi, F. antimena, F. bifidus, F. campani,
-F. lateralis, F. minor, F. oustaleti,
-F. pardalis, F. petteri,
-F. rhinoceratus, F. verrucosus e
-F. willsii)
+Animale, pianta, prodotto
+
+Notifica14
+
 Phelsuma spp. (eccetto
 N. 2014/039 (12 ago. 2014)
 P. grandis, P. kochi, P. laticauda,
@@ -1676,10 +1661,15 @@ Cordylus mossambicus
 N. 2014/039 (12 ago. 2014)
 Cordylus tropidosternum
 Hippopotamus amphibius
-Cycadaceae, Stangeriaceae e
-Zamiaceae
+N. 2014/039 (12 ago. 2014)
+Cycadaceae, Stangeriaceae
+N. 2014/039 (12 ago. 2014)
+e Zamiaceae
 Chamaeleo africanus
 N. 2014/039 (12 ago. 2014)
+Esemplari di tutte le specie
+N. 2015/014 (19 mar. 2015)
+di cui agli allegati I–III CITES
 Balearica regulorum
 N. 2014/039 (12 ago. 2014)
 Huso huso
@@ -1690,8 +1680,8 @@ Balearica pavonina
 N. 2014/039 (12 ago. 2014)
 Agapornis fischeri
 N. 2014/039 (12 ago. 2014)
-N. 2014/039 (12 ago. 2014)
 Malacochersus tornieri
+N. 2014/039 (12 ago. 2014)
 È consentito il commercio di
 esemplari prodotti in stabilimenti
 per i quali è fissata una quota
