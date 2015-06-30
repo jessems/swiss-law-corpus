@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.111"
 title: "Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)"
 lang: "de"
-version: "2012-12-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/809/show_as_json"
+version: "2015-07-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/761.111/versions/909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1967"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)
 
-vom 14.11.1983 (Stand 01.12.2012)
+vom 14.11.1983 (Stand 01.07.2015)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -94,9 +94,19 @@ verordnet:
 
 ###### Art. 8 Kontrollschilder
 
-<sup>1</sup> Kontrollschilder werden zu den Selbstkosten abgegeben; sie bleiben im Eigentum des Kantons.
+<sup>1</sup> Kontrollschilder werden zu Selbstkosten abgegeben. Vorbehalten bleibt Art. 8a. \*
 
 <sup>2</sup> Beschädigte oder unleserliche Schilder werden auf Kosten des Halters ersetzt.
+
+<sup>3</sup> Der Fahrzeughalter hat keinen Anspruch auf ein bestimmtes Kontrollschild. \*
+
+<sup>4</sup> Ein zurückgegebenes Kontrollschild wird mindestens ein Jahr freigehalten, sofern der frühere Inhaber nicht darauf verzichtet. \*
+
+###### Art. 8a \* Versteigerung von begehrenswerten Kontrollschildern
+
+<sup>1</sup> Das Strassenverkehrsamt kann Kontrollschilder für Motorwagen und Motorräder mit einer niedrigen oder besonderen Nummer dem Meistbietenden zuteilen.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten der Versteigerung.
 
 ###### Art. 9 Prüfung von Motorfahrrädern
 
@@ -130,6 +140,10 @@ Lf. Nr. / Abl. 684
 | 26.11.2012 | 01.12.2012 | Art. 1 Abs. 2 | aufgehoben | 1249 / 2012, S. 1438 |
 | 26.11.2012 | 01.12.2012 | Art. 2 | aufgehoben | 1249 / 2012, S. 1438 |
 | 26.11.2012 | 01.12.2012 | Art. 10 Abs. 1 | geändert | 1249 / 2012, S. 1438 |
+| 23.02.2015 | 01.07.2015 | Art. 8 Abs. 1 | geändert | 1282 / 2015, S. 231 |
+| 23.02.2015 | 01.07.2015 | Art. 8 Abs. 3 | eingefügt | 1282 / 2015, S. 231 |
+| 23.02.2015 | 01.07.2015 | Art. 8 Abs. 4 | eingefügt | 1282 / 2015, S. 231 |
+| 23.02.2015 | 01.07.2015 | Art. 8a | eingefügt | 1282 / 2015, S. 231 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -145,6 +159,10 @@ Lf. Nr. / Abl. 684
 | Art. 3 | 04.09.1995 | 01.01.1996 | totalrevidiert | 568 / 1995, S. 757 |
 | Art. 3 | 15.09.1997 | 01.01.1998 | totalrevidiert | 649 / 1997, S. 737 |
 | Art. 4 | 15.09.1997 | 01.01.1998 | totalrevidiert | 649 / 1997, S. 737 |
+| Art. 8 Abs. 1 | 23.02.2015 | 01.07.2015 | geändert | 1282 / 2015, S. 231 |
+| Art. 8 Abs. 3 | 23.02.2015 | 01.07.2015 | eingefügt | 1282 / 2015, S. 231 |
+| Art. 8 Abs. 4 | 23.02.2015 | 01.07.2015 | eingefügt | 1282 / 2015, S. 231 |
+| Art. 8a | 23.02.2015 | 01.07.2015 | eingefügt | 1282 / 2015, S. 231 |
 | Art. 10 | 24.10.1994 | 01.01.1995 | totalrevidiert | 529 / 1994, S. 887 |
 | Art. 10 Abs. 1 | 26.11.2012 | 01.12.2012 | geändert | 1249 / 2012, S. 1438 |
 
