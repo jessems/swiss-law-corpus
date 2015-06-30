@@ -1,28 +1,29 @@
 ---
 jurisdiction: "SZ"
 number: "142.211"
-title: "Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat"
+title: "Regierungsratsbeschluss über die Verteilung der Kantonsratssitze auf die Gemeinden"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/82806/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/82810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16777"
 format: "pdf"
 ---
 
 142.211
-Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat 1
-(Vom 6. September 2011)
+Regierungsratsbeschluss über die Verteilung der Kantonsratssitze auf die
+Gemeinden 1
+(Vom 16. Juni 2015)
 
 Der Regierungsrat des Kantons Schwyz,
-in Vollzug des § 26 der Kantonsverfassung (Fassung gemäss Kantonsratsbeschluss vom 26. April 1963),2 gestützt auf die Ergebnisse der eidgenössischen
-Volkszählung 2010,
+gestützt auf § 2 Abs. 3 des Kantonsratswahlgesetzes vom 17. Dezember 2014, 2
 
 beschliesst:
 §1
 
 Sitzverteilung
 
-Die 100 Abgeordneten des Kantonsrates werden bei einem Teilungsquotienten von 1460 (Wohnbevölkerung 146 730 abgerundet auf das nächste Tausend : 100) auf die Gemeinden wie folgt verteilt:
+Die 100 Sitze des Kantonsrates werden auf die Gemeinden (Wahlkreise) wie
+folgt verteilt:
 Gemeinde
 
 Schwyz
@@ -55,46 +56,85 @@ Küssnacht
 Wollerau
 Freienbach
 Feusisberg
+Total
+SRSZ 1.2.2016
 
-SRSZ 1.1.2015
+WohnbevölkerungEnde 2014
 
-Wohnbevölkerung
+Vorwegverteilung
+Sitze
 
-14 423
-10 699
-8411
-3561
-3182
-1781
-2143
-812
-2305
-1055
-864
-1033
-563
-789
-87
-2094
-7850
-6036
-4652
-1025
-199
-8457
-2980
-4650
-3134
-14 385
-12 224
-6916
-15 647
-4773
-146 730
+Hauptverteilung
+Sitze
 
-1. Verteilung
-Mandate
-Rest
+Restverteilung
+Sitze
+
+Total
+
+14 802
+11 248
+8 631
+3 469
+3 286
+1 872
+2 284
+886
+2 316
+1 075
+907
+1 124
+600
+785
+91
+2 201
+8 196
+6 630
+5 076
+1 028
+190
+8 839
+3 206
+4 795
+3 403
+14 897
+12 377
+6 969
+16 059
+4 949
+152 191
+
+0
+0
+0
+0
+0
+0
+0
+1
+0
+1
+1
+1
+1
+1
+1
+0
+0
+0
+0
+1
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+9
 
 9
 7
@@ -119,73 +159,56 @@ Rest
 0
 5
 2
-3
+2
 2
 9
-8
+7
 4
 10
 3
-87
+85
 
-1283
-479
-1111
-641
-262
-321
-683
-845
+0
+0
+1
+0
+0
+0
+1
+0
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+1
+0
+1
+0
+0
+1
+0
+0
+0
+6
 
-634
-550
-196
-272
-1157
-60
-270
-214
-1245
-544
-1076
-1047
-393
-
-2. Vert.
-Mandate
-
-3. Vert.
-Mandate
-
-total
-Mandate
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
 9
-
-1
-1
-1
-1
-4
-
-10
 7
 6
 2
 2
 1
+2
 1
-1
-1
+2
 1
 1
 1
@@ -202,21 +225,25 @@ Mandate
 2
 3
 2
-10
+9
 8
 4
 10
 3
 100
+
+Sitze
+
 1
 
 142.211
+
 §2
 
 Aufhebung bisherigen Rechts
 
 Der Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat
-vom 13. August 20023 wird aufgehoben.
+vom 6. September 2011 3 wird aufgehoben.
 §3
 
 Veröffentlichung und Inkrafttreten
@@ -224,17 +251,15 @@ Veröffentlichung und Inkrafttreten
 Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Er wird auf den 1. September 20114 in Kraft gesetzt und tritt bei den Erneuerungswahlen des Kantonsrates im Frühjahr 2012 erstmals in Wirksamkeit.
+Er wird auf den 1. Juli 2015 in Kraft gesetzt und tritt bei den Erneuerungswahlen des Kantonsrates im Frühjahr 2016 erstmals in Wirksamkeit.
 1
 
 1
 
-GS 23-11.
-SRSZ 100.000.
+GS 24-35.
+SRSZ 120.200.
 3
-GS 20-260.
-4
-Abl 2011 1835.
+GS 23-11.
 2
 
 2
