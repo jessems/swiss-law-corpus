@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.11"
 title: "Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.11/versions/3896/show_as_json"
+version: "2015-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.11/versions/4397/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14983"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-VO)
 
-Vom 06.07.2004 (Stand 01.01.2012)
+Vom 06.07.2004 (Stand 01.07.2015)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -81,11 +81,11 @@ beschliesst:
 
 ###### § 10 Budgetstruktur (§ 18 WoVG)
 
-<sup>1</sup> Das Finanzdepartement bereitet die Budgetstruktur zusammen mit den anderen Departementen vor.
+<sup>1</sup> Das Finanzdepartement bereitet die Struktur der Globalbudgets zuhanden der Sachkommissionen (§ 88 <sup>quinquies</sup> Geschäftsreglement Kantonsrat[^2]) sowie die Budgetstruktur zusammen mit den Departementen vor.\*
 
-<sup>2</sup> Der Regierungsrat stellt rechtzeitig Antrag an den Kantonsrat.\*
+<sup>2</sup> Das für das Globalbudget zuständige Departement vertritt die Anträge vor der Sachkommission.\*
 
-<sup>3</sup> Die Budgetstruktur gilt für die vier auf das Wahljahr folgenden Kalenderjahre.
+<sup>3</sup> …\*
 
 ###### § 11 Mehrjährige Globalbudgets (§ 20 WoVG)
 
@@ -387,6 +387,9 @@ GS 99, 210
 | 31.10.2011 | 01.01.2012 | § 33 Abs. 5 | aufgehoben | GS 2011, 55 |
 | 31.10.2011 | 01.01.2012 | § 35 Abs. 1 | geändert | GS 2011, 55 |
 | 31.10.2011 | 01.01.2012 | § 44 Abs. 1 | geändert | GS 2011, 55 |
+| 31.03.2015 | 01.07.2015 | § 10 Abs. 1 | geändert | GS 2015, 12 |
+| 31.03.2015 | 01.07.2015 | § 10 Abs. 2 | geändert | GS 2015, 12 |
+| 31.03.2015 | 01.07.2015 | § 10 Abs. 3 | aufgehoben | GS 2015, 12 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -398,7 +401,10 @@ GS 99, 210
 | § 2 Abs. 2 | 31.10.2011 | 01.01.2012 | geändert | GS 2011, 55 |
 | § 3 Abs. 3 | 02.03.2009 | 01.05.2009 | geändert | - |
 | § 9 | 02.03.2009 | 01.05.2009 | totalrevidiert | - |
+| § 10 Abs. 1 | 31.03.2015 | 01.07.2015 | geändert | GS 2015, 12 |
 | § 10 Abs. 2 | 02.03.2009 | 01.05.2009 | geändert | - |
+| § 10 Abs. 2 | 31.03.2015 | 01.07.2015 | geändert | GS 2015, 12 |
+| § 10 Abs. 3 | 31.03.2015 | 01.07.2015 | aufgehoben | GS 2015, 12 |
 | § 11 Abs. 2, a) | 02.03.2009 | 01.05.2009 | aufgehoben | - |
 | § 16 Abs. 3 | 02.03.2009 | 01.05.2009 | aufgehoben | - |
 | § 16 Abs. 4 | 02.03.2009 | 01.05.2009 | eingefügt | - |
@@ -418,3 +424,4 @@ GS 99, 210
 | § 45 Abs. 3 | 02.03.2009 | 01.05.2009 | eingefügt | - |
 
 [^1]: BGS 115.1.
+[^2]: BGS121.2.
