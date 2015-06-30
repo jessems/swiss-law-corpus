@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "221.200"
 title: "Einführungsgesetz zur Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/1594/show_as_json"
+version: "2015-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/221.200/versions/2126/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1510"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Zivilprozessordnung
 
 (EG ZPO)
 
-Vom 23.03.2010 (Stand 01.01.2013)
+Vom 23.03.2010 (Stand 01.07.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -126,12 +126,14 @@ beschliesst:
 - a) Streitigkeiten gemäss Art. 5 Abs. 1 lit. a–d, g und h sowie 6 ZPO, wenn diese nicht der Einzelrichterin oder dem Einzelrichter des Handelsgerichts zugewiesen sind,
 - b) Beschwerden gemäss Art. 165 der Handelsregisterverordnung (HRegV) vom 17. Oktober 2007[^13].
 
+<sup>2</sup> Werden mehrere Personen, von denen nicht jede die Anforderung des Art. 6 Abs. 2 lit. c ZPO erfüllt, gemeinsam beklagt, so ist das Bezirksgericht zuständig, wenn es für die Klage gegen eine dieser Personen zuständig ist. \*
+
 ###### § 13 Einzelrichterin oder Einzelrichter
 
 <sup>1</sup> Ein hauptamtliches Mitglied des Handelsgerichts entscheidet als Einzelrichterin oder Einzelrichter über die
 
-- a) im summarischen Verfahren zu entscheidenden Angelegenheiten, ausgenommen die vorläufige Eintragung gesetzlicher Grundpfandrechte gemäss Art. 249 lit. d Ziff. 5 ZPO,
-- b) gemäss der Handelsregisterverordnung einem Gericht zugewiesenen Angelegenheiten, ausgenommen Beschwerden gemäss Art. 165 HRegV.
+- a) \* im summarischen Verfahren zu entscheidenden Angelegenheiten,
+- b) \* gemäss der Handelsregisterverordnung einem Gericht zugewiesenen Streitigkeiten.
 
 <sup>2</sup> Es kann im vorsorglichen Massnahmeverfahren eine Fachrichterin oder einen Fachrichter beratend beiziehen.
 
@@ -174,7 +176,7 @@ beschliesst:
 - g) die vorsorgliche Beweisführung (Art. 158 ZPO),
 - h) Bewilligung und Entzug der unentgeltlichen Mediation (Art. 218 ZPO),
 - i) die Delegation der Anhörung des Kindes (Art. 298 Abs. 1 ZPO),
-- k) die Anordnung einer Vertretung des Kindes (Art. 299 Abs. 1 ZPO).
+- k) \* die Anordnung einer Vertretung des Kindes oder der betroffenen Person (Art. 314a<sup>bis</sup>, 449a ZGB und Art. 299 Abs. 1 ZPO).
 
 <sup>3</sup> Sie oder er führt die Anhörung nach Art. 287 Abs. 1 ZPO und die Einigungsverhandlung nach Art. 291 ZPO durch.﻿
 
@@ -317,6 +319,10 @@ Inkrafttreten: 1. Januar 2011[^16]
 | 06.12.2011 | 01.01.2013 | § 19 Abs. 1, lit. e) | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 19 Abs. 1, lit. f) | aufgehoben | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 21a | eingefügt | 2012/6-03 |
+| 02.06.2015 | 01.07.2015 | § 12 Abs. 2 | eingefügt | 2015/3-20 |
+| 02.06.2015 | 01.07.2015 | § 13 Abs. 1, lit. a) | geändert | 2015/3-20 |
+| 02.06.2015 | 01.07.2015 | § 13 Abs. 1, lit. b) | geändert | 2015/3-20 |
+| 02.06.2015 | 01.07.2015 | § 16 Abs. 2, lit. k) | geändert | 2015/3-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -337,11 +343,15 @@ Inkrafttreten: 1. Januar 2011[^16]
 | § 10 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 11 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 11 Abs. 1, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 12 Abs. 2 | 02.06.2015 | 01.07.2015 | eingefügt | 2015/3-20 |
+| § 13 Abs. 1, lit. a) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-20 |
+| § 13 Abs. 1, lit. b) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-20 |
 | § 15a | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 15b | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 16 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 16 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 16 Abs. 1, lit. d) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 16 Abs. 2, lit. k) | 02.06.2015 | 01.07.2015 | geändert | 2015/3-19 |
 | § 17 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 17 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 19 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
