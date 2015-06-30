@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.638"
 title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Executive Master in Art Market Studies an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-09-01"
-source: "https://zh.odat.ch/cc/415.638-074.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/415.638-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23819"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -183,11 +183,9 @@ Die Trägerschaft obliegt der Philosophischen Fakultät der Universität Zürich
 
 <sup>4</sup> Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
-###### § 15 Benotung
+###### § 15[^4] Benotung
 
-<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
-
-<sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Einzelnoten.
+Die Leistungsnachweise sowie die Abschlussarbeit werden mit «bestanden» oder «nicht bestanden» bewertet.
 
 ###### § 16 Diploma Supplement
 
@@ -274,3 +272,4 @@ Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und e
 [^1]: OS 66, 473; Begründung siehe ABl 2011, 1687.
 [^2]: Inkrafttreten: 1. September 2011.
 [^3]: LS 415.112.
+[^4]: Fassung gemäss URB vom 7. April 2015 (OS 70, 234; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
