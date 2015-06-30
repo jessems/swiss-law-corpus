@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.622"
 title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Applied History an der Philosophischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-02-01"
-source: "https://zh.odat.ch/cc/415.622-068.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/415.622-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23738"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -166,7 +166,7 @@ Die Philosophische Fakultät der Universität Zürich ist Trägerin der Weiterbi
 
 <sup>2</sup> Die Schlussnote errechnet sich aus dem mit den jeweiligen Kreditpunkten gewichteten Mittel der Einzelnoten.
 
-<sup>3</sup> Die Schlussnote bestimmt das Prädikat wie folgt: 6,0 summa cum laude (ausgezeichnet); ab 5,5 insigni cum laude (sehr gut); ab 5 magna cum laude (gut); ab 4,5 cum laude (befriedigend); ab 4 rite (genügend).
+<sup>3</sup> ...[^3]
 
 ###### § 14 Diploma Supplement
 
@@ -248,3 +248,4 @@ Diese Verordnung tritt am 1. Februar 2010 in Kraft.
 
 [^1]: OS 65, 71.
 [^2]: LS 415.112.
+[^3]: Aufgehoben durch URB vom 7. April 2015 (OS 70, 218; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
