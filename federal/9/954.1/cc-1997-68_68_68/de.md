@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Bundesgesetz vom 24. März 1995 über die Börsen und den Effektenhandel (Börsengesetz, BEHG)"
 short: "BEHG"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20150101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 954.1
 
 (Börsengesetz, BEHG)
-vom 24. März 1995 (Stand am 1. Januar 2015)
+vom 24. März 1995 (Stand am 1. Juli 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1, 98 Absatz 1 und 122 der Bundesverfassung1,2
@@ -1502,8 +1502,14 @@ a.85 ein Geheimnis offenbart, das ihm in seiner Eigenschaft als Organ, Angestell
 anvertraut worden ist oder das er in seiner dienstlichen Stellung wahrgenommen hat;
 b.
 
-zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht.
+zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
 
+c.86
+
+ein ihm nach Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
+
+1bis Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder
+einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.87
 2 Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
@@ -1514,23 +1520,13 @@ oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
 5 Vorbehalten bleiben die eidgenössischen und kantonalen Bestimmungen über die
 
 Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
-6 Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen
-
-den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches86 kommen zur
-Anwendung.
-Art. 4487
-
-Zuständigkeit
-
-1 Verfolgung und Beurteilung der Handlungen nach den Artikeln 40 und 40a unter-
-
-stehen der Bundesgerichtsbarkeit.
 
 83
 84
 85
 
 86
+
 87
 
 22
@@ -1542,14 +1538,28 @@ in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 Fassung gemäss Anhang Ziff. 6 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über
 Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073;
 BBl 2013 6857).
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Mai 2013
-(AS 2013 1103; BBl 2011 6873).
+Eingefügt durch Ziff. I 3 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit
+der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
+Eingefügt durch Ziff. I 3 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit
+der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
 
 954.1
 
 Börsengesetz
 
+6 Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen
+
+den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches88 kommen zur
+Anwendung.
+Art. 4489
+
+Zuständigkeit
+
+1 Verfolgung und Beurteilung der Handlungen nach den Artikeln 40 und 40a unter-
+
+stehen der Bundesgerichtsbarkeit.
 2 Eine Übertragung der Zuständigkeit auf die kantonalen Behörden ist ausgeschlos-
 
 sen.
@@ -1564,12 +1574,12 @@ Art. 46
 
 Änderung des Strafgesetzbuches
 
-…88
+…90
 Art. 47
 
 Änderung des Bankengesetzes
 
-…89
+…91
 Art. 48
 
 Kantonale Erlasse
@@ -1594,7 +1604,23 @@ bei der FINMA zu melden und ihre Reglemente einzureichen.
 2 Die FINMA entscheidet über die Bewilligung grundsätzlich innert eines Jahres
 
 nach Inkrafttreten des Gesetzes.
+88
+89
+90
+91
+
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Mai 2013
+(AS 2013 1103; BBl 2011 6873).
+Die Änderung kann unter AS 1997 68 konsultiert werden.
+Die Änderung kann unter AS 1997 68 konsultiert werden.
+
+23
+
+954.1
 Art. 50
+
+Börsen und Effektenhandel
 
 Übergangsbestimmungen für Effektenhändler
 
@@ -1606,30 +1632,17 @@ verlängern oder verkürzen, wenn besondere Verhältnisse vorliegen.
 2 Die FINMA entscheidet über die Bewilligung grundsätzlich innert dreier Jahre
 
 nach Inkrafttreten des Gesetzes.
-
-88
-89
-
-Die Änderung kann unter AS 1997 68 konsultiert werden.
-Die Änderung kann unter AS 1997 68 konsultiert werden.
-
-23
-
-954.1
-
-Börsen und Effektenhandel
-
 3 Wer am 31. Dezember 1992 als Ausländer oder als ausländisch beherrschte Gesell-
 
 schaft an einer Schweizer Börse zugelassen war, braucht das Erfordernis des Gegenrechts nach Artikel 37 nicht nachzuweisen.
-Art. 5190
+Art. 5192
 Art. 52
 
 Pflicht zur Unterbreitung eines Angebots
 
 Wer bei Inkrafttreten dieses Gesetzes direkt, indirekt oder in gemeinsamer Absprache mit Dritten über Beteiligungspapiere verfügt, die ihm die Kontrolle über mehr
 als 331/3 Prozent, aber weniger als 50 Prozent der Stimmrechte einer Zielgesellschaft verleihen, muss ein Angebot für alle kotierten Beteiligungspapiere der Gesellschaft unterbreiten, wenn er Beteiligungspapiere erwirbt und damit den Grenzwert von 50 Prozent der Stimmrechte überschreitet.
-Art. 5391
+Art. 5393
 
 Übergangsbestimmungen zur Änderung vom 28. September 2012
 
@@ -1641,7 +1654,7 @@ Beteiligung innert eines Jahres melden.
 
 vom 28. September 2012 erstmals von den Bestimmungen des 5. Abschnitts erfasst
 werden.
-Art. 5492
+Art. 5494
 Art. 55
 
 Referendum und Inkrafttreten
@@ -1649,13 +1662,6 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 199793
-Datum des Inkrafttretens der Art. 2 Bst. e, 20 Abs. 1–4 und 6, 21, 22, 23 Abs. 3–5, 24–27,
-29 Abs. 1 und 2, 30 Abs. 1, 31 Abs. 1–4, 32 Abs. 1–5 und 7, 33, 35 Abs. 2 Bst. d und e,
-41 Abs. 1 Bst. a und b sowie Abs. 2, 42 und 51–54: 1. Januar 199894
-
-90
-91
 92
 93
 94
@@ -1668,5 +1674,26 @@ Fassung gemäss Ziff. I des BG vom 28. Sept. 2012, in Kraft seit 1. Mai 2013
 (AS 2013 1103; BBl 2011 6873).
 Aufgehoben durch Ziff. I des BG vom 28. Sept. 2012, mit Wirkung seit 1. Mai 2013
 (AS 2013 1103; BBl 2011 6873).
+
+Börsengesetz
+
+954.1
+
+Datum des Inkrafttretens: 1. Februar 199795
+Datum des Inkrafttretens der Art. 2 Bst. e, 20 Abs. 1–4 und 6, 21, 22, 23 Abs. 3–5, 24–27,
+29 Abs. 1 und 2, 30 Abs. 1, 31 Abs. 1–4, 32 Abs. 1–5 und 7, 33, 35 Abs. 2 Bst. d und e,
+41 Abs. 1 Bst. a und b sowie Abs. 2, 42 und 51–54: 1. Januar 199896
+
+95
+96
+
 BRB vom 2. Dez. 1996
 Art. 1 der V vom 13. Aug. 1997 (AS 1997 2044).
+
+25
+
+954.1
+
+26
+
+Börsen und Effektenhandel

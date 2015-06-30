@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/68_68_68"
 title: "Legge federale del 24 marzo 1995 sulle borse e il commercio di valori mobiliari (Legge sulle borse, LBVM)"
 short: "LBVM"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20150101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/68_68_68/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-68_68_68-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle borse e il commercio di valori mobiliari
 954.1
 
 (Legge sulle borse, LBVM)
-del 24 marzo 1995 (Stato 1° gennaio 2015)
+del 24 marzo 1995 (Stato 1° luglio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1, 98 capoverso 1 e 122 della Costituzione federale1;2
@@ -1532,12 +1532,10 @@ a.90 rivela un segreto che gli è confidato nella sua qualità di organo, di imp
 valori mobiliari o di cui ha notizia per la sua carica o funzione;
 b.
 
-tenta di istigare a una simile violazione del segreto professionale.
+tenta di istigare a una simile violazione del segreto professionale;
 
-2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
-3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
-
-pecuniaria è di almeno 45 aliquote giornaliere.
+c.91 divulga un segreto che gli è stato rivelato ai sensi della lettera a, oppure lo
+sfrutta per sé o per altri.
 
 87
 
@@ -1546,6 +1544,8 @@ pecuniaria è di almeno 45 aliquote giornaliere.
 89
 
 90
+
+91
 
 22
 
@@ -1560,11 +1560,20 @@ federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 20
 5205; FF 2006 2625).
 Nuovo testo giusta il n. 6 dell’all. alla L del 20 giu. 2014 (Concentrazione della sorveglianza sulle imprese di revisione e sulle società di audit), in vigore dal 1° gen. 2015
 (RU 2014 4073; FF 2013 5901).
+Introdotta dal n. I 3 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014 5347
+5357).
 
 954.1
 
 L sulle borse
 
+1bis È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria
+chiunque, commettendo un atto di cui al capoverso 1 lettera a o c, ottiene per sé o
+per altri un vantaggio patrimoniale.92
+2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
+3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
+
+pecuniaria è di almeno 45 aliquote giornaliere.
 4 La rivelazione del segreto è punibile anche dopo la cessazione della carica, della
 
 funzione o dell’esercizio della professione.
@@ -1574,8 +1583,8 @@ di dare informazioni all’autorità e sull’obbligo di testimoniare in giudizi
 6 Il perseguimento e il giudizio delle azioni punibili in conformità di queste disposi-
 
 zioni competono ai Cantoni. Sono applicabili le disposizioni generali del Codice
-penale91.
-Art. 4492
+penale93.
+Art. 4494
 
 Competenza
 
@@ -1594,13 +1603,35 @@ Art. 46
 
 Modifica del Codice penale
 
-…93
+…95
 Art. 47
 
 Modifica della legge sulle banche
 
-…94
+…96
+
+92
+
+93
+94
+95
+96
+
+Introdotto dal n. I 3 della LF del 12 dic. 2014 2014 sull’estensione della punibilità della
+violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014
+5347 5357).
+RS 311.0
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+La mod. può essere consultata alla RU 1997 68.
+La mod. può essere consultata alla RU 1997 68.
+
+23
+
+954.1
 Art. 48
+
+Borse e commercio di valori mobiliari
 
 Legislazione cantonale
 
@@ -1614,24 +1645,7 @@ mobiliari non si applicano più alle borse e ai commercianti che hanno ottenuto 
 
 anno dopo l’entrata in vigore della presente legge, quelle concernenti i commercianti
 tre anni dopo la sua entrata in vigore.
-
-91
-92
-93
-94
-
-RS 311.0
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-La mod. può essere consultata alla RU 1997 68.
-La mod. può essere consultata alla RU 1997 68.
-
-23
-
-954.1
 Art. 49
-
-Borse e commercio di valori mobiliari
 
 Disposizioni transitorie per le borse
 
@@ -1655,7 +1669,7 @@ contare dall’entrata in vigore della presente legge.
 3 Le persone che il 31 dicembre 1992 erano ammesse a una borsa svizzera in quanto
 
 stranieri o società dominate da stranieri non sono tenute a comprovare l’adempimento delle condizioni di reciprocità ai sensi dell’articolo 37.
-Art. 5195
+Art. 5197
 Art. 52
 
 Obbligo di presentare un’offerta
@@ -1665,7 +1679,19 @@ indirettamente o d’intesa con terzi titoli di partecipazione che assicurano lo
 società mirata devono presentare un’offerta relativa a tutti i titoli di partecipazione di
 questa società quotati in borsa, se con l’acquisto di titoli di partecipazione superano
 il limite del 50 per cento dei diritti di voto.
-Art. 5396
+
+97
+
+24
+
+Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103;
+FF 2011 6109).
+
+954.1
+
+L sulle borse
+
+Art. 5398
 
 Disposizioni transitorie della modifica del 28 settembre 2012
 
@@ -1676,22 +1702,7 @@ partecipazione retta per la prima volta dall’articolo 20, deve dichiarare la s
 
 modifica del 28 settembre 2012, sono rette per la prima volta dalle disposizioni della
 sezione 5.
-
-95
-96
-
-24
-
-Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103;
-FF 2011 6109).
-Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
-(RU 2013 1103; FF 2011 6109).
-
-954.1
-
-L sulle borse
-
-Art. 5497
+Art. 5499
 Art. 55
 
 Referendum ed entrata in vigore
@@ -1699,19 +1710,20 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 199798
+Data dell’entrata in vigore: 1° febbraio 1997100
 Gli art. 2 lett. e, 20 cpv. 1–4 e 6, 21, 22, 23 cpv. 3–5, 24–27, 29 cpv. 1 e 2, 30 cpv. 1,
 31 cpv. 1–4, 32 cpv. 1–5 e 7, 33, 35 cpv. 2 lett. d ed e, 41 cpv. 1 lett. a e b, nonché cpv. 2,
-42 e 51–54: 1° gennaio 1998.99
+42 e 51–54: 1° gennaio 1998.101
 
-97
 98
-99
 
+Nuovo testo giusta il n. I della LF del 28 set. 2012, in vigore dal 1° mag. 2013
+(RU 2013 1103; FF 2011 6109).
+99
 Abrogato dal n. I della LF del 28 set. 2012, con effetto dal 1° mag. 2013 (RU 2013 1103;
 FF 2011 6109).
-DCF del 2 dic. 1996.
-Art. 1 dell’O del 13 ago. 1997 (RU 1997 2044).
+100 DCF del 2 dic. 1996.
+101 Art. 1 dell’O del 13 ago. 1997 (RU 1997 2044).
 
 25
 
