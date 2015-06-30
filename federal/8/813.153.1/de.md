@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Verordnung vom 18. Mai 2005 über Gebühren für den Bundesvollzug der Chemikaliengesetzgebung (Chemikaliengebührenverordnung, ChemGebV)"
 short: "ChemGebV"
 lang: "de"
-version: "2014-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20140715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20140715-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Chemikaliengesetzgebung
 813.153.1
 
 (Chemikaliengebührenverordnung, ChemGebV)
-vom 18. Mai 2005 (Stand am 15. Juli 2014)
+vom 18. Mai 2005 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 des Chemikaliengesetzes vom 15. Dezember 20001 (ChemG)
@@ -146,7 +146,7 @@ Chemikaliengebührenverordnung
 Anhang6
 (Art. 4 Abs. 1)
 
-I. Gebühren nach der Chemikalienverordnung vom 18. Mai 20057
+I. Gebühren nach der Chemikalienverordnung vom 5. Juni 20157
 (ChemV)
 Franken
 
@@ -156,37 +156,30 @@ Prüfung von Anmeldungen neuer Stoffe
 
 1.1
 
-Inhalt einer Anmeldung nach Artikel 18 Absatz 2 ChemV
-für eine massgebende Menge nach Artikel 16a ChemV von
-weniger als 10 Tonnen pro Jahr
-
-500– 8 000
+Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV
+für eine Menge von weniger als 10 Tonnen pro Jahr
 
 1.2
 
-Inhalt einer Anmeldung nach Artikel 18 Absatz 2 ChemV
-für eine massgebende Menge nach Artikel 16a ChemV von
-10 Tonnen oder mehr bis weniger als 100 Tonnen pro Jahr
-
-1 000–13 000
-
-1.3
-
-Inhalt einer Anmeldung nach Artikel 18 Absatz 2 ChemV
-für eine massgebende Menge nach Artikel 16a ChemV von
-100 Tonnen oder mehr pro Jahr
-
-2 000–25 000
-
-1.4
-
-Prüfung einer Anmeldung nach Artikel 18b Absatz 1 ChemV
+Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV
+für eine Menge von 10 Tonnen oder mehr bis weniger als
+100 Tonnen pro Jahr
 
 500– 8 000
 
-1.5
+1.3
 
-Prüfung einer Anmeldung nach Artikel 20 ChemV
+Inhalt einer Anmeldung nach Artikel 27 Absatz 2 ChemV
+für eine Menge von 100 Tonnen oder mehr pro Jahr
+
+1.4
+
+Prüfung einer Anmeldung nach Artikel 29 ChemV
+
+1 000–13 000
+
+2 000–25 000
+500
 
 2
 
@@ -194,51 +187,32 @@ Bearbeitung zusätzlicher Prüfnachweise angemeldeter Stoffe
 
 2.1
 
-Informationen nach Artikel 60 Absatz 1 Buchstabe a ChemV 1 000–12 000
+Informationen nach Artikel 47 Absatz 1 Buchstabe a ChemV 1 000–12 000
 
 2.2
 
-Informationen nach Artikel 60 Absatz 1 Buchstabe b oder c
+Informationen nach Artikel 47 Absatz 1 Buchstabe b oder c
 ChemV
-
-500
 
 1 000–23 000
 
 3
 
-Bearbeitung einer Mitteilung (Art. 25 ChemV)
+Bearbeitung einer Mitteilung (Art. 34 ChemV)
 
 500
 
 4
 
-Bearbeitung eines Gesuchs zur Verwendung einer alternativen chemischen Bezeichnung (Art. 43 Abs. 3 ChemV)
+Bearbeitung eines Gesuchs zur Verwendung einer alternativen chemischen Bezeichnung (Art. 14 Abs. 3 ChemV)
 
 400
 
 4a
 
-6
-
-7
-
-Bearbeitung eines Antrages zur Ausnahme von den Kennzeichnungs- und Verpackungsvorschriften (Art. 48a ChemV)
+Bearbeitung eines Antrages zur Ausnahme von den Kennzeichnungs- und Verpackungsvorschriften (Art. 12 ChemV)
 
 200– 1 000
-
-Bereinigt gemäss Ziff. I der V vom 28. Feb. 2007 (AS 2007 857), Ziff. III der V vom
-22. April 2009 (AS 2009 1759), Anhang Ziff. 3 der V vom 7. Nov. 2012 (AS 2012 6103),
-Ziff. III der V vom 7. Nov. 2012 (AS 2012 6161), Ziff. I der V vom 13. Febr. 2013
-(AS 2013 571) und Anhang 11 Ziff. 2 der V vom 14. Juni 2014, in Kraft seit 15. Juli 2014
-(AS 2014 2073).
-SR 813.11
-
-3
-
-813.153.1
-
-Chemikalien
 
 II. Gebühren nach der Biozidprodukteverordnung vom 18. Mai 20058
 (VBP)
@@ -248,6 +222,23 @@ Biozidproduktefamilie werden die Gebühren um 80 % erhöht.
 2 Die Gebühren in den Ziffern 1.1, 1.2 und 5.1 gelten für Biozidprodukte mit einem
 
 Wirkstoff, einer Produktart und einer Verwenderkategorie. Pro weiterem Wirkstoff,
+6
+
+7
+8
+
+Bereinigt gemäss Ziff. III der V vom 7. Nov. 2012 (AS 2012 6161), Anhang 11 Ziff. 2
+der V vom 14. Juni 2014 (AS 2014 2073) und Anhang 6 Ziff. 3 der Chemikalienverordnung vom 5. Juni 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1903).
+SR 813.11
+SR 813.12
+
+3
+
+813.153.1
+
+Chemikalien
+
 weiterer Produktart oder weiterer Verwenderkategorie werden die Gebühren um 8 %
 erhöht.
 3 Für eine vergleichende Bewertung nach Artikel 11g werden die Gebühren in den
@@ -331,19 +322,6 @@ Buchstabe j
 1.5
 
 2
-
-8
-
-4
-
-SR 813.12
-
-Chemikaliengebührenverordnung
-
-813.153.1
-
-Franken
-
 3
 
 Bearbeitung von Gesuchen von nicht zulassungspflichtigen
@@ -355,18 +333,18 @@ ein Biozidprodukt einer Biozidproduktefamilie
 (Art. 19 Abs. 2 Bst. b)
 
 3.2
-4
 
 die Freisetzung von Biozidprodukten für Forschung und
 Entwicklung (Art. 19 Abs. 2 Bst. c)
+
+4
+5
+
 Antrag auf Vertraulichkeit nach Artikel 33 Absatz 1;
 pro Stoff
 
-500
 1300–32 000
 500
-
-5
 
 Bearbeitung von Verlängerungsgesuchen nach Artikel 26
 
@@ -378,9 +356,23 @@ Zulassung ZL, ZnL:
 
 ohne umfassende Bewertung
 
+4
+
+500
+
+500–10 000
+
+Chemikaliengebührenverordnung
+
+813.153.1
+
+Franken
+
 5.1.2
 
 mit umfassender Bewertung (Art. 26 Bst. 5)
+
+11 000–45 000
 
 5.2
 
@@ -397,11 +389,6 @@ Anerkennung
 5.4
 
 Zulassung für Ausnahmesituationen
-
-500–10 000
-11 000–45 000
-
-500–10 000
 
 6
 
@@ -441,16 +428,12 @@ Artikel 62a Absatz 3
 Prüfung eines neuen Dossiers nach Artikel 62d Absatz 1
 Buchstabe c
 
+500–10 000
+
 500
 
 250
 5000–20 000
-
-5
-
-813.153.1
-
-Chemikalien
 
 III. Gebühren nach der Chemikalien-Risikoreduktions-Verordnung
 vom 18. Mai 20059 (ChemRRV)
@@ -484,9 +467,28 @@ Zusatzgebühr für eine zusätzliche Verwendung
 
 1 000 – 10 000
 
+9
+10
+
 500
 
 10 000 – 40 000
+
+SR 814.81
+Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
+18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
+Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur
+Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
+Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
+76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
+2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
+Verordnung (EU) Nr. 412/2012. ABl. L 128 vom 16.5.2012, S. 1.
+
+5
+
+813.153.1
+
+Chemikalien
 
 IV. Gebühren nach der Verordnung über die Gute Laborpraxis
 vom 18. Mai 200511 (GLPV)
@@ -504,23 +506,11 @@ Für die Gebührenerhebung durch das Schweizerische Heilmittelinstitut gilt Ziff
 Absatz 3 des Anhangs der Verordnung vom 9. November 200112 über die Gebühren
 des Schweizerischen Heilmittelinstituts.
 
-9
-10
-
 11
 12
 
 6
 
-SR 814.81
-Verordnung (EG) Nr. 1907/2006 des Europäischen Parlaments und des Rates vom
-18. Dez. 2006 zur Registrierung, Bewertung, Zulassung und Beschränkung chemischer
-Stoffe (REACH), zur Schaffung einer Europäischen Agentur für chemische Stoffe, zur
-Änderung der Richtlinie 1999/45/EG und zur Aufhebung der Verordnung (EWG)
-Nr. 793/93 des Rates, der Verordnung (EG) Nr. 1488/94 der Kommission, der Richtlinie
-76/769/EWG des Rates sowie der Richtlinien 91/155/EWG, 93/67/EWG, 93/105/EG und
-2000/21/EG der Kommission, ABl. L 396 vom 30.12.2006, S. 1; zuletzt geändert durch
-Verordnung (EU) Nr. 412/2012. ABl. L 128 vom 16.5.2012, S. 1.
 SR 813.112.1
 [AS 2001 3525, 2002 3321, 2004 1367, 2005 2129. AS 2006 3681 Art. 14]. Siehe heute:
 die V über die Gebühren des Schweizerischen Heilmittelinstituts vom 2. Dez. 2011
