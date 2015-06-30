@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "840.11.1"
 title: "RÈGLEMENT d'application de la loi sur le logement du 9 septembre 1975"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/100796/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/100804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19647"
 format: "pdf"
 ---
 
-Adopté le 17.01.2007, entrée en vigueur le 01.03.2007 - Etat au 01.01.2009 (en vigueur)
+Adopté le 17.01.2007, entrée en vigueur le 01.03.2007 - Etat au 01.07.2015 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi sur le logement du 9 septembre 1975
@@ -43,14 +43,14 @@ c. les conditions d'octroi des prêts au logement,
 d. les conditions d'octroi de l'aide individuelle en matière de logement,
 e. les conditions pour l'octroi des mesures favorisant l'accession à la propriété du logement.
 Art. 3
-Autorité compétente
+Autorité compétente2
 1
 Le service en charge du logement (ci-après : le service) est, dans les limites fixées à l'article 12a de la loi A, l'autorité
 compétente au sens du règlement.
 2
-Des offices communaux du logement peuvent être créés dans les communes où les problèmes du logement revêtent une
+Des offices communaux du logement doivent être créés dans les communes où les problèmes du logement revêtent une
 certaine importance. Ils traitent de tous les problèmes du logement qui touchent leur territoire, collaborent notamment à la
-mise en oeuvre de la loi et peuvent recevoir les délégations de compétences en application de l'article 22, alinéa 3 de la loi.
+mise en œuvre de la loi et peuvent recevoir les délégations de compétences en application de l'article 22, alinéa 3 de la loiA.
 Art. 4
 Commission consultative du logement
 1
@@ -129,7 +129,7 @@ Examen
 1
 Le service se détermine sur la requête préalable. Il peut exiger que le dossier soit modifié ou complété.
 Art. 10
-Requête définitive
+Requête définitive2
 1
 La requête définitive est accompagnée d'un dossier comprenant les pièces suivantes :
 a. le formulaire "requête définitive", dûment complété et signé ;
@@ -147,7 +147,8 @@ récapitulation avec répartition du coût de construction entre la partie logem
 artisanaux, commerces, etc.) ;
 i. le devis détaillé par corps de métier, établi sur la base des soumissions et des propositions d'adjudication des
 travaux ;
-j. une note précisant la provenance et le montant des capitaux propres en cas de financement étranger ;
+j. un plan financier détaillé comprenant notamment les montants des fonds propres, des fonds empruntés, leur
+provenance, ainsi que les conditions d'emprunt ;
 k. une attestation de l'établissement bancaire prêteur avec indication du taux de l'intérêt hypothécaire et des
 amortissements.
 2
@@ -236,16 +237,17 @@ Revenu locatif et loyers
 AIDE À LA PIERRE LINÉAIRE
 
 Art. 19
-Fixation du revenu locatif 1
+Fixation du revenu locatif 1, 2
 1
 L'aide à la pierre est linéaire pour les immeubles qui bénéficient de l'aide financière des pouvoirs publics en vertu d'une
-décision de l'autorité compétente dès le 1er janvier 2007.
+décision de l'autorité compétente dès le 1er janvier 2008.
 2
 Le revenu locatif initial des immeubles de l'alinéa 1 est fixé par le service et ne peut être supérieur aux éléments ci-après :
 a. l'intérêt des fonds propres est fixé par le service en fonction de son appréciation du marché il ne peut toutefois
 excéder le taux hypothécaire de référence majoré de 1% ;
 b. l'intérêt du capital emprunté calculé sur la base du taux hypothécaire de référence ;
-c. un amortissement d'au moins 1% sur le capital emprunté ;
+c. un amortissement d'au moins 1% sur le capital emprunté, sauf décision contraire de l'autorité compétente lorsque le
+créancier hypothécaire suspend son exigence d'amortissement ;
 d. 1,7% du décompte final au sens de l'article 18 du règlement, représentant notamment les frais d'entretien et
 d'administration.
 
@@ -254,31 +256,51 @@ d'administration.
 R. d'applic. LL
 
 Art. 20
-Variation du revenu locatif 1
+Variation du revenu locatif 1, 2
 1
 Le revenu locatif est calculé en principe annuellement par le service en application de l'article 19 du règlement. Il peut
 varier en fonction des critères suivants :
 a. indexation du 1,7% du décompte prévu à l'article 19, lettre d) lorsque l'indice suisse des prix à la consommation
 varie de 2 points ;
-b. la variation du taux hypothécaire de référence.
+b. la variation du taux hypothécaire de référence ;
+c. l'exécution de travaux à plus-value autorisés par l'autorité compétente.
 2
 Les communes peuvent prévoir des mesures d'accompagnement consécutives à la fin des aides des pouvoirs publics pour
 les immeubles qui bénéficient d'une aide à la pierre linéaire. Ces mesures doivent être approuvées par le chef du
 département en charge du logement (ci-après : le département).
+Art. 20a
+Fonds de régulation des loyers2
+1
+L’autorité compétente peut décider, pour tout immeuble ayant bénéficié de l’aide à la pierre linéaire, de la création d’un
+fonds de régulation des loyers avec pour objectif d’atténuer les effets des variations du taux hypothécaire de référence.
+2
+Elle fixe annuellement le montant à attribuer au fonds de régulation des loyers, après consultation de la commune du lieu
+de situation de l’immeuble. En principe, ce montant correspond à la différence entre le loyer encaissé et le nouveau loyer
+calculé par le service conformément à l’art. 19 du règlement.
+3
+Le montant maximum du fonds de régulation ne peut dépasser 30 % du revenu locatif de l’immeuble.
+4
+Lorsque le fonds de régulation des loyers atteint le montant maximum autorisé et qu'une contribution au fonds doit être
+effectuée, le service peut, après consultation de la commune concernée, diminuer le versement des aides communale et
+cantonale, du montant à attribuer au fonds de régulation des loyers pour l'année en cours.
+5
+Lorsque le fonds n'a plus de ressources, les hausses de loyer sont intégralement reportées sur les loyers.
+6
+L'autorité compétente peut édicter des directives sur la gestion du fonds.
 
 SECTION II
 
 AIDE À LA PIERRE DÉGRESSIVE
 
 Art. 21
-Fixation du revenu locatif 1
+Fixation du revenu locatif 1, 2
 1
 L'aide à la pierre est dégressive pour les immeubles qui bénéficient de l'aide financière des pouvoirs publics en vertu d'une
 décision du Conseil d'Etat jusqu'au 31 décembre 2007.
 2
-Le revenu locatif des immeubles de l'alinéa 1 est fixé par le service et ne peut être supérieur au total des élémnents
+Le revenu locatif des immeubles de l'alinéa 1 est fixé par le service et ne peut être supérieur au total des éléments
 ci-après :
-a. l'intérêt servi aux fonds propres le taux est fixé par le service en fonction de son appréciation du marché il ne peut
+a. l'intérêt servi aux fonds propres est fixé par le service en fonction de son appréciation du marché ; il ne peut
 toutefois excéder le taux hypothécaire de référence majoré de 1% ;
 b. l'intérêt du capital emprunté applicable à l'immeuble ;
 c. un amortissement de ½% du décompte prévu à l'article 18 du règlement ;
@@ -309,17 +331,21 @@ Lorsque le fonds n'a plus de ressources, les hausses de loyer sont intégralemen
 6
 L'autorité compétente peut édicter des directives sur la gestion du fonds.
 Art. 23
-Variation du revenu locatif 1
+Variation du revenu locatif 1, 2
 1
 Le revenu locatif est calculé en principe annuellement par le service en application des articles 21 et 22 du règlement. Il
-ne peut être modifié qu'en cas de variation des éléments composant le revenu locatif.
+ne peut être modifié qu'en cas de variation des éléments composant le revenu locatif ou de réalisation de travaux à
+plus-value autorisés par l’autorité compétente.
+
+840.11.1
+
+Logement
+
 2
+
 La décision du service en matière d'application de la dégressivité des aides financières des pouvoirs publics est réservée.
-
 SECTION III
-
 VARIATION DES LOYERS
-
 Art. 24
 Fixation et contrôle de la variation des loyers
 1
@@ -336,10 +362,6 @@ du bail en cours.
 2
 La notification doit mentionner la date de la décision, le motif de la hausse ou de la baisse de loyer, ainsi que le délai et
 l'autorité de recours.
-
-840.11.1
-
-Logement
 
 Chapitre IV
 
@@ -403,21 +425,24 @@ Conditions d'occupation
 Les locataires des logements à loyers modérés des immeubles favorisant la mixité sociale doivent respecter les conditions
 d'occupation pour ce type de logement selon le règlement spécifique mentionné à l'article 2, lettre b).
 
+840.11.1
 Chapitre VI
+
+R. d'applic. LL
 
 Recours
 
 Art. 33
-Décisions des offices communaux du logement
+Décisions des offices communaux du logement2
 1
 Les décisions des offices communaux du logement peuvent faire l'objet d'un recours par écrit à l'autorité dont ceux-ci
-dépendent dans les 20 jours dès leur communication.
+dépendent dans les 30 jours dès leur communication.
 2
 La loi sur la juridiction et la procédure administratives Aest applicable par analogie.
 Art. 34
-Décisions du service
+Décisions du service2
 1
-Les décisions du service peuvent faire l'objet d'un recours par écrit auprès du département dans les 20 jours dès leur
+Les décisions du service peuvent faire l'objet d'un recours par écrit auprès du département dans les 30 jours dès leur
 communication.
 
 TITRE III
@@ -428,18 +453,13 @@ Art. 35
 Abrogation
 1
 Le règlement du 24 juillet 1991 d'application de la loi sur le logement du 9 septembre 1975 est abrogé.
-
-840.11.1
-
-R. d'applic. LL
-
 Art. 36
 Exécution et entrée en vigueur
 1
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mars 2007.
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.07.2015
 
 Tableau des modifications ( RLL )
 
