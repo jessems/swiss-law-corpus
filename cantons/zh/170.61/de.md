@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.61"
 title: "Archivverordnung"
 lang: "de"
-version: "2008-10-01"
-source: "https://www.lexfind.ch/tolv/134032/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/134034/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23953"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ b. Handbücher und Dienstanweisungen,
 c. Kommissions- und Expertenberichte,
 d. Gutachten und Studien.
 
-1. 1. 14 - 83
+1. 7. 15 - 89
 
 1
 
@@ -132,7 +132,7 @@ Staatsarchiv.
 4 Das Staatsarchiv kann ein öffentliches Organ verpflichten, angebotene archivwürdige Akten weiter aufzubewahren, wenn sie aus
 Kapazitätsgründen nicht sofort übernommen werden können.
 
-1. 1. 14 - 83
+1. 7. 15 - 89
 
 3
 
@@ -215,7 +215,7 @@ gesetzes3 gelten die mehr als 50 Jahre alten Bestände.
 2 Nach der Übernahme dieser Bestände verfügt das Staatsarchiv
 selbstständig darüber.
 
-1. 1. 14 - 83
+1. 7. 15 - 89
 
 5
 
@@ -283,11 +283,10 @@ bringung eines Vermerks betreffend die Richtigkeit oder Unrichtigkeit Personen
 von Daten ist gewährleistet.
 
 IV. Archivkommission
-§ 26. Die Archivkommission besteht aus der Vorsteherin oder Zusammendem Vorsteher der Direktion der Justiz und des Innern, der Staats- setzung
-archivarin oder dem Staatsarchivar und seiner Vertretung, den Stadtarchivarinnen oder den Stadtarchivaren von Zürich und Winterthur,
-einer Vertretung der übrigen Gemeinden, der oder dem kantonalen
-Beauftragten für den Datenschutz, einer Vertreterin oder einem Vertreter des Sekretariats der Direktion der Justiz und des Innern sowie
-der obersten kantonalen Gerichte.
+§ 26.8 Die Archivkommission besteht aus der Generalsekretärin Zusammenoder dem Generalsekretär der Direktion der Justiz und des Innern, der setzung
+Staatsarchivarin oder dem Staatsarchivar, den Stadtarchivarinnen oder
+den Stadtarchivaren von Zürich und Winterthur, weiteren Vertreterinnen oder Vertretern von kommunalen Archiven, der oder dem kantonalen Beauftragten für den Datenschutz sowie einer Vertreterin oder
+einem Vertreter der obersten kantonalen Gerichte.
 § 27. Die Archivkommission berät den Regierungsrat und die Aufgaben
 obersten kantonalen Gerichte bezüglich Entwicklung und Organisation des Archivwesens in der Verwaltung sowie bezüglich Datenschutz im Archivwesen.
 
@@ -307,7 +306,7 @@ der Verordnung des Obergerichts über die Archive der Gerichte, der
 Friedensrichter-, Gemeindeammann-, Stadtammann- und der Betreibungsämter vom 29. Juni 19944 die Schutzfristen des Archivgesetzes3
 und dieser Verordnung.
 
-1. 1. 14 - 83
+1. 7. 15 - 89
 
 7
 
@@ -331,6 +330,8 @@ LS 170.4.
 2005.
 7 Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 334; ABl 2008, 916). In Kraft
 seit 1. Oktober 2008.
+8 Fassung gemäss RRB vom 25. Februar 2015 (OS 70, 112; ABl 2015-03-06). In
+Kraft seit 1. Juli 2015.
 2
 
 8
