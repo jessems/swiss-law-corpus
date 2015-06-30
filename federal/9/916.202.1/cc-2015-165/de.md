@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/165"
 title: "Verordnung des BLW vom 13. März 2015 über die vorübergehenden Pflanzenschutzmassnahmen (VvPM)"
 short: "VvPM"
 lang: "de"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20150401-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/165/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-165-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des BLW
 über die vorübergehenden Pflanzenschutzmassnahmen
 (VvPM)
-vom 13. März 2015 (Stand am 1. April 2015)
+vom 13. März 2015 (Stand am 1. Juli 2015)
 
 Das Bundesamt für Landwirtschaft (BLW),
 gestützt auf die Artikel 12 Absatz 1 und 52 Absatz 6 der Pflanzenschutzverordnung
@@ -113,17 +113,14 @@ Pflanzen
 Zeitraum
 
 Chamaecyparis
-
-vom 1. April 2015 bis am 31. Dezember 2020
-
 Juniperus
 
+vom 1. April 2015 bis am 31. Dezember 2020
 vom 1. November bis am 31. März jeden Jahres
 bis am 31. Dezember 2020
+vom 1. April 2015 bis am 31. Dezember 2020
 
 Pinus
-
-vom 1. April 2015 bis am 31. Dezember 2020
 
 Anlage zu Abschnitt 1
 Voraussetzungen für Pflanzen mit Ursprung in Japan, für die eine Bewilligungspflicht gemäss Ziffer I gilt:
@@ -132,14 +129,13 @@ Voraussetzungen für Pflanzen mit Ursprung in Japan, für die eine Bewilligungsp
 Bei den Pflanzen muss es sich um auf natürliche oder künstliche Weise
 kleinwüchsig gehaltene Pflanzen der Gattungen Chamaecyparis Spach,
 Juniperus L. handeln oder im Falle von Pinus L. entweder um Wurzelschösslinge der Art Pinus parviflora Sieb. & Zucc. (Pinus pentaphylla
-
+Mayr) oder um Edelreiser dieser Art handeln, die auf eine Unterlage einer
 3
 
 916.202.1
 
 Landwirtschaftliche Produktion
 
-Mayr) oder um Edelreiser dieser Art handeln, die auf eine Unterlage einer
 anderen Pinus-Art als Pinus parviflora Sieb & Zucc. aufgepfropft sind. Im
 letztgenannten Fall darf die Unterlage keine Stockausschläge aufweisen.
 2.
@@ -189,6 +185,7 @@ i) Bursaphelenchus xylophilus (Steiner & Buehrer) Nickle et al.,
 ii) Cercoseptoria pini-densiflorae (Hori & Nambu) Deighton,
 iii) Coleosporium paederiae,
 iv) Coleosporium phellodendri Komr,
+v) Cronartium quercuum (Berk.) Miyabe ex Shirai,
 
 4
 
@@ -196,7 +193,6 @@ Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
 916.202.1
 
-v) Cronartium quercuum (Berk.) Miyabe ex Shirai,
 vi) Dendrolimus spectabilis Butler,
 vii) Monochamus spp. (aussereuropäisch),
 viii) Peridermium kurilense Dietel,
@@ -242,6 +238,7 @@ geeignete Mittel.
 Die Pflanzen und das anhaftende oder beigefügte Kultursubstrat (nachstehend «Material» genannt) sind mit einem Pflanzenschutzzeugnis nach Anhang 7 und Artikel 11 PSV zu versehen, das in Japan ausgestellt wurde und
 bescheinigt, dass die nach Artikel 9 PSV vorgesehenen Voraussetzungen für
 die Einfuhr, insbesondere die Freiheit von den betreffenden Schadorganismen, sowie die Anforderungen gemäss den Punkten 1–7 erfüllt sind.
+
 5
 
 916.202.1
@@ -330,17 +327,14 @@ Pflanzen
 Zeitraum
 
 Chamaecyparis
-
-vom 1. April 2015 bis am 31. Dezember 2020
-
 Juniperus
 
+vom 1. April 2015 bis am 31. Dezember 2020
 vom 1. November bis am 31. März jeden Jahres
 bis am 31. Dezember 2020
+vom 1. April 2015 bis am 31. Dezember 2020
 
 Pinus
-
-vom 1. April 2015 bis am 31. Dezember 2020
 
 7
 
@@ -1183,6 +1177,8 @@ phytosanitäre Massnahmen als schadorganismusfrei anerkannt wurde;
 oder
 c. vor dem Inverkehrbringen zwei Jahre lang an einem Erzeugungsort in
 der Schweiz oder in der EU gestanden haben, und wenn in dieser Zeit:
+i) die anfälligen Pflanzen an einem Ort standen, der durch einen
+vollständigen physischen Schutz vor der Einschleppung des Scha-
 
 9
 
@@ -1199,14 +1195,11 @@ Core Activities > Standard Setting > Adopted Standards kostenlos abgerufen werde
 
 Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
-916.202.1
-
-i)
-
 d.
 
-die anfälligen Pflanzen an einem Ort standen, der durch einen
-vollständigen physischen Schutz vor der Einschleppung des Schadorganismus oder durch die Anwendung geeigneter Präventivbehandlungen gekennzeichnet war, und
+916.202.1
+
+dorganismus oder durch die Anwendung geeigneter Präventivbehandlungen gekennzeichnet war, und
 ii) im Zuge amtlicher Kontrollen, die mindestens alle drei Monate
 durchgeführt wurden, keine Anzeichen des Schadorganismus beobachtet wurden; oder
 im Fall der Einfuhr gemäss Punkt 1 Buchstabe c dieser Anlage seit ihrer
@@ -1238,17 +1231,16 @@ festgestellt, so werden die Grenzen der bisherigen Zonen entsprechend
 geändert;
 d. wird bei den jährlichen Untersuchungen nach Ziffer V der Schadorganismus in einer der abgegrenzten Zonen über einen Zeitraum von drei
 Jahren nicht festgestellt, so werden diese Zonen aufgehoben, und es
+sind keine weiteren Massnahmen gemäss Punkt 2 dieser Anlage mehr
+erforderlich.
 
 25
 
 916.202.1
 
-Landwirtschaftliche Produktion
-
-sind keine weiteren Massnahmen gemäss Punkt 2 dieser Anlage mehr
-erforderlich.
-
 2.
+
+Landwirtschaftliche Produktion
 
 Amtliche Massnahmen in den abgegrenzten Gebieten
 Die amtlichen Massnahmen in den abgegrenzten Gebieten gemäss Ziffer VI
@@ -1276,18 +1268,29 @@ Erstellung und Umsetzung von Aktionsplänen
 Der Aktionsplan gemäss Ziffer VI Buchstabe b enthält eine detaillierte
 Beschreibung der amtlichen Massnahmen, die zur Tilgung des Schadorganismus ergriffen wurden oder zu ergreifen gedenkt werden. Er gibt einen
 Zeitraum für die Umsetzung der einzelnen Massnahmen an. Der Aktionsplan
-
-26
-
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-916.202.1
-
 trägt dem ISPM Nr. 911 Rechnung und stützt sich auf einen integrierten
 Ansatz gemäss den Grundsätzen des ISPM Nr. 1412.
 In den abgegrenzten Gebieten gemäss Ziffer VI Buchstabe a, für die die
 Ergebnisse der amtlichen Untersuchungen der letzten drei Jahre zeigen, dass
 die Tilgung des Schadorganismus innerhalb eines weiteren Jahres nicht
+
+11
+
+12
+
+26
+
+Der ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
+15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
+Standards kostenlos abgerufen werden.
+Der ISPM Nr. 14 «The use of integrated measures in a systems approach for pest risk
+management» (Ausgabe vom 8.1.2014) kann unter www.ippc.int > Core Activities >
+Standard Setting > Adopted Standards kostenlos abgerufen werden .
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
 möglich ist, konzentriert sich der Aktionsplan und dessen Umsetzung in
 erster Linie auf die Bekämpfung und Eindämmung des Schadorganismus im
 Befallsgebiet, während die Tilgung als längerfristiges Ziel beibehalten wird.
@@ -1323,24 +1326,10 @@ verboten.
 III
 Pflanzen dürfen nur dann eingeführt werden, wenn sie:
 a.
-11
-
-12
 
 den besonderen Anforderungen gemäss Punkt 1 der Anlage genügen;
-Der ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
-15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
-Standards kostenlos abgerufen werden.
-Der ISPM Nr. 14 «The use of integrated measures in a systems approach for pest risk
-management» (Ausgabe vom 8.1.2014) kann unter www.ippc.int > Core Activities >
-Standard Setting > Adopted Standards kostenlos abgerufen werden .
 
-27
-
-916.202.1
 b.
-
-Landwirtschaftliche Produktion
 
 bei der Einfuhr in die Schweiz oder in die EU einer amtlichen phytosanitären Kontrolle zur Feststellung des Schadorganismus unterzogen werden, anlässlich welcher sie als frei vom betreffenden Schadorganismus
 befunden werden.
@@ -1349,6 +1338,13 @@ IV
 Die in der Schweiz oder in der EU erzeugten oder aus Drittstaaten gemäss Ziffer III
 eingeführten Pflanzen dürfen nur dann in Verkehr gebracht werden, wenn sie den
 Bedingungen nach Punkt 2 der Anlage genügen.
+
+27
+
+916.202.1
+
+Landwirtschaftliche Produktion
+
 V
 Das BLW kann die Kantone mit der Durchführung amtlicher Erhebungen zum
 Auftreten dieses Schadorganismus oder zu Anzeichen eines Befalls mit diesem
@@ -1375,13 +1371,7 @@ c. von einem Erzeugungsort stammen, an dem bei amtlichen Inspektionen
 innerhalb von zwei Jahren vor der Ausfuhr keine Anzeichen des Schadorganismus festgestellt wurden, und die Pflanzen unmittelbar vor der
 Ausfuhr untersucht wurden.
 
-28
-
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
 2.
-
-916.202.1
 
 Bedingungen für das Inverkehrbringen
 Unbeschadet der Bestimmungen nach Anhang 4 Teil A Abschnitt II Punkte
@@ -1395,12 +1385,23 @@ Anhang 9 und gemäss den Artikeln 34–36 PSV ausgestellten Pflanzenpass
 begleitet sind und
 a. ununterbrochen oder seit ihrer Einfuhr in die Schweiz oder in die EU an
 einem Erzeugungsort in einem Mitgliedstaat standen, in dem ein Auftreten des Schadorganismus nicht bekannt ist; oder
-b. ununterbrochen oder seit ihrer Einfuhr in die Schweiz oder in die EU an
+
+28
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+b.
+
+c.
+
+916.202.1
+
+ununterbrochen oder seit ihrer Einfuhr in die Schweiz oder in die EU an
 einem Erzeugungsort in einem Gebiet gestanden haben, das von der
 nationalen Pflanzenschutzorganisation in einem Mitgliedstaat nach den
 einschlägigen internationalen Normen für Pflanzenschutzmassnahmen
 als schadorganismenfrei anerkannt wurde; oder
-c. von einem Erzeugungsort stammen, an dem bei amtlichen Inspektionen
+von einem Erzeugungsort stammen, an dem bei amtlichen Inspektionen
 innerhalb von zwei Jahren vor der Ausfuhr keine Anzeichen des Schadorganismus festgestellt wurden, und die Pflanzen unmittelbar vor der
 Ausfuhr untersucht wurden.
 
@@ -1427,16 +1428,17 @@ III
 spezifizierten Organismen bekanntermassen auftritt bzw. auftreten, dürfen nur dann
 in die Schweiz eingeführt werden, wenn sie die besonderen Anforderungen für die
 Einfuhr gemäss Abschnitt I Teil A Punkt 1 erfüllen.
+2 Ausser wenn die Kartoffelknollen von einem Dokument nach Artikel 9 Absatz 1
+
+PSV begleitet sind, aus welchem hervor geht, dass sie einer vollständigen phytosanitären Kontrolle in einem EU-Mitgliedstaat unterzogen worden sind, müssen Kartoffelknollen aus Drittstaaten beim Eingang in die Schweiz vom EPSD gemäss
+Abschnitt I Teil A Punkt 5 der Anlage kontrolliert und freigegeben werden.
+
 29
 
 916.202.1
 
 Landwirtschaftliche Produktion
 
-2 Ausser wenn die Kartoffelknollen von einem Dokument nach Artikel 9 Absatz 1
-
-PSV begleitet sind, aus welchem hervor geht, dass sie einer vollständigen phytosanitären Kontrolle in einem EU-Mitgliedstaat unterzogen worden sind, müssen Kartoffelknollen aus Drittstaaten beim Eingang in die Schweiz vom EPSD gemäss
-Abschnitt I Teil A Punkt 5 der Anlage kontrolliert und freigegeben werden.
 IV
 1 Kartoffelknollen, die aus abgegrenzten Gebieten innerhalb der Schweiz gemäss
 
@@ -1470,27 +1472,29 @@ V
 Verpackungen, die vor Erfüllung der Bedingung gemäss Abschnitt I Teil B Punkt 1
 Buchstabe b der Anlage zur Verbringung von Kartoffelknollen aus einem abgegrenzten Gebiet eingesetzt wurden, auf geeignete Weise dekontaminiert und gereinigt werden, und zwar:
 a.
-13
-
-30
 
 bevor sie aus dem abgegrenzten Gebiet verbracht werden; und
-Durchführungsbeschluss der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Epitrix
-cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) und Epitrix
-tuberis (Gentner), ABl. L 132 vom 23.5.2012, S. 18.
-
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
 b.
-
-916.202.1
 
 bevor sie eine Verpackungsanlage gemäss Artikel 3 Absatz 1 Unterabsatz 2
 verlassen.
 
 2 Die kantonalen Pflanzenschutzdienste stellen sicher, dass die in der Verpackungs-
 
-anlage gemäss Kapitel IV Absatz 2 für die Kartoffelknollen gemäss Absatz 1 verwendeten Maschinen nach jeder Nutzung auf geeignete Weise dekontaminiert und
+anlage gemäss Kapitel IV Absatz 2 für die Kartoffelknollen gemäss Absatz 1 ver13
+
+30
+
+Durchführungsbeschluss der Kommission vom 16. Mai 2012 über Dringlichkeitsmassnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Epitrix
+cucumeris (Harris), Epitrix similaris (Gentner), Epitrix subcrinita (Lec.) und Epitrix
+tuberis (Gentner), ABl. L 132 vom 23.5.2012, S. 18.
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+wendeten Maschinen nach jeder Nutzung auf geeignete Weise dekontaminiert und
 gereinigt werden.
 3 Die kantonalen Pflanzenschutzdienste stellen sicher, dass die Bodenabfälle oder
 
@@ -1535,6 +1539,7 @@ beschrieben.
 von Absatz 1, so übermittelt er dem EPSD unverzüglich alle relevanten Angaben
 über das oder die abgegrenzten Gebiete, entsprechende geografische Hinweise und
 kartografisches Material sowie eine Beschreibung der in diesen abgegrenzten Gebieten ergriffenen Massnahmen.
+
 31
 
 916.202.1
@@ -1755,7 +1760,7 @@ Gebieten.
 
 Landwirtschaftliche Produktion
 
-Anhang 3
+Anhang 317
 (Art. 4)
 
 Besondere vorübergehende Massnahmen bei erhöhtem
@@ -1788,7 +1793,18 @@ Ausfuhr durchgeführte Begasung einzutragen.
 
 3.
 
+17
+
+36
+
 Die Schnittblumen von Orchidaceae werden anlässlich ihrer Einfuhr Kontrollen unterworfen, die nach Artikel 18 PSV durchgeführt werden.
+
+Bereinigt gemäss Ziff. I der V des BLW vom 12. Juni 2015, in Kraft seit 1. Juli 2015
+(AS 2015 2009)
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
 
 Abschnitt 2
 Potato spindle tuber viroid
@@ -1796,13 +1812,6 @@ I
 In dieser Ziffer sind unter Pflanzen die zur Anpflanzung bestimmten Pflanzen der
 Gattung Brugmansia Pers. spp. und der Art Solanum jasminoides Paxton sowie
 deren Saatgut zu verstehen.
-
-36
-
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-916.202.1
-
 II
 Pflanzen dürfen in die Schweiz nur dann eingeführt werden, wenn sie:
 a.
@@ -1832,24 +1841,26 @@ werden Pflanzen mit Ursprung in Drittstaaten von einem Pflanzenschutzzeugnis nac
 Massnahmen Nr. 5 der FAO stammen oder ununterbrochen an einem solchen Erzeugungsort (nachstehend «der Erzeugungsort») standen, der eingetragen ist und von der nationalen Pflanzenschutzorganisation des Ursprungslandes überwacht wird, und:
 a. der in einem Land liegt, in dem ein Auftreten von Potato spindle tuber
 viroid nicht bekannt ist; oder
-b. in einem von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen internationalen Normen für Pflanzenschutzmassnahmen anerkannten schadorganismenfreien Gebiet standen.
-Der Name des schadorganismusfreien Gebiets ist in der Rubrik «Ursprungsort» einzutragen; oder
-c. an dem alle Partien der genannten Pflanzen vor dem Inverkehrbringen
-untersucht worden sind und frei von Potato spindle tuber viroid waren;
-oder
-
 37
 
 916.202.1
 
 Landwirtschaftliche Produktion
 
-d.
+b.
 
+in einem von der nationalen Pflanzenschutzorganisation des Ursprungslandes nach den einschlägigen internationalen Normen für Pflanzenschutzmassnahmen anerkannten schadorganismenfreien Gebiet standen.
+Der Name des schadorganismusfreien Gebiets ist in der Rubrik «Ursprungsort» einzutragen; oder
+an dem alle Partien der genannten Pflanzen vor dem Inverkehrbringen
+untersucht worden sind und frei von Potato spindle tuber viroid waren;
+oder
 an dem alle Mutterpflanzen der genannten Pflanzen vor dem Inverkehrbringen der genannten Pflanzen untersucht worden sind und frei
 von Potato spindle tuber viroid waren; nach der Untersuchung müssen
 die Wachstumsbedingungen dergestalt sein, dass die implizierten Mutterpflanzen und die genannten Pflanzen vor der Verbringung frei von
 Potato spindle tuber viroid bleiben.
+
+c.
+d.
 
 2.
 
@@ -1877,9 +1888,13 @@ Abschnitt 3
 Anoplophora chinensis (Forster)
 I
 In diesem Abschnitt bedeuten:
-a.
-
 38
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+a.
 
 spezifizierte Pflanzen: zum Anpflanzen bestimmte Pflanzen mit einem
 Stamm- oder Wurzelhalsdurchmesser von 1 cm oder mehr, ausgenommen
@@ -1889,14 +1904,10 @@ Crataegus spp., Fagus spp., Lagerstroemia spp., Malus spp., Platanus spp.,
 Populus spp., Prunus laurocerasus, Pyrus spp., Rosa spp., Salix spp. und
 Ulmus spp.;
 
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-916.202.1
-
 b.
 
 Erzeugungsort: Ort der Erzeugung im Sinne des internationalen Standards
-für phytosanitäre Massnahmen Nr. 517 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM Nr. 5);
+für phytosanitäre Massnahmen Nr. 518 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM Nr. 5);
 
 c.
 
@@ -1920,6 +1931,9 @@ III
 
 Absatz 1 PSV gilt für Einfuhren aus China, dass spezifizierte Pflanzen nur dann
 eingeführt werden dürfen, wenn:
+
+18
+
 a.
 
 sie die Bedingungen für die Einfuhr nach Abschnitt I Teil B Punkt 1 der Anlage erfüllen; und
@@ -1937,15 +1951,6 @@ i) von der nationalen Pflanzenschutzorganisation Chinas mit einer eindeutigen Re
 ii) in der neuesten Fassung des vom EPSD geführten Registers gemäss
 Absatz 2 eingetragen ist,
 iii) innerhalb der zwei vorangegangenen Jahre nicht Gegenstand einer Beanstandung des EPSD oder eines EU-Mitgliedstaates war, weil
-A. chinensis auf spezifizierten Pflanzen von diesem Erzeugungsort festgestellt wurde,
-iv) innerhalb der zwei vorangegangenen Jahre nicht Gegenstand einer Mitteilung des EPSD oder der EU-Kommission gemäss Absatz 3 war.
-
-2 Der EPSD prüft das Register der Erzeugungsorte in China, das die nationale Pflan-
-
-zenschutzorganisation Chinas nach Abschnitt I Teil B Ziffer 1 der Anlage erstellt hat
-und gibt es auf seiner Website bekannt.
-17
-
 Der ISPM Nr. 5 «Glossary of phytosanitary terms» (Ausgabe vom 17.8.2012) kann unter
 www.ippc.int > Core Activities > Standard Setting > Adopted Standards kostenlos abgerufen werden.
 
@@ -1955,6 +1960,12 @@ www.ippc.int > Core Activities > Standard Setting > Adopted Standards kostenlos 
 
 Landwirtschaftliche Produktion
 
+A. chinensis auf spezifizierten Pflanzen von diesem Erzeugungsort festgestellt wurde,
+iv) innerhalb der zwei vorangegangenen Jahre nicht Gegenstand einer Mitteilung des EPSD oder der EU-Kommission gemäss Absatz 3 war.
+2 Der EPSD prüft das Register der Erzeugungsorte in China, das die nationale Pflan-
+
+zenschutzorganisation Chinas nach Abschnitt I Teil B Ziffer 1 der Anlage erstellt hat
+und gibt es auf seiner Website bekannt.
 3 Liegen dem EPSD aus anderen als der in Absatz 1 genannten Quelle Informationen
 vor, wonach ein im Register aufgeführter Erzeugungsort die Anforderungen in
 Abschnitt I Teil B Nummer 1 Buchstabe b der Anlage nicht mehr erfüllt oder
@@ -1992,13 +2003,6 @@ VI
 Erhebungen gemäss Kapitel V Absatz 1 bestätigt oder gibt es andere Hinweise auf
 das Vorkommen dieses Schadorganismus, so richten die Kantone gemäss Abschnitt III Teil A der Anlage unverzüglich abgegrenzte Gebiete ein, die aus einem
 Befallsherd und einer Pufferzone bestehen.
-2 Sind die in Abschnitt III Teil B Punkt 1 der Anlage festgelegten Bedingungen
-
-erfüllt, so müssen keine abgegrenzten Gebiete nach Absatz 1 festgelegt werden; die
-Kantone treffen die unter Punkt 2 des genannten Abschnitts festgelegten Massnahmen.
-3 Die
-
-Kantone treffen in den abgegrenzten Gebieten Massnahmen gemäss Abschnitt III Teil C der Anlage; sie setzen Fristen für die Durchführung der Massnahmen gemäss den Absätzen 1 und 2.
 
 40
 
@@ -2006,7 +2010,15 @@ Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
 916.202.1
 
+2 Sind die in Abschnitt III Teil B Punkt 1 der Anlage festgelegten Bedingungen
+
+erfüllt, so müssen keine abgegrenzten Gebiete nach Absatz 1 festgelegt werden; die
+Kantone treffen die unter Punkt 2 des genannten Abschnitts festgelegten Massnahmen.
+3 Die
+
+Kantone treffen in den abgegrenzten Gebieten Massnahmen gemäss Abschnitt III Teil C der Anlage; sie setzen Fristen für die Durchführung der Massnahmen gemäss den Absätzen 1 und 2.
 VII
+
 1 Die Kantone erstatten innerhalb von 14 Tagen nach der Mitteilung gemäss Kapi-
 
 tel V Absatz 2 dem EPSD Bericht über bereits getroffene oder geplante Massnahmen gemäss Kapitel VI; der Bericht enthält insbesondere:
@@ -2045,10 +2057,6 @@ Teil A
 Importe aus Drittstaaten ausser China
 1.
 
-18
-
-19
-
 Unbeschadet der Bestimmungen in Anhang 3 Teil A Ziffern 9, 9.2 und 18
 PSV und der Bestimmungen in Anhang 4 Teil A Abschnitt I Ziffern 14, 15,
 17, 18, 19.2, 20, 22.1, 22.2, 23.1, 23.2, 32.1, 32.3, 33, 34, 36.1, 39, 40, 43,
@@ -2057,14 +2065,7 @@ ausser China, in denen bekanntermassen A. chinensis auftritt, ein Pflanzenschutz
 «Zusätzliche Erklärung» des Zeugnisses wird angegeben, dass:
 a. die Pflanzen immer an einem Erzeugungsort gestanden haben, den die
 nationale Pflanzenschutzorganisation des Ursprungslandes registriert
-hat und überwacht und der in einem Gebiet liegt, das die genannte Organisation nach den internationalen Standards für phytosanitäre Massnahmen ISPM Nr. 418 und ISPM Nr. 1019 als frei von A. chinensis anDer ISPM Nr. 4 «Requirements for the establishment of pest free areas» (Ausgabe vom
-15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
-Standards kostenlos abgerufen werden.
-Der ISPM Nr. 10 «Requirements for the establishment of pest free places of production
-and pest free production sites» (Ausgabe vom 15.12.2011) kann unter www.ippc.int >
-Core Activities > Standard Setting > Adopted Standards kostenlos abgerufen werden.
-
-41
+hat und überwacht und der in einem Gebiet liegt, das die genannte Or41
 
 916.202.1
 
@@ -2072,13 +2073,15 @@ b.
 
 c.
 
-2.
+19
+
+20
 
 42
 
 Landwirtschaftliche Produktion
 
-erkannt hat; die Bezeichnung des schadorganismusfreien Gebiets wird
+ganisation nach den internationalen Standards für phytosanitäre Massnahmen ISPM Nr. 419 und ISPM Nr. 1020 als frei von A. chinensis anerkannt hat; die Bezeichnung des schadorganismusfreien Gebiets wird
 im Feld «Ursprungsort» eingetragen; oder
 die Pflanzen vor der Ausfuhr mindestens zwei Jahre lang – oder im
 Fall von Pflanzen, die jünger als zwei Jahre sind, ununterbrochen –
@@ -2107,6 +2110,19 @@ folgende Anforderungen erfüllen:
 i) zum Zeitpunkt der Ausfuhr hat der Edelreiser an der dicksten Stelle nicht mehr als 1 cm Durchmesser, und
 ii) die veredelten Pflanzen wurden gemäss Buchstabe b Ziffer iv untersucht.
 
+Der ISPM Nr. 4 «Requirements for the establishment of pest free areas» (Ausgabe vom
+15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
+Standards kostenlos abgerufen werden.
+Der ISPM Nr. 10 «Requirements for the establishment of pest free places of production
+and pest free production sites» (Ausgabe vom 15.12.2011) kann unter www.ippc.int >
+Core Activities > Standard Setting > Adopted Standards kostenlos abgerufen werden.
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+2.
+
+916.202.1
+
 Spezifizierte Pflanzen, die gemäss Punkt 1 eingeführt werden sollen, werden
 am Ort der Einfuhr oder an einem anderen geeigneten Standort gemäss Artikel 15 PSV gründlich untersucht. Die angewandten Untersuchungsmethoden
 müssen sicherstellen, dass jedes Anzeichen von A. chinensis, insbesondere
@@ -2114,21 +2130,17 @@ in Wurzeln und Stämmen der Pflanzen, erkannt wird. Diese Untersuchung
 sollte eine gezielte destruktive Probenahme einschliessen. Die Probengrösse
 für diese Untersuchung muss gross genug sein, um mindestens eine Nachweisgrenze von 1 % Befall mit einer Zuverlässigkeit von 99 % zu gewährleisten.
 
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-916.202.1
-
 Teil B
 Importe aus China
 1.
-
-20
 
 21
 
 22
 
 23
+
+24
 
 Unbeschadet der Bestimmungen in Anhang 3 Teil A Ziffern 9, 9.2 und 18
 und der Bestimmungen in Anhang 4 Teil A Abschnitt I Ziffern 14, 15, 17,
@@ -2137,25 +2149,17 @@ und 46 PSV muss spezifizierten Pflanzen mit Ursprung in China ein Pflanzenschutz
 Feld «Zusätzliche Erklärung» des Zeugnisses wird angegeben, dass:
 a. die Pflanzen immer an einem Erzeugungsort gestanden haben, den die
 nationale Pflanzenschutzorganisation Chinas registriert hat und überwacht und der in einem Gebiet liegt, das die genannte Organisation
-nach dem ISPM Nr. 420 und dem ISPM Nr. 1021 als schadorganismusfrei anerkannt hat; die Bezeichnung des schadorganismusfreien Gebiets
+nach dem ISPM Nr. 421 und dem ISPM Nr. 1022 als schadorganismusfrei anerkannt hat; die Bezeichnung des schadorganismusfreien Gebiets
 wird im Feld «Ursprungsort» eingetragen; oder
 b. die Pflanzen vor der Ausfuhr mindestens zwei Jahre lang – oder im
 Fall von Pflanzen, die jünger als zwei Jahre sind, ununterbrochen –
-an einem Erzeugungsort gestanden haben, der nach ISPM Nr. 422 und
-dem ISPM Nr. 1023 als frei von A. chinensis anerkannt wurde, und:
+an einem Erzeugungsort gestanden haben, der nach ISPM Nr. 423 und
+dem ISPM Nr. 1024 als frei von A. chinensis anerkannt wurde, und:
 i) der von der nationalen Pflanzenschutzorganisation Chinas registriert ist und von dieser überwacht wird, und
 ii) der mindestens zweimal jährlich zu geeigneter Zeit amtlich auf
 Anzeichen von A. chinensis untersucht wurde, wobei keine Anzeichen des Schadorganismus gefunden wurden, und
 iii) an dem die Pflanzen in einer Umgebung gestanden haben:
 – auf der ein vollständiger physischer Schutz gegen die Einschleppung von A. chinensis bestand, oder
-– auf der geeignete Präventivbehandlungen zur Anwendung
-kamen und die von einer Pufferzone in einem Umkreis von
-mindestens 2 km umgeben war, in der jedes Jahr zu geeigneter Zeit amtliche Erhebungen zu Vorkommen oder Anzeichen
-von A. chinensis durchgeführt werden. Wurden Anzeichen
-von A. chinensis gefunden, so werden unverzüglich Massnahmen zu dessen Tilgung getroffen, damit die Befallsfreiheit
-der Pufferzone wiederhergestellt wird, und
-iv) an dem Sendungen mit Pflanzen unmittelbar vor der Ausfuhr einer
-gründlichen amtlichen Untersuchung, einschliesslich einer
 Der ISPM Nr. 4 «Requirements for the establishment of pest free areas» (Ausgabe vom
 15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
 Standards kostenlos abgerufen werden.
@@ -2173,13 +2177,23 @@ Core Activities > Standard Setting > Adopted Standards kostenlos abgerufen werde
 
 916.202.1
 
+Landwirtschaftliche Produktion
+
+–
+
 c.
 
 d.
 2.
 
-Landwirtschaftliche Produktion
-
+auf der geeignete Präventivbehandlungen zur Anwendung
+kamen und die von einer Pufferzone in einem Umkreis von
+mindestens 2 km umgeben war, in der jedes Jahr zu geeigneter Zeit amtliche Erhebungen zu Vorkommen oder Anzeichen
+von A. chinensis durchgeführt werden. Wurden Anzeichen
+von A. chinensis gefunden, so werden unverzüglich Massnahmen zu dessen Tilgung getroffen, damit die Befallsfreiheit
+der Pufferzone wiederhergestellt wird, und
+iv) an dem Sendungen mit Pflanzen unmittelbar vor der Ausfuhr einer
+gründlichen amtlichen Untersuchung, einschliesslich einer
 destruktiven Probenahme bei jeder Partie, auf das Vorhandensein
 von A. chinensis unterzogen wurden, insbesondere die Wurzeln
 und Stämme der Pflanzen; die Probengrösse für diese Untersuchung muss gross genug sein, um mindestens eine Nachweisgrenze von 1 % Befall mit einer Zuverlässigkeit von 99 % zu gewährleisten, oder
@@ -2218,28 +2232,16 @@ Pflanzen
 
 Spezifizierte Pflanzen, die aus abgegrenzten Gebieten innerhalb der Schweiz
 oder der EU stammen, dürfen nur dann in Verkehr gebracht werden, wenn
-a. ihnen ein der folgenden Dokumente beiliegt:
-i) ein Schweizer Pflanzenpass, der gemäss den Bestimmungen von
-Artikel 34 PSV ausgestellt und überreicht wurde, wenn es sich um
-in der Schweiz produzierte Pflanzen handelt, oder
-ii) ein EG-Pflanzenpass beiliegt, der gemäss den Bestimmungen der
-Richtlinie 92/105/EWG der Kommission vom 3. Dezember 199224
-
-24
 
 44
 
-Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine begrenzte
-Vereinheitlichung der bei der Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse
-oder anderer Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe,
-
 Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+a.
 
 b.
 
 c.
-
-2.
 
 25
 
@@ -2247,13 +2249,19 @@ c.
 
 916.202.1
 
+ihnen ein der folgenden Dokumente beiliegt:
+i) ein Schweizer Pflanzenpass, der gemäss den Bestimmungen von
+Artikel 34 PSV ausgestellt und überreicht wurde, wenn es sich um
+in der Schweiz produzierte Pflanzen handelt, oder
+ii) ein EG-Pflanzenpass beiliegt, der gemäss den Bestimmungen der
+Richtlinie 92/105/EWG der Kommission vom 3. Dezember 199225
 ausgestellt und überreicht wurde, wenn es sich um Importpflanzen
 aus der EU handelt; und
 sie vor dem Inverkehrbringen mindestens zwei Jahre lang – oder im
 Fall von Pflanzen, die jünger als zwei Jahre sind, ununterbrochen –
 an einem Erzeugungsort gestanden haben:
 i) der nach Artikel 29 PSV oder gemäss Richtlinie 92/90/EWG der
-Kommission vom 3. November 199225 registriert ist, und
+Kommission vom 3. November 199226 registriert ist, und
 ii) der mindestens zweimal jährlich zu geeigneter Zeit einer gründlichen amtlichen Untersuchung auf Anzeichen von A. chinensis unterzogen wurde, wobei keine Anzeichen dieses Schadorganismus
 gefunden wurden; soweit zutreffend, muss diese Untersuchung eine gezielte destruktive Probenahme der Wurzeln und Stämme der
 Pflanzen einschliessen: die Probengrösse für diese Untersuchung
@@ -2274,23 +2282,28 @@ Buchstaben a und b erfüllen und mit Edelreisern veredelt wurden, die
 nicht unter diesen Bedingungen gewachsen sind, sofern diese an der
 dicksten Stelle nicht mehr als 1 cm Durchmesser aufweisen.
 
-Spezifizierte Pflanzen, die nicht aus abgegrenzten Gebieten stammen, aber
-an einen Erzeugungsort in solchen Gebieten eingebracht werden, dürfen unter der Bedingung in Verkehr gebracht werden, dass dieser Erzeugungsort
-den Anforderungen gemäss Punkt 1 Buchstabe b Ziffer iii entspricht, und
-nur, wenn den Pflanzen ein Pflanzenpass beigefügt ist, der gemäss den Bestimmungen nach Artikel 34 PSV oder der Richtlinie 92/105/EWG der Kommission26 ausgestellt wurde.
+Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine begrenzte
+Vereinheitlichung der bei der Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse
+oder anderer Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe,
 zur Festlegung des Verfahrens für ihre Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4 vom 8.1.1993, S. 22; zuletzt geändert durch
 Richtlinie 2005/17/EG, ABl. L 57 vom 3.3.2005, S. 23.
 Richtlinie 92/90/EWG der Kommission vom 3. November 1992 über die Verpflichtungen
 der Erzeuger und Einführer von Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen sowie über die Einzelheiten ihrer Registrierung, ABl. L 344 vom 26.11.1992, S. 38.
-Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine begrenzte
-Vereinheitlichung der bei der Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse
 
 45
 
 916.202.1
-3.
 
 Landwirtschaftliche Produktion
+
+2.
+
+Spezifizierte Pflanzen, die nicht aus abgegrenzten Gebieten stammen, aber
+an einen Erzeugungsort in solchen Gebieten eingebracht werden, dürfen unter der Bedingung in Verkehr gebracht werden, dass dieser Erzeugungsort
+den Anforderungen gemäss Punkt 1 Buchstabe b Ziffer iii entspricht, und
+nur, wenn den Pflanzen ein Pflanzenpass beigefügt ist, der gemäss den Bestimmungen nach Artikel 34 PSV oder der Richtlinie 92/105/EWG der Kommission27 ausgestellt wurde.
+
+3.
 
 Spezifizierte Pflanzen, die gemäss Abschnitt I der Anlage aus Drittstaaten
 eingeführt wurden, in denen bekanntermassen A. chinensis vorkommt, dürfen nur dann weiter in Verkehr gebracht werden, wenn ihnen ein Pflanzenpass gemäss Punkt 1 Buchstabe a beiliegt.
@@ -2320,7 +2333,21 @@ nicht unter 2 km verringert werden.
 
 Wird das Auftreten von A. chinensis ausserhalb des Befallsgebietes festgestellt, so werden die Grenzen des Befallsgebietes und der Pufferzone überprüft und entsprechend geändert.
 
+27
+
+46
+
+Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine begrenzte
+Vereinheitlichung der bei der Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse
+oder anderer Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe,
+zur Festlegung des Verfahrens für ihre Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4 vom 8.1.1993, S. 22; zuletzt geändert durch
+Richtlinie 2005/17/EG, ABl. L 57 vom 3.3.2005, S. 23.
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
 4.
+
+916.202.1
 
 Wird in einem abgegrenzten Gebiet anlässlich der Erhebungen gemäss
 Kapitel 5 Absatz 1 und der Überwachung gemäss Abschnitt III Teil C
@@ -2331,15 +2358,6 @@ kann die Abgrenzung aufgehoben werden. Die genaue Länge eines Lebenszyklus ist 
 oder eine vergleichbare Klimazone. Die Abgrenzung darf auch in Fällen
 aufgehoben werden, in denen bei weiteren Untersuchungen festgestellt wird,
 dass die Bedingungen gemäss Abschnitt III Teil B Punkt 1 erfüllt sind.
-oder anderer Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe,
-zur Festlegung des Verfahrens für ihre Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4 vom 8.1.1993, S. 22; zuletzt geändert durch
-Richtlinie 2005/17/EG, ABl. L 57 vom 3.3.2005, S. 23.
-
-46
-
-Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-916.202.1
 
 Teil B
 Bedingungen, unter denen kein abgegrenztes Gebiet eingerichtet
@@ -2374,26 +2392,24 @@ die Stelle, an der dieser Schadorganismus festgestellt wurde; mindestens im erst
 sein;
 c. Vernichtung aller befallenen Pflanzenmaterialien;
 d. Rückverfolgung des Befalls bis zum Ursprung und weitmögliche Verfolgung der mit dem Befall in Verbindung stehenden Pflanzen sowie
-ihre Untersuchung auf Anzeichen eines Befalls; diese Untersuchung
-schliesst eine gezielte destruktive Probenahme ein;
-e. Massnahmen zur Sensibilisierung der Öffentlichkeit für die Bedrohung
-durch den Schadorganismus;
-f. jegliche andere Massnahme, die zur Tilgung des spezifizierten Organismus beitragen kann, unter Berücksichtigung des ISPM Nr. 927, und
-
-27
-
-Der ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
-15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
-Standards kostenlos abgerufen werden.
 
 47
 
 916.202.1
 
+e.
+f.
+
 Landwirtschaftliche Produktion
 
+ihre Untersuchung auf Anzeichen eines Befalls; diese Untersuchung
+schliesst eine gezielte destruktive Probenahme ein;
+Massnahmen zur Sensibilisierung der Öffentlichkeit für die Bedrohung
+durch den Schadorganismus;
+jegliche andere Massnahme, die zur Tilgung des spezifizierten Organismus beitragen kann, unter Berücksichtigung des ISPM Nr. 928, und
 Anwendung eines integrierten Konzepts nach den Grundsätzen des
-ISPM Nr. 1428.
+ISPM Nr. 1429.
+
 Die Massnahmen gemäss Punkt 2 Buchstaben a bis f sind in einem Bericht
 gemäss Kapitel VII zu präsentieren.
 
@@ -2402,6 +2418,8 @@ Amtliche Massnahmen in abgegrenzten Gebieten
 1.
 
 28
+
+29
 
 48
 
@@ -2426,19 +2444,20 @@ möglichen Verbreitung A. chinensis von diesen Pflanzen;
 c. Entfernung, Untersuchung und Beseitigung aller gefällten Pflanzen
 gemäss den Buchstaben a und b sowie ihrer Wurzeln; alle notwendigen
 Vorkehrungen zur Vermeidung der Ausbreitung von A. chinensis während und nach der Fällung;
-d. Prävention jeder Verbringung potenziell befallenen Materials aus dem
-abgegrenzten Gebiet heraus;
-e. Rückverfolgung des Befalls bis zum Ursprung und weitmögliche Verfolgung der mit dem Befall in Verbindung stehenden Pflanzen sowie
-ihre Untersuchung auf Anzeichen eines Befalls; diese Untersuchung
-schliesst eine gezielte destruktive Probenahme ein;
-f. gegebenenfalls Ersetzen der spezifizierten Pflanzen durch andere Pflanzen;
 
+Der ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
+15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
+Standards kostenlos abgerufen werden.
 Der ISPM Nr. 14 «The use of integrated measures in a systems approach for pest risk
 management» (Ausgabe vom 8.1.2014) kann unter www.ippc.int > Core Activities >
 Standard Setting > Adopted Standards kostenlos abgerufen werden.
 
 Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
+d.
+e.
+
+f.
 g.
 
 h.
@@ -2451,6 +2470,12 @@ k.
 
 916.202.1
 
+Prävention jeder Verbringung potenziell befallenen Materials aus dem
+abgegrenzten Gebiet heraus;
+Rückverfolgung des Befalls bis zum Ursprung und weitmögliche Verfolgung der mit dem Befall in Verbindung stehenden Pflanzen sowie
+ihre Untersuchung auf Anzeichen eines Befalls; diese Untersuchung
+schliesst eine gezielte destruktive Probenahme ein;
+gegebenenfalls Ersetzen der spezifizierten Pflanzen durch andere Pflanzen;
 Verbot der Anpflanzung neuer spezifizierter Pflanzen im Freiland in einem Gebiet gemäss Abschnitt III Teil C Punkt 1 Buchstabe b mit Ausnahme von Erzeugungsorten gemäss Abschnitt II Punkt 2 [der vorliegenden Anlage];
 intensive Überwachung auf das Vorkommen von A. chinensis durch
 jährliche Kontrollen zu geeigneten Zeiten an Wirtspflanzen, mit besonderem Schwerpunkt in der Pufferzone, einschliesslich gegebenenfalls
@@ -2465,27 +2490,22 @@ Zugänglichkeit und angemessenen Beseitigung aller Pflanzen, die befallen sind o
 von ihrem Standort, öffentlichem oder privatem Eigentum oder der für
 sie zuständigen Person oder Einrichtung;
 jegliche andere Massnahme, die zur Tilgung von A. chinensis beitragen
-kann, unter Berücksichtigung des ISPM Nr. 929, und Anwendung eines
-integrierten Konzepts nach den Grundsätzen des ISPM Nr. 1430.
+kann, unter Berücksichtigung des ISPM Nr. 930, und Anwendung eines
+integrierten Konzepts nach den Grundsätzen des ISPM Nr. 1431.
 
 Die Massnahmen gemäss den Buchstaben a bis k sind in einem Bericht
 gemäss Kapitel VII zu präsentieren
 2.
 
-29
-
 30
+
+31
 
 Haben die Ergebnisse der Erhebungen gemäss Kapitel V in mehr als vier
 aufeinanderfolgenden Jahren das Vorkommen von A. chinensis in einem
 Gebiet bestätigt und gibt es Anzeichen dafür, dass der Schadorganismus
 nicht mehr getilgt werden kann, kann die zuständige amtliche Stelle des
-Kantons im Einvernehmen mit dem EPSD ihre Massnahmen auf die Eindämmung von A. chinensis innerhalb dieses Gebiets begrenzen. Diese Massnahmen umfassen mindestens Folgendes:
-a. Fällung befallener Pflanzen und von Pflanzen mit durch A. chinensis
-verursachten Symptomen, und vollständige Beseitigung ihrer Wurzeln;
-die Fällung muss unverzüglich beginnen, allerdings sind, wenn befallene Pflanzen ausserhalb der Flugperiode des Schadorganismus festgestellt werden, die Fällung und Beseitigung vor dem Beginn der nächsten Flugperiode durchzuführen; in Ausnahmefällen kann, wenn die
-zuständige amtliche Stelle des Kantons zu dem Schluss kommt, dass
-Der ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
+Kantons im Einvernehmen mit dem EPSD ihre Massnahmen auf die EinDer ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
 15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
 Standards kostenlos abgerufen werden.
 Der ISPM Nr. 14 «The use of integrated measures in a systems approach for pest risk
@@ -2496,110 +2516,89 @@ Standard Setting > Adopted Standards kostenlos abgerufen werden.
 
 916.202.1
 
-b.
-c.
-d.
-e.
-f.
-
-g.
-
-h.
-
-i.
-
 Landwirtschaftliche Produktion
 
+dämmung von A. chinensis innerhalb dieses Gebiets begrenzen. Diese Massnahmen umfassen mindestens Folgendes:
+a. Fällung befallener Pflanzen und von Pflanzen mit durch A. chinensis
+verursachten Symptomen, und vollständige Beseitigung ihrer Wurzeln;
+die Fällung muss unverzüglich beginnen, allerdings sind, wenn befallene Pflanzen ausserhalb der Flugperiode des Schadorganismus festgestellt werden, die Fällung und Beseitigung vor dem Beginn der nächsten Flugperiode durchzuführen; in Ausnahmefällen kann, wenn die
+zuständige amtliche Stelle des Kantons zu dem Schluss kommt, dass
 die Fällung unangemessen ist, eine alternative Tilgungsmassnahme angewandt werden, die dasselbe Niveau des Schutzes gegen die Ausbreitung von A. chinensis bietet; die Gründe für die Schlussfolgerung und
 die Beschreibung der Massnahme sind dem EPSD in dem Bericht
 gemäss Kapitel VII zu übermitteln;
-Entfernung, Untersuchung und Beseitigung gefällter Pflanzen und ihrer
+b. Entfernung, Untersuchung und Beseitigung gefällter Pflanzen und ihrer
 Wurzeln; alle notwendigen Vorkehrungen zur Vermeidung der Ausbreitung von A. chinensis nach der Fällung;
-Prävention jeder Verbringung potenziell befallenen Materials aus dem
+c. Prävention jeder Verbringung potenziell befallenen Materials aus dem
 abgegrenzten Gebiet heraus;
-gegebenenfalls Ersetzen der spezifizierten Pflanzen durch andere Pflanzen;
-Verbot der Anpflanzung neuer spezifizierter Pflanzen im Freiland in
+d. gegebenenfalls Ersetzen der spezifizierten Pflanzen durch andere Pflanzen;
+e. Verbot der Anpflanzung neuer spezifizierter Pflanzen im Freiland in
 einem Befallsgebiet gemäss Abschnitt III Teil A Punkt 1 Buchstabe a,
 mit Ausnahme von Erzeugungsorten gemäss Abschnitt II Punkt 2;
-intensive Überwachung auf das Vorkommen von A. chinensis durch
+f. intensive Überwachung auf das Vorkommen von A. chinensis durch
 jährliche Kontrollen zu geeigneten Zeiten an Wirtspflanzen, einschliesslich gegebenenfalls einer gezielten destruktiven Probenahme;
 die Zahl der Proben wird in dem in Kapitel VII genannten Bericht aufgeführt;
-Massnahmen zur Sensibilisierung der Öffentlichkeit für die Bedrohung
+g. Massnahmen zur Sensibilisierung der Öffentlichkeit für die Bedrohung
 durch A. chinensis und die Massnahmen zur Verhütung seiner Einschleppung und Ausbreitung, einschließlich der Bedingungen für die
 Verbringung spezifizierter Pflanzen aus dem abgegrenzten Gebiet
 gemäss Kapitel VI;
-erforderlichenfalls in besonderen Fällen oder bei Komplikationen spezifische Massnahmen, die die Eindämmung verhindern, erschweren oder
+h. erforderlichenfalls in besonderen Fällen oder bei Komplikationen spezifische Massnahmen, die die Eindämmung verhindern, erschweren oder
 verzögern könnten, insbesondere solche im Zusammenhang mit der
 Zugänglichkeit und Beseitigung aller Pflanzen, die befallen sind oder
 bei denen ein Verdacht auf Befall besteht, unabhängig von ihrem
 Standort, öffentlichem oder privatem Eigentum oder der für sie zuständigen Person oder Einrichtung;
-jede andere Massnahme, die zur Eindämmung von A. chinensis beitragen kann.
-
+i. jede andere Massnahme, die zur Eindämmung von A. chinensis beitragen kann.
 Die Massnahmen gemäss den Buchstaben a bis i sind in einem Bericht
 gemäss Kapitel VII zu präsentieren.
-
-Abschnitt 4
-Xylella fastidiosa (Well und Raju)
-I
-In diesem Abschnitt bedeuten:
-
 50
 
 Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
 916.202.1
 
+Abschnitt 4
+Xylella fastidiosa (Wells et al.)
+I
+Begriffe
+In diesem Abschnitt bedeuten:
 a.
 
-spezifizierte Pflanzen: zum Anpflanzen bestimmte Pflanzen, ausgenommen
-Saatgut, der Gattungen Catharanthus G.Don, Nerium L., Olea L., Prunus L.,
-Vinca L., Malva L., Portulaca L., Quercus L. und Sorghum L.;
+spezifizierter Organismus: europäische und aussereuropäische Isolate von
+Xylella fastidiosa (Wells et al.);
 
 b.
 
-X. fastidiosa: Xylella fastidiosa (Well und Raju);
-
-II
-Unbeschadet der Bestimmungen nach den Artikeln 9 Absätze 1 und 4 und 16 Absatz 1 PSV dürfen spezifizierte Pflanzen mit Ursprung in Drittstaaten, in denen
-X. fastidiosa bekanntermassen vorkommt, nur unter folgenden Bedingungen eingeführt werden:
-a.
-
-sie genügen den besonderen Anforderungen für die Einfuhr gemäss Abschnitt I Teil A Punkt 1 der Anlage erfüllen; und
-
-b.
-
-sie wurden bei der Einfuhr einer amtlichen phytosanitären Kontrolle auf das
-Vorkommen von X. fastidiosa gemäss Abschnitt I Teil B der Anlage unterzogen; und
+spezifizierte Pflanzen: alle zum Anpflanzen bestimmten Pflanzen, ausgenommen Saatgut, der in Anlage I genannten Gattungen oder Arten;
 
 c.
 
-bei der Kontrolle gemäss Abschnitt I Teil B der Anlage wurden weder
-X. fastidiosa noch seine Symptome nachgewiesen.
+Wirtspflanzen: alle spezifizierten Pflanzen der in Anlage II genannten Gattungen oder Arten;
 
-III
-Spezifizierte Pflanzen, die zumindest eine Zeit lang in einem abgegrenzten Gebiet in
-der Schweiz gemäss Kapitel VII oder in der EU gemäss den Bestimmungen nach
-dem Durchführungsbeschluss 2014/497/EU31 kultiviert oder durch ein solches
-Gebiet verbracht wurden, dürfen nur in andere Gebiete als Befallsbefallsgebiete und
-innerhalb dieser Gebiete verbracht werden, wenn sie die Bedingungen gemäss
-Abschnitt II der Anlage erfüllen.
-IV
-1 Die kantonalen Pflanzenschutzdienste führen an den spezifizierten Pflanzen und an
+d.
 
-anderen möglichen Wirtspflanzen jährliche Erhebungen über das Vorkommen von
-X. fastidiosa in ihrem Hoheitsgebiet durch.
-2 Diese Erhebungen werden nach den Richtlinien des EPSD durchgeführt; sie beste-
+Unternehmer: jede Person, die gewerblich einer oder mehrerer der folgenden Tätigkeiten im Zusammenhang mit Pflanzen nachgeht:
+i) Anpflanzen,
+ii) Züchtung,
+iii) Produktion, einschliesslich Anbau, Vermehrung und Erhaltung,
+iv) Verbringung in die Schweiz, innerhalb der Schweiz und aus der
+Schweiz heraus,
+v) Bereitstellung auf dem Markt.
 
-hen aus visuellen Untersuchungen und bei Verdacht auf Befall mit X. fastidiosa aus
-der Entnahme von Proben und deren Untersuchung im Labor von Agroscope.
-3 Die kantonalen Pflanzenschutzdienste teilen dem EPSD die Ergebnisse de Erhe-
+II
+Nachweis oder Verdacht des Auftretens des spezifizierten Organismus
+1 Jede Person, die ein Vorkommen des spezifizierten Organismus vermutet oder
+bestätigt findet, unterrichtet unverzüglich den kantonalen Pflanzenschutzdienst und
+gibt diesem alle einschlägigen Informationen über das Vorkommen oder den Verdacht des Vorkommens des spezifizierten Organismus.
+2 Der kantonale Pflanzenschutzdienst zeichnet solche Informationen sofort auf.
+3 Wird der kantonale Pflanzenschutzdienst über das Vorkommen oder den Verdacht
 
-bungen bis spätestens zum 15. Dezember jedes Jahres mit.
+des Vorkommens des spezifizierten Organismus unterrichtet, so ergreift dieser alle
+erforderlichen Massnahmen, um dieses Vorkommen oder den Verdacht des Vorkommens zu bestätigen.
+4 Die kantonalen Pflanzenschutzdienste sorgen dafür, dass sämtliche Personen, die
 
-31
-
-Durchführungsbeschluss 2014/497/EU vom 23. Juli 2014 der Kommission über Massnahmen zum Schutz der Union gegen die Einschleppung und Ausbreitung von Xylella
-fastidiosa (Well und Raju), ABl. L 219 vom 26.7.2014, S. 56.
+über Pflanzen bestimmen, die von dem spezifizierten Organismus befallen sein
+können, unverzüglich über das Vorkommen oder den Verdacht des Vorkommens
+des spezifizierten Organismus, die möglichen Folgen und Risiken sowie die zu
+ergreifenden Massnahmen unterrichtet werden.
 
 51
 
@@ -2607,421 +2606,837 @@ fastidiosa (Well und Raju), ABl. L 219 vom 26.7.2014, S. 56.
 
 Landwirtschaftliche Produktion
 
-V
-1 Wer das Vorkommen von X. fastidiosa in der Schweiz feststellt oder Grund hat,
+III
+Erhebungen über den spezifizierten Organismus
+1 Die kantonalen Pflanzenschutzdienste führen jährliche Erhebungen über das Vor-
 
-dieses zu vermuten, informiert sofort den kantonalen Pflanzenschutzdienst.
-2 Der kantonale Pflanzenschutzdienst hält solche Informationen sofort fest; gegebe-
+kommen des spezifizierten Organismus bei den spezifizierten Pflanzen in ihrem
+Hoheitsgebiet durch.
+2 Diese Erhebungen bestehen aus Sichtprüfungen und bei Verdacht auf Befall mit
 
-nenfalls fordert dieser, die in Absatz 1 genannte Person auf, der Stelle eventuelle
-weitere Informationen über das Vorkommen von X. fastidiosa zu übermitteln.
-VI
-1 Wurde der kantonale Pflanzenschutzdienst auf Grundlage der Erhebungen gemäss
+dem spezifizierten Organismus aus der Entnahme von Proben und deren Untersuchung; die Erhebungen beruhen auf fundierten wissenschaftlichen und technischen
+Grundsätzen und werden zu geeigneten Zeitpunkten im Jahr durchgeführt, an denen
+die Möglichkeit besteht, den spezifizierten Organismus nachzuweisen.
+IV
+Festlegung abgegrenzter Gebiete
+1 Wird das Auftreten des spezifizierten Organismus bestätigt, nimmt der betroffene
 
-Kapitel IV Absatz 1 oder gemäss Kapitel V über das Vorkommen von X. fastidiosa
-oder den Verdacht darauf informiert, so ergreift sie alle notwendigen Schritte, um
-dieses Vorkommen zu bestätigen und unterrichtet gegebenenfalls den EPSD unverzüglich darüber.
-2 Wird das Vorkommen von X. fastidiosa in einem Gebiet bestätigt, in dem er zuvor
-
-nicht bekannt war, so unterrichtet der EPSD innerhalb von fünf Arbeitstagen ab der
-Bestätigung die europäische Kommission darüber; dasselbe gilt bei Bestätigung des
-Vorkommens von X. fastidiosa an einer Pflanzenart, die zuvor nicht als Wirtspflanze
-bekannt war.
-3 Der EPSD stellt sicher, dass die erwerbsmässigen Verbraucher, deren spezifizierte
-
-Pflanzen möglicherweise mit X. fastidiosa befallen sind, sofort über das Vorkommen von X. fastidiosa in der Schweiz informiert werden und Kenntnis von den
-entsprechenden Risiken und zu ergreifenden Massnahmen erhalten.
-VII
-1 Wenn sich bei den Erhebungen gemäss Kapitel IV Absatz 1 herausstellt, dass
-X fastidiosa vorhanden ist, oder wenn dies gemäss Kapitel VI bestätigt wird, so
-grenzt der kantonale Pflanzenschutzdienst unverzüglich ein Gebiet ab (im Folgenden
-«das abgegrenzte Gebiet»)
-2 Das abgegrenzte Gebiet umfasst folgende Zonen:
+Kanton unverzüglich in Übereinstimmung mit Absatz 2 die Abgrenzung eines
+Gebiets vor (im Folgenden «abgegrenztes Gebiet»).
+2 Das abgegrenzte Gebiet besteht:
 
 a.
 
-Befallsgebiet: Zone, in der X fastidiosa nachgewiesen wurde
+aus einem Befallsgebiet, das alle Pflanzen umfasst, die bekanntermassen von
+dem spezifizierten Organismus befallen sind, alle Pflanzen, die Symptome
+aufweisen, welche auf einen möglichen Befall von diesem Organismus hindeuten, alle andere Pflanzen, die aufgrund ihrer unmittelbaren Nähe zu befallenen Pflanzen möglicherweise von diesem Organismus befallen sind
+oder weil sie, soweit bekannt, eine mit befallenen Pflanzen gemeinsame Erzeugungsquelle haben, sowie aus befallenen Pflanzen hervorgegangene
+Pflanzen; und
 
 b.
 
-Pufferzone: Zone um das Befallsgebiet herum.
+aus einer Pufferzone, die mindestens zehn Kilometer breit ist und das Befallsgebiet umgibt.
 
-Diese Zonen werden gemäss Abschnitt III Teil A der Anlage festgelegt.
-3 Die kantonalen Pflanzenschutzdienste treffen in den abgegrenzten Gebieten Massnahmen gemäss Abschnitt III Teil B der Anlage.
-4 Abweichend von Absatz 1 besteht die Möglichkeit, nicht sofort ein abgegrenztes
+Die genaue Abgrenzung dieser Zonen muss anhand fundierter wissenschaftlicher
+Grundsätze, der Biologie des spezifizierten Organismus und von dessen Vektoren,
+des Befallsgrads, des Vorkommens der Vektoren und der Verbreitung spezifizierter
+Pflanzen in dem betroffenen Gebiet erfolgen.
+3 Wird in der Pufferzone ein Vorkommen des spezifizierten Organismus festgestellt,
 
-Gebiet festzulegen, wenn die folgenden Bedingungen erfüllt sind:
+so werden die Grenzen der Befallsgebietes und der Pufferzone unverzüglich überprüft und entsprechend geändert.
+4 Auf der Grundlage der Meldungen der kantonalen Pflanzenschutzdienste erstellt
+
+und aktualisiert der EPSD die Liste der abgegrenzten Gebiete.
+5 Wird anlässlich der Erhebungen gemäss Ziffer III und der Überwachung gemäss
+
+Ziffer VI Absatz 7 der spezifizierte Organismus über einen Zeitraum von fünf Jahren in einem abgegrenzten Gebiet nicht mehr nachgewiesen, kann die Abgrenzung
+im Einvernehmen mit dem EPSD aufgehoben werden.
 
 52
 
-a.
-
-es gibt Belege dafür, dass X fastidiosa vor kurzem mit den Pflanzen, an
-denen er gefunden wurde, in das Gebiet eingeschleppt wurde; und
-
-b.
-
-es gibt Anzeichen dafür, dass diese Pflanzen befallen waren, bevor sie in das
-betroffene Gebiet eingeführt wurden; und
-
 Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
-
-c.
 
 916.202.1
 
-in der näheren Umgebung dieser Pflanzen wurden keine relevanten Vektoren
-ermittelt, was belegt, dass sich X fastidiosa nicht weiter ausgebreitet hat.
+6 Abweichend von Absatz 1 besteht die Möglichkeit, nicht sofort ein abgegrenztes
 
-In diesem Fall führt der kantonale Pflanzenschutzdienst eine Erhebung durch, um
-festzustellen, ob auch andere Pflanzen als diejenigen, an denen X fastidiosa zuerst
-festgestellt wurde, befallen sind. Auf Grundlage dieser Erhebung entscheidet der
-kantonale Pflanzenschutzdienst im Einvernehmen mit dem EPSD, ob ein abgegrenztes Gebiet festgelegt werden muss. Der EPSD teilt der europäischen Kommission
-mit, welche Schlüsse aus diesen Erhebungen gezogen wurden und gegebenenfalls
-aus welchen Gründen kein abgegrenztes Gebiet festgelegt wird.
-5 Der EPSD legt Fristen für die Durchführung der Massnahmen gemäss Absatz 3
-und gegebenenfalls für die Durchführung der Erhebung gemäss Absatz 4 fest.
-
-VIII
-1 Der EPSD erstattet der europäischen Kommission innerhalb von 30 Tagen nach
-
-der Mitteilung gemäss Kapitel VI Absatz 2 Bericht über bereits getroffene oder
-geplante Massnahmen gemäss Kapitel VII Absatz 3 sowie über die Fristen gemäss
-Kapitel VII Absatz 5; der Bericht umfasst ferner folgende Elemente.
+Gebiet festzulegen, wenn die folgenden Voraussetzungen erfüllt sind:
 a.
 
-Angaben zur Lage des abgegrenzten Gebietes und Beschreibung seiner
-Merkmale, die möglicherweise für die Tilgung und die Verhinderung der
-Ausbreitung von X. fastidiosa relevant sind;
+Es gibt Belege dafür, dass X fastidiosa vor Kurzem mit den Pflanzen, an
+denen er gefunden wurde, in das Gebiet eingeschleppt wurde.
 
 b.
 
-eine Karte, aus der die Grenzen des abgegrenzten Gebiets ersichtlich sind;
+Es gibt Anzeichen dafür, dass der spezifizierte Organismus vor Kurzem mit
+den Pflanzen, an denen er gefunden wurde, in das Gebiet eingeschleppt wurde.
 
 c.
 
-Angaben zum Vorkommen von X. fastidiosa und seiner Vektoren;
+Bei Untersuchungen, die gemäss international validierten Untersuchungsmethoden durchgeführt wurden, konnten in der Nachbarschaft solcher Pflanzen
+keine den spezifizierten Organismus tragenden Vektoren nachgewiesen werden.
 
-d.
+7 In dem in Absatz 6 beschriebenen Fall geht der kantonale Pflanzenschutzdienst
 
-Massnahmen, durch die den Anforderungen des Kapitels III hinsichtlich des
-Inverkehrbringens spezifizierter Pflanzen Rechnung getragen wird.
+folgendermassen vor:
+a.
 
-Im Bericht sind auch die Belege und die Kriterien anzugeben, auf die sich die Massnahmen stützen.
-2 Der EPSD übermittelt der europäischen Kommission bis zum 31. Dezember jedes
+Er führt mindestens zwei Jahre lang eine jährliche Erhebung durch, um festzustellen, ob auch andere Pflanzen als diejenigen, an denen der spezifizierte
+Organismus zuerst festgestellt wurde, befallen sind.
 
-Jahres einen Bericht mit einer aktualisierten Fassung der Angaben gemäss Absatz 1.
+b.
 
-Anlage zu Abschnitt 4
-I.
-Bedingungen für die Einfuhr spezifizierter Pflanzen aus
-Drittstaaten
-Teil A
-Feststellungen die im Pflanzenschutzzeugnis enthalten sein müssen
-1.
+Auf Grundlage dieser Erhebung entscheidet er, ob ein abgegrenztes Gebiet
+festgelegt werden muss.
 
-Spezifizierte Pflanzen mit Ursprung in Drittstaaten, in denen X. fastidiosa
-bekanntermassen vorkommt, dürfen nur eingeführt werden, wenn sie von einem Pflanzenschutzzeugnis gemäss Anhang 7 und Artikel 11 PSV begleitet
-werden, das die Bedingungen unter Punkt 2 oder Punkt 3 erfüllt.
+c.
 
-2.
+Er übermittelt dem EPSD eine Begründung, warum er kein abgegrenztes
+Gebiet festgelegt hat, sowie die Ergebnisse der in Buchstabe a genannte
+Erhebung, sobald Begründung und Ergebnisse vorliegen.
 
-Das Pflanzenschutzzeugnis enthält unter der Rubrik „Zusätzliche Erklärung“
-die Feststellung, dass die Pflanzen immer an einem Erzeugungsort kultiviert
-wurden, den die nationale Pflanzenschutzorganisation des Ursprungslands
+V
+Verbot des Anpflanzens von Wirtspflanzen in Befallsgebieten
+Das Anpflanzen von Wirtspflanzen in Befallsgebieten ist verboten, ausser auf Anbauflächen, die physisch gegen die Einschleppung des spezifizierten Organismus
+durch seine Vektoren geschützt sind.
+VI
+Tilgungsmassnahmen
+1 Der kantonale Pflanzenschutzdienst, der das in Ziffer IV genannte abgegrenzte
+
+Gebiet festgelegt hat, ergreift in diesem Gebiet die Massnahmen gemäss den Absätzen 2–11, ausgenommen auf Anbauflächen, auf denen spezifizierte Pflanzen hinsichtlich deren Verbringung produziert werden und deswegen einen Pflanzenpass
+gemäss Ziffer VII Absatz 7 benötigen; auf solchen Anbauflächen werden die betreffenden Massnahmen vom EPSD durchgeführt.
+2 Die zuständige amtliche Stelle entfernt auf einer Anbaufläche mit einem Radius
+
+von 100 Metern um die Pflanzen, die untersucht wurden und nachweislich mit dem
+spezifizierten Organismus befallen sind, unverzüglich:
+a.
+
+Wirtspflanzen, unabhängig von ihrem Gesundheitszustand;
+
 53
 
 916.202.1
 
 Landwirtschaftliche Produktion
 
-registriert hat und überwacht und der in einem Gebiet liegt, das die genannte
-Organisation nach dem internationalen Standards für Pflanzenschutzmassnahmen Nr. 4 der Ernährungs- und Landwirtschaftsorganisation der UNO
-(FAO) ISPM Nr. 432 und dem ISPM Nr. 1033 als schadorganismusfrei anerkannt hat; die Bezeichnung des schadorganismusfreien Gebietes wird im
-Feld «Ursprungsort» eingetragen.
-3.
+b.
 
+Pflanzen, die bekanntermassen von dem spezifizierten Organismus befallen
+sind; und
+
+c.
+
+Pflanzen mit Symptomen, die auf einen möglichen Befall durch den Organismus hindeuten, und Pflanzen, bei denen ein Befall als wahrscheinlich gilt.
+
+3 Die zuständige amtliche Stelle nimmt in Übereinstimmung mit dem internationalen
+Standard für phytosanitäre Massnahmen Nr. 31 der Ernährungs- und Landwirtschaftsorganisation der UNO (FAO) (ISPM Nr. 31)32 auf einer Anbaufläche mit
+einem Radius von 100 Metern um jede der befallenen Pflanzen Proben von den
+spezifizierten Pflanzen und untersucht diese.
+4 Die zuständige amtliche Stelle führt vor dem Entfernen der in Absatz 2 genannten
+
+Pflanzen geeignete Pflanzenschutzbehandlungen gegen die Vektoren des spezifizierten Organismus und an Pflanzen durch, die möglicherweise als Wirte für diese
+Vektoren dienen; eine solche Behandlung kann auch im Entfernen von Pflanzen
+bestehen.
+5 Die zuständige amtliche Stelle vernichtet an Ort und Stelle oder an einem dafür
+bestimmten nahegelegenen Ort innerhalb des Befallsgebietes die in Absatz 2 genannten Pflanzen und Pflanzenteile derart, dass eine Verbreitung des spezifizierten
+Organismus nicht möglich ist.
+6 Die zuständige amtliche Stelle führt geeignete Untersuchungen durch, um den
+
+Ursprung des Befalls zu ermitteln; sie spürt den spezifizierten Pflanzen nach, die mit
+dem Befall in Verbindung stehen, einschliesslich Pflanzen, die vor der Festlegung
+eines abgegrenzten Gebiets verbracht wurden.
+7 Die
+
+zuständige amtliche Stelle überwacht das Vorkommen des spezifizierten
+Organismus durch jährliche Erhebungen zu geeigneten Zeitpunkten; sie nimmt eine
+Sichtprüfung bei den spezifizierten Pflanzen vor und nimmt Proben bei Pflanzen mit
+Symptomen und Pflanzen ohne Symptome in der Nähe von Ersteren und lässt diese
+untersuchen.
+In den Pufferzonen wird das überwachte Gebiet in ein quadratisches Raster mit einer
+Seitenlänge von 100 Metern aufgeteilt; in jedem dieser Quadrate sind Sichtprüfungen durchzuführen.
+
+8 Die zuständigen amtlichen Stellen sensibilisieren die Öffentlichkeit für die Bedro-
+
+hung durch den spezifizierten Organismus und die Massnahmen zur Verhütung
+seiner Einschleppung in die Schweiz und seiner Ausbreitung in der Schweiz; sie
+stellen Strassenschilder auf, die die Begrenzung des jeweiligen abgegrenzten Gebiets markieren.
+9 Nötigenfalls ergreift die zuständige amtliche Stelle Massnahmen in besonderen
+
+Fällen oder bei Komplikationen, bei denen üblicherweise davon ausgegangen werden kann, dass sie die Tilgung verhindern, erschweren oder verzögern könnten,
+insbesondere solche im Zusammenhang mit der Zugänglichkeit und der angemessenen Vernichtung aller Pflanzen, die befallen sind oder bei denen ein Verdacht auf
 32
-
-33
 
 54
 
-Das Pflanzenschutzzeugnis muss unter der Rubrik «Zusätzliche Erklärung²
-die folgenden Feststellungen enthalten:
-a. die spezifizierten Pflanzen wurden immer an einem Erzeugungsort kultiviert, der die folgenden Bedingungen erfüllt:
-i) er ist gemäss den einschlägigen internationale Standards für Pflanzenschutzmassnahmen als frei von dem spezifizierten Organismus
-und seinen Vektoren anerkannt, und
-ii) er ist bei der Pflanzenschutzstelle des Ursprungslandes registriert
-und wird von dieser überwacht, und
-iii) er wird physisch gegen die Einschleppung von X. fastidiosa durch
-dessen Vektoren geschützt, und
-iv) er wird angemessenen Pflanzenschutzbehandlungen unterzogen,
-damit er von Vektoren von X. fastidiosa frei gehalten wird, und
-v) er wird jährlich mindestens zwei amtlichen Kontrollen zu geeigneten Zeitpunkten unterzogen. Bei vorausgegangenen Kontrollen
-wurden weder Symptome von X. fastidiosa noch seiner Vektoren
-nachgewiesen oder, wenn verdächtigte Symptome festgestellt
-wurden, wurden Untersuchungen durchgeführt und wurde bestätigt, dass X. fastidiosa nicht vorhanden ist;
-b. in der näheren Umgebung des Erzeugungsorts wurden Pflanzenschutzbehandlungen gegen die Vektoren von X. fastidiosa durchgeführt;
-c. die Lots der spezifizierten Pflanzen wurden jährlichen Untersuchungen
-anhand von Proben unterzogen und ein asymptomatisches Vorkommen
-von X. fastidiosa wurde ausgeschlossen;
-d. Die spezifizierten Pflanzen wurden ausserhalb der Flugzeit eines der
-bekannten Vektoren von X. fastidiosa oder in geschlossenen Behältern
-oder Verpackungen transportiert, wodurch sichergestellt war, dass ein
-Befall mit X. fastidiosa oder einem seiner bekannten Vektoren nicht
-erfolgen konnte;
-e. unmittelbar vor der Ausfuhr wurden die Lots der spezifizierten Pflanzen einer amtlichen visuellen Kontrolle mit Probenahme und Untersuchung anhand eines Probenahmeschemas unterzogen, mit dem mit
-99 %iger Zuverlässigkeit bestätigt werden kann, dass die Prävalenz von
-X. fastidiosa bei diesen Pflanzen unter 1 % liegt und gezielt Pflanzen
-Der ISPM Nr. 4 «Requirements for the establishment of pest free areas» (Ausgabe vom
-15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
-Standards kostenlos abgerufen werden.
-Der ISPM Nr. 10 «Requirements for the establishment of pest free places of production
-and pest free production sites» (Ausgabe vom 15.12.2011) kann unter www.ippc.int >
-Core Activities > Standard Setting > Adopted Standards kostenlos abgerufen werden.
+Der ISPM Nr. 31 « Methodologies for sampling of consignments » (Ausgabe vom
+15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting >
+Adopted Standards kostenlos abgerufen werden.
 
 Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
 916.202.1
 
-untersucht wurden, die verdächtige Symptome dieses Organismus aufwiesen.
-4.
+Befall besteht, unabhängig von ihrem Standort, öffentlichen oder privaten Eigentümern oder der für sie zuständigen Person oder Einrichtung.
+10 Die zuständige amtliche Stelle ergreift jegliche andere Massnahme, die zur Tilgung des spezifizierten Organismus beitragen kann, in Übereinstimmung mit dem
+internationalen Standard für phytosanitäre Massnahmen Nr. 9 der FAO (ISPM
+Nr. 9)33 und unter Anwendung eines integrierten Konzepts nach den Grundsätzen
+des internationalen Standards für phytosanitäre Massnahmen Nr. 14 der FAO (ISPM
+Nr. 14)34.
+11 Die zuständige amtliche Stelle wendet geeignete landwirtschaftliche Methoden
+zur Bekämpfung des spezifizierten Organismus und seiner Vektoren an.
 
-Die Punkte 2 und 3 gelten entsprechend für spezifizierte Pflanzen, die
-sowohl innerhalb als auch ausserhalb eines schadorganismusfreien Gebiets
-kultiviert wurden.
+VII
+Verbringung spezifizierter Pflanzen und Einfuhr aus der EU
+1 Die Verbringung in den abgegrenzten Gebieten oder aus diesen Gebieten heraus
+von spezifizierten Pflanzen, die zumindest eine Zeit lang in einem gemäss Ziffer IV
+festgelegten abgegrenzten Gebiet angebaut wurden, ist verboten.
+2 Abweichend von Absatz 1 ist eine solche Verbringung erlaubt, wenn die spezifi-
 
-Teil B
-Kontrolle
-Spezifizierte Pflanzen sind am Eingangsort oder an einem anderen geeigneten
-Standort gemäss Artikel 15 PSV gründlich zu untersuchen. Die Kontrolle erfolgt in
-Form einer visuellen Kontrolle und bei Verdacht auf Vorkommen von X. fastidiosa
-in Form einer Probenahme und Untersuchung jedes Lots der spezifizierten Pflanzen.
-Der Probenumfang ist so zu wählen, dass mit 99 %iger Zuverlässigkeit bestätigt
-werden kann, dass die Prävalenz von X. fastidiosa bei diesen Pflanzen unter 1 %
-liegt.
+zierten Pflanzen auf einer Fläche angebaut wurden, für die alle folgenden Voraussetzungen erfüllt sind:
 
-II.
-
-Bedingungen für das Inverkehrbringen von spezifizierten
-Pflanzen
-
-1.
-
-Spezifizierte Pflanzen, die zumindest eine Zeit lang in einem abgegrenzten
-Gebiet innerhalb der Schweiz oder der EU kultiviert wurden, dürfen nur in
-andere Gebiete als Befallsgebiete oder innerhalb dieser Gebiete verbracht
-werden, wenn ihnen
-a. ihnen ein Schweizer Pflanzenpass beiliegt, der gemäss den Bestimmungen von Artikel 34 PSV ausgestellt und überreicht wurde, wenn es sich
-um in der Schweiz kultivierte Pflanzen handelt; oder
-b. EG-Pflanzenpass beiliegt, der gemäss den Bestimmungen der Richtlinie
-92/105/EWG34 ausgestellt und überreicht wurde, wenn es sich um
-Importpflanzen aus der EU handelt.
-
-2.
-
-Spezifizierte Pflanzen, die zumindest eine Zeit lang in einem abgegrenzten
-Gebiet kultiviert wurden, dürfen nur in andere Gebiete als Befallsgebiete
-oder innerhalb dieser Gebiete verbracht werden, wenn sie während des
-gesamten Zeitraums, den sie innerhalb des abgegrenzten Gebiets verbracht
-haben, zusätzlich zu Punkt 1 den folgenden Anforderungen genügen:
-a. der Erzeugungsort, an dem sie innerhalb des abgegrenzten Gebiets kultiviert wurden, erfüllt folgende Bedingungen:
-i) er ist als frei von X. fastidiosa anerkannt, und
-ii) er ist gemäss Artikel 29 PSV oder gemäss Richtlinie 92/90/EWG35
-registriert, und
+33
 
 34
 
-Richtlinie 92/105/EWG der Kommission vom 3. Dezember 1992 über eine begrenzte
-Vereinheitlichung der bei der Verbringung bestimmter Pflanzen, Pflanzenerzeugnisse
-oder anderer Gegenstände innerhalb der Gemeinschaft zu verwendenden Pflanzenpässe,
-zur Festlegung des Verfahrens für ihre Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe, ABl. L 4 vom 8.1.1993, S. 22; zuletzt geändert durch
-Richtlinie 2005/17/EG, ABl. L 57 vom 3.3.2005, S. 23.
+a.
+
+Der Betrieb ist gemäss Artikel 30 PSV zugelassen und die Anbaufläche
+beim EPSD im Sinne von Artikel 34 Absatz 1 Buchstabe b PSV angemeldet.
+
+b.
+
+Die Anbaufläche ist unter Berücksichtigung der einschlägigen internationalen Standards für phytosanitäre Massnahmen vom EPSD als Anbaufläche
+anerkannt, die frei ist von dem spezifizierten Organismus und seinen Vektoren.
+
+c.
+
+Sie wird physisch gegen die Einschleppung des spezifizierten Organismus
+durch dessen Vektoren geschützt.
+
+d.
+
+Sie ist von einer 200 Meter breiten Zone umgeben, die nach einer amtlichen
+Sichtprüfung und, bei Verdacht auf ein Vorkommen des spezifizierten Organismus, der Entnahme und Untersuchung von Proben nachweislich frei ist
+von dem spezifizierten Organismus und ausserdem einer geeigneten Pflanzenschutzbehandlung gegen die Vektoren des spezifizierten Organismus unterzogen wird; eine solche Behandlung kann auch im Entfernen von Pflanzen bestehen.
+
+e.
+
+Sie wird geeigneten Pflanzenschutzbehandlungen unterzogen, damit sie von
+Vektoren des spezifizierten Organismus frei gehalten wird; eine solche Behandlung kann auch im Entfernen von Pflanzen bestehen.
+Der ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
+15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting >
+Adopted Standards kostenlos abgerufen werden.
+Der ISPM Nr. 14 «The use of integrated measures in a systems approach for pest risk
+management» (Ausgabe vom 8.1.2014) kann unter www.ippc.int > Core Activities >
+Standard Setting > Adopted Standards kostenlos abgerufen werden.
 
 55
 
 916.202.1
 
-b.
-c.
-3.
-
 Landwirtschaftliche Produktion
 
-iii) er wird physisch gegen die Einschleppung von X. fastidiosa durch
-dessen Vektoren geschützt, und
-iv) er wird angemessenen Pflanzenschutzbehandlungen unterzogen,
-damit er von Vektoren von X. fastidiosa frei gehalten wird, und
-v) er wird jährlich mindestens zwei amtlichen Kontrollen zu geeigneten Zeitpunkten unterzogen. Bei vorausgegangenen Kontrollen
-wurden weder Symptome von X. fastidiosa noch seiner Vektoren
-nachgewiesen oder, wenn verdächtigte Symptome festgestellt
-wurden, wurden Untersuchungen durchgeführt und es wurde
-bestätigt, dass X. fastidiosa nicht vorhanden ist;
-von jeder Art der spezifizierten Pflanzen jedes Erzeugungsorts wurden
-jährlich repräsentative Proben untersucht, und das asymptomatische
-Vorkommen von X. fastidiosa wurde ausgeschlossen;
-in der näheren Umgebung des Erzeugungsorts werden Pflanzenschutzbehandlungen gegen die Vektoren von X. fastidiosa durchgeführt.
+f.
 
-Die spezifizierten Pflanzen, die durch oder innerhalb abgegrenzter Gebiete
-verbracht werden, sind ausserhalb der Flugzeit eines der bekannten Vektoren
-von X. fastidiosa oder in geschlossenen Behältern oder Verpackungen zu
-transportieren, wodurch sichergestellt war, dass ein Befall mit dem spezifizierten Organismus oder einem seiner bekannten Vektoren nicht erfolgen
-konnte.
+Sie wird, zusammen mit der in Buchstabe d genannten Zone, jährlich mindestens zwei amtlichen Kontrollen zu geeigneten Zeitpunkten unterzogen.
 
-III. Einrichtung abgegrenzter Gebiete und amtliche Massnahmen
-Teil A
-Einrichtung abgegrenzter Gebiete
-1.
+g.
 
-Das Befallsgebiet umfasst alle Pflanzen, die bekanntermassen mit
-X. fastidiosa befallen sind, alle Pflanzen, die Symptome aufweisen, welche
-auf einen möglichen Befall mit diesem Organismus hindeuten, sowie alle
-anderen Pflanzen, die aufgrund ihrer unmittelbaren Nähe zu befallenen
-Pflanzen möglicherweise mit diesem Organismus befallen sind oder weil sie
-eine mit befallenen Pflanzen gemeinsame Erzeugungsquelle haben, oder aus
-befallenen Pflanzen hervorgegangene Pflanzen
+Während der gesamten Wachstumsperiode der spezifizierten Pflanzen wurden auf der Anbaufläche weder Symptome des spezifizierten Organismus
+noch seine Vektoren nachgewiesen, oder es wurden, wenn verdächtige
+Symptome festgestellt wurden, Untersuchungen durchgeführt, die bestätigen, dass der spezifizierte Organismus nicht vorkommt.
 
-2.
+h.
 
-Die Pufferzone muss mindestens 2000 m breit sein; sie kann auf mindestens
-1000 m verringert werden, wenn folgende Bedingungen erfüllt sind:
-a. die befallenen Pflanzen sowie alle Pflanzen mit Symptomen, die auf
-einen möglichen Befall mit X. fastidiosa hindeuten, und alle Pflanzen,
-bei denen ein Befall als wahrscheinlich gilt, wurden entfernt. Dies muss
-in einer Weise erfolgen, dass kein Material der entfernten Pflanze zurückbleibt; und
+Während der gesamten Wachstumsperiode der spezifizierten Pflanzen wurden in der in Buchstabe d genannten Zone keine Symptome des spezifizierten Organismus nachgewiesen, oder es wurden, wenn verdächtige Symptome festgestellt wurden, Untersuchungen durchgeführt, die bestätigten, dass
+der spezifizierte Organismus nicht vorkommt.
+
+3 Repräsentative Proben von jeder Art der spezifizierten Pflanzen von jeder Anbau-
+
+fläche wurden jährlich zum am besten geeigneten Zeitpunkt untersucht, und auf der
+Grundlage von Untersuchungen, die gemäss international validierten Untersuchungsmethoden durchgeführt wurden, wurde bestätigt, dass der spezifizierte Organismus nicht vorkommt.
+4 Die Partien der spezifizierten Pflanzen wurden möglichst nah am Zeitpunkt der
+
+Verbringung einer amtlichen Sichtprüfung mit Probenahme und molekularbiologischem Test unterzogen, wobei ein Probenahmeschema gemäss ISPM Nr. 31 angewandt wurde, mit dem mit 99-%-iger Zuverlässigkeit eine Präsenz befallener Pflanzen ab 1 % festgestellt werden kann und gezielt Pflanzen untersucht wurden, die
+verdächtige Symptome des spezifizierten Organismus aufwiesen.
+5 Vor der Verbringung wurden die Partien der spezifizierten Pflanzen einer Pflan-
+
+zenschutzbehandlung gegen die Vektoren des spezifizierten Organismus unterzogen.
+6 Die spezifizierten Pflanzen, die durch abgegrenzte Gebiete oder innerhalb dieser
+
+verbracht werden, sind in geschlossenen Behältern oder Verpackungen zu transportieren, damit sichergestellt ist, dass kein Befall durch den spezifizierten Organismus
+oder einen seiner Vektoren erfolgen kann.
+7 Alle in Absatz 2 genannten Pflanzen dürfen nur verbracht werden, wenn ihnen ein
+
+Pflanzenpass gemäss Artikel 34 PSV beiliegt.
+8 Spezifizierte Pflanzen, die zumindest eine Zeit lang in einem abgegrenzten Gebiet
+
+in der EU gemäss den Bestimmungen des Durchführungsbeschlusses 2015/78935
+angebaut wurden, dürfen nur dann in die Schweiz eingeführt werden, wenn ihnen
+ein Pflanzenpass beiliegt, der gemäss den Bestimmungen des vorgenannten Durchführungsbeschlusses ausgestellt und überreicht wurde.
 
 35
 
-Richtlinie 92/90/EWG der Kommission vom 3. November 1992 über die Verpflichtungen
-der Erzeuger und Einführer von Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen sowie über die Einzelheiten ihrer Registrierung, ABl. L 344 vom 26.11.1992, S. 38.
-
 56
+
+Durchführungsbeschluss 2015/789 vom 18. Mai 2015 der Kommission über Massnahmen
+zum Schutz der Union gegen die Einschleppung und Ausbreitung von Xylella fastidiosa
+(Wells et al.), ABl. L 125 vom 21.5.2015, S. 36.
 
 Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
-b.
-
 916.202.1
 
-es wurde eine Erhebung zur Feststellung der Befallsgrenzen durchgeführt, bei der nach einem Probenahmeschema untersucht wurde, mit
-dem mit 99 %iger Zuverlässigkeit bestätigt werden kann, dass die Prävalenz von X. fastidiosa bei Pflanzen innerhalb von 2000 m ab der
-Grenze des Befallsgebietes unter 0,1 % liegt.
+VIII
+Rückverfolgbarkeit
+1 Unternehmer, die spezifizierte Pflanzen liefern, die zumindest eine Zeit lang in
 
-3.
+einem abgegrenzten Gebiet in der Schweiz oder in der EU angebaut wurden, oder
+die durch ein solches Gebiet verbracht wurden, führen Aufzeichnungen über jede
+gelieferte Partie und den Unternehmer, der sie erhalten hat.
+2 Unternehmer, die Lieferungen spezifizierter Pflanzen erhalten, die zumindest eine
 
-Die genaue Abgrenzung der Zonen muss anhand fundierter wissenschaftlicher Grundsätze, der Biologie von X. fastidiosa und dessen Vektoren, des
-Befallsgrads, des Vorkommens der Vektoren und der Verbreitung möglicher
-Wirtspflanzen in dem betroffenen Gebiet erfolgen.
+Zeit lang in einem abgegrenzten Gebiet in der Schweiz oder in der EU angebaut
+wurden, oder die durch ein solches Gebiet verbracht wurden, führen Aufzeichnungen über jede erhaltene Partie und den Lieferanten.
+3 Die Unternehmer bewahren die in den Absätzen 1 und 2 genannten Aufzeichnun-
 
-4.
+gen drei Jahre ab dem Zeitpunkt auf, zu dem die betreffende Partie an sie oder von
+ihnen geliefert wurde.
+4 Die in den Absätzen 1 und 2 genannten Unternehmer unterrichten unverzüglich
 
-Wird X. fastidiosa ausserhalb des Befallsgebietes nachgewiesen, so sind die
-Grenzen des Befallsgebietes und der Pufferzone zu überprüfen und entsprechend zu ändern.
+den EPSD über jede von ihnen oder an sie gelieferte Partie; sie machen dabei Angaben über Ursprung, Absender, Empfänger, Bestimmungsort, Seriennummer oder
+Woche oder Nummer der Partie im Pflanzenpass, sowie Identität und Menge der
+betreffenden Partie.
+IX
+Amtliche Kontrollen der Verbringung spezifizierter Pflanzen
+1 Der EPSD oder der kantonale Pflanzenschutzdienst im Einvernehmen mit dem
 
-5.
-
-Wird in einem abgegrenzten Gebiet anlässlich der Erhebungen gemäss
-Kapitel IV Absatz 1 und der Überwachung gemäss Abschnitt III Teil B
-Buchstabe h dieser Anlage X. fastidiosa über einen Zeitraum von fünf Jahren
-nicht mehr nachgewiesen, kann die Abgrenzung aufgehoben werden
-
-Teil B
-Amtliche Massnahmen in abgegrenzten Gebieten
-In einem abgegrenzten Gebiet ergreift der kantonale Pflanzenschutzdienst folgende
-Massnahmen zur Tilgung von X. fastidiosa:
+EPSD führt regelmässig amtliche Kontrollen bei spezifizierten Pflanzen durch, die
+aus einem abgegrenzten Gebiet oder aus einem Befallsgebiet in eine Pufferzone
+verbracht werden; solche Kontrollen werden mindestens an folgenden Orten durchgeführt:
 a.
 
-er entfernt so bald wie möglich alle mit X. fastidiosa befallenen Pflanzen
-sowie alle Pflanzen mit Symptomen, die auf einen möglichen Befall mit diesem Organismus hindeuten, und alle Pflanzen, bei denen ein Befall als wahrscheinlich gilt. Dies muss in einer Weise erfolgen, dass kein Material der
-entfernten Pflanze zurückbleibt, und es müssen alle erforderlichen Vorsichtsmassnahmen getroffen werden, um eine weitere Ausbreitung von
-X. fastidiosa während und nach der Entfernung zu vermeiden;
+an den Orten, an denen die spezifizierten Pflanzen aus Befallsgebieten in
+Pufferzonen verbracht werden;
 
 b.
 
-er entnimmt Proben an den spezifizierten Pflanzen, an Pflanzen derselben
-Gattung wie die befallenen Pflanzen und an allen anderen Pflanzen mit
-Symptomen von X. fastidiosa innerhalb eines Radius von 200 m um befallene Pflanzen und untersucht die Proben anhand eines Probenahmeschemas,
-mit dem mit 99 %iger Zuverlässigkeit bestätigt werden kann, dass die Prävalenz von X. fastidiosa bei diesen Pflanzen unter 0,1 % liegt;
+an den Orten, an denen die spezifizierten Pflanzen aus Pufferzonen in nicht
+abgegrenzte Gebiete verbracht werden;
 
 c.
 
-er vernichtet die ganzen Pflanzen, Pflanzenteile oder Holz, das zur Ausbreitung von X. fastidiosa beitragen kann, an Ort und Stelle oder an einem nahegelegenen Ort innerhalb des abgegrenzten Gebietes, der für diesen Zweck
-bestimmt ist. Die Vernichtung hat in einer Weise zu erfolgen, mit der
-sichergestellt ist, dass X. fastidiosa sich nicht ausbreitet;
+am Bestimmungsort der spezifizierten Pflanzen in der Pufferzone;
 
 d.
 
-er vernichtet alles Pflanzenmaterial, das vom Schnitt spezifizierter Pflanzen
-und von Pflanzen derselben Gattung wie die befallenen Pflanzen stammt, an
-Ort und Stelle oder an einem nahegelegenen Ort. Die Vernichtung hat in
-einer Weise zu erfolgen, mit der sichergestellt ist, dass X. fastidiosa sich
-nicht durch seinen Vektor ausbreitet;
+am Bestimmungsort in den nicht abgegrenzten Gebieten.
+
+2 Die in Absatz 1 genannten Kontrollen umfassen eine Dokumentenprüfung und eine
+
+Nämlichkeitskontrolle bei den spezifizierten Pflanzen; sie werden unabhängig von
+ihrem Standort der spezifizierten Pflanzen, von ihrem Eigentümer oder von der für
+sie zuständigen Person beziehungsweise Einrichtung durchgeführt.
+3 Die Intensität der in Absatz 2 genannten Kontrollen richtet sich nach dem Risiko,
+
+dass die Pflanzen Träger des spezifizierten Organismus oder der bekannten oder
+möglichen Vektoren sind, wobei die Herkunft der Partien, die Empfänglichkeit der
+Pflanzen und die Befolgung der Vorschriften dieses Beschlusses und aller anderen
+
 57
 
 916.202.1
 
-36
+Landwirtschaftliche Produktion
 
-37
+Massnahmen zur Eindämmung oder Tilgung des spezifizierten Organismus durch
+den für die Verbringung verantwortlichen Unternehmer zu berücksichtigen sind.
+X
+Liste der zugelassenen Anbauflächen
+Der EPSD erstellt eine Liste aller gemäss Ziffer VII Absatz 2 zugelassenen Anbauflächen und aktualisiert diese; er übermittelt diese Liste an die kantonalen Pflanzenschutzdienste und an die Kommission der EU.
+XI
+Massnahmen bei Verstoss
+Ergeben die Kontrollen gemäss Ziffer IX Absatz 2, dass die in Ziffer VII festgelegten Bedingungen nicht erfüllt sind, vernichtet die die Kontrollen durchführende
+Stelle unverzüglich die beanstandeten Pflanzen an Ort und Stelle oder an einem nahe
+gelegenen Ort; dabei sind alle Vorsichtsmassnahmen zu treffen, um während und
+nach dem Entfernen eine Ausbreitung des spezifizierten Organismus und aller auf
+der Pflanze befindlichen Vektoren zu vermeiden.
+XII
+Berichterstattung über Massnahmen
+1 Die kantonalen Pflanzenschutzdienste übermitteln dem EPSD bis zum 1. Dezem-
+
+ber jedes Jahres:
+a.
+
+einen Bericht über die gemäss den Ziffern III, IV, VI und IX ergriffenen
+Massnahmen und die Ergebnisse dieser Massnahmen;
+
+b.
+
+einen Plan mit den im Folgejahr vorgesehenen Massnahmen gemäss den Ziffern III, IV, VI und IX mit den Durchführungsfristen für jede Massnahme.
+
+2 Sofern dies durch die Entwicklung des jeweiligen phytosanitären Risikos gerechtfertigt ist, passen die kantonalen Pflanzenschutzdienste die jeweiligen Massnahmen
+an und aktualisieren den in Absatz 1 Buchstabe b genannten Plan entsprechend;
+aktualisierte Pläne sind unverzüglich an den EPSD zu übermitteln.
+
+XIII
+Verbot der Einfuhr von Pflanzgut der Gattung Coffea, ausgenommen Saatgut,
+mit Ursprung in Costa Rica oder Honduras
+1 Die
+
+Einfuhr von Pflanzgut der Gattung Coffea, ausgenommen Saatgut, mit
+Ursprung in Costa Rica oder Honduras in die Schweiz ist verboten.
+
+2 Pflanzgut der Gattung Coffea, ausgenommen Saatgut, mit Ursprung in Costa Rica
+
+oder Honduras, das vor dem 1. Juli 2015 in die Schweiz eingeführt wurde, darf nur
+von Unternehmen verbracht werden, wenn sie zuvor den EPSD unterrichtet haben.
 
 58
 
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+XIV
+Einfuhr spezifizierter Pflanzen mit Ursprung in einem Drittstaat, in dem der spezifizierte Organismus nicht vorkommt
+Spezifizierte Pflanzen mit Ursprung in einem Drittstaat, in dem der spezifizierte
+Organismus nicht vorkommt, dürfen in die Schweiz eingeführt werden, wenn folgende Voraussetzungen erfüllt sind:
+a.
+
+Die nationale Pflanzenschutzorganisation des betreffenden Drittstaates hat
+dem BLW oder der Kommission der EU schriftlich mitgeteilt, dass der spezifizierte Organismus in dem Land nicht vorkommt.
+
+b.
+
+Den spezifizierten Pflanzen ist ein Pflanzenschutzzeugnis gemäss Artikel 11
+und Anhang 7 PSV beigefügt, in dem im Feld «Zusätzliche Erklärung»
+angegeben wird, dass der spezifische Organismus in dem Land nicht vorkommt.
+
+c.
+
+Beim Eingang in die Schweiz oder gegebenenfalls am Ort des Eingangs in
+die EU wurden die spezifizierten Pflanzen von der zuständigen amtlichen
+Stelle gemäss Artikel 15 Absatz 1 PSV kontrolliert, und dabei wurden weder
+das Vorkommen des spezifizierten Organismus noch Symptome dafür festgestellt.
+
+XV
+Einfuhr spezifizierter Pflanzen mit Ursprung in einem Drittstaat, in dem der spezifizierte Organismus bekanntermassen vorkommt
+1 Spezifizierte Pflanzen mit Ursprung in einem Drittstaat, in dem der spezifizierte
+
+Organismus bekanntermassen vorkommt, dürfen in die Schweiz eingeführt werden,
+wenn folgende Voraussetzungen erfüllt sind:
+a.
+
+Ihnen ist ein Pflanzenschutzzeugnis gemäss Artikel 11 und Anhang 7 PSV
+beigefügt.
+
+b.
+
+Sie erfüllen die Bedingungen gemäss Absatz 2 oder gemäss den Absätzen 3
+und 4.
+
+c.
+
+Beim Eingang in die Schweiz oder gegebenenfalls am Ort des Eingangs in
+die EU wurden die spezifizierten Pflanzen von der zuständigen amtlichen
+Stelle gemäss Artikel 15 Absatz 1 PSV kontrolliert, und dabei wurden weder
+das Vorkommen des spezifizierten Organismus noch Symptome dafür festgestellt.
+
+2 Bei spezifizierten Pflanzen mit Ursprung in einem Gebiet, das von der betreffen-
+
+den nationalen Pflanzenschutzorganisation in Übereinstimmung mit einschlägigen
+internationalen Standards für phytosanitäre Massnahmen als frei von dem spezifizierten Organismus erklärt wurde, müssen folgende Voraussetzungen erfüllt sein:
+a.
+
+Die nationale Pflanzenschutzorganisation des betreffenden Drittstaates hat
+dem BLW oder der Kommission der EU schriftlich die Bezeichnung dieses
+Gebiets mitgeteilt.
+
+59
+
+916.202.1
+b.
+
 Landwirtschaftliche Produktion
+
+Die Bezeichnung dieses Gebiets ist im Pflanzenschutzzeugnis im Feld «Ursprungsort» angegeben.
+
+3 Bei spezifizierten Pflanzen mit Ursprung in einem Gebiet, in dem der spezifizierte
+
+Organismus bekanntermassen vorkommt, sind im Feld «Zusätzliche Erklärung» des
+Pflanzenschutzzeugnisses folgende Angaben zu machen:
+a.
+
+Die spezifizierten Pflanzen wurden auf einer oder mehreren Anbauflächen
+erzeugt, welche die Voraussetzungen gemäss Absatz 4 erfüllen.
+
+b.
+
+Die nationale Pflanzenschutzorganisation des betreffenden Drittstaates hat
+dem BLW oder der Kommission der EU schriftlich die Liste dieser Anbauflächen mit ihrer geografischen Lage im Land mitgeteilt.
+
+c.
+
+Auf der Anbaufläche und in der Zone gemäss Absatz 4 Buchstabe c werden
+Pflanzenschutzbehandlungen gegen die Vektoren des spezifizierten Organismus angewendet.
+
+d.
+
+Repräsentative Proben von jeder Art der spezifizierten Pflanzen von jeder
+Anbaufläche wurden jährlich zum am besten geeigneten Zeitpunkt untersucht, und auf der Grundlage von Untersuchungen, die gemäss international
+validierten Untersuchungsmethoden durchgeführt wurden, hat sich bestätigt,
+dass der spezifizierte Organismus nicht vorkommt.
 
 e.
 
-er führt angemessene Pflanzenschutzbehandlungen an spezifizierten Pflanzen und an Pflanzen durch, die möglicherweise als Wirte für die Vektoren
-von X. fastidiosa dienen, um die Ausbreitung von X. fastidiosa durch diese
-Vektoren zu verhindern;
+Die spezifizierten Pflanzen sind in geschlossenen Behältern oder Verpackungen transportiert worden, damit sichergestellt ist, dass ein Befall durch
+den spezifizierten Organismus oder einen seiner bekannten Vektoren nicht
+erfolgen kann.
 
 f.
 
-er verfolgt spezifizierte Pflanzen, die im Zusammenhang mit dem betroffenen Befall stehen und möglicherweise vor der Errichtung eines abgegrenzten
-Gebiets verbracht wurden, zurück zum Ursprung des Befalls und stellt den
-weiteren Verbleib fest. Die für das Bestimmungsgebiet dieser Pflanzen
-zuständigen Behörden sind über alle Einzelheiten solcher Verbringungen zu
-informieren, damit die Pflanzen gegebenenfalls untersucht und angemessene
-Massnahmen getroffen werden können;
+Die Partien der spezifizierten Pflanzen wurden möglichst nah am Zeitpunkt
+der Ausfuhr einer amtlichen Sichtprüfung mit Probenahme und Molekulartest unterzogen, der bestätigte, dass der spezifizierte Organismus nicht vorkommt, wobei ein Probenahmeschema angewandt wurde, mit dem mit 99%-iger Zuverlässigkeit eine Präsenz befallener Pflanzen ab 1 % festgestellt
+werden kann und gezielt Pflanzen untersucht wurden, die verdächtige Symptome des spezifizierten Organismus aufwiesen.
 
 g.
 
-er verbietet das Anpflanzen der spezifizierten Pflanzen und von Pflanzen
-derselben Gattung wie die befallenen Pflanzen an Orten, die nicht vektorgeschützt sind;
+Unmittelbar vor der Ausfuhr wurden die Partien der spezifizierten Pflanzen
+einer Pflanzenschutzbehandlung gegen die bekannten Vektoren des spezifizierten Organismus unterzogen.
 
-h.
+Im Feld «Ursprungsort» des in Absatz 1 Buchstabe a genannten Pflanzenschutzzeugnisses sind zudem genaue Angaben zu der in Buchstabe a genannten Anbaufläche zu machen.
+4 Die in Absatz 3 Buchstabe a genannte Anbaufläche erfüllt folgende Voraussetzun-
 
-er überwacht intensiv auf das Auftreten von X. fastidiosa durch mindestens
-jährliche Kontrollen zu angemessenen Zeiten mit Schwerpunkt auf der
-Pufferzone und den spezifizierten Pflanzen sowie den Pflanzen derselben
-Gattung wie die befallenen Pflanzen, einschliesslich der Untersuchung vor
-allem symptomatischer Pflanzen. Er liefert dem EPSD die Zahl der Proben,
-damit dieser sie in dem in Kapitel VIII genannten Bericht angegeben kann;
+gen:
 
-i.
+60
 
-er ergreift Massnahmen zur Sensibilisierung der Öffentlichkeit für die
-Bedrohung durch X. fastidiosa und die Massnahmen zur Verhütung seiner
-Einschleppung und Ausbreitung, einschliesslich der Bedingungen für die
-Verbringung spezifizierter Pflanzen aus dem abgegrenzten Gebiet gemäss
-Kapitel VII;
+a.
 
-j.
+Sie ist gemäss den einschlägigen internationalen Standards für phytosanitäre
+Massnahmen durch die nationale Pflanzenschutzbehörde als frei von dem
+spezifizierten Organismus und seinen Vektoren anerkannt.
 
-erforderlichenfalls ergreift er spezifische Massnahmen in besonderen Fällen
-oder bei Komplikationen, bei denen üblicherweise davon ausgegangen werden kann, dass sie die Tilgung verhindern, erschweren oder verzögern könnten, insbesondere solche im Zusammenhang mit der Zugänglichkeit und angemessenen Beseitigung aller Pflanzen, die befallen sind oder bei denen ein
-Verdacht auf Befall besteht, unabhängig von ihrem Standort, öffentlichen
-oder privaten Eigentümern oder der für sie zuständigen Person oder Einrichtung;
+b.
 
-k.
+Sie wird physisch gegen die Einschleppung des spezifizierten Organismus
+durch dessen Vektoren geschützt.
 
-er ergreift jegliche andere Massnahme, die zur Tilgung von X. fastidiosa
-beitragen kann, unter Berücksichtigung des ISPM Nr. 936, und Anwendung
-eines integrierten Konzepts nach den Grundsätzen des ISPM Nr. 1437.
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
 
-Der ISPM Nr. 9 «Guidelines for pest eradication programmes» (Ausgabe vom
-15.12.2011) kann unter www.ippc.int > Core Activities > Standard Setting > Adopted
-Standards kostenlos abgerufen werden.
-Der ISPM Nr. 14 «The use of integrated measures in a systems approach for pest risk
-management» (Ausgabe vom 8.1.2014) kann unter www.ippc.int > Core Activities >
-Standard Setting > Adopted Standards kostenlos abgerufen werden.
+916.202.1
+
+c.
+
+Sie ist von einer 200 Meter breiten Zone umgeben, die nach einer amtlichen
+Sichtprüfung und, bei Verdacht auf ein Vorkommen des spezifizierten Organismus, der Entnahme und Untersuchung von Proben nachweislich frei ist
+von dem spezifizierten Organismus und ausserdem einer geeigneten Pflanzenschutzbehandlung gegen die Vektoren des spezifizierten Organismus unterzogen wird; eine solche Behandlung kann auch im Entfernen von Pflanzen bestehen.
+
+d.
+
+Sie wird Pflanzenschutzbehandlungen unterzogen, die dazu dienen, sie von
+Vektoren des spezifizierten Organismus frei zu halten; eine solche Behandlung kann auch im Entfernen von Pflanzen bestehen.
+
+e.
+
+Sie wird, zusammen mit der in Buchstabe c genannten Zone, jährlich mindestens zwei amtlichen Kontrollen zu geeigneten Zeitpunkten unterzogen.
+
+f.
+
+Während des gesamten Produktionszyklus der spezifizierten Pflanzen wurden auf der Anbaufläche weder Symptome des spezifizierten Organismus
+noch seine Vektoren nachgewiesen, oder es wurden, wenn verdächtige
+Symptome festgestellt wurden, Untersuchungen durchgeführt, die bestätigen, dass der spezifizierte Organismus nicht vorkommt.
+
+g.
+
+Während des gesamten Produktionszyklus der spezifizierten Pflanzen wurden in der in Buchstabe c genannten Zone keine Symptome des spezifizierten Organismus nachgewiesen, oder es wurden, wenn verdächtige Symptome festgestellt wurden, Untersuchungen durchgeführt, die bestätigten, dass
+der spezifizierte Organismus nicht vorkommt.
+
+XVI
+Amtliche Kontrollen bei der Einfuhr
+1 Alle Sendungen mit spezifizierten Pflanzen, die aus einem Drittstaat eingeführt
+
+werden, werden am Eingang in die Schweiz oder gegebenenfalls am Ort des Eingangs in die EU von der zuständigen amtlichen Stelle gemäss Artikel 15 Absatz 1
+PSV und gegebenenfalls gemäss Absatz 2 oder 3 und gemäss Absatz 4 amtlich
+kontrolliert.
+2 Bei spezifizierten Pflanzen mit Ursprung in einem Drittstaat, in dem der spezifi-
+
+zierte Organismus nicht vorkommt, führt die zuständige amtliche Stelle die folgenden Kontrollen durch:
+a.
+
+eine Sichtprüfung; und
+
+b.
+
+bei Verdacht auf Vorkommen des spezifizierten Organismus eine Probenahme und Untersuchung der Partie der spezifizierten Pflanzen, um zu
+bestätigen, dass der spezifizierte Organismus oder seine Symptome nicht
+vorkommen.
+
+3 Bei spezifizierten Pflanzen mit Ursprung in einem Drittstaat, in dem der spezifi-
+
+zierte Organismus bekanntermassen vorkommt, führt die zuständige amtliche Stelle
+die folgenden Kontrollen durch:
+a.
+
+eine Sichtprüfung; und
+61
+
+916.202.1
+b.
+
+Landwirtschaftliche Produktion
+
+eine Probenahme und Untersuchung der Partie der spezifizierten Pflanzen,
+um zu bestätigen, dass der spezifizierte Organismus oder seine Symptome
+nicht vorkommen.
+
+4 Die in den Absätzen 2 Buchstabe b und 3 Buchstabe b genannten Proben müssen
+
+gross genug sein, um unter Berücksichtigung des ISPM Nr. 31 mit 99-%-iger Zuverlässigkeit eine Präsenz befallener Pflanzen ab 1 % feststellen zu können.
+
+Anlage I zu Abschnitt 4
+Liste der bekanntermassen für die europäischen und
+aussereuropäischen Isolate des spezifizierten Organismus anfälligen
+Pflanzen («spezifizierte Pflanzen»)
+Acacia longifolia (Andrews) Willd.
+Acacia saligna (Labill.) H. L. Wendl.
+Acer
+Aesculus
+Agrostis gigantea Roth
+Albizia julibrissin Durazz.
+Alnus rhombifolia Nutt.
+Alternanthera tenella Colla
+Amaranthus blitoides S. Watson
+Ambrosia acanthicarpa Hook.
+Ambrosia artemisiifolia L.
+Ambrosia trifida L.
+Ampelopsis arborea (L.) Koehne
+Ampelopsis cordata Michx.
+Artemisia douglasiana Hook.
+Artemisia vulgaris var. heterophylla (H.M. Hall & Clements) Jepson
+Avena fatua L.
+Baccharis halimifolia L.
+Baccharis pilularis DC.
+Baccharis salicifolia (Ruiz & Pav.)
+Bidens pilosa L.
+Brachiaria decumbens (Stapf)
+Brachiaria plantaginea (Link) Hitchc.
+Brassica
+
+62
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+Bromus diandrus Roth
+Callicarpa americana L.
+Capsella bursa-pastoris (L.) Medik.
+Carex
+Carya illinoinensis (Wangenh.) K. Koch
+Cassia tora (L.) Roxb.
+Catharanthus
+Celastrus orbiculata Thunb.
+Celtis occidentalis L.
+Cenchrus echinatus L.
+Cercis canadensis L.
+Cercis occidentalis Torr.
+Chamaecrista fasciculata (Michx.) Greene
+Chenopodium quinoa Willd.
+Chionanthus
+Chitalpa tashkinensis T. S. Elias & Wisura
+Citrus
+Coelorachis cylindrica (Michx.) Nash
+Coffea
+Commelina benghalensis L.
+Conium maculatum L.
+Convolvulus arvensis L.
+Conyza canadensis (L.) Cronquist
+Cornus florida L.
+Coronopus didymus (L.) Sm.
+Cynodon dactylon (L.) Pers.
+Cyperus eragrostis Lam.
+Cyperus esculentus L.
+Cytisus scoparius (L.) Link
+Datura wrightii Regel
+Digitaria horizontalis Willd.
+Digitaria insularis (L.) Ekman
+Digitaria sanguinalis (L.) Scop.
+Disphania ambrosioides (L.) Mosyakin & Clemants
+63
+
+916.202.1
+Duranta erecta L.
+Echinochloa crus-galli (L.) P. Beauv.
+Encelia farinosa A. Gray ex Torr.
+Eriochloa contracta Hitchc.
+Erodium
+Escallonia montevidensis Link & Otto
+Eucalyptus camaldulensis Dehnh.
+Eucalyptus globulus Labill.
+Eugenia myrtifolia Sims
+Euphorbia hirta L.
+Fagus crenata Blume
+Ficus carica L.
+Fragaria vesca L.
+Fraxinus americana L.
+Fraxinus dipetala Hook. & Arn.
+Fraxinus latifolia Benth.
+Fraxinus pennsylvanica Marshall
+Fuchsia magellanica Lam.
+Genista monspessulana (L.) L. A. S. Johnson
+Geranium dissectum L.
+Ginkgo biloba L.
+Gleditsia triacanthos L.
+Hedera helix L.
+Helianthus annuus L.
+Hemerocallis
+Heteromeles arbutifolia (Lindl.) M. Roem.
+Hibiscus schizopetalus (Masters) J.D. Hooker
+Hibiscus syriacus L.
+Hordeum murinum L.
+Hydrangea paniculata Siebold
+Ilex vomitoria Sol. ex Aiton
+Ipomoea purpurea (L.) Roth
+Iva annua L.
+Jacaranda mimosifolia D. Don
+64
+
+Landwirtschaftliche Produktion
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+Juglans
+Juniperus ashei J. Buchholz
+Koelreuteria bipinnata Franch.
+Lactuca serriola L.
+Lagerstroemia indica L.
+Lavandula dentata L.
+Ligustrum lucidum L.
+Lippia nodiflora (L.) Greene
+Liquidambar styraciflua L.
+Liriodendron tulipifera L.
+Lolium perenne L.
+Lonicera japonica (L.) Thunb.
+Ludwigia grandiflora (Michx.) Greuter & Burdet
+Lupinus aridorum McFarlin ex Beckner
+Lupinus villosus Willd.
+Magnolia grandiflora L.
+Malva
+Marrubium vulgare L.
+Medicago polymorpha L.
+Medicago sativa L.
+Melilotus
+Melissa officinalis L.
+Metrosideros
+Modiola caroliniana (L.) G. Don
+Montia linearis (Hook.) Greene
+Morus
+Myrtus communis L.
+Nandina domestica Murray
+Neptunia lutea (Leavenw.) Benth.
+Nerium oleander L.
+Nicotiana glauca Graham
+Olea europaea L.
+Origanum majorana L.
+Paspalum dilatatum Poir.
+65
+
+916.202.1
+Persea americana Mill.
+Phoenix reclinata Jacq.
+Phoenix roebelenii O’Brien
+Pinus taeda L.
+Pistacia vera L.
+Plantago lanceolata L.
+Platanus
+Pluchea odorata (L.) Cass.
+Poa annua L.
+Polygala myrtifolia L.
+Polygonum arenastrum Boreau
+Polygonum lapathifolium (L.) Delarbre
+Polygonum persicaria Gray
+Populus fremontii S. Watson
+Portulaca
+Prunus
+Pyrus pyrifolia (Burm. f.) Nakai
+Quercus
+Ranunculus repens L.
+Ratibida columnifera (Nutt.) Wooton & Standl.
+Rhamnus alaternus L.
+Rhus diversiloba Torr. & A. Gray
+Rosa californica Cham. & Schldl.
+Rosmarinus officinalis L.
+Rubus
+Rumex crispus L.
+Salix
+Salsola tragus L.
+Salvia mellifera Greene
+Sambucus
+Sapindus saponaria L.
+Schinus molle L.
+Senecio vulgaris L.
+Setaria magna Griseb.
+66
+
+Landwirtschaftliche Produktion
+
+Vorübergehenden Pflanzenschutzmassnahmen. V des BLW
+
+916.202.1
+
+Silybum marianum (L.) Gaertn.
+Simmondsia chinensis (Link) C. K. Schneid.
+Sisymbrium irio L.
+Solanum americanum Mill.
+Solanum elaeagnifolium Cav.
+Solidago virgaurea L.
+Sonchus
+Sorghum
+Spartium junceum L.
+Spermacoce latifolia Aubl.
+Stellaria media (L.) Vill.
+Tillandsia usneoides (L.) L.
+Toxicodendron diversilobum (Torr. & A. Gray) Greene
+Trifolium repens L.
+Ulmus americana L.
+Ulmus crassifolia Nutt.
+Umbellularia californica (Hook. & Arn.) Nutt.
+Urtica dioica L.
+Urtica urens L.
+Vaccinium
+Verbena litoralis Kunth
+Veronica
+Vicia faba L.
+Vinca
+Vitis
+Westringia fruticosa (Willd.) Druce
+Xanthium spinosum L.
+Xanthium strumarium L.
+
+Anlage II zu Abschnitt 4
+Liste der bekanntermassen für die europäischen Isolate des
+spezifizierten Organismus anfälligen Pflanzen («Wirtspflanzen»)
+Acacia saligna (Labill.) Wendl.
+Catharanthus
+67
+
+916.202.1
+Myrtus communis L.
+Nerium oleander L.
+Olea europaea L.
+Polygala myrtifolia L.
+Prunus avium (L.) L.
+Prunus dulcis (Mill.) D.A. Webb
+Rhamnus alaternus L.
+Rosmarinus officinalis L.
+Spartium junceum L.
+Vinca
+Westringia fruticosa (Willd.) Druce
+
+68
+
+Landwirtschaftliche Produktion
