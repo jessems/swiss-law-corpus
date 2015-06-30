@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.425"
 title: "Verordnung über den Weiterbildungsstudiengang Executive Master of Business Administration (Executive MBA) an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-10-01"
-source: "https://zh.odat.ch/cc/415.425-075.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/415.425-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22701"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -149,7 +149,7 @@ Die Trägerschaft obliegt der Wirtschaftswissenschaftlichen Fakultät der Univer
 
 ###### § 12 Benotung
 
-<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Viertelnoten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
+<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.[^4]
 
 <sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Noten der bestandenen Module.
 
@@ -206,3 +206,4 @@ Nach Erhalt der Aufnahmebestätigung kann innerhalb von 10 Tagen ohne Kostenfolg
 [^1]: OS 66, 555; Begründung siehe ABl 2011, 1962.
 [^2]: Inkrafttreten: 1. Oktober 2011.
 [^3]: LS 415.112.
+[^4]: Fassung gemäss URB vom 7. April 2015 (OS 70, 187; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
