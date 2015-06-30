@@ -1,395 +1,181 @@
 ---
 jurisdiction: "FR"
 number: "28.1"
-title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
+title: "Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/25405/de"
+version: "2015-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/28.1/versions/7148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5626"
-format: "pdf"
+format: "lexwork"
 ---
 
 28.1
-Gesetz
-vom 11. Mai 1891
 
-betreffend Einführung des Bundesgesetzes über
-Schuldbetreibung und Konkurs
+Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs
+
+(AGSchKG)
+
+vom 12.02.2015 (Fassung in Kraft getreten am 01.07.2015)
+
 Der Grosse Rat des Kantons Freiburg
-Im Hinblick auf das Bundesgesetz
-Schuldbetreibung und Konkurs;
-auf Vorschlag des Staatsrates,
 
-vom
+gestützt auf das Bundesgesetz vom 11. April 1889 über Schuldbetreibung und Konkurs (SchKG);
 
-11.
+gestützt auf das Bundesgesetz vom 4. Dezember 1947 über die Schuldbetreibung gegen Gemeinden und andere Körperschaften des kantonalen öffentlichen Rechts;
 
-April
+nach Einsicht in die Botschaft 2014-DSJ-92 des Staatsrats vom 4. November 2014;
 
-1889
-
-über
+auf Antrag dieser Behörde,
 
 beschliesst:
-I. Organisation
-Betreibungs- und Konkursämter
-Art. 1
-Das Gebiet eines
-Schuldbetreibungskreis.
-1
 
-jeden
+# 1 Allgemeine Bestimmungen
 
-Verwaltungsbezirks
+###### Art. 1 Anwendungsbereich
 
-bildet
+<sup>1</sup> Dieses Gesetz erlässt die Ausführungsbestimmungen zur Bundesgesetzgebung über Schuldbetreibung und Konkurs.
 
-einen
+<sup>2</sup> Die Bestimmungen dieses Gesetzes gelten sinngemäss für die ausseramtlichen Konkursverwaltungen, die Gläubigerausschüsse und die Organe der gerichtlichen Nachlassverträge nach den Artikeln 237 und 293–350 SchKG.
 
-2 Das Gebiet des Kantons Freiburg bildet einen einzigen Konkurskreis.
+###### Art. 2 Kreise (Art. 1 und 2 SchKG)
 
-Art. 2
-1 Der Sitz der Betreibungsämter befindet sich am Bezirkshauptort.
-2 Der Sitz des kantonalen Konkursamtes befindet sich in Freiburg.
-3 Die Kollokationspläne, die Lastenverzeichnisse und ähnliche Dokumente,
-deren Auflage den Gläubigern durch Veröffentlichung bekannt gegeben
-werden muss, stehen diesen auf dem Betreibungsamt des Konkursortes zur
-Verfügung (Art. 46 SchKG). Eine Kopie dieser Dokumente ist beim
-kantonalen Konkursamt hinterlegt.
-4 Die Gläubigerversammlungen und die öffentlichen Steigerungen werden
-am Bezirkshauptort abgehalten. Die Aufsichtsbehörde kann Ausnahmen
-bewilligen.
-5 Die Absätze 3 und 4 sind sinngemäss bei Nachlassverträgen anwendbar.
+<sup>1</sup> Das Gebiet jedes Verwaltungsbezirks bildet einen Betreibungskreis. Der Sitz der Betreibungsämter befindet sich im Bezirkshauptort.
 
-1
+<sup>2</sup> Das Gebiet des Kantons Freiburg bildet einen einzigen Konkurskreis. Der Sitz des Konkursamtes befindet sich in Freiburg.
 
-Schuldbetreibung und Konkurs – G
+###### Art. 3 Verlangte Ausbildung
 
-28.1
+<sup>1</sup> Die Vorsteherinnen und Vorsteher müssen einen sachgemässen Universitätsabschluss, einen Hochschulabschluss oder eine spezifische Ausbildung im Zwangsvollstreckungswesen haben. Ausserdem müssen sie über gute theoretische und praktische Kenntnisse in diesem Bereich verfügen.
 
-Art. 3
-Die Vorsteher der Betreibungsämter (die Betreibungsbeamten), der
-Vorsteher des kantonalen Konkursamtes (der Konkursbeamte), ihre
-Stellvertreter sowie die Mitarbeiter dieser Ämter werden von der Direktion
-angestellt, die für die Beziehungen zu den Gerichtsbehörden zuständig ist 1).
-1) Heute: Sicherheits- und Justizdirektion.
+<sup>2</sup> Die Kompetenzen der übrigen Fachangestellten, namentlich der Stellvertreterinnen und Stellvertreter, müssen mit einem vom Kantonsgericht anerkannten Zertifikat für eine Grundausbildung im Bereich der Betreibung und des Konkurswesens bescheinigt werden.
 
-Art. 4 und 5
-...
-Art. 6
-1 Der Betreibungsbeamte übt alle Verrichtungen des einzuschlagenden
-Verfahrens aus, welche nicht kraft des Bundesgesetzes oder des
-gegenwärtigen Gesetzes einer anderen Behörde übertragen sind.
-2 ...
+###### Art. 4 Haftung (Art. 5–7 SchKG)
 
-Art. 7 und 8
-...
-Art. 9
-1 Die Weibel besorgen die Zustellungen, welche laut Bundesgesetz nicht
-durch die Post geschehen können, und übermachen die übrigen
-Mitteilungen, welche ihnen vom jeweiligen Amt übertragen werden.
-2 Sie bewerkstelligen die Pfändung oder den Arrest, schätzen, nötigenfalls
-mit Beiziehung von Fachkundigen, die Gegenstände, nehmen die
-Güterverzeichnisse auf und schreiten zum Verkauf. Sie nehmen ihre
-Verrichtungen zu Protokoll.
-Art. 10–12
-...
-Aufsichtsbehörde
-Art. 13
-Die Beaufsichtigung der Betreibungs- und Konkursämter steht dem
-Kantonsgericht zu. Diese Behörde bezeichnet alljährlich unter ihren
-Mitgliedern eine aus drei Richtern und zwei Suppleanten bestehende
-Betreibungs- und Konkurskammer.
+<sup>1</sup> Das anwendbare Verfahren für Schadenersatzansprüche, die auf die Artikel 5–7 SchKG abgestützt sind, wird in der Zivilprozessordnung und im Justizgesetz geregelt.
 
-2
+<sup>2</sup> Verursacht eine Person, die der Gesetzgebung über das Staatspersonal unterstellt ist, einen Schaden, so wird das Regressrecht des Staats gegenüber dieser Person im Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger geregelt.
 
-Schuldbetreibung und Konkurs – G
+<sup>3</sup> Das Regressrecht des Staats gegenüber anderen im SchKG vorgesehenen Organen, namentlich den externen Sachwalterinnen und Sachwaltern, den Liquidatorinnen und Liquidatoren, der ausseramtlichen Konkursverwaltung und ihrem Gläubigerausschuss oder einem Organ eines gerichtlichen Nachlassvertrages richtet sich nach dem Zivilrecht.
 
-28.1
+# 2 Aufsicht
 
-Art. 14
-Die Betreibungs- und Konkurskammer reicht dem Staatsrat einen jährlichen
-Bericht über die Tätigkeit der Betreibungs- und Konkursämter ein.
-Art. 15
-Für die Aufsichtsbehörde bestimmte Klagen oder Forderungen werden der
-Betreibungs- und Konkurskammer schriftlich eingereicht. Sie werden dem
-Beamten zur Vernehmlassung übermittelt, der seine Bemerkungen innert
-der festgesetzten Frist abgibt.
-Art. 16
-Die Kammer prüft gegebenenfalls die Tatsachen, entscheidet und teilt ihren
-Beschluss den Betreffenden durch eingeschriebenen Brief mit.
-Art. 17
-1 Die im Bundesgesetz vorgesehenen Bussen werden von der Betreibungsund Konkurskammer ausgesprochen. ...
-2 ...
+###### Art. 5 Bezeichnung (Art. 13 SchKG)
 
-Gerichtsbehörden
-Art. 18
-1 Der Bezirksgerichtspräsident erkennt :
+<sup>1</sup> Für die Aufsicht über die Betreibungsämter und das Konkursamt ist das Kantonsgericht zuständig.
 
-a) ...
-b) über die Bestreitung des Anspruches auf Teilnahme an einer Pfändung
-ohne vorgängige Betreibung (Art. 111 des Bundesgesetzes über
-Schuldbetreibung und Konkurs und Art. 529 des Obligationenrechtes);
-c) über die Rückbringung von Gegenständen, welche einem
-Retentionsrecht unterliegen (Art. 284 des Bundesgesetzes über
-Schuldbetreibung und Konkurs);
-d) über die Klage auf Anfechtung des Kollokationsplanes (Art. 148, 157,
-250, 251 des Bundesgesetzes über Schuldbetreibung und Konkurs);
-e) über
-die
-negative
-Feststellungsklage
-(Bundesgesetz
-über
-Schuldbetreibung und Konkurs, Art. 85a);
-f) über die Widerspruchsklage (Bundesgesetz über Schuldbetreibung und
-Konkurs, Art. 107 Abs. 5 und Art. 108 Abs. 1);
-g) über die Klage auf Bestreitung der Lastenbereinigung (Bundesgesetz
-über Schuldbetreibung und Konkurs, Art. 140);
+###### Art. 6 Allgemeine Zuständigkeit (Art. 14 SchKG)
 
-3
+<sup>1</sup> Neben ihren Befugnissen nach SchKG reicht die Aufsichtsbehörde dem Staatsrat einen jährlichen Bericht über den Betrieb der Betreibungsämter und des Konkursamtes ein.
 
-Schuldbetreibung und Konkurs – G
+<sup>2</sup> Die Eröffnung und der Abschluss eines Disziplinarverfahrens in Anwendung des SchKG werden der Direktion, die für die Beziehungen zur richterlichen Gewalt zuständig ist[^1](die Direktion), mitgeteilt. Die Direktion teilt der Aufsichtsbehörde die Eröffnung und den Abschluss eines Disziplinarverfahrens in Anwendung der Gesetzgebung zum Staatspersonal mit.
 
-28.1
+###### Art. 7 Beschwerde (Art. 17 ff. SchKG) – Form
 
-h) über die Klage auf Feststellung des neuen Vermögens (Bundesgesetz
-über Schuldbetreibung und Konkurs, Art. 265a Abs. 4). In diesem Fall
-wird der Streitwert durch den im Verlustschein angegebenen Betrag
-bestimmt.
-2…
+<sup>1</sup> Die Beschwerde an die Aufsichtsbehörde muss schriftlich formuliert werden. Sie muss begründet und unterschrieben sein und zusammen mit den Unterlagen, auf die sie sich beruft, eingereicht werden.
 
-Art. 19
-1 Der Bezirksgerichtspräsident urteilt in folgenden Fällen:
+<sup>2</sup> Bei einem Formfehler wie dem Fehlen der Unterschrift oder der Vollmacht oder wenn die Beschwerde unleserlich, ungebührlich, unverständlich oder übermässig weitschweifig ist, setzt die Aufsichtsbehörde eine Frist für die Nachbesserung. Erfolgt diese nicht, so wird auf die Beschwerde nicht eingetreten.
 
-a) Bewilligung eines Rechtsvorschlages (Bundesgesetz, Art. 77);
-b) Aufhebung eines Rechtsvorschlags (Bundesgesetz, Art. 80 ff. und
-153a);
-c) Aufnahme eines Güterverzeichnisses (Bundesgesetz, Art. 83);
-d) Aufhebung oder Einstellung der Betreibung (Bundesgesetz, Art. 85);
-dbis)
+###### Art. 8 Beschwerde (Art. 17 ff. SchKG) – Mitteilung
 
-Konkursbegehren bei Wechselbetreibung (Bundesgesetz, Art. 189);
+<sup>1</sup> Die Aufsichtsbehörde teilt die Beschwerde der betroffenen Vorsteherin oder dem betroffenen Vorsteher mit und räumt ihr oder ihm eine Frist für Bemerkungen ein, ausser wenn die Beschwerde offensichtlich unzulässig ist.
 
-e) Widerruf des Konkurses (Bundesgesetz, Art. 195 und 196);
-f) Einstellung des Konkursverfahrens (Bundesgesetz, Art. 230);
-g) Summarisches Konkursverfahren (Bundesgesetz, Art. 231);
-h) Schluss des Konkursverfahrens (Bundesgesetz, Art. 268);
-i) ...
-j) Entscheid über die Feststellung neuen Vermögens (Bundesgesetz,
-Art. 265a Abs. 1–3);
-k) Arrestbewilligung (Bundesgesetz, Art. 272);
-l) Gesuch um einvernehmliche private Schuldenbereinigung
-diesbezügliche Entscheide (Bundesgesetz, Art. 333–335).
+###### Art. 9 Beschwerde (Art. 17 ff. SchKG) – Verfahren
 
-und
+<sup>1</sup> Die Aufsichtsbehörde kann die Parteien und die Vorsteherin oder den Vorsteher für eine Anhörung vorladen.
 
-2…
+<sup>2</sup> Das Beschwerdeverfahren wird in den Artikeln 17 ff. SchKG geregelt. Zusätzlich gilt das Gesetz über die Verwaltungsrechtspflege für alle Belange, die nicht im Bundesrecht geregelt sind.
 
-Art. 20
-1 Der Bezirksgerichtspräsident entscheidet:
+###### Art. 10 Beschwerde (Art. 17 ff. SchKG) – Elektronische Eingaben
 
-a) über die Bewilligung eines Rechtsvorschlags gegen eine Betreibung
-wegen Wechselschuld (Bundesgesetz, Art. 181, 182, 183 und 185);
-b) über Konkursbegehren (Bundesgesetz, Art. 166 ff., 171 ff. und 190 ff.);
-c) über die Konkursverordnung im Falle einer ausgeschlagenen oder
-erblosen Nachlassenschaft (Zivilgesetz, Art. 917, 971 und folgende;
-Bundesgesetz, Art. 193);
-d) über Gesuche um Nachlass und um Nachlassstundung (Bundesgesetz,
-Art. 293–295 und 332);
-4
+<sup>1</sup> Die Beschwerde, die Mitteilung an die Vorsteherin oder den Vorsteher sowie die Eröffnung des Entscheids der Aufsichtsbehörde können auch elektronisch erfolgen.
 
-Schuldbetreibung und Konkurs – G
+<sup>2</sup> Die Anforderungen für die elektronische Zustellung werden im Bundesrecht geregelt (Art. 33a und 34 Abs. 2 SchKG).
 
-28.1
+# 3 Zuständigkeit
 
-e) über die Bestätigung des Nachlassvertrages (Bundesgesetz, Art. 306);
-f) über den Widerruf des Nachlassvertrages (Bundesgesetz, Art. 313 und
-316);
-g) über die Einsprache gegen den Arrestbefehl (Bundesgesetz, Art. 278);
-h) über die Notstundung (Bundesgesetz, Art. 337 ff.).
-2…
+###### Art. 11 Vorsteherin oder Vorsteher
 
-Art. 21
-Der Bezirksgerichtspräsident entscheidet zudem in allen Fällen, die nach
-Artikel 251 der Zivilprozessordnung oder aufgrund des Bundesgesetzes
-über Schuldbetreibung und Konkurs dem summarischen Verfahren
-unterliegen und nicht schon in den Artikeln 18–20 aufgeführt sind.
-Art. 22
-Die Zuständigkeit zum Entscheid über andere Streitigkeiten im Rahmen
-einer Betreibung oder einem Konkurs bestimmt sich nach dem Justizgesetz.
-Depositen- und Anweisungskasse
-Art. 23
-Jedes Bankinstitut, das dem Bundesgesetz über die Banken und Sparkassen
-unterstellt ist und über einen Sitz, eine Zweigniederlassung oder eine
-Agentur im Kanton verfügt, kann als Depositen- und Anweisungskasse
-bestimmt werden.
-II. Prozessverfahren
-Art. 24–34
-…
-III. Besondere Regeln
-Schuldbetreibung gegen Gemeinden
-Art. 35
-1 Die Zwangsvollstreckung gegen eine Gemeinde kann nur auf dem Wege
-der Pfändung geschehen. Ist durch die Betreibung nur ein Verlustschein
-erwirkt worden, so wendet sich der Gläubiger an den Staatsrat.
+<sup>1</sup> Die Vorsteherin oder der Vorsteher übt alle Verrichtungen der Betreibung oder des Konkurses aus, die nach Bundesgesetz oder diesem Gesetz keiner anderen Behörde obliegen.
 
-5
+<sup>2</sup> Wird in einem Erlass als Voraussetzung für die Berufsausübung festgelegt, dass kein Verlustschein vorliegt, so informieren die Vorsteherinnen und Vorsteher die zuständigen Behörden über alle Verlustscheine gegen ein Mitglied dieses Berufes.
 
-Schuldbetreibung und Konkurs – G
+<sup>3</sup> Sie stellen dem Staatsrat eine Kopie aller Pfändungsankündigungen und aller Verwertungsbegehren gegen die Gemeinden zu.
 
-28.1
+<sup>4</sup> Sie gewährleisten die Einhaltung der Gesetzesbestimmungen über den Datenschutz in ihrem Amt.
 
-Der Staatsrat verordnet die Erhebung der Steuern, und trifft die zur
-Richtigstellung der Sachlage erforderlichen Massregeln. Die Sicherheit der
-Gemeindegläubiger ist nicht bloss durch das Vermögen der betreibenden
-Gemeinde als juristische Person, sondern auch durch das steuerbare
-Vermögen gebildet.
-2
+###### Art. 12 Stellvertreterin oder Stellvertreter
 
-3 In keinem Falle kann über eine Gemeinde der Konkurs verhängt werden.
+<sup>1</sup> Die Stellvertreterin oder der Stellvertreter ersetzt die Vorsteherin oder den Vorsteher, wenn diese oder dieser verhindert ist oder in Ausstand treten muss. Ist die Stellvertreterin oder der Stellvertreter selbst verhindert, so ernennt die Direktion eine ausserordentliche Ersatzperson.
 
-Teilnahme an einer Pfändung ohne vorgängige Betreibung
-Art. 36
-Die Personen, die zur Teilnahme an einer Pfändung ohne vorgängige
-Betreibung innert 40 Tagen nach ihrem Vollzug berechtigt sind, werden in
-Artikel 111 des Bundesgesetzes genannt.
-Vorrecht der Frau des Gemeinschuldners
-Art. 37
-Die Frau des Gemeinschuldners hat für ihr nicht durch Pfandverwertung
-gedecktes, aber anerkanntes oder versichertes Vermögen ein Vorrecht auf
-die im Artikel 219 des Bundesgesetzes vorgesehene vierte
-Anweisungskasse.
-Rangordnung der Hypothekargläubiger (Bundesgesetz, Art. 157 und 219)
-Art. 38
-Die Artikel 666 bis 670 des Zivilgesetzes bestimmen die Rangordnung der
-Hypothekargläubiger, sowie den Massstab, nach welchem die Zinse auf das
-durch das Pfand eingeräumte Vorrecht anspruchsberechtigt sind.
-Recht des Hypothekargläubigers auf die Ernte
-Art. 39
-1 Der Hypothekargläubiger hat, zu Zeit der Anhebung der Betreibung auf
+###### Art. 13 Weibelin und Weibel
 
-Pfandverwertung, Anrecht auf die auf dem Grundstück stehende Ernte,
-wofern selbe nicht vorher innert der im Artikel 94 des Bundesgesetzes
-vorgesehenen Fristen gepfändet oder verkauft worden ist.
-2 Desgleichen hat er, seit der den Pächtern oder Mietern zugestellten
-Kundmachung, Anrecht auf die Zivilfrüchte (Bundesgesetz, Art. 94).
+<sup>1</sup> Die Weibelin oder der Weibel vollzieht die Pfändung oder den Arrest, schätzt – wenn nötig unter Beiziehung von Sachverständigen – die Gegenstände, erstellt die Inventare und nimmt die Verkäufe vor. Sie oder er erstellt ein Protokoll über die vorgenommenen Handlungen.
 
-6
+<sup>2</sup> Die Weibelin oder der Weibel besorgt die Zustellungen, die nach dem SchKG nicht per Post erfolgen können, und leitet alle Mitteilungen weiter, die ihr oder ihm von der Vorsteherin oder vom Vorsteher übertragen werden.
 
-28.1
+###### Art. 14 Richterliche Behörde (Art. 23 SchKG)
 
-Schuldbetreibung und Konkurs – G
+<sup>1</sup> Die Präsidentin oder der Präsident des Bezirksgerichts ist zuständig für alle Entscheide, die vom SchKG der Richterin oder dem Richter oder dem Gericht, der Richterin oder dem Richter für die Rechtsöffnung, für den Konkurs, für den Arrest oder für den Nachlassvertrag übertragen werden. Sie oder er verfügt auch den Widerruf der konkursamtlichen Liquidation einer ausgeschlagenen Erbschaft (Art. 196 SchKG).
 
-Handänderung infolge Liegenschaftsenteignung
-Art. 40
-1 In der Betreibung auf dem Wege der Pfändung oder der Pfandverwertung
-wird die Liegenschaft mit ihren Auflastungen, insbesondere mit den
-Grundpfändern verkauft, welche demjenigen des betreibenden Gläubigers
-vorzuziehen sind.
-2 Im Konkurse wird die Liegenschaft frei und ledig verkauft.
+<sup>2</sup> Die Zuständigkeit für den Entscheid über andere materiellrechtliche Streitigkeiten im Zusammenhang mit dem SchKG wird im Justizgesetz festgelegt. Ebenso bleibt die Zuständigkeit der Verwaltungsgerichtsbarkeit für materiellrechtliche Verwaltungsstreitigkeiten in Verbindung mit dem SchKG vorbehalten.
 
-Art. 41
-1 Im Falle von Liegenschaftsenteignung wird die Eigentumsänderung im
-Kataster auf Vorweisung eines Auszuges des Zuspruchaktes vorgenommen.
-2 Der Auszug wird vom Beamten ausgestellt.
+# 4 Verschiedene bestimmungen
 
-Art. 42
-Geschieht der Verkauf vermittelst
-Eigentumsänderung endgültig.
+###### Art. 15 Depositen und Hinterlegungen (Art. 24 SchKG)
 
-Barbezahlung,
+<sup>1</sup> Jedes Bankinstitut, das dem Bundesgesetz über die Banken und Sparkassen unterstellt ist und über einen Sitz, eine Zweigniederlassung oder eine Agentur im Kanton verfügt, kann als Depositen- und Anweisungskasse bestimmt werden.
 
-so
+###### Art. 16 Öffentliche Bekanntmachungen der Ämter (Art. 35 SchKG)
 
-ist
+<sup>1</sup> Das Amtsblatt ist das kantonale Organ für die im SchKG vorgesehenen öffentlichen Bekanntmachungen.
 
-die
+<sup>2</sup> Die Vorsteherin oder der Vorsteher kann weitere Bekanntmachungen, namentlich in der lokalen Presse oder über andere Kommunikationsträger vornehmen.
 
-Art. 43
-1 Geschieht der Verkauf auf einen bestimmten Termin, so wird der in 5
+###### Art. 17 Betreibung gegen den Staat und die Gemeinden (Art. 65 SchKG)
 
-Monaten zahlbare, zu 4% verzinsliche Kaufpreis durch das Grundpfand
-sichergestellt; derselbe wird nicht ins Hypothekarregister eingetragen.
-2 Überdies wird vom Beamten eine genügend anerkannte Sicherheit
-verlangt, wofern der Käufer den Viertel des Ankaufspreises nicht bar
-bezahlt.
-3 Die Eigentumsänderung im Kataster ist provisorisch.
+<sup>1</sup> Die gegen den Staat gerichteten Betreibungsurkunden werden der Staatskanzlei zugestellt. Die Staatskanzlei bestimmt die für den Empfang des Zahlungsbefehls und für den Rechtsvorschlag befähigten Personen.
 
-Art. 44
-Der Käufer kann, solange die Eigentumsänderung nur provisorisch ist, die
-verkaufte Liegenschaft weder äussern noch verpfänden.
-Art. 45
-Die provisorische Handänderung wird in eine endgültige umgeändert, wenn
-eine Erklärung des Beamten vorgewiesen wird, aus welcher die
-Barbezahlung des Kaufpreises erhellt.
-Art. 46
-Die provisorische Eigentumsänderung wird hinfällig und die Liegenschaft
-neuerdings ins Kapitel des Enteignungsschuldners eingetragen, wenn die
+<sup>2</sup> Ohne gegenteilige Gemeinderegelung werden die gegen eine Gemeinde gerichteten Betreibungsurkunden dem Gemeindesekretariat zugestellt. Die für den Rechtsvorschlag gegen Zahlungsbefehle befähigten Personen werden gemäss dem Gesetz über die Gemeinden bestimmt.
 
-7
+###### Art. 18 Ausgeschlagene Erbschaft und juristische Personen (Art. 230a SchKG)
 
-Schuldbetreibung und Konkurs – G
+<sup>1</sup> Die Direktion ist die nach Artikel 230a Abs. 3 und 4 SchKG zuständige kantonale Behörde.
 
-28.1
+###### Art. 19 Ausseramtliche Konkursverwaltung (Art. 237 SchKG)
 
-endgültige Handänderung nicht innert sechsmonatlicher Frist seit dem
-Zuspruch an stattfindet.
-Art. 47
-Der durch den Liegenschaftspreis nicht bezahlte Grundpfandtitel besteht als
-handschriftliche Forderung fort, und bewahrt eintretenden Falls die übrigen
-Sicherheiten.
-Öffentlichrechtliche Folgen der fruchtlosen Pfändung und des Konkurses
-(Bundesgesetz, Art. 26)
-Art. 48–52
-...
-IV. Strafbestimmungen
-Art. 53–59
-...
-V. Übergangsbestimmungen
-Art. 60–63
-...
-Art. 64–66
-...
-VI. Schlussbestimmungen
-Art. 67
-Alle diesem Gesetz zuwiderlaufenden Bestimmungen sind aufgehoben,
-insbesondere:
-a) das Gesetz über die gerichtlichen Schuldbetreibungen vom 24. Oktober
-1849;
-b) das Geldstagsgesetz vom 12. Mai 1851;
-c) das Handelsgesetzbuch vom 14. Dezember 1882;
-d) das Handelsgesetzbuch vom Oktober 1849;
-e) das Dekret vom 14. November 1859 betreffend Schuldbetreibung;
-8
+<sup>1</sup> Die von den Gläubigerinnen und Gläubigern eingesetzte ausseramtliche Konkursverwaltung muss die Aufsichtsbehörde über ihre Ernennung informieren. Sie übermittelt ihr unverzüglich Kopien der Protokolle der Sitzungen mit dem Gläubigerausschuss. Dasselbe gilt für die Organe der gerichtlichen Nachlassverträge.
 
-Schuldbetreibung und Konkurs – G
+<sup>2</sup> Die öffentlichen Versteigerungen erfolgen unter der Verantwortung des Konkursamtes.
 
-28.1
+# 5 Schlussbestimmungen
 
-f) das Gesetz vom 18. Mai 1867 über den Bezug der Strafkostenlisten;
-g) der Sportelntarif der Geschäftsagenten vom 6. März 1874;
-h) das Gesetz vom 12. Mai 1880 betreffend Abänderung der Abteilung II,
-Kapitel II, Titel II des Gesetzes vom 25. September 1848 über die
-Vermögenssteuer;
-i) das Sequestergesetz vom 16. Mai 1881;
-j) die Artikel 257, 258, 264 lit. f, 265, 267, 428 Nr. 4 und 435 des
-Strafgesetzbuches.
-Art. 68
-Der Staatsrat ist mit der Bekanntmachung dieses Gesetzes beauftragt,
-welches mit dem 1. Januar 1892 in Kraft tritt.
+###### Art. 20 Ausbildung des Personals
 
-Genehmigung
-Dieses Gesetz ist vom Bundesrat am 6.6.1891 genehmigt worden.
-Folgende Änderungen sind genehmigt worden:
-1. Gesetz vom 17.11.1916, vom Bundesrat genehmigt am 29.12.1916
-2. Zivilprozessordnung vom 28.4.1953, vom Bundesrat genehmigt am
-28.10.1954
-3. Gesetz vom 20.2.1997, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 8.7.1997
-4. Gesetz vom 17.9.1998, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 11.12.1998
-5. Gesetz vom 11.12.2002, vom Eidgenössischen Justiz- und
-Polizeidepartement genehmigt am 24.1.2003
+<sup>1</sup> Artikel 3 über die Ausbildung des Personals der Betreibungsämter und des Konkursamtes gilt nur für das Personal, dessen Arbeitsverhältnis nach dem Inkrafttreten dieses Gesetzes beginnt.
 
-9
+###### Art. 21 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Gesetz vom 11. Mai 1891 betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs (SGF 28.1) wird aufgehoben.
+
+###### Art. 22 Referendum und Inkrafttreten
+
+<sup>1</sup> Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht dem Finanzreferendum.
+
+<sup>2</sup> Der Staatsrat legt das Inkrafttreten dieses Gesetzes fest.[^2]
+
+2015_016
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 12.02.2015 | Erlass | Grunderlass | 01.07.2015 | 2015_016 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 12.02.2015 | 01.07.2015 | 2015_016 |
+
+[^1]: Heute: Sicherheits-, Justiz- und Sportdirektion.
+[^2]: Datum des Inkrafttretens: 1. Juli 2015 (StRB 21.04.2015).
