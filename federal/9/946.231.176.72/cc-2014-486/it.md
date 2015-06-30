@@ -4,8 +4,8 @@ sr: "946.231.176.72"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/486"
 title: "Ordinanza del 27 agosto 2014 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2015-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150402/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150402-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/486/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-486-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,15 @@ Ordinanza
 che istituisce provvedimenti per impedire l’aggiramento
 delle sanzioni internazionali in relazione
 alla situazione in Ucraina
-del 27 agosto 2014 (Stato 2 aprile 2015)
+del 27 agosto 2014 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
-visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
+visto l’articolo 184 capoverso 3 della Costituzione federale1;
+visto l’articolo 2 della legge del 22 marzo 20022 sugli embarghi (LEmb),3
 ordina:
 
 Sezione 1: Restrizioni commerciali
-Art. 12
+Art. 14
 
 Vincoli relativi a beni a duplice impiego e beni militari speciali
 
@@ -29,7 +30,7 @@ Vincoli relativi a beni a duplice impiego e beni militari speciali
 
 relazione alla situazione in Ucraina, la Segreteria di Stato dell’economia
 (SECO) può negare autorizzazioni per l’esportazione di beni di cui all’allegato 2
-parte 2 e all’allegato 33 dell’ordinanza del 25 giugno 19974 sul controllo dei beni a
+parte 2 e all’allegato 35 dell’ordinanza del 25 giugno 19976 sul controllo dei beni a
 duplice impiego (OBDI) se tali beni:
 a.
 
@@ -50,7 +51,52 @@ ziale.
 
 notifiche devono contenere indicazioni dettagliate sulle parti coinvolte
 nell’affare, nonché sull’oggetto e sul valore dello stesso.
-Art. 25
+
+RU 2014 2803
+1
+RS 101
+2
+RS 946.231
+3
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015
+(RU 2015 2311).
+4
+Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
+(RU 2014 4059).
+5
+Il contenuto degli allegati 2 e 3 OBDI non è pubblicato né nella RU né nella RS. Può
+essere consultato sul sito www.seco.admin.ch > Temi > Politica economica esterna >
+Controlli delle esportazioni > Prodotti industriali > Legge e elenchi dei beni
+6
+RS 946.202.1
+
+1
+
+946.231.176.72
+Art. 1a7
+
+Commercio con l’estero
+
+Importazione di armi da fuoco, munizioni, esplosivi, pezzi pirotecnici e polvere da fuoco dalla Russia e dall’Ucraina
+
+1 È vietato importare dalla Russia e dall’Ucraina:
+
+a.
+
+armi da fuoco, relative parti e accessori, munizioni o elementi di munizioni
+secondo l’articolo 4 capoverso 1 lettera a della legge federale del 20 giugno
+19978 sulle armi;
+
+b.
+
+esplosivi, pezzi pirotecnici o polvere da fuoco a fini militari secondo gli articoli 5–7a della legge federale del 25 marzo 19779 sugli esplosivi.
+
+2 Sono escluse dal divieto di cui al capoverso 1 lettera a le armi da caccia e le armi
+
+da sport secondo l’articolo 10 capoverso 1 lettere a e b della legge federale del
+20 giugno 1997 sulle armi che sono indubbiamente riconoscibili come tali e che
+nella stessa esecuzione non possono essere usate come armi da combattimento.
+Art. 210
 
 Obbligo di notifica per i beni dell’industria petrolifera
 
@@ -58,28 +104,6 @@ Obbligo di notifica per i beni dell’industria petrolifera
 
 devono essere notificati senza indugio alla SECO se tali beni sono utilizzati per
 l’esplorazione o l’estrazione petrolifera in acque di profondità superiore a 150 metri,
-RU 2014 2803
-1
-RS 946.231
-2
-Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
-(RU 2014 4059).
-3
-Il contenuto degli allegati 2 e 3 OBDI non è pubblicato né nella RU né nella RS. Può
-essere consultato sul sito www.seco.admin.ch > Temi > Politica economica esterna >
-Controlli delle esportazioni > Prodotti industriali > Legge e elenchi dei beni
-4
-RS 946.202.1
-5
-Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
-(RU 2015 809).
-
-1
-
-946.231.176.72
-
-Commercio con l’estero
-
 nelle zone in mare aperto a nord del circolo polare artico oppure nell’ambito di
 progetti relativi al petrolio ottenuto da formazioni di schisti mediante fratturazione
 idraulica in Russia.
@@ -108,7 +132,27 @@ fornitura di piattaforme galleggianti specializzate.
 3 Le notifiche devono contenere indicazioni dettagliate sulle parti coinvolte nel-
 
 l’affare, nonché sull’oggetto e sul valore dello stesso.
+
+7
+8
+9
+10
+
+2
+
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015 fino al 30 giu. 2019
+(RU 2015 2311).
+RS 514.54
+RS 941.41
+Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
+(RU 2015 809).
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
+
 Art. 3
+
+946.231.176.72
 
 Importazione di beni dalla Crimea e da Sebastopoli
 
@@ -119,7 +163,7 @@ provvisti di un certificato d’origine rilasciato dalle autorità ucraine.
 
 relazione all’importazione di beni originari della Crimea o di Sebastopoli privi di un
 certificato d’origine rilasciato dalle autorità ucraine.
-Art. 46
+Art. 411
 
 Esportazione di beni verso la Crimea e Sebastopoli
 
@@ -142,17 +186,6 @@ Crimea e a Sebastopoli.
 4 Dopo aver consultato il Dipartimento federale degli affari esteri, la SECO può
 
 concedere deroghe ai divieti di cui ai capoversi 1 e 2 nella misura in cui ciò è necessario per prevenire o arginare un evento che potrebbe avere gravi e importanti ripercussioni sulla salute e sulla sicurezza dell’uomo, inclusa la sicurezza delle infrastrutture esistenti, oppure sull’ambiente.
-6
-
-2
-
-Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
-(RU 2015 809).
-
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
-
-946.231.176.72
 
 Sezione 2: Restrizioni finanziarie
 Art. 5
@@ -162,6 +195,10 @@ Obbligo di autorizzazione per l’emissione di strumenti finanziari
 1 È soggetta all’obbligo di autorizzazione l’emissione di strumenti finanziari con
 
 scadenza superiore a 30 giorni da parte di:
+
+11
+12
+
 a.
 
 banche e altre imprese con sede in Russia di cui all’allegato 2;
@@ -174,16 +211,26 @@ all’allegato 2;
 
 c.
 
-imprese e organizzazioni che agiscono in nome o per conto di banche, imprese o organizzazioni di cui alle lettere a o b.7
+imprese e organizzazioni che agiscono in nome o per conto di banche, imprese o organizzazioni di cui alle lettere a o b.12
+Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
+(RU 2015 809).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
+(RU 2014 4059).
 
-1bis ...8
+3
+
+946.231.176.72
+
+Commercio con l’estero
+
+1bis …13
 2 L’autorizzazione è rilasciata se l’aumento di capitale previsto non supera il valore
 nominale medio degli strumenti finanziari detenuti dal richiedente negli ultimi tre
-anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.9
+anni. Sono ammessi superamenti temporanei di tale valore in relazione a rifinanziamenti.14
 3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
 
 Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
-Art. 5a10
+Art. 5a15
 
 Obbligo di autorizzazione per la concessione di mutui
 
@@ -210,29 +257,10 @@ da banche o imprese di cui all’allegato 2.
 
 mutuo non supera il valore medio dei mutui concessi dal mutuante negli ultimi tre
 anni.
-7
-8
-9
-10
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
-(RU 2014 4059).
-Introdotto dal n. I dell’O del 12 nov. 2014 (RU 2014 4059). Abrogato dal n. I dell’O del 6
-mar. 2015, con effetto dal 6 mar. 2015 (RU 2015 809).
-Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
-(RU 2014 4059).
-Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
-
-3
-
-946.231.176.72
-
-Commercio con l’estero
-
 3 La SECO rilascia l’autorizzazione dopo aver consultato i servizi responsabili del
 
 Dipartimento federale degli affari esteri e del Dipartimento federale delle finanze.
-Art. 611
+Art. 616
 
 Obblighi di notifica
 
@@ -245,12 +273,33 @@ notificati alla SECO.
 2 Il commercio di strumenti finanziari emessi in Svizzera o nell’Unione europea non
 
 deve essere notificato alla SECO.
+
+13
+14
+15
+16
+
+4
+
+Introdotto dal n. I dell’O del 12 nov. 2014 (RU 2014 4059). Abrogato dal n. I dell’O del 6
+mar. 2015, con effetto dal 6 mar. 2015 (RU 2015 809).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
+(RU 2014 4059).
+Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
+(RU 2014 4059).
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
+
+946.231.176.72
+
 3 Le notifiche devono essere presentate alla fine di ogni mese.
 4 Le notifiche di cui al capoverso 1 devono contenere indicazioni dettagliate sugli
 
 strumenti finanziari emessi o negoziati, sullo scopo, sul volume e sul valore delle
-transazioni ed eventualmente sui membri del consorzio creditizio.12
-Art. 713
+transazioni ed eventualmente sui membri del consorzio creditizio.17
+Art. 718
 
 Divieto di finanziamenti, partecipazioni e servizi in Crimea
 e a Sebastopoli
@@ -271,26 +320,7 @@ capoversi 1 e 2.
 rare l’esercizio delle funzioni delle rappresentanze consolari o delle organizzazioni
 internazionali nonché il funzionamento di ospedali o strutture educative con sede in
 Crimea o e Sebastopoli oppure che servono a garantire la sicurezza delle infrastrutture esistenti.
-
-11
-12
-13
-
-4
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
-(RU 2014 4059).
-Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
-(RU 2015 809).
-Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
-(RU 2015 809).
-
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
-
 Art. 8
-
-946.231.176.72
 
 Divieto di apertura di nuove relazioni d’affari
 
@@ -317,9 +347,21 @@ Obbligo di notifica per le relazioni d’affari esistenti
 
 imprese o organizzazioni di cui all’articolo 8 lettere a–c devono notificarle senza
 indugio alla SECO.
-2 La notifica deve contenere i nomi dei beneficiari, l’oggetto e il valore delle relazi-
+2 La notifica deve contenere i nomi dei beneficiari, l’oggetto e il valore delle relazioni d’affari.
 
-oni d’affari.
+17
+18
+
+Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
+(RU 2015 809).
+Nuovo testo giusta il n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
+(RU 2015 809).
+
+5
+
+946.231.176.72
+
+Commercio con l’estero
 
 Sezione 3: Esecuzione e disposizioni penali
 Art. 10
@@ -327,63 +369,72 @@ Art. 10
 Esecuzione e controllo
 
 1 La SECO sorveglia l’esecuzione degli articoli 1–9.
-2 Il
+2 Il controllo al confine è di competenza dell’Amministrazione federale delle doga-
 
-controllo al confine è di competenza dell’Amministrazione federale delle
-dogane.
+ne.
 Art. 11
 
 Disposizioni penali
 
-1 Chiunque viola l’articolo 1, 3–5, 7 o 8 è punito conformemente all’articolo 9
+1 Chiunque viola gli articoli 1, 1a, 3–5a, 7 o 8 è punito conformemente all’articolo 9
 
-LEmb.
+LEmb.19
 2 Chiunque viola l’articolo 2, 6 o 9 è punito conformemente all’articolo 10 LEmb.
 3 Le infrazioni di cui agli articoli 9 e 10 LEmb sono perseguite e giudicate dalla
 
 SECO; essa può ordinare sequestri e confische.
 
 Sezione 4: Pubblicazione e disposizioni finali
-Art. 1214
+Art. 1220
 
 Pubblicazione
 
 I contenuti degli allegati 2–4 non sono pubblicati né nella Raccolta ufficiale delle
 leggi federali (RU) né nella Raccolta sistematica del diritto federale (RS).
-
-14
-
-Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
-(RU 2014 4059).
-
-5
-
-946.231.176.72
 Art. 13
-
-Commercio con l’estero
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 2 aprile 201415 che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina è abrogata.
-Art. 1416
+L’ordinanza del 2 aprile 201421 che istituisce provvedimenti per impedire l’aggiramento delle sanzioni internazionali in relazione alla situazione in Ucraina è abrogata.
+Art. 1422
 
 Disposizione transitoria
 
 L’articolo 1 capoverso 1 così come gli articoli 3, 4 e 7 non si applicano agli affari
 concordati in via contrattuale prima del 27 agosto 2014.
-Art. 14a17
+
+19
+20
+21
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 1° lug. 2015
+(RU 2015 2311).
+Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
+(RU 2014 4059).
+[RU 2014 877 1003 1213 2479]
+Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
+(RU 2014 4059).
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
+
+Art. 14a23
+
+946.231.176.72
 
 Disposizione transitoria della modifica del 12 novembre 2014
 
 1 L’articolo 1 capoverso 2 non si applica agli affari concordati in via contrattuale
 
 prima delle ore 18.00 del 12 novembre 2014.
-2 L’articolo 5 capoversi 1 e 2 nella versione della modifica del 12 novembre 201418
+2 L’articolo 5 capoversi 1 e 2 nella versione della modifica del 12 novembre 201424
 
 non si applica agli affari concordati in via contrattuale prima delle ore 18.00 del
-12 novembre 2014.19
-Art. 14b20
+12 novembre 2014.25
+Art. 14b26
 
 Disposizione transitoria della modifica del 6 marzo 2015
 
@@ -405,29 +456,23 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 27 agosto 2014 alle ore 18.00.
 
-15
-16
-17
-18
-19
-20
+23
+24
+25
+26
 
-6
-
-[RU 2014 877 1003 1213 2479]
-Nuovo testo giusta il n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
-(RU 2014 4059).
 Introdotto dal n. I dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014 (RU 2014 4059).
 RU 2014 4059
 Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 12 nov. 2014 (RU 2015 809).
 Introdotto dal n. I dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015 (RU 2015 809).
 
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
+7
 
 946.231.176.72
 
-Allegato 121
+Commercio con l’estero
+
+Allegato 127
 (art. 2 e 4)
 
 Beni vietati o soggetti all’obbligo di notifica
@@ -516,16 +561,15 @@ Lavori di ghisa, ferro o acciaio
 
 Rame e lavori di rame
 
-21
+27
+
+8
 
 Nuovo testo giusta il n. II dell’O del 6 mar. 2015, in vigore dal 6 mar. 2015
 (RU 2015 809).
 
-7
-
-946.231.176.72
-
-Commercio con l’estero
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 Voce di tariffa
 doganale
@@ -555,11 +599,13 @@ Stagno e lavori di stagno
 81
 
 Altri metalli comuni; cermet; lavori di queste materie
+
+946.231.176.72
+
 Utensili intercambiabili per utensileria a mano, meccanica o no, o
 per macchine utensili (per esempio, per imbutire, stampare, punzonare, maschiare, filettare, forare, alesare, scanalare, fresare, tornire,
 avvitare), comprese le filiere per trafilare o estrudere i metalli,
 nonché gli utensili di perforazione o di sondaggio:
-
 8207 13 00
 
 utensili di perforazione o di sondaggio con parte operante di cermet
@@ -620,21 +666,20 @@ Turbine idrauliche, ruote idrauliche e loro regolatori
 
 Turboreattori, turbopropulsori e altre turbine a gas
 
-8412
-
-Altri motori e macchine motrici
-
-8
-
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
+9
 
 946.231.176.72
+
+Commercio con l’estero
 
 Voce di tariffa
 doganale
 
 Designazione delle merci
+
+8412
+
+Altri motori e macchine motrici
 
 8413
 
@@ -707,11 +752,12 @@ di sabbia, a getto di vapore e simili apparecchi a getto
 
 Paranchi; verricelli e argani; binde e martinetti
 
-9
+10
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
-
-Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -792,12 +838,11 @@ per cucire i fogli
 Altre macchine e apparecchi per la lavorazione della pasta per carta,
 della carta o del cartone, comprese le tagliatrici di ogni specie
 
-10
-
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
+11
 
 946.231.176.72
+
+Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -867,11 +912,12 @@ Macchine e apparecchi per la preparazione, la concia o la lavorazione del cuoio 
 calzature o di altri lavori in cuoio o in pelle, escluse le macchine per
 cucire
 
-11
+12
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
-
-Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -950,12 +996,11 @@ incollare o riunire in altro modo) per la lavorazione del legno, del
 sughero, dell’osso, della gomma indurita, delle materie plastiche
 dure o di materie dure simili
 
-12
-
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
+13
 
 946.231.176.72
+
+Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -1004,9 +1049,8 @@ distributori automatici di biglietti di banca, macchine per selezionare, contare
 
 8473
 
-Parti e accessori (diversi dai cofanetti, dalle guaine e simili)
-riconoscibili come destinati esclusivamente o principalmente alle
-macchine e apparecchi delle voci da 8469 a 8472
+Parti e accessori (diversi dai cofanetti, dalle guaine e simili) riconoscibili come destinati esclusivamente o principalmente alle macchine
+e apparecchi delle voci da 8469 a 8472
 
 8474
 
@@ -1024,11 +1068,12 @@ o lampade per la produzione di lampi di luce, che comportano un
 involucro di vetro; macchine per la fabbricazione o la lavorazione
 a caldo del vetro o dei lavori di vetro
 
-13
+14
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
-
-Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -1106,22 +1151,20 @@ la diffusione statistica
 8501
 
 Motori e generatori, elettrici, esclusi i gruppi elettrogeni
-
-8502
-
-Gruppi elettrogeni e convertitori rotanti elettrici
-
-14
-
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
+15
 
 946.231.176.72
+
+Commercio con l’estero
 
 Voce di tariffa
 doganale
 
 Designazione delle merci
+
+8502
+
+Gruppi elettrogeni e convertitori rotanti elettrici
 
 8503
 
@@ -1186,11 +1229,12 @@ stesso involucro, con un apparecchio per la registrazione o la riproduzione del 
 Monitor e proiettori, non incorporanti un apparecchio ricevente per
 la televisione; apparecchi riceventi per la televisione anche incorporanti un apparecchio ricevente per la radiodiffusione o un apparecchio per la riproduzione del suono o delle immagini
 
-15
+16
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
-
-Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -1267,12 +1311,11 @@ o a fotocatodo (per esempio, lampade, tubi e valvole a vuoto, a
 vapore o a gas, tubi raddrizzatori a vapori di mercurio, tubi catodici,
 tubi e valvole per telecamere), diversi da quelli della voce 8539
 
-16
-
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
+17
 
 946.231.176.72
+
+Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -1356,11 +1399,12 @@ veicoli spanditori, autocarri-officina, autovetture radiologiche)
 
 Telai di autoveicoli delle voci da 8701 a 8705, con motore
 
-17
+18
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
-
-Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -1437,12 +1481,11 @@ tassametri, totalizzatori del cammino percorso (contachilometri),
 podometri); indicatori di velocità e tachimetri, diversi da quelli
 delle voci 9014 o 9015; stroboscopi
 
-18
-
-Istituzione di provvedimenti per impedire l’aggiramento delle
-sanzioni internazionali in relazione alla situazione in Ucraina. O
+19
 
 946.231.176.72
+
+Commercio con l’estero
 
 Voce di tariffa
 doganale
@@ -1468,45 +1511,25 @@ Strumenti e apparecchi di regolazione o di controllo, automatici
 
 Parti e accessori, non nominati né compresi altrove in questo capitolo, di macchine, apparecchi, strumenti o oggetti del capitolo 90
 
-19
-
-946.231.176.72
-
-Commercio con l’estero
-
-Allegato 222
-(art. 5)
-
-Banche e altre imprese o organizzazioni soggette a restrizioni
-sui mercati monetari e finanziari
-
-22
-
 20
-
-L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 2803 4059). È possibile
-ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
-3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
-> Politica economica esterna > Sanzioni / Embarghi
 
 Istituzione di provvedimenti per impedire l’aggiramento delle
 sanzioni internazionali in relazione alla situazione in Ucraina. O
 
 946.231.176.72
 
-Allegato 323
-(art. 8)
+Allegato 228
+(art. 5)
 
-Persone fisiche, imprese e organizzazioni soggette
-alle misure finanziarie
+Banche e altre imprese o organizzazioni soggette a restrizioni
+sui mercati monetari e finanziari
 
-23
+28
 
-L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 4059 4701, 2015 809 e
-1015).
-È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
-Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
-www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
+L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 2803 4059). È possibile
+ordinare il contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36,
+3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi
+> Politica economica esterna > Sanzioni / Embarghi
 
 21
 
@@ -1514,18 +1537,45 @@ www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
 
 Commercio con l’estero
 
-Allegato 424
+Allegato 329
+(art. 8)
+
+Persone fisiche, imprese e organizzazioni soggette
+alle misure finanziarie
+
+29
+
+22
+
+L’all. e le sue mod. non sono pubblicati nella RU (RU 2014 4059 4701, 2015 809 e
+1015).
+È possibile ordinare il contenuto dell’all. presso il settore Sanzioni della SECO,
+Holzikofenweg 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet:
+www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi
+
+Istituzione di provvedimenti per impedire l’aggiramento delle
+sanzioni internazionali in relazione alla situazione in Ucraina. O
+
+946.231.176.72
+
+Allegato 430
 (art. 1)
 
 Imprese e organizzazioni soggette a vincoli relativi a beni
 a duplice impiego e a beni militari speciali
 
-24
-
-22
+30
 
 Introdotto dal n. II cpv. 3 dell’O del 12 nov. 2014, in vigore dal 12 nov. 2014
 (RU 2014 4059). L’all. non è pubblicato nella RU. È possibile ordinare il contenuto
 dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure
 consultarlo sul sito www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
 Embarghi
+
+23
+
+946.231.176.72
+
+24
+
+Commercio con l’estero
