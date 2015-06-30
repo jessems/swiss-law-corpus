@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/21251/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/21253/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "pdf"
 ---
@@ -709,35 +709,104 @@ anfechtbar.
 VII. KAPITEL
 Strafbestimmungen
 Art. 45
-Strafen
-Alle Widerhandlungen gegen das vorliegende Gesetz oder seine
-Ausführungsbestimmungen werden gemäss den Bestimmungen der
-Bundesgesetzgebung bestraft.
-Art. 46
 
-Entzug des Fischereirechtes
+Sanktionen
 
-1 Der im Bundesgesetz vorgesehene Entzug des Fischereirechtes zieht den
+1 Wer gegen eine Bestimmung der Artikel 22 Abs. 2, 28, 30, 32, 37 und 39
 
-sofortigen Entzug des Fischereipatentes oder der Fischereikarte nach sich.
-2 Der gegenüber dem Pächter eines Fischereiloses verhängte Entzug zieht
-die Auflösung des Pachtvertrages nach sich.
-3 In beiden Fällen hat der Fischer kein Anrecht auf Entschädigung des
-Staates.
-Art. 47
-Zurückbehalt der Bewilligung
-1 Die Fischereibewilligung wird vom Beamten, der die Übertretung
-festgestellt hat, sofort zurückbehalten.
+dieses Gesetzes verstösst, wird mit einer Busse bis zu 5000 Franken oder
+bis zu 10 000 Franken im Wiederholungsfall innerhalb von zwei Jahren
+nach der ersten Widerhandlung bestraft. Die Spezialgesetzgebung bleibt
+vorbehalten.
+2 Übertretungen, auf die das Ordnungsbussenverfahren anwendbar ist,
+bleiben vorbehalten.
+Art. 45a
+
+Zuständigkeit
+
+1 Die Busse wird von der Oberamtsperson ausgesprochen.
+2 Widerhandlungen werden nach diesem Gesetz und nach dem Justizgesetz
+
+verfolgt und beurteilt.
 
 14
 
 923.1
 
 Fischerei – G
-2
 
-Sie wird erst nach Bezahlung der Busse und der Verfahrenskosten
+Art. 45b
+
+Ordnungsbussen
+a) Grundsatz
+1 Der Staatsrat bestimmt, in welchen Fällen geringfügige Übertretungen mit
+Ordnungsbussen geahndet werden können, und setzt den Pauschalbetrag
+dieser Bussen fest.
+2 Der Höchstbetrag dieser Ordnungsbussen entspricht demjenigen des
+Ordnungsbussengesetzes des Bundes.
+Art. 45c
+
+b) Zusammentreffen mehrerer Übertretungen
+
+Werden
+durch
+eine
+oder
+mehrere
+Übertretungen
+Ordnungsbussentatbestände
+erfüllt,
+so
+werden
+die
+zusammengezählt, und es wird eine Gesamtbusse auferlegt.
+Art. 45d
+
+mehrere
+Bussen
+
+c) Zuständigkeit und Art der Strafe
+
+1 Das Aufsichtspersonal des Amts stellt die Übertretungen fest.
+2 Gegebenenfalls verhängt es Ordnungsbussen mit offiziellem Formular.
+
+Art. 45e
+
+d) Bezahlung oder Anzeige
+
+1
+
+Die Person, welche die Übertretung begangen hat, muss die
+Ordnungsbusse sofort oder innert 30 Tagen bezahlen.
+2 Bei sofortiger Bezahlung wird eine Quittung ausgestellt.
+3 Wird die Busse weder sofort noch während der folgenden 30 Tage
+bezahlt, so wird die Widerhandlung der Oberamtsperson angezeigt, die
+gemäss dem Justizgesetz entscheidet.
+Art. 46
+Entzug des Fischereirechtes
+1 Der im Bundesgesetz vorgesehene Entzug des Fischereirechtes zieht den
+sofortigen Entzug des Fischereipatentes oder der Fischereikarte nach sich.
+2 Der gegenüber dem Pächter eines Fischereiloses verhängte Entzug zieht
+die Auflösung des Pachtvertrages nach sich.
+3 In beiden Fällen hat der Fischer kein Anrecht auf Entschädigung des
+Staates.
+Art. 47
+
+Zurückbehalt der Bewilligung
+
+1
+
+Die Fischereibewilligung wird vom Beamten, der die Übertretung
+festgestellt hat, sofort zurückbehalten.
+2 Sie wird erst nach Bezahlung der Busse und der Verfahrenskosten
 zurückerstattet.
+
+15
+
+923.1
+
+Fischerei – G
+
 Art. 48
 
 Beschlagnahme
@@ -780,4 +849,4 @@ Datum des Inkrafttretens fest. 1)
 Genehmigung
 Dieses Gesetz ist vom Bundesrat am 9.10.1979 genehmigt worden.
 
-15
+16
