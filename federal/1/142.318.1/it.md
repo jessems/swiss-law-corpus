@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Ordinanza del 4 settembre 2013 sullo svolgimento di fasi di test relative alle misure di accelerazione nel settore dell'asilo (Ordinanza sulle fasi di test, OTest)"
 short: "OTest"
 lang: "it"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20140201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20140201-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di accelerazione nel settore dell’asilo
 142.318.1
 
 (Ordinanza sulle fasi di test, OTest)
-del 4 settembre 2013 (Stato 1° febbraio 2014)
+del 4 settembre 2013 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 112b capoverso 2 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -75,15 +75,25 @@ Migrazione
 3 I richiedenti l’asilo non possono rivendicare alcun diritto al trattamento della loro
 
 domanda d’asilo in una fase di test o al di fuori di essa.
-Art. 5
+Art. 53
 
-Persona di fiducia per richiedenti l’asilo minorenni
-non accompagnati
+Persona di fiducia per il richiedente l’asilo minorenne
+non accompagnato
 (in deroga all’art. 17 cpv. 3 lett. b LAsi)
 
-Fintanto che richiedenti l’asilo minorenni non accompagnati soggiornano in un
+1 Fintanto che il richiedente l’asilo minorenne non accompagnato soggiorna in un
+
 centro della Confederazione, il rappresentante legale di cui all’articolo 25 adempie
 altresì i compiti di una persona di fiducia.
+2 L’attività della persona di fiducia secondo l’articolo 7 capoverso 3 dell’ordinanza 1
+
+dell’11 agosto 19994 sull’asilo (OAsi 1) inizia, dopo l’assegnazione a un Cantone
+conformemente all’articolo 19 o all’articolo 21 capoverso 2, appena il minorenne
+non accompagnato lascia il Centro della Confederazione.
+3 Nel quadro della procedura Dublino, l’attività della persona di fiducia prosegue
+
+fino al trasferimento del minorenne nello Stato Dublino competente e, nel quadro
+della procedura celere, fino all’esecuzione dell’allontanamento
 Art. 6
 
 Conseguenze della partecipazione alle fasi di test
@@ -94,7 +104,7 @@ Art. 7
 
 Validità della LAsi e della LStr
 
-La LAsi e la legge federale del 16 dicembre 20053 sugli stranieri (LStr) si applicano
+La LAsi e la legge federale del 16 dicembre 20055 sugli stranieri (LStr) si applicano
 alle procedure d’asilo condotte nel quadro di fasi di test, a meno che la presente
 ordinanza non disponga altrimenti in merito alla procedura d’asilo di prima istanza,
 alla procedura di allontanamento, come pure alle questioni finanziarie connesse.
@@ -102,10 +112,18 @@ Art. 8
 
 Valutazione delle fasi di test
 
-1 L’Ufficio federale della migrazione (UFM) svolge una valutazione delle fasi di test
+1 La Segreteria di Stato della migrazione (SEM)6 svolge una valutazione delle fasi di
 
-all’attenzione del Dipartimento federale di giustizia e polizia (DFGP).
+test all’attenzione del Dipartimento federale di giustizia e polizia (DFGP).
 2 Sono valutati in particolare:
+
+3
+
+4
+5
+6
+
+2
 
 a.
 
@@ -118,6 +136,18 @@ l’adempimento dei compiti da parte del fornitore di servizi;
 c.
 
 l’efficacia e l’economicità degli investimenti finanziari e personali.
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+RS 142.311
+RS 142.20
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+
+O sulle fasi di test
+
+142.318.1
 
 3 La valutazione è svolta costantemente e i risultati possono confluire in rapporti
 
@@ -130,20 +160,9 @@ Art. 9
 
 Centri di procedura, di attesa e di partenza
 
-1 Le fasi di test si svolgono in centri della Confederazione gestiti dall’UFM. Questi
+1 Le fasi di test si svolgono in centri della Confederazione gestiti dalla SEM. Questi
 
 possono essere adibiti a centri di procedura, di attesa o di partenza.
-
-3
-
-2
-
-RS 142.20
-
-O sulle fasi di test
-
-142.318.1
-
 2 I richiedenti l’asilo sono alloggiati in un centro di procedura in particolare:
 
 a.
@@ -171,7 +190,7 @@ fino alla loro partenza.
 in un’infrastruttura.
 6 Il soggiorno nei centri della Confederazione dura al massimo 140 giorni. Esso può
 
-essere prolungato di un periodo appropriato se questo agevola una rapida conclusione della procedura d’asilo.
+essere prolungato di un periodo appropriato se questo agevola una rapida conclusione della procedura d’asilo o una rapida esecuzione dell’allontanamento.7
 7 Se necessario, l’assegnazione a un Cantone può intervenire anche prima della
 
 scadenza della durata massima del soggiorno prevista dal capoverso 6. L’assegnazione è retta dagli articoli 21 e 22.
@@ -179,14 +198,25 @@ Art. 10
 
 Esercizio
 
-1 L’UFM può incaricare terzi di svolgere compiti tesi a garantire l’esercizio dei
+1 La SEM può incaricare terzi di svolgere compiti tesi a garantire l’esercizio dei
 
 centri della Confederazione. I terzi incaricati sottostanno allo stesso obbligo del
 segreto che vincola il personale della Confederazione.
 2 Il DFGP emana disposizioni al fine di assicurare una procedura rapida e un eserci-
 
 zio ordinato.
+7
+
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+
+3
+
+142.318.1
 Art. 11
+
+Migrazione
 
 Alloggiamento in centri cantonali o comunali
 
@@ -212,33 +242,27 @@ d.
 
 adotta i provvedimenti di sicurezza necessari per garantire un esercizio ordinato.
 
-3
-
-142.318.1
-
-Migrazione
-
 3 Il Cantone o il Comune d’ubicazione può delegare a terzi l’adempimento di tutti o
 
 parte dei compiti di cui al capoverso 2.
 4 La concessione di prestazioni d’aiuto sociale e del soccorso d’emergenza è retta
 
 dal diritto cantonale.
-5 L’UFM versa al Cantone o al Comune d’ubicazione sussidi federali, stabiliti con-
+5 La SEM versa al Cantone o al Comune d’ubicazione sussidi federali, stabiliti
 
-trattualmente, a titolo di indennizzo delle spese amministrative, di personale e di
+contrattualmente, a titolo di indennizzo delle spese amministrative, di personale e di
 altre spese sostenute nell’adempimento dei compiti di cui al capoverso 2. Tale
 indennizzo può avvenire anche mediante somme forfettarie.
 6 Le rimanenti disposizioni della presente ordinanza quanto ai centri della Confede-
 
-razione nonché l’articolo 16b dell’ordinanza 1 dell’11 agosto 19994 sull’asilo
-(OAsi 1) sono applicati per analogia anche ai centri cantonali o comunali.
+razione, nonché l’articolo 16b OAsi 18 sono applicati per analogia anche ai centri
+cantonali o comunali.9
 Art. 12
 
 Comunicazione delle fasi procedurali ai centri gestiti da un Cantone
 o da un Comune
 
-L’UFM comunica ai centri gestiti da un Cantone o da un Comune la data e l’ora
+La SEM comunica ai centri gestiti da un Cantone o da un Comune la data e l’ora
 delle fasi procedurali previste per i richiedenti l’asilo.
 
 Capitolo 3: Richiedenti l’asilo
@@ -252,6 +276,20 @@ della Confederazione
 1 Nei centri della Confederazione le decisioni e comunicazioni sono notificate di
 
 persona.
+8
+9
+
+4
+
+RS 142.311
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+
+O sulle fasi di test
+
+142.318.1
+
 2 Se al richiedente l’asilo è stato assegnato un rappresentante legale, la notificazione
 
 è indirizzata al fornitore di servizi incaricato della rappresentanza legale.
@@ -265,29 +303,16 @@ immediatamente della notificazione. Se il richiedente l’asilo è entrato in cl
 
 Art. 14
 
-Lingua della procedura5
+Lingua della procedura10
 (in deroga all’art. 16 cpv. 2 e 3 LAsi)
 
 1 Le istanze dei richiedenti l’asilo che si trovano presso il centro della Confedera-
 
 zione vanno inoltrate nella lingua ufficiale del Cantone d’ubicazione.
-4
-5
-
-4
-
-RS 142.311
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5363).
-
-O sulle fasi di test
-
-142.318.1
-
-2 Nel centro della Confederazione, l’UFM notifica le decisioni nella lingua ufficiale
+2 Nel centro della Confederazione, la SEM notifica le decisioni nella lingua ufficiale
 
 del Cantone d’ubicazione.
-3 L’UFM può derogare eccezionalmente dai capoversi 1 e 2 se:
+3 La SEM può derogare eccezionalmente dai capoversi 1 e 2 se:
 
 a.
 
@@ -297,25 +322,42 @@ b.
 
 in considerazione delle domande entrate o della situazione a livello di personale, ciò è provvisoriamente necessario per un disbrigo efficiente e tempestivo delle domande.
 
-Art. 156
+Art. 1511
 
 Sezione 2: Procedura di prima istanza
 Art. 16
 
 Fase preparatoria
-(in deroga agli art. 25a e 26 LAsi)7
+(in deroga agli art. 25a e 26 LAsi)12
 
 1 Dopo l’assegnazione al centro della Confederazione inizia la fase preparatoria.
 
 Nella procedura Dublino dura al massimo dieci giorni e nelle altre procedure al
 massimo 21 giorni.
-2 Durante la fase preparatoria l’UFM rileva le generalità dei richiedenti l’asilo, di
+2 Durante la fase preparatoria la SEM rileva le generalità dei richiedenti l’asilo, di
 
 norma li fotografa e ne allestisce schede dattiloscopiche. Può rilevare altri dati
 biometrici, disporre perizie volte ad accertarne l’effettiva età conformemente
+
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5363).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+
+5
+
+142.318.1
+
+Migrazione
+
 all’articolo 17 capoverso 3bis LAsi, verificare mezzi di prova e documenti di viaggio
-e di identità ed effettuare accertamenti specifici sull’origine e l’identità.8
-3 L’UFM può interrogare i richiedenti l’asilo sulla loro identità, sull’itinerario del
+e di identità ed effettuare accertamenti specifici sull’origine e l’identità.13
+3 La SEM può interrogare i richiedenti l’asilo sulla loro identità, sull’itinerario del
 
 viaggio e sommariamente sui motivi per cui hanno lasciato il loro Paese. Chiarifica
 con i richiedenti se sussiste una domanda d’asilo conformemente alla LAsi e se
@@ -323,29 +365,15 @@ questa è sufficientemente motivata. In caso contrario e qualora i richiedenti r
 la propria domanda, la stessa è stralciata senza formalità ed è avviata la procedura di
 partenza.
 4 Il confronto dei dati conformemente all’articolo 102abis capoversi 2 e 3 LAsi e la
+
 domanda di ammissione o riammissione indirizzata al competente Stato vincolato da
-un accordo d’associazione alla normativa di Dublino (Stato Dublino) di regola sono
-effettuati durante la fase preparatoria.
-5 L’UFM può incaricare terzi di svolgere compiti di cui al capoverso 2. I terzi incari-
+un accordo di associazione alla normativa di Dublino (Stato Dublino) sono effettuati
+durante la fase preparatoria.14
+5 La SEM può incaricare terzi di svolgere compiti di cui al capoverso 2. I terzi
 
-cati sottostanno allo stesso obbligo del segreto che vincola il personale della Confederazione.
-
-6
-7
-8
-
-Abrogato dal n. I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5363).
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5363).
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5363).
-
-5
-
-142.318.1
+incaricati sottostanno allo stesso obbligo del segreto che vincola il personale della
+Confederazione.
 Art. 17
-
-Migrazione
 
 Procedura celere
 
@@ -391,7 +419,23 @@ notificazione della decisione sull’asilo.
 
 sarà notificata nel centro della Confederazione, la durata della procedura di cui al
 capoverso 1 può essere prorogata di qualche giorno.
+
+13
+14
+
+6
+
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+
+O sulle fasi di test
+
 Art. 18
+
+142.318.1
 
 Procedura Dublino
 
@@ -405,8 +449,8 @@ tere d–h.
 3 Le decisioni di non entrata nel merito prese nel quadro della procedura Dublino
 
 vanno notificate entro tre giorni lavorativi dall’approvazione, da parte dello Stato
-Dublino interpellato, della domanda di trasferimento secondo gli articoli 19 e 20 del
-regolamento (CE) n. 343/20039.
+Dublino interpellato, della domanda di trasferimento secondo gli articoli 22 e 25 del
+regolamento (UE) 604/201315.16
 Art. 19
 
 Procedura al di fuori delle fasi di test
@@ -416,22 +460,9 @@ Procedura al di fuori delle fasi di test
 sentiti risulta impossibile emanare una decisione di prima istanza nel quadro della
 procedura celere, la domanda d’asilo viene trattata secondo una procedura al di fuori
 delle fasi di test e il richiedente l’asilo è assegnato a un Cantone.
-
-9
-
-6
-
-Regolamento (CE) n. 343/2003 del Consiglio, del 18 feb. 2003, che stabilisce i criteri e i
-meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un paese terzo,
-GU L 50 del 25.2.2003, pag. 1.
-
-O sulle fasi di test
-
-142.318.1
-
 2 Il passaggio a una procedura al di fuori delle fasi di test interviene in particolare
-qualora si rendano necessari ulteriori chiarimenti o se l’UFM ha deciso di trattare le
-domande d’asilo conformemente all’articolo 37b LAsi.10
+qualora si rendano necessari ulteriori chiarimenti o se la SEM ha deciso di trattare le
+domande d’asilo conformemente all’articolo 37b LAsi.17
 
 Art. 20
 
@@ -448,19 +479,44 @@ in base alla chiave di riparto
 
 1 Al Cantone d’ubicazione del centro della Confederazione sono computati i posti
 
-nella sua quota parte stabilita nella chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 111. Per il resto vigono le convenzioni concluse con i Cantoni sul computo
+nella sua quota parte stabilita nella chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 118. Per il resto vigono le convenzioni concluse con i Cantoni sul computo
 dei posti dei centri della Confederazione.
-2 Le persone nei cui confronti è stata ordinata l’esecuzione dell’allontanamento in
 
-seguito al rifiuto della loro domanda d’asilo nelle fasi di test sono assegnate al
-Cantone d’ubicazione del centro della Confederazione. Il numero di tali persone è
-computato nella quota parte del Cantone secondo la chiave di riparto di cui
-all’articolo 21 capoverso 1 OAsi 1.
+15
+
+16
+
+17
+18
+
+Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013,
+che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente
+per l’esame di una domanda di protezione internazionale presentata in uno degli Stati
+membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della
+GU L 180 del 29.6.2013, pag. 31.
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
+(RU 2013 5363).
+RS 142.311
+
+7
+
+142.318.1
+
+Migrazione
+
+2 Le persone nei cui confronti è stata ordinata l’esecuzione dell’allontanamento nelle
+fasi di test sono assegnate al Cantone d’ubicazione del centro della Confederazione.
+Il numero di tali persone è computato nella quota parte del Cantone secondo la
+chiave di riparto di cui all’articolo 21 capoverso 1 OAsi 1.19
+
 Art. 22
 
 Ripartizione fra i Cantoni
 
-L’UFM assegna ai Cantoni, ripartendole tra loro, le persone che durante le fasi di
+La SEM assegna ai Cantoni, ripartendole tra loro, le persone che durante le fasi di
 test hanno ottenuto l’asilo o un’ammissione provvisoria.
 
 Sezione 3: Consulenza e rappresentanza legale nella procedura celere
@@ -471,7 +527,7 @@ Principio
 1 I richiedenti l’asilo la cui domanda è trattata in un centro della Confederazione
 
 hanno diritto a una consulenza gratuita e al gratuito patrocinio.
-2 L’UFM incarica uno o più fornitori di servizi di adempiere i compiti di cui al
+2 La SEM incarica uno o più fornitori di servizi di adempiere i compiti di cui al
 
 capoverso 1.
 Art. 24
@@ -480,20 +536,7 @@ Consulenza sulla procedura d’asilo
 
 La consulenza comprende segnatamente l’informazione dei richiedenti l’asilo sui
 loro diritti e i loro obblighi nella procedura d’asilo.
-
-10
-11
-
-Nuovo testo giusta il n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014
-(RU 2013 5363).
-RS 142.311
-
-7
-
-142.318.1
 Art. 25
-
-Migrazione
 
 Rappresentanza legale
 
@@ -515,7 +558,19 @@ non avrebbe nessuna probabilità di successo. La comunicazione deve intervenire
 quanto prima una volta notificata la decisione negativa sull’asilo.
 5 I compiti del rappresentante legale sono retti dall’articolo 28 capoversi 1 e 2.
 
+19
+
+8
+
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+
+O sulle fasi di test
+
 Art. 26
+
+142.318.1
 
 Compiti del fornitore di servizi
 
@@ -534,35 +589,29 @@ nell’ambito della consulenza ai richiedenti l’asilo. La rappresentanza legal
 essere assicurata da avvocati. Essa può essere assicurata anche da laureati in giurisprudenza operanti, a titolo professionale, nell’ambito della consulenza e della
 rappresentanza legale a favore di richiedenti l’asilo.
 
-4 Il fornitore di servizi e l’UFM si scambiano regolarmente informazioni, in particolare per coordinare i compiti e garantire la qualità.
+4 Il fornitore di servizi e la SEM si scambiano regolarmente informazioni, in partico-
 
+lare per coordinare i compiti e garantire la qualità.
 Art. 27
 
 Coinvolgimento del rappresentante legale nelle fasi procedurali
 
-1 L’UFM comunica al fornitore di servizi le date della prima interrogazione nella
+1 La SEM comunica al fornitore di servizi le date della prima interrogazione nella
 
 fase preparatoria, dell’audizione sui motivi d’asilo e delle successive fasi procedurali
 cui il rappresentante legale è tenuto a partecipare. Se la comunicazione delle date è
-tempestiva, le azioni dell’UFM esplicano effetto giuridico anche senza la presenza o
+tempestiva, le azioni della SEM esplicano effetto giuridico anche senza la presenza o
 la collaborazione del rappresentante legale. È fatto salvo il repentino insorgere di
 impedimenti per gravi, scusabili motivi.
 2 Se il rappresentante legale, pur avendo il prestatore di servizi ottenuto per tempo la
 
 bozza della decisione negativa sull’asilo, non consegna o non consegna entro i
 termini fissati il proprio parere in merito, si considera che rinunci a pronunciarsi.
-
-8
-
-O sulle fasi di test
-
 Art. 28
-
-142.318.1
 
 Indennità per la consulenza e la rappresentanza legale
 
-1 L’UFM versa un’indennità al fornitore di servizi, in particolare per l’adempimento
+1 La SEM versa un’indennità al fornitore di servizi, in particolare per l’adempimento
 
 dei seguenti compiti:
 a.
@@ -591,9 +640,16 @@ veste di persona di fiducia nei centri della Confederazione.
 2 In caso di passaggio a una procedura al di fuori delle fasi di test, sono indennizzate
 
 l’informazione e la consulenza prestate sino a quel momento ai richiedenti l’asilo,
+
+9
+
+142.318.1
+
+Migrazione
+
 come anche la partecipazione alla prima interrogazione nella fase preparatoria e
 all’audizione sui motivi d’asilo nel centro della Confederazione.
-3 L’UFM versa al fornitore di servizi sussidi federali stabiliti contrattualmente e in
+3 La SEM versa al fornitore di servizi sussidi federali stabiliti contrattualmente e in
 
 base a soluzioni economiche per:
 a.
@@ -625,13 +681,6 @@ Decisione d’allontanamento
 
 la decisione è emanata nel quadro di una procedura celere, il termine di partenza è di
 sette giorni.
-
-9
-
-142.318.1
-
-Migrazione
-
 2 Se circostanze particolari quali la situazione familiare o problemi di salute lo
 
 esigono, è impartito un termine di partenza più lungo o è prorogato il termine di
@@ -649,14 +698,19 @@ Competenza
 che le persone interessate si trovano in un centro della Confederazione. In collaborazione con il Cantone d’ubicazione assicura le prestazioni sanitarie nonché
 l’istruzione scolastica di base. Può delegare a terzi l’adempimento della totalità o di
 parte di questi compiti.
-2 L’UFM indennizza i terzi incaricati, sulla base di un contratto, per le spese ammi-
+
+10
+
+O sulle fasi di test
+
+142.318.1
+
+2 La SEM indennizza i terzi incaricati, sulla base di un contratto, per le spese ammi-
 
 nistrative e di personale e altre spese sostenute nell’adempimento dei compiti di cui
 al capoverso 1. Tale indennizzo può avvenire anche mediante somme forfettarie.
-3 L’UFM può convenire con il Cantone d’ubicazione che sia quest’ultimo a stipulare
-
-un’assicurazione malattie obbligatoria. L’UFM rimborsa a titolo forfettario le spese
-per i premi, le aliquote percentuali e la franchigia dell’assicurazione malattie.
+3 La SEM può convenire con il Cantone d’ubicazione che sia quest’ultimo a stipulare un’assicurazione malattie obbligatoria. La SEM rimborsa a titolo forfettario le
+spese per i premi, le aliquote percentuali e la franchigia dell’assicurazione malattie.
 4 Il Cantone d’ubicazione organizza l’istruzione scolastica di base per i richiedenti
 
 l’asilo minorenni che soggiornano in un centro della Confederazione. Le spese
@@ -665,13 +719,13 @@ Art. 32
 
 Monitoraggio del soccorso d’emergenza nel Cantone d’ubicazione
 
-1 L’UFM verifica la prima volta dopo sei mesi dall’inizio delle fasi di test, coinvol-
+1 La SEM verifica la prima volta dopo sei mesi dall’inizio delle fasi di test, coinvol-
 
 gendo il Cantone d’ubicazione, la Conferenza dei direttori cantonali delle opere
 sociali e la Conferenza delle direttrici e dei direttori cantonali di giustizia e polizia e
 applicando criteri definiti congiuntamente, lo sviluppo delle spese del soccorso
 d’emergenza per le persone la cui decisione di allontanamento è stata emanata nel
-quadro delle fasi di test. La procedura è retta per analogia dall’articolo 30 capoversi 3–5 dell’ordinanza 2 dell’11 agosto 199912 sull’asilo (OAsi 2).
+quadro delle fasi di test. La procedura è retta per analogia dall’articolo 30 capoversi 3–5 dell’ordinanza 2 dell’11 agosto 199920 sull’asilo (OAsi 2).
 2 Il DFGP adegua l’importo della somma forfettaria per il soccorso d’emergenza a
 
 favore del Cantone d’ubicazione in base ai risultati di cui al capoverso 1.
@@ -682,41 +736,42 @@ Altri sussidi
 I contributi forfettari alle spese per la sicurezza a favore dei Cantoni d’ubicazione
 dei centri della Confederazione e i sussidi per lo svolgimento di programmi
 d’occupazione destinati alle persone che soggiornano nei centri della Confederazione sono versati in base all’articolo 91 capoversi 2ter e 4bis LAsi.
-12
-
-10
-
-RS 142.312
-
-O sulle fasi di test
-
-142.318.1
 
 Capitolo 5: Aiuto al ritorno e reintegrazione
 Art. 34
 
 Consulenza per il ritorno
 
-1 Grazie a regolari colloqui di consulenza nei centri della Confederazione, l’UFM
+1 Grazie a regolari colloqui di consulenza nei centri della Confederazione, la SEM
 
 incoraggia il ritorno autonomo delle persone oggetto di una decisione esecutiva di
 allontanamento dalla Svizzera.
 2 Un primo colloquio di consulenza può già avvenire durante la fase preparatoria.
-3 L’UFM può delegare i compiti di cui al capoverso 1 ai consultori cantonali per il
+3 La SEM può delegare i compiti di cui al capoverso 1 ai consultori cantonali per il
 
 ritorno o a terzi.
+
+20
+
+RS 142.312
+
+11
+
+142.318.1
 Art. 35
+
+Migrazione
 
 Indennità per la consulenza per il ritorno
 
-L’UFM versa al fornitore di servizi che assicura la consulenza per il ritorno secondo
+La SEM versa al fornitore di servizi che assicura la consulenza per il ritorno secondo
 l’articolo 34 capoverso 3 sussidi federali stabiliti contrattualmente per l’indennizzo
 delle spese amministrative e di personale sostenute nell’adempimento di tale compito. Tale indennizzo può avvenire anche mediante somme forfettarie.
 Art. 36
 
 Aiuto finanziario supplementare
 
-1 Nel quadro dell’aiuto individuale al ritorno secondo l’articolo 74 OAsi 213, l’UFM
+1 Nel quadro dell’aiuto individuale al ritorno secondo l’articolo 74 OAsi 221, la SEM
 
 può concedere un aiuto finanziario supplementare alle persone nelle fasi di test.
 2 L’aiuto finanziario supplementare è di al massimo:
@@ -736,19 +791,9 @@ ricorso.
 3 Per il calcolo dell’aiuto finanziario supplementare è determinante la durata del
 
 soggiorno. L’importo può essere ridotto quanto più si protrae il soggiorno in Svizzera.
-4 Dopo il passaggio in giudicato della decisione di prima istanza l’UFM non concede
+4 Dopo il passaggio in giudicato della decisione di prima istanza la SEM non conce-
 
-alcun aiuto finanziario supplementare. Per il resto si applica per analogia l’articolo 76a OAsi 2.
-
-13
-
-RS 142.312
-
-11
-
-142.318.1
-
-Migrazione
+de alcun aiuto finanziario supplementare. Per il resto si applica per analogia l’articolo 76a OAsi 2.
 
 Capitolo 6: Procedura di ricorso a livello federale
 Art. 37
@@ -770,16 +815,26 @@ Termini di ricorso
 Il ricorso contro le decisioni emanate nel quadro di una procedura celere conformemente all’articolo 17 deve essere interposto entro dieci giorni dalla notificazione
 della decisione.
 
+21
+
+12
+
+RS 142.312
+
+O sulle fasi di test
+
+142.318.1
+
 Capitolo 7: Misure coercitive
 Art. 39
 
 Ordine di carcerazione
-(in deroga all’art. 80 cpv. 1, secondo e terzo periodo LStr)
+(in deroga agli art. 80 cpv. 1, secondo e terzo periodo e 80a cpv. 1 lett. a LStr)22
 
 1 Riguardo
 
 alle persone che soggiornano in un centro della Confederazione, la
-competenza di ordinare la carcerazione preliminare (art. 75 LStr14) spetta al Cantone
+competenza di ordinare la carcerazione preliminare (art. 75 LStr23) spetta al Cantone
 d’ubicazione.
 
 2 Se la decisione di allontanamento è stata notificata in un centro della Confedera-
@@ -787,29 +842,21 @@ d’ubicazione.
 zione e l’esecuzione dell’allontanamento è presumibilmente attuabile, il Cantone
 d’ubicazione può ordinare la carcerazione in vista di rinvio coatto al fine di garantire
 l’esecuzione del rinvio.
+3 Riguardo
+
+alle persone che soggiornano in un centro della Confederazione, la
+competenza di ordinare la carcerazione nel quadro della procedura Dublino (art. 76a
+LStr) spetta al Cantone in cui è ubicato il centro.24
+
 Art. 40
 
 Partecipazione alle spese di carcerazione
 
-L’UFM stipula con le autorità preposte alla giustizia e alla sicurezza del Cantone
-d’ubicazione una convenzione amministrativa sull’esecuzione del fermo conformemente all’articolo 73 e della carcerazione conformemente agli articoli 75–78 LStr15
+La SEM stipula con le autorità preposte alla giustizia e alla sicurezza del Cantone
+d’ubicazione una convenzione amministrativa sull’esecuzione del fermo conformemente all’articolo 73 e della carcerazione conformemente agli articoli 75–78 LStr25
 per le persone che soggiornano in un centro della Confederazione. L’ammontare del
-contributo forfettario si fonda sull’articolo 15 dell’ordinanza dell’11 agosto 199916
+contributo forfettario si fonda sull’articolo 15 dell’ordinanza dell’11 agosto 199926
 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
-
-14
-15
-16
-
-12
-
-RS 142.20
-RS 142.20
-RS 142.281
-
-O sulle fasi di test
-
-142.318.1
 
 Capitolo 8: Disposizione finale
 Art. 41
@@ -818,10 +865,26 @@ Art. 41
 tembre 2015.
 2 La modifica del 13 dicembre 2013 entra in vigore il 1° febbraio 2014 e ha effetto
 
-fino al 28 settembre 2015.17
+fino al 28 settembre 2015.27
 
-17
+22
 
+23
+24
+
+25
+26
+27
+
+Nuovo testo giusta il n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+RS 142.20
+Introdotto dal n. I 5 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+RS 142.20
+RS 142.281
 Introdotto dal n. I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5363).
 
 13
