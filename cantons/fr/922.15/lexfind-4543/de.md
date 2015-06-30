@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "922.15"
-title: "Verordnung über die Ausübung der Jagd in den Jahren 2012, 2013 und 2014"
+title: "Verordnung über die Ausübung der Jagd in den Jahren 2012 bis 2015"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/19654/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/19656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -13,8 +13,7 @@ format: "pdf"
 Verordnung
 vom 22. Mai 2012
 
-über die Ausübung der Jagd in den Jahren 2012, 2013 und
-2014
+über die Ausübung der Jagd in den Jahren 2012 bis 2015
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
@@ -45,7 +44,7 @@ beschliesst:
 
 1
 
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
 
 922.15
 
@@ -103,7 +102,7 @@ diese Beträge ebenfalls bezahlen.
 
 2
 
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
 
 Art. 3
 
@@ -156,7 +155,7 @@ Millets, Pointe-de-Paray, Vanil-Noir, Cuâ und Umgebung), 1002
 (Montbovon, Vanil-des-Artses, Allières, Bonaudon und Umgebung),
 3
 
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
 
 922.15
 
@@ -204,7 +203,7 @@ Hochsitzes in einem Wildsektor über dessen Standort informiert werden.
 
 4
 
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
 
 922.15
 
@@ -241,6 +240,9 @@ Eine Spezialjagd auf die Gämse kann in den eidgenössischen
 Jagdbanngebieten, in den kantonalen Wildschutzgebieten im Gebirge, in
 den kantonalen Wildschutzgebieten im Flachland und eventuell in gewissen
 Gebieten im Flachland stattfinden.
+1bis
+Diese Jagd ist während einer Woche, ab dem Montag des
+eidgenössischen Buss- und Bettags, gestattet.
 2 Das Amt erstellt jedes Jahr eine Liste der Gebiete, in denen diese Jagd
 stattfindet. Es erstellt einen Abschussplan für jedes Gebiet. Der
 Abschussplan legt die zu erlegende Anzahl Tiere und deren Verteilung
@@ -254,14 +256,14 @@ Geschlechts der Gämse auf dem Formular eingereicht haben, das auf
 Verlangen abgegeben wird.
 4 Das Amt bestimmt durch Auslosung die Jäger, die an dieser Spezialjagd
 teilnehmen dürfen. Die Jäger, denen für die Spezialjagd in den beiden
-letzten Jahren keine Gämse zugeteilt wurde, nehmen mit Priorität an der
-Auslosung teil. Das Amt bestimmt auch durch Auslosung die Abschussorte,
 5
 
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
 
 922.15
 
+letzten Jahren keine Gämse zugeteilt wurde, nehmen mit Priorität an der
+Auslosung teil. Das Amt bestimmt auch durch Auslosung die Abschussorte,
 das Geschlecht und die Altersklasse der zugeteilten Gämsen, wobei es die
 Wünsche der Jäger so weit als möglich berücksichtigt.
 5 Die ausgelosten Jäger, die verzichten, dürfen an den Spezialjagden auf die
@@ -297,27 +299,34 @@ Jagd auf Rehwild
 
 –
 
+–
+
+–
+
+–
+
 ein männliches Reh von 13 kg oder mehr, ein weibliches Reh von 13 kg
 oder mehr (mit Ausnahme der führenden Rehgeiss) und ein Reh mit
 einem Gewicht von weniger als 13 kg, wenn der Inhaber für drei Rehe
 bezahlt hat; die Rehe von 13 kg oder mehr können durch Rehe mit
 einem Gewicht von weniger als 13 kg ersetzt werden;
-– ein männliches oder weibliches Reh von 13 kg oder mehr (mit
+ein männliches oder weibliches Reh von 13 kg oder mehr (mit
 Ausnahme der führenden Rehgeiss) und ein Reh mit einem Gewicht
 von weniger als 13 kg, wenn der Inhaber lediglich für zwei Rehe
 bezahlt hat; das Reh von 13 kg oder mehr kann durch ein Reh mit
 einem Gewicht von weniger als 13 kg ersetzt werden;
-– ein Reh beliebigen Alters und Gewichts (mit Ausnahme der führenden
+ein Reh beliebigen Alters und Gewichts (mit Ausnahme der führenden
 Rehgeiss), wenn der Inhaber nur für ein Reh von 13 kg oder mehr
 bezahlt hat;
-– ein Reh mit einem Gewicht von weniger als 13 kg, wenn der Inhaber
+ein Reh mit einem Gewicht von weniger als 13 kg, wenn der Inhaber
 nur für ein solches Reh bezahlt hat.
-2 Die Jagd auf das Rehwild im Flachland ist gestattet:
 6
 
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
 
 922.15
+
+2 Die Jagd auf das Rehwild im Flachland ist gestattet:
 
 –
 
@@ -353,30 +362,23 @@ Hirschjagd
 (Gebirge und Flachland) zu erlegen:
 – einen männlichen oder weiblichen Hirsch (mit Ausnahme der führenden
 Hirschkuh).
-2 Die Hirschjagd ist gestattet:
-– während einer Woche ab dem Montag, der dem Montag des
-eidgenössischen Buss- und Bettages vorangeht, und nach einem
-Unterbruch von vier Wochen für die Dauer von drei Wochen.
-Im Flachland ist diese Jagd an Dienstagen und Freitagen in den
-Monaten September und Oktober und an Freitagen im Monat November
-nicht gestattet.
-In den Gebirgsgegenden ist diese Jagd an Freitagen im Monat
-November nicht gestattet.
-
-7
-
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
-
-922.15
-
-3
-
-Während der ersten Jagdwoche im September dürfen nur männliche
-Hirsche und Kälber erlegt werden.
+2 Die Hirschjagd ist während vier Wochen, ab dem dritten Montag im
+Monat Oktober, einschliesslich der Freitage im Monat November, gestattet.
+3 Im Flachland ist diese Jagd an Dienstagen und Freitagen in den Monaten
+September und Oktober und an Freitagen des Monats November nicht
+gestattet.
 4 Der Jäger, der einen Hirsch erlegt, muss folgende Zusatztaxen, die vom
 Amt einkassiert werden, entrichten:
 – 100 Franken für den Abschuss eines Spiessers;
-– 200 Franken für den Abschuss eines männlichen Hirsches mit vier
+7
+
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
+
+922.15
+
+–
+
+200 Franken für den Abschuss eines männlichen Hirsches mit vier
 Sprossen;
 – 300 Franken für den Abschuss eines männlichen Hirsches mit sechs
 Sprossen;
@@ -412,22 +414,22 @@ gelösten Kontrollmarken) während der Herbstjagd nicht erlegten, können
 mit Vorrang daran teilnehmen; sie dürfen jedoch nur Tiere erlegen, auf die
 eine Nachjagd durchgeführt wird.
 3 Das Amt regelt die übrigen Einzelheiten der Nachjagden.
-8
-
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
-
 Art. 13
-
-922.15
-
 Jagd auf Wildschweine im Gebirge
-
-1 Das
-
 Patent D berechtigt den Inhaber, Wildschweine in den vom Amt
 festgelegten Wildsektoren in den Gebirgsgegenden zu erlegen.
 2 Diese Jagd ist gestattet:
-– vom 1. September bis zum Montag des eidgenössischen Buss- und
+1 Das
+
+8
+
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
+
+922.15
+
+–
+
+vom 1. September bis zum Montag des eidgenössischen Buss- und
 Bettages nur ausserhalb des Waldes und danach bis zum 31. Dezember,
 mit Ausnahme der Freitage in den Monaten November und Dezember.
 3 Es sind nur die Ansitzjagd und die Treibjagd gestattet.
@@ -437,7 +439,11 @@ werden. Der Einsatz von Schweisshunden für die Nachsuche von
 angeschossenem Wild ist gestattet.
 5 Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
 Art. 14
+
 Jagd auf Wildschweine im Flachland
+
+1 Das
+
 Patent D berechtigt den Inhaber, Wildschweine im Flachland zu
 erlegen.
 2 Diese Jagd ist gestattet:
@@ -452,8 +458,6 @@ Forstwirtschaft diese Jagd bis Ende Februar verlängern.
 verboten. Für die Treibjagd auf Wildschweine ist der Kugelschuss mit der
 Waffe mit gezogenem Lauf ab dem 1. November gestattet.
 4 Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
-1 Das
-
 Art. 15
 
 Jagd auf Wildschweine im Wasser- und Zugvogelreservat
@@ -464,17 +468,20 @@ die Jagd auf Wildschweine gestattet.
 2 Diese Jagd ist gestattet:
 – vom 15. Oktober bis zum 31. Dezember, mit der Möglichkeit, die Jagd
 am 15. Dezember zu schliessen, wenn das Amt die Regulierung als
-9
-
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
-
-922.15
-
 genügend betrachtet, ausser an Dienstagen und Freitagen im Monat
 Oktober und an Freitagen in den Monaten November und Dezember. 1)
 3 Diese Jagd steht nur Jägern offen, die Inhaber des Patentes D für die
 laufende Jagdsaison sind.
-4 Nur die Jagd im Ansitz ist erlaubt; sie darf nur von den bewilligten
+
+9
+
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
+
+922.15
+
+4 Nur
+
+die Jagd im Ansitz ist erlaubt; sie darf nur von den bewilligten
 mobilen Hochsitzen des Typs «Leiter-Sitz» aus ausgeführt werden.
 5 Um die Auswirkung der Kirrung auf die seltene und sensible Vegetation
 des Moors zu reduzieren, wird die Anzahl und der Standort der mobilen
@@ -496,16 +503,13 @@ für die Nachsuche von angeschossenem Wild.
 10 Der Abschuss der Bachen, die gestreifte Frischlinge führen, ist verboten.
 1) Verlängert
 
-bis 31.1.2015 durch die Verordnung vom 15.1.2015 (ASF
-
 2015_003).
 
+bis 31.1.2015 durch die Verordnung vom 15.1.2015 (ASF
+
 Art. 16
-
 Jagd auf Federwild im Flachland
-
 1 Das Patent E berechtigt den Inhaber im Flachland zu jagen:
-
 a) Stockenten, Krickenten, Tafelenten, Reiherenten, Haubentaucher,
 Blässhühner, Kormorane,
 – vom Montag des eidgenössischen Buss- und Bettages bis zum 15.
@@ -516,17 +520,19 @@ b) Waldschnepfen,
 – vom 15. Oktober bis 14. Dezember, mit Ausnahme der Dienstage
 und der Freitage im Monat Oktober und der Freitage in den
 Monaten November und Dezember.
+Es ist verboten, mehr als zwei Schnepfen pro Tag zu erlegen.
+2 Ab dem 1. November darf das Wasserwild nur an folgenden Orten erlegt
+werden:
+
 10
 
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
 
 922.15
 
-Es ist verboten, mehr als zwei Schnepfen pro Tag zu erlegen.
-2 Ab dem 1. November darf das Wasserwild nur an folgenden Orten erlegt
+–
 
-werden:
-– auf folgenden Wasserläufen, mit Ausnahme ihrer Zuflüsse und der
+auf folgenden Wasserläufen, mit Ausnahme ihrer Zuflüsse und der
 Abschnitte, die sich in Wildschutzgebieten befinden: Saane, Glane,
 Neirigue, Sionge, Sonnaz, Bibera (mit den Kanälen von Fräschels und
 Galmiz), Broye, Broyekanal, Arbogne (nur auf dem Gebiet von
@@ -558,32 +564,41 @@ Neuenburgersee Wasserwild vom Schiff aus in den Grenzen, die vom
 Konkordat über die Jagd auf dem Neuenburgersee festgesetzt wurden, zu
 erlegen.
 Art. 18
-
 Jagd auf dem Murtensee
-
 Das Patent G berechtigt den Inhaber, vom 1. Oktober bis 31. Januar auf
 dem Murtensee Wasserwild vom Schiff aus in den Grenzen, die vom
 Konkordat über die Jagd auf dem Murtensee festgesetzt wurden, zu erlegen.
-
-11
-
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
-
-922.15
-
 2. HUNDEPROBEN
 Art. 19
 Unter den Bedingungen nach Artikel 28 JaAusR sind die Hundeproben
 erlaubt:
-– vom 1. September bis zum Montag des eidgenössischen Buss- und
+11
+
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
+
+–
+
+922.15
+
+vom 1. September bis zum Montag des eidgenössischen Buss- und
 Bettages, ausser an Dienstagen und Freitagen.
+
 3. KONTROLLE DES ERLEGTEN WILDES
 Art. 20
+
 Kontrollformulare und Kontrollmarken
+
 1 Mit dem Patent A wird entsprechend den bezahlten Taxen abgegeben:
-– eine Kontrollmarke (Gelenkband) für die Gämse.
+
+–
+
+eine Kontrollmarke (Gelenkband) für die Gämse.
+
 2 Mit dem Patent B werden entsprechend den bezahlten Taxen abgegeben:
-– eine oder zwei Kontrollmarken (Gelenkband) für das Reh von 13 kg
+
+–
+
+eine oder zwei Kontrollmarken (Gelenkband) für das Reh von 13 kg
 oder mehr;
 – eine Kontrollmarke (Gelenkband) für das Reh von weniger als 13 kg.
 3 Mit dem Patent für die Hirschjagd wird abgegeben:
@@ -609,19 +624,17 @@ Jährlings beträgt diese Entschädigung 100 Franken; die Trophäe wird
 beschlagnahmt;
 – 200 Franken für eine führende Gämsgeiss;
 – 300 Franken für eine führende Hirschkuh;
+– 200 Franken für eine führende Rehgeiss;
+– 150 Franken für ein Reh von 13 kg oder mehr anstatt eines Rehs von
+weniger als 13 kg oder für einen Rehbock anstatt einer Rehgeiss oder
+umgekehrt; die Trophäe des Rehbocks wird beschlagnahmt.
+
 12
 
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
 
 922.15
 
-–
-–
-
-200 Franken für eine führende Rehgeiss;
-150 Franken für ein Reh von 13 kg oder mehr anstatt eines Rehs von
-weniger als 13 kg oder für einen Rehbock anstatt einer Rehgeiss oder
-umgekehrt; die Trophäe des Rehbocks wird beschlagnahmt.
 Jeder unter Missachtung des Abschussplanes erlegte Hirsch hat die
 Beschlagnahmung des Tieres zur Folge.
 2 Wird eine Bache, die gestreifte Frischlinge führt, oder ein Tier mit einem
@@ -639,9 +652,7 @@ wird beschlagnahmt.
 Abschüssen bei den Nachjagden zu bezahlen sind.
 4. STRAF- UND SCHLUSSBESTIMMUNGEN
 Art. 22
-
 Übertretungen
-
 Widerhandlungen gegen die Bestimmungen dieser Verordnung gelten als
 Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG.
 Art. 23
@@ -660,19 +671,20 @@ b) Ausübung der Jagd
 Das Reglement vom 20. Juni 2000 über die Ausübung der Jagd (SGF
 922.14) wird wie folgt geändert:
 ...
-13
-
-Ausübung der Jagd in den Jahren 2012, 2013 und 2014 – V
-
 Art. 25
-
-922.15
 
 Aufhebung bisherigen Rechts
 
 Die Verordnung vom 15. Juni 2009 über die Ausübung der Jagd in den
 Jahren 2009, 2010 und 2011 (SGF 922.15) wird aufgehoben.
+
+13
+
+Ausübung der Jagd in den Jahren 2012 bis 2015 – V
+
 Art. 26
+
+922.15
 
 Inkrafttreten
 
