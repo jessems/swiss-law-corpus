@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.626"
 title: "Verordnung über den Weiterbildungsstudiengang «Master of Advanced Studies in Real Estate» an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/133310/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/133313/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23754"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ werden.
 3 Pro Studiengang werden maximal 45 Studierende zugelassen.
 4 Die Studienkommission erlässt eine Richtlinie, welche das Aufnahmeverfahren regelt.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 1
 
@@ -118,7 +118,7 @@ g. Antrag an die Fakultät zur Verleihung des Titels «Master of Advanced Studie
 mit der Präsidentin oder dem Präsidenten des Leitenden Ausschusses
 vertritt sie oder er den Studiengang nach aussen.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 3
 
@@ -192,7 +192,7 @@ werden. Die Wiederholung muss innert eines Monats ab Kenntnis des
 Nichtbestehens am nächstmöglichen Termin stattfinden. Ansonsten
 gilt er als definitiv nicht bestanden.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 5
 
@@ -226,15 +226,10 @@ eines Leistungsnachweises unabgemeldet fern, gilt der Leistungsnachweis als nich
 
 Benotung
 
-§ 15. 1 Die Leistungsnachweise sowie die Abschlussarbeit werden
-mit den Noten 1–6 bewertet. Viertelnoten sind zulässig. Noten unter 4
-sind ungenügend. Nicht benotete Leistungsnachweise werden mit dem
-Prädikat «bestanden» oder «nicht bestanden» bewertet.
+§ 15.3 1 Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind
+zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
 2 Die Schlussnote errechnet sich aus dem gewichteten Mittel der
 Einzelnoten.
-3 Die Schlussnote bestimmt das Prädikat wie folgt: ab 5,5 summa
-cum laude (hervorragend); ab 5 magna cum laude (gut); ab 4,5 cum
-laude (befriedigend); ab 4 rite (ausreichend).
 
 Betrugshandlungen
 
@@ -242,16 +237,14 @@ Betrugshandlungen
 unerlaubter Hilfsmittel, bei Plagiaten oder bei unrichtigen oder unvollständigen Angaben zur Zulassung, erklärt die Studiengangleitung den
 Leistungsnachweis oder die entsprechende Arbeit als nicht bestanden
 oder einen ausgestellten Ausweis als ungültig.
-
+2 Wurde aufgrund des ungültig erklärten Leistungsnachweises oder
+der Abschlussarbeit ein Titel gemäss § 1 verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällig bereits ausgestellte
+Urkunden werden eingezogen.
 6
 
 Master of Advanced Studies in Real Estate
 
 415.626
-
-2 Wurde aufgrund des ungültig erklärten Leistungsnachweises oder
-der Abschlussarbeit ein Titel gemäss § 1 verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällig bereits ausgestellte
-Urkunden werden eingezogen.
 
 IV. Abschluss
 § 17. 1 Der Titel eines «Master of Advanced Studies UZH in Real Titel «Master
@@ -278,19 +271,18 @@ des Studiengangs abgegebenen Lehrmittel sämtliche Gebühren eingeschlossen. Spe
 und Verpflegung sind nicht berücksichtigt.
 5 Die Rechnungsführung richtet sich nach dem Finanzreglement
 der Universität Zürich2.
+§ 19. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von Rücktritt
+zehn Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei
+einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Leitende Ausschuss.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 7
 
 415.626
-Rücktritt
 
 Master of Advanced Studies in Real Estate
 
-§ 19. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von
-zehn Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei
-einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Leitende Ausschuss.
 2 Kursgebühren für den Besuch von einzelnen Modulen oder Teilen
 davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
 
@@ -300,9 +292,11 @@ VI. Schlussbestimmung
 Inkrafttreten
 
 1
-2
-
-8
 
 OS 65, 226.
 LS 415.112.
+3 Fassung gemäss URB vom 7. April 2015 (OS 70, 231; ABl 2015-04-24). In
+Kraft seit 1. Juli 2015.
+2
+
+8
