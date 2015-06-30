@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/733"
 title: "Ordinanza del 23 ottobre 2013 sui sistemi d'informazione nel campo dell'agricoltura (OSIAgr)"
 short: "OSIAgr"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20140101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sui sistemi d’informazione nel campo dell’agricoltura
 (OSIAgr)
-del 23 ottobre 2013 (Stato 1° gennaio 2014)
+del 23 ottobre 2013 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 165c capoverso 3 lettera d, 165g, 177 capoverso 1,
@@ -78,7 +78,7 @@ RS 916.40
 
 919.117.71
 
-Agricoltura
+Esecuzione della legge sull’agricoltura
 
 Sezione 2:
 Sistema d’informazione per i dati su aziende, strutture e contributi
@@ -258,7 +258,7 @@ RS 910.15
 919.117.71
 Art. 8
 
-Agricoltura
+Esecuzione della legge sull’agricoltura
 
 Termini per la registrazione dei dati
 
@@ -383,7 +383,51 @@ Collegamento ad altri sistemi d’informazione
 I dati di cui all’articolo 14 lettera a possono essere acquisiti da AGIS.
 
 Sezione 6: Altri sistemi d’informazione
-Art. 17 a 195
+Art. 17
+
+Sistema d’informazione su progetti nell’ambito delle migliorie
+fondiarie e del credito agricolo
+
+1 L’UFAG gestisce un sistema d’informazione su progetti nell’ambito delle miglio-
+
+rie fondiarie e del credito agricolo (eMapis). Tale sistema viene utilizzato dalle
+autorità preposte all’esecuzione per la concessione di aiuti finanziari nell’ambito
+delle misure sociali collaterali (titolo quarto LAgr) e dei miglioramenti strutturali
+(titolo quinto LAgr).
+
+5
+
+919.117.71
+
+Esecuzione della legge sull’agricoltura
+
+2 EMapis contiene:
+
+a.
+
+le indicazioni sul richiedente;
+
+b.
+
+i dati aziendali e sul progetto;
+
+c.
+
+i dati finanziari, in particolare il calcolo del sostegno e il rispettivo importo.
+
+Art. 18
+
+Acquisizione dei dati delle domande per eMapis
+
+1 I Cantoni rilevano i dati di cui all’articolo 17 capoverso 2.
+2 Essi registrano i dati direttamente in eMapis.
+
+Art. 19
+
+Collegamento di eMapis ad altri sistemi d’informazione
+
+Per la verifica dei dati di cui all’articolo 17 capoverso 2 lettere a e b possono essere
+utilizzati dati provenienti da AGIS.
 Art. 20
 
 Portale Internet Agate
@@ -394,16 +438,8 @@ utenti dei sistemi d’informazione ad esso collegati.
 2 Il portale Internet Agate contiene i seguenti dati degli utenti:
 
 a.
-5
 
 i numeri d’identificazione di cui all’allegato 4 numero 1;
-Entrano in vigore il 1° lug. 2015.
-
-5
-
-919.117.71
-
-Agricoltura
 
 b.
 
@@ -447,6 +483,13 @@ Sistema di supporto decisionale
 
 gare i dati dei sistemi d’informazione di cui alla presente ordinanza nonché ad
 elaborare modelli e approntare informazioni.
+
+6
+
+Sistemi d’informazione nel campo dell’agricoltura. O
+
+919.117.71
+
 2 L’UFAG utilizza Astat per svolgere i propri compiti, in particolare per:
 
 a.
@@ -491,13 +534,7 @@ proprie istruzioni a disposizione in linea.
 
 di dati o questionari propri, i loro contenuti devono essere conformi alle indicazioni
 dell’UFAG.
-6
-
-Sistemi d’informazione nel campo dell’agricoltura. O
-
 Art. 25
-
-919.117.71
 
 Qualità e rettifica dei dati
 
@@ -521,8 +558,17 @@ della formazione e della ricerca, l’Ufficio federale dell’informatica e dell
 e all’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) nello sviluppo dei sistemi. Essi mettono a disposizione le necessarie infrastrutture e sono
 responsabili del funzionamento sicuro dei sistemi d’informazione e del Servizio di
 calcolo dei contributi (SCC) di cui all’articolo 114 dell’ordinanza del 23 ottobre
-20136 sui pagamenti diretti (OPD).
+20135 sui pagamenti diretti (OPD).
+5
+
+RS 910.13
+
+7
+
+919.117.71
 Art. 27
+
+Esecuzione della legge sull’agricoltura
 
 Pubblicazione di dati
 
@@ -551,18 +597,8 @@ all’allegato 3.
 
 sistemi d’informazione nel campo dell’agricoltura di cui all’articolo 1 lettere a–d
 possono rendere accessibili o comunicare dati non particolarmente degni di protezione solo se previsto dal diritto federale o da un accordo internazionale.
-6
-
-RS 910.13
-
-7
-
-919.117.71
-
-Agricoltura
-
 7 Per la pubblicazione dei dati sui controlli di cui all’articolo 6 lettere d ed e provenienti dai settori della sicurezza alimentare, della salute degli animali e della protezione degli animali, di competenza dell’USAV, si applicano gli articoli 15–17
-dell’ordinanza del 29 ottobre 20087 concernente il Sistema d’informazione per il
+dell’ordinanza del 29 ottobre 20086 concernente il Sistema d’informazione per il
 Servizio veterinario pubblico.
 
 Art. 28
@@ -589,19 +625,28 @@ responsabile dell’acquisizione per 20 anni dopo la liquidazione.
 5 Se l’UFAG non è competente per l’archiviazione dei dati, prima di distruggerli
 
 deve offrirli all’Archivio federale.
+6
+
+8
+
+RS 916.408
+
+Sistemi d’informazione nel campo dell’agricoltura. O
+
+919.117.71
 
 Sezione 8: Disposizioni finali
 Art. 29
 
 Abrogazione di un altro atto normativo
 
-L’ordinanza del 7 dicembre 19988 sui dati agricoli è abrogata.
+L’ordinanza del 7 dicembre 19987 sui dati agricoli è abrogata.
 Art. 30
 
 Modifica di altri atti normativi
 
 Le ordinanze seguenti sono modificate come segue:
-... 9
+... 8
 Art. 31
 
 Disposizioni transitorie
@@ -611,39 +656,31 @@ Disposizioni transitorie
 è il 30 settembre 2014.
 2 I dati di cui all’articolo 11 capoversi 2 e 3 devono essere acquisiti dal momento
 
-della realizzazione dei modelli di geodati da parte del rispettivo Cantone conformemente all’ordinanza del 21 maggio 2008 (OGI)10 sulla geoinformazione, ma al più
+della realizzazione dei modelli di geodati da parte del rispettivo Cantone conformemente all’ordinanza del 21 maggio 2008 (OGI)9 sulla geoinformazione, ma al più
 tardi entro il 1° giugno 2017.
-7
-8
-
-9
-10
-
-8
-
-RS 916.408
-[RU 1999 540, 2000 1492, 2001 3554, 2003 3687 all. n. II 5 4963, 2006 897, 2007 141
-art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 all. 2 n. 9 5453 all. 2 n. II 5, 2012
-6859 all. n. 3]
-Le mod. possono essere consultate alla RU 2013 4009.
-RS 510.620
-
-Sistemi d’informazione nel campo dell’agricoltura. O
-
 Art. 32
-
-919.117.71
 
 Entrata in vigore
 
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2014.
 2 Gli articoli 17–19 entrano in vigore il 1° luglio 2015.
 
+7
+
+8
+9
+
+[RU 1999 540, 2000 1492, 2001 3554, 2003 3687 all. n. II 5 4963, 2006 897, 2007 141
+art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 all. 2 n. 9 5453 all. 2 n. II 5, 2012
+6859 all. n. 3]
+Le mod. possono essere consultate alla RU 2013 4009.
+RS 510.620
+
 9
 
 919.117.71
 
-Agricoltura
+Esecuzione della legge sull’agricoltura
 
 Allegato 1
 (art. 2, 6 lett. a–c, 13, 14 lett. a, 27 cpv. 5)
@@ -763,7 +800,7 @@ Informazioni sugli animali
 
 Animali tenuti per categoria di animali (per classe di età o di peso), inclusi
 api e animali acquatici (effettivo medio ed effettivi del giorno di riferimento
-secondo l’articolo 108 dell’OPD11)
+secondo l’articolo 108 dell’OPD10)
 
 2.2.2
 
@@ -833,7 +870,7 @@ riduzione secondo l’OPD
 
 Restituzioni e versamenti di contributi degli anni precedenti in franchi
 
-11
+10
 
 RS 910.13
 
@@ -841,7 +878,7 @@ RS 910.13
 
 919.117.71
 
-Agricoltura
+Esecuzione della legge sull’agricoltura
 
 Allegato 2
 (art. 6 lett. d–f, 27 cpv. 5)
@@ -849,7 +886,7 @@ Allegato 2
 Dati sui controlli
 1
 
-Dati di base del controllo nel campo d’applicazione dell’OCoC12
+Dati di base del controllo nel campo d’applicazione dell’OCoC11
 
 1.1
 
@@ -929,7 +966,7 @@ Categorie interessate dalla riduzione, a seconda del tipo di riduzione
 
 Riduzione in franchi o in punti
 
-12
+11
 
 12
 
@@ -944,11 +981,11 @@ Allegato 3
 Geodati
 1
 
-Geodati sui limiti delle zone agricole e sulle zone declive secondo l’allegato 1 dell’OGI13
+Geodati sui limiti delle zone agricole e sulle zone declive secondo l’allegato 1 dell’OGI12
 
 1.1
 
-Limiti delle zone agricole di cui all’ordinanza del 7 dicembre 199814 sulle
+Limiti delle zone agricole di cui all’ordinanza del 7 dicembre 199813 sulle
 zone agricole (149.1)
 
 1.2
@@ -1028,8 +1065,8 @@ topografia
 
 Carta del rischio d’erosione
 
+12
 13
-14
 
 RS 510.620
 RS 912.1
@@ -1038,7 +1075,7 @@ RS 912.1
 
 919.117.71
 
-Agricoltura
+Esecuzione della legge sull’agricoltura
 
 Allegato 4
 (art. 20 cpv. 2)

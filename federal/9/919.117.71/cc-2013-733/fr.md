@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/733"
 title: "Ordonnance du 23 octobre 2013 sur les systèmes d'information dans le domaine de l'agriculture (OSIAgr)"
 short: "OSIAgr"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20140101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/733/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-733-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de l’agriculture
 919.117.71
 
 (OSIAgr)
-du 23 octobre 2013 (Etat le 1er janvier 2014)
+du 23 octobre 2013 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 165c, al. 3, let. d, 165g, 177, al. 1, 181, al. 1bis, et 185, al. 2, de la loi
@@ -406,13 +406,46 @@ Les données visées à l’art. 14, let. a, peuvent être obtenues à partir de
 
 919.117.71
 
-Section 6
-
 Exécution de la loi sur l’agriculture
+
+Section 6
 
 Autres systèmes d’information
 
-Art. 17 à 195
+Art. 17
+
+Système d’information sur les projets d’améliorations foncières
+et de crédits agricoles
+
+1 L’OFAG exploite un système d’information sur les projets d’améliorations fonciè-
+
+res et de crédits agricoles (eMapis). Ce système sert aux autorités chargées de l’exécution à octroyer des aides financières dans le domaine des mesures d’accompagnement social (titre 4 LAgr) et des améliorations des structures (titre 5 LAgr).
+2 Le système eMAPIS comprend les données suivantes:
+
+a.
+
+données sur le requérant;
+
+b.
+
+données sur l’exploitation et données liées au projet;
+
+c.
+
+données financières, notamment le calcul du soutien et son montant.
+
+Art. 18
+
+Acquisition des données relatives aux demandes pour eMapis
+
+1 Les cantons relèvent les données visées à l’art. 17, al. 2.
+2 Ils saisissent les données directement dans eMapis.
+
+Art. 19
+
+Couplage d’eMapis et d’autres systèmes d’information
+
+Pour la vérification des données visées à l’art. 17, al. 2, let. a et b, les données peuvent être obtenues à partir de SIPA.
 Art. 20
 
 Portail Internet Agate
@@ -453,7 +486,13 @@ Acquisition des données pour Agate
 Les données qui ne peuvent pas être obtenues à partir de SIPA doivent être saisies
 par l’utilisateur directement dans le portail Internet Agate.
 
+6
+
+Systèmes d’information dans le domaine de l’agriculture. O
+
 Art. 22
+
+919.117.71
 
 Couplage d’Agate et d’autres systèmes d’information
 
@@ -471,10 +510,6 @@ plage des données issues des systèmes d’information mentionnés dans la pré
 ordonnance ainsi qu’à la modélisation et à la mise à disposition d’informations.
 2 L’OFAG utilise Astat pour l’accomplissement de ses tâches, notamment pour:
 
-5
-
-6
-
 a.
 
 assurer l’exécution de la LAgr et vérifier l’efficacité des mesures;
@@ -490,12 +525,6 @@ soutenir le développement de la politique agricole;
 d.
 
 faciliter l’établissement de statistiques et de publications.
-
-Entrent en vigueur le 1er juil. 2015.
-
-Systèmes d’information dans le domaine de l’agriculture. O
-
-919.117.71
 
 Section 7
 
@@ -538,6 +567,13 @@ données à les rectifier si la qualité de ces dernières est insuffisante.
 
 tion veillent à rectifier suffisamment tôt les données erronées pendant la période de
 traitement en cours.
+
+7
+
+919.117.71
+
+Exécution de la loi sur l’agriculture
+
 Art. 26
 
 Développement et exploitation des systèmes et responsabilités
@@ -553,7 +589,7 @@ de la formation et de la recherche, l’Office fédéral de l’informatique et 
 fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) pour ce qui est
 des exigences techniques liées au développement des systèmes. Ils mettent à disposition l’infrastructure nécessaire et sont responsables de la sécurité de l’exploitation
 des systèmes d’information et du service de calcul des contributions (SCC) visé à
-l’art. 114 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)6.
+l’art. 114 de l’ordonnance du 23 octobre 2013 sur les paiements directs (OPD)5.
 Art. 27
 1 L’OFAG
 
@@ -564,16 +600,6 @@ public.
 2 L’OFAG peut transmettre les données visées aux art. 2, 6, let. a à d, 10 et 14 de la
 
 présente ordonnance sous forme pseudonymisée à des hautes écoles situées en
-6
-
-RS 910.13
-
-7
-
-919.117.71
-
-Exécution de la loi sur l’agriculture
-
 Suisse et à leurs stations de recherche à des fins d’étude, de recherche, d’évaluation
 et de monitoring au sens de l’art. 185, al. 1bis et 1ter LAgr. La transmission de données à des tiers est possible si ces derniers travaillent sous mandat de l’OFAG.
 3 L’OFAG peut, sur demande, transmettre les données sur les adresses ou les coor-
@@ -600,8 +626,20 @@ sensibles si cela est prévu dans le droit fédéral ou dans un accord internati
 appartenant aux domaines de la sécurité des aliments, de la santé des animaux et de
 la protection des animaux, pour lesquels l’OSAV est compétent, les art. 15 à 17 de
 l’ordonnance du 29 octobre 2008 concernant le Système d’information du Service
-vétérinaire public7 s’appliquent.
+vétérinaire public6 s’appliquent.
+5
+6
+
+8
+
+RS 910.13
+RS 916.408
+
+Systèmes d’information dans le domaine de l’agriculture. O
+
 Art. 28
+
+919.117.71
 
 Conservation et destruction des données
 
@@ -628,14 +666,6 @@ l’al. 2.
 
 si l’OFAG n’est pas lui-même responsable de leur archivage.
 
-7
-
-8
-
-RS 916.408
-
-Systèmes d’information dans le domaine de l’agriculture. O
-
 Section 8
 
 Dispositions finales
@@ -644,15 +674,12 @@ Art. 29
 
 Abrogation d’un autre acte
 
-919.117.71
-
-L’ordonnance du 7 décembre 1998 sur les données agricoles8 est abrogée.
+L’ordonnance du 7 décembre 1998 sur les données agricoles7 est abrogée.
 Art. 30
 
 Modification d’autres actes
 
-Les ordonnances suivantes sont modifiées comme suit:
-…9
+…8
 Art. 31
 
 Dispositions transitoires
@@ -663,8 +690,8 @@ est fixé au 30 septembre 2014.
 2 Les données visées aux art. 11, al. 2 et 3, doivent être acquises à partir de la date de
 
 la mise en œuvre des modèles de géodonnées dans chaque canton conformément à
-l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)10, mais au plus tard le
-1er juin 2017.
+l’ordonnance du 21 mai 2008 sur la géoinformation (OGéo)9, mais au plus tard le 1er
+juin 2017.
 Art. 32
 
 Entrée en vigueur
@@ -672,10 +699,10 @@ Entrée en vigueur
 1 La présente ordonnance entre en vigueur le 1er janvier 2014, sous réserve de l’al. 2.
 2 Les art. 17 à 19 entrent en vigueur le 1er juillet 2015.
 
-8
+7
 
+8
 9
-10
 
 [RO 1999 540, 2000 1492, 2001 3554, 2003 3687 annexe ch. II 5 4963, 2006 897,
 2007 141 art. 12 6443, 2008 3857, 2010 2551 5885, 2011 5297 annexe 2 ch. 9
@@ -810,7 +837,7 @@ Informations sur les animaux
 
 Animaux gardés par catégorie d’animaux (selon les classes d’âge ou de
 poids), y compris abeilles et animaux aquatiques (effectif moyen et effectifs
-le jour de référence conformément à l’art. 108 OPD11)
+le jour de référence conformément à l’art. 108 OPD10)
 
 2.2.2
 
@@ -882,7 +909,7 @@ réduction en vertu de l’OPD
 Demandes de restitution et versements supplémentaires de contributions des
 années précédentes en francs
 
-11
+10
 
 RS 910.13
 
@@ -896,10 +923,11 @@ Annexe 2
 (art. 6, let. d à f, et 27, al. 5)
 
 Données de contrôle
+
 1
 
 Données de base des contrôles relevant du champ d’application de
-l’OCCEA12
+l’OCCEA11
 
 1.1
 
@@ -976,7 +1004,7 @@ Catégories concernées par la réduction, selon le type de réduction
 
 Réduction en CHF ou en points
 
-12
+11
 
 12
 
@@ -989,15 +1017,16 @@ Annexe 3
 (art. 10 et 27, al. 5)
 
 Géodonnées
+
 1
 
 Géodonnées sur les limites de zones agricoles et sur les terrains en pente
-selon l’annexe 1 de l’OGéo13 et les modèles de géodonnées minimaux
+selon l’annexe 1 de l’OGéo12 et les modèles de géodonnées minimaux
 
 1.1
 
 Limites de zones agricoles en vertu de l’ordonnance du 7 décembre 1998 sur
-les zones agricoles14 (149.1)
+les zones agricoles13 (149.1)
 
 1.2
 
@@ -1077,8 +1106,8 @@ topographie
 
 Carte des risques d’érosion
 
+12
 13
-14
 
 RS 510.620
 RS 912.1
@@ -1093,6 +1122,7 @@ Annexe 4
 (art. 20, al. 2)
 
 Données d’utilisateur dans Agate
+
 1
 
 Numéros d’identification
