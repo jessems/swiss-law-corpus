@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.1"
 title: "Justizgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/29836/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/29839/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6238"
 format: "pdf"
 ---
@@ -46,9 +46,7 @@ bleibt vorbehalten.
 3 Das Verwaltungs- und das Verwaltungsgerichtsverfahren richtet sich nach
 dem Gesetz über die Verwaltungsrechtspflege.
 Art. 2
-
 b) Kantonales Zivil- und Strafrecht
-
 Die Zivilprozess-, Strafprozess- und Jugendstrafprozessordnung sowie
 dieses Gesetz finden auch auf das Zivil- und Strafrecht des Kantons sowie
 1
@@ -65,13 +63,13 @@ Gerichtsbehörden
 
 1 Die Zivilrechtspflege wird ausgeübt:
 
-a) von den Friedensgerichten;
+a) …
 b) von den Schlichtungsbehörden in Miet- und Pachtangelegenheiten und
 im Bereich der Gleichstellung von Frau und Mann;
-c) von den Zivilgerichten und den Arbeits- und Mietgerichten;
+c) von den Friedensgerichten, den Zivilgerichten und den Arbeits- und
+Mietgerichten;
 d) vom Kantonsgericht.
 2 Die Strafrechtspflege wird ausgeübt:
-
 a) von den Oberamtspersonen;
 b) von der Staatsanwaltschaft;
 c) vom Zwangsmassnahmengericht;
@@ -90,39 +88,35 @@ Amt der Richterinnen und Richter
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 4
-
 Begriffe
-
 1 Richterinnen und Richter sind Personen, die alleine oder im Kollegium
-
 über richterliche Entscheidbefugnisse verfügen; zu diesen Personen
-gehören auch die Beisitzenden und die Staatsanwältinnen und
-Staatsanwälte.
+
 2
 
 130.1
 
 Justizgesetz
 
+gehören auch die Beisitzenden und die Staatsanwältinnen und
+Staatsanwälte.
 2 Berufsrichterinnen und Berufsrichter sind Personen, die ihr Amt in einem
-
 Anstellungsverhältnis mit Voll- oder Teilpensum ausüben.
-
 3 Die besondere Stellung der Oberamtspersonen bleibt vorbehalten.
-
 Art. 5
 
 Unabhängigkeit
 
 1 Die Unabhängigkeit der richterlichen Gewalt ist gewährleistet.
 2 Die Gerichtsbehörden sind bei der Ausübung ihres Amtes nur dem Recht
-verpflichtet.
 
+verpflichtet.
 Art. 6
 
 Amtsdauer und Altersgrenze
 
 1 Richterinnen und Richter werden auf unbestimmte Zeit gewählt.
+2
 
 Berufsrichterinnen und Berufsrichter scheiden am Ende des
 Kalenderjahres, in dem sie das 65. Altersjahr vollendet haben, aus ihrem
@@ -131,92 +125,101 @@ Kalenderjahres, in dem sie das 70. Altersjahr vollendet haben. Der Justizrat
 kann für einzelne Verfahren Ausnahmen gewähren, insbesondere um einer
 Richterin oder einem Richter den Abschluss eines umfangreichen
 Verfahrens zu ermöglichen.
-
-2
-
 3 Die Abberufung (Art. 107 ff.) bleibt vorbehalten.
-
 Art. 7
 
 Wohnsitzpflicht
 
 1 Richterinnen und Richter haben ihren Wohnsitz im Kanton.
-2 Die Beisitzenden haben ihren Wohnsitz im betreffenden Gerichtskreis.
+2 Die Beisitzenden haben ihren Wohnsitz im betreffenden Gerichtskreis;
+ausgenommen sind die Beisitzenden der Friedensgerichte.
 3 Der Justizrat kann befristete Abweichungen von dieser Regel gestatten,
-
 sofern dadurch der Verwaltung des Gerichtswesens kein Nachteil entsteht.
 
 Art. 8
+
 Stellung
+
 Berufsrichterinnen und Berufsrichter unterstehen der Gesetzgebung über
 das Staatspersonal; abweichende Bestimmungen dieses Gesetzes oder
 andere besondere Vorschriften bleiben vorbehalten.
-2. KAPITEL
-Wahl
-Art. 9
 
-Wählbarkeit
-a) Im Allgemeinen
-
-1 Als Richterinnen und Richter sind Personen wählbar:
-
-a) die in kantonalen Angelegenheiten stimmberechtigt sind oder
-ausländische Staatsangehörige mit Niederlassungsbewilligung sind;
 3
 
 130.1
 
 Justizgesetz
 
+2. KAPITEL
+Wahl
+Art. 9
+
+Wählbarkeit
+a) Im Allgemeinen
+1 Als Richterinnen und Richter sind Personen wählbar:
+a) die in kantonalen Angelegenheiten stimmberechtigt sind oder
+ausländische Staatsangehörige mit Niederlassungsbewilligung sind;
 b) gegen die keine Verlustscheine bestehen;
 c) die nicht strafrechtlich verurteilt wurden wegen Handlungen, die mit
 dem richterlichen Amt nicht vereinbar sind.
 2 Die ausländischen Staatsangehörigen müssen zudem seit mindestens fünf
 Jahren Wohnsitz im Kanton haben.
 3 Die Artikel 16 und 17 bleiben vorbehalten.
-
 Art. 10
 
 b) Ausbildung
+
+1
 
 Berufsrichterinnen und -richter sind entweder im Besitz eines
 Anwaltspatentes oder sie sind im Besitz eines Lizentiates oder Masters der
 Rechtswissenschaften. Sie weisen sich über genügende praktische
 Kenntnisse zur Ausübung des vorgesehenen Amtes aus.
-1
-
 2…
+Art. 10a
 
+Gerichtsunabhängige Richterinnen und Richter
+
+1 Der Grosse Rat kann Berufsrichterinnen und Berufsrichter wählen, die je
+
+nach Bedarf bei den erstinstanzlichen Behörden eingesetzt werden.
+2 Über den Einsatz dieser Richterinnen und Richter entscheidet der Justizrat
+auf Antrag der betroffenen Gerichtsbehörden und nach Stellungnahme des
+Kantonsgerichts.
 Art. 11
 
 Verfahren
 a) Grundsätze
-Richterinnen und Richter werden nach einer Ausschreibung
+Richterinnen und Richter werden nach einer Ausschreibung auf
 Stellungnahme des Justizrats vom Grossen Rat gewählt.
 Art. 12
 
-auf
-
 b) Aufgaben des Justizrats
+
+1
 
 Der Justizrat organisiert die Ausschreibung, überprüft die
 Wählbarkeitsvoraussetzungen und begutachtet die Bewerbungen zuhanden
 des Grossen Rats.
+
+4
+
+130.1
+
+Justizgesetz
+
 2 Bei der Begutachtung der Bewerbungen stützt sich der Justizrat auf die
+
 Ausbildung, die berufliche Erfahrung und die persönlichen Qualitäten der
 Kandidatinnen und Kandidaten.
 3 Er leitet die Bewerbungsunterlagen an den Grossen Rat weiter; dieser
 unterbreitet sie seiner Justizkommission zur Stellungnahme.
-1
-
 Art. 13
 c) Verfahren vor dem Grossen Rat
-Die Richterinnen und Richter werden aus den Bewerberinnen und
+1 Die Richterinnen und Richter werden aus den Bewerberinnen und
 Bewerbern in Einzelwahl gewählt.
 2 Die Wahlen werden von der Justizkommission des Grossen Rats
 vorbereitet.
-1
-
 Art. 14
 
 d) Eid oder feierliches Versprechen
@@ -225,23 +228,12 @@ d) Eid oder feierliches Versprechen
 
 den Eid oder geben vor ihm das feierliche Versprechen ab, ihr Amt getreu
 auszuüben.
-
-4
-
-130.1
-
-Justizgesetz
-
 2 Die Wahl wird hinfällig, wenn die gewählte Person den Eid oder das
-
 feierliche Versprechen verweigert.
-
 3. KAPITEL
 Unvereinbarkeit
 Art. 15
-
 Gewaltenteilung
-
 Berufsrichterinnen und -richter können nicht Mitglied des Staatsrats oder
 des Grossen Rats oder Oberamtsperson sein.
 Art. 16
@@ -257,6 +249,12 @@ d) voll- und halbbürtige Geschwister;
 e) Verwandte und Verschwägerte dritten Grades (Onkel, Tante, Neffe und
 Nichte);
 f) Geschwisterkinder;
+5
+
+Justizgesetz
+
+130.1
+
 g) Verschwägerte zweiten Grades (Schwäger, Schwägerinnen);
 h) Personen, deren Ehegatten oder eingetragene Partnerinnen oder Partner
 verschwistert sind.
@@ -267,23 +265,12 @@ Lebensgemeinschaft.
 diejenige Person, die ihr Amt weniger lange bekleidet, auf ihr Amt, sofern
 die betroffenen Personen keine andere Lösung treffen.
 4 Der Justizrat kann für Gerichtsschreiberinnen und Gerichtsschreiber
-Ausnahmen gestatten, insbesondere wenn sie bei der betreffenden
-Gerichtsbehörde ein Praktikum absolvieren.
+Ausnahmen gestatten.
 Art. 17
-
 Unvereinbare Tätigkeiten
-
-Richterinnen und Richtern ist jede Tätigkeit untersagt, die mit der
+1 Richterinnen und Richtern ist jede Tätigkeit untersagt, die mit der
 richterlichen Unabhängigkeit oder der Würde ihres Amtes unvereinbar ist.
-1
-
-5
-
-130.1
-
-Justizgesetz
-
-Berufsrichterinnen und -richter dürfen keiner anderen entgeltlichen
+2 Berufsrichterinnen und -richter dürfen keiner anderen entgeltlichen
 Beschäftigung nachgehen.
 3 Der Justizrat kann Berufsrichterinnen und -richtern eine andere
 entgeltliche Beschäftigung gestatten, sofern dadurch der Verwaltung des
@@ -293,23 +280,29 @@ oder Richtern im Teilpensum gegeben, so muss die Bewilligung erteilt
 werden.
 4 Der Justizrat kann eine Berufsrichterin oder einen Berufsrichter in
 mehreren Gerichtskreisen mit der gleichen Funktion betrauen.
-2
-
 4. KAPITEL
 Ausstand
 Art. 18
 1 Die Ausstandsgründe und das Ausstandsverfahren richten sich nach der
 
 anwendbaren Verfahrensordnung.
-
+1bis Im Fall eines nicht strittigen Ausstandes von Amtes wegen bestimmt
+das Kantonsgericht eine oder mehrere Stellvertreterinnen oder Stellvertreter
+für das in den Ausstand getretene Einzel- oder Kollegialgericht.
 2 Ist der Ausstand strittig, so entscheidet folgende Behörde oder Person:
-
 a) bei einem Kollegialgericht: das Gericht unter Ausschluss des
 betroffenen Mitglieds und unter Beizug eines Ersatzmitglieds;
+6
+
+130.1
+
+Justizgesetz
+
 b) bei einem Einzelgericht: die Stellvertreterin oder der Stellvertreter;
 c) bei einer sachverständigen Person: die Behörde, die sie bestimmt hat;
 d) bei einer Mitarbeiterin oder einem Mitarbeiter: die Verfahrensleitung.
-Die besonderen Vorschriften der Strafprozessordnung bleiben vorbehalten.
+2bis Die besonderen Vorschriften der Strafprozessordnung bleiben
+vorbehalten.
 3 Ist eine Kollegialbehörde infolge von Ausstandsgesuchen nicht mehr
 beschlussfähig, so ernennt der Justizrat die notwendige Anzahl
 ausserordentlicher Mitglieder, damit sie über das Ausstandsgesuch
@@ -320,21 +313,13 @@ Art. 19
 
 Anzahl der Richterinnen und Richter und der Mitarbeitenden
 
+1
+
 Für eine sowohl qualitativ hochstehende als auch rasche
 Geschäftserledigung verfügt jede Gerichtsbehörde über hinreichend
 Richterinnen und Richter, Gerichtsschreiberinnen und Gerichtsschreiber
 sowie administratives Personal.
-
-1
-
-6
-
-130.1
-
-Justizgesetz
-
 2 Die Anzahl der Richterinnen und Richter, der Gerichtsschreiberinnen und
-
 Gerichtsschreiber sowie der übrigen Mitarbeitenden wird nach Anhörung der
 betroffenen Gerichtsbehörde und des Justizrats vom Staatsrat festgelegt.
 Art. 20
@@ -354,7 +339,19 @@ Berufsrichter verfügt, sind diese einander gleichgestellt. Sie bestimmen aus
 ihrer Mitte eine Person, die jeweils für ein Jahr in den administrativen
 Angelegenheiten den Vorsitz führt. Haben sie niemanden bestimmt, so
 bezeichnet der Justizrat diese Person.
+2bis
+Der Justizrat kann im Einverständnis mit dem Staatsrat
+Regionalisierungen oder die zentralisierte Verwaltung bestimmter
+administrativer Aufgaben vorsehen. Er kann den Gerichtsbehörden
+verbindliche, allgemeine oder spezifische, Richtlinien erlassen.
+7
+
+130.1
+
+Justizgesetz
+
 3 Vorbehalten bleiben die besonderen Bestimmungen über die Organisation
+
 des Kantonsgerichts und der Staatsanwaltschaft.
 Art. 22
 
@@ -362,7 +359,8 @@ b) Stellvertretung
 
 1 Jede Berufsrichterin und jeder Berufsrichter verfügt für den Fall, dass sie
 
-oder er verhindert ist, über eine ordentliche Stellvertretung.
+oder er verhindert ist, über eine oder mehrere ordentliche
+Stellvertreterinnen oder Stellvertreter.
 2
 Die Stellvertretung wird vom Justizrat aus dem Kreis der
 Berufsrichterinnen und Berufsrichter der betreffenden Gerichtsbehörde
@@ -375,18 +373,20 @@ Kantonsrichterinnen und -richter.
 3 Ist auch die ordentliche Stellvertretung verhindert, so nimmt sich eine
 andere Berufsrichterin oder ein anderer Berufsrichter, die oder der über die
 gleichen fachlichen und sprachlichen Fähigkeiten verfügt, der Sache an.
-4 Sind alle in Frage kommenden Berufsrichterinnen und -richter verhindert
-und kann auch aus der Mitte der Ersatzrichterinnen und Ersatzrichter des
-Kantonsgerichts keine hinreichende Stellvertretung bestellt werden, so
-bezeichnet der Justizrat ad hoc die notwendige Anzahl Richterinnen und
-Richter und vereidigt sie.
-
-7
-
-Justizgesetz
-
-130.1
-
+4 Sind alle in Frage kommenden Berufsrichterinnen und Berufsrichter
+verhindert und kann auch aus der Mitte der Ersatzrichterinnen und
+Ersatzrichter des Kantonsgerichts keine hinreichende Stellvertretung
+bestellt werden, so bezeichnet der Justizrat ad hoc die notwendige Anzahl
+Richterinnen und Richter und vereidigt sie bis zum rechtskräftigen
+Abschluss des entsprechenden Verfahrens. Es können dabei sowohl
+kantonale als auch ausserkantonale Richterinnen oder Richter sowie alle
+weiteren Personen, die über die notwendigen Fähigkeiten verfügen,
+beigezogen werden.
+5
+Kann ein Gericht infolge von Verhinderungen nicht mehr
+ordnungsgemäss bestellt werden, so überweist das Kantonsgericht die
+Angelegenheit dem gleichen Gericht eines anderen Gerichtskreises,
+welches das Dossier im Namen des örtlich zuständigen Gerichts behandelt.
 Art. 23
 
 Gerichtsschreiberinnen und Gerichtsschreiber
@@ -398,6 +398,12 @@ Entscheiden mit beratender Stimme mit; vorbehalten sind prozessleitende
 Verfügungen und die gesetzlichen Ausnahmen.
 3 Sie wirken an der richtigen Abwicklung der Geschäfte mit, redigieren die
 Urteile, Beschlüsse und anderen Akte, die von der Behörde ausgehen, der
+8
+
+130.1
+
+Justizgesetz
+
 sie unterstellt sind, und unterzeichnen sie. Sie nehmen zudem alle
 Aufgaben wahr, die die Gesetzgebung ihnen überträgt.
 4
@@ -407,22 +413,26 @@ GerichtsschreiberBerichterstatter instruieren die Angelegenheiten und verfassen
 Urteilsentwürfe zuhanden der Spruchbehörde. Ihre Stellung wird im
 Reglement des Kantonsgerichts geregelt.
 Art. 24
+
 b) Stellung
+
 1 Gerichtsschreiberinnen und Gerichtsschreiber verfügen über ein Lizentiat
+
 oder einen Master der Rechtswissenschaften.
 2 Die Gerichtsschreiberinnen und Gerichtsschreiber unterstehen der
 Behörde, der sie zugeteilt sind, und der vorsitzenden Person; sie haben
 deren Weisungen zu befolgen.
 3
-Gerichtsbehörden mit
-mehreren Gerichtsschreiberinnen und
+Gerichtsbehörden mit mehreren Gerichtsschreiberinnen und
 Gerichtsschreibern können eine Chefgerichtsschreiberin oder einen
 Chefgerichtsschreiber bezeichnen und dieser Person besondere Aufgaben
 übertragen.
 4
 Das Kantonsgericht verfügt zudem über GerichtsschreiberBerichterstatterinnen und Gerichtsschreiber-Berichterstatter.
 Art. 25
+
 c) Andere Tätigkeiten
+
 Gerichtsschreiberinnen
 und
 Gerichtsschreiber
@@ -442,50 +452,52 @@ und
 Gerichtsschreiber
 einer
 Gerichtsbehörde verhindert, bezeichnet die Verfahrensleitung eine
-
-8
-
-130.1
-
-Justizgesetz
-
 Gerichtsschreiberin oder einen Gerichtsschreiber ad hoc und vereidigt diese
 Person.
+
 Art. 27
 Weibelinnen und Weibel
-Soweit eine Gerichtsbehörde über Weibelinnen oder Weibel verfügt,
+1 Soweit eine Gerichtsbehörde über Weibelinnen oder Weibel verfügt,
 nehmen diese die Aufgaben wahr, die ihnen von der Gerichtsbehörde
 übertragen werden; sie erhalten von der Behörde, der sie unterstellt sind, die
 nötigen Weisungen.
 2 Sie unterstehen der Aufsicht der Berufsrichterinnen und -richter oder der
 Chefgerichtsschreiberin oder des Chefgerichtsschreibers bzw. der
+
+9
+
+130.1
+
+Justizgesetz
+
 Generalsekretärin oder des Generalsekretärs derjenigen Behörde, der sie
 unterstellt sind.
 3 Die Weibelinnen und Weibel können auf der Gerichtsschreiberei der
 Behörde, der sie unterstellt sind, zu Büroarbeiten angehalten werden.
-1
-
 Art. 28
+
 Anstellung des Personals
+
 1 Die Gerichtsschreiberinnen und Gerichtsschreiber, die Mitarbeiterinnen und
+
 Mitarbeiter der Gerichtsschreiberei sowie die Weibelinnen und Weibel
 werden nach der Gesetzgebung über das Staatspersonal angestellt und von
 der Behörde, der sie unterstellt sind vereidigt.
 2 Die Mitarbeiterinnen und Mitarbeiter der Gerichtsschreiberei des
 Kantonsgerichts werden von diesem angestellt.
 Art. 29
+
 Organisationsreglement
+
 1 Soweit nicht im Gesetz geregelt, bestimmen die Gerichtsbehörden ihre
+
 Organisation in einem Reglement. Bleibt eine Behörde untätig, so erlässt
 das Kantonsgericht das Reglement.
 2 Die Artikel 49 und 66 Abs. 2 bleiben vorbehalten.
 
 Art. 30
-
 Information der Öffentlichkeit
-
 1 Die Gerichtsbehörden stellen gemäss der einschlägigen Gesetzgebung und
-
 im Einklang mit den Prozessordnungen sicher, dass:
 a) die Öffentlichkeit über ihre Rechtsprechungs- und Verwaltungstätigkeit
 und über allgemeine Fragen im Zusammenhang mit dem Gerichtswesen
@@ -494,13 +506,6 @@ b) der Anspruch auf Zugang zu amtlichen Dokumenten gewährleistet ist.
 2
 Das Kantonsgericht ergänzt diese Bestimmungen auf dem
 Verordnungsweg.
-
-9
-
-130.1
-
-Justizgesetz
-
 Art. 31
 Infrastruktur
 1 Der Staat stellt den Gerichtsbehörden die nötige Infrastruktur und
@@ -510,20 +515,22 @@ Verfügung.
 dessen Kosten zweckmässige Räumlichkeiten oder Grundstücke für die
 Gerichtsbehörden zur Verfügung zu stellen. Ist die Höhe der Entschädigung
 streitig, so entscheidet die Enteignungskommission.
+
+10
+
+130.1
+
+Justizgesetz
+
 IV. TITEL
 Zuständigkeit der Gerichtsbehörden
 1. KAPITEL
 Gerichtskreise
 Art. 32
-
 Grundsatz
-
 1 Wo es nicht anders bestimmt ist, erstreckt sich die Gerichtsbarkeit einer
-
 Gerichtsbehörde auf den Gerichtsbezirk, in dem sie ihren Sitz hat.
-
 2 Die Gerichtsbezirke entsprechen den Verwaltungsbezirken; es sind dies:
-
 a) der Gerichtsbezirk Saane mit Gerichtssitz in Freiburg;
 b) der Gerichtsbezirk Sense mit Gerichtssitz in Tafers;
 c) der Gerichtsbezirk Greyerz mit Gerichtssitz in Bulle;
@@ -551,39 +558,51 @@ Jugendstrafgerichts
 und
 der
 Staatsanwaltschaft.
-10
-
-130.1
-
-Justizgesetz
-
 Art. 34
+
 Mietgerichte
-1 Die Mietgerichtsbarkeit wird von drei Mietgerichten wahrgenommen,
+
+1
+
+Die Mietgerichtsbarkeit wird von drei Mietgerichten wahrgenommen,
 nämlich vom:
 a) Gericht für den Saanebezirk mit Sitz in Freiburg;
 b) Gericht für den Sense- und den Seebezirk mit Sitz in Tafers;
 c) Gericht für den Greyerz-, den Glane-, den Broye- und den
 Vivisbachbezirk mit Sitz in Bulle.
+11
+
+130.1
+
+Justizgesetz
+
 2 Das Mietgericht tagt in der Regel in den Räumlichkeiten des Gerichts
+
 desjenigen Bezirks, in dem sich der Mietgegenstand befindet.
 2. KAPITEL
 Kantonsgericht
 1. ABSCHNITT
 Grundsätze
 Art. 35
-Zuständigkeit
-Das Kantonsgericht ist die oberste Behörde in Zivil-, Straf- und
-Verwaltungssachen.
-2 Das Kantonsgericht ist letzte kantonale Rechtsmittelinstanz in allen
-Streitigkeiten, soweit eine Streitigkeit nicht durch Gesetz in die endgültige
-Zuständigkeit einer anderen Behörde gelegt wird.
-3 Das Kantonsgericht urteilt als einzige kantonale Instanz in Fällen, in
-denen die Gesetzgebung dies vorsieht.
-4 Es kann den Gerichtsbehörden Empfehlungen machen im Hinblick auf ein
-koordiniertes und einheitliches Vorgehen.
+
+Stellung
+
 1
 
+Das Kantonsgericht ist die oberste Behörde in Zivil-, Straf- und
+Verwaltungssachen.
+2 Es kann den Gerichtsbehörden im Hinblick auf ein koordiniertes und
+einheitliches Vorgehen Empfehlungen machen und verbindliche Richtlinien
+erlassen.
+Art. 35a Zuständigkeit
+1 Das Kantonsgericht ist letzte kantonale Rechtsmittelinstanz in allen
+Streitigkeiten, sofern eine Streitigkeit nicht durch Gesetz in die endgültige
+Zuständigkeit einer anderen Behörde gelegt wird.
+2 Es urteilt als einzige kantonale Instanz in Fällen, in denen die
+Gesetzgebung dies vorsieht.
+3 Es ist zuständig, wenn die vom Bundesrecht oder vom internationalen
+Recht verlangte richterliche Überprüfung nicht schon von einer anderen
+Behörde wahrgenommen wird.
 Art. 36
 
 Gerichtsbarkeit und Sitz
@@ -592,49 +611,48 @@ Gerichtsbarkeit und Sitz
 2 Es hat seinen Sitz in Freiburg.
 3 Wenn die Umstände es rechtfertigen, kann es an jedem andern Ort tagen.
 
-11
+2. ABSCHNITT
+Zusammensetzung
+Art. 37
+Kantonsrichterinnen und Kantonsrichter
+1 Das Kantonsgericht besteht aus 12 bis 16 Richterinnen und Richtern und
+mindestens gleich vielen Ersatzrichterinnen und Ersatzrichtern.
+
+12
 
 130.1
 
 Justizgesetz
-
-2. ABSCHNITT
-Zusammensetzung
-Art. 37
-
-Kantonsrichterinnen und Kantonsrichter
-
-1 Das Kantonsgericht besteht aus 12 bis 16 Richterinnen und Richtern und
-
-mindestens gleich vielen Ersatzrichterinnen und Ersatzrichtern.
 
 2 Das Amt des Kantonsrichters bzw. der Kantonsrichterin kann in einer
 
 50 %-Stelle ausgeübt werden; es dürfen aber höchstens zwei Vollzeitstellen
 auf 50 %-Stellen aufgeteilt werden.
 Art. 38
+
 Präsidium und Vizepräsidium
+
 1 Die Präsidentin oder der Präsident des Kantonsgerichts wird vom Grossen
+
 Rat für ein Jahr gewählt. Sie oder er kann nicht unmittelbar wieder gewählt
 werden.
 2 Die Vizepräsidentin oder der Vizepräsident des Kantonsgerichts wird vom
 Kantonsgericht unter den Richterinnen und Richtern für ein Jahr ernannt.
 Art. 39
+
 Generalsekretärin oder Generalsekretär
+
 1
+
 Das Kantonsgericht hat eine Generalsekretärin oder einen
 Generalsekretär. Diese Person muss Inhaberin eines Lizentiats oder Masters
 der Rechtswissenschaften sein.
 2 Sie oder er kann als Gerichtsschreiberin oder Gerichtsschreiber tätig sein.
-
 3. ABSCHNITT
 Organisation
 Art. 40
-
 Gesamtgericht
-
 1 Das Gesamtgericht wird aus allen ordentlichen Kantonsrichterinnen und
-
 Kantonsrichtern gebildet. Es behandelt die organisatorischen und
 administrativen Fragen des Gerichts und übt die Befugnisse aus, die ihm als
 Anstellungs- und Aufsichtsbehörde übertragen sind.
@@ -642,28 +660,22 @@ Anstellungs- und Aufsichtsbehörde übertragen sind.
 entscheiden, wenn mindestens zwei Drittel der Richterinnen und Richter
 mitwirken.
 Art. 41
-
 Verwaltungskommission
-
-1 Die Verwaltungskommission besteht aus:
-
-a) der Präsidentin oder dem Präsidenten;
-b) der Vizepräsidentin oder dem Vizepräsidenten;
-12
-
-130.1
-
-Justizgesetz
-
-c) den drei Abteilungspräsidentinnen und Abteilungspräsidenten.
+1 Das Kantonsgericht verfügt über eine Verwaltungskommission, deren
+Zusammensetzung es in einer Verordnung festlegt.
 2 Die Generalsekretärin oder der Generalsekretär hat beratende Stimme.
 3 Die Verwaltungskommission ist verantwortlich für die Verwaltung des
-
 Gerichts. Sie ist beauftragt:
 a) die Verwaltungsangelegenheiten zu erledigen, für die nicht das
 Gesamtgericht oder die Präsidentin oder der Präsident zuständig sind;
 b) das von der Generalsekretärin oder vom Generalsekretär aufgestellte
 Budget zu genehmigen und die Rechnung zu kontrollieren;
+13
+
+130.1
+
+Justizgesetz
+
 c) für jede Mitarbeiterin und jeden Mitarbeiter der Gerichtsschreiberei ein
 Pflichtenheft zu verfassen;
 d) über die Angelegenheiten zu entscheiden, die ihr das Gesamtgericht
@@ -672,42 +684,17 @@ Art. 42
 
 Abteilungen und Abteilungspräsidium
 
-Das Kantonsgericht setzt sich aus einer Zivil-, einer Straf- und einer
-Verwaltungsrechtlichen Abteilung zusammen.
-2 Das Gesamtgericht bestimmt für die drei Abteilungen jeweils für ein Jahr
-die vorsitzenden Personen und deren Stellvertretung.
-3 Für die Ausübung der richterlichen Tätigkeit ist jede Abteilung in
-Gerichtshöfe aufgeteilt.
-1
-
+…
 Art. 43
 
 Gerichtshöfe
 a) Allgemeines
 1 Das Gesamtgericht legt in einem Reglement die Anzahl, die Bezeichnung
 und die Befugnisse der verschiedenen Gerichtshöfe je nach Bedarf fest.
-2 Die Zivilrechtliche Abteilung umfasst namentlich:
-
-a) mindestens einen Appellationshof;
-b) den Moderationshof.
-3 Die Strafrechtliche Abteilung umfasst namentlich:
-
-a) den Strafappellationshof als Berufungsinstanz;
-b) die Strafkammer als Beschwerdeinstanz.
-4 Die Verwaltungsrechtliche Abteilung umfasst namentlich:
-
-a) mindestens einen Verwaltungsgerichtshof;
-b) den Steuergerichtshof;
-c) den Sozialversicherungsgerichtshof.
-
-13
-
-130.1
-
-Justizgesetz
-
+2…
+3…
+4…
 5 Das Gesamtgericht bestimmt jeweils für ein Jahr bei allen Gerichtshöfen
-
 die vorsitzende Person und deren Stellvertretung sowie die Mitglieder und
 Ersatzmitglieder. Sie sind in ihrer Funktion wieder wählbar. Die
 Zusammensetzung der Gerichtshöfe wird veröffentlicht.
@@ -717,42 +704,27 @@ Amtssprachen Rechnung.
 7 Jede Richterin und jeder Richter kann aufgefordert werden, in anderen
 Gerichtshöfen mitzuwirken.
 Art. 44
+
 b) Tätigkeit
-Die Gerichtshöfe sind ordentlicherweise mit drei Richterinnen und
-Richtern besetzt.
-2 In den im Reglement des Kantonsgerichts vorgesehenen Fällen tagen sie
-in Fünferbesetzung.
+
 1
 
+Die Gerichtshöfe sind ordentlicherweise mit drei Richterinnen und
+Richtern besetzt.
+2 Die Gerichtshöfe entscheiden in Fünferbesetzung, ob kantonales Recht
+höherrangigem Recht widerspricht, insbesondere der Bundesverfassung
+oder der Europäischen Menschenrechtskonvention. Das Reglement des
+Kantonsgerichts kann weitere Fälle vorsehen.
 Art. 45
+
 c) Präsidialentscheid
-Die vorsitzende Person eines Gerichtshofes fällt die Entscheide, für die sie
-laut Gesetz zuständig ist.
-Art. 46
-d) Entscheide
-1 Die Gerichtshöfe und das Gesamtgericht können nur gültig tagen und
-Entscheide fällen, wenn sie gesetzmässig bestellt sind. Die Entscheide
-werden mit dem absoluten Mehr der Stimmen gefällt.
-2 In den Gerichtshöfen ist jedes Mitglied zur Stimmabgabe verpflichtet.
-3 Im Gesamtgericht entscheidet bei Stimmengleichheit die Stimme der
-vorsitzenden Person.
 
-Art. 47
-Einheitliche Rechtsprechung
-1 Das Kantonsgericht sorgt für eine einheitliche Rechtsprechung der
-Gerichtshöfe; dies gilt insbesondere für die Anwendung des
-Verfahrensrechts.
-2 Nötigenfalls fällt das Gesamtgericht einen Grundsatzentscheid, der für
-alle Gerichtshöfe verbindlich ist. Betrifft eine Grundsatzfrage nur eine
-Abteilung, so fällt diese einen Entscheid, der für die Gerichtshöfe dieser
-Abteilung verbindlich ist.
-Art. 48
+1 In Zivil- und Verwaltungsverfahren und in Abweichung von Artikel 44
 
-Öffentlichkeit der Urteile
-
-1 Das Kantonsgericht sorgt in geeigneter Form für die Öffentlichkeit seiner
-
-Urteile.
+entscheidet die Präsidentin oder der Präsident des Gerichtshofs als
+Einzelgericht:
+a) über die Abschreibung der Verfahren, die gegenstandslos geworden
+sind oder bei denen das Rechtsmittel zurückgezogen wurde;
 
 14
 
@@ -760,15 +732,45 @@ Urteile.
 
 Justizgesetz
 
-Es veröffentlicht insbesondere die wesentlichen Entscheide seiner
+b) bei offensichtlich unzulässigen Beschwerden;
+c) in allen anderen Bereichen, die das Gesetz vorsieht.
+2 Sie oder er kann diese Aufgabe einer anderen Richterin oder einem
+anderen Richter übertragen.
+3 Das Urteil wird summarisch begründet.
+Art. 46
+
+d) Entscheide
+
+1 Die Gerichtshöfe und das Gesamtgericht können nur gültig tagen und
+
+Entscheide fällen, wenn sie gesetzmässig bestellt sind. Die Entscheide
+werden mit dem absoluten Mehr der Stimmen gefällt.
+2 In den Gerichtshöfen ist jedes Mitglied zur Stimmabgabe verpflichtet.
+3 Im Gesamtgericht entscheidet bei Stimmengleichheit die Stimme der
+vorsitzenden Person.
+Art. 47
+Einheitliche Rechtsprechung
+1 Das Kantonsgericht sorgt für eine einheitliche Rechtsprechung der
+Gerichtshöfe; dies gilt insbesondere für die Anwendung des
+Verfahrensrechts.
+2 Nötigenfalls fällt das Gesamtgericht einen Grundsatzentscheid, der für
+alle Gerichtshöfe verbindlich ist.
+Art. 48
+
+Öffentlichkeit der Urteile
+
+1 Das Kantonsgericht sorgt in geeigneter Form für die Öffentlichkeit seiner
+
+Urteile.
+2 Es veröffentlicht insbesondere die wesentlichen Entscheide seiner
 Gerichtshöfe und die Grundsatzentscheide des Gesamtgerichts.
 3 Es achtet dabei auf den Schutz der Persönlichkeit der Parteien und der
 übrigen am Verfahren beteiligten Personen.
-2
-
 Art. 49
 
 Reglement des Gerichts
+
+1
 
 Das Kantonsgericht bestimmt in einem Reglement seine interne
 Organisation und die Art der Beschlussfassung, soweit diese nicht im
@@ -779,48 +781,39 @@ anderen Kommission, einer Richterin oder einem Richter oder dem
 Generalsekretariat übertragen.
 3 Die organisatorischen und finanziellen Befugnisse des Grossen Rates und
 des Staatsrates sind vorbehalten.
-1
-
-3. KAPITEL
-Zivilrechtspflege
-Art. 50
-
-Zivilgericht
-
-Das Zivilgericht wird gebildet von einer Präsidentin oder einem
-Präsidenten und zwei Beisitzenden des Bezirksgerichts.
-2 Es entscheidet erstinstanzlich über alle zivilrechtlichen Angelegenheiten,
-für die keine anderen Zuständigkeiten vorgesehen sind.
-1
-
-Art. 51
-
-Einzelgericht
-
-Eine Präsidentin oder ein Präsident des Bezirksgerichts entscheidet
-erstinstanzlich in zivilrechtlichen Angelegenheiten:
-
-1
-
-a) in den Fällen des vereinfachten Verfahrens (Art. 243 ff. ZPO);
-b) in den Fällen des summarischen Verfahrens (Art. 248 ff. ZPO), auch
-wenn in der Hauptsache das Zivilgericht zuständig ist;
-c) in den übrigen Fällen, in denen das Gesetz die Zuständigkeit dieser
-Behörde vorsieht.
-2 Vorbehalten bleiben die Zuständigkeiten des Arbeitsgerichts und des
-Mietgerichts sowie von deren Präsidentinnen und Präsidenten.
-3 Die Präsidentin oder der Präsident des Bezirksgerichts entscheidet über
-Massnahmen zum Schutz der ehelichen Gemeinschaft sowie bei
-gemeinsamer Eingabe und umfassender Einigung über Ehescheidungen und
-die Auflösung der eingetragenen Partnerschaft. Sie oder er ist ausserdem
 15
 
 130.1
 
 Justizgesetz
 
-zuständig für Schlichtungsversuche im Rahmen des Scheidungsverfahrens
-auf einseitiges Begehren nach Artikel 291 ZPO.
+3. KAPITEL
+Zivilrechtspflege
+Art. 50
+Zivilgericht
+1 Das Zivilgericht wird gebildet von einer Präsidentin oder einem
+Präsidenten und zwei Beisitzenden des Bezirksgerichts.
+2 Es entscheidet erstinstanzlich über alle zivilrechtlichen Angelegenheiten,
+für die keine anderen Zuständigkeiten vorgesehen sind.
+Art. 51
+Einzelgericht
+1 Eine Präsidentin oder ein Präsident des Bezirksgerichts entscheidet
+erstinstanzlich in zivilrechtlichen Angelegenheiten:
+a) in den Fällen des vereinfachten Verfahrens (Art. 243 ff. ZPO);
+b) in den Fällen des summarischen Verfahrens (Art. 248 ff. ZPO), auch
+wenn in der Hauptsache das Zivilgericht zuständig ist;
+c) in den übrigen Fällen, in denen das Gesetz die Zuständigkeit dieser
+Behörde vorsieht.
+2 Vorbehalten bleiben die Zuständigkeiten des Kantonsgerichts, der
+Arbeitsgerichte, und des Mietgerichts sowie von deren Präsidentinnen und
+Präsidenten.
+3 Die Präsidentin oder der Präsident des Bezirksgerichts entscheidet über
+Massnahmen zum Schutz der ehelichen Gemeinschaft. Bei gemeinsamer
+Eingabe und umfassender Einigung erkennt sie oder er zudem bei
+Verfahren, die Ehescheidungen, Ehetrennungen, Auflösungen von
+eingetragenen Partnerschaften und Änderungen von Scheidungs- und
+Ehetrennungsurteilen betreffen. Sie oder er führt ausserdem die
+Einigungsverhandlung nach Artikel 291 ZPO durch.
 Art. 52
 
 Kantonsgericht
@@ -837,13 +830,29 @@ und 7 ZPO.
 2 Bezieht sich eine Streitigkeit auf Rechte, die aus Gesetzesbestimmungen
 abgeleitet werden, für deren Anwendung das Kantonsgericht als einzige
 kantonale Instanz zuständig ist, und auf Rechte, die aus anderen
+16
+
+130.1
+
+Justizgesetz
+
 Gesetzesbestimmungen abgeleitet werden, so erkennt das Kantonsgericht
 über den gesamten Rechtsstreit.
-3 In den Fällen des summarischen Verfahrens (Art. 248 ff. ZPO) und eines
-allfälligen Schlichtungsversuchs sowie in den übrigen gesetzlich
-vorgesehenen Fällen entscheidet eine Instruktionsrichterin oder ein
-Instruktionsrichter, auch wenn in der Hauptsache das Kantonsgericht
-zuständig ist.
+3…
+Art. 53a
+
+c) Befugnisse der Instruktionsrichterin oder des
+Instruktionsrichters
+Bei summarischen Verfahren (Art. 248 ff. ZPO), insbesondere über die
+aufschiebende
+Wirkung
+eines
+Rechtsmittels,
+entscheidet
+die
+Instruktionsrichterin oder der Instruktionsrichter als einzige Instanz, auch
+wenn in der Hauptsache als einzige Instanz oder als Beschwerdeinstanz das
+Kantonsgericht zuständig ist.
 Art. 54
 
 Arbeitsgericht
@@ -851,34 +860,21 @@ a) Zuständigkeit
 1 Das Arbeitsgericht entscheidet erstinstanzlich in privatrechtlichen
 Streitigkeiten aus einem Arbeitsverhältnis.
 2 Die Präsidentin oder der Präsident des Arbeitsgerichts entscheidet:
-
 a) über vermögensrechtliche Streitigkeiten, deren Streitwert weniger als
 8000 Franken beträgt;
 b) in den Fällen des summarischen Verfahrens, auch wenn in der
 Hauptsache das Arbeitsgericht zuständig ist.
 Art. 55
+
 b) Zusammensetzung und Arbeitsweise
+
 1 Jedes Bezirksgericht hat ein Arbeitsgericht, das von einer Präsidentin oder
-einem Präsidenten sowie zwei Beisitzenden und vier Ersatzbeisitzenden
-gebildet wird.
-2 Je eine Beisitzerin oder ein Beisitzer und je zwei Ersatzbeisitzende
-werden
-aus
-den
-Arbeitgeberorganisationen
-und
-aus
-den
-Arbeitnehmerorganisationen gewählt.
 
-16
-
-Justizgesetz
-
-130.1
-
+einem Präsidenten sowie mindestens zwei Beisitzenden und mindestens
+vier Ersatzbeisitzenden gebildet wird.
+2 Die Beisitzenden und Ersatzbeisitzenden werden paritätisch aus den
+Arbeitgeberorganisationen und den Arbeitnehmerorganisationen gewählt.
 3 Das Arbeitsgericht tagt mit drei Mitgliedern, nämlich der Präsidentin oder
-
 dem Präsidenten und zwei Beisitzenden, die die Arbeitgeberorganisationen
 bzw. die Arbeitnehmerorganisationen vertreten. Die Präsidentin oder der
 Präsident kann, je nach der Natur der Streitsache, Ersatzbeisitzende aus
@@ -891,10 +887,15 @@ a) Zuständigkeit
 zwischen Vermietern und Mietern, Verpächtern und Pächtern sowie
 Mietern und Untermietern, allenfalls auch anderen am Vertrag Beteiligten,
 die aus einem Mietvertrag oder einem nichtlandwirtschaftlichen
+17
+
+130.1
+
+Justizgesetz
+
 Pachtvertrag über eine im Kanton gelegene unbewegliche Sache und ihre
 Zugehör entstehen.
 2 Die Präsidentin oder der Präsident des Mietgerichts entscheidet:
-
 a) über vermögensrechtliche Streitigkeiten, deren Streitwert weniger als
 8000 Franken beträgt;
 b) in den Fällen des summarischen Verfahrens, auch wenn in der
@@ -906,12 +907,16 @@ Mietverträgen
 und
 nichtlandwirtschaftlichen Pachtverträgen.
 Art. 57
+
 b) Zusammensetzung und Arbeitsweise
+
 1 Das Mietgericht wird von einer Präsidentin oder einem Präsidenten sowie
-zwei Beisitzenden und vier Ersatzbeisitzenden gebildet.
-2 Je eine Beisitzerin oder ein Beisitzer und je zwei Ersatzbeisitzende
-werden aus einer Organisation, die die Eigentümerseite vertritt, und aus
-einer Organisation, die die Mieterseite vertritt, gewählt.
+
+mindestens zwei Beisitzenden und mindestens vier Ersatzbeisitzenden
+gebildet.
+2 Die Beisitzenden und Ersatzbeisitzenden werden paritätisch aus
+Organisationen, welche die Eigentümerseite vertreten, und aus
+Organisationen, welche die Mieterseite vertreten, gewählt.
 3 Das Mietgericht tagt mit drei Mitgliedern, nämlich der Präsidentin oder
 dem Präsidenten sowie zwei Beisitzenden, von denen eine Person die
 Eigentümerorganisationen, die andere die Mieterorganisationen vertritt.
@@ -924,17 +929,12 @@ Sinne des Schweizerischen Zivilgesetzbuches.
 2 Die Friedensrichterin oder der Friedensrichter übt die freiwillige
 Gerichtsbarkeit in Erbschaftssachen aus. Sie oder er ist zudem für die
 Bereiche zuständig, die ihr oder ihm durch die Spezialgesetzgebung
-
-17
-
-130.1
-
-Justizgesetz
-
 zugewiesen werden, insbesondere für den Kindes- und Erwachsenenschutz
 und die dinglichen Rechte.
 Art. 59
+
 b) Zusammensetzung und Arbeitsweise
+
 Das Friedensgericht tagt in Dreierbesetzung mit zwei Beisitzenden unter der
 Leitung der Friedensrichterin bzw. des Friedensrichters.
 Art. 60
@@ -942,17 +942,28 @@ Art. 60
 Schlichtungsbehörde
 a) Grundsatz
 1 Schlichtungsbehörde im Sinne der Artikel 197 ff. ZPO ist eine Präsidentin
-oder ein Präsident des Bezirksgerichts.
-2 Eine Partei kann verlangen, dass in der Hauptsache eine andere
-Präsidentin oder ein anderer Präsident amtet.
+oder ein Präsident des in der Hauptsache zuständigen Gerichts.
+
+18
+
+130.1
+
+Justizgesetz
+
+2 Eine Partei kann verlangen, dass in der Hauptsache eine andere Richterin
+
+oder ein anderer Richter amtet.
 Art. 61
 
-b) Miete und Pacht
+b) Schlichtungskommissionen für Mietsachen
 
 1 Für Streitigkeiten aus Miete und Pacht von Wohn- und Geschäftsräumen
 
-bestehen drei Schlichtungsbehörden, eine für den Saanebezirk, eine für den
-Sense- und Seebezirk und eine für den Greyerz-, den Glane-, den Broyeund den Vivisbachbezirk.
+gibt es drei Schlichtungskommissionen, nämlich:
+a) Kommission für den Saanebezirk mit Sitz in Freiburg;
+b) Kommission für den Sense- und den Seebezirk mit Sitz in Tafers;
+c) Kommission für den Greyerz-, den Glane-, den Broye- und den
+Vivisbachbezirk mit Sitz in Bulle.
 2 Die Schlichtungsbehörde wird von einer Präsidentin oder einem
 Präsidenten,
 einer
@@ -960,49 +971,48 @@ stellvertretenden
 Präsidentin
 oder
 einem
-stellvertretenden Präsidenten und sechs Beisitzenden gebildet.
-3 Die Beisitzenden vertreten die Vermieter- und die Mieterkreise
-paritätisch.
+stellvertretenden Präsidenten und mindestens sechs Beisitzenden gebildet.
+3 Die Beisitzenden und Ersatzbeisitzenden werden paritätisch aus
+Organisationen, welche die Eigentümerseite vertreten, und aus
+Organisationen, welche die Mieterseite vertreten, gewählt.
 4 Die Schlichtungsbehörde verhandelt unter der Leitung der Präsidentin
 oder des Präsidenten; sie oder er bezeichnet turnusgemäss je eine
 Vertreterin oder einen Vertreter der Vermieter- und der Mieterseite als
 Beisitzende.
+5 Die Behörde kann die Sitzungen an ihrem Sitz oder in einem anderen
+Bezirk, für den sie zuständig ist, abhalten.
 Art. 62
 
-c) Gleichstellung von Frau und Mann
+c) Schlichtungsstelle für Gleichstellungsfragen
 
 1 Für Streitigkeiten im Bereich des Gleichstellungsgesetzes vom 24. März
 
 1995 (GlG) besteht eine für den ganzen Kanton zuständige
 Schlichtungsstelle.
 2 Die Schlichtungsbehörde setzt sich aus einer vorsitzenden Person, einer
-stellvertretenden vorsitzenden Person, vier Beisitzenden und vier
-Ersatzbeisitzenden zusammen.
-3
-Zwei Beisitzende und zwei Ersatzbeisitzende werden aus
-Arbeitgeberkreisen, die übrigen Beisitzenden und Ersatzbeisitzenden je zur
-Hälfte aus Arbeitnehmerkreisen und aus Vertreterinnen der
-Frauenorganisationen gewählt.
-18
+stellvertretenden vorsitzenden Person, mindestens vier Beisitzenden und
+mindestens vier Ersatzbeisitzenden zusammen.
+3 Die Beisitzenden und Ersatzbeisitzenden werden zur Hälfte aus
+Arbeitgeberinnen- und Arbeitgeberkreisen, die übrigen Beisitzenden und
+Ersatzbeisitzenden je zu einem Viertel aus Arbeitnehmerinnen- und
+Arbeitnehmerkreisen und aus Vertreterinnen der Frauenorganisationen
+gewählt.
+4 Die Schlichtungsbehörde verhandelt unter der Leitung der vorsitzenden
+Person mit vier Beisitzenden, nämlich zwei Frauen und zwei Männern.
+Zwei Beisitzer oder Beisitzerinnen vertreten die Arbeitgeber, eine oder
+einer die Arbeitnehmer und eine oder einer die Frauenorganisationen.
+19
 
 130.1
 
 Justizgesetz
-
-4 Die Schlichtungsbehörde verhandelt unter der Leitung der vorsitzenden
-
-Person mit vier Beisitzenden, nämlich zwei Frauen und zwei Männern.
-Zwei Beisitzer oder Beisitzerinnen vertreten die Arbeitgeber, eine oder
-einer die Arbeitnehmer und eine oder einer die Frauenorganisationen.
 
 4. KAPITEL
 Strafrechtspflege
 1. ABSCHNITT
 Behörden
 Art. 63
-
 Strafverfolgungsbehörden
-
 Strafverfolgungsbehörden sind:
 a) die Kantonspolizei;
 b) die Staatsanwaltschaft sowie die Jugendrichterinnen und Jugendrichter;
@@ -1027,19 +1037,18 @@ Art. 65
 Der Staatsrat bestimmt die Offizierinnen und Offiziere der
 Kantonspolizei, die mit den Aufgaben betraut sind, die dieses Gesetz den
 Offizierinnen und Offizieren der Gerichtspolizei überträgt.
-
-19
-
-Justizgesetz
-
-130.1
-
+3
 Die Befugnisse der Kantonspolizei richten sich nach der
 Spezialgesetzgebung und nach der Strafprozessordnung. In Fällen der
 Bundesgerichtsbarkeit richten sie sich nach Artikel 27 StPO.
 4 Die Organisation der Kantonspolizei wird in einem Spezialgesetz
 geregelt.
-3
+
+20
+
+Justizgesetz
+
+130.1
 
 3. ABSCHNITT
 Staatsanwaltschaft
@@ -1061,19 +1070,16 @@ Jahre
 eine
 Generalstaatsanwältin oder einen Generalstaatsanwalt sowie eine
 stellvertretende Generalstaatsanwältin oder einen stellvertretenden
-Generalstaatsanwalt. Sie können einmal wiedergewählt werden.
+Generalstaatsanwalt. Sie können zweimal wiedergewählt werden.
 Art. 67
 Generalstaatsanwältin bzw. Generalstaatsanwalt
-Der Staatsanwaltschaft steht eine Generalstaatsanwältin oder ein
+1 Der Staatsanwaltschaft steht eine Generalstaatsanwältin oder ein
 Generalstaatsanwalt vor.
 2 Die Generalstaatsanwältin oder der Generalstaatsanwalt teilt den
 Staatsanwältinnen und Staatsanwälten die Angelegenheiten unter
 Berücksichtigung der Sprache und der Art der Straftat zu und achtet dabei
 auf eine gleichmässige Verteilung der Arbeitslast.
-1
-
 3 Sie oder er ist insbesondere dafür zuständig:
-
 a) Anweisungen für den ordnungsgemässen Betrieb der Staatsanwaltschaft
 zu erteilen;
 b) zur einheitlichen Durchsetzung des staatlichen Strafanspruchs
@@ -1082,21 +1088,24 @@ die übrigen Strafverfolgungsbehörden zu erlassen;
 c) zusammen mit dem Staatsrat die Kriminalpolitik zu bestimmen;
 d) bei Vernehmlassungsverfahren zu strafrechtlichen Vorlagen Stellung zu
 nehmen;
-20
-
-130.1
-
-Justizgesetz
-
 e) die Staatsanwaltschaft nach aussen zu vertreten;
 f) die den Staatsanwältinnen und Staatsanwälten übertragenen Befugnisse
 wahrzunehmen.
 4 Sie oder er kann gegen die Strafbefehle der Staatsanwältinnen und
 Staatsanwälte oder anderer Strafverfolgungsbehörden Einsprache erheben
+
+21
+
+130.1
+
+Justizgesetz
+
 und genehmigt die Nichtanhandnahme-, die Sistierungs- und die
 Einstellungsverfügungen.
 Art. 68
+
 Stellvertretung
+
 Die Stellvertretende Generalstaatsanwältin oder der Stellvertretende
 Generalstaatsanwalt vertritt die Generalstaatsanwältin oder den
 Generalstaatsanwalt in ihren Aufgaben.
@@ -1117,50 +1126,48 @@ Art. 70
 b) Stellung
 
 1 Alle Staatsanwältinnen und Staatsanwälte sind einander gleichgestellt.
-
-Das Reglement der Staatsanwaltschaft sieht Spezialisierungen vor,
+2 Das Reglement der Staatsanwaltschaft sieht Spezialisierungen vor,
 namentlich für die Bereiche Sexualdelikte, Wirtschaftsdelikte und
 Jugendkriminalität.
-
-2
 
 Art. 71
 
 c) Jugendstaatsanwältinnen und -anwälte
 
+1
+
 Die auf dem Gebiet der Jugendkriminalität spezialisierten
 Staatsanwältinnen und Staatsanwälte bilden die Jugendstaatsanwaltschaft.
 Sie nehmen alle Befugnisse wahr, die nach der Jugendstrafprozessordnung
-der Jugendstaatsanwaltschaft zustehen.
-
-1
-
+der Jugendstaatsanwaltschaft zustehen. Sie können insbesondere gegen
+Strafbefehle Einsprache erheben und Nichtanhandnahme-, Sistierungs- und
+Einstellungsverfügungen genehmigen.
 2 Sie können auch Verfahren gegen Erwachsene führen.
-
-21
+4. ABSCHNITT
+Zwangsmassnahmengericht
+Art. 72
+Stellung
+1 Das Zwangsmassnahmengericht im Sinne der Artikel 18 StPO und 7 Abs.
+1 Bst. a JStPO ist für das ganze Kantonsgebiet zuständig.
+22
 
 130.1
 
 Justizgesetz
 
-4. ABSCHNITT
-Zwangsmassnahmengericht
-Art. 72
-
-Stellung
-
-1 Das Zwangsmassnahmengericht im Sinne der Artikel 18 StPO und 7 Abs.
-
-1 Bst. a JStPO ist für das ganze Kantonsgebiet zuständig.
 2 Es kann einem Gericht, das vom Staatsrat bezeichnet wird, administrativ
+
 zugewiesen werden, verfügt dort über seine Zustelladresse und darf sowohl
 die Infrastruktur als auch das Personal dieses Gerichts für seine
 Aufgabenerfüllung in Anspruch nehmen.
 3 Das Zwangsmassnahmengericht trifft seine Entscheide durch eine
 Einzelrichterin oder einen Einzelrichter.
 Art. 73
+
 Zusammensetzung
+
 1 Das Zwangsmassnahmengericht wird von sechs Berufsrichtern gebildet;
+
 zwei von ihnen sind ordentliche Mitglieder und vier sind Ersatzmitglieder.
 Das Zwangsmassnahmengericht entscheidet ohne Gerichtsschreiberin oder
 Gerichtsschreiber.
@@ -1168,11 +1175,13 @@ Gerichtsschreiber.
 Berufsrichterinnen und Berufsrichter sowie besonders befähigte
 Gerichtsschreiberinnen und Gerichtsschreiber sein.
 Art. 74
+
 Zuständigkeit
+
 Unabhängig von seinen strafprozessualen Befugnissen entscheidet das
-Zwangsmassnahmengericht als einzige kantonale Instanz auch über
-Zwangsmassnahmen im Ausländerrecht, soweit hierfür die richterliche
-Beurteilung vorgeschrieben ist.
+Zwangsmassnahmengericht erstinstanzlich über Zwangsmassnahmen im
+Ausländerrecht, soweit hierfür die richterliche Beurteilung vorgeschrieben
+ist.
 5. ABSCHNITT
 Erstinstanzliche Gerichte
 Art. 75
@@ -1184,18 +1193,25 @@ Einzelgericht das Amt der Polizeirichterin oder des Polizeirichters aus.
 2 Sofern das Gesetz keine andere Behörde als zuständig bezeichnet,
 beurteilt die Polizeirichterin oder der Polizeirichter erstinstanzlich:
 a) Übertretungen;
+b) Verbrechen und Vergehen, mit Ausnahme derer, für welche die
+Staatsanwaltschaft eine Freiheitsstrafe von mehr als 18 Monaten, eine
+Verwahrung nach Artikel 64 StGB, eine Behandlung nach Artikel 59
+Abs. 3 StGB oder, bei gleichzeitig zu widerrufender bedingter
+Sanktion, einen Freiheitsentzug von mehr als zwei Jahren beantragt.
 
-22
+23
 
 130.1
 
 Justizgesetz
 
-b) Verbrechen und Vergehen, für die eine Freiheitsstrafe von höchstens
-einem Jahr zu erwarten ist.
 Art. 76
+
 b) Massgebende Strafe
-1 Für die Bestimmung der Zuständigkeit der Polizeirichterin bzw. des
+
+1
+
+Für die Bestimmung der Zuständigkeit der Polizeirichterin bzw. des
 Polizeirichters oder des Strafgerichts ist diejenige Strafe massgebend, die
 aufgrund der Aktenlage und der Praxis der urteilenden Behörden in
 vergleichbaren Fällen für die Staatsanwaltschaft im Zeitpunkt der
@@ -1208,8 +1224,8 @@ Artikel 334 StPO an das Strafgericht, wenn sie oder er zum Schluss kommt,
 dass ihre oder seine Urteilskompetenz überschritten wird.
 4 Die Verfahrensleitung des Strafgerichts kann die Sache an die
 Polizeirichterin oder den Polizeirichter überweisen, wenn das Strafgericht
-offensichtlich unzuständig ist und alle Parteien der Überweisung
-zustimmen.
+offensichtlich unzuständig ist und die beschuldigten Personen und die
+Staatsanwaltschaft zustimmen.
 Art. 77
 
 Bezirksstrafgericht
@@ -1234,37 +1250,34 @@ verfügen müssen.
 Berufsrichterinnen und Berufsrichter des Strafgerichts. Diese Person muss
 eine angemessene Ausbildung im Wirtschafts- und Finanzwesen haben. Sie
 kann daneben das Amt einer Berufsrichterin oder eines Berufsrichters in
+Angelegenheiten ausüben, für die nicht das Wirtschaftsstrafgericht
+zuständig ist.
 
-23
+24
 
 130.1
 
 Justizgesetz
 
-Angelegenheiten ausüben, für die nicht das Wirtschaftsstrafgericht
-zuständig ist.
 Art. 79
+
 b) Zuständigkeit
+
 Das Wirtschaftsstrafgericht beurteilt die Angelegenheiten, die
 hauptsächlich Vermögensdelikte oder Urkundenfälschungen betreffen,
 wenn ihre Abklärung besondere wirtschaftliche Kenntnisse oder die
 Würdigung einer grossen Zahl von Beweisurkunden erfordert.
 Art. 80
-
 c) Arbeitsweise
-
 1 Das Wirtschaftsstrafgericht tagt unter dem Vorsitz der Präsidentin bzw.
-
 des Präsidenten mit vier Beisitzenden.
-Das Wirtschaftsstrafgericht tagt in der Regel am Gerichtsstand der
+2 Das Wirtschaftsstrafgericht tagt in der Regel am Gerichtsstand der
 Strafverfolgung. Es kann die Räumlichkeiten der anderen Gerichtsbehörden
 benutzen.
 3 Das Wirtschaftsstrafgericht wählt zu seiner Gerichtsschreiberin oder
 seinem Gerichtsschreiber eine Person, die bei einer ordentlichen Behörde
 eine solche Funktion ausübt, oder stellt jemanden zu diesem Zweck für die
 Dauer der betreffenden Verfahren an.
-2
-
 Art. 81
 
 Jugendstrafgericht
@@ -1288,18 +1301,18 @@ besitzen.
 Beisitzenden.
 3 Sind die Beisitzenden verhindert, so können die Präsidentinnen und
 Präsidenten als Beisitzende amten.
-
-24
-
-130.1
-
-Justizgesetz
-
 Art. 83
 c) Jugendrichterinnen und Jugendrichter
 1 Die Präsidentinnen und Präsidenten des Jugendstrafgerichts sind die
 Untersuchungsbehörde im Sinne von Artikel 6 Abs. 2 JStPO.
+
+25
+
+130.1
+
+Justizgesetz
 2
+
 Sie
 nehmen
 alle
@@ -1307,13 +1320,15 @@ Befugnisse
 wahr,
 die
 nach
-der
 Jugendstrafprozessordnung der Untersuchungsbehörde zustehen.
 3 Sie können eine Mediation anordnen.
-
 Art. 84
 
+der
+
 Oberamtsperson
+
+1
 
 Die Oberamtsperson beurteilt die Angelegenheiten, die nach der
 Spezialgesetzgebung in ihre Zuständigkeit fallen.
@@ -1323,8 +1338,6 @@ Antragsdelikte Gegenstand des Verfahrens sind und das Zustandekommen
 einer Einigung nicht von vornherein aussichtslos erscheint.
 3 Die Oberamtsperson hält das Ergebnis der Verhandlung im Protokoll fest
 und übermittelt dieses der Staatsanwaltschaft.
-1
-
 6. ABSCHNITT
 Strafkammer und Strafappellationshof
 Art. 85
@@ -1335,9 +1348,7 @@ den Artikeln 21 StPO und 7 Abs. 1 Bst. d JStPO.
 5. KAPITEL
 Verwaltungsrechtspflege
 Art. 86
-
 Erstinstanzliches Verwaltungsverfahren
-
 Das erstinstanzliche Verwaltungsverfahren wird von den dafür gesetzlich
 vorgesehenen Behörden geführt.
 Art. 87
@@ -1348,17 +1359,16 @@ a) Im Allgemeinen
 Das Kantonsgericht beurteilt als letzte kantonale Instanz
 verwaltungsrechtliche Streitigkeiten, soweit sie nicht durch Gesetz in die
 endgültige Zuständigkeit einer anderen Behörde gelegt werden.
+2 Es erkennt als einzige kantonale Instanz über alle verwaltungsrechtlichen
+Klagen, deren Beurteilung nicht durch Gesetz einer anderen Behörde
+zugewiesen wird.
 
-25
+26
 
 130.1
 
 Justizgesetz
 
-2 Es erkennt als einzige kantonale Instanz über alle verwaltungsrechtlichen
-
-Klagen, deren Beurteilung nicht durch Gesetz einer anderen Behörde
-zugewiesen wird.
 Art. 88
 
 b) Steuergerichtshof
@@ -1382,33 +1392,35 @@ Justizrat
 Stellung
 Art. 90
 1 Der Justizrat ist die Aufsichtsbehörde über die Justiz.
-
-Er ist gegenüber der gesetzgebenden, der vollziehenden und der
+2 Er ist gegenüber der gesetzgebenden, der vollziehenden und der
 richterlichen Gewalt unabhängig.
-
-2
-
 3 Die Oberaufsicht des Grossen Rates bleibt vorbehalten.
-
 2. KAPITEL
 Befugnisse
 Art. 91
 1 Der Justizrat hat folgende Befugnisse:
-
 a) Er übt die administrative Aufsicht über die Gerichtsbehörden aus.
 b) Er übt die disziplinarische Aufsicht über die Richterinnen und Richter
 aus.
-26
+c) Er beantwortet die Fragen über die Gerichtsverwaltung, die an den
+Grossen Rat gerichtet werden.
 
-130.1
+27
 
 Justizgesetz
 
-c) Er beantwortet die Fragen über die Gerichtsverwaltung, die an den
-Grossen Rat gerichtet werden.
+130.1
+
 d) Er kann ausnahmsweise in dringenden Fällen eine Richterin oder einen
 Richter für höchstens sechs Monate ernennen. Er teilt dies unverzüglich
 der Justizkommission mit.
+dbis) Ausserdem kann er bei voraussichtlich längerer Verhinderung einer
+Richterin oder eines Richters für höchstens zwölf Monate eine
+Ersatzperson ernennen. Schliesslich kann er im besonderen Bedarfsfall
+eine Richterin oder einen Richter ernennen für die Behandlung
+aussergewöhnlich umfangreicher, wichtiger oder besonderer Fälle.
+Diese Ernennungen müssen vom Grossen Rat nach Stellungnahme der
+Justizkommission genehmigt werden.
 e) Er übt des Weiteren alle Befugnisse aus, die ihm vom Gesetz
 übertragen werden.
 2 Er nimmt zuhanden des Grossen Rates Stellung zu den Bewerbungen für
@@ -1418,17 +1430,11 @@ richterlichen Tätigkeiten ist gewährleistet.
 3. KAPITEL
 Organisation und Geschäftsführung
 Art. 92
-
 Im Allgemeinen
-
 1 Der Justizrat regelt seine Organisation und Geschäftsführung selbst; die
-
 folgenden Bestimmungen bleiben vorbehalten.
-Die Bestimmungen des Reglements über die Organisation und die
+2 Die Bestimmungen des Reglements über die Organisation und die
 Arbeitsweise der Kommissionen des Staates sind subsidiär anwendbar.
-
-2
-
 Art. 93
 Mitglieder
 1 Die Mitglieder des Justizrates werden vom Grossen Rat für eine
@@ -1442,6 +1448,13 @@ Vorsitz
 Der Justizrat bezeichnet für die Dauer von drei Jahren seine Präsidentin
 oder seinen Präsidenten und seine Vizepräsidentin oder seinen
 Vizepräsidenten. Wiederwahl ist möglich.
+
+28
+
+130.1
+
+Justizgesetz
+
 Art. 95
 
 Sekretariat
@@ -1450,30 +1463,21 @@ Sekretariat
 
 oder einem juristischen Sekretär und dem nötigen administrativen Personal.
 2 Er stellt die Mitglieder des Sekretariates an.
-
-27
-
-130.1
-
-Justizgesetz
-
 3 Das Dienstverhältnis der Mitglieder des Sekretariates richtet sich nach der
-
 Gesetzgebung über das Staatspersonal.
-
 Art. 96
+
 Übertragung von Aufgaben
+
 1 Der Justizrat kann einem oder mehreren seiner Mitglieder die Instruktion
+
 von Verfahren und die Vorbereitung von Entscheiden übertragen.
 2 Für die Inspektionen kann er eine Delegation, die mindestens zwei
 Mitglieder umfassen muss, entsenden.
 Art. 97
-
 Sitzungen
-
 1 Der Justizrat tagt so oft sich dies als notwendig erweist.
 2 In dringenden Fällen oder bei Angelegenheiten von geringer Bedeutung
-
 kann er auf dem Zirkulationsweg entscheiden, es sei denn, ein Mitglied sei
 dagegen.
 Art. 98
@@ -1482,9 +1486,7 @@ Amtsgeheimnis
 
 Die Mitglieder des Justizrates unterstehen dem Amtsgeheimnis.
 Art. 99
-
 Information der Öffentlichkeit
-
 Der Justizrat informiert regelmässig die Öffentlichkeit durch seine
 Präsidentin oder seinen Präsidenten und ausserdem jedes Mal, wenn die
 Situation es verlangt.
@@ -1497,23 +1499,20 @@ VI. TITEL
 Aufsicht
 1. KAPITEL
 Aufsichtsbehörden
-Art. 101
-
-Justizrat
-
+Art. 101 Justizrat
 1 Richterinnen und Richter unterstehen der Aufsicht des Justizrats.
-2 Die Gerichtsbehörden erstatten dem Justizrat einen jährlichen
-Tätigkeitsbericht und liefern ihm alle zur Ausübung seiner Tätigkeit
-notwendigen Informationen.
 
-28
+29
 
 130.1
 
 Justizgesetz
+2
 
+Die Gerichtsbehörden erstatten dem Justizrat einen jährlichen
+Tätigkeitsbericht und liefern ihm alle zur Ausübung seiner Tätigkeit
+notwendigen Informationen.
 3 Der Justizrat übt seine Aufsicht von Amtes wegen aus; er stützt sich dabei
-
 auf die von ihm gesammelten Informationen, auf Beschwerden und
 Anzeigen.
 4 Liegt ein Sachverhalt vor, der nach Ansicht des Justizrats Anlass zu einer
@@ -1533,16 +1532,18 @@ der Finanz- und der Personalverwaltung.
 2 Die Berufsrichterinnen und Berufsrichter üben die Aufsicht über die
 Gerichtsschreiberei aus, erteilen die nötigen Weisungen und überwachen
 die ordnungsgemässe Erledigung der Geschäfte.
-3
-Die Finanzkontrolle über die Kanzleien der Gerichte, der
-Staatsanwaltschaft und der Oberämter wird von dem für die
-Finanzkontrolle zuständigen Amt 1) ausgeübt.
+3 Die Finanzkontrolle über die Gerichtsbehörden und der Oberämter wird
+von dem für die Finanzkontrolle zuständigen Amt 1) ausgeübt.
 1) Heute: Finanzinspektorat.
 
 2. KAPITEL
 Disziplinarrecht
-Art. 103 Massnahmen
+Art. 103
+
+Massnahmen
+
 1 Gegen Richterinnen und Richter, die ihre Dienstpflichten absichtlich oder
+
 fahrlässig verletzen oder deren Verhalten mit der Würde ihres Amtes
 unvereinbar ist, können folgende Disziplinarmassnahmen ergriffen werden:
 a) der Ordnungsruf;
@@ -1550,18 +1551,22 @@ b) der Verweis;
 c) die disziplinarische Abberufung.
 2 Zusammen mit dem Verweis kann die Abberufung angedroht werden.
 
-Art. 104 Verfahren
-1 Die Disziplinarmassnahmen können nur nach einer vom Justizrat
-geführten Untersuchung ausgesprochen werden. Die betroffene Person wird
-über die Eröffnung der Untersuchung in Kenntnis gesetzt.
-29
+30
 
 130.1
 
 Justizgesetz
 
-2 Die betroffene Person wird mündlich angehört. Nach der Untersuchung
+Art. 104
 
+Verfahren
+
+1
+
+Die Disziplinarmassnahmen können nur nach einer vom Justizrat
+geführten Untersuchung ausgesprochen werden. Die betroffene Person wird
+über die Eröffnung der Untersuchung in Kenntnis gesetzt.
+2 Die betroffene Person wird mündlich angehört. Nach der Untersuchung
 kann sie eine schriftliche Stellungnahme einreichen und eine ergänzende
 Untersuchung beantragen.
 3 Im Übrigen sind die Bestimmungen des Gesetzes über die
@@ -1576,9 +1581,7 @@ Zuständigkeit
 der Sachverhalt könnte eine Abberufung rechtfertigen, so überweist er die
 Akten dem Grossen Rat; dieser unterbreitet sie seiner Justizkommission zur
 Stellungnahme.
-
 3 Er informiert das Kantonsgericht.
-
 Art. 106
 
 Verjährung
@@ -1600,24 +1603,26 @@ Gründe
 1 Ausser aus disziplinarischen Gründen werden Richterinnen und Richter
 
 abberufen, wenn sie:
-
 a) die Wählbarkeitsvoraussetzungen nicht mehr erfüllen;
 b) sich als unfähig erweisen oder ein anderer Grund vorliegt, der die
 Belassung im Amt verunmöglicht;
 c) ihre Wohnsitzpflicht gemäss Artikel 7 nicht erfüllen.
-Wenn die Umstände es erlauben, werden sie vor der Abberufung
-schriftlich verwarnt.
 
-2
-
-30
+31
 
 130.1
 
 Justizgesetz
+2
 
-Art. 108 Eröffnung des Verfahrens
+Wenn die Umstände es erlauben, werden sie vor der Abberufung
+schriftlich verwarnt.
+Art. 108
+
+Eröffnung des Verfahrens
+
 1 Das Abberufungsverfahren wird vom Justizrat eröffnet. Im Übrigen ist
+
 Artikel 104 anwendbar.
 2 Der Justizrat kann gemäss den Bestimmungen des Gesetzes über das
 Staatspersonal, die sinngemäss gelten, die betroffene Person vorläufig in
@@ -1631,10 +1636,8 @@ Verfahren vor dem Grossen Rat
 1 Die Justizkommission prüft die Akten, hört die betroffene Person an und
 
 stellt dem Plenum Antrag.
-
 2 Die Beratungen und die Abstimmung sind geheim.
 3 Der Entscheid wird dem Justizrat mitgeteilt. Er ist endgültig.
-
 4. KAPITEL
 Verantwortlichkeit
 Art. 110
@@ -1663,8 +1666,7 @@ die mit der Anzeige oder der Sache befasst ist.
 3 Das Immunitätsaufhebungsverfahren richtet sich nach Artikel 173 des
 Grossratsgesetzes vom 6. September 2006. Der Justizrat erstattet einen
 Bericht zuhanden des Grossen Rats.
-
-31
+32
 
 130.1
 
@@ -1672,53 +1674,37 @@ Justizgesetz
 
 5. KAPITEL
 Administrative Aufsicht
-Art. 112
-
-Gegenstand
-
-Organisation und Arbeitsweise der Gerichtsbehörden unterstehen der
+Art. 112 Gegenstand
+1 Organisation und Arbeitsweise der Gerichtsbehörden unterstehen der
 administrativen Aufsicht des Justizrats.
-2 Der Justizrat kann dem Kantonsgericht für eine begrenzte Zeit, die nicht
-länger als eine Legislaturperiode sein darf, die administrative Aufsicht über
-diese Behörden übertragen. Er bekommt in diesem Fall unverzüglich eine
-Kopie der Berichte über die vom Kantonsgericht durchgeführten
-Inspektionen.
-1
-
+2 Der Justizrat kann dem Kantonsgericht die administrative Aufsicht über
+diese Behörden übertragen. Das Kantonsgericht erstattet Bericht über die
+von ihm durchgeführten Inspektionen und weist auf allfällige Rückstände
+und andere Missstände hin.
 Art. 113
 
 Ausübung der Aufsicht
 
 1 Der Justizrat übt seine Aufsicht namentlich wie folgt aus:
 
-a) Er prüft die Jahresberichte des Kantonsgerichts und der übrigen
-Gerichtsbehörden.
+a) Er prüft die Berichte der Gerichtsbehörden.
 b) Er inspiziert die Gerichtsbehörden mindestens einmal pro Jahr.
 c) Er behandelt die Anzeigen und Klagen gegen Richterinnen und Richter.
-Er ist die zuständige Behörde für die Durchführung administrativer
+2 Er ist die zuständige Behörde für die Durchführung administrativer
 Untersuchungen. Artikel 129 des Gesetzes vom 17. Oktober 2001 über das
 Staatspersonal gilt sinngemäss.
 3 Die Gerichtsbehörden stellen dem Justizrat alle Informationen und
 Dokumente zur Verfügung, die dieser zur Erfüllung seiner Aufgaben
 benötigt. Das Amtsgeheimnis kann dem Justizrat nicht entgegengehalten
 werden.
-2
-
-Art. 114
-
-Instrumentarium
-
+Art. 114 Instrumentarium
 1 Der Justizrat kann gegenüber den Gerichtsbehörden Weisungen erlassen,
-
 Instruktionen erteilen und jede andere notwendige Massnahme treffen.
-
 2 Er sorgt namentlich für die Weiterbildung der Richterinnen und Richter.
-
-Der Justizrat kann dem Grossen Rat Anträge zur Verbesserung der
+3 Der Justizrat kann dem Grossen Rat Anträge zur Verbesserung der
 Arbeitsweise der Gerichtsbehörden unterbreiten.
-3
 
-32
+33
 
 130.1
 
@@ -1732,10 +1718,8 @@ Art. 115
 
 Verfahrenssprache
 a) Im Allgemeinen
-
 1 Verfahrenssprache ist Deutsch oder Französisch.
 2 Das Verfahren wird durchgeführt:
-
 a) in den Bezirken Saane, Greyerz, Glane, Broye und Vivisbach auf
 Französisch;
 b) im Sensebezirk auf Deutsch;
@@ -1770,11 +1754,12 @@ deutschsprechend sind oder ihr Einverständnis geben.
 2 Im Greyerzbezirk kann eine deutschsprechende beschuldigte Person mit
 Wohnsitz in Jaun Deutsch oder Französisch als Verfahrenssprache wählen.
 
-33
+34
 
 130.1
 
 Justizgesetz
+3
 
 Sprechen im Seebezirk oder in einem Fall nach Absatz 2 mehrere
 Beschuldigte nicht dieselbe Amtssprache, so ist die Verfahrenssprache die
@@ -1782,18 +1767,27 @@ Amtssprache, die die beschuldigte Person spricht, der im konkreten Fall die
 schwerste Strafe oder Massnahme droht. In zweiter Linie stellt die
 Richterin oder der Richter auf weitere Kriterien ab, etwa auf die Zahl der
 Beschuldigten oder Geschädigten, die dieselbe Sprache sprechen.
-3
-
 Art. 118
 
 d) Abweichungen
 
-Eine für den ganzen Kanton zuständige Behörde kann von den Regeln der
+1 Eine für den ganzen Kanton zuständige Behörde kann von den Regeln der
+
 Artikel 115 Abs. 2–4 und 117 abweichen, wenn den Verfahrensparteien
-daraus kein schwerwiegender Nachteil erwächst oder die beschuldigte
+daraus kein schwerwiegender Nachteil erwächst und die beschuldigte
 Person in einem Strafverfahren zustimmt.
-Art. 119 e) Übersetzung
-1 Die Verfahrensleitung weist Eingaben einer Partei, die nicht in der
+2 Bei Abweichungen nach Abs. 1 kann die Staatsanwaltschaft das
+Strafgericht oder die Polizeirichterin oder den Polizeirichter eines anderen
+Gerichtskreises anstelle des an sich zuständigen Gerichts anrufen, damit
+das Verfahren in der gleichen Sprache weitergeführt werden kann. Bei
+Streitigkeiten wird gemäss Artikel 135 Abs. 1 entschieden.
+Art. 119
+
+e) Übersetzung
+
+1
+
+Die Verfahrensleitung weist Eingaben einer Partei, die nicht in der
 Verfahrenssprache abgefasst sind grundsätzlich zurück und fordert die
 Partei auf, sich dieser Sprache zu bedienen; sie droht ihr an, auf die
 Eingabe nicht einzutreten, falls sie der Aufforderung nicht innert der
@@ -1803,65 +1797,99 @@ der Verfahrenssprache abgefasst sind, eine Übersetzung vorzulegen.
 3 Sie zieht für die Einvernahmen eine Übersetzerin oder einen Übersetzer
 bei, soweit dies nötig ist und sie nicht selbst in der Lage ist, diese Aufgabe
 zu erfüllen.
-Art. 120 f) Streitigkeiten
+4 Ist allen Beteiligten des Verfahrens eine andere Sprache als die
+Verfahrenssprache verständlich, so kann die Verfahrensleitung deren
+Verwendung zulassen.
+Art. 120
+
+f) Streitigkeiten
+
 Bei Streitigkeiten bestimmt die Verfahrensleitung die Sprache durch einen
 Zwischenentscheid.
-Art. 121 Fristablauf an Feiertagen
+Art. 121
+
+Fristablauf an Feiertagen
+
 1 Fällt der letzte Tag der Frist auf einen Samstag oder einen Sonntag oder
+
 einen anderen Feiertag, so endet die Frist in allen kantonalen Verfahren am
 nächstfolgenden Werktag.
-2 Als Feiertage gelten im ganzen Kanton Neujahr, Ostern, Pfingsten und
-Weihnachten und jeweils der folgende Tag sowie der Karfreitag, der
-Auffahrtstag, der Fronleichnamstag, der 1. August, der 15. August, der 1.
-November und der 8. Dezember.
-3 Absatz 1 ist im Strafverfahren nicht anwendbar, wenn die Frist in Stunden
-gesetzt wird.
-
-34
+35
 
 130.1
 
 Justizgesetz
 
-Art. 122 Öffentliche Bekanntmachung
+2 Als Feiertage gelten im ganzen Kanton Neujahr, Ostern, Pfingsten und
+
+Weihnachten und jeweils der folgende Tag sowie der Karfreitag, der
+Auffahrtstag, der Fronleichnamstag, der 1. August, der 15. August, der 1.
+November und der 8. Dezember.
+3 Absatz 1 ist im Strafverfahren nicht anwendbar, wenn die Frist in Stunden
+gesetzt wird.
+Art. 122
+
+Öffentliche Bekanntmachung
+
 Öffentliche Bekanntmachungen des Kantons erfolgen durch Publikation im
 Amtsblatt des Kantons Freiburg und, falls die Behörde es für notwendig
 erachtet, zusätzlich in anderen Zeitungen.
 Art. 123
 
 Unentgeltliche Rechtspflege
-
-Die unentgeltliche Rechtspflege richtet sich nach dem anwendbaren
-Verfahrensgesetz.
+a) Im Allgemeinen
+1 Die unentgeltliche Rechtspflege richtet sich nach dem anwendbaren
+Verfahrensgesetz. Sie kann gewährt werden, wenn jemand nicht über die
+notwendigen Mittel verfügt, um die Verfahrenskosten zu bezahlen, und
+wenn das Verfahren aus Sicht einer vernünftigen Prozesspartei nicht von
+vornherein aussichtslos scheint.
+1bis Die Gewährung der unentgeltlichen Rechtspflege kann von einer
+monatlichen Beteiligung, die einer vorzeitigen Rückerstattung der
+Leistungen des Gemeinwesens gleichkommt, abhängig gemacht werden.
 2 Die für die Beziehungen zur richterlichen Gewalt zuständige Direktion 1)
 richtet dem bezeichneten Rechtsbeistand über das für diese Beziehungen
 zuständige Amt die Entschädigungen aus, die von der zuständigen
 Gerichtsbehörde festgesetzt wurde.
 3 Das für die Beziehungen zur richterlichen Gewalt zuständige Amt 2)
 fordert gegebenenfalls die im Rahmen der unentgeltlichen Rechtspflege
-erbrachten Leistungen zurück.
+erbrachten Leistungen zurück. Es erhält zu diesem Zweck eine Kopie der
+Aufstellung aller Entscheide, mit denen die unentgeltliche Rechtspflege
+gewährt wurde und mit denen die Entschädigungen der amtlich bestellten
+Anwältinnen und Anwälte festgesetzt wurden.
+3bis Die Gerichtsbehörden sind angehalten, das für die Beziehungen zur
+richterlichen Gewalt zuständige Amt über alle Ereignisse, von denen sie
+Kenntnis erhalten haben und die einen Einfluss auf die finanzielle Situation
+der begünstigten Person haben und Anlass zu einer Rückerstattung der
+Kosten für die unentgeltliche Rechtspflege geben könnten, zu informieren.
 4 Um periodisch zu überprüfen, ob die Bedingungen für eine solche
 Rückforderung erfüllt sind, kann das für die Beziehungen zur richterlichen
 Gewalt zuständige Amt im Abrufverfahren auf die Daten des für die
 direkten Steuern zuständigen kantonalen Amtes 3) und der Betreibungsämter
+36
+
+130.1
+
+Justizgesetz
+
 zugreifen; die Bestimmungen des Datenschutzes bleiben vorbehalten. Der
 Staatsrat legt die Modalitäten in einem Reglement fest.
-1
-
 1) Heute: Sicherheits- und Justizdirektion.
 2) Heute: Amt für Justiz.
 3) Heute : Kantonale Steuerverwaltung.
 
-Art. 124
-
-Verfahrenskosten, Parteientschädigung und Entschädigung bei
-unentgeltlicher Rechtspflege
+Art. 124 b) Verfahrenskosten, Parteientschädigung und Entschädigung
 1 Der Staatsrat legt durch Verordnung den Tarif für die Verfahrenskosten
 und Gebühren, die Parteientschädigungen sowie die Entschädigungen bei
-unentgeltlicher Rechtspflege fest.
+unentgeltlicher Rechtspflege oder amtlicher Verteidigung fest. Ausserdem
+legt er den Tarif für die von der Strafrechtspflege gewährten
+Entschädigungen gemäss Artikel 429 ff. StPO fest.
 2 Bei der Festsetzung der Verfahrenskosten ist auf die wirtschaftlichen
 Verhältnisse der kostenpflichtigen Partei Rücksicht zu nehmen, sofern
 diese der Festsetzungsbehörde bekannt sind.
+3 Jede Behörde zieht die von ihr auferlegten, rechtskräftig festgesetzten
+Prozesskosten ein.
+4 Die Behörde, die als letzte kantonale Instanz entscheidet, kann
+Verfahrenskosten stunden oder erlassen.
 Art. 125
 
 Mediation
@@ -1870,12 +1898,6 @@ a) Grundlagen
 Die Verfahrensleitung kann den Gegenstand der Mediation beschränken.
 2 Bei Familienverfahren, bei denen die Interessen von Kindern berührt
 werden, namentlich bei Fragen des Sorgerechts und des Besuchrechts, kann
-35
-
-Justizgesetz
-
-130.1
-
 die Richterin oder der Richter die Eltern mit deren Zustimmung an eine
 Mediatorin oder einen Mediator überweisen; die Mediatorin oder der
 Mediator hat den Auftrag, die Parteien anzuhören und zu beraten, damit eine
@@ -1886,10 +1908,22 @@ vorbehalten.
 4 Der Staatsrat regelt durch Verordnung die Voraussetzungen für die
 Zulassung als Mediatorin oder Mediator. Es können staatliche
 Mediationsstellen eingerichtet werden.
-Art. 126 b) Stellung der Mediatorinnen und Mediatoren
+Art. 126
+
+b) Stellung der Mediatorinnen und Mediatoren
+
 1 Die Mediatorinnen und Mediatoren sind unabhängig und unparteiisch. Für
+
 sie gelten die Ausstandsgründe des anwendbaren Verfahrensrechts.
+
+37
+
+130.1
+
+Justizgesetz
+
 2 Die Mediatorinnen und Mediatoren sind über alle Umstände, die sie bei
+
 ihrer Tätigkeit erfahren, zur Verschwiegenheit verpflichtet.
 3 Die Familienmediatorin oder der Familienmediator muss über vertiefte
 Kenntnisse in Kinderspsychologie, Kindererziehung oder Sozialarbeit
@@ -1897,8 +1931,13 @@ verfügen.
 4 Der Staatsrat bestimmt durch Verordnung die übrigen Pflichten der
 Mediatorinnen und Mediatoren sowie das anwendbare Aufsichts- und
 Disziplinarrecht.
-Art. 127 c) Kosten
-1 Die Kosten der Mediation werden nach Massgabe des anwendbaren
+Art. 127
+
+c) Kosten
+
+1
+
+Die Kosten der Mediation werden nach Massgabe des anwendbaren
 Verfahrensgesetzes verteilt. War die Mediation erfolgreich, so kann dies
 bei der Festsetzung der Kosten berücksichtigt werden.
 2
@@ -1911,13 +1950,6 @@ Rechtspflege erfüllt sind.
 3 Der Staatsrat setzt durch Verordnung den Tarif für die Kosten der
 Mediation fest und bestimmt die Entschädigung der Mediatorinnen und
 Mediatoren bei unentgeltlicher Mediation.
-
-36
-
-130.1
-
-Justizgesetz
-
 2. KAPITEL
 Zivilprozessuale Bestimmungen
 Art. 128
@@ -1926,22 +1958,33 @@ Urteilsberatung (Art. 54 ZPO)
 
 1 Die Urteilsberatung ist nicht öffentlich.
 2 Das Gericht kann mit Zustimmung der Parteien Beratungen in
-
 Anwesenheit der Parteien oder der Öffentlichkeit durchführen.
+
 Art. 129
 
-Parteivertretung vor Miet- und Arbeitsgericht (Art. 68 ZPO)
-
-1 Vor Mietgericht können sich die Parteien auch durch eine Eigentümer-
-
-oder Mietervertretung oder die Verwalterin oder den Verwalter des
+Beruflich qualifizierte Vertreter/innen vor den Miet- und
+Arbeitsgerichten (Art. 68 Abs. 2 Bst. d ZPO)
+1 Vor Mietgericht können sich die Parteien auch durch eine Eigentümeroder Mietervertretung oder die Verwalterin oder den Verwalter des
 Mietgegenstands vertreten oder verbeiständen lassen.
+1bis Vor der Schlichtungsbehörde in Mietsachen können sich die Parteien
+auch durch eine gemäss Absatz 1 beruflich qualifizierte Vertreterin oder
+einen beruflich qualifizierten Vertreter verbeiständen lassen; Artikel 204
+ZPO gilt für die Vertretung.
+38
+
+130.1
+
+Justizgesetz
+
 2 Vor Arbeitsgericht können sich die Parteien auch durch eine Vertreterin
+
 oder einen Vertreter der Gewerkschaften oder der Arbeitgeber vertreten
 oder verbeiständen lassen.
 Art. 130
 
 Kosten in Mietsachen (Art. 116 ZPO)
+
+1
 
 Keine Gerichtskosten werden erhoben bei Mietstreitigkeiten über
 Wohnräume, wenn die Hauptwohnung des Mieters betroffen ist und diese
@@ -1949,8 +1992,6 @@ keine Luxuswohnung darstellt.
 2 Wenn dem Gericht hohe Auslagen entstehen, insbesondere weil ein
 Gutachten eingeholt werden musste, können den Parteien nach Massgabe
 ihres Unterliegens die Auslagen überbunden werden.
-1
-
 Art. 131
 
 Prozessleitung (Art. 124 ZPO)
@@ -1958,34 +1999,40 @@ Prozessleitung (Art. 124 ZPO)
 Bei einer Kollegialbehörde erfolgt die Prozessleitung durch die Präsidentin
 oder den Präsidenten, sofern sie nicht an ein Gerichtsmitglied delegiert
 wird.
+Art. 131a Rechtshilfe (Art. 196 ZPO)
+1 Begehren um Rechtshilfe müssen an die Präsidentin oder den Präsidenten
+des Gerichts desjenigen Gerichtskreises gerichtet werden, in dem sich die
+vom Rechtshilfebegehren betroffene Person oder Sache befindet.
+2 Die Behandlung des Rechtshilfebegehrens kann einer Gerichtsschreiberin
+oder einem Gerichtsschreiber unter der Verantwortung der zuständigen
+Präsidentin oder des zuständigen Präsidenten übertragen werden.
 Art. 132 Vollstreckung (Art. 343 ZPO)
 Zuständige Behörde im Sinne von Artikel 343 Abs. 3 ZPO ist die
 Kantonspolizei.
-Art. 133
-
-Vollstreckung öffentlicher Urkunden (Art. 347 ff. ZPO)
-
+Art. 133 Vollstreckung öffentlicher Urkunden (Art. 347 ff. ZPO)
 1…
 2 Der Antrag auf Vollstreckung der öffentlichen Urkunde nach Artikel 350
-
 Abs. 1 ZPO ist zu richten an:
 a) die Notariatsperson, welche die zu vollstreckende Urkunde erstellt hat,
 oder
-
-37
-
-130.1
-
-Justizgesetz
-
 b) die Notariatsperson, die vom zuständigen Amt für das Notariatswesen 1)
 bestimmt wurde.
 3 Die Notarin oder der Notar eröffnet die verlangte Verfügung nach Artikel
 136 ff. ZPO.
 1) Heute: Amt für Justiz.
 
-Art. 134 Schiedsgerichtsbarkeit (Art. 356 ZPO)
+39
+
+130.1
+
+Justizgesetz
+
+Art. 134
+
+Schiedsgerichtsbarkeit (Art. 356 ZPO)
+
 1 Ein Appellationshof des Kantonsgerichts ist zuständig für Beschwerden
+
 und Revisionsgesuche sowie für die Entgegennahme des Schiedsspruchs
 zur Hinterlegung und für die Bescheinigung der Vollstreckbarkeit im Sinne
 von Artikel 356 Abs. 1 ZPO.
@@ -1993,12 +2040,40 @@ von Artikel 356 Abs. 1 ZPO.
 Mitwirkung des staatlichen Gerichts erforderlich wird, insbesondere in den
 Fällen nach Artikel 356 Abs. 2 ZPO, ist die Präsidentin oder der Präsident
 des Bezirksgerichts zuständig.
+Art. 134a Haftung gemäss Bundesrecht
+1 Wird die Haftung des Gemeinwesens und seiner Amtsträgerinnen und
+Amtsträger im Bundesrecht geregelt, so kann die geschädigte Person ihre
+Ansprüche vor der Einreichung einer Klage gegen das Gemeinwesen
+schriftlich geltend machen:
+a) beim Staatsrat für Ansprüche von über 10 000 Franken gegen den Staat
+und bei den Direktionen des Staatsrats für einen kleineren Betrag;
+b) beim Gemeinderat oder beim Vorstand des Gemeindeverbandes für
+Ansprüche gegen die Gemeinde oder gegen den Gemeindeverband;
+c) beim vollziehenden Organ einer anderen öffentlich-rechtlichen
+Körperschaft für Ansprüche gegen diese;
+d) beim obersten Organ einer öffentlich-rechtlichen Anstalt für Ansprüche
+gegen diese.
+2 Das angegangene Organ nimmt innerhalb von sechs Monaten ab dem Tag,
+an dem die geschädigte Person ihren Anspruch geltend gemacht hat,
+schriftlich Stellung. Diese Frist kann durch ausdrückliche Vereinbarung
+unter den Beteiligten verlängert werden. Ohne fristgerechte Stellungnahme
+des angegangenen Organs gilt der Anspruch als abgelehnt.
+3 Das Vorgehen gemäss diesem Artikel unterbricht weder die Verjährung
+noch die Verwirkung der Verantwortlichkeitsklage.
+Art. 134b Pilotprojekte (Art. 401 ZPO)
+Der Staatsrat kann auf dem Verordnungsweg Bestimmungen über die
+Durchführung von Pilotprojekten erlassen.
+
+40
+
+130.1
+
+Justizgesetz
+
 3. KAPITEL
 Strafprozessuale Bestimmungen
-Art. 135
-
-Gerichtsstand (Art. 39 ff. StPO)
-
+Art. 135 Gerichtsstand (Art. 39 ff. StPO)
+1
 Bei
 Streitigkeiten
 über
@@ -2013,30 +2088,24 @@ entscheiden.
 2 Die Generalstaatsanwältin oder der Generalstaatsanwalt vertritt den
 Kanton Freiburg bei Verhandlungen mit nichtfreiburgischen Behörden
 sowie vor den Behörden, die über interkantonale Zuständigkeitsfragen zu
-entscheiden haben. Ausnahmsweise kann sie oder er diese Befugnis der
-vorläufig mit der Sache befassten Behörde übertragen.
+entscheiden haben. Sie oder er kann diese Befugnis der Behörde, die
+vorläufig mit der Sache befasst ist, oder der Staatsanwältin oder dem
+Staatsanwalt, die oder der mit der Angelegenheit beauftragt wurde,
+übertragen.
 3 Die Zuständigkeit, die auf inter- oder überkantonaler Ebene bestimmt
 worden ist, kann vor den freiburgischen Behörden nicht mehr in Frage
 gestellt werden.
-1
-
 Art. 136
 
 Nationale Rechtshilfe (Art. 43 ff. StPO)
+
+1
 
 Die interkantonale Rechtshilfe in Strafsachen richtet sich nach
 Bundesrecht.
 2 Bei Straftaten nach kantonalem Recht wird Rechtshilfe gewährt, sofern
 der ersuchende Kanton Gegenrecht hält; sie richtet sich nach Bundesrecht
 und den kantonalen Spezialbestimmungen.
-1
-
-38
-
-130.1
-
-Justizgesetz
-
 Art. 137 Internationale Rechtshilfe (Art. 54 f. StPO)
 1 Die internationale Rechtshilfe in Strafsachen richtet sich nach
 Bundesrecht.
@@ -2048,27 +2117,44 @@ zuständigen Behörden vor.
 3 Die Präsidentin oder der Präsident der Strafkammer bezeichnet die
 Richterin oder den Richter, die oder der für die Vollstreckbarerklärung
 (Exequatur) zuständig ist.
-4 Im Übrigen ist die mit der Sache befasste Behörde oder die
+
+41
+
+130.1
+
+Justizgesetz
+4
+
+Im Übrigen ist die mit der Sache befasste Behörde oder die
 Verfahrensleitung
 zuständig,
 Rechtshilfegesuche,
 die
 ihren
 Tätigkeitsbereich betreffen, entgegenzunehmen oder zu stellen.
-Art. 138 Gerichtsberichterstattung (Art. 72 StPO)
+Art. 138
+
+Gerichtsberichterstattung (Art. 72 StPO)
+
 Das
 Kantonsgericht
-erlässt
-ein
-Reglement
 Gerichtsberichterstattung.
+Art. 139
+
+erlässt
+
+ein
+
+Reglement
 
 über
 
 die
 
-Art. 139 Mitteilung an Behörden (Art. 75 und 84 StPO)
+Mitteilung an Behörden (Art. 75 und 84 StPO)
+
 1 Die Verfahrensleitung informiert die zuständigen Verwaltungsbehörden,
+
 wenn ein überwiegendes öffentliches Interesse dies rechtfertigt,
 insbesondere wenn der Sachverhalt Anlass zu einer administrativen
 Massnahme geben kann.
@@ -2080,22 +2166,32 @@ Vorbehalten bleiben die in anderen Gesetzen vorgesehenen
 Mitteilungspflichten oder -ermächtigungen.
 4 Die Staatsanwaltschaft zeigt dem Justizrat jede Strafuntersuchung an, die
 gegen eine Richterin oder einen Richter geführt wird.
-Art. 140 Bearbeitung von Personendaten (Art. 99 StPO)
+5 Die Polizei und das Oberamt werden von der zuständigen Behörde
+darüber informiert, welche Folge einer Anzeige, die von einer oder einem
+ihrer Mitarbeitenden gemacht wurde, gegeben wurde.
+Art. 140
+
+Bearbeitung von Personendaten (Art. 99 StPO)
+
 Die Bearbeitung und Aufbewahrung von Daten nach Abschluss des
 Strafverfahrens richtet sich nach Bundesrecht und überdies nach:
 a) dem Gesetz über den Datenschutz (DSchG);
 b) dem Reglement über die Sicherheit der Personendaten (DSR);
 c) den Richtlinien des Kantonsgerichts über die Vorarchivierung von
 Gerichtsakten.
-39
+Art. 141
 
-130.1
+Parteieigenschaft (Art. 104 Abs. 2 StPO)
+
+Eine kantonale Behörde kann sich im Strafverfahren als Partei
+konstituieren, soweit das Gesetz dies vorsieht.
+
+42
 
 Justizgesetz
 
-Art. 141 Parteieigenschaft (Art. 104 Abs. 2 StPO)
-Eine kantonale Behörde kann sich im Strafverfahren als Partei
-konstituieren, soweit das Gesetz dies vorsieht.
+130.1
+
 Art. 142
 
 Rechtsvertretung
@@ -2129,38 +2225,42 @@ Verordnungsweg einen Tarifzuschlag für während des Bereitschaftsdienstes
 geleistete Einsätze.
 Art. 145
 
-Einvernahmen (Art. 142 StPO)
-
-Mit Zustimmung der Parteien kann die Staatsanwaltschaft die
+Einvernahmen
+a) durch eine Gerichtsschreiberin oder einen Gerichtsschreiber
+(Art. 142 Abs. 1 StPO)
+1 Mit Zustimmung der Parteien kann die Staatsanwaltschaft die
 Durchführung der Einvernahmen an eine Gerichtsschreiberin oder einen
-Gerichtsschreiber delegieren. Sie kann die Einvernahme eines Opfers der
-Polizei anvertrauen.
+Gerichtsschreiber delegieren.
 2 Ausgeschlossen ist die Delegation in Verfahren wegen schwerer
 Straftaten.
-1
-
-40
-
-Justizgesetz
-
-130.1
-
+3
 Schwere Straftaten sind Delikte, für die das Gesetz eine
 Mindestfreiheitsstrafe von zwei Jahren vorschreibt oder bei denen der Tod
 eines Menschen verursacht wurde, sowie andere von der Staatsanwaltschaft
 durch Reglement bezeichnete Straftaten.
-3
+43
 
-Art. 146 Schutzmassnahmen (Art. 156 StPO)
+130.1
+
+Justizgesetz
+
+Art. 145a b) durch die Polizei (Art. 142 Abs. 2 StPO)
+Die Polizei kann im Auftrag der Staatsanwaltschaft Zeuginnen und Zeugen
+sowie Opfer einvernehmen.
+Art. 146
+
+Schutzmassnahmen (Art. 156 StPO)
+
 1 Bleiben Personen nach Abschluss des Verfahrens bedroht, so kann die für
+
 die Beziehungen zur richterlichen Gewalt zuständige Direktion alle
 Schutzmassnahmen treffen, die ihr für den Schutz dieser Personen nach
-Artikel 149 StPO angemessen erscheinen.
+Artikel 149 StPO angemessen erscheinen. Das Gleiche gilt für Personen,
+die ausserhalb eines Verfahrens gefährdet sind.
 2 Sie kann diese Personen namentlich mit einer Legende nach Artikel 288
 Abs. 1 StPO ausstatten und ihnen die hierfür erforderlichen Dokumente
 ausstellen.
 3 Der Staatsrat bestimmt die Einzelheiten.
-
 Art. 147 Beizug von Akten (Art. 194 StPO)
 Die Gerichtsbehörden können im Abrufverfahren auf die Daten des für die
 direkten Steuern zuständigen kantonalen Amtes 1) sowie der
@@ -2177,7 +2277,6 @@ a) Befugnisse der Polizei (Art. 198 StPO)
 1 Wo das Bundesrecht die Polizei zur Anordnung von Zwangsmassnahmen
 ermächtigt, steht diese Befugnis jedem Mitglied der Kantonspolizei zu.
 2 Allerdings kann nur ein Offizier der Gerichtspolizei:
-
 a) die Verlängerung der vorläufigen Festnahme auf über drei Stunden
 bewilligen (Art. 217 ff. StPO);
 b) in dringenden Fällen eine Ausschreibung veranlassen (Art. 210 Abs. 1
@@ -2188,7 +2287,7 @@ d) wenn Gefahr im Verzug ist, die Untersuchung von nicht einsehbaren
 Körperöffnungen und Körperhöhlen und ohne Befehle Durchsuchungen
 anordnen (Art. 241 Abs. 3 StPO),
 
-41
+44
 
 130.1
 
@@ -2196,12 +2295,18 @@ Justizgesetz
 
 e) eine Observation an allgemein zugänglichen Orten anordnen (Art. 282
 StPO).
-Art. 149 b) Mithilfe der Öffentlichkeit (Art. 211 StPO)
-1 Hilft die Öffentlichkeit bei der Fahndung mit, so kann die
+3 Die Spezialgesetzgebung bleibt vorbehalten.
+Art. 149
+
+b) Mithilfe der Öffentlichkeit (Art. 211 StPO)
+
+1
+
+Hilft die Öffentlichkeit bei der Fahndung mit, so kann die
 Verfahrensleitung für Personen, deren Mitwirkung sich für den Ausgang
-des Verfahrens als nützlich erweist, eine Belohnung vorsehen. Der Betrag
-der Belohnung wird mit Zustimmung der Präsidentin oder des Präsidenten
-der Strafkammer des Kantonsgerichts festgelegt.
+des Verfahrens als massgebend erweist, eine Belohnung vorsehen. Der
+Betrag der Belohnung wird mit Zustimmung der Präsidentin oder des
+Präsidenten der Strafkammer des Kantonsgerichts festgelegt.
 2 Der Staatsrat regelt auf dem Verordnungsweg die Einzelheiten und
 bestimmt die Beträge, die als Belohnung ausgerichtet werden können.
 Art. 150
@@ -2215,9 +2320,17 @@ Art. 151 d) Rechtsstellung der inhaftierten Person (Art. 235 StPO)
 Der Staatsrat regelt auf dem Verordnungsweg die Rechte und Pflichten der
 inhaftierten Personen, ihre Beschwerdemöglichkeiten und die
 Disziplinarmassnahmen.
-Art. 152 e) Aufsicht über die Haftanstalten
-Die Aufsicht über die Haftanstalten
+Art. 152
+
+e) Aufsicht über die Haftanstalten
+
+Die Aufsicht über
 Spezialgesetzgebung.
+Art. 153
+
+die
+
+Haftanstalten
 
 richtet
 
@@ -2227,14 +2340,39 @@ nach
 
 der
 
-Art. 153 f) Vorzeitiger Straf- und Massnahmenvollzug (Art. 236 StPO)
+f) Vorzeitiger Straf- und Massnahmenvollzug (Art. 236 StPO)
+
 Der vorzeitige Straf- und Massnahmenvollzug bedarf der Zustimmung der
 Vollzugsbehörde gemäss dem Einführungsgesetz zum Strafgesetzbuch.
-Art. 154 g) Aussergewöhnliche Todesfälle (Art. 253 StPO)
+Art. 154
+
+g) Aussergewöhnliche Todesfälle (Art. 253 StPO)
+
 1 Jede Ärztin und jeder Arzt ist verpflichtet, aussergewöhnliche Todesfälle
+
 unverzüglich der Polizei oder der Staatsanwaltschaft mitzuteilen.
+
 2 Die Folgen der Verletzung dieser Mitteilungspflicht bestimmen sich nach
+
 der Gesundheitsgesetzgebung.
+
+Art. 154a gbis) Aussonderung von Informationen (Art. 271 StPO)
+Die
+Informationen
+werden
+unter
+der
+Leitung
+Zwangsmassnahmengerichts gemäss Artikel 271 StPO ausgesondert.
+
+des
+
+45
+
+130.1
+
+Justizgesetz
+
 Art. 155
 
 h) Stellung der verdeckten Ermittlerinnen und Ermittler und der
@@ -2243,21 +2381,25 @@ Führungspersonen (Art. 286 ff. StPO)
 Einvernehmen mit dem für das Personalwesen zuständigen Amt die Rechte
 und Pflichten der Privatperson fest, die als verdeckte Ermittlerin oder
 verdeckter Ermittler angestellt sind.
-42
-
-130.1
-
-Justizgesetz
-
 2 Sie oder er handelt die notwendigen Verträge aus und schliesst sie ab.
-
-Für verdeckt ermittelnde Personen und Führungspersonen, die der
+3 Für verdeckt ermittelnde Personen und Führungspersonen, die der
 Kantonspolizei angehören, gilt die Gesetzgebung über das Staatspersonal.
+Art. 156
 
-3
+Anzeigepflicht (Art. 302 StPO)
 
-Art. 156 Anzeigepflicht (Art. 302 StPO)
-Die Anzeigepflicht der Mitglieder anderer Behörden wird in der
+1
+
+Die Mitglieder richterlicher Behörden, die nicht mit der Strafjustiz
+beauftragt sind, sind zur Anzeige an die Staatsanwaltschaft verpflichtet,
+wenn ihnen bei ihrer amtlichen Tätigkeit konkrete Verdachtsgründe für ein
+Verbrechen oder Vergehen bekannt werden. Sie sind insoweit vom
+Amtsgeheimnis entbunden.
+2 In Bagatellfällen oder aus Opportunitätsgründen können sie auf eine
+Anzeige verzichten.
+3 Die Anzeigepflicht entfällt, wenn ein Zeugnisverweigerungsrecht nach
+Artikel 168 ff. StPO besteht.
+4 Die Anzeigepflicht der Mitglieder anderer Behörden ist in der
 Spezialgesetzgebung geregelt.
 Art. 157
 
@@ -2269,16 +2411,26 @@ einem Urteil einer Kollegialbehörde ist deren Präsidentin oder Präsident
 dafür zuständig.
 2 Nachträgliche Entscheide nach Artikel 363 Abs. 3 StPO werden von der
 Strafvollzugsbehörde getroffen.
-Art. 158
-
-Rechtsmittellegitimation (Art. 381 StPO)
-
+Art. 158 Rechtsmittellegitimation (Art. 381 StPO)
 Die Staatsanwältin oder der Staatsanwalt, die oder der mit der Sache
 befasst ist, sowie die Generalstaatsanwältin oder der Generalstaatsanwalt
 sind berechtigt, Rechtsmittel einzulegen.
-Art. 159 Rückgriff (Art. 420 StPO)
-1 Die für die Beziehungen zur richterlichen Gewalt zuständige Direktion ist
-die für den Rückgriff nach Artikel 420 StPO zuständige Behörde.
+Art. 159
+
+Rückgriff (Art. 420 StPO)
+
+1 Die zuständige Direktion für die Beziehungen zur richterlichen Gewalt ist
+
+die zuständige Behörde für den Rückgriff nach Artikel 420 StPO; der
+
+46
+
+130.1
+
+Justizgesetz
+
+direkte Entscheid der mit der Sache befassten Gerichtsbehörde bleibt
+vorbehalten.
 2 Vorbehalten bleibt der Rückgriff des Staats nach dem Gesetz über die
 Haftung der Gemeinwesen und ihrer Amtsträger.
 Art. 160
@@ -2293,23 +2445,19 @@ Rechtskraft, wenn das Urteil auf Freiheitsstrafe, eine Massnahme oder
 gemeinnützige Arbeit lautet;
 b) eine Kopie der entsprechenden ausgefertigten Urteile oder der
 Strafbefehle;
-
 c) eine Kopie der ärztlichen Gutachten.
 2 Die für den Vollzug der strafrechtlichen Sanktionen zuständige Behörde
 kann verlangen, dass ihr das Gerichtsdossier zur Verfügung gestellt wird.
 Sie kann mit einem Abrufverfahren Zugriff auf die Daten erhalten, die zur
-43
-
-130.1
-
-Justizgesetz
-
 Identifizierung der verurteilten Personen dienen oder die sich auf die
 ausgesprochenen strafrechtlichen Sanktionen oder den Bezug der Bussen
 und Geldstrafen beziehen.
 3 Der Vollzug und die Vollstreckung der strafrechtlichen Sanktionen
 werden im Übrigen im Einführungsgesetz zum Strafgesetzbuch geregelt.
-Art. 161 Vollzug von Geldleistungspflichten (Art. 442 StPO)
+Art. 161
+
+Vollzug von Geldleistungspflichten (Art. 442 StPO)
+
 Für die Einziehung von Geldleistungen ist die Behörde zuständig, die den
 Entscheid getroffen hat; diese Befugnis kann auf die Gerichtsschreiberin
 oder den Gerichtsschreiber übertragen werden.
@@ -2323,21 +2471,23 @@ Vollzugsbehörde im Sinne der Jugendstrafprozessordnung.
 über das für den Jugendschutz zuständige Amt 1).
 1) Heute: Jugendamt.
 
+47
+
+130.1
+
+Justizgesetz
+
+Art. 163a Vollzugskosten (Art. 45 JStPO)
+Die Präsidentin oder der Präsident des Jugendstrafgerichts kann die
+Vollzugskosten erlassen oder veränderten Verhältnissen anpassen.
 VIII. TITEL
 Schlussbestimmungen
 Art. 164
 
 Übergangsrecht
 a) Wahl der Richterinnen und Richter
-1 Die Richterinnen und Richter im Sinne dieses Gesetzes, die vor dem 1.
-Januar 2008 ernannt oder gewählt worden sind, werden gemäss diesem
-Gesetz wiedergewählt. Das Wahlverfahren wird jedoch ohne
-Ausschreibung durchgeführt, sofern der Justizrat nicht etwas anderes
-beschliesst.
-2 Der Grosse Rat kann eine kollektive Wiederwahl der Richterinnen und
-Richter durchführen, deren Amt nicht ausgeschrieben worden ist.
-3 Sie werden auf das Ende ihrer Amtszeit wiedergewählt.
 
+…
 Art. 165
 
 b) Vizepräsidentinnen und Vizepräsidenten
@@ -2345,78 +2495,16 @@ b) Vizepräsidentinnen und Vizepräsidenten
 Vizepräsidentinnen und Vizepräsidenten, die vor Inkrafttreten dieses
 Gesetzes gewählt wurden, müssen die Wählbarkeitsvoraussetzungen nach
 Artikel 10 spätestens bis 1. Januar 2016 erfüllen.
-44
-
-130.1
-
-Justizgesetz
-
-Art. 166
-
-c) Zusammensetzung des Kantonsgerichts
-
-Bis 1. Januar 2013 gehören dem Kantonsgericht an:
-a) zwölf bis sechzehn Richterinnen und Richter und mindestens ebenso
-viele Ersatzrichterinnen und Ersatzrichter;
-b) vier Beisitzerinnen und Beisitzer beim Steuergerichtshof, zwei
-Beisitzerinnen und Beisitzer beim Sozialversicherungsgerichtshof und
-sechs Ersatzbeisitzerinnen und Ersatzbeisitzer.
-Art. 167 d) Generalstaatsanwältin oder Generalstaatsanwalt
-Der Wahl der ersten Generalstaatsanwältin oder des ersten
-Generalstaatsanwalts vor dem Inkrafttreten dieses Gesetzes geht eine
-Ausschreibung voraus.
-Art. 168 e) Staatsanwältinnen und Staatsanwälte
-1
-Damit
-unbefristet
-angestellte
-Magistratspersonen
-des
-Untersuchungsrichteramtes und der Staatsanwaltschaft das Amt einer
-Staatsanwältin oder eines Staatsanwalts nach Artikel 69 dieses Gesetzes
-bekleiden können, ist die Wahl durch den Grossen Rat erforderlich. Die
-Stellen werden nicht ausgeschrieben.
-2 Dieses Verfahren gilt auch für die Magistratspersonen, deren Wiederwahl
-nach Artikel 164 noch nicht stattgefunden hat.
-Art. 169
-
-f) Entschädigungen
-
-Werden Berufsrichterinnen und -richter nicht wiedergewählt oder
-Magistratspersonen nach Artikel 168 nicht gewählt, so haben sie Anspruch
-auf eine Entschädigung in der Höhe eines Jahresgehalts.
-2 Die Entschädigung wird jedoch nicht geschuldet, wenn sie aus einem vom
-Justizrat gebührend festgestellten Abberufungsgrund nicht wiedergewählt
-werden.
-3 Absatz 1 gilt nicht für die Richterinnen und Richter, die den
-Übergangsbestimmungen des Gesetzes über die Gehälter und die berufliche
-Vorsorge der Staatsräte, der Oberamtmänner und der Kantonsrichter
-unterstellt sind.
-1
-
+Art. 166–169
+…
 Art. 170
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a) das Gesetz vom 11. Hornung
+a) das Gesetz vom 11. Hornung (Februar) 1873 über die
 Staatsanwaltschaft (SGF 122.4.1);
-
-(Februar)
-
-1873
-
-über
-
-die
-
 b) das Gesetz vom 6. Oktober 2006 über den Justizrat (JRG) (SGF 130.1);
-45
-
-Justizgesetz
-
-130.1
-
 c) das Gesetz vom 22. November 1949 über die Gerichtsorganisation
 (SGF 131.0.1);
 d) das Gesetz vom 11. Mai 2007 über die Wahl der Richterinnen und
@@ -2431,6 +2519,12 @@ h) das Gesetz vom 27. November 1973 über die Jugendstrafrechtspflege
 (SGF 132.6);
 i) das Gesetz vom 4. Oktober 1999 über die unentgeltliche Rechtspflege
 (SGF 136.1);
+48
+
+130.1
+
+Justizgesetz
+
 j) das Gesetz vom 26. Juni 2006 zur Einführung der eingetragenen
 Partnerschaft in die kantonale Gesetzgebung (SGF 211.2.5);
 k) das Einführungsgesetz vom 13. Mai 1942 zum Bundesgesetz vom 10.
@@ -2453,13 +2547,6 @@ Gesetzgebung an die Strafprozessordnung [Übergangsrecht] (SGF
 r) das Gesetz vom 10. November 1983 zur Ausführung der
 Bundesgesetzgebung über internationale Rechtshilfe in Strafsachen
 (SGF 35.2);
-
-46
-
-130.1
-
-Justizgesetz
-
 s) das Gesetz vom 28. Hornung (Februar) 1885 über den Freigang der
 Polizeiangestellten (SGF 550.7);
 t) das Gesetz vom 22. November 1989 über die Einführung eines
@@ -2484,6 +2571,13 @@ b) das Konkordat vom 10. März 1977 über die Vollstreckung von
 Zivilurteilen (SGF 276.1);
 c) das Konkordat vom 27. März 1969 über die Schiedsgerichtsbarkeit
 (SGF 279.1);
+
+49
+
+130.1
+
+Justizgesetz
+
 d) das Konkordat vom 28. Oktober 1971 über die Gewährung
 gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher
 Ansprüche (SGF 28.2);
@@ -2491,8 +2585,13 @@ e) das Konkordat vom 5. November 1992 über die Rechtshilfe und die
 interkantonale Zusammenarbeit in Strafsachen (SGF 35.1).
 2 Der Staatsrat wird beauftragt, diesen Verzicht den zuständigen Behörden
 und Organisationen mitzuteilen.
-Art. 172 Änderung bisherigen Rechts
-1 Die folgenden Gesetze werden gemäss dem Anhang, der Bestandteil
+Art. 172
+
+Änderung bisherigen Rechts
+
+1
+
+Die folgenden Gesetze werden gemäss dem Anhang, der Bestandteil
 dieses Gesetzes ist, geändert:
 1. das Gesetz vom 7. Februar 2006 über die kantonale Statistik (StatG)
 (SGF 110.1);
@@ -2505,13 +2604,6 @@ Rechte (PRG) (SGF 115.1);
 5. das Gesetz vom 12. Dezember 2002 über den Anwaltsberuf (AnwG)
 (SGF 137.1);
 6. das Gesetz vom 25. September 1980 über die Gemeinden (SGF 140.1);
-
-47
-
-Justizgesetz
-
-130.1
-
 7. das Gesetz vom 23. Mai 1991 über die Verwaltungsrechtspflege (VRG)
 (SGF 150.1);
 8. das Gesetz vom 26. September 1990 über die Beziehungen zwischen
@@ -2527,6 +2619,12 @@ Vormundschaftswesens (SGF 212.5.1);
 13. das Gesetz vom 28. Februar 1986 über das Grundbuch (SGF 214.5.1);
 14. das Gesetz vom 7. November 2003 über die amtliche Vermessung
 (AVG) (SGF 214.6.1);
+50
+
+Justizgesetz
+
+130.1
+
 15. das Ausführungsgesetz vom 9. Mai 1996 über den Mietvertrag und den
 nichtlandwirtschaftlichen Pachtvertrag (MPVG) (SGF 222.3.1);
 16. das Ausführungsgesetz vom 24. Februar 1987 zum Bundesgesetz über
@@ -2547,13 +2645,6 @@ Bundesgesetzes über Schuldbetreibung und Konkurs (SGF 28.1);
 25. das Gesetz vom 6. Juni 2000 über die direkten Kantonssteuern (DStG)
 (SGF 631.1);
 26. das Gesetz vom 10. Mai 1963 über die Gemeindesteuern (SGF 632.1);
-
-48
-
-Justizgesetz
-
-130.1
-
 27. das Gesetz vom 1. Mai 1996 über die Handänderungs- und
 Grundpfandrechtssteuern (SGF 635.1.1);
 28. das Gesetz vom 14. September 2007 über die Erbschafts- und
@@ -2576,6 +2667,12 @@ zur
 Bundesgesetzgebung über den Tierschutz (SGF 725.1);
 34. das Gesetz vom 2. November 2006 über die Hundehaltung (HHG) (SGF
 725.3);
+51
+
+Justizgesetz
+
+130.1
+
 35. das Gesetz vom 12. November 1964 betreffend die Feuerpolizei und
 den Schutz gegen Elementarschäden (SGF 731.0.1);
 36. das Gesetz vom 6. Mai 1965 über die Versicherung der Gebäude gegen
@@ -2596,12 +2693,6 @@ Bundesgesetzgebung über den Strassenverkehr (AGSVG) (SGF 781.1);
 45. das Gesundheitsgesetz vom 16. November 1999 (SGF 821.0.1);
 46. das Gesetz vom 13. Juni 2007 über die Lebensmittelsicherheit (SGF
 821.30.1);
-49
-
-Justizgesetz
-
-130.1
-
 47. das Sozialhilfegesetz vom 14. November 1991 (SGF 831.0.1);
 48. das Gesetz vom 26. September 1990 über die Familienzulagen (SGF
 836.1);
@@ -2616,6 +2707,13 @@ Arbeitslosenhilfe (BAHG) (SGF 866.1.1);
 917.1);
 53. das Gesetz vom 2. März 1999 über den Wald und den Schutz vor
 Naturereignissen (WSG) (SGF 921.1);
+
+52
+
+Justizgesetz
+
+130.1
+
 54. das Gesetz vom 14. November 1996 über die Jagd sowie den Schutz
 wild lebender Säugetiere und Vögel und ihrer Lebensräume (JaG) (SGF
 922.1);
@@ -2633,19 +2731,11 @@ und den Tanz (GTG) (SGF 952.1);
 Theater (SGF 953.1);
 62. das Lotteriegesetz vom 14. Dezember 2000 (SGF 958.1).
 2 Im Übrigen passen die Vollzugsorgane für die amtlichen Publikationen
-
 die nicht durch dieses Gesetz geänderten Gesetze an, insbesondere um den
 Standardverweis auf das Justizgesetz darin aufzunehmen. Wird die
 Anpassung nach der Veröffentlichung des Erlasses in der Amtlichen
 Sammlung des Kantons Freiburg vorgenommen, so wird in dieser ein
 entsprechender Hinweis veröffentlicht.
-
-50
-
-Justizgesetz
-
-130.1
-
 Art. 173 Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem Gesetzesreferendum. Es untersteht nicht
 dem Finanzreferendum.
@@ -2656,4 +2746,10 @@ Gesetzesänderungen
 Die in Artikel 172 erwähnten Gesetze werden wie folgt geändert:
 …
 
-51
+53
+
+Justizgesetz
+
+130.1
+
+54
