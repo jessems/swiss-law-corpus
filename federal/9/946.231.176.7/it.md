@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Ordinanza del 26 febbraio 2014 che istituisce provvedimenti nei confronti di talune persone originarie dell'Ucraina"
 lang: "it"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150401-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di talune persone originarie dell’Ucraina
 
 946.231.176.7
 
-del 26 febbraio 2014 (Stato 1° aprile 2015)
+del 26 febbraio 2014 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -29,7 +29,6 @@ Blocco degli averi e delle risorse economiche
 1 Gli averi e le risorse economiche di proprietà o sotto il controllo delle persone
 
 fisiche, delle imprese e delle organizzazioni menzionate nell’allegato sono bloccati.
-
 2 D’intesa con gli uffici competenti della Segreteria di Stato dell’economia e del
 
 Dipartimento federale delle finanze (DFF), la Direzione del diritto internazionale
@@ -97,12 +96,12 @@ delle risorse economiche bloccati.
 Sezione 3: Disposizioni penali
 Art. 5
 1 Chiunque, intenzionalmente o per negligenza, dispone degli averi o delle risorse
+
 economiche di cui all’articolo 1 capoverso 1 o li trasferisce all’estero, è punito con
 la multa fino a 10 volte il valore di tali averi o risorse economiche.
 2 Chiunque, intenzionalmente o per negligenza, viola l’obbligo di dichiarazione, è
 
 punito con la multa fino a 20 000 franchi.
-
 3 È applicabile la legge federale del 22 marzo 19742 sul diritto penale amministra-
 
 tivo. Il DFF è incaricato del perseguimento e del giudizio delle infrazioni.
@@ -165,21 +164,20 @@ ex Ministro delle finanze
 Volodymyr Vasylovych KOZAK, nato il 9 agosto 1959,
 ex Ministro delle infrastrutture
 Olena Leonidivna LUKASH, nata il 12 novembre 1976, ex Ministro di giustizia
-
+Mykola Volodymyrovych PRYSYAZHNYUK, nato il 3 gennaio 1960,
+ex Ministro della politica agraria e dell’industria alimentare
 3
 
 4
 
 Aggiornato dal n. I dell’O del DFAE del 7 mar. 2014 (RU 2014 635), dai n. I e II dell’O
-del DFAE del 29 dic. 2014 (RU 2015 51) e dal n. I dell’O del DFAE del 13 mar. 2015, in
-vigore dal 1° apr. 2015 (RU 2015 937).
+del DFAE del 29 dic. 2014 (RU 2015 51), dai n. I delle del DFAE del 13 mar. 2015 (RU
+2015 937) e del 5 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 2029).
 
 Provvedimenti nei confronti di talune persone originarie dell’Ucraina. O
 
 946.231.176.7
 
-Mykola Volodymyrovych PRYSYAZHNYUK, nato il 3 gennaio 1960,
-ex Ministro della politica agraria e dell’industria alimentare
 Viktor Pavlovych PSHONKA, nato il 6 febbraio 1954, ex Procuratore generale
 Eduard Anatoliyovych STAVYTSKY, nato il 4 ottobre 1972,
 ex Ministro dell’energia e dell’industria del carbone
@@ -201,9 +199,6 @@ Viktor Ivanovych Ratushniak, nato il 16 ottobre 1959,
 ex Vice Ministro dell’interno
 Dmytro Volodymyrovych Tabachnyk, nato il 28 novembre 1963,
 ex Ministro dell’istruzione e della scienza
-Viktor Viktorovych Yanukovych, nato il 16 luglio 1981,
-figlio dell’ex Presidente, Membro della Verkhovna Rada (Consiglio supremo)
-dell’Ucraina
 
 5
 
