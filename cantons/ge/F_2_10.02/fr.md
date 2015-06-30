@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.02"
 title: "Règlement d'application de l'ordonnance fédérale sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, l’Union européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/179525/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/179527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31829"
 format: "pdf"
 ---
@@ -40,8 +40,8 @@ arrête :
 
 Titre I Dispositions générales
 Art. 1 (9) But
-Le présent règlement met en œuvre l'ordonnance du Conseil fédéral sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et,
-d'autre part, l’Union européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002 (ci-après : OLCP).
+Le présent règlement met en œuvre l'ordonnance fédérale sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part,
+l’Union européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange, du 22 mai 2002 (ci-après : OLCP).
 Art. 2 (9) Autorités compétentes
 1 Le département de la sécurité et de l'économie (ci-après : département) est chargé de l'application de l'OLCP.
 2 Le département prend l'avis du conseil de surveillance du marché de l'emploi pour toutes les questions relatives à l'application du présent règlement.
@@ -195,14 +195,15 @@ Art. 31 Office cantonal de l’inspection et des relations du travail (2)
 1 Un émolument administratif est perçu auprès des employeurs pour chaque demande instruite par l'office cantonal de l'inspection et des relations du travail. (7)
 2 Le montant de l'émolument est fixé selon la nature de l’autorisation de travail sollicitée.
 3 Le barème suivant est applicable :
-a) demandes d’autorisation pour frontalier, séjour de courte durée et exercice d’une première activité dans le cadre du regroupement familial 200 F (1)
-b) demandes d’autorisation de séjour de longue durée
+a) demande d’autorisation pour frontalier, séjour de courte durée et exercice d’une première activité dans le cadre du regroupement familial
+b) demande d’autorisation de séjour de longue durée
 
-300 F (1)
+250 F
+350 F (10)
 
 4 Les demandes en reconsidération sont soumises aux mêmes émoluments que ceux applicables aux demandes initiales. (1)
-5 L'émolument est dû pour chaque demande soumise à l'office cantonal de l'inspection et des relations du travail, quelle que soit son issue. La facture de l'office fait l'objet d'une
-notification séparée et vaut jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889. (4)
+5 L'émolument est dû pour chaque demande soumise à l'office cantonal de l'inspection et des relations du travail, quelle que soit son issue. (10)
+6 Les dispositions générales figurant à l’article 66 du règlement d’application de la loi sur l’inspection et les relations du travail, du 23 février 2005, sont applicables pour le surplus. (10)
 
 Titre V Recours et sanctions
 Art. 32(9) Recours contre les décisions de l'office cantonal de l’inspection et des relations du travail et de l'office cantonal de la population et des migrations
@@ -254,6 +255,7 @@ a. : 24A/2, 24A/3, 24A/4, 31/3c
 8. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 2/4)
 9. n.t. : intitulé du règlement, 5°cons., 1, 2, 4, 7, 8/2, 11/2, 12/2, 13/2, 14, 18 (note), 18/1, 20 (note), 20/1, 21 (note), 21/1, 22 (note), 22/1, 23 (note), 23/1, 24A, 26/2, 30, 32,
 33
+10. n. : 31/6; n.t. : 31/3, 31/5
 
 07.02.2007 15.02.2007
 20.02.2007 20.02.2007
@@ -267,3 +269,4 @@ a. : 24A/2, 24A/3, 24A/4, 31/3c
 14.03.2012 21.03.2012
 03.09.2012 03.09.2012
 25.06.2014 02.07.2014
+24.06.2015 01.07.2015
