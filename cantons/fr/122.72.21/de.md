@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/20994/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/20995/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -517,7 +517,7 @@ Direktor/in *
 Verwalter/in *
 
 26–30
-24–34
+24–36
 28–30
 25–28
 
@@ -528,7 +528,7 @@ Verwalter/in *
 Vizeoberamtmann
 810
 …
-* Für die Anstalten gemäss Artikel 5 StPR.
+* Für die Anstalten gemäss Artikel 2 StPR.
 1 20
 010
 030
@@ -571,8 +571,8 @@ Hauptsteuereinschätzer/in
 Hauptsteuerkontrolleur/in
 Hilfsrevisor/in
 
-33
-28–34
+34
+28–36
 30–34
 25–28
 
@@ -594,6 +594,9 @@ Hilfsrevisor/in
 16–17
 14–16
 
+a
+
+a
 a
 a
 
