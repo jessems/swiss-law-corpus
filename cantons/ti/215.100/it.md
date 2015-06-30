@@ -1,155 +1,109 @@
 ---
 jurisdiction: "TI"
 number: "215.100"
-title: "Legge che completa gli art. 19 e 22 LAC in riguardo agli atti pubblici stesi dai segretari comunali"
+title: "Legge sugli atti pubblici stesi dai segretari comunali"
 lang: "it"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/109216/it"
+version: "2015-07-01"
+source: "https://m3.ti.ch/CAN/RLeggi/public/index.php/raccolta-leggi/legge/num/168"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20531"
-format: "pdf"
+format: "portal-html"
 ---
 
-4.1.1.1.1
 Legge
-che completa gli art. 19 e 22 LAC in riguardo agli atti pubblici
-stesi dai segretari comunali1
-(del 20 aprile 1914)
-in parziale deroga agli art. 19 e 22 della Legge cantonale di applicazione e di complemento del Codice
-civile svizzero;
-visto l’art. 55 del titolo finale del CCS stesso,
+
+sugli atti pubblici stesi dai segretari comunali
+
+(del 26 novembre 2013)
+
 IL GRAN CONSIGLIO
+
 DELLA REPUBBLICA E CANTONE TICINO
+
+visto il messaggio 5 aprile 2011 n. 6491 del Consiglio di Stato,
+
 decreta:
-2
 
-Art. 1
-Sono considerati atti pubblici i contratti di vendita e di permuta di beni immobili quando
-siano stesi da un segretario comunale in conformità della presente legge e quando il loro oggetto non
-superi il valore di fr. 2000.--.
-§ 1. La competenza del segretario è determinata dal luogo in cui giaciono i beni dedotti in contratto.
-§ 2. Ove i beni si trovino sul territorio di diversi comuni, l’atto potrà essere steso da uno dei rispettivi
-segretari.
-Art. 2
-Tali atti dovranno essere redatti in lingua italiana e scritti in caratteri chiari. Occorrendo
-cancellature, correzioni od aggiunte, dovranno essere approvate mediante analoga postilla in fine,
-prima della firma dell’atto.
-3
+###### Art. 1
 
-Art. 3
+<sup>1</sup> Il segretario comunale è competente a rogare contratti di vendita e di permuta di beni immobili considerati quali atti pubblici in conformità della presente legge, quando il loro oggetto non superi il valore di 2’000 franchi.
+
+<sup>2</sup> La competenza del segretario è determinata dal luogo in cui si trovano i beni alienati.
+
+<sup>3</sup> Ove i beni si trovino sul territorio di diversi comuni, l’atto potrà essere steso da uno dei rispettivi segretari.
+
+###### Art. 2
+
+Valore determinante della transazione, è quello della controprestazione, ma al minimo il valore di stima. In caso di permuta, si opera la somma dei valori dei fondi permutati.
+
+###### Art. 3
+
+<sup>1</sup> Gli atti dovranno essere redatti in lingua italiana e scritti a mano, a macchina o con ordinatore; eventuali variazioni od aggiunte, dovranno essere debitamente segnalate e riportate in fine prima della firma dell’atto, e se del caso, nuovamente sottoscritte.
+
+<sup>2</sup> Gli atti devono essere firmati dalle parti e dal segretario, previa lettura ad alta e chiara voce alla presenza delle parti.
+
+###### Art. 4
+
 Ogni contratto deve contenere:
-1. Il numero progressivo e la data, cioè l’indicazione del luogo, giorno, mese ed anno in cui viene
-stipulato;
-2. il nome, il cognome, la paternità ed il domicilio delle parti o dei loro rappresentanti;
-3. l’indicazione della natura dell’ atto (vendita, permuta).
-§. Se l’immobile è situato in un comune con registro fondiario definitivo, il segretario dovrà
-allegare l’estratto del RFD rilasciato dall’ufficio dei registri al più tardi 15 giorni prima e riportare
-nell’atto i dati risultanti dal registro;
-4. la descrizione esatta dei fondi, colla designazione della loro natura, della superficie almeno
-approssimativa, del numero di mappa o, dove questa non esiste, di almeno tre coerenze;
-5. il prezzo convenuto espresso in cifre ed in lettere.
-Nei contratti di vendita dovrà essere accennato se il prezzo fu pagato.
-4
 
-Art. 4
+- a) Il numero progressivo e la data, segnatamente l’indicazione del luogo, giorno, mese ed anno in cui viene stipulato;
+- b) il nome, il cognome, la data di nascita delle parti ed il domicilio ed indirizzo, attinenza o nazionalità delle parti o dei loro rappresentanti;
+- c) l’indicazione della natura dell’atto (vendita, permuta);
+- d) la designazione esatta dei fondi;
+- e) il prezzo convenuto, espresso in cifre ed in lettere.
 
-Gli atti devono essere firmati dalle parti e dal segretario.
+###### Art. 5
 
-5
+Il segretario è tenuto ad informare le parti sulla portata della contrattazione compresi gli oneri di diritto pubblico, e a richiamare in modo esplicito l’obbligo di indicare il prezzo reale della contrattazione, attirando l’attenzione sulle conseguenze penali di una falsa dichiarazione.
 
-Art. 5
-Entro 15 giorni dalla stipulazione, il segretario dovrà, pena la multa di fr. 20.-- da applicarsi
-dal dipartimento di giustizia, e la responsabilità dei danni, richiedere la inscrizione del contratto nel
-registro fondiario in conformità all’art. 20 della legge 2 febbraio 1933 e del regolamento 5 luglio 1935
-sul registro fondiario e le successive disposizioni regolamentari ed esecutive.
-Alla richiesta sarà unito, quale documento giustificativo, l’originale del contratto, le eventuali procure,
-l’estratto censuario (se registro fondiario provvisorio) e, se vi sono modificazioni sul terreno
-(spostamenti di termini) il tipo planimetrico in doppio esemplare.
+###### Art. 6
 
-1
+Il segretario è tenuto a prestare il suo ufficio ogni qualvolta ne sia richiesto, riservati i casi di ricusazione previsti dal Codice di procedura civile.
 
-Titolo modificato dal DL 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 509.
-Art. modificato dal DL 16.10.2006; in vigore dal 15.12.2006 - BU 2006, 509; precedenti modifiche: BU
-1963, 3; BU 1989, 333.
-3
-Art. modificato dalla L 26.6.1962, in vigore dal 15.1.1963 - BU 1963, 3.
-4
-Art. modificato dalla L 26.6.1962, in vigore dal 15.1.1963 - BU 1963, 3.
-5
-Art. modificato dalla L 26.6.1962, in vigore dal 15.1.1963 - BU 1963, 3.
-2
+###### Art. 7
 
-1
+Trattandosi di contratti in cui siano parti o rappresentanti il segretario o alcun suo ascendente o discendente, suo coniuge, il suo partner registrato, un suo fratello o sorella, i suoi generi o nuore o suoceri, cognati e cognate o conviventi di fatto, l’atto dovrà essere redatto e firmato dal sindaco e da chi ne fa le veci.
 
-Le parti potranno ottenere copia del contratto dall’ufficio dei registri contro pagamento della sola tassa
-di scritturazione.
-Art. 6
-L’ufficiale del registro, prima di eseguire l’inscrizione, dovrà esaminare le richieste ed il titolo
-giustificativo, e rifiutare quanto non fosse conforme alla legge ed ai regolamenti, facendo osservare al
-richiedente le eventuali omissioni od irregolarità, e dando le istruzioni necessarie.
-Ricevuta di ritorno una richiesta irregolare, il segretario procederà alle volute correzioni.
-Se l’irregolarità fosse riscontrata nell’atto, ne darà avviso alle parti per la rinnovazione o per quant’altro
-del caso.
-Art. 7
-Il contratto sarà considerato come nullo se l’ufficiale dei registri (ed eventualmente in caso
-di ricorso il dipartimento di giustizia) in esecuzione dell’art. 7 del Decreto legislativo 9 settembre 1941
-concernente la tariffa per le operazioni nel registro fondiario, ne accertasse il valore in somma
-superiore di oltre un terzo a quello previsto dall’art. 1.
-In tal caso le parti saranno passibili della multa di fr. 5.--.
-Art. 8
-Una rubrica o registro per l’iscrizione degli atti stesi dai segretari viene conservato
-nell’ufficio municipale. Di ogni atto dovranno inscriversi in detta rubrica il numero progressivo, la data,
-la natura, il nome, il cognome ed il domicilio delle parti, e la data della richiesta di iscrizione a registro
-fondiario.
-Art. 9
-Il Consiglio di Stato fornirà dei formulari speciali a stampa, sia per i contratti che per le
-richieste di iscrizione e per la rubrica.
-6
+###### Art. 8
 
-Art. 10
-Il segretario avrà diritto di percepire oltre alla rifusione delle spese:
-a) per ogni contratto una tassa fissa di fr. 5.-- più una tassa addizionale del 5% sul valore eccedente
-i fr. 100.--;
-b) per ogni richiesta di inscrizione nel registro fondiario e di rilascio di certificato ereditario dalla
-competente pretura fr. 1.50.
-7
+Il segretario deve rifiutare il suo ministero, qualora le circostanze gli facciano sorgere ragionevole dubbio circa la capacità civile o infermità delle parti, nonché circa la reale convergenza della manifestazione di volontà o di simulazione.
 
-Art. 11
-Trattandosi di contratti in cui siano parti o rappresentanti o direttamente interessati il
-segretario o alcun suo ascendente o discendente, sua moglie, il suo partner registrato, un suo fratello
-o sorella, i suoi generi o nuore, o suoceri o da altra persona con lui convivente, l’atto dovrà essere
-redatto e firmato dal sindaco e da chi ne fa le veci.
-Art. 12
+###### Art. 9
 
-8
+<sup>1</sup> Entro 15 giorni dalla stipulazione, il segretario dovrà richiedere l’iscrizione del contratto nel registro fondiario in conformità della legge e le relative disposizioni regolamentari.
 
-...
+<sup>2</sup> Alla richiesta sarà unito, quale documento giustificativo, l’originale del contratto, le eventuali procure, l’estratto censuario (se registro fondiario provvisorio) e, se vi sono variazioni di confine, il piano di mutazione in triplo esemplare.
 
-Art. 13
-Per quanto non è previsto in modo speciale nel presente decreto, valgono le disposizioni
-della legge di applicazione e di complemento del CCS e quelle della legge di introduzione del RF e dei
-relativi regolamenti.
-9
+###### Art. 10
 
-Art. 14
-Il presente decreto legislativo, riservata la ratifica federale , entra in vigore
-termini per l’esercizio del diritto di referendum.
+L’ufficiale del registro, prima di eseguire l’iscrizione, dovrà esaminare le richieste ed il titolo giustificativo, conformemente alla legge ed ai regolamenti, facendo osservare al richiedente le eventuali omissioni od irregolarità, e dando le istruzioni necessarie.
 
-10
+###### Art. 11
 
-trascorsi i
+Il contratto sarà considerato come nullo, se l’ufficiale dei registri, in esecuzione dell’articolo 7 della legge del 16 ottobre 2006 sulle tariffe per le operazioni nel registro fondiario, ne accertasse il valore in misura superiore al limite stabilito all’articolo 1.
 
-Pubblicato nel BU 1914, 159.
+###### Art. 12
 
-6
+Una rubrica o registro per l’iscrizione degli atti stesi dai segretari viene conservato presso la cancelleria comunale; di ogni atto dovranno inscriversi indilatamente in detta rubrica il numero progressivo, la data, la natura, il nome, il cognome ed il domicilio delle parti, e la data della richiesta di iscrizione a registro fondiario.
 
-Art. modificato dalla L 26.6.1962, in vigore dal 15.1.1963 - BU 1963, 3.
-Art. modificato dalla L 25.6.2007; in vigore dal 1.1.2007 - BU 2007, 580; precedente modifica: BU 1963, 3.
-8
-Art. abrogato dal DL 9.9.1941, in vigore dal 17.3.1942 - BU 1942, 115.
-9
-Approvazione federale: 18 settembre 1914.
-10
-Entrata in vigore: 28 agosto 1914 - BU 1914, 159.
-7
+###### Art. 13
 
-2
+Il segretario avrà diritto di percepire, oltre alla rifusione delle spese:
+
+- a) per ogni contratto, una tassa fissa di 50 franchi più una tassa addizionale del 5 per cento sul valore eccedente i 100 franchi;
+- b) per ogni richiesta di inscrizione nel registro fondiario e di rilascio di certificato ereditario dalla competente pretura, 20 franchi.
+
+###### Art. 14
+
+Il Consiglio di Stato è autorizzato ad emanare le necessarie disposizioni, e ad impartire le debite istruzioni per l’applicazione della presente legge.
+
+###### Art. 15
+
+La legge del 20 aprile 1914 che completa gli art. 19 e 22 LAC in riguardo agli atti pubblici stesi dai segretari comunali è abrogata.
+
+###### Art. 16
+
+La presente legge è pubblicata nel Bollettino ufficiale delle leggi e degli atti esecutivi e entra in vigore[^1] contemporaneamente alla legge sul notariato.
+
+Pubblicata nel BU **2015**, 165.
+
+[^1]: Entrata in vigore: 1° luglio 2015 - BU 2015, 165.
