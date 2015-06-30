@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/810"
 title: "Verordnung des EDI vom 23. November 2005 über kosmetische Mittel (VKos)"
 short: "VKos"
 lang: "de"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/810/20121001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-810-20121001-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/810/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-810-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,12 @@ Verordnung des EDI
 817.023.31
 
 (VKos)
-vom 23. November 2005 (Stand am 1. Oktober 2012)
+vom 23. November 2005 (Stand am 1. Juli 2015)
 
 Das Eidgenössische Departement des Innern (EDI),
-gestützt auf die Artikel 35 Absatz 4 und 80 Absatz 9 der Lebensmittel- und
-Gebrauchsgegenständeverordnung vom 23. November 20051 (LGV),
+gestützt auf die Artikel 35 Absatz 4 und 80 Absatz 9 der Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 20051 (LGV),
 verordnet:
+
 Art. 1
 
 Gegenstand und Geltungsbereich
@@ -72,10 +72,6 @@ b.
 
 unter guter Herstellungspraxis technisch unvermeidbar sind; und
 
-c.
-
-die Gesundheit nicht gefährden.
-
 AS 2005 6423
 1
 SR 817.02
@@ -87,20 +83,24 @@ Fassung gemäss Ziff. I der V des EDI vom 15. Aug. 2012, in Kraft seit 1. Okt. 2
 1
 
 817.023.31
+c.
 
 Lebensmittel und Gebrauchsgegenstände
 
+die Gesundheit nicht gefährden.
+
 5 Die
 
-Verwendung krebserzeugender, erbgutverändernder oder fortpflanzungsgefährdender Stoffe (CMR-Stoffe), die im Anhang VI Teil 3 der Verordnung (EG)
-Nr. 1272/20083 in der Gefahrenkategorie 1A, 1B oder 2 eingestuft sind, ist in kosmetischen Mitteln verboten. Davon ausgenommen sind CMR-Stoffe, die in
-Anhang 3 aufgeführt sind und gemäss den dort angegebenen Voraussetzungen
-verwendet werden.
+Verwendung krebserzeugender, erbgutverändernder oder fortpflanzungsgefährdender Stoffe (CMR-Stoffe), die nach der in Anhang 2 Ziffer 1 ChemV
+genannten Fassung von Anhang VI Teil 3 der Verordnung (EG) Nr. 1272/2008 in
+der Gefahrenkategorie 1A, 1B oder 2 eingestuft sind, ist in kosmetischen Mitteln
+verboten; die Übergangsbestimmungen nach Anhang 2 Ziffer 4 ChemV sind anwendbar. Vom Verbot ausgenommen sind CMR-Stoffe, die in Anhang 3 aufgeführt
+sind und gemäss den dort angegebenen Voraussetzungen verwendet werden.3
+
 6 Die Zusammensetzung von Zahn- und Mundpflegekaugummis sowie Zahn- und
 
-Mundpflegebonbons richtet sich nach den Bestimmungen für Konditorei- und
-Zuckerwaren. Zusätzlich sind nur diejenigen Stoffe zulässig, die in Anhang 3 mit
-der entsprechenden Zweckbestimmung aufgeführt sind.
+Mundpflegebonbons richtet sich nach den Bestimmungen für Konditorei- und Zuckerwaren. Zusätzlich sind nur diejenigen Stoffe zulässig, die in Anhang 3 mit der
+entsprechenden Zweckbestimmung aufgeführt sind.
 Art. 3
 
 Kennzeichnung
@@ -144,14 +144,11 @@ f.
 
 die Aufbewahrungsbedingungen, die eingehalten werden müssen, damit die
 angegebene Mindesthaltbarkeit gewährleistet ist;
-Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom
-16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen
-und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und
-1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006, ABl. L 353 vom
-31.12.2008, S. 1; zuletzt geändert durch Verordnung (EU) Nr. 286/2011, ABl. L 83 vom
-30.3.2011, S. 1.
 
-Kosmetische Mittel
+Fassung gemäss Ziff. II 4 der V des EDI vom 5. Juni 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1981).
+
+Kosmetische Mittel. V des EDI
 
 g.
 
@@ -186,10 +183,10 @@ Art. 4
 
 Anpassung der Anhänge
 
-1 Das BAG passt die Anhänge dieser Verordnung regelmässig dem Stand von Wis-
+1 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV)4 passt die
 
-senschaft und Technik sowie dem Recht der wichtigsten Handelspartner der
-Schweiz an.
+Anhänge dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik
+sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
 2 Es kann den kantonalen Vollzugsbehörden bis zur Änderung der Listen in den
 Anhängen befristete Weisungen erteilen. Es veröffentlicht diese im Schweizerischen
 Handelsamtsblatt.
@@ -204,7 +201,7 @@ Art. 6
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EDI vom 26. Juni 19954 über kosmetische Mittel wird aufgehoben.
+Die Verordnung des EDI vom 26. Juni 19955 über kosmetische Mittel wird aufgehoben.
 Art. 7
 
 Inkrafttreten
@@ -213,6 +210,10 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 4
 
+5
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [AS 1995 3387, 2002 791, 2004 2355, 2005 3389 Ziff. II 2]
 
 3
@@ -221,20 +222,20 @@ Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
 Lebensmittel und Gebrauchsgegenstände
 
-Übergangsbestimmung zur Änderung vom 12. Oktober 20105
+Übergangsbestimmung zur Änderung vom 12. Oktober 20106
 Kosmetische Mittel, die der Änderung vom 12. Oktober 2010 dieser Verordnung
 nicht entsprechen, dürfen noch bis zum 31. Oktober 2011 nach bisherigem Recht
 hergestellt, eingeführt und gekennzeichnet werden. Sie dürfen noch bis zum
 31. Oktober 2012 nach bisherigem Recht an Konsumentinnen und Konsumenten
 abgegeben werden.
 
-Übergangsbestimmung zur Änderung vom 15. August 20126
+Übergangsbestimmung zur Änderung vom 15. August 20127
 Kosmetische Mittel, die der Änderung vom 15. August 2012 nicht entsprechen,
 dürfen noch bis zum 30. September 2013 nach bisherigem Recht hergestellt, eingeführt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der Bestände
 nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
 
-5
 6
+7
 
 4
 
@@ -243,15 +244,15 @@ AS 2012 4747
 
 817.023.31
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
-Anhang 17
+Anhang 18
 (Art. 1 Abs. 2)
 
 Beispielhafte Liste der nach Gruppen geordneten
 kosmetischen Mittel
 
-7
+8
 
 –
 
@@ -348,7 +349,7 @@ Fassung gemäss Ziff. II der V des EDI vom 15. Aug. 2012, in Kraft seit 1. Okt. 
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 28
+Anhang 29
 (Art. 2 Abs. 1 und 3 Abs. 1 Bst. a)
 
 Liste der Farbstoffe, die in kosmetischen Mitteln
@@ -371,8 +372,8 @@ welche nur kurz mit der Haut in Berührung kommen sollen
 verbotenen Stoffe enthalten, sind ebenfalls zulässig.
 3 Farbstoffe, welche mit einer E-Nummer versehen sind, müssen die Anforderungen
 
-an die Lebensmittelfarbstoffe gemäss der Zusatzstoffverordnung vom 22. Juni 20079
-erfüllen.
+an die Lebensmittelfarbstoffe gemäss der Zusatzstoffverordnung vom 22. Juni
+200710 erfüllen.
 Colour-Indexnummer
 oder Bezeichnung
 
@@ -391,7 +392,6 @@ Farbton
 12370
 12420
 12480
-12490
 
 grün
 grün
@@ -406,10 +406,9 @@ rot
 rot
 rot
 braun
-rot
 
-8
 9
+10
 
 6
 
@@ -441,21 +440,20 @@ Anforderungen
 
 
 
-
-
 Fassung gemäss Ziff. II der V des EDI vom 15. Aug. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4747).
 SR 817.022.31
 
 817.023.31
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 Colour-Indexnummer
 oder Bezeichnung
 
 Farbton
 
+12490
 12700
 13015
 14270
@@ -488,6 +486,7 @@ Farbton
 19140*
 20040
 
+rot
 gelb
 gelb
 orange
@@ -546,6 +545,7 @@ Anwendungsbereich
 Weitere Einschränkungen und
 Anforderungen
 
+
 
 
 
@@ -693,11 +693,9 @@ rot
 45410*
 45430*
 47000
-47005
 
 rot
 rot
-gelb
 gelb
 
 8
@@ -779,19 +777,17 @@ E 127 idem
 
 
 
-
-
-E 104
 
 817.023.31
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 Colour-Indexnummer
 oder Bezeichnung
 
 Farbton
 
+47005
 50325
 50420
 51319
@@ -831,8 +827,8 @@ Farbton
 77004
 77007
 77015
-77120
 
+gelb
 violett
 schwarz
 violett
@@ -872,7 +868,6 @@ weiss
 weiss
 blau
 rot
-weiss
 
 Anwendungsbereich
 1
@@ -883,12 +878,16 @@ Anwendungsbereich
 
 4
 
+
+
 Weitere Einschränkungen und
 Anforderungen
 
+E 104
 
 
 
+
 
 
 
@@ -911,7 +910,6 @@ E 130
 
 E 132
 
-
 
 
 
@@ -955,6 +953,7 @@ Farbton
 
 Anwendungsbereich
 
+77120
 77163
 77220
 77231
@@ -995,6 +994,7 @@ Acid red 195
 weiss
 weiss
 weiss
+weiss
 schwarz
 schwarz
 schwarz
@@ -1018,6 +1018,7 @@ gelb
 braun
 orange
 
+
 
 
 
@@ -1096,15 +1097,14 @@ blau
 grün
 
 
-* Unlösliche Barium-, Strontium- und Zirkoniumlacke, -pigmente und -salze dieser Farbstoffe
-sind ebenfalls zulässig.
+* Unlösliche Barium-, Strontium- und Zirkoniumlacke, -pigmente und -salze dieser Farbstoffe sind ebenfalls zulässig.
 
 10
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 817.023.31
-Anhang 310
+Anhang 311
 (Art. 2 Abs. 2 und 3 und Art. 3 Abs. 1 Bst. h)
 
 Liste der antimikrobiell wirksamen Stoffe, UV-Filtersubstanzen und sonstigen Stoffe,
@@ -1112,7 +1112,7 @@ die in kosmetischen Mitteln nur unter den angegebenen Voraussetzungen enthalten 
 Vorbemerkungen zur Tabelle:
 Antimikrobiell wirksame Stoffe (Konservierungsmittel)
 
-10
+11
 
 11
 
@@ -1123,7 +1123,7 @@ Konservierungsstoffe im Sinne dieses Anhangs sind Substanzen, die kosmetischen M
 2.
 
 Die mit dem Zeichen (+) versehenen Stoffe können kosmetischen Mitteln zu sonstigen spezifischen Zwecken, die sich aus der Aufmachung des Erzeugnisses ergeben, auch in anderen als den in diesen Listen vorgesehenen Konzentrationen zugefügt werden, z.B. als
-Desodorierungsmittel zu Seifen oder als Antischuppenmittel zu Shampoos. Das BAG ist entsprechend zu informieren.
+Desodorierungsmittel zu Seifen oder als Antischuppenmittel zu Shampoos. Das BLV ist entsprechend zu informieren.
 
 3.
 
@@ -1150,8 +1150,7 @@ Lebensmittel und Gebrauchsgegenstände
 UV-Filtersubstanzen
 1.
 
-UV-Filtersubstanzen im Sinne dieses Anhangs sind die in kosmetischen Sonnenschutzmitteln enthaltenen Stoffe, die besonders dazu
-bestimmt sind, UV-Strahlen zu filtern, um die Haut vor bestimmten schädlichen Einwirkungen dieser Strahlen zu schützen.
+UV-Filtersubstanzen im Sinne dieses Anhangs sind die in kosmetischen Sonnenschutzmitteln enthaltenen Stoffe, die besonders dazu bestimmt sind, UV-Strahlen zu filtern, um die Haut vor bestimmten schädlichen Einwirkungen dieser Strahlen zu schützen.
 
 2.
 
@@ -1202,7 +1201,7 @@ werden
 
 2,0 %
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -1338,9 +1337,11 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen
+hat.»
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 817.023.31
 
@@ -1373,9 +1374,6 @@ b. Haarentkräuselung
 
 als NaOH
 
-2. Gewerbliche
-Verwendung
-
 4,5 %
 
 als NaOH
@@ -1396,12 +1394,18 @@ Kontakt mit den Augen vermeiden.
 Erblindungsgefahr.»
 c.: «Nicht in Reichweite von Kindern aufbewahren, Kontakt mit den Augen vermeiden.»
 
+2. Gewerbliche
+Verwendung
+
 Alkalisulfide
 
 N-Alkyl(C12–22)-trimethyl-ammoniumbromid antimikrobiell wirksam
 und -chlorid (+)
-antistatisch
 Behentrimoniumchlorid, -bromid
+antistatisch
+
+0,1 %
+
 Cetrimoniumchlorid
 Allylbutyrate; 2-Propenylbutanoat
 (CAS-Nr. 2051-78-7)
@@ -1410,9 +1414,13 @@ Allylcaproat; Allylhexanoat
 Allylcinnamate; 2-Propenyl-3-phenylpropenoat
 (CAS-Nr. 1866-31-5)
 
+3,0 %
+
 15
 
 antistatisch
+
+5,0 %
 
  pH 11
 als S
@@ -1420,10 +1428,6 @@ pH  12,7
 
 «Darf nicht in Hände von Kindern gelangen.
 Kontakt mit den Augen vermeiden.»
-
-0,1 %
-5,0 %
-3,0 %
 
 Nur in Mitteln, die ausgespült werden.
 «Bei Kontakt mit den Augen sofort ausspülen.»
@@ -1463,8 +1467,6 @@ Allyl phenethyl ether
 (CAS-Nr. 14289-65-7)
 Allylphenoxyacetat; 2-Propenylphenoxyacetat
 (CAS-Nr. 7493-74-5)
-Allylphenylacetat; 2-Propenylbenzenacetat
-(CAS-Nr. 1797-74-6)
 
 16
 
@@ -1505,13 +1507,13 @@ Der Anteil an freiem Allylalkohol im Ether
 muss unter 0,1 % liegen.
 Der Anteil an freiem Allylalkohol im Ester
 muss unter 0,1 % liegen.
-Der Anteil an freiem Allylalkohol im Ester
-muss unter 0,1 % liegen.
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
+Allylphenylacetat; 2-Propenylbenzenacetat
+(CAS-Nr. 1797-74-6)
 Allylpropionat
 (CAS-Nr. 2408-20-0)
 Allyl-trimethylhexanoat
@@ -1571,8 +1573,9 @@ Der Anteil an freiem Allylalkohol im Ester
 muss unter 0,1 % liegen.
 Der Anteil an freiem Allylalkohol im Ester
 muss unter 0,1 % liegen.
-1. Das Verhältnis der Al- zu den Zr-Atomen
-muss zwischen 2 und 10 liegen.
+Der Anteil an freiem Allylalkohol im Ester
+muss unter 0,1 % liegen.
+1. Das Verhältnis der Al- zu den ZrAtomen muss zwischen 2 und 10 liegen.
 2. Das Verhältnis der (Al + Zr)-Atome zu
 den Chloratomen muss zwischen 0,9 und
 2,1 liegen.
@@ -1586,34 +1589,33 @@ a. Nach dem Mischen
 unter oxidativen
 Bedingungen darf
 die Höchstkonzentration bei der Anwendung am Haar
-nicht überschritten
-werden
 
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 Haarfärbemittel können
 a. und b.: «
 schwere allergische Reaktionen hervorrufen.
 Bitte folgende Hinweise lesen und beachten:
-Dieses Produkt ist nicht für Personen unter
-16 Jahren bestimmt.
 
 Lebensmittel und Gebrauchsgegenstände
 
 a. Name
+
+817.023.31
+
+b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+nicht überschritten
+werden
 
 4-Amino-m-cresol
 (CAS-Nr. 2835-99-6)
 
 18
 
-817.023.31
-
-b. Verwendungszweck
-
 Oxidationshaarfärbemittel
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
 
 1,5 %
 
@@ -1626,6 +1628,8 @@ am Haar nicht überschritten werden
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+Dieses Produkt ist nicht für Personen unter
+16 Jahren bestimmt.
 Temporäre Tätowierungen mit ‹schwarzem
 Henna› können das Allergierisiko erhöhen.
 Färben Sie Ihr Haar nicht,
@@ -1635,7 +1639,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Das Mischverhältnis muss auf der Etikette
 angegeben werden.
 Haarfärbemittel können schwere
@@ -1653,9 +1658,9 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 817.023.31
 
@@ -1677,6 +1682,7 @@ b. nicht oxidierende Haarfärbemittel
 
 a. 1,5 %
 
+einmal eine Reaktion hervorgerufen hat.»
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 
 Oxidationshaarfärbemittel
@@ -1721,7 +1727,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Das Mischverhältnis muss auf der Etikette
 angegeben werden.
 Haarfärbemittel können schwere
@@ -1769,7 +1776,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Nicht zusammen mit nitrosierend wirkenden
 Systemen verwenden
 Höchstgehalt an Nitrosamin: 50 μg/kg
@@ -1791,9 +1799,9 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 817.023.31
 
@@ -1814,18 +1822,19 @@ b. nicht oxidierende Haarfärbemittel
 
 a. 1,5 %
 
+einmal eine Reaktion hervorgerufen hat.»
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
+
+Oxidationshaarfärbemittel
+
+1,2 %
 
 m-Aminophenol
 (CAS-Nr. 591-27-5) und seine Salze
 
 21
 
-Oxidationshaarfärbemittel
-
 b. 1,0 %
-
-1,2 %
 
 a. Nach dem Mischen
 unter oxidativen
@@ -1856,7 +1865,9 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen
+hat.»
 Das Mischverhältnis muss auf der Etikette
 angegeben werden.
 Haarfärbemittel können schwere
@@ -1890,7 +1901,6 @@ Riechstoff
 
 Amylcyclopentenon; 2-Pentylcyclopent-2en-1-on
 (CAS-Nr. 25564-22-1)
-Amyl-4-methoxycinnamat (siehe Isoamyl-pmethoxycinnamat, Isomerengemisch)
 
 22
 
@@ -1911,7 +1921,9 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen
+hat.»
 Über 2 %: «Enthält Ammoniak.»
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
@@ -1928,7 +1940,7 @@ verbleiben
 – 0,01 % in Produkten, die ausgespült
 werden.
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -1936,6 +1948,7 @@ a. Name
 
 b. Verwendungszweck
 
+Amyl-4-methoxycinnamat (siehe Isoamyl-pmethoxycinnamat, Isomerengemisch)
 Amylvinylcarbinylacetat; 1-Octen-3-yl-acetat a. Mundpflegemittel
 (CAS-Nr. 2442-10-6)
 b. andere Mittel
@@ -1983,9 +1996,7 @@ ausgespült werden
 3,0 %
 
 Als Benzalkoniumchlorid
-Als Benzalkoniumchlorid; im Endprodukt darf die Konzentration an
-Benzalkoniumchlorid,
--bromid und
+Als Benzalkoniumchlorid; im Endprodukt darf die Konzent-
 
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
@@ -2001,35 +2012,10 @@ Lebensmittel und Gebrauchsgegenstände
 
 a. Name
 
-817.023.31
-
-b. Verwendungszweck
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-b. Andere Mittel
-
-0,1 %
-
 Benzethoniumchlorid (INCI)
-
-antimikrobiell wirksam
-
-0,1 %
 
 Benzoesäure (CAS-Nr. 65-85-0)
 und ihr Natriumsalz (CAS-Nr. 532-32-1)
-
-antimikrobiell wirksam
-a. Mitteln, die ausgespült
-a. 2,5 %
-werden
-b. Mundpflegemittel
-b. 1,7 %
-c. Mitteln, die auf der Haut c. 0,5 %
-verbleiben
-0,5 %
 
 Andere als die unter Benzoesäure genannten
 Salze der Benzoesäure und Benzoesäureester
@@ -2040,6 +2026,27 @@ Benzophenon-4 (INCI);
 
 24
 
+817.023.31
+
+b. Verwendungszweck
+
+b. Andere Mittel
+antimikrobiell wirksam
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+0,1 %
+0,1 %
+
+antimikrobiell wirksam
+a. Mitteln, die ausgespült a. 2,5 %
+werden
+b. 1,7 %
+b. Mundpflegemittel
+c. Mitteln, die auf der Haut c. 0,5 %
+verbleiben
+0,5 %
 UV-Filtersubstanz
 
 10,0 %
@@ -2048,11 +2055,13 @@ UV-Filtersubstanz
 
 5,0 %
 
--saccharinat mit einer
-Alkylkettenlänge ≤
-C14 0,1 % (berechnet
-als Benzalkoniumchlorid) nicht übersteigen
+ration an Benzalkoniumchlorid, -bromid
+und -saccharinat mit
+einer Alkylkettenlänge
+≤ C14 0,1 % (berechnet als Benzalkoniumchlorid) nicht übersteigen
 Als Benzalkoniumchlorid
+
+als Säure
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
@@ -2060,9 +2069,6 @@ b. «Kontakt mit den Augen vermeiden.»
 a. In Mitteln, die ausgespült werden.
 b. In Mitteln, die auf der Haut verbleiben,
 ausgenommen Mittel zur oralen Anwendung.
-
-als Säure
-
 a. Ausgenommen Mundpflegemittel
 
 als Säure
@@ -2073,7 +2079,7 @@ als Säure
 die Substanz nur zur Produktesicherung
 dient).
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 817.023.31
 
@@ -2159,11 +2165,11 @@ Benzylhemiformal
 
 antimikrobiell wirksam
 
+UV-Filtersubstanz
 3-Benzylidencampher (INCI);
-UV-Filtersubstanz
 3-Benzyliden-bornan-2-on
-Benzylidencampher Sulfonsäure (INCI);
 UV-Filtersubstanz
+Benzylidencampher Sulfonsäure (INCI);
 -(2-Oxoborn-3-yliden)-toluen-4–sulfonsäure
 und Salze
 Benzylsalicylat
@@ -2171,8 +2177,8 @@ Riechstoff
 (CAS-Nr. 118-58-1)
 
 Bisimidazylate (siehe Phenyldibenzimidazoltetrasulfonat, Dinatriumsalz)
-Borsäure, Borate und Tetraborate
 a. Puder
+Borsäure, Borate und Tetraborate
 ausgenommen Stoff Nr. 1184 in Anhang 4
 
 26
@@ -2213,13 +2219,16 @@ Borsäure
 
 Nicht in Produkten für Kinder unter
 3 Jahren.
-«Nicht zur Pflege von Kindern unter
-3 Jahren verwenden.», «Nicht auf irritierter
-oder verletzter Haut anwenden.»
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+817.023.31
+
+b. Verwendungszweck
+
+b. Mundpflege
 
 Tetraborate
 
@@ -2235,16 +2244,31 @@ DEGBE
 
 27
 
-817.023.31
-
-b. Verwendungszweck
-
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
-b. Mundpflege
+«Nicht zur Pflege von Kindern unter
+3 Jahren verwenden.», «Nicht auf irritierter
+oder verletzter Haut anwenden.»
+Nicht in Produkten für Kinder unter
+3 Jahren.
+«Nicht zur Pflege von Kindern unter
+3 Jahren verwenden.»; «Hinunterschlucken
+vermeiden»
+Nicht in Produkten für Kinder unter
+3 Jahren.
+«Nicht zur Pflege von Kindern unter
+3 Jahren verwenden.», «Nicht auf irritierter
+oder verletzter Haut anwenden.»; «Enthält
+Borate und Tetraborate.»
+(Bei einem Gehalt von >1,5 % löslichem
+Borat)
+Nicht in Produkten für Kinder unter
+3 Jahren. «Nicht zur Pflege von Kindern
+unter 3 Jahren verwenden.»
+«Sorgfältig ausspülen.»
 
 0,1 %
 
@@ -2272,24 +2296,6 @@ antimikrobiell wirksam
 0,1 %
 
 berechnet als Borsäure
-
-Nicht in Produkten für Kinder unter
-3 Jahren.
-«Nicht zur Pflege von Kindern unter
-3 Jahren verwenden.»; «Hinunterschlucken
-vermeiden»
-Nicht in Produkten für Kinder unter
-3 Jahren.
-«Nicht zur Pflege von Kindern unter
-3 Jahren verwenden.», «Nicht auf irritierter
-oder verletzter Haut anwenden.»; «Enthält
-Borate und Tetraborate.»
-(Bei einem Gehalt von >1,5 % löslichem
-Borat)
-Nicht in Produkten für Kinder unter
-3 Jahren. «Nicht zur Pflege von Kindern
-unter 3 Jahren verwenden.»
-«Sorgfältig ausspülen.»
 
 antimikrobiell wirksam
 
@@ -2324,7 +2330,7 @@ EGBE
 
 a. Lösungsmittel in Oxida- a. 4,0 %
 tionshaarfärbemitteln
-b. Lösungsmittel in nichtb. 2,0 %
+b. Lösungsmittel in nicht- b. 2,0 %
 oxidativen Haarfärbemitteln
 Riechstoff
 
@@ -2347,12 +2353,8 @@ a. Mittel zur Haarentkräuse- 7,0 %
 lung aus 2 Komponenten:
 Ca(OH)2 + Guanidinsalzen
 b. pH-Regulierung in Haarentfernungsmitteln
-c. pH-Regulierung in übrigen
-Produkten
-Camphor Benzalkonium Methosulfate (INCI); UV-Filtersubstanz
-6,0 %
-N,N,N-Trimethyl-4-(2-oxoborn-3
--ylidenmethyl)-aniliniummethylsulfat
+c. pH-Regulierung in
+übrigen Produkten
 
 28
 
@@ -2377,10 +2379,17 @@ Reichweite von Kindern aufbewahren.»
 b. und c.: «Alkalihaltig; für Kinder unzugänglich aufbewahren; Kontakt mit den
 Augen vermeiden.»
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
+817.023.31
+
+b. Verwendungszweck
+
+Camphor Benzalkonium Methosulfate (INCI); UV-Filtersubstanz
+N,N,N-Trimethyl-4-(2-oxoborn-3
+-ylidenmethyl)-aniliniummethylsulfat
 3-Carene; 3,7,7-Trimethylbicyclo[4.1.0]-hept-3-en (Isodipren)
 (CAS-Nr. 13466-78-9)
 Cedrus atlantica wood Oel und Extrakt
@@ -2401,14 +2410,12 @@ Chlorbutanol;
 
 29
 
-817.023.31
-
-b. Verwendungszweck
-
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+6,0 %
 
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
@@ -2450,19 +2457,14 @@ b. 3,0 %
 a. Nach dem Mischen
 unter oxidativen
 Bedingungen darf
-die Höchstkonzentration bei der Anwendung am Haar
-nicht überschritten
-werden
+die Höchstkonzentration bei der An-
 
 «Enthält Chlorbutanol.»
 In Aerosolen verboten.
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
-Haarfärbemittel können schwere
 a.: «
-allergische Reaktionen hervorrufen.
-Bitte folgende Hinweise lesen und beachten:
-Dieses Produkt ist nicht für Personen unter
-16 Jahren bestimmt.
+
+Haarfärbemittel können schwere
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -2475,8 +2477,16 @@ b. Verwendungszweck
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
+wendung am Haar
+nicht überschritten
+werden
+
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+allergische Reaktionen hervorrufen.
+Bitte folgende Hinweise lesen und beachten:
+Dieses Produkt ist nicht für Personen unter
+16 Jahren bestimmt.
 Temporäre Tätowierungen mit ‹schwarzem
 Henna› können das Allergierisiko erhöhen.
 Färben Sie Ihr Haar nicht,
@@ -2486,11 +2496,13 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 a. und b.:
 – Nicht zusammen mit nitrosierend wirkenden Systemen verwenden
 – Höchstgehalt an Nitrosamin: 50 μg/kg
 – In nitritfreien Behältern aufbewahren
+
 Chlorhexidin, -acetat, gluconat,-hydrochlorid
 
 antimikrobiell wirksam
@@ -2514,12 +2526,9 @@ Nicht in Produkten für Kinder unter
 14 Tagen».
 Nicht in Produkten für Kinder unter
 12 Jahren.
-«Nicht bei Kindern unter 12 Jahren anwenden».
-Max. Tagesdosis von 20 mg Chlorhexidin
-[berechnet als Base] (Angabe von Dosierungsempfehlung und max. Tagesdosis
-erforderlich).
+«Nicht bei Kindern unter 12 Jahren anwen-
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -2527,8 +2536,8 @@ a. Name
 
 b. Verwendungszweck
 
-antimikrobiell wirksam
 4-Chlor-m-kresol;
+antimikrobiell wirksam
 4-Chlor-3-methylphenol
 Mischung von 5-Chlor-2-methyl-3(2H)antimikrobiell wirksam
 isothiazolon und 2-Methyl-3(2H)-isothiazolon
@@ -2536,15 +2545,6 @@ mit Magnesiumchlorid und Magnesiumnitrat
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
-0,2 %
-
-Nicht in Mitteln, die mit den Schleimhäuten
-in Berührung gelangen.
-
-0,0015 %
 
 Chlorophen;
 2-Benzyl-4-chlorphenol
@@ -2576,6 +2576,18 @@ Riechstoff
 
 Riechstoff
 
+den».
+Max. Tagesdosis von 20 mg Chlorhexidin
+[berechnet als Base] (Angabe von Dosierungsempfehlung und max. Tagesdosis
+erforderlich).
+Nicht in Mitteln, die mit den Schleimhäuten
+in Berührung gelangen.
+
+0,2 %
+0,0015 %
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
 (im Mischungsverhältnis 3:1 von
 5-Chlor-2-methyl3(2H)-isothiazolon zu
 2-Methyl-3(2H)isothiazolon).
@@ -2590,19 +2602,24 @@ werden.
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
 einer Konzentration von mehr als:
+
+Lebensmittel und Gebrauchsgegenstände
+
+a. Name
+
+817.023.31
+
+b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
 – 0,001 % in Produkten, die auf der Haut
 verbleiben
 – 0,01 % in Produkten, die ausgespült
 werden.
-
-Lebensmittel und Gebrauchsgegenstände
-
-817.023.31
-
-a. Name
-
-b. Verwendungszweck
-
 Citral
 (CAS-Nr. 5392-40-5)
 
@@ -2626,11 +2643,6 @@ Riechstoff
 
 32
 
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
 einer Konzentration von mehr als:
@@ -2650,33 +2662,27 @@ werden.
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
 einer Konzentration von mehr als:
-– 0,001 % in Produkten, die auf der Haut
-verbleiben
-– 0,01 % in Produkten, die ausgespült
-werden.
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+817.023.31
 
 b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+– 0,001 % in Produkten, die auf der Haut
+verbleiben
+– 0,01 % in Produkten, die ausgespült
+werden.
 Cuminum cyminum, Oel der Frucht und
 Extrakt
 (CAS-Nr. 84775-51-9)
-
-a. Produkte, die auf der
-Haut verbleiben
-b. Produkte, die abgespült
-werden
-
-a. 0,4 %
-
 Cupressus sempervirens leaf Oel und Extrakt
 (CAS-Nr. 84696-07-1)
 Curry Red (***);
@@ -2692,11 +2698,15 @@ FettsäureDialkylamide und
 Dialkanolamide
 
 1,6-Di-(4-amidinophenoxy)-n-hexan
-(siehe Hexamidin)
 
 33
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+a. Produkte, die auf der
+Haut verbleiben
+b. Produkte, die abgespült
+werden
+
+a. 0,4 %
 
 Kreuzkümmelöl
 
@@ -2733,6 +2743,18 @@ a. Name
 
 b. Verwendungszweck
 
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+2,0 %
+
+Das Mischverhältnis muss auf der Etikette
+angegeben werden.
+
+(siehe Hexamidin)
+
 2,4-Diaminophenoxyethanol
 Oxidationshaarfärbemittel
 (CAS-Nr. 70643-19-5) und sein Hydrochlorid
@@ -2745,16 +2767,6 @@ und sein Sulfatsalz
 34
 
 a. Oxidationshaarfärbemittel
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
-2,0 %
-
-Das Mischverhältnis muss auf der Etikette
-angegeben werden.
 
 Nach dem Mischen
 unter oxidativen
@@ -2770,8 +2782,6 @@ Bedingungen darf
 die Höchstkonzentration bei der
 Anwendung am
 Haar 1,2 %, berechnuet als freie
-Base (1,8 % als
-Tetrahydrochloridsalz) nicht überschreiten.
 
 Haarfärbemittel können schwere
 «
@@ -2788,21 +2798,28 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 Haarfärbemittel können schwere
 a.: «
 allergische Reaktionen hervorrufen.
 Bitte folgende Hinweise lesen und beachten:
 Dieses Produkt ist nicht für Personen unter
-16 Jahren bestimmt.
-Temporäre Tätowierungen mit ‹schwarzem
-Henna› können das Allergierisiko erhöhen.
-Färben Sie Ihr Haar nicht,
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+817.023.31
+
+b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+Base (1,8 % als
+Tetrahydrochloridsalz) nicht überschreiten.
 
 2,4-Diaminopyrimidin-3-oxid
 (siehe Aminexil)
@@ -2815,57 +2832,47 @@ Dibromhexamidin und Salze
 Dichlorophenum
 Diethylaminohydroxybenzoylhexylbenzoat
 (INCI); 2-[-4-(Diethylamino)-2hydroxybenzoyl]-Benzoesäurehexylester;
-(CAS-Nr. 302776-68-7)
-Diethylenglykol;
-DEG;
-2,2’-Oxydiethanol
-(CAS-Nr. 111-46-6)
 
 35
-
-817.023.31
-
-b. Verwendungszweck
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
 
 b. nicht oxidierende Haarfärbemittel
 
 b. 1,2 %
 
+antimikrobiell wirksam
+
+0,5 %
+
+antimikrobiell wirksam
+
+0,1 %
+
+antimikrobiell wirksam
+
+0,15 %
+0,5 %
+10,0 %
+
+UV-Filtersubstanz
+
+b. als freie Base
+(1,8 % als Tetrahydrochloridsalz)
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+16 Jahren bestimmt.
+Temporäre Tätowierungen mit ‹schwarzem
+Henna› können das Allergierisiko erhöhen.
+Färben Sie Ihr Haar nicht,
 – wenn Sie einen Ausschlag im Gesicht
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 b.: «Erzeugnis kann eine allergische Reaktion hervorrufen.»
-
-antimikrobiell wirksam
-
-0,5 %
-
-antimikrobiell wirksam
-
-0,1 %
-
-antimikrobiell wirksam
-UV-Filtersubstanz
-
-0,15 %
-0,5 %
-10,0 %
-
-Spuren in Bestandteilen
-
-0,1 %
-
-b. als freie Base
-(1,8 % als Tetrahydrochloridsalz)
 
 Formaldehydabspalter (siehe Anmerkungen
 am Anfang dieses Anhangs).
@@ -2874,15 +2881,13 @@ am Anfang dieses Anhangs).
 
 Lebensmittel und Gebrauchsgegenstände
 
-817.023.31
-
 a. Name
 
-b. Verwendungszweck
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
+(CAS-Nr. 302776-68-7)
+Diethylenglykol;
+DEG;
+2,2’-Oxydiethanol
+(CAS-Nr. 111-46-6)
 Diethylhexylbutamidotriazon (INCI);
 Dioctylbutamidotriazon;
 4,4’-[[6-[[4-[[(1,1-Dimethyl-ethyl)amino]carbonyl]phenyl]amino]-1,3,5-triazin-2,4diyl]diimino]bis-,-bis(2ethylhexyl)benzoesäure-ester
@@ -2894,11 +2899,22 @@ Hydrobromidsalz
 2,6-Dihydroxy-3,4-dimethylpyridin
 (CAS-Nr. 84540-47-6)
 
+36
+
+817.023.31
+
+b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+Spuren in Bestandteilen
+
+0,1 %
+
 UV-Filtersubstanz
 
 10,0 %
-
-36
 
 nicht oxidierende Haarfärbe- 2,0 %
 mittel
@@ -2932,11 +2948,8 @@ Färben Sie Ihr Haar nicht,
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -2944,6 +2957,15 @@ a. Name
 
 b. Verwendungszweck
 
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Dimethicodiethylbenzalmalonat
 (siehe Polysilicone-15)
 2,6-Dimethoxy-3,5-pyridindiamin
@@ -2953,29 +2975,15 @@ Oxidationshaarfärbemittel
 4-Dimethylamino-benzoesäure-2-ethylhexylester
 (siehe Ethylhexyldimethyl PABA)
 Dimethylol-dimethylhydantoin;
-1,3-bis(Hydroxymethyl) 5,5-dimethyl2,4-imidazolidindion
-[DMDM Hydantoin]
-4,4-Dimethyl-1,3-oxazolidin
+1,3-bis(Hydroxymethyl) 5,5-dimethyl-
 
 37
 
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+antimikrobiell wirksam
 
 0,25 %
 
-Das Mischverhältnis muss auf der Etikette
-angegeben werden.
-
-antimikrobiell wirksam
-
 0,6 %
-
-antimikrobiell wirksam
-
-0,1 %
 
 Nach dem Mischen
 unter oxidativen
@@ -2985,8 +2993,8 @@ bei der Anwendung
 am Haar nicht überschritten werden (als
 Hydrochlorid)
 
-pH im Endprodukt ≥ 6
-
+Das Mischverhältnis muss auf der Etikette
+angegeben werden.
 Haarfärbemittel können schwere
 «
 allergische Reaktionen hervorrufen.
@@ -3002,15 +3010,27 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 
 Lebensmittel und Gebrauchsgegenstände
 
-a. Name
-
 817.023.31
 
+a. Name
+
 b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+2,4-imidazolidindion
+[DMDM Hydantoin]
+4,4-Dimethyl-1,3-oxazolidin
+
+antimikrobiell wirksam
+
+0,1 %
 
 Dinatrium-phenyldibenzimidazoltetrasulfonat
 (siehe Phenyldibenzimidazoltetrasulfonat,
@@ -3029,18 +3049,11 @@ Ethyl-4-aminobenzoat, ethoxyliert
 (siehe PEG-25 PABA)
 5-Ethyl-3,7-dioxa-1-azabicyclo[3,3,0]octan
 
-Ethylhexyldimethyl PABA (INCI);
-2-Ethylhexyl-4-dimethylaminobenzoat;
-Octyldimethyl PABA
-
 38
 
 Haarentfernungsmittel
 
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+pH im Endprodukt ≥ 6
 
 15,0 %
 
@@ -3049,11 +3062,9 @@ d. spezielle Anforderungen/Warnhinweise (kursiv)
 
 antimikrobiell wirksam
 
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
 0,3 %
-
-UV-Filtersubstanz
-
-8,0 %
 
 als S
 pH  12,7
@@ -3077,7 +3088,7 @@ mit Schleimhäuten in Berührung gelangen.
 Formaldehydabspalter (siehe Anmerkungen
 am Anfang dieses Anhangs)
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 817.023.31
 
@@ -3087,6 +3098,14 @@ b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
+
+Ethylhexyldimethyl PABA (INCI);
+2-Ethylhexyl-4-dimethylaminobenzoat;
+Octyldimethyl PABA
+
+UV-Filtersubstanz
+
+8,0 %
 
 Ethylhexylmethoxycinnamat (INCI);
 2-Ethylhexyl-4-methoxycinnamat;
@@ -3132,8 +3151,7 @@ Eugenol
 b. Antischuppenshampoo
 c. Desodorierungsmittel,
 nicht sprühbar
-2. antimikrobiell wirksam
-2. 0,4 %
+2. antimikrobiell wirksam 2. 0,4 %
 a. Haarpflegemittel
 b. Seifen
 Riechstoff
@@ -3148,24 +3166,13 @@ als freie Säure
 als freie Säure
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
-einer Konzentration von mehr als:
-– 0,001 % in Produkten, die auf der Haut
-verbleiben
-– 0,01 % in Produkten, die ausgespült
-werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
-817.023.31
-
 a. Name
-
-b. Verwendungszweck
 
 Farnesol
 (CAS-Nr. 4602-84-0)
-
-Riechstoff
 
 Fettsäuren-dialkanolamide
 (siehe Dialkanolamide und FettsäurenDialkanolamide)
@@ -3185,21 +3192,21 @@ Fluorverbindungen:
 – Magnesium-silicofluorid
 – Natriumfluorid
 – Natriummonofluorphosphat
-– Natrium-silicofluorid
-– Nikomethanolfluorhydrat;
-3-Pyridyl-methanol
-– Oktadecenylaminhydrofluorid
-– Olaflur
 
 40
 
-Mundpflege
+817.023.31
+
+b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
+einer Konzentration von mehr als:
+– 0,001 % in Produkten, die auf der Haut
+verbleiben
+– 0,01 % in Produkten, die ausgespült
+werden.
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
 einer Konzentration von mehr als:
@@ -3208,10 +3215,16 @@ verbleiben
 – 0,01 % in Produkten, die ausgespült
 werden.
 
+Riechstoff
+
+Mundpflege
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
 0,15 %
 
-0,01 %
-Zahn- und Mundpflegekaugummis sowie Zahn- und
+Zahn- und Mundpflege0,01 %
+kaugummis sowie Zahn- und
 Mundpflegebonbons
 
 als F; einzeln
@@ -3233,14 +3246,16 @@ befragen.»
 Nicht in Produkten für Kinder unter
 12 Jahren. Max. Tagesdosis von 0.3 mg
 Fluorid (Angabe von Dosierungsempfehlung
-und max. Tagesdosis erforderlich). «Nicht
-für Kinder unter 12 Jahren geeignet»,
-«Enthält … fluorid» (verwendete Fluorverbindung namentlich anführen).
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
+– Natrium-silicofluorid
+– Nikomethanolfluorhydrat;
+3-Pyridyl-methanol
+– Oktadecenylaminhydrofluorid
+– Olaflur
 (bis-(Hydroxyethyl)-aminopropylN-hydroxyethyl-octadecylamindihydrofluorid)
 – N,N’,N-Tri-(polyoexyethylen)N-hexadecylpropylendiamin–dihydrofluorid
 – Zinn-(II)-fluorid
@@ -3254,11 +3269,38 @@ b. Verwendungszweck
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+und max. Tagesdosis erforderlich). «Nicht
+für Kinder unter 12 Jahren geeignet»,
+«Enthält … fluorid» (verwendete Fluorverbindung namentlich anführen).
 
 antimikrobiell wirksam
 
 a. 0,2 %
+b. 0,1 %
+
+Nagelhärter
+Geraniol
+(CAS-Nr. 106-24-1)
+
+Riechstoff
+
+Glutaraldehyd;
+Pentan-1,5-dial
+
+antimikrobiell wirksam
+
+41
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+5,0 %
+
+0,1 %
+
+als freies
+Formaldehyd
+als freies
+Formaldehyd
 
 Siehe Anmerkungen am Anfang dieses
 Anhangs.
@@ -3277,39 +3319,6 @@ verbleiben
 werden.
 In Aerosolen und Mundpflegemitteln verboten.
 «Enthält Glutaraldehyd.» ab 0,05 % freiem
-Glutaraldehyd.
-
-b. 0,1 %
-
-Nagelhärter
-
-5,0 %
-
-Geraniol
-(CAS-Nr. 106-24-1)
-
-Riechstoff
-
-Glutaraldehyd;
-Pentan-1,5-dial
-
-antimikrobiell wirksam
-
-0,1 %
-
-Glyoxal (INCI)
-(CAS-Nr. 107-22-2)
-
-antimikrobiell wirkasam
-
-0.01 %
-
-41
-
-als freies
-Formaldehyd
-als freies
-Formaldehyd
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -3322,7 +3331,12 @@ b. Verwendungszweck
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+Glyoxal (INCI)
+(CAS-Nr. 107-22-2)
+
+antimikrobiell wirkasam
+
+0.01 %
 
 HC Blue No 2(***);
 2,2’-[[4-[(2-Hydroxyethyl)amino]-3nitrophenyl]imino]bisethanol
@@ -3347,17 +3361,9 @@ b. nicht oxidierende Haarfärbemittel
 
 a. 0,75 %
 
-«Erzeugnis kann eine allergische Reaktion
-hervorrufen.»
-Nicht zusammen mit nitrosierend wirkenden
-Systemen verwenden
-Höchstgehalt an Nitrosamin: 50 μg/kg
-In nitritfreien Behältern aufbewahren
-Nicht zusammen mit nitrosierend wirkenden
-Systemen verwenden
-Höchstgehalt an Nitrosamin: 50 μg/kg
-In nitritfreien Behältern aufbewahren
-a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Glutaraldehyd.
 
 42
 
@@ -3370,6 +3376,17 @@ wendung am Haar
 nicht überschritten
 werden
 
+«Erzeugnis kann eine allergische Reaktion
+hervorrufen.»
+Nicht zusammen mit nitrosierend wirkenden
+Systemen verwenden
+Höchstgehalt an Nitrosamin: 50 μg/kg
+In nitritfreien Behältern aufbewahren
+Nicht zusammen mit nitrosierend wirkenden
+Systemen verwenden
+Höchstgehalt an Nitrosamin: 50 μg/kg
+In nitritfreien Behältern aufbewahren
+a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 Haarfärbemittel können schwere
 a.: «
 allergische Reaktionen hervorrufen.
@@ -3385,11 +3402,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
-a. und b.: Nicht zusammen mit nitrosierend
-wirkenden Systemen verwenden
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -3402,6 +3416,10 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
+a. und b.: Nicht zusammen mit nitrosierend
+wirkenden Systemen verwenden
 Höchstgehalt an Nitrosamin: 50 μg/kg
 In nitritfreien Behältern aufbewahren
 HC Orange No 2
@@ -3439,7 +3457,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Nicht zusammen mit nitrosierend wirkenden
 Systemen verwenden
 Höchstgehalt an Nitrosamin: 50 μg/kg
@@ -3453,10 +3472,6 @@ a.: «
 allergische Reaktionen hervorrufen.
 Bitte folgende Hinweise lesen und beachten:
 Dieses Produkt ist nicht für Personen unter
-16 Jahren bestimmt.
-Temporäre Tätowierungen mit ‹schwarzem
-Henna› können das Allergierisiko erhöhen.
-Färben Sie Ihr Haar nicht,
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -3492,13 +3507,18 @@ werden (als Hydrochlorid)
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+16 Jahren bestimmt.
+Temporäre Tätowierungen mit ‹schwarzem
+Henna› können das Allergierisiko erhöhen.
+Färben Sie Ihr Haar nicht,
 – wenn Sie einen Ausschlag im Gesicht
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 Haarfärbemittel können schwere
 a.: «
@@ -3515,9 +3535,10 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 817.023.31
 
@@ -3540,18 +3561,17 @@ a. 0,25 %
 
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 
+nicht oxidierende Haarfärbemittel
+
+2,0 %
+
 HC Violet No 2(***);
 1-Propanol, 3-[[4-[bis(2-hydroxyethyl)
 amino]-2-nitrophenyl]amino]
-(CAS-Nr. 104226-19-9)
 
 45
 
-nicht oxidierende Haarfärbemittel
-
 b. 0,28 %
-
-2,0 %
 
 a. Nach dem Mischen
 unter oxidativen
@@ -3575,7 +3595,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 a. und b.:
 – Nicht zusammen mit nitrosierend wirkenden Systemen verwenden
 – Höchstgehalt an Nitrosamin: 50 μg/kg
@@ -3583,22 +3604,19 @@ a. und b.:
 «Erzeugnis kann eine allergische Reaktion
 hervorrufen.»
 Nicht zusammen mit nitrosierend wirkenden
-Systemen verwenden
-Höchstgehalt an Nitrosamin: 50 μg/kg
-In nitritfreien Behältern aufbewahren
 
 Lebensmittel und Gebrauchsgegenstände
 
-817.023.31
-
 a. Name
+
+817.023.31
 
 b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+(CAS-Nr. 104226-19-9)
 
 HC Yellow No 10(***);
 1,5-bis-(beta-Hydroxyethyl)amino-2-nitro-4chlorobenzol
@@ -3610,7 +3628,22 @@ und p-Hydroxybenzoat);
 1,6-Di-(4-amidinophenoxy)-n-hexan
 trans-2-Hexenal
 (CAS-Nr. 6728-26-3)
+Hexetidin (INN)
+Hexylcinnamaldehyd
+(CAS-Nr. 101-86-0)
 
+2-Hexylidencyclopentanon
+(CAS-Nr. 17373-89-6)
+Homosalat (INCI, INN)
+Hydrochinon
+
+46
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Systemen verwenden
+Höchstgehalt an Nitrosamin: 50 μg/kg
+In nitritfreien Behältern aufbewahren
 nicht oxidierende Haarfärbemittel
 
 0,1 %
@@ -3618,13 +3651,6 @@ nicht oxidierende Haarfärbemittel
 antimikrobiell wirksam
 
 0,15 %
-
-Nicht zusammen mit nitrosierend wirkenden
-Systemen verwenden
-Höchstgehalt an Nitrosamin: 50 μg/kg
-In nitritfreien Behältern aufbewahren
-Formaldehydabspalter (siehe Anmerkungen
-am Anfang dieses Anhangs)
 
 antimikrobiell wirksam
 
@@ -3648,16 +3674,12 @@ b. 0,06 %
 10,0 %
 0,02 %
 
-Hexetidin (INN)
-Hexylcinnamaldehyd
-(CAS-Nr. 101-86-0)
-
-2-Hexylidencyclopentanon
-(CAS-Nr. 17373-89-6)
-Homosalat (INCI, INN)
-Hydrochinon
-
-46
+Nicht zusammen mit nitrosierend wirkenden
+Systemen verwenden
+Höchstgehalt an Nitrosamin: 50 μg/kg
+In nitritfreien Behältern aufbewahren
+Formaldehydabspalter (siehe Anmerkungen
+am Anfang dieses Anhangs)
 
 Nicht in Mundpflegemitteln.
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
@@ -3673,14 +3695,12 @@ Verwendung)
 
 «Nur für gewerbliche Verwendung.»
 «Hautkontakt vermeiden.»
-«Anwendungshinweise bitte sorgfältig
-lesen.»
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+817.023.31
 
 b. Verwendungszweck
 
@@ -3689,17 +3709,15 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+«Anwendungshinweise bitte sorgfältig
+lesen.»
+
 Hydrochinonmethylether
 
 Mittel für künstliche
 Fingernagelsysteme
 
 0,02 %
-
-«Nur für gewerbliche Verwendung.»
-«Hautkontakt vermeiden.»
-«Anwendungshinweise bitte sorgfältig
-lesen.»
 
 Hydrochinon-mono--D-glucopyranosid;
 Arbutin, Arbutosid
@@ -3735,6 +3753,11 @@ Höchstkonzentration
 bei der Anwendung
 am Haar nicht überschritten werden
 
+«Nur für gewerbliche Verwendung.»
+«Hautkontakt vermeiden.»
+«Anwendungshinweise bitte sorgfältig
+lesen.»
+
 Das Mischverhältnis muss auf der Etikette
 angegeben werden.
 Haarfärbemittel können schwere
@@ -3750,9 +3773,6 @@ Färben Sie Ihr Haar nicht,
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -3767,6 +3787,10 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Nicht zusammen mit nitrosierend wirkenden
 Systemen verwenden
 Höchstgehalt an Nitrosamin: 50 μg/kg
@@ -3790,6 +3814,11 @@ Oxidationshaarfärbemittel
 
 48
 
+a. frei
+b. 1,0 %
+
+1,5 %
+
 a. und b.:
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
@@ -3799,30 +3828,20 @@ verbleiben
 – 0,01 % in Produkten, die ausgespült
 werden.
 
-a. frei
-b. 1,0 %
-
-1,5 %
-
 Nach dem Mischen
 unter oxidativen
 Bedingungen darf die
 Höchstkonzentration
 bei der Anwendung
-am Haar nicht überschritten werden
+am Haar nicht über-
 
 Das Mischverhältnis muss auf der Etikette
 angegeben werden.
 Haarfärbemittel können schwere
 «
 allergische Reaktionen hervorrufen.
-Bitte folgende Hinweise lesen und beachten:
-Dieses Produkt ist nicht für Personen unter
-16 Jahren bestimmt.
-Temporäre Tätowierungen mit ‹schwarzem
-Henna› können das Allergierisiko erhöhen.
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -3833,20 +3852,8 @@ b. Verwendungszweck
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+schritten werden
 
-Färben Sie Ihr Haar nicht,
-– wenn Sie einen Ausschlag im Gesicht
-haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
-– wenn Sie schon einmal nach dem Färben
-Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
-Nicht zusammen mit nitrosierend wirkenden
-Systemen verwenden
-Höchstgehalt an Nitrosamin: 50 μg/kg
-In nitritfreien Behältern aufbewahren
 Hydroxyethyl-2-nitro-p-toluidin
 (CAS-Nr. 100418-33-5) und seine Salze
 
@@ -3862,6 +3869,26 @@ in Verbidnung mit
 Wasserstoffperoxid
 max. 1,0 %
 
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Bitte folgende Hinweise lesen und beachten:
+Dieses Produkt ist nicht für Personen unter
+16 Jahren bestimmt.
+Temporäre Tätowierungen mit ‹schwarzem
+Henna› können das Allergierisiko erhöhen.
+Färben Sie Ihr Haar nicht,
+– wenn Sie einen Ausschlag im Gesicht
+haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
+– wenn Sie schon einmal nach dem Färben
+Ihrer Haare eine Reaktion festgestellt
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
+Nicht zusammen mit nitrosierend wirkenden
+Systemen verwenden
+Höchstgehalt an Nitrosamin: 50 μg/kg
+In nitritfreien Behältern aufbewahren
 Haarfärbemittel können schwere
 a.: «
 allergische Reaktionen hervorrufen.
@@ -3875,41 +3902,31 @@ Färben Sie Ihr Haar nicht,
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
 
 Lebensmittel und Gebrauchsgegenstände
 
-817.023.31
-
 a. Name
-
-b. Verwendungszweck
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
 
 2-Hydroxyethylpicraminsäure
 (CAS-Nr. 99610-72-7)
 
+817.023.31
+
+b. Verwendungszweck
+
 a. Oxidationshaarfärbemittel
-
-a. 1,5 %
-
-a.: Das Mischverhältnis muss auf der
-Etikette angegeben werden.
 
 b. nicht oxidierende Haarfärbemittel
 
 2-Hydroxy-4-methoxybenzophenon-5sulfonsäure und Natrium-Salz
 (siehe Benzophenon-4 resp.Benzophenon-5)
-N-(Hydroxymethyl)-N-(1,3-dihydroxymethyl-2,5-dioxo-4-imidazolidinyl)-N’(hydroxymethyl) Harnstoff
-(siehe Diazolidinyl Harnstoff)
 
 50
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+a. 1,5 %
 
 b. 2,0 %
 
@@ -3920,87 +3937,12 @@ die Höchstkonzentration bei der Anwendung am Haar
 nicht überschritten
 werden
 
-Haarfärbemittel können schwere
-a.: «
-allergische Reaktionen hervorrufen.
-Bitte folgende Hinweise lesen und beachten:
-Dieses Produkt ist nicht für Personen unter
-16 Jahren bestimmt.
-Temporäre Tätowierungen mit ‹schwarzem
-Henna› können das Allergierisiko erhöhen.
-Färben Sie Ihr Haar nicht,
-– wenn Sie einen Ausschlag im Gesicht
-haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
-– wenn Sie schon einmal nach dem Färben
-Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
-a. und b.:
-– Nicht zusammen mit nitrosierend wirkenden Systemen verwenden
-– Höchstgehalt an Nitrosamin: 50 μg/kg
-– In nitritfreien Behältern aufbewahren
-
-Kosmetische Mittel
-
-a. Name
-
-817.023.31
-
-b. Verwendungszweck
-
-1,3-bis(Hydroxymethyl)5,5-dimethyl-2,4imidazolidindion
-(siehe Dimethylol-dimethylhydantoin)
-1,3-bis(Hydroxymethyl)-imidazolidin-2-thion a. Haarbehandlungsmittel
-b. Nagelbehandlungsmittel
-Hydroxymethylpentylcyclohexencarboxaldehyd
-(CAS-Nr. 31906-04-4)
-
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
-a. 2,0 %
-b. 2,0 %
-
-a.: In Aerosolen (Sprays) verboten.
-a. und b.: «Enthält 1,3-bis-(Hydroxymethyl)imidazolidin-2-thion.»
-Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
-angegeben werden, wenn er vorhanden ist in
-einer Konzentration von mehr als:
-– 0,001 % in Produkten, die auf der Haut
-verbleiben
-– 0,01 % in Produkten, die ausgespült
-werden.
-a.: In Mitteln, die ausgespült werden.
-b.: In den übrigen Mitteln
-
-b. pH < 4
-
-Riechstoff
-
-antimikrobiell wirksam
-1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2-pyridon und Monoethanolaminsalz)
-(Piroctonolamin)
-4-Hydroxypropylamino-3-nitrophenol (***) a. Oxidationshaarfärbe(CAS-Nr. 92952-81-3)
-mittel
-b. nicht oxidierende Haarfärbemittel
-
-51
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-a. 1,0 %
-b. 0,5 %
-
-b. 2,6 %
-
-a. Nach dem Mischen
-unter oxidativen
-Bedingungen darf
-die Höchstkonzentration bei der Anwendung am Haar
-2,6 % als freie Base
-nicht überschreiten.
-
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 Haarfärbemittel können schwere
 a.: «
@@ -4013,24 +3955,108 @@ Henna› können das Allergierisiko erhöhen.
 Färben Sie Ihr Haar nicht,
 – wenn Sie einen Ausschlag im Gesicht
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
+– wenn Sie schon einmal nach dem Färben
+Ihrer Haare eine Reaktion festgestellt
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
+a. und b.:
+– Nicht zusammen mit nitrosierend wirkenden Systemen verwenden
+– Höchstgehalt an Nitrosamin: 50 μg/kg
+– In nitritfreien Behältern aufbewahren
+
+Kosmetische Mittel. V des EDI
+
+a. Name
+
+817.023.31
+
+b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+N-(Hydroxymethyl)-N-(1,3-dihydroxymethyl-2,5-dioxo-4-imidazolidinyl)-N’(hydroxymethyl) Harnstoff
+(siehe Diazolidinyl Harnstoff)
+1,3-bis(Hydroxymethyl)5,5-dimethyl-2,4imidazolidindion
+(siehe Dimethylol-dimethylhydantoin)
+1,3-bis(Hydroxymethyl)-imidazolidin-2-thion a. Haarbehandlungsmittel a. 2,0 %
+b. Nagelbehandlungsmittel b. 2,0 %
+Hydroxymethylpentylcyclohexencarboxaldehyd
+(CAS-Nr. 31906-04-4)
+
+Riechstoff
+
+antimikrobiell wirksam
+1-Hydroxy-4-methyl-6-(2,4,4-trimethylpentyl)-2-pyridon und Monoethanolaminsalz)
+(Piroctonolamin)
+4-Hydroxypropylamino-3-nitrophenol (***) a. Oxidationshaarfärbe(CAS-Nr. 92952-81-3)
+mittel
+b. nicht oxidierende Haarfärbemittel
+
+51
+
+b. pH < 4
+
+a. 1,0 %
+b. 0,5 %
+
+b. 2,6 %
+
+a. Nach dem Mischen
+unter oxidativen
+Bedingungen darf
+die Höchstkonzentration bei der Anwendung am Haar
+2,6 % als freie
+Base nicht überschreiten.
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+a.: In Aerosolen (Sprays) verboten.
+a. und b.: «Enthält 1,3-bis-(Hydroxymethyl)imidazolidin-2-thion.»
+Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
+angegeben werden, wenn er vorhanden ist in
+einer Konzentration von mehr als:
+– 0,001 % in Produkten, die auf der Haut
+verbleiben
+– 0,01 % in Produkten, die ausgespült
+werden.
+a.: In Mitteln, die ausgespült werden.
+b.: In den übrigen Mitteln
+a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
+Haarfärbemittel können schwere
+a.: «
+allergische Reaktionen hervorrufen.
+Bitte folgende Hinweise lesen und beachten:
+Dieses Produkt ist nicht für Personen unter
+16 Jahren bestimmt.
+Temporäre Tätowierungen mit ‹schwarzem
+Henna› können das Allergierisiko erhöhen.
 
 Lebensmittel und Gebrauchsgegenstände
 
 a. Name
+
+817.023.31
+
+b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Färben Sie Ihr Haar nicht,
+– wenn Sie einen Ausschlag im Gesicht
+haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 
 Hydroxypropyl bis(N-hydroxyethyl-pphenylendiamin) und sein tetrahydrochlorid
 (CAS-Nr. 128729-30-6)
 
 52
 
-817.023.31
-
-b. Verwendungszweck
-
 Oxidationshaarfärbemittel
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
 
 0,4 %
 
@@ -4042,13 +4068,12 @@ bei der Anwendung
 am Haar nicht überschritten werden (als
 Tetrahydrochlorid)
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 a. und b.:
 – Nicht zusammen mit nitrosierend wirkenden Systemen verwenden
 – Höchstgehalt an Nitrosamin: 50 μg/kg
@@ -4069,20 +4094,23 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
 haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+817.023.31
 
 b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 -Hydroxysäuren
 
 Hautschälmittel
@@ -4102,10 +4130,6 @@ Isoamyl-p-methoxycinnamat (INCI),
 Isomerengemisch;
 Amyl-4-methoxycinnamat;
 Isoamyl-4-methoxycinnamat
-Isopentyl-4-methoxycinnamat
-4-Methyoxyzimtsäureamylester und Isomere
-Isobergamate; Menthadien-7-methylformat
-(CAS-Nr. 68683-20-5)
 
 53
 
@@ -4129,24 +4153,21 @@ UV-Filtersubstanz
 
 10,0 %
 
-0,1 %
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
 pH > 3.5; berechnet
 als Glykolsäure
 Formaldehydabspalter (siehe Anmerkungen
 am Beginn dieses Anhangs).
 Nicht in Mitteln für die Mundhygiene und
 Lippenpflegemitteln verwenden.
-a. Nicht in Mitteln für Kinder unter 3 Jahren
-verwenden, ausser in Badezusätzen/Duschgels und Shampoo. In Produkten, ausser Badezusätzen/Duschgels und
+a. Nicht in Mitteln für Kinder unter 3
+Jahren verwenden, ausser in Badezusätzen/Duschgels und Shampoo. In Produkten, ausser Badezusätzen/Duschgels und
 Shampoo, die von Kinder unter 3 Jahren
 verwendet werden könnten: «Nicht für
 Kindern unter 3 Jahren verwenden.»
 b. Nicht in Körperlotionen und Körpercremes verwenden, die dazu bestimmt
 sind, grossflächig auf dem Körper aufgetragen zu werden. Nicht in Mitteln für
-Kinder unter 3 Jahren verwenden. In Produkten, die von Kinder unter 3 Jahren
+Kinder unter 3 Jahren verwenden. In
+Produkten, die von Kinder unter 3 Jahren
 verwendet werden könnten:
 «Nicht für Kindern unter 3 Jahren verwenden.»
 
@@ -4154,6 +4175,10 @@ Lebensmittel und Gebrauchsgegenstände
 
 a. Name
 
+Isopentyl-4-methoxycinnamat
+4-Methyoxyzimtsäureamylester und Isomere
+Isobergamate; Menthadien-7-methylformat
+(CAS-Nr. 68683-20-5)
 Isocyclogeraniol; 2,4,6-Trimethyl-3cyclohexen-1-methanol
 (CAS-Nr. 68527-77-5)
 Isoeugenol
@@ -4166,9 +4191,6 @@ Isoamyl-p-methoxycinnamat, Isomerengemisch)
 d-Limonen
 (CAS-Nr. 5989-27-5)
 
-l-Limonen; (S)-p-Mentha-1,8-dien
-(CAS-Nr. 5989-54-8)
-
 54
 
 817.023.31
@@ -4180,6 +4202,7 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+0,1 %
 0,5 %
 Riechstoff
 a. Mundpflegemittel
@@ -4206,10 +4229,8 @@ einer Konzentration von mehr als:
 verbleiben
 – 0,01 % in Produkten, die ausgespült
 werden.
-Peroxidgehalt unter 20mmol/L (*)
-Peroxidgehalt unter 20 mmol/L (*)
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -4219,6 +4240,12 @@ b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
+
+Peroxidgehalt unter 20mmol/L (*)
+Peroxidgehalt unter 20 mmol/L (*)
+
+l-Limonen; (S)-p-Mentha-1,8-dien
+(CAS-Nr. 5989-54-8)
 
 Peroxidgehalt unter 20 mmol/L (*)
 
@@ -4255,16 +4282,6 @@ werden.
 a.1. 4,5 %
 a.2. 2 %
 
-b. pH-Regulierung in Haar
-entfernungsmitteln
-
- pH 12,7
-
-c. pH-Regulierung in
-übrigen Produkten
-
- pH 11
-
 Allein oder in
 Gemischen mit NaOH
 und KOH
@@ -4277,10 +4294,6 @@ a.2.:. Publikumsprodukte:
 «Nicht in Reichweite von Kindern aufbewahren.»
 a.1. und a.2..: «Enthält Alkali. Kontakt mit
 den Augen vermeiden. Erblindungsgefahr.»
-b.: «Enthält Alkali.» «Nicht in Reichweite
-von Kindern aufbewahren.» «Kontakt mit
-den Augen vermeiden.»
-c.: Nur in Mitteln, die ausgespült werden.
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -4290,6 +4303,13 @@ a. Name
 
 b. Verwendungszweck
 
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+b. pH-Regulierung in Haar  pH 12,7
+entfernungsmitteln
+c. pH-Regulierung in
+übrigen Produkten
 Methenamin
 (siehe Hexamethylentetramin)
 Methoxydicyclopentadiencarboxaldehyd;
@@ -4304,10 +4324,14 @@ HCl
 
 56
 
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
+ pH 11
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+b.: «Enthält Alkali.» «Nicht in Reichweite
+von Kindern aufbewahren.» «Kontakt mit
+den Augen vermeiden.»
+c.: Nur in Mitteln, die ausgespült werden.
 
 0,5 %
 
@@ -4332,15 +4356,26 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
+
+Kosmetische Mittel. V des EDI
+
+a. Name
+
+817.023.31
+
+b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
 a. und b.:
 – Nicht zusammen mit nitrosierend wirkenden Systemen verwenden
 – Höchstgehalt an Nitrosamin: 50 μg/kg
 – In nitritfreien Behältern aufbewahren
-
-Kosmetische Mittel
-
-a. Name
 
 2-[(2-Methoxy-4-nitrophenyl)amino]ethanol
 und seine Salze;
@@ -4356,23 +4391,14 @@ p-Methylaminophenol sulfate
 
 57
 
-817.023.31
-
-b. Verwendungszweck
-
 nicht oxidierende Haarfärbemittel
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
-0,2 %
 
 b.: «Erzeugnis kann eine allergische Reaktion hervorrufen.»
 – Nicht zusammen mit nitrosierend wirkenden Systemen verwenden
 – Höchstgehalt an Nitrosamin: 50 μg/kg
 – In nitritfreien Behältern aufbewahren
+
+0,2 %
 
 5,0 %
 Denaturierungsmittel für
@@ -4411,12 +4437,7 @@ Temporäre Tätowierungen mit ‹schwarzem
 Henna› können das Allergierisiko erhöhen.
 Färben Sie Ihr Haar nicht,
 – wenn Sie einen Ausschlag im Gesicht
-haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
-– wenn Sie schon einmal nach dem Färben
-Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+haben oder wenn Ihre Kopfhaut empfind-
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -4431,6 +4452,13 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+lich, gereizt oder verletzt ist;
+– wenn Sie schon einmal nach dem Färben
+Ihrer Haare eine Reaktion festgestellt
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Nicht zusammen mit nitrosierend wirkenden
 Systemen verwenden
 Höchstgehalt an Nitrosamin: 50 μg/kg
@@ -4449,9 +4477,6 @@ Methylenchlorid
 Methylheptadienon; 6-Methyl-3,5-heptadien2-on
 (CAS-Nr. 1604-28-0)
 p-Methyldihydrocinnamaldehyd; Cresylpropionaldehyd;
-(CAS-Nr. 5406-12-2)
-3-Methylnon-2-enenitril
-(CAS-Nr. 53153-66-5)
 
 58
 
@@ -4471,17 +4496,25 @@ b. andere Mittel
 
 b. 0,002 %
 0,2 %
-0,2 %
 
 Höchstens 0,2 % an Verunreinigung.
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
 
+817.023.31
+
 b. Verwendungszweck
+
+(CAS-Nr. 5406-12-2)
+3-Methylnon-2-enenitril
+(CAS-Nr. 53153-66-5)
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+0,2 %
 
 Methyloctinecarbonat; Methylnon-2-ynoat
 (CAS-Nr. 111-80-8)
@@ -4503,9 +4536,6 @@ a. frei
 b. 0,01 %
 
 59
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
@@ -4562,7 +4592,6 @@ angegeben werden.
 
 Methylisothiazolinon
 3-Methyl-4-(1-methylethyl)-phenol;
-o-Cymen-5-ol; 4-Isopropyl-m-cresol
 
 60
 
@@ -4594,17 +4623,18 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Nicht zusammen mit nitrosierend wirkenden
 Systemen verwenden
 Höchstgehalt an Nitrosamin: 50 μg/kg
 In nitritfreien Behältern aufbewahren
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+817.023.31
 
 b. Verwendungszweck
 
@@ -4613,9 +4643,6 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
-2-Methylresorcin
-(CAS-Nr. 608-25-3)
-
 a. Oxidationshaarfärbemittel
 b. nicht oxidierende Haarfärbemittel
 
@@ -4623,11 +4650,13 @@ b. nicht oxidierende Haarfärbemittel
 
 a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 
+o-Cymen-5-ol; 4-Isopropyl-m-cresol
+
+2-Methylresorcin
+(CAS-Nr. 608-25-3)
+
 3-Methyl-4-(2,6,6-trimethyl-2-cyclohexen1-yl)-3-buten-2-on
 (CAS-Nr. 127-51-5)
-
-4-Methyoxyzimtsäureamylester und Isomere
-(siehe Isoamyl-p-methoxycinnamat)
 
 61
 
@@ -4657,7 +4686,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Dieser Stoff muss in der Liste der Bestandteile gemäss Artikel 3 Absatz 1 Buchstabe a
 angegeben werden, wenn er vorhanden ist in
 einer Konzentration von mehr als:
@@ -4671,6 +4701,8 @@ Lebensmittel und Gebrauchsgegenstände
 a. Name
 
 817.023.31
+
+b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
@@ -4703,9 +4735,10 @@ b. nicht oxidierende Haarfärbemittel
 
 0,4 %
 
-62
+4-Methyoxyzimtsäureamylester und Isomere
+(siehe Isoamyl-p-methoxycinnamat)
 
-b. Verwendungszweck
+62
 
 a. 1,0 %
 b. 1,0 %
@@ -4730,42 +4763,34 @@ Färben Sie Ihr Haar nicht,
 – wenn Sie einen Ausschlag im Gesicht
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
-Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+2,7-Naphthalenediol
+(CAS-Nr. 582-17-2) und seine Salze
+
+-Naphthol
+(CAS-Nr. 90-15-3) und seine Salze
+
+63
+
+817.023.31
 
 b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
-2,7-Naphthalenediol
-(CAS-Nr. 582-17-2) und seine Salze
-
 a. Oxidationshaarfärbemittel
 b. nicht oxidierende Haarfärbemittel
 
 1,0 %
 
-a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
-
 Oxidationshaarfärbemittel
 
 2,0 %
-
--Naphthol
-(CAS-Nr. 90-15-3) und seine Salze
-
-63
 
 1,0 %
 
@@ -4780,6 +4805,14 @@ in Verbindung mit
 Wasserstoffperoxid
 max. 1,0 %
 
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Ihrer Haare eine Reaktion festgestellt
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
+a.: Das Mischverhältnis muss auf der Etikette angegeben werden.
 Haarfärbemittel können schwere
 a.: «
 allergische Reaktionen hervorrufen.
@@ -4795,7 +4828,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Haarfärbemittel können schwere
 «
 allergische Reaktionen hervorrufen.
@@ -4804,9 +4838,6 @@ Dieses Produkt ist nicht für Personen unter
 16 Jahren bestimmt.
 Temporäre Tätowierungen mit ‹schwarzem
 Henna› können das Allergierisiko erhöhen.
-Färben Sie Ihr Haar nicht,
-– wenn Sie einen Ausschlag im Gesicht
-haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -4821,11 +4852,15 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+Färben Sie Ihr Haar nicht,
+– wenn Sie einen Ausschlag im Gesicht
+haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Natriumhydroxymethylaminoacetat;
 (Natrium-N-(hydroxymethyl)-glycinat)
 Natriumnitrit
@@ -4875,11 +4910,8 @@ Färben Sie Ihr Haar nicht,
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
 Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -4892,6 +4924,10 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Nicht zusammen mit nitrosierend wirkenden
 Systemen verwenden
 Höchstgehalt an Nitrosamin: 50 μg/kg
@@ -4950,10 +4986,6 @@ Färben Sie Ihr Haar nicht,
 – wenn Sie einen Ausschlag im Gesicht
 haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 – wenn Sie schon einmal nach dem Färben
-Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -4968,6 +5000,11 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+Ihrer Haare eine Reaktion festgestellt
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 a. und b.:
 – Nicht zusammen mit nitrosierend wirkenden Systemen verwenden
 – Höchstgehalt an Nitrosamin: 50 μg/kg
@@ -4989,9 +5026,7 @@ Oxalsäure, Ester und Alkalisalze
 Haarpflege
 N-(2 und 4)-[(2-Oxoborn-3-yliden)-methyl]benzyl-acrylamid Polymer (siehe Polyacrylamidomethylbenzylidencampher)
 -(2-Oxoborn-3-yliden)-toluen-4–sulfonsäure
-und Salze (siehe Benzylidencampher Sulfonsäure)
-Oxybenzon (INN)
-(siehe Benzophenon-3)
+und Salze (siehe Benzylidencampher Sulfon-
 
 66
 
@@ -5004,22 +5039,16 @@ als Säure
 
 «Nur für gewerbliche Verwendung.»
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+817.023.31
 
 b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
-
-PEG-25 PABA (INCI);
-Ethyl-4-aminobenzoat, ethoxyliert;
-4-Aminobenzoesäure-ethylester, ethoxyliert
-Perillaldehyd; p-Mentha-1,8-dien-7-al
-(CAS-Nr. 2111-75-3)
 
 UV-Filtersubstanz
 
@@ -5029,72 +5058,99 @@ a. Mundpflegemittel
 b. andere Mittel
 
 b. 0,1 %
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+säure)
+Oxybenzon (INN)
+(siehe Benzophenon-3)
+PEG-25 PABA (INCI);
+Ethyl-4-aminobenzoat, ethoxyliert;
+4-Aminobenzoesäure-ethylester, ethoxyliert
+Perillaldehyd; p-Mentha-1,8-dien-7-al
+(CAS-Nr. 2111-75-3)
+
 Phenol, 2-(2H-Benzotriazol-2-yl)-4-methyl-6(2-methyl-3-(1,3,3,3-tetramethyl-1(trimethylsilyl)-oxy)-disiloxanyl)-propyl
 (siehe Drometrizoltrisiloxan)
 2-Phenoxy-ethanol
 antimikrobiell wirksam
-1,0 %
-antimikrobiell wirksam
-1,0 %
 3-Phenoxy-1-propanol
+antimikrobiell wirksam
 Nur in Mitteln die
-2,0 %
 ausgespült werden
 UV-Filtersubstanz
-8,0 %
 Phenylbenzimidazol Sulfonsäure (INCI)
 Kalium-, Natrium- und Triethanolaminsalze;
 2-Phenylbenzimidazol-5-sulfonsäure
 UV-Filtersubstanz
-10,0 %
 Phenyldibenzimidazoltetrasulfonat,
 Dinatriumsalz (INCI);
 2,2’-(1,4-Phenylen)-bis-(1H-benzimidazol-4,6disulfonsäure, Natriumsalz); Bisimidazylate
 N-substituierte Derivate von p-Phenylendia- Oxidationshaarfärbemittel
-6,0 %
-min und ihre Salze; N-substituierte Derivate a. allgemeine Verwendung
-11
-von o-Phenylen-diamin , ausgenommen die
-b. gewerbliche Verwendung
-in diesem Anhang an anderer Stelle und in
-Anhang 4 unter den Nrn. 1309, 1311 und
-1312 aufgelisteten Derivate.
-11
+min und ihre Salze; N-substituierte Derivate
 
 67
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+1,0 %
+1,0 %
+2,0 %
 
 Nur in Mitteln, die ausgespült werden
 Verboten in Mundpflegemitteln.
+
+8,0 %
+
 als Säure
+
+10,0 %
+
 berechnet als Säure
+
+6,0 %
 
 als freie Base
 
-Haarfärbemittel können
 a. und b.: «
-schwere allergische Reaktionen hervorrufen.
-Bitte folgende Hinweise lesen und beachten:
-Dieses Produkt ist nicht für Personen unter
-16 Jahren bestimmt.
 
-Diese Stoffe können einzeln oder miteinander gemischt verwendet werden. Bei Stoffgemischen darf die Summe der Quotienten (zugesetzte Menge/zulässige
-Höchstkonzentration) der einzelnen Stoffe nicht grösser als 1 sein.
+Haarfärbemittel können
 
 Lebensmittel und Gebrauchsgegenstände
 
-a. Name
-
 817.023.31
 
+a. Name
+
 b. Verwendungszweck
+
+von o-Phenylen-diamin12, ausgenommen die
+in diesem Anhang an anderer Stelle und in
+Anhang 4 unter den Nrn. 1309, 1311 und
+1312 aufgelisteten Derivate.
+
+a. allgemeine Verwendung
+b. gewerbliche Verwendung
+
+p-Phenylendiamin und seine Salze13
+(CAS-Nr. 106-50-3)
+
+Oxidationshaarfärbemittel
+a. allgemeine Verwendung
+b. gewerbliche Verwendung
+
+12
+13
+
+68
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+schwere allergische Reaktionen hervorrufen.
+Bitte folgende Hinweise lesen und beachten:
+Dieses Produkt ist nicht für Personen unter
+16 Jahren bestimmt.
 Temporäre Tätowierungen mit ‹schwarzem
 Henna› können das Allergierisiko erhöhen.
 Färben Sie Ihr Haar nicht,
@@ -5104,47 +5160,30 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 «a.: «Enthält Phenylendiamin.»
 «Nicht zum Färben von Wimpern und
 Augenbrauen verwenden.»
 b.: «Nur für gewerbliche Verwendung.»
 «Enthält Phenylendiamin.»
 «Geeignete Handschuhe tragen.»
-p-Phenylendiamin und seine Salze12
-(CAS-Nr. 106-50-3)
-
-12
-
-68
-
-Oxidationshaarfärbemittel
-a. allgemeine Verwendung
-b. gewerbliche Verwendung
-
 a. und b.:
 Nach dem Mischen
 unter oxidativen
-Bedingungen darf die
-Höchstkonzentration
-bei der Anwendung
-am Haar 2 % als freie
-Base nicht überschreiten
 
 Haarfärbemittel können
 a. und b.: «
 schwere allergische Reaktionen hervorrufen.
 Bitte folgende Hinweise lesen und beachten:
 Dieses Produkt ist nicht für Personen unter
-16 Jahren bestimmt.
-Temporäre Tätowierungen mit ‹schwarzem
-Henna› können das Allergierisiko erhöhen.
-Färben Sie Ihr Haar nicht,
 
 Diese Stoffe können einzeln oder miteinander gemischt verwendet werden. Bei Stoffgemischen darf die Summe der Quotienten (zugesetzte Menge/zulässige
 Höchstkonzentration) der einzelnen Stoffe nicht grösser als 1 sein.
+Diese Stoffe können einzeln oder miteinander gemischt verwendet werden. Bei Stoffgemischen darf die Summe der Quotienten (zugesetzte Menge/zulässige
+Höchstkonzentration) der einzelnen Stoffe nicht grösser als 1 sein.
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -5155,23 +5194,12 @@ b. Verwendungszweck
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+Bedingungen darf die
+Höchstkonzentration
+bei der Anwendung
+am Haar 2 % als freie
+Base nicht überschreiten
 
-– wenn Sie einen Ausschlag im Gesicht
-haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
-– wenn Sie schon einmal nach dem Färben
-Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
-Das Mischverhältnis muss auf der Etikette
-angegeben werden.
-a.: «Enthält Phenylendiamin.»
-«Nicht zum Färben von Wimpern und
-Augenbrauen verwenden.»
-b.: «Nur für gewerbliche Verwendung.»
-«Enthält Phenylendiamin.»
-«Geeignete Handschuhe tragen»
 3,3’-(1,4-Phenylendimethin)-bis-(7,7-dimethyl2-oxo-bicyclo[2,2,1]-heptan-1-ylmethansulfonsäure) und Salze
 (siehe Terephthalylidendicampher Sulfonsäure)
 Phenylmethyl-pyrazolon
@@ -5187,18 +5215,35 @@ unter oxidativen
 Bedingungen darf die
 Höchstkonzentration
 bei der Anwendung
-am Haar nicht überschritten werden
 
-Das Mischverhältnis muss auf der Etikette
-angegeben werden.
-Haarfärbemittel können schwere
-«
-allergische Reaktionen hervorrufen.
-Bitte folgende Hinweise lesen und beachten:
-Dieses Produkt ist nicht für Personen unter
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
 16 Jahren bestimmt.
 Temporäre Tätowierungen mit ‹schwarzem
 Henna› können das Allergierisiko erhöhen.
+Färben Sie Ihr Haar nicht,
+– wenn Sie einen Ausschlag im Gesicht
+haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
+– wenn Sie schon einmal nach dem Färben
+Ihrer Haare eine Reaktion festgestellt
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
+Das Mischverhältnis muss auf der Etikette
+angegeben werden.
+a.: «Enthält Phenylendiamin.»
+«Nicht zum Färben von Wimpern und
+Augenbrauen verwenden.»
+b.: «Nur für gewerbliche Verwendung.»
+«Enthält Phenylendiamin.»
+«Geeignete Handschuhe tragen»
+
+Das Mischverhältnis muss auf der Etikette
+angegeben werden.
+«
+
+Haarfärbemittel können schwere
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -5211,16 +5256,8 @@ b. Verwendungszweck
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
+am Haar nicht überschritten werden
 
-Färben Sie Ihr Haar nicht,
-– wenn Sie einen Ausschlag im Gesicht
-haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
-– wenn Sie schon einmal nach dem Färben
-Ihrer Haare eine Reaktion festgestellt
-haben;
-– wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
 o-Phenylphenol und Salze;
 2-Hydroxybiphenyl
 Phenylquecksilber und Salze (inkl. Borat)
@@ -5233,11 +5270,6 @@ Pinus cembra leaf und twig Extrakt acetyliert
 (CAS-Nr. 94334-26-6)
 Pinus mugo leaf und twig Oel und Extrakt
 (CAS-Nr. 90082-72-7)
-Pinus mugo pumilio leaf und twig Oel und
-Extrakt
-(CAS-Nr. 90082-73-8)
-Pinus nigra leaf und twig Oel und Extrakt
-(CAS-Nr. 90082-74-9)
 
 70
 
@@ -5255,16 +5287,32 @@ als Hg; einzeln
 oder in Mischungen
 mit anderen zugelassenen HgVerbindungen
 
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+allergische Reaktionen hervorrufen.
+Bitte folgende Hinweise lesen und beachten:
+Dieses Produkt ist nicht für Personen unter
+16 Jahren bestimmt.
+Temporäre Tätowierungen mit ‹schwarzem
+Henna› können das Allergierisiko erhöhen.
+Färben Sie Ihr Haar nicht,
+– wenn Sie einen Ausschlag im Gesicht
+haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
+– wenn Sie schon einmal nach dem Färben
+Ihrer Haare eine Reaktion festgestellt
+haben;
+– wenn eine temporäre Tätowierung mit
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
+
 Nur in Augendekorationsmitteln und Produkten zu deren Entfernung.
 «Enthält Phenylquecksilberverbindungen.»
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
-Peroxidgehalt unter 10 mmol/ L (*)
-Peroxidgehalt unter 10 mmol/ L (*)
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -5275,8 +5323,13 @@ b. Verwendungszweck
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
 
-Peroxidgehalt unter 10 mmol/L (*)
+Peroxidgehalt unter 10 mmol/ L (*)
 
+Pinus mugo pumilio leaf und twig Oel und
+Extrakt
+(CAS-Nr. 90082-73-8)
+Pinus nigra leaf und twig Oel und Extrakt
+(CAS-Nr. 90082-74-9)
 Pinus palustris leaf und twig Oel und Extrakt
 (CAS-Nr. 97435-14-8)
 Pinus pinaster leaf und twig Oel und Extrakt
@@ -5289,22 +5342,8 @@ Pinus sylvestris leaf und twig Oel und Extrakt
 (CAS-Nr. 84012-35-1)
 Polyacrylamide:
 
-Polyacrylamidomethylbenzylidencampher
-(INCI); N-(2 und 4)-[(2-Oxoborn-3-yliden)methyl]-benzyl-acrylamid Polymer
-Polyhexamethylenbiguanid, Chlorid
-Polysilicone-15 (INCI);
-Dimethicodiethylbenzalmalonat
-(CAS-Nr. 207574-74-1)
-Propionsäure und Salze
-Propylidenphthalid; 3-Propylidenphthalid
-(CAS-Nr. 17369-59-4)
-Pyrithion-Zink
-(CAS-Nr. 13463-41-7)
-
-71
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
+Peroxidgehalt unter 10 mmol/ L (*)
+Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
@@ -5316,44 +5355,51 @@ b. Sonstige kosmetische
 Mittel
 UV-Filtersubstanz
 6,0 %
+
+Polyacrylamidomethylbenzylidencampher
+(INCI); N-(2 und 4)-[(2-Oxoborn-3-yliden)methyl]-benzyl-acrylamid Polymer
+Polyhexamethylenbiguanid, Chlorid
 antimikrobiell wirksam
 UV-Filtersubstanz
+Polysilicone-15 (INCI);
+Dimethicodiethylbenzalmalonat
+(CAS-Nr. 207574-74-1)
+Propionsäure und Salze
+antimikrobiell wirksam
+
+71
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
 
 a. Restacrylamidgehalt: 0,1 mg/kg
 b. Restacrylamidgehalt: 0,5 mg/kg
 
 0,3 %
 10,0 %
-
-antimikrobiell wirksam
 2,0 %
+
+als Säure
+
+Lebensmittel und Gebrauchsgegenstände
+
+817.023.31
+
+a. Name
+
+b. Verwendungszweck
+
+Propylidenphthalid; 3-Propylidenphthalid
+(CAS-Nr. 17369-59-4)
+
 a. Mundpflegemittel
 b. andere Mittel
 b. 0,01 %
 Haarpflegeprodukte, die auf 0,1 %
 der Haut verbleiben
 
-als Säure
+Pyrithion-Zink
+(CAS-Nr. 13463-41-7)
 
-Für einen anderen Zweck als die Hemmung
-der Vermehrung von Mikroorganismen im
-anwendungsfertigen Produkt. Dieser Zweck
-
-Lebensmittel und Gebrauchsgegenstände
-
-a. Name
-
-817.023.31
-
-b. Verwendungszweck
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
-muss aus der Aufmachung des Erzeugnisses
-ersichtlich sein.
 Pyrithion-Zink (+)
 
 Quaternium-15 (INCI);
@@ -5361,9 +5407,9 @@ Quaternium-15 (INCI);
 8-Quinolinol und sein Sulfat;
 8-Hydroxychinolin
 
-Resorcin13
+Resorcin14
 
-13
+14
 
 72
 
@@ -5372,6 +5418,19 @@ a. Mittel für Haare
 b andere Mittel
 antimikrobiell wirksam
 
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+a. Oxidationshaarfärbemittel
+
+Für einen anderen Zweck als die Hemmung
+der Vermehrung von Mikroorganismen im
+anwendungsfertigen Produkt. Dieser Zweck
+muss aus der Aufmachung des Erzeugnisses
+ersichtlich sein.
+Nur in Mitteln, die ausgespült werden,
+verboten in Mundpflegemitteln
+
 1,0 %
 0,5 %
 0,2 %
@@ -5379,12 +5438,10 @@ antimikrobiell wirksam
 Stabilisator für Wasserstoff- 0,3 %
 peroxid
 0,03 %
-a. Oxidationshaarfärbemittel
-
 5,0 %
 
-Nur in Mitteln, die ausgespült werden,
-verboten in Mundpflegemitteln
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
 Formaldehydabspalter (siehe Anmerkungen
 am Anfang dieses Anhangs).
 als Base
@@ -5402,22 +5459,28 @@ Dieses Produkt ist nicht für Personen unter
 Temporäre Tätowierungen mit ‹schwarzem
 Henna› können das Allergierisiko erhöhen.
 Färben Sie Ihr Haar nicht,
-– wenn Sie einen Ausschlag im Gesicht
-haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
-– wenn Sie schon einmal nach dem Färben
-Ihrer Haare eine Reaktion festgestellt
-haben;
 
 Diese Stoffe können einzeln oder miteinander gemischt in einer Menge verwendet werden, dass die Summe des jeweiligen Gehaltes des kosmetischen Mittels
 an diesen Stoffen im Verhältnis zum zulässigen Höchstgehalt an jedem dieser Stoffe 2 Einheiten nicht überschreitet.
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
 817.023.31
 
 b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+– wenn Sie einen Ausschlag im Gesicht
+haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
+– wenn Sie schon einmal nach dem Färben
+Ihrer Haare eine Reaktion festgestellt
+haben;
 
 b. Haarlotions und
 Shampoos
@@ -5429,21 +5492,25 @@ cis-Rose-Keton-1 (**); (Z)-1-(2,6,6Trimethyl-2-cyclohexen-1-yl-)-2-buten-1-on
 trans-Rose-Keton-1 (**); 1-(2,6,6-Trimethyl2-cyclohexen-1-yl)-2-buten-1-on
 (trans--Damascon)
 (CAS-Nr. 24720-09-0)
-cis-Rose-Keton-2 (**); 1-(2,6,6-Trimethyl-1cyclohexen-1-yl)-2-buten-1-on
-(cis--Damascon)
-(CAS-Nr. 23726-92-3)
 
 73
 
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
 0,5 %
+0,05 %
+
+a. Mundpflegemittel
+b. andere Mittel
+
+b. 0,02 %
+
+a. Mundpflegemittel
+b. andere Mittel
+
+b. 0,02 %
 
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 Publikumsprodukte:
 «Enthält Resorcin. Nach Anwendung die
 Haare gut spülen. Nicht zum Färben von
@@ -5456,34 +5523,21 @@ Resorcin. Sofort Augen spülen, falls das
 Erzeugnis mit den Augen in Berührung
 gekommen ist.»
 b.: «Enthält Resorcin.»
-
-0,05 %
-
 Nicht in Mundpflegemitteln.
-
-a. Mundpflegemittel
-b. andere Mittel
-
-b. 0,02 %
-
-a. Mundpflegemittel
-b. andere Mittel
-
-b. 0,02 %
-
-a. Mundpflegemittel
-b. andere Mittel
-
-b. 0,02 %
 
 Lebensmittel und Gebrauchsgegenstände
 
-817.023.31
-
 a. Name
+
+817.023.31
 
 b. Verwendungszweck
 
+cis-Rose-Keton-2 (**); 1-(2,6,6-Trimethyl-1- a. Mundpflegemittel
+cyclohexen-1-yl)-2-buten-1-on
+b. andere Mittel
+(cis--Damascon)
+(CAS-Nr. 23726-92-3)
 trans-Rose-Keton-2 (**); (E)-1-(2,6,6Trimethyl-1-cyclohexen-1-yl)-2-buten-1-on
 (trans--Damascon)
 (CAS-Nr. 23726-91-2)
@@ -5502,28 +5556,30 @@ trans-Rose-Keton-5 (**); (E)-1-(2,4,4Trimethyl-2-cyclohexen-1-yl)-2-buten-1-on
 (CAS-Nr. 39872-57-6)
 Salicylsäure und Salze (+)
 
-a. Mundpflegemittel
-b. andere Mittel
-
-b. 0,02 %
-
-a. Mundpflegemittel
-b. andere Mittel
-
-b. 0,02 %
-
-a. Mundpflegemittel
-b. andere Mittel
-
-b. 0,02 %
-
 74
-
-a. Mundpflegemittel
-b. andere Mittel
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
+
+b. 0,02 %
+
+a. Mundpflegemittel
+b. andere Mittel
+
+b. 0,02 %
+
+a. Mundpflegemittel
+b. andere Mittel
+
+b. 0,02 %
+
+a. Mundpflegemittel
+b. andere Mittel
+
+b. 0,02 %
+
+a. Mundpflegemittel
+b. andere Mittel
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
@@ -5540,25 +5596,17 @@ als Säure
 
 Nicht in Mitteln für Kinder unter 3 Jahren
 verwenden, ausgenommen Shampoos.
-Für Mittel, die gegebenenfallsfür die Pflege
-von Kindern unter 3 Jahren verwendet
-werden könnten und die längere Zeit mit der
-Haut in Berührung bleiben.
-«Nicht zur Pflege von Kindern unter
-3 Jahren verwenden»
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
+
+817.023.31
 
 b. Verwendungszweck
 
 c. Zulässige Höchstkonzentration
 im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
 
 Salicylsäure
 (CAS-Nr. 69-72-7)
@@ -5589,6 +5637,25 @@ und Augenbrauen
 
 4,0 %
 
+Sorbinsäure und Salze
+Strontiumacetat (Hemihydrat)
+
+antimikrobiell wirksam
+Zahnpasta
+
+0,6 %
+3,5 %
+
+75
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Für Mittel, die gegebenenfallsfür die Pflege
+von Kindern unter 3 Jahren verwendet
+werden könnten und die längere Zeit mit der
+Haut in Berührung bleiben.
+«Nicht zur Pflege von Kindern unter
+3 Jahren verwenden»
 Nicht in Mitteln für Kinder unter 3 Jahren
 verwenden, ausgenommen Shampoos.
 Für Mittel, die gegebenenfalls für die Pflege
@@ -5609,36 +5676,16 @@ Nicht in Produkten für Kinder unter
 Augenpartie.
 «Bei Kontakt mit den Augen sofort ausspülen.»
 «Enthält Silbernitrat.»
-
-Sorbinsäure und Salze
-Strontiumacetat (Hemihydrat)
-
-antimikrobiell wirksam
-Zahnpasta
-
-0,6 %
-3,5 %
-
-75
-
 als Säure
-berechnet als Strontium. Im Fall von
-Vermischungen mit
-anderen nach diesem
-Anhang zugelassenen
-Strontiumverbindungen bleibt die maxi-
+berechnet als Stronti-
 
 «Enthält Strontiumacetat.»
-Für Kinder wird von einem Gebrauch
-abgeraten.
 
 Lebensmittel und Gebrauchsgegenstände
 
 a. Name
 
 Strontiumchlorid (Hexahydrat)
-
-Strontiumhydroxid
 
 76
 
@@ -5657,11 +5704,11 @@ b. Shampoo und Gesichtspflegemittel
 
 b. 2,1 %
 
-pH-Regulierung in Haarentfernungsmitteln
-
-3,5 %
-
-male Strontiumkonzentration auf 3,5 %
+um. Im Fall von
+Vermischungen mit
+anderen nach diesem
+Anhang zugelassenen
+Strontiumverbindungen bleibt die maximale Strontiumkonzentration auf 3,5 %
 festgesetzt
 a. berechnet als
 Strontium. Im Fall
@@ -5677,18 +5724,17 @@ nach diesem Anhang zugelassenen
 Strontiumverbindungen bleibt die
 maximale Strontiumkonzentration
 auf 2,1 % festgesetzt
-als Sr
-pH  12,7
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Für Kinder wird von einem Gebrauch
+abgeraten.
 
 «Enthält Strontiumchlorid.»
 Für Kinder wird von einem Gebrauch
 abgeraten.
 
-«Nicht in Reichweite von Kindern aufbewahren. Augenkontakt vermeiden.»
-
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 817.023.31
 
@@ -5701,11 +5747,26 @@ im anwendungsfertigen Produkt
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+Strontiumhydroxid
+
+pH-Regulierung in Haarentfernungsmitteln
+
+3,5 %
+
+als Sr
+pH  12,7
+
+«Nicht in Reichweite von Kindern aufbewahren. Augenkontakt vermeiden.»
+
 Strontiumperoxid
 
 Haarbehandlungsmittel
 
 4,5 %
+
+berechnet als Sr im
+gebrauchsfertigen
+Erzeugnis
 
 Sulfite und Bisulfite anorganisch
 
@@ -5721,9 +5782,7 @@ nur für gewerbliche Verwendung.
 Die Erzeugnisse müssen die für Wasserstoffperoxid festgelegten Anforderungen erfüllen.
 – «Gewerbliche Verwendung.»
 – «Berührung mit den Augen vermeiden.»
-– «Sofort Augen spülen, falls das Erzeugnis
-mit den Augen in Berührung gekommen
-ist.»
+– «Sofort Augen spülen, falls das Erzeugnis mit den Augen in Berührung gekommen ist.»
 – «Geeignete Handschuhe tragen.»
 Für einen anderen Zweck als die Hemmung
 der Vermehrung von Mikroorganismen im
@@ -5739,10 +5798,6 @@ Talk, Magnesiumsilikat
 Terephthalylidendicampher
 Sulfonsäure (INCI) und Salze;
 3,3’-(1,4-Phenylendimethin)-bis-(7,7-dimethyl2-oxo-bicyclo [2,2,1]-heptan-1-ylmethansulfonsäure) und Salze
-Terpene, -alkohol und -acetate
-(CAS-Nr. 69103-01-1)
-Terpene-Kohlenwasserstoffe
-(CAS-Nr. 68956-56-9)
 
 77
 
@@ -5753,10 +5808,6 @@ frei
 UV-Filtersubstanz
 10,0 %
 
-berechnet als Sr im
-gebrauchsfertigen
-Erzeugnis
-
 als freies SO2
 
 als freies SO2
@@ -5765,13 +5816,14 @@ a. «Puder von Nase und Mund des Kindes
 fernhalten.»
 als Säure
 
-Peroxidgehalt unter 10 mmmol/L (*)
-Peroxidgehalt unter 10 mmol/L (*)
-
 Lebensmittel und Gebrauchsgegenstände
 
 a. Name
 
+Terpene, -alkohol und -acetate
+(CAS-Nr. 69103-01-1)
+Terpene-Kohlenwasserstoffe
+(CAS-Nr. 68956-56-9)
 Terpene und Terpenoide, ausgenommen
 Limonen (d-, l- und dl-Isomere)
 (CAS-Nr. 65996-98-7)
@@ -5791,6 +5843,8 @@ b. Verwendungszweck
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+Peroxidgehalt unter 10 mmmol/L (*)
+Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
@@ -5811,8 +5865,6 @@ pH 7–9,5; als Säure
 5,0 %
 
 gebrauchsfertig,
-pH 7–12,7;
-als Säure
 
 b. Enthaarungsmittel
 
@@ -5824,9 +5876,7 @@ im anwendungsfertigen Produkt
 Gewerbliche Verwendung: «Nur für gewerbliche Verwendung.»
 Weitere Packungsaufschriften und Warnungen siehe Publikumsprodukte.
 Publikumsprodukte:
-«Enthält Salze der Thioglykolsäure.
-Gebrauchsanweisung befolgen. Nicht in
-Reichweite von Kindern aufbewahren.»
+«Enthält Salze der Thioglykolsäure. Gebrauchsanweisung befolgen. Nicht in Reichweite von Kindern aufbewahren.»
 Die Gebrauchsanweisung muss Folgendes
 enthalten:
 – «Augenkontakt vermeiden.»
@@ -5834,10 +5884,8 @@ enthalten:
 ausspülen und einen Arzt aufsuchen.»
 – «Geeignete Handschuhe tragen.»
 Gleiche Hinweise wie bei Buchstabe a,
-ausgenommen Hinweis auf Tragen von
-Handschuhen.
 
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
@@ -5869,14 +5917,18 @@ Thuja Occidentalis Stem Oel
 (CAS-Nr. 90131-58-1)
 Titandioxid
 (CAS-Nr. 13463-67-7)
-Toluol
-(CAS-Nr. 108-88-3)
 
 79
 
 0,007 %
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+pH 7–12,7;
+als Säure
+
+ausgenommen Hinweis auf Tragen von
+Handschuhen.
 
 gebrauchsfertig,
 pH 7–9,5; als Säure
@@ -5913,13 +5965,6 @@ UV-Filtersubstanz
 
 25,0 %
 
-Nagelmittel
-
-25 %
-
-«Ausser Reichweite von Kindern aufbewahren».
-«Nur für die Benutzung durch Erwachsene».
-
 Lebensmittel und Gebrauchsgegenstände
 
 817.023.31
@@ -5928,7 +5973,22 @@ a. Name
 
 b. Verwendungszweck
 
-o-, m-, p-Toluylendiamine14, ihre
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Toluol
+(CAS-Nr. 108-88-3)
+
+Nagelmittel
+
+25 %
+
+«Ausser Reichweite von Kindern aufbewahren».
+«Nur für die Benutzung durch Erwachsene».
+
+o-, m-, p-Toluylendiamine15, ihre
 N-substituierten Derivate und ihre Salze,
 ausgenommen der in diesem Anhang
 genannte Stoff Toluylen-2,5-diamin und
@@ -5940,17 +6000,12 @@ Oxidationshaarfärbemittel
 a. allgemeine Verwendung
 b. gewerbliche Verwendung
 
-14
+15
 
 80
 
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
 berechnet als freie
 Base
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
 
 Haarfärbemittel können
 a. und b.: «
@@ -5967,7 +6022,8 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal eine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal eine Reaktion hervorgerufen hat.»
 a.: «Enthält Phenylendiamine
 (p-Toluylendiamine).»
 «Nicht zum Färben von Wimpern und
@@ -5975,32 +6031,35 @@ Augenbrauen verwenden.»
 b.: «Nur für gewerbliche Verwendung.»
 «Enthält Phenylendiamine
 (p-Toluylendiamine).»
-«Geeignete Handschuhe tragen»
 
 Diese Stoffe können einzeln oder miteinander gemischt verwendet werden. Bei Stoffgemischen darf die Summe der Quotienten (zugesetzte Menge/zulässige
 Höchstkonzentration) der einzelnen Stoffen die Einheit nicht überschreitet.
 
-Kosmetische Mittel
-
-817.023.31
+Kosmetische Mittel. V des EDI
 
 a. Name
 
+817.023.31
+
 b. Verwendungszweck
 
-Toluylen-2,5-diamin und seine Salze15
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+«Geeignete Handschuhe tragen»
+
+Toluylen-2,5-diamin und seine Salze16
 (CAS-Nr. 95-70-5)
+
+16
+
+81
 
 Oxidationshaarfärbemittel
 a. allgemeine Verwendung
 b. gewerbliche Verwendung
-
-15
-
-81
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
 
 a. und b.:
 Nach dem Mischen
@@ -6011,8 +6070,6 @@ bei der Anwendung
 am Haar 4 % als freie
 Base nicht überschreiten
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
 Haarfärbemittel können
 a. und b.: «
 schwere allergische Reaktionen hervorrufen.
@@ -6028,15 +6085,14 @@ haben oder wenn Ihre Kopfhaut empfindlich, gereizt oder verletzt ist;
 Ihrer Haare eine Reaktion festgestellt
 haben;
 – wenn eine temporäre Tätowierung mit
-‹schwarzem Henna› bei Ihnen schon einmal Feine Reaktion hervorgerufen hat.»
+‹schwarzem Henna› bei Ihnen schon
+einmal Feine Reaktion hervorgerufen
+hat.»
 Das Mischverhältnis muss auf der Etikette
 angegeben werden.
 a.: «Enthält Phenylendiamine (pToluylendiamine).»
 «Nicht zum Färben von Wimpern und
 Augenbrauen verwenden.»
-b.: «Nur für gewerbliche Verwendung.»
-«Enthält Phenylendiamine (pToluylendiamine).»
-«Geeignete Handschuhe tragen»
 
 Diese Stoffe können einzeln oder miteinander gemischt verwendet werden. Bei Stoffgemischen darf die Summe der Quotienten (zugesetzte Menge/zulässige
 Höchstkonzentration) der einzelnen Stoffen die Einheit nicht überschreitet.
@@ -6049,6 +6105,14 @@ a. Name
 
 b. Verwendungszweck
 
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+b.: «Nur für gewerbliche Verwendung.»
+«Enthält Phenylendiamine (pToluylendiamine).»
+«Geeignete Handschuhe tragen»
 Tosylchloramid Natrium
 (siehe Chloramin T)
 Trialkylamine,
@@ -6058,11 +6122,6 @@ und deren Salze
 2,4,6-Trianilino-(p-carbo-2’-ethylhexyl1’-oxy)-1,3,5-triazin (siehe Ethylhexyltriazon)
 Triclocarban (+)
 antimikrobiell wirksam
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
-
-d. spezielle Anforderungen/Warnhinweise (kursiv)
 
 a. 2,5 %
 
@@ -6099,8 +6158,6 @@ werden
 1,5 %
 
 Triclosan
-Turpentine, gum (Pinus spp.)
-CAS-Nr. 9005-90-7
 
 antimikrobiell wirksam
 
@@ -6108,15 +6165,23 @@ antimikrobiell wirksam
 
 82
 
-Peroxidgehalt unter 10 mmol/L (*)
-
-Kosmetische Mittel
+Kosmetische Mittel. V des EDI
 
 a. Name
 
 817.023.31
 
 b. Verwendungszweck
+
+c. Zulässige Höchstkonzentration
+im anwendungsfertigen Produkt
+
+d. spezielle Anforderungen/Warnhinweise (kursiv)
+
+Turpentine, gum (Pinus spp.)
+CAS-Nr. 9005-90-7
+
+Peroxidgehalt unter 10 mmol/L (*)
 
 Turpentine, Dampfdestillat (Pinus spp.)
 (CAS-Nr. 8006-64-2)
@@ -6132,9 +6197,6 @@ Kunth.)
 Wasserstoffperoxid oder andere Wasserstoff- a. Haarbehandlungsmittel
 peroxid freisetzende Verbindungen oder
 Gemische, Carbamidperoxid und Zinkperoxid b. Hautpflegemittel
-
-c. Zulässige Höchstkonzentration
-im anwendungsfertigen Produkt
 
 Peroxidgehalt unter 10 mmol/L (*)
 Peroxidgehalt unter 10 mmol/L (*)
@@ -6160,8 +6222,6 @@ e. ˃ 0,1 % ≤ 6 %
 
 83
 
-d. spezielle Anforderungen/Warnhinweise (kursiv)
-
 a.: «Geeignete Handschuhe tragen.»
 a., b., c., e.: «Enthält Wasserstoffperoxid.
 Kontakt mit den Augen vermeiden. Sofort
@@ -6173,9 +6233,6 @@ freigesetzt in % muss angegeben werden.
 «Vor der ersten Anwendung Ihren Zahnarzt
 konsultieren!»
 «Vor der Anwendung innenliegende Benutzund Sicherheitsinformationen aufmerksam
-lesen.»
-«Dieses Produkt ist nicht für Personen unter
-18 Jahren bestimmt.»
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -6208,6 +6265,9 @@ als Anhydrid
 
 d. spezielle Anforderungen/Warnhinweise (kursiv)
 
+lesen.»
+«Dieses Produkt ist nicht für Personen unter
+18 Jahren bestimmt.»
 «Anwendung während maximal 7 aufeinander folgende Tage und nicht mehr als einmal
 pro Tag.»
 In Aerosolen verboten (Sprays)
@@ -6222,7 +6282,7 @@ Die freie Base und die Salze dieses Haarfärbestoffes sind zugelassen, sofern de
 Kosmetische Mittel
 
 817.023.31
-Anhang 416
+Anhang 417
 (Art. 2 Abs. 4)
 
 Liste der Stoffe, die in kosmetischen Mitteln verboten sind
@@ -6264,7 +6324,6 @@ Ambenonii, z.B. chloridum*, (N,N’-bis-(Diethyl)-N,N’-bis-(o-chlorbenzyl)-N,N
 Aminobenzol, (Anilin), seine Salze und seine halogenierten und sulfonierten Derivate
 4-Aminobenzolsulfonsäure (CAS-Nr. 121-57-3) und ihre Salze bei Verwendung als
 Stoff in Haarfärbemitteln
-2-Amino-4-chlorphenol (CAS-Nr. 95-85-2) bei Verwendung als Stoff in Haarfärbemitteln
 
 2.
 16.
@@ -6287,9 +6346,8 @@ Stoff in Haarfärbemitteln
 167.
 22.
 1257.
-1219.
 
-16
+17
 
 Fassung gemäss Ziff. II der V des EDI vom 15. Aug. 2012, in Kraft seit 1. Okt. 2012
 (AS 2012 4747).
@@ -6304,8 +6362,9 @@ Nr.
 
 Substanzname
 
-1315.
+1219.
 
+2-Amino-4-chlorphenol (CAS-Nr. 95-85-2) bei Verwendung als Stoff in Haarfärbemitteln
 6-Amino-o-cresol (CAS-Nr. 17672-22-9) und seine Salze bei Verwendung als Stoff in
 Haarfärbemitteln
 5-Amino-2,6-dimethoxy-3-hydroxypyridine (CAS-Nr. 104333-03-1) und seine Salze
@@ -6342,8 +6401,8 @@ Amydricain und seine Salze, (1,1-bis-(dimethylaminomethyl)-propyl benzoat)
 Amylocain und seine Salze, (D,L-(1-Dimenthylaminomethyl-1-methyl-propyl)benzoat)
 Anamirta cocculus L., Früchte
 Androgen wirksame Stoffe
-[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylen]cyclohexa-2,5-dien-1yliden]dimethylammoniumchlorid (Basic Blue 26, CI-Nr. 44045) (CAS-Nr. 2580-565) bei Verwendung als Stoff in Haarfärbemitteln
 
+1315.
 1308.
 1278.
 1277.
@@ -6368,7 +6427,6 @@ Androgen wirksame Stoffe
 50.
 106.
 37.
-1340.
 
 86
 
@@ -6380,8 +6438,9 @@ Nr.
 
 Substanzname
 
-1300.
+1340.
 
+[4-[[4-Anilino-1-naphthyl][4-(dimethylamino)phenyl]methylen]cyclohexa-2,5-dien-1yliden]dimethylammoniumchlorid (Basic Blue 26, CI-Nr. 44045) (CAS-Nr. 2580-565) bei Verwendung als Stoff in Haarfärbemitteln
 9,10-Anthracendion, 1-[(2-Hydroxyethyl)amino]-4-(methylamino)-, (CAS-Nr. 8672266-9) und seine Derivate und Salze bei Verwendung als Stoff in Haarfärbemitteln
 Anthracenöl
 Antiandrogen wirksame Stoffe mit Steroidgrundgerüst
@@ -6421,6 +6480,7 @@ Verwendung als Stoff in Haarfärbemitteln
 1,3-Benzoldiamin, 4-Methyl-6-(phenylazo)-, und seine Salze bei Verwendung als
 Stoff in Haarfärbemitteln
 
+1300.
 38.
 390.
 39.
@@ -7253,7 +7313,7 @@ Lobelinum* und seine Salze
 Lysergidum* und seine Salze
 Mannomustinum* und seine Salze
 Material der Kategorie 1 und Material der Kategorie 2 gemäss den Artikeln 4 und 5
-der Verordnung vom 25. Mai 201117 über die Entsorgung von tierischen Nebenprodukten (VTNP)
+der Verordnung vom 25. Mai 201118 über die Entsorgung von tierischen Nebenprodukten (VTNP)
 Mecamylaminum*
 Mefeclorazinum* und seine Salze
 Mephenesinum* und seine Esters
@@ -7296,7 +7356,7 @@ Metforminum* und seine Salze
 145.
 171.
 147.
-17
+18
 
 SR 916.441.22
 
@@ -7673,7 +7733,7 @@ Pyrogallol
 Quecksilber und seine Verbindungen, ausser den in Anhang 3 genannten Fällen
 8-Quinolinol (8-Hydroxychinolin) und sein Sulfat mit Ausnahme der Verwendungen
 von Anhang 3.
-Radioaktive Stoffe18
+Radioaktive Stoffe19
 Rauwolfia serpentina, Alkaloide und ihre Salze
 Safrol, ausgenommen normale Gehalte in natürlichen etherischen Ölen, unter der
 Voraussetzung, dass die Konzentration im Fertigprodukt folgende Werte nicht überschreitet: l00 mg/kg sonstige kosmetische Mittel und 50 mg/kg bei Zahn- und Mundpflegemitteln. Kinderzahn-pasten müssen safrolfrei sein.
@@ -7725,7 +7785,7 @@ Strychnin und seine Salze
 302.
 303.
 304.
-18
+19
 
 102
 
@@ -7865,7 +7925,7 @@ Tuaminoheptanum*, seine Isomeren und seine Salze
 Uragoga ipecacuanha Baill. und verwandte Arten, Wurzeln und ihre Zubereitungen
 Urginea scilla Stern und ihre Zubereitungen
 Urocaninsäure (3-Imidazol-4-ylacrylsäure), und Ethylester
-Vaccine, Toxine oder Seren, die als solche im Anhang zur Richtlinie 75/319/EWG19
+Vaccine, Toxine oder Seren, die als solche im Anhang zur Richtlinie 75/319/EWG20
 aufgeführt sind
 Valnoctamidum*
 
@@ -7895,7 +7955,7 @@ Valnoctamidum*
 418.
 323.
 184.
-19
+20
 
 104
 
