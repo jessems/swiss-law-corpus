@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.629"
 title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Parodontologie an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/133373/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/133375/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23771"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ c. Master of Advanced Studies UZH in Parodontologie (MAS,
 DAS oder MAS wird das zuvor ausgestellte Zertifikat oder Diplom
 aberkannt. Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 1
 
@@ -122,7 +122,7 @@ i. Entscheid über die Anerkennung von erbrachten Prüfungsleistungen,
 k. Genehmigung des Budgets, der Studien- und Kursgelder, der Dozierendenhonorare und der Jahresrechnung sowie Bewilligung von
 Ausgaben ausserhalb des Budgets,
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 3
 
@@ -201,7 +201,7 @@ und Partnerinstitutionen durchführen.
 3 ECTS-Punkte werden für bestandene Module sowie für die angenommene Abschlussarbeit vergeben.
 4 Ein ECTS-Punkt entspricht einer Arbeitsleistung von ca. 30 Stunden.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 5
 
@@ -253,12 +253,8 @@ CAS, DAS und MAS in Parodontologie
 sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
 4 Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
-§ 14. 1 Die Leistungsnachweise sowie die Abschlussarbeit werden Benotung
-mit den Noten 1 bis 6 bewertet. Viertelnoten sind zulässig. Noten unter
-4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit
-dem Prädikat «bestanden» oder «nicht bestanden» bewertet.
-2 Die Schlussnote errechnet sich aus dem gewichteten Mittel der
-Einzelnoten.
+§ 14.3 Die Leistungsnachweise sowie die Abschlussarbeit werden Benotung
+mit «bestanden» oder «nicht bestanden» bewertet.
 § 15. Zu jedem Abschluss wird ein Diploma Supplement (Dip- Diploma
 Supplement
 lomzusatz) in deutscher und englischer Sprache ausgestellt.
@@ -289,18 +285,17 @@ Parodontologie
 erworben sind, die DAS-Abschlussarbeit mit Erfolg bestanden wurde (DAS UZH in
 Parodontologie)
 und die Studiengebühren vollumfänglich geleistet wurden.
+3 Studierende, denen das Diplom nicht verliehen wird, erhalten
+einen Nachweis oder gegebenenfalls ein Zertifikat über die erbrachten
+Leistungen.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 7
 
 415.629
 
 CAS, DAS und MAS in Parodontologie
-
-3 Studierende, denen das Diplom nicht verliehen wird, erhalten
-einen Nachweis oder gegebenenfalls ein Zertifikat über die erbrachten
-Leistungen.
 
 DAS-Abschlussarbeit
 
@@ -331,18 +326,22 @@ MAS-Abschlussarbeit
 
 § 21. 1 Die MAS-Abschlussarbeit besteht in der Regel aus einer
 klinischen Studie, einer Laboruntersuchung, einer fallbezogenen Dokumentation oder einer Literaturarbeit. Sie ergibt 10 ECTS-Punkte.
-2 Die MAS-Abschlussarbeit wird entweder angenommen oder,
-falls sie ungenügend ist, zur einmaligen Verbesserung innerhalb von
-maximal drei Monaten zurückgegeben. Eine wiederum als ungenügend qualifizierte Arbeit wird definitiv abgelehnt.
+2 Die MAS-Abschlussarbeit wird entweder angenommen oder, falls
+sie ungenügend ist, zur einmaligen Verbesserung innerhalb von maximal drei Monaten zurückgegeben. Eine wiederum als ungenügend
+qualifizierte Arbeit wird definitiv abgelehnt.
 3 Die MAS-Abschlussarbeit wird von einer Dozentin oder einem
 Dozenten betreut.
 
 V. Finanzen
 Studiengebühren
 
-§ 22. 1 Die Studiengänge sind kostendeckend durchzuführen.
-Der Leitende Ausschuss setzt zur Erreichung der Kostendeckung die
-minimal erforderliche Zahl der Studierenden fest.
+§ 22. 1 Die Studiengänge sind kostendeckend durchzuführen. Der
+Leitende Ausschuss setzt zur Erreichung der Kostendeckung die minimal erforderliche Zahl der Studierenden fest.
+2 Die Kosten werden von den Studierenden und den Teilnehmenden einzelner Module oder Teilen davon sowie von allfälligen Sponsoren getragen.
+3 Die Studiengebühren für die 2-semestrigen CAS-Studiengänge
+betragen zwischen Fr. 8000 und 12 000.
+4 Die Studiengebühren für den 3-semestrigen DAS-Studiengang
+betragen zwischen Fr. 11 000 und 15 000.
 
 8
 
@@ -350,11 +349,6 @@ CAS, DAS und MAS in Parodontologie
 
 415.629
 
-2 Die Kosten werden von den Studierenden und den Teilnehmenden einzelner Module oder Teilen davon sowie von allfälligen Sponsoren getragen.
-3 Die Studiengebühren für die 2-semestrigen CAS-Studiengänge
-betragen zwischen Fr. 8000 und 12 000.
-4 Die Studiengebühren für den 3-semestrigen DAS-Studiengang
-betragen zwischen Fr. 11 000 und 15 000.
 5 Die Studiengebühren für den 6-semestrigen MAS-Studiengang
 betragen zwischen Fr. 22 000 und 30 000.
 6 Die Kursgebühren für Besuche einzelner Kurse oder Module werden vom Leitenden Ausschuss festgelegt.
@@ -367,30 +361,26 @@ des Studiengangs abgegebenen Lehrmittel sämtliche Gebühren eingeschlossen.
 10 Die Rechnungsführung richtet sich nach dem Finanzreglement
 der Universität Zürich2.
 
-§ 23. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb Rücktritt
-von 10 Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei
-einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet der Leitende Ausschuss.
+§ 23. 1 Nach Erhalt der Aufnahmebestätigung kann innerhalb von Rücktritt
+10 Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden.
+Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem
+späteren Rücktritt werden die Studiengebühren nicht zurückerstattet.
+In Härtefällen entscheidet der Leitende Ausschuss.
 2 Kursgebühren für den Besuch von einzelnen Modulen oder Teilen
 davon werden bei schriftlicher Abmeldung bis zum Ablauf der Bewerbungsfrist zurückerstattet. Bei Abmeldung nach diesem Datum verfällt der Anspruch auf Rückerstattung.
 
-1. 7. 10 - 69
-
-9
-
-415.629
-
-CAS, DAS und MAS in Parodontologie
-
 VI. Schluss- und Übergangsbestimmungen
-Inkrafttreten
-
-§ 24. Die vorliegende Verordnung tritt auf den 1. Juni 2010 in
+§ 24. Die vorliegende Verordnung tritt auf den 1. Juni 2010 in Inkrafttreten
 Kraft.
 
 1
-2
-
-10
 
 OS 65, 319.
 LS 415.112.
+3 Fassung gemäss URB vom 7. April 2015 (OS 70, 232; ABl 2015-04-24). In
+Kraft seit 1. Juli 2015.
+2
+
+1. 7. 15 - 89
+
+9
