@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "935.31.1"
 title: "RÈGLEMENT d'exécution de la loi du 26 mars 2002 sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/132229/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/132235/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23539"
 format: "pdf"
 ---
 
-Adopté le 09.12.2009, entrée en vigueur le 01.01.2010 - Etat au 01.01.2010 (en vigueur)
+Adopté le 09.12.2009, entrée en vigueur le 01.01.2010 - Etat au 01.07.2015 (en vigueur)
 
 RÈGLEMENT
 d'exécution de la loi du 26 mars 2002 sur les auberges et les débits de boissons
@@ -23,9 +23,7 @@ LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 26 mars 2002 sur les auberges et les débits de boissons (LADB) A
 vu le préavis du Département de l'économie
-Ce règlement a été modifié le 1er juillet 2015, avec une entrée en vigueur à la même date. En raison d'une requête à la
-Cour constitutionnelle (FAO 04.08.2015), qui a obtenu l'effet suspensif, sa mise à jour est suspendue jusqu'à droit connu
-sur ladite requête.
+
 arrête
 
 TITRE I
@@ -43,8 +41,7 @@ Compétences
 Le département compétent au sens de la loi Aet du présent règlement est le département en charge de l'économie (ci-après :
 le département)B.
 2
-Le service en charge de l'économie C, Police cantonale du commerce, exerce les compétences octroyées par le
-département.
+Le service en charge de l'économie, Police cantonale du commerce, exerce les compétences octroyées par le département.
 3
 La délégation des compétences aux communes prévue à l'article 6 de la loi doit faire l'objet d'un règlement particulier.
 Lorsqu'une commune est au bénéfice d'une telle délégation, la municipalité est compétente à la place du département à
@@ -53,16 +50,19 @@ présent règlement.
 
 TITRE II
 
-DÉFINITIONS
+DÉFINITIONS ET CONDITIONS D'EXPLOITATION DES EXCEPTIONS1
 
 Art. 3
-Mets
+Mets1
 1
-Sont considérés comme des mets, au sens de la loi, les préparations alimentaires constituant un repas ou un élément de
+Sont considérés comme des mets, au sens de la loi A, les préparations alimentaires constituant un repas ou un élément de
 repas prêts à être servis immédiatement au consommateur.
 2
 Ne sont pas considérés comme des mets les articles de boulangerie, de pâtisserie, de confiserie et les glaces, qui ne
 nécessitent pas de préparation sur place, excepté un éventuel traitement par la chaleur, le cas échéant.
+3
+Les denrées alimentaires telles que notamment les pizzas, les salades, les soupes et les salades de fruits sont considérées
+comme des mets.
 Art. 4
 Moyens usuels de transports et accessibilité des cabanes de montagne (art. 3, al. 1, litt. g de la loi)
 1
@@ -84,13 +84,12 @@ Exploitation agricole ou viticole (art. 13, al. 1 de la loi)
 1
 Sont considérées comme des exploitations agricoles ou viticoles, les exploitations au sens de l'article 6 de l'ordonnance
 fédérale sur la terminologie agricole et la reconnaissance des formes d'exploitation A.
+2
+Le département peut consulter le service en charge de l'agriculture afin de déterminer la qualité d'exploitation.
 
 935.31.1
-2
 
 R. d'exéc. LADB
-
-Le département peut consulter le service en charge de l'agriculture afin de déterminer la qualité d'exploitation.
 
 Art. 7
 Vigneron (art. 13, al. 3 de la loi)
@@ -101,25 +100,55 @@ Le département peut consulter le service en charge de l'agriculture, par l'offi
 déterminer la qualité de viticulteur, d'encaveur ou de viticulteur-encaveur d'un demandeur ou d'un titulaire de licence de
 caveau.
 Art. 8
-Activité d'estivage (art. 13, al. 5 de la loi)
+Activité d'estivage au sens de la législation agricole (art. 13, al. 5 de la loi)1
 1
 Est considérée comme une activité d'estivage, l'activité pastorale qui se déroule dans une région de montagne ou dans une
-région d'estivage et qui est mise au bénéfice d'un permis d'alpage, au sens du règlement fixant les conditions de l'estivage et
-de l'hivernage.
+région d'estivage, au sens de la législation agricole.
 Art. 9
-Salons de jeux (art. 18 de la loi)
+Salons de jeux et de mets (art. 18 de la loi)1
 1
 Les cyber-centres sont assimilés à des salons de jeux. Ils sont soumis aux mêmes exigences légales que ceux-ci,
-notamment en matière d'âge d'entrée et de service de boissons.
+notamment en matière d'âge d'entrée et de service de boissons et de mets.
 2
 Sont considérés comme des cyber-centres, au sens du présent règlement, l'ensemble des locaux et dépendances qui, contre
 rémunération et pour une utilisation non professionnelle, offrent la possibilité d'accéder à Internet ou à des jeux, en réseau
 ou non.
-Art. 10
-Cercles de poker
+Art. 10 1
+
+…
+
+Art. 10a
+Débit de boissons alcooliques (art. 24 de la loi)1
 1
-Les dispositions prévues dans le règlement sur l'organisation des tournois de poker qualifiés comme jeux d'adresse sont
-réservées.
+Est considérée comme vente au détail de boissons alcooliques, toute forme de vente, de livraison ou de moyen de
+commercialisation depuis un magasin, laboratoire, dépôt, bureau ou local assimilé, telle que notamment la vente à
+l'emporter, la livraison à des particuliers, la vente par internet ou par téléphone (télémarketing).
+2
+N'est pas considérée comme vente au détail de boissons alcooliques, la vente et la livraison à des revendeurs, à des
+restaurateurs ou à des entreprises qui emploient des boissons alcooliques dans l'élaboration de leurs produits (vente en gros
+de boissons alcooliques).
+Art. 10b
+Exceptions (art. 3, al. 1 de la loi)1
+1
+La consommation et le service sur place de boissons alcooliques fermentées sont interdits dans les établissements qui ne
+sont pas soumis à licence, à l'exception de ceux visés aux lettres c, d, f et g de l'article 3, alinéa 1 de la loi.
+2
+La loi fédérale sur l'alcoolAest réservée.
+Art. 10c
+Interdiction (art. 5, al. 2 de la loi)1
+1
+Ce nouvel article a été adopté le 1er juillet 2015. Son introduction est suspendue suite à une requête à la Cour
+constitutionnelle (FAO 04.08.2015).
+Art. 10d
+Employeur1
+1
+Lorsqu'une personne morale est titulaire d'une autorisation d'exploiter, seules les personnes détenant un pouvoir
+décisionnel déterminant au sein de cette personne morale sont considérées comme employeur et sont dispensées de
+produire leur contrat de travail lorsqu'elles demandent une autorisation d'exercer.
+2
+Est notamment considérée comme ayant un pouvoir décisionnel déterminant au sens de l'alinéa 1, toute personne inscrite
+au registre du commerce en qualité d'administrateur d'une société anonyme, ou comme associé gérant au sein d'une société
+à responsabilité limitée.
 
 TITRE III
 
@@ -127,30 +156,43 @@ CATÉGORIES D'ÉTABLISSEMENTS PERMETTANT LA CONSOMMATION SUR PLACE
 (ART. 11 À 22 DE LA LOI)
 
 Art. 11
-Licences d'établissements sans service de mets
+Licences d'établissements sans service de mets1
 1
-Les licences d'établissements sans service de mets, tels que café-bar, bar à café, buvette notamment, sont accordées aux
-établissements ne proposant aucun service de mets.
+Les licences d'établissements sans service de mets sont accordées aux établissements ne proposant aucun service de mets.
 2
-Seuls des boissons avec et sans alcool et des articles de boulangerie, de pâtisserie, de confiserie et les glaces pourront être
-proposés à la vente dans ces établissements, qui ne nécessitent pas de préparation sur place, excepté un éventuel traitement
-par la chaleur, le cas échéant.
+…
 3
-Les licences de café-bar, qui ont une activité de vinothèque ou d'oenothèque dans leurs locaux, permettent accessoirement
-de vendre à l'emporter les boissons avec et sans alcool, distillées ou non.
+…
+4
+Les denrées alimentaires au sens de l'article 3, alinéa 2 du présent réglement peuvent être vendues et consommées dans
+des établissements sans service de mets.
+Art. 11a
+Vente accessoire à l'emporter1
+1
+La vente à l'emporter de boissons alcooliques, autorisée à titre accessoire pour certains établissements, ne peut porter que
+sur des bouteilles ou cannettes scellées.
+Art. 11b
+Vente avec consommation en terrasse1
+1
+Ce nouvel article a été adopté le 1er juillet 2015. Son introduction est suspendue suite à une requête à la Cour
+constitutionnelle (FAO 04.08.2015).
+
+Auberges et débits de boisson
+
+935.31.1
+
 Art. 12
-Licences d'établissements avec service de mets
+Licences d'établissements avec service de mets1
 1
 Les licences d'établissements avec service de mets, tels que café-restaurant, tea-room notamment, sont accordées :
 a. aux établissements dont les installations permettent la préparation et le service de mets, dont il y a lieu de
 distinguer :
-– ceux devant être équipés d'une ventilation mécanique, car utilisant des appareils de cuisson produisant des
-quantités importantes de vapeur ou de fumée ;
-– ceux ne devant pas être équipés d'une ventilation mécanique, car n'utilisant pas d'appareils de cuisson produisant
+1. ceux ne devant pas être équipés d'une ventilation mécanique, car n'utilisant pas d'appareils de cuisson produisant
 des quantités importantes de vapeur ou de fumée ;
+2. ceux devant être équipés d'une ventilation mécanique, car utilisant des appareils de cuisson produisant des
+quantités importantes de vapeur ou de fumée ;
 b. aux établissements dont les installations ne permettent pas la préparation de mets mais uniquement le service de
-mets amenés de l'extérieur par une personne titulaire d'une autorisation simple de traiteur, d'une autorisation spéciale
-ou d'une licence permettant la préparation de mets.
+mets amenés de l'extérieur par une personne titulaire d'une licence permettant la préparation de mets.
 Art. 13
 Mets autorisés dans les caveaux (art. 13, al. 3 de la loi)
 1
@@ -161,25 +203,19 @@ c. les fromages et les légumes crus de saison ;
 d. les articles de pâtisserie et de confiserie ;
 e. les fruits crus de saison.
 Art. 14
-Mets autorisés dans les chalets d'alpage (art. 13, al. 4 de la loi)
+Mets autorisés dans les chalets d'alpage (art. 13, al. 4 de la loi)1
 1
 Pour autant que les locaux et installations le permettent, les mets autorisés dans les chalets d'alpage sont :
 a. les mets au fromage cru ou cuit ;
 b. les produits carnés fumés ou séchés ;
 c. les mets aux œufs cuits ;
 d. les accompagnements végétaux cuits ou de longue conservation (y compris, riz, pâtes et autres aliments de
-
-Auberges et débits de boisson
-
-935.31.1
-
 même type) ;
-e. les salades, pour autant que l'établissement dispose d'une installation de filtrage de l'eau.
+e. les salades, pour autant que l'établissement dispose d'une installation de traitement de l'eau.
 
 TITRE IV
 
 TRAITEURS ET DÉBITS À L'EMPORTER (ART. 23 À 27 DE LA LOI)
-
 Art. 15
 Traiteurs
 1
@@ -188,28 +224,31 @@ des mets du traiteur et de ses dépendances.
 2
 Il est interdit au vendeur de faciliter la consommation à proximité immédiate des mets et des boissons avec ou sans alcool,
 notamment en installant des tables et des chaises.
-Art. 16
-Débits de boissons alcooliques à l'emporter (art. 26 de la loi)
+Art. 16 1
+
+…
+
+Art. 16a
+Débit de boissons alcooliques à l'emporter (art. 25 de la loi)1
 1
-Toutes les boissons alcooliques, qui sont vendues par les titulaires d'autorisations simples de boissons alcooliques à
-l'emporter, doivent être consommées hors du local de vente et de ses dépendances.
-2
-Il est interdit au vendeur de faciliter la consommation des boissons alcooliques à proximité immédiate, notamment en
-installant des tables et des chaises.
+En cas d'interdiction de vente et de livraison de boissons alcooliques à l'emporter pendant une partie des heures
+d'ouverture du magasin au sens du règlement communal, la municipalité peut prévoir l'obligation de placer lesdites
+boissons sous grillage ou dans une armoire fermée.
 
 TITRE V
 
 PERMIS TEMPORAIRE (ART. 28 À 30 DE LA LOI)
+
 Art. 17
 Réserve
 1
 Il ne pourra être délivré de permis temporaire qui autorise la vente de boissons alcooliques à consommer sur place que
 pour des manifestations ayant lieu hors d'un établissement soumis à licence.
 Art. 18
-Demande de permis temporaire
+Demande de permis temporaire1
 1
 Une copie de chaque demande de permis temporaire est transmise par la municipalité à la Police cantonale et à la
-préfecture au plus tard 15 jours à l'avance.
+préfecture au plus tard 20 jours à l'avance.
 2
 En cas de besoin, la municipalité peut consulter la Police cantonale.
 Art. 19
@@ -220,6 +259,11 @@ cantonale et à la préfecture avant la manifestation.
 2
 Les préfectures peuvent tenir à jour un registre centralisé des permis temporaires délivrés dans leurs districts par les
 municipalités.
+
+935.31.1
+
+R. d'exéc. LADB
+
 Art. 20
 Droits du requérant (art. 28, al. 5 de la loi)
 1
@@ -227,14 +271,12 @@ Le permis temporaire permet de vendre des boissons fermentées et distillées à
 2
 Il ne permet pas la vente à l'emporter.
 Art. 21
-Obligations du requérant (art. 28, al. 5 de la loi)
+Obligations du requérant (art. 28, al. 5 de la loi)1
 1
 Pour chaque manifestation organisée, le requérant doit être majeur et au bénéfice d'une assurance responsabilité civile
 couvrant les risques de l'exploitation prévue.
 2
-Il doit refuser de servir et de vendre des boissons alcooliques à des personnes en état d'ébriété et ne doit pas inciter le
-personnel à consommer des boissons alcooliques avec la clientèle. Il est également interdit d'augmenter la vente de
-boissons alcooliques par des jeux ou des concours.
+…
 3
 Les articles 41 et 44 du présent règlement sont applicables aux permis temporaires par analogie.
 Art. 22
@@ -258,67 +300,68 @@ permis de conduire ;
 b. une copie de la police d'assurance responsabilité civile couvrant les risques d'exploitation ;
 c. une copie des statuts de la société, s'il s'agit d'une manifestation organisée par une société à but idéal.
 
-935.31.1
+VALIDITÉ DES LICENCES1
 
 TITRE VI
 
-R. d'exéc. LADB
-
-VALIDITÉ DES LICENCES D'ÉTABLISSEMENT ET DES AUTORISATIONS SIMPLES
-
 Art. 25
-Durée générale de validité (art. 33 de la loi)
+Durée générale de validité (art. 33 de la loi)1
 1
-La licence d'établissement ou l'autorisation simple peut être délivrée pour une durée maximale de 5 ans. Elle est
-renouvelable.
+La licence peut être délivrée pour une durée maximale de 5 ans. Elle est renouvelable.
+2
+Elle peut être assortie de conditions liées au permis de construire ou à des charges fixées d'entente entre le département et
+la commune, telles qu'un concept de sécurité, des réserves relatives à la diffusion de musique ou à la situation financière
+des titulaires de licence notamment.
 
 TITRE VII
 
-DROITS ET OBLIGATIONS DES TITULAIRES DE LICENCES D'ÉTABLISSEMENT ET
-D'AUTORISATIONS SIMPLES
-
+DROITS ET OBLIGATIONS DES TITULAIRES DE LICENCES
 Art. 26
-Nombre d'autorisations d'exercer (art. 34 de la loi)
+Nombre d'autorisations d'exercer (art. 34 de la loi)1
 1
 La même personne ne pourra obtenir, au maximum, que 3 autorisations d'exercer, en même temps.
-Art. 27
-Condition d'octroi de plusieurs autorisations d'exercer (art. 34, al. 2 de la loi)
-1
-Peuvent obtenir, en même temps, plusieurs autorisations d'exercer les personnes, qui remplissent les conditions
-cumulatives suivantes :
-a. être au bénéfice d'un certificat cantonal d'aptitudes ou du diplôme cantonal pour licence d'établissement
-correspondant à la catégorie des établissements dont elles entendent être responsables ;
-b. ne pas avoir donné lieu à une sanction pénale au sens de l'article 63 de la loi dans les 12 mois précédant la
-demande ;
-c. être à jour avec le paiement de leurs contributions aux assurances sociales ;
-d. être elles-mêmes exploitantes ou faire partie de la personne morale ou société exploitante.
-Art. 28
-Limitation géographique
-1
-A l'exception de celles concernant un établissement saisonnier, les autorisations d'exercer pourront être réparties au plus
-dans 3 communes voisines.
+Cet alinéa a été modifié le 1er juillet 2015. Sa mise a jour est suspendue suite à une requête à la Cour constitutionnelle
+(FAO 04.08.2015).
+2
+
+Une personne, titulaire d'une autorisation d'exercer, ne peut être employée à plus de 100%, toutes activités
+professionnelles confondues.
+Art. 27 1
+
+…
+
+Art. 28 1
+
+…
+
 Art. 29
 Etablissements saisonniers
 1
 Sont considérés comme établissements saisonniers les établissements qui sont exploités durant 9 mois par année au
 maximum.
 Art. 30
-Casier judiciaire (art. 35, al. 2 de la loi)
+Casier judiciaire (art. 35, al. 2 de la loi)1
 1
-Peuvent se voir refuser l'autorisation d'exercer, d'exploiter, ou l'autorisation simple au sens de l'article 4 de la loi, les
-personnes inscrites au casier judiciaire pour la commission d'un crime ou d'un délit ou pour la commission répétée de
-contraventions, pour des faits contraires à la probité ou à l'honneur.
+Peuvent se voir refuser l'autorisation d'exercer ou d'exploiter, les personnes dont le casier judiciaire comporte une
+inscription pour la commission d'un crime ou d'un délit ou pour la commission répétée de contraventions, pour des faits
+contraires à la probité ou à l'honneur.
 2
-Peuvent se voir refuser l'autorisation d'exploiter les personnes morales dont les organes sont inscrits au casier judiciaire
-pour la commission d'un crime ou d'un délit ou pour la commission répétée de contraventions, pour des faits contraires à la
-probité ou à l'honneur.
+Peuvent se voir refuser l'autorisation d'exploiter, les personnes morales dont les organes ont une inscription au casier
+judiciaire pour la commission d'un crime ou d'un délit ou pour la commission répétée de contraventions, pour des faits
+contraires à la probité ou à l'honneur.
 Art. 31
 Responsabilités (art. 37 de la loi)
 1
 Les titulaires des autorisations d'exercer et d'exploiter sont en tout temps, solidairement responsables en fait de
 l'exploitation de leur établissement. Ils répondent notamment du respect des dispositions légales fédérales, cantonales et
 communales relatives à l'exploitation des établissements.
+
+Auberges et débits de boisson
+
+935.31.1
+
 2
+
 Les titulaires des autorisations d'exercer et d'exploiter répondent de la faute de leurs employés et auxiliaires comme de
 leur propre faute.
 3
@@ -326,29 +369,30 @@ En cas d'infraction aux dispositions légales fédérales, cantonales et communa
 établissements, les titulaires des autorisations d'exercer et d'exploiter sont conjointement dénoncés auprès des autorités
 administratives ou pénales compétentes.
 Art. 32
-Présence (art. 37 de la loi)
+Présence (art. 37 de la loi)1
 1
-Les titulaires d'autorisation d'exercer, qui ne sont pas également exploitants, ou les titulaires d'autorisation simple au sens
-des articles 21 et 23 de la loi, doivent pouvoir démontrer qu'ils exercent une présence effective d'un tiers au moins d'une
-activité à temps complet dans l'établissement pour lequel ils ont obtenu une autorisation.
+Les titulaires d'autorisation d'exercer, qui ne sont pas également employeurs au sens de l'article 10d du présent règlement,
+doivent pouvoir démontrer qu'ils exercent une présence effective correspondant à 50% au moins d'une activité à temps
+complet dans l'établissement pour lequel ils ont obtenu une autorisation. Ils doivent être rémunérés conformément aux
+dispositions légales ou conventionnelles applicables.
 Art. 33
-Absence du titulaire de l'autorisation d'exercer (art. 37 de la loi)
+Absence du titulaire de l'autorisation d'exercer (art. 37 de la loi)1
 1
-Si le titulaire de l'autorisation d'exercer ou de l'autorisation simple au sens de l'article 4 de la loi est empêché de diriger
-son établissement pour au moins un mois, il peut, avec l'autorisation du département, se faire remplacer pour un an au
-maximum par son conjoint, son partenaire enregistré ou tout autre proche parent satisfaisant aux exigences légales en la
-matière, et notamment à celles de l'article 35, alinéa 2 de la loi.
+Si le titulaire de l'autorisation d'exercer est empêché de diriger son établissement pour au moins un mois, il peut, avec
+l'autorisation du département, se faire remplacer pour un an au maximum par son conjoint, son partenaire enregistré ou tout
+autre proche parent satisfaisant aux exigences légales en la matière, et notamment à celles de l'article 35, alinéa 2 de la loiA.
 2
 A défaut, il pourvoit à son remplacement par une personne agréée par le département. Celle-ci doit satisfaire aux
-conditions posées pour l'octroi de l'autorisation d'exercer ou de l'autorisation simple au sens de l'article 4 de la loi.
+conditions posées pour l'octroi de l'autorisation d'exercer au sens de l'article 4 de la loi.
 3
 Le remplaçant répond de la direction en fait de l'établissement, conformément à l'article 31 du présent règlement.
-
-Auberges et débits de boisson
+Art. 33a
+Autres dispositions applicables1
+1
+Les articles 29, 31, 32, 33 et 39 du présent règlement sont applicables par analogie aux services traiteurs et débits de
+boissons alcooliques à l'emporter.
 
 TITRE VIII
-
-935.31.1
 
 EXIGENCES RELATIVES AUX LOCAUX
 
@@ -368,18 +412,19 @@ installations des établissements avec et sans restauration et adresse son rappo
 s'il s'agit d'un établissement avec service, ou avec service et préparation de mets, équipés ou non d'une ventilation
 mécanique, au sens de l'article 12 du présent règlement.
 Art. 36
-Signalements
+Signalements1
 1
 Les municipalités, ainsi que les polices cantonale et communales, sont tenues de signaler immédiatement au département
 tous faits susceptibles de provoquer l'une des décisions prévues aux articles 59 à 63 de la loi A.
 2
-Le même devoir incombe au service en charge du contrôle des denrées alimentaires et à l'Etablissement cantonal
-d'assurance contre l'incendie et les éléments naturels lorsqu'un établissement n'est plus conforme à l'article 39 de la loi.
+Le même devoir incombe au service en charge du contrôle des denrées alimentairesAet de la protection de
+l'environnementBet à l'Etablissement cantonal d'assurance contre l'incendie et les éléments naturels lorsqu'un établissement
+n'est plus conforme à l'article 39 de la loi.
 Art. 37
-Capacité d'accueil des établissements
+Capacité d'accueil des établissements1
 1
-La capacité maximale d'accueil d'un établissement au bénéfice d'une licence ou d'une autorisation simple au sens de
-l'article 4 de la loi fait partie intégrante des conditions d'exploitation.
+La capacité maximale d'accueil d'un établissement au bénéfice d'une licence au sens du titre III de la loiAfait partie
+intégrante des conditions d'exploitation.
 2
 Cette capacité, exprimée en nombre de personnes, personnel compris, est déterminée sur la base des normes actuellement
 en vigueur, notamment en matière de police du feu, de ventilation et de droit du travail.
@@ -387,95 +432,115 @@ en vigueur, notamment en matière de police du feu, de ventilation et de droit d
 En cas de divergence entre ces différentes normes, seule la capacité la moins importante sera autorisée et figurera sur la
 licence.
 Art. 38
-Installations sanitaires
+Installations sanitaires1
 1
-Chaque établissement au bénéfice d'une licence ou d'une autorisation simple au sens de l'article 4 de la loi doit être doté
-d'un nombre de sanitaires suffisant.
+Chaque établissement au bénéfice d'une licence au sens de l'article 4 de la loiAdoit être doté d'un nombre de sanitaires
+suffisant.
+1bis
+Tout nouvel établissement ou faisant l'objet d'importantes transformations, au sens du titre III de la loi, doit être pourvu
+de deux sanitaires séparés au moins, l'un pour les femmes et l'autre pour les hommes, l'un des deux devant être accessible
+aux personnes handicapées. La municipalité peut prévoir des normes plus strictes.
+1ter
+Sont réservées les dispositions applicables aux installations sanitaires pour le personnel.
+
+935.31.1
+
+R. d'exéc. LADB
+
 2
+
 La clientèle doit pouvoir accéder aux sanitaires directement depuis l'établissement, sans avoir à traverser des locaux qui
 ne font pas partie de l'exploitation de l'établissement. Des dérogations pourront être accordées, de cas en cas.
 Art. 39
-Mise à disposition des locaux et prêt de la licence ou des autorisations
+Mise à disposition des locaux et prêt de la licence ou des autorisations1
 1
 Toute forme de mise à disposition d'une partie des locaux d'un établissement existant par le titulaire de la licence, de
-l'autorisation d'exercer, de l'autorisation d'exploiter ou de l'autorisation simple, en vue d'y exploiter un autre établissement
-est interdite.
+l'autorisation d'exercer ou de l'autorisation d'exploiter, en vue d'y exploiter un autre établissement, est interdite.
 2
 Toute forme de prêt ou de location de la licence, de l'autorisation d'exercer ou de l'autorisation d'exploiter est prohibée.
 
 TITRE IX
 
 CONDITIONS D'EXPLOITATIONS
+
 Art. 40
 Enseigne (art. 42 de la loi)
 1
 La demande d'autorisation d'utiliser une enseigne ou de modifier cette enseigne doit être adressée par écrit à la
 municipalité.
 Art. 41
-Choix de boissons sans alcool (art. 45 de la loi)
+Choix de boissons sans alcool (art. 45 de la loi)1
 1
-Le choix de 3 boissons sans alcool prévu à l'article 45 de la loi doit faire l'objet d'un affichage, d'un format minimal
-A4 (210 mm x 297 mm).
+Le choix de 3 boissons sans alcool prévu à l'article 45 de la loiAdoit faire l'objet d'un affichage visible et lisible, d'un
+format minimal A4 (210 mm x 297 mm).
 2
 Dit affichage doit être apposé bien en évidence et en nombre suffisant dans tous les locaux de consommation qui ne sont
 pas réservés exclusivement au service des mets.
 3
-L'offre du choix de 3 boissons sans alcool de type différent doit être proposé en quantité de 3 dl au moins et à un prix
-inférieur à la boisson alcoolique la moins chère également présentée en quantité de 3 dl.
+Chacune de ces 3 boissons sans alcool de type différent doit être proposée :
+a. en quantité de 3 dl au minimum ;
+b. à un prix inférieur à celui de la boisson alcoolique la moins chère de l'établissement, même lorsque cette dernière est
+en quantité inférieure à 3 dl.
 Art. 42
-Affichage de la licence ou de l'autorisation simple
+Affichage de la licence1
 1
-La licence ou l'autorisation simple doit être affichée en évidence dans les locaux de l'établissement.
-
-935.31.1
-
-R. d'exéc. LADB
+La licence doit être affichée bien en évidence dans les locaux accessibles à la clientèle.
 
 TITRE X
+SECTION I
 
 MESURE DE POLICE
 
-SECTION I
-
-CONTRÔLE DES HÔTES (ART. 48 DE LA LOI)
+REGISTRE DE CONTRÔLE DES HÔTES (ART. 48 DE LA LOI)1
 
 Art. 43
-Contrôle des hôtes
+Tenue d'un registre de contrôle des hôtes1
 1
-A des fins de police, les titulaires d'une licence d'établissement ou d'une autorisation simple permettant de loger des hôtes
-doivent tenir un contrôle de leurs hôtes et remplir un registre, conformément aux directives du département.
+Les clients hébergés dans un établissement au bénéfice d'une licence permettant de loger des hôtes font l'objet d'un
+contrôle à des fins de police. Ils doivent présenter à cet effet un document officiel muni d'une photographie, tel qu'un
+passeport, une carte d'identité ou un permis de conduire.
 2
-Les documents sont conservés en bon ordre pendant au moins trois ans et mis à la disposition des agents de polices
-cantonale et communales à tout moment pour consultation.
+Les renseignements obtenus sont consignés dans un registre et conservés en bon ordre pendant au moins trois ans. Les
+agents de polices cantonale et communales peuvent les consulter sur simple demande.
+3
+Le département peut émettre des directives.
 
 SECTION II
 
 MINEURS
 
 Art. 44
-Vente d'alcool aux mineurs
+Vente d'alcool aux mineurs1
 1
-Conformément à l'article 11 de l'ordonnance fédérale sur les denrées alimentaires et les objets usuels, les titulaires d'une
-licence ou d'une autorisation simple autorisés à débiter des boissons alcooliques ont l'obligation d'afficher bien en évidence
-dans l'établissement ou dans les locaux de vente, au rayon des boissons alcooliques et à la caisse, une mise en garde
-rappelant qu'en application de la loi fédérale, la vente de boissons alcooliques est interdite aux jeunes de moins de 16 ans
-révolus et que la vente de boissons alcooliques distillées ou considérées comme telles (notamment les alcopops et les
-prémix) est interdite aux jeunes de moins de 18 ans révolus.
+Conformément à l'article 11 de l'ordonnance fédérale sur les denrées alimentaires et les objets usuelsA, les titulaires d'une
+licence permettant de vendre et de servir des boissons alcooliques ont l'obligation d'afficher, en nombre suffisant et bien en
+évidence dans l'établissement ou dans les locaux de vente, au rayon des boissons alcooliques et à la caisse, une mise en
+garde rappelant qu'en application de la loi fédéraleB, la vente de boissons alcooliques est interdite aux jeunes de moins
+de 16 ans révolus et que la vente de boissons alcooliques distillées ou considérées comme telles (notamment les alcopops et
+les prémix) est interdite aux jeunes de moins de 18 ans révolus.
 Art. 45
-Protection de la jeunesse (art. 51 de la loi)
+Protection de la jeunesse (art. 51 de la loi)1
 1
-Un avis placé à l'entrée et à l'intérieur des night-clubs et des cercles de poker, rappelle l'interdiction d'entrée aux mineurs
-et l'obligation pour toute personne d'être en mesure d'établir son âge exact.
+Un avis placé à l'entrée et à l'intérieur des night-clubs rappelle l'interdiction d'entrée aux mineurs et l'obligation pour toute
+personne d'être en mesure d'établir son âge exact.
 2
 Un avis placé à l'entrée et à l'intérieur des salons de jeux et des cyber-centres rappelle l'interdiction d'entrée aux mineurs
 de moins de 16 ans non accompagnés d'un adulte, et l'obligation pour toute personne d'être en mesure d'établir son âge
 exact.
+2bis
+Par adulte responsable, on entend le représentant légal ou la personne majeure à qui le représentant légal a confié la
+responsabilité du mineur.
 3
 En cas de trouble à l'ordre public, le département peut exiger qu'un avis soit placé à l'entrée et à l'intérieur des autres
 établissements, qui rappelle :
-a. l'interdiction d'entrée aux mineurs de moins de 10 ans qui ne sont pas accompagnés d'un adulte ;
+a. l'interdiction d'entrée aux mineurs de moins de 10 ans qui ne sont pas accompagnés d'un adulte responsable ;
 b. l'interdiction d'entrée, avant 18 heures, aux mineurs entre 10 et 12 ans, qui ne sont pas accompagnés d'un adulte ou
 en possession d'une autorisation parentale ;
+
+Auberges et débits de boisson
+
+935.31.1
+
 c. l'interdiction d'entrée, avant 20 heures, aux mineurs entre 12 et 16 ans, qui ne sont pas accompagnés d'un adulte ou
 en possession d'une autorisation parentale ;
 d. au-delà de ces heures, l'interdiction d'entrée aux mineurs de moins de 16 ans, qui ne sont pas accompagnés d'un
@@ -510,31 +575,33 @@ Enjeu minime (art. 52, al. 2 de la loi)
 Constitue un enjeu minime, celui qui correspond à la valeur totale des consommations se trouvant sur la table, mais au
 plus à Fr. 50.-.
 
-Auberges et débits de boisson
-
 SECTION IV
-
-935.31.1
 
 TRANQUILITÉ PUBLIQUE (ART. 53 DE LA LOI) - DIFFUSION DE MUSIQUES, PRÉSENTATION DE
 RETRANSMISSIONS SPORTIVES OU CULTURELLES ET ANIMATIONS MUSICALES
 
-Art. 49
-Diffusion de musique
+Art. 48a
+Terrasse1
 1
-Toute diffusion de musique dans un établissement au bénéfice d'une licence ou d'une autorisation simple, ainsi que
-l'exploitation d'un appareil à faisceau laser doivent respecter les prescriptions fixées dans l'ordonnance fédérale sur la
-protection contre les nuisances sonores et les rayons laser, lors de manifestations (ordonnance son et laser, OSLa) ainsi que
-dans le règlement sur le contrôle obligatoire des installations d'amplification du son et à rayon laser.
-Art. 50
-Demande d'autorisation
-1
-Tout établissement au bénéfice d'une licence autre que celles de discothèque et de night-club, ou au bénéfice d'une
-autorisation simple souhaitant diffuser de la musique, présenter des retransmissions sportives ou culturelles sur écran ou
-effectuer des animations musicales (concerts, disc-jockey, karaoké, etc.) doit déposer une demande d'autorisation auprès de
-la municipalité, avec copie au département.
+La diffusion de musique, sur les terrasses autorisées d'établissements, est interdite.
 2
-Dite demande doit être déposée en même temps que la demande de licence ou d'autorisation simple.
+Des dérogations pourront être accordées par la municipalité, qui en informera systématiquement le département.
+3
+Les établissements au bénéfice d'une licence de discothèque ou de night-club n'ont pas le droit d'exploiter une terrasse.
+Art. 49
+Diffusion de musique1
+1
+Toute diffusion de musique dans un établissement au bénéfice d'une licence, ainsi que l'exploitation d'une installation
+laser, doivent respecter les prescriptions fixées dans l'ordonnance fédérale sur la protection contre les nuisances sonores et
+les rayons laser, lors de manifestations (ordonnance son et laser, OSLa).
+Art. 50
+Demande d'autorisation1
+1
+Tout établissement au bénéfice d'une licence autre que celles de discothèque et de night-club souhaitant diffuser de la
+musique, présenter des retransmissions sportives ou culturelles sur écran ou effectuer des animations musicales (concerts,
+disc-jockey, karaoké, etc.) doit déposer une demande d'autorisation auprès de la municipalité, avec copie au département.
+2
+Dite demande doit être déposée en même temps que la demande de licence.
 3
 Si l'établissement est déjà en cours d'exploitation, la demande d'autorisation doit être déposée préalablement à toute
 diffusion de musique, retransmission sportive ou culturelle sur écran ou animation musicale.
@@ -555,11 +622,16 @@ service d'ordre, etc.) sont respectées.
 De telles mesures, visant au respect de la tranquillité et de l'ordre publics, peuvent aussi être ordonnées par la
 municipalité.
 Art. 53
-Délivrance de l'autorisation
+Délivrance de l'autorisation1
 1
-La municipalité délivre l'autorisation nécessaire, laquelle fait partie intégrante de la licence ou de l'autorisation simple.
+La municipalité délivre l'autorisation nécessaire, laquelle fait partie intégrante de la licence.
 2
 Elle en informe le département.
+
+935.31.1
+
+R. d'exéc. LADB
+
 Art. 54
 Contenu de l'autorisation
 1
@@ -567,20 +639,32 @@ L'autorisation fixe :
 a. toutes les mesures nécessaires (niveau sonore, horaires, etc.) pour garantir la protection de l'environnement
 (conditions posées par le service cantonal compétent en matière de protection de l'environnement) A ;
 b. toutes les mesures nécessaires pour garantir l'ordre et la tranquillité publics (conditions posées par la municipalité).
+Art. 54a
+Contrôle du niveau sonore1
+1
+Les contrôles du niveau sonore des installations d'amplification du son sont effectués par la municipalité.
+2
+Les rapports de contrôle sont établis sur une formule officielle. Une copie est adressée au département.
 Art. 55
-Retrait de l'autorisation
+Retrait de l'autorisation1
 1
 L'autorisation de diffuser de la musique, de présenter des retransmissions sportives ou culturelles sur écran ou d'effectuer
 une animation musicale peut être retirée pour les motifs de protection de l'environnement, d'ordre et de tranquillité publics.
 2
 Le retrait de l'autorisation peut intervenir indépendamment d'éventuelles plaintes du voisinage.
 3
-La municipalité en informe le département qui, le cas échéant, peut retirer la licence d'établissement ou l'autorisation
-simple.
+La municipalité en informe le département qui, le cas échéant, peut retirer la licence d'établissement.
 
 SECTION V
 
-MAINTIEN DE L'ORDRE
+MAINTIEN DE L'ORDRE1
+
+Art. 55a
+Fouille1
+1
+La fouille, prévue à l'article 53a, alinéa 2 de la loiA, est exercée par une personne du même sexe que la personne fouillée.
+Des dérogations pourront être accordées par l'autorité communale compétente, lorsque le principe de proportionnalité le
+commande.
 
 TITRE XI
 
@@ -588,32 +672,26 @@ PROCÉDURE
 
 SECTION I
 
-CRÉATION, TRANSFORMATION, CHANGEMENT DE CATÉGORIE DE LICENCE OU D'AUTORISATION
-SIMPLE D'UN ÉTABLISSEMENT (ART. 44 DE LA LOI)
+CRÉATION, TRANSFORMATION, CHANGEMENT DE CATÉGORIE DE LICENCE D'UN ÉTABLISSEMENT
+(ART. 44 DE LA LOI)1
 
 Art. 56
-Création, transformation, changement de destination des locaux d'un établissement
+Création, transformation, changement de destination des locaux d'un établissement1
 1
 La demande d'autorisation de création d'un établissement, de transformation des locaux, de création et d'agrandissement
-d'une terrasse, ainsi que de tout changement de catégorie de licence ou d'autorisation simple entraînant un changement de
-destination des locaux au sens des articles 103 de la loi sur l'aménagement du territoire et les constructions (ci-après :
-LATC) Aet 68 du règlement d'application de la loi sur l'aménagement du territoire et les constructions (ci-après : RLATC)
-B
-doit être présentée préalablement à la demande de licence ou d'autorisation simple.
+d'une terrasse, ainsi que de tout changement de catégorie de licence entraînant un changement de destination des locaux au
+sens des articles 103 de la loi sur l'aménagement du territoire et les constructions (ci-après : LATC)Aet 68 du règlement
+d'application de la loi sur l'aménagement du territoire et les constructions (ci-après : RLATC)Bdoit être présentée
+préalablement à la demande de licence.
 2
 La demande d'autorisation prévue à l'alinéa premier doit être accompagnée d'un dossier comprenant les plans et pièces
 requis pour la demande du permis de construire par le RLATC.
-
-935.31.1
-
-R. d'exéc. LADB
-
 Art. 57
-Changement de catégorie de licence n'entraînant pas de changement de destination des locaux
+Changement de catégorie de licence n'entraînant pas de changement de destination des locaux1
 1
-Lorsque la demande relative à un changement de catégorie de licence ou d'autorisation simple n'entraîne pas de
-changement de destination des locaux au sens des articles 103 LATC Aet 68 RLATC B, elle doit être présentée au moyen du
-formulaire officiel de demande de licence établi par le département.
+Lorsque la demande relative à un changement de catégorie de licence n'entraîne pas de changement de destination des
+locaux au sens des articles 103 LATCAet 68 RLATCB, elle doit être présentée au moyen du formulaire officiel de demande
+de licence établi par le département.
 2
 La demande est déposée auprès du département qui statue après avoir pris l'avis de la municipalité.
 3
@@ -638,59 +716,57 @@ n'est pas commencée. Le département peut prolonger la validité de l'autorisat
 
 SECTION II
 
-DEMANDE DE LICENCE ET D'AUTORISATION SIMPLE
+DEMANDE DE LICENCE
 
 Art. 60
-Forme et dépôt de la demande
+Forme et dépôt de la demande1
 1
-La demande de licence, d'autorisation d'exercer, d'autorisation d'exploiter ou d'autorisation simple doit être faite sur le
-formulaire officiel en ligne par courrier électronique ou par écrit et être adressée au département ou à la municipalité, si
-cette dernière est compétente au sens de l'article 6 de la loi A.
+La demande de licence, d'autorisation d'exercer, ou d'autorisation d'exploiter doit être effectuée en complétant le
+formulaire officiel, disponible en téléchargement ou dans sa version papier, qui devra être envoyée au département ou à la
+municipalité, si cette dernière est compétente au sens de l'article 6 de la loiA.
 2
 Toute remise ou fin d'exploitation doit être annoncée 30 jours à l'avance au département et en copie à la municipalité.
-Art. 61
-Préavis
-1
-Avant de statuer définitivement sur toute demande de licence, d'autorisation d'exercer, d'autorisation d'exploiter ou
-d'autorisation simple, le département sollicite le préavis de la municipalité concernée.
-Art. 62
-Pièces à produire
-1
-Le département peut refuser de traiter les demandes de licence, d'autorisation d'exercer, d'autorisation d'exploiter ou
-d'autorisation simple qui ne comportent pas toutes les pièces à produire.
-2
-Le requérant joint à sa demande de licence, d'autorisation d'exercer, d'autorisation d'exploiter ou d'autorisation simple :
-a. une pièce prouvant qu'il s'est acquitté de l'avance de frais prévue dans le règlement particulier y relatif ;
-b. une autorisation lui permettant d'exercer une activité lucrative, si son titre de séjour ne lui permet pas en propre
-l'accès à une telle activité ;
-c. un curriculum vitae complet, cas échéant avec copie de ses différents diplômes ou certificats s'il s'agit d'une
-demande de licence ou d'autorisation simple provisoire ;
-d. s'il s'agit d'un établissement existant, l'original de la licence ou de l'autorisation simple de son prédécesseur ;
-e. la copie du certificat cantonal d'aptitudes ou du diplôme cantonal pour licence d'établissement ou autorisation
-simple ;
-f. s'il n’est pas propriétaire de l'immeuble dans lequel il se propose d'exploiter un établissement, l'autorisation du
-propriétaire, ainsi qu'une copie du contrat de bail à loyer ;
-g. s'il a déjà été ou est déjà titulaire d'une licence, d'une autorisation d'exercer, d'une autorisation d'exploiter ou d'une
-autorisation simple, une attestation prouvant qu'il s'est acquitté de sa participation aux assurances sociales en faveur
-de ses employé(e)s ;
-h. pour les licences d'agritourisme, la production du numéro cantonal d'exploitation agricole, d'exploitation viticole ou
-d'estivage ;
-i. pour la licence de chalet d'alpage, une copie du permis d'alpage délivré par le préfet ;
-j. un extrait du casier judiciaire récent, établi moins de 3 mois avant la demande ;
-k. s'il est employé, une copie de son contrat de travail.
-3
-La personne morale déposant une demande de licence, ou d'autorisation d'exploiter, joint à sa demande un extrait de son
-inscription au registre du commerce.
-Art. 63
-Changement de titulaires
-1
-Tout changement de titulaire d'autorisation d'exercer ou d'exploiter doit être annoncé 30 jours à l'avance au département,
-avec copie à la municipalité. Une nouvelle demande de licence doit être déposée auprès du département durant ces 30 jours.
 
 Auberges et débits de boisson
 
 935.31.1
 
+Art. 61
+Préavis1
+1
+Avant de statuer définitivement sur toute demande de licence, d'autorisation d'exercer ou d'autorisation d'exploiter, le
+département sollicite le préavis de la municipalité concernée.
+Art. 62
+Pièces à produire1
+1
+Le département peut refuser de traiter les demandes de licence, d'autorisation d'exercer ou d'autorisation d'exploiter qui ne
+comportent pas toutes les pièces à produire.
+2
+Le requérant joint à sa demande de licence, d'autorisation d'exercer ou d'autorisation d'exploiter :
+a. une copie de sa carte AVS à des fins d'identification ;
+b. une copie d'une pièce d'identité valable munie d'une photographie pour les ressortissants suisses (passeport, carte
+d'identité, permis de conduire) ou du permis de séjour pour les ressortissants étrangers ;
+c. ...
+d. ...
+e. la copie du certificat cantonal d'aptitudes ou du diplôme pour licence ;
+f. ...
+g. s'il a déjà été ou est déjà titulaire d'une licence, d'une autorisation d'exercer ou d'une autorisation d'exploiter, une
+attestation de la caisse de compensation (AVS, AI, APG, AC et LAA) et une autre de la caisse de pension (LPP)
+prouvant le paiement des assurances sociales en faveur de ses employé(e)s ;
+h. pour les licences d'agritourisme, la production du numéro cantonal d'exploitation agricole ou viticole ou, s'agissant
+d'estivage, la preuve que l'exploitation d'estivage figure sur la liste actualisée desdites exploitations ;
+i. ...
+j. un extrait du casier judiciaire, datant de moins de 3 mois ;
+k. s'il est employé, une copie de son contrat de travail.
+3
+La personne morale déposant une demande de licence, ou d'autorisation d'exploiter, joint à sa demande :
+a. son numéro fédéral d'entreprise (numéro IDE) ;
+b. un extrait de son inscription au registre du commerce.
+Art. 63
+Changement de titulaires
+1
+Tout changement de titulaire d'autorisation d'exercer ou d'exploiter doit être annoncé 30 jours à l'avance au département,
+avec copie à la municipalité. Une nouvelle demande de licence doit être déposée auprès du département durant ces 30 jours.
 Art. 64
 Bateau
 1
@@ -725,13 +801,28 @@ TITRE XII
 MESURES ADMINISTRATIVES
 
 Art. 67
-Contributions aux assurances sociales (art. 60, al. 1, litt. d de la loi)
+Contributions aux assurances sociales (art. 60a, al. 1, litt. d de la loi)1
 1
 L'exploitant est tenu de fournir à la demande du département une attestation prouvant qu'il s'est acquitté de sa
 participation aux assurances sociales en faveur de ses employé(e)s.
 2
 En cas de non respect du délai imparti, le département retire la licence d'établissement, le cas échéant après convocation
 de l'intéressé ou notification d'un avertissement demeuré sans effet.
+
+935.31.1
+
+R. d'exéc. LADB
+
+Art. 67a
+Interdiction (art. 61 de la loi)1
+1
+La durée de l'interdiction temporaire de vendre et de servir des boissons alcooliques au sens de l'article 61 de la loiAest au
+minimum de 7 jours consécutifs.
+Art. 67b
+Formation complémentaire (art. 62a de la loi)1
+1
+L'obligation de suivre une formation complémentaire au sens de l'article 62a de la loi peut être assortie, de cas en cas, de
+l'obligation de se présenter et de réussir l'examen.
 
 TITRE XIII
 
@@ -747,7 +838,7 @@ Entrée en vigueur
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2010.
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.07.2015
 
 Tableau des modifications ( RLADB )
 
@@ -771,13 +862,13 @@ bloc le 01.07.2015
 
 (RA/FAO 07.07.2015)
 
-ev le 01.07.2020
+ev le 01.07.2015
 
 (RA/FAO 07.07.2015)
 
 Un erratum, concernant les articles 33, alinéa 2 et 45, alinéa 1, a été publié dans la FAO du 17 juillet 2015.Une requête à la Cour constitutionnelle
-enregistrée le 28 juillet 2015 (FAO 04.08.2015) a été déposée. L'eﬀet suspensif a été accordé. En raison de problèmes liés à l'informatique, la date
-d'entrée en vigueur de cette modification est aléatoire pour permettre la gestion d'une version future.
+enregistrée le 28 juillet 2015 (FAO 04.08.2015) a été déposée. L'eﬀet suspensif attaché à la requête a été levé, sauf en ce qui concerne les
+articles 10c, 11b et 26, al. 1.
 Art.
 T2
 
@@ -840,13 +931,9 @@ Introduction
 
 historique
 
-10c
-
 Introduction
 
 historique
-
-10d
 
 Introduction
 
@@ -856,6 +943,8 @@ historique
 
 Alinéa(s)
 
+En vigueur le
+
 3
 
 8
@@ -863,8 +952,11 @@ Alinéa(s)
 
 t,1
 
-En vigueur le
+10c
 
+Inconnue
+
+10d
 11
 
 1
@@ -889,17 +981,18 @@ Introduction
 
 historique
 
-11a
+Introduction
+
+historique
 
 Introduction
 
 historique
 
+11a
 11b
 
-Introduction
-
-historique
+Inconnue
 
 12
 
@@ -949,18 +1042,9 @@ Modification
 
 historique
 
-25
-26
-
-1
-
 Modification
 
 historique
-
-26
-
-2
 
 Introduction
 
@@ -977,6 +1061,17 @@ historique
 Abrogation
 
 historique
+
+25
+26
+
+1
+
+26
+
+2
+
+Inconnue
 
 30
 
@@ -1142,10 +1237,6 @@ Introduction
 
 historique
 
-Modification
-
-historique
-
 54a
 55
 
@@ -1155,6 +1246,10 @@ historique
 56
 
 1
+
+Modification
+
+historique
 
 57
 
@@ -1193,8 +1288,6 @@ historique
 
 2 c,d,f,i
 
-01.07.2015
-
 Abrogation
 
 historique
@@ -1218,6 +1311,31 @@ historique
 67
 
 t
+
+935.31.1-02
+
+modif. en
+bloc le 16.12.2015
+
+(RA/FAO 29.12.2015)
+
+ev le 01.01.2016
+
+(RA/FAO 29.12.2015)
+Actes liés
+
+Art.
+2
+
+Alinéa(s)
+2
+
+En vigueur le
+
+Etat
+Modification
+
+historique
 
 935.31.1
 
@@ -1246,13 +1364,13 @@ lien vers article
 
 Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 Comm. B : Actuellement Département de l'économie et du sport
-Comm. C : Actuellement Service de la promotion économique et commerce
 
 Art. 3
 
 lien vers article
 
 Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
+
 Art. 4
 
 lien vers article
@@ -1288,6 +1406,18 @@ lien vers article
 Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 
 Art. 7
+
+lien vers article
+
+Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
+
+Art. 10b
+
+lien vers article
+
+Comm. A : Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
+
+Art. 33
 
 lien vers article
 
@@ -1304,6 +1434,33 @@ Art. 36
 lien vers article
 
 Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
+Comm. A : Le service de la consommation et des affaires vétérinaires
+Comm. B : Actuellement Direction générale de l'environnement
+
+Art. 37
+
+lien vers article
+
+Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
+
+Art. 38
+
+lien vers article
+
+Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
+
+Art. 41
+
+lien vers article
+
+Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
+
+Art. 44
+
+lien vers article
+
+Comm. A : Ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02)
+Comm. B : Loi fédérale du 21.06.1932 sur l’alcool (RS 680)
 
 Art. 47
 
@@ -1317,11 +1474,29 @@ lien vers article
 
 Comm. A : Actuellement Direction générale de l'environnement
 
+Art. 55a
+
+lien vers article
+
+Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 Art. 56
 
 lien vers article
 
 Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+
+Comm. B : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
+et les constructions (RSV 700.11.1)
+Comm. B : Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du
+territoire et les constructions (RSV 700.11.1)
+
+Art. 56
+
+lien vers article
+
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
+et les constructions (RSV 700.11.1)
 Comm. B : Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du
 territoire et les constructions (RSV 700.11.1)
 
@@ -1330,8 +1505,27 @@ Art. 57
 lien vers article
 
 Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
+et les constructions (RSV 700.11.1)
 Comm. B : Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du
 territoire et les constructions (RSV 700.11.1)
+
+Art. 57
+
+lien vers article
+
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B : Règlement du 19.09.1986 d'application de la loi du 04.12.1985 sur l'aménagement du territoire
+et les constructions (RSV 700.11.1)
+Comm. B : Règlement du 19.09.1986 d'application de la loi du 4 décembre 1985 sur l'aménagement du
+territoire et les constructions (RSV 700.11.1)
+
+Art. 58
+
+lien vers article
+
+Comm. A : Le service de la consommation et des affaires vétérinaires
+Comm. B : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 
 Art. 58
 
@@ -1344,9 +1538,16 @@ Art. 60
 
 lien vers article
 
+Comm. A : Actuellement loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
 
 Art. 66
+
+lien vers article
+
+Comm. A : Loi du 26.03.2002 sur les auberges et les débits de boissons ( RSV 935.31)
+
+Art. 67a
 
 lien vers article
 
