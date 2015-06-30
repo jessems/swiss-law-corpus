@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.03"
 title: "Règlement d'organisation du Département du développement territorial et de l'environnement"
 lang: "fr"
-version: "2013-11-13"
-source: "https://www.lexfind.ch/tolv/55564/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/55566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10470"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Règlement
 d'organisation du Département du développement
 territorial et de l'environnement (RO-DDTE)
+
+Etat au
+er
+1 juillet 2015
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation du Conseil d’Etat et de l'administration cantonale
@@ -69,10 +73,7 @@ services
 
 Art. 3 1Le chef du département rencontre régulièrement les chefs des
 services et des autres entités, sous forme de réunion générale ou individuelle.
-2
 
-Le secrétaire général participe à ces réunions et assure la liaison entre le chef
-du département et les services.
 o
 
 FO 2013 N 46
@@ -84,6 +85,10 @@ RSN 152.100.0
 1
 
 152.100.03
+2
+
+Le secrétaire général participe à ces réunions et assure la liaison entre le chef
+du département et les services.
 3
 
 Le secrétariat des rencontres est assuré par le secrétariat général.
@@ -119,15 +124,16 @@ Service de
 l'aménagement du
 territoire
 
-Art. 6
+Art. 63)
 
 1
 
 Le service de l’aménagement du territoire a pour champ d’activité:
 
 a) l’élaboration, la gestion et la révision des plans directeurs cantonaux;
-b) l’application de la législation en matière d’aménagement du territoire et
-l’information, y compris l'exploitation de l'observatoire du territoire;
+b) l'application de la législation en matière d'aménagement du territoire,
+d'espace réservé aux eaux et de l'information, y compris l'exploitation de
+l'observatoire du territoire;
 c) la direction de la communauté de travail pour l’aménagement du territoire
 (CTAT).
 d) l'octroi des autorisations en matière de manifestations sportives.
@@ -146,12 +152,17 @@ construire.
 
 Le géologue cantonal est rattaché au service de l'aménagement du territoire.
 Il a pour champ d'activité:
-a) la gestion de l'exploitation des matériaux;
-b) la gestion des dangers naturels.
+3)
 
 2
 
+er
+
+Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 juillet 2015
+
 152.100.03
+a) la gestion de l'exploitation des matériaux;
+b) la gestion des dangers naturels.
 Service des
 transports
 
@@ -164,7 +175,7 @@ Il gère en outre l'indemnisation de ces entreprises.
 Service des ponts
 et chaussées
 
-Art. 8
+Art. 84)
 
 1
 
@@ -173,9 +184,11 @@ Le service des ponts et chaussées a pour tâches:
 a) l’étude et la direction de tous les travaux de construction des routes et des
 ponts et autres travaux d’art du réseau routier cantonal;
 b) l’entretien ordinaire des routes, ponts et travaux d’art et leur exploitation;
-c) l’étude et la direction des travaux d’endiguement, de correction, d’entretien
-des berges et de curage des cours d’eau, les constructions et les
-concessions hydrauliques;
+c) l'étude et la direction des travaux d'endiguements, de correction, de
+revitalisation et d'entretien des cours d'eau, d'entretien constructif des rives
+des lacs du domaine public cantonal, de la surveillance des ouvrages
+d'accumulation et de l'usage des eaux et des concessions hydrauliques. Il
+détermine l'espace réservé aux cours d'eaux;
 d) la haute surveillance des routes, des cours d’eau et des rives des lacs;
 e) le contrôle et l’inspection des mines et des carrières exploitées en galeries.
 2
@@ -213,6 +226,16 @@ f) l'information en matière d'énergie.
 
 En matière de protection de l'environnement, le service accomplit,
 notamment, les tâches suivantes:
+
+4)
+
+er
+
+Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 juillet 2015
+
+3
+
+152.100.03
 a) élaborer et adapter la législation cantonale en matière de protection de
 l'équilibre écologique, du sol, des eaux, de l'air, contre le rayonnement non
 ionisant, d'exposition au radon et de lutte contre le bruit, en matière de
@@ -220,10 +243,6 @@ déchets, de sites pollués et de substances dangereuses pour
 l'environnement;
 b) acquérir des informations pertinentes sur l'état du milieu environnemental
 (air, eaux et sol);
-
-3
-
-152.100.03
 c) veiller à un aménagement (zones à bâtir, constructions) et à une utilisation
 des ressources (hydroélectricité, pompage des eaux, extractions de
 matériaux et de chaleur) respectueux de l'environnement;
@@ -274,16 +293,16 @@ notamment des forêts, dans leur étendue, leur diversité et leur répartition;
 d) assurer la conservation de la faune, de la flore, en particulier des espèces
 rares et menacées, ainsi que de leurs biotopes;
 e) créer un réseau pour la biodiversité;
+
+4
+
+152.100.03
 f) gérer dans une perspective à long terme les ressources naturelles
 renouvelables fauniques, forestières, floristiques et paysagères, qu'il
 s'agisse de biens à valeur économique ou de prestations d'utilité publique;
 g) gérer les forêts publiques et autres biens immobiliers servant aux intérêts
 de la faune, des forêts et de la nature, ainsi que l'utilisation des grèves des
 lacs et des cours d'eau faisant partie du domaine de l'Etat;
-
-4
-
-152.100.03
 h) susciter la collaboration des propriétaires fonciers et des exploitants
 concernés par l'application des législations sur la faune, les forêts et la
 nature;
@@ -305,7 +324,7 @@ recensements et de statistiques.
 Service de
 l'agriculture
 
-Art. 11
+Art. 115)
 
 1
 
@@ -333,9 +352,19 @@ e) exécuter la législation fédérale et cantonale en matière de protection d
 végétaux;
 f) exécuter la législation en matière de bail à ferme agricole;
 g) gérer le cadastre viticole et les droits de production viticoles;
+5)
+
+er
+
+Teneur selon R du 10 juin 2015 (RSN 805.100; FO 2015 N° 23) avec effet au 1 juillet 2015
+
+5
+
+152.100.03
 h) assurer la promotion des dénominations de qualité, notamment des
 appellations d'origine protégées (AOP) et les indications géographiques
-protégées (IGP).
+protégées (IGP);
+i) veiller à la protection des eaux en agriculture.
 3
 
 Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
@@ -344,10 +373,6 @@ consultation en économie fromagère (Casei).
 
 Il gère et administre la Station viticole et l'Encavage de l'Etat qui a pour tâches
 l'aménagement et la reconstitution du vignoble, la vulgarisation et les essais
-
-5
-
-152.100.03
 dans le domaine de la viti-viniculture, la gestion des vignes et la vente des vins
 de l'Etat.
 5
@@ -407,15 +432,14 @@ c) veiller à ce que les géodonnées de base relevant du droit fédéral, le ca
 échéant du droit cantonal ou communal, soient accessibles à la population
 et puissent être utilisées par chacun, conformément aux exigences en
 matière de transparence et de protection des données;
+6
+
+152.100.03
 d) gérer le système d’information du territoire neuchâtelois (SITN) en tant
 qu’infrastructure cantonale des géodonnées et le géoportail cantonal;
 e) gérer le cadastre des restrictions de droit public;
 f) délivrer à toute personne qui le demande des extraits certifiés conformes du
 cadastre des restrictions de droit public à la propriété foncière;
-
-6
-
-152.100.03
 g) conseiller les services de l'administration cantonale, ainsi que les
 communes qui font appel à lui, lors de l'acquisition de géodonnées et de
 mise en œuvre de géoservices;
@@ -456,9 +480,9 @@ chargé d’appliquer la législation sur la circulation routière et sur la nav
 intérieure.
 2
 
-Son organisation fait l’objet d’une loi spéciale3).
+Son organisation fait l’objet d’une loi spéciale6).
 
-3)
+6)
 
 RSN 761.400
 
@@ -476,8 +500,8 @@ de permettre au canton de Neuchâtel de participer à l’entretien courant et a
 petits travaux d’entretien des routes nationales qui empruntent son territoire.
 2
 
-Son organisation fait l’objet d’une loi spéciale4) et de son règlement
-d'application5).
+Son organisation fait l’objet d’une loi spéciale7) et de son règlement
+d'application8).
 
 Section 4: Dispositions finales
 Dispositions
@@ -497,8 +521,8 @@ Art. 17
 
 neuchâteloise.
 
-4)
-5)
+7)
+8)
 
 8
 
