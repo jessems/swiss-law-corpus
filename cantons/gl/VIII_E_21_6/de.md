@@ -1,29 +1,31 @@
 ---
 jurisdiction: "GL"
 number: "VIII E/21/6"
-title: "Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen"
+title: "Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/6/versions/1522/show_as_json"
+version: "2015-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/6/versions/1795/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6856"
 format: "lexwork"
 ---
 
 VIII E/21/6
 
-Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen
+Verordnung über die Erteilung von Betriebsbewilligungen für stationäre Einrichtungen und deren Haftung \*
 
-Vom 07.05.2002 (Stand 01.09.2014)
+Vom 07.05.2002 (Stand 01.07.2015)
 
 Der Regierungsrat,
 
-gestützt auf Artikel 44 Absatz 2 des Gesetzes vom 7. Mai 1995 über die öffentliche Sozialhilfe (Sozialhilfegesetz; SHG)[^1] und die Bundesgesetzgebung über die Krankenversicherung, die Invalidenversicherung und die Aufnahme von Pflegekindern, \*
+gestützt auf Artikel 39d Absatz 2 und Artikel 44 Absatz 2 des Gesetzes über die öffentliche Sozialhilfe (Sozialhilfegesetz)[^1] und die Bundesgesetzgebung über die Krankenversicherung, die Invalidenversicherung und die Aufnahme von Pflegekindern, \*
 
 verordnet:
 
-###### Art. 1 Geltungsbereich
+# 1. Betriebsbewilligungen \*
 
-<sup>1</sup> Der Geltungsbereich dieser Verordnung richtet sich nach Artikel 44 Absatz 1 SHG. \*
+###### Art. 1 Voraussetzungen \*
+
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Voraussetzungen für die Erteilung von Betriebsbewilligungen, namentlich für Behinderten-, Alters- und Pflege- sowie Kinderheime werden vom zuständigen Departement in Richtlinien festgelegt. \*
 
@@ -35,11 +37,11 @@ verordnet:
 
 <sup>2</sup> Die Bewilligung kann mit Auflagen und Weisungen verbunden werden. Das Departement erlässt hierüber Richtlinien.
 
-<sup>3</sup> Es beauftragt die Hauptabteilung Soziales mit der Durchführung periodischer (in der Regel alle zwei bis drei Jahre) Aufsichtsbesuche (Inspektionen). Die Hauptabteilung Soziales berichtet dem Departement in schriftlicher Form über die durchgeführten Aufsichtsbesuche.
+<sup>3</sup> Es beauftragt die Hauptabteilung Soziales mit der Durchführung periodischer Aufsichtsbesuche. Diese erstattet dem Departement darüber schriftlich Bericht. \*
 
 ###### Art. 4 Rechenschaftsbericht
 
-<sup>1</sup> Die bewilligten Einrichtungen haben der Hauptabteilung Soziales jährlich innerhalb von fünf Monaten nach Ablauf des Geschäftsjahres den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen. \*
+<sup>1</sup> Die Einrichtungen haben der Hauptabteilung Soziales jährlich innerhalb von fünf Monaten nach Ablauf des Geschäftsjahrs den Jahresbericht mit revidierter Rechnung, die Personalliste und die Belegungsstatistik einzureichen. \*
 
 ###### Art. 5 Gesuch um Erteilung einer Bewilligung
 
@@ -74,7 +76,15 @@ verordnet:
 
 <sup>1</sup> Fallen die Voraussetzungen, unter denen die Bewilligung erteilt worden ist, weg oder werden Auflagen und Bedingungen nicht erfüllt, kann die Bewilligung widerrufen werden (Art. 45 Abs. 2 SHG). \*
 
+# 2. Haftung \*
+
 ###### Art. 8 \* …
+
+###### Art. 8a \* Haftungsbegehren gegen privatrechtliche Organisationen
+
+<sup>1</sup> Haftungsbegehren gegen Organisationen des Privatrechts, die mit stationärer Betagten- oder Behindertenhilfe beauftragt sind, werden beim Departement geltend gemacht. Dieses entscheidet durch Verfügung.
+
+<sup>2</sup> Den privatrechtlichen Organisationen steht das Beschwerderecht an das Verwaltungsgericht zu.
 
 ###### Art. 9 Übergangsbestimmungen
 
@@ -108,18 +118,34 @@ SBE VIII/5 263
 | 22.04.2014 | 01.09.2014 | Art. 8 | aufgehoben | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 9 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 10 Abs. 1 | geändert | SBE 2014 26 |
+| 02.07.2015 | 01.07.2015 | Erlasstitel | geändert | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Ingress | geändert | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Titel 1. | eingefügt | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 1 | Sachüberschrift geänd. | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1 | aufgehoben | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 3 Abs. 3 | geändert | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 4 Abs. 1 | geändert | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Titel 2. | eingefügt | SBE 2015 31 |
+| 02.07.2015 | 01.07.2015 | Art. 8a | eingefügt | SBE 2015 31 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.05.2002 | 07.05.2002 | Erstfassung | SBE VIII/5 263 |
+| Erlasstitel | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 31 |
 | Ingress | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Ingress | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 31 |
+| Titel 1. | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 31 |
+| Art. 1 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 31 |
 | Art. 1 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 1 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 31 |
 | Art. 1 Abs. 2 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 2 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
 | Art. 3 | 22.04.2014 | 01.09.2014 | Sachüberschrift geänd. | SBE 2014 26 |
+| Art. 3 Abs. 3 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 31 |
 | Art. 4 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 4 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 31 |
 | Art. 5 Abs. 2, a. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 2, c. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 2, e. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
@@ -128,7 +154,9 @@ SBE VIII/5 263
 | Art. 5 Abs. 2, m. | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 5 Abs. 2, n. | 22.04.2014 | 01.09.2014 | eingefügt | SBE 2014 26 |
 | Art. 7 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Titel 2. | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 31 |
 | Art. 8 | 22.04.2014 | 01.09.2014 | aufgehoben | SBE 2014 26 |
+| Art. 8a | 02.07.2015 | 01.07.2015 | eingefügt | SBE 2015 31 |
 | Art. 9 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 10 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 
