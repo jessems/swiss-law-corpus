@@ -4,8 +4,8 @@ sr: "451.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/270_270_270"
 title: "Ordinanza del 21 gennaio 1991 concernente la protezione delle torbiere alte e delle torbiere di transizione di importanza nazionale (Ordinanza sulle torbiere alte)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20080101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/270_270_270/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-270_270_270-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ Ordinanza
 concernente la protezione delle torbiere alte
 e delle torbiere di transizione di importanza nazionale
 (Ordinanza sulle torbiere alte)
-del 21 gennaio 1991 (Stato 1° gennaio 2008)
+del 21 gennaio 1991 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 18a capoversi 1 e 3 della legge federale del 1° luglio 19661
 sulla protezione della natura e del paesaggio (LPN),
 ordina:
+
 Art. 1
 
 Inventario federale
@@ -50,8 +51,7 @@ tenendo conto in particolare della zona di contatto e delle torbiere basse attig
 2 Se non sono stati ancora definiti i tracciati di confine, l’autorità cantonale compe-
 
 tente adotta, su richiesta, provvedimenti per l’accertamento dell’appartenenza di un
-fondo a un oggetto. Il richiedente deve poter dimostrare che tale accertamento ha un
-interesse degno di protezione.
+
 RU 1991 270
 1
 RS 451
@@ -69,9 +69,12 @@ all’art. 18a LPN (RU 2003 249).
 1
 
 451.32
-Art. 4
 
 Protezione della natura e del paesaggio
+
+fondo a un oggetto. Il richiedente deve poter dimostrare che tale accertamento ha un
+interesse degno di protezione.
+Art. 4
 
 Finalità della protezione
 
@@ -92,8 +95,8 @@ a.
 i piani e le prescrizioni che regolano le modalità di utilizzazione del suolo, ai
 sensi della legislazione in materia di sistemazione del territorio, siano conformi alla presente ordinanza;
 
-b.5 siano vietati gli impianti o le costruzioni e qualsiasi modificazione del terreno, in particolare mediante l’estrazione della torba, l’aratura del suolo paludoso e l’apporto di sostanze o preparati ai sensi dell’ordinanza del 18 maggio
-20056 sui prodotti chimici o di biocidi ai sensi dell’ordinanza del 18 maggio
+b.5 siano vietati gli impianti o le costruzioni e qualsiasi modificazione del terreno, in particolare mediante l’estrazione della torba, l’aratura del suolo paludoso e l’apporto di sostanze o preparati ai sensi dell’ordinanza del 5 giugno
+20156 sui prodotti chimici o di biocidi ai sensi dell’ordinanza del 18 maggio
 20057 sui biocidi; fanno eccezione, fatta salva la lettera c, unicamente le
 costruzioni, istallazioni e modificazioni di terreno destinate a preservare la
 finalità della protezione;
@@ -104,12 +107,13 @@ finalità della protezione;
 
 d.8 siano smantellate le istallazioni o costruzioni edificate dopo il 1° giugno
 1983 e ricostituito il terreno modificato dopo tale data, a spese del responsabile, qualora dette opere o modifiche siano in contrasto con la finalità della
-protezione e non abbiano ottenuto un’autorizzazione passata in giudicato sulla base di zone di utilizzazione conformi alla legge federale del 22 giugno
+protezione e non abbiano ottenuto un’autorizzazione passata in giudicato
+sulla base di zone di utilizzazione conformi alla legge federale del 22 giugno
 19799 sulla pianificazione del territorio; se non è possibile ristabilire le condizioni del 1° giugno 1983, occorre provvedere a una sostituzione o a una
 compensazione adeguate.
+e.
 
 5
-
 6
 7
 8
@@ -117,26 +121,23 @@ compensazione adeguate.
 
 2
 
-e.
-
 sia mantenuto e all’occorrenza migliorato, il regime idrico locale ove favorisse la rigenerazione della torbiera;
-
-f.
-
-la gestione forestale venga orientata nel senso della finalità perseguita dalla
-protezione;
-Nuovo testo giusta il n. II 2 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
+Nuovo testo giusta il n. 1 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
+dal 1° lug. 2015 (RU 2015 1903).
 RS 813.11
 RS 813.12
 Nuovo testo giusta il n. II 3 dell’O del 18 dic. 1995, in vigore dal 1° feb. 1996
 (RU 1996 225).
 RS 700
 
-Ordinanza sulle torbiere alte
+O sulle torbiere alte
 
 451.32
+
+f.
+
+la gestione forestale venga orientata nel senso della finalità perseguita dalla
+protezione;
 
 g.
 
@@ -163,9 +164,9 @@ Art. 6
 
 Termine
 
-1 I provvedimenti di cui all’articolo 3 capoverso 1 e all’articolo 5 devono essere presi
+1 I provvedimenti di cui all’articolo 3 capoverso 1 e all’articolo 5 devono essere
 
-entro un termine di tre anni.
+presi entro un termine di tre anni.
 2 Ai Cantoni a debole e media capacità finanziaria, per i quali la protezione delle tor-
 
 biere alte costituisce un onere considerevole, sarà concesso un termine di sei anni al
@@ -188,12 +189,10 @@ Art. 9
 
 Doveri della Confederazione
 
-1 Nell’ambito della loro attività, le autorità, i servizi, gli istituti e stabilimenti federali
+1 Nell’ambito della loro attività, le autorità, i servizi, gli istituti e stabilimenti federa-
 
-sono tenuti a conservare intatti gli oggetti.
-2 Essi adottano, nell’ambito delle loro competenze, i provvedimenti di cui agli arti-
-
-coli 5, 7 e 8 in virtù della pertinente legge federale speciale.
+li sono tenuti a conservare intatti gli oggetti.
+2 Essi adottano, nell’ambito delle loro competenze, i provvedimenti di cui agli articoli 5, 7 e 8 in virtù della pertinente legge federale speciale.
 
 10
 
@@ -240,7 +239,7 @@ in vigore dal 1° gen. 2008 (RU 2007 5823).
 
 451.32
 
-Ordinanza sulle torbiere alte
+O sulle torbiere alte
 
 Allegato 113
 (art. 1)
@@ -282,6 +281,7 @@ Cantone di Zurigo
 121
 122
 123
+
 13
 14
 15
@@ -360,9 +360,6 @@ Schönenberg
 
 1991
 1991
-1991
-1991
-1991
 
 Schönenberg
 Schönenberg
@@ -382,6 +379,10 @@ Hirzel, Wädenswil
 1991
 
 2003
+
+1991
+1991
+1991
 
 Nuovo testo giusta il n. I cpv. 1 dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007
 (RU 2007 2565).
@@ -566,13 +567,7 @@ La torbiera è situata nei Comuni di Niederönz, Oberönz BE/Aeschi SO.
 
 451.32
 
-Ordinanza sulle torbiere alte
-
-N.
-
-Località
-
-Comune(i)
+O sulle torbiere alte
 
 196
 197
@@ -580,6 +575,34 @@ Comune(i)
 199
 200
 302
+328
+330
+331
+332
+333
+334
+335
+336
+337
+338
+339
+340
+341
+342
+343
+348
+350
+354
+355
+501
+502
+503
+504
+505
+506
+507
+508
+509
 
 Moore im Schöpfewald
 Luegiboden
@@ -712,35 +735,10 @@ Habkern
 
 1991
 
-328
-330
-331
-332
-333
-334
-335
-336
-337
-338
-339
-340
-341
-342
-343
-348
-350
-354
-355
-501
-502
-503
-504
-505
-506
-507
-508
+Moor zwischen Lombachalp Habkern
+und Teufengraben
 
-Iscrizione Revisione
+1991
 
 2003
 
@@ -749,19 +747,47 @@ Iscrizione Revisione
 7
 
 451.32
+510
+511
+512
+513
+514
+515
+516
+517
+518
+519
+520
+521
+522
+523
+524
+525
+526
+527
+528
+529
+534
+535
+541
+542
+543
+557
+558
+559
+560
+561
+562
+563
+564
+565
+566
+567
+
+8
 
 Protezione della natura e del paesaggio
 
-N.
-
-Località
-
-Comune(i)
-
-509
-
-Moor zwischen Lombachalp
-und Teufengraben
 Esleren/Gummenalp
 Höhenschwandmoor
 Moore hinder der Egg
@@ -792,10 +818,6 @@ Diemtigbergli
 Moor nördlich Toffelsweid
 Zettenalp
 Moor östlich Unteres Hörnli
-
-Habkern
-
-1991
 
 Hofstetten bei Brienz
 Hasliberg
@@ -863,42 +885,6 @@ Oberried am Brienzersee
 1991
 1991
 
-510
-511
-512
-513
-514
-515
-516
-517
-518
-519
-520
-521
-522
-523
-524
-525
-526
-527
-528
-529
-534
-535
-541
-542
-543
-557
-558
-559
-560
-561
-562
-563
-564
-565
-8
-
 Schluchhole
 Horneggwald
 Moore zwischen Mirrenegg
@@ -919,9 +905,13 @@ Dälmoos Achseten
 Frutigen
 Filfalle
 Kandersteg
+Chänelegg
+Lauterbrunnen
+Träjen
+Innertkirchen
 
-Iscrizione Revisione
-
+1991
+1991
 1991
 1991
 1991
@@ -941,20 +931,15 @@ Iscrizione Revisione
 
 451.32
 
-Ordinanza sulle torbiere alte
+O sulle torbiere alte
 
-N.
-
-Località
-
-Comune(i)
-
-566
-567
 571
+572
+606
+607
+608
+609
 
-Chänelegg
-Träjen
 Moor oberhalb Geilsbüel
 (Hahnenmoospass)
 Bruchsee auf dem Jaunpass
@@ -963,12 +948,8 @@ Station Wengernalp
 Dürrentännli
 Rüwlispass
 
-Lauterbrunnen
-Innertkirchen
 Adelboden
 
-1991
-1991
 1991
 
 Boltigen
@@ -1047,13 +1028,11 @@ Flühli
 1991
 1991
 
-572
-606
-607
-608
-609
+Menznau
+Entlebuch
 
-Iscrizione Revisione
+1991
+1991
 
 Cantone di Lucerna
 77
@@ -1084,6 +1063,9 @@ Cantone di Lucerna
 403
 404
 405
+406
+407
+
 19
 20
 
@@ -1119,6 +1101,9 @@ Unter Änggenlauenen
 Rüchiwald
 Zwischen Fürsteinwald und
 Blattli
+Tuetenseeli
+Fuchserenmoos/
+Geugelhusenmoos
 
 La torbiera è situata nei Comuni di Entlebuch LU/Sarnen OW.
 La torbiera è situata nei Comuni di Entlebuch LU/Alpnach OW.
@@ -1126,21 +1111,38 @@ La torbiera è situata nei Comuni di Entlebuch LU/Alpnach OW.
 9
 
 451.32
+408
+409
+410
+411
+412
+414
+415
+416
+417
+432
+435
+436
+437
+443
+448
+449
+450
+451
+452
+453
+455
+457
+464
+470
+471
+473
+495
+938
+939
 
 Protezione della natura e del paesaggio
 
-N.
-
-Località
-
-Comune(i)
-
-406
-407
-
-Tuetenseeli
-Fuchserenmoos/
-Geugelhusenmoos
 Mettilimoos
 Östlich Brandchnubel
 Tällenmoos
@@ -1175,12 +1177,6 @@ Guntlishütten
 Bründlen
 Südlich Grön
 Tällenmoos im Hilferental
-
-Menznau
-Entlebuch
-
-1991
-1991
 
 Entlebuch
 Flühli, Schüpfheim
@@ -1266,37 +1262,9 @@ Bürglen
 1991
 2003
 
-408
-409
-410
-411
-412
-414
-415
-416
-417
-432
-435
-436
-437
-443
-448
-449
-450
-451
-452
-453
-455
-457
-464
-470
-471
-473
-495
-938
-939
+Einsiedeln, Rothenthurm21
 
-Iscrizione Revisione
+1991
 
 Cantone di Uri
 249
@@ -1304,7 +1272,6 @@ Cantone di Uri
 251
 438
 700
-10
 
 Urnerboden
 Berg beim Göscheneralpsee
@@ -1312,20 +1279,20 @@ Rüti am Arnisee
 Fulensee
 Unter Wängi
 
-451.32
-
-Ordinanza sulle torbiere alte
-
-N.
-
-Località
-
-Comune(i)
-
-Iscrizione Revisione
-
 Cantone di Svitto
 303
+21
+
+10
+
+Altmatt-Biberbrugg
+
+La torbiera è situata nei Comuni di Einsiedeln, Rothenthurm SZ/Oberägeri ZG.
+
+451.32
+
+O sulle torbiere alte
+
 304
 305
 306
@@ -1345,7 +1312,6 @@ Cantone di Svitto
 446
 454
 
-Altmatt-Biberbrugg
 Schwantenau
 Breitried
 Hessenmoos
@@ -1365,7 +1331,6 @@ Platten
 Inner und Usser Schnabel
 Teufböni
 
-Einsiedeln, Rothenthurm21
 Einsiedeln
 Einsiedeln, Unteriberg
 Einsiedeln
@@ -1385,7 +1350,6 @@ Unteriberg
 Schwyz
 Morschach
 
-1991
 1991
 1991
 1991
@@ -1436,11 +1400,23 @@ Sarnen
 Sarnen
 Sarnen
 Sarnen
+Sarnen
+Sarnen
 
 1991
 1991
 1991
 1991
+1991
+1991
+1991
+1991
+1991
+
+Sarnen
+Sarnen
+Sarnen
+
 1991
 1991
 1991
@@ -1463,7 +1439,11 @@ Cantone di Obvaldo
 269
 270
 271
-21
+272
+273
+274
+275
+276
 22
 
 Aelggäu
@@ -1485,36 +1465,58 @@ Schwendi Kaltbad
 Unteres Schlierental
 Hüenergütsch
 Riedboden bei Zischlig
-
-2003
-
-2003
-2003
-
-La torbiera è situata nei Comuni di Einsiedeln, Rothenthurm SZ/Oberägeri ZG.
-La torbiera è situata nei Comuni di Sarnen OW/Entlebuch LU.
-
-11
-
-451.32
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)
-
-272
-273
-
 Fangboden
 Obere Schluecht/Untere
 Schluecht
 Teilenboden
 Wengli
 Häsiseggboden
+
+2003
+
+2003
+2003
+
+La torbiera è situata nei Comuni di Sarnen OW/Entlebuch LU.
+
+11
+
+451.32
+277
+278
+279
+280
+281
+282
+283
+284
+285
+286
+287
+288
+289
+290
+291
+292
+293
+295
+360
+361
+461
+462
+465
+466
+467
+474
+931
+932
+933
+935
+936
+937
+
+Protezione della natura e del paesaggio
+
 Meiengraben
 Zwischen Horweli und
 der Grossen Schliere
@@ -1550,21 +1552,9 @@ Riedzöpf
 Rormettlen
 Rorwald
 
-Sarnen
-Sarnen
-
-1991
-1991
-
-Sarnen
-Sarnen
-Sarnen
 Alpnach
 Alpnach
 
-1991
-1991
-1991
 1991
 1991
 
@@ -1632,61 +1622,17 @@ Giswil
 1991
 1991
 
-274
-275
-276
-277
-278
-279
-280
-281
-282
-283
-284
-285
-286
-287
-288
-289
-290
-291
-292
-293
-295
-360
-361
-461
-462
-465
-466
-467
-474
-931
-932
-933
-935
-936
-937
+Stans
+Hergiswil
+Emmetten
+Emmetten
+Dallenwil
 
-23
-
-12
-
-La torbiera è situata nei Comuni di Alpnach OW/Entlebuch LU.
-
-Iscrizione Revisione
-
-451.32
-
-Ordinanza sulle torbiere alte
-
-N.
-
-Località
-
-Comune(i)
-
-Iscrizione Revisione
+1991
+1991
+1991
+1991
+1991
 
 Cantone di Nidvaldo
 107
@@ -1701,27 +1647,47 @@ Scheidegg im Choltal
 Seeliboden im Choltal
 Dürrenboden
 
-Stans
-Hergiswil
-Emmetten
-Emmetten
-Dallenwil
+Cantone di Glarona
+245
+246
 
-1991
-1991
-1991
-1991
-1991
-
-Oberurnen
+Gross Moos im Schwendital Oberurnen
+Boggenberg
 Näfels, Oberurnen
+
+23
+
+La torbiera è situata nei Comuni di Alpnach OW/Entlebuch LU.
+
+12
+
+1991
+1991
+
+451.32
+
+O sulle torbiere alte
+
+247
+248
+422
+427
+441
+492
+
+Etzelhüsli
+Grotzenbüel (Braunwald)
+Garichti
+Matt oberhalb Stausee
+Garichti
+Mürtschen
+Längriet
+
 Haslen
 Braunwald
 Schwanden
 Schwanden
 
-1991
-1991
 1991
 1991
 1991
@@ -1775,92 +1741,6 @@ Menzingen
 2003
 1991
 
-Cantone di Glarona
-245
-246
-247
-248
-422
-427
-441
-492
-
-Gross Moos im Schwendital
-Boggenberg
-Etzelhüsli
-Grotzenbüel (Braunwald)
-Garichti
-Matt oberhalb Stausee
-Garichti
-Mürtschen
-Längriet
-
-Cantone di Zugo
-118
-170
-171
-172
-173
-174
-175
-176
-177
-178
-179
-189
-190
-191
-303
-369
-530
-
-24
-25
-
-Häglimoos
-Eigenried/Birchried/Kellersforen/Früebüelmoos
-Vorderer Geissboden
-Zigermoos
-Chnoden/Heumoos
-Im Fang
-Moor zwischen Büel und
-Blattwald
-Egelsee
-Chälenmoor
-Blimoos
-Chäsgaden
-Brämenegg/Furen
-Moore beim
-Chlausechappeli
-Breitried
-Altmatt-Biberbrugg
-Wissenbach
-Tännlimoos/HintercherMoos/Muserholz
-
-La torbiera è situata nei Comuni di Steinhausen ZG/Kappel am Albis, Knonau ZH.
-La torbiera è situata nei Comuni di Oberägeri ZG/Einsiedeln, Rothenthurm SZ.
-
-13
-
-451.32
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)
-
-531
-
-Moor nördlich Schwandegg/
-Twärfallen
-Neugrundmoor/Würzgarten
-Moor im Hürital
-Tubenloch/Hünggi
-Schindellegi
-
 Menzingen
 
 1991
@@ -1881,6 +1761,144 @@ Marsens, Sâles
 
 Sâles (Gruyère), Vaulruz
 Saint-Martin26
+
+1991
+1991
+
+Cantone di Zugo
+118
+170
+171
+172
+173
+174
+175
+176
+177
+178
+179
+189
+190
+191
+303
+369
+530
+531
+532
+533
+540
+573
+
+Häglimoos
+Eigenried/Birchried/Kellersforen/Früebüelmoos
+Vorderer Geissboden
+Zigermoos
+Chnoden/Heumoos
+Im Fang
+Moor zwischen Büel und
+Blattwald
+Egelsee
+Chälenmoor
+Blimoos
+Chäsgaden
+Brämenegg/Furen
+Moore beim
+Chlausechappeli
+Breitried
+Altmatt-Biberbrugg
+Wissenbach
+Tännlimoos/HintercherMoos/Muserholz
+Moor nördlich Schwandegg/
+Twärfallen
+Neugrundmoor/Würzgarten
+Moor im Hürital
+Tubenloch/Hünggi
+Schindellegi
+
+Cantone di Friburgo
+58
+59
+60
+24
+25
+26
+
+Les Gurles/Les Communs
+de Maules
+Les Mosses-Rosez
+Les Mosses de la Rogivue
+
+La torbiera è situata nei Comuni di Steinhausen ZG/Kappel am Albis, Knonau ZH.
+La torbiera è situata nei Comuni di Oberägeri ZG/Einsiedeln, Rothenthurm SZ.
+La torbiera è situata nei Comuni di Saint-Martin FR/La Rogivue VD.
+
+13
+
+451.32
+61
+62
+63
+64
+65
+66
+67
+68
+69
+113
+126
+127
+128
+129
+130
+131
+327
+358
+359
+544
+545
+546
+547
+548
+555
+556
+570
+576
+
+Protezione della natura e del paesaggio
+
+Les Tourbières
+Les Grands Marais
+La Mosse d’en Bas
+Les Bouleyres
+Schwandholz
+Rotmoos
+La Tourbière d’Echarlens
+Entenmoos
+Düdingermoos
+Gros Mont
+Tourbière des Alpettes
+Niremont, Arête ouest
+Niremont, Arête nord
+Tourbière au sud-est de
+Fruence
+Dévin des Dailles
+Lac de Lussy
+Marais au nord du Petit
+Niremont
+Pré aux Oies
+Wusta
+Tourbières dans la forêt du
+Frachy
+Tourbière à l’ouest de la
+Joux d’Allière
+Tourbière au Pâquier dessus
+Pré Colard
+La Spielmannda/Untertierliberg
+Muschenegg
+Rigeli
+Petit Sauvage
+Moore am Schwyberg (Einzugsgebiet des Rotenbaches)
+
 Fiaugères, Porsel
 Les Ecasseys
 Le Crêt
@@ -1896,8 +1914,6 @@ Semsales
 Semsales
 Châtel-Saint-Denis
 
-1991
-1991
 1991
 1991
 1991
@@ -1943,124 +1959,88 @@ Cerniat
 
 Plasselb
 La Roche
-
-1991
-1991
-
-532
-533
-540
-573
-
-Iscrizione Revisione
-
-Cantone di Friburgo
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
-69
-113
-126
-127
-128
-129
-130
-131
-327
-358
-359
-544
-545
-546
-547
-548
-555
-556
-26
-
-14
-
-Les Gurles/Les Communs
-de Maules
-Les Mosses-Rosez
-Les Mosses de la Rogivue
-Les Tourbières
-Les Grands Marais
-La Mosse d’en Bas
-Les Bouleyres
-Schwandholz
-Rotmoos
-La Tourbière d’Echarlens
-Entenmoos
-Düdingermoos
-Gros Mont
-Tourbière des Alpettes
-Niremont, Arête ouest
-Niremont, Arête nord
-Tourbière au sud-est de
-Fruence
-Dévin des Dailles
-Lac de Lussy
-Marais au nord du Petit
-Niremont
-Pré aux Oies
-Wusta
-Tourbières dans la forêt du
-Frachy
-Tourbière à l’ouest de la
-Joux d’Allière
-Tourbière au Pâquier dessus
-Pré Colard
-La Spielmannda/Untertierliberg
-Muschenegg
-Rigeli
-
-La torbiera è situata nei Comuni di Saint-Martin FR/La Rogivue VD.
-
-2003
-2003
-
-451.32
-
-Ordinanza sulle torbiere alte
-
-N.
-
-Località
-
-Comune(i)
-
-570
-576
-
-Petit Sauvage
 Vaulruz
-Moore am Schwyberg (Ein- Plaffeien
-zugsgebiet des Rotenbaches)
-
-Iscrizione Revisione
+Plaffeien
 
 1991
 1991
+1991
+1991
 
-2003
+Aeschi27
+
+1991
 
 Cantone di Soletta
 76
 
 Chlepfimoos/Burgmoos
 
-Aeschi27
+Cantone di Basilea Città
+Nessuna torbiera
+Cantone di Basilea Campagna
+Nessuna torbiera
 
-1991
+27
+
+14
+
+La torbiera è situata nei Comuni di Aeschi SO/Niederönz, Oberönz BE.
+
+2003
+2003
+
+2003
+
+451.32
+
+O sulle torbiere alte
+
+Cantone di Sciaffusa
+Nessuna torbiera
+Cantone di Appenzello Esterno
+138
+139
+143
+144
+145
+146
+165
+166
+167
+168
+537
+580
+581
+582
+583
+592
+596
+597
+
+Moore auf dem Chräzerenpass
+Cholwald Schwägalp
+Forenmösli/Burketwald/
+Paradisli
+Bruggerenwald
+Stillert
+Potersalp
+Suruggen/Chellersegg
+Hofguetmoor
+Hirschberg
+Forenmoos/Schachenmoos
+Untere Fischeren
+Moor südöstlich
+Beldschwendi
+Guggenhalden
+Moor auf dem Schwarzenberg
+Moor nordwestlich
+Gisleren/Schönauwald
+Breitmoos
+Moore zwischen Alp Stöck
+und Gschwend
+Moor zwischen Telleren und
+Chli Langboden
 
 Hundwil28
 
@@ -2108,106 +2088,9 @@ Urnäsch
 1991
 1991
 
-Cantone di Basilea Città
-Nessuna torbiera
-Cantone di Basilea Campagna
-Nessuna torbiera
-Cantone di Sciaffusa
-Nessuna torbiera
-Cantone di Appenzello Esterno
-138
-139
-143
-144
-145
-146
-165
-166
-167
-168
-537
-580
-581
-582
-583
-592
-596
-
-27
-28
-29
-30
-
-Moore auf dem Chräzerenpass
-Cholwald Schwägalp
-Forenmösli/Burketwald/
-Paradisli
-Bruggerenwald
-Stillert
-Potersalp
-Suruggen/Chellersegg
-Hofguetmoor
-Hirschberg
-Forenmoos/Schachenmoos
-Untere Fischeren
-Moor südöstlich
-Beldschwendi
-Guggenhalden
-Moor auf dem Schwarzenberg
-Moor nordwestlich
-Gisleren/Schönauwald
-Breitmoos
-Moore zwischen Alp Stöck
-und Gschwend
-
-2003
-
-2003
-
-La torbiera è situata nei Comuni di Aeschi SO/Niederönz, Oberönz BE.
-La torbiera è situata nei Comuni di Hundwil AR/Krummenau SG.
-La torbiera è situata nei Comuni di Hundwil AR/Schwende AI.
-La torbiera è situata nei Comuni di Gais AR/Rüte AI.
-
-15
-
-451.32
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)
-
-597
-
-Moor zwischen Telleren und Urnäsch
-Chli Langboden
-
-Iscrizione Revisione
+Urnäsch
 
 1991
-
-Cantone di Appenzello Interno
-146
-163
-164
-167
-601
-602
-603
-604
-
-Potersalp
-Gontenmoos
-Helchen
-Hirschberg
-Nisplismoos
-Hütten
-Vordere Wartegg
-Löchli
 
 Schwende31
 Gonten
@@ -2226,6 +2109,131 @@ Gonten
 1991
 1991
 1991
+
+2003
+
+2003
+
+Cantone di Appenzello Interno
+146
+163
+164
+167
+601
+602
+603
+604
+
+28
+29
+30
+31
+32
+
+Potersalp
+Gontenmoos
+Helchen
+Hirschberg
+Nisplismoos
+Hütten
+Vordere Wartegg
+Löchli
+
+2003
+
+La torbiera è situata nei Comuni di Hundwil AR/Krummenau SG.
+La torbiera è situata nei Comuni di Hundwil AR/Schwende AI.
+La torbiera è situata nei Comuni di Gais AR/Rüte AI.
+La torbiera è situata nei Comuni di Schwende AI/Hundwil AR.
+La torbiera è situata nei Comuni di Rüte AI/Gais AR.
+
+15
+
+451.32
+
+Protezione della natura e del paesaggio
+
+Cantone di San Gallo
+134
+135
+136
+137
+138
+140
+141
+142
+147
+148
+149
+150
+151
+152
+153
+154
+155
+156
+157
+158
+159
+160
+161
+162
+169
+244
+252
+375
+423
+424
+425
+426
+428
+440
+33
+34
+
+16
+
+Bergwis
+Hudelmoos
+Moore auf dem Rickenpass
+Unter Hüttenbüel
+Moore auf dem
+Chräzerenpass (Schwarzegg,
+Lauchriet, Witiriet)
+Gruen/Neuhüttli
+Bilchenriet/
+Unterwald/Schiltmoos
+Lütisalp
+Chelen/Allmeindswald/
+Bendelried
+Salomonstempel
+Moore auf der Wolzenalp
+(Hännis/Allmen/Rietbach)
+Gamperfin/Turbenriet/Tischenriet/Gapels
+Hirzenbäder/Sommerweid
+Schönenboden/
+Sommerigchopf
+Aelpli/Eggenriet
+Schwendiseen
+Gubelspitz
+Feldmoos
+Dreihütten/Gamplüt
+Eggweid auf dem Ricken
+Hinter Höhi/Bönisriet/
+Stöcklerriet
+Altstofel
+Grossriet/Arvenbüel
+Munzenriet
+Rotmoos
+Prodriet
+Madils
+Westlich Längenegg
+Chapfensee
+Märzental
+Schwarzsee
+Rietlichopf im Murgtal
+Unter Murgsee
+Nüchenstöck
 
 Oberbüren
 Muolen33
@@ -2273,7 +2281,37 @@ Rieden
 Nesslau
 Wildhaus
 Ernetschwil
+Amden
 
+1991
+1991
+1991
+1991
+1991
+1991
+1991
+
+Amden
+Amden
+Wildhaus
+Degersheim
+Flums
+Flums, Quarten
+Amden
+Mels
+Mels
+Quarten
+Quarten
+Quarten
+Quarten
+
+1991
+1991
+1991
+1991
+1991
+1991
+2003
 1991
 1991
 1991
@@ -2283,95 +2321,35 @@ Ernetschwil
 
 2003
 
-Cantone di San Gallo
-134
-135
-136
-137
-138
-140
-141
-142
-147
-148
-149
-150
-151
-152
-153
-154
-155
-156
-157
-158
-31
-32
-33
-34
-
-16
-
-Bergwis
-Hudelmoos
-Moore auf dem Rickenpass
-Unter Hüttenbüel
-Moore auf dem
-Chräzerenpass (Schwarzegg,
-Lauchriet, Witiriet)
-Gruen/Neuhüttli
-Bilchenriet/
-Unterwald/Schiltmoos
-Lütisalp
-Chelen/Allmeindswald/
-Bendelried
-Salomonstempel
-Moore auf der Wolzenalp
-(Hännis/Allmen/Rietbach)
-Gamperfin/Turbenriet/Tischenriet/Gapels
-Hirzenbäder/Sommerweid
-Schönenboden/
-Sommerigchopf
-Aelpli/Eggenriet
-Schwendiseen
-Gubelspitz
-Feldmoos
-Dreihütten/Gamplüt
-Eggweid auf dem Ricken
-
 2003
 
-La torbiera è situata nei Comuni di Schwende AI/Hundwil AR.
-La torbiera è situata nei Comuni di Rüte AI/Gais AR.
 La torbiera è situata nei Comuni di Muolen SG/Amriswil, Sitterdorf, Zihlschlacht, TG.
 La torbiera è situata nei Comuni di Krummenau SG/Hundwil AR.
 
 451.32
 
-Ordinanza sulle torbiere alte
+O sulle torbiere alte
 
-N.
+442
+456
+459
+536
+538
+539
+578
+579
+584
+585
+586
+587
+588
+589
+590
+591
+593
+594
+595
 
-Località
-
-Comune(i)
-
-159
-
-Hinter Höhi/Bönisriet/
-Stöcklerriet
-Altstofel
-Grossriet/Arvenbüel
-Munzenriet
-Rotmoos
-Prodriet
-Madils
-Westlich Längenegg
-Chapfensee
-Märzental
-Schwarzsee
-Rietlichopf im Murgtal
-Unter Murgsee
-Nüchenstöck
 Naserina
 Tobelwald/Guetental
 Obersäss
@@ -2394,23 +2372,6 @@ Unterloch /Grundlosen
 Moore nördlich Guggeien
 Ober Bad
 
-Amden
-
-1991
-
-Amden
-Amden
-Wildhaus
-Degersheim
-Flums
-Flums, Quarten
-Amden
-Mels
-Mels
-Quarten
-Quarten
-Quarten
-Quarten
 Quarten
 Quarten
 Vilters-Wangs
@@ -2423,19 +2384,6 @@ Krummenau
 Krummenau
 Krummenau
 
-1991
-1991
-1991
-1991
-1991
-1991
-2003
-1991
-1991
-1991
-1991
-1991
-1991
 1991
 1991
 1991
@@ -2476,125 +2424,6 @@ Celerina/Schlarigna
 Celerina/Schlarigna
 Celerina/Schlarigna
 Disentis/Mustér
-
-1991
-1991
-1991
-1991
-1991
-1991
-
-160
-161
-162
-169
-244
-252
-375
-423
-424
-425
-426
-428
-440
-442
-456
-459
-536
-538
-539
-578
-579
-584
-585
-586
-587
-588
-589
-590
-591
-593
-594
-595
-
-Iscrizione Revisione
-
-2003
-
-Cantone dei Grigioni
-89
-90
-91
-92
-93
-216
-
-Grossweid bei Laret
-Mauntschas
-Stazer Wald
-Lej da Staz
-Plaun da las Mujas
-Caischavedra
-
-17
-
-451.32
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)
-
-217
-218
-219
-220
-221
-222
-223
-224
-225
-226
-
-Palius (Val Mutschnengia)
-Alp Nadels
-Tgiern Grond
-Ufem Sand
-Riederen
-Affeier/Pifal
-Suossa
-Lagh Doss
-Bosch de San Remo
-Sass de la Golp
-(Lucomagno)
-Pian Casuleta
-Pian di Scignan
-Rongg
-Choma Sur
-Pè d’Munt/Pradè
-God Surlej
-Bosch de la Furcela
-Passo del Maloja/
-Aira da la Palza
-Lai Neir
-Paleis
-Usserberg
-Heidsee
-Sporz Davains
-Schwarzsee bei Arosa
-Fulried am Stelserberg
-Clavadeler Berg
-Horn bei Tratza
-Choma Suot – Palüd Chapè
-Zwischen Malojapass und
-Val da Pila (Malojariegel)
-Plansena (Val da Camp)
-Kristalloch
-Pascumier See/Bischolsee
-
 Medel (Lucmagn)
 Trun
 Trun
@@ -2616,6 +2445,12 @@ Mesocco
 1991
 1991
 1991
+1991
+1991
+1991
+1991
+1991
+1991
 
 Mesocco
 Castaneda
@@ -2623,8 +2458,6 @@ Furna, Jenaz
 Celerina/Schlarigna
 Samedan
 St. Moritz, Silvaplana
-Stampa
-Stampa
 
 1991
 1991
@@ -2632,6 +2465,116 @@ Stampa
 1991
 1991
 1991
+
+Cantone dei Grigioni
+89
+90
+91
+92
+93
+216
+217
+218
+219
+220
+221
+222
+223
+224
+225
+226
+227
+228
+229
+230
+231
+232
+
+Grossweid bei Laret
+Mauntschas
+Stazer Wald
+Lej da Staz
+Plaun da las Mujas
+Caischavedra
+Palius (Val Mutschnengia)
+Alp Nadels
+Tgiern Grond
+Ufem Sand
+Riederen
+Affeier/Pifal
+Suossa
+Lagh Doss
+Bosch de San Remo
+Sass de la Golp
+(Lucomagno)
+Pian Casuleta
+Pian di Scignan
+Rongg
+Choma Sur
+Pè d’Munt/Pradè
+God Surlej
+
+17
+
+451.32
+233
+234
+235
+236
+237
+238
+239
+240
+241
+242
+243
+253
+255
+421
+476
+478
+480
+481
+483
+486
+488
+499
+917
+921
+
+Protezione della natura e del paesaggio
+
+Bosch de la Furcela
+Passo del Maloja/
+Aira da la Palza
+Lai Neir
+Paleis
+Usserberg
+Heidsee
+Sporz Davains
+Schwarzsee bei Arosa
+Fulried am Stelserberg
+Clavadeler Berg
+Horn bei Tratza
+Choma Suot – Palüd Chapè
+Zwischen Malojapass und
+Val da Pila (Malojariegel)
+Plansena (Val da Camp)
+Kristalloch
+Pascumier See/Bischolsee
+Caritsch
+Nursera
+Son Roc
+Muotta da Güvè
+Plustorna
+Alp de Mem – Bosch
+Mosghé
+Alp Flix
+Lai Nair
+
+Stampa
+Stampa
+
 1991
 1991
 
@@ -2686,70 +2629,6 @@ Tarasp
 1991
 1991
 
-227
-228
-229
-230
-231
-232
-233
-234
-235
-236
-237
-238
-239
-240
-241
-242
-243
-253
-255
-421
-476
-478
-480
-481
-483
-486
-488
-499
-917
-921
-
-18
-
-Caritsch
-Nursera
-Son Roc
-Muotta da Güvè
-Plustorna
-Alp de Mem – Bosch
-Mosghé
-Alp Flix
-Lai Nair
-
-Iscrizione Revisione
-
-451.32
-
-Ordinanza sulle torbiere alte
-
-N.
-
-Località
-
-Comune(i)
-
-Iscrizione Revisione
-
-Cantone di Argovia
-82
-83
-
-Taumoos
-Fischbacher Moos
-
 Niederrohrdorf
 Fischbach-Göslikon
 
@@ -2769,6 +2648,78 @@ Dalpe, Faido
 Airolo
 Quinto
 Airolo
+
+1991
+1991
+1991
+1991
+1991
+1991
+
+Cantone di Argovia
+82
+83
+
+Taumoos
+Fischbacher Moos
+
+Cantone di Turgovia
+133
+135
+
+Barchetsee
+Hudelmoos
+
+Cantone Ticino
+94
+95
+96
+202
+204
+205
+35
+
+18
+
+Cadagno di fuori
+Bedrina
+Bolle di Piana Selva
+Pian Secco
+Mottone di Garzonera
+Piano della Bolla
+
+La torbiera è situata nei Comuni di Amriswil, Sitterdorf, Zihlschlacht TG/Muolen SG.
+
+451.32
+
+O sulle torbiere alte
+
+206
+207
+208
+209
+210
+211
+212
+213
+214
+215
+458
+702
+
+Vél (Gribbio)
+Piano sopra Visletto
+Gola di Lago
+Pian Segna
+Bolle di Pianazzora
+Alpe di Sceng
+Vall’Ambròsa
+Campra di là
+Pian Segno
+Frodalera
+Erbagni
+Pièi Bachei
+
 Chironico
 Bignasco, Cevio
 Camignolo, Capriasca
@@ -2793,12 +2744,6 @@ Vergeletto
 1991
 1991
 1991
-1991
-1991
-1991
-1991
-1991
-1991
 2003
 
 Sainte-Croix
@@ -2817,75 +2762,9 @@ Le Lieu
 1991
 1991
 
-Le Chenit
-Le Chenit
-Le Chenit
-
-1991
-1991
-1991
-
-Cantone di Turgovia
-133
-135
-
-Barchetsee
-Hudelmoos
-
-Cantone Ticino
-94
-95
-96
-202
-204
-205
-206
-207
-208
-209
-210
-211
-212
-213
-214
-215
-458
-702
-
-Cadagno di fuori
-Bedrina
-Bolle di Piana Selva
-Pian Secco
-Mottone di Garzonera
-Piano della Bolla
-Vél (Gribbio)
-Piano sopra Visletto
-Gola di Lago
-Pian Segna
-Bolle di Pianazzora
-Alpe di Sceng
-Vall’Ambròsa
-Campra di là
-Pian Segno
-Frodalera
-Erbagni
-Pièi Bachei
-
-2003
-
-Cantone di Vaud
-22
-23
-24
-25
-26
-27
-28
 29
 30
 31
-
-35
 
 Mouille de la Vraconne
 Mouille au Sayet
@@ -2899,19 +2778,13 @@ Pontet
 Derrière la Côte, sud-est
 Derrière la Côte, sud-ouest
 
-La torbiera è situata nei Comuni di Amriswil, Sitterdorf, Zihlschlacht TG/Muolen SG.
+Le Chenit
+Le Chenit
+Le Chenit
 
-19
-
-451.32
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)
+1991
+1991
+1991
 
 32
 33
@@ -2966,12 +2839,6 @@ Les Tenasses
 Tourbière à l’est de la
 Lécherette
 Communs des Mosses, est
-Communs des Mosses, ouest
-Tourbière de Pra Cornet
-Col des Mosses
-Tourbière sous les Plans
-Bois des Cent Toises
-Sèche de Gimel
 
 Le Chenit
 Le Chenit
@@ -2991,6 +2858,48 @@ Blonay,
 Saint-Légier-La Chiésaz
 Château-d’Oex
 Ormont-Dessous
+
+1991
+
+2003
+
+Cantone di Vaud
+22
+23
+24
+25
+26
+27
+28
+
+551
+36
+
+2003
+
+1991
+
+La torbiera è situata nei Comuni di La Rogivue VD/Saint-Martin FR.
+
+19
+
+451.32
+552
+553
+554
+569
+600
+701
+
+Protezione della natura e del paesaggio
+
+Communs des Mosses, ouest
+Tourbière de Pra Cornet
+Col des Mosses
+Tourbière sous les Plans
+Bois des Cent Toises
+Sèche de Gimel
+
 Ormont-Dessous
 Château-d’Oex
 Ormont-Dessous
@@ -2998,7 +2907,6 @@ Château-d’Oex
 Arzier
 Le Chenit
 
-1991
 1991
 1991
 1991
@@ -3033,17 +2941,30 @@ Noiraigue
 1991
 1991
 
-551
-552
-553
-554
-569
-600
-701
-
-Iscrizione Revisione
+Brot-Plamboz, Les
+Ponts-de-Martel, Travers
 
 1991
+
+2003
+
+La Chaux-du-Milieu,
+Le Cerneux-Péquignot
+La Brévine
+La Brévine
+Dombresson
+
+1991
+
+2003
+
+1991
+1991
+1991
+
+2003
+
+2003
 
 Cantone del Vallese
 86
@@ -3077,28 +2998,6 @@ Vers le Maix Rochat
 
 Les Sagnes-Rouges
 
-36
-
-20
-
-La torbiera è situata nei Comuni di La Rogivue VD/Saint-Martin FR.
-
-2003
-
-1991
-
-2003
-
-451.32
-
-Ordinanza sulle torbiere alte
-
-N.
-
-Località
-
-Comune(i)
-
 15
 
 Vallée des Ponts-de-Martel,
@@ -3111,29 +3010,6 @@ Rond Buisson
 Le Marais de la Joux
 du Plâne
 Les Saignolis
-
-Brot-Plamboz, Les
-Ponts-de-Martel, Travers
-
-1991
-
-2003
-
-La Chaux-du-Milieu,
-Le Cerneux-Péquignot
-La Brévine
-La Brévine
-Dombresson
-
-1991
-
-2003
-
-1991
-1991
-1991
-
-2003
 
 16
 17
@@ -3148,6 +3024,8 @@ Dombresson
 57
 568
 575
+
+20
 
 La Chaux-de-Fonds,
 Le Locle, Les Brenets,
@@ -3167,7 +3045,7 @@ Marais de Pouillerel/
 La Chaux-de-Fonds
 Marais Jean Colard
 
-Iscrizione Revisione
+1991
 
 1991 2003/
 2007
@@ -3181,6 +3059,10 @@ Iscrizione Revisione
 1991
 
 2003
+
+451.32
+
+O sulle torbiere alte
 
 Cantone di Ginevra
 Nessuna torbiera
@@ -3204,6 +3086,12 @@ Tourbières de Chanteraine
 Creux de l’Epral
 Tourbière à l’ouest de
 Prédame
+Derrière les Embreux
+Forêt du Péché
+Les Royes
+Tourbière à l’est des Neufs
+Prés
+La Couaye
 
 4
 5
@@ -3213,6 +3101,11 @@ Prédame
 9
 21
 43
+44
+45
+46
+599
+605
 
 37
 38
@@ -3243,38 +3136,6 @@ Les Genevez
 1991
 1991
 
-1991
-1991
-
-La torbiera è situata nei Comuni di Le Bémont, Montfaucon, Saignelégier JU/Tramelan
-BE.
-La torbiera è situata nei Comuni di La Chaux-des-Breuleux, Saignelégier JU/Tramelan,
-Mont Tramelan BE.
-
-21
-
-451.32
-
-Protezione della natura e del paesaggio
-
-N.
-
-Località
-
-Comune(i)
-
-44
-45
-46
-599
-
-Derrière les Embreux
-Forêt du Péché
-Les Royes
-Tourbière à l’est des Neufs
-Prés
-La Couaye
-
 Lajoux
 Le Bémont
 Le Bémont, Saignelégier
@@ -3289,15 +3150,19 @@ Lajoux
 
 1991
 
-605
+1991
+1991
 
-22
+La torbiera è situata nei Comuni di Le Bémont, Montfaucon, Saignelégier JU/Tramelan
+BE.
+La torbiera è situata nei Comuni di La Chaux-des-Breuleux, Saignelégier JU/Tramelan,
+Mont Tramelan BE.
 
-Iscrizione Revisione
+21
 
 451.32
 
-Ordinanza sulle torbiere alte
+Protezione della natura e del paesaggio
 
 Allegato 239
 (art. 2)
@@ -3307,15 +3172,9 @@ di importanza nazionale
 
 39
 
+22
+
 Il testo del presente allegato e le sue modifiche, non è pubblicato nè nella RU, nè nella RS
 (vedi RU 1991 270, 2003 709, 2007 2565). Conformemente all’art. 2 cpv. 2, può essere
 consultato presso l’Ufficio federale dell’ambiente (UFAM), 3003 Berna e presso i
 Cantoni.
-
-23
-
-451.32
-
-24
-
-Protezione della natura e del paesaggio
