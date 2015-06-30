@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/594"
 title: "Verordnung vom 27. August 2008 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr (EDTpV)"
 short: "EDTpV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20130101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/594/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-594-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ aus Drittstaaten im Luftverkehr
 916.443.13
 
 (EDTpV)
-vom 27. August 2008 (Stand am 1. Januar 2013)
+vom 27. August 2008 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 37 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -39,7 +39,7 @@ Art. 2
 Begriffe
 
 Es gelten die Begriffsbestimmungen der Verordnung vom 18. April 20074 über die
-Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten.
+Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten (EDAV).
 Art. 3
 
 Geltungsbereich
@@ -84,14 +84,14 @@ SR 916.443.10
 
 916.443.13
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2 Das Eidgenössische Departement des Innern (EDI)5 bezeichnet die Lebensmittel
 mit einem Anteil von Lebensmitteln tierischer Herkunft und die weiteren Stoffe, die
 Träger von Seuchenerregern sein können.
-3 Soweit diese Verordnung keine besondere Regelung enthält, ist die Verordnung
+3 Soweit diese Verordnung keine besondere Regelung enthält, ist die EDAV6 an-
 
-vom 18. April 20076 über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten anwendbar.
+wendbar.
 4 Diese Verordnung gilt mit Ausnahme von Artikel 13 nicht für die Ein- und Durch-
 
 fuhr von Lebensmitteln tierischer Herkunft in Bordbuffets.
@@ -142,23 +142,25 @@ müssen die Ladungsmanifeste der Luftfahrzeuge, die Luftfrachtbriefe und
 weitere Dokumente dem grenztierärztlichen Dienst auf Verlangen in Papierform und
 elektronisch zur Verfügung stellen.
 
-3 Die
+3 Die Flughafenhalter melden dem Bundesamt für Lebensmittelsicherheit und Vete-
 
-Flughafenhalter melden dem Bundesamt für Veterinärwesen (BVET) die
-beauftragten Abfertigungsunternehmen und weisen diese auf die Verpflichtungen
-nach den Absätzen 1 und 2 hin.
+rinärwesen (BLV)7 die beauftragten Abfertigungsunternehmen und weisen diese auf
+die Verpflichtungen nach den Absätzen 1 und 2 hin.
 
 5
 
 6
+7
 
 2
 
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 SR 916.443.10
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr. V
 
 Art. 6
 
@@ -187,9 +189,9 @@ befördert werden
 grenztierärztlichen Dienst an einer zugelassenen Grenzkontrollstelle vorzulegen.
 bevor sie die Zollanmeldung im Rahmen des Zollveranlagungsverfahrens einreicht.
 2 Die Pflicht zur Voranmeldung nach Artikel 4 Absatz 1 Buchstabe a entfällt.
-3 Das BVET kann zur Sicherung des Transports und der Zwischenlagerung Auf-
+3 Das BLV kann zur Sicherung des Transports und der Zwischenlagerung Auflagen
+erlassen.
 
-lagen erlassen.
 Art. 8
 
 Ein- und Durchfuhren mit besonderen Auflagen
@@ -231,11 +233,11 @@ erfolgt.
 
 916.443.13
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 3 Sendungen mit Bestimmungsort in Mitgliedstaaten der Europäischen Union sind
 
-im T1-Verfahren nach Artikel 2 Ziffer 2 des Übereinkommens vom 20. Mai 19877
+im T1-Verfahren nach Artikel 2 Ziffer 2 des Übereinkommens vom 20. Mai 19878
 über ein gemeinsames Versandverfahren zu befördern.
 4 Der
 
@@ -264,10 +266,10 @@ Bestimmungsbetriebe für Einfuhren mit besonderen Auflagen
 1 Bestimmungsbetriebe für Sendungen nach Artikel 8 Absatz 1 Buchstabe a müssen
 
 über eine Bewilligung der zuständigen kantonalen Behörden verfügen.
-2 Die kantonalen Behörden melden die bewilligten Betriebe dem BVET.
-3 Das BVET veröffentlicht eine Liste der bewilligten Betriebe und übermittelt sie
+2 Die kantonalen Behörden melden die bewilligten Betriebe dem BLV.
+3 Das BLV veröffentlicht eine Liste der bewilligten Betriebe und übermittelt sie der
 
-der Europäischen Kommission.
+Europäischen Kommission.
 4 Der
 
 Bestimmungsbetrieb hat der zuständigen kantonalen Stelle innerhalb von
@@ -279,7 +281,7 @@ Dienst das Eintreffen der Sendung zu melden.
 die Bewilligung entziehen und geeignete Sanktionen verhängen.
 6 Die kantonale Stelle informiert:
 
-7
+8
 
 4
 
@@ -295,12 +297,12 @@ innerhalb von 15 Arbeitstagen die zuständige Zollstelle per E-Mail oder Fax
 
 SR 0.631.242.04
 
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr. V
 
 916.443.13
 
 2. Abschnitt: Einfuhr
-Art. 108
+Art. 109
 
 Einfuhrbedingungen
 
@@ -308,7 +310,7 @@ Einfuhrbedingungen
 
 aus Betrieben stammen, die von der Europäischen Gemeinschaft zugelassen sind,
 wenn diese ein Zulassungsverfahren nach den Bestimmungen des Tierseuchen- oder
-Lebensmittelrechts verlangt. Das BVET veröffentlicht das Verzeichnis der zugelassenen Staaten und Betriebe im Internet9.
+Lebensmittelrechts verlangt. Das BLV veröffentlicht das Verzeichnis der zugelassenen Staaten und Betriebe im Internet10.
 2 Die Tierprodukte, die für den menschlichen Verzehr bestimmt sind, müssen aus
 
 Staaten stammen, die für die entsprechende Lebensmittelkategorie über ein von der
@@ -339,37 +341,36 @@ die genehmigten nationalen Rückstandsuntersuchungsprogramme.
 
 6 Betreffen die Erlasse oder die Änderungen von Erlassen nach Absatz 5 technische
 
-Einzelheiten von untergeordneter Bedeutung, so können die Fundstellen vom BVET
+Einzelheiten von untergeordneter Bedeutung, so können die Fundstellen vom BLV
 veröffentlicht werden.
 7 Voranmeldungen der Sendungen müssen nach Artikel 25 Absätze 1–3 erfolgen.
 
-Art. 1110
+Art. 1111
 
 Fleisch, Fleischzubereitungen und Fleischerzeugnisse aus Staaten
 ohne Verbot von Hormonen als Leistungsförderern
 
-1 Aus Staaten, in denen für die Verwendung von Hormonen bei der Produktion von
+1 Aus Staaten, in denen für die Verwendung von Hormonen als Leistungsförderern
 
-Fleisch kein dem Verbot nach Artikel 2 Absatz 3 Buchstabe a der Landwirtschaftlichen Deklarationsverordnung vom 26. November 200311 (LDV) gleichwertiges
-gesetzliches Produktionsverbot gilt, darf Fleisch nach Artikel 1 Absatz 1 Buchstabe a LDV nur eingeführt werden, wenn:
+bei der Produktion von Fleisch kein dem Verbot nach Artikel 2 Absatz 4 Buchstabe a Ziffer 1 der Landwirtschaftlichen Deklarationsverordnung vom 26. November
 
-8
 9
 10
 11
 
 AS 2008 4869
-www.bvet.admin.ch/ein_ausfuhr/?lang=de
+www.blv.admin.ch > Themen > Internationales > Einfuhr
 Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
 (AS 2009 1569).
-SR 916.51
 
 5
 
 916.443.13
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
+200312 (LDV) gleichwertiges gesetzliches Produktionsverbot gilt, darf Fleisch nach
+Artikel 1 Absatz 1 Buchstabe a LDV nur eingeführt werden, wenn:13
 a.
 
 es sich um Rindfleisch der Zolltarifnummern 0201.2091, 0202.2091,
@@ -383,7 +384,7 @@ abgegeben wird; und
 c.
 
 die Importeure und ihre Abnehmer gegenüber der Zollverwaltung die Einhaltung von Buchstabe b und der Absätze 4–6 mit einer Verwendungsverpflichtung garantieren; das Verfahren und die Kontrollen richten sich
-sinngemäss nach den Artikeln 2 Buchstabe c, 6–8 und 23–25 der Zollerleichterungsverordnung des EFD vom 4. April 200712.
+sinngemäss nach den Artikeln 2 Buchstabe c, 6–8 und 23–25 der Zollerleichterungsverordnung des EFD vom 4. April 200714.
 
 2 Das Fleisch darf ausschliesslich über die Grenzkontrollstellen Zürich-Flughafen
 
@@ -406,8 +407,8 @@ Einzelhandelsbetrieben direkt an die Konsumentinnen und Konsumenten abgegeben
 werden.
 7 Teile und Abschnitte, die nicht nach den Absätzen 5 und 6 verwendet werden,
 
-müssen gestützt auf die Verordnung vom 25. Mai 201113 über die Entsorgung von
-tierischen Nebenprodukten (VTNP) als Material der Kategorie 3 entsorgt werden.14
+müssen gestützt auf die Verordnung vom 25. Mai 201115 über die Entsorgung von
+tierischen Nebenprodukten (VTNP) als Material der Kategorie 3 entsorgt werden.16
 8 Fleisch, das nach Absatz 1 eingeführt wurde, darf nicht in Mitgliedstaaten der
 
 Europäischen Union verbracht werden.
@@ -416,27 +417,30 @@ Europäischen Union verbracht werden.
 Gemeinschaft anerkannte Bescheinigung beiliegt.
 10 Fleischzubereitungen und Fleischerzeugnisse aus Staaten, in denen für die Ver-
 
-wendung von Hormonen bei der Produktion von Fleisch kein dem Verbot nach
-Artikel 2 Absatz 3 Buchstabe a LDV gleichwertiges gesetzliches Produktionsverbot
-gilt, dürfen nur eingeführt werden, wenn der Sendung eine von der Europäischen
-Gemeinschaft anerkannte Bescheinigung beiliegt.
-
+wendung von Hormonen als Leistungsförderern bei der Produktion von Fleisch kein
+dem Verbot nach Artikel 2 Absatz 4 Buchstabe a Ziffer 1 LDV gleichwertiges
 12
 13
 14
+15
+16
 
 6
 
+SR 916.51
+Fassung gemäss Ziff. II der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1827).
 SR 631.012
 SR 916.441.22
 Fassung gemäss Anhang 8 Ziff. II 7 der V vom 25. Mai 2011 über die Entsorgung von
 tierischen Nebenprodukten, in Kraft seit 1. Juli 2011 (AS 2011 2699).
 
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
-
-Art. 12
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr. V
 
 916.443.13
+
+gesetzliches Produktionsverbot gilt, dürfen nur eingeführt werden, wenn der Sendung eine von der Europäischen Union anerkannte Bescheinigung beiliegt.17
+Art. 12
 
 Wiedereinfuhr zurückgewiesener Sendungen
 
@@ -467,20 +471,19 @@ Lebensmittel von Bordbuffets
 tierischer Herkunft, die zur Verpflegung des Personals oder der
 Reisenden in Luftfahrzeugen im grenzüberschreitenden Verkehr bestimmt sind,
 sowie Lebensmittelabfälle müssen mit dem gleichen Luftfahrzeug weiterbefördert
-oder nach Artikel 13 VTNP15 entsorgt werden.
+oder nach Artikel 13 VTNP18 entsorgt werden.
 
 2 Die Kontrolle der Einhaltung der Vorschriften gemäss VTNP liegt bei den zustän-
 
 digen kantonalen Vollzugsbehörden.
-3 Die Bordbuffetbetriebe übermitteln dem BVET ein Dossier, in dem die vom Kan-
+3 Die Bordbuffetbetriebe übermitteln dem BLV ein Dossier, in dem die vom Kanton
 
-ton akzeptierten Entsorgungswege festgehalten sind. Änderungen der im Dossier
-festgehaltenen Abläufe sind dem BVET unverzüglich mitzuteilen.
+akzeptierten Entsorgungswege festgehalten sind. Änderungen der im Dossier festgehaltenen Abläufe sind dem BLV unverzüglich mitzuteilen.
 Art. 14
 
 Mustersendungen, Proben für Untersuchungen
 
-1 Das BVET kann für die Einfuhr von Tierprodukten, die den Anforderungen nach
+1 Das BLV kann für die Einfuhr von Tierprodukten, die den Anforderungen nach
 
 Artikel 10 nicht entsprechen, eine Bewilligung mit Auflagen erteilen, wenn die
 Tierprodukte:
@@ -496,24 +499,24 @@ für besondere Studien oder Analysen vorgesehen sind.
 
 der Bewilligung festgelegten zugeführt werden. Ihre Verwendung zur menschlichen
 Ernährung ist verboten.
-3 Das BVET legt nach Rücksprache mit der zuständigen kantonalen Behörde die
+17
+18
 
-Bedingungen für die Wiederausfuhr in einen Drittstaat oder für die Entsorgung nach
-den Bestimmungen der VTNP16 fest.
-
-15
-16
-
+Fassung gemäss Ziff. II der V vom 20. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1827).
 SR 916.441.22. Siehe heute: Art. 21.
-SR 916.441.22
 
 7
 
 916.443.13
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
-4 Das BVET informiert die zuständigen kantonalen Behörden über erteilte Bewil-
+3 Das BLV legt nach Rücksprache mit der zuständigen kantonalen Behörde die
+
+Bedingungen für die Wiederausfuhr in einen Drittstaat oder für die Entsorgung nach
+den Bestimmungen der VTNP19 fest.
+4 Das BLV informiert die zuständigen kantonalen Behörden über erteilte Bewil-
 
 ligungen. Die kantonalen Behörden überwachen die Einhaltung der Auflagen.
 Art. 15
@@ -522,8 +525,8 @@ Einfuhr im Reiseverkehr
 
 1 Das EDI legt die Einfuhrbedingungen für Tierprodukte aus Drittstaaten im Reise-
 
-verkehr fest.17
-2 Das BVET sorgt für die Information der Reisenden.
+verkehr fest.20
+2 Das BLV sorgt für die Information der Reisenden.
 
 Art. 16
 
@@ -560,24 +563,26 @@ und diesem zur Kontrolle vorgewiesen werden.
 6 Sie dürfen auf dem Flughafen nicht über die von der Zollverwaltung bezeichneten
 
 Grenzen verbracht werden.
+
+19
+20
+
+8
+
+SR 916.441.22
+Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
+(AS 2009 1569).
+
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr. V
+
+916.443.13
+
 7 Überschreitet die Umladezeit zwölf Stunden, so hat das anmeldepflichtige Abferti-
 
 gungsunternehmen dies dem grenztierärztlichen Dienst nach dessen Vorgaben
 unverzüglich mitzuteilen. Verbleibt die Sendung länger als 48 Stunden auf dem
 Flughafen, so hat eine zweite Mitteilung zu erfolgen.
-
-17
-
-8
-
-Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
-(AS 2009 1569).
-
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
-
 Art. 18
-
-916.443.13
 
 Sendungen via Mitgliedstaaten der Europäischen Union
 in einen Drittstaat
@@ -603,7 +608,7 @@ sich die anmeldepflichtige Person verpflichtet, die Sendung bei einer Zurückwei
 c.
 
 erforderlichenfalls eine Bescheinigung mit tierseuchenrechtlichen Garantien
-vorliegt; das BVET veröffentlicht die notwendigen Bescheinigungen im Internet.
+vorliegt; das BLV veröffentlicht die notwendigen Bescheinigungen im Internet.
 
 4 Die Sendungen müssen dem grenztierärztlichen Dienst nicht zur physischen Kon-
 
@@ -638,26 +643,23 @@ dass die Sendung geteilt oder umgeladen wird; und
 b.
 
 unter Zollüberwachung stehen.
+9
 
+916.443.13
 Art. 19
+
+Landwirtschaftliche Produktion
 
 Sendungen direkt in einen Drittstaat
 
 1 Für Sendungen aus Drittstaaten, die vom Einfuhrgebiet aus direkt in einen Dritt-
 
 staat weiterbefördert werden, gilt Artikel 18 Absätze 1 und 3–6.
+2 Das BLV legt in einer technischen Weisung fest, wie die Voranmeldung für solche
 
-9
+Sendungen zu erfolgen hat.
 
-916.443.13
-
-Landwirtschaft
-
-2 Das BVET legt in einer technischen Weisung fest, wie die Voranmeldung für
-
-solche Sendungen zu erfolgen hat.
-
-4. Abschnitt:18
+4. Abschnitt:21
 Zolllager, Zollfreilager sowie Betreiber, die im Seeverkehr eingesetzte
 Beförderungsmittel direkt mit Bordverpflegung versorgen
 Art. 20
@@ -669,7 +671,7 @@ grenztierärztlichen Dienst in den zollrechtlich freien Verkehr überführt werd
 2 Für Sendungen, die zur Einlagerung in eine Freizone, ein Freilager oder ein Zoll-
 
 lager in einem Mitgliedstaat der Europäischen Union bestimmt sind, gilt Artikel 12
-der Richtlinie 97/78/EG des Rates vom 18. Dezember 199719 zur Festlegung von
+der Richtlinie 97/78/EG des Rates vom 18. Dezember 199722 zur Festlegung von
 Grundregeln für die Veterinärkontrollen von aus Drittländern in die Gemeinschaft
 eingeführten Erzeugnissen.
 3 Für Sendungen, die für einen nach Artikel 13 Absatz 1 Buchstabe a der Richtlinie
@@ -687,16 +689,15 @@ Grenztierärztliche Kontrolle
 Abfertigungsunternehmen müssen die Sendungen von Tierprodukten dem
 grenztierärztlichen Dienst an dem von diesem bezeichneten Ort zur Kontrolle vorweisen.
 
-2 Das BVET kann für die Einfuhr von Tierprodukten in Übereinstimmung mit der
+2 Das BLV kann für die Einfuhr von Tierprodukten in Übereinstimmung mit der
 
-Entscheidung 94/360/EG20 die Häufigkeit der physischen Kontrollen reduzieren.
+Entscheidung 94/360/EG23 die Häufigkeit der physischen Kontrollen reduzieren.
 3 Sendungen, die den Einfuhr- oder Durchfuhrbestimmungen entsprechen, werden
 
 vom grenztierärztlichen Dienst freigegeben.
-
-18
-19
-20
+21
+22
+23
 
 10
 
@@ -707,7 +708,7 @@ Entscheidung 94/360/EG der Kommission vom 20. Mai 1994 betreffend die Verringeru
 der Kontrollhäufigkeit bei bestimmten Erzeugnissendungen aus Drittländern gemäss der
 Richtlinie 90/675/EWG des Rates, ABl. L 158 vom 25.6.1994, S. 41.
 
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr. V
 
 Art. 22
 
@@ -785,7 +786,7 @@ werden.
 916.443.13
 Art. 25
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 GVDE
 
@@ -793,11 +794,11 @@ GVDE
 
 tierärztlichen Dienst kontrolliert werden muss, vollständig auszufüllen. Teil 1 ist von
 der anmeldepflichtigen Person elektronisch via Traces auszufüllen, die weiteren
-Teile sind vom grenztierärztlichen Dienst auszufüllen. Für Sendungen nach Artikel 19 Absatz 1 muss das GVDE nicht ausgefüllt werden.21
+Teile sind vom grenztierärztlichen Dienst auszufüllen. Für Sendungen nach Artikel 19 Absatz 1 muss das GVDE nicht ausgefüllt werden.24
 2 Für Fische und Fischereierzeugnisse, die für Privatpersonen ausschliesslich zum
 
 Eigengebrauch bestimmt sind, kann Teil 1 des GVDE in Papierform ausgefüllt
-werden, sofern das Nettogewicht der Sendung höchstens 30 kg beträgt.22
+werden, sofern das Nettogewicht der Sendung höchstens 30 kg beträgt.25
 3 Die anmeldepflichtige Person übermittelt dem grenztierärztlichen Dienst Teil 1 des
 
 GVDE vor der Ankunft der Sendung per Fax. Die Übermittlung gilt als Voranmeldung.
@@ -834,13 +835,13 @@ Art. 26
 
 Kontrolle von Wild
 
-Nicht enthäutetes Haarwild und Wildgeflügel im Gefieder müssen im Bestimmungsbetrieb nach den Bestimmungen der Verordnung vom 23. November 200523
+Nicht enthäutetes Haarwild und Wildgeflügel im Gefieder müssen im Bestimmungsbetrieb nach den Bestimmungen der Verordnung vom 23. November 200526
 über das Schlachten und die Fleischkontrolle im Rahmen der Selbstkontrolle und
 amtlich überwacht werden.
 
-21
-22
-23
+24
+25
+26
 
 12
 
@@ -848,7 +849,7 @@ Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 20
 Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2863).
 SR 817.190
 
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr. V
 
 Art. 27
 
@@ -858,13 +859,11 @@ Kontrollen durch die Zollstelle
 
 1 Stellen die Zollstellen Sendungen nach den Artikeln 15 und 16 fest, die den Be-
 
-stimmungen von Anhang 4 der EDAV-Kontrollverordnung vom 16. Mai 200724
-nicht entsprechen, so ziehen sie diese Sendungen ein.25
-2 Das
+stimmungen von Anhang 4 der EDAV-Kontrollverordnung vom 16. Mai 200727
+nicht entsprechen, so ziehen sie diese Sendungen ein.28
+2 Das BLV organisiert die Entsorgung der eingezogenen Sendungen nach den Best-
 
-BVET organisiert die Entsorgung der eingezogenen Sendungen nach den
-Bestimmungen der VTNP26.27
-
+immungen der VTNP29.30
 Art. 28
 
 Tierprodukte im Gewahrsam der Zollstelle
@@ -902,17 +901,17 @@ welcher eine Sendung das Einfuhrgebiet oder die Europäische Union in einen Drit
 der grenztierärztliche Dienst Anhaltspunkte dafür, dass eine Sendung das
 Einfuhrgebiet oder das Gebiet der Europäischen Union nicht innerhalb der vorgeschriebenen Fristen verlassen hat, so informiert er die Zollverwaltung. Diese führt
 weitere Abklärungen durch. Kann die Ausfuhr aus dem Einfuhrgebiet oder das
-Verlassen der Europäischen Union nicht belegt werden, so informiert das BVET die
+Verlassen der Europäischen Union nicht belegt werden, so informiert das BLV die
 Mitgliedstaaten der Europäischen Union, durch die der Transport führen sollte.
 
 3 Trifft bei den Kontrollbehörden eine Meldung einer Grenzkontrollstelle der Euro-
 
 päischen Union über eine für das Einfuhrgebiet bestimmte Sendung ein, so bestätigen ihr die Kontrollbehörden die Ankunft der Sendung und den Kontrollbefund.
 
-24
-25
-26
 27
+28
+29
+30
 
 SR 916.443.106
 Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
@@ -926,7 +925,7 @@ Fassung gemäss Ziff. I der V vom 8. April 2009, in Kraft seit 1. Mai 2009
 916.443.13
 Art. 30
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Sendungen mit Mängeln
 
@@ -1001,7 +1000,7 @@ Behandlung
 
 14
 
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr. V
 
 916.443.13
 
@@ -1059,14 +1058,14 @@ Art. 37
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. April 200728 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr wird aufgehoben.
+Die Verordnung vom 18. April 200731 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr wird aufgehoben.
 Art. 38
 
 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang 2 geregelt.
 
-28
+31
 
 [AS 2007 2755, 2008 2275 Ziff. II 5]
 
@@ -1075,7 +1074,7 @@ Die Änderung bisherigen Rechts wird im Anhang 2 geregelt.
 916.443.13
 Art. 39
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Inkrafttreten
 
@@ -1083,12 +1082,12 @@ Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 
 16
 
-Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
+Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr. V
 
 916.443.13
-Anhang 129
+Anhang 132
 
-29
+32
 
 Aufgehoben durch Ziff. II der V vom 8. April 2009, mit Wirkung seit 1. Mai 2009
 (AS 2009 1569).
@@ -1097,15 +1096,15 @@ Aufgehoben durch Ziff. II der V vom 8. April 2009, mit Wirkung seit 1. Mai 2009
 
 916.443.13
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anhang 2
 (Art. 38)
 
 Änderung bisherigen Rechts
-…30
+…33
 
-30
+33
 
 18
 
