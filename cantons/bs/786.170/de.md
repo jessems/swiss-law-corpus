@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "786.170"
 title: "Gebührentarif der IWB Industrielle Werke Basel betreffend die Entgegennahme von Abfällen zur Verbrennung in der Kehrichtverwertungsanlage (KVA)"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.170/versions/2353/show_as_json"
+version: "2015-07-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/786.170/versions/3506/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gebührentarif der IWB Industrielle Werke Basel betreffend die Entgegennahme von Abfällen zur Verbrennung in der Kehrichtverwertungsanlage (KVA)[^1]
 
-Vom 30. März 2012 (Stand 1. Januar 2013)
+Vom 30. März 2012 (Stand 1. Juli 2015)
 
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
@@ -33,11 +33,11 @@ beschliesst:
 
 <sup>1</sup> Für die Abfälle, die der Kehrichtverwertungsanlage (KVA) Basel zur Verbrennung übergeben werden, gelten die Tarifstufen gemäss den folgenden Absätzen 2 bis 6 (exkl. MWSt.).
 
-<sup>2</sup> Der Tarif der Stufe I beträgt CHF 120 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per Bahn angeliefert werden, sofern es sich um Siedlungsabfälle handelt, die von Gemeinden oder Abfallzweckverbänden angeliefert werden, oder um Abfälle von Betrieben, die mit den IWB eine mehrjährige Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben und ein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können.
+<sup>2</sup> Der Tarif der Stufe I beträgt CHF 110 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per Bahn angeliefert werden, sofern es sich um Siedlungsabfälle handelt, die von Gemeinden oder Abfallzweckverbänden angeliefert werden, oder um Abfälle von Betrieben, die mit den IWB eine mehrjährige Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben und ein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können. \*
 
-<sup>3</sup> Der Tarif der Stufe II beträgt CHF 145 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per LKW angeliefert werden, sofern es sich um Siedlungsabfälle handelt, die von Gemeinden oder Abfallzweckverbänden angeliefert werden, oder um Abfälle von Betrieben, die mit den IWB eine mehrjährige Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben und ein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können.
+<sup>3</sup> Der Tarif der Stufe II beträgt CHF 135 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per LKW angeliefert werden, sofern es sich um Siedlungsabfälle handelt, die von Gemeinden oder Abfallzweckverbänden angeliefert werden, oder um Abfälle von Betrieben, die mit den IWB eine mehrjährige Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben und ein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können. \*
 
-<sup>4</sup> Der Tarif der Stufe III beträgt CHF 160 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per LKW angeliefert werden, sofern es sich um Abfälle von Betrieben handelt, die mit den IWB keine Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben oder kein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können.
+<sup>4</sup> Der Tarif der Stufe III beträgt CHF 150 pro Tonne. Er gilt für brennbare Abfälle, die in der KVA keine besondere Behandlung erfordern und die per LKW angeliefert werden, sofern es sich um Abfälle von Betrieben handelt, die mit den IWB keine Vereinbarung zur Lieferung von Abfällen an die KVA Basel abgeschlossen haben oder kein vom Amt für Umwelt und Energie des Kantons Basel-Stadt anerkanntes Abfallkonzept vorweisen können. \*
 
 <sup>5</sup> Der Tarif der Stufe IV beträgt CHF 225 pro Tonne. Er gilt für Abfälle, die eine besondere Behandlung erfordern, schlecht brennen oder die Anlage übermässig abnutzen, sofern es sich handelt um a) sperrige Abfälle, die für eine einwandfreie Verbrennung zerkleinert werden müssen, b) die einmalige Annahme von Abfällen mit übermässigem Wertstoffanteil, c) um Sonderabfälle mit einem geringen Schadstoffanteil oder d) Handablad. Bei Handablad beträgt der Minimaltarif CHF 80 pro Lieferung.
 
@@ -61,7 +61,7 @@ beschliesst:
 
 <sup>1</sup> Die IWB können für vorsortierte Abfälle aus privaten Abfallsortieranlagen und für heizwertreiche Abfälle als Brennstoffersatz die Verbrennungspreise flexibel festlegen. Sie berücksichtigen dabei die Bereitschaft der Anlieferer zu längerfristiger vertraglicher Bindung und die Höhe der zu erwartenden Abfalllieferungen. Die Preisgestaltung erfolgt marktkonform in Anlehnung an die Tarifstufe II gemäss § 2.
 
-Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2013 wirksam.
+Der Gebührentarif ist zu publizieren. Er wird per 1. Juli 2015 wirksam.
 
 KB 07.07.2012
 
@@ -70,12 +70,18 @@ KB 07.07.2012
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 30.03.2012 | 01.01.2013 | Erlass | Erstfassung | KB 07.07.2012 |
+| 17.04.2015 | 01.07.2015 | § 2 Abs. 2 | geändert | KB 04.07.2015 |
+| 17.04.2015 | 01.07.2015 | § 2 Abs. 3 | geändert | KB 04.07.2015 |
+| 17.04.2015 | 01.07.2015 | § 2 Abs. 4 | geändert | KB 04.07.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.03.2012 | 01.01.2013 | Erstfassung | KB 07.07.2012 |
+| § 2 Abs. 2 | 17.04.2015 | 01.07.2015 | geändert | KB 04.07.2015 |
+| § 2 Abs. 3 | 17.04.2015 | 01.07.2015 | geändert | KB 04.07.2015 |
+| § 2 Abs. 4 | 17.04.2015 | 01.07.2015 | geändert | KB 04.07.2015 |
 
 [^1]: Vom Regierungsrat genehmigt am 3. 7. 2012.
 [^2]: SG 772.300.
