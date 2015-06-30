@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.10"
 title: "Verordnung über die Verteilung der Direktionen"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/17655/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/17659/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4074"
 format: "pdf"
 ---
@@ -15,15 +15,14 @@ format: "pdf"
 
 Verordnung
 über die Verteilung der Direktionen
-Vom 11. Juni 2013 (Stand 1. Juli 2013)
-
+Vom 11. Juni 2013 (Stand 1. Juli 2015)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 10 des Verwaltungsorganisationsgesetzes vom 6. Juni 19831),
 beschliesst:
 § 1
 Zuteilung
 1
-Die Direktionen des Regierungsrates werden den Mitgliedern des Regierungsrates für die Amtsdauer 1. Juli 2013 bis 30. Juni 2015 wie folgt zugeteilt:
+Die Direktionen des Regierungsrates werden den Mitgliedern des Regierungsrates für die Amtsdauer 1. Juli 2015 bis 30. Juni 2019 wie folgt zugeteilt: *
 a.
 Finanz- und Kirchendirektion
 1.
@@ -46,12 +45,10 @@ d.
 Sicherheitsdirektion
 1.
 Vorsteher: Isaac Reber
-2.
-Stellvertreter: Urs Wüthrich-Pelloli
+2. * Stellvertreterin: Monica Gschwind
 e.
 Bildungs-, Kultur- und Sportdirektion
-1.
-Vorsteher: Urs Wüthrich-Pelloli
+1. * Vorsteherin: Monica Gschwind
 2.
 Stellvertreterin: Sabine Pegoraro
 § 2
@@ -60,7 +57,7 @@ Aufhebung bisherigen Rechts
 Die Verordnung vom 19. April 20112) über die Verteilung der Direktionen wird
 aufgehoben.
 
-1) SGS 140, GS 28.436
+1) GS 28.436, SGS 140
 2) SGS 140.10, GS 37.486
 
 * Änderungstabellen am Schluss des Erlasses
@@ -105,6 +102,36 @@ Erstfassung
 
 GS 38.0145
 
+10.02.2015
+
+01.07.2015
+
+§ 1 Abs. 1
+
+geändert
+
+GS 2015.009
+
+10.02.2015
+
+01.07.2015
+
+§ 1 Abs. 1, lit. d., 2.
+
+geändert
+
+GS 2015.009
+
+10.02.2015
+
+01.07.2015
+
+§ 1 Abs. 1, lit. e., 1.
+
+geändert
+
+GS 2015.009
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0145
@@ -133,6 +160,36 @@ Erlass
 Erstfassung
 
 GS 38.0145
+
+§ 1 Abs. 1
+
+10.02.2015
+
+01.07.2015
+
+geändert
+
+GS 2015.009
+
+§ 1 Abs. 1, lit. d., 2.
+
+10.02.2015
+
+01.07.2015
+
+geändert
+
+GS 2015.009
+
+§ 1 Abs. 1, lit. e., 1.
+
+10.02.2015
+
+01.07.2015
+
+geändert
+
+GS 2015.009
 
 * Änderungstabellen am Schluss des Erlasses
 
