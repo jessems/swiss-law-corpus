@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.15"
 title: "Règlement de l'établissement de Curabilis"
 lang: "fr"
-version: "2014-06-18"
-source: "https://www.lexfind.ch/tolv/180238/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/180239/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31950"
 format: "pdf"
 ---
@@ -95,7 +95,8 @@ Art. 11 Autorité de placement et conditions d'admission
 2 Le service de l'application des peines et mesures est l'autorité de placement du canton de Genève.
 3 Le directeur de Curabilis décide des admissions. Il peut notamment s'appuyer sur l'appréciation interdisciplinaire des professionnels de l'établissement.
 
-4 L'admission et le maintien du placement sont subordonnés à l’adhésion de la personne détenue au programme thérapeutique et plus généralement aux progrès réalisés.
+4 Les possibilités d'adhésion de la personne détenue au programme thérapeutique sont prises en considération lors de la décision d'admission, tout comme les progrès réalisés en lien
+avec cette adhésion pour le maintien du placement.(2)
 Art. 12 Ordre de mise en détention
 1 Nul ne peut être placé dans les unités de mesures s'il ne fait pas l'objet d'un ordre de mise en détention pénale délivré par l'autorité compétente.
 2 Lors de l'entrée d'une personne, une copie de l'ordre de mise en détention est remise au directeur de Curabilis.
@@ -147,7 +148,7 @@ Art. 21 Fin de l'hospitalisation
 2 Le patient peut en tout temps demander la fin de son hospitalisation. S'agissant des patients placés à des fins d'assistance ou de traitement, les dispositions des articles 426 et
 suivants du code civil suisse s'appliquent.
 3 Si, au moment de la sortie, le patient fait toujours l'objet d'un ordre de mise en détention ou d'une décision de placement, il est transféré, en principe dans l'établissement de détention
-de provenance.
+de provenance. Il ne peut rester placé à l'unité hospitalière de psychiatrie pénitentiaire.(2)
 4 Selon la décision de l'autorité compétente, il peut être placé dans un autre établissement de détention ou dans un établissement psychiatrique public.
 Art. 22 Fin de la détention pendant l'hospitalisation
 1 Lorsqu'un patient fait l'objet d'une libération et s'il n'est pas détenu pour une autre cause, il est transféré, dans les meilleurs délais, dans un autre établissement psychiatrique public si
@@ -173,8 +174,8 @@ Art. 25 Autorités de placement et conditions particulières d'admission
 Art. 26 Ordre de mise en détention
 1 Nul ne peut être placé dans l'unité de sociothérapie s'il ne fait pas l'objet d'un ordre de mise en détention pénale délivré par l'autorité compétente.
 2 Lors de l'entrée d'une personne, une copie de l'ordre de mise en détention est remise au directeur de Curabilis.
-3 Le directeur de Curabilis, sous sa responsabilité, fait tenir à jour un registre des ordres de mise en détention.
 
+3 Le directeur de Curabilis, sous sa responsabilité, fait tenir à jour un registre des ordres de mise en détention.
 Art. 27 Plan d'exécution de la sanction pénale ou à titre anticipé
 Le directeur de Curabilis, en collaboration avec les intervenants compétents, élabore avec la personne détenue un plan d'exécution de la sanction pénale et le soumet à l’autorité
 compétente pour approbation, tout comme les bilans effectués dans le cadre de l'actualisation dudit plan.
@@ -247,12 +248,12 @@ Art. 41 Prise en charge sociothérapeutique
 3 Les frais de la prise en charge sociothérapeutique sont inclus dans le prix de pension concordataire.
 Art. 42 Prise en charge somatique
 1 Sur demande, la personne détenue bénéficie d'une prise en charge somatique au sein des Hôpitaux universitaires de Genève. Le libre choix du médecin traitant est exclu.
-2 Curabilis bénéficie des services d'une unité mobile du service de médecine pénitentiaire des Hôpitaux universitaires de Genève.
+2 Curabilis bénéficie des services d'une unité mobile du service de médecine et de psychiatrie pénitentiaires des Hôpitaux universitaires de Genève. (2)
 3 En cas d'urgence ou de nécessité, la personne détenue peut être transférée dans les différents services d’urgence des Hôpitaux universitaires de Genève ou dans l'unité cellulaire
 hospitalière.
+
 4 Lorsqu'elle consomme des médicaments, la personne détenue en informe le personnel soignant. A son admission, les médicaments sont remis au personnel soignant. Celui-ci gère
 les soins et adapte leur contrôle en fonction de l'autonomie du patient dans la gestion de son traitement.
-
 Art. 43 Frais médicaux
 1 La prise en charge des frais médicaux est assurée conformément aux dispositions concordataires.
 2 Lorsque la personne détenue n'est pas en mesure de payer les frais liés au traitement non couverts par le droit fédéral, ceux-ci sont pris en charge par l’autorité de placement
@@ -332,9 +333,9 @@ désigné, en cas de doute quant à leur contenu.
 peuvent être limités par le directeur de Curabilis. Dans ce cas, il en informe l'autorité dont dépend la personne détenue.
 6 Pour le surplus, les modalités d'envoi et de réception de courrier et de colis sont prévues dans une directive interne.
 Art. 56 Téléphone
+
 1 La personne détenue peut téléphoner à ses frais au moyen des installations mises à disposition par Curabilis dans les limites fixées par le directeur de Curabilis. L'utilisation du
 téléphone portable est interdite.
-
 2 Toutes les conversations téléphoniques peuvent être enregistrées dans le respect de la législation applicable.
 3 En cas d'abus, lorsqu'une mise en danger de la sécurité ou de l'ordre est à craindre ou lorsqu'elles vont à l'encontre du but de l'exécution de la sanction pénale, les conversations
 téléphoniques peuvent être écoutées et l'usage du téléphone restreint par le directeur de Curabilis, dans le respect de la législation applicable. Dans ce cas, l'autorité dont dépend la
@@ -344,10 +345,10 @@ Art. 57 Journaux
 2 Pour de justes motifs, certaines publications peuvent être prohibées par le directeur de Curabilis, pour les personnes qui y sont placées. Dans ce cas, l'autorité de placement dont
 dépend la personne détenue en est informée.
 Art. 58 Appareils de radio et de télévision, instruments de musique et ordinateurs
-1 Sauf motifs particuliers, la personne détenue peut utiliser les appareils qui lui appartiennent, dans le respect des consignes techniques fixées par le directeur de Curabilis, à savoir :
-a) les appareils électroniques d'écoute et de vision;
+1 Sauf motifs particuliers, la personne détenue peut utiliser les appareils suivants, dans le respect des consignes techniques fixées par le directeur de Curabilis :
+a) des appareils électroniques d'écoute et de vision;
 b) un instrument de musique, sous réserve de l'accord du directeur de Curabilis;
-c) un ordinateur personnel, sur la base d'une autorisation préalable du directeur de Curabilis.
+c) un ordinateur, sous réserve de l'accord du directeur de Curabilis. (2)
 2 L'utilisation de ces appareils et instruments doit être conforme aux directives fixées par le directeur de Curabilis et compatible avec la prise en charge thérapeutique définie par le
 personnel médical ou sociothérapeutique.
 
@@ -381,11 +382,12 @@ la protection des données personnelles, du 5 octobre 2001.
 2 Le directeur de Curabilis édicte une directive précisant les modalités d'utilisation du système de vidéosurveillance et tient une liste des collaborateurs autorisés à visionner les
 enregistrements.
 Art. 66 Contrôles et fouilles
-1 Le directeur de Curabilis peut en tout temps faire fouiller la personne détenue (fouille corporelle superficielle), ses effets personnels et sa cellule ou sa chambre.
+1 Le directeur de Curabilis peut en tout temps faire fouiller la personne détenue (fouille corporelle superficielle), ses effets personnels et sa cellule ou sa chambre, ainsi qu'ordonner une
+inspection des locaux.(2)
 2 Les fouilles corporelles superficielles sont effectuées par un membre du personnel de surveillance du même sexe que la personne fouillée, dans une pièce séparée, en l’absence
 d’autres personnes, à moins que la sécurité ne l'exige.
-3 La personne soupçonnée d’abuser d’alcool ou de stupéfiants peut être soumise à des prises d’urine ou des contrôles de l’haleine. Ces contrôles sont effectués par un médecin expert
-externe aux Hôpitaux universitaires de Genève.
+3 La personne soupçonnée d'abuser d'alcool ou de stupéfiants peut être soumise à des prises d'urine ou des contrôles de l'haleine. Ces contrôles sont effectués par un membre de la
+direction de Curabilis ou du personnel de surveillance. (2)
 4 Dans le cadre de la législation applicable, le directeur de Curabilis peut contraindre une personne détenue à se soumettre à un contrôle médical, dans l'intérêt de celle-ci, des autres
 personnes détenues et du personnel. Ces contrôles sont effectués par un médecin expert externe aux Hôpitaux universitaires de Genève.
 5 La personne détenue soupçonnée de dissimuler des objets interdits dans son corps peut être soumise à un examen corporel par un médecin (fouille corporelle intime). Ces contrôles
@@ -416,10 +418,10 @@ k) le fait d’entretenir des contacts interdits avec des personnes codétenues 
 l) les abus dans le domaine des congés;
 m) le fait de troubler l'ordre ou la tranquillité dans le site ou les environs immédiats;
 n) d'une façon générale, le fait d'adopter un comportement contraire au but de Curabilis.
+
 2 La tentative, la complicité et l'instigation sont également punissables.
 3 La poursuite pénale est réservée.
 Art. 70 Sanctions disciplinaires
-
 1 Si une personne détenue enfreint le présent règlement ou contrevient au plan d'exécution de la sanction pénale, une sanction proportionnée à sa faute, ainsi qu'à la nature et à la
 gravité de l'infraction, lui est infligée.
 2 Il est tenu compte de l’état de santé de la personne détenue au moment de l’infraction disciplinaire.
@@ -438,7 +440,7 @@ d) les arrêts pour une durée maximale de 10 jours.
 10 Les sanctions sous forme d’arrêts sont exécutées dans les cellules prévues à cet effet. Ces dernières se trouvent dans les unités, à l’exception de l'unité hospitalière de psychiatrie
 pénitentiaire.
 Art. 71 Compétence
-1 Le directeur de Curabilis est compétent pour prononcer les sanctions.
+1 Le directeur de Curabilis et son suppléant en son absence sont compétents pour prononcer les sanctions. (2)
 2 Lorsqu'il existe un cas de récusation au sens de l'article 15 de la loi sur la procédure administrative, du 12 septembre 1985, le directeur général de l'office cantonal de la détention est
 compétent.
 
@@ -503,6 +505,7 @@ Autorités de placement et condition d'admission
 Ordre de mise en détention
 
 6 La personne placée dans l'établissement de Curabilis doit faire l'objet d'un ordre de mise en détention pénale délivré par l'autorité compétente.
+
 Plan d'exécution de la sanction pénale ou à titre anticipé
 
 7 Le directeur de Curabilis, en collaboration avec les intervenants compétents, élabore avec la personne détenue un plan d'exécution de la sanction pénale et le soumet à l'autorité
@@ -537,8 +540,11 @@ Entrée en vigueur
 26.03.2014
 
 25.06.2014
+24.06.2015
 
 18.06.2014
+01.07.2015
 
-Modification :
+Modifications:
 1. n. : 80
+2. n.t. : 11/4, 21/3, 42/2, 58/1, 66/1, 66/3, 71/1
