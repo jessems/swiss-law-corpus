@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.635"
 title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Master in Public Health an den Medizinischen Fakultäten der Universitäten Basel, Bern und Zürich"
 lang: "de"
-version: "2011-06-01"
-source: "https://zh.odat.ch/cc/415.635-073.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/415.635-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23816"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -160,7 +160,7 @@ Die Weiterbildungsstudierenden haben sich an einer der drei Universitäten gemä
 
 ###### § 16 Inhalt des Lehrangebots CAS
 
-<sup>1</sup> Der Abschluss CAS in Epidemiologie und Biostatistik wird verliehen, wenn die Pflichtmodule gemäss Kursausschreibung im Umfang von mindestens 12,5 ECTS-Punkten erfolgreich besucht sowie die Studiengebühren vollständig einbezahlt worden sind.
+<sup>1</sup> Der Abschluss CAS in Epidemiologie und Biostatistik wird verliehen, wenn die Pflichtmodule gemäss Kursausschreibung im Umfang von mindestens 13 ECTS-Punkten erfolgreich besucht sowie die Studiengebühren vollständig einbezahlt worden sind.[^2]
 
 <sup>2</sup> Die Abschlüsse CAS in Gesundheitsförderung und Prävention sowie CAS in Gesundheitssysteme werden verliehen, wenn die Pflichtmodule gemäss Kursausschreibung im Umfang von mindestens 10 ECTS-Punkten erfolgreich besucht sowie die Studiengebühren vollständig einbezahlt worden sind.
 
@@ -266,7 +266,7 @@ Alle Module werden kontinuierlich durch systematische Rückmeldungen und Auswert
 
 <sup>2</sup> Bei einem Wechsel des Studienganges ist das jeweils für den neu gewählten Studiengang festgelegte Studiengeld massgebend.
 
-<sup>3</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement[^2] der Trägeruniversität, an der die Konti geführt werden.
+<sup>3</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement[^3] der Trägeruniversität, an der die Konti geführt werden.
 
 ###### § 31 Studiengeld und Rücktritt CAS und DAS
 
@@ -308,4 +308,5 @@ Weiterbildungsstudierende des Masterstudiengangs, die ihr Studium vor 2008 aufge
 Die vorliegende Verordnung tritt per 1. Juni 2011 in Kraft. Es ersetzt das Reglement für das interuniversitäre Nachdiplomstudium Public Health der Universitäten Basel, Bern und Zürich vom Juni 1997. Dieses wird vier Jahre nach Inkrafttreten dieser Verordnung aufgehoben.
 
 [^1]: OS 66, 359; Begründung siehe ABl 2011, 943.
-[^2]: LS 415.112.
+[^2]: Fassung gemäss URB vom 7. April 2015 (OS 70, 233; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
+[^3]: LS 415.112.
