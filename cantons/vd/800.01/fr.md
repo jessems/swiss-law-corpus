@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/112684/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/112692/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
 
-Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.01.2015 (en vigueur)
+Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.07.2015 (en vigueur)
 
 LOI
 sur la santé publique
@@ -1441,6 +1441,12 @@ Le département renseigne les employeurs sur l'appréciation des diplômes ainsi
 connaissance.
 6
 Les articles 86 et 93 sont réservés.
+Art. 76a
+Limitation de la pratique à titre dépendant 31
+1
+Sur préavis de l'association professionnelle cantonale, le département peut décider, pour une durée maximale de trois ans
+renouvelable, de limiter par spécialité et/ou par région le nombre des médecins autorisés à pratiquer à titre dépendant au
+sens de l'article 76, alinéa 1.
 Art. 77
 Appellation 26
 1
@@ -1512,7 +1518,13 @@ Publicité 26
 1
 Les professionnels de la santé doivent s'abstenir de toute publicité qui n'est pas objective et ne répond pas à l'intérêt
 général. Cette publicité ne doit en outre ni importuner ni induire en erreur.
+
+Organisation de la santé en général
+
+800.01
+
 2
+
 Les professionnels de la santé sont autorisés à faire de la publicité dans la mesure nécessaire à leur fonctionnement et dans
 les limites définies par le Conseil d'Etat, après consultation des associations professionnelles concernées.
 3
@@ -1520,18 +1532,11 @@ les limites définies par le Conseil d'Etat, après consultation des association
 4
 Il est interdit de mentionner des appareils spéciaux ou des méthodes de traitement particulières sous réserve de l'accord du
 département.
-
-Organisation de la santé en général
-
-800.01
-
 5
-
 …
+6
 Toute forme de publicité est interdite aux personnes qui ne sont pas titulaires d'une autorisation de pratiquer à titre
 dépendant ou indépendant.
-6
-
 Art. 83
 Titre de spécialiste 26
 1
@@ -1600,6 +1605,11 @@ Autorisation d'exploiter
 1
 Le Conseil d'Etat détermine quelles sont les professions pour lesquelles les installations doivent faire l'objet d'une
 autorisation d'exploiter.
+
+800.01
+
+L. santé publique
+
 Art. 89
 Attributions du département 26
 1
@@ -1608,10 +1618,6 @@ afin de veiller au respect des dispositions de la présente loi et de ses règle
 2
 Il peut, par le médecin cantonal, procéder au contrôle nécessaire pour vérifier l'adéquation aux exigences de la santé
 publique et de la sécurité des patients.
-
-800.01
-
-L. santé publique
 
 SECTION II
 
@@ -1687,20 +1693,20 @@ Assistants 2, 4, 13, 26
 1
 L'assistant exerce à titre dépendant sous la responsabilité et la surveillance directe d'un médecin, d'un médecin-dentiste,
 d'un médecin-vétérinaire d'un pharmacien ou d'un chiropraticien autorisé à pratiquer.
+
+Organisation de la santé en général
+
+800.01
+
 2
+
 Le médecin, le médecin-dentiste, le médecin-vétérinaire, le pharmacien ou le chiropraticien qui désire s'adjoindre un
 assistant doit demander l'autorisation du département si l'assistant n'est pas porteur du diplôme fédéral, d'un diplôme jugé
 équivalent par le droit fédéral ou d'un diplôme d'une université suisse. Si l'assistant est porteur d'un tel diplôme,
 l'employeur informe le département de cet engagement.
 3
 L'assistant doit être porteur d'un diplôme cité à l'alinéa 2 ou d'un titre agréé par le département.
-
-Organisation de la santé en général
-
-800.01
-
 4
-
 La fonction d'assistant d'un médecin, d'un médecin-dentiste ou d'un médecin-vétérinaire autorisé à pratiquer a pour but
 d'assurer, dans le cadre d'un cabinet ou d'un établissement sanitaire, la formation postuniversitaire de l'intéressé et, à ce
 titre, elle ne peut revêtir qu'un caractère temporaire. La durée de l'autorisation est limitée aux besoins de la formation
@@ -3308,7 +3314,7 @@ Il est chargé de prendre toutes mesures pour assurer la transition entre la nou
 Entrée en vigueur : 01.01.1986.
 
 en vigueur
-Etat au 01.01.2015
+Etat au 01.07.2015
 
 Tableau des modifications ( LSP )
 
@@ -7352,9 +7358,8 @@ ev le 01.01.2015
 (RA/FAO 04.11.2014)
 Actes liés
 
-Cette loi a fait l'objet d'une requête à la Cour constitutionnelle le 14 juillet 2014 (FAO 22.07.2014), qui a été rejetée
-le 16 février 2015 (FAO 24.02.2015). Entrée en vigueur : 01.01.2015 à l'exception de l'article 76a nouveau dont l'entrée en vigueur sera ﬁxée
-ultérieurement
+Cette loi a fait l'objet d'une requête à la Cour constitutionnelle le 14 juillet 2014 (FAO 22.07.2014), qui a été
+le 16 février 2015 (FAO 24.02.2015). Entrée en vigueur : 01.01.2015 à l'exception de l'article 76a nouveau qui entre en vigueur le 01.07.2015
 Art.
 4
 
@@ -7407,6 +7412,8 @@ historique
 Modification
 
 historique
+
+rejetée
 
 15c
 
@@ -7527,7 +7534,7 @@ historique
 
 76a
 
-Inconnue
+01.07.2015
 
 78a
 91a
