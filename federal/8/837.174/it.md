@@ -4,8 +4,8 @@ sr: "837.174"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101"
 title: "Ordinanza del 3 marzo 1997 sulla previdenza professionale obbligatoria dei disoccupati"
 lang: "it"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20100601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20100601-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1101_1101_1101/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1101_1101_1101-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei disoccupati
 
 837.174
 
-del 3 marzo 1997 (Stato 1° giugno 2010)
+del 3 marzo 1997 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 22a capoverso 3 della legge del 25 giugno 19821 sull’assicurazione
@@ -23,6 +23,7 @@ contro la disoccupazione (LADI) e l’articolo 97 capoverso 1 della legge federa
 25 giugno 19822 sulla previdenza professionale per la vecchiaia, i superstiti e
 l’invalidità (LPP),
 ordina:
+
 Art. 1
 
 Persone assicurate
@@ -60,14 +61,14 @@ Principi per determinare il salario coordinato
 limite giornalieri). Per le persone parzialmente invalide ai sensi della legge federale
 del 19 giugno 19594 sull’assicurazione per l’invalidità, gli importi limite fissati negli
 articoli 2, 7 e 8 capoverso 1 LPP sono ridotti come segue:
-
 RU 1997 1101
 1
 RS 837.0
 2
 RS 831.40
 3
-Nuovo testo giusta il n. I dell’O del 22 feb. 2006 (RU 2006 739).
+Nuovo testo giusta il n. I dell’O del 22 feb. 2006, in vigore dal 1° mar. 2006
+(RU 2006 739).
 4
 RS 831.20
 
@@ -147,7 +148,7 @@ Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
 
-Previdenza professionale obbligatoria dei disoccupati
+Previdenza professionale obbligatoria dei disoccupati. O
 
 837.174
 
@@ -178,10 +179,10 @@ Art. 7
 Uscita dall’assicurazione obbligatoria dei disoccupati
 
 Per gli assicurati che escono dall’assicurazione obbligatoria dei disoccupati (art. 2
-cpv. 1bis LPP), il mantenimento della previdenza per i rischi morte e invalidità è possibile solo se essi:
+cpv. 1bis LPP12), il mantenimento della previdenza per i rischi morte e invalidità è possibile solo se essi:
 a.
 
-non sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2 capoverso 1 o non vi sottostanno di nuovo secondo il capoverso 1bis LPP o
+non sottostanno all’assicurazione obbligatoria ai sensi dell’articolo 2 capoverso 1 o non vi sottostanno di nuovo secondo il capoverso 1bis 13 LPP o
 
 b.
 
@@ -192,27 +193,27 @@ Art. 8
 
 Determinazione dell’aliquota di contribuzione
 
-1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione è del 2,5 per cento del
+1 Per i rischi di morte e di invalidità, l’aliquota di contribuzione è dell’1,5 per cento
 
-salario giornaliero coordinato.12
+del salario giornaliero coordinato.14
 2 L’istituto collettore controlla regolarmente se l’aliquota di contribuzione copra le
 
 spese e ne riferisce all’ufficio di compensazione dell’assicurazione contro la disoccupazione almeno una volta all’anno. Se è necessario adeguare l’aliquota di contribuzione in funzione dell’evoluzione del rischio, l’istituto collettore sottopone una
-proposta di adeguamento all’ufficio di compensazione dell’assicurazione contro la
-disoccupazione, a destinazione del Consiglio federale.13
 
 10
 11
 12
 13
+14
 
 Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
-Nuovo testo giusta il n. I dell’O del 19 dic. 2001 (RU 2002 202).
-Nuovo testo giusta il n. I dell’O del 19 mag. 2010, in vigore dal 1° giu. 2010
-(RU 2010 2177).
-Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
-(RU 1999 2551).
+Nuovo testo giusta il n. I dell’O del 19 dic. 2001, in vigore dal 1° gen. 2002
+(RU 2002 202).
+Ora: art. 2 cpv. 3 LPP.
+Ora: cpv. 3.
+Nuovo testo giusta il n. I dell’O del 27 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1663).
 
 3
 
@@ -220,10 +221,12 @@ Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 200
 
 Assicurazione contro la disoccupazione
 
+proposta di adeguamento all’ufficio di compensazione dell’assicurazione contro la
+disoccupazione, a destinazione del Consiglio federale.15
 3 La domanda di modifica dell’aliquota di contribuzione è presentata all’ufficio di
 
 compensazione dell’assicurazione contro la disoccupazione al più tardi tre mesi prima
-della data effettiva dell’adeguamento.14
+della data effettiva dell’adeguamento.16
 4 L’istituto collettore tiene una statistica sui rischi morte e invalidità dei disoccupati.
 
 Art. 9
@@ -249,9 +252,12 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
-14
+15
+16
 
 4
 
+Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
+(RU 1999 2551).
 Nuovo testo giusta il n. I dell’O del 15 set. 1999, in vigore dal 1° gen. 2000
 (RU 1999 2551).
