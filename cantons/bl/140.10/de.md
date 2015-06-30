@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.10"
 title: "Verordnung über die Verteilung der Direktionen"
 lang: "de"
-version: "2013-07-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.10/versions/1150/show_as_json"
+version: "2015-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.10/versions/2068/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4074"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Verteilung der Direktionen
 
-Vom 11.06.2013 (Stand 01.07.2013)
+Vom 11.06.2013 (Stand 01.07.2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -23,7 +23,7 @@ beschliesst:
 
 ###### § 1 Zuteilung
 
-<sup>1</sup> Die Direktionen des Regierungsrates werden den Mitgliedern des Regierungsrates für die Amtsdauer 1. Juli 2013 bis 30. Juni 2015 wie folgt zugeteilt:
+<sup>1</sup> Die Direktionen des Regierungsrates werden den Mitgliedern des Regierungsrates für die Amtsdauer 1. Juli 2015 bis 30. Juni 2019 wie folgt zugeteilt: \*
 
 - a. Finanz- und Kirchendirektion
   -  Vorsteher: Anton Lauber
@@ -36,9 +36,9 @@ beschliesst:
   -  Stellvertreter: Isaac Reber
 - d. Sicherheitsdirektion
   -  Vorsteher: Isaac Reber
-  -  Stellvertreter: Urs Wüthrich-Pelloli
+  -  Stellvertreterin: Monica Gschwind
 - e. Bildungs-, Kultur- und Sportdirektion
-  -  Vorsteher: Urs Wüthrich-Pelloli
+  -  Vorsteherin: Monica Gschwind
   -  Stellvertreterin: Sabine Pegoraro
 
 ###### § 2 Aufhebung bisherigen Rechts
@@ -56,12 +56,18 @@ GS 38.0145
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 11.06.2013 | 01.07.2013 | Erlass | Erstfassung | GS 38.0145 |
+| 10.02.2015 | 01.07.2015 | § 1 Abs. 1 | geändert | GS 2015.009 |
+| 10.02.2015 | 01.07.2015 | § 1 Abs. 1, Bst. d., 2. | geändert | GS 2015.009 |
+| 10.02.2015 | 01.07.2015 | § 1 Abs. 1, Bst. e., 1. | geändert | GS 2015.009 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.06.2013 | 01.07.2013 | Erstfassung | GS 38.0145 |
+| § 1 Abs. 1 | 10.02.2015 | 01.07.2015 | geändert | GS 2015.009 |
+| § 1 Abs. 1, Bst. d., 2. | 10.02.2015 | 01.07.2015 | geändert | GS 2015.009 |
+| § 1 Abs. 1, Bst. e., 1. | 10.02.2015 | 01.07.2015 | geändert | GS 2015.009 |
 
-[^1]: SGS 140, GS 28.436
+[^1]: GS 28.436, SGS 140
 [^2]: SGS 140.10, GS 37.486
