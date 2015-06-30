@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "412.113"
 title: "Ausführungsbestimmungen über die externe Schulevaluation der Volksschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/412.113/versions/149/show_as_json"
+version: "2015-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/412.113/versions/972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13801"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die externe Schulevaluation der Volksschulen
 
-vom 29.06.2010 (Stand 01.08.2010)
+vom 29.06.2010 (Stand 01.07.2015)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -38,14 +38,14 @@ beschliesst:
 <sup>2</sup> Sie beurteilt insbesondere folgende Evaluationsbereiche:
 
 - a. die Erfüllung des Bildungs- und Erziehungsauftrags gemäss Art. 55 des Bildungsgesetzes (BiG)[^2];
-- b. das interne Qualitätsmanagement;
-- c. die interne Evaluation gemäss Art. 4 BiV;
+- b. \* das interne Qualitätsmanagement, insbesondere die interne Evaluation gemäss Art. 4 BiV;
+- c. \* …
 - d. die Umsetzung der kantonalen Vorgaben und der schuleigenen Schwerpunkte;
 - e. die Zusammenarbeit der an der Schule beteiligten Partner gemäss Art. 22 BiG.
 
 ###### Art. 3 Zusammenarbeit mit andern Kantonen
 
-<sup>1</sup> Die Abteilung Schulaufsicht und Evaluation des Amtes für Volks- und Mittelschulen arbeitet mit den Fachstellen externe Schulevaluation der Kantone Uri und Nidwalden zusammen (Art. 3 Abs. 2 BiV).
+<sup>1</sup> Die Abteilung Schulaufsicht und Evaluation des Amts für Volks- und Mittelschulen arbeitet nach Möglichkeit mit den Fachstellen externe Schulevaluation der Kantone Uri und Nidwalden zusammen (Art. 3 Abs. 2 BiV). \*
 
 ###### Art. 4 Qualitätsrahmen und Standards
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ###### Art. 9 Mitbericht der Schule
 
-<sup>1</sup> Die Schulleitung und der Schulrat können zum Evaluationsbericht schriftlich Stellung nehmen (Mitbericht). Die Stellungnahmen sind Bestandteil des Evaluationsberichts und gehen an die Schulaufsicht.
+<sup>1</sup> Die Schulleitung und der Schulrat können zum Evaluationsbericht schriftlich Stellung nehmen (Mitbericht). Der Mitbericht wird zusammen mit dem Evaluationsbericht an die Schulaufsicht weitergeleitet. \*
 
 ###### Art. 10 Massnahmenplan
 
@@ -103,7 +103,7 @@ beschliesst:
 
 ###### Art. 12 Datenschutz
 
-<sup>1</sup> Die Evaluationsberichte sind so zu anonymisieren, dass Rückschlüsse auf einzelne Personen nur noch mit unverhältnismässig grossem Aufwand möglich sind.
+<sup>1</sup> Die Evaluationsberichte sind so zu anonymisieren, dass Rückschlüsse auf einzelne Personen nicht möglich sind. \*
 
 <sup>2</sup> Originaldaten aus den Erhebungen stehen ausschliesslich den Evaluatorinnen und Evaluatoren zur Verfügung und werden nach Einreichung des Massnahmenplans vernichtet. Die Einsichts- und Auskunftsrechte von betroffenen Personen gemäss Artikel 8 Absatz 1 und 2 des Bundesgesetzes über den Datenschutz[^3] bleiben vorbehalten.
 
@@ -115,11 +115,13 @@ beschliesst:
 
 <sup>3</sup> Die Abteilung Schulaufsicht und Evaluation erteilt zu den Ergebnissen der externen Evaluation keine Auskunft an Dritte.
 
-###### Art. 14 Bericht an den Regierungsrat
+###### Art. 14 Bericht an das Departement und den Regierungsrat \*
 
-<sup>1</sup> Die Abteilung Schulaufsicht und Evaluation erstellt nach Ablauf eines Evaluationszyklus einen Bericht über die Evaluationsergebnisse gemäss Art. 5 Abs. 4 BiV.
+<sup>1</sup> Das Amt für Volks- und Mittelschulen erstellt nach Ablauf eines Evaluationszyklus zuhanden des Bildungs- und Kulturdepartements einen kurzen, zusammenfassenden Bericht über die Evaluationsergebnisse. Dieser Bericht enthält Aussagen zu den durchgeführten Evaluationen, insbesondere zu den evaluierten Schulen, zu den beobachteten Fokusthemen, zur Gesamtbeurteilung der Evaluationen im beobachteten Zeitraum sowie zum Handlungsbedarf. Zudem ist eine kritische Selbstbeurteilung der Evaluationstätigkeit durchzuführen. \*
 
 <sup>2</sup> Der Bericht stellt eine höchstmögliche Anonymität sicher. Er enthält keine Ranglisten.
+
+<sup>3</sup> Das Bildungs- und Kulturdepartement orientiert den Regierungsrat gemäss Art. 5 Abs. 4 BiV mündlich über die Evaluationsergebnisse. \*
 
 ###### Art. 15 Kostentragung
 
@@ -129,6 +131,14 @@ beschliesst:
 
 <sup>1</sup> Die Ausführungsbestimmungen treten am 1. August 2010 in Kraft.
 
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2010, 43
+
+geändert durch:
+
+- Nachtrag vom 2. Juni 2015, in Kraft seit 1. Juli 2015 (OGS 2015, 34)
+
 OGS 2010, 43
 
 # Änderungstabelle - Nach Beschluss
@@ -136,12 +146,28 @@ OGS 2010, 43
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 29.06.2010 | 01.08.2010 | Erlass | Erstfassung | OGS 2010, 43 |
+| 02.06.2015 | 01.07.2015 | Art. 2 Abs. 2, b. | geändert | OGS 2015, 34 |
+| 02.06.2015 | 01.07.2015 | Art. 2 Abs. 2, c. | aufgehoben | OGS 2015, 34 |
+| 02.06.2015 | 01.07.2015 | Art. 3 Abs. 1 | geändert | OGS 2015, 34 |
+| 02.06.2015 | 01.07.2015 | Art. 9 Abs. 1 | geändert | OGS 2015, 34 |
+| 02.06.2015 | 01.07.2015 | Art. 12 Abs. 1 | geändert | OGS 2015, 34 |
+| 02.06.2015 | 01.07.2015 | Art. 14 | Titel geändert | OGS 2015, 34 |
+| 02.06.2015 | 01.07.2015 | Art. 14 Abs. 1 | geändert | OGS 2015, 34 |
+| 02.06.2015 | 01.07.2015 | Art. 14 Abs. 3 | eingefügt | OGS 2015, 34 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2010 | 01.08.2010 | Erstfassung | OGS 2010, 43 |
+| Art. 2 Abs. 2, b. | 02.06.2015 | 01.07.2015 | geändert | OGS 2015, 34 |
+| Art. 2 Abs. 2, c. | 02.06.2015 | 01.07.2015 | aufgehoben | OGS 2015, 34 |
+| Art. 3 Abs. 1 | 02.06.2015 | 01.07.2015 | geändert | OGS 2015, 34 |
+| Art. 9 Abs. 1 | 02.06.2015 | 01.07.2015 | geändert | OGS 2015, 34 |
+| Art. 12 Abs. 1 | 02.06.2015 | 01.07.2015 | geändert | OGS 2015, 34 |
+| Art. 14 | 02.06.2015 | 01.07.2015 | Titel geändert | OGS 2015, 34 |
+| Art. 14 Abs. 1 | 02.06.2015 | 01.07.2015 | geändert | OGS 2015, 34 |
+| Art. 14 Abs. 3 | 02.06.2015 | 01.07.2015 | eingefügt | OGS 2015, 34 |
 
 [^1]: GDB 410.11
 [^2]: GDB 410.1
