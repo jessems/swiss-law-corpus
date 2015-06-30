@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convention relative aux transports internationaux ferroviaires dans la teneur du Protocole de modification du 3 juin 1999 (COTIF) (avec prot. et appendices)"
 lang: "fr"
-version: "2015-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150506/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150506-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 14 décembre 20011
 Instrument de ratification suisse déposé le 7 mai 2002
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 6 mai 2015)
+(Etat le 1er juillet 2015)
 
 En application des art. 6 et 19, par. 2 de la Convention relative aux transports internationaux ferroviaires2, signée à Berne, le 9 mai 1980, ci-après appelée «COTIF
 1980», la cinquième Assemblée générale de l’Organisation intergouvernementale
@@ -1273,20 +1273,20 @@ Art. 276
 
 Vérification des comptes
 
-§ 1 Sauf décision contraire de l’Assemblée générale prise en vertu de l’art. 14, par.
-2, let. k), la vérification des comptes est effectuée par l’Etat de siège selon les règles
-du présent article et, sous réserve de toutes directives spéciales du Comité administratif, en conformité avec le règlement concernant les finances et la comptabilité de
-l’Organisation (art. 15, par. 5, let. e).
-§ 2 Le Vérificateur vérifie les comptes de l’Organisation, y compris tous les fonds
-fiduciaires et comptes spéciaux, comme il le juge nécessaire pour s’assurer:
-a)
-
+§ 1 Sauf décision contraire de l’Assemblée générale prise en vertu de l’art. 14, §2,
+let. k), la vérification des comptes est effectuée par l’Etat de siège selon les règles du
+présent article et, sous réserve de toutes directives spéciales du Comité administratif,
+en conformité avec le règlement concernant les finances et la comptabilité de
+l’Organisation (art. 15, §5, let. e).
+§ 2 Le Vérificateur a librement accès, à tout moment, à tous les livres, écritures,
+documents comptables et autres informations dont il estime avoir besoin.
+§ 3 Le Vérificateur communique au Comité administratif et au Secrétaire général
+les constatations faites lors de la vérification. Il peut, en outre, présenter tout
+commentaire qu’il juge approprié au sujet du rapport financier du Secrétaire général.
 6
 
-que les états financiers sont conformes aux livres et écritures de l’Organisation;
-
-Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
-pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
+Nouvelle teneur selon la D de la Commission de révision du 26 juin 2014, en vigueur
+pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
 
 21
 
@@ -1294,88 +1294,8 @@ pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
 
 Chemin de fer
 
-b)
-
-que les opérations financières dont les états rendent compte ont été menées
-en conformité avec les règles et les règlements, les dispositions budgétaires
-et les autres directives de l’Organisation;
-
-c)
-
-que les valeurs et le numéraire déposés en banque ou en caisse ont été soit
-vérifiés grâce à des certificats directement reçus des dépositaires, soit effectivement comptés;
-
-d)
-
-que les contrôles intérieurs, y compris la vérification intérieure des comptes,
-sont adéquats;
-
-e)
-
-que tous les éléments de l’actif et du passif ainsi que tous les excédents et
-déficits ont été comptabilisés selon des procédures qu’il juge satisfaisantes.
-
-§ 3 Le Vérificateur a librement accès, à tout moment, à tous les livres, écritures,
-documents comptables et autres informations dont il estime avoir besoin.
-§ 4 Dans son rapport sur les opérations financières, le Vérificateur mentionne:
-
-22
-
-a)
-
-la nature et l’étendue de la vérification à laquelle il a procédé;
-
-b)
-
-les éléments qui ont un lien avec le caractère complet ou l’exactitude des
-comptes, y compris le cas échéant:
-1. les informations nécessaires à l’interprétation et à l’appréciation correctes des comptes,
-2. toute somme qui aurait dû être perçue mais qui n’a pas été passée en
-compte,
-3. toute somme qui a fait l’objet d’un engagement de dépense régulier ou
-conditionnel et qui n’a pas été comptabilisée ou dont il n’a pas été tenu
-compte dans les états financiers,
-4. les dépenses à l’appui desquelles il n’est pas produit de pièces justificatives suffisantes,
-5. la tenue des livres de comptes en bonne et due forme; il y a lieu de relever les cas où la présentation matérielle des états financiers s’écarte des
-principes comptables généralement reconnus et constamment appliqués;
-
-c)
-
-les autres questions sur lesquelles il y a lieu d’appeler l’attention du Comité
-administratif, par exemple:
-1. les cas de fraude ou de présomption de fraude,
-2. le gaspillage ou l’utilisation irrégulière de fonds ou d’autres avoirs de
-l’Organisation (quand bien même les comptes relatifs à l’opération
-effectuée seraient en règle),
-3. les dépenses risquant d’entraîner ultérieurement des frais considérables
-pour l’Organisation,
-4. tout vice, général ou particulier, du système de contrôle des recettes et
-des dépenses ou des fournitures et du matériel,
-5. les dépenses non conformes aux intentions du Comité administratif,
-compte tenu des virements dûment autorisés à l’intérieur du budget,
-
-Mod. de la COTIF. Prot. 1999
-
-6.
-7.
-d)
-
-0.742.403.12
-
-les dépassements de crédits, compte tenu des modifications résultant de
-virements dûment autorisés à l’intérieur du budget;
-les dépenses non conformes aux autorisations qui les régissent;
-
-l’exactitude ou l’inexactitude des comptes relatifs aux fournitures et au
-matériel, établie d’après l’inventaire et l’examen des livres.
-
-En outre, le rapport peut faire état d’opérations qui ont été comptabilisées au cours
-d’une période budgétaire antérieure et au sujet desquelles de nouvelles informations
-ont été obtenues ou d’opérations qui doivent être faites au cours d’une période
-budgétaire ultérieure et au sujet desquelles il semble souhaitable d’informer le
-Comité administratif par avance.
-§ 5 Le Vérificateur communique au Comité administratif et au Secrétaire général
-les constatations faites lors de la vérification. Il peut, en outre, présenter tout commentaire qu’il juge approprié au sujet du rapport financier du Secrétaire général.
+§ 4 Le mandat de vérification des comptes est défini dans le règlement concernant
+les finances et la comptabilité et par le mandat additionnel annexé à ce dernier.
 
 Titre V
 
@@ -1417,12 +1337,6 @@ c)
 
 le lieu convenu comme siège du tribunal.
 
-23
-
-0.742.403.12
-
-Chemin de fer
-
 Le compromis doit être communiqué au Secrétaire général qui assume les fonctions
 de greffe.
 Art. 30
@@ -1437,6 +1351,12 @@ visée au par. 1. Toutefois, si le compromis prévoit cinq arbitres, chacune des
 peut choisir un arbitre en dehors de la liste. Si le compromis prévoit un arbitre
 unique, celui-ci est choisi d’un commun accord par les parties. Si le compromis
 prévoit trois ou cinq arbitres, chacune des parties choisit un ou deux arbitres, selon
+22
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 le cas; ceux-ci désignent d’un commun accord le troisième ou le cinquième arbitre,
 qui préside le tribunal arbitral. En cas de désaccord entre les parties sur la désignation de l’arbitre unique ou entre les arbitres choisis sur celle du troisième ou du cinquième arbitre, cette désignation est faite par le Secrétaire général.
 § 3 L’arbitre unique, le troisième ou le cinquième arbitre doit être d’une nationalité
@@ -1472,14 +1392,7 @@ définitive.
 § 2 Les honoraires des arbitres sont fixés par le Secrétaire général.
 § 3 La sentence arbitrale fixe les frais et dépens et décide de leur répartition entre
 les parties, ainsi que celle des honoraires des arbitres.
-
-24
-
-Mod. de la COTIF. Prot. 1999
-
 Art. 32
-
-0.742.403.12
 
 Prescription. Force exécutoire
 
@@ -1499,6 +1412,12 @@ Compétence
 § 1 Le Secrétaire général porte immédiatement à la connaissance des Etats membres
 les propositions tendant à modifier la Convention qui lui ont été adressées par les
 Etats membres ou qu’il a lui-même élaborées.
+23
+
+0.742.403.12
+
+Chemin de fer
+
 § 2 L’Assemblée générale décide des propositions tendant à modifier la Convention
 pour autant que les par. 4 à 6 ne prévoient pas une autre compétence.
 § 3 Saisie d’une proposition de modification, l’Assemblée générale peut décider, à
@@ -1541,12 +1460,6 @@ g)
 
 règles uniformes ATMF, à l’exception des art. 1, 3 et 9.
 
-25
-
-0.742.403.12
-
-Chemin de fer
-
 Lorsque des propositions de modification sont soumises à la Commission de révision conformément aux let. a) à g), un tiers des Etats représentés dans la Commission peut exiger que ces propositions soient soumises à l’Assemblée générale pour
 décision.
 § 5 La Commission d’experts du RID décide des propositions tendant à modifier le
@@ -1563,6 +1476,13 @@ Décisions de l’Assemblée générale
 
 § 1 Les modifications de la Convention décidées par l’Assemblée générale sont
 notifiées par le Secrétaire général aux Etats membres.
+
+24
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 § 2 Les modifications de la Convention proprement dite, décidées par l’Assem-blée
 générale, entrent en vigueur, douze mois après leur approbation par les deux tiers
 des Etats membres, pour tous les Etats membres à l’exception de ceux qui, avant
@@ -1585,13 +1505,6 @@ remplies.
 déclaration visée au par. 2 ou au par. 3 et qui n’aura pas approuvé la modification
 dans le délai de dix-huit mois à dater de son entrée en vigueur cessera, à l’expiration
 de ce délai, d’être Etat membre de l’Organisation.
-
-26
-
-Mod. de la COTIF. Prot. 1999
-
-0.742.403.12
-
 § 7 Lorsque les décisions de l’Assemblée générale concernent les Appendices à la
 Convention, l’application de l’Appendice concerné est suspendue, dans son intégralité, dès l’entrée en vigueur des décisions, pour le trafic avec et entre les Etats
 membres qui se sont opposés, conformément au par. 3, aux décisions dans les délais
@@ -1610,6 +1523,12 @@ membres, la modification n’entre pas en vigueur. Si un Etat membre formule une
 objection contre une décision de la Commission de révision dans le délai de quatre
 mois et qu’il dénonce la Convention, la dénonciation prend effet à la date prévue
 pour l’entrée en vigueur de cette décision.
+25
+
+0.742.403.12
+
+Chemin de fer
+
 § 3 Les modifications des Appendices à la Convention, décidées par la Commission
 de révision, entrent en vigueur pour tous les Etats membres, le premier jour du
 douzième mois suivant celui au cours duquel le Secrétaire général les a notifiées aux
@@ -1629,13 +1548,6 @@ moment où les décisions prennent effet; il en est de même en cas d’objectio
 4; les suspensions sont levées à l’expiration d’un délai d’un mois à compter du jour
 où le Secrétaire général a notifié aux autres Etats membres le retrait d’une telle
 objection.
-
-27
-
-0.742.403.12
-
-Chemin de fer
-
 § 6 Pour la détermination du nombre d’objections prévues aux par. 2 et 4, ne sont
 pas pris en compte les Etats membres qui:
 a)
@@ -1666,7 +1578,17 @@ en tant que dépositaire sont celles qui sont énoncées dans la Partie VII de l
 de l’accomplissement des fonctions de ce dernier, le dépositaire ou l’Etat membre
 concerné doit porter la question à l’attention des autres Etats membres ou, le cas
 échéant, la soumettre à la décision du Comité administratif.
+7
+
+26
+
+RS 0.111
+
+Mod. de la COTIF. Prot. 1999
+
 Art. 37
+
+0.742.403.12
 
 Adhésion à la Convention
 
@@ -1683,18 +1605,7 @@ L’adhésion prend effet le premier jour du troisième mois suivant cet avis.
 § 5 Sous réserve de l’art. 42, toute adhésion à la Convention ne peut concerner que
 la Convention dans sa version en vigueur au moment de la prise d’effet de
 l’adhésion.
-
-7
-
-28
-
-RS 0.111
-
-Mod. de la COTIF. Prot. 1999
-
 Art. 38
-
-0.742.403.12
 
 Adhésion d’organisations régionales d’intégration économique
 
@@ -1723,6 +1634,12 @@ analogie.
 13, par. 1, let. a) et c) à f) uniquement avec voix consultative. Un membre associé ne
 peut pas être désigné comme membre du Comité administratif. Il contribue aux
 dépenses de l’Organisation avec 0,25 % des contributions (art. 26, par. 3).
+27
+
+0.742.403.12
+
+Chemin de fer
+
 § 3 Pour mettre fin à la qualité de membre associé, l’art. 41 s’applique par analogie.
 Art. 40
 
@@ -1740,12 +1657,6 @@ suivant le jour de la notification du Secrétaire général aux Etats membres de
 décision du Comité administratif. La suspension de la qualité de membre prend fin
 avec la notification par l’Etat membre de la reprise du trafic international ferroviaire
 sur son territoire. Le Secrétaire général le notifie, sans délai, aux autres Etats membres.
-29
-
-0.742.403.12
-
-Chemin de fer
-
 § 4 La suspension de la qualité de membre a pour conséquence:
 a)
 
@@ -1778,7 +1689,14 @@ des déclarations de ne pas appliquer certaines dispositions de la Convention pr
 effet au moment où la Convention entre en vigueur pour l’Etat concerné. Toute
 déclaration faite après cette entrée en vigueur prend effet le 31 décembre de l’année
 qui suit cette déclaration. Le dépositaire en informe les Etats membres.
+
+28
+
+Mod. de la COTIF. Prot. 1999
+
 Art. 43
+
+0.742.403.12
 
 Dissolution de l’Organisation
 
@@ -1798,14 +1716,7 @@ Dans les cas prévus à l’art. 34, par. 7, à l’art. 35, par. 4, à l’art.
 l’art. 42, le droit en vigueur au moment de la conclusion des contrats soumis aux
 Règles uniformes CIV, aux Règles uniformes CIM, aux Règles uniformes CUV ou
 aux Règles uniformes CUI reste applicable aux contrats existants.
-
-30
-
-Mod. de la COTIF. Prot. 1999
-
 Art. 45
-
-0.742.403.12
 
 Textes de la Convention
 
@@ -1815,7 +1726,7 @@ de divergence, seul le texte français fait foi.
 de ces langues est une langue officielle sur le territoire d’au moins deux Etats membres. Ces traductions sont élaborées en coopération avec les services compétents des
 Etats membres concernés.
 
-31
+29
 
 0.742.403.12
 
@@ -1874,7 +1785,7 @@ prix de ces achats ou services comprend des taxes ou droits, des dispositions ap
 l’exonération des taxes ou droits de cette nature ou en vue du remboursement de leur
 montant.
 
-32
+30
 
 Mod. de la COTIF. Prot. 1999
 
@@ -1930,7 +1841,7 @@ fonctions; cette immunité ne joue cependant pas en cas de dommages résultant d
 transport appartenant à un représentant d’un Etat ou conduit par lui ou en cas
 d’infraction à la réglementation de la circulation relative à ce moyen de
 transport;
-33
+31
 
 0.742.403.12
 b)
@@ -1966,7 +1877,7 @@ Privilèges et immunités des membres du personnel de l’Organisation
 Les membres du personnel de l’Organisation jouissent, dans l’exercice de leurs
 fonctions, des privilèges et immunités suivants sur le territoire de chaque Etat membre:
 
-34
+32
 
 a)
 
@@ -2068,7 +1979,7 @@ Prévention d’abus
 § 1 Aucune des dispositions du présent Protocole ne peut mettre en cause le droit
 que possède chaque Etat membre de prendre toutes les précautions utiles dans
 l’intérêt de sa sécurité publique.
-35
+33
 
 0.742.403.12
 
@@ -2106,7 +2017,7 @@ L’Organisation peut conclure avec un ou plusieurs Etats membres des accords co
 membre ou ces Etats membres, ainsi que d’autres accords en vue d’assurer le bon
 fonctionnement de l’Organisation.
 
-36
+34
 
 Mod. de la COTIF. Prot. 1999
 
@@ -2149,7 +2060,7 @@ qu’il n’appliquera ces Règles uniformes qu’aux transports effectués sur 
 l’infrastructure ferroviaire située sur son territoire. Cette partie de l’infrastructure
 ferroviaire doit être définie précisément et être reliée à l’infrastructure ferroviaire
 
-37
+35
 
 0.742.403.12
 
@@ -2217,7 +2128,7 @@ Dérogations
 
 § 1 Les Etats membres peuvent conclure des accords qui prévoient des dérogations
 aux présentes Règles uniformes pour les transports effectués exclusivement entre
-38
+36
 
 Mod. de la COTIF. Prot. 1999
 
@@ -2270,7 +2181,7 @@ imprimés et remplis.
 a)
 
 le transporteur ou les transporteurs;
-39
+37
 
 0.742.403.12
 
@@ -2334,7 +2245,7 @@ incommodent de manière intolérable les autres voyageurs;
 et que ces personnes n’ont droit au remboursement ni du prix de transport ni du prix
 qu’elles ont payé pour le transport de leurs bagages.
 
-40
+38
 
 Mod. de la COTIF. Prot. 1999
 
@@ -2385,7 +2296,7 @@ témoins indépendants.
 § 2 Lorsqu’il est constaté que les conditions de transport n’ont pas été respectées, le
 transporteur peut exiger du voyageur le paiement des frais occasionnés par la vérification.
 
-41
+39
 
 0.742.403.12
 Art. 14
@@ -2429,7 +2340,7 @@ Bulletin de bagages
 bulletin de bagages ainsi que la langue et les caractères dans lesquels il doit être imprimé et rempli. L’art. 7, par. 5, s’applique par analogie.
 § 2 Doivent au moins être inscrits sur le bulletin de bagages:
 
-42
+40
 
 a)
 
@@ -2501,7 +2412,7 @@ Livraison
 échéant, contre paiement des frais qui grèvent l’envoi. Le transporteur a le droit,
 sans y être tenu, de vérifier si le détenteur du bulletin a qualité pour prendre livraison.
 
-43
+41
 
 0.742.403.12
 
@@ -2555,7 +2466,7 @@ Conditions générales de transport déterminent la forme et le contenu du bulle
 transport ainsi que la langue et les caractères dans lesquels il doit être imprimé et
 rempli. L’art. 7, par. 5, s’applique par analogie.
 
-44
+42
 
 Mod. de la COTIF. Prot. 1999
 
@@ -2622,7 +2533,7 @@ let. c), il répond pour le tout dans les limites des présentes Règles uniform
 préjudice de son recours éventuel contre le tiers.
 § 4 Les présentes Règles uniformes n’affectent pas la responsabilité qui peut
 incomber au transporteur pour les cas non prévus au par. 1.
-45
+43
 
 0.742.403.12
 
@@ -2678,15 +2589,15 @@ dommages-intérêts pour des préjudices corporels autres que ceux prévus aux a
 et 28.
 Art. 30
 
-Forme et montant des dommages-intérêts en cas de mort et
-de blessures
+Forme et montant des dommages-intérêts en cas de mort et de
+blessures
 
 § 1 Les dommages-intérêts prévus à l’art. 27, par. 2 et à l’art. 28, let. b) doivent être
 alloués sous forme de capital. Toutefois, si le droit national permet l’allocation
 d’une rente, ils sont alloués sous cette forme lorsque le voyageur lésé ou les ayants
 droit visés à l’art. 27, par. 2, le demandent.
 
-46
+44
 
 Mod. de la COTIF. Prot. 1999
 
@@ -2734,7 +2645,7 @@ b)
 
 une faute du voyageur; ou
 
-47
+45
 
 0.742.403.12
 c)
@@ -2784,7 +2695,7 @@ Le transporteur n’est pas responsable, à l’égard du voyageur, du dommage r
 du fait que le voyageur ne se conforme pas aux prescriptions des douanes ou
 d’autres autorités administratives.
 
-48
+46
 
 Mod. de la COTIF. Prot. 1999
 
@@ -2847,7 +2758,7 @@ Transporteur substitué
 un transporteur substitué, que ce soit ou non dans l’exercice d’une faculté qui lui est
 reconnue dans le contrat de transport, le transporteur n’en demeure pas moins responsable de la totalité du transport.
 
-49
+47
 
 0.742.403.12
 
@@ -2887,7 +2798,7 @@ indemnité pour retard à la livraison prévus à l’art. 43.
 est retrouvé plus d’un an après la demande de livraison, le transporteur en dispose
 conformément aux lois et prescriptions en vigueur au lieu où se trouve le colis.
 
-50
+48
 
 Mod. de la COTIF. Prot. 1999
 
@@ -2957,7 +2868,7 @@ Conditions générales de transport.
 pas avec celle prévue à l’art. 41.
 § 3 En cas de perte partielle des bagages, l’indemnité prévue au par. 1 est payée
 pour la partie non perdue.
-51
+49
 
 0.742.403.12
 
@@ -3010,7 +2921,7 @@ Droit applicable
 Sous réserve des dispositions de la présente Section, les dispositions de la Section 2
 relatives à la responsabilité pour les bagages s’appliquent aux véhicules.
 
-52
+50
 
 Mod. de la COTIF. Prot. 1999
 
@@ -3058,7 +2969,7 @@ Personnes dont répond le transporteur
 
 Le transporteur est responsable de ses agents et des autres personnes au service desquelles il recourt pour l’exécution du transport lorsque ces agents ou ces autres personnes agissent dans l’exercice de leurs fonctions. Les gestionnaires de l’infrastructure ferroviaire sur laquelle est effectué le transport sont considérés comme des personnes au service desquelles le transporteur recourt pour l’exécution du transport.
 
-53
+51
 
 0.742.403.12
 Art. 52
@@ -3116,7 +3027,7 @@ cause et le moment où il s’est produit.
 § 2 Une copie du procès-verbal de constatation doit être remise gratuitement à
 l’ayant droit.
 
-54
+52
 
 Mod. de la COTIF. Prot. 1999
 
@@ -3164,7 +3075,7 @@ aux par. 2 et 4, lorsqu’elle est présentée comme demande reconventionnelle o
 comme exception dans l’instance relative à une demande principale fondée sur le
 même contrat de transport.
 
-55
+53
 
 0.742.403.12
 
@@ -3225,7 +3136,7 @@ Extinction de l’action née du transport des bagages
 § 1 L’acceptation des bagages par l’ayant droit éteint toute action contre le transporteur, née du contrat de transport, en cas de perte partielle, d’avarie ou de retard à
 la livraison.
 
-56
+54
 
 Mod. de la COTIF. Prot. 1999
 
@@ -3298,7 +3209,7 @@ l’expiration de la validité du titre de transport.
 Le jour indiqué comme point de départ de la prescription n’est jamais compris dans
 le délai.
 
-57
+55
 
 0.742.403.12
 
@@ -3356,7 +3267,7 @@ non payée par lui est répartie entre tous les autres transporteurs ayant parti
 transport, proportionnellement à la part du prix de transport qui revient à chacun
 d’eux.
 
-58
+56
 
 Mod. de la COTIF. Prot. 1999
 
@@ -3392,7 +3303,7 @@ Accords au sujet des recours
 Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux
 art. 61 et 62.
 
-59
+57
 
 0.742.403.12
 
@@ -3406,7 +3317,9 @@ des marchandises
 (CIM)
 
 Titre I
+
 Généralités
+
 Art. 1
 
 Champ d’application
@@ -3430,10 +3343,11 @@ la Convention.
 entre gares situées sur le territoire d’Etats limitrophes, lorsque l’infrastructure de ces
 gares est gérée par un ou plusieurs gestionnaires d’infrastructure relevant d’un seul
 et même de ces Etats.
-
+§ 6 Chaque Etat, Partie à une convention concernant le transport international
+ferroviaire direct de marchandises et de nature comparable aux présentes Règles
 8
 
-60
+58
 
 Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
 pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
@@ -3442,8 +3356,6 @@ Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
-§ 6 Chaque Etat, Partie à une convention concernant le transport international
-ferroviaire direct de marchandises et de nature comparable aux présentes Règles
 uniformes, peut, lorsqu’il adresse une demande d’adhésion à la Convention, déclarer
 qu’il n’appliquera ces Règles uniformes qu’aux transports effectués sur une partie de
 l’infrastructure ferroviaire située sur son territoire. Cette partie de l’infrastructure
@@ -3499,7 +3411,7 @@ d)
 
 «unité de transport intermodal» désigne les conteneurs, caisses mobiles, semi-remorques ou autres unités de chargement similaires utilisées en transport intermodal.
 
-61
+59
 
 0.742.403.12
 Art. 4
@@ -3528,7 +3440,9 @@ responsabilité et des obligations plus lourdes que celles qui sont prévues par
 présentes Règles uniformes.
 
 Titre II
+
 Conclusion et exécution du contrat de transport
+
 Art. 6
 
 Contrat de transport
@@ -3546,7 +3460,8 @@ appropriée la prise en charge de la marchandise et doit remettre le duplicata �
 l’expéditeur.
 § 5 La lettre de voiture n’a pas la valeur d’un connaissement.
 § 6 Une lettre de voiture doit être établie pour chaque envoi. Sauf convention contraire entre l’expéditeur et le transporteur, une même lettre de voiture ne peut concerner que le chargement d’un seul wagon.
-62
+
+60
 
 Mod. de la COTIF. Prot. 1999
 
@@ -3629,7 +3544,7 @@ n)
 
 une énumération détaillée des documents requis par les douanes ou d’autres
 autorités administratives, joints à la lettre de voiture ou tenus à la disposition
-63
+61
 
 0.742.403.12
 
@@ -3708,7 +3623,7 @@ compte de l’expéditeur.
 le transporteur est responsable de tous les frais et dommages subis par l’ayant droit
 en raison de cette omission.
 
-64
+62
 
 Mod. de la COTIF. Prot. 1999
 
@@ -3765,7 +3680,7 @@ Force probante de la lettre de voiture
 conditions du contrat de transport et de la prise en charge de la marchandise par le
 transporteur.
 
-65
+63
 
 0.742.403.12
 
@@ -3814,7 +3729,7 @@ doit joindre à la lettre de voiture ou mettre à la disposition du transporteur
 sont exacts ou suffisants. L’expéditeur est responsable envers le transporteur de tous
 les dommages qui pourraient résulter de l’absence, de l’insuffisance ou de l’irrégularité de ces documents et renseignements, sauf en cas de faute du transporteur.
 
-66
+64
 
 Mod. de la COTIF. Prot. 1999
 
@@ -3863,7 +3778,7 @@ vigueur au lieu de destination.
 § 8 L’expéditeur doit se conformer aux prescriptions des douanes ou d’autres autorités administratives au sujet de l’emballage et du bâchage des marchandises. Si
 l’expéditeur n’a pas emballé ou bâché les marchandises conformément à ces prescriptions, le transporteur peut y pourvoir; les frais en résultant grèvent la marchandise.
 
-67
+65
 
 0.742.403.12
 Art. 16
@@ -3933,7 +3848,7 @@ commissionnaire-expéditeur ou dans un entrepôt public.
 
 § 3 Après l’arrivée de la marchandise au lieu de livraison, le destinataire peut
 demander au transporteur de lui remettre la lettre de voiture et de lui livrer la marchandise. Si la perte de la marchandise est constatée ou si la marchandise n’est pas
-68
+66
 
 Mod. de la COTIF. Prot. 1999
 
@@ -4009,7 +3924,7 @@ c)
 
 a fait valoir ses droits conformément à l’art. 17, par. 3;
 
-69
+67
 
 0.742.403.12
 d)
@@ -4058,7 +3973,7 @@ peut obtenir des instructions en temps utile, il doit prendre les mesures qui lu
 paraissent les plus favorables aux intérêts de celui qui a le droit de disposer de la
 marchandise.
 
-70
+68
 
 Mod. de la COTIF. Prot. 1999
 
@@ -4117,7 +4032,7 @@ vente lorsque, dans un délai raisonnable, il n’a pas reçu de l’ayant droit
 grevant la marchandise, doit être mis à la disposition de l’ayant droit. Si le produit
 est inférieur à ces frais, l’expéditeur doit payer la différence.
 
-71
+69
 
 0.742.403.12
 
@@ -4130,7 +4045,9 @@ ne peut être supprimé conformément aux par. 2 et 3, le transporteur peut renv
 marchandise à l’expéditeur ou, si justifié, la détruire, aux frais de ce dernier.
 
 Titre III
+
 Responsabilité
+
 Art. 23
 
 Fondement de la responsabilité
@@ -4148,7 +4065,7 @@ circonstances que le transporteur ne pouvait pas éviter et aux conséquences de
 ou l’avarie résulte des risques particuliers inhérents à un ou plusieurs des faits
 ci-après:
 
-72
+70
 
 a)
 
@@ -4198,8 +4115,8 @@ avait pour but d’éviter.
 
 Art. 24
 
-Responsabilité en cas de transport de véhicules ferroviaires
-en tant que marchandise
+Responsabilité en cas de transport de véhicules ferroviaires en tant
+que marchandise
 
 § 1 Dans le cas de transport de véhicules ferroviaires roulant sur leurs propres roues
 et remis au transport en tant que marchandise, le transporteur répond du dommage
@@ -4236,7 +4153,7 @@ Transporteur substitué
 § 1 Lorsque le transporteur a confié, en tout ou en partie, l’exécution du transport à
 un transporteur substitué, que ce soit ou non dans l’exercice d’une faculté qui lui est
 
-73
+71
 
 0.742.403.12
 
@@ -4280,7 +4197,7 @@ Art. 29
 Présomption de perte de la marchandise
 
 § 1 L’ayant droit peut, sans avoir à fournir d’autres preuves, considérer la marchandise comme perdue quand elle n’a pas été livrée au destinataire ou tenue à sa disposition dans les 30 jours qui suivent l’expiration des délais de livraison.
-74
+72
 
 Mod. de la COTIF. Prot. 1999
 
@@ -4336,7 +4253,7 @@ l’état humide;
 b)
 
 1 % de la masse pour les marchandises sèches.
-75
+73
 
 0.742.403.12
 
@@ -4392,7 +4309,7 @@ n’excède pas le quadruple du prix de transport de la partie non perdue de l�
 livraison, l’indemnité prévue au par. 1 se cumule, s’il y a lieu, avec celle prévue à
 l’art. 32.
 
-76
+74
 
 Mod. de la COTIF. Prot. 1999
 
@@ -4447,7 +4364,7 @@ est fixé, les pièces justificatives nécessaires pour la liquidation définiti
 réclamation, les intérêts ne courent pas entre l’expiration du délai fixé et la remise
 effective de ces pièces.
 
-77
+75
 
 0.742.403.12
 Art. 38
@@ -4505,7 +4422,7 @@ qu’en application des lois et prescriptions d’un Etat réglant la responsabi
 domaine de l’énergie nucléaire, l’exploitant d’une installation nucléaire ou une autre
 personne qui lui est substituée est responsable de ce dommage.
 
-78
+76
 
 Mod. de la COTIF. Prot. 1999
 
@@ -4528,7 +4445,9 @@ en responsabilité, à quelque titre que ce soit, ne peut être exercée contre 
 § 2 Il en est de même pour toute action exercée contre les agents et les autres personnes dont le transporteur répond en vertu de l’art. 40.
 
 Titre IV
+
 Exercice des droits
+
 Art. 42
 
 Procès-verbal de constatation
@@ -4558,7 +4477,8 @@ lettre de voiture. A défaut, il doit produire l’autorisation du destinataire 
 la preuve que celui-ci a refusé la marchandise.
 § 4 Le destinataire, pour présenter la réclamation, doit produire la lettre de voiture si
 elle lui a été remise.
-79
+
+77
 
 0.742.403.12
 
@@ -4614,7 +4534,7 @@ ou contre celui qui exécutait la partie du transport au cours de laquelle s’e
 le fait générateur de l’action.
 § 2 Lorsque, dans le cas de transports exécutés par des transporteurs subséquents, le
 transporteur devant livrer la marchandise est inscrit avec son consentement sur la
-80
+78
 
 Mod. de la COTIF. Prot. 1999
 
@@ -4672,7 +4592,7 @@ a)
 
 en cas de perte partielle ou d’avarie, si:
 
-81
+79
 
 0.742.403.12
 1.
@@ -4749,7 +4669,7 @@ dans tous les autres cas: du jour où le droit peut être exercé.
 Le jour indiqué comme point de départ de la prescription n’est jamais compris dans
 le délai.
 
-82
+80
 
 Mod. de la COTIF. Prot. 1999
 
@@ -4768,7 +4688,9 @@ reconventionnelle ou d’une exception.
 droit national.
 
 Titre V
+
 Rapports des transporteurs entre eux
+
 Art. 49
 
 Décompte
@@ -4805,7 +4727,7 @@ non payée par lui est répartie entre tous les autres transporteurs ayant parti
 transport, proportionnellement à la part du prix de transport qui revient à chacun
 d’eux.
 
-83
+81
 
 0.742.403.12
 Art. 51
@@ -4839,7 +4761,7 @@ Conventions au sujet des recours
 Les transporteurs sont libres de convenir entre eux de dispositions dérogeant aux
 art. 49 et 50.
 
-84
+82
 
 0.742.403.12
 
@@ -4894,7 +4816,7 @@ autres que la sécurité durant le transport.
 Nouvelle teneur selon les D de la Commission d’experts du RID des 20 nov. 2009 et
 20 mai 2010, en vigueur depuis le 1er janv. 2011 (RO 2011 2345).
 
-85
+83
 
 0.742.403.12
 Art. 4
@@ -4907,8 +4829,8 @@ Les transports auxquels s’applique le présent Règlement restent soumis aux p
 ferroviaire de marchandises.
 Art. 5
 
-Type de trains admis. Transport comme colis à main,
-bagages enregistrés ou à bord des véhicules
+Type de trains admis. Transport comme colis à main, bagages
+enregistrés ou à bord des véhicules
 
 § 1 Les marchandises dangereuses ne peuvent être transportées que dans des trains
 marchandises, à l’exemption:
@@ -4936,7 +4858,7 @@ du 3 juin 1999 portant modification à la Convention relative aux transports int
 
 10
 
-86
+84
 
 L’Annexe et ses modifications ne sont publiés ni dans le RO ni dans le RS.
 Des tirés à part du RID incluant l’Annexe sont disponibles sur le site de l’Organisation
@@ -4947,7 +4869,7 @@ www.otif.org/
 
 Mod. de la COTIF. Prot. 1999
 
-Appendice D à la Convention
+Appendice D à la Convention11
 
 Règles uniformes
 concernant les contrats d’utilisation de véhicules
@@ -4978,9 +4900,8 @@ des voies ferrées, non pourvu de moyen de traction;
 
 c)
 
-«détenteur» désigne celui qui exploite économiquement, de manière durable,
-un véhicule en tant que moyen de transport, qu’il en soit propriétaire ou qu’il
-en ait le droit de disposition;
+«détenteur» désigne la personne ou l’entité propriétaire du véhicule ou disposant d’un droit de disposition sur celui-ci, qui exploite ledit véhicule à titre
+de moyen de transport;
 
 d)
 
@@ -4995,6 +4916,9 @@ Signes et inscriptions sur les véhicules
 § 1 Nonobstant les prescriptions relatives à l’admission technique des véhicules à la
 circulation en trafic international, celui qui, en vertu d’un contrat visé à l’art. 1,
 confie un véhicule doit s’assurer que sont inscrits sur le véhicule:
+
+11
+
 a)
 
 l’indication du détenteur;
@@ -5004,6 +4928,15 @@ b)
 le cas échéant, l’indication de l’entreprise de transport ferroviaire au parc de
 véhicules de laquelle le véhicule est incorporé;
 
+Mis à jour selon la D de la Commission de révision du 26 juin 2014, en vigueur pour la
+Suisse depuis le 1er juil. 2015 (RO 2015 2131).
+
+85
+
+0.742.403.12
+
+Chemin de fer
+
 c)
 
 le cas échéant, l’indication de la gare d’attache;
@@ -5011,11 +4944,6 @@ le cas échéant, l’indication de la gare d’attache;
 d)
 
 d’autres signes et inscriptions convenus dans le contrat d’utilisation.
-87
-
-0.742.403.12
-
-Chemin de fer
 
 § 2 Les signes et les inscriptions prévus au par. 1 peuvent être complétés par des
 moyens d’identification électronique.
@@ -5059,7 +4987,7 @@ qui suivent le jour de l’arrivée de sa demande ou bien lorsqu’il n’a reç
 indication sur le lieu où se trouve le véhicule. Ce délai est augmenté de la durée
 d’immobilisation du véhicule pour toute cause non imputable à l’entreprise de transport ferroviaire ou pour avarie.
 
-88
+86
 
 Mod. de la COTIF. Prot. 1999
 
@@ -5112,13 +5040,14 @@ au service desquelles elles recourent pour l’exécution du contrat, lorsque ce
 ou ces autres personnes agissent dans l’exercice de leurs fonctions.
 § 2 Sauf convention contraire entre les parties au contrat, les gestionnaires de
 l’infrastructure, sur laquelle l’entreprise de transport ferroviaire utilise le véhicule en
-tant que moyen de transport, sont considérés comme des personnes au service desquelles l’entreprise de transport ferroviaire recourt.
-89
+
+87
 
 0.742.403.12
 
 Chemin de fer
 
+tant que moyen de transport, sont considérés comme des personnes au service desquelles l’entreprise de transport ferroviaire recourt.
 § 3 Les par. 1 et 2 s’appliquent également en cas de subrogation conformément à
 l’art. 8.
 Art. 10
@@ -5152,7 +5081,7 @@ Prescription
 § 1 Les actions fondées sur les art. 4 et 7 sont prescrites par trois ans.
 § 2 La prescription court:
 
-90
+88
 
 a)
 
@@ -5167,7 +5096,7 @@ pour les actions fondées sur l’art. 7, du jour où le dommage s’est produit
 
 Mod. de la COTIF. Prot. 1999
 
-Appendice E à la Convention11
+Appendice E à la Convention12
 
 Règles uniformes
 concernant le contrat d’utilisation de l’infrastructure
@@ -5175,7 +5104,9 @@ en trafic international ferroviaire
 (CUI)
 
 Titre I
+
 Généralités
+
 Art. 1
 
 Champ d’application
@@ -5211,12 +5142,13 @@ responsabilité en cas de dommages corporels, lorsque les victimes sont ses ress
 moment en informant le dépositaire. Cette renonciation prend effet un mois après la
 date à laquelle le dépositaire en donne connaissance aux Etats membres.
 
-11
+12
 
-Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
-pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
+Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009
+(RO 2011 5073). Mis à jour selon la D de la Commission de révision du 26 juin 2014, en
+vigueur pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
 
-91
+89
 
 0.742.403.12
 Art. 3
@@ -5278,17 +5210,19 @@ toute stipulation qui, directement ou indirectement, dérogerait à ces Règles 
 Règles uniformes ou fixer un montant maximal d’indemnité pour les dommages
 matériels.
 
-92
+90
 
 Mod. de la COTIF. Prot. 1999
 
-0.742.403.12
-
 Titre II
+
 Contrat d’utilisation
+
 Art. 5
 
 Contenu et forme
+
+0.742.403.12
 
 § 1 Les relations entre le gestionnaire et le transporteur ou toute autre personne
 autorisée à conclure un contrat de cette nature conformément aux lois et prescriptions en vigueur dans l’Etat dans lequel se situe l’infrastructure sont réglées par un
@@ -5305,12 +5239,12 @@ Droit non affecté
 § 1 Les dispositions de l’art. 5 tout comme celles des art. 6, 7 et 22 n’affectent pas
 les obligations que les parties au contrat d’utilisation de l’infrastructure sont tenues
 de remplir conformément aux lois et prescriptions en vigueur dans l’Etat dans lequel
-se situe l’infrastructure, y compris, le cas échéant, le droit communautaire.
+se situe l’infrastructure, y compris, le cas échéant, le droit de l’Union européenne.
 § 2 Les dispositions des art. 8 et 9 n’affectent pas les obligations que les parties au
 contrat d’utilisation de l’infrastructure sont tenues de remplir dans un Etat membre
-de la CE ou dans un Etat où la législation communautaire s’applique par suite
-d’accords internationaux conclus avec la Communauté européenne.
-§ 3 Les dispositions des par. 1 et 2 concernent en particulier:
+de l’UE ou dans un Etat où la législation de l’Union européenne s’applique par suite
+d’accords internationaux conclus avec l’Union européenne.
+§ 3 Les dispositions des §§ 1 et 2 concernent en particulier:
 a)
 
 les accords à conclure entre les entreprises ferroviaires ou les candidats autorisés et les gestionnaires d’infrastructure;
@@ -5340,12 +5274,7 @@ g)
 
 le règlement des litiges.
 
-93
-
-0.742.403.12
 Art. 6
-
-Chemin de fer
 
 Obligations particulières du transporteur et du gestionnaire
 
@@ -5353,6 +5282,12 @@ Obligations particulières du transporteur et du gestionnaire
 Le personnel à employer et les véhicules à utiliser doivent répondre aux exigences
 de sécurité. Le gestionnaire peut exiger que le transporteur prouve, par la présentation d’une licence et d’un certificat de sécurité valables ou de copies certifiées
 conformes ou de toute autre manière, que ces conditions sont remplies.
+91
+
+0.742.403.12
+
+Chemin de fer
+
 § 2 Le transporteur doit faire connaître au gestionnaire tout événement susceptible
 d’affecter la validité de sa licence, de ses certificats de sécurité, ou des autres éléments de preuve.
 § 3 Le gestionnaire peut exiger que le transporteur prouve qu’il a conclu une assurance-responsabilité suffisante ou qu’il a pris des dispositions équivalentes pour
@@ -5395,21 +5330,22 @@ au contrat peuvent convenir des modalités de l’exercice de ce droit.
 § 4 La partie au contrat qui est à l’origine de sa dénonciation répond envers l’autre
 partie du dommage qui en résulte, à moins qu’elle ne prouve que le dommage ne
 résulte pas de sa faute.
-
-94
-
-Mod. de la COTIF. Prot. 1999
-
-0.742.403.12
-
 § 5 Les parties au contrat peuvent convenir de conditions dérogeant aux dispositions
 du par. 1, let. c) et d) et du par. 4.
 
+92
+
+Mod. de la COTIF. Prot. 1999
+
 Titre III
+
 Responsabilité
+
 Art. 8
 
 Responsabilité du gestionnaire
+
+0.742.403.12
 
 § 1 Le gestionnaire est responsable:
 a)
@@ -5454,16 +5390,15 @@ desquelles il ne pouvait pas obvier.
 § 3 Si l’événement dommageable est dû au comportement d’un tiers et si, en dépit
 de cela, le gestionnaire n’est pas entièrement déchargé de sa responsabilité conformément au par. 2, let. a), il répond pour le tout dans les limites des présentes Règles
 uniformes et sans préjudice de son recours éventuel contre le tiers.
-
-95
-
-0.742.403.12
-
-Chemin de fer
-
 § 4 Les parties au contrat peuvent convenir si, et dans quelle mesure, le gestionnaire
 est responsable des dommages causés au transporteur par un retard ou par une perturbation dans l’exploitation.
+
+93
+
+0.742.403.12
 Art. 9
+
+Chemin de fer
 
 Responsabilité du transporteur
 
@@ -5505,14 +5440,7 @@ uniformes et sans préjudice de son recours éventuel contre le tiers.
 § 4 Les parties au contrat peuvent convenir si, et dans quelle mesure, le transporteur
 est responsable des dommages causés au gestionnaire par une perturbation dans
 l’exploitation.
-
-96
-
-Mod. de la COTIF. Prot. 1999
-
 Art. 10
-
-0.742.403.12
 
 Causes concomitantes
 
@@ -5521,6 +5449,12 @@ transporteur ont contribué au dommage, chaque partie au contrat ne répond que 
 la mesure où les causes qui lui sont imputables en vertu des art. 8 et 9 ont contribué
 au dommage. S’il est impossible de constater dans quelle mesure les causes respectives ont contribué au dommage, chaque partie supporte le dommage qu’elle a subi.
 § 2 Le par. 1 est applicable par analogie lorsque des causes imputables au gestionnaire et des causes imputables à plusieurs transporteurs empruntant la même infrastructure ferroviaire ont contribué au dommage.
+94
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 § 3 En cas de dommages visés à l’art. 9, le par. 1, première phrase, est applicable
 par analogie lorsque des causes imputables à plusieurs transporteurs utilisant la
 même infrastructure ont contribué au dommage. S’il est impossible de constater
@@ -5564,16 +5498,10 @@ Réparation d’autres préjudices corporels
 
 Le droit national détermine, si et dans quelle mesure le gestionnaire ou le transporteur doivent verser des dommages-intérêts pour des préjudices corporels autres que
 ceux prévus aux art. 11 et 12.
-
-97
-
-0.742.403.12
 Art. 14
 
-Chemin de fer
-
-Forme et montant des dommages-intérêts en cas de mort
-et de blessures
+Forme et montant des dommages-intérêts en cas de mort et
+de blessures
 
 § 1 Les dommages-intérêts prévus à l’art. 11, par. 2 et à l’art. 12, let. b) doivent être
 alloués sous forme de capital. Toutefois, si le droit national permet l’allocation
@@ -5584,7 +5512,13 @@ selon le droit national. Toutefois, pour l’application des présentes Règles 
 il est fixé une limite maximale de 175 000 unités de compte en capital ou en rente
 annuelle correspondant à ce capital, pour chaque personne, dans le cas où le droit
 national prévoit une limite maximale d’un montant inférieur.
+
+95
+
+0.742.403.12
 Art. 15
+
+Chemin de fer
 
 Déchéance du droit d’invoquer les limites de responsabilité
 
@@ -5618,14 +5552,7 @@ Art. 18
 Responsabilité pour les auxiliaires
 
 Le gestionnaire et le transporteur répondent de leurs auxiliaires.
-
-98
-
-Mod. de la COTIF. Prot. 1999
-
 Art. 19
-
-0.742.403.12
 
 Autres actions
 
@@ -5641,11 +5568,19 @@ Les parties au contrat peuvent convenir des conditions dans lesquelles elles fon
 valoir ou renoncent à faire valoir leurs droits aux dommages-intérêts à l’égard de
 l’autre partie au contrat.
 
+96
+
+Mod. de la COTIF. Prot. 1999
+
 Titre IV
+
 Actions des auxiliaires
+
 Art. 21
 
 Actions contre le gestionnaire ou contre le transporteur
+
+0.742.403.12
 
 § 1 Toute action en responsabilité des auxiliaires du transporteur contre le gestionnaire pour des dommages causés par celui-ci, à quelque titre que ce soit, ne peut être
 exercée que dans les conditions et limitations des présentes Règles uniformes.
@@ -5653,7 +5588,9 @@ exercée que dans les conditions et limitations des présentes Règles uniformes
 exercée que dans les conditions et limitations des présentes Règles uniformes.
 
 Titre V
+
 Exercice des droits
+
 Art. 22
 
 Procédure de conciliation
@@ -5667,13 +5604,7 @@ Recours
 Le bien-fondé du paiement effectué par le transporteur sur la base des Règles uniformes CIV ou des Règles uniformes CIM ne peut être contesté, lorsque l’indemnité
 a été fixée judiciairement et que le gestionnaire, dûment assigné, a été mis à même
 d’intervenir au procès.
-
-99
-
-0.742.403.12
 Art. 24
-
-Chemin de fer
 
 For
 
@@ -5695,6 +5626,12 @@ du lendemain du décès, sans que ce délai puisse toutefois dépasser cinq ans 
 même après l’expiration du délai de prescription prévu au par. 1, si elle l’est dans le
 délai déterminé par la loi de l’Etat où les poursuites sont engagées. Toutefois, ce
 délai ne pourra être inférieur à 90 jours à compter de la date à laquelle la personne
+97
+
+0.742.403.12
+
+Chemin de fer
+
 qui exerce l’action récursoire a réglé la réclamation ou a elle-même reçu signification de l’assignation.
 § 5 La prescription est suspendue lorsque les parties au litige conviennent d’une
 procédure de conciliation ou lorsqu’elles saisissent le tribunal arbitral prévu au
@@ -5702,16 +5639,16 @@ Titre V de la Convention.
 § 6 Par ailleurs, la suspension et l’interruption de la prescription sont réglées par le
 droit national.
 
-100
+98
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
-Appendice F à la Convention12
+Appendice F à la Convention13
 
 Règles uniformes
-concernant la validation de normes techniques et l’adoption
-de prescriptions techniques uniformes applicables au matériel
+concernant la validation de normes techniques et l’adoption de
+prescriptions techniques uniformes applicables au matériel
 ferroviaire destiné à être utilisé en trafic international
 (APTU)
 
@@ -5728,7 +5665,7 @@ Définitions
 Aux fins des présentes Règles uniformes, de leur(s) annexe(s) et des PTU, outre les
 termes définis à l’art. 2 des ATMF, le terme:
 
-12
+13
 
 a)
 
@@ -5761,9 +5698,11 @@ de normalisation international reconnu selon les procédures qui lui sont
 propres;
 
 Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
-pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
+pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073). Mis à jour selon la D de la
+Commission de révision du 26 juin 2014, en vigueur pour la Suisse depuis le
+1er juil. 2015 (RO 2015 2131).
 
-101
+99
 
 0.742.403.12
 
@@ -5837,7 +5776,7 @@ c)
 
 tout organisme de normalisation national ou international chargé de la normalisation dans le domaine ferroviaire; l’art. 3, par. 2, est pris en compte;
 
-102
+100
 
 Mod. de la COTIF. Prot. 1999
 
@@ -5900,7 +5839,7 @@ des PTU autres que celle visée directement par la proposition, ces interfaces d
 § 3 L’ensemble des entités concernées participent à l’évaluation en fournissant, à
 titre gracieux, les données requises, à moins qu’elles ne soient protégées par des
 droits de propriété intellectuelle.
-103
+101
 
 0.742.403.12
 Art. 8
@@ -5910,12 +5849,12 @@ Chemin de fer
 PTU
 
 § 1 Les PTU adoptées sont publiées sur le site Web de l’Organisation.
-§ 2 En principe, chaque sous-système est soumis à une PTU. Au besoin, un soussystème pourra être couvert par plusieurs PTU et une PTU couvrir plusieurs soussystèmes.
+Par. 2 En principe, chaque sous-système est soumis à une PTU. Au besoin, un soussystème pourra être couvert par plusieurs PTU et une PTU couvrir plusieurs soussystèmes.
 § 2a Les PTU s’appliquent aux sous-systèmes neufs. Elles s’appliquent également à
-un sous-système existant lorsque celui-ci a été rénové ou renouvelé et conformément
-à la stratégie de migration visée au par. 4, let. f).
-§ 3 Au terme du processus de notification prévu à l’art. 35, par. 3 et 4 de la Convention et au minimum un mois avant l’entrée en vigueur, le Secrétaire général publie
-sur le site Web de l’Organisation
+un sous-système existant lorsque celui-ci a été rénové ou renouvelé. Cette application doit être conforme à la stratégie de migration visée au §4, let. f).
+§ 3 Au terme du processus de notification prévu à l’art. 35, §3 et 4 de la Convention
+et au minimum un mois avant l’entrée en vigueur, le Secrétaire général publie sur le
+site Web de l’Organisation:
 a)
 
 la PTU adoptée et notifiée;
@@ -5961,7 +5900,7 @@ e)
 
 préciser, dans chaque cas considéré, les procédures à appliquer pour évaluer
 la conformité aux dispositions des PTU. Ces procédures reposent sur les
-modules d’évaluation définis dans une PTU générale visée au par. 8;
+modules d’évaluation définis dans une PTU générale visée au § 8;
 
 f)
 
@@ -5970,19 +5909,19 @@ de la situation existante à la situation finale où la conformité à la PTU es
 norme; pour chaque étape, des dispositions transitoires appropriées sont
 incluses; et
 
-104
-
-Mod. de la COTIF. Prot. 1999
-
 g)
-
-0.742.403.12
 
 précisent, pour le personnel concerné, les qualifications professionnelles
 ainsi que les conditions sanitaires et de sécurité au travail exigées pour
+
+102
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 l’exploitation et la maintenance du sous-système concerné, ainsi que pour la
 mise en œuvre de la PTU.
-
 § 5 Chaque PTU doit être élaborée sur la base d’un examen d’un sous-système
 existant et préciser un ou plusieurs sous-systèmes cibles pouvant être obtenus progressivement dans un laps de temps raisonnable. En conséquence, l’adoption progressive des PTU et la conformité avec celles-ci permettent progressivement de
 réaliser l’interopérabilité du système ferroviaire.
@@ -5993,7 +5932,7 @@ un ou à plusieurs Etats parties dans les domaines des réseaux et des véhicule
 attention toute particulière doit être portée au gabarit de chargement, à l’écartement
 de la voie ou à l’espace entre les voies et aux véhicules au départ ou à destination de
 pays tiers. Pour chaque cas spécifique, les PTU stipulent les règles de mise en œuvre
-des éléments indiqués au par. 4, let. c) à g).
+des éléments indiqués au §4, let. c) à g).
 § 7 Les aspects techniques correspondant aux exigences essentielles qui ne peuvent
 pas être explicitement couverts par la PTU, seront clairement identifiés dans cette
 prescription comme «points ouverts».
@@ -6001,12 +5940,12 @@ prescription comme «points ouverts».
 référence à des sous-systèmes telles que des dispositions générales, des exigences
 essentielles ou des modules d’évaluation.
 § 9 Les PTU se présentent dans un format en deux colonnes. Quand le texte apparaît
-sur toute la largeur de la page sans colonnes, il est identique aux textes correspondants des spécifications techniques d’interopérabilité (STI) de la Communauté
-européenne. Quand le texte est scindé en deux colonnes, il est différent pour les PTU
-et les STI correspondantes ou autres réglementations de la Communauté européenne.
-Le texte de la PTU (réglementations de l’OTIF) apparaît dans la colonne de gauche,
-le texte de la STI (Communauté européenne), dans la colonne de droite. Tout à fait à
-droite la référence de la STI est indiquée.
+sur toute la largeur de la page sans colonnes, il est identique aux textes correspondants des spécifications techniques d’interopérabilité (STI) de l’Union européenne.
+Quand le texte est scindé en deux colonnes, il est différent pour les PTU et les STI
+correspondantes ou autres réglementations de l’Union européenne. Le texte de la
+PTU (réglementations de l’OTIF) apparaît dans la colonne de gauche, le texte de la
+STI (Union européenne) dans la colonne de droite. Tout à fait à droite, la référence
+de la STI est indiquée.
 Art. 8a
 
 Lacunes constatées dans les PTU
@@ -6027,7 +5966,8 @@ fait des recommandations concernant des solutions provisoires justifiées.
 § 2 Les Etats parties, les organisations régionales et les organismes d’évaluation
 sont tenus d’informer sans tarder le Secrétaire général de toute erreur ou lacune
 constatée dans une PTU.
-105
+
+103
 
 0.742.403.12
 Art. 9
@@ -6052,7 +5992,7 @@ Abrogation de l’Unité Technique
 
 L’entrée en vigueur, dans tous les Etats parties à la Convention internationale sur
 l’Unité Technique des chemins de fer, signée à Berne le 21 octobre 1882, dans sa
-teneur de 193813, des PTU adoptées par la Commission d’experts techniques conformément à l’art. 6, par. 1, entraîne l’abrogation de ladite Convention.
+teneur de 193814, des PTU adoptées par la Commission d’experts techniques conformément à l’art. 6, par. 1, entraîne l’abrogation de ladite Convention.
 Art. 11
 
 Primauté des PTU
@@ -6080,11 +6020,12 @@ Art. 12
 Spécifications techniques nationales
 
 § 1 Les Etats parties veillent à informer le Secrétaire général de leurs spécifications
-techniques nationales applicables aux véhicules ferroviaires et aux autres matériels
-ferroviaires. Le Secrétaire général publie ces spécifications dans la banque de données visée à l’art. 13 des Règles uniformes ATMF.
-13
+techniques nationales applicables aux véhicules ferroviaires. Le Secrétaire général
+publie ces spécifications dans la banque de données visée à l’art. 13 des Règles
+uniformes ATMF.
+14
 
-106
+104
 
 Non publié au RO
 
@@ -6126,7 +6067,7 @@ référence référençant de manière croisée l’ensemble des spécifications
 nationales notifiées. Ledit document, qui mentionne aussi les dispositions pertinentes des PTU et des STI correspondantes (art. 8, par. 9), sera publié sur le site
 Web de l’Organisation et tenu à jour.
 
-107
+105
 
 0.742.403.12
 
@@ -6148,7 +6089,7 @@ entre les spécifications techniques nationales d’un ou de plusieurs Etats par
 
 L’équivalence déclarée sera indiquée dans un tableau d’équivalence dans le document de référence mentionné au par. 3 ci-dessus.
 
-108
+106
 
 Mod. de la COTIF. Prot. 1999
 
@@ -6156,8 +6097,8 @@ Mod. de la COTIF. Prot. 1999
 Annexe
 
 Paramètres à vérifier en rapport avec l’admission technique
-de véhicules non conformes aux PTU et classification
-des spécifications techniques nationales
+de véhicules non conformes aux PTU et classification des
+spécifications techniques nationales
 1.
 
 Liste des paramètres
@@ -6210,7 +6151,7 @@ logiciel
 Les avertisseurs extérieurs, la signalétique, les fonctions et l’intégrité du
 logiciel, par exemple les fonctions conditionnant la sécurité et ayant une incidence sur le comportement du train, y compris du bus de train
 
-109
+107
 
 0.742.403.12
 1.8
@@ -6258,9 +6199,12 @@ Les explications et exemples en italiques ci-dessus ont un caractère purement i
 2.
 
 Classification des spécifications techniques nationales
-Les spécifications techniques nationales relatives aux paramètres identifiés à
-la section 1 sont affectées à l’un des trois groupes suivants. Les règles et restrictions de nature strictement locale ne sont pas concernées; leur vérification implique la mise en place de contrôles, d’un commun accord, par les
-entreprises ferroviaires et les gestionnaires d’infrastructures.
+
+Les spécifications techniques nationales relatives aux paramètres identifiés à la
+section 1 sont affectées à l’un des trois groupes suivants. Les règles et restrictions de
+nature strictement locale ne sont pas concernées; leur vérification implique la mise
+en place de contrôles, d’un commun accord, par les entreprises ferroviaires et les
+gestionnaires d’infrastructures.
 
 Groupe A
 Le Groupe A comprend:
@@ -6276,7 +6220,7 @@ les règles nationales réputées équivalentes, sur le plan de la sécurité fe
 
 les règles nationales réputées équivalentes, sur le plan de la sécurité ferroviaire, aux dispositions des PTU et/ou des STI.
 
-110
+108
 
 Mod. de la COTIF. Prot. 1999
 
@@ -6286,22 +6230,23 @@ Groupe B
 Le Groupe B comprend toutes les règles qui ne tombent pas dans le champ
 d’application du Groupe A ou du Groupe C, ou qu’il n’a pas encore été possible de
 classer dans l’un de ces groupes.
+
 Groupe C
 Le Groupe C comprend les règles associées aux caractéristiques techniques de
 l’infrastructure et qui sont strictement nécessaires pour garantir un usage sûr et
 interopérable sur le réseau concerné (par exemple le gabarit).
 
-111
+109
 
 0.742.403.12
 
 Chemin de fer
 
-Appendice G à la Convention14
+Appendice G à la Convention15
 
 Règles uniformes
-concernant l’admission technique de matériel ferroviaire
-utilisé en trafic international
+concernant l’admission technique de matériel ferroviaire utilisé
+en trafic international
 (ATMF)
 
 Art. 1
@@ -6325,69 +6270,77 @@ conséquences préjudiciables; les accidents sont ventilés suivants les types
 ci-après: collisions, déraillements, accidents aux passages à niveau, accidents de personnes causés par le matériel roulant en marche, incendies et
 autres;
 
+ab) «accréditation» désigne une attestation délivrée par un organisme d’accréditation national garantissant qu’un organisme d’évaluation de la conformité
+remplit les conditions fixées par les normes européennes harmonisées ou les
+normes internationales applicables et, s’il y a lieu, toute autre exigence, y
+compris celles énoncées dans les programmes sectoriels pertinents, pour
+mener une activité spécifique d’évaluation de la conformité;
+ac) «organisme d’accréditation» désigne le seul organisme d’un Etat partie qui
+procède à des accréditations en vertu d’un pouvoir qui lui est conféré par
+l’Etat;
 b)
+
+15
+
+110
 
 «admission de type de construction» désigne le droit octroyé par lequel
 l’autorité compétente autorise un type de construction de véhicule ferroviaire
 comme base d’admission à l’exploitation de véhicules répondant à ce type
-de construction;
+de construction, dont témoigne le certificat de type de conception;
 
-c)
-
-«admission à l’exploitation» désigne le droit octroyé par lequel l’autorité
-compétente autorise chaque véhicule ferroviaire ou d’autres matériels ferroviaires à circuler en trafic international;
-
-d)
-
-«Commission d’experts techniques» désigne la Commission prévue à
-l’art. 13, par. 1, let. f) de la Convention;
-
-da) «entité adjudicatrice» désigne toute entité, publique ou privée, qui commande la conception ou la construction, le renouvellement ou le réaménagement d’un sous-système. Cette entité peut être une entreprise de transport
-
-14
-
-112
-
-Nouvelle teneur selon la D de la Commission de révision du 10 déc. 2009, en vigueur
-pour la Suisse depuis le 1er déc. 2010 (RO 2011 5073).
+Nouvelle teneur selon la D de la Commission de révision du 26 juin 2014, en vigueur
+pour la Suisse depuis le 1er juil. 2015 (RO 2015 2131).
 
 Mod. de la COTIF. Prot. 1999
 
+c)
+
 0.742.403.12
 
+«admission à l’exploitation» désigne le droit octroyé par lequel l’autorité
+compétente autorise un véhicule ferroviaire à circuler en trafic international,
+dont témoigne le certificat d’exploitation;
+
+ca) «certificat d’exploitation» désigne l’attestation délivrée par l’autorité compétente portant sur l’admission à l’exploitation, avec les conditions
+d’admission;
+cb) «certificat de vérification» désigne l’attestation délivrée par l’organisme
+d’évaluation garantissant que la vérification a eu lieu avec succès;
+d)
+
+«Commission d’experts techniques» désigne la Commission prévue à
+l’art. 13, § 1, let. f) de la Convention;
+
+da) «entité adjudicatrice» désigne toute entité, publique ou privée, qui commande la conception ou la construction, le renouvellement ou le réaménagement d’un sous-système. Cette entité peut être une entreprise de transport
 ferroviaire, un gestionnaire d’infrastructure ou un détenteur, ou bien le concessionnaire qui est chargé de la mise en œuvre d’un du projet;
 e)
 
 «Etat partie» désigne tout Etat membre de l’Organisation n’ayant fait aucune
 déclaration concernant les présentes Règles uniformes conformément à
-l’art. 42, par. 1, première phrase de la Convention;
+l’art. 42, § 1, première phrase de la Convention;
 
 f)
 
-«déclaration» désigne la preuve d’une évaluation effectuée en tout ou partie
-pour confirmer qu’un véhicule, un type de construction ou un élément de
-construction respecte les dispositions des Règles uniformes APTU et de ses
-PTU (y compris les cas spécifiques applicables et les spécifications nationales en vigueur conformément à l’art. 12 Règles uniformes APTU);
+«certificat de type de conception» désigne l’attestation délivrée par l’autorité
+compétente portant sur l’admission d’un type de construction, avec les conditions d’admission;
 
 g)
 
-«élément de construction» ou «constituant» désigne tout composant élémentaire, groupe de composants, complet ou sous-ensemble d’un équipement
-incorporé ou destiné à être incorporé dans un véhicule ferroviaire, dans
-d’autres matériels ferroviaires ou dans une infrastructure; le concept
-d’«élément de construction» couvre à la fois les objets matériels et immatériels tels qu’un logiciel;
+«élément de construction» ou «constituant d’interopérabilité» désigne tout
+composant élémentaire, groupe de composants, ensemble complet ou sousensemble d’un équipement incorporé ou destiné à être incorporé dans un
+véhicule ferroviaire ou dans une infrastructure; le concept d’«élément de
+construction» couvre à la fois les objets matériels et immatériels tels qu’un
+logiciel;
 
 h)
 
-«entité chargée de la maintenance» (ECM) désigne l’entité chargée de la
-maintenance d’un véhicule, qui est inscrite en tant que telle dans le registre
-des véhicules prévu à l’art. 13; cette définition s’applique aussi à d’autres
-matériels ferroviaires;
+[réservé]
 
 i)
 
 «exigences essentielles» désignent toutes les conditions définies dans les
-Règles uniformes APTU qui doivent être remplies par le système ferroviaire,
-les sous-systèmes et les constituants d’interopérabilité, y compris les interfaces;
+PTU applicables qui doivent être remplies par le système ferroviaire, les
+sous-systèmes et les constituants d’interopérabilité, y compris les interfaces;
 
 j)
 
@@ -6406,6 +6359,13 @@ lignes ferroviaires empruntant le territoire d’au moins deux Etats parties;
 
 m) «enquête» désigne une procédure visant à prévenir les incidents et accidents
 et consistant à collecter et analyser des informations, à tirer des de conclusions, y compris la détermination des causes (actions, omissions, événements, conditions ou la combinaison de ces causes, ayant entraîné l’incident
+
+111
+
+0.742.403.12
+
+Chemin de fer
+
 ou l’accident) et, le cas échéant, à formuler des recommandations en matière
 de sécurité;
 n)
@@ -6413,27 +6373,18 @@ n)
 «détenteur» désigne la personne ou l’entité qui, ayant la qualité de propriétaire d’un véhicule ou le droit de l’utiliser, exploite le véhicule comme
 moyen de transport et est inscrite en tant que telle dans le registre des véhicules prévu à l’art. 13;
 
-113
-
-0.742.403.12
-
-Chemin de fer
-
 o)
 
-«fichier de maintenance» désigne le(s) document(s) spécifiant les tâches
-d’inspection et de maintenance à effectuer sur un (type de) véhicule ou sur
-d’autres matériels ferroviaires, qui est/sont établi(s) conformément aux
-règles et spécifications des PTU incluant, conformément à l’art. 12 des
-Règles uniformes APTU, les éventuels cas spécifiques et les spécifications
-techniques nationales en vigueur;
+«dossier de maintenance» désigne le ou les documents spécifiant les tâches
+d’inspection et de maintenance à effectuer sur un (type de) véhicule, qui sont
+établis conformément aux règles et dispositions des PTU incluant, conformément à l’art. 12 des Règles uniformes APTU, les éventuels cas spécifiques et les spécifications techniques nationales en vigueur. Le dossier de
+maintenance inclut le fichier de relevé de maintenance défini à la lettre p);
 
 p)
 
 «fichier de relevé de maintenance» désigne la documentation relative à un
-véhicule ou à d’autres matériels ferroviaires admis, qui contient le relevé de
-ses états de service ainsi que les inspections et opérations de maintenance
-effectuées sur ce véhicule;
+véhicule admis, qui contient le relevé de ses états de service ainsi que les
+inspections et opérations de maintenance effectuées sur ce véhicule;
 
 q)
 
@@ -6442,36 +6393,45 @@ q)
 r)
 
 «points ouverts» désignent les aspects techniques relatifs à des exigences
-essentielles qui n’ont pas été explicitement traités dans une PTU;
+essentielles qui n’ont pas été traités dans une PTU et y sont explicitement
+mentionnés comme tels;
 
 s)
 
-«autre matériel ferroviaire» désigne tout matériel ferroviaire destiné à être
-utilisé en trafic international, qui n’est pas un véhicule ferroviaire;
+[réservé]
 
 t)
 
-«entreprise de transport ferroviaire» désigne toute entreprise à statut privé ou
-public:
-– qui est autorisée à transporter des personnes ou des marchandises par
-chemin de fer et qui assure la traction, ou
-– qui assure uniquement la traction;
+«entreprise de transport ferroviaire» ou «entreprise ferroviaire» désigne
+toute entreprise à statut privé ou public qui est autorisée ou titulaire d’une licence en vertu du droit applicable pour fournir des services pour le transport
+ferroviaire de marchandises et/ou de voyageurs, la traction devant obligatoirement être assurée par cette entreprise; ce terme recouvre aussi les entreprises qui assurent uniquement la traction;
 
 u)
 
 «infrastructure ferroviaire» (ou juste «infrastructure») désigne l’ensemble
-des lignes ferroviaires et installations fixes dans la mesure où elles sont
-nécessaires à la compatibilité avec des véhicules ferroviaires et d’autres
-matériels ferroviaires admis conformément aux présentes Règles uniformes
-et à la circulation en toute sécurité de ces véhicules et d’autres matériels ferroviaires;
+des lignes ferroviaires et installations fixes dans la mesure où elles sont nécessaires à la compatibilité avec des véhicules ferroviaires admis conformément aux présentes Règles uniformes et à la circulation en toute sécurité de
+ces véhicules et d’autres matériels ferroviaires;
 
 v)
 
-«matériel ferroviaire» désigne les véhicules ferroviaires, les autres matériels
-ferroviaires et les infrastructures ferroviaires;
+«matériel ferroviaire» désigne les véhicules ferroviaires et les infrastructures
+ferroviaires;
 
 w) «véhicule ferroviaire» désigne tout véhicule apte à circuler sur ses propres
 roues sur des voies ferrées avec ou sans traction;
+wa) «reconnaissance» désigne:
+1. la reconnaissance par un organisme national compétent autre que
+l’organisme d’accréditation que l’entité remplit les conditions applicables, ou
+
+112
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
+2. l’acceptation par une autorité compétente des certificats, des documents
+de procédure ou des résultats des essais, délivrés par une entité d’un
+autre Etats partie;
 x)
 
 «organisation régionale» désigne une organisation telle que définie à
@@ -6483,15 +6443,7 @@ y)
 «renouvellement» désigne tout travail de substitution majeur effectué sur un
 sous-système ou une partie de ce sous-système ne modifiant pas ses performances générales;
 
-ya) «RID» désigne l’Appendice C à la Convention;
-
-114
-
-Mod. de la COTIF. Prot. 1999
-
 z)
-
-0.742.403.12
 
 «accident grave» désigne toute collision de trains ou tout déraillement de
 train faisant au moins un mort ou au moins cinq personnes grièvement blessées ou d’importants dommages au matériel roulant, à l’infrastructure ou à
@@ -6500,42 +6452,35 @@ l’environnement, et tout autre accident similaire ayant des conséquences
 «importants dommages» désignent des dommages qui peuvent être immédiatement estimés par l’organisme d’enquête à un total d’au moins 1,8 million de DTS;
 
 aa) «cas spécifique» désigne toute partie du système ferroviaire des Etats parties
-qui nécessite des dispositions particulières dans les PTU, temporaires ou
-définitives, en raison de contraintes géographiques, topographiques, d’environnement urbain ou de cohérence par rapport au système existant. Cela peut
-comprendre notamment les lignes et réseaux ferroviaires isolés du reste du
-réseau, le gabarit, l’écartement ou l’entraxe des voies, ainsi que les véhicules
-et d’autres matériels ferroviaires exclusivement destinés à un usage local,
-régional ou historique, et les véhicules et d’autres matériels ferroviaires en
-provenance ou à destination de pays tiers;
-bb) «sous-système» désigne le résultat de la division du système ferroviaire
-indiqué dans les PTU; ces sous-systèmes, pour lesquels des exigences essentielles doivent être définies, sont de nature structurelle ou fonctionnelle;
-cc) «admission technique» désigne la procédure conduite par l’autorité compétente pour admettre un véhicule ferroviaire à circuler et d’autres matériels
-ferroviaires à être utilisés en trafic international ou pour admettre le type de
-construction;
-dd) «certificat technique» désigne la preuve officielle du succès d’une admission
-technique sous la forme d’un certificat de type de conception ou d’un certificat d’exploitation valides;
-ee) «fichier technique» désigne la documentation relative au véhicule ou à un
-autre matériel ferroviaire, contenant toutes ses caractéristiques techniques
-(caractéristiques du type), y compris un manuel d’utilisation et les caractéristiques nécessaires à l’identification de l’objet/des objets concerné(s);
+mentionnée comme disposition particulière dans les PTU, de manière temporaire ou définitive, en raison de contraintes géographiques, topographiques, d’environnement urbain ou de cohérence par rapport au système
+existant. Cela peut comprendre notamment les lignes et réseaux ferroviaires
+isolés du reste du réseau, le gabarit, l’écartement ou l’entraxe des voies, ainsi
+que les véhicules exclusivement destinés à un usage local, régional ou historique, et les véhicules en provenance ou à destination de pays tiers;
+bb) «sous-système» désigne le résultat de la division du système ferroviaire indiqué dans les PTU; ces sous-systèmes, pour lesquels des exigences essentielles doivent être définies, sont de nature structurelle ou fonctionnelle;
+cc) «admission technique» désigne la procédure conduite par l’autorité compétente pour admettre un véhicule ferroviaire à circuler en trafic international
+ou pour admettre un type de construction;
+dd) [réservé];
+ee) «dossier technique» désigne la documentation relative au véhicule, contenant toutes ses caractéristiques techniques, y compris un manuel d’utilisation
+et les caractéristiques nécessaires à l’identification du ou des objets concernés, comme le décrit la PTU applicable;
+ee1) «train» désigne une formation avec traction, constituée d’un ou plusieurs véhicules ferroviaires et préparée pour l’exploitation;
 eea) «STI» désignent les spécifications techniques d’interopérabilité adoptées en
-vertu des directives 96/48/CE, 2001/16/CE et 2008/57/CE, qui couvrent
+vertu des directives 96/48/CE, 2001/16/CE ou 2008/57/CE, qui couvrent
 chaque sous-système ou chaque partie de sous-système afin de répondre aux
 exigences essentielles et de garantir l’interopérabilité du système ferroviaire;
-ff)
 
-«type de construction» désigne les caractéristiques de conception de base du
-véhicule ferroviaire ou d’autres matériels ferroviaires telles que couvertes par
-un certificat d’examen unique décrit dans le module d’évaluation SB des PTU;
-
-gg) «réaménagement» désigne tout travail de modification majeur effectué sur
-un sous-système ou une partie de ce sous-système, qui améliore ses performances générales.
-
-115
+113
 
 0.742.403.12
-Art. 3
 
 Chemin de fer
+
+ff) «type de construction» désigne les caractéristiques de conception de base du
+véhicule ferroviaire telles que couvertes par un certificat d’examen de type
+ou un certificat d’examen de la conception, décrits respectivement dans les
+modules d’évaluation SB et SH1 de la PTU GEN-D;
+gg) «réaménagement» désigne tout travail de modification majeur effectué sur
+un sous-système ou une partie de ce sous-système, qui améliore ses performances générales.
+Art. 3
 
 Admission au trafic international
 
@@ -6555,119 +6500,138 @@ c)
 
 conditions particulières d’admission selon l’art. 7a.
 
-§ 3 Les par. 1 et 2 ainsi que les articles suivants s’appliquent par analogie à
+§ 3 Les §§. 1 et 2 ainsi que les articles suivants s’appliquent par analogie à
 l’admission technique d’autres matériels ferroviaires et aux éléments de construction
 soit de véhicules, soit d’autres matériels ferroviaires.
 Art. 3a
 
 Interaction avec d’autres accords internationaux
 
-§ 1 Les véhicules ferroviaires et d’autres matériels ferroviaires mis en service
-conformément à la législation de la Communauté européenne (CE) applicable et à la
-législation nationale correspondante, sont considérés comme admis à l’exploitation
-par tous les Etats parties conformément aux présentes Règles uniformes:
+§ 1 Les véhicules ferroviaires mis en service conformément à la législation de
+l’Union européenne (UE) applicable et à la législation nationale correspondante,
+sont considérés comme admis à l’exploitation par tous les Etats parties conformément aux présentes Règles uniformes:
 a)
 
-en cas d’équivalence pleine et entière entre les dispositions des STI applicables et les PTU correspondantes; et
+en cas d’équivalence pleine et entière entre les dispositions des STI applicables et les PTU correspondantes;
 
 b)
 
-à condition que la panoplie des STI applicables, en vertu desquelles le véhicule ferroviaire ou d’autres matériels ferroviaires ont été autorisés, couvrent
-l’ensemble des aspects des sous-systèmes concernés qui font partie du véhicule; et
+à condition que les STI applicables en vertu desquelles le véhicule ferroviaire a été autorisé, couvrent l’ensemble des aspects des sous-systèmes concernés qui font partie du véhicule;
 
 c)
 
-à condition que ces STI ne contiennent aucun point ouvert relatif à la compatibilité technique avec l’infrastructure; et
+à condition que ces STI ne contiennent aucun point ouvert relatif à la compatibilité technique avec l’infrastructure;
 
 d)
 
 à condition que le véhicule ou d’autres matériels ferroviaires ne fassent pas
-l’objet d’une dérogation.
+l’objet d’une dérogation;
 
-Si ces conditions ne sont pas remplies, le véhicule ou l’autre matériel ferroviaire est
-régi par l’art. 6, par. 4.
-§ 2 Les véhicules ferroviaires et d’autres matériels ferroviaires ayant été admis à
-l’exploitation conformément aux présentes Règles uniformes, sont considérés
-comme mis en service dans les Etats membres de la Communauté européenne et
-dans les Etats appliquant la législation communautaire par suite d’accords internationaux conclus avec la Communauté européenne
-a)
+e)
 
-en cas d’équivalence pleine et entière entre les dispositions des PTU applicables et les STI correspondantes; et
+à condition que le véhicule ne fasse pas l’objet de cas spécifiques limitant les
+conditions d’admission ou l’autorisation de mise en service.
 
-b)
+Si les conditions a) à e) ne sont pas remplies, le véhicule ou l’autre matériel ferroviaire est régi par l’art. 6, § 4.
+§ 2 Les véhicules ferroviaires ayant été admis à l’exploitation conformément aux
+présentes Règles uniformes, sont considérés comme admis à la mise en service dans
 
-à condition que la panoplie des PTU applicables, en vertu desquelles le véhicule ferroviaire ou d’autres matériels ferroviaires ont été autorisés, couvrent
-l’ensemble des aspects des sous-systèmes concernés qui font partie du véhicule; et
-
-116
+114
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
+les Etats membres de l’Union européenne et dans les Etats appliquant la législation
+communautaire par suite d’accords internationaux conclus avec l’Union européenne:
+a)
+
+en cas d’équivalence pleine et entière entre les dispositions des PTU applicables et les STI correspondantes;
+
+b)
+
+à condition que la panoplie des PTU applicables, en vertu desquelles le véhicule ferroviaire ou d’autres matériels ferroviaires ont été autorisés, couvrent
+l’ensemble des aspects des sous-systèmes concernés qui font partie du véhicule;
+
 c)
 
-à condition que ces PTU ne contiennent aucun point ouvert relatif à la compatibilité technique avec l’infrastructure; et
+à condition que ces PTU ne contiennent aucun point ouvert relatif à la compatibilité technique avec l’infrastructure;
 
 d)
 
 à condition que le véhicule ou d’autres matériels ferroviaires ne fassent pas
-l’objet d’une dérogation.
+l’objet d’une dérogation;
 
-Si ces conditions ne sont pas remplies, le véhicule ou le matériel ferroviaire sera
-soumis à autorisation conformément au droit applicable dans les Etats membres de
-la Communauté européenne et dans les Etats appliquant la législation communautaire par suite d’accords internationaux conclus avec la Communauté européenne.
-§ 3 L’admission à l’exploitation, la circulation et la maintenance des véhicules
-ferroviaires et d’autres matériels ferroviaires utilisés dans les Etats membre de la
-Communauté européenne, sont régies par les législations communautaire et nationale applicables. Cette disposition est également applicable aux Etats parties appliquant la législation de la Communauté européenne pertinente par suite d’accords
-internationaux conclus avec celle-ci.
-§ 4 Les par. 1 à 2 s’appliquent par analogie aux admissions/autorisations des types
-de véhicules.
-§ 5 Une entité chargée de la maintenance (ECM) d’un wagon de marchandises,
-certifiée conformément à l’art. 15, par. 2, est réputée certifiée conformément à la
-législation de la Communauté européenne applicable et à la législation nationale
-correspondante et inversement, en cas d’équivalence pleine et entière entre le
-système de certification adopté en vertu de l’art. 14a (5) de la directive 2004/49/CE
-concernant la sécurité des chemins de fer communautaires et les règles adoptées par
-la Commission d’experts techniques conformément à l’art. 15, par. 2.
+e)
+
+à condition que le véhicule ne fasse pas l’objet de cas spécifiques limitant les
+conditions d’admission ou l’autorisation de mise en service.
+
+Si les conditions a) à e) ne sont pas remplies, le véhicule sera soumis à autorisation
+conformément au droit applicable dans les Etats membres de l’Union européenne et
+dans les Etats appliquant la législation communautaire par suite d’accords internationaux conclus avec l’Union européenne.
+§ 3 L’autorisation de mise en service, la circulation et la maintenance des véhicules
+ferroviaires destinés à être utilisés dans les Etats membres de l’Union européenne,
+sont régies par les législations communautaire et nationale applicables. Cette disposition est également applicable aux Etats parties appliquant la législation de l’Union
+européenne pertinente par suite d’accords internationaux conclus avec celle-ci. Pour
+les activités au sein de l’UE des entreprises ferroviaires et des gestionnaires
+d’infrastructure, la législation de l’Union européenne prime sur les dispositions des
+présentes Règles uniformes.
+§ 4 Les §§1 à 2 s’appliquent par analogie aux admissions/autorisations des types de
+véhicules.
+§ 5 Une entité chargée de l’entretien16 (ECE) d’un wagon de marchandises, certifiée
+conformément à l’art. 15, § 2, est réputée certifiée conformément à la législation de
+l’Union européenne applicable et à la législation nationale correspondante et inversement, en cas d’équivalence pleine et entière entre le système de certification
+adopté en vertu de l’art. 14 bis, § 5, de la directive 2004/49/CE concernant la sécurité des chemins de fer communautaires et les règles adoptées par la Commission
+d’experts techniques conformément à l’art. 15, §2. Ces règles adoptées sont énoncées à l’annexe A des présentes Règles uniformes.
 Art. 4
 
 Procédure
 
-§ 1 L’admission technique d’un véhicule s’effectue
+§ 1 L’admission technique d’un véhicule s’effectue:
+
+16
+
+Les exigences relatives à l’entité en charge de la maintenance sont énoncées à
+l’art. 15
+115
+
+0.742.403.12
+
+Chemin de fer
+
 a)
 
 soit, en une seule étape, en octroyant l’admission à l’exploitation à un véhicule individuel donné;
 
 b)
 
-soit, en deux étapes successives, en octroyant
+soit, en deux étapes successives, en octroyant:
 – l’admission de type de construction à un type de construction donné,
 – puis l’admission à l’exploitation aux véhicules individuels répondant à
-ce type de construction par une procédure simplifiée de confirmation de
+ce type de construction par une procédure de confirmation de
 l’appartenance à ce type.
+Si le véhicule est admis en une seule étape, le type de construction du véhicule est admis en même temps.
 
-§ 2 Les évaluations de la conformité d’un véhicule ou d’un élément de construction
-aux dispositions des PTU, sur lesquelles l’admission est fondée, peuvent être scindées en modules d’évaluation, chacun attesté par une déclaration. Les modules
-d’évaluation et le modèle de la déclaration sont définis par la Commission d’experts
-techniques.
+§ 2 Tout véhicule ou élément de construction est évalué en vue de sa conformité
+aux dispositions des PTU et aux spécifications techniques nationales applicables.
+La Commission d’experts techniques est compétente pour amender et révoquer les
+procédures d’évaluation et la teneur des certificats PTU.
+Les évaluations de la conformité d’un véhicule aux dispositions des PTU, sur lesquelles l’admission est fondée, peuvent être scindées en différentes parties ou contrôlées à certaines étapes par l’organisme d’évaluation, chacune attestée par une
+attestation de contrôle intermédiaire. Les modules d’évaluation et le modèle de la
+déclaration sont définis par la Commission d’experts techniques.
 § 3 Les procédures d’admission technique de l’infrastructure ferroviaire sont régies
 par les dispositions en vigueur dans l’Etat partie en question.
-
-117
-
-0.742.403.12
 Art. 5
-
-Chemin de fer
 
 Autorité compétente
 
 § 1 L’admission technique relève de l’autorité nationale ou internationale compétente en la matière conformément aux lois et prescriptions en vigueur dans chaque
-Etat partie.
-§ 2 Les autorités prévues au par. 1 peuvent transférer ou transfèrent, conformément
-aux dispositions en vigueur dans leur Etat, en tout ou partie à des organismes reconnus aptes ayant leur siège dans leur Etat, la compétence d’effectuer des évaluations,
-y compris d’établir les déclarations correspondantes.
+Etat partie, ci-après dénommée «autorité compétente».
+§ 2 Les autorités compétentes peuvent transférer ou transfèrent, conformément aux
+dispositions en vigueur dans leur Etat, en tout ou partie à des organismes
+d’évaluation aptes ayant leur siège dans leur Etat, la compétence d’effectuer des
+évaluations, y compris d’établir les certificats de vérification correspondants.
 Le transfert de compétence à:
 a)
 
@@ -6683,7 +6647,7 @@ un détenteur;
 
 d)
 
-une entité chargée de la maintenance (ECM);
+une entité chargée de l’entretien (ECE) en vertu de l’art. 15;
 
 e)
 
@@ -6691,109 +6655,73 @@ un concepteur ou constructeur de matériel ferroviaire participant directement
 ou indirectement à la construction de matériels ferroviaires;
 
 y compris les filiales des précédentes entités, est prohibé.
-§ 3 Pour être reconnus aptes, les organismes mentionnés au par. 2 doivent remplir
-les conditions suivantes:
-a)
+§ 3 Pour être reconnus ou accrédités comme organismes d’évaluation mentionnés
+au § 2, les organismes doivent remplir les conditions suivantes:
 
-l’organisme doit être indépendant dans son organisation, sa structure juridique, et sa prise de décision de toute entreprise ferroviaire, gestionnaire
-d’infrastructure, demandeur ou entité de passation de marchés; son directeur
-et le personnel responsable de la réalisation des évaluations ou de l’établissement des certificats et déclarations ne doivent pas se retrouver impliqués,
-que ce soit directement ou en tant que représentants habilités, dans la conception, la fabrication, la construction ou la maintenance des constituants,
-des véhicules ou des matériels ferroviaires ou dans l’utilisation de ces derniers. Ceci n’exclut pas pour autant la possibilité d’un échange d’informations techniques entre le fabricant ou constructeur et ledit organisme.
-
-b)
-
-L’organisme et le personnel responsable des évaluations effectuent les évaluations avec la plus grande intégrité professionnelle et la plus grande compétence technique possible et ne doivent faire l’objet ni de pressions, ni
-d’incitations, en particulier de nature financière, qui pourraient affecter leur
-jugement ou les résultats de leur inspection, en particulier de la part de personnes ou de groupes de personnes affectés par les résultats des évaluations.
-
-c)
-
-En particulier, l’organisme et le personnel responsable des évaluations sont
-indépendants, sur le plan fonctionnel, des organismes chargés des enquêtes
-en cas d’accidents.
-
-d)
-
-L’organisme emploie le personnel et possède les moyens nécessaires pour
-pouvoir exécuter de manière appropriée les tâches technico-administratives
-liées aux évaluations; il doit avoir également accès à l’équipement requis
-pour des évaluations exceptionnelles.
-
-118
+116
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
-e)
+a)
 
-Le personnel responsable des évaluations possède
-– une formation technique et professionnelle appropriée,
-– une connaissance satisfaisante des exigences relatives aux évaluations
-qu’il effectue et une pratique suffisante de ces évaluations et
-– l’aptitude à établir les certificats, comptes rendus et rapports constituant
-le compte-rendu formel des évaluations conduites.
+L’organisme d’évaluation doit être indépendant dans son organisation, sa
+structure juridique et sa prise de décision de toute entreprise ferroviaire, gestionnaire d’infrastructure, demandeur ou entité de passation de marchés.
 
-f)
+b)
 
-L’indépendance du personnel responsable des évaluations est garantie.
-Aucun agent ne peut être rémunéré sur la base du nombre d’évaluations
-effectuées ou des résultats de ces évaluations.
+En particulier, l’organisme d’évaluation et le personnel responsable des évaluations sont indépendants, sur le plan fonctionnel, des organismes chargés
+des enquêtes en cas d’accidents.
 
-g)
+c)
 
-L’organisme souscrit une assurance de responsabilité civile, à moins que
-ladite responsabilité ne soit couverte par l’Etat en vertu de la législation
-nationale ou à moins que les évaluations ne soient effectuées directement par
-l’Etat partie.
+L’organisme d’évaluation remplit les conditions énoncées dans les PTU applicables.
 
-h)
-
-Le personnel de l’organisme est lié par le secret professionnel concernant
-tout ce qui vient à sa connaissance dans l’exercice de ses fonctions (à
-l’exception des autorités administratives compétentes dans l’Etat dans lequel
-elles exercent ces activités) conformément aux présentes Règles uniformes
-ou toute exigence légale et/ou réglementations de l’Etat partie, y compris, au
-besoin, la législation de la Communauté européenne.
-
-§ 4 Les dispositions du par. 3 s’appliquent par analogie aux autorités effectuant
-l’admission technique.
+§ 4 Les dispositions du § 3 s’appliquent par analogie à l’autorité compétente pour
+les tâches mentionnées au § 2 qui n’ont pas été transférées à un organisme
+d’évaluation.
 § 5 Un Etat partie veille, par notification ou, au besoin, par les moyens prévus dans
 le droit communautaire ou dans le droit des Etats appliquant le droit communautaire
-par suite d’accords internationaux conclus avec la Communauté européenne, à ce
-que le Secrétaire général soit informé des organismes responsables de la réalisation
-des évaluations, vérifications et homologations, en indiquant le domaine de responsabilité de chacun d’eux. Le Secrétaire général publie et tient à jour une liste des
-organismes, de leur numéro d’identification et de leurs domaines de responsabilité.
-§ 6 Tout Etat partie garantit la surveillance adéquate des organismes mentionnés au
-par. 2 et retire sa compétence à tout organisme ne remplissant plus les critères prévus au par. 3, auquel cas il en informe sans délai le Secrétaire général.
-§ 7 Un Etat partie qui considère qu’une autorité d’évaluation ou d’homologation
-d’un autre Etat partie, ou qu’un organisme auquel il a transféré sa compétence, ne
-remplit pas les critères énoncés au par. 3, peut porter l’affaire devant la Commission
-d’experts techniques qui, dans les quatre mois, informe l’Etat partie en question des
-changements de toutes natures auxquels il conviendra de procéder pour que l’organisme conserve le statut qui lui a été conféré. En relation avec ce qui précède, la
-Commission d’experts techniques peut décider d’ordonner à l’Etat partie de suspendre ou de retirer les homologations délivrées sur la base des travaux effectués par
-l’organisme ou l’autorité en question.
-
-119
-
-0.742.403.12
+par suite d’accords internationaux conclus avec l’Union européenne, à informer le
+Secrétaire général de l’autorité compétente, des organismes d’évaluation et, s’il y a
+lieu, de l’organisme d’accréditation ou de l’organisme national compétent visé à
+l’art. 2, lettre wa (1), en indiquant le domaine de responsabilité de chacun d’eux. Le
+Secrétaire général publie et tient à jour une liste des autorités compétentes, organismes d’évaluation, organismes d’accréditation et organismes nationaux compétents, de leur numéro d’identification, s’il y a lieu, et de leurs domaines de responsabilité.
+§ 6 Tout Etat partie garantit la surveillance adéquate des organismes d’évaluation
+mentionnés au § 2 et retire sa compétence à tout organisme d’évaluation ne remplissant plus les critères prévus au § 3, auquel cas il en informe sans délai le Secrétaire
+général.
+§ 7 Un Etat partie qui considère qu’un organisme d’évaluation ou l’autorité compétente d’un autre Etat partie ne remplit pas les critères énoncés au § 3, peut porter
+l’affaire devant la Commission d’experts techniques qui, dans les quatre mois,
+informe l’Etat partie en question des changements de toutes natures auxquels il
+conviendra de procéder pour que l’organisme d’évaluation ou l’autorité conserve le
+statut qui lui a été conféré. En relation avec ce qui précède, la Commission d’experts
+techniques peut décider d’ordonner à l’Etat partie de suspendre ou de retirer les
+certificats techniques délivrés sur la base des travaux effectués par l’organisme
+d’évaluation ou l’autorité en question.
 Art. 6
-
-Chemin de fer
 
 Validité des certificats techniques
 
-§ 1 Les certificats techniques délivrés par l’autorité compétente d’un Etat partie
-conformément aux présentes Règles uniformes sont valides dans tous les autres Etats
-parties. Toutefois, la circulation et l’utilisation sur le territoire de ces autres Etats
-sont régies par les conditions spécifiées dans le présent article.
+§ 1 Les certificats techniques, au sens de l’art. 11, délivrés par l’autorité compétente
+d’un Etat partie conformément aux présentes Règles uniformes sont valides dans
+tous les autres Etats parties. Toutefois, la circulation et l’utilisation des véhicules
+couverts par ces certificats sur le territoire de ces autres Etats sont régies par les
+conditions spécifiées dans le présent article.
 § 2 Une admission à l’exploitation permet aux entreprises de transport ferroviaire
 d’exploiter un véhicule uniquement sur les infrastructures compatibles avec ce
+
+117
+
+0.742.403.12
+
+Chemin de fer
+
 véhicule conformément à ses spécifications et aux autres conditions d’admission; il
 incombe à l’entreprise de transport ferroviaire de s’en assurer.
 § 3 Sans préjudice de l’art. 3a, une admission à l’exploitation délivrée pour un
-véhicule conforme à l’ensemble des PTU applicables permet à ce véhicule de circuler librement sur le territoire d’autres Etats parties à condition que:
+véhicule conforme à l’ensemble des PTU applicables est valable sur le territoire
+d’autres Etats parties à condition que:
 a)
 
 toutes les exigences essentielles soient couvertes dans ces PTU; et
@@ -6801,7 +6729,8 @@ toutes les exigences essentielles soient couvertes dans ces PTU; et
 b)
 
 le véhicule ne soit pas sujet à:
-– un cas spécifique, ou
+– un cas spécifique altérant la compatibilité technique avec le réseau de
+l’Etat partie concerné, ou
 – des points ouverts relatifs à la compatibilité technique avec l’infrastructure, ou
 – une dérogation.
 
@@ -6809,8 +6738,8 @@ Les conditions de libre circulation peuvent être également spécifiées dans l
 concernées.
 § 4 a) Si, dans un Etat partie, une admission à l’exploitation a été délivrée pour un
 véhicule qui:
-– est sujet à un cas spécifique, à un point ouvert relatif à la compatibilité
-technique avec l’infrastructure ou à une dérogation, ou
+– est sujet à un cas spécifique altérant la compatibilité technique avec le
+réseau de l’Etat partie concerné, à un point ouvert relatif à la compatibilité technique avec l’infrastructure ou à une dérogation, ou
 – n’est pas conforme aux PTU relatives au matériel roulant et à toutes
 autres dispositions pertinentes; ou
 b)
@@ -6822,8 +6751,9 @@ fournir des informations techniques additionnelles telles qu’une analyse de ri
 des tests du véhicule avant de lui octroyer une admission à l’exploitation complémentaire.
 Pour la partie du véhicule conforme à une PTU ou à une partie d’une PTU, les
 autorités compétentes doivent accepter les vérifications effectuées par d’autres
-autorités compétentes conformément aux PTU. Pour l’autre partie du véhicule, les
-autorités compétentes doivent prendre pleinement en compte le tableau d’équivalence prévu à l’art. 13 des Règles uniformes APTU.
+autorités compétentes ou organismes d’évaluation conformément aux PTU. Pour
+l’autre partie du véhicule, les autorités compétentes doivent prendre pleinement en
+compte le tableau d’équivalence prévu à l’art. 13 des Règles uniformes APTU.
 Le respect:
 a)
 
@@ -6831,21 +6761,22 @@ de dispositions identiques et de dispositions déclarées équivalentes;
 
 b)
 
-de dispositions qui ne sont pas liées à un cas spécifique; et
-
-120
-
-Mod. de la COTIF. Prot. 1999
+de dispositions qui ne sont pas liées à un cas spécifique altérant la compatibilité technique avec le réseau de l’Etat partie concerné; et
 
 c)
-
-0.742.403.12
 
 de dispositions qui ne sont pas liées à la compatibilité technique avec l’infrastructure;
 
 ne fait pas l’objet d’une nouvelle évaluation.
-§ 5 Les par. 2 à 4 s’appliquent par analogie à une admission de type de construction.
+§ 5 Les §§ 2 à 4 s’appliquent par analogie à une admission de type de construction.
+
+118
+
+Mod. de la COTIF. Prot. 1999
+
 Art. 6a
+
+0.742.403.12
 
 Reconnaissance de la documentation procédurale
 
@@ -6867,21 +6798,28 @@ Art. 7
 
 Prescriptions applicables aux véhicules
 
-§ 1 Pour être et rester admis à la circulation en trafic international, un véhicule
-ferroviaire doit répondre:
+§ 1 Pour être admis à la circulation en trafic international, un véhicule ferroviaire
+doit répondre:
 a)
 
-aux PTU; et
+aux PTU applicables;
 
 b)
 
-si elles sont applicables, aux dispositions contenues dans le RID.
+si elles sont applicables, aux dispositions contenues dans le RID;
 
+c)
+
+à toute autre spécification pour satisfaire aux exigences essentielles applicables.
+
+§ 1a Chaque véhicule doit être conforme aux PTU applicables au moment de son
+admission, renouvellement ou réaménagement, conformément aux présentes Règles
+uniformes. Cette conformité doit être maintenue tant que le véhicule est utilisé.
 § 2 En l’absence de PTU applicables au sous-système, l’admission technique est
 fondée sur les spécifications techniques nationales applicables qui sont en vigueur,
 conformément à l’art. 12 des Règles uniformes APTU, dans l’Etat dans lequel une
 demande d’admission technique est faite.
-§ 3 Si les PTU ne couvrent pas l’ensemble des exigences essentielles ou dans le cas
+§ 3 Si toutes les PTU portant sur les véhicules ne sont pas en vigueur ou dans le cas
 de cas spécifiques ou de points ouverts, l’admission technique est fondée sur:
 a)
 
@@ -6895,7 +6833,7 @@ c)
 
 les spécifications techniques nationales applicables qui sont en vigueur conformément à l’art. 12 des Règles uniformes APTU.
 
-121
+119
 
 0.742.403.12
 Art. 7a
@@ -6904,26 +6842,30 @@ Chemin de fer
 
 Dérogations
 
-La Commission d’experts techniques adopte des directives ou dispositions obligatoires concernant les dérogations aux dispositions de l’art. 7 et les méthodes
-d’évaluation qui peuvent être ou sont utilisées.
+La Commission d’experts techniques est compétente pour l’adoption des directives
+ou dispositions obligatoires concernant les dérogations aux PTU structurelles et
+fonctionnelles.
+Ces directives et dispositions sont énoncées à l’annexe B des présentes Règles
+uniformes.
 Art. 8
 
 Prescriptions applicables à l’infrastructure ferroviaire
 
-§ 1 Pour garantir qu’un véhicule ferroviaire admis à circuler en trafic international
-conformément aux présentes Règles uniformes, circulera en toute sécurité sur
-l’infrastructure ferroviaire et qu’il sera compatible avec elle, l’infrastructure ferroviaire doit répondre:
+§ 1 L’infrastructure ferroviaire doit répondre:
 a)
 
-aux dispositions contenues dans les PTU; et
+aux dispositions contenues dans les PTU;
 
 b)
 
-si elles sont applicables, aux dispositions contenues dans le RID.
+si elles sont applicables, aux dispositions contenues dans le RID;
+
+c)
+
+à toute autre spécification pour satisfaire aux exigences essentielles applicables.
 
 § 2 L’admission de l’infrastructure et la surveillance de sa maintenance demeurent
-régies par les dispositions en vigueur dans l’Etat partie dans lequel se situe
-l’infrastructure.
+régies par les dispositions en vigueur dans l’Etat partie dans lequel se situe l’infrastructure.
 § 3 Les art. 7 et 7a s’appliquent par analogie à l’infrastructure.
 Art. 9
 
@@ -6938,87 +6880,74 @@ prescriptions techniques figurant dans les PTU et d’y satisfaire de façon per
 lors de la construction et de la gestion de cette infrastructure.
 Art. 10
 
-Demande et octroi de certificats techniques,
-déclarations et conditions afférentes
+Demande et octroi de certificats techniques, déclarations et
+conditions afférentes
 
 § 1 L’octroi d’un certificat technique est attaché au type de construction d’un véhicule ferroviaire ou au véhicule ferroviaire proprement dit.
-§ 2 Une demande de certificat technique peut être faite par:
-a)
+§ 2 [réservé]
+§ 3 La demande de certificat technique peut être faite auprès de l’autorité compétente de n’importe quel Etat partie.
+§ 3a La demande d’évaluation et de délivrance des certificats et déclarations PTU
+correspondants peut être déposée auprès de tout organisme d’évaluation auquel une
+autorité compétente a transféré tout ou partie de ses compétences pour la réalisation
+des évaluations en vertu de l’art. 5, par. 2.
 
-le constructeur;
-
-b)
-
-une entreprise de transport ferroviaire;
-
-c)
-
-le détenteur du véhicule;
-
-d)
-
-le propriétaire du véhicule;
-
-e)
-
-le gestionnaire d’infrastructure.
-
-122
+120
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
-§ 3 La demande de certificat technique, y compris les déclarations appropriées, peut
-être faite auprès de toute autorité compétente ou de tout organisme de l’un des Etas
-parties, dans le cadre des compétences prévues à l’art. 5.
-§ 4 Si l’art. 6, par. 4 s’applique au véhicule, le demandeur indique les Etats parties
-(ou, le cas échéant, les lignes) pour lesquels les certificats techniques sont requis de
-manière à garantir la libre circulation; dans ce cas, les autorités et les organismes
-d’évaluation compétents doivent coopérer de façon à faciliter le processus pour le
+§ 4 Si l’art. 6, § 4 s’applique au véhicule, le demandeur indique les Etats parties (ou,
+le cas échéant, les lignes) pour lesquels les certificats techniques sont requis de
+manière à garantir la libre circulation; dans ce cas, les autorités compétentes et les
+organismes d’évaluation doivent coopérer de façon à faciliter le processus pour le
 demandeur.
 § 5 L’ensemble des frais occasionnés par le processus d’admission est supporté par
 le demandeur, sauf disposition contraire des lois et prescriptions en vigueur dans
-l’Etat dans lequel l’admission est octroyée. L’exécution d’admissions techniques
-aux fins de profit est prohibée.
+l’Etat dans lequel l’admission à l’exploitation est octroyée. L’octroi d’admissions à
+l’exploitation par l’autorité compétente dans un but lucratif est prohibé.
 § 5a L’ensemble des décisions, évaluations, tests, etc. sont exécutés de manière non
 discriminatoire.
-§ 6 Le demandeur élabore et joint à sa demande un fichier technique et un fichier de
-maintenance contenant les informations requises dans les PTU. L’organisme
-d’évaluation vérifie, corrige et ajoute des informations appropriées à ces fichiers afin
-qu’ils reflètent les propriétés du véhicule.
-§ 7 Chaque évaluation effectuée est décrite par l’évaluateur dans un rapport
-d’évaluation qui justifie les évaluations en l’occurrence effectuées et précise les
-dispositions par rapport auxquelles l’objet a été évalué et si celui-ci a réussi ou raté
-l’évaluation.
-§ 8 Celui qui demande un certificat d’exploitation par la procédure d’admission
-technique simplifiée (art. 4, par. 1, let. b) joint à sa demande le certificat de type de
-conception, établi conformément à l’art. 11, par. 2, et démontre, de manière appropriée, que les véhicules pour lesquels il demande un certificat d’exploitation correspondent à ce type de construction.
+§ 6 Le demandeur élabore et joint à sa demande un dossier technique contenant les
+informations requises dans les PTU applicables. L’organisme d’évaluation établit le
+dossier technique.
+§ 7 Chaque évaluation effectuée est décrite par l’organisme d’évaluation dans un
+rapport d’évaluation qui justifie les évaluations en l’occurrence effectuées et précise
+les dispositions par rapport auxquelles l’objet a été évalué et si celui-ci a réussi ou
+raté l’évaluation.
+§ 8 Le demandeur d’un certificat d’exploitation utilisant la procédure d’admission
+technique énoncée à l’art. 4, § 1, lettre b) joint à sa demande le certificat de type de
+conception, établi conformément à l’art. 11, § 2, et démontre, de manière appropriée,
+que les véhicules pour lesquels il demande un certificat d’exploitation correspondent
+à ce type de construction.
+Pour les nouveaux véhicules, un certificat de vérification PTU délivré par un organisme d’évaluation conformément à la PTU applicable constitue un moyen de
+preuve adéquat.
 § 9 Un certificat technique est octroyé en principe pour une durée illimitée; son
 champ d’application peut être général ou restreint.
 § 10 En cas de modification de dispositions pertinentes des prescriptions mentionnées à l’art. 7, sur la base desquelles un type de construction a été admis, et
 d’absence de dispositions provisoires pertinentes, l’Etat partie dans lequel le certificat de type de conception a été délivré, décide, après consultation des autres Etats
 dans lesquels le certificat est valide conformément à l’art. 6, si le certificat peut
-conserver sa validité ou s’il doit être renouvelé. Les critères à vérifier en cas de
-renouvellement d’une admission de type de construction ne peuvent concerner que
-les dispositions modifiées. Ledit renouvellement n’affecte pas les admissions à
-l’exploitation déjà octroyées sur la base de types précédemment admis.
+conserver sa validité ou s’il doit être renouvelé pour l’admission de nouveaux véhicules selon ce type. Les critères à vérifier en cas de renouvellement d’une admission
+de type de construction ne peuvent concerner que les dispositions modifiées. Ledit
+renouvellement n’affecte pas les admissions à l’exploitation déjà octroyées à des
+véhicules sur la base de types précédemment admis.
 § 11 En cas de renouvellement ou de réaménagement, l’entité adjudicatrice ou le
 constructeur envoie à l’Etat partie concerné un dossier décrivant le projet. L’Etat
-partie examine ce dossier et, prenant en compte la stratégie de mise en œuvre figurant dans les PTU applicables, décide si l’étendue des travaux est telle qu’une nouvelle admission à l’exploitation au sens des présentes Règles uniformes est nécesaire.
-123
+partie examine ce dossier et, prenant en compte la stratégie de mise en œuvre figurant dans les PTU applicables, décide si l’étendue des travaux est telle qu’une nouvelle admission à l’exploitation au sens des présentes Règles uniformes est nécessaire. Une nouvelle admission à l’exploitation est nécessaire dans tous les cas où le
+121
 
 0.742.403.12
 
 Chemin de fer
 
-Une nouvelle admission à l’exploitation est nécessaire dans tous les cas où le niveau
-de sécurité général du sous-système concerné peut être affecté de manière négative
-par les travaux envisagés. Si une nouvelle admission est nécessaire, l’Etat partie
-décide dans quelle mesure les dispositions des PTU afférentes doivent être appliquées au projet.
+niveau de sécurité général du sous-système concerné peut être affecté de manière
+négative par les travaux envisagés. Si une nouvelle admission est nécessaire, l’Etat
+partie décide dans quelle mesure les dispositions des PTU afférentes doivent être
+appliquées au projet.
 L’Etat partie prend sa décision au plus tard dans les quatre mois suivant la soumission du dossier complet par le demandeur.
 Lorsqu’une nouvelle admission est nécessaire et si les PTU ne sont pas pleinement
-appliquées, l’Etat partie notifie au Secrétaire général
+appliquées, le véhicule est soumis à une nouvelle admission aux conditions de
+l’art. 6, § 4, et l’Etat partie notifie au Secrétaire général:
 a)
 
 la raison pour laquelle une PTU n’est pas pleinement appliquée;
@@ -7029,13 +6958,12 @@ les caractéristiques techniques applicables en lieu et place des PTU; et
 
 c)
 
-les organismes responsables de la fourniture des informations requises sous
-a) et b).
+les organismes responsables de l’évaluation des caractéristiques techniques
+visées à la lettre b).
 
 Le Secrétaire général publie l’information notifiée sur le site Web de l’Organisation.
-§ 12 Le par. 11 s’applique par analogie à un certificat de type de conception et à
-toute déclaration concernant la construction ou les éléments de construction en
-question.
+§ 12 Le § 11 s’applique par analogie à un certificat de type de conception et à toute
+déclaration concernant la construction ou les éléments de construction en question.
 Art. 10a
 
 Règles relatives aux retraits ou suspensions des certificats techniques
@@ -7065,21 +6993,20 @@ selon l’art. 10, par. 10, ne sont pas remplies ou respectées.
 
 § 3 Seule l’autorité qui a octroyé le certificat de type de conception ou le certificat
 d’exploitation peut le retirer.
+§ 4 Le certificat d’exploitation est suspendu:
+a)
 
-124
+122
+
+lorsque les contrôles techniques, les inspections, la maintenance et l’entretien du véhicule ferroviaire prescrits dans son dossier de maintenance, dans
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
-§ 4 Le certificat d’exploitation est suspendu
-a)
-
-lorsque les contrôles techniques, les inspections, la maintenance et l’entretien du véhicule ferroviaire prescrits dans son fichier de maintenance, dans
 les PTU, dans les conditions particulières d’admission prévues à l’art. 7a ou
 dans les prescriptions de construction et d’équipement contenues dans le
 RID ne sont pas exécutés (ou si les délais ne sont pas observés);
-
 b)
 
 si, en cas d’avarie grave causée à un véhicule ferroviaire, l’ordre de présentation du véhicule émanant de l’autorité compétente n’est pas suivi d’effet;
@@ -7096,15 +7023,15 @@ si les spécifications nationales applicables qui sont en vigueur conformément
 parties concerné(s).
 
 § 5 Le certificat d’exploitation devient caduc lorsque le véhicule ferroviaire est
-retiré du service. Le retrait du service est notifié à l’autorité compétente qui a accordé l’admission à l’exploitation.
-§ 6 Les par. 1 à 4 s’appliquent par analogie au certificat de type de conception.
+retiré du service. Le retrait du service est notifié conformément à l’art. 13, § 4.
+§ 6 Les §§ 1 à 4 s’appliquent par analogie au certificat de type de conception.
 Art. 10b
 
 Règles relatives aux évaluations et procédures
 
-§ 1 La Commission d’experts techniques a la compétence d’adopter d’autres dispositions obligatoires concernant les évaluations et règles procédurales d’admission
-technique.
-§ 2 En outre, et sans contradiction aucune avec les dispositions fixées par la Commission d’experts techniques conformément au par. 1, les Etats parties ou les organisations régionales peuvent adopter (ou conserver) des dispositions concernant des
+§ 1 La Commission d’experts techniques est compétente pour l’adoption de dispositions obligatoires concernant les évaluations et règles procédurales d’admission
+technique. Les prescriptions pour les évaluations sont fixées dans la PTU y afférente.
+§ 2 En outre, et sans contradiction aucune avec les dispositions fixées par la Commission d’experts techniques conformément au § 1, les Etats parties ou les organisations régionales peuvent adopter (ou conserver) des dispositions concernant des
 procédures obligatoires détaillées et non-discriminatoires relatives aux évaluations et
 exigences posées en matière de déclarations. Ces dispositions sont notifiées au
 Secrétaire général, qui en avise la Commission d’experts techniques, et publiées par
@@ -7123,13 +7050,7 @@ véhicule ferroviaire;
 
 b)
 
-contient le fichier technique et le fichier de maintenance en pièces jointes;
-
-125
-
-0.742.403.12
-
-Chemin de fer
+contient le dossier technique en pièce jointe;
 
 c)
 
@@ -7140,6 +7061,11 @@ ferroviaires répondant à ce type de construction;
 d)
 
 contient le(s) rapport(s) d’évaluation en pièce(s) jointe(s);
+123
+
+0.742.403.12
+
+Chemin de fer
 
 e)
 
@@ -7151,12 +7077,17 @@ spécifie l’autorité compétente ayant délivré le certificat et la date de 
 
 g)
 
-contient, le cas échéant, sa période de validité.
+contient, le cas échéant, sa période de validité;
+
+h)
+
+comporte en pièces jointes, pour les véhicules soumis à l’art. 6, § 4, des
+copies des admissions nationales supplémentaires s’il y en a.
 
 § 3 Le certificat d’exploitation comprend:
 a)
 
-toutes les informations indiquées au par. 2; et
+toutes les informations indiquées au § 2; et
 
 b)
 
@@ -7172,39 +7103,39 @@ d)
 le cas échéant, sa période de validité.
 
 § 4 Le certificat d’exploitation peut couvrir un groupe de véhicules individuels de
-même type, auquel cas les informations requises conformément au par. 3 sont spécifiées de manière identifiable pour chacun des véhicules composant ce groupe, et le
-fichier technique contient une liste de la documentation identifiable concernant les
+même type, auquel cas les informations requises conformément au § 3 sont spécifiées de manière identifiable pour chacun des véhicules composant ce groupe, et le
+dossier technique contient une liste de la documentation identifiable concernant les
 tests effectués sur chaque véhicule.
-§ 5 Le fichier technique et le fichier de maintenance contiennent les informations
-requises conformément aux dispositions des PTU.
+§ 5 Le dossier technique contient les informations requises conformément aux
+dispositions des PTU.
 § 6 Les certificats sont imprimés dans l’une des langues de travail conformément à
-l’art. 1, par. 6 de la Convention.
-§ 7 Les certificats et déclarations sont délivrés au demandeur.
+l’art. 1er, § 6 de la Convention.
+§ 7 Les certificats visés aux §§ 2 et 3 sont délivrés au demandeur par l’autorité
+compétente.
 § 8 Le certificat d’exploitation est attaché à l’objet. Une fois le véhicule en service,
-le détenteur du certificat d’exploitation (y compris le fichier technique et le fichier
-de maintenance), s’il ne s’agit pas du détenteur actuel, le remet sans délai au détenteur actuel conjointement au fichier de relevé de maintenance, et met à disposition
-toutes les instructions détaillées (supplémentaires) concernant l’exploitation et la
-maintenance qui sont toujours en sa possession.
-§ 9 Le par. 8 s’applique par analogie aux véhicules et matériels ferroviaires admis
+le détenteur du certificat d’exploitation (y compris le dossier technique), s’il ne
+s’agit pas du détenteur actuel, le remet sans délai au détenteur actuel conjointement
+au fichier de maintenance, et met à disposition toutes les instructions concernant
+l’exploitation et la maintenance qui sont toujours en sa possession.
+§ 9 Le § 8 s’applique par analogie aux véhicules et matériels ferroviaires admis
 conformément à l’art. 19, la documentation en question étant en l’occurrence la
 documentation relative à l’homologation et toute autre documentation contenant des
-informations en tout ou en partie similaires à celles demandées dans les spécifications relatives au fichier technique, au fichier de maintenance et au fichier de relevé
-de maintenance.
-
-126
-
-Mod. de la COTIF. Prot. 1999
-
+informations en tout ou en partie similaires à celles demandées dans les spécifications relatives au dossier technique et au dossier de maintenance.
 Art. 12
-
-0.742.403.12
 
 Modèles uniformes
 
 § 1 L’Organisation prescrit des modèles uniformes des certificats mentionnés à
-l’art. 11, des déclarations décidées conformément à l’art. 4, par. 2 et du rapport
-d’évaluation conformément à l’art. 10, par. 7.
-§ 2 Les modèles sont élaborés et adoptés par la Commission d’experts techniques.
+l’art. 11 et du rapport d’évaluation conformément à l’art. 10, § 7.
+§ 2 Les modèles sont élaborés et adoptés par la Commission d’experts techniques et
+publiés sur le site Web de l’Organisation.
+
+124
+
+Mod. de la COTIF. Prot. 1999
+
+0.742.403.12
+
 § 3 La Commission d’experts techniques peut décider d’autoriser des certificats et
 déclarations faits sur un autre modèle spécifié que celui prescrit dans les Règles
 uniformes, mais qui contient les informations requises conformément à l’art. 11,
@@ -7213,117 +7144,141 @@ Art. 13
 
 Registres
 
-§ 1 Un registre sous forme de banque de données électroniques contenant des
-informations concernant les véhicules ferroviaires pour lesquels un certificat
-d’exploitation a été délivré, et les types de constructions pour lesquels un certificat
-de type de conception a été délivré, est créé et tenu à jour sous la responsabilité de
-l’Organisation. Le registre comprend les véhicules ferroviaires admis conformément
-à l’art. 19; il peut englober des véhicules ferroviaires admis à la circulation en trafic
-national uniquement.
-§ 2 La banque de données comprend également un registre contenant des informations concernant les autorités compétentes et les organismes auxquels la compétence
-a été transférée conformément à l’art. 5, ainsi que les contrôleurs accrédités/
-reconnus conformément à l’art. 15, par. 2.
-§ 3 La Commission d’experts techniques peut décider d’inclure dans la banque de
+§ 1 Un registre national des véhicules (RNV) est établi conformément aux spécifications adoptées par la Commission d’experts techniques sous forme de banque de
+données électroniques contenant des informations concernant les véhicules ferroviaires pour lesquels un certificat d’exploitation a été délivré. Le registre comprend
+également les véhicules ferroviaires admis conformément à l’art. 19; il peut englober
+des véhicules ferroviaires admis à la circulation en trafic national uniquement.
+§ 1a L’Organisation crée et tient à jour, ou rend accessible, un registre des certificats des entités chargées de l’entretien (ECE) et des organismes de certification des
+ECE.
+§ 1b L’Organisation crée et tient à jour, ou rend accessible, un registre des codes
+marquage du détenteur de véhicule.
+§ 2 [réservé]
+§ 3 La Commission d’experts techniques peut décider d’inclure dans une banque de
 données d’autres données qui seront utilisées dans l’exploitation ferroviaire telles
-que des informations concernant les déclarations, les inspections et la maintenance
-des véhicules admis (y compris la prochaine inspection prévue) ainsi que des informations concernant les incidents et accidents et les registres précisant le codage des
-véhicules, les sites, les entreprises de transport ferroviaire, les détenteurs, les gestionnaires d’infrastructure, les ateliers, les constructeurs, les entités chargées de la
-maintenance (ECM), etc.
-§ 4 La Commission d’experts techniques définit l’architecture technico-fonctionnelle de la banque de données ainsi que les données nécessaires, la date et la manière
-dont les données seront fournies, la nature des droits d’accès et autres aspects
-d’ordre administratif et organisationnel, y compris le type de structure de la base de
-données à appliquer. Dans tous les cas, le changement de détenteur, d’ECM, les
-retraits de service, les immobilisations officielles, les suspensions et retraits de
-certificats, les déclarations ou autre attestation et les modifications apportées à un
-véhicule qui dérogeraient du type de construction admis, sont communiqués sans
-délai au Secrétaire général.
-
-127
-
-0.742.403.12
-
-Chemin de fer
-
+que les types de conception, des informations concernant les déclarations, les inspections et la maintenance des véhicules admis (y compris la prochaine inspection
+prévue), les informations nécessaires pour déterminer s’il y a compatibilité technique entre le véhicule et le réseau, ainsi que des informations concernant les incidents et accidents et les registres précisant le codage des véhicules, les lieux, les
+entreprises de transport
+§ 4 La Commission d’experts techniques est compétente pour décider des modifications, de la fusion ou du retrait des registres et bases de données visées dans le
+présent article. La Commission d’experts techniques définit l’architecture technicofonctionnelle des registres spécifiés dans le présent article et peut également précisér
+les données à inclure, la date et la manière dont les données seront fournies, la nature
+des droits d’accès et autres aspects d’ordre administratif et organisationnel, y compris le type de structure de la base de données à appliquer. Dans tous les cas, le
+changement de détenteur, d’ECE, les retraits de service, les immobilisations officielles, les suspensions et retraits de certificats, les déclarations ou autre attestation
+et les modifications apportées à un véhicule qui dérogeraient du type de construction
+admis, sont communiqués sans délai par le titulaire de l’enregistrement à l’entité
+tenant le registre.
 § 5 Pour l’application du présent article, la Commission d’experts techniques considèrera les registres établis par les Etats parties et les organisations régionales de
 manière à réduire toute charge excessive pour les parties concernées telles que les
 organisations régionales, les Etats parties, les autorités compétentes et l’industrie.
 Afin également de réduire au minimum les coûts pour l’Organisation et d’obtenir
 des systèmes de registres cohérents, toutes les parties concernées coordonneront
+125
+
+0.742.403.12
+
+Chemin de fer
+
 avec l’Organisation leurs plans et le développement des registres qui rentrent dans le
 champ d’application des présentes Règles uniformes.
-§ 6 Les données enregistrées dans la banque de données sont considérées comme
-preuve réfutable de l’admission technique d’un véhicule ferroviaire.
+§ 6 Les données enregistrées dans la banque de données conformément au § 1 sont
+considérées comme preuve réfutable de l’admission technique d’un véhicule ferroviaire.
 § 7 La Commission d’experts techniques peut décider que les frais de création et de
 fonctionnement de la banque de données seront supportés en tout ou partie par les
-utilisateurs; la fourniture et la modification des données seront gratuites, leur consultation pouvant par contre faire l’objet d’une taxation.
+utilisateurs.
 Art. 14
 
 Inscriptions et signes
 
-§ 1 Les véhicules ferroviaires admis à la circulation doivent porter:
-a)
-
-un signe, qui établit clairement qu’ils ont été admis à la circulation en trafic
-international conformément aux présentes Règles uniformes; et
-
-b)
-
-les autres inscriptions et signes prescrits dans les PTU, y compris un code
-d’identification unique (le numéro du véhicule).
-
-L’autorité compétente octroyant l’admission à l’exploitation est tenue de s’assurer
-qu’un code d’identification alphanumérique a été assigné à chaque véhicule. Ce
-code, qui inclut le code du pays du premier Etat ayant admis le véhicule, doit être
-marqué sur chaque véhicule et être entré dans le Registre national des véhicules
-(NVR) de cet Etat, ainsi que l’exige l’art. 13.
-§ 2 La Commission d’experts techniques fixe le signe prévu au par. 1, let. a), ainsi
-que les délais de transition pendant lesquels les véhicules ferroviaires admis à la
-circulation en trafic international peuvent porter des inscriptions et signes dérogeant
-à ceux prescrits selon le par. 1.
+§ 1 Les véhicules ferroviaires admis à la circulation doivent porter les inscriptions
+et signes prescrits dans les PTU, y compris un numéro unique du véhicule.
+L’autorité compétente octroyant la (première) admission à l’exploitation est tenue de
+s’assurer qu’un code d’identification alphanumérique a été assigné à chaque véhicule. Ce code, qui inclut le code du pays du premier Etat ayant admis le véhicule,
+doit être marqué sur chaque véhicule et être entré dans le RNV de cet Etat.
+§ 2 La Commission d’experts techniques peut fixer un signe établissant que le
+véhicule qui le porte a été admis à l’exploitation en trafic international en vertu des
+présentes Règles uniformes.
+§ 3 La Commission d’experts techniques peut fixer les délais de transition pendant
+lesquels les véhicules ferroviaires admis à la circulation en trafic international peuvent porter des inscriptions et signes dérogeant à ceux prescrits selon les § 1 et 2.
 Art. 15
 
 Maintenance
 
-§ 1 Les véhicules ferroviaires et les autres matériels ferroviaires doivent être en bon
-état d’entretien de façon à se conformer aux dispositions spécifiées dans les PTU et
-à y satisfaire en permanence, et de façon à ce que leur état ne compromette en
-aucune manière la sécurité d’exploitation et ne nuise pas à l’infrastructure, à
-l’environnement et à la santé publique lors de leur circulation ou de leur utilisation
-en trafic international. A cet effet, les véhicules ferroviaires et les autres matériels
-ferroviaires doivent être disponibles pour l’entretien, les inspections et la maintenance et être soumis à l’entretien, aux inspections et à la maintenance tels que prescrits dans le fichier de maintenance joint au certificat d’exploitation, dans les PTU,
-dans les conditions particulières d’admission conformément à l’art. 7a et dans les
-dispositions contenues dans le RID.
-128
+§ 1 Les véhicules ferroviaires doivent être en bon état d’entretien de façon à se
+conformer aux dispositions spécifiées à l’art. 7. L’état des véhicules ne doit compromettre en aucune manière la sécurité d’exploitation et ne doit pas nuire à
+l’infrastructure, à l’environnement et à la santé publique lors de leur circulation ou
+de leur utilisation en trafic international. À cet effet, les véhicules ferroviaires doivent être mis à disposition pour l’entretien, les inspections et la maintenance prescrits dans le dossier de maintenance et y être soumis. Il incombe au détenteur de
+designer une ECE à cet effet.
+§ 2 Une ECE est assignée à chaque véhicule avant son admission à l’exploitation ou
+son utilisation sur le réseau, et enregistrée dans la banque de données prévue à
+l’art. 13. L’ECE garantit, au moyen d’un système de maintenance, que les véhicules
+dont la maintenance lui a été confiée sont aptes à circuler en toute sécurité. L’ECE
+peut faire appel à des sous-traitants, y compris à des ateliers de maintenance.
+La Commission d’experts techniques est compétente pour l’adoption et l’amendement des règles de certification et d’audit des ECE et des ateliers de maintenance.
+Ces règles sont énoncées à l’annexe A des présentes Règles uniformes.
+L’ECE pour un wagon de marchandises doit être certifiée par un organisme de
+certification des ECE accrédité ou reconnu dans l’un des Etats parties conformément
+à l’annexe A des présentes Règles uniformes.
+126
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
-§ 2 Une entité chargée de la maintenance (ECM) est assignée à chaque véhicule
-avant son admission à l’exploitation ou son utilisation sur le réseau, et enregistrée
-dans la banque de données prévue à l’art. 13. Une entreprise ferroviaire, un gestionnaire d’infrastructure ou un détenteur peut être une ECM. L’ECM garantit, au
-moyen d’un système de maintenance, que les véhicules dont la maintenance lui a été
-confiée sont aptes à circuler en toute sécurité. L’ECM effectue elle-même la maintenance ou la sous-traite à des ateliers de maintenance.
-L’ECM pour un wagon de marchandises doit détenir un certificat valide délivré par
-un contrôleur externe accrédité/reconnu dans l’un des Etats parties.
-La Commission d’experts techniques adopte des règles détaillées complémentaires
-concernant la certification et le contrôle des ECM, les contrôleurs accrédités/reconnus, leur accréditation/reconnaissance ainsi que les contrôles et certificats de contrôle. Lesdites règles précisent si elles sont équivalentes aux critères applicables au
-système de certification des ECM adoptés au sein de la Communauté européenne ou
-dans les Etats appliquant la législation communautaire par suite d’accords internationaux conclus avec la Communauté européenne.
-Lesdites règles, qui englobent également des règles relatives au retrait et à la suspension des certificats et accréditations, sont définies dans une Annexe aux présentes
-Règles uniformes dont elles forment partie intégrante.
-§ 3 Un exploitant ferroviaire est responsable de la circulation, en toute sécurité, de
-ses trains, et doit veiller á ce que les véhicules en circulation soient convenablement
-entretenus. L’ECM doit par conséquent garantir que des informations fiables concernant les données et processus de maintenance soient mises à la disposition de
-l’exploitant ferroviaire, et l’exploitant ferroviaire doit fournir à l’ECM, en temps
-utile, les données et informations concernant l’exploitation de ses véhicules et des
-autres matériels ferroviaires dont l’ECM est chargée. Dans les deux cas, les données
-et informations en question sont spécifiées dans l’Annexe mentionnée au par. 2.
-§ 4 L’ECM d’un véhicule admis établit et tient à jour un fichier de relevé de maintenance relatif au dit véhicule. Le relevé est tenu à la disposition de l’autorité nationale compétente qui peut le contrôler.
-§ 5 La Commission d’experts techniques peut adopter des directives ou réglementations sur la certification et le contrôle des ateliers de maintenance et la reconnaissance mutuelle des certificats et contrôles. Les réglementations prévues au présent
-paragraphe sont définies dans une Annexe aux présentes Règles uniformes dont elles
-font partie intégrante, et sont publiées sur le site Web de l’Organisation.
+§ 3 Dans la mesure où cela est nécessaire à la maintenance, le détenteur met à
+disposition de l’ECE les éléments concernant les consignes de maintenance, de
+surveillance continue ou périodique, de réglage et d’entretien.
+L’ECE doit garantir, soit directement, soit par l’intermédiaire du détenteur, que des
+informations fiables concernant la maintenance et les restrictions relatives à
+l’exploitation, nécessaires et suffisantes pour assurer la sécurité de l’exploitation,
+sont mises à la disposition de l’exploitant ferroviaire
+L’exploitant ferroviaire doit fournir à l’ECE en temps utile, soit directement, soit par
+l’intermédiaire du détenteur, les informations concernant l’exploitation de ses véhicules (dont le kilométrage, le type et l’étendue des activités, les incidents ou accidents) dont l’ECE est chargée.
+§ 4 L’ECE d’un véhicule admis établit et tient à jour le dossier de maintenance et le
+fichier de relevé de maintenance relatif au dit véhicule. L’ECE informe le détenteur
+des mises à jour au fichier de relevé de maintenance. Les fichiers sont tenus à la
+disposition de l’autorité nationale compétente qui peut le contrôler.
+Art. 15a
+
+Composition et exploitation des trains
+
+§ 1 L’entreprise de transport ferroviaire contrôle les risques associés à ses activités,
+particulièrement ceux liés à l’exploitation des trains. À cet effet, elle s’assure que
+ces trains satisfont aux exigences essentielles et:
+a)
+
+veille à ce que les trains soient composés et préparés de manière correcte et
+sûre;
+
+b)
+
+tient compte des informations nécessaires pour l’exploitation en toute sécurité de chaque véhicule, y compris des éventuelles restrictions d’exploitation;
+
+c)
+
+n’utilise les véhicules que dans leurs limites et conditions d’utilisation;
+
+d)
+
+respecte les prescriptions relatives à l’exploitation en trafic international,
+telles que celles prévues dans les PTU applicables;
+
+e)
+
+s’assure que chaque véhicule s’est vu attribué une ECE et, au besoin, que
+l’ECE dispose d’un certificat valide.
+
+§ 2 Les règles énoncées au § 1 s’appliquent par analogie aux entités autres que les
+entreprises de transport ferroviaire, qui exploitent les trains sous leur propre responsabilité.
+§ 3 Dans la mesure où cela est nécessaire à l’exploitation, le détenteur met à disposition de toute entreprise de transport ferroviaire exploitant le véhicule les éléments
+concernant les conditions et limites d’utilisation ainsi que l’entretien et la surveillance continue ou périodique.
+§ 4 Dans la mesure où cela est nécessaire à l’exploitation, le gestionnaire d’infrastructure met à disposition de toute entreprise de transport ferroviaire exploitant le
+véhicule sur son réseau les éléments concernant les caractéristiques de l’infrastructure.
+
+127
+
+0.742.403.12
 Art. 16
+
+Chemin de fer
 
 Incidents, accidents et avaries graves
 
@@ -7335,19 +7290,13 @@ a)
 de prendre, sans délai, toutes les mesures nécessaires pour assurer la sécurité
 du trafic ferroviaire, le respect de l’environnement et la santé publique; et
 
-129
-
-0.742.403.12
 b)
-
-Chemin de fer
 
 d’établir les causes de l’incident, de l’accident ou de l’avarie grave.
 
-§ 1a Les mesures prévues au par. 1 doivent être coordonnées. Une telle coordination est du ressort du gestionnaire d’infrastructure, sauf stipulation contraire des
-dispositions en vigueur dans l’Etat en question. Outre le devoir d’enquête imposé
-aux parties impliquées, l’Etat partie peut exiger qu’une enquête indépendante soit
-menée.
+§ 1a Les mesures prévues au § 1 doivent être coordonnées. Une telle coordination
+est du ressort du gestionnaire d’infrastructure, sauf stipulation contraire des dispositions en vigueur dans l’Etat en question. Outre le devoir d’enquête imposé aux
+parties impliquées, l’Etat partie peut exiger qu’une enquête indépendante soit menée.
 § 2 Est considéré comme gravement avarié un véhicule qui ne peut plus être réparé
 par une opération de peu d’importance qui lui permettrait d’être intégré dans un train
 et de circuler sur ses propres roues sans danger pour l’exploitation. Si la réparation
@@ -7359,46 +7308,43 @@ cet organisme peut demander une présentation du véhicule avarié, éventuellem
 déjà réparé, pour pouvoir examiner la validité de l’admission à l’exploitation
 octroyée. Le cas échéant, la procédure d’octroi de l’admission à l’exploitation doit
 être renouvelée.
-§ 4 Les Etats parties tiennent des registres, publient des rapports d’enquête
-englobant leurs conclusions et recommandations, informent l’autorité chargée de la
-délivrance des certificats d’homologation et l’Organisation des causes des incidents,
-accidents et avaries graves en trafic international, qui sont survenus sur leur territoire. La Commission d’experts techniques peut examiner les causes d’incidents,
-d’accidents et d’avaries graves en trafic international dans le but de faire évoluer, si
-possible, les prescriptions de construction et d’exploitation des véhicule ferroviaires
-et d’autres matériels ferroviaires contenues dans les PTU, et peut, si nécessaire, dans
-un délai très court, décider d’ordonner aux Etats parties de suspendre les certificats
-d’exploitation, les certificats de type de conception ou les déclarations délivrées
-concernées.
+§ 4 Les Etats parties tiennent des registres, publient des rapports d’enquête englobant leurs conclusions et recommandations, informent les autorités concernées et
+l’Organisation des causes des incidents, accidents et avaries graves en trafic international, qui sont survenus sur leur territoire. La Commission d’experts techniques
+peut examiner les causes d’incidents, d’accidents et d’avaries graves en trafic international dans le but de faire évoluer, si possible, les prescriptions de construction et
+d’exploitation des véhicule ferroviaires contenues dans les PTU, et peut, si nécessaire, dans un délai très court, décider d’ordonner aux Etats parties de suspendre les
+certificats d’exploitation, les certificats de type de conception ou les déclarations
+délivrées concernées.
 § 5 La Commission d’experts techniques peut élaborer et adopter des règles contraignantes complémentaires concernant l’enquête d’incidents, d’accidents et
 d’avaries graves et des spécifications concernant les organismes d’enquête indépendants d’un Etat ainsi que la forme et le fond des rapports. Elle peut aussi modifier les
-valeurs/nombres prévus au par. 2 et à l’art. 2, let. ff).
+valeurs/nombres prévus au § 2 et à l’art. 2, let. ff).
 Art. 17
 
 Immobilisation et refus des véhicules
 
 § 1 Une autorité compétente, une autre entreprise de transport ferroviaire ou un
-gestionnaire d’infrastructure ne peut pas refuser ou immobiliser des véhicules ferroviaires en vue d’empêcher leur circulation sur des infrastructures ferroviaires compatibles si les présentes Règles uniformes, les prescriptions contenues dans les PTU,
-les éventuelles conditions particulières d’admission définies par l’autorité d’admission ainsi que les prescriptions de construction et d’exploitation contenues dans le
-RID, sont respectées.
-
-130
+gestionnaire d’infrastructure ne peut pas refuser ou immobiliser des véhicules ferro128
 
 Mod. de la COTIF. Prot. 1999
 
 0.742.403.12
 
+viaires en vue d’empêcher leur circulation sur des infrastructures ferroviaires compatibles si les présentes Règles uniformes, les prescriptions contenues dans les PTU,
+les éventuelles conditions particulières d’admission définies par l’autorité d’admission ainsi que les prescriptions de construction et d’exploitation contenues dans le
+RID, sont respectées.
+Le présent article ne porte en rien atteinte à la responsabilité de l’entreprise de
+transport ferroviaire, telle que définite à l’art. 15a.
 § 2 Le droit d’une autorité compétente d’inspecter et d’immobiliser un véhicule
-n’est pas affecté en cas de présomption de non-respect du par. 1; toutefois, l’examen
+n’est pas affecté en cas de présomption de non-respect du § 1; toutefois, l’examen
 visant à obtenir la certitude devra être effectué aussi rapidement que possible, et en
 tous cas, dans un délai de 24 heures.
 § 3 Néanmoins, si un Etat partie ne suspend, ni ne retire un certificat dans le délai
-imparti conformément à l’art. 5, par. 7 ou à l’art. 16, par. 4, d’autres Etats parties
-sont habilités à refuser ou à immobiliser le(s) véhicule(s) en question.
+imparti conformément à l’art. 5, § 7 ou à l’art. 16, § 4, d’autres Etats parties sont
+habilités à refuser ou à immobiliser le(s) véhicule(s) en question.
 Art. 18
 
 Non-respect des prescriptions
 
-§ 1 Sous réserve du par. 2 et de l’art. 10a, par. 4, let. c), les conséquences juridiques
+§ 1 Sous réserve du § 2 et de l’art. 10a, par. 4, let. c), les conséquences juridiques
 résultant du non-respect des présentes Règles uniformes et des PTU sont réglées par
 les dispositions en vigueur dans l’Etat partie dont l’autorité compétente a accordé
 l’admission à l’exploitation, y compris les règles relatives aux conflits de lois.
@@ -7409,60 +7355,54 @@ Art. 19
 
 Dispositions transitoires
 
-§ 1 L’art. 3, par. 1 s’applique aux véhicules existants, renouvelés et réaménagés.
-Des dispositions transitoires sont prescrites dans le présent article pour les véhicules
-qui ont été homologués pour le trafic international en vertu des RIV, RIC ou autres
-accords internationaux pertinents, et qui font l’objet d’un marquage correspondant.
-§ 2 A la date d’entrée en vigueur des présentes Règles uniformes, les véhicules
-existants portant le marquage RIV ou RIC comme preuve de leur conformité
-actuelle aux dispositions techniques de l’accord RIV 2000 (édition révisée du
-1er janvier 2004) ou de l’accord RIC respectivement, sont réputés admis à circuler
-sur les réseaux des Etats parties en fonction de leur compatibilité avec les infrastructures ferroviaires (définie par les marquages sur le wagon) pour lesquelles ils ont été
-admis par l’un des Etats parties.
-§ 2a Les véhicules existants ne portant pas le marquage RIV ou RIC, mais qui ont
-été admis et dotés d’un marquage conformément aux accords bilatéraux ou multilatéraux entre Etats parties notifiés à l’Organisation sont également réputés admis à
-circuler sur les réseaux couverts par l’accord concerné.
-§ 3 L’admission transitoire conformément aux par. 2 et 2a est valide jusqu’à ce que
-le véhicule nécessite une nouvelle admission conformément à l’art. 10, par. 11.
-§ 4 L’inscription RIV, RIC ou autre marquage sur le véhicule accepté par la Commission d’experts techniques, ainsi que les données stockées dans la base de données
-prévue à l’art. 13, sont considérés comme preuves suffisantes de l’homologation.
-Toute modification non autorisée de ce marquage est considérée comme une fraude
-et sera réprimée en vertu de la législation nationale.
-
-131
+§ 1 [réservé]
+§ 2 Les présentes Règles uniformes ne s’appliquent pas aux admissions à l’exploitation délivrées avant le 1er janvier 2011 aux véhicules existants au 1er janvier 2011
+et portant le marquage RIV ou RIC comme preuve de leur conformité actuelle aux
+dispositions techniques de l’accord RIV 2000 (édition révisée du 1er janvier 2004)
+ou de l’accord RIC respectivement et aux véhicules existants ne portant pas le marquage RIV ou RIC, mais qui ont été admis et dotés d’un marquage conformément
+aux accords bilatéraux ou multilatéraux entre Etats parties notifiés à l’Organisation.
+§ 3 Sans préjudice du § 5, l’admission originale conformément au § 2 est valide
+jusqu’à ce que le véhicule nécessite une nouvelle admission conformément à
+l’art. 10, § 11.
+§ 4 Les inscriptions et signes mentionnés à l’art. 14 ainsi que les données stockées
+dans la base de données prévue à l’art. 13, § 1, sont considérés comme preuves
+suffisantes de l’admission. Toute modification non autorisée de ce marquage est
+considérée comme une fraude et sera réprimée en vertu de la législation nationale.
+§ 5 Indépendamment de cette disposition transitoire, le véhicule et sa documentation doivent être conformes aux dispositions des PTU en vigueur concernant le
+129
 
 0.742.403.12
 
 Chemin de fer
 
-§ 5 Indépendamment de cette disposition transitoire, le véhicule et sa documentation doivent être conformes aux dispositions des PTU en vigueur concernant le
 marquage et la maintenance; la conformité aux dispositions du RID en vigueur, si
-elles sont applicables, doit être également garantie. La Commission d’experts techniques peut également décider que des dispositions relatives à la sécurité, introduites
-dans les PTU, doivent être respectées dans un certain délai, indépendamment de
-toute disposition transitoire.
-§ 6 Les véhicules existants ne rentrant pas dans le champ d’application des par. 2 et
-2a peuvent être admis à l’exploitation sur requête d’un demandeur à l’autorité compétente. Cette dernière peut exiger du demandeur des informations techniques complémentaires, c’est-à-dire une analyse de risque et/ou des tests du véhicule, avant
+elles sont applicables, doit être également garantie. La Commission d’experts techniques peut également décider que, pour des raisons de sécurité ou d’interopérabilité
+dûment justifiées, des dispositions relatives à la sécurité, introduites dans les PTU,
+doivent être respectées dans un certain délai.
+§ 6 Les véhicules existants ne rentrant pas dans le champ d’application du § 2
+peuvent être admis à l’exploitation sur requête d’un demandeur à l’autorité compétente. Cette dernière peut exiger du demandeur des informations techniques complémentaires, c’est-à-dire une analyse de risque et/ou des tests du véhicule, avant
 d’octroyer une admission d’exploitation complémentaire. Néanmoins, les autorités
 compétentes doivent prendre pleinement en compte le tableau d’équivalence prévu à
 l’art. 13 des Règles uniformes APTU.
-§ 7 La Commission d’experts techniques peut adopter d’autres dispositions transitoires.
+§ 7 La Commission d’experts techniques peut adopter des dispositions transitoires
+supplémentaires.
 Art. 20
 
 Différends
 
-Les différends relatifs à l’admission technique de véhicules ferroviaires et d’autres
-matériels ferroviaires destinés à être utilisés en trafic international, peuvent être
-portés devant la Commission d’experts techniques s’ils n’ont pas été réglés par voie
-de négociation directe entre les parties impliquées. De tels différends peuvent également être soumis au tribunal arbitral, conformément à la procédure prévue au
-Titre V de la Convention.
+Les différends relatifs à l’admission technique de véhicules ferroviaires destinés à
+être utilisés en trafic international, peuvent être portés devant la Commission
+d’experts techniques s’ils n’ont pas été réglés par voie de négociation directe entre
+les parties impliquées. De tels différends peuvent également être soumis au tribunal
+arbitral, conformément à la procédure prévue au Titre V de la Convention.
 
-132
+130
 
 0.742.403.12
 
 Mod. de la COTIF. Prot. 1999
 
-Champ d’application le 6 mai 201515
+Champ d’application le 6 mai 201517
 Etats parties
 
 Ratification
@@ -7548,7 +7488,7 @@ Slovénie
 11 juin
 10 février
 
-15
+17
 
 Entrée en vigueur
 
@@ -7676,7 +7616,7 @@ RO 2006 3101, 2007 4405, 2009 73, 2011 1933 3615, 2013 2195, 2015 1617.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-133
+131
 
 0.742.403.12
 
@@ -7739,8 +7679,8 @@ appendices aux annexes E (CUI) à partir du 3 février 2014, F (APTU) à partir 
 d Adhésion à la convention entre le 3 juin 1999 et l’entrée en vigueur du Protocole 1999.
 
 Réserves et déclarations
-Déclaration de la Confédération suisse en relation avec l’adhésion
-de l’Union européenne à la COTIF 16
+Déclaration de la Confédération suisse en relation avec l’adhésion de
+l’Union européenne à la COTIF 18
 Déposée le 23 juin 2011
 Entrée en vigueur pour la Suisse le 1er juillet 2011
 
@@ -7749,16 +7689,16 @@ par la 10e Assemblée générale de l’Organisation intergouvernementale pour l
 transports internationaux ferroviaires (OTIF) le 23 juin 2011, la Suisse a déposé la
 déclaration suivante:
 «Conformément à l’art. 42 de la Convention du 9 mai 1980 relative aux transports
-internationaux ferroviaires17 telle que modifiée par le Protocole de Vilnius du 3 juin
+internationaux ferroviaires19 telle que modifiée par le Protocole de Vilnius du 3 juin
 1999 (COTIF) et à l’art. 11 de l’Accord relatif à l’adhésion de l’Union européenne à
 la COTIF du 23 juin 2011, la Confédération suisse déclare qu’elle n’appliquera pas,
 dans ses relations mutuelles avec l’Union européenne et ses Etats membres et les
 Etats membres de l’Association européenne de libre-échange (AELE), les dispositions de la COTIF qui s’avéreraient en contradiction avec:
 
-16
-17
+18
+19
 
-134
+132
 
 RO 2011 3615
 RS 0.742.403.1
@@ -7770,27 +7710,27 @@ Mod. de la COTIF. Prot. 1999
 –
 
 les droits et obligations découlant de l’Accord du 21 juin 1999 entre la
-Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageur par rail et par route18;
+Confédération suisse et la Communauté européenne sur le transport de marchandises et de voyageur par rail et par route20;
 
 –
 
 les droits et obligations de l’annexe P à la Convention du 4 janvier 1960
-instituant l’AELE telle qu’amendée le 21 juin 200119, correspondant à
+instituant l’AELE telle qu’amendée le 21 juin 200121, correspondant à
 l’accord susmentionné;
 
 sans préjudice de l’objet et de la finalité de la COTIF, mais aussi de sa pleine application à d’autres Parties contractantes à cette Convention non membres de l’Union
 européenne ou de l’AELE».
 
-18
-19
+20
+21
 
 RS 0.740.72
 RS 0.632.31
 
-135
+133
 
 0.742.403.12
 
-136
+134
 
 Chemin de fer
