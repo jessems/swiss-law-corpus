@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.611"
 title: "Verordnung über die Weiterbildungsstudiengänge CASin Biomedical Ethics sowie DAS und MAS in Applied Ethics an der Philosophischen und der Theologischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/121011/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/121016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21898"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ ECTS Credits).
 2 Die Erzielung mehrerer Abschlüsse bzw. Titel, welche auf denselben Credits beruhen, ist nicht möglich. Beim Erwerb eines DAS
 oder MAS wird das zuvor ausgestellte Zertifikat oder Diplom aberkannt. Allfällige bereits ausgestellte Abschlussdokumente werden eingezogen.
 
-1. 1. 11 - 71
+1. 7. 15 - 89
 
 1
 
@@ -122,7 +122,7 @@ wählen.
 Experten aus der Angewandten Ethik. Die Amtszeit der gewählten
 Mitglieder beträgt vier Jahre. Wiederwahl ist zulässig. Der Beirat konstituiert sich selbst.
 
-1. 1. 11 - 71
+1. 7. 15 - 89
 
 3
 
@@ -195,7 +195,7 @@ a. Mündlichen oder schriftlichen Prüfungen über den Stoff eines Moduls,
 b. Referaten im Rahmen eines Moduls,
 c. Schriftlichen Arbeiten und Übungen im Rahmen eines Moduls,
 d. Nachweisen von im Selbststudium erbrachten Studienleistungen.
-1. 1. 11 - 71
+1. 7. 15 - 89
 
 5
 
@@ -231,9 +231,9 @@ sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen
 Benotung
 
 § 14. 1 Die Leistungsnachweise sowie die Abschlussarbeit werden
-mit den Noten 1 bis 6 bewertet. Viertelnoten sind zulässig. Noten unter
-4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit
-«bestanden» oder «nicht bestanden» bewertet.
+in der Regel mit den Noten 1 bis 6 bewertet. Halbe Noten sind zulässig.
+Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise
+werden mit «bestanden» oder «nicht bestanden» bewertet.4
 2 Die Schlussnote errechnet sich aus dem gewichteten Mittel der
 Einzelnoten.
 
@@ -290,7 +290,7 @@ Arbeit wird definitiv abgelehnt.
 3 Die DAS-Abschlussarbeit wird von einer Dozentin oder einem
 Dozenten betreut.
 
-1. 1. 11 - 71
+1. 7. 15 - 89
 
 7
 
@@ -374,8 +374,10 @@ hat.
 OS 65, 731; Begründung siehe ABl 2010, 2229.
 Inkrafttreten: 1. Januar 2011.
 3 LS 415.112.
+4 Fassung gemäss URB vom 7. April 2015 (OS 70, 217; ABl 2015-04-24). In
+Kraft seit 1. Juli 2015.
 2
 
-1. 1. 11 - 71
+1. 7. 15 - 89
 
 9
