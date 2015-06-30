@@ -3,15 +3,17 @@ jurisdiction: "SZ"
 number: "111.110"
 title: "Gesetz über das Einwohnermeldewesen"
 lang: "de"
-version: "2014-11-01"
-source: "https://www.lexfind.ch/tolv/84601/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/84605/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17142"
 format: "pdf"
 ---
 
 111.110
+Gesetz über das Einwohnermeldewesen (EMG)
 
-Gesetz über das Einwohnermeldewesen (EMG) 1
+1
+
 (Vom 17. Dezember 2008)
 
 Der Kantonsrat des Kantons Schwyz,
@@ -45,20 +47,20 @@ II. Zuständigkeiten
 
 Gemeinden
 
+1
 Jede Gemeinde führt ein Einwohneramt, welches:
 a) die Meldungen im Sinne dieses Gesetzes entgegennimmt;
 b) die notwendigen Angaben über die Einwohnerinnen und Einwohner erhebt;
 c) die Schriften aufbewahrt;
 d) für die elektronische Führung des Einwohnerregisters sorgt;
 e) den gesetzlich vorgesehenen elektronischen Datenaustausch mit den zuständigen Behörden und Amtsstellen vornimmt;
-1
+f) die erforderlichen Einwohnerregisterdaten an berechtigte Behörden, Amtsstellen und Dritte weitergibt;
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
 111.110
-f) die erforderlichen Einwohnerregisterdaten an berechtigte Behörden, Amtsstellen und Dritte weitergibt;
 g) den Schutz der Registerdaten und deren Wiederherstellbarkeit sicherstellt.
 2
 Die Bauverwaltung:
@@ -137,6 +139,7 @@ Verfügung.
 
 Verwendung der AHV-Versichertennummer
 
+1
 Die nach Art. 50e Abs. 2 des Bundesgesetzes vom 20. Dezember 1946 über
 die Alters- und Hinterlassenenversicherung (AHVG) 7 vorgesehenen Stellen und
 Institutionen können die AHV-Versichertennummer für die Erfüllung ihrer gesetzlichen Aufgaben systematisch verwenden.
@@ -146,7 +149,6 @@ Verwendung der AHV-Versichertennummer zur Erfüllung ihrer gesetzlichen Aufgaben
 3
 Das Einwohneramt gibt den berechtigten Stellen und Institutionen die AHVVersichertennummer unentgeltlich bekannt.
 .
-1
 
 IV. Melde- und Auskunftspflichten
 § 10
@@ -175,7 +177,7 @@ Aufgaben notwendigen Auskünfte zur Person zu erteilen.
 Sie haben die erforderlichen Unterlagen und Nachweise vorzulegen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
@@ -195,11 +197,11 @@ a) Vermieterinnen, Vermieter und Liegenschaftsverwaltungen über wohnhafte,
 ein-, um- oder ausziehende Mieterinnen und Mieter;
 b) Arbeitgebende über die bei ihnen beschäftigten Personen;
 c) Logisgebende über die in ihrem Haushalt wohnenden Personen.
-
 § 13
 
 Drittmeldepflichten
 
+1
 Gemeindeeigene bzw. öffentlich konzessionierte Elektrizitätsversorgungswerke haben alle Zu-, Um- und Wegzüge sowie die weiteren erforderlichen Daten
 zur Bestimmung oder Nachführung des Wohnungsidentifikators zu melden.
 2
@@ -216,7 +218,6 @@ Ereignisses beim zuständigen Einwohneramt zu erfolgen. Vorbehalten bleibt
 Abs. 3.
 5
 Das Einwohneramt sorgt für ein einfaches Meldeverfahren.
-1
 
 V. Schriften
 § 14
@@ -240,17 +241,18 @@ Heimatausweis, Aufenthaltsausweis
 1
 Jede Schweizerin und jeder Schweizer hat Anspruch auf einen Heimatausweis,
 wenn sie bzw. er sich in einer anderen Gemeinde länger als drei Monate aufhält.
+2
+Mit dem Heimatausweis bescheinigt das Einwohneramt der Niederlassungsgemeinde, dass der Heimatschein bei ihr hinterlegt ist.
+3
+Der Heimatausweis ist in der Aufenthaltsgemeinde zu hinterlegen.
 
 4
 
 111.110
 
-Mit dem Heimatausweis bescheinigt das Einwohneramt der Niederlassungsgemeinde, dass der Heimatschein bei ihr hinterlegt ist.
-3
-Der Heimatausweis ist in der Aufenthaltsgemeinde zu hinterlegen.
-4
 Mit dem Aufenthaltsausweis bescheinigt das Einwohneramt der Aufenthaltsgemeinde die Hinterlegung des Heimatausweises.
-2
+
+4
 
 § 16
 
@@ -274,23 +276,24 @@ Bei Namens- und Zivilstandsänderungen sind die Ausweisschriften zu erneuern.
 1
 2
 
-§ 18
+§ 18 11
 
 Schriftenrückgabe
 
 Wer sich aus einer Gemeinde abmeldet, hat Anspruch auf Rückgabe der hinterlegten Ausweisschriften und hat den Niederlassungsausweis oder den Aufenthaltsausweis zurückzugeben.
 2
-Die Schriftensperre im Strafverfahren bleibt vorbehalten.
+Pass- und Schriftensperren im Strafverfahren sowie nach anderen gesetzlichen
+Bestimmungen bleiben vorbehalten.
 1
 
 VI. Datenschutz
-§ 19 11
+§ 19 12
 
 Grundsatz
 
 Die Bearbeitung, Beschaffung und Bekanntgabe von amtlichen Personendaten
 richtet sich nach dem Gesetz über die Öffentlichkeit der Verwaltung und den
-Datenschutz vom 23. Mai 2007 (ÖDSG), 12 soweit dieses Gesetz nichts anderes
+Datenschutz vom 23. Mai 2007 (ÖDSG), 13 soweit dieses Gesetz nichts anderes
 bestimmt.
 § 20
 
@@ -299,20 +302,20 @@ Amtshilfe
 Die Behörden und Amtsstellen des Kantons und der Gemeinden sind gegenüber
 dem Einwohneramt zur Bekanntgabe der Daten verpflichtet, die zur Führung des
 Einwohnerregisters erforderlich sind.
+§ 21 14
 
-SRSZ 1.1.2015
+Bekanntgabe von Einwohnerregisterdaten
+
+Das Einwohneramt ist berechtigt und verpflichtet, Behörden, Amtsstellen und
+öffentlich-rechtlichen Körperschaften laufend diejenigen Daten zu übermitteln,
+welche diese zur Erfüllung ihrer Aufgaben benötigen.
+1
+
+SRSZ 1.2.2016
 
 5
 
 111.110
-§ 21 13
-
-Bekanntgabe von Einwohnerregisterdaten
-
-1
-Das Einwohneramt ist berechtigt und verpflichtet, Behörden, Amtsstellen und
-öffentlich-rechtlichen Körperschaften laufend diejenigen Daten zu übermitteln,
-welche diese zur Erfüllung ihrer Aufgaben benötigen.
 2
 Die gemeindeeigenen bzw. öffentlich konzessionierten Elektrizitätsversorgungsunternehmen erhalten die Daten über Namen, Vornamen, Adresse, Zuzug,
 Umzug und Wegzug.
@@ -320,7 +323,7 @@ Umzug und Wegzug.
 Dritten darf das Einwohneramt Personendaten nach Massgabe von § 12 ÖDSG
 bekannt geben.
 
-§ 21a 14
+§ 21a 15
 
 Abrufverfahren
 
@@ -331,7 +334,7 @@ Abs. 1 ÖDSG die Voraussetzungen für die Erteilung der Zugriffsberechtigung und
 deren Umfang.
 1
 
-§ 22 15
+§ 22 16
 
 Datensperre
 
@@ -357,16 +360,17 @@ Gebühren
 Der Regierungsrat bezeichnet die gebührenpflichtigen Tätigkeiten und legt die
 Gebührenansätze fest.
 
+VIII. Rechtsschutz und Sanktionen
+§ 24 17
+
+Rechtspflege
+
+Das Verfahren vor dem Einwohneramt richtet sich nach dem Verwaltungsrechtspflegegesetz. 18
+
 6
 
 111.110
 
-VIII. Rechtsschutz und Sanktionen
-§ 24 16
-
-Rechtspflege
-
-Das Verfahren vor dem Einwohneramt richtet sich nach dem Verwaltungsrechtspflegegesetz. 17
 § 25
 
 Strafbestimmung
@@ -380,21 +384,21 @@ IX. Schlussbestimmungen
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987 18 aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Niederlassung und den Aufenthalt von Schweizern vom 14. Mai 1987 19 aufgehoben.
 § 27
 
 Änderung von Erlassen
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 a) Gesetz über die Öffentlichkeit der Verwaltung und den Datenschutz vom 23.
-Mai 2007 19
+Mai 2007 20
 
 § 12 Abs. 2
 2
 Das Einwohneramt kann auf Gesuch hin neben den in Abs. 1 erwähnten Daten
 Heimatort bzw. Staatsangehörigkeit, Datum und Ort des Zuzugs und des Wegzugs einer einzelnen Person oder einer Mehrzahl von Personen bekannt geben,
 wenn dafür ein berechtigtes Interesse glaubhaft gemacht wird.
-b) Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008 20
+b) Kantonales Gesetz zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz (Migrationsgesetz) vom 21. Mai 2008 21
 
 § 10
 1
@@ -405,34 +409,33 @@ Regelung ihres Aufenthalts.
 Ausländerinnen und Ausländer, die in eine andere Gemeinde, einen anderen
 Kanton oder ins Ausland ziehen, melden sich beim Einwohneramt der Gemeinde
 ab (Art. 12 – 15 AuG).
-
-SRSZ 1.1.2015
-
-7
-
-111.110
-
+3
 Die Einwohnerämter der Gemeinden leiten Aufenthaltsgesuche sowie An- und
 Abmeldungen dem zuständigen kantonalen Amt weiter.
-3
-
-§ 28 21
+§ 28 22
 
 Referendum, Publikation, Inkrafttreten
 
 Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 2
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
-3
-Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 22
 1
+
+SRSZ 1.2.2016
+
+7
+
+111.110
+Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
+des Inkrafttretens. 23
+
+3
 
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 22-54 mit Änderungen vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung,
-GS 23-97) und vom 12. Februar 2014 (GS 24-4).
+GS 23-97), vom 12. Februar 2014 (GS 24-4) und vom 25. März 2015 (Justizgesetz, GS 2430a).
 2
 SR 431.02.
 3
@@ -452,31 +455,33 @@ SR 142.20 (AuG); SR 142.31 (AsylG).
 10
 SR 142.20.
 11
-Fassung vom 12. Februar 2014.
+Abs. 2 in der Fassung vom 25. März 2015.
 12
-SRSZ 140.410.
+Fassung vom 12. Februar 2014.
 13
-Abs. 2 aufgehoben am 12. Februar 2014, Abs. 3 und 4 werden zu Abs. 2 und 3.
+SRSZ 140.410.
 14
-Neu eingefügt am 12. Februar 2014.
+Abs. 2 aufgehoben am 12. Februar 2014, Abs. 3 und 4 werden zu Abs. 2 und 3.
 15
+Neu eingefügt am 12. Februar 2014.
+16
 Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 12. Februar 2014, Abs. 4 wird zu
 Abs. 3.
-16
-Fassung vom 17. Dezember 2013.
 17
-SRSZ 234.110.
+Fassung vom 17. Dezember 2013.
 18
-GS 17-659; SRSZ 111.110.
+SRSZ 234.110.
 19
-GS 21-153; SRSZ 140.410.
+GS 17-659; SRSZ 111.110.
 20
-GS 22-8; SRSZ 111.210.
+GS 21-153; SRSZ 140.410.
 21
-Randtitel, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+GS 22-8; SRSZ 111.210.
 22
+Randtitel, Abs. 1 und 3 in der Fassung vom 17. Dezember 2013.
+23
 1. Januar 2009 (Abl 2009 307); Änderungen vom 17. Dezember 2013 am 1. Januar 2014
-(Abl 2013 2974) und vom 12. Februar 2014 am 1. November 2014 (Abl 2014 2232) in Kraft
-getreten.
+(Abl 2013 2974), vom 12. Februar 2014 am 1. November 2014 (Abl 2014 2232) und vom 25.
+März 2015 am 1. Juli 2015 (Abl 2015 1366) in Kraft getreten.
 
 8
