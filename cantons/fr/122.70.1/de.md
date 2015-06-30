@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/28862/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/28867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -163,8 +163,8 @@ Staatspersonal – G
 
 f) Er vertritt den Arbeitgeber Staat gegenüber dem Dachverband des
 Personals öffentlicher Dienste des Kantons Freiburg, der Vereinigung
-der Magistraten und höheren Beamten der Kantonsverwaltung Freiburg
-sowie gegenüber den Berufsverbänden und Gewerkschaften in allen
+der höheren Kader und Magistratspersonen des Staates Freiburg sowie
+gegenüber den Berufsverbänden und Gewerkschaften in allen
 allgemeinen Fragen oder in Fragen, die nach diesem Artikel in seine
 Zuständigkeit fallen.
 g) Er nimmt alle übrigen Aufgaben wahr, die ihm dieses Gesetz und seine
@@ -1870,38 +1870,39 @@ Art. 128 Anerkannte Sozialpartner
 1 Im Rahmen des in Artikel 123 vorgesehenen Rechts auf Konsultation und
 Information über die Personalverbände anerkennt der Staatsrat den
 Dachverband des Personals öffentlicher Dienste des Kantons Freiburg, die
-Vereinigung der Magistraten und höheren Beamten der Kantonsverwaltung
-Freiburg sowie die Berufsverbände und Gewerkschaften als Partner.
+Vereinigung der höheren Kader und Magistratspersonen des Staates
+Freiburg, die Freiburger Vereinigung der Richterinnen und Richter sowie
+die Berufsverbände und Gewerkschaften als Partner.
 2 Der Staatsrat verhandelt auch mit diesen Partnern, wenn er beschliesst,
 allgemein verbindliche Geschäfte zu unterbreiten, die einer Verhandlung
 mit dem Personal bedürfen.
 Art. 128a Freiwilliger Unterstützungsbeitrag
-1
-
-Die mit unbefristetem Vertrag angestellten Mitarbeiterinnen und
+1 Die mit unbefristetem Vertrag angestellten Mitarbeiterinnen und
 Mitarbeiter entrichten einen freiwilligen jährlichen Unterstützungsbeitrag
 zugunsten des Dachverbands des Personals öffentlicher Dienste des
 Kantons Freiburg.
 2 Mit diesem Beitrag wird ein Teil der Verwaltungskosten des im Sinne von
 Artikel 128 als Sozialpartner anerkannten Dachverbands finanziert.
-3 Der Beitrag wird automatisch vom Gehalt abgezogen. Das Einverständnis
-der Mitarbeiterin oder des Mitarbeiters wird vorausgesetzt, sofern diese
-oder dieser die Beitragszahlung nicht ausdrücklich ablehnt.
+
 36
 
 Staatspersonal – G
 
 122.70.1
 
-4
+3 Der Beitrag wird automatisch vom Gehalt abgezogen. Das Einverständnis
 
-Die Beitragshöhe und die Zahlungsart sowie die Form der
+der Mitarbeiterin oder des Mitarbeiters wird vorausgesetzt, sofern diese
+oder dieser die Beitragszahlung nicht ausdrücklich ablehnt.
+4 Die Beitragshöhe und die Zahlungsart sowie die Form der
 Ablehnungserklärung und die Frist für die Einreichung werden in den
 Ausführungsbestimmungen geregelt.
 13. KAPITEL
 Administrativuntersuchung
 Art. 129
-1 Im Falle einer Administrativuntersuchung über den Betrieb einer
+1
+
+Im Falle einer Administrativuntersuchung über den Betrieb einer
 Verwaltungseinheit sind die Mitarbeiterinnen und Mitarbeiter verpflichtet,
 die Untersuchung durch Zeugenaussagen und Beibringen aller nötigen
 Beweismittel zu unterstützen.
@@ -1919,13 +1920,8 @@ Bestimmungen des Gesetzes über die Verwaltungsrechtspflege untersteht,
 nochmals eingeholt.
 14. KAPITEL
 Verfahren und Rechtsmittel
-Art. 130
-
-Verfahren bei Persönlichkeitsverletzung
-
-1
-
-Der Staatsrat ergreift die nötigen Massnahmen zur Vorbeugung,
+Art. 130 Verfahren bei Persönlichkeitsverletzung
+1 Der Staatsrat ergreift die nötigen Massnahmen zur Vorbeugung,
 Feststellung
 und
 Beendigung
@@ -1936,18 +1932,18 @@ der anderen Mitarbeiterinnen und Mitarbeiter bei der Arbeit oder am
 Arbeitsplatz.
 2 In den Ausführungsbestimmungen wird ein informelles Beschwerde- und
 Schlichtungsverfahren eingeführt.
+37
+
+Staatspersonal – G
+
 Art. 131
+
+122.70.1
 
 Verfahren zur Wiedererwägung der Personalbeurteilung
 
 Der Staatsrat erlässt Vorschriften über die Wiedererwägung der
 Personalbeurteilung einer Mitarbeiterin oder eines Mitarbeiters durch die
-37
-
-Staatspersonal – G
-
-122.70.1
-
 vorgesetzte Behörde. Er kann die Dienstchefinnen oder -chefs und die
 Direktorinnen oder Direktoren der Anstalten als letzte Stufe zur
 Behandlung von Wiedererwägungsgesuchen bezeichnen.
@@ -1964,12 +1960,7 @@ können mit einer Beschwerde an das Kantonsgericht angefochten werden.
 3 Entscheide, die eine Personalbeurteilung betreffen, können jedoch nicht
 selbständig Gegenstand einer Beschwerde sein.
 4 Die Spezialgesetze bleiben vorbehalten.
-Art. 133
-
-b) Verfahren
-
-1
-
+Art. 133 b) Verfahren
 Das Beschwerdeverfahren richtet sich nach dem Gesetz über die
 Verwaltungsrechtspflege; vorbehalten bleiben die folgenden Absätze.
 2
@@ -1981,21 +1972,16 @@ Gesuchstellerinnen und Gesuchstellern können jedoch Verfahrenskosten
 auferlegt werden, wenn diese durch ihr Verschulden entstanden sind oder
 wenn sie mutwillig, missbräuchlich oder leichtfertig ein Verfahren
 eingeleitet haben.
-15. KAPITEL
-Schluss- und Übergangsbestimmungen
-Art. 134
-
-Übergang vom alten zum neuen Dienstverhältnis
-
 1
 
+15. KAPITEL
+Schluss- und Übergangsbestimmungen
+Art. 134 Übergang vom alten zum neuen Dienstverhältnis
 Bis zum Ablauf der in der Anstellungsverfügung oder im
 Anstellungsvertrag festgesetzten Probezeit bleibt das alte Gesetz auf die
 Mitarbeiterinnen und Mitarbeiter anwendbar.
-2 Nach Ablauf der Probezeit nach altem Recht unterstehen die
-Mitarbeiterinnen und Mitarbeiter der in Artikel 31 vorgesehenen
-einjährigen Probezeit. Die bereits nach altem Recht geleistete Probezeit
-wird dabei angerechnet.
+
+1
 
 38
 
@@ -2003,8 +1989,13 @@ Staatspersonal – G
 
 122.70.1
 
-3 Ernennung und Bestätigung werden nach dem Inkrafttreten des Gesetzes
+2
 
+Nach Ablauf der Probezeit nach altem Recht unterstehen die
+Mitarbeiterinnen und Mitarbeiter der in Artikel 31 vorgesehenen
+einjährigen Probezeit. Die bereits nach altem Recht geleistete Probezeit
+wird dabei angerechnet.
+3 Ernennung und Bestätigung werden nach dem Inkrafttreten des Gesetzes
 hinfällig.
 Art. 135
 
@@ -2053,18 +2044,17 @@ Artikeln 81 und 88 wie folgt abzuweichen.
 2 Der Staatsrat muss die Gehälter nicht an die Teuerung anpassen, solange
 der als Referenz dienende Konsumentenpreisindex 112,0 Punkte (Basis Mai
 2000 = 100 Pkt.) nicht erreicht. Bessert sich die finanzielle Lage
-zwischenzeitlich, so kann der Staatsrat jedoch eine teilweise oder
-vollständige Anpassung vornehmen.
-3 Der Staatsrat kann auf die Gewährung der jährlichen Gehaltserhöhung
-verzichten oder sie innerhalb des Kalenderjahres verschieben.
 39
 
 Staatspersonal – G
 
 122.70.1
 
+zwischenzeitlich, so kann der Staatsrat jedoch eine teilweise oder
+vollständige Anpassung vornehmen.
+3 Der Staatsrat kann auf die Gewährung der jährlichen Gehaltserhöhung
+verzichten oder sie innerhalb des Kalenderjahres verschieben.
 4 In den Sektoren, deren Personalkosten vom Staat subventioniert werden,
-
 werden die Subventionen im gleichen Verhältnis angepasst wie die
 Gehälter des Staatspersonals.
 Art. 138b Sparmassnahmen 2014–2016
@@ -2090,7 +2080,10 @@ wird
 aufgehoben,
 die
 Übergangsbestimmungen dieses Gesetzes bleiben vorbehalten.
-Art. 140 b) Gesetz über die Besoldung des Staatspersonals
+Art. 140
+
+b) Gesetz über die Besoldung des Staatspersonals
+
 Das Gesetz vom 26. Februar 1987 über die Besoldungen des
 Staatspersonals
 (SGF
@@ -2099,21 +2092,22 @@ wird
 aufgehoben,
 die
 Übergangsbestimmungen dieses Gesetzes bleiben vorbehalten.
-Art. 141
-
-c) Gesetz über die Pensionskasse des Staatspersonals
-
+Art. 141 c) Gesetz über die Pensionskasse des Staatspersonals
 Das Gesetz vom 29. September 1993 über die Pensionskasse des
 Staatspersonals (PKG, SGF 122.73.1) wird wie folgt geändert:
 ...
-Art. 142
-
-d) Andere Gesetze
-
+Art. 142 d) Andere Gesetze
 Die mit Inkrafttreten dieses Gesetzes erforderlichen Änderungen anderer
 Gesetze und Reglemente erfolgen in einem Gesetz und in einem
 Anpassungsbeschluss.
+
+40
+
+Staatspersonal – G
+
 Art. 143
+
+122.70.1
 
 Inkrafttreten
 
@@ -2122,13 +2116,6 @@ Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 2 Er kann gewisse Bestimmungen auch später in Kraft setzen.
-
-40
-
-Staatspersonal – G
-
-122.70.1
-
 1) Datum
 
 des Inkrafttretens: 1. Januar 2003. Ausgenommen davon sind die
