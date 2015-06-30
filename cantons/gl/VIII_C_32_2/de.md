@@ -1,23 +1,25 @@
 ---
 jurisdiction: "GL"
 number: "VIII C/32/2"
-title: "Verordnung über den Vollzug der Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer"
+title: "Verordnung über den Vollzug der Bundesgesetzgebung über Zulassung und Erwerbstätigkeit ausländischer Arbeitskräfte"
 lang: "de"
-version: "2014-09-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/32/2/versions/1546/show_as_json"
+version: "2015-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20C/32/2/versions/1797/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7187"
 format: "lexwork"
 ---
 
 VIII C/32/2
 
-Verordnung über den Vollzug der Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer \*
+Verordnung über den Vollzug der Bundesgesetzgebung über Zulassung und Erwerbstätigkeit ausländischer Arbeitskräfte \*
 
-Vom 26.06.1990 (Stand 01.09.2014)
+(VOAA)
+
+Vom 26.06.1990 (Stand 01.07.2015)
 
 Der Regierungsrat,
 
-gestützt auf die Verordnung des Bundesrates vom 6. Oktober 1986 über die Begrenzung der Zahl der Ausländer (BVO),
+gestützt auf Artikel 99 Buchstabe b der Kantonsverfassung[^1] und auf Artikel 2 des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz[^2], \*
 
 verordnet:
 
@@ -25,129 +27,72 @@ verordnet:
 
 ###### Art. 1 Geltungsbereich
 
-<sup>1</sup> Die nachfolgenden Vorschriften regeln den Vollzug der eidgenössischen Gesetzgebung betreffend die Zulassung ausländischer Arbeitskräfte zur Arbeit in öffentlichen und privaten Betrieben und Verwaltungen sowie zur selbstständigen Erwerbstätigkeit.
+<sup>1</sup> Diese Verordnung regelt den Vollzug der eidgenössischen Gesetzgebung betreffend die Zulassung ausländischer Arbeitskräfte zur unselbständigen und selbständigen Erwerbstätigkeit. \*
 
-###### Art. 2 Erwerbstätigkeit
+###### Art. 2 \* …
 
-<sup>1</sup> Als Erwerbstätigkeit gilt jede normalerweise auf Erwerb gerichtete unselbstständige oder selbstständige Tätigkeit, selbst wenn sie unentgeltlich ausgeübt wird. Der Jahresaufenthalter, Kurzaufenthalter oder Saisonnier darf eine Erwerbstätigkeit nur ausüben, soweit ihn seine Bewilligung dazu berechtigt.
+# 2. Zuständigkeit \*
 
-<sup>2</sup> Der Arbeitgeber darf einen Ausländer nur beschäftigen, wenn er im Besitz der erforderlichen Bewilligung ist.
+###### Art. 3 Departement Volkswirtschaft und Inneres \*
 
-# 2. Organisation
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres trifft alle nach der Bundesgesetzgebung in die Zuständigkeit des Kantons fallenden Massnahmen und Entscheide, die nicht einer anderen Behörde zugewiesen werden. \*
 
-###### Art. 3 Zuständiges Departement
+<sup>2</sup> … \*
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres (Departement) erlässt Richtlinien für das Arbeitsamt betreffend die Zuteilung von Jahresaufenthaltern, Kurzaufenthaltern und Saisonniers auf die verschiedenen Wirtschaftszweige.
+###### Art. 4 \* …
 
-<sup>2</sup> Es trifft alle nach der Bundesgesetzgebung in die Zuständigkeit des Kantons fallenden Massnahmen und Entscheide, die nicht einer andern Behörde oder Instanz zugewiesen werden.
+###### Art. 5 Arbeitsinspektorat \*
 
-###### Art. 4 Fachkommission
+<sup>1</sup> Arbeitsmarktbehörde im Sinne des Einführungsgesetzes zum Bundesgesetz über die Ausländerinnen und Ausländer und zum Asylgesetz ist das Arbeitsinspektorat. \*
 
-<sup>1</sup> Der Regierungsrat kann auf die verfassungsmässige Amtsdauer eine Fachkommission von sieben Mitgliedern wählen; der Vorsteher des Departements gehört ihr von Amtes wegen als Präsident an. Der Fachkommission obliegt die Ausarbeitung von Richtlinien zuhanden des Departements.
+<sup>2</sup> Dem Arbeitsinspektorat obliegen: \*
 
-###### Art. 5 Arbeitsmarktbehörde
+- 1. \* Erlass von arbeitsmarktlichen Vorentscheiden im Sinne von Artikel 40 Absatz 2 AuG[^3] in Verbindung mit Artikel 83 VZAE[^4] sowie deren Verlängerungen und Erneuerungen;
+- 2.–3. \* …
+- 4. \* Stellen von Gesuchen zuhanden des Staatssekretariats für Migration im Sinne von Artikel 40 Absatz 3 AuG;
+- 5.–6. \* …
+- 7. \* Verfügen von Sanktionen im Sinne von Artikel 122 Absätze 1 und 2 AuG;
+- 8. \* Ergreifen eines Rechtsmittels im Strafverfahren im Sinne von Artikel 104 Absatz 2 in Verbindung mit Artikel 382 Absatz 1 der Schweizerischen Strafprozessordnung.
 
-<sup>1</sup> Das Arbeitsamt ist dem Departement als Ausführungsorgan unterstellt; es führt das Sekretariat der Fachkommission.
+###### Art. 6 Abteilung Migration \*
 
-<sup>2</sup> Dem Arbeitsamt obliegen:
+<sup>1</sup> Die arbeitsmarktlichen Vorentscheide sind für die Abteilung Migration verbindlich. Sie kann eine Bewilligung des Aufenthalts aus andern als arbeitsmarktlichen Gründen verweigern. \*
 
-- 1. Erlass von Verfügungen über die Erteilung von Kontingenten für Jahresaufenthalter, Kurzaufenthalter und Saisonniers mit Anrechnung an die kantonalen Höchstzahlen;
-- 2. Festlegung der betrieblichen Saisondauer;
-- 3. Verfügungen über die vorzeitige Einreise von Saisonniers;
-- 4. Vorprüfung von Gesuchen zuhanden des Bundesamtes für Industrie, Gewerbe und Arbeit (BIGA)[^1];
-- 5. Bewilligung zum Stellenantritt, zum Kantons-, Stellen-, Berufswechsel sowie zur Verlängerung des Aufenthaltes in wirtschaftlicher und arbeitsmarktlicher Hinsicht;
-- 6. Bewilligung zur ausnahmsweisen selbstständigen Erwerbstätigkeit oder zur regelmässigen unselbstständigen oder selbstständigen Nebenerwerbstätigkeit;
-- 7. Androhung oder Verfügung einer ganzen oder teilweisen Sperre eines Kontingentes gegenüber dem Arbeitgeber;
-- 8. Erhebungen statistischer Art zuhanden des Bundesamtes für Ausländerfragen und des BIGA.
-
-###### Art. 6 Fremdenpolizei
-
-<sup>1</sup> Die Fremdenpolizei wirkt beim Vollzug der Bundesgesetzgebung über die Begrenzung der Zahl der Ausländer mit.
-
-<sup>2</sup> Die Verfügungen des Arbeitsamtes sind für die Fremdenpolizei verbindlich. Diese kann jedoch trotz eines positiven Entscheides die Bewilligung aus andern als wirtschaftlichen oder arbeitsmarktlichen Gründen verweigern.
+<sup>2</sup> Der Vorentscheid berechtigt die ausländische Person nicht zum Stellenantritt. \*
 
 # 3. Verfahren
 
-###### Art. 7 Kontingentsvoraussetzung
+###### Art. 7 Voraussetzung zur Bewilligung kontingentierter Arbeitskräfte \*
 
-<sup>1</sup> Gesuche um die Zuteilung eines Kontingentes sind vom Arbeitgeber beim Arbeitsamt schriftlich begründet oder auf amtlichem Formular einzureichen.
+<sup>1</sup> Gesuche um Bewilligung von kontingentierten Arbeitskräften sind dem Arbeitsinspektorat mittels Formular einzureichen. \*
 
-<sup>2</sup> Der Arbeitgeber hat die arbeitsmarktlichen Vorschriften einzuhalten und insbesondere auf Verlangen nachzuweisen, dass er
+<sup>2</sup> Die Arbeitgeberschaft hat den Vorrang gemäss Artikel 21 AuG zu beachten und insbesondere nachzuweisen, dass sie: \*
 
-- 1. frühzeitig alle zumutbaren Anstrengungen unternommen hat, um eine Arbeitskraft auf dem inländischen Arbeitsmarkt zu finden;
-- 2. die zu besetzende Stelle beim zuständigen Arbeitsamt gemeldet hat und dieses innert angemessener Frist keine Arbeitskraft vermitteln konnte;
-- 3. eine auf dem Arbeitsmarkt verfügbare Arbeitskraft nicht innert angemessener Frist für die betreffende Stelle ausbilden oder ausbilden lassen kann.
+- 1. \* frühzeitig alle zumutbaren Anstrengungen unternommen hat, um eine inländische Arbeitskraft im Sinne von Artikel 21 Absatz 2 AuG zu finden;
+- 2. \* die Arbeitsstelle bei der Abteilung Arbeitsvermittlung (RAV) gemeldet hat und diese nicht rechtzeitig eine geeignete Arbeitskraft vermitteln konnte.
+- 3. \* …
 
-<sup>3</sup> Auf die Gewährung von Kontingenten besteht kein Rechtsanspruch.
+<sup>3</sup> Auf die Bewilligung besteht kein Rechtsanspruch. \*
 
-###### Art. 8 Rekrutierungsgebiete
-
-<sup>1</sup> Der Arbeitgeber muss erstmals einreisende Jahresaufenthalter und Kurzaufenthalter in erster Linie in den traditionellen Rekrutierungsgebieten anwerben. Die osteuropäischen Staaten werden generell als nicht traditionell eingestuft. Ausnahmen können lediglich für qualifizierte Arbeitskräfte erlaubt werden.
-
-<sup>2</sup> Die kantonale Arbeitsmarktbehörde kann ihren Entscheid mit Bedingungen und Auflagen verknüpfen.
-
-###### Art. 9 Kontingentszuteilung
-
-<sup>1</sup> Die Kontingente für Jahresaufenthalter, Kurzaufenthalter und Saisonniers werden im Rahmen der kantonalen Höchstzahlen sowie der Richtlinien zugeteilt.
-
-<sup>2</sup> Kurzaufenthalter nach Artikel 13 Buchstabe d BVO können in Nichtsaisonbetrieben als Ferienaushilfen (Juni bis September) bewilligt werden. In Saisonbetrieben dienen sie zur einmaligen Abdeckung der Saisonspitzenzeit während der betrieblichen Saisondauer.
-
-<sup>3</sup> Ausnahmen können für Uebergangslösungen bewilligt werden.
-
-<sup>4</sup> Die kantonale Arbeitsmarktbehörde kann ihren Entscheid mit Bedingungen und Auflagen verknüpfen.
-
-###### Art. 10 Aufenthaltsbewilligung
-
-<sup>1</sup> Bei der Bewilligung eines Gesuches weist das Arbeitsamt den Gesuchsteller auf die Notwendigkeit der fremdenpolizeilichen Aufenthaltsbewilligung hin. Ausländer, die zum Stellenantritt in die Schweiz einreisen wollen, haben die entsprechende Arbeits- und Aufenthaltsbewilligung im Ausland abzuwarten.
-
-###### Art. 11 Umwandlungen
-
-<sup>1</sup> Die Voraussetzungen zur Erreichung einer Umwandlung der Saison- in eine Jahresbewilligung sind in der BVO geregelt. Abklärungen betreffend Umwandlungsanspruch unterstehen generell dem Bundesamt für Ausländerfragen.
-
-<sup>2</sup> Ausserordentliche Umwandlungen zu Lasten eines kantonalen Kontingentes können keine bewilligt werden.
-
-###### Art. 12 Stellen-, Berufs- und Kantonswechsel
-
-<sup>1</sup> Der Ausländer braucht für den Stellen-, Berufs- und Kantonswechsel eine Bewilligung. Diese wird nur aufgrund einer Stellungnahme der kantonalen Arbeitsmarktbehörde erteilt.
-
-<sup>2</sup> Die Bewilligung wird in der Regel nicht erteilt an:
-
-- a. Jahresaufenthalter im ersten Jahr;
-- b. Jahresaufenthalter, denen die Bewilligung für eine bestimmte befristete Tätigkeit erteilt worden ist;
-- c. Kurzaufenthalter;
-- d. Saisonniers.
-
-<sup>3</sup> Ausnahmen sind nur möglich, wenn wichtige Gründe eine Verweigerung der Bewilligung als unzumutbar erscheinen lassen.
-
-<sup>4</sup> Der aus einem andern Kanton kommende Jahresaufenthalter, Kurzaufenthalter oder Saisonnier, der im Kanton eine Erwerbstätigkeit aufnehmen will, muss im Besitz einer neuen Bewilligung des Arbeitsamtes sein.
-
-<sup>5</sup> Für das Verfahren gelten die Artikel 7 und 8 sinngemäss.
-
-###### Art. 13 Stellenantritt
-
-<sup>1</sup> Ausländer, die gemäss BVO der Zulassungsbegrenzung nicht unterstellt sind, haben vor dem erstmaligen Stellenantritt beim Arbeitsamt ein Bewilligungsgesuch einzureichen.
-
-<sup>2</sup> Solchen Ausländern wird keine sofortige Arbeitsbewilligung erteilt. Sie haben in der Regel eine Wartezeit von mindestens drei Monaten zu bestehen.
+###### Art. 8–13 \* …
 
 ###### Art. 14 Gebühren
 
-<sup>1</sup> Für Verfügungen aufgrund der vorstehenden Bestimmungen werden die Gebühren im Rahmen des Gebührentarifs für Aufenthalts- und Niederlassungsbewilligungen von Ausländern[^2] nach Aufwand durch das Arbeitsamt festgelegt.
+<sup>1</sup> Die Gebühren richten sich nach der Verordnung über die Gebühren für Verfügungen der Arbeitsmarktbehörde[^5]*.*
+
+\*
 
 ###### Art. 15 Rechtsschutz
 
-<sup>1</sup> Gegen Verfügungen des Arbeitsamtes und des Departements kann binnen 30 Tagen beim Regierungsrat Beschwerde erhoben werden.
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz[^6]. \*
 
-<sup>2</sup> Gegen den Entscheid des Regierungsrates besteht kein kantonales Rechtsmittel.[^3]
+<sup>2</sup> … \*
 
 # 4. Schlussbestimmungen
 
-###### Art. 16 Aufhebung bisherigen Rechts
-
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden die Richtlinien vom 14. Juni 1971 für die Begutachtung der Gesuche um Erteilung von Bewilligungen für ausländische Jahresaufenthalter gemäss Bundesratsbeschluss vom 21. April 1971 über die Begrenzung der Zahl der erwerbstätigen Ausländer aufgehoben. \*
+###### Art. 16 \* …
 
 ###### Art. 17 Inkrafttreten
-
-<sup>1</sup> Diese Verordnung tritt am 1. Juli 1990 in Kraft. \*
 
 SBE IV/4 290
 
@@ -159,6 +104,47 @@ SBE IV/4 290
 | 22.04.2014 | 01.09.2014 | Erlasstitel | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 16 Abs. 1 | geändert | SBE 2014 26 |
 | 22.04.2014 | 01.09.2014 | Art. 17 Abs. 1 | geändert | SBE 2014 26 |
+| 02.07.2015 | 01.07.2015 | Erlasstitel | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Ingress | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 1 Abs. 1 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 2 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Titel 2. | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 3 | Sachüberschrift geänd. | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 3 Abs. 1 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 3 Abs. 2 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 4 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 | Sachüberschrift geänd. | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 1 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2, 1. | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2, 2. | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2, 3. | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2, 4. | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2, 5. | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2, 6. | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2, 7. | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 5 Abs. 2, 8. | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 6 | Sachüberschrift geänd. | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 6 Abs. 1 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 6 Abs. 2 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 7 | Sachüberschrift geänd. | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 7 Abs. 1 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 7 Abs. 2 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 7 Abs. 2, 1. | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 7 Abs. 2, 2. | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 7 Abs. 2, 3. | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 7 Abs. 3 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 8 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 9 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 10 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 11 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 12 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 13 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 14 Abs. 1 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 15 Abs. 1 | geändert | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 15 Abs. 2 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 16 | aufgehoben | SBE 2015 32 |
+| 02.07.2015 | 01.07.2015 | Art. 17 Abs. 1 | aufgehoben | SBE 2015 32 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -166,9 +152,53 @@ SBE IV/4 290
 |---|---|---|---|---|
 | Erlass | 26.06.1990 | 01.07.1990 | Erstfassung | SBE IV/4 290 |
 | Erlasstitel | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Erlasstitel | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Ingress | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 1 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 2 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Titel 2. | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 3 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 32 |
+| Art. 3 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 3 Abs. 2 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 4 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 5 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 32 |
+| Art. 5 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 5 Abs. 2 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 5 Abs. 2, 1. | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 5 Abs. 2, 2. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 5 Abs. 2, 3. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 5 Abs. 2, 4. | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 5 Abs. 2, 5. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 5 Abs. 2, 6. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 5 Abs. 2, 7. | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 5 Abs. 2, 8. | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 6 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 32 |
+| Art. 6 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 6 Abs. 2 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 7 | 02.07.2015 | 01.07.2015 | Sachüberschrift geänd. | SBE 2015 32 |
+| Art. 7 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 7 Abs. 2 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 7 Abs. 2, 1. | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 7 Abs. 2, 2. | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 7 Abs. 2, 3. | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 7 Abs. 3 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 8 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 9 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 10 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 11 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 12 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 13 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 14 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 15 Abs. 1 | 02.07.2015 | 01.07.2015 | geändert | SBE 2015 32 |
+| Art. 15 Abs. 2 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
+| Art. 16 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
 | Art. 16 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
 | Art. 17 Abs. 1 | 22.04.2014 | 01.09.2014 | geändert | SBE 2014 26 |
+| Art. 17 Abs. 1 | 02.07.2015 | 01.07.2015 | aufgehoben | SBE 2015 32 |
 
-[^1]: Nun Staatssekretariat für Wirtschaft (Seco)
-[^2]: GS VI C/4/7, nun Gebührentarif für Verfügungen des kantonalen Arbeitsamtes
-[^3]: Gemäss Landratsbeschluss vom 26. 6. 1989, SBE 4. Bd. Heft 1 S. 117f., GS III G/4
+[^1]: GS I A/1/1
+[^2]: GS I C/23/2
+[^3]: Bundesgesetz über die Ausländerinnen und Ausländer
+[^4]: Verordnung des Bundesrates über Zulassung, Aufenthalt und Erwerbstätigkeit
+[^5]: GS VI C/4/7
+[^6]: GS III G/1
