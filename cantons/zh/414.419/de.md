@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.419"
 title: "Weisung zu Weiterbildungsveranstaltungen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/132782/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/132785/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23654"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ publiziert.
 ohne Angabe von Gründen möglich. Es wird eine Umtriebsgebühr in
 der Höhe von Fr. 30 bis 50 erhoben.
 
-1. 1. 15 - 87
+1. 7. 15 - 89
 
 1
 
@@ -85,7 +85,7 @@ ZLG/CAS
 CAS sind ein von der EDK anerkanntes Lehrdiplom oder ein Hochschulabschluss sowie eine mindestens dreijährige Berufserfahrung im
 Umfang von mindestens fünfzig Stellenprozenten. Bei ausgewählten
 Angeboten kann in der Ausschreibung die Aufnahme auf eine bestimmte
-Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.3
+Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden. Zudem können für die Zulassung ausreichende Deutschkenntnisse verlangt werden.8
 
 2
 
@@ -109,7 +109,7 @@ und
 sierten Personen ab dem 17. Altersjahr offen. Bei ausgewählten Ange- Kursen
 weiteren
 boten kann die Aufnahme in der Ausschreibung auf eine bestimmte Veranstaltungen
-Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden.6
+Zielgruppe, wie zum Beispiel Schulleitungspersonen oder Hochschuldozierende, beschränkt werden. Zudem können für die Zulassung ausreichende Deutschkenntnisse verlangt werden.8
 2 Vorbehalten bleibt die Nichtaufnahme wegen beschränkter Platzzahl (vgl. § 11).
 § 9.6 Auf Antrag der Abteilungs- oder Zentrumsleitung kann das Verweigerung
 zuständige Mitglied der Hochschulleitung die Zulassung verweigern, der Zulassung
@@ -128,7 +128,7 @@ Unterlagen.
 2 Sowohl schriftliche Anmeldungen wie Online-Anmeldungen sind
 verbindlich.
 
-1. 1. 15 - 87
+1. 7. 15 - 89
 
 3
 
@@ -146,9 +146,13 @@ Regel besteht die Möglichkeit, sich auf eine Warteliste eintragen zu
 lassen.
 2 Die Abteilungs- oder Zentrumsleitung kann den Entscheid gemäss
 Abs. 1 delegieren.
-3 Mit der schriftlichen oder elektronischen Bestätigung der Anmeldung ist die Aufnahme definitiv. Vorbehalten bleiben Absagen wegen
+3 Die Abteilungs- oder Zentrumsleitung kann für die einzelnen
+Angebote das Niveau der Deutschkenntnisse und die Zertifikate festlegen, mit denen der Nachweis erbracht werden kann. Für Teilnehmerinnen und Teilnehmer ohne deutschsprachigen Vorbildungsausweis
+auf Sekundarstufe II kann sie zusätzlich eine interne Deutschprüfung
+anordnen.7
+4 Mit der schriftlichen oder elektronischen Bestätigung der Anmeldung ist die Aufnahme definitiv. Vorbehalten bleiben Absagen wegen
 Nichterreichung der Mindestzahl von Teilnehmerinnen und Teilnehmern (vgl. § 12).3
-4 Die Aufnahme berechtigt zur Teilnahme an der Weiterbildungsveranstaltung. Es erfolgt keine Immatrikulation.
+5 Die Aufnahme berechtigt zur Teilnahme an der Weiterbildungsveranstaltung. Es erfolgt keine Immatrikulation.
 
 Entscheid
 über die
@@ -170,21 +174,19 @@ anerkannt, wenn die Kurse im Zeitraum von zwei Jahren absolviert
 werden.
 3 An Einzelmodule, Kurse, die Zertifikatsarbeit und an Weiterbildungsveranstaltungen gemäss § 1 Abs. 2 werden keine früher erbrachten Leistungen angerechnet.6
 4 Der Entscheid über die Anrechnung liegt bei der Abteilungsoder Zentrumsleitung. Sie kann den Entscheid delegieren.
-5 Die Richtlinie regelt den Umfang der möglichen Anrechnung, die
-weiteren Anrechnungsbedingungen und das Verfahren.
 
-Auflösung des
-Weiterbildungsverhältnisses
-
-§ 14. 1 Auf Antrag der Abteilungs- oder Zentrumsleitung kann
-das zuständige Mitglied der Hochschulleitung das Weiterbildungsverhältnis mit einer 30-tägigen Frist auf das Ende eines Semesters auflösen,
-wenn wichtige Gründe in der Person der Teilnehmerin bzw. des Teilnehmers analog § 9 vorliegen.6
 4
 
 Weisung zu Weiterbildungsveranstaltungen der PHZH
 
 414.419
 
+5 Die Richtlinie regelt den Umfang der möglichen Anrechnung, die
+weiteren Anrechnungsbedingungen und das Verfahren.
+
+§ 14. 1 Auf Antrag der Abteilungs- oder Zentrumsleitung kann Auflösung des
+das zuständige Mitglied der Hochschulleitung das Weiterbildungsver- Weiterbildungshältnis mit einer 30-tägigen Frist auf das Ende eines Semesters auflösen, verhältnisses
+wenn wichtige Gründe in der Person der Teilnehmerin bzw. des Teilnehmers analog § 9 vorliegen.6
 2 Ist die Weiterführung des Weiterbildungsverhältnisses für die
 PHZH nicht zumutbar, kann es fristlos aufgelöst werden.
 
@@ -211,12 +213,8 @@ oder «nicht bestanden» bewertet.
 2 Die Abteilungs- oder Zentrumsleitung legt die Anforderungen
 für das Bestehen eines Leistungsnachweises fest und publiziert sie in
 geeigneter Form, wobei sie diese Aufgabe delegieren kann.
-3 Nicht bestandene Leistungsnachweise können einmal wiederholt
-oder überarbeitet werden. Die Wiederholung oder Überarbeitung hat
-innert Frist zu erfolgen. Diese wird durch die den Leistungsnachweis
-beurteilende Person festgelegt. Leistungsnachweise, die bei der Wiederholung bzw. nach der Überarbeitung den Anforderungen nicht genügen, werden mit «definitiv nicht bestanden» beurteilt.
 
-1. 1. 15 - 87
+1. 7. 15 - 89
 
 5
 
@@ -224,6 +222,10 @@ beurteilende Person festgelegt. Leistungsnachweise, die bei der Wiederholung bzw
 
 Weisung zu Weiterbildungsveranstaltungen der PHZH
 
+3 Nicht bestandene Leistungsnachweise können einmal wiederholt
+oder überarbeitet werden. Die Wiederholung oder Überarbeitung hat
+innert Frist zu erfolgen. Diese wird durch die den Leistungsnachweis
+beurteilende Person festgelegt. Leistungsnachweise, die bei der Wiederholung bzw. nach der Überarbeitung den Anforderungen nicht genügen, werden mit «definitiv nicht bestanden» beurteilt.
 4 Nicht erbrachte oder verspätet abgegebene Leistungsnachweise
 gelten als nicht bestanden. Sie sind innert einer Nachfrist einzureichen.
 Diese wird durch die den Leistungsnachweis beurteilende Person festgelegt. Die nachgereichten Leistungsnachweise werden mit «bestanden» oder «definitiv nicht bestanden» bewertet. Eine Wiederholungsoder Überarbeitungsmöglichkeit besteht nicht. Vorbehalten bleiben
@@ -254,15 +256,16 @@ Zertifikatsarbeit
 
 § 21. 1 Für die Erstellung einer Zertifikatsarbeit sind die allgemeinen Vorgaben des Leitfadens für schriftliche Arbeiten sowie die
 spezifischen Vorgaben der Abteilungs- oder Zentrumsleitung zu beachten.
-2 Die Lehrgangsleitung beauftragt eine Gutachterin oder einen Gutachter aus dem Kreis der Dozierenden oder wissenschaftlichen Mitarbeitenden oder eine externe Fachperson mit der Betreuung und Beurteilung der Zertifikatsarbeit. Die Lehrgangsleitung kann auch selbst
-die Gutachtertätigkeit übernehmen. Die Gutachterin oder der Gutachter muss über vertiefte Fachkenntnisse im entsprechenden Themenbereich verfügen. Die Teilnehmerin bzw. der Teilnehmer erhält eine
-schriftliche Rückmeldung.3
+
 6
 
 Weisung zu Weiterbildungsveranstaltungen der PHZH
 
 414.419
 
+2 Die Lehrgangsleitung beauftragt eine Gutachterin oder einen Gutachter aus dem Kreis der Dozierenden oder wissenschaftlichen Mitarbeitenden oder eine externe Fachperson mit der Betreuung und Beurteilung der Zertifikatsarbeit. Die Lehrgangsleitung kann auch selbst
+die Gutachtertätigkeit übernehmen. Die Gutachterin oder der Gutachter muss über vertiefte Fachkenntnisse im entsprechenden Themenbereich verfügen. Die Teilnehmerin bzw. der Teilnehmer erhält eine
+schriftliche Rückmeldung.3
 3 Die Zertifikatsarbeit wird beurteilt mit «bestanden» oder einmalig mit einer festgesetzten Frist mit Auflagen «zur Überarbeitung
 zurückgewiesen». Genügt die Zertifikatsarbeit nach der Überarbeitung den Anforderungen nicht, wird sie mit «definitiv nicht bestanden»
 beurteilt. Die Teilnehmerin bzw. der Teilnehmer erhält kein Zertifikat.
@@ -286,27 +289,32 @@ gemäss § 1 Abs. 2, sofern die Ausschreibung keine andere Präsenzpflicht vorsi
 § 23.3 Die Zertifikatsarbeit oder ein anderer schriftlicher Leis- Urheberrechtstungsnachweis, der einen ZLG/CAS abschliesst, muss am Ende eine erklärung
 unterzeichnete Urheberrechtserklärung der Autorin bzw. des Autors
 enthalten. Der Wortlaut dieser Erklärung wird durch die Abteilungsoder Zentrumsleitung festgelegt.
-§ 24. 1 Bei unlauterem Verhalten, insbesondere wenn jemand Unlauteres
-unerlaubte Hilfsmittel verwendet, sich des Plagiats schuldig macht Verhalten
-oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt die Abteilungs- oder Zentrumsleitung die
-Aufnahme als widerrufen, den Leistungsnachweis als nicht bestanden
-oder den ausgestellten Ausweis als ungültig. Ausgestellte Urkunden
-werden eingezogen.
 
-1. 1. 15 - 87
+1. 7. 15 - 89
 
 7
 
 414.419
+Unlauteres
+Verhalten
 
 Weisung zu Weiterbildungsveranstaltungen der PHZH
 
+§ 24. 1 Bei unlauterem Verhalten, insbesondere wenn jemand
+unerlaubte Hilfsmittel verwendet, sich des Plagiats schuldig macht
+oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt die Abteilungs- oder Zentrumsleitung die
+Aufnahme als widerrufen, den Leistungsnachweis als nicht bestanden
+oder den ausgestellten Ausweis als ungültig. Ausgestellte Urkunden
+werden eingezogen.
 2 Die Auflösung des Weiterbildungsverhältnisses (vgl. § 14) und die
 Einleitung eines Strafverfahrens bleiben vorbehalten.
 
 E. Kreditpunkte und Urkunden
 Vergabe von
 Kreditpunkten
+
+Zertifikatsurkunde und
+Bestätigungen
 
 § 25. 1 Der erfolgreiche Abschluss eines ZLG/CAS führt zu einem
 Zertifikat mit der entsprechenden Anzahl ECTS-Punkte. Es wird ausgestellt, wenn die Teilnehmerin bzw. der Teilnehmer alle notwendigen
@@ -316,12 +324,8 @@ Sind diese Voraussetzungen nicht erfüllt, wird eine schriftliche Bestätigung f
 anerkannten Kurskombination wird mit der entsprechenden Anzahl
 ECTS-Punkten bestätigt.
 3 Der vollständige Besuch eines Kurses oder einer Weiterbildungsveranstaltung gemäss § 1 Abs. 2 wird bestätigt. Es werden keine ECTSPunkte vergeben.6
-
-Zertifikatsurkunde und
-Bestätigungen
-
 § 26. 1 Das Zertifikat enthält folgende Angaben
-a. «Pädagogische Hochschule Zürich» und die Bezeichnung der
+«Pädagogische Hochschule Zürich» und die Bezeichnung der
 zuständigen Abteilung oder des zuständigen Zentrums,
 b. die Personalien der bzw. des Zertifizierten (Name, Vorname,
 Wohnort),
@@ -336,18 +340,22 @@ a. «Pädagogische Hochschule Zürich» und die Bezeichnung der
 zuständigen Abteilung oder des zuständigen Zentrums,
 b. die Personalien der Teilnehmerin bzw. des Teilnehmers (Name,
 Vorname, Wohnort),
-c. die Weiterbildungsleistung, für die sie ausgestellt ist, allenfalls
-den Titel eines Leistungsnachweises,
-d. die Anzahl allenfalls erworbener Kreditpunkte,
-e. die Unterschrift der für die Weiterbildungsveranstaltung verantwortlichen Person,
-f.
-den Ort und das Datum der Erstellung der Urkunde.
+a.
+
 8
 
 Weisung zu Weiterbildungsveranstaltungen der PHZH
 
 414.419
 
+c.
+
+die Weiterbildungsleistung, für die sie ausgestellt ist, allenfalls
+den Titel eines Leistungsnachweises,
+d. die Anzahl allenfalls erworbener Kreditpunkte,
+e. die Unterschrift der für die Weiterbildungsveranstaltung verantwortlichen Person,
+f.
+den Ort und das Datum der Erstellung der Urkunde.
 3 Duplikate der Zertifikatsurkunden und Bestätigungen von an der
 PHZH absolvierten Weiterbildungsveranstaltungen können von der
 Teilnehmerin bzw. dem Teilnehmer verlangt werden, solange die entsprechenden Informationen bei der PHZH archiviert sind. Für die Erstellung von Duplikaten wird eine in der Weisung zu den Gebühren
@@ -371,8 +379,12 @@ In Kraft seit 1. April 2013.
 Kraft seit 1. Januar 2015.
 6 Fassung gemäss B vom 17. September 2014 (OS 69, 510; ABl 2014-09-26). In
 Kraft seit 1. Januar 2015.
+7 Eingefügt durch B vom 25. März 2015 (OS 70, 177; ABl 2015-04-10). In Kraft
+seit 1. Juli 2015.
+8 Fassung gemäss B vom 25. März 2015 (OS 70, 177; ABl 2015-04-10). In Kraft
+seit 1. Juli 2015.
 2
 
-1. 1. 15 - 87
+1. 7. 15 - 89
 
 9
