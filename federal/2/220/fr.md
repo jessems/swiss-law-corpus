@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/27/317_321_377"
 title: "Loi fédérale du 30 mars 1911 complétant le Code civil suisse (Livre cinquième: Droit des obligations)"
 short: "CO"
 lang: "fr"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20140701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20140701-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/27/317_321_377/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-27-317_321_377-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ complétant le Code civil suisse
 220
 
 (Livre cinquième: Droit des obligations)
-du 30 mars 1911 (Etat le 1er juillet 2014)
+du 30 mars 1911 (Etat le 1er juillet 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les messages du Conseil fédéral des 3 mars 1905 et 1er juin 19091,
@@ -2250,7 +2250,7 @@ durée de validité du mandat;
 à l’égard des créances des époux l’un contre l’autre, pendant le
 mariage;
 
-3bis.40 A l’égard des créances des partenaires enregistrés l’un contre
+3bis.40 à l’égard des créances des partenaires enregistrés l’un contre
 l’autre, pendant le partenariat;
 4.41 à l’égard des créances des travailleurs contre l’employeur,
 lorsqu’ils vivent dans son ménage, pendant la durée des rapports de travail;
@@ -3135,8 +3135,8 @@ Code des obligations
 
 2 Lorsque le défaut de dénonciation d’instance n’est pas imputable au
 
-vendeur, celui-ci est libéré de son obligation de garantie dans la mesure où il prouve que le procès aurait pu avoir une issue plus favorable si
-l’instance lui avait été dénoncée à temps.
+vendeur, celui-ci est libéré de son obligation de garantie dans la mesure où il prouve que le procès aurait pu avoir une issue plus favorable
+si l’instance lui avait été dénoncée à temps.
 Art. 194
 b. Abandon de la
 chose sans
@@ -5086,16 +5086,15 @@ indexés
 Les conventions prévoyant que le loyer est adapté en fonction d’un
 indice ne sont valables que si le bail est conclu pour une durée minimale de cinq ans et que la référence est l’indice suisse des prix à la
 consommation.
-Art. 269c
-
-C. Loyers
-échelonnés
 
 73
 
 Code des obligations
 
 220
+Art. 269c
+C. Loyers
+échelonnés
 
 Les conventions prévoyant que le loyer sera majoré périodiquement
 d’un montant déterminé ne sont valables que si:
@@ -5177,16 +5176,14 @@ bail
 
 74
 
-1 Le locataire peut contester le montant du loyer et en demander la
-
-diminution pour le prochain terme de résiliation, s’il a une raison
-d’admettre que la chose louée procure au bailleur un rendement exces-
-
 Code des obligations
 
 220
 
-sif au sens des art. 269 et 269a, à cause d’une notable modification des
+1 Le locataire peut contester le montant du loyer et en demander la
+
+diminution pour le prochain terme de résiliation, s’il a une raison
+d’admettre que la chose louée procure au bailleur un rendement excessif au sens des art. 269 et 269a, à cause d’une notable modification des
 bases de calcul, résultant en particulier d’une baisse des frais.
 2 Le locataire doit adresser par écrit sa demande de diminution au
 
@@ -6361,8 +6358,10 @@ donné l’exécution d’un travail qui, d’après les circonstances, ne doit
 
 3 Si le travailleur fournit de bonne foi un travail pour l’employeur en
 vertu d’un contrat qui se révèle nul par la suite, tous deux sont tenus
-de s’acquitter des obligations découlant des rapports de travail, comme s’il s’agissait d’un contrat valable, jusqu’à ce que l’un ou l’autre
-mette fin aux rapports de travail en raison de l’invalidité du contrat.
+de s’acquitter des obligations découlant des rapports de travail,
+comme s’il s’agissait d’un contrat valable, jusqu’à ce que l’un ou
+l’autre mette fin aux rapports de travail en raison de l’invalidité du
+contrat.
 
 Art. 321
 B. Obligations
@@ -6401,16 +6400,16 @@ mes d’argent; il lui remet immédiatement ce qu’il a reçu.
 2 Il remet en outre immédiatement à l’employeur tout ce qu’il produit
 
 par son activité contractuelle.
-Art. 321c
-IV. Heures de
-travail
-supplémentaires
 
 91
 
 Code des obligations
 
 220
+Art. 321c
+IV. Heures de
+travail
+supplémentaires
 
 1 Si les circonstances exigent des heures de travail plus nombreuses
 
@@ -6476,13 +6475,14 @@ Art. 322a
 92
 
 du chiffre d’affaires ou participe d’une autre manière au résultat de
-l’exploitation, cette part est calculée sur la base du résultat de l’exercice annuel, déterminé conformément aux prescriptions légales et aux
-principes commerciaux généralement reconnus.
+l’exploitation, cette part est calculée sur la base du résultat de l’exer-
 
 Code des obligations
 
 220
 
+cice annuel, déterminé conformément aux prescriptions légales et aux
+principes commerciaux généralement reconnus.
 2 L’employeur fournit les renseignements nécessaires au travailleur
 
 ou, à sa place, à un expert désigné en commun ou par le juge; il autorise le travailleur ou l’expert à consulter les livres de comptabilité dans
@@ -7129,10 +7129,12 @@ prévue à l’alinéa précédent, si le travailleur à une créance directe co
 incombe au travailleur de verser des cotisations à une
 institution de prévoyance, l’employeur est tenu de verser en même
 temps une contribution au moins égale à la somme des cotisations de
-tous les travailleurs; il financera sa contribution par ses moyens propres ou à l’aide de réserves de cotisations de l’institution de prévoyance; ces réserves doivent avoir été accumulées préalablement dans ce
-but par l’employeur et être comptabilisées séparément. L’employeur
-doit transférer à l’institution de prévoyance le montant de la cotisation
-déduite du salaire du travailleur en même temps que sa propre contri-
+tous les travailleurs; il financera sa contribution par ses moyens
+propres ou à l’aide de réserves de cotisations de l’institution de prévoyance; ces réserves doivent avoir été accumulées préalablement
+dans ce but par l’employeur et être comptabilisées séparément.
+L’employeur doit transférer à l’institution de prévoyance le montant
+de la cotisation déduite du salaire du travailleur en même temps que sa
+propre contribution, au plus tard à la fin du premier mois suivant
 
 117
 
@@ -7149,8 +7151,8 @@ Code des obligations
 
 220
 
-bution, au plus tard à la fin du premier mois suivant l’année civile ou
-l’année d’assurance pour lesquelles les cotisations sont dues.118
+l’année civile ou l’année d’assurance pour lesquelles les cotisations
+sont dues.118
 4 L’employeur donne au travailleur les renseignements nécessaires sur
 
 ses droits envers une institution de prévoyance professionnelle ou en
@@ -7921,8 +7923,8 @@ b.
 pendant une incapacité de travail totale ou partielle résultant
 d’une maladie ou d’un accident non imputables à la faute du
 travailleur, et cela, durant 30 jours au cours de la première
-année de service, durant 90 jours de la deuxième à la cinquième année de service et durant 180 jours à partir de la sixième
-année de service;
+année de service, durant 90 jours de la deuxième à la cinquième année de service et durant 180 jours à partir de la
+sixième année de service;
 
 c.
 
@@ -8974,7 +8976,8 @@ peuvent stipuler qu’elles auront le droit, en commun, d’en exiger l’observ
 qu’il s’agit des objets suivants:
 a.
 
-conclusion, objet et fin des contrats individuels de travail, seule une action en constatation étant admissible;
+conclusion, objet et fin des contrats individuels de travail,
+seule une action en constatation étant admissible;
 
 b.
 
@@ -9284,12 +9287,9 @@ il ne peut pas
 au détriment du
 travailleur
 
-1 Il
+1 Il ne peut pas être dérogé aux dispositions ci-après par accord, con-
 
-ne peut pas être dérogé aux dispositions ci-après par accord,
-contrat-type de travail ou convention collective, au détriment de la
-travailleuse ou du travailleur:193
-
+trat-type de travail ou convention collective, au détriment de la travailleuse ou du travailleur:193
 art. 321e, (responsabilité du travailleur);
 art. 322a, al. 2 et 3 (participation au résultat de l’exploitation);
 art. 322b, al. 1 et 2 (naissance du droit à la provision);
@@ -9499,8 +9499,7 @@ fait et de restituer ce qui en reste.
 3 Si, dans le cours des travaux, la matière fournie par le maître ou le
 
 terrain désigné par lui est reconnu défectueux, ou s’il survient telle
-autre circonstance qui compromette l’exécution régulière ou ponctuelle de l’ouvrage, l’entrepreneur est tenu d’en informer immédiatement
-le maître, sous peine de supporter les conséquences de ces faits.
+autre circonstance qui compromette l’exécution régulière ou ponctuelle de l’ouvrage, l’entrepreneur est tenu d’en informer immédiatement le maître, sous peine de supporter les conséquences de ces faits.
 
 202
 
@@ -9914,10 +9913,10 @@ III. Faits concernant la personne
 de l’éditeur ou
 de l’auteur
 
-1 Le contrat s’éteint si, avant l’achèvement de l’oeuvre, l’auteur décè-
+1 Le contrat s’éteint si, avant l’achèvement de l’oeuvre, l’auteur dé-
 
-de, devient incapable ou se trouve sans sa faute dans l’impossibilité de
-la terminer.
+cède, devient incapable ou se trouve sans sa faute dans l’impossibilité
+de la terminer.
 2 Exceptionnellement,
 
 si le maintien intégral ou partiel du contrat
@@ -10824,8 +10823,8 @@ quand il a géré l’affaire du maître pour prévenir un dommage dont ce
 dernier était menacé.
 3 Lorsqu’il a entrepris la gestion contre la volonté que le maître a
 
-manifestée en termes exprès ou de quelque autre manière reconnaissable, et si cette défense n’était contraire ni aux lois, ni aux mœurs, il est
-tenu même des cas fortuits, à moins qu’il ne prouve qu’ils seraient
+manifestée en termes exprès ou de quelque autre manière reconnaissable, et si cette défense n’était contraire ni aux lois, ni aux mœurs, il
+est tenu même des cas fortuits, à moins qu’il ne prouve qu’ils seraient
 aussi survenus sans son immixtion.
 Art. 421
 III. Incapacité
@@ -11977,7 +11976,7 @@ après qu’elle s’est engagée, le débiteur a été déclaré en faillite ou
 obtenu un sursis concordataire ou a été, de la part du créancier, qui a
 observé la diligence nécessaire, l’objet de poursuites ayant abouti à la
 délivrance d’un acte de défaut de biens définitif ou a transféré son
-domicile à l’étranger et ne peut plus être recherché en Suisse ou enco-
+domicile à l’étranger et ne peut plus être recherché en Suisse ou en-
 
 Abrogé par le ch. I de la LF du 17 juin 2005 (Cautionnement. Consentement du conjoint),
 avec effet au 1er déc. 2005 (RO 2005 5097; FF 2004 4647 4657)
@@ -11990,8 +11989,8 @@ Code des obligations
 
 220
 
-re qu’en raison du transfert de son domicile d’un Etat étranger dans un
-autre l’exercice du droit du créancier est sensiblement entravé.
+core qu’en raison du transfert de son domicile d’un Etat étranger dans
+un autre l’exercice du droit du créancier est sensiblement entravé.
 2 Lorsque la créance est garantie par des gages, la caution simple peut
 
 exiger que le créancier se paie d’abord sur eux, à moins que le débiteur ne soit en faillite ou n’ait obtenu un sursis concordataire.
@@ -12495,7 +12494,8 @@ maisons de jeu,
 prêts des
 maisons de jeu
 
-Les jeux de hasard dans les maisons de jeu donnent un droit de créance dans la mesure où ils se sont déroulés dans une maison de jeu
+Les jeux de hasard dans les maisons de jeu donnent un droit de
+créance dans la mesure où ils se sont déroulés dans une maison de jeu
 autorisée par l’autorité compétente.
 
 Titre vingt-deuxième:
@@ -12685,9 +12685,10 @@ Code des obligations
 
 220
 
-2 Dans ce cas, il a le droit de faire valoir contre les héritiers une créan-
+2 Dans ce cas, il a le droit de faire valoir contre les héritiers une
 
-ce égale à celle qu’il serait autorisé à produire dans la faillite du débiteur.
+créance égale à celle qu’il serait autorisé à produire dans la faillite du
+débiteur.
 Art. 529
 VI. Incessibilité
 et réalisation
@@ -12975,7 +12976,8 @@ Code des obligations
 220
 7.
 
-par un jugement, dans les cas de dissolution pour cause de justes motifs.
+par un jugement, dans les cas de dissolution pour cause de
+justes motifs.
 
 2 La dissolution peut être demandée, pour de justes motifs, avant le
 
@@ -13600,8 +13602,9 @@ A. Objet et délai
 1 Les actions qu’un créancier de la société peut faire valoir contre un
 
 associé en raison de dettes sociales se prescrivent par cinq ans dès la
-publication de sa sortie ou de la dissolution de la société dans la Feuille officielle suisse du commerce, à moins que la créance ne soit, de par
-sa nature, soumise à une prescription plus courte.
+publication de sa sortie ou de la dissolution de la société dans la
+Feuille officielle suisse du commerce, à moins que la créance ne soit,
+de par sa nature, soumise à une prescription plus courte.
 2 Si la créance n’est devenue exigible que postérieurement à la publi-
 
 cation, le délai court dès l’exigibilité.
@@ -14153,11 +14156,7 @@ des apports;
 
 l’augmentation autorisée et conditionnelle du capital;
 
-7.
-
-la faculté de convertir des actions nominatives en actions au
-porteur et inversement;
-
+7.254 …
 8.
 
 les restrictions de la transmissibilité des actions nominatives;
@@ -14171,13 +14170,16 @@ avantages particuliers;
 10. les restrictions du droit de vote des actionnaires et de leur droit
 de se faire représenter;
 11. les cas non prévus par la loi dans lesquels l’assemblée générale ne peut statuer qu’à une majorité qualifiée;
-12. la faculté de déléguer la gestion à un ou plusieurs administrateurs ou à des tiers;
+
 252
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 253 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
+254 Abrogé par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des recommandations
+du Groupe d’action financière, révisées en 2012, avec effet au 1er juil. 2015
+(RO 2015 1389; FF 2014 585).
 
 207
 
@@ -14185,26 +14187,28 @@ Code des obligations
 
 220
 
+12. la faculté de déléguer la gestion à un ou plusieurs administrateurs ou à des tiers;
 13. l’organisation et les attributions de l’organe de révision, si ces
 dispositions vont au-delà des termes de la loi;
-14.254 la possibilité de convertir en une autre forme les actions émises sous une certaine forme ainsi que la répartition des frais
-qui résultent de cette conversion dans la mesure où ces règles
-dérogent à la loi du 3 octobre 2008 sur les titres intermédiés255.
+14.255 la possibilité de convertir en une autre forme les actions
+émises sous une certaine forme ainsi que la répartition des
+frais qui résultent de cette conversion dans la mesure où ces
+règles dérogent à la loi du 3 octobre 2008 sur les titres intermédiés256.
 Art. 628
 1 Si un actionnaire fait un apport en nature, les statuts doivent indiquer
 2. Dispositions
 particulières
 l’objet et l’estimation de cet apport, le nom de l’apporteur et les
 relatives aux
-apports en naactions qui lui reviennent.257
+apports en naactions qui lui reviennent.258
 ture, aux reprises
 de biens et aux
 2 Si la société reprend des biens ou envisage la reprise de biens d’un
 avantages
-particuliers256
+particuliers257
 actionnaire ou d’une personne qui lui est proche, les statuts doivent
 
-indiquer l’objet de la reprise, le nom de l’aliénateur et la contre-prestation de la société.258
+indiquer l’objet de la reprise, le nom de l’aliénateur et la contre-prestation de la société.259
 3 Si, lors de la constitution de la société, des avantages sont stipulés en
 
 faveur des fondateurs ou d’autres personnes, les statuts doivent indiquer le nom des bénéficiaires et déterminer exactement l’étendue et la
@@ -14214,17 +14218,17 @@ valeur de ces avantages.
 positions statutaires sur les apports en nature ou les reprises de biens.
 Les dispositions statutaires sur les reprises de biens peuvent également
 être abrogées lorsque la société renonce définitivement à opérer de
-telles reprises.259 260
+telles reprises.260 261
 
-254
 255
 256
 257
 258
-
 259
 
 260
+
+261
 
 208
 
@@ -14250,7 +14254,7 @@ Code des obligations
 
 220
 
-Art. 629261
+Art. 629262
 F. Fondation
 I. Acte
 constitutif
@@ -14275,7 +14279,7 @@ les apports promis correspondent au prix total d’émission;
 les apports ont été effectués conformément aux exigences
 légales et statutaires.
 
-Art. 630262
+Art. 630263
 2. Souscription
 d’actions
 
@@ -14289,7 +14293,7 @@ la catégorie et du prix d’émission des actions;
 
 l’engagement inconditionnel d’effectuer un apport correspondant au prix d’émission.
 
-Art. 631263
+Art. 631264
 II. Pièces
 justificatives
 
@@ -14325,13 +14329,13 @@ les contrats relatifs aux apports en nature;
 
 les contrats de reprises de biens existants.
 
-261
+262
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-262 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+263 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-263 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+264 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
@@ -14341,7 +14345,7 @@ coopérative, du registre du commerce et des raisons de commerce), en vigueur de
 Code des obligations
 
 220
-Art. 632264
+Art. 632265
 III. Apports
 1. Apport
 minimum
@@ -14352,7 +14356,7 @@ libéré 20 % au moins de la valeur nominale de chaque action.
 2 Dans tous les cas, un montant de 50 000 francs au moins doit être
 
 couvert par les apports effectués.
-Art. 633265
+Art. 633266
 2. Libération des
 apports
 a. En espèces
@@ -14360,12 +14364,12 @@ a. En espèces
 1 Les apports en espèces doivent être déposés auprès d’un établisse-
 
 ment soumis à la loi fédérale du 8 novembre 1934 sur les banques et
-les caisses d’épargne266 et être tenus à la disposition exclusive de la
+les caisses d’épargne267 et être tenus à la disposition exclusive de la
 société.
 2 Cet établissement ne remet cette somme qu’après l’inscription de la
 
 société au registre du commerce.
-Art. 634267
+Art. 634268
 b. En nature
 
 Les apports en nature ne valent comme couverture que lorsque:
@@ -14384,7 +14388,7 @@ d’en requérir l’inscription au registre foncier;
 
 un rapport de fondation accompagné de l’attestation de vérification est établi.
 
-Art. 634a268
+Art. 634a269
 c. Libération
 ultérieure
 
@@ -14397,11 +14401,11 @@ relatifs aux actions non entièrement libérées.
 
 par compensation.
 
-264
 265
 266
 267
 268
+269
 
 210
 
@@ -14419,7 +14423,7 @@ Code des obligations
 
 220
 
-Art. 635269
+Art. 635270
 3. Vérification
 des apports
 a. Rapport de
@@ -14440,14 +14444,14 @@ nécessaires à sa compensation;
 
 des motifs et du bien-fondé des avantages particuliers accordés à des fondateurs ou à d’autres personnes.
 
-Art. 635a270
+Art. 635a271
 b. Attestation
 de vérification
 
 Un réviseur agréé vérifie le rapport de fondation et atteste par écrit
 qu’il est complet et exact.
-Art. 636 à 639271
-Art. 640272
+Art. 636 à 639272
+Art. 640273
 
 G. Inscription
 au registre
@@ -14456,17 +14460,17 @@ I. Société
 
 La société doit être inscrite au registre du commerce du lieu où elle a
 son siège.
-Art. 641273
+Art. 641274
 
 II. Succursales
 
-269
 270
-
 271
-272
 
+272
 273
+
+274
 
 Les succursales doivent être inscrites au registre du commerce du lieu
 où elles sont situées.
@@ -14494,7 +14498,7 @@ coopérative, du registre du commerce et des raisons de commerce), en vigueur de
 Code des obligations
 
 220
-Art. 642274
+Art. 642275
 III. Apports en
 nature, reprises
 de biens et
@@ -14512,7 +14516,7 @@ de la personnalité
 I. Moment;
 inaccomplissement des
 conditions
-légales275
+légales276
 
 1 La société n’acquiert la personnalité que par son inscription sur le
 
@@ -14524,7 +14528,7 @@ tions de celle-ci n’étaient pas remplies.
 
 gravement menacés ou compromis par le fait que des dispositions
 légales ou statutaires ont été violées lors de la fondation, le juge peut,
-à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. …276
+à la requête d’un de ces créanciers ou actionnaires, prononcer la dissolution de la société. …277
 4 L’action s’éteint si elle n’est pas introduite au plus tard trois mois
 
 dès la publication dans la Feuille officielle suisse du commerce.
@@ -14552,15 +14556,15 @@ responsabilité personnelle et solidaire de leurs auteurs.
 de la future société ont été assumées par elle dans les trois mois à
 dater de son inscription, les personnes qui les ont contractées en sont
 libérées, et la société demeure seule engagée.
-274
+275
 
 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-275 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+276 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-276 Phrase abrogée par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+277 Phrase abrogée par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
 limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
 du commerce et des raisons de commerce), avec effet audepuis le 1er janv. 2008
 (RO 2007 4791; FF 2002 2949, 2004 3745).
@@ -14571,16 +14575,16 @@ Code des obligations
 
 220
 
-Art. 646277
-Art. 647278
+Art. 646278
+Art. 647279
 J. Modification
 des statuts
 
 Toute décision de l’assemblée générale ou du conseil d’administration
 modifiant les statuts doit faire l’objet d’un acte authentique et être
 inscrite au registre du commerce.
-Art. 648 et 649279
-Art. 650280
+Art. 648 et 649280
+Art. 650281
 
 K. Augmentation 1 L’augmentation du capital-actions est décidée par l’assemblée génédu capitalrale; elle doit être exécutée par le conseil d’administration dans les
 actions
@@ -14629,17 +14633,17 @@ nom des bénéficiaires;
 toute limitation de la transmissibilité des actions nominatives
 nouvelles;
 
-277
+278
 
 Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
 FF 1983 II 757).
-278 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+279 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-279 Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
+280 Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
 FF 1983 II 757).
-280 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+281 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 213
@@ -14660,7 +14664,7 @@ les conditions d’exercice des droits de souscription préférentiels acquis co
 
 mois, l’augmentation du capital-actions n’est pas inscrite au registre
 du commerce.
-Art. 651281
+Art. 651282
 2. Augmentation
 autorisée
 a. Base statutaire
@@ -14684,14 +14688,14 @@ biens et l’époque à compter de laquelle les actions nouvelles donneront droi
 procéder à des augmentations du capital-actions. Il édicte alors les
 dispositions nécessaires, à moins qu’elles ne figurent dans la décision
 de l’assemblée générale.
-5 Les dispositions de la loi du 8 novembre 1934 sur les banques282
-concernant le capital de réserve sont réservées.283
+5 Les dispositions de la loi du 8 novembre 1934 sur les banques283
+concernant le capital de réserve sont réservées.284
 
-Art. 651a284
+Art. 651a285
 b. Adaptation
 des statuts
 
-281
+282
 
 1 Après chaque augmentation du capital-actions, le conseil d’adminis-
 
@@ -14700,11 +14704,11 @@ qui figure dans les statuts.
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-282 RS 952.0
-283 Introduit par le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
+283 RS 952.0
+284 Introduit par le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
 dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811;
 FF 2011 4365).
-284 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+285 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 214
@@ -14716,7 +14720,7 @@ Code des obligations
 2 A l’expiration du délai fixé pour l’augmentation autorisée du capital-
 
 actions, le conseil d’administration décide la suppression de la disposition statutaire y relative.
-Art. 652285
+Art. 652286
 3. Dispositions
 communes
 a. Souscription
@@ -14734,7 +14738,7 @@ d’augmentation arrêtée par le conseil d’administration. Si un prospectus d
 3 Le bulletin de souscription qui ne fixe pas de délai perd son caractère
 
 obligatoire trois mois après la signature.
-Art. 652a286
+Art. 652a287
 b. Prospectus
 d’émission
 
@@ -14766,7 +14770,8 @@ leur sont attachés;
 5.
 
 les derniers comptes annuels et comptes de groupe avec les
-rapports de révision et, lorsque la date de clôture de ces comptes remonte à plus de six mois, des comptes intermédiaires;
+rapports de révision et, lorsque la date de clôture de ces
+comptes remonte à plus de six mois, des comptes intermédiaires;
 
 6.
 
@@ -14777,11 +14782,11 @@ depuis la fondation;
 
 la décision relative à l’émission d’actions nouvelles.
 
-285
+286
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-286 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+287 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 215
@@ -14798,9 +14803,9 @@ cle limité de personnes.
 la société ne dispose pas d’un organe de révision, le conseil
 d’administration fait établir un rapport de révision par un réviseur
 agréé et rend compte du résultat de la révision dans le prospectus
-d’émission.287
+d’émission.288
 
-Art. 652b288
+Art. 652b289
 c. Droit de souscription
 préférentiel
 
@@ -14819,7 +14824,7 @@ droit de souscription préférentiel.
 
 transmissibilité des actions nominatives, retirer l’exercice du droit
 d’acquérir des actions à l’actionnaire auquel elle a accordé ce droit.
-Art. 652c289
+Art. 652c290
 d. Libération
 des apports
 
@@ -14831,24 +14836,24 @@ de fonds propres
 
 1 Le capital-actions peut aussi être augmenté par la conversion de
 
-Art. 652d290
+Art. 652d291
 fonds propres dont la société peut librement disposer.
 2 La preuve que le montant de l’augmentation est couvert est apportée
 
 au moyen des comptes annuels, dans la version approuvée par les
 actionnaires, et du rapport de révision établi par un réviseur agréé. Si
 
-287
+288
 
 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
 limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
 du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
 (RO 2007 4791; FF 2002 2949, 2004 3745).
-288 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
 289 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 290 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+291 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 216
@@ -14858,8 +14863,8 @@ Code des obligations
 220
 
 la date de clôture des comptes est antérieure à six mois, un bilan
-intermédiaire vérifié est nécessaire.291
-Art. 652e292
+intermédiaire vérifié est nécessaire.292
+Art. 652e293
 f. Rapport
 d’augmentation
 
@@ -14887,18 +14892,18 @@ souscription préférentiel et quant au sort des droits de souscription préfér
 
 des motifs et du bien-fondé des avantages particuliers accordés à certains actionnaires ou à d’autres personnes.
 
-Art. 652f293
+Art. 652f294
 g. Attestation
 de vérification
 
 1 Un réviseur agréé vérifie le rapport d’augmentation et atteste par
 
-écrit qu’il est complet et exact.294
+écrit qu’il est complet et exact.295
 2 Il n’est pas nécessaire d’établir d’attestation de vérification lorsque
 
 l’apport au nouveau capital-actions est fourni en espèces, que le capital-actions n’est pas augmenté en vue d’une reprise de biens et que les
 droits de souscription préférentiels ne sont ni limités ni supprimés.
-Art. 652g295
+Art. 652g296
 h. Modification
 des statuts
 et constatations
@@ -14908,13 +14913,13 @@ et constatations
 testation de vérification, le conseil d’administration décide la modification des statuts et constate que:
 1.
 
-291
-
 292
+
 293
 294
-
 295
+
+296
 
 toutes les actions ont été valablement souscrites;
 
@@ -14958,7 +14963,7 @@ conseil d’administration.
 
 fication, ainsi que les contrats relatifs aux apports en nature et les
 contrats de reprises de biens existants sont joints à l’acte authentique.
-Art. 652h296
+Art. 652h297
 i. Inscription
 au registre du
 commerce;
@@ -14987,7 +14992,7 @@ un exemplaire certifié conforme des statuts modifiés.
 
 actions sont nulles; la validité des engagements qui résultent de la
 souscription de ces actions n’en est pas affectée.
-Art. 653297
+Art. 653298
 II. Augmentation 1 L’assemblée générale peut décider une augmentation conditionnelle
 conditionnelle
 de son capital en accordant dans ses statuts le droit d’acquérir des
@@ -15001,16 +15006,16 @@ société ou les sociétés membres de son groupe ainsi qu’aux travailleurs.
 
 mesure où le droit de conversion ou d’option est exercé et que les
 obligations d’apport sont remplies par compensation ou en espèces.
-3 Les dispositions de la loi du 8 novembre 1934 sur les banques298
-concernant le capital convertible sont réservées.299
-296
+3 Les dispositions de la loi du 8 novembre 1934 sur les banques299
+concernant le capital convertible sont réservées.300
+297
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-297 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+298 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-298 RS 952.0
-299 Introduit par le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
+299 RS 952.0
+300 Introduit par le ch. 1 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la stabilité
 dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811;
 FF 2011 4365).
 
@@ -15020,13 +15025,13 @@ Code des obligations
 
 220
 
-Art. 653a300
+Art. 653a301
 2. Limites
 
 1 Le montant nominal dont le capital-actions peut être augmenté conditionnellement ne doit pas dépasser la moitié du capital-actions existant.
 2 L’apport effectué doit correspondre au moins à la valeur nominale.
 
-Art. 653b301
+Art. 653b302
 3. Base statutaire 1 Les statuts doivent indiquer:
 
 1.
@@ -15069,7 +15074,7 @@ les bases de calcul du prix d’émission.
 
 au registre du commerce de la disposition statutaire qui introduit
 l’augmentation conditionnelle du capital.
-Art. 653c302
+Art. 653c303
 4. Protection
 des actionnaires
 
@@ -15081,13 +15086,13 @@ leur participation antérieure.
 2 Ce droit peut être limité ou supprimé s’il existe pour cela un juste
 
 motif.
-300
+301
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-301 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
 302 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+303 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 219
@@ -15101,7 +15106,7 @@ Code des obligations
 lorsque, par une augmentation conditionnelle du capital, le droit de
 souscription préférentiel doit être supprimé et que le droit de souscrire
 préalablement à l’emprunt est limité ou supprimé.
-Art. 653d303
+Art. 653d304
 5. Protection des
 titulaires d’un
 droit
@@ -15121,7 +15126,7 @@ prix de conversion est abaissé ou qu’une compensation équitable est
 assurée d’une autre façon aux titulaires de ces droits ou encore si les
 actionnaires subissent le même préjudice.
 
-Art. 653e304
+Art. 653e305
 6. Exécution de
 l’augmentation
 a. Exercice des
@@ -15133,19 +15138,19 @@ droits; apports
 2 La libération des apports en espèces ou par compensation s’effectue
 
 auprès d’un établissement soumis à la loi fédérale du 8 novembre
-1934 sur les banques et les caisses d’épargne 305.
+1934 sur les banques et les caisses d’épargne 306.
 3 Les droits de l’actionnaire naissent au moment de la libération de
 
 l’apport.
-Art. 653f306
+Art. 653f307
 b. Attestation
 de vérification
 
-303
 304
 305
 306
 307
+308
 
 220
 
@@ -15153,7 +15158,7 @@ de vérification
 
 le requiert, un expert-réviseur agréé vérifie si les actions nouvelles ont
 été émises conformément à la loi, aux statuts et, le cas échéant, au
-prospectus d’émission.307
+prospectus d’émission.308
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
@@ -15173,7 +15178,7 @@ Code des obligations
 
 2 Il l’atteste par écrit.
 
-Art. 653g308
+Art. 653g309
 c. Adaptation des 1 A la réception de l’attestation de vérification, le conseil d’adminisstatuts
 
 tration constate par acte authentique le nombre, la valeur nominale et
@@ -15182,7 +15187,7 @@ l’espèce des actions nouvellement émises, ainsi que les privilèges attaché
 2 L’officier public constate dans l’acte authentique que l’attestation de
 
 vérification contient les indications exigées.
-Art. 653h309
+Art. 653h310
 d. Inscription
 au registre
 du commerce
@@ -15191,7 +15196,7 @@ Dans les trois mois qui suivent la clôture de l’exercice, le conseil
 d’administration requiert l’inscription de la modification des statuts au
 registre du commerce en produisant l’acte authentique et l’attestation
 de vérification.
-Art. 653i 310
+Art. 653i 311
 
 7. Epuration
 
@@ -15205,24 +15210,24 @@ révision contient les indications exigées.
 Art. 654
 III. Actions
 privilégiées
-1. Conditions311
+1. Conditions312
 
 1 L’assemblée générale peut, en vertu d’une clause ou d’une modifica-
 
 tion des statuts, décider d’émettre des actions privilégiées ou de convertir d’anciens titres en actions privilégiées.
 
-308
+309
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-309 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+310 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-310 Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757).
+311 Introduit par le ch. I de la LF du 4 oct. 1991(RO 1992 733; FF 1983 II 757).
 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-311 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+312 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 221
@@ -15241,11 +15246,11 @@ statuts.
 
 de suppression de droits de priorité attachés par les statuts aux actions
 privilégiées.
-Art. 655312
+Art. 655313
 Art. 656
 2. Droits attachés 1 Les actions privilégiées jouissent des avantages qui leur sont expresaux actions
 sément conférés par rapport aux actions ordinaires dans les statuts
-privilégiées313
+privilégiées314
 
 primitifs ou à la suite d’une modification de ceux-ci. Elles sont assimilées, pour le surplus, aux actions ordinaires.
 
@@ -15253,7 +15258,7 @@ primitifs ou à la suite d’une modification de ceux-ci. Elles sont assimilées
 
 sans droit aux dividendes supplémentaires, à la part de liquidation et
 au droit préférentiel de souscription en cas d’émissions futures.
-Art. 656a314
+Art. 656a315
 L. Bons
 de participation
 I. Définition;
@@ -15269,7 +15274,7 @@ apport; ils ont une valeur nominale et ne confèrent pas le droit de vote.
 l’actionnaire sont applicables au capital-participation, au bon de participation et au participant à moins que la loi n’en dispose autrement.
 3 Les bons de participation doivent être désignés comme tels.
 
-Art. 656b315
+Art. 656b316
 II. Capitalparticipation et
 capital-actions
 
@@ -15280,15 +15285,15 @@ capital-actions.
 
 total ne sont pas applicables.
 
-312
+313
 
 Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
 FF 1983 II 757).
-313 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-314 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+314 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 315 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+316 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 222
@@ -15304,12 +15309,13 @@ contre la volonté de l’assemblée générale et d’avis obligatoire en cas
 de perte en capital, le capital-participation doit être ajouté au capitalactions.
 4 L’augmentation autorisée ou conditionnelle du capital-actions et du
 
-capital-participation ne doit pas dépasser en tout la moitié de la somme du capital-actions et du capital-participation existants.
+capital-participation ne doit pas dépasser en tout la moitié de la
+somme du capital-actions et du capital-participation existants.
 5 La
 
 création d’un capital-participation peut avoir lieu sous forme
 d’augmentation autorisée ou conditionnelle.
-Art. 656c316
+Art. 656c317
 
 III. Statut
 juridique du
@@ -15329,7 +15335,7 @@ documents et le droit de faire des propositions.
 ments ou de consulter les documents, ou le droit de proposer l’institution d’un contrôle spécial (art. 697a et s.), les participants peuvent
 adresser une requête écrite à l’assemblée générale visant à obtenir des
 renseignements ou à consulter les documents ou encore à faire procéder à un contrôle spécial.
-Art. 656d317
+Art. 656d318
 2. Communication de la convocation et des
 décisions de
 l’assemblée
@@ -15344,11 +15350,11 @@ leurs délais au siège de la société et à celui de ses succursales inscrites
 au registre du commerce, de telle sorte que les participants puissent en
 prendre connaissance. Les participants en sont informés dans la communication qui leur est adressée.
 
-316
+317
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-317 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+318 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 223
@@ -15356,12 +15362,12 @@ Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1
 Code des obligations
 
 220
-Art. 656e318
+Art. 656e319
 3. Représentation au conseil
 d’administration
 
 Les statuts peuvent reconnaître aux participants le droit à un représentant au conseil d’administration.
-Art. 656f319
+Art. 656f320
 
 4. Droits
 patrimoniaux
@@ -15385,7 +15391,7 @@ les participants sont assimilés.
 disposition contraire des statuts, les privilèges et les droits
 sociaux accordés aux participants par les statuts ne peuvent être supprimés ou modifiés qu’avec l’accord d’une assemblée spéciale des
 participants concernés et de l’assemblée générale des actionnaires.
-Art. 656g320
+Art. 656g321
 
 b. Droits
 de souscription
@@ -15402,13 +15408,13 @@ capital-actions et le capital-participation sont augmentés simultanément et da
 augmenté ou que l’un est augmenté plus que l’autre, les droits de souscription doivent être répartis de manière à permettre aux actionnaires
 et aux participants de conserver la proportion du capital qu’ils détenaient jusqu’alors.
 
-318
+319
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-319 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
 320 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+321 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 224
@@ -15417,7 +15423,7 @@ Code des obligations
 
 220
 
-Art. 657321
+Art. 657322
 M. Bons de
 jouissance
 
@@ -15444,8 +15450,8 @@ circulation.
 5 Des bons de jouissance ne peuvent être créés en faveur des fonda-
 
 teurs de la société que si les statuts initiaux le prévoient.
-Art. 658322
-Art. 659323
+Art. 658323
+Art. 659324
 N. Acquisition
 par la société
 de ses propres
@@ -15463,13 +15469,13 @@ restriction de la transmissibilité, cette limite s’élève à 20 % au maximum
 elle doit ramener cette part à 10 % en aliénant ses propres actions ou
 en les cancellant par une réduction dans les deux ans.
 
-321
+322
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-322 Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
+323 Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
 FF 1983 II 757).
-323 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+324 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 225
@@ -15477,7 +15483,7 @@ FF 1983 II 757).
 Code des obligations
 
 220
-Art. 659a324
+Art. 659a325
 
 II. Conséquences 1 Le droit de vote lié aux actions propres et les droits qui leur sont
 de l’acquisition
@@ -15487,7 +15493,7 @@ attachés sont suspendus.
 2 A raison de la détention de ses propres actions, la société affecte à
 
 une réserve séparée un montant correspondant à leur valeur d’acquisition.
-Art. 659b325
+Art. 659b326
 III. Acquisition
 par des filiales
 
@@ -15505,7 +15511,7 @@ considérées comme des actions propres de l’acquéreur.
 constituer une réserve.
 
 Chapitre II: Droits et obligations des actionnaires
-Art. 660326
+Art. 660327
 A. Droit au
 bénéfice
 et liquidation
@@ -15523,15 +15529,15 @@ Art. 661
 II. Calcul de ces
 parts
 
-324
+325
 
 Sauf disposition contraire des statuts, les parts de bénéfice et de liquidation sont calculées en proportion des versements opérés au capitalactions.
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-325 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+326 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-326 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+327 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 226
@@ -15540,12 +15546,12 @@ Code des obligations
 
 220
 
-Art. 662327
-Art. 662a328
-Art. 663329
-Art. 663a et 663b 330
-Art. 663bbis331
-B.332 Rapport de
+Art. 662328
+Art. 662a329
+Art. 663330
+Art. 663a et 663b 331
+Art. 663bbis332
+B.333 Rapport de
 gestion
 I. Indications
 supplémentaires
@@ -15580,15 +15586,15 @@ pas conformes à la pratique du marché;
 ont versées directement ou indirectement aux proches des personnes mentionnées aux ch. 1 à 4.
 2 Les indemnités comprennent notamment:
 
-327
 328
-
 329
-330
 
+330
 331
 
 332
+
+333
 
 Abrogé par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au
 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
@@ -15655,13 +15661,14 @@ l’ensemble des prestations rémunérant les travaux supplémentaires.
 1.
 
 tous les prêts et autres crédits en cours consentis aux membres
-du conseil d’administration, de la direction et du conseil
-consultatif;
+du conseil d’administration, de la direction et du conseil consultatif;
 
 2.
 
-les prêts et autres crédits en cours consentis aux anciens membres du conseil d’administration, de la direction et du conseil
-consultatif qui ne sont pas conformes à la pratique du marché;
+les prêts et autres crédits en cours consentis aux anciens
+membres du conseil d’administration, de la direction et du
+conseil consultatif qui ne sont pas conformes à la pratique du
+marché;
 
 3.
 
@@ -15693,22 +15700,22 @@ ainsi que le montant accordé à chacun d’entre eux, avec mention de son nom e
 indiqués séparément. Il n’y a pas lieu de mentionner le nom de ces
 personnes. Pour le reste, les dispositions régissant les informations à
 fournir sur les indemnités et les crédits accordés aux membres du
-conseil d’administration, de la direction et du conseil consultatif sont
-applicables par analogie.
+
 228
 
 Code des obligations
 
 220
 
-Art. 663c333
-1 Les sociétés dont les actions335 sont cotées en bourse sont tenues
+conseil d’administration, de la direction et du conseil consultatif sont
+applicables par analogie.
+Art. 663c334
+2. Participations335
+
+1 Les sociétés dont les actions336 sont cotées en bourse sont tenues
 d’indiquer dans l’annexe au bilan les actionnaires importants et leurs
 participations pour autant qu’elles en aient connaissance ou doivent en
 avoir connaissance.
-
-b. Participations334
-
 2 Sont réputés actionnaires importants, les actionnaires et les groupes
 
 d’actionnaires liés par des conventions de vote, dont la participation
@@ -15721,24 +15728,24 @@ publier.
 droits de conversion et d’option de chacun des membres du conseil
 d’administration, de la direction et du conseil consultatif y compris les
 participations des personnes qui leur sont proches, avec mention de
-leur nom et de leur fonction.336
-Art. 663d à 663h337
-Art. 664 et 665338
-Art. 665a339
+leur nom et de leur fonction.337
+Art. 663d à 663h338
+Art. 664 et 665339
+Art. 665a340
 
-Art. 666 et 667340
+Art. 666 et 667341
 
-333
 334
 335
 336
-
 337
 
 338
-339
 
+339
 340
+
+341
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
@@ -15764,11 +15771,11 @@ Abrogés par le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet 
 Code des obligations
 
 220
-Art. 668341
-Art. 669342
-Art. 670343
+Art. 668342
+Art. 669343
+Art. 670344
 II. Evaluation.
-Réévaluation344
+Réévaluation345
 
 1 Si la moitié du capital-actions et des réserves légales n’est plus cou-
 
@@ -15780,8 +15787,8 @@ réévaluation doit figurer séparément au bilan comme réserve de réévaluati
 2 La réévaluation ne peut intervenir que si un réviseur agréé atteste par
 
 écrit à l’intention de l’assemblée générale que les conditions légales
-sont remplies.345
-Art. 671346
+sont remplies.346
+Art. 671347
 C. Réserves
 I. Réserves
 légales
@@ -15812,13 +15819,13 @@ après le paiement d’un dividende de 5 %.
 
 3 Tant que la réserve générale ne dépasse pas la moitié du capital-
 
-actions, elle ne peut être employée qu’à couvrir des pertes ou à pren341
-342
+actions, elle ne peut être employée qu’à couvrir des pertes ou à pren342
 343
 344
 345
-
 346
+
+347
 
 230
 
@@ -15848,22 +15855,22 @@ conséquences.
 
 sociétés dont le but principal est de prendre des participations dans
 d’autres entreprises (sociétés holding).
-5 …347
-6 …348
+5 …348
+6 …349
 
-Art. 671a349
+Art. 671a350
 2. Réserve pour
 actions propres
 
 La réserve constituée par la société à raison de la détention de ses propres actions peut être dissoute dans la limite de leur valeur d’acquisition si les actions sont aliénées ou cancellées.
-Art. 671b350
+Art. 671b351
 
 3. Réserve de
 réévaluation
 
 La réserve de réévaluation ne peut être dissoute que par transformation en capital-actions, par amortissement ou par aliénation des actifs
 réévalués.
-Art. 672351
+Art. 672352
 
 II. Réserves
 statutaires
@@ -15877,19 +15884,19 @@ légalement fixés du capital-actions libéré.
 
 peuvent aussi prévoir la constitution d’autres réserves et en
 déterminer la destination et l’emploi.
-Art. 673352
+Art. 673353
 
 2. A des fins
 de prévoyance
 en faveur
 de travailleurs
 
-347
 348
 349
 350
 351
 352
+353
 
 Les statuts peuvent aussi prévoir la constitution en particulier de
 réserves destinées à créer et à soutenir des institutions de prévoyance
@@ -15913,7 +15920,7 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er
 Code des obligations
 
 220
-Art. 674353
+Art. 674354
 III. Relations
 entre dividende
 et réserves
@@ -15954,7 +15961,7 @@ intercalaires
 
 2 Des dividendes ne peuvent être prélevés que sur le bénéfice résultant
 
-du bilan et sur les réserves constituées à cet effet.354
+du bilan et sur les réserves constituées à cet effet.355
 Art. 676
 d’installation, peut être prévu en faveur des actionnaires pour la
 période des travaux de préparation et de construction de l’entreprise; il
@@ -15968,11 +15975,11 @@ déterminé, qui est mis à la charge du compte d’installation; cet intérêt
 n’est consenti que jusqu’à une date exactement fixée et qui ne pourra
 être postérieure à la mise en exploitation des installations nouvelles.
 
-353
+354
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-354 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+355 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 232
@@ -15981,12 +15988,12 @@ Code des obligations
 
 220
 
-Art. 677355
+Art. 677356
 III. Tantièmes
 
 Des parts de bénéfice ne peuvent être attribuées aux membres du conseil d’administration que si elles sont prélevées sur le bénéfice résultant du bilan, après les affectations à la réserve légale et la répartition
 d’un dividende de 5 % ou d’un taux supérieur prévu par les statuts.
-Art. 678356
+Art. 678357
 
 E. Restitution
 de prestations
@@ -16009,7 +16016,7 @@ ci agit en paiement à la société.
 4 L’obligation de restitution se prescrit par cinq ans à compter de la
 
 réception de la prestation.
-Art. 679357
+Art. 679358
 II. Tantièmes
 en cas de faillite
 
@@ -16020,7 +16027,7 @@ ans précédant l’ouverture de la faillite, à moins qu’ils ne prouvent que
 les conditions posées par la loi et les statuts pour la distribution de
 tantièmes étaient remplies et en particulier que cette distribution était
 fondée sur un bilan établi avec prudence.
-2 …358
+2 …359
 
 Art. 680
 F. Versements
@@ -16033,15 +16040,15 @@ prestations excédant le montant fixé, lors de l’émission, pour
 l’acquisition de leurs titres.
 2 Ils n’ont pas le droit de réclamer la restitution de leurs versements.
 
-355
+356
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-356 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
 357 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-358 Abrogé par l’annexe à la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 4111;
+358 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+359 Abrogé par l’annexe à la LF du 21 juin 2013, avec effet au 1er janv. 2014 (RO 2013 4111;
 FF 2010 5871).
 
 233
@@ -16061,7 +16068,7 @@ et des statuts
 vent des intérêts moratoires.
 2 Le
 
-conseil d’administration359 peut déclarer en outre qu’ils sont
+conseil d’administration360 peut déclarer en outre qu’ils sont
 déchus des droits résultant de leur souscription et que leurs versements
 sont acquis à la société, et émettre des actions nouvelles en lieu et
 place de celles qui ont été ainsi annulées. Si les titres déjà émis ne sont
@@ -16103,11 +16110,11 @@ libérées à concurrence de leur valeur nominale.
 2 Les titres émis auparavant sont nuls. Demeure réservée l’action en
 
 dommages-intérêts.
-Art. 684360
+Art. 684361
 II. Actions
 nominatives
 
-359
+360
 
 1 Sauf disposition contraire de la loi ou des statuts, les actions nomi-
 
@@ -16115,7 +16122,7 @@ natives sont librement transmissibles.
 
 Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757). Il a été tenu compte de cette mod. dans tout le texte.
-360 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+361 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 234
@@ -16127,7 +16134,7 @@ Code des obligations
 2 Le transfert par acte juridique peut avoir lieu par la remise du titre
 
 endossé à l’acquéreur.
-Art. 685361
+Art. 685362
 H. Restriction
 à la transmissibilité
 I. Restriction
@@ -16142,7 +16149,7 @@ du régime matrimonial ou dans une procédure d’exécution forcée.
 
 l’acquéreur est douteuse et que les sûretés exigées par la société n’ont
 pas été fournies.
-Art. 685a362
+Art. 685a363
 II. Restriction
 statutaire
 1. Principes
@@ -16154,7 +16161,7 @@ est subordonné à l’approbation de la société.
 3 Si la société entre en liquidation, les restrictions de la transmissibilité
 
 tombent.
-Art. 685b363
+Art. 685b364
 2. Actions
 nominatives non
 cotées en bourse
@@ -16180,13 +16187,13 @@ vertu du régime matrimonial ou dans une procédure d’exécution forcée, la s
 5 L’acquéreur peut demander que le juge du siège de la société déter-
 
 mine la valeur réelle. La société supporte les frais d’évaluation.
-361
+362
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-362 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
 363 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+364 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 235
@@ -16200,7 +16207,7 @@ après qu’il a eu connaissance de la valeur réelle, l’offre est réputée
 acceptée.
 7 Les statuts ne peuvent rendre plus dures les conditions de transfert.
 
-Art. 685c364
+Art. 685c365
 b. Effets
 
 1 Tant que l’approbation nécessaire au transfert des actions n’est pas
@@ -16216,7 +16223,7 @@ l’approbation par la société.
 
 les trois mois qui suivent la réception de la requête ou rejette celle-ci à
 tort.
-Art. 685d365
+Art. 685d366
 3. Actions
 nominatives
 cotées en bourse
@@ -16232,15 +16239,15 @@ pour-cent des actions nominatives jusqu’à laquelle un acquéreur doit
 
 si, sur sa demande, l’acquéreur n’a pas déclaré expressément avoir
 acquis les actions en son propre nom et pour son propre compte.
-3 Si des actions nominatives cotées366 en bourse ont été acquises par
+3 Si des actions nominatives cotées367 en bourse ont été acquises par
 succession, partage successoral ou en vertu du régime matrimonial,
 l’acquéreur ne peut pas être refusé comme actionnaire.
 
-Art. 685e367
+Art. 685e368
 b. Obligation
 d’annoncer
 
-364
+365
 
 Si des actions nominatives cotées en bourse sont vendues en bourse, la
 banque de l’aliénateur annonce immédiatement à la société le nom du
@@ -16248,10 +16255,10 @@ vendeur et le nombre d’actions vendues.
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-365 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+366 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-366 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-367 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+367 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+368 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 236
@@ -16260,7 +16267,7 @@ Code des obligations
 
 220
 
-Art. 685f368
+Art. 685f369
 c. Transfert
 du droit
 
@@ -16284,12 +16291,12 @@ l’assemblée générale.
 naître son droit de vote ainsi que les droits attachés au droit de vote à
 partir du jour du jugement; elle est en outre tenue de réparer le dommage que l’acquéreur a subi du fait de son refus à moins qu’elle ne
 prouve qu’aucune faute ne lui est imputable.
-Art. 685g369
+Art. 685g370
 d. Délai de refus
 
 Si la société ne refuse pas la reconnaissance de l’acquéreur dans les
 20 jours, celui-ci est réputé reconnu comme actionnaire.
-Art. 686370
+Art. 686371
 
 4. Registre des
 actions
@@ -16297,6 +16304,8 @@ a. Inscription
 
 1 La société tient un registre des actions, qui mentionne le nom et
 l’adresse des propriétaires et des usufruitiers d’actions nominatives.
+Elle tient ce registre de manière à ce qu’il soit possible d’y accéder en
+tout temps en Suisse.372
 2 L’inscription au registre des actions n’a lieu qu’au vu d’une pièce
 
 établissant l’acquisition du titre en propriété ou la constitution d’un
@@ -16305,22 +16314,30 @@ usufruit.
 4 Est considéré comme actionnaire ou usufruitier à l’égard de la socié-
 
 té celui qui est inscrit au registre des actions.
-
-368
+369
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-369 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+370 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-370 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+371 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
+372 Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
 
 237
 
 Code des obligations
 
 220
-Art. 686a371
+5 Les
+
+pièces justificatives de l’inscription doivent être conservées
+pendant dix ans après la radiation du propriétaire ou de l’usufruitier du
+registre des actions.373
+
+Art. 686a374
 b. Radiation
 
 La société peut, après avoir entendu la personne concernée, biffer les
@@ -16331,7 +16348,7 @@ base d’informations fausses données par l’acquéreur. Celui-ci doit en
 5. Actions
 nominatives non
 entièrement
-libérées372
+libérées375
 
 1 L’acquéreur
 
@@ -16369,12 +16386,14 @@ que s’il lui a été communiqué.
 
 nominatifs. Le transfert est régi par les dispositions applicables à ces
 actions.
+373
 
-371
-
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+374 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-372 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+375 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 238
@@ -16383,7 +16402,7 @@ Code des obligations
 
 220
 
-Art. 689373
+Art. 689376
 J. Droits sociaux
 inhérents à la
 qualité
@@ -16408,13 +16427,13 @@ de la société
 
 les faire représenter par un tiers qui, sauf disposition contraire des
 statuts, ne sera pas nécessairement actionnaire.
-Art. 689a374
+Art. 689a377
 est habilité par son inscription au registre des actions ou par les pouvoirs écrits reçus de l’actionnaire.
 2 Peut exercer les droits sociaux liés à l’action au porteur quiconque y
 
 est habilité comme possesseur en tant qu’il produit l’action. Le conseil
 d’administration peut prévoir la production d’un autre titre de possession.
-Art. 689b375
+Art. 689b378
 3. Représentation de
 l’actionnaire
 a. En général
@@ -16426,7 +16445,7 @@ tenu de suivre les instructions du représenté.
 
 tée, ne peut exercer les droits sociaux que s’il a reçu de l’actionnaire
 un document spécial l’autorisant à le représenter.
-Art. 689c376
+Art. 689c379
 b. Par un
 membre d’un
 organe de la
@@ -16437,15 +16456,15 @@ assemblée générale par un membre de ses organes ou par une autre
 personne dépendant d’elle, elle doit aussi désigner une personne
 indépendante que les actionnaires puissent charger de les représenter.
 
-373
+376
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-374 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+377 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-375 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+378 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-376 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+379 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 239
@@ -16453,7 +16472,7 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er
 Code des obligations
 
 220
-Art. 689d377
+Art. 689d380
 c. Par un
 dépositaire
 
@@ -16467,8 +16486,8 @@ sentant dépositaire exerce le droit de vote conformément aux instructions gén
 3 Sont considérés comme représentants dépositaires les établissements
 
 soumis à la loi fédérale du 8 novembre 1934 sur les banques et les
-caisses d’épargne378 ainsi que les gérants de fortune professionnels.
-Art. 689e379
+caisses d’épargne381 ainsi que les gérants de fortune professionnels.
+Art. 689e382
 d. Communication
 
 1 Les
@@ -16488,7 +16507,7 @@ société.
 Art. 690
 4. S’il y a
 plusieurs ayants
-droit380
+droit383
 
 1 Lorsqu’une action est la propriété de plusieurs personnes, celles-ci
 
@@ -16499,14 +16518,14 @@ ne peuvent exercer que par un représentant commun les droits attachés
 celui-ci est responsable envers le propriétaire s’il ne prend pas ses
 intérêts en équitable considération.
 
-377
+380
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-378 RS 952.0
-379 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+381 RS 952.0
+382 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-380 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+383 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 240
@@ -16567,12 +16586,12 @@ une voix.
 
 actions de la société ne peuvent être émises que comme actions nominatives et doivent être intégralement libérées. La valeur nominale des
 autres actions ne peut pas être plus de dix fois supérieure à celle des
-actions à droit de vote privilégié.381
+actions à droit de vote privilégié.384
 3 La détermination du droit de vote proportionnellement au nombre
 
 d’actions ne s’applique pas lorsqu’il s’agit de:
 
-381
+384
 
 1.
 
@@ -16597,7 +16616,7 @@ décider l’institution d’un contrôle spécial;
 
 4.
 
-décider l’ouverture d’une action en responsabilité.382
+décider l’ouverture d’une action en responsabilité.385
 
 Art. 694
 3. Naissance
@@ -16614,9 +16633,9 @@ exclu
 Art. 695
 tion des affaires sociales ne peuvent prendre part aux décisions qui
 donnent ou refusent décharge au conseil d’administration.
-2 …383
+2 …386
 
-Art. 696384
+Art. 696387
 IV. Droits de
 contrôle
 des actionnaires
@@ -16636,7 +16655,7 @@ forme prévue par les statuts.
 
 rale, se faire délivrer par la société le rapport de gestion dans la forme
 approuvée par l’assemblée générale ainsi que le rapport de révision.
-Art. 697385
+Art. 697388
 2. Renseignements et
 consultation
 
@@ -16648,17 +16667,17 @@ vérification.
 2 Les renseignements doivent être fournis dans la mesure où ils sont
 
 nécessaires à l’exercice des droits de l’actionnaire. Ils peuvent être
-382
+385
 
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-383 Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
+386 Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
 adaptation des droits de la société anonyme, de la société coopérative, du registre du
 commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
 FF 2002 2949, 2004 3745).
-384 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+387 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-385 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+388 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 242
@@ -16676,8 +16695,8 @@ du conseil d’administration et pour autant que le secret des affaires
 soit sauvegardé.
 4 Si les renseignements ou la consultation ont été refusés, le juge
 
-statue sur requête.386
-Art. 697a387
+statue sur requête.389
+Art. 697a390
 V. Droit à
 l’institution d’un
 contrôle spécial
@@ -16694,7 +16713,7 @@ renseigné ou à consulter les pièces.
 
 chaque actionnaire peut, dans le délai de 30 jours, demander au juge
 de désigner un contrôleur spécial.
-Art. 697b388
+Art. 697b391
 2. En cas de
 refus de
 l’assemblée
@@ -16710,7 +16729,7 @@ les trois mois, demander au juge la désignation d’un contrôleur spécial.
 qu’ils rendent vraisemblable que des fondateurs ou des organes ont
 violé la loi ou les statuts et qu’ils ont ainsi causé un préjudice à la
 société ou aux actionnaires.
-Art. 697c389
+Art. 697c392
 3. Désignation
 
 1 Le juge statue après avoir entendu la société et la personne qui a
@@ -16720,15 +16739,15 @@ requis le contrôle spécial à l’assemblée générale.
 
 cution du contrôle. Il définit l’objet du contrôle dans les limites de la
 requête.
-386
+389
 
 Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis
 le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-387 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+390 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-388 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+391 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-389 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+392 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 243
@@ -16740,7 +16759,7 @@ Code des obligations
 3 Le juge peut aussi confier le contrôle spécial conjointement à plu-
 
 sieurs experts.
-Art. 697d390
+Art. 697d393
 4. Activité
 
 1 Le contrôle spécial doit être effectué dans un délai utile sans pertur-
@@ -16757,7 +16776,7 @@ spécial sur les faits importants. En cas de litige, le juge tranche.
 spécial.
 4 Il est soumis au devoir de discrétion.
 
-Art. 697e391
+Art. 697e394
 5. Rapport
 
 1 Le contrôleur spécial rend compte du résultat de son contrôle de
@@ -16770,7 +16789,7 @@ ou à d’autres intérêts sociaux dignes de protection; il décide si ces pass
 3 Il donne l’occasion à la société et aux requérants de prendre position
 
 sur le rapport épuré et de poser des questions supplémentaires.
-Art. 697f392
+Art. 697f395
 6. Délibération et 1 Le conseil d’administration soumet le rapport et les prises de posicommunication
 
 tion à l’assemblée générale suivante.
@@ -16778,22 +16797,22 @@ tion à l’assemblée générale suivante.
 2 Tout actionnaire peut, dans l’année qui suit l’assemblée générale,
 
 exiger de la société un exemplaire du rapport et des prises de position.
-Art. 697g393
+Art. 697g396
 7. Frais
 
 1 Si le juge agrée la requête tendant à désigner un contrôleur spécial, il
 
 met l’avance et les frais à la charge de la société. Si des circonstances
 
-390
+393
 
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-391 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+394 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-392 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+395 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-393 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+396 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
 244
@@ -16807,7 +16826,182 @@ charge des requérants.
 2 Si l’assemblée générale a consenti au contrôle spécial, la société en
 
 supporte les frais.
-Art. 697h394
+Art. 697h397
+Art. 697i398
+K. Obligation
+d’annoncer de
+l’actionnaire
+I. Annonce de
+l’acquisition
+d’actions au
+porteur
+
+1 Quiconque acquiert des actions au porteur d’une société dont les
+
+titres ne sont pas cotés en bourse est tenu d’annoncer cette acquisition,
+soit son prénom et son nom soit sa raison sociale, ainsi que son
+adresse dans un délai d’un mois à la société.
+2 L’actionnaire doit établir qu’il est le détenteur de l’action au porteur
+et s’identifier:
+
+a.
+
+en tant que personne physique au moyen d’une pièce de légitimation officielle comportant une photographie, notamment
+au moyen de son passeport, de sa carte d’identité ou de son
+permis de conduire (original ou copie de l’un de ces documents);
+
+b.
+
+en tant que personne morale suisse au moyen d’un extrait du
+registre du commerce;
+
+c.
+
+en tant que personne morale étrangère au moyen d’un extrait
+actuel et attesté conforme du registre du commerce étranger ou
+au moyen d’un document de même valeur.
+
+3 L’actionnaire est tenu de communiquer à la société toute modifica-
+
+tion soit de son prénom et de son nom soit de sa raison sociale, ainsi
+que de son adresse.
+4 L’acquisition d’actions au porteur émises sous forme de titres inter-
+
+médiés au sens de la loi du 3 octobre 2008 sur les titres intermédiés399
+n’est pas soumise à l’obligation d’annoncer. La société désigne le
+dépositaire auprès duquel les actions au porteur sont déposées ou
+inscrites au registre principal; ce dépositaire doit être en Suisse.
+
+397
+
+Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par
+le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013
+(RO 2012 6679; FF 2008 1407).
+398 Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+399 RS 957.1
+
+245
+
+Code des obligations
+
+220
+Art. 697j400
+II. Annonce de
+l’ayant droit
+économique
+des actions
+
+1 Quiconque acquiert, seul ou de concert avec un tiers, des actions
+
+d’une société dont les titres ne sont pas cotés en bourse et dont la
+participation, à la suite de cette opération, atteint ou dépasse le seuil
+de 25 % du capital-actions ou des voix, est tenu d’annoncer dans un
+délai d’un mois à la société le prénom, le nom et l’adresse de la personne physique pour le compte de laquelle il agit en dernier lieu
+(ayant droit économique).
+2 L’actionnaire est tenu de communiquer à la société toute modifica-
+
+tion du prénom, du nom ou de l’adresse de l’ayant droit économique.
+3 L’acquisition d’actions émises sous forme de titres intermédiés au
+
+sens de la loi du 3 octobre 2008 sur les titres intermédiés401 n’est pas
+soumise à l’obligation d’annoncer. La société désigne le dépositaire
+auprès duquel les actions sont déposées ou inscrites au registre principal; ce dépositaire doit être en Suisse.
+Art. 697k402
+III. Annonce
+auprès d’un
+intermédiaire
+financier et
+obligation de
+renseigner
+incombant à
+ce dernier
+
+1 L’assemblée
+
+générale peut prévoir que les annonces visées aux
+art. 697i et 697j concernant les actions au porteur sont effectuées non
+pas à la société, mais à un intermédiaire financier au sens de la loi du
+10 octobre 1997 sur le blanchiment d’argent403.
+
+2 Le conseil d’administration désigne l’intermédiaire financier et com-
+
+munique son identité aux actionnaires.
+3 L’intermédiaire financier doit renseigner en tout temps la société sur
+
+les actions au porteur pour lesquelles les annonces prescrites ont été
+effectuées et la détention a été établie.
+Art. 697l404
+IV. Liste
+
+1 La société tient une liste des détenteurs d’actions au porteur et des
+
+ayants droit économiques annoncés à la société.
+2 Cette liste mentionne soit le prénom et le nom soit la raison sociale
+
+ainsi que l’adresse des détenteurs d’actions au porteur et des ayants
+
+400
+
+401
+402
+
+403
+404
+
+246
+
+Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+RS 957.1
+Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+RS 955.0
+Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+
+Code des obligations
+
+220
+
+droit économiques. Elle mentionne la nationalité et la date de naissance des détenteurs d’actions au porteur.
+3 Les pièces justificatives de l’annonce au sens des art. 697i et 697j
+
+doivent être conservées pendant dix ans après la radiation de la personne de la liste.
+4 Si la société a désigné un intermédiaire financier conformément à
+
+l’art. 697k, c’est à lui qu’incombe l’obligation de tenir la liste et de
+conserver les pièces justificatives de l’annonce.
+5 La liste doit être tenue de manière à ce qu’il soit possible d’y accéder
+
+en tout temps en Suisse.
+Art. 697m405
+V. Non-respect
+des obligations
+d’annoncer
+
+1 L’actionnaire ne peut pas exercer les droits sociaux liés aux actions
+
+dont l’acquisition est soumise aux obligations d’annoncer tant qu’il ne
+s’est pas conformé à ces dernières.
+2 Il
+
+ne peut faire valoir les droits patrimoniaux liés à ses actions
+qu’une fois qu’il s’est conformé à ses obligations d’annoncer.
+
+3 Si l’actionnaire omet de se conformer à ses obligations d’annoncer
+
+dans un délai d’un mois à compter de l’acquisition de l’action, ses
+droits patrimoniaux s’éteignent. S’il répare cette omission à une date
+ultérieure, il peut faire valoir les droits patrimoniaux qui naissent à
+compter de cette date.
+4 Le conseil d’administration s’assure qu’aucun actionnaire n’exerce
+
+ses droits en violation de ses obligations d’annoncer.
 
 Chapitre III: Organisation de la société
 A. Assemblée générale
@@ -16817,17 +17011,32 @@ I. Ses pouvoirs
 1 L’assemblée générale des actionnaires est le pouvoir suprême de la
 
 société.
-2 Elle a le droit intransmissible:395
+2 Elle a le droit intransmissible:406
 
 1.
 
 d’adopter et de modifier les statuts;
 
+405
+
+Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+406 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+247
+
+Code des obligations
+
+220
 2.
 
 de nommer les membres du conseil d’administration et de l’organe de révision;
 
-3.396 d’approuver le rapport annuel et les comptes consolidés;
+3.407 d’approuver le rapport annuel et les comptes consolidés;
 4.
 
 d’approuver les comptes annuels et de déterminer l’emploi du
@@ -16841,37 +17050,18 @@ de donner décharge aux membres du conseil d’administration;
 6.
 
 de prendre toutes les décisions qui lui sont réservées par la loi
-ou les statuts.397
+ou les statuts.408
 
-394
-
-Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Abrogé par
-le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), avec effet au 1er janv. 2013
-(RO 2012 6679; FF 2008 1407).
-395 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-396 Nouvelle teneur selon le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
-depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-397 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-245
-
-Code des obligations
-
-220
 Art. 699
 II. Convocation
 et inscription
 à l’ordre du jour
 1. Droit et
-obligation398
+obligation409
 
 1 L’assemblée générale est convoquée par le conseil d’administration
 
-et, au besoin, par les réviseurs399. Les liquidateurs et les représentants
+et, au besoin, par les réviseurs410. Les liquidateurs et les représentants
 des obligataires ont également le droit de la convoquer.
 2 L’assemblée générale ordinaire a lieu chaque année dans les six mois
 
@@ -16880,37 +17070,33 @@ qui suivent la clôture de l’exercice; des assemblées générales extraordina
 
 du capital-actions peuvent aussi requérir la convocation de l’assemblée générale. Des actionnaires qui représentent des actions totalisant une valeur nominale de 1 million de francs peuvent requérir l’inscription d’un objet à l’ordre du jour. La convocation et l’inscription
 d’un objet à l’ordre du jour doivent être requises par écrit en indiquant
-les objets de discussion et les propositions. 400
+les objets de discussion et les propositions. 411
 4 Si le conseil d’administration ne donne pas suite à cette requête dans
 
 un délai convenable, la convocation est ordonnée par le juge, à la
 demande des requérants.
-Art. 700401
+Art. 700412
 2. Mode
 de convocation
+
+407
+408
+409
+410
+
+411
+412
+
+248
 
 1 L’assemblée générale est convoquée selon le mode établi par les sta-
 
 tuts, 20 jours au moins avant la date de la réunion.
-2 Sont mentionnés dans la convocation de l’assemblée générale les
 
-objets portés à l’ordre du jour, ainsi que les propositions du conseil
-d’administration et des actionnaires qui ont demandé la convocation
-de l’assemblée ou l’inscription d’un objet à l’ordre du jour.
-3 Aucune décision ne peut être prise sur des objets qui n’ont pas été
-
-dûment portés à l’ordre du jour, à l’exception des propositions déposées par un actionnaire dans le but de convoquer une assemblée générale extraordinaire, d’instituer un contrôle spécial ou d’élire un organe
-de révision.402
-
-398
-399
-
-400
-401
-402
-
-246
-
+Nouvelle teneur selon le ch. I 1 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
+depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 Nouveau terme selon le ch. II 3 de la LF du 4 oct. 1991, en vigueur depuis le
@@ -16920,15 +17106,20 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er
 (RO 1992 733; FF 1983 II 757).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 Code des obligations
 
 220
 
+2 Sont mentionnés dans la convocation de l’assemblée générale les
+
+objets portés à l’ordre du jour, ainsi que les propositions du conseil
+d’administration et des actionnaires qui ont demandé la convocation
+de l’assemblée ou l’inscription d’un objet à l’ordre du jour.
+3 Aucune décision ne peut être prise sur des objets qui n’ont pas été
+
+dûment portés à l’ordre du jour, à l’exception des propositions déposées par un actionnaire dans le but de convoquer une assemblée générale extraordinaire, d’instituer un contrôle spécial ou d’élire un organe
+de révision.413
 4 Il n’est pas nécessaire d’annoncer à l’avance les propositions entrant
 
 dans le cadre des objets portés à l’ordre du jour ni les délibérations qui
@@ -16945,7 +17136,7 @@ observer les formes prévues pour sa convocation.
 2 Aussi longtemps qu’ils sont présents, cette assemblée a le droit de
 
 délibérer et de statuer valablement sur tous les objets qui sont du ressort de l’assemblée générale.
-Art. 702403
+Art. 702414
 III. Mesures
 préparatoires;
 procès-verbal
@@ -16977,7 +17168,21 @@ les déclarations dont les actionnaires demandent l’inscription.
 
 3 Les actionnaires ont le droit de consulter le procès-verbal.
 
-Art. 702a404
+413
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+414 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+249
+
+Code des obligations
+
+220
+Art. 702a415
 IV. Participation
 des membres du
 conseil
@@ -16985,35 +17190,21 @@ d’administration
 
 Les membres du conseil d’administration ont le droit de prendre part à
 l’assemblée générale. Ils peuvent faire des propositions.
-
-403
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-404 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-
-247
-
-Code des obligations
-
-220
 Art. 703
+
 V. Décisions
 et élections
-1. En général405
+1. En général416
 
 Si la loi ou les statuts n’en disposent pas autrement, l’assemblée générale prend ses décisions et procède aux élections à la majorité absolue
 des voix attribuées aux actions représentées.
-Art. 704406
 
 2. Décisions
 importantes
 
 1 Une décision de l’assemblée générale recueillant au moins les deux
 
+Art. 704417
 tiers des voix attribuées aux actions représentées et la majorité absolue
 des valeurs nominales représentées est nécessaire pour:
 1.
@@ -17028,11 +17219,11 @@ l’introduction d’actions à droit de vote privilégié;
 
 la restriction de la transmissibilité des actions nominatives;
 
-4. 407
+4. 418
 
 l’augmentation autorisée ou conditionnelle du capital-actions
 ou la création de capital de réserve selon l’art. 12 de la loi du
-8 novembre 1934 sur les banques408;
+8 novembre 1934 sur les banques419;
 
 5.
 
@@ -17048,27 +17239,23 @@ la limitation ou la suppression du droit de souscription préférentiel;
 
 le transfert du siège de la société;
 
-8.409 la dissolution de la société.
-2 Les dispositions statutaires qui prévoient pour la prise de certaines
+8.420 la dissolution de la société.
+415
 
-décisions une plus forte majorité que celle prévue par la loi ne peuvent
-être adoptées qu’à la majorité prévue.
-3 Les titulaires d’actions nominatives qui n’ont pas adhéré à une déci-
+416
 
-sion ayant pour objet la transformation du but social ou l’introduction
-d’actions à droit de vote privilégié ne sont pas liés par les restrictions
-statutaires de la transmissibilité des actions pendant un délai de six
+417
+418
 
-405
+419
+420
 
-406
-407
+250
 
-408
-409
-
-248
-
+Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
+(RO 2007 4791; FF 2002 2949, 2004 3745).
 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
@@ -17088,15 +17275,34 @@ Code des obligations
 
 220
 
+2 Les dispositions statutaires qui prévoient pour la prise de certaines
+
+décisions une plus forte majorité que celle prévue par la loi ne peuvent
+être adoptées qu’à la majorité prévue.
+3 Les titulaires d’actions nominatives qui n’ont pas adhéré à une déci-
+
+sion ayant pour objet la transformation du but social ou l’introduction
+d’actions à droit de vote privilégié ne sont pas liés par les restrictions
+statutaires de la transmissibilité des actions pendant un délai de six
 mois à compter de la publication de cette décision dans la Feuille
 officielle suisse du commerce.
+Art. 704a421
+3. Conversion
+d’actions au
+porteur en
+actions nominatives
+
+L’assemblée générale peut décider, à la majorité des voix exprimées,
+de convertir des actions au porteur en actions nominatives. Les statuts
+ne doivent pas durcir les conditions de la conversion.
 Art. 705
+
 VI. Droit de
 révoquer le
 conseil
 d’administration
 et l’organe de
-révision 410
+révision 422
 
 1 L’assemblée générale peut révoquer les membres du conseil d’admi-
 
@@ -17114,7 +17320,7 @@ décisions de
 l’assemblée
 générale
 1. Qualité pour
-agir et motifs 411
+agir et motifs 423
 
 1 Le conseil d’administration et chaque actionnaire peuvent attaquer
 
@@ -17136,37 +17342,35 @@ suppriment ou limitent les droits des actionnaires d’une manière non fondée;
 entraînent pour les actionnaires une inégalité de traitement ou
 un préjudice non justifiés par le but de la société;
 
-4.
+421
 
-suppriment le but lucratif de la société sans l’accord de tous
-les actionnaires.412
-
-3 et 4 …413
-5 Le jugement qui annule une décision de l’assemblée générale est
-
-opposable à tous les actionnaires, et chacun d’eux peut s’en prévaloir.
-
-410
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+422 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-411 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+423 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-412 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-413 Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733,
-FF 1983 II 757).
 
-249
+251
 
 Code des obligations
 
 220
-Art. 706a414
+4.
+
+suppriment le but lucratif de la société sans l’accord de tous
+les actionnaires.424
+
+3 et 4 …425
+5 Le jugement qui annule une décision de l’assemblée générale est
+
+opposable à tous les actionnaires, et chacun d’eux peut s’en prévaloir.
+Art. 706a426
 2. Procédure
 
 1 L’action s’éteint si elle n’est pas exercée au plus tard dans les deux
@@ -17175,10 +17379,19 @@ mois qui suivent l’assemblée générale.
 2 Si l’action est intentée par le conseil d’administration, le juge dési-
 
 gne un représentant de la société.
-3 … 415
+3 … 427
 
-Art. 706b416
-VIII. Nullité417
+Art. 706b428
+VIII. Nullité429
+
+424
+425
+426
+427
+428
+429
+
+252
 
 Sont nulles en particulier les décisions de l’assemblée générale qui:
 1.
@@ -17197,26 +17410,10 @@ que ne le permet la loi ou
 
 négligent les structures de base de la société anonyme ou portent atteinte aux dispositions de protection du capital.
 
-B. Conseil d’administration418
-Art. 707
-I. En général
-1. Eligibilité419
-
-414
-415
-416
-417
-
-418
-419
-420
-
-250
-
-1 Le conseil d’administration de la société se compose d’un ou de
-
-plusieurs membres.420
-
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733,
+FF 1983 II 757).
 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 Abrogé par ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011
@@ -17227,31 +17424,33 @@ Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la sociét�
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
 Code des obligations
 
 220
 
-2 …421
-3 Lorsqu’une personne morale ou une société commerciale est mem-
+B. Conseil d’administration430
+Art. 707
+I. En général
+1. Eligibilité431
 
-bre de la société, elle ne peut avoir la qualité de membre du conseil
-d’administration, mais ses représentants sont éligibles en son lieu et
-place.
-Art. 708422
-Art. 709423
+1 Le conseil d’administration de la société se compose d’un ou de
+
+plusieurs membres.432
+2 …433
+3 Lorsqu’une
+
+personne morale ou une société commerciale est
+membre de la société, elle ne peut avoir la qualité de membre du
+conseil d’administration, mais ses représentants sont éligibles en son
+lieu et place.
+Art. 708434
+
+Art. 709435
 2. Représentation de
 catégories et de
 groupes
-d’actionnaires424
+d’actionnaires436
 
 1 S’il y a plusieurs catégories d’actions en ce qui concerne le droit de
 
@@ -17260,9 +17459,49 @@ l’élection d’un représentant au moins au conseil d’administration.
 2 Les statuts peuvent prévoir des dispositions particulières pour proté-
 
 ger les minorités ou certains groupes d’actionnaires.
-Art. 710425
+
+430
+431
+432
+
+433
+
+434
+
+435
+436
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
+adaptation des droits de la société anonyme, de la société coopérative, du registre du
+commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
+FF 2002 2949, 2004 3745).
+Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
+adaptation des droits de la société anonyme, de la société coopérative, du registre du
+commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
+FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+253
+
+Code des obligations
+
+220
+Art. 710437
 3. Durée des
-fonctions426
+fonctions438
 
 1 Les membres du conseil d’administration sont élus pour trois ans,
 
@@ -17270,51 +17509,8 @@ sauf disposition contraire des statuts. La durée des fonctions ne peut
 cependant excéder six ans.
 2 Les membres du conseil d’administration sont rééligibles.
 
-Art. 711427
-
-421
-
-422
-
-423
-424
-
-425
-426
-
-427
-
-Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
-adaptation des droits de la société anonyme, de la société coopérative, du registre du
-commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
-FF 2002 2949, 2004 3745).
-Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
-adaptation des droits de la société anonyme, de la société coopérative, du registre du
-commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
-FF 2002 2949, 2004 3745).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
-adaptation des droits de la société anonyme, de la société coopérative, du registre du
-commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
-FF 2002 2949, 2004 3745).
-
-251
-
-Code des obligations
-
-220
-Art. 712428
+Art. 711439
+Art. 712440
 II. Organisation
 1. Président
 et secrétaire
@@ -17325,7 +17521,7 @@ Celui-ci n’appartient pas nécessairement au conseil.
 2 Si les statuts le prévoient, le président peut être élu par l’assemblée
 
 générale.
-Art. 713429
+Art. 713441
 2. Décisions
 
 1 Les décisions du conseil d’administration sont prises à la majorité
@@ -17339,31 +17535,55 @@ par l’un des membres du conseil d’administration.
 3 Les délibérations et les décisions du conseil d’administration sont
 
 consignées dans un procès-verbal signé par le président et le secrétaire.
-Art. 714430
+Art. 714442
 3. Décisions
 nulles
 
-Les motifs de nullité des décisions de l’assemblée générale s’appliquent par analogie aux décisions du conseil d’administration.
-Art. 715431
+437
+438
 
+439
+
+440
+441
+442
+
+254
+
+Les motifs de nullité des décisions de l’assemblée générale s’appliquent par analogie aux décisions du conseil d’administration.
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
+adaptation des droits de la société anonyme, de la société coopérative, du registre du
+commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
+FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+Code des obligations
+
+220
+
+Art. 715443
 4. Droit à la
 convocation
 
 Chaque membre du conseil d’administration peut exiger du président,
 en indiquant les motifs, la convocation immédiate du conseil d’administration à une séance.
-Art. 715a432
+Art. 715a444
 
 5. Droit aux
 renseignements
 et à la consultation
-
-428
-429
-430
-431
-432
-
-252
 
 1 Chaque membre du conseil d’administration a le droit d’obtenir des
 
@@ -17372,21 +17592,6 @@ renseignements sur toutes les affaires de la société.
 
 les séances, chaque membre du conseil d’administration
 peut exiger des renseignements des autres membres ainsi que des personnes chargées de la gestion.
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-Code des obligations
-
-220
 
 3 En dehors des séances, chaque membre du conseil d’administration
 
@@ -17403,7 +17608,7 @@ de consultation, le conseil d’administration tranche.
 6 Les réglementations ou décisions du conseil d’administration, qui
 
 élargissent le droit aux renseignements et à la consultation des documents des membres du conseil d’administration, sont réservées.
-Art. 716433
+Art. 716445
 III. Attributions
 1. En général
 
@@ -17414,7 +17619,7 @@ les statuts.
 2 Il gère les affaires de la société dans la mesure où il n’en a pas délé-
 
 gué la gestion.
-Art. 716a434
+Art. 716a446
 2. Attributions
 inaliénables
 
@@ -17422,6 +17627,23 @@ inaliénables
 
 conseil d’administration a les attributions intransmissibles et
 inaliénables suivantes:
+
+443
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+444 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+445 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+446 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+255
+
+Code des obligations
+
+220
 1.
 
 exercer la haute direction de la société et établir les instructions nécessaires;
@@ -17446,21 +17668,9 @@ exercer la haute surveillance sur les personnes chargées de la
 gestion pour s’assurer notamment qu’elles observent la loi, les
 statuts, les règlements et les instructions données;
 
-433
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-434 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-253
-
-Code des obligations
-
-220
 6.
 
-établir le rapport de gestion435, préparer l’assemblée générale
+établir le rapport de gestion447, préparer l’assemblée générale
 et exécuter ses décisions;
 
 7.
@@ -17472,7 +17682,7 @@ informer le juge en cas de surendettement.
 individuellement ou groupés en comités, la charge de préparer et
 d’exécuter ses décisions ou de surveiller certaines affaires. Il veille à
 ce que ses membres soient convenablement informés.
-Art. 716b436
+Art. 716b448
 3. Délégation
 de la gestion
 
@@ -17489,18 +17699,34 @@ l’organisation de la gestion.
 3 Lorsque la gestion n’a pas été déléguée, elle est exercée conjointe-
 
 ment par tous les membres du conseil d’administration.
-Art. 717437
+Art. 717449
 IV. Devoirs
 de diligence
 et de fidélité
 
+447
+448
+
 1 Les membres du conseil d’administration, de même que les tiers qui
 
 s’occupent de la gestion, exercent leurs attributions avec toute la diligence nécessaire et veillent fidèlement aux intérêts de la société.
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+449 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+256
+
+Code des obligations
+
+220
+
 2 Ils doivent traiter de la même manière les actionnaires qui se trou-
 
 vent dans la même situation.
-Art. 718438
+Art. 718450
 V. Représentation
 1. En général
 
@@ -17511,31 +17737,16 @@ chaque membre du conseil d’administration a le pouvoir de représenter la soci
 2 Le conseil d’administration peut déléguer le pouvoir de représenta-
 
 tion à un ou plusieurs de ses membres (délégués) ou à des tiers (directeurs).
-435
-436
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
-Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-437 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-438 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-254
-
-Code des obligations
-
-220
-
 3 Un membre du conseil d’administration au moins doit avoir qualité
 
 pour représenter la société.
 4 La société doit pouvoir être représentée par une personne domiciliée
 
-en Suisse. Un membre du conseil d’administration ou un directeur doit
-satisfaire à cette exigence.439
-Art. 718a440
+en Suisse. Cette personne doit être un membre du conseil
+d’administration ou un directeur. Elle doit avoir accès au registre des
+actions et à la liste visée à l’art. 697l à moins que cette liste ne soit
+tenue par un intermédiaire financier.451
+Art. 718a452
 2. Etendue
 et limitation
 
@@ -17548,7 +17759,26 @@ social.
 bonne foi; font exception les clauses inscrites au registre du commerce
 qui concernent la représentation exclusive de l’établissement principal
 ou d’une succursale ou la représentation commune de la société.
-Art. 718b441
+
+450
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+451 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce) (RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+452 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+257
+
+Code des obligations
+
+220
+Art. 718b453
 3. Contrat entre
 la société et son
 représentant
@@ -17558,108 +17788,91 @@ un contrat, celui-ci doit être passé en la forme écrite. Cette exigence
 ne s’applique pas aux opérations courantes pour lesquelles la prestation de la société ne dépasse pas 1000 francs.
 Art. 719
 
-4. Signature442
+4. Signature454
 
 Les personnes autorisées à représenter la société signent en ajoutant
 leur signature personnelle à la raison sociale.
-
-439
-
-Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-440 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-441 Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle
-teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-442 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-255
-
-Code des obligations
-
-220
 Art. 720
-5. Inscription443
+
+5. Inscription455
 
 Le conseil d’administration est tenu de communiquer au préposé au
 registre du commerce, en vue de leur inscription, les noms des personnes qui ont le droit de représenter la société, en produisant la copie
 certifiée conforme du document qui leur confère ce droit. Elles apposent leur signature en présence du fonctionnaire préposé au registre ou
 la lui remettent dûment légalisée.
-Art. 721444
+Art. 721456
 
 6. Fondés
 de procuration
 et mandataires
-commerciaux445
+commerciaux457
 
 Le conseil d’administration peut nommer des fondés de procuration et
 d’autres mandataires commerciaux.
-Art. 722446
+Art. 722458
 
 VI. Responsabilité pour les
 organes
 
+453
+
+454
+
+455
+
+456
+457
+
+458
+
+258
+
 La société répond des actes illicites commis dans la gestion de ses
 affaires par une personne autorisée à la gérer ou à la représenter.
-Art. 723 et 724447
-Art. 725448
 
+Introduit par le ch. I de la LF du 4 oct. 1991 (RO 1992 733; FF 1983 II 757). Nouvelle
+teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
+(RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+Code des obligations
+
+220
+
+Art. 723 et 724459
+Art. 725460
 VII. Perte de
 capital et
 surendettement
 1. Avis
 obligatoires
 
-443
-
-444
-445
-
-446
-447
-448
-
-256
-
 1 S’il ressort du dernier bilan annuel que la moitié du capital-actions et
 
 des réserves légales n’est plus couverte, le conseil d’administration
 convoque immédiatement une assemblée générale et lui propose des
 mesures d’assainissement.
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
-FF 1983 II 757).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-Code des obligations
-
-220
-
 2 S’il existe des raisons sérieuses d’admettre que la société est suren-
 
 dettée, un bilan intermédiaire est dressé et soumis à la vérification
-d’un réviseur agréé.449 S’il résulte de ce bilan que les dettes sociales
+d’un réviseur agréé.461 S’il résulte de ce bilan que les dettes sociales
 ne sont couvertes ni lorsque les biens sont estimés à leur valeur
 d’exploitation, ni lorsqu’ils le sont à leur valeur de liquidation, le
 conseil d’administration en avise le juge, à moins que des créanciers
@@ -17668,8 +17881,8 @@ de cette insuffisance de l’actif.
 3 Si la société ne dispose pas d’un organe de révision, il appartient au
 
 réviseur agréé de procéder aux avis obligatoires qui incombent à
-l’organe de révision chargé du contrôle restreint.450
-Art. 725a451
+l’organe de révision chargé du contrôle restreint.462
+Art. 725a463
 2. Ouverture
 ou ajournement
 de la faillite
@@ -17685,9 +17898,37 @@ l’accord du curateur. Il définit en détail les attributions de celui-ci.
 3 L’ajournement de la faillite n’est publié que si la protection de tiers
 l’exige.
 
+459
+460
+461
+
+462
+
+463
+
+Abrogés par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
+FF 1983 II 757).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
+(RO 2007 4791; FF 2002 2949, 2004 3745).
+Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+259
+
+Code des obligations
+
+220
 Art. 726
 VIII. Révocation
-et suspension452
+et suspension464
 
 1 Le conseil d’administration peut révoquer en tout temps les comités,
 
@@ -17700,28 +17941,7 @@ fonctions les fondés de procuration et mandataires désignés par l’assemblé
 réservée l’action en dommages-intérêts des personnes
 révoquées ou suspendues dans l’exercice de leurs fonctions.
 
-449
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-450 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-451 Introduit par le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-452 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-257
-
-Code des obligations
-
-220
-
-C.453 Organe de révision
+C.465 Organe de révision
 Art. 727
 I. Obligation
 de révision
@@ -17741,18 +17961,38 @@ c. dont les actifs ou le chiffre d’affaires représentent 20 %
 au moins des actifs ou du chiffre d’affaires des comptes
 de groupe d’une société au sens des let. a et b;
 
-2.454 les sociétés qui, au cours de deux exercices successifs, dépassent deux des valeurs suivantes:
+2.466 les sociétés qui, au cours de deux exercices successifs, dépassent deux des valeurs suivantes:
 a. total du bilan: 20 millions de francs,
 b. chiffre d’affaires: 40 millions de francs,
 c. effectif: 250 emplois à plein temps en moyenne annuelle;
 3.
 
-les sociétés qui ont l’obligation d’établir des comptes de groupe.
+les sociétés qui ont l’obligation d’établir des comptes de
+groupe.
 
 2 Un contrôle ordinaire des comptes est également requis lorsque des
 
 actionnaires représentant ensemble au moins 10 % du capital-actions
 l’exigent.
+
+464
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+465 Nouvelle teneur selon le ch. I 1 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+466 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Droit de la révision), en vigueur
+depuis le 1er janv. 2012 (RO 2011 5863; FF 2008 1407). Voir aussi la disp. trans. de cette
+mod. à la fin du texte.
+
+260
+
+Code des obligations
+
+220
+
 3 Lorsque la loi n’exige pas un contrôle ordinaire des comptes annuels,
 
 ce contrôle peut être prévu par les statuts ou décidé par l’assemblée
@@ -17770,22 +18010,6 @@ organe de révision.
 le consentement de l’ensemble des actionnaires, la
 société peut renoncer au contrôle restreint lorsque son effectif ne
 dépasse pas dix emplois à plein temps en moyenne annuelle.
-
-453
-
-Nouvelle teneur selon le ch. I 1 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-454 Nouvelle teneur selon le ch. I de la LF du 17 juin 2011 (Droit de la révision), en vigueur
-depuis le 1er janv. 2012 (RO 2011 5863; FF 2008 1407). Voir aussi la disp. trans. de cette
-mod. à la fin du texte.
-
-258
-
-Code des obligations
-
-220
 
 3 Le conseil d’administration peut requérir par écrit le consentement
 
@@ -17815,7 +18039,7 @@ ordinaire
 
 1 Les sociétés ouvertes au public désignent comme organe de révision
 
-une entreprise de révision soumise à la surveillance de l’Etat conformément à la loi du 16 décembre 2005 sur la surveillance de la révision455. Elles doivent également charger une entreprise de révision
+une entreprise de révision soumise à la surveillance de l’Etat conformément à la loi du 16 décembre 2005 sur la surveillance de la révision467. Elles doivent également charger une entreprise de révision
 soumise à la surveillance de l’Etat de réaliser les contrôles qui, selon
 la loi, doivent être effectués par un réviseur agréé ou par un expertréviseur agréé.
 2 Les autres sociétés tenues à un contrôle ordinaire désignent comme
@@ -17824,6 +18048,16 @@ organe de révision un expert-réviseur agréé au sens de la loi du
 16 décembre 2005 sur la surveillance de la révision. Elles doivent
 également charger un expert-réviseur agréé de réaliser les contrôles
 qui, selon la loi, doivent être effectués par un réviseur agréé.
+
+467
+
+RS 221.302
+
+261
+
+Code des obligations
+
+220
 Art. 727c
 2. Pour un
 contrôle
@@ -17831,7 +18065,8 @@ restreint
 
 Les sociétés tenues à un contrôle restreint désignent comme organe de
 révision un réviseur agréé au sens de la loi du 16 décembre 2005 sur la
-surveillance de la révision456.
+surveillance de la révision468.
+Art. 728
 
 III. Contrôle
 ordinaire
@@ -17841,7 +18076,6 @@ révision
 
 1 L’organe de révision doit être indépendant et former son apprécia-
 
-Art. 728
 tion en toute objectivité. Son indépendance ne doit être ni restreinte
 dans les faits, ni en apparence.
 2 L’indépendance de l’organe de révision est, en particulier, incom-
@@ -17849,21 +18083,10 @@ dans les faits, ni en apparence.
 patible avec:
 1.
 
-455
-456
-
 l’appartenance au conseil d’administration, d’autres fonctions
 décisionnelles au sein de la société ou des rapports de travail
 avec elle;
 
-RS 221.302
-RS 221.302
-
-259
-
-Code des obligations
-
-220
 2.
 
 une participation directe ou une participation indirecte importante au capital-actions ou encore une dette ou une créance
@@ -17904,6 +18127,16 @@ fonctions décisionnelles.
 sion ne peut être membre du conseil d’administration de la société
 soumise au contrôle, ni exercer au sein de celle-ci d’autres fonctions
 décisionnelles.
+468
+
+262
+
+RS 221.302
+
+Code des obligations
+
+220
+
 5 L’indépendance n’est pas garantie non plus lorsque des personnes
 
 proches de l’organe de révision, de personnes participant à la révision,
@@ -17921,18 +18154,13 @@ a. Objet et
 étendue du
 contrôle
 
-260
-
 1 L’organe de révision vérifie:
 
 1.
 
-si les comptes annuels et, le cas échéant, les comptes de groupe sont conformes aux dispositions légales, aux statuts et au
-cadre de référence choisi;
-
-Code des obligations
-
-220
+si les comptes annuels et, le cas échéant, les comptes de
+groupe sont conformes aux dispositions légales, aux statuts et
+au cadre de référence choisi;
 
 2.
 
@@ -17982,6 +18210,12 @@ comptes annuels et les comptes de groupe, ou de les refuser.
 3 Les deux rapports doivent être signés par la personne qui a dirigé la
 
 révision.
+
+263
+
+Code des obligations
+
+220
 Art. 728c
 c. Avis
 obligatoires
@@ -17993,7 +18227,7 @@ d’administration.
 2 L’organe de révision informe également l’assemblée générale lors-
 
 qu’il constate une violation de la loi ou des statuts:
-1.457 si celle-ci est grave; ou
+1.469 si celle-ci est grave; ou
 2.
 
 si le conseil d’administration omet de prendre des mesures
@@ -18002,18 +18236,7 @@ adéquates après un avertissement écrit de l’organe de révision.
 3 Si la société est manifestement surendettée et que le conseil d’admi-
 
 nistration omet d’en aviser le juge, l’organe de révision avertit ce
-dernier.458
-457
-458
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
-
-261
-
-Code des obligations
-
-220
+dernier.470
 Art. 729
 IV. Contrôle
 restreint
@@ -18062,9 +18285,22 @@ Art. 729b
 b. Rapport
 de révision
 
+469
+470
+
+264
+
 1 L’organe de révision établit à l’intention de l’assemblée générale un
 
 rapport écrit qui résume le résultat de la révision. Ce rapport contient:
+
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+Code des obligations
+
+220
+
 1.
 
 une mention du caractère restreint du contrôle;
@@ -18091,16 +18327,9 @@ Art. 729c
 c. Avis
 obligatoires
 
-262
-
 Si la société est manifestement surendettée et que le conseil d’administration omet d’en aviser le juge, l’organe de révision avertit ce
 dernier.
 
-Code des obligations
-
-220
-
-Art. 730
 V. Dispositions
 communes
 1. Election de
@@ -18108,6 +18337,8 @@ l’organe de
 révision
 
 1 L’assemblée générale élit l’organe de révision.
+
+Art. 730
 2 Sont éligibles comme organe de révision une ou plusieurs personnes
 
 physiques ou morales ainsi que les sociétés de personnes.
@@ -18141,8 +18372,13 @@ assemblée générale.
 
 générale peut, en tout temps, révoquer l’organe de
 révision avec effet immédiat.
-Art. 730b
 
+265
+
+Code des obligations
+
+220
+Art. 730b
 3. Information
 et maintien
 du secret
@@ -18164,12 +18400,6 @@ Art. 730c
 fournit en matière de révision; il doit, en outre, conserver les rapports
 de révision et toutes les pièces importantes pendant dix ans. Les
 données enregistrées sur un support informatique doivent être accessibles pendant une période de même durée.
-263
-
-Code des obligations
-
-220
-
 2 Les pièces doivent permettre de contrôler efficacement le respect des
 
 dispositions légales.
@@ -18202,12 +18432,19 @@ l’organisation de l’organe de révision et étendre ses attributions.
 2 L’organe de révision ne peut être chargé d’attributions incombant au
 
 conseil d’administration ni de tâches qui compromettraient son indépendance.
+
+266
+
+Code des obligations
+
+220
+
 3 L’assemblée
 
 générale peut nommer des experts pour contrôler
 l’ensemble ou une partie de la gestion.
 
-D.459 Carences dans l’organisation de la société
+D.471 Carences dans l’organisation de la société
 Art. 731b
 1 Lorsque la société ne possède pas tous les organes prescrits ou qu’un
 
@@ -18217,21 +18454,8 @@ requérir du juge qu’il prenne les mesures nécessaires. Le juge peut
 notamment:
 1.
 
-459
-
-264
-
 fixer un délai à la société pour rétablir la situation légale, sous
 peine de dissolution;
-
-Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-
-Code des obligations
-
-220
 
 2.
 
@@ -18261,11 +18485,25 @@ remplacer simultanément le montant de la réduction par du capitalactions nouve
 2 L’assemblée générale ne peut prendre une telle décision que si un
 
 expert-réviseur agréé confirme dans un rapport de révision que les
+
+471
+
+Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
+(RO 2007 4791; FF 2002 2949, 2004 3745).
+
+267
+
+Code des obligations
+
+220
+
 créances sont entièrement couvertes par le capital-actions réduit.
-L’expert-réviseur doit être présent à l’assemblée générale.460
+L’expert-réviseur doit être présent à l’assemblée générale.472
 3 La décision constate le résultat du rapport de révision et indique de
 
-quelle façon doit être effectuée la réduction du capital-actions.461
+quelle façon doit être effectuée la réduction du capital-actions.473
 4 Tout gain comptable qui pourrait résulter de la réduction du capital-
 
 actions devra être affecté exclusivement aux amortissements.
@@ -18273,29 +18511,9 @@ actions devra être affecté exclusivement aux amortissements.
 
 capital-actions ne peut être réduit à un montant inférieur à
 100 000 francs que s’il est simultanément remplacé par un capital
-nouveau de 100 000 francs au moins, qui doit être entièrement libéré.462
+nouveau de 100 000 francs au moins, qui doit être entièrement libéré.474
 
-460
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-461 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-462 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-265
-
-Code des obligations
-
-220
-Art. 732a463
+Art. 732a475
 B. Destruction
 des actions en
 cas d’assainissement
@@ -18309,7 +18527,19 @@ la réduction du capital-actions. Les actions émises doivent être détruites.
 ont un droit de souscription préférentiel qui ne peut pas leur être retiré.
 Art. 733
 C. Avis aux
-créanciers464
+créanciers476
+
+472
+
+473
+
+474
+
+475
+
+476
+
+268
 
 Lorsque l’assemblée générale a décidé de réduire le capital-actions, le
 conseil d’administration publie la décision trois fois dans la Feuille
@@ -18318,47 +18548,47 @@ statuts et elle avise les créanciers que, dans les deux mois qui suivront
 la troisième publication dans la Feuille officielle suisse du commerce,
 ils pourront produire leurs créances et exiger d’être désintéressés ou
 garantis.
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
+(RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+Code des obligations
+
+220
+
 Art. 734
-
 D. Opération
-de réduction465
-
-463
+de réduction477
 
 La réduction du capital-actions ne peut être opérée qu’après que le
 délai imparti aux créanciers est expiré et que les créanciers annoncés
 ont été désintéressés ou garantis, et ne peut être inscrite qu’après qu’il
 a été constaté par un acte authentique que les prescriptions du présent
 chapitre ont été observées. Le rapport de révision est annexé à l’acte
-authentique.466
-
-Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-464 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-465 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur
-depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-466 Nouvelle teneur de la phrase selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la
-société à responsabilité limitée; adaptation des droits de la société anonyme, de la
-société coopérative, du registre du commerce et des raisons de commerce), en vigueur
-depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-266
-
-Code des obligations
-
-220
-
+authentique.478
 Art. 735
+
 E. Réduction
 en cas de bilan
-déficitaire467
+déficitaire479
 
 Si, pour supprimer un excédent passif constaté au bilan et résultant de
 pertes, la société réduit le capital-actions d’un montant qui ne dépasse
@@ -18385,7 +18615,7 @@ authentique;
 
 par l’ouverture de la faillite;
 
-4.468 par un jugement, lorsque des actionnaires représentant ensemble 10 % au moins du capital-actions requièrent la dissolution
+4.480 par un jugement, lorsque des actionnaires représentant ensemble 10 % au moins du capital-actions requièrent la dissolution
 pour de justes motifs. En lieu et place, le juge peut adopter une
 autre solution adaptée aux circonstances et acceptable pour les
 intéressés;
@@ -18393,38 +18623,42 @@ intéressés;
 
 pour les autres motifs prévus par la loi.
 
-Art. 737469
+477
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur
+depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+478 Nouvelle teneur de la phrase selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la
+société à responsabilité limitée; adaptation des droits de la société anonyme, de la
+société coopérative, du registre du commerce et des raisons de commerce), en vigueur
+depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+479 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+480 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+269
+
+Code des obligations
+
+220
+Art. 737481
 II. Inscription
 au registre
 du commerce
 
 Sauf le cas de faillite ou de décision judiciaire, la dissolution est inscrite au registre du commerce à la diligence du conseil d’administration.
-Art. 738470
+Art. 738482
 
 III. Conséquences
 
 La société dissoute entre en liquidation, sauf en cas de fusion, de division ou de transfert de son patrimoine à une corporation de droit
 public.
-
-467
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-468 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-469 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-470 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
-depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-
-267
-
-Code des obligations
-
-220
 Art. 739
+
 B. Dissolution
 avec liquidation
 I. La société
@@ -18445,23 +18679,50 @@ révocation
 moins que les statuts ou l’assemblée générale ne désignent d’autres
 des liquidateurs
 1. Désignaliquidateurs.
-tion471
+tion483
 2 Les liquidateurs sont inscrits sur le registre du commerce, par les
 
 soins du conseil d’administration, même si ce dernier est chargé de la
 liquidation.
 3 L’un des liquidateurs au moins doit être domicilié en Suisse et avoir
 
-qualité pour représenter la société.472
+qualité pour représenter la société.484
 4 Si la société est dissoute par une décision judiciaire, le juge nomme
 
-les liquidateurs.473
+les liquidateurs.485
 5 En cas de faillite, la liquidation se fait par l’administration de la
 
 masse, en conformité des règles de la faillite. Les organes de la société
+
+481
+482
+483
+484
+
+485
+
+270
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
+depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+Code des obligations
+
+220
+
 ne conservent le pouvoir de la représenter que dans la mesure où leur
 intervention est encore nécessaire.
-Art. 741474
+Art. 741486
 2. Révocation
 
 1 L’assemblée générale peut, en tout temps, révoquer les liquidateurs
@@ -18470,26 +18731,6 @@ qu’elle a nommés.
 2 A la requête d’un actionnaire et s’il existe de justes motifs, le juge
 
 peut révoquer des liquidateurs et, au besoin, en nommer d’autres.
-
-471
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-472 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-473 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-474 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-268
-
-Code des obligations
-
-220
-
 Art. 742
 III. Objet de la
 liquidation
@@ -18537,20 +18778,26 @@ Art. 744
 3. Protection
 de créanciers
 
+486
+
 1 Si des créanciers connus ont négligé de produire, le montant de leurs
 
 créances est consigné en justice.
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+271
+
+Code des obligations
+
+220
+
 2 Une somme correspondante doit être également consignée pour les
 
 obligations non échues ou litigieuses de la société, à moins que les
 créanciers ne reçoivent des sûretés équivalentes ou que la répartition
 de l’actif ne soit ajournée jusqu’au règlement de ces obligations.
-
-269
-
-Code des obligations
-
-220
 Art. 745
 4. Répartition
 de l’actif
@@ -18559,7 +18806,7 @@ de l’actif
 
 position contraire des statuts, réparti entre les actionnaires au prorata
 de leurs versements et compte tenu des privilèges attachés à certaines
-catégories d’actions.475
+catégories d’actions.487
 2 Cette répartition ne peut se faire qu’après l’expiration d’une année
 
 dès le jour où l’appel aux créanciers a été publié pour la troisième fois.
@@ -18567,7 +18814,7 @@ dès le jour où l’appel aux créanciers a été publié pour la troisième fo
 
 expert-réviseur agréé atteste que les dettes sont éteintes et que les
 circonstances permettent de déduire qu’aucun intérêt de tiers n’est mis
-en péril.476
+en péril.488
 Art. 746
 IV. Radiation
 au registre
@@ -18575,20 +18822,49 @@ du commerce
 
 Après la fin de la liquidation, les liquidateurs sont tenus d’aviser le
 préposé au registre du commerce que la raison sociale est éteinte.
-Art. 747
+Art. 747489
 
 V. Conservation
-des livres
-de la société
+du registre des
+actions, des
+livres de la
+société et
+de la liste
 
-Les livres de la société dissoute sont conservés pendant dix ans en un
-lieu sûr, désigné par les liquidateurs ou, si ces derniers ne peuvent
-s’entendre, par le préposé au registre du commerce.
-Art. 748 à 750477
+1 Le
 
+registre des actions, les livres de la société, la liste visée à
+l’art. 697l et les pièces justificatives qui la concernent, doivent être
+conservés pendant dix ans après la radiation de la société en un lieu
+sûr. Celui-ci est désigné par les liquidateurs ou, si ces derniers ne
+peuvent s’entendre, par l’office du registre du commerce.
+
+2 Le registre des actions et la liste doivent être conservés de manière à
+
+ce qu’il soit possible d’y accéder en tout temps en Suisse.
+Art. 748 à 750490
 C. Dissolution
 sans liquidation
 I. …
+487
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+488 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+489 Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+490 Abrogés par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet
+au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+
+272
+
+Code des obligations
+
+220
 
 Art. 751
 II. Reprise par
@@ -18606,25 +18882,9 @@ dissolution, et sa décision est inscrite sur le registre du commerce.
 3 Dès cette inscription, le transfert de l’actif et du passif est accompli,
 
 et la raison sociale de la société doit être radiée.
-475
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-476 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-477 Abrogés par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet
-au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-
-270
-
-Code des obligations
-
-220
 
 Chapitre VI: Responsabilité
-Art. 752478
+Art. 752491
 A. Responsabilité
 I. Pour le
 prospectus
@@ -18635,7 +18895,7 @@ ou par négligence, dans les prospectus d’émission ou dans des documents anal
 conformes aux exigences légales, les ont diffusées ou ont participé à
 ces actes, répondent envers les acquéreurs des titres du dommage
 qu’ils leur ont causé.
-Art. 753479
+Art. 753492
 
 II. Dans les actes
 de fondation
@@ -18659,11 +18919,23 @@ société au registre du commerce au vu d’une attestation ou de
 quelque autre document qui renfermerait des indications
 inexactes;
 
+491
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+492 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+273
+
+Code des obligations
+
+220
 3.
 
 en concourant sciemment à ce que soient acceptées des souscriptions émanant de personnes insolvables.
 
-Art. 754480
+Art. 754493
 III. Dans
 l’administration,
 la gestion
@@ -18675,27 +18947,11 @@ s’occupent de la gestion ou de la liquidation répondent à l’égard de la
 société, de même qu’envers chaque actionnaire ou créancier social, du
 dommage qu’ils leur causent en manquant intentionnellement ou par
 négligence à leurs devoirs.
-
-478
-
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-479 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-480 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-271
-
-Code des obligations
-
-220
-
 2 Celui qui d’une manière licite, délègue à un autre organe l’exercice
 
 d’une attribution, répond du dommage causé par ce dernier, à moins
 qu’il ne prouve avoir pris en matière de choix, d’instruction et de surveillance, tous les soins commandés par les circonstances.
-Art. 755481
+Art. 755494
 IV. Dans
 la révision
 
@@ -18707,40 +18963,31 @@ l’égard de la société, de même qu’envers chaque actionnaire ou créancie
 2 Si la vérification a été effectuée par un contrôle des finances des
 
 pouvoirs publics ou par un collaborateur de ceux-ci, la responsabilité
-en incombe à la collectivité publique concernée. La collectivité publique peut recourir contre les personnes ayant participé à la vérification
-selon les règles du droit public.482
-Art. 756483
+en incombe à la collectivité publique concernée. La collectivité publique peut recourir contre les personnes ayant participé à la vérification selon les règles du droit public.495
+Art. 756496
 B. Dommage
 subi par la
 société
 I. Prétentions
 hors faillite
 
+493
+494
+495
+
+496
+497
+
+274
+
 1 Pour le dommage causé à la société, la société et chaque actionnaire
 
 ont le droit d’intenter action. Les actionnaires ne peuvent agir qu’en
 paiement de dommages-intérêts à la société.
-2 …484
+2 …497
 
-Art. 757485
-II. Prétentions
-dans la faillite
-
-481
-482
-
-483
-484
-485
-
-272
-
-1 Dans la faillite de la société lésée, les créanciers sociaux ont aussi le
-
-droit de demander le paiement à la société de dommages-intérêts.
-Toutefois, les droits des actionnaires et des créanciers sociaux sont
-exercés en premier lieu par l’administration de la faillite.
-
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
@@ -18751,25 +18998,32 @@ Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er
 (RO 1992 733; FF 1983 II 757).
 Abrogé par ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, avec effet au 1er janv. 2011
 (RO 2010 1739; FF 2006 6841).
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
 
 Code des obligations
 
 220
 
+Art. 757498
+II. Prétentions
+dans la faillite
+
+1 Dans la faillite de la société lésée, les créanciers sociaux ont aussi le
+
+droit de demander le paiement à la société de dommages-intérêts.
+Toutefois, les droits des actionnaires et des créanciers sociaux sont
+exercés en premier lieu par l’administration de la faillite.
 2 Si l’administration de la faillite renonce à exercer ces droits, tout
 
 actionnaire ou créancier social peut le faire. Le produit sert d’abord à
 couvrir les créances des créanciers demandeurs, conformément aux
 dispositions de la loi fédérale du 11 avril 1889 sur la poursuite pour
-dettes et la faillite486. Les actionnaires demandeurs participent à l’excédent dans la mesure de leur participation à la société; le reste tombe
+dettes et la faillite499. Les actionnaires demandeurs participent à l’excédent dans la mesure de leur participation à la société; le reste tombe
 dans la masse.
 3 Est réservée la cession de créance de la société, conformément à
 
 l’art. 260 de la loi fédérale du 11 avril 1889 sur la poursuite pour
 dettes et la faillite.
-Art. 758487
+Art. 758500
 III. Effet de la
 décharge
 
@@ -18780,7 +19034,7 @@ ou qui a acquis les actions postérieurement en connaissance de celleci.
 2 Le droit des autres actionnaires d’intenter action s’éteint six mois
 
 après la décharge.
-Art. 759488
+Art. 759501
 C. Responsabilité solidaire
 et action
 récursoire
@@ -18795,9 +19049,26 @@ circonstances.
 2 Le demandeur peut actionner plusieurs responsables pour la totalité
 
 du dommage et demander au juge de fixer au cours de la même procédure les dommages-intérêts dus par chacun des défendeurs.
-3 Le juge règle le recours entre plusieurs responsables en tenant comp-
+3 Le
 
-te de toutes les circonstances.
+juge règle le recours entre plusieurs responsables en tenant
+compte de toutes les circonstances.
+
+498
+
+Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+499 RS 281.1
+500 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+501 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+(RO 1992 733; FF 1983 II 757).
+
+275
+
+Code des obligations
+
+220
 Art. 760
 D. Prescription
 
@@ -18807,27 +19078,11 @@ cèdent se prescrivent par cinq ans à compter du jour où la partie lésée
 a eu connaissance du dommage, ainsi que de la personne responsable,
 et, dans tous les cas, par dix ans dès le jour où le fait dommageable
 s’est produit.
-
-486
-487
-
-RS 281.1
-Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-488 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
-(RO 1992 733; FF 1983 II 757).
-
-273
-
-Code des obligations
-
-220
-
 2 Si les dommages-intérêts dérivent d’une infraction soumise par les
 
 lois pénales à une prescription de plus longue durée, cette prescription
 s’applique à l’action civile.
-Art. 761489
+Art. 761502
 
 Chapitre VII: Participation de corporations de droit public
 Art. 762
@@ -18836,7 +19091,7 @@ Art. 762
 canton, un district ou une commune a un intérêt public dans une
 société anonyme, les statuts de la société peuvent lui conférer le droit
 de déléguer des représentants au sein du conseil d’administration ou
-de l’organe de révision même si elle n’est pas actionnaire.490
+de l’organe de révision même si elle n’est pas actionnaire.503
 2 Dans de semblables sociétés, comme aussi dans les entreprises mix-
 
 tes auxquelles une telle corporation participe en qualité d’actionnaire,
@@ -18845,22 +19100,22 @@ la corporation ne peuvent être révoqués que par elle.
 3 Les membres du conseil d’administration et les réviseurs délégués
 
 par la corporation ont les mêmes droits et obligations que ceux qui
-sont élus par l’assemblée générale.491
+sont élus par l’assemblée générale.504
 4 La responsabilité des membres du conseil d’administration et des
 
 réviseurs délégués par la corporation à l’égard de la société, des actionnaires et des créanciers est assumée par la corporation sous réserve
 de recours selon le droit applicable de la Confédération ou du canton.
 
-489
+502
 
 Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au
 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-490 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+503 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-491 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
+504 Nouvelle teneur selon le ch. I de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
 
-274
+276
 
 Code des obligations
 
@@ -18912,15 +19167,15 @@ noms sont indiqués dans les statuts.
 2 Le nom, le domicile, le lieu d’origine et la fonction des administra-
 
 teurs et des personnes autorisées à représenter la société doivent être
-inscrits au registre du commerce.492
-492
+inscrits au registre du commerce.505
+505
 
 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
 
-275
+277
 
 Code des obligations
 
@@ -18990,13 +19245,13 @@ de tous les associés indéfiniment responsables.
 nant la dissolution de la société anonyme; toutefois l’assemblée générale ne peut décider la dissolution avant le terme fixé dans les statuts
 que si l’administration y consent.
 
-276
+278
 
 Code des obligations
 
 220
 
-3 …493
+3 …506
 
 Art. 771
 E. Dénonciation
@@ -19008,7 +19263,7 @@ s’exerce de la même manière que celui de l’associé en nom collectif.
 
 droit, les autres continuent la société, à moins que les statuts n’en disposent autrement.
 
-Titre vingt-huitième494
+Titre vingt-huitième507
 De la société à responsabilité limitée
 Chapitre premier Dispositions générales
 Art. 772
@@ -19040,17 +19295,17 @@ réduite à un montant inférieur à 1 franc.
 
 moins.
 
-493
+506
 
 Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet
 au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-494 Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2005 (Droit de la société à
+507 Nouvelle teneur selon le ch. I 2 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745). Voir aussi les disp. fin. de
-cette mod., à la fin du code.
+cette mod. à la fin du code.
 
-277
+279
 
 Code des obligations
 
@@ -19142,7 +19397,7 @@ les réserves statutaires;
 
 10. l’attribution de compétences à l’assemblée des associés, si ces
 compétences vont au-delà de celles prévues par la loi;
-278
+280
 
 Code des obligations
 
@@ -19218,7 +19473,7 @@ que toutes les parts sociales ont été valablement souscrites;
 
 que les apports correspondent au prix total d’émission;
 
-279
+281
 
 Code des obligations
 
@@ -19312,7 +19567,7 @@ d’émission doit être libéré pour chaque part sociale.
 gie à:
 1.
 
-280
+282
 
 l’indication des apports en nature, des reprises de biens et des
 avantages particuliers dans les statuts;
@@ -19390,7 +19645,7 @@ des statuts
 Toute décision de l’assemblée des associés qui modifie les statuts doit
 faire l’objet d’un acte authentique et être inscrite au registre du commerce.
 
-281
+283
 
 Code des obligations
 
@@ -19463,7 +19718,7 @@ d’effectuer des versements supplémentaires.
 le surplus, les dispositions du droit de la société anonyme
 concernant la réduction du capital-actions sont applicables par analogie.
 
-282
+284
 
 Code des obligations
 
@@ -19533,7 +19788,7 @@ indiquer les motifs.
 
 en renonçant à exiger l’approbation de la cession;
 
-283
+285
 
 Code des obligations
 
@@ -19603,7 +19858,7 @@ l’offre est réputée acceptée.
 ne la refuse pas dans les six mois suivant le dépôt de la demande.
 5 Les statuts peuvent renoncer à l’exigence de la reconnaissance.
 
-284
+286
 
 Code des obligations
 
@@ -19644,7 +19899,9 @@ Art. 790
 III. Registre des
 parts sociales
 
-1 La société tient un registre des parts sociales.
+1 La société tient un registre des parts sociales. Elle tient ce registre de
+
+manière à ce qu’il soit possible d’y accéder en tout temps en Suisse.508
 2 Le registre des parts sociales doit mentionner:
 
 1.
@@ -19670,6 +19927,40 @@ droits qui y sont attachés sont désignés comme étant des associés sans
 droit de vote.
 4 Chaque associé a le droit de consulter le registre des parts sociales.
 
+508
+
+Phrase introduite par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+
+287
+
+Code des obligations
+
+220
+5 Les
+
+pièces justificatives de l’inscription doivent être conservées
+pendant dix ans après la radiation de la personne concernée du registre
+des parts sociales.509
+Art. 790a510
+
+1 Quiconque acquiert seul ou de concert avec un tiers des parts soIIIbis. Annonce
+de l’ayant droit
+ciales et dont la participation, à la suite de cette opération, atteint ou
+économique
+des parts sociales dépasse le seuil de 25 % du capital social ou des voix, est tenu
+
+d’annoncer dans un délai d’un mois à la société le prénom, le nom et
+l’adresse de la personne physique pour le compte de laquelle il agit en
+dernier lieu (ayant droit économique).
+2 L’associé est tenu de communiquer à la société toute modification du
+
+prénom, du nom ou de l’adresse de l’ayant droit économique.
+3 Les dispositions du droit de la société anonyme relatives à la liste
+
+des ayants droit économiques (art. 697l) et aux conséquences du nonrespect des obligations d’annoncer (art. 697m) sont applicables par
+analogie.
 Art. 791
 IV. Inscription
 au registre du
@@ -19682,15 +19973,12 @@ que du nombre et de la valeur nominale des parts sociales qu’ils
 détiennent.
 2 La réquisition d’inscription incombe à la société.
 
-285
-
-Code des obligations
-
-220
 Art. 792
 V. Propriété de
 plusieurs ayants
 droit
+
+509
 
 Lorsqu’une part sociale est la propriété de plusieurs ayants droit, ceuxci:
 1.
@@ -19702,6 +19990,19 @@ l’intermédiaire de cette personne;
 2.
 
 sont solidairement tenus d’effectuer les versements supplémentaires et de fournir les prestations accessoires.
+
+Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+510 Introduit par le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+
+288
+
+Code des obligations
+
+220
 
 Art. 793
 B. Apports à
@@ -19761,27 +20062,26 @@ les statuts.
 3 L’ouverture de la faillite rend exigibles les versements supplémen-
 
 taires encore dus.
-
-286
-
-Code des obligations
-
-220
-
 Art. 795b
 3. Restitution
 
 Les versements supplémentaires effectués ne peuvent être restitués, en
 tout ou en partie, qu’au moyen de fonds propres dont la société peut
 librement disposer; un expert-réviseur agréé doit l’attester par écrit.
-Art. 795c
 
 4. Réduction
 
 1 Une obligation statutaire d’effectuer des versements supplémentaires
 
+Art. 795c
 ne peut être réduite ou supprimée que si le capital social et les réserves
 légales sont entièrement couverts.
+289
+
+Code des obligations
+
+220
+
 2 Les dispositions concernant la réduction du capital social sont appli-
 
 cables par analogie.
@@ -19826,26 +20126,29 @@ accessoires afférentes à une part sociale ainsi que les autres éléments
 qui, selon les circonstances, s’avèrent essentiels doivent être déterminés par les statuts. Ceux-ci peuvent renvoyer à un règlement de
 l’assemblée des associés pour les détails.
 
-287
-
-Code des obligations
-
-220
 4 L’obligation
 
 statutaire d’effectuer un paiement en espèces ou de
 fournir une autre prestation de nature patrimoniale est régie par les
 dispositions relatives à l’obligation d’effectuer des versements supplémentaires lorsqu’aucune contre-prestation équitable n’est prévue et
-que la prestation sert à couvrir un besoin de la société en fonds propres.
+que la prestation sert à couvrir un besoin de la société en fonds
+propres.
 Art. 797
 
 III. Introduction
 subséquente
 
+290
+
 L’introduction subséquente et l’extension des obligations statutaires
 d’effectuer des versements supplémentaires ou de fournir des prestations accessoires requièrent l’approbation de l’ensemble des associés
 concernés.
 
+Code des obligations
+
+220
+
+Art. 798
 E. Dividendes,
 intérêts et
 tantièmes
@@ -19853,7 +20156,6 @@ I. Dividendes
 
 1 Des dividendes ne peuvent être prélevés que sur le bénéfice résultant
 
-Art. 798
 du bilan et sur les réserves constituées à cet effet.
 2 Les dividendes ne peuvent être fixés qu’après que les affectations
 
@@ -19862,8 +20164,8 @@ loi et aux statuts.
 3 Les dividendes sont fixés proportionnellement à la valeur nominale
 
 des parts sociales; lorsque des versements supplémentaires ont été
-effectués, leur montant est ajouté à la valeur nominale des parts sociales pour fixer les dividendes; les statuts peuvent prévoir un autre mode
-de détermination des dividendes.
+effectués, leur montant est ajouté à la valeur nominale des parts sociales pour fixer les dividendes; les statuts peuvent prévoir un autre
+mode de détermination des dividendes.
 Art. 798a
 II. Intérêts
 
@@ -19885,28 +20187,32 @@ Art. 799
 F. Parts sociales
 privilégiées
 
-288
-
 Les dispositions du droit de la société anonyme concernant les actions
 privilégiées s’appliquent par analogie aux parts sociales privilégiées.
-
-Code des obligations
-
-220
-
 Art. 800
+
 G. Restitution de
 prestations
 
 Les dispositions du droit de la société anonyme concernant la restitution de prestations s’appliquent par analogie à la restitution de prestations de la société aux associés, aux gérants et aux personnes qui leur
 sont proches.
-Art. 801495
+Art. 801511
 
 H. Réserves
 
-Les dispositions du droit de la société anonyme concernant les réserves sont applicables par analogie.
-Art. 801a
+511
 
+Les dispositions du droit de la société anonyme concernant les réserves sont applicables par analogie.
+
+Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
+depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+
+291
+
+Code des obligations
+
+220
+Art. 801a
 J. Remise du
 rapport de
 gestion
@@ -19952,20 +20258,9 @@ interdiction de
 faire concurrence
 
 société. Ils ne peuvent en particulier gérer des affaires qui leur procureraient un avantage particulier et qui seraient préjudiciables au but de
-
-495
-
-Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
-depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-
-289
-
-Code des obligations
-
-220
-
 la société. Les statuts peuvent prévoir que les associés doivent
 s’abstenir de faire concurrence à la société.
+
 3 Un associé peut, moyennant l’approbation écrite de tous les autres
 
 associés, exercer des activités qui violent le devoir de fidélité ou une
@@ -19975,6 +20270,12 @@ nécessaire.
 
 dispositions particulières relatives à l’interdiction pour les
 gérants de faire concurrence sont réservées.
+
+292
+
+Code des obligations
+
+220
 
 Chapitre III Organisation de la société
 Art. 804
@@ -19997,7 +20298,7 @@ de nommer et de révoquer les gérants;
 
 de nommer et de révoquer les membres de l’organe de révision et le réviseur des comptes de groupe;
 
-4.496 d’approuver le rapport annuel et les comptes consolidés;
+4.512 d’approuver le rapport annuel et les comptes consolidés;
 5.
 
 d’approuver les comptes annuels et de déterminer l’emploi du
@@ -20027,27 +20328,26 @@ préemption ou d’emption;
 sociales propres, ou d’approuver une telle acquisition;
 12. d’adopter un règlement relatif à l’obligation de fournir des
 prestations accessoires, lorsque les statuts y renvoient;
-
-496
-
-290
-
-Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
-depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-
-Code des obligations
-
-220
-
 13. d’approuver les activités des gérants et des associés qui sont
-contraires au devoir de fidélité ou à l’interdiction de faire
-concurrence, pour autant que les statuts renoncent à l’exigence
-de l’approbation de tous les associés;
+contraires au devoir de fidélité ou à l’interdiction de faire concurrence, pour autant que les statuts renoncent à l’exigence de
+l’approbation de tous les associés;
 14. de décider de requérir du juge l’exclusion d’un associé pour de
 justes motifs;
 15. d’exclure un associé pour un motif prévu par les statuts;
 16. de dissoudre la société;
 17. d’approuver les opérations des gérants que les statuts soumettent à son approbation;
+
+512
+
+Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
+depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+
+293
+
+Code des obligations
+
+220
+
 18. de prendre les décisions sur les objets que la loi ou les statuts
 lui réservent ou que les gérants lui soumettent.
 3 L’assemblée des associés nomme les directeurs, les fondés de procu-
@@ -20106,11 +20406,7 @@ les mesures préparatoires;
 7.
 
 le procès-verbal;
-291
 
-Code des obligations
-
-220
 8.
 
 la représentation des associés;
@@ -20131,6 +20427,12 @@ voix des titulaires de plusieurs parts sociales.
 2 Les statuts peuvent déterminer le droit de vote indépendamment de
 
 la valeur nominale, de telle sorte que chaque part sociale donne droit à
+294
+
+Code des obligations
+
+220
+
 une voix. Dans ce cas, les parts sociales dont la valeur nominale est la
 plus basse doivent avoir une valeur nominale qui correspond au moins
 à un dixième de celle des autres parts sociales.
@@ -20179,13 +20481,6 @@ IV. Droit de veto
 
 Art. 807
 droit de veto contre certaines décisions de l’assemblée des associés. Ils
-
-292
-
-Code des obligations
-
-220
-
 doivent définir les décisions contre lesquelles le droit de veto peut être
 exercé.
 2 L’introduction subséquente d’un droit de veto requiert l’approbation
@@ -20200,20 +20495,25 @@ V. Décisions
 Si la loi ou les statuts n’en disposent pas autrement, l’assemblée des
 associés prend ses décisions et procède aux élections à la majorité
 absolue des voix représentées.
-Art. 808a
 
+295
+
+Code des obligations
+
+220
+Art. 808a
 2. Voix
 prépondérante
 
 Le président de l’assemblée des associés a voix prépondérante. Les
 statuts peuvent prévoir une autre réglementation.
+Art. 808b
 
 3. Décisions
 importantes
 
 1 Une décision de l’assemblée des associés recueillant au moins les
 
-Art. 808b
 deux tiers des voix représentées et la majorité absolue du capital social
 pour lequel le droit de vote peut être exercé est nécessaire pour:
 1.
@@ -20261,12 +20561,6 @@ exclure un associé pour un motif prévu par les statuts;
 
 une plus forte majorité que celle prévue par la loi ne peuvent être
 adoptées qu’à la majorité prévue.
-
-293
-
-Code des obligations
-
-220
 Art. 808c
 VI. Contestation
 des décisions de
@@ -20275,7 +20569,6 @@ associés
 
 Les dispositions du droit de la société anonyme concernant la contestation des décisions de l’assemblée générale s’appliquent par analogie
 à la contestation des décisions de l’assemblée des associés.
-Art. 809
 
 B. Gestion et
 représentation
@@ -20285,6 +20578,10 @@ organisation
 
 1 Les associés exercent collectivement la gestion de la société. Les
 
+Art. 809
+
+296
+
 statuts peuvent régler la gestion de manière différente.
 2 Seules
 
@@ -20293,6 +20590,10 @@ gérants. Lorsqu’une personne morale ou une société commerciale a la
 qualité d’associé, elle désigne le cas échéant une personne physique
 qui exerce cette fonction à sa place. Dans ce cas, les statuts peuvent
 prévoir que l’approbation de l’assemblée des associés est nécessaire.
+
+Code des obligations
+
+220
 
 3 Si la société a plusieurs gérants, l’assemblée des associés règle la
 
@@ -20311,9 +20612,6 @@ attribuées à l’assemblée des associés par la loi ou les statuts.
 2 Sous réserve des dispositions qui suivent, ils ont les attributions
 
 intransmissibles et inaliénables suivantes:
-
-294
-
 1.
 
 exercer la haute direction de la société et établir les instructions nécessaires;
@@ -20347,10 +20645,6 @@ préparer l’assemblée des associés et exécuter ses décisions;
 
 informer le juge en cas de surendettement.
 
-Code des obligations
-
-220
-
 3 Le président des gérants ou le gérant unique a les attributions sui-
 
 vantes:
@@ -20381,6 +20675,12 @@ doivent soumettre certaines décisions à l’approbation de l’assemblée des 
 2.
 
 peuvent soumettre certaines questions à l’approbation de l’assemblée des associés.
+
+297
+
+Code des obligations
+
+220
 
 2 L’approbation de l’assemblée des associés ne restreint pas la respon-
 
@@ -20419,17 +20719,13 @@ mais un gérant au moins doit avoir qualité pour représenter la société.
 Les statuts peuvent renvoyer à un règlement pour les détails.
 3 La société doit pouvoir être représentée par une personne domiciliée
 
-en Suisse. Un gérant ou un directeur doit satisfaire à cette exigence.
+en Suisse. Cette personne doit être un gérant ou un directeur. Elle doit
+avoir accès au registre des parts sociales et à la liste des ayants droit
+économiques selon l’art. 697l.513
 4 Le droit de la société anonyme s’applique par analogie à l’étendue et
 
 à la limitation des pouvoirs de représentation ainsi qu’aux contrats
 conclus entre la société et son représentant.
-295
-
-Code des obligations
-
-220
-
 5 Les personnes autorisées à représenter la société signent en ajoutant
 
 leur signature personnelle à la raison sociale.
@@ -20437,6 +20733,19 @@ leur signature personnelle à la raison sociale.
 
 leur signature à l’office du registre du commerce ou la lui remettent
 dûment légalisée.
+
+513
+
+298
+
+Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+
+Code des obligations
+
+220
+
 Art. 815
 VII. Révocation
 de gérants;
@@ -20492,28 +20801,28 @@ D. Carences dans
 l’organisation de
 la société
 
-296
-
 Les dispositions du droit de la société anonyme concernant les carences dans l’organisation de la société s’appliquent par analogie à la
 société à responsabilité limitée.
 
-Code des obligations
-
-220
-
-Art. 820
 E. Perte de
 capital et
 surendettement
 
 1 Les dispositions du droit de la société anonyme concernant l’avis
 
+Art. 820
 obligatoire en cas de perte de capital et de surendettement de la société
 ainsi qu’en matière d’ouverture et d’ajournement de la faillite sont
 applicables par analogie.
 2 Le juge peut ajourner la faillite à la requête des gérants ou d’un
 
 créancier, notamment si les versements supplémentaires encore dus
+299
+
+Code des obligations
+
+220
+
 sont opérés sans délai et si l’assainissement de la société paraît possible.
 
 Chapitre IV Dissolution et départ
@@ -20555,12 +20864,12 @@ dispositions du droit de la société anonyme concernant les
 conséquences de la dissolution s’appliquent par analogie à la société à
 responsabilité limitée.
 
-2 La dissolution d’une société doit être inscrite au registre du commer-
+2 La dissolution d’une société doit être inscrite au registre du com-
 
-ce. Lorsqu’une société est dissoute en vertu d’un jugement, le juge en
-avise sans délai l’office du registre du commerce. Lorsqu’une société
-est dissoute pour d’autres motifs, elle requiert son inscription au
-registre du commerce.
+merce. Lorsqu’une société est dissoute en vertu d’un jugement, le juge
+en avise sans délai l’office du registre du commerce. Lorsqu’une
+société est dissoute pour d’autres motifs, elle requiert son inscription
+au registre du commerce.
 Art. 822
 B. Départ
 d’associés
@@ -20569,12 +20878,6 @@ I. Sortie
 1 Un associé peut requérir du juge l’autorisation de sortir de la société
 
 pour de justes motifs.
-297
-
-Code des obligations
-
-220
-
 2 Les statuts peuvent conférer aux associés le droit de sortir de la
 
 société et en subordonner l’exercice à des conditions déterminées.
@@ -20582,10 +20885,17 @@ Art. 822a
 II. Sortie
 conjointe
 
+300
+
 1 Lorsqu’un associé ouvre une action tendant à la sortie de la société
 
 pour de justes motifs ou qu’il déclare exercer un droit statutaire de
 sortie, les gérants en informent sans délai les autres associés.
+
+Code des obligations
+
+220
+
 2 Lorsque, dans le délai de trois mois à compter de la réception de
 
 cette communication, d’autres associés ouvrent leur propre action
@@ -20629,13 +20939,7 @@ Art. 825a
 où la société:
 1.
 
-298
-
 dispose de fonds propres disponibles;
-
-Code des obligations
-
-220
 
 2.
 
@@ -20656,13 +20960,19 @@ de la réduction du capital social.
 3 L’associé qui a quitté la société dispose d’une créance de rang infé-
 
 rieur, qui ne porte pas d’intérêts, sur le montant pour lequel il n’a pas
+301
+
+Code des obligations
+
+220
+
 encore été indemnisé. Cette créance est exigible dans la mesure où il
 ressort du rapport de gestion annuel que la société dispose de fonds
 propres disponibles.
 4 Aussi longtemps que l’indemnité de l’associé qui a quitté la société
 
-n’est pas entièrement versée, celui-ci peut exiger que la société désigne un organe de révision et fasse procéder à un contrôle ordinaire des
-comptes annuels.
+n’est pas entièrement versée, celui-ci peut exiger que la société désigne un organe de révision et fasse procéder à un contrôle ordinaire
+des comptes annuels.
 Art. 826
 C. Liquidation
 
@@ -20683,12 +20993,6 @@ Les dispositions du droit de la société anonyme concernant la responsabilité 
 qui s’occupent de la gestion, de la révision ou de la liquidation de la
 société s’appliquent par analogie à la société à responsabilité limitée.
 
-299
-
-Code des obligations
-
-220
-
 Titre vingt-neuvième: De la société coopérative
 Chapitre premier: Définition et constitution de la société
 Art. 828
@@ -20706,6 +21010,13 @@ membres.
 2 La constitution de sociétés coopératives à capital déterminé d’avance
 
 est prohibée.
+
+302
+
+Code des obligations
+
+220
+
 Art. 829
 B. Sociétés
 coopératives
@@ -20721,28 +21032,24 @@ I. Conditions
 
 La société coopérative n’existe que si, après la rédaction des statuts et
 leur adoption par l’assemblée constitutive, elle est inscrite sur le registre du commerce.
+Art. 831
 
 2. Nombre
 des associés
 
 1 Sept membres au moins doivent prendre part à la constitution d’une
 
-Art. 831
 société coopérative.
 2 Lorsque
 
 ce nombre est inférieur, les dispositions du droit de la
 société anonyme concernant les carences dans l’organisation de la
-société sont applicables par analogie.497
+société sont applicables par analogie.514
 
 Art. 832
 II. Statuts
 1. Clauses
 nécessaires
-
-497
-
-300
 
 Les statuts doivent contenir des dispositions concernant:
 1.
@@ -20759,16 +21066,7 @@ les prestations en argent ou en autres biens dont pourraient
 être tenus les sociétaires, ainsi que la nature et la valeur de ces
 prestations;
 
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-Code des obligations
-
-220
-
-4.498 les organes chargés de l’administration et de la révision, ainsi
+4.515 les organes chargés de l’administration et de la révision, ainsi
 que le mode de représentation de la société;
 5.
 
@@ -20787,6 +21085,22 @@ la création d’un capital social au moyen de parts sociales;
 les apports en nature, leur objet et le prix pour lequel ils sont
 acceptés, ainsi que la personne de l’associé intéressé;
 
+514
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+515 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+303
+
+Code des obligations
+
+220
 3.
 
 les biens repris lors de la fondation, les indemnités consenties
@@ -20835,20 +21149,7 @@ fonctionnement de la société.
 4 Jusqu’à l’inscription de la société sur le registre du commerce, la
 
 qualité d’associé ne peut s’acquérir que par la signature des statuts.
-
-498
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-301
-
-Code des obligations
-
-220
-Art. 835499
+Art. 835516
 IV. Inscription
 au registre
 du commerce
@@ -20856,19 +21157,43 @@ du commerce
 
 La société doit être inscrite au registre du commerce du lieu où elle a
 son siège.
-Art. 836500
+Art. 836517
 
 2. Succursales
 
+516
+
 Les succursales doivent être inscrites au registre du commerce du lieu
 où elles sont situées.
-Art. 837501
 
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+517 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+304
+
+Code des obligations
+
+220
+
+Art. 837518
 3. Liste des
 associés
 
-Une liste des associés doit être déposée à l’office du registre du commerce par les sociétés coopératives dont les membres sont personnellement responsables ou tenus d’effectuer des versements supplémentaires. Elle n’est pas inscrite au registre du commerce, mais peut être
-consultée par chacun.
+1 La société coopérative tient une liste des associés où sont mention-
+
+nés soit le prénom et le nom, soit la raison sociale ainsi que l’adresse
+de chaque associé. Elle tient cette liste de manière à ce qu’il soit
+possible d’y accéder en tout temps en Suisse.
+2 Les
+
+pièces justificatives de l’inscription doivent être conservées
+pendant dix ans après la radiation de l’associé concerné de la liste.
 Art. 838
 
 V. Acquisition
@@ -20886,27 +21211,6 @@ responsabilité personnelle et solidaire de leurs auteurs.
 de la future société ont été assumées par elle dans les trois mois à
 dater de son inscription, les personnes qui les ont contractées en sont
 libérées, et la société demeure seule engagée.
-
-499
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-500 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-501 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-302
-
-Code des obligations
-
-220
 
 Chapitre II: Acquisition de la qualité d’associé
 Art. 839
@@ -20930,6 +21234,19 @@ déclaration écrite.
 frappant la fortune sociale, imposent à leurs membres une responsabilité personnelle ou des versements supplémentaires, la déclaration
 d’entrée n’est valable que si le candidat accepte expressément ces
 obligations.
+
+518
+
+Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+
+305
+
+Code des obligations
+
+220
+
 3 L’administration prononce sur l’admission de nouveaux sociétaires,
 
 à moins que les statuts ne disposent qu’une déclaration d’entrée est
@@ -20946,7 +21263,7 @@ compétent accepte la proposition d’assurance.
 2 Les contrats d’assurance qu’une société d’assurance concessionnaire
 
 a conclus avec ses membres sont assujettis aux dispositions de la loi
-fédérale du 2 avril 1908 sur le contrat d’assurance502 de la même
+fédérale du 2 avril 1908 sur le contrat d’assurance519 de la même
 façon que les contrats d’assurance conclus par elle avec des tiers.
 
 Chapitre III: Perte de la qualité d’associé
@@ -20962,16 +21279,6 @@ dissolution n’a pas été décidée.
 tances où elle a lieu, cause un sérieux préjudice à la société ou en
 compromet l’existence, l’associé sortant doit verser une indemnité
 équitable.
-502
-
-RS 221.229.1
-
-303
-
-Code des obligations
-
-220
-
 3 Les statuts ou la convention ne peuvent supprimer d’une façon dura-
 
 ble le droit de sortie ni en rendre l’exercice onéreux à l’excès.
@@ -20998,6 +21305,17 @@ au moins un an à l’avance.
 2 Les statuts peuvent prévoir un délai plus court et autoriser la sortie
 
 pendant l’exercice annuel.
+
+519
+
+306
+
+RS 221.229.1
+
+Code des obligations
+
+220
+
 Art. 845
 IV. Exercice du
 droit de sortie
@@ -21008,12 +21326,11 @@ Lorsque les statuts réservent en faveur de l’associé sortant une part de
 la fortune sociale, le droit de sortie qui lui appartient peut être exercé
 dans sa faillite par l’administration de la faillite, ou par le préposé aux
 poursuites si cette part devait être saisie.
+Art. 846
 
 B. Exclusion
 
 1 Les statuts peuvent spécifier les causes d’exclusion d’un associé.
-
-Art. 846
 2 En outre, l’exclusion peut toujours être prononcée pour de justes
 
 motifs.
@@ -21037,12 +21354,6 @@ droit membres de la société.
 
 demande écrite, être reconnus membres de la société à la place du
 défunt.
-304
-
-Code des obligations
-
-220
-
 4 La communauté des héritiers désigne un représentant de ses intérêts
 
 dans la société.
@@ -21069,6 +21380,12 @@ est attribuée que par une décision conforme à la loi ou aux statuts.
 2 Les droits personnels attachés à la qualité d’associé ne passent à l’ac-
 
 quéreur que lors de son admission.
+307
+
+Code des obligations
+
+220
+
 3 Lorsque la qualité d’associé dépend de la conclusion d’un contrat,
 
 les statuts peuvent prescrire que la qualité d’associé est transférée de
@@ -21095,12 +21412,6 @@ F. Sortie du
 nouvel associé
 
 Lorsque la qualité d’associé est transférée ou acquise par voie de succession, les conditions mises à la sortie s’appliquent au nouvel associé.
-
-305
-
-Code des obligations
-
-220
 
 Chapitre IV: Droits et obligations des associés
 Art. 852
@@ -21133,10 +21444,16 @@ Art. 854
 C. Egalité entre
 associés
 
+308
+
 Tous les associés ont, en dehors des exceptions prévues par la loi, les
 mêmes droits et les mêmes obligations.
-Art. 855
 
+Code des obligations
+
+220
+
+Art. 855
 D. Droits des
 associés
 I. Droit de vote
@@ -21153,28 +21470,16 @@ que les associés puissent les consulter; ce dépôt se fait dix jours au
 
 plus tard avant la tenue de l’assemblée générale chargée d’approuver
 le rapport annuel, les comptes consolidés et les comptes annuels ou
-avant le vote par correspondance qui en tient lieu.503
+avant le vote par correspondance qui en tient lieu.520
 2 Les statuts peuvent autoriser tout associé à se faire délivrer, aux frais
 
 de la société, une copie du compte d’exploitation et du bilan.
-
-503
-
-306
-
-Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
-depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-
-Code des obligations
-
-220
-
 Art. 857
 2. Renseignements
 
 1 Les associés peuvent signaler les évaluations douteuses à l’organe de
 
-révision et demander les explications nécessaires.504
+révision et demander les explications nécessaires.521
 2 Ils ne peuvent consulter les livres et la correspondance qu’en vertu
 
 d’une autorisation expresse de l’assemblée générale ou d’une décision
@@ -21187,10 +21492,26 @@ des faits précis qui sont importants pour l’exercice du droit de contrôle. D
 4 Le droit de contrôle des associés ne peut être supprimé ou restreint ni
 
 par les statuts, ni par une décision d’un organe social.
-Art. 858505
+Art. 858522
 III. Droit éventuel à l’excédent
 1. …
 
+520
+
+Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
+depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+521 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+522 Abrogé par le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), avec effet au
+1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+
+309
+
+Code des obligations
+
+220
 Art. 859
 2. Principes
 appliqués
@@ -21219,29 +21540,13 @@ mentation de la fortune sociale, un vingtième au moins doit être affecté annu
 se poursuivre pendant vingt ans au moins et, en outre, s’il existe des
 titres constatant les parts sociales, jusqu’à ce que la réserve atteigne un
 cinquième du capital social.
-
-504
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-505 Abrogé par le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), avec effet au
-1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-
-307
-
-Code des obligations
-
-220
-
 2 Les statuts peuvent prescrire une dotation plus large de la réserve.
 3 Lorsque les réserves ne dépassent pas la moitié de la fortune sociale
 
 restante ou, s’il existe des titres constatant les parts sociales, la moitié
 du capital social, elles ne peuvent être affectées qu’à couvrir des pertes ou à des mesures tendant à permettre que le but social soit atteint
 en temps de crise.
-4 …506
+4 …523
 
 Art. 861
 4. Emploi de
@@ -21254,67 +21559,57 @@ crédit
 tition de l’excédent différente de celle qui est réglée par les articles
 précédents, mais n’en sont pas moins tenues, elles aussi, de constituer
 un fonds de réserve et d’employer celui-ci conformément aux dispositions qui précédent.
-2 Elles affectent au fonds de réserve annuellement au moins un dixiè-
+2 Elles
 
-me de l’excédent jusqu’à ce que le fonds atteigne un dixième du
+affectent au fonds de réserve annuellement au moins un
+dixième de l’excédent jusqu’à ce que le fonds atteigne un dixième du
 capital social.
+
 3 Si une portion de l’excédent supérieure au taux usuel de l’intérêt
 
 pour les prêts à long terme sans sûretés spéciales est répartie sur les
 parts sociales, il est également prélevé au profit du fonds de réserve un
 dixième du montant dépassant le susdit taux.
-Art. 862
-5. Fonds de
-prévoyance507
 
-1 Les statuts peuvent notamment prévoir la constitution de fonds des-
+523
 
-tinés soit à créer et à soutenir des institutions508 de prévoyance509 au
-profit d’employés et d’ouvriers de l’entreprise, soit à favoriser des
-associés.
-2 à 4 …510
-
-Art. 863
-6. Autres
-réserves
-
-506
-507
-508
-509
-510
-
-308
-
-1 Les versements à faire au fonds de réserve ou à d’autres fonds en
-
-application de la loi et des statuts sont prélevés d’abord sur l’excédent
-à distribuer.
+310
 
 Abrogé par le ch. II 1 de l’annexe à la LF du 17 déc. 2004 sur la surveillance des
 assurances, avec effet au 1er janv. 2006 (RO 2005 5269; FF 2003 3353).
-Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-Abrogés par le ch. I let. b de la LF du 21 mars 1958, avec effet au 1er juil. 1958
-(RO 1958 389; FF 1956 II 845).
 
 Code des obligations
 
 220
 
+Art. 862
+5. Fonds de
+prévoyance524
+
+1 Les statuts peuvent notamment prévoir la constitution de fonds des-
+
+tinés soit à créer et à soutenir des institutions525 de prévoyance526 au
+profit d’employés et d’ouvriers de l’entreprise, soit à favoriser des
+associés.
+2 à 4 …527
+
+Art. 863
+6. Autres
+réserves
+
+1 Les versements à faire au fonds de réserve ou à d’autres fonds en
+
+application de la loi et des statuts sont prélevés d’abord sur l’excédent
+à distribuer.
 2 L’assemblée générale peut de même constituer d’autres réserves qui
 
 ne sont prévues ni par la loi, ni par les statuts, ou qui excédent les exigences de la loi et des statuts, dans la mesure nécessaire pour assurer
 d’une manière durable la prospérité de l’entreprise.
 3 D’autres sommes peuvent être prélevées de la même manière sur
 
-l’excédent pour créer et soutenir des institutions511 de prévoyance512
+l’excédent pour créer et soutenir des institutions528 de prévoyance529
 au profit d’employés, d’ouvriers et d’associés, ou telles autres institutions analogues, même si les statuts ne le prévoient pas; ces prélèvements sont soumis aux dispositions qui régissent les fonds statutaires
-de prévoyance513 .
+de prévoyance530 .
 Art. 864
 IV. Droit à
 l’avoir social
@@ -21329,6 +21624,36 @@ par le bilan à la date de la sortie, réserves non comprises.
 
 se faire rembourser tout ou partie des parts sociales, à l’exclusion du
 droit d’entrée. Ils peuvent prévoir que le remboursement sera ajourné
+
+524
+525
+526
+527
+528
+529
+530
+
+Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+Abrogés par le ch. I let. b de la LF du 21 mars 1958, avec effet au 1er juil. 1958
+(RO 1958 389; FF 1956 II 845).
+Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
+1er juil. 1958 (RO 1958 389; FF 1956 II 845).
+
+311
+
+Code des obligations
+
+220
+
 jusqu’à l’expiration d’un délai de trois ans au plus à compter de la sortie.
 3 La société est toutefois autorisée, même à défaut de dispositions
 
@@ -21350,32 +21675,18 @@ tiers n’ont aucun droit à la fortune sociale.
 décès d’un associé, et que l’actif est réparti, l’associé sortant ou ses
 héritiers ont les mêmes droits que les personnes qui étaient membres
 de la société lors de la dissolution.
-
-511
-
-Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-512 Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-513 Nouveau terme selon le ch. I let. c de la LF du 21 mars 1958, en vigueur depuis le
-1er juil. 1958 (RO 1958 389; FF 1956 II 845).
-
-309
-
-Code des obligations
-
-220
 Art. 866
 E. Obligations
 I. Bonne foi
 
 Les associés sont tenus de veiller de bonne foi à la défense des intérêts
 sociaux.
-Art. 867
 
 II. Prestations
 
 1 Les statuts déterminent les prestations des associés.
+
+Art. 867
 2 Les associés qui ont l’obligation de libérer des parts sociales ou de
 
 faire d’autres versements sont sommés par lettre recommandée de
@@ -21394,14 +21705,20 @@ III. Responsabilité
 1. De la société
 
 La fortune sociale répond des engagements de la société. Sauf disposition contraire des statuts, elle en répond seule.
+Art. 869
 
 2. Des associés
 a. Responsabilité
 illimitée
 
+312
+
+Code des obligations
+
+220
+
 1 Exception faite pour les sociétés d’assurance concessionnaires, les
 
-Art. 869
 statuts peuvent, à titre subsidiaire, imposer aux associés une responsabilité individuelle et illimitée.
 2 Dans ce cas, en tant que les créanciers subissent une perte dans la
 
@@ -21422,12 +21739,6 @@ associés proportionnellement au montant de ses parts.
 3 L’action en responsabilité est exercée, pendant la faillite, par l’admi-
 
 nistration de cette dernière.
-310
-
-Code des obligations
-
-220
-
 Art. 871
 c. Versements
 supplémentaires
@@ -21459,13 +21770,17 @@ d. Restrictions
 inadmissibles
 
 Ne sont pas valables les dispositions statutaires qui limitent la responsabilité à une période déterminée ou à la garantie d’engagements spéciaux, ou à certaines catégories d’associés.
+313
 
+Code des obligations
+
+220
+Art. 873
 e. En cas de
 faillite sociale
 
 1 En cas de faillite d’une société dont les membres répondent indivi-
 
-Art. 873
 duellement des engagements sociaux ou sont tenus d’opérer des versements supplémentaires, l’administration de la faillite fixe et réclame,
 en même temps qu’elle dresse l’état de collocation, les sommes dont
 répond provisoirement chacun des associés ou le montant de leurs versements supplémentaires.
@@ -21478,21 +21793,11 @@ recours des associés les uns contre les autres.
 
 l’établissement du tableau de distribution peuvent être l’objet d’une
 plainte conformément aux dispositions de la loi fédérale du 11 avril
-1889 sur la poursuite pour dettes et la faillite514.
-
-514
-
-RS 281.1
-
-311
-
-Code des obligations
-
-220
+1889 sur la poursuite pour dettes et la faillite531.
 4 Une
 
 ordonnance du Conseil fédéral déterminera la procédure à
-suivre.515
+suivre.532
 Art. 874
 
 f. Modification
@@ -21526,6 +21831,20 @@ duellement des engagements sociaux ou sont obligés d’opérer des versociétai
 
 sements supplémentaires est tenu, comme les autres associés, des dettes nées antérieurement à son admission.
 
+531
+532
+
+314
+
+RS 281.1
+Nouvelle teneur selon le ch. II 10 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
+FF 2007 5789).
+
+Code des obligations
+
+220
+
 2 Toute disposition contraire des statuts ou convention contraire pas-
 
 sée entre les associés est sans effet à l’égard des tiers.
@@ -21546,18 +21865,6 @@ les mêmes conditions et dans les mêmes délais.
 3 Lorsque la société est dissoute, ses membres demeurent pareillement
 
 responsables des engagements sociaux ou tenus d’opérer des versements supplémentaires si elle est déclarée en faillite dans l’année qui
-515
-
-312
-
-Nouvelle teneur selon le ch. II 10 de la LF du 20 mars 2008 relative à la mise à jour
-formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437;
-FF 2007 5789).
-
-Code des obligations
-
-220
-
 suit l’inscription de la sortie sur le registre du commerce ou dans un
 laps de temps plus long fixé par les statuts.
 Art. 877
@@ -21593,6 +21900,12 @@ soient déjà éteints en vertu d’une disposition légale.
 
 une année à compter du paiement qui est l’objet du recours.
 
+315
+
+Code des obligations
+
+220
+
 Chapitre V: Organisation de la société
 Art. 879
 A. Assemblée
@@ -21604,32 +21917,14 @@ I. Ses pouvoirs
 générale des associés est le pouvoir suprême de la
 
 société.
-2 Elle a le droit intransmissible:516
+2 Elle a le droit intransmissible:533
 
 1.
 
 d’adopter et de modifier les statuts;
 
-2.517 de nommer l’administration et l’organe de révision;
-
-516
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-517 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-313
-
-Code des obligations
-
-220
-
-3.518 d’approuver le rapport annuel et les comptes consolidés
+2.534 de nommer l’administration et l’organe de révision;
+3.535 d’approuver le rapport annuel et les comptes consolidés
 4.
 
 de donner décharge aux administrateurs;
@@ -21657,12 +21952,35 @@ convoquer
 1 L’assemblée générale est convoquée par l’administration ou par tout
 
 autre organe auquel les statuts confèrent ce droit et, au besoin, par
-l’organe de révision.519 Les liquidateurs et les représentants des obligataires ont également le droit de la convoquer.
+l’organe de révision.536 Les liquidateurs et les représentants des obligataires ont également le droit de la convoquer.
 2 Elle
 
 doit être convoquée lorsque la demande en est faite par le
 dixième au moins des associés ou, si le nombre de ces derniers est
 inférieur à trente, par au moins trois d’entre eux.
+
+533
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+534 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+535 Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
+depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
+536 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+316
+
+Code des obligations
+
+220
 
 3 Si l’administration ne donne pas suite à cette requête dans un délai
 
@@ -21688,21 +22006,6 @@ dans le cas d’une révision des statuts, la teneur essentielle des modificatio
 
 ainsi portés à l’ordre du jour, sauf sur la proposition de convoquer une
 nouvelle assemblée générale.
-518
-
-Nouvelle teneur selon le ch. I 3 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
-depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407).
-519 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-314
-
-Code des obligations
-
-220
-
 3 Il n’est pas nécessaire d’annoncer à l’avance les propositions et les
 
 délibérations qui ne doivent pas être suivies d’un vote.
@@ -21737,11 +22040,17 @@ Art. 887
 VI. Exclusion
 du droit de vote
 
+317
+
+Code des obligations
+
+220
+
 1 Les personnes qui ont coopéré d’une manière quelconque à la ges-
 
 tion des affaires sociales ne peuvent prendre part aux décisions qui
 donnent ou refusent décharge à l’administration.
-2 …520
+2 …537
 
 Art. 888
 VII. Décisions
@@ -21754,21 +22063,7 @@ des voix émises. La même règle s’applique aux votations par correspondance.
 2 La majorité des deux tiers des voix émises est nécessaire pour la dis-
 
 solution de la société coopérative et pour la révision des statuts. Toutefois, les statuts peuvent assujettir ces décisions à des règles plus
-rigoureuses.521
-520
-
-Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
-FF 2002 2949, 2004 3745).
-521 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
-depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-
-315
-
-Code des obligations
-
-220
+rigoureuses.538
 Art. 889
 2. Extension des
 obligations
@@ -21790,11 +22085,35 @@ Art. 890
 VIII. Révocation
 de l’administration et de
 l’organe de
-révision522
+révision539
+
+537
 
 1 L’assemblée générale peut révoquer les membres de l’administration
 
-et de l’organe de révision, ainsi que les fondés de procuration et mandataires nommés par elle.523
+et de l’organe de révision, ainsi que les fondés de procuration et mandataires nommés par elle.540
+
+Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
+FF 2002 2949, 2004 3745).
+538 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
+depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+539 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+540 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+318
+
+Code des obligations
+
+220
+
 2 Le juge peut les révoquer pour de justes motifs, à la requête d’au
 
 moins un dixième des associés, en particulier s’ils ont négligé leurs
@@ -21824,24 +22143,6 @@ contestée.
 3 Le jugement qui annule une décision est opposable à tous les asso-
 
 ciés, et chacun d’eux peut s’en prévaloir.
-
-522
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-523 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-316
-
-Code des obligations
-
-220
-
 Art. 892
 X. Assemblée
 des délégués
@@ -21870,7 +22171,14 @@ attributions de l’assemblée générale à leur administration.
 2 Ne peuvent être transférées les attributions de l’assemblée générale
 
 relatives à l’introduction ou à l’extension du régime des versements
-supplémentaires, à la dissolution de la société, à sa fusion, à sa scission et à la transformation de sa forme juridique.524
+
+319
+
+Code des obligations
+
+220
+
+supplémentaires, à la dissolution de la société, à sa fusion, à sa scission et à la transformation de sa forme juridique.541
 Art. 894
 B. Administration
 I. Eligibilité
@@ -21884,7 +22192,7 @@ moins, qui doivent être en majorité des associés.
 
 nommées comme telles; leurs représentants sont toutefois éligibles à
 leur place.
-Art. 895525
+Art. 895542
 Art. 896
 
 II. Durée des
@@ -21896,26 +22204,11 @@ gibles si les statuts n’en disposent autrement.
 2 Les règles concernant la durée des fonctions de l’administration dans
 
 les sociétés anonymes sont applicables aux sociétés d’assurance concessionnaires.
-524
-
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
-depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-525 Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
-FF 2002 2949, 2004 3745).
-
-317
-
-Code des obligations
-
-220
 Art. 897
 III. Comités
 
 Les statuts peuvent conférer une partie des obligations et des pouvoirs
 de l’administration à un ou plusieurs comités élus par elle.
-Art. 898526
 
 IV. Gestion et
 représentation
@@ -21923,14 +22216,36 @@ représentation
 
 1 Les
 
+Art. 898543
 statuts peuvent autoriser l’assemblée générale ou l’administration à confier tout ou partie de la gestion ainsi que la représentation
 à un ou plusieurs gérants, directeurs ou autres personnes, lesquels
 n’ont pas nécessairement la qualité d’associés.
 
-2 La société coopérative doit pouvoir être représentée par une person-
+2 La société coopérative doit pouvoir être représentée par une per-
 
-ne domiciliée en Suisse. Un administrateur, un gérant ou un directeur
-doit satisfaire à cette exigence.
+sonne domiciliée en Suisse. Cette personne doit être un administrateur,
+
+541
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, en vigueur
+depuis le 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+542 Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
+FF 2002 2949, 2004 3745).
+543 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+320
+
+Code des obligations
+
+220
+
+un gérant ou un directeur. Elle doit avoir accès à la liste des associés
+selon l’art. 837.544
 Art. 899
 2. Etendue
 et limitation
@@ -21947,48 +22262,56 @@ la raison sociale.
 3 La société répond des actes illicites commis dans la gestion des affai-
 
 res sociales par une personne autorisée à la gérer ou à la représenter.
-Art. 899a527
+Art. 899a545
 3. Contrat entre
 la société et son
 représentant
-
-526
 
 Si la société est représentée par la personne avec laquelle elle conclut
 un contrat, celui-ci doit être passé en la forme écrite. Cette exigence
 ne s’applique pas aux opérations courantes pour lesquelles la prestation de la société ne dépasse pas 1000 francs.
 
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-527 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007
-4791; FF 2002 2949, 2004 3745).
-
-318
-
-Code des obligations
-
-220
-
 Art. 900
-4. Signature528
+4. Signature546
 
 Les personnes autorisées à représenter la société signent en ajoutant
 leur signature à la raison sociale.
 Art. 901
 
-5. Inscription529
+5. Inscription547
 
 L’administration est tenue de communiquer au préposé au registre du
 commerce, en vue de leur inscription, les noms des personnes qui ont
-le droit de représenter la société, en produisant la copie certifiée conforme du document qui leur confère ce droit. Elles apposent leur
+le droit de représenter la société, en produisant la copie certifiée con-
+
+544
+
+Nouvelle teneur selon le ch. I 2 de la LF du 12 déc. 2014 sur la mise en oeuvre des
+recommandations du Groupe d’action financière, révisées en 2012, en vigueur depuis le
+1er juil. 2015 (RO 2015 1389; FF 2014 585).
+545 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007
+4791; FF 2002 2949, 2004 3745).
+546 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+547 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+321
+
+Code des obligations
+
+220
+
+forme du document qui leur confère ce droit. Elles apposent leur
 signature en présence du fonctionnaire préposé au registre ou la lui
 remettent dûment légalisée.
 Art. 902
-
 V. Obligations
 1. En général
 
@@ -22013,28 +22336,7 @@ verbaux du conseil et de l’assemblée générale, ainsi que des livres
 nécessaires et de la liste des associés; elle répond en outre de l’établissement du compte d’exploitation et du bilan annuel et de la remise de
 ces pièces à l’examen de l’organe de révision conformément à la loi,
 ainsi que de la communication à l’office du registre du commerce de
-l’admission et de la sortie d’associés.530
-
-528
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-529 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-530 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-319
-
-Code des obligations
-
-220
+l’admission et de la sortie d’associés.548
 Art. 903
 2. Avis obligatoire en cas
 d’insolvabilité
@@ -22058,6 +22360,19 @@ fait connaître la situation.
 4 Les sociétés ayant statué l’obligation d’effectuer des versements sup-
 
 plémentaires ne sont tenues d’informer le juge que si la perte constatée
+548
+
+322
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+Code des obligations
+
+220
+
 par le bilan n’est pas couverte dans les trois mois par des versements
 supplémentaires des associés.
 5 Le
@@ -22070,7 +22385,8 @@ de l’avoir social, telles que l’établissement d’un inventaire ou la dési
 6 Dans
 
 les sociétés d’assurance concessionnaires les créances des
-associés dérivant de contrats d’assurance sont assimilées à des créances ordinaires.
+associés dérivant de contrats d’assurance sont assimilées à des
+créances ordinaires.
 Art. 904
 
 VI. Restitution
@@ -22093,16 +22409,9 @@ Art. 905
 VII. Suspension
 et révocation
 
-320
-
 1 L’administration peut révoquer en tout temps les comités, gérants,
 
 directeurs, ainsi que tous fondés de procuration et mandataires désignés par elle.
-
-Code des obligations
-
-220
-
 2 De même, elle peut en tout temps suspendre dans l’exercice de leurs
 
 fonctions les fondés de procuration et mandataires désignés par l’assemblée générale; elle convoquera alors immédiatement cette dernière.
@@ -22110,15 +22419,28 @@ fonctions les fondés de procuration et mandataires désignés par l’assemblé
 
 réservée l’action en dommages-intérêts des personnes
 révoquées ou suspendues dans l’exercice de leurs fonctions.
-Art. 906531
+Art. 906549
 
 C. Organe de
 révision
 I. En général
+549
 
 1 Les dispositions du droit de la société anonyme concernant l’organe
 
 de révision sont applicables par analogie.
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+323
+
+Code des obligations
+
+220
+
 2 Peuvent exiger un contrôle ordinaire des comptes annuels par un
 
 organe de révision:
@@ -22135,7 +22457,7 @@ capital social;
 
 les associés responsables individuellement ou tenus d’effectuer des versements supplémentaires.
 
-Art. 907532
+Art. 907550
 II. Contrôle
 de la liste
 des associés
@@ -22144,40 +22466,21 @@ Si les associés d’une société sont individuellement responsables ou
 sont tenus d’effectuer des versements supplémentaires, l’organe de
 révision contrôle que la liste des associés est tenue à jour correctement. Si la société n’a pas d’organe de révision, l’administration fait
 contrôler la liste des associés par un réviseur agréé.
-Art. 908533
+Art. 908551
 
 D. Carences
 dans l’organisation de la société
 
 Les dispositions du droit de la société anonyme concernant les carences dans l’organisation de la société s’appliquent par analogie à la
 société coopérative.
-
-531
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-532 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-533 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-321
-
-Code des obligations
-
-220
-Art. 909 et 910534
+Art. 909 et 910552
 
 Chapitre VI: Dissolution de la société
 Art. 911
 A. Causes de
 dissolution
+
+550
 
 La société est dissoute:
 1.
@@ -22195,6 +22498,25 @@ par l’ouverture de la faillite;
 4.
 
 pour les autres motifs prévus par la loi.
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+551 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+552 Abrogés par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
+FF 2002 2949, 2004 3745).
+
+324
+
+Code des obligations
+
+220
 
 Art. 912
 B. Inscription sur
@@ -22227,23 +22549,8 @@ dent, celui-ci doit être affecté à des buts coopératifs ou d’utilité publ
 5 Si les statuts n’en disposent autrement, l’affectation est du ressort de
 
 l’assemblée générale.
-Art. 914535
+Art. 914553
 D. …
-
-534
-
-Abrogés par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
-FF 2002 2949, 2004 3745).
-535 Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet
-au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-
-322
-
-Code des obligations
-
-220
 
 Art. 915
 E. Reprise par
@@ -22262,8 +22569,19 @@ dissolution, et sa décision est inscrite sur le registre du commerce.
 
 et la raison sociale de la société doit être radiée.
 
+553
+
+Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet
+au 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
+
+325
+
+Code des obligations
+
+220
+
 Chapitre VII: Responsabilité
-Art. 916536
+Art. 916554
 A. Envers
 la société
 
@@ -22300,19 +22618,6 @@ solidairement.
 2 Le juge règle le recours de ces personnes les unes contre les autres
 
 en prenant en considération le degré de la faute de chacune.
-
-536
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-323
-
-Code des obligations
-
-220
 Art. 919
 D. Prescription
 
@@ -22326,6 +22631,20 @@ s’est produit.
 
 lois pénales à une prescription de plus longue durée, cette prescription
 s’applique à l’action civile.
+
+554
+
+326
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+Code des obligations
+
+220
+
 Art. 920
 E. Dans des
 sociétés de crédit
@@ -22368,13 +22687,6 @@ contrôler l’activité des sociétés fédérées.
 2 Ils peuvent conférer à l’administration commune le droit d’attaquer
 
 devant le juge les décisions prises isolément par les sociétés fédérées.
-
-324
-
-Code des obligations
-
-220
-
 Art. 925
 IV. Exclusion
 d’obligations
@@ -22390,20 +22702,27 @@ Art. 926
 
 canton, un district ou une commune a un intérêt public dans une
 société coopérative, les statuts de celle-ci peuvent lui conférer le droit
+
+327
+
+Code des obligations
+
+220
+
 de déléguer des représentants dans l’organe d’administration ou
-l’organe de révision.537
+l’organe de révision.555
 2 Les délégués d’une corporation de droit public ont les mêmes droits
 
 et obligations que ceux de la société.
 3 Les membres de l’organe d’administration et de révision délégués
 
 par une corporation de droit public ne peuvent être révoqués que par
-elle.538 La corporation répond pour ses délégués envers la société, les
+elle.556 La corporation répond pour ses délégués envers la société, les
 associés et les créanciers, sous réserve de recours selon le droit applicable de la Confédération ou du canton.
 
 Quatrième partie:
 Du registre du commerce, des raisons de commerce
-et de la comptabilité commerciale539
+et de la comptabilité commerciale557
 Titre trentième: Du registre du commerce
 Art. 927
 A. But et
@@ -22415,26 +22734,6 @@ I. En général
 3 Ils désignent les organes chargés de la tenue du registre ainsi qu’une
 
 autorité cantonale de surveillance.
-
-537
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-538 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-539 Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937
-(RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV
-à XXXIII, à la fin du CO.
-
-325
-
-Code des obligations
-
-220
 Art. 928
 II. Responsabilité
 
@@ -22442,22 +22741,45 @@ II. Responsabilité
 
 immédiate sont personnellement responsables du dommage causé par
 leur faute ou celle des employés nommés par eux.
-2 … 540
+2 … 558
 3 Les cantons sont tenus subsidiairement du dommage non réparé par
 
 les fonctionnaires responsables.
+
+555
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+556 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+557 Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937
+(RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV
+à XXXIII, à la fin du CO.
+558 Abrogé par le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des
+personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725;
+FF 2006 6635).
+
+328
+
+Code des obligations
+
+220
+
 Art. 929
 III. Ordonnances
-1. En général541
+1. En général559
 
 1 Le Conseil fédéral édicte des dispositions concernant l’organisation,
-
 la tenue et la surveillance du registre du commerce, ainsi que la procédure, la réquisition d’inscription, les pièces justificatives et leur examen, le contenu de l’inscription, les émoluments et les voies de
-recours.542
+recours.560
 2 Les émoluments doivent être proportionnés à l’importance économi-
 
 que de l’entreprise.
-Art. 929a543
+Art. 929a561
 2. Tenue informatisée du
 registre du
 commerce
@@ -22466,40 +22788,19 @@ commerce
 
 matisée du registre du commerce et l’échange électronique des données entre les autorités du registre du commerce. Il peut en particulier
 prescrire aux cantons la tenue informatisée du registre du commerce,
-l’acceptation de pièces justificatives produites sous forme électronique, la saisie électronique de pièces justificatives et la transmission de
-données sous forme électronique.
+l’acceptation de pièces justificatives produites sous forme électronique, la saisie électronique de pièces justificatives et la transmission
+de données sous forme électronique.
 2 Le Conseil fédéral règle les conditions auxquelles, le cas échéant, le
 
-dépôt électronique de réquisitions et de pièces justificatives aux offices du registre du commerce est admissible. Il peut édicter des dispositions sur la conservation des pièces justificatives et prescrire aux
-cantons l’établissement d’extraits certifiés conformes du registre du
-commerce sous forme électronique.
-
-540
-
-Abrogé par le ch. 10 de l’annexe à la LF du 19 déc. 2008 (Protection de l’adulte, droit des
-personnes et droit de la filiation), avec effet au 1er janv. 2013 (RO 2011 725;
-FF 2006 6635).
-541 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature
-électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-542 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-543 Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique,
-en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-
-326
-
-Code des obligations
-
-220
-
+dépôt électronique de réquisitions et de pièces justificatives aux offices du registre du commerce est admissible. Il peut édicter des
+dispositions sur la conservation des pièces justificatives et prescrire
+aux cantons l’établissement d’extraits certifiés conformes du registre
+du commerce sous forme électronique.
 Art. 930
 IV. Publicité
 
 Le registre du commerce est public; la publicité s’applique aux
 demandes d’inscription et aux pièces justificatives.
-Art. 931
 
 V. Feuille
 officielle du
@@ -22507,20 +22808,37 @@ commerce
 
 1 L’inscription sur le registre du commerce est publiée intégralement
 
+Art. 931
 et sans délai dans la Feuille officielle suisse du commerce, à moins que
 la loi ou une ordonnance ne dispose que la publication en sera faite
 partiellement ou par extrait.
 2 De même toutes les publications exigées par la loi sont faites dans la
 
 Feuille officielle suisse du commerce.
-2bis Le Conseil fédéral peut mettre à la disposition du public les infor-
 
-mations publiées dans la Feuille officielle suisse du commerce sous
-une autre forme.544
+559
+
+Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature
+électronique, en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+560 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+561 Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique,
+en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+
+329
+
+Code des obligations
+
+220
+
+2bis Le Conseil fédéral peut mettre à la disposition du public les informations publiées dans la Feuille officielle suisse du commerce sous
+une autre forme.562
 3 Le Conseil fédéral édicte les prescriptions relatives à l’organisation
 
 de la Feuille officielle suisse du commerce.
-Art. 931a545
+Art. 931a563
 B. Inscriptions
 I. Réquisition
 
@@ -22536,7 +22854,7 @@ représenter la personne morale par sa signature individuelle. Elle doit
 des signatures dûment légalisées.
 Art. 932
 II. Début des
-effets546
+effets564
 
 1 La date de l’inscription sur le registre du commerce est celle de la
 
@@ -22544,33 +22862,34 @@ mention faite sur le journal.
 2 L’inscription n’est opposable aux tiers que dès le jour ouvrable qui
 
 suit celui dont la date figure sur le numéro de la Feuille officielle
-544
-
-Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique,
-en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
-545 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007
-4791; FF 2002 2949, 2004 3745).
-546 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-327
-
-Code des obligations
-
-220
-
 suisse du commerce où est publiée l’inscription. Ce jour ouvrable est
 aussi le point de départ du délai qui commence à courir avec la publication de l’inscription.
 3 Demeurent réservées les dispositions spéciales de la loi aux termes
 
 desquelles l’inscription est immédiatement suivie d’effet à l’égard des
 tiers ou marque le point de départ d’un délai.
+
+562
+
+Introduit par le ch. 2 de l’annexe à la LF du 19 déc. 2003 sur la signature électronique,
+en vigueur depuis le 1er janv. 2005 (RO 2004 5085; FF 2001 5423).
+563 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008 (RO 2007
+4791; FF 2002 2949, 2004 3745).
+564 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+330
+
+Code des obligations
+
+220
+
 Art. 933
-III. Effets547
+III. Effets565
 
 1 Les tiers auxquels une inscription est devenue opposable ne peuvent
 
@@ -22579,7 +22898,7 @@ se prévaloir de ce qu’ils l’ont ignorée.
 
 peut être opposé aux tiers que s’il est établi que ces derniers en ont eu
 connaissance.
-Art. 934548
+Art. 934566
 IV. Inscription
 au registre
 du commerce
@@ -22610,32 +22929,31 @@ si leur siège principal était en Suisse, sous réserve des dérogations
 découlant de la législation étrangère. Pour ces succursales, il devra
 être désigné un fondé de procuration domicilié en Suisse chargé de les
 représenter.
-
-547
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-548 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-328
-
-Code des obligations
-
-220
-
 Art. 936
+
 3. Ordonnances
 d’exécution
 
 Le Conseil fédéral édicte les prescriptions particulières concernant
 l’inscription obligatoire sur le registre du commerce.
-Art. 936a549
 
+565
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+566 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+331
+
+Code des obligations
+
+220
+Art. 936a567
 4. Numéro
 d’identification
 des entreprises
@@ -22646,7 +22964,7 @@ tés en commandite, les sociétés de capitaux, les sociétés coopératives,
 les associations, les fondations, les succursales et les instituts de droit
 public inscrits au registre du commerce reçoivent un numéro en vertu
 de la loi fédérale du 18 juin 2010 sur le numéro d’identification des
-entreprises550.
+entreprises568.
 2 Le numéro d’identification des entreprises reste le même pendant
 
 toute l’existence du sujet, même en cas de transfert du siège, de transformation ou de modification du nom ou de la raison de commerce.
@@ -22655,11 +22973,11 @@ toute l’existence du sujet, même en cas de transfert du siège, de transforma
 que le numéro d’identification des entreprises figure, avec la raison de
 commerce, sur les lettres, les notes de commande et les factures.
 Art. 937
-V. Modifications551
+V. Modifications569
 
 Toute modification de faits inscrits sur le registre du commerce doit
 également être inscrite.
-Art. 938552
+Art. 938570
 
 VI. Radiation
 1. Devoir de
@@ -22669,31 +22987,21 @@ radiation
 Lorsqu’une industrie inscrite dans le registre du commerce cesse
 d’exister ou est cédée à un tiers, sa radiation du registre du commerce
 doit être requise par les anciens titulaires ou leurs héritiers.
+Art. 938a571
 
-549
-
-Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion (RO 2004 2617;
-FF 2000 3995). Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 18 juin 2010 sur
-le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011
-(RO 2010 4989; FF 2009 7093).
-550 RS 431.03
-551 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-552 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-329
-
-Code des obligations
-
-220
-Art. 938a553
 2. Radiation
 d’office
+
+567
+
+568
+569
+
+570
+
+571
+
+332
 
 1 Lorsqu’une
 
@@ -22702,12 +23010,34 @@ réalisables, le préposé au registre du commerce peut la radier du
 registre du commerce après une triple sommation publique demeurée
 sans résultat.
 
+Introduit par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion (RO 2004 2617;
+FF 2000 3995). Nouvelle teneur selon le ch. 1 de l'annexe à la LF du 18 juin 2010 sur
+le numéro d’identification des entreprises, en vigueur depuis le 1er janv. 2011
+(RO 2010 4989; FF 2009 7093).
+RS 431.03
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
+(RO 2007 4791; FF 2002 2949, 2004 3745).
+
+Code des obligations
+
+220
+
 2 Lorsqu’un associé ou un actionnaire, ou encore un créancier, fait
 
 valoir un intérêt au maintien de l’inscription, le juge tranche.
 3 Le Conseil fédéral règle les modalités.
 
-Art. 938b554
+Art. 938b572
 3. Organes et
 pouvoirs de
 représentation
@@ -22728,7 +23058,7 @@ VII. Faillite de
 sociétés
 commerciales et
 de sociétés
-coopératives555
+coopératives573
 
 1 Si la faillite d’une société commerciale ou d’une société coopérative
 
@@ -22741,28 +23071,6 @@ communication officielle de la révocation, être radiée au registre.
 
 registre, au vu de la communication officielle de la déclaration de
 faillite.
-
-553
-
-Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-554 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-555 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-330
-
-Code des obligations
-
-220
-
 Art. 940
 VIII. Obligations 1 Le préposé au registre du commerce doit vérifier si les conditions
 du préposé
@@ -22770,17 +23078,38 @@ légales requises pour l’inscription sont remplies.
 au registre du
 commerce
 2 Il recherche en particulier, lors de l’inscription de personnes morales,
-1. Contrôle556
+1. Contrôle574
 
 si les statuts ne dérogent pas à des dispositions légales de caractère
 impératif et s’ils contiennent les clauses exigées par la loi.
-Art. 941
 
+572
+
+Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
+(RO 2007 4791; FF 2002 2949, 2004 3745).
+573 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+574 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+333
+
+Code des obligations
+
+220
+Art. 941
 2. Avertissement
 et inscription
 d’office
 
 Le préposé au registre du commerce doit inviter les intéressés à requérir les inscriptions obligatoires et, au besoin, y procéder d’office.
+Art. 941a575
 
 3. Requête
 au juge ou à
@@ -22789,7 +23118,6 @@ surveillance
 
 1 En cas de carences dans l’organisation impérativement prescrite par
 
-Art. 941a557
 la loi d’une société, le préposé au registre du commerce requiert du
 juge qu’il prenne les mesures nécessaires.
 2 En cas de carences dans l’organisation impérativement prescrite par
@@ -22807,45 +23135,42 @@ IX. Inobservation des
 prescriptions
 1. Responsabilité
 pour le
-dommage558
+dommage576
 
 Celui qui, intentionnellement ou par négligence, ne procède pas à une
 inscription à laquelle il est tenu répond du dommage qui en résulte.
 
-556
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-557 Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations)
-(RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. I 3 de la LF du
-16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la
-société anonyme, de la société coopérative, du registre du commerce et des raisons de
-commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004
-3745).
-558 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-331
-
-Code des obligations
-
-220
-Art. 943
 2. Amendes
 d’ordre
 
 1 Lorsque la loi oblige les intéressés eux-mêmes à requérir une ins-
 
+Art. 943
 cription, l’autorité préposée au registre doit, en cas de contravention,
 frapper les contrevenants d’une amende d’ordre de 10 à 500 francs.
 2 La même amende est prononcée contre les administrateurs d’une
 
 société anonyme qui, malgré sommation, ne déposent pas au Bureau
 du registre du commerce le compte de profits et pertes et le bilan.
+
+575
+
+Introduit par le ch. 1 de l’annexe à la LF du 8 oct. 2004 (Droit des fondations)
+(RO 2005 4545; FF 2003 7425 7463). Nouvelle teneur selon le ch. I 3 de la LF du
+16 déc. 2005 (Droit de la société à responsabilité limitée; adaptation des droits de la
+société anonyme, de la société coopérative, du registre du commerce et des raisons de
+commerce), en vigueur depuis le 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004
+3745).
+576 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+334
+
+Code des obligations
+
+220
 
 Titre trente et unième: Des raisons de commerce
 Art. 944
@@ -22864,13 +23189,13 @@ Art. 945
 II. Entreprises
 individuelles
 1. Eléments
-essentiels 559
+essentiels 577
 
 1 Celui qui est seul à la tête d’une maison doit prendre comme élément
 
 essentiel de la raison de commerce son nom de famille avec ou sans
 prénoms.
-2 …560
+2 …578
 3 La raison de commerce ne doit pas comprendre d’adjonction pouvant
 
 faire présumer l’existence d’une société.
@@ -22886,24 +23211,24 @@ encore que ses nom et prénoms soient identiques avec ceux qui figurent dans la 
 2 En pareil cas, il est tenu d’apporter à son nom une adjonction qui
 
 distingue nettement sa raison de commerce de la raison déjà inscrite.
-559
+3 Demeurent réservés, à l’égard d’une raison individuelle inscrite dans
+
+un autre lieu, les droits dérivant des dispositions relatives à la concurrence déloyale.
+
+577
 
 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
 responsabilité limitée; adaptation des droits de la société anonyme, de la société
 coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
 1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-560 Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
+578 Abrogé par le ch. I de la LF du 4 oct. 1991, avec effet au 1er janv. 1992 (RO 1992 733;
 FF 1983 II 757).
 
-332
+335
 
 Code des obligations
 
 220
-
-3 Demeurent réservés, à l’égard d’une raison individuelle inscrite dans
-
-un autre lieu, les droits dérivant des dispositions relatives à la concurrence déloyale.
 Art. 947
 III. Raisons
 sociales
@@ -22945,33 +23270,37 @@ d’une société est exprimée par un rapport de parenté, aussi longtemps
 au moins qu’une parenté ou alliance existe encore entre deux associés
 indéfiniment responsables et que l’un d’eux porte le nom de famille
 figurant dans la raison de commerce.
-Art. 949561
-
-561
-
-Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
-adaptation des droits de la société anonyme, de la société coopérative, du registre du
-commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
-FF 2002 2949, 2004 3745).
-
-333
-
-Code des obligations
-
-220
-Art. 950562
+Art. 949579
+Art. 950580
 2. Société
 anonyme, société
 à responsabilité
 limitée et société
 coopérative
 
+579
+
 La société anonyme, la société à responsabilité limitée et la société
 coopérative peuvent, sous réserve des dispositions générales sur la
 formation des raisons de commerce, former librement leur raison de
 commerce. Celle-ci doit en désigner la forme juridique.
-Art. 951563
 
+Abrogé par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité limitée;
+adaptation des droits de la société anonyme, de la société coopérative, du registre du
+commerce et des raisons de commerce), avec effet au 1er janv. 2008 (RO 2007 4791;
+FF 2002 2949, 2004 3745).
+580 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+
+336
+
+Code des obligations
+
+220
+
+Art. 951581
 3. Droit exclusif
 à la raison de
 commerce
@@ -23009,30 +23338,11 @@ régissant la formation et l’usage d’une raison de commerce.
 ses prédécesseurs ou leurs héritiers, maintenir l’ancienne raison de
 commerce, en y apportant une adjonction exprimant qu’il en est le
 successeur.
-
-562
-
-Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-563 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-334
-
-Code des obligations
-
-220
-
 Art. 954
 VI. Changement
 de nom
 
 L’ancienne raison de commerce peut être maintenue si le nom du titulaire ou d’un associé y figurant a été changé de par la loi ou par décision de l’autorité compétente.
-Art. 954a564
 
 B. Obligation
 d’utiliser la
@@ -23041,7 +23351,28 @@ commerce et le
 nom
 
 1 La raison de commerce ou le nom inscrits au registre du commerce
-doivent figurer de manière complète et inchangée dans la correspondance, les bulletins de commande, les factures et les communications
+
+Art. 954a582
+doivent figurer de manière complète et inchangée dans la correspon-
+
+581
+
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+582 Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
+limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
+du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
+(RO 2007 4791; FF 2002 2949, 2004 3745).
+
+337
+
+Code des obligations
+
+220
+
+dance, les bulletins de commande, les factures et les communications
 de la société.
 2 L’utilisation
 
@@ -23050,7 +23381,7 @@ commerciaux, d’enseignes ou d’indications analogues est admissible.
 Art. 955
 
 C. Contrôle
-officiel565
+officiel583
 
 Le préposé au registre du commerce doit inviter d’office les intéressés
 à se conformer aux dispositions concernant la formation des raisons de
@@ -23058,7 +23389,7 @@ commerce.
 
 D. Protection
 des raisons
-de commerce566
+de commerce584
 
 1 Dès que la raison de commerce d’un particulier, d’une société com-
 
@@ -23071,28 +23402,7 @@ a l’usage exclusif.
 commerce peut demander au juge d’y mettre fin et, s’il y a faute,
 réclamer des dommages-intérêts.
 
-564
-
-Introduit par le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à responsabilité
-limitée; adaptation des droits de la société anonyme, de la société coopérative, du registre
-du commerce et des raisons de commerce), en vigueur depuis le 1er janv. 2008
-(RO 2007 4791; FF 2002 2949, 2004 3745).
-565 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-566 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
-responsabilité limitée; adaptation des droits de la société anonyme, de la société
-coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
-1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
-
-335
-
-Code des obligations
-
-220
-
-Titre trente-deuxième:567 De la comptabilité commerciale et
+Titre trente-deuxième:585 De la comptabilité commerciale et
 de la présentation
 des comptes
 Chapitre I Dispositions générales
@@ -23102,6 +23412,8 @@ de tenir une
 comptabilité et
 de présenter
 des comptes
+
+583
 
 1 Doivent tenir une comptabilité et présenter des comptes conformé-
 
@@ -23116,9 +23428,27 @@ du dernier exercice;
 
 les personnes morales.
 
-2 Les entreprises suivantes ne tiennent qu’une comptabilité des recet-
+Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+584 Nouvelle teneur selon le ch. I 3 de la LF du 16 déc. 2005 (Droit de la société à
+responsabilité limitée; adaptation des droits de la société anonyme, de la société
+coopérative, du registre du commerce et des raisons de commerce), en vigueur depuis le
+1er janv. 2008 (RO 2007 4791; FF 2002 2949, 2004 3745).
+585 Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
+depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407). Voir aussi les disp. trans. à la fin
+du texte.
 
-tes et des dépenses ainsi que du patrimoine:
+338
+
+Code des obligations
+
+220
+
+2 Les entreprises suivantes ne tiennent qu’une comptabilité des re-
+
+cettes et des dépenses ainsi que du patrimoine:
 1.
 
 les entreprises individuelles et les sociétés de personnes qui
@@ -23132,7 +23462,7 @@ requérir leur inscription au registre du commerce;
 
 3.
 
-les fondations dispensées de l’obligation de désigner un organe de révision en vertu de l’art. 83b, al. 2, CC568.
+les fondations dispensées de l’obligation de désigner un organe de révision en vertu de l’art. 83b, al. 2, CC586.
 
 3 Le principe de régularité de la comptabilité s’applique par analogie
 
@@ -23147,9 +23477,6 @@ l’entreprise (situation économique).
 2 La comptabilité est tenue conformément au principe de régularité,
 
 qui comprend notamment:
-
-567
-
 1.
 
 l’enregistrement intégral, fidèle et systématique des transactions et des autres faits nécessaires au sens de l’al. 1;
@@ -23161,17 +23488,6 @@ la justification de chaque enregistrement par une pièce comptable;
 3.
 
 la clarté;
-
-Nouvelle teneur selon le ch. I 2 de la LF du 23 déc. 2011 (Droit comptable), en vigueur
-depuis le 1er janv. 2013 (RO 2012 6679; FF 2008 1407). Voir aussi les disp. trans. à la fin
-du texte.
-568 RS 210
-
-336
-
-Code des obligations
-
-220
 
 4.
 
@@ -23199,10 +23515,20 @@ Art. 958
 C. Présentation
 des comptes
 I. But et contenu
+586
 
 1 Les comptes doivent présenter la situation économique de l’entre-
 
 prise de façon qu’un tiers puisse s’en faire une opinion fondée.
+
+RS 210
+
+339
+
+Code des obligations
+
+220
+
 2 Les comptes sont présentés dans le rapport de gestion. Ce dernier
 
 contient les comptes annuels individuels (comptes annuels) qui se
@@ -23234,12 +23560,6 @@ l’activité.
 
 influence sur la situation économique de l’entreprise sont commentées
 dans l’annexe aux comptes annuels.
-
-337
-
-Code des obligations
-
-220
 Art. 958b
 2. Principes de
 la délimitation
@@ -23248,9 +23568,9 @@ du rattachement
 des charges
 aux produits
 
-1 Les charges et les produits sont présentés conformément aux princi-
+1 Les charges et les produits sont présentés conformément aux prin-
 
-pes de la délimitation périodique et du rattachement des charges aux
+cipes de la délimitation périodique et du rattachement des charges aux
 produits.
 2 Si les produits nets des ventes des biens et des prestations de services
 
@@ -23260,6 +23580,8 @@ d’établir une comptabilité de dépenses et de recettes.
 Art. 958c
 III. Principe de
 régularité
+
+340
 
 1 L’établissement régulier des comptes est régi en particulier par les
 
@@ -23283,6 +23605,10 @@ l’importance relative;
 5.
 
 la prudence;
+
+Code des obligations
+
+220
 
 6.
 
@@ -23319,12 +23645,6 @@ sont pas établis dans la monnaie nationale, les contre-valeurs en monnaie natio
 utilisés sont mentionnés et éventuellement commentés dans l’annexe.
 4 Les comptes sont établis dans une langue nationale ou en anglais.
 
-338
-
-Code des obligations
-
-220
-
 Art. 958e
 D. Publication et
 consultation
@@ -23359,6 +23679,12 @@ partir de la fin de l’exercice.
 2 Un exemplaire imprimé et signé du rapport de gestion et du rapport
 
 de révision sont conservés.
+341
+
+Code des obligations
+
+220
+
 3 Les livres et les pièces comptables peuvent être conservés sur sup-
 
 port papier, sur support électronique ou sous toute forme équivalente,
@@ -23391,12 +23717,6 @@ degré de fiabilité suffisant. Aucun autre élément du patrimoine ne peut
 semblablement réalisés au cours des douze mois suivant la date du
 bilan, dans le cycle normal des affaires ou d’une autre manière. Tous
 les autres actifs sont classés dans l’actif immobilisé.
-339
-
-Code des obligations
-
-220
-
 4 Le passif comprend les capitaux étrangers et les capitaux propres.
 5 Les capitaux étrangers comprennent les dettes qui résultent de faits
 
@@ -23421,15 +23741,26 @@ comporte au moins les postes ci-après, indiqués séparément et selon la
 structure suivante:
 1.
 
+342
+
 actif circulant:
 a. trésorerie et actifs cotés en bourse détenus à court terme,
-b. créances résultant de la vente de biens et de prestations de
-services,
-c. autres créances à court terme,
-d. stocks et prestations de services non facturées,
-e. actifs de régularisation;
+
+Code des obligations
+
+220
+b.
+c.
+d.
+e.
 
 2.
+
+créances résultant de la vente de biens et de prestations de
+services,
+autres créances à court terme,
+stocks et prestations de services non facturées,
+actifs de régularisation;
 
 actif immobilisé:
 a. immobilisations financières,
@@ -23442,9 +23773,6 @@ e. capital social ou capital de la fondation non libéré.
 
 comporte au moins les postes ci-après, indiqués séparément et selon la
 structure suivante:
-
-340
-
 1.
 
 capitaux étrangers à court terme:
@@ -23458,17 +23786,10 @@ d. passifs de régularisation;
 
 capitaux étrangers à long terme:
 a. dettes à long terme portant intérêt,
-
-Code des obligations
-
-220
-b.
-c.
+b. autres dettes à long terme,
+c. provisions et postes analogues prévus par la loi;
 
 3.
-
-autres dettes à long terme,
-provisions et postes analogues prévus par la loi;
 
 capitaux propres:
 a. capital social ou capital de la fondation, le cas échéant
@@ -23476,7 +23797,8 @@ ventilé par catégories de droits de participation,
 b. réserve légale issue du capital,
 c. réserve légale issue du bénéfice,
 d. réserves facultatives issues du bénéfice ou pertes cumulées, en diminution des capitaux propres,
-e. propres parts du capital, en diminution des capitaux propres.
+e. propres parts du capital, en diminution des capitaux
+propres.
 
 3 Le bilan ou l’annexe font apparaître d’autres postes si ceux-ci sont
 
@@ -23486,7 +23808,13 @@ importants pour l’évaluation du patrimoine ou de la situation financière par
 directes et indirectes, envers les organes et envers les sociétés dans
 lesquelles l’entreprise détient une participation directe ou indirecte
 sont présentées séparément dans le bilan ou dans l’annexe.
+343
+
+Code des obligations
+
+220
 Art. 959b
+
 1 Le compte de résultat reflète les résultats de l’entreprise durant
 B. Compte de
 résultat; structure
@@ -23539,13 +23867,7 @@ charges et produits hors exploitation;
 charges et produits exceptionnels, uniques ou hors période;
 
 10. impôts directs;
-341
-
-Code des obligations
-
-220
 11. bénéfice ou perte de l’exercice.
-
 3 Le compte de résultat par fonction comporte au moins les postes
 
 ci-après, indiqués séparément et selon la structure suivante:
@@ -23589,6 +23911,12 @@ l’affectation des charges par fonction, les charges de personnel ainsi
 que les amortissements et corrections de valeur sur les postes de l’actif
 immobilisé doivent être indiqués séparément dans l’annexe.
 
+344
+
+Code des obligations
+
+220
+
 5 Le compte de résultat ou l’annexe font apparaître d’autres postes si
 
 ceux-ci sont importants pour l’évaluation des résultats par des tiers ou
@@ -23623,14 +23951,8 @@ comporte également les indications suivantes, à moins
 qu’elles ne ressortent directement du bilan ou du compte de résultat:
 1.
 
-342
-
 la raison de commerce ou le nom, la forme juridique et le
 siège de l’entreprise;
-
-Code des obligations
-
-220
 
 2.
 
@@ -23668,7 +23990,11 @@ les dettes envers des institutions de prévoyance;
 8.
 
 le montant total des sûretés constituées en faveur de tiers;
+345
 
+Code des obligations
+
+220
 9.
 
 le montant total des actifs engagés en garantie des dettes de
@@ -23689,15 +24015,7 @@ son mandat, les raisons de ce retrait.
 
 tenues d’établir une annexe si elles ne sont pas soumises aux dispositions régissant l’établissement des comptes des grandes entreprises. Si
 les dispositions sur la structure minimale du bilan et du compte de
-résultat requièrent des informations supplémentaires et que l’entre-
-
-343
-
-Code des obligations
-
-220
-
-prise n’établit pas d’annexe, elle fournit directement les informations
+résultat requièrent des informations supplémentaires et que l’entreprise n’établit pas d’annexe, elle fournit directement les informations
 requises dans le bilan ou dans le compte de résultat.
 4 Les
 
@@ -23724,9 +24042,16 @@ Art. 960a
 II. Actifs
 1. En général
 
+346
+
 1 Lors de sa première comptabilisation, un actif est évalué au plus à
 
 son coût d’acquisition ou à son coût de revient.
+
+Code des obligations
+
+220
+
 2 Lors des évaluations subséquentes, la valeur de l’actif ne peut être
 
 supérieure à son coût d’acquisition ou à son coût de revient. Les
@@ -23749,22 +24074,16 @@ Art. 960b
 un prix courant
 observable
 
-344
-
 1 Lors des évaluations subséquentes, les actifs cotés en bourse ou
 
 ayant un autre prix courant observable sur un marché actif peuvent
 être évalués au cours du jour ou au prix courant à la date du bilan,
 même si ce cours est supérieur à la valeur nominale ou au coût
 d’acquisition. L’entreprise qui fait usage de ce droit évalue tous les
-actifs du même poste du bilan qui sont liés à un prix courant observable au cours du jour ou au prix courant à la date du bilan. Elle indique
-
-Code des obligations
-
-220
-
-ce choix dans l’annexe. La valeur totale des actifs ayant un prix courant observable fait apparaître séparément la valeur des titres et celle
-des autres actifs.
+actifs du même poste du bilan qui sont liés à un prix courant observable au cours du jour ou au prix courant à la date du bilan. Elle
+indique ce choix dans l’annexe. La valeur totale des actifs ayant un
+prix courant observable fait apparaître séparément la valeur des titres
+et celle des autres actifs.
 2 Lorsque des actifs sont évalués au cours du jour ou au prix courant à
 
 la date du bilan, une correction de valeur peut être constituée à charge
@@ -23788,6 +24107,12 @@ inférieure au coût d’acquisition ou au coût de revient.
 2 Par stocks, on entend les matières premières, les produits en cours de
 
 fabrication, les produits finis et les marchandises.
+
+347
+
+Code des obligations
+
+220
 Art. 960d
 4. Actif
 immobilisé
@@ -23827,11 +24152,6 @@ remise en état des immobilisations corporelles;
 
 restructurations;
 
-345
-
-Code des obligations
-
-220
 4.
 
 mesures prises pour assurer la prospérité de l’entreprise à long
@@ -23850,6 +24170,8 @@ concernant
 le rapport de
 gestion
 
+348
+
 Les entreprises que la loi soumet au contrôle ordinaire ont les obligations suivantes:
 1.
 
@@ -23864,6 +24186,10 @@ annuels;
 3.
 
 rédiger un rapport annuel.
+
+Code des obligations
+
+220
 
 Art. 961a
 B. Mentions
@@ -23902,8 +24228,6 @@ la fin de l’exercice; il souligne les aspects qui n’apparaissent pas dans
 les comptes annuels.
 2 Le rapport annuel précise en particulier les éléments suivants:
 
-346
-
 1.
 
 la moyenne annuelle des emplois à plein temps;
@@ -23911,10 +24235,6 @@ la moyenne annuelle des emplois à plein temps;
 2.
 
 la réalisation d’une évaluation des risques;
-
-Code des obligations
-
-220
 
 3.
 
@@ -23944,9 +24264,7 @@ consolidés
 
 peut renoncer aux mentions supplémentaires dans
 l’annexe aux comptes annuels, au tableau des flux de trésorerie et au
-rapport annuel lorsqu’elle-même ou une personne morale qui la
-contrôle établit des comptes consolidés conformément à une norme
-reconnue.
+rapport annuel lorsqu’elle-même ou une personne morale qui la contrôle établit des comptes consolidés conformément à une norme reconnue.
 
 2 Les personnes suivantes peuvent exiger des comptes établis confor-
 
@@ -23956,6 +24274,11 @@ mément au présent chapitre:
 les associés, s’ils représentent ensemble au moins 10 % du
 capital social;
 
+349
+
+Code des obligations
+
+220
 2.
 
 10 % des membres de la société coopérative ou 20 % des
@@ -23994,12 +24317,6 @@ les fondations, lorsque la loi les soumet au contrôle ordinaire.
 
 personnes suivantes peuvent en outre exiger l’établissement
 d’états financiers selon une norme reconnue:
-
-347
-
-Code des obligations
-
-220
 1.
 
 les associés, s’ils représentent ensemble au moins 20 % du
@@ -24029,10 +24346,16 @@ B. Normes
 comptables
 reconnues
 
+350
+
 1 Si
 
 les états financiers sont dressés selon une norme comptable
 reconnue, ils indiquent laquelle.
+
+Code des obligations
+
+220
 
 2 La norme reconnue qui a été choisie est appliquée dans son intégra-
 
@@ -24062,14 +24385,8 @@ consolidés) portant sur l’ensemble des entreprises qu’elle contrôle.
 satisfait à l’une des conditions suivantes:
 1.
 
-348
-
 elle dispose directement ou indirectement de la majorité des
 voix au sein de l’organe suprême;
-
-Code des obligations
-
-220
 
 2.
 
@@ -24085,7 +24402,7 @@ de l’acte de fondation, d’un contrat ou d’instruments analogues.
 3 La
 
 norme comptable reconnue conformément à l’art. 963b peut
-déterminer les entreprises dont les comptes sont consolidés.569
+déterminer les entreprises dont les comptes sont consolidés.587
 
 4 Les associations, les fondations et les sociétés coopératives peuvent
 
@@ -24095,9 +24412,21 @@ autre manière et prouve qu’elle les contrôle effectivement.
 Art. 963a
 B. Libération
 
-1 Une personne morale est libérée de l’obligation de dresser des comp-
+1 Une
 
-tes consolidés si elle satisfait à l’une des conditions suivantes:
+personne morale est libérée de l’obligation de dresser des
+comptes consolidés si elle satisfait à l’une des conditions suivantes:
+
+587
+
+Erratum de la Commission de rédaction de l’Ass. féd. du 7 mai 2013,
+publié le 28 mai 2013 (RO 2013 1489).
+
+351
+
+Code des obligations
+
+220
 1.
 
 au cours de deux exercices successifs, la personne morale et
@@ -24119,9 +24448,6 @@ elle a transféré l’obligation de dresser des comptes consolidés
 2 La personne morale reste néanmoins tenue d’établir des comptes
 
 consolidés si elle satisfait à l’une des conditions suivantes:
-
-569
-
 1.
 
 cette opération est nécessaire pour garantir une appréciation
@@ -24130,21 +24456,14 @@ fiable de sa situation économique;
 2.
 
 des associés représentant au moins 20 % du capital social,
-10 % des membres de la société coopérative, 10 % des membres de l’association l’exigent;
+10 % des membres de la société coopérative, 10 % des
+membres de l’association l’exigent;
 
 3.
 
 un associé ou un membre de l’association répondant personnellement des dettes de l’entreprise ou soumis à une obligation
 de faire des versements supplémentaires l’exige;
 
-Erratum de la Commission de rédaction de l’Ass. féd. du 7 mai 2013,
-publié le 28 mai 2013 (RO 2013 1489).
-
-349
-
-Code des obligations
-
-220
 4.
 
 l’autorité de surveillance de la fondation l’exige.
@@ -24180,7 +24499,13 @@ les fondations, lorsque la loi les soumet au contrôle ordinaire.
 
 cipe de régularité. Dans l’annexe aux comptes consolidés, l’entreprise
 mentionne les règles d’évaluation appliquées. Lorsqu’elle s’en écarte,
-elle l’indique dans l’annexe et fournit d’une autre manière les indications rendant compte de l’état du patrimoine, de la situation financière
+elle l’indique dans l’annexe et fournit d’une autre manière les indica352
+
+Code des obligations
+
+220
+
+tions rendant compte de l’état du patrimoine, de la situation financière
 et des résultats du groupe.
 4 Dans les cas suivants, l’entreprise reste tenue d’établir des comptes
 
@@ -24199,20 +24524,9 @@ un associé ou un membre de l’association qui répond personnellement des dett
 
 l’autorité de surveillance de la fondation l’exige.
 
-Art. 964570
+Art. 964588
 
-570
-
-350
-
-Abrogé par le ch. I de la LF du 22 déc. 1999, avec effet au 1er juin 2002 (RO 2002 949;
-FF 1999 4753).
-
-Code des obligations
-
-220
-
-Cinquième partie: Des papiers-valeurs571
+Cinquième partie: Des papiers-valeurs589
 Titre trente-troisième:
 Des titres nominatifs, au porteur ou à ordre
 Chapitre premier: Dispositions générales
@@ -24244,6 +24558,21 @@ ordinaire
 
 que autre droit réel, il faut dans tous les cas le transfert de possession
 du titre.
+
+588
+
+Abrogé par le ch. I de la LF du 22 déc. 1999, avec effet au 1er juin 2002 (RO 2002 949;
+FF 1999 4753).
+589 Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937
+(RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à
+XXXIII, à la fin du CO.
+
+353
+
+Code des obligations
+
+220
+
 2 Il faut en plus pour les titres à ordre un endossement, et pour les
 
 titres nominatifs une déclaration écrite, qui ne sera pas nécessairement
@@ -24261,30 +24590,18 @@ change.
 2 L’endossement complet, avec remise du titre, constitue une forme
 
 suffisante du transfert.
-
-571
-
-Nouvelle teneur selon la LF du 18 déc. 1936, en vigueur depuis le 1er juil. 1937
-(RO 53 185; FF 1928 I 233, 1932 I 217). Voir les disp. fin. et trans. des tit. XXIV à
-XXXIII, à la fin du CO.
-
-351
-
-Code des obligations
-
-220
 Art. 969
 2. Effets
 
 Les droits de l’endosseur sont, pour tous les papiers-valeurs transmissibles, transférés à l’acquéreur par l’endossement et la remise du titre,
 à moins que l’objet ou la nature de ce dernier ne fasse présumer qu’il
 en est autrement.
-Art. 970
 
 D. Conversion
 
 1 Un titre nominatif ou un titre à ordre ne peut être converti valable-
 
+Art. 970
 ment en un titre au porteur qu’avec l’assentiment de tous ceux auxquels il confère des droits et impose des obligations. Cet assentiment
 doit être mentionné sur le titre même.
 2 La même règle est applicable à la conversion d’un titre au porteur en
@@ -24310,21 +24627,22 @@ défaut du titre, ou requérir la création d’un nouveau titre.
 2 La procédure d’annulation et ses effets sont d’ailleurs régis par les
 
 dispositions applicables aux diverses catégories de papiers-valeurs.
-Art. 973
-F. Dispositions
-spéciales
 
-352
-
-Demeurent réservées les règles spéciales concernant les divers
-papiers-valeurs, notamment les effets de change, les chèques et les
-titres de gage.
+354
 
 Code des obligations
 
 220
 
-Art. 973a572
+Art. 973
+F. Dispositions
+spéciales
+
+Demeurent réservées les règles spéciales concernant les divers
+papiers-valeurs, notamment les effets de change, les chèques et les
+titres de gage.
+Art. 973a590
+
 G. Dépôt
 collectif,
 certificat global
@@ -24348,7 +24666,7 @@ nombre des titres déposés.
 
 déposants, exiger en tout temps la remise de papiers-valeurs à charge
 du dépôt collectif à hauteur de sa quote-part.
-Art. 973b573
+Art. 973b591
 II. Certificat
 global
 
@@ -24362,7 +24680,7 @@ le prévoient ou que les déposants aient donné leur consentement.
 papiers-valeurs qu’il remplace. Il appartient en copropriété aux propriétaires des titres qu’il remplace à proportion de leurs quote-parts
 respectives. L’art. 973a, al. 2, est applicable par analogie aux droits
 des copropriétaires.
-Art. 973c574
+Art. 973c592
 III. Droitsvaleurs
 
 1 Le débiteur peut émettre des droits ayant la même fonction que des
@@ -24372,6 +24690,22 @@ papiers-valeurs fongibles ou des certificats globaux conservés par un
 même dépositaire, pour autant que les conditions de l’émission ou les
 statuts de l’émetteur le prévoient ou que les déposants aient donné leur
 consentement.
+
+590
+
+Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés,
+en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+591 Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés,
+en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+592 Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés,
+en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
+
+355
+
+Code des obligations
+
+220
+
 2 Le débiteur inscrit dans un registre le nombre et la valeur nominale
 
 des droits-valeurs émis ainsi que leurs créanciers. Ce registre n’est pas
@@ -24380,21 +24714,6 @@ public.
 
 droits-valeurs sont créés par l’inscription dans le registre et
 n’existent que dans la mesure de cette inscription.
-
-572
-
-Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés,
-en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-573 Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés,
-en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-574 Introduit par le ch. 3 de l'annexe à la LF du 3 oct. 2008 sur les titres intermédiés,
-en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
-
-353
-
-Code des obligations
-
-220
 
 4 Le transfert des droits-valeurs exige une cession écrite. Leur nantis-
 
@@ -24446,7 +24765,7 @@ de payer valablement, même sans présentation et sans annulation du
 titre, quand le créancier a déclaré dans un acte authentique ou dûment
 légalisé que titre et dette sont éteints.
 
-354
+356
 
 Code des obligations
 
@@ -24496,25 +24815,25 @@ soient fournies pour le montant de ces coupons.
 Art. 981
 C. Annulation
 I. En général
-1. Requête575
+1. Requête593
 
 1 L’annulation des titres au porteur, tels qu’actions, obligations, bons
 
 de jouissance, feuilles de coupons, talons pour le renouvellement des
 feuilles de coupons, mais à l’exclusion des coupons isolés, est prononcée par le juge à la requête de l’ayant droit.
-2 …576
+2 …594
 3 Le requérant doit rendre plausible qu’il a possédé le titre et qu’il l’a
 
 perdu.
 
-575
+593
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, en vigueur
 depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
-576 Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au
+594 Abrogé par le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, avec effet au
 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 
-355
+357
 
 Code des obligations
 
@@ -24546,10 +24865,12 @@ compter de la première publication.
 4. Mode de
 publication
 
-1 La sommation de produire le titre est publiée trois fois dans la Feuil-
+1 La
 
 Art. 984
-le officielle suisse du commerce.
+sommation de produire le titre est publiée trois fois dans la
+Feuille officielle suisse du commerce.
+
 2 Le juge peut exceptionnellement prescrire telles autres mesures de
 
 publicité qui lui paraîtraient utiles.
@@ -24581,7 +24902,7 @@ que l’annulation est prononcée, le requérant peut demander
 qu’un nouveau titre lui soit remis à ses frais ou que le paiement de la
 dette exigible lui soit fait.
 
-356
+358
 
 Code des obligations
 
@@ -24607,7 +24928,7 @@ de banque, etc.
 
 Ne peuvent être l’objet d’une demande d’annulation les billets de banque de même que les autres titres au porteur émis en nombre considérable pour une somme fixe, payables à vue et destinés à remplacer le
 numéraire.
-Art. 989577
+Art. 989595
 
 D. Cédule
 hypothécaire
@@ -24626,12 +24947,13 @@ I. De la création et de la forme de la lettre de change
 Art. 991
 1. Enonciations
 
-577
+595
 
 La lettre de change contient:
 1.
 
-la dénomination de lettre de change insérée dans le texte même du titre et exprimée dans la langue employée pour la
+la dénomination de lettre de change insérée dans le texte
+même du titre et exprimée dans la langue employée pour la
 rédaction de ce titre;
 
 2.
@@ -24646,7 +24968,7 @@ Nouvelle teneur selon le ch. II 2 de la LF du 11 déc. 2009 (Cédule hypothécai
 registre et droits réels), en vigueur depuis le 1er janv. 2012 (RO 2011 4637;
 FF 2007 5015).
 
-357
+359
 
 Code des obligations
 
@@ -24719,7 +25041,7 @@ indication, la clause est réputée non écrite.
 
 autre date n’est pas indiquée.
 
-358
+360
 
 Code des obligations
 
@@ -24744,8 +25066,9 @@ de s’obliger
 
 Si la lettre de change porte des signatures de personnes incapables de
 s’obliger par lettre de change, des signatures fausses ou des signatures
-de personnes imaginaires, ou des signatures qui, pour toute autre raison, ne sauraient obliger les personnes qui ont signé la lettre de change, ou au nom desquelles elle a été signée, les obligations des autres
-signataires n’en sont pas moins valables.
+de personnes imaginaires, ou des signatures qui, pour toute autre raison, ne sauraient obliger les personnes qui ont signé la lettre de
+change, ou au nom desquelles elle a été signée, les obligations des
+autres signataires n’en sont pas moins valables.
 Art. 998
 
 8. Signature sans
@@ -24770,7 +25093,7 @@ peut pas être opposée au porteur, à moins qu’il n’ait acquis la lettre de
 change de mauvaise foi ou que, en l’acquérant, il n’ait commis une
 faute lourde.
 
-359
+361
 
 Code des obligations
 
@@ -24839,7 +25162,7 @@ b. Garanties
 1 L’endosseur est, sauf clause contraire, garant de l’acceptation et du
 
 paiement.
-360
+362
 
 Code des obligations
 
@@ -24896,7 +25219,7 @@ le porteur peut exercer tous les droits dérivant de la lettre de change,
 mais un endossement fait par lui ne vaut que comme un endossement
 à titre de procuration.
 
-361
+363
 
 Code des obligations
 
@@ -24962,7 +25285,7 @@ lettres de change tées à l’acceptation dans le délai d’un an à partir de
 de vue
 3 Ces délais peuvent être abrégés par les endosseurs.
 
-362
+364
 
 Code des obligations
 
@@ -25033,7 +25356,7 @@ a. En général
 l’acceptation le tiré s’oblige à payer la lettre de change à
 l’échéance.
 
-363
+365
 
 Code des obligations
 
@@ -25095,7 +25418,7 @@ garantie serait nulle pour toute cause autre qu’un vice de forme.
 droits résultant de la lettre de change contre le garanti et contre ceux
 qui sont tenus envers ce dernier en vertu de la lettre de change.
 
-364
+366
 
 Code des obligations
 
@@ -25161,7 +25484,7 @@ effectifs.
 
 5 L’expression «demi-mois» indique un délai de quinze jours.
 
-365
+367
 
 Code des obligations
 
@@ -25182,9 +25505,10 @@ paiement et l’échéance est fixée en conséquence.
 3 Les délais de présentation des lettres de change sont calculés con-
 
 formément aux règles de l’alinéa précédent.
-4 Ces règles ne sont pas applicables si une clause de la lettre de chan-
+4 Ces
 
-ge, ou même les simples énonciations du titre, indiquent que l’intention a été d’adopter des règles différentes.
+règles ne sont pas applicables si une clause de la lettre de
+change, ou même les simples énonciations du titre, indiquent que l’intention a été d’adopter des règles différentes.
 
 VI. Du paiement
 Art. 1028
@@ -25198,7 +25522,7 @@ soit le jour où elle est payable, soit l’un des deux jours ouvrables qui
 suivent.
 2 La présentation d’une lettre de change à une chambre de compen-
 
-sation reconnue par la Banque nationale suisse équivaut à une présentation au paiement.578
+sation reconnue par la Banque nationale suisse équivaut à une présentation au paiement.596
 Art. 1029
 2. Quittance.
 Paiement partiel
@@ -25216,9 +25540,9 @@ anticipé
 et paiement
 à l’échéance
 
-578
+596
 
-366
+368
 
 1 Le porteur d’une lettre de change ne peut être contraint d’en recevoir
 
@@ -25270,7 +25594,7 @@ montant en dépôt à l’autorité compétente, aux frais, risques et périls
 du porteur.
 
 VII. Des recours faute d’acceptation et faute de paiement
-Art. 1033579
+Art. 1033597
 1. Recours
 du porteur
 
@@ -25281,14 +25605,14 @@ si le paiement n’a pas eu lieu;
 même avant l’échéance:
 1.
 
-579
+597
 
 s’il y a eu refus, total ou partiel, d’acceptation;
 
 Dans le texte allemand, cet article compte deux alinéas. L’al. 2 commence à «même avant
 l’échéance».
 
-367
+369
 
 Code des obligations
 
@@ -25347,7 +25671,7 @@ c. Enonciations
 
 Art. 1036
 
-368
+370
 
 1.
 
@@ -25440,7 +25764,7 @@ fait;
 la personne ou la raison de commerce désignée pour payer, si
 elle n’est pas identique avec le tiré;
 
-369
+371
 
 Code des obligations
 
@@ -25498,7 +25822,7 @@ Art. 1043
 4. Clause «sans
 protêt»
 
-370
+372
 
 1 Le tireur, un endosseur ou un avaliseur peut, par la clause «retour
 
@@ -25579,7 +25903,7 @@ Celui qui a remboursé la lettre de change peut réclamer à ses garants:
 
 la somme intégrale qu’il a payée;
 
-371
+373
 
 Code des obligations
 
@@ -25651,7 +25975,7 @@ pour la présentation au paiement en cas de clause de retour sans frais,
 le porteur est déchu de ses droits contre les endosseurs, contre le tireur
 et contre les autres obligés, à l’exception de l’accepteur.
 
-372
+374
 
 Code des obligations
 
@@ -25713,7 +26037,7 @@ requis par la loi pour la conservation des droits dérivant du titre.
 aussi contre le tiré, contre le domiciliataire et contre la personne ou la
 raison de commerce pour le compte de laquelle la lettre a été tirée.
 
-373
+375
 
 Code des obligations
 
@@ -25764,7 +26088,7 @@ a. Conditions.
 Situation du
 porteur
 
-374
+376
 
 1 L’acceptation par intervention peut avoir lieu dans tous les cas où
 
@@ -25834,7 +26158,7 @@ doit présenter la lettre à toutes ces personnes et faire dresser, s’il y a
 lieu, un protêt faute de paiement au plus tard le lendemain du dernier
 jour admis pour la confection du protêt.
 
-375
+377
 
 Code des obligations
 
@@ -25890,7 +26214,7 @@ a. Droit
 à plusieurs
 exemplaires
 
-376
+378
 
 1 La lettre de change peut être tirée en plusieurs exemplaires identi-
 
@@ -25967,7 +26291,7 @@ de l’original
 
 de remettre ledit titre au porteur légitime de la copie.
 
-377
+379
 
 Code des obligations
 
@@ -26019,7 +26343,7 @@ duquel l’acte interruptif a été fait.
 
 même durée commence à courir.
 
-378
+380
 
 Code des obligations
 
@@ -26032,7 +26356,7 @@ provisionnelles
 
 1 Celui qui est dessaisi sans sa volonté d’une lettre de change peut
 
-requérir du juge une ordonnance interdisant au tiré de payer le titre.580
+requérir du juge une ordonnance interdisant au tiré de payer le titre.598
 2 Dans cette ordonnance, le juge autorise le tiré à consigner, lors de
 
 l’échéance, le montant de la lettre de change et il désigne le lieu de la
@@ -26079,12 +26403,12 @@ et d’une année au plus.
 la première sommation a été publiée et, à l’égard des titres non échus,
 dès l’échéance.
 
-580
+598
 
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 24 mars 2000 sur les fors, en vigueur
 depuis le 1er janv. 2001 (RO 2000 2355; FF 1999 2591).
 
-379
+381
 
 Code des obligations
 
@@ -26134,13 +26458,13 @@ Art. 1081
 1. Délais
 a. Jours fériés
 
-581
+599
 
-380
+382
 
 1 Le paiement d’une lettre de change dont l’échéance est à un diman-
 
-che ou à un autre jour reconnu férié581 par l’Etat ne peut être exigé que
+che ou à un autre jour reconnu férié599 par l’Etat ne peut être exigé que
 le premier jour ouvrable qui suit. De même, tous autres actes relatifs à
 la lettre de change, notamment la présentation à l’acceptation et le
 protêt, ne peuvent être faits qu’un jour ouvrable.
@@ -26156,7 +26480,7 @@ Code des obligations
 
 2 Lorsqu’un de ces actes doit être accompli dans un certain délai dont
 
-le dernier jour est un dimanche ou un autre jour reconnu férié582 par
+le dernier jour est un dimanche ou un autre jour reconnu férié600 par
 l’Etat, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit
 l’expiration. Les jours fériés intermédiaires sont compris dans la computation du délai.
 Art. 1082
@@ -26201,14 +26525,14 @@ qui procède de quelque moyen mécanique, ni par une marque à la
 main, même légalisée, ni par une attestation authentique.
 3 La signature de l’aveugle doit être légalisée.
 
-582
+600
 
 Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités
 conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu
 officiellement (art. 1 de la LF du 21 juin 1963 sur la supputation des délais comprenant un
 samedi; RS 173.110.3).
 
-381
+383
 
 Code des obligations
 
@@ -26274,7 +26598,7 @@ a. En général
 
 Art. 1090
 
-382
+384
 
 souscripteur d’un billet à ordre sont déterminés par la loi du lieu où
 ces titres sont payables.
@@ -26348,7 +26672,7 @@ l’indication de l’échéance;
 4.
 
 celle du lieu où le paiement doit s’effectuer;
-383
+385
 
 Code des obligations
 
@@ -26415,7 +26739,7 @@ conditions visées à l’art. 997, celles de la signature d’une personne qui
 agit sans pouvoirs ou en dépassant ses pouvoirs (art. 998) et la lettre
 de change en blanc (art. 1000).
 
-384
+386
 
 Code des obligations
 
@@ -26486,7 +26810,7 @@ payable au lieu où le tiré a son établissement principal.
 4 Le chèque sans indication du lieu de sa création est considéré comme
 
 souscrit dans le lieu désigné à côté du nom du tireur.
-385
+387
 
 Code des obligations
 
@@ -26543,7 +26867,7 @@ Art. 1106
 7. Stipulation
 d’intérêts
 
-386
+388
 
 Toute stipulation d’intérêts insérée dans le chèque est réputée non
 écrite.
@@ -26602,7 +26926,7 @@ porteur
 Un endossement figurant sur un chèque au porteur rend l’endosseur
 responsable aux termes des dispositions qui régissent le recours; il ne
 convertit, d’ailleurs, pas le titre en un chèque à ordre.
-387
+389
 
 Code des obligations
 
@@ -26664,7 +26988,7 @@ paiement dans le délai de huit jours.
 être présenté dans un délai, soit de vingt jours, soit de soixante-dix
 jours, selon que le lieu d’émission et le lieu de paiement se trouvent
 situés dans la même ou dans une autre partie du monde.
-388
+390
 
 Code des obligations
 
@@ -26682,7 +27006,7 @@ Art. 1117
 
 Lorsqu’un chèque est tiré entre deux places ayant des calendriers différents, le jour de l’émission sera ramené au jour correspondant du
 calendrier du lieu du paiement.
-Art. 1118583
+Art. 1118601
 
 4. Présentation
 à une chambre
@@ -26727,7 +27051,7 @@ en monnaie
 
 Art. 1122
 
-583
+601
 
 cours au lieu du paiement, le montant peut en être payé, dans le délai
 de présentation du chèque, en la monnaie du pays d’après sa valeur au
@@ -26738,7 +27062,7 @@ payé dans la monnaie du pays d’après le cours, soit du jour de la présentat
 Nouvelle teneur selon le ch. II 2 de l’annexe à la LF du 3 oct. 2003 sur la Banque
 nationale, en vigueur depuis le 1er mai 2004 (RO 2004 1985; FF 2002 5645).
 
-389
+391
 
 Code des obligations
 
@@ -26798,7 +27122,7 @@ personnes que celles-ci.
 par le tiré que dans le cas où il s’agit de deux barrements dont l’un
 pour encaissement par une chambre de compensation.
 
-390
+392
 
 Code des obligations
 
@@ -26839,7 +27163,7 @@ l’objet d’une saisie infructueuse.
 2 Il en est de même du porteur qui, par suite de mesures prises en
 
 application de la loi fédérale du 8 novembre 1934 sur les banques et
-les caisses d’épargne584, ne peut pas disposer de son avoir auprès du
+les caisses d’épargne602, ne peut pas disposer de son avoir auprès du
 tiré.
 Art. 1127
 c. Droits du porteur en cas de
@@ -26857,7 +27181,7 @@ Art. 1128
 1. Droits
 du porteur
 
-584
+602
 
 Le porteur peut exercer ses recours contre les endosseurs, le tireur et
 les autres obligés, si le chèque, présenté en temps utile, n’est pas payé
@@ -26873,7 +27197,7 @@ avec l’indication du jour de la présentation;
 
 RS 952.0
 
-391
+393
 
 Code des obligations
 
@@ -26941,7 +27265,7 @@ ou une constatation équivalente.
 les faits purement personnels au porteur ou à celui qu’il a chargé de la
 présentation du chèque ou de l’établissement du protêt ou d’une constatation équivalente.
 
-392
+394
 
 Code des obligations
 
@@ -26980,15 +27304,15 @@ Art. 1135
 1. Définition
 du «banquier»
 
-585
+603
 
 Dans le présent chapitre, le mot «banquier» comprend les raisons de
 commerce qui sont soumises à la loi fédérale du 8 novembre 1934 sur
-les banques et les caisses d’épargne585.
+les banques et les caisses d’épargne603.
 
 RS 952.0
 
-393
+395
 
 Code des obligations
 
@@ -27004,7 +27328,7 @@ jour ouvrable.
 
 sement des actes relatifs au chèque et notamment pour la présentation
 ou pour l’établissement du protêt ou d’un acte équivalent, est un
-dimanche ou un autre jour reconnu férié586 par l’Etat, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours
+dimanche ou un autre jour reconnu férié604 par l’Etat, ce délai est prorogé jusqu’au premier jour ouvrable qui en suit l’expiration. Les jours
 fériés intermédiaires sont compris dans la computation du délai.
 Art. 1137
 b. Calcul
@@ -27043,9 +27367,9 @@ valables d’après les dispositions de l’alinéa précédent, mais qu’ils
 soient conformes à la législation du pays où un engagement ultérieur a
 été souscrit, la circonstance que les premiers engagements sont irréguliers en la forme n’infirme pas la validité de l’engagement ultérieur.
 
-586
+604
 
-394
+396
 
 Pour les délais légaux de droit fédéral et pour les délais fixés par des autorités
 conformément au droit fédéral, le samedi est actuellement assimilé à un jour férié reconnu
@@ -27125,7 +27449,7 @@ de domicile
 Les droits dérivant de l’enrichissement illégitime contre le tiré ou le
 domiciliataire se règlent en conformité de la loi du pays où ces personnes sont domiciliées.
 
-395
+397
 
 Code des obligations
 
@@ -27191,7 +27515,7 @@ doivent se faire les actes relatifs à la lettre de change et la
 signature manuscrite;
 21. art. 1086, 1088 et 1089 sur le conflit des lois relatif à la capacité de s’obliger, aux actes destinés à exercer et conserver les
 droits en matière de change et à l’exercice des recours.
-396
+398
 
 Code des obligations
 
@@ -27249,7 +27573,7 @@ tation obligatoire
 
 porteur n’a aucun droit de recours de ce chef.
 
-397
+399
 
 Code des obligations
 
@@ -27276,23 +27600,27 @@ la poursuite pour
 effets de change
 
 Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite
-pour dettes et la faillite587 relatives à la poursuite pour effets de change ne sont pas applicables à l’assignation à ordre.
+pour dettes et la faillite605 relatives à la poursuite pour effets de
+change ne sont pas applicables à l’assignation à ordre.
 
 II. Promesse
 de payer à ordre
 
-1 Les promesses de payer qui ne sont pas désignées dans le titre com-
+1 Les
 
 Art. 1151
-me des effets de change, mais qui sont expressément créées à ordre et
-qui satisfont d’ailleurs aux conditions requises pour le billet à ordre,
-sont assimilées à celui-ci.
+promesses de payer qui ne sont pas désignées dans le titre
+comme des effets de change, mais qui sont expressément créées à
+ordre et qui satisfont d’ailleurs aux conditions requises pour le billet à
+ordre, sont assimilées à celui-ci.
+
 2 Toutefois, les promesses de payer créées à ordre ne sont pas soumi-
 
 ses aux règles concernant le paiement par intervention.
 3 Les dispositions de la loi fédérale du 11 avril 1889 sur la poursuite
 
-pour dettes et la faillite588 relatives à la poursuite pour effets de change ne sont pas applicables aux promesses de payer à ordre.
+pour dettes et la faillite606 relatives à la poursuite pour effets de
+change ne sont pas applicables aux promesses de payer à ordre.
 Art. 1152
 C. Autres titres
 endossables
@@ -27312,10 +27640,10 @@ donnée contre celui qui les détient.
 
 sont pas applicables à ces titres.
 
-587
-588
+605
+606
 
-398
+400
 
 RS 281.1
 RS 281.1
@@ -27392,7 +27720,7 @@ torité compétente la concession prévue par la loi sont considérés
 comme des papiers-valeurs si les formes légales ont été observées. Les
 auteurs de ces émissions seront frappés par l’autorité cantonale compétente d’une amende pouvant atteindre 1000 francs.
 
-399
+401
 
 Code des obligations
 
@@ -27420,7 +27748,7 @@ du préjudice qu’elles ont causé intentionnellement ou par négligence.
 
 Chapitre II:
 De la communauté des créanciers dans les emprunts
-par obligations589
+par obligations607
 Art. 1157
 A. Conditions
 
@@ -27439,9 +27767,9 @@ d’eux forment une communauté distincte.
 emprunts de la Confédération, des cantons, des communes et de
 collectivités ou institutions de droit public.
 
-589
+607
 
-400
+402
 
 Nouvelle teneur selon le ch. I de la LF du 1er avril 1949, en vigueur depuis le
 1er janv. 1950 (RO 1949 I 820 830; FF 1947 III 905). Voir les disp. fin. de ce chapitre à la
@@ -27513,7 +27841,7 @@ immeubles.
 et en toute impartialité les droits tant des créanciers que du débiteur et
 du propriétaire du gage.
 
-401
+403
 
 Code des obligations
 
@@ -27582,7 +27910,7 @@ générales
 créanciers qui possèdent ensemble au moins un vingtième du capital
 en circulation ou lorsque le représentant de la communauté le demandent par écrit en indiquant le but et les motifs de cette convocation.
 
-402
+404
 
 Code des obligations
 
@@ -27592,10 +27920,10 @@ Code des obligations
 
 ses auteurs à convoquer eux-mêmes l’assemblée. Le juge du siège
 actuel ou du dernier siège du débiteur en Suisse est impérativement
-compétent.590
+compétent.608
 4 Lorsque le débiteur n’a ou n’avait qu’un établissement en Suisse, le
 
-tribunal du lieu de cet établissement est impérativement compétent.591
+tribunal du lieu de cet établissement est impérativement compétent.609
 Art. 1166
 2. Sursis
 
@@ -27606,7 +27934,7 @@ l’autorité de concordat soit définitivement close.
 2 Ce sursis n’est pas assimilé à la suspension de paiement aux termes
 
 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la
-faillite592; la faillite ne peut être déclarée sans poursuite préalable.
+faillite610; la faillite ne peut être déclarée sans poursuite préalable.
 3 Pendant la durée du sursis pour les droits exigibles appartenant aux
 
 créanciers de l’emprunt la prescription ou la péremption qui pourraient
@@ -27627,21 +27955,20 @@ prend pas ses intérêts en considération dans une mesure équitable.
 2 Les obligations dont le débiteur est propriétaire ou usufruitier ne
 
 confèrent pas le droit de vote. Toutefois, lorsque des obligations
-appartenant au débiteur sont mises en gage, le créancier gagiste
-conserve le droit de vote.
+appartenant au débiteur sont mises en gage, le créancier gagiste conserve le droit de vote.
 3 Le propriétaire des obligations grevées d’un droit de gage ou de
 
 rétention en faveur du débiteur a le droit de vote.
 
-590
+608
 
 Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis
 le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-591 Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis
+609 Nouvelle teneur selon le ch. II 5 de l’annexe 1 au CPC du 19 déc. 2008, en vigueur depuis
 le 1er janv. 2011 (RO 2010 1739; FF 2006 6841).
-592 RS 281.1
+610 RS 281.1
 
-403
+405
 
 Code des obligations
 
@@ -27680,7 +28007,7 @@ de cinq années au maximum;
 a. Communauté
 unique
 
-404
+406
 
 2.
 
@@ -27785,7 +28112,7 @@ de traitement
 
 pour tous les créanciers d’une communauté, sauf l’adhésion expresse
 de ceux qui seraient traités plus défavorablement que les autres.
-405
+407
 
 Code des obligations
 
@@ -27797,7 +28124,7 @@ Est réservé l’art. 1170, ch. 7.
 3 Sont nulles les assurances données ou les attributions faites à cer-
 
 tains créanciers au détriment des autres membres de la communauté.
-Art. 1175593
+Art. 1175611
 c. Etat de
 situation et bilan
 
@@ -27828,9 +28155,9 @@ cours de la discussion, aussi de vive voix.
 Art. 1177
 b. Conditions
 
-593
+611
 
-406
+408
 
 L’approbation ne peut être refusée que dans les cas suivants:
 1.
@@ -27916,7 +28243,7 @@ plus forte.
 
 nominale du capital représenté à l’assemblée par les obligations donnant droit de vote.
 
-407
+409
 
 Code des obligations
 
@@ -27951,7 +28278,7 @@ II. Concordat
 
 réserve de ce qui est prescrit pour les emprunts garantis par gage,
 aucune décision au sujet du concordat et leur adhésion est exclusivement régie par la loi fédérale du 11 avril 1889 sur la poursuite pour
-dettes et la faillite594.
+dettes et la faillite612.
 2 Les règles de la communauté des créanciers s’appliquent aux créan-
 
 ciers de l’emprunt garantis par gage, en tant que des restrictions seraient apportées à leurs droits dans une mesure excédant les effets du
@@ -27976,9 +28303,9 @@ créanciers, ainsi que pour constater, approuver et exécuter ses décisions.
 cation d’une assemblée des créanciers, il peut ordonner un sursis ayant
 les effets prévus à l’art. 1166.
 
-594
+612
 
-408
+410
 
 RS 281.1
 
@@ -28000,39 +28327,39 @@ débiteur.
 dent les décisions de l’assemblée des créanciers plus difficiles à obtenir.
 
 Dispositions transitoires de la loi fédérale du 30 mars 1911
-I. Le titre final du code civil595 reçoit les modifications suivantes:
-…596
+I. Le titre final du code civil613 reçoit les modifications suivantes:
+…614
 II. La présente loi entrera en vigueur le 1er janvier 1912.
 Le Conseil fédéral est chargé, conformément aux dispositions de la loi
 fédérale du 17 juin 1874 concernant les votations populaires sur les
-lois et arrêtés fédéraux597, de publier la présente loi.
+lois et arrêtés fédéraux615, de publier la présente loi.
 
-Dispositions finales de la modification du 23 mars 1962598
+Dispositions finales de la modification du 23 mars 1962616
 Art. 1
 A. Privilège
 dans la faillite
 
-…599
+…617
 Art. 2
 
 B. Concurrence
 déloyale
 
-…600
+…618
 Art. 3
 
 C. Dispositions
 transitoires
 
-595
-596
-597
-598
-599
-600
-601
+613
+614
+615
+616
+617
+618
+619
 
-1 Les art. 226f, 226g, 226h, 226i et 226k601 sont également applicables
+1 Les art. 226f, 226g, 226h, 226i et 226k619 sont également applicables
 aux ventes par acomptes conclues avant l’entrée en vigueur de la
 présente loi.
 
@@ -28044,7 +28371,7 @@ Les mod. peuvent être consultées au RO 1962 1082.
 Les mod. peuvent être consultées au RO 1962 1082.
 Ces articles sont actuellement abrogés.
 
-409
+411
 
 Code des obligations
 
@@ -28064,7 +28391,7 @@ Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
 loi.
 
 Dispositions transitoires de la modification
-du 16 décembre 2005602
+du 16 décembre 2005620
 Art. 1
 A. Règle
 générale
@@ -28072,9 +28399,9 @@ générale
 1 Le titre final du code civil est applicable à la présente loi dans la
 
 mesure où les dispositions suivantes n’en disposent pas autrement.
-2 Les dispositions de la nouvelle loi s’appliquent aux sociétés existan-
+2 Les dispositions de la nouvelle loi s’appliquent aux sociétés exis-
 
-tes dès leur entrée en vigueur.
+tantes dès leur entrée en vigueur.
 Art. 2
 B. Délai
 d’adaptation
@@ -28084,7 +28411,9 @@ d’adaptation
 présente loi, sont inscrites au registre du commerce mais qui ne sont
 pas conformes aux nouvelles dispositions sont tenues d’adapter leurs
 statuts et leurs règlements dans un délai de deux ans.
-2 Les dispositions statutaires et réglementaires qui ne sont pas conformes à la nouvelle réglementation restent en vigueur jusqu’à leur
+2 Les dispositions statutaires et réglementaires qui ne sont pas con-
+
+formes à la nouvelle réglementation restent en vigueur jusqu’à leur
 adaptation mais au plus pendant deux ans.
 3 Les art. 808a et 809, al. 4, 2e phrase, ne s’appliquent aux sociétés à
 responsabilité limitée qui, à l’entrée en vigueur de la présente loi sont
@@ -28097,9 +28426,9 @@ dont la raison de commerce n’est pas conforme aux nouvelles dispositions léga
 ans. A l’expiration de ce délai, le préposé au registre du commerce
 complète d’office la raison de commerce.
 
-602
+620
 
-410
+412
 
 RO 2007 4791; FF 2002 2949, 2004 3745
 
@@ -28115,11 +28444,10 @@ vigueur de la présente loi, sont inscrites au registre du commerce, les
 apports n’ont pas été libérés au prix d’émission de l’ensemble des
 parts sociales, la libération doit être effectuée dans les deux ans.
 
-2 Les
+2 Les associés répondent de toutes les obligations de la société, con-
 
-associés répondent de toutes les obligations de la société,
-conformément à l’art. 802 du code des obligations dans sa teneur du
-18 décembre 1936603, aussi longtemps que les apports n’ont pas été
+formément à l’art. 802 du code des obligations dans sa teneur du 18
+décembre 1936621, aussi longtemps que les apports n’ont pas été
 intégralement libérés jusqu’à concurrence du montant du capital
 social.
 Art. 4
@@ -28151,7 +28479,7 @@ Art. 5
 E. Parts sociales
 propres
 
-603
+621
 
 Si, avant l’entrée en vigueur de la présente loi, des sociétés à responsabilité limitée ont acquis des parts sociales propres, elles doivent les
 aliéner ou les supprimer par une réduction du capital social dans les
@@ -28160,7 +28488,7 @@ capital social.
 
 RO 53 185
 
-411
+413
 
 Code des obligations
 
@@ -28171,12 +28499,12 @@ d’effectuer des
 versements
 supplémentaires
 
-1 Les obligations statutaires d’effectuer des versements supplémentai-
+1 Les obligations statutaires d’effectuer des versements supplémen-
 
-res qui sont prévues avant l’entrée en vigueur de la présente loi et qui
-dépassent le double de la valeur nominale de la part sociale à laquelle
-elles sont attachées restent valables et ne peuvent être réduites qu’en
-application de la procédure fixée à l’art. 795c.
+taires qui sont prévues avant l’entrée en vigueur de la présente loi et
+qui dépassent le double de la valeur nominale de la part sociale à
+laquelle elles sont attachées restent valables et ne peuvent être réduites
+qu’en application de la procédure fixée à l’art. 795c.
 2 Pour le surplus, la nouvelle réglementation s’applique dès l’entrée en
 
 vigueur de la présente loi, notamment en ce qui concerne l’exigibilité
@@ -28218,11 +28546,12 @@ d’actions et de
 parts sociales en
 cas d’assainissement
 
-412
+414
 
 Lorsque, avant l’entrée en vigueur de la présente loi, le capital-actions
 ou le capital social a été réduit à zéro, puis immédiatement augmenté,
-à des fins d’assainissement, les droits d’associé des anciens actionnaires ou associés disparaissent à l’entrée en vigueur de la présente loi.
+à des fins d’assainissement, les droits d’associé des anciens actionnaires ou associés disparaissent à l’entrée en vigueur de la présente
+loi.
 
 Code des obligations
 
@@ -28237,20 +28566,20 @@ inscrites
 Le droit exclusif aux raisons de commerce qui ont été inscrites au
 registre du commerce avant l’entrée en vigueur de la présente loi est
 régi par l’art. 951 du code des obligations dans sa teneur du
-18 décembre 1936604.
+18 décembre 1936622.
 
-Disposition transitoire de la modification du 17 juin 2011605
+Disposition transitoire de la modification du 17 juin 2011623
 La disposition de la présente modification est applicable dès l’exercice
 qui commence avec l’entrée en vigueur de la présente modification ou
 qui la suit.
 
 Dispositions transitoires de la modification du
-23 décembre 2011606
+23 décembre 2011624
 Art. 1
 A. Règle
 générale
 
-1 Le titre final du code civil607 est applicable à la présente loi, sous
+1 Le titre final du code civil625 est applicable à la présente loi, sous
 
 réserve des dispositions suivantes.
 2 La modification du 23 décembre 2011 s’applique dès son entrée en
@@ -28273,35 +28602,91 @@ vigueur de la présente modification sont déterminants pour l’application des
 
 compter de l’exercice qui commence trois ans après l’entrée en
 vigueur de la présente modification. Les deux exercices précédents
-sont déterminants pour la libération de l’obligation d’établir des comptes consolidés.
+sont déterminants pour la libération de l’obligation d’établir des
+comptes consolidés.
 4 Lors de la première application des dispositions relatives à la présen-
 
-tation des comptes, l’entreprise peut renoncer à mentionner les chiffres des exercices précédents. Ensuite, seuls les chiffres de l’exercice
-604
-605
-606
-607
+tation des comptes, l’entreprise peut renoncer à mentionner les
+chiffres des exercices précédents. Ensuite, seuls les chiffres de
+622
+623
+624
+625
 
 RO 53 185
 RO 2011 5863; FF 2008 1407
 RO 2012 6679; FF 2008 1407
 RS 210
 
-413
+415
 
 Code des obligations
 
 220
 
-précédent doivent être mentionnés. Si les chiffres des exercices antérieurs sont mentionnés, l’entreprise peut déroger au principe de permanence de la présentation et à la structure des comptes. Ce choix doit
-être commenté dans l’annexe.
+l’exercice précédent doivent être mentionnés. Si les chiffres des exercices antérieurs sont mentionnés, l’entreprise peut déroger au principe
+de permanence de la présentation et à la structure des comptes. Ce
+choix doit être commenté dans l’annexe.
 
-Dispositions finales des titres huitième et huitièmebis 608
+Dispositions transitoires de la modification du 12 décembre
+2014626
 Art. 1
-L’arrêté fédéral du 30 juin 1972609 instituant des mesures contre les
+A. Règle
+générale
+
+1 Les art. 1 à 4 du titre final du code civil627 sont applicables à la
+
+présente loi, sous réserve des dispositions suivantes.
+2 Les dispositions de la modification du 12 décembre 2014 s’appli-
+
+quent dès son entrée en vigueur à toutes les sociétés existantes.
+Art. 2
+B. Adaptation
+des statuts et des
+règlements
+
+1 Les
+
+sociétés qui, à l’entrée en vigueur de la modification du
+12 décembre 2014, sont inscrites au registre du commerce mais ne
+sont pas conformes aux nouvelles dispositions, sont tenues d’adapter
+leurs statuts et leurs règlements dans un délai de deux ans.
+
+2 Les dispositions statutaires et réglementaires qui ne sont pas con-
+
+formes à la nouvelle réglementation restent en vigueur jusqu’à leur
+adaptation mais au plus pendant deux ans.
+Art. 3
+C. Obligations
+d’annoncer
+
+1 Les personnes qui détiennent des actions au porteur à l’entrée en
+
+vigueur de la modification du 12 décembre 2014 doivent se conformer
+aux obligations d’annoncer prévues aux art. 697i et 697j pour
+l’acquisition.
+2 Le délai relatif à l’extinction des droits patrimoniaux (art. 697m,
+al. 3) expire six mois après l’entrée en vigueur de la modification du
+12 décembre 2014.
+
+626
+627
+
+416
+
+RO 2015 1389; FF 2014 585
+RS 210
+
+Code des obligations
+
+220
+
+Dispositions finales des titres huitième et huitièmebis 628
+Art. 1
+L’arrêté fédéral du 30 juin 1972629 instituant des mesures contre les
 abus dans le secteur locatif est abrogé.
 Art. 2 à 4
-…610
+…630
 Art. 5
 1 Les dispositions sur la protection contre le congé en matière de baux
 
@@ -28317,19 +28702,25 @@ Art. 6
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Dispositions finales et transitoires du titre dixième611
+Dispositions finales et transitoires du titre dixième631
 Art. 1
 Modification
 du CO
-608
-609
-610
-611
-612
 
-414
+…632
+Art. 2
 
-…612
+Modification
+du CC
+
+628
+629
+630
+631
+632
+633
+
+…633
 
 Introduites par le ch. II de la LF du 15 déc. 1989, en vigueur depuis le 1er juil. 1990
 (RO 1990 802: FF 1985 I 1369).
@@ -28338,52 +28729,50 @@ Les mod. peuvent être consultées au RO 1990 802.
 Introduites par le ch. II de la LF du 25 juin 1971, en vigueur depuis le 1er janv. 1972
 (RO 1971 1461; FF 1967 II 249).
 Les mod. peuvent être consultées au RO 1971 1461.
+Les mod. peuvent être consultées au RO 1971 1461.
+
+417
 
 Code des obligations
 
 220
-
-Art. 2
-Modification
-du CC
-
-…613
 Art. 3
-
 Modification de
 la loi sur le contrat d’assurance
 
-…614
+…634
 Art. 4
 
 Modification
 de la loi sur
 l’agriculture
 
-…615
+…635
 Art. 5
 
 Modification
 de la loi
 sur le travail
 
-…616
+…636
 Art. 6
 
 Abrogation
 de dispositions
 de droit fédéral
 
-613
-614
-615
-616
-617
+634
+635
+636
+637
 
-618
-619
-620
-621
+638
+639
+640
+641
+642
+
+418
 
 Sont abrogés dès l’entrée en vigueur de la présente loi:
 1.
@@ -28393,33 +28782,32 @@ les art. 159 et 463 du code des obligations;
 2.
 
 l’art. 130 de la loi fédérale du 13 juin 1911 sur l’assurance en
-cas de maladie et d’accidents617;
+cas de maladie et d’accidents637;
 
 3.
 
 les art. 20 à 26, 28, 29 et 69, al. 2 et 5, de la loi fédérale du
-18 juin 1914 sur le travail dans les fabriques618;
+18 juin 1914 sur le travail dans les fabriques638;
 
 4.
 
-les art. 4, 8, al. 1, 2 et 5, 9 et 19 de la loi fédérale du 12 décembre 1940 sur le travail à domicile619;
+les art. 4, 8, al. 1, 2 et 5, 9 et 19 de la loi fédérale du 12 décembre 1940 sur le travail à domicile639;
 
 5.
 
-la loi fédérale du 13 juin 1941 sur les conditions d’engagement des voyageurs de commerce620;
+la loi fédérale du 13 juin 1941 sur les conditions d’engagement des voyageurs de commerce640;
 
 6.
 
 la loi fédérale du 1er avril 1949 restreignant le droit de résilier
-un contrat de travail en cas de service militaire621;
+un contrat de travail en cas de service militaire641;
 
 7.
 
 les art. 96 et 97 de la loi fédérale du 3 octobre 1951 sur
 l’amélioration de l’agriculture et le maintien de la population
-paysanne (loi sur l’agriculture)622;
+paysanne (loi sur l’agriculture)642;
 
-Les mod. peuvent être consultées au RO 1971 1461.
 Les mod. peuvent être consultées au RO 1971 1461.
 Les mod. peuvent être consultées au RO 1971 1461.
 Les mod. peuvent être consultées au RO 1971 1461.
@@ -28430,30 +28818,36 @@ RS 821.41
 [RS 8 231; RO 1951 1239 art. 14 al. 2, 1966 57 art. 68. RO 1983 108 art. 21 ch. 3]
 [RS 2 768; RO 1966 57 art. 69]
 [RO 1949 II 1394]
-
-415
+[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088,
+1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640,
+1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611,
+1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe
+ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2,
+1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7.
+RO 1998 3033 annexe let. c].
 
 Code des obligations
 
 220
+
 8.
 
 l’art. 32 de la loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain en faveur des militaires et des personnes astreintes à servir dans l’organisation de la protection
-civile623;
+civile643;
 
 9.
 
 l’art. 19 de la loi fédérale du 28 septembre 1956 permettant
 d’étendre le champ d’application de la convention collective
-de travail624;
+de travail644;
 
 10. l’art. 49 de la loi fédérale du 23 mars 1962 sur la protection
-civile625;
+civile645;
 11. les art. 20, al. 2, et 59 de la loi fédérale du 20 septembre 1963
-sur la formation professionnelle626;
+sur la formation professionnelle646;
 12. les art. 64 et 72, al. 2, let. a, de la loi fédérale du 13 mars 1964
 sur le travail dans l’industrie, l’artisanat et le commerce (loi
-sur le travail)627.
+sur le travail)647.
 Art. 7
 Adaptation
 des rapports
@@ -28468,32 +28862,27 @@ l’entrée en vigueur de la présente loi doivent être adaptés à ses disposi
 applicable à tous les contrats de travail.
 2 Les institutions de prévoyance en faveur du personnel qui existent au
 
-moment de l’entrée en vigueur628 de la présente loi doivent, jusqu’au
+moment de l’entrée en vigueur648 de la présente loi doivent, jusqu’au
 1er janvier 1977, adapter leurs statuts ou règlements, en observant les
 prescriptions de forme prévues pour leur modification, aux art. 331a,
 331b et 331c; ceux-ci s’appliquent dès le 1er janvier 1977 à toutes les
-institutions de prévoyance.629
+institutions de prévoyance.649
+Art. 8
+Entrée
+en vigueur
 
-622
+643
+644
+645
 
-623
-624
-625
+646
+647
+648
+649
 
-626
-627
-628
-629
+Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
+loi.
 
-416
-
-[RO 1953 1095, 1962 1185 art. 14, 1967 766, 1968 92, 1974 763, 1975 1088,
-1977 2249 ch. I 921 942 931, 1979 2060, 1982 1676 annexe ch. 6, 1988 640,
-1989 504 art. 33 let. c, 1991 362 ch. II 51 857 appendice ch. 25 2611,
-1992 1860 art. 75 ch. 5 1986 art. 36 al. 1, 1993 1410 art. 92 ch. 4 1571 2080 annexe
-ch. 11, 1994 28, 1995 1469 art. 59 ch. 3 1837 3517 ch. I 2, 1996 2588 annexe ch. 2,
-1997 1187 1190, 1998 1822 art. 15; RS 2 189 disp. fin. trans. tit. X, art. 6 ch. 7.
-RO 1998 3033 annexe let. c].
 RS 834.1. Actuellement «LF sur les allocations pour perte de gain en cas de service et de
 maternité».
 RS 221.215.311
@@ -28507,18 +28896,13 @@ RS 822.11. L’art. 64 a actuellement une nouvelle teneur.
 Nouvelle teneur selon le ch. I de la LF du 25 juin 1976, en vigueur depuis le
 1er janv. 1977 (RO 1976 1972; FF 1976 I 1273).
 
+419
+
 Code des obligations
 
 220
 
-Art. 8
-Entrée
-en vigueur
-
-Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
-loi.
-
-Dispositions finales du chapitre IV du titre treizième630
+Dispositions finales du chapitre IV du titre treizième650
 Art. 1
 A. Régime
 transitoire
@@ -28541,7 +28925,7 @@ Art. 2
 B. Privilège
 dans la faillite
 
-…631
+…651
 Art. 3
 
 C. Entrée
@@ -28550,36 +28934,38 @@ en vigueur
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
 loi.
 
-Dispositions transitoires du titre vingtième632
+Dispositions transitoires du titre vingtième652
 1 Les dispositions du droit nouveau sont applicables à tous les cau-
 
 tionnements donnés après l’entrée en vigueur de la présente loi.
 2 Elles ne sont applicables aux cautionnements donnés antérieurement
 
 que pour les faits qui se produisent postérieurement et avec les restrictions suivantes:
+
+650
+
 1.
 
 les nouveaux art. 492, al. 3, 496, al. 2, 497, al. 3 et 4, 499, 500,
 501, al. 4, 507, al. 4 et 6, 511, al. 1, ne sont pas applicables;
 
-630
-
-Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950
-(RO 1949 I 813; FF 1947 III 681).
-631 Les mod. peuvent être consultées au RO 1949 I 813.
-632 Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942
-(RO 58 279 290 646; FF 1939 II 857).
-
-417
-
-Code des obligations
-
-220
 2.
 
 les dispositions des nouveaux art. 493 sur la forme et 494 sur
 le consentement du conjoint ne leur sont applicables qu’en tant
 qu’elles visent des modifications ultérieures du cautionnement;
+
+Introduites par le ch. II de la LF du 4 fév. 1949, en vigueur depuis le 1er janv. 1950
+(RO 1949 I 813; FF 1947 III 681).
+651 Les mod. peuvent être consultées au RO 1949 I 813.
+652 Introduites par le ch. II de la LF du 10 déc. 1941, en vigueur depuis le 1er juil. 1942
+(RO 58 279 290 646; FF 1939 II 857).
+
+420
+
+Code des obligations
+
+220
 
 3.
 
@@ -28597,8 +28983,7 @@ mois dès l’entrée en vigueur de la loi est garanti au créancier;
 
 5.
 
-l’art. 505, al. 2, n’est applicable qu’aux faillites et sursis
-concordataires prononcés trois mois au moins après l’entrée en
+l’art. 505, al. 2, n’est applicable qu’aux faillites et sursis concordataires prononcés trois mois au moins après l’entrée en
 vigueur de la loi;
 
 6.
@@ -28606,18 +28991,18 @@ vigueur de la loi;
 le délai indiqué à l’art. 509, al. 3, ne court que du jour de
 l’entrée en vigueur de la loi.
 
-3 Les art. 77 à 80 de la loi du 18 mars 2005 sur les douanes633 sont
+3 Les art. 77 à 80 de la loi du 18 mars 2005 sur les douanes653 sont
 
-réservées.634
+réservées.654
 4 Le Conseil fédéral fixe la date d’entrée en vigueur de la présente loi.
 
 Dispositions finales et transitoires des titres
-vingt-quatrième à trente-troisième635
+vingt-quatrième à trente-troisième655
 Art. 1
 A. Application
 du titre final
 
-Les dispositions du titre final du code civil636 sont applicables aux
+Les dispositions du titre final du code civil656 sont applicables aux
 matières régies par la présente loi.
 
 B. Adaptation
@@ -28630,27 +29015,10 @@ I. En général
 1 Les sociétés anonymes, les sociétés en commandite par actions et les
 
 Art. 2
-
-633
-634
-
 sociétés coopératives inscrites sur le registre du commerce lors de
 l’entrée en vigueur de la présente loi, et qui ne seraient pas conformes
 aux règles de celle-ci, sont tenues d’adapter, dans un délai de cinq ans,
 leurs statuts aux exigences de la législation nouvelle.
-
-RS 631.0
-Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2005 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
-635 Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
-636 RS 210
-
-418
-
-Code des obligations
-
-220
-
 2 Elles demeurent, pendant ce délai, soumises à l’ancien droit, en tant
 
 que leurs statuts dérogent à la législation nouvelle.
@@ -28658,21 +29026,36 @@ que leurs statuts dérogent à la législation nouvelle.
 
 délai sont d’office déclarées dissoutes par le préposé au registre du
 commerce.
+653
+654
+
+RS 631.0
+Nouvelle teneur selon l’annexe ch. 2 de la LF du 18 mars 2005 sur les douanes, en
+vigueur depuis le 1er mai 2007 (RO 2007 1411; FF 2004 517).
+655 Introduites par la LF du 18 déc. 1936 (RO 53 185; FF 1928 I 233, 1932 I 217).
+656 RS 210
+
+421
+
+Code des obligations
+
+220
+
 4 Le Conseil fédéral peut, dans un cas déterminé, prolonger l’applica-
 
 tion de la loi ancienne aux sociétés coopératives d’assurance et de crédit. La demande doit lui en être faite avant l’expiration de trois ans à
 partir de l’entrée en vigueur de la loi.
 Art. 3
 II. Fonds de
-bienfaisance637
+bienfaisance657
 
 Si des sociétés anonymes, sociétés en commandite par actions et
 sociétés coopératives ont, avant l’entrée en vigueur de la présente loi,
 affecté des biens d’une façon reconnaissable à la création et au soutien
-d’oeuvres de bienfaisance638 au profit d’employés, d’ouvriers ou de
+d’oeuvres de bienfaisance658 au profit d’employés, d’ouvriers ou de
 sociétaires, elles sont tenues d’adapter ces fonds dans le délai de cinq
-ans aux dispositions des art. 673639 et 862640.
-Art. 4641
+ans aux dispositions des art. 673659 et 862660.
+Art. 4661
 Art. 5
 
 C. Règles concernant le bilan
@@ -28690,7 +29073,7 @@ présent code en matière de bilan. La décision doit être publiée.
 2 Lorsqu’une telle décision a été appliquée pour l’établissement d’un
 
 bilan, il en est fait mention dans ce dernier.
-Art. 6642
+Art. 6662
 Art. 7
 D. Responsabilité des
 membres d’une
@@ -28701,12 +29084,16 @@ coopérative
 
 des membres de sociétés coopératives ne peuvent porter atteinte aux
 droits des créanciers existant lors de l’entrée en vigueur de la législation nouvelle.
+2 Les sociétés coopératives dont les membres ne répondent personnel-
 
-637
-638
-639
-640
-641
+lement des engagements sociaux qu’en vertu de l’art. 689 du code des
+obligations jusqu’ici en vigueur663 demeurent pendant cinq ans soumises audit code.
+
+657
+658
+659
+660
+661
 
 Actuellement «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
 Actuellement «de prévoyance» (LF du 21 mars 1958; RO 1958 389).
@@ -28714,18 +29101,15 @@ Cet article a actuellement une nouvelle teneur.
 Cet article a actuellement une nouvelle teneur.
 Abrogé par le ch. 2 de l’annexe à la LF du 3 oct. 2003 sur la fusion, avec effet au
 1er juil. 2004 (RO 2004 2617; FF 2000 3995).
-642 Sans objet.
+662 Sans objet.
+663 RO 27 321
 
-419
+422
 
 Code des obligations
 
 220
 
-2 Les sociétés coopératives dont les membres ne répondent personnel-
-
-lement des engagements sociaux qu’en vertu de l’art. 689 du code des
-obligations jusqu’ici en vigueur643 demeurent pendant cinq ans soumises audit code.
 3 Au cours de cette période, l’assemblée générale peut, à la majorité
 
 absolue des voix, exclure totalement ou partiellement ou constater
@@ -28783,17 +29167,6 @@ l’entrée en vigueur de la présente loi ne sont pas soumis aux dispositions d
 2 Les droits et obligations des souscripteurs et acquéreurs de ces titres
 
 sont régis par le droit jusqu’ici en vigueur.
-
-643
-
-420
-
-RO 27 321
-
-Code des obligations
-
-220
-
 Art. 12
 III. Lettres
 de change
@@ -28801,14 +29174,19 @@ et chèques
 
 Les lettres de change et les chèques créés avant l’entrée en vigueur de
 la présente loi sont soumis, pour tous leurs effets, au droit ancien.
-Art. 13
 
+423
+
+Code des obligations
+
+220
+Art. 13
 G. Communauté
 des créanciers
 
-Les dispositions de l’ordonnance du 20 février 1918644 sur la communauté des créanciers dans les emprunts par obligations, de même que
-les arrêtés complémentaires du Conseil fédéral645, demeurent applicables aux cas qui ont été réglés sous leur empire.
-Art. 14646
+Les dispositions de l’ordonnance du 20 février 1918664 sur la communauté des créanciers dans les emprunts par obligations, de même que
+les arrêtés complémentaires du Conseil fédéral665, demeurent applicables aux cas qui ont été réglés sous leur empire.
+Art. 14666
 
 H. …
 
@@ -28819,7 +29197,7 @@ poursuite pour
 dettes et la
 faillite
 
-…647
+…667
 
 Art. 16
 K. Rapport avec
@@ -28828,30 +29206,32 @@ banques
 I. Réserve
 générale
 
-Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne648.
+Demeurent réservées les prescriptions de la loi fédérale du 8 novembre 1934 sur les banques et les caisses d’épargne668.
 
 Art. 17
 II. Modification
 de certaines
 prescriptions
 
-…649
+…669
 Art. 18
 
 L. Abrogation du
 droit civil fédéral
 
-644
-645
-646
-647
-648
-649
-650
+664
+665
+666
+667
+668
+669
+670
+
+424
 
 Sont abrogées, à compter de l’entrée en vigueur de la présente loi,
 toutes les dispositions contraires du droit civil fédéral, en particulier la
-troisième partie du code fédéral des obligations, du 14 juin 1881650,
+troisième partie du code fédéral des obligations, du 14 juin 1881670,
 intitulée: «Des sociétés commerciales, des papiers-valeurs et des raisons de commerce» (art. 552 à 715, 720 à 880).
 
 [RO 34 231, 35 301, 36 637 913]
@@ -28863,11 +29243,10 @@ RS 952.0
 Les mod. peuvent être consultées au RO 53 185.
 [RO 5 577, 11 449; RS 2 776 art. 103 al. 1. RS 2 3 tit. fin. art. 60 al. 2]
 
-421
-
 Code des obligations
 
 220
+
 Art. 19
 M. Entrée en
 vigueur de la
@@ -28877,15 +29256,15 @@ présente loi
 2 Est excepté le chapitre concernant la communauté des créanciers
 
 dans les emprunts par obligations (art. 1157 à 1182), dont l’entrée en
-vigueur sera fixée par le Conseil fédéral.651
+vigueur sera fixée par le Conseil fédéral.671
 3 Le Conseil fédéral est chargé d’assurer l’exécution de la présente loi.
 
-Dispositions finales du titre vingt-sixième652
+Dispositions finales du titre vingt-sixième672
 Art. 1
 A. Titre final
 du code civil
 
-Le titre final du code civil653 est applicable à la présente loi.
+Le titre final du code civil673 est applicable à la présente loi.
 Art. 2
 
 B. Adaptation
@@ -28919,20 +29298,21 @@ particulières
 1. Bons de
 participation et
 de jouissance
-651
-652
 
 1 Les
 
 art. 656a, 656b, al. 2 et 3, 656c et 656d, ainsi que 656g
 s’appliquent aux sociétés existant dès l’entrée en vigueur de la présente loi, même en cas de non-conformité des statuts ou des conditions
 
+671
+672
+
 Ce chapitre a été mis en vigueur selon le texte du 1er avril 1949 (RO 53 185).
 Introduites par le ch. III de la LF du 4 oct. 1991, en vigueur depuis le 1er juil. 1992
 (RO 1992 733; FF 1983 II 757).
-653 RS 210
+673 RS 210
 
-422
+425
 
 Code des obligations
 
@@ -28971,7 +29351,7 @@ privilégié
 
 Les sociétés qui, en application de l’art. 10 des dispositions finales et
 transitoires de la loi fédérale du 18 décembre 1936 sur la révision des
-titres vingt-quatrième à trente-troisième du code des obligations654,
+titres vingt-quatrième à trente-troisième du code des obligations674,
 ont maintenu des actions à droit de vote privilégié avec une valeur
 nominale inférieure à 10 francs ainsi que les sociétés dont les plus
 grandes actions ont une valeur nominale supérieure à dix fois celle des
@@ -28985,24 +29365,25 @@ Art. 6
 4. Majorités
 qualifiées
 
-654
+674
+
+426
+
+Ci-devant.
 
 Si une société, en reproduisant simplement des dispositions de l’ancien droit, a repris dans ses statuts, pour certaines décisions, les dispositions relatives à des majorités qualifiées, elle peut dans l’année qui
 suit l’entrée en vigueur de cette loi décider de s’adapter au nouveau
 droit à la majorité absolue des voix représentées a l’assemblée générale.
 
-Ci-devant.
-
-423
-
 Code des obligations
 
 220
+
 Art. 7
 C. Modification
 de lois fédérales
 
-…655
+…675
 Art. 8
 
 D. Référendum
@@ -29016,8 +29397,8 @@ en vigueur
 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Dispositions finales du chapitre II du titre
-trente-quatrième656
-1. et 2.657
+trente-quatrième676
+1. et 2.677
 3.
 
 Les décisions de la communauté votées sous le régime de l’ancien droit demeurent valables sous celui du nouveau droit.
@@ -29030,24 +29411,24 @@ l’application de cette disposition.
 En outre les dispositions finales et transitoires de la loi fédérale du 18 décembre 1936 révisant les titres vingt-quatrième à
 trente-troisième du code des obligations sont applicables.
 
-655
-656
-
 4.
 
-La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918658 sur la communauté des créanciers dans les emprunts par obligations.
+La présente loi abroge toutes les dispositions qui lui sont contraires, notamment l’ordonnance du Conseil fédéral du 20 février 1918678 sur la communauté des créanciers dans les emprunts par obligations.
 
 5.
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Les mod. peuvent être consultées au RO 1992 733.
-Introduites par le ch. II de la LF du 1er avril 1949, en vigueur depuis le 1er janv. 1950
-(RO 1949 I 820; FF 1947 III 905).
-657 Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
-658 [RO 34 231, 35 301, 36 637 913]
+675
+676
 
-424
+Les mod. peuvent être consultées au RO 1992 733.
+Introduites par le ch. II de la LF du 1er avr. 1949, en vigueur depuis le 1er janv. 1950
+(RO 1949 I 820; FF 1947 III 905).
+677 Les mod. peuvent être consultées au RO 1949 I 820 ch. II ch. 2.
+678 [RO 34 231, 35 301, 36 637 913]
+
+427
 
 Code des obligations
 
@@ -29102,6 +29483,7 @@ D. Interprétation des contrats; simulation
 E. Objet du contrat
 I. Eléments
 II. Nullité
+428
 
 Art. 11
 
@@ -29115,14 +29497,13 @@ Art. 17
 Art. 18
 Art. 19
 Art. 20
-425
 
 Code des obligations
 
-220
 III. Lésion
 IV. Promesse de contracter
 
+220
 Art. 21
 Art. 22
 
@@ -29182,21 +29563,20 @@ II. Principe
 III. Exceptions
 IV. Obligation d’informer
 
-426
-
 Art. 40a
 Art. 40b
 Art. 40c
 Art. 40d
 
+429
+
 Code des obligations
 
+220
 V. Révocation
 1. Forme et délai
 2. Conséquences
 …
-
-220
 
 Art. 40e
 Art. 40f
@@ -29257,14 +29637,14 @@ F. Responsabilité en matière de clé de signature
 G. Prescription
 H. Responsabilité des fonctionnaires et employés publics
 
+430
+
 Art. 58
 Art. 59
 Art. 59a
 
 Art. 60
 Art. 61
-
-427
 
 Code des obligations
 
@@ -29338,12 +29718,13 @@ Art. 83
 D. Du paiement
 I. Monnaie du pays
 
-428
-
 Art. 84
+
+431
 
 Code des obligations
 
+220
 II. Imputation
 1. En cas de paiement partiel
 2. S’il y a plusieurs dettes
@@ -29353,8 +29734,6 @@ III. Quittance et remise du titre
 1. Droit de les exiger
 2. Effets
 3. Impossibilité de remettre le titre
-
-220
 
 Art. 85
 Art. 86
@@ -29409,21 +29788,22 @@ b. Débiteur en demeure pour les intérêts, arrérages et
 sommes données
 3. Dommage supplémentaire
 
+432
+
 Art. 102
 Art. 103
 Art. 104
 Art. 105
 Art. 106
 
-429
-
 Code des obligations
 
-220
 4. Droit de résiliation
 a. Avec fixation d’un délai
 b. Résiliation immédiate
 c. Effets de la résiliation
+
+220
 
 Art. 107
 Art. 108
@@ -29487,7 +29867,6 @@ I. Délais
 a. En général
 b. En matière de prestations périodiques
 5. Supputation des délais
-430
 
 Art. 127
 Art. 128
@@ -29495,9 +29874,11 @@ Art. 129
 Art. 130
 Art. 131
 Art. 132
+433
 
 Code des obligations
 
+220
 II. Prescription des accessoires
 III. Empêchement et suspension de la prescription
 IV. Interruption
@@ -29511,7 +29892,6 @@ VI. Créance garantie par gage mobilier
 VII. Renonciation à la prescription
 VIII. Invocation de la prescription
 
-220
 Art. 133
 Art. 134
 Art. 135
@@ -29562,6 +29942,8 @@ I. Accomplissement de la condition
 II. Empêchement frauduleux
 III. Conditions prohibées
 
+434
+
 Art. 151
 Art. 152
 Art. 153
@@ -29571,11 +29953,7 @@ Art. 155
 Art. 156
 Art. 157
 
-431
-
 Code des obligations
-
-220
 
 Chapitre III: Des arrhes, du dédit, des retenues de salaire
 et de la clause pénale
@@ -29588,6 +29966,8 @@ I. Droits du créancier
 3. Droit du créancier aux versements partiels en cas de
 résiliation
 II. Montant, nullité et réduction de la peine
+
+220
 
 Art. 158
 Art. 159
@@ -29637,13 +30017,15 @@ II. Contrat entre reprenant et créancier
 1. Offre et acceptation
 2. Offre annulée
 
-432
-
 Art. 175
 Art. 176
 Art. 177
 
+435
+
 Code des obligations
+
+220
 
 III. Effet du changement de débiteur
 1. Accessoires de la dette
@@ -29653,8 +30035,6 @@ V. Cession d’un patrimoine ou d’une entreprise avec actif et
 passif
 VI. Abrogé
 VII. En matière de partages et de ventes immobilières
-
-220
 
 Art. 178
 Art. 179
@@ -29691,6 +30071,7 @@ III. Garantie en raison des défauts de la chose
 1. Objet de la garantie
 a. En général
 b. Dans le commerce du bétail
+436
 
 Art. 184
 Art. 185
@@ -29710,11 +30091,9 @@ Art. 196a
 
 Art. 197
 Art. 198
-433
 
 Code des obligations
 
-220
 2. Garantie exclue
 3. Défauts connus de l’acheteur
 4. Vérification de la chose et avis au vendeur
@@ -29731,6 +30110,7 @@ a. En général
 b. Résiliation en cas de vente de plusieurs choses
 9. Prescription
 
+220
 Art. 199
 Art. 200
 Art. 201
@@ -29767,8 +30147,6 @@ D. Garantie
 E. Profits et risques
 F. Renvoi aux règles de la vente mobilière
 
-434
-
 Art. 211
 Art. 212
 Art. 213
@@ -29788,7 +30166,11 @@ Art. 219
 Art. 220
 Art. 221
 
+437
+
 Code des obligations
+
+220
 
 Chapitre IV: De quelques espèces de vente
 A. Vente sur échantillon
@@ -29797,8 +30179,6 @@ I. Sa nature
 II. Examen chez le vendeur
 III. Examen chez l’acheteur
 Abrogé
-
-220
 
 Art. 222
 Art. 223
@@ -29863,15 +30243,13 @@ D. Conditions et charges
 I. En général
 II. De leur exécution
 III. Droit de retour
+438
 
 Art. 245
 Art. 246
 Art. 247
-435
 
 Code des obligations
-
-220
 
 E. Responsabilité du donateur
 F. Annulation
@@ -29879,6 +30257,8 @@ I. Restitution des biens donnés
 II. Révocation de la promesse de donner et refus d’exécution
 III. Prescription et transfert de l’action aux héritiers
 IV. Décès du donateur
+
+220
 
 Art. 248
 Art. 249
@@ -29931,7 +30311,6 @@ chose
 F. Inexécution ou exécution imparfaite du contrat lors de
 la délivrance de la chose
 G. Défauts pendant le bail
-436
 
 Art. 257
 Art. 257a
@@ -29945,8 +30324,11 @@ Art. 257h
 
 Art. 258
 
+439
+
 Code des obligations
 
+220
 I. Obligation du locataire de faire les menus travaux de
 nettoyage et de réparation
 II. Droits du locataire
@@ -29961,8 +30343,6 @@ b. Exception
 a. Principe
 b. Libération des loyers consignés
 c. Procédure
-
-220
 
 Art. 259
 Art. 259a
@@ -30014,6 +30394,8 @@ III. Congé extraordinaire
 1. Justes motifs
 2. Faillite du locataire
 
+440
+
 Art. 266
 Art. 266a
 Art. 266b
@@ -30024,11 +30406,8 @@ Art. 266f
 Art. 266g
 Art. 266h
 
-437
-
 Code des obligations
 
-220
 3. Décès du locataire
 4. Chose mobilière
 IV. Forme du congé pour les habitations et les locaux
@@ -30039,6 +30418,7 @@ a. Congé donné par le locataire
 b. Congé donné par le bailleur
 3. Nullité du congé
 
+220
 Art. 266i
 Art. 266k
 
@@ -30084,9 +30464,6 @@ III. Contestation des loyers indexés
 IV. Contestation des loyers échelonnés
 
 F. Validité du bail pendant la procédure de contestation
-Chapitre III: Protection contre les congés concernant les
-baux d’habitations et de locaux commerciaux
-438
 
 Art. 269
 Art. 269a
@@ -30103,10 +30480,14 @@ Art. 270d
 
 Art. 270e
 
+441
+
 Code des obligations
 
 220
 
+Chapitre III: Protection contre les congés concernant les
+baux d’habitations et de locaux commerciaux
 A. Annulabilité du congé
 I. En général
 II. Congé donné par le bailleur
@@ -30170,21 +30551,17 @@ II. Diligence, égards envers les voisins et entretien de la chose
 1. Diligence et égards envers les voisins
 2. Entretien de la chose
 3. Violation de ses devoirs par le fermier
-III. Obligation d’aviser le bailleur
+442
 
 Art. 281
 Art. 282
 Art. 283
 Art. 284
 Art. 285
-Art. 286
-
-439
 
 Code des obligations
 
-220
-
+III. Obligation d’aviser le bailleur
 IV. Obligation de tolérer les réparations et inspections de la
 chose
 
@@ -30208,6 +30585,8 @@ III. Congé extraordinaire
 IV. Forme du congé pour les habitations et les locaux
 commerciaux
 
+220
+Art. 286
 Art. 287
 
 Art. 288
@@ -30253,19 +30632,19 @@ Art. 302
 Art. 303
 Art. 304
 
-Titre neuvième: Du prêt
-Chapitre premier: Du prêt à usage
-A. Définition
-
-440
-
-Art. 305
+443
 
 Code des obligations
 
 220
 
+Titre neuvième: Du prêt
+Chapitre premier: Du prêt à usage
+A. Définition
 B. Effets
+
+Art. 305
+
 I. Droits de l’emprunteur
 II. Frais d’entretien
 III. Responsabilité solidaire
@@ -30324,6 +30703,8 @@ IV. Heures de travail supplémentaires
 V. Directives générales et instructions à observer
 VI. Responsabilité du travailleur
 
+444
+
 Art. 321
 Art. 321a
 Art. 321b
@@ -30331,17 +30712,13 @@ Art. 321c
 Art. 321d
 Art. 321e
 
-C. Obligations de l’employeur
-I. Salaire
-1. Nature et montant en général
-
-Art. 322
-
-441
-
 Code des obligations
 
 220
+
+C. Obligations de l’employeur
+I. Salaire
+1. Nature et montant en général
 2. Participation au résultat de l’exploitation
 3. Provision
 a. Naissance du droit à la provision
@@ -30378,11 +30755,8 @@ a. Durée
 b. Réduction
 c. Continuité et date
 d. Salaire
-3. Congé pour les activités de jeunesse extra-scolaires
-4. Congé de maternité
-IX. Autres obligations
-442
 
+Art. 322
 Art. 322a
 Art. 322b
 Art. 322c
@@ -30409,16 +30783,20 @@ Art. 329a
 Art. 329b
 Art. 329c
 Art. 329d
-Art. 329e
-Art. 329f
+445
 
 Code des obligations
 
+220
+3. Congé pour les activités de jeunesse extra-scolaires
+4. Congé de maternité
+IX. Autres obligations
 1. Sûreté
 2. Certificat
 3. Obligation d’informer
 
-220
+Art. 329e
+Art. 329f
 Art. 330
 Art. 330a
 Art. 330b
@@ -30469,9 +30847,8 @@ IIbis. Licenciement collectif
 5. Plan social
 a. Définition et principe
 b. Obligation de négocier
-c. Plan social établi par sentence arbitrale
-d. Licenciement collectif pendant une procédure de faillite
-ou de concordat
+
+446
 
 Art. 334
 Art. 335
@@ -30484,15 +30861,12 @@ Art. 335f
 Art. 335g
 Art. 335h
 Art. 335i
-Art. 335j
-Art. 335k
-
-443
 
 Code des obligations
 
-220
-
+c. Plan social établi par sentence arbitrale
+d. Licenciement collectif pendant une procédure de faillite
+ou de concordat
 III. Protection contre les congés
 1. Résiliation abusive
 a. Principe
@@ -30529,10 +30903,10 @@ H. Impossibilité de renoncer et prescription
 I. Réserve en faveur du droit public; ses effets de droit
 civil
 …
-Chapitre II: Des contrats individuels de travail de
-caractère spécial
 
-444
+220
+Art. 335j
+Art. 335k
 
 Art. 336
 Art. 336a
@@ -30560,11 +30934,14 @@ Art. 340c
 Art. 341
 Art. 342
 Art. 343
+447
 
 Code des obligations
 
 220
 
+Chapitre II: Des contrats individuels de travail de
+caractère spécial
 A. Du contrat d’apprentissage
 I. Définition et formation
 1. Définition
@@ -30625,18 +31002,15 @@ I. Définition et formation
 1. Définition
 2. Communication des conditions de travail
 II. Obligations spéciales du travailleur
-1. Exécution du travail
-2. Matériel et instruments de travail
+448
 
 Art. 351
 Art. 351a
-Art. 352
-Art. 352a
-445
 
 Code des obligations
 
-220
+1. Exécution du travail
+2. Matériel et instruments de travail
 III. Obligations spéciales de l’employeur
 1. Acceptation du produit du travail
 2. Salaire
@@ -30644,6 +31018,9 @@ a. Paiement
 b. En cas d’empêchement de travailler
 IV. Fin
 
+220
+Art. 352
+Art. 352a
 Art. 353
 Art. 353a
 Art. 353b
@@ -30682,11 +31059,6 @@ B. Du contrat-type de travail
 I. Définition et objet
 II. Autorités compétentes et procédure
 III. Effets
-
-Art. 359
-Art. 359a
-Art. 360
-
 IV. Salaires minimaux
 1. Conditions
 2. Commissions tripartites
@@ -30695,6 +31067,9 @@ IV. Salaires minimaux
 5. Qualité pour agir des associations
 6. Communication
 
+Art. 359
+Art. 359a
+Art. 360
 Art. 360a
 Art. 360b
 Art. 360c
@@ -30702,20 +31077,19 @@ Art. 360d
 Art. 360e
 Art. 360f
 
-Chapitre IV: Dispositions impératives
-A. Dispositions auxquelles il ne peut être dérogé ni au
-détriment de l’employeur ni à celui du travailleur
-446
-
-Art. 361
+449
 
 Code des obligations
 
+220
+
+Chapitre IV: Dispositions impératives
+A. Dispositions auxquelles il ne peut être dérogé ni au
+détriment de l’employeur ni à celui du travailleur
 B. Dispositions auxquelles il ne peut pas être dérogé au
 détriment du travailleur
 
-220
-
+Art. 361
 Art. 362
 
 Titre onzième: Du contrat d’entreprise
@@ -30772,27 +31146,27 @@ B. Effets du contrat
 I. Transfert et garantie
 II. Droit de disposition de l’auteur
 III. Nombre des éditions
-IV. Reproduction et vente
-V. Améliorations et corrections
-VI. Editions d’ensemble et publications séparées
+450
 
 Art. 380
 Art. 381
 Art. 382
 Art. 383
-Art. 384
-Art. 385
-Art. 386
-447
 
 Code des obligations
 
-220
+IV. Reproduction et vente
+V. Améliorations et corrections
+VI. Editions d’ensemble et publications séparées
 VII. Droit de traduction
 VIII. Honoraires de l’auteur
 1. Leur montant
 2. Exigibilité, décompte et exemplaires gratuits
 
+220
+Art. 384
+Art. 385
+Art. 386
 Art. 387
 Art. 388
 Art. 389
@@ -30846,25 +31220,26 @@ I. Causes
 2. Mort, incapacité, faillite
 II. Effets de l’extinction du mandat
 
+Art. 404
+Art. 405
+Art. 406
+
+451
+
+Code des obligations
+
+220
+
 Chapitre premierbis: Du mandat visant à la conclusion
 d’un mariage ou à l’établissement d’un partenariat
 A. Définition et droit applicable
 B. Présentation de personnes venant de l’étranger ou s’y
 rendant
-448
-
-Art. 404
-Art. 405
-Art. 406
-
-Art. 406a
-
-Code des obligations
-
 I. Frais du voyage de rapatriement
 II. Autorisation
 
-220
+Art. 406a
+
 Art. 406b
 Art. 406c
 
@@ -30928,21 +31303,17 @@ Art. 418b
 
 B. Obligations de l’agent
 I. Règles générales et ducroire
+
+452
+
+Art. 418c
+
+Code des obligations
+
 II. Obligation de garder le secret et prohibition de faire
 concurrence
 
 C. Pouvoir de représentation
-
-Art. 418c
-Art. 418d
-
-Art. 418e
-449
-
-Code des obligations
-
-220
-
 D. Obligations du mandant
 I. En général
 II. Provision
@@ -30956,6 +31327,11 @@ III. Empêchement de travailler
 IV. Frais et débours
 V. Droit de rétention
 
+220
+
+Art. 418d
+
+Art. 418e
 Art. 418f
 
 Art. 418g
@@ -31008,13 +31384,14 @@ Art. 424
 Titre quinzième: De la commission
 A. Commission de vente et d’achat
 I. Définition
-II. Obligations du commissionnaire
-450
 
 Art. 425
+453
 
 Code des obligations
 
+220
+II. Obligations du commissionnaire
 1. Avis obligatoire et assurance
 2. Soins à donner aux marchandises
 3. Prix fixé par le commettant
@@ -31035,7 +31412,6 @@ c. Déchéance
 
 B. Du commissionnaire- expéditeur
 
-220
 Art. 426
 Art. 427
 Art. 428
@@ -31071,7 +31447,7 @@ c. Responsabilité pour les intermédiaires
 3. Avis obligatoire
 4. Droit de rétention
 5. Fin de l’action en responsabilité
-6. Procédure
+454
 
 Art. 440
 
@@ -31088,18 +31464,18 @@ Art. 449
 Art. 450
 Art. 451
 Art. 452
-Art. 453
-451
 
 Code des obligations
 
-220
+6. Procédure
 7. Prescription de l’action en dommages-intérêts
 
 C. Entreprises de transport de l’Etat ou autorisées par lui
 D. Emploi d’une entreprise publique de transport
 E. Responsabilité du commissionnaire-expéditeur
 
+220
+Art. 453
 Art. 454
 
 Art. 455
@@ -31159,17 +31535,19 @@ III. Obligations du dépositaire
 2. Restitution
 a. Droits du déposant
 b. Droits du dépositaire
-452
+c. Lieu de la restitution
 
 Art. 472
 Art. 473
 Art. 474
 Art. 475
 Art. 476
+Art. 477
+455
 
 Code des obligations
 
-c. Lieu de la restitution
+220
 3. Responsabilité en cas de dépôt reçu conjointement
 4. Droits de propriété prétendus par des tiers
 IV. Séquestre
@@ -31182,8 +31560,6 @@ III. Mélange de choses entreposées
 IV. Droits de l’entrepositaire
 V. Restitution des marchandises
 
-220
-Art. 477
 Art. 478
 Art. 479
 Art. 480
@@ -31233,6 +31609,8 @@ c. Poursuite de la caution
 d. Exceptions
 e. Devoir de diligence du créancier; remise des gages et des
 titres
+f. Droit d’imposer le paiement
+456
 
 Art. 495
 Art. 496
@@ -31244,13 +31622,10 @@ Art. 500
 Art. 501
 Art. 502
 Art. 503
-453
+Art. 504
 
 Code des obligations
 
-220
-
-f. Droit d’imposer le paiement
 g. Avis du créancier et intervention dans la faillite et le
 concordat du débiteur
 2. Rapports entre la caution et le débiteur
@@ -31258,7 +31633,8 @@ a. Droit à des sûretés et à la libération
 b. Droit de recours de la caution aa. En général
 bb. Avis du paiement opéré par la caution
 
-Art. 504
+220
+
 Art. 505
 Art. 506
 Art. 507
@@ -31312,8 +31688,7 @@ IV. Nullité et réduction
 V. Extinction
 1. Dénonciation
 2. Résiliation unilatérale
-
-454
+3. Résiliation en cas de mort du débiteur
 
 Art. 521
 Art. 522
@@ -31322,14 +31697,16 @@ Art. 524
 Art. 525
 Art. 526
 Art. 527
+Art. 528
+
+457
 
 Code des obligations
 
-3. Résiliation en cas de mort du débiteur
+220
+
 VI. Incessibilité et réalisation en cas de faillite ou de saisie
 
-220
-Art. 528
 Art. 529
 
 Titre vingt-troisième: De la société simple
@@ -31383,6 +31760,8 @@ III. Liquidation
 3. Mode de la liquidation
 IV. Responsabilité envers les tiers
 
+458
+
 Art. 545
 Art. 546
 Art. 547
@@ -31391,15 +31770,13 @@ Art. 549
 Art. 550
 Art. 551
 
-Troisième partie: Des sociétés commerciales et de la
-société coopérative
-Titre vingt-quatrième: De la société en nom collectif
-455
-
 Code des obligations
 
 220
 
+Troisième partie: Des sociétés commerciales et de la
+société coopérative
+Titre vingt-quatrième: De la société en nom collectif
 Chapitre premier: Définition et constitution de la société
 A. Sociétés exerçant une activité commerciale
 B. Sociétés n’exerçant pas une activité commerciale
@@ -31452,11 +31829,6 @@ D. Situation des créanciers personnels d’un associé
 E. Compensation
 Chapitre IV: Dissolution de la société et sortie des associés
 A. En général
-B. Dissolution requise par les créanciers d’un associé
-C. Sortie d’un ou plusieurs associés
-I. Convention
-II. Exclusion par le juge
-456
 
 Art. 568
 Art. 569
@@ -31466,19 +31838,26 @@ Art. 571
 Art. 572
 Art. 573
 Art. 574
-Art. 575
-Art. 576
-Art. 577
+459
 
 Code des obligations
 
 220
 
+B. Dissolution requise par les créanciers d’un associé
+C. Sortie d’un ou plusieurs associés
+
+Art. 575
+
+I. Convention
+II. Exclusion par le juge
 III. Exclusion par les autres associés
 IV. Société composée de deux associés
 V. Somme due à l’associé sortant
 VI. Inscription
 
+Art. 576
+Art. 577
 Art. 578
 Art. 579
 Art. 580
@@ -31521,10 +31900,6 @@ Titre vingt-cinquième: De la société en commandite
 Chapitre premier: Définition et constitution de la société
 A. Sociétés exerçant une activité commerciale
 B. Sociétés n’exerçant pas une activité commerciale
-
-Art. 594
-Art. 595
-
 C. Inscription au registre du commerce
 I. Lieu et apports en nature
 II. Formes à observer
@@ -31533,22 +31908,24 @@ Chapitre II: Rapports des associés entre eux
 A. Liberté du contrat. Renvoi aux règles de la société en
 nom collectif
 B. Gestion
-C. Situation du commanditaire
+460
 
+Art. 594
+Art. 595
 Art. 596
 Art. 597
 
 Art. 598
 Art. 599
-Art. 600
-457
 
 Code des obligations
 
-220
-
+C. Situation du commanditaire
 D. Participation aux bénéfices et aux pertes
 
+220
+
+Art. 600
 Art. 601
 
 Chapitre III: Rapports de la société envers les tiers
@@ -31609,8 +31986,6 @@ III. Cours d’émission
 D. Actionnaires
 E. Statuts
 I. Dispositions nécessaires
-II. Autres dispositions
-458
 
 Art. 620
 Art. 621
@@ -31620,11 +31995,13 @@ Art. 624
 
 Art. 625
 Art. 626
+461
 
 Code des obligations
 
 220
 
+II. Autres dispositions
 1. En général
 2. Dispositions particulières relatives aux apports en nature,
 aux reprises de biens et aux avantages particuliers
@@ -31693,18 +32070,15 @@ I. Augmentation ordinaire et augmentation autorisée
 a. Base statutaire
 b. Adaptation des statuts
 3. Dispositions communes
-a. Souscription d’actions
+462
 
 Art. 650
 Art. 651
 Art. 651a
-Art. 652
-459
 
 Code des obligations
 
-220
-
+a. Souscription d’actions
 b. Prospectus d’émission
 c. Droit de souscription préférentiel
 d. Libération des apports
@@ -31732,6 +32106,8 @@ III. Actions privilégiées
 …
 2. Droits attachés aux actions privilégiées
 
+220
+Art. 652
 Art. 652a
 Art. 652b
 Art. 652c
@@ -31767,8 +32143,6 @@ a. En général
 b. Droits de souscription préférentiels
 
 M. Bons de jouissance
-…
-460
 
 Art. 656a
 Art. 656b
@@ -31779,11 +32153,14 @@ Art. 656f
 Art. 656g
 
 Art. 657
-Art. 658
+463
 
 Code des obligations
 
 220
+…
+
+Art. 658
 
 N. Acquisition par la société de ses propres actions
 I. Limitations
@@ -31853,18 +32230,20 @@ Art. 679
 
 F. Versements des actionnaires
 I. Objet
-II. Effets de la demeure
-1. Aux termes de la loi et des statuts
+
+464
 
 Art. 680
-Art. 681
-461
 
 Code des obligations
 
-220
+II. Effets de la demeure
+1. Aux termes de la loi et des statuts
 2. Appels de versements
 
+220
+
+Art. 681
 Art. 682
 
 G. Emission et transfert
@@ -31920,9 +32299,6 @@ III. Droit de vote à l’assemblée générale
 1. Principe
 2. Actions à droit de vote privilégié
 3. Naissance du droit de vote
-4. Droit de vote exclu
-IV. Droits de contrôle des actionnaires
-462
 
 Art. 689
 Art. 689a
@@ -31935,10 +32311,13 @@ Art. 691
 Art. 692
 Art. 693
 Art. 694
-Art. 695
+465
 
 Code des obligations
 
+220
+4. Droit de vote exclu
+IV. Droits de contrôle des actionnaires
 1. Communication du rapport de gestion
 2. Renseignements et consultation
 V. Droit à l’institution d’un contrôle spécial
@@ -31951,8 +32330,15 @@ V. Droit à l’institution d’un contrôle spécial
 7. Frais
 
 Abrogé
+K. Obligation d’annoncer de l’actionnaire
+I. Annonce de l’acquisition d’actions au porteur
+II. Annonce de l’ayant droit économique des actions
+III. Annonce auprès d’un intermédiaire financier et obligation
+de renseigner incombant à ce dernier
+IV. Liste
+V. Non-respect des obligations d’annoncer
 
-220
+Art. 695
 Art. 696
 Art. 697
 Art. 697a
@@ -31964,6 +32350,11 @@ Art. 697f
 Art. 697g
 
 Art. 697h
+Art. 697i
+Art. 697j
+Art. 697k
+Art. 697l
+Art. 697m
 
 Chapitre III: Organisation de la société
 A. Assemblée générale
@@ -31977,12 +32368,13 @@ IV. Participation des membres du conseil d’administration
 V. Décisions et élections
 1. En général
 2. Décisions importantes
+3. Conversion d’actions au porteur en actions nominatives
 VI. Droit de révoquer le conseil d’administration et l’organe
 de révision
 VII. Droit d’attaquer les décisions de l’assemblée générale
 1. Qualité pour agir et motifs
 2. Procédure
-VIII. Nullité
+466
 
 Art. 698
 Art. 699
@@ -31992,73 +32384,73 @@ Art. 702
 Art. 702a
 Art. 703
 Art. 704
+Art. 704a
 Art. 705
 Art. 706
 Art. 706a
+
+Code des obligations
+
+VIII. Nullité
+
+220
 Art. 706b
 
 B. Conseil d’administration
 I. En général
 1. Eligibilité
+Art. 707
 …
+Art. 708
 2. Représentation de catégories et de groupes d’actionnaires
+Art. 709
 3. Durée des fonctions
+Art. 710
 …
+Art. 711
 II. Organisation
 1. Président et secrétaire
-
-Art. 707
-Art. 708
-Art. 709
-Art. 710
-Art. 711
 Art. 712
-463
-
-Code des obligations
-
-220
 2. Décisions
+Art. 713
 3. Décisions nulles
+Art. 714
 4. Droit à la convocation
+Art. 715
 5. Droit aux renseignements et à la consultation
+Art. 715a
 III. Attributions
 1. En général
+Art. 716
 2. Attributions inaliénables
+Art. 716a
 3. Délégation de la gestion
+Art. 716b
 IV. Devoirs de diligence et de fidélité
+Art. 717
 V. Représentation
 1. En général
+Art. 718
 2. Etendue et limitation
+Art. 718a
 3. Contrat entre la société et son représentant
+Art. 718b
 4. Signature
+Art. 719
 5. Inscription
+Art. 720
 6. Fondés de procuration et mandataires commerciaux
+Art. 721
 VI. Responsabilité pour les organes
+Art. 722
 …
+Art. 723 et 724
 VII. Perte de capital et surendettement
 1. Avis obligatoires
-2. Ouverture ou ajournement de la faillite
-VIII. Révocation et suspension
-
-Art. 713
-Art. 714
-Art. 715
-Art. 715a
-Art. 716
-Art. 716a
-Art. 716b
-Art. 717
-Art. 718
-Art. 718a
-Art. 718b
-Art. 719
-Art. 720
-Art. 721
-Art. 722
-Art. 723 et 724
 Art. 725
+2. Ouverture ou ajournement de la faillite
 Art. 725a
+VIII. Révocation et suspension
 Art. 726
 
 C. Organe de révision
@@ -32067,6 +32459,15 @@ I. Obligation de révision
 2. Contrôle restreint
 II. Exigences auxquelles les organes de révision doivent
 satisfaire
+
+Art. 727
+Art. 727a
+
+467
+
+Code des obligations
+
+220
 1. Pour un contrôle ordinaire
 2. Pour un contrôle restreint
 III. Contrôle ordinaire
@@ -32077,22 +32478,6 @@ b. Rapport de révision
 c. Avis obligatoires
 IV. Contrôle restreint (review)
 1. Indépendance de l’organe de révision
-
-464
-
-Art. 727
-Art. 727a
-
-Art. 727b
-Art. 727c
-Art. 728
-Art. 728a
-Art. 728b
-Art. 728c
-Art. 729
-
-Code des obligations
-
 2. Attributions de l’organe de révision
 a. Objet et étendue du contrôle
 b. Rapport de révision
@@ -32105,8 +32490,13 @@ V. Dispositions communes
 5. Approbation des comptes et emploi du bénéfice
 6. Dispositions spéciales
 
-220
-
+Art. 727b
+Art. 727c
+Art. 728
+Art. 728a
+Art. 728b
+Art. 728c
+Art. 729
 Art. 729a
 Art. 729b
 Art. 729c
@@ -32145,6 +32535,15 @@ Art. 738
 
 B. Dissolution avec liquidation
 I. La société pendant sa liquidation. Compétence
+
+468
+
+Art. 739
+
+Code des obligations
+
+220
+
 II. Désignation et révocation des liquidateurs
 1. Désignation
 2. Révocation
@@ -32154,9 +32553,9 @@ III. Objet de la liquidation
 3. Protection de créanciers
 4. Répartition de l’actif
 IV. Radiation au registre du commerce
-V. Conservation des livres de la société
+V. Conservation du registre des actions, des livres de la
+société et de la liste
 
-Art. 739
 Art. 740
 Art. 741
 Art. 742
@@ -32165,12 +32564,6 @@ Art. 744
 Art. 745
 Art. 746
 Art. 747
-
-465
-
-Code des obligations
-
-220
 
 C. Dissolution sans liquidation
 I. …
@@ -32219,12 +32612,19 @@ Art. 763
 Titre vingt-septième: De la société en commandite par
 actions
 A. Définition
+
+Art. 764
+469
+
+Code des obligations
+
+220
+
 B. Administration
 I. Désignation et pouvoirs
 II. Adhésion à des décisions de l’assemblée générale
 III. Retrait du pouvoir d’administrer et de représenter la société
 
-Art. 764
 Art. 765
 Art. 766
 Art. 767
@@ -32236,17 +32636,11 @@ II. Action en responsabilité
 D. Dissolution
 E. Dénonciation
 
-466
-
 Art. 768
 Art. 769
 
 Art. 770
 Art. 771
-
-Code des obligations
-
-220
 
 Titre vingt-huitième De la société à responsabilité
 limitée
@@ -32294,7 +32688,7 @@ K. Modification des statuts
 L. Augmentation du capital social
 
 M. Réduction du capital social
-N. Acquisition par la société de parts sociales propres
+470
 
 Art. 779
 Art. 779a
@@ -32303,6 +32697,13 @@ Art. 780
 Art. 781
 
 Art. 782
+
+Code des obligations
+
+N. Acquisition par la société de parts sociales propres
+
+220
+
 Art. 783
 
 Chapitre II Droits et obligations des associés
@@ -32314,23 +32715,11 @@ a. Forme
 b. Exigences relatives à l’approbation
 c. Moment du transfert
 2. Modes particuliers d’acquisition
-
-Art. 784
-
-Art. 785
-Art. 786
-Art. 787
-Art. 788
-
-467
-
-Code des obligations
-
-220
 3. Détermination de la valeur réelle
 4. Usufruit
 5. Droit de gage
 III. Registre des parts sociales
+IIIbis. Annonce de l’ayant droit économique des parts sociales
 IV. Inscription au registre du commerce
 V. Propriété de plusieurs ayants droit
 
@@ -32346,10 +32735,17 @@ I. Versements supplémentaires
 II. Prestations accessoires
 III. Introduction subséquente
 
+Art. 784
+
+Art. 785
+Art. 786
+Art. 787
+Art. 788
 Art. 789
 Art. 789a
 Art. 789b
 Art. 790
+Art. 790a
 Art. 791
 Art. 792
 
@@ -32373,8 +32769,6 @@ F. Parts sociales privilégiées
 G. Restitution de prestations
 H. Réserves
 J. Remise du rapport de gestion
-K. Droit aux renseignements et à la consultation
-L. Devoir de fidélité et interdiction de faire concurrence
 
 Art. 798
 Art. 798a
@@ -32384,6 +32778,16 @@ Art. 799
 Art. 800
 Art. 801
 Art. 801a
+
+471
+
+Code des obligations
+
+220
+
+K. Droit aux renseignements et à la consultation
+L. Devoir de fidélité et interdiction de faire concurrence
+
 Art. 802
 Art. 803
 
@@ -32396,7 +32800,11 @@ III. Droit de vote
 2. Interdiction de voter
 3. Usufruit
 IV. Droit de veto
-468
+V. Décisions
+1. En général
+2. Voix prépondérante
+3. Décisions importantes
+VI. Contestation des décisions de l’assemblée des associés
 
 Art. 804
 Art. 805
@@ -32404,17 +32812,6 @@ Art. 806
 Art. 806a
 Art. 806b
 Art. 807
-
-Code des obligations
-
-V. Décisions
-1. En général
-2. Voix prépondérante
-3. Décisions importantes
-VI. Contestation des décisions de l’assemblée des associés
-
-220
-
 Art. 808
 Art. 808a
 Art. 808b
@@ -32461,6 +32858,12 @@ Art. 821a
 
 B. Départ d’associés
 I. Sortie
+472
+
+Art. 822
+
+Code des obligations
+
 II. Sortie conjointe
 III. Exclusion
 IV. Mesures provisionnelles
@@ -32470,7 +32873,7 @@ V. Indemnisation
 
 C. Liquidation
 
-Art. 822
+220
 Art. 822a
 Art. 823
 Art. 824
@@ -32483,12 +32886,6 @@ Chapitre V Responsabilité
 Art. 827
 
 Titre vingt-neuvième: De la société coopérative
-469
-
-Code des obligations
-
-220
-
 Chapitre premier: Définition et constitution de la société
 A. Société coopérative du droit des obligations
 B. Sociétés coopératives de droit public
@@ -32535,7 +32932,19 @@ A. Sortie
 I. Libre exercice du droit de sortie
 II. Limitation du droit de sortie
 III. Délai de dénonciation et date de la sortie
+
+Art. 842
+Art. 843
+Art. 844
+473
+
+Code des obligations
+
+220
+
 IV. Exercice du droit de sortie en cas de faillite et de saisie
+
+Art. 845
 
 B. Exclusion
 C. Décès de l’associé
@@ -32555,18 +32964,6 @@ Art. 850
 F. Sortie du nouvel associé
 Chapitre IV: Droits et obligations des associés
 A. Constatation de la qualité d’associé
-470
-
-Art. 842
-Art. 843
-Art. 844
-Art. 845
-
-Art. 851
-Art. 852
-
-Code des obligations
-
 B. Titres de part sociale
 C. Egalité entre associés
 D. Droits des associés
@@ -32585,8 +32982,8 @@ IV. Droit à l’avoir social
 1. Aux termes des statuts
 2. Aux termes de la loi
 
-220
-
+Art. 851
+Art. 852
 Art. 853
 Art. 854
 Art. 855
@@ -32610,6 +33007,18 @@ III. Responsabilité
 a. Responsabilité illimitée
 b. Responsabilité restreinte
 c. Versements supplémentaires
+
+474
+
+Art. 866
+Art. 867
+Art. 868
+Art. 869
+Art. 870
+Art. 871
+
+Code des obligations
+
 d. Restrictions inadmissibles
 e. En cas de faillite sociale
 f. Modification du régime de la responsabilité
@@ -32620,12 +33029,7 @@ i. Avis donné des admissions et sorties au registre du
 commerce
 k. Prescription de l’action en responsabilité
 
-Art. 866
-Art. 867
-Art. 868
-Art. 869
-Art. 870
-Art. 871
+220
 Art. 872
 Art. 873
 Art. 874
@@ -32637,14 +33041,6 @@ Art. 878
 Chapitre V: Organisation de la société
 A. Assemblée générale
 I. Ses pouvoirs
-
-Art. 879
-471
-
-Code des obligations
-
-220
-
 II. Votation par correspondance
 III. Convocation
 1. Droit et obligation de convoquer
@@ -32662,6 +33058,7 @@ IX. Droit d’attaquer les décisions de l’assemblée générale
 X. Assemblée des délégués
 XI. Régime exceptionnel des sociétés d’assurance
 
+Art. 879
 Art. 880
 Art. 881
 Art. 882
@@ -32687,6 +33084,20 @@ IV. Gestion et représentation
 1. En général
 2. Etendue et limitation des pouvoirs
 3. Contrat entre la société et son représentant
+
+Art. 894
+Art. 895
+Art. 896
+Art. 897
+Art. 898
+Art. 899
+Art. 899a
+475
+
+Code des obligations
+
+220
+
 4. Signature
 5. Inscription
 V. Obligations
@@ -32696,13 +33107,6 @@ du capital
 VI. Restitution de paiements
 VII. Suspension et révocation
 
-Art. 894
-Art. 895
-Art. 896
-Art. 897
-Art. 898
-Art. 899
-Art. 899a
 Art. 900
 Art. 901
 Art. 902
@@ -32715,18 +33119,12 @@ I. En général
 II. Contrôle de la liste des associés
 
 D. Carences dans l’organisation de la société
-472
+…
 
 Art. 906
 Art. 907
 
 Art. 908
-
-Code des obligations
-
-…
-
-220
 Art. 909 et 910
 
 Chapitre VI: Dissolution de la société
@@ -32772,6 +33170,11 @@ Art. 925
 Chapitre IX: Participation de corporations
 de droit public
 Art. 926
+476
+
+Code des obligations
+
+220
 
 Quatrième partie: Du registre du commerce, des
 raisons de commerce et de la comptabilité commerciale
@@ -32791,11 +33194,6 @@ Art. 929
 Art. 929a
 Art. 930
 Art. 931
-473
-
-Code des obligations
-
-220
 
 B. Inscriptions
 I. Réquisition
@@ -32842,6 +33240,13 @@ Art. 943
 Titre trente et unième: Des raisons de commerce
 A. Formation des raisons de commerce
 I. En général
+
+Art. 944
+477
+
+Code des obligations
+
+220
 II. Entreprises individuelles
 1. Eléments essentiels
 2. Droit exclusif d’user de la raison inscrite
@@ -32854,36 +33259,30 @@ b. Modification
 2. Société anonyme, société à responsabilité limitée et
 société coopérative
 3. Droit exclusif à la raison de commerce inscrite
-474
+IV. Succursales
+V. Reprise d’une maison existante
+VI. Changement de nom
 
-Art. 944
+Art. 950
+Art. 951
+Art. 952
+Art. 953
+Art. 954
+
+B. Obligation d’utiliser la raison de commerce et le nom
+C. Contrôle officiel
+D. Protection des raisons de commerce
+
+Art. 954a
+Art. 955
+Art. 956
+
 Art. 945
 Art. 946
 
 Art. 947
 Art. 948
 Art. 949
-Art. 950
-Art. 951
-
-Code des obligations
-
-IV. Succursales
-V. Reprise d’une maison existante
-VI. Changement de nom
-
-B. Obligation d’utiliser la raison de commerce et le nom
-C. Contrôle officiel
-D. Protection des raisons de commerce
-
-220
-Art. 952
-Art. 953
-Art. 954
-
-Art. 954a
-Art. 955
-Art. 956
 
 Titre trente-deuxième: De la comptabilité
 commerciale et de la présentation des comptes
@@ -32902,6 +33301,9 @@ IV. Présentation, monnaie et langue
 
 D. Publication et consultation
 E. Tenue et conservation des livres
+Chapitre II: Comptes annuels
+A. Bilan
+478
 
 Art. 957
 Art. 957a
@@ -32914,8 +33316,8 @@ Art. 958d
 Art. 958e
 Art. 958f
 
-Chapitre II: Comptes annuels
-A. Bilan
+Code des obligations
+
 I. But du bilan, conditions pour la comptabilisation au bilan
 II. Structure minimale
 
@@ -32928,7 +33330,9 @@ II. Actifs
 2. Actifs ayant un prix courant observable
 3. Stocks et prestations de services non facturées
 4. Actif immobilisé
+III. Dettes
 
+220
 Art. 959
 Art. 959a
 
@@ -32939,14 +33343,6 @@ Art. 960a
 Art. 960b
 Art. 960c
 Art. 960d
-
-475
-
-Code des obligations
-
-220
-III. Dettes
-
 Art. 960e
 
 Chapitre III:
@@ -32984,6 +33380,12 @@ Art. 963b
 
 Art. 961
 
+479
+
+Code des obligations
+
+220
+
 Cinquième partie: Des papiers-valeurs
 Titre trente-troisième: Des titres nominatifs,
 au porteur ou à ordre
@@ -33000,19 +33402,6 @@ D. Conversion
 E. Annulation
 I. Conditions
 II. Procédure. Effets
-476
-
-Art. 965
-Art. 966
-Art. 967
-Art. 968
-Art. 969
-
-Art. 970
-Art. 971
-Art. 972
-
-Code des obligations
 
 F. Dispositions spéciales
 G. Dépôt collectif, certificat global et droits-valeurs
@@ -33033,7 +33422,15 @@ B. Exceptions du débiteur
 I. En général
 II. Coupons d’intérêts au porteur
 
-220
+Art. 965
+Art. 966
+Art. 967
+Art. 968
+Art. 969
+
+Art. 970
+Art. 971
+Art. 972
 
 Art. 973
 Art. 973a
@@ -33052,6 +33449,13 @@ Art. 980
 C. Annulation
 I. En général
 1. Requête
+
+480
+
+Art. 981
+
+Code des obligations
+
 2. Défense de payer
 3. Sommation et délai
 4. Mode de publication
@@ -33063,7 +33467,7 @@ III. Procédure pour les billets de banque, etc.
 
 D. Cédules hypothécaires
 
-Art. 981
+220
 Art. 982
 Art. 983
 Art. 984
@@ -33082,15 +33486,6 @@ B. De la lettre de change
 I. De la création et de la forme de la lettre de change
 1. Enonciations
 2. Défaut d’énonciations
-
-Art. 991
-Art. 992
-477
-
-Code des obligations
-
-220
-
 3. Espèces
 4. Lettre de change domiciliée
 5. Promesse d’intérêts
@@ -33110,25 +33505,9 @@ c. Légitimation du porteur
 
 5. Exceptions
 6. Endossement par procuration
-7. Endossement pignoratif
-8. Endossement postérieur à l’échéance ou au protêt
-III. De l’acceptation
-1. Droit de présentation
-2. Ordre ou défense de présentation
-3. Obligation de présenter les lettres de change à un
-certain délai de vue
-4. Seconde présentation
-5. Forme de l’acceptation
-6. Acceptation restreinte
-7. Domiciliataire et lieu de paiement
-8. Effets de l’acceptation
-a. En général
-b. Acceptation biffée
 
-IV. De l’aval
-1. Donneurs d’aval
-478
-
+Art. 991
+Art. 992
 Art. 993
 Art. 994
 Art. 995
@@ -33146,6 +33525,29 @@ Art. 1006
 
 Art. 1007
 Art. 1008
+481
+
+Code des obligations
+
+220
+
+7. Endossement pignoratif
+8. Endossement postérieur à l’échéance ou au protêt
+III. De l’acceptation
+1. Droit de présentation
+2. Ordre ou défense de présentation
+3. Obligation de présenter les lettres de change à un
+certain délai de vue
+4. Seconde présentation
+5. Forme de l’acceptation
+6. Acceptation restreinte
+7. Domiciliataire et lieu de paiement
+8. Effets de l’acceptation
+a. En général
+b. Acceptation biffée
+
+482
+
 Art. 1009
 Art. 1010
 Art. 1011
@@ -33158,15 +33560,12 @@ Art. 1017
 Art. 1018
 Art. 1019
 
-Art. 1020
-
-Code des obligations
-
-220
-
+IV. De l’aval
+1. Donneurs d’aval
 2. Forme
 3. Effets
 
+Art. 1020
 Art. 1021
 Art. 1022
 
@@ -33199,10 +33598,14 @@ Art. 1032
 VII. Des recours faute d’acceptation et faute de
 paiement
 1. Recours du porteur
-2. Protêt
 
 Art. 1033
 
+Code des obligations
+
+220
+
+2. Protêt
 a. Conditions et délais
 b. Officier public compétent
 c. Enonciations
@@ -33241,11 +33644,6 @@ Art. 1046
 Art. 1047
 Art. 1048
 Art. 1049
-479
-
-Code des obligations
-
-220
 
 7. Déchéances
 a. En général
@@ -33284,6 +33682,12 @@ Art. 1060
 Art. 1061
 Art. 1062
 
+483
+
+Code des obligations
+
+220
+
 X. De la pluralité d’exemplaires (duplicata) et des copies
 1. Pluralité d’exemplaires
 a. Droit à plusieurs exemplaires
@@ -33312,16 +33716,6 @@ b. Effets
 
 XIII. De l’annulation
 1. Mesures provisionnelles
-480
-
-Art. 1069
-Art. 1070
-Art. 1071
-
-Art. 1072
-
-Code des obligations
-
 2. Si le détenteur du titre est connu
 3. Si le détenteur est inconnu
 a. Obligation du requérant
@@ -33329,8 +33723,11 @@ b. Sommation
 c. Délais
 d. Publication
 
-220
+Art. 1069
+Art. 1070
+Art. 1071
 
+Art. 1072
 Art. 1073
 Art. 1074
 Art. 1075
@@ -33357,6 +33754,17 @@ c. Exclusion des jours de grâce
 2. Lieu où doivent se faire les actes relatifs à la lettre de
 change
 3. Signature manuscrite; signature des aveugles
+484
+
+Art. 1081
+Art. 1082
+Art. 1083
+
+Art. 1084
+Art. 1085
+
+Code des obligations
+
 XV. Du conflit des lois
 1. Capacité de s’obliger
 2. Forme et délais des engagements de change
@@ -33365,12 +33773,8 @@ b. Actes destinés à exercer et conserver les droits en matière
 de change
 c. Exercice de recours
 
-Art. 1081
-Art. 1082
-Art. 1083
+220
 
-Art. 1084
-Art. 1085
 Art. 1086
 Art. 1087
 Art. 1088
@@ -33384,6 +33788,13 @@ d. Droits dérivant de l’enrichissement
 e. Transfert de la créance
 f. Annulation
 
+C. Du billet à ordre
+1. Enonciations
+2. Défaut d’énonciations
+3. Renvoi aux règles sur la lettre de change
+4. Responsabilité du souscripteur; présentation et délai de
+vue
+
 Art. 1090
 Art. 1091
 Art. 1092
@@ -33391,23 +33802,9 @@ Art. 1093
 Art. 1094
 Art. 1095
 
-C. Du billet à ordre
-1. Enonciations
-2. Défaut d’énonciations
-3. Renvoi aux règles sur la lettre de change
-
 Art. 1096
 Art. 1097
 Art. 1098
-481
-
-Code des obligations
-
-220
-
-4. Responsabilité du souscripteur; présentation et délai de
-vue
-
 Art. 1099
 
 Chapitre V: Du chèque
@@ -33420,14 +33817,6 @@ I. De la création et de la forme du chèque
 6. Désignation du créancier
 7. Stipulation d’intérêts
 8. Lieux de paiement et chèque domicilié
-II. De la transmission
-1. Transmissibilité
-2. Eléments
-3. Légitimation du porteur
-4. Chèque au porteur
-5. Dépossession
-6. Droits dérivant de l’endossement postérieur à
-l’échéance ou au protêt
 
 Art. 1100
 Art. 1101
@@ -33437,9 +33826,26 @@ Art. 1104
 Art. 1105
 Art. 1106
 Art. 1107
+
+II. De la transmission
+1. Transmissibilité
+2. Eléments
+3. Légitimation du porteur
+
 Art. 1108
 Art. 1109
 Art. 1110
+485
+
+Code des obligations
+
+220
+
+4. Chèque au porteur
+5. Dépossession
+6. Droits dérivant de l’endossement postérieur à
+l’échéance ou au protêt
+
 Art. 1111
 Art. 1112
 Art. 1113
@@ -33467,14 +33873,9 @@ Art. 1120
 
 6. Vérification des endossements
 7. Paiement en monnaie étrangère
-482
 
 Art. 1121
 Art. 1122
-
-Code des obligations
-
-220
 
 V. Du chèque barré et du chèque à porter en compte
 1. Chèque barré
@@ -33511,6 +33912,11 @@ Art. 1132
 
 VIII. De la pluralité d’exemplaires
 Art. 1133
+486
+
+Code des obligations
+
+220
 
 IX. De la prescription
 Art. 1134
@@ -33541,11 +33947,6 @@ Art. 1142
 
 XII. Application du droit de change
 Art. 1143
-483
-
-Code des obligations
-
-220
 
 XIII. Réserve de la législation spéciale
 Art. 1144
@@ -33583,6 +33984,11 @@ Art. 1152
 Art. 1153
 Art. 1154
 Art. 1155
+487
+
+Code des obligations
+
+220
 
 Titre trente-quatrième: Des emprunts par obligations
 Chapitre premier: Du prospectus obligatoire pour les
@@ -33599,7 +34005,7 @@ II. Pouvoirs du représentant
 2. Contrôle du débiteur
 3. En cas d’emprunts garantis par gage
 III. Fin des pouvoirs
-484
+IV. Frais
 
 Art. 1157
 Art. 1158
@@ -33607,13 +34013,6 @@ Art. 1159
 Art. 1160
 Art. 1161
 Art. 1162
-
-Code des obligations
-
-220
-
-IV. Frais
-
 Art. 1163
 
 C. Assemblée des créanciers
@@ -33646,12 +34045,7 @@ c. Etat de situation et bilan
 3. Approbation
 a. Règles générales
 b. Conditions
-c. Recours
-d. Révocation
-II. Autres décisions
-1. Pouvoirs du représentant de la communauté
-2. Autres cas
-3. Recours
+488
 
 Art. 1170
 Art. 1171
@@ -33661,6 +34055,17 @@ Art. 1174
 Art. 1175
 Art. 1176
 Art. 1177
+
+Code des obligations
+
+c. Recours
+d. Révocation
+II. Autres décisions
+1. Pouvoirs du représentant de la communauté
+2. Autres cas
+3. Recours
+
+220
 Art. 1178
 Art. 1179
 Art. 1180
@@ -33683,12 +34088,6 @@ Art. 1186
 Dispositions transitoires de la loi fédérale
 du 30 mars 1911
 Dispositions finales de la modification du 23 mars 1962
-485
-
-Code des obligations
-
-220
-
 A. Privilège dans la faillite
 B. Concurrence déloyale
 C. Dispositions transitoires
@@ -33725,10 +34124,26 @@ Art. 9
 Art. 10
 Art. 11
 
+489
+
+Code des obligations
+
+220
+
 Dispositions transitoires de la modification du
 17 juin 2011
 Disposition transitoires de la modification du
 23 décembre 2011
+Dispositions transitoires de la modification du 12
+décembre 2014
+A. Règle générale
+B. Adaptation des statuts et des règlements
+C. Obligation d’annoncer
+
+Art. 1
+Art. 2
+Art. 3
+
 Dispositions finales des titres huitième et huitièmebis
 Art. 1 à 6
 
@@ -33739,8 +34154,13 @@ Modification de la loi sur le contrat d’assurance
 Modification de la loi sur l’agriculture
 Modification de la loi sur le travail
 Abrogation de dispositions de droit fédéral
-
-486
+Adaptation des rapports juridiques nés sous l’empire de
+l’ancien droit
+Entrée en vigueur
+Dispositions finales du chapitre IV du titre treizième
+A. Régime transitoire
+B. Privilège dans la faillite
+C. Entrée en vigueur
 
 Art. 1
 Art. 2
@@ -33748,23 +34168,8 @@ Art. 3
 Art. 4
 Art. 5
 Art. 6
-
-Code des obligations
-
-220
-
-Adaptation des rapports juridiques nés sous l’empire de
-l’ancien droit
-Entrée en vigueur
-
 Art. 7
 Art. 8
-
-Dispositions finales du chapitre IV du titre treizième
-A. Régime transitoire
-B. Privilège dans la faillite
-C. Entrée en vigueur
-
 Art. 1
 Art. 2
 Art. 3
@@ -33778,11 +34183,17 @@ régime légal
 I. En général
 II. Fonds de bienfaisance
 
+490
+
 Art. 1
 
 Art. 2
 Art. 3
 Art. 4
+
+Code des obligations
+
+220
 
 C. Règles concernant le bilan
 I. Dérogation en cas de crise économique
@@ -33802,10 +34213,6 @@ H. …
 J. Modification de la loi sur la poursuite pour dettes et la
 faillite
 K. Rapport avec la loi sur les banques
-I. Réserve générale
-II. Modification de certaines prescriptions
-
-L. Abrogation du droit civil fédéral
 
 Art. 5
 Art. 6
@@ -33820,18 +34227,17 @@ Art. 12
 Art. 13
 Art. 14
 Art. 15
+
+I. Réserve générale
+II. Modification de certaines prescriptions
+
 Art. 16
 Art. 17
 
-Art. 18
-487
-
-Code des obligations
-
-220
-
+L. Abrogation du droit civil fédéral
 M. Entrée en vigueur de la présente loi
 
+Art. 18
 Art. 19
 
 Dispositions finales du titre vingt-sixième
@@ -33850,10 +34256,6 @@ II. Dispositions particulières
 C. Modification de lois fédérales
 D. Référendum
 E. Entrée en vigueur
-Dispositions finales du chapitre II
-du titre trente-quatrième
-
-488
 
 Art. 2
 Art. 3
@@ -33864,3 +34266,14 @@ Art. 6
 Art. 7
 Art. 8
 Art. 9
+
+Dispositions finales du chapitre II du titre
+trente-quatrième
+
+491
+
+220
+
+492
+
+Code des obligations
