@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/20994/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/20995/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -490,7 +490,7 @@ Directeur/trice adjoint/e *
 26–30
 26–30
 26–30
-24–34
+24–36
 28–30
 25–28
 
@@ -514,7 +514,7 @@ Administrateur/trice *
 Lieutenant/e de préfet
 810
 …
-* Pour les établissements selon l’article 5 RPE.
+* Pour les établissements selon l’article 2 RPers.
 1 20
 010
 030
@@ -547,8 +547,8 @@ Chef de la comptabilité générale de l’Etat
 Taxation – contrôle – révision
 Taxateur/trice assurance-chômage
 
-33
-28–34
+34
+28–36
 30–34
 25–28
 
@@ -565,6 +565,9 @@ Taxateur/trice assurance-chômage
 29–30
 10–12
 
+m
+
+m
 m
 m
 
@@ -775,7 +778,6 @@ m
 m
 
 26–29
-c
 
 33
 
@@ -1445,6 +1447,8 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
+Fonctions :
+
 090
 110
 130
@@ -1473,81 +1477,69 @@ Personnel de l'Etat, classification des fonctions – A
 010
 020
 
-Fonctions :
-
 CL
 
 Assistant/e technique
+12–14
 Collaborateur/trice technique
+12–14
 Collaborateur/trice technique supérieur/e
+16–18
 Chef de chantier diplômé/e
+16–18
 Chef technique
+16–18
 Technicien/ienne
+12–14
 Technicien/ienne ET
+16–18
 Inspecteur/trice du travail
-Collaborateur/trice technique diplômé/e B
-Collaborateur/trice technique diplômé/e A
+17–21
+Collaborateur/trice technique diplômé/e B 16–18
+Collaborateur/trice technique diplômé/e A 18–20
 Adjoint/e du chef d’un service technique
+16–22
 Chef d’un service technique
+18–24
 Chef/fe de section/secteur HES
+20–24
 Collaborateur/trice
-scientifique
+scientifique 22–26
 EPF/universitaire
-Chef de section EPF/universitaire – Chef
+Chef de section EPF/universitaire – Chef 24–28
 de secteur EPF/universitaire
 Expertise de véhicules et examen de
 conduite
 Expert/e de la circulation
+12–13
 Expert/e principal/e de la circulation
+14–15
 Chef/fe expert/e de la circulation
+16–18
 Musée – monuments historiques
 Rédacteur/trice d’inventaire
+20
 Rédacteur/trice responsable d’inventaire
+22–24
 Restaurateur/trice d’art
+18–20
 Collaborateur/trice
-scientifique
+scientifique 18–20
 spécialisé/e
 Archéologie (SAEF)
 Technicien/ne de fouille
-Technicien/ne de fouille spécialisé/e
-
-12–14
-12–14
-16–18
-16–18
-16–18
-12–14
-16–18
-17–21
-16–18
-18–20
-16–22
-18–24
-20–24
-22–26
-
-m
-c
-
-m
-m
-
-24–28
-
-12–13
-14–15
-16–18
-
-c
-c
-
-20
-22–24
-18–20
-18–20
-
 13
+Technicien/ne de fouille spécialisé/e
 16
+
+m
+c
+
+m
+m
+
+c
+c
 
 m
 
