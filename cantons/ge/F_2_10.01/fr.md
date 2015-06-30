@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.01"
 title: "Règlement d'application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2014-07-02"
-source: "https://www.lexfind.ch/tolv/179454/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/179455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31816"
 format: "pdf"
 ---
@@ -104,52 +104,49 @@ de l'ordonnance.
 2 Le montant de l'émolument est fixé selon la nature de l'autorisation de travail sollicitée.
 3 Le barème suivant est applicable :
 a) demandes de courte durée (art. 19, al. 4, lettre b, et 34 de l’ordonnance)
-
-50 F
-
 b) demandes d'autorisation pour l'exercice d'une première activité des requérants d'asile et des personnes admises à titre provisoire
 
+75 F(6)
 50 F
 
-c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial 200 F
+c) demandes d'autorisation pour frontalier, séjour de courte durée et exercice d'une première activité dans le cadre du regroupement familial 250 F (6)
 d) demande de passage d'une activité salariée à une activité indépendante
 
-200 F
+250 F (6)
 
 e) demandes d'autorisation de séjour à l'année
 
-300 F
+350 F (6)
 
-f) demandes de changement d'emploi soumises à contrôle pour les ressortissants étrangers résidents et les frontaliers
+f) demande de changement d'emploi soumise à contrôle pour les ressortissants étrangers résidents et les frontaliers
 
-50 F
+75 F(6)
 
-g) demandes de prolongation et de renouvellement des autorisations ne nécessitant pas un examen approfondi
+g) demande de prolongation et de renouvellement de l'autorisation ne nécessitant pas un examen approfondi
 
-50 F
+75 F(6)
 
-h) demandes de prolongation et de renouvellement des autorisations nécessitant un examen approfondi
+h) demande de prolongation et de renouvellement de l’autorisation nécessitant un examen approfondi
 
-150 F
+200 F (6)
 
 i) menace de sanction (art. 122, al. 2, de la loi fédérale)
 
-250 F
+300 F (6)
 
 j) sanction (art. 122, al. 1, de la loi fédérale)
 
-500 F
+600 F (6)
 
 k) décision fixant ou modifiant le nombre maximal d'artistes de cabaret par établissement
 
-200 F
+250 F (6)
 
 4 Les demandes en reconsidération sont soumises aux mêmes émoluments que ceux applicables aux demandes initiales.
 5 L'office cantonal de l'inspection et des relations du travail facture l'émolument dès réception du dossier de l'office cantonal de la population et des migrations. Il peut en exiger le
 paiement préalable avant d'entrer en matière sur la demande. (5)
-6 L'émolument est dû pour chaque demande soumise à l'office cantonal de l'inspection et des relations du travail, quelle que soit son issue. La facture de l'office cantonal de l'inspection
-et des relations du travail fait l'objet d'une notification séparée et vaut jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril
-1889.
+6 L'émolument est dû pour chaque demande soumise à l'office cantonal de l'inspection et les relations du travail, quelle que soit son issue. (6)
+7 Les dispositions générales figurant à l’article 66 du règlement d’application de la loi sur l’inspection et les relations du travail, du 23 février 2005, sont applicables pour le surplus. (6)
 Art. 13 Droit fédéral
 Les taxes pour étrangers sont pour le surplus soumises aux dispositions générales de l'ordonnance sur les émoluments perçus en application de la loi sur les étrangers, du 24 octobre
 2007.
@@ -204,12 +201,14 @@ Entrée en vigueur
 18.05.2010
 03.09.2012
 25.06.2014
+24.06.2015
 
 03.09.2009
 01.06.2010
 18.05.2010
 03.09.2012
 02.07.2014
+01.07.2015
 
 Modifications :
 1. n.t. : 4/3
@@ -217,3 +216,5 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1, 10/1, 10/2)
 5. n.t. : 2, 3/1, 6/1, 6/2, 6/3, 6/6, 8, 10/1, 10/2, 11, 12/5, 14/2, 15
+6. n. : 12/7;
+n.t. : 12/3a, 12/3c, 12/3d, 12/3e, 12/3f, 12/3g, 12/3h, 12/3i, 12/3j, 12/3k, 12/6
