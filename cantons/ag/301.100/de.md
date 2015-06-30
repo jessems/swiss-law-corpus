@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.100"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/1596/show_as_json"
+version: "2015-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.100/versions/2101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/121"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 20.01.2009 (Stand 01.01.2013)
+Vom 20.01.2009 (Stand 01.07.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -446,6 +446,17 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
+###### § 40a \* Elektronische Patientendossiers
+
+<sup>1</sup> Der Regierungsrat trifft im Hinblick auf die Etablierung eines elektronischen Patientendossiers geeignete Massnahmen zur Steuerung, Koordination und Förderung der Zusammenarbeit und Interoperabilität im Gesundheitswesen.
+
+<sup>2</sup> Er kann zu diesem Zweck
+
+- a) Trägerschaften bilden und ausbauen,
+- b) Organisation und Vernetzung von Gemeinschaften steuern, koordinieren und fördern,
+- c) eine personelle Beteiligung des Kantons an Projekten und Trägerschaften eingehen,
+- d) finanzielle Mittel einsetzen.
+
 # 8. Heilmittel- und Betäubungsmittelwesen
 
 ###### § 41 Aufsicht
@@ -641,6 +652,7 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 30 Abs. 1, lit. b) | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 30 Abs. 1, lit. c) | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 31 Abs. 2 | geändert | 2012/6-03 |
+| 04.11.2014 | 01.07.2015 | § 40a | eingefügt | 2015/3-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -655,6 +667,7 @@ Schmid
 | § 30 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 30 Abs. 1, lit. c) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 31 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 40a | 04.11.2014 | 01.07.2015 | eingefügt | 2015/3-04 |
 
 [^1]: SR 811.11
 [^2]: SR 0.142.112.681
