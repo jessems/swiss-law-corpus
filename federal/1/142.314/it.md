@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20130401-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,14 +16,15 @@ relativa al trattamento di dati personali
 142.314
 
 (Ordinanza 3 sull’asilo, OAsi 3)
-dell’11 agosto 1999 (Stato 1° aprile 2013)
+dell’11 agosto 1999 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
 ordina:
-Art. 12
 
 Campo d’applicazione
+
+Art. 12
 
 1 La presente ordinanza si applica in quanto gli Accordi di associazione alla norma-
 
@@ -36,12 +37,12 @@ Art. 1a3
 Sistemi d’informazione
 (art. 96 e 99a–102 LAsi; art. 2 LSISA4)
 
-L’Ufficio federale della migrazione (UFM) gestisce, per l’adempimento dei suoi
+La Segreteria di Stato della migrazione (SEM)5 gestisce, per l’adempimento dei suoi
 compiti legali, i seguenti sistemi d’informazione:
 a.
 
 sistema d’informazione centrale sulla migrazione (SIMIC) conformemente
-all’ordinanza SIMIC del 12 aprile 20065;
+all’ordinanza SIMIC del 12 aprile 20066;
 
 b.
 
@@ -67,15 +68,6 @@ g.
 
 banca dati Aiuto individuale al ritorno;
 
-h.
-
-banca dati LINGUA;
-
-i.
-
-sistema d’informazione per i centri di registrazione e di procedura e per gli
-alloggi negli aeroporti (MIDES);
-
 RU 1999 2351
 1
 RS 142.31
@@ -89,20 +81,34 @@ testo giusta il n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 
 LF del 20 giu. 2003 sul sistema d’informazione per il settore degli stranieri e dell’asilo
 (RS 142.51).
 5
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal
+1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+6
 RS 142.513
 
 1
 
 142.314
-j.
 
 Migrazione
 
-sistema d’informazione AURORA conformemente all’articolo 12 dell’ordinanza dell’11 agosto 19996 concernente l’esecuzione dell’allontanamento e
+h.
+
+banca dati LINGUA;
+
+i.
+
+sistema d’informazione per i centri di registrazione e di procedura e per gli
+alloggi negli aeroporti (MIDES);
+
+j.
+
+sistema d’informazione AURORA conformemente all’articolo 12 dell’ordinanza dell’11 agosto 19997 concernente l’esecuzione dell’allontanamento e
 dell’espulsione di stranieri
 
-k.7 banca dati sul pool d’interpreti (DOPO)
-Art. 1b8
+k.8 banca dati sul pool d’interpreti (DOPO)
+Art. 1b9
 
 Banca dati Artis
 
@@ -113,10 +119,10 @@ d’origine dei richiedenti l’asilo.
 
 della personalità. Se un documento proveniente da una fonte non pubblica contiene
 nomi di persone, il documento è anonimizzato prima di essere registrato nel sistema.
-3 Hanno accesso ai dati i collaboratori dell’UFM e del Tribunale amministrativo
+3 Hanno accesso ai dati i collaboratori della SEM e del Tribunale amministrativo
 
 federale.
-4 L’UFM può rendere accessibili le informazioni registrate in Artis alle seguenti
+4 La SEM può rendere accessibili le informazioni registrate in Artis alle seguenti
 
 autorità mediante procedura di richiamo:
 a.
@@ -133,26 +139,15 @@ c.
 alle autorità analoghe di Stati esteri nonché alle organizzazioni internazionali
 con le quali la Svizzera intrattiene uno scambio istituzionalizzato di informazioni sui Paesi.
 
-Art. 1c9
+Art. 1c10
 
 Amministrazione dei prestiti
 
 1 L’amministrazione dei prestiti gestisce i prestiti concessi ai rifugiati riconosciuti.
-2 Hanno accesso ai dati i collaboratori dell’UFM che si occupano dell’ammini-
+2 Hanno accesso ai dati i collaboratori della SEM che si occupano dell’ammini-
 
 strazione dei prestiti.
-Art. 1d10
 
-Documentazione giudiziaria turca
-
-1 La documentazione giudiziaria turca è una banca dati di riferimento relativa ai
-
-documenti giudiziari turchi presentati da richiedenti l’asilo e la cui autenticità è stata
-confermata.
-2 Hanno accesso ai dati i collaboratori dell’UFM specializzati nell’analisi di docu-
-
-menti giuridici.
-6
 7
 8
 9
@@ -166,61 +161,58 @@ Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore da
 12 dic. 2008 (RU 2008 5421).
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
 
 142.314
 
 O 3 sull’asilo
 
-Art. 1e11
+Art. 1d11
+
+Documentazione giudiziaria turca
+
+1 La documentazione giudiziaria turca è una banca dati di riferimento relativa ai
+
+documenti giudiziari turchi presentati da richiedenti l’asilo e la cui autenticità è stata
+confermata.
+2 Hanno accesso ai dati i collaboratori della SEM specializzati nell’analisi di docu-
+
+menti giuridici.
+Art. 1e12
 
 Banca dati Finasi
 
 1 Nella banca dati Finasi sono registrati i dati necessari per il versamento delle
 
 somme forfettarie giusta gli articoli 20, 22, 24, 26, 28 e 31 dell’ordinanza 2
-dell’11 agosto 199912 sull’asilo (OAsi 2) e l’articolo 18 dell’ordinanza del 24 ottobre 200713 sull’integrazione degli stranieri (OIntS).
+dell’11 agosto 199913 sull’asilo (OAsi 2) e l’articolo 18 dell’ordinanza del 24 ottobre 200714 sull’integrazione degli stranieri (OIntS).
 2 La banca dati Finasi contiene i seguenti dati personali di richiedenti l’asilo, persone
 
 ammesse provvisoriamente, rifugiati e apolidi: cognome, nome, data di nascita,
 cittadinanza, attività lucrativa, numero personale, numero d’assicurato AVS e
-numero UST del Comune di domicilio.14
+numero UST del Comune di domicilio.15
 3 I dati sono registrati per motivi di controllo nella banca dati Finasi per una durata
 
 di tre anni. Trascorso questo termine i documenti designati dall’Archivio federale
 come non degni di essere archiviati sono cancellati.
-4 Hanno accesso ai dati i collaboratori dell’UFM che si occupano del versamento
+4 Hanno accesso ai dati i collaboratori della SEM che si occupano del versamento
 
 delle somme forfettarie.
-Art. 1f15
+Art. 1f16
 
 Banca dati sui casi medici
 
 1 La banca dati sui casi medici contiene fatti e decisioni relativi ai casi medici. Essa
 
 è intesa ad agevolare una prassi unitaria riguardo ai casi medici.
-2 Hanno accesso ai dati i collaboratori dell’UFM che si occupano dei casi medici.
+2 Hanno accesso ai dati i collaboratori della SEM che si occupano dei casi medici.
 
-Art. 1g16
+Art. 1g17
 
 Banca dati Aiuto individuale al ritorno
 
 1 Nella banca dati Aiuto individuale al ritorno sono registrati i conteggi degli aiuti
 
 individuali al ritorno versati ai richiedenti l’asilo.
-2 Hanno accesso alla banca dati i collaboratori dell’UFM che si occupano del con-
-
-trollo e della valutazione dell’aiuto individuale al ritorno.
-Art. 1h17
-
-Banca dati LINGUA
-
-1 Nella banca dati LINGUA sono registrati i nomi degli esperti nonché dei richie-
-
-denti l’asilo di cui è stata allestita una perizia LINGUA; il contenuto della perizia
-non figura nella banca dati.
-2 Hanno accesso ai dati i collaboratori del servizio LINGUA dell’UFM.
 
 11
 12
@@ -232,6 +224,8 @@ non figura nella banca dati.
 
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
 RS 142.312
 RS 142.205
 Nuovo testo giusta il n. III dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
@@ -240,15 +234,27 @@ Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore da
 12 dic. 2008 (RU 2008 5421).
 Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
 12 dic. 2008 (RU 2008 5421).
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
 
 3
 
 142.314
-Art. 1i18
 
 Migrazione
+
+2 Hanno accesso alla banca dati i collaboratori della SEM che si occupano del con-
+
+trollo e della valutazione dell’aiuto individuale al ritorno.
+Banca dati LINGUA
+
+Art. 1h18
+
+1 Nella banca dati LINGUA sono registrati i nomi degli esperti nonché dei richie-
+
+denti l’asilo di cui è stata allestita una perizia LINGUA; il contenuto della perizia
+non figura nella banca dati.
+2 Hanno accesso ai dati i collaboratori del servizio LINGUA della SEM.
+
+Art. 1i19
 
 Sistema d’informazione MIDES
 (art. 99a cpv. 3, 99b, 99c e 99d cpv. 1 LAsi)
@@ -258,12 +264,12 @@ persone bisognose di protezione.
 2 L’allegato 5 elenca in modo esaustivo i dati contenuti in MIDES e determina la
 
 portata dell’accesso e il diritto a trattare i dati.
-3 L’UFM stabilisce in un apposito regolamento in particolare le misure organizzative
+3 La SEM stabilisce in un apposito regolamento in particolare le misure organizzati-
 
-e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati e
-disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei
+ve e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati
+e disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei
 dati.
-Art. 1j19
+Art. 1j20
 
 Banca dati DOPO
 
@@ -287,14 +293,28 @@ dati rilevanti per la retribuzione delle seguenti persone:
 4. esperto LINGUA,
 5. intervistatore LINGUA.
 
-2 Hanno accesso a questi dati i collaboratori dell’UFM che si occupano della pianifi-
+2 Hanno accesso a questi dati i collaboratori della SEM che si occupano della piani-
 
-cazione e dell’attuazione delle audizioni nonché della retribuzione secondo il capoverso 1 lettera c.
+ficazione e dell’attuazione delle audizioni nonché della retribuzione secondo il
+capoverso 1 lettera c.
 3 Le persone seguenti hanno accesso esclusivamente ai propri piani d’impiego:
 
 a.
+18
+19
+20
+
+4
 
 interprete;
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
+
+142.314
+
+O 3 sull’asilo
 
 b.
 
@@ -316,35 +336,23 @@ intervistatore LINGUA.
 
 a.
 
-18
-19
-
-4
-
 con il sistema SIMIC, per consultare i dati dei richiedenti l’asilo necessari
 per la pianificazione dell’audizione, in particolare i numeri di riferimento, la
 nazionalità, la lingua nonché la data e il luogo in cui è stata depositata la
 domanda d’asilo;
 
-Introdotto dal n. I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
-Introdotto dal n. I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
-
-142.314
-
-O 3 sull’asilo
-
 b.
 
 con il sistema di gestione del personale BV PLUS, per trasferire i dati rilevanti per la retribuzione secondo il capoverso 1 lettera c.
 
-Art. 220
+Art. 221
 
 Divieto di comunicare i dati
 (art. 97 cpv. 1 e 2 LAsi)
 
 Le autorità federali e cantonali che intendono comunicare al Paese d’origine o di
 provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di
-protezione che si trovano in Svizzera devono dapprima accertarsi presso l’UFM che
+protezione che si trovano in Svizzera devono dapprima accertarsi presso la SEM che
 in primo grado la domanda d’asilo è stata respinta o è stata emanata una decisione di
 non entrata nel merito o che con la comunicazione non mettono in pericolo né le
 persone interessate né i loro congiunti.
@@ -357,14 +365,30 @@ Se per l’esecuzione di un allontanamento è necessario trasmettere al Paese d�
 o di provenienza le impronte digitali della persona interessata, da tale trasmissione
 non deve trasparire che la persona interessata ha presentato una domanda d’asilo in
 Svizzera.
-Art. 421
+Art. 422
 
 Collaborazione con le autorità preposte al perseguimento penale
 (art. 98a LAsi)
 
-L’UFM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato
-commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 195122 sullo statuto dei rifugiati.
-Art. 523
+La SEM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato
+commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 195123 sullo statuto dei rifugiati.
+
+21
+22
+23
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5611).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5611).
+RS 0.142.30
+
+5
+
+142.314
+Art. 524
+
+Migrazione
 
 Dati biometrici
 (art. 98b LAsi)
@@ -382,33 +406,13 @@ fotografie.
 
 2 L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del
 
-12 aprile 200624 concernente il sistema d’informazione centrale sulla migrazione
+12 aprile 200625 concernente il sistema d’informazione centrale sulla migrazione
 (ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non
 contiene dati personali relativi agli interessati.
-20
-21
-22
-23
-24
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5611).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5611).
-RS 0.142.30
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5611).
-RS 142.513
-
-5
-
-142.314
-Art. 625
-
-Migrazione
+Art. 626
 
 Esame dei dati biometrici
-(art. 99 LAsi e art. 13 cpv. 2 LSISA26)
+(art. 99 LAsi e art. 13 cpv. 2 LSISA27)
 
 1 Non sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni accompa-
 
@@ -420,24 +424,44 @@ identità.
 3 Nei casi in cui la domanda è presentata dall’estero, al confine, all’aeroporto o in un
 
 Cantone, spetta alle autorità ivi competenti rilevare i dati biometrici.
-4 Nel caso di domande di persone che si trovano in carcere, l’UFM esige dall’Ufficio
+4 Nel
 
-federale di polizia (Fedpol) le impronte digitali rilevate dalla polizia. Vi appone il
-numero di controllo del processo e trasmette indi il modulo a Fedpol, che lo registra
-separatamente come modulo concernente l’asilo.
-5 L’UFM può incaricare ditte private di rilevare e esaminare i dati biometrici nei
+caso di domande di persone che si trovano in carcere, la SEM esige
+dall’Ufficio federale di polizia (Fedpol) le impronte digitali rilevate dalla polizia. Vi
+appone il numero di controllo del processo e trasmette indi il modulo a Fedpol, che
+lo registra separatamente come modulo concernente l’asilo.
+
+5 La SEM può incaricare ditte private di rilevare e esaminare i dati biometrici nei
 
 centri di registrazione e negli aeroporti, a condizione che tali ditte possano garantire
 l’osservanza delle disposizioni sulla protezione dei dati.
-6 Se necessario per chiarire reati, l’UFM mette i dati biometrici a disposizione degli
-
+6 Se necessario per chiarire reati, la SEM mette i dati biometrici a disposizione degli
 organi di polizia che eseguono indagini. Questi dati possono essere trasmessi dagli
-organi di polizia ad autorità estere soltanto con il consenso dell’UFM.
+organi di polizia ad autorità estere soltanto con il consenso della SEM.
 7 Se dati biometrici di uffici di polizia esteri (INTERPOL) concordano con quelli
 
-dell’UFM, quest’ultimo decide, giusta l’articolo 97 capoverso 1 della LAsi, circa
+della SEM, quest’ultima decide, giusta l’articolo 97 capoverso 1 della LAsi, circa
 l’ammissibilità della trasmissione del risultato alle autorità estere.
-Art. 6a27
+
+24
+25
+26
+27
+
+6
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5611).
+RS 142.513
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5611).
+RS 142.51
+
+142.314
+
+O 3 sull’asilo
+
+Art. 6a28
 
 Comunicazione di dati personali a uno Stato non vincolato
 da nessuno degli Accordi di associazione alla normativa di Dublino
@@ -446,13 +470,6 @@ da nessuno degli Accordi di associazione alla normativa di Dublino
 È data una protezione adeguata della persona interessata ai sensi dell’articolo 102c
 capoverso 3 LAsi se sono fornite garanzie sufficienti, risultanti segnatamente dalle
 clausole contrattuali, sui punti seguenti:
-
-25
-26
-27
-
-6
-
 a.
 
 i principi della legittimità e della buona fede nel trattamento dei dati nonché
@@ -473,15 +490,6 @@ le autorità autorizzate a trattare i dati sono chiaramente designate;
 e.
 
 la trasmissione dei dati ad altri Stati che non garantiscono un adeguato livello di protezione dei dati è vietata;
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5611).
-RS 142.51
-Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
-12 dic. 2008 (RU 2008 5421).
-
-142.314
-
-O 3 sull’asilo
 
 f.
 
@@ -506,14 +514,65 @@ la sicurezza dei dati è garantita;
 k.
 la persona interessata ha il diritto di fare appello a un’autorità indipendente
 se ritiene che il trattamento dei suoi dati sia illecito.
-Art. 7 e 828
+Art. 6b29
+
+Comunicazione di dati a uno Stato Dublino
+
+1 Nel
+
+quadro dell’applicazione degli Accordi d’associazione alla normativa di
+Dublino30, prima del trasferimento di un richiedente l’asilo nel competente Stato
+vincolato da un accordo di associazione alla normativa di Dublino (Stato Dublino),
+la SEM deve comunicare a detto Stato i seguenti dati:
+a.
+
+28
+29
+
+30
+31
+
+i dati personali di cui all’allegato VI del regolamento (CE) 1560/200331; e
+
+Introdotto dal n. I 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal
+12 dic. 2008 (RU 2008 5421).
+Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015
+(RU 2015 1849).
+Gli Acc. di associazione alla normativa di Dublino sono menzionati nell’all. 4.
+Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di
+applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda
+d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo, GU L 222
+del 5.9.2003, pag. 3; modificato da ultimo dal regolamento di esecuzione (UE) 118/2014,
+GU L 39 dell’8.2.2014, pag. 1.
+
+7
+
+142.314
+b.
+
+Migrazione
+
+le informazioni riguardanti lo stato di salute fisica e mentale della persona
+interessata, di cui all’allegato IX del regolamento (CE) 1560/2003, laddove
+siano necessarie ai fini dell’assistenza medica e del trattamento medico.
+
+2 Le informazioni di cui al capoverso 1 lettera b possono essere trasmesse soltanto
+
+tra professionisti sanitari o tra persone soggette a un corrispondente segreto professionale e soltanto con il consenso esplicito della persona interessata o del suo rappresentante. Se, per motivi fisici o giuridici, la persona interessata non è in grado di
+dare il proprio consenso, le informazioni possono essere comunicate eccezionalmente senza consenso esplicito qualora la tutela di interessi vitali della persona
+interessata o di una terza persona lo richieda.
+3 La procedura è retta dagli articoli 31 e 32 del regolamento (UE) 604/201332 e dagli
+
+articoli 8 paragrafo 3 e 15a del regolamento (UE) 1560/2003.
+Art. 7 e 833
 Art. 9
 
 Comunicazione in singoli casi
 
-1 L’UFM può, in singoli casi, comunicare alle autorità federali, cantonali e comunali
+1 La SEM può, in singoli casi, comunicare alle autorità federali, cantonali e comuna-
 
-nonché a organizzazioni private i dati personali di cui hanno bisogno per
+li nonché a organizzazioni private i dati personali di cui hanno bisogno per
 l’adempimento dei loro compiti legali.
 2 Di norma i dati personali non sono comunicati a privati. In via eccezionale può
 
@@ -523,45 +582,43 @@ Art. 10
 
 Comunicazione di liste
 
-1 L’UFM può consegnare liste con dati personali alle autorità federali, cantonali e
+1 La SEM può consegnare liste con dati personali alle autorità federali, cantonali e
 
 comunali nonché a organizzazioni private, se esse ne hanno bisogno per
 l’adempimento dei loro compiti legali e se il trattamento da parte dell’autorità richiedente è compatibile con lo scopo definito in materia dalla legge.
 2 La consegna di liste con dati personali a privati è vietata.
 
-Art. 1129
+32
+
+33
+
+8
+
+Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013,
+che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente
+per l’esame di una domanda di protezione internazionale presentata in uno degli Stati
+membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della
+GU L 180 del 29.6.2013, pag. 31.
+Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
+
+142.314
+
+O 3 sull’asilo
+
+Art. 1134
 Art. 12
 
 Sicurezza dei dati
 
-1 L’UFM
+1 La SEM prende i provvedimenti tecnici e organizzativi appropriati secondo le
 
-prende i provvedimenti tecnici e organizzativi appropriati secondo le
 disposizioni di protezione dei dati per prevenire la perdita, la falsificazione, la distruzione e il trattamento non autorizzato dei dati.
-
-2 …30
-
-28
-29
-30
-
-Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-
-7
-
-142.314
-
-Migrazione
-
+2 …35
 3 In caso di trasporto o di trasmissione di dati personali occorre garantire che non
 
 possano essere letti, copiati, modificati o cancellati senza autorizzazione.
-4 e 5 …31
+4 e 5 …36
 
 Art. 13
 
@@ -573,37 +630,31 @@ Art. 14
 
 Statistica, pianificazione e ricerca
 
-1 …32
-2 A scopo di ricerca o di pianificazione, l’UFM può comunicare dati personali ad
+1 …37
+2 A scopo di ricerca o di pianificazione, la SEM può comunicare dati personali ad
 
 autorità, a università e a loro istituti nonché a organizzazioni private. I dati devono
 essere anonimizzati nella misura in cui lo scopo del trattamento lo consenta. I risultati vanno pubblicati in modo tale che le persone interessate non possano essere
 determinate. L’ulteriore trasmissione di tali dati è lecita unicamente con il consenso
-dell’UFM.
+della SEM.
 Art. 15
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-31
-32
+34
+35
+36
+37
 
-8
-
+Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 20 mag. 2006 (RU 2006 1945).
+Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-
-O 3 sull’asilo
-
-142.314
-Allegati 1 e 233
-
-33
-
-Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 
 9
@@ -612,56 +663,70 @@ centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 
 Migrazione
 
-Allegato 3
+Allegati 1 e 238
 
-Modifica del diritto vigente
-…34
-
-34
+38
 
 10
 
-Le mod. possono essere consultate alla RU 1999 2351.
-
-142.314
+Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
+centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 
 O 3 sull’asilo
 
-Allegato 435
+142.314
+Allegato 3
+
+Modifica del diritto vigente
+…39
+
+39
+
+Le mod. possono essere consultate alla RU 1999 2351.
+
+11
+
+142.314
+
+Migrazione
+
+Allegato 440
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-35
-36
-37
-38
-39
+40
+41
+42
+43
+44
+
+12
 
 a.
 
-Accordo del 26 ottobre 200436 tra la Confederazione Svizzera e la Comunità
+Accordo del 26 ottobre 200441 tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 Stato competente per l’esame di una domanda di asilo introdotta in uno degli
 Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 200437 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200442 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 200838 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 200843 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 200839 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 200844 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
 stati membri o in Svizzera.
@@ -673,13 +738,11 @@ RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
 
-11
-
 142.314
 
-Migrazione
+O 3 sull’asilo
 
-Allegato 540
+Allegato 545
 (art. 1i)
 
 Livelli d’accesso e autorizzazioni per il trattamento
@@ -711,13 +774,9 @@ PolAer
 
 Polizia aeroportuale
 
-Sicurezza:
+SEM:
 
-Collaboratori esterni settore Sicurezza
-
-UFM:
-
-Ufficio federale della migrazione
+Segreteria di Stato della migrazione
 
 – I:
 
@@ -755,16 +814,20 @@ Settore Acquisizione e gestione dei dati
 
 Settore Analisi linguistiche
 
-40
+Sicurezza:
 
-12
+Collaboratori esterni settore Sicurezza
+
+45
 
 Introdotto dal n. II dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5775).
 
+13
+
 142.314
 
-O 3 sull’asilo
+Migrazione
 
 Catalogo dei dati MIDES
 Campi dati MIDES
@@ -787,11 +850,12 @@ Seconda lingua
 Stato civile
 Rappresentante legale
 Persona di fiducia
-13
 
-UFM
+14
 
-Partner UFM
+SEM
+
+Partner SEM
 
 I
 
@@ -1019,13 +1083,13 @@ A
 
 142.314
 
-Migrazione
+O 3 sull’asilo
 
 Campi dati MIDES
 
-UFM
+SEM
 
-Partner UFM
+Partner SEM
 
 I
 
@@ -1113,17 +1177,21 @@ Data prevista per il trasferimento
 Trasferimento eseguito
 Luogo prima del trasferimento
 Data del trasferimento
+Data d’arrivo del trasferimento
 
 B
 B
 B
 B
-
-B
-B
-B
 B
 
+B
+B
+B
+B
+B
+
+A
 A
 A
 A
@@ -1207,12 +1275,15 @@ A
 A
 A
 A
-
-A
-A
-A
 A
 
+A
+A
+A
+A
+A
+
+A
 A
 A
 A
@@ -1222,7 +1293,9 @@ B
 B
 B
 B
+B
 
+A
 A
 A
 A
@@ -1238,17 +1311,17 @@ IX
 
 2. Alloggio
 
-14
+15
 
 142.314
 
-O 3 sull’asilo
+Migrazione
 
 Campi dati MIDES
 
-UFM
+SEM
 
-Partner UFM
+Partner SEM
 
 I
 
@@ -1256,13 +1329,10 @@ II
 
 III
 
-Data d’arrivo del trasferimento
 Osservazione trasferimento
 
 B
-B
 
-B
 B
 
 Disparizione
@@ -1285,8 +1355,9 @@ Data statistica della pratica
 Sincronizzazione SIMIC
 Possibile pratica SIMIC
 Data dell’evento (audizione)
-
-15
+Tipo di disbrigo
+Data del disbrigo
+16
 
 IV
 
@@ -1295,25 +1366,25 @@ V
 VI
 
 A
-A
-
-A
-A
-
-B
 
 A
 
 B
-B
-B
-B
+
+A
 
 B
 B
 B
 B
 
+B
+B
+B
+B
+
+B
+B
 B
 B
 B
@@ -1336,15 +1407,11 @@ Sicurezza
 Assistenza
 
 A
-A
 
-A
 A
 
 B
-B
 
-A
 A
 
 A
@@ -1404,6 +1471,8 @@ B
 B
 B
 B
+B
+B
 
 A
 A
@@ -1412,12 +1481,6 @@ A
 A
 A
 A
-
-A
-A
-A
-A
-A
 A
 A
 
@@ -1428,7 +1491,21 @@ A
 A
 A
 A
+A
+A
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+A
+A
 A
 A
 A
@@ -1441,13 +1518,13 @@ AFIS
 
 142.314
 
-Migrazione
+O 3 sull’asilo
 
 Campi dati MIDES
 
-UFM
+SEM
 
-Partner UFM
+Partner SEM
 
 I
 
@@ -1455,8 +1532,6 @@ II
 
 III
 
-Tipo di disbrigo
-Data del disbrigo
 Tipo di annullamento
 Data di annullamento
 Disattivazione dell’annullamento
@@ -1472,8 +1547,6 @@ B
 B
 B
 B
-B
-B
 
 B
 B
@@ -1482,11 +1555,7 @@ B
 B
 B
 B
-B
-B
 
-A
-A
 A
 A
 A
@@ -1526,7 +1595,11 @@ Ultimo termine di ricorso
 B
 Data della disparizione
 B
+Data d’entrata del ricorso al Tribunale
+B
+amministrativo federale (TAF)
 
+B
 B
 B
 B
@@ -1534,8 +1607,9 @@ B
 A
 A
 A
+A
 
-16
+17
 
 IV
 
@@ -1550,11 +1624,7 @@ A
 A
 A
 A
-A
-A
 
-A
-A
 A
 A
 A
@@ -1569,7 +1639,9 @@ B
 A
 A
 A
+A
 
+A
 A
 A
 A
@@ -1601,8 +1673,6 @@ A
 A
 A
 A
-A
-A
 
 B
 B
@@ -1611,6 +1681,7 @@ B
 B
 B
 B
+A
 A
 A
 A
@@ -1619,13 +1690,13 @@ AFIS
 
 142.314
 
-O 3 sull’asilo
+Migrazione
 
 Campi dati MIDES
 
-UFM
+SEM
 
-Partner UFM
+Partner SEM
 
 I
 
@@ -1633,8 +1704,10 @@ II
 
 III
 
-B
+Termine per la sentenza del TAF
+Passaggio in giudicato della sentenza del TAF
 
+B
 B
 
 B
@@ -1647,6 +1720,14 @@ Lingua dell’audizione
 Inidicazioni sul foglio informativo
 Dati relativi alla rappresentanza legale
 Dati relativi all’interprete
+
+B
+B
+B
+B
+B
+B
+
 1. Identità
 Stirpe/tribù/casta
 Cognome da nubile
@@ -1655,177 +1736,9 @@ Etnia
 Seconda nazionalità
 Nazionalità alla nascita
 Codice d’origine
-
-Data d’entrata del ricorso al Tribunale
-amministrativo federale (TAF)
-Termine per la sentenza del TAF
-Passaggio in giudicato della sentenza del TAF
-
-17
-
-IV
-
-V
-
-VI
-
-VII
-
-VIII
-
-IX
-
-PolAer
-
-A
-
-A
-
-A
-
-A
-
-B
-B
-
-A
-A
-
-A
-A
-
-A
-A
-
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-B
-B
-B
-B
-B
-B
-B
-
-B
-B
-B
-B
-B
-B
-B
-
-Sicurezza
-
-Assistenza
-
-AFIS
-
-142.314
-
-Migrazione
-
-Campi dati MIDES
-
-UFM
-
-Partner UFM
-
-I
-
-II
-
-III
-
 Stato civile dal:
 Dati relativi al partner
 Religione
-Identità secondaria
-Dati relativi al padre
-Dati relativi alla madre
-Altre lingue sufficientemente conosciute per l’audizione
-Altre conoscenze linguistiche
-Lingue del padre
-Lingue della madre
-Livello scolastico/formazione, mestiere
-Ultima attività svolta
-Mezzi disponibili in franchi svizzeri
-Mezzi disponibili in valute estere
 
 B
 B
@@ -1837,41 +1750,6 @@ B
 B
 B
 B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-2. Soggiorni
-Ultimo domicilio nello Stato d’origine
-Ultimo indirizzo ufficiale nello Stato d’origine
-Soggiorno anteriore in Svizzera
-Soggiorno anteriore all’estero (all’infuori della Svizzera)
-
-B
-B
-B
-B
-
-A
-A
-A
-A
 
 18
 
@@ -1891,8 +1769,51 @@ PolAer
 
 A
 A
+
 A
 A
+
+A
+A
+
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
 A
 A
 A
@@ -1914,6 +1835,13 @@ A
 A
 A
 A
+
+A
+A
+A
+A
+A
+A
 A
 A
 A
@@ -1929,10 +1857,6 @@ B
 B
 B
 B
-B
-B
-B
-B
 
 B
 B
@@ -1940,30 +1864,6 @@ B
 B
 B
 B
-B
-B
-B
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-B
-B
-B
-B
-
 B
 B
 B
@@ -1981,9 +1881,32 @@ O 3 sull’asilo
 
 Campi dati MIDES
 
-UFM
+Identità secondaria
+Dati relativi al padre
+Dati relativi alla madre
+Altre lingue sufficientemente conosciute per l’audizione
+Altre conoscenze linguistiche
+Lingue del padre
+Lingue della madre
+Livello scolastico/formazione, mestiere
+Ultima attività svolta
+Mezzi disponibili in franchi svizzeri
+Mezzi disponibili in valute estere
+2. Soggiorni
+Ultimo domicilio nello Stato d’origine
+Ultimo indirizzo ufficiale nello Stato d’origine
+Soggiorno anteriore in Svizzera
+Soggiorno anteriore all’estero (all’infuori della Svizzera)
+Domanda d’asilo anteriore in uno Stato terzo/
+rappresentanza Stato terzo
+Domanda d’asilo anteriore in Svizzera/rappresentanza
+svizzera
 
-Partner UFM
+19
+
+SEM
+
+Partner SEM
 
 I
 
@@ -1992,33 +1915,35 @@ II
 III
 
 B
+B
+B
+B
+B
+B
+B
+B
+B
+B
+B
 
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
 A
 
 B
-
-3. Relazioni
-Nello Stato d’origine
-In Svizzera
-Dati relativi alle relazioni in Svizzera
-Relazioni in Stati terzi
-Dati relativi ai figli minorenni inclusi nella domanda d’asilo
-Dati relativi all’identità secondaria dei figli
-Documenti di legittimazione dei figli
-4. Itinerari
-Data di partenza dallo Stato d’origine
-Viaggio dallo Stato d’origine in Svizzera
-Data dell’entrata in Svizzera
-Tipo d’entrata
-Luogo del deposito della domanda
-Questioni relative al Paese di provenienza
-
-Domanda d’asilo anteriore in uno Stato terzo/
-rappresentanza Stato terzo
-Domanda d’asilo anteriore in Svizzera/rappresentanza
-svizzera
-
-19
+B
+B
+B
+B
+B
 
 IV
 
@@ -2035,31 +1960,9 @@ IX
 PolAer
 
 A
-
 A
-
-B
-
-B
-
 A
-
 A
-
-A
-
-B
-
-B
-
-B
-B
-B
-B
-B
-B
-B
-
 A
 A
 A
@@ -2075,10 +1978,6 @@ A
 A
 A
 A
-
-A
-A
-A
 A
 A
 A
@@ -2088,10 +1987,6 @@ B
 B
 B
 B
-B
-B
-B
-
 B
 B
 B
@@ -2106,40 +2001,50 @@ B
 B
 B
 B
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-
-B
 B
 B
 B
 B
 B
 
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
 B
 B
 B
 B
 B
+
+B
+B
+B
+B
+B
+
+A
+
+A
+
+A
+
+B
+
 B
 
 Sicurezza
@@ -2154,15 +2059,55 @@ Migrazione
 
 Campi dati MIDES
 
-UFM
+SEM
 
-Partner UFM
+Partner SEM
 
 I
 
 II
 
 III
+
+3. Relazioni
+Nello Stato d’origine
+In Svizzera
+Dati relativi alle relazioni in Svizzera
+Relazioni in Stati terzi
+Dati relativi ai figli minorenni inclusi nella domanda d’asilo
+Dati relativi all’identità secondaria dei figli
+Documenti di legittimazione dei figli
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+A
+
+4. Itinerari
+Data di partenza dallo Stato d’origine
+Viaggio dallo Stato d’origine in Svizzera
+Data dell’entrata in Svizzera
+Tipo d’entrata
+Luogo del deposito della domanda
+Questioni relative al Paese di provenienza
+
+B
+B
+B
+B
+B
+B
 
 5. Motivi della domanda d’asilo
 Partenza/motivi della domanda d’asilo
@@ -2172,29 +2117,6 @@ Altri documenti
 B
 B
 B
-
-A
-A
-A
-
-6. Altre questioni
-Osservazioni complementari del richiedente
-Interprete
-Durata dell’audizione
-Categoria d’identità
-Ritraduzione del verbale, lingua dell’audizione
-
-B
-B
-B
-B
-B
-
-A
-A
-A
-A
-A
 
 20
 
@@ -2215,6 +2137,77 @@ PolAer
 A
 A
 A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+A
+
+B
+B
+B
+B
+B
+B
+
+B
+B
+B
+B
+B
+B
+
+A
+A
+A
+
+A
+A
+A
 
 A
 A
@@ -2228,11 +2221,60 @@ B
 B
 B
 
+Sicurezza
+
+Assistenza
+
+AFIS
+
+142.314
+
+O 3 sull’asilo
+
+Campi dati MIDES
+
+6. Altre questioni
+Osservazioni complementari del richiedente
+Interprete
+Durata dell’audizione
+Categoria d’identità
+Ritraduzione del verbale, lingua dell’audizione
+
+21
+
+SEM
+
+Partner SEM
+
+I
+
+II
+
+III
+
+B
+B
+B
+B
+B
+
 A
 A
 A
 A
 A
+
+A
+A
+A
+A
+A
+
+IV
+
+V
+
+VI
 
 A
 A
@@ -2245,6 +2287,14 @@ B
 B
 B
 B
+
+VII
+
+VIII
+
+IX
+
+PolAer
 
 B
 B
@@ -2257,3 +2307,9 @@ Sicurezza
 Assistenza
 
 AFIS
+
+142.314
+
+22
+
+Migrazione
