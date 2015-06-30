@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "73a"
 title: "Besoldungsverordnung für das Staatspersonal"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/60029/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/60043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11355"
 format: "pdf"
 ---
@@ -12,21 +12,21 @@ format: "pdf"
 Nr. 73a
 Besoldungsverordnung
 für das Staatspersonal
-vom 24. September 2002* (Stand 1. Juli 2014)
+(BVO)
+vom 24. September 2002 (Stand 1. Juli 2015)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 2001 1, 2
-auf Antrag des Finanzdepartementes,
+gestützt auf die §§ 25 Absatz 4, 27, 32, 35, 37 Absatz 2, 38, 41, 42 Absatz 2 und 81 Absatz 1 des Personalgesetzes vom 26. Juni 20011,
+auf Antrag des Finanzdepartementes, *
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+1 Allgemeine Bestimmungen
+§ 1
 
 Geltungsbereich
-Diese Verordnung gilt für die Angestellten des Kantons und seiner öffentlichrechtlichen rechtsfähigen Anstalten und Körperschaften sowie für die Angestellten der
-übrigen Gemeinwesen, soweit das Personalgesetz angewendet wird. Sie gilt nicht für die
-Lehrpersonen und die Fachpersonen der schulischen Dienste der öffentlichen Schulen
-des Kantons und der Gemeinden. 3
+Diese Verordnung gilt für die Angestellten des Kantons und seiner öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften sowie für die Angestellten der übrigen
+Gemeinwesen, soweit das Personalgesetz angewendet wird. Sie gilt nicht für die Lehrpersonen und die Fachpersonen der schulischen Dienste der öffentlichen Schulen des
+Kantons und der Gemeinden. *
 1
 
 2
@@ -34,64 +34,61 @@ des Kantons und der Gemeinden. 3
 Besondere rechtsetzende Bestimmungen des Kantons und der übrigen Gemeinwesen
 bleiben vorbehalten.
 
-§ 24
-* G 2002 379; Abkürzung BVO
+§ 2*
+
+…
+
+§ 3*
+
+Lohnauszahlung und Abrechnungen
+Der Jahreslohn wird in 13 gleichen Teilbeträgen ausbezahlt, zwei davon im Monat November.
 1
+
+1
+
+*
+
 SRL Nr. 51
-2
-Fassung des Ingresses gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014
-(G 2013 254).
-3
-Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 91).
-4
-Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012
-(G 2011 319).
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2002 379
 
 2
 
 Nr. 73a
 
-§ 35
-
-Lohnauszahlung und Abrechnungen
-
-1
-
-Der Jahreslohn wird in 13 gleichen Teilbeträgen ausbezahlt, zwei davon im Monat
-November.
 2
 
-Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden
-Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens ein
-Jahr nach der Aufwendung einzureichen.
+Werden der Lohn, die Vergütungen oder die Spesen aufgrund der tatsächlich entstandenen Aufwendungen berechnet, hat die oder der Angestellte die entsprechenden Abrechnungen und Belege nach den Weisungen der zuständigen Behörde spätestens ein Jahr
+nach der Aufwendung einzureichen.
 
-§ 46
-§5
+§ 4*
+
+…
+
+§ 5
 
 Anteilmässiger Besoldungsanspruch
-
-1
-
 Ein anteilmässiger Besoldungsanspruch besteht, wenn
-a. eine Teilzeitarbeit geleistet wird,
-b. das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht,
-c. die oder der Angestellte während eines Teils des Kalenderjahres einen unbesoldeten
-Urlaub bezieht.
+a.
+eine Teilzeitarbeit geleistet wird,
+b.
+das Arbeitsverhältnis nicht während des ganzen Kalenderjahres besteht,
+c.
+die oder der Angestellte während eines Teils des Kalenderjahres einen unbesoldeten Urlaub bezieht.
 2
-
 Bei unregelmässiger, stundenweiser Beschäftigung wird die Besoldung auf einen Stundenlohn umgerechnet und mit der in der Abrechnungsperiode geleisteten Stundenzahl
 vervielfacht. Der Besoldungsanspruch bei Arbeitsverhinderung oder besoldetem Urlaub
-entspricht der durchschnittlich geleisteten Stundenzahl während der letzten zwölf
-Monate. Dies gilt sinngemäss auch für die Entschädigung nach Beendigung des Arbeitsverhältnisses.
-
-II. Besoldungen
-§6
-
-Zuordnung der beruflichen Tätigkeiten
-
+entspricht der durchschnittlich geleisteten Stundenzahl während der letzten zwölf Monate. Dies gilt sinngemäss auch für die Entschädigung nach Beendigung des Arbeitsverhältnisses.
 1
 
+2 Besoldungen
+§ 6
+
+Zuordnung der beruflichen Tätigkeiten
 Die beruflichen Tätigkeiten der Funktionsgruppen II und III werden durch die zuständige Behörde gemäss den in Anhang 1 zu dieser Verordnung enthaltenen Funktionsumschreibungen einer Funktion zugeordnet.
+1
+
 2
 
 Jede Funktion ist einer der 18 Lohnklassen zugeordnet.
@@ -100,95 +97,85 @@ Jede Funktion ist einer der 18 Lohnklassen zugeordnet.
 
 Die Funktionen der Funktionsgruppen II und III sind nach den folgenden fünf Hauptkriterien bewertet: Fachkompetenz, Selbstkompetenz, Sozialkompetenz, Führungs- und
 Beratungskompetenz, Beanspruchungen und Arbeitsbedingungen.
+4
 
-5
-
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012
-(G 2011 319).
-6
+Anhang 2 zu dieser Verordnung nennt die beruflichen Tätigkeiten der Funktionsgruppen Ia und Ib und enthält die Kriterien für die Einreihung im Einzelfall. Berufliche
+Tätigkeiten der Funktionsgruppen Ia und Ib, die Gruppen von Angestellten betreffen, deren Wahl durch ein gesetzgebendes Organ oder durch die Gerichte erfolgt, sind einer bestimmten Lohnklasse zugeordnet. *
 
 Nr. 73a
 
 3
 
-4
-Anhang 2 zu dieser Verordnung nennt die beruflichen Tätigkeiten der Funktionsgruppen Ia und Ib und enthält die Kriterien für die Einreihung im Einzelfall. Berufliche
-Tätigkeiten der Funktionsgruppen Ia und Ib, die Gruppen von Angestellten betreffen,
-deren Wahl durch ein gesetzgebendes Organ oder durch die Gerichte erfolgt, sind einer
-bestimmten Lohnklasse zugeordnet. 7
 5
 
-Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung 8 nicht einer Lohnklasse zugeordnet ist.
+Anhang 3 zu dieser Verordnung enthält die Stundenlöhne von Angestellten, deren berufliche Tätigkeit gemäss § 3 der Besoldungsordnung2 nicht einer Lohnklasse zugeordnet ist.
 5bis
 
-Anhang 2a zu dieser Verordnung nennt die beruflichen Tätigkeiten der obersten Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften des
-Kantons. 9
+Anhang 2a zu dieser Verordnung nennt die beruflichen Tätigkeiten der obersten
+Führungskader von öffentlich-rechtlichen rechtsfähigen Anstalten und Körperschaften
+des Kantons. *
 6
 
 Besoldungen für berufliche Tätigkeiten, die weder einer Lohnklasse zugeordnet noch
-in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal 10 erlässt Weisungen dazu.
+in den Anhängen zu dieser Verordnung geregelt sind, werden in sinngemässer Anwendung von Absatz 3 festgelegt. Die Dienststelle Personal3 erlässt Weisungen dazu.
 
-§ 7 11
+§ 7*
 
 Lohnband
-
-Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgenden drei Lohnanteilen ergibt:
-a. Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Mindestlohn der Lohnklasse.
-b. Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der Angestellten. Er
-beträgt maximal 22,5 Prozent des Funktionsanteils. Es bestehen 15 degressiv
-zunehmende Erfahrungsstufen. In der Regel erhöht sich die nutzbare Erfahrung
-jedes Jahr um eine Stufe. Die Erhöhung erfolgt auf denselben Zeitpunkt wie die
-generelle und die individuelle Lohnanpassung. Funktionsanteil und Erfahrungsanteil
+Für jede Lohnklasse besteht ein Lohnband, welches sich aus den folgenden drei
+Lohnanteilen ergibt:
+a.
+Der Funktionsanteil berücksichtigt die Grundanforderungen der Funktion. Er entspricht dem Mindestlohn der Lohnklasse.
+b.
+Der Erfahrungsanteil berücksichtigt die nutzbare Erfahrung der Angestellten. Er
+beträgt maximal 22,5 Prozent des Funktionsanteils. Es bestehen 15 degressiv zunehmende Erfahrungsstufen. In der Regel erhöht sich die nutzbare Erfahrung jedes Jahr um eine Stufe. Die Erhöhung erfolgt auf denselben Zeitpunkt wie die generelle und die individuelle Lohnanpassung. Funktionsanteil und Erfahrungsanteil
 ergeben addiert den unteren Rand des Lohnbandes.
-c. Der Leistungsanteil berücksichtigt die Leistung der Angestellten und ist wie folgt
+c.
+Der Leistungsanteil berücksichtigt die Leistung der Angestellten und ist wie folgt
 definiert: Der untere Rand des Lohnbandes gemäss Unterabsatz b entspricht dem
-90-Prozent-Wert des Leistungsanteils, woraus sich der 100-Prozent-Wert als
-mittlerer Verlauf und der obere Rand des Lohnbandes bei 110 Prozent ergeben. Die
+90-Prozent-Wert des Leistungsanteils, woraus sich der 100-Prozent-Wert als mittlerer Verlauf und der obere Rand des Lohnbandes bei 110 Prozent ergeben. Die
 Abweichung vom mittleren Verlauf beträgt höchstens +/–10 Prozent. Die Leistung
-der Angestellten wird gemäss den §§ 62 ff. der Personalverordnung 12 beurteilt.
+der Angestellten wird gemäss den §§ 62 ff. der Personalverordnung4 beurteilt.
+1
 
-7
+§ 7a *
 
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+Lohnfestlegung
+Die zuständige Behörde legt den Lohn innerhalb des Lohnbandes fest. Die Höhe des
+Lohnes richtet sich grundsätzlich nach
+a.
+der Lohnklasse, der die ausgeübte Funktion zugewiesen ist,
+b.
+der nutzbaren Erfahrung und der Leistung der oder des Angestellten,
+c.
+den bewilligten Mitteln.
+2
+Interne Quervergleiche und die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
+1
+
+2
+3
+
+4
+
 SRL Nr. 73. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-9
-Eingefügt durch Änderung vom 18. Februar 2014, in Kraft seit dem 1. Juli 2014 (G 2014 81).
-10
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der
-Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007
-(G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
-11
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-12
+Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
+2007 (G 2007 33), wurde in den §§ 6, 16, 22 und 31 die Bezeichnung «Personalamt» durch «Dienststelle Personal» ersetzt.
 SRL Nr. 52. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
-8
 
 4
 
 Nr. 73a
 
-§ 7a 13
-
-Lohnfestlegung
-
-1
-
-Die zuständige Behörde legt den Lohn innerhalb des Lohnbandes fest. Die Höhe des
-Lohnes richtet sich grundsätzlich nach
-a. der Lohnklasse, der die ausgeübte Funktion zugewiesen ist,
-b. der nutzbaren Erfahrung und der Leistung der oder des Angestellten,
-c. den bewilligten Mitteln.
-2
-
-Interne Quervergleiche und die Lage auf dem Arbeitsmarkt können ergänzend berücksichtigt werden.
 3
+
 Angestellte, die mit einer Lohnfestlegung nicht einverstanden sind, können innert 20
 Tagen seit der Mitteilung schriftlich ein Gespräch mit der zuständigen Behörde verlangen. Die zuständige Behörde begründet die Lohnfestlegung in der Regel mündlich.
 Führt das Gespräch zu keiner Einigung, kann die oder der Angestellte die schriftliche
 Ausfertigung des Entscheides verlangen.
 
-§ 8 14
+§ 8*
 
 Erstmalige Einreihung in das Lohnsystem
 Die zuständige Behörde legt den Lohn zu Beginn des Arbeitsverhältnisses aufgrund der
@@ -197,75 +184,66 @@ Kriterien gemäss § 7a fest, wobei an die Stelle der gemessenen Leistung die Le
 
 2
 
-Die berufliche und die ausserberufliche Erfahrung werden berücksichtigt, soweit sie für
-die Funktion nutzbar sind. Berücksichtigt werden insbesondere
-a. berufliche Erfahrung aus gleicher oder ähnlicher Funktion,
-b. frühere berufliche Erfahrung bei Wiedereinstieg in den Beruf,
-c. ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenarbeit.
+Die berufliche und die ausserberufliche Erfahrung werden berücksichtigt, soweit sie
+für die Funktion nutzbar sind. Berücksichtigt werden insbesondere
+a.
+berufliche Erfahrung aus gleicher oder ähnlicher Funktion,
+b.
+frühere berufliche Erfahrung bei Wiedereinstieg in den Beruf,
+c.
+ausserberufliche Erfahrung wie namentlich aus Familienarbeit oder Freiwilligenarbeit.
 3
+Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre
+in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht werden.
 
-Angestellte, die neben der für die Funktion geforderten beruflichen Aus- und Weiterbildung keine oder wenig nutzbare Erfahrung ausweisen, können für höchstens drei Jahre in Lohnklassen unterhalb der für die Funktion vorgesehenen Lohnklasse eingereiht
-werden.
-
-§ 9 15
+§ 9*
 
 Überprüfung der erstmaligen Einreihung
-
-Spätestens zwölf Monate nach dem Beginn des Arbeitsverhältnisses ist die Lohnfestlegung gemäss § 8 nach Durchführung eines Beurteilungs- und Fördergesprächs zu
-überprüfen und allenfalls anzupassen.
-
-13
-14
-15
-
-Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-
-Nr. 73a
-
-§ 10 16
-
-5
-Lohnanpassungen
-
+Spätestens zwölf Monate nach dem Beginn des Arbeitsverhältnisses ist die Lohnfestlegung gemäss § 8 nach Durchführung eines Beurteilungs- und Fördergesprächs zu überprüfen und allenfalls anzupassen.
 1
 
+§ 10 *
+
+Lohnanpassungen
 Der Lohn der Angestellten kann angepasst werden:
-a. durch eine vom Regierungsrat beschlossene generelle Lohnanpassung,
-b. durch strukturelle Lohnanpassungen und
-c. durch individuelle Lohnanpassungen.
+a.
+durch eine vom Regierungsrat beschlossene generelle Lohnanpassung,
+b.
+durch strukturelle Lohnanpassungen und
+c.
+durch individuelle Lohnanpassungen.
 2
 Lohnerhöhungen werden im Rahmen der vom Regierungsrat bewilligten Mittel
 gewährt. Generelle und individuelle Lohnanpassungen treten mit Wirkung auf den
 1. März in Kraft.
-
-§ 11 17
-
-Strukturelle Lohnanpassungen
-
 1
 
-Strukturelle Lohnanpassungen sind Lohnanpassungen, die der Regierungsrat für
-bestimmte Gruppen von Angestellten im Rahmen des geltenden Rechts anordnet.
+§ 11 *
+
+Strukturelle Lohnanpassungen
+Strukturelle Lohnanpassungen sind Lohnanpassungen, die der Regierungsrat für bestimmte Gruppen von Angestellten im Rahmen des geltenden Rechts anordnet.
+1
+
+Nr. 73a
+
+5
+
 2
 
 Strukturelle Lohnanpassungen können vorgenommen werden, wenn es sich aufgrund
-der Arbeitsmarktlage, interner Quervergleiche oder wegen veränderter beruflicher
-Anforderungen zeigt, dass die Löhne für eine bestimmte Gruppe von Angestellten nicht
+der Arbeitsmarktlage, interner Quervergleiche oder wegen veränderter beruflicher Anforderungen zeigt, dass die Löhne für eine bestimmte Gruppe von Angestellten nicht
 mehr angemessen sind.
 
-§ 12 18
+§ 12 *
 
 Individuelle Lohnanpassungen
-
+Die zuständige Behörde legt unter Berücksichtigung des Beurteilungswertes und der
+für die Lohnfestlegung massgebenden Kriterien nach den jährlichen Vorgaben des Regierungsrates die individuellen Lohnanpassungen fest und teilt diese den Angestellten
+mit.
 1
 
-Die zuständige Behörde legt unter Berücksichtigung des Beurteilungswertes und der
-für die Lohnfestlegung massgebenden Kriterien nach den jährlichen Vorgaben des
-Regierungsrates die individuellen Lohnanpassungen fest und teilt diese den Angestellten
-mit.
 2
+
 Die individuellen Lohnanpassungen von Angestellten, die von einem gesetzgebenden
 Organ gewählt werden, richten sich nach der Entwicklung der nutzbaren Erfahrung.
 3
@@ -273,7 +251,7 @@ Organ gewählt werden, richten sich nach der Entwicklung der nutzbaren Erfahrung
 Eine individuelle Lohnanpassung nach der Kündigung des Arbeitsverhältnisses ist
 grundsätzlich ausgeschlossen.
 
-§ 12a 19
+§ 12a *
 
 Funktionsänderung
 Bei einer Änderung der Funktion erfolgt eine Neueinreihung in die der neuen Funktion
@@ -285,133 +263,113 @@ entsprechende Lohnklasse. Die §§ 8 und 9 gelten sinngemäss.
 Eine Funktionsänderung setzt einen Stellenwechsel oder eine wesentliche Änderung
 des Aufgaben- und Verantwortungsbereichs voraus.
 
-16
+§ 13 *
 
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-19
-Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-17
-18
+Funktionszulage
+Den Angestellten kann eine Funktionszulage von bis zu 10 Prozent des Lohnes zugesprochen werden, wenn ihnen befristet umfangreiche und besonders qualifizierte Arbeiten übertragen werden, die nicht mit ihrer Stelle verbunden sind.
+1
+
+2
+
+Die Höhe der Funktionszulage wird insbesondere durch die entstehende Mehrbelastung
+sowie den Wert der zusätzlichen Arbeit bestimmt.
+3
+
+Die Funktionszulage wird auf die Dauer der zusätzlichen Arbeiten, höchstens aber auf
+ein Jahr befristet. Funktionszulagen, welche darüber hinaus verlängert werden, sind vom
+zuständigen Departement, von der Staatskanzlei beziehungsweise vom Kantonsgericht
+zu bewilligen.
+4
+
+Anhang 5 zu dieser Verordnung regelt die Funktionszulagen, die unabhängig von der
+Person und vom eigentlichen Aufgabenbereich der Angestellten für die Ausübung besonderer Funktionen zugesprochen werden.
+
+§ 13a *
+
+Arbeitsmarktzulage
+Den Angestellten kann eine Arbeitsmarktzulage zur Gewinnung oder Erhaltung von bis
+zu 10 Prozent des Lohnes zugesprochen werden.
+1
 
 6
 
 Nr. 73a
 
-§ 13
-
-Funktionszulage
-
-1
-
-Den Angestellten kann eine Funktionszulage zugesprochen werden, wenn ihnen Arbeiten übertragen werden, die nicht mit ihrer Stelle verbunden sind.
-
 2
 
-Die Höhe der Funktionszulage wird insbesondere durch den Wert der zusätzlichen
-Arbeit, durch eine allenfalls entstehende zeitliche Mehrbelastung, welche nicht durch
-Freizeit ausgeglichen werden kann, und durch eine allfällige Entlastung der Angestellten
-in ihren eigentlichen Aufgabenbereichen bestimmt.
-3
+Die Zulage ist auf maximal ein Jahr, bei erstmaliger Zusprechung auf maximal zwei
+Jahre befristet. Sie endet auf den Zeitpunkt der individuellen Lohnanpassung. Eine erneute Zusprechung bis maximal zur bisherigen Höhe ist möglich.
 
-Die Funktionszulage wird in der Regel auf höchstens zwei Jahre befristet. Sie kann
-erneut zugesprochen werden.
-4
-
-Anhang 5 zu dieser Verordnung regelt die Funktionszulagen, die unabhängig von der
-Person und vom eigentlichen Aufgabenbereich der Angestellten für die Ausübung
-besonderer Funktionen zugesprochen werden.
-
-§ 13a 20
-
-Ausserordentliche Zulage zur Gewinnung oder Erhaltung
-
-Wird einem oder einer Angestellten eine ausserordentliche unbefristete Zulage zur
-Gewinnung oder Erhaltung zugesprochen, prüft die zuständige Behörde jährlich, ob die
-entsprechenden Voraussetzungen noch erfüllt sind.
-
-§ 14 21
+§ 14 *
 
 Leistungszulage
-
+Den Angestellten kann eine Leistungszulage von bis zu 5 Prozent des Lohnes für ausserordentlich gute Leistungen, welche nicht bereits mit der individuellen Lohnanpassung
+abgegolten sind, ausgerichtet werden.
 1
-
-Die Leistungszulage wird insbesondere ausgerichtet für
-a. besonders anforderungs- und erfolgreiche Projektarbeit,
-b. ausserordentlich gute Leistungen, die nicht bereits mit der individuellen Lohnanpassung abgegolten sind.
 
 2
-Leistungszulagen gemäss Absatz 1a können jederzeit ausgerichtet werden. Diejenigen
-gemäss Absatz 1b werden jährlich zum Zeitpunkt der individuellen Lohnanpassung ausgerichtet. Sie sind Bestandteil der vom Regierungsrat für individuelle Lohnanpassungen
-gesprochenen Mittel.
 
-20
-21
+Die Zulage wird jährlich zum Zeitpunkt der individuellen Lohnanpassung ausgerichtet.
+Sie ist Bestandteil der vom Regierungsrat dafür vorgesehenen Mittel.
 
-Eingefügt durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+§ 14a *
 
-Nr. 73a
-
-7
-
-III. Sozialzulagen
-§ 15 22
-
-Besondere Sozialzulage
-
+Anerkennung in Form von Naturalleistungen
+Den Angestellten kann bei ausserordentlichem Engagement oder Erfolg eine Anerkennung in Form von Naturalleistungen im Wert von maximal 500 Franken gewährt werden.
 1
 
-Die Angestellten haben Anspruch auf eine besondere Sozialzulage in der Höhe von
-250 Franken pro Monat, sofern sie einen Anspruch auf mindestens eine Kinder- oder
-Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom
-24. März 2006 23 (FamZG) haben. Die besondere Sozialzulage wird auch ausgerichtet,
-wenn die oder der Angestellte das minimale jährliche Erwerbseinkommen gemäss
-Artikel 13 Absatz 3 FamZG nicht erzielt.
+2
+
+Die Anerkennung ist ereignisgebunden und kann zu einem beliebigen Zeitpunkt
+gewährt werden.
+
+3 Sozialzulagen
+§ 15 *
+
+Besondere Sozialzulage
+Die Angestellten haben Anspruch auf eine besondere Sozialzulage in der Höhe von 250
+Franken pro Monat, sofern sie einen Anspruch auf mindestens eine Kinder- oder Ausbildungszulage nach dem Bundesgesetz über die Familienzulagen vom 24. März 20065
+(FamZG) haben. Die besondere Sozialzulage wird auch ausgerichtet, wenn die oder der
+Angestellte das minimale jährliche Erwerbseinkommen gemäss Artikel 13 Absatz 3
+FamZG nicht erzielt.
+1
+
 2
 
 Für Angestellte mit im Ausland wohnhaften Kindern gilt die bundesrechtliche Lösung
 für die Ausrichtung von Familienzulagen sinngemäss.
 3
 
-Die besondere Sozialzulage wird anteilsmässig zum festgelegten Arbeitspensum ausgerichtet, wenn die Angestellten Teilzeitarbeit leisten oder wenn sie teilweise besoldet
-beurlaubt sind. Entspricht die Teilzeitarbeit mindestens einer hauptamtlichen Tätigkeit,
+Die besondere Sozialzulage wird anteilsmässig zum festgelegten Arbeitspensum ausgerichtet, wenn die Angestellten Teilzeitarbeit leisten oder wenn sie teilweise besoldet beurlaubt sind. Entspricht die Teilzeitarbeit mindestens einer hauptamtlichen Tätigkeit,
 kann die zuständige Behörde auf Antrag der oder des Angestellten in begründeten Ausnahmefällen die volle Zulage ausrichten. Ist die oder der Angestellte unbesoldet beurlaubt, wird keine Zulage ausgerichtet.
+
+5
+
+SR 836.2
+
+Nr. 73a
+
+7
 
 4
 
-Haben zwei Angestellte des Kantons für das gleiche oder die gleichen Kinder
-Anspruch auf die besondere Sozialzulage, werden ihre Ansprüche so weit gekürzt, als
-diese zusammen den Betrag von 250 Franken pro Monat übersteigen. Die Kürzung der
-beiden Ansprüche erfolgt im Verhältnis der Beschäftigungsgrade der beiden Angestellten.
+Haben zwei Angestellte des Kantons für das gleiche oder die gleichen Kinder Anspruch
+auf die besondere Sozialzulage, werden ihre Ansprüche so weit gekürzt, als diese zusammen den Betrag von 250 Franken pro Monat übersteigen. Die Kürzung der beiden Ansprüche erfolgt im Verhältnis der Beschäftigungsgrade der beiden Angestellten.
 5
 
 Die Angestellten haben der zuständigen Behörde alle Tatsachen zu melden, die ihren
 Anspruch auf die besondere Sozialzulage beeinflussen.
 
-IV. Vergütungen
+4 Vergütungen
 § 16
 
 Allgemeines
 Die Vergütungen für Überstunden, Nacht- und Sonntagsarbeit sowie Pikettdienst werden grundsätzlich aufgrund der erbrachten, abgerechneten Leistung ausgerichtet.
-
 1
 
 2
-Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen
-zusprechen.
 
-22
-23
-
-Fassung gemäss Änderung vom 14. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 375).
-SR 836.2
-
-8
-
-Nr. 73a
-
+Die zuständige Behörde kann den Angestellten durch Entscheid Vergütungen zusprechen.
 3
 
 Die Departemente, die Staatskanzlei und die Gerichte können Vergütungen für gleichartige Tätigkeiten von Gruppen von Angestellten durch Weisung festlegen. Zuvor ist die
@@ -420,11 +378,9 @@ Stellungnahme der Dienststelle Personal einzuholen.
 § 17
 
 Vergütung für Überstunden
-
-1
-
 Die Vergütung für eine Überstunde gemäss § 17 der Personalverordnung errechnet sich
 aus der auf eine Stunde umgerechneten Besoldung und einem Zuschlag von 25 Prozent.
+1
 
 2
 
@@ -440,6 +396,7 @@ Sonntagsarbeit ist die Arbeit, welche an Sonntagen und den arbeitsfreien Tagen g
 1
 
 2
+
 Die Vergütung für eine Stunde Nachtarbeit beträgt 6 Franken. Zusätzlich wird eine
 Zeitgutschrift von 10 Minuten pro Nachtstunde gewährt.
 3
@@ -452,23 +409,23 @@ Vergütungen für Nacht- und Sonntagsstunden sind kumulierbar.
 
 5
 
-Zur Sicherstellung des Dienstbetriebs können Zeitgutschriften mit 16,667 Prozent
-Zuschlag auf die auf eine Stunde umgerechnete Besoldung vergütet werden.
+Zur Sicherstellung des Dienstbetriebs können Zeitgutschriften mit 16,667 Prozent Zuschlag auf die auf eine Stunde umgerechnete Besoldung vergütet werden.
+
+8
+
+Nr. 73a
 
 § 19
 
 Vergütungen für Pikettdienst
-
-1
-
 Pikettdienst im Sinn von Erreichbarkeit, welche nur gelegentlich zu einem effektiven
 Arbeitseinsatz führt, wird pro Stunde mit 3 Franken vergütet.
+1
 
 2
 
 Pikettdienst, welcher einen Einsatz am Arbeitsplatz innert 30 Minuten gewährleistet,
 wird pro Stunde mit 6 Franken vergütet.
-
 3
 
 Pikettdienst am Arbeitsplatz, welcher einen sofortigen Einsatz ermöglicht, wird pro
@@ -479,26 +436,24 @@ Erfolgt ein Arbeitseinsatz, werden während der entsprechenden Zeit anstelle der
 mindestens aber 30 Minuten pro Einsatz vergütet. Die Zeit für den Arbeitsweg zählt in
 diesen Fällen als Arbeitszeit. Kurze Auskünfte gelten nicht als Arbeitseinsatz.
 
-Nr. 73a
-
 § 20
 
-9
 Vergütung für Verbesserungsvorschläge
-
-1
-
 Einzelne oder mehrere Angestellte gemeinsam können Vorschläge zur Verbesserung
 der Organisation oder von Arbeitsabläufen an die zuständige Behörde einreichen.
+1
+
 2
 
 Die zuständige Behörde kann einzelnen oder einer Gruppe von Angestellten eine Vergütung von maximal 1000 Franken zusprechen. Auf Antrag der zuständigen Behörde
 kann das zuständige Departement, die Staatskanzlei oder das zuständige oberste Gericht
 den Angestellten eine Vergütung von maximal 2000 Franken zusprechen.
 
-§ 21 24
+§ 21 *
 
-V. Spesenersatz
+…
+
+5 Spesenersatz
 § 22
 
 Allgemeines
@@ -509,41 +464,36 @@ Auslagen vergütet.
 1
 
 2
+
 Die Departemente, die Staatskanzlei und die Gerichte können unabhängig von der Person der Stelleninhaberin oder des Stelleninhabers für eine berufliche Tätigkeit durch
 Weisung einen pauschalen Spesenersatz festlegen. Zuvor ist die Stellungnahme der
 Dienststelle Personal einzuholen.
 3
 
 Die zuständige Behörde kann einer oder einem Angestellten durch Entscheid Spesenersatz zusprechen.
+
+Nr. 73a
+
+9
+
 4
-Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die oberste Verwaltungsbehörde des Gemeinwesens regelt die Zuständigkeiten für den Erlass von diesbezüglichen Weisungen. Vor Erlass einer Weisung
-ist die Stellungnahme der Dienststelle Personal einzuholen. 25
+
+Weitere Auslagen, die nicht in dieser Verordnung geregelt sind, werden nur in besonderen Fällen ersetzt. Die oberste Verwaltungsbehörde des Gemeinwesens regelt die
+Zuständigkeiten für den Erlass von diesbezüglichen Weisungen. Vor Erlass einer Weisung ist die Stellungnahme der Dienststelle Personal einzuholen. *
 
 § 23
 
 Ersatz der Kosten für die öffentlichen Verkehrsmittel
-
-1
-
 Müssen Angestellte eine Dienstreise unternehmen, werden ihnen in der Regel die
 Kosten für die Reise mit dem öffentlichen Verkehrsmittel ersetzt.
-
-24
-
-Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012
-(G 2011 319).
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 380).
-
-25
-
-10
-
-Nr. 73a
+1
 
 2
+
 Die Kosten der ersten Klasse werden ersetzt, wenn die Fahrt mit dem öffentlichen Verkehrsmittel länger als 30 Minuten dauert. Andernfalls werden die Kosten der zweiten
 Klasse ersetzt. Angestellte, die aufgrund eines speziellen Weiterbildungsvertrages an
-einen Ausbildungsort reisen, sowie Auszubildende und Praktikantinnen und Praktikanten erhalten die Kosten der zweiten Klasse ersetzt.
+einen Ausbildungsort reisen, sowie Auszubildende und Praktikantinnen und Praktikanten
+erhalten die Kosten der zweiten Klasse ersetzt.
 3
 
 Angestellten, die regelmässig Dienstreisen unternehmen, werden die Kosten für ein
@@ -552,29 +502,30 @@ Halbtaxabonnement und die verbilligten Fahrkarten ersetzt.
 § 24
 
 Ersatz der Kosten für ein Privatfahrzeug
-
+Ist die Benützung der öffentlichen Verkehrsmittel oder eines Fahrzeugs einer Carsharing-Firma nicht möglich oder wirtschaftlich nicht vertretbar, werden den Angestellten
+die Kosten für die Benützung eines Privatfahrzeuges ersetzt.
 1
-
-Ist die Benützung der öffentlichen Verkehrsmittel oder eines Fahrzeugs einer
-Carsharing-Firma nicht möglich oder wirtschaftlich nicht vertretbar, werden den
-Angestellten die Kosten für die Benützung eines Privatfahrzeuges ersetzt.
 
 2
 
 Die Kosten für die Benützung eines Autos sowie anderer Privatfahrzeuge werden wie
 folgt ersetzt:
+a)
 Auto
 Fr. –.65/km
-Motorräder bis 125 cm3
+b)
+Motorräder bis 125 cm³
 Fr. –.30/km
-Motorräder mit mehr als 125 cm3
+c)
+Motorräder mit mehr als 125 cm³
 Fr. –.35/km
+d)
 Mofas
 Fr. –.25/km
+e)
 Velos
 Fr. 5.– pro Einsatz
 3
-
 Kosten für den Arbeitsweg und Parkgebühren am Arbeitsort werden nicht vergütet. Bei
 einer Dienstreise ist nur die kürzestmögliche Wegstrecke anrechenbar. Parkkosten, die
 auf einer Dienstreise anfallen, werden vergütet. Für die Privatfahrzeuge auf Dienstreisen
@@ -588,13 +539,16 @@ Parkkosten eine pauschale Entschädigung zusprechen.
 § 25
 
 Ersatz der Kosten für auswärtige Verpflegung
-
-1
-
 Auslagen für Mahlzeiten (Mittagessen, Abendessen) ausserhalb des Arbeits- oder
 Wohnortes werden mit je maximal 24 Franken ersetzt.
+1
+
+10
+
+Nr. 73a
 
 2
+
 Die zuständige Behörde verfügt den Ersatz der belegten höheren Auslagen, wenn die
 Angestellten glaubhaft machen, dass sie sich am Ort, wo sie sich aufhalten mussten,
 zum Ansatz gemäss Absatz 1 nicht verpflegen konnten.
@@ -602,127 +556,126 @@ zum Ansatz gemäss Absatz 1 nicht verpflegen konnten.
 § 26
 
 Ersatz der Kosten für auswärtige Übernachtung
-
 Müssen die Angestellten aus dienstlichen Gründen ausserhalb ihres Wohnortes übernachten, werden ihnen die Kosten für die auswärtige Übernachtung im Rahmen einer
 Mittelklasseunterkunft ersetzt. Legen sie keinen Beleg vor, erhalten sie für die Übernachtung (inkl. Frühstück) eine Pauschale von 60 Franken pro Übernachtung.
-
-Nr. 73a
+1
 
 § 27
 
-11
 Kleiderentschädigung
-
-Die Angestellten haben Anspruch auf eine angemessene Kleiderentschädigung, wenn sie
-a. Dienstkleider tragen müssen, insbesondere aus Gründen der Arbeitssicherheit oder
+Die Angestellten haben Anspruch auf eine angemessene Kleiderentschädigung, wenn
+sie
+a.
+Dienstkleider tragen müssen, insbesondere aus Gründen der Arbeitssicherheit oder
 Arbeitshygiene, und diese nicht vom Gemeinwesen bezahlt werden,
-b. Zivilkleider tragen und diese wegen der besonderen Arbeit und unvermeidbar
-regelmässig ausserordentlich stark abgenützt oder verschmutzt werden,
-c. zur Ausübung ihrer beruflichen Tätigkeit spezielle Zivilkleider tragen müssen.
+b.
+Zivilkleider tragen und diese wegen der besonderen Arbeit und unvermeidbar regelmässig ausserordentlich stark abgenützt oder verschmutzt werden,
+c.
+zur Ausübung ihrer beruflichen Tätigkeit spezielle Zivilkleider tragen müssen.
+1
 
-§§ 28 und 29 26
+§ 28 *
+
+…
+
+§ 29 *
+
+…
+
 § 30
 
 Kanzleientschädigung
-
-1
-
 Die Angestellten haben Anspruch auf eine Kanzleientschädigung, wenn ihnen notwendigerweise Kosten dadurch entstehen, dass ihnen das Gemeinwesen keinen Arbeitsraum
 und die dazugehörende Infrastruktur zur Verfügung stellt. Anspruch hat, wer im Hauptberuf selbständigerwerbend ein eigenes Geschäft führt und Räumlichkeiten benützt, die
-nicht zu seiner Wohnung gehören. 27
+nicht zu seiner Wohnung gehören. *
+1
+
 2
+
 Bei der Festsetzung der Höhe der Kanzleientschädigung ist der auf die Erfüllung der
 Dienstpflichten entfallende Teil der allgemeinen Geschäftsunkosten der Angestellten zu
-beachten. Insbesondere sind zu berücksichtigen:
-a. die Benützung von eigenen Geschäftsräumen,
-b. die Benützung von eigenen technischen Hilfsmitteln,
-c. die Erledigung von Sekretariatsarbeiten durch eigenes Personal. 28
+beachten. Insbesondere sind zu berücksichtigen: *
+a.
+die Benützung von eigenen Geschäftsräumen,
+b.
+die Benützung von eigenen technischen Hilfsmitteln,
+c.
+die Erledigung von Sekretariatsarbeiten durch eigenes Personal.
 3
-
 Die Departemente, die Staatskanzlei und die Gerichte können stundenweise entlöhnte
 berufliche Tätigkeiten bezeichnen, für die eine pauschale Kanzleientschädigung von 60
 Franken pro Stunde ausgerichtet wird. Vorausgesetzt wird, dass für die Ausübung dieser
 Tätigkeiten kein Arbeitsraum zur Verfügung steht.
 
+Nr. 73a
+
+11
+
 4
+
 Die den Angestellten auszurichtende Kanzleientschädigung darf nicht höher sein als
 deren tatsächliche, anteilmässige Geschäftsunkosten. Die zuständige Behörde kann Einsicht in die Unterlagen über die Geschäftsunkosten verlangen und die in Absatz 3 vorgesehenen Pauschalspesen im Einzelfall kürzen.
 
-26
-
-Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013
-(G 2012 380).
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 380).
-28
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 380).
-27
-
-12
-
-Nr. 73a
-
-VI. Bewertung und Verrechnung von Naturalleistungen
+6 Bewertung und Verrechnung von
+Naturalleistungen
 § 31
 
 Mietwert der Dienstwohnung
-
-Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien 29 den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den
+Die Dienststelle Personal legt nach Rücksprache mit der kantonalen Dienststelle Immobilien6 den Mietwert der Dienstwohnungen periodisch fest. Sie berücksichtigt den
 Marktwert und allfällige Nachteile, die mit der Benützung der Dienstwohnung verbunden sind.
+1
 
-VII. Verschiedenes
+7 Verschiedenes
 § 32
 
 Abfindung
 Die Abfindung gemäss § 25 des Personalgesetzes wird durch die zuständige Behörde
 mit Entscheid festgesetzt und beträgt
-a. bis zum 45. Altersjahr: einen bis sechs Monatslöhne,
-b. vom 46. bis 50. Altersjahr beziehungsweise ab dem 40. Altersjahr bei wenigstens 15
-Dienstjahren: zwei bis neun Monatslöhne,
-c. ab dem 51. Altersjahr: drei bis zwölf Monatslöhne.
-1
-
+a.
+bis zum 45. Altersjahr: einen bis sechs Monatslöhne,
+b.
+vom 46. bis 50. Altersjahr beziehungsweise ab dem 40. Altersjahr bei wenigstens
+15 Dienstjahren: zwei bis neun Monatslöhne,
+c.
+ab dem 51. Altersjahr: drei bis zwölf Monatslöhne.
 2
-
 In Ausnahmefällen kann die oberste Verwaltungsbehörde des Gemeinwesens vor Erreichen des 51. Altersjahres eine Abfindung von bis zu zwölf Monatslöhnen zusprechen.
+1
 
 3
 
 Die Ausrichtung einer Abfindung ist ausgeschlossen, wenn der oder dem wegen dauernder Arbeitsunfähigkeit entlassenen Angestellten keine Entschädigung gemäss § 24
-der Personalverordnung ausgerichtet wird. 30
+der Personalverordnung ausgerichtet wird. *
 
-§ 33 31
+§ 33 *
 
 Dienstaltersgeschenk
 Bei Teilzeitbeschäftigung besteht ein anteilmässiger Anspruch auf das Dienstaltersgeschenk.
 1
 
+6
+
+Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und
+der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli
+2007 (G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
+
+12
+
+Nr. 73a
+
 2
 
 In Ausnahmefällen kann das Dienstaltersgeschenk im gegenseitigen Einvernehmen
 ganz oder teilweise in Form von Geld ausgerichtet werden. In diesem Fall ist 1⁄24 der
-Jahresbesoldung oder ein entsprechender Teilbetrag davon als Dienstaltersgeschenk
-auszurichten.
-29
+Jahresbesoldung oder ein entsprechender Teilbetrag davon als Dienstaltersgeschenk auszurichten.
 
-Gemäss Änderung vom 16. März 2007 der Verordnung über die Aufgaben der Departemente und der
-Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kraft seit dem 1. Juli 2007
-(G 2007 33), wurde die Bezeichnung «Amt für Hochbauten und Immobilien» durch «Dienststelle Immobilien» ersetzt.
-30
-Eingefügt durch Änderung vom 14. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 375).
-31
-Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254).
+§ 34 *
 
-Nr. 73a
-
-§ 34 32
-
-13
 Dienstjahre
-
-1
-
 Die Dienstjahre werden längstens bis zum 65. Altersjahr berücksichtigt. Wurde das
 Arbeitsverhältnis unterbrochen, werden die Dienstjahre vor dem Unterbruch mitgezählt.
+1
+
 2
 
 Die bis zum 31. Dezember 1989 anrechenbaren Dienstjahre werden nach dem bis zu
@@ -731,17 +684,16 @@ diesem Zeitpunkt gültigen Recht berechnet.
 § 35
 
 Leistungen im Todesfall
-
-1
-
 Stirbt eine Angestellte oder ein Angestellter, wird die Besoldung mit den Sozialzulagen
 für den Sterbemonat, mindestens aber 5000 Franken ausgerichtet. Bei Angestellten im
 Teilpensum bemisst sich diese Leistung nach dem Beschäftigungsgrad.
+1
+
 2
 
 Hinterlässt die oder der Angestellte eine Ehegattin oder einen Ehegatten, eine eingetragene Partnerin oder einen eingetragenen Partner, minderjährige Kinder oder bei Fehlen
 dieser Erben andere Personen, denen gegenüber eine Unterstützungspflicht bestand, ist
-die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. 33
+die Besoldung mit den Sozialzulagen für einen weiteren Monat zu entrichten. *
 
 § 36
 
@@ -749,80 +701,530 @@ Bezug der Sozialversicherungsprämien
 Die Sozialversicherungsprämien werden jeweils von der Besoldung abgezogen. Soweit
 sie zufolge Leistungen Dritter bei Arbeitsverhinderung den Sozialversicherungen nicht
 geschuldet sind, werden sie teilweise für Massnahmen zugunsten des Personals verwendet und teilweise dem Personalhilfsfonds zugewiesen. Der Regierungsrat bestimmt jährlich den Anteil.
+1
 
 § 37
 
 Prämien für die Nichtberufsunfallversicherung
+Die Prämien für die Nichtberufsunfallversicherung werden von den Angestellten getragen. Werden dem Gemeinwesen verschiedene Prämiensätze belastet, wird für die Lehrpersonen der Volksschule einerseits sowie für das Staatspersonal und die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste andererseits je ein einheitlicher Prämiensatz festgelegt.
+1
 
-Die Prämien für die Nichtberufsunfallversicherung werden von den Angestellten getragen. Werden dem Gemeinwesen verschiedene Prämiensätze belastet, wird für die Lehrpersonen der Volksschule einerseits sowie für das Staatspersonal und die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste andererseits je ein einheitlicher
-Prämiensatz festgelegt.
+Nr. 73a
+
+13
 
 § 38
 
 Abtretung und Verpfändung von Besoldungsforderungen
-
-1
-
 Zur Sicherung familienrechtlicher Unterhalts- und Unterstützungspflichten kann die
 oder der Angestellte künftige Besoldungsforderungen so weit abtreten oder verpfänden,
 als sie pfändbar sind; auf Ansuchen eines Beteiligten setzt das Betreibungsamt am
 Wohnsitz des oder der Angestellten den nach Artikel 93 des Bundesgesetzes über
-Schuldbetreibung und Konkurs vom 11. April 1889 34 unpfändbaren Betrag fest.
-
-32
-33
-34
-
-Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. Januar 2014 (G 2013 254).
-Fassung gemäss Änderung vom 1. Dezember 2006, in Kraft seit dem 1. Januar 2007 (G 2006 377).
-SR 281.1
-
-14
-
-Nr. 73a
+Schuldbetreibung und Konkurs vom 11. April 18897 unpfändbaren Betrag fest.
+1
 
 2
+
 Die Abtretung und die Verpfändung künftiger Besoldungsforderungen zur Sicherung
 anderer Verbindlichkeiten sind nichtig.
 
-VIII. Schlussbestimmungen
+8 Schlussbestimmungen
 § 39
 
 Festsetzung der Besoldung per 1. Januar 2003
 Der nach bisherigem Recht per 1. Januar 2003 festgelegte Lohn ist der Lohn nach neuem Recht.
-
 1
 
 2
+
 Die Zuordnung der beruflichen Tätigkeit zu einer Funktion und einer Lohnklasse
 gemäss dieser Verordnung und der Besoldungsordnung wird den Angestellten bis
 30. Juni 2003 schriftlich mitgeteilt.
 
 § 40
+1
 
 Aufhebung eines Erlasses
-Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 1989 35 wird aufgehoben.
+
+Die Besoldungsverordnung für das Staatspersonal vom 11. Juli 19898 wird aufgehoben.
 
 § 41
+1
+
+7
+8
 
 Inkrafttreten
-
 Die Verordnung tritt am 1. Januar 2003 in Kraft. Sie ist zu veröffentlichen.
 
-Luzern, 24. September 2002
-Im Namen des Regierungsrates
-Der Schultheiss: Ulrich Fässler
-Der Staatsschreiber: Viktor Baumeler
-
-35
-
+SR 281.1
 K 1989 1398 und G 1990 97 und 220 (SRL Nr. 73a)
+
+14
+
+Nr. 73a
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Ingress
+§ 1 Abs. 1
+§2
+§3
+§4
+§ 6 Abs. 4
+§ 6 Abs. 5bis
+§7
+§ 7a
+§8
+§9
+§ 10
+§ 11
+§ 12
+§ 12a
+§ 13
+§ 13a
+§ 14
+§ 14a
+§ 15
+§ 21
+§ 22 Abs. 4
+§ 28
+§ 29
+§ 30 Abs. 1
+§ 30 Abs. 2
+§ 32 Abs. 3
+§ 33
+§ 34
+§ 35 Abs. 2
+Anhang 1
+Anhang 2
+Anhang 2a
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 5
+Anhang 6
+
+Beschlussdatum
+24.09.2002
+21.05.2013
+11.04.2006
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+18.02.2014
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+31.03.2015
+31.03.2015
+31.03.2015
+31.03.2015
+14.10.2008
+22.11.2011
+04.12.2012
+04.12.2012
+04.12.2012
+04.12.2012
+04.12.2012
+14.10.2008
+21.05.2013
+21.05.2013
+01.12.2006
+18.02.2014
+22.11.2011
+18.02.2014
+22.11.2011
+22.11.2011
+27.11.2012
+16.04.2013
+30.04.2013
+22.11.2011
+22.11.2011
+07.04.2014
+22.11.2011
+
+Inkrafttreten
+01.01.2003
+01.01.2014
+01.08.2006
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2014
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.01.2009
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2009
+01.01.2014
+01.01.2014
+01.01.2007
+01.07.2014
+01.01.2012
+01.07.2014
+01.01.2012
+01.01.2012
+01.01.2012
+01.04.2013
+01.06.2013
+01.01.2012
+01.01.2012
+01.07.2014
+01.01.2012
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+
+Fundstelle G
+G 2002 379
+G 2013 254
+G 2006 91
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2014 81
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2015 116
+G 2015 116
+G 2015 116
+G 2015 116
+G 2008 375
+G 2011 319
+G 2012 380
+G 2012 380
+G 2012 380
+G 2012 380
+G 2012 380
+G 2008 375
+G 2013 254
+G 2013 254
+G 2006 377
+G 2014 81
+G 2011 319
+G 2014 81
+G 2011 319
+G 2011 340
+G 2012 318
+G 2013 164
+G 2013 187
+G 2011 319
+G 2011 319
+G 2014 181
+G 2011 319
 
 Nr. 73a
 
 15
 
-Anhang 11
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+24.09.2002
+11.04.2006
+01.12.2006
+14.10.2008
+14.10.2008
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+22.11.2011
+27.11.2012
+04.12.2012
+04.12.2012
+04.12.2012
+04.12.2012
+04.12.2012
+16.04.2013
+30.04.2013
+21.05.2013
+21.05.2013
+21.05.2013
+18.02.2014
+18.02.2014
+18.02.2014
+07.04.2014
+31.03.2015
+31.03.2015
+31.03.2015
+31.03.2015
+
+Inkrafttreten
+01.01.2003
+01.08.2006
+01.01.2007
+01.01.2009
+01.01.2009
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.01.2013
+01.04.2013
+01.06.2013
+01.01.2014
+01.01.2014
+01.01.2014
+01.07.2014
+01.07.2014
+01.07.2014
+01.07.2014
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+
+Element
+Erlass
+§ 1 Abs. 1
+§ 35 Abs. 2
+§ 15
+§ 32 Abs. 3
+§2
+§3
+§4
+§ 6 Abs. 4
+§7
+§ 7a
+§8
+§9
+§ 10
+§ 11
+§ 12
+§ 12a
+§ 21
+Anhang 2
+Anhang 3
+Anhang 3
+Anhang 4
+Anhang 5
+Anhang 6
+Anhang 3
+§ 22 Abs. 4
+§ 28
+§ 29
+§ 30 Abs. 1
+§ 30 Abs. 2
+Anhang 3
+Anhang 3
+Ingress
+§ 33
+§ 34
+§ 6 Abs. 5bis
+Anhang 1
+Anhang 2a
+Anhang 5
+§ 13
+§ 13a
+§ 14
+§ 14a
+
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+aufgehoben
+Inhalt geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+geändert
+geändert
+geändert
+eingefügt
+Inhalt geändert
+eingefügt
+Inhalt geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Fundstelle G
+G 2002 379
+G 2006 91
+G 2006 377
+G 2008 375
+G 2008 375
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 340
+G 2011 319
+G 2011 319
+G 2011 319
+G 2011 319
+G 2012 318
+G 2012 380
+G 2012 380
+G 2012 380
+G 2012 380
+G 2012 380
+G 2013 164
+G 2013 187
+G 2013 254
+G 2013 254
+G 2013 254
+G 2014 81
+G 2014 81
+G 2014 81
+G 2014 181
+G 2015 116
+G 2015 116
+G 2015 116
+G 2015 116
+
+Nr. 73a-A1
+
+1
+Anhang 1
+(Stand 01.07.2014)
 
 Zuordnung der beruflichen Tätigkeiten
 der Funktionsgruppen II und III
@@ -845,7 +1247,7 @@ Seite
 
 Funktionsraster: Übersicht über alle Funktionskategorien
 
-17
+85
 
 a. Allgemeine und Führungsfunktionen
 Funktionsraster
@@ -858,15 +1260,15 @@ Führung Sachbereich
 Führung Fachbereich
 Führung spezialisierter Fachbereich
 
-19
-20
-22
-24
-26
-28
-30
-32
-34
+87
+88
+90
+92
+94
+96
+98
+100
+102
 
 b. Betreuung und Beratung
 Funktionsraster
@@ -875,19 +1277,15 @@ Mitarbeit Betreuung und Beratung
 Sozialpädagogik
 Sozialarbeit
 
-36
-37
-38
-40
-42
+104
+105
+106
+108
+110
 
-1
+2
 
-Fassung gemäss Änderung vom 18. Februar 2014, in Kraft seit dem 1. Juli 2014 (G 2014 81).
-
-16
-
-Nr. 73a
+Nr. 73a-A1
 
 c. Gesundheit
 Funktionsraster
@@ -901,16 +1299,16 @@ Medizinische Therapie und Beratung
 Medizinische Technik
 Führung Sachbereich Gesundheit
 
-45
-46
-48
-50
-52
-54
-56
-58
-62
-64
+113
+114
+116
+118
+120
+122
+124
+126
+130
+132
 
 d. Betrieb
 Funktionsraster
@@ -920,12 +1318,12 @@ Handwerk und Technik
 Spezialisierte handwerklich-technische Funktionen
 Führung Betrieb
 
-67
-68
-70
-72
-74
-76
+135
+136
+138
+140
+142
+144
 
 e. Öffentliche Sicherheit
 Funktionsraster
@@ -934,11 +1332,11 @@ Spezialisierter Polizeidienst
 Führung Einsatzgruppe Polizei
 Führung Teilbereich Polizei
 
-79
-80
-82
-84
-86
+147
+148
+150
+152
+154
 
 FG
 III
@@ -1055,12 +1453,12 @@ Funktionsraster: alle Funktionskategorien
 
 10 11 12 13 14 15 16 17 18
 
-Nr. 73a
-17
+Nr. 73a-A1
+3
 
-18
+4
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktion
 
@@ -1135,12 +1533,12 @@ Funktionsraster: a. Allgemeine Funktionen und Führungsfunktionen
 
 10 11 12 13 14 15 16 17 18
 
-Nr. 73a
-19
+Nr. 73a-A1
+5
 
-20
+6
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Administrative Mitarbeit
 
@@ -1195,9 +1593,9 @@ Prozesse und Abläufe im Aufgabenbereich
 
 Instruktion/Einführung, weniger als 1 Jahr
 
-Nr. 73a
+Nr. 73a-A1
 
-21
+7
 
 Lohnklasse 4
 
@@ -1262,9 +1660,9 @@ ohne Ausbildung: langjährige Praxiserfahrung
 gute Kenntnisse der Prozesse und Abläufe im
 Aufgabenbereich und der Schnittstellen
 
-22
+8
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Sachbearbeitung
 
@@ -1327,9 +1725,9 @@ oder
 –
 berufliche Grundbildung (eidg. Fähigkeitszeugnis EFZ, 4 Jahre, z.B. Informatik/Mediamatik) ohne Praxiserfahrung
 
-Nr. 73a
+Nr. 73a-A1
 
-23
+9
 
 Lohnklasse 7
 
@@ -1389,9 +1787,9 @@ Sachbearbeiter/in Rechnungswesen, Personal
 mehrere Jahre Praxiserfahrung
 sehr gute Kenntnisse der Prozesse und Abläufe im Sachbereich und der Schnittstellen
 
-24
+10
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Fachbearbeitung
 
@@ -1462,7 +1860,7 @@ oder
 –
 Bachelor
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 10
 Aufgaben:
@@ -1513,11 +1911,11 @@ langjährige Praxiserfahrung
 –
 sehr gute Kenntnisse der Prozesse und Abläufe im Fachbereich und der Schnittstellen
 
-25
+11
 
-26
+12
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Spezialisierte Fachbearbeitung
 
@@ -1588,9 +1986,9 @@ sowie anspruchsvolle und umfangreiche
 Zusatzausbildung (z.B. MAS, Rechtsanwalt/
 -anwältin)
 
-Nr. 73a
+Nr. 73a-A1
 
-27
+13
 
 Lohnklasse 12
 
@@ -1673,9 +2071,9 @@ mehrere Jahre zusätzliche Praxiserfahrung
 gute Kenntnisse der Prozesse und Abläufe im
 Fachbereich und der übergeordneten Zusammenhänge
 
-28
+14
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Hochspezialisierte Fachbearbeitung
 
@@ -1743,7 +2141,7 @@ Kenntnisse der komplexen Prozesse und
 Abläufe im eigenen und den übergeordneten
 Fachbereichen
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 15
 Aufgaben:
@@ -1783,11 +2181,11 @@ langjährige Praxiserfahrung auf hohem fachlichem Anspruchsniveau
 sehr gute Kenntnisse der komplexen Prozesse
 und Abläufe im eigenen und den übergeordneten Fachbereichen
 
-29
+15
 
-30
+16
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Führung Sachbereich
 
@@ -1856,9 +2254,9 @@ mehrjährige Praxiserfahrung in der Sachbearbeitung
 Kenntnisse der Prozesse und Abläufe im
 Sachbereich und in der eigenen Organisationseinheit
 
-Nr. 73a
+Nr. 73a-A1
 
-31
+17
 
 Lohnklasse 9
 
@@ -1924,9 +2322,9 @@ mehrjährige Praxiserfahrung in anspruchsvoller Sachbearbeitung
 gute Kenntnisse der Prozesse und Abläufe im
 Sachbereich und in der eigenen Organisationseinheit
 
-32
+18
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Führung Fachbereich
 
@@ -1984,9 +2382,9 @@ Wie LK 10, jedoch zusätzlich:
 − langjährige Praxiserfahrung in der Fachbearbeitung oder mehrjährige Führungserfahrung
 − Kenntnisse der Prozesse und Abläufe im Fachbereich und über die eigene Organisationseinheit hinaus
 
-Nr. 73a
+Nr. 73a-A1
 
-33
+19
 
 Lohnklasse 12
 
@@ -2049,9 +2447,9 @@ Wie LK 12, jedoch zusätzlich:
 − sehr gute Kenntnisse der Prozesse und Abläufe im Fachbereich und über die eigene Organisationseinheit hinaus
 − langjährige Praxiserfahrung in anspruchsvoller Fachbearbeitung und mehrjährige Führungserfahrung
 
-34
+20
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Führung spezialisierter Fachbereich
 
@@ -2120,9 +2518,9 @@ mehrjährige Praxiserfahrung in der spezialisierten Fachbearbeitung
 gute Kenntnisse der Prozesse und Abläufe im
 Fachbereich und der übergeordneten Zusammenhänge
 
-Nr. 73a
+Nr. 73a-A1
 
-35
+21
 
 Lohnklasse 15
 
@@ -2240,12 +2638,12 @@ Funktionsraster: b. Betreuung und Beratung
 
 10 11 12 13 14 15 16 17 18
 
-36
-Nr. 73a
+22
+Nr. 73a-A1
 
-Nr. 73a
+Nr. 73a-A1
 
-37
+23
 
 Funktionskette Betreuungsassistenz
 
@@ -2296,9 +2694,9 @@ Wie LK 4, jedoch höhere Beanspruchung.
 psychische und physische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-38
+24
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Mitarbeit Betreuung und Beratung
 
@@ -2362,9 +2760,9 @@ wie LK 5
 psychische und physische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-39
+25
 
 Lohnklasse 7
 
@@ -2441,9 +2839,9 @@ wie LK 7
 psychische und physische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-40
+26
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Sozialpädagogik
 
@@ -2505,7 +2903,7 @@ wie LK 8
 psychische und physische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 10
 Aufgaben:
@@ -2538,11 +2936,11 @@ Besonderes:
 psychische und physische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-41
+27
 
-42
+28
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Sozialarbeit
 
@@ -2611,7 +3009,7 @@ Wie LK 8, jedoch zusätzlich:
 erhebliche psychische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 10
 Aufgaben:
@@ -2651,11 +3049,11 @@ Besonderes:
 hohe psychische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-43
+29
 
-44
+30
 
-Nr. 73a
+Nr. 73a-A1
 
 Pflege- und Betreuungsassistenz
 
@@ -2737,12 +3135,12 @@ Klassen 1
 
 18
 
-Nr. 73a
-45
+Nr. 73a-A1
+31
 
-46
+32
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Pflege- und Betreuungsassistenz
 
@@ -2810,9 +3208,9 @@ teilweise erschwerte Umgebungseinflüsse
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-47
+33
 
 Lohnklasse 4
 
@@ -2872,9 +3270,9 @@ teilweise erschwerte Umgebungseinflüsse
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-48
+34
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Pflege und Betreuung mit Fähigkeitszeugnis
 
@@ -2945,7 +3343,7 @@ teilweise erschwerte Umgebungseinflüsse
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 7
 Aufgaben:
@@ -2977,11 +3375,11 @@ erschwerte Umgebungseinflüsse
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-49
+35
 
-50
+36
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Pflege, Betreuung und Entbindung mit Diplom
 
@@ -3061,7 +3459,7 @@ teilweise erschwerende Umgebungseinflüsse
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 8
 Aufgaben:
@@ -3099,11 +3497,11 @@ teilweise erschwerende Umgebungseinflüsse
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-51
+37
 
-52
+38
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Pflegefachvertiefung (Pflegeexpertin/Pflegeexperte)
 
@@ -3181,7 +3579,7 @@ teilweise erschwerende Umgebungseinflüsse
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 10
 Aufgaben:
@@ -3222,11 +3620,11 @@ teilweise erschwerende Umgebungseinflüsse
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-53
+39
 
-54
+40
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Praktische Lehrtätigkeit in der Pflege und Betreuung
 
@@ -3294,9 +3692,9 @@ wie LK 7
 
 gewisse psychische Beanspruchung
 
-Nr. 73a
+Nr. 73a-A1
 
-55
+41
 
 Lohnklasse 9
 
@@ -3351,9 +3749,9 @@ wie LK 9
 
 gewisse psychische Beanspruchung
 
-56
+42
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Rettungssanität
 
@@ -3428,7 +3826,7 @@ erhöhtes Gefahrenpotenzial bei der Arbeitsausübung
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 9
 Aufgaben:
@@ -3443,11 +3841,11 @@ und 2, Qualitätsmanagement)
 − langjährige Praxiserfahrung
 − sehr gute Kenntnisse der Prozesse und Abläufe innerhalb des Betriebs
 
-57
+43
 
-58
+44
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Medizinische Therapie und Beratung
 
@@ -3506,9 +3904,9 @@ Beanspruchung
 teilweise leicht erschwerende Umgebungseinflüsse
 teilweise unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-59
+45
 
 Lohnklasse 7
 
@@ -3585,9 +3983,9 @@ Beanspruchung
 teilweise leicht erschwerende Umgebungseinflüsse
 teilweise unregelmässige Arbeitszeit
 
-60
+46
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 9
 Aufgaben:
@@ -3603,13 +4001,13 @@ Ausbildung und Praxiserfahrung:
 
 langjährige Praxiserfahrung
 
-Nr. 73a
+Nr. 73a-A1
 
-61
+47
 
-62
+48
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Medizinische Technik
 
@@ -3684,9 +4082,9 @@ gewisse psychische und physische Beanspruchung
 teilweise sehr erschwerende Umgebungseinflüsse
 oft unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-63
+49
 
 Lohnklasse 7
 
@@ -3748,9 +4146,9 @@ gewisse psychische und physische Beanspruchung
 teilweise sehr erschwerende Umgebungseinflüsse
 ziemlich oft unregelmässige Arbeitszeit
 
-64
+50
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Führung Sachbereich Gesundheit
 
@@ -3813,9 +4211,9 @@ wie LK 7
 gewisse psychische Beanspruchung
 teilweise unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-65
+51
 
 Lohnklasse 9
 
@@ -3883,9 +4281,9 @@ oder
 − gute Kenntnisse der Prozesse und Abläufe
 innerhalb des Betriebs
 
-66
+52
 
-Nr. 73a
+Nr. 73a-A1
 
 Grundfunktionen Betrieb
 
@@ -3941,12 +4339,12 @@ Klassen 1
 
 10 11 12 13 14 15 16 17 18
 
-Nr. 73a
-67
+Nr. 73a-A1
+53
 
-68
+54
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Grundfunktionen Betrieb
 
@@ -4004,9 +4402,9 @@ wie LK 1
 je nach Aufgabe erhebliche physische Beanspruchung und/oder erschwerende Umgebungseinflüsse
 je nach Aufgabe unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-69
+55
 
 Lohnklasse 3
 
@@ -4064,9 +4462,9 @@ wie LK 3
 je nach Aufgabe erhebliche physische Beanspruchung und/oder erschwerende Umgebungseinflüsse
 je nach Aufgabe unregelmässige Arbeitszeit
 
-70
+56
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Hauswirtschaft und Restauration
 
@@ -4134,9 +4532,9 @@ wie LK 4
 je nach Aufgabe physische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-71
+57
 
 Lohnklasse 6
 
@@ -4200,9 +4598,9 @@ wie LK 6
 je nach Aufgabe physische Beanspruchung
 je nach Aufgabe unregelmässige Arbeitszeit
 
-72
+58
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Handwerk und Technik
 
@@ -4264,9 +4662,9 @@ wie LK 4
 je nach Aufgabe physische Beanspruchung
 und erschwerende Umgebungseinflüsse
 
-Nr. 73a
+Nr. 73a-A1
 
-73
+59
 
 Lohnklasse 6
 
@@ -4343,9 +4741,9 @@ wie LK 6
 je nach Aufgabe physische Beanspruchung
 und erschwerende Umgebungseinflüsse
 
-74
+60
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Spezialisierte handwerklich-technische Funktionen
 
@@ -4415,9 +4813,9 @@ wie LK 7
 je nach Aufgabe physische Beanspruchung
 und erschwerende Umgebungseinflüsse
 
-Nr. 73a
+Nr. 73a-A1
 
-75
+61
 
 Lohnklasse 9
 
@@ -4475,9 +4873,9 @@ Wie LK 9, jedoch zusätzlich:
 − langjährige Praxiserfahrung
 − sehr gute Kenntnisse der Prozesse und Abläufe im Betrieb
 
-76
+62
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Führung Betrieb
 
@@ -4554,9 +4952,9 @@ wie LK 7
 
 je nach Aufgabe unregelmässige Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-77
+63
 
 Lohnklasse 9
 
@@ -4619,9 +5017,9 @@ langjährige Praxiserfahrung
 gute Kenntnisse der Prozesse und Abläufe im
 Betrieb
 
-78
+64
 
-Nr. 73a
+Nr. 73a-A1
 
 Führung Teilbereich Polizei
 
@@ -4671,12 +5069,12 @@ FG Funktion
 
 Funktionsraster: e. Öffentliche Sicherheit
 
-Nr. 73a
-79
+Nr. 73a-A1
+65
 
-80
+66
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Allgemeiner Polizeidienst
 
@@ -4748,9 +5146,9 @@ teilweise sehr erschwerende Umgebungseinflüsse, insbesondere Gefährdungspotenz
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-81
+67
 
 Lohnklasse 7
 
@@ -4802,9 +5200,9 @@ teilweise sehr erschwerende Umgebungseinflüsse, insbesondere Gefährdungspotenz
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-82
+68
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Spezialisierter Polizeidienst
 
@@ -4878,9 +5276,9 @@ insbesondere Gefährdungspotenzial
 teilweise unregelmässige und beschränkt
 planbare Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-83
+69
 
 Lohnklasse 10
 
@@ -4939,9 +5337,9 @@ insbesondere Gefährdungspotenzial
 teilweise unregelmässige und beschränkt
 planbare Arbeitszeit
 
-84
+70
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Führung Einsatzgruppe Polizei
 
@@ -5017,7 +5415,7 @@ teilweise sehr erschwerende Umgebungseinflüsse, insbesondere Gefährdungspotenz
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
 Lohnklasse 10
 Aufgaben:
@@ -5048,11 +5446,11 @@ teilweise sehr erschwerende Umgebungseinflüsse, insbesondere Gefährdungspotenz
 unregelmässige und beschränkt planbare
 Arbeitszeit
 
-85
+71
 
-86
+72
 
-Nr. 73a
+Nr. 73a-A1
 
 Funktionskette Führung Teilbereich Polizei
 
@@ -5137,9 +5535,9 @@ insbesondere Gefährdungspotenzial
 teilweise unregelmässige und beschränkt
 planbare Arbeitszeit
 
-Nr. 73a
+Nr. 73a-A1
 
-87
+73
 
 Lohnklasse 12
 
@@ -5233,14 +5631,11 @@ planbare Arbeitszeit
 
 wie LK 12
 
-88
+Nr. 73a-A2
 
-Nr. 73a
-
-Nr. 73a
-
-89
-Anhang 2 1
+1
+Anhang 2
+(Stand 01.01.2012)
 
 Einreihung der Funktionsgruppen Ia und Ib
 in die Lohnklassen
@@ -5287,8 +5682,6 @@ vom 12. September 2011)
 –
 –
 
-1
-
 Stellvertretende Oberstaatsanwältinnen und Oberstaatsanwälte
 Leitende Staatsanwältinnen und Staatsanwälte
 Leitender Jugendanwalt oder leitende Jugendanwältin
@@ -5318,11 +5711,9 @@ LK 15
 LK 15
 LK 14
 
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+2
 
-90
-
-Nr. 73a
+Nr. 73a-A2
 
 3. Bewertungskriterien für die Einreihung in Lohnklassen
 a. Fachkompetenz und Fachwissen:
@@ -5341,15 +5732,11 @@ d. Führungs- und Beratungskompetenz:
 – Führungskompetenz: Führungsspanne und Personalstruktur des Führungsbereichs
 – Beratungskompetenz: Beratungslevel, Schwierigkeitsgrad der Inhalte
 
-Nr. 73a
+Nr. 73a-A2a
 
-91
-
-92
-
-Nr. 73a
-
-Anhang 2a 1
+1
+Anhang 2a
+(Stand 01.07.2014)
 
 Einreihung der obersten Führungskader
 von öffentlich-rechtlichen rechtsfähigen Anstalten
@@ -5408,8 +5795,6 @@ und Betriebswirtschaft
 −
 −
 
-1
-
 Master (Primärmaster/konsekutiver Master)
 oder gleichwertige Kombination aus Grundausbildung und Zusatzwissen
 hohe Führungskompetenzen
@@ -5419,9 +5804,9 @@ sehr gute Kenntnisse der für den Bereich relevanten Prozesse und Abläufe, gute
 der für die Gesamtorganisation relevanten
 Prozesse und Abläufe
 
-Eingefügt durch Änderung vom 18. Februar 2014, in Kraft seit dem 1. Juli 2014 (G 2014 81).
+2
 
-Nr. 73a
+Nr. 73a-A2a
 
 Lohnklasse 18
 Führungsumfang und Aufgaben:
@@ -5457,11 +5842,9 @@ Steuerung und Führung der Organisation
 relevanten Aufgaben
 sehr gute Kenntnisse der für die Gesamtorganisation relevanten Prozesse und Abläufe
 
-93
+Nr. 73a-A2a
 
-94
-
-Nr. 73a
+3
 
 2. Mittelgrosse und kleine Organisationen
 
@@ -5522,7 +5905,9 @@ mehrjährige Praxiserfahrung in den für die
 Führung der Organisation relevanten Aufgaben
 gute Kenntnisse der für die Organisation relevanten Prozesse und Abläufe
 
-Nr. 73a
+4
+
+Nr. 73a-A2a
 
 Lohnklasse 17
 Führungsumfang und Aufgaben:
@@ -5556,16 +5941,11 @@ Führung der Organisation relevanten Aufgaben
 sehr gute Kenntnisse der für die Organisation
 relevanten politischen Prozesse und Abläufe
 
-95
+Nr. 73a-A3
 
-96
-
-Nr. 73a
-
-Nr. 73a
-
-97
-Anhang 3 1
+1
+Anhang 3
+(Stand 01.06.2013)
 
 Entschädigungen für Kommissionsmitglieder
 und für Angestellte im Nebenamt gemäss § 5
@@ -5607,19 +5987,15 @@ und der Selbständigerwerbenden (ohne Landwirtschaft)
 gemäss Personalgesetz
 – Mitglieder der Schlichtungsstelle gemäss Personalgesetz
 
-1
-
 Fr. 84.–/Std.
 
 Fr. 63.–/Std.
 Fr. 84.–/Std.
 Fr. 63.–/Std.
 
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
+2
 
-98
-
-Nr. 73a
+Nr. 73a-A3
 
 Justiz- und Sicherheitsdepartement
 – Präsident oder Präsidentin des Einigungsamtes
@@ -5639,12 +6015,12 @@ Erstellung des Jahresberichts und die Teilnahme an Sitzungen
 nach dem Gesetz über soziale Einrichtungen
 – Mitglieder der Schlichtungsstelle nach dem Gesetz
 über soziale Einrichtungen
-– ... 1
+– ...
 – Bieneninspektor oder -inspektorin für amtliche Tätigkeiten
 inklusive Sitzungen mit Ausnahme des Ausstellens von
 Verkehrsscheinen
 – Hilfskräfte des Bieneninspektors oder der Bieneninspektorin
-für Tätigkeiten nach der Kantonalen Tierseuchenverordnung 2
+für Tätigkeiten nach der Kantonalen Tierseuchenverordnung
 – Fürsorgearzt oder -ärztin der Sozialberatungszentren
 –
 –
@@ -5666,25 +6042,11 @@ Fr. 63.–/Std.
 Fr. 53.–/Std.
 Fr. 42.–/Std.
 gemäss geltendem Krankenkassentarif
-Fr. 100.–/Std. 3
-Fr. 80.–/Std. 4
+Fr. 100.–/Std.
+Fr. 80.–/Std.
 
-1
-Aufgehoben durch Psychotherapeutenverordnung vom 16. April 2013, in Kraft seit dem 1. April 2013
-(G 2013 164).
-2
-SRL Nr. 845
-3
-Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar
-2012 (G 2011 340).
-4
-Eingefügt durch Verordnung zum Spitalgesetz vom 22. November 2011, in Kraft seit dem 1. Januar
-2012 (G 2011 340).
-
-Nr. 73a
+Nr. 73a-A3
 –
-
-99
 
 Mitglieder der Kinderschutzgruppe, die nebst dieser nicht
 vollamtlich und auch nicht in regelmässiger Teilzeitarbeit
@@ -5718,14 +6080,13 @@ Enteignungsgesetz
 – Sekretär oder Sekretärin der kantonalen Schätzungskommission
 nach Enteignungsgesetz
 
-Fr. 74.–/Std. 1
+3
+
+Fr. 74.–/Std.
 
 Fr. 63.–/Std.
 Fr. 58.–/Std.
 Fr. 58.–/Std.
-
-2
-
 Fr. 105.–/Std.
 Fr. 105.–/Std.
 Fr. 105.–/Std.
@@ -5742,25 +6103,11 @@ Fr. 68.–/Std.
 Die Stundenansätze entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im Rahmen
 der gewährten generellen Lohnanpassungen.
 
-1
-Eingefügt durch Änderung vom 27. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
-(G 2012 318).
-2
-Fassung gemäss Änderung vom 30. April 2013, in Kraft seit dem 1. Juni 2013 (G 2013 187).
-
-100
-
-Nr. 73a
-Anhang 4 1
+Nr. 73a-A5
 
 1
-Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012
-(G 2011 319).
-
-Nr. 73a
-
-101
-Anhang 5 1
+Anhang 5
+(Stand 01.07.2014)
 
 Funktionszulagen gemäss § 13 Absatz 4
 der Besoldungsverordnung
@@ -5772,24 +6119,8 @@ der Gruppe erstinstanzliche Gerichte keine Funktionszulage erhält
 Fr. 6238.–/Jahr
 – Gerichtspräsident oder -präsidentin des Kriminalgerichts
 Fr. 3119.–/Jahr
-– …2
+– …
 Die Funktionszulagen entsprechen dem Stand im Jahr 2011. Sie erhöhen sich im
 Rahmen der gewährten generellen Lohnanpassungen.
 Die mit diesen Arbeiten allenfalls verbundenen Mehr- und Überstunden sind mit der
 Funktionszulage abgegolten.
-
-1
-
-Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012 (G 2011 319).
-Aufgehoben durch Verordnung über die Gemeindeaufsicht vom 7. April 2014, in Kraft seit dem
-1. Juli 2014 (G 2014 181).
-2
-
-102
-
-Nr. 73a
-Anhang 6 1
-
-1
-Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012
-(G 2011 319).
