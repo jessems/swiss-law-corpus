@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "170.61"
 title: "Archivverordnung"
 lang: "de"
-version: "2008-10-01"
-source: "https://zh.odat.ch/cc/170.61-083.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/170.61-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23953"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -226,9 +226,9 @@ Betroffene Personen haben keinen Anspruch auf Berichtigung oder Vernichtung von 
 
 # IV. Archivkommission
 
-###### § 26 Zusammensetzung
+###### § 26[^7] Zusammensetzung
 
-Die Archivkommission besteht aus der Vorsteherin oder dem Vorsteher der Direktion der Justiz und des Innern, der Staatsarchivarin oder dem Staatsarchivar und seiner Vertretung, den Stadtarchivarinnen oder den Stadtarchivaren von Zürich und Winterthur, einer Vertretung der übrigen Gemeinden, der oder dem kantonalen Beauftragten für den Datenschutz, einer Vertreterin oder einem Vertreter des Sekretariats der Direktion der Justiz und des Innern sowie der obersten kantonalen Gerichte.
+Die Archivkommission besteht aus der Generalsekretärin oder dem Generalsekretär der Direktion der Justiz und des Innern, der Staatsarchivarin oder dem Staatsarchivar, den Stadtarchivarinnen oder den Stadtarchivaren von Zürich und Winterthur, weiteren Vertreterinnen oder Vertretern von kommunalen Archiven, der oder dem kantonalen Beauftragten für den Datenschutz sowie einer Vertreterin oder einem Vertreter der obersten kantonalen Gerichte.
 
 ###### § 27 Aufgaben
 
@@ -248,7 +248,7 @@ Die nachstehenden Verordnungen werden aufgehoben:
 
 <sup>1</sup> Abgelieferte Akten öffentlicher Organe, welche das Staatsarchiv noch nicht übernommen hat, werden bis zur Übernahme oder Rückgabe nach den Bestimmungen über das Aufbewahren im Auftrag behandelt.
 
-<sup>2</sup> Für die aus den Gerichts- und Gemeindearchiven dem Staatsarchiv übergebenen Prozessakten und Spruchbücher gelten bis zur Änderung der Verordnung des Obergerichts über die Archive der Gerichte, der Friedensrichter-, Gemeindeammann-, Stadtammann- und der Betreibungsämter vom 29. Juni 1994[^7] die Schutzfristen des Archivgesetzes[^5] und dieser Verordnung.
+<sup>2</sup> Für die aus den Gerichts- und Gemeindearchiven dem Staatsarchiv übergebenen Prozessakten und Spruchbücher gelten bis zur Änderung der Verordnung des Obergerichts über die Archive der Gerichte, der Friedensrichter-, Gemeindeammann-, Stadtammann- und der Betreibungsämter vom 29. Juni 1994[^8] die Schutzfristen des Archivgesetzes[^5] und dieser Verordnung.
 
 ###### § 30 Inkrafttreten
 
@@ -260,4 +260,5 @@ Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 [^4]: Fassung gemäss RRB vom 28. Mai 2008 (OS 63, 334; ABl 2008, 916). In Kraft seit 1. Oktober 2008.
 [^5]: LS 170.6.
 [^6]: LS 170.4.
-[^7]: LS 211.16.
+[^7]: Fassung gemäss RRB vom 25. Februar 2015 (OS 70, 112; ABl 2015-03-06). In Kraft seit 1. Juli 2015.
+[^8]: LS 211.16.
