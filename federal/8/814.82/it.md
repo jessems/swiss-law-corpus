@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordinanza del 10 novembre 2004 relativa alla Convenzione di Rotterdam sulla procedura di assenso preliminare in conoscenza di causa per taluni prodotti chimici nel commercio internazionale (Ordinanza PIC, OPICChim)"
 short: "OPICChim"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alla Convenzione di Rotterdam sulla procedura
 di assenso preliminare in conoscenza di causa per taluni
 prodotti chimici nel commercio internazionale
 (Ordinanza PIC, OPICChim)
-del 10 novembre 2004 (Stato 1° gennaio 2015)
+del 10 novembre 2004 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoverso 2 lettere a e d nonché 38 della legge del
@@ -177,8 +177,7 @@ la data prevista dell’esportazione;
 
 j.5
 
-la scheda di dati di sicurezza secondo l’articolo 53 dell’ordinanza del
-18 maggio 20056 sui prodotti chimici.
+la scheda di dati di sicurezza secondo l’articolo 20 dell’ordinanza del 5 giugno 20156 sui prodotti chimici.
 
 2 Non è necessario un annuncio di esportazione se:
 
@@ -238,12 +237,10 @@ chettarla tenendo conto delle norme internazionali in materia e indicare almeno 
 seguenti:
 
 5
-
 6
 
-Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore dal
-1° ago. 2005 (RU 2005 2695).
+Nuovo testo giusta il n. n. 5 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
+dal 1° lug. 2015 (RU 2015 1903).
 RS 813.11
 
 3
@@ -450,8 +447,7 @@ esso conferiti dalla presente ordinanza a enti di diritto pubblico o a privati c
 6
 
 L’elenco in questione è ottenibile a pagamento presso l’UFAM, 3003 Berna, oppure può
-essere visionato gratuitamente o letto sul sito Internet:
-www.pic.int/Countries/
+essere visionato gratuitamente o letto sul sito Internet: www.pic.int/Countries/
 
 814.82
 
@@ -470,13 +466,13 @@ obblighi di cui agli articoli 3, 4, 5 e 7.
 
 merce. In tal caso, consultano l’UFAM. L’UFAM procede a ulteriori chiarimenti e
 prende i provvedimenti necessari.
-Art. 18
+Art. 189
 
 Emolumenti
 
 L’obbligo di pagare emolumenti e il calcolo degli stessi per gli atti legislativi
 dell’UFAM ai sensi della presente ordinanza sono retti dall’ordinanza del 18 maggio
-20059 sugli emolumenti in materia di prodotti chimici.10
+200510 sugli emolumenti in materia di prodotti chimici.
 Art. 19
 
 Entrata in vigore
@@ -484,12 +480,10 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2005.
 
 9
-10
 
-RS 813.153.1
-Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005 sull’abrogazione e la modifica di
-ordinanze in relazione con l’entrata in vigore della legge sui prodotti chimici, in vigore
-dal 1° ago. 2005 (RU 2005 2695).
+Nuovo testo giusta il n. II 7 dell’O del 18 mag. 2005, in vigore dal 1° ago. 2005
+(RU 2005 2695).
+10 RS 813.153.1
 
 7
 
@@ -1597,8 +1591,7 @@ pertinente (Decision Guidance Document, DGD)13.
 
 13
 
-I testi di questi documenti sono ottenibili a pagamento presso l’UFAM, 3003 Berna,
-oppure possono essere visionati gratuitamente o letti sul sito Internet: www.pic.int > The
-Convention > Chemicals.
+I testi di questi doc. sono ottenibili a pagamento presso l’UFAM, 3003 Berna, oppure
+possono essere visionati gratuitamente o letti sul sito Internet: www.pic.int > The Convention > Chemicals.
 
 16

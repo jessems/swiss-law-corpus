@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/725"
 title: "Ordonnance du 10 novembre 2004 relative à la Convention de Rotterdam sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques qui font l'objet d'un commerce international (Ordonnance PIC, OPICChim)"
 short: "OPICChim"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/725/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-725-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ sur la procédure de consentement préalable en connaissance de cause
 applicable à certains produits chimiques qui font l’objet
 d’un commerce international
 (Ordonnance PIC, OPICChim)
-du 10 novembre 2004 (Etat le 1er janvier 2015)
+du 10 novembre 2004 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 19, al. 2, let. a et d, et 38 de la loi du 15 décembre 2000 sur les produits
@@ -190,8 +190,8 @@ la date d’exportation prévue;
 
 j.5
 
-la fiche de données de sécurité au sens de l’art. 53 de l’ordonnance du
-18 mai 2005 sur les produits chimiques6.
+la fiche de données de sécurité au sens de l’art. 20 de l’ordonnance du 5 juin
+2015 sur les produits chimiques6.
 
 2 Aucune annonce d’exportation n’est requise:
 
@@ -245,13 +245,13 @@ Renseignements
 
 ou 2 doit l’étiqueter en tenant compte des normes internationales pertinentes, en
 mentionnant au moins les informations suivantes:
+a.
 5
-
 6
 
-Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005 sur l’abrogation et la modification
-du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
-1er août 2005 (RO 2005 2695).
+le nom du fabricant;
+Nouvelle teneur selon le ch. 5 de l’annexe 6 de l’O du 5 juin 2015 sur les produits
+chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 RS 813.11
 
 3
@@ -259,10 +259,6 @@ RS 813.11
 814.82
 
 Protection de l’équilibre écologique
-
-a.
-
-le nom du fabricant;
 
 b.
 
@@ -510,13 +506,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2005.
 
 10
 11
-
 12
 
 Nouvelle teneur selon le ch. 46 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
 en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005 sur l’abrogation et la modification
-du droit en vigueur du fait de la loi sur les produits chimiques, en vigueur depuis le
+Nouvelle teneur selon le ch. II 7 de l’O du 18 mai 2005, en vigueur depuis le
 1er août 2005 (RO 2005 2695).
 RS 813.153.1
 
@@ -1633,11 +1627,8 @@ Phosphate de tri-2,3-dibromopropyle
 Produit à usage
 industriel
 
-*
-
-Seuls les numéros du service des résumés analytiques de chimie des composés parents
-sont indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés
-analytiques de chimie, on pourra se référer au document d’orientation de décision
+* Seuls les numéros du service des résumés analytiques de chimie des composés parents sont
+indiqués. Pour avoir une liste des autres numéros appropriés du service des résumés analytiques de chimie, on pourra se référer au document d’orientation de décision
 pertinent15.
 
 15
