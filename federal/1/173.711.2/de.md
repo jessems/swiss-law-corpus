@@ -4,8 +4,8 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Verordnung der Bundesversammlung vom 13. Dezember 2002 über das Arbeitsverhältnis und die Besoldung der Richter und Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter und Richterinnen des Bundesstrafgerichts und der hauptamtlichen Richter und Richterinnen des Bundespatentgerichts (Richterverordnung)"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20140101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Richterinnen des Bundesverwaltungsgerichts, der ordentlichen Richter
 und Richterinnen des Bundesstrafgerichts und der hauptamtlichen
 Richter und Richterinnen des Bundespatentgerichts
 (Richterverordnung)1
-vom 13. Dezember 2002 (Stand am 1. Januar 2014)
+vom 13. Dezember 2002 (Stand am 1. Juli 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 46 Absatz 3 des Strafbehördenorganisationsgesetzes
@@ -244,9 +244,8 @@ Arbeitszeit
 1 Die Vertrauensarbeitszeit und die entsprechenden Entschädigungen richten sich
 
 nach den Bestimmungen über das Arbeitsverhältnis des Personals der Bundesverwaltung. Ausnahmen von der Barvergütung bedürfen der Zustimmung der Verwaltungskommission beziehungsweise der Gerichtsleitung.
-2
+2 Bei der Berechnung von Teilzeitpensen werden für ein volles Pensum 42 Stunden
 
-Bei der Berechnung von Teilzeitpensen werden für ein volles Pensum 42 Stunden
 pro Woche eingesetzt.
 
 23
@@ -359,13 +358,34 @@ nach ihrer Natur vertraulich sind.
 setzte Behörde, die für die Entbindung vom Amtsgeheimnis zuständig ist (Art. 320
 Ziff. 2 des Strafgesetzbuches27).28
 
-8. Abschnitt: Schlussbestimmung
-Art. 16
-Diese Verordnung der Bundesversammlung tritt mit dem Inkrafttreten des Strafgerichtsgesetzes vom 4. Oktober 2002 auf den 1. August 2003 in Kraft.
+7a. Abschnitt:29 Entschädigung bei Auflösung des Arbeitsverhältnisses
+Art. 15a
+1 Die Verwaltungskommission beziehungsweise die Gerichtsleitung kann einem
+Richter oder einer Richterin bei Auflösung des Arbeitsverhältnisses eine Entschädigung im Umfang von höchstens einem Jahreslohn zusprechen, wenn der Einzelfall
+dies rechtfertigt. Sie berücksichtigt dabei insbesondere das Alter, die berufliche und
+persönliche Situation, die Dauer der Amtstätigkeit der betreffenden Person und die
+Umstände der Auflösung des Arbeitsverhältnisses.
+2 Die Ausrichtung einer Entschädigung bedarf der Zustimmung der Finanzdelega-
 
-Schlussbestimmung zur Änderung vom 6. Oktober 200629
-Für die Richter und Richterinnen des Bundesstrafgerichts, die von der Bundesversammlung am 1. Oktober 2003 gewählt worden sind, gilt Artikel 5 Absatz 3 in der
-Fassung vom 6. Oktober 2006 erst ab Beginn der zweiten Amtsdauer.
+tion der eidgenössischen Räte.
+3 Eine Entschädigung ist ausgeschlossen, wenn die betreffende Person:
+
+a.
+
+infolge Erreichens des gesetzlichen Rücktrittsalters aus dem Amt ausscheidet;
+
+b.
+
+wegen schwerer Verletzung von Amtspflichten des Amtes enthoben oder
+nicht wiedergewählt worden ist; oder
+
+c.
+
+aus freien Stücken das Arbeitsverhältnis gekündigt hat oder zur Wiederwahl
+nicht mehr antritt.
+
+4 Die Entschädigung wird in Form einer Kapitalleistung ausgerichtet.
+5 Sie muss ganz oder teilweise zurückerstattet werden, wenn:
 
 27
 28
@@ -373,7 +393,45 @@ Fassung vom 6. Oktober 2006 erst ab Beginn der zweiten Amtsdauer.
 
 6
 
+a.
+
+die betreffende Person innerhalb eines Jahres nach der Auflösung des
+Arbeitsverhältnisses ein neues Arbeitsverhältnis eingeht; und
+
+b.
+
+die Verwaltungskommission beziehungsweise die Gerichtsleitung unter
+Berücksichtigung der Höhe der Entschädigung, der Anzahl Monate ohne
+Arbeitsverhältnis und der Höhe des neuen Einkommens eine Rückerstattung
+für angemessen hält.
+
 SR 311.0
 Fassung gemäss Ziff. I der V der BVers vom 16. März 2012, in Kraft seit 1. April 2012
 (AS 2012 1641; BBl 2011 8995 9013).
+Eingefügt durch Ziff. I 1 der V der BVers vom 19. Juni 2015 über Entschädigungen bei
+Auflösung des Arbeitsverhältnisses, in Kraft seit 1. Juli 2015 und erstmals gültig für die
+Wahlen ab 2015 (AS 2015 2057; BBl 2015 2211 2235).
+
+Richterverordnung
+
+173.711.2
+
+8. Abschnitt: Schlussbestimmung
+Art. 16
+Diese Verordnung der Bundesversammlung tritt mit dem Inkrafttreten des Strafgerichtsgesetzes vom 4. Oktober 2002 auf den 1. August 2003 in Kraft.
+
+Schlussbestimmung zur Änderung vom 6. Oktober 200630
+Für die Richter und Richterinnen des Bundesstrafgerichts, die von der Bundesversammlung am 1. Oktober 2003 gewählt worden sind, gilt Artikel 5 Absatz 3 in der
+Fassung vom 6. Oktober 2006 erst ab Beginn der zweiten Amtsdauer.
+
+30
+
 AS 2006 4217; BBl 2006 2165
+
+7
+
+173.711.2
+
+8
+
+Eidgenössische richterliche Behörden

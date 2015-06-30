@@ -4,8 +4,8 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordonnance de l'Assemblée fédérale du 13 décembre 2002 concernant les rapports de travail et le traitement des juges du Tribunal administratif fédéral, des juges ordinaires du Tribunal pénal fédéral et des juges ordinaires du Tribunal fédéral des brevets (Ordonnance sur les juges)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20140101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ des juges du Tribunal administratif fédéral, des juges
 ordinaires du Tribunal pénal fédéral et des juges ordinaires du
 Tribunal fédéral des brevets
 (Ordonnance sur les juges)1
-du 13 décembre 2002 (Etat le 1er janvier 2014)
+du 13 décembre 2002 (Etat le 1er juillet 2015)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 46, al. 3, de la loi du 19 mars 2010 sur l’organisation des autorités pénales2,3
@@ -47,7 +47,7 @@ en vigueur depuis le 1er janv. 2014 (RO 2013 5379; FF 2013 2619 2633).
 RS 173.71
 3
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 4
 RS 173.32
 5
@@ -58,7 +58,7 @@ FF 2001 4000
 FF 2002 5487
 8
 Mise à jour selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
+1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
 9
 Nouvelle teneur selon l’art. 2 ch. 2 de l’O de l’Ass. féd. du 13 déc. 2013 relative aux
 indemnités journalières et aux indemnités de déplacement des juges suppléants du TPF,
@@ -133,11 +133,11 @@ Nouvelle teneur selon l’art. 2 de l’O du 20 mars 2009 sur les juges du TFB, 
 depuis le 1er mars 2010 (RO 2010 529; FF 2008 373).
 RS 172.220.111.3
 Nouvelle teneur de la 3ème phrase selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en
-vigueur depuis le 1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+vigueur depuis le 1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 6 octobre 2006, en vigueur depuis
 le 1er janvier 2007 (RO 2006 4217; FF 2006 2115).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 
 173.711.2
 
@@ -195,9 +195,9 @@ mission administrative22 du Tribunal fédéral des brevets.23
 Nouvelle teneur selon l’art. 2 de l’O du 17 juin 2005 sur les postes de juge, en vigueur
 depuis le 1er janv. 2007 (RO 2006 2627, FF 2004 4481).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
+1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
+1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
 Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4217; FF 2006 2115).
 Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
@@ -205,12 +205,12 @@ Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur dep
 Introduit par le ch. I de l’O de l’Ass. féd. du 6 oct. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4217; FF 2006 2115).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
+1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
 La désignation de l’unité administrative a été adaptée en application de l’art. 12 al. 2 de la
 Loi du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de
 cette mod. dans tout le texte.
 Introduit par le ch. I de l’O de l’Ass. féd. du 19 mars 2010, en vigueur depuis le
-1er avril 2010 (RO 2010 1213; FF 2010 1563 1575).
+1er avr. 2010 (RO 2010 1213; FF 2010 1563 1575).
 
 3
 
@@ -272,11 +272,11 @@ temps complet de 42 heures par semaine.
 4
 
 Introduit par le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 Introduit par le ch. I de l’O de lֹ’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 
 173.711.2
 
@@ -359,7 +359,7 @@ Les juges doivent être domiciliés en Suisse.
 27
 
 Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
+1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
 
 5
 
@@ -378,6 +378,63 @@ connaissance dans l’exercice de leur fonction et qui sont, de par leur nature,
 d’autorité supérieure compétente pour libérer du secret de fonction (art. 320, ch. 2,
 du code pénal28).29
 
+Section 7a30 Indemnité en cas de dissolution des rapports de travail
+Art. 15a
+1 La Commission administrative ou la direction du tribunal peut octroyer au juge
+
+dont les rapports de travail sont dissous une indemnité correspondant à un an de
+salaire au plus si la situation le justifie. Elle tient notamment compte de l’âge, de la
+situation professionnelle et personnelle, de la durée d’exercice de la fonction et des
+circonstances de la dissolution des rapports de travail.
+2 L’octroi d’une indemnité doit être approuvé par la Délégation des finances des
+
+Chambres fédérales.
+3 L’octroi d’une indemnité est exclu lorsque le juge:
+
+a.
+
+quitte ses fonctions parce qu’il a atteint l’âge légal de la retraite;
+
+b.
+
+est révoqué ou n’est pas réélu pour avoir violé gravement ses devoirs de
+fonction; ou
+
+c.
+
+de sa propre initiative, a résilié les rapports de travail ou ne se porte pas candidat à sa réélection.
+
+4 L’indemnité est allouée sous forme de prestation en capital.
+5 Le bénéficiaire doit restituer tout ou partie de l’indemnité:
+
+28
+29
+30
+
+6
+
+a
+
+s’il renoue des rapports de travail dans un délai d’une année après la dissolution des rapports de travail; et
+
+b.
+
+si la Commission administrative ou la direction du tribunal l’exige; celle-ci
+tient compte du montant de l’indemnité, du nombre de mois sans rapports de
+travail et du montant du nouveau salaire.
+
+RS 311.0
+Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
+1er avr. 2012 (RO 2012 1461; FF 2011 8255 8273).
+Introduite par le ch. I 1 de l’O de l’Ass. féd. du 19 juin 2015 concernant l’indemnité
+versée en cas de dissolution des rapports de travail, en vigueur depuis le 1er juil. 2015,
+applicable pour la 1ère fois aux élections à partir de 2015 (RO 2015 2057; FF 2015 2047
+2069).
+
+173.711.2
+
+O sur les juges
+
 Section 8
 
 Disposition finale
@@ -386,18 +443,19 @@ Art. 16
 La présente ordonnance de l’Assemblée fédérale entre en vigueur en même temps
 que la loi fédérale du 4 octobre 2002 sur le Tribunal pénal fédéral le 1er août 2003.
 
-Disposition transitoire concernant la modification du 6 octobre 200630
+Disposition transitoire concernant la modification du 6 octobre 200631
 L’art. 5, al. 3, dans sa teneur du 6 octobre 2006 ne s’applique par analogie aux juges
 du Tribunal pénal fédéral qui ont été élus par l’Assemblée fédérale le 1er octobre
 2003 qu’à compter du début de leur seconde période de fonction.
 
-28
-29
-30
+31
 
-6
-
-RS 311.0
-Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 16 mars 2012, en vigueur depuis le
-1er avril 2012 (RO 2012 1461; FF 2011 8255 8273).
 RO 2006 4217; FF 2006 2115
+
+7
+
+173.711.2
+
+8
+
+Autorités judiciaires fédérales
