@@ -4,8 +4,8 @@ sr: "142.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)"
 lang: "rm"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20150301/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20150301-rm-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20150701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20150701-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,6 +19,7 @@ davart las persunas estras
 dals 16 da december 2005 (versiun dal 1. da mars 2015)
 
 Attenziun: Las midadas per ils 1.7.2015 n’èn betg anc integradas.
+Attenziun: Las midadas per ils 20.7.2015 n’èn betg anc integradas.
 Attenziun: Las midadas per ils 29.9.2015 n’èn betg anc integradas.
 
 L’Assamblea federala da la Confederaziun svizra,
@@ -45,7 +46,7 @@ vegnids concludids da la Svizra.
 2 Per persunas ch’èn burgaisas dals stadis commembers da la Communitad europeica
 (CE), per lur confamigliaras e per lur confamigliars sco er per lavurantas e per lavurants che vegnan tramess en Svizra da patrunas e da patruns che han lur domicil u
 lur sedia en in da quels stadis vala questa lescha mo, uschenavant che la Cunvegna
-dals 21 da zercladur 19994 tranter la Confederaziun svizra d’ina vart e la Communitad europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da
+dals 21 da zercladur 19994 tranter la Confederaziun svizra d’ina vart e la Commu-
 
 CULF 2007 5437
 1
@@ -64,6 +65,7 @@ CS 0.142.112.681
 
 Migraziun
 
+nitad europeica e ses stadis commembers da l’autra vart davart la libra circulaziun da
 persunas na cuntegna naginas disposiziuns divergentas u uschenavant che questa
 lescha prevesa disposiziuns pli favuraivlas.
 3 Per persunas ch’èn burgaisas dals stadis commembers da l’Associaziun europeica
@@ -104,9 +106,7 @@ Integraziun
 
 basa da las valurs da la Constituziun federala sco er sin basa dal respect vicendaivel
 e da la toleranza vicendaivla.
-2 L’integraziun duai pussibilitar a persunas estras che han ina dimora durabla e lega-
 
-la en Svizra da prender part da la vita economica, sociala e culturala da la societad.
 5
 6
 
@@ -128,6 +128,9 @@ Lescha federala davart las persunas estras
 
 142.20
 
+2 L’integraziun duai pussibilitar a persunas estras che han ina dimora durabla e lega-
+
+la en Svizra da prender part da la vita economica, sociala e culturala da la societad.
 3 L’integraziun premetta tant la voluntad correspundenta da las persunas estras sco
 
 er l’avertadad da la populaziun svizra.
@@ -177,25 +180,14 @@ emess da la represchentanza svizra a l’exteriur u d’ina autra autoritad che 
 2 Sch’il visum per ina dimora, per la quala i na sto betg vegnir dumandada ina per-
 
 missiun (art. 10), vegn refusà, relascha la represchentanza estra en num dal
-Secretariat da stadi per migrazium (SEM)10 ina disposiziun cun agid d’in formular.
-L’artitgel 98 alinea 2 resta resalvà.11
 
 8
 9
-10
-
-11
 
 Abolì per ils 12 da december 2008 tras l’art. 127 LEst, en vigur dapi ils 12 da december
 2008 (CULF 2008 5405 art. 2 lit. a)
 Versiun tenor l’art. 127 LEst, en vigur dapi ils 12 da december 2008 (CULF 2008 5405
 art. 2 lit. a)
-La designaziun da l’unitad administrativa è vegnida adattata, applitgond l’art. 16 al. 3 da
-l’Ordinaziun dals 17 da november 2004 davart las publicaziuns uffizialas (CS 170.512.1),
-en vigur dapi il 1. da schaner 2015. Questa midada è vegnida resguardada en l’entir
-decret.
-Versiun tenor l’art. 2 cifra 1 dal COF dals 11 da december 2009 (Approvaziun e realisaziun dals barats da notas concernent il sistem d’infurmaziun per ils visums), en vigur dapi
-ils 15 da matg 2010 (CULF 2010 2063; Fegl uffizial federal 2009 4245)
 
 3
 
@@ -203,6 +195,8 @@ ils 15 da matg 2010 (CULF 2010 2063; Fegl uffizial federal 2009 4245)
 
 Migraziun
 
+Secretariat da stadi per migrazium (SEM)10 ina disposiziun cun agid d’in formular.
+L’artitgel 98 alinea 2 resta resalvà.11
 2bis Cunter questa disposiziun poi vegnir fatg protesta en scrit tar il SEM entaifer 30
 dis. L’artitgel 63 da la Lescha federala dals 20 da december 196812 davart la procedura administrativa vala confurm al senn.13
 3 Per cuvrir eventuals custs da dimora, d’assistenza e da return pon vegnir duman-
@@ -227,7 +221,9 @@ Svizra vegn refusada, relascha l’autoritad ch’è cumpetenta per la controlla
 ina disposiziun motivada e contestabla sin il formular tenor l’agiunta V part B dal
 Codex da cunfin tenor Schengen. La refusa d’entrar en Svizra po vegnir exequida
 immediatamain. In recurs n’ha betg in effect suspensiv.18
-Art. 819
+10
+
+11
 
 12
 13
@@ -240,10 +236,14 @@ Art. 819
 
 18
 
-19
-
 4
 
+La designaziun da l’unitad administrativa è vegnida adattata, applitgond l’art. 16 al. 3 da
+l’Ordinaziun dals 17 da november 2004 davart las publicaziuns uffizialas (CS 170.512.1),
+en vigur dapi il 1. da schaner 2015. Questa midada è vegnida resguardada en l’entir
+decret.
+Versiun tenor l’art. 2 cifra 1 dal COF dals 11 da december 2009 (Approvaziun e realisaziun dals barats da notas concernent il sistem d’infurmaziun per ils visums), en vigur dapi
+ils 15 da matg 2010 (CULF 2010 2063; Fegl uffizial federal 2009 4245)
 CS 172.021
 Integrà tras l’art. 2 cifra 1 dal COF dals 11 da december 2009 (Approvaziun e realisaziun
 dals barats da notas concernent il sistem d’infurmaziun per ils visums), en vigur dapi ils
@@ -264,15 +264,13 @@ surpigliada dal Codex da cunfin tenor Schengen (CULF 2008 5629 5405 art. 2 lit. 
 Versiun tenor l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da l’Ordinaziun
 (UE) nr. 1051/2013 davart la midada dal Codex da cunfin tenor Schengen cun l’intent da
 fixar ina regulaziun cuminaivla per reintroducir temporarmain las controllas als cunfins
-interns), en vigur dapi il 1. da mars 2015 (CULF 2015 535; Fegl uffizial federal
-2014 3373)
-Abolì per ils 12 da december 2008 tras l’art. 127 LEst (CULF 2008 5405 art. 2 lit. a)
 
 Lescha federala davart las persunas estras
 
-Art. 9
-
 142.20
+
+Art. 819
+Art. 9
 
 Cumpetenza per la controlla da cunfin
 
@@ -324,19 +322,24 @@ al lieu da domicil en Svizra, e quai avant che la dimora, che na basegna betg in
 micil, sch’ellas dischlocheschan en in’autra vischnanca u en in auter chantun.
 3 Il Cussegl federal fixescha ils termins d’annunzia.
 
+19
+
+interns), en vigur dapi il 1. da mars 2015 (CULF 2015 535; Fegl uffizial federal
+2014 3373)
+Abolì per ils 12 da december 2008 tras l’art. 127 LEst (CULF 2008 5405 art. 2 lit. a)
+
+5
+
+142.20
 Art. 13
+
+Migraziun
 
 Procedura da permissiun e d’annunzia
 
 1 Tar l’annunzia ston persunas estras preschentar in document da legitimaziun valai-
 
 vel. Il Cussegl federal determinescha las excepziuns ed ils documents da legitimaziun renconuschids.
-5
-
-142.20
-
-Migraziun
-
 2 L’autoritad cumpetenta po pretender in extract dal register penal dal stadi da
 derivanza u dal stadi d’origin sco er ulteriurs documents ch’èn necessaris per la procedura.
 3 L’annunzia dastga succeder pir, cur che tut ils documents che vegnan designads da
@@ -379,12 +382,13 @@ Art. 18
 Pratitgar in’activitad da gudogn dependenta
 
 Persunas estras pon vegnir admessas per pratitgar in’activitad da gudogn dependenta, sche:
+a.
 
 6
 
-a.
-
 quai correspunda a l’interess da l’economia generala;
+
+Lescha federala davart las persunas estras
 
 b.
 
@@ -393,8 +397,6 @@ la dumonda d’ina patruna u d’in patrun è avant maun; e
 c.
 
 las premissas tenor ils artitgels 20–25 èn ademplidas.
-
-Lescha federala davart las persunas estras
 
 Art. 19
 
