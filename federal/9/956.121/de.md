@@ -2,756 +2,513 @@
 jurisdiction: "CH"
 sr: "956.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/748"
-title: "Verordnung der FINMA vom 11. August 2008 über ihr Personal (FINMA-Personalverordnung)"
+title: "Verordnung vom 11. August 2008 über das Personal der Eidgenössischen Finanzmarktaufsicht (FINMA-Personalverordnung)"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/748/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-748-20090101-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/748/20150701/de/xml/fedlex-data-admin-ch-eli-cc-2008-748-20150701-de-xml-7.xml"
+format: "akn"
 ---
 
-Verordnung
-über das Personal
-der Eidgenössischen Finanzmarktaufsicht
-
 956.121
+
+Verordnung <br>über das Personal <br>der Eidgenössischen Finanzmarktaufsicht
 
 (FINMA-Personalverordnung)
-vom 11. August 2008 (Stand am 1. Januar 2009)
+
+vom 11. August 2008 (Stand am 1. Juli 2015)
+
 Vom Bundesrat genehmigt am 27. August 2008
 
-Der Verwaltungsrat der Eidgenössischen Finanzmarktaufsicht (FINMA) ,
-gestützt auf Artikel 13 Absatz 2 des Finanzmarktaufsichtsgesetzes
-vom 22. Juni 20071 (FINMAG)
+Der Verwaltungsrat der Eidgenössischen Finanzmarktaufsicht (FINMA),
+
+gestützt auf Artikel 13 Absatz 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007[^1] (FINMAG)[^2]
+
 verordnet:
 
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-1 Diese Verordnung regelt das Arbeitsverhältnis aller Mitarbeitenden der FINMA.
-2 Soweit diese Verordnung nichts anderes bestimmt, gelten ergänzend die Bestim-
+<sup>1</sup> Diese Verordnung regelt das Arbeitsverhältnis aller Mitarbeitenden der FINMA.
 
-mungen des Obligationenrechts2 als öffentliches Recht des Bundes.
-3 Die FINMA erlässt ausführende Reglemente.
+<sup>2</sup> Soweit diese Verordnung nichts anderes bestimmt, gelten ergänzend die Bestimmungen des Obligationenrechts[^3] als öffentliches Recht des Bundes.
 
-Art. 2
+<sup>3</sup> Die FINMA erlässt ausführende Reglemente.
 
-Personalausschuss
+###### Art. 2 Personalausschuss
 
-1 Die FINMA kann von sich aus oder auf Antrag der Mehrheit der Mitarbeitenden
+<sup>1</sup> Die FINMA kann von sich aus oder auf Antrag der Mehrheit der Mitarbeitenden einen Personalausschuss bilden.
 
-einen Personalausschuss bilden.
-2 Sie erlässt ein Reglement über die Aufgaben und Kompetenzen des Personalaus-
+<sup>2</sup> Sie erlässt ein Reglement über die Aufgaben und Kompetenzen des Personalausschusses.
 
-schusses.
-Art. 3
+###### Art. 3 Personalverbände
 
-Personalverbände
+<sup>1</sup> Die FINMA pflegt regelmässige Kontakte mit den Personalverbänden als Vertretern grundlegender Anliegen des Personals.
 
-1 Die FINMA pflegt regelmässige Kontakte mit den Personalverbänden als Vertre-
+<sup>2</sup> In individuellen Personalangelegenheiten sind die Personalverbände zur Vertretung ihrer Mitglieder berechtigt.
 
-tern grundlegender Anliegen des Personals.
-2 In individuellen Personalangelegenheiten sind die Personalverbände zur Vertretung
+# 2. Abschnitt: Anstellung
 
-ihrer Mitglieder berechtigt.
+###### Art. 4 Entstehung
 
-AS 2008 5331
-1
-SR 956.1
-2
-SR 220
+Das öffentlich-rechtliche Arbeitsverhältnis entsteht durch den Abschluss eines von der FINMA und der anzustellenden Person zu unterzeichnenden schriftlichen Anstellungsvertrages.
 
-1
+###### Art. 5 Dauer
 
-956.121
+<sup>1</sup> Das Arbeitsverhältnis ist unbefristet, wenn der Anstellungsvertrag keine Befristung vorsieht.
 
-Finanzmarktaufsicht
+<sup>2</sup> Das befristete Arbeitsverhältnis darf für längstens fünf Jahre abgeschlossen werden.
 
-2. Abschnitt: Anstellung
-Art. 4
+<sup>3</sup> Es gilt rückwirkend als unbefristet, wenn es nach Ablauf der vereinbarten Dauer stillschweigend fortgesetzt wird oder die ununterbrochene Anstellung länger als fünf Jahre gedauert hat.
 
-Entstehung
+###### Art. 6 Probezeit
 
-Das öffentlich-rechtliche Arbeitsverhältnis entsteht durch den Abschluss eines von
-der FINMA und der anzustellenden Person zu unterzeichnenden schriftlichen
-Anstellungsvertrages.
-Art. 5
+<sup>1</sup> Die Probezeit beträgt bei unbefristeten Arbeitsverhältnissen drei Monate. Sie kann vertraglich um bis zu drei Monate verlängert werden.[^4]
 
-Dauer
+<sup>1bis</sup> Sie kann zu Beginn des Arbeitsverhältnisses vertraglich auf bis zu sechs Monate festgesetzt werden, wenn die Umstände es rechtfertigen.[^5]
 
-1 Das Arbeitsverhältnis ist unbefristet, wenn der Anstellungsvertrag keine Befristung
+<sup>2</sup> Bei befristeten Arbeitsverhältnissen entfällt die Probezeit unter Vorbehalt einer abweichenden Vereinbarung im Anstellungsvertrag.
 
-vorsieht.
-2 Das befristete Arbeitsverhältnis darf für längstens fünf Jahre abgeschlossen wer-
+# 3. Abschnitt: Beendigung des Arbeitsverhältnisses
 
-den.
-3 Es gilt rückwirkend als unbefristet, wenn es nach Ablauf der vereinbarten Dauer
+###### Art. 7 Grundsatz
 
-stillschweigend fortgesetzt wird oder die ununterbrochene Anstellung länger als fünf
-Jahre gedauert hat.
-Art. 6
+<sup>1</sup> Im gegenseitigen Einvernehmen kann das Arbeitsverhältnis auf jeden Zeitpunkt beendet werden.
 
-Probezeit
+<sup>2</sup>
 
-1 Die
+Das Arbeitsverhältnis endet ohne Kündigung:
 
-Probezeit beträgt bei unbefristeten Arbeitsverhältnissen sechs Monate. Im
-gegenseitigen Einvernehmen kann die Probezeit verkürzt werden.
+- a. mit Ablauf einer vereinbarten Frist;
+- b. durch Erreichen der Altersgrenze nach Artikel 12;
+- c. durch Tod der mitarbeitenden Person.
 
-2 Bei befristeten Arbeitsverhältnissen entfällt die Probezeit unter Vorbehalt einer
-
-abweichenden Vereinbarung im Anstellungsvertrag.
-
-3. Abschnitt: Beendigung des Arbeitsverhältnisses
-Art. 7
-
-Grundsatz
-
-1 Im gegenseitigen Einvernehmen kann das Arbeitsverhältnis auf jeden Zeitpunkt
-
-beendet werden.
-2 Das Arbeitsverhältnis endet ohne Kündigung:
-
-a.
-
-mit Ablauf einer vereinbarten Frist;
-
-b.
-
-durch Erreichen der Altersgrenze nach Artikel 12;
-
-c.
-
-durch Tod der mitarbeitenden Person.
-
-Art. 8
-
-Kündigung während der Probezeit
+###### Art. 8[^6] Kündigung während der Probezeit
 
 Während der Probezeit kann das Arbeitsverhältnis von jeder Vertragspartei gekündigt werden:
 
-2
+- a. in den ersten zwei Monaten auf das Ende der auf die Kündigung folgenden Woche;
+- b. ab dem dritten Monat auf das Ende des auf die Kündigung folgenden Monats.
 
-a.
+###### Art. 9 Kündigung nach Ablauf der Probezeit
 
-in den ersten zwei Monaten auf Ende der auf die Kündigung folgenden
-Woche;
+<sup>1</sup> Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis auf das Ende jedes Monats unter Einhaltung einer Frist von drei Monaten von jeder Vertragspartei gekündigt werden.[^7]
 
-b.
+<sup>1bis</sup> Für den Direktor oder die Direktorin beträgt die Frist neun Monate.[^8]
 
-ab dem dritten Monat auf Ende des der Kündigung folgenden Monats.
+<sup>2</sup> Für die Mitglieder der Geschäftsleitung beträgt die Frist sieben Monate.[^9]
 
-FINMA-Personalverordnung
+<sup>2bis</sup> Die Geschäftsleitung kann, soweit aufgrund besonderer Umstände notwendig, weitere Schlüsselfunktionen bezeichnen, für die längere Fristen bis sieben Monate gelten.[^10]
 
-Art. 9
+<sup>3</sup> Bei Funktionen, die nicht unter die Absätze 1<sup>bis</sup>–2<sup>bis</sup> fallen, können in begründeten Fällen längere Fristen als in Absatz 1, höchstens aber bis sechs Monate vertraglich vereinbart werden.[^11]
 
-956.121
+<sup>4</sup> Die Kündigung des Arbeitsverhältnisses durch die FINMA setzt sachliche Gründe voraus. Die FINMA teilt der mitarbeitenden Person die Gründe für die Kündigung schriftlich mit.
 
-Kündigung nach Ablauf der Probezeit
+###### Art. 10 Fristlose Kündigung
 
-1 Nach Ablauf der Probezeit kann das unbefristete Arbeitsverhältnis auf Ende jedes
+<sup>1</sup> Aus wichtigen Gründen kann jede Vertragspartei das befristete oder unbefristete Arbeitsverhältnis jederzeit fristlos auflösen.
 
-Monats unter Einhaltung einer Frist von drei Monaten von jeder Vertragspartei
-gekündigt werden.
-2 Für die Mitglieder der Geschäftsleitung beträgt die Frist sechs Monate.
-3 In begründeten Fällen können längere Kündigungsfristen vertraglich vereinbart
+<sup>2</sup> Die fristlose Kündigung ist schriftlich zu begründen.
 
-werden.
-4 Die Kündigung des Arbeitsverhältnisses durch die FINMA setzt sachliche Gründe
+<sup>3</sup> Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der kündigenden Vertragspartei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden kann.
 
-voraus. Die FINMA teilt der mitarbeitenden Person die Gründe für die Kündigung
-schriftlich mit.
-Art. 10
+###### Art. 11 Form der Kündigung
 
-Fristlose Kündigung
+<sup>1</sup> Die Kündigung des Arbeitsverhältnisses hat schriftlich zu erfolgen.
 
-1 Aus wichtigen Gründen kann jede Vertragspartei das befristete oder unbefristete
+<sup>2</sup> Können sich die Vertragsparteien über die Beendigung nicht einigen, so kündigt die FINMA in Form einer Verfügung.
 
-Arbeitsverhältnis jederzeit fristlos auflösen.
-2 Die fristlose Kündigung ist schriftlich zu begründen.
-3 Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der
+###### Art. 12 Altersgrenze
 
-kündigenden Vertragspartei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden kann.
-Art. 11
+<sup>1</sup> Das Arbeitsverhältnis endet ohne Kündigung mit Erreichen der Altersgrenze (ordentliches Rücktrittsalter) nach Artikel 21 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^12].
 
-Form der Kündigung
+<sup>2</sup> Im Einzelfall kann die FINMA das Arbeitsverhältnis im Einvernehmen mit der betroffenen Person über das ordentliche Rücktrittsalter hinaus bis längstens zum vollendeten 70. Altersjahr verlängern.
 
-1 Die Kündigung des Arbeitsverhältnisses hat schriftlich zu erfolgen.
-2 Können sich die Vertragsparteien über die Beendigung nicht einigen, so kündigt
+###### Art. 13 Unterstützende Massnahmen
 
-die FINMA in Form einer Verfügung.
-Art. 12
+<sup>1</sup> Muss aus wirtschaftlichen oder betrieblichen Gründen grösseren Personalbeständen gekündigt werden, so ergreift die FINMA nach Anhörung der Personalverbände unterstützende Massnahmen zugunsten der betroffenen Mitarbeitenden.
 
-Altersgrenze
+<sup>2</sup> Die Massnahmen umfassen Leistungen zur sozialen Sicherung, insbesondere die Unterstützung bei beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung.
 
-1 Das
+<sup>3</sup> Die Leistungen bei vorzeitiger Pensionierung umfassen eine von der FINMA finanzierte Alters- und Überbrückungsrente nach dem Vorsorgereglement für die Mitarbeitenden und Rentenbeziehenden des Vorsorgewerks FINMA.
 
-Arbeitsverhältnis endet ohne Kündigung mit Erreichen der Altersgrenze
-(ordentliches Rücktrittsalter) nach Artikel 21 des Bundesgesetzes über die Altersund Hinterlassenenversicherung vom 20. Dezember 19463.
+# 4. Abschnitt: Kündigungsschutz
 
-2 Im Einzelfall kann die FINMA das Arbeitsverhältnis im Einvernehmen mit der
+###### Art. 14 Missbräuchliche Kündigung
 
-betroffenen Person über das ordentliche Rücktrittsalter hinaus bis längstens zum
-vollendeten 70. Altersjahr verlängern.
-Art. 13
+<sup>1</sup>
 
-Unterstützende Massnahmen
+Die Kündigung des Arbeitsverhältnisses ist namentlich missbräuchlich, wenn sie ausgesprochen wird:
 
-1 Muss aus wirtschaftlichen oder betrieblichen Gründen grösseren Personalbestän-
+- a. aus Gründen, die in der Persönlichkeit der mitarbeitenden Person liegen, soweit diese Gründe ohne Bezug zum Arbeitsverhältnis bestehen und das Anstellungsverhältnis nicht wesentlich beeinträchtigen;
+- b. weil die mitarbeitende Person verfassungsmässige Rechte ausübt, soweit sie dadurch ihre Pflichten nicht verletzt und die Zusammenarbeit nicht wesentlich beeinträchtigt;
+- c. weil die mitarbeitende Person gesetzliche Pflichten erfüllt oder weil sie freiwilligen schweizerischen Militär- oder Zivildienst leistet;
+- d. weil die mitarbeitende Person einem Personalverband angehört oder nicht angehört oder weil sie rechtmässig gewerkschaftliche Tätigkeiten ausübt;
+- e. ohne begründeten Anlass während der Dauer, in der die mitarbeitende Person gewählte Vertreterin einer betrieblichen oder der FINMA angeschlossenen Einrichtung ist;
+- f. ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus dem Anstellungsverhältnis zu vereiteln;
+- g. weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht.
 
-den gekündigt werden, so ergreift die FINMA nach Anhörung der Personalverbände
-unterstützende Massnahmen zugunsten der betroffenen Mitarbeitenden.
-2 Die Massnahmen umfassen Leistungen zur sozialen Sicherung, insbesondere die
+<sup>2</sup> Ferner ist der Kündigungsschutz nach Artikel 10 des Gleichstellungsgesetzes vom 24. März 1995[^13] anwendbar.
 
-Unterstützung bei beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung.
-3
+###### Art. 15 Kündigung zur Unzeit
 
-SR 831.10
+<sup>1</sup> Die Kündigung während einer Sperrfrist ist nichtig. Die Frist einer vorgängig ausgesprochenen Kündigung steht während einer Sperrfrist still und erstreckt sich bis zum Ende des Monats, in dem diese endet.
 
-3
+<sup>2</sup>
 
-956.121
+Sperrfristen bestehen:
 
-Finanzmarktaufsicht
+- a. bei Erfüllung gesetzlicher Pflichten sowie bei freiwilligem schweizerischem Militär- oder Zivildienst: während der Dauer der Arbeitsverhinderung sowie, wenn diese mehr als zwei Arbeitswochen beträgt, während vier Wochen davor und danach;
+- b.[^14] bei Arbeitsverhinderung wegen Krankheit oder Unfall nach Ablauf der Probezeit: mindestens bis zum Ende einer Frist von zwei Jahren nach Beginn der Arbeitsverhinderung;
+- c.[^15] bei Arbeitsverhinderung wegen Krankheit oder Unfall nach Bekanntgabe eines Kündigungsgrundes: während dreier Monate bis zum vollendeten fünften Anstellungsjahr, danach während sechs Monaten;
+- d.[^16] bei Schwangerschaft: während der Schwangerschaft sowie 16 Wochen nach der Niederkunft;
+- e.[^17] bei einer von der FINMA bewilligten Teilnahme an Hilfsaktionen im Ausland: während der Dauer der Arbeitsverhinderung.
 
-3 Die
+<sup>3</sup> Bei einer Arbeitsverhinderung wegen einer neuen Krankheit oder eines neuen Unfalls oder wegen des erneuten Auftretens einer Krankheit oder von Unfallfolgen beginnt die Frist nach Absatz 2 Buchstabe b neu zu laufen.[^18]
 
-Leistungen bei vorzeitiger Pensionierung umfassen eine von der FINMA
-finanzierte Alters- und Überbrückungsrente nach dem Vorsorgereglement für die
-Mitarbeitenden und Rentenbeziehenden des Vorsorgewerks FINMA.
+<sup>4</sup> Tritt eine erneute Arbeitsverhinderung nach Absatz 3 ein, bevor die mitarbeitende Person mindestens zwölf Monate ununterbrochen entsprechend ihrem Beschäftigungsgrad arbeitsfähig war, so wird die Dauer der vorhergehenden Arbeitsverhinderungen an die Frist nach Absatz 2 Buchstabe b angerechnet. Kurze Abwesenheiten werden nicht berücksichtigt. Es gilt mindestens die Frist nach Absatz 2 Buchstabe c.[^19]
 
-4. Abschnitt: Kündigungsschutz
-Art. 14
+<sup>5</sup> Verweigern Mitarbeitende ihre Mitwirkung an den Eingliederungsmassnahmen nach Artikel 25*a* oder befolgen sie die ärztlichen Anordnungen nach Artikel 25 Absatz 4 nicht, so kann der Arbeitgeber das Arbeitsverhältnis vor Ende der Frist nach Absatz 2 Buchstabe b kündigen, sofern ein Kündigungsgrund nach Artikel 9 Absatz 4 besteht.[^20]
 
-Missbräuchliche Kündigung
+###### Art. 16 Entschädigungsansprüche
 
-1 Die Kündigung des Arbeitsverhältnisses ist namentlich missbräuchlich, wenn sie
+<sup>1</sup> Hat die FINMA Vorschriften über die Kündigungsfristen verletzt oder fehlen im Fall einer von ihr ausgesprochenen fristlosen Kündigung wichtige Gründe, so haben die Mitarbeitenden Anspruch auf Fortzahlung des Lohnes bis zum Ablauf der ordentlichen Kündigungsfrist oder des befristeten Anstellungsvertrages.
 
-ausgesprochen wird:
-a.
+<sup>2</sup> Wird das Arbeitsverhältnis missbräuchlich gekündigt oder fehlen wichtige Gründe für die fristlose Kündigung oder sind Verfahrensvorschriften verletzt worden, so kann die Partei, der gekündigt worden ist, unabhängig allfälliger Ansprüche nach Absatz 1 eine unter Würdigung aller Umstände angemessene Entschädigung verlangen. Deren Höhe darf jedoch den Lohn für sechs Monate nicht übersteigen.
 
-aus Gründen, die in der Persönlichkeit der mitarbeitenden Person liegen,
-soweit diese Gründe ohne Bezug zum Arbeitsverhältnis bestehen und das
-Anstellungsverhältnis nicht wesentlich beeinträchtigen;
+<sup>3</sup> Hat die FINMA ohne sachliche Gründe gekündigt, so können die Mitarbeitenden eine Entschädigung nach Absatz 2 verlangen.
 
-b.
+<sup>4</sup> Vorbehalten bleiben die Nichtigkeit der Kündigung zur Unzeit nach Artikel 15 sowie Schadenersatzansprüche aus andern Rechtstiteln.
 
-weil die mitarbeitende Person verfassungsmässige Rechte ausübt, soweit sie
-dadurch ihre Pflichten nicht verletzt und die Zusammenarbeit nicht wesentlich beeinträchtigt;
+# 5. Abschnitt: Lohn, Zulagen zum Lohn und weitere Leistungen der FINMA<sup>[^21]</sup>
 
-c.
+###### Art. 17 Grundsätze
 
-weil die mitarbeitende Person gesetzliche Pflichten erfüllt oder weil sie freiwilligen schweizerischen Militär- oder Zivildienst leistet;
+<sup>1</sup> Die FINMA richtet den Mitarbeitenden einen Lohn aus. Dieser bemisst sich nach den Kriterien nach Artikel 19 Absatz 1.[^22]
 
-d.
+<sup>2</sup> Die Höchstsumme der Vergütung, bestehend aus Lohn, Zulagen und weiteren Leistungen der FINMA, wird für den Direktor oder die Direktorin anlässlich der Anstellung festgelegt und unterliegt der Genehmigung durch den Bundesrat.[^23]
 
-weil die mitarbeitende Person einem Personalverband angehört oder nicht
-angehört oder weil sie rechtmässig gewerkschaftliche Tätigkeiten ausübt;
+<sup>3</sup> Die Löhne der Mitarbeitenden in Ausbildung richten sich nach den Empfehlungen der entsprechenden Berufsverbände und nach der regionalen Praxis. Die FINMA kann zugunsten des Personals in Ausbildung davon abweichen.
 
-e.
+<sup>4</sup> Der Lohn wird in zwölf Teilen ausbezahlt.[^24]
 
-ohne begründeten Anlass während der Dauer, in der die mitarbeitende Person gewählte Vertreterin einer betrieblichen oder der FINMA angeschlossenen Einrichtung ist;
+###### Art. 18[^25] Lohnbänder
 
-f.
+<sup>1</sup> Für die Festsetzung des Lohns definiert die FINMA sich überlappende Lohnbänder. Sie macht die Lohnbänder öffentlich bekannt.
 
-ausschliesslich um die Entstehung von Ansprüchen der anderen Partei aus
-dem Anstellungsverhältnis zu vereiteln;
+<sup>2</sup> Ein Lohn von über 360 000 Franken bedarf der Zustimmung der Vorsteherin oder des Vorstehers des Eidgenössischen Finanzdepartements.
 
-g.
+<sup>3</sup> Die Tätigkeit der Mitarbeitenden wird einer Funktion zugeordnet.
 
-weil die andere Partei nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht.
+<sup>4</sup> Jede Funktion wird einem Lohnband zugeordnet.
 
-2 Ferner ist der Kündigungsschutz nach Artikel 10 des Gleichstellungsgesetzes vom
+<sup>5</sup> Der Lohn des Direktors oder der Direktorin wird unabhängig von den Lohnbändern festgelegt.
 
-24. März 19954 anwendbar.
-Art. 15
+###### Art. 19[^26] Einstufungskriterien
 
-Kündigung zur Unzeit
+<sup>1</sup> Die einzelnen Mitarbeitenden werden aufgrund ihrer Funktion einem Lohnband zugeteilt. Der Lohn innerhalb des für die Funktion definierten Lohnbandes wird nach Anforderung, persönlichem Qualifikationsprofil, Leistungsausweis und zu übernehmender Verantwortung festgelegt.
 
-1 Die Kündigung während einer Sperrfrist ist nichtig. Die Frist einer vorgängig
+<sup>2</sup> Ändern sich die Anforderungen, die persönliche Qualifikation, der Leistungsausweis oder die zu übernehmende Verantwortung, so kann der Lohn bei gleich bleibender Funktion im Rahmen des Budgets innerhalb des Lohnbandes angepasst werden. Diese Anpassungen erfolgen in der Regel zu Jahresbeginn.
 
-ausgesprochenen Kündigung steht während einer Sperrfrist still und erstreckt sich
-bis zum Ende des Monats, in dem diese endet.
-2 Sperrfristen bestehen:
+<sup>3</sup> Ändert sich die Funktion, so erfolgen die Anpassungen des Lohns mit der Änderung.
 
-a.
+<sup>4</sup> Der Verwaltungsrat legt im Rahmen des Budgets jährlich einen Betrag für individuelle Anpassungen von Löhnen fest.
 
-4
+###### Art. 20[^27]
 
-4
+###### Art. 21[^28] Teuerungsausgleich
 
-bei Erfüllung gesetzlicher Pflichten sowie bei freiwilligem schweizerischem
-Militär- oder Zivildienst: während der Dauer der Arbeitsverhinderung sowie,
-wenn diese mehr als zwei Arbeitswochen beträgt, während vier Wochen
-davor und danach;
+Die Teuerung kann angemessen ausgeglichen werden. Der Verwaltungsrat beschliesst jährlich, ob und in welchem Umfang die Löhne an die Teuerung angepasst werden.
 
-SR 151.1
+###### Art. 22 und 23[^29]
 
-FINMA-Personalverordnung
+###### Art. 24 Lohnnebenleistungen, Spesenersatz und Spontanprämien[^30]
 
-956.121
+<sup>1</sup> Die Mitarbeitenden haben Anspruch auf weitere Leistungen wie Betreuungszulagen, Treueprämien und Vergünstigungen für den öffentlichen Verkehr.
 
-b.
+<sup>2</sup> Die FINMA erlässt ein Spesenreglement über die Entschädigung der Mehrauslagen, die im Zusammenhang mit der beruflichen Tätigkeit für die FINMA anfallen.
 
-bei Krankheit oder unverschuldetem Unfall: während dreier Monate bis zum
-vollendeten fünften Anstellungsjahr, danach während sechs Monaten;
+<sup>3</sup> Es können Pauschalspesen ausgerichtet werden. Diese sollen die von den Steuerbehörden anerkannten Maximalbeträge nicht übersteigen.
 
-c.
+<sup>4</sup> Der Verwaltungsrat kann im Personalreglement Spontanprämien bis zu 500 Franken vorsehen.[^31]
 
-bei Schwangerschaft: während der Schwangerschaft sowie 16 Wochen nach
-der Niederkunft;
+###### Art. 24a[^32] Verfahrens- und Parteikosten
 
-d.
+<sup>1</sup>
 
-bei von der FINMA bewilligter Teilnahme an Hilfsaktionen im Ausland:
-während der Dauer der Arbeitsverhinderung.
+Die FINMA erstattet den Mitarbeitenden, die infolge Ausübung ihrer beruflichen Tätigkeit in ein Zivil- oder Strafverfahren verwickelt werden, die Verfahrens- und Parteikosten zurück, wenn:
 
-Art. 16
+- a. das Verfahren mit der beruflichen Tätigkeit für die FINMA zusammenhängt;
+- b. die Handlung weder grobfahrlässig noch vorsätzlich begangen wurde; und
+- c. die FINMA ein Interesse an der Führung des Prozesses hat.
 
-Entschädigungsansprüche
+<sup>2</sup> Solange der Gerichtsentscheid aussteht, werden Kostengutsprachen geleistet. Aus wichtigen Gründen können Kostenvergütungen ausgerichtet werden, bevor der Entscheid vorliegt.
 
-1 Hat die FINMA Vorschriften über die Kündigungsfristen verletzt oder fehlen im
+# 6. Abschnitt: Lohnfortzahlung
 
-Fall einer von ihr ausgesprochenen fristlosen Kündigung wichtige Gründe, so haben
-die Mitarbeitenden Anspruch auf Fortzahlung des Lohnes bis zum Ablauf der
-ordentlichen Kündigungsfrist oder des befristeten Anstellungsvertrages.
-2 Wird das Arbeitsverhältnis missbräuchlich gekündigt oder fehlen wichtige Gründe
+###### Art. 25[^33] Krankheit und Unfall
 
-für die fristlose Kündigung oder sind Verfahrensvorschriften verletzt worden, so
-kann die Partei, der gekündigt worden ist, unabhängig allfälliger Ansprüche nach
-Absatz 1 eine unter Würdigung aller Umstände angemessene Entschädigung verlangen. Deren Höhe darf jedoch den Lohn für sechs Monate nicht übersteigen.
-3 Hat die FINMA ohne sachliche Gründe gekündigt, so können die Mitarbeitenden
+<sup>1</sup> Die Mitarbeitenden haben bei Arbeitsverhinderung infolge von Krankheit oder Unfall Anspruch auf Fortzahlung des bisherigen Lohnes während zwölf Monaten.
 
-eine Entschädigung nach Absatz 2 verlangen.
-4 Vorbehalten bleiben die Nichtigkeit der Kündigung zur Unzeit nach Artikel 15
+<sup>2</sup> Nach Ablauf dieser Frist bezahlt der Arbeitgeber während zwölf Monaten 90 Prozent des Lohnes.
 
-sowie Schadenersatzansprüche aus andern Rechtstiteln.
+<sup>3</sup> Die Lohnfortzahlung nach Absatz 2 kann in begründeten Ausnahmefällen bis zum Abschluss der medizinischen Abklärungen oder bis zur Ausrichtung einer Rente, längstens aber um weitere zwölf Monate weitergeführt werden.
 
-5. Abschnitt: Lohn
-Art. 17
+<sup>4</sup> Voraussetzung für die Leistungen nach den Absätzen 1–3 ist, dass ein Arztzeugnis vorliegt und die ärztlichen Anordnungen befolgt werden. Die FINMA kann eine Untersuchung durch einen Vertrauensarzt, eine Vertrauensärztin oder den ärztlichen Dienst veranlassen.
 
-Grundsätze
+<sup>5</sup> Arbeiten die Mitarbeitenden nach Beginn der Arbeitsverhinderung zwischenzeitlich wieder, so verlängern sich die Fristen nach den Absätzen 1–3 um die Anzahl der Tage, an denen die ganze tägliche Sollarbeitszeit geleistet wird und die Anforderungen gemäss Funktionsbeschrieb erfüllt werden.
 
-1 Der Lohn besteht aus dem Basislohn sowie der variablen Lohnkomponente.
-2 Die Höchstsumme von Basislohn und variabler Lohnkomponente wird für den
+<sup>6</sup> Bei einer Arbeitsverhinderung infolge einer neuen Krankheit oder eines neuen Unfalls beginnen die Fristen nach den Absätzen 1–3 neu zu laufen. Das erneute Auftreten einer Krankheit oder von Unfallfolgen gilt als neue Krankheit beziehungsweise neuer Unfall, wenn die mitarbeitende Person zuvor während mindestens zwölf Monaten ununterbrochen entsprechend ihrem Beschäftigungsgrad arbeitsfähig war. Kurze Abwesenheiten werden nicht berücksichtigt.
 
-Direktor oder die Direktorin anlässlich der Anstellung festgelegt und unterliegt der
-Genehmigung durch den Bundesrat.
-3 Die Löhne der Mitarbeitenden in Ausbildung richten sich nach den Empfehlungen
+<sup>7</sup> Nach Ablauf der Fristen nach den Absätzen 1–3 sowie gegebenenfalls einer Verlängerung nach Absatz 6 besteht unabhängig vom Weiterbestehen des Arbeitsverhältnisses kein Lohnanspruch mehr.
 
-der entsprechenden Berufsverbände und nach der regionalen Praxis. Die FINMA
-kann zugunsten des Personals in Ausbildung davon abweichen.
-Art. 18
+<sup>8</sup> Bei befristeten Arbeitsverhältnissen endet die Lohnfortzahlung nach den Absätzen 1–3 spätestens mit dem Ende des Arbeitsverhältnisses.
 
-Basislohn
+###### Art. 25a[^34] Eingliederungsmassnahmen des Arbeitgebers
 
-1 Für die Festsetzung des Basislohns definiert die FINMA sich überlappende Lohn-
+<sup>1</sup> Bei krankheits- oder unfallbedingter Arbeitsverhinderung einer mitarbeitenden Person schöpft die FINMA alle sinnvollen und zumutbaren Möglichkeiten aus, um sie wieder in den Arbeitsprozess einzugliedern (Eingliederungsmassnahmen des Arbeitgebers). Sie kann externe Beratungsstellen in ihre Abklärungen einbeziehen.
 
-bänder. Sie macht die Lohnbänder öffentlich bekannt.
-2 Ein Basislohn von über 300 000 Franken bedarf der Zustimmung des Vorstehers
+<sup>2</sup> Sie kann die mitarbeitende Person verpflichten, an den Eingliederungsmassnahmen mitzuwirken.
 
-des Eidgenössischen Finanzdepartements.
-3 Die Tätigkeit der Mitarbeitenden wird einer Funktion zugeordnet. Innerhalb jeder
+###### Art. 25b[^35] Kürzung des Lohnanspruches
 
-Funktion bestehen bestimmte Ausprägungen.
-5
+<sup>1</sup> Die FINMA richtet die Sozialzulagen auch während der Lohnfortzahlung nach Artikel 25 Absätze 1–3 ungekürzt aus; danach entfällt der Anspruch.
 
-956.121
+<sup>2</sup> Sie kürzt oder entzieht den Lohnanspruch, wenn Mitarbeitende eine Krankheit oder einen Unfall absichtlich oder grobfahrlässig herbeigeführt oder sich bewusst einer aussergewöhnlichen Gefahr oder einem Wagnis ausgesetzt haben.
 
-Finanzmarktaufsicht
+<sup>3</sup> Sie kann den Lohnanspruch nach Artikel 25 Absätze 1–3 kürzen oder in schweren Fällen entziehen, wenn Mitarbeitende ohne triftigen Grund ihre Mitwirkung an den Eingliederungsmassnahmen nach Artikel 25*a* verweigern.
 
-4 Jede Ausprägung innerhalb einer Funktion wird einem Lohnband zugeordnet.
-5Der Basislohn des Direktors oder der Direktorin wird unabhängig der Lohnbänder
+###### Art. 26 Militär, Zivilschutz und ziviler Ersatzdienst
 
-festgelegt.
-Art. 19
+<sup>1</sup> Bei Arbeitsaussetzung wegen obligatorischem schweizerischem Militär- oder Zivilschutzdienst oder wegen des zivilen Ersatzdienstes haben die Dienstpflichtigen Anspruch auf Fortzahlung des vollen Lohnes während maximal 25 Arbeitstagen pro Kalenderjahr.
 
-Einstufungskriterien Basislohn
+<sup>2</sup> Übersteigt die Summe der Dienstleistungen 25 Arbeitstage, so reduziert sich der Lohnanspruch für die Dauer der weiteren Dienstleistung bei Mitarbeitenden mit Unterstützungspflicht auf 80 Prozent und bei Mitarbeitenden ohne Unterstützungspflicht auf 60 Prozent des bisherigen Lohnes.
 
-1 Der Basislohn der einzelnen Mitarbeitenden wird innerhalb des für die Funktion
+<sup>3</sup> Bei freiwilligen Dienstleistungen wird der Lohn während maximal fünf Arbeitstagen bezahlt, solange die Summe der Dienstleistungen im Kalenderjahr 25 Arbeitstage noch nicht erreicht hat.
 
-und deren Ausprägung definierten Lohnbandes nach Anforderung, persönlichem
-Qualifikationsprofil und zu übernehmender Verantwortung festgelegt.
-2 Ändern sich die Anforderungen, die persönliche Qualifikation oder die zu über-
+<sup>4</sup> Übersteigt der Erwerbsersatz die Lohnansprüche, so wird der Lohn im Umfange des Erwerbsersatzes ausgerichtet.
 
-nehmende Verantwortung, so kann der Basislohn bei gleich bleibender Funktion und
-Ausprägung im Rahmen des Budgets innerhalb des Lohnbandes angepasst werden.
-Diese Anpassungen erfolgen in der Regel per Jahresbeginn.
-3 Bei Änderung der Funktion oder der Ausprägung innerhalb einer Funktion erfol-
+###### Art. 27 Tod von Mitarbeitenden
 
-gen die Anpassungen des Basislohns mit der Änderung.
-4 Der Verwaltungsrat legt im Rahmen des Budgets jährlich einen Betrag für indivi-
+Beim Tod von Mitarbeitenden erfolgt die Lohnfortzahlung für den laufenden sowie für zwei weitere Monate.
 
-duelle Anpassungen von Basislöhnen fest.
-Art. 20
+###### Art. 28 Mutterschaft und Adoption
 
-Auszahlung
+<sup>1</sup> Bei Arbeitsaussetzung wegen Mutterschaft wird der bisherige Lohn während 16 Wochen ausgerichtet.[^36]
 
-Der jährliche Basislohn wird in zwölf Teilen ausbezahlt.
-Art. 21
+<sup>2</sup> …[^37]
 
-Teuerungsausgleich
+<sup>3</sup> Auf Wunsch kann die Arbeit im Sinne des vorgezogenen Mutterschaftsurlaubs maximal zwei Wochen vor der errechneten Niederkunft ausgesetzt werden. Der Rest ist unmittelbar nach der Niederkunft zu beziehen.
 
-Die Teuerung kann angemessen ausgeglichen werden (Kaufkrafterhaltung). Der
-Verwaltungsrat beschliesst jährlich, ob und in welchem Umfang die Basislöhne
-sowie die Beträge nach Artikel 17 Absatz 2 und 18 Absatz 2 an die Teuerung angepasst werden.
-Art. 22
+<sup>4</sup> Bei Aufnahme von Kleinkindern im Alter von unter einem Jahr zur Pflege und Erziehung zwecks späterer Adoption können Mitarbeitende, die die Kinderbetreuung zur Hauptsache übernehmen, nach Vollendung des ersten Dienstjahres die Arbeit während zwei Monaten unter Fortzahlung des bisherigen Lohnes aussetzen.
 
-Variable Lohnkomponente
-
-1 Die
-
-Ausrichtung einer variablen Lohnkomponente basiert auf der jährlichen
-schriftlichen Leistungsbeurteilung sowie dem Personalbeurteilungsgespräch. Die
-variable Lohnkomponente wird nur Mitarbeitenden ausgerichtet, die die vereinbarten Ziele übertreffen.
-
-2 Die
-
-variable Lohnkomponente der einzelnen Mitarbeitenden darf für die den
-obersten beiden Lohnbändern zugeordneten Mitarbeitenden und den Direktor oder
-die Direktorin 20 Prozent sowie für die den übrigen Lohnbändern zugeordneten
-Mitarbeitenden 15 Prozent des Basislohns nicht überschreiten.
-
-3 Auf die Ausrichtung einer variablen Lohnkomponente besteht kein Anspruch.
-
-Art. 23
-
-Budget variable Lohnkomponente
-
-1 Der
-
-Verwaltungsrat legt jährlich den für die variablen Lohnkomponenten zur
-Verfügung stehenden Betrag im Rahmen des Budgets fest.
-
-2 Dieser beträgt maximal 10 Prozent der Gesamtlohnsumme.
-
-6
-
-FINMA-Personalverordnung
-
-Art. 24
-
-956.121
-
-Lohnnebenleistungen und Spesenersatz
-
-1 Die Mitarbeitenden haben Anspruch auf weitere Leistungen wie Betreuungszula-
-
-gen, Treueprämien und Vergünstigungen für den öffentlichen Verkehr.
-2 Die FINMA erlässt ein Spesenreglement über die Entschädigung der Mehraus-
-
-lagen, die im Zusammenhang mit der beruflichen Tätigkeit für die FINMA anfallen.
-3 Es können Pauschalspesen ausgerichtet werden. Diese sollen die von den Steuer-
-
-behörden anerkannten Maximalbeträge nicht übersteigen.
-
-6. Abschnitt: Lohnfortzahlung
-Art. 25
-
-Krankheit und Unfall
-
-1 Die
-
-Mitarbeitenden haben bei Arbeitsunfähigkeit infolge von Krankheit oder
-Unfall bis zur Wiedererlangung der Arbeitsfähigkeit Anspruch auf Fortzahlung des
-bisherigen Lohnes:
-a.
-
-im ersten Dienstjahr während drei Monaten;
-
-b.
-
-ab dem zweiten Dienstjahr während zwölf Monaten.
-
-2 Nach Ablauf dieser Fristen haben die Mitarbeitenden bis 24 Monate seit Beginn
-
-der Arbeitsunfähigkeit Anspruch auf Fortzahlung von 90 Prozent des bisherigen
-Lohnes.
-3 Die Lohnfortzahlung kann in begründeten Härtefällen im Rahmen von 70 Prozent
-
-des bisherigen Lohnes bis zum Abschluss der medizinischen Abklärungen oder bis
-zur Ausrichtung einer Rente, längstens aber um weitere zwölf Monate verlängert
-werden.
-4 Der Anspruch kann gekürzt werden, wenn Mitarbeitende eine Krankheit oder einen
-
-Unfall absichtlich oder grobfahrlässig herbeigeführt haben, sich bewusst einer
-aussergewöhnlichen Gefahr ausgesetzt haben oder ein Wagnis eingegangen sind.
-Art. 26
-
-Militär, Zivilschutz und ziviler Ersatzdienst
-
-1 Bei
-
-Arbeitsaussetzung wegen obligatorischem schweizerischem Militär- oder
-Zivilschutzdienst oder wegen des zivilen Ersatzdienstes haben die Dienstpflichtigen
-Anspruch auf Fortzahlung des vollen Lohnes während maximal 25 Arbeitstagen pro
-Kalenderjahr.
-
-2 Übersteigt die Summe der Dienstleistungen 25 Arbeitstage, so reduziert sich der
-
-Lohnanspruch für die Dauer der weiteren Dienstleistung bei Mitarbeitenden mit
-Unterstützungspflicht auf 80 Prozent und bei Mitarbeitenden ohne Unterstützungspflicht auf 60 Prozent des bisherigen Lohnes.
-3 Bei freiwilligen Dienstleistungen wird der Lohn während maximal fünf Arbeits-
-
-tagen bezahlt, solange die Summe der Dienstleistungen im Kalenderjahr 25 Arbeitstage noch nicht erreicht hat.
-
-7
-
-956.121
-
-Finanzmarktaufsicht
-
-4 Übersteigt der Erwerbsersatz die Lohnansprüche, so wird der Lohn im Umfange
-
-des Erwerbsersatzes ausgerichtet.
-Art. 27
-
-Tod von Mitarbeitenden
-
-Beim Tod von Mitarbeitenden erfolgt die Lohnfortzahlung für den laufenden sowie
-für zwei weitere Monate.
-Art. 28
-
-Mutterschaft und Adoption
-
-1 Bei
-
-Arbeitsaussetzung wegen Mutterschaft wird der bisherige Lohn während
-16 Wochen ausgerichtet, wenn am Tag der Niederkunft der zehnte Anstellungsmonat vollendet ist.
-
-2 Bei
-
-einer kürzeren Anstellungsdauer gelten die gesetzlichen Regelungen des
-Erwerbsersatzgesetzes vom 25. September 19525.
-
-3 Auf Wunsch kann die Arbeit im Sinne des vorgezogenen Mutterschaftsurlaubs
-
-maximal zwei Wochen vor der errechneten Niederkunft ausgesetzt werden. Der Rest
-ist unmittelbar nach der Niederkunft zu beziehen.
-4 Bei Aufnahme von Kleinkindern im Alter von unter einem Jahr zur Pflege und
-
-Erziehung zwecks späterer Adoption können Mitarbeitende, die die Kinderbetreuung
-zur Hauptsache übernehmen, nach Vollendung des ersten Dienstjahres die Arbeit
-während zwei Monaten unter Fortzahlung des bisherigen Lohnes aussetzen.
-Art. 29
-
-Ersatzanspruch
+###### Art. 29 Ersatzanspruch
 
 Leistungen von Versicherungen werden an die Lohnfortzahlung angerechnet.
 
-7. Abschnitt: Arbeitszeit und Ferien
-Art. 30
+# 7. Abschnitt: Arbeitszeit und Ferien
 
-Normalarbeitszeit und Zeiterfassung
+###### Art. 30 Normalarbeitszeit und Zeiterfassung
 
-1 Die wöchentliche Normalarbeitszeit für Vollzeitbeschäftigte beträgt 42 Stunden.
-2 Bei Teilzeitbeschäftigung reduziert sich die Normalarbeitszeit entsprechend dem
+<sup>1</sup> Die wöchentliche Normalarbeitszeit für Vollzeitbeschäftigte beträgt 42 Stunden.
 
-Beschäftigungsgrad.
-3 Die Arbeitszeit ist unter Vorbehalt von Artikel 32 zu erfassen.
+<sup>2</sup> Bei Teilzeitbeschäftigung reduziert sich die Normalarbeitszeit entsprechend dem Beschäftigungsgrad.
 
-Art. 31
+<sup>3</sup> Die Arbeitszeit ist unter Vorbehalt von Artikel 32 zu erfassen.
 
-Überstunden
+###### Art. 31 Überstunden
 
-1 Überstunden sind ausserhalb der normalen Arbeit auf Anordnung der FINMA
+<sup>1</sup> Überstunden sind ausserhalb der normalen Arbeit auf Anordnung der FINMA geleistete Arbeitseinsätze. Als Überstunden gelten auch angeordnete Nacht- und Sonntagsarbeit.
 
-geleistete Arbeitseinsätze. Als Überstunden gelten auch angeordnete Nacht- und
-Sonntagsarbeit.
-2 Sie werden in der Regel mit Freizeit von gleicher Dauer kompensiert.
+<sup>2</sup> Sie werden in der Regel mit Freizeit von gleicher Dauer kompensiert.
 
-5
+<sup>3</sup> Können Überstunden ausnahmsweise nicht kompensiert werden, so kann im Einzelfall eine finanzielle Abgeltung vereinbart werden.[^38]
 
-8
+<sup>4</sup> Die Überstundenregelung gilt nicht für Mitarbeitende mit Vertrauensarbeitszeit.
 
-SR 834.1
+###### Art. 32 Vertrauensarbeitszeit
 
-FINMA-Personalverordnung
+<sup>1</sup> Die den obersten beiden Lohnbändern zugeordneten Mitarbeitenden sowie der Direktor oder die Direktorin arbeiten grundsätzlich auf Vertrauensbasis ohne Zeiterfassung (Mitarbeitende mit Vertrauensarbeitszeit).
 
-956.121
+<sup>2</sup> Sie können die über die Normalarbeitszeit nach Artikel 30 Absatz 1 hinaus geleistete Arbeitszeit im Rahmen der Vertrauensarbeitszeit kompensieren. Es besteht kein Anspruch auf finanzielle Abgeltung.
 
-3 Können Überstunden ausnahmsweise nicht kompensiert werden, so kann im Ein-
+###### Art. 33 Ferien und Urlaub
 
-zelfall eine finanzielle Abgeltung vereinbart werden. Diese erfolgt ohne Zuschlag.
-4 Die Überstundenregelung gilt nicht für Mitarbeitende mit Vertrauensarbeitszeit.
+<sup>1</sup> Die Mitarbeitenden der FINMA haben Anspruch auf fünf Wochen Ferien pro Kalenderjahr.
 
-Art. 32
+<sup>2</sup> Vor dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird, und ab dem Kalenderjahr, in dem das 50. Altersjahr vollendet wird, beträgt der Ferienanspruch sechs Wochen.
 
-Vertrauensarbeitszeit
+<sup>3</sup> Die FINMA kann den Mitarbeitenden in begründeten Fällen unter Berücksichtigung der betrieblichen Bedürfnisse bezahlten oder unbezahlten Urlaub gewähren.
 
-1 Die den obersten beiden Lohnbändern zugeordneten Mitarbeitenden sowie der
+# 8. Abschnitt: Berufliche Vorsorge
 
-Direktor oder die Direktorin arbeiten grundsätzlich auf Vertrauensbasis ohne Zeiterfassung (Mitarbeitende mit Vertrauensarbeitszeit).
-2 Sie können die über die Normalarbeitszeit nach Artikel 30 Absatz 1 hinaus geleis-
+###### Art. 34 Pensionskasse
 
-tete Arbeitszeit im Rahmen der Vertrauensarbeitszeit kompensieren. Es besteht kein
-Anspruch auf finanzielle Abgeltung.
-Art. 33
+<sup>1</sup> Die Mitarbeitenden der FINMA sind nach den Bestimmungen des PUBLICA-Gesetzes vom 20. Dezember 2006[^39], des 4*b*. Abschnitts des Bundespersonalgesetzes vom 24. März 2000[^40] und des Vorsorgereglements für die Mitarbeitenden und Rentenbeziehenden des Vorsorgewerks FINMA bei der Pensionskasse des Bundes PUBLICA gegen die Risiken Alter, Tod und Invalidität versichert.
 
-Ferien und Urlaub
+<sup>2</sup> …[^41]
 
-1 Die Mitarbeitenden der FINMA haben Anspruch auf fünf Wochen Ferien pro
+###### Art. 35 Überbrückungsrente
 
-Kalenderjahr.
-2 Vor dem Kalenderjahr, in dem das 20. Altersjahr vollendet wird, und ab dem
+<sup>1</sup>
 
-Kalenderjahr, in dem das 50. Altersjahr vollendet wird, beträgt der Ferienanspruch
-sechs Wochen.
-3 Die FINMA kann den Mitarbeitenden in begründeten Fällen unter Berücksichti-
+Bezieht eine Person eine ganze oder halbe Überbrückungsrente, so übernimmt die FINMA die Hälfte der Kosten zur Finanzierung der effektiv bezogenen Überbrückungsrente, wenn:
 
-gung der betrieblichen Bedürfnisse bezahlten oder unbezahlten Urlaub gewähren.
+- a. die betroffene Person das 62. Altersjahr vollendet hat; und
+- b. das Arbeitsverhältnis vor dem Altersrücktritt mindestens fünf Jahre gedauert hat.
 
-8. Abschnitt: Berufliche Vorsorge
-Art. 34
+<sup>2</sup> Sind die Voraussetzungen nach Absatz 1 nicht gegeben, so beteiligt sich die FINMA an den Kosten zu 25 Prozent.
 
-Pensionskasse
+###### Art. 35a[^42] Zusammensetzung und Organisation des paritätischen Organ des Vorsorgewerks
 
-1 Die Mitarbeitenden der FINMA sind nach den Bestimmungen des PUBLICA-
+<sup>1</sup> Das paritätische Organ des Vorsorgewerks der FINMA setzt sich aus je drei Arbeitgeber- und Arbeitnehmervertreterinnen oder -vertretern zusammen.
 
-Gesetzes vom 20. Dezember 20066, des 4b. Abschnitts des Bundespersonalgesetzes
-vom 24. März 20007 und des Vorsorgereglements für die Mitarbeitenden und Rentenbeziehenden des Vorsorgewerks FINMA bei der Pensionskasse des Bundes
-PUBLICA gegen die Risiken Alter, Tod und Invalidität versichert.
-2 Als versicherbarer Lohn gelten der Basislohn sowie die variable Lohnkomponente
+<sup>2</sup> Zu Mitgliedern des paritätischen Organs dürfen nur fachkundige und zur Wahrnehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Dabei ist auf eine angemessene Vertretung der Geschlechter und der Amtssprachen zu achten.
 
-unter Einschluss der Anpassung an die Teuerung nach Artikel 21. Nicht versichert
-werden Abgeltungen von Überstunden und Lohnnebenleistungen.
-Art. 35
+<sup>3</sup> Das Präsidium besteht aus je einer Vertreterin oder einem Vertreter der Arbeitgeber- und der Arbeitnehmerseite. Das Präsidium wird alle zwei Jahre neu bestimmt, wobei das Amt der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten unter den Vertreterinnen und den Vertretern der Arbeitgeber- und der Arbeitnehmerseite abwechselt.
 
-Überbrückungsrente
+<sup>4</sup> Das paritätische Organ erstellt ein Geschäftsreglement, das insbesondere die Einzelheiten der Organisation und der Aufgaben, die Sitzungen, die Traktanden und die Beschlussfassungen sowie die Kosten regelt.
 
-1 Bezieht eine Person eine ganze oder halbe Überbrückungsrente, so übernimmt die
+###### Art. 35b[^43] Amtsdauer und Wahl
 
-FINMA die Hälfte der Kosten zur Finanzierung der effektiv bezogenen Überbrückungsrente, wenn:
+<sup>1</sup> Die Amtsdauer der Mitglieder des paritätischen Organs beträgt vier Jahre.
 
-6
-7
+<sup>2</sup> Die Arbeitgebervertreterinnen und -vertreter werden von der Geschäftsleitung der FINMA ernannt.
 
-SR 172.222.1
-SR 172.220.1
+<sup>3</sup> Die Arbeitnehmervertreterinnen und -vertreter werden in einem schriftlichen und geheimen Wahlgang mit einfachem Mehr gewählt. Bei Stimmengleichheit entscheidet das Los.
 
-9
+<sup>4</sup> Wahlberechtigt sind alle Mitarbeitenden der FINMA, sofern sie im Vorsorgewerk der FINMA versichert sind.
 
-956.121
+<sup>5</sup> Mitglieder des Verwaltungsrates oder der Geschäftsleitung der FINMA sind als Arbeitnehmervertreterinnen und -vertreter nicht wählbar.
 
-Finanzmarktaufsicht
+###### Art. 35c[^44] Wahlverfahren für Arbeitnehmervertreterinnen und -vertreter
 
-a.
+<sup>1</sup> Die Wahlen werden nicht später als im vierten Quartal des Jahres angesetzt, das einer neuen Amtsperiode vorangeht.
 
-die betroffene Person das 62. Altersjahr vollendet hat; und
+<sup>2</sup> Der Wahltermin wird mindestens sechs Wochen vorher im Intranet bekannt gegeben. Kandidatinnen und Kandidaten haben ihre Bereitschaft bis zwanzig Tage vor dem Wahltermin bekanntzugeben.
 
-b.
+<sup>3</sup> Die Wahl wird ab vier Kandidaturen durchgeführt. Bei drei Kandidaturen erfolgt eine stille Wahl.
 
-das Arbeitsverhältnis vor dem Altersrücktritt mindestens fünf Jahre gedauert
-hat.
+<sup>4</sup> Bei Rücktritten von Arbeitnehmervertreterinnen und -vertretern rücken die nichtgewählten Kandidatinnen und Kandidaten des jeweils letzten Wahlganges nach.
 
-2 Sind
+<sup>5</sup> Das paritätische Organ bestimmt die Einzelheiten des Wahlverfahrens.
 
-die Voraussetzungen nach Absatz 1 nicht gegeben, so beteiligt sich die
-FINMA an den Kosten zu 25 Prozent.
+# 9. Abschnitt: Nebenbeschäftigung und öffentliche Ämter
 
-9. Abschnitt: Nebenbeschäftigung und öffentliche Ämter
-Art. 36
+###### Art. 36 Genehmigungs- und Offenlegungspflicht
 
-Genehmigungs- und Offenlegungspflicht
+<sup>1</sup> Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes bedarf der Genehmigung durch die FINMA.
 
-1 Die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes bedarf der
+<sup>2</sup> Teilzeitbeschäftigten Mitarbeitenden ist eine von der FINMA unabhängige Tätigkeit für Dritte ausserhalb der der FINMA gewidmeten Zeit unter Vorbehalt der Vereinbarkeit mit der Tätigkeit für die FINMA erlaubt. Sie haben der FINMA Art und Umfang der Tätigkeit bekannt zu geben.
 
-Genehmigung durch die FINMA.
-2 Teilzeitbeschäftigten Mitarbeitenden ist eine von der FINMA unabhängige Tätig-
+###### Art. 37 Unvereinbarkeit
 
-keit für Dritte ausserhalb der der FINMA gewidmeten Zeit unter Vorbehalt der
-Vereinbarkeit mit der Tätigkeit für die FINMA erlaubt. Sie haben der FINMA Art
-und Umfang der Tätigkeit bekannt zu geben.
-Art. 37
+Eine Tätigkeit ausserhalb der FINMA sowie die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes sind unvereinbar mit der Anstellung bei der FINMA, wenn dadurch:
 
-Unvereinbarkeit
+- a. das Ansehen der FINMA beeinträchtigt wird;
+- b. ein Interessenskonflikt mit der Tätigkeit bei der FINMA besteht.
 
-Eine Tätigkeit ausserhalb der FINMA sowie die Ausübung einer Nebenbeschäftigung oder eines öffentlichen Amtes sind unvereinbar mit der Anstellung bei der
-FINMA, wenn dadurch:
-a.
+# 10. Abschnitt: Treue- und Verhaltenspflichten
 
-das Ansehen der FINMA beeinträchtigt wird;
+###### Art. 38 Verhaltensgrundsätze
 
-b.
+<sup>1</sup> Die Mitarbeitenden der FINMA verhalten und äussern sich in einer Weise, welche das Ansehen und die Glaubwürdigkeit der FINMA wahrt, und unterlassen alles, was diese gefährden könnte.
 
-ein Interessenskonflikt mit der Tätigkeit bei der FINMA besteht.
+<sup>2</sup> Sie vermeiden Konflikte zwischen eigenen Interessen und solchen der FINMA oder legen diese offen, wenn sie sich nicht vermeiden lassen.
 
-10. Abschnitt: Treue- und Verhaltenspflichten
-Art. 38
+<sup>3</sup> Der Verwaltungsrat erlässt einen Verhaltenskodex.
 
-Verhaltensgrundsätze
+###### Art. 38a[^45] Wechsel zu einem Beaufsichtigten
 
-1 Die Mitarbeitenden der FINMA verhalten und äussern sich in einer Weise, welche
+<sup>1</sup> Wechseln Mitarbeitende der FINMA zu einem Beaufsichtigten, so haben sie bei Vertragsschluss die FINMA zu informieren.
 
-das Ansehen und die Glaubwürdigkeit der FINMA wahrt, und unterlassen alles, was
-diese gefährden könnte.
-2 Sie vermeiden Konflikte zwischen eigenen Interessen und solchen der FINMA
+<sup>2</sup> Die FINMA kann Massnahmen zur Vermeidung von Interessenskonflikten wie Freistellung, Versetzung oder Ausstand treffen.
 
-oder legen diese offen, wenn sie sich nicht vermeiden lassen.
-3 Der Verwaltungsrat erlässt einen Verhaltenskodex.
+<sup>3</sup> Mit Mitarbeitenden, die in einem dauernden Austausch mit Beaufsichtigten stehen, für deren Aufsicht sie direkt verantwortlich sind, muss beim Abschluss des Arbeitsvertrags vereinbart werden, dass sie bis zu einem Jahr nach Beginn der Kündigungsfrist nicht für diese Beaufsichtigten tätig sein dürfen und keine Entschädigung für den Zeitraum nach Ablauf des Arbeitsverhältnisses erhalten.
 
-Art. 39
+<sup>4</sup> Wird die Aufsicht nach Absatz 3 von mehreren Mitarbeitenden ausgeübt, wird die Karenzfrist nur für deren direkten Vorgesetzten vereinbart.
 
-Vergünstigungen
+<sup>5</sup> Die Geschäftsleitung bezeichnet die Funktionen nach den Absätzen 3 und 4.
+
+###### Art. 39 Vergünstigungen
 
 Die Mitarbeitenden dürfen nicht von individuellen Vergünstigungen bei Beaufsichtigten profitieren.
 
-10
+# 11. Abschnitt: Rechtsschutz und Verjährung
 
-FINMA-Personalverordnung
+###### Art. 40 Verfahren
 
-956.121
+<sup>1</sup> Kommt bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande, so erlässt die FINMA eine Verfügung.
 
-11. Abschnitt: Rechtsschutz und Verjährung
-Art. 40
+<sup>2</sup> Die Beschwerde richtet sich nach den allgemeinen Bestimmungen der Bundesrechtspflege.
 
-Verfahren
+###### Art. 41 Verjährung
 
-1 Kommt bei Streitigkeiten aus dem Arbeitsverhältnis keine Einigung zu Stande, so
+Die Verjährung für Forderungen aus dem Arbeitsverhältnis tritt unabhängig vom Zeitpunkt von dessen Beendigung ein:
 
-erlässt die FINMA eine Verfügung.
-2 Die Beschwerde richtet sich nach den allgemeinen Bestimmungen der Bundes-
+- a. nach Ablauf von fünf Jahren ab der Fälligkeit eines Anspruchs im Allgemeinen;
+- b. nach den Bestimmungen des Strafrechts, soweit der Anspruch auf einem Straftatbestand beruht, für den eine längere Verjährungsfrist vorgesehen ist.
 
-rechtspflege.
-Art. 41
+# 12. Abschnitt: Schlussbestimmungen
 
-Verjährung
+###### Art. 42 Übergangsbestimmung Überbrückungsrente
 
-Die Verjährung für Forderungen aus dem Arbeitsverhältnis tritt unabhängig vom
-Zeitpunkt von dessen Beendigung ein:
-a.
+Während einer Übergangsfrist von fünf Jahren nach dem vollständigen Inkrafttreten des PUBLICA-Gesetzes vom 20. Dezember 2006[^46] übernimmt die FINMA die Hälfte der Kosten zur Finanzierung der Überbrückungsrente nach Artikel 35 ab dem vollendeten 60. Altersjahr und unabhängig von der Dauer des Arbeitsverhältnisses.
 
-nach Ablauf von fünf Jahren ab der Fälligkeit eines Anspruchs im Allgemeinen;
+###### Art. 42a[^47] Übergangsbestimmungen zur Änderung vom 25. Februar 2015
 
-b.
+<sup>1</sup> Für Anstellungsverhältnisse, bei denen die Probezeit im Zeitpunkt des Inkrafttretens der Änderung vom 25. Februar 2015 läuft, gilt das bisherige Recht.
 
-nach den Bestimmungen des Strafrechts, soweit der Anspruch auf einem
-Straftatbestand beruht, für den eine längere Verjährungsfrist vorgesehen ist.
+<sup>2</sup> Für Arbeitsverhinderungen wegen Krankheit oder Unfall, die im Zeitpunkt des Inkrafttretens der Änderung vom 25. Februar 2015 bestehen oder bestanden haben, gelten die Bestimmungen von Artikel 15 Absatz 2 Buchstaben b und c, Absätze 3 und 4 sowie Artikel 25 des neuen Rechts.
 
-12. Abschnitt: Schlussbestimmungen
-Art. 42
-
-Übergangsbestimmung Überbrückungsrente
-
-Während einer Übergangsfrist von fünf Jahren nach dem vollständigen Inkrafttreten
-des PUBLICA-Gesetzes vom 20. Dezember 20068 übernimmt die FINMA die
-Hälfte der Kosten zur Finanzierung der Überbrückungsrente nach Artikel 35 ab dem
-vollendeten 60. Altersjahr und unabhängig von der Dauer des Arbeitsverhältnisses.
-Art. 43
-
-Inkrafttreten
+###### Art. 43 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-8
-
-SR 172.222.1
-
-11
-
-956.121
-
-12
-
-Finanzmarktaufsicht
+[^1]: SR 956.1
+[^2]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^3]: SR 220
+[^4]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^5]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^6]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^7]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^8]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^9]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^10]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^11]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^12]: SR 831.10
+[^13]: SR 151.1
+[^14]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^15]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^16]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^17]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^18]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^19]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^20]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^21]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^22]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^23]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^24]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^25]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^26]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^27]: Aufgehoben durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und mit Wirkung seit 1. Juli 2015 (AS 2015 2035).
+[^28]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^29]: Aufgehoben durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und mit Wirkung seit 1. Juli 2015 (AS 2015 2035).
+[^30]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^31]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^32]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^33]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^34]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^35]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^36]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^37]: Aufgehoben durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und mit Wirkung seit 1. Juli 2015 (AS 2015 2035).
+[^38]: Fassung gemäss Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^39]: SR 172.222.1
+[^40]: SR 172.220.1
+[^41]: Aufgehoben durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und mit Wirkung seit 1. Juli 2015 (AS 2015 2035).
+[^42]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^43]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^44]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^45]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
+[^46]: SR 172.222.1
+[^47]: Eingefügt durch Ziff. I der V der FINMA vom 25. Febr. 2015, vom BR genehmigt am 13. Mai 2015 und in Kraft seit 1. Juli 2015 (AS 2015 2035).
