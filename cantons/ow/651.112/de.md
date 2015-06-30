@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.112"
 title: "Ausführungsbestimmungen über die Jagdbann-, Wildschutz- und Sondergebiete"
 lang: "de"
-version: "2014-07-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/651.112/versions/866/show_as_json"
+version: "2015-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/651.112/versions/973/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13000"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Jagdbann-, Wildschutz- und Sondergebiete
 
-vom 21.05.1991 (Stand 01.07.2014)
+vom 21.05.1991 (Stand 01.07.2015)
 
 Der Regierungsrat des Kantons Obwalden,
 
@@ -38,7 +38,7 @@ beschliesst:
 - c. Giswilerstock: Von der Panoramastrasse bei Einmündung des Brosmattsträssli diesem entlang über Brosmatt bis Mittlist-Fluonalp (P. 1582), von hier gegen Rüebenhütten (P. 1587), dann in südlicher Richtung zu den Hochspannungsmasten (Dundelegg), westwärts der Gemeindegrenze folgend bis Mändli (P. 2063), von da dem Grat entlang nach der Chringen (P. 1915), von der Chringen abwärts der Hochspannungsleitung folgend bis zum Jänzimattsträssli, diesem und der Panoramastrasse entlang bis zur Einmündung des Brosmattsträssli.
 - d. \* Sachsler Dorfbach: In 1000 m ü.M. vom Sachsler Dorfbach ausgehend der Wolflisbergstrasse folgend über Unterholz, entlang der neuen Müllerenschwandstrasse bis zum Selibach, dem Selibach nach bis zu dessen Ausgang, von da auf den Grat und allem Grat entlang bis Büeldössli, Stockalp (P. 2028.8), Stuckli (P. 1800), in Burgletsflue dem Waldrand entlang bis zur Erschliessungsstrasse, dieser folgend bis zur Riederbergstrasse und darauf zum Sachsler Dorfbach, von da dem Bach entlang bis zur Wolflisbergstrasse, dieser entlang bis zum Ausgangspunkt Sachsler Dorfbach.
 - e. Ranft: Vom Hotel Paxmontana in gerader östlicher Linie der Starkstromleitung EWO folgend über die Grosse Melchaa bis in die Strasse Kerns-St. Niklausen-Melchtal, dieser Strasse in südlicher Richtung entlang bis zur Starkstromleitung EWO, die die Strasse von Engiberg Richtung Flüeli überquert, der Starkstromleitung in westlicher Richtung folgend über die Grosse Melchaa bis in die Strasse Flüeli-Melchtal und der Strasse in nördlicher Richtung entlang bis zum Hotel Paxmontana.
-- f. Wasserwild-Schongebiet Sarnersee-Nord: Die Jagd auf Wasserwild ist unterhalb (nördlich) der durch Bojen und Uferzeichen markierten Wasserlinie Seehof, Sachseln, bis Bruder-Klausen-Hof, Wilen, auf der Wasserfläche und am angrenzenden Ufer bis zu einer Landtiefe von 50 m verboten.
+- f. \* Wasserwild-Schongebiete Sarnersee-Nord und Sarneraa: Die Jagd auf Wasserwild ist unterhalb (nördlich) der durch Bojen und Uferzeichen markierten Wasserlinie Seehof, Sachseln, bis Bruder-Klausen-Hof, Wilen, auf der Wasserfläche und am angrenzenden Ufer bis zu einer Landtiefe von 50 m sowie in einem beidseitig 10 m breiten Uferstreifen entlang der Sarneraa zwischen Sarnersee-Nord und Wichelsee verboten.
 - g. Eugenisee Engelberg: Die Jagd auf Wasserwild ist auf dem ganzen Eugenisee in Engelberg und am angrenzenden Ufer bis zu einer Landtiefe von 50 m verboten.
 - h. \* Hanenried, Sachseln: Das Gebiet ist abgegrenzt durch den Seeweg, über den Radweg entlang der Schwerzbachstrasse, Zufahrt zur Liegenschaft Ried (Ried 2), Verbindungslinie zum östlichen Siedlungsrand am Seeufer (Ried Ost 55), ab dort Begrenzungslinie mit Uferabstand 50 Meter bis zum Bootssteg Zollhaus und zum Seeweg.
 
@@ -73,7 +73,8 @@ geändert durch
 - Nachtrag vom 29. Mai 2007, in Kraft seit 1. Juli 2007 (OGS 2007, 30),
 - Nachtrag vom 2. Juni 2009, in Kraft seit 1. Juli 2009 (OGS 2009, 30),
 - Nachtrag vom 7. Juni 2011, in Kraft seit 1. Juli 2011 (OGS 2011, 34),
-- Nachtrag vom 26. Mai 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 26)
+- Nachtrag vom 26. Mai 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 26),
+- Nachtrag vom 2. Juni 2015, in Kraft seit 1. Juli 2015 (OGS 2015, 33)
 
 OGS 1991, 62 / ABl 1991, 582
 
@@ -95,6 +96,7 @@ OGS 1991, 62 / ABl 1991, 582
 | 02.06.2009 | 01.07.2009 | Art. 4 Abs. 1, a. | geändert | OGS 2009, 30 |
 | 07.06.2011 | 01.07.2011 | Art. 2 Abs. 1, h. | eingefügt | OGS 2011, 34 |
 | 26.05.2014 | 01.07.2014 | Art. 1 Abs. 1, c. | eingefügt | OGS 2014, 26 |
+| 02.06.2015 | 01.07.2015 | Art. 2 Abs. 1, f. | geändert | OGS 2015, 33 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -106,6 +108,7 @@ OGS 1991, 62 / ABl 1991, 582
 | Art. 2 Abs. 1, a. | 27.05.2002 | 01.07.2002 | geändert | OGS 2002, 22 |
 | Art. 2 Abs. 1, d. | 09.06.1992 | 01.07.1992 | geändert | OGS 1993, 35 |
 | Art. 2 Abs. 1, d. | 27.05.2002 | 01.07.2002 | geändert | OGS 2002, 22 |
+| Art. 2 Abs. 1, f. | 02.06.2015 | 01.07.2015 | geändert | OGS 2015, 33 |
 | Art. 2 Abs. 1, h. | 07.06.2011 | 01.07.2011 | eingefügt | OGS 2011, 34 |
 | Art. 4 | 25.05.1999 | 01.07.1999 | totalrevidiert | OGS 1999, 79 |
 | Art. 4 | 03.06.2003 | 01.07.2003 | totalrevidiert | OGS 2003, 22 |
