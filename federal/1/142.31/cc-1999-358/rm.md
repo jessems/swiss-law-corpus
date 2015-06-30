@@ -4,8 +4,8 @@ sr: "142.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 lang: "rm"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20140201/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20140201-rm-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150701-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,6 +20,7 @@ Lescha d’asil
 dals 26 da zercladur 1998 (versiun dal 1. da favrer 2014)
 
 Attenziun: Las midadas per il 1.7.2015 n’èn betg anc integradas
+Attenziun: Las midadas per il 20.7.2015 n’èn betg anc integradas
 Attenziun: Las midadas per il 29.9.2015 n’èn betg anc integradas
 
 L’Assamblea federala da la Confederaziun svizra,
@@ -57,7 +58,6 @@ Noziun «fugitiv»
 1 Fugitivs èn persunas ch’èn exponidas a dischavantatgs serius u che han ina tema
 
 motivada da vegnir exponids a tals dischavantatgs en lur patria u en quel pajais, nua
-
 CULF 1999 2262
 1
 CS 101
