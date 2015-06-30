@@ -1,72 +1,72 @@
 ---
 jurisdiction: "SZ"
 number: "142.211"
-title: "Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat"
+title: "Regierungsratsbeschluss über die Verteilung der Kantonsratssitze auf die Gemeinden"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/82806/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/82810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16777"
 format: "pdf-layout"
 ---
 
-# Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat[^1]
+# Regierungsratsbeschluss über die Verteilung der Kantonsratssitze auf die Gemeinden[^1]
 
-(Vom 6. September 2011)
+(Vom 16. Juni 2015)
 
 Der Regierungsrat des Kantons Schwyz,
 
-in Vollzug des § 26 der Kantonsverfassung (Fassung gemäss Kantonsratsbeschluss vom 26. April 1963),[^2] gestützt auf die Ergebnisse der eidgenössischen Volkszählung 2010,
+gestützt auf § 2 Abs. 3 des Kantonsratswahlgesetzes vom 17. Dezember 2014,[^2]
 
 beschliesst:
 
 ###### § 1 Sitzverteilung
 
-Die 100 Abgeordneten des Kantonsrates werden bei einem Teilungsquotienten von 1460 (Wohnbevölkerung 146 730 abgerundet auf das nächste Tausend : 100) auf die Gemeinden wie folgt verteilt:
+Die 100 Sitze des Kantonsrates werden auf die Gemeinden (Wahlkreise) wie folgt verteilt:
 
-| Gemeinde | Wohnbevölkerung Mandate | 1. Verteilung Rest | 2. Vert. | 3. Vert. | total Mandate Mandate Mandate |
+| Gemeinde | Wohnbevölkerung- verteilung verteilung Ende 2014 | Vorweg-Sitze | Haupt-Sitze | Restverteilung Sitze | Total Sitze |
 |---|---|---|---|---|---|
-| Schwyz | 14 423 | 9 1283 | - | 1 | 10 |
-| Arth | 10 699 | 7 479 | - | - | 7 |
-| Ingenbohl | 8411 | 5 1111 | - | 1 | 6 |
-| Muotathal | 3561 | 2 641 | - | - | 2 |
-| Steinen | 3182 | 2 262 | - | - | 2 |
-| Sattel | 1781 | 1 321 | - | - | 1 |
-| Rothenthurm | 2143 | 1 683 | - | - | 1 |
-| Oberiberg | 812 | 0 | 1 | - | 1 |
-| Unteriberg | 2305 | 1 845 | - | - | 1 |
-| Lauerz | 1055 | 0 | 1 | - | 1 |
-| Steinerberg | 864 | 0 | 1 | - | 1 |
-| Morschach | 1033 | 0 | 1 | - | 1 |
-| Alpthal | 563 | 0 | 1 | - | 1 |
-| Illgau | 789 | 0 | 1 | - | 1 |
-| Riemenstalden | 87 | 0 | 1 | - | 1 |
-| Gersau | 2094 | 1 634 | - | - | 1 |
-| Lachen | 7850 | 5 550 | - | - | 5 |
-| Altendorf | 6036 | 4 196 | - | - | 4 |
-| Galgenen | 4652 | 3 272 | - | - | 3 |
-| Vorderthal | 1025 | 0 | 1 | - | 1 |
-| Innerthal | 199 | 0 | 1 | - | 1 |
-| Schübelbach | 8457 | 5 1157 | - | 1 | 6 |
-| Tuggen | 2980 | 2 60 | - | - | 2 |
-| Wangen | 4650 | 3 270 | - | - | 3 |
-| Reichenburg | 3134 | 2 214 | - | - | 2 |
-| Einsiedeln | 14 385 | 9 1245 | - | 1 | 10 |
-| Küssnacht | 12 224 | 8 544 | - | - | 8 |
-| Wollerau | 6916 | 4 1076 | - | - | 4 |
-| Freienbach | 15 647 | 10 1047 | - | - | 10 |
-| Feusisberg | 4773 146 730 | 3 393 87 | - 9 | - 4 | 3 100 |
+| Schwyz | 14 802 | 0 | 9 | 0 | 9 |
+| Arth | 11 248 | 0 | 7 | 0 | 7 |
+| Ingenbohl | 8 631 | 0 | 5 | 1 | 6 |
+| Muotathal | 3 469 | 0 | 2 | 0 | 2 |
+| Steinen | 3 286 | 0 | 2 | 0 | 2 |
+| Sattel | 1 872 | 0 | 1 | 0 | 1 |
+| Rothenthurm | 2 284 | 0 | 1 | 1 | 2 |
+| Oberiberg | 886 | 1 | 0 | 0 | 1 |
+| Unteriberg | 2 316 | 0 | 1 | 1 | 2 |
+| Lauerz | 1 075 | 1 | 0 | 0 | 1 |
+| Steinerberg | 907 | 1 | 0 | 0 | 1 |
+| Morschach | 1 124 | 1 | 0 | 0 | 1 |
+| Alpthal | 600 | 1 | 0 | 0 | 1 |
+| Illgau | 785 | 1 | 0 | 0 | 1 |
+| Riemenstalden | 91 | 1 | 0 | 0 | 1 |
+| Gersau | 2 201 | 0 | 1 | 0 | 1 |
+| Lachen | 8 196 | 0 | 5 | 0 | 5 |
+| Altendorf | 6 630 | 0 | 4 | 0 | 4 |
+| Galgenen | 5 076 | 0 | 3 | 0 | 3 |
+| Vorderthal | 1 028 | 1 | 0 | 0 | 1 |
+| Innerthal | 190 | 1 | 0 | 0 | 1 |
+| Schübelbach | 8 839 | 0 | 5 | 1 | 6 |
+| Tuggen | 3 206 | 0 | 2 | 0 | 2 |
+| Wangen | 4 795 | 0 | 2 | 1 | 3 |
+| Reichenburg | 3 403 | 0 | 2 | 0 | 2 |
+| Einsiedeln | 14 897 | 0 | 9 | 0 | 9 |
+| Küssnacht | 12 377 | 0 | 7 | 1 | 8 |
+| Wollerau | 6 969 | 0 | 4 | 0 | 4 |
+| Freienbach | 16 059 | 0 | 10 | 0 | 10 |
+| Feusisberg | 4 949 | 0 | 3 | 0 | 3 |
+| Total | 152 191 | 9 | 85 | 6 | 100 |
 
 ###### § 2 Aufhebung bisherigen Rechts
 
-Der Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat vom 13. August 2002[^3] wird aufgehoben.
+Der Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat vom 6. September 2011[^3] wird aufgehoben.
 
 ###### § 3 Veröffentlichung und Inkrafttreten
 
 <sup>1</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Er wird auf den 1. September 2011[^4] in Kraft gesetzt und tritt bei den Erneuerungswahlen des Kantonsrates im Frühjahr 2012 erstmals in Wirksamkeit.
+<sup>2</sup> Er wird auf den 1. Juli 2015 in Kraft gesetzt und tritt bei den Erneuerungswahlen des Kantonsrates im Frühjahr 2016 erstmals in Wirksamkeit.
 
-[^1]: GS 23-11.
-[^2]: SRSZ 100.000.
-[^3]: GS 20-260.
-[^4]: Abl 2011 1835.
+[^1]: GS 24-35.
+[^2]: SRSZ 120.200.
+[^3]: GS 23-11.
