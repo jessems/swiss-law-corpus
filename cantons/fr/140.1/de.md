@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.1"
 title: "Gesetz über die Gemeinden"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/24318/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/24319/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5456"
 format: "pdf"
 ---
@@ -365,43 +365,46 @@ beschliesst.
 4 Die Beschlüsse werden mit der Mehrheit der Stimmen gefasst, wobei die
 Enthaltungen, die leeren und die ungültigen Stimmzettel nicht gezählt
 werden. Bei Stimmengleichheit gibt der Vorsitzende den Stichentscheid.
-Art. 19
-
-b) Wahlen
-
-1 Die Wahlen erfolgen durch Listenwahl.
 
 7
 
 Gemeinden – G
 
+Art. 19
+
 140.1
 
-1bis Wurde keine Liste eingereicht, so wird individuell durch Handaufheben
+b) Wahl
 
-gewählt. Ein Fünftel der anwesenden Aktivbürger kann beschliessen, eine
-geheime Wahl durchzuführen.
-2 Bei der Wahl entscheidet die absolute Mehrheit der gültigen Stimmzettel,
-wobei die Enthaltungen und die leeren Stimmzettel nicht gezählt werden.
-Im zweiten Wahlgang genügt das relative Mehr. Bei Stimmengleichheit
-nimmt der Vorsitzende die Entscheidung durch das Los vor.
-3…
-4…
+1 Die Wahlen erfolgen durch Listenwahl und nach dem absoluten Mehr der
+
+gültigen Stimmzettel im ersten Wahlgang und nach dem relativen Mehr im
+zweiten Wahlgang; Absatz 2 bleibt vorbehalten. Bei Stimmengleichheit
+entscheidet der Vorsitzende durch das Los.
+2 Ist die Anzahl der Kandidaten gleich hoch oder tiefer als die Zahl der zu
+besetzenden Sitze, so werden alle Kandidaten in stiller Wahl gewählt, es sei
+denn, die Organisation einer Listenwahl gemäss Absatz 1 wird von einem
+Fünftel der anwesenden Aktivbürger verlangt.
+3 Das Ausführungsreglement regelt die Modalitäten im Einzelnen.
 Art. 20
-
 Rückkommen
-
 Nur der Gemeinderat kann der Gemeindeversammlung beantragen, ein
 Geschäft erneut zu behandeln, über das sie vor weniger als drei Jahren
 befunden hat.
 Art. 21
+
 Ausstand
+
 1 Ein Mitglied der Versammlung muss in den unter Artikel 65 Absatz 1
+
 dieses Gesetzes vorgesehenen Fällen in den Ausstand treten.
 2 Bei Verletzung der Ausstandspflicht ist der Beschluss anfechtbar.
 Art. 22
+
 Protokoll
+
 1 Über die Verhandlungen der Gemeindeversammlung wird ein Protokoll
+
 geführt.
 2 Dieses erwähnt namentlich die Zahl der anwesenden Aktivbürger, die
 Anträge, die Beschlüsse und die Ergebnisse jeder Abstimmung oder Wahl;
@@ -411,18 +414,14 @@ Vorsitzenden und vom Schreiber unterzeichnet.
 Gemeindeversammlung zur Genehmigung vorzulegen; Artikel 103bis ist
 jedoch anwendbar, sobald es abgefasst ist.
 Art. 23
-
 Aufrechterhaltung der Ordnung
-
 1 Wer als Mitglied der Gemeindeversammlung den Anstand verletzt, wird
-
 vom Vorsitzenden zur Ordnung aufgerufen. Fährt er in der Störung der
 Versammlung fort, heisst ihn der Vorsitzende, den Saal zu verlassen.
 2 Wird die Versammlung von Dritten gestört, kann der Vorsitzende deren
 Ausweisung anordnen.
 3 Kann die Ordnung nicht wiederhergestellt werden, so hebt der
 Vorsitzende die Versammlung auf.
-
 8
 
 Gemeinden – G
@@ -462,9 +461,7 @@ Gemeindeversammlung durch einen Generalrat ersetzen.
 2 Die freiwillige Einführung des Generalrates wird durch eine
 Urnenabstimmung beschlossen, die von der Gemeindeversammlung, vom
 Gemeinderat oder von einem Zehntel der Aktivbürger verlangt werden
-kann. Die Bestimmungen des Gesetzes über die Ausübung der politischen
-Rechte in Bezug auf die Initiative auf Gemeindeebene sind mit Ausnahme
-der Bestimmungen über ihre Weiterleitung und Gültigerklärung anwendbar.
+kann. Der Staatsrat regelt das Verfahren.
 2bis Das Gesuch um freiwillige Einführung nennt die Zahl der Generalräte
 innerhalb der Grenzen von Artikel 27.
 3 Der Generalrat wird auf den Zeitpunkt der Gesamterneuerung der
@@ -473,8 +470,11 @@ des Generalrats kann jedoch nur dann erfolgen, wenn die Abstimmung
 mindestens 6 Monate vor der Gesamterneuerung der Gemeindebehörden
 stattgefunden hat.
 Art. 27
+
 Bestand
+
 1 Der Generalrat besteht aus:
+
 a) dreissig
 Mitgliedern
 in
@@ -486,17 +486,16 @@ zweitausendfünfhundert Einwohnern;
 b) fünfzig Mitgliedern in Gemeinden mit zweitausendfünfhundert bis zu
 zehntausend Einwohnern;
 c) achtzig Mitgliedern in Gemeinden mit über zehntausend Einwohnern.
+2 Die Gemeinden können die Zahl der Generalräte in Abweichung von
+Absatz 1 auf 30 bis 80 Mitglieder festlegen.
 9
 
 Gemeinden – G
 
 140.1
 
-2 Die
-
-Gemeinden können die Zahl der Generalräte in Abweichung von
-Absatz 1 auf 30 bis 80 Mitglieder festlegen.
 3 Jede Änderung der Zahl der Generalräte, die vom Generalrat beschlossen
+
 oder durch eine Initiative beantragt wurde, kann nur erfolgen, wenn der
 Beschluss oder die Initiative mindestens 6 Monate vor der
 Gesamterneuerung der Gemeindebehörden in Kraft getreten, bzw. in der
@@ -505,12 +504,8 @@ Volksabstimmung angenommen worden ist.
 Generalräte müssen dem Oberamtmann und dem Amt für Gemeinden
 mitgeteilt werden.
 Art. 28
-
 Wählbarkeit und Unvereinbarkeit
-
-1
-
-Für die Wählbarkeit in den Generalrat gelten die Bestimmungen des
+1 Für die Wählbarkeit in den Generalrat gelten die Bestimmungen des
 Gesetzes über die Ausübung der politischen Rechte.
 2 Das Gemeindepersonal, das seine Tätigkeit zu 50 % oder mehr ausübt,
 sowie die Mitglieder des Gemeinderates, der Gemeindeschreiber und der
@@ -526,10 +521,15 @@ ein
 allgemeinverbindliches Reglement mit strengeren Unvereinbarkeitsregeln
 erlassen.
 Art. 29
+
 Wahl
+
 1 Der Generalrat wird gemäss den Bestimmungen des Gesetzes über die
+
 Ausübung der politischen Rechte an der Urne gewählt.
+
 2 Die Amtsdauer beträgt fünf Jahre. Nach Vakanzen läuft die Amtsdauer
+
 der neueingetretenen Ratsmitglieder mit der Legislaturperiode ab.
 3 Die Gesamterneuerung des Generalrates findet am gleichen Datum wie
 diejenige des Gemeinderates statt.
@@ -546,17 +546,17 @@ Rechte des Volkes zu achten und die Pflichten meines Amtes
 gewissenhaft zu erfüllen, so wahr mir Gott helfe.»
 3 Für Generalratsmitglieder, die anstelle des Eides ein feierliches Gelübde
 ablegen, lautet die Formel wie folgt:
+«Ich verspreche auf meine Ehre und mein Gewissen, die Verfassung
+und die Gesetze treu zu befolgen, die Rechte des Volkes zu achten und
+die Pflichten meines Amtes gewissenhaft zu erfüllen.»
 
 10
 
 Gemeinden – G
 
-140.1
-
-«Ich verspreche auf meine Ehre und mein Gewissen, die Verfassung
-und die Gesetze treu zu befolgen, die Rechte des Volkes zu achten und
-die Pflichten meines Amtes gewissenhaft zu erfüllen.»
 Art. 30
+
+140.1
 
 Konstituierende Sitzung
 
@@ -602,6 +602,8 @@ b) Stimmenzähler
 Die Stimmenzähler und ihre Ersatzleute werden für die Dauer der
 Legislaturperiode gewählt. Bei dieser Wahl sind die im Generalrat
 vertretenen Parteien und Wählergruppen angemessen zu berücksichtigen.
+2 Die Stimmenzähler erstellen eine Präsenzliste, besorgen die Austeilung
+und Einsammlung der Stimmzettel und zählen die Stimmen.
 
 11
 
@@ -609,9 +611,6 @@ vertretenen Parteien und Wählergruppen angemessen zu berücksichtigen.
 
 Gemeinden – G
 
-2 Die Stimmenzähler erstellen eine Präsenzliste, besorgen die Austeilung
-
-und Einsammlung der Stimmzettel und zählen die Stimmen.
 Art. 34
 
 c) Büro
@@ -653,12 +652,12 @@ e) Kommissionen
 
 1 Der Generalrat hat eine Finanzkommission gemäss Artikel 96.
 1bis Der Generalrat kann auf Antrag des Gemeinderates, seines Büros oder
+
 eines seiner Mitglieder für die Dauer der Legislaturperiode weitere
 Kommissionen einsetzen.
 2 Zur vorgängigen Prüfung wichtiger Vorlagen können der Generalrat oder
 sein Büro besondere Kommissionen einsetzen, die nach Erfüllung ihrer
 Aufgabe aufgelöst werden.
-
 Art. 37
 
 Sitzungen
@@ -668,15 +667,14 @@ Verlauf der ersten fünf Monate, um den Rechenschaftsbericht zu beraten
 und die Rechnung des Vorjahres zu genehmigen, sowie einmal vor Ende
 des Jahres, namentlich zur Beschlussfassung über den Voranschlag für das
 folgende Jahr.
+2 Der Generalrat ist innert dreissig Tagen zu versammeln:
+a) wenn der Gemeinderat darum ersucht;
 12
 
 Gemeinden – G
 
 140.1
 
-2 Der Generalrat ist innert dreissig Tagen zu versammeln:
-
-a) wenn der Gemeinderat darum ersucht;
 b) wenn ein Fünftel der Mitglieder es schriftlich verlangt, um Geschäfte
 zu behandeln, die in der Zuständigkeit des Generalrates liegen.
 Art. 38
@@ -726,6 +724,8 @@ Gemeinderat vorgetragen.
 2 Die anwesenden Generalräte können zu den in Beratung stehenden
 Gegenständen andere Anträge stellen. Die gleiche Befugnis steht im
 Rahmen ihrer Aufgaben den Kommissionen zu. Änderungsanträge zu
+Bestimmungen von allgemeinverbindlichen Reglementen werden
+schriftlich vorgebracht.
 
 13
 
@@ -733,17 +733,17 @@ Gemeinden – G
 
 140.1
 
-Bestimmungen von allgemeinverbindlichen Reglementen werden
-schriftlich vorgebracht.
-3 Jedes Ratsmitglied kann dem Generalrat mit einem Ordnungsantrag
+3
+
+Jedes Ratsmitglied kann dem Generalrat mit einem Ordnungsantrag
 vorschlagen, den Verlauf der Beratungen zu ändern.
 4 Der Wortlaut der Anträge und der Fragen sowie der Antworten, welche
 darauf gegeben werden, wird ins Protokoll aufgenommen.
 Art. 43
-…
 
 Verschiedenes
 
+…
 Art. 44
 
 Beschlussfassung
@@ -751,23 +751,27 @@ a) Quorum
 Der Generalrat ist nur beschlussfähig, wenn die Mehrheit seiner Mitglieder
 anwesend ist.
 Art. 45
-…
 
 b) Abstimmung
 
+…
 Art. 46
 
 c) Wahlen
 
-1 Die Wahlen erfolgen als Listenwahl.
-2
+1 Die Wahlen erfolgen durch Listenwahl und nach dem absoluten Mehr der
 
-Bei diesen Wahlen sind die im Generalrat vertretenen Parteien und
+gültigen Stimmzettel im ersten Wahlgang und nach dem relativen Mehr im
+zweiten Wahlgang; Absatz 1bis bleibt vorbehalten. Bei Stimmengleichheit
+entscheidet der Vorsitzende durch das Los.
+1bis Ist die Anzahl der Kandidaten gleich hoch oder tiefer als die Zahl der zu
+besetzenden Sitze, so werden alle Kandidaten in stiller Wahl gewählt, es sei
+denn, die Organisation einer Listenwahl gemäss Absatz 1 wird von einem
+Fünftel der anwesenden Mitglieder verlangt.
+2 Bei diesen Wahlen sind die im Generalrat vertretenen Parteien und
 Gruppen angemessen zu berücksichtigen.
 3 Das Ausführungsreglement ordnet das Wahlverfahren.
-4 Die Bestimmungen des Gesetzes über die Ausübung der politischen
-Rechte in Bezug auf die Zusammensetzung des Wahlbüros gelten
-sinngemäss.
+4…
 Art. 47–51
 ...
 Art. 51bis Weitere Vorschriften
@@ -778,7 +782,6 @@ Abstimmungen (Art. 18 Abs. 1, 2, und 4), das Rückkommen (Art. 20), den
 Ausstand (Art. 21), das Protokoll (Art. 22), die Aufrechterhaltung der
 Ordnung (Art. 23) und der Verweis auf das Ausführungsreglement (Art. 24)
 finden auch auf den Generalrat Anwendung.
-
 14
 
 Gemeinden – G
@@ -796,22 +799,18 @@ c) die Gründung eines Gemeindeverbandes oder den Beitritt zu einem
 solchen Verband;
 d) …
 e) die Änderung der Zahl der Generalräte.
-2 Die Initiative muss schriftlich eingereicht werden. Sie kann bei einem
-allgemeinverbindlichen Reglement nach Absatz 1 Buchstabe b die Form
-einer allgemeinen Anregung oder eines vollständig ausgearbeiteten
-Entwurfs annehmen. Die Initiativen nach Absatz 1 Bst. a und c werden als
-allgemeine Anregungen betrachtet.
+2 Die Initiative muss schriftlich eingereicht werden. Wenn sie Absatz 1 Bst.
+b und e betrifft, kann sie die Form einer allgemeinen Anregung oder eines
+vollständig ausgearbeiteten Entwurfs annehmen. Die Initiativen nach
+Absatz 1 Bst. a und c werden als allgemeine Anregungen betrachtet.
 3 Das Verfahren richtet sich nach dem Gesetz über die Ausübung der
 politischen Rechte.
 4 Die Initiative zu einem Gemeindezusammenschluss ist in den Artikeln
 133a ff. geregelt.
 
 Art. 52
-
 Fakultatives Referendum
-
 1 Beschlüsse des Generalrates betreffend:
-
 a) eine Ausgabe, die nicht in einem Rechnungsjahr gedeckt werden kann,
 oder eine Bürgschaft, die eine solche Ausgabe nach sich ziehen könnte;
 b) eine Steuer, eine andere öffentliche Abgabe, oder eine
@@ -824,31 +823,24 @@ f) die Zahl der Generalräte;
 g) die Zahl der Gemeinderäte;
 unterliegen dem Referendum, wenn ein Zehntel der Aktivbürger der
 Gemeinde es schriftlich verlangt.
-
+2 Das Verfahren richtet sich nach dem Gesetz über die Ausübung der
+politischen Rechte.
 15
 
 Gemeinden – G
 
 140.1
 
-2
-
-Das Verfahren richtet sich nach dem Gesetz über die Ausübung der
-politischen Rechte.
 3 Gegen einen negativen Entscheid gibt es kein Referendum.
+
 Art. 53
-
 Aufhebung des Generalrates
-
-1
-
-In den Gemeinden mit mehr als sechshundert Einwohnern, die einen
+1 In den Gemeinden mit mehr als sechshundert Einwohnern, die einen
 Generalrat haben, mit Ausnahme der Gemeinden nach Artikel 25 Absatz 1,
 kann der Generalrat durch die Gemeindeversammlung ersetzt werden. Die
 Aufhebung des Generalrates wird durch eine Urnenabstimmung
 beschlossen, die von einem Zehntel der Aktivbürger verlangt werden kann.
-Die Bestimmungen des Gesetzes über die Ausübung der politischen Rechte
-in Bezug auf die Initiative auf Gemeindeebene gelten sinngemäss.
+Der Staatsrat regelt das Verfahren.
 2 Beträgt die zivilrechtliche Bevölkerung weniger als sechshundert
 Einwohner, so muss der Generalrat durch die Gemeindeversammlung
 ersetzt werden.
@@ -856,8 +848,11 @@ ersetzt werden.
 wirksam.
 4. Gemeinderat
 Art. 54
+
 Bestand
+
 1 Der Gemeinderat besteht aus:
+
 a) fünf Mitgliedern in Gemeinden mit weniger als sechshundert
 Einwohnern;
 b) sieben Mitgliedern in Gemeinden mit sechshundert bis zu
@@ -874,18 +869,17 @@ vor der Gesamterneuerung der Gemeindebehörden in Kraft treten muss.
 4 Bei einem Gemeindezusammenschluss kann die Fusionsvereinbarung die
 Zahl der Gemeinderäte der neuen Gemeinde enthalten. Bei einer Änderung
 der Zahl der Gemeinderäte muss der entsprechende Beschluss mindestens
-
-16
-
-Gemeinden – G
-
-140.1
-
 sechs Monate vor der Gesamterneuerung der Gemeindebehörden in Kraft
 treten.
 5 Die Beschlüsse über die Zahl der Gemeinderäte müssen dem
 Oberamtmann und dem Amt für Gemeinden mitgeteilt werden.
+16
+
+Gemeinden – G
+
 Art. 55
+
+140.1
 
 Wählbarkeit und Unvereinbarkeit
 
@@ -924,16 +918,9 @@ der neueingetretenen Ratsmitglieder mit der Legislaturperiode ab.
 gleichen Datum statt (Gesamterneuerungswahlen).
 4 Die besonderen Bestimmungen über die Gemeindezusammenschlüsse
 bleiben vorbehalten.
-
-17
-
-Gemeinden – G
-
 Art. 57
 
-140.1
-
-Vereidigung
+Vereidigung und Amtsantritt
 
 1
 
@@ -941,6 +928,13 @@ Die Mitglieder des Gemeinderats werden innert 30 Tagen nach den
 Gesamterneuerungswahlen oder den Ergänzungswahlen vom Oberamtmann
 vereidigt.
 2 Die Eidesformel lautet wie folgt:
+
+17
+
+Gemeinden – G
+
+140.1
+
 «Ich schwöre, die Verfassung und die Gesetze treu zu befolgen, die Rechte
 des Volkes zu achten und die Pflichten meines Amtes gewissenhaft zu
 erfüllen, so wahr mir Gott helfe.»
@@ -949,6 +943,9 @@ lautet die Formel wie folgt:
 «Ich verspreche auf meine Ehre und mein Gewissen, die Verfassung und
 die Gesetze treu zu befolgen, die Rechte des Volkes zu achten und die
 Pflichten meines Amtes gewissenhaft zu erfüllen.»
+4 Die Mitglieder des Gemeinderats treten ihr Amt unmittelbar nach der
+Vereidigung an; die bisherigen Mitglieder bleiben bis zum Amtsantritt ihrer
+Nachfolger im Amt.
 Art. 57a
 
 Offenlegungspflichten
@@ -978,6 +975,7 @@ Stimmengleichheit entscheidet das Los, das in Anwesenheit der
 Betroffenen vom Alterspräsidenten gezogen wird.
 4 Gegebenenfalls bezeichnet der Gemeinderat das oder die Ratsmitglieder,
 die ihre Tätigkeit vollamtlich ausüben werden.
+
 18
 
 Gemeinden – G
@@ -2208,15 +2206,9 @@ sowie die Bestimmungen über die Bekanntmachung der Sitzungen und den
 gelten sinngemäss.
 2 Unter Vorbehalt besonderer Statutenbestimmungen sind die Regeln über
 die Beratungen (Art. 16 und 17), die Abstimmungen (Art. 18 Abs. 1, 2 und
-4), die Wahlen (Art. 19 Abs. 1 und 2), das Rückkommen (Art. 20) und das
-Protokoll
-(Art.
-22)
-der
-Gemeindeversammlung
-auf
-die
-Delegiertenversammlung anwendbar.
+4), die Wahl (Art. 19), das Rückkommen (Art. 20) und das Protokoll (Art.
+22) der Gemeindeversammlung auf die Delegiertenversammlung
+anwendbar.
 3
 Die Mitglieder des Vorstandes wohnen den Sitzungen der
 Delegiertenversammlung mit beratender Stimme bei.
@@ -2307,7 +2299,7 @@ und 91 sinngemäss anwendbar.
 
 Art. 123a ibis) Initiative
 aa) Fälle
-Ein Zehntel aller Aktivbürger der Mitgliedgemeinden kann eine Initiative
+1 Ein Zehntel aller Aktivbürger der Mitgliedgemeinden kann eine Initiative
 einreichen betreffend:
 a) eine Ausgabe, die nicht in einem einzelnen Rechnungsjahr gedeckt
 werden kann;
@@ -2315,8 +2307,12 @@ b) eine Bürgschaft oder ähnliche Sicherheitsleistungen, die eine solche
 Ausgabe nach sich ziehen könnten;
 c) die Annahme, Aufhebung oder Änderung eines allgemeinverbindlichen
 Reglements;
-d) Beiträge nach Artikel 121 Abs. 2;
+d) …
 e) eine Änderung der Statuten.
+2 Die Initiative muss schriftlich eingereicht werden. Wenn sie Absatz 1 Bst.
+c und e betrifft, kann sie die Form einer allgemeinen Anregung oder eines
+vollständig ausgearbeiteten Entwurfs annehmen. Die Initiativen nach
+Absatz 1 Bst. a und b werden als allgemeine Anregungen betrachtet.
 Art. 123b bb) Vorgehen
 1
 
@@ -2333,12 +2329,6 @@ der politischen Rechte sinngemäss. Die dem Gemeinderat durch das Gesetz
 über die politischen Rechte übertragenen Aufgaben werden vom Vorstand
 wahrgenommen, die dem Generalrat übertragenen Aufgaben von der
 Delegiertenversammlung.
-Art. 123d iter) Referendum
-aa) Fakultatives Referendum
-1 Ein Zehntel aller Aktivbürger der Mitgliedgemeinden oder die
-Gemeinderäte eines Viertels der Verbandsgemeinden können verlangen,
-dass ein Beschluss der Delegiertenversammlung den Aktivbürgern zur
-Abstimmung unterbreitet wird, wenn er folgende Bereiche betrifft:
 
 43
 
@@ -2346,6 +2336,12 @@ Gemeinden – G
 
 140.1
 
+Art. 123d iter) Referendum
+aa) Fakultatives Referendum
+1 Ein Zehntel aller Aktivbürger der Mitgliedgemeinden oder die
+Gemeinderäte eines Viertels der Verbandsgemeinden können verlangen,
+dass ein Beschluss der Delegiertenversammlung den Aktivbürgern zur
+Abstimmung unterbreitet wird, wenn er folgende Bereiche betrifft:
 a) eine Nettoausgabe, die den in den Statuten festgelegten Betrag
 übersteigt;
 b) eine Bürgschaft oder ähnliche Sicherheitsleistungen, die eine solche
@@ -2363,22 +2359,28 @@ für kantonale Angelegenheiten vorgesehenen Bestätigung versehen innert
 Auszählung der Unterschriften zurück.
 Art. 123e bb) Obligatorisches Referendum
 1 Beschlüsse der Delegiertenversammlung, die eine Nettoausgabe zur Folge
-
 haben, die den in den Statuten für die Ausübung des obligatorischen
 Referendums festgelegten Betrag übersteigt, müssen dem Volk zur
 Abstimmung unterbreitet werden.
 2 Die Abstimmung muss innert 180 Tagen ab dem Datum des Beschlusses
 stattfinden.
+
 Art. 123f cc) Gemeinsame Bestimmungen
 1 Der Urnengang muss in allen Mitgliedgemeinden gleichzeitig stattfinden.
 2 Der dem Referendum unterstehende Beschluss bedarf zu seiner Annahme
-
 des doppelten Mehrs der Stimmenden und der Gemeinden.
 3 Im Übrigen gelten die Bestimmungen des Gesetzes über die Ausübung
 der politischen Rechte sinngemäss. Die dem Gemeinderat durch das Gesetz
 über die politischen Rechte übertragenen Aufgaben werden vom Vorstand
 wahrgenommen.
+
+44
+
+Gemeinden – G
+
 Art. 124
+
+140.1
 
 j) Revisionsstelle
 
@@ -2392,15 +2394,7 @@ k) Rechenschaftsbericht
 
 Der Vorstand hat einen Rechenschaftsbericht abzufassen, den er
 gleichzeitig mit der Jahresrechnung der Delegiertenversammlung vorlegt.
-44
-
-Gemeinden – G
-
-140.1
-
-2
-
-Der Rechenschaftsbericht wird der Revisionsstelle zur Information
+2 Der Rechenschaftsbericht wird der Revisionsstelle zur Information
 zugestellt und der Delegiertenversammlung zur Genehmigung unterbreitet.
 Er wird den Mitgliedgemeinden zugestellt.
 3…
@@ -2414,7 +2408,6 @@ jedoch ebenfalls zuständig, für die Information der Bevölkerung zu sorgen.
 3 Die Aktivbürger der Mitgliedgemeinden können vom Gemeinderat oder
 vom Vorstand aufgefordert werden, ihm innert einer bestimmten Frist ihre
 Meinung zu dieser Tätigkeit mitzuteilen.
-
 Art. 126
 
 1) Weitere Bestimmungen
@@ -2426,10 +2419,21 @@ Vermögensanlage (Art. 92), die Schuldentilgung (Art. 93), die
 Kassenaufsicht (Art. 94), die Arbeiten, Lieferungen und Dienstleistungen
 (Art. 99), das Archiv (Art. 103) und das Einsichtsrecht (Art. 103bis) gelten
 auch für Gemeindeverbände.
-Art. 127 m) Austritt
+Art. 127
+
+m) Austritt
+
 1 Eine Gemeinde kann gemäss den statutarischen Bestimmungen aus dem
+
 Verband austreten.
 2 Der Artikel 110 gilt jedoch sinngemäss.
+
+45
+
+Gemeinden – G
+
+140.1
+
 Art. 128
 
 n) Auflösung
@@ -2443,13 +2447,7 @@ Staatsrat einen Verband auflösen, nachdem er die Beteiligten angehört und
 die Ansicht des Oberamtmannes eingeholt hat.
 1) Heute: Direktion der Institutionen und der Land- und Forstwirtschaft.
 
-45
-
-Gemeinden – G
-
 Art. 129
-
-140.1
 
 bb) Folgen
 
@@ -2481,22 +2479,6 @@ Art. 132 Zusammenarbeit mit Gemeinden anderer Kantone
 anderer Kantone.
 2 Er vereinbart die anwendbaren Regeln mit den betreffenden Kantonen und
 genehmigt die Abkommen über die Zusammenarbeit.
-VII. KAPITEL
-Zusammenschluss von Gemeinden
-Art. 133
-
-Allgemeines
-
-1
-
-Mehrere Gemeinden können sich zu einer einzigen Gemeinde
-zusammenschliessen.
-2 Der Staat fördert den Zusammenschluss von Gemeinden.
-Art. 133a Initiative
-Ein Zusammenschluss von Gemeinden kann vom Staatsrat, von der
-Gemeindeversammlung auf Antrag eines Bürgers (Art. 17 Abs. 1), vom
-Generalrat auf Antrag eines seiner Mitglieder (Art. 51bis und 17 Abs. 1),
-vom Gemeinderat oder einem Zehntel der Aktivbürger verlangt werden.
 
 46
 
@@ -2504,6 +2486,17 @@ Gemeinden – G
 
 140.1
 
+VII. KAPITEL
+Zusammenschluss von Gemeinden
+Art. 133 Allgemeines
+1 Mehrere Gemeinden können sich zu einer einzigen Gemeinde
+zusammenschliessen.
+2 Der Staat fördert den Zusammenschluss von Gemeinden.
+Art. 133a Initiative
+Ein Zusammenschluss von Gemeinden kann vom Staatsrat, von der
+Gemeindeversammlung auf Antrag eines Bürgers (Art. 17 Abs. 1), vom
+Generalrat auf Antrag eines seiner Mitglieder (Art. 51bis und 17 Abs. 1),
+vom Gemeinderat oder einem Zehntel der Aktivbürger verlangt werden.
 Art. 134
 
 Verfahren
@@ -2528,6 +2521,13 @@ Gemeinden zugestimmt wird, erarbeiten die Gemeinderäte eine
 Fusionsvereinbarung. Kommt diese Vereinbarung innert 12 Monaten seit
 der letzten Abstimmung über die Grundsatzfrage nicht zustande, so legt der
 Staatsrat den Text fest.
+
+47
+
+Gemeinden – G
+
+140.1
+
 Art. 134b c) Auf Initiative des Gemeinderats
 Wird der Zusammenschluss vom Gemeinderat verlangt, so wird direkt über
 die von den betroffenen Gemeinden abgeschlossene Fusionsvereinbarung
@@ -2541,17 +2541,10 @@ der Initiative anwendbar.
 Art. 134d e) Gemeinsame Bestimmungen
 1 In jedem Fusionsprojekt muss der Fusionsperimeter bezeichnet werden.
 2 Betrifft der Zusammenschluss mehr als zwei Gemeinden und stimmt nur
+
 ein Teil von ihnen dem Zusammenschluss im Grundsatz zu, so wird das
 Fusionsverfahren unterbrochen.
-47
-
-Gemeinden – G
-
-140.1
-
-3
-
-Die Fusionsvereinbarung muss von allen betroffenen Gemeinden
+3 Die Fusionsvereinbarung muss von allen betroffenen Gemeinden
 gutgeheissen werden.
 4 Die Fusionsvereinbarung wird von den Gemeinderäten der betreffenden
 Gemeinden innert 30 Tagen nach Unterzeichnung der Vereinbarung im
@@ -2575,6 +2568,12 @@ Zusammenschluss wirksam wird, werden die Sitze des Gemeinderates nach
 dem Verhältnis der Einwohnerzahl unter die sich zusammenschliessenden
 Gemeinden verteilt, wobei jede Gemeinde auf mindestens einen Sitz
 Anrecht hat. Falls Wahlen stattfinden, bildet jede Gemeinde einen
+48
+
+Gemeinden – G
+
+140.1
+
 Wahlkreis. Die Artikel 136a Abs. 2 und 3, 136b und 136c bleiben
 vorbehalten.
 2…
@@ -2592,12 +2591,6 @@ Gibt es in einem für die Übergangsordnung gebildeten Wahlkreis zu
 wenige Kandidaten oder zu wenige gewählte Personen, die bereit sind, ihre
 Wahl anzunehmen, so ist jede in Gemeindeangelegenheiten
 stimmberechtigte Person wählbar, die ihren politischen Wohnsitz auf dem
-48
-
-Gemeinden – G
-
-140.1
-
 Gebiet der aus dem Zusammenschluss hervorgegangenen Gemeinde hat.
 Die Ausweitung des Kreises der wählbaren Personen wird im Beschluss zur
 Einberufung der Stimmberechtigten ausdrücklich erwähnt.
@@ -2624,6 +2617,12 @@ Generalrat der Übergangsperiode unter Vorbehalt von Absatz 1bis aus dem
 bestehenden Generalrat gebildet, der durch Mitglieder aus den übrigen
 Gemeinden ergänzt wird. Die Zahl dieser zusätzlichen Ratsmitglieder
 bestimmt sich nach dem Verhältnis zwischen der Bevölkerungszahl der
+49
+
+Gemeinden – G
+
+140.1
+
 Gemeinde, die einen Generalrat hat, und der Sitzzahl dieses Rates, wobei
 jede Gemeinde Anrecht auf mindestens einen Sitz hat.
 Art. 136a c) Abweichende Bestimmungen der Fusionsvereinbarung
@@ -2632,22 +2631,18 @@ Art. 136a c) Abweichende Bestimmungen der Fusionsvereinbarung
 vorsieht, von der Zahl nach Artikel 54 Abs. 1 abweichen. Sie darf jedoch
 weder höher sein als 11, noch darf sie die Gesamtzahl aller
 Gemeinderatsmitglieder der fusionierenden Gemeinden übersteigen.
-2 In Abweichung von Artikel 135 Abs. 1 und wenn es die
-Fusionsvereinbarung vorsieht, können sich mehrere Gemeinden
-zusammenschliessen, um für die Dauer der Übergangsordnung gemeinsam
-Anrecht auf mindestens einen Sitz im Gemeinderat zu haben und einen
-Wahlkreis zu bilden. Die Fusionsvereinbarung bestimmt auch den Sitz des
+2 In Abweichung von Artikel 135 Abs. 1 kann die Fusionsvereinbarung
+vorsehen, dass sich mehrere Gemeinden zusammenschliessen, um
+gemeinsam Anrecht auf mindestens einen Sitz im Gemeinderat zu haben;
+diese Gemeinden bilden für die Dauer der Übergangsordnung zusammen
+einen Wahlkreis. Die Fusionsvereinbarung bestimmt auch den Sitz des
 Wahlbüros der Gemeinden, die einen solchen Wahlkreis bilden.
+2bis Die Möglichkeit der Zusammenlegung der Kreise nach Absatz 2 dieses
+Artikels besteht gegebenenfalls auch für die Vertretung der Gemeinden im
+Generalrat (in Abweichung von Artikel 136 Abs. 2).
 3 In Abweichung von Artikel 135 Abs. 1 kann die Fusionsvereinbarung
 vorsehen, dass eine gewählte Person oder eine Ersatzperson, die ihren
 Wohnsitz von einem Wahlkreis in einen anderen innerhalb der neuen
-
-49
-
-Gemeinden – G
-
-140.1
-
 Gemeinde verlegt, ihren Sitz behalten bzw. für gewählt erklärt werden
 kann.
 4 In Abweichung von Artikel 135 Abs. 3 kann die Fusionsvereinbarung
@@ -2655,6 +2650,7 @@ vorsehen, dass vor dem Inkrafttreten der Fusion in jedem Wahlkreis
 Wahlen durchgeführt werden müssen.
 Art. 136b d) Vorgezogene Gesamterneuerungswahlen
 1 Tritt ein Zusammenschluss am 1. Januar eines Jahres in Kraft, in dem eine
+
 Gesamterneuerung der Gemeindebehörden des Kantons Freiburg
 stattfindet, so werden in diesen Gemeinden die Gesamterneuerungswahlen
 durch vorgezogene Wahlen ersetzt, die vor dem Inkrafttreten des
@@ -2664,6 +2660,13 @@ ein.
 3 Die in vorgezogenen Wahlen gewählten Gemeindebehörden treten ihr
 Amt beim Inkrafttreten des Zusammenschlusses an und bleiben bis zum
 Ende der betreffenden Legislaturperiode im Amt.
+
+50
+
+Gemeinden – G
+
+140.1
+
 Art. 136c dbis) Verschiebung der Gesamterneuerungswahlen
 1 Wird ein Zusammenschluss, der am 1. Januar eines auf eine
 Gesamterneuerung der Gemeindebehörden folgenden Jahres in Kraft tritt,
@@ -2678,17 +2681,14 @@ die Stimmberechtigten der betreffenden Gemeinden ein.
 3 Die gemäss Absatz 2 gewählten Gemeindebehörden treten ihr Amt beim
 Inkrafttreten des Zusammenschlusses an und bleiben bis zum Ende der
 betreffenden Legislaturperiode im Amt.
-Art. 137 e) Verlängerung
-In der Fusionsvereinbarung kann die Übergangsordnung für den
-Gemeinderat bis zum Ende der Legislaturperiode verlängert werden, die auf
-diejenige folgt, während der der Zusammenschluss in Kraft tritt.
 
-50
+Art. 137
 
-Gemeinden – G
+e) Verlängerung
 
-140.1
-
+In der Fusionsvereinbarung kann die Übergangsordnung bis zum Ende der
+Legislaturperiode verlängert werden, die auf diejenige folgt, während der
+der Zusammenschluss in Kraft tritt.
 Art. 138
 
 Wirkungen des Zusammenschlusses
@@ -2719,7 +2719,14 @@ Die neue Gemeinde vereinheitlicht die Reglemente der
 zusammengeschlossenen Gemeinden innert zwei Jahren ab Rechtskraft des
 Zusammenschlusses.
 2 Die früheren Reglemente bleiben bis zu ihrer Vereinheitlichung in Kraft.
+
+51
+
+Gemeinden – G
+
 Art. 142
+
+140.1
 
 e) Bezirksgrenzen
 
@@ -2734,21 +2741,15 @@ Berücksichtigung der zukünftigen Bedürfnisse und Entwicklungen
 festgelegt. Sie darf zwanzig Jahre nicht überschreiten.
 3 Absatz 2 gilt nicht für Steuern oder andere öffentliche Abgaben.
 Art. 142b bb) Aufhebung
-1 Die Gemeindeversammlung oder der Generalrat der neuen Gemeinde
+1
+
+Die Gemeindeversammlung oder der Generalrat der neuen Gemeinde
 kann beschliessen, eine Verpflichtung der Fusionsvereinbarung frühestens 3
 Jahre, nachdem diese abgeschlossen wurde, aufzuheben.
 2 Unter Vorbehalt von Absatz 3 wird der Aufhebungsbeschluss mit
 Dreiviertelmehrheit der gültigen Stimmen gefasst. Im Übrigen sind die
 Bestimmungen über die Abstimmungen (Art. 18 und 51bis GG) anwendbar.
-
-51
-
-Gemeinden – G
-
-140.1
-
 3 Der Entscheid, eine Verpflichtung im Zusammenhang mit Steuern oder
-
 anderen öffentlichen Abgaben aufzuheben, wird mit der Mehrheit der
 gültigen Stimmen gefasst.
 4 Der Entscheid des Generalrats über die Aufhebung einer vereinbarten
@@ -2763,6 +2764,13 @@ Art. 143 Allgemeines
 Die Gemeinden und die Gemeindeverbände stehen unter der Oberaufsicht
 des Staates, die durch den Staatsrat, durch die für die Gemeinden
 zuständige Direktion, durch die Oberamtmänner, durch das Amt für
+
+52
+
+Gemeinden – G
+
+140.1
+
 Gemeinden und durch die in der Spezialgesetzgebung bezeichneten
 Behörden ausgeübt wird.
 Art. 144
@@ -2774,10 +2782,16 @@ a) Staatsrat
 3 Er sorgt für die Koordination der Tätigkeiten der kantonalen Verwaltung
 in Gemeindeangelegenheiten.
 4…
-Art. 145 b) Direktion und Amt
+Art. 145
+
+b) Direktion und Amt
+
 1 Die für die Gemeinden zuständige Direktion 1) erfüllt alle Aufgaben, die
+
 das Gesetz nicht ausdrücklich einer anderen Behörde zuweist.
+
 2 Das Amt für Gemeinden erfüllt die ihm von der Gesetzgebung oder der
+
 Direktion übertragenen Aufgaben. Es beaufsichtigt insbesondere die
 Finanzverwaltung der Gemeinden und der Gemeindeverbände, indem es
 prüft, ob die Formerfordernisse ihrer Voranschläge und ihrer
@@ -2785,13 +2799,7 @@ Jahresrechnungen erfüllt sind und ob ihr Finanzhaushalt im Gleichgewicht
 ist.
 1) Heute : Direktion der Institutionen, der Land- und Forstwirtschaft.
 
-52
-
-Gemeinden – G
-
 Art. 146
-
-140.1
 
 c) Oberamtmann
 
@@ -2812,6 +2820,12 @@ ausgeübt.
 Gemeindeverbands mit beratender Stimme beizuwohnen.
 6 Er wird von jeder Verfügung, die die kantonale Behörde gegenüber einer
 Gemeinde oder einem Gemeindeverband seines Bezirkes getroffen hat, in
+53
+
+Gemeinden – G
+
+140.1
+
 Kenntnis gesetzt. Er gibt, wenn er darum ersucht wird, der kantonalen
 Behörde seine Stellungnahme ab.
 Art. 147
@@ -2836,22 +2850,17 @@ Erhöhung der Kreditlimite bewirkt;
 b) eine Bürgschaftsverpflichtung oder ähnliche Sicherheitsleistungen, mit
 Ausnahme von Gutsprachen zu Fürsorgezwecken;
 c) die Änderung der Zweckbestimmung von Spezialfonds.
-
-53
-
-Gemeinden – G
-
-140.1
-
-2
-
-Die allgemein verbindlichen Gemeindereglemente werden nach
+2 Die allgemein verbindlichen Gemeindereglemente werden nach
 Stellungnahme des Amtes für Gemeinden der Direktion zur Genehmigung
 unterbreitet, der sie ihrem Gegenstand nach zugehören.
 3 Die erwähnten Gemeindegeschäfte können nicht vor ihrer Genehmigung
 in Kraft treten.
-Art. 149 c) Umfang
+Art. 149
+
+c) Umfang
+
 1 In der Ausübung ihrer Aufsicht überprüft die Behörde die Tätigkeit der
+
 Gemeinde oder des Gemeindeverbands nur auf ihre Gesetzmässigkeit hin.
 2 Die Prüfungsbefugnis der Aufsichtsbehörde erstreckt sich jedoch auch auf
 die Angemessenheit, wenn:
@@ -2860,6 +2869,13 @@ anderer Gemeinden oder Gemeindeverbände unmittelbar berührt
 werden;
 b) die ordnungsgemässe Verwaltung der Gemeinde oder des
 Gemeindeverbandes schwer gefährdet ist.
+
+54
+
+Gemeinden – G
+
+140.1
+
 2. Massnahmen bei Unregelmässigkeiten
 Art. 150
 
@@ -2881,16 +2897,8 @@ Gemeindeverband betreffen.
 Vorstands direkt von den Unregelmässigkeiten betroffen, so werden die
 ihm übertragenen Befugnisse durch den Gemeinderat, bzw. den Generalrat
 oder den Vorstand wahrgenommen.
-
-54
-
-Gemeinden – G
-
-140.1
-
 Art. 150a b) Massnahmen
 1 Der Ammann kann in seinem Zuständigkeitsbereich namentlich:
-
 a) eine Administrativuntersuchung anordnen;
 b) einem Gemeinderatsmitglied nach vorheriger Anhörung für die Dauer
 der Administrativuntersuchung ein Geschäft oder sein Ressort ganz
@@ -2905,6 +2913,12 @@ Art. 150b c) Information
 Die Gemeinde oder der Gemeindeverband informiert den Oberamtmann
 über:
 a) die Eröffnung einer Untersuchung;
+55
+
+Gemeinden – G
+
+140.1
+
 b) den Abschluss einer Untersuchung;
 c) die getroffenen Massnahmen.
 Art. 151
@@ -2926,12 +2940,6 @@ Untersuchung gegen den Gemeinderat oder eines seiner Mitglieder
 eröffnen:
 a) wenn eine Gemeinde gesetzliche Vorschriften missachtet,
 überwiegende Interessen anderer Gemeinden oder des Kantons
-55
-
-Gemeinden – G
-
-140.1
-
 beeinträchtigt oder wenn ihre ordnungsgemässe Verwaltung schwer
 gefährdet ist und
 b) wenn die Gemeinde die Vorschriften von Artikel 150 nicht befolgt.
@@ -2947,6 +2955,13 @@ b) die Akten an die Staatsanwaltschaft weiterleiten;
 c) Massnahmen zur Reorganisation des Gemeinderates oder andere
 Massnahmen zur Wiederherstellung des einwandfreien Ratsbetriebs
 oder des guten Funktionierens der Gemeindeverwaltung treffen;
+
+56
+
+Gemeinden – G
+
+140.1
+
 d) die Akten an den Staatsrat weiterleiten, wenn eine der vorgesehenen
 Massnahmen in den Zuständigkeitsbereich dieser Behörde fällt;
 e) die Kosten für das Eingreifen der Aufsichtsbehörde festlegen.
@@ -2968,13 +2983,6 @@ gegenüber einer Gemeinde oder einem Gemeindeverband die folgenden
 Massnahmen treffen:
 a) Er kann ein Mitglied des Gemeinderates oder des Vorstands des Amtes
 entheben, wenn wiederholte Pflichtverletzung oder schwere oder
-
-56
-
-Gemeinden – G
-
-140.1
-
 wiederholte Mängel in der Führung der ihm übertragenen Geschäfte
 festgestellt werden.
 b) Er überträgt die Führung der Gemeindegeschäfte oder die Verwaltung
@@ -2992,6 +3000,13 @@ Anschliessend werden Neuwahlen durchgeführt.
 Art. 151f g) Kosten
 Die Kosten für das Einschreiten der Aufsichtsbehörde werden der
 Gemeinde auferlegt.
+
+57
+
+Gemeinden – G
+
+140.1
+
 Art. 152
 …
 IX. KAPITEL
@@ -3011,13 +3026,6 @@ Tagen beim Gemeinderat Einsprache erheben.
 3 Sieht ein Gemeindereglement es vor, so ist gegen eine Verfügung des
 Gemeinderates innert dreissig Tagen vorgängig beim Gemeinderat selbst
 Einsprache zu erheben.
-
-57
-
-Gemeinden – G
-
-140.1
-
 Art. 153a abis) Beschwerde eines Gemeinderatsmitglieds
 Gegen den Entscheid des Ammanns, einem Gemeinderatsmitglied ein
 Geschäft oder sein Ressort ganz oder teilweise zu entziehen, kann der
@@ -3028,9 +3036,8 @@ b) Bürgerbeschwerde
 
 1 Jeder Beschluss der Gemeindeversammlung, des Generalrates oder deren
 
-Büros kann innert dreissig Tagen, vom Ende der für die Ausfertigung des
-Protokolls geltenden Frist an gerechnet, durch Beschwerde an den
-Oberamtmann angefochten werden.
+Büros kann innert dreissig Tagen, durch Beschwerde an den Oberamtmann
+angefochten werden.
 2
 Die
 Beschwerdebefugnis
@@ -3049,7 +3056,14 @@ Beschwerde.
 2 Sein Entscheid ist durch Beschwerde gemäss dem Gesetz über die
 Verwaltungsrechtspflege anfechtbar. Diese Beschwerde kann auch vom
 Gemeinderat erhoben werden.
+
+58
+
+Gemeinden – G
+
 Art. 156
+
+140.1
 
 d) Verfahren
 
@@ -3080,40 +3094,43 @@ Entscheide der Aufsichtsbehörden
 
 Entscheide, die vom Staatsrat, von der für die Gemeinden zuständigen
 Direktion, von den Oberamtmännern, vom Amt für Gemeinden oder von
-58
-
-Gemeinden – G
-
-140.1
-
 den in der Spezialgesetzgebung bezeichneten Behörden in Ausübung ihrer
 Aufsicht getroffen werden, können von der Gemeinde, respektive dem
 seines Amtes enthobenen Mitglied des Gemeinderates oder des Vorstands
 gemäss dem Gesetz über die Verwaltungsrechtspflege angefochten werden.
-Art. 159 Spezialgesetzgebung
+Art. 159
+
+Spezialgesetzgebung
+
 Die in anderen Gesetzen vorgesehenen Rechtsmittel bleiben vorbehalten.
 X. KAPITEL
 Übergangsrecht
 Art. 160–164
 ...
-Art. 165
-
-Gemeindeverbände
-
+Art. 165 Gemeindeverbände
 1 Bereits bestehende Gemeindeverbände müssen innert 2 Jahren ab dem
-
 Inkrafttreten dieses Gesetzes 1) in ihren Statuten den Betrag für das
 obligatorische Referendum festlegen. Bis dieser Betrag in den Statuten
 festgelegt ist, gilt das Doppelte des Betrags für das fakultative Referendum.
+
+59
+
+Gemeinden – G
+
+140.1
+
 2 In bereits bestehenden Gemeindeverbänden, welche keinen Betrag für das
+
 fakultative
 Referendum
 festgelegt
 haben,
 muss
 jede
-neue
 Investitionsausgabe dem Volk zur Abstimmung unterbreitet werden.
+
+neue
+
 1) Recte: des Gesetzes vom 16.3.2006, das am 1.10.2006 in Kraft getreten ist.
 
 Art. 166–168
@@ -3130,13 +3147,6 @@ Rechte wird wie folgt geändert:
 Art. 170 b) des Gesetzes über die Gemeinde- und Pfarreisteuern
 Das Gesetz vom 10. Mai 1963 über die Gemeinde- und Pfarreisteuern wird
 wie folgt geändert:
-
-59
-
-Gemeinden – G
-
-140.1
-
 …
 Art. 171 c) des Gesetzes über das Primarschulwesen
 Das Gesetz vom 17. Mai 1884 über das Primarschulwesen wird wie folgt
@@ -3152,41 +3162,29 @@ geändert:
 …
 Art. 174 f) des Sanitätsgesetzes
 Das Sanitätsgesetz vom 6. Mai 1943 wird wie folgt geändert:
-…
-Art. 175
-
-g) des Forstgesetzbuches
-
-Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 wird wie folgt
-geändert:
-…
-Art. 176
-
-h) des Gesetzes über die Krankenanstalten
-
-Das Gesetz vom 11. Mai 1955 über die Krankenanstalten wird wie folgt
-geändert:
-…
-Art. 177
-
-i) des Ausführungsgesetzes betreffend den Strassenverkehr
-
-Das Ausführungsgesetz vom 25. Februar 1960 zum Bundesgesetz über den
-Strassenverkehr vom 19. Dezember 1958 wird wie folgt geändert:
-…
-Art. 178
-
-j) des Baugesetzes
-
-Das Baugesetz vom 15. Mai 1962 wird wie folgt geändert:
-…
 60
 
 Gemeinden – G
 
-Art. 179
-
 140.1
+
+…
+Art. 175 g) des Forstgesetzbuches
+Das Forstgesetzbuch des Kantons Freiburg vom 5. Mai 1954 wird wie folgt
+geändert:
+…
+Art. 176 h) des Gesetzes über die Krankenanstalten
+Das Gesetz vom 11. Mai 1955 über die Krankenanstalten wird wie folgt
+geändert:
+…
+Art. 177 i) des Ausführungsgesetzes betreffend den Strassenverkehr
+Das Ausführungsgesetz vom 25. Februar 1960 zum Bundesgesetz über den
+Strassenverkehr vom 19. Dezember 1958 wird wie folgt geändert:
+…
+Art. 178 j) des Baugesetzes
+Das Baugesetz vom 15. Mai 1962 wird wie folgt geändert:
+…
+Art. 179
 
 k) des Gesetzes betreffend die Feuerpolizei
 
@@ -3201,10 +3199,7 @@ Das Ausführungsgesetz vom 8. Februar 1966 zum Bundesgesetz über die
 Arbeit in Industrie, Gewerbe und Handel vom 13. März 1964 wird wie folgt
 geändert:
 …
-Art. 181
-
-m) des Strassengesetzes
-
+Art. 181 m) des Strassengesetzes
 Das Strassengesetz vom 15. Dezember 1967 wird wie folgt geändert:
 …
 Art. 182
@@ -3214,13 +3209,15 @@ n) des Ausführungsgesetzes betreffend den Gewässerschutz
 Das Ausführungsgesetz vom 22. Mai 1974 zum Bundesgesetz vom 8.
 Oktober 1971 über den Schutz der Gewässer gegen Verunreinigung wird
 wie folgt geändert:
+61
+
+Gemeinden – G
+
+140.1
+
 …
-Art. 183
-
-Aufhebung
-
+Art. 183 Aufhebung
 1 Das Gesetz vom 19. Mai 1894 über die Gemeinden und Pfarreien wird
-
 aufgehoben.
 2 Ferner werden aufgehoben:
 a) die Gesetze vom 7. Mai 1864 und vom 26. Mai 1879 über die
@@ -3235,12 +3232,6 @@ e) das Gesetz vom 23. Mai 1957 betreffend Abänderung des Artikels 133
 des Gesetzes über die Gemeinden und Pfarreien;
 f) das Gesetz vom 14. Februar 1961 betreffend Änderung von Artikel 117
 des Gesetzes vom 19. Mai 1894 über die Gemeinden und Pfarreien;
-61
-
-Gemeinden – G
-
-140.1
-
 g) das Gesetz vom 21. Februar 1962 betreffend Änderung von Artikel 129
 des Gesetzes vom 19. Mai 1894 über die Gemeinden und Pfarreien;
 h) das Gesetz vom 7. Mai 1963 zur Ergänzung des Gesetzes über die
@@ -3259,15 +3250,18 @@ l) Artikel 4 Absatz 2, 2. Satz, und Absatz 3 des Gesetzes vom 6. März
 m) Artikel 44 Ziff. 5 der Strafprozessordnung vom 11. Mai 1927;
 n) Artikel 236 des Gesetzes vom 18. Februar 1976 über die Ausübung der
 bürgerlichen Rechte;
+62
+
+Gemeinden – G
+
+140.1
+
 o) das Gesetz vom 16. Mai 1978 betreffend die Änderung des Gesetzes
 vom 19. Mai 1894 über die Gemeinden und Pfarreien.
 3 Wird in einem Erlass auf Bestimmungen verwiesen, die in Absatz 1 und 2
 aufgehoben werden, so finden die Bestimmungen des vorliegenden
 Gesetzes Anwendung.
-Art. 184
-
-Ausführung
-
+Art. 184 Ausführung
 1 Der Staatsrat ist mit dem Vollzug dieses Gesetzes beauftragt.
 2 Er setzt das Datum seines Inkrafttretens fest. 1)
 1) Datum des Inkrafttretens: 1. Januar 1982 (StRB 23.6.1981).
@@ -3276,4 +3270,4 @@ Genehmigung
 Dieses Gesetz ist durch Bundesratsbeschluss vom 7. Mai 1981 genehmigt
 worden.
 
-62
+63
