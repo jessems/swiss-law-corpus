@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400"
 title: "Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/9130/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/9134/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2515"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 400
 
 Raumplanungs- und Baugesetz (RBG)
-Vom 8. Januar 1998 (Stand 1. Januar 2015)
+Vom 8. Januar 1998 (Stand 1. Juli 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1, § 116 und § 119 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841),
@@ -367,9 +367,8 @@ einzelne Teile des Gemeindegebietes können Teilzonenpläne und Teilzonenregleme
 Die Zonenpläne unterteilen das Gemeindegebiet in verschiedene Nutzungszonen und ordnen diesen die Lärmempfindlichkeitsstufen zu.
 3
 Die Zonenreglemente bestimmen Art und Mass der Nutzung, insbesondere
-die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige, bauliche Nutzung sowie die
-Dachformen und ihre Ausgestaltung. Die maximal zulässige, bauliche Nutzung
-wird mit der Überbauungs-, Grünflächen- und / oder der Ausnützungsziffer bestimmt. *
+die Bauweise, die Gebäudemasse (Gebäudelänge, Gebäudetiefe, Gebäudehöhe oder Geschosszahl), die maximal zulässige, bauliche Nutzung sowie
+die Dachformen und ihre Ausgestaltung. Die maximal zulässige, bauliche Nutzung wird mit der Überbauungs-, Grünflächen- und / oder der Ausnützungsziffer bestimmt. *
 4
 Die Zonenreglemente können im Interesse eines harmonischen Strassen-,
 Orts- und Landschaftsbildes Vorschriften über die Gestaltung, die Baumaterialien und Farbgebung der Bauten und Anlagen sowie über die Bepflanzung, den
@@ -459,7 +458,8 @@ Kernzonen und Zentrumszonen
 Kernzonen umfassen architektonisch und städtebaulich wertvolle Stadt- und
 Ortskerne, die in ihrem Charakter erhalten oder saniert werden sollen. Zugelassen sind Wohnnutzung sowie mässig störende Betriebe.
 2
-Zentrumszonen umfassen Gebiete, die zur Entwicklung von Orts- und Quartierzentren bestimmt sind. Zugelassen sind Wohnnutzung sowie mässig störende Betriebe.
+Zentrumszonen umfassen Gebiete, die zur Entwicklung von Orts- und Quartierzentren bestimmt sind. Zugelassen sind Wohnnutzung sowie mässig
+störende Betriebe.
 § 23
 Gewerbezonen und Industriezonen
 1
@@ -1057,7 +1057,7 @@ Teilnahmepflicht und Anmerkung im Grundbuch
 1
 Durch den Beschluss der Baulandumlegung werden die Grundeigentümerinnen und Grundeigentümer, deren Grundstücke innerhalb des Umlegungsperimeters liegen, zur Teilnahme an der Umlegung verpflichtet.
 2
-Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.1)
+Der Einbezug der Grundstücke in den Umlegungsperimeter wird im Grundbuch angemerkt.2)
 § 61
 Baulandumlegungsgenossenschaft
 1
@@ -1078,8 +1078,8 @@ Nach Einleitung des Baulandumlegungsverfahrens kann der Gemeinderat
 beantragen.
 2
 Ist der Umlegungsperimeter rechtskräftig, dürfen an den Grundstücken des
-Umlegungsgebietes ohne Zustimmung der Vollzugskommission und der zuständigen kantonalen Behörde weder tatsächliche noch rechtliche Änderungen
-vorgenommen werden, welche die Baulandumlegung erschweren könnten
+Umlegungsgebietes ohne Zustimmung der Vollzugskommission und der
+zuständigen kantonalen Behörde weder tatsächliche noch rechtliche Änderungen vorgenommen werden, welche die Baulandumlegung erschweren könnten
 (Umlegungsbann).
 2.3 Durchführung der Baulandumlegung
 § 63
@@ -1088,7 +1088,7 @@ Neuzuteilung
 Neu zugeteilt werden die eingebrachten Flächen nach Abzug der benötigten
 Flächen für den Gemeinbedarf wie Verkehrsanlagen, Spielplätze, Freizeitanlagen und weitere, den gemeinsamen Bedürfnissen des Umlegungsgebietes dienenden Anlagen (Verteilungsfläche).
 
-1) Vom Bund genehmigt am 22. Juni 1998.
+2) Vom Bund genehmigt am 22. Juni 1998.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -1133,7 +1133,8 @@ Geld.
 § 65
 Flächen für den Gemeinbedarf
 1
-Flächen für Verkehrsanlagen, die der Erschliessung der einzelnen Grundstücke im Umlegungsgebiet dienen und Kinderspielplätze, die den Bedürfnissen der Bevölkerung im Umlegungsgebiet dienen, sind entweder dem Gemeinwesen entschädigungslos abzutreten oder unentgeltlich als Anmerkungsgrundstücke auszuscheiden.
+Flächen für Verkehrsanlagen, die der Erschliessung der einzelnen Grundstücke im Umlegungsgebiet dienen und Kinderspielplätze, die den Bedürfnissen
+der Bevölkerung im Umlegungsgebiet dienen, sind entweder dem Gemeinwesen entschädigungslos abzutreten oder unentgeltlich als Anmerkungsgrundstücke auszuscheiden.
 2
 Zu den Verkehrsanlagen zählen insbesondere die Strassen sowie die gemäss
 Strassengesetz dazugehörenden Anlagen.
@@ -1360,8 +1361,8 @@ Ausdehnung der Enteignung.
 § 81
 Verzicht auf die Eigentumsbeschränkung
 1
-Innert 6 Monaten, nachdem der Entscheid über die Entschädigung in Rechtskraft erwachsen ist, kann das betroffene Gemeinwesen anstelle der Bezahlung
-der Entschädigung die Eigentumsbeschränkung aufheben.
+Innert 6 Monaten, nachdem der Entscheid über die Entschädigung in
+Rechtskraft erwachsen ist, kann das betroffene Gemeinwesen anstelle der Bezahlung der Entschädigung die Eigentumsbeschränkung aufheben.
 § 82
 Rückerstattung
 1
@@ -1812,6 +1813,15 @@ b.
 für das Wohnumfeld wertvolle Innenhöfe,
 c.
 für das Siedlungsbild wichtige Baumbestände.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+35
+
+400
+
 § 104a * Mobilfunkanlagen
 1
 Mobilfunkanlagen dürfen nur auf Dächern errichtet werden, wenn sie die kommunalen Bestimmungen über Dachaufbauten einhalten, nicht innerhalb des
@@ -1834,16 +1844,6 @@ Bewilligungspflichtig sind ferner Solaranlagen, die auf einem Kultur- oder Natur
 Solche Solaranlagen dürfen derartige Denkmäler nicht wesentlich beeinträchtigen.
 4
 Im Widerspruch zum Bundesrecht und zur vorliegenden Bestimmung stehende kommunale Zonenvorschriften gelten als aufgehoben.
-1) SR 700
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0289
-
-35
-
-400
-
 § 105
 Reklamen
 1
@@ -1857,6 +1857,30 @@ Die Gemeinden können im Rahmen des Bundesrechts und des kantonalen
 Rechts eigene Reklamevorschriften erlassen. Soweit die Gemeinden keine Reklamevorschriften erlassen, gelten die Bestimmungen der Verordnung.
 4
 Bewilligungsbehörde ist der Gemeinderat.
+
+1) SR 700
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0289
+
+36
+
+400
+
+§ 105a * Aushangdauer von Wahl- und Abstimmungsplakaten
+1
+Wahl- und Abstimmungsplakate für kantonale sowie eidgenössische Wahlen
+und Abstimmungen dürfen frühestens 6 Wochen vor dem Urnengang aufgestellt werden und müssen spätestens 1 Woche nach dem Urnengang vollständig entfernt sein.
+2
+Bei Widerhandlungen gegen Absatz 1 können die Wahl- und Abstimmungsplakate von der zuständigen Gemeindebehörde ohne vorherige Androhung der
+Ersatzvornahme unverzüglich auf Kosten der verantwortlichen Person oder Organisation entfernt werden.
+3
+Für kommunale Wahlen und Abstimmungen können die Gemeinden eigene
+Regelungen über die Aushangdauer von Wahl- und Abstimmungsplakaten erlassen.
+4
+Verzichten die Gemeinden auf den Erlass eigener Regelungen, gelten die
+Absätze 1 und 2 sinngemäss auch für kommunale Wahlen und Abstimmungen.
 4.5 Ausstattung der Bauten und Anlagen
 § 106
 Abstellplätze
@@ -1885,23 +1909,24 @@ Gründen nicht oder nur mit unverhältnismässig hohem finanziellem Aufwand
 erstellt werden, entrichtet die Bauherrschaft eine Ersatzabgabe an die Gemeinde.
 2
 Die Gemeinde erlässt ein Ersatzabgabereglement.
-3
-Die Baubewilligungsbehörde bestimmt in der Baubewilligung den Normalbedarf, eine allfällige Reduktion sowie die entsprechende Ersatzabgabe nach
-Massgabe des Ersatzabgabereglementes.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
-36
+37
 
 400
 
-4
+3
 
+Die Baubewilligungsbehörde bestimmt in der Baubewilligung den Normalbedarf, eine allfällige Reduktion sowie die entsprechende Ersatzabgabe nach
+Massgabe des Ersatzabgabereglementes.
+4
 Die Ersatzabgabe wird mit der Rechtskraft der Baubewilligung fällig. Ihr Ertrag
 ist zweckgebunden zu verwenden für die Erschliessung, den Bau, den Unterhalt sowie den Betrieb von öffentlichen Parkplätzen oder von privaten Parkplätzen, die der Öffentlichkeit zur Verfügung stehen. Die Ersatzabgabe kann innert
-5 Jahren zurückgefordert werden, wenn die notwendigen Abstellplätze nachträglich erstellt werden.
+5 Jahren zurückgefordert werden, wenn die notwendigen Abstellplätze
+nachträglich erstellt werden.
 5
 Die Baubewilligungsbehörde kann auf Antrag der Gemeinde die Sicherstellung der Ersatzabgabe vor der Erteilung der Baubewilligung verlangen.
 § 108
@@ -1930,12 +1955,11 @@ Bestehende zonenfremde Bauten und Anlagen
 Bestehende, rechtmässig erstellte, aber zonenfremd gewordene Bauten und
 Anlagen, namentlich für Dienstleistungen, Industrie und Gewerbe, dürfen erhalten, angemessen erweitert, umgebaut oder in ihrem Zweck teilweise geändert
 werden, wenn ihre Einwirkungen auf die Nachbarschaft gleich bleiben oder reduziert werden.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
-37
+38
 
 400
 
@@ -1991,7 +2015,7 @@ für Bauten innerhalb von Industrie- und Gewerbezonen, unter Berücksichtigung f
 
 GS 33.0289
 
-38
+39
 
 400
 
@@ -2046,7 +2070,7 @@ GS 33.0289
 
 400
 
-39
+40
 2
 
 Ausnahmen gemäss Artikel 24 d des Bundesgesetzes über die Raumplanung
@@ -2093,7 +2117,7 @@ Behörde die Verfahrenskoordination zu übernehmen.
 
 GS 33.0289
 
-40
+41
 
 400
 
@@ -2146,7 +2170,7 @@ Die Mobilfunkbetreiber informieren die Gemeinden und den Kanton jährlich
 
 GS 33.0289
 
-41
+42
 
 400
 
@@ -2157,8 +2181,9 @@ den vorgesehenen Standort und bespricht mit dem Mobilfunkbetreiber von ihm
 vorgeschlagene Alternativstandorte. Die Gemeinde kann das Lufthygieneamt
 beider Basel beiziehen.
 3
-Nach Durchführung des von der Gemeinde zu protokollierenden Konsultationsverfahrens kann der Mobilfunkbetreiber das Baugesuch formell bei der zuständigen Baubewilligungsbehörde einreichen, spätestens aber 4 Monate nach
-Einreichung des Vorabklärungsgesuches bei der Standortgemeinde.
+Nach Durchführung des von der Gemeinde zu protokollierenden Konsultationsverfahrens kann der Mobilfunkbetreiber das Baugesuch formell bei der
+zuständigen Baubewilligungsbehörde einreichen, spätestens aber 4 Monate
+nach Einreichung des Vorabklärungsgesuches bei der Standortgemeinde.
 § 122
 Abweichen von den Plänen
 1
@@ -2199,7 +2224,7 @@ verstossen, werden ohne Publikation und Auflage abgewiesen.
 
 GS 33.0289
 
-42
+43
 
 400
 
@@ -2221,8 +2246,8 @@ Gleichzeitig wird das Gesuch in der betreffenden Gemeinde während 10 Tagen
 Gesuche, denen ein Umweltverträglichkeitsbericht beiliegt, werden während
 30 Tagen aufgelegt.
 3
-Auf Gesuche für Bauvorhaben, die ausserhalb der Bauzonen liegen oder zusätzlich einer Rodungsbewilligung bedürfen, wird in der Publikation besonders
-hingewiesen.
+Auf Gesuche für Bauvorhaben, die ausserhalb der Bauzonen liegen oder
+zusätzlich einer Rodungsbewilligung bedürfen, wird in der Publikation besonders hingewiesen.
 4
 Der Regierungsrat legt in der Verordnung fest, bei welchen bewilligungspflichtigen Massnahmen von Publikation und öffentlicher Auflage abgesehen werden
 kann.
@@ -2254,7 +2279,7 @@ nicht innert Frist begründet wurden.
 
 GS 33.0289
 
-43
+44
 
 400
 
@@ -2305,7 +2330,7 @@ rechtskräftige Baubewilligung oder eine Teilbaubewilligung vorliegt.
 
 GS 33.0289
 
-44
+45
 
 400
 
@@ -2350,7 +2375,7 @@ Verstreicht die angesetzte Frist ungenutzt, erklärt die Baubewilligungsbehörde
 
 GS 33.0289
 
-45
+46
 
 400
 
@@ -2401,7 +2426,7 @@ wird eine Gebühr bis 100'000 Fr. erhoben. Der Regierungsrat erlässt eine Gebü
 
 GS 33.0289
 
-46
+47
 
 400
 
@@ -2417,7 +2442,9 @@ Bei Bauvorhaben mit Umweltverträglichkeitsprüfung reduziert sich der Anteil
 der Gemeinde auf einen Viertel der Gebühr. Ist die Gemeinde für die Erteilung
 der Baubewilligung zuständig, erhält sie die Hälfte der Gebühr.
 5
-Die Bewilligungsgebühr wird auch für Bauvorhaben des Kantons, der Einwohner- und der Bürgergemeinden, der staatlich anerkannten Kirchen und ihren Gemeinden sowie des Kirchen- und Schulgutes erhoben.
+Die Bewilligungsgebühr wird auch für Bauvorhaben des Kantons, der
+Einwohner- und der Bürgergemeinden, der staatlich anerkannten Kirchen und
+ihren Gemeinden sowie des Kirchen- und Schulgutes erhoben.
 § 136
 Strafen
 1
@@ -2443,20 +2470,21 @@ die Bau- und Umweltschutzdirektion bei Bauten und Anlagen ausserhalb
 der Bauzonen;
 b.
 die Baubewilligungsbehörde in allen anderen Fällen.
+§ 138
+Beseitigung und Ersatzvornahme
+1
+Unabhängig von einer Strafverfolgung kann unter Androhung einer Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch die Beseitigung vorschriftswidriger Zustände verfügt werden. Zuständig ist *
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
-47
+48
 
 400
 
-§ 138
-Beseitigung und Ersatzvornahme
-1
-Unabhängig von einer Strafverfolgung kann unter Androhung einer Ungehorsamsstrafe gemäss Schweizerischem Strafgesetzbuch die Beseitigung vorschriftswidriger Zustände verfügt werden. Zuständig ist *
 a.
+
 die Bau- und Umweltschutzdirektion bei Bauten und Anlagen ausserhalb
 der Bauzonen;
 b.
@@ -2500,7 +2528,7 @@ Gemeinden, die ihre Zonenvorschriften noch nicht an die IVHB angepasst haben, gi
 
 GS 33.0289
 
-48
+49
 
 400
 
@@ -2557,7 +2585,7 @@ GS 33.0289
 
 400
 
-49
+50
 
 § 146
 Änderung des Umweltschutzgesetzes Basel-Landschaft
@@ -2618,26 +2646,26 @@ das Dekret vom 27. Januar 196914) zum Baugesetz vom 15. Juni 1967;
 
 GS 33.0289
 
-50
+51
 
 400
 
 c.
 
-der Landratsbeschluss vom 13. März 1975 1) über das Verfahren bei
+der Landratsbeschluss vom 13. März 1975 15) über das Verfahren bei
 Schaffung neuer Verkaufsflächen;
-die Verordnung vom 24. Mai 19882) über das Bauen ausserhalb der Bauzonen.
+die Verordnung vom 24. Mai 1988 16) über das Bauen ausserhalb der Bauzonen.
 
 d.
 
 § 153
 Inkrafttreten
 1
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 3).
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 17).
 
-1) GS 25.791, SGS 403
-2) GS 29.612, SGS 400.12
-3) Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
+15) GS 25.791, SGS 403
+16) GS 29.612, SGS 400.12
+17) Vom Regierungsrat am 27. Oktober 1998 auf den 1. Januar 1999 in Kraft gesetzt.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2645,7 +2673,7 @@ GS 33.0289
 
 400
 
-51
+52
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -3044,7 +3072,7 @@ GS 33.0289
 
 400
 
-52
+53
 Beschluss
 
 Inkraft seit
@@ -3085,13 +3113,33 @@ eingefügt
 
 GS 2014.105
 
+18.09.2014
+
+01.07.2015
+
+§ 105a
+
+eingefügt
+
+GS 2015.040
+
+18.09.2014
+
+01.07.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.040
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
 400
 
-53
+54
 
 Änderungstabelle - Nach Artikel
 Element
@@ -3344,6 +3392,16 @@ eingefügt
 
 GS 38.256
 
+§ 105a
+
+18.09.2014
+
+01.07.2015
+
+eingefügt
+
+GS 2015.040
+
 § 113 Abs. 1, lit. h.
 
 22.05.2014
@@ -3474,23 +3532,13 @@ geändert
 
 GS 36.889
 
-§ 138 Abs. 1
-
-16.10.2008
-
-01.02.2009
-
-geändert
-
-GS 36.889
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0289
 
 400
 
-54
+55
 Element
 
 Beschluss
@@ -3500,6 +3548,16 @@ Inkraft seit
 Wirkung
 
 Publiziert mit
+
+§ 138 Abs. 1
+
+16.10.2008
+
+01.02.2009
+
+geändert
+
+GS 36.889
 
 § 139a
 
@@ -3520,6 +3578,16 @@ Anhang 1
 Name und Inhalt geändert
 
 GS 2014.105
+
+Anhang 1
+
+18.09.2014
+
+01.07.2015
+
+Inhalt geändert
+
+GS 2015.040
 
 Anhang 2
 
@@ -3564,6 +3632,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+18.09.2014
+
+2015.040
+
+01.07.2015
+
+Landratsvorlage 2013/407
 
 22.05.2014
 
