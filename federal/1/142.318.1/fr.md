@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/597"
 title: "Ordonnance du 4 septembre 2013 sur la réalisation de phases de test relatives aux mesures d'accélération dans le domaine de l'asile (Ordonnance sur les phases de test, OTest)"
 short: "OTest"
 lang: "fr"
-version: "2014-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20140201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20140201-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/597/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-597-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la réalisation de phases de test relatives aux mesures
 d’accélération dans le domaine de l’asile
 (Ordonnance sur les phases de test, OTest)
-du 4 septembre 2013 (Etat le 1er février 2014)
+du 4 septembre 2013 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 112b, al. 2, de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -70,17 +70,26 @@ RS 142.31
 1
 
 142.318.1
-Art. 5
+Art. 52
 
 Migration
 
-Personne de confiance pour requérants d’asile mineurs
-non accompagnés
+Personne de confiance pour requérants d’asile mineurs non
+accompagnés
 (en dérogation à l’art. 17, al. 3, let. b, LAsi)
 
-Tant qu’un requérant d’asile mineur non accompagné séjourne dans un centre de la
+1 Tant qu’un requérant d’asile mineur non accompagné séjourne dans un centre de la
+
 Confédération, la représentation juridique visée à l’art. 25 assume également les
 tâches d’une personne de confiance.
+2 L’activité de la personne de confiance au sens de l’art. 7, al. 3, de l’ordonnance 1
+
+du 11 août 1999 sur l’asile (OA 1)3 commence, après l’attribution à un canton conformément à l’art. 19 ou à l’art. 21, al. 2, dès que le mineur non accompagné quitte
+le centre de la Confédération.
+3 Dans le cadre de la procédure Dublin, elle se poursuit jusqu’au transfert vers l’Etat
+
+Dublin compétent, et dans le cadre de la procédure accélérée, jusqu’à l’exécution du
+renvoi.
 Art. 6
 
 Conséquences de la participation aux phases de test
@@ -91,7 +100,7 @@ Art. 7
 
 Application de la loi sur l’asile et de la loi sur les étrangers
 
-La LAsi et la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)2 s’appliquent
+La LAsi et la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)4 s’appliquent
 aux procédures d’asile menées dans le cadre de phases de test, à moins que la présente ordonnance n’en dispose autrement pour ce qui a trait à l’aménagement de la
 procédure d’asile de première instance et de la procédure de renvoi, ainsi qu’aux
 questions financières y afférentes.
@@ -99,10 +108,18 @@ Art. 8
 
 Evaluation des phases de test
 
-1 L’Office fédéral des migrations (ODM) procède à une évaluation des phases de
+1 Le Secrétariat d’Etat aux migrations (SEM)5 procède à une évaluation des phases
 
-test à l’attention du Département fédéral de Justice et police (DFJP).
+de test à l’attention du Département fédéral de Justice et police (DFJP).
 2 Sont évalués en particulier:
+
+2
+
+3
+4
+5
+
+2
 
 a.
 
@@ -115,6 +132,19 @@ la réalisation des tâches des prestataires;
 c.
 
 l’efficacité et l’efficience économique des charges financières et en personnel.
+
+Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+RS 142.311
+RS 142.20
+La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de
+l’art 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+O sur les phases de test
+
+142.318.1
 
 3 L’évaluation se déroule de manière continue et ses résultats peuvent être consignés
 
@@ -130,21 +160,10 @@ Art. 9
 
 Centres de procédure, d’attente ou de départ
 
-1 Les phases de test se déroulent dans des centres de la Confédération gérés par
+1 Les phases de test se déroulent dans des centres de la Confédération gérés par le
 
-l’ODM. Ceux-ci peuvent être utilisés comme centres de procédure, centres d’attente
-ou centres de départ.
-
-2
-
-2
-
-RS 142.20
-
-O sur les phases de test
-
-142.318.1
-
+SEM. Ceux-ci peuvent être utilisés comme centres de procédure, centres d’attente ou
+centres de départ.
 2 Un requérant d’asile peut notamment être hébergé dans un centre de procédure:
 
 a.
@@ -174,7 +193,7 @@ construction ou installation.
 6 La durée du séjour dans les centres de la Confédération ne dépasse pas 140 jours.
 
 Le séjour peut être prolongé d’une durée raisonnable si une clôture rapide de la
-procédure d’asile le requiert.
+procédure d’asile ou l’exécution rapide du renvoi le requiert.6
 7 L’attribution à un canton peut intervenir, si nécessaire, avant l’expiration de la
 
 durée maximale de séjour visée à l’al. 6. L’attribution aux cantons est régie par les
@@ -183,14 +202,25 @@ Art. 10
 
 Fonctionnement
 
-1 L’ODM peut confier à des tiers des tâches destinées à assurer le fonctionnement
+1 Le SEM peut confier à des tiers des tâches destinées à assurer le fonctionnement
 
 des centres. Les tiers mandatés sont soumis à l’obligation de garder le secret au
 même titre que le personnel de la Confédération.
 2 Le DFJP édicte des dispositions relatives aux centres afin d’en assurer le bon
 
 fonctionnement et de garantir une procédure rapide.
+6
+
+Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+
+3
+
+142.318.1
 Art. 11
+
+Migration
 
 Hébergement dans des centres cantonaux ou communaux
 
@@ -217,32 +247,24 @@ d.
 
 prend les mesures de sécurité nécessaires pour en assurer le bon fonctionnement.
 
-3
-
-142.318.1
-
-Migration
-
 3 Le canton ou la commune abritant un centre peut déléguer tout ou partie des tâches
 
 visées à l’al. 2 à des tiers.
 4 L’octroi de l’aide sociale et de l’aide d’urgence est régi par le droit cantonal.
-5 L’ODM verse, sur la base d’un contrat, des contributions fédérales au canton ou à
+5 Le SEM verse, sur la base d’un contrat, des contributions fédérales au canton ou à
 
 la commune abritant un centre pour les indemniser des frais administratifs, des
 dépenses de personnel et des frais restants engagés lors de l’accomplissement des
 tâches visées à l’al. 2. Cette indemnisation peut être versée sous forme de forfaits.
-6 Les
+6 Les autres dispositions de la présente ordonnance relatives aux centres de la Con-
 
-autres dispositions de la présente ordonnance relatives aux centres de la
-Confédération ainsi que l’art. 16b de l’ordonnance 1 du 11 août 1999 sur l’asile
-(OA 1)3 s’appliquent par analogie aux centres cantonaux ou communaux.
+fédération ainsi que l’art. 16b OA 17 s’appliquent par analogie aux centres cantonaux ou communaux.8
 Art. 12
 
-Communication des étapes de la procédure aux centres gérés
-par un canton ou une commune
+Communication des étapes de la procédure aux centres gérés par un
+canton ou une commune
 
-L’ODM communique aux centres gérés par un canton ou par une commune la date
+Le SEM communique aux centres gérés par un canton ou par une commune la date
 et l’heure des étapes de la procédure prévues pour le requérant d’asile.
 
 Chapitre 3
@@ -253,13 +275,27 @@ Généralités
 
 Art. 13
 
-Notification des décisions et des communications dans les centres
-de la Confédération
+Notification des décisions et des communications dans les centres de
+la Confédération
 (en dérogation à l’art 13, al. 5, LAsi)
 
 1 Dans les centres de la Confédération, les décisions et les communications sont
 
 notifiées par voie de remise.
+7
+8
+
+4
+
+RS 142.311
+Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+
+O sur les phases de test
+
+142.318.1
+
 2 S’agissant d’un requérant d’asile auquel un représentant légal a été désigné, la
 
 notification est adressée au prestataire chargé de fournir la représentation juridique.
@@ -273,29 +309,15 @@ selon l’art. 12 LAsi.
 Art. 14
 
 Langue de la procédure
-(en dérogation à l’art. 16, al. 2 et 3, LAsi)4
+(en dérogation à l’art. 16, al. 2 et 3, LAsi)9
 
 1 Le requérant séjournant dans un centre de la Confédération formule ses requêtes
 
 dans la langue officielle du canton dans lequel se situe ce centre.
-
-3
-4
-
-4
-
-RS 142.311
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5363).
-
-O sur les phases de test
-
-142.318.1
-
-2 Dans un centre de la Confédération, l’ODM notifie les décisions dans la langue
+2 Dans un centre de la Confédération, le SEM notifie les décisions dans la langue
 
 officielle du canton dans lequel se situe ce centre.
-3 L’ODM peut exceptionnellement déroger aux al. 1 et 2:
+3 Le SEM peut exceptionnellement déroger aux al. 1 et 2:
 
 a.
 
@@ -306,27 +328,46 @@ b.
 si une telle mesure s’avère provisoirement nécessaire pour traiter les demandes d’asile de façon efficace et dans les délais en raison du nombre des
 demandes d’asile ou de la situation sur le plan du personnel.
 
-Art. 155
+Art. 1510
 
 Section 2
-Art. 16
 
 Procédure de première instance
+
+Art. 16
+
 Phase préparatoire
-(en dérogation à l’art. 25a et 26 LAsi) 6
+(en dérogation à l’art. 25a et 26 LAsi)11
 
 1 La phase préparatoire commence au moment de l’assignation à un centre de la
 
 Confédération. Elle dure au plus dix jours s’il s’agit d’une procédure Dublin, et au
 plus 21 jours pour les autres procédures.
-2 Durant la phase préparatoire, l’ODM recueille les données personnelles du requé-
+2 Durant la phase préparatoire, le SEM recueille les données personnelles du requé-
 
 rant, relève en règle générale ses empreintes digitales puis le photographie. Il peut
 aussi saisir d’autres données biométriques le concernant, établir une expertise visant
 à déterminer son âge conformément à l’art. 17, al. 3bis, LAsi, vérifier les moyens de
+
+9
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
+Abrogé par le ch. I de l’O du 13 déc. 2013, avec effet au 1er fév. 2014 (RO 2013 5363).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
+
+5
+
+142.318.1
+
+Migration
+
 preuve, les documents de voyage ainsi que les papiers d’identité et prendre des
-mesures d’instruction concernant la provenance et l’identité du requérant.7
-3 L’ODM peut, dans le cadre d’un premier entretien, interroger le requérant sur son
+mesures d’instruction concernant la provenance et l’identité du requérant.12
+3 Le SEM peut, dans le cadre d’un premier entretien, interroger le requérant sur son
 
 identité, sur l’itinéraire emprunté et, sommairement, sur les motifs qui l’ont poussé à
 quitter son pays. Il clarifie avec le requérant si sa demande d’asile est conforme à la
@@ -334,27 +375,13 @@ LAsi et suffisamment justifiée. Si tel n’est pas le cas et que le requérant 
 demande, celle-ci est classée sans décision formelle et la procédure de renvoi est
 engagée.
 4 L’échange de données visé à l’art. 102abis, al. 2 et 3, LAsi et la demande de prise
+ou de reprise en charge adressée à l’Etat responsable lié par un des accords
+d’association à Dublin (Etat Dublin) ont lieu durant la phase préparatoire.13
+5 Le SEM peut confier à des tiers des tâches mentionnées à l’al. 2. Les tiers manda-
 
-ou reprise en charge adressée à l’Etat responsable lié par un des accords d’association à Dublin (Etat Dublin) ont lieu en règle générale durant la phase préparatoire.
-5 L’ODM peut confier à des tiers des tâches mentionnées à l’al. 2. Les tiers mandatés sont soumis à l’obligation de garder le secret au même titre que le personnel de la
+tés sont soumis à l’obligation de garder le secret au même titre que le personnel de la
 Confédération.
-
-5
-6
-7
-
-Abrogé par le ch. I de l’O du 13 déc. 2013, avec effet au 1er fév. 2014 (RO 2013 5363).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5363).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5363).
-
-5
-
-142.318.1
 Art. 17
-
-Migration
 
 Procédure accélérée
 
@@ -400,7 +427,23 @@ notification de la décision.
 
 pourra être notifiée dans le centre de la Confédération, la durée de la procédure visée
 à l’al. 1 peut être prolongée de quelques jours.
+
+12
+13
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
+Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+
+O sur les phases de test
+
 Art. 18
+
+142.318.1
 
 Procédure Dublin
 
@@ -410,13 +453,11 @@ mier entretien visé à l’art. 16, al. 3, l’octroi au requérant du droit d�
 quant à son retour dans l’Etat Dublin présumé responsable de l’examen de sa
 demande d’asile.
 2 Il n’y a pas d’audition; la procédure accélérée est régie par l’art. 17, al. 2, let. d à h.
-3 La
+3 La décision de non-entrée en matière relevant d’une procédure Dublin est notifiée
 
-décision de non-entrée en matière relevant d’une procédure Dublin est
-notifiée dans les trois jours ouvrables qui suivent l’approbation par l’Etat Dublin
-requis de la demande de transfert conformément aux art. 19 et 20 du règlement
-(CE) no 343/20038.
-
+dans les trois jours ouvrables qui suivent l’approbation par l’Etat Dublin requis de la
+demande de transfert conformément aux art. 22 et 25 du règlement (UE)
+n° 604/201314.15
 Art. 19
 
 Procédure hors phases de test
@@ -425,23 +466,10 @@ Procédure hors phases de test
 
 entendu qu’une décision en première instance ne peut être rendue dans le cadre
 d’une procédure accélérée, le traitement de la demande se poursuit dans une procédure hors phases de test et le requérant est attribué à un canton.
-
-8
-
-6
-
-R (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et mécanismes de
-détermination de l’Etat membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays-tiers,
-JO L 50 du 25.2.2003, p.1.
-
-O sur les phases de test
-
-142.318.1
-
 2 Le passage à une procédure hors phases de test intervient en particulier lorsqu’il
 
-s’avère nécessaire d’engager des mesures d’instruction supplémentaires ou que
-l’ODM a décidé de traiter la demande conformément à l’art. 37b LAsi.9
+s’avère nécessaire d’engager des mesures d’instruction supplémentaires ou que le
+SEM a décidé de traiter la demande conformément à l’art. 37b LAsi.16
 Art. 20
 
 Représentant des œuvres d’entraide durant les phases de test
@@ -451,26 +479,50 @@ Les dispositions sur les représentants des œuvres d’entraide contenues dans 
 art. 29 et 30 LAsi ne s’appliquent pas durant les phases de test.
 Art. 21
 
-Attribution au canton abritant un centre et prise en compte
-dans la clé de répartition
+Attribution au canton abritant un centre et prise en compte dans la
+clé de répartition
 (en dérogation à l’art. 27, al. 4, LAsi)
 
 1 Les places d’hébergement sont comptabilisées sur le nombre de requérants qui
 
 reviennent au canton abritant le centre de la Confédération selon la clé de répartition
-prévue à l’art. 21, al. 1, OA 110. Pour le reste, les arrangements conclus entre les
+prévue à l’art. 21, al. 1, OA 117. Pour le reste, les arrangements conclus entre les
 cantons concernant la prise en compte des places d’hébergement des centres de la
 Confédération s’appliquent.
-2 Les personnes pour lesquelles l’exécution du renvoi a été ordonnée suite au rejet de
 
-leur demande d’asile dans le cadre des phases de test sont attribuées au canton
-abritant le centre de la Confédération. Ces personnes lui sont imputées selon la clé
-de répartition visée à l’art. 21, al. 1, OA 1.
+14
+
+15
+
+16
+17
+
+R (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les
+critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une
+demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
+Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
+(RO 2013 5363).
+RS 142.311
+
+7
+
+142.318.1
+
+Migration
+
+2 Les personnes pour lesquelles l’exécution du renvoi a été ordonnée dans le cadre
+
+des phases de test sont attribuées au canton abritant le centre de la Confédération.
+Ces personnes lui sont imputées selon la clé de répartition visée à l’art. 21, al. 1,
+OA 1.18
 Art. 22
 
 Répartition entre les cantons
 
-L’ODM attribue à un canton, en veillant à répartir les requérants entre tous les
+Le SEM attribue à un canton, en veillant à répartir les requérants entre tous les
 cantons, toute personne ayant obtenu l’asile ou une admission provisoire au cours
 des phases de test.
 
@@ -483,23 +535,10 @@ Principe
 1 Le requérant d’asile dont la demande est traitée dans un centre de la Confédération
 
 a droit à un conseil et une représentation juridique gratuits.
-2 L’ODM mandate un ou plusieurs prestataires pour accomplir les tâches visées à
+2 Le SEM mandate un ou plusieurs prestataires pour accomplir les tâches visées à
 
 l’al. 1.
-
-9
-10
-
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
-(RO 2013 5363).
-RS 142.311
-
-7
-
-142.318.1
 Art. 24
-
-Migration
 
 Conseil concernant la procédure d’asile
 
@@ -525,6 +564,18 @@ de réaliser la procédure hors phases de test.
 nique au requérant d’asile qu’il n’est pas disposé à déposer un recours parce que
 celui-ci serait voué à l’échec. Cette communication doit intervenir aussi rapidement
 que possible après la notification de la décision d’asile négative.
+18
+
+8
+
+Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+
+O sur les phases de test
+
+142.318.1
+
 5 Les tâches du représentant légal sont régies par l’art. 28, al. 1 et 2.
 
 Art. 26
@@ -546,26 +597,18 @@ tion juridique. Il attribue les représentants légaux aux requérants.
 lent des requérants. Sont habilités à représenter légalement un requérant les avocats.
 Sont également admis les titulaires d’un diplôme universitaire en droit qui, à titre
 professionnel, conseillent et représentent des requérants.
-4 Le prestataire et l’ODM procèdent à un échange d’informations régulier, en vue
+4 Le prestataire et le SEM procèdent à un échange d’informations régulier, en vue
 
 notamment de coordonner les tâches et d’assurer la qualité.
 Art. 27
 
 Participation du représentant légal aux étapes de la procédure
 
-1 L’ODM informe le prestataire des dates du premier entretien effectué dans la phase
+1 Le SEM informe le prestataire des dates du premier entretien effectué dans la
 
-préparatoire, de l’audition sur les motifs d’asile et d’autres étapes de la procédure
-pour lesquelles la participation du représentant légal est requise. Lorsque les échéances sont communiquées à temps, les actes de l’ODM déploient leur effet juridique
-même sans la présence ni la participation d’un représentant légal. Restent réservés
-les empêchements à court terme pour raisons graves et excusables.
-
-8
-
-O sur les phases de test
-
-142.318.1
-
+phase préparatoire, de l’audition sur les motifs d’asile et d’autres étapes de la procédure pour lesquelles la participation du représentant légal est requise. Lorsque les
+échéances sont communiquées à temps, les actes du SEM déploient leur effet juridique même sans la présence ni la participation d’un représentant légal. Restent
+réservés les empêchements à court terme pour raisons graves et excusables.
 2 Si le représentant légal ne donne pas son avis sur le projet de décision négative, ou
 
 le donne en dehors des délais impartis, bien que le prestataire ait reçu ce projet en
@@ -574,9 +617,9 @@ Art. 28
 
 Indemnité pour le conseil et la représentation juridique
 
-1 L’ODM verse au prestataire une indemnité notamment pour l’accomplissement des
+1 Le SEM verse au prestataire une indemnité notamment pour l’accomplissement
 
-tâches suivantes:
+des tâches suivantes:
 a.
 
 information et conseil aux requérants;
@@ -602,11 +645,17 @@ défense des intérêts de requérants d’asile mineurs non accompagnés en qua
 
 phases de test, une indemnisation est versée pour les prestations d’information et de
 conseil fournies jusque-là au requérant, ainsi que pour la participation au premier
+9
+
+142.318.1
+
+Migration
+
 entretien dans la phase préparatoire et à l’audition sur les motifs d’asile dans le
 centre de la Confédération.
-3 L’ODM verse au prestataire des contributions fédérales par contrat et sur la base de
+3 Le SEM verse au prestataire des contributions fédérales par contrat et sur la base
 
-solutions financièrement avantageuses visant à:
+de solutions financièrement avantageuses visant à:
 a.
 
 indemniser les frais administratifs et les dépenses de personnel engagés lors
@@ -630,13 +679,7 @@ Interdiction d’exercer une activité lucrative
 Pendant son séjour dans un centre de la Confédération, le requérant n’a pas le droit
 d’exercer d’activité lucrative. Reste réservée la participation à un programme
 d’occupation.
-
-9
-
-142.318.1
 Art. 30
-
-Migration
 
 Décision de renvoi
 (en dérogation à l’art. 45, al. 2, LAsi)
@@ -664,11 +707,19 @@ sociale ou l’aide d’urgence est fournie par la Confédération. Cette derni�
 collaboration avec le canton abritant le centre, à ce que des soins de santé et un
 enseignement de base soient fournis. Elle peut confier tout ou partie de ces tâches à
 des tiers.
-2 L’ODM indemnise, sur la base d’un contrat, les tiers mandatés pour les frais administratifs, les dépenses de personnel et les frais restants engagés lors de l’accomplissement des tâches visées à l’al. 1. Cette indemnisation peut être versée sous
-forme de forfaits.
-3 L’ODM peut convenir avec le canton abritant un centre qu’il conclue une assu-
+2 Le SEM indemnise, sur la base d’un contrat, les tiers mandatés pour les frais
 
-rance-maladie obligatoire. L’ODM lui verse une indemnité forfaitaire pour les
+administratifs, les dépenses de personnel et les frais restants engagés lors de
+
+10
+
+O sur les phases de test
+
+142.318.1
+
+l’accomplissement des tâches visées à l’al. 1. Cette indemnisation peut être versée
+sous forme de forfaits.
+3 Le SEM peut convenir avec le canton abritant un centre qu’il conclue une assurance-maladie obligatoire. Le SEM lui verse une indemnité forfaitaire pour les
 primes d’assurance-maladie, les participations et les franchises.
 4 Le canton abritant un centre de la Confédération organise l’enseignement de base
 
@@ -681,26 +732,15 @@ Suivi concernant l’aide d’urgence dans les cantons abritant un centre
 1 En collaboration avec le canton abritant un centre, la Conférence des directrices et
 
 directeurs cantonaux des affaires sociales et la Conférence des directrices et directeurs des départements cantonaux de justice et police et sur la base de critères
-déterminés d’un commun accord, l’ODM examine, en commençant six mois après le
-début des phases de test, l’évolution des dépenses liées à l’aide d’urgence pour les
+déterminés d’un commun accord, le SEM examine, en commençant six mois après
+le début des phases de test, l’évolution des dépenses liées à l’aide d’urgence pour les
 personnes frappées d’une décision de renvoi prononcée dans le cadre des phases de
 test. La procédure est régie, par analogie, par l’art. 30, al. 3 à 5, de l’ordonnance 2
-du 11 août 1999 sur l’asile (OA 2)11.
+du 11 août 1999 sur l’asile (OA 2)19.
 2 Le DFJP adapte, sur la base des résultats obtenus conformément à l’al. 1, le mon-
 
 tant du forfait d’aide d’urgence alloué au canton abritant un centre.
-
-11
-
-10
-
-RS 142.312
-
-O sur les phases de test
-
 Art. 33
-
-142.318.1
 
 Autres contributions
 
@@ -717,19 +757,28 @@ Art. 34
 
 Conseil en vue du retour
 
-1 L’ODM encourage, en menant régulièrement des entretiens de conseil dans les
+1 Le SEM encourage, en menant régulièrement des entretiens de conseil dans les
 
 centres de la Confédération, les retours autonomes des personnes dont le renvoi de
 Suisse est exécutoire.
 2 Un premier entretien de conseil peut déjà avoir lieu pendant la phase préparatoire.
-3 L’ODM peut confier les tâches visées à l’al. 1 aux services-conseils cantonaux en
-
+3 Le SEM peut confier les tâches visées à l’al. 1 aux services-conseils cantonaux en
 vue du retour ou à des tiers.
+
+19
+
+RS 142.312
+
+11
+
+142.318.1
 Art. 35
+
+Migration
 
 Indemnisation pour le conseil en vue du retour
 
-L’ODM verse, sur la base d’un contrat, des contributions fédérales aux prestataires
+Le SEM verse, sur la base d’un contrat, des contributions fédérales aux prestataires
 des services-conseils en vue du retour visés à l’art. 34, al. 3, pour les indemniser des
 frais administratifs et des dépenses de personnel engagés. Cette indemnisation peut
 être versée sous forme de forfaits.
@@ -737,10 +786,10 @@ Art. 36
 
 Aide financière supplémentaire
 
-1 L’ODM peut, au titre de l’aide au retour individuelle selon l’art. 74, OA 212, ac-
+1 Le SEM peut, au titre de l’aide au retour individuelle selon l’art. 74, OA 220,
 
-corder une aide financière supplémentaire aux personnes dont la demande d’asile est
-traitée dans le cadre de phases de test.
+accorder une aide financière supplémentaire aux personnes dont la demande d’asile
+est traitée dans le cadre de phases de test.
 2 Cette aide financière supplémentaire s’élève au maximum:
 
 a.
@@ -756,20 +805,10 @@ b.
 3 La durée du séjour est déterminante pour calculer le montant de l’aide financière
 
 supplémentaire. Plus le séjour en Suisse a été long, plus ce montant peut être réduit.
-4 L’ODM n’octroie plus d’aide financière supplémentaire après l’entrée en force de
+4 Le SEM n’octroie plus d’aide financière supplémentaire après l’entrée en force de
 
 la décision de première instance. Au surplus, l’art. 76a OA 2 est applicable par
 analogie.
-
-12
-
-RS 142.312
-
-11
-
-142.318.1
-
-Migration
 
 Chapitre 6
 
@@ -796,6 +835,14 @@ Le recours contre une décision d’asile rendue lors d’une procédure accél�
 de l’art. 17 doit être déposé dans les dix jours qui suivent la notification de cette
 décision.
 
+20
+
+12
+
+RS 142.312
+
+O sur les phases de test
+
 Chapitre 7
 
 Mesures de contrainte
@@ -804,43 +851,34 @@ Art. 39
 
 Ordre de détention
 
-(en dérogation à l’art. 80, al. 1, 2e et 3e phrases, LEtr)
+142.318.1
 
+(en dérogation aux art. 80, al. 1, 2e et 3e phrases, et 80a, al. 1, let. a, LEtr)21
 1 S’agissant de personnes séjournant dans un centre de la Confédération, la compé-
 
-tence d’ordonner une détention en phase préparatoire (art. 75 LEtr)13 ressortit au
+tence d’ordonner une détention en phase préparatoire (art. 75 LEtr)22 ressortit au
 canton abritant ce centre.
 2 Lorsque la décision de renvoi a été notifiée dans un centre de la Confédération et
 
 que l’exécution du renvoi est prévisible, le canton abritant le centre peut placer la
 personne concernée en détention en vue du renvoi ou de l’expulsion afin de garantir
 l’exécution du renvoi.
+3 S’agissant de personnes séjournant dans un centre de la Confédération, la compé-
+
+tence d’ordonner une détention dans le cadre de la procédure Dublin (art. 76a LEtr)
+ressortit au canton abritant ce centre.23
 Art. 40
 
 Participation aux frais de détention
 
-L’ODM conclut avec les autorités compétentes en matière de justice et de sécurité
+Le SEM conclut avec les autorités compétentes en matière de justice et de sécurité
 du canton abritant un centre de la Confédération un accord administratif sur
 l’exécution de la détention visée à l’art. 73 et de la détention visée aux art. 75 à 78
-LEtr14 concernant les personnes séjournant dans ce centre. Le montant de
+LEtr24 concernant les personnes séjournant dans ce centre. Le montant de
 l’indemnité forfaitaire se fonde sur l’art. 15 de l’ordonnance du 11 août 1999 sur
-l’exécution du renvoi et de l’expulsion d’étrangers15.
-
-13
-14
-15
-
-12
-
-RS 142.20
-RS 142.20
-RS 142.281
-
-O sur les phases de test
+l’exécution du renvoi et de l’expulsion d’étrangers25.
 
 Chapitre 8
-
-142.318.1
 
 Disposition finale
 
@@ -849,10 +887,26 @@ Art. 41
 28 septembre 2015.
 2 La modification du 13 décembre 2013 entre en vigueur le 1er février 2014 et a effet
 
-jusqu’au 28 septembre 2015.16
+jusqu’au 28 septembre 2015.26
 
-16
+21
 
+22
+23
+
+24
+25
+26
+
+Nouvelle teneur selon le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+1er juil. 2015 (RO 2015 1849).
+RS 142.20
+Introduit par le ch. I 5 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015
+(RO 2015 1849).
+RS 142.20
+RS 142.281
 Introduit par le ch. I de l’O du 13 déc. 2013, en vigueur depuis le 1er fév. 2014
 (RO 2013 5363).
 
