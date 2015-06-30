@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.113"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrats"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/1894/show_as_json"
+version: "2015-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.113/versions/2113/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1674"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Delegation von Kompetenzen des Regierungsrats
 
 (Delegationsverordnung, DelV)
 
-Vom 10.04.2013 (Stand 01.01.2014)
+Vom 10.04.2013 (Stand 01.07.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -43,7 +43,7 @@ beschliesst:
 - l) die Anordnung von Disziplinarmassnahmen gegenüber den vom Regierungsrat angestellten Staatsanwältinnen und -anwälten, einschliesslich der Stellvertretungen der Leitungen der Staatsanwaltschaften für die Bezirke und der kantonalen Staatsanwaltschaft, beziehungsweise Jugendanwältinnen und -anwälten,
 - m) die Wahl der Mitglieder der Schlichtungsstelle für Gleichstellungsfragen sowie der Mitglieder der Schlichtungsbehörden für Miete und Pacht,
 - n) die Vertretung des Kantons in der Konkordatsbehörde der interkantonalen Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der Jahresrechnung der IPH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-- o) die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der HighTechZentrum Aargau AG und der VIACAR AG.
+- o) \* die Vertretung von 50 % der Stimmen des Kantons an der Generalversammlung der Hightech Zentrum Aargau AG, der innovAARE AG und der VIACAR AG.
 
 ###### § 2 Zuständigkeit des Departements Bildung, Kultur und Sport
 
@@ -220,12 +220,14 @@ Grünenfelder
 | 10.04.2013 | 01.01.2014 | § 11 Abs. 1, lit. a) | eingefügt | 2013/7-06 |
 | 10.04.2013 | 01.01.2014 | § 11 Abs. 1, lit. b) | eingefügt | 2013/7-06 |
 | 10.04.2013 | 01.01.2014 | § 12 Abs. 1, lit. c) | geändert | 2013/7-06 |
+| 29.04.2015 | 01.07.2015 | § 1 Abs. 1, lit. o) | geändert | 2015/3-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.04.2013 | 01.08.2013 | Erstfassung | 2013/3-19 |
+| § 1 Abs. 1, lit. o) | 29.04.2015 | 01.07.2015 | geändert | 2015/3-12 |
 | § 2 Abs. 1, lit. g) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
 | § 11 Abs. 1 | 10.04.2013 | 01.01.2014 | geändert | 2013/7-06 |
 | § 11 Abs. 1, lit. a) | 10.04.2013 | 01.01.2014 | eingefügt | 2013/7-06 |
