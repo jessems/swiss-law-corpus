@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Verordnung vom 9. November 2005 über die Beaufsichtigung von privaten Versicherungsunternehmen (Aufsichtsverordnung, AVO)"
 short: "AVO"
 lang: "de"
-version: "2014-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20140114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20140114-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Versicherungsunternehmen
 961.011
 
 (Aufsichtsverordnung, AVO)
-vom 9. November 2005 (Stand am 1. Januar 2013)
+vom 9. November 2005 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Versicherungsaufsichtsgesetz vom 17. Dezember 20041 (VAG),
@@ -78,18 +78,10 @@ SR 0.961.514
 1
 
 961.011
-Art. 2
 
 Privatversicherung
 
-Rückversicherungscaptives
-
-1 Auf Versicherungsunternehmen, die sich im Besitz einer oder mehrerer Handels-,
-
-Industrie- oder Finanzierungsgesellschaften befinden und ausschliesslich Risiken
-dieser Gesellschaften rückversichern, sind die Artikel 41–53 nicht anwendbar.
-2 Bei komplexer Risikostruktur oder erheblichen Finanzrisiken kann die Eidgenössische Finanzmarktaufsicht (FINMA) im Einzelfall die Artikel 41–53 für anwendbar
-erklären.5
+Art. 25
 
 2. Titel: Aufnahme der Versicherungstätigkeit
 1. Kapitel: Allgemeines
@@ -97,9 +89,9 @@ Art. 3
 
 Umfang der Bewilligung
 
-1 Die FINMA6 erteilt die Bewilligung zum Geschäftsbetrieb für einen oder mehrere
+1 Die Eidgenössische Finanzmarktaufsicht (FINMA) erteilt die Bewilligung zum
 
-Versicherungszweige nach Anhang 1.
+Geschäftsbetrieb für einen oder mehrere Versicherungszweige nach Anhang 1.6
 2 Die Bewilligung zum Betrieb eines Schadenversicherungszweigs ermächtigt auch
 
 zum Betrieb der Versicherungszweige B1–B13, B16 und B18, sofern die zugerechneten Risiken:
@@ -134,24 +126,9 @@ Art. 4
 
 Bewilligung von Fusionen, Spaltungen und Umwandlungen
 
-1 Die FINMA erteilt die Bewilligung nach Artikel 3 Absatz 2 VAG, wenn der Schutz
+1 Die FINMA 7 erteilt die Bewilligung nach Artikel 3 Absatz 2 VAG, wenn der
 
-der Versicherten, insbesondere der Schutz vor Insolvenzrisiken des übernehmenden
-Versicherungsunternehmens und vor Missbräuchen, gewährleistet ist.
-5
-6
-
-2
-
-Fassung gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-Ausdruck gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-
-Aufsichtsverordnung
-
-961.011
-
+Schutz der Versicherten, insbesondere der Schutz vor Insolvenzrisiken des übernehmenden Versicherungsunternehmens und vor Missbräuchen, gewährleistet ist.
 2 Bei Fusionen, Spaltungen und Umwandlungen haben die betroffenen Unternehmen
 
 sicherzustellen, dass bestehende Versicherungsverhältnisse unverändert fortgeführt
@@ -159,6 +136,22 @@ werden.
 3 Fusionen, Spaltungen und Umwandlungen dürfen erst beim Handelsregister zur
 
 Eintragung angemeldet werden, wenn die Bewilligung vorliegt.
+5
+6
+7
+
+2
+
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Ausdruck gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+in Kraft seit 1. Jan. 2009 (AS 2008 5363). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Aufsichtsverordnung
+
+961.011
+
 4 Wurden Fusionen, Spaltungen oder Umwandlungen nach Artikel 3 Absatz 2 VAG
 
 ohne Bewilligung der FINMA im Handelsregister eingetragen, veranlasst diese die
@@ -183,16 +176,13 @@ die Tätigkeit eines Versicherungsunternehmens mehrere Zweige oder
 mehrere Risiken, so ist für die Festsetzung des Mindestkapitals der Zweig oder das
 Risiko mit dem höchsten Betrag massgebend.
 
-2 …7
+2 …8
 
 Art. 7
 
 Lebensversicherung
 
 Das Mindestkapital beträgt für Versicherungsunternehmen, welche die Lebensversicherung betreiben:
-
-7
-
 a.
 
 5 Millionen Franken für die Versicherungszweige A2.1, A2.4 und A7 sowie
@@ -214,19 +204,23 @@ d.
 12 Millionen Franken für den Versicherungszweig A1, sofern Vollschutz
 gewährt wird (Führung Sparprozess in der beruflichen Vorsorge, mit Kapitalschutz, Mindestzinssatz- und Rentenumwandlungssatzgarantie).
 
+Art. 8
+
+Schadenversicherung
+
+Das Mindestkapital beträgt für Versicherungsunternehmen, welche die Schadenversicherung betreiben:
+
+8
+
 Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
 (AS 2006 4425).
 
 3
 
 961.011
-Art. 8
 
 Privatversicherung
 
-Schadenversicherung
-
-Das Mindestkapital beträgt für Versicherungsunternehmen, welche die Schadenversicherung betreiben:
 a.
 
 8 Millionen Franken für die Versicherungszweige B1–B8 und B10–B15;
@@ -272,33 +266,43 @@ ermächtigt sind, beträgt der Organisationsfonds mindestens 300 000 Franken.
 verlangen, wenn sich in der Jahresrechnung ein Verlust abzeichnet oder das Versicherungsunternehmen eine aussergewöhnliche Geschäftsausweitung plant.
 
 3. Kapitel: Gewährsvorschriften
-Art. 12
+Art. 129
 
 Verwaltungsrat
 
-1 Der Verwaltungsrat muss so zusammengesetzt sein, dass er in seiner Gesamtheit den
+1 Der Verwaltungsrat muss so zusammengesetzt sein, dass er die Beaufsichtigung und
 
-Aufgaben zur Beaufsichtigung und Oberleitung des Versicherungsunternehmens
-nachkommen kann; insbesondere muss sichergestellt sein, dass das nötige Versicherungswissen vorhanden ist.
-2 Für jedes neue Mitglied des Verwaltungsrates ist der FINMA innert vierzehn Tagen
+Oberleitung des Versicherungsunternehmens einwandfrei wahrnehmen kann. Im
+Verwaltungsrat muss insbesondere ausreichendes Versicherungswissen vorhanden
+sein.
+2 Jedes Verwaltungsratsmitglied muss über das für seine Aufgabe notwendige Fach-
 
-nach seiner Ernennung das Curriculum Vitae zuzustellen.
+wissen und über ausreichend Zeit für deren Erfüllung verfügen.
+
+9
+
 4
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
 Aufsichtsverordnung
 
-Art. 13
-
 961.011
+
+3 Für jedes neue Mitglied ist der FINMA innert 14 Tagen nach seiner Ernennung das
+
+Curriculum Vitae zuzustellen.
+Art. 1310
 
 Doppelfunktionen
 
-1 Der
+1 Mitglieder des Verwaltungsrates dürfen nicht zugleich Mitglieder der Geschäfts-
 
-Verwaltungsratspräsident beziehungsweise die Verwaltungspräsidentin darf
-nicht zugleich Vorsitzender beziehungsweise Vorsitzende der Geschäftsleitung sein.
+leitung sein.
+2 Die Funktion des internen Revisors oder der internen Revisorin ist mit derjenigen
 
-2 Die FINMA kann dem Versicherungsunternehmen in begründeten Einzelfällen
+des verantwortlichen Aktuars oder der verantwortlichen Aktuarin unvereinbar.
+3 Die FINMA kann dem Versicherungsunternehmen in begründeten Einzelfällen
 
 Ausnahmen bewilligen und diese an Bedingungen knüpfen.
 Art. 14
@@ -310,59 +314,12 @@ Geschäftsführung
 Leitung der ihnen unterstellten Bereiche des Versicherungsunternehmens erforderlichen Kenntnisse verfügen.
 2 Für jedes neue Mitglied der Geschäftsleitung ist der FINMA innert vierzehn Tagen
 
-nach seiner Ernennung das Curriculum Vitae zuzustellen.8
+nach seiner Ernennung das Curriculum Vitae zuzustellen.11
 
 4. Kapitel:
 Ergänzende Vorschriften für ausländische Versicherungsunternehmen
-1. Abschnitt: Solvabilitätsspanne und Kaution
-Art. 15
-1 Das Versicherungsunternehmen verfügt in der Schweiz über unbelastete Vermö-
-
-genswerte im Umfange der geforderten Solvabilitätsspanne, die nach den Artikeln 23–32 für den Geschäftsbetrieb in der Schweiz gefordert wird. Die Kautionswerte nach Absatz 2 werden angerechnet.
-2 Es hinterlegt als Kaution bei der Schweizerischen Nationalbank Vermögenswerte
-
-nach Artikel 79 Absatz 1 Buchstaben a, b, e oder g im Umfange von 10 Prozent der
-geforderten Solvabilitätsspanne, mindestens aber des höchsten der nachgenannten
-Beträge:
-
-8
-
-a.
-
-600 000 Franken für die Versicherungszweige A1–A6, unter Vorbehalt von
-Buchstabe b;
-
-b.
-
-450 000 Franken für die Versicherungszweige A2.1, A2.3, A2.4, A2.6 und
-A7, sofern keine Kapital-, Zins- oder Langlebigkeitsgarantie gewährt wird,
-sowie für Versicherungsunternehmen, welche die Lebensversicherung in der
-Rechtsform einer Genossenschaft betreiben;
-
-c.
-
-280 000 Franken für den Versicherungszweig B14;
-
-d.
-
-80 000 Franken für die Versicherungszweige B10–B13 sowie B15;
-
-e.
-
-60 000 Franken für die Versicherungszweige B1–B8, B16 und B18;
-
-f.
-
-40 000 Franken für die Versicherungszweige B9 und B17.
-
-Fassung gemäss Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(AS 2007 3989).
-
-5
-
-961.011
-
-Privatversicherung
+1. Abschnitt: …
+Art. 1512
 
 2. Abschnitt: Generalbevollmächtigter oder Generalbevollmächtigte
 Art. 16
@@ -380,7 +337,23 @@ rungsgeschäftes verfügen.
 
 der Einsetzung eines oder einer neuen Generalbevollmächtigten sind der
 FINMA das Curriculum Vitae und die Vollmacht der Geschäftsleitung zuzustellen.
+
+10
+11
+12
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
+(AS 2007 3989).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+
+5
+
+961.011
 Art. 17
+
+Privatversicherung
 
 Pflichten und Befugnisse
 
@@ -438,13 +411,6 @@ Art. 18
 Vollmacht
 
 1 In der Vollmacht sind die Rechte und Pflichten nach Artikel 17 zu umschreiben.
-
-6
-
-Aufsichtsverordnung
-
-961.011
-
 2 Die
 
 Ernennung des oder der Generalbevollmächtigten und das Erlöschen der
@@ -460,7 +426,14 @@ Geschäft auf und führt die entsprechenden Bücher und Register.
 2 Auf begründetes Begehren kann die FINMA die Aufbewahrung bestimmter Akten
 
 an einem anderen Ort gestatten.
+
+6
+
+Aufsichtsverordnung
+
 Art. 20
+
+961.011
 
 Auslandgeschäft
 
@@ -468,42 +441,59 @@ Auslandgeschäft
 
 landgeschäft betreiben, müssen den Nachweis erbringen, dass sie im Sitzstaat zur
 Ausübung der Versicherungstätigkeit befugt sind und die Sitzstaatsaufsichtsbehörde
-mit der Errichtung der Niederlassung in der Schweiz einverstanden ist.9
+mit der Errichtung der Niederlassung in der Schweiz einverstanden ist.13
 2 Die
 
 Bestimmungen über den Generalbevollmächtigten oder die Generalbevollmächtigte gelten sinngemäss.
 
 3. Titel: Solvabilität
-1. Kapitel: Grundsätze
+1. Kapitel: Allgemeine Bestimmungen14
 Art. 21
 
 Finanzielle Sicherheit
 
 Die finanzielle Sicherheit bemisst sich nach der Solvabilität und den versicherungstechnischen Rückstellungen.
-Art. 22
+Art. 2215
 
 Methoden zur Bestimmung der Solvabilität
 
-1 Die Solvabilität der Versicherungsunternehmen wird nach zwei Methoden beurteilt:
+1 Die Solvabilität der Versicherungsunternehmen wird nach dem Schweizer Sol-
+
+venztest (Swiss Solvency Test, SST) beurteilt. Wo staatsvertragliche Bestimmungen
+es verlangen, wird sie zusätzlich nach Solvabilität I beurteilt.
+2 Mit dem SST werden die erforderlichen Eigenmittel nach Massgabe der Risiken
+
+festgelegt, denen das Versicherungsunternehmen ausgesetzt ist (Zielkapital), und der
+anrechenbaren Eigenmittel (risikotragendes Kapital).
+3 Mit der Solvabilität I werden die erforderlichen Eigenmittel nach Massgabe des
+
+Geschäftsumfangs (geforderte Solvabilitätsspanne) und der anrechenbaren Eigenmittel (verfügbare Solvabilitätsspanne) festgelegt.
+Art. 22a16
+
+Risikoabsorbierende Kapitalinstrumente
+
+1 Risikoabsorbierende Kapitalinstrumente, insbesondere Hybridkapital, können unter
+
+folgenden Voraussetzungen und nach Genehmigung durch die FINMA in der verfügbaren Solvabilitätsspanne nach Solvabilität I angerechnet und entweder im risikotragenden Kapital oder im Zielkapital nach SST berücksichtigt werden:
+
+13
+14
+15
+16
 
 a.
 
-Solvabilität I: Festlegung der erforderlichen Eigenmittel nach Massgabe des
-Geschäftsumfanges (geforderte Solvabilitätsspanne) und der anrechenbaren
-Eigenmittel (verfügbare Solvabilitätsspanne);
+Sie sind tatsächlich einbezahlt und nicht mit Vermögenswerten des Versicherungsunternehmens sichergestellt.
 
 b.
 
-Schweizer Solvenztest (SST): Festlegung der erforderlichen Eigenmittel nach
-Massgabe der Risiken, denen das Versicherungsunternehmen ausgesetzt ist
-(Zielkapital) und der anrechenbaren Eigenmittel (risikotragendes Kapital).
-
-2 Beide Methoden sind anzuwenden, und zwar unabhängig voneinander.
-
-9
+Sie können nicht mit Forderungen des Versicherungsunternehmens verrechnet werden.
 
 Fassung gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
 7
 
@@ -511,95 +501,94 @@ in Kraft seit 1. Jan. 2009 (AS 2008 5363).
 
 Privatversicherung
 
-2. Kapitel: Solvabilität I
-1. Abschnitt:
-Geforderte Solvabilitätsspanne für Versicherungsunternehmen,
-welche die Lebensversicherung betreiben
-Art. 23
-
-Grundsatz
-
-Die für den gesamten Geschäftsbetrieb des Versicherungsunternehmens erforderliche
-Solvabilitätsspanne ergibt sich durch Addition der geforderten Solvabilitätsspannen
-nach den Artikeln 24–26.
-Art. 24
-
-Berechnung für die Versicherungszweige A1 und A3
-
-1 Die geforderte Solvabilitätsspanne für Versicherungsunternehmen, die die Versi-
-
-cherungszweige A1 und A3 betreiben, entspricht der Summe aus dem ersten und dem
-zweiten Ergebnis.
-2 Für
-
-das erste Ergebnis werden 4 Prozent der mathematischen Rückstellungen
-multipliziert mit dem Quotienten aus den mathematischen Rückstellungen abzüglich
-des in Rückversicherung und Retrozession gegebenen Anteils und den gesamten
-mathematischen Rückstellungen, mindestens aber mit 0,85.
-
-3 Für das zweite Ergebnis wird die Risikosumme nacheinander multipliziert mit dem
-Satz nach Absatz 4 und mit dem Rückversicherungsfaktor.
-4 Der Satz, mit dem die Risikosumme multipliziert wird, beträgt für:
-
-a.
-
-Todesfallversicherungen mit Gesamtlaufzeit bis zu drei Jahren 0,1 Prozent;
-
-b.
-
-Todesfallversicherungen mit Gesamtlaufzeit von über drei bis zu fünf Jahren
-0,15 Prozent;
-
 c.
 
-die übrigen Versicherungen 0,3 Prozent.
+Es ist unwiderruflich festgelegt, dass sie gegenüber den Forderungen aller
+übrigen Gläubiger und Gläubigerinnen im Fall der Liquidation, des Konkurses oder Nachlassvertrages des Versicherungsunternehmens nachgehen oder
+nach dem Eintreten von Bedingungen in statutarisches Eigenkapital gewandelt werden.
 
-5 Der
+d.
 
-Rückversicherungsfaktor ist der Quotient aus der gesamten Risikosumme
-abzüglich des davon in Rückversicherung und Retrozession gegebenen Anteils und
-der gesamten Risikosumme. Er beträgt mindestens 0,5.
-Art. 25
+Im Vertrag ist festgelegt, dass das Versicherungsunternehmen berechtigt oder
+unter gewissen Bedingungen verpflichtet ist, die Zahlung fälliger Schuldzinsen aufzuschieben oder ausfallen zu lassen.
 
-Berechnung für die Versicherungszweige A2, A6 und A7
+e.
 
-1 Die geforderte Solvabilitätsspanne von Versicherungsunternehmen, die die Versi-
+Im Vertrag ist festgelegt, dass die Schuld und die unbezahlten Zinsen einen
+Verlust mittragen, ohne dass das Versicherungsunternehmen zur Einstellung
+der Geschäftstätigkeit gezwungen ist.
 
-cherungszweige A2, A6 und A7 betreiben, entspricht der Summe aus dem ersten und
-dem zweiten Ergebnis.
-2 Das erste Ergebnis berechnet sich wie folgt:
+f.
+
+Der Vertrag enthält keine Klauseln, wonach die Schuld unter anderen Umständen als im Falle der Liquidation des Versicherungsunternehmens vor dem
+vereinbarten Rückzahlungstermin zurückzuzahlen ist.
+
+g.
+
+Sie können nicht auf Initiative des Inhabers oder der Inhaberin und nur mit
+vorheriger Genehmigung der FINMA vorzeitig zurückbezahlt werden. Die
+Genehmigung wird erteilt, wenn das Versicherungsunternehmen nachweist,
+dass die Rückzahlung nicht zu einer Gefährdung der Solvenz führt.
+
+2 Die
+
+FINMA kann die Kriterien für die Anrechnung von risikoabsorbierenden
+Kapitalinstrumenten ausführen, namentlich zur Beurteilung der Qualität der Instrumente, zu deren rechtlicher Durchsetzbarkeit, zur Fungibilität des Kapitals sowie zum
+Ausfallrisiko des Leistungserbringers.
+Art. 22b17
+
+Beschränkung der Anrechenbarkeit unter SST
+
+1 Risikoabsorbierende Kapitalinstrumente können höchstens so weit berücksichtigt
+
+werden, als die Summe der sich ergebenden betragsmässigen Auswirkungen im
+Zielkapital und im risikotragenden Kapital nicht mehr als das Kernkapital beträgt.
+2 Für die Berücksichtigung der risikoabsorbierenden Kapitalinstrumente im risiko-
+
+tragenden Kapital oder im Zielkapital gelten des Weiteren die Beschränkungen nach
+den Artikeln 47 und 49.
+Art. 22c18
+
+Beschränkung der Anrechenbarkeit unter Solvabilität I
+
+1 Für die Anrechnung der risikoabsorbierenden Kapitalinstrumente unter Solvabili-
+
+tät I gelten folgende Beschränkungen:
+
+17
+18
 
 8
 
 a.
 
-Für Versicherungen, bei denen das Versicherungsunternehmen ein Anlagerisiko trägt, werden 4 Prozent der mathematischen Rückstellungen multipliziert mit dem auf diese Versicherungen bezogenen Rückversicherungsfaktor;
+Verbindlichkeiten können gesamthaft bis zu einer Höchstgrenze von 50 Prozent der verfügbaren oder der geforderten Solvabilitätsspanne angerechnet
+werden, wobei der niedrigere der beiden Beträge massgebend ist.
 
 b.
 
-Für Versicherungen mit Gesamtlaufzeit von über fünf Jahren, bei denen das
-Versicherungsunternehmen kein Anlagerisiko trägt, wird 1 Prozent der mathematischen Rückstellungen multipliziert mit dem auf diese Versicherungen
-bezogenen Rückversicherungsfaktor. Zu diesem Produkt werden 25 Prozent
+Verbindlichkeiten mit fester Laufzeit können bis zu einer Höchstgrenze von
+25 Prozent der verfügbaren oder der geforderten Solvabilitätsspanne angerechnet werden, wobei der niedrigere der beiden Beträge massgebend ist.
+
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
 Aufsichtsverordnung
 
 961.011
 
-der Nettoverwaltungskosten des letzten Geschäftsjahres für diese Versicherungen hinzugerechnet, ausser wenn auch die Verwaltungskostenrückstellungen für fünf oder mehr Jahre gebildet werden.
-3 Für die Berechnung des Rückversicherungsfaktors werden anstelle der Risiko-
+2 Die Anrechnung von Verbindlichkeiten mit fester Laufzeit wird in den letzten fünf
 
-summe die mathematischen Rückstellungen für die Versicherungen nach Absatz 2
-Buchstabe a beziehungsweise für die Versicherungen nach Absatz 2 Buchstabe b
-eingesetzt. Er beträgt mindestens 0,85.
-4 Das zweite Ergebnis berechnet sich aus 0,3 Prozent der Risikosumme, multipliziert
+Jahren der Laufzeit um jährlich 20 Prozent des ursprünglichen Nominalbetrages
+reduziert.
+3 Wird dem Gläubiger oder der Gläubigerin ein Kündigungsrecht eingeräumt, so gilt
 
-mit dem Rückversicherungsfaktor nach Artikel 24 Absatz 5.
-Art. 26
+die frühestmögliche Rückzahlung als massgebliches Ende der Laufzeit. Die FINMA
+kann in begründeten Einzelfällen Ausnahmen zulassen.
 
-Berechnung für die Versicherungszweige A4 und A5
-
-Die geforderte Solvabilitätsspanne für die Versicherungszweige A4 und A5 berechnet
-sich nach den Artikeln 27–29.
+2. Kapitel: …
+1. Abschnitt: …
+Art. 23–2619
 
 2. Abschnitt:
 Geforderte Solvabilitätsspanne für Versicherungsunternehmen,
@@ -631,7 +620,11 @@ werden in jedem Fall um 50 Prozent erhöht.
 
 a.
 
+19
+
 Von der Summe der im Direktversicherungsgeschäft und im Rückversicherungsgeschäft im Laufe des letzten Geschäftsjahres eingenommenen Bruttoprämien, einschliesslich Nebeneinnahmen, werden zuerst der Prämienstorno und die direkt mit den Prämien überwälzten Steuern und Gebühren abgezogen;
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
 
 9
 
@@ -739,68 +732,18 @@ Touristische Beistandsleistung
 Beim Versicherungszweig B18 entspricht die Summe der Schadenszahlungen,
 welche in die Berechnung des Schadenindexes eingeht, den Kosten, die dem Unternehmen aus der erbrachten Beistandsleistung erwachsen.
 
-3. Abschnitt:
-Geforderte Solvabilitätsspanne für Versicherungsunternehmen,
-welche die Rückversicherung betreiben
-Art. 33
-
-Rückversicherung der Schadenversicherung
-
-Für die Rückversicherung der Versicherungszweige B1–B18 wird die geforderte
-Solvabilitätsspanne nach dem 2. Abschnitt dieses Kapitels berechnet. Der Mindestquotient nach Artikel 28 Absatz 3 Buchstabe c und Artikel 29 Absatz 3 Buchstabe c
-findet dabei jedoch keine Anwendung.
-Art. 34
-
-Rückversicherung der Kapital- und Rentenversicherung sowie
-der anteilgebundenen Lebensversicherung
-
-1 Für die Rückversicherung der Versicherungszweige A1–A3 ergibt sich die gefor-
-
-derte Solvabilitätsspanne aus der Summe von 4 Prozent der mathematischen Nettorückstellungen und 0,1 Prozent der Nettorisikosumme. Werden mit der Rückversicherung keine Anlagerisiken übertragen, so beträgt der Satz der mathematischen
-Nettorückstellungen 1 Prozent.
-2 Die mathematischen Nettorückstellungen ergeben sich aus den mathematischen
-
-Bruttorückstellungen abzüglich des in Retrozession gegebenen Anteils.
-
-11
-
-961.011
-
-Privatversicherung
-
-3 Die Nettorisikosumme ergibt sich aus der Bruttorisikosumme abzüglich des in
-
-Retrozession gegebenen Anteils.
-Art. 35
-
-Rückversicherung der übrigen Lebensversicherungszweige
-
-1 Die Berechnung der geforderten Solvabilitätsspanne für die Rückversicherung der
-
-Versicherungszweige A4 und A5 richtet sich nach den Bestimmungen über die
-Schadendirektversicherung. Der Mindestquotient nach Artikel 28 Absatz 3 Buchstabe
-c und Artikel 29 Absatz 3 Buchstabe c findet dabei jedoch keine Anwendung.
-2 Die geforderte Solvabilitätsspanne für die Rückversicherung des Ver- sicherungs-
-
-zweiges A6 entspricht 4 Prozent der mathematischen Nettorückstellungen.
-3 Für die Rückversicherung des Versicherungszweiges A7 entspricht die geforderte
-
-Solvabilitätsspanne 1 Prozent des Vermögens der Gemeinschaften.
-Art. 36
-
-Rückversicherung verschiedener Versicherungszweige
-
-Betreibt ein Versicherungsunternehmen Rückversicherung sowohl der Schaden- wie
-der Lebensversicherung, so entspricht die geforderte Solvabilitätsspanne der Summe
-der geforderten Solvabilitätsspannen für die Rückversicherung der betreffenden
-Versicherungszweige.
+3. Abschnitt: …
+Art. 33–3620
 
 4. Abschnitt: Verfügbare Solvabilitätsspanne
 Art. 37
 
 Anrechenbare Eigenmittel
 
-1 Als Eigenmittel anrechenbar sind insbesondere:
+1 Als Eigenmittel anrechenbar sind:21
+
+20
+21
 
 a.
 
@@ -822,6 +765,16 @@ e.
 
 der Organisationsfonds;
 
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+11
+
+961.011
+
+Privatversicherung
+
 f.
 
 der Gewinnvortrag des Vorjahres;
@@ -830,28 +783,14 @@ g.
 
 der Gewinn des abgeschlossenen Geschäftsjahres;
 
-h.
+h.22
 
-in der Lebensversicherung die Rückstellungen für die künftige Überschussbeteiligung, soweit diese den Versicherungsnehmern und Versicherungsnehmerinnen noch nicht zugeteilt worden ist.
+…
 
 2 Auf begründeten Antrag des Versicherungsunternehmens kann die FINMA die
 
 Anrechnung weiterer Elemente als Eigenmittel zulassen, insbesondere:
-a.
-
-12
-
-in der Lebensversicherung und Lebensrückversicherung: Die Differenz zwischen dem nicht oder teilweise gezillmerten Deckungskapital und dem mit
-dem Abschlusskostensatz der Prämie gezillmerten Deckungskapital; diese
-Differenz darf für alle Verträge, bei denen eine Zillmerung möglich ist, nicht
-
-Aufsichtsverordnung
-
-961.011
-
-mehr als 3,5 Prozent des Unterschiedes zwischen Versicherungssumme und
-ungezillmertem Deckungskapital betragen und muss um allfällige aktivierte
-und nicht amortisierte Abschlusskosten gekürzt werden;
+a.23 …
 b.
 
 Rückstellungen für künftige Verpflichtungen und Verluste, die nicht eindeutig einem bestimmten Geschäftsfall zuzuordnen sind;
@@ -862,17 +801,11 @@ Bewertungsreserven als Differenz zwischen den bilanzierten Buchwerten und
 den entsprechenden Marktwerten für alle Werte mit Ausnahme der versicherungstechnischen Rückstellungen und der festverzinslichen Wertpapiere nach
 Artikel 110 Absatz 1, wobei mindestens 50 Prozent der geforderten Solvabilitätsspanne mit anderen Eigenmitteln gedeckt sein müssen;
 
-d.
-
-hybride Instrumente, sofern die Voraussetzungen nach Artikel 39 erfüllt sind.
-
+d.24 risikoabsorbierende Kapitalinstrumente, sofern die Voraussetzungen nach
+den Artikeln 22a–22c erfüllt sind.
 3 Von den anrechenbaren Eigenmitteln abzuziehen sind:
 
-a.
-
-die im unmittelbaren Besitz des Versicherungsunternehmens befindlichen
-eigenen Aktien, die auf eigenes Risiko gehalten werden;
-
+a.25 …
 b.
 
 immaterielle Vermögenswerte;
@@ -883,7 +816,8 @@ der Verlustvortrag des Vorjahres;
 
 d.
 
-der Verlust des abgeschlossenen Geschäftsjahres; und
+risikoabsorbierende Kapitalinstrumente, sofern die Voraussetzungen nach
+den Artikeln 22a–22c erfüllt sind;
 
 e.
 
@@ -898,69 +832,27 @@ abzinsen oder reduzieren, wird die verfügbare Solvabilitätsspanne um die Diffe
 zwischen den nicht abgezinsten oder nicht reduzierten versicherungstechnischen
 Rückstellungen und den abgezinsten oder reduzierten versicherungstechnischen
 Rückstellungen ermässigt. Eine Anpassung für die Abzinsung der in den versicherungstechnischen Rückstellungen enthaltenen Renten ist nicht notwendig.
-Art. 39
 
-Hybride Instrumente
+22
+23
+24
+25
 
-1 Darlehen, Obligationsanleihen und sonstige Verbindlichkeiten mit Eigenkapital-
+12
 
-charakter (hybride Instrumente) sind unter folgenden Voraussetzungen anrechenbar:
-a.
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
 
-Sie sind tatsächlich einbezahlt und nicht mit Vermögenswerten des Versicherungsunternehmens sichergestellt;
-
-b.
-
-Sie können nicht mit Forderungen des Versicherungsunternehmens verrechnet werden;
-
-c.
-
-Ihr Nachgang gegenüber den Forderungen aller übrigen Gläubiger im Fall der
-Liquidation, des Konkurses oder Nachlassvertrages des Versicherungsunternehmens ist vertraglich und unwiderruflich festgelegt;
-
-d.
-
-Die Schuldvereinbarung oder der Emissionsvertrag räumt dem Versicherungsunternehmen das Recht ein, die Zahlung fälliger Schuldzinsen aufzuschieben;
-13
+Aufsichtsverordnung
 
 961.011
 
-Privatversicherung
-
-e.
-
-Die Schuld und die unbezahlten Zinsen müssen einen Verlust mittragen, ohne
-dass das Versicherungsunternehmen zur Einstellung der Geschäftstätigkeit
-gezwungen ist;
-
-f.
-
-Der Vertrag darf keine Klauseln beinhalten, wonach die Schuld unter anderen
-Umständen als im Falle der Liquidation des Versicherungsunternehmens vor
-dem vereinbarten Rückzahlungstermin zurückzahlbar wird;
-
-g.
-
-Sie können nicht auf Initiative des Inhabers und nur mit vorheriger Genehmigung der FINMA vorzeitig zurückbezahlt werden. Um die Genehmigung
-muss spätestens sechs Monate vor dem vorgeschlagenen Rückzahlungszeitpunkt nachgesucht werden. Die FINMA erteilt die Genehmigung, wenn
-das Versicherungsunternehmen nachweist, dass die Rückzahlung nicht dazu
-führt, dass die verfügbare Solvabilitätsspanne unter die geforderte Solvabilitätsspanne sinkt.
-
-2 Für die Anrechnung der hybriden Instrumente gelten folgende Beschränkungen:
-
-a.
-
-Verbindlichkeiten können gesamthaft bis zu einer Höchstgrenze von 50 Prozent des niedrigeren Betrages der verfügbaren oder der geforderten Solvabilitätsspanne angerechnet werden;
-
-b.
-
-Verbindlichkeiten mit fester Laufzeit können bis zu einer Höchstgrenze von
-25 Prozent des niedrigeren Betrages der verfügbaren oder der geforderten
-Solvabilitätsspanne angerechnet werden. Die Anrechnung wird in den letzten
-fünf Jahren der Laufzeit um jährlich 20 Prozent des ursprünglichen Nominalbetrages reduziert. Wird dem Gläubiger ein Kündigungsrecht eingeräumt,
-so gilt die frühestmögliche Rückzahlung als massgebliches Ende der Laufzeit,
-vorbehältlich begründeter Ausnahmen im Einzelfall für Wandelanleihen.
-
+Art. 3926
 Art. 40
 
 Kontrolle und Berichterstattung
@@ -976,37 +868,34 @@ anordnen.
 
 3. Kapitel: Schweizer Solvenztest (SST)
 1. Abschnitt: Zielkapital
-Art. 41
+Art. 4127
 
 Begriff
 
-1 Das Zielkapital entspricht dem risikotragenden Kapital, das zu Beginn des Jahres
+1 Das Zielkapital entspricht dem risikotragenden Kapital (Art. 47–49), das zu Beginn
 
-vorhanden sein muss, damit der Durchschnitt der möglichen Werte des risikotragenden Kapitals Ende des Jahres, die unter einem bestimmten Schwellenwert (Value at
-Risk) liegen (Expected Shortfall nach Anhang 2), grösser oder gleich dem Mindestbetrag nach Absatz 4 ist.
-14
+des Jahres vorhanden sein muss, damit der Durchschnitt der möglichen Werte des
+risikotragenden Kapitals, die unter einem bestimmten Schwellenwert (Value at Risk)
+liegen (Expected Shortfall nach Anhang 2), Ende des Jahres grösser oder gleich dem
+Mindestbetrag nach Absatz 3 ist.
+2 Der Schwellenwert des risikotragenden Kapitals ist derjenige Wert, der vom risi-
 
-Aufsichtsverordnung
+kotragenden Kapital höchstens mit einer bestimmten Wahrscheinlichkeit unterschritten wird. Die FINMA setzt den Wert dieser Wahrscheinlichkeit fest und kündigt
+Änderungen spätestens zwölf Monate vor dem Stichtag an, auf den sich die erste
+SST-Ermittlung bezieht, die von dieser Änderung betroffen ist.
+3 Der
 
-961.011
-
-2 Das risikotragende Kapital ist die Differenz zwischen dem marktnahen Wert der
-
-Anlagen und dem diskontierten bestmöglichen Schätzwert der versicherungstechnischen Verpflichtungen.
-3 Der Schwellenwert des risikotragenden Kapitals ist derjenige Wert, der vom risi-
-
-kotragenden Kapital nur mit einer bestimmten Eintrittswahrscheinlichkeit unterschritten wird. Die FINMA definiert die Eintrittswahrscheinlichkeit. Änderungen in
-der Festlegung der Eintrittswahrscheinlichkeit kündigt die FINMA mindestens ein
-Kalenderjahr vor dem Inkrafttreten an.
-4 Der Mindestbetrag ist der Kapitalaufwand für das während der Dauer der Abwick-
-
-lungen der versicherungstechnischen Verpflichtungen zu stellende risikotragende
-Kapital.
+Mindestbetrag ist der Kapitalaufwand für das risikotragende Kapital, das
+während der Dauer der Abwicklungen der versicherungstechnischen Verpflichtungen
+zu stellen ist.
 Art. 42
 
 Ermittlung
 
 1 Die Ermittlung des Zielkapitals beruht auf:
+
+26
+27
 
 a.
 
@@ -1021,54 +910,22 @@ c.
 einem Aggregationsverfahren, welches die Resultate des Modells und der
 Szenarioauswertung vereinigt.
 
-2 Die FINMA legt die relevanten Risiken fest; dies sind in der Regel Finanz- und
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
-Versicherungsrisiken.
-3 Zur Ermittlung des Zielkapitals werden die Aktiven marktnah und das Fremdkapital
-
-mit dem bestmöglichen Schätzwert bewertet (Anhang 3).
-4 Der marktnahe Wert der Aktiven ist der Marktwert oder, wo ein solcher nicht
-
-verfügbar ist, der Marktwert eines vergleichbaren Aktivums oder ein Wert nach
-Massgabe einer Modellrechnung. Der marktnahe Wert des Fremdkapitals ist die
-Summe aus dem diskontierten bestmöglichen Schätzwert und dem Mindestbetrag
-nach Artikel 41 Absatz 4.
-5 Bei der Ermittlung des Zielkapitals wird die Rückversicherung beziehungsweise.
-
-die Retrozession von Risiken im Rahmen des quantifizierten Risikotransfers vollumfänglich anerkannt. Das Ausfallrisiko von Rückversicherungen wird bei der
-Zielkapitalberechnung berücksichtigt.
-Art. 43
-
-Modell zur Quantifizierung der Risiken
-
-1 Jedes Versicherungsunternehmen muss über ein Modell zur Quantifizierung der
-
-Risiken verfügen.
-2 Die FINMA definiert ein Standardmodell, das in Bezug auf die Finanzrisiken für
-
-alle Versicherungsunternehmen einheitlich, in Bezug auf die Versicherungsrisiken für
-die verschiedenen Versicherungstypen unterschiedlich ausgestaltet ist. Sie kann
-verlangen, dass das Standardmodell entsprechend anzupassen oder ein internes
-Modell zu verwenden ist, falls das Standardmodell der spezifischen Risikosituation
-eines Versicherungsunternehmens zu wenig entspricht.
-
-15
+13
 
 961.011
 
 Privatversicherung
 
-3 Die Versicherungsunternehmen können teilweise oder vollständig eigene Modelle
+2 Die FINMA legt die relevanten Risiken fest; dazu gehören auf jeden Fall Markt-,
 
-(interne Modelle) zur Quantifizierung der Risiken verwenden, sofern diese von der
-FINMA genehmigt werden. Die Genehmigung wird erteilt, wenn die qualitativen,
-quantitativen und organisatorischen Anforderungen der FINMA erfüllt sind.
-4 Die Modelle zur Quantifizierung der Risiken sind regelmässig durch das Versiche-
+Kredit- und Versicherungsrisiken.28
+3– 5 …29
 
-rungsunternehmen zu überprüfen und gegebenenfalls anzupassen.
-5 Wahl, Wechsel und wesentliche Änderungen des Modells bedürfen der Genehmi-
-
-gung durch die FINMA.
+Art. 4330
 Art. 44
 
 Szenarien
@@ -1076,8 +933,7 @@ Szenarien
 1 Die FINMA definiert hypothetische Ereignisse oder die Kombination von Ereig-
 
 nissen (Szenarien), mit deren Eintritt innert Jahresfrist mit einer bestimmten Wahrscheinlichkeit zu rechnen ist und die sich in bestimmtem Ausmass ungünstig auf das
-Versicherungsunternehmen auswirken. Sie legt die Eintrittswahrscheinlichkeit dieser
-Szenarien fest.
+Versicherungsunternehmen auswirken.31
 2 Das Versicherungsunternehmen definiert eigene Szenarien, die seiner individuellen
 
 Risikosituation Rechnung tragen.
@@ -1091,52 +947,99 @@ Aggregation
 Die FINMA legt fest, wie die Ergebnisse der Auswertung der Modelle zur Quantifizierung der Risiken und die Ergebnisse der Auswertung der Szenarien aggregiert
 werden. Für interne Modelle kann sie auf Antrag andere Aggregationsverfahren
 genehmigen.
-Art. 46
+Art. 4632
 
 Verfahren zur Ermittlung
 
-1 Bei der Ermittlung des Zielkapitals, insbesondere in der Lebensversicherung, sind
+1 Bei der Ermittlung des Zielkapitals sind, sofern sie wesentlich sind, zu berücksich-
 
-wesentliche Garantien und eingebettete Optionen zu berücksichtigen.
-2 Die FINMA kann auf Antrag zulassen, dass Diversifikationseffekte, welche sich aus
+tigen:
+a.
 
-der Struktur einer Versicherungsgruppe ergeben, bei der Ermittlung des Zielkapitals
-berücksichtigt werden. Die Berechnung dieser Effekte hat dabei insbesondere der
-begrenzten Fungibilität des Kapitals Rechnung zu tragen.
+in Versicherungsverträgen eingebettete Optionen und Garantien;
 
-2. Abschnitt: Risikotragendes Kapital
-Art. 47
+b.
 
-Begriff
+weitere Garantien sowie Eventualverpflichtungen.
 
-1 Das risikotragende Kapital dient der Bedeckung des Zielkapitals und muss frei und
+2 Bei der Ermittlung des Zielkapitals werden die Rückversicherung und die Retro-
 
-unbelastet sein. Es ergibt sich aus der Summe von Kernkapital und ergänzendem
-Kapital.
+zession von Risiken im Rahmen des quantifizierten Risikotransfers vollumfänglich
+anerkannt. Das Ausfallrisiko von Rückversicherungen ist bei der Zielkapitalberechnung zu berücksichtigen.
+3 Weitere Kapital- und Risikotransferinstrumente, insbesondere empfangene Garan-
 
-16
+tien oder risikoabsorbierende Kapitalinstrumente gemäss den Artikeln 22a und 22b,
+können unter folgenden Voraussetzungen zielkapitalmindernd berücksichtigt werden:
+
+28
+29
+30
+31
+32
+
+14
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
 Aufsichtsverordnung
 
 961.011
 
-2 Ergänzendes Kapital kann bis höchstens 100 Prozent des Kernkapitals angerechnet
+a.
 
-werden. Ausgenommen ist das untere ergänzende Kapital nach Artikel 49 Absatz 2,
-das bis höchstens 50 Prozent des Kernkapitals anrechenbar ist.
-3 Die FINMA kann auf Antrag Ausnahmen von den Begrenzungen nach Absatz 2
+Die Kapital- und Risikotransferinstrumente werden im Einklang mit den
+Bewertungs- und Risikoquantifizierungsgrundsätzen dieses Abschnitts modelliert.
 
-zulassen. Das Versicherungsunternehmen muss insbesondere darlegen, wie die
-Risiken, die Sicherheit und die Verfügbarkeit der Bestandteile des risikotragenden
-Kapitals innerhalb des internen Modells abgebildet werden.
-Art. 48
+b.
+
+Sofern Leistungsempfänger und Leistungserbringer Einheiten einer unter
+FINMA-Aufsicht stehenden Versicherungsgruppe sind, werden die Kapitalund Risikotransferinstrumente konsistent mit dem Modell für den Gruppen-SST nach den Artikeln 198a–198c modelliert.
+
+4 Nach
+
+Absatz 3 zielkapitalmindernd berücksichtigte Instrumente können nicht
+gleichzeitig an das ergänzende Kapital angerechnet werden.
+
+5 Instrumente, welche nicht unter die Bestimmungen der Artikel 22a–22c fallen,
+können gesamthaft bis zu einer Höchstgrenze von 50 Prozent des Kernkapitals zu
+Beginn des Jahres berücksichtigt werden.
+
+2. Abschnitt: Risikotragendes Kapital
+Art. 4733
+
+Begriff und Anrechenbarkeit
+
+1 Das risikotragende Kapital dient der Bedeckung des Zielkapitals. Es ist gleich der
+
+Summe aus Kernkapital und ergänzendem Kapital.
+2 Ergänzendes Kapital kann im risikotragenden Kapital bis höchstens 100 Prozent des
+
+Kernkapitals angerechnet werden. Unteres ergänzendes Kapital nach Artikel 49
+Absatz 2 kann jedoch nur bis höchstens 50 Prozent des Kernkapitals angerechnet
+werden.
+3 Die FINMA kann auf Antrag Ausnahmen von diesen Begrenzungen zulassen. Das
+
+Versicherungsunternehmen muss insbesondere darlegen, wie die Risiken, die
+Sicherheit und die Verfügbarkeit der Bestandteile des risikotragenden Kapitals
+abgebildet werden.
+Art. 4834
 
 Kernkapital
 
-1 Für die Berechnung des Kernkapitals wird die Differenz zwischen marktnah be-
+1 Für die Berechnung des Kernkapitals wird die Differenz zwischen dem marktnahen
 
-werteten Aktiven und dem marktnah bewerteten Fremdkapital zum Mindestbetrag
-nach Artikel 41 Absatz 4 addiert. Davon abgezogen werden:
+Wert der Aktiven und dem marktnahen Wert des Fremdkapitals (Anhang 3) zum
+Mindestbetrag nach Artikel 41 Absatz 3 addiert. Davon abgezogen werden:
+
+33
+34
+
 a.
 
 vorgesehene Dividenden und Kapitalrückzahlungen;
@@ -1152,190 +1055,276 @@ immaterielle Vermögenswerte;
 
 d.
 
-latente Liegenschaftssteuern.
+latente Liegenschaftssteuern, in dem Umfang, in dem keine Verrechnung
+möglich ist.
 
-2 Das
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
-Kernkapital wird auf der Grundlage einer Marktwertbilanz ermittelt, die
-sämtliche ökonomisch relevanten Positionen berücksichtigt. Die FINMA erlässt
-Vorschriften über die Erstellung der Marktwertbilanz auf der Grundlage der statutarischen Bilanz.
-
-3 Das Versicherungsunternehmen kann mit Zustimmung der FINMA Anleihen, die
-
-nur in Aktienkapital des Versicherungsunternehmens umgewandelt werden können,
-und ähnliche innovative Finanzinstrumente an das Kernkapital anrechnen.
-Art. 49
-
-Ergänzendes Kapital
-
-1 Als oberes ergänzendes Kapital gelten hybride Instrumente nach Artikel 39 Ab-
-
-satz 1, welche keinen festen Rückzahlungstermin aufweisen.
-2 Als unteres ergänzendes Kapital gelten hybride Instrumente nach Artikel 39 Ab-
-
-satz 1 mit einer ursprünglichen Laufzeit von mindestens fünf Jahren.
-3 Die Anrechnung der Elemente nach Absatz 2 erfolgt unter folgenden Bedingungen:
-
-a.
-
-Die Anrechnung wird in den letzten fünf Jahren der Laufzeit um jährlich
-20 Prozent des ursprünglichen Nominalbetrages reduziert;
-
-b.
-
-Wird dem Gläubiger ein Kündigungsrecht eingeräumt, so gilt die frühestmögliche Rückzahlung als massgebliches Ende der Laufzeit, vorbehältlich
-begründeter Ausnahmen im Einzelfall für Wandelanleihen.
-
-Art. 50
-
-Ausnahme von der Bedeckung des Zielkapitals
-
-Die FINMA kann in Ausnahmefällen ein Versicherungsunternehmen von der Bedeckung des Zielkapitals mit risikotragendem Kapital teilweise befreien, falls:
-
-17
+15
 
 961.011
 
 Privatversicherung
 
+2 Das
+
+Kernkapital wird auf der Grundlage einer Marktwertbilanz ermittelt, die
+sämtliche ökonomisch relevanten Positionen berücksichtigt (Gesamtbilanzansatz).
+Die FINMA erlässt Vorschriften über die Erstellung der Marktwertbilanz.
+Art. 4935
+
+Ergänzendes Kapital
+
+1 Als oberes ergänzendes Kapital gelten risikoabsorbierende Kapitalinstrumente nach
+
+Artikel 22a Absatz 1 ohne festen Rückzahlungstermin.
+2 Als
+
+unteres ergänzendes Kapital gelten risikoabsorbierende Kapitalinstrumente
+nach Artikel 22a Absatz 1 mit einer ursprünglichen Laufzeit von mindestens fünf
+Jahren.
+
+3 Für die Anrechnung der risikoabsorbierenden Kapitalinstrumente nach Absatz 2
+
+gelten folgende Beschränkungen:
 a.
 
-das Versicherungsunternehmen die Tochter eines anderen Versicherungsunternehmens ist;
+In den letzten fünf Jahren der Laufzeit reduziert sich der anrechenbare Betrag
+um jährlich 20 Prozent des ursprünglichen Nominalbetrags.
 
 b.
 
-das andere Versicherungsunternehmen für sich ebenfalls das risikotragende
-Kapital und das Zielkapital berechnet und diese Berechnung von der FINMA
-überprüft werden kann;
+Wird der Gläubigerin oder dem Gläubiger ein Kündigungsrecht eingeräumt,
+so gilt die frühestmögliche Rückzahlung als massgebliches Ende der Laufzeit.
+Die FINMA kann in begründeten Einzelfällen Ausnahmen zulassen.
 
-c.
+Art. 5036
 
-die Summe der risikotragenden Kapitalien der Tochter und des anderen Versicherungsunternehmens nicht kleiner ist als die Summe der Zielkapitalien
-der Tochter und des anderen Versicherungsunternehmens;
+3. Abschnitt:37 Modelle
+Art. 50a
 
-d.
+Grundsatz
 
-die Tochter vom anderen Versicherungsunternehmen eine Garantie oder eine
-Rückversicherungsdeckung erhält, deren Höhe mindestens der Differenz des
-Zielkapitals und des risikotragenden Kapitals der Tochter entspricht;
+1 Das
 
-e.
+Versicherungsunternehmen bestimmt seine Solvabilität nach einem Standardmodell der FINMA.
 
-die Garantie oder die Rückversicherungsdeckung rechtlich in der Schweiz
-durchsetzbar ist und die Tochter oder das andere Versicherungsunternehmen
-den Nachweis erbringt, dass der allfällige Kapitalfluss der unter Buchstabe b
-genannten Garantie oder Deckung nicht durch eine Behörde oder Instanz
-behindert werden kann;
+2 Das Versicherungsunternehmen kann seine Solvabilität teilweise oder ganz nach
 
-f.
+einem eigenen Modell (internes Modell) bestimmen, wenn dieses von der FINMA
+genehmigt ist.
+Art. 50b
 
-triftige ökonomische Gründe für die Nichtbedeckung des Zielkapitals der
-Tochter vorliegen; und
+Standardmodelle
 
-g.
+1 Die FINMA erarbeitet oder bezeichnet Standardmodelle, welche die Risikoprofile
 
-die Interessen der Versicherten gewahrt sind.
+der meisten Versicherungsunternehmen abbilden.
+2 Sie entscheidet, welches Standardmodell ein Versicherungsunternehmen zu ver-
 
-3. Abschnitt: Ergänzende Bestimmungen
-Art. 51
+wenden hat.
+
+35
+36
+37
+
+16
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+Aufsichtsverordnung
+
+961.011
+
+3 Sie kann verlangen, dass das Standardmodell anzupassen oder ein anderes Stan-
+
+dardmodell oder ein internes Modell nach Artikel 50c zu verwenden ist, falls das
+verwendete Standardmodell der spezifischen Risikosituation eines Versicherungsunternehmens nicht entspricht.
+Art. 50c
+
+Interne Modelle
+
+Die FINMA genehmigt einem Versicherungsunternehmen die Verwendung eines
+internen Modells, wenn:
+a.
+
+die Standardmodelle die spezifische Risikosituation nicht genügend widerspiegeln würden; und
+
+b.
+
+die qualitativen, quantitativen und organisatorischen Anforderungen der
+FINMA erfüllt sind.
+
+Art. 50d
+
+Genehmigung, Wechsel und Anpassung des Modells
+
+1 Wahl, Wechsel und wesentliche Änderungen des Modells sind von der FINMA
+
+genehmigen zu lassen. Die FINMA kann bis zur Genehmigung die Verwendung eines
+angepassten internen Modells oder eines Standardmodells anordnen.
+2 Sie gewährt im Einzelfall angemessene Übergangsmodalitäten und -fristen für den
+
+Wechsel von einem internen Modell zu einem Standardmodell und berücksichtigt
+dabei die kostenmässige Belastung des Versicherungsunternehmens, insbesondere
+die Belastung durch Kapitalkosten.
+3 Das Modell ist regelmässig durch das Versicherungsunternehmen zu überprüfen und
+
+gegebenenfalls anzupassen.
+
+4. Abschnitt: Weitere Bestimmungen38
+Art. 50e39
+
+Vereinfachungen
+
+Die FINMA kann für Versicherungsunternehmen Vereinfachungen bei der Durchführung des SST verfügen, wenn besondere Umstände, namentlich der kleine Geschäftsumfang, die geringfügige Komplexität oder die unproblematische Risikosituation, dies rechtfertigen.
+Art. 50f40
+
+Aufschläge auf dem Zielkapital und Abschläge auf dem
+risikotragenden Kapital
+
+Die FINMA kann der Risikosituation angemessene Kapitalaufschläge auf dem
+Zielkapital oder Kapitalabschläge auf dem risikotragenden Kapital verfügen:
+a.
+38
+39
+40
+
+bei unzureichender Modellierung;
+Ursprünglich 3. Abschn. Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1.
+Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+17
+
+961.011
+b.
+
+Privatversicherung
+
+zur Abdeckung weiterer, nicht berücksichtigter Risiken, insbesondere operationeller Risiken und Konzentrationsrisiken.
+
+Art. 5141
 
 Häufigkeit der Ermittlung
 
 1 Das Zielkapital und das risikotragende Kapital sind jährlich zu ermitteln.
-2 Ändert sich die Risikosituation eines Versicherungsunternehmens erheblich, so ist
+2 Sofern die Risikosituation eines Versicherungsunternehmens dies erfordert, kann
 
-das Zielkapital auch unterjährig näherungsweise zu bestimmen und der FINMA
-mitzuteilen.
-Art. 52
+die FINMA die Frequenz der Ermittlung erhöhen. Sie kann in diesem Fall auch eine
+näherungsweise Bestimmung des risikotragenden Kapitals oder des Zielkapitals
+zulassen.
+Art. 5242
 
 Datenerhebung
 
-Das Versicherungsunternehmen erhebt und erfasst die relevanten Daten in einer
-Form, welche die Berechnung des Zielkapitals, des risikotragenden Kapitals sowie
-der marktnahen Rückstellungen ermöglicht.
+Das Versicherungsunternehmen erhebt und erfasst die relevanten Daten so, dass das
+Zielkapital, das risikotragende Kapital sowie der marktnahe Wert der Versicherungsverpflichtungen berechnet werden können.
 Art. 53
 
 SST-Bericht
 
 1 Das Versicherungsunternehmen verfasst über die Berechnung des Zielkapitals und
 
-des risikotragenden Kapitals jährlich einen Bericht (SST-Bericht). Dieser ist von der
-Geschäftsleitung zu unterzeichnen und der FINMA einzureichen.
+des risikotragenden Kapitals jährlich einen Bericht. Dieser ist von der Geschäftsleitung zu unterzeichnen und der FINMA einzureichen. Die FINMA kann häufigere
+Informationen einfordern, sofern die Risikosituation dies gebietet.43
 2 Der SST-Bericht enthält alle relevanten Informationen, die zum Verständnis der
 
 Berechnung des Zielkapitals und des risikotragenden Kapitals sowie zur Risikosituation des Versicherungsunternehmens notwendig sind.
+3 Die FINMA legt den Termin für die Einreichung jährlich unter Ansetzung einer
+
+angemessenen Frist fest.
+Art. 53a44
+
+Stresstests
+
+Die FINMA kann zusätzlich zum SST-Bericht namentlich für Marktvergleiche
+SST-Berechnungen sowie standardisierte Stresstests verlangen.
+
+41
+42
+43
+44
 
 18
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
 Aufsichtsverordnung
 
 961.011
 
-3 Die FINMA legt den Termin für die Einreichung jährlich unter Ansetzung einer
-
-angemessenen Frist fest.
-
 4. Titel:
 Versicherungstechnische Rückstellungen und gebundenes Vermögen
 1. Kapitel: Versicherungstechnische Rückstellungen
-1. Abschnitt: Bildung und Auflösung
+1. Abschnitt:45 Grundsätze
 Art. 54
-1 Das Versicherungsunternehmen weist ausreichende versicherungstechnische Rück-
+1 Das Versicherungsunternehmen verfügt über ausreichende versicherungstechnische
 
-stellungen nach. Diese setzen sich zusammen aus:
-a.
+Rückstellungen.
+2 Es löst nicht mehr benötigte versicherungstechnische Rückstellungen auf.
+3 Es nennt im Geschäftsplan die Bedingungen der Bildung und der Auflösung der
 
-den versicherungstechnischen Rückstellungen zur Abdeckung der erwarteten
-Verpflichtungen;
+versicherungstechnischen Rückstellungen. Es dokumentiert die verwendeten Rückstellungsmethoden und die Bewertung der versicherungstechnischen Verbindlichkeiten.
+4 Die FINMA regelt die Einzelheiten bezüglich Art und Umfang der versicherungs-
 
-b.
-
-den Schwankungsrückstellungen zum Ausgleich der Volatilität des Geschäfts
-unter Berücksichtigung der Diversifikation, der Grösse und der Struktur der
-Versicherungsportefeuilles.
-
-2 Das Versicherungsunternehmen löst nicht mehr benötigte versicherungstechnische
-
-Rückstellungen auf.
-3 Im
-
-Geschäftsplan nennt das Versicherungsunternehmen die Bedingungen der
-Bildung und der Auflösung der versicherungstechnischen Rückstellungen. Es dokumentiert die verwendeten Rückstellungsmethoden und die Bewertung der versicherungstechnischen Verbindlichkeiten.
-
-4 Die
-
-FINMA regelt die Einzelheiten bezüglich Art und Umfang der versicherungstechnischen Rückstellungen.
+technischen Rückstellungen.
 
 2. Abschnitt: Lebensversicherung
-Art. 55
+Art. 5546
 
 Arten versicherungstechnischer Rückstellungen
 
-1 Zur
-
-Bestimmung des Sollbetrages des gebundenen Vermögens sind folgende
-versicherungstechnischen Rückstellungen heranzuziehen:
+Versicherungstechnische Rückstellungen sind:
 a.
 
-das Deckungskapital für die laufenden Versicherungsverträge, nach Abzug
-der darauf gewährten Darlehen, der vorausbezahlten Versicherungsleistungen
-und der ausstehenden Prämien;
+Rückstellungen, die nach den Tarifgrundlagen der laufenden Versicherungsverträge oder nach vorsichtigeren Grundlagen berechnet werden;
 
 b.
 
-die Rückstellungen für noch nicht aufgebrauchte Verwaltungskostenprämien;
+Rückstellungen, die zur Bildung ausreichender Rückstellungen erforderlich
+sind;
 
 c.
 
-die Prämienüberträge;
+Rückstellungen, die nach aktuariellen und im Geschäftsplan festgehaltenen
+Methoden gebildet werden, um die Erfüllbarkeit der Verpflichtungen aus den
+Versicherungsverträgen weiter zu erhöhen.
 
-d.
+Art. 5647
 
-die Rückstellungen für eingetretene, noch nicht ausbezahlte Versicherungsleistungen;
+Sollbetrag des gebundenen Vermögens
 
-e.
+1 Der Sollbetrag des gebundenen Vermögens setzt sich zusammen aus:
 
-die Rentenverstärkungen und die Rückstellungen für Langlebigkeit;
+45
+46
+47
+
+a.
+
+den versicherungstechnischen Rückstellungen nach Artikel 55 Buchstaben a
+und b;
+
+b
+
+den Verbindlichkeiten aus Versicherungstätigkeit gegenüber Versicherungsnehmerinnen und -nehmern;
+
+c.
+
+dem Zuschlag nach Artikel 18 VAG.
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
 19
 
@@ -1343,53 +1332,21 @@ die Rentenverstärkungen und die Rückstellungen für Langlebigkeit;
 
 Privatversicherung
 
-f.
+2 Von den versicherungstechnischen Rückstellungen gemäss Absatz 1 Buchstabe a
 
-die Rückstellungen für die Garantie des Rentenumwandlungssatzes;
-
-g.
-
-die Rückstellungen für Zinsgarantien;
-
-h.
-
-die Rückstellungen für Tarifumstellungen und Tarifsanierungen;
-
-i.
-
-die den Versicherten zugeteilten Überschussanteile;
-
-j.
-
-die Rückstellungen für Ansprüche auf Schlussüberschussanteile;
-
-k.
-
-der Teuerungsfonds;
-
-l.
-
-die Rückstellungen zum Ausgleich von Schwankungen in der Zeit auf der
-Passivseite, soweit aufsichtsrechtlich vorgeschrieben; und
-
-m. die Rückstellungen für weitere vertraglich zugesicherte Garantien und Wahlmöglichkeiten.
-2 Nicht zu den versicherungstechnischen Rückstellungen zur Bestimmung des Soll-
-
-betrages des gebundenen Vermögens gehören insbesondere Rückstellungen zum
-Ausgleich über die Zeit auf der Aktivseite sowie auf der Passivseite, soweit diese
-Rückstellungen nicht aufsichtsrechtlich vorgeschrieben sind.
-Art. 56
-
-Sollbetrag des gebundenen Vermögens
-
-Der Sollbetrag des gebundenen Vermögens setzt sich zusammen aus:
+können in Abzug gebracht werden:
 a.
 
-den versicherungstechnischen Rückstellungen nach Artikel 55 Absatz 1;
+Policendarlehen;
 
 b.
 
-dem Zuschlag nach Artikel 18 VAG.
+vorausbezahlte Versicherungsleistungen;
+
+c.
+
+ausstehende Prämien, soweit diese mit Versicherungsleistungen verrechnet
+werden können.
 
 Art. 57
 
@@ -1399,176 +1356,136 @@ Sollbetrag für die Kranken- und Unfallversicherung
 
 Kranken- und Unfallversicherung, so berechnet sich die Höhe des Sollbetrages für
 diese beiden Zweige nach den Regeln des Sollbetrages für die Kranken- und Unfallversicherung.
-2 In diesem Fall werden die Sollbeträge für die Lebensversicherung sowie für die
+2 …48
 
-Kranken- und die Unfallversicherung gemeinsam in das gebundene Vermögen eingestellt.
-Art. 58
+Art. 5849
 
 Grundsatz der Einzelberechnung
 
-1 Das Versicherungsunternehmen berechnet die versicherungstechnischen Rückstel-
+1 Das
 
-lungen für jeden Vertrag getrennt und nach einem vorsichtigen prospektiven Verfahren.
-2 Es kann zusätzliche Rückstellungen bilden, die nicht individualisiert gerechnet sind
+Versicherungsunternehmen berechnet die versicherungstechnischen Rückstellungen gemäss Artikel 55 Buchstabe a für jeden einzelnen Vertrag.
 
-und der Absicherung allgemeiner Risiken dienen.
+2 Nicht individualisiert, sondern unter Berücksichtigung aller Verträge zu berechnen
 
-20
-
-Aufsichtsverordnung
-
+sind die versicherungstechnischen Rückstellungen gemäss Artikel 55 Buchstaben b
+und c.
 Art. 59
-
-961.011
 
 Bruttoprinzip
 
 Das Versicherungsunternehmen bildet alle versicherungstechnischen Rückstellungen
 ohne Berücksichtigung einer allfälligen Rückversicherung. Die FINMA kann in
 begründeten Fällen Ausnahmen zulassen.
-Art. 60
+Art. 60 und 6150
+Art. 6251
 
-Zinssatz für die Berechnung der technischen Rückstellungen
+Verstärkung versicherungstechnischer Rückstellungen
 
-Das Versicherungsunternehmen verwendet für die Berechnung der technischen
-Rückstellungen einen technischen Zinssatz, welcher den für die Tarifierung verwendeten technischen Zinssatz nicht überschreiten darf.
-Art. 61
+1 Die FINMA kann dem Versicherungsunternehmen die Bewilligung zur planmäs-
 
-Biometrische Grundlagen für die Berechnung der technischen
-Rückstellungen
+sigen Verstärkung der versicherungstechnischen Rückstellungen über einen Zeitraum
+von höchstens zehn Jahren erteilen.
+2 Die Verstärkungen der versicherungstechnischen Rückstellungen sind individuell
 
-Für die Berechnung der technischen Rückstellungen verwendet das Versicherungsunternehmen dieselben oder vorsichtigere biometrische Grundlagen als diejenigen,
-die es für die Tarifierung verwendet.
-Art. 62
+pro versicherte Person zu führen, sofern sie dieser bei ihrem Ausscheiden aus dem
+Kollektiv mitgegeben werden müssen.
+48
+49
+50
+51
 
-Verstärkung der technischen Rückstellungen
+20
 
-1 Das Versicherungsunternehmen überwacht die Tarifgrundlagen ständig und erhöht
-
-die versicherungstechnischen Rückstellungen, sobald sie sich gemessen an den als
-angemessen betrachteten Tarifgrundlagen als ungenügend erweisen.
-2 Die Erhöhung der versicherungstechnischen Rückstellungen erfolgt grundsätzlich
-
-aus den bestandesindividuell erwirtschafteten Überschüssen. Die FINMA kann dem
-Versicherungsunternehmen die Bewilligung zur planmässigen Vornahme der Verstärkung der versicherungstechnischen Rückstellungen (Deckungskapitalverstärkungen) über einen Zeitraum von höchstens zehn Jahren erteilen.
-3 Die
-
-Deckungskapitalverstärkungen sind individuell pro versicherte Person zu
-führen, sofern sie dieser bei ihrem Ausscheiden aus dem Kollektiv mitgegeben
-werden müssen.
-
-4 Die FINMA kann in begründeten Fällen zusätzliche Verstärkungen der technischen
-
-Rückstellungen anordnen.
-Art. 63
-
-Deckung der Rückkaufswerte
-
-Die technischen Rückstellungen abzüglich allfällig aktivierter Abschlusskosten
-müssen die Rückkaufswerte jederzeit decken.
-Art. 64
-
-Anteilgebundene Lebensversicherung
-
-Gibt das Versicherungsunternehmen im Rahmen von anteilgebundenen Lebensversicherungsverträgen Garantien für den Rückkaufs-, den Erlebens- oder den Todesfall
-ab, so hat es für diese Garantien Rückstellungen zu bilden.
-
-21
-
-961.011
-Art. 65
-
-Privatversicherung
-
-Zillmerung der Deckungskapitalien und Aktivierung nicht
-getilgter Abschlusskosten
-
-1 Die Zillmerung der Deckungskapitalien ist nicht zulässig. Hiervon ausgenommen
-
-sind die Deckungskapitalien der Niederlassungen schweizerischer Versicherungsunternehmen in Staaten, in denen die Zillmerung aufsichtsrechtlich zugelassen ist.
-2 Die Aktivierung von noch nicht getilgten Abschlusskosten ist grundsätzlich zuläs-
-
-sig. Die FINMA erlässt Richtlinien betreffend den Umfang und die Modalitäten der
-Aktivierung. Sie kann in begründeten Fällen die Aktivierung verbieten.
-Art. 66
-
-Weitere technische Rückstellungen
-
-1 Das Versicherungsunternehmen bildet Rückstellungen für:
-
-a.
-
-bereits zugeteilte Überschussanteile; und
-
-b.
-
-die Finanzierung von Schlussüberschussanteilen.
-
-2 Diese Rückstellungen sind voneinander getrennt und unabhängig vom Überschuss-
-
-fonds zu bilden.
-Art. 67
-
-Schwankungsrückstellungen
-
-Das Versicherungsunternehmen bildet ausreichende Schwankungsrückstellungen für
-die Risikoversicherungen.
-
-3. Abschnitt: Schadenversicherung
-Art. 68
-
-Sollbetrag des gebundenen Vermögens
-
-1 Der Sollbetrag des gebundenen Vermögens setzt sich zusammen aus:
-
-22
-
-a.
-
-den versicherungstechnischen Rückstellungen nach Geschäftsplan ohne Berücksichtigung der Rückversicherung;
-
-b.
-
-den gemäss Geschäftsplan gebildeten und den einzelnen Zweigen zuordenbaren übrigen Rückstellungen;
-
-c.
-
-den Alterungsrückstellungen in der Krankenzusatzversicherung nach Geschäftsplan;
-
-d.
-
-den Schwankungsrückstellungen in der Kreditversicherung nach Methode
-Nr. 2 im Anhang Nr. 5 zum Abkommen vom 10. Oktober 1989 zwischen der
-Schweizerischen Eidgenossenschaft und der EWG betreffend die Direktversicherung mit Ausnahme der Lebensversicherung, unter Vorbehalt von Absatz 3;
-
-e.
-
-den weiteren für einzelne Versicherungszweige aufsichtsrechtlich vorgeschriebenen Rückstellungen;
-
-f.
-
-einem Zuschlag nach Artikel 18 VAG.
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mitWirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
 Aufsichtsverordnung
 
 961.011
 
-2 Die
+3 Die FINMA kann in begründeten Fällen zusätzliche Verstärkungen der versiche-
 
-Forderungen gegen die Rückversicherer aus Rückversicherungsverträgen
-können auf Antrag ganz oder teilweise zur Bestellung des gebundenen Vermögens
-zugelassen werden.
+rungstechnischen Rückstellungen anordnen.
+Art. 6352
 
-3 Versicherungsunternehmen, welche die Kreditversicherung betreiben, sind von der
+Deckung der Abfindungswerte
 
-Bildung von Schwankungsrückstellungen nach Absatz 1 Buchstabe d befreit, sofern
-ihre zum Soll gestellten Prämieneinnahmen in diesem Versicherungszweig weniger
-als 4 Prozent der Gesamtsumme der zum Soll gestellten Prämieneinnahmen ausmachen und weniger als 4 Millionen Franken betragen.
-Art. 69
+Die versicherungstechnischen Rückstellungen abzüglich der Beträge allfälliger
+aktivierter Abschlusskosten müssen die Abfindungswerte jederzeit decken.
+Art. 6453
+Art. 6554
+
+Zillmerung versicherungstechnischer Rückstellungen und
+Aktivierung nicht getilgter Abschlusskosten
+
+1 Die Zillmerung der versicherungstechnischen Rückstellungen ist nicht zulässig.
+
+Davon ausgenommen sind die versicherungstechnischen Rückstellungen der Niederlassungen schweizerischer Versicherungsunternehmen in Staaten, in denen die
+Zillmerung aufsichtsrechtlich zugelassen ist.
+2 Die Aktivierung noch nicht getilgter Abschlusskosten ist grundsätzlich zulässig. Die
+
+FINMA erlässt Richtlinien betreffend den Umfang und die Modalitäten der Aktivierung. Sie kann in begründeten Fällen die Aktivierung verbieten.
+Art. 66–6755
+
+3. Abschnitt: Schadenversicherung
+Art. 6856
+
+Sollbetrag des gebundenen Vermögens
+
+1 Der Sollbetrag des gebundenen Vermögens setzt sich zusammen aus:
+
+a.
+
+den versicherungstechnischen Rückstellungen nach Artikel 69;
+
+b.
+
+den Verbindlichkeiten aus der Versicherungstätigkeit gegenüber Versicherungsnehmerinnen und -nehmern;
+
+c.
+
+dem Zuschlag nach Artikel 18 VAG.
+
+2 Die versicherungstechnischen Rückstellungen werden ohne Berücksichtigung der
+
+Rückversicherung gebildet. Die FINMA kann auf Antrag die rückversicherten
+Anteile der versicherungstechnischen Rückstellungen ganz oder teilweise zur Bestellung des gebundenen Vermögens zulassen.
+
+52
+53
+54
+55
+56
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+21
+
+961.011
+
+Privatversicherung
+
+3 Ausstehende Prämien können von den versicherungstechnischen Rückstellungen in
+
+Abzug gebracht werden, soweit keine Versicherungsdeckung besteht oder soweit die
+ausstehenden Prämien mit Versicherungsleistungen verrechnet werden können.
+Art. 6957
 
 Arten versicherungstechnischer Rückstellungen
 
-Zu den versicherungstechnischen Rückstellungen gehören:
+1 Versicherungstechnische Rückstellungen sind:
+
 a.
 
 die Prämienüberträge;
@@ -1591,12 +1508,23 @@ die Rückstellungen für vertragliche Überschussbeteiligungen;
 
 f.
 
-die Rentendeckungskapitalien;
+die versicherungstechnischen Rückstellungen für Renten;
 
 g.
 
-die übrigen technischen Rückstellungen, welche genau zu bezeichnen sind
-und deren Zweck zu umschreiben ist.
+alle übrigen Rückstellungen, die zur Bildung ausreichender Rückstellungen
+erforderlich sind.
+
+2 Schwankungsrückstellungen in der Kreditversicherung werden nach der Methode
+
+Nr. 2 des Anhangs Nr. 5 zum Abkommen vom 10. Oktober 198958 zwischen der
+Schweizerischen Eidgenossenschaft und der EWG betreffend die Direktversicherung
+mit Ausnahme der Lebensversicherung gebildet.
+3 Versicherungsunternehmen, welche die Kreditversicherung betreiben, sind von der
+
+Bildung von Schwankungsrückstellungen befreit, sofern ihre zum Soll gestellten
+Prämieneinnahmen in diesem Versicherungszweig weniger als 4 Prozent der Gesamtsumme der zum Soll gestellten Prämieneinnahmen ausmachen und weniger als
+4 Millionen Franken betragen.
 
 2. Kapitel: Gebundenes Vermögen
 1. Abschnitt: Allgemeines
@@ -1605,6 +1533,12 @@ Art. 70
 Mindestbetrag
 
 Das gebundene Vermögen beträgt bei seiner Bestellung mindestens:
+
+57
+58
+
+22
+
 a.
 
 750 000 Franken für Versicherungsunternehmen, welche die Lebens- versicherung betreiben;
@@ -1613,36 +1547,35 @@ b.
 
 100 000 Franken für Versicherungsunternehmen, welche die Schaden- versicherung betreiben.
 
-Art. 71
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+SR 0.961.1
 
-Zeitpunkt der Ermittlung des Sollbetrages des gebundenen
-Vermögens
+Aufsichtsverordnung
 
-1 Das Versicherungsunternehmen hat den Sollbetrag für jedes gebundene Vermögen
-
-gesondert auf den Zeitpunkt des Rechnungsabschlusses zu berechnen.
-2 Auf
-
-begründetes Begehren des Versicherungsunternehmens kann die FINMA
-verfügen, dass der Sollbetrag auf einen anderen Zeitpunkt berechnet wird.
-
-3 Die FINMA kann jederzeit eine Neuberechnung oder eine Schätzung des Soll-
-
-betrages verlangen.
-
-23
+Art. 7159
 
 961.011
-Art. 72
 
-Privatversicherung
+Ermittlung des Sollbetrags des gebundenen Vermögens
+
+1 Das
+
+Versicherungsunternehmen berechnet den Sollbetrag für jedes gebundene
+Vermögen gesondert aufgrund der jeweils aktuellen versicherungstechnischen Rückstellungen.
+
+2 Die FINMA kann in begründeten Fällen unterjährig fundierte Schätzungen der
+
+aktuellen versicherungstechnischen Rückstellungen zulassen.
+Art. 72
 
 Berichterstattung
 
 1 Innert drei Monaten nach Abschluss des Rechnungsjahres teilt das Versicherungs-
 
-unternehmen der FINMA den Sollbetrag für jedes gebundene Vermögen zusammen
-mit dem Verzeichnis der Deckungswerte mit.
+unternehmen der Prüfgesellschaft den per Ende des Rechnungsjahres berechneten
+Sollbetrag für jedes gebundene Vermögen zusammen mit dem Verzeichnis der
+Deckungswerte mit. Innert vier Monaten nach Abschluss des Rechnungsjahres
+erstattet das Versicherungsunternehmen der FINMA Bericht.60
 2 Die Versicherungsunternehmen mit Sitz in der Schweiz müssen zudem Bericht
 
 erstatten über jeden ausländischen Versicherungsbestand, für den sie im Ausland
@@ -1662,30 +1595,38 @@ Deckung
 
 dene Vermögen unverzüglich zu ergänzen. Die FINMA kann in besonderen Fällen
 eine Frist zur Ergänzung einräumen.
-Art. 75
+Art. 7561
 
-Effektenleihe
+Effektenleihe und Pensionsgeschäft
 
-1 Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) durch
+Die FINMA erlässt Vorschriften über die Effektenleihe (Securities Lending) und das
+Pensionsgeschäft (Repo, Reverse Repo) durch Versicherungsunternehmen, insbesondere über:
 
-Versicherungsunternehmen, insbesondere über:
+59
+60
+61
+
 a.
 
 die Modalitäten der Sicherstellung;
 
 b.
 
-die Ausgestaltung der Verträge; und
+die Ausgestaltung der Verträge;
 
 c.
 
-den Umfang.
+deren Umfang.
 
-2 Als Effektenleihe gilt ein darlehensähnliches Rechtsgeschäft, mit welchem das
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
-Versicherungsunternehmen vorübergehend bestimmte Effekten auf den Borger
-überträgt und dieser verpflichtet wird, Effekten gleicher Art, Menge und Güte zurückzuerstatten und die während der Dauer der Effektenleihe anfallenden Erträge dem
-Versicherungsunternehmen zu überweisen.
+23
+
+961.011
+
+Privatversicherung
 
 2. Abschnitt: Bestellung
 Art. 76
@@ -1697,13 +1638,6 @@ Allgemeine Grundsätze
 sung von Vermögenswerten. Es erfasst und kennzeichnet diese Werte so, dass es
 jederzeit ohne Verzug nachweisen kann, welche Werte zum gebundenen Vermögen
 gehören und dass der Sollbetrag des gebundenen Vermögens gedeckt ist.
-
-24
-
-Aufsichtsverordnung
-
-961.011
-
 2 Die Werte des gebundenen Vermögens sind in erster Linie unter dem Gesichtspunkt
 
 der Sicherheit, der tatsächlichen finanziellen Lage sowie der Struktur und der zu
@@ -1711,11 +1645,11 @@ erwartenden Entwicklung des Versicherungsbestandes auszuwählen.
 3 Im Übrigen ist ein marktgerechter Ertrag bei zweckmässiger Diversifikation anzu-
 
 streben und der voraussehbare Bedarf an flüssigen Mitteln jederzeit sicher- zustellen.
-Art. 77
+Art. 7762
 
 Separate gebundene Vermögen
 
-1 Separate gebundene Vermögen sind zu bestellen für:
+1 Je ein separates gebundenes Vermögen ist insbesondere zu bestellen für:
 
 a.
 
@@ -1723,25 +1657,38 @@ die Versicherungen der beruflichen Vorsorge;
 
 b.
 
-den Sparteil der Versicherungsverträge in den Versicherungszweigen A2.1,
-A2.2 und A2.3; und
+die Versichertenansprüche aus Versicherungsverträgen in den Versicherungszweigen A2.1, A2.2, A2.3 und A6.1;
 
 c.
 
-den Sparteil der Versicherungsverträge in den Versicherungszweigen A2.4,
-A2.5 und A2.6.
+die Versichertenansprüche aus Versicherungsverträgen in den Versicherungszweigen A2.4, A2.5, A2.6 und A6.2.
 
-2 Für Verträge des schweizerischen Versicherungsbestandes, die in fremden Wäh-
+2 Das Versicherungsunternehmen kann für weitere spezielle Solidargemeinschaften
 
-rungen ausgestellt sind, kann ein separates gebundenes Vermögen bestellt werden.
-3 Für Verträge eines ausländischen Versicherungsbestandes, für welche im Ausland
+weitere separate gebundene Vermögen bestellen, namentlich für:
+a.
 
-keine gleichwertige Sicherheit gestellt werden muss, kann ein gesondertes gebundenes Vermögen bestellt werden.
+Verträge des schweizerischen Versicherungsbestandes, die in fremden
+Währungen ausgestellt sind;
+
+b.
+
+Verträge eines ausländischen Versicherungsbestandes, für die im Ausland
+keine gleichwertige Sicherheit gestellt werden muss.
+
+3 Die FINMA kann die Bildung separater gebundener Vermögen für weitere spezielle
+
+Solidargemeinschaften anordnen, wenn dies für die Sicherstellung der Ansprüche aus
+den betreffenden Versicherungsverträgen nötig ist.
 Art. 78
 
 Verwaltung der Kapitalanlagen
 
 1 Das Versicherungsunternehmen verfügt über:
+
+62
+
+24
 
 a.
 
@@ -1756,7 +1703,13 @@ c.
 eine Organisation, die sicherstellt, dass die mit der Verwaltung und Kontrolle
 betrauten Personen über die dazu erforderlichen Kenntnisse verfügen;
 
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+Aufsichtsverordnung
+
 d.
+
+961.011
 
 ein Risikomanagement, das dem Geschäftsumfang und der Komplexität der
 Anlagetätigkeit angepasst ist.
@@ -1771,21 +1724,7 @@ Zulässige Werte
 1 Dem gebundenen Vermögen können folgende Vermögenswerte zugewiesen wer-
 
 den:
-a.
-
-10
-
-Bareinlagen, namentlich Postcheck-10 und Bankguthaben, sowie Festgelder
-und sonstige Geldmarktanlagen;
-Infolge des BRB vom 7. Juni 2013 (BBl 2013 4645) der die Anstalt Post in die spezialgesetzliche Schweizerische Post AG umgewandelt und die PostFinance in eine privatrechtliche Aktiengesellschaft ausgegliedert hat, ist der Hinweis auf die Postcheckguthaben
-seit dem 26. Juni 2013 gegenstandslos.
-
-25
-
-961.011
-
-Privatversicherung
-
+a.63 Bareinlagen, namentlich Bankguthaben, sowie Festgelder und sonstige Geldmarktanlagen;
 b.
 
 Forderungen, die auf einen festen Geldbetrag lauten, namentlich Anleihensobligationen und Optionsanleihen sowie Wandelanleihen mit Obligationencharakter;
@@ -1829,49 +1768,48 @@ Anteilscheine an kollektiven Kapitalanlagen und Einanlegerfonds.
 
 2 Unter bestimmten Voraussetzungen und in einem bestimmten Umfang können dem
 
-gebundenen Vermögen auch derivative Finanzinstrumente zum Zwecke der Erwerbsvorbereitung, Ertragsvermehrung und der Absicherung von Zahlungsströmen aus
-versicherungstechnischen Verpflichtungen zugewiesen werden. Die Aufsichtsbehörde legt Umfang und Voraussetzungen fest.
-Art. 8011
-Art. 81
+gebundenen Vermögen auch derivative Finanzinstrumente, die zum Zwecke der
+Erwerbsvorbereitung, Ertragsvermehrung und der Absicherung von Zahlungsströmen
+aus versicherungstechnischen Verpflichtungen, gehalten werden, zugewiesen werden. Die FINMA legt Umfang und Voraussetzungen fest.64
 
-Zulässige Werte für anteilgebundene Lebensversicherungen
+63
+64
 
-1 Das
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
-gebundene Vermögen für den Sparteil der Versicherungsverträge in den
-Versicherungszweigen A2.1, A2.2 und A2.3 darf nur mit Anteilen an offenen kollektiven Kapitalanlagen bestellt werden, die unter das Kollektivanlagengesetz vom
-23. Juni 200612 fallen.13
-
-11
-12
-13
-
-26
-
-Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
-(AS 2006 4425).
-SR 951.31
-Fassung gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-in Kraft seit 1. Jan. 2009 (AS 2008 5363).
-
-Aufsichtsverordnung
+25
 
 961.011
 
-2 Das gebundene Vermögen für den Sparteil von Versicherungsverträgen in den
+Privatversicherung
 
-Versicherungszweigen A2.4, A2.5 und A2.6 darf unter folgenden Voraussetzungen
-mit den Werten nach Artikel 79 bestellt werden:
+3 Die FINMA kann auf Antrag zulassen, dass weitere Vermögenswerte dem gebun-
+
+denen Vermögen zugewiesen werden, sofern dadurch die Sicherheit nicht beeinträchtigt wird.65
+Art. 8066
+Art. 8167
+
+Zulässige Werte für anteilgebundene Lebensversicherungen
+
+1 Das gebundene Vermögen für die Versichertenansprüche aus Versicherungsver-
+
+trägen in den Versicherungszweigen A2.1, A2.2, A2.3 und A6.1 muss durch die den
+Versicherungsverträgen zugrunde liegenden Vermögenswerte bestellt werden.
+2 Das gebundene Vermögen für die Versichertenansprüche aus Versicherungsver-
+
+trägen in den Versicherungszweigen A2.4, A2.5 A2.6 und A6.2 darf unter folgenden
+Voraussetzungen mit den Werten nach Artikel 79 bestellt werden:
 a.
 
-Sind die Leistungen direkt an den Wert eines internen Anlagebestandes gebunden, so müssen die versicherungstechnischen Rückstellungen durch die
-entsprechenden Anteile oder, soweit keine Anteile gebildet werden, durch die
-zugrunde liegenden Vermögenswerte bestellt werden;
+Sind die Leistungen direkt an den Wert eines internen Anlagebestandes
+gebunden, so muss das gebundene Vermögen durch die entsprechenden Anteile oder, soweit keine Anteile gebildet werden, durch die zugrunde liegenden Vermögenswerte bestellt werden.
 
 b.
 
-Sind die Leistungen an einen Index oder an einen anderen Bezugswert gebunden, so müssen die versicherungstechnischen Rückstellungen durch Vermögenswerte bestellt werden, die den Werten entsprechen, auf denen der
-spezifische Bezugswert beruht.
+Sind die Leistungen an einen Index oder an einen anderen Bezugswert gebunden, so muss das gebundene Vermögen durch Vermögenswerte bestellt
+werden, die den Werten entsprechen, auf denen der spezifische Bezugswert
+beruht.
 
 Art. 82
 
@@ -1892,6 +1830,13 @@ oder jederzeit veräusserbar sind.
 2 Anteilscheine an Einanlegerfonds können an das gebundene Vermögen angerechnet
 
 werden, sofern diese Einanlegerfonds:
+
+65
+66
+67
+
+26
+
 a.
 
 einer wirksamen Aufsicht unterstehen;
@@ -1912,6 +1857,15 @@ e.
 
 die Anforderungen nach Artikel 87 erfüllen.
 
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2006, mit Wirkung seit 1. Jan. 2007
+(AS 2006 4425).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+Aufsichtsverordnung
+
+961.011
+
 3 Die Organisationsform der kollektiven Kapitalanlagen und der Einanlegerfonds
 
 muss bezüglich Festlegung der Anlagerichtlinien, Kompetenzregelung, Anteilsermittlung sowie Kauf und Rücknahme der Anteile so geregelt sein, dass die Interessen der beteiligten Versicherungsunternehmen gewahrt sind.
@@ -1924,12 +1878,6 @@ Art. 83
 Begrenzungen
 
 Die FINMA kann für einzelne Anlagekategorien Begrenzungen festlegen.
-
-27
-
-961.011
-
-Privatversicherung
 
 3. Abschnitt: Zulassung und Kontrolle
 Art. 84
@@ -1944,7 +1892,10 @@ Frist.
 
 des Versicherungsunternehmens dürfen nicht mit Forderungen, die zum gebundenen
 Vermögen gehören, verrechnet werden. Vorbehalten bleibt Artikel 91 Absatz 3
-(derivate Finanzinstrumente).
+(derivative Finanzinstrumente).68
+2bis Die FINMA kann Ausnahmen zulassen, sofern dadurch die Sicherheit des
+gebundenen Vermögens nicht beeinträchtigt wird.69
+
 Art. 85
 
 Prüfungen durch die FINMA
@@ -1964,6 +1915,19 @@ die dem gebundenen Vermögen zugewiesenen Werte:
 4. den aufsichtsrechtlichen Anlagevorschriften genügen.
 
 2 Sie kann die Kontrolle auf Stichproben beschränken.
+
+68
+69
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+27
+
+961.011
+
+Privatversicherung
+
 3 Sie kann bei der Kontrolle auch die Ergebnisse einer Kontrolle durch interne Organe
 
 des Versicherungsunternehmens oder durch beauftragte Dritte berücksichtigen. Für
@@ -1990,14 +1954,7 @@ kennzeichnet sie als zum gebundenen Vermögen gehörend.
 4 Die FINMA kann aus wichtigen Gründen jederzeit einen Wechsel des Verwah-
 
 rungsortes, der Hinterlegungsstelle oder der Verwahrungsart verfügen.
-
-28
-
-Aufsichtsverordnung
-
 Art. 87
-
-961.011
 
 Meldung und Haftung des Verwahrers
 
@@ -2008,6 +1965,12 @@ Versicherungsunternehmen meldet der FINMA Verwahrungsort, Hinterlegungsstelle un
 2 Die Fremdverwahrung ist nur zulässig, wenn der Verwahrer in der Schweiz gegen-
 
 über dem Versicherungsunternehmen für die Erfüllung der Verwahrerpflichten haftet.
+3 Die Fremdverwahrung im Ausland ist zulässig, sofern das Vorrangprivileg des
+
+gebundenen Vermögens entsprechend dem Schweizer Recht gewährleistet bleibt.70
+4 Die FINMA kann bei Vorliegen geeigneter Sicherstellungen weitere Ausnahmen
+
+zulassen.71
 
 4. Abschnitt: Bewertung der Werte
 Art. 88
@@ -2018,6 +1981,19 @@ Festverzinsliche Wertpapiere
 
 oder amortisiert werden müssen und auf eine feste Währung lauten, ausgenommen
 Grundpfandtitel, bestimmt das Versicherungsunternehmen den maximal anrechenbaren Wert nach der wissenschaftlichen oder der linearen Kostenamortisationsmethode.
+
+70
+71
+
+28
+
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+Aufsichtsverordnung
+
+961.011
+
 2 Liegt der Marktwert einer Wandelanleihe deutlich über dem Nominalwert, so kann
 
 die FINMA eine Bewertung höchstens zum Marktwert zulassen. Anleihen, welche
@@ -2026,8 +2002,15 @@ werden.
 3 Mit
 
 festverzinslichen Wertpapieren vergleichbare strukturierte Produkte oder
-Kombinationen von Finanzinstrumenten können in einem bestimmten Umfang und
-unter bestimmten Rahmenbedingungen höchstens zum Wert nach der wissenschaftlichen oder linearen Kostenamortisationsmethode angerechnet werden. Die Aufsichts- behörde legt Umfang und Rahmenbedingungen fest.
+Kombinationen von Finanzinstrumenten können höchstens zum Wert nach der
+wissenschaftlichen oder linearen Kostenamortisationsmethode angerechnet werden.
+Die FINMA regelt Umfang und Rahmenbedingungen für die Anrechnung.72
+
+Art. 88a73
+
+Marchzinsen
+
+Bei der Bewertung der Kapitalanlagen werden auch die Marchzinsen berücksichtigt.
 Art. 89
 
 Kostenamortisationsmethode
@@ -2055,12 +2038,7 @@ Bestimmung des Marktwerts fest.
 
 50 Prozent beteiligt ist, legt die FINMA den Anrechnungswert fest. Sie geht dabei
 vom Schatzungswert der vorhandenen Liegenschaften aus und berücksichtigt allfällige Verpflichtungen.
-29
-
-961.011
 Art. 91
-
-Privatversicherung
 
 Derivative Finanzinstrumente
 
@@ -2071,6 +2049,19 @@ marktübliche Bewertungsmethode angewendet.
 2 Bei derivativen Finanzinstrumenten nach Artikel 79 Absatz 2 legt die FINMA den
 
 Anrechnungswert fest.
+
+72
+73
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+29
+
+961.011
+
+Privatversicherung
+
 3 Die
 
 Verrechnung (Netting) aller unter einem Rahmenvertrag abgeschlossener
@@ -2078,6 +2069,34 @@ Derivatgeschäfte ist nur dann zulässig, wenn für jedes einzelne gebundene Ver
 ein solcher Rahmenvertrag separat abgeschlossen wird. Negativposten, die aus
 solchen Verträgen entstehen, sind vom gebundenen Vermögen in Abzug zu bringen.
 Bezüglich der Ausgestaltung der Rahmenverträge kann die FINMA Auflagen machen.
+Art. 91a74
+
+Bestellung von Sicherheiten
+
+1 Beim Abschluss von Derivatgeschäften ist es zulässig, die Sicherheiten mit Ver-
+
+mögenswerten aus dem gebundenen Vermögen zu bestellen. Dies gilt sowohl für
+Ersteinschusszahlungen als auch für Nachschusszahlungen.
+2 Die Sicherheiten können bestellt werden in Form eines regulären Pfandrechts oder
+
+eines irregulären Pfandrechts nach Schweizer Recht oder einem dem schweizerischen
+Recht vergleichbaren Recht, sofern:
+a.
+
+die Ersteinschusszahlung unter vollständiger Segregation bei einem unabhängigen Drittverwahrer deponiert ist; und
+
+b.
+
+vertraglich sichergestellt ist, dass die Ersteinschusszahlung im Konkursfall
+jeder der Vertragsparteien nur zu ihrer Verrechnung mit offenen Forderungen
+gegenüber dem Versicherer aus von diesem abgeschlossenen über die zentrale
+Gegenpartei oder den Clearing Broker abgewickelten Derivatgeschäften
+dient.
+
+3 Die FINMA regelt die Einzelheiten über die Zuweisung und Anrechnung solcher
+
+Vermögenswerte. Sie kann die Bestellung von Sicherheiten begrenzen oder in
+begründeten Fällen Ausnahmen davon zulassen.
 Art. 92
 
 Kollektive Kapitalanlagen
@@ -2102,6 +2121,23 @@ marktübliche Bewertungsmethode angewendet.
 
 werden unter Berücksichtigung der Sicherheit und des Ertrages höchstens zum
 Nennwert bewertet.
+74
+
+30
+
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+Aufsichtsverordnung
+
+Art. 93a75
+
+961.011
+
+Anlagen zur Sicherstellung anteilgebundener Verträge
+
+Anlagen, die der Sicherstellung von Verpflichtungen aus Versicherungsverträgen in
+den Versicherungszweigen A2, A6.1 oder A6.2 dienen, dürfen höchstens zum
+Marktwert angerechnet werden.
 Art. 94
 
 Auf fremde Währung lautende Werte
@@ -2120,12 +2156,6 @@ kann für einzelne Anlagewerte und -kategorien tiefere Anrechnungswerte
 festsetzen, wenn dies aus Gründen des Versichertenschutzes geboten erscheint.
 
 3 Sie kann jederzeit eine Bewertung der Werte des gebundenen Vermögens anordnen.
-
-30
-
-Aufsichtsverordnung
-
-961.011
 
 5. Titel: Übrige Vorschriften zur Ausübung der Versicherungstätigkeit
 1. Kapitel: Risikomanagement
@@ -2163,15 +2193,66 @@ c.
 geeignete Verfahren, die sicherstellen, dass die Risikoüberwachung in die
 Geschäftsorganisation integriert sind;
 
-d.
+d.76 die Identifikation, die Überwachung, die Quantifizierung und die Steuerung
+aller wesentlichen Risiken;
 
-Identifikation, Überwachung und Quantifizierung aller wesentlichen Risiken;
+75
+76
 
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+31
+
+961.011
 e.
+
+Privatversicherung
 
 ein internes Berichtssystem zur Ermittlung, Beurteilung und Kontrolle der
 Risiken und Risikokonzentrationen wie auch der damit verbundenen Geschäftsprozesse.
 
+3 Die internen Kontrollmechanismen umfassen eine wirksame Compliance-Funktion
+
+und wirksame Compliance-Prozesse. Sie stellen in ihrer Gesamtheit sicher, dass die
+Rechtsnormen und die internen Vorschriften eingehalten werden.77
+4 Die Risikomanagement-Funktion und die Compliance-Funktion müssen unabhän-
+
+gig sein. Sie sind nach Massgabe der Grösse, der Geschäfts- und Organisationskomplexität und der Risiken des Versicherungsunternehmens auszustatten.78
+Art. 96a79
+
+Selbstbeurteilung der Risikosituation und des Kapitalbedarfs
+
+1 Das Versicherungsunternehmen nimmt mindestens jährlich vorausschauend eine
+
+Beurteilung vor:
+a.
+
+der Risiken, denen es ausgesetzt ist, einschliesslich der signifikanten Risikokonzentrationen und gruppenweiten Risiken (Gesamtrisikoprofil);
+
+b.
+
+des gesamten Kapitalbedarfs;
+
+c.
+
+der Einhaltung der Anforderungen an die versicherungstechnischen Rückstellungen und an das gebundene Vermögen;
+
+d.
+
+der Angemessenheit und Wirksamkeit des Risikomanagements.
+
+2 Diese Selbstbeurteilung der Risikosituation und des Kapitalbedarfs sind in der
+
+Geschäftsstrategie und der Geschäftsplanung zu berücksichtigen.
+3 Das
+
+Versicherungsunternehmen erstattet der FINMA jährlich Bericht über die
+Ergebnisse der Selbstbeurteilung.
+4 Die FINMA kann eine Berichterstattung in kürzeren Abständen anordnen, wenn
+
+dies aufgrund der Risikosituation angezeigt ist. Sie kann in begründeten Fällen
+Ausnahmen von der Berichterstattungspflicht zulassen.
 Art. 97
 
 Dokumentation
@@ -2180,6 +2261,12 @@ Dokumentation
 
 tion fest. Diese ist laufend zu aktualisieren.
 2 Die Dokumentation umfasst insbesondere folgende Punkte:
+
+77
+78
+79
+
+32
 
 a.
 
@@ -2193,6 +2280,14 @@ Anforderungen an das Risikomanagement;
 c.
 
 Risikopolitik einschliesslich Risikotoleranz;
+
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+Aufsichtsverordnung
+
+961.011
 
 d.
 
@@ -2210,12 +2305,7 @@ f.
 unternehmensinterne Richtlinien zum Risikomanagement und der damit
 verbundenen Prozesse.
 
-31
-
-961.011
 Art. 98
-
-Privatversicherung
 
 Operationelle Risiken
 
@@ -2231,18 +2321,44 @@ ihr innert drei Monaten nach Jahresabschluss, versehen mit der Unterschrift der
 Geschäftsleitung, ausgefüllt zurückzusenden.
 4 Zeigen sich bei der Selbstbeurteilung Risiken, die zu einer ungenügenden Solva-
 
-bilität führen könnten, so kann die FINMA insbesondere:
-a.
-
-die Kontrolltätigkeit beim Versicherungsunternehmen intensivieren;
-
-b.
-
-einen Zuschlag auf dem Zielkapital verlangen.
-
+bilität führen könnten, so kann die FINMA insbesondere die Kontrolltätigkeit beim
+Versicherungsunternehmen intensivieren.80
 5 Das Versicherungsunternehmen sammelt und analysiert die Daten zu Schäden aus
 
 operationellen Risiken.
+Art. 98a81
+
+Liquiditätsanforderungen
+
+1 Das Versicherungsunternehmen muss jederzeit über so viel Liquidität verfügen,
+
+dass es seinen Zahlungsverpflichtungen auch in Stresssituationen nachkommen kann
+(quantitative Liquiditätsanforderungen).
+2 Es muss zudem folgende qualitative Liquiditätsanforderungen erfüllen:
+
+80
+81
+
+a.
+
+Es verfügt über adverse Szenarien und führt entsprechende Stresstests zur
+Ermittlung seiner Liquiditätsposition durch. Es berücksichtigt dabei insbesondere Liquiditätsflüsse aus ausserbilanziellen Geschäftsvorgängen und
+anderen Eventualverbindlichkeiten.
+
+b.
+
+Es verfügt über ein Notfallkonzept mit wirksamen Strategien im Umgang mit
+Liquiditätsengpässen. Es legt die Zuständigkeiten, Kommunikationswege und
+die in Betracht gezogenen Massnahmen fest.
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+33
+
+961.011
+
+Privatversicherung
 
 2. Kapitel: Verantwortlicher Aktuar oder verantwortliche Aktuarin
 Art. 99
@@ -2277,12 +2393,6 @@ Anlagestrategie
 
 Die Versicherungsunternehmen, die derivative Finanzinstrumente einsetzen, müssen
 eine Anlagestrategie für diese Instrumente festlegen. Die Geschäftsleitung des
-32
-
-Aufsichtsverordnung
-
-961.011
-
 Versicherungsunternehmens erarbeitet die Anlagestrategie, unterbreitet sie dem
 Verwaltungsrat zur Genehmigung und überwacht deren Umsetzung.
 Art. 102
@@ -2302,7 +2412,14 @@ Art. 103
 Limitensystem
 
 Die Grenzen der Risikoexposition sind entsprechend der finanziellen und organisatorischen Kapazitäten des Versicherungsunternehmens festzulegen.
+
+34
+
+Aufsichtsverordnung
+
 Art. 104
+
+961.011
 
 Risikoanalyse
 
@@ -2340,13 +2457,7 @@ der derivativen Finanzinstrumente angepasst ist.
 
 Verwaltung der derivativen Finanzinstrumente und die Kontrolle müssen
 jeweils durch voneinander unabhängige Personen ausgeführt werden.
-
-33
-
-961.011
 Art. 107
-
-Privatversicherung
 
 Qualifikation des Personals
 
@@ -2364,6 +2475,12 @@ Aufsicht
 Das Versicherungsunternehmen stellt der FINMA jährlich einen Bericht über die
 Geschäfte mit derivativen Finanzinstrumenten zu.
 
+35
+
+961.011
+
+Privatversicherung
+
 4. Kapitel: Rechnungslegung
 Art. 110
 
@@ -2380,31 +2497,17 @@ bilanzieren.
 2 Bei Anteilscheinen an Einanlegerfonds nach Artikel 82 Absatz 2 werden die Di-
 
 rektanlagen des Fondsvermögens nach den Bestimmungen dieses Artikels bilanziert.
-3 Grundpfandgesicherte Forderungen und alle übrigen Wertpapiere mit Ausnahme
-
-derjenigen, die der Sicherstellung des Sparteils von Versicherungsverträgen in den
-Versicherungszweigen A2.1, A2.2 und A2.3 dienen, sind nach Artikel 667 Absätze 1
-und 2 des Obligationenrechts14 zu bilanzieren.
+3 …82
 4 Die
 
 Versicherungsunternehmen können mit Genehmigung der FINMA die zu
 ausländischen Geschäftsgebieten gehörenden Wertpapiere nach den aufsichtsrechtlichen Bewertungsvorschriften in den einzelnen Ländern bewerten.
 
-5 Anteilscheine mit Kurswert, die der Sicherstellung des Sparteils von Versiche-
+5 Anlagen,
 
-rungsverträgen des schweizerischen Versicherungsbestandes in den Versicherungszweigen A2.1, A2.2 und A2.3 dienen, sind zum Kurswert vom 31. Dezember beziehungsweise zum letztbekannten Kurswert vor diesem Datum zu bilanzieren.
-Entsprechende Anteilscheine ohne Kurswert sind zum Nettoinventarwert zu bilanzieren.
+die der Sicherstellung von Versicherungsverträgen in den Versicherungszweigen A2, A6.1 und A6.2 dienen, sind zum Marktwert zu bilanzieren.83
+
 6 Die am Bilanzstichtag offenen derivativen Finanzinstrumenten dürfen:
-
-14
-
-34
-
-SR 220
-
-Aufsichtsverordnung
-
-961.011
 
 a.
 
@@ -2431,9 +2534,108 @@ ausgegeben werden, ist den Schwierigkeiten Rechnung zu tragen, die bei der Über
 
 insbesondere bezüglich Handelbarkeit, Annullations- und Erfüllungskosten, Kreditrisiko oder Umfang der eigenen Positionen im Verhältnis zum Marktvolumen,
 angemessen zu korrigieren.
+82
+83
 
-5. Kapitel:15 …
-Art. 112–116
+36
+
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+Aufsichtsverordnung
+
+Art. 111a84
+
+961.011
+
+Bericht über die Finanzlage
+
+1 Die Versicherungsunternehmen veröffentlichen im Rahmen der Aufsichtsbericht-
+
+erstattung mindestens jährlich einen Bericht über ihre Finanzlage.
+2 Der Bericht über die Finanzlage enthält quantitative und qualitative Informationen
+
+und beschreibt insbesondere:
+a.
+
+die Geschäftstätigkeit;
+
+b.
+
+den Unternehmenserfolg;
+
+c.
+
+das Risikomanagement und dessen Angemessenheit;
+
+d.
+
+das Risikoprofil;
+
+e.
+
+die Grundlagen und Methoden, auf denen die Bewertung insbesondere der
+Rückstellungen beruht;
+
+f.
+
+das Kapitalmanagement;
+
+g.
+
+die Solvabilität.
+
+3 Die Versicherungsunternehmen veröffentlichen den Bericht über die Finanzlage
+
+jeweils spätestens am 30. April auf ihrer Internetseite.
+4 Die
+
+Versicherungsunternehmen, die über keine eigene Internetseite verfügen,
+stellen auf Anfrage den Bericht unentgeltlich zur Verfügung.
+
+5 Die FINMA regelt die Einzelheiten. Sie kann insbesondere Ausnahmen von der
+
+Veröffentlichungspflicht vorsehen.
+Art. 111b85
+
+Mindestgliederung der Jahresrechnung
+
+1 Die FINMA erlässt Ausführungsbestimmungen zur Mindestgliederung der Jahres-
+
+rechnung.
+2 Sie kann Abweichungen von den Artikeln 959a Absätze 1 und 2, 959b Absätze 2
+
+und 3 sowie 959c Absätze 1 und 2 des Obligationenrechts86 vorsehen, soweit sich
+dies aus den Besonderheiten des Versicherungsgeschäfts ergibt. Die Mindestgliederung muss insbesondere:
+
+84
+85
+86
+
+a.
+
+eine standardisierte Darstellung von Bilanz und Erfolgsrechnung aufweisen;
+
+b.
+
+einen Vergleich der Kapitalanlagen mit den entsprechenden versicherungstechnischen Rückstellungen ermöglichen.
+
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+SR 220
+
+37
+
+961.011
+
+5. Kapitel:
+
+Privatversicherung
+
+…
+
+Art. 112–11687
 
 6. Kapitel:
 Weitere Grundsätze zur Ausübung der Versicherungstätigkeit
@@ -2444,9 +2646,6 @@ Missbrauch
 1 Als Missbrauch im Sinn von Artikel 46 Absatz 1 Buchstabe f VAG gelten Be-
 
 nachteiligungen von Versicherten oder Anspruchsberechtigten, wenn sie sich wiederholen oder einen breiten Personenkreis betreffen könnten, namentlich:
-
-15
-
 a.
 
 ein Verhalten des Versicherungsunternehmens beziehungsweise des Versicherungsvermittlers oder der Versicherungsvermittlerin, das geeignet ist,
@@ -2462,14 +2661,6 @@ c.
 
 die Verwendung von Vertragsbestimmungen, welche eine der Vertragsnatur
 erheblich widersprechende Verteilung von Rechten und Pflichten vorsehen.
-Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-
-35
-
-961.011
-
-Privatversicherung
 
 2 Als Missbrauch gilt auch die Benachteiligung einer versicherten oder anspruchs-
 
@@ -2492,6 +2683,17 @@ Einlagen in Prämiendepots
 Der Totalbetrag der vom Versicherungsunternehmen pro Versicherungsnehmerin
 oder Versicherungsnehmer geführten Prämiendepots darf die Summe der künftigen
 Prämien nicht übersteigen.
+
+87
+
+38
+
+Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+
+Aufsichtsverordnung
+
+961.011
 
 6. Titel: Bestimmungen für einzelne Versicherungszweige
 1. Kapitel: Lebensversicherung
@@ -2520,19 +2722,12 @@ der beruflichen Vorsorge
 
 Zinssatz, der für die Tarifierung ausserhalb der beruflichen Vorsorge verwendet wird,
 60 Prozent des rollenden Zehnjahresmittels des Referenzzinssatzes nicht überschreiten. Die FINMA bezeichnet den Referenzzinssatz.
-2 In begründeten Fällen kann die FINMA diese Limite erhöhen.
+2 In begründeten Fällen kann die FINMA diese Limite ändern.88
 3 Werden
 
 Garantien abgegeben, deren Tarifierung sich auf andere kapitalmarktbedingte Grundlagen als auf technische Zinssätze stützt, so sind diese Grundlagen
 nach Massgabe der Garantien vorsichtig festzulegen.
-
-36
-
-Aufsichtsverordnung
-
 Art. 122
-
-961.011
 
 Sterbetafeln und weitere statistische Grundlagen
 
@@ -2554,6 +2749,17 @@ Tarifklassen und Erfahrungstarifierung
 1 Das Versicherungsunternehmen darf die Einteilung der versicherten Risiken in
 
 Tarifklassen sowie die Tarifierung nach der vertragsindividuellen Schadenerfahrung
+
+88
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+39
+
+961.011
+
+Privatversicherung
+
 (Erfahrungstarifierung) nur anwenden, wenn dies mit dem Versicherungsnehmer oder
 der Versicherungsnehmerin vereinbart ist.
 2 Prämienänderungen, die sich aus der Einteilung in eine andere Tarifklasse oder aus
@@ -2593,13 +2799,13 @@ Invaliditätsversicherung
 Betreibt ein Versicherungsunternehmen die Invaliditätsversicherung im Rahmen der
 Lebensversicherung, so gelten die Vorschriften der Lebensversicherung auch für die
 Invaliditätsversicherung.
+Art. 125a89
 
-37
+Anteilgebundene Lebensversicherung
 
-961.011
+Versicherungsverträge in den Versicherungszweigen A2.1, A2.2, A2.3 und A6.1
+müssen an offene kollektive Kapitalanlagen gebunden sein, die unter das Kollektivanlagengesetz vom 23. Juni 200690 fallen.
 Art. 126
-
-Privatversicherung
 
 Nachversicherungsgarantie
 
@@ -2607,6 +2813,19 @@ Nachversicherungsgarantie
 
 cherungsnehmerin das Recht einräumen, die Versicherungsdeckung während der
 Laufzeit des Vertrages ohne neue Gesundheitsprüfung zu erhöhen (Nachversicherungsgarantie).
+
+89
+90
+
+40
+
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+SR 951.31
+
+Aufsichtsverordnung
+
+961.011
+
 2 Falls das Versicherungsunternehmen eine Nachversicherungsgarantie einräumt, so
 
 hat es die Erhöhungen der Versicherungsdeckung zu beschränken und dabei folgende
@@ -2643,22 +2862,17 @@ zulegen. Ausgenommen sind Abfindungswerte, die das Versicherungsunternehmen
 freiwillig gewährt.
 2 Die Abfindungswerte werden unter folgenden Voraussetzungen genehmigt:
 
-38
-
 a.
 
 Sie sind angemessen;
 
-b.
+b.91
 
-Sie richten sich nach dem Inventardeckungskapital, welches mit den technischen Grundlagen des entsprechenden Versicherungsvertrages berechnet
-wurde;
+Sie richten sich nach den Inventardeckungsrückstellungen, die mit den technischen Grundlagen des entsprechenden Versicherungsvertrages berechnet
+wurden.
 
-c.
-
-Abzüge vom Inventardeckungskapital sind nur zulässig für das Zinsrisiko und
-für nicht amortisierte Abschlusskosten;
-
+c.92 Abzüge von den Inventardeckungsrückstellungen sind nur zulässig für das
+Zinsrisiko und für nicht amortisierte Abschlusskosten.
 d.
 
 Die umgewandelte Versicherung muss gleicher Art sein wie die ursprüngliche
@@ -2675,17 +2889,23 @@ f.
 Die FINMA gibt die Prozentsätze nach Buchstabe e und die Basis, auf der sie
 berechnet werden, in geeigneter Weise bekannt;
 
-Aufsichtsverordnung
+g.93 Der gesamte Abzug für Zinsrisiko und nicht amortisierte Abschlusskosten
+darf einen Drittel der Inventardeckungsrückstellungen nicht überschreiten,
+91
+92
+93
 
-g.
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+41
 
 961.011
 
-Der gesamte Abzug für Zinsrisiko und nicht amortisierte Abschlusskosten
-darf einen Drittel des Inventardeckungskapitals nicht überschreiten, sofern
-der Versicherungsnehmer oder die Versicherungsnehmerin die Prämien für
-drei Jahre bezahlt hat.
+Privatversicherung
 
+sofern der Versicherungsnehmer oder die Versicherungsnehmerin die Prämien für drei Jahre bezahlt hat.
 3 Die FINMA kann sich für die Genehmigung auf einen Bericht des verantwortlichen
 Aktuars oder der verantwortlichen Aktuarin stützen.
 
@@ -2747,14 +2967,14 @@ Versicherung von Kindern
 1 Stirbt ein im Rahmen einer Todesfallversicherung oder Unfalltodzusatzversiche-
 
 rung versichertes Kind, bevor es zwei Jahre und sechs Monate alt ist, so darf das
-Versicherungsunternehmen ein Todesfallkapital von höchstens 2500 Franken aus39
+Versicherungsunternehmen ein Todesfallkapital von höchstens 2500 Franken ausbezahlen. Stirbt das Kind, bevor es das zwölfte Lebensjahr vollendet hat, so darf das
+Versicherungsunternehmen aus sämtlichen bei ihm bestehenden Versicherungen auf
+42
+
+Aufsichtsverordnung
 
 961.011
 
-Privatversicherung
-
-bezahlen. Stirbt das Kind, bevor es das zwölfte Lebensjahr vollendet hat, so darf das
-Versicherungsunternehmen aus sämtlichen bei ihm bestehenden Versicherungen auf
 das Leben des Kindes ein Todesfallkapital von höchstens 20 000 Franken ausbezahlen.
 2 Ist die Summe der Prämien, aufgezinst um 5 Prozent, die für das Kind geleistet
 
@@ -2791,8 +3011,6 @@ Rechte und Pflichten. Sie regeln insbesondere, welche Auswirkungen der Ablauf, d
 vorzeitige Beendigung oder eine Suspension des Kollektivvertrages sowie die vorzeitige Rückzahlung der Restschuld und eine Handänderung auf das einzelne Vertragsverhältnis haben.
 2 Im Kollektivversicherungsvertrag und in den damit zusammenhängenden Einzelverträgen ist ausserdem festzuhalten, dass:
 
-40
-
 a.
 
 der Versicherungsnehmer oder die Versicherungsnehmerin den Versicherten
@@ -2804,16 +3022,16 @@ b.
 der Versicherungsnehmer oder die Versicherungsnehmerin sich den Anspruch des Versicherten oder der Versicherten auf Versicherungsleistungen
 höchstens im Umfange der jeweiligen Restschuld abtreten lassen kann;
 
-Aufsichtsverordnung
-
-961.011
-
 c.
 
 nicht verbrauchte Prämienanteile nach Artikel 135 an den Versicherten oder
 die Versicherte zurückvergütet werden, soweit dieser oder diese an die nichtverbrauchte Prämie Beiträge geleistet hat;
+43
 
+961.011
 d.
+
+Privatversicherung
 
 die Restschuld des Versicherten oder der Versicherten im Umfang der Leistungen des Versicherungsunternehmens an den Versicherungsnehmer oder
 die Versicherungsnehmerin als getilgt gilt.
@@ -2868,14 +3086,15 @@ Methoden und unter Vermeidung missbräuchlicher Ungleichbehandlungen vorzunehmen
 2 Sobald die Überschussanteile den einzelnen Versicherungsnehmern und Versiche-
 
 rungsnehmerinnen zugeteilt sind, gelten sie als geschuldet. Sie sind den Anspruchsberechtigten entsprechend den vertraglichen Regelungen auszuschütten oder, falls die
-41
+verzinsliche Ansammlung der Überschussanteile vereinbart wurde, in einer eigens
+dafür geschaffenen versicherungstechnischen Bilanzposition auszuweisen.
+
+44
+
+Aufsichtsverordnung
 
 961.011
 
-Privatversicherung
-
-verzinsliche Ansammlung der Überschussanteile vereinbart wurde, in einer eigens
-dafür geschaffenen versicherungstechnischen Bilanzposition auszuweisen.
 3 Das System der Überschussbeteiligung darf während der Laufzeit eines Vertrages
 nicht zu Ungunsten des Versicherungsnehmers oder der Versicherungsnehmerin
 geändert werden.
@@ -2924,9 +3143,6 @@ Art. 140
 Informationspflichten
 
 Das Versicherungsunternehmen übergibt den Versicherungsnehmern und Versicherungsnehmerinnen innerhalb von fünf Monaten nach dem Bilanzstichtag:
-
-42
-
 a.
 
 die Betriebsrechnung für die Versicherungen der beruflichen Vorsorge;
@@ -2935,11 +3151,12 @@ b.
 
 die Angaben zur Ermittlung der Überschusszuweisung und -zuteilung, und
 
-Aufsichtsverordnung
-
-c.
+45
 
 961.011
+c.
+
+Privatversicherung
 
 alle weiteren Informationen, welche die Versicherungsnehmerinnen und
 Versicherungsnehmer zur Erfüllung ihrer gesetzlichen Informationspflichten
@@ -2999,6 +3216,8 @@ Risikoprozess und Risikokomponente
 
 1 Der Risikoprozess beinhaltet:
 
+46
+
 a.
 
 die Auszahlung von Todesfallleistungen und deren Abwicklung in Form von
@@ -3013,11 +3232,10 @@ c.
 
 die Abwicklung der mit laufenden Altersrenten verbundenen Anwartschaften
 und der sich daraus ergebenden Hinterbliebenenrenten.
-43
+
+Aufsichtsverordnung
 
 961.011
-
-Privatversicherung
 
 2 Der
 
@@ -3075,15 +3293,15 @@ Mindestquote und Ausschüttungsquote
 sicherungsnehmer und Versicherungsnehmerinnen verwendet werden (Ausschüttungsquote). Die Ausschüttungsquote muss mindestens 90 Prozent der Komponenten
 umfassen (Mindestquote).
 
-44
-
-Aufsichtsverordnung
+47
 
 961.011
 
+Privatversicherung
+
 2 Entsprechen die Sparkomponente 6 Prozent oder mehr des Deckungskapitals und
 
-der nach Artikel 15 des Bundesgesetzes vom 25. Juni 1982 16 über die berufliche
+der nach Artikel 15 des Bundesgesetzes vom 25. Juni 198294 über die berufliche
 Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) festgelegte BVG-Mindestzinssatz zwei Drittel oder weniger dieses Satzes in Prozenten, so sind die Überschüsse
 wie folgt zu verteilen:
 a.
@@ -3127,7 +3345,9 @@ Verfahren bei positivem Gesamtsaldo
 rungsunternehmens herangezogen zur:
 a.
 
-16
+94
+
+48
 
 Bildung von Rückstellungen für:
 1. das Langlebigkeitsrisiko,
@@ -3140,12 +3360,11 @@ Deckungskapitalverstärkungen für Invaliden- und Hinterbliebenenrenten,
 7. Zinsgarantien,
 SR 831.40
 
-45
+Aufsichtsverordnung
 
-961.011
 8.
 
-Privatversicherung
+961.011
 
 Tarifumstellungen und -sanierungen;
 
@@ -3211,13 +3430,12 @@ Jahren den Versicherungsnehmern und Versicherungsnehmerinnen zuzuteilen.
 
 anteile zugeteilt werden.
 
-46
-
-Aufsichtsverordnung
-
-Art. 153
+49
 
 961.011
+Art. 153
+
+Privatversicherung
 
 Grundsätze für die Zuteilung der Überschussanteile
 
@@ -3229,29 +3447,11 @@ höchstens zwei Dritteln des Überschussfonds.
 
 chend dem anteiligen Deckungskapital, dem Schadenverlauf der versicherten Risiken
 und dem verursachten Verwaltungsaufwand sowie unter Berücksichtigung von
-Artikel 68a BVG17.
+Artikel 68a BVG95.
 3 Die FINMA kann aus besonderen Gründen Abweichungen von der Zwei-Drittel-
 
 Regel in Absatz 1 verfügen.
-Art. 154
-
-Deckung für Personalversicherungseinrichtungen
-
-In- oder ausländische Versicherungsunternehmen ohne Bewilligung zum Betrieb der
-Lebensversicherung können die Risiken, welche von nicht der Aufsicht unterstehenden Personal- oder Verbandsversicherungseinrichtungen übernommen werden,
-rückdecken, wenn:
-a.
-
-die Deckung auf kollektiver, nichtproportionaler Basis erfolgt;
-
-b.
-
-die Deckung nur das Todesfall- und Invaliditätsrisiko umfasst;
-
-c.
-
-die Personal- oder Verbandsversicherungseinrichtung mehr als die vollen
-Risikoleistungen selber deckt, die nach anerkannten versicherungstechnischen Grundsätzen zu erwarten sind.
+Art. 15496
 
 4. Kapitel: Kranken- und Unfallversicherung
 Art. 155
@@ -3275,16 +3475,6 @@ Geschlossene Bestände
 1 Führt das Versicherungsunternehmen einem Versicherungsbestand keine Versiche-
 
 rungsverträge mehr zu (geschlossener Bestand), so haben die Versicherungsnehmer
-17
-
-SR 831.40
-
-47
-
-961.011
-
-Privatversicherung
-
 und Versicherungsnehmerinnen dieses Bestandes das Recht, anstelle ihres bisherigen
 Versicherungsvertrages einen möglichst gleichwertigen Versicherungsvertrag aus
 einem offenen Bestand des Versicherungsunternehmens oder eines zur gleichen
@@ -3295,6 +3485,19 @@ einen entsprechenden offenen Bestand führt.
 
 Versicherungsunternehmen hat die betroffenen Versicherungsnehmer und
 Versicherungsnehmerinnen unverzüglich über dieses Recht sowie über die Versicherungsdeckungen zu informieren, die der offene Bestand aufweist.
+
+95
+96
+
+50
+
+SR 831.40
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+
+Aufsichtsverordnung
+
+961.011
 
 3 Massgebend für den Wechsel vom bisherigen zum neuen Versicherungsvertrag sind
 
@@ -3333,14 +3536,7 @@ Gegenstand
 
 Durch den Rechtsschutzversicherungsvertrag verpflichtet sich das Versicherungsunternehmen gegen Bezahlung einer Prämie, durch rechtliche Angelegenheiten
 verursachte Kosten zu vergüten oder in solchen Angelegenheiten Dienste zu erbringen.
-
-48
-
-Aufsichtsverordnung
-
 Art. 162
-
-961.011
 
 Ausnahmen vom Geltungsbereich
 
@@ -3352,7 +3548,12 @@ auf die Tätigkeit des Haftpflichtversicherungsunternehmens zur Verteidigung
 oder Vertretung der bei ihm gegen Haftpflichtansprüche versicherten Person
 im Rahmen eines Gerichts- oder Verwaltungsverfahrens, wenn diese Tätigkeit aufgrund dieser Versicherung auch im eigenen Interesse des Haftpflichtversicherungsunternehmens liegt;
 
+51
+
+961.011
 b.
+
+Privatversicherung
 
 auf Streitigkeiten oder Ansprüche im Zusammenhang mit dem Einsatz von
 Schiffen auf See.
@@ -3392,13 +3593,6 @@ Schadenregelungsunternehmen
 1 Der
 
 Vertrag zwischen dem Versicherungsunternehmen und dem Schadenregelungsunternehmen muss insbesondere:
-
-49
-
-961.011
-
-Privatversicherung
-
 a.
 
 eine Klausel enthalten, die der FINMA das Recht einräumt, die Behandlung
@@ -3413,6 +3607,13 @@ geltend machen kann.
 
 von Interessenkonflikten keine Weisungen für die Behandlung der Versicherungsfälle
 erteilen, die zu Nachteilen für die versicherte Person führen können.
+
+52
+
+Aufsichtsverordnung
+
+961.011
+
 3 Das Schadenregelungsunternehmen darf dem Versicherungsunternehmen im Falle
 
 von Interessenkonflikten keine Angaben über die behandelten Versicherungsfälle
@@ -3460,12 +3661,6 @@ bei Interessenkollisionen.
 2 Der Vertrag kann vorsehen, dass bei Ablehnung der gewählten Vertretung durch das
 
 Versicherungsunternehmen oder das Schadenregelungsunternehmen die versicherte
-50
-
-Aufsichtsverordnung
-
-961.011
-
 Person das Recht hat, drei andere Personen für die rechtliche Vertretung vorzuschlagen, von denen eine akzeptiert werden muss.
 3 Tritt eine Interessenkollision ein, so muss das Versicherungsunternehmen oder das
 
@@ -3475,7 +3670,13 @@ Art. 168
 Entbindung vom Berufsgeheimnis
 
 Die Klausel im Versicherungsvertrag, mit der sich die versicherte Person verpflichtet,
-ihren Rechtsvertreter oder ihre Rechtsvertreterin gegenüber dem Versicherungsunternehmen vom Berufsgeheimnis zu entbinden, ist nicht anwendbar, wenn ein
+ihren Rechtsvertreter oder ihre Rechtsvertreterin gegenüber dem Versicherungs53
+
+961.011
+
+Privatversicherung
+
+unternehmen vom Berufsgeheimnis zu entbinden, ist nicht anwendbar, wenn ein
 Interessenkonflikt besteht und die Weitergabe der verlangten Information an das
 Versicherungsunternehmen für die versicherte Person nachteilig sein kann.
 Art. 169
@@ -3509,12 +3710,6 @@ Erfolgshonorar
 Das Versicherungsunternehmen und das Schadenregelungsunternehmen dürfen sich
 keinen Anteil an einem allfälligen Erfolg der versicherten Person versprechen lassen.
 
-51
-
-961.011
-
-Privatversicherung
-
 6. Kapitel: Elementarschadenversicherung
 1. Abschnitt: Versicherte Schäden und Deckungsumfang
 Art. 171
@@ -3528,7 +3723,14 @@ diese auch zum Vollwert gegen Elementarschäden versichern.
 2 Die Versicherung ersetzt die in der Zerstörung, Beschädigung oder im Abhanden-
 
 kommen versicherter Sachen bestehenden Elementarschäden.
+
+54
+
+Aufsichtsverordnung
+
 Art. 172
+
+961.011
 
 Ausnahmen von der Versicherungspflicht
 
@@ -3565,7 +3767,7 @@ Treibhäusern, Treibbeetfenstern und -pflanzen;
 g.
 
 Atomanlagen im Sinne von Artikel 3 Buchstabe d des Kernenergiegesetzes
-vom 21. März 200318.
+vom 21. März 200397.
 
 2 Als Baustelle gilt das ganze Areal, auf dem Sachwerte vorhanden sind, die sich dort
 im Zusammenhang mit einem Bauwerk befinden, selbst vor dessen Beginn und nach
@@ -3583,23 +3785,15 @@ mung, Sturm, Hagel, Lawinen, Schneedruck, Felssturz, Steinschlag oder Erdrutsch.
 cherten Sachen Bäume umwirft oder Gebäude abdeckt.
 3 Keine Elementarschäden sind:
 
+97
+
 a.
-
-18
-
-52
 
 Schäden, verursacht durch Bodensenkungen, schlechten Baugrund, fehlerhafte bauliche Konstruktion, mangelhaften Gebäudeunterhalt, Unterlassung
 von Abwehrmassnahmen, künstliche Erdbewegungen, Schneerutsch von
-
-SR 732.1
-
-Aufsichtsverordnung
-
-961.011
-
 Dächern, Grundwasser, Ansteigen und Überborden von Gewässern, das sich
 erfahrungsgemäss in kürzeren oder längeren Zwischenräumen wiederholt;
+
 b.
 
 ohne Rücksicht auf ihre Ursache Schäden, die entstehen durch Wasser aus
@@ -3616,7 +3810,14 @@ d.
 Schäden durch Erschütterungen, welche ihre Ursache im Einsturz künstlich
 geschaffener Hohlräume haben;
 
+SR 732.1
+
+55
+
+961.011
 e.
+
+Privatversicherung
 
 Erschütterungen, welche durch tektonische Vorgänge in der Erdkruste ausgelöst werden (Erdbeben) und vulkanische Eruptionen.
 
@@ -3634,7 +3835,7 @@ b.
 
 Sturm- und Wasserschäden an Schiffen und Booten auf dem Wasser.
 
-Art. 17519
+Art. 17598
 
 Selbstbehalt
 
@@ -3666,17 +3867,7 @@ bei der Versicherung von Gebäuden:
 
 einmal abgezogen. Betrifft ein Ereignis mehrere Gebäude eines Versicherungsnehmers, für die je ein unterschiedlicher Selbstbehalt vorgesehen ist, so beträgt der
 Selbstbehalt mindestens 2500 Franken und höchstens 50 000 Franken.
-19
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4425).
-
-53
-
-961.011
 Art. 176
-
-Privatversicherung
 
 Leistungsbegrenzungen
 
@@ -3691,8 +3882,19 @@ Kürzung nach Absatz 2.
 
 die von allen Versicherungsunternehmen, die eine Versicherungstätigkeit in der Schweiz betreiben dürfen, für ein versichertes Ereignis in der Schweiz
 ermittelten Entschädigungen 1 Milliarde Franken, so werden die auf die einzelnen
-Anspruchsberechtigten entfallenden Entschädigungen derart gekürzt, dass sie zusammen nicht mehr als diese Summe betragen.20
 
+98
+
+56
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4425).
+
+961.011
+
+Aufsichtsverordnung
+
+Anspruchsberechtigten entfallenden Entschädigungen derart gekürzt, dass sie zusammen nicht mehr als diese Summe betragen.99
 3 Entschädigungen
 
 für Fahrhabe- und Gebäudeschäden dürfen nicht zusammen-
@@ -3736,23 +3938,24 @@ Statistikbüro jährlich die Daten über die Elementarschadenversicherung.
 
 2 Das Statistikbüro verarbeitet die Daten nach den Weisungen der FINMA zu einer
 
-aussagefähigen Statistik, welche Aufschluss gibt über den Verlauf der Elementarschadenversicherung, insbesondere über die Prämien, den Schadenaufwand (Zah20
-
-54
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4425).
-
-Aufsichtsverordnung
-
-961.011
-
-lungen und Bedarfsschadenrückstellungen, getrennt nach Statistikjahren), die Versicherungssumme und die Schäden, die zu einer Leistungsbegrenzung nach Artikel 176 geführt haben.
+aussagefähigen Statistik, welche Aufschluss gibt über den Verlauf der Elementarschadenversicherung, insbesondere über die Prämien, den Schadenaufwand (Zahlungen und Bedarfsschadenrückstellungen, getrennt nach Statistikjahren), die Versicherungssumme und die Schäden, die zu einer Leistungsbegrenzung nach
+Artikel 176 geführt haben.
 3 Die mit der Bearbeitung der Elementarschadenstatistik betrauten Personen unter-
 
 stehen der Pflicht zur Verschwiegenheit. Sie dürfen insbesondere nicht die statistischen Angaben der einzelnen Versicherungsunternehmen anderen Personen zur
 Kenntnis bringen.
+
+99
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4425).
+
+57
+
+961.011
 Art. 180
+
+Privatversicherung
 
 Ausnahmen
 
@@ -3794,6 +3997,9 @@ Eintragungspflicht
 1 Keine Eintragungspflicht nach Artikel 43 Absatz 1 VAG besteht für Versiche-
 
 rungsvermittler und Versicherungsvermittlerinnen, wenn sie:
+
+58
+
 a.
 
 während eines Kalenderjahres Provisionseinnahmen mehrheitlich mit einem
@@ -3803,13 +4009,8 @@ b.
 
 vom Versicherungsunternehmen Entschädigungen oder andere geldwerte
 Vorteile erhalten, die nicht der geschäftsüblichen Entschädigung für die
-55
-
-961.011
-
-Privatversicherung
-
 Versicherungsvermittlung entsprechen und deshalb ihre Unabhängigkeit beeinträchtigen könnten;
+
 c.
 
 mit einem Versicherungsunternehmen Zusammenarbeits- oder andere Vereinbarungen eingegangen sind, die ihre Freiheit, auch für andere Versicherungsunternehmen tätig zu werden, beeinträchtigen;
@@ -3818,7 +4019,11 @@ d.
 
 am Gesellschaftskapital eines Versicherungsunternehmens direkt oder indirekt mit mehr als 10 Prozent beteiligt sind; oder
 
+Aufsichtsverordnung
+
 e.
+
+961.011
 
 eine leitende Funktion in einem Versicherungsunternehmen innehaben oder
 auf andere Weise auf den Geschäftsgang eines Versicherungsunternehmens
@@ -3867,26 +4072,29 @@ b.
 Es liegt keine strafrechtliche Verurteilung vor wegen Handlungen, die mit der
 Versicherungsvermittlungstätigkeit nicht zu vereinbaren sind und deren Eintrag im Strafregister nicht gelöscht ist;
 
-c.
-
-Es bestehen gegen sie keine Verlustscheine.
-
+c.100 Es bestehen gegen sie keine Verlustscheine, die mit einem Verhalten im Zusammenhang stehen, das mit der Versicherungsvermittlungstätigkeit nicht
+vereinbar ist.
 Art. 186
-1 Der
 
 Finanzielle Sicherheiten
 
+1 Der
+
 Versicherungsvermittler und die Versicherungsvermittlerin verfügen zur
 Deckung ihrer Haftpflicht aus der Verletzung der beruflichen Sorgfaltspflicht über
+eine Berufshaftpflichtversicherung für Vermögensschäden. Die Versicherungssumme
+für alle Schadenfälle eines Jahres muss mindestens 2 Millionen Franken betragen.
 
-56
+100
 
-Aufsichtsverordnung
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+59
 
 961.011
 
-eine Berufshaftpflichtversicherung für Vermögensschäden. Die Versicherungssumme
-für alle Schadenfälle eines Jahres muss mindestens 2 Millionen Franken betragen.
+Privatversicherung
+
 2 Diese Pflicht besteht nicht, wenn ein Dritter eine Berufshaftpflichtversicherung
 
 abgeschlossen hat, in deren Deckung der Versicherungsvermittler oder die Versicherungsvermittlerin eingeschlossen ist.
@@ -3952,12 +4160,14 @@ Art. 188
 
 Die Daten des Registers sind öffentlich und können im Abrufverfahren zugänglich
 gemacht werden.
-57
 
-961.011
+60
+
+Aufsichtsverordnung
+
 Art. 189
 
-Privatversicherung
+961.011
 
 Änderung wesentlicher Tatsachen
 
@@ -3999,8 +4209,11 @@ Wechsel des Versicherungsvermittlerunternehmens, für das der Versicherungsvermi
 
 h.
 
-Wechsel der Adresse.
+Wechsel der Adresse;
 
+i.101 Verurteilungen wegen strafbarer Handlungen gegen das Vermögen nach den
+Artikeln 137–172ter StGB, die im Strafregister eingetragen werden;
+k.102 Vorliegen eines Verlustscheins.
 2 Das Versicherungsunternehmen, mit welchem der Versicherungsvermittler oder die
 
 Versicherungsvermittlerin eine Berufshaftpflichtversicherung nach Artikel 186
@@ -4018,11 +4231,17 @@ Sofern sich bei den Informationen nach Artikel 45 Absatz 1 VAG Änderungen
 ergeben, muss der Versicherungsvermittler oder die Versicherungsvermittlerin die
 Kunden beim nächsten Kundenkontakt hierüber informieren.
 
-58
+101
+102
 
-Aufsichtsverordnung
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+61
 
 961.011
+
+Privatversicherung
 
 8. Titel: Versicherungsgruppen und Versicherungskonglomerate
 1. Kapitel: Versicherungsgruppen
@@ -4052,10 +4271,9 @@ Gruppenstruktur
 
 Jahresabschluss ein vollständiges Gruppenorganigramm ein, in dem alle Unternehmen der Versicherungsgruppe verzeichnet sind. Die FINMA kann dieses in kürzeren
 Abständen verlangen.
-2 Die Versicherungsgruppe meldet der FINMA spätestens bei Vertragsabschluss die
+2 Die Versicherungsgruppe meldet der FINMA bei Vorliegen einer entsprechenden
 
-Schaffung, den Erwerb oder die Veräusserung einer wesentlichen Beteiligung durch
-eines der Gruppenunternehmen.
+Absicht die Schaffung, den Erwerb oder die Veräusserung einer wesentlichen Beteiligung durch eines der Gruppenunternehmen.103
 3 Die FINMA legt im Einzelfall nach Massgabe der Grösse und der Komplexität der
 
 Versicherungsgruppe fest, was als wesentliche Beteiligung zu verstehen ist.
@@ -4068,6 +4286,11 @@ Gruppeninterne Vorgänge
 tigte Unternehmen sich zur Erfüllung einer Verpflichtung direkt oder indirekt auf
 andere Unternehmen innerhalb derselben Versicherungsgruppe stützen; insbesondere
 betrifft dies:
+
+103
+
+62
+
 a.
 
 Darlehen;
@@ -4088,19 +4311,19 @@ Kapitalanlagen;
 e.
 
 Rückversicherungsgeschäfte;
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+Aufsichtsverordnung
 
 f.
 
 Kostenteilungsvereinbarungen; und
 
-59
-
-961.011
 g.
 
-Privatversicherung
-
 sonstige Risikotransfer-Geschäfte.
+
+961.011
 
 2 Als wichtig gelten gruppeninterne Vorgänge, welche die finanzielle Situation eines
 
@@ -4110,11 +4333,12 @@ Art. 194
 
 Überwachung gruppeninterner Vorgänge
 
-1 Die Versicherungsgruppe hat der FINMA innert 14 Tagen nach Eintritt der recht-
+1 Die Versicherungsgruppe hat der FINMA vor Eintritt der rechtlichen Wirksamkeit
 
-lichen Wirksamkeit über alle wichtigen gruppeninternen Vorgänge Bericht zu erstatten. Zudem ist der FINMA jährlich innert drei Monaten nach Jahresabschluss über
-den Bestand der Vorgänge zu berichten. Sie kann eine Berichterstattung in kürzeren
-Abständen verlangen.
+über alle wichtigen gruppeninternen Vorgänge Bericht zu erstatten. Zudem ist der
+FINMA jährlich innert drei Monaten nach Jahresabschluss über den Bestand der
+Vorgänge zu berichten. Sie kann eine Berichterstattung in kürzeren Abständen
+verlangen.104
 2 Werden Vorgänge zur Unterstützung von Gruppenunternehmen über natürliche
 
 oder juristische Personen getätigt, die ausserhalb der Versicherungsgruppe stehen, so
@@ -4124,11 +4348,16 @@ ist auch über diese Transaktionen und Geschäfte Bericht zu erstatten.
 Berücksichtigung der Grösse und der Komplexität der Versicherungsgruppe fest.
 
 2. Abschnitt: Risikomanagement
-Art. 195
+Art. 195105
 
 Ziel und Inhalt
 
-Für Ziel und Inhalt des Risikomanagements gelten die Artikel 96 und 98 sinngemäss.
+1 Für Ziel und Inhalt des Risikomanagements gelten die Artikel 96, 96a, 98 und 98a
+
+sinngemäss.
+2 Versicherungsgruppen
+
+unterhalten auf Gruppenebene getrennte Risikomanagement- und Compliance-Funktionen mit jeweils gruppenweiter Verantwortung.
 Art. 196
 
 Dokumentation
@@ -4139,121 +4368,107 @@ nagement innert drei Monaten nach Jahresabschluss ein. Wesentliche Änderungen
 meldet sie ihr innert Monatsfrist.
 2 Im Übrigen findet Artikel 97 sinngemäss Anwendung.
 
-Art. 197
+Art. 197106
 
-Bericht über gruppenweite Risiken und Risikokonzentrationen
+104
+105
+106
 
-1 Die Versicherungsgruppe erstattet der FINMA jährlich innert drei Mona- ten nach
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
 
-Jahresabschluss oder, falls diese es anordnet, in kürzeren Abständen Bericht über:
+63
+
+961.011
+
+Privatversicherung
+
+3. Abschnitt: Solvabilität
+Art. 198107
+
+Bestimmung und Berichterstattung
+
+Die Bestimmung der Solvabilität und die entsprechende Berichterstattung richten sich
+für Versicherungsgruppen sinngemäss nach den Artikeln 41–53a zum Schweizer
+Solvenztest (Gruppen-SST).
+Art. 198a108
+
+Konsolidierter Gruppen-SST
+
+1 Die Versicherungsgruppe bestimmt ihre Solvabilität durch einen konsolidierten
+
+Gruppen-SST. Dabei werden das massgebende risikotragende Kapital und das
+Zielkapital auf der Basis einer konsolidierten marktnahen Bilanz bestimmt.
+2 Die FINMA kann:
+
 a.
 
-die gruppenweite Risikosituation;
+Bestimmungen erlassen, welche der Verfügbarkeit und Übertragbarkeit von
+Kapital innerhalb der Versicherungsgruppe Rechnung tragen;
 
 b.
 
-die Risikokonzentrationen, die für die Versicherungsgruppe oder ein Einzelunternehmen ein Solvenzrisiko darstellen.
+Aufschläge zum Zielkapital oder Abschläge vom risikotragenden Kapital
+anordnen, falls die Fungibilität stark eingeschränkt ist und dies im Modell
+nicht genügend berücksichtigt wird.
 
-2 Die FINMA regelt Art und Inhalt der Berichte.
+Art. 198b109
 
-60
+Granularer Gruppen-SST
+
+1 Die Versicherungsgruppe kann ihre Solvabilität mit Genehmigung der FINMA
+
+durch einen granularen Gruppen-SST bestimmen.
+2 In begründeten Fällen kann die FINMA zusätzlich zum konsolidierten den granu-
+
+laren Gruppen-SST anordnen.
+3 Im granularen Gruppen-SST wird das risikotragende Kapital und das Zielkapital für
+
+jede einzelne juristische Einheit der Versicherungsgruppe ermittelt. Es werden
+sämtliche Kapital- und Risikotransferinstrumente zwischen den juristischen Einheiten
+erfasst.
+4 Die FINMA kann einer Versicherungsgruppe Vereinfachungen beim granularen
+
+Gruppen-SST zugestehen. Dazu gehört namentlich die Zusammenfassung mehrerer
+juristischer Einheiten zu einer virtuellen Einheit (Cluster).
+Art. 198c110
+
+Erfüllung
+
+Eine Versicherungsgruppe erfüllt die Solvenzanforderungen, wenn sie:
+
+107
+108
+109
+110
+
+64
+
+a.
+
+den konsolidierten Gruppen-SST erfüllt; oder
+
+b.
+
+den von der FINMA genehmigten granularen Gruppen-SST erfüllt.
+
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
 Aufsichtsverordnung
 
 961.011
 
-3. Abschnitt: Solvabilität
-Art. 198
-
-Anwendbare Vorschriften
-
-Die Solvabilität der Versicherungsgruppe wird nach den zwei Methoden gemäss
-Artikel 22 beurteilt. Die Anwendung erfolgt unter Vorbehalt der Bestimmungen
-dieses Abschnitts sinngemäss.
-Art. 199
-
-Geforderte Solvabilitätsspanne
-
-1 Die geforderte Solvabilitätsspanne wird auf Grund des konsolidierten Abschlusses
-
-der Versicherungsgruppe berechnet.
-2 Die geforderte Solvabilitätsspanne der gesamten Versicherungsgruppe entspricht
-
-der Summe der geforderten Solvabilitätsspannen für den Bereich Lebensversicherung, den Bereich Schadenversicherung und den Bereich Rückversicherung sowie für
-Unternehmen ohne aufsichtsrechtliche Eigenmittelanforderungen.
-3 Die bereichsspezifischen Solvabilitätsspannen berechnen sich sinngemäss nach den
-
-Artikeln 23 ff. Für Unternehmen ohne aufsichtsrechtliche Eigenmittelanforderungen
-bestimmt die FINMA die Berechnung der geforderten Solvabilitätsspanne.
-4 In Ausnahmefällen kann die FINMA:
-
-a.
-
-die Berechnung der geforderten Solvabilitätsspanne auf einer anderen
-Grundlage als in Absatz 1 zulassen, insbesondere die Berechnung durch Addition der geforderten Solvabilitätsspannen der einzelnen Unternehmen;
-
-b.
-
-bestimmte Unternehmen vom Einbezug in die Berechnung der Gruppensolvabilität ausnehmen, sofern deren Einbezug ungeeignet oder irreführend
-wäre.
-
-Art. 200
-
-Verfügbare Solvabilitätsspanne
-
-1 Bei
-
-einem Abschluss nach den international anerkannten Rechnungslegungsgrundsätzen entsprechen die anrechenbaren Eigenmittel der Versicherungsgruppe
-dem konsolidierten Eigenkapital unter Berücksichtigung folgender Korrekturen:
-a.
-
-Anrechnung der Minderheitsanteile;
-
-b.
-
-Abzug aller immateriellen Vermögenswerte;
-
-c.
-
-Abzug der vorgesehenen Dividenden und Kapitalrückzahlungen;
-
-d.
-
-Abzug aktivierter Abschlusskosten im Bereich Nichtleben.
-
-2 Die FINMA kann auf Antrag die Anrechnung nachrangiger Darlehen und weiterer
-
-Elemente mit Eigenmittelcharakter zulassen.
-3 Bei
-
-einem Abschluss nach einem nicht international anerkannten Rechnungslegungsstandard legt die FINMA die anrechenbaren Eigenmittel fest.
-
-61
-
-961.011
-Art. 201
-
-Privatversicherung
-
-Methode zur Berechnung der risikobasierten Solvabilität
-
-1 Für die risikobasierte Solvabilitätsberechnung verwendet die Versicherungsgruppe
-
-ein internes Modell zur Ermittlung und Quantifizierung aller wesentlichen Risikotypen.
-2 Das Modell ist der FINMA zur Genehmigung vorzulegen. Die Aufsichtsbehörde
-
-erlässt Vorschriften über die quantitativen, qualitativen und organisatorischen Anforderungen.
-Art. 202
-
-Berichterstattung
-
-Die Berechnung der Gruppensolvabilität I nach den Artikeln 199 und 200 und der
-risikobasierten Solvabilität nach Artikel 201 erfolgt halbjährlich. Sie ist der Aufsichtsbehörde innert drei Monaten nach Abschluss beziehungsweise Zwischenabschluss einzureichen. Auf begründeten Antrag kann die FINMA diese Frist verlängern.
+Art. 199–202111
 Art. 203
 
 Externe Überprüfung
 
-1 Die Versicherungsgruppe beauftragt eine Prüfgesellschaft21. Diese überprüft jähr-
+1 Die Versicherungsgruppe beauftragt eine Prüfgesellschaft112. Diese überprüft jähr-
 
 lich, ob die Versicherungsgruppe die Pflichten nach dieser Verordnung einhält und
 die in der Dokumentation nach Artikel 196 beschriebenen Risikokontrollprozesse
@@ -4261,14 +4476,19 @@ umsetzt. Sie verfasst darüber zu Handen der FINMA einen Bericht.
 2 Die FINMA erteilt Weisungen für die Überprüfung. Sie kann die Überprüfung durch
 
 eine andere qualifizierte, unabhängige Drittperson zulassen.
+Art. 203a113
+
+Bericht über die Finanzlage
+
+Für Versicherungsgruppen gilt Artikel 111a sinngemäss. Für die Beschreibung der
+Solvabilität kann der konsolidierte Gruppen-SST verwendet werden.
 
 2. Kapitel: Versicherungskonglomerate
-Art. 204
+Art. 204114
 
 Anwendbare Vorschriften
 
-Die Artikel 191–198, 200–203 und 216 betreffend die Versicherungsgruppen finden
-auf die Versicherungskonglomerate sinngemäss Anwendung.
+Die Artikel 191–203a betreffend die Versicherungsgruppen finden auf die Versicherungskonglomerate sinngemäss Anwendung.
 Art. 205
 
 Zuteilung der Unternehmen zum Versicherungs- und Finanzbereich
@@ -4278,93 +4498,53 @@ Zuteilung der Unternehmen zum Versicherungs- und Finanzbereich
 weise Finanzbereich ist die Haupttätigkeit des jeweiligen Unternehmens und der
 Bereich, für den das Unternehmen Dienstleistungen erbringt. Unternehmen, die nicht
 eindeutig zugeordnet werden können, werden dem Versicherungsbereich zugeordnet.
-2 Die Zuteilung der Einzelunternehmen zum Versicherungs- oder Finanzbereich ist
+2 …115
 
-der FINMA zur Genehmigung zu unterbreiten.
+Art. 206116
 
-21
+111
+112
+113
+114
+115
+116
 
-62
-
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
 Ausdruck gemäss Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 in Kraft seit 1. Jan. 2009 (AS 2008 5363).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Fassung gemäss Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
+Aufgehoben durch Ziff. I der V vom 25. März 2015, mit Wirkung seit 1. Juli 2015
+(AS 2015 1147).
 
-Aufsichtsverordnung
-
-Art. 206
+65
 
 961.011
 
-Geforderte Solvabilitätsspanne
-
-1 Die geforderte Solvabilitätsspanne wird auf Grund des konsolidierten Abschlusses
-
-des Versicherungskonglomerats berechnet.
-2 Die
-
-geforderte Solvabilitätsspanne des gesamten Versicherungskonglomerats
-entspricht der Summe der geforderten Solvabilitätsspannen im Versicherungsbereich
-und im Finanzbereich sowie derjenigen für Unternehmen ohne aufsichtsrechtliche
-Eigenmittelanforderungen des Finanzbereichs.
-
-3 Die geforderte Solvabilitätsspanne im Versicherungsbereich berechnet sich nach
-
-Artikel 199. Im Finanzbereich berechnet sie sich nach international oder, mit Zustimmung der FINMA, nach national anerkannten Grundsätzen im Bankbereich. Für
-Unternehmen ohne aufsichtsrechtliche Eigenmittelanforderungen des Finanzbereichs
-bestimmt die FINMA die Berechnung der geforderten Solvabilitätsspanne.
-4 In Ausnahmefällen kann die FINMA:
-
-a.
-
-die Berechnung der geforderten Solvabilitätsspanne im Finanzbereich nach
-gleichwertigen Methoden, insbesondere durch Addition der Eigenmittelberechnung nach den Anforderungen für das einzelne Unternehmen auf der
-Basis der Einzelabschlüsse zulassen;
-
-b.
-
-bestimmte Unternehmen vom Einbezug in die Berechnung der geforderten
-Solvabilitätsspanne ausnehmen, sofern deren Einbezug ungeeignet oder irreführend wäre.
-
 9. Titel:
-1. Kapitel:
+
+Privatversicherung
 
 …
-…
 
-Art. 207 und 20822
-
-2. Kapitel: …
-Art. 209–21423
+Art. 207 und 208117
+Art. 209–214118
 
 10. Titel:
 
 …
 
-Art. 21524
-
-22
-23
-24
-
-Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-Aufgehoben durch Art. 38 Abs. 2 der FINMA-Gebühren- und Abgabenverordnung vom
-15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5343).
-Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
-
-63
-
-961.011
-
-Privatversicherung
+Art. 215119
 
 11. Titel: Übergangs- und Schlussbestimmungen
 Art. 216
 
 Übergangsbestimmungen
 
-1 und 2 …25
+1 und 2 …120
 3 Ein allfälliger Bestand an Bewertungsreserven nach Artikel 37 Absatz 2 Buch-
 
 stabe c auf festverzinslichen Wertpapieren darf mit folgender Einschränkung während höchstens fünf Jahren nach Inkrafttreten weiterhin angerechnet werden: Anrechenbar während der Übergangsfrist ist der niedrigste Wert aus dem Bestand der
@@ -4373,37 +4553,29 @@ Bewertungsreserven am letzten Bilanzstichtag vor Inkrafttreten und aus den Best�
 
 Bezug auf das Zielkapital (Art. 41–46) und das risikotragende Kapital
 (Art. 47–50) gelten folgende Vorschriften:
-a.–c. …26
+a.–c. …121
 d.
 
 Sie bauen das zur Bedeckung des Zielkapitals erforderliche risikotragende
 Kapital innert fünf Jahren nach Inkrafttreten auf.
 
-e.–h. …27
-5 …28
-6 Das Versicherungsunternehmen dokumentiert die Versicherungsnehmer und die
+e.–h. …122
+5 …123
 
-Versicherungsnehmerinnen spätestens bei der ersten nach Inkrafttreten gebotenen
-Information nach Artikel 130 Buchstabe e durch einen Nachtrag zum Vertrag über die
-Einzelheiten der Überschussausschüttung nach Artikel 130. Der Nachtrag muss mit
-den Angaben im Geschäftsplan übereinstimmen.
-7–9…29
-8 Das Übertrittsrecht nach Artikel 156 muss den Versicherten der bei Inkrafttreten
+117
+118
+119
+120
+121
+122
+123
 
-bereits geschlossenen Bestände spätestens zwei Jahre nach Inkrafttreten gewährt
-werden.
-9 Versicherungsunternehmen, die im Zeitpunkt des Inkrafttretens bereits über eine
+66
 
-Bewilligung zum Geschäftsbetrieb verfügen, haben der FINMA innert zwei Jahren
-nach Inkrafttreten einen neuen Geschäftsplan zur Genehmigung einzureichen. Änderungen des bestehenden Geschäftsplans nach Artikel 5 VAG sind erst nach Einreichung des neuen Geschäftsplanes bekannt zu geben.
-10 Die nicht zum Betrieb der Lebensversicherung ermächtigten Versicherungsunternehmen, die im Zeitpunkt des Inkrafttretens über Versicherungen mit beschränk25
-26
-27
-28
-29
-
-64
-
+Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+Aufgehoben durch Art. 38 Abs. 2 der FINMA-Gebühren- und Abgabenverordnung vom
+15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5343).
 Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
@@ -4419,66 +4591,48 @@ Aufsichtsverordnung
 
 961.011
 
-ten Leistungen bei Unfall, Krankheit und Invalidität wie namentlich die Abonnentenversicherung verfügen, in denen die Ausrichtung eines Sterbegeldes eingeschlossen
+6 Das Versicherungsunternehmen dokumentiert die Versicherungsnehmer und die
+
+Versicherungsnehmerinnen spätestens bei der ersten nach Inkrafttreten gebotenen
+Information nach Artikel 130 Buchstabe e durch einen Nachtrag zum Vertrag über die
+Einzelheiten der Überschussausschüttung nach Artikel 130. Der Nachtrag muss mit
+den Angaben im Geschäftsplan übereinstimmen.
+7–9…124
+8 Das Übertrittsrecht nach Artikel 156 muss den Versicherten der bei Inkrafttreten
+
+bereits geschlossenen Bestände spätestens zwei Jahre nach Inkrafttreten gewährt
+werden.
+9 Versicherungsunternehmen, die im Zeitpunkt des Inkrafttretens bereits über eine
+
+Bewilligung zum Geschäftsbetrieb verfügen, haben der FINMA innert zwei Jahren
+nach Inkrafttreten einen neuen Geschäftsplan zur Genehmigung einzureichen. Änderungen des bestehenden Geschäftsplans nach Artikel 5 VAG sind erst nach Einreichung des neuen Geschäftsplanes bekannt zu geben.
+10 Die nicht zum Betrieb der Lebensversicherung ermächtigten Versicherungsunternehmen, die im Zeitpunkt des Inkrafttretens über Versicherungen mit beschränkten Leistungen bei Unfall, Krankheit und Invalidität wie namentlich die Abonnentenversicherung verfügen, in denen die Ausrichtung eines Sterbegeldes eingeschlossen
 ist, dürfen diese Sterbegeldvereinbarung nur noch bis zum Ablauf des Vertrages oder
-bis zum Eintritt des Versicherungsfalles weiterführen. Für die anerkannten Krankenkassen bleibt Artikel 14 der Verordnung vom 27. Juni 199530 über die Krankenversicherung vorbehalten.
-11–15 …31
+bis zum Eintritt des Versicherungsfalles weiterführen. Für die anerkannten Krankenkassen bleibt Artikel 14 der Verordnung vom 27. Juni 1995125 über die Krankenversicherung vorbehalten.
+11–15 …126
 16 Die Artikel 175 und 176 Absatz 2 sind ab Inkrafttreten der Änderung vom
-18. Oktober 2006 auf alle neuen und alle laufenden Versicherungsverträge anwendbar.32
+18. Oktober 2006 auf alle neuen und alle laufenden Versicherungsverträge anwendbar.127
 
-Art. 216a33
-Art. 217
+Art. 216a128
+Art. 216b129
 
-Aufhebung bisherigen Rechts
+Übergangsbestimmungen zur Änderung vom 25. März 2015
 
-Folgende Erlasse werden aufgehoben:
+1 Bestehende Doppelfunktionen im Sinne von Artikel 13 Absatz 1 sind innert drei
 
-30
-31
-32
-33
+Jahren ab Inkrafttreten dieser Änderung zu beseitigen. Unter bisherigem Recht
+bewilligte Ausnahmen im Sinne von Artikel 13 Absatz 3 behalten ihre Gültigkeit.
 
-34
-35
-36
+124
+125
+126
+127
+128
 
-37
-38
-39
-40
+129
 
-1.
-
-Bundesratsbeschluss vom 22. November 197834 über die Inkraftsetzung des
-Versicherungsaufsichtsgesetzes und die Weitergeltung von Bundesrecht;
-
-2.
-
-Verordnung vom 19. November 1997 35 über den Einsatz von derivativen
-Finanzinstrumenten durch die Versicherungseinrichtungen;
-
-3.
-
-Verordnung vom 11. September 193136 über die Beaufsichtigung von privaten Versicherungseinrichtungen;
-
-4.
-
-Verordnung vom 11. Februar 1976 37 über die Abgrenzung der Versicherungsaufsichtspflicht;
-
-5.
-
-Verordnung vom 3. Dezember 197938 über den Betrieb versicherungsfremder
-Geschäfte durch die privaten Versicherungseinrichtungen;
-
-6.
-
-Bundesratsbeschluss vom 22. November 195539 über die Abonnenten- und
-die Käufer- und Kundenversicherung;
-
-7.
-
-Verordnung vom 18. November 199240 über die Rechtsschutzversicherung;
-
+Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 SR 832.102
 Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
 mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
@@ -4487,6 +4641,83 @@ Eingefügt durch Ziff. I der V vom 18. Okt. 2006, in Kraft seit 1. Jan. 2007
 Eingefügt durch Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
 (AS 2007 3989). Aufgehoben durch Anhang Ziff. 11 der Finanzmarktprüfverordnung vom
 15. Okt. 2008, mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
+Eingefügt durch Ziff. I der V vom 25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
+
+67
+
+961.011
+
+Privatversicherung
+
+2 Risikoabsorbierende Kapitalinstrumente, die vor dem Inkrafttreten dieser Änderung
+
+von der FINMA genehmigt wurden, stehen für ihre jeweilige Restlaufzeit unter
+Bestandesschutz.
+3 Die FINMA bestimmt, wann der Bericht über die Finanzlage gemäss Artikel 111a
+
+erstmals zu veröffentlichen ist und die Mindestgliederung nach Artikel 111b erstmals
+anzuwenden ist.
+Art. 217
+
+Aufhebung bisherigen Rechts
+
+Folgende Erlasse werden aufgehoben:
+1.
+
+Bundesratsbeschluss vom 22. November 1978130 über die Inkraftsetzung des
+Versicherungsaufsichtsgesetzes und die Weitergeltung von Bundesrecht;
+
+2.
+
+Verordnung vom 19. November 1997131 über den Einsatz von derivativen
+Finanzinstrumenten durch die Versicherungseinrichtungen;
+
+3.
+
+Verordnung vom 11. September 1931132 über die Beaufsichtigung von privaten Versicherungseinrichtungen;
+
+4.
+
+Verordnung vom 11. Februar 1976133 über die Abgrenzung der Versicherungsaufsichtspflicht;
+
+5.
+
+Verordnung vom 3. Dezember 1979 134 über den Betrieb versicherungsfremder Geschäfte durch die privaten Versicherungseinrichtungen;
+
+6.
+
+Bundesratsbeschluss vom 22. November 1955135 über die Abonnenten- und
+die Käufer- und Kundenversicherung;
+
+7.
+
+Verordnung vom 18. November 1992136 über die Rechtsschutzversicherung;
+
+8.
+
+Verordnung vom 18. November 1992 137 über die Elementarschadenversicherung;
+
+9.
+
+Verordnung vom 29. November 1993138 über die direkte Lebensversicherung;
+
+10. Verordnung vom 8. September 1993 139 über die Direktversicherung mit
+Ausnahme der Lebensversicherung;
+
+130
+131
+132
+
+133
+134
+135
+136
+137
+138
+139
+
+68
+
 [AS 1978 1856, 1985 885 Art. 4, 1986 689 Art. 6, 1988 116 Ziff. II Abs. 1 Bst. c]
 [AS 1998 84]
 [BS 10 311; AS 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
@@ -4496,48 +4727,36 @@ Eingefügt durch Anhang Ziff. II 11 der Revisionsaufsichtsverordnung vom 22. Aug
 [AS 1980 53]
 [AS 1955 1014]
 [AS 1992 2355]
+[AS 1992 2359, 1995 1063, 2000 24]
+[AS 1993 3230, 1996 2243 Ziff. I 39, 1998 84 Anhang Ziff. 2, 2003 4991, 2004 1615,
+2005 2387]
+[AS 1993 2620, 1995 5690, 1998 84 Anhang Ziff. 3, 2001 1286 Ziff. II, 2003 4999,
+2005 2389]
 
-65
+Aufsichtsverordnung
 
 961.011
 
-Privatversicherung
-
-8.
-
-Verordnung vom 18. November 199241 über die Elementarschadenversicherung;
-
-9.
-
-Verordnung vom 29. November 199342 über die direkte Lebensversicherung;
-
-10. Verordnung vom 8. September 199343 über die Direktversicherung mit Ausnahme der Lebensversicherung;
-11. Verordnung vom 18. November 199244 über die Schwankungsrückstellung in
-der Kreditversicherung.
+11. Verordnung vom 18. November 1992140 über die Schwankungsrückstellung
+in der Kreditversicherung.
 Art. 218
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-41
-42
-43
-44
+140
 
-66
-
-[AS 1992 2359, 1995 1063, 2000 24]
-[AS 1993 3230, 1996 2243 Ziff. I 39, 1998 84 Anhang Ziff. 2, 2003 4991, 2004 1615,
-2005 2387]
-[AS 1993 2620, 1995 5690, 1998 84 Anhang Ziff. 3, 2001 1286 Ziff. II, 2003 4999,
-2005 2389]
 [AS 1992 2380]
 
-Aufsichtsverordnung
+69
 
 961.011
-Anhang 1
+
+Privatversicherung
+
+Anhang 1141
+(Art. 3 Abs. 1)
 
 Versicherungszweige
 A.
@@ -4559,8 +4778,7 @@ A2.3 Fondsanteilgebundene Rentenversicherung
 A2.4 An interne Anlagebestände oder andere Bezugswerte gebundene
 Lebensversicherung mit Todesfall- oder Invaliditätsschutz
 A2.5 An interne Anlagebestände oder andere Bezugswerte gebundene
-Lebensversicherung mit Todesfall- oder Invaliditätsschutz sowie
-Erlebensfallgarantie
+Lebensversicherung mit Todesfall- oder Invaliditätsschutz sowie Erlebensfallgarantie
 A2.6 An interne Anlagebestände oder andere Bezugswerte gebundene
 Rentenversicherung
 
@@ -4583,6 +4801,9 @@ Krankenversicherung
 A6
 
 Kapitalisationsgeschäfte
+A6.1 Fondsanteilgebundene Kapitalisationsgeschäfte
+A6.2 An interne Anlagebestände gebundene Kapitalisationsgeschäfte
+A6.3 Sonstige Kapitalisationsgeschäfte
 
 A7
 
@@ -4600,6 +4821,15 @@ Unfall (einschliesslich Arbeitsunfälle und Berufskrankheiten)
 – kombinierte Leistungen
 – Personenbeförderung
 
+141
+
+70
+
+Bereinigt gemäss Ziff. II Abs. 1 der V vom 25. März 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1147).
+
+Aufsichtsverordnung
+
 B2
 
 Krankheit
@@ -4610,18 +4840,13 @@ Krankheit
 B3
 
 Landfahrzeug-Kasko (ohne Schienenfahrzeuge)
-Sämtliche Schäden an:
-67
 
 961.011
-–
-–
+
+Sämtliche Schäden an:
+– Motorfahrzeugen
+– Landfahrzeugen ohne eigenen Antrieb
 B4
-
-Privatversicherung
-
-Motorfahrzeugen
-Landfahrzeugen ohne eigenen Antrieb
 
 Schienenfahrzeug-Kasko
 Sämtliche Schäden an Schienenfahrzeugen
@@ -4671,8 +4896,12 @@ B10
 Haftpflicht für Landfahrzeuge mit eigenem Antrieb
 Haftpflicht aller Art (einschliesslich derjenigen des Frachtführers), die sich
 aus der Verwendung von Landfahrzeugen mit eigenem Antrieb ergibt
+71
 
+961.011
 B11
+
+Privatversicherung
 
 Luftfahrzeughaftpflicht
 Haftpflicht aller Art (einschliesslich derjenigen des Frachtführers), die sich
@@ -4680,17 +4909,11 @@ aus der Verwendung von Luftfahrzeugen ergibt
 
 B12
 
-68
-
 See-, Binnensee- und Flussschifffahrtshaftpflicht
-
-Aufsichtsverordnung
-
-961.011
-
 Haftpflicht aller Art (einschliesslich derjenigen des Frachtführers), die sich
 aus der Verwendung von Flussschiffen, Binnenseeschiffen und Seeschiffen
 ergibt
+
 B13
 
 Allgemeine Haftpflicht
@@ -4739,6 +4962,12 @@ Beistandsleistungen zugunsten von Personen, die auf Reisen oder während
 der Abwesenheit von ihrem Wohnsitz oder ständigen Aufenthaltsort in
 Schwierigkeiten geraten
 
+72
+
+Aufsichtsverordnung
+
+961.011
+
 C.
 
 Rückversicherung
@@ -4752,27 +4981,23 @@ C2
 
 Rückversicherung in allen Versicherungszweigen durch Versicherungsunternehmen, welche die Schadenversicherung betreiben
 
-69
-
-961.011
 C3
-
-70
 
 Rückversicherung durch Captives
 
-Privatversicherung
+73
 
 961.011
 
-Aufsichtsverordnung
+Privatversicherung
 
-Anhang 2
+Anhang 2142
+(Art. 41 Abs. 1)
 
 Expected Shortfall
 1.
 
-Begriff
+Begriffe
 
 ES
 
@@ -4785,7 +5010,7 @@ Erwartungswert
 X
 
 Stochastische Variable für die Modellierung des Verlustes in der jeweiligen
-Berechnung
+Berechnung (Verluste mit positivem Vorzeichen)
 
 P
 
@@ -4793,11 +5018,7 @@ Wahrscheinlichkeitsmass
 
 α
 
-Eintrittswahrscheinlichkeit
-
-q
-
-Schwellenwert
+Eintrittswahrscheinlichkeit (wobei α ≪ 1)
 
 qα
 
@@ -4805,45 +5026,55 @@ Schwellenwert zur Eintrittswahrscheinlichkeit α
 
 2.
 
-Spezialfall: Verteilung von X ist stetig
+Schwellenwert qα
 
-Der Schwellenwert zur Eintrittswahrscheinlichkeit α ist die Zahl mit der Eigenschaft,
-dass X mit der Eintrittswahrscheinlichkeit α grösser ist als qα:
-P[X > qα] = α.
-
-(1)
-
-Der Expected Shortfall von X mit der Eintrittswahrscheinlichkeit α ist der erwartete
-Wert von X unter der Bedingung, dass dieser Wert grösser ist als qα:
-ES[X] = E[ X | X > qα].
+Der Schwellenwert qα zur Eintrittswahrscheinlichkeit α ist die grösste untere
+Schranke von allen reellen Zahlen x, für welche gilt:
+P[X > x]  α.
 
 3.
 
+(1)
+
+Expected Shortfall im Spezialfall einer stetigen
+Verteilungsfunktion von X
+
+Der Expected Shortfall von X mit der Eintrittswahrscheinlichkeit α ist der erwartete
+Wert von X unter der Bedingung, dass X grösser ist als qα:
+ES[X] = E[X | X > qα].
+
+4.
+
 (2)
 
-Allgemeiner Fall
+Expected Shortfall im allgemeinen Fall
 
-Der Schwellenwert qα zur Eintrittswahrscheinlichkeit α ist die kleinste Zahl, welche
-P[X > qα] ≤ α
+Der Expected Shortfall von X mit der Eintrittswahrscheinlichkeit α ist gegeben durch:
+1
+
+ES[X] 
+
+1
+q t dt
+α 1
 
 (3)
 
-erfüllt.
-Der Expected Shortfall von X mit der Eintrittswahrscheinlichkeit α ist gegeben durch
-ES[X] =1/α · E[ max( X- qα, 0 )] + qα.
-
-(4)
-
 Der Fall mit stetiger Verteilung ist im allgemeinen Fall enthalten. Im Fall mit stetiger
-Verteilung fallen Formeln (2) und (4) zusammen.
+Verteilung fallen die Ausdrücke (2) und (3) zusammen.
 
-71
+142
+
+74
+
+Fassung gemäss Ziff. II Abs. 2 der V vom 25. März 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1147).
+
+Aufsichtsverordnung
 
 961.011
-
-Privatversicherung
-
-Anhang 345
+Anhang 3143
+(Art. 48 Abs. 1)
 
 Marktnahe Bewertung
 1.
@@ -4871,6 +5102,9 @@ Kreisen ähnlicher, aber kotierter Finanzinstrumente abgeleitet (Mix von Marking
 3 Modelle zur Bestimmung des marktnahen Wertes dürfen nur verwendet werden,
 
 wenn sie:
+
+3.
+
 a.
 
 finanzmathematisch anerkannt sind;
@@ -4883,51 +5117,45 @@ c.
 
 in die internen Abläufe des Versicherungsunternehmens eingebunden sind.
 
-3.
-
 Fremdkapital
 
-1 Der marktnahe Wert der Versicherungsverpflichtungen setzt sich zusammen aus
+1 Der marktnahe Wert des Fremdkapitals ist gleich der Summe aus dem marktnahen
 
-dem bestmöglichen Schätzwert der Verpflichtungen und dem Mindestbetrag nach
-Artikel 41 Absatz 4.
-2 Der
+Wert der Versicherungsverpflichtungen und dem marktnahen Wert der übrigen
+Verbindlichkeiten. Hierbei ist der marktnahe Wert der übrigen Verbindlichkeiten für
+Instrumente, die nicht als ergänzendes Kapital zum risikotragenden Kapital angerechnet werden, um den Effekt der eigenen Bonität zu bereinigen.
+2 Der marktnahe Wert der Versicherungsverpflichtungen setzt sich zusammen aus
 
-bestmögliche Schätzwert der Verpflichtungen ist der Erwartungswert der
-zukünftigen mit einer risikolosen Zinskurve diskontierten, vertraglich zugesicherten
-Zahlungsflüsse unter Berücksichtigung folgender Grundsätze:
-a.
+dem bestmöglichen Schätzwert der Versicherungsverpflichtungen und dem Mindestbetrag nach Artikel 41 Absatz 3. Der bestmögliche Schätzwert der Versicherungsverpflichtungen ist der Erwartungswert der künftigen mit einer risikolosen
+Zinskurve diskontierten, vertraglich zugesicherten Zahlungsflüsse unter Berücksichtigung folgender Grundsätze:
 
-45
+143
 
-72
+Bereinigt gemäss Ziff. I der V vom 30. Nov. 2012 (AS 2012 7263) und Ziff. II Abs. 1 vom
+25. März 2015, in Kraft seit 1. Juli 2015 (AS 2015 1147).
 
-Vollständigkeit: Alle Verpflichtungen werden bewertet, insbesondere implizite und explizite Optionen und Garantien; dabei gilt:
-1. Finanzielle Optionen sind nach anerkannten finanzmathematischen
-Methoden zu bewerten, wobei den Eigenheiten der Optionen wie Laufzeit oder Versichertenverhalten Rechnung zu tragen ist.
-2. Für die Bewertung von eingebetteten Optionen wie Storni, Rückkaufsoptionen, garantierte Deckungserhöhungen und Vertragsumwandlungen mit garantiertem Tarif muss nicht ausschliesslich von ratiBereinigt gemäss Ziff. I der V vom 30. Nov. 2012, in Kraft seit 1. Jan. 2013
-(AS 2012 7263).
-
-Aufsichtsverordnung
-
-3.
-
-4.
-5.
+75
 
 961.011
+a.
 
-onalen Versicherungsnehmern ausgegangen werden, sondern es können
+Privatversicherung
+
+Vollständigkeit: Alle Verpflichtungen werden bewertet, insbesondere wesentliche in Versicherungsverträgen eingebettete Optionen und Garantien;
+dabei gilt:
+1. Finanzielle Optionen sind nach anerkannten finanzmathematischen
+Methoden zu bewerten, wobei den Eigenheiten der Optionen wie Laufzeit oder Versichertenverhalten Rechnung zu tragen ist.
+2. Für die Bewertung von eingebetteten Optionen wie Storni, Rückkaufsoptionen, garantierte Deckungserhöhungen und Vertragsumwandlungen mit garantiertem Tarif muss nicht ausschliesslich von rationalen Versicherungsnehmern ausgegangen werden, sondern es können
 auch empirische Daten (wie beobachtete Ausübungswahrscheinlichkeiten) für die Modellierung der Optionsausübungen herangezogen
 werden. In jedem Fall ist jedoch die Abhängigkeit des Versichertenverhaltens vom Finanzmarkt zu berücksichtigen.
-Zugewiesene Bonus- und Überschussrenten, Schlussbonusanteile im
+3. Zugewiesene Bonus- und Überschussrenten, Schlussbonusanteile im
 Erlebensfall oder aus günstiger Schadenerfahrung sollen marktnah
 rückgestellt werden mit angemessener Beachtung ihrer mehr oder weniger verbindlichen Garantie.
-Zukünftige, nicht garantierte Überschussleistungen sowie Unternehmenssteuern werden nicht berücksichtigt.
-Rückversicherungsoptionen, wie Gewinnbeteiligungsklauseln, sind ange- messen zu berücksichtigen.
-
+4. Zukünftige, nicht garantierte Überschussleistungen sowie Unternehmenssteuern werden nicht berücksichtigt.
+5. Rückversicherungsoptionen, wie Gewinnbeteiligungsklauseln, sind ange- messen zu berücksichtigen.
 Für Schadenfälle, deren Schadenhöhe noch nicht bekannt ist, ist eine Rückstellung in der Höhe des Erwartungswertes der Schadenhöhe zu bilden. Für
 eingetretene aber noch nicht gemeldete Schäden (IBNyR) ist eine angemessene Rückstellung zu bilden.
+
 b.
 
 Prinzip des bestmöglichen Schätzwerts: Die Bewertung enthält keine impliziten oder expliziten Sicherheits-, Schwankungs- oder sonstigen Zuschläge
@@ -4952,10 +5180,4 @@ Grundlagen sind explizit zu erläutern und der FINMA vorzulegen.
 tierung bestehender Verpflichtungen unter Berücksichtigung der Grundsätze nach
 Absatz 2 auch risikobehaftete Zinskurven zulassen.
 
-73
-
-961.011
-
-74
-
-Privatversicherung
+76

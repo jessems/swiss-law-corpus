@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/735"
 title: "Ordinanza del 9 novembre 2005 sulla sorveglianza delle imprese di assicurazione private (Ordinanza sulla sorveglianza, OS)"
 short: "OS"
 lang: "it"
-version: "2014-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20140114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20140114-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/735/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-735-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sulla sorveglianza delle imprese di assicurazione private
 (Ordinanza sulla sorveglianza, OS)
-del 9 novembre 2005 (Stato 1° gennaio 2014)
+del 9 novembre 2005 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 vista la legge del 17 dicembre 20041 sulla sorveglianza degli assicuratori (LSA);
@@ -72,20 +72,10 @@ RS 0.961.514
 1
 
 961.011
-Art. 2
 
 Assicurazione privata
 
-Captive di riassicurazione
-
-1 Gli articoli 41–53 nono sono applicabili alle imprese di assicurazione che sono
-
-detenute da una o più società commerciali, industriali o di finanziamento e che
-riassicurano esclusivamente i rischi di queste società.
-2 Se la struttura dei rischi è complessa o se i rischi finanziari sono elevati, l’Autorità
-
-federale di vigilanza sui mercati finanziari (FINMA) può dichiarare applicabili nel
-singolo caso gli articoli 41–53.5
+Art. 25
 
 Titolo secondo: Avvio dell’attività assicurativa
 Capitolo 1: In generale
@@ -93,9 +83,10 @@ Art. 3
 
 Estensione dell’autorizzazione
 
-1 La FINMA6 rilascia l’autorizzazione per l’esercizio dell’attività in uno o più rami
+1 L’Autorità federale di vigilanza sui mercati finanziari (FINMA) rilascia l’auto-
 
-assicurativi secondo l’allegato 1.
+rizzazione per l’esercizio dell’attività in uno o più rami assicurativi secondo
+l’allegato 1.6
 2 L’autorizzazione a esercitare un ramo dell’assicurazione contro i danni permette
 
 pure di esercitare i rami assicurativi B1–B13, B16 e B18, sempre che questi rischi:
@@ -131,17 +122,26 @@ Art. 4
 
 Autorizzazione in caso di fusioni, scissioni e trasformazioni
 
-1 La FINMA rilascia l’autorizzazione di cui all’articolo 3 capoverso 2 LSA, se è
+1 La FINMA7 rilascia l’autorizzazione di cui all’articolo 3 capoverso 2 LSA, se è
 
 garantita la protezione degli assicurati, in particolare dai rischi d’insolvenza
 dell’impresa di assicurazione assuntrice e dagli abusi.
+2 In caso di fusioni, scissioni e trasformazioni, le imprese interessate devono assicu-
+
+rarsi che i contratti di assicurazione siano mantenuti invariati.
+3 La richiesta dell’iscrizione di fusioni, scissioni e trasformazioni nel registro di
+
+commercio può essere fatta solo dopo l’ottenimento dell’autorizzazione.
 
 5
 6
+7
 
 2
 
-Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 Nuova espr. giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta mod. è tenuto conto in tutto il
 presente testo.
 
@@ -149,17 +149,11 @@ O sulla sorveglianza
 
 961.011
 
-2 In caso di fusioni, scissioni e trasformazioni, le imprese interessate devono assicu-
-
-rarsi che i contratti di assicurazione siano mantenuti invariati.
-3 La richiesta dell’iscrizione di fusioni, scissioni e trasformazioni nel registro di
-
-commercio può essere fatta solo dopo l’ottenimento dell’autorizzazione.
 4 Se le fusioni, le scissioni o le trasformazioni di cui all’articolo 3 capoverso 2 LSA
-
 sono state iscritte nel registro di commercio senza l’autorizzazione della FINMA,
 questa dispone, a spese delle società interessate, i provvedimenti necessari per
 ripristinare la situazione legale.
+
 Art. 5
 
 Obbligo di comunicazione in caso di modifiche del piano d’esercizio
@@ -178,7 +172,7 @@ Principio
 
 della determinazione del capitale minimo è considerato il ramo o il rischio con
 l’importo più elevato.
-2 …7
+2 …8
 
 Art. 7
 
@@ -186,9 +180,6 @@ Assicurazione sulla vita
 
 Per le imprese di assicurazione che esercitano l’assicurazione sulla vita, il capitale
 minimo ammonta a:
-
-7
-
 a.
 
 5 milioni di franchi per i rami assicurativi A2.1, A2.4 e A7 come pure per i
@@ -211,19 +202,22 @@ d.
 copertura totale (gestione del processo di risparmio nella previdenza professionale, con copertura del capitale, garanzia del tasso di interesse minimo e
 dell’aliquota di conversione).
 
-Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
-
-3
-
-961.011
 Art. 8
-
-Assicurazione privata
 
 Assicurazione contro i danni
 
 Per le imprese di assicurazione che esercitano l’assicurazione contro i danni, il
 capitale minimo ammonta a:
+8
+
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
+
+3
+
+961.011
+
+Assicurazione privata
+
 a.
 
 8 milioni di franchi per i rami assicurativi B1–B8 e B10–B15;
@@ -270,32 +264,43 @@ qualora il conto annuale dovesse presentare una perdita o l’impresa di assicur
 pianificasse un’estensione straordinaria della sua attività.
 
 Capitolo 3: Disposizioni sulla garanzia
-Art. 12
+Art. 129
 
 Consiglio di amministrazione
 
-1 Il consiglio di amministrazione deve essere composto in modo da poter adempiere
+1 Il consiglio di amministrazione deve essere composto in modo da poter ottempe-
 
-nel suo insieme i compiti di sorveglianza e di direzione generale dell’impresa di
-assicurazione; in particolare bisogna garantire il possesso delle necessarie conoscenze in materia di assicurazioni.
+rare in maniera ineccepibile ai compiti di sorveglianza e di direzione generale
+dell’impresa di assicurazione. Il consiglio di amministrazione deve in particolare
+possedere le necessarie conoscenze in materia di assicurazioni.
+2 Ogni membro del consiglio di amministrazione deve disporre delle conoscenze
+
+tecniche e del tempo necessari per adempiere ai propri compiti.
+9
 
 4
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
 O sulla sorveglianza
 
 961.011
 
-2 Il curriculum vitae di ogni nuovo membro del consiglio di amministrazione va
+3 Il curriculum vitae di ogni nuovo membro va inviato alla FINMA entro quindici
 
-inviato alla FINMA entro quindici giorni dalla nomina.
-Art. 13
+giorni dalla nomina.
+Art. 1310
 
 Doppia funzione
 
-1 Il presidente del consiglio di amministrazione non può essere allo stesso tempo
+1 I membri del consiglio di amministrazione non possono essere allo stesso tempo
 
-presidente della direzione.
-2 In singoli casi motivati, la FINMA può autorizzare eccezioni a favore dell’impresa
+membri della direzione.
+2 La funzione del revisore interno è inconciliabile con quella dell’attuario responsa-
+
+bile.
+3 In singoli casi motivati, la FINMA può autorizzare eccezioni a favore dell’impresa
 
 di assicurazione, subordinandole a condizioni.
 Art. 14
@@ -307,60 +312,12 @@ Gestione
 per dirigere i settori dell’impresa di assicurazione loro sottoposti.
 2 Il curriculum vitae di ogni nuovo membro della direzione va inviato alla FINMA
 
-entro quindici giorni dalla nomina.8
+entro quindici giorni dalla nomina.11
 
 Capitolo 4:
 Disposizioni complementari per le imprese di assicurazione estere
-Sezione 1: Margine di solvibilità e cauzione
-Art. 15
-1 L’impresa di assicurazione dispone in Svizzera di elementi patrimoniali non grava-
-
-ti nella misura del margine di solvibilità richiesto dagli articoli 23–32 per l’attività in
-Svizzera. I valori della cauzione secondo il capoverso 2 sono computati.
-2 Essa
-
-deposita quale cauzione presso la Banca nazionale svizzera gli elementi
-patrimoniali di cui all’articolo 79 capoverso 1 lettera a, b, e o g, nella misura del
-10 per cento del margine di solvibilità richiesto, ma almeno il più elevato degli
-importi menzionati nel seguito:
-
-8
-
-a.
-
-600 000 franchi per i rami assicurativi A1–A6, con riserva della lettera b;
-
-b.
-
-450 000 franchi per i rami assicurativi A2.1, A2.3, A2.4, A2.6 e A7, se non
-viene prestata alcuna garanzia per quanto riguarda il capitale, gli interessi o
-la longevità, come pure per le imprese di assicurazione che esercitano
-l’assicurazione sulla vita nella forma giuridica di una cooperativa;
-
-c.
-
-280 000 franchi per il ramo assicurativo B14;
-
-d.
-
-80 000 franchi per i rami assicurativi B10–B13 e B15;
-
-e.
-
-60 000 franchi per i rami assicurativi B1–B8, B16 e B18;
-
-f.
-
-40 000 franchi per i rami assicurativi B9 e B17.
-
-Nuovo testo giusta il n. II 11 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
-1° set. 2007 (RU 2007 3989).
-
-5
-
-961.011
-
-Assicurazione privata
+Sezione 1: ...
+Art. 1512
 
 Sezione 2: Mandatario generale
 Art. 16
@@ -374,7 +331,23 @@ zera e assume la direzione effettiva della sede per l’insieme degli affari svi
 3 Il curriculum vitae di ogni nuovo mandatario generale e la procura della direzione
 
 vanno inviati alla FINMA prima della designazione.
+
+10
+11
+12
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. II 11 dell’all. all’O del 22 ago. 2007 sui revisori, in vigore dal
+1° set. 2007 (RU 2007 3989).
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+
+5
+
+961.011
 Art. 17
+
+Assicurazione privata
 
 Obblighi e attribuzioni
 
@@ -407,8 +380,6 @@ autorità d’esecuzione e fallimento e accetta validamente notificazioni e comu
 
 3 Nelle sue competenze non rientrano dichiarazioni concernenti:
 
-6
-
 a.
 
 l’estensione dell’autorizzazione;
@@ -430,11 +401,7 @@ e.
 
 il trasferimento volontario del portafoglio svizzero delle assicurazioni.
 
-O sulla sorveglianza
-
 Art. 18
-
-961.011
 
 Procura
 
@@ -452,46 +419,72 @@ razioni nella sede dell’insieme degli affari svizzeri e tiene i relativi libri
 2 A richiesta motivata e col consenso della FINMA, taluni atti possono essere con-
 
 servati in un altro luogo.
+
+6
+
+O sulla sorveglianza
+
 Art. 20
+
+961.011
 
 Attività all’estero
 
 1 Imprese di assicurazione estere che dalla Svizzera esercitano l’attività esclusiva-
 
 mente all’estero devono provare che sono autorizzate a esercitare l’attività assicurativa nel proprio Stato di sede e che l’autorità di sorveglianza dello Stato di sede è
-d’accordo con l’istituzione di una succursale in Svizzera.9
+d’accordo con l’istituzione di una succursale in Svizzera.13
 2 Le disposizioni concernenti il mandatario generale si applicano per analogia.
 
 Titolo terzo: Solvibilità
-Capitolo 1: Principi
+Capitolo 1: Disposizioni generali14
 Art. 21
 
 Garanzia finanziaria
 
 La garanzia finanziaria è determinata in funzione della solvibilità e delle riserve
 tecniche.
-Art. 22
+Art. 2215
 
 Metodi per stabilire la solvibilità
 
-1 La solvibilità delle imprese di assicurazione è valutata in base a due metodi:
+1 La solvibilità delle imprese di assicurazione è valutata in base al Test svizzero di
 
+solvibilità (Swiss Solvency Test, SST). Laddove lo esigano disposizioni contenute in
+trattati internazionali, essa è inoltre valutata secondo la Solvibilità I.
+2 Con il SST i fondi propri necessari sono determinati in funzione dei rischi cui è
+
+esposta l’impresa di assicurazione (capitale previsto) nonché dei fondi propri computabili (capitale sopportante i rischi).
+3 Con la Solvibilità I i fondi propri necessari sono determinati in funzione del volu-
+
+me degli affari (margine di solvibilità richiesto) nonché dei fondi propri computabili
+(margine di solvibilità disponibile).
+Art. 22a16
+
+Strumenti di capitale assorbenti il rischio
+
+1 In virtù dei presupposti qui di seguito e con il consenso della FINMA, gli strumenti
+
+di capitale assorbenti il rischio, in particolare il capitale ibrido, possono essere
+computati nel margine di solvibilità disponibile secondo la Solvibilità I ed essere
+considerati nel capitale sopportante i rischi oppure nel capitale previsto secondo il
+SST:
 a.
 
-Solvibilità I: determinazione dei fondi propri necessari in funzione del
-volume degli affari (margine di solvibilità richiesto) nonché dei fondi propri
-computabili (margine di solvibilità disponibile);
+13
+14
+15
+16
 
-b.
-
-Test svizzero di solvibilità (SST): determinazione dei fondi propri necessari
-in funzione dei rischi cui è esposta l’impresa di assicurazione (capitale previsto) nonché dei fondi propri computabili (capitale sopportante i rischi).
-
-2 Entrambi i metodi devono essere applicati in modo indipendente l’uno dall’altro.
-
-9
+essi sono stati effettivamente versati e non sono stati garantiti con elementi
+patrimoniali dell’impresa di assicurazione;
 
 Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
 
 7
 
@@ -499,93 +492,98 @@ Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei
 
 Assicurazione privata
 
-Capitolo 2: Solvibilità I
-Sezione 1:
-Margine di solvibilità richiesto per le imprese di assicurazione
-che esercitano l’assicurazione sulla vita
-Art. 23
-
-Principio
-
-Il margine di solvibilità richiesto per l’attività complessiva dell’impresa di assicurazione si ottiene addizionando i margini di solvibilità richiesti secondo gli articoli 24–26.
-Art. 24
-
-Calcolo per i rami assicurativi A1 e A3
-
-1 Il margine di solvibilità richiesto per le imprese di assicurazione che esercitano i
-
-rami assicurativi A1 e A3 corrisponde alla somma del primo e del secondo risultato.
-2 Il primo risultato si ottiene moltiplicando il 4 per cento delle riserve matematiche
-
-per il quoziente ottenuto dal rapporto tra le riserve matematiche, dedotta la quota
-destinata a riassicurazione e retrocessione, e il totale delle riserve matematiche, ma
-almeno per un quoziente di 0,85.
-3 Il secondo risultato è calcolato moltiplicando la somma a rischio per il tasso di cui
-
-al capoverso 4 e in seguito per il fattore di riassicurazione.
-4 Il tasso per il quale la somma a rischio è moltiplicata ammonta a:
-
-a.
-
-0,1 per cento per le assicurazioni in caso di morte di una durata massima di
-tre anni;
-
 b.
 
-0,15 per cento per le assicurazioni in caso di morte di una durata superiore a
-tre anni ma che non oltrepassano i cinque anni;
+essi non possono essere compensati con le pretese dell’impresa di assicurazione;
 
 c.
 
-0,3 per cento per le altre assicurazioni.
+è stabilito in modo irrevocabile che essi sono postergati rispetto ai crediti di
+tutti gli altri creditori in caso di liquidazione, di fallimento o di concordato
+dell’impresa di assicurazione o che la realizzazione di talune condizioni li
+trasforma in capitale proprio statutario;
 
-5 Il fattore di riassicurazione è dato dal quoziente ottenuto dal rapporto tra la somma
+d.
 
-complessiva a rischio, dedotta la quota destinata a riassicurazione e retrocessione, e
-la somma complessiva a rischio. Questo quoziente deve essere almeno di 0,5.
-Art. 25
+nel contratto è stabilito che l’impresa di assicurazione ha il diritto o
+l’obbligo, a talune condizioni, di differire o di annullare il pagamento di
+interessi passivi esigibili;
 
-Calcolo per i rami assicurativi A2, A6 e A7
+e.
 
-1 Il margine di solvibilità richiesto per le imprese di assicurazione che esercitano i
+nel contratto è stabilito che il debito e gli interessi non pagati devono poter
+servire ad assorbire una perdita senza che l’impresa di assicurazione sia
+costretta a cessare la sua attività;
 
-rami assicurativi A2, A6 e A7 corrisponde alla somma del primo e del secondo
-risultato.
-2 Il primo risultato è calcolato come segue:
+f.
+
+il contratto non contiene clausole secondo cui il debito deve essere rimborsato prima del termine previsto nei casi diversi dalla liquidazione dell’impresa
+di assicurazione;
+
+g.
+
+essi non possono essere rimborsati anticipatamente su iniziativa del portatore
+e soltanto con il previo consenso della FINMA. L’autorizzazione è rilasciata
+se l’impresa di assicurazione dimostra che il rimborso non mette a rischio la
+solvibilità.
+
+2 La FINMA può definire i criteri per il computo di strumenti di capitale assorbenti
+
+il rischio, segnatamente relativi alla valutazione della qualità degli strumenti, alla
+loro applicabilità legale, alla fungibilità del capitale e al rischio di perdita del fornitore delle prestazioni.
+Art. 22b17
+
+Limitazione della computabilità secondo il SST
+
+1 Gli strumenti di capitale assorbenti il rischio possono essere considerati al massimo
+
+nella misura in cui la somma delle ripercussioni in termini di importo risultanti nel
+capitale previsto e nel capitale sopportante i rischi non superi il capitale di base.
+2 Per la considerazione degli strumenti di capitale assorbenti il rischio nel capitale
+
+sopportante i rischi o nel capitale previsto si applicano inoltre le limitazioni di cui
+agli articoli 47 e 49.
+Art. 22c18
+
+Limitazione della computabilità secondo la Solvibilità I
+
+1 Per il computo degli strumenti di capitale assorbenti il rischio nella Solvibilità I
+
+valgono le seguenti limitazioni:
+a.
+
+17
+18
 
 8
 
-a.
+gli impegni possono essere computati complessivamente fino a concorrenza
+del 50 per cento del margine di solvibilità disponibile o del margine di solvibilità richiesto, fermo restando che è determinante il più esiguo tra i due
+importi;
 
-per le assicurazioni per le quali l’impresa di assicurazione assume un rischio
-d’investimento, il 4 per cento delle riserve matematiche è moltiplicato per il
-fattore di riassicurazione applicabile a queste assicurazioni;
-
-b.
-
-per le assicurazioni con una durata superiore a cinque anni, per le quali
-l’impresa di assicurazione non assume alcun rischio d’investimento, l’1 per
-cento delle riserve matematiche è moltiplicato per il fattore di riassicurazione applicabile a queste assicurazioni. A questo prodotto viene aggiunto il
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
 
 O sulla sorveglianza
 
+b.
+
 961.011
 
-25 per cento delle spese amministrative nette dell’ultimo esercizio relative a
-queste assicurazioni, purché l’importo destinato a coprire tali spese amministrative non sia fissato per un periodo superiore a cinque anni.
-3 Il fattore di riassicurazione applicabile alle assicurazioni di cui al capoverso 2
+gli impegni a scadenza fissa possono essere computati fino a concorrenza del
+25 per cento del margine di solvibilità disponibile o del margine di solvibilità richiesto, fermo restando che è determinante il più esiguo tra i due
+importi.
 
-lettere a e b è determinato in funzione delle riserve matematiche e non della somma
-a rischio. Esso deve essere almeno di 0,85.
-4 Il secondo risultato corrisponde allo 0,3 per cento della somma a rischio, moltipli-
+2 Negli ultimi cinque anni di validità il computo degli impegni a scadenza fissa è
 
-cato per il fattore di riassicurazione di cui all’articolo 24 capoverso 5.
-Art. 26
+ridotto annualmente del 20 per cento dell’importo nominale originario.
+3 Se è conferito al creditore il diritto di disdetta, la fine determinante della validità è
 
-Calcolo per i rami assicurativi A4 e A5
+data dalla scadenza più vicina del rimborso. In casi motivati, la FINMA può ammettere eccezioni.
 
-Il margine di solvibilità richiesto per i rami assicurativi A4 e A5 è calcolato secondo
-gli articoli 27–29.
+Capitolo 2: Solvibilità I
+Sezione 1: ...
+Art. 23 a 2619
 
 Sezione 2:
 Margine di solvibilità richiesto per le imprese di assicurazione che
@@ -618,29 +616,36 @@ maggiorati del 50 per cento.
 
 a.
 
-dalla somma dei premi lordi incassati nell’ambito dell’assicurazione diretta e
-della riassicurazione nel corso dell’ultimo esercizio, entrate accessorie comprese, sono dapprima dedotti i premi annullati e le imposte e tasse riscosse
-direttamente con i premi;
+19
 
+dalla somma dei premi lordi incassati nell’ambito dell’assicurazione diretta e
+della riassicurazione nel corso dell’ultimo esercizio, entrate accessorie com-
+
+Abrogati dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+
+9
+
+961.011
+
+Assicurazione privata
+
+prese, sono dapprima dedotti i premi annullati e le imposte e tasse riscosse
+direttamente con i premi;
 b.
 
 calcolando e addizionando il 18 per cento dei primi 80 milioni di franchi
 dell’importo secondo la lettera a, e il 16 per cento sulla parte eccedente tale
 ammontare;
 
-9
-
-961.011
 c.
-
-Art. 29
-
-Assicurazione privata
 
 il risultato intermedio secondo la lettera b è moltiplicato per il quoziente
 ottenuto, sulla base degli ultimi tre esercizi, dal rapporto tra l’importo dei
 sinistri a carico dell’impresa di assicurazione, dedotti i sinistri riassicurati, e
 l’importo lordo dei sinistri, ma almeno per 0,5.
+
+Art. 29
+
 Indice dei sinistri
 
 1 L’indice dei sinistri si calcola sulla base dei versamenti per sinistri corrisposti
@@ -685,15 +690,15 @@ Diminuzione del margine di solvibilità richiesto
 margine di solvibilità richiesto corrisponde almeno a quello per l’anno precedente,
 moltiplicato per il quoziente ottenuto dal rapporto tra le riserve per sinistri in sospeso alla fine dell’ultimo esercizio e le riserve per sinistri in sospeso all’inizio
 dell’ultimo esercizio, ma almeno per 1.
-2 Nel calcolo delle riserve non viene considerata la riassicurazione.
-
 10
 
 O sulla sorveglianza
 
-Art. 31
-
 961.011
+
+2 Nel calcolo delle riserve non viene considerata la riassicurazione.
+
+Art. 31
 
 Assicurazione malattie
 
@@ -726,68 +731,18 @@ Nel ramo assicurativo B18, la somma dei versamenti per i sinistri, di cui si tie
 conto nel calcolo dell’indice dei sinistri, corrisponde alle spese cagionate all’impresa
 dalle prestazioni d’assistenza versate.
 
-Sezione 3:
-Margine di solvibilità richiesto per le imprese di assicurazione che
-esercitano la riassicurazione
-Art. 33
-
-Riassicurazione dell’assicurazione contro i danni
-
-Per la riassicurazione dei rami assicurativi B1–B18, il margine di solvibilità richiesto è calcolato secondo la sezione 2 del presente capitolo. Il quoziente minimo di cui
-all’articolo 28 capoverso 3 lettera c e all’articolo 29 capoverso 3 lettera c non è
-tuttavia applicabile.
-Art. 34
-
-Riassicurazione dell’assicurazione di capitali e di rendite nonché
-dell’assicurazione sulla vita vincolata a partecipazioni
-
-1 Per la riassicurazione dei rami assicurativi A1–A3, il margine di solvibilità richie-
-
-sto è ottenuto sommando il 4 per cento delle riserve matematiche nette e lo 0,1 per
-cento della somma a rischio netta. Se la riassicurazione è conclusa senza trasferire i
-rischi d’investimento, il tasso delle riserve matematiche nette è dell’1 per cento.
-2 Le riserve matematiche nette sono ottenute deducendo dalle riserve matematiche
-
-lorde la quota destinata alla retrocessione.
-3 La somma a rischio netta è ottenuta deducendo dalla somma a rischio lorda la
-
-quota destinata alla retrocessione.
-
-11
-
-961.011
-Art. 35
-
-Assicurazione privata
-
-Riassicurazione degli altri rami assicurativi
-
-1 Il calcolo del margine di solvibilità richiesto per la riassicurazione dei rami assicu-
-
-rativi A4 e A5 è disciplinato dalle disposizioni dell’assicurazione diretta contro i
-danni. Il quoziente minimo secondo l’articolo 28 capoverso 3 lettera c e l’articolo 29
-capoverso 3 lettera c non è tuttavia applicabile
-2 Il margine di solvibilità richiesto per la riassicurazione del ramo assicurativo A6
-
-corrisponde al 4 per cento delle riserve matematiche nette.
-3 Per la riassicurazione del ramo assicurativo A7, il margine di solvibilità richiesto
-
-corrisponde all’1 per cento del patrimonio delle collettività.
-Art. 36
-
-Riassicurazione di diversi rami assicurativi
-
-Se un’impresa di assicurazione esercita l’attività riassicurativa sia dell’assicurazione
-contro i danni sia dell’assicurazione sulla vita, il margine di solvibilità richiesto
-corrisponde alla somma dei margini di solvibilità richiesti per la riassicurazione dei
-relativi rami assicurativi.
+Sezione 3: ...
+Art. 33 a 3620
 
 Sezione 4: Margine di solvibilità disponibile
 Art. 37
 
 Fondi propri computabili
 
-1 Sono fondi propri computabili, in particolare:
+1 Sono fondi propri computabili:21
+
+20
+21
 
 a.
 
@@ -817,29 +772,21 @@ g.
 
 gli utili dell’esercizio chiuso;
 
-h.
+Abrogati dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
-nell’assicurazione sulla vita, le riserve per la partecipazione futura alle
-eccedenze, nella misura in cui questa non sia ancora stata assegnata agli stipulanti.
-
-2 Su richiesta motivata dell’impresa di assicurazione, la FINMA può autorizzare il
-
-computo di altri elementi quali fondi propri, in particolare:
-a.
-
-12
-
-nell’assicurazione sulla vita e nella riassicurazione sulla vita: la differenza
-tra la riserva matematica non zillmerata o parzialmente zillmerata e la riserva matematica zillmerata al tasso di zillmerizzazione pari alle spese
-d’acquisizione del premio; per tutti i contratti in cui la zillmerizzazione è
-possibile, tale importo non può tuttavia superare il 3,5 per cento della differenza tra la somma d’assicurazione e la riserva matematica non zillmerata e
-
-O sulla sorveglianza
+11
 
 961.011
 
-deve essere ridotto di eventuali spese d’acquisizione non ammortizzate
-iscritte all’attivo;
+Assicurazione privata
+
+h.22 ...
+2 Su richiesta motivata dell’impresa di assicurazione, la FINMA può autorizzare il
+
+computo di altri elementi quali fondi propri, in particolare:
+a.23 ...
 b.
 
 le riserve per impegni e perdite futuri non manifestamente attribuite a un
@@ -853,17 +800,11 @@ riserve tecniche e i titoli di credito a interesse fisso di cui all’articolo 1
 capoverso 1; in questo caso almeno il 50 per cento del margine di solvibilità
 richiesto deve essere coperto con altri fondi propri;
 
-d.
-
-gli strumenti ibridi, se sono adempiute le condizioni di cui all’articolo 39.
-
+d.24 gli strumenti di capitale assorbenti il rischio, se sono adempiuti i presupposti
+di cui agli articoli 22a–22c.
 3 Dai fondi propri computabili devono essere dedotti:
 
-a.
-
-le azioni proprie in possesso dell’impresa di assicurazione che sono tenute a
-proprio rischio;
-
+a.25 ...
 b.
 
 gli elementi patrimoniali immateriali;
@@ -889,73 +830,7 @@ riassicurazione contro i danni e scontano o riducono le proprie riserve tecniche
 margine di solvibilità disponibile è diminuito della differenza tra le riserve tecniche
 non scontate o ridotte e le riserve tecniche scontate o ridotte. Un adeguamento per lo
 sconto della rendita contenuta nelle riserve tecniche non è necessario.
-Art. 39
-
-Strumenti ibridi
-
-1 Mutui,
-
-prestiti obbligazionari e altri impegni con carattere di capitale proprio
-(strumenti ibridi) sono computabili alle seguenti condizioni:
-a.
-
-essi sono stati effettivamente versati e non sono stati garantiti con elementi
-patrimoniali dell’impresa di assicurazione;
-
-b.
-
-essi non possono essere compensati con le pretese dell’impresa di assicurazione;
-
-c.
-
-la loro postergazione rispetto ai crediti di tutti gli altri creditori in caso di
-liquidazione, di fallimento o di concordato dell’impresa di assicurazione è
-stabilita contrattualmente e irrevocabilmente;
-
-d.
-
-il contratto di emissione conferisce all’impresa di assicurazione il diritto di
-differire il pagamento di interessi passivi esigibili;
-
-e.
-
-il debito e gli interessi non pagati devono poter servire ad assorbire una perdita senza che l’impresa di assicurazione sia costretta a cessare la sua attività;
-13
-
-961.011
-
-Assicurazione privata
-
-f.
-
-il contratto non può contenere clausole secondo cui il debito possa essere
-rimborsato prima del termine previsto nei casi diversi dalla liquidazione
-dell’impresa di assicurazione;
-
-g.
-
-essi non possono essere rimborsati anticipatamente su iniziativa del portatore
-e solo con il previo consenso della FINMA. Il consenso deve essere chiesto
-almeno sei mesi prima del termine previsto per il rimborso. La FINMA rilascia l’autorizzazione se l’impresa di assicurazione dimostra che il rimborso
-non ha per effetto che il margine di solvibilità disponibile scenda al di sotto
-del margine di solvibilità richiesto.
-
-2 Per il computo degli strumenti ibridi valgono le seguenti limitazioni:
-
-a.
-
-gli impegni possono essere computati complessivamente fino a concorrenza
-del 50 per cento dell’importo più esiguo tra il margine di solvibilità disponibile e il margine di solvibilità richiesto;
-
-b.
-
-gli impegni a scadenza fissa possono essere computati fino a concorrenza del
-25 per cento dell’importo più esiguo tra il margine di solvibilità disponibile
-e il margine di solvibilità richiesto. Negli ultimi cinque anni di validità il
-computo è ridotto annualmente del 20 per cento dell’importo nominale originario. Se è conferito al creditore il diritto di disdetta, la fine determinante
-della durata è data dal rimborso più vicino, fatte salve eccezioni motivate nel
-caso singolo per obbligazioni convertibili.
-
+Art. 3926
 Art. 40
 
 Controllo e rapporto
@@ -967,37 +842,43 @@ esercizio e lo sottopone alla direzione e alla FINMA entro tre mesi.
 2 In situazioni particolari la FINMA può ordinare che il rapporto sia allestito più di
 
 una volta all’anno.
+22
+23
+24
+25
+26
 
-Capitolo 3: Test svizzero di solvibilità (SST)
-Sezione 1: Capitale previsto
-Art. 41
+12
 
-Definizione
-
-1 Il
-
-capitale previsto corrisponde al capitale sopportante i rischi che all’inizio
-dell’anno deve essere presente affinché alla fine dell’anno la media degli elementi
-possibili del capitale sopportante i rischi sotto un determinato valore soglia (value at
-risk) (expected shortfall secondo l’allegato 2) sia maggiore o uguale all’importo
-minimo di cui al capoverso 4.
-
-2 Il capitale sopportante i rischi è la differenza tra il valore conforme al mercato
-
-degli investimenti e la stima migliore di sconto degli obblighi attuariali.
-
-14
+Abrogata dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Abrogata dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Abrogata dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
 
 O sulla sorveglianza
 
 961.011
 
-3 Il valore soglia del capitale sopportante i rischi è il valore che è inferiore a tale
+Capitolo 3: Test svizzero di solvibilità (SST)
+Sezione 1: Capitale previsto
+Art. 4127
 
-capitale solo con un dato livello di probabilità che si verifichi un evento. La FINMA
-definisce detto livello di probabilità. La FINMA annuncia modifiche nella determinazione del livello di probabilità almeno un anno civile prima della loro entrata in
-vigore.
-4 L’importo minimo è il fabbisogno di capitale necessario per costituire il capitale
+Definizione
+
+1 Il capitale previsto corrisponde al capitale sopportante i rischi (art. 47–49) che
+
+all’inizio dell’anno deve essere presente affinché alla fine dell’anno la media degli
+elementi possibili del capitale sopportante i rischi sotto un determinato valore soglia
+(value at risk) (expected shortfall secondo l’allegato 2) sia maggiore o uguale
+all’importo minimo di cui al capoverso 3.
+2 Il valore soglia del capitale sopportante i rischi è il valore che è inferiore a tale
+
+capitale con un dato livello di probabilità massimo. La FINMA fissa il valore di
+questo livello di probabilità e annuncia le modifiche al più tardi 12 mesi prima del
+giorno cui fa riferimento la prima determinazione SST interessata da questa modifica.
+3 L’importo minimo è il fabbisogno di capitale necessario per costituire il capitale
 sopportante i rischi da impiegare durante la liquidazione degli obblighi attuariali.
 
 Art. 42
@@ -1019,57 +900,10 @@ c.
 un procedimento di aggregazione che coniuga i risultati del modello e
 dell’analisi degli scenari.
 
-2 La FINMA definisce i rischi rilevanti per la determinazione del capitale previsto;
+2 La FINMA definisce i rischi rilevanti; ne fanno parte in ogni caso i rischi di mercato, di credito e assicurativi.28
+3 a 5 ...29
 
-di regola si tratta di rischi finanziari e assicurativi.
-3 Per la determinazione del capitale previsto, gli attivi sono stimati in base al merca-
-
-to e il capitale straniero è stimato con il migliore valore di stima (allegato 3).
-4 La stima degli attivi in base al mercato è il valore di mercato o, se non disponibile,
-
-il valore di mercato di un attivo comparabile oppure un valore in conformità a un
-modello contabile. Il valore in base al mercato del capitale di terzi è la somma della
-stima migliore dello sconto e l’importo minimo secondo l’articolo 41 capoverso 4.
-5 Nella
-
-determinazione del capitale previsto sono integralmente riconosciute la
-riassicurazione e la retrocessione dei rischi nel quadro del trasferimento di rischi
-quantificato. Il rischio di perdita delle riassicurazioni è considerato nel calcolo del
-capitale previsto.
-Art. 43
-
-Modello di quantificazione dei rischi
-
-1 Ogni impresa di assicurazione deve disporre di un modello di quantificazione dei
-
-rischi.
-2 La FINMA definisce un modello standardizzato che è allestito in modo uniforme
-
-per i rischi finanziari di tutte le imprese di assicurazione e in modo differenziato per
-i rischi assicurativi dei diversi tipi di assicurazione. Essa può esigere il relativo
-adeguamento oppure l’utilizzazione di un modello interno se il modello standard non
-corrisponde sufficientemente alla specifica situazione di rischio di un’impresa di
-assicurazione.
-3 Le imprese di assicurazione possono utilizzare parzialmente o totalmente modelli
-
-propri (modelli interni) di quantificazione dei rischi, purché siano autorizzati dalla
-FINMA. L’autorizzazione è concessa se sono adempiute le condizioni qualitative,
-quantitative e organizzative della FINMA.
-
-15
-
-961.011
-
-Assicurazione privata
-
-4I
-
-modelli di quantificazione dei rischi devono essere regolarmente controllati
-dall’impresa di assicurazione ed eventualmente adeguati.
-
-5 La scelta, il cambiamento e le modifiche sostanziali del modello necessitano
-dell’approvazione alla FINMA.
-
+Art. 4330
 Art. 44
 
 Scenari
@@ -1077,8 +911,28 @@ Scenari
 1 La FINMA definisce eventi ipotetici oppure la combinazione di eventi (scenari)
 
 che possono verificarsi entro un anno con una determinata probabilità e che in una
-determinata misura influiscono sfavorevolmente sull’impresa di assicurazione. Essa
-stabilisce la probabilità di realizzazione di tali scenari.
+determinata misura influiscono sfavorevolmente sull’impresa di assicurazione.31
+27
+28
+29
+30
+31
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Abrogati dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+13
+
+961.011
+
+Assicurazione privata
+
 2 L’impresa di assicurazione definisce scenari propri che tengono conto della situa-
 
 zione di rischio individuale dell’impresa di assicurazione.
@@ -1092,50 +946,87 @@ Aggregazione
 La FINMA stabilisce come i risultati dell’analisi dei modelli di quantificazione dei
 rischi e i risultati dell’analisi degli scenari devono essere aggregati. Per i modelli
 interni, essa può autorizzare su domanda anche altri procedimenti di aggregazione.
-Art. 46
+Art. 4632
 
 Procedimento di determinazione
 
-1 In occasione della determinazione del capitale previsto, in particolare nell’ assicu-
+1 Nel determinare il capitale previsto occorre considerare, se sono sostanziali:
 
-razione sulla vita, occorre considerare le garanzie sostanziali e le opzioni integrate
-nei prodotti.
-2 La FINMA può su domanda autorizzare che gli effetti di diversificazione risultanti
+a.
 
-dalla struttura di un gruppo assicurativo siano considerate nella costituzione del
-capitale previsto. Il calcolo di tali effetti deve tenere conto in particolare della limitata fungibilità del capitale.
+le opzioni e le garanzie integrate nei contratti assicurativi;
 
-Sezione 2: Capitale sopportante i rischi
-Art. 47
+b.
 
-Definizione
+le altre garanzie nonché gli impegni eventuali.
 
-1 Il capitale sopportante i rischi serve alla copertura del capitale previsto e deve
+2 Nella
 
-essere libero e non gravato. Esso è ottenuto sommando il capitale di base e il capitale complementare.
-2 Il capitale complementare può essere computato al massimo al 100 per cento del
+determinazione del capitale previsto sono integralmente riconosciute la
+riassicurazione e la retrocessione dei rischi nel quadro del trasferimento di rischi
+quantificato. Il rischio di perdita delle riassicurazioni deve essere considerato nel
+calcolo del capitale previsto.
 
-capitale di base. È eccettuato il capitale complementare inferiore di cui all’articolo 49 capoverso 2, che è computabile al massimo al 50 per cento del capitale di base.
+3 In virtù dei presupposti qui di seguito, ulteriori strumenti di trasferimento di capita-
 
-16
+le e di trasferimento di rischio, in particolare le garanzie ricevute o gli strumenti di
+capitale assorbenti il rischio di cui agli articoli 22a e 22b, possono essere considerati
+per ridurre il capitale previsto:
+a.
+
+la modellizzazione degli strumenti di trasferimento di capitale e di trasferimento di rischio rispetta i principi di valutazione e di quantificazione dei
+rischi esposti nella presente sezione;
+
+b.
+
+se i beneficiari delle prestazioni e i fornitori di prestazioni sono unità di un
+gruppo assicurativo posto sotto la sorveglianza della FINMA, la modellizzazione degli strumenti di trasferimento di capitale e di trasferimento di rischio
+segue in modo coerente il modello applicato al SST di gruppo di cui agli
+articoli 198a–198c.
+
+4 Gli strumenti considerati per ridurre il capitale previsto di cui al capoverso 3 non
+possono essere contemporaneamente computati nel capitale complementare.
+5 Gli strumenti che non rientrano nelle disposizioni degli articoli 22a–22c possono
+essere considerati complessivamente, all’inizio dell’anno, fino a un limite massimo
+del 50 per cento del capitale di base.
+
+32
+
+14
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
 O sulla sorveglianza
 
 961.011
 
-3 La FINMA può su domanda autorizzare eccezioni alle limitazioni di cui al capo-
+Sezione 2: Capitale sopportante i rischi
+Art. 4733
 
-verso 2. L’impresa di assicurazione deve in particolare spiegare le modalità con cui i
+Definizione e computabilità
+
+1 Il capitale sopportante i rischi serve alla copertura del capitale previsto. Corrispon-
+
+de alla somma del capitale di base e del capitale complementare.
+2 Il capitale complementare può essere computato nel capitale sopportante i rischi al
+
+massimo al 100 per cento del capitale di base. Il capitale complementare inferiore di
+cui all’articolo 49 capoverso 2 può tuttavia essere computato al massimo al 50 per
+cento del capitale di base.
+3 La FINMA può, su domanda, autorizzare eccezioni a queste limitazioni. L’impresa
+
+di assicurazione deve in particolare spiegare in che modo vengono rappresentati i
 rischi, la sicurezza e la disponibilità delle componenti del capitale sopportante i
-rischi sono rappresentati nel modello interno.
-Art. 48
+rischi.
+Art. 4834
 
 Capitale di base
 
-1 Il capitale di base è dato dalla differenza tra gli attivi stimati in base al mercato e il
+1 Il capitale di base è dato dalla differenza tra il valore conforme al mercato degli
 
-capitale straniero stimato in base al mercato cui si aggiunge l’importo minimo
-(art. 41 cpv. 4) e da cui sono dedotti:
+attivi e il valore conforme al mercato del capitale di terzi (allegato 3) cui si aggiunge
+l’importo minimo (art. 41 cpv. 3) e da cui sono dedotti:
 a.
 
 i dividendi e i rimborsi di capitale previsti;
@@ -1151,113 +1042,194 @@ gli elementi patrimoniali immateriali;
 
 d.
 
-le imposte latenti sugli immobili.
+le imposte latenti sugli immobili, nella misura in cui non è possibile alcuna
+compensazione.
 
 2 Il capitale di base è determinato sulla base di un bilancio del valore di mercato che
 
-considera tutte le posizioni economicamente rilevanti. La FINMA emana disposizioni concernenti l’allestimento del bilancio del valore di mercato sulla base del
-bilancio statutario.
-3 L’impresa di assicurazione può con l’approvazione della FINMA computare nel
-
-capitale di base obbligazioni che possono essere convertite solo in capitale azionario
-dell’impresa di assicurazione e altri strumenti finanziari simili.
-Art. 49
+considera tutte le posizioni economicamente rilevanti (approccio di bilancio globale). La FINMA emana disposizioni sull’allestimento del bilancio del valore di
+mercato.
+Art. 4935
 
 Capitale complementare
 
-1 Il
+1 Il capitale complementare superiore è costituito dagli strumenti di capitale assor-
 
-capitale complementare superiore è costituito dagli strumenti ibridi di cui
-all’articolo 39 capoverso 1 che non hanno nessuna scadenza fissa di rimborso.
+benti il rischio di cui all’articolo 22a capoverso 1 senza scadenza fissa di rimborso.
+2 Il capitale complementare inferiore è costituito dagli strumenti di capitale assor-
 
-2 Il capitale complementare inferiore è costituito dagli strumenti ibridi di cui all’arti-
+benti il rischio di cui all’articolo 22a capoverso 1 con una validità originaria di
+almeno cinque anni.
 
-colo 39 capoverso 1 con una validità originaria di almeno cinque anni.
-3 Il computo degli elementi di cui al capoverso 2 avviene alle seguenti condizioni:
+33
+34
+35
 
-a.
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
-negli ultimi cinque anni di validità esso è ridotto annualmente del 20 per
-cento dell’importo nominale originario;
-
-b.
-
-se è conferito al creditore il diritto di disdetta, la fine determinante della
-validità è data dalla scadenza più vicina del rimborso, salvo eccezioni motivate nel caso singolo per le obbligazioni convertibili.
-
-Art. 50
-
-Eccezione alla copertura del capitale previsto
-
-La FINMA può in casi eccezionali esonerare parzialmente l’impresa di assicurazione dalla copertura del capitale previsto con capitale sopportante i rischi se:
-a.
-
-l’impresa di assicurazione è filiale di un’altra impresa di assicurazione;
-
-17
+15
 
 961.011
 
 Assicurazione privata
 
+3 Per il computo degli strumenti di capitale assorbenti il rischio di cui al capoverso 2
+
+valgono le seguenti limitazioni:
+a.
+
+negli ultimi cinque anni di validità l’importo computabile è ridotto annualmente del 20 per cento dell’importo nominale originario;
+
 b.
 
-l’altra impresa di assicurazione calcola anche per sé il capitale sopportante i
-rischi e il capitale previsto e tale calcolo può essere controllato dalla
-FINMA;
+se è conferito al creditore il diritto di disdetta, la fine determinante della
+validità è data dalla scadenza più vicina del rimborso. In casi motivati, la
+FINMA può ammettere eccezioni.
 
-c.
+Art. 5036
 
-la somma dei capitali sopportanti i rischi della filiale e dell’altra impresa di
-assicurazione non è inferiore alla somma dei capitali legali della filiale e
-dell’altra impresa di assicurazione;
+Sezione 3:37 Modelli
+Art. 50a
 
-d.
+Principio
 
-la succursale dell’altra impresa di assicurazione ottiene una garanzia o una
-copertura riassicurativa la cui entità corrisponde almeno alla differenza del
-capitale previsto e del capitale sopportante i rischi della succursale;
+1 L’impresa di assicurazione determina la propria solvibilità secondo un modello
 
-e.
+standard della FINMA.
+2 L’impresa di assicurazione può determinare integralmente o parzialmente la pro-
 
-la garanzia o la copertura riassicurativa è giuridicamente attuabile in Svizzera e la filiale o l’altra impresa di assicurazione fornisce la prova che
-l’eventuale circolazione di capitali della garanzia o copertura di cui alla lettera b non può essere impedita da un’autorità o da un’istanza;
+pria solvibilità secondo un proprio modello (modello interno), se quest’ultimo è
+approvato dalla FINMA.
+Art. 50b
 
-f.
+Modelli standard
 
-esistono valide ragioni economiche per non coprire il capitale previsto della
-filiale; e
+1 La
 
-g.
+FINMA elabora o designa modelli standard che rappresentano i profili di
+rischio della maggior parte delle imprese di assicurazione.
 
-sono garantiti i diritti degli assicurati.
+2 Essa decide quale modello standard deve impiegare un’impresa di assicurazione.
+3 Essa può esigere l’adeguamento del modello standard oppure l’utilizzazione di un
 
-Sezione 3: Disposizioni complementari
-Art. 51
+altro modello standard o di un modello interno di cui all’articolo 50c se il modello
+standard impiegato non corrisponde alla specifica situazione di rischio di un’impresa
+di assicurazione.
+Art. 50c
+
+Modelli interni
+
+La FINMA autorizza a un’impresa di assicurazione l’impiego di un modello interno
+se:
+
+36
+37
+
+16
+
+a.
+
+i modelli standard non rispecchierebbero a sufficienza la situazione di
+rischio specifica; e
+
+b.
+
+le esigenze qualitative, quantitative e organizzative della FINMA sono soddisfatte.
+
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Introdotta dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+
+O sulla sorveglianza
+
+Art. 50d
+
+961.011
+
+Approvazione, cambiamento e adeguamento del modello
+
+1 La scelta, il cambiamento e le modifiche sostanziali del modello devono essere
+
+approvati dalla FINMA. Fino all’approvazione, quest’ultima può ordinare l’impiego
+di un modello interno adeguato o di un modello standard.
+2 La FINMA accorda in casi particolari modalità e periodi di transizione adeguati al
+
+passaggio da un modello interno a un modello standard considerando l’onere finanziario dell’impresa di assicurazione, in particolare l’onere dovuto ai costi di capitale.
+3 L’impresa di assicurazione deve verificare periodicamente il modello ed eventual-
+
+mente adeguarlo.
+
+Sezione 4: Ulteriori disposizioni38
+Art. 50e39
+
+Semplificazioni
+
+La FINMA può disporre semplificazioni per le imprese di assicurazione nell’esecuzione del SST se circostanze particolari, segnatamente l’esiguo volume degli affari,
+la ridotta complessità o una situazione di rischio non critica, lo giustificano.
+Art. 50f40
+
+Maggiorazioni del capitale previsto e riduzioni del capitale
+sopportante i rischi
+
+La FINMA può, in funzione della situazione di rischio, disporre adeguate maggiorazioni del capitale previsto o adeguate riduzioni del capitale sopportante i rischi:
+a.
+
+in caso di modellizzazione insufficiente;
+
+b.
+
+per coprire ulteriori rischi non considerati, in particolare i rischi operativi e i
+rischi di concentrazione.
+
+Art. 5141
 
 Periodicità dell’accertamento
 
 1 Il capitale previsto e il capitale sopportante i rischi devono essere accertati ogni
 
 anno.
-2 Se la situazione di rischio di un’impresa di assicurazione muta notevolmente, il
+2 Se la situazione di rischio dell’impresa di assicurazione lo esige, la FINMA può
 
-capitale previsto deve essere approssimativamente stabilito anche per un periodo
-inferiore a un anno e comunicato alla FINMA.
-Art. 52
+aumentare la frequenza dell’accertamento. In questo caso può ammettere che il
+capitale sopportante i rischi o il capitale previsto siano determinati approssimativamente.
+
+38
+39
+40
+41
+
+Originaria sez. 3. Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug.
+2015 (RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+17
+
+961.011
+Art. 5242
+
+Assicurazione privata
 
 Rilevazione dei dati
 
-L’impresa di assicurazione rileva ed elabora i dati rilevanti in una forma che consente il calcolo del capitale previsto, del capitale sopportante i rischi e delle riserve in
-base al mercato.
+L’impresa di assicurazione rileva ed elabora i dati rilevanti in modo tale da poter
+calcolare il capitale previsto, il capitale sopportante i rischi e il valore conforme al
+mercato degli impegni assicurativi.
 Art. 53
 
 Rapporto SST
 
 1 L’impresa di assicurazione redige annualmente un rapporto concernente il calcolo
 
-del capitale previsto e del capitale sopportante i rischi (rapporto SST). Esso deve
-essere firmato dalla direzione e presentato alla FINMA.
+del capitale previsto e del capitale sopportante i rischi. Esso deve essere firmato
+dalla direzione e presentato alla FINMA. La FINMA può richiedere informazioni
+più frequenti, se lo esige la situazione di rischio.43
 2 Il rapporto SST contiene tutte le informazioni rilevanti che sono necessarie per la
 
 comprensione del calcolo del capitale previsto e del capitale sopportante i rischi
@@ -1265,116 +1237,98 @@ nonché per la situazione di rischio dell’impresa di assicurazione.
 3 La FINMA stabilisce annualmente un congruo termine per la presentazione del
 
 rapporto SST.
+Art. 53a44
+
+Stress test
+
+Oltre al rapporto SST, segnatamente per procedere a confronti di mercato la FINMA
+può esigere calcoli SST e stress test standardizzati.
+
+Titolo quarto: Riserve tecniche e patrimonio vincolato
+Capitolo 1: Riserve tecniche
+Sezione 1:45 Principi
+Art. 54
+1 L’impresa di assicurazione dispone di sufficienti riserve tecniche.
+2 Essa scioglie le riserve tecniche non più necessarie.
+3 Nel piano d’esercizio l’impresa di assicurazione indica le condizioni per la costitu-
+
+zione e lo scioglimento delle riserve tecniche. Essa documenta il metodo utilizzato
+per le riserve e la valutazione degli impegni attuariali.
+4 La FINMA disciplina i dettagli concernenti genere e entità delle riserve tecniche.
+4 La FINMA disciplina i dettagli concernenti genere e modalità delle riserve tecni-
+
+che.
+42
+43
+44
+45
 
 18
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
 O sulla sorveglianza
 
 961.011
 
-Titolo quarto: Riserve tecniche e patrimonio vincolato
-Capitolo 1: Riserve tecniche
-Sezione 1: Costituzione e scioglimento
-Art. 54
-1 L’impresa di assicurazione dispone di sufficienti riserve tecniche. Esse compren-
-
-dono:
-a.
-
-le riserve tecniche per la copertura degli impegni attesi;
-
-b.
-
-le riserve di compensazione della volatilità degli affari tenendo conto della
-diversificazione, dimensione e struttura del portafoglio d’assicurazione.
-
-2 L’impresa di assicurazione non scioglie più le riserve tecniche necessarie.
-3 Nel piano d’esercizio, l’impresa di assicurazione indica le condizioni per la costi-
-
-tuzione e lo scioglimento delle riserve tecniche. Essa documenta il metodo utilizzato
-per le riserve e la valutazione degli impegni attuariali.
-4 La FINMA disciplina i dettagli concernenti genere e modalità delle riserve tecni-
-
-che.
-
 Sezione 2: Assicurazione sulla vita
-Art. 55
+Art. 5546
 
 Generi di riserve tecniche
 
-1 Per la determinazione dell’importo legale del patrimonio vincolato sono considera-
-
-te le seguenti riserve tecniche:
+Sono generi di riserve tecniche:
 a.
 
-la riserva matematica per i contratti di assicurazione correnti, dopo deduzione dei mutui concessi su questi contratti, delle prestazioni assicurative pagate in anticipo e dei premi;
+le riserve calcolate secondo le basi tariffali dei contratti assicurativi correnti
+o secondo basi più prudenti;
 
 b.
 
-le riserve per premi dei costi amministrativi non ancora pagati;
+le riserve necessarie alla costituzione di sufficienti riserve;
 
 c.
 
-i riporti di premi;
+le riserve costituite secondo metodi attuariali e fissati nel piano d’esercizio
+per aumentare ulteriormente la possibilità di adempiere gli impegni derivanti
+dai contratti assicurativi.
 
-d.
-
-le riserve per prestazioni assicurative non ancora liquidate;
-
-e.
-
-il potenziamento delle rendite e le riserve di longevità;
-
-f.
-
-le riserve per la garanzia dell’aliquota di conversione della rendita;
-
-g.
-
-le riserve per la garanzia degli interessi;
-
-h.
-
-le riserve per la trasformazione e il risanamento di tariffe;
-
-i.
-
-le quote di eccedenze assegnate agli assicurati;
-
-j.
-
-le riserve per pretese su quote di eccedenze finali;
-
-k.
-
-il fondo per il rincaro;
-
-l.
-
-le riserve per compensare nel tempo le fluttuazioni del passivo, purché prescritto dal diritto in materia di sorveglianza; e
-19
-
-961.011
-
-Assicurazione privata
-
-m. le riserve per altre garanzie e possibilità di scelta contrattualmente garantite.
-2 Non rientrano nelle riserve tecniche per la determinazione dell’importo legale del
-
-patrimonio vincolato in particolare le riserve per compensare nel tempo gli attivi e i
-passivi, sempre che tali riserve non siano prescritte dal diritto in materia di sorveglianza.
-Art. 56
+Art. 5647
 
 Importo legale del patrimonio vincolato
 
-L’importo legale del patrimonio vincolato comprende:
+1 L’importo legale del patrimonio vincolato comprende:
+
 a.
 
-le riserve tecniche di cui all’articolo 55 capoverso 1;
+le riserve tecniche di cui all’articolo 55 lettere a e b;
+
+b
+
+gli impegni da attività assicurativa nei confronti degli stipulanti;
+
+c.
+
+il supplemento di cui all’articolo 18 LSA.
+
+2 Dalle riserve tecniche di cui al capoverso 1 lettera a possono essere dedotti:
+
+a.
+
+i prestiti su polizza;
 
 b.
 
-il supplemento di cui all’articolo 18 LSA.
+le prestazioni assicurative pagate in anticipo;
+
+c.
+
+i premi dovuti, per quanto possano essere compensati con prestazioni assicurative.
 
 Art. 57
 
@@ -1387,125 +1341,103 @@ l’assicurazione malattie e contro gli infortuni, l’entità dell’importo le
 entrambi i rami è calcolato secondo le regole dell’importo legale dell’assicurazione
 malattie e contro gli infortuni.
 
-2 In questo caso gli importi legali per l’assicurazione sulla vita nonché per l’assicu-
+2 ...48
 
-razione malattie e contro gli infortuni sono attribuiti insieme al patrimonio vincolato.
-Art. 58
+Art. 5849
 
 Principio del calcolo individuale
 
-1 L’impresa
+1 L’impresa di assicurazione calcola le riserve tecniche di cui all’articolo 55 lettera a
 
-di assicurazione calcola le riserve tecniche separatamente per ogni
-contratto e secondo un procedimento prospettivo prudente.
+per ogni singolo contratto.
+46
+47
+48
+49
 
-2 Possono essere costituite riserve supplementari che non sono calcolate individualmente e servono alla copertura dei rischi generali.
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
+19
+
+961.011
+
+Assicurazione privata
+
+2 Le riserve tecniche di cui all’articolo 55 lettere b e c devono essere calcolate non
+
+individualmente, bensì considerando tutti i contratti.
 Art. 59
 
 Principio degli importi lordi
 
 L’impresa di assicurazione costituisce tutte le riserve tecniche senza tenere conto di
 un’eventuale riassicurazione. La FINMA può in casi fondati ammettere eccezioni.
-Art. 60
-
-Tasso d’interesse per il calcolo delle riserve tecniche
-
-Per il calcolo delle riserve tecniche, l’impresa di assicurazione applica un tasso
-d’interesse tecnico che non deve superare il tasso d’interesse tecnico utilizzato per il
-tariffario.
-Art. 61
-
-Basi biometriche per il calcolo delle riserve tecniche
-
-Per il calcolo delle riserve tecniche l’impresa di assicurazione utilizza basi biometriche uguali o più prudenti di quelle impiegate per il tariffario.
-
-20
-
-O sulla sorveglianza
-
-Art. 62
-
-961.011
+Art. 60 e 6150
+Art. 6251
 
 Potenziamento delle riserve tecniche
 
-1 L’impresa di assicurazione sorveglia continuamente le basi tariffali e aumenta le
+1 La FINMA può rilasciare all’impresa di assicurazione l’autorizzazione al regolare
 
-riserve tecniche non appena esse si dimostrano insufficienti tenuto conto delle basi
-tariffali attualmente ritenute adeguate.
-2 L’aumento delle riserve tecniche avviene sostanzialmente con le eccedenze conse-
+potenziamento delle riserve tecniche per un periodo di dieci anni al massimo.
+2 Il potenziamento delle riserve tecniche deve essere effettuato individualmente per
 
-guite da ciascun portafoglio. La FINMA può rilasciare all’impresa di assicurazione
-l’autorizzazione alla regolare esecuzione del potenziamento delle riserve tecniche
-(potenziamento della riserva matematica) per un periodo di dieci anni al massimo.
-3 Il potenziamento della riserva matematica deve essere effettuato individualmente
-
-per ciascun assicurato sempre che esso gli debba essere consegnato in caso di una
-sua uscita dal gruppo.
-4 In casi motivati la FINMA può ordinare un potenziamento supplementare delle
+ciascun assicurato, sempre che esse gli debbano essere consegnate in caso di una sua
+uscita dal contratto collettivo.
+3 In casi motivati, la FINMA può ordinare un potenziamento supplementare delle
 
 riserve tecniche.
-Art. 63
+Art. 6352
 
-Copertura dei valori di riscatto
+Copertura dei valori di liquidazione
 
 Le riserve tecniche devono coprire in ogni tempo, dopo deduzione di eventuali spese
-di acquisizione attivate, i valori di riscatto.
-Art. 64
+di acquisizione attivate, i valori di liquidazione.
+Art. 6453
+Art. 6554
 
-Assicurazione sulla vita vincolata a partecipazioni
-
-Se nel quadro di contratti di assicurazione sulla vita vincolata a partecipazioni presta
-una garanzia in caso di riscatto, di vita o di morte, l’impresa di assicurazione deve
-costituire riserve per queste garanzie.
-Art. 65
-
-Zillmerizzazione della riserva matematica e attivazione di valori di
+Zillmerizzazione delle riserve tecniche e attivazione di valori di
 riscatto non estinti
 
-1 La
-
-zillmerizzazione della riserva matematica non è ammesso. È eccettuata la
-riserva matematica delle filiali di imprese di assicurazione svizzere in Stati nei quali
-la zillmerizzazione è ammessa dal diritto in materia di sorveglianza.
-
+1 La zillmerizzazione delle riserve tecniche non è ammessa. Sono eccettuate le
+riserve tecniche delle filiali di imprese di assicurazione svizzere in Stati nei quali la
+zillmerizzazione è ammessa dal diritto in materia di sorveglianza.
 2 L’attivazione di valori di riscatto non ancora estinti è di regola ammessa. La
 
-FINMA emana direttive concernenti l’estensione e le modalità dell’attivazione. Essa
-può in casi motivati vietare l’attivazione.
-Art. 66
+FINMA emana direttive concernenti l’estensione e le modalità dell’attivazione. In
+casi motivati, essa può vietare l’attivazione.
 
-Altre riserve tecniche
+50
+51
+52
+53
+54
 
-1 L’impresa di assicurazione costituisce riserve per:
+20
 
-a.
+Abrogati dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
-quote di eccedenze già assegnate; e
-
-b.
-
-il finanziamento di quote di eccedenze finali.
-
-2 Tali riserve devono essere costituite in modo separato l’una dall’altra e indipen-
-
-dente dal fondo delle eccedenze.
-
-21
+O sulla sorveglianza
 
 961.011
-Art. 67
 
-Assicurazione privata
-
-Riserve di compensazione
-
-L’impresa di assicurazione costituisce riserve di compensazione sufficienti per le
-assicurazioni rischio.
+Art. 66 e 6755
 
 Sezione 3: Assicurazione contro i danni
-Art. 68
+Art. 6856
 
 Importo legale del patrimonio vincolato
 
@@ -1513,49 +1445,29 @@ Importo legale del patrimonio vincolato
 
 a.
 
-le riserve tecniche secondo il piano d’esercizio senza tenere conto della riassicurazione;
+le riserve tecniche di cui all’articolo 69;
 
 b.
 
-le altre riserve costituite secondo il piano d’esercizio e attribuibili ai singoli
-rami;
+gli impegni da attività assicurativa nei confronti degli stipulanti;
 
 c.
 
-le riserve di senescenza dell’assicurazione complementare malattia secondi
-il piano d’esercizio;
+il supplemento di cui all’articolo 18 LSA.
 
-d.
+2 Le riserve tecniche sono costituite senza tenere conto della riassicurazione. Su
 
-le riserve di compensazione dell’assicurazione crediti secondo il Metodo n. 2
-nell’Allegato n. 5 all’Accordo del 10 ottobre 1989 tra la Confederazione
-Svizzera e la CEE concernente l’assicurazione diretta diversa dall’assicurazione sulla vita, riservato il capoverso 3;
+domanda, la FINMA può ammettere totalmente o parzialmente le quote riassicurate
+delle riserve tecniche alla costituzione del patrimonio vincolato.
+3 I premi dovuti possono essere dedotti dalle riserve tecniche, sempre che non vi sia
+una copertura assicurativa o per quanto i premi dovuti possano essere compensati
+con prestazioni assicurative.
 
-e.
-
-le altre riserve prescritte dal diritto in materia di sorveglianza per i singoli
-rami assicurativi;
-
-f.
-
-un supplemento secondo l’articolo 18 LSA.
-
-2 I crediti verso i riassicuratori provenienti dai contratti di riassicurazione possono su
-
-domanda essere totalmente o parzialmente ammessi alla costituzione del patrimonio
-vincolato.
-3 Le imprese di assicurazione che esercitano l’assicurazione crediti sono esentate
-
-dalla costituzione di riserve di compensazione secondo il capoverso 1 lettera d,
-sempre che l’incasso degli introiti dei premi in questo ramo assicurativo ammonti a
-meno del 4 per cento della somma complessiva e a meno di 4 milioni di franchi.
-Art. 69
+Art. 6957
 
 Generi di riserve tecniche
 
-Rientrano nelle riserve tecniche:
-
-22
+1 Sono riserve tecniche:
 
 a.
 
@@ -1579,15 +1491,38 @@ le riserve per partecipazioni contrattuali alle eccedenze;
 
 f.
 
-le riserve matematiche per rendite;
-
-O sulla sorveglianza
+le riserve tecniche per rendite;
 
 g.
 
+tutte le altre riserve necessarie per costituire riserve sufficienti.
+
+2 Le riserve di compensazione dell’assicurazione crediti sono costituite secondo il
+
+Metodo n. 2 dell’Allegato n. 5 all’Accordo del 10 ottobre 198958 tra la Confederazione Svizzera e la CEE concernente l’assicurazione diretta diversa
+dall’assicurazione sulla vita.
+3 Le imprese di assicurazione che esercitano l’assicurazione crediti sono esentate
+
+dalla costituzione di riserve di compensazione, sempre che l’incasso degli introiti dei
+premi in questo ramo assicurativo ammonti a meno del 4 per cento della somma
+complessiva e a meno di 4 milioni di franchi.
+55
+56
+57
+58
+
+Abrogati dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+RS 0.961.1
+
+21
+
 961.011
 
-le altre riserve tecniche che devono essere definite con esattezza e il cui scopo deve essere circoscritto.
+Assicurazione privata
 
 Capitolo 2: Patrimonio vincolato
 Sezione 1: In generale
@@ -1604,30 +1539,26 @@ b.
 
 100 000 franchi per le imprese di assicurazione che esercitano l’assicurazione contro i danni.
 
-Art. 71
+Art. 7159
 
-Momento della determinazione dell’importo legale del patrimonio
-vincolato
+Determinazione dell’importo legale del patrimonio vincolato
 
 1 L’impresa
 
-di assicurazione deve calcolare l’importo legale al momento della
-chiusura dei conti separatamente per ciascun patrimonio vincolato.
+di assicurazione calcola l’importo legale separatamente per ciascun
+patrimonio vincolato sulla base delle riserve tecniche di volta in volta attuali.
 
-2 Su richiesta motivata dell’impresa di assicurazione la FINMA può disporre che
+2 In casi motivati, la FINMA può ammettere nel corso dell’anno stime fondate delle
 
-l’importo legale venga calcolato a un altro momento.
-3 La FINMA può in qualsiasi momento richiedere un nuovo calcolo o una stima
-
-dell’importo legale.
+riserve tecniche attuali.
 Art. 72
 
 Rapporto
 
 1 Entro tre mesi dalla chiusura dei conti l’impresa di assicurazione comunica alla
 
-FINMA l’importo legale, calcolato separatamente per ciascun patrimonio vincolato,
-unitamente al registro dei valori di copertura.
+società di audit l’importo legale calcolato per la fine dell’anno contabile separatamente per ciascun patrimonio vincolato, unitamente al registro dei valori di copertura. Entro quattro mesi dalla chiusura dei conti l’impresa di assicurazione presenta
+un rapporto alla FINMA.60
 2 Le imprese di assicurazione con sede in Svizzera devono inoltre fornire informa-
 
 zioni in merito a ogni portafoglio assicurativo straniero per il quale esse devono
@@ -1647,36 +1578,39 @@ Copertura
 
 senza indugio il patrimonio vincolato. La FINMA può in casi particolari concedere
 un termine per l’integrazione.
-23
+
+59
+60
+
+22
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+O sulla sorveglianza
+
+Art. 7561
 
 961.011
-Art. 75
 
-Assicurazione privata
+Prestito di valori mobiliari e operazioni pensionistiche
 
-Prestito di valori mobiliari
-
-1 La FINMA emana disposizioni concernenti il prestito di valori mobiliari (securities
-
-lending) da parte di imprese di assicurazione, concernenti segnatamente:
+La FINMA emana disposizioni concernenti il prestito di valori mobiliari (securities
+lending) e le operazioni pensionistiche (repo, reverse repo) da parte di imprese di
+assicurazione, concernenti segnatamente:
 a.
 
 le modalità della garanzia;
 
 b.
 
-la struttura dei contratti; e
+la struttura dei contratti;
 
 c.
 
-l’estensione.
-
-2 È ritenuto prestito di valori mobiliari un negozio giuridico simile al mutuo con il
-
-quale l’impresa di assicurazione, in quanto mutuante, si obbliga a trasferire temporaneamente al mutuatario la proprietà di determinati valori mobiliari, mentre il
-mutuatario si obbliga a restituire al mutuante valori mobiliari identici per genere
-(numero di valore), quantità e qualità e a trasferirgli i redditi maturati durante il
-prestito.
+la loro estensione.
 
 Sezione 2: Costituzione
 Art. 76
@@ -1695,11 +1629,11 @@ della sicurezza, della reale situazione finanziaria nonché della struttura e de
 
 alle condizioni del mercato e assicurare in ogni momento il prevedibile fabbisogno
 di liquidità.
-Art. 77
+Art. 7762
 
 Patrimoni vincolati separati
 
-1 Patrimoni vincolati separati devono essere costituiti per:
+1 Un patrimonio vincolato separato ciascuno deve essere costituito in particolare per:
 
 a.
 
@@ -1707,28 +1641,44 @@ le assicurazioni della previdenza professionale;
 
 b.
 
-la quota risparmio dei contratti assicurativi dei rami assicurativi A2.1, A.2.2
-e A2.3; e
+le pretese degli assicurati derivanti da contratti assicurativi nei rami assicurativi A2.1, A2.2, A2.3 e A6.1;
 
 c.
 
-la quota risparmio dei contratti assicurativi dei rami assicurativi A2.4, A2.5
-e A2.6.
+le pretese degli assicurati derivanti da contratti assicurativi nei rami assicurativi A2.4, A2.5, A2.6 e A6.2.
 
-2 Per i contratti in valuta estera del portafoglio di assicurazioni svizzero può essere
+2 L’impresa di assicurazione può costituire ulteriori patrimoni vincolati separati per
 
-costituito un patrimonio vincolato separato.
-3 Per i contratti del portafoglio di assicurazioni straniero, per i quali all’estero non
+altre comunità solidali speciali, segnatamente per:
 
-deve essere fornita nessuna sicurezza equivalente, può essere costituito un patrimonio vincolato separato.
+61
+62
 
-24
+a.
 
-O sulla sorveglianza
+i contratti in valuta estera del portafoglio di assicurazioni svizzero;
 
-Art. 78
+b.
+
+i contratti del portafoglio di assicurazioni straniero per i quali all’estero non
+deve essere fornita una sicurezza equivalente.
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+23
 
 961.011
+
+Assicurazione privata
+
+3 La FINMA può ordinare la costituzione di patrimoni vincolati separati per altre
+
+comunità solidali speciali, se ciò è necessario alla garanzia delle pretese derivanti dai
+relativi contratti assicurativi.
+Art. 78
 
 Amministrazione degli investimenti
 
@@ -1763,20 +1713,18 @@ Elementi ammessi
 
 1 Al patrimonio vincolato possono essere attribuiti i seguenti elementi patrimoniali:
 
-a.
-
-depositi in contanti, segnatamente averi su conti correnti postali10 e bancari,
-nonché depositi a termine e altri investimenti sul mercato monetario;
-
+a.63 depositi in contanti, segnatamente averi su conti correnti bancari, nonché
+depositi a termine e altri investimenti sul mercato monetario;
 b.
 
 crediti espressi in importi fissi, segnatamente prestiti obbligazionari e obbligazioni a opzione nonché obbligazioni convertibili con carattere obbligazionario;
 
-c.11 prodotti d’investimento strutturati, crediti cartolarizzati e derivati creditizi;
+c.64 prodotti d’investimento strutturati, crediti cartolarizzati e derivati creditizi;
 
-10
+63
+64
 
-11
+24
 
 d.
 
@@ -1804,17 +1752,13 @@ h.
 
 investimenti finanziari alternativi come hedge funds e private equity;
 
-Con la trasformazione dell’ente della Posta nella società anonima di diritto speciale con
-ragione sociale "Posta Svizzera SA" e della Postfinance in una società anonima di diritto
-privato (DCF del 7 giugno 2013; FF 2013 3973), dal 26 giugno 2013 il riferimento ai
-conti postali è divenuto privo d’oggetto.
-Correzione del 14 gennaio 2014 (RU 2014 159).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Correzione del 14 gen. 2014 (RU 2014 159).
 
-25
+O sulla sorveglianza
 
 961.011
-
-Assicurazione privata
 
 i.
 
@@ -1826,34 +1770,38 @@ j.
 
 certificati di quote in investimenti collettivi e in fondi a investitore unico;
 
-2 A determinate condizioni ed entro certi limiti possono essere attribuiti al patrimo-
+2 A determinate condizioni ed entro certi limiti, al patrimonio vincolato possono
 
-nio vincolato anche strumenti finanziari derivati destinati a preparare acquisizioni,
-aumentare il reddito e ad assicurare i flussi di pagamento derivanti da impegni
-attuariali. La FINMA stabilisce le condizioni e i limiti.
-Art. 8012
-Art. 81
+essere attribuiti anche strumenti finanziari derivati detenuti allo scopo di preparare
+acquisizioni, aumentare il reddito ed assicurare i flussi di pagamento derivanti da
+impegni attuariali. La FINMA stabilisce le condizioni e i limiti.65
+3 Su
 
-Elementi ammessi e assicurazioni sulla vita vincolate
-a partecipazioni
+domanda, la FINMA può ammettere che al patrimonio vincolato vengano
+attribuiti altri elementi patrimoniali, purché ciò non pregiudichi la sicurezza.66
 
-1 Il patrimonio vincolato per la quota di risparmio dei contratti assicurativi dei rami
+Art. 8067
+Art. 8168
 
-assicurativi A2.1, A2.2 e A2.3 può essere costituito solo con quote di investimenti
-collettivi di capitale aperti che rientrano nella legge federale del 23 giugno 200613
-sugli investimenti collettivi di capitale.14
-2 Il patrimonio vincolato per la quota di risparmio dei contratti assicurativi dei rami
+Elementi ammessi e assicurazioni sulla vita vincolate a
+partecipazioni
 
-assicurativi A2.4, A2.5 e A2.6 può essere costituito con elementi di cui all’articolo 79 alle seguenti condizioni:
+1 Il patrimonio vincolato per le pretese degli assicurati derivanti dai contratti assicu-
+
+rativi nei rami assicurativi A2.1, A2.2, A2.3 e A6.1 deve essere costituito tramite
+elementi patrimoniali che costituiscono tali contratti.
+2 Il patrimonio vincolato per le pretese degli assicurati derivanti dai contratti assicu-
+
+rativi nei rami assicurativi A2.4, A2.5, A2.6 e A6.2 può essere costituito con elementi di cui all’articolo 79 alle seguenti condizioni:
 a.
 
-se le prestazioni sono legate direttamente al valore di un portafoglio di investimenti interno, le riserve tecniche devono essere costituite tramite quote
+se le prestazioni sono legate direttamente al valore di un portafoglio di investimenti interno, il patrimonio vincolato deve essere costituito tramite quote
 corrispondenti oppure, se non sono costituite quote, tramite elementi patrimoniali che costituiscono tale portafoglio;
 
 b.
 
-se le prestazioni sono legate a un indice o a un altro valore di riferimento, le
-riserve tecniche devono essere costituite tramite elementi patrimoniali che
+se le prestazioni sono legate a un indice o a un altro valore di riferimento, il
+patrimonio vincolato deve essere costituito tramite elementi patrimoniali che
 corrispondono ai valori sui quali si basa il valore specifico di riferimento.
 
 Art. 82
@@ -1863,6 +1811,12 @@ Investimenti collettivi e fondi a investitore unico
 1 L’impresa di assicurazione può computare nel patrimonio vincolato certificati di
 
 quote in investimenti collettivi, se:
+
+65
+66
+67
+68
+
 a.
 
 essi sottostanno a un’efficace sorveglianza a tutela dell’investitore; e
@@ -1872,24 +1826,25 @@ b.
 i certificati di quote sono negoziati in un mercato regolamentato e liquido
 oppure sono in qualsiasi momento alienabili.
 
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+25
+
+961.011
+
+Assicurazione privata
+
 2 Certificati di fondi a investitore unico possono essere computati nel patrimonio
 
 vincolato se tali fondi a investitore unico:
 a.
-12
-13
-14
-
-26
 
 sottostanno a un’efficace sorveglianza;
-Abrogato dal n. I dell’O del 18 ott. 2006, con effetto dal 1° gen. 2007 (RU 2006 4425).
-RS 951.31
-Nuovo testo giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
-
-O sulla sorveglianza
-
-961.011
 
 b.
 
@@ -1937,6 +1892,9 @@ idonei.
 l’impresa di assicurazione non possono essere compensati con i crediti appartenenti
 al patrimonio vincolato. È riservato l’articolo 91 capoverso 3 (strumenti finanziari
 derivati).
+2bis La FINMA può autorizzare eccezioni, purché ciò non pregiudichi la sicurezza
+del patrimonio vincolato.69
+
 Art. 85
 
 Verifiche della FINMA
@@ -1945,9 +1903,19 @@ Verifiche della FINMA
 
 a.
 
+69
+
+26
+
 l’importo legale è calcolato correttamente;
 
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+
+O sulla sorveglianza
+
 b.
+
+961.011
 
 gli elementi attribuiti al patrimonio vincolato:
 1. sono disponibili,
@@ -1957,13 +1925,6 @@ gli elementi attribuiti al patrimonio vincolato:
 sorveglianza.
 
 2 Essa può effettuare il controllo per campionatura.
-
-27
-
-961.011
-
-Assicurazione privata
-
 3 La FINMA può tenere conto dei risultati di un controllo effettuato dagli organismi
 
 interni dell’impresa di assicurazione o da terzi mandatari. Per il controllo di elementi
@@ -2001,6 +1962,22 @@ rio e il genere di custodia nonché le relative modifiche.
 
 Svizzera verso l’impresa di assicurazione per l’adempimento degli obblighi di
 custodia.
+3 La custodia presso un depositario all’estero è ammessa se il privilegio di cui gode
+
+il patrimonio vincolato ai sensi del diritto svizzero rimane garantito.70
+4 La FINMA può autorizzare altre eccezioni in presenza di garanzie idonee.71
+
+70
+71
+
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+
+27
+
+961.011
+
+Assicurazione privata
 
 Sezione 4: Valutazione degli elementi
 Art. 88
@@ -2018,16 +1995,15 @@ valore di mercato. Obbligazioni che sono obbligatoriamente convertite in azioni
 possono essere computate al massimo al valore di mercato.
 3 Prodotti strutturati o combinazioni di strumenti finanziari comparabili a titoli a
 
-interesse fisso possono essere computati, entro limiti definiti e condizioni quadro
-prescritti dalla FINMA, al massimo al valore secondo il metodo scientifico o lineare
-dell’ammortamento dei costi.
-28
+interesse fisso possono essere computati al massimo al valore secondo il metodo
+scientifico o lineare dell’ammortamento dei costi. La FINMA disciplina i limiti e le
+condizioni quadro per il computo.72
+Art. 88a73
 
-O sulla sorveglianza
+Interessi maturati
 
+Nella valutazione degli investimenti vengono considerati anche gli interessi maturati.
 Art. 89
-
-961.011
 
 Metodo di ammortamento dei costi
 
@@ -2053,7 +2029,21 @@ di determinazione del valore di mercato.
 una partecipazione di oltre il 50 per cento, la FINMA fissa il valore computabile.
 Essa si fonda a tal fine sul valore di stima degli immobili esistenti e tiene conto di
 eventuali impegni.
+
+72
+73
+
+28
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+
+O sulla sorveglianza
+
 Art. 91
+
+961.011
 
 Strumenti finanziari derivati
 
@@ -2072,6 +2062,32 @@ tratto quadro è ammessa solo se tale contratto quadro è stipulato separatament
 ogni singolo patrimonio vincolato. Le voci negative che sorgono da tali contratti
 devono essere dedotte dal patrimonio vincolato. La FINMA può imporre regole per
 la strutturazione dei contratti quadro.
+Art. 91a74
+
+Costituzione di garanzie
+
+1 Per la conclusione di operazioni in derivati è ammesso costituire le garanzie con
+
+elementi patrimoniali del patrimonio vincolato. Ciò vale sia per i margini iniziali sia
+per i margini di variazione.
+2 Le garanzie possono essere costituite sotto forma di un pegno regolare o di un
+
+pegno irregolare secondo il diritto svizzero o un diritto a esso comparabile se:
+a.
+
+il margine iniziale è depositato mediante segregazione completa presso un
+terzo depositario indipendente; e
+
+b.
+
+è garantito contrattualmente che nel caso di fallimento il margine iniziale
+può servire a ognuna delle parti contraenti solamente per compensare crediti
+aperti nei confronti dell’assicuratore da operazioni in derivati da questi concluse attraverso la controparte centrale o svolte per il tramite di clearing broker.
+
+3 La FINMA disciplina i dettagli riguardanti l’attribuzione e il computo di simili
+
+elementi patrimoniali. Essa può limitare la costituzione di garanzie o autorizzare
+eccezioni in casi motivati.
 Art. 92
 
 Investimenti collettivi
@@ -2085,6 +2101,10 @@ in borsa, al valore netto d’inventario.
 titoli del patrimonio del fondo devono figurare nel patrimonio vincolato ed essere
 valutati analogamente agli investimenti diretti secondo le disposizioni della presente
 sezione.
+
+74
+
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
 
 29
 
@@ -2104,6 +2124,12 @@ utilizzato un metodo di valutazione usuale sul mercato.
 
 ti a termine, sono valutati al massimo al valore nominale, tenuto conto della loro
 sicurezza e del loro reddito.
+Art 93a75
+
+Investimenti a garanzia di contratti vincolati a partecipazioni
+
+Gli investimenti che servono alla garanzia degli impegni derivanti da contratti assicurativi nei rami assicurativi A2, A6.1 o A6.2 possono essere computati al massimo
+al valore di mercato.
 Art. 94
 
 Elementi in valuta estera
@@ -2142,7 +2168,15 @@ siano adottati tempestivamente.
 
 2 La gestione dei rischi comprende in particolare:
 
+75
+
 30
+
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+
+O sulla sorveglianza
+
+961.011
 
 a.
 
@@ -2157,20 +2191,73 @@ c.
 
 procedure adeguate che garantiscano che la sorveglianza dei rischi sia integrata nell’organizzazione aziendale;
 
-d.
-
-identificazione, sorveglianza e quantificazione di tutti i rischi più importanti;
-
-O sulla sorveglianza
-
+d.76 l’identificazione, la sorveglianza, la quantificazione e la gestione attiva di
+tutti i rischi più importanti;
 e.
-
-961.011
 
 un sistema di rapporti interni per determinare, valutare e controllare i rischi e
 le concentrazioni di rischi come pure i relativi processi aziendali.
 
+3 I meccanismi di controllo interni comprendono una funzione e processi di com-
+
+pliance efficaci. Nella loro totalità assicurano il rispetto delle norme giuridiche e
+delle prescrizioni interne.77
+4 La funzione di gestione dei rischi e la funzione di compliance devono essere indi-
+
+pendenti. Devono essere proporzionate alle dimensioni, alla complessità degli affari
+e alla complessità organizzativa nonché ai rischi dell’impresa di assicurazione.78
+Art. 96a79
+
+Autovalutazione della situazione di rischio e del fabbisogno in
+capitale
+
+1 L’impresa di assicurazione effettua almeno una volta l’anno una valutazione pro-
+
+spettiva:
+a.
+
+di tutti i rischi ai quali è esposta, compresi le concentrazioni dei rischi significative e i rischi a livello di gruppo (profilo di rischio complessivo);
+
+b.
+
+del fabbisogno complessivo in capitale;
+
+c.
+
+del rispetto dei requisiti relativi alle riserve tecniche e al patrimonio vincolato;
+
+d.
+
+dell’adeguatezza e dell’efficacia della gestione dei rischi.
+
+2 L’autovalutazione della situazione di rischio e del fabbisogno in capitale deve
+
+essere tenuta in considerazione nella strategia aziendale e nel piano d’esercizio.
+3 L’impresa di assicurazione presenta annualmente alla FINMA un rapporto sui
+
+risultati dell’autovalutazione.
+4 La FINMA può ordinare che il rapporto sia presentato a intervalli più brevi, se lo
+
+esige la situazione di rischio. In casi motivati, essa può autorizzare deroghe
+all’obbligo di presentare un rapporto.
+
+76
+77
+78
+79
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+
+31
+
+961.011
 Art. 97
+
+Assicurazione privata
 
 Documentazione
 
@@ -2222,18 +2309,43 @@ compilare e rispedire, corredati della firma della direzione, entro tre mesi dop
 chiusura annuale.
 4 Qualora l’autovalutazione evidenziasse rischi che potrebbero portare a un’insuffi-
 
-ciente solvibilità, la FINMA può:
-a.
-
-aumentare l’attività di controllo presso l’impresa di assicurazione;
-
-b.
-
-richiedere un aumento del capitale previsto.
-
+ciente solvibilità, la FINMA può aumentare l’attività di controllo presso l’impresa di
+assicurazione.80
 5 L’impresa di assicurazione raccoglie e analizza i dati riguardanti i danni derivanti
 
 dai rischi operativi.
+Art. 98a81
+
+Requisiti in materia di liquidità
+
+1 L’impresa di assicurazione deve disporre in ogni momento della liquidità necessa-
+
+ria per poter rispettare i propri obblighi di pagamento anche in situazioni di stress
+(requisiti quantitativi in materia di liquidità).
+2 Essa deve inoltre soddisfare i seguenti requisiti qualitativi in materia di liquidità:
+
+80
+81
+
+32
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+
+O sulla sorveglianza
+
+961.011
+
+a.
+
+essa dispone di scenari avversi e svolge stress test per determinare la propria
+posizione di liquidità. Tiene conto in particolare dei flussi di liquidità da attività fuori bilancio e da altri impegni eventuali;
+
+b.
+
+essa dispone di un piano d’emergenza con strategie efficaci in caso di mancanza di liquidità. Stabilisce le competenze, i mezzi di comunicazione e le
+misure prese in considerazione.
 
 Capitolo 2: Attuario responsabile
 Art. 99
@@ -2243,12 +2355,6 @@ Requisiti professionali
 1 L’attuario responsabile deve disporre del titolo di attuario conferito dall’Associa-
 
 zione degli attuari svizzeri o un titolo equivalente.
-31
-
-961.011
-
-Assicurazione privata
-
 2 Su mandato, la FINMA può riconoscere quale attestazione dei requisiti professio-
 
 nali anche la relativa formazione specialistica legata a un’esperienza professionale di
@@ -2289,7 +2395,12 @@ rischi e i principi dell’analisi dei rischi.
 
 menti di capitale, in particolare relativamente a sicurezza, liquidità, redditività,
 ripartizione e diversificazione.
+33
+
+961.011
 Art. 103
+
+Assicurazione privata
 
 Sistema dei limiti
 
@@ -2306,13 +2417,6 @@ finanziari derivati.
 
 volta alla settimana per i rischi di mercato e una volta al mese per i rischi legati ai
 crediti.
-
-32
-
-O sulla sorveglianza
-
-961.011
-
 3 La valutazione dei rischi di mercato e dei rischi legati ai crediti consiste, tra l’altro,
 
 nell’analizzare le posizioni aperte e nel confrontarle con i limiti stabiliti d’esposizione ai rischi.
@@ -2356,6 +2460,11 @@ Art. 109
 Sorveglianza
 
 L’impresa di assicurazione invia ogni anno alla FINMA un rapporto sulle transazioni con strumenti finanziari derivati.
+34
+
+O sulla sorveglianza
+
+961.011
 
 Capitolo 4: Rendiconto
 Art. 110
@@ -2368,35 +2477,20 @@ fisso, espressi in una valuta determinata e rimborsabili a una data prestabilita
 possono essere ammortizzati, al massimo al valore ottenuto secondo il metodo
 scientifico o lineare di ammortamento dei costi secondo l’articolo 89. I prodotti
 strutturati analogamente a titoli a interesse fisso o a combinazioni di strumenti
-
-33
-
-961.011
-
-Assicurazione privata
-
 finanziari devono essere messi a bilancio al massimo al valore ottenuto secondo il
 metodo scientifico o lineare di ammortamento.
 2 Nel caso di certificati di fondi a investitore unico secondo l’articolo 82 capover-
 
 so 2, gli investimenti diretti del patrimonio del fondo vengono messi a bilancio
 secondo le disposizioni del presente articolo.
-3 I crediti garantiti da pegno immobiliare e i rimanenti titoli, ad eccezione di quelli
-
-che servono alla garanzia della quota di risparmio dei contratti d’assicurazione nei
-rami assicurativi A2.1, A2.2 e A2.3, devono figurare nel bilancio conformemente
-all’articolo 667 capoversi 1 e 2 del Codice delle obbligazioni15.
+3 ...82
 4 Con l’approvazione della FINMA, le imprese di assicurazione possono stimare
 
 secondo le prescrizioni vigenti nei singoli Paesi i titoli riguardanti i campi di attività
 all’estero.
-5 I certificati di quote quotati in borsa che servono alla garanzia della parte di
+5 Gli investimenti che servono alla garanzia dei contratti assicurativi nei rami assicu-
 
-risparmio dei contratti d’assicurazione vincolati a partecipazioni del portafoglio
-svizzero nei rami assicurativi A2.1, A2.2 e A2.3 devono figurare nel bilancio alla
-loro quotazione il 31 dicembre o all’ultima quotazione conosciuta prima di tale
-momento. Se non sono quotati in borsa, detti certificati di quote devono figurare nel
-bilancio al loro valore netto d’inventario.
+rativi A2, A6.1 e A6.2 devono figurare nel bilancio al valore di mercato.83
 6 Gli strumenti finanziari derivati non scaduti alla chiusura dei conti possono:
 
 a.
@@ -2427,10 +2521,96 @@ tamente, in funzione del rischio, segnatamente per quanto concerne la negoziabil
 i costi d’esecuzione e di annullamento, i rischi legati ai crediti o il volume delle
 proprie posizioni rispetto al volume del mercato.
 
-15
+82
+83
 
-34
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
+35
+
+961.011
+Art. 111a84
+
+Assicurazione privata
+
+Rapporto sulla situazione finanziaria
+
+1 Nel quadro della presentazione del rapporto di sorveglianza le imprese di assicura-
+
+zione pubblicano almeno una volta l’anno un rapporto sulla propria situazione
+finanziaria.
+2 Il
+
+rapporto sulla situazione finanziaria comprende informazioni quantitative e
+qualitative e descrive in particolare:
+a.
+
+l’attività;
+
+b.
+
+il risultato d’esercizio;
+
+c.
+
+la gestione dei rischi e la sua adeguatezza;
+
+d.
+
+il profilo di rischio;
+
+e.
+
+le basi e i metodi su cui poggia la valutazione, in particolare quella delle riserve;
+
+f.
+
+la gestione del capitale;
+
+g.
+
+la solvibilità.
+
+3 Le imprese di assicurazione pubblicano il rapporto sulla situazione finanziaria al
+
+più tardi il 30 aprile sul proprio sito Internet.
+4 Su richiesta, le imprese di assicurazione che non dispongono di un proprio sito
+
+Internet mettono il rapporto a disposizione gratuitamente.
+5 La FINMA disciplina i dettagli. In particolare, può prevedere deroghe all’obbligo
+
+di pubblicazione.
+Art. 111b85
+
+Articolazione minima del conto annuale
+
+1 La FINMA emana disposizioni di esecuzione concernenti l’articolazione minima
+
+del conto annuale.
+2 Può prevedere deroghe agli articoli 959a capoversi 1 e 2, 959b capoversi 2 e 3 e
+
+959c capoversi 1 e 2 del Codice delle obbligazioni86, per quanto le particolarità
+dell’attività assicurativa lo richiedano. L’articolazione minima deve in particolare:
+
+84
+85
+86
+
+36
+
+a.
+
+fornire una presentazione standardizzata del bilancio e del conto economico;
+
+b.
+
+permettere un confronto degli investimenti di capitale con le relative riserve
+tecniche.
+
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
 RS 220
 
 O sulla sorveglianza
@@ -2438,7 +2618,7 @@ O sulla sorveglianza
 961.011
 
 Capitolo 5: ...
-Art. 112 a 11616
+Art. 112 a 11687
 
 Capitolo 6: Ulteriori principi per l’esercizio dell’attività assicurativa
 Art. 117
@@ -2484,12 +2664,12 @@ Versamenti in depositi di premi
 L’importo totale del deposito premi gestito dall’impresa di assicurazioni per ogni
 stipulante non può superare la somma dei futuri premi.
 
-16
+87
 
 Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
 effetto dal 1° gen. 2009 (RU 2008 5363).
 
-35
+37
 
 961.011
 
@@ -2520,7 +2700,7 @@ previdenza professionale
 tasso d’interesse tecnico impiegato per la tariffazione al di fuori della previdenza
 professionale non può superare il 60 per cento della media mobile decennale del
 tasso d’interesse di riferimento. La FINMA fissa il tasso d’interesse di riferimento.
-2 In casi motivati la FINMA può alzare questo limite.
+2 In casi motivati, la FINMA può modificare questo limite.88
 3 Qualora venissero fornite garanzie la cui tariffazione si basa su altre basi determi-
 
 nate dal mercato diverse dal tasso d’interesse tecnico, queste basi devono essere
@@ -2544,16 +2724,21 @@ Classi tariffarie e tariffazione empirica
 rischi assicurati come pure la tariffazione secondo l’andamento dei sinistri ai sensi
 dei contratti individuali (tariffazione empirica) unicamente se ciò è stato convenuto
 con lo stipulante.
-2 Le modifiche di premi che risultano dalla ripartizione in un’altra classe tariffaria o
-dalla tariffazione empirica sono ammesse unicamente se con lo stipulante sono state
-convenute le condizioni che reggono la modifica verso l’alto o il basso.
 
-36
+88
+
+38
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
 O sulla sorveglianza
 
 961.011
 
+2 Le modifiche di premi che risultano dalla ripartizione in un’altra classe tariffaria o
+dalla tariffazione empirica sono ammesse unicamente se con lo stipulante sono state
+convenute le condizioni che reggono la modifica verso l’alto o il basso.
 3 Se l’impresa di assicurazioni applica classi tariffarie o la tariffazione empirica, per
 
 la determinazione dei premi bisogna tenere debitamente conto sia dell’andamento
@@ -2586,6 +2771,13 @@ Assicurazione invalidità
 
 Se un’impresa di assicurazione esercita l’assicurazione invalidità nel quadro
 dell’assicurazione sulla vita, le disposizioni sull’assicurazione sulla vita sono applicabili anche all’assicurazione invalidità.
+Art. 125a89
+
+Assicurazione sulla vita vincolata a partecipazioni
+
+I contratti assicurativi nei rami assicurativi A2.1, A2.2, A2.3 e A6.1 devono essere
+vincolati a investimenti collettivi di capitale aperti che rientrano nella legge del
+23 giugno 200690 sugli investimenti collettivi.
 Art. 126
 
 Garanzia di assicurazione supplementare
@@ -2598,6 +2790,10 @@ stato di salute (garanzia di assicurazione supplementare).
 
 supplementare deve limitare gli aumenti della copertura assicurativa e disciplinare
 nel contratto le seguenti questioni:
+
+89
+90
+
 a.
 
 la limitazione del singolo aumento;
@@ -2609,8 +2805,15 @@ la limitazione dell’insieme degli aumenti possibili;
 c.
 
 l’età fino alla quale sono possibili gli aumenti;
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+RS 951.31
 
+39
+
+961.011
 d.
+
+Assicurazione privata
 
 gli intervalli di tempo durante i quali è possibile far valere un aumento, o gli
 eventi che giustificano il diritto a un aumento.
@@ -2618,12 +2821,6 @@ eventi che giustificano il diritto a un aumento.
 3 Le condizioni della garanzia di assicurazione supplementare secondo i capoversi 1
 
 e 2 devono essere contenute nel piano d’esercizio.
-
-37
-
-961.011
-
-Assicurazione privata
 
 Sezione 2: Liquidazione e riscatto
 Art. 127
@@ -2633,23 +2830,17 @@ Valori di liquidazione
 1 I valori di liquidazione devono essere presentati, per approvazione, alla FINMA
 
 prima del loro impiego. Sono esclusi i valori di liquidazione che l’impresa di assicurazione concede volontariamente.
-2 I valori di liquidazione sono concessi alle seguenti condizioni:
+2 I valori di liquidazione sono approvati alle seguenti condizioni:91
 
 a.
 
 sono adeguati;
 
-b.
-
-si orientano alla riserva matematica d’inventario che è stata calcolata con le
-basi tecniche del relativo contratto d’assicurazione;
-
-c.
-
-le deduzioni dalla riserva matematica d’inventario sono ammesse soltanto
-per il rischio dovuto al tasso d’interesse e non per le spese d’acquisizione
-non ammortizzate;
-
+b.92 si orientano alle riserve matematiche d’inventario che sono state calcolate
+con le basi tecniche del relativo contratto d’assicurazione;
+c.93 le deduzioni dalle riserve matematiche d’inventario sono ammesse soltanto
+per il rischio dovuto al tasso d’interesse e per le spese d’acquisizione non
+ammortizzate;
 d.
 
 l’assicurazione modificata deve essere dello stesso genere dell’assicurazione
@@ -2667,16 +2858,33 @@ f.
 la FINMA pubblica in maniera adeguata le percentuali secondo la lettera e
 come pure la base su cui vengono calcolate;
 
-g.
-
-l’intera deduzione per il rischio dovuto al tasso di interesse e alle spese
-d’acquisizione non ammortizzate non può superare il terzo della riserva
-matematica d’inventario, sempre che lo stipulante abbia pagato i premi per
+g.94 l’intera deduzione per il rischio dovuto al tasso d’interesse e alle spese
+d’acquisizione non ammortizzate non può superare il terzo delle riserve
+matematiche d’inventario, sempre che lo stipulante abbia pagato i premi per
 tre anni.
-
 3 Per l’approvazione, la FINMA può basarsi sul rapporto dell’attuario responsabile.
 
+91
+92
+93
+94
+
+40
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+O sulla sorveglianza
+
 Art. 128
+
+961.011
 
 Opzione di capitale
 
@@ -2693,12 +2901,6 @@ riscattabili (prestito su polizza).
 2 La somma del prestito su polizza che l’impresa di assicurazione concede a un
 
 assicurato non può superare il valore di riscatto attuale del contratto di assicurazione.
-
-38
-
-O sulla sorveglianza
-
-961.011
 
 Sezione 3: Requisiti dei contratti di assicurazione sulla vita
 Art. 130
@@ -2749,7 +2951,13 @@ capitale garantito in caso di decesso di al massimo 20 000 franchi.
 
 superiore alla somma garantita in caso di decesso di cui al capoverso 1, deve essere
 rimborsata la somma dei premi compresi gli interessi.
+
+41
+
+961.011
 Art. 132
+
+Assicurazione privata
 
 Clausola di adeguamento dei premi
 
@@ -2761,12 +2969,6 @@ sulla vita a nuove situazioni solo se ciò è espressamente previsto nelle basi 
 4 Possono essere effettuati adeguamenti dei premi unicamente se i rapporti alla base
 
 del calcolo dei premi hanno subito sensibili modifiche.
-
-39
-
-961.011
-
-Assicurazione privata
 
 Sezione 4: Contratti d’assicurazione sul debito residuo
 Art. 133
@@ -2820,6 +3022,11 @@ zione rimborsa allo stipulante le parti di premi non utilizzate.
 2 Il rimborso avviene direttamente all’assicurato qualora l’impresa di assicurazione
 
 abbia assunto tale impegno nel contratto collettivo.
+42
+
+O sulla sorveglianza
+
+961.011
 
 Capitolo 2:
 Prescrizioni concernenti le eccedenze nell’assicurazione sulla vita al di
@@ -2832,13 +3039,6 @@ Fondo delle eccedenze
 
 un fondo delle eccedenze. Tale fondo è una voce di bilancio attuariale per la messa a
 disposizione delle quote di eccedenze spettanti agli stipulanti.
-
-40
-
-O sulla sorveglianza
-
-961.011
-
 2 Nel fondo delle eccedenze viene tesaurizzata l’eccedenza conseguita nel corso di
 
 un esercizio e attribuita al collettivo di assicurati.
@@ -2882,8 +3082,7 @@ scadenza a causa di decesso o riscatto deve essere accreditata al fondo delle ec
 3 Se la quota di eccedenze finale è la componente eccedentaria più importante del
 contratto, l’impresa di assicurazione deve assicurare contrattualmente allo stipulante
 che in caso di decesso o di riscatto riceverà una parte adeguata della quota di eccedenze finale cumulata.
-
-41
+43
 
 961.011
 
@@ -2945,7 +3144,7 @@ Principi per il calcolo
 conto devono essere suddivise in processo di risparmio, di rischio e dei costi.
 2 L’attribuzione delle eccedenze deve essere calcolata almeno una volta all’anno.
 
-42
+44
 
 O sulla sorveglianza
 
@@ -3025,7 +3224,7 @@ delle rendite e di liquidazione delle rendite in corso.
 3 Le spese nel processo dei costi corrispondono ai costi di gestione e d’esercizio
 
 nell’assicurazione della previdenza professionale.
-43
+45
 
 961.011
 Art. 146
@@ -3059,7 +3258,7 @@ comprendere almeno il 90 per cento delle componenti (quota minima).
 2 Se le componenti di risparmio corrispondono al 6 per cento o più della riserva
 
 matematica e l’interesse minimo LPP fissato nell’articolo 15 della legge federale del
-25 giugno 198217 sulla previdenza professionale per la vecchiaia, i superstiti e
+25 giugno 198295 sulla previdenza professionale per la vecchiaia, i superstiti e
 l’invalidità (LPP) corrisponde a due terzi o meno di questo tasso in percentuale, le
 eccedenze devono essere ripartite come segue:
 a.
@@ -3084,9 +3283,9 @@ alla FINMA. Quest’ultima può, su domanda o d’ufficio, prevedere un discipli
 
 approvazione.
 
-17
+95
 
-44
+46
 
 RS 831.40
 
@@ -3108,9 +3307,8 @@ Art. 149
 
 Procedura in caso di saldo totale positivo
 
-1
+1 Il saldo totale positivo è utilizzato conformemente al piano d’esercizio dell’impresa
 
-Il saldo totale positivo è utilizzato conformemente al piano d’esercizio dell’impresa
 di assicurazione per:
 a.
 
@@ -3146,9 +3344,9 @@ Art. 150
 
 Procedura in caso di saldo totale negativo
 
-1
+1 In caso di saldo totale negativo bisogna adottare, nell’ordine, i seguenti provvedi-
 
-In caso di saldo totale negativo bisogna adottare, nell’ordine, i seguenti provvedimenti fino alla copertura del disavanzo:
+menti fino alla copertura del disavanzo:
 a.
 
 le riserve non più necessarie devono essere sciolte;
@@ -3167,7 +3365,7 @@ d.
 
 il disavanzo residuo viene coperto mediante i fondi propri liberi.
 
-45
+47
 
 961.011
 Art. 151
@@ -3210,41 +3408,12 @@ pari al massimo ai due terzi del fondo delle eccedenze.
 delle quote di eccedenze tra gli istituti di previdenza avviene
 conformemente alla proporzione della riserva matematica, all’andamento dei sinistri
 dei rischi assicurati e agli oneri amministrativi causati nonché tenendo conto
-dell’articolo 68a della LPP18.
+dell’articolo 68a della LPP96.
 
 3 La FINMA può, per motivi particolari, ordinare deroghe alla regola dei due terzi di
 
 cui al capoverso 1.
-Art. 154
-
-Copertura per istituti di assicurazione in favore del personale
-
-Le imprese di assicurazione svizzere o estere non autorizzate a praticare l’assicurazione sulla vita possono riassicurare i rischi assunti dagli istituti di assicurazione a
-favore del personale o di associazioni non sottoposti a sorveglianza, se:
-
-18
-
-46
-
-a.
-
-la copertura è concessa sotto forma globale, non proporzionale;
-
-b.
-
-la copertura concerne unicamente i rischi decesso e invalidità;
-
-c.
-
-l’istituto di assicurazione in favore del personale o di associazioni copre esso
-stesso più del totale delle prestazioni da prevedere per tali rischi secondo
-principi attuariali riconosciuti.
-
-RS 831.40
-
-O sulla sorveglianza
-
-961.011
+Art. 15497
 
 Capitolo 4: Assicurazione malattie e contro gli infortuni
 Art. 155
@@ -3257,6 +3426,19 @@ assicurazione a seguito del verificarsi dell’evento assicurato o si impegna a 
 proseguire il contratto dopo la sua scadenza, l’impresa di assicurazione deve restituire all’assicurato una parte adeguata delle riserve di senescenza, purché una delle
 parti sciolga il contratto d’assicurazione o l’impresa di assicurazione non prolunghi
 il contratto dopo la sua scadenza.
+
+96
+97
+
+48
+
+RS 831.40
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+
+O sulla sorveglianza
+
+961.011
+
 2 Essa presenta alla FINMA per approvazione un piano per la restituzione della parte
 
 alle riserve di senescenza. Nel piano figurano in particolare le basi di calcolo e
@@ -3301,18 +3483,19 @@ Assicurazione di bambini
 
 Per l’assicurazione individuale o collettiva contro gli infortuni dei bambini
 l’articolo 131 si applica per analogia.
-47
-
-961.011
 Art. 160
-
-Assicurazione privata
 
 Assicurazione per l’invalidità
 
 Se un’impresa di assicurazione esercita l’assicurazione per l’invalidità nel quadro
 dell’assicurazione malattie e contro gli infortuni, le disposizioni dell’assicurazione
 malattie e contro gli infortuni sono applicabili anche all’assicurazione per l’invalidità.
+
+49
+
+961.011
+
+Assicurazione privata
 
 Capitolo 5: Assicurazione della protezione giuridica
 Sezione 1: Disposizioni generali
@@ -3361,12 +3544,6 @@ Organizzazione
 verso 1 lettera a LSA unicamente le imprese di assicurazione che esercitano esclusivamente l’assicurazione della protezione giuridica, nonché le società anonime o le
 cooperative che non forniscono prestazioni in relazione con la liquidazione dei
 sinistri in altri rami assicurativi che non siano la protezione giuridica.
-48
-
-O sulla sorveglianza
-
-961.011
-
 2 L’impresa di gestione dei sinistri deve avere la propria sede o una succursale in
 
 Svizzera.
@@ -3374,6 +3551,13 @@ Svizzera.
 
 nonché della gestione e della rappresentanza dell’impresa di gestione dei sinistri non
 possono esercitare alcuna attività per conto di un’impresa di assicurazione multirami.
+
+50
+
+O sulla sorveglianza
+
+961.011
+
 4 Gli impiegati dell’impresa di gestione dei sinistri incaricati del trattamento dei
 
 sinistri non possono esercitare un’attività paragonabile per conto di un’impresa di
@@ -3424,18 +3608,17 @@ indicazione del contenuto della protezione giuridica e del premio corrispondente
 
 conformemente all’articolo 32 capoverso 1 lettera a LSA, detta impresa deve essere
 menzionata nel contratto distinto o nella parte distinta, con l’indicazione della ragione sociale e dell’indirizzo della sede.
-
-49
-
-961.011
-
-Assicurazione privata
-
 3 Se l’impresa di assicurazione concede all’assicurato il diritto di ricorrere a un
 
 avvocato indipendente o a un’altra persona alle condizioni di cui all’articolo 32
 capoverso 1 lettera b LSA, tale diritto deve essere menzionato nelle proposte, polizze, condizioni generali di assicurazione e notifiche di sinistro ed essere messo particolarmente in evidenza.
+
+51
+
+961.011
 Art. 167
+
+Assicurazione privata
 
 Scelta del rappresentante legale
 
@@ -3490,20 +3673,20 @@ dura di cui al capoverso 1 o se l’impresa di assicurazione o l’impresa di ge
 sinistri omette di informarne l’assicurato nel momento in cui rifiuta di fornire la
 prestazione, il bisogno dell’assicurato di essere coperto dalla protezione giuridica è
 considerato riconosciuto nella fattispecie.
-
-50
-
-O sulla sorveglianza
-
-961.011
-
 4 Se nel caso di un rifiuto della prestazione l’assicurato intenta un processo a sue
 
 spese e ottiene una sentenza più favorevole della soluzione, motivata per scritto,
 propostagli dall’impresa di assicurazione o dall’impresa di gestione dei sinistri o del
 risultato della procedura di cui al capoverso 1, l’impresa di assicurazione si accolla
 le relative spese, fino a concorrenza dell’importo massimo della somma assicurata.
+
+52
+
+O sulla sorveglianza
+
 Art. 170
+
+961.011
 
 Patto su una quota della lite
 
@@ -3561,21 +3744,12 @@ serre, la copertura in vetro dei letti di semina e le piantine;
 g.
 
 impianti atomici ai sensi dell’articolo 3 lettera d della legge federale del
-21 marzo 200319 sull’energia nucleare (LENu).
+21 marzo 200398 sull’energia nucleare (LENu).
 
 2 Per cantiere si intende l’intera area sulla quale si trovano beni mobili che sono in
 
 relazione con un’opera, anche prima dell’inizio e dopo la fine dei lavori.
-19
-
-RS 732.1
-
-51
-
-961.011
 Art. 173
-
-Assicurazione privata
 
 Danni causati dagli elementi naturali assicurati
 
@@ -3583,6 +3757,16 @@ Danni causati dagli elementi naturali assicurati
 
 inondazioni, uragani, grandine, valanghe, pressione della neve, frane, caduta di sassi,
 scoscendimenti.
+98
+
+RS 732.1
+
+53
+
+961.011
+
+Assicurazione privata
+
 2 Si considera tempesta un vento di almeno 75 km/h, che abbatte alberi o scoperchia
 
 case nelle vicinanze delle cose assicurate.
@@ -3629,15 +3813,15 @@ b.
 i danni provocati da tempeste e dall’acqua a natanti che si trovano
 sull’acqua.
 
-Art. 17520
+Art. 17599
 
 Franchigia
 
 1 L’avente diritto assume la seguente franchigia:
 
-20
+99
 
-52
+54
 
 a.
 
@@ -3653,19 +3837,23 @@ c.
 
 nell’assicurazione degli altri beni mobili: il 10 per cento del risarcimento per
 ogni sinistro, al minimo però 2500 franchi e al massimo 50 000 franchi;
+
+d.
+
+nell’assicurazione di fabbricati:
+1. per quelli che servono esclusivamente da abitazione o a fini agricoli: il
+10 per cento del risarcimento, al minimo però 1000 franchi e al massimo 10 000 franchi;
+
 Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4425).
 
 O sulla sorveglianza
 
-d.
+2.
 
 961.011
 
-nell’assicurazione di fabbricati:
-1. per quelli che servono esclusivamente da abitazione o a fini agricoli: il
-10 per cento del risarcimento, al minimo però 1000 franchi e al massimo 10 000 franchi;
-2. per quelli che servono ad altri fini: il 10 per cento del risarcimento, al
+per quelli che servono ad altri fini: il 10 per cento del risarcimento, al
 minimo però 2500 franchi e al massimo 50 000 franchi.
 
 2 Per i danni ai beni mobili e per quelli ai fabbricati si applica, per ogni sinistro, la
@@ -3685,7 +3873,7 @@ importo. È riservata una riduzione maggiore secondo il capoverso 2.
 
 esercitare un’attività assicurativa in Svizzera superano per un evento assicurato
 1 miliardo di franchi, i risarcimenti spettanti ai singoli aventi diritto vengono ridotti
-in modo tale da non superare complessivamente detto importo.21
+in modo tale da non superare complessivamente detto importo.100
 3 I risarcimenti per i danni ai beni mobili e ai fabbricati non vengono addizionati.
 4 I danni verificatisi in epoche e luoghi diversi costituiscono un unico evento se sono
 
@@ -3710,23 +3898,22 @@ Approvazione dei premi unici e comunicazione nella polizza
 1 Le imprese di assicurazione presentano per approvazione alla FINMA la tariffa dei
 
 premi comprensiva dello schema di calcolo.
-
-21
-
-Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4425).
-
-53
-
-961.011
-
-Assicurazione privata
-
 2 Il premio determinante è separato dalla polizza e viene presentato agli stipulanti
 
 separatamente secondo gli importi dei rischi assicurati contro il fuoco e i danni
 causati dagli elementi naturali.
+
+100
+
+Nuovo testo giusta il n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007
+(RU 2006 4425).
+
+55
+
+961.011
 Art. 179
+
+Assicurazione privata
 
 Statistiche
 
@@ -3774,12 +3961,6 @@ tariffe e delle statistiche.
 approvazione alla FINMA.
 3 Il piano viene approvato se prevede una ripartizione equilibrata delle spese.
 
-54
-
-O sulla sorveglianza
-
-961.011
-
 Titolo settimo: Intermediari assicurativi
 Art. 182
 
@@ -3787,7 +3968,14 @@ Esclusione dal campo di applicazione
 
 L’attività di intermediazione assicurativa all’estero di un intermediario assicurativo
 con sede o domicilio in Svizzera non è sottoposta alla sorveglianza in Svizzera.
+
+56
+
+O sulla sorveglianza
+
 Art. 183
+
+961.011
 
 Obbligo di iscrizione
 
@@ -3838,25 +4026,15 @@ Art. 184
 
 Qualifiche professionali
 
-1
+1 L’intermediario assicurativo attesta la qualifica professionale con il superamento di
 
-L’intermediario assicurativo attesta la qualifica professionale con il superamento di
 un esame o presentando un certificato di pari valore.
-2
+2 La FINMA disciplina il contenuto dell’esame. Essa può emanare disposizioni per
 
-La FINMA disciplina il contenuto dell’esame. Essa può emanare disposizioni per
 lo svolgimento dell’esame e per i motivi di dispensa.
+3 La FINMA decide dell’equipollenza di altri certificati professionali.
 
-3
-
-La FINMA decide dell’equipollenza di altri certificati professionali.
-
-55
-
-961.011
 Art. 185
-
-Assicurazione privata
 
 Condizioni personali
 
@@ -3871,10 +4049,14 @@ non ha subito condanne penali pronunciate per fatti incompatibili con
 l’attività di intermediario assicurativo la cui iscrizione non è stata cancellata
 dal casellario giudiziale.
 
-c.
+57
 
-non esistono attestati di carenza beni nei suoi confronti.
+961.011
 
+Assicurazione privata
+
+c.101 nei suoi confronti non esistono attestati di carenza beni che siano in relazione con un comportamento incompatibile con l’attività di intermediario
+assicurativo.
 Art. 186
 
 Garanzie finanziarie
@@ -3937,15 +4119,21 @@ verso 1 o secondo l’articolo 43 capoverso 2 LSA, ma non per lo stesso ramo ass
 3 Le persone giuridiche che esercitano un’attività di intermediazione assicurativa
 
 secondo l’articolo 43 capoverso 1 LSA sono iscritte a registro nella loro funzione di
-56
+intermediario assicurativo. Esse dimostrano di disporre di sufficienti collaboratori
+che posseggono le qualifiche richieste e che a loro volta sono iscritti a registro.
+
+101
+
+58
+
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
 
 O sulla sorveglianza
 
-961.011
-
-intermediario assicurativo. Esse dimostrano di disporre di sufficienti collaboratori
-che posseggono le qualifiche richieste e che a loro volta sono iscritti a registro.
 Art. 188
+
+961.011
 
 Pubblicità del registro
 
@@ -3992,8 +4180,10 @@ assicurativo è attivo;
 
 h.
 
-cambio di indirizzo.
+cambio di indirizzo;
 
+i.102 condanne penali, iscritte nel casellario giudiziale, per reati contro il patrimonio di cui agli articoli 137–172ter CP;
+k.103 presenza di un attestato di carenza beni.
 2 L’impresa di assicurazione con la quale l’intermediario finanziario ha concluso
 
 un’assicurazione di responsabilità civile professionale secondo l’articolo 186 capoverso 1 deve mettere immediatamente a conoscenza la FINMA sulla cessazione o
@@ -4010,7 +4200,13 @@ Se nelle informazioni fornite agli assicurati secondo l’articolo 45 capoverso 
 sopravvengono modifiche, l’intermediario assicurativo ne deve ragguagliare i clienti
 in occasione del prossimo contatto.
 
-57
+102
+103
+
+Introdotta dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Introdotta dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+
+59
 
 961.011
 
@@ -4046,9 +4242,10 @@ Struttura del gruppo
 chiusura annuale, un organigramma completo del gruppo in cui sono descritte tutte
 le imprese del gruppo assicurativo. La FINMA può richiedere l’organigramma
 completo a intervalli più brevi.
-2 Il gruppo assicurativo annuncia alla FINMA, al più tardi alla conclusione del
+2 In presenza di un’intenzione in tal senso, il gruppo assicurativo annuncia alla
 
-contratto, la creazione, l’acquisizione o l’alienazione di un’importante partecipazione da parte di un’impresa del gruppo.
+FINMA la creazione, l’acquisizione o l’alienazione di un’importante partecipazione
+da parte di un’impresa del gruppo.104
 3 La FINMA stabilisce caso per caso, in funzione della grandezza e complessità del
 
 gruppo assicurativo, cosa bisogna intendere per partecipazione importante.
@@ -4060,7 +4257,9 @@ Processi interni al gruppo
 
 un obbligo, le imprese sottoposte a sorveglianza si basano, direttamente o indirettamente, su altre imprese facenti parte dello stesso gruppo assicurativo; in particolare:
 
-58
+104
+
+60
 
 a.
 
@@ -4081,6 +4280,10 @@ investimenti di capitale;
 e.
 
 attività di riassicurazione;
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+O sulla sorveglianza
 
 f.
 
@@ -4089,8 +4292,6 @@ accordi sulla ripartizione dei costi; e
 g.
 
 altre attività di trasferimento dei rischi.
-
-O sulla sorveglianza
 
 961.011
 
@@ -4105,9 +4306,10 @@ Sorveglianza sui processi interni al gruppo
 
 1 Il gruppo assicurativo deve presentare rapporto alla FINMA su tutti i processi
 
-importanti interni al gruppo entro quindici giorni da quando hanno espletato i loro
-effetti giuridici. Inoltre, entro tre mesi dalla chiusura annuale bisogna presentare
-ogni anno un rapporto alla FINMA sullo stato dei processi. la FINMA può richiedere un rapporto a intervalli più brevi.
+importanti interni al gruppo prima che espletino i loro effetti giuridici. Inoltre, entro
+tre mesi dalla chiusura annuale bisogna presentare ogni anno un rapporto alla
+FINMA sullo stato dei processi. La FINMA può richiedere un rapporto a intervalli
+più brevi.105
 2 Se i processi sono effettuati da persone fisiche e giuridiche esterne al gruppo
 
 assicurativo a sostegno delle imprese del gruppo, tali transazioni e attività devono
@@ -4117,12 +4319,16 @@ figurare nel rapporto.
 mi tenendo conto della grandezza e della complessità del gruppo assicurativo.
 
 Sezione 2: Gestione dei rischi
-Art. 195
+Art. 195106
 
 Scopo e contenuto
 
-Per lo scopo e il contenuto della gestione dei rischi sono applicabili per analogia gli
-articoli 96 e 98.
+1 Per lo scopo e il contenuto della gestione dei rischi sono applicabili per analogia
+
+gli articoli 96, 96a, 98 e 98a.
+2 I gruppi assicurativi mantengono a livello di gruppo, ciascuno sotto la propria
+
+responsabilità, funzioni di gestione dei rischi e funzioni di compliance separate.
 Art. 196
 
 Documentazione
@@ -4133,128 +4339,105 @@ la documentazione concernente la gestione dei rischi. Modifiche essenziali devon
 essere comunicate entro un mese.
 2 Per il resto l’articolo 97 è applicabile per analogia.
 
-Art. 197
+Art. 197107
 
-Rapporto sui rischi a livello di gruppo e sulla concentrazione
-dei rischi
+105
 
-1 Entro tre mesi dalla chiusura annuale, il gruppo assicurativo allestisce all’atten-
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+106 Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+107 Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
 
-zione della FINMA un rapporto annuale, o se questa lo ordina, a intervalli più brevi,
-su:
-a.
-
-la situazione dei rischi a livello di gruppo;
-
-b.
-
-la concentrazione dei rischi che rappresentano un rischio di solvibilità per il
-gruppo assicurativo o per la singola impresa.
-
-2 La FINMA disciplina il modo e il contenuto dei rapporti.
-
-59
+61
 
 961.011
 
 Assicurazione privata
 
 Sezione 3: Solvibilità
-Art. 198
+Art. 198108
 
-Disposizioni applicabili
+Determinazione e rapporto
 
-La solvibilità del gruppo assicurativo è valutata secondo i due metodi di cui
-all’articolo 22. L’applicazione avviene per analogia con riserva delle disposizioni
-della presente sezione.
-Art. 199
+Per i gruppi assicurativi la determinazione della solvibilità e il relativo rapporto sono
+retti per analogia dagli articoli 41–53a relativi al Test svizzero di solvibilità (SST di
+gruppo).
+Art. 198a109
 
-Margine di solvibilità richiesto
+SST di gruppo consolidato
 
-1 Il margine di solvibilità richiesto è calcolato sulla base della chiusura consolidata
+1 Il gruppo assicurativo determina la propria solvibilità mediante un SST di gruppo
 
-del gruppo assicurativo.
-2 Il margine di solvibilità richiesto di tutto il gruppo assicurativo corrisponde alla
-
-somma del margine di solvibilità richiesto per i settori assicurazione sulla vita,
-assicurazione contro i danni, riassicurazione nonché per imprese senza condizioni
-legali di sorveglianza in materia di fondi propri.
-3 I margini di solvibilità specifici richiesti per ogni settore devono essere calcolati
-
-secondo gli articoli 23 e seguenti. Per le imprese senza condizioni legali di sorveglianza in materia di fondi propri, la FINMA stabilisce il calcolo del margine di
-solvibilità richiesto.
-4 In casi eccezionali la FINMA può:
+consolidato. A tal fine, il capitale sopportante i rischi e il capitale previsto sono
+determinati sulla base di un bilancio consolidato conforme al mercato.
+2 La FINMA può:
 
 a.
 
-ammettere che il margine di solvibilità richiesto sia calcolato su una base
-diversa da quella di cui al capoverso 1, in particolare sommando i margini di
-solvibilità richiesti delle singole imprese;
+emanare disposizioni che tengono conto della disponibilità e della trasferibilità del capitale all’interno del gruppo assicurativo;
 
 b.
 
-escludere determinate imprese dal calcolo della solvibilità del gruppo, per
-quanto la loro inclusione sia inopportuna o fuorviante.
+ordinare maggiorazioni del capitale previsto o riduzioni del capitale sopportante i rischi se la fungibilità è fortemente limitata e il modello non ne tiene
+sufficientemente conto.
 
-Art. 200
+Art. 198b110
 
-Margine di solvibilità disponibile
+SST di gruppo granulare
 
-1 Nel caso di una chiusura secondo i principi riconosciuti internazionalmente in
+1 Con
 
-materia di rendiconto, i fondi propri computabili del gruppo assicurativo corrispondono al capitale proprio consolidato tenendo conto delle seguenti correzioni:
+l’autorizzazione della FINMA il gruppo assicurativo può determinare la
+propria solvibilità mediante un SST di gruppo granulare.
+
+2 In casi motivati, la FINMA può ordinare oltre al SST di gruppo consolidato un
+
+SST di gruppo granulare.
+3 Nel SST di gruppo granulare il capitale sopportante i rischi e il capitale previsto
+
+sono determinati per ogni unità giuridica del gruppo assicurativo. Sono presi in
+considerazione tutti gli strumenti di trasferimento di capitale e di trasferimento di
+rischio tra le unità giuridiche.
+4 La FINMA può accordare a un gruppo assicurativo semplificazioni riguardanti il
+
+SST di gruppo granulare. Esse includono in particolare la riunione di varie unità
+giuridiche in un’unità virtuale (cluster).
+Art. 198c111
+
+Adempimento
+
+Un gruppo assicurativo adempie i requisiti in materia di solvibilità se soddisfa i
+requisiti:
+
+108
+
 a.
 
-computo delle quote minoritarie;
+del SST di gruppo consolidato; o
 
 b.
 
-deduzione di tutti gli elementi patrimoniali immateriali;
+del SST di gruppo granulare autorizzato dalla FINMA.
 
-c.
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+109 Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+110 Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+111 Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
 
-deduzione dei dividendi previsti e dei rimborsi di capitale;
-
-d.
-
-deduzione dei costi attivati di chiusura nel settore non vita.
-
-2 Su richiesta, la FINMA può ammettere il computo di prestiti di grado posteriore e
-
-di altri elementi con carattere di fondo proprio.
-3 Nel caso di una chiusura secondo un livello non riconosciuto internazionalmente in
-
-materia di rendiconto, la FINMA stabilisce i fondi propri computabili.
-
-60
+62
 
 O sulla sorveglianza
 
-Art. 201
-
 961.011
 
-Metodo per il calcolo della solvibilità in funzione dei rischi
-
-1 Per il calcolo della solvibilità in funzione dei rischi, il gruppo assicurativo utilizza
-
-un modello interno per determinare e quantificare tutti i tipi di rischio importanti.
-2 Il
-
-modello deve essere presentato per approvazione alla FINMA. La FINMA
-emana prescrizioni sulle esigenze quantitative, qualitative e organizzative.
-Art. 202
-
-Rapporto
-
-Il calcolo della solvibilità del gruppo I secondo gli articoli 199 e 200 e della solvibilità in funzione dei rischi di cui all’articolo 201 avviene semestralmente. Il calcolo
-deve essere presentato alla FINMA entro tre mesi dalla chiusura rispettivamente
-dalla chiusura intermedia. Su richiesta motivata la FINMA può prorogare tale termine.
+Art. 199 a 202112
 Art. 203
 
 Controllo esterno
 
-1 Il gruppo assicurativo incarica una società di audit22. Questa società controlla
+1 Il gruppo assicurativo incarica una società di audit113. Questa società controlla
 
 annualmente se il gruppo assicurativo rispetta gli obblighi contenuti nella presente
 ordinanza e se attua i processi di controllo del rischio descritti nella documentazione
@@ -4263,14 +4446,20 @@ FINMA.
 2 La FINMA emana istruzioni per il controllo. Essa può autorizzare un’altra terza
 
 persona qualificata e indipendente a effettuare il controllo.
+Art. 203a114
+
+Rapporto sulla situazione finanziaria
+
+Per i gruppi assicurativi si applica per analogia l’articolo 111a. Per la descrizione
+della solvibilità si può impiegare il SST di gruppo consolidato.
 
 Capitolo 2: Conglomerati assicurativi
-Art. 204
+Art. 204115
 
 Disposizioni applicabili
 
-Gli articoli 191–198, 200–203 e 216 relativi ai gruppi assicurativi sono applicabili
-per analogia ai conglomerati assicurativi.
+Gli articoli 191–203a relativi ai gruppi assicurativi sono applicabili per analogia ai
+conglomerati assicurativi.
 Art. 205
 
 Assegnazione delle imprese al settore assicurativo e finanziario
@@ -4280,78 +4469,44 @@ Assegnazione delle imprese al settore assicurativo e finanziario
 determinanti l’attività principale dell’impresa in questione e il settore per il quale
 l’impresa fornisce prestazioni. Imprese che non possono essere attribuite in modo
 chiaro vengono assegnate al settore assicurativo.
-2 L’assegnazione delle singole imprese al settore assicurativo o a quello finanziario
+2 ...116
 
-deve essere sottoposta per approvazione alla FINMA.
+Art. 206117
 
-22
+112
+113
+114
+115
+116
+117
 
+Abrogati dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
 Nuova espr. giusta il n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
+Nuovo testo giusta il n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
+Abrogato dal n. I dell’O del 25 mar. 2015, con effetto dal 1° lug. 2015 (RU 2015 1147).
 
-61
+63
 
 961.011
-Art. 206
 
 Assicurazione privata
 
-Margine di solvibilità richiesto
-
-1 Il margine di solvibilità richiesto è calcolato sulla base della chiusura consolidata
-
-del conglomerato assicurativo.
-2 Il margine di solvibilità richiesto di tutto il conglomerato assicurativo corrisponde
-
-alla somma dei margini di solvibilità richiesti nel settore assicurativo e finanziario
-nonché di quelli delle imprese del settore finanziario senza condizioni legali di
-sorveglianza in materia di fondi propri.
-3 Il
-
-margine di solvibilità richiesto nel settore assicurativo si calcola secondo
-l’articolo 199. Per il settore finanziario esso si calcola secondo i principi internazionali o, se approvato dalla FINMA, secondo i principi riconosciuti a livello nazionale
-nel settore bancario. Per le imprese senza condizioni legali di sorveglianza in materia di fondi propri, la FINMA determina il calcolo del margine di solvibilità richiesto.
-
-4 In casi eccezionali la FINMA può:
-
-a.
-
-ammettere il calcolo del margine di solvibilità richiesto nel settore finanziario secondo metodi equivalenti, in particolare l’addizione del calcolo dei
-fondi propri secondo le esigenze della singola impresa sulla base delle singole chiusure;
-
-b.
-
-escludere determinate imprese dal calcolo del margine di solvibilità richiesto, per quanto la loro inclusione sia inopportuna o fuorviante.
-
 Titolo nono: ...
-Art. 207 e 20823
-Art. 209 a 21424
+Art. 207 e 208118
+Art. 209 a 214119
 
 Titolo decimo: ...
-Art. 21525
-
-23
-24
-25
-
-62
-
-Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RU 2008 5363).
-Abrogati dall’art. 38 cpv. 2 dell’O del 15 ott. 2008 sugli emolumenti e sulle tasse della
-FINMA, con effetto dal 1° gen 2009 (RU 2008 5343).
-Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RU 2008 5363).
-
-O sulla sorveglianza
-
-961.011
+Art. 215120
 
 Titolo undicesimo: Disposizioni transitorie e finali
 Art. 216
 
 Disposizioni transitorie
 
-1 e 2 ...26
+1 e 2 ...121
 3 Eventuali riserve di valutazione secondo l’articolo 37 capoverso 2 lettera c su titoli
 
 a tasso di interesse fisso possono essere computate al massimo durante cinque anni
@@ -4362,35 +4517,31 @@ successive alla fine dell’anno.
 4 Con riferimento al capitale previsto (art. 41–46) e al capitale sopportante i rischi
 
 (art. 47–50) valgono le seguenti disposizioni:
-a. a c.27 ...
+a. a c.122 ...
 d.
 
 esse costituiscono il capitale necessario sopportante i rischi a copertura del
 capitale previsto entro cinque anni dall’entrata in vigore;
 
-e. a h.28 ...
-5 ...29
-6 Al più tardi in occasione della prima informazione annua che avrà luogo dopo
+e. a h.123 ...
+5 ...124
 
-l’entrata in vigore, l’impresa di assicurazione fornisce allo stipulante, in applicazione dell’articolo 130 lettera e, un’aggiunta al contratto contenente i dettagli della
-distribuzione delle eccedenze secondo l’articolo 130. L’aggiunta deve essere conforme con le indicazioni contenute nel piano d’esercizio.
-7 a 9 ...30
-10 Le imprese di assicurazione non autorizzate a esercitare l’assicurazione sulla vita
-che, all’entrata in vigore, includono un’indennità di decesso nelle assicurazioni a
-prestazioni limitate in caso d’infortunio, malattia e invalidità, come l’assicurazione
-connessa con l’abbonamento a un periodico, possono continuare a offrire questa
-indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
-dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
-dell’ordinanza del 27 giugno 199531 sull’assicurazione malattie.
-11 a 15 ...32
-26
-27
-28
-29
-30
-31
-32
+118
+119
+120
+121
+122
+123
+124
 
+64
+
+Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
+Abrogati dall’art. 38 cpv. 2 dell’O del 15 ott. 2008 sugli emolumenti e sulle tasse della
+FINMA, con effetto dal 1° gen 2009 (RU 2008 5343).
+Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
 Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
 effetto dal 1° gen. 2009 (RU 2008 5363).
 Abrogate dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
@@ -4399,92 +4550,147 @@ Abrogate dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati 
 effetto dal 1° gen. 2009 (RU 2008 5363).
 Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
 effetto dal 1° gen. 2009 (RU 2008 5363).
+
+O sulla sorveglianza
+
+961.011
+
+6 Al più tardi in occasione della prima informazione annua che avrà luogo dopo
+
+l’entrata in vigore, l’impresa di assicurazione fornisce allo stipulante, in applicazione dell’articolo 130 lettera e, un’aggiunta al contratto contenente i dettagli della
+distribuzione delle eccedenze secondo l’articolo 130. L’aggiunta deve essere conforme con le indicazioni contenute nel piano d’esercizio.
+7 a 9 ...125
+10 Le imprese di assicurazione non autorizzate a esercitare l’assicurazione sulla vita
+che, all’entrata in vigore, includono un’indennità di decesso nelle assicurazioni a
+prestazioni limitate in caso d’infortunio, malattia e invalidità, come l’assicurazione
+connessa con l’abbonamento a un periodico, possono continuare a offrire questa
+indennità di decesso solo fino alla scadenza del contratto o fino alla sopravvenienza
+dell’evento assicurato. Per le casse malati riconosciute è fatto salvo l’articolo 14
+dell’ordinanza del 27 giugno 1995126 sull’assicurazione malattie.
+11 a 15 ...127
+16 Gli articoli 175 e 176 si applicano a tutti i contratti d’assicurazione in corso dal
+momento dell’entrata in vigore della presente modifica del 18 ottobre 2006 e a tutti
+quelli conclusi dopo questa data.128
+
+Art. 216a129
+Art. 216b130
+
+Disposizioni transitorie della modifica del 25 marzo 2015
+
+1 Le doppie funzioni esistenti ai sensi dell’articolo 13 capoverso 1 devono essere
+
+eliminate entro tre anni dall’entrata in vigore della modifica del 25 marzo 2015.
+Rimangono valide le eccezioni ai sensi dell’articolo 13 capoverso 3 autorizzate
+secondo il diritto anteriore.
+2 Gli
+
+strumenti di capitale assorbenti il rischio che sono stati autorizzati dalla
+FINMA prima dell’entrata in vigore della modifica del 25 marzo 2015 restano
+invariati per la loro rispettiva durata residua.
+
+3 La FINMA stabilisce la data in cui il rapporto sulla situazione finanziaria di cui
+
+all’articolo 111a deve essere pubblicato per la prima volta e la data in cui
+l’articolazione minima di cui all’articolo 111b deve essere applicata per la prima
+volta.
+
+125
+126
+127
+128
+129
+
+130
+
 Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
 effetto dal 1° gen. 2009 (RU 2008 5363).
 RS 832.102
 Abrogati dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
 effetto dal 1° gen. 2009 (RU 2008 5363).
+Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
+Introdotto dal n. II 11 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
+Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+Introdotto dal n. I dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
 
-63
+65
 
 961.011
+Art. 217
 
 Assicurazione privata
-
-16 Gli articoli 175 e 176 si applicano a tutti i contratti d’assicurazione in corso dal
-momento dell’entrata in vigore della presente modifica del 18 ottobre 2006 e a tutti
-quelli conclusi dopo questa data.33
-
-Art. 216a34
-Art. 217
 
 Diritto previgente: abrogazione
 
 I seguenti atti sono abrogati:
-
-33
-34
-
-35
-36
-37
-38
-39
-40
-41
-42
-43
-
-64
-
 1.
 
-Decreto del Consiglio federale del 22 novembre 197835 concernente l’entrata
-in vigore della legge sulla sorveglianza degli assicuratori e il mantenimento
-in vigore di taluni atti legislativi;
+Decreto del Consiglio federale del 22 novembre 1978131 concernente
+l’entrata in vigore della legge sulla sorveglianza degli assicuratori e il mantenimento in vigore di taluni atti legislativi;
 
 2.
 
-Ordinanza del 19 novembre 199736 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
+Ordinanza del 19 novembre 1997132 sull’impiego di strumenti finanziari derivati da parte degli istituti d’assicurazione;
 
 3.
 
-Ordinanza dell’11 settembre 193137 sulla sorveglianza degli istituti d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
+Ordinanza dell’11 settembre 1931133 sulla sorveglianza degli istituti
+d’assicurazione privati (Ordinanza sulla sorveglianza, OS);
 
 4.
 
-Ordinanza dell’11 febbraio 197638 che delimita l’obbligo di sorveglianza
+Ordinanza dell’11 febbraio 1976134 che delimita l’obbligo di sorveglianza
 delle assicurazioni;
 
 5.
 
-Ordinanza del 3 dicembre 197939 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
+Ordinanza del 3 dicembre 1979135 sull’esercizio di attività estranee all’assicurazione da parte d’istituti d’assicurazione privati;
 
 6.
 
-Decreto del Consiglio federale del 22 novembre 195540 concernente
+Decreto del Consiglio federale del 22 novembre 1955136 concernente
 l’assicurazione connessa con l’abbonamento a un periodico e l’assicurazione
 dei compratori e della clientela;
 
 7.
 
-Ordinanza del 18 novembre 199241 concernente l’assicurazione della tutela
+Ordinanza del 18 novembre 1992137 concernente l’assicurazione della tutela
 giudiziaria (Protezione giuridica);
 
 8.
 
-Ordinanza del 18 novembre 199242 concernente l’assicurazione contro i
+Ordinanza del 18 novembre 1992138 concernente l’assicurazione contro i
 danni causati dagli elementi naturali;
 
 9.
 
-Ordinanza del 29 novembre 199343 sull’assicurazione diretta sulla vita
+Ordinanza del 29 novembre 1993139 sull’assicurazione diretta sulla vita
 (Ordinanza sull’assicurazione vita, OAssV);
 
-Introdotto dal n. I dell’O del 18 ott. 2006, in vigore dal 1° gen. 2007 (RU 2006 4425).
-Introdotto dal n. II 11 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
-Abrogato dal n. 11 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5363).
+10. Ordinanza dell’8 settembre 1993140 sull’assicurazione diretta diversa
+dall’assicurazione sulla vita (Ordinanza sull’assicurazione contro i danni,
+OADa);
+11. Ordinanza del 18 novembre 1992141 concernente la riserva di compensazione nell’assicurazione crediti.
+Art. 218
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2006.
+
+131
+132
+133
+134
+135
+136
+137
+138
+139
+140
+141
+
+66
+
 [RU 1978 1856, 1985 885, 1986 689 art. 6, 1988 116 n. II cpv. 1 lett. c]
 [RU 1998 84]
 [CS 10 305; RU 1979 1588, 1986 2529, 1988 116, 1990 787, 1992 2415,
@@ -4495,35 +4701,15 @@ con effetto dal 1° gen. 2009 (RU 2008 5363).
 [RU 1992 2355]
 [RU 1992 2359, 1995 1063, 2000 24]
 [RU 1993 3230, 1996 2243 n. I 39, 1998 84 all. n. 2, 2003 4991, 2004 1615, 2005 2387]
-
-O sulla sorveglianza
-
-961.011
-
-10. Ordinanza dell’8 settembre 199344 sull’assicurazione diretta diversa
-dall’assicurazione sulla vita (Ordinanza sull’assicurazione contro i danni,
-OADa);
-11. Ordinanza del 18 novembre 199245 concernente la riserva di compensazione
-nell’assicurazione crediti.
-Art. 218
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2006.
-
-44
-45
-
 [RU 1993 2620, 1995 5690, 1998 84 all. n. 3, 2001 1286 n. II, 2003 4999, 2005 2389]
 [RU 1992 2380]
 
-65
-
 961.011
 
-Assicurazione privata
+O sulla sorveglianza
 
-Allegato 1
+Allegato 1142
+(art. 3 cpv. 1)
 
 Allegato 1: Rami assicurativi
 A.
@@ -4571,24 +4757,40 @@ Assicurazione contro le malattie
 A6
 
 Operazioni di capitalizzazione
+A6.1 Operazioni di capitalizzazione legate a quote di fondi
+A6.2 Operazioni di capitalizzazione vincolate a un portafoglio di investimenti interno
+A6.3 Altre operazioni di capitalizzazione
 
 A7
 
 Operazioni tontinarie
 
 B.
-B1
-
-66
 
 Assicurazione contro i danni
+
+B1
+
 Infortuni (compresi gli infortuni sul lavoro e le malattie professionali)
 – prestazioni forfettarie
-– indennità temporanee
-– forme miste
-– persone trasportate
 
-O sulla sorveglianza
+142
+
+Aggiornato dal n. II cpv. 1 dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+67
+
+961.011
+–
+–
+–
+
+Assicurazione privata
+
+indennità temporanee
+forme miste
+persone trasportate
 
 B2
 
@@ -4600,12 +4802,10 @@ Malattia
 B3
 
 Corpi di veicoli terrestri (esclusi quelli ferroviari)
-
-961.011
-
 Ogni danno subito da:
 – veicoli terrestri automotori
 – veicoli terrestri non automotori
+
 B4
 
 Corpi di veicoli ferroviari
@@ -4644,17 +4844,18 @@ B6 o B7), causato da:
 
 B9
 
+68
+
 Altri danni ai beni
+
+O sulla sorveglianza
+
+961.011
+
 Ogni danno subito dai beni (diversi dai beni compresi nei rami B3, B4, B5,
 B6 e B7) causato dalla grandine o dal gelo, nonché da qualsiasi altro evento,
 quale il furto, diverso da quelli compresi al numero 8
-
-67
-
-961.011
 B10
-
-Assicurazione privata
 
 Responsabilità civile per veicoli terrestri automotori
 Ogni responsabilità risultante dall’uso di autoveicoli terrestri (compresa la
@@ -4706,18 +4907,17 @@ Perdite pecuniarie di vario genere
 – perdite pecuniarie non commerciali
 – altre perdite pecuniarie
 
-B17
-
-Protezione giuridica
-Protezione giuridica
-
-68
-
-O sulla sorveglianza
-
-B18
+69
 
 961.011
+B17
+
+Assicurazione privata
+
+Protezione giuridica
+Protezione giuridica
+
+B18
 
 Prestazioni di assistenza per turisti
 Assistenza alle persone in difficoltà nel corso di spostamenti o di assenza dal
@@ -4739,13 +4939,14 @@ C3
 
 Riassicurazione mediante captive
 
-69
+70
 
 961.011
 
-Assicurazione privata
+O sulla sorveglianza
 
-Allegato 2
+Allegato 2143
+(art. 41 cpv. 1)
 
 Expected shortfall
 1.
@@ -4762,7 +4963,8 @@ Valore atteso
 
 X
 
-Variabile casuale per i modelli delle perdite nei calcoli
+Variabile casuale per la modellizzazione delle perdite nei calcoli (perdite
+con segno positivo)
 
 P
 
@@ -4770,11 +4972,7 @@ Grado di probabilità
 
 α
 
-Livello di probabilità che si verifichi un evento
-
-q
-
-Valore soglia
+Livello di probabilità che si verifichi un evento (con α ≪ 1)
 
 qα
 
@@ -4782,41 +4980,50 @@ Valore soglia relativo al livello di probabilità α
 
 2.
 
-Caso speciale: la distribuzione di X è costante
+Valore soglia qα
 
-Il valore soglia relativo al livello di probabilità α è il numero con la caratteristica che
-X con il livello di probabilità α è maggiore di qα:
-P[X > qα] = α.
+Il valore soglia qα relativo al livello di probabilità α è l’estremo inferiore di tutti i
+numeri reali x, per i quali vale:
+P[X > x] ≤ α
+
+3.
 
 (1)
 
-L’expected shortfall di X con il livello di probabilità α è il valore atteso X a condizione che questo valore sia maggiore di qα:
-ES[X] = E[ X | X > qα].
-3.
+Expected shortfall nel caso speciale di una funzione di
+distribuzione costante di X
+
+L’expected shortfall di X con il livello di probabilità α è il valore atteso X a condizione che X sia maggiore di qα:
+ES[X] = E[X | X > qα]
+
+4.
 
 (2)
 
-Caso generale
+Expected shortfall nel caso generale
 
-Il valore soglia qα del livello di probabilità α è il numero minimo che adempie a
-P[X > qα] ≤ α
-
+L’expected shortfall di X con il livello di probabilità α è dato da:
+1
+1
 (3)
-
-L’expected shortfall di X con il livello di probabilità α è dato da
-ES[X] =1/α · E[ max( X- qα, 0 )] + qα.
-
-(4)
-
+ES[X]   q t dt
+α 1
 Il caso con la distribuzione costante è contenuto nel caso generale. Nel caso della
-distribuzione costante le formule (2) e (4) coincidono.
+distribuzione costante le espressioni (2) e (3) coincidono.
 
-70
+143
 
-O sulla sorveglianza
+Nuovo testo giusta il n. II cpv. 2 dell’O del 25 mar. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1147).
+
+71
 
 961.011
-Allegato 346
+
+Assicurazione privata
+
+Allegato 3144
+(art. 48 cpv. 1)
 
 Valutazione conforme al mercato
 1.
@@ -4860,28 +5067,31 @@ sono integrati nei processi interni dell’impresa di assicurazione.
 
 Capitale di terzi
 
-1 Il valore conforme al mercato degli impegni assicurativi è composto dal migliore
+1 Il valore conforme al mercato del capitale di terzi è pari alla somma del valore
 
-valore di stima (Best-Estimate) degli impegni e dall’importo minimo secondo
-l’articolo 42 capoverso 4.
-2 Il Best-Estimate degli impegni è il valore atteso dei flussi di pagamenti futuri
+conforme al mercato degli impegni assicurativi e del valore conforme al mercato dei
+rimanenti impegni. Per gli strumenti che non sono computati come capitale complementare nel capitale sopportante i rischi, il valore conforme al mercato dei rimanenti impegni deve essere corretto dell’effetto della propria solvibilità.
+2 Il valore conforme al mercato degli impegni assicurativi è composto dal migliore
 
-assicurati per contratto scontati con una curva di rendimento senza rischio, tenendo
-conto dei seguenti principi:
+valore di stima (best estimate) degli impegni assicurativi e dall’importo minimo
+secondo l’articolo 41 capoverso 3. Il best estimate degli impegni assicurativi è il
+valore atteso dei flussi di pagamenti futuri assicurati per contratto scontati con una
+curva di rendimento senza rischio, tenendo conto dei seguenti principi:
 a.
 
-46
+144
 
-Completezza: vengono valutati tutti gli impegni, in particolare opzioni e
-garanzie implicite ed esplicite; al riguardo va osservato:
-1. le opzioni finanziarie devono essere valutate secondo metodi attuariali
-riconosciuti, tenendo conto delle peculiarità delle opzioni quali la durata o il comportamento dell’assicurato.
+72
 
-Aggiornato dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 7263).
+Completezza: vengono valutati tutti gli impegni, in particolare le opzioni e
+garanzie sostanziali integrate nei contratti; al riguardo va osservato:
 
-71
+Aggiornato dal n. I dell’O del 30 nov. 2012 (RU 2012 7263) e dal n. II cpv. 1 dell’O del
+25 mar. 2015, in vigore dal 1° lug. 2015 (RU 2015 1147).
 
-961.011
+O sulla sorveglianza
+
+1.
 2.
 
 3.
@@ -4889,8 +5099,10 @@ Aggiornato dal n. I dell’O del 30 nov. 2012, in vigore dal 1° gen. 2013 (RU 2
 4.
 5.
 
-Assicurazione privata
+961.011
 
+le opzioni finanziarie devono essere valutate secondo metodi attuariali
+riconosciuti, tenendo conto delle peculiarità delle opzioni quali la durata o il comportamento dell’assicurato.
 Per la valutazione di opzioni integrate nei prodotti come storni, opzioni
 di riscatto, aumenti di copertura garantiti e trasformazioni di contratto
 con tariffa garantita non bisogna fondarsi unicamente su stipulanti
@@ -4928,4 +5140,10 @@ devono essere spiegati esplicitamente e presentati alla FINMA.
 esistenti la FINMA può autorizzare anche curve di rendimento a rischio, tenendo
 conto dei principi di cui al capoverso 2.
 
-72
+73
+
+961.011
+
+74
+
+Assicurazione privata
