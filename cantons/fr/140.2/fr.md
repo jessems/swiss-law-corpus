@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "140.2"
 title: "Gesetz über die Agglomerationen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/20121/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/20123/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4627"
 format: "pdf"
 ---
@@ -118,8 +118,11 @@ Approbation par le Conseil d’Etat
 Le Conseil d’Etat approuve le projet de statuts s’il est conforme aux droits
 cantonal et fédéral.
 Art. 9
+
 Scrutin populaire
+
 1 Le projet de statuts approuvé par le Conseil d’Etat est soumis au vote des
+
 citoyens des communes comprises dans le périmètre de l’agglomération
 retenu par les statuts.
 2 Le président de l’assemblée constitutive fixe la date du scrutin qui doit
@@ -185,9 +188,13 @@ des décisions envers les membres de son personnel et les administrés.
 2 Les décisions prises par les organes de l’agglomération dans le cadre de
 leurs attributions légales ou statutaires obligent les communes membres.
 Art. 15
+
 b) Contributions publiques
+
 1 L’agglomération peut prélever des émoluments, des taxes et des charges
+
 de préférence, sur la base d’un règlement.
+
 2 Elle n’est pas habilitée à percevoir des impôts.
 
 4
@@ -245,10 +252,9 @@ Agglomérations – L
 140.2
 
 2 Chaque commune a droit à deux conseillers d’agglomération au moins.
-3 Une
-
-commune ne peut disposer de plus de la moitié des conseillers
+3 Une commune ne peut disposer de plus de la moitié des conseillers
 d’agglomération.
+
 Art. 20
 
 b) Election
@@ -264,12 +270,9 @@ l’élection au conseil général sont applicables par analogie.
 3 Les fonctionnaires et les employés de l’agglomération ne sont pas
 éligibles.
 Art. 21
-
 c) Constitution et attributions
-
 1 Le conseil d’agglomération se donne un règlement et élit son président.
 2 Il a les attributions suivantes :
-
 a) il élit les membres du comité d’agglomération, sous réserve de l’article
 23 ;
 b) il élit les membres de la commission financière dont il établit
@@ -312,10 +315,12 @@ Comité d’agglomération
 a) Composition
 1 Le comité d’agglomération est composé d’au moins cinq membres.
 2 Il élit son président et son vice-président.
-
 Art. 23
+
 b) Election
+
 1 Le comité d’agglomération est élu par le conseil d’agglomération pour la
+
 législature ou pour le reste de celle-ci.
 2 Toutefois, les statuts peuvent prévoir l’élection populaire ; à défaut
 d’indication, celle-ci a lieu selon le mode de scrutin majoritaire, à moins
@@ -385,7 +390,6 @@ a) l’offre de services à des communes ou à des associations de communes
 (art. 12) ;
 b) la délégation de tâches à des tiers ;
 c) la constitution d’organes supplémentaires ;
-
 8
 
 Agglomérations – L
@@ -399,7 +403,7 @@ CHAPITRE 6
 Droits populaires
 Art. 28
 Initiative
-1 Le dixième des citoyens actifs de l’agglomération ou les conseils
+1 Le dixième du total des citoyens actifs de l’agglomération ou les conseils
 communaux du tiers des communes membres peuvent présenter une
 initiative concernant :
 a) une dépense qui ne peut être couverte par un seul exercice ;
@@ -407,8 +411,13 @@ b) un cautionnement ou des sûretés analogues pouvant entraîner une telle
 dépense ;
 c) un règlement de portée générale ;
 d) une modification des statuts.
-2 Les décisions mentionnées à l’alinéa 1 doivent être prises à la majorité des
-communes et des citoyens votants.
+1bis L’initiative doit être déposée par écrit. Elle peut prendre la forme d’une
+proposition faite en termes généraux ou d’un projet entièrement rédigé en
+ce qui concerne les lettres c et d de l’alinéa 1. Elle est considérée comme
+une proposition faite en termes généraux en ce qui concerne les objets visés
+aux lettres a et b de l’alinéa 1.
+2 L’initiative est acceptée si elle est approuvée par la double majorité des
+citoyens votants et des communes. L’article 29 demeure réservé.
 3 Pour le surplus, les règles de la loi sur l’exercice des droits politiques
 relatives à l’initiative en matière communale sont applicables par analogie.
 Art. 29
@@ -419,30 +428,25 @@ Referendum obligatoire
 
 de l’agglomération.
 2 La décision doit être approuvée par toutes les communes membres et par
-
 la majorité des citoyens votants. L’article 110 de la loi sur les communes
 s’applique par analogie. Dans l’application de l’article 110 de la loi sur les
 communes, le Conseil d’Etat tient dûment compte des collaborations
 intercommunales et des associations de communes existantes.
 Art. 30
-
 Referendum facultatif
-
-1
-
-Le dixième des citoyens actifs de l’agglomération ou les conseils
+1 Le dixième des citoyens actifs de l’agglomération ou les conseils
 communaux du tiers des communes membres peuvent demander qu’une
-décision du conseil d’agglomération soit soumise au vote des citoyens
-lorsqu’elle a pour objet :
-a) une dépense supérieure au montant fixé dans les statuts ;
-b) un cautionnement ou des sûretés analogues pouvant entraîner une telle
-dépense ;
 9
 
 Agglomérations – L
 
 140.2
 
+décision du conseil d’agglomération soit soumise au vote des citoyens
+lorsqu’elle a pour objet :
+a) une dépense supérieure au montant fixé dans les statuts ;
+b) un cautionnement ou des sûretés analogues pouvant entraîner une telle
+dépense ;
 c) un règlement de portée générale ;
 d) une modification des statuts en dehors des cas prévus par l’article 29 ;
 e) l’admission de nouvelles communes ;
@@ -454,12 +458,18 @@ le délai pour le dépôt de la demande de referendum est de soixante jours.
 CHAPITRE 7
 Règles financières
 Art. 31
+
 Budget et comptes
+
 1 L’agglomération établit chaque année un budget et des comptes.
 2 Le budget et les comptes de l’agglomération distinguent les charges et les
+
 produits de chaque tâche et de chaque service.
+
 3 Le budget est communiqué aux communes membres jusqu’au 15 octobre.
-4 Les comptes sont approuvés dans les cinq mois suivant la fin de
+4
+
+Les comptes sont approuvés dans les cinq mois suivant la fin de
 l’exercice.
 Art. 32
 
@@ -474,13 +484,6 @@ Plan financier
 
 L’agglomération établit un plan financier sur cinq ans. L’article 86d de la
 loi sur les communes est applicable par analogie.
-CHAPITRE 8
-Droit complémentaire
-Art. 34
-1 Les dispositions suivantes de la loi sur les communes sont applicables par
-analogie:
-a) l’article 7bis sur l’utilisation du chiffre de la population ;
-b) les articles 56 al. 2, 59, 61, 61a et 64 à 66 sur le conseil communal ;
 
 10
 
@@ -488,6 +491,13 @@ Agglomérations – L
 
 140.2
 
+CHAPITRE 8
+Droit complémentaire
+Art. 34
+1 Les dispositions suivantes de la loi sur les communes sont applicables par
+analogie:
+a) l’article 7bis sur l’utilisation du chiffre de la population ;
+b) les articles 56 al. 2, 59, 61, 61a et 64 à 66 sur le conseil communal ;
 bbis)les articles 9bis et 38 al. 4 sur la publicité des séances des organes
 délibératifs et des documents y relatifs ;
 c) l’article 83 sur la représentation ;
@@ -515,6 +525,12 @@ p) l’article 132 sur la collaboration avec des communes d’autres cantons.
 suivantes de la loi sur les communes sont applicables par analogie:
 a) les articles 16, 17 et 117 al. 1 et 3 sur les délibérations ;
 b) l’article 18 al. 1, 2 et 4 sur le vote ;
+11
+
+Agglomérations – L
+
+140.2
+
 c) l’article 19 sur les élections ;
 d) l’article 22 sur le procès-verbal ;
 dbis)l’article 29a sur l’assermentation des conseillers généraux ;
@@ -522,13 +538,6 @@ e) les articles 57, 58, 62 et 63 sur le conseil communal ;
 f) les articles 15bis et 67 sur les commissions ;
 g) les articles 69 à 76 sur le personnel communal ;
 h) l’article 90 sur les dépenses imprévisibles et urgentes ;
-
-11
-
-Agglomérations – L
-
-140.2
-
 i) l’article 91 sur la compétence du conseil communal en matière de
 dépenses.
 CHAPITRE 9
@@ -538,15 +547,14 @@ Art. 35
 Principe
 
 1 L’agglomération est sous la haute surveillance de l’Etat.
-2 Si
-
-l’agglomération comprend des communes de plusieurs districts, le
+2 Si l’agglomération comprend des communes de plusieurs districts, le
 Conseil d’Etat désigne le préfet compétent dans l’acte d’approbation des
 statuts (art. 8). Le préfet compétent entend les préfets des autres districts
 avant de prendre une décision dans l’exercice de son pouvoir de
 surveillance.
 3 Pour le surplus, les dispositions du chapitre VIII de la loi sur les
 communes sont applicables par analogie.
+
 Art. 36
 
 Participation des préfets
@@ -566,6 +574,13 @@ Approbation
 modifications ainsi que la décision concernant la dissolution sont soumis à
 l’approbation du Conseil d’Etat, le cas échéant avant le scrutin populaire.
 2 Le ou les préfets concernés donnent leur préavis.
+
+12
+
+Agglomérations – L
+
+140.2
+
 CHAPITRE 10
 Adhésion, sortie et dissolution
 Art. 38
@@ -576,14 +591,7 @@ réglant les conditions d’adhésion.
 qu’implique l’adhésion, sous réserve des alinéas 3 et 4.
 3 Le contrat d’adhésion doit être approuvé par l’assemblée communale ou le
 conseil général de chaque commune candidate à l’adhésion.
-12
-
-Agglomérations – L
-
-140.2
-
 4 Le contrat d’adhésion et les modifications de statuts sont soumis au corps
-
 électoral de l’agglomération, si le referendum est demandé (art. 18 et 30).
 Art. 39
 
@@ -593,20 +601,21 @@ Une commune ne peut sortir de l’agglomération que si la sortie ne met pas
 en danger l’existence de l’agglomération ni ne porte une atteinte excessive
 à l’exécution de ses tâches.
 Art. 40
-
 Dissolution
-
-1
-
 La dissolution de l’agglomération fait l’objet d’un vote aux urnes.
 L’agglomération est dissoute si la majorité des communes et des citoyens
 votants approuve la décision de dissolution.
 2 L’article 129 de la loi sur les communes est applicable par analogie.
+1
+
 CHAPITRE 11
 Voies de droit
 Art. 41
+
 Décisions du comité d’agglomération
+
 1 Toute décision prise par le comité d’agglomération ou par un organe qui
+
 lui est subordonné envers un administré ou un membre du personnel de
 l’agglomération peut, dans les trente jours, faire l’objet d’une réclamation
 auprès du comité d’agglomération.
@@ -614,27 +623,29 @@ auprès du comité d’agglomération.
 Tribunal cantonal.
 3 La réclamation ou le recours peuvent être interjetée par les administrés et
 les membres du personnel de l’agglomération.
-Art. 42
-
-Décisions du conseil d’agglomération
-
-1 Toute décision du conseil d’agglomération peut, dans les trente jours dès
-
-la fin du délai de rédaction du procès-verbal, faire l’objet d’un recours au
-Tribunal cantonal.
-2 Ont qualité pour recourir les membres du conseil d’agglomération et le
-comité d’agglomération.
-Art. 42a Recours d’un membre du comité d’agglomération
-L’article 153a de la loi sur les communes s’applique par analogie aux
-décisions prises à l’encontre d’un membre du comité d’agglomération.
-Toutefois, l’instance de recours est le Tribunal cantonal.
 
 13
 
 Agglomérations – L
 
+Art. 42
+
 140.2
 
+Décisions du conseil d’agglomération
+
+1 Toute décision du conseil d’agglomération peut, dans les trente jours,
+
+faire l’objet d’un recours au Tribunal cantonal.
+2 Ont qualité pour recourir les membres du conseil d’agglomération et le
+comité d’agglomération.
+Art. 42a
+
+Recours d’un membre du comité d’agglomération
+
+L’article 153a de la loi sur les communes s’applique par analogie aux
+décisions prises à l’encontre d’un membre du comité d’agglomération.
+Toutefois, l’instance de recours est le Tribunal cantonal.
 CHAPITRE 12
 Dispositions transitoires et finales
 Art. 43
@@ -646,9 +657,7 @@ partie des tâches qui font déjà l’objet d’une collaboration intercommunal
 Dans cette mesure, elle se substitue aux ententes intercommunales et
 associations de communes existantes.
 Art. 44
-
 Modification de la loi sur les communes
-
 La loi du 25 septembre 1980 sur les communes (RSF 140.1) est modifiée
 comme il suit:
 ...
