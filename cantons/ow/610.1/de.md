@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "610.1"
 title: "Finanzhaushaltsgesetz"
 lang: "de"
-version: "2012-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/610.1/versions/563/show_as_json"
+version: "2015-07-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/610.1/versions/971/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13864"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Finanzhaushaltsgesetz
 
-vom 11.03.2010 (Stand 01.03.2012)
+vom 11.03.2010 (Stand 01.07.2015)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -43,7 +43,7 @@ beschliesst:
 - d. den Gemeinderat der Einwohner- und Kirchgemeinden und die ihm nachgeordneten Behörden, Kommissionen, Departemente und Amtsstellen, sofern die Gemeinden ihre Steuerhoheit ausüben;
 - e. selbstständige und unselbstständige öffentlich-rechtliche kantonale und kommunale Anstalten sowie Gemeindewerke, sofern keine besonderen gesetzlichen kantonalen Vorschriften bestehen.
 
-<sup>2</sup> Alle öffentlich-rechtlichen Körperschaften gemäss Art. 107 der Kantonsverfassung, wie Korporationen, Teilsamen und Alpgenossenschaften usw. sowie Kirchgemeinden, sofern sie ihre Steuerhoheit nicht ausüben, unterliegen nicht dem allgemeinen Geltungsbereich; für sie gelten die Vorschriften über die Finanzkontrolle bzw. die Haushaltsprüfung gemäss Kapitel Vlll dieses Gesetzes.
+<sup>2</sup> Alle öffentlich-rechtlichen Körperschaften gemäss Art. 107 der Kantonsverfassung, wie Korporationen, Teilsamen und Alpgenossenschaften usw. sowie Kirchgemeinden, sofern sie ihre Steuerhoheit nicht ausüben, unterliegen nicht dem allgemeinen Geltungsbereich; für sie gelten die Vorschriften über die Finanzkontrolle bzw. die Haushaltsprüfung gemäss Kapitel 8. dieses Gesetzes. \*
 
 <sup>3</sup> Unter den Begriffen „Regierungsrat“ und „Gemeinderat“ wird die Exekutive, unter „Kantonsrat“ oder „Gemeindeversammlung“ die Legislative verstanden. Soweit in einzelnen Gemeinwesen in Bezug auf die Zuständigkeit andere Begriffe verwendet werden, gilt die Terminologie dieses Gesetzes sinngemäss.
 
@@ -79,6 +79,8 @@ beschliesst:
 - a. der zuständigen Behörde bezüglich der Höhe, dem Zeitpunkt ihrer Vornahme oder anderer wesentlicher Umstände eine verhältnismässig grosse Handlungsfreiheit zusteht;
 - b. ein Gesetz die Ausgabe als frei bestimmbar qualifiziert.
 
+<sup>3</sup> Über Ausgaben für Anlagen, Einrichtungen und Ausrüstungen der Informatik kann der Kantonsrat abschliessend im Rahmen des Budgets beschliessen. \*
+
 ###### Art. 6 Aufwand und Ertrag
 
 <sup>1</sup> Als Aufwand gilt der gesamte Wertverzehr innerhalb einer bestimmten Periode.
@@ -95,7 +97,7 @@ beschliesst:
 - b. den Sach- und übrigen Betriebsaufwand;
 - c. die Abschreibungen des Verwaltungsvermögens;
 - d. den Finanzaufwand;
-- e. die Einlagen in Fonds und Spezialfinanzierungen;
+- e. \* die Einlagen in Spezialfinanzierungen;
 - f. den Transferaufwand;
 - g. die durchlaufenden Beiträge;
 - h. den ausserordentlichen Aufwand;
@@ -105,7 +107,7 @@ beschliesst:
 - l. die Entgelte;
 - m. die verschiedenen Erträge;
 - n. den Finanzertrag;
-- o. die Entnahmen aus Fonds und Spezialfinanzierungen;
+- o. \* die Entnahmen aus Spezialfinanzierungen;
 - p. den Transferertrag;
 - q. die durchlaufenden Beiträge;
 - r. die ausserordentlichen Erträge;
@@ -113,7 +115,7 @@ beschliesst:
 
 <sup>3</sup> Der Saldo der Erfolgsrechnung verändert den Bilanzüberschuss beziehungsweise den Bilanzfehlbetrag.
 
-<sup>4</sup> Die Erfolgsrechnung kann Rücklagen oder Vorfinanzierungen beinhalten, wenn dafür der Verpflichtungskredit bereits rechtsgültig beschlossen wurde.
+<sup>4</sup> … \*
 
 ###### Art. 8 Posten der Investitionsrechnung
 
@@ -141,7 +143,7 @@ beschliesst:
 
 <sup>3</sup> Die Investitionsrechnung bildet die Basis für die Ermittlung des Geldflusses aus Investitionen und Desinvestitionen in der Geldflussrechnung.
 
-<sup>4</sup> Die Investitionsrechnung kann Vorfinanzierungen von Investitionen beinhalten, wenn dafür der Verpflichtungskredit rechtsgültig beschlossen wurde.
+<sup>4</sup> … \*
 
 # 2. Gesamtsteuerung des Haushalts
 
@@ -165,23 +167,23 @@ beschliesst:
 
 ###### Art. 10 Zuständigkeiten und Verfahren
 
-<sup>1</sup> Die rollende Integrierte Aufgaben- und Finanzplanung ist vom Regierungsrat jährlich für die auf das Budget folgenden drei Jahre zu erstellen.
+<sup>1</sup> Der Regierungsrat und der Gemeinderat erstellen jährlich für die auf das Budget folgenden drei Jahre eine rollende Aufgaben- und Finanzplanung. Der Regierungsrat erstellt sie in der Form einer Integrierten Aufgaben- und Finanzplanung. \*
 
 <sup>2</sup> Der Regierungsrat unterbreitet die rollende Integrierte Aufgaben- und Finanzplanung dem Kantonsrat zur Kenntnisnahme.
 
-<sup>3</sup> Der Gemeinderat erstellt periodisch, d.h. mindestens alle vier Jahre, einen mittelfristigen Finanzplan sowie jährlich eine rollende Integrierte Aufgaben- und Finanzplanung. Der Finanzplan ist mindestens alle vier Jahre der Gemeindeversammlung zur Kenntnis zu bringen.
+<sup>3</sup> Der Gemeinderat unterbreitet die Finanzplanung jährlich der Gemeindeversammlung zur Kenntnisnahme. \*
 
 ###### Art. 11 Zweck
 
-<sup>1</sup> Die rollende Integrierte Aufgaben- und Finanzplanung dient wie auch der Finanzplan der mittelfristigen Planung und Steuerung von Leistungen und Finanzen.
+<sup>1</sup> Die rollende Aufgaben- und Finanzplanung dient der mittelfristigen Planung und Steuerung von Leistungen und Finanzen. \*
 
 ###### Art. 12 Gliederung
 
-<sup>1</sup> In der rollenden Integrierten Aufgaben- und Finanzplanung wird die öffentliche Aufgabentätigkeit in Hauptaufgaben eingeteilt, die ihrerseits in Aufgabengebiete unterteilt sind. Massgebend ist die institutionelle Gliederung für den Kanton und die funktionale Gliederung für die Gemeinden. Die Gliederung kann auch nach der Artengliederung erfolgen.
+<sup>1</sup> In der rollenden Aufgaben- und Finanzplanung wird die öffentliche Aufgabentätigkeit in Hauptaufgaben eingeteilt, die ihrerseits in Aufgabengebiete unterteilt sind. Massgebend ist die institutionelle Gliederung, die funktionale Gliederung oder die Artengliederung. \*
 
 ###### Art. 13 Inhalt
 
-<sup>1</sup> Die rollende Integrierte Aufgaben- und Finanzplanung enthält:
+<sup>1</sup> Die rollende Aufgaben- und Finanzplanung enthält: \*
 
 - a. die finanz- und wirtschaftspolitisch relevanten Eckdaten;
 - b. die Hauptaufgaben und -ziele des Kantons bzw. der Gemeinde, die einzelnen Aufgabengebiete einschliesslich strategischer Ziele, sowie den Überblick über die voraussichtliche Entwicklung der Leistungen;
@@ -227,9 +229,10 @@ beschliesst:
 <sup>1</sup> Das Budget enthält:
 
 - a. zu bewilligende Aufwände und geschätzte Erträge in der Erfolgsrechnung;
-- b. zu bewilligende Ausgaben und geschätzte Einnahmen in der Investitionsrechnung.
+- b. \* zu bewilligende Ausgaben und geschätzte Einnahmen in der Investitionsrechnung;
+- c. \* die Berechnung der Schuldenbegrenzung gemäss Art. 34 dieses Gesetzes.
 
-<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat hat die wesentlichen Budgetpositionen, insbesondere jene mit bedeutenden Veränderungen gegenüber dem Vorjahr, im Integrierten Aufgaben- und Finanzplan bzw. in einem begleitenden Bericht zu begründen.
+<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat hat die wesentlichen Budgetpositionen, insbesondere jene mit bedeutenden Veränderungen gegenüber dem Vorjahr, im Aufgaben- und Finanzplan oder in einem begleitenden Bericht zu begründen. \*
 
 ###### Art. 19 Budgetierung bei Verwaltungseinheiten mit Leistungsauftrag und Globalbudget
 
@@ -282,7 +285,12 @@ beschliesst:
 
 <sup>2</sup> Aufwand und Ertrag gelten als ausserordentlich, wenn sie in der Höhe bedeutend sind, mit ihnen in keiner Art und Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören. Als ausserordentlicher Aufwand bzw. ausserordentlicher Ertrag gelten auch zusätzliche Abschreibungen, die Abtragung des Bilanzfehlbetrags sowie die Einlagen in und die Entnahmen aus dem Eigenkapital.
 
-<sup>3</sup> Die Erfolgsrechnung kann Rücklagen oder Vorfinanzierungen von bereits rechtsgültig beschlossenen Investitionen enthalten. Bei den Gemeinden reicht ein Beschluss der Gemeindeversammlung. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist als ausserordentlicher Aufwand auszuweisen. Bei der Auflösung werden sie als ausserordentlicher Ertrag verbucht.
+<sup>3</sup> Die Erfolgsrechnung kann \*
+
+- a. \* Rücklagen und
+- b. \* Vorfinanzierungen von bereits rechtsgültig beschlossenen Verpflichtungskrediten
+
+enthalten. Diese werden im Eigenkapital gesondert ausgewiesen. Deren Bildung ist als ausserordentlicher Aufwand auszuweisen. Bei der Auflösung werden sie als ausserordentlicher Ertrag verbucht.
 
 ###### Art. 25 Investitionsrechnung
 
@@ -290,7 +298,7 @@ beschliesst:
 
 <sup>2</sup> Investitionsausgaben und Investitionseinnahmen gelten als ausserordentlich, wenn sie in der Höhe bedeutend sind, mit ihnen in keiner Art und Weise gerechnet werden konnte und sie sich der Einflussnahme und Kontrolle entziehen oder sie nicht zum operativen Bereich gehören.
 
-<sup>3</sup> Die Investitionsrechnung kann Vorfinanzierungen von bereits rechtsgültig beschlossenen Investitionen und deren Auflösung enthalten. Bei den Gemeinden reicht ein Beschluss der Gemeindeversammlung.
+<sup>3</sup> Die Investitionsrechnung kann Vorfinanzierungen von bereits rechtsgültig beschlossenen Verpflichtungskrediten und deren Auflösung enthalten. \*
 
 ###### Art. 26 Geldflussrechnung
 
@@ -307,7 +315,7 @@ beschliesst:
 - c. enthält den Eigenkapitalnachweis;
 - d. enthält den Rückstellungsspiegel;
 - e. enthält den Beteiligungs- und Gewährleistungsspiegel;
-- f. enthält die ausstehenden Verpflichtungskredite;
+- f. \* enthält die ausstehenden und die während des Jahres abgerechneten Verpflichtungskredite;
 - g. zeigt Einzelheiten über Kapitalanlagen in einem Anlagespiegel auf;
 - h. enthält Begründungen wesentlicher Kreditüberschreitungen gemäss Art. 48 dieses Gesetzes;
 - i. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind;
@@ -326,11 +334,10 @@ beschliesst:
 <sup>3</sup> Der Rückstellungsspiegel enthält:
 
 - a. die Bezeichnung der Rückstellungsart;
-- b. den Kommentar zur Rückstellungsart;
+- b. \* den Kommentar zur Rückstellungsart und deren Veränderung;
 - c. den Stand der Rückstellungshöhe am Ende des Vorjahres in Franken;
-- d. den Stand der Rückstellungen am Ende des laufenden Jahres in Franken;
-- e. den Kommentar zur Veränderung der Rückstellung;
-- f. die Begründung des Weiterbestandes der Rückstellung.
+- d. \* den Stand der Rückstellungen am Ende des laufenden Jahres in Franken.
+- e.–f. \* …
 
 ###### Art. 30 Beteiligungsspiegel
 
@@ -370,11 +377,10 @@ beschliesst:
 <sup>2</sup> Die Bruttobuchwerte sind bezogen auf folgende Bewegungen abzustimmen:
 
 - a. die Zugänge;
-- b. die Abgänge und die Veräusserungen;
-- c. die Zuwächse oder die Abnahmen während der Periode, die aus Neubewertungen, Wertsteigerungen oder Wertverlusten resultieren;
-- d. die Abschreibungen;
-- e. die Wechselkursdifferenzen;
-- f. andere Bewegungen.
+- b. \* die Abgänge;
+- c. \* …
+- d. \* die Abschreibungen.
+- e.–f. \* …
 
 ## 2.5. Haushaltsgleichgewicht, Schuldenbegrenzung und Beurteilung der Finanzlage
 
@@ -382,7 +388,7 @@ beschliesst:
 
 <sup>1</sup> Das kumulierte Ergebnis der Erfolgsrechnung ist mittelfristig auszugleichen, d.h. innert acht bis zehn Jahren.
 
-<sup>2</sup> Weist die Bilanz einen Bilanzfehlbetrag aus, so ist dieser jährlich linear um mindestens 12,5 Prozent abzutragen; die entsprechenden Beträge sind im Budget zu berücksichtigen.
+<sup>2</sup> Weist die Bilanz einen Bilanzfehlbetrag aus, so ist dieser im Budget mit jährlich linear mindestens 12,5 Prozent abzutragen. Eine effektive Verbuchung in der Rechnung erfolgt nicht. \*
 
 <sup>3</sup> Zur Sicherung des Haushaltsgleichgewichts bedarf der Beschluss des Kantonsrats über das Budget und die Nachtragskredite bei einer Mehrausgabe oder Saldoverschlechterung gegenüber dem Budgetentwurf des Regierungsrats der Zustimmung der Mehrheit seiner Mitglieder.
 
@@ -397,7 +403,8 @@ beschliesst:
 <sup>4</sup> Vorbehalten bleiben Abweichungen aufgrund: \*
 
 - a. grösserer ausserordentlicher Ereignisse;
-- b. grösserer strategischer Investitionen, sofern ein Nettovermögen vorhanden ist.
+- b. \* grösserer strategischer Investitionen, sofern der Nettoverschuldungsquotient des Durchschnitts der letzten zwei abgeschlossenen Rechnungsjahre unter 100 Prozent liegt. Der Nettoverschuldungsquotient darf mit der strategischen Investition nicht über 130 Prozent ansteigen;
+- c. \* Spezialfinanzierungen gemäss Art. 49 dieses Gesetzes.
 
 ###### Art. 35 Finanzkennzahlen
 
@@ -419,12 +426,12 @@ beschliesst:
 
 - a. Nettoverschuldungsquotient: Der Nettoverschuldungsquotient ist die Differenz zwischen Fremdkapital und Finanzvermögen in Prozenten des Fiskalertrags.
 - b. Selbstfinanzierungsgrad: Der Selbstfinanzierungsgrad ist die Selbstfinanzierung in Prozenten der Nettoinvestition.
-- c. Zinsbelastungsanteil: Der Zinsbelastungsanteil ist die Differenz zwischen Zinsaufwand und Zinsertrag in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
+- c. \* Zinsbelastungsanteil: Der Zinsbelastungsanteil ist die Differenz zwischen Zinsaufwand und Zinsertrag in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
 - d. Nettoschuld in Franken je Einwohnerin und Einwohner: Die Nettoschuld ist das Fremdkapital abzüglich des Finanzvermögens oder alternativ berechnet das Verwaltungsvermögen abzüglich des Eigenkapitals. Die Kennzahl kann berechnet werden mit oder ohne Darlehen und Beteiligungen und Grundkapitalien. Sie wird durch die Anzahl Einwohnerinnen und Einwohner geteilt.
-- e. Selbstfinanzierungsanteil: Der Selbstfinanzierungsanteil ist die Selbstfinanzierung in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
-- f. Kapitaldienstanteil: Der Kapitaldienstanteil sind der Nettozinsaufwand und die ordentlichen Abschreibungen in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
-- g. Bruttoverschuldungsanteil: Der Bruttoverschuldungsanteil entspricht den Bruttoschulden in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Fonds und Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
-- h. Investitionsanteil: Der Investitionsanteil entspricht den Bruttoinvestitionen (ohne ausserordentliche Investitionen und durchlaufende Beiträge) in Prozenten des konsolidierten Gesamtaufwands (Laufender Aufwand ohne Abschreibungen auf dem Verwaltungsvermögen, ohne durchlaufende Beiträge, ohne Einlagen in Fonds und Spezialfinanzierungen, ohne ausserordentlicher Aufwand, ohne interne Verrechnungen; zuzüglich der Bruttoinvestitionen ohne ausserordentliche Investitionen und ohne durchlaufende Beiträge).
+- e. \* Selbstfinanzierungsanteil: Der Selbstfinanzierungsanteil ist die Selbstfinanzierung in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
+- f. \* Kapitaldienstanteil: Der Kapitaldienstanteil sind der Nettozinsaufwand und die ordentlichen Abschreibungen in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
+- g. \* Bruttoverschuldungsanteil: Der Bruttoverschuldungsanteil entspricht den Bruttoschulden in Prozenten des Laufenden Ertrags (Betrieblicher Ertrag ohne durchlaufende Beiträge, Finanzertrag, Entnahmen aus Spezialfinanzierungen, ausserordentlicher Ertrag sowie interne Verrechnungen).
+- h. \* Investitionsanteil: Der Investitionsanteil entspricht den Bruttoinvestitionen (ohne ausserordentliche Investitionen und durchlaufende Beiträge) in Prozenten des konsolidierten Gesamtaufwands (Laufender Aufwand ohne Abschreibungen auf dem Verwaltungsvermögen, ohne durchlaufende Beiträge, ohne Einlagen in Spezialfinanzierungen, ohne ausserordentlicher Aufwand, ohne interne Verrechnungen; zuzüglich der Bruttoinvestitionen ohne ausserordentliche Investitionen und ohne durchlaufende Beiträge).
 
 <sup>4</sup> Der Regierungsrat legt für jede Kennzahl nach Absatz 1 eine Limite fest, bis zu welcher eine gesunde Entwicklung des Finanzhaushalts gegeben ist.
 
@@ -480,9 +487,9 @@ beschliesst:
 
 <sup>1</sup> Ein Verpflichtungskredit muss dem zuständigen Organ zur Abrechnung unterbreitet werden, wenn die Zeitdauer, für die er bewilligt wurde, abgelaufen ist, der Zweck erreicht ist oder das Vorhaben aufgegeben wird.
 
-<sup>2</sup> Wurde der Verpflichtungskredit durch den Kantonsrat bewilligt, so genehmigt der Regierungsrat die Abrechnung nach Vorliegen der Prüfung durch die Finanzkontrolle.
+<sup>2</sup> Wurde der Verpflichtungskredit durch den Kantonsrat oder das Volk bewilligt, so genehmigt der Regierungsrat die Abrechnung nach Vorliegen der Prüfung durch die Finanzkontrolle. \*
 
-<sup>3</sup> Wurde der Verpflichtungskredit durch die Gemeindeversammlung bewilligt, so genehmigt der Gemeinderat die Abrechnung nach Vorliegen der Stellungnahme der Rechnungsprüfungskommission bzw. der Geschäfts- und Rechnungsprüfungskommission.
+<sup>3</sup> Wurde der Verpflichtungskredit durch die Gemeindeversammlung bewilligt, so genehmigt der Gemeinderat die Abrechnung. Eine Stellungnahme der Rechnungsprüfungskommission bzw. der Geschäfts- und Rechnungsprüfungskommission hat spätestens bis zur Rechnungsablage zu erfolgen. \*
 
 ###### Art. 42 Verpflichtungskontrolle
 
@@ -514,11 +521,11 @@ beschliesst:
 
 <sup>1</sup> Der Nachtragskredit ist die Ergänzung eines nicht ausreichenden Budgetkredits.
 
-<sup>2</sup> Zeigt sich vor oder während der Beanspruchung des Budgetkredits, dass dieser nicht ausreicht, so muss der Regierungsrat bzw. der Gemeinderat vor dem Eingehen neuer Verpflichtungen ohne Verzug einen Nachtragskredit anfordern, falls die Ausgaben den ursprünglichen Budgetkredit um mehr als Fr. 50 000.– überschreiten. Vorbehalten bleiben gebundene Ausgaben und die Kreditüberschreitung nach Art. 48 dieses Gesetzes.
+<sup>2</sup> Zeigt sich vor oder während der Beanspruchung des Budgetkredits, dass dieser nicht ausreicht, so muss der Regierungsrat bzw. der Gemeinderat vor dem Eingehen neuer Verpflichtungen ohne Verzug einen Nachtragskredit anfordern, falls die Ausgaben den ursprünglichen Budgetkredit in der Erfolgsrechnung um mehr als Fr. 50 000.– und in der Investitionsrechnung um mehr als Fr. 250 000.- überschreiten. Vorbehalten bleiben gebundene Ausgaben und die Kreditüberschreitung nach Art. 48 dieses Gesetzes. \*
 
 <sup>3</sup> Über den Nachtragskredit entscheidet der Kantonsrat bzw. die Gemeindeversammlung spätestens im Rahmen der Genehmigung der Jahresrechnung.
 
-<sup>4</sup> Über Budget-Kreditüberschreitungen für gebundene Ausgaben sind in jedem Fall zu informieren:
+<sup>4</sup> Über Budgetkreditüberschreitungen für gebundene Ausgaben und vom Volk oder dem Kantonsrat genehmigte Verpflichtungskredite sind in jedem Fall zu informieren: \*
 
 - a. beim Kanton von mehr als Fr. 250 000.– der Kantonsrat,
 - b. bei den Gemeinden von mehr als Fr. 100 000.– die Gemeindeversammlung, sofern in der Gemeindeordnung nicht eine abweichende Limite vorgesehen ist.
@@ -533,11 +540,11 @@ beschliesst:
 
 <sup>1</sup> Erträgt die Vornahme eines Aufwands oder einer Ausgabe, für die kein oder kein ausreichender Verpflichtungs- oder Budgetkredit bewilligt ist, ohne nachteilige Folgen für den Kanton bzw. die Gemeinde keinen Aufschub oder handelt es sich um eine gebundene Ausgabe, so kann der Regierungsrat bzw. der Gemeinderat eine Kreditüberschreitung beschliessen.
 
-<sup>2</sup> Budgetkreditüberschreitungen sind ferner zulässig für Aufwände und Ausgaben, denen im gleichen Rechnungsjahr entsprechende sachbezogene Erträge und Einnahmen gegenüberstehen, sowie bei Verwaltungseinheiten mit Leistungsauftrag und Globalbudget durch die Auflösung früher gebildeter Rücklagen.
+<sup>2</sup> Budgetkreditüberschreitungen sind ferner zulässig für vom Kantonsrat oder dem Volk bewilligte Verpflichtungskredite sowie für Aufwände und Ausgaben, denen im gleichen Rechnungsjahr entsprechende sachbezogene Erträge und Einnahmen gegenüberstehen, sowie bei Verwaltungseinheiten mit Leistungsauftrag und Globalbudget durch die Auflösung früher gebildeter Rücklagen. \*
 
 <sup>3</sup> Der Regierungsrat hat dem Kantonsrat bzw. der Gemeinderat der Gemeindeversammlung grössere Budget-Kreditüberschreitungen und Mindereinnahmen spätestens anlässlich der Genehmigung der Jahresrechnung zu begründen.
 
-<sup>4</sup> Bewilligt der Regierungsrat bzw. der Gemeinderat eine Überschreitung eines Verpflichtungskredits, die betragsmässig das fakultative Finanzreferendum übersteigt, so hat der Regierungsrat den Kantonsrat bzw. der Gemeinderat die Gemeindeversammlung umgehend über die zu erwartenden Mehrausgaben zu unterrichten.
+<sup>4</sup> Bewilligt der Regierungsrat bzw. der Gemeinderat eine Überschreitung eines Verpflichtungskredits, die betragsmässig das fakultative Finanzreferendum gemäss Art. 59 Abs. 1 Bst. b KV übersteigt, so hat der Regierungsrat den Kantonsrat anlässlich der nächsten Sitzung bzw. der Gemeinderat die Stimmberechtigten an der nächsten Gemeindeversammlung über die zu erwartenden Mehrausgaben zu unterrichten. \*
 
 ## 3.5. Spezialfinanzierungen
 
@@ -590,22 +597,27 @@ beschliesst:
 
 <sup>4</sup> Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
 
+<sup>5</sup> Rücklagen können durch den Kantonsrat bzw. die Gemeindeversammlung im Sinne einer finanzpolitischen Steuerung gebildet bzw. aufgelöst werden. Diese werden als ausserordentlicher Aufwand bei der Bildung bzw. als ausserordentlicher Ertrag bei der Auflösung in der dritten Stufe der Erfolgsrechnung gebucht. Die Bilanzierung erfolgt gesondert im Eigenkapital. \*
+
 ###### Art. 54 Bewertung des Fremdkapitals und des Finanzvermögens
 
 <sup>1</sup> Das Fremdkapital und das Finanzvermögen werden zum Nominalwert bewertet.
 
 <sup>2</sup> Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird zu Verkehrswerten zum Zeitpunkt des Zugangs bilanziert. Folgebewertungen erfolgen zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische Neubewertung der Finanzanlagen jährlich, der übrigen Anlagen periodisch, d.h. alle drei bis fünf Jahre stattfindet.
 
-<sup>3</sup> Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, so wird deren bilanzierter Wert berichtigt.
+<sup>3</sup> Finanzanlagen in Obligationen, Darlehen und ähnlichen Anlagen, die bis zur Endfälligkeit gehalten werden, sind zum Nominalwert zu bewerten. Ausgenommen bleiben Wertberichtigungen aufgrund einer dauerhaften Wertminderung. \*
+
+<sup>4</sup> Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, so wird deren bilanzierter Wert berichtigt. \*
 
 ###### Art. 55 Bewertung und Abschreibung des Verwaltungsvermögens
 
-<sup>1</sup> Anlagen im Verwaltungsvermögen werden zu Anschaffungs- bzw. Herstellungskosten bilanziert. Entstehen keine Kosten bzw. wurde kein Preis bezahlt, so wird der Verkehrswert als Anschaffungskosten bilanziert.
+<sup>1</sup> Anlagen im Verwaltungsvermögen werden zu Anschaffungs- bzw. Herstellungskosten bilanziert. Die Abschreibungen erfolgen jeweils auf dem Restbuchwert per 1. Januar des entsprechenden Rechnungsjahres. Entstehen keine Kosten bzw. wurde kein Preis bezahlt, so wird der Verkehrswert als Anschaffungskosten bilanziert. \*
 
 <sup>2</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer abgeschrieben; es sind lineare oder degressive Abschreibungen zulässig. Es ist eine Anlagenbuchhaltung zu führen. Die einmal gewählte Abschreibungsmethode ist beizubehalten. Bei den Gemeinden sind mit Ausnahme beim Bilanzfehlbetrag nach Art. 33 Abs. 2 dieses Gesetzes nur degressive Abschreibungen zulässig. Ausnahmen sind zulässig für:
 
 - a. Gemeindewerke, welche nicht der Allgemeinheit dienen (z.B. Wärmeversorgungen);
-- b. nach dem Verursacherprinzip finanzierte Spezialfinanzierungen.
+- b. \* nach dem Verursacherprinzip finanzierte Spezialfinanzierungen;
+- c. \* mit zweckgebundenen Gemeindesteuerfuss-Erhöhungen[^2] finanzierte Spezialfinanzierungen.
 
 <sup>3</sup> Die Abschreibungssätze betragen bei degressiver Abschreibung:
 
@@ -620,11 +632,26 @@ beschliesst:
 - i. Abfallanlagen
 - j. Immaterielle Anlagen (Patent-, Firmen-, Verlags-, Konzessions-, Lizenz- und andere Nutzungsrechte, Goodwill)
 
-<sup>4</sup> Restbeträge bis zu Fr. 25 000.– werden abgeschrieben.
+<sup>4</sup> Die Abschreibungssätze betragen bei linearer Abschreibung: \*
 
-<sup>5</sup> Zusätzliche Abschreibungen sind zulässig, soweit es die Finanz- und Konjunkturlage erlauben und kein Bilanzfehlbetrag vorhanden ist. Sie müssen als ausserordentlicher Aufwand verbucht werden. Voneinander abweichende finanzbuchhalterische und betriebswirtschaftliche Werte des Verwaltungsvermögens sind auszuweisen. Die zusätzlichen Abschreibungen werden in der Anlagebuchhaltung einzelnen Anlagen zugeordnet.
+- a. \* Grundstücke
+- b. \* Tiefbauten
+- c. \* Hochbauten
+- d. \* Mobilien, Maschinen, Fahrzeuge
+- e. \* Investitionsbeiträge an Dritte
+- f. \* Investitionsbeiträge an grössere Hoch- und Tiefbauten (Alters- und Pflegeheime, Wärmeverbund usw., in der Regel ab einer Million Franken)
+- g. \* Informatik
+- h. \* Abwasseranlagen
+- i. \* Abfallanlagen
+- j. \* Immaterielle Anlagen (Patent-, Firmen-, Verlags-, Konzessions-, Lizenz- und andere Nutzungsrechte, Goodwill)
 
-<sup>6</sup> Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, so wird deren bilanzierter Wert abgeschrieben.
+<sup>5</sup> Restbeträge bis zu Fr. 25 000.– werden abgeschrieben. \*
+
+<sup>6</sup> Zusätzliche Abschreibungen sind zulässig, soweit es die Finanz- und Konjunkturlage erlauben und kein Bilanzfehlbetrag vorhanden ist. Sie müssen als ausserordentlicher Aufwand verbucht werden. Voneinander abweichende finanzbuchhalterische und betriebswirtschaftliche Werte des Verwaltungsvermögens sind auszuweisen. Die zusätzlichen Abschreibungen werden in der Anlagebuchhaltung einzelnen Anlagen zugeordnet. \*
+
+<sup>7</sup> Überschüsse von mit zweckgebundenen Staatssteuern finanzierten Spezialfinanzierungen sind zwingend auch bei einem allfällig bestehenden Bilanzfehlbetrag für zusätzliche Abschreibungen des so finanzierten Projekts zu verwenden. Die Verbuchung und der Ausweis in der Jahresrechnung sowie in der Anlagebuchhaltung haben gemäss Absatz 6 zu erfolgen. Dies gilt sachgemäss auch für mit zweckgebundenen Gemeindesteuerfuss-Erhöhungen[^3] finanzierte Spezialfinanzierungen. \*
+
+<sup>8</sup> Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, so wird deren bilanzierter Wert abgeschrieben. \*
 
 ## 4.3. Konsolidierung
 
@@ -644,9 +671,9 @@ beschliesst:
 
 ###### Art. 57 Konsolidierungsmethode
 
-<sup>1</sup> Die in Art. 56 Abs. 1 dieses Gesetzes genannten Institutionen werden nach der Methode der Vollkonsolidierung in die Jahresrechnung integriert.
+<sup>1</sup> Die in Art. 2 Abs. 1 Bst. a bis c dieses Gesetzes genannten Institutionen werden nach der Methode der Vollkonsolidierung in die Jahresrechnung integriert. \*
 
-<sup>2</sup> Die in Art. 56 Abs. 2 dieses Gesetzes genannten Institutionen werden entweder nach der Methode der Vollkonsolidierung oder nach dem anteiligen Eigenkapitalwert bzw. mit dem anteiligen Periodenerfolg (Equity-Methode) in die Jahresrechnung integriert, falls eine Konsolidierung vorgenommen wird.
+<sup>2</sup> Die unter Art. 56 Abs. 2 dieses Gesetzes fallenden Institutionen werden entweder nach der Methode der Vollkonsolidierung oder nach dem anteiligen Eigenkapitalwert bzw. mit dem anteiligen Periodenerfolg (Equity-Methode) in die Jahresrechnung integriert, falls eine Konsolidierung vorgenommen wird. \*
 
 # 5. Finanzielle Führung auf Verwaltungsebene
 
@@ -756,17 +783,19 @@ beschliesst:
 - b. die Zweckänderung von Verwaltungsvermögen, sofern diese keine Ausgabe zur Folge hat;
 - c. die Umwandlung von nicht mehr benötigtem Verwaltungsvermögen in Finanzvermögen; vorbehalten bleibt die Entwidmung durch Aufhebung eines Erlasses im Kompetenzbereich des Kantonsrats bzw. der Gemeindeversammlung;
 - d. den Entwurf des Budgets, der Verpflichtungskredite, der Nachtrags- und Zusatzkredite sowie der Jahresrechnung zuhanden des Kantonsrats bzw. der Gemeindeversammlung;
-- e. den Entwurf der rollenden Integrierten Aufgaben- und Finanzplanung;
+- e. \* den Entwurf der rollenden Aufgaben- und Finanzplanung;
 - f. die Bewilligung von Kreditüberschreitungen;
-- g. die Auflösung bzw. Zusammensetzung von Spezialfinanzierungen und Fonds;
+- g. \* die Auflösung bzw. Zusammensetzung von Spezialfinanzierungen;
 - h. die Veräusserung von Grundstücken des Finanzvermögens;
-- i. die Umwandlung von Verwaltungsvermögen in Finanzvermögen;
+- i. \* …
 - j. die Aufhebung nicht beanspruchter Verpflichtungskredite;
 - k. die Regelung der Anweisungsberechtigung im Einzelnen;
 - l. die Übertragung nicht beanspruchter Globalkredite sowie den Vortrag von Gewinnen und Verlusten;
 - m. die Bildung bzw. Auflösung von Vorfinanzierungen.
 
-<sup>2</sup> Der Regierungsrat bzw. der Gemeinderat regelt die Einzelheiten zur Haushaltsführung in Ausführungsbestimmungen oder in einem Reglement.
+<sup>2</sup> Der Regierungsrat kann die ihm durch Verfassung oder Gesetz übertragenen Ausgabenbefugnisse an die Departemente und die Staatskanzlei sowie andere Amtsstellen delegieren. \*
+
+<sup>3</sup> Der Regierungsrat bzw. der Gemeinderat regelt die Einzelheiten zur Haushaltsführung in Ausführungsbestimmungen oder in einem Reglement. \*
 
 ###### Art. 72 Finanzdepartement
 
@@ -776,9 +805,9 @@ beschliesst:
 - b. den Erlass von Weisungen zum Finanzwesen, soweit dies nicht dem Regierungsrat bzw. dem Gemeinderat zusteht;
 - c. die Beschaffung der Mittel;
 - d. die Anlage sowie die Verwaltung des Finanzvermögens nach den grundsätzlichen Vorgaben des Regierungsrats bzw. des Gemeinderats;
-- e. die Erstellung der Finanzstatistik;
+- e. \* …
 - f. die Beratung der andern Departemente in Finanzfragen;
-- g. die Antragstellung an den Regierungsrat bzw. an den Gemeinderat für den rollenden Integrierten Aufgaben- und Finanzplan, das Budget, die Nachtragskredite und die Rechnung;
+- g. \* die Antragstellung an den Regierungsrat bzw. an den Gemeinderat für den rollenden Aufgaben- und Finanzplan, das Budget, die Nachtragskredite und die Rechnung;
 - h. die Stellungnahme zu den Vorlagen und Geschäften mit bedeutenden finanziellen Auswirkungen;
 - i. die Führung von Prozessen über finanzielle Ansprüche, soweit nicht andere Organe dafür zuständig sind;
 - j. die Bewilligung separater Buchführungen für bedeutende Verwaltungsabteilungen;
@@ -788,16 +817,16 @@ beschliesst:
 
 <sup>1</sup> Die Finanzverwaltung ist im Rahmen des Finanzhaushalts Vollzugsorgan des Finanzdepartements insbesondere für:
 
-- a. die Vorbereitung des rollenden Integrierten Aufgaben- und Finanzplans, des Budgets, der Nachtragskredite und der Rechnung;
+- a. \* die Vorbereitung des rollenden Aufgaben- und Finanzplans, des Budgets, der Nachtragskredite und der Rechnung;
 - b. die Führung der Buchhaltung, der Kasse und des Zahlungsverkehrs;
 - c. die kurz- und mittelfristige Mittelbeschaffung;
-- d. die Verwaltung des Finanzvermögens nach den Vorgaben des Finanzdepartements, der Spezialfinanzierungen und Fonds;
+- d. \* die Verwaltung des Finanzvermögens nach den Vorgaben des Finanzdepartements und der Spezialfinanzierungen;
 - e. die Taggeld-, Spesen- und Gehaltsauszahlung;
 - f. die Finanzstatistik;
 - g. den Abschluss von Versicherungen, sofern durch den Regierungsrat bzw. durch den Gemeinderat kein anderes Departement damit beauftragt ist;
 - h. weitere ihr vom Regierungsrat bzw. vom Gemeinderat oder vom Finanzdepartement übertragene Aufgaben.
 
-<sup>2</sup> Alle Erlasse und Verfügungen mit finanziellen Auswirkungen sind der Finanzverwaltung zuzustellen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die kantonale Finanzverwaltung erbringt die in Absatz 1 genannten Leistungen auch für die Gerichtsverwaltung.
 
@@ -806,15 +835,17 @@ beschliesst:
 <sup>1</sup> Die Departemente und die Staatskanzlei sind verantwortlich für:
 
 - a. die Überwachung der sparsamen und wirtschaftlichen Verwendung ihrer Kredite und der ihnen anvertrauten Vermögenswerte;
-- b. die Antragstellung für den rollenden Integrierten Aufgaben- und Finanzplan, das Budget und die Rechnung;
+- b. \* die Antragstellung für den rollenden Aufgaben- und Finanzplan, das Budget und die Rechnung;
 - c. die Antragstellung für den Leistungsauftrag und den Globalkredit.
 
-<sup>2</sup> Im Rahmen der bewilligten Budget- und Nachtragskredite können die zuständigen Departemente und die Staatskanzlei entscheiden über:
+<sup>2</sup> Im Rahmen der bewilligten Budget- und Nachtragskredite können die zuständigen Departemente und die Staatskanzlei entscheiden über: \*
 
-- a. Verpflichtungen, Zusicherungen und Ausgaben, für die sie nach einer besonderen Bestimmung der Gesetzgebung, eines Kreditbeschlusses oder nach einem Delegationsbeschluss des Regierungsrats bzw. des Gemeinderats ermächtigt sind;
-- b. frei bestimmbare Ausgaben im Einzelfall bis Fr. 100 000.– bei Bauwerken und Fr. 50 000.– bei Lieferungen und Dienstleistungen.
+- a. \* Verpflichtungen, Zusicherungen und frei bestimmbare und gebundene Ausgaben, für die sie nach einer besonderen Bestimmung der Gesetzgebung, eines Kreditbeschlusses oder nach einem Delegationsbeschluss des Regierungsrats bzw. des Gemeinderats ermächtigt sind;
+- b. \* sowie in allen übrigen Fällen über frei bestimmbare Ausgaben im Einzelfall bis Fr. 100 000.– bei Bauwerken und Fr. 50 000.– bei Lieferungen und Dienstleistungen.
 
 <sup>3</sup> Vorbehalten sind abweichende Vorschriften und Bestimmungen im Rahmen der Gemeindeordnung.
+
+<sup>4</sup> Alle Erlasse und Verfügungen mit finanziellen Auswirkungen sind der Finanzverwaltung zuzustellen. \*
 
 ###### Art. 75 Amtsleitungen
 
@@ -972,7 +1003,7 @@ Sie führen dazu die notwendigen Kontrollen.
 
 ###### Art. 91 Organe und Stellung
 
-<sup>1</sup> Die Rechnungsprüfungskommission[^2] (RPK) bzw. die Geschäfts- und Rechnungsprüfungskommission (GRPK) ist die oberste Finanzaufsichtsbehörde der Gemeinde. Sie ist selbstständig und ist keinem andern Organ unterstellt.
+<sup>1</sup> Die Rechnungsprüfungskommission[^4] (RPK) bzw. die Geschäfts- und Rechnungsprüfungskommission (GRPK) ist die oberste Finanzaufsichtsbehörde der Gemeinde. Sie ist selbstständig und ist keinem andern Organ unterstellt.
 
 <sup>2</sup> Die Finanzverwaltung der Gemeinde weist im Auftrag des Gemeinderats die zuständigen Behörden und Verwaltungen auf die Einhaltung der Ausgabenkompetenzen hin.
 
@@ -984,7 +1015,7 @@ Sie führen dazu die notwendigen Kontrollen.
 
 ###### Art. 93 Aufgaben
 
-<sup>1</sup> Die RPK prüft den Finanzhaushalt der Gemeinde gemäss Art. 85 Abs. 2 der Kantonsverfassung[^3].
+<sup>1</sup> Die RPK prüft den Finanzhaushalt der Gemeinde gemäss Art. 85 Abs. 2 der Kantonsverfassung[^5].
 
 <sup>2</sup> Eine GRPK prüft zusätzlich die Geschäftsführung des Gemeinderats sowie der Gemeindeverwaltung.
 
@@ -992,9 +1023,9 @@ Sie führen dazu die notwendigen Kontrollen.
 
 ###### Art. 94 Inhalt der Finanzhaushaltsprüfung
 
-<sup>1</sup> Die RPK bzw. die GRPK prüft das Budget, den Integrierten Aufgaben- und Finanzplan, die Jahresrechnung (Erfolgsrechnung, Investitionsrechnung und Bilanz) sowie die Rechnung der Gemeindebetriebe und allfällige Sonderrechnungen.
+<sup>1</sup> Die RPK bzw. die GRPK prüft das Budget, den Aufgaben- und Finanzplan, die Jahresrechnung (Erfolgsrechnung, Investitionsrechnung und Bilanz) sowie die Rechnung der Gemeindebetriebe und allfällige Sonderrechnungen. \*
 
-<sup>2</sup> Sie kann zum Budget, zur Festlegung des Steuerfusses, zur Integrierten Aufgaben- und Finanzplanung, zur Jahresrechnung sowie zur Rechnung der Gemeindebetriebe und allfälliger Sonderrechnungen Stellung nehmen.
+<sup>2</sup> Sie kann zum Budget, zur Festlegung des Steuerfusses, zur Aufgaben- und Finanzplanung, zur Jahresrechnung sowie zur Rechnung der Gemeindebetriebe und allfälliger Sonderrechnungen Stellung nehmen. \*
 
 ###### Art. 95 Sachverständige
 
@@ -1014,7 +1045,7 @@ Sie führen dazu die notwendigen Kontrollen.
 
 ###### Art. 99 Termine
 
-<sup>1</sup> Das Budget, der Antrag für die Festsetzung des Steuerfusses, die Integrierte Aufgaben- und Finanzplanung sowie die Rechnungen sind der RPK bzw. der GRPK frühzeitig vor der betreffenden Gemeindeversammlung zu übergeben.
+<sup>1</sup> Das Budget, der Antrag für die Festsetzung des Steuerfusses, die Aufgaben- und Finanzplanung sowie die Rechnungen sind der RPK bzw. der GRPK frühzeitig vor der betreffenden Gemeindeversammlung zu übergeben. \*
 
 <sup>2</sup> Sie lässt ihren Bericht und Antrag in der Regel rechtzeitig vor der Gemeindeversammlung dem Gemeinderat zugehen.
 
@@ -1030,22 +1061,26 @@ Sie führen dazu die notwendigen Kontrollen.
 
 <sup>1</sup> Die kantonale Finanzkontrolle überwacht im Auftrag des Regierungsrats die einheitliche Rechnungsführung der Einwohner- und Kirchgemeinden nach den Vorschriften von Art. 21 bis 35 dieses Gesetzes anhand des Budgets, der Jahresrechnung sowie der Berichte der RPK bzw. der GRPK und der externen Revisionsstellen über die Kontrolle der Rechnungsführung.
 
-<sup>2</sup> Die Einwohnergemeinden haben der kantonalen Finanzkontrolle unaufgefordert und unmittelbar nach der Verabschiedung zuzustellen:
+<sup>2</sup> Die Einwohner- und Kirchgemeinden haben der kantonalen Finanzkontrolle unaufgefordert und unmittelbar nach der Verabschiedung zuzustellen: \*
 
-- a. die Integrierte Aufgaben- und Finanzplanung sowie den Finanzplan;
+- a. \* die Aufgaben- und Finanzplanung sowie den Finanzplan;
 - b. das Budget;
 - c. die Jahresrechnung samt Finanzkennzahlen;
 - d. die ausführlichen Berichte der RPK bzw. der GRPK und der externen Revisionsstellen über die Kontrolle der Rechnungsführung.
 
 <sup>3</sup> Die Finanzkontrolle erstellt eine vergleichende Statistik über die Finanzkennzahlen der Gemeinden nach Art. 35 dieses Gesetzes.
 
-## 8.4. Haushaltsprüfung bei Korporationen, bei Privaten, die Staatsaufgaben erfüllen, sowie Gesellschaften
+## 8.4. Haushaltsprüfung bei Korporationen, Gemeinde- oder Zweckverbänden, bei Dritten, die öffentliche Aufgaben erfüllen, sowie Gesellschaften \*
 
 ###### Art. 102 Anforderungen
 
-<sup>1</sup> Die Haushaltsprüfung bei Korporationen oder Teilsamen und Alpgenossenschaften, bei Privaten, die Staatsaufgaben erfüllen, sowie bei Gesellschaften, die vom Kanton oder von Gemeinden beherrscht werden, beschränken sich auf die Vorschriften des Obligationenrechts über die Revision bei Aktiengesellschaften.
+<sup>1</sup> Die Haushaltsprüfung bei Korporationen oder Teilsamen und Alpgenossenschaften, Gemeinde- oder Zweckverbänden, bei Dritten, die öffentliche Aufgaben erfüllen (einschliesslich Wuhr- und Bodenverbesserungsgenossenschaften und dergleichen), sowie bei Gesellschaften, die vom Kanton oder von Gemeinden beherrscht werden, beschränkt sich auf die Vorschriften des Obligationenrechts über die Revision bei Aktiengesellschaften. \*
 
-<sup>2</sup> Bei Korporationen, Teilsamen oder Alpgenossenschaften kann die Korporations-, Teilsamen- oder Genossenschaftsversammlung beschliessen, dass auf die eingeschränkte Revision verzichtet wird, wenn diese nicht mehr als zehn Vollzeitstellen im Jahresdurchschnitt haben.
+<sup>2</sup> Mindestens ein Revisor hat die Anforderungen des Obligationenrechts an die Revisionsstelle zu erfüllen. Massgebend ist das Register der Eidgenössischen Revisionsaufsichtsbehörde. \*
+
+<sup>3</sup> Erfüllt kein Revisor die in Absatz 2 aufgestellten Anforderungen, so ist für die Finanzhaushaltsprüfung durch die Revisoren eine externe Revisionsstelle, welche die Anforderungen erfüllt, mindestens begleitend beizuziehen. \*
+
+<sup>4</sup> Bei Korporationen, Teilsamen oder Alpgenossenschaften kann die Korporations-, Teilsamen- oder Genossenschaftsversammlung beschliessen, auf die eingeschränkte Revision zu verzichten, wenn diese nicht über mehr als zehn Vollzeitstellen im Jahresdurchschnitt verfügen. \*
 
 # 9. Übergangs- und Schlussbestimmungen
 
@@ -1055,36 +1090,53 @@ Sie führen dazu die notwendigen Kontrollen.
 
 <sup>2</sup> Aufwertungsgewinne werden in der Neubewertungsreserve Finanzvermögen des Eigenkapitals passiviert. Die Neubewertungsreserve ist in der Regel zweckgebunden für den Ausgleich allfälliger zukünftiger Wertberichtigungen auf Positionen des Finanzvermögens zu verwenden.
 
+###### Art. 103a \* Ausnahmen vom Geltungsbereich für Kirchgemeinden
+
+<sup>1</sup> Die Kirchgemeinden setzen die Vorschriften dieses Gesetzes sachgemäss um, d.h. im Verhältnis zu ihrer Grösse, ihrem Steueraufkommen und ihren personellen Ressourcen. Die Erstellung eines Controllings gemäss Art. 58 bis 59 dieses Gesetzes sowie eines Internen Kontrollsystems nach Art. 68 bis 69 dieses Gesetzes ist fakultativ.
+
+<sup>2</sup> Der Regierungsrat kann in Ausführungsbestimmungen Präzisierungen und Einschränkungen bezüglich der Pflicht zur Erstellung eines rollenden Aufgaben- und Finanzplanes nach Art. 10 bis 13 dieses Gesetzes, zur Gliederung der Rechnung und des Budgets, zum Anhang und zu den Nachweisen gemäss Art. 27 bis 32 dieses Gesetzes sowie zur Gemeindefinanzaufsicht durch die Finanzkontrolle nach Art. 101 dieses Gesetzes festlegen.
+
+<sup>3</sup> Er kann auf begründetes Gesuch der Kirchgemeinden weitere Ausnahmen, die sich als sinnvoll und verhältnismässig erweisen oder aufgrund des Kirchenrechts erforderlich sind und den Zielsetzungen dieses Gesetzes nicht zuwiderlaufen, in Ausführungsbestimmungen festlegen.
+
 ###### Art. 104 Anwendung neuer Rechnungslegungsstandard
 
 <sup>1</sup> Das Budget sowie die Jahresrechnung 2012 sind nach dem neuen Rechnungslegungsstandard des Harmonisierten Rechnungsmodells 2 zu erstellen. Ausnahmen sind durch den Regierungsrat zu bewilligen.
 
+<sup>2</sup> In begründeten Fällen kann der Regierungsrat auch weitere Übergangsregelungen beschliessen. \*
+
+<sup>3</sup> Auslegungen des Schweizerischen Rechnungslegungsgremiums für den öffentlichen Sektor können durch den Regierungsrat für Kanton und Gemeinden als verbindlich erklärt werden, sofern sie diesem Gesetz nicht widersprechen. \*
+
 ###### Art. 105 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^4]
+<sup>1</sup> ...[^6]
 
 ###### Art. 106 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. ...[^5]
-- b. ...[^6]
-- c. ...[^7]
-- d. die Verordnung über den Finanzhaushalt des Kantons vom 25. März 1988[^8];
-- e. die Ausführungsbestimmungen zum Musterreglement über den Finanzhaushalt der Einwohnergemeinden vom 6. April 2004[^9];
-- f. das Musterreglement über den Finanzhaushalt der Einwohnergemeinden vom 6. April 2004[^10].
+- a. ...[^7]
+- b. ...[^8]
+- c. ...[^9]
+- d. die Verordnung über den Finanzhaushalt des Kantons vom 25. März 1988[^10];
+- e. die Ausführungsbestimmungen zum Musterreglement über den Finanzhaushalt der Einwohnergemeinden vom 6. April 2004[^11];
+- f. das Musterreglement über den Finanzhaushalt der Einwohnergemeinden vom 6. April 2004[^12].
 
 ###### Art. 107 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^11] Es untersteht dem fakultativen Referendum.
+<sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^13] Es untersteht dem fakultativen Referendum.
 
 **Informationen zum Erlass**
 
+Botschaft und Vorlage des Regierungsrats vom 27. Oktober 2009
+
+Kantonsratsprotokoll vom 28. Januar und 11. März 2010 (28.01.2010)
+
 Ursprüngliche Fundstelle: OGS 2010, 13 und 20
 
-geändert durch
+geändert durch:
 
-- Nachtrag vom 26. Januar 2012, in Kraft seit 1. März 2012 (OGS 2012, 6 und 12)
+- Nachtrag vom 26. Januar 2012, Botschaft und Vorlage des Regierungsrats vom 18. Oktober 2011, Kantonsratsprotokoll vom 1. Dezember 2011 und 26. Januar 2012 (22.11.06), in Kraft seit 1. März 2012 (OGS 2012, 6 und 12),
+- Nachtrag vom 23. April 2015, Botschaft und Vorlage des Regierungsrats vom 27. Januar 2015, Kantonsratsprotokoll vom 12. März und 23. April 2015 (22.15.01), in Kraft seit 1. Juli 2015 (OGS 2015, 19 und 31)
 
 OGS 2010, 13
 
@@ -1094,22 +1146,210 @@ OGS 2010, 13
 |---|---|---|---|---|
 | 11.03.2010 | 01.01.2012 | Erlass | Erstfassung | OGS 2010, 13 |
 | 26.01.2012 | 01.03.2012 | Art. 34 Abs. 4 | geändert | OGS 2012, 6 |
+| 23.04.2015 | 01.07.2015 | Art. 2 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 5 Abs. 3 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 7 Abs. 2, e. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 7 Abs. 2, o. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 7 Abs. 4 | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 8 Abs. 4 | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 10 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 10 Abs. 3 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 11 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 12 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 13 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 18 Abs. 1, b. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 18 Abs. 1, c. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 18 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 24 Abs. 3 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 24 Abs. 3, a. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 24 Abs. 3, b. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 25 Abs. 3 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 27 Abs. 1, f. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 29 Abs. 3, b. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 29 Abs. 3, d. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 29 Abs. 3, e. | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 29 Abs. 3, f. | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 32 Abs. 2, b. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 32 Abs. 2, c. | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 32 Abs. 2, d. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 32 Abs. 2, e. | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 32 Abs. 2, f. | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 33 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 34 Abs. 4, b. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 34 Abs. 4, c. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 35 Abs. 3, c. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 35 Abs. 3, e. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 35 Abs. 3, f. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 35 Abs. 3, g. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 35 Abs. 3, h. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 41 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 41 Abs. 3 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 46 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 46 Abs. 4 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 48 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 48 Abs. 4 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 53 Abs. 5 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 54 Abs. 3 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 54 Abs. 4 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 2, b. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 2, c. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, a. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, b. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, c. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, d. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, e. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, f. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, g. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, h. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, i. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 4, j. | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 5 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 6 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 7 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 55 Abs. 8 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 57 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 57 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 71 Abs. 1, e. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 71 Abs. 1, g. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 71 Abs. 1, i. | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 71 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 71 Abs. 3 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 72 Abs. 1, e. | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 72 Abs. 1, g. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 73 Abs. 1, a. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 73 Abs. 1, d. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 73 Abs. 2 | aufgehoben | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 74 Abs. 1, b. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 74 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 74 Abs. 2, a. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 74 Abs. 2, b. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 74 Abs. 4 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 94 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 94 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 99 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 101 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 101 Abs. 2, a. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Titel 8.4. | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 102 Abs. 1 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 102 Abs. 2 | geändert | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 102 Abs. 3 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 102 Abs. 4 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 103a | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 104 Abs. 2 | eingefügt | OGS 2015, 19 |
+| 23.04.2015 | 01.07.2015 | Art. 104 Abs. 3 | eingefügt | OGS 2015, 19 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.03.2010 | 01.01.2012 | Erstfassung | OGS 2010, 13 |
+| Art. 2 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 5 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 7 Abs. 2, e. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 7 Abs. 2, o. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 7 Abs. 4 | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 8 Abs. 4 | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 10 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 10 Abs. 3 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 11 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 12 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 13 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 18 Abs. 1, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 18 Abs. 1, c. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 18 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 24 Abs. 3 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 24 Abs. 3, a. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 24 Abs. 3, b. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 25 Abs. 3 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 27 Abs. 1, f. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 29 Abs. 3, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 29 Abs. 3, d. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 29 Abs. 3, e. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 29 Abs. 3, f. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 32 Abs. 2, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 32 Abs. 2, c. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 32 Abs. 2, d. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 32 Abs. 2, e. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 32 Abs. 2, f. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 33 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
 | Art. 34 Abs. 4 | 26.01.2012 | 01.03.2012 | geändert | OGS 2012, 6 |
+| Art. 34 Abs. 4, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 34 Abs. 4, c. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 35 Abs. 3, c. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 35 Abs. 3, e. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 35 Abs. 3, f. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 35 Abs. 3, g. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 35 Abs. 3, h. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 41 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 41 Abs. 3 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 46 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 46 Abs. 4 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 48 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 48 Abs. 4 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 53 Abs. 5 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 54 Abs. 3 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 54 Abs. 4 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 55 Abs. 2, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 55 Abs. 2, c. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 55 Abs. 4, a. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, b. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, c. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, d. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, e. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, f. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, g. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, h. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, i. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 4, j. | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 5 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 55 Abs. 6 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 55 Abs. 7 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 55 Abs. 8 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 57 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 57 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 71 Abs. 1, e. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 71 Abs. 1, g. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 71 Abs. 1, i. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 71 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 71 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 72 Abs. 1, e. | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 72 Abs. 1, g. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 73 Abs. 1, a. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 73 Abs. 1, d. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 73 Abs. 2 | 23.04.2015 | 01.07.2015 | aufgehoben | OGS 2015, 19 |
+| Art. 74 Abs. 1, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 74 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 74 Abs. 2, a. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 74 Abs. 2, b. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 74 Abs. 4 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 94 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 94 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 99 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 101 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 101 Abs. 2, a. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Titel 8.4. | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 102 Abs. 1 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 102 Abs. 2 | 23.04.2015 | 01.07.2015 | geändert | OGS 2015, 19 |
+| Art. 102 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 102 Abs. 4 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 103a | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 104 Abs. 2 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
+| Art. 104 Abs. 3 | 23.04.2015 | 01.07.2015 | eingefügt | OGS 2015, 19 |
 
 [^1]: GDB 101.0
-[^2]: Art. 85 Abs. 2 KV (GDB 101.0)
-[^3]: GDB 101.0
-[^4]: Die Änderungen bisherigen Rechts wurden in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 13 konsultiert werden
-[^5]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2010, 13 konsultiert werden
-[^6]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2010, 13 konsultiert werden
-[^7]: Die Änderung bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2010, 13 konsultiert werden
-[^8]: OGS 1989, 61, OGS 1993, 93, OGS 1997, 51, OGS 1999, 120, OGS 2005, 29, OGS 2005, 84, OGS 2007, 13, OGS 2008, 99
-[^9]: OGS 2004, 30 und 36
-[^10]: OGS 2004, 30 und 36, OGS 2007, 65
-[^11]: Vom Regierungsrat auf 1. Januar 2012 in Kraft gesetzt (OGS 2010, 20)
+[^2]: Art. 2 Abs. 4 StG (GDB 641.4)
+[^3]: Art. 2 Abs. 4 StG (GDB 641.4)
+[^4]: Art. 85 Abs. 2 KV (GDB 101.0)
+[^5]: GDB 101.0
+[^6]: Die Änderungen bisherigen Rechts wurden in den entsprechenden Erlassen nachgeführt und können unter OGS 2010, 13 konsultiert werden
+[^7]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2010, 13 konsultiert werden
+[^8]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2010, 13 konsultiert werden
+[^9]: Die Änderung bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 2010, 13 konsultiert werden
+[^10]: OGS 1989, 61, OGS 1993, 93, OGS 1997, 51, OGS 1999, 120, OGS 2005, 29, OGS 2005, 84, OGS 2007, 13, OGS 2008, 99
+[^11]: OGS 2004, 30 und 36
+[^12]: OGS 2004, 30 und 36, OGS 2007, 65
+[^13]: Vom Regierungsrat auf 1. Januar 2012 in Kraft gesetzt (OGS 2010, 20)
