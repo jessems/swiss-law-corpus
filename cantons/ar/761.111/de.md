@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "761.111"
 title: "Verordnung zum Einführungsgesetz vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr (EG SVG)"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/7089/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/7090/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1967"
 format: "pdf"
 ---
@@ -15,10 +15,11 @@ Verordnung
 zum Einführungsgesetz vom 24. April 1983
 zum Bundesgesetz vom 19. Dezember 1958
 über den Strassenverkehr (EG SVG)
-vom 14. November 1983 (Stand 1. Dezember 2012)
+vom 14. November 1983 (Stand 1. Juli 2015)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
-gestützt auf Art. 8 des Einführungsgesetzes vom 24. April 1983 zum Bundesgesetz vom 19. Dezember 1958 über den Strassenverkehr1),
+gestützt auf Art. 8 des Einführungsgesetzes vom 24. April 1983 zum Bun1)
+desgesetz vom 19. Dezember 1958 über den Strassenverkehr ,
 verordnet:
 Art. 1 *
 
@@ -26,7 +27,9 @@ Zuständigkeit *
 
 1
 
-Das Strassenverkehrsamt vollzieht das Strassenverkehrsgesetz2) und das
+2)
+
+Das Strassenverkehrsamt vollzieht das Strassenverkehrsgesetz und das
 kantonale Einführungsgesetz, soweit nicht eine andere Stelle mit dem Vollzug betraut ist. *
 2
 
@@ -49,12 +52,14 @@ Es werden folgende Jahressteuern erhoben:
 Personenwagen
 a)
 bis 500 kg Gesamtgewicht
-Fr. 142
 b)
-für die folgenden 1000 kg Gesamtgewicht je weitere angebrochene 10 kg
-Fr. 2.85
+für die folgenden 1000 kg Gesamtgewicht
+je weitere angebrochene 10 kg
 c)
 je weitere angebrochene 10 kg
+
+Fr. 142
+Fr. 2.85
 Fr. 3.35
 
 1)
@@ -95,7 +100,8 @@ Kleinmotorrad, Kleinmotorrad-Dreirad
 Fr. 53
 Motorfahrräder
 Fr. 21
-Landwirtschaftliche Arbeits- und Motorkarren, landw. Motoreinachser
+Landwirtschaftliche Arbeits- und Motorkarren,
+landw. Motoreinachser
 Fr. 53
 Arbeitskarren und Motoreinachser
 Fr. 84
@@ -103,8 +109,7 @@ Arbeits-, Motorrad- und landwirtschaftliche Anhänger
 Fr. 42
 Wechselschilder
 a)
-Motorräder und landwirtschaftliche Fahrzeuge
-Fr. 37
+Motorräder und landwirtschaftliche Fahrzeuge Fr. 37
 b)
 alle übrigen
 Fr. 132
@@ -122,7 +127,8 @@ a)
 bis 500 kg Gesamtgewicht
 Fr. 132
 b)
-für die folgenden 3 000 kg Gesamtgewicht je weitere angebrochene 10 kg
+für die folgenden 3 000 kg Gesamtgewicht
+je weitere angebrochene 10 kg
 Fr. 2.1
 c)
 je weitere angebrochene 100 kg
@@ -135,10 +141,12 @@ a)
 b)
 c)
 d)
+
 3
 
 die Hälfte für Motorkarren und Motorschlitten;
-die Hälfte für Anhänger, wobei eine Besteuerung nur bis zu einem Gesamtgewicht von 10 000 kg erfolgt;
+die Hälfte für Anhänger, wobei eine Besteuerung nur bis zu einem
+Gesamtgewicht von 10 000 kg erfolgt;
 einen Viertel für landwirtschaftliche Traktoren und Kombinationsfahrzeuge;
 einen Sechstel für Arbeitsmotorwagen.
 
@@ -156,7 +164,8 @@ Wechselfahrzeuge
 
 1
 
-Werden mehrere Fahrzeuge mit dem gleichen Kontrollschild in Verkehr gesetzt, ist für das am höchsten veranschlagte Fahrzeug die ordentliche und
+Werden mehrere Fahrzeuge mit dem gleichen Kontrollschild in Verkehr
+gesetzt, ist für das am höchsten veranschlagte Fahrzeug die ordentliche und
 für die Wechselfahrzeuge die ermässigte Steuer gemäss Art. 3 Abs. 1 Ziff. 8
 zu entrichten.
 Art. 5
@@ -169,7 +178,9 @@ Für provisorisch zugelassene Fahrzeuge und Tagesausweise wird die
 Steuer für die Dauer der Zulassung erhoben.
 2
 
-Für Fahrräder und gleichgestellte Fahrzeuge wird nur eine Jahressteuer erhoben; Steuern werden in keinem Fall zurückerstattet.
+Für Fahrräder und gleichgestellte Fahrzeuge wird nur eine Jahressteuer
+erhoben; Steuern werden in keinem Fall zurückerstattet.
+
 3
 
 Sind Steuern fällig, werden die Kontrollschilder nach Ablauf eines Monats
@@ -182,14 +193,17 @@ Fälligkeiten, Verjährung
 
 Steuern werden mit der Inverkehrsetzung des Fahrzeuges und Gebühren
 mit der sie auslösenden amtlichen Verrichtung fällig.
+
 2
 
 Für Fahrzeuge, die auf Jahresende nicht ausser Verkehr gesetzt werden,
 wird die Steuer am 1. Januar fällig.
+
 3
 
 Steuern und Gebühren sowie Rückerstattungsansprüche verjähren nach
 Ablauf von fünf Jahren.
+
 4
 
 Es werden keine Verzugszinsen berechnet.
@@ -208,17 +222,43 @@ Kontrollschilder
 
 1
 
-Kontrollschilder werden zu den Selbstkosten abgegeben; sie bleiben im Eigentum des Kantons.
+Kontrollschilder werden zu Selbstkosten abgegeben. Vorbehalten bleibt
+Art. 8a. *
+
 2
 
-Beschädigte oder unleserliche Schilder werden auf Kosten des Halters ersetzt.
+Beschädigte oder unleserliche Schilder werden auf Kosten des Halters
+ersetzt.
 
 3
 
 761.111
-Art. 9
 
 Ausserrhodische Gesetzessammlung
+
+3
+
+Der Fahrzeughalter hat keinen Anspruch auf ein bestimmtes Kontrollschild. *
+
+4
+
+Ein zurückgegebenes Kontrollschild wird mindestens ein Jahr freigehalten,
+sofern der frühere Inhaber nicht darauf verzichtet. *
+
+Art. 8a *
+
+Versteigerung von begehrenswerten Kontrollschildern
+
+1
+
+Das Strassenverkehrsamt kann Kontrollschilder für Motorwagen und Motorräder mit einer niedrigen oder besonderen Nummer dem Meistbietenden
+zuteilen.
+
+2
+
+Der Regierungsrat regelt die Einzelheiten der Versteigerung.
+
+Art. 9
 
 Prüfung von Motorfahrrädern
 
@@ -237,6 +277,7 @@ Rekurs
 
 Verfügungen des Strassenverkehrsamtes können mit Rekurs an das Departement Sicherheit und Justiz weitergezogen werden. *
 Art. 11
+
 1
 
 4
@@ -262,6 +303,10 @@ Beschluss
 26.11.2012
 26.11.2012
 26.11.2012
+23.02.2015
+23.02.2015
+23.02.2015
+23.02.2015
 
 Inkrafttreten
 01.01.1993
@@ -275,6 +320,10 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.12.2012
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
 
 Element
 Art. 3
@@ -288,6 +337,10 @@ Art. 1 Abs. 1
 Art. 1 Abs. 2
 Art. 2
 Art. 10 Abs. 1
+Art. 8 Abs. 1
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 8a
 
 Änderung
 totalrevidiert
@@ -301,6 +354,10 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 Lf. Nr. / Abl.
 402 / 1992, S. 561
@@ -314,6 +371,10 @@ Lf. Nr. / Abl.
 1249 / 2012, S. 1438
 1249 / 2012, S. 1438
 1249 / 2012, S. 1438
+1282 / 2015, S. 231
+1282 / 2015, S. 231
+1282 / 2015, S. 231
+1282 / 2015, S. 231
 
 5
 
@@ -332,6 +393,10 @@ Art. 3
 Art. 3
 Art. 3
 Art. 4
+Art. 8 Abs. 1
+Art. 8 Abs. 3
+Art. 8 Abs. 4
+Art. 8a
 Art. 10
 Art. 10 Abs. 1
 
@@ -347,6 +412,10 @@ Beschluss
 04.09.1995
 15.09.1997
 15.09.1997
+23.02.2015
+23.02.2015
+23.02.2015
+23.02.2015
 24.10.1994
 26.11.2012
 
@@ -360,6 +429,10 @@ Inkrafttreten
 01.01.1996
 01.01.1998
 01.01.1998
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
 01.01.1995
 01.12.2012
 
@@ -373,6 +446,10 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
 totalrevidiert
 geändert
 
@@ -386,5 +463,9 @@ Lf. Nr. / Abl.
 568 / 1995, S. 757
 649 / 1997, S. 737
 649 / 1997, S. 737
+1282 / 2015, S. 231
+1282 / 2015, S. 231
+1282 / 2015, S. 231
+1282 / 2015, S. 231
 529 / 1994, S. 887
 1249 / 2012, S. 1438
