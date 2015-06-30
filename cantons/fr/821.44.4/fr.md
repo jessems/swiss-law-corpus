@@ -3,75 +3,86 @@ jurisdiction: "FR"
 number: "821.44.4"
 title: "Gesetz über den Fonds für die Bekämpfung der Drogenabhängigkeit"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/21130/fr"
+version: "2015-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/821.44.4/versions/7215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4820"
-format: "pdf"
+format: "lexwork"
 ---
 
 821.44.4
-Loi
-du 13 février 1996
 
-instituant un fonds pour la lutte contre les toxicomanies
+Loi instituant un fonds pour la lutte contre les toxicomanies
+
+du 13.02.1996 (version entrée en vigueur le 01.07.2015)
 
 Le Grand Conseil du canton de Fribourg
-Vu l’article 16 de la loi du 25 novembre 1994 sur les finances de l’Etat ;
-Vu le message du Conseil d’Etat du 4 janvier 1996 ;
+
+Vu l'article 16 de la loi du 25 novembre 1994 sur les finances de l'Etat;
+
+Vu le message du Conseil d'Etat du 4 janvier 1996;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-Art. 1
-Objet
-1 Il est institué un fonds destiné à la lutte contre les toxicomanies (ci-après :
-le fonds).
-2 Le fonds est alimenté par les valeurs patrimoniales confisquées et par le
-produit des créances compensatrices fixées par le juge pénal en cas de trafic
-illicite de stupéfiants.
-3 La restitution, au lésé ou à des tiers, des valeurs confisquées ou des
-créances compensatrices demeure réservée.
-4 Le partage, entre le canton, la Confédération et les Etats étrangers, des
-objets et valeurs patrimoniales confisqués et des créances compensatrices
-est régi par la législation spéciale.
-Art. 2
+Décrète:
 
-Utilisation des montants disponibles
+###### Art. 1 Objet
 
-Le fonds a pour but de renforcer le financement, dans la mesure des
-montants disponibles,
-a) de l’information et des mesures de prévention en matière de
-toxicomanies, notamment à l’école ;
-b) des moyens policiers et judiciaires affectés à la lutte contre la drogue ;
-c) de la prise en charge médico-sociale des toxicomanes ;
-d) des programmes de production et d’activités alternatives dans les pays
-où l’on cultive et/ou transforme des plantes à drogues.
+<sup>1</sup> Il est institué un fonds destiné à la lutte contre les toxicomanies (ci-après: le fonds).
 
-1
+<sup>2</sup> Le fonds est alimenté par les valeurs patrimoniales confisquées et par le produit des créances compensatrices fixées par le juge pénal en cas de trafic illicite de stupéfiants.
 
-821.44.4
-Art. 3
+<sup>3</sup> La restitution, au lésé ou à des tiers, des valeurs confisquées ou des créances compensatrices demeure réservée.
 
-Gestion
+<sup>4</sup> Le partage, entre le canton, la Confédération et les Etats étrangers, des objets et valeurs patrimoniales confisqués et des créances compensatrices est régi par la législation spéciale.
 
-1 Le fonds est géré par l’Administration des finances pour le compte de la
+###### Art. 2 Utilisation des montants disponibles
 
-Direction en charge des relations avec le Pouvoir judiciaire 1),
-conformément aux dispositions de la loi sur les finances de l’Etat.
-2…
-1) Actuellement : Direction de la sécurité et de la justice.
+<sup>1</sup> Le fonds a pour but de renforcer le financement, dans la mesure des montants disponibles,
 
-Art. 4
-Affectation
-1 Le Conseil d’Etat décide de l’affectation des montants disponibles, après
-avoir pris l’avis de la Commission de promotion de la santé et de
-prévention.
-2 L’affectation des montants disponibles a lieu en principe chaque année.
-Le Conseil d’Etat peut cependant reporter sa décision si les sommes
-confisquées sont insuffisantes pour être affectées efficacement.
-Art. 5
-Exécution
-Le Conseil d’Etat est chargé de l’exécution de la présente loi dont il fixe
-l’entrée en vigueur. 1)
-1) Date d’entrée en vigueur : 1er janvier 1997 (ACE 10.6.1996).
+- a) de l'information et des mesures de prévention en matière de toxicomanies, notamment à l'école;
+- b) des moyens policiers et judiciaires affectés à la lutte contre la drogue;
+- c) de la prise en charge médico-sociale des toxicomanes;
+- d) des programmes de production et d'activités alternatives dans les pays où l'on cultive et/ou transforme des plantes à drogues.
 
-2
+###### Art. 3 Gestion
+
+<sup>1</sup> Le fonds est géré par l'Administration des finances pour le compte de la Direction en charge des relations avec le Pouvoir judiciaire[^1], conformément aux dispositions de la loi sur les finances de l'Etat.
+
+<sup>2 …</sup>
+
+###### Art. 4 Affectation
+
+<sup>1</sup> Le Conseil d'Etat décide de l'affectation des montants disponibles, sur la proposition de la Direction chargée des relations avec le Pouvoir judiciaire et après avoir pris l'avis de la ou des Directions concernées par la demande adressée au fonds. Il définit par voie d'ordonnance les dispositions d'exécution.
+
+<sup>2</sup> L'affectation des montants disponibles a lieu en principe chaque année. Le Conseil d'Etat peut cependant reporter sa décision si les sommes confisquées sont insuffisantes pour être affectées efficacement.
+
+###### Art. 5 Exécution
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi dont il fixe l'entrée en vigueur.[^2]
+
+BL/AGS 1996 f 91 / d 92
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 13.02.1996 | Acte | acte de base | 01.01.1997 | BL/AGS 1996 f 91 / d 92 |
+| 14.11.2002 | Art. 3 | modifié | 01.01.2003 | 2002_120 |
+| 12.10.2005 | Art. 1 | modifié | 01.01.2006 | 2005_104 |
+| 12.10.2005 | Art. 3 | modifié | 01.01.2006 | 2005_104 |
+| 08.05.2009 | Art. 4 | modifié | 01.04.2010 | 2009_051 |
+| 19.12.2014 | Art. 4 | modifié | 01.07.2015 | 2014_103 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 13.02.1996 | 01.01.1997 | BL/AGS 1996 f 91 / d 92 |
+| Art. 1 | modifié | 12.10.2005 | 01.01.2006 | 2005_104 |
+| Art. 3 | modifié | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | modifié | 12.10.2005 | 01.01.2006 | 2005_104 |
+| Art. 4 | modifié | 08.05.2009 | 01.04.2010 | 2009_051 |
+| Art. 4 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
+[^2]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 1997 (ACE 10.06.1996).
