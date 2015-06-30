@@ -4,8 +4,8 @@ sr: "915.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/827"
 title: "Ordinanza del 14 novembre 2007 concernente la consulenza agricola e in economia domestica rurale (Ordinanza sulla consulenza agricola)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/827/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-827-20080101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/827/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-827-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ in economia domestica rurale
 915.1
 
 (Ordinanza sulla consulenza agricola)
-del 14 novembre 2007 (Stato 1° gennaio 2008)
+del 14 novembre 2007 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 136 capoversi 4 e 5 e 177 capoverso 1 della legge del
@@ -46,8 +46,8 @@ di consulenza delle organizzazioni;
 
 d.
 
-l’aiuto finanziario della Confederazione ai gruppi di interesse o alle organizzazioni per le attività di consulenza finalizzate all’esame preliminare dei loro
-progetti comuni.
+l’aiuto finanziario della Confederazione ai gruppi di interesse o alle organizzazioni per le attività di consulenza finalizzate all’esame preliminare delle
+loro iniziative collettive di progetto2.
 
 Sezione 2: Obiettivi e compiti della consulenza
 Art. 2
@@ -57,16 +57,18 @@ Obiettivi della consulenza
 1 La consulenza sostiene le persone secondo l’articolo 136 capoverso 1 LAgr nei
 
 loro sforzi per:
-
 RU 2007 6215
 1
 RS 910.1
+2
+Nuova espr. giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1757).
 
 1
 
 915.1
 
-Agricoltura
+Formazione professionale e ricerche agrarie
 
 a.
 
@@ -154,13 +156,14 @@ introducono i consulenti alla loro professione, si occupano del loro perfezionam
 c.
 
 elaborano le informazioni e le conoscenze provenienti dalla ricerca, dalla
-prassi e dall’amministrazione pubblica come anche da mercati e organizzazioni, le riuniscono e le diffondono ulteriormente. Sviluppano, mettono a
-disposizione e vendono documentazioni e mezzi ausiliari;
+prassi e dall’amministrazione pubblica come anche da mercati e organizza-
 
-Ordinanza sulla consulenza agricola
+O sulla consulenza agricola
 
 915.1
 
+zioni, le riuniscono e le diffondono ulteriormente. Sviluppano, mettono a
+disposizione e vendono documentazioni e mezzi ausiliari;
 d.
 
 sostengono i servizi di consulenza e altre organizzazioni nel loro sviluppo
@@ -242,9 +245,10 @@ modo vincolante.
 3
 
 915.1
-Art. 7
 
-Agricoltura
+Formazione professionale e ricerche agrarie
+
+Art. 7
 
 Servizi di consulenza delle organizzazioni
 
@@ -299,51 +303,56 @@ il rendiconto.
 3 L’aiuto finanziario è calcolato in funzione delle prestazioni da fornire secondo gli
 
 articoli 4 e 5. È versato nell’anno in cui le prestazioni sono fornite. Nell’anno successivo, i beneficiari presentano all’UFAG un rapporto sulle prestazioni fornite.
-Art. 10
+Art. 103
 
-Aiuti finanziari per l’esame preliminare di progetti comuni
+Aiuti finanziari per l’esame preliminare di iniziative collettive
+di progetto
 
-1 Per l’attività di consulenza relativa all’esame preliminare di progetti comuni, per
+1 Per l’attività di consulenza relativa all’esame preliminare di iniziative collettive di
+progetto, le prestazioni sollecitate e l’aiuto finanziario per la fornitura delle prestazioni sono convenuti contrattualmente.
+2 Una volta concluso l’esame preliminare devono in particolare essere disponibili i
 
-ogni richiesta sono convenuti contrattualmente le prestazioni sollecitate e l’importo
-massimo. Una volta concluso l’esame preliminare devono in particolare essere
-disponibili i documenti seguenti:
-a.
+documenti seguenti:
+3
 
 4
+
+Nuovo testo giusta il n. I dell’O del 20 mag. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1757).
+
+O sulla consulenza agricola
+
+915.1
+
+a.
 
 un’analisi del contesto indicante le esigenze e i potenziali di sviluppo della
 regione come anche una stima del potenziale di creazione di valore aggiunto
 o dell’impatto ecologico;
 
-Ordinanza sulla consulenza agricola
-
 b.
-
-915.1
 
 un piano strategico o un piano di realizzazione indicante gli obiettivi del
 progetto, le misure previste, i promotori, le modalità di finanziamento come
 pure la redditività o l’utilità ecologica.
 
-2 L’aiuto
+3 L’aiuto finanziario per la fornitura delle prestazioni convenute contrattualmente
 
-finanziario ammonta al 50 per cento dei costi computabili, tuttavia a
-20 000 franchi al massimo.
+ammonta all’importo forfettario di 20 000 franchi.
 
 Sezione 5: Disposizioni finali
 Art. 11
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 26 novembre 20032 concernente la consulenza agricola è abrogata.
+L’ordinanza del 26 novembre 20034 concernente la consulenza agricola è abrogata.
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1°gennaio 2008.
 
-2
+4
 
 [RU 2003 4893, 2006 2497]
 
@@ -353,4 +362,4 @@ La presente ordinanza entra in vigore il 1°gennaio 2008.
 
 6
 
-Agricoltura
+Formazione professionale e ricerche agrarie
