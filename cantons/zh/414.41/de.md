@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2015-01-01"
-source: "https://zh.odat.ch/cc/414.41-087.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/414.41-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -40,7 +40,7 @@ beschliesst:
 
 ###### § 3 Auftrag
 
-<sup>1</sup> Die Pädagogische Hochschule bietet in Verbindung von Wissenschaft und Praxis Aus- und Weiterbildung an für Lehrkräfte der Volksschule, der Mittelschule und der Berufsschule. Sie betreibt anwendungsorientierte Forschung.[^6]
+<sup>1</sup> Die Pädagogische Hochschule bietet in Verbindung von Wissenschaft und Praxis Aus- und Weiterbildung an für Lehrkräfte der Volksschule und der Berufsfachschulen. Sie beteiligt sich an der Weiterbildung für die Lehrkräfte der Mittelschulen. Sie betreibt anwendungsorientierte Forschung.[^6]
 
 <sup>2</sup> Die Pädagogische Hochschule vermittelt fachliche, pädagogische, didaktische sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisziplinäres Wissen, kritische Urteilskraft, das Arbeiten im Team und die Entwicklung der Persönlichkeit.
 
@@ -127,7 +127,7 @@ Besteht ein Mangel an Lehrkräften der Volksschule, kann der Regierungsrat ein b
 
 ###### § 10 Praktika
 
-<sup>1</sup> Die schulpraktische Ausbildung für die Lehrkräfte der Volksschule erfolgt an den Schulen der Gemeinden, diejenige für die Lehrkräfte der Sekundarstufe II an Mittel- und Berufsschulen.
+<sup>1</sup> Die schulpraktische Ausbildung für die Lehrkräfte der Volksschule erfolgt an den Schulen der Gemeinden, diejenige für die Lehrkräfte der Sekundarstufe II an Mittel- und Berufsfachschulen.[^6]
 
 <sup>2</sup> Für Praktika, die als Lernvikariate absolviert werden, besteht kein Lohnanspruch.
 
@@ -189,15 +189,9 @@ Das Diplomstudium umfasst die Bildungsinhalte, welche für die Lehrtätigkeit an
 
 <sup>2</sup> Der Kanton kann mit anderen Kantonen oder Schulträgern Vereinbarungen über die gemeinsame Führung einer Heilpädagogischen Hochschule abschliessen.
 
-###### § 20 Lehrkräfte für die Sekundarstufe II
+###### § 20[^6] Lehrkräfte für die Sekundarstufe II
 
-<sup>1</sup> Die Pädagogische Hochschule vermittelt in Zusammenarbeit mit der Universität und anderen Hochschulen pädagogische und berufspraktische Kenntnisse zur Ausübung der Lehrtätigkeit an Mittel- und Berufsschulen.
-
-<sup>2</sup> Diese Ausbildung entspricht einem Vollzeitstudium von zwei Semestern. Sie gewährleistet die Eignungsbeurteilung.
-
-<sup>3</sup> Die berufspraktische Ausbildung findet in Zusammenarbeit mit den Mittel- und Berufsschulen statt.
-
-<sup>4</sup> Voraussetzung für die Zulassung zur Diplomprüfung ist in der Regel ein anerkanntes, abgeschlossenes Hochschulstudium.
+Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrkräfte der Mittelschulen nach § 5 a des Universitätsgesetzes vom 15. März 1998[^12].
 
 # 3. Teil: Weiterbildung
 
@@ -221,7 +215,7 @@ Die Pädagogische Hochschule kann Vorbereitungskurse für die Wiederaufnahme der
 
 ###### § 24 Übergangsbestimmung
 
-Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^12].
+Der Regierungsrat erlässt für die Einführung des Gesetzes eine Übergangsordnung[^13].
 
 ###### § 25 Aufhebung bisherigen Rechts
 
@@ -232,11 +226,12 @@ Das Lehrerbildungsgesetz vom 24. September 1978 wird aufgehoben.
 [^3]: ABl 1998, 1107.
 [^4]: Fassung gemäss Fachhochschulgesetz vom 2. April 2007 (OS 62, 189; ABl 2006, 268). In Kraft seit 1. August 2007 (OS 62, 271).
 [^5]: LS 414.11.
-[^6]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^6]: Fassung gemäss G vom 22. September 2014 (OS 70, 146; ABl 2014-04-25). In Kraft seit 1. Juli 2015.
 [^7]: Fassung gemäss G vom 4. November 2013 (OS 69, 288; ABl 2013-03-08). In Kraft seit 1. Januar 2015.
 [^8]: Eingefügt durch G vom 4. November 2013 (OS 69, 288; ABl 2013-03-08). In Kraft seit 1. Januar 2015.
 [^9]: LS 410.4.
 [^10]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
 [^11]: Aufgehoben durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
-[^12]: LS 414.415.
-[^13]: Eingefügt durch G vom 19. November 2001 (OS 57, 146; ABl 2001, 772). In Kraft seit 1. Juli 2002 (OS 57, 233).
+[^12]: LS 415.11.
+[^13]: LS 414.415.
+[^14]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
