@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150401-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. April 2015)
+vom 9. November 2001 (Stand am 1. Juli 2015)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -34,13 +34,9 @@ a.
 
 Pharmacopoea Europaea, 8. Ausgabe7 (Ph. Eur. 8), vom November 2012,
 Nachtrag 8.1 zur Pharmacopoea Europaea vom März 2013, Nachtrag 8.2
-zur Pharmacopoea Europaea vom Juni 2013, Nachtrag 8.3 zur Pharmacopoea Europaea vom November 2013 und Nachtrag 8.4 zur Pharmacopoea
-Europaea vom März 2014;
-
-b.
-
-Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11) vom März 2012 und
-Supplement 11.1 zur Pharmacopoea Helvetica vom Juni 2013.
+zur Pharmacopoea Europaea vom Juni 2013, Nachtrag 8.3 zur Pharmacopoea Europaea vom November 2013, Nachtrag 8.4 zur Pharmacopoea
+Europaea vom März 2014 und Nachtrag 8.5 zur Pharmacopoea Europaea
+vom Juni 2014;
 
 AS 2001 3008
 1
@@ -56,26 +52,27 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 28. Nov. 2014, in Kraft seit
-1. April 2015 (AS 2015 235).
+Fassung gemäss Ziff. I der V des Institutsrats vom 8. Mai 2015, in Kraft seit
+1. Juli 2015 (AS 2015 1591).
 7
-Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen, 3003 Bern,
-www.bundespublikationen.ch, zu den in der Gebührenverordnung Publikationen vom
-23. Nov. 2005 (SR 172.041.11) vorgesehenen Bedingungen bezogen werden. Bis zur
-Herausgabe der deutschen Fassung können einzelne Texte in deutscher Sprache als
-Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts
-(Swissmedic) bezogen werden.
-8
-Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
-BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.ch, zu den
-in der Gebührenverordnung Publikationen vorgesehenen Bedingungen bezogen werden.
+Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
+Die französische Originalausgabe kann beim Bundesamt für Bauten und Logistik (BBL),
+Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch, zu den in
+der Gebührenverordnung Publikationen vom 19. Nov. 2014 (GebV-Publ; SR 172.041.11)
+vorgesehenen Bedingungen bezogen werden. Bis zur Herausgabe der deutschen Fassung
+können einzelne Texte in deutscher Sprache als Druckfahne bei der Abteilung Pharmakopöe des Schweizerischen Heilmittelinstituts (Swissmedic) bezogen werden.
 
 1
 
 812.214.11
-Art. 1a9
+b.
 
 Heilmittel
+
+Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11) vom März 2012 und
+Supplement 11.1 zur Pharmacopoea Helvetica vom Juni 2013.
+
+Art. 1a9
 
 Anerkannte Arzneibücher
 
@@ -87,10 +84,15 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
+8
+
 9
 
 2
 
+Die Pharmacopoea Helvetica wird von der Swissmedic herausgegeben und kann beim
+BBL, Verkauf Bundespublikationen, 3003 Bern, www.bundespublikationen.admin.ch,
+zu den in der GebV-Publ vorgesehenen Bedingungen bezogen werden.
 Eingefügt durch Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 
