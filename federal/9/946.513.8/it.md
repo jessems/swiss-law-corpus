@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordinanza del 19 maggio 2010 concernente l'immissione in commercio di prodotti fabbricati conformemente a prescrizioni tecniche estere e la loro sorveglianza sul mercato (Ordinanza sull'immissione in commercio di prodotti conformi a prescrizioni tecniche estere, OIPPE)"
 short: "OIPPE"
 lang: "it"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140801-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ fabbricati conformemente a prescrizioni tecniche estere e
 la loro sorveglianza sul mercato
 (Ordinanza sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere, OIPPE)
-del 19 maggio 2010 (Stato 1° agosto 2014)
+del 19 maggio 2010 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 16a capoverso 2 lettera e, nonché 31 capoverso 1 della
@@ -56,9 +56,6 @@ Costituiscono deroghe al principio di cui all’articolo 16a capoverso 1 LOTC:
 a.
 
 i seguenti prodotti trattati con prodotti chimici o contenenti prodotti chimici:
-1. pitture e lacche al piombo nonché prodotti con esse trattati (all. 2.8
-dell’O del 18 mag. 20052 sulla riduzione dei rischi inerenti ai prodotti
-chimici, ORRPChim),
 
 RU 2010 2631
 1
@@ -70,16 +67,18 @@ RS 946.51
 
 Commercio con l’estero
 
-2.
+1.
 
+pitture e lacche al piombo nonché prodotti con esse trattati (all. 2.8
+dell’O del 18 mag. 20052 sulla riduzione dei rischi inerenti ai prodotti
+chimici, ORRPChim),
 pitture e lacche, sigillanti, prodotti tessili, materie plastiche e gomma
 che contengono cloroparaffine a catena breve vietate secondo l’allegato
 1.2 ORRPChim,
-sostanze e preparati pericolosi che non recano sull’etichetta l’indicazione del fabbricante secondo l’articolo 39 lettera b dell’ordinanza del
-18 maggio 20054 sui prodotti chimici (OPChim), i seguenti prodotti
-trattati con prodotti chimici o contenenti prodotti chimici secondo
-l’articolo 52 OPChim le cui schede di dati di sicurezza non contengono
-tutti i dati di cui all’articolo 53 capoverso 2 OPChim,
+sostanze e preparati pericolosi che non recano sull’etichetta l’indicazione del fabbricante secondo l’articolo 10 capoverso 3 lettera a
+dell’ordinanza del 5 giugno 20154 sui prodotti chimici (OPChim), nonché sostanze e preparati secondo l’articolo 19 OPChim le cui schede di
+dati di sicurezza non contengono tutti i dati di cui all’allegato 2 numero
+3.2 OPChim,
 sostanze stabili nell’aria nonché preparati e prodotti contenenti simili
 sostanze che non soddisfano le esigenze di cui agli allegati 1.5, 2.3, 2.9,
 2.10, 2.11 e 2.12 ORRPChim,
@@ -88,6 +87,7 @@ all’allegato 2.4 numero 1 e all’allegato 2.17 ORRPChim,
 detersivi e prodotti di pulizia che contengono fosfati o componenti difficilmente degradabili (complessanti) secondo l’allegato 2.1 numero 2
 capoverso 1 lettere a–d nonché l’allegato 2.2 numero 2 capoverso 1 lettere a e b ORRPChim;
 
+2.
 3.3
 
 4.
@@ -103,7 +103,6 @@ b.
 6
 7
 8
-9
 
 2
 
@@ -121,24 +120,23 @@ tabacco in combinato disposto con l’articolo 31 dell’ordinanza del
 14 ottobre 20098 sull’imposizione del tabacco,
 4. prodotti del tabacco e articoli per fumatori con succedanei del tabacco il
 cui imballaggio non reca le illustrazioni che completano le avvertenze
-secondo l’articolo 12 capoverso 5 dell’ordinanza del 27 ottobre 20049
-sul tabacco in combinato disposto con l’ordinanza del DFI del
 
 RS 814.81
-Nuovo testo giusta il n. 5 dell’all. all’O del 7 nov. 2012, in vigore dal 1° dic. 2012
-(RU 2012 6103).
+Nuovo testo giusta il n. 9 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici in vigore dal
+1° lug. 2015 (RU 2015 1903).
 RS 813.11
 RS 817.022.110
 RS 680.11
 RS 641.31
 RS 641.311
-RS 817.06
 
 O sull’immissione in commercio di prodotti conformi
 a prescrizioni tecniche estere
 
 946.513.8
 
+secondo l’articolo 12 capoverso 5 dell’ordinanza del 27 ottobre 20049
+sul tabacco in combinato disposto con l’ordinanza del DFI del
 10 dicembre 200710 concernente le avvertenze combinate sui prodotti
 del tabacco,
 5.11 ...
@@ -167,6 +165,7 @@ allevati secondo forme di tenuta non autorizzate in Svizzera e che sono
 privi di una dichiarazione secondo gli articoli 2, 3 e 5 ODAgr;
 c.
 
+9
 10
 11
 12
@@ -178,8 +177,8 @@ c.
 i seguenti altri prodotti:
 1. tessili che non soddisfano le esigenze in materia di infiammabilità e di
 combustibilità dei materiali tessili di cui agli articoli 16–20 dell’ordinanza del DFI del 23 novembre 200516 sugli oggetti che vengono a contatto con il corpo umano,
-2. infrastrutture ferroviarie e veicoli ferroviari non conformi alle prescrizioni tecniche svizzere rilevanti in materia di sicurezza previste dai
-seguenti atti normativi:
+
+RS 817.06
 RS 817.064
 Abrogato dal n. I dell’O del 16 nov. 2011, con effetto dal 1° gen. 2012 (RU 2011 5821).
 RS 916.51
@@ -194,9 +193,13 @@ RS 817.023.41
 
 Commercio con l’estero
 
-legge federale del 20 dicembre 195717 sulle ferrovie
-ordinanza del 23 novembre 198318 sulle ferrovie
-disposizioni d’esecuzione del 22 maggio 200619 dell’ordinanza
+2.
+
+infrastrutture ferroviarie e veicoli ferroviari non conformi alle prescrizioni tecniche svizzere rilevanti in materia di sicurezza previste dai
+seguenti atti normativi:
+– legge federale del 20 dicembre 195717 sulle ferrovie
+– ordinanza del 23 novembre 198318 sulle ferrovie
+– disposizioni d’esecuzione del 22 maggio 200619 dell’ordinanza
 sulle ferrovie, 6a revisione
 – legge del 24 giugno 190220 sugli impianti elettrici
 – ordinanza del 5 dicembre 199421 sulle installazioni elettriche delle
@@ -221,13 +224,6 @@ di calore
 – frigoriferi e congelatori elettrici con raccordo alla rete e relative
 combinazioni
 – asciugabiancheria domestiche elettriche con raccordo alla rete
-– lavasciugatrici domestiche combinate con raccordo alla rete
-– forni elettrici con raccordo alla rete
-– set top box complessi con raccordo alla rete
-–
-–
-–
-
 17
 18
 19
@@ -258,7 +254,13 @@ a prescrizioni tecniche estere
 946.513.8
 
 –
+–
+–
+–
 
+lavasciugatrici domestiche combinate con raccordo alla rete
+forni elettrici con raccordo alla rete
+set top box complessi con raccordo alla rete
 macchine da caffè elettriche per uso domestico con raccordo alla
 rete,
 6.26 legno e prodotti del legno soggetti all’ordinanza del 4 giugno 201027
@@ -292,6 +294,8 @@ Domanda di autorizzazione
 
 1 Possono presentare una domanda di autorizzazione secondo l’articolo 16c LOTC:
 
+a.
+
 26
 27
 28
@@ -300,15 +304,8 @@ Domanda di autorizzazione
 31
 32
 
-a.
-
 i cittadini svizzeri e stranieri che commerciano derrate alimentari alle quali
 si applica l’articolo 16a capoverso 1 LOTC;
-
-b.
-
-i produttori stranieri di derrate alimentari alle quali si applica l’articolo 16a
-capoverso 1 LOTC;
 
 Introdotto dall’art. 10 dell’O del 4 giu. 2010 sulla dichiarazione concernente il legno e
 i prodotti del legno, in vigore dal 1° ott. 2010 (RU 2010 2873).
@@ -328,6 +325,11 @@ con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il present
 946.513.8
 
 Commercio con l’estero
+
+b.
+
+i produttori stranieri di derrate alimentari alle quali si applica l’articolo 16a
+capoverso 1 LOTC;
 
 c.
 
@@ -389,7 +391,6 @@ Verifica della completezza
 
 conferma senza indugio e per scritto la ricezione della domanda e
 concede, se necessario, un termine supplementare adeguato per completarla. Fino
-alla presentazione dei complementi richiesti, il termine di cui all’articolo 16d capoverso 4 LOTC è sospeso.
 
 33
 
@@ -404,6 +405,7 @@ a prescrizioni tecniche estere
 
 946.513.8
 
+alla presentazione dei complementi richiesti, il termine di cui all’articolo 16d capoverso 4 LOTC è sospeso.
 3 Se le indicazioni necessarie non sono presentate entro il termine stabilito, l’USAV
 
 non entra nel merito della domanda.
@@ -455,19 +457,12 @@ Contenuto delle decisioni di portata generale
 1 Le decisioni di portata generale di cui all’articolo 16d capoverso 2 LOTC inclu-
 
 dono:
-
+a.
 34
 35
 36
 
-a.
-
 una descrizione che permetta di identificare la derrata alimentare;
-
-b.
-
-la menzione degli atti normativi esteri alle cui prescrizioni la derrata alimentare è conforme, con indicazione della relativa fonte ufficiale;
-
 RS 232.11
 RS 910.12
 RS 172.021
@@ -477,6 +472,10 @@ RS 172.021
 946.513.8
 
 Commercio con l’estero
+
+b.
+
+la menzione degli atti normativi esteri alle cui prescrizioni la derrata alimentare è conforme, con indicazione della relativa fonte ufficiale;
 
 c.
 
@@ -567,10 +566,7 @@ Emolumenti
 L’USAV percepisce un emolumento forfetario di 500 franchi per il trattamento di
 una domanda di autorizzazione.
 
-Sezione 4:
-
-Sorveglianza del mercato
-
+Sezione 4: Sorveglianza del mercato
 Art. 12
 
 Presentazione delle informazioni necessarie

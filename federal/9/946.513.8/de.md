@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Verordnung vom 19. Mai 2010 über das Inverkehrbringen von nach ausländischen technischen Vorschriften hergestellten Produkten und über deren Überwachung auf dem Markt (Verordnung über das Inverkehrbringen von Produkten nach ausländischen Vorschriften, VIPaV)"
 short: "VIPaV"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140801-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ technischen Vorschriften hergestellten Produkten und
 über deren Überwachung auf dem Markt
 (Verordnung über das Inverkehrbringen von Produkten
 nach ausländischen Vorschriften, VIPaV)
-vom 19. Mai 2010 (Stand am 1. August 2014)
+vom 19. Mai 2010 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16a Absatz 2 Buchstabe e und 31 Absatz 1
@@ -76,9 +76,9 @@ bleihaltige Anstrichfarben und Lacke sowie damit behandelte Produkte
 Anstrichfarben und Lacke, Dichtungsmassen, Textilien, Kunststoffe
 und Gummi, die verbotene kurzkettige Chlorparaffine nach Anhang 1.2
 ChemRRV enthalten,
-gefährliche Stoffe und Zubereitungen, die auf der Etikette keine Angabe zur Herstellerin nach Artikel 39 Buchstabe b der Chemikalienverordnung vom 18. Mai 20054 (ChemV) enthalten, sowie Stoffe und
-Zubereitungen nach Artikel 52 ChemV, die im Sicherheitsdatenblatt
-nicht alle Angaben nach Artikel 53 Absatz 2 ChemV enthalten,
+gefährliche Stoffe und Zubereitungen, die auf der Etikette keine Angabe zur Herstellerin nach Artikel 10 Absatz 3 Buchstabe a der Chemikalienverordnung vom 5. Juni 20154 (ChemV) enthalten, sowie Stoffe und
+Zubereitungen nach Artikel 19 ChemV, die im Sicherheitsdatenblatt
+nicht alle Angaben nach Anhang 2 Ziffer 3.2 ChemV enthalten,
 in der Luft stabile Stoffe sowie Zubereitungen und Produkte mit solchen Stoffen, welche die Anforderungen nach den Anhängen 1.5, 2.3,
 2.9, 2.10, 2.11 und 2.12 ChemRRV nicht erfüllen,
 Holz und Holzwerkstoffe, welche die Anforderungen nach Anhang 2.4
@@ -116,8 +116,8 @@ Importeurs nach Artikel 16 Absatz 1 Buchstaben a und b des Tabaksteuergesetzes v
 Tabaksteuerverordnung vom 14. Oktober 20098 versehen sind,
 
 SR 814.81
-Fassung gemäss Anhang Ziff. 5 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
-(AS 2012 6103).
+Fassung gemäss Anhang 6 Ziff. 9 der Chemikalienverordnung vom 5. Juni 2015, in Kraft
+seit 1. Juli 2015 (AS 2015 1903).
 SR 813.11
 SR 817.022.110
 SR 680.11
