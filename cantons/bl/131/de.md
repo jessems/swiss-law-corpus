@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "131"
 title: "Gesetz über die Organisation und die Geschäftsführung des Landrats"
 lang: "de"
-version: "2013-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/1016/show_as_json"
+version: "2015-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/131/versions/1823/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3217"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Geschäftsführung des Landrats
 
 (Landratsgesetz)
 
-Vom 21.11.1994 (Stand 01.01.2013)
+Vom 21.11.1994 (Stand 01.07.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -45,9 +45,9 @@ beschliesst[^2]:
 
 <sup>1</sup> Die Ratsmitglieder sind verpflichtet, an den Sitzungen des Landrats teilzunehmen.
 
-<sup>2</sup> Wer verhindert ist, entschuldigt sich vor Beginn der Sitzung bei der Landeskanzlei zuhanden des Ratspräsidenten oder der Ratspräsidentin.
+<sup>2</sup> Wer verhindert ist, entschuldigt sich vor Beginn der Sitzung bei der Landeskanzlei zuhanden des Landratspräsidiums. \*
 
-<sup>3</sup> Diese Bestimmungen gelten sinngemäss auch für die Sitzungen des Büros, der Ratskonferenz, der Kommissionen und der Fraktionen.
+<sup>3</sup> Diese Bestimmungen gelten sinngemäss auch für die Sitzungen der Geschäftsleitung, der Kommissionen und der Fraktionen. \*
 
 ###### § 5 Offenlegung der Interessenbindungen
 
@@ -70,7 +70,7 @@ beschliesst[^2]:
 
 <sup>3</sup> Dem Amtsgeheimnis unterstehen insbesondere:
 
-- a. Personendaten in Einbürgerungs- und Begnadigungsakten;
+- a. \* Personendaten in Begnadigungsakten;
 - b. Personendaten in Bewerbungsunterlagen für Wahlen, die vom Landrat vorzunehmen sind;
 - c. Personendaten in Petitionen und in anderen Eingaben;
 - d. vertraulich erklärte Kommissionsprotokolle.
@@ -102,13 +102,15 @@ beschliesst[^2]:
 
 <sup>1</sup> Jedes Ratsmitglied kann Einsicht nehmen in Akten, auf welche die Vorlagen des Regierungsrats an den Landrat Bezug nehmen.
 
+<sup>1<sup>bis</sup></sup> In Einbürgerungsakten kann Einsicht genommen werden im Rahmen der Bekanntgabe von Personendaten gemäss Eidgenössischem Einbürgerungsgesetz[^4]. \*
+
 <sup>2</sup> Vom Einsichtsrecht ausgeschlossen sind Akten, die dem Amtsgeheimnis unterstehen.
 
-<sup>3</sup> Bestehen über den Umfang des Akteneinsichtsrechts Meinungsverschiedenheiten, entscheidet das Büro nach Anhören des Regierungsrats.
+<sup>3</sup> Bestehen über den Umfang des Akteneinsichtsrechts Meinungsverschiedenheiten, entscheidet die Geschäftsleitung nach Anhören des Regierungsrats. \*
 
 ###### § 10 Auskunftsrecht
 
-<sup>1</sup> Jedes Ratsmitglied erhält zur Wahrnehmung seiner amtlichen Aufgaben Auskunft bei der Landeskanzlei, bei der Finanzkontrolle, beim Rechtsdienst des Regierungsrats und bei den Direktionen.
+<sup>1</sup> Jedes Ratsmitglied erhält zur Wahrnehmung seiner amtlichen Aufgaben Auskunft bei der Landeskanzlei, bei der Finanzkontrolle, beim Rechtsdienst von Regierungsrat und Landrat und bei den Direktionen. \*
 
 <sup>2</sup> Vom Auskunftsrecht ausgeschlossen sind:
 
@@ -127,66 +129,60 @@ beschliesst[^2]:
 
 <sup>1</sup> Die Organe des Landrats sind:
 
-- a. das Ratspräsidium,
-- b. das Vizepräsidium,
-- c. das Büro,
-- d. die Ratskonferenz,
-- e. die Kommissionen,
-- f. die Fraktionen.
+- a. \* das Landratspräsidium;
+- b. \* die 2 Vizepräsidien;
+- c. \* die Geschäftsleitung;
+- d. \* die Kommissionen;
+- e. \* die Fraktionen.
+- f. \* …
 
 ## 3.1 Die Leitungsorgane
 
-###### § 13 Ratspräsidium
+###### § 13 Landratspräsidium \*
 
-<sup>1</sup> Der Ratspräsident oder die Ratspräsidentin hat folgende Aufgaben:
+<sup>1</sup> Das Landratspräsidium hat folgende Aufgaben: \*
 
-- a. Vorbereitung der Traktandenliste nach Rücksprache mit dem Regierungsrat;
-- b. Leitung der Sitzungen des Landrats, des Büros und der Ratskonferenz;
-- c. Vertretung des Landrats nach aussen, insbesondere gegenüber dem Regierungsrat.
+- a. \* Vorbereitung der Traktandenliste nach Rücksprache mit dem Regierungsrat;
+- b. \* Leitung der Sitzungen des Landrats und der Geschäftsleitung;
+- c. \* Vertretung des Landrats nach aussen, insbesondere gegenüber dem Regierungsrat.
 
-<sup>2</sup> Der Landrat kann dem Ratspräsidenten oder der Ratspräsidentin weitere Aufgaben übertragen.
+<sup>2</sup> Der Landrat kann dem Landratspräsidium weitere Aufgaben übertragen. \*
 
-###### § 14 Vizepräsidium
+###### § 14 Vizepräsidien \*
 
-<sup>1</sup> Der Vizepräsident oder die Vizepräsidentin hat folgende Aufgaben:
+<sup>1</sup> Die Vizepräsidien haben folgende Aufgaben: \*
 
-- a. Stellvertretung des Ratspräsidenten oder der Ratspräsidentin bei Abwesenheit;
-- b. Unterstützung des Ratspräsidenten oder der Ratspräsidentin bei der Erfüllung der präsidialen Aufgaben.
+- a. \* Stellvertretung des Landratspräsidiums bei Abwesenheit. Das 1. Vizepräsidium, und, wenn dieses verhindert ist, das 2. Vizepräsidium, übernimmt die Leitung der Sitzungen des Landrats, stimmt mit und fällt bei Gleichheit der Stimmen den Stichentscheid;
+- b. \* Unterstützung des Landratspräsidiums bei der Erfüllung der präsidialen Aufgaben.
 
-<sup>2</sup> Der Landrat kann dem Vizepräsidenten oder der Vizepräsidentin weitere Aufgaben übertragen.
+<sup>2</sup> Der Landrat kann den Vizepräsidien weitere Aufgaben übertragen. \*
 
-###### § 15 Büro
+###### § 15 \* …
 
-<sup>1</sup> Das Büro besteht aus dem Ratspräsidenten oder der Ratspräsidentin, dem Vizepräsidenten oder der Vizepräsidentin sowie aus 5 Stimmenzählern und Stimmenzählerinnen.
+###### § 16 \* …
 
-<sup>2</sup> Der Landrat wählt die Stimmenzähler und Stimmenzählerinnen für die Dauer eines Amtsjahres.
+###### § 16a \* Geschäftsleitung
 
-<sup>3</sup> Das Büro hat folgende Aufgaben:
+<sup>1</sup> Die Geschäftsleitung des Landrats besteht aus dem Landratspräsidium, den Vizepräsidien sowie den Fraktionspräsidien.
 
-- a. es wählt den Präsidenten oder die Präsidentin und den Vizepräsidenten oder die Vizepräsidentin der Kommissionen, wobei die Fraktionen ein Vorschlagsrecht besitzen;
-- b. es wählt die Mitglieder der Spezialkommissionen, wobei die Fraktionen ein Vorschlagsrecht besitzen;
-- c. es entscheidet über die Rückweisung von Vorlagen und Vorstössen aus formellen Gründen;
-- d. es beschliesst über die inneren Angelegenheiten des Landrats;
-- e. es entwirft das Budget für Parlamentsaufwendungen und entscheidet über den Vollzug von bewilligten Ausgaben;
-- f. es berät die Verfahrenspostulate und stellt dem Landrat Antrag.
+<sup>2</sup> Die Fraktionspräsidien können sich in der Geschäftsleitung vertreten lassen.
 
-<sup>4</sup> Der Landrat kann dem Büro weitere Aufgaben übertragen.
+<sup>3</sup> Die Geschäftsleitung hat folgende Aufgaben:
 
-<sup>5</sup> Der Landschreiber oder die Landschreiberin nimmt mit beratender Stimme an den Sitzungen des Büros teil.
+- a. Sie wählt das Präsidium und das Vizepräsidium der Kommissionen, wobei die Fraktionen ein Vorschlagsrecht besitzen;
+- b. sie wählt die Mitglieder der Spezialkommissionen, wobei die Fraktionen ein Vorschlagsrecht besitzen;
+- c. sie wählt 5 Stimmenzähler und Stimmenzählerinnen, wobei die Fraktionen ein Vorschlagsrecht besitzen;
+- d. sie entscheidet über die Rückweisung von Vorlagen und Vorstössen aus formellen Gründen;
+- e. sie beschliesst über die inneren Angelegenheiten des Landrats;
+- f. sie entwirft das Budget für Parlamentsaufwendungen und entscheidet über den Vollzug von bewilligten Ausgaben;
+- g. sie berät die Verfahrenspostulate und stellt dem Landrat Antrag;
+- h. sie legt die Traktandenliste des Landrats fest;
+- i. sie berät das Vorgehen bei politisch schwierigen Fragen;
+- j. sie entscheidet über die Teilnahme der Gerichtspräsidien an den Landratssitzungen (§ 54 dieses Gesetzes).
 
-###### § 16 Ratskonferenz
+<sup>4</sup> Der Landrat kann der Geschäftsleitung weitere Aufgaben übertragen.
 
-<sup>1</sup> Die Ratskonferenz besteht aus den Mitgliedern des Büros und den Fraktionspräsidenten und Fraktionspräsidentinnen.
-
-<sup>2</sup> Die Ratskonferenz hat folgende Aufgaben:
-
-- a. sie legt die Traktandenliste des Landrats fest;
-- b. sie berät das Vorgehen bei politisch schwierigen Fragen;
-- c. sie entscheidet über die Teilnahme der Gerichtspräsidenten und Gerichtspräsidentinnen an den Landratssitzungen (§ 54 dieses Gesetzes).
-
-<sup>3</sup> Der Landrat kann der Ratskonferenz weitere Aufgaben übertragen.
-
-<sup>4</sup> Der Landschreiber oder die Landschreiberin nimmt mit beratender Stimme an den Sitzungen der Ratskonferenz teil.
+<sup>5</sup> Der Landschreiber oder die Landschreiberin nimmt mit beratender Stimme an den Sitzungen der Geschäftsleitung teil.
 
 ## 3.2 Kommissionen
 
@@ -194,11 +190,22 @@ beschliesst[^2]:
 
 <sup>1</sup> Der Landrat setzt ständige Kommissionen ein. Diese beraten die Geschäfte vor, erstatten Bericht und stellen Antrag.
 
+<sup>1<sup>bis</sup></sup> Ständige Kommissionen können Berichte zu Motionen und Postulaten abschliessend behandeln und Vorstösse abschreiben, wenn die entsprechenden Beschlüsse ohne Gegenstimme erfolgen. \*
+
 <sup>2</sup> Der Landrat bezeichnet die ständigen Kommissionen und legt ihre Aufgaben, die Mitgliederzahl sowie eventuelle Unvereinbarkeiten fest.
 
 <sup>3</sup> Die Aufgaben der Geschäftsprüfungskommission und der Finanzkommission richten sich nach den §§ 61 und 62 dieses Gesetzes.
 
 <sup>4</sup> Der Landrat wählt die Mitglieder der ständigen Kommissionen.
+
+<sup>5</sup> Der Regierungsrat informiert die ständigen Kommissionen über folgende bevorstehende Geschäfte: \*
+
+- a. Gesetzesvorlagen;
+- b. Staatsvertragsverhandlungen;
+- c. Finanzbeschlüsse über neue Ausgaben;
+- d. wesentliche Kostenüberschreitungen bei Verpflichtungskrediten;
+- e. Zusatz- und Nachtragskreditbegehren;
+- f. grundlegende Pläne der staatlichen Tätigkeiten.
 
 ###### § 18 Spezialkommissionen
 
@@ -214,7 +221,7 @@ beschliesst[^2]:
 
 <sup>1</sup> Die in der Sache zuständigen Mitglieder des Regierungsrats nehmen in der Regel an den Kommissionssitzungen teil. Ihnen steht das Antragsrecht zu.
 
-<sup>2</sup> Die Mitglieder des Regierungsrats können sich durch Sachverständige aus der Verwaltung begleiten oder durch diese im Einverständnis mit dem Kommissionspräsidenten oder der Kommissionspräsidentin vertreten lassen.
+<sup>2</sup> Die Mitglieder des Regierungsrats können sich durch Sachverständige aus der Verwaltung begleiten oder durch diese im Einverständnis mit dem Kommissionspräsidium vertreten lassen. \*
 
 <sup>3</sup> Die Kommissionen können beschliessen, auf die Teilnahme von Mitgliedern des Regierungsrats zu verzichten.
 
@@ -232,9 +239,9 @@ beschliesst[^2]:
 
 <sup>1</sup> Die Mitglieder des Regierungsrats haben den Kommissionen alle Auskünfte zu erteilen und die Akten herauszugeben, die sie für die Erfüllung ihrer Aufgaben benötigen.
 
-<sup>2</sup> Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidentinnen und Präsidenten des Kantonsgerichts. \*
+<sup>2</sup> Für Angelegenheiten im Bereich der Justizverwaltung obliegt diese Verpflichtung den Präsidien des Kantonsgerichts. \*
 
-<sup>3</sup> Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung oder zur Herausgabe von Akten, so entscheidet das Büro nach Anhören des Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung des Büros steht auch den einzelnen Kommissionsmitgliedern zu.
+<sup>3</sup> Bestehen Meinungsverschiedenheiten über die Pflicht zur Auskunftserteilung oder zur Herausgabe von Akten, so entscheidet die Geschäftsleitung nach Anhören des Regierungsrats beziehungsweise des zuständigen Gerichts. Die Anrufung der Geschäftsleitung steht auch den einzelnen Kommissionsmitgliedern zu. \*
 
 ###### § 22 Regeln für die Durchführung der Kommissionssitzungen
 
@@ -266,18 +273,20 @@ beschliesst[^2]:
 
 ###### § 26 Aufgaben
 
-<sup>1</sup> Die Fraktionen erörtern die Ratsgeschäfte und bereiten die Wahlen vor.
+<sup>1</sup> Die Fraktionen erörtern die Ratsgeschäfte, bereiten die Wahlen vor und unterbreiten Wahlvorschläge. \*
 
 ###### § 27 Vertretung
 
-<sup>1</sup> Die Fraktionen werden im Verhältnis zu ihrer Stärke entsprechend der Mandatsverteilung bei den Landratswahlen berücksichtigt:
+<sup>1</sup> Die Fraktionen werden im Verhältnis zu ihrer Stärke berücksichtigt: \*
 
-- a. bei der Wahl der Büromitglieder;
-- b. bei der Wahl des Präsidenten oder der Präsidentin, des Vizepräsidenten oder der Vizepräsidentin sowie der übrigen Mitglieder der Kommissionen.
+- a. \* bei der Wahl der Geschäftsleitungsmitglieder;
+- b. \* bei der Wahl der Präsidien, des Vizepräsidiums sowie der übrigen Mitglieder der Kommissionen.
 
 <sup>2</sup> Fraktionen, die aufgrund ihrer Mitgliederzahl keinen proportionalen Anspruch auf eine Vertretung in den einzelnen Kommissionen gemäss § 27 Absatz 1 hätten, erhalten insgesamt mindestens so viele Sitze in diesen Kommissionen, wie dies ihrem proportionalen Anspruch an der Summe aller Sitze dieser Kommissionen entspricht.
 
-<sup>3</sup> Der Turnus bei der Bestellung des Ratspräsidiums und des Vizepräsidiums richtet sich soweit wie möglich ebenfalls nach der Stärke der Fraktionen.
+<sup>2<sup>bis</sup></sup> Eine ausserordentliche Gesamterneuerung der Kommissionen kann für den Rest der Amtsdauer stattfinden, wenn der Landrat mit 2/3 der Stimmen zustimmt. \*
+
+<sup>3</sup> Der Turnus bei der Bestellung des Landratspräsidiums und der Vizepräsidien richtet sich so weit wie möglich nach der Stärke der Parteien entsprechend der Mandatsverteilung bei den Landratswahlen der letzten 16 Jahre. \*
 
 ###### § 28 Beiträge
 
@@ -292,7 +301,7 @@ beschliesst[^2]:
 <sup>1</sup> Ratsmitglieder, die keiner Fraktion angehören, können für die Beratung eines Geschäfts beigezogen werden:
 
 - a. in den Kommissionen auf Beschluss des Landrats oder einer Kommission und
-- b. im Büro auf dessen Beschluss.
+- b. \* in der Geschäftsleitung auf deren Beschluss.
 
 <sup>2</sup> Entspringt ein Geschäft ihrer Initiative, müssen sie beigezogen werden.
 
@@ -302,17 +311,17 @@ beschliesst[^2]:
 
 <sup>1</sup> Die Landeskanzlei steht dem Landrat und seinen Organen sowie den Ratsmitgliedern für Dienstleistungen zur Verfügung. Sie erfüllt insbesondere folgende Aufgaben:
 
-- a. sie wirkt mit bei der Planung und Organisation der Ratssitzungen;
-- b. sie führt die Kanzleigeschäfte und das Protokoll der Sitzungen des Landrats, des Büros, der Ratskonferenz und der Kommissionen;
+- a. \* Sie wirkt mit bei der Planung und Organisation der Ratssitzungen;
+- b. \* sie führt die Kanzleigeschäfte und das Protokoll der Sitzungen des Landrats, der Geschäftsleitung und der Kommissionen;
 - c. sie beschafft Dokumente für den Landrat und seine Kommissionen sowie für die Fraktionen und die Ratsmitglieder;
 - d. sie archiviert Dokumente für den Landrat und seine Kommissionen;
-- e. sie berät die Ratsmitglieder, insbesondere den Ratspräsidenten oder die Ratspräsidentin sowie die Kommissionspräsidenten und Kommissionspräsidentinnen, in fachlichen Belangen und in Verfahrensfragen.
+- e. \* sie berät die Ratsmitglieder, insbesondere das Landratspräsidium sowie die Kommissionspräsidien, in fachlichen Belangen und in Verfahrensfragen.
 
 <sup>2</sup> Der Landrat kann der Landeskanzlei weitere Aufgaben übertragen.
 
 ###### § 31 Rechtsdienst
 
-<sup>1</sup> Der Ratspräsident oder die Ratspräsidentin, das Büro, die Ratskonferenz und die Kommissionen können dem Rechtsdienst des Regierungsrats unter Mitteilung an den Regierungsrat unmittelbar Aufträge erteilen.
+<sup>1</sup> Das Landratspräsidium, die Geschäftsleitung und die Kommissionen können dem Rechtsdienst von Regierungsrat und Landrat unmittelbar Aufträge erteilen. \*
 
 <sup>2</sup> Der Rechtsdienst stellt dem Regierungsrat Kopien seiner Berichte zu.
 
@@ -322,7 +331,7 @@ beschliesst[^2]:
 
 ###### § 33 Aufträge an auswärtige Sachverständige
 
-<sup>1</sup> Das Büro und die Kommissionen können auswärtigen Sachverständigen selbständig Aufträge erteilen. Die Aufträge der Kommissionen bedürfen der Genehmigung durch das Büro.
+<sup>1</sup> Durch Beschluss der Gesamtkommission können die landrätlichen Kommissionen auswärtigen Sachverständigen selbständig Aufträge erteilen. Solche Aufträge bedürfen der Genehmigung durch die Geschäftsleitung. \*
 
 <sup>2</sup> Die mit der Auftragserteilung verbundenen Kosten gelten als endgültig bewilligt.
 
@@ -373,17 +382,17 @@ beschliesst[^2]:
 
 <sup>1</sup> Verfahrenspostulate sind selbständige Anträge von Ratsmitgliedern, Kommissionen und Fraktionen, die eine Änderung der Geschäftsordnung oder die Durchführung einer die inneren Angelegenheiten des Landrats betreffenden Massnahme bezwecken.
 
-<sup>2</sup> Der Landrat überweist Verfahrenspostulate an das Büro oder an eine Kommission. Das Büro oder die Kommission ist verpflichtet, dem Landrat innert 3 Monaten seit der Überweisung entweder die verlangte Vorlage zu unterbreiten oder Bericht zu erstatten.
+<sup>2</sup> Der Landrat überweist Verfahrenspostulate an die Geschäftsleitung oder an eine Kommission. Die Geschäftsleitung oder die Kommission ist verpflichtet, dem Landrat innert 3 Monaten seit der Überweisung entweder die verlangte Vorlage zu unterbreiten oder Bericht zu erstatten. \*
 
 ###### § 38 Interpellation
 
 <sup>1</sup> Interpellationen sind Anfragen von Ratsmitgliedern, Kommissionen oder Fraktionen, mit denen der Regierungsrat um Auskunft über grundsätzliche Fragen der kantonalen Politik ersucht wird.
 
-<sup>2</sup> Der Regierungsrat beantwortet die Interpellation in der Regel mündlich an einer der folgenden Landratssitzungen. Er kann die Antwort auch schriftlich erteilen.
+<sup>2</sup> Der Regierungsrat beantwortet die Interpellation schriftlich innerhalb von 3 Monaten. \*
 
 ###### § 39 Resolution
 
-<sup>1</sup> Resolutionsbegehren sind selbständige Anträge, die eine Meinungsäusserung des Landrats zu wichtigen Ereignissen bezwecken. Sie müssen von mindestens zwölf Ratsmitgliedern unterzeichnet sein.
+<sup>1</sup> Resolutionsbegehren sind selbständige Anträge, die eine Meinungsäusserung des Landrats zu wichtigen Ereignissen bezwecken. Sie müssen von mindestens 12 Ratsmitgliedern unterzeichnet sein.
 
 <sup>2</sup> Der Regierungsrat kann zum Resolutionsbegehren Stellung nehmen.
 
@@ -405,19 +414,19 @@ beschliesst[^2]:
 
 ###### § 42 Form
 
-<sup>1</sup> Der Regierungsrat, das Kantonsgericht, das Büro und die Kommissionen unterbreiten dem Landrat die Geschäfte in Form von Vorlagen oder Berichten. \*
+<sup>1</sup> Der Regierungsrat, das Kantonsgericht, die Geschäftsleitung und die Kommissionen unterbreiten dem Landrat die Geschäfte in Form von Vorlagen oder Berichten. \*
 
 <sup>2</sup> Die Vorlagen bestehen aus dem Antrag und dem ihn begründenden schriftlichen Bericht.
 
 ###### § 43 \* Rückzug
 
-<sup>1</sup> Der Regierungsrat und das Kantonsgericht können ihre Vorlagen, nachdem sie den Ratsmitgliedern zugestellt worden sind, nur mit Zustimmung des Büros zurückziehen.
+<sup>1</sup> Der Regierungsrat und das Kantonsgericht können ihre Vorlagen, nachdem sie den Ratsmitgliedern zugestellt worden sind, nur mit Zustimmung der Geschäftsleitung zurückziehen. \*
 
 ## 4.3 Regierungsplanung und Berichtswesen \*
 
 ###### § 44 Regierungsprogramm
 
-<sup>1</sup> Der Regierungsrat unterbreitet dem Landrat das Regierungsprogramm mit Finanzplan bis Ende Dezember des ersten Amtsjahres einer neuen Amtsperiode zur Genehmigung.
+<sup>1</sup> Der Regierungsrat unterbreitet dem Landrat das Regierungsprogramm mit Finanzplan bis Ende Dezember des 1. Amtsjahres einer neuen Amtsperiode zur Genehmigung.
 
 <sup>2</sup> Der Landrat berät das Regierungsprogramm. Er kann es:
 
@@ -437,7 +446,7 @@ beschliesst[^2]:
 
 <sup>1</sup> Der Regierungsrat unterbreitet dem Landrat für jedes Kalenderjahr seine Vorhaben und Ziele und berichtet dabei namentlich über beabsichtigte Gesetzgebungsarbeiten, Planungen und Vertragsverhandlungen.
 
-<sup>2</sup> Der Landrat nimmt vom Jahresprogramm Kenntnis ([§ 65 Absatz 3]] KV).
+<sup>2</sup> Der Landrat nimmt vom Jahresprogramm Kenntnis (§ 65 Absatz 3 KV).
 
 ###### § 46 Amtsbericht
 
@@ -449,26 +458,32 @@ beschliesst[^2]:
 
 <sup>4</sup> Der Amtsbericht über das letzte Jahr in der Amtsperiode gibt zusätzlich Auskunft über die Umsetzung des Regierungsprogramms und des Finanzplans. \*
 
+###### § 46a \* Beteiligungsbericht
+
+<sup>1</sup> Der Regierungsrat unterbreitet dem Landrat den Beteiligungsbericht für die Beteiligungen gemäss § 47a des Gesetzes vom 6. Juni 1983[^5] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) zur Kenntnis.
+
+<sup>2</sup> Der Beteiligungsbericht enthält die Eigentümerziele und deren Erreichung sowie die wichtigsten Fakten und Entwicklungen der Beteiligungen inklusive Mandatsvergütungen an die Kantonsvertreter.
+
 ## 4.4 Petitionen
 
 ###### § 47 Begriff
 
 <sup>1</sup> Als Petition wird die Eingabe von Behörden oder Privatpersonen an den Landrat behandelt, die bestimmte Begehren, Bitten, Anregungen oder Beanstandungen enthält und keine besondere Rechtsform aufweist.
 
-###### § 48 Weiterleitung oder Beantwortung von Petitionen durch die zuständige Kommission oder das Büro
+###### § 48 Weiterleitung oder Beantwortung von Petitionen durch die zuständige Kommission oder die Geschäftsleitung \*
 
-<sup>1</sup> Die zuständige Kommission (im folgenden: Kommission) oder das Büro kann Petitionen, deren Behandlung nicht in die Kompetenz des Landrates fällt, an die zuständige Behörde weiterleiten.
+<sup>1</sup> Die zuständige Kommission oder die Geschäftsleitung kann Petitionen, deren Behandlung nicht in die Kompetenz des Landrats fällt, an die zuständige Behörde weiterleiten. \*
 
-<sup>2</sup> Der Kommissionspräsident oder die Kommissionspräsidentin entscheidet im Sinne einer vorsorglichen Massnahme über den vorläufigen Strafantritt oder die vorläufige Strafentlassung:
+<sup>2</sup> Das Kommissionspräsidium entscheidet im Sinne einer vorsorglichen Massnahme über den vorläufigen Strafantritt oder die vorläufige Strafentlassung: \*
 
-- a. bei Gesuchen um teilweisen oder vollständigen Erlass einer unbedingten Freiheitsstrafe;
-- b. bei Gesuchen um Umwandlung einer unbedingten in eine bedingte Gefängnisstrafe.
+- a. \* bei Gesuchen um teilweisen oder vollständigen Erlass einer unbedingten Freiheitsstrafe;
+- b. \* bei Gesuchen um Umwandlung einer unbedingten in eine bedingte Gefängnisstrafe.
 
-<sup>3</sup> Die Kommission oder das Büro kann Petitionen mit offensichtlich abwegigem Inhalt abschliessend beantworten.
+<sup>3</sup> Die Kommission oder die Geschäftsleitung kann Petitionen mit offensichtlich abwegigem Inhalt abschliessend beantworten. \*
 
-<sup>4</sup> Die Kommission oder das Büro kann bestimmte Petitionen unter Benachrichtigung des Petenten oder der Petentin unmittelbar dem Ombudsman unterbreiten.
+<sup>4</sup> Die Kommission oder die Geschäftsleitung kann bestimmte Petitionen unter Benachrichtigung des Petenten oder der Petentin unmittelbar dem Ombudsman unterbreiten. \*
 
-<sup>5</sup> Die Kommission oder das Büro gibt dem Landrat von diesen Fällen (Absätze 1, 3 und 4) Kenntnis.
+<sup>5</sup> Die Kommission oder die Geschäftsleitung gibt dem Landrat von Fällen gemäss Absätzen 1, 3 und 4 Kenntnis. \*
 
 # 5 Sitzungen des Landrats
 
@@ -476,7 +491,7 @@ beschliesst[^2]:
 
 ###### § 49 Einberufung
 
-<sup>1</sup> Der Landrat versammelt sich zu ordentlichen Sitzungen auf eigenen Beschluss oder auf Beschluss des Büros.
+<sup>1</sup> Der Landrat versammelt sich zu ordentlichen Sitzungen auf eigenen Beschluss oder auf Beschluss der Geschäftsleitung. \*
 
 <sup>2</sup> Der Landrat tritt zu ausserordentlichen Sitzungen zusammen, wenn dies 30 Ratsmitglieder oder der Regierungsrat unter Angabe der zu behandelnden Geschäfte verlangen.
 
@@ -488,20 +503,20 @@ beschliesst[^2]:
 
 ###### § 51 Sanktionen gegenüber Ratsmitgliedern
 
-<sup>1</sup> Der Ratspräsident oder die Ratspräsidentin ermahnt Ratsmitglieder, welche die Beratungen stören oder auf andere Weise gegen dieses Gesetz oder die Geschäftsordnung verstossen.
+<sup>1</sup> Das Landratspräsidium ermahnt Ratsmitglieder, welche die Beratungen stören oder auf andere Weise gegen dieses Gesetz oder die Geschäftsordnung verstossen. \*
 
-<sup>2</sup> In schweren Fällen oder bei fortgesetzten Verstössen ist der Ratspräsident oder die Ratspräsidentin befugt:
+<sup>2</sup> In schweren Fällen oder bei fortgesetzten Verstössen ist das Landratspräsidium befugt: \*
 
-- a. dem Ratsmitglied einen Verweis zu erteilen;
+- a. \* dem Ratsmitglied einen Verweis zu erteilen;
 - b. das Ratsmitglied von der laufenden Landratssitzung auszuschliessen.
 
-<sup>3</sup> In wiederholten, schweren Fällen ist das Büro befugt, Ratsmitglieder von weiteren Landratssitzungen auszuschliessen.
+<sup>3</sup> In wiederholten, schweren Fällen ist die Geschäftsleitung befugt, Ratsmitglieder von weiteren Landratssitzungen auszuschliessen. \*
 
-<sup>4</sup> Diese Bestimmung gilt sinngemäss auch für die Sitzungen des Büros, der Ratskonferenz und der Kommissionen.
+<sup>4</sup> Diese Bestimmung gilt sinngemäss auch für die Sitzungen der Geschäftsleitung und der Kommissionen. \*
 
 ###### § 52 Teilnahme des Regierungsrats
 
-<sup>1</sup> Der Regierungsrat nimmt an den Sitzungen des Landrats von Amtes wegen teil. Regierungsräte und Regierungsrätinnen, die verhindert sind, entschuldigen sich vor Beginn der Sitzung beim Ratspräsidenten oder bei der Ratspräsidentin.
+<sup>1</sup> Der Regierungsrat nimmt an den Sitzungen des Landrats von Amtes wegen teil. Regierungsräte und Regierungsrätinnen, die verhindert sind, entschuldigen sich vor Beginn der Sitzung beim Landratspräsidium. \*
 
 <sup>2</sup> Die Mitglieder des Regierungsrats haben beratende Stimme und das Recht, Anträge zu stellen.
 
@@ -511,13 +526,13 @@ beschliesst[^2]:
 
 <sup>2</sup> Diese dürfen das Wort nur ergreifen, wenn es vom Regierungsrat beantragt und vom Landrat bewilligt wird.
 
-###### § 54 \* Teilnahme von Gerichtspräsidenten und Gerichtspräsidentinnen
+###### § 54 \* Teilnahme von Gerichtspräsidien \*
 
-<sup>1</sup> Der Präsident oder die Präsidentin des Kantonsgerichts nimmt von Amtes wegen an den Sitzungen des Landrates zum Voranschlag, zur Rechnung und zum Amtsbericht der Gerichte teil.
+<sup>1</sup> Das Präsidium des Kantonsgerichts nimmt von Amtes wegen an den Sitzungen des Landrats zum Voranschlag, zur Rechnung und zum Amtsbericht der Gerichte teil. \*
 
-<sup>2</sup> Die Ratskonferenz kann die Abteilungspräsidenten und -präsidentinnen des Kantonsgerichts für die Beratung von Justizgeschäften zu den Landratssitzungen beiziehen.
+<sup>2</sup> Die Geschäftsleitung kann die Abteilungspräsidien des Kantonsgerichts für die Beratung von Justizgeschäften zu den Landratssitzungen beiziehen. \*
 
-<sup>3</sup> Die Gerichtspräsidenten und -präsidentinnen haben beratende Stimme und das Recht, Anträge zu stellen.
+<sup>3</sup> Die Gerichtspräsidien haben beratende Stimme und das Recht, Anträge zu stellen. \*
 
 ###### § 55 Öffentlichkeit
 
@@ -527,11 +542,11 @@ beschliesst[^2]:
 
 <sup>3</sup> Den Zuhörern und Zuhörerinnen steht die Tribüne im Landratssaal offen.
 
-<sup>4</sup> Wer die Verhandlungen stört, kann nach vorheriger Ermahnung auf Anweisung des Ratspräsidenten oder der Ratspräsidentin von den Weibeln weggewiesen oder von der Polizei weggeführt werden.
+<sup>4</sup> Wer die Verhandlungen stört, kann nach vorheriger Ermahnung auf Anweisung des Landratspräsidiums von den Weibeln weggewiesen oder von der Polizei weggeführt werden. \*
 
 ###### § 56 Berichterstattung von Presse, Radio und Fernsehen
 
-<sup>1</sup> Die Vertreter und Vertreterinnen der Medien erhalten grundsätzlich jene Unterlagen, die auch den Ratsmitgliedern zugestellt werden. Das Büro regelt die Ausnahmen.
+<sup>1</sup> Die Vertreter und Vertreterinnen der Medien erhalten grundsätzlich jene Unterlagen, die auch den Ratsmitgliedern zugestellt werden. Die Geschäftsleitung regelt die Ausnahmen. \*
 
 <sup>2</sup> Bild- und Tonaufnahmen während der Landratssitzungen sind unter Vorbehalt von § 55 Absatz 2 dieses Gesetzes gestattet. Der Ratsbetrieb darf dadurch nicht gestört werden.
 
@@ -539,22 +554,22 @@ beschliesst[^2]:
 
 ###### § 57 Abstimmungsregeln
 
-<sup>1</sup> Der Landrat stimmt offen ab. Mindestens zwölf Ratsmitglieder können schriftlich eine namentliche Abstimmung verlangen.
+<sup>1</sup> Der Landrat stimmt offen ab. Mindestens 12 Ratsmitglieder können schriftlich eine namentliche Abstimmung verlangen.
 
 <sup>2</sup> Sofern vom Gesetz nicht anders bestimmt, ist für die Berechnung des Mehrs das absolute Mehr der Stimmenden massgebend.
 
 ###### § 58 Wahlen
 
-<sup>1</sup> Wahlen erfolgen schriftlich und geheim, soweit nicht das Büro Wahlbehörde ist.
+<sup>1</sup> Wahlen erfolgen schriftlich und geheim, soweit nicht die Geschäftsleitung Wahlbehörde ist. \*
 
-<sup>2</sup> Entspricht die Zahl der Vorgeschlagenen der Zahl der zu Wählenden, so kann der Landrat Stille Wahl beschliessen. In diesem Fall erklärt der Ratspräsident oder die Ratspräsidentin die Vorgeschlagenen für gewählt.
+<sup>2</sup> Entspricht die Zahl der Vorgeschlagenen der Zahl der zu Wählenden, so kann der Landrat stille Wahl beschliessen. In diesem Fall erklärt das Landratspräsidium die Vorgeschlagenen für gewählt. \*
 
-<sup>3</sup> Stille Wahl ist ausgeschlossen bei der Bestellung des Ratspräsidiums und des Vizepräsidiums:
+<sup>3</sup> Stille Wahl ist ausgeschlossen bei der Bestellung: \*
 
-- a. des Landrats;
-- b. des Regierungsrats.
+- a. \* des Präsidiums und der Vizepräsidien des Landrats;
+- b. \* des Präsidiums und des Vizepräsidiums des Regierungsrates.
 
-<sup>4</sup> Für die Wahlen gilt im ersten Wahlgang das absolute Mehr der gültigen Stimmen und in jedem weiteren Wahlgang das relative Mehr.
+<sup>4</sup> Für die Wahlen gilt im 1. Wahlgang das absolute Mehr der gültigen Stimmen und in jedem weiteren Wahlgang das relative Mehr.
 
 # 6 Publikation
 
@@ -562,9 +577,9 @@ beschliesst[^2]:
 
 <sup>1</sup> In die chronologische Gesetzessammlung (GS) und in die systematische Gesetzessammlung (SGS) sind aufzunehmen:
 
-- a. die Verfassung und die Verfassungsänderungen,
-- b. die Gesetze und die Gesetzesänderungen,
-- c. die Staatsverträge und die Staatsvertragsänderungen,
+- a. die Verfassung und die Verfassungsänderungen;
+- b. die Gesetze und die Gesetzesänderungen;
+- c. die Staatsverträge und die Staatsvertragsänderungen;
 - d. die Dekrete und die Dekretsänderungen.
 
 <sup>2</sup> Folgende Beschlüsse des Landrates sind im kantonalen Amtsblatt zu publizieren:
@@ -585,18 +600,19 @@ beschliesst[^2]:
 <sup>1</sup> Organe der Oberaufsicht sind:
 
 - a. die Geschäftsprüfungskommission;
+- a<sup>bis</sup>. \* die Interparlamentarischen Geschäftsprüfungskommissionen;
 - b. die Finanzkommission;
 - c. andere Kommissionen, soweit ihnen der Landrat oberaufsichtsrechtliche Aufgaben überträgt;
 - d. die Parlamentarischen Untersuchungskommissionen.
 
-## 7.2 Geschäftsprüfungskommission, Finanzkommission und andere Kommissionen
+## 7.2 Geschäftsprüfungskommission, Interparlamentarische Geschäftsprüfungskommissionen, Finanzkommission und andere Kommissionen \*
 
 ###### § 61 Geschäftsprüfungskommission
 
 <sup>1</sup> Der Geschäftsprüfungskommission obliegen folgende Aufgaben:
 
-- a. \* sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie den Ombudsman und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht;
-- b. \* sie prüft den Amtsbericht im Rahmen des Jahresberichts des Regierungsrates sowie die Amtsberichte der kantonalen Gerichte und der selbständigen Verwaltungsbetriebe, erstattet dem Landrat Bericht und stellt ihm Antrag über die Genehmigung.
+- a. \* Sie kontrolliert die kantonale Verwaltung, die Gerichte unter Vorbehalt der Rechtsprechung, die selbständigen kantonalen und interkantonalen Verwaltungsbetriebe sowie den Ombudsman und die Aufsichtsstelle Datenschutz im Rahmen der parlamentarischen Oberaufsicht;
+- b. \* sie prüft den Amtsbericht im Rahmen des Jahresberichts des Regierungsrates sowie die Amtsberichte der kantonalen Gerichte und der selbständigen Verwaltungsbetriebe, erstattet dem Landrat Bericht und stellt ihm Antrag über die Genehmigung;
 - c. sie führt Untersuchungen durch und berichtet dem Landrat über ihre Feststellungen;
 - d. sie übt, in Absprache und Zusammenarbeit mit den ständigen Kommissionen, die Oberaufsicht über die Wirkungskontrolle im Bereich der kantonalen Gesetzgebung aus.
 
@@ -607,6 +623,19 @@ beschliesst[^2]:
 <sup>4</sup> Die Geschäftsprüfungskommission kann jederzeit von allen Behörden und Amtsstellen Auskünfte und Einsicht in die Akten verlangen.
 
 <sup>5</sup> Der Landrat legt die Mitgliederzahl in der Geschäftsordnung fest.
+
+###### § 61a \* Interparlamentarische Geschäftsprüfungskommissionen
+
+<sup>1</sup> Soweit in den Staatsverträgen nichts anders vorgesehen, haben die eingesetzten Interparlamentarischen Geschäftsprüfungskommissionen folgende Aufgaben:
+
+- a. Sie überprüfen den Vollzug der Staatsverträge und erstatten den Parlamenten Bericht;
+- b. sie prüfen Geschäftsbericht und Jahresrechnung der Interkantonalen Institutionen und nehmen den Revisionsbericht zur Kenntnis;
+- c. sie lassen sich von den Leitungs- und Aufsichtsorganen der interkantonalen Institutionen rechtzeitig und umfassend informieren;
+- d. sie können den Parlamenten Änderungen der Staatsverträge, die deren Genehmigung unterliegen, oder besondere oberaufsichtsrechtliche Massnahmen beantragen.
+
+<sup>2</sup> Jedes Parlament der Vereinbarungskantone kann den Interparlamentarischen Geschäftsprüfungskommissionen im Rahmen des Oberaufsichtsrechts weitere Aufgaben und Befugnisse übertragen.
+
+<sup>3</sup> Die Interparlamentarischen Geschäftsprüfungskommissionen können jederzeit Einsicht in die Akten nehmen und Auskünfte von Organen und Mitarbeitenden der interkantonalen Institutionen einholen.
 
 ###### § 62 Finanzkommission
 
@@ -620,9 +649,9 @@ beschliesst[^2]:
 
 <sup>2</sup> Die Finanzkommission überwacht den gesamten Finanzhaushalt, insbesondere:
 
-- a. den Vollzug der Ausgaben,
-- b. die Verwaltung des Staatsvermögens,
-- c. die Aufnahme der Staatsanleihen,
+- a. den Vollzug der Ausgaben;
+- b. die Verwaltung des Staatsvermögens;
+- c. die Aufnahme der Staatsanleihen;
 - d. die Liquiditätsplanung.
 
 <sup>3</sup> Der Landrat kann der Finanzkommission weitere Aufgaben übertragen.
@@ -662,9 +691,9 @@ beschliesst[^2]:
 
 <sup>2</sup> Die gleichen Rechte stehen auch:
 
-- a. den Mitgliedern des Regierungsrats zu, sofern es um Vorkommnisse innerhalb der kantonalen Verwaltung geht;
-- b. \* den Präsidenten und Präsidentinnen des Kantonsgerichts zu,, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
-- c. dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geht.
+- a. \* den Mitgliedern des Regierungsrats zu, sofern es um Vorkommnisse innerhalb der kantonalen Verwaltung geht;
+- b. \* den Präsidien des Kantonsgerichts zu, sofern es um Vorkommnisse innerhalb jener Bereiche der Justizverwaltung geht, die ihrer Aufsicht zugeordnet sind;
+- c. \* dem Ombudsman zu, sofern es um Vorkommnisse innerhalb seines Sekretariats geht;
 - d. \* der oder dem Datenschutzbeauftragten zu, sofern es um Vorkommnisse innerhalb der Aufsichtsstelle geht.
 
 <sup>3</sup> Die PUK kann die Anwesenheit bei Befragungen und die Akteneinsicht insoweit verweigern, als es zur Durchführung der Untersuchung sowie zur Wahrung überwiegender öffentlicher oder privater Interessen unerlässlich ist.
@@ -673,19 +702,19 @@ beschliesst[^2]:
 
 ###### § 66 Einvernahme von Zeugen und Zeuginnen
 
-<sup>1</sup> Für die Einvernahme von Zeugen und Zeuginnen gelten die Bestimmungen der Schweizerischen Strafprozessordnung (StPO[^4]) sinngemäss. \*
+<sup>1</sup> Für die Einvernahme von Zeugen und Zeuginnen gelten die Bestimmungen der Schweizerischen Strafprozessordnung (StPO[^6]) sinngemäss. \*
 
 <sup>2</sup> Behördemitglieder, Beamte, Beamtinnen und Angestellte können durch die zuständige Behörde von der Zeugnispflicht entbunden werden, wenn sie über Amtsgeheimnisse des Bundes auszusagen hätten, deren Bewahrung ihnen zur Pflicht gemacht worden ist.
 
 ###### § 67 \* Beizug von Sachverständigen und Durchführung des Augenscheins
 
-<sup>1</sup> Für Sachverständige und für die Durchführung des Augenscheins gelten die Bestimmungen der Schweizerischen Strafprozessordnung (StPO[^5]) sinngemäss.
+<sup>1</sup> Für Sachverständige und für die Durchführung des Augenscheins gelten die Bestimmungen der Schweizerischen Strafprozessordnung (StPO[^7]) sinngemäss.
 
 ###### § 68 Schweigepflicht
 
 <sup>1</sup> Solange die Untersuchung andauert, sind die Kommissionsmitglieder sowie die übrigen Teilnehmer und Teilnehmerinnen der Kommissionssitzungen und Befragungen nicht befugt, über die Verhandlungen und Befragungen oder die vorläufigen Erkenntnisse Aussagen zu machen.
 
-<sup>2</sup> Die Mitglieder des Regierungsrats können den Regierungsrat über die Kommissionssitzungen und die Befragungen informieren. Das selbe Informationsrecht steht den Mitgliedern des Kantonsgerichts gegenüber den Präsidenten und Präsidentinnen ihres Gerichts zu. \*
+<sup>2</sup> Die Mitglieder des Regierungsrats können den Regierungsrat über die Kommissionssitzungen und die Befragungen informieren. Dasselbe Informationsrecht steht den Mitgliedern des Kantonsgerichts gegenüber den Präsidien ihres Gerichts zu. \*
 
 # 8 Akteneinsichtsrecht für die Bevölkerung
 
@@ -693,7 +722,7 @@ beschliesst[^2]:
 
 <sup>1</sup> Das in § 55 Absatz 2 der Kantonsverfassung vorgesehene Akteneinsichtsrecht für die Öffentlichkeit besteht nicht für Akten, die gemäss § 9 dieses Gesetzes vom Einsichtsrecht ausgeschlossen sind sowie für Kommissionsprotokolle.
 
-<sup>2</sup> Das Büro entscheidet in Zweifelsfällen.
+<sup>2</sup> Die Geschäftsleitung entscheidet in Zweifelsfällen. \*
 
 # 9 Schlussbestimmungen
 
@@ -705,30 +734,30 @@ beschliesst[^2]:
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a. die Geschäftsordnung des Landrates vom 5. September 1977[^6],
-- b. das Dekret vom 16. Dezember 1976[^7] über die Entschädigungen an die Mitglieder des Landrates.
+- a. die Geschäftsordnung des Landrates vom 5. September 1977[^8],
+- b. das Dekret vom 16. Dezember 1976[^9] über die Entschädigungen an die Mitglieder des Landrates.
 
 ###### § 71a Änderung des Gesetzes über die politischen Rechte
 
-<sup>1</sup> Das Gesetz vom 7. Dezember 1981[^8] über die politischen Rechte wird wie folgt geändert: ...[^9]
+<sup>1</sup> Das Gesetz vom 7. Dezember 1981[^10] über die politischen Rechte wird wie folgt geändert: ...[^11]
 
 ###### § 71b Änderung des Verwaltungsorganisationsgesetzes
 
-<sup>1</sup> Das Gesetz vom 6. Juni 1983[^10] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...[^11]
+<sup>1</sup> Das Gesetz vom 6. Juni 1983[^12] über die Organisation des Regierungsrates und der kantonalen Verwaltung (Verwaltungsorganisationsgesetz) wird wie folgt geändert: ...[^13]
 
 ###### § 71c Änderung des EG StGB
 
-<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^12] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^13]
+<sup>1</sup> Das Gesetz vom 30. Oktober 1941[^14] betreffend die Einführung des Schweizerischen Strafgesetzbuches wird wie folgt geändert: ...[^15]
 
 ###### § 72 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1. Juli in Kraft[^14].
+<sup>1</sup> Dieses Gesetz tritt nach der Annahme durch das Volk am darauffolgenden 1. Juli in Kraft[^16].
 
 GS 32.58
 
 # Anhänge
 
-- [Anhang 1: Vademekum](https://bl.clex.ch/api/annex_document_dictionaries/577)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2700)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -767,56 +796,226 @@ GS 32.58
 | 10.02.2011 | 01.01.2013 | § 65 | Titel geändert | wg. GS 37.1165 |
 | 10.02.2011 | 01.01.2013 | § 65 Abs. 2, Bst. d. | eingefügt | wg. GS 37.1165 |
 | 03.11.2011 | 15.02.2012 | § 24 Abs. 2 | eingefügt | GS 37.819 |
+| 10.04.2014 | 01.07.2015 | § 4 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 4 Abs. 3 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 6 Abs. 3, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 9 Abs. 1<sup>bis</sup> | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 9 Abs. 3 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 10 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 12 Abs. 1, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 12 Abs. 1, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 12 Abs. 1, Bst. c. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 12 Abs. 1, Bst. d. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 12 Abs. 1, Bst. e. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 12 Abs. 1, Bst. f. | aufgehoben | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 13 | Titel geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 13 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 13 Abs. 1, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 13 Abs. 1, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 13 Abs. 1, Bst. c. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 13 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 14 | Titel geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 14 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 14 Abs. 1, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 14 Abs. 1, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 14 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 15 | aufgehoben | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 16 | aufgehoben | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 16a | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 17 Abs. 1<sup>bis</sup> | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 17 Abs. 5 | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 19 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 21 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 21 Abs. 3 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 26 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27 Abs. 1, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27 Abs. 1, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27 Abs. 2<sup>bis</sup> | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27 Abs. 3 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 29 Abs. 1, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 30 Abs. 1, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 30 Abs. 1, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 30 Abs. 1, Bst. e. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 31 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 33 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 37 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 38 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 42 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 43 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 46a | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 48 | Titel geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 48 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 48 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 48 Abs. 2, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 48 Abs. 2, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 48 Abs. 3 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 48 Abs. 4 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 48 Abs. 5 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 49 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 51 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 51 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 51 Abs. 2, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 51 Abs. 3 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 51 Abs. 4 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 52 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 54 | Titel geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 54 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 54 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 54 Abs. 3 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 55 Abs. 4 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 56 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 58 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 58 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 58 Abs. 3 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 58 Abs. 3, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 58 Abs. 3, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 60 Abs. 1, Bst. a<sup>bis</sup>. | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | Titel 7.2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 61 Abs. 1, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 61a | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 65 Abs. 2, Bst. a. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 65 Abs. 2, Bst. b. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 65 Abs. 2, Bst. c. | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 68 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 69 Abs. 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.099 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 21.11.1994 | 01.07.1995 | Erstfassung | GS 32.58 |
+| § 4 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 4 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 6 Abs. 3, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 7 | 05.02.1998 | 01.07.1998 | totalrevidiert | GS 33.207 |
+| § 9 Abs. 1<sup>bis</sup> | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| § 9 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 10 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 12 Abs. 1, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 12 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 12 Abs. 1, Bst. c. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 12 Abs. 1, Bst. d. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 12 Abs. 1, Bst. e. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 12 Abs. 1, Bst. f. | 10.04.2014 | 01.07.2015 | aufgehoben | GS 2014.099 |
+| § 13 | 10.04.2014 | 01.07.2015 | Titel geändert | GS 2014.099 |
+| § 13 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 13 Abs. 1, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 13 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 13 Abs. 1, Bst. c. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 13 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 14 | 10.04.2014 | 01.07.2015 | Titel geändert | GS 2014.099 |
+| § 14 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 14 Abs. 1, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 14 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 14 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 15 | 10.04.2014 | 01.07.2015 | aufgehoben | GS 2014.099 |
+| § 16 | 10.04.2014 | 01.07.2015 | aufgehoben | GS 2014.099 |
+| § 16a | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| § 17 Abs. 1<sup>bis</sup> | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| § 17 Abs. 5 | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| § 19 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 20 Abs. 1, Bst. a. | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
 | § 20 Abs. 1, Bst. c. | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
 | § 21 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
+| § 21 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 21 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 24 Abs. 2 | 03.11.2011 | 15.02.2012 | eingefügt | GS 37.819 |
+| § 26 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 27 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 27 Abs. 1, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 27 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 27 Abs. 2<sup>bis</sup> | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| § 27 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 29 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 30 Abs. 1, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 30 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 30 Abs. 1, Bst. e. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 31 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 32 | 10.12.2008 | 01.07.2009 | totalrevidiert | GS 36.1124 |
+| § 33 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 34 Abs. 3 | 20.09.2001 | 01.01.2002 | geändert | GS 34.328 |
 | § 35 Abs. 3 | 20.09.2001 | 01.01.2002 | geändert | GS 34.328 |
 | § 36 Abs. 1 | 07.02.2002 | 01.07.2002 | geändert | GS 34.514 |
 | § 36 Abs. 1<sup>bis</sup> | 07.02.2002 | 01.07.2002 | eingefügt | GS 34.514 |
+| § 37 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 38 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 41 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
 | § 42 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
+| § 42 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 43 | 22.02.2001 | 01.04.2002 | totalrevidiert | GS 34.181 |
+| § 43 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | Titel 4.3 | 28.10.2010 | 01.07.2011 | geändert | GS 37.382 |
 | § 44 Abs. 3 | 28.10.2010 | 01.07.2011 | geändert | GS 37.382 |
 | § 44 Abs. 4 | 28.10.2010 | 01.07.2011 | eingefügt | GS 37.382 |
 | § 46 Abs. 3 | 28.10.2010 | 01.07.2011 | eingefügt | GS 37.382 |
 | § 46 Abs. 4 | 28.10.2010 | 01.07.2011 | eingefügt | GS 37.382 |
+| § 46a | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| § 48 | 10.04.2014 | 01.07.2015 | Titel geändert | GS 2014.099 |
+| § 48 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 48 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 48 Abs. 2, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 48 Abs. 2, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 48 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 48 Abs. 4 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 48 Abs. 5 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 49 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 51 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 51 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 51 Abs. 2, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 51 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 51 Abs. 4 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 52 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 54 | 22.02.2001 | 01.04.2002 | totalrevidiert | GS 34.181 |
+| § 54 | 10.04.2014 | 01.07.2015 | Titel geändert | GS 2014.099 |
+| § 54 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 54 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 54 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 55 Abs. 4 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 56 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 58 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 58 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 58 Abs. 3 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 58 Abs. 3, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 58 Abs. 3, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 60 Abs. 1, Bst. a<sup>bis</sup>. | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| Titel 7.2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 61 Abs. 1, Bst. a. | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
 | § 61 Abs. 1, Bst. b. | 28.10.2010 | 01.07.2011 | geändert | GS 37.382 |
+| § 61 Abs. 1, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 61 Abs. 3 | 10.02.2011 | 01.01.2013 | geändert | wg. GS 37.1165 |
+| § 61a | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
 | § 62 Abs. 1, Bst. a. | 28.10.2010 | 01.07.2011 | geändert | GS 37.382 |
 | § 62 Abs. 1, Bst. b. | 28.10.2010 | 01.07.2011 | geändert | GS 37.382 |
 | § 64 Abs. 1 | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
 | § 64 Abs. 2, Bst. b. | 10.02.2011 | 01.01.2013 | geändert | GS 37.1165 |
 | § 65 | 10.02.2011 | 01.01.2013 | Titel geändert | wg. GS 37.1165 |
+| § 65 Abs. 2, Bst. a. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 65 Abs. 2, Bst. b. | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
+| § 65 Abs. 2, Bst. b. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 65 Abs. 2, Bst. c. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | § 65 Abs. 2, Bst. d. | 10.02.2011 | 01.01.2013 | eingefügt | wg. GS 37.1165 |
 | § 66 Abs. 1 | 12.03.2009 | 01.01.2011 | geändert | GS 37.95 |
 | § 67 | 12.03.2009 | 01.01.2011 | totalrevidiert | GS 37.95 |
 | § 68 Abs. 2 | 22.02.2001 | 01.04.2002 | geändert | GS 34.181 |
+| § 68 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 69 Abs. 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| Anhang 1 | 10.04.2014 | 01.07.2015 | Name und Inhalt geändert | GS 2014.099 |
 
 [^1]: GS 29.276, SGS 100
 [^2]: In der Volksabstimmung vom 12. März 1995 angenommen.
 [^3]: Aufgehoben durch das Schweizerische Bundesgericht am 28. April 1999 (GS 33.682), mit Wirkung ab 28. April 1999.
-[^4]: SR 312.0
-[^5]: SR 312.0
-[^6]: GS 26.498, SGS 131.1
-[^7]: GS 26.272, SGS 131.3
-[^8]: GS 27.820, SGS 120
-[^9]: GS 32.75
-[^10]: GS 28.436, SGS 140
+[^4]: SR 141.0, Art. 9
+[^5]: GS 28.436, SGS 140
+[^6]: SR 312.0
+[^7]: SR 312.0
+[^8]: GS 26.498, SGS 131.1
+[^9]: GS 26.272, SGS 131.3
+[^10]: GS 27.820, SGS 120
 [^11]: GS 32.75
-[^12]: GS 18.592, SGS 241
+[^12]: GS 28.436, SGS 140
 [^13]: GS 32.75
-[^14]: In Kraft seit 1. Juli 1995.
+[^14]: GS 18.592, SGS 241
+[^15]: GS 32.75
+[^16]: In Kraft seit 1. Juli 1995.
