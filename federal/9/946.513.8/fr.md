@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/350"
 title: "Ordonnance du 19 mai 2010 réglant la mise sur le marché de produits fabriqués selon des prescriptions techniques étrangères et la surveillance du marché de ceux-ci (Ordonnance sur la mise sur le marché de produits fabriqués selon des prescriptions étrangères, OPPEtr)"
 short: "OPPEtr"
 lang: "fr"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20140801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20140801-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/350/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-350-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ selon des prescriptions techniques étrangères
 et la surveillance du marché de ceux-ci
 (Ordonnance sur la mise sur le marché de produits fabriqués selon
 des prescriptions étrangères, OPPEtr)
-du 19 mai 2010 (Etat le 1er août 2014)
+du 19 mai 2010 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 16a, al. 2, let. e, et 31, al. 1, de la loi fédérale du 6 octobre 1995
@@ -80,10 +80,11 @@ la réduction des risques liés aux produits chimiques, ORRChim2),
 les peintures et les vernis, les mastics, les textiles, les matières plastiques et les caoutchoucs contenant des paraffines chlorées à chaînes
 courtes interdites conformément à l’annexe 1.2 ORRChim,
 les substances et les préparations dangereuses dont l’étiquette ne fait
-pas mention du fabricant conformément à l’art. 39, let. b, de l’ordonnance du 18 mai 2005 sur les produits chimiques (OChim)4, de même
-que les substances et les préparations visées à l’art. 52 OChim dont la
-fiche de données de sécurité n’est pas conforme à l’art. 53, al. 2,
-OChim,
+pas mention du fabricant conformément à l’art. 10, al. 3, let. a, de
+l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)4, de
+même que les substances et les préparations visées à l’art. 19 OChim
+dont la fiche de données de sécurité n’est pas conforme à l’annexe 2,
+ch. 3.2, OChim,
 les substances stables dans l’air ainsi que les préparations et les produits
 contenant de telles substances qui ne satisfont pas aux exigences énoncées aux annexes 1.5, 2.3, 2.9, 2.10, 2.11 et 2.12 ORRChim,
 le bois et les matériaux en bois qui ne satisfont pas aux exigences énoncées aux annexes 2.4, ch. 1, et 2.17 ORRChim,
@@ -127,8 +128,8 @@ francs suisses, ni la raison sociale ou le numéro de revers du fabricant
 en Suisse ou de l’importateur,
 
 RS 814.81
-Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 7 nov. 2012, en vigueur depuis le
-1er déc. 2012 (RO 2012 6103).
+Nouvelle teneur selon le ch. 9 de l’annexe 6 à l’O du 5 juin 2015 sur les produits
+chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 RS 813.11
 RS 817.022.110
 RS 680.11
@@ -223,8 +224,8 @@ les chemins de fer, 6e révision19
 des chemins de fer21
 – les dispositions d’exécution des actes législatifs mentionnés au
 présent chiffre,
-3. les appareils suivants, dans la mesure où ils ne satisfont pas aux exigences prévues à l’annexe 4 de l’ordonnance du 16 décembre 1985 sur la
-protection de l’air (OPair)22:
+3. les appareils suivants, dans la mesure où ils ne satisfont pas aux exigences prévues à l’annexe 4 de l’ordonnance du 16 décembre 1985 sur
+la protection de l’air (OPair)22:
 – les brûleurs à air pulsé pour huile «extralégère» ou gaz jusqu’à
 350 kW
 – les chaudières équipées de brûleurs à air pulsé pour huile «extralégère» ou gaz jusqu’à 350 kW
@@ -289,7 +290,8 @@ a.
 31
 
 par le département compétent pour la prescription technique suisse pertinente, lorsque l’Union européenne (UE) édicte de nouvelles prescriptions
-harmonisées dans les domaines mentionnés à l’art. 2 ou qu’elle modifie celles en place;
+harmonisées dans les domaines mentionnés à l’art. 2 ou qu’elle modifie
+celles en place;
 
 Nouvelle teneur selon le ch. III de l’O du 25 juin 2014, en vigueur depuis le 1er août 2014
 (RO 2014 2193).
@@ -617,8 +619,9 @@ Forme et déroulement
 
 1 Les mesures contre les produits mis sur le marché en Suisse en vertu de l’art. 16a,
 
-al. 1, LETC sont prises sous la forme d’une décision de portée générale conformément aux art. 19, al. 7 et 20, al. 5, LETC. Si une mesure porte uniquement sur quelques exemplaires ou une série d’un produit, elle peut être prise sous la forme d’une
-décision individuelle.
+al. 1, LETC sont prises sous la forme d’une décision de portée générale conformément aux art. 19, al. 7 et 20, al. 5, LETC. Si une mesure porte uniquement sur
+quelques exemplaires ou une série d’un produit, elle peut être prise sous la forme
+d’une décision individuelle.
 2 Si un produit est mis sur le marché sur la base d’un traité international, la surveil-
 
 lance du marché s’effectue conformément à ce traité et, à titre subsidiaire, aux
@@ -781,7 +784,6 @@ Annexe
 (art. 18)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
 …46
 
 46
