@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 6 05.01"
 title: "Règlement sur la passation des marchés publics"
 lang: "fr"
-version: "2015-06-24"
-source: "https://www.lexfind.ch/tolv/173394/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/173396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31235"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 17 décembre 2007
 (Entrée en vigueur : 1 er janvier 2008)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l'accord intercantonal sur les marchés publics, du 25 novembre 1994; (7)
+vu l'accord intercantonal sur les marchés publics, du 25 novembre 1994;
 vu la loi autorisant le Conseil d’Etat à adhérer à l’accord intercantonal sur les marchés publics, du 12 juin 1997, (7)
 arrête :
 
@@ -340,7 +340,7 @@ f) fait l'objet, à la date du dépôt de l'offre ou en cours de procédure :
 2005,
 2° d'une sanction entrée en force prononcée en application de l'article 9, alinéa 2, lettre b, de la loi fédérale sur les mesures d'accompagnement applicables aux travailleurs
 détachés et aux contrôles des salaires minimaux prévus par les contrats-types de travail(9), du 8 octobre 1999, ou
-3° d'une mesure exécutoire prononcée en application de l'article 45, alinéa 2, de la loi sur l'inspection et les relations du travail, du 12 mars 2004. (2)
+3° d’une mesure exécutoire prononcée en application de l’article 45, alinéa 1, lettre a ou c, de la loi sur l’inspection et les relations du travail, du 12 mars 2004. (11)
 2 L'autorité adjudicatrice peut également écarter l'offre d'un soumissionnaire qui :
 a) n'est pas à jour dans le paiement de ses impôts;
 b) ne respecte pas les prescriptions concernant la santé et la sécurité au travail;
@@ -695,86 +695,76 @@ Liste des marchés de services soumis aux traités internationaux
 Classification centrale
 des produits (CPC)
 n° de référence
-1. Entretien au sens large (entretien, inspection, réparations)
-
-6112, 6122, 633, 886
-
+1.
 2.
+3.
+4.
 
-712 (sauf 71235), 7512,
-87304
-
+Entretien au sens large (entretien, inspection, réparations)
 Transports terrestres, y compris les transports d'argent et les services de courrier, à l'exclusion du trafic postal et du transport ferroviaire
-
-3. Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
-
-73 (sauf 7321)
-
-4. Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
-
-71235, 7321
+Transport aérien : transport de voyageurs et de marchandises, à l'exclusion des transports de courrier
+Transport de courrier par voie terrestre ou par avion (à l'exclusion du transport ferroviaire)
 
 5. Télécommunications (à l'exclusion des services de téléphonie vocale, de télex, de radiotéléphonie, de radiomessagerie et de télécommunication par
 satellite)
 
+6112, 6122, 633, 886
+712 (sauf 71235), 7512,
+87304
+73 (sauf 7321)
+71235, 7321
 752 (sauf 7524, 7525,
 7526)
 
 6. Services en matière d'assurance et services bancaires, à l'exclusion des services financiers relatifs à l'émission, à la vente, à l'achat ou au transfert de
 titres ou d'autres instruments financiers, ainsi que des services fournis par des banques centrales
 811, 812, 814
-7. Services informatiques et services connexes
+7.
 
-84
+8.
+9.
+10.
+11.
 
-8. Services comptables, d'audit et de tenue de livres
-
-862
-
-9. Etudes de marché et sondages
-
-864
-
-10. Conseil en gestion et services connexes
-
-865, 866*
-
-11. Architecture, aménagement urbain et architecture paysagère
-
-867
+Services informatiques et services connexes
+Services comptables, d'audit et de tenue de livres
+Etudes de marché et sondages
+Conseil en gestion et services connexes
+Architecture, aménagement urbain et architecture paysagère
 
 12. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais techniques et analyses
 concernant des projets de construction
+13.
 
-867
-
-13. Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
-
-867
+Travaux d'étude (adjudication de marchés identiques à plusieurs soumissionnaires en vue d'obtenir différentes propositions de solutions)
 
 14. Conseils et études techniques, services techniques intégrés, conseils afférents à caractère scientifique et technique, essais et analyses techniques
 pour autant qu'ils ne concernent pas des projets de construction
+15.
 
-867
-
-15. Publicité, information et relations publiques
-
-871
+Publicité, information et relations publiques
 
 16. Nettoyage de bâtiments et gestion de propriétés
+17.
+18.
 
+Edition et impression
+Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
+*à l'exclusion des services d'arbitrage et de conciliation
+
+84
+862
+864
+865, 866*
+867
+867
+867
+867
+871
 874, 82201
 à 82206
-
-17. Edition et impression
-
 88442
-
-18. Services d'enlèvement des ordures et d'élimination des eaux usées; services d'assainissement et services analogues
-
 94
-
-*à l'exclusion des services d'arbitrage et de conciliation
 
 RSG
 
@@ -815,8 +805,10 @@ Entrée en vigueur
 15.02.2014
 
 17.06.2015
+24.06.2015
 
 24.06.2015
+01.07.2015
 
 Modifications :
 1. n. : 42/1f
@@ -831,3 +823,4 @@ n.t. : 20/1, 20/3, 35/1
 9. n.t. : rectification selon 7C/1, B 2 05
 (42/1f 2°, 59/2)
 10. n.t. : 59
+11. n.t. : 42/1f 3°
