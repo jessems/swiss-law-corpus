@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordinanza del DEFR del 22 settembre 1997 sull'agricoltura biologica"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’agricoltura biologica
 
 910.181
 
-del 22 settembre 1997 (Stato 1° gennaio 2015)
+del 22 settembre 1997 (Stato 1° luglio 2015)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
 visti gli articoli 11 capoverso 2, 12 capoverso 2, 13 capoverso 3bis, 15 capoverso 2,
@@ -2698,8 +2698,8 @@ www.argencert.com
 38
 
 Nuovo testo giusta il n. I cpv. 2 dell’O del DEFR del 23 ott. 2013 (RU 2013 3885).
-Aggiornato dal n. II cpv. 2 dell’O del DEFR del 29 ott. 2014, in vigore dal 1° gen. 2015
-(RU 2014 3979).
+Aggiornato dal n. II cpv. 2 dell’O del DEFR del 29 ott. 2014 (RU 2014 3979) e dal n. I
+dell’O del DEFR del 20 mag. 2015, in vigore dal 1° lug. 2015 (RU 2015 1749).
 
 910.181
 
@@ -3414,12 +3414,11 @@ b.
 da un Paese riconosciuto in virtù del presente allegato.
 
 3. Norme di produzione:
-National Standard for organically grown plants and their products
+Law for the Regulation of Organic Produce, 5765-2005, and its relevant Regulations.
 4. Autorità competente:
 Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
 5. Enti di certificazione:
-Numero di
-codice
+Numero di codice
 
 Nome
 
@@ -3434,18 +3433,15 @@ Certification
 IQC Institute of Quality & Control
 Plant Protection and Inspection Services
 (PPIS)
-LAB-PATH Ltd.
 
 www.skal.co.il
 www.agrior.co.il
 
 IL-ORG-003
 IL-ORG-004
-IL-ORG-005
 
 www.iqc.co.il
 www.ppis.moag.gov.il
-www.lab-path.co.il
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2018.
@@ -3464,13 +3460,22 @@ trasformati
 
 B
 
-46
-
-Limitazioni
-
 A eccezione degli animali e dei prodotti
 animali che recano o devono recare indicazioni concernenti la conversione
 all’agricoltura biologica.
+
+Prodotti agricoli trasformati destinati
+all’uso alimentare1
+
+C
+
+A eccezione dei prodotti animali che recano
+o devono recare indicazioni concernenti la
+conversione all’agricoltura biologica o dei
+
+46
+
+Limitazioni
 
 910.181
 
@@ -3482,25 +3487,14 @@ Codice
 
 Limitazioni
 
-Prodotti agricoli trasformati come
-materie prime o destinati all’uso
-alimentare1
-
-C
-
-A eccezione dei prodotti animali che recano
-o devono recare indicazioni concernenti la
-conversione all’agricoltura biologica o dei
 relativi prodotti trasformati.
-
 Materiale vegetativo di moltiplicazione
 e sementi per la coltura
+1
 
 E
 
-1
-
-Esclusi vino e lievito
+Escluso il lievito
 
 2. Provenienza:
 I prodotti delle categorie A, B ed E e i componenti della categoria C, ottenuti
@@ -3549,14 +3543,15 @@ www.biogro.co.nz
 NZ-BIO-002
 NZ-BIO-003
 
+6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 4.
+7. Data di scadenza dell’inclusione: 31 dicembre 2018.
+
 47
 
 910.181
 
 Promovimento dell’agricoltura in generale
 
-6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 4.
-7. Data di scadenza dell’inclusione: 31 dicembre 2018.
 Stati membri dell’UE
 1. Categorie di prodotti:
 Categorie di prodotti
@@ -3600,9 +3595,6 @@ E
 I prodotti delle categorie A ed E e i componenti delle categorie C e D, ottenuti
 secondo i metodi di produzione biologica, devono essere stati prodotti nell’UE o
 importati nell’UE:
-
-69
-
 a.
 
 dalla Svizzera;
@@ -3619,6 +3611,15 @@ un’autorità di controllo riconosciuti equivalenti dall’UE in virtù dell’
 con l’allegato IV del regolamento (CE) n. 1235/2008, e il riconoscimento
 deve valere per la categoria di prodotti interessata e per il campo d’applicazione geografico; o
 
+d.
+
+da un Paese terzo, se un Paese membro dell’UE ha autorizzato la commercializzazione del pertinente prodotto in virtù dell’articolo 19 del regolamento
+(CE) n. 1235/2008.
+
+3. Norme di produzione:
+Regolamento (CE) n. 834/2007 del Consiglio del 28 giugno 2007
+69
+
 Regolamento (CE) n. 834/2007 del Consiglio del 28 giu. 2007 relativo alla produzione
 biologica e all’etichettatura dei prodotti biologici e che abroga il regolamento (CEE)
 n. 2092/91, GU L 189 del 20 lug. 2007 pag. 1; modificato da ultimo dal regolamento (CE)
@@ -3633,13 +3634,6 @@ importazione di prodotti biologici dai paesi terzi, GU L 334 del 12 dic. 2008, p
 
 Agricoltura biologica. O del DEFR
 
-d.
-
-da un Paese terzo, se un Paese membro dell’UE ha autorizzato la commercializzazione del pertinente prodotto in virtù dell’articolo 19 del regolamento
-(CE) n. 1235/2008.
-
-3. Norme di produzione:
-Regolamento (CE) n. 834/2007 del Consiglio del 28 giugno 2007
 4. Autorità competente:
 European Commission, Agriculture Directorate-General, Unit H3
 5. Enti di certificazione:
@@ -3687,6 +3681,30 @@ de la production végétale selon le mode biologique.
 4. Autorità competente:
 Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
 l’Environnement), www.agriportail.tn
+5. Enti di certificazione:
+Numero di codice
+
+Nome
+
+Sito Internet
+
+TN-BIO-001
+TN-BIO-003
+TN-BIO-006
+
+Ecocert S.A. en Tunisie
+BCS
+Institut National de la Normalisation et de
+la Propriété Intellectuelle (INNORPI)
+Suolo e Salute
+
+www.ecocert.com
+www.bcs-oeko.com
+www.innorpi.tn
+
+TN-BIO-007
+
+www.suoloesalute.it
 
 49
 
@@ -3694,41 +3712,17 @@ l’Environnement), www.agriportail.tn
 
 Promovimento dell’agricoltura in generale
 
-5. Enti di certificazione:
-Numero di
-codice
+Numero di codice
 
 Nome
 
 Sito Internet
 
-TN-BIO-001
-TN-BIO-002
-TN-BIO-003
-TN-BIO-004
-TN-BIO-005
+TN-BIO-008
 
-Ecocert S.A. en Tunisie
-Istituto Mediterraneo di Certificazione IMC
-BCS
-Lacon
-Instituto per la certificazione etica e
-ambientale (ICEA)
-Institut National de la Normalisation et de
-la Propriété Intellectuelle (INNORPI)
-Suolo e Salute
+CCPB Srl
 
-www.ecocert.com
-www.imcert.it
-www.bcs-oeko.com
-www.lacon-institut.com
-www.icea.info
-
-TN-BIO-006
-TN-BIO-007
-
-www.innorpi.tn
-www.suoloesalute.it
+www.ccpb.it
 
 6. Enti che rilasciano il certificato di controllo: vedi il precedente numero 5.
 7. Data di scadenza dell’inclusione: 31 dicembre 2015.
@@ -4445,7 +4439,6 @@ Allegato 878
 Prodotti per la pulizia e la disinfezione dei locali di stabulazione
 e degli impianti che servono alla detenzione degli animali
 (p. es. attrezzature e utensili per le stalle)
-
 1. Prodotti autorizzati
 –
 
@@ -4515,6 +4508,7 @@ calce.
 2. Sono autorizzati inoltre
 
 78
+79
 
 60
 
@@ -4528,6 +4522,9 @@ prodotti per la pulizia e la disinfezione di utensili per la mungitura autorizza
 
 Introdotto dal n. II dell’O del DEFR del 23 ago. 2000 (RU 2000 2508). Aggiornato dal
 n. II cpv. 1 dell’O del DEFR del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5863).
+L’elenco dei principi attivi notificati è ottenibile contro pagamento presso l’Organo di
+notifica per i prodotti chimici, 3003 Berna, oppure può essere consultato gratuitamente
+all’indirizzo Internet www.cheminfo.ch
 
 910.181
 
@@ -4536,7 +4533,8 @@ Agricoltura biologica. O del DEFR
 Allegato 980
 (art. 16b cpv. 1 e 16e)
 
-Parte A: Certificato di controllo per l’importazione di prodotti
+Parte A:
+Certificato di controllo per l’importazione di prodotti
 dell’agricoltura biologica
 Confederazione Svizzera
 Certificato di controllo per l’importazione di prodotti dell’agricoltura biologica
@@ -4547,8 +4545,8 @@ d’origine emittente (nome e indirizzo)
 
 2. Importazione secondo:
 Ordinanza sull’agricoltura biologica, articolo
-□
 23 (Elenco dei Paesi)
+□
 Ordinanza sull’agricoltura biologica, articolo
 □
 24 (Autorizzazione particolare)
@@ -4581,17 +4579,12 @@ commerciale del prodotto
 
 13. Voce di tariffa
 
-79
-
 80
 
 14. Quantitativo
 dichiarato nell’unità
 appropriata (chilogrammi, litri, ecc.)
 
-L’elenco dei principi attivi notificati è ottenibile contro pagamento presso l’Organo di
-notifica per i prodotti chimici, 3003 Berna, oppure può essere consultato gratuitamente
-all’indirizzo Internet www.cheminfo.ch
 Introdotto dal n. II cpv. 3 dell’O del DEFR del 25 nov. 2002 (RU 2002 4292). Nuovo
 testo giusta il n. II cpv. 2 dell’O del DEFR del 9 nov. 2005 (RU 2005 5531). Aggiornato
 dall’art. 6 n. 1 dell’O del DEFR del 16 mag. 2007 sul controllo dell’importazione e del
@@ -4650,7 +4643,8 @@ Consiglio del 29 sett. 2008, GU L 264 del 3.10.2008, pag. 1.
 
 Agricoltura biologica. O del DEFR
 
-Parte B: Estratto del certificato di controllo
+Parte B:
+Estratto del certificato di controllo
 Confederazione Svizzera
 Estratto del certificato di controllo n. …
 1. Ente di certificazione o autorità che ha

@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des WBF
 
 910.181
 
-vom 22. September 1997 (Stand am 1. Januar 2015)
+vom 22. September 1997 (Stand am 1. Juli 2015)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 13 Absatz 3bis, 15 Absatz 2,
@@ -2594,8 +2594,8 @@ www.senasa.gov.ar
 36
 
 Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 23. Okt. 2013 (AS 2013 3885).
-Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014, in Kraft seit
-1. Jan. 2015 (AS 2014 3979).
+Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014 (AS 2014 3979) und
+Ziff. I der V des WBF vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1749).
 
 910.181
 
@@ -3056,7 +3056,7 @@ b.
 aus einem nach diesem Anhang anerkannten Land.
 
 3. Produktionsvorschrift:
-National Standard for organically grown plants and their products
+Law for the Regulation of Organic Produce, 5765-2005, and its relevant Regulations.
 4. Zuständige Behörde:
 Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
 5. Zertifizierungsstellen:
@@ -3075,18 +3075,15 @@ Certification
 IQC Institute of Quality & Control
 Plant Protection and Inspection Services
 (PPIS)
-LAB-PATH Ltd.
 
 www.skal.co.il
 www.agrior.co.il
 
 IL-ORG-003
 IL-ORG-004
-IL-ORG-005
 
 www.iqc.co.il
 www.ppis.moag.gov.il
-www.lab-path.co.il
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
@@ -3448,36 +3445,30 @@ Unverarbeitete pflanzliche Erzeugnisse
 
 A
 
-Lebende Tiere oder unverarbeitete
-tierische Erzeugnisse
+Lebende Tiere oder unverarbeitete tierische Erzeugnisse
 
 B
+
+Verarbeitete landwirtschaftliche Erzeug- C
+nisse, die zur Verwendung als Lebensmittel bestimmt sind1
+
+Vegetatives Vermehrungsmaterial und
+Saatgut für den Anbau
+1
+
+Einschränkungen
 
 Ausgenommen Tiere und tierische Erzeugnisse, die Hinweise auf die Umstellung auf
 die biologische Landwirtschaft tragen oder
 tragen sollen.
-
-Verarbeitete landwirtschaftliche
-Erzeugnisse, die zur Verwendung
-als Lebensmittel bestimmt sind1
-
-C
-
 Ausgenommen tierische Erzeugnisse, die
 Hinweise auf die Umstellung auf die
 biologische Landwirtschaft tragen oder
 tragen sollen, oder deren Verarbeitungsprodukte.
 
-Vegetatives Vermehrungsmaterial
-und Saatgut für den Anbau
-
 E
 
-1
-
-Einschränkungen
-
-Wein und Hefe nicht eingeschlossen
+Hefe nicht eingeschlossen
 
 2. Herkunft:
 Die Erzeugnisse, der Kategorien A, B und E und die aus biologischer Landwirtschaft stammenden Bestandteile der Kategorie C müssen in Neuseeland erzeugt oder
@@ -3500,13 +3491,13 @@ Grundlage der Garantien und Informationen, die von der zuständigen Behörde des
 Assurance Programme» gleichwertig anerkannt worden sind, wobei nur aus
 ökologischem Landbau stammende Zutaten eingeführt werden dürfen, die
 für in Neuseeland aufbereitete Erzeugnisse der Kategorie C bestimmt sind
+und deren Anteil an den Erzeugnissen landwirtschaftlichen Ursprungs
+höchstens 5 Prozent beträgt.
 
 910.181
 
 Biologische Landwirtschaft. V des WBF
 
-und deren Anteil an den Erzeugnissen landwirtschaftlichen Ursprungs
-höchstens 5 Prozent beträgt.
 3. Produktionsvorschrift:
 MPI Official Organic Assurance Programme Technical Rules for Organic Production
 4. Zuständige Behörde:
@@ -3572,16 +3563,15 @@ stammenden Bestandteile der Kategorie C müssen in Tunesien erzeugt worden sein.
 Loi No. 99-30 du 5 avril 1999, relative à l’agriculture biologique; Arrêté du ministre
 de l’agriculture du 28 février 2001, portant approbation du cahier des charges type
 de la production végétale selon le mode biologique.
-
+4. Zuständige Behörde:
+Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
+l’Environnement), www.agriportail.tn
 47
 
 910.181
 
 Förderung der Landwirtschaft im Allgemeinen
 
-4. Zuständige Behörde:
-Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
-l’Environnement), www.agriportail.tn
 5. Zertifizierungsstellen:
 Codenummer
 
@@ -3590,32 +3580,25 @@ Name
 Internetadresse
 
 TN-BIO-001
-TN-BIO-002
 TN-BIO-003
-TN-BIO-004
-TN-BIO-005
+TN-BIO-006
 
 Ecocert S.A. en Tunisie
-Istituto Mediterraneo di Certificazione IMC
 BCS
-Lacon
-Instituto per la certificazione etica e
-ambientale (ICEA)
-Institut National de la Normalisation et de
-la Propriété Intellectuelle (INNORPI)
+Institut National de la Normalisation et de la
+Propriété Intellectuelle (INNORPI)
 Suolo e Salute
+CCPB Srl
 
 www.ecocert.com
-www.imcert.it
 www.bcs-oeko.com
-www.lacon-institut.com
-www.icea.info
-
-TN-BIO-006
-TN-BIO-007
-
 www.innorpi.tn
+
+TN-BIO-007
+TN-BIO-008
+
 www.suoloesalute.it
+www.ccpb.it
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2015.
