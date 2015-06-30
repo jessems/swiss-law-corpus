@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "811.100"
 title: "Gesetz über öffentliche Ruhetage und Ladenöffnung"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/15191/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/15193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3594"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Ruhetage und Ladenöffnung: Gesetz
 811.100
 
 Gesetz über öffentliche Ruhetage und Ladenöffnung (RLG)
-Vom 29. Juni 2005 (Stand 1. Juli 2013)
+Vom 29. Juni 2005 (Stand 1. Juli 2015)
 Der Grosse Rat des Kantons Basel-Stadt,
 nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 04.1474.01 (9417) vom 14. Dezember 2004 sowie in den Bericht
@@ -82,12 +82,14 @@ c)
 Anlässe, Veranstaltungen und Betriebe, die der Gesundheit,
 der Erholung, dem Sport, der Kultur oder der Unterhaltung
 dienen – an hohen Feiertagen jedoch nur, wenn eine Beeinträchtigung der besonderen Feiertagsruhe für die Nachbarschaft oder die weitere Umgebung ausgeschlossen ist: von
-10.00 Uhr bis 24.00 Uhr.
+10.00 Uhr bis 24.00 Uhr;
+d) 4) Flohmärkte, an denen vorwiegend mit alten und gebrauchten
+Waren gehandelt wird: von 10.00 Uhr bis 18.00 Uhr einschliesslich Auf- und Abbau.
 2
 Wenn ein besonderer Bedarf vorliegt, kann das zuständige Departement im Rahmen einer Interessenabwägung mit den Zweckbestimmungen dieses Gesetzes zeitlich befristet weitere Ausnahmen bewilligen.
 1
 
-§ 4a. 4)
+§ 4a. 5)
 
 Weitere Ausnahmen: Bewilligungsfreie verkaufsoffene
 Sonntage
@@ -100,9 +102,10 @@ Das zuständige Departement legt die Daten nach Anhörung der Sozialpartner fest
 
 III. Ladenöffnungszeiten an Werktagen
 § 5.
-1
 
 Grundsatz
+
+1
 
 Die Verkaufslokale können an Werktagen wie folgt geöffnet bleiben:
 a)
@@ -114,22 +117,25 @@ c)
 an Heiligabend und Gründonnerstag von 06.00 Uhr bis 17.00
 Uhr.
 
+4)
+
+Eingefügt am 15. April 2015, wirksam seit 1. Juli 2015 (KB 18.04.2015)
+§ 4a eingefügt durch GRB vom 15. 5. 2013 (wirksam seit 1. 7. 2013; Geschäftsnr. 13.0434).
+
+5)
+
+2
+
+Ruhetage und Ladenöffnung: Gesetz
+
 § 6.
+
+811.100
 
 Ausnahmebewilligungen
 
 Wenn ein besonderer Bedarf vorliegt, kann das zuständige Departement im Rahmen einer Interessenabwägung mit den Zweckbestimmungen dieses Gesetzes zeitlich befristet Ausnahmen bewilligen, insbesondere für Messen und Märkte, die Fasnacht oder andere besondere Anlässe.
 1
-
-4)
-
-2
-
-§ 4a eingefügt durch GRB vom 15. 5. 2013 (wirksam seit 1. 7. 2013; Geschäftsnr. 13.0434).
-
-Ruhetage und Ladenöffnung: Gesetz
-
-811.100
 
 IV. Besondere Regelungen
 § 7.
@@ -175,26 +181,20 @@ entziehen oder die Erteilung weiterer Bewilligungen verweigern,
 wenn die gesetzlichen Vorschriften verletzt werden.
 1
 
+3
+
+811.100
 § 12.
+
+Arbeitszeit / Ruhetage / Ladenschlusszeiten
 
 Verzeigungen
 
 Verzeigungen wegen Zuwiderhandlungen gegen dieses Gesetz und
 seine Ausführungsbestimmungen erfolgen durch das zuständige Departement.
 2
-Das Strafverfahren richtet sich nach dem kantonalen Übertretungsstrafgesetz sowie der Strafprozessordnung 5).
+Das Strafverfahren richtet sich nach dem kantonalen Übertretungsstrafgesetz sowie der Strafprozessordnung 6).
 1
-
-5)
-
-§ 12 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO
-vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
-
-3
-
-811.100
-
-Arbeitszeit / Ruhetage / Ladenschlusszeiten
 
 VII. Schlussbestimmungen
 § 13.
@@ -202,10 +202,12 @@ Durch dieses Gesetz wird das Gesetz betreffend die öffentlichen Ruhetage sowie 
 1
 
 Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird mit Eintritt der Rechtskraft wirksam. 6)
+wird mit Eintritt der Rechtskraft wirksam. 7)
 
+§ 12 Abs. 2: Diese Ordnung ist aufgehoben. Massgebend sind jetzt die StPO
+vom 5. 10. 2007 (SR 312.0) und das EG StPO vom 13. 10. 2010 (SG 257.100).
+7)
+Wirksam seit 14. 8. 2005.
 6)
 
 4
-
-Wirksam seit 14. 8. 2005.
