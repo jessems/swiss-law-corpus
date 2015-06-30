@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "611.11"
 title: "Verordnung des Regierungsrates zum Gesetz über den Finanzhaushalt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/86402/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/86404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17573"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Regierungsrates zum Gesetz über den
 Finanzhaushalt
-vom 29. November 2011 (Stand 1. Januar 2012)
+vom 29. November 2011 (Stand 1. Juli 2015)
 
 1. Allgemeines und Grundsätze
 § 1
@@ -221,15 +221,17 @@ Controlling
 1 Die Departemente und die Staatskanzlei stellen in ihrem Verantwortungsbereich
 ein systematisches Controlling sicher. Auf Mitte und Ende Jahr ist dem Regierungs rat ein interner Gesamtcontrollingbericht zur Genehmigung vorzulegen.
 § 25
-Risikominimierung
-1 Die Departemente und die Staatskanzlei verlangen von allen Ämtern und Betrieben
-eine kontinuierliche Risikobeurteilung und erstatten dem Regierungsrat jeweils mit
-dem Controllingbericht per Ende Jahr darüber Bericht.
-2 Das Departement für Finanzen und Soziales erlässt für die Risikobeurteilung Richtlinien.
+Finanzielles Risikomanagement *
+1 Instrumente des finanziellen Risikomanagements sind insbesondere: *
+1. * Risikoportfolio und -landkarte;
+2. * Internes Kontrollsystem (IKS);
+3. * Controllingbericht.
+2 Das Departement definiert Richtlinien über die Organisation und die Umsetzung
+des Risikomanagements. Der Regierungsrat genehmigt die Richtlinien. *
 § 26
-Internes Kontrollsystem
-1 Die Departemente und die Staatskanzlei überprüfen jährlich die Angemessenheit
-der in ihrem Verantwortungsbereich eingesetzten internen Kontrollsysteme.
+Überprüfung *
+1 Die Ämter und Betriebe überprüfen jährlich die Angemessenheit und Effizienz der
+in ihrem Verantwortungsbereich eingesetzten Instrumente des Risikomanagements. *
 
 5
 
@@ -348,17 +350,57 @@ Finanzhaushalt - RRV (FHV)
 Änderungstabelle - Nach Paragraph
 Element
 Erlass
+§ 25
+§ 25 Abs. 1
+§ 25 Abs. 1, 1.
+§ 25 Abs. 1, 2.
+§ 25 Abs. 1, 3.
+§ 25 Abs. 2
+§ 26
+§ 26 Abs. 1
 
 Beschluss
 29.11.2011
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
+26.05.2015
 
 Inkrafttreten
 01.01.2012
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
+01.07.2015
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
 
 Amtsblatt
 ABl. 49/2011
+22/2015
+22/2015
+22/2015
+22/2015
+22/2015
+22/2015
+22/2015
+22/2015
 
 9
