@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.11"
 title: "Verordnung zum Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/75314/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/75316/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14983"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung zum Gesetz über die
 wirkungsorientierte
 Verwaltungsführung (WoV-VO)
-Vom 6. Juli 2004 (Stand 1. Januar 2012)
+Vom 6. Juli 2004 (Stand 1. Juli 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 82 des Gesetzes über die wirkungsorientierte Verwaltungsführung vom 3. September 20031)
@@ -103,19 +103,26 @@ Das Finanzdepartement bereitet den Integrierten Aufgaben- und Finanzplan zusamme
 § 10
 Budgetstruktur (§ 18 WoVG)
 1
-Das Finanzdepartement bereitet die Budgetstruktur zusammen mit den
-anderen Departementen vor.
+Das Finanzdepartement bereitet die Struktur der Globalbudgets zuhanden der Sachkommissionen (§ 88 quinquies Geschäftsreglement Kantonsrat1))
+sowie die Budgetstruktur zusammen mit den Departementen vor.*
 2
-Der Regierungsrat stellt rechtzeitig Antrag an den Kantonsrat.*
+Das für das Globalbudget zuständige Departement vertritt die Anträge
+vor der Sachkommission.*
 3
-Die Budgetstruktur gilt für die vier auf das Wahljahr folgenden Kalenderjahre.
+…*
+
+1)
+
+2
+
+BGS121.2.
+
+115.11
 § 11
 Mehrjährige Globalbudgets (§ 20 WoVG)
 1
 Der Regierungsrat beantragt dem Kantonsrat jedes Globalbudget, welches in eine neue Globalbudgetperiode startet, einzeln zum Beschluss.
 2
-
-115.11
 Die Botschaft enthält insbesondere folgende Angaben:
 a)*
 …
@@ -127,8 +134,6 @@ die Produkte je Produktgruppe und
 d)
 den Verpflichtungskredit oder die Ertragsüberschussvorgabe für die
 Globalbudgetperiode.
-2
-
 § 12
 Budgetierungsprozess (§ 22 WoVG)
 1
@@ -171,17 +176,17 @@ Der Staatsschreiber oder die Staatsschreiberin führt den Vorsitz.
 Jahresplan (§ 27 WoVG)
 1
 Die Ziele des Jahresplanes sind messbar und wirkungsorientiert zu definieren und mit den dafür notwendigen finanziellen Mitteln zu verknüpfen.
-2
-Der Jahresplan ist dem Regierungsrat zur Kenntnis zu bringen.
-3
-…*
-
 3
 
 115.11
+2
+
+Der Jahresplan ist dem Regierungsrat zur Kenntnis zu bringen.
+…*
+4
 Das erste Planjahr aus dem integrierten Aufgaben- und Finanzplan kann
 den Jahresplan ersetzen.*
-4
+3
 
 § 17
 
@@ -190,7 +195,8 @@ Führung des Departementes und ihm unterstellten Dienststellen
 1
 Der Departementsvorsteher oder die Departementsvorsteherin führt das
 Departement über Zielvereinbarungen. Soweit erforderlich verfügt er oder
-sie im Rahmen der Gesetzgebung über uneingeschränkte Weisungs-, Kontroll- und Selbsteintrittsrechte.
+sie im Rahmen der Gesetzgebung über uneingeschränkte Weisungs-,
+Kontroll- und Selbsteintrittsrechte.
 2
 Das Departementssekretariat unterstützt den Departementsvorsteher
 oder die Departementsvorsteherin in der Führung des Departements.
@@ -214,7 +220,8 @@ Die Spezialgesetzgebung bleibt vorbehalten.
 § 20
 Preisgestaltung gewerbliche Tätigkeit (§ 31 WoVG)
 1
-Die Grundlage für die verrechenbaren Kosten für gewerbliche Tätigkeiten bilden die in der Produktegruppenrechnung ausgewiesenen Kosten.
+Die Grundlage für die verrechenbaren Kosten für gewerbliche Tätigkeiten
+bilden die in der Produktegruppenrechnung ausgewiesenen Kosten.
 2
 Die Kosten der Produktegruppenrechnung enthalten
 a)
@@ -230,6 +237,10 @@ der Produktegruppenrechnung.
 Zur Erzielung marktgerechter Preise kann der Regierungsrat die Kosten
 der Produktegruppenrechnung um einen Zuschlag erhöhen. Er legt diesen
 Zuschlag mit der Bewilligung der gewerblichen Tätigkeit fest.
+
+4
+
+115.11
 § 21
 Aufträge an Dritte (§ 32 WoVG)
 1
@@ -239,9 +250,6 @@ a)
 Wirkungsziele und Resultate mess- und überprüfbar sind und evaluiert werden;
 b)
 die geforderte Qualität erreicht wird;
-4
-
-115.11
 c)
 der Rechtsschutz gewährleistet ist.
 2
@@ -287,15 +295,15 @@ Dem Finanzdepartement werden alle Geschäfte mit finanziellen Auswirkungen zum M
 1
 Das Finanzdepartement sorgt für ein zweckmässiges, gesetzeskonformes
 und revisionssicheres Rechnungswesen.
+5
+
+115.11
 § 28
 Rechnungsarten (§ 35 WoVG)
 1
 Die finanzwirtschaftliche Rechnung setzt sich zusammen aus der Erfolgsrechnung, der Investitionsrechnung, der Bilanz, der Geldflussrechnung und
 dem Anhang.*
-
-5
-
-115.11
+2
 Die betriebswirtschaftliche Rechnung basiert auf der Erfolgs- und der Investitionsrechnung. Die Erfolgsrechnung wird ergänzt mit den internen
 Verrechnungen sowie den Abgrenzungskosten.
 3
@@ -304,8 +312,6 @@ a)
 auf der Finanzseite über die Kosten, die Erlöse und den Saldo;
 b)
 auf der Leistungsseite über die Ziele, die Indikatoren und die Standards.
-2
-
 § 29
 Investitionsrechnung (§ 39 WoVG)
 1
@@ -313,8 +319,8 @@ Investitionsausgaben von mehr als 50'000 Franken für den gleichen Gegenstand si
 § 30
 Spezialfinanzierungen (§ 43 WoVG)
 1
-Verlustvorträge nach § 43 Absatz 3 WoVG sind durch zukünftige Ertragsüberschüsse der Spezialfinanzierungen in der Regel innert 3 Jahren nach
-der erstmaligen Bilanzierung abzutragen.
+Verlustvorträge nach § 43 Absatz 3 WoVG sind durch zukünftige Ertragsüberschüsse der Spezialfinanzierungen in der Regel innert 3 Jahren nach der
+erstmaligen Bilanzierung abzutragen.
 2
 Der Saldo von Aktiven und Passiven der Bilanz ergibt das Eigenkapital
 oder den Verlustvortrag der Spezialfinanzierung.*
@@ -326,8 +332,7 @@ oder den Verlustvortrag der Spezialfinanzierung.*
 1
 Der Regierungsrat beschliesst auf Antrag des Finanzdepartements die Beteiligungsstrategie und die Grundsätze der Public Corporate Governance.
 2
-Das Finanzdepartement berichtet jährlich über die Einhaltung der Vorgaben sowie über die Verpflichtungen des Kantons aus Gewährleistungen
-gegenüber Dritten und beantragt dem Regierungsrat allfällige Massnahmen.
+Das Finanzdepartement berichtet jährlich über die Einhaltung der Vorgaben sowie über die Verpflichtungen des Kantons aus Gewährleistungen gegenüber Dritten und beantragt dem Regierungsrat allfällige Massnahmen.
 § 33
 Bewertungsgrundsätze (§ 46 WoVG)
 1
@@ -376,12 +381,13 @@ vereinbarten jährlichen Leasingraten.
 Zuweisung von Verbesserungen gegenüber der Saldovorgabe in
 die Reserven und deren Verwendung (§ 58 WoVG)
 1
-Verbesserungen der Saldovorgaben nach § 58 Absatz 3 Buchstaben a)
-und b) WoVG gelten als zweckgebundene Globalbudgetreserven. Die
-Dienststellen haben die Zuweisung zu begründen.
+Verbesserungen der Saldovorgaben nach § 58 Absatz 3 Buchstaben a) und
+b) WoVG gelten als zweckgebundene Globalbudgetreserven. Die Dienststellen haben die Zuweisung zu begründen.
 2
 Die zweckgebundenen Globalbudgetreserven nach Absatz 1 dürfen nur
-für das ursprünglich vorgesehene Projekt oder die ursprünglich vorgesehenen Leistungen verwendet werden. Wird ganz oder teilweise auf das Projekt oder auf die Leistungserbringung verzichtet oder werden diese mit andern Mitteln finanziert, werden die nicht beanspruchten zweckgebundenen Reserven zugunsten der allgemeinen Staatsrechnung aufgelöst.
+für das ursprünglich vorgesehene Projekt oder die ursprünglich vorgesehenen Leistungen verwendet werden. Wird ganz oder teilweise auf das
+Projekt oder auf die Leistungserbringung verzichtet oder werden diese mit
+andern Mitteln finanziert, werden die nicht beanspruchten zweckgebundenen Reserven zugunsten der allgemeinen Staatsrechnung aufgelöst.
 3
 Die Verwendung der zweckgebundenen Globalbudgetreserven ist im
 Nachtragskreditverfahren nach § 59 Absatz 4 Buchstabe c) WoVG zu bewilligen.
@@ -411,8 +417,7 @@ Verpflichtungskreditkontrolle (§ 56 WoVG)
 1
 Wer über einen Verpflichtungskredit nach § 56 Abs.1 lit. a) WoVG verfügt, führt eine Verpflichtungskreditkontrolle.
 2
-Der Verpflichtungskredit ist brutto abzurechnen, sobald das Vorhaben
-abgeschlossen ist und die Beiträge Dritter eingegangen sind, das Vorhaben
+Der Verpflichtungskredit ist brutto abzurechnen, sobald das Vorhaben abgeschlossen ist und die Beiträge Dritter eingegangen sind, das Vorhaben
 aufgegeben oder innert 5 Jahren nach Beschluss des Kantonsrates keine
 Verpflichtungen eingegangen worden sind.
 3
@@ -454,8 +459,7 @@ Anlagen und Fremdmittelaufnahme
 1
 Das Finanzdepartement unterzeichnet Schuldverpflichtungen zur Aufnahme von mittel- und langfristigen Mitteln.
 2
-Das Amt für Finanzen plant die Tresorerie, beschafft die kurzfristigen
-Mittel zur Erhaltung der ständigen Zahlungsbereitschaft und sorgt für die
+Das Amt für Finanzen plant die Tresorerie, beschafft die kurzfristigen Mittel zur Erhaltung der ständigen Zahlungsbereitschaft und sorgt für die
 zinsgünstige Anlage der Gelder des Finanzvermögens.
 3
 Der Regierungsrat erlässt ein Reglement für die Tresorerie.*
@@ -512,6 +516,9 @@ Beschluss
 31.10.2011
 31.10.2011
 31.10.2011
+31.03.2015
+31.03.2015
+31.03.2015
 
 10
 
@@ -539,6 +546,9 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.07.2015
+01.07.2015
+01.07.2015
 
 Element
 §2
@@ -564,6 +574,9 @@ Element
 § 33 Abs. 5
 § 35 Abs. 1
 § 44 Abs. 1
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
 
 Änderung
 totalrevidiert
@@ -589,6 +602,9 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+aufgehoben
 
 GS Fundstelle
 GS 2011, 55
@@ -601,6 +617,9 @@ GS 2011, 55
 GS 2011, 55
 GS 2011, 55
 GS 2011, 55
+GS 2015, 12
+GS 2015, 12
+GS 2015, 12
 
 115.11
 * Änderungstabelle - Nach Artikel
@@ -610,7 +629,10 @@ Element
 § 2 Abs. 2
 § 3 Abs. 3
 §9
+§ 10 Abs. 1
 § 10 Abs. 2
+§ 10 Abs. 2
+§ 10 Abs. 3
 § 11 Abs. 2, a)
 § 16 Abs. 3
 § 16 Abs. 4
@@ -635,7 +657,10 @@ Beschluss
 31.10.2011
 02.03.2009
 02.03.2009
+31.03.2015
 02.03.2009
+31.03.2015
+31.03.2015
 02.03.2009
 02.03.2009
 02.03.2009
@@ -660,7 +685,10 @@ Inkrafttreten
 01.01.2012
 01.05.2009
 01.05.2009
+01.07.2015
 01.05.2009
+01.07.2015
+01.07.2015
 01.05.2009
 01.05.2009
 01.05.2009
@@ -686,6 +714,9 @@ geändert
 geändert
 totalrevidiert
 geändert
+geändert
+geändert
+aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
@@ -707,6 +738,9 @@ eingefügt
 GS Fundstelle
 GS 2011, 55
 GS 2011, 55
+GS 2015, 12
+GS 2015, 12
+GS 2015, 12
 GS 2011, 55
 GS 2011, 55
 GS 2011, 55
