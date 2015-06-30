@@ -1,273 +1,576 @@
 ---
 jurisdiction: "TI"
 number: "952.110"
-title: "Regolamento d’applicazione della legge sul notariato"
+title: "Regolamento sul notariato"
 lang: "it"
-version: "1995-05-12"
-source: "https://www.lexfind.ch/tolv/101729/it"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/101737/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19795"
 format: "pdf"
 ---
 
-3.2.2.1.1
+952.110
+
 Regolamento
-d’applicazione della legge sul notariato
-(del 22 maggio 1985)
+sul notariato
+(RN)
+(del 25 marzo 2015)
 IL CONSIGLIO DI STATO
-DELLA REPUBBLICA E CANTONE DEL TICINO
-visto l’art. 119 della Legge sul notariato del 23 febbraio 1983 modificata il 25 febbraio 1985,
+DELLA REPUBBLICA E CANTONE TICINO
+vista la legge sul notariato del 26 novembre 2013 (LN),
 decreta:
-Originali
+TITOLO I
+Doveri del notaio
+Pubblicità
+1È vietato esercitare ricorrendo a mezzi pubblicitari.
 Art. 1
-
-Gli originali degli istromenti notarili devono essere scritti su carta notarile.
-
-Duplicati
+2Le insegne di studio e le intestazioni sulla carta da lettere devono indicare unicamente la qualifica
+di avvocato e notaio, alla quale possono essere aggiunti solo i titoli di studio, di dottore honoris
+causa o di professore (solo se in diritto). È vietata in particolare ogni indicazione di attività
+professionali o cariche amministrative esercitate in precedenza e l’appartenenza a società, a enti
+privati o pubblici.
+3È ammessa la presentazione del notaio su siti web, nel rispetto dei principi sopra esposti. I siti
+devono avere un aspetto sobrio e dignitoso e non devono costituire una forma di pubblicità
+incompatibile con la dignità professionale del notaio.
+Formazione professionale continua
+1Il notaio ha l’obbligo di provvedere alla propria preparazione professionale. Egli deve
 Art. 2
-I duplicati di un istromento notarile sono le copie dello stesso stese su carta notarile
-usando uno dei sistemi di scrittura ammessi, allestite contemporaneamente con l’originale e
-sottoscritte dai comparenti contemporaneamente alla firma dell’originale.
-Copie
-1Di un istromento notarile possono sussistere unicamente le seguenti copie:
+essere costantemente aggiornato su leggi, giurisprudenza e dottrina e deve partecipare
+personalmente alle attività di formazione professionale continua (corsi di aggiornamento, seminari,
+convegni, giornate di studio ecc.).
+2Il notaio è tenuto a partecipare ogni anno ad almeno un’attività di formazione professionale
+continua organizzata o riconosciuta dall’Ordine dei notai, il quale emanerà il relativo regolamento.
+3L’Ordine dei notai trasmette alla fine di ogni anno alla Commissione per il notariato un elenco
+contenente le attività di formazione professionale continua da esso organizzate o riconosciute in
+base al capoverso 2, corredato dalla lista dei nominativi dei notai che vi hanno preso parte.
+4In caso di non ottemperanza all’obbligo di formazione professionale continua, la Commissione
+per il notariato segnalerà il notaio alla Commissione di disciplina notarile, la quale aprirà un
+procedimento secondo le modalità previste negli articoli 95 e seguenti LN.
+TITOLO II
+Pratica notarile
+Condizioni di ammissione
 Art. 3
-a) copia autentica eseguita mediante trascrizione manuale;
-b) copia autentica eseguita mediante trascrizione a macchina o sistema analogo;
-c) copia autentica eseguita mediante riproduzione in fotocopia.
-2Le copie autentiche eseguite mediante trascrizione manuale o mediante trascrizione a macchina o
-sistema analogo devono essere allestite su carta notarile.
-Sistemi di scrittura in generale
+Per essere ammesso alla pratica notarile è necessario:
+a) essere cittadino svizzero stabilmente domiciliato nel Cantone e avere l’esercizio dei diritti
+civili;
+b) non essere stato condannato o non avere in corso procedimenti penali per reati intenzionali
+contrari alla dignità della professione;
+c) aver tenuto una condotta irreprensibile nei tre anni precedenti la domanda;
+d) non trovarsi in stato di fallimento o d’insolvenza comprovati da attestati di carenza di beni o in
+moratoria concordataria;
+e) essere in possesso di un titolo di studio riconosciuto dalla legge federale sulla libera
+circolazione degli avvocati del 23 giugno 2000.
+Istanza di ammissione
+1L’istanza con i relativi documenti giustificativi è presentata dal praticante alla
 Art. 4
-Quali sistemi di scrittura sono ammessi, la scrittura manuale, la scrittura a macchina o
-sistema analogo, oppure il procedimento di riproduzione in fotocopia.
-Carta notarile in genere
-1La carta notarile è bianca, resistente, di formato A4 (mm 297 × 210) in foglio semplice,
+Commissione per il notariato ed è controfirmata dal notaio.
+1
+
+952.110
+2La Commissione per il notariato, verificato l’adempimento di tutte le condizioni, ammette l’istante
+
+alla pratica notarile. Il periodo di pratica inizia a decorrere dalla data del decreto di ammissione.
+Durata
 Art. 5
-di peso minimo di 65 gr.
-2Deve portare un margine che corre parallelo al lato sinistro lasciando uno spazio di 5 sino a 6 cm,
-inizia a 4,5 cm dal lato superiore e termina a 3 cm dal lato inferiore.
-3In alto, sopra il margine, porta impressa a stampa l’intestazione “Repubblica e Cantone del Ticino,
-Confederazione Svizzera, Istromento notarile” accompagnata dallo stemma cantonale.
-4Sotto l’intestazione e immediatamente sopra il margine porta impresse a stampa a sinistra la sigla
-No. cui corrisponderà il numero di rubrica dell’istromento e a destra la sigla Fol. cui corrisponderà il
-numero del foglio.
-5Il cliché dell’intestazione notarile deve essere approvato dall’Ordine dei notai e dal Dipartimento di
-giustizia. L’Economato dello Stato, in collaborazione con l’Ordine, metterà a disposizione dei notai i
-diversi tipi di carta notarile. Ulteriori disposizioni potranno essere emanate dal Dipartimento di
-giustizia per circolare.
-Uso vietato carta notarile
+La pratica notarile è eseguita:
+a) per un periodo di un anno presso un notaio iscritto nel registro dei notai del Cantone Ticino;
+essa può essere assolta contemporaneamente alla pratica legale;
+b) per un periodo di un mese presso un Ufficio del registro fondiario e per un altro periodo di un
+mese presso l’Ufficio del registro di commercio, dopo il conseguimento del certificato di
+capacità di avvocato.
+Esercizio della pratica
+1La pratica notarile si svolge sotto la sorveglianza e la responsabilità del notaio. Il
 Art. 6
-È vietato usare la carta notarile per altri scopi che non siano quelli indicati ai precedenti
-art. 1, 2 e 3. In particolare, è vietato usare la carta notarile per allestire brevetti, inventari notarili,
-protesti, ecc.
-Impaginazione e disposizione del testo
-1Il testo scritto a mano deve seguire le righe impresse sul foglio. Tutte le righe o le parti
+notaio che si assume l’impegno di formazione di un praticante deve istruirlo, assisterlo e dargli
+occasione di esercitarsi adeguatamente nelle mansioni notarili.
+2Presso l’Ufficio del registro fondiario e l’Ufficio del registro di commercio l’alunno coadiuva a
+tempo pieno l’ufficiale e il capoufficio in tutte le loro mansioni. Il Consiglio di Stato stabilisce la
+rimunerazione per tale pratica.
+3Il notaio, l’ufficiale del registro fondiario e il capoufficio del registro di commercio notificano alla
+Commissione per il notariato ogni sospensione o interruzione della pratica.
+4Alla fine del periodo di pratica, il praticante presenta alla Commissione per il notariato un
+attestato, dal quale risulta presso quale notaio ha svolto la pratica notarile e con quale esito e
+profitto. Presenta un analogo certificato emesso dall’ufficiale del registro fondiario e dal capoufficio
+del registro di commercio.
+TITOLO III
+Esame di abilitazione
+Condizioni di ammissione all’esame
 Art. 7
-di riga non utilizzate con il sistema di scrittura devono essere interlineate, qualunque sia il sistema
-di scrittura adottato.
-2È vietato eseguire sovrapposizioni o interposizioni di parole tra le righe.
-3Il testo non può precedere l’inizio, né oltrepassare il termine del margine.
-4L’ultima riga di testo deve essere seguita, immediatamente al di sotto e nel mezzo del foglio, dal
-segno ./. (punto barra punto), che indica la continuazione del testo su di un prossimo foglio.
-5La carta notarile può essere scritta solo sulla facciata che porta l’intestazione notarile. Su ogni
-foglio devono essere indicati il numero di rubrica dell’istromento e il numero progressivo del foglio,
-accanto alle corrispondenti sigle.
-Carta notarile per originali scritti a mano
-
-1
-
+Per essere ammesso all’esame è necessario provare:
+a) di essere domiciliato nel Cantone e di conoscere la lingua italiana;
+b) di aver terminato con profitto la pratica notarile;
+c) di possedere i requisiti di cui agli articoli 3 e seguenti RN.
+Istanza di ammissione
+1Il candidato presenta alla Commissione per il notariato un’istanza di ammissione
 Art. 8
-La carta notarile per gli originali scritti a mano non porta margine, ma deve essere
-obbigatoriamente lineata con 30 righe orizzontali, che iniziano a 5-6 cm dal lato sinistro e
-terminano a 1-1,5 cm dal lato destro del foglio. Per il resto deve adeguarsi ai requisiti previsti
-dall’art. 6 cpv. 1, 3, 4 e 5.
-Mezzi di scrittura
-1Gli istromenti originali a mano devono essere scritti in caratteri leggibili con inchiostro
+all’esame con i relativi documenti giustificativi.
+2Verificato l’adempimento dei requisiti, la Commissione per il notariato emana il relativo decreto di
+ammissione alla prova scritta.
+Esame
+1L’esame consiste in una prova scritta e in una prova orale. Il candidato che supera la
 Art. 9
-indelebile nero o blu.
-a) a mano
-2L’uso di penne a biglia non è ammesso.
-b) a macchina
+prova scritta è ammesso a quella orale, che ha luogo in seduta pubblica davanti alla Commissione
+esaminatrice, scelta dalla Commissione per il notariato secondo i disposti dell’articolo 18
+capoverso 3 LN.
+2Le prove vertono sulle materie, nonché sulle leggi e i regolamenti federali e cantonali inerenti
+all’attività notarile.
+Esito dell’esame
+1Il candidato che non supera la prova scritta od orale, viene informato dalla
 Art. 10
-Per gli atti (istromenti originali o copie) scritti a macchina deve essere usato un nastro
-nero che dia una scrittura difficilmente cancellabile e resistente alla luce.
-Scrittura delle cifre
-1La scrittura delle date, quantità e somme è disciplinata dall’art. 50 LN.
-Art. 11
-2Possono essere espressi in cifre: i numeri d’ordine che suddividono i diversi capi di un atto, le
-numerazioni di rubrica e dei fogli, così come i numeri (comprese le date) con i quali si designano
-documenti, iscrizioni ecc., semplicemente richiamati nell’atto e non formanti elementi essenziali del
-negozio giuridico di cui trattasi.
-Riproduzione duplicati e copie
-1I duplicati dattilografici vanno eseguiti con carta carbone nera di buona qualità.
-Art. 12
-2La combinazione della scrittura a macchina di prima battuta con scrittura a ricalco con carta
-carbone non è ammessa nemmeno per le copie.
-3Gli Uffici dei registri devono rifiutare copie dattilografiche o duplicati dattilografici non
-sufficientemente nitide.
-Fotocopia e mezzi per produrle
-1
-1Le copie degli istromenti possono essere delle fotocopie. Il testo delle fotocopie deve
-Art. 13
-essere nero su fondo bianco. Nella fotocopia deve risultare l’intestazione notarile dell’atto originale.
-2Per la fotocopia possono essere impiegati solo carta della migliore qualità, con un peso minimo di
-80 g/mq, e apparecchi che garantiscono una riproduzione ineccepibile e duratura.
-3La carta per fotocopie deve inoltre permettere iscrizioni a mano con normale penna a inchiostro
-indelebile (per le firme delle autenticazioni ecc.) e l’impressione di stampiglie.
-4La carta per fotocopie può essere impressa solo su di una facciata. Possono far eccezione solo le
-fotocopie degli inserti estratte separatemente dal testo dell’atto (art. 71 cpv. 2 LN).
-5Gli Uffici dei registri devono rifiutare fotocopie non nitide, che non offrono sufficienti garanzie di
-conservazione nel tempo, così come le fotocopie di istromenti scritti a mano che presentano una
-scrittura leggibile a stento.
-Correzioni, variazioni e aggiunte (art. 51 e 52 LN)
-1Gli istromenti (originali o copie) scritti a mano possono essere completati, variati o
-Art. 14
-corretti solo con scrittura a mano. Gli istromenti (originali o copie) scritti a macchina possono
-essere completati, variati o corretti solo con scrittura a macchina di prima battuta.
-2Per le variazioni o aggiunte apportate prima della sottoscrizione dell’atto valgono inoltre le
-seguenti prescrizioni:
-a) le parole che s’intendono stralciare possono essere inquadrate o lineate;
-b) lo stralcio, la variazione o l’aggiunta devono essere menzionati rispettivamente inseriti nel
-seguito dell’atto e non necessariamente al termine; devono essere sempre accompagnati da
-una dichiarazione di approvazione (“si approva lo stralcio ecc.”);
-c) il segno o numero convenzionale, che indica il luogo ove lo stralcio, la variazione o l’aggiunta
-sono intesi e che vien ripreso più sotto ove le modificazioni sono approvate, può essere
-apposto a mano o a macchina o con una stampiglia;
-d) entro il margine dell’atto non può essere apportata nessuna variazione o aggiunta.
-Correzione di omissioni o di errori
-1L’art. 73 LN disciplina le correzioni di omissioni o di errori nelle copie degli istromenti,
-Art. 15
-limitatamente alle copie estratte per trascrizione. Per i duplicati dell’istromento fa stato l’art. 14 del
-presente regolamento.
-2Le iscrizioni nelle rubriche devono essere fatte ordinatamente e con scrittura leggibile. In ogni
-caso di errore che non sia d’ortografia deve essere richiesta una sanatoria al Tribunale di appello.
-Firme
-1
-
-Art. modificato dal R 9.5.1995; in vigore dal 12.5.1995 - BU 1995, 256.
-
+Commissione per il notariato, che ne fa iscrizione a verbale.
+2Ciascuna prova può essere ripetuta al massimo due volte.
+3Al candidato che supera l’esame, la Commissione per il notariato rilascia il certificato di capacità,
+facendone menzione a protocollo.
+TITOLO IV
+Tabellionato notarile
+Forma del tabellionato
 2
 
-1Nel margine dei fogli (escluso l’ultimo foglio) che compongono l’originale o i duplicati
-Art. 16
-dell’istromento vanno apposte le firme giusta l’art. 41 LN con i mezzi stabiliti dall’art. 9.
-2Nessun’altra iscrizione vi può essere fatta.
+952.110
+1Il tabellionato è un sigillo di metallo, con cui il notaio contrassegna e autentica gli atti.
+Art. 11
+2Deve rappresentare unicamente lo stemma del Cantone, raffigurato in ossequio al decreto
+esecutivo concernente i colori e sigillo del Cantone del 18 aprile 1996, e indicare il nome, il
+cognome e la qualifica di notaio. È possibile menzionare anche la qualifica di avvocato. Ulteriori
+scritte, segni o simboli sono vietati.
+3Il tabellionato può avere una larghezza o un diametro da due a quattro centimetri.
+4Il suo segno deve essere impresso nell’apposito protocollo della Commissione per il notariato.
 
-Sigillo e firma del notaio
-1Entro il margine dei fogli che compongono le copie (trascrizioni o duplicati) devono
-Art. 17
-essere apposti la firma del notaio e il sigillo giusta l’art. 72 cpv. 3 LN.
-2In caso di duplicato, il sigillo va impresso accanto alla firma del notaio, già apposta giusta il
-precedente art. 16.
-3In caso di fotocopia non basta la riproduzione della firma del notaio; la stessa firma dev’essere
-nuovamente apposta, giusta l’art. 72 cpv. 3.
-Dichiarazione di conformità
-1La dichiarazione di copia autentica deve essere apposta sull’ultimo foglio,
-Art. 18
-immediatamente al di sotto delle firme originali, se si tratta di duplicato; della menzione delle firme,
-se si tratta di trascrizione; della riproduzione delle firme se si tratta di fotocopia.
-2Se gli inserti vengono ricopiati in aggiunta del testo dell’atto (art. 71 LN), la dichiarazione di
-conformità viene apposta dopo l’ultimo inserto.
-3Sul primo foglio della copia, accanto all’intestazione notarile dev’essere apposta una stampiglia,
-con la dicitura “copia autentica” (per la copia) o “duplicato autentico” (solo in caso di duplicato).
-Rilascio estratti e copie di atti pubblici
-a) Estrazione duplicati
-1In caso di estrazione di duplicati di istromento, il notaio deve immediatamente
-Art. 19
-contrassegnare i duplicati con la dichiarazione di conformità e la stampiglia.
-2È vietato custodire (accanto all’originale deposto nella raccolta degli istromenti) o far circolare
-duplicati ai sensi dell’art. 71 LN, sprovvisti dei contrassegni di cui al precedente capoverso.
-b) Estrazione copie autentiche
-Art. 20
-Le menzioni riguardanti l’avvenuta estrazione di copie autentiche devono essere
-apposte sul retro dell’ultimo foglio dell’atto originale, a mano o a macchina.
-c) Copia per Archivio notarile
-Art. 21
-Sul retro dell’ultimo foglio della copia autentica destinata all’Archivio notarile, deve
-essere impresso il sigillo, indicato il numero di rubrica dell’istromento, la designazione dell’atto e il
-valore dello stesso.
-d) Copie di inserti
-1La riproduzione degli inserti, nell’estrazione delle copie autentiche di istromento, è
-Art. 22
-disciplinata dagli art. 71 e 72 LN e dagli art. 13 cpv. 4 e 23 cpv. 2 del presente regolamento.
-2La dichiarazione di autenticità dell’inserto estratto separatamente dal testo dell’atto (art. 72 LN),
-così come l’autenticazione delle copie dell’istromento non portano numero e non vanno iscritte
-nella rubrica dei brevetti.
-e) Modo di estrazione
-1Tutti i fogli di una copia autentica devono essere estratti secondo un sistema uniforme.
-Art. 23
-2Se gli inserti, in luogo di essere copiati in aggiunta del testo dell’istromento, sono allegati in copia
-(art. 69 LN), il sistema di estrazione della copia dell’atto può differire da quello di estrazione della
-copia dell’inserto.
-Traduzione
-Art. 24
-La traduzione prevista dall’art. 48 LN forma un inserto dell’atto. Deve essere richiamata
-come tale nel testo dell’istromento e deve formare parte integrante della copia autentica, in
-aggiunta o in allegato, giusta l’art. 71 cpv. 2 LN.
-Inserti in lingua straniera e loro traduzione
-1Gli inserti scritti in lingua straniera vengono riprodotti nella copia autentica nel loro
-Art. 25
-testo originale.
-2È in facoltà degli Uffici dei registri e delle parti di richiedere una traduzione in italiano, dichiarata
-conforme dal notaio per scienza propria o, qualora non conoscesse la lingua straniera, mediante
-l’intervento di un traduttore.
-3l notaio prenderà atto della dichiarazione del traduttore sotto forma di brevetto.
-Brevetti
-1Quando la legge esige per la validità di un negozio giuridico l’atto pubblico, questo è
-Art. 26
-redatto nella forma dell’istromento notarile; gli atti fatti per brevetto (art. 85 LN) possono essere
-
+Conservazione e sostituzione del tabellionato
+1Il notaio non può variare né alterare in qualsiasi modo il proprio tabellionato.
+Art. 12
+2In caso di distruzione, sottrazione o perdita del tabellionato, il notaio può sostituirlo solo con
+l’autorizzazione della Commissione per il notariato, a cui deve notificare immediatamente la
+sottrazione o la perdita.
+3Il nuovo tabellionato deve avere una configurazione diversa dal primo. Il suo segno va impresso
+nell’apposito protocollo.
+4Nel caso in cui il primo tabellionato fosse ritrovato, il notaio deve consegnarlo alla Commissione
+per il notariato, che lo annulla.
+5La Commissione per il notariato, su istanza, permette al notaio che esercita in più studi di tenere
+un secondo esemplare del tabellionato, identico al primo. Anche il segno del secondo esemplare
+deve essere impresso nell’apposito protocollo.
+Consegna del tabellionato per fine dell’attività
+e per decesso
+1In caso di fine dell’esercizio del notariato, il notaio deve consegnare il tabellionato (e
+Art. 13
+l’eventuale secondo esemplare autorizzato) alla Commissione per il notariato, che lo custodisce
+per il caso in cui il notaio dovesse riprendere l’attività notarile.
+2Il tabellionato di un notaio defunto deve essere trasmesso dagli eredi alla Commissione per il
+notariato, entro quindici giorni dal decesso. La Commissione per il notariato lo annulla.
+TITOLO V
+Supplenza
+Notaio supplente
+1Il notaio supplente accetta l’incarico mediante comunicazione scritta al notaio supplito
+Art. 14
+e alla Commissione del notariato. La Commissione per il notariato conferma la designazione del
+notaio supplente. La decisione viene pubblicata sul Foglio ufficiale.
+2Il notaio supplente potrà iniziare la propria attività solo dopo la conferma della Commissione del
+notariato.
+3Il notaio supplito dovrà astenersi dall’esercizio dell’attività notarile.
+4La Commissione per il notariato può esigere, in particolare a dipendenza della prevedibile durata
+della supplenza, che il notaio supplito consegni il proprio tabellionato.
+Compiti del notaio supplente
+1Il notaio supplente ha i seguenti compiti:
+Art. 15
+a) portare a termine le operazioni pendenti e le iscrizioni nei pubblici registri degli istromenti
+rogati dal notaio supplito;
+b) insinuare all’archivio notarile gli istromenti rogati dal notaio supplito;
+c) tenere a giorno le rubriche notarili del notaio supplito;
+d) monitorare gli atti di morte e le disposizioni di ultima volontà depositate presso il notaio
+supplito e, se del caso, procedere alla loro pubblicazione;
+e) assicurare la conservazione e gestione di titoli, documenti e valori in custodia al notaio
+supplito;
+f) allestire e consegnare le copie autentiche dei pubblici istromenti;
+g) in generale dare corso a tutte le incombenze necessarie.
+2Nell’espletamento di tali compiti, il notaio supplente deve indicare sugli atti pubblici, sulle istanze,
+nella corrispondenza, sulle copie autentiche e in ogni altro suo atto, che agisce in veste di
+supplente. Deve pertanto apporre la seguente precisazione: «in qualità di supplente del notaio
+[XY]».
+Procedura di inizio e fine della supplenza
 3
 
-scritti o sui documenti cui si riferiscono, o altrimenti, trattandosi di attestazioni o atti a sé stanti, su
-carta bianca resistente in foglio semplice o doppio.
-2I brevetti possono essere scritti a mano o a macchina per scrivere, o con un timbro, nei casi
-espressamente previsti dalla legge notarile.
-3Il testo invariabile apposto a mezzo di un timbro può esser completato o a mano o a macchina. Le
-scritture a mano e a macchina non possono essere combinate nello stesso brevetto.
-4Se il brevetto occupa più fogli, ogni foglio deve portare un numero progressivo con il riferimento al
-numero di rubrica, la firma del notaio e l’impressione del sigillo. Il brevetto termina con
-l’impressione del sigillo nonché il nome, cognome, residenza e qualifica del notaio, che devono
-essere apposti di proprio pugno.
-5Gli spazi vuoti nella scrittura di un brevetto devono essere interlineati. Fanno eccezione solo le
-autenticazioni di firme e di sottoscrizioni e le autenticazioni di copie od estratti di documenti.
-6Per l’estrazione di copie autentiche di brevetti si applica l’art. 3 cpv. 1 del presente regolamento.
-7Le prescrizioni per la scrittura di cui all’art. 14 cpv. 1 del presente regolamento valgono anche per
-i brevetti, per le autenticazioni delle copie degli istromenti e degli inserti e per ogni possibile firma o
-annotazione che va fatta a mano su di un atto notarile.
-Attestazioni a mezzo timbro
-Art. 27
-I notai devono uniformarsi, per quel che concerne il testo invariabile delle attestazioni
-apponibili a mezzo di timbro, alle norme regolamentari emanate dal Tribunale di appello giusta l’art.
-120 LN.
-Conservazione di atti pubblici
-1Gli originali degli istromenti con i loro inserti devono essere rilegati.
-Art. 28
-2Possono essere rilegati singolarmente mediante una cucitrice a filo metallico; in tal caso,
-dev’essere applicata una copertina, con l’indicazione obbligatoria del numero di rubrica e
-facoltativa del nome, cognome e domicilio delle parti, della natura dell’atto, ecc. I singoli istromenti
-saranno poi custoditi in ordine cronologico in cassette o in classificatori.
-3Gli istromenti possono altrimenti essere rilegati in fascioli mensili o trimestrali o annuali. In tal
-caso, la copertina dei fascicoli deve menzionare il periodo di tempo cui i singoli fascicoli si
-riferiscono ed i numeri di rubrica del primo e dell’ultimo rogito ivi contenuti.
-4I testamenti pubblici, i rogiti di pubblicazione di testamenti e gli istromenti di deposito di testamenti
-olografi non possono essere inseriti in fascicoli. In loro luogo sarà inserito un foglio notarile con
-l’indicazione dell’atto mancante. Gli atti mancanti saranno in tal caso custoditi a parte in ordine
-cronologico giusta le prescrizioni del cpv. 2.
-Ipoteche legali (art. 183 LAC)
-2
-Art. 28a Tutti gli atti pubblici di compravendita o di permuta in cui l’alienante è un contribuente
-con domicilio o sede all’estero devono contenere esplicita menzione che le parti sono state
-informate dell’esistenza e della portata dell’art. 183 LAC.
-Entrata in vigore
-Art. 29
-Il presente regolamento di applicazione della legge sul notariato entra in vigore il 1°
-giugno 1985 e sostituisce il precedente del 25 luglio 1967.
+952.110
+1Al momento del conferimento del mandato, il notaio supplito provvede ad allestire un
+Art. 16
+protocollo con una descrizione sommaria delle pendenze da espletare. Copia del protocollo viene
+trasmessa alla Commissione per il notariato e al notaio supplente. In caso di impedimento del
+notaio supplito, il protocollo viene allestito dal notaio supplente, che ne trasmette copia alla
+Commissione per il notariato e al notaio supplito.
+2Alla fine della supplenza il notaio supplente provvede ad allestire un protocollo finale, indicando in
+modo sommario ma esaustivo, tutte le operazioni svolte in vece del notaio supplito. Copia del
+protocollo finale viene trasmessa al notaio supplito e alla Commissione per il notariato.
+3La Commissione per il notariato esamina il protocollo finale e se constata che il notaio supplente
+ha assolto il suo mandato secondo i termini di legge, procede a sollevarlo dall’incarico. La
+decisione viene pubblicata sul Foglio ufficiale.
+4La Commissione per il notariato può rinunciare a chiedere un protocollo di inizio e di fine
+supplenza così come alle pubblicazioni delle decisoni sul Foglio ufficiale nel caso di supplenza di
+breve durata.
 
-Pubblicato nel BU 1985, 242.
-
-2
-
-Art. modificato dal R 26.9.1989; in vigore dal 29.9.1989 - BU 1989, 263; introdotto dal R 26.8.1986 - BU
-1986, 189.
-
+Responsabilità del notaio supplente
+1Il notaio supplente, nell’esercizio della sua funzione di supplenza, è responsabile ai
+Art. 17
+sensi dell’articolo 8 LN.
+2La sua assicurazione responsabilità civile e la sua cauzione notarile devono coprire integralmente
+anche l’attività di supplenza.
+TITOLO VI
+Assicurazione per la responsabilità civile
+Forma della copertura
+1La copertura per la responsabilità civile professionale, il cui importo minimo deve
+Art. 18
+essere di un milione di franchi, deve essere prestata mediante un’assicurazione di responsabilità
+civile stipulata con un istituto autorizzato a esercitare in Svizzera.
+2La copertura assicurativa deve estendersi anche all’attività dei collaboratori del notaio.
+Prova della copertura
+1Chi chiede l’iscrizione nel registro dei notai, deve produrre alla Commissione per il
+Art. 19
+notariato una dichiarazione dell’istituto attestante l’esistenza della copertura assicurativa,
+l’ammontare e la sua estensione.
+2L’istituto che fornisce la copertura e il notaio sono tenuti a comunicare immediatamente alla
+Commissione per il notariato la cessazione del contratto o la sospensione, anche temporanea,
+della copertura.
+TITOLO VII
+Cauzione notarile
+Forme della cauzione
+1La cauzione notarile a copertura delle imposte di bollo può essere prestata nelle forme
+Art. 20
+seguenti:
+a) mediante la costituzione in pegno, anche da parte di terzi, di cartelle ipotecarie o di ipoteche
+al portatore gravanti fondi in Svizzera, previo deposito delle stesse presso una banca
+autorizzata a esercitare in Svizzera;
+b) mediante un atto di fideiussione solidale o altra garanzia fornita da una banca autorizzata a
+esercitare in Svizzera;
+c) mediante la costituzione in pegno, anche da parte di terzi, di polizze assicurative vita emesse
+da istituti autorizzati a esercitare in Svizzera e il cui valore di riscatto ammonti all’importo
+stabilito dalla LN;
+d) mediante una polizza di assicurazione di un istituto autorizzato a esercitare in Svizzera, senza
+clausole che restringano in alcun modo i termini dell’assicurazione.
+2Nel caso in cui la copertura per la cauzione fosse prestata mediante la costituzione in pegno di
+cartelle ipotecarie, di ipoteche al portatore o di polizze assicurative vita, la Commissione per il
+notariato può chiedere in ogni tempo che il notaio provi la reale consistenza di tali garanzie.
+3L’istituto deve assumersi l’obbligo di notificare alla Commissione per il notariato la mora nel
+pagamento dei premi entro quindici giorni dalla scadenza e ogni altro caso che comporti
 4
+
+952.110
+l’interruzione o la fine della copertura assicurativa. La disdetta del contratto avrà effetto solo dopo
+un mese dalla suddetta notifica. La Commissione per il notariato adotta per tempo i provvedimenti
+del caso contro il notaio.
+4L’assicurazione di responsabilità civile e la cauzione notarile sono prestate separatamente e in
+modo indipendente l’una dall’altra.
+Esercizio dei diritti sulla cauzione
+1Le pretese sulla cauzione prestata dal notaio possono essere fatte valere solo dopo
+Art. 21
+che una diffida a pagare entro un termine perentorio di 30 giorni è rimasta senza effetto.
+2I crediti garantiti dalla cauzione notarile, se contestati, devono essere accertati in forma definitiva
+dall’autorità giudiziaria.
+Procedura di svincolo
+Art. 22
+In caso di morte del notaio o nel caso in cui abbia smesso l’esercizio del notariato, la
+cauzione è svincolata con decisione della Commissione per il notariato dopo l’accertamento
+dell’avvenuto pagamento di tutte le imposte di bollo coperte dalla cauzione notarile.
+TITOLO VIII
+Pubblici istromenti
+Capitolo primo
+Principi generali
+Originali degli istromenti
+Art. 23
+Gli originali dei pubblici istromenti devono essere scritti su carta notarile.
+Scrittura e firma degli originali
+1Gli originali degli istromenti possono essere stampati o scritti a mano.
+Art. 24
+2Le firme delle parti, del notaio, di eventuali testimoni o degli interpreti devono essere apposte a
+margine dei fogli, escluso l’ultimo; in calce all’ultima pagina dell’istromento le firme vanno apposte
+alla fine del testo.
+3Se l’istromento occupa più fogli, ogni singolo foglio dell’istromento e degli eventuali inserti è
+firmato dalle parti e dal notaio, nonché dagli eventuali testimoni e interprete. Se il foglio è stampato
+e/o scritto anche a retro, le firme devono essere apposte anche a retro.
+4Le firme devono essere apposte sull’originale degli atti mediante l’uso di una penna indelebile blu
+o nera. Allo stesso modo gli atti a mano devono essere scritti con penna indelebile blu o nera.
+5Le righe o le parti di riga non utilizzate devono essere interlineate.
+6Le date, le quantità e le somme, se esprimono elementi essenziali del negozio giuridico, vanno
+scritte in numeri e, fra parentesi, lettere. In caso di successiva ripetizione è sufficiente riportare i
+numeri. Quando gli atti comprendono elenchi di oggetti, di valori o conteggi, come pure quando
+trattasi di inventari, certificati catastali, monti o lotti divisionali ecc., basterà ripetere in lettere le
+cifre dei totali, o le somme a piè di colonna.
+7La carta notarile può essere scritta solo sulla facciata che porta l’intestazione notarile. Il testo non
+può precedere l’inizio, né oltrepassare il margine. Su ogni foglio devono essere indicati il numero
+di rubrica dell’istromento e il numero progressivo del foglio.
+Carta notarile
+1La carta notarile è rilasciata dallo Stato.
+Art. 25
+2La carta notarile può essere utilizzata solo per l’allestimento di pubblici istromenti; ogni altro uso,
+in particolare l’allestimento di brevetti, inventari notarili o protesti, è vietato.
+Variazioni e aggiunte durante la stesura
+dell’istromento
+1Negli originali degli istromenti è vietato apportare variazioni mediante cancellature e
+Art. 26
+abrasioni o sovrapposizioni e interposizioni di lettere o parole.
+2Se occorre apportare stralci, variazioni o aggiunte, il relativo testo deve essere interlineato, in
+modo che possa essere letto anche dopo, facendone analoga annotazione più avanti nel testo.
+3Il notaio appone nel testo dell’istromento, dove lo stralcio, la variazione o l’aggiunta sono previsti,
+un segno o un numero a sua scelta; ripete tale segno o numero più avanti nel testo e scrive, per
+esteso, il testo sostitutivo. Occorrendo più di uno stralcio, variazione o aggiunta il notaio deve
+osservare che ciascun segno o numero sia diverso. Valgono inoltre le seguenti prescrizioni:
+5
+
+952.110
+a)
+b)
+c)
+d)
+
+le parole da stralciare possono essere inquadrate o barrate;
+lo stralcio, la variazione o l’aggiunta sono menzionati o inseriti nel testo, accompagnati da una
+dichiarazione di approvazione («si approva lo stralcio-variazione-aggiunta […]»);
+il segno o numero, che indica il luogo ove lo stralcio, la variazione o l’aggiunta sono intesi e
+che viene ripreso più avanti ove le modificazioni sono approvate, può essere apposto a
+stampa, a mano o con un timbro;
+nel margine del foglio non possono essere apportate variazioni o aggiunte.
+
+Variazioni e aggiunte dopo la firma
+1Variazioni nel testo dopo la firma delle parti e degli eventuali testimoni e interprete,
+Art. 27
+possono essere apposte mediante postille nuovamente firmate dai comparenti, a condizione che
+gli stessi possano essere riconvocati tutti contemporaneamente, che il notaio possa farsi
+riconsegnare tutte le copie autentiche dell’istromento nel frattempo eventualmente rilasciate e che
+non sia ancora trascorso il termine per l’insinuazione della copia all’archivio notarile.
+2Le postille devono portare la nuova data e l’indicazione della ricomparsa contemporanea di tutti i
+comparenti.
+3Nella finca «osservazioni speciali» della rubrica dovrà essere menzionata la postilla.
+Inserti
+Art. 28
+Gli inserti devono essere contrassegnati con una lettera alfabetica progressiva e con il
+numero di rubrica dell’atto cui si riferiscono.
+Conservazione degli originali degli istromenti
+1Il notaio conserva con diligenza e in luogo sicuro gli originali degli istromenti pubblicati,
+Art. 29
+con i relativi inserti.
+2I notai non possono spossessarsi degli originali degli istromenti pubblicati, né essere obbligati a
+presentarli o a depositarli presso terzi, eccettuati i casi previsti dalla legge o oggetto di una
+decisione definitiva emanata dalla competente autorità giudiziaria.
+Conservazione e rilegatura degli istromenti originali
+1Gli originali degli istromenti con i loro inserti devono essere rilegati e conservati
+Art. 30
+separatamente e in modo consono.
+2Gli atti contenenti delle disposizioni di ultima volontà possono essere conservati in modo distinto
+dagli altri originali.
+Iscrizione nella rubrica degli istromenti
+Art. 31
+Gli istromenti pubblici sono iscritti a rubrica subito dopo la loro sottoscrizione,
+menzionando gli inserti. Essi ricevono un numero progressivo in ordine cronologico.
+Capitolo secondo
+Copie di prima e ulteriore edizione
+Forma delle copie autentiche degli istromenti
+1Il notaio può rilasciare copie di un pubblico istromento unicamente nelle seguenti
+Art. 32
+forme:
+a) copia autentica mediante riproduzione in fotocopia;
+b) copia autentica mediante trascrizione.
+2Tutti i fogli di una copia autentica devono essere estratti secondo un sistema uniforme; è proibito
+l’impiego contemporaneo di differenti modalità di riproduzione.
+3È proibito rilasciare copie di istromenti non autenticate.
+Copia autentica eseguita mediante
+riproduzione in fotocopia
+1La copia autentica di un istromento può essere estratta mediante fotocopiatura
+Art. 33
+integrale dell’originale, compresi gli eventuali inserti.
+2Per le fotocopie deve essere impiegata solo carta di formato A4, con un peso minimo di 80 g/mq,
+e apparecchi che garantiscono una riproduzione ineccepibile e duratura. La carta per fotocopie
+deve, inoltre, permettere l’aggiunta di testo con una penna indelebile e/o l’impressione di timbri.
+3La carta per fotocopie può essere impressa solo su un lato. Possono far eccezione solo le
+fotocopie degli inserti, se l’originale è stato allestito fronte/retro.
+6
+
+952.110
+
+Copia autentica eseguita mediante trascrizione
+1La copia autentica di un istromento può essere estratta anche mediante trascrizione
+Art. 34
+del testo dell’istromento, su carta notarile. Gli eventuali inserti possono essere ricopiati in aggiunta
+al testo dell’istromento.
+2Le omissioni e gli errori nella copia autentica trascritta a mano possono essere corretti con una o
+più postille apposte nel margine del foglio o alla fine della trascrizione, purché approvate dal notaio
+con la sua firma e con il segno del tabellionato.
+Copia autentica parziale degli istromenti
+1È autorizzata la copia autentica parziale di un istromento.
+Art. 35
+2Per l’estrazione di una copia autentica parziale mediante fotocopiatura, il notaio fotocopia
+l’originale coprendo le parti che non devono essere copiate. Su questi spazi appone la dicitura
+«omissis».
+3Per l’estrazione di una copia autentica mediante trascrizione, il notaio tralascia le parti che non
+devono essere copiate, apponendo al loro posto la dicitura “omissis”.
+4Nella dichiarazione di conformità della copia, indipendentemente dalla tipologia scelta, il notaio
+deve indicare, in aggiunta alle dichiarazioni di cui all’articolo 36, che si tratta di una copia autentica
+parziale.
+Copie autentiche di pubblici istromenti
+1Le copie autentiche dei pubblici istromenti e le copie separate degli inserti devono
+Art. 36
+sempre portare una dichiarazione di conformità che inizia con la data dell’autenticazione, indica
+l’ufficio o la persona destinatari della copia, l’avvenuta collazione con l’originale da parte del notaio
+e termina con l’indicazione del nome, cognome, residenza e qualifica del notaio, apposta a mano,
+e il segno del tabellionato.
+2La dichiarazione deve fare menzione dell’edizione nel solo caso di copie di istromenti di
+obbligazioni ipotecarie al portatore secondo l’articolo 55 capoverso 4 LN.
+3La dichiarazione di conformità può essere apposta a stampa, a mano o con un timbro
+riproducente le parti invariabili del testo.
+4Ogni foglio della copia autentica deve portare un numero progressivo, il riferimento al numero di
+rubrica, la firma o la sigla del notaio apposta a mano e il segno del tabellionato. Lo stesso vale per
+ogni foglio di copie separate d’inserti, con l’avvertenza che deve, inoltre, essere indicata la
+designazione dell’inserto.
+Copie di inserti
+1Gli inserti possono essere ricopiati a stampa o a mano in aggiunta al testo
+Art. 37
+dell’istromento (art. 34) oppure fotocopiati (art. 33). In questo secondo caso, ogni copia dovrà
+portare un’identificazione univoca e la menzione del numero di rubrica dell’istromento al quale
+l’inserto appartiene.
+2La dichiarazione di conformità dell’inserto estratto separatamente dall’istromento al quale
+appartiene, così come l’autenticazione della copia dell’istromento devono essere effettuate
+secondo quanto previsto all’articolo 36. La dichiarazione di conformità non porta numero e non va
+iscritta nella rubrica dei brevetti notarili.
+Copia per l’archivio notarile
+1Sul retro dell’ultimo foglio della copia autentica destinata all’archivio notarile, oltre a
+Art. 38
+quanto previsto all’articolo 36 capoverso 1, deve essere impresso il tabellionato e devono figurare
+il numero di rubrica dell’istromento, la natura e il suo valore.
+2Nel caso in cui il valore dell’istromento è espresso in valuta estera, il notaio deve indicarne il
+corrispettivo in franchi svizzeri, il tasso di cambio applicato e la data del cambio.
+Inserti in lingua straniera e loro traduzione
+1Gli inserti scritti in lingua straniera sono riprodotti nella copia autentica nel loro testo
+Art. 39
+originale.
+2È facoltà degli Uffici dei registri, dell’Ufficio del registro di commercio e delle parti di richiedere
+una traduzione in italiano, dichiarata conforme all’originale dal notaio se tale lingua gli è nota o, se
+non conosce la lingua straniera, mediante l’intervento di un traduttore.
+3Il notaio può prendere atto della dichiarazione del traduttore nel testo dell’istromento.
+Esame della qualità della copia da parte
+7
+
+952.110
+dei pubblici registri
+Art. 40
+Gli Uffici dei registri e l’Ufficio del registro di commercio devono rifiutare fotocopie non
+sufficientemente nitide, ordinate o che non offrono sufficienti garanzie di conservazione nel tempo,
+così come le copie di istromenti trascritti a mano che presentano una scrittura leggibile a stento.
+Capitolo terzo
+Brevetti notarili
+Brevetti
+1Gli atti fatti per brevetto possono essere scritti o sui documenti cui si riferiscono o,
+Art. 41
+trattandosi di attestazioni o dichiarazioni a sé stanti, su carta bianca resistente, in foglio semplice o
+doppio.
+2I brevetti possono essere stampati o scritti a mano o apposti con un timbro, nei casi
+espressamente previsti dalla LN.
+3Il testo invariabile apposto con un timbro può essere completato a stampa o mano. Le scritture a
+stampa e a mano possono essere combinate nello stesso brevetto.
+4Se il brevetto occupa più fogli, ogni foglio porta un numero progressivo, con il riferimento al
+numero di rubrica, la firma o sigla del notaio e l’impressione del tabellionato. Il brevetto termina
+con il tabellionato come pure con nome, cognome, residenza e qualifica del notaio, apposti a
+mano.
+5Gli spazi vuoti nel testo devono essere interlineati.
+6Per l’estrazione di copie autentiche di brevetti si applicano per analogia le norme concernenti i
+pubblici istromenti.
+7Le prescrizioni per la scrittura concernenti i pubblici istromenti valgono anche per i brevetti e per
+ogni possibile firma o annotazione su di un atto notarile.
+Capitolo quarto
+Rubriche notarili
+Rubriche degli istromenti e dei brevetti
+1Il notaio tiene a giorno le seguenti rubriche:
+Art. 42
+a) quella dei pubblici istromenti, consistente in un registro, con facciate numerate e distinte in
+colonne, dove si iscrivono cronologicamente gli istromenti pubblicati.
+Ogni pagina contiene colonne, destinate a ricevere:
+1. Il numero progressivo di rubrica.
+2. Il giorno, mese e anno in cui l’istromento è pubblicato.
+3. La natura dell’istromento.
+4. Il valore dell’istromento o quello determinato dall’autorità.
+5. Il nome, cognome e domicilio delle parti.
+6. Il nome e cognome dei testimoni.
+7. L’elenco degli inserti.
+8. Le osservazioni speciali.
+b) quella dei brevetti notarili con l’indicazione della data, della natura dell’atto, dei nomi delle
+parti o dei firmatari e della persona che ha ritirato l’originale del brevetto notarile.
+2Tutte le iscrizioni devono portare un numero progressivo, che va riportato nell’originale dell’atto.
+3Il notaio che non tiene costantemente aggiornate le proprie rubriche è passibile di procedimento
+disciplinare.
+Tenuta delle rubriche
+1Le iscrizioni nelle rubriche vanno eseguite in forma leggibile.
+Art. 43
+2Ogni caso di errore che non sia d’ortografia deve essere notificato alla Commissione per il
+notariato che provvede alla sanatoria.
+3Le rubriche sono firmate dal notaio e contrassegnate con il tabellionato, apposto in calce a ogni
+pagina completata.
+4I notai non possono spossessarsi delle rubriche ma solo rilasciarne fotocopia su decisione
+definitiva della competente autorità.
+Omissione di iscrizione nelle rubriche
+
+8
+
+952.110
+Art. 44
+Il notaio che omette le iscrizioni nelle rubriche, o non le iscrive in ordine cronologico, o
+con data non corrispondente alla realtà, è passibile di procedimento disciplinare.
+TITOLO IX
+Archivio notarile
+Numero d’archivio delle copie tardive
+Art. 45
+L’archivista non può sospendere l’iscrizione nei registri delle copie posteriori di data ad
+altre che non furono insinuate: quando sono prodotte quelle tardive, fatta menzione del ritardo
+avveratosi, dà loro il numero di archivio progressivo secondo la data dell’insinuazione.
+Insinuazione di copie di istromenti di notaio defunto
+o che ha cessato l’esercizio
+Art. 46
+I notai depositari di pubblici istromenti di notai defunti o che hanno cessato l’esercizio
+devono insinuare le copie degli istromenti e adempiere gli obblighi che incombevano ai predetti
+notai.
+Ricevuta d’archivio e supplemento di bollo
+Art. 47
+L’archivista rilascia al notaio una ricevuta degli istromenti insinuati, preleva i
+supplementi di bollo e segnala alla Commissione di disciplina notarile i casi di ritardata
+insinuazione.
+Archivio di Stato
+1La Commissione per il notariato autorizza il deposito, totale o parziale, presso
+Art. 48
+l’Archivio di Stato degli originali dei pubblici istromenti e delle rubriche dei notai defunti o che
+hanno smesso l’esercizio del notariato, per i quali non si trova un depositario o qualora questi
+intendesse spossessarsene.
+2Prima di riceverli in deposito, l’Archivio di Stato deve allestire, in contraddittorio con il deponente,
+un inventario di consegna che constati lo stato dei pubblici istromenti o un’eventuale loro
+mancanza. Questo verbale va conservato con le rubriche degli istromenti pubblicati.
+3Non è tuttavia ammesso il deposito presso l’Archivio di Stato di disposizioni di ultima volontà e di
+contratti successori. Il notaio che smette l’esercizio del notariato, il notaio depositario o gli eredi del
+notaio defunto devono pertanto designare un depositario per le disposizioni di ultima volontà e per
+i contratti successori, affinché ne venga assicurata la custodia e la pubblicazione. La
+Commissione per il notariato procede direttamente a effettuare la designazione di un depositario,
+qualora la stessa non venga fatta dagli interessati nonostante una diffida a procedervi entro
+quindici giorni.
+TITOLO X
+Disposizioni varie
+Indennità
+Art. 49
+Ai membri della Commissione per il notariato, della Commissione esaminatrice, della
+Commissione di disciplina notarile e agli ispettori notarili esterni all’amministrazione cantonale
+sono corrisposte le indennità in conformità all’articolo 3 della legge sugli onorari dei magistrati del
+14 maggio 1973.
+Tasse
+Art. 50
+Le tasse per le decisioni della Commissione per il notariato e della Commissione di
+disciplina notarile (art. 109 LN) nonché le tasse per l’attività degli ispettori notarili (art. 94 cpv. 4
+LN) devono essere fissate, di regola, in ossequio del principio della copertura dei costi.
+TITOLO XI
+Disposizioni finali
+Abrogazione
+Art. 51
+
+Il regolamento d’applicazione della legge sul notariato del 22 maggio 1985 è abrogato.
+
+Entrata in vigore
+9
+
+952.110
+Art. 52
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+esecutivi ed entra in vigore il 1° luglio 2015.
+
+Pubblicato nel BU 2015, 174.
+
+10
