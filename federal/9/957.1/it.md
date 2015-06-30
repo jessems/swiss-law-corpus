@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/450"
 title: "Legge federale del 3 ottobre 2008 sui titoli contabili (Legge sui titoli contabili, LTCo)"
 short: "LTCo"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20100101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/450/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-450-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui titoli contabili
 957.1
 
 (Legge sui titoli contabili, LTCo)
-del 3 ottobre 2008 (Stato 1° gennaio 2010)
+del 3 ottobre 2008 (Stato 1° luglio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 98 capoverso 1 e 122 capoverso 1 della Costituzione federale1;
@@ -73,10 +73,9 @@ FF 2006 8533
 1
 
 957.1
+Art. 4
 
 Titoli contabili
-
-Art. 4
 
 Enti di custodia
 
@@ -129,6 +128,7 @@ Nella presente legge sono considerati:
 5
 6
 7
+
 8
 
 2
@@ -156,17 +156,18 @@ un’impresa con tesoreria professionale;
 e.
 
 titoli di credito custoditi collettivamente: titoli di credito ai sensi dell’articolo 973a del Codice delle obbligazioni8;
-
 RS 952.0
 RS 954.1
 RS 951.31
 RS 951.11
-RS 783.1
+[RU 1997 2465, 2000 2355 all. n. 22, 2001 707 art. 31 n. 3, 2003 3385, 2007 4703.
+RU 2012 5043 all. n. I]. Vedi ora la L del 17 dic. 2010 sull’organizzazione della Posta
+(RS 783.1).
 RS 220
 
-957.1
+L sui titoli contabili
 
-LF
+957.1
 
 f.
 
@@ -301,11 +302,11 @@ b.
 i titoli di credito, i certificati globali o i diritti valori custoditi collettivamente
 presso l’ente di custodia e iscritti nel suo registro principale; e
 
-957.1
-
-LF
+L sui titoli contabili
 
 c.
+
+957.1
 
 le pretese, di cui l’ente di custodia può disporre liberamente, tendenti alla
 fornitura di titoli contabili da parte di altri enti di custodia durante il periodo
@@ -434,11 +435,11 @@ forniti al titolare del conto sotto forma di titoli di credito.
 
 6
 
-957.1
-
-LF
+L sui titoli contabili
 
 Art. 18
+
+957.1
 
 Separazione dalla massa in caso di liquidazione di un ente
 di subcustodia
@@ -519,6 +520,20 @@ garanzia originario.
 3 Se lo prevede il contratto di garanzia concluso con il titolare del conto, l’ente di
 
 custodia, anziché restituirli, può realizzare i titoli contabili conformemente all’articolo 31.
+Art. 23a9
+
+Trasmissione di informazioni
+
+L’ente di custodia designato da una società anonima secondo l’articolo 697i capoverso 4 o l’articolo 697j capoverso 3 del Codice delle obbligazioni10 deve assicurare
+che gli enti di custodia che, a catena, lo seguono, trasmettano su richiesta le seguenti
+informazioni:
+a.
+
+il nome e il cognome o la ditta nonché l’indirizzo dell’azionista; e
+
+b.
+
+il nome e il cognome o la ditta nonché l’indirizzo dell’avente economicamente diritto.
 
 Capitolo 5:
 Facoltà di disporre dei titoli contabili ed effetti nei confronti di terzi
@@ -543,6 +558,21 @@ di disporre è considerato eseguito con la conclusione dell’accredito
 necessario. Nel contempo il titolare del conto disponente perde il suo diritto sui titoli
 contabili.
 
+9
+
+10
+
+8
+
+Introdotto dal n. I 8 della LF del 12 dic. 2014 concernente l’attuazione delle
+Raccomandazioni del Gruppo d’azione finanziaria rivedute nel 2012, in vigore dal
+1° lug. 2015 (RU 2015 1389; FF 2014 563).
+RS 220
+
+L sui titoli contabili
+
+957.1
+
 3 Sono salve le norme concernenti l’acquisto mediante successione a titolo univer-
 
 sale o esecuzione forzata.
@@ -560,13 +590,6 @@ tuita con effetto nei confronti di terzi anche mediante un accordo irrevocabile 
 titolare del conto e l’ente di custodia, secondo cui quest’ultimo deve eseguire le
 istruzioni del beneficiario della garanzia senza ulteriore consenso o partecipazione
 del titolare del conto.
-
-8
-
-957.1
-
-LF
-
 2 La garanzia può riferirsi a:
 
 a.
@@ -613,11 +636,20 @@ b.
 1. nulle,
 2. che non provengono dal titolare del conto o dal suo rappresentante,
 3. revocate tempestivamente dal titolare del conto, o
-4. contestate a causa di un errore nella dichiarazione o nella trasmissione,
-dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle
-obbligazioni9;
+
+9
+
+957.1
+
+Titoli contabili
+
+4.
 
 c.
+
+contestate a causa di un errore nella dichiarazione o nella trasmissione,
+dolo o timore ragionevole; è fatto salvo l’articolo 26 del Codice delle
+obbligazioni11;
 
 l’accredito sul conto titoli dell’acquirente non è conforme alle istruzioni o
 non è avvenuto entro il termine usuale per l’esecuzione.
@@ -631,17 +663,6 @@ tenuto a conoscerlo.
 3 Per il titolare del conto, lo storno ripristina la situazione anteriore all’addebito.
 
 Sono salve le pretese di risarcimento secondo le disposizioni del Codice delle obbligazioni.
-
-9
-
-RS 220
-
-9
-
-957.1
-
-Titoli contabili
-
 4 Le pretese secondo il presente articolo si prescrivono in un anno dopo la scoperta
 
 del vizio, ma in ogni caso in cinque anni dopo il giorno dell’addebito.
@@ -684,15 +705,24 @@ Protezione dell’acquisto in buona fede
 
 bili conformemente agli articoli 24, 25 o 26 è protetto nel suo acquisto anche se:
 a.
+11
+
+10
 
 l’alienante non era autorizzato a disporre dei titoli contabili; o
+RS 220
+
+L sui titoli contabili
 
 b.
+
+957.1
 
 l’accredito dei titoli contabili sul conto titoli dell’alienante è stato stornato.
 
 2 Se l’acquisto non è protetto, l’acquirente è tenuto, secondo le disposizioni del
-Codice delle obbligazioni10 concernenti l’indebito arricchimento, a restituire lo
+
+Codice delle obbligazioni12 concernenti l’indebito arricchimento, a restituire lo
 stesso numero di titoli contabili della stessa categoria. I diritti di terzi non ne sono
 pregiudicati. Restano salve altre pretese secondo le disposizioni del Codice delle
 obbligazioni.
@@ -701,17 +731,6 @@ obbligazioni.
 esecuzione forzata finalizzata all’esecuzione generale, l’avente diritto può separare
 dalla massa lo stesso numero di titoli contabili della stessa categoria, se simili titoli
 contabili si trovano nella massa.
-
-10
-
-10
-
-RS 220
-
-957.1
-
-LF
-
 4 Le pretese di cui al capoverso 2 si prescrivono in un anno dopo che l’avente diritto
 
 ha avuto conoscenza della sua pretesa e della persona del suo debitore, ma in ogni
@@ -752,6 +771,17 @@ Facoltà di realizzazione
 
 una garanzia, il suo beneficiario può realizzarla alle condizioni definite nel contratto
 di garanzia:
+
+12
+
+RS 220
+
+11
+
+957.1
+
+Titoli contabili
+
 a.
 
 vendendo i titoli contabili e computandone il prezzo nel credito garantito; o
@@ -771,13 +801,6 @@ la realizzazione dei titoli contabili sono adempiute.
 
 che le condizioni pertinenti siano adempiute risponde del danno nei confronti del
 garante.
-
-11
-
-957.1
-
-Titoli contabili
-
 Art. 32
 
 Avviso e conteggio
@@ -794,7 +817,7 @@ Art. 33
 1 Sempre che il presente articolo non disponga diversamente, l’ente di custodia
 
 risponde dei danni derivanti dalla custodia o dal trasferimento di titoli contabili nei
-confronti del titolare del conto secondo le norme del Codice delle obbligazioni11.
+confronti del titolare del conto secondo le norme del Codice delle obbligazioni13.
 2 L’ente di custodia che fa custodire lecitamente titoli contabili presso un ente di
 
 subcustodia risponde della debita diligenza nello scegliere e nell’istruire l’ente di
@@ -819,6 +842,16 @@ costituisce un’unità economica con l’ente di custodia.
 
 l’investitore.
 
+13
+
+12
+
+RS 220
+
+L sui titoli contabili
+
+957.1
+
 Capitolo 8: Disposizioni finali
 Art. 34
 
@@ -833,17 +866,6 @@ Disposizioni transitorie
 
 custodia devono fare allestire il registro principale presso un ente di custodia e farvi
 iscrivere i diritti valori entro sei mesi dall’entrata in vigore della presente legge.
-
-11
-
-12
-
-RS 220
-
-957.1
-
-LF
-
 2 Se prima dell’entrata in vigore della presente legge si sono prese disposizioni in
 
 merito a titoli di credito, certificati globali o diritti valori custoditi collettivamente e
@@ -857,12 +879,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:12 1° gennaio 2010
+Data dell'entrata in vigore:14 1° gennaio 2010
 Art. 470 cpv. 2bis del codice delle obbligazioni (n. 3 dell’all.): 1° ottobre 2009
 
-12
+14
 
-DCF del 6 mag. 2009 (RU 2009 3589)
+DCF del 6 mag. 2009
 
 13
 
@@ -876,68 +898,10 @@ Allegato
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
 
-1. Codice civile13
-Art. 901 cpv. 3
-…
+...15
 
-2. Legge del 25 giugno 193014 sulle obbligazioni fondiarie
-Art. 7
-…
-Art. 8
-…
-Art. 9
-…
-
-3. Codice delle obbligazioni15
-Art. 470 cpv. 2bis
-2bis …
-
-Art. 622 cpv. 1
-…
-Art. 627 n. 14
-…
-
-13
-14
 15
 
 14
 
-RS 210. La modifica qui appresso é inserita nel codice menzionato.
-RS 211.423.4. Le modifiche qui appresso sono inserite nella L menzionata.
-RS 220. Le modifiche qui appresso sono inserite nel codice menzionato.
-
-957.1
-
-LF
-
-Art. 973a
-…
-Art. 973b
-…
-Art. 973c
-…
-
-4. Legge federale dell’11 aprile 188916 sulla esecuzione e sul fallimento
-Art. 287 cpv. 3
-…
-
-5. Legge dell’8 novembre 193417 sulle banche
-Capo ottavo (art. 17)
-Abrogato
-Art. 37d
-…
-
-16
-17
-
-RS 281.1. La modifica qui appresso é inserita nella L menzionata.
-RS 952.0. La modifica qui appresso é inserita nella L menzionata.
-
-15
-
-957.1
-
-16
-
-Titoli contabili
+Le mod. possono essere consultate alla RU 2009 3577.
