@@ -4,375 +4,264 @@ sr: "822.111.52"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/127"
 title: "Verordnung des WBF vom 20. März 2001 über gefährliche und beschwerliche Arbeiten bei Schwangerschaft und Mutterschaft (Mutterschutzverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-127-20130101-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/127/20150701/de/xml/fedlex-data-admin-ch-eli-cc-2001-127-20150701-de-xml-7.xml"
+format: "akn"
 ---
 
-Verordnung des WBF
-über gefährliche und beschwerliche Arbeiten
-bei Schwangerschaft und Mutterschaft
-
 822.111.52
+
+Verordnung des WBF <br>über gefährliche und beschwerliche Arbeiten bei Schwangerschaft und Mutterschaft
 
 (Mutterschutzverordnung)
-vom 20. März 2001 (Stand am 1. Januar 2013)
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
-gestützt auf Artikel 62 Absatz 4 der Verordnung 1 vom 10. Mai 20002
-zum Arbeitsgesetz (ArGV 1),
+vom 20. März 2001 (Stand am 1. Juli 2015)
+
+Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
+
+gestützt auf Artikel 62 Absatz 4 der Verordnung 1 vom 10. Mai 2000[^2] zum Arbeitsgesetz (ArGV 1),
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-1. Abschnitt: Gegenstand
-Art. 1
-1 Diese Verordnung regelt die Kriterien für die Beurteilung der gefährlichen und
+# 1. Kapitel: Allgemeine Bestimmungen
 
-beschwerlichen Arbeiten (Risikobeurteilung) nach Artikel 62 Absatz 3 ArGV 1 und
-umschreibt Stoffe, Mikroorganismen und Arbeiten mit einem hohen Gefahrenpotenzial für Mutter und Kind (Ausschlussgründe) nach Artikel 62 Absatz 4 ArGV 1.
-2 Sie bezeichnet:
+## 1. Abschnitt: Gegenstand
 
-a.
+###### Art. 1
 
-die fachlich kompetenten Personen nach Artikel 63 Absatz 1 ArGV 1, die
-für die Beurteilung der Risiken für Mutter und Kind oder der Ausschlussgründe (Beschäftigungsverbote) beizuziehen sind;
+<sup>1</sup> Diese Verordnung regelt die Kriterien für die Beurteilung der gefährlichen und beschwerlichen Arbeiten (Risikobeurteilung) nach Artikel 62 Absatz 3 ArGV 1 und umschreibt Stoffe, Mikroorganismen und Arbeiten mit einem hohen Gefahrenpotenzial für Mutter und Kind (Ausschlussgründe) nach Artikel 62 Absatz 4 ArGV 1.
 
-b.
+<sup>2</sup>
 
-die Personen, welche die Wirksamkeit der getroffenen Schutzmassnahmen
-nach Artikel 62 Absatz 1 ArGV 1 überprüfen.
+Sie bezeichnet:
 
-2. Abschnitt: Überprüfung von Schutzmassnahmen
-Art. 23
+- a. die fachlich kompetenten Personen nach Artikel 63 Absatz 1 ArGV 1, die für die Beurteilung der Risiken für Mutter und Kind oder der Ausschlussgründe (Beschäftigungsverbote) beizuziehen sind;
+- b. die Personen, welche die Wirksamkeit der getroffenen Schutzmassnahmen nach Artikel 62 Absatz 1 ArGV 1 überprüfen.
 
-Grundsatz
+## 2. Abschnitt: Überprüfung von Schutzmassnahmen
 
-1 Die Beurteilung des Gesundheitszustandes der schwangeren Frau oder der stillen-
+###### Art. 2[^3] Grundsatz
 
-den Mutter im Rahmen der Überprüfung der Wirksamkeit von getroffenen Schutzmassnahmen nach Artikel 62 Absatz 2 ArGV 1 ist durch den Arzt oder die Ärztin
-AS 2001 935
-1
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-2
-SR 822.111
-3
-Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4487).
+<sup>1</sup> Die Beurteilung des Gesundheitszustandes der schwangeren Frau oder der stillenden Mutter im Rahmen der Überprüfung der Wirksamkeit von getroffenen Schutzmassnahmen nach Artikel 62 Absatz 2 ArGV 1 ist durch den Arzt oder die Ärztin vorzunehmen, der oder die im Rahmen der Schwangerschaft die Arbeitnehmerin medizinisch betreut.
 
-1
+<sup>2</sup>
 
-822.111.52
+Der Arzt oder die Ärztin nimmt eine Eignungsuntersuchung an der schwangeren Frau oder der stillenden Mutter vor. Er oder sie berücksichtigt bei der Beurteilung:
 
-Arbeitnehmerschutz
+- a. die Befragung und Untersuchung der Arbeitnehmerin;
+- b. das Ergebnis der vom Betrieb durch eine fachlich kompetente Person nach Artikel 17 veranlassten Risikobeurteilung;
+- c. allenfalls weitere Informationen, die er oder sie aufgrund einer Rücksprache mit dem Verfasser oder der Verfasserin der Risikobeurteilung oder dem Arbeitgeber erhalten hat.
 
-vorzunehmen, der oder die im Rahmen der Schwangerschaft die Arbeitnehmerin
-medizinisch betreut.
-2 Der Arzt oder die Ärztin nimmt eine Eignungsuntersuchung an der schwangeren
+<sup>3</sup>
 
-Frau oder der stillenden Mutter vor. Er oder sie berücksichtigt bei der Beurteilung:
-a.
+Eine schwangere Frau oder eine stillende Mutter darf im von einer Gefahr betroffenen Betrieb oder Betriebsteil nicht beschäftigt werden, wenn der Arzt oder die Ärztin auf der Grundlage der Befragung und der Untersuchung feststellt, dass:
 
-die Befragung und Untersuchung der Arbeitnehmerin;
+- a. keine oder eine ungenügende Risikobeurteilung vorgenommen wurde;
+- b. die nach der Risikobeurteilung erforderlichen Schutzmassnahmen nicht umgesetzt oder nicht eingehalten werden;
+- c. die nach der Risikobeurteilung getroffenen Schutzmassnahmen nicht genügend wirksam sind; oder
+- d. Hinweise auf eine Gefährdung bestehen.
 
-b.
+###### Art. 3 Ärztliches Zeugnis
 
-das Ergebnis der vom Betrieb durch eine fachlich kompetente Person nach
-Artikel 17 veranlassten Risikobeurteilung;
+<sup>1</sup> Der untersuchende Arzt oder die untersuchende Ärztin hält in einem Zeugnis fest, ob eine Beschäftigung am betreffenden Arbeitsplatz vorbehaltlos, nur unter bestimmten Voraussetzungen oder nicht mehr möglich ist.
 
-c.
+<sup>2</sup> Der untersuchende Arzt oder die untersuchende Ärztin teilt der betroffenen Arbeitnehmerin und dem Arbeitgeber das Ergebnis der Beurteilung nach Absatz 1 mit, damit der Arbeitgeber nötigenfalls die erforderlichen Massnahmen im von der Gefahr betroffenen Betrieb oder Betriebsteil treffen kann.
 
-allenfalls weitere Informationen, die er oder sie aufgrund einer Rücksprache
-mit dem Verfasser oder der Verfasserin der Risikobeurteilung oder dem
-Arbeitgeber erhalten hat.
-
-3 Eine schwangere Frau oder eine stillende Mutter darf im von einer Gefahr betrof-
-
-fenen Betrieb oder Betriebsteil nicht beschäftigt werden, wenn der Arzt oder die
-Ärztin auf der Grundlage der Befragung und der Untersuchung feststellt, dass:
-a.
-
-keine oder eine ungenügende Risikobeurteilung vorgenommen wurde;
-
-b.
-
-die nach der Risikobeurteilung erforderlichen Schutzmassnahmen nicht
-umgesetzt oder nicht eingehalten werden;
-
-c.
-
-die nach der Risikobeurteilung getroffenen Schutzmassnahmen nicht genügend wirksam sind; oder
-
-d.
-
-Hinweise auf eine Gefährdung bestehen.
-
-Art. 3
-
-Ärztliches Zeugnis
-
-1 Der untersuchende Arzt oder die untersuchende Ärztin hält in einem Zeugnis fest,
-
-ob eine Beschäftigung am betreffenden Arbeitsplatz vorbehaltlos, nur unter
-bestimmten Voraussetzungen oder nicht mehr möglich ist.
-2 Der untersuchende Arzt oder die untersuchende Ärztin teilt der betroffenen Arbeit-
-
-nehmerin und dem Arbeitgeber das Ergebnis der Beurteilung nach Absatz 1 mit,
-damit der Arbeitgeber nötigenfalls die erforderlichen Massnahmen im von der
-Gefahr betroffenen Betrieb oder Betriebsteil treffen kann.
-Art. 4
-
-Kostentragung
+###### Art. 4 Kostentragung
 
 Der Arbeitgeber trägt die Kosten für die Aufwendungen nach den Artikeln 2 und 3.
 
-2
+# 2. Kapitel: Risikobeurteilung und Ausschlussgründe
 
-Mutterschutzverordnung
+## 1. Abschnitt: Beurteilungskriterien der Gefährdung
 
-822.111.52
+###### Art. 5[^4] Vermutung der Gefährdung
 
-2. Kapitel: Risikobeurteilung und Ausschlussgründe
-1. Abschnitt: Beurteilungskriterien der Gefährdung
-Art. 54
+Sind die Voraussetzungen nach den Artikeln 7–13 erfüllt, wird eine Gefährdung von Mutter und Kind vermutet.
 
-Vermutung der Gefährdung
+###### Art. 6 Gewichtung der Kriterien
 
-Sind die Voraussetzungen nach den Artikeln 7–13 erfüllt, wird eine Gefährdung von
-Mutter und Kind vermutet.
-Art. 6
+Bei der Gewichtung der Kriterien sind auch die konkreten Umstände im Betrieb zu berücksichtigen wie namentlich das Zusammenwirken verschiedener Belastungen, die Expositionsdauer, die Häufigkeit der Belastung oder der Gefährdung und weitere Faktoren, die einen positiven oder negativen Einfluss auf das abzuschätzende Gefahrenpotenzial haben können.
 
-Gewichtung der Kriterien
+###### Art. 7 Bewegen schwerer Lasten
 
-Bei der Gewichtung der Kriterien sind auch die konkreten Umstände im Betrieb zu
-berücksichtigen wie namentlich das Zusammenwirken verschiedener Belastungen,
-die Expositionsdauer, die Häufigkeit der Belastung oder der Gefährdung und weitere
-Faktoren, die einen positiven oder negativen Einfluss auf das abzuschätzende Gefahrenpotenzial haben können.
-Art. 7
+<sup>1</sup> Als gefährlich oder beschwerlich für Schwangere gelten bis zum Ende des sechsten Schwangerschaftsmonats das regelmässige Versetzen von Lasten von mehr als 5 kg oder das gelegentliche Versetzen von Lasten von mehr als 10 kg sowie bei der Bedienung mechanischer Hilfsmittel wie Hebeln und Kurbeln ein maximaler Kraftaufwand in beliebiger Richtung, der dem Heben oder dem Tragen einer Last von mehr als 5 beziehungsweise 10 kg entspricht.[^5]
 
-Bewegen schwerer Lasten
+<sup>2</sup> Ab dem siebten Schwangerschaftsmonat dürfen Schwangere schwere Lasten im Sinn von Absatz 1 nicht mehr bewegen*.*
 
-1 Als gefährlich oder beschwerlich für Schwangere gelten bis zum Ende des sechsten
+###### Art. 8 Arbeiten bei Kälte oder Hitze oder bei Nässe
 
-Schwangerschaftsmonats das regelmässige Versetzen von Lasten von mehr als 5 kg
-oder das gelegentliche Versetzen von Lasten von mehr als 10 kg sowie bei der
-Bedienung mechanischer Hilfsmittel wie Hebeln und Kurbeln ein maximaler Kraftaufwand in beliebiger Richtung, der dem Heben oder dem Tragen einer Last von
-mehr als 5 beziehungsweise 10 kg entspricht.5
-2 Ab dem siebten Schwangerschaftsmonat dürfen Schwangere schwere Lasten im
+Als gefährlich oder beschwerlich für Schwangere gelten Arbeiten in Innenräumen bei Raumtemperaturen unter –5° C oder über 28° C sowie die regelmässige Beschäftigung mit Arbeiten, die mit starker Nässe verbunden sind. Bei Temperaturen, die 15° C unterschreiten, sind warme Getränke bereit zu stellen. Arbeiten bei Temperaturen unter 10° C bis –5° C sind zulässig, sofern der Arbeitgeber eine Bekleidung zur Verfügung stellt, die der thermischen Situation und der Tätigkeit angepasst ist. Bei der Beurteilung der Raumtemperatur sind auch Faktoren wie die Luftfeuchtigkeit, die Luftgeschwindigkeit oder die Dauer der Exposition zu berücksichtigen.
 
-Sinn von Absatz 1 nicht mehr bewegen.
+###### Art. 9 Bewegungen und Körperhaltungen, die zu vorzeitiger Ermüdung führen
 
-Art. 8
+Als gefährlich oder beschwerlich gelten während der Schwangerschaft und bis zur 16. Woche nach der Niederkunft Tätigkeiten, die mit häufig auftretenden ungünstigen Bewegungen oder Körperhaltungen verbunden sind, wie z. B. sich erheblich Strecken oder Beugen, dauernd Kauern oder sich gebückt Halten sowie Tätigkeiten mit fixierten Körperhaltungen ohne Bewegungsmöglichkeit. Ebenso gehören dazu äussere Krafteinwirkungen auf den Körper wie Stösse, Vibrationen und Erschütterungen.
 
-Arbeiten bei Kälte oder Hitze oder bei Nässe
+###### Art. 10[^6] Mikroorganismen
 
-Als gefährlich oder beschwerlich für Schwangere gelten Arbeiten in Innenräumen
-bei Raumtemperaturen unter –5° C oder über 28° C sowie die regelmässige Beschäftigung mit Arbeiten, die mit starker Nässe verbunden sind. Bei Temperaturen,
-die 15° C unterschreiten, sind warme Getränke bereit zu stellen. Arbeiten bei Temperaturen unter 10° C bis –5° C sind zulässig, sofern der Arbeitgeber eine Bekleidung zur Verfügung stellt, die der thermischen Situation und der Tätigkeit angepasst
-ist. Bei der Beurteilung der Raumtemperatur sind auch Faktoren wie die Luftfeuchtigkeit, die Luftgeschwindigkeit oder die Dauer der Exposition zu berücksichtigen.
-Art. 9
+<sup>1</sup> Bei einer Exposition gegenüber Mikroorganismen der Gruppen 2–4 nach Anhang 2.1 der Verordnung vom 25. August 1999[^7] über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV) muss im Rahmen einer Risikobeurteilung die Gesundheitsgefährdung für Mutter und Kind im Kontext der Tätigkeiten, des Immunstatus der Arbeitnehmerin und der getroffenen Schutzmassnahmen bewertet werden. Es ist sicherzustellen, dass eine solche Exposition zu keiner Schädigung von Mutter und Kind führt.
 
-Bewegungen und Körperhaltungen,
-die zu vorzeitiger Ermüdung führen
+<sup>2</sup> Beim Umgang mit Mikroorganismen der Gruppe 2, von denen bekannt ist, dass sie fruchtschädigend wirken können, wie das Rötelnvirus oder Toxoplasma, ist eine Beschäftigung von schwangeren Frauen und stillenden Müttern nicht zulässig; davon ausgenommen sind Fälle, in denen nachgewiesen ist, dass die Arbeitnehmerin durch Immunisierung ausreichend dagegen geschützt ist. Die Arbeiten mit den übrigen Mikroorganismen der Gruppe 2 sind für schwangere Frauen und stillende Mütter nur zulässig, wenn durch eine Risikobeurteilung der Nachweis erbracht wird, dass sowohl für die Mutter als auch für das Kind eine Gesundheitsgefährdung ausgeschlossen ist.
 
-Als gefährlich oder beschwerlich gelten während der Schwangerschaft und bis zur
-16. Woche nach der Niederkunft Tätigkeiten, die mit häufig auftretenden ungünsti4
-5
+<sup>3</sup> Beim Umgang mit Mikroorganismen der Gruppe 3 oder 4 ist eine Beschäftigung von schwangeren Frauen und stillenden Müttern nicht zulässig; davon ausgenommen sind Fälle, in denen nachgewiesen ist, dass die Arbeitnehmerin durch Immunisierung ausreichend dagegen geschützt ist.
 
-Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4487).
-Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4487).
+###### Art. 11[^8] Einwirkung von Lärm
 
-3
+Schwangere dürfen an Arbeitsplätzen mit einem Schalldruckpegel von ≥85 dB(A) (L<sub>EX</sub> 8 Std) nicht beschäftigt werden. Belastungen durch Infra- oder Ultraschall sind gesondert zu beurteilen.
 
-822.111.52
+###### Art. 12 Arbeiten unter Einwirkung von ionisierender und nichtionisierender Strahlung[^9]
 
-Arbeitnehmerschutz
+<sup>1</sup> Ab Kenntnis einer Schwangerschaft bis zu ihrem Ende darf für beruflich strahlenexponierte Frauen die Äquivalentdosis an der Oberfläche des Abdomens 2 mSv und die effektive Dosis als Folge einer Inkorporation 1 mSv nicht überschreiten (Art. 36 Abs. 2 Strahlenschutzverordnung vom 22. Juni 1994[^10]).
 
-gen Bewegungen oder Körperhaltungen verbunden sind, wie z. B. sich erheblich
-Strecken oder Beugen, dauernd Kauern oder sich gebückt Halten sowie Tätigkeiten
-mit fixierten Körperhaltungen ohne Bewegungsmöglichkeit. Ebenso gehören dazu
-äussere Krafteinwirkungen auf den Körper wie Stösse, Vibrationen und Erschütterungen.
-Art. 106
+<sup>2</sup> Stillende Frauen dürfen keine Arbeiten mit radioaktiven Stoffen ausführen, bei denen die Gefahr einer Inkorporation oder radioaktiven Kontamination besteht (Art. 36 Abs. 3 Strahlenschutzverordnung vom 22. Juni 1994).
 
-Mikroorganismen
+<sup>3</sup> Ab Kenntnis einer Schwangerschaft bis zu ihrem Ende ist sicherzustellen, dass die Exposition gegenüber nichtionisierenden Strahlungen zu keinen Schädigungen für Mutter und Kind führt. Die Grenzwerte nach Anhang 1 sind in jedem Fall einzuhalten.[^11]
 
-1 Bei
+###### Art. 13[^12] Einwirkung von chemischen Gefahrstoffen
 
-einer Exposition gegenüber Mikroorganismen der Gruppen 2–4 nach
-Anhang 2.1 der Verordnung vom 25. August 19997 über den Schutz der Arbeitnehmerinnen und Arbeitnehmer vor Gefährdung durch Mikroorganismen (SAMV)
-muss im Rahmen einer Risikobeurteilung die Gesundheitsgefährdung für Mutter und
-Kind im Kontext der Tätigkeiten, des Immunstatus der Arbeitnehmerin und der
-getroffenen Schutzmassnahmen bewertet werden. Es ist sicherzustellen, dass eine
-solche Exposition zu keiner Schädigung von Mutter und Kind führt.
+<sup>1</sup> Es ist sicherzustellen, dass die Exposition gegenüber Gefahrstoffen zu keinen Schädigungen für Mutter und Kind führt. Insbesondere sind die in der Schweiz gemäss Grenzwertliste der Schweizerischen Unfallversicherungsanstalt (SUVA) gültigen Expositionsgrenzwerte einzuhalten.
 
-2 Beim Umgang mit Mikroorganismen der Gruppe 2, von denen bekannt ist, dass sie
+<sup>2</sup>
 
-fruchtschädigend wirken können, wie das Rötelnvirus oder Toxoplasma, ist eine
-Beschäftigung von schwangeren Frauen und stillenden Müttern nicht zulässig;
-davon ausgenommen sind Fälle, in denen nachgewiesen ist, dass die Arbeitnehmerin
-durch Immunisierung ausreichend dagegen geschützt ist. Die Arbeiten mit den
-übrigen Mikroorganismen der Gruppe 2 sind für schwangere Frauen und stillende
-Mütter nur zulässig, wenn durch eine Risikobeurteilung der Nachweis erbracht wird,
-dass sowohl für die Mutter als auch für das Kind eine Gesundheitsgefährdung ausgeschlossen ist.
-3 Beim Umgang mit Mikroorganismen der Gruppe 3 oder 4 ist eine Beschäftigung
+Als für Mutter und Kind besonders gefährlich gelten insbesondere:
 
-von schwangeren Frauen und stillenden Müttern nicht zulässig; davon ausgenommen sind Fälle, in denen nachgewiesen ist, dass die Arbeitnehmerin durch Immunisierung ausreichend dagegen geschützt ist.
-Art. 118
+- a.[^13]
+  Arbeiten mit gesundheitsgefährdenden Stoffen oder Zubereitungen, die eingestuft sind mit mindestens einem der nachfolgenden Gefahrenhinweise (H‑Sätze) nach der in Anhang 2 Ziffer 1 der Chemikalienverordnung vom 5. Juni 2015[^14] genannten Fassung der Verordnung (EG) Nr. 1272/2008[^15], sowie Arbeiten mit Gegenständen, aus welchen diese Stoffe oder Zubereitungen unter normalen oder vernünftigerweise vorhersehbaren Verwendungsbedingungen freigesetzt werden sollen:
+  - 1. Keimzellmutagenität: Kategorie 1A, 1B oder 2 (H340, H341),
+  - 2. Karzinogenität: Kategorie 1A, 1B oder 2 (H350, H350i, H351),
+  - 3. Reproduktionstoxizität: Kategorie 1A, 1B oder 2 oder die zusätzliche Kategorie im Fall von Wirkungen auf oder über die Laktation (H360, H360D, H360FD, H360Fd, H360Df, H361, H361d, H361fd, H362),
+  - 4. spezifische Zielorgan-Toxizität nach einmaliger Exposition: Kategorie 1 oder 2 (H370, H371);
+- b. Quecksilber und Quecksilberverbindungen;
+- c. Mitosehemmstoffe;
+- d. Kohlenmonoxid.
 
-Einwirkung von Lärm
+<sup>3</sup> Als für Mutter und Kind besonders gefährlich gelten auch Arbeiten mit gesundheitsgefährdenden Stoffen und Zubereitungen, die, anstatt mit den H-Sätzen nach Absatz 2 Buchstabe a, mit den entsprechenden Risikosätzen (R‑Sätzen) nach der Chemikalienverordnung vom 18. Mai 2005[^16] gekennzeichnet wurden. Die Entsprechungen zwischen den H-Sätzen und den R-Sätzen sind in Anhang 2 festgelegt.[^17]
 
-Schwangere dürfen an Arbeitsplätzen mit einem Schalldruckpegel von ≥85 dB(A)
-(LEX 8 Std) nicht beschäftigt werden. Belastungen durch Infra- oder Ultraschall sind
-gesondert zu beurteilen.
-Art. 12
+<sup>4</sup> Für Absatz 2 Buchstabe a sind die Übergangsbestimmungen nach Anhang 2 Ziffer 4 der Chemikalienverordnung vom 5. Juni 2015 anwendbar.[^18]
 
-Arbeiten unter Einwirkung von ionisierender Strahlung
+## 2. Abschnitt:[^19] Stark belastende Arbeitszeitsysteme
 
-1 Ab Kenntnis einer Schwangerschaft bis zu ihrem Ende darf für beruflich strahlen-
+###### Art. 14
 
-exponierte Frauen die Äquivalentdosis an der Oberfläche des Abdomens 2 mSv und
-die effektive Dosis als Folge einer Inkorporation 1 mSv nicht überschreiten (Art. 36
-Abs. 2 Strahlenschutzverordnung vom 22. Juni 19949).
-6
-7
-8
-9
+Frauen dürfen während der gesamten Schwangerschaft und danach während der Stillzeit nicht Nacht- und Schichtarbeit leisten, wenn diese mit gefährlichen oder beschwerlichen Arbeiten nach den Artikeln 7–13 verbunden sind oder wenn ein besonders gesundheitsbelastendes Schichtsystem vorliegt. Als besonders gesundheitsbelastend gelten Schichtsysteme, die eine regelmässige Rückwärtsrotation aufweisen (Nacht‑, Spät‑, Frühschicht), oder solche mit mehr als drei hintereinander liegenden Nachtschichten.
 
-4
+## 3. Abschnitt:[^20] Ausschlussgründe
 
-Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4487).
-SR 832.321
-Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4487).
-SR 814.501
+###### Art. 15 Akkordarbeit und taktgebundene Arbeit
 
-Mutterschutzverordnung
+Nicht zulässig ist Arbeit im Akkord oder taktgebundene Arbeit, wenn der Arbeitsrhythmus durch eine Maschine oder technische Einrichtung vorgegeben wird und von der Arbeitnehmerin nicht beeinflusst werden kann.
 
-822.111.52
+###### Art. 16[^21] Besondere Beschäftigungsverbote
 
-2 Stillende Frauen dürfen keine Arbeiten mit radioaktiven Stoffen ausführen, bei
+<sup>1</sup> Schwangere Frauen dürfen nicht beschäftigt werden für Arbeiten bei überdruck wie Arbeiten in Druckkammern oder Taucharbeiten.
 
-denen die Gefahr einer Inkorporation oder radioaktiven Kontamination besteht
-(Art. 36 Abs. 3 Strahlenschutzverordnung vom 22. Juni 1994).
-Art. 1310
+<sup>2</sup> Schwangere Frauen dürfen Räumlichkeiten mit sauerstoffreduzierter Atmosphäre nicht betreten.
 
-Einwirkung von chemischen Gefahrstoffen
+<sup>3</sup> Der Arbeitgeber muss Frauen vor einer Beschäftigung nach den Absätzen 1 und 2 in angemessener Weise über die Gefahren solcher Aktivitäten während der Schwangerschaft informieren. Dabei muss er sie darauf aufmerksam machen, dass die Gefahren ab dem ersten Tag der Schwangerschaft bestehen. Wenn eine Frau Zweifel über das Bestehen einer Schwangerschaft äussert, so sind solche Beschäftigungen in jedem Fall verboten.
 
-1 Es
+# 3. Kapitel: Fachlich kompetente Personen und Information
 
-ist sicherzustellen, dass die Exposition gegenüber Gefahrstoffen zu keinen
-Schädigungen für Mutter und Kind führt. Insbesondere sind die in der Schweiz
-gemäss Grenzwertliste der Schweizerischen Unfallversicherungsanstalt (SUVA)
-gültigen Expositionsgrenzwerte einzuhalten.
+###### Art. 17 Fachlich kompetente Personen
 
-2 Als für Mutter und Kind besonders gefährlich gelten insbesondere:
+<sup>1</sup> Fachlich kompetente Personen nach Artikel 63 Absatz 1 ArGV 1 sind Arbeitsärzte und Arbeitsärztinnen sowie Arbeitshygieniker und Arbeitshygienikerinnen nach der Verordnung vom 25. November 1996[^22] über die Eignung der Spezialistinnen und Spezialisten der Arbeitssicherheit sowie weitere Fachspezialisten, wie Ergonomen, die sich über die notwendigen Kenntnisse und Erfahrungen zur Durchführung einer Risikobeurteilung nach den Artikeln 4 und 5 der genannten Verordnung ausweisen können.
 
-a.
+<sup>2</sup> Es ist sicherzustellen, dass bei der Risikobeurteilung alle zu beurteilenden Fachbereiche kompetent abgedeckt werden.
 
-Stoffe, die gemäss der Chemikalienverordnung vom 18. Mai 200511 als
-krebserzeugend, erbgutverändernd oder fortpflanzungsgefährdend mit den
-Gefahrensätzen R40, R45, R46, R49, R60, R61, R62, R63, R64 oder Kombinationen davon eingestuft sind;
+###### Art. 18 Information
 
-b.
+<sup>1</sup> Der Arbeitgeber sorgt dafür, dass die zur Risikobeurteilung beigezogenen Personen zu allen Informationen gelangen, die für eine Beurteilung der betrieblichen Situation und zur Überprüfung der getroffenen Schutzmassnahmen notwendig sind.
 
-Quecksilber und Quecksilberverbindungen;
+<sup>2</sup> Der Arbeitgeber sorgt auch dafür, dass der Arzt oder die Ärztin nach Artikel 2 zu den für die Beurteilung der Beschäftigung der schwangeren Frau oder stillenden Mutter notwendigen Informationen gelangt.
 
-c.
+# 4. Kapitel: Schlussbestimmung
 
-Mitosehemmstoffe;
+###### Art. 19
 
-d.
-
-Kohlenmonoxid.
-
-2. Abschnitt:12 Stark belastende Arbeitszeitsysteme
-Art. 14
-Frauen dürfen während der gesamten Schwangerschaft und danach während der
-Stillzeit nicht Nacht- und Schichtarbeit leisten, wenn diese mit gefährlichen oder
-beschwerlichen Arbeiten nach den Artikeln 7–13 verbunden sind oder wenn ein
-besonders gesundheitsbelastendes Schichtsystem vorliegt. Als besonders gesundheitsbelastend gelten Schichtsysteme, die eine regelmässige Rückwärtsrotation aufweisen (Nacht-, Spät-, Frühschicht), oder solche mit mehr als drei hintereinander
-liegenden Nachtschichten.
-
-3. Abschnitt:13 Ausschlussgründe
-Art. 15
-
-Akkordarbeit und taktgebundene Arbeit
-
-Nicht zulässig ist Arbeit im Akkord oder taktgebundene Arbeit, wenn der Arbeitsrhythmus durch eine Maschine oder technische Einrichtung vorgegeben wird und
-von der Arbeitnehmerin nicht beeinflusst werden kann.
-10
-11
-12
-13
-
-Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4487).
-SR 813.11
-Ursprünglich 3. Abschn.
-Ursprünglich 4. Abschn.
-
-5
-
-822.111.52
-Art. 1614
-
-Arbeitnehmerschutz
-
-Besondere Beschäftigungsverbote
-
-1 Schwangere Frauen dürfen nicht beschäftigt werden für Arbeiten bei Überdruck
-
-wie Arbeiten in Druckkammern oder Taucharbeiten.
-2 Schwangere Frauen dürfen Räumlichkeiten mit sauerstoffreduzierter Atmosphäre
-
-nicht betreten.
-3 Der Arbeitgeber muss Frauen vor einer Beschäftigung nach den Absätzen 1 und 2
-
-in angemessener Weise über die Gefahren solcher Aktivitäten während der Schwangerschaft informieren. Dabei muss er sie darauf aufmerksam machen, dass die
-Gefahren ab dem ersten Tag der Schwangerschaft bestehen. Wenn eine Frau Zweifel
-über das Bestehen einer Schwangerschaft äussert, so sind solche Beschäftigungen in
-jedem Fall verboten.
-
-3. Kapitel: Fachlich kompetente Personen und Information
-Art. 17
-
-Fachlich kompetente Personen
-
-1 Fachlich kompetente Personen nach Artikel 63 Absatz 1 ArGV 1 sind Arbeitsärzte
-
-und Arbeitsärztinnen sowie Arbeitshygieniker und Arbeitshygienikerinnen nach der
-Verordnung vom 25. November 199615 über die Eignung der Spezialistinnen und
-Spezialisten der Arbeitssicherheit sowie weitere Fachspezialisten, wie Ergonomen,
-die sich über die notwendigen Kenntnisse und Erfahrungen zur Durchführung einer
-Risikobeurteilung nach den Artikeln 4 und 5 der genannten Verordnung ausweisen
-können.
-2 Es ist sicherzustellen, dass bei der Risikobeurteilung alle zu beurteilenden Fach-
-
-bereiche kompetent abgedeckt werden.
-Art. 18
-
-Information
-
-1 Der Arbeitgeber sorgt dafür, dass die zur Risikobeurteilung beigezogenen Perso-
-
-nen zu allen Informationen gelangen, die für eine Beurteilung der betrieblichen
-Situation und zur Überprüfung der getroffenen Schutzmassnahmen notwendig sind.
-2 Der Arbeitgeber sorgt auch dafür, dass der Arzt oder die Ärztin nach Artikel 2 zu
-
-den für die Beurteilung der Beschäftigung der schwangeren Frau oder stillenden
-Mutter notwendigen Informationen gelangt.
-
-4. Kapitel: Schlussbestimmung
-Art. 19
 Diese Verordnung tritt am 1. April 2001 in Kraft.
-14
-15
 
-6
+Anhang 1
 
-Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4487).
-SR 822.116
+(Art. 12 Abs. 3)
+
+# Grenzwerte für die Exposition von schwangeren<br>Arbeitnehmerinnen durch nichtionisierende Strahlung
+
+## 1. Grenzwerte für die Exposition in einem Feld einer einzigen Frequenz
+
+|  | Grenzwert für den Effektivwert der Feldgrössen: |  |  |  |
+|---|---|---|---|---|
+| Frequenz | elektrischen <br>Feldstärke E (V/m) | magnetischen <br>Feldstärke H (A/m) | magnetischen <br>Flussdichte B (µT) | Mittelungsdauer <br>(Minuten) |
+| Statische Felder 0 Hz |  |  |  |  |
+| < 1 Hz | – | 32 000 | 40 000 | –* |
+| Niederfrequenter Bereich 1–100 kHz |  |  |  |  |
+| 1–8 Hz | 10 000 | 32 000 / *f* <sup>2</sup> | 40 000 / *f* <sup>2</sup> | –* |
+| 8–25 Hz | 10 000 | 4000 / *f* | 5000 / *f* | –* |
+| 0,025–0,8 kHz | 250 / *f* | 4 / *f* | 5 / *f* | –* |
+| 0,8–3 kHz | 250 / *f* | 5 | 6,25 | –* |
+| 3–100 kHz | 87 | 5 | 6,25 | –* |
+| Hochfrequenter Bereich > 100 kHz |  |  |  |  |
+| 100–150 kHz | 87 | 5 | 6,25 | 6 |
+| 0,15–1 MHz | 87 | 0,73 / *f* | 0,92 / *f* | 6 |
+| 1–10 MHz | 87 / [Bild] | 0,73 / *f* | 0,92 / *f* | 6 |
+| 10–400 MHz | 28 | 0,073 | 0,092 | 6 |
+| 400–2000 MHz | 1,375 [Bild] | 0,0037 [Bild] | 0,0046 [Bild] | 6 |
+| 2–10 GHz | 61 | 0,16 | 0,20 | 6 |
+| 10–300 GHz | 61 | 0,16 | 0,20 | 68 / *f*<sup>1.05</sup> |
+| *f*: Frequenz in der in der ersten Tabellenspalte angegebenen Einheit |  |  |  |  |
+| * Massgebend ist der höchste Effektivwert; dieser darf zu keinem Zeitpunkt überschritten werden. |  |  |  |  |
+
+## 2. Grenzwerte für den Fall gleichzeitiger Exposition in Feldern mit mehreren Frequenzen
+
+Die Berechnung der Grenzwerte für den Fall gleichzeitiger Exposition in Feldern mit mehreren Frequenzen richtet sich nach der Richtlinie der Internationalen Kommission zum Schutz vor nichtionisierender Strahlung über die Begrenzung der Immissionen elektrischer, magnetischer und elektromagnetischer Wechselfelder (bis 300 GHz) (*Guidelines for Limiting Exposure to Time-Varying Electric, Magnetic, and Electro**magnetic Fields (up to 300 GHz)*[^23]) (ICNIRP-Richtlinie).
+
+## 3. Grenzwerte für den Fall von Expositionen mit gepulsten oder oberwellenhaltigen Feldern
+
+Die Berechnung der Grenzwerte für den Fall von Expositionen mit gepulsten sowie oberwellenhaltigen niederfrequenten Feldern bis zu einer Frequenz von 100 kHz richtet sich nach dem ICNIRP-Statement *«Guidance on Determining Compliance of**Exposure**to Pulsed Fields and Complex Nonsinusoidal Waveforms below 100 kHz with ICNIRP Guidelines»*[^24]. Für hochfrequente Felder ab 100 kHz bis 300 GHz gelten die Berechnungen und Bewertungen der ICNIRP-Richtlinie.
+
+Anhang 2
+
+(Art. 13 Abs. 3)
+
+# Entsprechungen zwischen H-Sätzen und R-Sätzen
+
+| **H-Sätze** |  | **R-Sätze** |  |
+|---|---|---|---|
+| Gefahrenklasse, <br>Gefahrenkategorie <br>und Gefahrenkodierung | Kodierung <br>der Gefahrenhinweise | Gefahrenbezeichnung | Kodierung der <br>besonderen Gefahren |
+| Muta. 1A oder 1B | H340 | Muta. Cat. 1 oder 2 | R46 |
+| Muta. 2 | H341 | Muta. Cat. 3 | R68 |
+| Carc. 1A oder 1B | H350 | Carc. Cat. 1 oder 2 | R45 |
+| Carc. 1A oder 1B | H350i | Carc. Cat. 1 oder 2 | R49 |
+| Carc. 2 | H351 | Carc. Cat. 3 | R40 |
+| Repr. 1A oder 1B | H360F | Repr. Cat. 1 oder 2 | R60 |
+| Repr. 1A oder 1B | H360D | Repr. Cat. 1 oder 2 | R61 |
+| Repr. 1A oder 1B | H360FD | Repr. Cat. 1 oder 2 | R60/61 |
+| Repr. 2 | H361f | Repr. Cat. 3 | R62 |
+| Repr. 2 | H361d | Repr. Cat. 3 | R63 |
+| Repr. 2 | H361fd | Repr. Cat. 3 | R62–63 |
+| Lact. | H362 | Muta. Cat. 1 oder 2 | R64 |
+| STOT SE 1 | H370 | T T T T+ T+ T+ | R39/23 R39/24 R39/25 R39/26 R39/27 R39/28 |
+| STOT SE 2 | H371 | Xn Xn Xn | R68/20 R68/21 R68/22 |
+
+[^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) auf den 1. Januar 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^2]: SR 822.111
+[^3]: Fassung gemäss Ziff. I der V des WBF vom 17. September 2008, in Kraft seit 1. Oktober 2008 (AS 2008 4487).
+[^4]: Fassung gemäss Ziff. I der V des WBF vom 17. September 2008, in Kraft seit 1. Oktober 2008 (AS 2008 4487).
+[^5]: Fassung gemäss Ziff. I der V des WBF vom 17. September 2008, in Kraft seit 1. Oktober 2008 (AS 2008 4487).
+[^6]: Fassung gemäss Ziff. I der V des WBF vom 17. September 2008, in Kraft seit 1. Oktober 2008 (AS 2008 4487).
+[^7]: SR 832.321
+[^8]: Fassung gemäss Ziff. I der V des WBF vom 17. September 2008, in Kraft seit 1. Oktober 2008 (AS 2008 4487).
+[^9]: Fassung gemäss Ziff. I der V des WBF vom 23. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 2299).
+[^10]: SR 814.501
+[^11]: Eingefügt durch Ziff. I der V des WBF vom 23. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 2299).
+[^12]: Fassung gemäss Ziff. I der V des WBF vom 17. September 2008, in Kraft seit 1. Oktober 2008 (AS 2008 4487).
+[^13]: Fassung gemäss Ziff. I der V des WBF vom 23. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 2299).
+[^14]: SR 813.11
+[^15]: Verordnung (EG) Nr. 1272/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über die Einstufung, Kennzeichnung und Verpackung von Stoffen und Gemischen, zur Änderung und Aufhebung der Richtlinien 67/548/EWG und 1999/45/EG und zur Änderung der Verordnung (EG) Nr. 1907/2006.
+[^16]: AS 2005 2721; 2007 821;2009 401, 805, 1135; 2010 5223; 2011 5227;2012 6103;2013 201, 3041; 2014 2073, 3857
+[^17]: Eingefügt durch Ziff. I der V des WBF vom 23. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 2299).
+[^18]: Eingefügt durch Ziff. I der V des WBF vom 23. Juni 2015, in Kraft seit 1. Juli 2015 (AS 2015 2299).
+[^19]: Ursprünglich 3. Abschn.
+[^20]: Ursprünglich 4. Abschn.
+[^21]: Fassung gemäss Ziff. I der V des WBF vom 17. Sept. 2008, in Kraft seit 1. Oktober 2008 (AS 2008 4487).
+[^22]: SR 822.116
+[^23]: Guidelines for Limiting Exposure to Time-Varying Electric, Magnetic, and Electromagnetic Fields (up to 300 GHz). Health Physics 74 (4): S. 494–522, hier S. 513; 1998. Die englische Richtlinie kann eingesehen werden unter: www.icnirp.de > Publications > EMF.
+[^24]: Guidance on Determining Compliance of Exposure to Pulsed Fields and Complex Nonsinusoidal Waveforms below 100 kHz with ICNIRP Guidelines. Health Physics 84 (3): S. 383–387; 2003. Das englische Statement kann eingesehen werden unter: www.icnirp.de > Publications > EMF.
