@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/108"
 title: "Ordonnance du 11 février 2004 sur la circulation militaire (OCM)"
 short: "OCM"
 lang: "fr"
-version: "2014-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20140301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20140301-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/108/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-108-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ sur la circulation militaire
 510.710
 
 (OCM)
-du 11 février 2004 (Etat le 1er mars 2014)
+du 11 février 2004 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
-vu les art. 2, 8, 43, 55, 57, 106 de la loi fédérale du 19 décembre 1958
+vu les art. 2, 8, 30, al. 4, 43, 55, 57, 106 de la loi fédérale du 19 décembre 1958
 sur la circulation routière (LCR)1,
-vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée et l’administration
-militaire (loi sur l’armée, LAAM)2,3
+vu l’art. 150, al. 1, de la loi fédérale du 3 février 1995 sur l’armée (LAAM)2,3
 arrête:
 
 Chapitre 14 Dispositions générales
@@ -56,14 +55,20 @@ c.
 aux véhicules ainsi qu’aux montures, aux bêtes de trait et de somme engagés
 à des fins militaires.
 
+2 La présente ordonnance s’applique par analogie aux engagements à l’étranger au
+
+cas où les prescriptions de l’Etat d’accueil ou de la zone d’engagement n’atteignent
+pas les standards de sécurité de l’armée suisse. Chaque engagement à l’étranger est
+réglé par des dispositions spéciales convenues dans des accords internationaux.
+
 RO 2004 945
 1
 RS 741.01
 2
 RS 510.10
 3
-Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
-(RO 2013 1801).
+Nouvelle teneur selon le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1695).
 4
 Au stade initial de l’élaboration du projet, ce chap. comportait 6 art..
 5
@@ -76,11 +81,6 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 
 Organisation et administration
 
-2 La présente ordonnance s’applique par analogie aux engagements à l’étranger au
-
-cas où les prescriptions de l’Etat d’accueil ou de la zone d’engagement n’atteignent
-pas les standards de sécurité de l’armée suisse. Chaque engagement à l’étranger est
-réglé par des dispositions spéciales convenues dans des accords internationaux.
 3 Le personnel civil du Groupement Défense et les collaborateurs d’armasuisse sont
 
 soumis à la législation civile sur la circulation routière et aux dispositions de
@@ -112,15 +112,6 @@ c.
 service militaire: le service de troupe soldé;
 
 d.10 …
-
-6
-7
-8
-9
-10
-
-2
-
 e.
 
 trafic interne d’exploitation: la circulation des véhicules dans les enceintes
@@ -138,6 +129,27 @@ mesures de circulation: les restrictions de circulation, les dispositions pour l
 régulation ou la sécurité du trafic et d’autres mesures qui ont des incidences
 sur le trafic.
 
+Art. 5
+
+Abréviations
+
+1 Les autorités citées ci-après sont désignées par les abréviations suivantes:
+
+a.
+
+6
+7
+8
+9
+10
+
+2
+
+DETEC
+
+Département fédéral de l’environnement, des transports, de
+l’énergie et de la communication;
+
 RS 514.31
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -150,19 +162,6 @@ Abrogée par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO
 510.710
 
 Circulation militaire. O
-
-Art. 5
-
-Abréviations
-
-1 Les autorités citées ci-après sont désignées par les abréviations suivantes:
-
-a.
-
-DETEC
-
-Département fédéral de l’environnement, des transports, de
-l’énergie et de la communication;
 
 b.
 
@@ -511,8 +510,7 @@ service militaire ou lors de ses activités militaires hors du service;
 b.
 
 pour les membres actifs de la police, des sapeurs-pompiers, des services
-sanitaires et de l’administration des douanes lorsqu’ils conduisent des véhicules militaires durant leurs activités hors du service avec un permis de
-conduire civil de la catégorie de permis correspondante.
+sanitaires et de l’administration des douanes lorsqu’ils conduisent des véhicules militaires durant leurs activités hors du service avec un permis de conduire civil de la catégorie de permis correspondante.
 
 4 Toute personne qui conduit des véhicules militaires munie d’une pièce visée aux
 
@@ -522,9 +520,9 @@ Art. 19
 
 Catégories d’autorisations de conduire militaire27
 
-1 Les autorisations de conduire militaire sont délivrées pour les catégories principa-
+1 Les autorisations de conduire militaire sont délivrées pour les catégories princi-
 
-les suivantes:
+pales suivantes:
 
 Code
 
@@ -701,10 +699,10 @@ Art. 25
 
 Permis de conduire civil
 
-1 Toute personne désirant être instruite comme chauffeur doit en principe être titulai-
+1 Toute personne désirant être instruite comme chauffeur doit en principe être titu-
 
-re du permis de conduire civil de la catégorie B sans la restriction 78 (limitation aux
-véhicules équipés d’une boîte à vitesses automatique).
+laire du permis de conduire civil de la catégorie B sans la restriction 78 (limitation
+aux véhicules équipés d’une boîte à vitesses automatique).
 2 Le permis de conduire civil de la catégorie A ou de la sous-catégorie A1 est suffi-
 
 sant pour l’instruction au motocycle.
@@ -764,8 +762,8 @@ Auto-école, instruction à la conduite
 1 Une course est considérée comme école de conduite lorsque le conducteur qui ne
 
 possède pas encore le permis de conduire civil requis est accompagné et instruit
-individuellement par une personne détentrice de l’autorisation d’enseigner la conduite de la catégorie correspondante. Pour ces courses, le véhicule doit être muni d’une
-plaque portant un L blanc sur fond bleu.39
+individuellement par une personne détentrice de l’autorisation d’enseigner la conduite de la catégorie correspondante. Pour ces courses, le véhicule doit être muni
+d’une plaque portant un L blanc sur fond bleu.39
 2 Les autres courses, ordonnées militairement à des fins d’instruction ou d’entraî-
 
 nement, accompagnées ou non, sont considérées comme instruction à la conduite.
@@ -840,12 +838,12 @@ Compétence
 
 L’OCRNA délivre l’autorisation de conduire militaire et l’inscrit dans le registre
 civil des autorisations de conduire. Il ordonne les éventuelles conditions et restrictions militaires.
-Art. 33
+Art. 3344
 
 Validité; inscription
 
 L’autorisation de conduire militaire a une validité illimitée et est inscrite dans le
-permis de conduite au format de carte de crédit (FAK). Les dispositions de l’art. 34
+permis de conduire au format de carte de crédit (FAK). Les dispositions de l’art. 34
 sont réservées. L’autorisation reste valable pour les activités militaires hors du
 service après la libération de l’obligation de servir.
 Art. 34
@@ -873,15 +871,18 @@ conduire militaire pour la catégorie principale 930 sont convoqués par l’aut
 civile compétente à un contrôle médical par un médecin-conseil. S’ils ne sont pas ou
 plus assujettis à l’obligation de se soumettre à un contrôle médical civil, l’OCRNA
 les convoquera tous les cinq ans à un contrôle médical effectué par le médecin de
-troupe jusqu’au terme du service militaire obligatoire.44
+troupe jusqu’au terme du service militaire obligatoire.45
 
 42
 43
 44
+45
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
+Nouvelle teneur selon le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1695).
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
 
@@ -898,12 +899,10 @@ principales 950 et 960 à un contrôle médical du médecin de troupe.
 3 Les détenteurs d’une autorisation de conduire militaire qui ne sont pas astreints au
 
 service militaire et conduisent des véhicules à moteur lourds dans le cadre d’activités militaires hors du service doivent se soumettre tous les cinq ans à un contrôle
-médical.45
-4 L’OCRNA
+médical.46
+4 L’OCRNA édicte, en accord avec la FOAP log, des directives concernant le con-
 
-édicte, en accord avec la FOAP log, des directives concernant le
-contrôle médical visé à l’al. 3 pour définir en particulier le médecin compétent.46
-
+trôle médical visé à l’al. 3 pour définir en particulier le médecin compétent.47
 Art. 36
 
 Cours préparatoire pour conducteurs de véhicules
@@ -913,7 +912,7 @@ Cours préparatoire pour conducteurs de véhicules
 toutes les catégories doivent suivre un cours préparatoire adapté à leur fonction. Ce
 cours comprend, outre la prise du véhicule, une instruction théorique et pratique et
 doit permettre de se familiariser avec le véhicule.
-2 La FOAP log édicte les buts directeurs ainsi que les exigences requises.47
+2 La FOAP log édicte les buts directeurs ainsi que les exigences requises.48
 3 Les commandants de troupe sont responsables de l’exécution.
 
 Section 5
@@ -927,16 +926,19 @@ Retrait du permis de conduire civil
 
 l’autorisation de conduire des véhicules durant le service militaire. Si le retrait du
 permis a lieu pendant le service militaire, les conducteurs doivent l’annoncer sans
-délai au commandant de troupe.48
-2 Lorsqu’il y a motif à retirer un permis de conduire civil pendant le service militaire, le commandant de troupe, les organes de la police militaire ou de la justice militaire en informent l’OCRNA.
+délai au commandant de troupe.49
+2 Lorsqu’il y a motif à retirer un permis de conduire civil pendant le service mili-
+
+taire, le commandant de troupe, les organes de la police militaire ou de la justice
+militaire en informent l’OCRNA.
 3 L’OCRNA informe les autorités administratives civiles compétentes du canton de
 
 domicile.
 
-45
 46
 47
 48
+49
 
 12
 
@@ -967,17 +969,17 @@ b.
 
 lorsqu’il ne remplit plus les exigences imposées aux conducteurs de véhicules militaires;
 
-c.49 lorsqu’il enfreint les prescriptions militaires relatives à la consommation
+c.50 lorsqu’il enfreint les prescriptions militaires relatives à la consommation
 d'alcool ou de stupéfiants;
 d.
 
 lorsqu’il ne remplit plus les exigences ou les conditions préalables à l’octroi
 du permis de conduire civil ou de l’autorisation de conduire militaire;
 
-e.50 lorsqu’il ne remplit plus les exigences médicales.
+e.51 lorsqu’il ne remplit plus les exigences médicales.
 2 L’autorisation de conduire militaire est retirée de manière définitive et pour toutes
 
-les catégories. Une restitution est exclue.51
+les catégories. Une restitution est exclue.52
 3 Une plainte de service peut être déposée contre le retrait d’une autorisation de
 
 conduire militaire.
@@ -990,7 +992,7 @@ Art. 39
 Principe
 
 Dans certains cas justifiés, l’OCRNA peut, en accord avec l’OFROU, ordonner des
-dérogations à l’OETV52, ainsi qu’aux prescriptions relatives aux dimensions et au
+dérogations à l’OETV53, ainsi qu’aux prescriptions relatives aux dimensions et au
 poids des véhicules et de leur chargement.
 Art. 40
 
@@ -998,17 +1000,17 @@ Véhicules à chenilles
 
 1 Il n’est pas nécessaire d’équiper les véhicules à chenilles d’enregistreurs de don-
 
-nées ni de tachygraphes.53
+nées ni de tachygraphes.54
 2 L’obligation de contrôle périodique est supprimée pour les véhicules à chenilles; le
 
 contrôle périodique est remplacé par des contrôles techniques réguliers dans le cadre
 de la maintenance.
 
-49
 50
 51
 52
 53
+54
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
@@ -1037,8 +1039,8 @@ etc.) qui étaient en vigueur au moment de l’établissement de la réception p
 véhicule sont également applicables aux véhicules militaires du même type mis en
 circulation ultérieurement.
 1bis L’installation de sièges supplémentaires dans le compartiment de charge des
-véhicules à moteur lourds, notamment des camions, peut être autorisée.54
-2 Les prescriptions de l’ADR55 ainsi que du SDR56 qui concernent la construction et
+véhicules à moteur lourds, notamment des camions, peut être autorisée.55
+2 Les prescriptions de l’ADR56 ainsi que du SDR57 qui concernent la construction et
 
 l’équipement des véhicules ne sont pas applicables aux véhicules militaires pour le
 transport en colis, qui ont été mis en circulation avant le 1er janvier 2000 et dont
@@ -1046,16 +1048,16 @@ l’usage est soumis aux annexes 1 et 2 de la présente ordonnance. Elles sont e
 revanche applicables aux véhicules équipés de citernes fixes (véhicules-citernes), de
 citernes démontables, de conteneurs-citernes, de caisses mobiles citernes ou de
 citernes mobiles ainsi qu’aux véhicules batteries et aux conteneurs à gaz à éléments
-multiples (CGEM). Les exceptions figurent dans l’annexe 1.57
+multiples (CGEM). Les exceptions figurent dans l’annexe 1.58
 3 Les véhicules blindés à roues ou à chenilles pourvus d’un système d’extinction de
 
 bord ou d’un extincteur de 2,5 kg au moins sont exemptés de l’obligation d’être
-équipés d’extincteurs conformément à l’art. 114 de l’OETV58.
+équipés d’extincteurs conformément à l’art. 114 de l’OETV59.
 3bis Les véhicules blindés à roues sont traités comme les véhicules à chenilles en ce
 
 qui concerne la mesure de la fumée, des gaz d’échappement et de l’évaporation. Les
 autres véhicules militaires doivent remplir les normes relatives à la fumée, aux gaz
-d’échappement et à l’évaporation dans la mesure admissible pour leur engagement.59
+d’échappement et à l’évaporation dans la mesure admissible pour leur engagement.60
 4 Les intervalles des contrôles périodiques pour les véhicules militaires sont fixés
 
 par l’OCRNA.
@@ -1066,12 +1068,12 @@ Réception par type
 La compétence pour la réception par type appartient à l’OCRNA, pour autant que le
 véhicule ne corresponde pas à une réception par type civile.
 
-54
 55
 56
 57
 58
 59
+60
 
 14
 
@@ -1100,7 +1102,7 @@ Véhicules militaires
 1 Les véhicules militaires circulent en règle générale avec des plaques de contrôle
 
 militaires. Lorsqu’ils sont utilisés par la troupe, ils doivent porter la plaque distinctive de la formation.
-2 La remise de véhicules militaires à des tiers est régie par l’art. 8 OVCC60.61
+2 La remise de véhicules militaires à des tiers est régie par l’art. 8 OVCC61.62
 
 Art. 44
 
@@ -1136,14 +1138,14 @@ Section 3
 
 Utilisation des véhicules
 
-Art. 46a62
+Art. 46a63
 
 Utilisation de véhicules militaires
 
 Le chauffeur ne conduira des véhicules militaires que s’il a été habilité, expressément ou d’après les circonstances, à entreprendre une course.
-60
 61
 62
+63
 
 RS 514.31
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
@@ -1177,8 +1179,8 @@ d’une journée de visite, d’une remise de drapeau ou d’étendard, d’une 
 c.
 
 assistent à des visites guidées militaires ou doivent être transportées dans le
-cadre d’engagements de la troupe autorisés selon l’ordonnance du 8 décembre 1997 réglant l’engagement de moyens militaires dans le cadre d’activités
-civiles et d’activités hors du service (OEMC)63;
+cadre d’engagements de la troupe autorisés selon l’ordonnance du 8 décembre 1997 réglant l’engagement de moyens militaires dans le cadre
+d’activités civiles et d’activités hors du service (OEMC)64;
 
 d.
 
@@ -1187,9 +1189,9 @@ des raisons d’ordre militaire;
 
 e.
 
-sont transportées en cas d’urgence ou pour porter secours.64
+sont transportées en cas d’urgence ou pour porter secours.65
 
-3 …65
+3 …66
 
 Art. 48
 
@@ -1203,7 +1205,7 @@ Utilisation de véhicules civils à des fins de service
 
 1 Dans certains cas, l’utilisation temporaire de véhicules civils à des fins de service
 
-peut être autorisée. Les art. 144 ss de l’OAA66 sont applicables.
+peut être autorisée. Les art. 144 ss de l’OAA67 sont applicables.
 2 Les restrictions d’utilisation pour les véhicules de travail civils et les véhicules
 
 agricoles civils ne sont pas applicables lorsque ces véhicules sont utilisés par la
@@ -1215,10 +1217,10 @@ Passagers de véhicules militaires
 1 Des personnes ne peuvent être transportées sur les ponts de véhicules militaires
 
 que si ces derniers sont équipés de parois latérales suffisamment hautes. Il est interdit de rester debout, de se pencher hors du véhicule et de s’asseoir sur les parois latérales ou arrières. Une aération suffisante doit être assurée.
-63
 64
 65
 66
+67
 
 16
 
@@ -1234,16 +1236,16 @@ Circulation militaire. O
 
 2 Le transport de personnes est interdit sur les ponts de véhicules militaires munis de
 
-plates-formes élévatrices ou de superstructures interchangeables mobiles.67
+plates-formes élévatrices ou de superstructures interchangeables mobiles.68
 3 Les passagers ne doivent pas être mis en péril par les objets ou les marchandises
 
 transportés.
-4 …68
+4 …69
 5 Il est interdit de transporter des passagers sur la superstructure de véhicules blindés
 
 à roues ou à chenilles. Sur les autres véhicules spéciaux et de travail, les passagers
 peuvent si nécessaire rester en dehors de la cabine pendant le déplacement. Il doivent pouvoir se tenir solidement.
-6 …69
+6 …70
 7 Les militaires sont autorisés à se tenir debout sur le véhicule pour dérouler et en-
 
 rouler des tuyaux de sapeurs-pompiers pour autant qu’ils puissent se tenir solidement et que le déplacement s’effectue à une vitesse n’excédant pas 30 km/h.
@@ -1251,7 +1253,7 @@ rouler des tuyaux de sapeurs-pompiers pour autant qu’ils puissent se tenir sol
 
 portant un masque de protection ou roulant avec des lucarnes fermées, avec des
 appareils de vision nocturnes ou des amplificateurs de lumière que si les mesures de
-sécurité visées à l’art. 69 ont été prises.70
+sécurité visées à l’art. 69 ont été prises.71
 Art. 51
 
 Construction de lignes de troupe
@@ -1285,10 +1287,10 @@ Attelage de remorques à des véhicules militaires; remorquage
 trains routiers à plus d’une remorque sont exclusivement autorisés par
 l’OCRNA.
 
-67
 68
 69
 70
+71
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
@@ -1318,7 +1320,7 @@ l’arrière du véhicule.
 3 Les skieurs se tiennent à la corde de manière à pouvoir la lâcher immédiatement.
 
 Avant le départ, le conducteur explique aux skieurs remorqués le comportement à
-observer.71
+observer.72
 
 Section 4
 Art. 54
@@ -1330,7 +1332,7 @@ Autorisation
 
 ainsi que les transports exceptionnels en dehors des enceintes des casernes, des
 places d’exercice et de secteurs analogues sont possibles sans autorisation spéciale
-pour autant que les dimensions et poids suivants ne soient pas dépassés:72
+pour autant que les dimensions et poids suivants ne soient pas dépassés:73
 a.
 
 longueur de 30 m;
@@ -1353,19 +1355,19 @@ e.
 
 hauteur de 4 m;
 
-f.73
+f.74
 
 poids effectif de 44 t;
 
-g.74 charge par essieu de 12 t pour les essieux simples, de 20 t pour les essieux
+g.75 charge par essieu de 12 t pour les essieux simples, de 20 t pour les essieux
 doubles et de 30 t pour les essieux triples.
 2 Une autorisation de l’OCRNA est requise lorsque les dimensions et le poids excè-
 
 dent les limites définies dans l’al. 1. L’OCRNA consulte les autorités civiles compétentes et ordonne les conditions et les mesures de sécurité nécessaires. Les autorisations de longue durée doivent être limitées à 36 mois.
-71
 72
 73
 74
+75
 
 18
 
@@ -1413,10 +1415,10 @@ Courses avec des véhicules à chenilles
 
 des enceintes des casernes, des enceintes des exploitations logistiques de l’armée et
 des places d’exercice sont en principe soumises à une autorisation de la police
-militaire. Celle-ci consulte les autorités civiles compétentes et ordonne les conditions et les mesures de sécurité nécessaires.75
+militaire. Celle-ci consulte les autorités civiles compétentes et ordonne les conditions et les mesures de sécurité nécessaires.76
 2 Peuvent circuler sans autorisation, hormis sur les autoroutes et les semi-autoroutes:
 
-a.76 les chars de sauvetage pour porter secours;
+a.77 les chars de sauvetage pour porter secours;
 b.
 
 les chars de grenadiers de la série M-113;
@@ -1451,8 +1453,8 @@ chaussée interdisent le dépassement.
 
 nécessaire.
 
-75
 76
+77
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1469,7 +1471,7 @@ Organisation et administration
 
 d’un feu orange de danger enclenché se trouve à l’avant de la colonne ou devant le
 véhicule à chenilles isolé. Sur les autoroutes et les semi-autoroutes, le véhicule
-d’accompagnement roule derrière la colonne ou le véhicule à chenilles isolé.77
+d’accompagnement roule derrière la colonne ou le véhicule à chenilles isolé.78
 6 Peuvent circuler sans véhicule d’accompagnement, hormis sur les autoroutes et les
 
 semi-autoroutes:
@@ -1479,7 +1481,7 @@ les chars de grenadiers de la série M-113;
 
 b.
 
-les véhicules à chenilles de transport M-548.78
+les véhicules à chenilles de transport M-548.79
 
 Chapitre 5
 
@@ -1495,17 +1497,17 @@ dangereuses.
 2 Le DDPS est compétent pour modifier les annexes 1 et 2 de la présente ordon-
 
 nance, en accord avec le DETEC.
-Art. 5979
+Art. 5980
 
-Instruction80
+Instruction81
 
 1 Toute personne qui transporte des marchandises dangereuses doit avoir suivi une
 
 formation appropriée.
 2 L’OCRNA définit les directives pour l’instruction et les examens sur la base des
 
-prescriptions ADR81.
-3 …82
+prescriptions ADR82.
+3 …83
 
 Chapitre 6
 Section 1
@@ -1521,12 +1523,12 @@ personne qui conduit un véhicule pendant le service militaire ou lors
 d’activités militaires hors du service doit être apte à le conduire. Elle est tenue
 d’informer son supérieur de tout ce qui pourrait entraver ou rendre impossible la
 
-77
 78
 79
 80
 81
 82
+83
 
 20
 
@@ -1546,7 +1548,7 @@ Circulation militaire. O
 510.710
 
 conduite du véhicule. Le conducteur est dans tous les cas réputé inapte à la conduite
-lorsqu’il contrevient aux prescriptions des art. 60 à 63.83
+lorsqu’il contrevient aux prescriptions des art. 60 à 63.84
 2 En principe, les supérieurs surveillent l’aptitude à conduire des conducteurs de vé-
 
 hicules.
@@ -1554,15 +1556,15 @@ hicules.
 
 conduisent des véhicules militaires durant leurs activités professionnelles, est régie
 par la législation civile sur la circulation routière. Les art. 61 à 63 ne s’appliquent
-pas à eux.84
-Art. 6185
+pas à eux.85
+Art. 6186
 
 Temps de repos et temps passé au volant
 
 1 Toute personne qui conduit un véhicule pendant le service militaire doit à tout
 
 moment de cette activité avoir eu au moins six heures de repos consécutives dans les
-24 heures qui précèdent.86
+24 heures qui précèdent.87
 2 Lors d’exercices, le temps de repos peut être réparti sur plusieurs périodes. Dans ce
 
 cas, le temps de repos doit totaliser au moins huit heures. Il peut être réparti en blocs
@@ -1570,7 +1572,7 @@ de quatre heures plus deux fois deux heures, en une fois cinq plus une fois troi
 heures, ou en deux blocs de quatre heures.
 3 Est considéré comme temps de repos:
 
-a.87 le temps durant lequel le conducteur n’exerce aucune activité de service et
+a.88 le temps durant lequel le conducteur n’exerce aucune activité de service et
 durant lequel il a la possibilité de dormir;
 b.
 
@@ -1582,7 +1584,7 @@ repos.
 5 Le temps effectif de conduite ne doit pas dépasser dix heures sur une période de
 
 24 heures.
-Art. 6288
+Art. 6289
 
 Contrôle du temps d’engagement
 
@@ -1590,12 +1592,12 @@ Toute personne qui conduit un véhicule pendant le service militaire doit tenir 
 contrôle du temps d’engagement sur les 24 heures précédant la course et le porter
 sur elle.
 
-83
 84
 85
 86
 87
 88
+89
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1613,7 +1615,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 21
 
 510.710
-Art. 6389
+Art. 6390
 
 Organisation et administration
 
@@ -1623,7 +1625,7 @@ Consommation d’alcool et de stupéfiants
 
 devra conduire un véhicule à moteur durant un service militaire ou une activité
 militaire hors du service ne doit consommer aucune boisson alcoolisée pendant les
-six heures qui précèdent le début de la course.90
+six heures qui précèdent le début de la course.91
 2 Il ne doit en aucun cas conduire de véhicule s’il présente une alcoolémie de
 
 0,10 ‰ ou plus ou s’il a, dans l’organisme, une quantité d’alcool correspondant à ce
@@ -1637,20 +1639,20 @@ mé des stupéfiants.
 tion de médicaments ou d’autres substances susceptibles d’entraver l’aptitude à
 conduire, et informer son supérieur de la diminution de son aptitude à conduire.
 Dans ce cas, le conducteur n’est pas autorisé à prendre le volant.
-Art. 63a91
+Art. 63a92
 
 Procédure
 
 La violation de l’interdiction de consommer de l’alcool est constatée par les autorités militaires compétentes conformément aux directives de la législation civile sur la
 circulation routière. Sont réservés les art. 63b et 63c.
-Art. 63b92
+Art. 63b93
 
 Acceptation des résultats du contrôle au moyen de l’éthylomètre
 
 La violation de l’interdiction de consommer de l’alcool est constatée lorsque le
 résultat le plus bas des deux mesures au moyen de l’éthylomètre correspond à une
 alcoolémie de 0,10 ‰ ou plus, mais de moins de 0,80 ‰ et que le chauffeur reconnaît ce résultat.
-Art. 63c93
+Art. 63c94
 
 Analyse de sang
 
@@ -1658,11 +1660,11 @@ Il y a lieu d’ordonner une analyse de sang lorsque le résultat le plus bas de
 mesures au moyen de l’éthylomètre correspond à une alcoolémie de 0,10 ‰ ou plus,
 mais de moins de 0,80 ‰ et que le chauffeur ne reconnaît pas ce résultat.
 
-89
 90
 91
 92
 93
+94
 
 22
 
@@ -1697,7 +1699,7 @@ présente ordonnance ne prévoie pas de dérogations ou de compléments.
 lorsque des besoins militaires l’exigent et que les mesures nécessaires ont été prises
 pour garantir la sécurité et pour préserver l’intérêt des autres usagers de la route. Ces
 exceptions ne peuvent en aucun cas être appliquées sur les autoroutes et les semiautoroutes.
-Art. 6594
+Art. 6595
 
 Vitesses maximales
 
@@ -1733,14 +1735,14 @@ les formations de plus de 30 voitures automobiles ou des fractions de formations
 
 b.
 
-les véhicules blindés à roues, les véhicules spéciaux et les transports exceptionnels qui dépassent les dimensions et poids mentionnés à l’art. 54.95
+les véhicules blindés à roues, les véhicules spéciaux et les transports exceptionnels qui dépassent les dimensions et poids mentionnés à l’art. 54.96
 
 2 Les exercices de combat, le jalonnement, les défilés et la construction de lignes
 
 sont interdits sur les autoroutes et les semi-autoroutes.
 
-94
 95
+96
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1779,7 +1781,7 @@ Art. 68
 
 1 De jour, les véhicules à moteur militaires circulent avec les feux de croisement ou
 
-les feux de circulation diurne allumés.96
+les feux de circulation diurne allumés.97
 2 De nuit, les véhicules militaires ne peuvent circuler sans éclairage que dans les en-
 
 droits interdits à la circulation civile et pour autant que toutes les mesures de sécurité
@@ -1796,19 +1798,19 @@ cet effet et barrés. La troupe s’assure au moyen d’une signalisation et de 
 qu’aucun véhicule civil et qu’aucune personne civile ne puisse y avoir accès. Des
 secteurs barrés doivent être définis pour les troupes à pied impliquées dans
 l’exercice si celles-ci ne disposent pas de lunettes à amplificateur de lumière.
-Art. 7097
+Art. 7098
 
 Ceintures de sécurité
 
 1 Le port de la ceinture de sécurité est obligatoire dans tous les véhicules qui en sont
 
 équipés.
-2 Le commandant et l’observateur tourné vers l’arrière d’un véhicule blindé à chenil-
+2 Le commandant et l’observateur tourné vers l’arrière d’un véhicule blindé à che-
 
-les sont dispensés de cette obligation.
+nilles sont dispensés de cette obligation.
 
-96
 97
+98
 
 24
 
@@ -1819,7 +1821,7 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 
 Circulation militaire. O
 
-Art. 70a98
+Art. 70a99
 
 510.710
 
@@ -1880,7 +1882,7 @@ Lorsque la troupe pose des lignes téléphoniques ou des conduites d’eau le lo
 route ou à travers la route, elle doit prendre les mesures de sécurité et de signalisation nécessaires. Lorsque les conduites sont posées le long de la route, une signalisation n’est nécessaire que lorsque les conduites rétrécissent la route ou entravent la
 circulation. Une régulation de la circulation est en outre obligatoire sur les pontons.
 
-98
+99
 
 Introduit par le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
@@ -1978,19 +1980,19 @@ Conservation des moyens de preuve, recours à la police et
 à la justice militaire
 Art. 79
 
-Enregistreur de données; tachygraphe99
+Enregistreur de données; tachygraphe100
 
 1 Lors de tout accident devant être déclaré, le support de données ou le feuillet du
 
 tachygraphe doit, le cas échéant, être démonté et saisi sur le lieu de l’accident avant
-tout enlèvement ou déplacement du véhicule.100
+tout enlèvement ou déplacement du véhicule.101
 2 Ils doivent être immédiatement envoyés pour examen au Centre de dommages du
 
 DDPS.
 3 Il appartient à la troupe de monter un nouveau support de données dans le véhicule
 
 avant toute nouvelle utilisation, mais au plus tard après 48 heures.
-Art. 80101
+Art. 80102
 
 Recours au juge d’instruction militaire et à la police
 
@@ -2019,13 +2021,13 @@ c.
 
 les faits sont peu clairs ou contestées.
 
-99
+100
 
 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-100 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+101 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-101 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+102 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 
 27
@@ -2034,7 +2036,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1e
 
 Organisation et administration
 
-Section 2102 Règlement des dommages
+Section 2103 Règlement des dommages
 Art. 81
 
 Responsabilité de la Confédération, participation aux frais
@@ -2056,7 +2058,7 @@ Section 3
 
 Annonces et remise en état
 
-Art. 83103
+Art. 83104
 
 Déclaration d’accident et avis de sinistre
 
@@ -2092,7 +2094,7 @@ lorsqu’un dommage a été causé par des tiers.
 
 «Déclaration d’accident/Avis de sinistre»:
 
-102
+103
 
 a.
 
@@ -2109,7 +2111,7 @@ c.
 
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
-103 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
+104 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
 
 28
@@ -2121,7 +2123,7 @@ Circulation militaire. O
 4 Lorsqu’un véhicule privé est utilisé pour les besoins du service, le conducteur doit
 en outre informer sa propre assurance automobile.
 
-Art. 84104
+Art. 84105
 Art. 85
 
 Accidents graves; information aux proches
@@ -2133,8 +2135,8 @@ délai au moyen du formulaire approprié.
 2 Il est de la responsabilité du commandant compétent d’informer immédiatement
 
 les proches de militaires blessés ou décédés.
-Art. 86105
-Art. 87106
+Art. 86106
+Art. 87107
 
 Remise en état
 
@@ -2147,7 +2149,7 @@ Chapitre 9
 
 Dispositions finales
 
-Art. 88107
+Art. 88108
 
 Exécution et application de la présente ordonnance
 
@@ -2155,30 +2157,30 @@ Exécution et application de la présente ordonnance
 
 Si ces directives ont des incidences sur le trafic civil, elle doit demander l’accord de
 l’OFROU.
-2 L’OCRNA est l’autorité de surveillance compétente pour les moniteurs de condui-
+2 L’OCRNA est l’autorité de surveillance compétente pour les moniteurs de con-
 
-te engagés exclusivement dans l’armée.
+duite engagés exclusivement dans l’armée.
 Art. 89
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)108 est abrogée.
+L’ordonnance du 17 août 1994 sur la circulation militaire (OCM)109 est abrogée.
 Art. 90
 
 Modification du droit en vigueur
 
 Les ordonnances suivantes sont modifiées comme suit.
-104
 105
 106
+107
 
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Abrogé par le ch. I de l’O du 14 juin 2013, avec effet au 1er juil. 2013 (RO 2013 1801).
 Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013
 (RO 2013 1801).
-107 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
+108 Nouvelle teneur selon le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-108 [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
+109 [RO 1994 2211, 1996 158, 1997 2779 ch. II 29, 1998 1796 art. 1 ch. 1]
 
 29
 
@@ -2186,13 +2188,13 @@ Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1e
 
 Organisation et administration
 
-…109
+…110
 Art. 91
 
 Dispositions transitoires
 
 1 Le permis de conduite militaire de couleur rouge conserve sa validité.
-2 à 4 …110
+2 à 4 …111
 5 Les remorques militaires mises en service avant le 1er janvier 1995 ne sont pas
 équipées de cales.
 6 Il n’est pas nécessaire de compléter l’équipement des véhicules militaires autorisés
@@ -2204,7 +2206,7 @@ en vertu de l’ancien droit restent valables.
 res déjà en service, pour autant que les véhicules tracteurs autorisés et la vitesse
 maximale permise soient mentionnés sur une plaque fixée à la remorque. Le permis
 de circulation est déposé au lieu de remise de la remorque.
-Art. 91a111
+Art. 91a112
 
 Dispositions transitoires sur les modifications du 12 novembre 2008
 
@@ -2214,42 +2216,62 @@ fois après le 1er janvier 2004, doivent être équipés d’un enregistreur de 
 d’un tachygraphe avant le 31 décembre 2010.
 2 Les véhicules militaires mis en circulation avant le 1er janvier 2000 ne nécessitent
 
-pas de certificat d’agrément selon l’ADR112 pour les transports en colis de marchandises dangereuses.
-3 Sauf spécification contraire dans le permis de circulation, les véhicules militaires
-bâchés munis d’un moteur à allumage par compression et d’un poids total excédant
-3,5 tonnes, les remorques pour superstructures interchangeables mobiles de 9,6 t à 2
-essieux Lanz+Marti avec superstructure C625 bâchée ainsi que les remorques
-bâchées des types 85 et 87 peuvent être utilisés comme unités de transport EX/II
-jusqu’au 31 décembre 2015 selon l’ADR.
+pas de certificat d’agrément selon l’ADR113 pour les transports en colis de marchandises dangereuses.
+3 …114
 4 Les voitures à huit places PUCH/MBG ainsi que les véhicules militaires de la classe
 
 N2 mis en circulation avant le 1er mars 2006 et équipés de sièges disposés perpendiculairement au sens de la marche ne doivent pas être équipés de ceintures abdominales.
-Art. 92
+Art. 91b115
 
-Entrée en vigueur
+Disposition transitoire relative à la modification du 27 mai 2015
 
-La présente ordonnance entre en vigueur le 1er mars 2004.
-
-109
+Sauf spécification contraire dans le permis de circulation, les véhicules militaires
+bâchés munis d’un moteur à allumage par compression et d’un poids total excédant
+3,5 tonnes, les remorques pour superstructures interchangeables mobiles de 9,6 t à
+2 essieux Lanz+Marti avec superstructure C625 bâchée ainsi que les remorques
+bâchées des types 85 et 87 peuvent être utilisés jusqu’au 31 décembre 2022 comme
+unités de transport EX/II selon l’ADR116.
 110
 111
+112
+113
+114
+115
+116
+
+30
 
 Les mod. peuvent être consultées au RO 2004 945.
 Abrogés par le ch. I de l’O du 12 nov. 2008, avec effet au 1er janv. 2009 (RO 2008 5653).
 Introduit par le ch. I de l’O du 12 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5653).
-112 RS 0.741.621
-
-30
-
-510.710
+RS 0.741.621
+Abrogé par le ch. I de l’O du 27 mai 2015, avec effet au 1er juil. 2015 (RO 2015 1695).
+Introduit par le ch. I de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1695).
+RS 0.741.621
 
 Circulation militaire. O
 
-Annexe 1113
+Art. 92
+
+510.710
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er mars 2004.
+
+31
+
+510.710
+
+Organisation et administration militaires
+
+Annexe 1117
 (art. 41, al. 2 et 58)
 
 Dispositions relatives au transport des marchandises dangereuses
+
 Partie 1
 
 Dispositions générales
@@ -2261,22 +2283,22 @@ Champ d’application et applicabilité
 1101
 
 La classification et le transport de marchandises dangereuses sont en principe réglés dans l’ordonnance du 29 novembre 2002
-relative au transport de marchandises dangereuses par route (SDR)114.
+relative au transport de marchandises dangereuses par route (SDR)118.
 
 1102
 
 Les annexes 1 et 2 de la présente ordonnance s’appliquent:
 
-113
-114
-115
+117
+118
+119
 
-31
+32
 
 a.
 
 à la troupe durant le service militaire lorsque celle-ci intervient en tant qu’expéditeur, transporteur, destinataire, chargeur,
-emballeur ou déchargeur de marchandises dangereuses au sens du chap. 1.4 de l’ADR115;
+emballeur ou déchargeur de marchandises dangereuses au sens du chap. 1.4 de l’ADR119;
 
 b.
 
@@ -2287,15 +2309,16 @@ c.
 
 au personnel civil du Groupement Défense qui transporte des marchandises dangereuses avec des véhicules de la Confédération en vue de l’accomplissement de ses tâches.
 
-Nouvelle teneur selon le ch. II de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
+Nouvelle teneur selon le ch. II de l’O du 14 juin 2013 (RO 2013 1801). Mise à jour selon le ch. II al. 1 de l’O du 27 mai 2015, en vigueur depuis le
+1er juil. 2015 (RO 2015 1695).
 RS 741.621
 RS 0.741.621
 
-Organisation et administration
+510.710
+
+Circulation militaire. O
 
 1103
-
-510.710
 
 Les annexes 1 et 2 ne s’appliquent pas:
 a.
@@ -2317,7 +2340,7 @@ au transport de marchandises dangereuses ne figurant pas à l’annexe 2;
 e.
 
 pour les mouvements de déchets, et plus particulièrement de déchets spéciaux ou d’autres déchets soumis à contrôle, à des
-entreprises d’élimination civiles au sens de l’ordonnance du 22 juin 2005 sur les mouvements de déchets116.
+entreprises d’élimination civiles au sens de l’ordonnance du 22 juin 2005 sur les mouvements de déchets120.
 
 1104
 
@@ -2338,15 +2361,13 @@ la SDR et à l’ADR, de même que les conducteurs de tels véhicules.
 L’OCRNA est compétent pour accorder, avec le consentement de l’OFROU, des dérogations, en particulier aux prescriptions
 concernant le mode de transport des marchandises, les véhicules à employer à cet effet ainsi que le marquage des colis, des conteneurs, des véhicules et des groupes électrogènes.
 
-116
+120
 
-32
+33
 
 RS 814.610
 
-510.710
-
-Circulation militaire. O
+Organisation et administration militaires
 
 1200
 
@@ -2383,7 +2404,9 @@ Exemptions liées au transport de gaz
 
 Les prescriptions des annexes 1 et 2 ne s’appliquent pas au transport:
 
-33
+34
+
+510.710
 
 a.
 
@@ -2395,7 +2418,9 @@ b.
 
 des gaz contenus dans les pièces ou la superstructure d’un véhicule.
 
-Organisation et administration
+510.710
+
+Circulation militaire. O
 
 1400
 
@@ -2404,17 +2429,15 @@ Exemptions relatives au transport de carburants liquides
 1401
 
 Les prescriptions des annexes 1 et 2 ne s’appliquent pas au transport:
-
-510.710
-
 a.
 
 du carburant qui sert à la propulsion du véhicule ou au fonctionnement de ses équipements ainsi qu’aux récipients à carburant de réserve portatifs (jerricanes) fixés aux installations prévues à cet effet;
 
 b.
 
-du carburant contenu dans les réservoirs de véhicules, d’engins du génie civil ou d’autres moyens de transport (par exemple des bateaux) qui sont transportés en tant que chargement, lorsqu’il est destiné à leur propulsion ou au fonctionnement
-de l’un de leurs équipements ainsi qu’aux récipients à carburant de réserve portatifs (jerricanes) fixés aux installations prévues à cet effet.
+du carburant contenu dans les réservoirs de véhicules, d’engins du génie civil ou d’autres moyens de transport (par
+exemple des bateaux) qui sont transportés en tant que chargement, lorsqu’il est destiné à leur propulsion ou au fonctionnement de l’un de leurs équipements ainsi qu’aux récipients à carburant de réserve portatifs (jerricanes) fixés aux installations
+prévues à cet effet.
 
 1500
 
@@ -2445,13 +2468,13 @@ dépasser la valeur de 1000 (limite libre).
 
 Les marchandises dangereuses exemptées selon les ch. 1200 à 1401 ne sont pas prises en compte dans le calcul selon le ch. 1502.
 
-34
+35
 
-510.710
-
-Circulation militaire. O
+Organisation et administration militaires
 
 1504
+
+510.710
 
 Lorsque la quantité de marchandises dangereuses à bord d’une seule unité de transport ne dépasse pas la valeur calculée selon le
 ch. 1502, ces marchandises peuvent être transportées en colis dans une même unité de transport sans que soient applicables les
@@ -2479,7 +2502,7 @@ Restrictions de transport par les autorités compétentes
 1601
 
 Dans les tunnels munis du signal «tunnel» (art. 45, al. 3, et annexe 2, ch. 4.07, de l’O du 5 sept. 1979 sur la signalisation routière,
-OSR117), les véhicules transportant des marchandises dangereuses au-delà de la limite libre ne doivent circuler que sur la voie de
+OSR121), les véhicules transportant des marchandises dangereuses au-delà de la limite libre ne doivent circuler que sur la voie de
 droite.
 
 1602
@@ -2497,15 +2520,15 @@ autorisation unique pour traverser, avec des marchandises dangereuses excédant 
 partie 10, tableau 10B. Le cas échéant, elle peut ordonner des mesures opérationnelles particulières (p. ex. traversée à des heures
 déterminées, traversée en convois accompagnés ou utilisation de dispositifs d’avertissement précis).
 
-117
+121
 
-35
+36
 
 RS 741.21
 
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
 1700
 
@@ -2515,7 +2538,7 @@ Transport de matières radioactives
 
 Le matériel militaire comportant des matières radioactives qui peuvent être transportées en tant que colis exceptés conformément à
 la SDR/ADR et les objets homologués par l’Office fédéral de la santé publique (OFSP) en vertu de l’art. 128 de l’ordonnance du
-22 juin 1994 sur la radioprotection118 ne sont pas soumis aux prescriptions de transport de la classe 7 de la SDR/ADR.
+22 juin 1994 sur la radioprotection122 ne sont pas soumis aux prescriptions de transport de la classe 7 de la SDR/ADR.
 
 1702
 
@@ -2537,17 +2560,17 @@ Pendant les heures de bureau
 
 Tél.
 
-+41 (0)31 324 29 06
++41 (0)58 464 29 06
 
 ou
 
-+41 (0)31 324 10 43
++41 (0)58 464 10 43
 
 En dehors des heures de bureau
 
 Fax
 
-+41 (0)31 323 37 88
++41 (0)58 463 37 88
 
 ou tél. portable
 
@@ -2563,15 +2586,15 @@ Classification
 La classification des marchandises dangereuses (attribution des numéros ONU, des codes de classification et des éventuels groupes
 d’emballages) se fonde sur l’ADR.
 
-118
+122
 
-36
+37
 
 RS 814.501
 
-510.710
+Organisation et administration militaires
 
-Circulation militaire. O
+510.710
 
 Partie 3
 
@@ -2595,7 +2618,7 @@ notamment pas être utilisés pour la restitution de munitions non utilisées.
 En dérogation aux dispositions de la SDR et de l’ADR, les réservoirs de kérosène (no ONU 1223) ou de carburéacteur
 (no ONU 1863, GE III) vides et non nettoyés des aéronefs des Forces aériennes peuvent être transportés comme suit:
 
-37
+38
 
 a.
 
@@ -2626,14 +2649,15 @@ f.
 les parois extérieures des réservoirs ou de leurs cadres ou enveloppes de transport doivent être marquées sur les deux côtés
 latéraux ainsi qu’à l’avant et à l’arrière, conformément à l’al. 5.3.1.7.3 et à la section 5.3.6 SDR/ADR;
 
-Organisation et administration
+Circulation militaire. O
 
 510.710
 
 g.
 
-si les marquages indiqués à la let. f ne sont pas visibles de l’extérieur du véhicule transporteur, les mêmes plaques-étiquettes (placards) et marquages doivent être apposés en plus sur les deux côtés latéraux et à l’arrière du véhicule.
-Dans tous les cas, l’unité de transport doit être signalée à l’avant et à l’arrière au moyen de panneaux orange neutres comme prescrit à l’al. 5.3.2.1.1 SDR/ADR;
+si les marquages indiqués à la let. f ne sont pas visibles de l’extérieur du véhicule transporteur, les mêmes
+plaques-étiquettes (placards) et marquages doivent être apposés en plus sur les deux côtés latéraux et à l’arrière du véhicule. Dans tous les cas, l’unité de transport doit être signalée à l’avant et à l’arrière au moyen de panneaux orange neutres
+comme prescrit à l’al. 5.3.2.1.1 SDR/ADR;
 
 h.
 
@@ -2646,7 +2670,7 @@ DANGEREUX POUR L’ENVIRONNEMENT».
 Toutes les autres prescriptions de la SDR et de l’ADR sont applicables.
 4300
 
-38
+39
 
 En dérogation aux dispositions de la SDR et de l’ADR, les Mun-Loader F18 des Forces aériennes amunitionnés peuvent être
 transportés comme suit:
@@ -2673,7 +2697,7 @@ désignation «UN0328 PATRONEN FÜR WAFFEN, MIT INERTEM GESCHOSS/CARTOUCHES À P
 INERTE POUR ARMES» ou l’étiquette de danger 1.4C et la désignation «UN0339 PATRONEN FÜR WAFFEN, MIT
 INERTEM GESCHOSS/CARTOUCHES À PROJECTILE INERTE POUR ARMES»;
 
-Circulation militaire. O
+Organisation et administration militaires
 
 510.710
 
@@ -2724,13 +2748,13 @@ En dérogation aux dispositions de la SDR et de l’ADR, les marchandises de la 
 1.2E pour les groupes de compatibilité C, D, E et G des divisions 1.2 et 1.4, pour les groupes de compatibilité C et G
 de la division 1.3 ainsi que pour le groupe de compatibilité S de la division 1.4;
 
-39
-
-Organisation et administration
-
-1.2H
+40
 
 510.710
+
+Circulation militaire. O
+
+1.2H
 
 pour le groupe de compatibilité H des divisions 1.2 et 1.3.
 
@@ -2754,7 +2778,7 @@ Prescriptions relatives à la construction des emballages et des citernes et aux
 Les prescriptions de la SDR et de l’ADR relatives à la construction et au contrôle des emballages, des grands récipients pour vrac
 (GRV), des grands emballages et des citernes sont applicables par analogie. Armasuisse est habilitée à procéder à l’agrément des
 emballages. Elle peut, en accord avec l’un des organismes d’évaluation de la conformité désignés à l’art. 15 de l’ordonnance du
-31 octobre 2012 sur les contenants de marchandises dangereuses119, autoriser des dérogations à la SDR et à l’ADR.
+31 octobre 2012 sur les contenants de marchandises dangereuses123, autoriser des dérogations à la SDR et à l’ADR.
 
 Partie 7
 
@@ -2775,127 +2799,164 @@ Les colis munis d’étiquettes de danger différentes ne doivent pas être char
 moins que le chargement en commun ne soit autorisé selon le tableau ci-après se fondant sur les étiquettes de danger dont ils sont
 munis.
 
-119
+123
 
-40
+41
 
 RS 930.111.4
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Classe 1
-
 Classe 1
-Groupe de
+
 B
-compatibilité
-B
+
 ●
+
 1
-C/D/E/G
-H
-S
+
 ●
+
+4
+
+●
+
+●
+
+3
+
+C/D/E/G
+
+1
+
+●
+
+●
+
+4
+
+2
+
+●
+
+3
+
+●
+
+4
+
+●
+
+●
+
+3
+
+●
+
+●
+
+3
+
+S
+
+●
+
+●
+
+●
+
+●
+
+●
+
+4
+
+●
+
+●
+
+●
+
+2
+
+●
+
+4
+
+4
+
+4
+
+4
+
+●
+
+●
+
+●
+
+●
+
+●
+
+Chargement en commun
+autorisé
 
 Classes 2 à 9
 LQ
 
-4
-
-C/D/E/G
-
-H
-
-1
-
-●
-●
-4
-
-●
-●
-4
-
-S
-●
-●
-●
-●
-●
-4
-
-Chargement en commun
-interdit
+Chargement en
+commun interdit
 1
 2
 
 3
 4
 
-7202
+42
+
+Personnes
+
+C/D/E/G
+
+●
+
+S
+
+Denrées alimen- Matériel
+taires, produits
+de luxe et
+fourrages
+
+Groupe de
+B
+compatibilité
+
+H
+
+H
 
 Classes 2 à 9 LQ
 (quantités
 limitées)
 
-●
-●
-●
-●
-
-Denrées alimen- Matériel
-taires, produits de
-luxe et fourrages
-
-Personnes
-
-4
-
-●
-
-3
-
-4
-
-2
-
-4
-
-●
-●
-
-4
-
-●
-●
-
-2
-2
-
-●
-●
-●
-●
-●
-●
-
-3
-3
-3
-
-Chargement en commun
-autorisé
-
 Chargement en commun autorisé à condition de respecter un intervalle de sécurité de 1 m au minimum.
-Chargement en commun autorisé. Exception: les marchandises de la classe 3 (liquides inflammables), de la classe 6.1 (matières toxiques), de
-la classe 6.2 (matières infectieuses) et de la classe 9 ne doivent pas être transportées ensemble avec des denrées alimentaires et des fourrages,
+Chargement en commun autorisé. Exception: les marchandises de la classe 3 (liquides inflammables), de la classe 6.1 (matières toxiques), de la
+classe 6.2 (matières infectieuses) et de la classe 9 ne doivent pas être transportées ensemble avec des denrées alimentaires et des fourrages,
 même si le danger est considéré comme subsidiaire.
-Chargement en commun autorisé. Exception: les munitions palettisées ne peuvent pas être transportées ensemble avec des personnes sur
-la même surface de chargement.
+Chargement en commun autorisé. Exception: les munitions palettisées ne peuvent pas être transportées ensemble avec des personnes sur la
+même surface de chargement.
 Le chargement en commun de marchandises dangereuses emballées en quantités limitées avec tout type de matières et objets explosibles,
 à l’exception de ceux de la division 1.4, est interdit.
+
+510.710
+
+Circulation militaire. O
+
+7202
 
 L’interdiction de chargement en commun ne s’applique pas au véhicule tracteur et à sa remorque.
 
@@ -2907,13 +2968,6 @@ Limitations relatives aux matières et objets explosibles
 
 La masse nette totale, en kg, de matières explosibles (ou, dans le cas d’objets explosibles, la masse nette totale de matières explosibles contenues dans l’ensemble des objets) qui peut être transportée dans une unité de transport est limitée conformément aux
 indications du tableau suivant:
-
-41
-
-510.710
-
-Organisation et administration
-
 Division
 
 1.1–1.3
@@ -2955,9 +3009,15 @@ Pour la description de véhicules EX/II, voir la partie 9.
 
 7302
 
+43
+
 Lorsque des matières et objets de différentes divisions de la classe 1 sont chargés dans une même unité de transport, les interdictions de chargement en commun des ch. 7200 à 7202 étant respectées, le chargement doit être traité dans sa totalité comme s’il
 appartenait à la division la plus dangereuse (dans l’ordre 1.1, .1.2, 1.3, 1.4). Toutefois, il ne sera pas tenu compte de la masse nette
 de matières explosibles du groupe de compatibilité S du point de vue de la limitation des quantités transportées.
+
+Organisation et administration militaires
+
+510.710
 
 Partie 8
 
@@ -2985,13 +3045,8 @@ trouver à portée de main à l’intérieur de la cabine de l’équipage du v�
 
 8104
 
-Ces consignes doivent être remises par le transporteur à l’équipage du véhicule avant le départ, dans une (des) langue(s) que chaque membre peut lire et comprendre.
-
-42
-
-Circulation militaire. O
-
-510.710
+Ces consignes doivent être remises par le transporteur à l’équipage du véhicule avant le départ, dans une (des) langue(s) que
+chaque membre peut lire et comprendre.
 
 8105
 
@@ -3000,8 +3055,7 @@ capable de les appliquer.
 
 8106
 
-Avant le départ, les membres de l’équipage du véhicule doivent s’enquérir des marchandises dangereuses chargées à bord et
-consulter les consignes écrites sur les mesures à prendre en cas d’urgence ou d’accident.
+Avant le départ, les membres de l’équipage du véhicule doivent s’enquérir des marchandises dangereuses chargées à bord et consulter les consignes écrites sur les mesures à prendre en cas d’urgence ou d’accident.
 
 8107
 
@@ -3020,7 +3074,13 @@ Pour les transports de marchandises dangereuses en colis au-delà de la limite l
 l’ensemble de l’unité de transport, pour autant que cette dernière en soit dotée. Les dérogations et les exceptions sont réglées selon
 le ch. 8110.
 
+44
+
+Circulation militaire. O
+
 8110
+
+510.710
 
 En situation extraordinaire ou pour le transport de munitions soumises à des prescriptions de sûreté renforcées (voir ch. 8403 ainsi
 que la liste des marchandises dangereuses figurant dans l’annexe 2, colonne 3, assorties d’une étoile), il est interdit d’apposer une
@@ -3033,17 +3093,11 @@ vol et des utilisations impropres).
 
 8111
 
-43
-
 Les véhicules de bidons (magasins de carburants roulants) qui transportent plus de 500 litres de marchandises de la classe 3 ou plus
 de 25 bidons vides, non nettoyés, ou partiellement remplis de carburant doivent être munis au minimum d’un extincteur de 12 kg
 de poudre ABC, d’un sac de produit liant, d’une pelle faite d’un matériau qui n’est pas susceptible de produire des étincelles et de
 deux signaux d’avertissement autoporteurs (p. ex. cônes ou triangles réfléchissants ou feux clignotants orange indépendants de
 l’installation électrique du véhicule).
-
-Organisation et administration
-
-510.710
 
 8112
 
@@ -3061,15 +3115,20 @@ Toute personne qui transporte des marchandises dangereuses au-delà de la limite
 formation visée au chapitre 1.3 et à la section 8.2.3 ADR suffit pour le transport de marchandises dangereuses en deçà de la limite
 libre.
 
-8202
+45
 
-Le certificat de formation ADR relatif au transport de marchandises dangereuses en colis selon la sous-section 8.2.2.8 SDR/ADR
-est exigé:
+Organisation et administration militaires
+
+8202
 
 8203
 
-44
+8204
 
+510.710
+
+Le certificat de formation ADR relatif au transport de marchandises dangereuses en colis selon la sous-section 8.2.2.8 SDR/ADR
+est exigé:
 a.
 
 des chauffeurs titulaires de l’autorisation de conduire militaire de la catégorie 930/930E et ayant réussi leur examen de
@@ -3098,17 +3157,10 @@ d.
 
 de véhicules qui transportent des modules carburant légers.
 
-510.710
-
-Circulation militaire. O
-
-8204
-
 Le certificat de formation ADR n’est pas exigé durant le service militaire pour:
 a.
 
-les chauffeurs titulaires de l’autorisation de conduire militaire de la catégorie 930/930E ayant réussi leur examen de
-conduite avant le 1er janvier 2004 lorsqu’ils transportent des marchandises dangereuses en colis au-delà de la limite libre;
+les chauffeurs titulaires de l’autorisation de conduire militaire de la catégorie 930/930E ayant réussi leur examen de conduite avant le 1er janvier 2004 lorsqu’ils transportent des marchandises dangereuses en colis au-delà de la limite libre;
 
 b.
 
@@ -3123,8 +3175,14 @@ des modules carburants légers.
 Ces conducteurs reçoivent une instruction au sens des prescriptions des chap. 1.3 et 8.2 SDR/ADR.
 8205
 
+46
+
 Les formations d’application concernées dirigent tous les cours de formation initiale et de recyclage, tant pour la formation de base
 que pour la formation de spécialisation, ainsi que les examens liés à ces cours conformément aux directives de l’OCRNA.
+
+510.710
+
+Circulation militaire. O
 
 8206
 
@@ -3148,12 +3206,6 @@ réussir les examens qui s’y rapportent s’il n’a pas accompli le cours de 
 8210
 
 Pour les chauffeurs, l’attestation figurant dans le «Certificat de contrôle de l’instruction pour chauffeurs» sous la rubrique «Instruction ADR/SDR» tient lieu de certificat de formation ADR durant un mois, à compter de la réussite de l’examen correspondant.
-
-45
-
-Organisation et administration
-
-510.710
 
 8300
 
@@ -3190,6 +3242,12 @@ des tiers ne sont exposés à des dangers inutiles.
 
 En cas d’incident, les passagers sont tenus de prêter assistance au conducteur.
 
+47
+
+Organisation et administration militaires
+
+510.710
+
 8400
 
 Prescriptions pour la surveillance des véhicules
@@ -3206,12 +3264,6 @@ marchandises de la classe 1.
 En cas de menaces ou de dangers imminents, la Protection des informations et des objets peut édicter des prescriptions de sûreté
 complémentaires au sens du chap. 1.10 SDR/ADR. Sinon, on appliquera les mesures de sûreté prescrites dans les plans de sûreté
 du domaine départemental de la Défense.
-
-46
-
-Circulation militaire. O
-
-510.710
 
 8403
 
@@ -3248,16 +3300,15 @@ affectés, le code de restriction en tunnels le plus restrictif doit être affec
 Les marchandises dangereuses transportées conformément aux ch. 1201 à 1504 ne font pas l’objet d’une restriction dans les tunnels et ne doivent pas être prises en compte dans la détermination d’un code de restriction en tunnels devant être affecté à
 l’ensemble du chargement d’une unité de transport.
 
-8605
-
-Une fois que le code de restriction en tunnels devant être affecté à l’ensemble du chargement d’une unité de transport a été déterminé, les restrictions s’appliquant pour le passage de cette unité de transport dans les tunnels sont les suivantes:
-
-47
+48
 
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
+8605
+
+Une fois que le code de restriction en tunnels devant être affecté à l’ensemble du chargement d’une unité de transport a été déterminé, les restrictions s’appliquant pour le passage de cette unité de transport dans les tunnels sont les suivantes:
 Code de restriction en
 tunnels applicable à
 l’ensemble du chargement de l’unité de
@@ -3285,9 +3336,6 @@ Autre transport: passage interdit dans les tunnels des catégories D et E.
 Transport en citerne: passage interdit dans les tunnels des catégories C, D et E.
 Autre transport: passage interdit dans les tunnels de la catégorie E.
 Passage interdit dans les tunnels des catégories D et E.
-Transport en vrac ou en citerne: passage interdit dans les tunnels des catégories D et E.
-Autre transport: passage interdit dans les tunnels de la catégorie E.
-Passage interdit dans les tunnels de la catégorie E.
 
 B/D
 B/E
@@ -3297,14 +3345,10 @@ C5000D
 C/D
 C/E
 D
-D/E
-E
 
-48
+49
 
-510.710
-
-Circulation militaire. O
+Organisation et administration militaires
 
 Code de restriction en
 tunnels applicable à
@@ -3313,9 +3357,17 @@ transport
 
 Restriction
 
+D/E
+
+Transport en vrac ou en citerne: passage interdit dans les tunnels des catégories D et E.
+Autre transport: passage interdit dans les tunnels de la catégorie E.
+Passage interdit dans les tunnels de la catégorie E.
+Passage autorisé dans tous les tunnels.
+
+E
 –
 
-Passage autorisé dans tous les tunnels.
+510.710
 
 Rem. Par exemple, le passage d’une unité de transport transportant des SIGNAUX FUMIGENES (pet hur), no ONU 0487, code de
 classification 1.3G, code de restriction en tunnels C5000D, en quantité équivalant à une masse nette totale de matières explosibles
@@ -3335,12 +3387,16 @@ Sauf spécification contraire dans le permis de circulation, les véhicules mili
 essieux Lanz+Marti avec superstructure C625 bâchée ainsi que les remorques bâchées des types 85 et 87 sont considérés comme
 des unités de transport EX/II et peuvent être engagés comme telles.
 
+50
+
+Circulation militaire. O
+
 Partie 10
-
-Tronçons routiers soumis à des restrictions
-
 10A
 
+510.710
+
+Tronçons routiers soumis à des restrictions
 Tronçons routiers à proximité d’eaux protégées
 Liste des tronçons routiers sur lesquels le transport de certaines marchandises dangereuses est interdit ou restreint (voir annexe 2,
 colonne 11).
@@ -3348,64 +3404,47 @@ AG
 Baden/Dättwil, route communale «Täfernstrasse» (longueur env. 250 m);
 AG
 Frick–Oeschgen, route communale «Oeschgerstrasse» (longueur env. 600 m);
-
-49
-
-Organisation et administration
-
 AG
+Route cantonale 335, «Brunnenrainstrasse», tronçon compris entre «Berghof» (point 663) et le bâtiment du «Restaurant
+Waldegg»;
 AG
+Route cantonale 420, tronçon compris entre Mülligen, longueur 400 m, et Birmenstorf, longueur 500 m1;
 AG
-AG
-BE
-BE
-BE
-BE
-BL
-BL
-BL
-BS
-BS
-BS
-BS
-GE
-GE
-GE
-
-50
-
-510.710
-
-RC 335, «Brunnenrainstrasse», tronçon compris entre «Berghof» (point 663) et le bâtiment du «Restaurant Waldegg»;
-RC 420, tronçon compris entre Mülligen, longueur 400 m, et Birmenstorf, longueur 500 m1;
 Reinach, route communale «Brüggelmoosstrasse» (longueur 400 m);
+AG
 Spreitenbach, route communale «Müslistrasse» (longueur 250 m);
+BE
 Belp, pont sur la Gürbe – bifurcation Auhaus/Giessenhof (longueur 1,3 km);
+BE
 Route cantonale 1315, Gimmiz–Aarberg (longueur 3 km), y compris l’embranchement en direction de Kappelen (longueur
 env. 1 km);
+BE
 Neuenegg, Süri–Matzenried (longueur 1,5 km);
+BE
 Seedorf, route communale Räbhalen–bifurcation Holteren/Ruchwil (longueur 300 m);
+BL
 Itingen, «Sonnenbergweg/Weiermattweg» (tronçon compris entre le raccordement T2 et la limite de la commune de
 Sissach, longueur 750 m);
+BL
 Muttenz, «Rheinfelderstrasse» (tronçon compris entre l’embranchement «Auhafen» et le raccordement à Hagnau, longueur
 2,4 km);
+BL
 Sissach, «Grienmattweg» (tronçon compris entre le «Stebligerweg» et le «Icktenweg», longueur 800 m);
+BS
 Bâle et Riehen, «Riehenstrasse»–«Äussere Baselstrasse» (tronçon compris entre la «Fasanenstrasse/Allmendstrasse» et la
 «Rauracherstrasse», longueur env. 1 km);
+BS
 Riehen, «Äussere Baselstrasse» (tronçon compris entre la «Rauracherstrasse» et la «Bäumlihofstrasse», longueur env.
 200 m)1;
-Riehen, «Rauracherstrasse» (tronçon compris entre la «Äussere Baselstrasse» et la «Bäumlihofstrasse», longueur env.
-200 m)1;
-Riehen, «Weilstrasse» (tronçon compris entre la «Lörracherstrasse» et le poste de douane de la «Weilstrasse», longueur
-env. 800 m);
-RC 75, Chemin de la Greube conduisant aux gravières du Bois de Bay (longueur 1,3 km)1, 2;
-RC 75, Chemin du Bois de Bay–Peney-Dessous (longueur 1,4 km)2;
-RC 80, Route de Veyrier–hameau de Vessy (longueur 1,1 km)1, 2;
 
-510.710
+51
 
-Circulation militaire. O
+Organisation et administration militaires
 
+BS
+BS
+GE
+GE
 GE
 GE
 GE
@@ -3423,8 +3462,16 @@ VD
 1
 2
 
-51
+52
 
+510.710
+
+Riehen, «Rauracherstrasse» (tronçon compris entre la «Äussere Baselstrasse» et la «Bäumlihofstrasse», longueur env.
+200 m)1;
+Riehen, «Weilstrasse» (tronçon compris entre la «Lörracherstrasse» et le poste de douane de la «Weilstrasse», longueur
+env. 800 m);
+Route cantonale 75, Chemin de la Greube conduisant aux gravières du Bois de Bay (longueur 1,3 km)1, 2;
+Route cantonale 80, Route de Veyrier–hameau de Vessy (longueur 1,1 km)1, 2;
 Pont de la Fontenette2;
 Pont de Vessy2;
 Pont du Val d’Arve2;
@@ -3434,100 +3481,88 @@ Chemin longeant la rive gauche du Rhône, allant du barrage de Verbois en direct
 Chemin longeant la rive droite du Rhône, allant de la route de Verbois à l’usine de Verbois et aux gravières de Russin
 (longueur 1 km)1, 2;
 Chemin allant de la route de Peney au lieu-dit «Maison Carrée» (longueur 1,2 km)1, 2;
-RC 414, St-Martin–scierie Debrot (longueur 1 km);
-RC 2233, du sud de Boveresse au nord de Môtiers, place de la gare (longueur 950 m)1;
+Route cantonale 414, St-Martin–scierie Debrot (longueur 1 km);
+Route cantonale 2233, du sud de Boveresse au nord de Môtiers, place de la gare (longueur 950 m)1;
 Granges, Granges–Romont, «route de Romont» (longueur 400 m);
-Route de jonction entre Valens et Vasön (longueur 2300 m);
-RC 26, Le Brassus–carrefour de Grand-Fuey (longueur 11 km)1;
-RC 289, Orny–Bavois, apr. Entreroches (longueur 2200 m);
+Route de jonction Valens–Vasön (longueur 2300 m);
+Route cantonale 26, Le Brassus–carrefour de Grand-Fuey (longueur 11 km)1;
+Route cantonale 289, Orny–Bavois, par Entreroches (longueur 2200 m);
+
 Riverains autorisés
 Sur ces tronçons routiers, le transport de tels liquides est interdit uniquement s’il est effectué au moyen de véhicules-citernes.
 
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
 10B
 
 Tronçons routiers comportant des tunnels soumis à des catégories de restrictions
 Canton
 
+Tronçon
 Route nationale = N
 Route cantonale = RC
 
 Tunnel
 
-NW–UR
-UR–TI
+NW–/UR
+UR–/TI
+GR
+TG
 TI
-GL
-GR
-GR
-GR
-GR
-GR
-VS/Italie
 TI
 VD
+VS/Italie
 
 N2 Stans–Flüelen
 N2 Göschenen–Airolo
-N2 Col du Saint-Gothard–Airolo
-N3 Weesen–Murg
-N13 Thusis–San Bernardino
-N13 Thusis–San Bernardino
-N13 Thusis–San Bernardino
 N13 Thusis–Tessin
-RC Thusis–San Bernardino
-RC Martigny–Aoste
+RC Frauenfeld
 RC Bellinzone–Brissago
+RC Lugano
 RC Crissier
+RC Martigny–Aoste
 
-Seelisberg
-St-Gothard
-Costoni di Fieud
-Kerenzer
-Via Mala
-Bärenburg
-Rofla
+Seelisberg124
+Saint-Gothard
 San Bernardino
-Rongellen II
-Grand St-Bernard
-Mappo/Morentina
+Giratoire de la gare de Frauenfeld
+Mappo/Morettina
+Vedeggio–Cassarate
 Galerie du Marcolet
+Grand Saint-Bernard
 
 a
 
-120
+124
+125
 
-52
-
-RS 741.11
-
-Les restrictions s’appliquent les samedis et dimanches ainsi que les jours fériés mentionnés à l’art. 91, al. 1,
-de l’O du 13 nov. 1962 sur les règles de la circulation routière120. Les autres jours, elles sont valables
-entre 17 h 00 et 07 h 00.
+53
 
 Catégorie de tunnel
+(1.9.5.2 ADR)
 
 Ea
 E
-Ea
-Ea
 E
 E
 E
 E
 E
 E
-E
-E
+
+Les restrictions s’appliquent toute la journée le samedi, le dimanche et les jours fériés mentionnés à l’art. 91, al. 1, de l’O du 13 nov. 1962 sur
+les règles de la circulation routière125. Les autres jours, elles sont valables entre 17 h 00 et 07 h 00.
+
+A l’issue des travaux de réfection en cours au tunnel du Seelisberg (N2 Stans-Flüelen), le DDPS radie ce tunnel de la liste qui figure à l’annexe 1, partie 10B.
+RS 741.11
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
-Annexe 2121
+Annexe 2126
 (art. 58)
 
 Liste des marchandises et quantités autorisées
@@ -3541,7 +3576,7 @@ d’accompagnement;
 Transport par chemin de fer autorisé uniquement avec l’approbation et selon les consignes de la Base logistique de l’armée
 Systèmes, matérial et infrastructure/Groupe subsistance
 Wylerstrasse 52, Case postale 5525, CH-3003 Berne
-Tél. +41 (0)31 324 43 67 ou +41 (0)31 324 43 78, Fax +41 (0)31 324 05 06
+Tél. +41 (0)58 464 43 67 ou +41 (0)58 464 43 78, Fax +41 (0)58 464 05 06
 
 Transport par chemin de fer interdit
 Spécification de la marchandise dangereuse
@@ -3561,14 +3596,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -3603,9 +3639,7 @@ protégées
 590-0440
 590-0445
 590-0500
-590-0501
 
-0012
 0012
 0012
 0012
@@ -3613,9 +3647,7 @@ protégées
 5,6MM MATCH TRAININGS PAT
 223 SWISS P 4,47G
 6MM SWISS MATCH
-6MM BR NORMA
 
-1
 1
 1
 1
@@ -3623,14 +3655,11 @@ protégées
 1.4S
 1.4S
 1.4S
-1.4S
 
 1.4
 1.4
 1.4
-1.4
 
-illimité
 illimité
 illimité
 illimité
@@ -3638,267 +3667,18 @@ illimité
 0.0016
 0.0004
 0.0006
-0.0020
 
 E
 E
 E
-E
 
-121
-
-53
-
-Nouvelle teneur selon le ch. II de l’O du 14 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 1801).
-
-(8)
-
-510.710
-
-Organisation et administration
-
-Spécification de la marchandise dangereuse
-Code de
-classification
-
-Tunnels
-
-Protection
-des eaux
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
-
-Code de
-restriction en
-tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-(11)
-
-NSA
-
-No ONU Nom et description
-
-(1)
-
-(2)
-
-(3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
-
-(8)
-
-(9)
-
-(10)
-
-590-0509
-590-0510
-590-0511
-590-0515
-590-0516
-590-0520
-590-0521
-590-0525
-590-0530
-590-0531
-590-0532
-590-0533
-590-0660
-590-0661
-590-0662
-590-0663
-
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0012
-0301
-
-7,5MM MATCH TRAINING 11,3G
-7,5MM MATCH PAT TOMBAK 11,4G KL W 1
-7,5MM MATCH PAT TOMBAK 11,4G KL W 2
-7,5MM MATCH PAT TOMBAK 12,4G KL W 1
-7,5MM MATCH PAT TOMBAK 12,4G KL W 2
-7,5MM MATCH PAT TOMBAK 13,0G KL W 1
-7,5MM MATCH PAT TOMBAK 13,0G KL W 2
-7,5MM MATCH TRAININGS PAT
-7,5MM SWISS MATCH 9,7G
-7,5MM SWISS MATCH 10,9G
-7,5MM SWISS MATCH 12,3G
-7,5MM SWISS MATCH 13,0G
-MZGW 91 SCHROT PAT 00
-MZGW 91 SCHROT PAT 02
-MZGW 91 FLINTENLAUF PAT
-MZGW 91 TRAENENGAS PAT CS
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4G
-
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-333
-
-3
-
-0.0033
-0.0033
-0.0033
-0.0033
-0.0033
-0.0033
-0.0033
-0.0033
-0.0033
-0.0033
-0.0033
-0.0033
-0.0014
-0.0014
-0.0014
-0.0182
-
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
-590-0760
-590-0765
-
-0012
-0009
-
-10,4X33MM GW PAT ZU G 150
-CAN AV 20MM 92 CART EX 92 LUM
-
-1
-1
-
-1.4S
-1.2G
-
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-+6.1
-+8
-1.4
-1
-
-illimité
-20
-
-50
-
-0.0033
-0.0432
-
-E
-B1000C
+126
 
 54
 
-Classe
+Nouvelle teneur selon le ch. II al. 2 de l’O du 27 mai 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1695).
 
-Calcul de la limite libre
-Etiquettes de
-danger
+(8)
 
 510.710
 
@@ -3907,7 +3687,23 @@ Circulation militaire. O
 Spécification de la marchandise dangereuse
 NSA
 
+No ONU Nom et description
+
 Calcul de la limite libre
+Classe
+
+Code de
+classification
+
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
+isolée (kg)
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Tunnels
 
@@ -3924,22 +3720,6 @@ proximité
 d’eaux
 protégées
 (11)
-
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
 
 (1)
 
@@ -3961,22 +3741,69 @@ en kg
 
 (10)
 
+590-0501
+590-0660
+590-0661
+590-0663
+
+0012
+0012
+0012
+0301
+
+6MM BR NORMA
+MZGW 91 SCHROT PAT 00
+MZGW 91 SCHROT PAT 02
+MZGW 91 TRAENENGAS PAT CS
+
+1
+1
+1
+1
+
+1.4S
+1.4S
+1.4S
+1.4G
+
+illimité
+illimité
+illimité
+333
+
+3
+
+0.0020
+0.0014
+0.0014
+0.0182
+
+E
+E
+E
+E
+
+590-0760
 590-0860
 
+0012
 0279
 
 1
-
-1.2C
-
 1
 
+1.4S
+1.2C
+
+illimité
 20
 
 50
 
+0.0033
 15.0000
 
+E
 B1000C
 
 590-0862
@@ -3989,12 +3816,22 @@ B1000C
 0414
 0301
 
+10,4X33MM GW PAT ZU G 150
 6CM L CHARGES PARTIELLES POUR
 LIQUIDATION
 LM 8,1CM CHG PART LIQ
 LM 12CM CHG PART LIQ
 15,5CM CHG PART LIQ
 GREN LACRYMOGÈNE TW 91+ CART PROP 44 F
+
+1.4
+1.4
+1.4
+1.4
++6.1
++8
+1.4
+1
 
 1
 1
@@ -4036,93 +3873,38 @@ E
 590-0921
 590-0923
 590-0924
-590-0925
+590-0927
 
 inerte
 0368
 0454
-0301
+0303
 
 GREN EX TW 91
 KZUE 05 ZU CSG U NB G
 ZUE 00 ZU CS G U NB G (TGW 73)
-TGW 73 CS G
-
-1
-1
-1
-
-1.4S
-1.4S
-1.4G
-
-illimité
-illimité
-illimité
-333
-
-3
-
-0.0019
-0.0019
-0.1300
-
-E
-E
-E
-
-590-0927
-
-0303
-
 TGW 73 NB G
 
 1
+1
+1
 
+1.4S
+1.4S
 1.4G
 
+illimité
+illimité
 333
 
 3
 
+0.0019
+0.0019
 0.1300
 
 E
-
-590-0930
-
-0301
-
-TRAENENGASK 77 EL ZUE
-
-1
-
-1.4G
-
-333
-
-3
-
-0.0270
-
 E
-
-590-0931
-
-0303
-
-RK 77 EL ZUE
-
-1
-
-1.4G
-
-333
-
-3
-
-0.0440
-
 E
 
 590-0948
@@ -4142,14 +3924,6 @@ LM 8,1CM OBUS LANC 94 SFU CHG 0-6
 
 1.4
 1.4
-1.4
-+ 6.1
-+8
-1.4
-+8
-1.4
-+ 6.1
-+8
 1.4
 +8
 1
@@ -4171,7 +3945,7 @@ B1000C
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 NSA
@@ -4183,21 +3957,9 @@ Tunnels
 Protection
 des eaux
 
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -4208,6 +3970,20 @@ de circuler à
 proximité
 d’eaux
 protégées
+(11)
+
+No ONU Nom et description
+
+Classe
+
+Code de
+classification
+
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
+isolée (kg)
+teur
 
 (1)
 
@@ -4229,30 +4005,29 @@ protégées
 
 (10)
 
-(11)
-
 591-0235
 591-1050
 591-1050
 591-1051
 591-1055
-591-1060
 591-1065
 591-1100
 591-1100
 591-1108
 591-1115
+591-1120
+591-1125
 591-1172
 591-1220
-591-1232
 591-1235
 591-1236
 591-1237
 591-1240
 591-1240
-591-1255
+591-1241
 
 0408
+0012
 0012
 0012
 0012
@@ -4271,7 +4046,6 @@ protégées
 0012
 0012
 0012
-0012
 
 AMZ M9327A1 (8,1CM MW WG 94 AMZ LADG 0-6) 1
 CART 5,6MM 90 F
@@ -4281,8 +4055,6 @@ MUNITION DE POCHE CART 5,6MM 90 F
 CART 5,6MM 90 F (EN BANDE)
 1
 CART LUM 5,6MM 90 F
-1
-CART 5,6MM 90 F (MAG F ASS)
 1
 CART 5,6MM 90 F ET CART LUM 90 (3:1)
 1
@@ -4294,11 +4066,13 @@ CART LUM 7,5MM 11
 1
 CART 7,5MM 11 F ET CART LUM 11 (5:1)
 1
+CART 7,62MM 12 F
+1
+CART P 7,62MM 12
+1
 CART PROP 44 F
 1
 CART 326 7,65MM PIST
-1
-CART 7,65MM 03 PIST
 1
 CART 8,8MM 04
 1
@@ -4310,7 +4084,7 @@ CART 9MM 41 PIST
 1
 MUNITION DE POCHE CART 9MM 41 PIST
 1
-MZ GW 91 FLINTENLAUF PAT
+CART 9MM 14 PIST
 1
 
 1.1D
@@ -4384,20 +4158,20 @@ illimité
 0.0016
 0.0019
 0.0016
-0.0016
 0.0033
 0.0800
 0.0038
 0.0038
+0.0029
+0.0029
 0.0016
-0.0004
 0.0004
 0.0057
 0.0058
 0.0058
 0.0004
 0.0200
-0.0023
+0.0004
 
 B1000C
 E
@@ -4436,12 +4210,6 @@ Tunnels
 Protection
 des eaux
 
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
-
 Code de
 restriction en
 tunnels
@@ -4460,8 +4228,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
+isolée (kg)
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 (1)
 
@@ -4483,53 +4258,41 @@ danger
 
 (10)
 
-591-1269
-591-1270
+591-1244
+591-1255
 591-1275
 591-1276
 591-1280
-591-1362
-591-1363
-591-1364
 591-1400
 591-1402
 591-1403
 591-1404
-591-1420
 591-1430
 591-1450
 591-1451
 
-0339
-0339
+0012
+0012
 0009
-0009
+0300
 0300
 0321
 0321
-0009
 0321
 0321
-0321
-0321
-0009
 0339
 0012
 0301
 
-MITR 12,7MM 64 CART PERF INC65 LUM
-MITR 12,7MM 64 CART PERF INC64 + CART
+CART A 4 9MM PIST
+MZ GW 91 FLINTENLAUF PAT
 MITR 12,7MM 64 CART ACH EXP 92
 MITR 12,7MM 64 CART ACH EXP 93 LUM
 MITR 12,7MM 64 CART ACH EXP 92 + CART AC
-CAN 48/73 20MM CART MI INC 82 MZ
-CAN 48/73 20MM CART MI INC 82 MZ LUM
-CAN 48/73 20MM CART PERF NOY 83 LUM
 CAN AV 20MM 76 CART MI INC MZ
 CAN AV 20MM 76 CART PERF INC
 CAN AV 20MM 76 CART MI INC MZ + CART PER
 CAN AV 20MM 76 CART MI INC MZ + CART PER
-CAN AV 20MM 92 CART ACH EXP 92
 CAN AV 20MM 92 CART MWK 92
 F POLYVALENT 91 CART PLOMB 04
 F POLYVALENT 91 CART SUBST IRR LONG
@@ -4546,37 +4309,25 @@ F POLYVALENT 91 CART SUBST IRR LONG
 1
 1
 1
-1
-1
-1
-1
 
-1.4C
-1.4C
+1.4S
+1.4S
 1.2G
-1.2G
+1.4G
 1.4G
 1.2E
 1.2E
-1.2G
 1.2E
 1.2E
-1.2E
-1.2E
-1.2G
 1.4C
 1.4S
 1.4G
 
+illimité
+illimité
+20
 333
 333
-20
-20
-333
-20
-20
-20
-20
 20
 20
 20
@@ -4585,15 +4336,9 @@ F POLYVALENT 91 CART SUBST IRR LONG
 illimité
 333
 
-3
-3
-50
 50
 3
-50
-50
-50
-50
+3
 50
 50
 50
@@ -4601,19 +4346,15 @@ illimité
 3
 3
 
-0.0159
-0.0152
+0.0005
+0.0023
 0.0180
 0.0180
 0.0260
-0.0404
-0.0404
-0.0355
 0.0497
 0.0380
 0.0942
 0.0942
-0.0432
 0.0400
 0.0021
 0.0010
@@ -4621,12 +4362,8 @@ illimité
 E
 E
 B1000C
-B1000C
 E
-B1000C
-B1000C
-B1000C
-B1000C
+E
 B1000C
 B1000C
 B1000C
@@ -4645,28 +4382,6 @@ F POLYVALENT 91 CART SUBST IRR COURT
 
 1.4G
 
-1.4
-1.4
-1
-1
-1.4
-1
-1
-1
-1
-1
-1
-1
-1
-1.4
-1.4
-1.4
-+6.1
-+8
-1.4
-+6.1
-+8
-
 333
 
 3
@@ -4675,11 +4390,76 @@ F POLYVALENT 91 CART SUBST IRR COURT
 
 E
 
+591-1453
+591-1454
+591-1500
+591-1505
+
+0012
+0012
+0328
+0328
+
+F POLYVALENT 91 CART PORTE
+F POLYVALENT 91 CART E
+30MM CAN CHAR GREN 00 CART FLÈCHE LUM
+30MM CAN CHAR GREN 00 CART POLY LUM
+
+1
+1
+1
+1
+
+1.4S
+1.4S
+1.2C
+1.2C
+
+1.4
+1.4
+1
+1.4
+1.4
+1
+1
+1
+1
+1.4
+1.4
+1.4
++6.1
++8
+1.4
++6.1
++8
+1.4
+1.4
+1
+1
+
+50
+50
+
+0.0013
+0.0004
+0.1860
+0.1820
+
+E
+E
+B1000C
+B1000C
+
 57
+
+illimité
+illimité
+20
+20
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 NSA
@@ -4698,14 +4478,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -4731,14 +4512,14 @@ protégées
 
 (7)
 
+(8)
+
+(9)
+
+(10)
+
 (11)
 
-591-1453
-591-1454
-591-1470
-591-1500
-591-1505
-591-1540
 591-1544
 591-1545
 591-1546
@@ -4746,12 +4527,6 @@ protégées
 591-1560
 591-1561
 
-0012
-0012
-0321
-0328
-0328
-0321
 0328
 0321
 0321
@@ -4759,12 +4534,6 @@ protégées
 0321
 0301
 
-F POLYVALENT 91 CART PORTE
-F POLYVALENT 91 CART E
-CAN AV 30MM 58/89 CART MI INC MZ
-30MM CAN CHAR GREN 00 CART FLÈCHE LUM
-30MM CAN CHAR GREN 00 CART POLY LUM
-CAN DCA 35MM 63 OBUS MI INC MZ
 CAN DCA 35MM 63 OBUS LUM
 CAN DCA 35MM 63/90 CART MI INC 93 BOZ
 CAN DCA 35MM 63/90 CART MI NC 93 MZ LUM
@@ -4778,19 +4547,7 @@ CART ÉCLATS 40MM 97 MZ F
 1
 1
 1
-1
-1
-1
-1
-1
-1
 
-1.4S
-1.4S
-1.2E
-1.2C
-1.2C
-1.2E
 1.2C
 1.2E
 1.2E
@@ -4798,12 +4555,6 @@ CART ÉCLATS 40MM 97 MZ F
 1.2E
 1.4G
 
-illimité
-illimité
-20
-20
-20
-20
 20
 20
 20
@@ -4811,30 +4562,72 @@ illimité
 20
 333
 
+50
+50
+50
+50
+50
+3
+
+0.3540
+0.4450
+0.4450
+0.0033
+0.0411
+0.0660
+
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+E
+
 591-1563
 591-1564
 591-1565
 591-1570
-591-1601
 591-1823
 591-1831
+591-1837
+591-1840
+591-1842
+591-1844
+591-2200
+591-2201
 
 0339
 0312
 0012
 0171
-0171
 0321
 0171
+0015
+0321
+0321
+0321
+0006
+0414
 
 40MM MZW 10 CART E M
 40MM MZW 10 CART SIG
 40MM MZW 10 CURT GRAINS CAOUT
 L 6CM OBUS ÉCLAIR 87 ZZ
-L 7,1CM OBUS ÉCLAIR 74 ZZ
 LM 8,1CM OBUS LANC 66 + MVZ 55
 LM 8,1CM OBUS ÉCLAIR 73 ZZ CHG 0-6
+LM 8,1CM OBUS LANC NÉB 68 CHG 0-6
+LM 8,1CM OBUS LANC 91 MVZ CHG 0-6
+LM 8,1CM OBUS LANC 94 AMZ CHG 0-6
+LM 8,1CM OBUS LANC 12 MVZ CHG 0-6
+LM 12CM PROJE À SUBMUN 98 ZZ CHG 0-5
+LM 12CM CHG SUPPL 6
+(LM 12CM PROJE À SUBMU)
 
+1
+1
+1
+1
+1
 1
 1
 1
@@ -4847,16 +4640,15 @@ LM 8,1CM OBUS ÉCLAIR 73 ZZ CHG 0-6
 1.4G
 1.4S
 1.2G
-1.2G
 1.2E
 1.2G
+1.2G
+1.2E
+1.2E
+1.2E
+1.1E
+1.2C
 
-1.4
-1.4
-1
-1
-1
-1
 1
 1
 1
@@ -4872,8 +4664,11 @@ LM 8,1CM OBUS ÉCLAIR 73 ZZ CHG 0-6
 1
 1
 1
-
-58
+1
+1
+1
+1
+1
 
 333
 333
@@ -4882,57 +4677,27 @@ illimité
 20
 20
 20
+20
+20
+20
+20
+20
 
-(8)
-
-(9)
-
-(10)
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
 3
-
-0.0013
-0.0004
-0.0732
-0.1860
-0.1820
-0.4550
-0.3540
-0.4450
-0.4450
-0.0033
-0.0411
-0.0660
-
-E
-E
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-E
+3
 
 0.0002
 0.0160
 0.0005
 0.2528
-0.5520
 0.5640
 0.7260
+2.1200
+0.8760
+0.8760
+0.8760
+1.0750
+2.3000
 
 E
 E
@@ -4941,9 +4706,19 @@ B1000C
 B1000C
 B1000C
 B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
 
-3
-3
+58
+
+50
+50
+50
+50
+50
 50
 50
 50
@@ -4971,14 +4746,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -5012,282 +4788,11 @@ protégées
 
 (11)
 
-591-1837
-591-1840
-591-1842
-591-2020
-591-2023
-591-2042
-591-2046
-591-2074
-591-2106
-591-2115
-591-2200
-591-2201
-
-0015
-0321
-0321
-0169
-0171
-0409
-0409
-0414
-0006
-0328
-0006
-0414
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1.2G
-1.2E
-1.2E
-1.2D
-1.2G
-1.2D
-1.2D
-1.2C
-1.1E
-1.2C
-1.1E
-1.2C
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-
-2.1200
-0.8760
-0.8760
-1.9800
-0.5680
-0.0080
-0.0080
-1.5050
-5.1370
-5.8376
-1.0750
-2.3000
-
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-
-591-2205
 591-2210
-591-2235
 591-2239
 591-2240
 591-2242
-591-2248
-
-0409
-0409
-0409
-0414
-0242
-0242
-0321
-
-LM 8,1CM OBUS LANC NÉB 68 CHG 0-6
-LM 8,1CM OBUS LANC 91 MVZ CHG 0-6
-LM 8,1CM OBUS LANC 94 AMZ CHG 0-6
-CAN ET OB 10,5CM OBUS ACIER SFU
-CAN ET OB 10,5CM OBUS ÉCLAIR 64 ZZ
-MZZ 47
-MVZ 46
-CAN 10,5CM CHG 1-4
-CAN CHAR 10,5CM 60 ET 61 OBUS ACH EXP BO
-CAN CHAR 10,5CM 60 ET 61 CART FLÈCHE 87
-LM 12CM PROJE À SUBMUN 98 ZZ CHG 0-5
-LM 12CM CHG SUPPL 6
-(LM 12CM PROJE À SUBMU)
-MVZ 87
-AMZ 87
-MVZ 61 (LM 12CM)
-LM 12CM CHG 0
-LM 12CM CHG SUPPL 1-5
-LM 12CM CHG SUPPL 6-8
-LM 12CM OBUS LANC 68 MVZ 68 CHG 0-7
-
-1
-1
-1
-1
-1
-1
-1
-
-1.2D
-1.2D
-1.2D
-1.2C
-1.3C
-1.3C
-1.2E
-
-1
-1
-1
-1
-1
-1
-1
-
-20
-20
-20
-20
-20
-20
-20
-
-50
-50
-50
-50
-50
-50
-50
-
-0.0578
-0.0638
-0.0020
-0.0270
-0.4500
-0.9200
-3.8170
-
-B1000C
-B1000C
-B1000C
-B1000C
-C5000D
-C5000D
-B1000C
-
-59
-
-510.710
-
-Organisation et administration
-
-Spécification de la marchandise dangereuse
-NSA
-
-Calcul de la limite libre
-
-Tunnels
-
-Protection
-des eaux
-
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
-
-Code de
-restriction en
-tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
-(1)
-
-(2)
-
-(3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
-
-(8)
-
-(9)
-
-(10)
-
-(11)
-
 591-2252
-591-2253
 591-2255
 591-2256
 591-2257
@@ -5295,19 +4800,19 @@ protégées
 591-2260
 591-2261
 591-2262
-591-2270
 591-2271
 591-2272
-591-2275
 591-2500
 591-2501
 591-2503
 591-2504
 591-2505
 591-2509
-591-2510
 
-0171
+0409
+0414
+0242
+0242
 0171
 0168
 0321
@@ -5318,18 +4823,18 @@ protégées
 0281
 0328
 0328
-0328
-0006
 0168
 0171
 0168
 0321
 0320
 0242
-0414
 
+AMZ 87
+LM 12CM CHG 0
+LM 12CM CHG SUPPL 1-5
+LM 12CM CHG SUPPL 6-8
 LM 12CM OBUS ÉCLAIR 74 ZZ CHG 0-7
-LM 12CM OBUS ÉCLAIR 76 ZZ
 LM 12CM OBUS LANC 87 SFU
 LM 12CM OBUS LANC 88 AMZ CHG 0-7
 LM 12CM OBUS LANC 95 MVZ CHG 0-7
@@ -5337,17 +4842,14 @@ LM 12CM OBUS LANC 93 MVZ CHG 0-8
 LM 12CM OB INT 96 STRIX 
 LM 12CM SUPP CHG 96 STRIX 
 LM 12CM PROP ADD 96 STRIX 
-CAN CHAR 12CM CART FLÈCHE 87 LUM
 CAN CHAR 12CM CART FLÈCHE 90 LUM
 CAN CHAR 12CM CART FLÈCHE 98 LUM
-CAN CHAR 12CM CART CHG CREU 87 LUM
 OB 15,5CM 66 OBUS ACIER SFU
 OB 15,5CM 66 OBUS ÉCLAIR SFU
 OB 15,5CM PROJE À SUBMUN 88 SFU
 OB 15,5CM PROJE À SUBMUN 90 SFU (L PORT)
 OB 15,5CM 66 CART AM
 OB 15,5CM 66 ET 74 CHG 3-7
-OB 15,5CM CHG CONT 3-7, MODULE DE BASE
 
 1
 1
@@ -5370,7 +4872,10 @@ OB 15,5CM CHG CONT 3-7, MODULE DE BASE
 1
 1
 
-1.2G
+1.2D
+1.2C
+1.3C
+1.3C
 1.2G
 1.1D
 1.2E
@@ -5381,16 +4886,14 @@ OB 15,5CM CHG CONT 3-7, MODULE DE BASE
 1.2C
 1.2C
 1.2C
-1.2C
-1.1E
 1.1D
 1.2G
 1.1D
 1.2E
 1.4G
 1.3C
-1.2C
 
+1
 1
 1
 1
@@ -5410,8 +4913,8 @@ OB 15,5CM CHG CONT 3-7, MODULE DE BASE
 1
 1.4
 1
-1
 
+20
 20
 20
 20
@@ -5431,8 +4934,8 @@ OB 15,5CM CHG CONT 3-7, MODULE DE BASE
 20
 333
 20
-20
 
+50
 50
 50
 50
@@ -5452,10 +4955,12 @@ OB 15,5CM CHG CONT 3-7, MODULE DE BASE
 50
 3
 50
-50
 
+0.0638
+0.0270
+0.4500
+0.9200
 2.6070
-1.8000
 3.0000
 3.8200
 3.8200
@@ -5464,20 +4969,18 @@ OB 15,5CM CHG CONT 3-7, MODULE DE BASE
 0.6500
 0.9230
 8.0660
-8.0660
 9.5770
-8.2700
 6.7400
 2.8930
 2.9600
 3.2100
 0.0020
 5.6000
-3.3500
 
 B1000C
 B1000C
-B1000C
+C5000D
+C5000D
 B1000C
 B1000C
 B1000C
@@ -5494,13 +4997,12 @@ B1000C
 B1000C
 E
 C5000D
-B1000C
 
-60
+59
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -5520,14 +5022,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -5561,6 +5064,7 @@ protégées
 
 (11)
 
+591-2510
 591-2511
 591-2512
 591-2513
@@ -5580,8 +5084,8 @@ protégées
 591-3240
 591-3241
 591-3242
-591-3243
 
+0414
 0414
 0409
 0409
@@ -5601,8 +5105,8 @@ inerte
 0181
 0276
 0286
-0409
 
+OB 15,5CM CHG CONT 3-7, MODULE DE BASE
 OB 15,5CM CHG CONT 3-7, MODULES
 MVZ 67
 MZZ 68
@@ -5622,7 +5126,6 @@ EG AV AA LL 63 EMPENNAGE
 EG AV AA LL 63/91 PRÊT À L’EMPLOI 
 EG AV AA LL 63/91 TÊTE GUID 
 EG AV AA LL 63/80 C EXP
-EG AV AA LL 63/80 FU PROX AZ 63/93 
 
 1
 1
@@ -5639,7 +5142,9 @@ EG AV AA LL 63/80 FU PROX AZ 63/93 
 1
 1
 1
+1
 
+1.2C
 1.2C
 1.2D
 1.2D
@@ -5660,6 +5165,7 @@ EG AV AA LL 63/80 FU PROX AZ 63/93 
 1
 1
 1
+1
 1.4
 1
 1
@@ -5672,6 +5178,24 @@ EG AV AA LL 63/80 FU PROX AZ 63/93 
 1
 1
 
+20
+20
+20
+20
+20
+333
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+
+50
 50
 50
 50
@@ -5688,6 +5212,7 @@ EG AV AA LL 63/80 FU PROX AZ 63/93 
 50
 50
 
+3.3500
 5.4000
 0.0200
 0.0150
@@ -5704,7 +5229,23 @@ EG AV AA LL 63/80 FU PROX AZ 63/93 
 19.2720
 4.9800
 
-1
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+E
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+
 1
 1
 1
@@ -5712,49 +5253,282 @@ EG AV AA LL 63/80 FU PROX AZ 63/93 
 1.1E
 1.4C
 1.1D
-1.2D
 
 1
 1.4
 1
-1
 
 20
-20
-20
-20
 333
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-illimité
-20
-333
-20
 20
 
 50
 3
 50
-50
 
 24.7200
 0.3500
 4.7500
+
+B1000C
+E
+B1000C
+
+60
+
+510.710
+
+Circulation militaire. O
+
+Spécification de la marchandise dangereuse
+
+Calcul de la limite libre
+
+Tunnels
+
+Protection
+des eaux
+
+MEN par
+coup ou par
+pièce en kg
+
+Code de
+restriction en
+tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
+
+NSA
+
+No ONU Nom et description
+
+Classe
+
+Code de
+classification
+
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
+isolée (kg)
+teur
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(9)
+
+(10)
+
+591-3243
+591-3244
+591-3245
+591-3246
+591-3250
+591-3255
+591-3302
+591-3303
+591-3470
+591-3471
+591-3800
+591-3810
+591-3825
+591-4010
+591-4020
+591-4030
+591-4034
+591-4036
+591-4038
+591-4056
+
+0409
+0281
+inerte
+inerte
+0182
+0181
+0182
+0182
+0285
+0467
+0137
+0137
+0463
+0048
+0084
+0084
+0048
+0048
+0048
+0048
+
+EG AV AA LL 63/80 FU PROX AZ 63/93 
+EG AV AA LL 63/80 PROP ROQ 
+EG AV AA LL 63/80 EMPENNAGE
+EG AV AA LL 63/90 AILERON
+EG AV AA LL 97 AMRAAM 
+MIS AA AIM-9X 
+TOW MIS CHG CREU 89 
+TOW MIS CHG CREU 96 PIP 
+GREN MAIN 85
+ASSORT GREN MAIN 85 (DÉMO)
+CHG DIR 96 L COMPL
+CHG DIR 96 LDE COMPL
+CHG CRAT 88 COMPL
+CART PRISM 200G, 3 CANAUX
+CART PRISM 1KG, PLASTITE
+CART CYL 100G, PLASTITE
+CART CYL 500G II
+CART CYL 2,5KG III
+CART CYL 500G IV, TROU ALLU
+PÉT 8KG
+
+1
+1
+
+1.2D
+1.2C
+
+1
+1
+
+20
+20
+
+50
+50
+
 0.0360
+19.8000
+
+B1000C
+B1000C
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.2E
+1.1E
+1.2E
+1.2E
+1.2D
+1.2D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+20
+20
+20
+20
+20
+20
+20
+20
+20
+20
+50
+50
+20
+20
+20
+20
+
+50
+50
+50
+50
+50
+50
+50
+50
+50
+50
+20
+20
+50
+50
+50
+50
+
+54.3000
+30.8000
+6.9500
+6.9500
+0.1668
+0.1745
+1.5000
+9.6000
+41.0000
+0.2030
+1.0000
+0.1000
+0.4750
+2.4000
+0.4750
+7.8000
 
 B1000C
 B1000C
 B1000C
 B1000C
-E
 B1000C
 B1000C
 B1000C
@@ -5765,8 +5539,6 @@ B1000C
 B1000C
 B1000C
 B1000C
-B1000C
-E
 B1000C
 B1000C
 
@@ -5774,7 +5546,7 @@ B1000C
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -5794,14 +5566,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -5835,78 +5608,68 @@ protégées
 
 (11)
 
-591-3244
-591-3245
-591-3246
-591-3250
-591-3255
-591-3280
-591-3281
-591-3282
-591-3283
-591-3290
-591-3302
-591-3303
-591-3470
-591-3471
-591-3800
-591-3810
-591-3825
-591-3864
-591-3890
-591-3891
+591-4091
+591-4093
+591-4095
+591-4096
+591-4098
+591-4104
+591-4140
+591-4141
+591-4142
+591-4143
+591-4144
+591-4145
+591-4160
+591-4162
+591-4164
+591-4168
+591-4181
+591-4200
+591-4201
+591-4202
 
-0281
+0059
+0059
+0059
+0059
+0048
+0048
+0081
+0082
+0083
+0084
+0241
 inerte
-inerte
-0182
-0181
-0182
-0182
-0182
-0182
-0181
-0182
-0182
-0285
-0467
-0137
-0137
+0048
+0048
+0048
+0048
+0048
 0463
-0137
-0137
-0276
+0059
+0059
 
-EG AV AA LL 63/80 PROP ROQ 
-EG AV AA LL 63/80 EMPENNAGE
-EG AV AA LL 63/90 AILERON
-EG AV AA LL 97 AMRAAM 
-MIS AA AIM-9X 
-EGA SS BB 77 OBUS PERF CHG CREU 
-EGA SS BB 77 OBUS PERF CHG CREU 86 
-EGA SS BB 77 OBUS PERF CHG CREU 90 
-EGA SS BB 77 OBUS PERF CHG CREU 00 
-EG AV AS LB 82 MAVERICK 
-TOW MIS CHG CREU 89 
-TOW MIS CHG CREU 96 PIP 
-GREN MAIN 85
-ASSORT GREN MAIN 85 (DÉMO)
-CHG DIR 96 L COMPL
-CHG DIR 96 LDE COMPL
-CHG CRAT 88 COMPL
-PZ MI 60 + DKZ 60 + DKT 60
-MI ACH 88
-JEU RÉACT (MI ACH 88)
-
-1
-
-1.2C
-
-1
-
-50
-
-19.8000
+CHG V 5KG 66
+CHG V 10KG 66
+CHG V 20KG 66
+CHG V 20KG 56
+TUBE EXP
+CYL EXP 50KG 56
+EXP CIV TYPE A (DIVERS)
+EXP CIV TYPE B (DIVERS)
+EXP CIV TYPE C (DIVERS)
+EXP CIV TYPE D (DIVERS)
+EXP CIV TYPE E (DIVERS)
+INERT CIMENT EXPENSIF (BRISTAR, AUTRE)
+C DÉTO 75
+CART CYL 500G 75
+CHG TRM 35KG 75
+C BÉTON 75
+ASSORT EXPLO (INSTR)
+ASSORT KMB 95
+CHG KMB 33MM 95
+CHG KMB 67MM 95
 
 1
 1
@@ -5919,30 +5682,18 @@ JEU RÉACT (MI ACH 88)
 1
 1
 1
-1
-1
-1
-1
-1
-1
 
-1.2E
-1.1E
-1.2E
-1.2E
-1.2E
-1.2E
-1.1E
-1.2E
-1.2E
-1.2D
-1.2D
 1.1D
 1.1D
 1.1D
 1.1D
 1.1D
-1.4C
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
 
 1
 1
@@ -5955,33 +5706,18 @@ JEU RÉACT (MI ACH 88)
 1
 1
 1
-1
-1
-1
-1
-1
-1.4
 
 20
-illimité
-illimité
 20
 20
 20
 20
 20
+50
+50
 20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-333
+50
+50
 
 50
 50
@@ -5989,35 +5725,23 @@ illimité
 50
 50
 50
+20
+20
 50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-3
+20
+20
 
-54.3000
-30.8000
-2.4270
-2.5620
-2.5750
-2.5750
-67.6320
-6.9500
-6.9500
-0.1668
-0.1745
-1.5000
-9.6000
-41.0000
-6.3600
-3.1525
-0.0200
+5.8500
+11.3000
+22.4000
+22.4000
+3.3200
+50.0000
+1.1000
+1.0000
+1.0000
+1.0000
+1.0000
 
 B1000C
 B1000C
@@ -6030,13 +5754,69 @@ B1000C
 B1000C
 B1000C
 B1000C
+
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+1.1D
+
+1
+1
+1
+1
+1
+1
+1
+1
+
+20
+20
+20
+20
+20
+20
+20
+20
+
+50
+50
+50
+50
+50
+50
+50
+50
+
+0.5250
+0.5000
+31.0000
+0.4550
+15.0000
+0.8900
+0.0570
+0.4450
+
 B1000C
 B1000C
 B1000C
 B1000C
 B1000C
 B1000C
-E
+B1000C
+B1000C
 
 62
 
@@ -6061,14 +5841,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -6102,397 +5883,105 @@ protégées
 
 (11)
 
-591-4010
-591-4020
-591-4030
-591-4034
-591-4036
-591-4038
-591-4056
-591-4091
-591-4093
-591-4095
-591-4096
-591-4098
-591-4104
-591-4140
-591-4141
-591-4142
-591-4143
-591-4144
-591-4145
-591-4160
-
-0048
-0084
-0084
-0048
-0048
-0048
-0048
-0059
-0059
-0059
-0059
-0048
-0048
-0081
-0082
-0083
-0084
-0241
-inerte
-0048
-
-CART PRISM 200G, 3 CANAUX
-CART PRISM 1KG, PLASTITE
-CART CYL 100G, PLASTITE
-CART CYL 500G II
-CART CYL 2,5KG III
-CART CYL 500G IV, TROU ALLU
-PÉT 8KG
-CHG V 5KG 66
-CHG V 10KG 66
-CHG V 20KG 66
-CHG V 20KG 56
-TUBE EXP
-CYL EXP 50KG 56
-EXP CIV TYPE A (DIVERS)
-EXP CIV TYPE B (DIVERS)
-EXP CIV TYPE C (DIVERS)
-EXP CIV TYPE D (DIVERS)
-EXP CIV TYPE E (DIVERS)
-INERT CIMENT EXPENSIF (BRISTAR, AUTRE)
-C DÉTO 75
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-50
-20
-20
-50
-50
-50
-50
-50
-50
-50
-50
-50
-50
-20
-20
-50
-20
-20
-
-0.2030
-1.0000
-0.1000
-0.4750
-2.4000
-0.4750
-7.8000
-5.8500
-11.3000
-22.4000
-22.4000
-3.3200
-50.0000
-1.0000
-1.0000
-1.0000
-1.0000
-1.0000
-
-1
-
-1.1D
-
-1
-
-20
-50
-50
-20
-20
-20
-20
-20
-20
-20
-20
-20
-20
-50
-50
-20
-50
-50
-illimité
-20
-
-50
-
-0.5250
-
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-
-63
-
-510.710
-
-Organisation et administration
-
-Spécification de la marchandise dangereuse
-
-Calcul de la limite libre
-
-Tunnels
-
-Protection
-des eaux
-
-NSA
-
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
-
-Code de
-restriction en
-tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
-(1)
-
-(2)
-
-(3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
-
-(8)
-
-(9)
-
-(10)
-
-(11)
-
-591-4162
-591-4164
-591-4168
-591-4181
-591-4200
-591-4201
-591-4202
 591-4203
 591-4204
+591-4210
+591-4211
+591-4212
+591-4213
+591-4214
 591-4405
 591-4410
 591-4415
 591-4435
-591-4436
 591-4437
 591-4439
 591-4442
 591-4443
 591-4444
 591-4445
+591-4446
+591-4447
 
-0048
-0048
-0048
-0048
-0463
-0059
-0059
 0059
 0441
+0467
+0500
+0500
+0500
+0361
 0283
 0029
 0361
 0350
-0463
 0255
 0350
 0361
 0361
 0065
 0065
+0361
+0361
 
-CART CYL 500G 75
-CHG TRM 35KG 75
-C BÉTON 75
-ASSORT EXPLO (INSTR)
-ASSORT KMB 95
-CHG KMB 33MM 95
-CHG KMB 67MM 95
 CHG KMB 21MM 96
+1
 CHG KMB 20MM 99
+1
+ASSORT KMB 99 (DESTR S-M)
+1
+TUYAU ALLU 10M DETO (DESTR S-M)
+1
+TUYAU ALLU 100M + DISPO PERC (DESTR S-M) 1
+TUYAU ALLU 10M PORTE-AMORCE (DESTR S-M) 1
+ASSORT TUYAU ALLU (DESTR S-M)
+1
 DÉTO 82
+1
 DÉTO 8
+1
 DISP ALLU 90 (TUBE EXP)
+1
+1
 ASSORT ALLU (PYRO)
-ASSORT ALLU A (PYRO)
 ASSORT ALLU B (EL HU)
+1
 ASSORT ALLU S AVL A (PYRO)
+1
 SYST AL COND G/SAUV ASSORT C
+1
 SYST AL COND G/SAUV ASSORT D
+1
 CORD DÉTO 74
+1
 CORD DÉTO 96, 5G
+1
+LENTE, 150,3M CONFECT DÉTO 8
+1
+MÈ LENTE,150,2M,CONFECT DÉTO 8+
+1
+ALLU PERC
 
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
-1.1D
 1.1D
 1.4S
+1.2D
+1.4S
+1.4S
+1.4S
+1.4B
 1.2D
 1.1B
 1.4B
 1.4B
-1.1D
 1.4B
 1.4B
 1.4B
 1.4B
 1.1D
 1.1D
+1.4B
+1.4B
 
 1
-1
-1
-1
-1
-1
-1
-1
-1.4
-1
-1
-1.4
 1.4
 1
 1.4
@@ -6501,70 +5990,60 @@ CORD DÉTO 96, 5G
 1.4
 1
 1
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1
+1
+1.4
+1.4
 
-20
-20
-20
-20
-20
-20
-20
 20
 illimité
+20
+illimité
+illimité
+illimité
+333
 333
 20
 333
 333
-20
 333
 333
 333
 333
 20
 20
+333
+333
 
 50
-50
-50
-50
-50
-50
-50
-50
 
-0.5000
-31.0000
-0.4550
-15.0000
-0.8900
-0.0570
-0.4450
 0.0180
 0.0115
+0.0580
+0.0010
+0.0010
+0.0010
+0.0100
 0.0012
 0.0016
 0.0021
 0.5410
-2.8050
 0.2100
 0.3530
 0.1504
 0.0213
 0.0120/m
 0.0050/m
+0.0185
+0.0135
 
 B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-E
-B1000C
-B1000C
-E
 E
 B1000C
 E
@@ -6573,26 +6052,43 @@ E
 E
 B1000C
 B1000C
+E
+E
+E
+E
+E
+E
+B1000C
+B1000C
+E
+E
 
-64
+63
 
 50
-50
-3
-3
-50
-3
-3
-3
+
 3
 50
 50
+3
+3
+3
+3
+3
+3
+50
+50
+3
+3
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
+
+Calcul de la limite libre
+
 NSA
 
 No ONU Nom et description
@@ -6602,32 +6098,11 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Calcul de la limite libre
-
-Tunnels
-
-Protection
-des eaux
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
-
-Code de
-restriction en
-tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-(11)
+teur
 
 (1)
 
@@ -6642,50 +6117,6 @@ protégées
 (6)
 
 (7)
-
-(8)
-
-(9)
-
-(10)
-
-591-4446
-
-0361
-
-LENTE, 150,3M CONFECT DÉTO 8
-
-1
-
-1.4B
-
-1.4
-
-333
-
-3
-
-0.0185
-
-E
-
-591-4447
-
-0361
-
-1
-
-1.4B
-
-1.4
-
-333
-
-3
-
-0.0135
-
-E
 
 591-4448
 591-4450
@@ -6703,6 +6134,10 @@ E
 591-4475
 591-4476
 591-4500
+591-4651
+591-4652
+591-4653
+591-4670
 
 0500
 0255
@@ -6719,10 +6154,12 @@ E
 0350
 0463
 0255
-inert
+inerte
+0048
+0048
+0048
+0475
 
-MÈ LENTE,150,2M,CONFECT DÉTO 8+
-ALLU PERC
 LA NO 0, 15M
 DÉTO EL 66 HU, 0/30
 DÉTO EL 66 HU, 3/30
@@ -6739,6 +6176,10 @@ ASSORT ALLU O MI (PYRO/EL HU)
 ASSORT ALLU A (INSTR)
 ASSORT ALLU B (INSTR)
 CONDUIT AL, 750m
+ÉLÉ RÉACT PROT CAN FORT 15,5CM 93 BISON
+ÉLÉ RÉACT PROT SUP DR CAN FORT 15,5CM 93
+ÉLÉ RÉACT PROT SUP G CAN FORT 15,5CM 93
+FEUILLE EXLPO C2, RI 9 KG
 
 1
 1
@@ -6803,7 +6244,59 @@ illimité
 333
 20
 333
-illimité
+
+1
+1
+1
+1
+
+1.1D
+1.1D
+1.1D
+1.1D
+
+1
+1
+1
+1
+
+20
+20
+20
+20
+
+64
+
+(8)
+
+MEN par
+coup ou par
+pièce en kg
+
+Tunnels
+
+Protection
+des eaux
+
+Code de
+restriction en
+tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
+
+(9)
+
+(10)
+
+3
+3
+50
+3
 
 0.0002
 0.0007
@@ -6836,18 +6329,25 @@ E
 E
 B1000C
 E
--
 
-65
-
-3
-3
-3
-3
-3
 50
-3
+50
+50
+50
 
+0.3520
+0.5900
+0.5900
+9.0000
+
+B1000C
+B1000C
+B1000C
+B1000C
+
+3
+3
+3
 3
 3
 50
@@ -6855,7 +6355,7 @@ E
 
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 NSA
@@ -6874,14 +6374,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -6905,15 +6406,20 @@ protégées
 
 (6)
 
-(7)
+(9)
 
 (10)
 
 (11)
 
-591-4651
-591-4652
-591-4653
+591-4671
+591-4672
+591-4673
+591-4680
+591-4681
+591-4682
+591-4683
+591-4684
 591-4700
 591-4710
 591-4800
@@ -6926,15 +6432,15 @@ protégées
 591-4807
 591-4808
 591-4809
-591-4820
-591-4821
-591-4822
-591-4823
-591-4824
 
-0048
-0048
-0048
+0475
+0475
+0475
+0288
+0288
+0288
+0288
+0042
 1950
 1950
 0500
@@ -6947,15 +6453,15 @@ protégées
 0500
 0500
 0500
-0500
-0500
-0500
-0500
-0500
 
-ÉLÉ RÉACT PROT CAN FORT 15,5CM 93 BISON
-ÉLÉ RÉACT PROT SUP DR CAN FORT 15,5CM 93
-ÉLÉ RÉACT PROT SUP G CAN FORT 15,5CM 93
+FEUILLE EXLPO C2, BANDES 20 MM
+FEUILLE EXLPO C3, BANDES 20 MM
+FEUILLE EXLPO C5, RI 9 KG
+CHG COUP 13, 125 G/M
+CHG COUP 13, 250 G/M
+CHG COUP 13, 500 G/M
+CHG COUP 13, 1150 G/M
+BOOSTER ALLU 20 G
 SPRAY ENG RSG 2000
 RSG 2000
 ACR MS NO 03 75MS, 6M
@@ -6968,12 +6474,12 @@ ACR MS NO 09 225MS, 6M
 ACR MS NO 10 250MS, 6M
 ACR MS NO 11 275MS, 6M
 ACR MS NO 12 300MS, 6M
-BD NO 9MS, 4,8M
-BD NO 17MS, 4,8M
-BD NO 25MS, 4,8M
-BD NO 42MS, 4,8M
-BD NO 67MS, 4,8M
 
+1
+1
+1
+1
+1
 1
 1
 1
@@ -6989,29 +6495,54 @@ BD NO 67MS, 4,8M
 1
 1
 1
-1
-1
-1
-1
-1
 
 1.1D
 1
 20
 50
-0.3520
+0.7690
 B1000C
 1.1D
 1
 20
 50
-0.5900
+0.8200
 B1000C
 1.1D
 1
 20
 50
-0.5900
+9.0000
+B1000C
+1.1D
+1
+20
+50
+0.1275
+B1000C
+1.1D
+1
+20
+50
+0.2550
+B1000C
+1.1D
+1
+20
+50
+0.5100
+B1000C
+1.1D
+1
+20
+50
+1.1500
+B1000C
+1.1D
+1
+20
+50
+0.0200
 B1000C
 Cf. no ONU 1950 AÉROSOLS inflammables, 2.1
 Cf. no ONU 1950 AÉROSOLS inflammables, 2.1
@@ -7065,43 +6596,19 @@ E
 illimité
 0.0009
 E
-1.4S
-1.4
-illimité
-0.0002
-E
-1.4S
-1.4
-illimité
-0.0002
-E
-1.4S
-1.4
-illimité
-0.0002
-E
-1.4S
-1.4
-illimité
-0.0002
-E
-1.4S
-1.4
-illimité
-0.0002
-E
 
-66
+65
+
+(7)
 
 (8)
 
-(9)
-
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
+NSA
 
 Calcul de la limite libre
 
@@ -7110,8 +6617,6 @@ Tunnels
 Protection
 des eaux
 
-NSA
-
 No ONU Nom et description
 
 Classe
@@ -7119,14 +6624,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -7158,6 +6664,12 @@ protégées
 
 (11)
 
+591-4819
+591-4820
+591-4821
+591-4822
+591-4823
+591-4824
 592-5052
 592-5053
 592-5054
@@ -7169,11 +6681,14 @@ protégées
 592-5110
 592-5120
 592-5121
-592-5140
-592-5141
-592-5142
 592-5143
 
+0500
+0500
+0500
+0500
+0500
+0500
 0012
 0012
 0012
@@ -7186,9 +6701,6 @@ inerte
 0012
 0012
 0339
-0339
-0339
-0339
 
 1.4S
 1.4S
@@ -7198,6 +6710,12 @@ inerte
 1.4S
 1.4S
 1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
 
 1.4
 1.4
@@ -7207,7 +6725,34 @@ inerte
 1.4
 1.4
 1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
 
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+
+0.0002
+0.0002
+0.0002
+0.0002
+0.0002
+0.0002
 0.0001
 0.0001
 0.0001
@@ -7217,68 +6762,59 @@ inerte
 0.0001
 0.0001
 
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+
 1.4S
 1.4S
-1.4C
-1.4C
-1.4C
 1.4C
 
 1.4S
 1.4
 1.4
-1.4
-1.4
-1.4
 
 illimité
 illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
 333
-333
-333
-333
+
+3
 
 0.0001
 0.0001
-0.0146
-0.0145
-0.0170
 0.0157
 
 E
 E
 E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
 
 592-5144
-592-5155
-592-5165
-592-5166
 
 0339
-0339
-0012
-0012
 
+BD NO 0MS, 7,8M
+1
+BD NO 9MS, 4,8M
+1
+BD NO 17MS, 4,8M
+1
+BD NO 25MS, 4,8M
+1
+BD NO 42MS, 4,8M
+1
+BD NO 67MS, 4,8M
+1
 CART PERC AN 5,6MM
 1
 CART COUL ROUGE 5,6MM F 90
@@ -7300,330 +6836,26 @@ CART COUL ROUGE 9MM PIST
 1
 CART COUL BLEU 9MM PIST
 1
-MITR 12,7MM 64 CART EX S LUM
-1
-MITR 12,7MM 64 CART EX 76 + CART EX 77
-1
-MITR 12,7MM 64 CART EX 77 LUM (EN BANDE) 1
 MITR 12,7MM 64 CART EX 04 + CART EX 05 LUM 1
 (3:1)
-1
 MITR 12,7MM 64 CART EX 04 (EN BANDE)
-MITR 12,7MM 64 CART EX 05 LUM (EN BANDE) 1
-F POLYVALENT 91 CART EX IRR LONG
-1
-F POLYVALENT 91 CART EX IRR COURT
 1
 
 1.4C
-1.4C
-1.4S
-1.4S
 
-1.4
-1.4
-1.4
 1.4
 
 333
-333
-illimité
-illimité
+
+3
 
 0.0150
-0.0170
-0.0012
-0.0013
 
 E
-E
-E
-E
 
-67
+66
 
 (8)
-
-3
-3
-3
-3
-3
-3
-
-510.710
-
-Organisation et administration
-
-Spécification de la marchandise dangereuse
-NSA
-
-Calcul de la limite libre
-
-Tunnels
-
-Protection
-des eaux
-
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
-
-Code de
-restriction en
-tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
-(1)
-
-(2)
-
-(3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
-
-(8)
-
-(9)
-
-(10)
-
-(11)
-
-592-5182
-592-5194
-592-5198
-592-5220
-592-5221
-592-5270
-592-5272
-592-5280
-592-5281
-592-5282
-592-5350
-592-5355
-592-5363
-592-5365
-592-5366
-592-5458
-592-5459
-592-5460
-592-5463
-592-5485
-
-0339
-0339
-0339
-0328
-0328
-0328
-0328
-0339
-0012
-0197
-0303
-0303
-0321
-0321
-0321
-0321
-0321
-0328
-0328
-0169
-
-PROJE EX 20MM 50 LUM (TRÉD TROQ 8,3CM)
-CAN AV 20MM 76 CART EX
-CAN AV 20MM 92 CART EX 97
-27MM UPAT 90 LSP (PZ KAN EI LAEUFE)
-30MM CAN CHAR GREN 00 CART EX LUM
-CAN DCA 35MM 63 OBUS EX S LUM
-CAN DCA 35MM 63 OBUS EX LUM
-CART EX 40MM 97 F
-CART EX 40MM 08 F
-40MM MZW 10 CART EX IRR
-CART EX NEB 7,6CM 90 ALLU EL
-CART EX NEB 7,6CM 97 ALLU EL
-LM 8,1CM OBUS EX EXP 66 + MVZ 55
-LM 8,1CM OBUS EX EXP 91 MVZ CHG 0-6
-LM 8,1CM OBUS EX EXP 04 MVZ CHG 0-6
-LM 12CM OBUS EX EXP 68 MVZ 68 CHG 0-7
-LM 12CM OBUS EX EXP 93 MVZ CHG 0-7
-CAN CHAR 12CM CART CHG CREU EX 87 LUM
-CAN CHAR 12CM CART FLÈCHE EX 10 LUM
-OB 15,5CM 74 OBUS EX EXP SFU
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1.4C
-1.4C
-1.4C
-1.2C
-1.2C
-1.2C
-1.2C
-1.4C
-1.4S
-1.4G
-1.4G
-1.4G
-1.2E
-1.2E
-1.2E
-1.2E
-1.2E
-1.2C
-1.2C
-1.2D
-
-1.4
-1.4
-1.4
-1
-1
-1
-1
-1.4
-1.4
-1.4
-1.4
-1.4
-1
-1
-1
-1
-1
-1
-1
-1
-
-333
-333
-333
-20
-20
-20
-20
-333
-illimité
-333
-333
-333
-20
-20
-20
-20
-20
-20
-20
-20
-
-3
-3
-3
-50
-50
-50
-50
-3
-
-0.0018
-0.0390
-0.0380
-0.1620
-0.1820
-0.3400
-0.3540
-0.0005
-0.0005
-0.0690
-0.5650
-0.0895
-0.0197
-0.1983
-0.1983
-1.2060
-1.2350
-6.2160
-6.3420
-0.5230
-
-E
-E
-E
-B1000C
-B1000C
-B1000C
-B1000C
-E
-E
-E
-E
-E
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-B1000C
-
-68
-
-3
-3
-3
-50
-50
-50
-50
-50
-50
-50
-50
 
 510.710
 
@@ -7638,11 +6870,24 @@ Tunnels
 Protection
 des eaux
 
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+NSA
+
+No ONU Nom et description
+
+Classe
+
+Code de
+classification
+
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -7653,19 +6898,6 @@ de circuler à
 proximité
 d’eaux
 protégées
-(11)
-
-NSA
-
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
 
 (1)
 
@@ -7687,39 +6919,304 @@ danger
 
 (10)
 
-592-5487
+(11)
+
+592-5155
+592-5165
+592-5166
+592-5182
+592-5194
+592-5198
+592-5220
+592-5221
+592-5270
+592-5272
+592-5280
+592-5281
+592-5282
+592-5355
+592-5363
+592-5365
+592-5366
+592-5367
+592-5459
+592-5460
+
+0339
+0012
+0012
+0339
+0339
+0339
+0328
+0328
+0328
+0328
+0339
+0012
+0197
+0303
+0321
+0321
+0321
+0321
+0321
+0328
+
+MITR 12,7MM 64 CART EX 05 LUM (EN BANDE)
+F POLYVALENT 91 CART EX IRR LONG
+F POLYVALENT 91 CART EX IRR COURT
+PROJE EX 20MM 50 LUM (TRÉD TROQ 8,3CM)
+CAN AV 20MM 76 CART EX
+CAN AV 20MM 92 CART EX 97
+27MM UPAT 90 LSP (PZ KAN EI LAEUFE)
+30MM CAN CHAR GREN 00 CART EX LUM
+CAN DCA 35MM 63 OBUS EX S LUM
+CAN DCA 35MM 63 OBUS EX LUM
+CART EX 40MM 97 F
+CART EX 40MM 08 F
+40MM MZW 10 CART EX IRR
+CART EX NEB 7,6CM 97 ALLU EL
+LM 8,1CM OBUS EX EXP 66 + MVZ 55
+LM 8,1CM OBUS EX EXP 91 MVZ CHG 0-6
+LM 8,1CM OBUS EX EXP 04 MVZ CHG 0-6
+LM 8,1CM OBUS EX EXP 12 MVZ CHG 0-6
+LM 12CM OBUS EX EXP 93 MVZ CHG 0-7
+CAN CHAR 12CM CART CHG CREU EX 87 LUM
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.4C
+1.4S
+1.4S
+1.4C
+1.4C
+1.4C
+1.2C
+1.2C
+1.2C
+1.2C
+1.4C
+1.4S
+1.4G
+1.4G
+1.2E
+1.2E
+1.2E
+1.2E
+1.2E
+1.2C
+
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1
+1
+1
+1
+1.4
+1.4
+1.4
+1.4
+1
+1
+1
+1
+1
+1
+
+333
+illimité
+illimité
+333
+333
+333
+20
+20
+20
+20
+333
+illimité
+333
+333
+20
+20
+20
+20
+20
+20
+
+3
+
+0.0170
+0.0012
+0.0013
+0.0018
+0.0390
+0.0380
+0.1620
+0.1820
+0.3400
+0.3540
+0.0005
+0.0005
+0.0690
+0.0895
+0.0197
+0.1983
+0.1983
+0.1870
+1.2350
+6.2160
+
+E
+E
+E
+E
+E
+E
+B1000C
+B1000C
+B1000C
+B1000C
+E
+E
+E
+E
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+B1000C
+
+67
+
+3
+3
+3
+50
+50
+50
+50
+3
+3
+3
+50
+50
+50
+50
+50
+50
+
+510.710
+
+Organisation et administration militaires
+
+Spécification de la marchandise dangereuse
+NSA
+
+Calcul de la limite libre
+
+Tunnels
+
+Protection
+des eaux
+
+MEN par
+coup ou par
+pièce en kg
+
+Code de
+restriction en
+tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
+
+No ONU Nom et description
+
+Classe
+
+Code de
+classification
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(9)
+
+(10)
+
+592-5463
+592-5485
 592-5489
 592-5551
 592-5563
-592-5608
 592-5630
 592-5655
 592-5656
-592-5770
 593-6021
 593-6066
 
-0414
+0328
+0169
 0414
 0502
 0281
 0281
-0281
 0285
 0285
-0283
 0014
 0015
 
-OB 15,5CM 74 CHG EX 2
+CAN CHAR 12CM CART FLÈCHE EX 10 LUM
+OB 15,5CM 74 OBUS EX EXP SFU
 OB 15,5CM CHG EX 2/L47
 PZF CART EX 95
 TROQ 8,3CM ROQ EX 64
-EGA SS BB 77 OBUS EX 90 
 TOW MIS EX 
 GREN MAIN EX EXP 85
 GREN MAIN EX EXP 11
-CHG TRM 37 (DÉMONSTR)
 CART PIST 6MM
 CART NÉB 7,6CM 87 ALLU ÉL
 
@@ -7733,21 +7230,18 @@ CART NÉB 7,6CM 87 ALLU ÉL
 1
 1
 1
-1
 
 1.2C
-1.2C
-1.2C
-1.2C
-1.2C
-1.2C
 1.2D
+1.2C
+1.2C
+1.2C
+1.2C
 1.2D
 1.2D
 1.4S
 1.2G
 
-20
 20
 20
 20
@@ -7768,21 +7262,18 @@ illimité
 50
 50
 50
-50
 
-1.0500
+6.3420
+0.5230
 1.2000
 0.2560
 0.1720
-0.8640
 3.7400
 0.1418
 0.0830
-0.0270
 0.0001
 0.6295
 
-B1000C
 B1000C
 B1000C
 B1000C
@@ -7812,29 +7303,32 @@ CART NÉB 7,6CM 95 ALLU ÉL
 
 C5000D
 
-593-6100
-593-6101
 593-6150
 593-6152
 593-6153
 593-6155
 593-6156
+593-6404
+593-6405
+593-6406
 
-0281
-0314
 0238
 0238
 0238
 0238
 0238
+0430
+0430
+0131
 
-ROQ DEMAR AV 69 SFU
-EZ 69 (ROQ DEMAR AV 69)
 ÉQPT LCORD 90, 250M (1 PAQ)
 ÉQPT LCORD 90, 250M (4 PAQ)
 ÉQPT LCORD 90, 400M (4 PAQ)
 PAQ ROQ LCORD 90, CORD 250M
 PAQ ROQ LCORD 90, CORD 400M
+PLAQUE INC ALLU FROT
+FEUILLE INC
+ALLU FROT 78 SPÉC
 
 1
 1
@@ -7843,16 +7337,17 @@ PAQ ROQ LCORD 90, CORD 400M
 1
 1
 1
-
-1.2C
-1.2G
-1.2G
-1.2G
-1.2G
-1.2G
-1.2G
-
 1
+
+1.2G
+1.2G
+1.2G
+1.2G
+1.2G
+1.3G
+1.3G
+1.4S
+
 1
 1
 1
@@ -7873,6 +7368,7 @@ PAQ ROQ LCORD 90, CORD 400M
 1
 1
 1
+1.4
 
 20
 20
@@ -7881,6 +7377,7 @@ PAQ ROQ LCORD 90, CORD 400M
 20
 20
 20
+illimité
 
 50
 50
@@ -7890,38 +7387,40 @@ PAQ ROQ LCORD 90, CORD 400M
 50
 50
 
-32.6000
-0.0463
 0.1000
 0.4000
 0.9840
 0.1000
 0.2460
+0.2200
+0.0200
+0.0002
 
 B1000C
 B1000C
 B1000C
 B1000C
 B1000C
-B1000C
-B1000C
+C5000D
+C5000D
+E
 
-69
+68
+
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
+isolée (kg)
+teur
 
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
+NSA
 
 Calcul de la limite libre
-
-Tunnels
-
-Protection
-des eaux
-
-NSA
 
 No ONU Nom et description
 
@@ -7930,24 +7429,11 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
-
-Code de
-restriction en
-tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
+teur
 
 (1)
 
@@ -7963,17 +7449,6 @@ protégées
 
 (7)
 
-(8)
-
-(9)
-
-(10)
-
-(11)
-
-593-6404
-593-6405
-593-6406
 593-6413
 593-6414
 593-6420
@@ -7985,10 +7460,16 @@ protégées
 593-6540
 593-6542
 593-6544
+593-6548
+593-6550
+593-6553
+593-6555
+593-6556
+593-6557
+593-6610
+593-6611
+593-6612
 
-0430
-0430
-0131
 0131
 0105
 inerte
@@ -8000,107 +7481,16 @@ inerte
 0312
 0312
 0312
-
-1.3G
-1.3G
-1.4S
-1.4S
-1.4S
-
-1
-1
-1.4
-1.4
-1.4
-
-50
-50
-
-0.2200
-0.0200
-0.0002
-0.0004
-0.0051/m
-
-1.4G
-1.4S
-1.3G
-1.4G
-1.4G
-1.4G
-1.4G
-
-1.4
-1.4
-1
-1.4
-1.4
-1.4
-1.4
-
-20
-20
-illimité
-illimité
-illimité
-illimité
-illimité
-333
-illimité
-20
-333
-333
-333
-333
-
-3
-50
-3
-3
-3
-3
-
-0.0229
-0.0105
-0.0039
-0.0035
-0.0207
-0.0210
-0.0510
-
-C5000D
-C5000D
-E
-E
-E
-–
-–
-E
-E
-C5000D
-E
-E
-E
-E
-
-593-6548
-593-6550
-593-6553
-593-6555
-593-6556
-
 0054
 0312
 0312
 0431
 0195
+0191
+0367
+0367
+0367
 
-PLAQUE INC ALLU FROT
-1
-FEUILLE INC
-1
-ALLU FROT 78 SPÉC
-1
 ALLU PERC 83
 1
 MÈ LENTE, 150
@@ -8119,9 +7509,7 @@ PLF 26,5MM 78 CART SIG ROUGE
 1
 PLF 26,5MM 78 CART SIG VERT
 1
-PLF 26,5MM 78 CART SIG ROUGE
-1
-(GARDE PISTE)
+PLF 26,5MM 78 CART SIG ROUGE (GARDE PISTE) 1
 PLF 26,5MM 78 CART ÉCLAIR JAUNE (PCH,300M) 1
 PLF 26,5MM 78 CART ÉCLAIR JAUNE
 1
@@ -8131,50 +7519,162 @@ FU SIG ROUGE PCH (MAIN)
 1
 FLAMB SIG ORANGE JOUR (MAIN)
 1
+1
+FLAMB SIG ROUGE NUIT (MAIN)
+F/A18 D SMDC (DODIC MH 03)
+1
+F/A18 D SMDC (DODIC MH 07)
+1
+1
+F/A18 C SMDC (DODIC MH 32)
 
+1.4S
+1.4S
+
+1.4
+1.4
+
+illimité
+illimité
+
+1.4G
+1.4S
+1.3G
+1.4G
+1.4G
+1.4G
+1.4G
 1.3G
 1.4G
 1.4G
 1.4G
 1.3G
+1.4G
+1.4S
+1.4S
+1.4S
 
+1.4
+1.4
+1
+1.4
+1.4
+1.4
+1.4
 1
 1.4
 1.4
 1.4
 1
+1.4
+1.4
+1.4
+1.4
 
+333
+illimité
+20
+333
+333
+333
+333
 20
 333
 333
 333
 20
+333
+illimité
+illimité
+illimité
 
+69
+
+(8)
+
+3
+50
+3
+3
+3
+3
 50
 3
 3
 3
 50
+3
 
+MEN par
+coup ou par
+pièce en kg
+
+Tunnels
+
+Protection
+des eaux
+
+Code de
+restriction en
+tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
+
+(9)
+
+(10)
+
+0.0004
+0.0051/m
+
+E
+E
+
+0.0229
+0.0105
+0.0039
+0.0035
+0.0207
+0.0210
+0.0510
 0.0400
 0.0215
 0.0379
 0.0610
 0.0518
+0.0730
+0.0002
+0.0010
+0.0003
 
+E
+E
+C5000D
+E
+E
+E
+E
 B1000D
 E
 E
 E
 C5000D
-
-70
+E
+E
+E
+E
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
+NSA
 
 Calcul de la limite libre
 
@@ -8183,8 +7683,6 @@ Tunnels
 Protection
 des eaux
 
-NSA
-
 No ONU Nom et description
 
 Classe
@@ -8192,14 +7690,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -8225,18 +7724,12 @@ protégées
 
 (7)
 
-(8)
-
 (9)
 
 (10)
 
 (11)
 
-593-6557
-593-6610
-593-6611
-593-6612
 593-6613
 593-6614
 593-6615
@@ -8253,8 +7746,12 @@ protégées
 593-6626
 593-6627
 593-6628
+593-6629
+593-6630
+593-6631
+593-6632
 
-0191
+0367
 0367
 0367
 0367
@@ -8275,10 +7772,6 @@ protégées
 0367
 0367
 
-FLAMB SIG ROUGE NUIT (MAIN)
-F/A18 D SMDC (DODIC MH 03)
-F/A18 D SMDC (DODIC MH 07)
-F/A18 C SMDC (DODIC MH 32)
 F/A18 C SMDC (DODIC MH 33)
 F/A18 C SMDC (DODIC MH 34)
 F/A18 C SMDC (DODIC MH 35)
@@ -8295,6 +7788,10 @@ F/A18 C SMDC (DODIC MH 42)
 F/A18 D SMDC (DODIC MG 83)
 F/A18 D SMDC (DODIC MG 84)
 F/A18 D SMDC (DODIC MG 85)
+F/A18 D SMDC (DODIC MG 87)
+F/A18 D SMDC (DODIC MG 92)
+F/A18 D SMDC (DODIC MG 93)
+F/A18 D SMDC (DODIC MG 94)
 
 1
 1
@@ -8317,7 +7814,7 @@ F/A18 D SMDC (DODIC MG 85)
 1
 1
 
-1.4G
+1.4S
 1.4S
 1.4S
 1.4S
@@ -8359,7 +7856,7 @@ F/A18 D SMDC (DODIC MG 85)
 1.4
 1.4
 
-333
+illimité
 illimité
 illimité
 illimité
@@ -8380,12 +7877,6 @@ illimité
 illimité
 illimité
 
-3
-
-0.0730
-0.0002
-0.0010
-0.0003
 0.0005
 0.0002
 0.0002
@@ -8399,6 +7890,10 @@ illimité
 0.0004
 0.0004
 0.0006
+0.0004
+0.0002
+0.0001
+0.0002
 0.0004
 0.0002
 0.0001
@@ -8424,11 +7919,13 @@ E
 E
 E
 
-71
+70
+
+(8)
 
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -8448,14 +7945,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -8487,9 +7985,10 @@ protégées
 
 (11)
 
-593-6629
-593-6630
-593-6631
+593-6633
+593-6634
+593-6635
+593-6636
 593-6637
 593-6638
 593-6639
@@ -8506,7 +8005,6 @@ protégées
 593-6650
 593-6651
 593-6652
-593-6653
 
 0367
 0367
@@ -8529,9 +8027,10 @@ protégées
 0367
 0367
 
-F/A18 D SMDC (DODIC MG 87)
-F/A18 D SMDC (DODIC MG 92)
-F/A18 D SMDC (DODIC MG 93)
+F/A18 D SMDC (DODIC MH 71)
+F/A18 D SMDC (DODIC MG 95)
+F/A18 D SMDC (DODIC MG 98)
+F/A18 D SMDC (DODIC MH 04)
 F/A18 D SMDC (DODIC MH 08)
 F/A18 D SMDC (DODIC MH 10)
 F/A18 D SMDC (DODIC MH 11)
@@ -8548,7 +8047,6 @@ F/A18 D SMDC (DODIC MH 22)
 F/A18 D SMDC (DODIC MH 28)
 F/A18 D SMDC (DODIC MH 21)
 F/A18 D SMDC (DODIC MH 06)
-F/A18 D SMDC (DODIC MH 29)
 
 1
 1
@@ -8635,8 +8133,9 @@ illimité
 illimité
 
 0.0002
-0.0004
+0.0005
 0.0002
+0.0005
 0.0004
 0.0002
 0.0002
@@ -8653,7 +8152,261 @@ illimité
 0.0004
 0.0003
 0.0010
+
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+
+71
+
+(8)
+
+510.710
+
+Organisation et administration militaires
+
+Spécification de la marchandise dangereuse
+
+Calcul de la limite libre
+
+Tunnels
+
+Protection
+des eaux
+
+NSA
+
+No ONU Nom et description
+
+Classe
+
+Code de
+classification
+
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
+isolée (kg)
+teur
+
+MEN par
+coup ou par
+pièce en kg
+
+Code de
+restriction en
+tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(9)
+
+(10)
+
+(11)
+
+593-6653
+593-6654
+593-6655
+593-6657
+593-6658
+593-6659
+593-6660
+593-6661
+593-6662
+593-6663
+593-6664
+593-6665
+593-6666
+593-6667
+593-6668
+593-6669
+593-6670
+593-6671
+593-6672
+593-6673
+
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+0367
+
+F/A18 D SMDC (DODIC MH 29)
+F/A18 D SMDC (DODIC MS 71)
+F/A18 C/D SMDC (DODIC MS 73)
+F/A18 D SMDC (DODIC MU 50)
+F/A18 D SMDC (DODIC MU 51)
+F/A18 D SMDC (DODIC MU 55)
+F/A18 D SMDC (DODIC MU 52)
+F/A18 D SMDC (DODIC MU 53)
+F/A18 D SMDC (DODIC MU 54)
+F/A18 D SMDC (DODIC MU 56)
+F/A18 D SMDC (DODIC MU 57)
+F/A18 C SMDC (DODIC MU 59)
+F/A18 D SMDC (DODIC MU 68)
+F/A18 D SMDC (DODIC MU 70)
+F/A18 D SMDC (DODIC MU 71)
+F/A18 D SMDC (DODIC MU 72)
+F/A18 C SMDC (DODIC MU 61)
+F/A18 C SMDC (DODIC MU 62)
+F/A18 C SMDC (DODIC MU 63)
+F/A18 D SMDC (DODIC MU 64)
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+
 0.0002
+0.0006
+0.0007
+0.0005
+0.0006
+0.0004
+0.0004
+0.0007
+0.0006
+0.0003
+0.0003
+0.0004
+0.0003
+0.0003
+0.0003
+0.0003
+0.0006
+0.0003
+0.0002
+0.0006
 
 E
 E
@@ -8702,14 +8455,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -8735,66 +8489,39 @@ protégées
 
 (7)
 
+(8)
+
+(9)
+
+(10)
+
 (11)
 
-593-6654
-593-6655
-593-6657
-593-6658
-593-6659
-593-6660
-593-6669
-593-6670
-593-6671
-593-6672
-593-6673
 593-6674
 593-6675
 593-6676
-593-6701
 593-6707
 593-6708
 593-6709
+593-6710
 593-6716
 
 0367
 0367
 0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0367
-0197
+0431
 0431
 0431
 0431
 0301
 
-F/A18 D SMDC (DODIC MS 71)
-F/A18 C/D SMDC (DODIC MS 73)
-F/A18 D SMDC (DODIC MU 50)
-F/A18 D SMDC (DODIC MU 51)
-F/A18 D SMDC (DODIC MU 55)
-F/A18 D SMDC (DODIC MU 52)
-F/A18 D SMDC (DODIC MU 72)
-F/A18 C SMDC (DODIC MU 61)
-F/A18 C SMDC (DODIC MU 62)
-F/A18 C SMDC (DODIC MU 63)
-F/A18 D SMDC (DODIC MU 64)
 F/A18 D SMDC (DODIC MU 65)
 F/A18 D SMDC (DODIC MU 66)
 F/A18 D SMDC (DODIC MU 67)
-RK 70 EL ZUE (HELI), ZUM DELABORIEREN
 PÉT DE DIVERSION, 1 DÉTO
 PÉT DE DIVERSION, 2 DÉTO
 PÉT DE DIVERSION, 9 DÉTO
+PÉT DE DIVERSION, 1 DÉTO 14
 TGW 73 G CS
 
 1
@@ -8805,29 +8532,7 @@ TGW 73 G CS
 1
 1
 1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
 
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
 1.4S
 1.4S
 1.4S
@@ -8837,39 +8542,6 @@ TGW 73 G CS
 1.4G
 1.4G
 
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-+ 6.1
-+8
-
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
 illimité
 illimité
 illimité
@@ -8879,38 +8551,19 @@ illimité
 333
 333
 
-73
-
-(8)
-
-(9)
-
-(10)
-
 3
 3
 3
 3
 3
 
-0.0006
-0.0007
-0.0005
-0.0006
-0.0004
-0.0004
-0.0003
-0.0006
-0.0003
-0.0002
-0.0006
 0.0005
 0.0002
 0.0002
-0.1837
 0.0065
 0.0050
 0.0100
+0.0080
 0.1300
 
 E
@@ -8921,79 +8574,6 @@ E
 E
 E
 E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
-510.710
-
-Organisation et administration
-
-Spécification de la marchandise dangereuse
-NSA
-
-Calcul de la limite libre
-
-Tunnels
-
-Protection
-des eaux
-
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
-
-Code de
-restriction en
-tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
-(1)
-
-(2)
-
-(3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
-
-(8)
-
-(9)
-
-(10)
-
-(11)
 
 593-6721
 
@@ -9080,72 +8660,16 @@ C NÉB 2KG
 1.4G
 1.4G
 
-333
-333
-
-3
-3
-
-0.1160.
-1.9300
-
-E
-
-593-6750
-593-6801
-593-6802
-593-6803
-593-6806
-593-6807
-593-6808
-593-6809
-593-6810
-593-6811
-
-0303
-0276
-0276
-0173
-0276
-0276
-0410
-0276
-0276
-0367
-
-GREN MAIN NÉB 06
-F/A18 C/D INIT JAU-27/A (DODIC MF 72)
-F/A18 C/D INIT JAU-25/A (DODIC XW 52)
-F/A18 C/D CART ACT INIT (DODIC MJ 98)
-F/A18 C CART CCU-71/A (DODIC XW 57)
-F/A18 D CART CCU-72/A (DODIC XW 58)
-F/A18 D EXPL SEQ DCU-241/A (DODIC XW 53)
-F/A18 D EXPL INIT JAU-24/A (DODIC XW 55)
-F/A18 D EXPL INIT JAU-23/A (DODIC XW 54)
-F/A18 C DET CORD RAU-2/A (DODIC SN 97)
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1.4G
-1.4C
-1.4C
-1.4S
-1.4C
-1.4C
-1.4D
-1.4C
-1.4C
-1.4S
-
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
++ 6.1
++8
 1.4
 + 6.1
 +8
@@ -9158,6 +8682,186 @@ F/A18 C DET CORD RAU-2/A (DODIC SN 97)
 1.4
 1.4
 +8
+
+333
+333
+
+3
+3
+
+0.1160.
+1.9300
+
+E
+
+73
+
+510.710
+
+Organisation et administration militaires
+
+Spécification de la marchandise dangereuse
+NSA
+
+No ONU Nom et description
+
+Calcul de la limite libre
+Classe
+
+Code de
+classification
+
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
+isolée (kg)
+teur
+
+MEN par
+coup ou par
+pièce en kg
+
+Tunnels
+
+Protection
+des eaux
+
+Code de
+restriction en
+tunnels
+
+Interdiction
+de circuler à
+proximité
+d’eaux
+protégées
+(11)
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(9)
+
+(10)
+
+593-6750
+593-6760
+593-6761
+593-6762
+593-6801
+593-6802
+593-6803
+593-6806
+593-6807
+593-6808
+593-6809
+593-6810
+593-6811
+593-6812
+593-6818
+593-6819
+593-6820
+593-6821
+593-6822
+593-6823
+
+0303
+0507
+0507
+0507
+0276
+0276
+0173
+0276
+0276
+0410
+0276
+0276
+0367
+0367
+0323
+0323
+0186
+0323
+0323
+0323
+
+GREN MAIN NÉB 06
+C FUM 12 JAUNE
+C FUM 12 VERTE
+C FUM 12 ROUGE
+F/A18 C/D INIT JAU-27/A (DODIC MF 72)
+F/A18 C/D INIT JAU-25/A (DODIC XW 52)
+F/A18 C/D CART ACT INIT (DODIC MJ 98)
+F/A18 C CART CCU-71/A (DODIC XW 57)
+F/A18 D CART CCU-72/A (DODIC XW 58)
+F/A18 D EXPL SEQ DCU-241/A (DODIC XW 53)
+F/A18 D EXPL INIT JAU-24/A (DODIC XW 55)
+F/A18 D EXPL INIT JAU-23/A (DODIC XW 54)
+F/A18 C DET CORD RAU-2/A (DODIC SN 97)
+F/A18 D DET CORD RAU-2/A (DODIC SN 98)
+F/A18 C/D FIRE EXT CART (DODIC JL 43)
+F/A18 C/D FIRE EXT CART (DODIC JL 44)
+F/A18 C/D ROCK MK109 MOD 1 (DODIC SS 67)
+F/A18 C/D FIRE EXT CART (DODIC MF 74)
+F/A18 C/D FIRE EXT CART (DODIC MF 73)
+F/A18 C/D FIRE EXT CART (DODIC MF 75)
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+1.4G
+1.4S
+1.4S
+1.4S
+1.4C
+1.4C
+1.4S
+1.4C
+1.4C
+1.4D
+1.4C
+1.4C
+1.4S
+1.4S
+1.4S
+1.4S
+1.3C
+1.4S
+1.4S
+1.4S
+
 1.4
 1.4
 1.4
@@ -9165,11 +8869,24 @@ F/A18 C DET CORD RAU-2/A (DODIC SN 97)
 1.4
 1.4
 1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1
 1.4
 1.4
 1.4
 
 333
+illimité
+illimité
+illimité
 333
 333
 illimité
@@ -9179,12 +8896,20 @@ illimité
 333
 333
 illimité
+illimité
+illimité
+illimité
+20
+illimité
+illimité
+illimité
 
-3
-3
 3
 
 0.2130
+0.0500
+0.0590
+0.0550
 0.0002
 0.0002
 0.0001
@@ -9193,6 +8918,13 @@ illimité
 0.0007
 0.0003
 0.0003
+0.0004
+0.0005
+0.0004
+0.0004
+0.4536
+0.0004
+0.0004
 0.0004
 
 E
@@ -9205,6 +8937,16 @@ E
 E
 E
 E
+E
+E
+E
+E
+E
+E
+C5000D
+E
+E
+E
 
 74
 
@@ -9213,6 +8955,10 @@ E
 3
 3
 3
+3
+3
+
+50
 
 510.710
 
@@ -9235,14 +8981,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -9268,17 +9015,15 @@ protégées
 
 (7)
 
+(8)
+
 (9)
 
 (10)
 
 (11)
 
-593-6812
-593-6820
-593-6821
-593-6822
-593-6823
+593-6824
 593-6831
 593-6832
 593-6833
@@ -9294,12 +9039,12 @@ protégées
 593-6843
 593-6844
 593-6845
+593-6846
+593-6848
+593-6849
+593-6851
 
 0367
-0186
-0323
-0323
-0323
 0276
 0276
 0276
@@ -9315,12 +9060,12 @@ protégées
 inerte
 0186
 0186
+0186
+0276
+0276
+0376
 
-F/A18 D DET CORD RAU-2/A (DODIC SN 98)
-F/A18 C/D ROCK MK109 MOD 1 (DODIC SS 67)
-F/A18 C/D FIRE EXT CART (DODIC MF 74)
-F/A18 C/D FIRE EXT CART (DODIC MF 73)
-F/A18 C/D FIRE EXT CART (DODIC MF 75)
+F/A18 C/D FIRE EXT CART (DODIC JL 42)
 F/A18 C/D CART CCU-99/A (DODIC MT 97)
 F/A18 C/D CART CCU-118/A (DODIC MT 13)
 F/A18 C/D CART CCU-105/A (DODIC MT 91)
@@ -9336,11 +9081,11 @@ F/A18 D INIT 0.75 SEC DEL (DODIC M 719)
 F/A18 C/D BATT MXU-792A/A (DODIC CWDR)
 F/A18 C/D ROCK MK124 MOD 0 (DODIC MT 31)
 F/A18 C/D ROCK MK122 MOD 0 (DODIC MT 29)
+F/A18 D ROCK MK123 MOD 0 (DODIC MT 30)
+F/A18 C/D T DELAY JAU-76/A (DODIC WB 55)
+F/A18 D T DELAY JAU-77/A (DODIC WB 56)
+F/A18 C/D CART CCU-132/A (DODIC SR 94)
 
-1
-1
-1
-1
 1
 1
 1
@@ -9356,10 +9101,6 @@ F/A18 C/D ROCK MK122 MOD 0 (DODIC MT 29)
 1
 
 1.4S
-1.3C
-1.4S
-1.4S
-1.4S
 1.4C
 1.4C
 1.4C
@@ -9374,7 +9115,6 @@ F/A18 C/D ROCK MK122 MOD 0 (DODIC MT 29)
 1.4C
 
 1.4
-1
 1.4
 1.4
 1.4
@@ -9387,9 +9127,20 @@ F/A18 C/D ROCK MK122 MOD 0 (DODIC MT 29)
 1.4
 1.4
 1.4
-1.4
-1.4
-1.4
+
+illimité
+333
+333
+333
+333
+333
+333
+333
+333
+333
+333
+333
+333
 
 3
 3
@@ -9404,10 +9155,6 @@ F/A18 C/D ROCK MK122 MOD 0 (DODIC MT 29)
 3
 3
 
-0.0005
-0.4536
-0.0004
-0.0004
 0.0004
 0.0034
 0.0062
@@ -9422,71 +9169,73 @@ F/A18 C/D ROCK MK122 MOD 0 (DODIC MT 29)
 0.0068
 0.0004
 
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+E
+
+1
+1
+1
+1
 1
 1
 
 1.3C
 1.3C
+1.3C
+1.4C
+1.4C
+1.4S
 
 1
 1
+1
+1.4
+1.4
+1.4
 
-illimité
-20
-illimité
-illimité
-illimité
-333
-333
-333
-333
-333
-333
-333
-333
-333
-333
-333
-333
-illimité
 20
 20
-
-50
-50
+20
+333
+333
+illimité
 
 3.0969
 0.2110
+3.0969
+0.0020
+0.0020
+0.0020
 
-E
+C5000D
+C5000D
 C5000D
 E
 E
 E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-C5000D
-C5000D
 
 75
 
-(8)
-
 50
+50
+50
+3
+3
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -9506,14 +9255,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -9539,16 +9289,13 @@ protégées
 
 (7)
 
-(8)
-
 (9)
 
 (10)
 
 (11)
 
-593-6846
-593-6851
+593-6852
 593-6853
 593-6854
 593-6855
@@ -9567,9 +9314,9 @@ protégées
 593-6869
 593-6870
 593-6881
+593-6882
 
-0186
-0376
+0173
 0367
 0367
 0367
@@ -9588,9 +9335,9 @@ protégées
 0237
 0173
 0432
+0276
 
-F/A18 D ROCK MK123 MOD 0 (DODIC MT 30)
-F/A18 C/D CART CCU-132/A (DODIC SR 94)
+F/A18 C/D INIT CCU-133/A (DODIC SQ 03)
 F/A18 C/D DET CORD RAU-2/A (DODIC SP 14)
 F/A18 C/D DET CORD RAU-2/A (DODIC SP 12)
 F/A18 C/D DET CORD RAU-2/A (DODIC SP 11)
@@ -9609,6 +9356,7 @@ F/A18 C DET CORD RAU-2/A (DODIC SP 04)
 F/A18 C/D CUTTER BBU-57/A (DODIC SR 95)
 F/A18 C/D CUTTER BBU-58/A (DODIC SQ 04)
 F/A18 C/D CART CCU-41/B (DODIC MF 60)
+F/A18 C/D CART CCU-63/B (DODIC MF 29)
 
 1
 1
@@ -9631,7 +9379,6 @@ F/A18 C/D CART CCU-41/B (DODIC MF 60)
 1
 1
 
-1.3C
 1.4S
 1.4S
 1.4S
@@ -9651,8 +9398,9 @@ F/A18 C/D CART CCU-41/B (DODIC MF 60)
 1.4D
 1.4S
 1.4S
+1.4C
 
-1
+1.4
 1.4
 1.4
 1.4
@@ -9673,7 +9421,6 @@ F/A18 C/D CART CCU-41/B (DODIC MF 60)
 1.4
 1.4
 
-20
 illimité
 illimité
 illimité
@@ -9693,10 +9440,8 @@ illimité
 333
 illimité
 illimité
+333
 
-50
-
-3.0969
 0.0020
 0.0020
 0.0020
@@ -9716,8 +9461,9 @@ illimité
 0.0159
 0.0002
 0.0002
+0.0002
 
-C5000D
+E
 E
 E
 E
@@ -9740,6 +9486,10 @@ E
 
 76
 
+(8)
+
+3
+
 3
 
 510.710
@@ -9756,21 +9506,9 @@ Tunnels
 Protection
 des eaux
 
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -9781,6 +9519,20 @@ de circuler à
 proximité
 d’eaux
 protégées
+(11)
+
+No ONU Nom et description
+
+Classe
+
+Code de
+classification
+
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
+isolée (kg)
+teur
 
 (1)
 
@@ -9802,18 +9554,16 @@ protégées
 
 (10)
 
-(11)
-
-593-6882
 593-6883
 593-6884
 593-6891
 593-6892
+593-6893
+593-6894
 593-6900
 593-6901
 593-6902
-593-6904
-593-6906
+593-6903
 593-6910
 593-6911
 593-6915
@@ -9823,18 +9573,18 @@ protégées
 593-6920
 593-6921
 593-6925
-593-6932
+593-6951
 
+0093
+0093
 0276
-0093
-0093
+0276
 0276
 0276
 0276
 0276
 0323
-0276
-0381
+0323
 0276
 0276
 0093
@@ -9844,18 +9594,18 @@ protégées
 0240
 0070
 0276
-0281
+0276
 
-F/A18 C/D CART CCU-63/B (DODIC MF 29)
 F/A18 C/D FLARE (DODIC 2W89)
 F/A18C/D FLARE (KC-001)
 F/A18 C/D CART MK 19 MOD 0 (DODIC MO 12)
 F/A18 C/D CART CCU-45/B (DODIC MD 65)
+F/A18 C/D INIT JAU-74/A (DODIC WB 15)
+F/A18 C/D CART CCU-146/A (DODIC WB 16)
 ÉTOU ÉLECTR CIS (HÉLI)
 EKAPP PAT 07 (HÉLI)
 ÉTOU CIS ALLU EL (TAA 76 LLS)
-CART EL 67 (MIRAGE BS/DS ARRIÈRE)
-CART EL 69 (TIR CHG, MIRAGE)
+EC635 EKAPP-PAT 05
 CART 78 TIR CHG ALLU ÉL (DODIC M 189)
 CART 79 TIR ALLU EL (MAU-50,TIGER)
 CART IR 10 ALLU ÉL (1"X1" AV)
@@ -9865,7 +9615,7 @@ CART IR 79 ALLU ÉL (1"X2" TIGER)
 ADS 95 EJECTION ROCKET
 PARACHUTE COVER CUTTER
 CART EJ 79 ALLU ÉL (CART DIP ANTIRADAR)
-DISP ROQ SIÈGE ÉJ SS SRM 6 (MIRAGE)
+CART EXTC 89 ALLU ÉL (861-345, ARRIÈRE)
 
 1
 1
@@ -9888,16 +9638,16 @@ DISP ROQ SIÈGE ÉJ SS SRM 6 (MIRAGE)
 1
 1
 
+1.3G
+1.3G
 1.4C
-1.3G
-1.3G
+1.4C
 1.4C
 1.4C
 1.4C
 1.4C
 1.4S
-1.4C
-1.2C
+1.4S
 1.4C
 1.4C
 1.3G
@@ -9907,9 +9657,8 @@ DISP ROQ SIÈGE ÉJ SS SRM 6 (MIRAGE)
 1.3G
 1.4S
 1.4C
-1.2C
+1.4C
 
-1.4
 1
 1
 1.4
@@ -9918,7 +9667,8 @@ DISP ROQ SIÈGE ÉJ SS SRM 6 (MIRAGE)
 1.4
 1.4
 1.4
-1
+1.4
+1.4
 1.4
 1.4
 1
@@ -9928,18 +9678,18 @@ DISP ROQ SIÈGE ÉJ SS SRM 6 (MIRAGE)
 1
 1.4
 1.4
-1
+1.4
 
+20
+20
 333
-20
-20
+333
 333
 333
 333
 333
 illimité
-333
-20
+illimité
 333
 333
 20
@@ -9949,26 +9699,27 @@ illimité
 20
 illimité
 333
-20
+333
 
-3
 50
 50
 3
 3
 3
 3
+3
+3
 
-0.0002
 0.1654
 0.1654
 0.0020
 0.0088
+0.0410
+0.0395
 0.0007
 0.0007
 0.0004
-0.0003
-0.0064
+0.0002
 0.0043
 0.0152
 0.0710
@@ -9978,9 +9729,8 @@ illimité
 0.0850
 0.0001
 0.0002
-2.6000
+0.0007
 
-E
 C5000D
 C5000D
 E
@@ -9989,7 +9739,8 @@ E
 E
 E
 E
-B1000C
+E
+E
 E
 E
 C5000D
@@ -9999,13 +9750,11 @@ C5000D
 C5000D
 E
 E
-B1000C
+E
 
 77
 
 3
-50
-3
 3
 50
 50
@@ -10013,11 +9762,11 @@ B1000C
 50
 50
 3
-50
+3
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -10037,14 +9786,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -10068,119 +9818,96 @@ protégées
 
 (6)
 
-(7)
+(9)
 
 (10)
 
 (11)
 
-593-6933
-593-6934
-593-6935
-593-6936
-593-6951
 593-6952
+593-6953
+593-6954
 593-6955
 593-6956
 593-6960
 
-0381
-0381
-0367
-0367
+0276
 0276
 0276
 0381
 0276
 1268
 
-JEU PART CART SIÈGE ÉJ SS SRM 6 (MIRAGE)
-1
-JEU PART CART SIÈGE ÉJ SS SRM 6 (MIRAGE)
-1
-JEU PART CART DÉCL SYST SÉP RENFORT TCIO 1
-JEU PART CART SÉP SYST SÉP RENFORT VERR 1
-CART EXTC 89 ALLU ÉL (861-345, ARRIÈRE)
-1
-1
 CART EXTC 89 ALLU ÉL (861-355, AVANT)
-JEU CART SIÈGE ÉJ (MK CH11A PC9,AV ET AR) 1
+CARTOUCHE PYRO AVANT, EC635
+CARTOUCHE PYRO DERRIERE, EC635
+JEU CART SIÈGE ÉJ (MK CH11A PC9,AV ET AR)
 JEU CART DÉCL SYST CDO (SS Mk CHllA PC9)
-1
 BR GALLERTE (DÉMONSTR)
+
+1
+1
+1
+1
+1
 3
 
-593-6961
-593-6962
-593-6963
-593-6964
-
-0381
-0186
-0186
-0276
-
-593-6965
-593-6966
-593-6967
-593-6968
 593-6982
 593-6983
+593-6984
+593-6985
+593-6986
+593-6987
+593-6988
+593-6989
+593-6990
+593-6992
+593-6993
+593-6994
+593-6995
 
 0276
 0276
-0367
-0367
+0276
+0276
+0276
+0276
+0276
+0381
+0186
+0381
+0276
 0276
 0276
 
-JEU CART SIÈGE ÉJ SS MK 10 LH HAWK
-1
-UNITE ROQ SIÈGE ÉJ SS MK 10 LH HAWK (AV) 1
-UNITE ROQ SIÈGE ÉJ SS MK 10 LH HAWK
-1
-JEU CART DÉCL SYST CDMT
-1
-SIÈGE ÉJ MK 10LH
-CART DÉCL SYST SECOURS HYDR HAWK
-1
-JEU CART DÉCL SYST FRAC VERR HAWK
-1
-CORD DÉTO SYST FRAG VERR HAWK (AVANT) 1
-CORD DÉTO SYST FRAG VERR HAWK (ARRIÈRE) 1
 SS F-5 E/F CART SÉP HOMME/SIÈGE
-1
 SS F-5 E/F CART PROP (DODIC MT 84)
+SS F-5 E/F CART RENF (CART EXTR PCH PIL)
+SS F-5 E/F CART DÉCL MANUEL
+SS F-5 F CART DÉCL MANUEL (DODIC MF 69)
+SS F-5 E/F CART DÉCL SIÈGE (DODIC M 710)
+SS F-5 E/F CART REDRESSER SIÈGE
+SS F-5 E/F CART EXTR PCH STAB
+SS F-5 E/F CART ÉJ SIÈGE (CKU-7A/A)
+SS F-5 F CART CEINTURE ENROULEUR
+SS F-5 F CART PROP AVANT (DODIC MF 70)
+SS F-5 F CART PROP ARRIÈRE (DODIC MF 71)
+SS F-5 F CART RETARD ÉJ TOIT
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 
-78
-
-(8)
-
-(9)
-
-1.2C
-1
-20
-50
-0.1463
-B1000C
-1.2C
-1
-20
-50
-0.1463
-B1000C
-1.4S
-1.4
-illimité
-0.0050
-E
-1.4S
-1.4
-illimité
-0.0080
-E
 1.4C
 1.4
 333
@@ -10191,7 +9918,13 @@ E
 1.4
 333
 3
-0.0007
+0.0004
+E
+1.4C
+1.4
+333
+3
+0.0004
 E
 1.2C
 1
@@ -10207,70 +9940,90 @@ B1000C
 E
 Cf. no ONU 1268 DISTILLATS DE PÉTROLE N.S.A. ou PRODUITS
 PÉTROLIERS N.S.A., 3, groupe d’emballage III
+1.4C
+1.4
+333
+3
+0.0030
+E
+1.4C
+1.4
+333
+3
+0.0020
+E
+1.4C
+1.4
+333
+3
+0.0001
+E
+1.4C
+1.4
+333
+3
+0.0035
+E
+1.4C
+1.4
+333
+3
+0.0031
+E
+1.4C
+1.4
+333
+3
+0.0027
+E
+1.4C
+1.4
+333
+3
+0.0040
+E
 1.2C
 1
 20
 50
-0.1826
+0.0035
 B1000C
 1.3C
 1
 20
 50
-2.8000
+3.2330
 C5000D
-1.3C
+1.2C
 1
 20
 50
-2.8000
-C5000D
+0.0081
+B1000C
 1.4C
 1.4
 333
 3
-0.0132
+0.0031
 E
 1.4C
+1.4
+333
+3
+0.0052
+E
 1.4C
-1.4S
-1.4S
-1.4C
-1.4C
-
 1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-
 333
-333
-illimité
-illimité
-333
-333
-
 3
-3
+0.0045
+E
 
-3
-3
+78
 
-0.0001
-0.0010
-0.0050
-0.0050
-0.0030
-0.0020
+(7)
 
-E
-E
-E
-E
-E
-E
+(8)
 
 510.710
 
@@ -10293,14 +10046,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -10334,17 +10088,6 @@ protégées
 
 (11)
 
-593-6984
-593-6985
-593-6986
-593-6987
-593-6988
-593-6989
-593-6990
-593-6992
-593-6993
-593-6994
-593-6995
 593-6996
 593-6997
 593-6998
@@ -10353,250 +10096,8 @@ protégées
 594-7006
 594-7010
 594-7036
+591-7040
 594-7055
-
-0276
-0276
-0276
-0276
-0276
-0381
-0186
-0381
-0276
-0276
-0276
-0276
-0276
-0276
-0381
-0014
-0014
-0014
-0014
-0014
-
-SS F-5 E/F CART RENF (CART EXTR PCH PIL)
-SS F-5 E/F CART DÉCL MANUEL
-SS F-5 F CART DÉCL MANUEL (DODIC MF 69)
-SS F-5 E/F CART DÉCL SIÈGE (DODIC M 710)
-SS F-5 E/F CART REDRESSER SIÈGE
-SS F-5 E/F CART EXTR PCH STAB
-SS F-5 E/F CART ÉJ SIÈGE (CKU-7A/A)
-SS F-5 F CART CEINTURE ENROULEUR
-SS F-5 F CART PROP AVANT (DODIC MF 70)
-SS F-5 F CART PROP ARRIÈRE (DODIC MF 71)
-SS F-5 F CART RETARD ÉJ TOIT
-SS F-5 F CART RETARD DÉCL SIÈGE AVANT
-SS F-5 E/F CART ÉJ TOIT (DODIC M 897)
-SS F-5 E/F CART EXTR PCH PILOTE
-SS F-5 E CART CEINTURE ENROULEUR
-CART MARQ 5,6MM 90 F
-CART MARQ 5,6MM 90 F (EN BANDE)
-CART MARQ 5,6MM (AP MM)
-CART MARQ 7,5MM MITR 51
-CART MARQ 9MM 77 PIST
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-
-1.4C
-1.4C
-1.4C
-1.4C
-1.4C
-1.2C
-1.3C
-1.2C
-1.4C
-1.4C
-1.4C
-1.4C
-1.4C
-1.4C
-1.2C
-1.4S
-1.4S
-1.4S
-1.4S
-1.4S
-
-1.4
-1.4
-1.4
-1.4
-1.4
-1
-1
-1
-1.4
-1.4
-1.4
-1.4
-1.4
-1.4
-1
-1.4
-1.4
-1.4
-1.4
-1.4
-
-333
-333
-333
-333
-333
-20
-20
-20
-333
-333
-333
-333
-333
-333
-20
-illimité
-illimité
-illimité
-illimité
-illimité
-
-3
-3
-3
-3
-3
-50
-50
-50
-3
-3
-3
-3
-3
-3
-50
-
-0.0001
-0.0035
-0.0031
-0.0027
-0.0040
-0.0035
-3.2330
-0.0081
-0.0031
-0.0052
-0.0045
-0.0045
-0.0068
-0.0009
-0.0081
-0.0004
-0.0004
-0.0004
-0.0007
-0.0003
-
-E
-E
-E
-E
-E
-B1000C
-C5000D
-B1000C
-E
-E
-E
-E
-E
-E
-B1000C
-E
-E
-E
-E
-E
-
-79
-
-510.710
-
-Organisation et administration
-
-Spécification de la marchandise dangereuse
-NSA
-
-Calcul de la limite libre
-
-Tunnels
-
-Protection
-des eaux
-
-No ONU Nom et description
-
-Classe
-
-Code de
-classification
-
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
-isolée (kg)
-par pièce
-en kg
-
-Code de
-restriction en
-tunnels
-
-Interdiction
-de circuler à
-proximité
-d’eaux
-protégées
-
-(1)
-
-(2)
-
-(3)
-
-(4)
-
-(5)
-
-(6)
-
-(7)
-
-(11)
-
 594-7061
 594-7070
 594-7110
@@ -10607,15 +10108,17 @@ protégées
 594-7427
 594-7428
 594-7710
-594-7770
-594-7812
-594-7815
-594-7816
-594-7825
-594-7845
-594-7846
-594-7847
 
+0276
+0276
+0276
+0381
+0014
+0014
+0014
+0014
+0014
+0014
 0014
 0413
 0413
@@ -10626,174 +10129,159 @@ inerte
 0373
 0373
 inerte
-0373
-0054
-inerte
-0431
-0171
-0405
-0405
-0405
 
-1.4S
-1.2C
-1.2C
-1.4G
-1.2C
-
-1.4
-1
-1
-1.4
-1
-
-1.4S
-1.4S
-
-1.4
-1.4
-
-1.4S
-1.3G
-
-1.4
-1
-
-1.4G
-1.2G
-1.4S
-1.4S
-1.4S
-
-1.4
-1
-1.4
-1.4
-1.4
-
-illimité
-20
-20
-333
-20
-illimité
-illimité
-illimité
-illimité
-illimité
-illimité
-20
-illimité
-333
-20
-illimité
-illimité
-illimité
-
-594-7848
-
-0431
-
+SS F-5 F CART RETARD DÉCL SIÈGE AVANT
+SS F-5 E/F CART ÉJ TOIT (DODIC M 897)
+SS F-5 E/F CART EXTR PCH PILOTE
+SS F-5 E CART CEINTURE ENROULEUR
+CART MARQ 5,6MM 90 F
+CART MARQ 5,6MM 90 F (EN BANDE)
+CART MARQ 5,6MM (AP MM)
+CART MARQ 7,5MM MITR 51
+CART MARQ 8,6MM 10 F
+CART MARQ 9MM 77 PIST
 CART DÉTO 9MM 05 REV
-1
 CAN DCA 35MM 63 CART MARQ
-1
 CAN CAMP 7,5CM CART MARQ
-1
 CART MARQ 93 SIM TIR (SYST SIM PZF)
-1
 CART MARQ 94 SIM TIR (CART SIM STINGER)
-1
 GREN MAIN 85 MARQ
 FU COMPL (GREN MAIN 85 MARQ)
 CART DÉTO (GREN MAIN 85 MARQ)
-1
-1
 CART DÉTO GREN MAIN 85 MARQ (153 DB)
 TUBE EXPLO MARQ
-DISP ALLU 90 MARQ (TUBE EXP MARQ)
+
 1
-PLF 26,5MM 78 CART DETO
 1
-PÉT DIVERSION EX
-CART DÉTO POUR PÉT DIVERSION EX
 1
-EG SA CART MARQ 86 SIM TIR
 1
-CART MARQ 83 SIM TIR,6 COUPS (SYST SIM 81) 1
-CART MARQ 87 SIM TIR,20 COUPS (SYST SIM 81) 1
 1
-MARQ 87 SIM TIR TOUCHES ORANGE
-(SYST SIM 81)
-CART MARQ 03 SIM TIR, BLANCHE (SIMUG)
+1
+1
+1
+1
+1
+1
+1
+1
+1
 1
 
+1.4C
+1.4C
+1.4C
+1.2C
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.4S
+1.2C
+1.2C
 1.4G
+1.2C
 
 1.4
+1.4
+1.4
+1
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1.4
+1
+1
+1.4
+1
 
 333
+333
+333
+20
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+illimité
+20
+20
+333
+20
 
-80
-
-(8)
-
-(9)
-
-(10)
-
-50
-50
+3
+3
 3
 50
 
+0.0045
+0.0068
+0.0009
+0.0081
+0.0004
+0.0004
+0.0004
+0.0007
+0.0022
+0.0003
 0.0003
 0.3035
 0.1350
 0.0060
 0.2000
 
-0.0003
-0.5000
-0.0216
-0.0840
-0.0685
+E
+E
+E
+B1000C
+E
+E
+E
+E
+E
+E
+E
+B1000C
+B1000C
+E
+B1000C
 
-E
-B1000C
-B1000C
-E
-B1000C
-E
-E
-E
-C5000D
-E
-B1000C
-E
-E
-E
+1
+1
 
-0.0240
+1.4S
+1.4S
 
-E
+1.4
+1.4
+
+illimité
+illimité
 
 0.0010
 0.0010
 
+E
+E
+
+79
+
+50
 50
 3
 50
-3
 
-3
-
-0.0004
-0.0115
+1
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -10813,14 +10301,15 @@ Classe
 Code de
 classification
 
-Etiquettes de
-danger
-
-Limite libre Multi- MEN par
-marchandise plica-teur coup ou
+Etiquettes Limite libre Multi–
+de
+marchandise plicadanger
 isolée (kg)
-par pièce
-en kg
+teur
+
+MEN par
+coup ou par
+pièce en kg
 
 Code de
 restriction en
@@ -10846,10 +10335,80 @@ protégées
 
 (7)
 
+(8)
+
+(9)
+
 (10)
 
 (11)
 
+594-7770
+594-7812
+594-7815
+594-7816
+594-7817
+594-7845
+594-7846
+594-7847
+
+0373
+0054
+inerte
+0431
+0431
+0405
+0405
+0405
+
+1.4S
+1.3G
+
+1.4
+1
+
+illimité
+20
+
+50
+
+0.0004
+0.0115
+
+E
+C5000D
+
+1.4G
+1.4G
+1.4S
+1.4S
+1.4S
+
+1.4
+1.4
+1.4
+1.4
+1.4
+
+333
+333
+illimité
+illimité
+illimité
+
+0.0003
+0.0050
+0.0216
+0.0840
+0.0685
+
+E
+C5000D
+E
+E
+E
+
+594-7848
 594-7850
 594-7851
 594-7852
@@ -10861,6 +10420,7 @@ protégées
 594-7900
 594-7910
 
+0431
 0487
 0487
 0487
@@ -10872,28 +10432,54 @@ protégées
 1950
 1950
 
+DISP ALLU 90 MARQ (TUBE EXP MARQ)
+1
+PLF 26,5MM 78 CART DETO
+1
+PÉT DIVERSION EX
+CART DÉTO POUR PÉT DIVERSION EX
+1
+PET DE DIVERSION EX 14
+1
+CART MARQ 83 SIM TIR,6 COUPS (SYST SIM 81) 1
+CART MARQ 87 SIM TIR,20 COUPS (SYST SIM 81) 1
+1
+MARQ 87 SIM TIR TOUCHES ORANGE
+(SYST SIM 81)
+CART MARQ 03 SIM TIR, BLANCHE (SIMUG)
+1
 PÉT HUR ROUGE
+1
 PÉT HUR BLEU
+1
 PÉT HUR JAUNE
+1
 PÉT ALLU EL
+1
 PÉT ROUGE
+1
 PÉT BLEU
+1
 PÉT JAUNE
+1
 CART MARQ SIK, ORANGE
+1
 SPRAY MARQ RSG 2000
+2
 MARQ RSG 2000
-
-1
-1
-1
-1
-1
-1
-1
-1
-2
 2
 
+80
+
+3
+3
+3
+
+1.4G
+1.4
+333
+3
+0.0240
 1.3G
 1
 20
@@ -10937,12 +10523,7 @@ MARQ RSG 2000
 Cf. no UN 1950 AÉROSOLS inflammables, 2.1
 Cf. no UN 1950 AÉROSOLS inflammables, 2.1
 
-81
-
-(8)
-
-(9)
-
+E
 C5000D
 C5000D
 C5000D
@@ -10954,7 +10535,7 @@ E
 
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
 Autres classes
 Spécification de la marchandise dangereuse
@@ -10975,8 +10556,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -11176,7 +10757,7 @@ C/E
 1030
 1044
 
-82
+81
 
 (9)
 
@@ -11184,7 +10765,7 @@ C/E
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -11204,8 +10785,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -11343,10 +10924,12 @@ D/E
 II
 II
 II
+II
 III
 II
 
 1203
+1206
 1208
 1219
 1223
@@ -11366,6 +10949,7 @@ L’ÉTHYLÈNE GLYCOL
 CARBURANT DIESEL ou GAZOLE ou HUILE
 DE CHAUFFE LÉGÈRE
 ESSENCE
+HEPTANES
 HEXANES
 ISOPROPANOL (ALCOOL ISOPROPYLIQUE)
 KÉROSÈNE
@@ -11376,7 +10960,9 @@ MÉTHANOL
 3
 3
 3
+3
 
+F1
 F1
 F1
 F1
@@ -11386,9 +10972,11 @@ FT1
 333 litres
 333 litres
 333 litres
+333 litres
 1000 litres
 333 litres
 
+3
 3
 3
 3
@@ -11400,29 +10988,31 @@ D/E
 D/E
 D/E
 D/E
+D/E
 
 150 litres
 0 litre
 0 litre
 0 litre
 0 litre
+0 litre
 
 II
 II
-I
 
 1245
 1261
-1263
 
-3
+MÉTHYLISOBUTYL-CÉTONE
+NITROMÉTHANE
+
 3
 3
 
 F1
 F1
-F1
 
+3
 3
 3
 3
@@ -11431,36 +11021,26 @@ F1
 + 6.1
 3
 3
-3
 
 333 litres
 333 litres
-20 litres
 
 3
 3
-50
 
 D/E
 E
-D/E
 
 0 litre
 0 litre
-0 litre
 
-83
-
-MÉTHYLISOBUTYL-CÉTONE
-NITROMÉTHANE
-PEINTURES ou MATIÈRES APPARENTÉES
-AUX PEINTURES
+82
 
 (9)
 
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -11480,8 +11060,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -11508,6 +11088,24 @@ circuler à proximité d’eaux protégées
 
 (11)
 
+I
+
+1263
+
+3
+
+F1
+
+3
+
+20 litres
+
+50
+
+D/E
+
+0 litre
+
 II
 
 1263
@@ -11544,22 +11142,31 @@ D/E
 
 0 litre
 
+III
 II
 
+1266
 1268
 
 3
+3
 
+F1
 F1
 
 3
+3
 
+1000 litres
 333 litres
 
+1
 3
 
 D/E
+D/E
 
+0 litre
 0 litre
 
 III
@@ -11656,18 +11263,19 @@ III
 III
 III
 III
-II
 
 1307
 1328
 1332
-1719
-1748
+1710
 
 PEINTURES ou MATIÈRES APPARENTÉES
 AUX PEINTURES
 PEINTURES ou MATIÈRES APPARENTÉES
 AUX PEINTURES
+PEINTURES ou MATIÈRES APPARENTÉES
+AUX PEINTURES
+PRODUITS POUR PARFUMERIE
 DISTILLATS DE PÉTROLE N.S.A. ou
 PRODUITS PÉTROLIERS N.S.A.
 DISTILLATS DE PÉTROLE N.S.A. ou
@@ -11683,36 +11291,28 @@ TÉRÉBENTHINE
 XYLÈNES
 HEXAMÉTHYLÈNETÉTRAMINE
 MÉTALDÉHYDE
-LIQUIDE ALCALIN CAUSTIQUE, N.S.A.
-HYPOCHLORIDE DE CALCIUM SEC ou
-HYPOCHLORIDE DE CALCIUM EN
-MÉLANGE SEC
+TRICHLORÉTHYLÈNE
 
 3
 4.1
 4.1
-8
-5.1
+6.1
 
 F1
 F1
 F1
-C5
-O2
+T1
 
 3
 4.1
 4.1
-8
-5.1
+6.1
 
 1000 litres
 1000 kg
 1000 kg
-1000 litres
 333 litres
 
-1
 1
 1
 1
@@ -11722,11 +11322,10 @@ D/E
 E
 E
 E
-E
 
 0 litre
 
-84
+83
 
 (9)
 
@@ -11734,7 +11333,7 @@ E
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -11754,8 +11353,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -11781,6 +11380,32 @@ circuler à proximité d’eaux protégées
 (10)
 
 (11)
+
+III
+II
+
+1719
+1748
+
+8
+5.1
+
+C5
+O2
+
+8
+5.1
+
+1000 litres
+333 litres
+
+1
+3
+
+E
+E
+
+0 litre
 
 III
 II
@@ -11851,6 +11476,7 @@ E
 0 litre
 0 litre
 0 litre
+0 litre
 
 III
 
@@ -11887,9 +11513,11 @@ III
 1903
 1903
 1903
-1950
-1950
 
+LIQUIDE ALCALIN CAUSTIQUE, N.S.A.
+HYPOCHLORIDE DE CALCIUM SEC ou
+HYPOCHLORIDE DE CALCIUM EN
+MÉLANGE SEC
 LIQUIDE CORROSIF, N.S.A.
 ACIDE FORMIQUE
 ACIDE CHLORHYDRIQUE
@@ -11908,8 +11536,6 @@ TÉTRACHLORÉTHYLÈNE
 DÉSINFECTANT LIQUIDE CORROSIF, N.S.A.
 DÉSINFECTANT LIQUIDE CORROSIF, N.S.A.
 DÉSINFECTANT LIQUIDE CORROSIF, N.S.A.
-AÉROSOLS, asphyxiants
-AÉROSOLS, corrosifs
 
 8
 8
@@ -11919,8 +11545,6 @@ AÉROSOLS, corrosifs
 8
 8
 8
-2
-2
 
 C6
 C5
@@ -11930,8 +11554,6 @@ T1
 C9
 C9
 C9
-5A
-5C
 
 8
 8
@@ -11941,9 +11563,6 @@ C9
 8
 8
 8
-2.2
-2.2
-+8
 
 333 kg
 333 litres
@@ -11953,8 +11572,6 @@ C9
 20 Liter
 333 Liter
 1000 Liter
-1000 kg
-20 kg
 
 3
 3
@@ -11964,8 +11581,6 @@ C9
 50
 3
 1
-1
-50
 
 E
 E
@@ -11975,26 +11590,22 @@ E
 E
 E
 E
-E
-E
 
-85
+0 litre
+0 litre
+0 litre
+0 litre
+0 Liter
+0 Liter
+0 Liter
+
+84
 
 (9)
 
-0 litre
-
-0 litre
-0 litre
-0 litre
-0 litre
-0 Liter
-0 Liter
-0 Liter
-
 510.710
 
-Organisation et administration
+Circulation militaire. O
 
 Spécification de la marchandise dangereuse
 
@@ -12014,8 +11625,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -12023,71 +11634,6 @@ en tunnels
 circuler à proximité d’eaux protégées
 
 (1)
-
-(7)
-
-(8)
-
-(10)
-
-20 kg
-
-50
-
-E
-
-333 kg
-20 kg
-
-3
-50
-
-D
-D
-
-1000 kg
-
-1
-
-E
-
-20 kg
-
-50
-
-D
-
-20 kg
-
-50
-
-D
-
-20 kg
-
-50
-
-D
-
-20 kg
-
-50
-
-D
-
-20 kg
-
-50
-
-D
-
-20 kg
-
-50
-
-D
-
-86
 
 (2)
 
@@ -12097,13 +11643,45 @@ D
 
 (5)
 
+(6)
+
+(7)
+
+(8)
+
+(10)
+
+III
+
+1944
+
+4.1
+
+F1
+
+4.1
+
+illimité
+
+1950
+1950
+
+ALLUMETTES DE SÛRETÉ (à frottoir,
+en carnets ou pochettes)
+AÉROSOLS, asphyxiants
+AÉROSOLS, corrosifs
+
+2
+2
+
+5A
+5C
+
 1950
 
 AÉROSOLS, corrosifs, comburants
 
 2
-
-5CO
 
 1950
 1950
@@ -12144,21 +11722,12 @@ AÉROSOLS, toxiques, inflammables, corrosifs
 
 2
 
-1950
-
-AÉROSOLS, toxiques, comburants
-
-2
-
-1950
-
-AÉROSOLS, toxiques, comburants, corrosifs
-
-2
-
-(6)
+85
 
 2.2
+2.2
++8
+5CO 2.2
 + 5.1
 +8
 5F
@@ -12182,21 +11751,70 @@ AÉROSOLS, toxiques, comburants, corrosifs
 5TFC 2.1
 + 6.1
 +8
-5TO 2.2
-+ 5.1
-+ 6.1
-5TOC 2.2
-+ 5.1
-+ 6.1
-+8
 
 (9)
+
+E
+
+1000 kg
+20 kg
+
+1
+50
+
+E
+E
+
+20 kg
+
+50
+
+E
+
+333 kg
+20 kg
+
+3
+50
+
+D
+D
+
+1000 kg
+
+1
+
+E
+
+20 kg
+
+50
+
+D
+
+20 kg
+
+50
+
+D
+
+20 kg
+
+50
+
+D
+
+20 kg
+
+50
+
+D
 
 (11)
 
 510.710
 
-Circulation militaire. O
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -12216,8 +11834,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -12226,7 +11844,35 @@ circuler à proximité d’eaux protégées
 
 (1)
 
+(7)
+
+(8)
+
 (10)
+
+20 kg
+
+50
+
+D
+
+20 kg
+
+50
+
+D
+
+333 litres
+1000 litres
+333 kg
+
+3
+1
+3
+
+B/D
+E
+B/D
 
 (2)
 
@@ -12236,11 +11882,19 @@ circuler à proximité d’eaux protégées
 
 (5)
 
-(6)
+1950
 
-(7)
+AÉROSOLS, toxiques, comburants
 
-(8)
+2
+
+5TO
+
+1950
+
+AÉROSOLS, toxiques, comburants, corrosifs
+
+2
 
 1954
 1956
@@ -12253,8 +11907,8 @@ GAZ COMPRIMÉ, N.S.A.
 HYDROCARBURES GAZEUX EN MÉLANGE 2
 LIQUÉFIÉ, N.S.A. comme mélange A, A01, A02,
 A0, A1, B1, B2, B ou C
-MÉTHANE COMPRIMÉ ou GAZ NATUREL
 2
+MÉTHANE COMPRIMÉ ou GAZ NATUREL
 (à haute teneur en méthane) COMPRIMÉ
 2
 BROMOCHLORODIFLUOROMÉTHANE
@@ -12271,37 +11925,39 @@ ACIDE NITRIQUE, à l’exclusion de l’acide
 8
 nitrique fumant rouge, contenant au moins
 65 % mais au plus 70 % d’acide nitrique
-NITROCELLULOSE EN SOLUTION
-3
-INFLAMMABLE
-DIÉTHYLÈNETRIAMINE
-8
-DIOXYDE DE CARBONE LIQUIDE
-2
-RÉFRIGÉRÉ
-HYPOCHLORIDE DE CALCIUM EN
-5.1
-MÉLANGE SEC
 
-1F
-1A
-2F
+1971
+1974
 
-2.1
+III
+III
+II
+
+86
+
+1977
+1978
+1987
+1993
+2031
+
+(6)
+
 2.2
++ 5.1
++ 6.1
+5TOC 2.2
++ 5.1
++ 6.1
++8
+1F
+2.1
+1A
+2.2
+2F
 2.1
 
-333 litres
-1000 litres
-333 kg
-
-3
-1
-3
-
-B/D
-E
-B/D
+(9)
 
 1F
 
@@ -12354,9 +12010,107 @@ D/E
 D/E
 E
 
+(11)
+
 0 litre
 0 litre
 0 litre
+
+510.710
+
+Circulation militaire. O
+
+Spécification de la marchandise dangereuse
+
+Calcul de la limite libre
+
+Tunnel
+
+Protection des
+eaux
+
+Groupe No ONU Nom et description
+d’emballage
+
+Classe Code de Etiquet- Limite libre
+classifi- tes de
+marchandise
+cation
+danger isolée
+
+Multi- MEN par coup ou
+plica- par pièce en kg
+teur
+
+Code de restriction Interdiction de
+en tunnels
+circuler à proximité d’eaux protégées
+
+(1)
+
+(10)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+2037
+
+2
+RÉCIPIENTS DE FAIBLE CAPACITÉ
+CONTENANT DU GAZ (CARTOUCHES À
+GAZ) sans dispositif de détente, non rechargeables
+NITROCELLULOSE EN SOLUTION
+3
+INFLAMMABLE
+DIÉTHYLÈNETRIAMINE
+8
+DIOXYDE DE CARBONE LIQUIDE
+2
+RÉFRIGÉRÉ
+HYPOCHLORIDE DE CALCIUM EN
+5.1
+MÉLANGE SEC
+8
+FORMALDÉHYDE EN SOLUTION contenant
+au moins 25 % de formaldéhyde
+ACIDE DICHLOROISOCYANURIQUE SEC
+5.1
+ou SELS DE L’ACIDE
+DICHLOROISOCYANURIQUE
+CHLORURE DE FER III EN SOLUTION
+8
+ALLUME-FEU SOLIDES imprègnes de liquide
+4.1
+inflammable
+AMONIAC EN SOLUTION
+8
+ACIDE ACÉTIQUE GLACIAL ou ACIDE
+8
+ACÉTIQUE EN SOLUTION
+ACCUMULATEURS électriques REMPLIS
+8
+D’ÉLECTROLYTE LIQUIDE ACIDE
+
+5F
+
+2.1
+
+333 litres
+
+3
+
+D
 
 D
 
@@ -12397,18 +12151,67 @@ O2
 
 E
 
-1971
-1974
+C9
 
-III
-III
-II
+8
 
-1977
-1978
-1987
-1993
-2031
+1000 Liter
+
+1
+
+E
+
+O2
+
+5.1
+
+333 kg
+
+3
+
+E
+
+C1
+F1
+
+8
+4.1
+
+1000 litres
+illimité
+
+1
+
+E
+E
+
+0 litre
+
+C5
+CF1
+
+8
+8
++3
+8
+
+1000 litres
+333 litres
+
+1
+3
+
+E
+D/E
+
+0 litre
+0 litre
+
+1000 kg
+
+1
+
+E
 
 I
 
@@ -12423,15 +12226,40 @@ III
 
 2208
 
+III
+
+2209
+
+II
+
+2465
+
+III
+III
+
+2582
+2623
+
+III
+II
+
+2672
+2789
+2794
+
 87
+
+C11
 
 (9)
 
 (11)
 
+0 Liter
+
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -12451,8 +12279,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -12479,193 +12307,175 @@ circuler à proximité d’eaux protégées
 
 (11)
 
-III
+II
 
-2209
+2796
 
-C9
+C1
 
 8
 
-1000 Liter
-
-1
-
-E
-
-0 Liter
-
-II
-
-2465
-
-O2
-
-5.1
-
-333 kg
+333 litres
 
 3
 
 E
 
-III
-III
+0 litre
 
-2582
-2623
-
-C1
-F1
+C11
 
 8
-4.1
 
-1000 litres
-illimité
+1000 kg
 
 1
 
 E
+
+C1
+
+8
+
+333 litres
+
+3
+
 E
 
-0 litre
+CF1
 
-III
 II
 
-2672
-2789
+2920
 
-FORMALDÉHYDE EN SOLUTION contenant
+ACIDE SULFURIQUE contenant au plus 51 %
 8
-au moins 25% de formaldéhyde
-ACIDE DICHLOROISOCYANURIQUE SEC
-5.1
-ou SELS DE L’ACIDE
-DICHLOROISOCYANURIQUE
-CHLORURE DE FER III EN SOLUTION
-8
-ALLUME-FEU SOLIDES imprègnes de liquide
-4.1
-inflammable
-AMONIAC EN SOLUTION
-8
-ACIDE ACÉTIQUE GLACIAL ou ACIDE
-8
-ACÉTIQUE EN SOLUTION
-ACCUMULATEURS électriques REMPLIS
-8
-D’ÉLECTROLYTE LIQUIDE ACIDE
+d’acide ou ÉLECTROLYTE ACIDE POUR
+ACCUMULATEURS
 ACCUMULATEURS électriques INVERSABLES 8
 REMPLIS D’ÉLECTROLYTE LIQUIDE
 HYDROGÉNOSULFATES EN
 8
 SOLUTION AQUEUSE
-SOLIDE CORROSIF, TOXIQUE, N.S.A.
-8
-
-C5
-CF1
-
-1000 litres
-333 litres
-
-1
-3
-
-E
-D/E
-
-0 litre
-0 litre
-
-C11
-
-8
-8
-+3
-8
-
-1000 kg
-
-1
-
-E
-
-C11
-
-8
-
-1000 kg
-
-1
-
-E
-
-C1
-
-8
-
-333 litres
-
-3
-
-E
-
-CT2
-
-1000 kg
-
-1
-
-E
-
-M5
-
-8
-+ 6.1
-9
-
-1000 kg
-
-1
-
-E
-
-M5
-
-9
-
-1000 kg
-
-1
-
-E
-
-2794
-2800
-II
-
-2837
+MATIÈRES RADIOACTIVES, QUANTITÉS
+7
+LIMITÉES EN COLIS EXCEPTÉ
+MATIÈRES RADIOACTIVES, APPAREILS ou 7
+OBJETS EN COLIS EXCEPTÉ
+LIQUIDE CORROSIF, INFLAMMABLE, N.S.A. 8
 
 III
 
 2923
-2990
-3072
 
-88
+SOLIDE CORROSIF, TOXIQUE, N.S.A.
+
+8
+
+CT2
+
+III
+
+2924
+
+LIQUIDE INFLAMMABLE, CORROSIF, N.S.A. 3
+
+FC
+
+2990
 
 ENGINS DE SAUVETAGE
 9
 AUTOGONFLABLES
-ENGINS DE SAUVETAGE NON
 9
+ENGINS DE SAUVETAGE NON
 AUTOGONFLABLES contenant des marchandises
 dangereuses comme équipement
+MATIÈRE DANGEREUSE DU POINT DE VUE 9
+DE L’ENVIRONNEMENT, SOLIDE, N.S.A.
+
+2800
+II
+
+2837
+2910
+2911
+
+3072
+III
+
+88
+
+3077
 
 (9)
+
+illimité
+
+E
+
+illimité
+
+E
+
+333 litres
+
+3
+
+D/E
+
+1000 kg
+
+1
+
+E
+
+1000 litres
+
+1
+
+D/E
+
+M5
+
+8
++3
+8
++ 6.1
+3
++8
+9
+
+1000 kg
+
+1
+
+E
+
+M5
+
+9
+
+1000 kg
+
+1
+
+E
+
+M7
+
+9
+
+1000 kg
+
+1
+
+E
+
+0 litre
+
+0 litre
 
 0 litre
 
@@ -12691,8 +12501,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -12717,6 +12527,24 @@ circuler à proximité d’eaux protégées
 
 (10)
 
+(11)
+
+III
+
+3082
+
+M6
+
+9
+
+1000 litres
+
+1
+
+E
+
+0 litre
+
 II
 
 3090
@@ -12735,8 +12563,10 @@ II
 
 3091
 
-9
+MATIÈRE DANGEREUSE DU POINT DE VUE 9
+DE L’ENVIRONNEMENT, LIQUIDE, N.S.A.
 PILES AU LITHIUM MÉTAL (y compris
+9
 les piles à alliage de lithium)
 9
 PILES AU LITHIUM MÉTAL CONTENUES
@@ -12757,12 +12587,6 @@ moteur pile à combustible contenant du liquide
 inflammable ou véhicule à propulsion par pile à
 combustible contenant du gaz inflammable ou
 véhicule à propulsion par pile à combustible contenant du liquide inflammable
-SOLIDES ou mélanges de solides CONTENANT 4.1
-DU LIQUIDE INFLAMMABLE ayant un point
-éclair inférieur ou égal à 60 °C (tels que
-préparations et déchets) N.S.A.
-TRIOXOSILICATE DE DISODIUM
-8
 
 M4
 
@@ -12798,49 +12622,19 @@ M11
 
 NON SOUMIS AUX PRESCRIPTIONS DE L’OCM / DE L’ADR
 
-F1
-
-4.1
-
-333 kg
-
-3
-
-E
-
-C6
-
-8
-
-1000 kg
-
-1
-
-E
-
 3109
 3159
 3166
-
-II
-
-3175
-
-III
-
-3253
 
 89
 
 (9)
 
-(11)
-
 0 litre
 
 510.710
 
-Organisation et administration
+Organisation et administration militaires
 
 Spécification de la marchandise dangereuse
 
@@ -12860,8 +12654,8 @@ marchandise
 cation
 danger isolée
 
-Multi- MEN par coup
-plica- ou par pièce en kg
+Multi- MEN par coup ou
+plica- par pièce en kg
 teur
 
 Code de restriction Interdiction de
@@ -12886,18 +12680,39 @@ circuler à proximité d’eaux protégées
 
 (10)
 
+II
+
+3175
+
+F1
+
+4.1
+
+333 kg
+
+3
+
+E
+
+III
 I
 
+3253
 3259
 
+C6
 C8
 
 8
+8
 
+1000 kg
 20 kg
 
+1
 50
 
+E
 E
 
 II
@@ -12961,40 +12776,154 @@ E
 0 litre
 
 II
+
+3266
+
+C5
+
+8
+
+333 litres
+
+3
+
+E
+
+0 litre
+
+II
+III
 II
 
 3271
+3287
 3295
 3340
 
+SOLIDES ou mélanges de solides CONTENANT 4.1
+DU LIQUIDE INFLAMMABLE ayant un point
+éclair inférieur ou égal à 60 °C (tels que
+préparations et déchets) N.S.A.
+TRIOXOSILICATE DE DISODIUM
+8
+AMINES SOLIDES CORROSIVES, N.S.A. ou
+8
+POLYAMINES SOLIDES CORROSIVES, N.S.A.
+AMINES SOLIDES CORROSIVES, N.S.A. ou
+8
+POLYAMINES SOLIDES CORROSIVES, N.S.A.
+AMINES SOLIDES CORROSIVES, N.S.A. ou
+8
+POLYAMINES SOLIDES CORROSIVES, N.S.A.
+LIQUIDE INORGANIQUE CORROSIF, ACIDE, 8
+N.S.A.
+8
+LIQUIDE ORGANIQUE CORROSIF, ACIDE,
+N.S.A.
+LIQUIDE INORGANIQUE CORROSIF,
+8
+BASIQUE, N.S.A.
+ÉTHERS, N.S.A.
+3
+LIQUIDE INORGANIQUE TOXIQUE, N.S.A.
+6.1
+HYDROCARBURES LIQUIDES, N.S.A.
+3
+GAZ RÉFRIGÉRANT R 407C (difluorométhane, 2
+pentafluoréthane et tétrafluoro-1,1,1,2 éthane, en
+mélange zéotropique avec environ 23 % de difluorométhane et 25 % de pentafluoréthane)
+
 F1
+T4
 F1
 2A
 
 3
+6.1
 3
 2.2
 
+333 litres
 333 litres
 333 litres
 1000 kg
 
 3
 3
+3
 1
 
 D/E
+E
 D/E
 C/E
 
 0 litre
 0 litre
+0 litre
+
+90
+
+(9)
+
+(11)
+
+510.710
+
+Circulation militaire. O
+
+Spécification de la marchandise dangereuse
+
+Calcul de la limite libre
+
+Tunnel
+
+Protection des
+eaux
+
+Groupe No ONU Nom et description
+d’emballage
+
+Classe Code de Etiquet- Limite libre
+classifi- tes de
+marchandise
+cation
+danger isolée
+
+Multi- MEN par coup ou
+plica- par pièce en kg
+teur
+
+Code de restriction Interdiction de
+en tunnels
+circuler à proximité d’eaux protégées
+
+(1)
+
+(2)
+
+(3)
+
+(4)
+
+(5)
+
+(6)
+
+(7)
+
+(8)
+
+(10)
 
 II
 II
 
 3356
 3480
+
+5.1
+9
 
 O3
 M4
@@ -13015,37 +12944,16 @@ II
 
 3481
 
-AMINES SOLIDES CORROSIVES, N.S.A. ou
-8
-POLYAMINES SOLIDES CORROSIVES, N.S.A.
-AMINES SOLIDES CORROSIVES, N.S.A. ou
-8
-POLYAMINES SOLIDES CORROSIVES, N.S.A.
-AMINES SOLIDES CORROSIVES, N.S.A. ou
-8
-POLYAMINES SOLIDES CORROSIVES, N.S.A.
-LIQUIDE INORGANIQUE CORROSIF, ACIDE, 8
-N.S.A.
-8
-LIQUIDE ORGANIQUE CORROSIF, ACIDE,
-N.S.A.
-ÉTHERS, N.S.A.
-3
-HYDROCARBURES LIQUIDES, N.S.A.
-3
-GAZ RÉFRIGÉRANT R 407C (difluorométhane, 2
-pentafluoréthane et tétrafluoro-1,1,1,2 éthane, en
-mélange zéotropique avec environ 23 % de difluorométhane et 25 % de pentafluoréthane)
 GÉNÉRATEUR CHIMIQUE D’OXYGÈNE
-5.1
-9
 PILES AU LITHIUM IONIQUE (y compris les
 piles à alliage de lithium)
-PILES AU LITHIUM IONIQUE CONTENUES 9
+PILES AU LITHIUM IONIQUE CONTENUES
 DANS UN ÉQUIPEMENT ou PILES AU
 LITHIUM IONIQUE EMBALLÉES AVEC UN
 ÉQUIPEMENT (y compris les piles au lithium
 ionique à membrane polymère)
+
+9
 
 M4
 
@@ -13057,20 +12965,14 @@ M4
 
 E
 
-90
+91
 
 (9)
 
 (11)
 
-Circulation militaire. O
-
-91
-
-510.710
-
 510.710
 
 92
 
-Organisation et administration
+Organisation et administration militaires
