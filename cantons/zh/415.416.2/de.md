@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.416.2"
 title: "Verordnung über den Weiterbildungsstudiengang «LL. M. in International Tax Law» an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-04-01"
-source: "https://zh.odat.ch/cc/415.416.2-069.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/415.416.2-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23760"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -193,7 +193,7 @@ Die Rechtswissenschaftliche Fakultät der Universität Zürich verleiht den Tite
 
 <sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Einzelnoten.
 
-<sup>3</sup> Die Schlussnote bestimmt das Prädikat wie folgt: über 5,5 summa cum laude (vorzüglich), über 5 magna cum laude (sehr gut).
+<sup>3</sup> Die Schlussnote bestimmt das Prädikat wie folgt: ab 5,5 summa cum laude (vorzüglich), ab 5 magna cum laude (sehr gut).[^2]
 
 ###### § 17 Diploma Supplement
 
@@ -244,4 +244,5 @@ Zu jedem Abschluss wird ein Diploma Supplement in deutscher und englischer Sprac
 Die vorliegende Verordnung tritt am 1. April 2010 in Kraft.
 
 [^1]: OS 65, 276.
-[^2]: LS 415.112.
+[^2]: Fassung gemäss URB vom 7. April 2015 (OS 70, 186; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
+[^3]: LS 415.112.
