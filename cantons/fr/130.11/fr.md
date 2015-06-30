@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "130.11"
 title: "Justizreglement"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/30428/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/30437/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6324"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Règlement
 du 30 novembre 2010
 
 sur la justice (RJ)
+
 Le Conseil d’Etat du canton de Fribourg
 Vu le code du 19 décembre 2008 de procédure civile (CPC) ;
 Vu le code du 5 octobre 2007 de procédure pénale (CPP) ;
@@ -29,19 +30,12 @@ Arrête :
 TITRE PREMIER
 Règles diverses
 Art. 1
-
 Objet
-
 1 Le présent règlement a pour objet l’exécution de la loi sur la justice et les
-
 tarifs des procédures.
-
 2 La médiation est réglée par une ordonnance séparée.
-
 Art. 2
-
 Officiers de police judiciaire (art. 65 LJ)
-
 Sont chargés d’exercer les fonctions que la loi sur la justice confie aux
 officiers et officières de police judiciaire :
 a) le commandant ou la commandante de la Police cantonale et son adjoint
@@ -50,9 +44,9 @@ b) le ou la chef-fe et les officiers et officières de la gendarmerie ;
 c) le ou la chef-fe et les commissaires de la police de sûreté ;
 1
 
-Justice – R
-
 130.11
+
+Justice – R
 
 d) le ou la chef-fe et les officiers et officières des services généraux.
 Art. 3
@@ -86,7 +80,9 @@ consultés que par le ou la prévenu-e et son ou sa mandataire.
 Les dispositions de la procédure pénale concernant la conservation, la
 destruction et l’archivage s’appliquent pour le surplus.
 Art. 6
+
 c) Règlement d’utilisation
+
 Le Service cantonal des contributions établit un règlement d’utilisation et le
 soumet pour approbation au Conseil d’Etat.
 Art. 7
@@ -110,36 +106,63 @@ Justice – R
 3 La décision sur l’octroi et le montant de la récompense n’est pas sujette à
 
 recours.
-
 Art. 8
+
 b) Versement
+
 La personne qui dirige la procédure communique sa décision au Service de
 la justice, qui est chargé de verser la récompense.
+Art. 8a
+
+Transmission des jugements et dossiers pénaux (art. 160 LJ et
+439 CPP)
+1 Si une personne est en détention pour des motifs de sûreté ou en exécution
+anticipée de peine :
+a) le Ministère public et les tribunaux transmettent immédiatement à
+l’autorité d’application des sanctions pénales le dispositif de la décision
+ou du jugement de condamnation à une peine privative de liberté sans
+sursis, avec sursis partiel ou après révocation d’un sursis ou à une
+mesure au sens de l’alinéa 3 ; ils en font de même une fois que la
+décision ou le jugement est entièrement motivé ;
+b) le Tribunal cantonal informe immédiatement l’autorité d’application
+des sanctions pénales en cas de recours ou d’appel devant lui ou en cas
+de recours au Tribunal fédéral ; il transmet à ladite autorité une copie de
+son arrêt et de celui qui a été rendu par le Tribunal fédéral.
+2 Si la personne jugée est en liberté, sa condamnation à une peine privative
+de liberté sans sursis ou avec sursis partiel, à un travail d’intérêt général
+sans sursis, après révocation d’un sursis, à une peine privative de liberté de
+substitution ou à une mesure au sens de l’alinéa 3 est transmise à l’autorité
+d’application des sanctions pénales immédiatement après l’entrée en force
+de la décision ou du jugement.
+3 Dans tous les cas, lorsqu’une mesure pénale au sens des articles 59, 60,
+61, 63 ou 64 du code pénal suisse est prononcée, une copie de l’expertise
+psychiatrique, ainsi que tout autre document important relatif à l’exécution
+de la mesure, est communiquée immédiatement à l’autorité d’application
+des sanctions pénales.
 Art. 9
+
 Entraide (art. 196 CPC)
-1 Les demandes d’entraide sont adressées au président ou à la présidente du
-tribunal de la circonscription judiciaire dans laquelle se trouve la personne
-ou l’objet de la demande d’entraide.
-2 Le traitement de la demande d’entraide peut être confié à un greffier ou
-une greffière, sous la responsabilité du président ou de la présidente
-compétent-e.
+
+…
+
+3
+
+130.11
+
+Justice – R
+
 TITRE II
 Tarifs
 CHAPITRE PREMIER
 Frais judiciaires en matière civile (art. 124 LJ)
 1. Dispositions générales
 Art. 10
-
 Objet
-
 1 Les dispositions suivantes déterminent les frais judiciaires (art. 95 al. 2
-
 CPC) qui peuvent être mis à la charge des justiciables pour les affaires
 civiles traitées par les autorités judiciaires du canton de Fribourg ou pour
 les prestations requises des greffes.
-
 2 Ces frais judiciaires comprennent :
-
 a) les émoluments de justice, notamment l’émolument forfaitaire de
 conciliation et de décision ;
 b) les frais d’administration des preuves ;
@@ -149,87 +172,107 @@ e) les droits dus à l’Etat et fixés par les lois spéciales.
 3 Les dispositions du droit fédéral ou des conventions intercantonales en
 matière de tarifs sont réservées, de même que les dispositions de la
 législation cantonale spéciale.
-3
-
-Justice – R
-
-130.11
-
 Art. 11
+
 Emoluments de justice
-1 Les émoluments de justice sont des taxes dues pour les opérations
+
+1
+
+Les émoluments de justice sont des taxes dues pour les opérations
 accomplies par le ou la juge civil-e.
 2 Lorsque le tarif prévoit un émolument global variable, le montant en est
 arrêté par le ou la juge saisi-e, eu égard notamment à la valeur litigieuse, à
 la complexité de la procédure et à la situation économique de la partie
 amenée à payer les frais.
 3 Les émoluments de justice sont acquis à l’Etat.
-
 Art. 12
+
 Frais d’administration des preuves
-1 Les frais d’administration des preuves comprennent tous les montants
-payés par le greffe, notamment les indemnités aux témoins, les honoraires
-des experts et expertes, les indemnités à verser aux juges et aux
-collaborateurs et collaboratrices de l’ordre judiciaire pour les déplacements
-nécessités par des actes de procédure.
-2
-Les indemnités de déplacement des juges et des collaborateurs et des
-collaboratrices de l’ordre judiciaire sont calculées conformément au
-règlement sur le personnel de l’Etat.
-3 L’indemnité de subsistance des juges et des collaborateurs et
-collaboratrices de l’ordre judiciaire, en cas de déplacement en cours de
-procédure, est de 23 francs par repas. Cette indemnité ne peut être cumulée
-avec celles qui sont prévues aux articles 5 et 8 de l’arrêté du 5 décembre
-1977 fixant les indemnités des membres des autorités judiciaires.
-Art. 13
-Liste de frais
-La liste des frais judiciaires est arrêtée à la fin de chaque litige ou
-procédure et versée au dossier judiciaire.
-2 Les frais judiciaires sont portés au compte de la partie qui les a
-occasionnés par ses réquisitions. Si l’acte qui les a provoqués a été requis
-par les parties d’un commun accord, ils sont répartis, par parts égales, entre
-les parties.
-1
 
-Art. 14
-Procédure
-S’il y a jugement, le montant total de la liste de chaque partie est
-incorporé au dispositif.
-2 Dans les autres cas, la liste est signée par le président ou la présidente de
-l’autorité saisie et le greffier ou la greffière.
-3 Le greffier ou la greffière attaché-e à chaque autorité judiciaire est
-chargé-e de l’encaissement du montant de la liste.
-1
+1 Les frais d’administration des preuves comprennent, outre les indemnités
 
+versées aux juges et aux collaborateurs et collaboratrices de l’ordre
+judiciaire selon les articles 79a et suivants, tous les montants payés par le
 4
 
 130.11
 
 Justice – R
 
+greffe, notamment les indemnités de témoins, les honoraires et frais
+d’experts et expertes ainsi que ceux de traducteurs et traductrices et
+d’interprètes.
+2 Les frais et honoraires des experts et expertes, des traducteurs et
+traductrices et des interprètes sont fixés par le président ou la présidente du
+tribunal, sur la base de la facture présentée et des normes usuellement
+admises pour la profession. Les intéressé-e-s peuvent être requis de fournir
+une note détaillée de leurs opérations, déplacements et débours.
+3 Les indemnités de témoins sont fixées de manière équitable par le
+président ou la présidente du tribunal. Elles comprennent notamment les
+frais de déplacement et la compensation d’une éventuelle perte de gain.
+Art. 12a
+
+Frais de représentation de l’enfant
+
+1 Les frais de représentation de l’enfant dans une procédure matrimoniale
+
+(art. 299 et 300 CPC) ou dans une procédure de protection de l’enfant (art.
+314abis CC) comprennent les débours et l’indemnité du curateur ou de la
+curatrice ainsi que les frais de procédure.
+2 Lorsque le curateur ou la curatrice de l’enfant est un avocat ou une
+avocate ou s’il ou si elle est appelé-e à fournir des services propres à son
+activité professionnelle, il ou elle est indemnisé-e selon la rémunération
+usuelle dans la profession.
+3 La représentation de l’enfant n’est pas soumise à une avance de frais.
+4 Les frais de représentation de l’enfant sont mis à la charge de ses parents,
+conformément aux règles de répartition prévues aux articles 106 et suivants
+du code de procédure civile.
+Art. 13
+Liste de frais
+1 La liste des frais judiciaires est arrêtée à la fin de chaque litige ou
+procédure et versée au dossier judiciaire.
+2 Les frais judiciaires sont portés au compte de la partie qui les a
+occasionnés par ses réquisitions. Si l’acte qui les a provoqués a été requis
+par les parties d’un commun accord, ils sont répartis, par parts égales, entre
+les parties.
+Art. 14
+Procédure
+1 S’il y a jugement, le montant total de la liste de chaque partie est
+incorporé au dispositif.
+2 Dans les autres cas, la liste est signée par le président ou la présidente de
+l’autorité saisie et le greffier ou la greffière.
+
+5
+
+130.11
+
+Justice – R
+3
+
+Le greffier ou la greffière attaché-e à chaque autorité judiciaire est
+chargé-e de l’encaissement du montant de la liste.
 Art. 15
+
 Recours
+
 La personne qui conteste le principe, la quotité ou la répartition des frais
-judiciaires (art. 13 al. 2) peut déposer un recours à la Cour de modération,
+judiciaires (art. 13 al. 2) peut déposer un recours au Tribunal cantonal,
 conformément aux articles 110 et 319 et suivants du code de procédure
 civile.
 Art. 16
-Contrôle par la Cour de modération
-1 La Cour de modération a le pouvoir de contrôler la fixation des frais
-judiciaires prévus au présent chapitre, indépendamment des attributions du
-Tribunal cantonal comme tel.
-2 Elle peut se faire produire aussi souvent qu’elle le juge convenable l’état
-des frais de justice civile et les dossiers correspondants.
+Contrôle par le Tribunal cantonal
+1 Le Tribunal cantonal a le pouvoir de contrôler la fixation des frais
+judiciaires prévus au présent chapitre, indépendamment des recours qui lui
+sont soumis.
+2 Il peut se faire produire aussi souvent qu’il le juge convenable l’état des
+frais de justice civile et les dossiers correspondants.
 Art. 17
 
 Emoluments du greffe
 
-1 Les émoluments du greffe
+1 Les émoluments du greffe sont des taxes perçues pour des opérations
 
 requises :
-
-sont des taxes perçues pour des opérations
-
 a) en dehors de toute procédure ;
 b) en cours de procédure, mais qui ne sont ni prévues par la loi, ni
 ordonnées par le ou la juge.
@@ -238,7 +281,6 @@ en règle générale, être acquittés immédiatement par les requérants et
 requérantes ; ceux-ci peuvent demander que le montant en soit inscrit sur
 l’acte.
 3 Les émoluments encaissés par les greffes sont acquis à l’Etat.
-
 2. Tribunal cantonal et autorités judiciaires d’arrondissement
 2.1 Emoluments de justice
 Art. 18
@@ -251,34 +293,37 @@ Emolument forfaitaire de décision
 a) Tribunal cantonal
 1 Le Tribunal cantonal ou l’une de ses Cours perçoit pour chaque cause un
 émolument de 100 à 200 000 francs.
-
-5
+6
 
 130.11
 
 Justice – R
+2
 
 Le maximum peut être porté à 1 000 000 de francs lorsqu’il s’agit
 d’affaires traitées en instance cantonale unique ou d’affaires
 particulièrement importantes.
-2
-
 Art. 20
 
 b) Tribunal civil
 
 1 Le tribunal civil perçoit un émolument de 100 à 500 000 francs.
 2 En cas de difficultés spéciales, ou si la valeur litigieuse est très élevée, cet
-
 émolument peut être augmenté jusqu’au double du maximum prévu.
+
 Art. 21
 
-c) Chambre des tutelles d’arrondissement
+c) Echelle des émoluments
 
-…
+Pour des contestations portant sur des affaires pécuniaires, le Tribunal
+cantonal établit l’échelle des émoluments en fonction de la valeur
+litigieuse.
 Art. 22
+
 d) Tribunal des prud’hommes
+
 1 Le tribunal des prud’hommes ou son président ou sa présidente fixe, dans
+
 la mesure où il peut en être perçu, un émolument de 50 à 3000 francs.
 2 En cas de difficultés spéciales, cet émolument peut être augmenté
 jusqu’au double du maximum prévu.
@@ -292,35 +337,30 @@ Art. 24
 
 f) Consignation
 
+1
+
 En matière de consignation, le président ou la présidente perçoit un
 émolument calculé en pour-cent de la valeur du bien consigné ;
 l’émolument est de 1 %, avec un minimum de 30 francs et un maximum de
 1000 francs.
-1
-
 2 L’émolument est payé par la personne qui retire le bien consigné.
-
 2.2 Emoluments du greffe
 Art. 25
-
 En général
-
 1 Les greffiers et greffières des tribunaux perçoivent à titre d’émoluments
-
 un montant de 10 francs :
-
 a) par page de lettre, extrait, attestation, copie ou autre communication ;
 b) par renseignement exigeant une recherche dont la durée n’excède pas
 un quart d’heure, et pour chaque quart d’heure en plus ;
 c) par légalisation ;
-d) pour enregistrer un dépôt.
-6
+7
 
 130.11
 
 Justice – R
-2
 
+d) pour enregistrer un dépôt.
+2
 Il est perçu 40 centimes par photocopie isolée ; lorsque de nombreuses
 photocopies pouvaient être réalisées ensemble, ce montant par copie peut
 être réduit.
@@ -348,16 +388,16 @@ Emoluments de la justice de paix
 
 1 La justice de paix perçoit un émolument de 70 à 7000 francs.
 2 En cas de difficultés spéciales, ou si la valeur litigieuse est élevée, cet
-
 émolument peut être augmenté jusqu’au double du maximum prévu.
-
 3 Lorsqu’elle intervient en qualité d’autorité de protection de l’enfant et de
-
 l’adulte, la justice de paix perçoit un émolument de 70 à 5000 francs.
 
 Art. 29
+
 Emoluments pour procédures spécifiques
+
 1 Pour l'établissement d'un inventaire selon le code civil, avec estimation, il
+
 est perçu un émolument proportionnel à la valeur des biens mobiliers, soit :
 a) 1,5 ‰ pour la valeur des biens mobiliers allant jusqu’à 100 000 francs,
 avec un minimum de 50 francs ;
@@ -368,27 +408,33 @@ quel que soit le nombre des audiences, il est perçu un émolument
 proportionnel à la fortune, soit :
 a) 1,5 ‰ pour la partie de la fortune allant jusqu’à 30 000 francs ;
 b) 0,75 ‰ pour la partie de la fortune allant de 30 000 à 100 000 francs ;
-c) 0,35 ‰ pour la partie de la fortune qui dépasse 100 000 francs, avec un
-maximum de 250 francs.
-7
 
-Justice – R
+8
 
 130.11
 
-3 Si la fortune nette de l’intéressé-e est inférieure à 10 000 francs et si son
+Justice – R
 
+c) 0,35 ‰ pour la partie de la fortune qui dépasse 100 000 francs, avec un
+maximum de 250 francs.
+3 Si la fortune nette de l’intéressé-e est inférieure à 10 000 francs et si son
 revenu est modeste, il n’est perçu aucun émolument pour l’examen et
 l’approbation des comptes de curatelle.
 4 Pour les décisions de contrôle judiciaire de l’article 3 al. 2 LPEA, il est
 perçu un émolument de 30 à 1000 francs.
 Art. 30
+
 Exemption d’émolument
+
 Si l’équité ou des circonstances spéciales l’exigent, le juge de paix ou la
 justice de paix peut, par décision motivée, renoncer à tout émolument.
 Art. 31
+
 Emoluments du greffe
-1 Les greffiers et greffières des justices de paix perçoivent à titre
+
+1
+
+Les greffiers et greffières des justices de paix perçoivent à titre
 d’émoluments un montant de 10 francs :
 a) par page de lettre, extrait, attestation, copie ou autre communication ;
 b) par renseignement exigeant une recherche dont la durée n’excède pas
@@ -407,26 +453,22 @@ un émolument de 15 à 40 francs.
 Art. 32
 …
 
-8
+9
 
 130.11
 
 Justice – R
 
 CHAPITRE 2
-Frais judiciaires en matière pénale (art. 124 LJ et 424 CPP)
+Frais judiciaires en matière pénale (art. 124 LJ et 424s. CPP)
 1. Dispositions générales
 Art. 33
-
 Objet
-
 1 Les dispositions suivantes déterminent les frais qui peuvent être mis à la
-
 charge des justiciables pour les affaires pénales traitées par les autorités
 judiciaires du canton de Fribourg et pour les prestations requises des
 greffes de ces autorités.
 2 Ces frais comprennent :
-
 a) les émoluments de justice ;
 b) les débours.
 3 Les dispositions du droit fédéral ou des conventions intercantonales en
@@ -439,76 +481,58 @@ ordonnées par le ou la juge pénal-e.
 Art. 35
 Débours
 Les débours comprennent les montants payés par le greffe, notamment les
-frais imputables à la défense d’office et à l’assistance gratuite, les frais de
-traduction, les frais d’expertise, les frais de participation d’autres autorités,
-les frais de port et de téléphone et d’autres frais analogues, conformément à
-l’article 422 CPP.
+frais imputables à la défense d’office et à l’assistance judiciaire gratuite, les
+frais de traduction, les frais d’expertise, les frais de participation d’autres
+autorités ainsi qu’un forfait pour les frais de port et de téléphone et des
+autres frais analogues, conformément à l’article 422 CPP.
 Art. 36
+Fixation
+L’autorité pénale fixe les frais dans la décision finale.
+Art. 37
 
-Autorité de fixation
+Contestation
 
-1 Le ou la juge ou le président ou la présidente de l’autorité qui a statué fixe
-
-les frais pénaux.
-2 Le président ou la présidente du Tribunal cantonal ou de la Cour saisie du
-Tribunal cantonal ne fixe toutefois les frais pénaux que pour la procédure
-instruite par cette autorité. Tous les autres frais sont fixés :
-a) si la cause n’est pas déférée à un ou une autre juge, par le ou la juge
-précédemment saisi-e ;
-b) si la cause est déférée à un ou une autre juge, par le ou la juge
-nouvellement saisi-e.
-
-9
+L’exactitude des postes de la liste de frais et leur conformité au présent
+chapitre peuvent être contestées conformément au code de procédure
+pénale.
+Art. 38
+Encaissement
+1 Le greffier ou la greffière attaché-e à l’autorité judiciaire qui a fixé les
+frais pénaux est chargé-e de leur encaissement. Toutefois, les frais fixés par
+la Chambre pénale sont inscrits dans la liste des frais à encaisser par le
+10
 
 130.11
 
 Justice – R
 
-Art. 37
-Contestation
-L’exactitude des postes de la liste de frais et leur conformité au présent
-chapitre peuvent être contestées conformément au code de procédure
-pénale.
-Art. 38
-
-Encaissement
-
-1 Le greffier ou la greffière attaché-e à l’autorité judiciaire qui a fixé les
-
-frais pénaux est chargé-e de leur encaissement. Toutefois, les frais fixés par
-la Chambre pénale sont inscrits dans la liste des frais à encaisser par le
 greffier ou la greffière de l’autorité judiciaire concernée, sauf s’il s’agit
 d’une procédure qui s’est déroulée uniquement devant la Chambre pénale.
 2 Lorsqu’une cause est déférée à un ou une autre juge, le greffier ou la
 greffière attaché-e à cette autorité rembourse immédiatement les débours du
 premier juge ou de la première juge saisi-e.
 Art. 39
-
 Emoluments du greffe
-
 1 Les émoluments du greffe sont perçus pour des opérations requises :
-
 a) en dehors de toute procédure ;
 b) en cours de procédure, mais qui ne sont ni prévues par la loi, ni
 ordonnées par le ou la juge.
 2 Ces émoluments sont fixés par le greffier ou la greffière.
-
 2. Emoluments de justice
 Art. 40
-
 Autorités d’instruction
-
 Il est perçu, à titre d’émoluments, par cause liquidée définitivement :
 Fr.
 
 a) par le Ministère public
 b) par le ou la juge des mineurs
+Art. 41
 
-de 25.– à 10 000.–
+de 25.– à 30 000.–
 de 20.– à 1000.–
 
-Art. 41
 Tribunal des mesures de contrainte
+
 Le Tribunal des mesures de contrainte perçoit, par cause, un émolument de
 20 à 1000 francs.
 Art. 42
@@ -518,32 +542,43 @@ Autorités de première instance
 Il est perçu, à titre d’émoluments, par cause jugée :
 Fr.
 
-a) par le Tribunal pénal économique
+a)
+b)
+c)
+d)
+e)
 
-de 250.– à 100 000.–
-10
-
-Justice – R
-
-b) par le Tribunal pénal d’arrondissement
-c) par le Tribunal pénal des mineurs
-d) par le ou la juge de police
-e) par l'autorité pénale compétente en matière
+par le Tribunal pénal économique
+par le Tribunal pénal d’arrondissement
+par le Tribunal pénal des mineurs
+par le ou la juge de police
+par l'autorité pénale compétente en matière
 de contravention
 
-130.11
+de 250.– à 100 000.–
 de 150.– à 50 000.–
 de 25.– à 1500.–
 de 20.– à 10 000.–
 de 20.– à 1500.–
 
+11
+
+130.11
+
+Justice – R
+
 Art. 43
+
 Tribunal cantonal
+
 Il est perçu, à titre d’émoluments, par le Tribunal cantonal ou l’une de ses
-Cours, par cause jugée, un montant de 150 à 10 000 francs.
+Cours, par cause jugée, un montant de 100 à 10 000 francs.
 Art. 44
+
 Augmentation de l’émolument
+
 1 L’autorité judiciaire n’est pas liée par les maxima fixés aux articles 40 à
+
 43 du présent règlement :
 a) dans les causes particulièrement importantes ou présentant des
 difficultés spéciales ;
@@ -551,6 +586,7 @@ b) dans les procédures concernant plusieurs prévenu-e-s.
 2 L’émolument ne doit cependant jamais excéder, pour chaque prévenu-e, le
 double du maximum ordinaire.
 3. Débours
+
 Art. 45
 Equitable indemnité
 1
@@ -565,50 +601,55 @@ de l’importance et de la difficulté du travail.
 En règle générale, les frais de déplacement sont calculés conformément à
 l’article 47 du présent règlement.
 Art. 46
+
 Police judiciaire
+
 La police judiciaire établit, le cas échéant, sa note de frais conformément
 aux tarifs qui la concernent.
 Art. 47
+
 Indemnités de transport et de subsistance
+
 1 Les juges et les collaborateurs et collaboratrices de l’ordre judiciaire ont
+
 droit, pour tout déplacement effectué dans le cadre d’une affaire pénale, à
-
-11
-
-130.11
-
-Justice – R
-
 des indemnités de transport calculées conformément au règlement sur le
 personnel de l’Etat.
 2 Lorsqu'ils effectuent des déplacements en dehors des heures ordinaires de
 travail, ils ont droit à une indemnité forfaitaire supplémentaire :
 a) de 25 francs pour les déplacements entrepris entre 19 et 22 heures ou un
 samedi ;
+
+12
+
+130.11
+
+Justice – R
+
 b) de 65 francs pour les déplacements entrepris entre 22 et 7 heures ou un
 dimanche ou un jour férié.
-3 Cette indemnité ne peut être ajoutée à celle qui est prévue pour une séance
-du soir par l’article 7 de l’arrêté du 5 décembre 1977 fixant les indemnités
-des membres des autorités judiciaires.
+3 Cette indemnité ne peut pas être cumulée avec celle qui est prévue pour
+une séance du soir par l’article 79a.
 4 L’indemnité de subsistance des juges et des collaborateurs et
 collaboratrices de l’ordre judiciaire, en cas de déplacement en cours de
-procédure, est de 23 francs par repas. Cette indemnité ne peut être cumulée
-avec celles qui sont prévues aux articles 5 et 8 de l’arrêté du 5 décembre
-1977 fixant les indemnités des membres des autorités judiciaires.
+procédure, est de 23 francs par repas. Cette indemnité ne peut pas être
+cumulée avec celles qui sont prévues à l’article 79c.
 Art. 48
+
 Frais effectifs
+
 Lorsque les indemnités prévues ne couvrent pas les frais de subsistance et
 de logement, les frais effectifs peuvent être facturés en lieu et place de ces
 indemnités.
 Art. 49
-
 Autorité de fixation
-
 Les indemnités et frais prévus aux articles 45 à 48 du présent règlement ou
 alloués à toute autre personne requise sont fixés par le ou la juge ou par le
 président ou la présidente de l’autorité judiciaire saisie.
 Art. 50
+
 Défense d’office
+
 Les indemnités allouées au défenseur-e d’office sont fixées conformément
 à la loi sur la justice et aux articles 56 et suivants du présent règlement.
 4. Emoluments du greffe
@@ -618,20 +659,20 @@ Art. 51
 a) par page de lettre, extrait, attestation, copie ou autre communication ;
 b) par renseignement exigeant une recherche dont la durée n’excède pas
 un quart d’heure, et par chaque quart d’heure en plus.
-
-12
-
-130.11
-
-Justice – R
 2
-
 Il est perçu 40 centimes par photocopie isolée ; lorsque de nombreuses
 photocopies pouvaient être réalisées ensemble, ce montant par copie peut
 être réduit.
 3 Pour la consultation par un tiers, au greffe, d’un dossier pénal, il est perçu
 un émolument de 10 francs ; l’émolument est de 50 francs si cette
 consultation a lieu hors du greffe.
+
+13
+
+130.11
+
+Justice – R
+
 CHAPITRE 3
 Médiation (art. 127 al. 3 LJ)
 Art. 52
@@ -642,9 +683,10 @@ a) En général
 procédure judiciaire, sont fixés par l’autorité compétente au fond, sur la
 base d’un tarif horaire de 150 francs.
 2 Les débours sont facturés en sus.
-
 Art. 53
+
 b) En cas d’assistance judiciaire
+
 En cas d’assistance judiciaire, l’indemnité horaire du médiateur ou de la
 médiatrice est fixée à 130 francs.
 Art. 54
@@ -655,35 +697,46 @@ Pour les médiations dans les affaires non pécuniaires relevant du droit de
 l’enfant et de la famille (art. 127 al. 2 LJ), l’indemnité horaire est la même
 qu’en cas d’assistance judiciaire.
 Art. 55
-
 d) Remboursement
-
 Dans les cas visés par l’article 127 al. 2 LJ, le Service de la justice est
 compétent pour exiger le remboursement des frais, dans un délai de dix ans,
 conformément aux codes de procédure.
 CHAPITRE 4
 Assistance judiciaire (art. 123 et 124 LJ)
 Art. 56
+
 Objet
-1 Les dispositions suivantes règlent le tarif en matière d’assistance
+
+1
+
+Les dispositions suivantes règlent le tarif en matière d’assistance
 judiciaire au civil et au pénal et d’aide aux victimes d’infractions.
 2 L’assistance judiciaire en matière administrative est réglée par le code de
 procédure et de juridiction administrative.
-13
+Art. 57
+
+Equitable indemnité
+
+1 L’indemnité équitable allouée au défenseur-e d’office en matière civile et
+
+pénale est fixée compte tenu du travail requis ainsi que de l’importance et
+de la difficulté de l’affaire.
+2
+En cas de fixation sur la base d’une liste de frais détaillée, l’indemnité
+horaire est de 180 francs. Si l’affaire a été essentiellement traitée par un ou
+14
 
 130.11
 
 Justice – R
 
-Art. 57
-Equitable indemnité
-1 L’indemnité équitable allouée au défenseur-e d’office en matière civile et
-pénale est fixée compte tenu du travail requis ainsi que de l’importance et
-de la difficulté de l’affaire.
-2
-En cas de fixation sur la base d’une liste de frais détaillée, l’indemnité
-horaire est de 180 francs. L’indemnité fixée est réduite si l’affaire a été
-essentiellement traitée par un ou une stagiaire.
+une stagiaire, les opérations qu’il ou elle a menées sont rémunérées sur la
+base d’une indemnité horaire de 120 francs ; la liste de frais indique quelles
+opérations ont été menées par des stagiaires.
+3 En matière civile, l’indemnité est fixée par le président ou la présidente de
+l’autorité saisie ou par un ou une juge délégué-e. En matière pénale, elle est
+fixée par l’autorité saisie en même temps que celle-ci statue sur le fond,
+conformément à l’article 135 al. 2 CPP.
 Art. 58
 
 Débours
@@ -691,14 +744,14 @@ Débours
 1 Les débours nécessaires à la conduite du procès sont remboursés au prix
 
 coûtant, sous réserve de ce qui suit.
-2
-Il est calculé 40 centimes par photocopie isolée ; lorsque de nombreuses
-photocopies pouvaient être réalisées ensemble, ce montant par copie peut
-être réduit.
+L’autorité fixe forfaitairement les frais de copie, de port et de téléphone à
+5 % de l’indemnité de base.
 3
 Les indemnités de déplacement, englobant tous les frais (transport, repas,
 etc.) ainsi que le temps y consacré, sont fixées conformément aux articles
 76 et suivants du présent règlement.
+2
+
 Art. 59
 
 Remboursement (art. 123 al. 3 LJ)
@@ -711,15 +764,17 @@ situation financière de la personne tenue de rembourser.
 3 En cas de contestation, il rend une décision conformément au code de
 procédure et de juridiction administrative.
 Art. 60
+
 Permanence (art. 144 LJ)
+
+1
+
 L’avocat ou l’avocate qui assume le service de permanence doit être
 joignable et pouvoir intervenir sans délai.
 2
 Lorsqu’il ou elle doit intervenir durant le service de permanence, l’avocat
 ou l’avocate a droit à une indemnité supplémentaire d’un montant de 60
 francs par heure.
-1
-
 Art. 61
 Equitable indemnité en matière de LAVI
 1 Les articles 57 et 58 du présent règlement sont applicables à la fixation
@@ -728,12 +783,19 @@ conformément aux articles 3 et 4 LAVI.
 2
 L’indemnité globale équitable est fixée sur présentation d’une liste
 détaillée des opérations de l’avocat ou de l’avocate.
-14
+
+15
 
 130.11
 
 Justice – R
 
+Art. 61a
+
+Recours
+
+Les décisions de fixation sont susceptibles de recours au Tribunal cantonal,
+conformément aux codes de procédure civile et de procédure pénale.
 CHAPITRE 5
 Dépens en matière civile (art. 124 LJ et 96 CPC)
 1. Champ d’application
@@ -741,9 +803,7 @@ Art. 62
 1 Les dispositions suivantes règlent la fixation des honoraires et débours
 
 d’avocat dus à titre de dépens en matière civile.
-
 2 Elles sont applicables par analogie en matière de protection de l’enfant et
-
 de l’adulte.
 3 Elles sont également applicables par analogie aux dépens alloués par les
 organes de la justice civile statuant sur des litiges relevant du droit de la
@@ -767,22 +827,25 @@ ainsi que des intérêts en jeu.
 taxe sur la valeur ajoutée ; celle-ci sera indiquée séparément dans la liste
 présentée par l’avocat ou l’avocate et dans la décision de fixation.
 Art. 64
-Fixation globale
-1 Les honoraires de l’avocat ou de l’avocate dus à titre de dépens sont fixés
-sous la forme d’une indemnité globale dans les cas suivants :
-a) les affaires contentieuses de la compétence du ou de la juge unique, à
-l’exception de celles qui lui sont attribuées par l’article 56 de la loi du
-28 février 1986 sur le registre foncier : indemnité maximale de 6000
-francs ;
 
-15
+Fixation globale
+
+1 Les honoraires de l’avocat ou de l’avocate dus à titre de dépens sont fixés
+
+sous la forme d’une indemnité globale dans les cas suivants :
+
+16
 
 Justice – R
 
 130.11
 
-b) les affaires relevant du tribunal des prud’hommes si la valeur litigieuse
-ne dépasse pas 30 000 francs : indemnité maximale de 6000 francs ;
+a) les affaires contentieuses de la compétence du ou de la juge unique, à
+l’exception de celles qui lui sont attribuées par l’article 56 de la loi du
+28 février 1986 sur le registre foncier : indemnité maximale de 6000
+francs ;
+b) les affaires traitées en procédure simplifiée dont la valeur litigieuse ne
+dépasse pas 30 000 francs : indemnité maximale de 6000 francs ;
 c) les affaires où l’autorité de protection de l’enfant et de l’adulte alloue
 des dépens : indemnité maximale de 3000 francs ;
 d) l’intervention civile au procès pénal :
@@ -792,12 +855,11 @@ maximale de 15 000 francs,
 prétentions civiles, une indemnité maximale de 7500 francs ;
 e) les recours contre les jugements du ou de la juge unique selon la lettre
 a : indemnité maximale de 3000 francs ;
-f) les recours contre les jugements de la juridiction des prud’hommes : la
+f) les recours contre les jugements rendus en procédure simplifiée : la
 même indemnité maximale qu’en première instance ;
-g) les recours à la Cour de modération : indemnité maximale de 700
-francs ;
-h) les procès directs devant la Cour de modération : l'indemnité maximale
-que pourrait allouer le ou la juge ordinairement compétent-e.
+g) les recours au sens des articles 103, 110 et 319 let. b CPC : indemnité
+maximale de 3000 francs ;
+h) …
 2 L’autorité de fixation (art. 72) peut augmenter ces montants jusqu’à leur
 double si des circonstances particulières le justifient ; l’indemnité globale
 ne peut toutefois être supérieure à celle qui aurait été allouée en cas de
@@ -808,7 +870,7 @@ Fixation détaillée
 a) Base
 Dans les causes autres que celles qui sont visées à l’article 64 du présent
 règlement, la fixation des honoraires dus à titre de dépens a lieu sur la base
-d’un tarif horaire de 230 francs. L’article 66 ci-après est réservé.
+d’un tarif horaire de 250 francs. L’article 66 ci-après est réservé.
 Art. 66
 b) Supplément
 1 Un supplément équitable peut être alloué lorsque des circonstances
@@ -816,17 +878,19 @@ particulières, qui n’ont pas influé sur le nombre d’heures de travail four
 le justifient. L’indemnité globale ne peut toutefois être supérieure au
 double du montant des honoraires fixés selon l’article 65 du présent
 règlement.
-2 Dans les causes de nature pécuniaire, les honoraires fixés conformément à
-l’article 65 sont majorés jusqu’à un maximum de 350 %, selon l’échelle
-suivante :
-a) 15 % pour une valeur déterminante de 42 000 francs, taux qui progresse
-selon l'annexe 2 par tranches de 1000 francs supplémentaires jusqu’à
-16
+
+17
 
 Justice – R
 
 130.11
 
+2 Dans les causes de nature pécuniaire, les honoraires fixés conformément à
+
+l’article 65 sont majorés jusqu’à un maximum de 350 %, selon l’échelle
+suivante :
+a) 15 % pour une valeur déterminante de 42 000 francs, taux qui progresse
+selon l'annexe 2 par tranches de 1000 francs supplémentaires jusqu’à
 140 000 francs ; la valeur déterminante est arrondie aux 1000 francs
 inférieurs ;
 b) 50 % pour une valeur déterminante de 140 000 francs, taux qui
@@ -842,7 +906,7 @@ progresse selon l'annexe 2 par tranches de 500 000 francs
 supplémentaires jusqu’à 17 000 000 de francs ; la valeur déterminante
 est arrondie aux 500 000 francs inférieurs ;
 e) 350 % pour une valeur déterminante de 17 000 000 de francs et au-delà.
-La valeur déterminante au sens de l’alinéa 2 est la valeur litigieuse
+3 La valeur déterminante au sens de l’alinéa 2 est la valeur litigieuse
 calculée conformément aux articles 91 et suivants du code de procédure
 civile.
 4 Lorsque, dans un procès entre époux, des prétentions litigieuses relatives
@@ -861,22 +925,23 @@ l’alinéa 2, lorsque le procès se termine sans jugement, lorsque la partie
 condamnée aux dépens était défaillante, lorsque la procédure a été
 particulièrement brève ou lorsqu’il y a une disproportion manifeste entre la
 valeur litigieuse et l’intérêt des parties au procès.
-3
+
+18
+
+130.11
+
+Justice – R
 
 Art. 67
+
 c) Correspondance
+
+1
+
 La correspondance et les communications téléphoniques nécessaires à la
 conduite du procès mais qui ne sortent pas du cadre d’une simple gestion
 administrative du dossier, notamment les lettres de transmission et les
 requêtes de prolongation de délai ou de renvoi d’audience, donnent
-1
-
-17
-
-Justice – R
-
-130.11
-
 exclusivement droit à un paiement forfaitaire, à titre d’honoraires, de 500
 francs au maximum.
 2 Exceptionnellement, l’autorité de fixation peut aller jusqu’à un maximum
@@ -885,10 +950,12 @@ d’une ampleur extraordinaire.
 3. Débours
 Art. 68
 1 Les débours nécessaires à la conduite du procès sont remboursés au prix
+
 coûtant, sous réserve de ce qui suit.
-2 Il est calculé 40 centimes par photocopie isolée ; lorsque de nombreuses
-photocopies pouvaient être réalisées ensemble, ce montant par copie peut
-être réduit.
+
+2 L’autorité fixe forfaitairement les frais de copie, de port et de téléphone à
+
+5 % de l’indemnité de base sans majoration.
 3 Les indemnités de déplacement, englobant tous les frais (transport, repas,
 etc.) ainsi que le temps y consacré, sont fixées par les articles 76 et suivants
 du présent règlement.
@@ -903,43 +970,41 @@ a) Généralités
 sous la forme d’une liste détaillée signée par l’avocat ou l’avocate de
 l’ayant droit.
 2 Toutefois, en cas de fixation globale, l’avocat ou l'avocate peut présenter
-une liste détaillée lors de la notification du dispositif du jugement attributif
-des dépens.
+une liste détaillée.
 Art. 70
+
 b) Liste
+
 1 La liste indique, dans l’ordre chronologique, les prestations effectuées par
+
 l’avocat ou l’avocate, leur objet et leur durée ; elle comprend également
 l’indication du montant des honoraires et des débours correspondant à
 chaque prestation.
-2 La liste peut être remplacée par une copie de la fiche comptable
-comprenant toutes ces indications.
-
-18
+19
 
 130.11
 
 Justice – R
+2
 
+La liste peut être remplacée par une copie de la fiche comptable
+comprenant toutes ces indications.
 3 La liste mentionnera en outre, après le détail des prestations, le total des
-
 honoraires, celui des indemnités de route et celui des autres débours.
-
 Art. 71
-c) Délai
-1 La liste détaillée doit être remise à l’autorité de fixation dans les trente
-jours à compter de la notification du dispositif du jugement attributif des
-dépens. Toutefois, lorsque l’attribution des dépens est l’objet d’un recours
-ou est l’œuvre du Tribunal cantonal ou d’une de ses Cours, le délai de
-remise est de dix jours à compter de la notification du dispositif de l’arrêt.
-2 Les délais fixés à l’alinéa 1 peuvent, sur requête motivée, être prolongés
-de dix jours. A l’expiration du délai, l’autorité procède d’office à la fixation
-(art. 73 al. 2).
+
+c) Délai de production
+
+1 La liste détaillée doit être remise à l’autorité de fixation dans un délai fixé
+
+par le président ou la présidente, ou par le ou la juge délégué-e.
+2 A l’expiration du délai, l’autorité procède d’office à la fixation
+conformément à l’article 73 al. 2.
 Art. 72
 
 Fixation
 a) Autorité
-L’autorité de fixation est celle qui a alloué définitivement les dépens ; s’il
-s’agit d’une autorité collégiale, c’est son président ou sa présidente.
+L’autorité de fixation est celle qui a alloué définitivement les dépens.
 Art. 73
 b) Décision
 1 L’autorité de fixation rend sa décision sur le vu du dossier judiciaire et, le
@@ -954,32 +1019,34 @@ directement sur la liste par l’indication du total de la somme allouée ainsi
 que de l’état des dépens qui en résulte ; l’autorité de fixation indique, en
 outre, sur la liste la mesure dans laquelle elle a décidé de ne pas admettre
 des débours ou des honoraires.
-4 La décision comprend l’indication de la voie et du délai de recours. Les
-décisions de fixation concernant une même cause sont notifiées
-simultanément à chaque partie.
+4 La décision de fixation des dépens figure dans la décision finale, laquelle
+indique la voie et le délai de recours.
 Art. 74
+…
 
 c) Recours
-
-1
-
-Les parties au procès ont seules qualité pour recourir.
-Les décisions de fixation sont susceptibles de recours à la Cour de
-modération conformément aux articles 110 et 319 et suivants du code de
-procédure civile.
-2
-
-19
-
-130.11
-
-Justice – R
 
 Art. 75
 
 d) Procédure
 
 La procédure est réglée par le code de procédure civile.
+
+20
+
+130.11
+
+Justice – R
+
+CHAPITRE 5a
+Indemnités en matière pénale (art. 124 LJ et 429ss CPP)
+Art. 75a
+1 L’Etat prend en charge les frais de défense du ou de la prévenu-e, aux
+conditions prévues aux articles 429 al. 1 let. a et 430 CPP.
+2 La fixation des honoraires et débours d’avocat et d’avocate dus au titre
+d’indemnité a lieu sur la base d’un tarif horaire de 250 francs. Toutefois,
+dans les cas particulièrement complexes ou nécessitant des connaissances
+spécifiques, le tarif horaire peut être augmenté jusqu’à 350 francs.
 CHAPITRE 6
 Déplacements des avocats et avocates (art. 124 LJ et 104 CPC)
 Art. 76
@@ -999,6 +1066,8 @@ leurs stagiaires ont droit à une indemnité de 2 fr. 50 par kilomètre parcouru
 du tableau des distances de l'annexe 1 du présent règlement.
 3 Pour les déplacements hors du canton, l’indemnité est fixée
 conformément à l’alinéa 1.
+4 Pour les déplacements à l’intérieur de la localité où est située l’étude,
+l’indemnité aller-retour est fixée forfaitairement à 30 francs.
 Art. 78
 
 En cas d’assistance judiciaire
@@ -1010,9 +1079,18 @@ canton, dès le 61e kilomètre, l’indemnité correspond au prix du billet de
 chemin de fer de première classe, plus un montant de 160 francs par demijournée et de 90 francs par nuit.
 2 L’autorité chargée du paiement rectifie d’office les indemnités qui ne sont
 pas calculées conformément à cet article.
+
+21
+
+130.11
+
+Justice – R
+
 Art. 79
 
 Avocats ou avocates domiciliés hors du canton
+
+1
 
 Les indemnités de déplacement allouées à des avocats et avocates
 domiciliés hors du canton sont celles qui sont fixées à l’article 77 du
@@ -1021,20 +1099,75 @@ présent règlement.
 juge ne décide expressément, dans le cadre des articles 104 et suivants du
 code de procédure civile, de les mettre partiellement ou totalement à la
 charge de la partie adverse.
-1
+TITRE IIa
+Indemnités des membres des autorités judiciaires
+Art. 79a
 
-20
+Indemnités de séance
+a) Membres non permanents
+1 Les juges non professionnels perçoivent une indemnité de séance de 190
+francs par journée et de 125 francs par demi-journée.
+2 Le montant de l’indemnité est calculé sur une journée si la séance dure
+quatre heures et plus et sur une demi-journée si la séance dure moins de
+quatre heures mais deux heures ou plus ; il est de 60 francs si la séance dure
+moins de deux heures.
+3 La participation aux séances qui débutent après 17 heures est indemnisée
+selon les mêmes modalités ; toutefois, même si la séance dure moins de
+deux heures, elle est indemnisée pour une demi-journée.
+Art. 79b
+
+b) Juges suppléants du Tribunal cantonal et juges arbitres en
+assurances sociales
+1 Les juges suppléants du Tribunal cantonal reçoivent un forfait horaire
+pour la préparation des séances et la rédaction de rapports. Celui-ci s’élève
+à 180 francs s’ils exercent une activité lucrative indépendante et à 110
+francs s’ils sont salariés.
+2 L’alinéa 1 s’applique par analogie aux juges arbitres siégeant aux
+tribunaux arbitraux en assurances sociales.
+Art. 79c c) Membres permanents
+1 Les juges professionnels et les collaborateurs et collaboratrices de l’ordre
+judiciaire n’ont droit à une indemnité de séance que pour les séances fixées
+après 17 heures.
+2 La participation à ces séances est indemnisée conformément à l’article
+79a.
+
+22
 
 130.11
 
 Justice – R
 
+3 La même indemnité est accordée pour les séances fixées le samedi, le
+
+dimanche et les jours fériés.
+Art. 79d
+
+Autres indemnités
+
+1 Les dispositions du règlement du personnel de l’Etat s’appliquent par
+
+analogie aux indemnités de subsistance, aux indemnités de déplacement et
+aux indemnités en cas de dommages.
+2 Toutefois, pour les juges du Tribunal cantonal, les indemnités de
+déplacement sont calculées à raison de 74 centimes par kilomètre parcouru
+par le trajet le plus direct si l’intéressé-e utilise son véhicule privé ou selon
+les frais effectifs s’il utilise un autre moyen de transport.
+Art. 79e
+
+Versement et adaptations périodiques
+
+1 Les indemnités dues en vertu du présent titre sont versées par le Service
+
+du personnel et d’organisation, sur la base d’un décompte mensuel adressé
+par les autorités concernées au Service de la justice.
+2 La Direction de la sécurité et de la justice adapte les indemnités à
+l’évolution de l’indice des prix à la consommation. Cette adaptation est
+calculée à la fin d’une législature, en novembre (indice de base : décembre
+2014 = 100 pts) ; elle prend effet pour la législature suivante.
 TITRE III
 Dispositions finales
 Art. 80
-
 Disposition transitoire
-
 La rémunération des assesseur-e-s et assesseur-e-s suppléants des Cours
 spéciales du Tribunal cantonal est fixée par les articles 2 et 2bis de l’arrêté
 du 5 décembre 1977 fixant les indemnités des membres des autorités
@@ -1050,6 +1183,13 @@ b) le tarif du 6 septembre 1966 des frais judiciaires en matière civile (RSF
 135.11) ;
 c) le tarif du 12 décembre 1969 des frais judiciaires en matière pénale
 (RSF 135.61) ;
+
+23
+
+130.11
+
+Justice – R
+
 d) le tarif du 14 juin 2000 concernant les indemnités allouées aux
 défenseurs en matière d’assistance judiciaire au civil et au pénal et
 d’aide aux victimes d’infractions (RSF 136.12) ;
@@ -1071,12 +1211,6 @@ k) l’ordonnance du 21 décembre 2004 concernant l’investigation secrète
 (RSF 32.71) ;
 l) l’arrêté du 4 septembre 1920 ordonnant des mesures pour assurer le
 maintien de la tranquillité et de l’ordre (RSF 550.14) ;
-21
-
-Justice – R
-
-130.11
-
 m) l’ordonnance du 31 mars 2008 concernant la surveillance de la
 correspondance par télécommunication pour retrouver une personne
 disparue (RSF 551.42) ;
@@ -1084,8 +1218,12 @@ n) l’arrêté du 16 août 1995 introduisant une procédure simple et rapide
 pour les contestations relatives aux assurances complémentaires à
 l’assurance-maladie sociale (RSF 842.1.19).
 Art. 82
+
 Modifications
-1 Les actes réglementaires suivants sont modifiés selon les dispositions
+
+1
+
+Les actes réglementaires suivants sont modifiés selon les dispositions
 figurant dans l’annexe 3, qui fait partie intégrante du présent règlement :
 1. le règlement du 8 avril 1997 concernant la détention en matière de droit
 des étrangers (RSF 114.22.13) ;
@@ -1093,6 +1231,13 @@ des étrangers (RSF 114.22.13) ;
 êtres humains (RSF 114.22.14) ;
 3. l’ordonnance du 12 mars 2002 fixant les attributions des Directions du
 Conseil d’Etat et de la Chancellerie d’Etat (OADir) (RSF 122.0.12) ;
+
+24
+
+Justice – R
+
+130.11
+
 4. l’ordonnance du 9 juillet 2002 désignant les unités administratives des
 Directions du Conseil d’Etat et de la Chancellerie d’Etat (RSF
 122.0.13) ;
@@ -1114,12 +1259,6 @@ en matière de juridiction administrative (RSF 150.12) ;
 privation de liberté à des fins d’assistance (RSF 212.5.52) ;
 14. le règlement du 9 décembre 1986 d’exécution de la loi sur le registre
 foncier (RSF 214.5.11) ;
-22
-
-Justice – R
-
-130.11
-
 15. l’arrêté du 26 septembre 1988 établissant le contrat-type de travail dans
 l’agriculture (RSF 222.5.92) ;
 16. l’arrêté du 25 avril 1972 concernant les personnes compétentes pour
@@ -1136,6 +1275,12 @@ consultative de libération conditionnelle et d’examen de la dangerosité
 52.11) ;
 21. l’ordonnance du 13 mai 2003 concernant l’avancement et la promotion
 des agents et agentes de la Police cantonale (RSF 551.13) ;
+25
+
+Justice – R
+
+130.11
+
 22. l’ordonnance du 12 décembre 2005 concernant les profils d’ADN (RSF
 551.17) ;
 23. le règlement du 20 décembre 1983 relatif à la retraite des agents de la
@@ -1156,13 +1301,6 @@ flore fribourgeoise (RSF 721.1.11) ;
 31. l’ordonnance du 14 décembre 2009 concernant la réserve mycologique
 La Chanéaz, sur le territoire de la commune de Montagny, forêt
 domaniale de la Chanéaz (RSF 721.1.52) ;
-
-23
-
-Justice – R
-
-130.11
-
 32. l’arrêté du 12 octobre 1999 concernant la réserve mycologique
 Moosboden, sur le territoire de la commune de Cerniat, forêt domaniale
 du Höllbach (RSF 721.1.53) ;
@@ -1180,6 +1318,12 @@ sur l’assurance des bâtiments contre l’incendie et les autres dommages
 administratives en matière de circulation routière (RSF 781.12) ;
 38. l’arrêté du 4 juin 1973 d’exécution de la loi fédérale du 21 mars 1969
 sur le commerce des toxiques (loi sur les toxiques) (RSF 818.11) ;
+26
+
+Justice – R
+
+130.11
+
 39. l’arrêté du 5 décembre 2000 sur les sépultures (RSF 821.5.11) ;
 40. l’arrêté du 3 octobre 1983 concernant la mise en vigueur et
 l’introduction de la loi fédérale du 25 juin 1982 sur la prévoyance
@@ -1199,13 +1343,6 @@ décembre 1899 sur le commerce du bétail, révisée partiellement par les
 lois des 11 mars 1921 et 17 novembre 1923 (RSF 914.3.21) ;
 46. le règlement du 11 décembre 2001 sur les forêts et la protection contre
 les catastrophes naturelles (RFCN) (RSF 921.11) ;
-
-24
-
-130.11
-
-Justice – R
-
 47. l’ordonnance du 16 décembre 2003 sur la surveillance de la faune et de
 la flore, de la chasse et de la pêche (OSurv) (RSF 922.21) ;
 48. le règlement du 24 novembre 2009 concernant l’exercice de la pêche
@@ -1219,36 +1356,14 @@ notamment pour y introduire la formule standard renvoyant à la loi sur la
 justice. Si l’adaptation se fait après la publication de l’acte dans le Recueil
 officiel fribourgeois, un avis est publié dans ce dernier.
 Art. 83
-
 Entrée en vigueur
-
 Le présent règlement entre en vigueur le ler janvier 2011.
 
-25
-
-130.11
-
-Justice – R
-
-ANNEXE 1
-Distances aller-retour en kilomètres entre les chefs-lieux des districts (art. 77 al. 2)
-Fribourg
-
-Tafers
-
-Bulle
-
-Morat
-
-Romont
-
-Estavayer-le-Lac Châtel-Saint-Denis
-
-Fribourg
+27
 
 –
 
-10
+14
 
 54
 
@@ -1260,103 +1375,127 @@ Fribourg
 
 92
 
+Fribourg
+
 Tafers
-
-10
-
-–
-
-64
-
-43
-
-61
-
-69
-
-102
 
 Bulle
 
-54
-
-64
-
-–
-
-87
-
-41
-
-83
-
-41
-
 Morat
 
-33
-
-43
-
-87
-
-–
-
-71
-
-58
-
-120
-
 Romont
-
-51
-
-61
-
-41
-
-71
-
-–
-
-43
-
-48
 
 Estavayer-le-Lac
 
-58
+Châtel-Saint-Denis
+
+Fribourg
+
+102
 
 69
 
+61
+
+43
+
+64
+
+–
+
+14
+
+Tafers
+
+41
+
 83
 
+41
+
+87
+
+–
+
+64
+
+54
+
+Bulle
+
+120
+
 58
+
+71
+
+–
+
+87
+
+43
+
+33
+
+Morat
+
+48
 
 43
 
 –
 
-91
-
-Châtel-Saint-Denis
-
-92
-
-102
+71
 
 41
 
-120
+61
 
-48
+51
+
+Romont
 
 91
 
 –
 
-26
+43
+
+58
+
+83
+
+69
+
+58
+
+Estavayer-le-Lac
+
+Distances aller-retour en kilomètres entre les chefs-lieux des districts (art. 77 al. 2)
+
+ANNEXE 1
+
+Justice – R
+
+–
+
+91
+
+48
+
+120
+
+41
+
+102
+
+92
+
+Châtel-Saint-Denis
+
+130.11
+
+28
 
 130.11
 
@@ -1368,6 +1507,10 @@ en fonction de la valeur déterminante (art. 66)
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 0
 41 000
@@ -1424,12 +1567,7 @@ Augmentations
 22,92
 23,28
 23,64
-
-Fr.
-
-%
-
-27
+29
 
 130.11
 
@@ -1438,6 +1576,10 @@ Justice – R
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 67 000
 68 000
@@ -1502,12 +1644,7 @@ Augmentations
 34,08
 34,44
 34,80
-
-Fr.
-
-%
-
-28
+30
 
 130.11
 
@@ -1516,6 +1653,10 @@ Justice – R
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 98 000
 99 000
@@ -1580,12 +1721,7 @@ Augmentations
 45,24
 45,60
 45,96
-
-Fr.
-
-%
-
-29
+31
 
 130.11
 
@@ -1594,6 +1730,10 @@ Justice – R
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 129 000
 130 000
@@ -1658,12 +1798,7 @@ Augmentations
 65,13
 66,02
 66,91
-
-Fr.
-
-%
-
-30
+32
 
 130.11
 
@@ -1672,6 +1807,10 @@ Justice – R
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 240 000
 245 000
@@ -1736,12 +1875,7 @@ Augmentations
 92,72
 93,61
 94,50
-
-Fr.
-
-%
-
-31
+33
 
 130.11
 
@@ -1750,6 +1884,10 @@ Justice – R
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 395 000
 400 000
@@ -1814,12 +1952,7 @@ Augmentations
 120,31
 121,20
 122,09
-
-Fr.
-
-%
-
-32
+34
 
 130.11
 
@@ -1828,6 +1961,10 @@ Justice – R
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 550 000
 555 000
@@ -1892,12 +2029,7 @@ Augmentations
 147,90
 148,79
 150,00
-
-Fr.
-
-%
-
-33
+35
 
 130.11
 
@@ -1906,6 +2038,10 @@ Justice – R
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 800 000
 900 000
@@ -1970,12 +2106,7 @@ Augmentations
 271,42
 274,99
 278,56
-
-Fr.
-
-%
-
-34
+36
 
 130.11
 
@@ -1984,6 +2115,10 @@ Justice – R
 Sommes
 
 Augmentations
+
+Fr.
+
+%
 
 7 500 000
 8 000 000
@@ -2027,11 +2162,7 @@ Augmentations
 346,39
 350,00
 
-Fr.
-
-%
-
-35
+37
 
 Justice – R
 
@@ -2043,4 +2174,4 @@ Les actes réglementaires mentionnés à l’article 82 sont modifiés comme il
 suit :
 …
 
-36
+38
