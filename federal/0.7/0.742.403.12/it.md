@@ -4,8 +4,8 @@ sr: "0.742.403.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/485"
 title: "Convenzione relativa ai trasporti internazionali ferroviari nel tenore del Protocollo di modifica del 3 giugno 1999 (COTIF) (con prot. e appendici)"
 lang: "it"
-version: "2015-05-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150506/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150506-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/485/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-485-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 14 dicembre 20012
 Ratificato con strumenti depositati dalla Svizzera il 7 maggio 2002
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 6 maggio 2015)
+(Stato 1° luglio 2015)
 
 In applicazione degli articoli 6 e 19 paragrafo 2 della Convenzione relativa ai trasporti internazionali ferroviari3, firmata a Berna il 9 maggio 1980, di seguito denominata «COTIF 1980», la quinta Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali ferroviari (OTIF) si è tenuta a Vilnius dal
 26 maggio al 3 giugno 1999.
@@ -1246,94 +1246,13 @@ Art. 277
 Verifica dei conti
 
 § 1 Salvo diversa decisione dell’Assemblea generale, adottata in forza dell’articolo 14 paragrafo 2 lettera k), la verifica dei conti è effettuata dallo Stato di sede
-secondo le regole del presente articolo e, fatta salva ogni direttiva speciale del Comitato amministrativo, in conformità con il regolamento sulle finanze e la contabilità
-dell’Organizzazione (art. 15 par. 5 lett. e).
-§ 2 Il Revisore verifica i conti dell’Organizzazione, compresi tutti i fondi fiduciari e
-i conti speciali, nel modo che ritiene necessario, per assicurarsi:
-a)
-
-che gli stati finanziari siano conformi ai registri e alla contabilità dell’Organizzazione;
-
-b)
-
-che le operazioni finanziarie di cui le situazioni rendono conto sono state
-svolte in conformità alle regole e ai regolamenti, alle disposizioni budgetarie
-e alle altre direttive dell’Organizzazione;
-
-c)
-
-che i valori e il denaro contante depositati in banca o in cassa siano stati verificati mediante certificati ricevuti direttamente dai depositari o effettivamente calcolati;
-
-d)
-
-che i controlli interni, compresa la revisione interna dei conti, siano adeguati;
-
-e)
-
-che tutti gli elementi dell’attivo e del passivo, nonché tutte le eccedenze e i
-deficit siano stati contabilizzati secondo procedure che ritiene soddisfacenti.
-
-§ 3 Il Revisore ha libero accesso in qualsiasi momento a tutti i registri, atti, documenti contabili e altre informazioni di cui ritiene di aver bisogno.
-§ 4 Nel suo rapporto sulle operazioni finanziarie, il Revisore menziona:
-
-7
-
-a)
-
-la natura e la portata della revisione effettuata;
-
-b)
-
-gli elementi connessi alla completezza o all’esattezza dei conti, ivi compreso, se del caso:
-1. le informazioni necessarie per una corretta interpretazione e valutazione
-dei conti,
-2. ogni importo che avrebbe dovuto essere riscosso ma che non è stato
-incluso nei conti,
-
-Nuovo testo giusta la Dec. della Commissione di revisione del 10 dic. 2009, in vigore per
-la Svizzera dal 1° dic. 2010 (RU 2011 5075).
-
-21
-
-0.742.403.12
-3.
-4.
-5.
-
-Ferrovie
-
-ogni importo che è stato oggetto di un impegno di spesa regolare o condizionale, e che non è stato contabilizzato oppure non è stato preso in
-considerazione nelle situazioni finanziarie,
-le spese non comprovate da documenti giustificativi sufficienti,
-la tenuta di registri contabili in buona e debita forma; occorre rilevare i
-casi in cui la presentazione concreta delle situazioni finanziarie si
-discosta dai principi contabili generalmente riconosciuti e costantemente applicati;
-
-c)
-
-le altre questioni riguardo alle quali occorre richiamare l’attenzione del
-Comitato amministrativo, ad esempio:
-1. i casi di frode o di presunta frode,
-2. lo spreco, l’utilizzazione abusiva di fondi o di altri averi dell’Organizzazione (quand’anche i conti relativi all’operazione effettuata fossero in regola),
-3. le spese che rischiano di comportare ulteriori notevoli costi per l’Organizzazione,
-4. qualsiasi irregolarità, generale o particolare, del sistema di controllo
-delle entrate e delle uscite o delle forniture e del materiale,
-5. le spese non conformi agli intendimenti del Comitato amministrativo,
-tenendo conto dei bonifici debitamente autorizzati nell’ambito del bilancio preventivo,
-6. il superamento dei limiti dei crediti, in considerazione delle modifiche
-risultanti da bonifici debitamente autorizzati nell’ambito del bilancio
-preventivo,
-7. le spese non conformi alle autorizzazioni che le disciplinano;
-
-d)
-
-l’esattezza o l’inesattezza dei conti relativi alle forniture e al materiale, stabilita in base all’inventario e all’esame dei registri.
-
-Inoltre il rapporto può riferire di operazioni contabilizzate durante un precedente
-periodo budgetario e per le quali nuove informazioni sono state ottenute, o di operazioni da effettuarsi in un ulteriore periodo budgetario, riguardo alle quali appare
-opportuno informare in anticipo il Comitato amministrativo.
-§ 5 Il Revisore comunica al Comitato amministrativo e al Segretario generale gli
+secondo le regole del presente articolo e, fatta salva ogni direttiva speciale del Comitato amministrativo, in conformità con il regolamento concernente le finanze e la
+contabilità dell’Organizzazione (art. 15 par. 5 lett. e).
+§ 2 Il Revisore ha libero accesso in qualsiasi momento a tutti i registri, atti, documenti contabili e altre informazioni di cui ritiene di aver bisogno.
+§ 3 Il Revisore comunica al Comitato amministrativo e al Segretario generale gli
 accertamenti fatti durante la verifica. Egli può inoltre presentare qualsiasi osservazione che ritiene appropriata sul rapporto finanziario del Segretario generale.
+§ 4 Il mandato di verifica dei conti si basa sul regolamento concernente le finanze e
+la contabilità e sul mandato addizionale ad esso allegato.
 
 Titolo V: Arbitrato
 Art. 28
@@ -1343,12 +1262,6 @@ Competenza
 § 1 Le liti fra Stati membri derivanti dall’interpretazione o dall’applicazione della
 Convenzione, nonché le liti fra Stati membri e l’Organizzazione, derivanti dall’interpretazione o dall’applicazione del Protocollo sui privilegi e le immunità, possono
 essere sottoposte, a richiesta di una delle parti, ad un Tribunale arbitrale. Le parti
-22
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
 determinano liberamente la composizione del Tribunale arbitrale e la procedura
 arbitrale.
 § 2 Le altre liti derivanti dall’interpretazione o dall’applicazione della Convenzione
@@ -1358,6 +1271,17 @@ dei tribunali ordinari, possono, mediante accordo fra le parti interessate, esse
 sottoposte ad un Tribunale arbitrale. Gli articoli da 29 a 32 si applicano per la composizione del tribunale arbitrale e per la procedura arbitrale.
 § 3 Ciascun Stato può, quando presenta una richiesta di adesione alla Convenzione,
 riservarsi il diritto di non applicare, in tutto o in parte i paragrafi 1 e 2.
+7
+
+Nuovo testo giusta la Dec. della Commissione di revisione del 26 giu. 2014, in vigore per
+la Svizzera dal 1° lug. 2015 (RU 2015 2131).
+
+21
+
+0.742.403.12
+
+Ferrovie
+
 § 4 Lo Stato che ha formulato una riserva in virtù del paragrafo 3 può rinunciarvi in
 qualsiasi momento, informandone il depositario. Tale rinuncia ha effetto un mese
 dopo la data in cui il depositario ne informa gli Stati membri.
@@ -1397,13 +1321,7 @@ riguardo alla designazione dell’arbitro unico, o fra gli arbitri selezionati s
 § 3 L’arbitro unico, il terzo o il quinto arbitro devono essere di nazionalità diversa
 da quella delle parti, a meno che queste ultime non abbiano la stessa nazionalità.
 § 4 L’intervento nella controversia di una parte terza non ha effetti sulla composizione del tribunale arbitrale.
-
-23
-
-0.742.403.12
 Art. 31
-
-Ferrovie
 
 Procedura. Spese
 
@@ -1413,8 +1331,18 @@ a) istruisce e giudica le cause in base agli elementi forniti dalle parti, senza
 b) non può accordare di più o altro rispetto a quanto richiesto nelle conclusioni
 del richiedente, né meno di quanto il convenuto abbia riconosciuto come
 dovuto;
-c) la sentenza arbitrale debitamente motivata è redatta dal tribunale arbitrale e
+
+22
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
+
+c)
+
+la sentenza arbitrale debitamente motivata è redatta dal tribunale arbitrale e
 notificata alle parti dal Segretario generale;
+
 d)
 
 salvo disposizione contraria di diritto imperativo del luogo dove risiede il
@@ -1449,13 +1377,6 @@ proposta presenta un carattere di stretta connessione con una o più disposizion
 Appendici della Convenzione. In questo caso, come anche nei casi di cui ai paragrafi
 da 4 a 6 seconde frasi, l’Assemblea generale è ugualmente legittimata a decidere
 sulla modifica di questa o di queste disposizioni delle Appendici.
-
-24
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
 § 4 Con riserva delle decisioni dell’Assemblea generale adottate secondo il paragrafo 3 prima frase, la Commissione di revisione decide sulle proposte volte a modificare:
 a)
 
@@ -1472,6 +1393,11 @@ le Regole uniformi CIM, ad eccezione degli articoli 1, 5, 6 paragrafi 1 e 2,
 degli articoli 8, 12, 13 paragrafo 2, degli articoli 14, 15 paragrafi 2 e 3,
 dell’articolo 19 paragrafi 6 e 7, nonché degli articoli 23 a 27, 30 a 33, 36 a
 41 e 44 a 48;
+23
+
+0.742.403.12
+
+Ferrovie
 
 d)
 
@@ -1515,18 +1441,19 @@ dell’entrata in vigore di tali modifiche, hanno dichiarato di non approvarle.
 § 3 Le modifiche delle Appendici della Convenzione decise dall’Assemblea generale entrano in vigore dodici mesi dopo la loro approvazione da parte della metà degli
 Stati che non hanno reso una dichiarazione conformemente all’articolo 42 paragrafo 1 prima frase per tutti gli Stati membri ad eccezione di quelli che, prima
 dell’entrata in vigore di tali modifiche, abbiano dichiarato di non approvarle e di
-25
-
-0.742.403.12
-
-Ferrovie
-
 quelli che abbiano reso una dichiarazione conformemente all’articolo 42 paragrafo 1
 prima frase.
 § 4 Gli Stati membri inviano al Segretario generale le loro notifiche relative all’approvazione delle modifiche della Convenzione decise dall’Assemblea generale
 nonché le loro dichiarazioni di non approvazione di tali modifiche. Il Segretario
 generale ne informa gli altri Stati membri.
 § 5 Il termine di cui ai paragrafi 2 e 3 decorre dal giorno in cui il Segretario generale ha notificato che le condizioni per l’entrata in vigore delle modifiche sono soddisfatte.
+
+24
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
+
 § 6 L’Assemblea generale può specificare, al momento dell’adozione di una modifica, che la portata di quest’ultima è tale che ogni Stato membro il quale abbia reso
 la dichiarazione di cui al paragrafo 2 o al paragrafo 3 e non abbia approvato la
 modifica entro diciotto mesi dalla sua entrata in vigore cesserà, alla scadenza di
@@ -1560,12 +1487,6 @@ membri.
 § 4 Gli Stati membri possono formulare un’obiezione nei quattro mesi successivi
 alla data di notifica di cui al paragrafo 3. In caso di obiezione espressa da un quarto
 degli Stati membri, la modifica non entra in vigore. Per gli Stati membri che hanno
-26
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
 espresso un’obiezione contro una decisione nei termini stabiliti, l’applicazione
 dell’Appendice in oggetto è integralmente sospesa per quanto riguarda il traffico con
 e tra gli Stati membri, a decorrere dal momento in cui le decisioni hanno effetto.
@@ -1576,6 +1497,12 @@ le decisioni hanno effetto; lo stesso si applica in caso di obiezione parziale.
 § 5 Il Segretario generale informa gli Stati membri circa le sospensioni di cui al
 paragrafo 4; le sospensioni sono revocate allo scadere di un mese dal giorno in cui il
 Segretario generale ha notificato agli altri Stati membri il ritiro dell’obiezione.
+25
+
+0.742.403.12
+
+Ferrovie
+
 § 6 Per determinare il numero di obiezioni previste ai paragrafi 2 e 4, non sono
 considerati gli Stati membri i quali:
 a)
@@ -1616,16 +1543,6 @@ depositario la comunica agli Stati membri.
 paragrafo 2, salvo opposizione formulata presso il depositario da cinque Stati membri. Il depositario ne dà avviso senza indugio allo Stato richiedente nonché agli Stati
 membri. L’adesione ha effetto il primo giorno del terzo mese successivo a tale
 avviso.
-8
-
-RS 0.111
-
-27
-
-0.742.403.12
-
-Ferrovie
-
 § 4 In caso di opposizione di almeno cinque Stati membri nel termine previsto al
 paragrafo 3, la richiesta di adesione è sottoposta all’Assemblea generale che decide
 al riguardo.
@@ -1637,6 +1554,16 @@ Art. 38
 Adesione di organizzazioni regionali d’integrazione economica
 
 § 1 L’adesione alla Convenzione è aperta alle organizzazioni regionali d’integrazione economica aventi competenza di adottare la propria legislazione, obbligatoria
+8
+
+26
+
+RS 0.111
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
+
 per i propri membri, nelle materie coperte da detta Convenzione e di cui uno o più
 Stati membri siano membri. Le condizioni per tale adesione sono definite in un
 accordo stipulato fra l’Organizzazione e l’organizzazione regionale.
@@ -1669,13 +1596,6 @@ Sospensione della qualità di membro
 § 1 Uno Stato membro può chiedere, senza denunciare la Convenzione, una sospensione della sua qualità di membro dell’Organizzazione, quando, per ragioni non
 imputabili a detto Stato membro, nessun traffico internazionale ferroviario è più
 effettuato sul suo territorio.
-
-28
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
 § 2 Il Comitato amministrativo decide in merito ad una domanda di sospensione
 della qualità di membro. La domanda deve essere inviata al Segretario generale fino
 a tre mesi prima di una sessione del Comitato.
@@ -1685,6 +1605,13 @@ la decisione del Comitato amministrativo. La sospensione della qualità di membr
 ha fine quando lo Stato membro notifica la ripresa del traffico internazionale ferroviario sul suo territorio. Il Segretario generale lo notifica senza indugio agli altri
 Stati membri.
 § 4 La sospensione della qualità di membro comporta:
+
+27
+
+0.742.403.12
+
+Ferrovie
+
 a)
 
 l’esonero dello Stato membro dal suo obbligo di contribuire al finanziamento delle spese dell’Organizzazione;
@@ -1727,12 +1654,7 @@ agli Stati membri che siano stati ininterrottamente membri dell’Organizzazione
 ultimi cinque anni civili precedenti a quello della decisione in virtù del paragrafo 1,
 in proporzione al tasso medio di percentuale con cui hanno contribuito alle spese
 dell’Organizzazione in questi cinque anni.
-29
-
-0.742.403.12
 Art. 44
-
-Ferrovie
 
 Disposizione transitoria
 
@@ -1740,7 +1662,14 @@ Nei casi previsti negli articoli 34 paragrafo 7, 35 paragrafo 4, 41 paragrafo 1 
 diritto in vigore al momento della conclusione dei contratti sottoposti alle Regole
 uniformi CIV, alle Regole uniformi CIM, alle Regole Uniformi CUV o alle Regole
 uniformi CUI rimane applicabile ai contratti esistenti.
+
+28
+
+Mod. della COTIF. Prot. 1999
+
 Art. 45
+
+0.742.403.12
 
 Testi della Convenzione
 
@@ -1750,11 +1679,11 @@ traduzioni ufficiali della Convenzione in altre lingue, a condizione che una di 
 lingue sia lingua ufficiale sul territorio di almeno due Stati membri. Tali traduzioni
 sono elaborate in collaborazione con i servizi competenti degli Stati membri interessati.
 
-30
-
-Mod. della COTIF. Prot. 1999
+29
 
 0.742.403.12
+
+Ferrovie
 
 Protocollo
 sui privilegi e le immunità dell’Organizzazione
@@ -1811,11 +1740,11 @@ tasse o diritti, sono adottate appropriate disposizioni dagli Stati membri, quan
 sia possibile, per l’esonero dalle tasse o diritti di tale natura o per il rimborso del loro
 importo.
 § 2 Nessun esonero è accordato per quanto riguarda le imposte e le tasse che costituiscono una semplice remunerazione di servizi resi.
-31
+30
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 3 I beni acquistati in conformità al paragrafo 1 non possono essere venduti, né
 ceduti o utilizzati diversamente dalle condizioni stabilite dallo Stato membro che ha
@@ -1857,9 +1786,6 @@ Privilegi ed immunità dei rappresentanti degli Stati
 
 I rappresentanti degli Stati membri godono, nell’esercizio delle proprie funzioni e
 per la durata dei loro viaggi di servizio, dei seguenti privilegi ed immunità nel territorio di ogni Stato membro:
-
-32
-
 a)
 
 immunità di giurisdizione, anche dopo la fine della loro missione, per gli
@@ -1873,10 +1799,11 @@ b)
 
 immunità di arresto e di detenzione preventiva, salvo il caso di reato
 flagrante;
-
-Mod. della COTIF. Prot. 1999
+31
 
 0.742.403.12
+
+Ferrovie
 
 c)
 
@@ -1903,6 +1830,9 @@ Privilegi ed immunità dei dipendenti dell’Organizzazione
 
 I funzionari dell’Organizzazione godono, nell’esercizio delle proprie funzioni, dei
 seguenti privilegi ed immunità sul territorio di ogni Stato membro:
+
+32
+
 a)
 
 immunità di giurisdizione per le attività, compresi le parole e gli scritti,
@@ -1941,12 +1871,11 @@ in periodo di crisi internazionali, le stesse agevolazioni di rimpatrio per loro
 stessi e per i loro familiari conviventi di quelle generalmente accordate ai
 funzionari delle organizzazioni internazionali.
 
-33
+Mod. della COTIF. Prot. 1999
 
-0.742.403.12
 Art. 10
 
-Ferrovie
+0.742.403.12
 
 Privilegi ed immunità degli esperti
 
@@ -2010,11 +1939,11 @@ pubblica sicurezza.
 Stati membri, allo scopo di facilitare una buona amministrazione della giustizia, e di
 garantire il rispetto delle leggi e delle norme degli Stati membri interessati, e di
 
-34
-
-Mod. della COTIF. Prot. 1999
+33
 
 0.742.403.12
+
+Ferrovie
 
 impedire qualsiasi abuso cui potrebbero dar luogo i privilegi e le immunità previsti
 nel presente Protocollo.
@@ -2043,11 +1972,11 @@ Accordi complementari
 L’Organizzazione può concludere con uno o più Stati membri accordi complementari per l’applicazione del presente Protocollo per quanto riguarda detto o detti Stati
 membri, nonché altri accordi per assicurare il buon funzionamento dell’Organizzazione.
 
-35
+34
 
 0.742.403.12
 
-Ferrovie
+Mod. della COTIF. Prot. 1999
 
 Appendice A alla Convenzione COTIF
 
@@ -2084,11 +2013,11 @@ ferroviario diretto di viaggiatori di natura comparabile alle presenti Regole un
 può, quando presenti una domanda di adesione alla Convenzione, dichiarare che
 applicherà tali Regole uniformi ai soli trasporti effettuati su una parte dell’infrastruttura ferroviaria ubicata sul suo territorio. Questa parte dell’infrastruttura ferroviaria deve essere definita con precisione ed essere collegata all’infrastruttura ferro-
 
-36
-
-Mod. della COTIF. Prot. 1999
+35
 
 0.742.403.12
+
+Ferrovie
 
 viaria di uno Stato membro. Quando uno Stato ha reso la dichiarazione sopra menzionata, dette Regole uniformi si applicano solo a condizione che:
 a)
@@ -2121,6 +2050,9 @@ Art. 3
 Definizioni
 
 Ai fini delle presenti Regole uniformi, il termine:
+
+36
+
 a)
 
 «trasportatore» indica il trasportatore contrattuale con il quale il viaggiatore
@@ -2145,12 +2077,11 @@ d)
 «veicolo» indica un veicolo automobilistico o un rimorchio trasportati in
 occasione di un trasporto di viaggiatori.
 
-37
+Mod. della COTIF. Prot. 1999
 
-0.742.403.12
 Art. 4
 
-Ferrovie
+0.742.403.12
 
 Deroghe
 
@@ -2193,11 +2124,11 @@ Titolo di trasporto
 titoli di trasporto nonché la lingua ed i caratteri in cui devono essere stampati e
 compilati.
 § 2 Devono almeno essere iscritti sul titolo di trasporto:
-38
-
-Mod. della COTIF. Prot. 1999
+37
 
 0.742.403.12
+
+Ferrovie
 
 a)
 
@@ -2264,12 +2195,13 @@ disturbano in modo intollerabile gli altri viaggiatori,
 e che queste persone non hanno diritto al rimborso né del prezzo del trasporto, né del
 prezzo che hanno pagato per il trasporto dei loro bagagli.
 
-39
+38
 
-0.742.403.12
+Mod. della COTIF. Prot. 1999
+
 Art. 10
 
-Ferrovie
+0.742.403.12
 
 Adempimento di formalità amministrative
 
@@ -2314,13 +2246,12 @@ testimoni indipendenti.
 § 2 Qualora sia constatato che le condizioni di trasporto non sono state rispettate, il
 trasportatore può esigere dal viaggiatore il pagamento delle spese per la verifica.
 
-40
-
-Mod. della COTIF. Prot. 1999
-
-Art. 14
+39
 
 0.742.403.12
+Art. 14
+
+Ferrovie
 
 Adempimento di formalità amministrative
 
@@ -2359,6 +2290,9 @@ Scontrino bagagli
 § 1 Le Condizioni generali di trasporto stabiliscono la forma ed il contenuto dello
 scontrino bagagli, nonché la lingua ed i caratteri in cui deve essere stampato e compilato. L’articolo 7 paragrafo 5 si applica per analogia.
 § 2 Devono essere almeno iscritti nello scontrino bagagli:
+
+40
+
 a)
 
 il trasportatore o i trasportatori;
@@ -2372,11 +2306,10 @@ c)
 ogni altra indicazione necessaria per provare gli obblighi contrattuali relativi
 all’inoltro dei bagagli e che consentano al viaggiatore di far valere i diritti
 risultanti dal contratto di trasporto.
-41
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 3 Il viaggiatore deve accertarsi, quando riceve lo scontrino bagagli, che
 quest’ultimo sia stato emesso secondo le sue indicazioni.
@@ -2430,11 +2363,11 @@ Riconsegna
 e, se del caso, dietro pagamento delle spese che gravano sulla spedizione. Il trasportatore ha il diritto, senza tuttavia esservi tenuto, di accertare se il possessore dello
 scontrino ha titolo ad ottenere la riconsegna.
 
-42
-
-Mod. della COTIF. Prot. 1999
+41
 
 0.742.403.12
+
+Ferrovie
 
 § 2 Sono assimilati alla riconsegna al possessore dello scontrino bagagli, se conformi alle prescrizioni in vigore nel luogo di destinazione:
 a)
@@ -2483,11 +2416,11 @@ nonché la lingua ed i caratteri in cui deve essere stampato e compilato. L’ar
 paragrafo 5 si applica per analogia.
 § 3 Devono almeno essere iscritti sul bollettino di trasporto:
 
-43
+42
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 a)
 
@@ -2547,11 +2480,11 @@ trasportatore non è interamente sollevato dalla responsabilità in conformità 
 senza pregiudizio di un suo eventuale regresso contro terzi.
 § 4 Le presenti Regole uniformi non si applicano alla responsabilità che può ricadere sul trasportatore per i casi non previsti al paragrafo 1.
 
-44
-
-Mod. della COTIF. Prot. 1999
+43
 
 0.742.403.12
+
+Ferrovie
 
 § 5 Quando un trasporto oggetto di un unico contratto di trasporto è effettuato da
 trasportatori successivi, la responsabilità in caso di morte e di lesioni dei viaggiatori
@@ -2609,11 +2542,11 @@ tale forma allorché il viaggiatore leso o gli aventi diritto di cui all’artic
 § 2 L’ammontare del risarcimento da corrispondere in base a quanto disposto nel
 paragrafo 1 è determinato in base al diritto nazionale. Tuttavia, per l’applicazione delle
 presenti Regole uniformi, è fissato un limite massimo di 175 000 unità di conto in
-45
+44
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 capitale o in rendita annuale corrispondente a tale capitale per ciascun viaggiatore, nel
 caso in cui il diritto nazionale preveda un limite massimo di ammontare inferiore.
@@ -2646,9 +2579,6 @@ ragionevoli per avvisare le persone che attendono il viaggiatore.
 § 2 Il trasportatore è esonerato da questa responsabilità quando la soppressione, il
 ritardo o la mancanza di una corrispondenza sono imputabili ad una delle seguenti
 cause:
-
-46
-
 a)
 
 circostanze esterne all’esercizio ferroviario che il trasportatore, malgrado la
@@ -2667,9 +2597,11 @@ alle cui conseguenze non poteva ovviare; un’altra impresa che utilizzi la
 stessa infrastruttura ferroviaria non è considerata parte terza; il diritto di
 regresso rimane impregiudicato.
 
-Mod. della COTIF. Prot. 1999
+45
 
 0.742.403.12
+
+Ferrovie
 
 § 3 Il diritto nazionale determina se, ed in quale misura, il trasportatore deve corrispondere un risarcimento per danni diversi da quelli previsti al paragrafo 1. Questa
 disposizione non pregiudica l’articolo 44.
@@ -2717,11 +2649,11 @@ trasportatore fino alla riconsegna, nonché del ritardo nella riconsegna.
 ritardo nella riconsegna sono stati causati da colpa del viaggiatore, da un ordine di
 quest’ultimo non determinato da colpa del trasportatore, da un vizio proprio dei
 bagagli o da circostanze che il trasportatore non poteva evitare e alle cui conseguenze non poteva ovviare.
-47
+46
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 3 Il trasportatore è esonerato da tale responsabilità nella misura in cui la perdita o
 l’avaria derivino da rischi particolari inerenti a una o più delle seguenti cause:
@@ -2776,11 +2708,11 @@ trasportatore sostituto che non l’ha accettata espressamente e per iscritto. A
 non abbia accettato il trasportatore sostituto questa particolare convenzione, il trasportatore resta comunque vincolato dagli obblighi o dalle rinunce che ne risultano.
 § 4 Quando e nella misura in cui il trasportatore ed il trasportatore sostituto sono
 responsabili, la loro responsabilità è solidale.
-48
-
-Mod. della COTIF. Prot. 1999
+47
 
 0.742.403.12
+
+Ferrovie
 
 § 5 L’ammontare totale dell’indennità dovuta da parte del trasportatore, del trasportatore sostituto nonché dai loro agenti e dalle altre persone di cui essi si avvalgono
 per l’esecuzione del trasporto non supera i limiti previsti nelle presenti Regole
@@ -2829,12 +2761,13 @@ sono determinate nelle Condizioni generali di trasporto.
 altre somme spese in relazione al trasporto del collo perso, nonché i diritti doganali
 ed il dazio di consumo già pagati.
 
-49
+48
 
-0.742.403.12
+Mod. della COTIF. Prot. 1999
+
 Art. 42
 
-Ferrovie
+0.742.403.12
 
 Indennità in caso di avaria
 
@@ -2889,11 +2822,11 @@ Indennità in caso di ritardo
 nella riconsegna di un veicolo, il trasportatore deve pagare, se l’avente diritto prova
 che un danno ne è derivato, un’indennità il cui ammontare non supera il prezzo del
 trasporto.
-50
-
-Mod. della COTIF. Prot. 1999
+49
 
 0.742.403.12
+
+Ferrovie
 
 § 2 Se l’avente diritto rinuncia al contratto di trasporto, in caso di ritardo nel carico
 per una causa imputabile al trasportatore viene rimborsato il prezzo del trasporto
@@ -2941,11 +2874,11 @@ Conversione ed interessi
 unità monetarie straniere, quest’ultima deve essere effettuata secondo il corso in
 vigore nel giorno e nel luogo di pagamento dell’indennità.
 
-51
+50
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 2 L’avente diritto può richiedere gli interessi sull’indennità, calcolati in ragione
 del cinque per cento l’anno, a decorrere dal giorno del reclamo previsto all’articolo 55 oppure, se non è vi stato reclamo, dal giorno dell’atto di citazione.
@@ -2983,11 +2916,11 @@ responsabilità a qualsiasi titolo svolta non può essere esercitata contro il t
 § 2 Ciò vale anche per ogni azione esercitata contro gli agenti e le altre persone di
 cui il trasportatore risponde ai sensi dell’articolo 51.
 
-52
-
-Mod. della COTIF. Prot. 1999
+51
 
 0.742.403.12
+
+Ferrovie
 
 Titolo V: Responsabilità del viaggiatore
 Art. 53
@@ -3037,11 +2970,11 @@ Reclami
 quale può essere intentata l’azione giudiziaria. Nel caso di un trasporto oggetto di un
 contratto unico ed effettuato da trasportatori successivi, i reclami possono ugualmente essere indirizzati al primo o all’ultimo trasportatore, nonché al trasportatore che
 
-53
+52
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 ha nello Stato di domicilio o di residenza abituale del viaggiatore la sua sede principale o la succursale o l’ufficio che ha concluso il contratto di trasporto.
 § 2 Gli altri reclami relativi al contratto di trasporto devono essere indirizzati per
@@ -3080,11 +3013,11 @@ Foro competente
 intentate dinanzi alle giurisdizioni degli Stati membri designate di comune accordo
 dalle parti o dinanzi alla giurisdizione dello Stato membro sul cui territorio il convenuto ha il suo domicilio o la sua residenza abituale, la sua sede principale o la succursale o l’ufficio che ha concluso il contratto di trasporto. Non possono essere adite
 altre giurisdizioni.
-54
-
-Mod. della COTIF. Prot. 1999
+53
 
 0.742.403.12
+
+Ferrovie
 
 § 2 Quando un’azione fondata sulle presenti Regole uniformi è pendente dinanzi ad
 una giurisdizione competente ai sensi del paragrafo 1, o quando in questa controversia una sentenza è stata pronunciata da detta giurisdizione, nessuna nuova azione
@@ -3129,6 +3062,9 @@ Estinzione dell’azione originata dal trasporto bagagli
 contro il trasportatore originata dal contratto di trasporto in caso di perdita parziale,
 di avaria o di ritardo nella riconsegna.
 § 2 L’azione tuttavia non si estingue:
+
+54
+
 a)
 
 in caso di perdita parziale o di avaria, se:
@@ -3144,11 +3080,9 @@ dei bagagli,
 2. fornisca inoltre la prova che il danno si è verificato tra la presa in carico
 da parte del trasportatore e la riconsegna;
 
-55
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 c)
 
@@ -3210,11 +3144,11 @@ prescrizione.
 § 6 Per il rimanente, la sospensione e l’interruzione della prescrizione sono regolate
 dal diritto nazionale.
 
-56
-
-Mod. della COTIF. Prot. 1999
+55
 
 0.742.403.12
+
+Ferrovie
 
 Titolo VII: Rapporti dei trasportatori fra loro
 Art. 61
@@ -3265,11 +3199,11 @@ perdere il suo diritto di regresso contro quelli che non ha citato.
 § 3 Il giudice deve decidere con un’unica sentenza su tutte le azioni di regresso di
 cui è investito.
 
-57
+56
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 4 Il trasportatore che desidera far valere il suo diritto di regresso può investire le
 giurisdizioni dello Stato sul cui territorio uno dei trasportatori partecipanti al trasporto ha la sede principale o la succursale o l’ufficio che ha concluso il contratto di
@@ -3285,11 +3219,11 @@ Accordi relativi al regresso
 
 I trasportatori sono liberi di concordare fra loro disposizioni in deroga agli articoli 61 e 62.
 
-58
+57
 
 0.742.403.12
 
-Mod. della COTIF. Prot. 1999
+Ferrovie
 
 Appendice B alla Convenzione COTIF
 
@@ -3325,14 +3259,14 @@ gestita da uno o più gestori d’infrastrutture dipendenti da uno solo di quest
 ferroviario diretto di merci di natura comparabile alle presenti Regole uniformi può,
 quando presenta una domanda di adesione alla Convenzione, dichiarare che appli9
 
+58
+
 Nuovo testo giusta la Dec. della Commissione di revisione del 10 dic. 2009, in vigore per
 la Svizzera dal 1° dic. 2010 (RU 2011 5075).
 
-59
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 cherà tali Regole uniformi ai soli trasporti effettuati su una parte dell’infrastruttura
 ferroviaria ubicata sul suo territorio. Questa parte dell’infrastruttura ferroviaria deve
@@ -3393,11 +3327,11 @@ Art. 4
 
 Deroghe
 
-§ 1 Gli Stati membri possono concludere accordi che prevedono deroghe alle presenti Regole uniformi per i trasporti effettuati esclusivamente fra due stazioni ferro60
-
-Mod. della COTIF. Prot. 1999
+§ 1 Gli Stati membri possono concludere accordi che prevedono deroghe alle presenti Regole uniformi per i trasporti effettuati esclusivamente fra due stazioni ferro59
 
 0.742.403.12
+
+Ferrovie
 
 viarie situate da una parte e dall’altra della frontiera quando non vi sia un’altra
 stazione intermedia.
@@ -3439,11 +3373,11 @@ fra lo speditore e il trasportatore, una stessa lettera di vettura può riguarda
 § 7 In caso di trasporto che attraversa il territorio doganale della Comunità europea
 o il territorio sul quale è applicata la procedura di transito comune, ciascuna spedizione deve essere accompagnata da una lettera di vettura che corrisponda ai requisiti
 dell’articolo 7.
-61
+60
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 8 Le associazioni internazionali dei trasportatori stabiliscono i modelli uniformi di
 lettera di vettura, di comune accordo con le associazioni internazionali della clientela e gli organismi competenti in materia doganale negli Stati membri, nonché con
@@ -3514,9 +3448,6 @@ altre caratteristiche necessarie per la loro identificazione;
 
 m) la massa lorda della merce o la quantità della merce espressa sotto altre
 forme;
-
-62
-
 n)
 
 l’enumerazione dettagliata dei documenti richiesti dalle autorità doganali o
@@ -3529,9 +3460,11 @@ o)
 le spese inerenti al trasporto (prezzo del trasporto, spese accessorie, diritti
 doganali e altre spese che possono intervenire dalla stipula del contratto fino
 
-Mod. della COTIF. Prot. 1999
+61
 
 0.742.403.12
+
+Ferrovie
 
 alla riconsegna), nella misura in cui debbono essere pagate dal destinatario,
 o ogni altra indicazione che le spese sono a carico del destinatario;
@@ -3606,11 +3539,11 @@ Se lo speditore ha omesso le iscrizioni prescritte dal RID, il trasportatore pu�
 qualsiasi momento, a seconda delle circostanze, scaricare o distruggere la merce o
 renderla innocua senza che vi sia diritto a indennizzo, a meno che non fosse a cono-
 
-63
+62
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 scenza del carattere pericoloso della merce al momento della sua assunzione in
 carico.
@@ -3654,11 +3587,11 @@ trasportatore.
 § 2 Quando il trasportatore ha effettuato il carico, la lettera di vettura fa fede, fino a
 prova contraria, dello stato della merce e del suo imballaggio indicato nella lettera di
 vettura oppure, in mancanza di tali indicazioni, delle buone condizioni apparenti al
-64
-
-Mod. della COTIF. Prot. 1999
+63
 
 0.742.403.12
+
+Ferrovie
 
 momento dell’assunzione in carico da parte del trasportatore, nonché dell’esattezza
 delle dichiarazioni della lettera di vettura riguardanti il numero di colli, le loro
@@ -3706,11 +3639,11 @@ per tutti i danni eventualmente risultanti dall’assenza, dall’insufficienza 
 gli sono stati affidati, a meno che la perdita o il danno causato dall’utilizzazione
 irregolare di questi documenti siano stati causati da circostanze che il trasportatore
 non poteva evitare o alle cui conseguenze non era in grado di ovviare. In ogni caso
-65
+64
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 l’eventuale indennità non dovrà superare quella prevista in caso di perdita della
 merce.
@@ -3755,11 +3688,11 @@ Termini di resa
 accordo, questo termine non può essere superiore a quello risultante dai paragrafi
 da 2 a 4.
 
-66
-
-Mod. della COTIF. Prot. 1999
+65
 
 0.742.403.12
+
+Ferrovie
 
 § 2 Fatti salvi i paragrafi 3 e 4, i termini massimi di consegna sono i seguenti:
 a)
@@ -3823,11 +3756,11 @@ presso un commissionario-speditore o in un deposito pubblico.
 trasportatore di consegnargli la lettera di vettura e la merce. Se è accertata la perdita
 della merce o se la merce, alla scadenza del termine previsto all’articolo 29 paragrafo 1, non è pervenuta, il destinatario può far valere in proprio, contro il trasportatore,
 i diritti risultanti in suo favore dal contratto di trasporto.
-67
+66
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 4 L’avente diritto può rifiutare l’accettazione della merce anche dopo il ricevimento della lettera di vettura e il pagamento dei crediti risultanti dal contratto di
 trasporto, finché non si sia provveduto alle verifiche da lui richieste per la constatazione di un danno addotto.
@@ -3882,9 +3815,6 @@ questo momento, il trasportatore deve conformarsi agli ordini e alle istruzioni 
 la lettera di vettura è compilata, salvo se diversamente stabilito in questa lettera dallo
 speditore.
 § 4 Il diritto del destinatario di modificare il contratto di trasporto si estingue quando:
-
-68
-
 a)
 
 ha ritirato la lettera di vettura;
@@ -3897,11 +3827,12 @@ c)
 
 ha fatto valere i suoi diritti in conformità all’articolo 17 paragrafo 3;
 
-Mod. della COTIF. Prot. 1999
-
-d)
+67
 
 0.742.403.12
+d)
+
+Ferrovie
 
 ha prescritto, conformemente al paragrafo 5, di consegnare la merce a terzi e
 questi ultimi hanno fatto valere i loro diritti conformemente all’articolo 17
@@ -3946,12 +3877,13 @@ cui dispone.
 ottenere istruzioni in tempo utile, deve prendere le misure che a lui sembrano le più
 favorevoli agli interessi della persona che ha diritto di disporre della merce.
 
-69
+68
 
-0.742.403.12
+Mod. della COTIF. Prot. 1999
+
 Art. 21
 
-Ferrovie
+0.742.403.12
 
 Impedimenti alla riconsegna
 
@@ -4002,11 +3934,11 @@ entro un termine ragionevole, non abbia ricevuto dall’avente diritto istruzion
 sulla merce, devono essere messi a disposizione dell’avente diritto. Se i proventi
 sono inferiori a queste spese, lo speditore deve pagare la differenza.
 
-70
-
-Mod. della COTIF. Prot. 1999
+69
 
 0.742.403.12
+
+Ferrovie
 
 § 5 Il modo di procedere in caso di vendita è determinato dalle leggi e dalle prescrizioni in vigore nel luogo dove si trova la merce o dalle usanze del luogo.
 § 6 Se in caso d’impedimento al trasporto o alla riconsegna, lo speditore non dà
@@ -4032,6 +3964,9 @@ circostanze che il trasportatore non poteva evitare e alle cui conseguenze non p
 ovviare.
 § 3 Il trasportatore è esonerato da questa responsabilità nella misura in cui la perdita
 o l’avaria derivino da particolari rischi inerenti a uno o più dei seguenti fatti:
+
+70
+
 a)
 
 trasporto effettuato in carro scoperto in base alle Condizioni generali di trasporto, o quando ciò sia stato espressamente concordato e iscritto nella lettera di vettura; fatti salvi i danni subiti dalle merci a causa d’influenze atmosferiche, le merci caricate in unità di trasporto intermodale e in veicoli
@@ -4059,11 +3994,10 @@ totale o parziale o all’avaria, specialmente per rottura, ruggine, deteriorame
 e)
 
 designazione o numerazione irregolare, inesatta o incompleta di colli;
-71
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 f)
 
@@ -4117,11 +4051,11 @@ Trasportatore sostituto
 § 1 Quando il trasportatore ha affidato, in tutto o in parte, l’esecuzione del trasporto
 a un trasportatore sostituto, che sia o meno nell’esercizio di una facoltà che gli è
 stata riconosciuta nel contratto di trasporto, il trasportatore resta comunque responsabile della totalità del trasporto.
-72
-
-Mod. della COTIF. Prot. 1999
+71
 
 0.742.403.12
+
+Ferrovie
 
 § 2 Tutte le disposizioni delle presenti Regole uniformi che disciplinano la responsabilità del trasportatore si applicano altresì alla responsabilità del trasportatore
 sostituto per il trasporto effettuato a sua cura. Gli articoli 36 e 41 si applicano quando un’azione legale è intentata contro gli agenti e tutte le altre persone di cui il
@@ -4165,11 +4099,11 @@ la merce quando questa non sia stata consegnata o tenuta a sua disposizione nei
 § 2 L’avente diritto, nel ricevere il pagamento dell’indennità per la merce perduta,
 può chiedere per scritto di essere avvisato senza indugio nel caso in cui la merce sia
 
-73
+72
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 ritrovata entro l’anno successivo al pagamento dell’indennità. Il trasportatore dà atto
 per scritto di tale richiesta.
@@ -4219,11 +4153,11 @@ b)
 quando sia provato, date le circostanze di fatto, che la perdita non derivi da cause
 che giustificano la tolleranza.
 
-74
-
-Mod. della COTIF. Prot. 1999
+73
 
 0.742.403.12
+
+Ferrovie
 
 § 3 Nel caso in cui più colli sono trasportati con una sola lettera di vettura, lo sfrido
 è calcolato per ciascun collo quando la sua massa alla partenza sia indicata separatamente sulla lettera di vettura o possa essere accertata in altro modo.
@@ -4270,11 +4204,11 @@ all’articolo 32.
 agli articoli 30 e 32 dà luogo al pagamento di un’indennità superiore a quella dovuta
 in caso di perdita totale della merce.
 
-75
+74
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 6 Se, in conformità all’articolo 16 paragrafo 1, il termine di resa è fissato
 mediante accordo, quest’ultimo può prevedere modalità d’indennizzo diverse da
@@ -4325,11 +4259,11 @@ Responsabilità nel traffico ferroviario-marittimo
 § 1 Nei trasporti ferroviari-marittimi effettuati sulle linee marittime di cui all’articolo 24 paragrafo 1 della Convenzione, ciascuno Stato membro può, chiedendo che
 sia riportata un’opportuna indicazione nella lista delle linee sottoposte alle presenti
 
-76
-
-Mod. della COTIF. Prot. 1999
+75
 
 0.742.403.12
+
+Ferrovie
 
 Regole uniformi, aggiungere a quelle previste all’articolo 23 l’insieme delle seguenti
 cause d’esonero:
@@ -4384,12 +4318,13 @@ Il trasportatore è responsabile dei suoi agenti e delle altre persone dei cui s
 avvale per l’esecuzione del trasporto, quando questi agenti o queste altre persone
 agiscono nell’esercizio delle loro funzioni. I gestori dell’infrastruttura ferroviaria su
 cui il trasporto è effettuato sono considerati come persone dei cui servizi il trasportatore si avvale per l’esecuzione del trasporto.
-77
+76
 
-0.742.403.12
+Mod. della COTIF. Prot. 1999
+
 Art. 41
 
-Ferrovie
+0.742.403.12
 
 Altre azioni
 
@@ -4433,13 +4368,12 @@ caso debitamente rese conformi, se il trasportatore lo richiede.
 § 6 All’atto della liquidazione del reclamo, il trasportatore può esigere la presentazione in originale della lettera di vettura, del duplicato o dello scontrino di rimborso,
 per annotarvi l’avvenuta liquidazione.
 
-78
-
-Mod. della COTIF. Prot. 1999
-
-Art. 44
+77
 
 0.742.403.12
+Art. 44
+
+Ferrovie
 
 Persone che possono citare in giudizio il trasportatore
 
@@ -4488,11 +4422,11 @@ merce, né la lettera di vettura.
 somma o contro quel trasportatore a favore del quale la somma è stata riscossa.
 § 4 L’azione giudiziaria relativa ai rimborsi può essere esercitata unicamente contro
 il trasportatore che ha preso in carico la merce nel luogo di spedizione.
-79
+78
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 5 L’azione giudiziaria può essere esercitata contro un trasportatore diverso da
 quelli di cui ai paragrafi da 1 a 4 e presentata come domanda riconvenzionale o
@@ -4535,9 +4469,6 @@ Estinzione dell’azione
 contro il trasportatore derivante dal contratto di trasporto, in caso di perdita parziale,
 di avaria o di superamento del termine di resa.
 § 2 L’azione tuttavia non si estingue:
-
-80
-
 a)
 
 in caso di perdita parziale o di avaria, se:
@@ -4550,12 +4481,13 @@ b)
 
 in caso di danno non apparente la cui esistenza è accertata dopo l’accettazione della merce da parte dell’avente diritto, se quest’ultimo:
 
-Mod. della COTIF. Prot. 1999
+79
 
+0.742.403.12
 1.
 2.
 
-0.742.403.12
+Ferrovie
 
 chiede l’accertamento secondo l’articolo 42 immediatamente dopo la
 scoperta del danno e, al più tardi, entro i sette giorni che seguono l’accettazione della merce, e
@@ -4620,11 +4552,11 @@ dei termini.
 prescrizione riprende a decorrere per la parte del reclamo che rimane controversa. La
 prova dell’avvenuto ricevimento del reclamo o della risposta e quella della restitu-
 
-81
+80
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 zione dei documenti è a carico della parte che la richiede. Ulteriori reclami per lo
 stesso oggetto non sospendono la prescrizione.
@@ -4678,11 +4610,11 @@ di regresso ai sensi dell’articolo 50 non può essere contestata dal trasporta
 il quale l’azione di regresso è esercitata, se l’indennità è stata fissata dall’autorità
 giudiziaria e quest’ultimo trasportatore, debitamente citato, è stato messo in grado
 
-82
-
-Mod. della COTIF. Prot. 1999
+81
 
 0.742.403.12
+
+Ferrovie
 
 d’intervenire nel processo. Il giudice investito dell’azione principale stabilisce i
 termini assegnati per la notifica della citazione e per l’intervento.
@@ -4706,11 +4638,11 @@ Accordi relativi alle azioni di regresso
 
 I trasportatori sono liberi di convenire fra di loro disposizioni in deroga agli articoli 49 e 50.
 
-83
+82
 
 0.742.403.12
 
-Ferrovie
+Mod. della COTIF. Prot. 1999
 
 Appendice C alla Convenzione COTIF
 
@@ -4761,16 +4693,15 @@ trasporto internazionale delle merci pericolose sul suo territorio per ragioni d
 dalla sicurezza durante il trasporto.
 10
 
-84
-
 Nuovo testo giusta le Dec. della Commissione di esperti RID dei 20 nov. 2009/20 mag.
 2010, in vigore dal 1° gen. 2011 (RU 2011 2345).
 
-Mod. della COTIF. Prot. 1999
-
-Art. 4
+83
 
 0.742.403.12
+Art. 4
+
+Ferrovie
 
 Altre prescrizioni
 
@@ -4809,17 +4740,17 @@ della Convenzione stessa.
 
 11
 
+84
+
 L’All. e le sue mod. non sono pubblicati né nella RU né nella RS. Il RID incluso il suo
 All. possono essere consultati sul sito Internet dell’Organizzazione intergovernativa per i
 trasporti internazionali per ferrovia (OTIF): www.otif.org/
 
-85
-
 0.742.403.12
 
-Ferrovie
+Mod. della COTIF. Prot. 1999
 
-Appendice D alla Convenzione COTIF
+Appendice D alla Convenzione COTIF12
 
 Regole
 uniformi concernenti i contratti d’utilizzazione
@@ -4845,12 +4776,14 @@ pubblico autorizzata a trasportare persone o merci e che fornisce la trazione;
 
 b)
 
-«veicolo» indica qualsiasi veicolo atto a circolare sulle proprie ruote su binari, non munito di mezzo di trazione;
+«veicolo» indica qualsiasi veicolo atto a circolare sulle proprie ruote su
+binari, non munito di mezzo di trazione;
 
 c)
 
-«detentore» indica colui che gestisce dal punto di vista economico, in modo
-durevole, un veicolo in quanto mezzo di trasporto, a prescindere se ne è proprietario o se ha diritto di disporne;
+«detentore» indica la persona fisica o giuridica che sfrutta commercialmente
+un veicolo in quanto mezzo di trasporto, a prescindere dal fatto che ne sia il
+proprietario o che abbia il diritto di disporne;
 
 d)
 
@@ -4863,7 +4796,7 @@ Segni ed iscrizioni sui veicoli
 
 § 1 Nonostante le prescrizioni relative all’ammissione tecnica dei veicoli alla circolazione nel traffico internazionale, colui che, in virtù di un contratto di cui all’articolo 1, affida un veicolo deve accertarsi che figurino sul veicolo:
 
-86
+12
 
 a)
 
@@ -4878,13 +4811,17 @@ c)
 
 se del caso, l’indicazione della stazione di residenza;
 
-d)
+Aggiornato dalla Dec. della Commissione di revisione del 26 giu. 2014, in vigore per la
+Svizzera dal 1° lug. 2015 (RU 2015 2131).
 
-altri segni ed iscrizioni concordate nel contratto di utilizzazione.
-
-Mod. della COTIF. Prot. 1999
+85
 
 0.742.403.12
+d)
+
+Ferrovie
+
+altri segni ed iscrizioni concordate nel contratto di utilizzazione.
 
 § 2 I segni e le iscrizioni di cui al paragrafo 1 possono essere integrati da mezzi
 d’identificazione elettronica.
@@ -4928,14 +4865,15 @@ ogni causa non imputabile all’impresa di trasporto ferroviario o per avaria.
 § 2 Se il veicolo considerato perso è ritrovato dopo il pagamento dell’indennità,
 l’avente diritto può, entro sei mesi a decorrere dalla data di ricevimento dell’avviso
 che lo informa in tal senso, esigere dall’impresa di trasporto ferroviario cui ha affidato il veicolo a fini d’utilizzazione come mezzo di trasporto che il veicolo gli sia
-recapitato, senza spese e previa restituzione dell’indennità, alla stazione ferroviaria
-di residenza o in altro luogo concordato.
-87
+
+86
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
 
-Ferrovie
-
+recapitato, senza spese e previa restituzione dell’indennità, alla stazione ferroviaria
+di residenza o in altro luogo concordato.
 § 3 Se la domanda di cui al paragrafo 2 non è stata formulata, o se il ritrovamento
 del veicolo avviene oltre un anno dopo il pagamento dell’indennità, l’impresa di
 trasporto ferroviario cui l’avente diritto ha affidato il veicolo per utilizzarlo come
@@ -4980,20 +4918,19 @@ persone agiscono nell’esercizio delle loro funzioni.
 l’impresa di trasporto ferroviario utilizza il veicolo come mezzo di trasporto sono
 considerati come persone dei cui servizi l’impresa di trasporto ferroviario si avvale.
 § 3 I paragrafi 1 e 2 si applicano altresì in caso di surrogazione in conformità all’articolo 8.
+
+87
+
+0.742.403.12
 Art. 10
+
+Ferrovie
 
 Altre azioni
 
 § 1 In tutti i casi in cui si applicano le presenti Regole uniformi, ogni azione di
 responsabilità per perdita o avaria del veicolo o dei suoi accessori, a qualsiasi titolo,
 può essere esercitata contro l’impresa di trasporto ferroviario a cui il veicolo è stato
-
-88
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
 affidato per essere utilizzato come mezzo di trasporto solo alle condizioni ed entro i
 limiti di tali Regole uniformi.
 § 2 Il paragrafo 1 si applica altresì in caso di surrogazione in conformità all’articolo 8.
@@ -5016,6 +4953,9 @@ Prescrizione
 
 § 1 Le azioni fondate sugli articoli 4 e 7 si prescrivono in tre anni.
 § 2 La prescrizione decorre:
+
+88
+
 a)
 
 per le azioni fondate sull’articolo 4, dal giorno in cui la perdita o l’avaria del
@@ -5025,18 +4965,15 @@ b)
 
 per le azioni fondate sull’articolo 7, dal giorno in cui il danno è accaduto.
 
-89
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
-
-Appendice E alla Convenzione COTIF
+Appendice E alla Convenzione COTIF 13
 
 Regole uniformi
 concernenti il contratto di utilizzazione dell’infrastruttura
 nel traffico internazionale ferroviario
-(CUI)12
+(CUI)
 
 Titolo I:
 Generalità
@@ -5070,18 +5007,18 @@ persone che risiedono abitualmente in detto Stato.
 § 2 Lo Stato che ha reso una dichiarazione in conformità al paragrafo 1 può rinunciarvi in qualsiasi momento informandone il depositario. Tale rinuncia ha effetto un
 mese dopo la data in cui il depositario ne informa gli Stati membri.
 
-12
+13
 
-90
+Nuovo testo giusta la Dec. della Commissione di revisone del 10 dic. 2009 (RU 2011
+5075). Aggiornato dalla Dec. della Commissione di revisione del 26 giu. 2014, in vigore
+per la Svizzera dal 1° lug. 2015 (RU 2015 2131).
 
-Nuovo testo giusta la Dec. della Commissione di revisone del 10 dic. 2009, in vigore per
-la Svizzera dal 1° dic. 2010 (RU 2011 5075).
-
-Mod. della COTIF. Prot. 1999
-
-Art. 3
+89
 
 0.742.403.12
+Art. 3
+
+Ferrovie
 
 Definizioni
 
@@ -5139,11 +5076,11 @@ Salvo diversa clausola nelle presenti Regole uniformi, ogni accordo che, diretta
 nullità di tali accordi non comporta la nullità delle altre norme del contratto. Ciononostante, le parti del contratto possono assumere responsabilità e obblighi più onerosi di quelli previsti dalle presenti Regole uniformi o fissare un importo massimo
 d’indennità per i danni materiali.
 
-91
+90
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 Titolo II:
 Contratto di utilizzazione
@@ -5166,11 +5103,12 @@ Diritto impregiudicato
 § 1 Le disposizioni dell’articolo 5 nonché degli articoli 6, 7 e 22 non pregiudicano
 gli obblighi che le parti del contratto relativo all’utilizzazione dell’infrastruttura
 sono tenute ad assolvere conformemente alle leggi e prescrizioni in vigore nello
-Stato in cui si trova l’infrastruttura, compresa eventualmente la legislazione comunitaria.
+Stato in cui si trova l’infrastruttura, compresa eventualmente la legislazione
+dell’Unione europea.
 § 2 Le disposizioni degli articoli 8 e 9 non pregiudicano gli obblighi che le parti del
 contratto relativo all’utilizzazione dell’infrastruttura sono tenute ad assolvere in uno
-Stato membro della Comunità europea o in uno Stato in cui vige la legislazione
-comunitaria a seguito di accordi internazionali conclusi con la Comunità europea.
+Stato membro dell’Unione europea o in uno Stato in cui vige il diritto dell’Unione
+europea a seguito di accordi internazionali conclusi con la stessa.
 § 3 Le disposizioni di cui ai paragrafi 1 e 2 riguardano in particolare:
 a)
 
@@ -5211,11 +5149,11 @@ Particolari obblighi del trasportatore e del gestore
 ferroviario. Il personale da impiegare e i veicoli da utilizzare devono soddisfare le
 esigenze di sicurezza. Il gestore può esigere che il trasportatore provi, mediante
 
-92
-
-Mod. della COTIF. Prot. 1999
+91
 
 0.742.403.12
+
+Ferrovie
 
 presentazione di una licenza e di un certificato di sicurezza validi o di copie certificate conformi o in ogni altro modo, che tali condizioni sono soddisfatte.
 § 2 Il trasportatore deve notificare al gestore qualsiasi evento suscettibile di pregiudicare la validità della sua licenza, dei suoi certificati di sicurezza o di altri elementi
@@ -5266,11 +5204,11 @@ derivi da sua colpa.
 § 5 Le parti del contratto possono concordare condizioni in deroga alle disposizioni
 del paragrafo 1 lettere c) e d) e del paragrafo 4.
 
-93
+92
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 Titolo III:
 Responsabilità
@@ -5323,13 +5261,12 @@ gestore non è interamente sollevato della sua responsabilità secondo il paragr
 lettera a), egli ne risponde nei limiti delle presenti Regole uniformi, senza pregiudizio per una sua eventuale azione di regresso contro terzi.
 § 4 Le parti del contratto possono convenire se e in che misura il gestore è responsabile dei danni causati al trasportatore da ritardo o da perturbazione nell’esercizio.
 
-94
-
-Mod. della COTIF. Prot. 1999
-
-Art. 9
+93
 
 0.742.403.12
+Art. 9
+
+Ferrovie
 
 Responsabilità del trasportatore
 
@@ -5384,11 +5321,11 @@ stessa infrastruttura ferroviaria.
 § 3 Trattandosi di danni di cui all’articolo 9, il paragrafo 1 primo periodo si applica
 per analogia quando hanno contribuito al danno cause imputabili a più trasportatori
 che utilizzano la stessa infrastruttura. Se non è possibile accertare in che misura le
-95
+94
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 rispettive cause hanno contribuito al danno, i trasportatori sono responsabili in parti
 uguali nei confronti del gestore.
@@ -5444,13 +5381,12 @@ richiedano.
 o una rendita annuale corrispondente a detto capitale, per ciascuna persona, nel caso
 in cui il diritto nazionale preveda un limite massimo di entità inferiore.
 
-96
-
-Mod. della COTIF. Prot. 1999
-
-Art. 15
+95
 
 0.742.403.12
+Art. 15
+
+Ferrovie
 
 Decadenza del diritto d’invocare i limiti di responsabilità
 
@@ -5499,11 +5435,11 @@ Le parti del contratto possono concordare le condizioni alle quali fanno valere 
 rinunciano a far valere i propri diritti a un risarcimento danni nei confronti dell’altra
 parte del contratto.
 
-97
+96
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 Titolo IV:
 Azioni degli ausiliari
@@ -5554,11 +5490,11 @@ cinque anni a decorrere dal giorno successivo a quello dell’evento lesivo.
 § 4 L’azione di regresso di una persona ritenuta responsabile può essere esercitata
 anche dopo la scadenza del termine di prescrizione di cui al paragrafo 1, se rientra
 nei termini stabiliti dalla legge dello Stato in cui il procedimento è stato intentato.
-98
-
-Mod. della COTIF. Prot. 1999
+97
 
 0.742.403.12
+
+Ferrovie
 
 Tuttavia questo termine non può essere inferiore a 90 giorni a decorrere dalla data in
 cui la persona che esercita l’azione di regresso ha risolto il reclamo o ha essa stessa
@@ -5569,20 +5505,19 @@ Convenzione.
 § 6 Per il rimanente, la sospensione e l’interruzione della prescrizione sono regolate
 dal diritto nazionale.
 
-99
+98
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
-
-Appendice F alla Convenzione COTIF
+Appendice F alla Convenzione COTIF14
 
 Regole uniformi
 concernenti la convalida di norme tecniche e l’adozione
 di prescrizioni tecniche uniformi applicabili al materiale
 ferroviario destinato a essere utilizzato nel traffico
 internazionale
-(APTU)13
+(APTU)
 
 Art. 1
 
@@ -5596,6 +5531,9 @@ Definizioni
 
 Ai fini delle presenti Regole uniformi, dei loro allegati e delle PTU, oltre ai termini
 definiti all’articolo 2 delle ATMF, si definiscono i termini seguenti:
+
+14
+
 a)
 
 «carrozza» designa un veicolo ferroviario non munito di mezzo di trazione
@@ -5625,16 +5563,15 @@ e)
 «norma tecnica» designa una norma adottata su base volontaria da un organismo di normalizzazione internazionale riconosciuto secondo le procedure
 che gli sono proprie;
 
-13
+Nuovo testo giusta la Dec. della Commissione di revisone del 10 dic. 2009 (RU 2011
+5075). Aggiornato dalla Dec. della Commissione di revisione del 26 giu. 2014, in vigore
+per la Svizzera dal 1° lug. 2015 (RU 2015 2131).
 
-100
-
-Nuovo testo giusta la Dec. della Commissione di revisone del 10 dic. 2009, in vigore per
-la Svizzera dal 1° dic. 2010 (RU 2011 5075).
-
-Mod. della COTIF. Prot. 1999
+99
 
 0.742.403.12
+
+Ferrovie
 
 f)
 
@@ -5707,12 +5644,14 @@ c)
 ogni organismo di normalizzazione nazionale o internazionale che si occupa
 della normalizzazione nell’ambito ferroviario; si tiene conto dell’articolo 3
 paragrafo 2;
-101
 
-0.742.403.12
+100
+
+Mod. della COTIF. Prot. 1999
+
 d)
 
-Ferrovie
+0.742.403.12
 
 ogni associazione internazionale rappresentativa per i cui membri l’esistenza
 di norme tecniche relative al materiale ferroviario è indispensabile per
@@ -5767,21 +5706,20 @@ interfacce.
 § 3 Tutti gli organismi interessati partecipano alla valutazione fornendo a titolo
 gratuito i dati necessari, a condizione che questi non siano protetti dai diritti di
 proprietà intellettuale.
-102
-
-Mod. della COTIF. Prot. 1999
-
-Art. 8
+101
 
 0.742.403.12
+Art. 8
+
+Ferrovie
 
 PTU
 
 § 1 Le PTU adottate sono pubblicate sul sito Internet dell’Organizzazione.
 § 2 Di regola, ogni sottosistema è sottoposto a una PTU. Se del caso, un sottosistema può essere coperto da diverse PTU e una PTU può coprire diversi sottosistemi.
 § 2a Le PTU si applicano ai sottosistemi nuovi. Si applicano a un sottosistema
-esistente quando quest’ultimo è rinnovato o ammodernato e conforme alla strategia
-di migrazione disciplinata al paragrafo 4 lettera f).
+esistente quando quest’ultimo è rinnovato o ammodernato. La loro applicazione
+deve essere conforme alla strategia di migrazione disciplinata al paragrafo 4 lettera f).
 § 3 Al termine della procedura di notifica di cui all’articolo 35 paragrafi 3 e 4 della
 Convenzione e con almeno un mese di anticipo rispetto all’entrata in vigore, il
 Segretario generale pubblica sul sito Internet dell’Organizzazione quanto segue:
@@ -5825,7 +5763,8 @@ interfacce che devono essere oggetto di norme tecniche necessarie per realizzare
 e)
 
 precisare per ogni caso preso in considerazione le procedure da utilizzare per
-valutare la conformità alle disposizioni delle PTU; queste procedure si basano sui moduli di valutazione definiti in una PTU generale di cui al paragrafo 8;
+valutare la conformità alle disposizioni delle PTU; queste procedure si basano sui moduli di valutazione definiti in una PTU generale di cui al paragrafo
+8;
 
 f)
 
@@ -5839,11 +5778,11 @@ condizioni sanitarie e di sicurezza sul lavoro richieste dalla gestione e dalla
 manutenzione del sottosistema interessato così come dall’attuazione delle
 PTU.
 
-103
+102
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
 
 § 5 Ogni PTU deve essere elaborata sulla base di un esame di un sottosistema
 esistente e deve precisare uno o più sottosistemi come obiettivi da raggiungere
@@ -5864,11 +5803,9 @@ come «punti aperti».
 a sottosistemi, come le disposizioni generali, i requisiti essenziali o i moduli di
 valutazione.
 § 9 I testi delle PTU sono presentati in un formato a due colonne. I testi su pagina
-intera senza colonne sono identici ai testi corrispondenti delle specificazioni tecniche per l’interoperabilità (STI) della Comunità europea. Quando è suddiviso in due
-colonne, il testo è diverso per le PTU e per le STI corrispondenti o per le altre regolamentazioni della Comunità europea. Il testo della PTU (disposizioni dell’OTIF)
-compare nella colonna di sinistra, mentre il testo della STI (Comunità europea)
-compare nella colonna di destra. All’estrema destra è riportato il riferimento della
-STI.
+intera senza colonne sono identici ai testi corrispondenti delle specificazioni tecniche per l’interoperabilità (STI) dell’Unione europea. Quando è suddiviso in due
+colonne, il testo è diverso per le PTU e per le STI corrispondenti o per le altre regolamentazioni dell’Unione europea. Il testo della PTU (disposizioni dell’OTIF)
+compare nella colonna di sinistra, mentre il testo della STI (Unione europea) compare nella colonna di destra. All’estrema destra è riportato il riferimento della STI.
 Art. 8a
 
 Lacune nelle PTU
@@ -5895,15 +5832,14 @@ Dichiarazioni
 Segretario generale, della decisione della Commissione di esperti tecnici, depositare
 presso quest’ultima una dichiarazione motivata secondo la quale detto Stato non
 applicherà, o applicherà solo parzialmente la norma tecnica convalidata o la PTU
-
-104
-
-Mod. della COTIF. Prot. 1999
+adottata per quanto concerne l’infrastruttura ferroviaria situata sul suo territorio e il
+traffico su questa infrastruttura.
+103
 
 0.742.403.12
 
-adottata per quanto concerne l’infrastruttura ferroviaria situata sul suo territorio e il
-traffico su questa infrastruttura.
+Ferrovie
+
 § 2 Gli Stati parti che hanno reso una dichiarazione in conformità al paragrafo 1 non
 vengono presi in considerazione nel fissare il numero di Stati che devono formulare
 un’obiezione in conformità all’articolo 35 paragrafo 4 della Convenzione affinché la
@@ -5915,7 +5851,7 @@ Art. 10
 Abrogazione dell’Unità Tecnica
 
 L’entrata in vigore, in tutti gli Stati parti della Convenzione internazionale sull’Unità
-Tecnica delle Ferrovie firmata a Berna il 21 ottobre 188214 secondo il suo tenore del
+Tecnica delle Ferrovie firmata a Berna il 21 ottobre 188215 secondo il suo tenore del
 1938, delle PTU adottate dalla Commissione di esperti tecnici in conformità
 all’articolo 6 paragrafo 1 comporta l’abrogazione di detta Convenzione.
 Art. 11
@@ -5940,24 +5876,24 @@ Art. 12
 
 Requisiti tecnici nazionali
 
-§ 1 Gli Stati parti provvedono a informare il Segretario generale in merito ai requisiti tecnici nazionali in vigore per i veicoli ferroviari e gli altri materiali ferroviari. Il
-Segretario generale pubblica questi requisiti nella banca dati di cui all’articolo 13
-delle Regole uniformi ATMF.
+§ 1 Gli Stati parti provvedono a informare il Segretario generale in merito ai requisiti tecnici nazionali in vigore per i veicoli ferroviari. Il Segretario generale pubblica
+questi requisiti nella banca dati di cui all’articolo 13 delle Regole uniformi ATMF.
 Le informazioni sono fatte pervenire al Segretario generale entro i tre mesi successivi all’entrata in vigore delle Regole uniformi modificate.
 Il requisito può restare in vigore in questa forma fino a quando esso o un analogo
 requisito è posto in vigore attraverso l’adozione di prescrizioni conformi agli articoli
-14
+di cui sopra. Lo Stato parte può, in qualsiasi momento, revocare la disposizione
+temporanea notificandola al Segretario generale.
+
+15
+
+104
 
 Non pubblicata nella RU.
 
-105
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
 
-Ferrovie
-
-di cui sopra. Lo Stato parte può, in qualsiasi momento, revocare la disposizione
-temporanea notificandola al Segretario generale.
 § 2 Quando una PTU è stata adottata o modificata, lo Stato parte provvede a informare il Segretario generale (fornendo i necessari elementi giustificativi) in merito ai
 requisiti tecnici nazionali menzionati al paragrafo 1, ai quali continuerà a conformarsi per garantire la compatibilità tecnica tra i veicoli e la rete; questi requisiti
 includono le prescrizioni nazionali applicabili ai «punti aperti» nelle PTU e ai casi
@@ -6006,11 +5942,13 @@ delle PTU e/o le disposizioni delle STI.
 
 L’equivalenza dichiarata è indicata in una tabella di equivalenza nel documento di
 riferimento menzionato al paragrafo 3 di cui sopra.
-106
 
-Mod. della COTIF. Prot. 1999
+105
 
 0.742.403.12
+
+Ferrovie
+
 Allegato
 
 Parametri da verificare in relazione all’ammissione tecnica
@@ -6071,12 +6009,14 @@ del treno, tra cui il bus di treno
 Sistemi di alimentazione in energia e sistemi di controllo a bordo
 Sistemi di propulsione, di alimentazione in energia e di controllo a bordo,
 nonché interfaccia del veicolo con l’infrastruttura di alimentazione in energia e tutti gli aspetti della compatibilità elettromagnetica
-107
 
-0.742.403.12
+106
+
+Mod. della COTIF. Prot. 1999
+
 1.9
 
-Ferrovie
+0.742.403.12
 
 Installazioni, interfacce e ambiente per il personale
 Installazioni di bordo, interfacce, condizioni di lavoro e ambiente per il
@@ -6138,29 +6078,28 @@ Gruppo B
 Il Gruppo B comprende tutte le prescrizioni che non rientrano nel campo di applicazione del Gruppo A o del Gruppo C o che non è stato ancora possibile classificare in
 uno di questi gruppi.
 
-108
-
-Mod. della COTIF. Prot. 1999
+107
 
 0.742.403.12
+
+Ferrovie
 
 Gruppo C
 Il Gruppo C comprende le prescrizioni che sono associate alle caratteristiche
 dell’infrastruttura tecnica e sono strettamente necessarie per garantire un impiego
 sicuro e interoperabile sulla rete interessata (ad es. la sagoma utile).
 
-109
+108
+
+Mod. della COTIF. Prot. 1999
 
 0.742.403.12
-
-Ferrovie
-
-Appendice G alla Convenzione COTIF
+Appendice G alla Convenzione COTIF16
 
 Regole uniformi
 concernenti l’ammissione tecnica di materiale ferroviario
 utilizzato in traffico internazionale
-(ATMF)15
+(ATMF)
 
 Art. 1
 
@@ -6177,19 +6116,40 @@ Ai fini delle presenti Regole uniformi e dei loro (futuri) allegati, delle Regol
 APTU, il termine:
 a)
 
-«incidente» designa un avvenimento indesiderato o imprevisto e improvviso,
-oppure una speciale concatenazione di avvenimenti di questo tipo dalle conseguenze dannose; gli incidenti sono ripartiti nelle seguenti categorie: collisioni, deragliamenti, incidenti ai passaggi a livello, incidenti a persone causati da materiale rotabile in movimento, incendi e altri incidenti;
+«incidente» designa un avvenimento indesiderato o non intenzionale e improvviso, oppure una speciale concatenazione di avvenimenti di questo tipo
+dalle conseguenze dannose; gli incidenti sono ripartiti nelle seguenti categorie: collisioni, deragliamenti, incidenti ai passaggi a livello, incidenti a persone causati da materiale rotabile in movimento, incendi e altri incidenti;
 
+ab) «accreditamento» designa l’attestazione da parte di un organismo nazionale
+di accreditamento che certifica che un determinato organismo di valutazione
+della conformità soddisfa i criteri stabiliti da norme europee armonizzate o
+da norme internazionali applicabili e, ove appropriato, ogni altro requisito
+supplementare, compresi quelli definiti nei rilevanti programmi settoriali,
+per svolgere una specifica attività di valutazione della conformità;
+ac) «organismo di accreditamento» designa l’unico organismo di uno Stato parte
+autorizzato dallo Stato ad effettuare accreditamenti;
 b)
 
-«ammissione del tipo di costruzione» designa la concessione del diritto in
-base al quale l’autorità competente autorizza un tipo di costruzione di un
-veicolo ferroviario, come base di ammissione all’esercizio di veicoli che sono conformi a questo tipo di costruzione;
+16
 
+«ammissione del tipo di costruzione» designa la concessione del diritto – attestata dal certificato del tipo di costruzione – con il quale l’autorità competente autorizza il prototipo di un veicolo ferroviario come base di ammissione all’esercizio di veicoli conformi a questo prototipo;
+
+Nuovo testo giusta la Dec. della Commissione di revisione del 26 giu. 2014, in vigore per
+la Svizzera dal 1° lug. 2015 (RU 2015 2131).
+
+109
+
+0.742.403.12
 c)
 
-«ammissione all’esercizio» designa la concessione del diritto in base al quale l’autorità competente autorizza ciascun veicolo ferroviario o altro materiale ferroviario a circolare in traffico internazionale;
+Ferrovie
 
+«ammissione all’esercizio» designa la concessione del diritto – attestata dal
+certificato di esercizio –con il quale l’autorità competente autorizza ogni
+singolo veicolo ferroviario a circolare in traffico internazionale;
+
+ca) «certificato di esercizio» designa l’attestato rilasciato dall’autorità competente che certifica l’ammissione all’esercizio e comprende le condizioni di
+ammissione;
+cb) «certificato di verifica» o «attestato di verifica» designa il certificato rilasciato dall’organismo di controllo che attesta l’esito positivo delle verifiche;
 d)
 
 «Commissione di esperti tecnici» designa la Commissione prevista all’articolo 13 paragrafo 1 lettera f) della Convenzione;
@@ -6198,17 +6158,6 @@ da) «ente aggiudicatore» designa un organismo a statuto pubblico o privato che
 dà mandato di effettuare la progettazione e/o la costruzione, il rinnovo o
 l’ammodernamento di un sottosistema; questo organismo può essere
 un’impresa ferroviaria, un gestore d’infrastruttura, un detentore o un concessionario incaricato dell’esecuzione di un progetto;
-15
-
-110
-
-Nuovo testo giusta la Dec. della Commissione di revisione del 10 dic. 2009, in vigore per
-la Svizzera dal 1° dic. 2010 (RU 2011 5075).
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
 e)
 
 «Stato parte» designa uno Stato membro dell’Organizzazione che non ha fatto una dichiarazione relativa alle presenti Regole uniformi, in conformità
@@ -6216,27 +6165,26 @@ all’articolo 42 paragrafo 1 primo periodo della Convenzione;
 
 f)
 
-«dichiarazione» designa la prova di una valutazione completa o parziale
-volta a confermare che un veicolo, un tipo di costruzione o un elemento di
-costruzione rispettano le disposizioni delle Regole uniformi APTU e delle
-loro PTU (compresi i casi specifici applicabili e i requisiti nazionali in vigore conformemente all’art. 12 delle Regole uniformi APTU);
+«certificato del tipo di costruzione» designa l’attestato rilasciato dall’autorità
+competente che certifica l’ammissione di un tipo di costruzione e comprende
+le condizioni di ammissione;
 
 g)
 
-«elemento di costruzione» o «componente» designa qualsiasi componente
-elementare, gruppo di componenti, equipaggiamento completo o parte di
-quest’ultimo, incorporati o destinati a essere incorporati in un veicolo ferroviario, in altro materiale ferroviario o in un’infrastruttura; il concetto di
-«elemento di costruzione» si riferisce sia a oggetti materiali che a oggetti
-non materiali, come ad esempio il software;
+«elemento di costruzione» o «componente dell’interoperabilità» designa
+qualsiasi componente elementare, gruppo di componenti, equipaggiamento
+completo o parte di quest’ultimo, incorporato o destinato a essere incorporato in un veicolo ferroviario o in un’infrastruttura; il concetto di «elemento di
+costruzione» si riferisce sia a oggetti materiali che a oggetti non materiali,
+come ad esempio il software;
 
 h)
 
-«organismo incaricato della manutenzione» (ECM) designa l’organismo responsabile della manutenzione di un veicolo e che è iscritto come tale nel
-registro dei veicoli previsto all’articolo 13; questa definizione si applica anche agli altri materiali ferroviari;
+[riservato]
 
 i)
 
-«requisiti essenziali» designa tutte le condizioni elencate nelle Regole uniformi APTU che devono essere rispettate dal sistema ferroviario, dai sottosistemi e dalle componenti dell’interoperabilità, comprese le interfacce;
+«requisiti essenziali» designa tutte le condizioni elencate nelle corrispondenti PTU che devono essere rispettate dal sistema ferroviario, dai sottosistemi e
+dalle componenti dell’interoperabilità, comprese le interfacce;
 
 j)
 
@@ -6249,39 +6197,37 @@ k)
 
 l)
 
-«traffico internazionale» designa la circolazione dei veicoli ferroviari su
-linee ferroviarie che attraversano il territorio di almeno due Stati parti;
+«traffico internazionale» designa la circolazione dei veicoli ferroviari su linee ferroviarie che attraversano il territorio di almeno due Stati parti;
 
 m) «indagine» designa una procedura che si propone di prevenire incidenti e
 incidenti tecnici e che consiste nel raccogliere e analizzare informazioni, nel
 trarre conclusioni, individuando anche le cause (azioni, omissioni, avvenimenti, condizioni) o la combinazione delle cause all’origine degli incidenti e
+110
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
+
 degli incidenti tecnici, e, se necessario, nel formulare raccomandazioni in
 materia di sicurezza;
 n)
 
 «detentore» designa la persona o l’organismo che, a prescindere dall’essere
-proprietario di un veicolo o dall’avere diritto di disporne, lo gestisce dal punto di vista economico come mezzo di trasporto ed è iscritto come tale nel
-registro dei veicoli previsto all’articolo 13;
+proprietario di un veicolo o dall’avere diritto di disporne, lo sfrutta commercialmente come mezzo di trasporto ed è iscritto come tale nel registro dei
+veicoli previsto all’articolo 13;
 
 o)
 
-«elenco dei compiti della manutenzione» designa i documenti che indicano
-le ispezioni e i lavori di manutenzione da eseguire su un (tipo di) veicolo o
-su altri materiali ferroviari e che vengono redatti in conformità alle prescrizioni e alle specificazioni delle PTU senza tralasciare gli eventuali casi spe-
+«documentazione per la manutenzione» designa i documenti che indicano le
+ispezioni e i lavori di manutenzione da eseguire su un veicolo ferroviario e
+che vengono redatti in conformità alle prescrizioni e alle disposizioni delle
+PTU senza tralasciare gli eventuali casi specifici e i requisiti tecnici nazionali in vigore notificati secondo l’articolo 12 delle Regole uniformi APTU. La
+documentazione per la manutenzione contiene il resoconto della manutenzione di cui alla lettera p);
 
-111
-
-0.742.403.12
-
-Ferrovie
-
-cifici e i requisiti tecnici nazionali in vigore notificati secondo l’articolo 12
-delle Regole uniformi APTU;
 p)
 
 «resoconto della manutenzione» designa la documentazione riguardante un
-veicolo ammesso o altri materiali ferroviari e contenente un resoconto dello
-stato di servizio nonché delle ispezioni e dei lavori di manutenzione eseguiti;
+veicolo ferroviario ammesso e contenente un resoconto dello stato di servizio nonché delle ispezioni e dei lavori di manutenzione eseguiti;
 
 q)
 
@@ -6291,35 +6237,41 @@ necessari per garantire una gestione sicura e continua del sistema ferroviario;
 r)
 
 «punti aperti» designa gli aspetti tecnici relativi ai requisiti essenziali che
-non sono stati esplicitamente trattati in una PTU;
+non sono stati trattati in una PTU e che nella stessa vengono citati esplicitamente come tali;
 
 s)
 
-«altro materiale ferroviario» designa qualsiasi materiale ferroviario mobile,
-destinato a essere utilizzato in traffico internazionale e diverso da un veicolo
-ferroviario;
+[riservato];
 
 t)
 
-«impresa di trasporto ferroviario» designa ogni impresa a statuto privato o
-pubblico:
-– che è autorizzata a trasportare persone o merci su rotaia e che fornisce
-la trazione, o
-– che fornisce solo la trazione;
+«impresa di trasporto ferroviario» o «impresa ferroviaria» designa ogni impresa a statuto privato o pubblico autorizzata o ammessa in virtù del diritto
+vigente a offrire servizi per il trasporto di persone o merci su rotaia, a condizione che fornisca la trazione; il termine include anche le imprese che forniscono solo la trazione;
 
 u)
 
 «infrastruttura ferroviaria» (o semplicemente «infrastruttura») designa tutte
 le tratte ferroviarie e le installazioni fisse nella misura in cui siano necessarie
-per la compatibilità con veicoli ferroviari e altri materiali ferroviari ammessi
-in conformità alle presenti Regole uniformi e per la circolazione in condizioni di sicurezza di questi veicoli e di altri materiali ferroviari;
+per la compatibilità con veicoli ferroviari ammessi in conformità alle presenti Regole uniformi e per la circolazione in condizioni di sicurezza di questi
+veicoli ferroviari;
 
 v)
 
-«materiale ferroviario» designa i veicoli ferroviari, gli altri materiali ferroviari e l’infrastruttura ferroviaria;
+«materiale ferroviario» designa i veicoli ferroviari e l’infrastruttura ferroviaria;
 
 w) «veicolo ferroviario» designa ogni veicolo atto a circolare sulle proprie ruote
 su binari con o senza trazione;
+wa) «riconoscimento» designa:
+1. la dichiarazione da parte di un organismo nazionale competente,
+diverso dall’organismo di accreditamento, della conformità di un organismo ai requisiti in vigore, oppure
+2. l’accoglimento da parte di un’autorità competente di certificati, documentazione sulle procedure o risultati delle verifiche emessi da un
+organismo di un altro Stato parte;
+111
+
+0.742.403.12
+
+Ferrovie
+
 x)
 
 «organizzazione regionale» designa un’organizzazione, così come è definita
@@ -6331,43 +6283,42 @@ y)
 «rinnovo» designa qualsiasi importante lavoro di sostituzione effettuato su
 un sottosistema o parte di esso senza che ne siano tuttavia modificate le prestazioni complessive;
 
-ya) «RID» designa l’Appendice C della Convenzione;
 z)
 
-«incidente grave» designa ogni collisione o deragliamento di treno con
-almeno un morto o almeno cinque feriti gravi oppure con danni considerevoli al materiale rotabile, all’infrastruttura o all’ambiente, nonché qualsiasi
-altro incidente simile che abbia evidenti conseguenze sulla regolamentazione
-e la gestione della sicurezza ferroviaria; i «danni considerevoli» comportano
-costi che possono essere immediatamente valutati dall’organismo di indagine come pari a un totale di almeno 1,8 milioni di DSP;
+«incidente grave» designa ogni collisione o deragliamento di treno con almeno un morto o almeno cinque feriti gravi oppure con danni considerevoli
+al materiale rotabile, all’infrastruttura o all’ambiente, nonché qualsiasi altro
+incidente simile che abbia evidenti conseguenze sulla regolamentazione e la
+gestione della sicurezza ferroviaria; i «danni considerevoli» comportano costi che possono essere immediatamente valutati dall’organismo di indagine
+come pari a un totale di almeno 1,8 milioni di DSP;
 
 aa) «caso specifico» designa qualsiasi parte del sistema ferroviario degli Stati
-parti che necessita di disposizioni particolari nelle PTU, temporanee o defi112
+parti indicata nelle PTU come prescrizione particolare, temporanea o definitiva, dovuta a vincoli geografici, topografici, urbanistici o di compatibilità
+con il sistema esistente. Casi specifici possono essere rappresentati in particolare da tratte e reti ferroviarie isolate dal resto della rete, sagome limite,
+scartamento o distanza tra i binari, nonché da veicoli ferroviari destinati
+esclusivamente a un uso locale, regionale o storico, e da veicoli provenienti
+da Paesi terzi o ivi diretti;
+bb) «sottosistemi» designa il risultato della divisione del sistema ferroviario come indicato nelle PTU; questi sottosistemi, per i quali sono definiti dei requisiti essenziali, possono essere di natura strutturale o funzionale;
+cc) «ammissione tecnica» designa la procedura in base alla quale l’autorità
+competente ammette l’impiego di un veicolo ferroviario nel traffico internazionale oppure autorizza il tipo di costruzione;
+dd) [riservato];
+ee) «documentazione tecnica» designa la documentazione relativa al veicolo ferroviario, contenente tutte le sue caratteristiche tecniche, un manuale d’uso e
+l’indicazione delle caratteristiche necessarie all’identificazione degli oggetti
+interessati, conformemente alle corrispondenti PTU;
+ee1) «treno» designa un’unità formata da uno o più veicoli ferroviari, dotata di
+trazione e predisposta per l’esercizio;
+eea) «STI» designa le specificazioni tecniche per l’interoperabilità adottate in virtù delle direttive 96/48/CE, 2001/16/CE e 2008/57/CE e riguardanti tutti i
+sottosistemi o parti di essi, al fine di soddisfare i requisiti essenziali e di garantire l’interoperabilità del sistema ferroviario;
+ff) «tipo di costruzione» designa le caratteristiche elementari di progettazione
+del veicolo ferroviario, comprese in un certificato di verifica del prototipo o
+della costruzione, descritti rispettivamente nei moduli di valutazione SB e
+SH1 delle PTU GEN-D;
+
+112
 
 Mod. della COTIF. Prot. 1999
 
 0.742.403.12
 
-nitive, dovute a vincoli geografici, topografici, urbanistici o di compatibilità
-con il sistema esistente; casi specifici possono essere rappresentati in particolare da tratte e reti ferroviarie isolate dal resto della rete, sagome limite,
-scartamento o distanza tra i binari, nonché da veicoli e altri materiali ferroviari destinati esclusivamente a un uso locale, regionale o storico, e da veicoli e altri materiali ferroviari provenienti da Paesi terzi o ivi diretti;
-bb) «sottosistemi» designa il risultato della divisione del sistema ferroviario
-come indicato nelle PTU; questi sottosistemi, per i quali sono definiti dei
-requisiti essenziali, possono essere di natura strutturale o funzionale;
-cc) «ammissione tecnica» designa la procedura in base alla quale l’autorità
-competente ammette l’impiego di un veicolo o di altro materiale ferroviario
-in traffico internazionale oppure autorizza il tipo di costruzione;
-dd) «certificato tecnico» designa la prova ufficiale di un’ammissione tecnica
-conseguita sotto forma di certificato del tipo di costruzione o di certificato di
-esercizio validi;
-ee) «documentazione tecnica» designa la documentazione relativa al veicolo o
-ad altri materiali ferroviari, contenente tutte le sue caratteristiche tecniche
-(caratteristiche del tipo di costruzione), un manuale d’uso e l’indicazione
-delle caratteristiche necessarie all’identificazione degli oggetti interessati;
-eea) «STI» designa le specificazioni tecniche per l’interoperabilità adottate in virtù delle direttive 96/48/CE, 2001/16/CE e 2008/57/CE e riguardanti tutti i
-sottosistemi o parti di essi, al fine di soddisfare i requisiti essenziali e di garantire l’interoperabilità del sistema ferroviario;
-ff) «tipo di costruzione» designa le caratteristiche elementari di progettazione
-del veicolo o di altri materiali ferroviari, coperte da un singolo certificato di
-esame descritto nel modulo di valutazione SB delle PTU;
 gg) «ammodernamento» designa qualsiasi importante lavoro di modifica eseguito su un sottosistema o su parti di esso allo scopo di migliorarne le prestazioni generali.
 Art. 3
 
@@ -6378,12 +6329,12 @@ ammesso in conformità alle presenti Regole uniformi.
 § 2 L’ammissione tecnica ha lo scopo di verificare che i veicoli ferroviari corrispondano alle:
 a)
 
-prescrizioni di costruzione contenute nelle PTU,
+prescrizioni di costruzione contenute nelle PTU;
 
 b)
 
 prescrizioni relative alla costruzione e all’equipaggiamento contenute
-nell’Allegato del RID,
+nell’Allegato del RID;
 
 c)
 
@@ -6391,17 +6342,12 @@ particolari condizioni per un’ammissione, in applicazione dell’articolo 7a.
 
 § 3 I paragrafi 1 e 2, nonché i seguenti articoli, si applicano per analogia all’ammissione tecnica di altri materiali ferroviari nonché di elementi di costruzione di veicoli
 o di altri materiali ferroviari.
-113
-
-0.742.403.12
 Art. 3a
-
-Ferrovie
 
 Interazione con altri accordi internazionali
 
-§ 1 I veicoli ferroviari e gli altri materiali ferroviari, messi in servizio conformemente alla vigente legislazione della Comunità europea e alla corrispondente legislazione nazionale, sono considerati ammessi all’esercizio da tutti gli Stati parti
-secondo le presenti Regole uniformi:
+§ 1 I veicoli ferroviari messi in servizio conformemente alla vigente legislazione
+dell’Unione europea (UE) e alla corrispondente legislazione nazionale, sono considerati ammessi all’esercizio da tutti gli Stati parti secondo le presenti Regole uniformi:
 a)
 
 in caso di equivalenza piena tra le disposizioni delle STI in vigore e le PTU
@@ -6409,7 +6355,9 @@ corrispondenti; e
 
 b)
 
-a condizione che le STI in vigore, grazie alle quali il veicolo o l’altro materiale ferroviario è stato autorizzato, riguardino tutti gli aspetti dei sottosistemi interessati che fanno parte del veicolo; e
+a condizione che le STI in vigore, grazie alle quali il veicolo ferroviario è
+stato autorizzato, riguardino tutti gli aspetti dei sottosistemi interessati che
+fanno parte del veicolo; e
 
 c)
 
@@ -6418,22 +6366,35 @@ compatibilità tecnica con l’infrastruttura; e
 
 d)
 
-a condizione che il veicolo o l’altro materiale ferroviario non sia soggetto a
-una deroga.
+a condizione che il veicolo ferroviario non sia soggetto a una deroga; e
 
-Se queste condizioni non sono rispettate, per il veicolo o l’altro materiale ferroviario
-si applica l’articolo 6 paragrafo 4.
-§ 2 I veicoli e gli altri materiali ferroviari, ammessi all’esercizio conformemente
-alle presenti Regole uniformi, sono considerati come messi in servizio negli Stati
-membri della Comunità europea e negli Stati che applicano la legislazione comunitaria a seguito di accordi internazionali conclusi con la Comunità europea:
+e)
+
+a condizione che il veicolo ferroviario non sia soggetto a un caso specifico
+che ne limita le condizioni di ammissione o l’autorizzazione all’esercizio.
+
+Se le condizioni qui sopra elencate (lettere a – e) non sono rispettate, per il veicolo
+ferroviario si applica l’articolo 6 paragrafo 4.
+§ 2 I veicoli ammessi all’esercizio conformemente alle presenti Regole uniformi,
+sono considerati come autorizzati all’esercizio negli Stati membri dell’Unione
+europea e negli Stati che applicano la legislazione dell’Unione europea a seguito di
+accordi internazionali conclusi con quest’ultima:
 a)
 
 in caso di equivalenza piena tra le disposizioni delle PTU in vigore e le STI
 corrispondenti; e
 
+113
+
+0.742.403.12
+
+Ferrovie
+
 b)
 
-a condizione che le PTU in vigore, grazie alle quali il veicolo o l’altro materiale ferroviario è stato autorizzato, riguardino tutti gli aspetti dei sottosistemi interessati che fanno parte del veicolo; e
+a condizione che le PTU in vigore, grazie alle quali il veicolo ferroviario è
+stato autorizzato, riguardino tutti gli aspetti dei sottosistemi interessati che
+fanno parte del veicolo; e
 
 c)
 
@@ -6442,31 +6403,33 @@ compatibilità tecnica con l’infrastruttura; e
 
 d)
 
-a condizione che il veicolo o l’altro materiale ferroviario non sia soggetto a
-una deroga.
+a condizione che il veicolo ferroviario non sia soggetto a una deroga; e
 
-Se queste condizioni non sono soddisfatte, il veicolo o l’altro materiale ferroviario è
-sottoposto ad autorizzazione secondo il diritto in vigore negli Stati membri della
-Comunità europea e negli Stati che applicano la legislazione comunitaria a seguito
-di accordi internazionali conclusi con la Comunità europea.
-§ 3 L’ammissione all’esercizio, la circolazione e la manutenzione dei veicoli e degli
-altri materiali ferroviari utilizzati solo negli Stati membri della Comunità europea
-sono disciplinati dalle legislazioni comunitaria e nazionale applicabili. Questa disposizione è in vigore anche negli Stati parti che applicano la pertinente legislazione
-della Comunità europea a seguito di accordi internazionali conclusi con quest’ultima.
+e)
+
+a condizione che il veicolo ferroviario non sia soggetto a un caso specifico
+che ne limita le condizioni di ammissione o l’autorizzazione all’esercizio.
+
+Se le condizioni qui sopra elencate (lettere a–e) non sono soddisfatte, il veicolo
+ferroviario è sottoposto ad autorizzazione secondo il diritto in vigore negli Stati
+membri dell’Unione europea e negli Stati che applicano la legislazione dell’Unione
+europea a seguito di accordi internazionali conclusi con quest’ultima.
+§ 3 L’autorizzazione all’esercizio, la circolazione e la manutenzione dei veicoli
+ferroviari utilizzati solo negli Stati membri dell’Unione europea sono disciplinate
+dalle legislazioni dell’Unione europea e nazionali applicabili. Questa disposizione è
+in vigore anche negli Stati parti che applicano la pertinente legislazione dell’Unione
+europea a seguito di accordi internazionali conclusi con quest’ultima. Per l’esercizio
+delle imprese ferroviarie e dei gestori dell’infrastruttura all’interno dell’UE il diritto
+dell’Unione europea prevale sulle disposizioni delle presenti Regole uniformi.
 § 4 I paragrafi 1 e 2 si applicano per analogia alle ammissioni/autorizzazioni dei tipi
 di veicoli.
-
-114
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
-§ 5 Un organismo incaricato della manutenzione (ECM) di carri e certificato in
+§ 5 Un organismo incaricato della manutenzione (ECM)17 di carri e certificato in
 conformità all’articolo 15 paragrafo 2 è ritenuto certificato secondo la legislazione
-applicabile della Comunità europea e la legislazione nazionale pertinente e viceversa, quando sussiste una piena equivalenza tra il sistema di certificazione adottato in
+applicabile dell’Unione europea e la legislazione nazionale pertinente e viceversa
+quando sussiste una piena equivalenza tra il sistema di certificazione adottato in
 forza dell’articolo 14a (5) della direttiva 2004/49/CE relativa alla sicurezza delle
-ferrovie comunitarie e le regole adottate dalla Commissione di esperti tecnici secondo l’articolo 15 paragrafo 2.
+ferrovie comunitarie e le regole adottate dalla Commissione di esperti tecnici secondo l’articolo 15 paragrafo 2. Queste ultime sono contenute nell’allegato A delle
+presenti Regole uniformi.
 Art. 4
 
 Procedura
@@ -6480,26 +6443,39 @@ un dato veicolo;
 b)
 
 o in due fasi successive, concedendo:
-– l’ammissione del tipo di costruzione a un dato tipo, e
+– l’ammissione del tipo di costruzione a un dato prototipo, e
 – successivamente, l’ammissione all’esercizio ai veicoli individuali che
-rispondano a questo tipo di costruzione, mediante una procedura semplificata che conferma tale conformità.
+siano conformi a questo prototipo, mediante una procedura semplificata
+che conferma tale conformità.
 
-§ 2 La valutazione della conformità di un veicolo o di un elemento di costruzione
-alle disposizioni delle PTU, sulle quali si basa l’ammissione, può essere suddivisa in
-diversi elementi di valutazione, ciascuno attestato da una dichiarazione. Gli elementi
-di valutazione e il modello di dichiarazione sono definiti dalla Commissione di
+17
+
+114
+
+I requisiti dell’organismo preposto alla manutenzione figurano all’art. 15.
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
+
+Se un veicolo ferroviario viene ammesso in una sola fase, è ammesso contemporaneamente anche il relativo tipo di costruzione.
+§ 2 Ciascun veicolo o elemento di costruzione deve essere valutato in merito alla
+sua conformità alle PTU e alla legislazione nazionale.
+La Commissione di esperti tecnici può modificare o abrogare le procedure di valutazione e il contenuto dei certificati PTU.
+La valutazione della conformità di un veicolo ferroviario alle PTU, sulle quali si
+basa l’ammissione dello stesso, può essere suddivisa in più parti o verificata in più
+fasi, per le quali viene emesso ogni volta un certificato intermedio. I moduli per la
+valutazione e il modello della dichiarazione sono definiti dalla Commissione di
 esperti tecnici.
 § 3 Le procedure di ammissione tecnica dell’infrastruttura ferroviaria sono disciplinate dalle disposizioni in vigore nello Stato parte interessato.
 Art. 5
 
 Autorità competente
 
-§ 1 L’ammissione tecnica spetta all’autorità nazionale o internazionale competente
-in materia, secondo le leggi e le prescrizioni in vigore in ciascuno Stato parte.
-§ 2 Le autorità indicate al paragrafo 1 possono trasferire o trasferiscono, secondo le
-disposizioni in vigore nel loro Stato, in tutto o in parte a organismi riconosciuti
-idonei e con sede nel loro Stato la competenza di eseguire valutazioni e anche di
-rilasciare le dichiarazioni corrispondenti.
+§ 1 L’ammissione tecnica spetta all’autorità nazionale o internazionale che è competente in materia secondo le leggi e le prescrizioni in vigore in ciascuno Stato parte
+(di seguito: autorità competente).
+§ 2 Le autorità competenti possono trasferire o trasferiscono, secondo le disposizioni in vigore nel loro Stato, in tutto o in parte a organismi di controllo la competenza
+di eseguire le verifiche e anche di rilasciare i certificati corrispondenti.
 Il trasferimento di competenza a:
 a)
 
@@ -6515,13 +6491,28 @@ un detentore;
 
 d)
 
-un organismo incaricato della manutenzione (ECM);
+un organismo incaricato della manutenzione (ECM) di cui all’articolo 15;
 
 e)
 
 un costruttore o un fabbricante di materiale ferroviario che partecipi direttamente o indirettamente alla costruzione di materiale ferroviario;
 
 comprese le filiali dei suddetti organismi, è proibito.
+§ 3 Per essere riconosciuti o accreditati come organismi di controllo di cui al paragrafo 2 si devono rispettare le condizioni qui di seguito esposte:
+a)
+
+l’organismo di controllo deve essere indipendente nella sua organizzazione,
+nella sua struttura giuridica e nei suoi processi decisionali da imprese ferroviarie, gestori d’infrastruttura, richiedenti e servizi di acquisto;
+
+b)
+
+in particolare, l’organismo di controllo e il personale responsabile
+dell’esecuzione delle verifiche sono indipendenti, sul piano funzionale, dagli
+organismi incaricati delle inchieste in caso di incidenti;
+
+c)
+
+gli organismi di controllo devono soddisfare i requisiti delle PTU corrispondenti.
 
 115
 
@@ -6529,97 +6520,40 @@ comprese le filiali dei suddetti organismi, è proibito.
 
 Ferrovie
 
-§ 3 Per essere riconosciuti idonei, gli organismi menzionati al paragrafo 2 devono
-rispettare le condizioni qui di seguito esposte.
-a)
-
-L’organismo deve essere indipendente nella sua organizzazione, nella sua
-struttura giuridica e nei suoi processi decisionali da imprese ferroviarie,
-gestori d’infrastruttura, richiedenti e servizi di acquisto; il direttore e il personale incaricato dell’esecuzione delle valutazioni o del rilascio dei certificati e delle dichiarazioni non devono essere coinvolti, né direttamente né come
-rappresentanti abilitati, nella progettazione, produzione, costruzione, manutenzione o utilizzazione di componenti, veicoli o materiali ferroviari. Ciò
-non esclude tuttavia la possibilità di scambi di informazioni tecniche tra fabbricanti o costruttori e questo organismo.
-
-b)
-
-L’organismo e il personale incaricato dell’esecuzione delle valutazioni le
-effettuano con la massima integrità professionale e la massima competenza
-tecnica possibili e non devono essere sottoposti, soprattutto da parte di persone o di gruppi di persone interessati ai risultati delle valutazioni, né a pressioni né a sollecitazioni, specialmente di natura finanziaria, che potrebbero
-influenzare la loro capacità di giudizio o i risultati delle loro ispezioni.
-
-c)
-
-In particolare, l’organismo e il personale responsabile dell’esecuzione delle
-valutazioni sono indipendenti, sul piano funzionale, dagli organismi incaricati delle inchieste in caso di incidenti.
-
-d)
-
-L’organismo impiega il personale e possiede i mezzi necessari per eseguire
-in modo appropriato i compiti tecnico-amministrativi collegati alle valutazioni; inoltre, dispone dell’equipaggiamento indispensabile allo svolgimento
-di valutazioni non ordinarie.
-
-e)
-
-Il personale incaricato delle valutazioni possiede:
-– una formazione tecnica e professionale appropriata;
-– una conoscenza soddisfacente dei requisiti relativi alle valutazioni eseguite e una pratica sufficiente di queste valutazioni; e
-– l’attitudine a rilasciare certificati e a redigere resoconti e rapporti che
-costituiscono la prova formale delle valutazioni effettuate.
-
-f)
-
-L’indipendenza del personale incaricato delle valutazioni è garantita. Nessun
-collaboratore può essere remunerato sulla base del numero di valutazioni effettuate o dei risultati di queste valutazioni.
-
-g)
-
-L’organismo stipula un’assicurazione di responsabilità civile, salvo che tale
-responsabilità non sia assunta dallo Stato in virtù della legislazione nazionale o salvo che le valutazioni non siano effettuate direttamente dallo Stato
-parte.
-
-h)
-
-Il personale dell’organismo è tenuto a osservare il segreto professionale
-riguardo a tutto ciò di cui viene a conoscenza nell’esercizio delle sue funzioni (ad eccezione delle autorità amministrative competenti nello Stato in
-cui esercitano questa attività), conformemente alle presenti Regole uniformi
-o a qualsiasi disposizione legale e/o regolamentazione dello Stato parte,
-compresa se del caso la legislazione della Comunità europea.
-
-116
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
-§ 4 I requisiti previsti al paragrafo 3 si applicano per analogia alle autorità che
-rilasciano l’ammissione tecnica.
-§ 5 Uno Stato parte provvede, mediante notifica o, se necessario, mediante i mezzi
-previsti dalla legislazione comunitaria o dalla legislazione degli Stati che applicano
-il diritto comunitario a seguito di accordi internazionali conclusi con la Comunità
-europea, a informare il Segretario generale in merito agli organismi incaricati
-dell’esecuzione di valutazioni e verifiche e del rilascio delle autorizzazioni, precisando l’ambito di competenza di ciascun organismo. Il Segretario generale pubblica
-e aggiorna un elenco degli organismi corredato dai loro numeri di identificazione e
-ambiti di competenza.
-§ 6 Ogni Stato parte garantisce la costante sorveglianza degli organismi indicati al
-paragrafo 2 e dispone il ritiro della competenza a quegli organismi che non soddisfano più i criteri previsti al paragrafo 3, informandone senza indugio il Segretario
-generale.
-§ 7 Se uno Stato parte ritiene che un’autorità di un altro Stato parte preposta alla
-valutazione o all’autorizzazione o un organismo al quale ha trasferito la sua competenza non soddisfi i criteri esposti al paragrafo 3, sottopone le sue considerazioni in
-merito alla Commissione di esperti tecnici, che dispone di quattro mesi per informare lo Stato parte interessato dei cambiamenti necessari affinché l’organismo conservi
-lo statuto che gli era stato conferito. La Commissione di esperti tecnici può decidere
-di ordinare allo Stato parte di sospendere o di ritirare le autorizzazioni rilasciate sulla
-base dei lavori realizzati dall’organismo o dall’autorità interessata.
+§ 4 I requisiti previsti al paragrafo 3 si applicano per analogia alle autorità competenti per quanto concerne i compiti citati al paragrafo 2 che non sono stati trasferiti a
+un organismo di controllo.
+§ 5 Uno Stato parte provvede mediante notifica o, se necessario, mediante i mezzi
+previsti dalla legislazione dell’Unione europea o dalla legislazione degli Stati che
+applicano il diritto dell’Unione europea a seguito di accordi internazionali conclusi
+con quest’ultima, a informare il Segretario generale in merito alle autorità competenti, agli organismi di controllo ed eventualmente agli organismi di accreditamento o
+agli organismi nazionali competenti di cui all’articolo 2 lettera wa) (1), precisando
+l’ambito di competenza di ciascuno di essi. Il Segretario generale pubblica e aggiorna un elenco delle autorità competenti, degli organismi di controllo, degli organismi
+di accreditamento o degli organismi nazionali competenti, eventualmente corredato
+dai loro numeri di identificazione e ambiti di competenza.
+§ 6 Ogni Stato parte garantisce la costante sorveglianza degli organismi di controllo
+indicati al paragrafo 2 e dispone il ritiro della competenza a quegli organismi di
+controllo che non soddisfano più i criteri previsti al paragrafo 3, informandone senza
+indugio il Segretario generale.
+§ 7 Se uno Stato parte ritiene che un organismo di controllo o l’autorità competente
+di un altro Stato non soddisfi i criteri esposti al paragrafo 3, esso sottopone le sue
+considerazioni in merito alla Commissione di esperti tecnici, che dispone di quattro
+mesi per informare lo Stato parte interessato dei cambiamenti necessari affinché
+l’organismo di controllo o l’autorità competente in questione conservino lo statuto
+che era stato loro conferito. La Commissione di esperti tecnici può decidere di
+ordinare allo Stato parte di sospendere o di ritirare i certificati tecnici rilasciati sulla
+base dei lavori realizzati dall’organismo di controllo o dall’autorità interessati.
 Art. 6
 
 Validità dei certificati tecnici
 
-§ 1 I certificati tecnici rilasciati dall’autorità competente di uno Stato parte in conformità alle presenti Regole uniformi sono validi in tutti gli altri Stati parti. Tuttavia,
-la circolazione e l’utilizzazione sul territorio di questi altri Stati sono sottoposte alle
-condizioni specificate nel presente articolo.
+§ 1 I certificati tecnici di cui all’articolo 11, rilasciati dall’autorità competente di
+uno Stato parte in conformità alle presenti Regole uniformi, sono validi in tutti gli
+altri Stati parti. Tuttavia, la circolazione e l’utilizzazione sul territorio di questi altri
+Stati dei veicoli oggetto dei suddetti certificati sono sottoposte alle condizioni specificate nel presente articolo.
 § 2 Un’ammissione all’esercizio consente alle imprese di trasporto ferroviario di
-impiegare un veicolo solo sulle infrastrutture compatibili con questo veicolo
-secondo le sue specificazioni e le altre condizioni di ammissione; le imprese di
-trasporto ferroviario devono assicurarsi che questa prescrizione sia rispettata.
-§ 3 Fatto salvo quanto previsto all’articolo 3a, un’ammissione all’esercizio rilasciata per un veicolo conforme a tutte le PTU applicabili permette a questo stesso veicolo di circolare liberamente sul territorio di altri Stati parti a condizione che:
+impiegare un veicolo solo sulle infrastrutture compatibili con questo veicolo secondo le sue specificazioni e le altre condizioni di ammissione; le imprese di trasporto
+ferroviario devono assicurarsi che questa prescrizione sia rispettata.
+§ 3 Fatto salvo quanto previsto all’articolo 3a, un’ammissione all’esercizio rilasciata per un veicolo conforme a tutte le PTU applicabili permette a questo stesso veicolo di circolare sul territorio di altri Stati parti a condizione che:
 a)
 
 tutti i requisiti essenziali siano previsti in queste PTU; e
@@ -6627,33 +6561,40 @@ tutti i requisiti essenziali siano previsti in queste PTU; e
 b)
 
 il veicolo non:
-– costituisca un caso specifico,
-– presenti punti aperti relativi alla compatibilità tecnica con l’infrastruttura, o
-– sia oggetto di una deroga.
+– costituisca un caso specifico che ha conseguenze sulla compatibilità
+tecnica con la rete dello Stato parte interessato, o
 
-Le condizioni di libera circolazione possono essere specificate anche nelle pertinenti
-PTU.
-117
+116
+
+Mod. della COTIF. Prot. 1999
+
+–
+–
 
 0.742.403.12
 
-Ferrovie
+presenti punti aperti relativi alla compatibilità tecnica con l’infrastruttura, o
+sia oggetto di una deroga.
 
+Le condizioni di libera circolazione possono essere specificate anche nelle pertinenti
+PTU.
 § 4 a) Se in uno Stato parte un’ammissione all’esercizio è stata accordata per un
 veicolo che:
-– costituisce un caso specifico, presenta un punto aperto relativo alla
-compatibilità tecnica con l’infrastruttura o è oggetto di una deroga, o
+– costituisce un caso specifico che ha conseguenze sulla compatibilità
+tecnica con la rete delle Stato parte interessato, presenta un punto aperto
+relativo alla compatibilità tecnica con l’infrastruttura o è oggetto di una
+deroga, o
 – non è conforme alle PTU relative al materiale rotabile e a tutte le altre
 disposizioni pertinenti; o
 b)
 
 se nelle PTU non sono previsti tutti i requisiti essenziali;
 
-le autorità competenti degli altri Stati possono esigere dal richiedente ulteriori informazioni tecniche, come ad esempio analisi di rischio e/o controlli dei veicoli,
+le autorità competenti degli altri Stati possono esigere dal richiedente ulteriori informazioni tecniche, come ad esempio analisi di rischio e/o verifiche dei veicoli,
 prima di concedere un’ammissione all’esercizio complementare.
-Per la parte del veicolo conforme a una PTU o a una parte di PTU, le autorità competenti devono accettare le verifiche effettuate da altre autorità competenti conformemente alle PTU. Per l’altra parte del veicolo, le autorità competenti devono tener
-conto, nella sua integralità, della tabella di equivalenza prevista all’articolo 13 delle
-Regole uniformi APTU.
+Per la parte del veicolo conforme a una PTU o a una parte di PTU, le autorità competenti devono accettare le verifiche effettuate da altre autorità competenti o da altri
+organismi di controllo conformemente alle PTU. Per l’altra parte del veicolo, le
+autorità competenti devono tener conto, nella sua integralità, della tabella di equivalenza prevista all’articolo 13 delle Regole uniformi APTU.
 Il rispetto:
 a)
 
@@ -6661,7 +6602,8 @@ di disposizioni identiche e di disposizioni dichiarate equivalenti;
 
 b)
 
-di disposizioni che non si riferiscono a un caso specifico; e
+di disposizioni che non si riferiscono a un caso specifico che ha conseguenze
+sulla compatibilità tecnica con la rete dello Stato parte interessato; e
 
 c)
 
@@ -6681,7 +6623,13 @@ in tutti gli Stati parti.
 § 2 Se un requisito o una disposizione è stato dichiarato equivalente in conformità
 all’articolo 13 delle Regole uniformi APTU, le valutazioni e i relativi esami, già
 effettuati e documentati, non sono ripetuti.
+
+117
+
+0.742.403.12
 Art. 6b
+
+Ferrovie
 
 Riconoscimento degli esami tecnici e funzionali
 
@@ -6689,33 +6637,32 @@ La Commissione di esperti tecnici può decidere di adottare regole destinate a e
 incluse in un allegato alle presenti Regole uniformi, nonché requisiti destinati a
 essere inclusi in una o più PTU concernenti il reciproco riconoscimento delle ispezioni tecniche, dei resoconti della manutenzione per i veicoli ammessi e degli esami
 funzionali, come ad esempio gli esami dei freni per i treni.
-
-118
-
-Mod. della COTIF. Prot. 1999
-
 Art. 7
-
-0.742.403.12
 
 Prescrizioni applicabili ai veicoli
 
-§ 1 Per essere e restare ammesso alla circolazione in traffico internazionale, un
-veicolo ferroviario deve rispettare:
+§ 1 Per essere ammesso alla circolazione in traffico internazionale, un veicolo
+ferroviario deve rispettare:
 a)
 
-le PTU; e
+le PTU applicabili; e
 
 b)
 
-le prescrizioni contenute nel RID, se applicabili.
+le prescrizioni contenute nel RID, se applicabili; e
 
+c)
+
+tutte le altre eventuali specificazioni per soddisfare i requisiti di base.
+
+§ 1a Conformemente alle presenti Regole uniformi, i veicoli ferroviari devono
+soddisfare le PTU valide al momento della loro ammissione, del loro ammodernamento o del loro rinnovo; tale conformità deve essere mantenuta per l’intero periodo
+di utilizzo del veicolo.
 § 2 In assenza di PTU applicabili al sottosistema, l’ammissione tecnica è fondata sui
 requisiti tecnici nazionali applicabili che sono in vigore, secondo l’articolo 12 delle
 Regole uniformi APTU, nello Stato parte in cui è stata presentata la domanda di
 ammissione tecnica.
-§ 3 Se le PTU non si riferiscono a tutti i requisiti essenziali o se sussistono casi
-specifici o punti aperti, l’ammissione tecnica è basata:
+§ 3 Se non sono in vigore tutte le PTU concernenti i veicoli ferroviari o se sussistono casi specifici o punti aperti, l’ammissione tecnica è basata:
 a)
 
 sulle disposizioni contenute nelle PTU;
@@ -6732,24 +6679,32 @@ Art. 7a
 
 Deroghe
 
-La Commissione di esperti tecnici adotta le direttive o le disposizioni vincolanti
-concernenti le deroghe alle disposizioni di cui all’articolo 7 e i metodi di valutazione
-che possono o devono essere utilizzati.
+La Commissione di esperti tecnici emana le direttive o le disposizioni vincolanti
+concernenti le deroghe alle ’PTU strutturali e funzionali.
+Tali direttive e disposizioni sono contenute nell’allegato B delle presenti Regole
+uniformi.
 Art. 8
 
 Prescrizioni applicabili all’infrastruttura ferroviaria
 
-§ 1 Per garantire che un veicolo ferroviario ammesso al traffico internazionale
-conformemente alle presenti Regole uniformi circoli in condizioni di sicurezza
-sull’infrastruttura ferroviaria e sia compatibile con quest’ultima, l’infrastruttura
-ferroviaria deve rispettare:
+§ 1 L’infrastruttura ferroviaria deve rispettare:
 a)
 
 le disposizioni contenute nelle PTU; e
 
 b)
 
-le disposizioni contenute nel RID, se applicabili.
+le disposizioni contenute nel RID, se applicabili; e
+
+c)
+
+tutte le altre eventuali specificazioni per soddisfare i requisiti di base.
+
+118
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
 
 § 2 L’ammissione dell’infrastruttura e la sorveglianza della sua manutenzione
 rimangono soggette alle disposizioni in vigore nello Stato parte in cui si trova
@@ -6764,12 +6719,6 @@ relative all’esercizio di un veicolo in traffico internazionale che figurano n
 § 2 Le imprese o amministrazioni che gestiscono negli Stati parti un’infrastruttura,
 compresi i sistemi di sicurezza delle circolazioni e di controllo, destinata e idonea a
 essere utilizzata in traffico internazionale sono tenute a rispettare le prescrizioni
-119
-
-0.742.403.12
-
-Ferrovie
-
 tecniche figuranti nelle PTU e ad osservarle in permanenza al momento della costruzione o della gestione di tale infrastruttura.
 Art. 10
 
@@ -6778,67 +6727,48 @@ pertinenti
 
 § 1 Il rilascio di un certificato tecnico fa riferimento al tipo di costruzione di un
 veicolo ferroviario o al veicolo ferroviario stesso.
-§ 2 La domanda di rilascio di un certificato tecnico può essere presentata:
-a)
-
-dal costruttore;
-
-b)
-
-da un’impresa di trasporto ferroviario;
-
-c)
-
-dal detentore del veicolo;
-
-d)
-
-dal proprietario del veicolo;
-
-e)
-
-dal gestore d’infrastruttura.
-
-§ 3 La domanda di certificato tecnico, comprese le dichiarazioni pertinenti, può
-essere presentata presso ogni autorità competente o organismo di uno degli Stati
-parti, nell’ambito delle competenze previste all’articolo 5.
+§ 2 [riservato]
+§ 3 La domanda di certificato tecnico può essere presentata presso l’autorità competente di ogni Stato parte.
+§ 3a La domanda di una verifica e del relativo certificato o dichiarazione PTU può
+essere presentata a qualsiasi organismo di controllo al quale un’autorità competente
+abbia trasferito, in tutto o in parte, la competenza per l’esecuzione delle verifiche,
+conformemente all’articolo 5 paragrafo 2.
 § 4 Se al veicolo si applica l’articolo 6 paragrafo 4, il richiedente indica gli Stati
 parti (eventualmente le tratte) per i quali i certificati tecnici servono a garantire la
-libera circolazione; in questo caso, le autorità e gli organismi di valutazione competenti cooperano al fine di facilitare il disbrigo della procedura per il richiedente.
+libera circolazione; in questo caso, le autorità e gli organismi di controllo competenti
+cooperano al fine di facilitare il disbrigo della procedura per il richiedente.
 § 5 Tutte le spese legate alla procedura d’ammissione sono a carico del richiedente,
 salvo disposizione contraria delle leggi e delle prescrizioni in vigore nello Stato in
-cui l’ammissione è concessa. Non è consentito il rilascio di ammissioni tecniche a
-fini di lucro.
+cui l’ammissione all’esercizio è concessa. Il rilascio da parte dell’autorità competente di ammissioni all’esercizio non è consentito a fini di lucro.
 § 5a Le decisioni, le valutazioni, gli esami ecc. sono eseguiti in modo non discriminatorio.
-§ 6 Il richiedente compila e allega alla sua domanda la documentazione tecnica e
-l’elenco dei compiti della manutenzione, contenenti le informazioni richieste nelle
-PTU. L’organismo di valutazione verifica, corregge e completa in modo appropriato
-le informazioni contenute nella suddetta documentazione, affinché essa rispecchi le
-caratteristiche del veicolo.
-§ 7 Ciascuna valutazione è documentata dal suo autore in un apposito rapporto che
-giustifica le valutazioni effettuate e che precisa le disposizioni secondo le quali
-l’oggetto è stato valutato e se quest’ultimo ha superato la valutazione o meno.
-§ 8 Chi presenta domanda per il rilascio di un certificato di esercizio secondo una
-procedura semplificata di ammissione tecnica (art. 4 par. 1 lett. b), allega alla domanda il certificato del tipo di costruzione, rilasciato secondo l’articolo 11 paragrafo
-2, e dimostra in modo appropriato che i veicoli per i quali richiede un certificato di
-esercizio corrispondono a questo tipo di costruzione.
-§ 9 Di regola, un certificato tecnico è rilasciato per una durata illimitata; il suo
-campo di applicazione può essere generale o circoscritto.
-120
-
-Mod. della COTIF. Prot. 1999
+§ 6 Il richiedente redige e allega alla sua domanda la documentazione tecnica contenente le informazioni richieste nelle PTU corrispondenti. L’organismo di controllo
+allestisce la documentazione tecnica.
+§ 7 Ciascuna verifica deve essere documentata dall’organismo di controllo in un
+apposito rapporto, che descrive gli esami effettuati e che precisa rispetto a quali
+disposizioni l’oggetto è stato esaminato e se la verifica è stata superata.
+119
 
 0.742.403.12
 
-§ 10 In caso di modifica di disposizioni pertinenti nelle prescrizioni di cui
-all’articolo 7, sulla base delle quali un tipo di costruzione è stato ammesso, e di
-assenza di disposizioni provvisorie pertinenti, lo Stato parte in cui è stato rilasciato il
-certificato del tipo di costruzione decide, previa consultazione con gli altri Stati nei
-quali il certificato è valido conformemente all’articolo 6, se il predetto certificato
-può mantenere la sua validità oppure se deve essere rinnovato. I criteri da verificare
-in caso di rinnovo di una ammissione del tipo di costruzione possono riguardare
-unicamente le disposizioni modificate. Il rinnovo dell’ammissione del tipo non
-pregiudica le ammissioni all’esercizio concesse sulla base dei tipi ammessi in precedenza.
+Ferrovie
+
+§ 8 Chi presenta domanda per il rilascio di un certificato di esercizio secondo la
+procedura di ammissione tecnica di cui all’art. 4 par. 1 lett. b), allega alla domanda il
+certificato del tipo di costruzione, rilasciato secondo l’articolo 11 paragrafo 2, e
+dimostra in modo appropriato che i veicoli per i quali richiede un certificato di
+esercizio corrispondono a questo tipo di costruzione.
+Per i nuovi veicoli ferroviari, un certificato di verifica PTU rilasciato da un organismo di controllo conformemente alle corrispondenti PTU costituisce una prova
+appropriata.
+§ 9 Di regola, un certificato tecnico è rilasciato per una durata illimitata; il suo
+campo di applicazione può essere generale o circoscritto.
+§ 10 In caso di modifica di disposizioni pertinenti nelle prescrizioni di cui all’articolo 7, sulla base delle quali un tipo di costruzione è stato ammesso, e di assenza di
+disposizioni provvisorie pertinenti, lo Stato parte in cui è stato rilasciato il certificato
+del tipo di costruzione decide, previa consultazione con gli altri Stati nei quali il
+certificato è valido conformemente all’articolo 6, se il predetto certificato può mantenere la sua validità oppure se deve essere rinnovato. I criteri da verificare in caso
+di rinnovo di una ammissione del tipo di costruzione possono riguardare unicamente
+le disposizioni modificate. Il rinnovo dell’ammissione del tipo di costruzione non
+pregiudica le ammissioni all’esercizio di veicoli ferroviari concesse sulla base dei
+tipi di costruzione ammessi in precedenza.
 § 11 In caso di rinnovo o ammodernamento, l’ente aggiudicatore o il costruttore
 invia allo Stato parte interessato la documentazione occorrente per descrivere il
 progetto. Lo Stato parte esamina questa documentazione e, tenendo conto della
@@ -6851,7 +6781,8 @@ previsti. Se è necessaria una nuova ammissione all’esercizio, lo Stato parte 
 quale misura applicare al progetto le disposizioni delle PTU pertinenti.
 Lo Stato parte prende la sua decisione al più tardi quattro mesi dopo la presentazione
 della documentazione completa da parte del richiedente.
-Qualora sia necessaria una nuova ammissione e le PTU non siano pienamente applicate, gli Stati parti notificano al Segretario generale:
+Qualora sia necessaria una nuova ammissione e le PTU non siano pienamente applicate, il veicolo ferroviario deve essere nuovamente ammesso secondo i criteri di cui
+all’articolo 6 paragrafo 4 e gli Stati parti notificano al Segretario generale:
 a)
 
 la ragione per cui una PTU non è pienamente applicata;
@@ -6862,9 +6793,17 @@ le caratteristiche tecniche applicabili invece delle PTU; e
 
 c)
 
-gli organismi responsabili della notifica delle informazioni richieste alle lettere a) e b).
+gli organismi responsabili della valutazione delle caratteristiche tecniche di
+cui alla lettera b).
 
 Il Segretario generale pubblica le informazioni notificate sul sito Internet dell’Organizzazione.
+
+120
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
+
 § 12 Il paragrafo 11 si applica per analogia a un certificato del tipo di costruzione e
 a ogni dichiarazione concernente la costruzione o gli elementi di costruzione pertinenti.
 Art. 10a
@@ -6875,25 +6814,20 @@ Regole concernenti il ritiro o la sospensione dei certificati tecnici
 la (prima) ammissione all’esercizio, constata una non conformità, deve informarne
 in modo dettagliato l’autorità che ha concesso la (prima) ammissione; se la non
 conformità riguarda un certificato del tipo di costruzione, l’autorità che l’ha rilasciato ne è ugualmente informata.
-
-121
-
-0.742.403.12
-
-Ferrovie
-
 § 2 Un certificato di esercizio può essere ritirato:
 a)
 
 se il veicolo ferroviario non è più conforme:
 – alle disposizioni contenute nelle PTU e nelle prescrizioni nazionali
-applicabili che sono in vigore conformemente all’articolo 12 delle Regole uniformi APTU, o
+applicabili che sono in vigore conformemente all’articolo 12 delle
+Regole uniformi APTU, o
 – alle condizioni particolari della sua ammissione di cui all’articolo 7a, o
 – alle prescrizioni relative alla costruzione e all’equipaggiamento contenute nel RID; o
 
 b)
 
-se il detentore non dà seguito alla richiesta dell’autorità competente di rimediare ai difetti nel termine stabilito; o
+se il detentore non dà seguito all’ingiunzione dell’autorità competente di
+rimediare ai difetti nel termine stabilito; o
 
 c)
 
@@ -6904,7 +6838,7 @@ se oneri e condizioni risultanti da un’ammissione ristretta secondo l’artico
 a)
 
 quando non sono eseguiti (o non sono svolti nei termini stabiliti) i controlli
-tecnici, le ispezioni, i lavori di ripristino e di manutenzione del veicolo ferroviario prescritti nel suo elenco dei compiti della manutenzione, nelle PTU,
+tecnici, le ispezioni, i lavori di ripristino e di manutenzione del veicolo ferroviario prescritti nella documentazione per la manutenzione, nelle PTU,
 nelle condizioni speciali di ammissione previste all’articolo 7a o nelle prescrizioni relative alla costruzione e all’equipaggiamento contenute nel RID;
 
 b)
@@ -6922,28 +6856,28 @@ se non sono rispettate le disposizioni nazionali applicabili in vigore conformem
 APTU; la validità del certificato è sospesa per gli Stati parti interessati.
 
 § 5 Il certificato di esercizio si estingue quando il veicolo ferroviario viene messo
-fuori servizio. Il collocamento fuori servizio deve essere comunicato all’autorità
-competente che ha concesso l’ammissione all’esercizio.
+fuori servizio. Il collocamento fuori servizio deve essere comunicato conformemente
+all’articolo 13 paragrafo 4.
+
+121
+
+0.742.403.12
+
+Ferrovie
+
 § 6 I paragrafi da 1 a 4 si applicano per analogia al certificato del tipo di costruzione.
 Art. 10b
 
 Regole relative alle valutazioni e alle procedure
 
-§ 1 La Commissione di esperti tecnici è competente per l’adozione di altre disposizioni vincolanti concernenti le valutazioni e le regole procedurali per l’ammissione
-tecnica.
+§ 1 La Commissione di esperti tecnici è competente per l’adozione di disposizioni
+vincolanti concernenti le valutazioni e le regole procedurali per l’ammissione tecnica. Le disposizioni per le valutazioni sono contenute nelle PTU corrispondenti.
 § 2 A titolo integrativo, ma non in contraddizione con le disposizioni stabilite dalla
 Commissione di esperti tecnici conformemente al paragrafo 1, gli Stati parti o le
 organizzazioni regionali possono adottare (o mantenere) disposizioni concernenti
-122
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
 procedure vincolanti, dettagliate e non discriminatorie relative alle valutazioni e ai
 requisiti in materia di dichiarazioni. Queste disposizioni sono notificate al Segretario
-generale, che ne informa la Commissione di esperti tecnici, e pubblicate
-dall’Organizzazione.
+generale, che ne informa la Commissione di esperti tecnici, e pubblicate dall’Organizzazione.
 Art. 11
 
 Certificati tecnici e dichiarazioni
@@ -6958,7 +6892,7 @@ veicolo ferroviario;
 
 b)
 
-contiene in allegato la documentazione tecnica e il resoconto della manutenzione;
+contiene in allegato la documentazione tecnica;
 
 c)
 
@@ -6980,7 +6914,12 @@ e reca la firma dell’autorità;
 
 g)
 
-se necessario, specifica la durata della validità.
+se necessario, specifica la durata della validità;
+
+h)
+
+per i veicoli che sottostanno all’articolo 6 paragrafo 4, contiene copia delle
+ulteriori ammissioni nazionali esistenti.
 
 § 3 Il certificato di esercizio comprende:
 a)
@@ -7000,14 +6939,50 @@ d)
 
 se necessario, la durata di validità.
 
+122
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
+
 § 4 Il certificato di esercizio può riferirsi a un gruppo di veicoli singoli dello stesso
 tipo. In questo caso le informazioni richieste sulla base del paragrafo 3 sono specificate in modo che siano identificabili per ciascuno dei veicoli appartenenti al gruppo
 e la documentazione tecnica contiene un elenco della documentazione identificabile
 concernente le verifiche condotte su ciascun veicolo.
-§ 5 La documentazione tecnica e l’elenco dei compiti della manutenzione contengono le informazioni richieste in conformità alle disposizioni delle PTU.
+§ 5 La documentazione tecnica contiene le informazioni richieste in conformità alle
+disposizioni delle PTU.
 § 6 I certificati sono emessi in una delle lingue di lavoro conformemente all’articolo
 1 paragrafo 6 della Convenzione.
-§ 7 I certificati e le dichiarazioni sono notificati al richiedente.
+§ 7 I certificati di cui ai paragrafi 2 e 3 sono trasmessi al richiedente dall’autorità
+competente.
+§ 8 Il certificato di esercizio si riferisce all’oggetto. Una volta che il veicolo è in
+circolazione, se il detentore del certificato di esercizio (comprendente la documentazione tecnica) non coincide con l’attuale detentore del veicolo, il primo consegna
+immediatamente all’attuale detentore il certificato di esercizio unitamente alla documentazione per la manutenzione e mette a disposizione tutte le istruzioni ancora in
+suo possesso riguardanti la manutenzione e l’esercizio.
+§ 9 Il paragrafo 8 si applica per analogia ai veicoli e ai materiali ferroviari ammessi
+in conformità all’articolo 19; la documentazione pertinente è costituita da documenti
+relativi all’ammissione e da qualsiasi altro documento contenente informazioni in
+tutto o in parte simili a quelle richieste per la documentazione tecnica e la documentazione per la manutenzione.
+Art. 12
+
+Modelli uniformi
+
+§ 1 L’Organizzazione prescrive modelli uniformi per i certificati menzionati
+all’articolo 11 e per il rapporto di valutazione conformemente all’articolo 10 paragrafo 7.
+§ 2 I modelli sono elaborati e adottati dalla Commissione di esperti tecnici e pubblicati sul sito Internet dell’Organizzazione.
+§ 3 La Commissione di esperti tecnici può decidere di autorizzare e riconoscere
+come sostituti equivalenti certificati predisposti secondo modelli prestabiliti diversi
+da quelli prescritti nelle presenti Regole uniformi, ma che contengono le informazioni richieste in conformità all’articolo 11.
+Art. 13
+
+Registri
+
+§ 1 È creato un registro di immatricolazione nazionale (NVR) corrispondente alle
+specificazioni approvate dalla Commissione di esperti tecnici. Sotto forma di banca
+dati elettronica, esso contiene le informazioni sui veicoli ferroviari per i quali è stato
+rilasciato un certificato di esercizio. Il registro comprende anche i veicoli ferroviari
+ammessi secondo l’articolo 19; può includere veicoli ferroviari ammessi solo alla
+circolazione nel traffico nazionale.
 
 123
 
@@ -7015,55 +6990,29 @@ concernente le verifiche condotte su ciascun veicolo.
 
 Ferrovie
 
-§ 8 Il certificato di esercizio si riferisce all’oggetto. Una volta che il veicolo è in
-circolazione, se il detentore del certificato di esercizio (comprendente la documentazione tecnica e l’elenco dei compiti della manutenzione) non coincide con l’attuale
-detentore del veicolo, il primo rimette immediatamente all’attuale detentore il certificato di esercizio unitamente al resoconto della manutenzione e mette a disposizione tutte le istruzioni dettagliate (supplementari) riguardanti la manutenzione e
-l’esercizio, tuttora in suo possesso.
-§ 9 Il paragrafo 8 si applica per analogia ai veicoli e ai materiali ferroviari ammessi
-in conformità all’articolo 19; la documentazione pertinente è costituita da documenti
-relativi all’ammissione e da qualsiasi altro documento contenente informazioni in
-tutto o in parte simili a quelle richieste per la documentazione tecnica, l’elenco dei
-compiti della manutenzione e il resoconto della manutenzione.
-Art. 12
-
-Modelli uniformi
-
-§ 1 L’Organizzazione prescrive modelli uniformi per i certificati menzionati
-all’articolo 11, le dichiarazioni decise secondo l’articolo 4 paragrafo 2 e il rapporto
-di valutazione conforme all’articolo 10 paragrafo 7.
-§ 2 I modelli sono elaborati e adottati dalla Commissione di esperti tecnici.
-§ 3 La Commissione di esperti tecnici può decidere di autorizzare e riconoscere
-come sostituti equivalenti certificati e dichiarazioni predisposti secondo modelli
-prestabiliti diversi da quelli prescritti nelle presenti Regole uniformi, ma che contengono le informazioni richieste in conformità all’articolo 11.
-Art. 13
-
-Registri
-
-§ 1 Sotto la responsabilità dell’Organizzazione e nella forma di banca dati elettronica, è allestito e aggiornato un registro contenente informazioni sui veicoli ferroviari
-per i quali è stato rilasciato un certificato di esercizio e sui tipi di costruzione per i
-quali è stato concesso un certificato del tipo di costruzione. Il registro comprende i
-veicoli ferroviari ammessi secondo l’articolo 19; può includere veicoli ferroviari
-ammessi solo alla circolazione nel traffico nazionale.
-§ 2 La banca dati comprende anche un registro contenente informazioni sulle autorità competenti e gli organismi ai quali è stata trasferita la competenza in conformità
-all’articolo 5, nonché sui controllori accreditati/riconosciuti secondo l’articolo 15
-paragrafo 2.
-§ 3 La Commissione di esperti tecnici può decidere di inserire nella banca dati altre
-informazioni da utilizzare nell’esercizio ferroviario, come ad esempio dati su dichiarazioni, ispezioni e manutenzione dei veicoli ammessi (compresa la successiva
-ispezione prevista) e dati su incidenti e incidenti tecnici nonché su registri riguardanti la codificazione di veicoli, siti, imprese di trasporto ferroviario, detentori,
-gestori d’infrastruttura, officine, costruttori e organismi incaricati della manutenzione (ECM).
-
-124
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
-§ 4 La Commissione di esperti tecnici definisce l’architettura tecnico-funzionale
-della banca dati nonché le informazioni necessarie, la data e le modalità di fornitura
-dei dati, la natura dei diritti di accesso e altre disposizioni amministrative e organizzative, comprese quelle riguardanti la struttura della banca dati da utilizzare. Al
-Segretario generale sono sempre notificati senza indugio il cambiamento di detentore, il cambiamento di ECM, i collocamenti fuori servizio, le immobilizzazioni
-ufficiali, la sospensione o il ritiro di certificati, le dichiarazioni o gli altri resoconti e
-i cambiamenti concernenti i veicoli, in deroga al tipo di costruzione ammesso.
+§ 1a L’Organizzazione crea e tiene aggiornato o rende accessibile un registro dei
+certificati rilasciati dagli organismi incaricati della manutenzione (ECM) e degli
+organismi di certificazione degli ECM.
+§ 1b L’Organizzazione crea e tiene aggiornato o rende accessibile un registro dei
+codici di registrazione dei detentori dei veicoli.
+§ 2 [riservato]
+§ 3 La Commissione di esperti tecnici può decidere di inserire in una banca dati
+altre informazioni da utilizzare nell’esercizio ferroviario, come ad esempio i tipi di
+costruzione, dati su dichiarazioni, ispezioni e manutenzione dei veicoli ammessi
+(compresa la successiva ispezione prevista), informazioni necessarie a stabilire la
+compatibilità tra un veicolo e la rete e dati su incidenti e incidenti tecnici nonché su
+registri riguardanti la codificazione di veicoli, siti, imprese di trasporto ferroviario,
+detentori, gestori d’infrastruttura, officine, ecc.
+§ 4 La Commissione di esperti tecnici decide in merito a modifiche, fusioni o abolizioni dei registri e delle banche dati descritti nel presente articolo. Essa definisce
+l’architettura tecnico-funzionale dei registri descritti nel presente articolo e può
+anche stabilire quali dati sono necessari, quando e come devono essere forniti, la
+natura dei diritti di accesso e altre disposizioni amministrative e organizzative,
+comprese quelle riguardanti la struttura della banca dati da utilizzare. Il titolare della
+registrazione deve sempre notificare senza indugio all’organismo responsabile del
+registro il cambiamento di detentore, il cambiamento di ECM, i collocamenti fuori
+servizio, le immobilizzazioni ufficiali, la sospensione o il ritiro di certificati, le
+dichiarazioni o gli altri resoconti e i cambiamenti concernenti i veicoli, in deroga al
+tipo di costruzione ammesso.
 § 5 Nell’applicazione del presente articolo, la Commissione di esperti tecnici prende
 in considerazione i registri allestiti dagli Stati parti e dalle organizzazioni regionali
 in modo da evitare oneri eccessivi per le parti interessate, quali le organizzazioni
@@ -7071,92 +7020,111 @@ regionali, gli Stati parti, le autorità competenti e l’industria. Allo scopo 
 minimo anche i costi dell’Organizzazione e di ottenere sistemi di registri coerenti,
 tutte le parti interessate coordinano con l’Organizzazione i loro piani e lo sviluppo
 dei registri che rientrano nel campo di applicazione delle presenti Regole uniformi.
-§ 6 Le informazioni registrate nella banca dati sono considerate, fino a prova del
-contrario, come dimostrazione dell’ammissione tecnica di un veicolo ferroviario.
+§ 6 Le informazioni registrate nella banca dati di cui al paragrafo 1 sono considerate, fino a prova del contrario, come prova dell’ammissione tecnica di un veicolo
+ferroviario.
 § 7 La Commissione di esperti tecnici può decidere che le spese di allestimento e
-funzionamento della banca dati siano sostenute, in tutto o in parte, dagli utenti;
-mentre la fornitura e la modifica dei dati sono gratuite, la loro consultazione può
-essere sottoposta all’obbligo del pagamento di una tassa.
+funzionamento della banca dati siano sostenute, in tutto o in parte, dagli utenti.
 Art. 14
 
 Iscrizioni e segni
 
-§ 1 I veicoli ferroviari ammessi alla circolazione devono riportare:
-a)
+§ 1 I veicoli ferroviari ammessi alla circolazione devono riportare le iscrizioni e i
+segni previsti nelle PTU, tra cui anche un numero unico del veicolo.
+L’autorità competente per il (primo) rilascio dell’ammissione all’esercizio è tenuta
+ad assicurarsi che a ciascun veicolo sia assegnato un codice alfanumerico di identificazione. Questo codice, che include il codice del (primo) Paese ad aver ammesso il
+124
 
-un’indicazione da cui risulti in modo inequivocabile che sono stati ammessi
-alla circolazione in traffico internazionale in conformità alle presenti Regole
-uniformi; e
+Mod. della COTIF. Prot. 1999
 
-b)
+0.742.403.12
 
-le altre iscrizioni e gli altri segni prescritti nelle PTU, compreso un codice di
-identificazione unico (il numero del veicolo).
-
-L’autorità competente per il rilascio dell’ammissione all’esercizio è tenuta ad assicurarsi che a ciascun veicolo sia assegnato un codice alfanumerico di identificazione.
-Questo codice, che include il codice del (primo) Paese ad aver ammesso il veicolo,
-deve essere riportato su ciascun veicolo e iscritto nel registro di immatricolazione
-nazionale (RIN), come previsto all’articolo 13.
-§ 2 La Commissione di esperti tecnici definisce il segno previsto al paragrafo 1
-lettera a) e i termini transitori entro i quali i veicoli ferroviari ammessi alla circolazione nel traffico internazionale possono portare ancora iscrizioni e segni in deroga a
-quelli prescritti al paragrafo 1.
+veicolo, deve essere riportato su ciascun veicolo e iscritto nel registro di immatricolazione nazionale (NVR) di suddetto Stato.
+§ 2 La Commissione di esperti tecnici può definire un segno indicante che il veicolo
+che lo riporta è stato ammesso alla circolazione in traffico internazionale conformemente alle presenti Regole uniformi.
+§ 3 La Commissione di esperti tecnici può stabilire i termini transitori entro i quali i
+veicoli ferroviari ammessi alla circolazione nel traffico internazionale possono
+portare ancora iscrizioni e segni in deroga a quelli prescritti ai paragrafi 1 e 2.
 Art. 15
 
 Manutenzione
 
-§ 1 I veicoli ferroviari e gli altri materiali ferroviari devono essere mantenuti in uno
-stato tale da rispettare le disposizioni stabilite nelle PTU e soddisfarle in permanenza, non compromettere in alcun modo la sicurezza di esercizio e non danneggiare
+§ 1 I veicoli ferroviari devono essere mantenuti in uno stato tale da rispettare le
+disposizioni dell’articolo 7. Lo stato dei veicoli non deve compromettere in alcun
+modo la sicurezza di esercizio e il loro utilizzo nel traffico internazionale non deve
+danneggiare l’infrastruttura, l’ambiente e la salute pubblica. A questo scopo, i veicoli ferroviari devono essere resi disponibili per la manutenzione, le ispezioni e il
+ripristino e sottoposti a questo tipo di lavori, così come prescritto nella documentazione per la manutenzione. Il detentore è tenuto a nominare a tale scopo un ECM.
+§ 2 Un ECM registrato nella banca dati prevista all’articolo 13 è assegnato a ciascun
+veicolo prima della sua ammissione all’esercizio o della sua utilizzazione sulla rete.
+L’ECM garantisce, mediante un sistema di manutenzione, che i veicoli di cui gli è
+stata affidata la manutenzione sono idonei a circolare in condizioni di sicurezza.
+L’ECM può fare capo a partner contrattuali, officine di manutenzione incluse.
+La Commissione di esperti tecnici è responsabile dell’adozione e delle modifiche
+delle prescrizioni in materia di certificazione e di verifica applicabili agli ECM e alle
+officine di manutenzione. Tali prescrizioni sono contenute nell’allegato A delle
+presenti Regole uniformi.
+L’ECM di un carro deve essere certificato da un organismo di certificazione degli
+ECM accreditato o riconosciuto in uno degli Stati parti, conformemente all’allegato
+A delle presenti Regole uniformi.
+§ 3 Il detentore del veicolo mette a disposizione dell’ECM, nei limiti di quanto
+necessario ai fini della manutenzione, tutte le informazioni relative alle prescrizioni
+in materia di manutenzione, monitoraggio continuo o regolare e sospensione
+dell’esercizio.
+L’ECM garantisce pertanto, direttamente o per il tramite del detentore, che il gestore
+dell’esercizio ferroviario disponga di informazioni affidabili sulla manutenzione e
+sulle limitazioni dell’esercizio, necessarie per la sicurezza dell’esercizio.
+Il gestore dell’esercizio ferroviario, dal canto suo, fornisce in tempo utile all’ECM,
+direttamente o per il tramite del detentore, le informazioni riguardanti la gestione dei
+veicoli ferroviari di competenza dell’ECM (incluso chilometri percorsi, modo e
+misura di utilizzo, incidenti tecnici o incidenti).
+§ 4 L’ECM di un veicolo ammesso redige e aggiorna la documentazione per la
+manutenzione e un resoconto della manutenzione per il veicolo. L’ECM deve infor-
+
 125
 
 0.742.403.12
 
 Ferrovie
 
-l’infrastruttura, l’ambiente e la salute pubblica con la loro utilizzazione nel traffico
-internazionale. A questo scopo, i veicoli e gli altri materiali ferroviari devono essere
-disponibili per la manutenzione, le ispezioni e il ripristino ed essere sottoposti a
-questo tipo di lavori così come prescritti nell’elenco dei compiti della manutenzione
-allegato al certificato di esercizio, nelle PTU, nelle condizioni speciali di ammissione di cui all’articolo 7a e nelle prescrizioni contenute nel RID.
-§ 2 Un organismo incaricato della manutenzione (ECM), registrato nella banca dati
-prevista all’articolo 13, è assegnato a ciascun veicolo prima della sua ammissione
-all’esercizio o della sua utilizzazione sulla rete. Possono fungere da ECM
-un’impresa ferroviaria, un gestore d’infrastruttura o un detentore. L’ECM garantisce, mediante un sistema di manutenzione, che i veicoli di cui gli è stata affidata la
-manutenzione sono idonei a circolare in condizioni di sicurezza. L’ECM esegue esso
-stesso la manutenzione o incarica apposite officine con cui ha stipulato dei contratti.
-L’ECM di un carro dispone di un certificato valido rilasciato da un controllore
-esterno accreditato/riconosciuto in uno degli Stati parti.
-La Commissione di esperti tecnici adotta regole dettagliate complementari riguardanti la certificazione e il controllo degli ECM, i controllori accreditati/riconosciuti,
-il loro accreditamento/riconoscimento nonché i controlli e i certificati di controllo.
-Le suddette regole precisano se sono equivalenti ai criteri applicabili al sistema di
-certificazione degli ECM adottato in seno alla Comunità europea o negli Stati in cui
-vige la legislazione comunitaria a seguito di accordi internazionali conclusi con la
-Comunità europea.
-Queste regole, che comprendono anche regole relative al ritiro e alla sospensione dei
-certificati e degli accreditamenti, sono definite in un allegato alle presenti Regole
-uniformi di cui sono parte integrante.
-§ 3 L’impresa che gestisce l’esercizio ferroviario è responsabile della circolazione
-dei treni in condizioni di sicurezza e assicura l’adeguata manutenzione dei veicoli in
-circolazione. L’ECM garantisce pertanto che il gestore dell’esercizio ferroviario
-disponga di informazioni affidabili sui dati e i processi di manutenzione e il gestore
-dell’esercizio ferroviario fornisce in tempo utile all’ECM le informazioni e i dati
-riguardanti la gestione dei veicoli e degli altri materiali ferroviari di competenza
-dell’ECM. In entrambi i casi, le informazioni e i dati pertinenti sono specificati
-nell’allegato indicato al paragrafo 2.
-§ 4 L’ECM di un veicolo ammesso redige e aggiorna un resoconto della manutenzione per questo veicolo. Il resoconto è tenuto a disposizione dell’autorità nazionale
-competente che può controllarlo.
-§ 5 La Commissione di esperti tecnici può adottare linee guida o regolamentazioni
-sulla certificazione e il controllo delle officine di manutenzione e sul riconoscimento
-reciproco dei certificati e dei controlli. Le regolamentazioni previste nel presente
-paragrafo sono definite in un allegato alle presenti Regole uniformi di cui fanno
-parte integrante e sono pubblicate sul sito Internet dell’Organizzazione.
+mare il detentore sugli aggiornamenti del resoconto. La documentazione e i resoconti sono messi a disposizione dell’autorità nazionale competente per il controllo.
+Art. 15a
 
-126
+Formazione dei treni ed esercizio
 
-Mod. della COTIF. Prot. 1999
+§ 1 L’impresa di trasporto ferroviario deve controllare i rischi legati alla propria
+attività e, in particolare, all’esercizio dei treni. In tal senso deve assicurare che i treni
+soddisfino i criteri di base. Deve in particolare:
+a)
 
+assicurare la formazione e preparazione sicura e corretta dei treni, tra l’altro
+mediante controlli prima della loro partenza;
+
+b)
+
+tenere conto delle informazioni necessarie all’esercizio sicuro di ogni veicolo, incluse le possibili limitazioni dell’esercizio;
+
+c)
+
+utilizzare sempre i veicoli nel rispetto delle condizioni e limitazioni di utilizzo;
+
+d)
+
+rispettare le prescrizioni in materia di trasporto internazionale, come le specificazioni contenute nelle PTU corrispondenti;
+
+e)
+
+garantire che a ogni veicolo in esercizio sia stato assegnato un ECM e che
+quest’ultimo disponga, se necessario, di un certificato valido.
+
+§ 2 Le prescrizioni di cui al paragrafo 1 si applicano per analogia agli organismi che
+non sono imprese di trasporto ferroviario e che provvedono all’esercizio di treni
+sotto la propria responsabilità.
+§ 3 Nei limiti di quanto necessario ai fini dell’esercizio, il detentore fornisce a ogni
+impresa di trasporto ferroviario responsabile dell’esercizio del veicolo le informazioni relative a condizioni e limitazioni di utilizzo, manutenzione e monitoraggio
+continuo o regolare.
+§ 4 Nei limiti di quanto necessario ai fini dell’esercizio, il gestore dell’infrastruttura
+fornisce a ogni impresa di trasporto ferroviario responsabile dell’esercizio di veicoli
+sulla propria rete le informazioni relative alle caratteristiche dell’infrastruttura.
 Art. 16
-
-0.742.403.12
 
 Incidenti, incidenti tecnici e avarie gravi
 
@@ -7172,9 +7140,16 @@ b)
 
 a stabilire le cause dell’incidente, dell’incidente tecnico o dell’avaria grave.
 
-§ 1a Le misure previste al paragrafo 1 devono essere coordinate. Questo coordinamento incombe al gestore d’infrastruttura, salvo prescrizione contraria delle disposizioni vigenti nello Stato interessato. Oltre a imporre alle parti interessate l’obbligo di
-eseguire un’indagine, lo Stato parte può richiedere l’esecuzione di un’indagine
+§ 1a Le misure previste al paragrafo 1 devono essere coordinate. Questo coordinamento spetta al gestore d’infrastruttura, salvo prescrizione contraria delle disposizioni vigenti nello Stato interessato. Oltre a imporre alle parti interessate l’obbligo di
+eseguire un’indagine, lo Stato parte può chiedere che venga effettuata un’indagine
 indipendente.
+
+126
+
+Mod. della COTIF. Prot. 1999
+
+0.742.403.12
+
 § 2 Un veicolo è considerato gravemente avariato quando non è possibile ripararlo
 con un intervento di piccola portata che gli permetterebbe di essere integrato in un
 treno e di circolare sulle proprie ruote senza pericolo per l’esercizio. Se la riparazione può essere portata a termine in meno di 72 ore o se i costi complessivi sono
@@ -7183,28 +7158,20 @@ inferiori a 0,18 milioni di DSP, l’avaria non è considerata grave.
 Quest’autorità o questo organismo può chiedere che il veicolo avariato sia presentato, possibilmente dopo la riparazione, per verificare la validità dell’ammissione
 all’esercizio concessa. Se del caso, dovrà essere rinnovata la procedura relativa alla
 concessione dell’ammissione all’esercizio.
-§ 4 Gli Stati parti tengono dei registri, pubblicano dei rapporti d’indagine contenenti
-le loro conclusioni e raccomandazioni, informano l’autorità responsabile del rilascio
-dei certificati di ammissione e l’Organizzazione sulle cause degli incidenti, degli
-incidenti tecnici e delle avarie gravi nel traffico internazionale accaduti sul loro
-territorio. La Commissione di esperti tecnici può esaminare le cause degli incidenti
-gravi, degli incidenti tecnici e delle avarie gravi nel traffico internazionale nell’ottica
-di un eventuale adeguamento delle prescrizioni per la costruzione e la gestione dei
-veicoli ferroviari e di altri materiali ferroviari e, se necessario, può decidere in breve
-tempo di ordinare agli Stati parti di sospendere i certificati di esercizio, i certificati
-del tipo di costruzione o le dichiarazioni pertinenti.
+§ 4 Gli Stati parti tengono registri, pubblicano rapporti d’indagine contenenti le loro
+conclusioni e raccomandazioni, informano le autorità responsabili interessate e
+l’Organizzazione sulle cause degli incidenti, degli incidenti tecnici e delle avarie
+gravi nel traffico internazionale accaduti sul loro territorio. La Commissione di
+esperti tecnici può esaminare le cause degli incidenti gravi, degli incidenti tecnici e
+delle avarie gravi nel traffico internazionale nell’ottica di un eventuale adeguamento
+delle prescrizioni per la costruzione e la gestione dei veicoli ferroviari e, se necessario, può decidere in breve tempo di ordinare agli Stati parti di sospendere i certificati
+di esercizio, i certificati del tipo di costruzione o le dichiarazioni pertinenti.
 § 5 La Commissione di esperti tecnici può elaborare e adottare ulteriori regole
 obbligatorie riguardanti le indagini su incidenti gravi, incidenti tecnici e avarie gravi,
 nonché requisiti concernenti gli organismi d’indagine indipendenti di uno Stato e la
 forma e il contenuto dei rapporti. Essa può anche modificare i valori/numeri di cui al
 paragrafo 2 e all’articolo 2 lettera ff).
-
-127
-
-0.742.403.12
 Art. 17
-
-Ferrovie
 
 Immobilizzazione e rifiuto dei veicoli
 
@@ -7213,6 +7180,8 @@ infrastruttura non possono rifiutare o immobilizzare veicoli ferroviari per impe
 che circolino su infrastrutture ferroviarie compatibili se sono rispettate le presenti
 Regole uniformi, le prescrizioni contenute nelle PTU, le eventuali condizioni speciali di ammissione definite dall’autorità di ammissione, nonché le prescrizioni di
 costruzione e di esercizio contenute nel RID.
+Il presente articolo non ha effetto sugli obblighi dell’impresa di trasporto ferroviario
+derivanti dall’articolo 15a.
 § 2 L’autorità competente può ispezionare e immobilizzare un veicolo qualora si
 presuma un mancato rispetto del paragrafo 1; tuttavia, l’esame volto ad acquisire la
 certezza deve essere eseguito il più rapidamente possibile e, in ogni caso, entro 24
@@ -7220,7 +7189,13 @@ ore.
 § 3 Se uno Stato parte non sospende o non ritira un certificato entro il termine
 previsto all’articolo 5 paragrafo 7 o all’articolo 16 paragrafo 4, altri Stati parti hanno
 il diritto di rifiutare o di immobilizzare i veicoli interessati.
+
+127
+
+0.742.403.12
 Art. 18
+
+Ferrovie
 
 Inosservanza delle prescrizioni
 
@@ -7228,61 +7203,54 @@ Inosservanza delle prescrizioni
 giuridiche risultanti dall’inosservanza delle presenti Regole uniformi e delle PTU
 sono disciplinate dalle disposizioni vigenti nello Stato parte la cui autorità competente ha concesso la prima ammissione all’esercizio, comprese le regole relative ai
 conflitti di leggi.
-§ 2 Le conseguenze in diritto civile e penale risultanti dall’inosservanza delle presenti Regole uniformi sono disciplinate, per quanto riguarda l’infrastruttura, dalle
-disposizioni vigenti nello Stato parte in cui il gestore dell’infrastruttura ha la sede,
-comprese le regole relative ai conflitti di leggi.
+§ 2 Le conseguenze in diritto civile e penale risultanti dall’inosservanza delle presenti Regole uniformi e delle PTU sono disciplinate, per quanto riguarda l’infrastruttura, dalle disposizioni vigenti nello Stato parte in cui il gestore dell’infrastruttura ha
+la sede, comprese le regole relative ai conflitti di leggi.
 Art. 19
 
 Disposizioni transitorie
 
-§ 1 L’articolo 3 paragrafo 1 si applica ai veicoli esistenti, rinnovati e ammodernati.
-Per i veicoli che sono stati ammessi al traffico internazionale sulla base del RIV, del
-RIC o di altri accordi internazionali pertinenti e che sono adeguatamente contrassegnati vigono le disposizioni transitorie previste in questo articolo.
-§ 2 Alla data di entrata in vigore delle presenti Regole uniformi, i veicoli esistenti
+§ 1 [riservato]
+§ 2 Le presenti Regole uniformi non hanno effetto sulle ammissioni all’esercizio
+rilasciate prima del 1° gennaio 2011 per i veicoli esistenti al 1° gennaio 2011 e
 muniti dell’iscrizione RIV o RIC come prova della loro conformità attuale alle
 disposizioni tecniche dell’accordo RIV 2000 (edizione rivista del 1° gennaio 2004) o
-dell’accordo RIC sono considerati ammessi, conformemente alla loro compatibilità
-con le infrastrutture ferroviarie (indicata dalle iscrizioni sul veicolo), alla circolazione sulle reti degli Stati parti per le quali sono stati ammessi da uno degli Stati
-parti.
-§ 2a I veicoli esistenti su cui non sono riportate le iscrizioni RIV o RIC, ma che
-sono stati ammessi e contrassegnati in conformità ad accordi bilaterali o multilaterali
-tra Stati parti notificati all’Organizzazione sono ugualmente considerati ammessi
-alla circolazione sulle reti coperte dal rispettivo accordo.
-
-128
-
-Mod. della COTIF. Prot. 1999
-
-0.742.403.12
-
-§ 3 L’ammissione transitoria conforme ai paragrafi 2 e 2a è valida fino a quando il
-veicolo necessita di una nuova ammissione secondo l’articolo 10 paragrafo 11.
-§ 4 Le iscrizioni RIV e RIC o altre iscrizioni accettate dalla Commissione di esperti
-tecnici e riportate sul veicolo, nonché i dati registrati nella banca dati prevista
-all’articolo 13 sono considerati prove sufficienti dell’ammissione. Qualsiasi modifica non autorizzata di queste iscrizioni è considerata una frode e come tale è punita in
-conformità alla legislazione nazionale.
+dell’accordo RIC, né per i veicoli esistenti sprovvisti dell’iscrizione RIV o RIC ma
+che tuttavia sono ammessi e contrassegnati sulla base di accordi bilaterali o multilateri tra gli Stati parti notificati all’Organizzazione.
+’§ 3 Fatto salvo il paragrafo 5, l’ammissione originaria di cui al paragrafo 2 è valida
+fino a quando il veicolo necessita di una nuova ammissione secondo l’articolo 10
+paragrafo 11.
+§ 4 Le iscrizioni e i segni di cui all’articolo 14 nonché i dati registrati nella banca
+dati prevista all’articolo 13 paragrafo 1 sono considerati prove sufficienti dell’ammissione. Qualsiasi modifica non autorizzata di queste iscrizioni è considerata
+una frode e come tale è punita in conformità alla legislazione nazionale.
 § 5 A prescindere da questa disposizione transitoria, il veicolo e la sua documentazione devono essere conformi alle disposizioni delle PTU in vigore riguardanti le
 iscrizioni e la manutenzione; deve essere ugualmente garantita la conformità alle
 disposizioni del RID in vigore, qualora applicabili. La Commissione di esperti
-tecnici può anche decidere che le disposizioni concernenti la sicurezza, introdotte
-nelle PTU, devono essere rispettate entro un termine stabilito, senza tener conto
-delle disposizioni transitorie.
-§ 6 I veicoli esistenti che non rientrano nel campo di applicazione dei paragrafi 2 e
-2a possono essere ammessi all’esercizio su richiesta di un richiedente all’autorità
+tecnici può anche decidere, per ragioni di sicurezza o di interoperabilità debitamente
+motivate, che le disposizioni introdotte nelle PTU devono essere rispettate entro un
+termine stabilito.
+§ 6 I veicoli esistenti che non rientrano nel campo di applicazione dei paragrafi 2
+possono essere ammessi all’esercizio su richiesta di un richiedente all’autorità
 competente. Quest’ultima può esigere dal richiedente informazioni tecniche aggiuntive, analisi di rischio e/o controlli dei veicoli, prima di concedere un’ammissione di
 esercizio complementare. Le autorità competenti devono tuttavia tener conto, nella
 sua integralità, della tabella di equivalenza prevista all’articolo 13 delle Regole
 uniformi APTU.
 § 7 La Commissione di esperti tecnici può adottare altre disposizioni transitorie.
+
+128
+
+Mod. della COTIF. Prot. 1999
+
 Art. 20
+
+0.742.403.12
 
 Controversie
 
-Due o più Stati parti che hanno una controversia relativa all’ammissione tecnica di
-veicoli e di altri materiali ferroviari destinati ad essere utilizzati in traffico internazionale possono deferirla alla Commissione di esperti tecnici, se non sono riusciti
-a risolverla mediante una negoziazione diretta. Tali controversie possono altresì
-essere sottoposte, in conformità alla procedura di cui al Titolo V della Convenzione,
-al tribunale arbitrale.
+Le controversie relative all’ammissione tecnica di veicoli ferroviari destinati ad
+essere utilizzati in traffico internazionale possono essere deferite alla Commissione
+di esperti tecnici, se non sono state risolte mediante una negoziazione diretta tra le
+parti interessate. Tali controversie possono altresì essere sottoposte, in conformità
+alla procedura di cui al Titolo V della Convenzione, al tribunale arbitrale.
 
 129
 
@@ -7290,7 +7258,7 @@ al tribunale arbitrale.
 
 Ferrovie
 
-Campo d’applicazione il 6 maggio 201516
+Campo d’applicazione il 6 maggio 201518
 Stati partecipanti
 
 Ratifica
@@ -7376,7 +7344,7 @@ Spagnab
 10 febbraio
 18 giugno
 
-16
+18
 
 130
 
@@ -7572,14 +7540,14 @@ Entrata in vigore per la Svizzera il 1° luglio 2011
 
 A seguito della decisione relativa all’adesione dell’Unione europea alla COTIF,
 adottata il 23 giugno 2011 dalla 10a Assemblea generale dell’Organizzazione intergovernativa per i trasporti internazionali per ferrovia (OTIF), la Svizzera ha depositato la seguente dichiarazione:
-«Conformemente all’articolo 42 della Convenzione del 9 maggio 198017 relativa ai
+«Conformemente all’articolo 42 della Convenzione del 9 maggio 198019 relativa ai
 trasporti internazionali per ferrovia, modificata dal Protocollo di Vilnius del 3 giugno 1999 (COTIF), e all’articolo 11 dell’Accordo del 23 giugno 2011 relativo
 all’adesione dell’Unione europea alla COTIF, la Confederazione Svizzera dichiara
 che non applicherà, nelle relazioni reciproche con l’Unione europea e i suoi Stati
 membri e con gli Stati membri dell’Associazione europea di libero scambio (AELS),
 le disposizioni della COTIF che risultino in contraddizione con:
 
-17
+19
 
 RS 0.742.403.1
 
@@ -7591,7 +7559,7 @@ Ferrovie
 
 –
 
-i diritti e gli obblighi derivanti dall’Accordo del 21 giugno 199918 tra la
+i diritti e gli obblighi derivanti dall’Accordo del 21 giugno 199920 tra la
 Confederazione Svizzera e la Comunità europea sul trasporto di merci e di
 passeggeri su strada e per ferrovia,
 
@@ -7599,14 +7567,14 @@ passeggeri su strada e per ferrovia,
 
 i diritti e gli obblighi dell’allegato P della Convenzione del 4 gennaio 1960
 istitutiva dell’AELS nella versione dell’Accordo di emendamento del
-21 giugno 200119 di tale Convenzione,
+21 giugno 200121 di tale Convenzione,
 
 senza pregiudizio dell’oggetto e della finalità della COTIF, ma anche della sua piena
 applicazione ad altre Parti contraenti di questa Convenzione che non sono membri
 dell’Unione europea o dell’AELS.»
 
-18
-19
+20
+21
 
 132
 
