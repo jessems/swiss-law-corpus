@@ -1,10 +1,10 @@
 ---
 jurisdiction: "FR"
 number: "922.15"
-title: "Verordnung über die Ausübung der Jagd in den Jahren 2012, 2013 und 2014"
+title: "Verordnung über die Ausübung der Jagd in den Jahren 2012 bis 2015"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/19654/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/19656/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 du 22 mai 2012
 
-sur l’exercice de la chasse en 2012, 2013 et 2014
+sur l’exercice de la chasse de 2012 à 2015
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 20 juin 1986 sur la chasse et la protection des
@@ -45,7 +45,7 @@ Prix
 Les prix des permis sont les suivants :
 1
 
-Exercice de la chasse en 2012, 2013 et 2014 – O
+Exercice de la chasse de 2012 à 2015 – O
 
 922.15
 Fr.
@@ -109,7 +109,7 @@ remboursement aux conditions fixées par l’article 22 al. 4 LCha demeure
 réservé.
 2
 
-Exercice de la chasse en 2012, 2013 et 2014 – O
+Exercice de la chasse de 2012 à 2015 – O
 
 922.15
 
@@ -159,7 +159,7 @@ base confère à son titulaire le droit de tirer :
 
 3
 
-Exercice de la chasse en 2012, 2013 et 2014 – O
+Exercice de la chasse de 2012 à 2015 – O
 
 922.15
 
@@ -212,7 +212,7 @@ suitée).
 
 4
 
-Exercice de la chasse en 2012, 2013 et 2014 – O
+Exercice de la chasse de 2012 à 2015 – O
 
 922.15
 
@@ -239,6 +239,8 @@ Chasse spéciale du chamois
 fédéraux, les réserves cantonales de faune en montagne, les réserves
 cantonales de faune en plaine et éventuellement dans certaines régions de
 plaine.
+1bis Cette chasse est autorisée durant une semaine à partir du lundi du Jeûne
+fédéral.
 2 Le Service établit chaque année la liste des régions où cette chasse a lieu.
 Il établit un plan de tir pour chacune d’elles. Le plan de tir fixe le nombre
 de chamois à tirer ainsi que la répartition des sexes et des âges (adultes,
@@ -261,16 +263,15 @@ chasseurs.
 participer à la chasse spéciale du chamois durant les deux années suivantes.
 6 Chaque chasseur désigné par le sort reçoit un permis spécial ainsi qu’une
 formule et une marque de contrôle spéciales, contre paiement d’une taxe de
-250 francs pour un chamois adulte ou de 150 francs pour un éterle. La
-majoration de prix prévue à l’article 22 al. 3 LCha est applicable.
 5
 
-Exercice de la chasse en 2012, 2013 et 2014 – O
+Exercice de la chasse de 2012 à 2015 – O
 
 922.15
 
+250 francs pour un chamois adulte ou de 150 francs pour un éterle. La
+majoration de prix prévue à l’article 22 al. 3 LCha est applicable.
 7 Chaque chasseur peut abattre un chamois, selon le sexe et la classe d’âge
-
 attribués, à l’exception de la chèvre suitée. Le tir d’un cabri ou d’un éterle
 de l’autre sexe que celui qui a été attribué est autorisé.
 8 Cette chasse spéciale est autorisée durant la semaine qui précède la
@@ -311,17 +312,19 @@ montagne définis à l’article 4. Un seul chevreuil par chasseur peut être
 abattu dans l’ensemble des secteurs de faune Nos 0505, 0506, 0704, 0706,
 0801, 0802, 1005 et 1503 et deux chevreuils par chasseur dans l’ensemble
 des secteurs de faune Nos 504, 701, 705, 1502 et 1504.
-4 A partir de la troisième semaine de chasse au sens de l’alinéa 2, un
-chasseur peut, après avoir épuisé son contingent, demander à tirer un
-chevreuil supplémentaire selon le plan(+) établi par le Service.
+
 6
 
-Exercice de la chasse en 2012, 2013 et 2014 – O
+Exercice de la chasse de 2012 à 2015 – O
 
 922.15
 
-5 La demande doit être adressée au garde-faune du secteur. Les bracelets
+4 A
 
+partir de la troisième semaine de chasse au sens de l’alinéa 2, un
+chasseur peut, après avoir épuisé son contingent, demander à tirer un
+chevreuil supplémentaire selon le plan(+) établi par le Service.
+5 La demande doit être adressée au garde-faune du secteur. Les bracelets
 sont vendus jusqu’à ce que le plan(+) soit atteint. Le prix du bracelet est de
 160 francs pour un chevreuil adulte et de 80 francs pour un chevreuil pesant
 moins de 13 kilogrammes.
@@ -331,23 +334,19 @@ chevreuil uniquement dans le secteur de faune défini par le Service.
 bracelets peuvent chasser dans les secteurs de faune définis par le Service.
 8 Pour tous les participants à une chasse en battue, le tir à balle avec l’arme
 à canon rayé est interdit.
-
 Art. 11
+
 Chasse du cerf
+
 1 Le permis C confère à son titulaire le droit de tirer, dans les territoires
+
 ouverts à la chasse (montagne et plaine) :
 – un cerf mâle ou femelle (à l’exception de la biche suitée).
-2 La chasse du cerf est autorisée :
-– durant une semaine à partir du lundi de la semaine précédant le lundi du
-Jeûne fédéral et, après une interruption de quatre semaines, pour une
-période de trois semaines.
-Dans les territoires de plaine, cette chasse n’est pas autorisée les mardis
-et les vendredis des mois de septembre et octobre et les vendredis du
-mois de novembre.
-Dans les territoires de montagne, elle n’est pas autorisée les vendredis
-du mois de novembre.
-3 Durant la première semaine de chasse de septembre, seuls des cerfs mâles
-et des faons peuvent être tirés.
+2 La chasse du cerf est autorisée durant quatre semaines, dès le troisième
+lundi du mois d’octobre, y compris les vendredis du mois de novembre.
+3 Dans les territoires de plaine, cette chasse n’est pas autorisée les mardis et
+les vendredis des mois de septembre et octobre et les vendredis du mois de
+novembre.
 4 Les taxes supplémentaires suivantes, dont le Service pourvoit à
 l’encaissement, sont dues par les chasseurs qui abattent un cerf :
 – 100 francs en cas de tir d’un daguet ;
@@ -357,25 +356,26 @@ l’encaissement, sont dues par les chasseurs qui abattent un cerf :
 – 600 francs en cas de tir d’un mâle avec dix cors ;
 – 800 francs en cas de tir d’un mâle avec plus que dix cors.
 En cas de nombre impair de cors, le montant plus élevé est dû.
-
-7
-
-Exercice de la chasse en 2012, 2013 et 2014 – O
-
-922.15
-
 5 Le Service établit chaque année un plan de tir. Si le contingent selon le
-
 sexe ou l’âge est épuisé avant la fin des périodes fixées à l’alinéa 2, la
 chasse est interrompue.
 6 Le chasseur doit s’informer chaque jour sur la réalisation du plan de tir.
 Un répondeur téléphonique (+41 26 305 23 53) renseignant sur le
+7
+
+Exercice de la chasse de 2012 à 2015 – O
+
+922.15
+
 déroulement de la chasse du cerf est mis à la disposition des chasseurs par
 le Service.
 7 Dans les dix jours qui suivent le tir, le chasseur doit transmettre au gardefaune du secteur les mâchoires inférieures propres du cerf.
 Art. 12
+
 Chasses complémentaires
+
 1 Si, eu égard à l’équilibre entre la forêt et le gibier ainsi qu’aux dégâts
+
 causés aux cultures agricoles, la régulation des populations d’ongulés par la
 chasse prévue par la présente ordonnance est insuffisante, le Service
 organise des chasses complémentaires.
@@ -387,16 +387,11 @@ les animaux prévus pour ces chasses complémentaires.
 3 Le Service règle toutes les autres modalités de ces chasses
 complémentaires.
 Art. 13
-
 Chasse du sanglier en montagne
-
 1 Le permis D confère à son titulaire le droit de tirer le sanglier dans les
-
 secteurs de faune définis par le Service dans les territoires de montagne.
-
 2 Cette chasse est autorisée :
-
-du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts
+– du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts
 et ensuite jusqu’au 31 décembre, à l’exclusion des vendredis des mois
 de novembre et de décembre.
 3 Seules la chasse à l’affût et la chasse en poussée sont autorisées.
@@ -404,8 +399,6 @@ de novembre et de décembre.
 pister ; ce chien doit toujours être tenu en laisse. L’emploi de chiens de
 rouge pour la recherche du gibier blessé est également autorisé.
 5 Le tir des laies qui conduisent des marcassins rayés est interdit.
-–
-
 Art. 14
 
 Chasse du sanglier en plaine
@@ -413,16 +406,19 @@ Chasse du sanglier en plaine
 1 Le permis D confère à son titulaire le droit de tirer le sanglier en plaine.
 2 Cette chasse est autorisée :
 
-8
-
-Exercice de la chasse en 2012, 2013 et 2014 – O
-
-922.15
+–
 
 du 1er septembre au lundi du Jeûne fédéral uniquement hors des forêts
 et ensuite jusqu’au 31 janvier, à l’exclusion des mardis et des vendredis
 des mois de septembre et d’octobre et des vendredis des mois de
 novembre à janvier.
+
+8
+
+Exercice de la chasse de 2012 à 2015 – O
+
+922.15
+
 Si le nombre de sangliers abattus durant ces périodes est insuffisant, la
 Direction des institutions, de l’agriculture et des forêts (ci-après : la
 Direction) peut prolonger cette chasse jusqu’à la fin du mois de février.
@@ -430,8 +426,6 @@ Direction) peut prolonger cette chasse jusqu’à la fin du mois de février.
 chasse en battue du sanglier, le tir à balle avec l’arme à canon rayé est
 autorisé à partir du 1er novembre.
 4 Le tir des laies qui conduisent des marcassins rayés est interdit.
-–
-
 Art. 15
 
 Chasse du sanglier dans la réserve d’oiseaux d’eau et de
@@ -458,19 +452,18 @@ le 5 janvier. Il doit être muni du nom du propriétaire. Le garde-faune du
 secteur doit être informé avant la pose. Tout mirador installé en nonconformité de ce qui précède est séquestré par le Service.
 7 L’agrainage à la volée avec au plus 100 grammes de maïs par chasseur est
 autorisé sur une surface maximale de 25 m2 uniquement les jours de chasse.
-
-9
-
-Exercice de la chasse en 2012, 2013 et 2014 – O
-
-922.15
-
 8 Les chasseurs peuvent pénétrer dans la réserve une heure au maximum
-
 avant l’heure d’ouverture de la chasse. Ils doivent en sortir au plus tard
 trente minutes après l’heure de fermeture de la chasse.
 9 L’emploi de chiens est interdit, sauf l’emploi de chiens de rouge pour la
 recherche du gibier blessé.
+
+9
+
+Exercice de la chasse de 2012 à 2015 – O
+
+922.15
+
 10 Le tir des laies qui conduisent des marcassins rayés est interdit.
 1) Chasse prolongée jusqu’au 31.1.2015 par ordonnance du 15.1.2015 (ROF
 
@@ -505,17 +498,19 @@ les zones protégées ;
 – en bateau sur les lacs de la Gruyère, de Montsalvens et de Schiffenen.
 3 La chasse sur terre ferme n’est autorisée que jusqu’à 100 mètres au plus à
 partir de la rive. Hors de cette limite, les armes doivent être déchargées. La
-10
-
-Exercice de la chasse en 2012, 2013 et 2014 – O
-
-922.15
-
 chasse en bateau est interdite, sauf sur les lacs de la Gruyère, de
 Montsalvens et de Schiffenen. Sur les cours d’eau délimitant les réserves, la
 chasse n’est autorisée que de la rive opposée à celles-là.
 4 Le tir du grèbe huppé n’est autorisé qu’à partir du 16 octobre.
+
+10
+
+Exercice de la chasse de 2012 à 2015 – O
+
+922.15
+
 5 Le tir du cormoran n’est pas autorisé sur les lacs de Schiffenen et de la
+
 Gruyère et il n’est pas autorisé à moins de 100 mètres des rives des lacs de
 Neuchâtel, de Morat, de Schiffenen et de la Gruyère.
 Art. 17
@@ -526,9 +521,7 @@ Le permis F confère à son titulaire le droit de tirer le gibier d’eau, en
 bateau, sur le lac de Neuchâtel, dans les limites fixées par le concordat
 concernant la chasse sur le lac de Neuchâtel, du 1er octobre au 31 janvier.
 Art. 18
-
 Chasse sur le lac de Morat
-
 Le permis G confère à son titulaire le droit de tirer le gibier d’eau, en
 bateau, sur le lac de Morat, dans les limites fixées par le concordat
 concernant la chasse sur le lac de Morat, du 1er octobre au 31 janvier.
@@ -540,34 +533,25 @@ autorisés :
 des vendredis.
 3. CONTRÔLE DU GIBIER ABATTU
 Art. 20
-
 Formules et marques de contrôle
-
 1 Avec le permis A, il est délivré, selon les taxes payées :
-
-–
-
-une marque de contrôle (bracelet) pour le chamois.
-
+– une marque de contrôle (bracelet) pour le chamois.
 2 Avec le permis B, il est délivré, selon les taxes payées :
-
-–
-
-une ou deux marques de contrôle (bracelet) pour chevreuil de 13
+– une ou deux marques de contrôle (bracelet) pour chevreuil de 13
 kilogrammes ou plus ;
 – une marque de contrôle (bracelet) pour chevreuil de moins de 13
 kilogrammes.
 3 Avec le permis C, il est délivré :
 – une marque de contrôle (bracelet) pour cerf.
-11
-
-Exercice de la chasse en 2012, 2013 et 2014 – O
-
-922.15
-
 4 Les formules de contrôle sont intégrées dans le carnet de contrôle.
 
+11
+
+Exercice de la chasse de 2012 à 2015 – O
+
 Art. 21
+
+922.15
 
 Animaux abattus par erreur
 
@@ -606,7 +590,7 @@ chasses complémentaires.
 
 12
 
-Exercice de la chasse en 2012, 2013 et 2014 – O
+Exercice de la chasse de 2012 à 2015 – O
 
 922.15
 
