@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.70.1"
 title: "Gesetz über das Staatspersonal"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/28862/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/28867/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6105"
 format: "pdf"
 ---
@@ -140,25 +140,23 @@ décidées par les Directions et établissements en application de la
 présente loi ;
 f) il représente l’Etat-employeur face à la Fédération des associations du
 personnel des services publics du canton de Fribourg, à l’Association
-des magistrats et cadres supérieurs, aux associations professionnelles et
-aux organisations syndicales, pour toute question de portée générale ou
-entrant dans ses attributions en vertu de la présente disposition ;
+des cadres supérieurs et magistrats, magistrates de l’Etat de Fribourg,
+aux associations professionnelles et aux organisations syndicales, pour
+
 3
 
 Personnel de l'Etat – L
 
 122.70.1
 
+toute question de portée générale ou entrant dans ses attributions en
+vertu de la présente disposition ;
 g) il exerce toutes les autres attributions qui lui sont expressément
 dévolues par la présente loi et ses dispositions d’exécution ou par les
 lois spéciales.
 Art. 9
-
 Directions et établissements
-
-1
-
-Les Directions et les établissements exercent toutes les attributions
+1 Les Directions et les établissements exercent toutes les attributions
 découlant de la présente loi, qui ne sont pas expressément dévolues à une
 autre autorité par des dispositions spéciales.
 2 Le Secrétariat du Grand Conseil et la Chancellerie d’Etat ont les mêmes
@@ -168,11 +166,8 @@ directeur ou la directrice d’établissement peut déléguer à des unités d�
 l’établissement en matière de gestion du personnel. L’approbation par le
 Conseil d’Etat selon l’article 8 let. e est réservée.
 Art. 10
-
 Chef-fe de service
-
 1 Le ou la chef-fe de service a les attributions suivantes :
-
 a) donner les instructions nécessaires pour que le personnel du service
 puisse planifier et organiser son travail en vue d’atteindre les objectifs
 fixés ;
@@ -190,9 +185,6 @@ collaboratrice de son service ;
 g) exercer toutes les autres attributions qui lui sont expressément dévolues
 par la présente loi et ses dispositions d’exécution ou par les lois
 spéciales.
-2 Le ou la chef-fe de service applique en outre les règles de gestion fixées
-par la législation relative à l’organisation du Conseil d’Etat et de
-l’administration.
 
 4
 
@@ -200,16 +192,19 @@ Personnel de l'Etat – L
 
 122.70.1
 
+2 Le ou la chef-fe de service applique en outre les règles de gestion fixées
+
+par la législation relative à l’organisation du Conseil d’Etat et de
+l’administration.
 Art. 11
 
 Service du personnel et d’organisation
 a) Statut
 Le Service du personnel et d’organisation est un service central. Le Conseil
 d’Etat détermine la Direction dont il relève.
+
 Art. 12
-
 b) Attributions
-
 Le Service du personnel et d’organisation a les attributions suivantes :
 a) il veille à l’application uniforme de la présente loi et des lois spéciales
 concernant le personnel de l’Etat et de ses établissements ; à cet effet, il
@@ -241,17 +236,19 @@ Commission consultative
 a) Organisation
 1 Le Conseil d’Etat dispose d’une Commission consultative permanente
 pour les questions de personnel.
-2 La composition de la Commission assure une représentation paritaire de
-l’Etat-employeur et du personnel.
-3 Le Conseil d’Etat nomme les membres et détermine le fonctionnement de
-la Commission.
+
 5
 
 Personnel de l'Etat – L
 
-Art. 15
-
 122.70.1
+
+2 La composition de la Commission assure une représentation paritaire de
+
+l’Etat-employeur et du personnel.
+3 Le Conseil d’Etat nomme les membres et détermine le fonctionnement de
+la Commission.
+Art. 15
 
 b) Attributions
 
@@ -265,8 +262,11 @@ lorsqu’elle en est requise par le Conseil d’Etat.
 CHAPITRE IV
 Instruments de gestion
 Art. 16
+
 Inventaire des postes de travail
+
 1 Il est établi un inventaire informatisé des postes de travail existant au sein
+
 de l’Etat et de ses établissements. L’inventaire contient des informations
 relatives à la fonction exercée, au rattachement budgétaire, au crédit
 financier, à la correspondance en équivalent plein-temps ainsi qu’à
@@ -288,19 +288,20 @@ psychosociales, physiques et de responsabilité de la fonction.
 3 Le Conseil d’Etat adopte par voie de directives la description des
 fonctions et le système d’évaluation des fonctions. Il procède à la
 classification salariale des fonctions et la publie par voie d’arrêté.
-Art. 18
-b) Commission d’évaluation et de classification des fonctions
-1 Le Conseil d’Etat dispose d’une Commission paritaire d’évaluation et de
-classification des fonctions.
-
 6
 
 Personnel de l'Etat – L
 
+Art. 18
+
 122.70.1
 
-2 La Commission est chargée de faire des propositions au Conseil d’Etat
+b) Commission d’évaluation et de classification des fonctions
 
+1 Le Conseil d’Etat dispose d’une Commission paritaire d’évaluation et de
+
+classification des fonctions.
+2 La Commission est chargée de faire des propositions au Conseil d’Etat
 concernant la description, l’évaluation et la classification des fonctions. Ces
 propositions et les rapports qui les accompagnent ne sont pas accessibles au
 public.
@@ -308,9 +309,7 @@ public.
 mode de fonctionnement. Le Service du personnel et d’organisation assure
 le secrétariat de la Commission.
 Art. 19
-
 Gestion des compétences
-
 Le Conseil d’Etat adopte un système de gestion des compétences requises
 pour l’exercice des fonctions et des compétences acquises par les titulaires.
 Art. 20
@@ -326,7 +325,9 @@ des concepts spécifiques pour les catégories de personnel qui leur sont
 rattachées. Ces concepts sont approuvés par le Conseil d’Etat, sur le préavis
 du Service du personnel et d’organisation.
 Art. 21
+
 Relève
+
 Le Conseil d’Etat adopte un système permettant d’assurer la relève du
 personnel, notamment des cadres.
 Art. 22
@@ -343,19 +344,19 @@ collaboratrices (ci-après : évaluation des prestations).
 des systèmes spécifiques pour les catégories de personnel qui leur sont
 rattachées. Ces systèmes sont approuvés par le Conseil d’Etat, sur le
 préavis du Service du personnel et d’organisation.
-Art. 23
-
-Inventions et suggestions
-
-Le Conseil d’Etat adopte un système d’encouragement des inventions et
-suggestions du personnel.
 
 7
 
 Personnel de l'Etat – L
 
+Art. 23
+
 122.70.1
 
+Inventions et suggestions
+
+Le Conseil d’Etat adopte un système d’encouragement des inventions et
+suggestions du personnel.
 CHAPITRE V
 Statut
 SECTION 1
@@ -366,19 +367,20 @@ régis par le droit public.
 SECTION 2
 Création des rapports de service
 Art. 25
+
 Mise au concours
-1 Les postes à pourvoir font l’objet d’une mise au concours interne ou
+
+1 Les postes à pourvoir font
+
+l’objet d’une mise au concours interne ou
 externe.
 2 Si la mise au concours n’a pas donné le résultat attendu, l’autorité
 d’engagement la renouvelle ou procède par voie d’appel.
 3 Le Conseil d’Etat édicte des règles relatives à la forme et à l’étendue de la
 mise au concours pour les postes à temps partiel ou de durée limitée.
 Art. 26
-
 Conditions d’engagement
-
 1 Pour être engagé-e, le candidat ou la candidate doit avoir les aptitudes
-
 professionnelles et les qualités personnelles nécessaires à l’exercice de la
 fonction.
 2 Lorsque l’intérêt de l’Etat le nécessite, l’autorité d’engagement peut, avec
@@ -388,7 +390,14 @@ personnalité.
 procède aux contrôles de sécurité nécessaires. Le candidat ou la candidate
 donne son accord par écrit. Il ou elle est informé-e du résultat du contrôle.
 4 Les incompatibilités constitutionnelles et légales sont réservées.
+
+8
+
+Personnel de l'Etat – L
+
 Art. 27
+
+122.70.1
 
 Refus d’engagement
 
@@ -397,21 +406,11 @@ Refus d’engagement
 
 le candidat ou la candidate fait valoir, sur la base d’indices
 concrets, qu’un motif discriminatoire lié notamment au sexe, à l’état civil
-
-8
-
-Personnel de l'Etat – L
-
-122.70.1
-
 ou à l’origine est la cause du refus d’embauche, il ou elle peut demander à
 l’autorité d’engagement de motiver son refus.
+
 Art. 28
-
 Examen médical
-
-1
-
 Lorsque l’engagement a été conclu pour une période durable, le
 collaborateur ou la collaboratrice doit se soumettre à un examen médical
 avant son entrée en fonction.
@@ -422,6 +421,8 @@ cas, l’engagement devient caduc.
 lorsque le collaborateur ou la collaboratrice est engagé-e à un faible taux
 d’activité.
 4 La loi sur la Caisse de prévoyance du personnel de l’Etat reste réservée.
+1
+
 Art. 29
 
 Prestation de serment ou de promesse
@@ -449,11 +450,6 @@ Période probatoire
 a) Principe
 1 Le collaborateur ou la collaboratrice est soumis-e à une période probatoire
 d’une année.
-2 Durant la période probatoire, les rapports de service peuvent être résiliés
-librement de part et d’autre, sous réserve de l’article 46. La résiliation est
-communiquée par pli recommandé.
-3 Durant les trois premiers mois de la période probatoire, les rapports de
-service peuvent être résiliés de part et d’autre une semaine d’avance pour la
 
 9
 
@@ -461,6 +457,12 @@ Personnel de l'Etat – L
 
 122.70.1
 
+2 Durant la période probatoire, les rapports de service peuvent être résiliés
+
+librement de part et d’autre, sous réserve de l’article 46. La résiliation est
+communiquée par pli recommandé.
+3 Durant les trois premiers mois de la période probatoire, les rapports de
+service peuvent être résiliés de part et d’autre une semaine d’avance pour la
 fin d’une semaine. Dès le quatrième mois, le délai de résiliation est d’un
 mois pour la fin d’un mois.
 4 Il peut être renoncé, dès l’engagement ou pendant la période probatoire, à
@@ -501,17 +503,17 @@ Suspension ou déplacement provisoires d’activité
 par mesures provisionnelles, ordonner à un collaborateur ou une
 collaboratrice de suspendre immédiatement son activité. Pour les mêmes
 motifs, elle peut également ordonner le déplacement provisoire du
-collaborateur ou de la collaboratrice à un autre poste correspondant à ses
-capacités. Le collaborateur ou la collaboratrice doit être entendu-e
-préalablement par l’autorité d’engagement.
-2 Lorsque des motifs sérieux indiquent que le maintien des rapports de
-service au-delà de la suspension d’activité n’est pas envisageable en raison
 10
 
 Personnel de l'Etat – L
 
 122.70.1
 
+collaborateur ou de la collaboratrice à un autre poste correspondant à ses
+capacités. Le collaborateur ou la collaboratrice doit être entendu-e
+préalablement par l’autorité d’engagement.
+2 Lorsque des motifs sérieux indiquent que le maintien des rapports de
+service au-delà de la suspension d’activité n’est pas envisageable en raison
 d’une faute du collaborateur ou de la collaboratrice, la suspension d’activité
 peut être assortie d’une suspension de traitement.
 3 Si la suspension ou le déplacement d’activité se révèle infondé, le
@@ -550,21 +552,20 @@ d’un réengagement sans période probatoire.
 décidée en application de l’article 34 let. d, le transfert est assimilé à un
 licenciement, au sens des articles 38 à 40 applicables par analogie, suivi
 d’un réengagement.
-4 En cas de modification durable et importante du cahier des charges
-décidée en application de l’article 34 let. a et c, le transfert est assimilé à
-une résiliation par entente réciproque ou à une démission, suivie d’un
-réengagement.
-
 11
 
 Personnel de l'Etat – L
 
 122.70.1
 
+4 En
+
+cas de modification durable et importante du cahier des charges
+décidée en application de l’article 34 let. a et c, le transfert est assimilé à
+une résiliation par entente réciproque ou à une démission, suivie d’un
+réengagement.
 5 Dans les cas visés par les alinéas 2, 3 et 4, le traitement est adapté à la
-
 classification de la nouvelle fonction.
-
 SECTION 4
 Résiliation ordinaire des rapports de service
 Art. 36
@@ -604,7 +605,14 @@ c) Avertissement
 Le licenciement est précédé au moins d’un avertissement écrit et motivé,
 donné suffisamment tôt pour permettre au collaborateur ou à la
 collaboratrice de répondre aux exigences du poste.
+
+12
+
+Personnel de l'Etat – L
+
 Art. 40
+
+122.70.1
 
 d) Procédure de licenciement
 
@@ -615,15 +623,8 @@ collaborateur ou à la collaboratrice le droit d’être entendu-e.
 2 L’autorité d’engagement est compétente pour mener la procédure. Elle
 peut confier la conduite de cette procédure à une autre personne, interne ou
 externe à l’administration.
-12
-
-Personnel de l'Etat – L
-
-122.70.1
-
 3 Le licenciement est communiqué par pli recommandé.
 4 Pour le surplus, la procédure de licenciement est régie par le code de
-
 procédure et de juridiction administrative et par les dispositions
 d’exécution de la présente loi.
 Art. 41
@@ -659,6 +660,13 @@ Résiliation par entente réciproque
 Les rapports de service peuvent être résiliés par entente réciproque pour un
 terme choisi et des modalités arrêtées par voie conventionnelle, sur le
 préavis du Service du personnel et d’organisation.
+
+13
+
+Personnel de l'Etat – L
+
+122.70.1
+
 SECTION 5
 Résiliation extraordinaire
 Art. 44
@@ -667,12 +675,6 @@ Renvoi pour de justes motifs
 a) Principe
 1 En cas de manquements graves ou répétés aux devoirs de service, ou pour
 d’autres circonstances qui, selon les règles de la bonne foi, ne permettent
-13
-
-Personnel de l'Etat – L
-
-122.70.1
-
 pas d’exiger de l’autorité d’engagement le maintien des rapports de service,
 l’autorité d’engagement peut décider du renvoi pour de justes motifs du
 collaborateur ou de la collaboratrice.
@@ -711,6 +713,12 @@ du contrat ou ne porte un préjudice grave aux intérêts de l’Etat ;
 c) afin d’empêcher la naissance ou l’exercice de bonne foi de prétentions
 juridiques résultant de la présente loi, des dispositions d’exécution et du
 contrat ;
+14
+
+Personnel de l'Etat – L
+
+122.70.1
+
 d) en raison de l’accomplissement de service militaire, de protection civile
 et de service civil ;
 e) en raison d’une obligation légale incombant au collaborateur ou à la
@@ -718,12 +726,6 @@ collaboratrice sans qu’il ou elle ait demandé à l’assumer ;
 f) en raison de la grossesse, de la maternité ou d’incapacité de travail pour
 cause de maladie, accident, grossesse ou maternité, sous réserve de
 l’article 48 ;
-14
-
-Personnel de l'Etat – L
-
-122.70.1
-
 g) durant toute la grossesse, à l’exception de la période probatoire et sous
 réserve de l’article 44 ;
 h) en raison de l’appartenance du collaborateur ou de la collaboratrice à
@@ -756,7 +758,14 @@ collaborateur ou à la collaboratrice un emploi auprès d’un autre employeur
 public ou privé, à des conditions comparables à celles dont il ou elle
 bénéficiait.
 6 Les articles 50 à 55 relatifs à la mise à la retraite sont réservés.
+
+15
+
+Personnel de l'Etat – L
+
 Art. 48
+
+122.70.1
 
 Incapacité durable de travail
 
@@ -769,26 +778,20 @@ ou la collaboratrice, soit dès la cessation des rapports de service, soit de
 manière différée.
 2 L’article 110 relatif au droit au traitement en cas d’incapacité de travail
 pour cause de maladie ou d’accident reste réservé.
-15
-
-Personnel de l'Etat – L
-
 Art. 49
-
-122.70.1
-
 Décès et disparition
-
 1 Les rapports de service cessent de plein droit le jour du décès.
 2 Si le collaborateur ou la collaboratrice disparaît en danger de mort ou sans
 donner de nouvelles, les rapports de service cessent de plein droit trois
 mois après le jour de la disparition.
-
 SECTION 6
 Retraite
 Art. 50
+
 Retraite volontaire
+
 1 Le collaborateur ou la collaboratrice a le droit de prendre sa retraite dès le
+
 début du mois à partir duquel il ou elle a droit à une pension de retraite ou
 une rente de vieillesse en vertu de la législation sur la Caisse de prévoyance
 du personnel de l’Etat.
@@ -805,7 +808,14 @@ d’années d’activité au service de l’Etat, celui-ci participe au
 remboursement de l’avance AVS consentie par la Caisse de prévoyance du
 personnel de l’Etat. L’étendue et les conditions de ce financement sont
 fixées par le Conseil d’Etat.
+
+16
+
+Personnel de l'Etat – L
+
 Art. 51
+
+122.70.1
 
 Retraite de plein droit
 
@@ -820,12 +830,6 @@ au-delà de l’âge limite, avec l’accord de l’employeur. L’alinéa 5 est
 outre réservé.
 4 La cessation de plein droit a lieu dès la fin du mois au cours duquel le
 collaborateur ou la collaboratrice atteint l’âge limite ou, en cas de
-16
-
-Personnel de l'Etat – L
-
-122.70.1
-
 prolongation au-delà de cet âge, au terme convenu. Lorsque la spécificité
 de la fonction l’exige, notamment pour le personnel enseignant, les
 dispositions d’exécution peuvent prévoir un terme différent pour la
@@ -858,7 +862,15 @@ b) En cas de suppression de poste
 le collaborateur ou la collaboratrice remplit la condition de
 l’article 52 al. 1 let. b, la mise à la retraite peut aussi être prononcée en lieu
 et place du licenciement consécutif à une suppression de poste.
+
+17
+
+Personnel de l'Etat – L
+
+122.70.1
+
 2 La décision prend effet six mois plus tard. L’article 47 al. 4 et 5 n’est pas
+
 applicable.
 Art. 54
 
@@ -874,13 +886,7 @@ vieillesse de l’AVS.
 2 Lorsque la mise à la retraite est due totalement ou partiellement à un
 défaut de comportement du collaborateur ou de la collaboratrice, les
 prestations de l’Etat sont réduites ou supprimées.
-17
-
-Personnel de l'Etat – L
-
 Art. 55
-
-122.70.1
 
 Encouragement à la retraite
 
@@ -888,8 +894,11 @@ Encouragement à la retraite
 CHAPITRE VI
 Devoirs du personnel
 Art. 56
+
 Devoirs généraux
+
 1 Le collaborateur ou la collaboratrice accomplit son travail avec diligence,
+
 conscience professionnelle et fidélité à son employeur. Il ou elle s’engage à
 servir les intérêts de l’Etat et du service public en fournissant des
 prestations de qualité.
@@ -910,33 +919,32 @@ b) donner à ses subordonné-e-s les instructions nécessaires pour que ceuxci o
 c) assurer un suivi régulier du personnel qui lui est subordonné, veiller au
 respect par ce personnel des obligations découlant de la présente loi et
 contrôler la bonne exécution du travail ;
-d) traiter son personnel avec respect et équité.
-2 Il ou elle est responsable des actes accomplis conformément aux
-instructions qu’il ou elle a données.
-Art. 58
-Durée du travail et horaire
-1 Le collaborateur ou la collaboratrice consacre à son travail tout le temps
-prévu par les prescriptions relatives à la durée du travail et à l’horaire fixés
-dans les règlements et dans son contrat d’engagement.
-2 Les dispositions d’exécution fixent la durée du travail du personnel. Elles
-peuvent prévoir des durées différentes selon les catégories de personnel.
-3 Dans le cadre de la durée du travail fixée par les dispositions d’exécution,
-les Directions et les établissements peuvent prévoir divers modèles de
 18
 
 Personnel de l'Etat – L
 
 122.70.1
 
+d) traiter son personnel avec respect et équité.
+2 Il ou elle est responsable des actes accomplis conformément aux
+instructions qu’il ou elle a données.
+Art. 58
+
+Durée du travail et horaire
+
+1 Le collaborateur ou la collaboratrice consacre à son travail tout le temps
+
+prévu par les prescriptions relatives à la durée du travail et à l’horaire fixés
+dans les règlements et dans son contrat d’engagement.
+2 Les dispositions d’exécution fixent la durée du travail du personnel. Elles
+peuvent prévoir des durées différentes selon les catégories de personnel.
+3 Dans le cadre de la durée du travail fixée par les dispositions d’exécution,
+les Directions et les établissements peuvent prévoir divers modèles de
 temps de travail en fonction des besoins des services et des catégories de
 personnel.
 Art. 59
-
 Heures supplémentaires et services spéciaux
-
-1 Le
-
-collaborateur ou la collaboratrice peut être tenu-e d’accomplir des
+1 Le collaborateur ou la collaboratrice peut être tenu-e d’accomplir des
 heures supplémentaires. Celles-ci doivent être compensées dans l’année. A
 défaut de compensation, elles donnent droit à la rémunération prévue à
 l’article 91.
@@ -959,6 +967,13 @@ des tiers ou de conserver en dehors des besoins du service, en original ou en
 copie, des documents de service.
 3 Ces obligations subsistent même après la cessation des rapports de
 service.
+
+19
+
+Personnel de l'Etat – L
+
+122.70.1
+
 Art. 61
 
 Obligation d’information
@@ -979,16 +994,7 @@ sans retard à son autorité d’engagement.
 2 Lorsque le fait paraît présenter un caractère pénal, l’autorité d’engagement
 le dénonce à l’autorité pénale compétente. Elle peut y renoncer dans les cas
 de peu de gravité. En cas de dénonciation, elle en informe le Conseil d’Etat.
-
-19
-
-Personnel de l'Etat – L
-
-122.70.1
-
-3
-
-Les dispositions d’exécution peuvent, pour certaines catégories de
+3 Les dispositions d’exécution peuvent, pour certaines catégories de
 personnel, introduire une obligation de dénoncer, à l’autorité pénale
 compétente, les infractions commises par des tiers dont le collaborateur ou
 la collaboratrice a eu connaissance dans le cadre de l’exercice de sa
@@ -1003,18 +1009,32 @@ Dans l’intérêt public ou pour assurer la bonne marche de l’administration,
 les services se communiquent les renseignements nécessaires. Les lois
 spéciales ainsi que l’article 64 sont réservés.
 Art. 64
+
 Protection des données par le personnel
+
 Le collaborateur ou la collaboratrice qui traite de données personnelles est
 tenu-e de respecter la législation sur la protection des données.
 Art. 65
+
 Déposition en justice
+
 1 Le collaborateur ou la collaboratrice ne peut déposer en justice en qualité
+
 de témoin ou d’expert sur les faits dont il ou elle a eu connaissance dans
 l’exercice de ses fonctions qu’avec l’autorisation écrite de la Direction ou
 de l’établissement concerné. Cette autorisation est nécessaire même après
 la cessation des rapports de service.
 2 L’autorisation ne peut être refusée que si un intérêt public majeur l’exige.
-3 Les mêmes règles s’appliquent à la production en justice de pièces
+
+20
+
+Personnel de l'Etat – L
+
+122.70.1
+
+3
+
+Les mêmes règles s’appliquent à la production en justice de pièces
 officielles et à la remise d’attestations.
 Art. 66
 
@@ -1030,14 +1050,7 @@ Le collaborateur ou la collaboratrice ne peut avoir une activité accessoire à
 but lucratif ou de nature à affecter son activité au service de l’Etat sans
 autorisation spéciale écrite de la Direction ou de l’établissement auquel il
 ou elle est rattaché-e.
-
-20
-
-Personnel de l'Etat – L
-
 Art. 68
-
-122.70.1
 
 Grève
 
@@ -1055,46 +1068,61 @@ relations de service entre les membres du personnel.
 sont tenus de s’entraider et de se remplacer dans leur service sans en être
 spécialement requis.
 Art. 70
+
 Récusation
+
 Les articles 21 à 25 du code de procédure et de juridiction administrative
 sont applicables à la récusation du collaborateur ou de la collaboratrice.
 Art. 71
+
 Domicile et logement de service
-1 Pour certaines catégories de personnel, les dispositions d’exécution
+
+1
+
+Pour certaines catégories de personnel, les dispositions d’exécution
 peuvent fixer une obligation de domicile dans le canton en raison de la
 spécificité de la fonction.
 2 Lorsque les besoins du service l’exigent, l’autorité d’engagement peut
 obliger le collaborateur ou la collaboratrice à fixer son domicile en un
 certain lieu ou à occuper un logement de service.
 Art. 72
+
 Evaluation des prestations
+
 Le collaborateur ou la collaboratrice est soumis-e à une évaluation
 périodique de ses prestations, de son comportement et de ses aptitudes.
+21
+
+Personnel de l'Etat – L
+
 Art. 73
+
+122.70.1
+
 Formation professionnelle
+
 Le collaborateur ou la collaboratrice est tenu-e de suivre les programmes
 obligatoires de formation.
 Art. 74
+
 Inventions
+
 1 Les inventions faites par les collaborateurs et collaboratrices dans le cadre
+
 de leur activité au service de l’Etat appartiennent à celui-ci.
 2 Les contrats d’engagement spécifient que, conformément à l’alinéa 1, tous
 les droits des collaborateurs et collaboratrices sur les inventions sont cédés
 à l’Etat. L’article 95 est réservé.
 3 Les lois spéciales, notamment la loi sur l’Université, sont en outre
 réservées.
-
-21
-
-Personnel de l'Etat – L
-
-122.70.1
-
 CHAPITRE VII
 Violation des devoirs du personnel
 Art. 75
+
 Conséquences sur les rapports de service
+
 1 Les infractions aux devoirs de service peuvent entraîner, selon leur degré
+
 de gravité, une modification ou une cessation des rapports de service,
 conformément aux articles 32, 33, 34, 38, 44 et 52. La procédure est celle
 qui est prévue par les dispositions spécifiques appliquées.
@@ -1117,6 +1145,13 @@ Direction concernée lorsque l’infraction reprochée est en lien avec la
 fonction ou qu’elle est de nature à affecter le rapport de confiance entre
 l’Etat et ce collaborateur ou cette collaboratrice.
 2 La Direction informe le Conseil d’Etat.
+
+22
+
+Personnel de l'Etat – L
+
+122.70.1
+
 CHAPITRE VIII
 Droit du personnel à la rémunération
 SECTION 1
@@ -1128,18 +1163,15 @@ b) les allocations et gratifications ;
 c) les primes et récompenses ;
 d) les indemnités spéciales ;
 e) les contributions aux assurances sociales.
-
-22
-
-Personnel de l'Etat – L
-
-122.70.1
-
 SECTION 2
 Echelles de traitement
 Art. 79
+
 Principe
-1 Le Conseil d’Etat arrête deux échelles de traitement, l’une intitulée
+
+1
+
+Le Conseil d’Etat arrête deux échelles de traitement, l’une intitulée
 échelle générale, l’autre intitulée échelle spéciale. Il prévoit en outre les
 dispositions complémentaires nécessaires à la rémunération des médecins.
 2 Le traitement annuel minimal fixé dans l’échelle générale ne peut être
@@ -1160,7 +1192,14 @@ Structure
 par le Conseil d’Etat.
 2 Chaque classe de traitement a un montant minimal et un montant
 maximal ; la différence entre ces montants est divisée en paliers.
+
+23
+
+Personnel de l'Etat – L
+
 Art. 81
+
+122.70.1
 
 Adaptation 1)
 
@@ -1178,13 +1217,6 @@ de l’Etat le justifie, l’adaptation peut n’être que partielle.
 4 Selon la même périodicité que celle qui est prévue à l’alinéa 3, le Conseil
 d’Etat procède à une adaptation des échelles à l’évolution des salaires
 réels. Lorsque l’évolution est négative, l’adaptation peut toutefois tenir
-
-23
-
-Personnel de l'Etat – L
-
-122.70.1
-
 compte des aspects sociaux. Lorsqu’elle est positive, elle peut n’être que
 partielle, si la situation financière de l’Etat le justifie.
 5 Lorsque l’Etat subventionne les charges salariales de certains secteurs,
@@ -1211,25 +1243,14 @@ salaire.
 Art. 84
 
 Prestation liée au marché du travail
-
-1 Lorsque
-
 le marché du travail est tel que le traitement octroyé à un
 collaborateur ou une collaboratrice, ou encore à une catégorie de personnel,
 ne permet plus d’engager ou de conserver des collaborateurs ou
 collaboratrices qualifiés, le Conseil d’Etat peut, par mesure temporaire,
 accorder une prestation supplémentaire égale, au plus, à 20 % du maximum
 de la classe déterminante pour la fixation du traitement ordinaire.
-2 Dès que le marché du travail ne justifie plus la mesure prise en application
-de l’alinéa 1, la prestation est réduite ou supprimée.
-SECTION 3
-Barèmes particuliers
-Art. 85
-Pour certaines fonctions spécifiques, notamment pour certaines fonctions
-scientifiques exercées à l’Université, le traitement peut être fixé dans le
-cadre de barèmes particuliers. Les montants minimal et maximal des
-barèmes sont fixés dans une fourchette qui se situe à l’intérieur de l’échelle
-générale des traitements.
+
+1 Lorsque
 
 24
 
@@ -1237,16 +1258,33 @@ Personnel de l'Etat – L
 
 122.70.1
 
+2 Dès que le marché du travail ne justifie plus la mesure prise en application
+
+de l’alinéa 1, la prestation est réduite ou supprimée.
+SECTION 3
+Barèmes particuliers
+Art. 85
+
+Pour certaines fonctions spécifiques, notamment pour certaines fonctions
+scientifiques exercées à l’Université, le traitement peut être fixé dans le
+cadre de barèmes particuliers. Les montants minimal et maximal des
+barèmes sont fixés dans une fourchette qui se situe à l’intérieur de l’échelle
+générale des traitements.
 SECTION 4
 Fixation du traitement
 Art. 86
+
 Compétence
+
 La compétence de fixer le traitement appartient à l’autorité d’engagement,
 sur le préavis du Service du personnel et d’organisation ou sur la base des
 directives de gestion de celui-ci.
 Art. 87
+
 Traitement initial
+
 1 Le traitement initial est fixé entre le minimum et le maximum de la classe
+
 ou d’une des classes attribuées à la fonction, en tenant compte de
 l’expérience professionnelle du collaborateur ou de la collaboratrice et de
 son expérience personnelle.
@@ -1264,6 +1302,15 @@ collaborateur ou la collaboratrice a droit, au début de chaque année civile,
 à une augmentation correspondant à un ou plusieurs paliers, jusqu’à
 l’obtention du maximum de sa classe, lorsque les conditions suivantes sont
 remplies :
+
+Art. 88
+
+25
+
+Personnel de l'Etat – L
+
+122.70.1
+
 a) le traitement est fixé dans la classe ou l’une des classes attribuées à la
 fonction ;
 b) le collaborateur ou la collaboratrice n’est plus en période probatoire
@@ -1275,17 +1322,7 @@ la fonction et du poste de travail.
 augmentation pendant une durée déterminée, notamment pour des motifs
 liés au marché du travail ou en raison du caractère temporaire de
 l’engagement.
-
-Art. 88
-
-25
-
-Personnel de l'Etat – L
-
-122.70.1
-
 3 Lorsque le traitement du collaborateur ou de la collaboratrice est fixé
-
 dans l’échelle spéciale, le contrat d’engagement détermine le droit à
 l’augmentation, la périodicité et les modalités d’octroi.
 4 Lorsque le traitement du collaborateur ou de la collaboratrice est fixé
@@ -1295,8 +1332,12 @@ d’octroi. Les lois spéciales sont en outre réservées.
 1) Dérogations pour les années 2014 à 2016, voir art. 138a.
 
 Art. 89
+
 b) Refus de l’augmentation ou report dans l’année
-1 Lorsque le collaborateur ou la collaboratrice ne répond pas ou que
+
+1
+
+Lorsque le collaborateur ou la collaboratrice ne répond pas ou que
 partiellement aux exigences de la fonction sous l’angle des prestations, du
 comportement ou des aptitudes, l’augmentation n’est pas octroyée, n’est
 octroyée que partiellement ou est reportée dans l’année.
@@ -1308,24 +1349,9 @@ SECTION 5
 Naissance et extinction du droit au traitement
 Art. 90
 1 Le droit au traitement naît le jour de l’entrée du collaborateur ou de la
-
 collaboratrice au service de l’Etat.
-
 2 Il prend fin avec la cessation des rapports de service. Toutefois, en cas de
-
 décès du collaborateur ou de la collaboratrice, le droit au traitement ne
-s’éteint qu’à la fin du mois suivant celui au cours duquel le décès est
-survenu.
-SECTION 6
-Heures supplémentaires et services spéciaux
-Art. 91
-
-1 Sous
-
-réserve de l’alinéa 2, le collaborateur ou la collaboratrice qui
-accomplit des heures supplémentaires qui ne peuvent être compensées
-conformément à l’article 59 a droit à leur rémunération au taux horaire
-majoré d’une rétribution supplémentaire. Les heures supplémentaires
 
 26
 
@@ -1333,6 +1359,17 @@ Personnel de l'Etat – L
 
 122.70.1
 
+s’éteint qu’à la fin du mois suivant celui au cours duquel le décès est
+survenu.
+SECTION 6
+Heures supplémentaires et services spéciaux
+Art. 91
+1 Sous
+
+réserve de l’alinéa 2, le collaborateur ou la collaboratrice qui
+accomplit des heures supplémentaires qui ne peuvent être compensées
+conformément à l’article 59 a droit à leur rémunération au taux horaire
+majoré d’une rétribution supplémentaire. Les heures supplémentaires
 accomplies la nuit ou un jour chômé donnent également droit à une
 rétribution supplémentaire, même si elles ont été compensées.
 2 Les heures supplémentaires accomplies par les cadres supérieurs ne
@@ -1352,37 +1389,36 @@ Art. 92 à 94 1)
 1) Dispositions non encore en vigueur : cf. note ad art. 143.
 
 Art. 95
+
 Récompense pour inventions et suggestions
+
 1 Le collaborateur ou la collaboratrice a droit à une récompense en cas
+
 d’inventions ou de suggestions propres à améliorer les méthodes de travail.
+
 2 En cas d’invention dont l’exploitation engendre des bénéfices pour l’Etat,
+
 le collaborateur ou la collaboratrice a droit en outre à une indemnité
 équitable.
-SECTION 8
-Allocations et gratifications
-Art. 96
 
-Allocation d’employeur pour enfants
-
-1 Le collaborateur ou la collaboratrice a droit à une allocation d’employeur
-
-pour enfants, à condition qu’il ou elle assume leur entretien.
-
-2 Le cercle des enfants donnant droit à l’allocation est celui qui est fixé par
-
-l’article 7 de la loi du 26 septembre 1990 sur les allocations familiales.
-
-3 L’allocation est versée jusqu’à ce que l’enfant ait atteint l’âge de 16 ans
-
-révolus ; le droit à l’allocation est prolongé jusqu’à l’âge de 25 ans révolus
-pour les enfants en formation ou invalides.
-4 Les dispositions d’exécution fixent en outre :
 27
 
 Personnel de l'Etat – L
 
 122.70.1
 
+SECTION 8
+Allocations et gratifications
+Art. 96
+Allocation d’employeur pour enfants
+1 Le collaborateur ou la collaboratrice a droit à une allocation d’employeur
+pour enfants, à condition qu’il ou elle assume leur entretien.
+2 Le cercle des enfants donnant droit à l’allocation est celui qui est fixé par
+l’article 7 de la loi du 26 septembre 1990 sur les allocations familiales.
+3 L’allocation est versée jusqu’à ce que l’enfant ait atteint l’âge de 16 ans
+révolus ; le droit à l’allocation est prolongé jusqu’à l’âge de 25 ans révolus
+pour les enfants en formation ou invalides.
+4 Les dispositions d’exécution fixent en outre :
 a) les montants de l’allocation ainsi que les modalités d’octroi ;
 b) la répartition du droit à l’allocation lorsque les parents d’un enfant
 donnant droit à l’allocation travaillent tous deux pour l’Etat ou pour une
@@ -1390,7 +1426,9 @@ institution dont les traitements sont subventionnés par l’Etat ;
 c) le droit à l’allocation en cas d’activité de brève durée ou à un faible
 taux d’activité.
 Art. 97
+
 Allocation unique en cas d’invalidité et de décès
+
 En cas d’invalidité ou de décès d’un collaborateur ou d’une collaboratrice,
 une allocation allant jusqu’au montant d’un traitement annuel au maximum
 peut être octroyée respectivement au collaborateur, à la collaboratrice ou à
@@ -1410,6 +1448,13 @@ l’aménagement du temps de travail du collaborateur ou de la collaboratrice
 si les besoins du service le permettent.
 4 Les dispositions d’exécution fixent le montant de la gratification et sa
 correspondance en congé payé.
+
+28
+
+Personnel de l'Etat – L
+
+122.70.1
+
 SECTION 9
 Indemnités spéciales
 Art. 99
@@ -1417,32 +1462,19 @@ Indemnité de remplacement
 Le remplacement durable que fait un collaborateur ou une collaboratrice
 dans une fonction supérieure à la sienne donne droit à une indemnité de
 remplacement.
-Art. 100
-
-Indemnité de séance et pour travaux particuliers
-
+Art. 100 Indemnité de séance et pour travaux particuliers
 Une indemnité peut être octroyée au collaborateur ou à la collaboratrice qui
 participe à une séance d’une commission de l’Etat en tant que membre de
 celle-ci. Une indemnité peut également être octroyée pour les travaux
 particuliers effectués hors séance.
-
-28
-
-Personnel de l'Etat – L
-
 Art. 101
-
-122.70.1
 
 Indemnité pour dépenses de service
 
 Le collaborateur ou la collaboratrice a droit à un dédommagement équitable
 pour les dépenses nécessitées par l’exercice de sa fonction, notamment pour
 les déplacements de service.
-Art. 102
-
-Indemnité de déménagement
-
+Art. 102 Indemnité de déménagement
 Le collaborateur ou la collaboratrice qui, sur ordre, doit changer de lieu de
 résidence dans le cadre de l’exécution de sa fonction a droit à une
 indemnité de déménagement.
@@ -1450,6 +1482,7 @@ SECTION 10
 Contributions d’employeur aux assurances sociales
 Art. 103
 1 Sont considérées comme faisant partie de la rémunération du collaborateur
+
 ou de la collaboratrice les contributions d’employeur que l’Etat verse aux
 caisses chargées de leur encaissement pour le compte, notamment :
 a) de l’assurance-vieillesse et survivants (AVS) ;
@@ -1459,6 +1492,13 @@ d) des allocations pour perte de gain en faveur des personnes astreintes au
 service militaire ou à la protection civile (APG) ;
 e) de l’assurance-chômage (AC) ;
 f) de l’assurance-accidents obligatoire (LAA) ;
+
+29
+
+Personnel de l'Etat – L
+
+122.70.1
+
 g) des allocations familiales cantonales ;
 h) des pensions de retraite, d’invalidité et de survivants du personnel de
 l’Etat.
@@ -1466,31 +1506,27 @@ l’Etat.
 cantonale y relatives.
 SECTION 11
 Compensation, cession, prescription et répétition de l’indu
-Art. 104
-
-Compensation
-
+Art. 104 Compensation
 Le traitement, les allocations et les primes peuvent être compensés avec les
 sommes dues à l’Etat par le collaborateur ou la collaboratrice dans le cadre
 des rapports de service.
-29
-
-Personnel de l'Etat – L
-
-Art. 105
-
-122.70.1
-
-Cession
-
+Art. 105 Cession
 Le droit au traitement et aux allocations ne peut être cédé ou mis en gage
 que dans la mesure où il garantit une obligation d’entretien découlant du
 droit de la famille et dans les limites de ce qui est saisissable en vertu de la
 loi fédérale sur la poursuite pour dettes et la faillite.
-Art. 106 Prescription
+Art. 106
+
+Prescription
+
 La créance en paiement du traitement, des allocations et des indemnités se
 prescrit par cinq ans à compter de son exigibilité.
-Art. 107 Répétition de l’indû
+Art. 107
+
+Répétition de l’indû
+
+1
+
 Le collaborateur ou la collaboratrice qui a reçu un traitement, une
 allocation ou une indemnité qui ne lui étaient pas dus ou qui ne lui étaient
 que partiellement dus est tenu-e de restituer l’indu.
@@ -1500,16 +1536,17 @@ cas, par cinq ans dès le versement de l’indu.
 3 Dans des cas de rigueur et lorsque le collaborateur ou la collaboratrice
 concerné-e était de bonne foi, il peut être renoncé à la répétition de tout ou
 partie de l’indu.
-1
+
+30
+
+Personnel de l'Etat – L
+
+122.70.1
 
 CHAPITRE IX
 Protection sociale
-Art. 108
-
-Assurance-accidents et maladie professionnelle
-
+Art. 108 Assurance-accidents et maladie professionnelle
 1 Le collaborateur ou la collaboratrice est assuré-e par l’Etat contre les
-
 accidents professionnels et non professionnels et contre la maladie
 professionnelle, conformément à la législation sur l’assurance-accidents.
 2 La part des primes afférentes aux risques professionnels est à la charge de
@@ -1522,13 +1559,6 @@ Assurance-maladie
 
 Le collaborateur ou la collaboratrice doit s’assurer pour les soins en cas de
 maladie non professionnelle, conformément à la législation sur l’assurancemaladie.
-
-30
-
-Personnel de l'Etat – L
-
-122.70.1
-
 Art. 110
 
 Assurance perte de gain
@@ -1555,7 +1585,16 @@ au-delà de la durée prescrite par l’alinéa 1 a droit à 90 % de son traitem
 s’il ou si elle est marié-e, vit en partenariat enregistré ou a charge de
 famille et à 70 % de son traitement s’il ou si elle est célibataire, sans charge
 de famille.
-3 Les allocations pour perte de gain sont acquises à l’Etat, jusqu’à
+
+31
+
+Personnel de l'Etat – L
+
+122.70.1
+
+3
+
+Les allocations pour perte de gain sont acquises à l’Etat, jusqu’à
 concurrence du traitement dû.
 4 Le cas de service actif est réservé.
 Art. 112
@@ -1581,14 +1620,7 @@ la durée du congé payé est de douze semaines lorsque la
 collaboratrice est en première année de service et qu’elle a décidé de ne pas
 reprendre son activité au terme de son congé.
 3 Les dispositions d’exécution fixent les modalités du congé de maternité.
-
-31
-
-Personnel de l'Etat – L
-
 Art. 114
-
-122.70.1
 
 Adoption
 
@@ -1619,14 +1651,17 @@ Art. 116 Prévoyance professionnelle
 La prévoyance professionnelle vieillesse, survivants et invalidité est régie
 par la législation spéciale, notamment celle sur la Caisse de prévoyance du
 personnel de l’Etat.
+
+32
+
+Personnel de l'Etat – L
+
+122.70.1
+
 CHAPITRE X
 Vacances et congés
-Art. 117
-
-Vacances
-
+Art. 117 Vacances
 1 La durée des vacances est au minimum de quatre semaines. Elle peut être
-
 différente selon les catégories de personnel et l’âge du collaborateur ou de
 la collaboratrice.
 2 Les dispositions d’exécution fixent la durée des vacances ainsi que les
@@ -1639,16 +1674,7 @@ a) En général
 1 Le collaborateur ou la collaboratrice a droit à des congés payés de courte
 durée liés à l’accomplissement d’obligations légales ou à des événements
 particuliers.
-
-32
-
-Personnel de l'Etat – L
-
-122.70.1
-
-2 Le
-
-collaborateur ou la collaboratrice peut bénéficier de congés payés
+2 Le collaborateur ou la collaboratrice peut bénéficier de congés payés
 prolongés liés à l’accomplissement d’une formation, d’une tâche d’intérêt
 général ou pour d’autres motifs justifiés.
 Art. 119
@@ -1677,15 +1703,16 @@ Congés non payés
 
 Pour les motifs évoqués aux articles 118 et 119, le collaborateur ou la
 collaboratrice peut également bénéficier de congés non payés.
+33
+
+Personnel de l'Etat – L
+
+122.70.1
+
 CHAPITRE XI
 Autres droits
-Art. 121
-
-Droit au perfectionnement professionnel
-
-1
-
-Dans la mesure où le fonctionnement du service le permet, le
+Art. 121 Droit au perfectionnement professionnel
+1 Dans la mesure où le fonctionnement du service le permet, le
 collaborateur ou la collaboratrice a le droit de se perfectionner
 professionnellement, en sus des programmes obligatoires prévus à l’article
 73.
@@ -1697,14 +1724,7 @@ Droit d’association
 
 Dans les limites de la Constitution fédérale, le droit d’association est
 garanti au collaborateur ou à la collaboratrice.
-
-33
-
-Personnel de l'Etat – L
-
 Art. 123
-
-122.70.1
 
 Droit à la consultation et à l’information
 
@@ -1729,15 +1749,19 @@ Les organes de l’Etat ne peuvent traiter les données personnelles
 nécessaires à la gestion des dossiers du personnel et à la gestion des salaires
 que pour l’établissement et l’administration des rapports de service.
 2 La législation sur la protection des données est applicable.
-Art. 125
-
-Entretien d’évaluation
-
+Art. 125 Entretien d’évaluation
 Quelle que soit la périodicité du système d’évaluation des prestations
 adopté selon l’article 22, le collaborateur ou la collaboratrice peut exiger,
 au moins une fois par année, un entretien d’évaluation portant sur ses
 prestations, son comportement et ses aptitudes.
+
+34
+
+Personnel de l'Etat – L
+
 Art. 126
+
+122.70.1
 
 Certificat de service
 
@@ -1759,12 +1783,6 @@ injustifiées pour des motifs liés à l’exercice conforme de leur fonction.
 2 L’Etat assure, sur requête, une assistance juridique aux membres du
 personnel qui font l’objet d’une plainte ou d’une dénonciation pénale
 concernant des infractions qui auraient été commises dans l’exercice de
-34
-
-Personnel de l'Etat – L
-
-122.70.1
-
 leurs fonctions à l’égard de tiers. Il en est de même si la défense adéquate
 des intérêts d’un membre du personnel, menacé ou agressé injustement,
 nécessite que celui-ci intente une action en justice.
@@ -1776,20 +1794,25 @@ CHAPITRE XII
 Associations professionnelles et syndicats
 Art. 128 Partenaires reconnus
 Dans le cadre du droit à la consultation et à l’information par
-l’intermédiaire des associations de personnel tel qu’il est prévu à l’article
+l’intermédiaire des associations de personnel, tel qu’il est prévu à l’article
 123, l’Etat reconnaît comme partenaires la Fédération des associations du
 personnel des services publics du canton de Fribourg, l’Association des
-magistrats et cadres supérieurs, les associations professionnelles et les
-organisations syndicales.
+cadres supérieurs et magistrats, magistrates de l’Etat de Fribourg,
+l’Association fribourgeoise des magistrats de l’ordre judiciaire, les
+associations professionnelles et les organisations syndicales.
 2 Le Conseil d’Etat traite avec ces mêmes partenaires lorsqu’il décide de
 soumettre certains objets de portée générale, en négociation avec le
 personnel.
 1
 
-Art. 128a Contribution de soutien facultative
-1
+35
 
-Le collaborateur ou la collaboratrice engagé-e pour une période
+Personnel de l'Etat – L
+
+122.70.1
+
+Art. 128a Contribution de soutien facultative
+1 Le collaborateur ou la collaboratrice engagé-e pour une période
 indéterminée est appelé-e à verser facultativement une contribution
 annuelle de soutien en faveur de la Fédération des associations du
 personnel des services publics du canton de Fribourg.
@@ -1801,16 +1824,12 @@ n’exprime expressément son refus.
 4 Les dispositions d’exécution fixent le montant et le mode de perception de
 la contribution ainsi que le délai et la forme de la déclaration de refus.
 
-35
-
-Personnel de l'Etat – L
-
-122.70.1
-
 CHAPITRE XIII
 Enquête administrative
 Art. 129
-1 En cas d’enquête administrative sur le fonctionnement d’une unité
+1
+
+En cas d’enquête administrative sur le fonctionnement d’une unité
 administrative, les collaborateurs et collaboratrices sont tenus de collaborer
 à l’enquête, par leurs témoignages et la production de toutes les pièces
 requises.
@@ -1829,27 +1848,30 @@ Procédure et voies de droit
 Art. 130
 
 Procédure en cas d’atteinte à la personnalité
+
+1 Le Conseil d’Etat prend
+
 les mesures nécessaires à la prévention, à la
 constatation et à la cessation de toute atteinte à la personnalité du
 collaborateur ou de la collaboratrice, notamment les cas de harcèlement
-sexuel et psychologique causés au lieu ou dans le cadre du travail par des
-collaborateurs ou collaboratrices.
-2 Les dispositions d’exécution instituent une procédure informelle de
-plainte et de conciliation.
-1 Le Conseil d’Etat prend
-
-Art. 131 Procédure de réexamen de l’évaluation des prestations
-Le Conseil d’Etat édicte des règles relatives au réexamen par l’autorité
-hiérarchique supérieure de l’évaluation des prestations du collaborateur ou
-de la collaboratrice. Il peut limiter le réexamen jusqu’au niveau des
-chef-fe-s de service et des directeurs et directrices d’établissements.
-
 36
 
 Personnel de l'Etat – L
 
 122.70.1
 
+sexuel et psychologique causés au lieu ou dans le cadre du travail par des
+collaborateurs ou collaboratrices.
+2 Les dispositions d’exécution instituent une procédure informelle de
+plainte et de conciliation.
+Art. 131
+
+Procédure de réexamen de l’évaluation des prestations
+
+Le Conseil d’Etat édicte des règles relatives au réexamen par l’autorité
+hiérarchique supérieure de l’évaluation des prestations du collaborateur ou
+de la collaboratrice. Il peut limiter le réexamen jusqu’au niveau des
+chef-fe-s de service et des directeurs et directrices d’établissements.
 Art. 132
 
 Recours
@@ -1879,6 +1901,13 @@ recours.
 cependant être mis à la charge du recourant ou de la recourante s’il ou si
 elle les a occasionnés par sa faute ou en cas de procédure téméraire,
 abusive ou introduite à la légère.
+
+37
+
+Personnel de l'Etat – L
+
+122.70.1
+
 CHAPITRE XV
 Dispositions finales et transitoires
 Art. 134 Passage de l’ancien au nouveau statut
@@ -1891,14 +1920,7 @@ année, déduction faite du temps d’essai. Les articles 32 et suivants sont pa
 la suite applicables.
 3 La nomination et la confirmation ne produisent pas d’effets au-delà de la
 date d’entrée en vigueur de la loi.
-
-37
-
-Personnel de l'Etat – L
-
 Art. 135
-
-122.70.1
 
 Procédures administratives et disciplinaires
 
@@ -1938,7 +1960,14 @@ Droit au traitement
 collaborateurs et collaboratrices qui ont un droit au traitement pour cause
 de maladie, accident, grossesse, maternité, service militaire, lors de l’entrée
 en vigueur de la présente loi.
+38
+
+Personnel de l'Etat – L
+
+122.70.1
+
 2 En principe, l’ancien droit reste applicable.
+
 Art. 138a Mesures d’économies 2014–2016
 1 Durant les années 2014, 2015 et 2016, le Conseil d’Etat est autorisé à
 
@@ -1950,19 +1979,10 @@ s’améliore entre-temps, le Conseil d’Etat peut toutefois procéder à une
 adaptation partielle ou totale.
 3 Le Conseil d’Etat peut renoncer à l’octroi de l’augmentation annuelle ou
 le reporter dans le courant de l’année civile.
-
-38
-
-Personnel de l'Etat – L
-
-122.70.1
-
 4 Lorsque l’Etat subventionne les charges salariales de certains secteurs, les
-
 subventions y relatives sont adaptées dans la même proportion que les
 traitements du personnel de l’Etat.
 Art. 138b Mesures d’économies 2014–2016
-
 1 Durant les années 2014, 2015 et 2016, l’ensemble du personnel de l’Etat
 
 est appelé à participer à l’effort de redressement des finances cantonales.
@@ -1986,9 +2006,19 @@ b) Loi sur les traitements
 La loi du 26 février 1987 sur les traitements du personnel de l’Etat (RSF
 122.72.1) est abrogée, sous réserve des dispositions transitoires de la
 présente loi.
-Art. 141 c) Loi sur la Caisse de prévoyance
+Art. 141
+
+c) Loi sur la Caisse de prévoyance
+
 La loi du 29 septembre 1993 sur la Caisse de prévoyance du personnel de
 l’Etat (RSF 122.73.1) est modifiée comme il suit :
+
+39
+
+Personnel de l'Etat – L
+
+122.70.1
+
 ...
 Art. 142 d) Autres lois
 Les modifications d’autres lois et règlements rendues nécessaires par
@@ -2006,13 +2036,6 @@ la date d’entrée en vigueur. 1)
 1) Date d’entrée en vigueur : 1er janvier 2003, à l’exception des articles 48 al. 2,
 
 78 à 90, 96 à 107, 110, 136 à 138 et 140 qui sont entrés en vigueur le 1er
-
-39
-
-Personnel de l'Etat – L
-
-122.70.1
-
 janvier 2004 (O 3.11.2003) et des art. 92 à 94 dont l’entrée en vigueur sera
 fixée ultérieurement (O 25.6.2002).
 
