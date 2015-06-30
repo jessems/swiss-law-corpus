@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "251.300"
 title: "Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.300/versions/1511/show_as_json"
+version: "2015-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/251.300/versions/2125/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1525"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Jugendstrafprozessordnung
 
 (EG JStPO)
 
-Vom 16.03.2010 (Stand 01.01.2013)
+Vom 16.03.2010 (Stand 01.07.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -134,7 +134,7 @@ beschliesst:
 
 ###### § 14 Information an Zivilbehörden
 
-<sup>1</sup> Wird gegen eine Jugendliche oder einen Jugendlichen ein Strafverfahren wegen Verbrechen oder Vergehen eingeleitet, informiert die Jugendanwaltschaft die zuständigen Zivilbehörden, wenn ein hinreichender Tatverdacht vorliegt. Die Zivilbehörden sind über Verfahrenseröffnung, ambulante oder stationäre Abklärungen, Anordnung vorsorglicher Schutzmassnahmen und sämtliche verfahrensabschliessende Entscheide in Kenntnis zu setzen.
+<sup>1</sup> … \*
 
 <sup>2</sup> Erscheinen zivilrechtliche Schutzmassnahmen geboten, beantragen die Untersuchungsbehörden und die Gerichtsbehörden den zuständigen Behörden deren Anordnung beziehungsweise die Änderung oder Aufhebung bestehender Schutzmassnahmen. Aus wichtigen Gründen können die Zivilbehörden auch mit der Anordnung strafrechtlicher Schutzmassnahmen beauftragt werden.
 
@@ -207,6 +207,7 @@ Inkrafttreten: 1. Januar 2011[^4]
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 2 | aufgehoben | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 3 | aufgehoben | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 9 Abs. 2 | aufgehoben | 2012/5-02 |
+| 02.06.2015 | 01.07.2015 | § 14 Abs. 1 | aufgehoben | 2015/3-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -217,6 +218,7 @@ Inkrafttreten: 1. Januar 2011[^4]
 | § 8 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 8 Abs. 3 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
 | § 9 Abs. 2 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
+| § 14 Abs. 1 | 02.06.2015 | 01.07.2015 | aufgehoben | 2015/3-19 |
 
 [^1]: SAR 251.200
 [^2]: SR 312.1
