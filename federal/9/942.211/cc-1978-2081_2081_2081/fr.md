@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081"
 title: "Ordonnance du 11 décembre 1978 sur l'indication des prix (OIP)"
 short: "OIP"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20150101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/2081_2081_2081/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-2081_2081_2081-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’indication des prix
 942.211
 
 (OIP)1
-du 11 décembre 1978 (Etat le 1er janvier 2015)
+du 11 décembre 1978 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 16, 16a, 17 et 20 de la loi fédérale du 19 décembre 1986
@@ -133,13 +133,13 @@ réalisés qu’après l’achat, seront désignés séparément et indiqués en
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
-Introduit par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+Introduit par le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
 
 Indication des prix. O
@@ -366,20 +366,20 @@ commercialisation et de répartition des frais de communication, qui sont
 26
 27
 
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
-Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+Introduite par le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
-Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+Introduite par le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-Introduite par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Nouvelle teneur selon le
-ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
+Introduite par le ch. I de l’O du 28 avr. 1999 (RO 1999 1637). Nouvelle teneur selon le ch.
+II de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
 
 5
 
@@ -431,24 +431,24 @@ ou les tarifs auxquels les prix se rapportent.
 
 6
 
-Introduite par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Nouvelle teneur selon le
-ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
-Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+Introduite par le ch. I de l’O du 28 avr. 1999 (RO 1999 1637). Nouvelle teneur selon le ch.
+II de l’O du 4 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5821).
+Introduite par le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-Introduite par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+Introduite par le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
-Introduite par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Introduite par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
-Introduite par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Introduite par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
 Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
 (RO 2014 4161).
-Introduit par le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
+Introduit par le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
 (RO 1999 1637).
-Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le ch. I de l’O
-du 21 janv. 2004, avec effet au 1er juin 2004 (RO 2004 827).
+Introduit par le ch. I de l’O du 28 avr. 1999 (RO 1999 1637). Abrogé par le ch. I de l’O du
+21 janv. 2004, avec effet au 1er juin 2004 (RO 2004 827).
 
 Indication des prix. O
 
@@ -465,67 +465,82 @@ sans petit déjeuner, de la demi-pension ou de la pension complète sera communi
 au client oralement ou par écrit.38
 Art. 11a39
 
-Mode d’indication des prix des services à valeur ajoutée payants
+Mode d’indication des prix des services à valeur ajoutée
+par voie orale
 
-1 Aucune prestation de service au sens de l’art. 10, al. 1, let. q, dont la taxe de base
+1 Lorsque la taxe de base ou le prix par minute des prestations de services énumérées
 
-ou le prix par minute dépasse deux francs, ne peut être facturée au consommateur
-sans qu’il ait été préalablement informé clairement et gratuitement de son prix, au
-moins dans la langue de l’offre. Les taxes fixes en cours de communication et les
-frais de mise en attente sur les numéros 090x ou les numéros courts doivent être
-indiqués quel que soit leur montant; il doit aussi être fait mention que le prix indiqué
-pour les numéros 090x vaut pour les appels à partir du réseau fixe.40
-2 Pour la durée de l’annonce tarifaire, les frais qui peuvent être facturés au consom-
+à l’art. 10, al. 1, let. q, dépasse 2 francs, le consommateur doit être préalablement
+informé du prix oralement, clairement et gratuitement. L’information doit être donnée au moins dans la langue de l’offre du service.
+2 Seules les prestations de services pour lesquelles ces exigences ont été respectées
 
-mateur sont:41
-a.
+peuvent être facturées.
+3 Les taxes de communication pour les appels vers des numéros du service télépho-
 
-les taxes de communication pour l’appel d’un numéro d’abonné ordinaire;
+nique fixe ou mobile peuvent déjà être facturées pour la durée de l’annonce tarifaire.
+4 Le consommateur doit être informé des taxes fixes et des modifications de prix en
 
-b.
+cours de communication immédiatement avant leur application et quel que soit leur
+montant.
+5 La taxe ou le prix ne peut être perçu que 5 secondes après que l’information a été
 
-les taxes éventuelles de radiocommunication s’appliquant à la téléphonie
-mobile.
+donnée.
+6 Lorsque les taxes fixes dépassent 10 francs ou que le prix par minute est supérieur à
 
-3 La taxe de base, les taxes fixes en cours de communication et le tarif par minute ne
+cinq francs, la prestation de service ne peut être facturée que si le consommateur a
+expressément confirmé qu’il acceptait l’offre.
+7 Lorsque le consommateur recourt à un service de renseignements sur les annuaires
 
-peuvent être appliqués qu’à l’échéance d’un délai de cinq secondes après la fin de
-l’annonce tarifaire.
-4 Lorsque les taxes fixes dépassent dix francs ou que le prix par minute est supérieur
+au sens de l’art. 31a de l’ordonnance du 6 octobre 1997 sur les ressources
+d’adressage dans le domaine des télécommunications40, il doit être informé du prix
+du service connexe immédiatement avant son utilisation et quel que soit le montant
+du prix.
 
-à cinq francs, la prestation de service ne peut être facturée au consommateur que si
-celui-ci a expressément confirmé qu’il acceptait l’offre.42
-5 Les prestations de services offertes par Internet ou par communication de données
-
-ne peuvent être facturées au consommateur que si celui-ci a été préalablement informé de leur prix en caractères bien visibles et aisément lisibles, et qu’il a expressément accepté l’offre.43
 37
 38
 39
 40
-41
-42
-43
 
 Nouvelle teneur selon l’art. 39 ch. 2 de l’O du 5 sept. 2012 sur les déclarations de quantité, en vigueur depuis le 1er janv. 2013 (RO 2012 5275).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
 (RO 2011 4959).
-Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
-(RO 2004 827).
-Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5821).
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de
-télécommunication, en vigueur depuis le 1er avril 2007 (RO 2007 945).
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de
-télécommunication, en vigueur depuis le 1er avril 2007 (RO 2007 945).
-Nouvelle teneur selon l’art. 107 de l’O du 9 mars 2007 sur les services de
-télécommunication, en vigueur depuis le 1er avril 2007 (RO 2007 945).
+Introduit par le ch. I de l’O du 21 janv. 2004 (RO 2004 827). Nouvelle teneur selon le
+ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er juil. 2015 (RO 2014 4161).
+RS 784.104
 
 7
 
 942.211
-Art. 11b44
+Art. 11abis 41
 
 Prix
+
+Mode d’indication des prix des services à valeur ajoutée
+par voie écrite
+
+1 L’indication par écrit des prix des prestations de services énumérées à l’art. 10,
+
+al. 1, let. q, est réglée à l’art. 13a.
+2 Lorsque la prestation est offerte par Internet ou par communication de données, elle
+
+ne peut être facturée au consommateur que si:
+a.
+
+son prix est indiqué de manière bien visible et aisément lisible à l’endroit où
+l’offre doit être acceptée; ou que
+
+b.
+
+son prix est indiqué de manière bien visible et aisément lisible à proximité
+immédiate de l’endroit où l’offre doit être acceptée et qu’à cet endroit la
+mention «commande payante» ou une mention semblable univoque figure de
+manière bien visible et aisément lisible.
+
+3 Lorsque la prestation est offerte par Internet ou par communication de données et
+
+qu’elle est décomptée sur la facture d’un fournisseur de services de télécommunication ou via un raccordement à prépaiement, elle ne peut être facturée au consommateur que si celui-ci a expressément confirmé l’acceptation de l’offre à l’égard de son
+fournisseur de services de télécommunication.
+Art. 11b42
 
 Mode d’indication des prix des services à valeur ajoutée par
 unité d’information
@@ -535,7 +550,7 @@ unité d’information
 al. 1, let. q, qui requiert une inscription préalable et qui peut impliquer la transmission de plusieurs unités d’informations (push-services), telles que textes, images ou
 séquences audio ou vidéo, il doit être informé gratuitement et clairement, à l’endroit
 où l’offre est proposée et sur l’installation terminale mobile, avant l’activation du
-service:45
+service:43
 a.
 
 de la taxe de base qui sera éventuellement perçue;
@@ -548,17 +563,41 @@ c.
 
 de la manière de procéder pour désactiver le service;
 
-d.46 du nombre maximum d’unités d’informations par minute.
+d.44 du nombre maximum d’unités d’informations par minute.
 2 Les taxes ne peuvent être prélevées qu’après que le consommateur a eu connais-
 
 sance des informations visées à l’al. 1 et qu’il a expressément confirmé sur son
-installation terminale mobile qu’il acceptait l’offre.47
+installation terminale mobile qu’il acceptait l’offre.45
+41
+42
+43
+44
+45
+
+8
+
+Introduit par le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er juil. 2015
+(RO 2014 4161).
+Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
+(RO 2004 827).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
+(RO 2011 4959).
+Introduite par l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication, en
+vigueur depuis le 1er avr. 2007 (RO 2007 945).
+Introduit par l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication
+(RO 2007 945). Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 5821).
+
+Indication des prix. O
+
+942.211
+
 3 Suite à l’acceptation de l’offre au sens de l’al. 2, le consommateur doit être informé
 
 gratuitement, lors de chaque unité d’informations, de la manière de procéder pour
 désactiver le service. La possibilité de renoncer gratuitement à cette information peut
-être offerte au consommateur.48
-Art. 11c49
+être offerte au consommateur.46
+Art. 11c47
 
 Mode d’indication des prix des voyages en avion
 
@@ -574,34 +613,8 @@ aérien proprement dit ainsi que l’ensemble des taxes, des redevances, des sup
 
 aérien proprement dit et les éléments suivants lorsqu’ils sont ajoutés à ce dernier:
 a.
-44
-45
-46
-47
-
-48
-49
-
-8
 
 les taxes;
-Introduit par le ch. I de l’O du 21 janv. 2004, en vigueur depuis le 1er juin 2004
-(RO 2004 827).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
-(RO 2011 4959).
-Introduite par l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication, en
-vigueur depuis le 1er avril 2007 (RO 2007 945).
-Introduit par l’art. 107 de l’O du 9 mars 2007 sur les services de télécommunication
-(RO 2007 945). Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5821).
-Introduit par le ch. II de l’O du 4 nov. 2009 (RO 2009 5821). Nouvelle teneur selon le
-ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012 (RO 2011 4959).
-Introduit par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
-(RO 2011 4959).
-
-Indication des prix. O
-
-942.211
 
 b.
 
@@ -630,22 +643,36 @@ sans indication de chiffres, sont interdites.
 
 exprimé en chiffres.
 
+46
+47
+
+Introduit par le ch. II de l’O du 4 nov. 2009 (RO 2009 5821). Nouvelle teneur selon le
+ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012 (RO 2011 4959).
+Introduit par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
+(RO 2011 4959).
+
+9
+
+942.211
+
+Prix
+
 Chapitre 4
 
 Publicité
 
 Art. 13
 
-Indication des prix dans la publicité en général50
+Indication des prix dans la publicité en général48
 
 1 Lorsque, dans la publicité, des prix sont mentionnés ou des échelons de prix ou des
 
 limites de prix sont donnés en chiffres, il y a lieu d’indiquer les prix à payer effectivement.
-1bis …51
+1bis …49
 2 Les producteurs, les importateurs et les grossistes peuvent donner des prix indi-
 
-catifs.52
-Art. 13a53
+catifs.50
+Art. 13a51
 
 Indication des prix dans la publicité pour les services
 à valeur ajoutée dans le secteur des télécommunications
@@ -656,33 +683,11 @@ payante au sens de l’art. 10, al. 1, let. q, ou d’autres séquences de signe
 s’y rapportant, elle doit également indiquer au consommateur la taxe de base et le
 prix à payer par minute.
 2 Si un autre mode de tarification est appliqué, il doit être annoncé clairement.
+3 L’information sur les prix doit être donnée en caractères de taille au moins égale à
+ceux utilisés pour indiquer le numéro, de manière bien visible et aisément lisible et à
+proximité immédiate du numéro.52
+4 …53
 
-50
-51
-52
-53
-
-Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5821).
-Introduit par le ch. I de l’O du 28 avril 1999 (RO 1999 1637). Abrogé par le ch. II de l’O
-du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5821).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-Introduit par le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
-(RO 2009 5821).
-
-9
-
-942.211
-
-Prix
-
-3 La publicité pour un numéro 090x doit indiquer clairement que le prix vaut pour les
-
-appels à partir du réseau fixe.
-4 L’information sur les prix, au sens du présent article, doit être publiée en caractères
-
-d’imprimerie d’une taille au moins égale à ceux utilisés dans la publicité pour indiquer le numéro du service à valeur ajoutée.
 Art. 14
 
 Spécification
@@ -698,6 +703,34 @@ qualité et les caractéristiques.54
 3 L’indication des prix doit correspondre à l’illustration ou au texte se rapportant à la
 
 marchandise désignée.
+48
+49
+50
+51
+52
+53
+54
+
+10
+
+Nouvelle teneur selon le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5821).
+Introduit par le ch. I de l’O du 28 avr. 1999 (RO 1999 1637). Abrogé par le ch. II de l’O
+du 4 nov. 2009, avec effet au 1er juil. 2010 (RO 2009 5821).
+Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Introduit par le ch. II de l’O du 4 nov. 2009, en vigueur depuis le 1er juil. 2010
+(RO 2009 5821).
+Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er juil. 2015
+(RO 2014 4161).
+Abrogé par le ch. II de l’O du 5 nov. 2014, avec effet au 1er juil. 2015 (RO 2014 4161).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
+(RO 2011 4959).
+
+Indication des prix. O
+
+942.211
+
 4 Les
 
 prescriptions plus sévères s’appliquant à la spécification, que contiennent
@@ -719,12 +752,6 @@ Indication d’autres prix
 
 1 Le vendeur peut indiquer un prix comparatif en sus du prix à payer effectivement:
 
-54
-55
-56
-
-10
-
 a.
 
 s’il a effectivement offert la marchandise ou la prestation de service à ce prix
@@ -741,17 +768,6 @@ si d’autres vendeurs offrent effectivement à ce prix une part prépondérante
 des marchandises ou des prestations de services identiques dans le secteur du
 marché entrant en considération (comparaison avec la concurrence).
 
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
-(RO 2011 4959).
-Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-
-Indication des prix. O
-
-942.211
-
 2 En cas de prix de lancement ou de comparaison avec la concurrence, il doit ressor-
 
 tir de l’annonce de quel genre de comparaison de prix il s’agit. Sur demande, le
@@ -767,7 +783,24 @@ sables peuvent être donnés comme prix comparatifs pendant le jour suivant.
 5 Il n’est licite de donner des prix de catalogue, des prix indicatifs, etc. à titre de prix
 
 comparatifs que si les conditions mentionnées à l’al. 1, let. c, sont remplies.
+
+55
+56
+57
+
+Nouvelle teneur selon le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
+(RO 2011 4959).
+
+11
+
+942.211
 Art. 17
+
+Prix
 
 Mention de réductions de prix
 
@@ -794,30 +827,6 @@ aux producteurs, aux importateurs et aux grossistes.
 mateurs des prix ou des prix indicatifs ou mettre à leur disposition des listes ou
 catalogues de prix. S’il s’agit de prix recommandés non contraignants, cela doit être
 clairement indiqué. Est réservée la législation fédérale sur les cartels et autres restrictions à la concurrence.61
-
-57
-58
-59
-60
-61
-
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
-(RO 2011 4959).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
-(RO 2011 4959).
-Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
-(RO 1988 241).
-Nouvelle teneur selon le ch. I de l’O du 28 avril 1999, en vigueur depuis le 1er nov. 1999
-(RO 1999 1637).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
-(RO 2011 4959).
-
-11
-
-942.211
-
-Prix
-
 Art. 1962
 
 Chapitre 6
@@ -828,7 +837,29 @@ Art. 20
 L’obligation d’indiquer les prix et de faire de la publicité conformément aux prescriptions de la présente ordonnance incombe aux exploitants de fonds de commerce
 de tout genre.
 
+58
+59
+60
+61
+62
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
+(RO 2011 4959).
+Introduit par le ch. I de l’O du 14 déc. 1987, en vigueur depuis le 1er mars 1988
+(RO 1988 241).
+Nouvelle teneur selon le ch. I de l’O du 28 avr. 1999, en vigueur depuis le 1er nov. 1999
+(RO 1999 1637).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
+(RO 2011 4959).
+Abrogé par le ch. I de l’O du 23 août 1995, avec effet au 1er nov. 1995 (RO 1995 4186).
+
+Indication des prix. O
+
 Chapitre 7
+
+942.211
 
 Dispositions pénales
 
@@ -862,27 +893,7 @@ circulaires, leur demander des informations et des documents et dénoncer les in
 3 Le SECO peut mener avec les branches entrant en considération et avec les organi-
 
 sations intéressées des pourparlers relatifs à l’indication des prix.
-
-62
-63
-64
-65
-
-12
-
-Abrogé par le ch. I de l’O du 23 août 1995, avec effet au 1er nov. 1995 (RO 1995 4186).
-Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
-(RO 2014 4161).
-Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avril 2012
-(RO 2011 4959).
-La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-Indication des prix. O
-
 Art. 24
-
-942.211
 
 Modification du droit en vigueur
 
@@ -893,23 +904,34 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1979.
 
-Dispositions transitoires de la modification du 21 janvier 200467
-Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,68 les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en
-vitrine que dans la publicité, être indiquées séparément et de manière aisément
-lisible.
-
+63
+64
+65
 66
-67
-68
 
+Nouvelle teneur selon le ch. II de l’O du 5 nov. 2014, en vigueur depuis le 1er janv. 2015
+(RO 2014 4161).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er avr. 2012
+(RO 2011 4959).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Les mod. peuvent être consultées au RO 1978 2081.
-RO 2004 827
-Le 1er juin 2005.
 
 13
 
 942.211
 
+Prix
+
+Dispositions transitoires de la modification du 21 janvier 200467
+Jusqu’à l’entrée en vigueur de l’art. 4, al. 1,68 les contributions anticipées d’élimination qui ne sont pas incluses dans le prix de détail doivent, tant en magasin et en
+vitrine que dans la publicité, être indiquées séparément et de manière aisément
+lisible.
+
+67
+68
+
 14
 
-Prix
+RO 2004 827
+Le 1er juin 2005.
