@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/573"
 title: "Ordonnance du DFI du 15 août 2012 sur la sécurité des jouets (Ordonnance sur les jouets, OSJo)"
 short: "OSJo"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20140101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/573/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-573-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des jouets
 817.023.11
 
 (Ordonnance sur les jouets, OSJo)
-du 15 août 2012 (Etat le 1er janvier 2014)
+du 15 août 2012 (Etat le 1er juillet 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, 43, al. 5, et 76, al. 1, de l’ordonnance du 23 novembre 2005
@@ -80,9 +80,9 @@ Denrées alimentaires et objets usuels
 Chapitre 2
 Exigences de sécurité auxquelles doivent satisfaire les jouets
 Art. 3
-1 Les jouets doivent satisfaire aux exigences de sécurité suivantes (ci-après «exigen-
+1 Les jouets doivent satisfaire aux exigences de sécurité suivantes (ci-après «exi-
 
-ces de sécurité»):
+gences de sécurité»):
 a.
 
 aux exigences de sécurité générales visées à l’art. 43, al. 2 à 4, ODAlOUs; et
@@ -259,8 +259,9 @@ exemplaire.
 utilisés par le fabricant pour garantir que les jouets satisfont aux exigences de sécurité. Elle contient notamment les documents énumérés à l’annexe 5.
 3 Sur demande de l’autorité d’exécution, le fabricant fournit, dans les trente jours,
 
-une traduction des parties pertinentes de la documentation technique dans une langue officielle de Suisse ou en anglais. L’autorité d’exécution peut fixer un délai plus
-court en raison d’un risque sérieux et immédiat.
+une traduction des parties pertinentes de la documentation technique dans une
+langue officielle de Suisse ou en anglais. L’autorité d’exécution peut fixer un délai
+plus court en raison d’un risque sérieux et immédiat.
 4 Si le fabricant ne respecte pas les obligations prévues aux al. 2 et 3, l’autorité
 
 d’exécution peut exiger dudit fabricant qu’un test soit effectué par un organisme
@@ -329,8 +330,7 @@ tiret, à l’annexe II de la décision no 768/2008/CE.
 4
 
 D no 768/2008/CE du Parlement européen et du Conseil du 9 juil. 2008 relative à un cadre
-commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du
-Conseil; dans la version du JO L 218 du 13.8.2008, p. 82.
+commun pour la commercialisation des produits et abrogeant la D 93/465/CEE du Conseil; dans la version du JO L 218 du 13.8.2008, p. 82.
 Cf. note de bas de page concernant l’art. 11, al. 1, let. a.
 
 5
@@ -339,10 +339,10 @@ Cf. note de bas de page concernant l’art. 11, al. 1, let. a.
 
 Denrées alimentaires et objets usuels
 
-3 L’organisme d’évaluation de la conformité effectue l’examen de type. Si nécessai-
+3 L’organisme d’évaluation de la conformité effectue l’examen de type. Si néces-
 
-re, notamment en fonction de la complexité du jouet, il analyse, conjointement avec
-le fabricant, l’évaluation de la sécurité effectuée par ce dernier conformément à
+saire, notamment en fonction de la complexité du jouet, il analyse, conjointement
+avec le fabricant, l’évaluation de la sécurité effectuée par ce dernier conformément à
 l’art. 9.
 4 La documentation technique et la correspondance se rapportant aux procédures de
 
@@ -510,8 +510,9 @@ d’un jouet;
 
 c.
 
-à coopérer avec l’autorité d’exécution, à la demande de cette dernière, à toute mesure prise pour éliminer les risques présentés par les jouets couverts par
-le mandat.
+à coopérer avec l’autorité d’exécution, à la demande de cette dernière, à
+toute mesure prise pour éliminer les risques présentés par les jouets couverts
+par le mandat.
 
 3 Dans tous les cas, il incombe au fabricant de vérifier que:
 
@@ -593,7 +594,10 @@ Art. 22
 Le fabricant, le mandataire, l’importateur ou le distributeur:
 a.
 
-communiquent à l’autorité d’exécution, à la demande de cette dernière, toutes les informations et tous les documents nécessaires, dans une langue officielle de Suisse ou en anglais, pour démontrer que le jouet satisfait aux dispositions de la présente ordonnance;
+communiquent à l’autorité d’exécution, à la demande de cette dernière,
+toutes les informations et tous les documents nécessaires, dans une langue
+officielle de Suisse ou en anglais, pour démontrer que le jouet satisfait aux
+dispositions de la présente ordonnance;
 
 b.
 
@@ -646,8 +650,8 @@ selon l’annexe 2, ch. 3, peuvent encore être fabriqués, étiquetés et impor
 l’ancien droit jusqu’au 20 juillet 2013. Ils peuvent encore être remis au consommateur selon l’ancien droit, jusqu’à épuisement des stocks.
 Art. 25a13
 
-Dispositions transitoires relatives à la modification
-du 25 novembre 2013
+Dispositions transitoires relatives à la modification du
+25 novembre 2013
 
 1 Les jouets qui ne sont pas conformes à la modification du 25 novembre 2013 de la
 
@@ -672,19 +676,18 @@ La présente ordonnance entre en vigueur le 1er octobre 2012.
 Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5297).
 
-817.023.11
-
 O sur les jouets
 
+817.023.11
 Annexe 1
 (art. 1, al. 2 et 3, let. a)
 
-Listes des objets usuels auxquels la présente ordonnance
-ne s’applique pas
+Listes des objets usuels auxquels la présente ordonnance ne
+s’applique pas
 I
 
-Objets usuels qui ne sont pas considérés comme des jouets
-au sens de l’art. 43, al. 1, ODAlOUs
+Objets usuels qui ne sont pas considérés comme des jouets au
+sens de l’art. 43, al. 1, ODAlOUs
 
 1.
 
@@ -747,6 +750,7 @@ Feux d’artifice, y compris amorces à percussion qui ne sont pas spécialement
 
 Produits et jeux comprenant des projectiles à pointe acérée, tels que les jeux
 de fléchettes à pointe métallique.
+
 11
 
 817.023.11
@@ -795,8 +799,8 @@ jeu.
 
 II
 
-Jouets au sens de l’art. 43, al. 1, ODAlOUs auxquels
-la présente ordonnance ne s’applique pas
+Jouets au sens de l’art. 43, al. 1, ODAlOUs auxquels la présente
+ordonnance ne s’applique pas
 
 1.
 
@@ -822,10 +826,9 @@ Frondes et lance-pierres.
 
 12
 
-817.023.11
-
 O sur les jouets
 
+817.023.11
 Annexe 214
 (art. 3, al. 1, let. b)
 
@@ -878,8 +881,8 @@ son inhalation.
 
 14
 
-Mise à jour selon le ch. II al. 1 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
-1er janv. 2014 (RO 2013 5297).
+Mise à jour selon le ch. II al. 1 de l’O du DFI du 25 nov. 2013 (RO 2013 5297) et le
+ch. II 3 de l’O du DFI du 5 juin 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1981).
 
 13
 
@@ -952,13 +955,11 @@ sonores et les sons prolongés n’endommagent pas l’ouïe des enfants.
 
 14
 
-817.023.11
-
 O sur les jouets
 
 11.
 
-2.
+817.023.11
 
 Jouets d’activités:
 a. Les jouets d’activités doivent être fabriqués de manière à réduire, dans
@@ -969,6 +970,8 @@ la mesure du possible:
 4. le risque de noyade.
 b. Toute surface des jouets d’activités accessible à un ou plusieurs enfants
 doit être conçue de manière à supporter leur charge.
+
+2.
 
 Inflammabilité
 
@@ -988,9 +991,8 @@ manière à en retarder mécaniquement la calcination (processus de combustion).
 
 2.
 
-Les jouets qui, pour des raisons indispensables à leur fonctionnement,
-contiennent des substances ou des mélanges répondant aux critères de classification énoncés au ch. 1 de l’appendice B de la directive 2009/48/CE15 ne
-doivent pas contenir des substances ou des mélanges qui puissent devenir inflammables à la suite de la perte de composants volatils non inflammables.
+Les jouets qui, pour des raisons indispensables à leur fonctionnement, contiennent des substances ou des mélanges répondant aux critères de classification énoncés au ch. 1 de l’appendice B de la directive 2009/48/CE15 ne doivent pas contenir des substances ou des mélanges qui puissent devenir
+inflammables à la suite de la perte de composants volatils non inflammables.
 Ces substances et mélanges indispensables au fonctionnement peuvent
 notamment être employés dans des matériaux et équipements pour des expériences chimiques, l’assemblage de maquettes, les moulages plastiques ou
 céramiques, l’émaillage, la photographie ou des activités similaires.
@@ -1035,33 +1037,33 @@ humaine dû à l’exposition à des substances ou mélanges chimiques qui entre
 2.
 
 Les jouets qui sont eux-mêmes des substances ou des mélanges doivent
-également se conformer à l’ordonnance du 18 mai 2005 sur les produits
-chimiques (OChim)16 en ce qui concerne la classification, l’emballage et
+également se conformer à l’ordonnance du 5 juin 2015 sur les produits chimiques (OChim)16 en ce qui concerne la classification, l’emballage et
 l’étiquetage de certains mélanges et substances, pour autant que ladite
 ordonnance soit applicable.
 
 3.
 
 Les substances classées comme étant cancérogènes, mutagènes ou toxiques
-pour la reproduction (CMR), de catégorie 1A, 1B ou 2 conformément au
-règlement (CE) no 1272/200817 ne doivent pas être utilisées dans les jouets.
+pour la reproduction (CMR), de catégorie 1A, 1B ou 2 conformément à la
+version du règlement (CE) no 1272/2008 mentionnée à l’annexe 2, ch. 1,
+OChim, ne doivent pas être utilisées dans les jouets; les dispositions transitoires de l’annexe 2, ch. 4, OChim s’appliquent.
 
 4.
 
 Il est possible de déroger au ch. 3 conformément aux ch. III.4 et III.5 de
-l’annexe II de la directive 2009/48/CE18.
+l’annexe II de la directive 2009/48/CE17.
 
 5.
 
-Les ch. 3 et 4 ne s’appliquent pas au nickel contenu dans l’acier inoxydable. L’art. 2, al. 1 et 2, de l’ordonnance du 23 novembre 2005 sur les objets
-destinés à entrer en contact avec le corps humain19 s’applique aux jouets
-contenant des parties nickelées qui sont en contact direct et prolongé avec la
-peau.
+Les ch. 3 et 4 ne s’appliquent pas au nickel contenu dans l’acier inoxydable. L’art. 2, al. 1 et 2, de l’ordonnance du 23 novembre 2005 sur les
+objets destinés à entrer en contact avec le corps humain18 s’applique aux
+jouets contenant des parties nickelées qui sont en contact direct et prolongé
+avec la peau.
 
 6.
 
 Les ch. 3 et 4 ne s’appliquent pas aux matériaux couverts par les dispositions
-du règlement (CE) no 1935/200420 qui respectent lesdites dispositions.
+du règlement (CE) no 1935/200419 qui respectent lesdites dispositions.
 
 7.
 
@@ -1074,22 +1076,15 @@ b. pour les substances nitrosables: 1 mg/kg.
 
 16
 17
+18
+19
 
 RS 813.11
-R (CE) no 1272/2008 du Parlement européen et du Conseil du 16 décembre 2008 relatif à
-la classification, à l’étiquetage et à l’emballage des substances et des mélanges, modifiant
-et abrogeant les directives 67/548/CEE et 1999/45/CE et modifiant le R (CE) 1907/2006,
-JO L 353 du 31.12.2008, p. 1; modifié en dernier lieu par le R (UE) 286/20111, version
-du JO L 83 du 30.3.2011, p. 1.
 Cf. note de bas de page concernant l’art. 13, al. 1, let. a.
 RS 817.023.41
 R (CE) no 1935/2004 du Parlement européen et du Conseil du 27 octobre 2004 concernant les matériaux et objets destinés à entrer en contact avec des denrées alimentaires et
 abrogeant les directives 80/590/CEE et 89/109/CEE; version du JO L 338 du 13.11.2004,
 p. 4.
-
-18
-19
-20
 
 16
 
@@ -1101,7 +1096,7 @@ O sur les jouets
 
 Les jouets cosmétiques, tels que les cosmétiques pour poupées, doivent être
 conformes aux exigences de l’ordonnance du DFI du 23 novembre 2005 sur
-les cosmétiques (OCos)21.
+les cosmétiques (OCos)20.
 
 9.
 
@@ -1111,14 +1106,14 @@ ci-après; toutefois, la présence de traces de ces substances parfumantes
 est tolérée, à condition qu’elle soit techniquement inévitable dans les
 bonnes pratiques de fabrication et qu’elle ne dépasse pas 100 mg/kg:
 
+20
 21
-22
 
 N°
 
 Substance parfumante allergisante
 
-Numéro CAS22
+Numéro CAS21
 
 (1)
 (2)
@@ -1226,16 +1221,14 @@ N°
 
 Substance parfumante allergisante
 
-Numéro CAS
+Numéro CAS21
 
-(30)
 (31)
 (32)
 (33)
 (34)
 (35)
 
-Méthyl-7-coumarine
 Méthyl-5-2,3-hexanédione
 Huile de racine de costus (Saussurea lappa Clarke)
 7-Ethoxy-4-methylcoumarine
@@ -1263,7 +1256,6 @@ Isoeugenol
 Extraits de mousse de chêne
 Extraits de mousse d’arbre
 
-2445-83-2
 13706-86-0
 8023-88-9
 87-05-8
@@ -1330,6 +1322,7 @@ Numéro CAS
 (4)
 (5)
 (6)
+(7)
 
 Alcool anisique
 Benzoate de benzyle
@@ -1337,6 +1330,7 @@ Cinnamate de benzyle
 Citronellol
 Farnesol
 Hexylcinnamaldéhyde
+Lilial
 
 105-13-5
 120-51-4
@@ -1344,6 +1338,7 @@ Hexylcinnamaldéhyde
 106-22-9
 4602-84-0
 101-86-0
+80-54-6
 
 817.023.11
 
@@ -1355,19 +1350,16 @@ Substance parfumante allergisante
 
 Numéro CAS
 
-(7)
 (8)
 (9)
 (10)
 (11)
 
-Lilial
 d-Limonene
 Linalol
 Methyl heptine carbonate
-3-méthyl-4-(2,6,6-tri-méthyl-2-cyclohexène-1-yl)3-butène-2-one
+3-méthyl-4-(2,6,6-tri-méthyl-2-cyclohexène-1-yl)-3butène-2-one
 
-80-54-6
 5989-27-5
 78-70-6
 111-12-6
@@ -1384,7 +1376,7 @@ que:
 l’emballage soit muni de l’avertissement prévu à l’annexe 3, partie
 B, ch. 10;
 2. les produits que l’enfant peut fabriquer conformément au mode
-d’emploi soient conformes aux exigences de l’OCos23; et que
+d’emploi soient conformes aux exigences de l’OCos22; et que
 3. ces substances parfumantes soient conformes aux dispositions
 régissant les arômes dans les denrées alimentaires.
 b. Les jeux olfactifs, ensembles cosmétiques et jeux gustatifs ne peuvent
@@ -1399,14 +1391,14 @@ a. En dérogation aux ch. 3 et 4, les limites ci-après ne doivent pas être
 dépassées lors de l’essai de migration sur les jouets ou composants de
 jouets:
 
-23
+22
 
 Elément ou liaison
 
 mg/kg
 mg/kg
-de matière de jouet
 de matière de
+de matière de jouet
 jouet sèche, friable, liquide ou collante
 poudreuse ou souple
 
@@ -1422,6 +1414,7 @@ Bore
 Cadmium
 Chrome(3+)
 Chrome(6+)
+Cobalt
 
 5625
 45
@@ -1431,6 +1424,7 @@ Chrome(6+)
 1,3
 37,5
 0,02
+10,5
 
 70000
 560
@@ -1440,6 +1434,7 @@ Chrome(6+)
 17
 460
 0,2
+130
 
 1406
 11,3
@@ -1449,6 +1444,7 @@ Chrome(6+)
 0,3
 9,4
 0,005
+2,6
 
 RS 817.023.31
 
@@ -1474,7 +1470,6 @@ de matière grattée
 du jouet
 
 Aluminium
-Cobalt
 Cuivre
 Plomb
 Manganèse
@@ -1487,7 +1482,6 @@ Etain organique
 Zinc
 
 5625
-10,5
 622,5
 13,5
 1200
@@ -1500,7 +1494,6 @@ Zinc
 3750
 
 70000
-130
 7700
 160
 15000
@@ -1513,7 +1506,6 @@ Zinc
 46000
 
 1406
-2,6
 156
 3,4
 300
@@ -1528,17 +1520,14 @@ Zinc
 Ces valeurs limites ne s’appliquent pas aux jouets ou composants de
 jouets qui, en raison de leur accessibilité, de leur fonction, de leur
 volume ou de leur masse, excluent tout danger par succion, léchage,
-ingestion ou contact prolongé avec la peau, lorsqu’ils sont utilisés
-conformément à la destination du jouet ou à l’usage prévisible, en
-tenant compte du comportement usuel d’un enfant.
+ingestion ou contact prolongé avec la peau, lorsqu’ils sont utilisés conformément à la destination du jouet ou à l’usage prévisible, en tenant
+compte du comportement usuel d’un enfant.
 
 12.
 
 En dérogation aux ch. 1 à 3, les jouets ne peuvent contenir plus de 0,1 %
 masse (valeur limite totale) des esters phtaliques (plastifiants) suivants:
-di-(2-éthylhexyl)phtalate (DEHP24), dibutylphtalate (DBP25) et butylbenzylphtalate (BBP26). Les jouets qui peuvent être mis en bouche par les enfants
-ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters
-phtaliques (plastifiants) suivants: di-isononylphtalate (DINP27), di-isodecylphtalate (DIDP28) et di-n-octylphtalate (DNOP29).
+di-(2-éthylhexyl)phtalate (DEHP23), dibutylphtalate (DBP24) et butylbenzylphtalate (BBP25). Les jouets qui peuvent être mis en bouche par les enfants ne peuvent contenir plus de 0,1 % masse (valeur limite totale) des esters phtaliques (plastifiants) suivants: di-isononylphtalate (DINP26), diisodecylphtalate (DIDP27) et di-n-octylphtalate (DNOP28).
 
 13.
 
@@ -1553,12 +1542,12 @@ provisoires sur les restrictions d’utilisation d’autres substances chimiques
 dans le jouet. Ces instructions sont publiées dans la Feuille officielle suisse
 du commerce.
 
+23
 24
 25
 26
 27
 28
-29
 
 20
 
@@ -1570,9 +1559,9 @@ No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
 No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-091-4
 No CAS 117-84-0; no Einecs 204-214-7
 
-817.023.11
-
 O sur les jouets
+
+817.023.11
 
 4.
 
@@ -1638,19 +1627,19 @@ des lasers, des diodes électroluminescentes ou toute autre radiation.
 Le transformateur électrique pour jouets ne fait pas partie intégrante du
 jouet.
 
-21
-
-817.023.11
-
 5.
-
-Denrées alimentaires et objets usuels
 
 Hygiène
 
 1.
 
 Les jouets doivent être conçus et fabriqués de façon à satisfaire aux conditions d’hygiène et de propreté afin d’éviter tout risque d’infection, de maladie ou de contamination.
+
+21
+
+817.023.11
+
+Denrées alimentaires et objets usuels
 
 2.
 
@@ -1672,9 +1661,9 @@ enfants.
 
 2.
 
-Pour le reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection30 s’appliquent.
+Pour le reste, les dispositions de l’ordonnance du 22 juin 1994 sur la radioprotection29 s’appliquent.
 
-30
+29
 
 22
 
@@ -1692,7 +1681,9 @@ Remarque préliminaire:
 Tous les avertissements sont précédés du mot «Attention».
 
 Partie A
+
 Avertissements généraux
+
 Si cela est nécessaire pour assurer une utilisation sûre, les avertissements spécifient
 les limites d’utilisation appropriées, par exemple:
 –
@@ -1716,9 +1707,7 @@ Partie B
 Avertissements spécifiques et indications des précautions d’emploi
 pour certaines catégories de jouets
 1.
-
 Jouets non destinés à l’usage d’enfants de moins de 36 mois
-
 1.1
 
 Les jouets qui sont susceptibles de présenter un danger pour les enfants de
@@ -1726,19 +1715,18 @@ moins de 36 mois sont munis d’un avertissement, tel que: «Attention. Ne
 convient pas aux enfants de moins de 36 mois» ou «Attention. Ne convient
 pas aux enfants de moins de trois ans», ou sous la forme du graphique suivant:
 
-23
-
-817.023.11
-
-Denrées alimentaires et objets usuels
-
 1.2
 
 Cet avertissement s’accompagne d’une brève indication sur le danger précis
 justifiant cette précaution. Cette indication complémentaire peut également
 figurer dans la notice d’emploi.
 
+23
+
+817.023.11
 1.3
+
+Denrées alimentaires et objets usuels
 
 Le présent chiffre ne s’applique pas aux jouets qui, en raison de leurs fonctions, dimensions, caractéristiques, propriétés ou autres éléments probants,
 ne sont manifestement pas susceptibles d’être destinés aux enfants de moins
@@ -1788,29 +1776,30 @@ Jouets chimiques
 4.1
 
 L’emballage des jouets chimiques est muni de l’avertissement suivant:
-«Attention. Ne convient pas aux enfants de moins de … ans31. A utiliser
+«Attention. Ne convient pas aux enfants de moins de … ans30. A utiliser
 sous la surveillance d’un adulte».
 
 4.2
 
-31
+30
 
 24
 
 La notice d’emploi des jouets contenant des substances ou mélanges dangereux porte l’indication du caractère dangereux de ceux-ci. Elle décrit les précautions à prendre lors de l’utilisation. Elle mentionne les dangers auxquels
 s’expose l’utilisateur s’il ne respecte pas lesdites précautions. La notice précise ces dangers de manière concise. Doivent également être mentionnés les
+soins de première urgence à donner en cas d’accidents graves susceptibles de
+survenir lors de l’utilisation de ce type de jouets. Il faut également indiquer
+
 Age à préciser par le fabricant.
 
 O sur les jouets
 
 817.023.11
 
-soins de première urgence à donner en cas d’accidents graves susceptibles de
-survenir lors de l’utilisation de ce type de jouets. Il faut également indiquer
 que ces jouets doivent être maintenus hors de la portée d’enfants d’un certain âge. Le fabricant précise l’âge en question.
 4.3
 
-Les dispositions prévues par l’OChim32 applicables à la classification,
+Les dispositions prévues par l’OChim31 applicables à la classification,
 l’emballage et l’étiquetage de certains mélanges et substances dangereux
 sont réservées.
 
@@ -1821,7 +1810,8 @@ et jouets analogues qui, en cours d’utilisation, provoquent une réaction chim
 
 5.
 
-Patins, patins à roulettes, patins en ligne, planches à roulettes, trottinettes et bicyclettes pour enfants
+Patins, patins à roulettes, patins en ligne, planches à roulettes,
+trottinettes et bicyclettes pour enfants
 
 5.1
 
@@ -1858,7 +1848,7 @@ Imitations de masques protecteurs et de casques
 Les imitations de masques protecteurs et de casques sont munies de l’avertissement suivant:
 «Attention. Ce jouet n’assure pas une protection.».
 
-32
+31
 
 RS 813.11
 
@@ -1870,8 +1860,9 @@ Denrées alimentaires et objets usuels
 
 9.
 
-Jouets destinés à être suspendus au-dessus d’un berceau, d’un parc ou
-d’une poussette au moyen de fils, de cordes, d’élastiques ou de courroies
+Jouets destinés à être suspendus au-dessus d’un berceau, d’un
+parc ou d’une poussette au moyen de fils, de cordes, d’élastiques
+ou de courroies
 
 9.1
 
@@ -1888,8 +1879,8 @@ jouet.
 
 10.
 
-Emballage des substances parfumantes contenues dans les jeux de table
-olfactifs, les ensembles cosmétiques et les jouets gustatifs
+Emballage des substances parfumantes contenues dans les jeux
+de table olfactifs, les ensembles cosmétiques et les jouets gustatifs
 L’emballage des substances parfumantes contenues dans les jeux de table
 olfactifs, les ensembles cosmétiques et les jeux gustatifs contenant les substances parfumantes visées à l’annexe 2, ch. 3, no 9, let. a, numéro 41 à 55, et
 let. b, est muni de l’avertissement suivant:
@@ -1902,10 +1893,10 @@ allergies».
 
 O sur les jouets
 
-Annexe 433
+Annexe 432
 (art. 8)
 
-Normes techniques s’appliquant à la sécurité des jouets34
+Normes techniques s’appliquant à la sécurité des jouets33
 Numéro
 
 Titre
@@ -1935,14 +1926,13 @@ SN EN 71-7:2002
 SN EN 71-8:2011
 SN EN 71-12:2013
 SN EN 62115:2005
-avec amendement
-A2:2011 et rectificatif
-AC:2011 avec amendement
-A11:2012 et rectificatif
-AC:2013
+avec amendement A2:2011 et
+rectificatif AC:2011 avec
+amendement A11:2012 et
+rectificatif AC:2013
 
+32
 33
-34
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 5297).
@@ -2015,7 +2005,7 @@ Annexe 6
 
 Déclaration de conformité
 La déclaration de conformité doit au moins comprendre les éléments indiqués dans
-les modules applicables de l’annexe II de la décision no 768/2008/CE35 ainsi que les
+les modules applicables de l’annexe II de la décision no 768/2008/CE34 ainsi que les
 données suivantes:
 1.
 
@@ -2027,7 +2017,8 @@ les nom et adresse du fabricant ou de son mandataire;
 
 3.
 
-la déclaration: «La présente déclaration de conformité est établie sous la seule responsabilité du fabricant»;
+la déclaration: «La présente déclaration de conformité est établie sous la
+seule responsabilité du fabricant»;
 
 4.
 
@@ -2056,7 +2047,7 @@ Signé par et au nom de:
 (date et lieu d’établissement)
 (nom, fonction) (signature).
 
-35
+34
 
 Cf. note de bas de page concernant l’art. 11, al. 1 let. a.
 
