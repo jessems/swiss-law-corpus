@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.629"
 title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und MAS in Parodontologie an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-06-01"
-source: "https://zh.odat.ch/cc/415.629-069.html"
+version: "2015-07-01"
+source: "https://zh.odat.ch/cc/415.629-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23771"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -175,11 +175,9 @@ Die Trägerschaft obliegt der Medizinischen Fakultät der Universität Zürich.
 
 <sup>4</sup> Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
-###### § 14 Benotung
+###### § 14[^3] Benotung
 
-<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden mit den Noten 1 bis 6 bewertet. Viertelnoten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit dem Prädikat «bestanden» oder «nicht bestanden» bewertet.
-
-<sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Einzelnoten.
+Die Leistungsnachweise sowie die Abschlussarbeit werden mit «bestanden» oder «nicht bestanden» bewertet.
 
 ###### § 15 Diploma Supplement
 
@@ -271,3 +269,4 @@ Die vorliegende Verordnung tritt auf den 1. Juni 2010 in Kraft.
 
 [^1]: OS 65, 319.
 [^2]: LS 415.112.
+[^3]: Fassung gemäss URB vom 7. April 2015 (OS 70, 232; ABl 2015-04-24). In Kraft seit 1. Juli 2015.
