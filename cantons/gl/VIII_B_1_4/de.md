@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII B/1/4"
 title: "Verordnung zum kantonalen Umweltschutzgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/versions/1385/show_as_json"
+version: "2015-07-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20B/1/4/versions/1742/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6739"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ VIII B/1/4
 
 Verordnung zum kantonalen Umweltschutzgesetz
 
-Vom 26.06.1991 (Stand 01.01.2014)
+Vom 26.06.1991 (Stand 01.07.2015)
 
 Der Landrat,
 
@@ -43,7 +43,7 @@ verordnet:
 
 ###### Art. 5 \* Aufgabenerfüllung durch die Gemeinden
 
-<sup>1</sup> Für die Kontrollen im Zuständigkeitsbereich der Gemeinden (Art. 4 Abs. 1) setzt der Gemeinderat einen Feuerungskontrolleur ein und ordnet bei ungenügenden Kontrollresultaten die notwendigen Massnahmen an.
+<sup>1</sup> Für die Kontrollen im Zuständigkeitsbereich der Gemeinden (Art. 4 Abs. 1) setzt die Gemeinde einen Feuerungskontrolleur ein. Sie ordnet bei ungenügenden Kontrollresultaten die notwendigen Massnahmen an. \*
 
 <sup>2</sup> Die Betreiber übernehmen die Kosten für die Routinekontrollen.
 
@@ -55,6 +55,10 @@ verordnet:
 - d. die Fachfirmen über entsprechend ausgebildetes Personal und Messgeräte verfügen und eine zuverlässige Kontrolle garantieren.
 
 <sup>4</sup> Der von der Gemeinde eingesetzte Feuerungskontrolleur beurteilt auch die im Rahmen von Serviceabonnements durchgeführten Kontrollen auf Vollständigkeit und Einhaltung der Grenzwerte.
+
+###### Art. 5a \* Holzfeuerungskontrolle
+
+<sup>1</sup> Holzfeuerungen mit einer Leistung von weniger als 70 kW müssen alle zwei Jahre kontrolliert werden, wenig benutzte Feuerungen spätestens alle fünf Jahre. Die Kontrolle erfolgt im Auftrag des Anlagenbetreibers durch den beauftragten Kaminfeger oder durch den von der Gemeinde bestimmten Kontrolleur.
 
 ###### Art. 6 \* Aufgabenerfüllung durch den Kanton
 
@@ -107,7 +111,7 @@ verordnet:
 
 ###### Art. 10 \* Fachbewilligungen
 
-<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde erteilt die Fachbewilligungen nach der Chemikalienrisikoreduktionsverordnung.
+<sup>1</sup> Die zuständige kantonale Verwaltungsbehörde vollzieht die Aufgaben gemäss Artikel 11 der eidgenössischen Chemikalien-Risikoreduktions-Verordnung. \*
 
 ###### Art. 10a \* Weitere Zuständigkeiten kantonaler Vollzugsorgane
 
@@ -226,6 +230,9 @@ SBE V/1 34
 | 24.11.2010 | 01.01.2011 | Art. 13 | totalrevidiert | SBE XI/7 491 |
 | 24.11.2010 | 01.01.2011 | Art. 17 | totalrevidiert | SBE XI/7 491 |
 | 05.11.2013 | 01.01.2014 | Art. 6 Abs. 2 | geändert | SBE 2013 42 |
+| 18.02.2015 | 01.07.2015 | Art. 5 Abs. 1 | geändert | SBE 2015 03 |
+| 18.02.2015 | 01.07.2015 | Art. 5a | eingefügt | SBE 2015 03 |
+| 18.02.2015 | 01.07.2015 | Art. 10 Abs. 1 | geändert | SBE 2015 03 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -237,6 +244,8 @@ SBE V/1 34
 | Art. 2 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
 | Art. 3 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
 | Art. 5 | 25.06.1997 | 01.08.1997 | totalrevidiert | SBE VI/5 466 |
+| Art. 5 Abs. 1 | 18.02.2015 | 01.07.2015 | geändert | SBE 2015 03 |
+| Art. 5a | 18.02.2015 | 01.07.2015 | eingefügt | SBE 2015 03 |
 | Art. 6 | 25.06.1997 | 01.08.1997 | totalrevidiert | SBE VI/5 466 |
 | Art. 6 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
 | Art. 6 Abs. 2 | 05.11.2013 | 01.01.2014 | geändert | SBE 2013 42 |
@@ -251,6 +260,7 @@ SBE V/1 34
 | Titel 4. | 15.02.2006 | 07.05.2006 | geändert | SBE IX/6 311 |
 | Art. 10 | 11.11.1998 | 01.01.1999 | totalrevidiert | SBE VII/2 75 |
 | Art. 10 | 15.02.2006 | 07.05.2006 | totalrevidiert | SBE IX/6 311 |
+| Art. 10 Abs. 1 | 18.02.2015 | 01.07.2015 | geändert | SBE 2015 03 |
 | Art. 10a | 15.02.2006 | 07.05.2006 | eingefügt | SBE IX/6 311 |
 | Art. 11 | 11.11.1998 | 01.01.1999 | aufgehoben | SBE VII/2 75 |
 | Art. 12 | 15.02.2006 | 07.05.2006 | aufgehoben | SBE IX/6 311 |
