@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/124463/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/124467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "pdf"
 ---
@@ -36,15 +36,14 @@ kräfte eine Pädagogische Hochschule.
 Fachhochschule.10
 3 Enthält dieses Gesetz keine ausdrückliche Regelung, gilt das
 Fachhochschulgesetz5.
-§ 3. 1 Die Pädagogische Hochschule bietet in Verbindung von Auftrag
-Wissenschaft und Praxis Aus- und Weiterbildung an für Lehrkräfte der
-Volksschule, der Mittelschule und der Berufsschule. Sie betreibt anwendungsorientierte Forschung.9
+§ 3. 1 Die Pädagogische Hochschule bietet in Verbindung von Wis- Auftrag
+senschaft und Praxis Aus- und Weiterbildung an für Lehrkräfte der
+Volksschule und der Berufsfachschulen. Sie beteiligt sich an der Weiterbildung für die Lehrkräfte der Mittelschulen. Sie betreibt anwendungsorientierte Forschung.14
 2 Die Pädagogische Hochschule vermittelt fachliche, pädagogische,
 didaktische sowie Beratungs- und Beurteilungskompetenzen. Sie fördert interdisziplinäres Wissen, kritische Urteilskraft, das Arbeiten im
 Team und die Entwicklung der Persönlichkeit.
-3 Die Pädagogische Hochschule kann Aufgaben für die pädagogisch-didaktische Ausbildung von Lehrkräften an andern Hochschulen
-übernehmen.
-1. 1. 15 - 87
+
+1. 7. 15 - 89
 
 1
 
@@ -52,6 +51,8 @@ Team und die Entwicklung der Persönlichkeit.
 
 Gesetz über die Pädagogische Hochschule (PHG)
 
+3 Die Pädagogische Hochschule kann Aufgaben für die pädagogisch-didaktische Ausbildung von Lehrkräften an andern Hochschulen
+übernehmen.
 4 Die Pädagogische Hochschule kann auch Aufgaben im Bereich
 und in der Lehre der Erwachsenenbildung wahrnehmen.
 
@@ -90,20 +91,18 @@ mindestens dreijährigen anerkannten Berufsausbildung mit mehrjähriger Berufser
 2 Bei Abschlüssen gemäss Abs. 1 lit. c und d ist eine Ergänzungsprüfung abzulegen. Diese dient dem Nachweis der Gleichwertigkeit
 mit dem Fachmittelschulabschluss. Geprüft werden fachliche Kompetenzen. Festgestellte Mängel müssen vor Studienbeginn behoben werden.
 
-b. Für die
-Primarstufe
-und die
-KindergartenUnterstufe
-
-§ 7.13 1 Zum Studium für Lehrkräfte der Primarstufe oder der Kindergarten-Unterstufe wird zugelassen, wer eine der folgenden Voraussetzungen erfüllt:
-a. eidgenössisch anerkannte gymnasiale Maturität oder Nachweis einer
-als gleichwertig anerkannten Vorbildung,
 2
 
 Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
+§ 7.13 1 Zum Studium für Lehrkräfte der Primarstufe oder der Kin- b. Für die
+dergarten-Unterstufe wird zugelassen, wer eine der folgenden Voraus- Primarstufe
+und die
+setzungen erfüllt:
+Kindergartena. eidgenössisch anerkannte gymnasiale Maturität oder Nachweis einer Unterstufe
+als gleichwertig anerkannten Vorbildung,
 b. anerkannte Fachmaturität Pädagogik oder Nachweis einer als gleichwertig anerkannten Vorbildung,
 c. anerkannte Fachmaturität für ein anderes Berufsfeld als Pädagogik
 oder eidgenössisch anerkannte Berufsmaturität, wenn vor Studienbeginn eine Ergänzungsprüfung erfolgreich abgelegt wurde,
@@ -131,10 +130,8 @@ destalter für die Zulassung festlegen.
 § 8. 1 Die Zulassung zum Studium setzt einen guten Leumund Persönliche
 und Vertrauenswürdigkeit sowie persönliche und gesundheitliche Eig- Voraussetzungen
 nung zum Lehrberuf voraus.
-2 Fehlen diese Voraussetzungen, kann die Schulleitung die Zulassung zum Studium mit Auflagen verbinden oder ganz verweigern,
-Studierende einer besonderen Aufsicht unterstellen oder sie vorübergehend oder definitiv vom Studium ausschliessen.10
 
-1. 1. 15 - 87
+1. 7. 15 - 89
 
 3
 
@@ -142,6 +139,8 @@ Studierende einer besonderen Aufsicht unterstellen oder sie vorübergehend oder 
 
 Gesetz über die Pädagogische Hochschule (PHG)
 
+2 Fehlen diese Voraussetzungen, kann die Schulleitung die Zulassung zum Studium mit Auflagen verbinden oder ganz verweigern,
+Studierende einer besonderen Aufsicht unterstellen oder sie vorübergehend oder definitiv vom Studium ausschliessen.10
 3 Strafverfahren gegen Studierende infolge eines Verbrechens oder
 Vergehens sowie Verurteilungen zu Freiheitsstrafen sind der für das
 Bildungswesen zuständigen Direktion zu melden.
@@ -163,7 +162,7 @@ Praktika
 
 § 10. 1 Die schulpraktische Ausbildung für die Lehrkräfte der
 Volksschule erfolgt an den Schulen der Gemeinden, diejenige für die
-Lehrkräfte der Sekundarstufe II an Mittel- und Berufsschulen.
+Lehrkräfte der Sekundarstufe II an Mittel- und Berufsfachschulen.14
 2 Für Praktika, die als Lernvikariate absolviert werden, besteht
 kein Lohnanspruch.
 3 Für die Erlangung des Lehrdiploms ist der Nachweis eines ausserschulischen Praktikums von mindestens drei Monaten Dauer zu erbringen. Die Verordnung regelt die Einzelheiten.
@@ -182,11 +181,6 @@ Lehrdiplome
 § 12. 1 Lehrkräfte mit ausserkantonalem Lehrdiplom werden nach
 Massgabe der Interkantonalen Vereinbarung über die Anerkennung
 von Ausbildungsabschlüssen4 zum Schuldienst zugelassen.
-2 Die für das Bildungswesen zuständige Direktion kann weitere
-Lehrdiplome anerkennen, sofern die dazu führenden Ausbildungen in
-inhaltlicher und qualitativer Hinsicht den zürcherischen Lehrdiplomen
-entsprechen.8
-§ 13.11
 
 4
 
@@ -194,6 +188,12 @@ Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
+2 Die für das Bildungswesen zuständige Direktion kann weitere
+Lehrdiplome anerkennen, sofern die dazu führenden Ausbildungen in
+inhaltlicher und qualitativer Hinsicht den zürcherischen Lehrdiplomen
+entsprechen.8
+
+§ 13.11
 § 14. Die Pädagogische Hochschule sorgt für die Berufseinfüh- Berufseinführung
 rung. Sie umfasst obligatorische und fakultative Teile.
 
@@ -225,31 +225,31 @@ fünftes Fach als Zusatzfach obligatorisch erklären.
 § 18. 1 Der Bildungsrat kann für Fachlehrkräfte an der Primar- Besondere
 und Sekundarstufe I Bestimmungen über eine Ausbildung ohne vorhe- Ausbildungen
 riges Basisstudium und ohne ausserschulisches Praktikum erlassen.
-2 Der Bildungsrat kann für die gemäss § 7 b zugelassenen Studierenden besondere Ausbildungsgänge festlegen.13
-§ 19. 1 Die Ausbildung der Lehrkräfte für Sonderklassen erfolgt Lehrkräfte für
-Sonderklassen
-an einer Heilpädagogischen Hochschule.
-2 Der Kanton kann mit anderen Kantonen oder Schulträgern Vereinbarungen über die gemeinsame Führung einer Heilpädagogischen
-Hochschule abschliessen.
-1. 1. 15 - 87
+
+1. 7. 15 - 89
 
 5
 
 414.41
+
+Gesetz über die Pädagogische Hochschule (PHG)
+
+2 Der Bildungsrat kann für die gemäss § 7 b zugelassenen Studierenden besondere Ausbildungsgänge festlegen.13
+
+Lehrkräfte für
+Sonderklassen
+
+§ 19. 1 Die Ausbildung der Lehrkräfte für Sonderklassen erfolgt
+an einer Heilpädagogischen Hochschule.
+2 Der Kanton kann mit anderen Kantonen oder Schulträgern Vereinbarungen über die gemeinsame Führung einer Heilpädagogischen
+Hochschule abschliessen.
+
 Lehrkräfte
 für die
 Sekundarstufe II
 
-Gesetz über die Pädagogische Hochschule (PHG)
-
-§ 20. 1 Die Pädagogische Hochschule vermittelt in Zusammenarbeit mit der Universität und anderen Hochschulen pädagogische und
-berufspraktische Kenntnisse zur Ausübung der Lehrtätigkeit an Mittelund Berufsschulen.
-2 Diese Ausbildung entspricht einem Vollzeitstudium von zwei
-Semestern. Sie gewährleistet die Eignungsbeurteilung.
-3 Die berufspraktische Ausbildung findet in Zusammenarbeit mit
-den Mittel- und Berufsschulen statt.
-4 Voraussetzung für die Zulassung zur Diplomprüfung ist in der
-Regel ein anerkanntes, abgeschlossenes Hochschulstudium.
+§ 20.14 Die Ausbildung der Lehrkräfte der Berufsfachschulen richtet sich nach § 3, diejenige der Lehrkräfte der Mittelschulen nach § 5 a
+des Universitätsgesetzes vom 15. März 19987.
 
 3. Teil: Weiterbildung
 Weiterbildung
@@ -298,8 +298,7 @@ In Kraft seit 1. Juli 2002 (OS 57, 233). § 24 in Kraft seit 12. Juli 2000 (OS 5
 4 LS 410.4.
 5 LS 414.11.
 6 LS 414.415.
-7 Eingefügt durch G vom 19. November 2001 (OS 57, 146; ABl 2001, 772). In
-Kraft seit 1. Juli 2002 (OS 57, 233).
+7 LS 415.11.
 8 Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In
 Kraft seit 1. Juli 2003 (OS 58, 153).
 9 Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005,
@@ -313,8 +312,10 @@ an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai
 Kraft seit 1. Januar 2015.
 13 Fassung gemäss G vom 4. November 2013 (OS 69, 288; ABl 2013-03-08). In
 Kraft seit 1. Januar 2015.
+14 Fassung gemäss G vom 22. September 2014 (OS 70, 146; ABl 2014-04-25). In
+Kraft seit 1. Juli 2015.
 2
 
-1. 1. 15 - 87
+1. 7. 15 - 89
 
 7
