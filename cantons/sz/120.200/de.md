@@ -3,310 +3,422 @@ jurisdiction: "SZ"
 number: "120.200"
 title: "Kantonsratswahlgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/83948/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/188276/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16999"
 format: "pdf"
 ---
 
 120.200
 Kantonsratswahlgesetz (KRWG) 1
-(Vom 28. November 1906) 2
+(Vom 17. Dezember 2014)
 
-Der Kantonsrat des Kantons Schwyz beschliesst:
-§13
-Die Kantonsratswahlen erfolgen in den Gemeinden nach Massgabe des Gesetzes
-über die Wahlen und Abstimmungen sowie der nachfolgenden Bestimmungen.
-§ 1a 4
-1. Verfahren vor der Wahl 5
-§26
-Wenigstens sechs Wochen vor der Wahl sind in den Gemeinden auf übliche
-Weise Tag, Zeit und Lokal der Wahl zu veröffentlichen unter speziellem Hinweis
-auf die Bestimmungen der §§ 3, 4 und 5.
-§37
-Der Regierungsrat bestimmt einen Freitag im ersten Quartal des Wahljahres als
-letzten Termin für den Wahlanmeldeschluss. Die Wahlvorschläge müssen spätestens am Tag des Wahlanmeldeschlusses bei der Gemeindekanzlei eintreffen.
+Der Kantonsrat des Kantons Schwyz,
+in Ausführung von § 48 der Kantonsverfassung, 2 nach Einsicht in Bericht und
+Vorlage des Regierungsrates,
+
+beschliesst:
+I. Allgemeine Bestimmungen
+§1
+
+Grundsatz
+
+1
+Die Wahlen in den Kantonsrat erfolgen durch Urnenabstimmung in den Gemeinden nach dem Verhältniswahlverfahren (Proporz).
 2
-Jede Partei, welche einen Vorschlag eingibt, hat das Recht, ein Mitglied, das in
-der betreffenden Gemeinde stimmberechtigt ist, in das Wahlbüro abzuordnen.
+Anwendbar sind die Bestimmungen des Wahl- und Abstimmungsgesetzes vom
+15. Oktober 1970, 3 soweit die Bestimmungen dieses Gesetzes davon nicht
+abweichen.
+
+§2
+
+Sitzverteilung
+
+Die 100 Sitze des Kantonsrates werden nach folgendem Verfahren auf die
+Gemeinden (Wahlkreise) verteilt:
+a) Vorwegverteilung:
+1. Die ständige Wohnbevölkerung des Kantons wird durch 100 geteilt. Die
+nächsthöhere ganze Zahl über dem Ergebnis bildet die erste Verteilungszahl. Jede Gemeinde, deren Bevölkerung diese Zahl nicht erreicht, erhält
+einen Sitz; sie scheidet für die weitere Verteilung aus.
+2. Die Wohnbevölkerung der verbleibenden Gemeinden wird durch die Zahl
+der noch nicht zugeteilten Sitze geteilt. Die nächsthöhere ganze Zahl
+über dem Ergebnis bildet die zweite Verteilungszahl. Jede Gemeinde, deren Bevölkerung diese Zahl nicht erreicht, erhält einen Sitz, sie scheidet
+für die weitere Verteilung aus.
+3. Dieses Verfahren wird wiederholt, bis die verbleibenden Gemeinden die
+letzte Verteilungszahl erreichen.
+b) Hauptverteilung: Jede verbleibende Gemeinde erhält so viele Sitze, als die
+letzte Verteilungszahl in ihrer Bevölkerungszahl enthalten ist.
+c) Restverteilung: Die restlichen Sitze werden auf die Gemeinden mit den
+grössten Restzahlen verteilt. Erreichen mehrere Gemeinden die gleiche Restzahl, so scheiden sie in der Reihenfolge der kleinsten Reste aus, die sich
+nach der Teilung ihrer Bevölkerungszahl durch die erste Verteilungszahl ergeben. Sind auch diese Reste gleich, so entscheidet das Los.
+2
+Massgebend ist die ständige Wohnbevölkerung per Ende des Jahres, das der
+Wahlankündigung vorausgeht.
+3
+Der Regierungsrat nimmt die Sitzverteilung vor und veröffentlicht das Ergebnis
+im Amtsblatt.
 1
 
-§48
-Die Wahlvorschläge dürfen höchstens so viele Namen wählbarer Personen
-enthalten als in der Gemeinde Mitglieder des Kantonsrates zu wählen sind, und
-keinen Namen mehr als zweimal. Enthält ein Wahlvorschlag mehr Namen, werden die letzten gestrichen.
+SRSZ 1.2.2016
+
+1
+
+120.200
+II. Wahlvorbereitung
+§3
+
+Wahlvorschläge
+a) Bezeichnung und Zeitpunkt der Einreichung
+
+Jeder Wahlvorschlag muss zu seiner Unterscheidung von den anderen Wahlvorschlägen eine Überschrift oder Parteibezeichnung tragen.
 2
-Die Eingaben müssen die eigenhändige Unterschriften von fünf Stimmberechtigten je volles Tausend Einwohner der Gemeinde (Stichtag 1. Januar des Wahljahres), mindestens aber die Unterschriften von fünf und höchstens von 25
-Stimmberechtigten tragen. Überdies müssen sie eine Vertretung des Wahlvorschlags und deren Stellvertretung bezeichnen. Verzichten sie darauf, gilt die
-erstunterzeichnende Person als Vertretung, die zweitunterzeichnende als Stellvertretung.
+Der Regierungsrat bestimmt einen Donnerstag im ersten Quartal des Wahljahres als letzten Termin für den Wahlanmeldeschluss. Die Wahlvorschläge müssen
+am Tag des Wahlanmeldeschlusses spätestens um 11.00 Uhr bei der Gemeindekanzlei eintreffen.
 3
-Der gleiche Stimmberechtigte darf nicht mehr als einen Wahlvorschlag unterzeichnen.
-4
-Ein einmal eingegebener Wahlvorschlag darf nach Ablauf der Eingabefrist (§ 3)
+Ein einmal eingegebener Wahlvorschlag kann nach Ablauf der Eingabefrist
 nicht mehr zurückgezogen werden.
 1
 
-SRSZ 1.1.2015
+§4
 
-1
+b) Inhalt
 
-120.200
-§59
-Die Wahlvorschläge müssen mindestens angeben: Name, Vorname, Jahrgang
-und Adresse der Vorgeschlagenen. Jede vorgeschlagene Person muss überdies
-schriftlich bestätigen, dass sie den Wahlvorschlag annimmt. Fehlt die Bestätigung, so wird der betreffende Name gestrichen.
+Die Wahlvorschläge dürfen höchstens so viele Namen wählbarer Personen
+enthalten, als der Gemeinde Sitze zugeteilt wurden, und keinen Namen mehr als
+zweimal.
 2
-Jeder Wahlvorschlag hat eine Überschrift oder Parteibezeichnung zu tragen.
-Sollten mehrere Wahlvorschläge mit der gleichen Parteibezeichnung eingegeben
-werden, so ist für jeden Vorschlag der nach § 4 bezeichnete Vertreter sofort
-einzuladen, für eine unterscheidbare Unterscheidung zu sorgen. Wird der Aufforderung bis Montag 11.00 Uhr nicht Folge geleistet, so werden die Vorschläge
-nach der zeitlichen Reihenfolge der Einreichung durch Nummerierung voneinander unterschieden.
-1
-
-§ 6 10
-Steht der Name einer vorgeschlagenen Person auf mehr als einem Wahlvorschlag der Gemeinde, so wird er vom Wahlbüro unverzüglich auf allen diesen
-Wahlvorschlägen gestrichen.
-2
-Die Staatskanzlei streicht unverzüglich jene Vorgeschlagenen, deren Name auf
-Wahlvorschlägen aus mehreren Gemeinden steht.
-1
-
-§ 7 11
-Die Wahlvorschläge müssen bis Montag 11.00 Uhr auf der Gemeindekanzlei
-zur Einsicht für die Stimmberechtigten aufgelegt werden. Es können gegen die
-Gültigkeit der Unterschriften, gegen die Wählbarkeit der Vorgeschlagenen und
-gegen die von den Parteien vorgeschlagenen Mitglieder des Wahlbüros dem
-Gemeindeschreiber zu Handen des Wahlbüros schriftliche Einwände gemacht
-werden.
-2
-Montag 11.00 Uhr versammeln sich der Präsident oder Vizepräsident sowie
-mindestens drei weitere Mitglieder des Wahlbüros bzw. Stimmenzähler, um von
-sich aus und mit Berücksichtigung der eingegangenen Einwendungen die
-Stimmberechtigung derjenigen, welche die Wahlvorschläge unterzeichnet haben,
-die Wählbarkeit der Stimmenzähler der Parteien und der Wahlkandidaten zu
-prüfen.
+Enthält ein Wahlvorschlag mehr Namen oder wird der gleiche Name mehr als
+zweimal aufgeführt, werden die letzten überzähligen Namen gestrichen.
 3
-Werden durch Beschluss des Wahlbüros Unterschriften gestrichen oder die
-Wählbarkeit der Stimmenzähler oder Wahlkandidaten angefochten, so gibt der
-Präsident hievon dem Vertreter der Wahlvorschläge sofort Kenntnis mit der
-Aufforderung, für den Ersatz zu sorgen.
-4
-Wenn bis Dienstag 11.00 Uhr ein Wahlvorschlag die vorgeschriebene Zahl von
-gültigen Unterschriften noch nicht erhalten hat, so fällt derselbe ausser Betracht.
+Die Vorgeschlagenen sind im Wahlvorschlag mit Namen und Vornamen, Geburtsdatum, Berufsbezeichnung sowie Wohnadresse einschliesslich Postleitzahl
+anzugeben.
+1
+
+§5
+
+c) Unterzeichnung
+
+Die Eingaben müssen von fünf Stimmberechtigten je volles Tausend Einwohner
+der Gemeinde (Stichtag 31. Dezember des Wahlvorjahres), mindestens aber von
+fünf und höchstens von 25 Stimmberechtigten unter Angabe ihres eigenen
+Namens, Vornamens, Geburtsjahres und ihrer Wohnadresse eigenhändig unterzeichnet sein. Der gleiche Stimmberechtigte darf nicht mehr als einen Wahlvorschlag unterzeichnen.
+2
+Die Unterzeichnenden müssen eine Vertretung des Wahlvorschlags und deren
+Stellvertretung bezeichnen. Fehlt eine Bezeichnung, gilt die erstunterzeichnende
+Person als Vertretung, die zweitunterzeichnende als Stellvertretung.
+3
+Jeder Vorgeschlagene muss auf dem Wahlvorschlag schriftlich bestätigen, dass
+er den Wahlvorschlag annimmt. Fehlt diese Bestätigung, wird der betreffende
+Name gestrichen.
+1
+
+§6
+
+Bereinigung der Wahlvorschläge
+a) Öffentliche Auflage
+
+Die Wahlvorschläge werden bis Montag, 11.00 Uhr, auf der Gemeindekanzlei
+zur Einsicht der Stimmberechtigten aufgelegt.
+2
+Es können gegen die Gültigkeit der Unterschriften und gegen die Wählbarkeit
+der Vorgeschlagenen beim Gemeindeschreiber zu Handen des kommunalen
+Wahl- und Abstimmungsbüros schriftlich Einwände gemacht werden.
 1
 
 2
 
 120.200
-§ 8 12
-Wenn infolge Streichung oder Verlust der Wahlfähigkeit Kandidaten von einem
-Wahlvorschlag wegfallen, so wird durch den Präsidenten des Wahlbüros der in
-§ 4 erwähnte Vertreter des betreffenden Wahlvorschlages aufgefordert, bis
-Dienstag 11.00 Uhr den Vorschlag zu ergänzen. Es genügt, wenn diese Ergänzungsvorschläge vom Vertreter allein unterzeichnet sind.
+Werden durch den Präsidenten und zwei weitere Mitglieder des kommunalen
+Wahl- und Abstimmungsbüros Mängel festgestellt, gibt der Präsident hievon
+dem Vertreter des Wahlvorschlages sofort Kenntnis mit der Aufforderung, den
+Mangel zu beseitigen.
+
+3
+
+§7
+
+b) Mehrfach Vorgeschlagene
+
+1
+Steht der Name eines Vorgeschlagenen auf mehr als einem Wahlvorschlag der
+Gemeinde, so wird er vom Wahl- und Abstimmungsbüro unverzüglich auf allen
+diesen Wahlvorschlägen gestrichen.
 2
+Die Staatskanzlei (kantonales Wahl- und Abstimmungsbüro) streicht unverzüglich jene Vorgeschlagenen, deren Namen auf Wahlvorschlägen aus mehreren
+Gemeinden steht.
+
+§8
+
+c) Ergänzungsvorschläge
+
+1
+Wenn infolge Streichung oder Verlust der Wahlfähigkeit Vorgeschlagene von
+einem Wahlvorschlag wegfallen, wird durch den Präsidenten des kommunalen
+Wahl- und Abstimmungsbüros der Vertreter des betreffenden Wahlvorschlages
+aufgefordert, bis Dienstag 11.00 Uhr den Wahlvorschlag zu ergänzen. Es genügt, wenn diese Ergänzungsvorschläge vom Vertreter allein unterzeichnet sind.
+2
+Wenn bis Dienstag 11.00 Uhr ein Wahlvorschlag die vorgeschriebene Zahl von
+gültigen Unterschriften noch nicht erhalten hat, ist der Wahlvorschlag ungültig;
+betrifft der Mangel nur einzelne der Vorgeschlagenen, werden lediglich deren
+Namen gestrichen.
+3
 Nach Dienstag 11.00 Uhr dürfen keine Ergänzungen oder Abänderungen mehr
 an den Wahlvorschlägen vorgenommen werden.
-1
 
-§ 9 13
-1
-Die so bereinigten Wahlvorschläge heissen Listen. Dieselben sind vom Wahlbüro in der Reihenfolge, wie sie eingegeben wurden und mit der von den Eingebern gewählten Parteibezeichnung, eventuell Ordnungsnummer durch öffentlichen Anschlag oder Publikation in den Zeitungen der Gemeinde bekannt zu
-machen und bis spätestens Mittwochabend der Staatskanzlei einzusenden
-zwecks Veröffentlichung im nächsten Amtsblatte.
+§9
+
+Listen
+
+Die bereinigten Wahlvorschläge heissen Listen. Listenverbindungen sind ausgeschlossen.
 2
-Überdies druckt oder vervielfältigt die Gemeinde die Listen und stellt den
-Stimmberechtigten frühestens vier Wochen und spätestens zehn Tage vor dem
-Wahltag einen vollständigen Satz aller Listen sowie einen leeren Wahlzettel zu.
+Die Listen sind mit der von den Eingebern gewählten Bezeichnung bis spätestens Mittwochabend der Staatskanzlei zwecks Veröffentlichung im Amtsblatt
+einzusenden.
+3
+Die Veröffentlichung enthält die in den Gemeinden eingegebenen Listen mit
+dem Namen und Vornamen, Geburtsdatum, Berufsbezeichnung, Wohnadresse
+und bei bisherigen Mitgliedern dem Zusatz „Kantonsrat“.
+1
 
 § 10
-Über alle Eingaben, Mitteilungen und Verhandlungen ist vom Gemeindeschreiber
-ein Protokoll zu führen mit genauen Zeitangaben.
-2. Verfahren bei und nach der Abstimmung
-§ 11 14
+
+Listengruppen
+
+Mehrere Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
+Wird eine Liste nur in einer Gemeinde eingereicht, gilt diese Liste ebenfalls als
+Listengruppe.
+3
+Die Staatskanzlei bereinigt in Zusammenarbeit mit den Vertretern der Listen
+Differenzen in den Listenbezeichnungen und bei der Bildung der Listengruppen.
+Kommt keine Einigung zustande, entscheidet die Staatskanzlei.
 1
-In Gemeinden, wo mehr als ein Mitglied des Kantonsrates zu wählen ist, können gültige Stimmen nur mit amtlichen Wahlzetteln und für Personen abgegeben werden, die im Verfahren vor der Abstimmung gültig zur Wahl vorgeschlagen
-worden sind. Vorbehalten bleibt § 14.
 2
+
+SRSZ 1.2.2016
+
+3
+
+120.200
+Überdies druckt die Gemeinde die Listen und stellt den Stimmberechtigten
+frühestens vier Wochen und spätestens zehn Tage vor dem Wahltag einen vollständigen Satz aller Listen sowie einen leeren Wahlzettel zu.
+
+4
+
+III. Wahlakt
+§ 11
+
+Ausübung des Stimmrechts
+
 Jeder Stimmberechtigte verfügt über so viele Einzelstimmen, als Kantonsräte
-in seiner Gemeinde zu wählen sind. Er kann sich einer gedruckten Liste bedienen oder selbst seinen Stimmzettel schreiben, ebenso steht ihm frei, einen
-Stimmzettel einzulegen mit oder ohne Parteibezeichnung. Bedient er sich einer
-mit Namen bedruckten Liste, so kann er nach Belieben Namen oder auch die
-Parteibezeichnung streichen und andere einsetzen. Jede Stimme ist gültig, die
-einen Wählbaren deutlich bezeichnet, und es findet nur die Beschränkung in der
-Stimmabgabe statt, dass der gleiche Name auf einem Stimmzettel höchstens
-zweimal stehen darf und dass im ganzen nur so viele Namen eingetragen sein
-dürfen, als Kantonsräte der betreffenden Gemeinde zu wählen sind.
-
-SRSZ 1.1.2015
-
+in seiner Gemeinde zu wählen sind.
+2
+Er kann seine Stimme nur für Personen abgeben, die in seiner Gemeinde gültig
+zur Wahl vorgeschlagen worden sind.
 3
+Er kann sich dafür eines amtlichen gedruckten oder leeren Wahlzettels bedienen. Das Abändern und das Ausfüllen haben handschriftlich zu erfolgen.
+1
 
-120.200
 § 12
-Jedem Kandidaten wird sovielmal eine Stimme - Kandidatenstimme - gutgeschrieben, als sein Name auf dem Stimmzettel steht (vergl. § 11).
+
+Ausfüllen des Wahlzettels
+
+Auf geänderten oder selbst geschriebenen Wahlzetteln dürfen insgesamt nicht
+mehr Namen aufgeführt werden, als in der Gemeinde Kantonsräte zu wählen
+sind, ansonsten die letzten Namen von unten nach oben und von rechts nach
+links als überzählig zu streichen sind.
 2
-Enthält ein Stimmzettel nicht so viele gültige Namen (Stimmen), als in der
-betreffenden Gemeinde Mitglieder des Kantonsrates zu wählen sind, so werden
-die übrigbleibenden Stimmen als Listenstimmen derjenigen Liste zugewiesen,
-deren Bezeichnung oben am Kopfe des Stimmzettels gedruckt oder geschrieben
-ist.
+Jeder Vorgeschlagene darf auf dem gleichen Wahlzettel höchstens zweimal
+aufgeführt werden (kumulieren); überzählige Wiederholungen werden gestrichen.
 3
-Unleserliche und gestrichene Namen oder Namen von unbekannten oder nicht
-wählbaren Personen werden behandelt wie übrigbleibende (§ 12 Alinea 2)
-Stimmen.
-4
-Fehlt auf einem Stimmzettel eine solche Listenbezeichnung, beziehungsweise
-ist dieselbe vom Wähler gestrichen worden, so sind die übrigbleibenden Stimmen als verlorene, d. h. ungültige Stimmen, zu behandeln.
-5
-Ein Stimmzettel, welcher die Bezeichnung von mehreren Parteilisten trägt oder
-eine ganz undeutliche oder eine nicht eingegebene, wird behandelt wie ein
-Stimmzettel ohne Parteibezeichnung.
+Bei einer gedruckten Liste können vorgedruckte Namen gestrichen und durch
+Vorgeschlagene anderer Listen ersetzt werden; selbst geschriebene Wahlzettel
+dürfen Vorgeschlagene aus allen Listen enthalten (panaschieren).
 1
 
+IV. Ermittlung des Ergebnisses
 § 13
-Die Stimmenzahl für jede Liste wird ermittelt, indem sämtliche auf die einzelnen Kandidaten dieser Liste gefallenen Stimmen und die Listenstimmen (§ 12)
-zusammengezählt werden.
-§ 14 15
-In Gemeinden, in denen nur ein Mitglied des Kantonsrates zu wählen und in
-Gemeinden, wo kein Wahlvorschlag eingereicht worden ist, kann für jede wählbare Person gestimmt werden. Gewählt ist, wer am meisten Stimmen erhält. Bei
-Stimmengleichheit entscheidet das Los.
-§ 15 16
-Falls Wahlvorschläge eingereicht worden sind, gelten zur Ermittlung des Wahlresultats folgende Bestimmungen:
-Die zu wählenden Mitglieder des Kantonsrates werden auf die einzelnen Listen
-im Verhältnis der Stimmenzahlen verteilt, die jede Liste erhalten hat. Dabei wird
-in folgender Weise verfahren:
-Die Gesamtzahl der gültigen Stimmen wird durch die um eins vermehrte Zahl
-der zu wählenden Mitglieder des Kantonsrates geteilt. Die nächsthöhere ganze
-Zahl, welche auf das so erhaltene Teilungsergebnis folgt, heisst Wahlzahl.
-1. Jede Liste erhält bei der Verteilung sovielmal ein Mitglied des Kantonsrates
-zugeteilt, als die Wahlzahl in ihrer Stimmenzahl enthalten ist.
-2. Wenn durch diese Verteilung nicht so viele Mitglieder des Kantonsrates
-herauskommen, als zu wählen sind, so wird die Stimmenzahl jeder Liste
-durch die um eins vermehrte Zahl der ihr schon zugewiesenen Mitglieder ge-
+
+Listen- und Kandidatenstimmen
+
+Die auf dem Wahlzettel aufgeführten Kandidaten erhalten je eine Kandidatenstimme.
+2
+Die Summe der Kandidatenstimmen und der Zusatzstimmen gemäss § 14
+ergibt die Parteistimmen der einzelnen Liste.
+1
+
+§ 14
+
+Zusatzstimmen
+
+Enthält ein Wahlzettel weniger gültige Kandidatenstimmen, als im Wahlkreis
+Sitze zu besetzen sind, gelten die leeren Linien als Zusatzstimmen der auf dem
+Wahlzettel bezeichneten Liste.
+2
+Fehlt eine Bezeichnung oder kann der Wahlzettel nicht eindeutig einer Liste
+zugeordnet werden, zählen die leeren Linien nicht (leere Stimmen).
+3
+Wurden Namen gestrichen, werden die auf sie entfallenden Stimmen als Zusatzstimmen gezählt, wenn der Wahlzettel eine Listenbezeichnung trägt. Fehlt
+eine solche, zählen diese Stimmen nicht (leere Stimmen).
+1
 
 4
 
 120.200
-teilt und der erste noch zu vergebende Sitz der Liste gegeben, welche das
-grösste Teilungsergebnis aufweist.
-3. Das gleiche Verfahren wird wiederholt, so lange noch weitere frei gebliebene
-Sitze zu vergeben sind.
-4. Haben zwei oder mehrere Listen auf die letzten zu vergebenden Sitze gleiches Anrecht (Gleichheit der Teilungsergebnisse), so hat stets die Liste den
-Vorzug, welche bei der Teilung nach Ziff. 3 den grössten Rest erzielte. Ist
-auch dieser Rest gleich, geht der Sitz an jene dieser Listen, welche die
-grösste Stimmenzahl (§ 13) aufweist.
-5. Ist auch die Stimmenzahl gleich, erhält jene dieser Listen den Sitz, bei
-welcher der für die Wahl in Betracht kommende Kandidat die grösste Zahl
-von Kandidatenstimmen aufweist. Bei gleicher Stimmenzahl entscheidet das
-Los.
-§ 16
-Von jeder Liste sind entsprechend der vorgenommenen Verteilung die Kandidaten gewählt, welche die meisten Stimmen erhalten haben. Bei Stimmengleichheit entscheidet das Los.
-§ 17 17
-Sollten eine oder mehrere Listen mehr Kandidaten zugeteilt bekommen, als sie
-Namen enthalten, so sind vorerst alle ihre Kandidaten gewählt. Die überzähligen
-Sitze werden unter die übrigen Listen durch Fortsetzung des in § 15 Ziff. 1 bis 6
-vorgeschriebenen Verfahrens verteilt.
-§ 18 18
-Nach Schluss der Wahlverhandlungen hat das Wahlbüro ins Protokoll aufzunehmen:
-1. Die Zahl der zu wählenden Kantonsräte.
-2. Die Zahl der Stimmberechtigten.
-3. Die Zahl der Stimmenden.
-4. Nach Listen geordnet die Zahl der Kandidaten- und Listenstimmen und das
-Total derselben, welche für jede Liste abgegeben wurden.
-5. Die Gesamtzahl der Stimmenden aller Listen.
-6. Die Berechnung der Wahlzahl und die Verteilungsberechnung der Mandate
-auf die einzelnen Listen.
-6. Die Namen der definitiv gewählten Kandidaten.
+§ 15
+
+Zusammenstellung der Ergebnisse
+
+Das Wahl- und Abstimmungsbüro jeder Gemeinde hat folgende Werte zu ermitteln:
+a) die Zahl der Stimmberechtigten und der Stimmenden;
+b) die Zahl der gültigen, ungültigen und leeren Wahlzettel;
+c) die Zahl der Stimmen, welche die einzelnen Kandidaten jeder Liste erhalten
+haben (Kandidatenstimmen);
+d) die Zahl der Zusatzstimmen jeder Liste;
+e) die Summe der Kandidaten- und Zusatzstimmen der einzelnen Listen (Parteistimmen);
+f) die Zahl der leeren Stimmen.
 2
-Ein Auszug dieses Protokolls ist durch den Regierungsrat im Amtsblatt zu
-veröffentlichen.
+Diese Ergebnisse sind unverzüglich der Staatskanzlei elektronisch zu übermitteln.
+3
+Das Wahl- und Abstimmungsbüro der Gemeinde hat die Ergebnisse in einem
+Protokoll festzuhalten, das der Staatskanzlei einzureichen ist.
 1
 
-§ 19 19
-Während der Amtsdauer aus dem Kantonsrate scheidende Mitglieder sind vom
-Regierungsrate durch die nichtgewählten Kandidaten der gleichen Liste, die am
-meisten Stimmen erhalten haben, sofort zu ersetzen. Bei gleicher Stimmenzahl
-entscheidet das Los, welches in diesem Falle vom Regierungsrate zu ziehen ist.
+§ 16
 
+Mandatsverteilung
+a) allgemein
+
+Die Mandatsverteilung erfolgt durch die Staatskanzlei.
+Ergeben sich bei der Ober- oder Unterzuteilung mehrere Lösungen, welche die
+in §§ 17 und 18 genannten Bedingungen gleichermassen erfüllen, entscheidet
+die Staatskanzlei durch Los.
+3
+Eine Listengruppe nimmt an der Mandatsverteilung nur teil, wenn sie im ganzen Kanton eine Wählerzahl erreicht, die einem Wähleranteil von mindestens 1%
+entspricht.
+1
+2
+
+§ 17
+
+b) Mandatszuteilung auf die Listengruppen (Oberzuteilung)
+
+Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden
+Wahlkreis zu vergebenden Sitze geteilt. Dies ergibt die Wählerzahl der Liste.
+2
+In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt.
+Die Summe wird durch den Kantonswahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das ergibt die Zahl der Mandate der betreffenden
+Listengruppe.
+3
+Die Staatskanzlei berechnet den Kantonswahlschlüssel so, dass beim Vorgehen
+gemäss Abs. 2 genau 100 Mandate vergeben werden.
 1
 
-SRSZ 1.1.2015
+§ 18
+
+c) Mandatszuteilung auf die Wahlkreislisten (Unterzuteilung)
+
+Die Parteistimmenzahl einer Liste wird durch den Wahlkreisdivisor und den
+Listengruppendivisor geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das
+ergibt die Zahl der Mandate dieser Liste.
+2
+Die Staatskanzlei legt für jeden Wahlkreis einen Wahlkreisdivisor und für jede
+Listengruppe einen Listengruppendivisor so fest, dass beim Vorgehen gemäss
+Abs. 1:
+1
+
+SRSZ 1.2.2016
 
 5
 
 120.200
-2
-Ist ein Ersatz nicht möglich, so hat der Regierungsrat für das ausgeschiedene
-Mitglied eine Ergänzungswahl anzuordnen, wenn die Amtsdauer des Kantonsrates noch mindestens sechs Monate beträgt.
+a) jeder Wahlkreis die ihm vom Regierungsrat zugewiesenen Sitze erhält und
+b) jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Mandaten erhält.
+§ 19
 
-§ 20 20
-Mit Annahme desselben durch das Volk ist die Verordnung vom 2. Dezember
-1903 21 aufgehoben.
-§ 21 22
+d) Mandatsverteilung innerhalb der Listen
+
+Die einer Liste zugewiesenen Mandate werden nach Massgabe der erreichten
+Kandidatenstimmen auf die Kandidaten verteilt. Bei gleicher Stimmenzahl erhält
+der auf der Liste zuerst genannte Kandidat das Mandat.
+2
+Die nicht gewählten Kandidaten sind Ersatzleute in der Reihenfolge der erzielten Kandidatenstimmen.
+3
+Werden einer Liste mehr Mandate zugeteilt, als sie Kandidaten enthält, so
+kann die Mehrheit der Unterzeichner dieser Liste der Staatskanzlei einen Ersatzvorschlag einreichen. Geht innert Frist kein gültiger Ersatzvorschlag ein, ordnet
+der Regierungsrat eine Ersatzwahl an, wobei gewählt ist, wer die meisten Stimmen erhalten hat.
+1
+
+V. Besondere Fälle
+§ 20
+In Gemeinden, in denen kein Wahlvorschlag eingereicht worden ist, findet am
+Wahltag eine Wahl nach Abs. 3 statt. So besetzte Sitze werden von der Mandatsverteilung gemäss §§ 16 ff. ausgenommen.
+2
+Können bei der Mandatsverteilung in einer Gemeinde Sitze nicht besetzt werden, findet eine Nachwahl nach Abs. 3 statt.
+3
+Bei diesen Wahlen kann für jede wählbare Person gestimmt werden. Gewählt
+ist, wer am meisten Stimmen erhält.
+1
+
+VI. Nachrücken und Ersatzwahl
+§ 21
+Scheidet ein Mitglied des Kantonsrates vor Ablauf der Amtsdauer aus, erklärt
+der Regierungsrat den ersten Ersatz der gleichen Liste als gewählt, sofern dieser
+nicht schriftlich seinen Verzicht erklärt. Bei gleicher Stimmenzahl erhält der auf
+der Liste zuerst genannte Kandidat das Mandat.
+2
+Verzichtet eine Ersatzperson, rückt die nachfolgende Person an ihre Stelle. Es
+gilt wiederum das Vorgehen nach Abs. 1.
+3
+Ist ein Ersatz nicht möglich, hat der Regierungsrat für das ausgeschiedene
+Mitglied eine Ersatzwahl anzuordnen, wenn die Amtsdauer des Kantonsrates
+noch mindestens sechs Monate beträgt. Dabei ist gewählt, wer die meisten
+Stimmen erhalten hat.
+1
+
+6
+
+120.200
+VII. Schlussbestimmungen
+§ 22
+
+Veröffentlichung
+
+Die Staatskanzlei veröffentlicht im Amtsblatt:
+a) vor der Wahl das Dekret für die Gesamterneuerungswahl und je Gemeinde
+die Listen sowie die Zugehörigkeit zu den einzelnen Listengruppen;
+b) nach der Wahl die Ergebnisse mit den jeweiligen Verteilungsdivisoren und
+die Verteilung der Mandate auf die Gemeinden und Listen;
+c) das Nachrücken sowie die Anordnung und das Ergebnis einer Ersatzwahl.
+§ 23
+
+Aufhebung bisherigen Rechts
+
+Das Kantonsratswahlgesetz vom 28. November 1906 4 wird aufgehoben.
+§ 24
 
 Referendum, Publikation, Inkrafttreten
 
-Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
+Diese Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung. Das Gesetz wird im Amtsblatt veröffentlicht und nach Inkrafttreten
+in die Gesetzsammlung aufgenommen.
 2
-Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+Es kann nur in Kraft gesetzt werden, wenn der Kantonsratsbeschluss vom 17.
+Dezember 2014 betreffend die Änderung der Kantonsverfassung (Gegenvorschlag zur Majorzinitiative) in Kraft tritt.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 23
+des Inkrafttretens. 5
 1
 
 1
 
-GS 5-312 mit Änderungen vom 15. Oktober 1970 (GS 15-806), vom 27. Januar 1993 (GS 18338), vom 10. Februar 1999 (GS 20-3), vom 23. November 2005 (mit WAG, GS 21-39) und vom
-17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
-2
-Angenommen in der Volksabstimmung vom 21. April 1907 mit 2616 Ja gegen 2089 Nein (AbI
-1907 274); Änderung vom 10. Februar 1999 angenommen in der Volksabstimmung vom 18. April
-1999 mit 16 832 Ja gegen 15 120 Nein (Abl 1999 622).
+GS 24-28.
+SRSZ 100.100.
 3
-Fassung vom 10. Februar 1999.
+SRSZ 120.100.
 4
-Aufgehoben am 17. Dezember 2013.
+SRSZ 120.200; GS 5-312.
 5
-Fassung vom 10. Februar 1999.
-6
-Fassung vom 10. Februar 1999.
-7
-Abs. 1 in der Fassung vom 23. November 2005.
-8
-Abs. 1 und 2 in der Fassung vom 10. Februar 1999.
-9
-Fassung vom 10. Februar 1999.
-10
-Abs. 1 und 2 in der Fassung vom und Abs. 3 aufgehoben am 10. Februar 1999.
-11
-Abs. 2 in der Fassung vom 10. Februar 1999.
-12
-Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 10. Februar 1999; bisheriger Abs. 3
-wird zu Abs. 2.
-13
-Abs. 1 in der Fassung vom 10. Februar 1999 und Abs. 2 in der Fassung vom 23. November
-2006.
-14
-Abs. 1 neu eingefügt am 10. Februar 1999; bisheriger § 11 wird zu Abs. 2.
-15
-Fassung vom 10. Februar 1999.
-16
-Fassung vom 10. Februar 1999.
-17
-Fassung vom 10. Februar 1999.
-18
-Fassung vom 10. Februar 1999.
-19
-Abs. 2 in der Fassung vom 27. Januar 1993.
-20
-Fassung vom 17. Dezember 2013.
-21
-GS 4-253.
-22
-Neu eingefügt am 17. Dezember 2013.
-23
-Änderungen vom 10. Februar 1999 am 1. Januar 2003 (Abl 2002 2106), vom 23. November
-2003 am 1. April 2006 (Abl 2006 466) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl
-2013 2974) in Kraft getreten.
+Am 1. Juli 2015 in Kraft getreten (Abl 2015 1427).
+2
 
-6
+SRSZ 1.2.2016
+
+7
