@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.700"
 title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2013-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/1745/show_as_json"
+version: "2015-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/2100/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Information der Öffentlichkeit, den Datenschutz und das Arc
 
 (IDAG)
 
-Vom 24.10.2006 (Stand 01.08.2013)
+Vom 24.10.2006 (Stand 01.07.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -213,6 +213,34 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 <sup>2</sup> Das öffentliche Organ bleibt für die Einhaltung des Datenschutzes verantwortlich. Die Rechte der Betroffenen sind ihm gegenüber geltend zu machen.
 
+###### § 18a \* Automatisierte Bearbeitung von Personendaten im Rahmen von Pilotprojekten
+
+<sup>1</sup> Der Regierungsrat kann vor Inkrafttreten einer gesetzlichen Grundlage die automatisierte Bearbeitung von besonders schützenswerten Personendaten oder Persönlichkeitsprofilen bewilligen, wenn
+
+- a) die Aufgaben, die diese Bearbeitung erforderlich machen, in einem Gesetz geregelt sind,
+- b) die nötigen Massnahmen zur Verhinderung von Persönlichkeitsverletzungen getroffen werden,
+- c) die praktische Umsetzung einer Datenbearbeitung eine Testphase vor dem Inkrafttreten des Gesetzes zwingend erfordert, indem die Erfüllung der Aufgabe
+  -  technische Neuerungen erfordert, deren Auswirkungen zunächst evaluiert werden müssen,
+  -  bedeutende organisatorische oder technische Massnahmen erfordert, deren Wirksamkeit zunächst geprüft werden muss, insbesondere bei der Zusammenarbeit zwischen öffentlichen Organen, oder
+  -  die Übermittlung von besonders schützenswerten Personendaten oder Persönlichkeitsprofilen durch Abrufverfahren erfordert.
+
+<sup>2</sup> Vor Bewilligungserteilung ist die beabsichtigte automatisierte Bearbeitung von Personendaten der beauftragten Person für Öffentlichkeit und Datenschutz zu unterbreiten. § 32 Abs. 3 und 4 gelten sinngemäss.
+
+<sup>3</sup> Der Regierungsrat informiert vor Bewilligungserteilung die zuständige Kommission des Grossen Rats über die beabsichtigte automatisierte Bearbeitung von besonders schützenswerten Personendaten und setzt sie von der Beurteilung der beauftragten Person für Öffentlichkeit und Datenschutz in Kenntnis.
+
+<sup>4</sup> Der Regierungsrat regelt insbesondere folgende Modalitäten der automatisierten Bearbeitung von Personendaten durch Verordnung:
+
+- a) Datenkatalog,
+- b) Empfängerinnen und Empfänger,
+- c) Zuständigkeiten und Verantwortlichkeiten,
+- d) Vorgaben zur Datensicherheit.
+
+###### § 18b \* Evaluation
+
+<sup>1</sup> Das zuständige öffentliche Organ legt dem Regierungsrat und der beauftragten Person für Öffentlichkeit und Datenschutz sowie anschliessend der zuständigen Kommission des Grossen Rats spätestens zwei Jahre nach Beginn der automatisierten Datenbearbeitung den Evaluationsbericht vor. Es schlägt darin die Fortsetzung oder die Einstellung der Datenbearbeitung vor.
+
+<sup>2</sup> Das Pilotprojekt ist einzustellen, wenn innert fünf Jahren nach dessen Beginn keine gesetzliche Grundlage gemäss § 8 Abs. 2 lit. a in Kraft getreten ist. Die beauftragte Person für Öffentlichkeit und Datenschutz sowie die zuständige Kommission des Grossen Rats sind über die definitive Einstellung zu informieren.
+
 ###### § 19 Datenbearbeitung für nicht personenbezogene Zwecke
 
 <sup>1</sup> Öffentliche Organe dürfen Personendaten für nicht personenbezogene Zwecke, insbesondere für Forschung, Planung und Statistik, bearbeiten oder an Dritte bekannt geben, wenn die
@@ -334,7 +362,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 - a) überwacht die Anwendung der Vorschriften über das Öffentlichkeitsprinzip und den Datenschutz,
 - b) berät die Behörden bei der Anwendung der Vorschriften über das Öffentlichkeitsprinzip und den Datenschutz und erteilt Privaten Auskunft über ihre Rechte,
-- c) nimmt Stellung zu Entwürfen von rechtsetzenden Erlassen und Mass-nahmen, die für das Öffentlichkeitsprinzip und den Datenschutz erheblich sind,
+- c) nimmt Stellung zu Entwürfen von rechtsetzenden Erlassen und Massnahmen, die für das Öffentlichkeitsprinzip und den Datenschutz erheblich sind,
 - d) vermittelt zwischen Behörden und Privaten und führt gegebenenfalls das Schlichtungsverfahren durch.
 
 <sup>2</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz ist kantonales Kontrollorgan im Sinne von Art. 37 Abs. 2 des Bundesgesetzes über den Datenschutz.
@@ -519,6 +547,8 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 2 Abs. 2<sup>bis</sup> | eingefügt | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 39 Abs. 3 | geändert | 2012/5-02 |
 | 05.06.2012 | 01.08.2013 | § 34 | aufgehoben | 2013/1-09 |
+| 04.11.2014 | 01.07.2015 | § 18a | eingefügt | 2015/3-04 |
+| 04.11.2014 | 01.07.2015 | § 18b | eingefügt | 2015/3-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -527,6 +557,8 @@ Schmid
 | Erlass | 24.10.2006 | 01.07.2008 | Erstfassung | 2008 S. 47 |
 | § 2 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 2 Abs. 2<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 18a | 04.11.2014 | 01.07.2015 | eingefügt | 2015/3-04 |
+| § 18b | 04.11.2014 | 01.07.2015 | eingefügt | 2015/3-04 |
 | § 34 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 39 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 40 Abs. 5 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
