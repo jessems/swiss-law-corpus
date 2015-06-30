@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2014-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/4322/show_as_json"
+version: "2015-07-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/4412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Solothurn
 
 (KV)
 
-Vom 08.06.1986 (Stand 01.01.2014)
+Vom 08.06.1986 (Stand 01.07.2015)
 
 Das Volk des Kantons Solothurn,
 
@@ -941,7 +941,9 @@ gibt sich folgende Verfassung:
 
 ###### Art. 117 Energieversorgung
 
-<sup>1</sup> Kanton und Gemeinden können Massnahmen treffen zur Sicherstellung einer umweltgerechten und wirtschaftlichen Versorgung mit Energie und zu ihrer sparsamen Verwendung.
+<sup>1</sup> Kanton und Gemeinden können Massnahmen treffen zu einer der Volkswirtschaft förderlichen, umweltgerechten, sicheren und wirtschaftlich betriebenen Versorgung mit Energie.\*
+
+<sup>2</sup> Sie fördern den sparsamen Energieverbrauch, die effiziente Energienutzung, die Nutzung von erneuerbaren Energien sowie die dezentrale Energieversorgung.\*
 
 ## 6.6. Raumordnung und Verkehr
 
@@ -1215,7 +1217,9 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 
 23. September 2012 am 16. September 2013 (SR), 23. September 2013 (NR);
 
-14. April 2013 am 17. September 2014 (SR), 24. September 2014 (NR).
+14. April 2013 am 17. September 2014 (SR), 24. September 2014 (NR);
+
+18. Mai 2014 am 5. März 2015 (SR), 11. März 2015 (NR).
 
 GS 90, 453
 
@@ -1294,6 +1298,8 @@ GS 90, 453
 | 23.09.2012 | 01.08.2013 | Art. 58 Abs. 4 | eingefügt | GS 2012, 67 |
 | 14.04.2013 | 01.01.2014 | Art. 105 Abs. 1 | geändert | GS 2013, 11 |
 | 14.04.2013 | 01.01.2014 | Art. 105 Abs. 2 | geändert | GS 2013, 11 |
+| 18.05.2014 | 01.07.2015 | Art. 117 Abs. 1 | geändert | GS 2014, 21 |
+| 18.05.2014 | 01.07.2015 | Art. 117 Abs. 2 | eingefügt | GS 2014, 21 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1365,6 +1371,8 @@ GS 90, 453
 | Art. 105 Abs. 1 | 14.04.2013 | 01.01.2014 | geändert | GS 2013, 11 |
 | Art. 105 Abs. 2 | 14.04.2013 | 01.01.2014 | geändert | GS 2013, 11 |
 | Art. 111 | 26.09.2010 | 01.08.2012 | aufgehoben | GS 105, 196 |
+| Art. 117 Abs. 1 | 18.05.2014 | 01.07.2015 | geändert | GS 2014, 21 |
+| Art. 117 Abs. 2 | 18.05.2014 | 01.07.2015 | eingefügt | GS 2014, 21 |
 | Art. 121 Abs. 5 | 11.03.2012 | 11.03.2012 | eingefügt | GS 2012, 15 |
 | Art. 127 | 04.12.1994 | 16.12.1994 | aufgehoben | - |
 | Art. 133 Abs. 1 | 12.06.1994 | 12.05.1995 | geändert | - |
