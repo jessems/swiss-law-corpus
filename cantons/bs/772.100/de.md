@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.100"
 title: "Energiegesetz"
 lang: "de"
-version: "2014-01-26"
-source: "https://www.lexfind.ch/tolv/15755/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/15757/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3685"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Energiegesetz
 772.100
 
 Energiegesetz (EnG)
-Vom 9. September 1998 (Stand 26. Januar 2014)
+Vom 9. September 1998 (Stand 1. Juli 2015)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Kommission,
 beschliesst:
@@ -94,7 +94,8 @@ Anlagen, die nach dem Prinzip der Wärme-Kraft-Koppelung arbeiten, sind wärmege
 Eigenproduzierte Energie kann in das öffentliche Netz in einer dafür
 geeigneten Form eingespiesen werden und wird von der Netzbetreiberin vergütet.
 2
-Für Energie aus nicht erneuerbaren Quellen wird der Betrag vergütet, der für die gleiche Energiemenge gleicher Qualität aus einer eigenen neuen Anlage vergleichbarer Grösse für die öffentliche Energieversorgung aufgewendet werden müsste.
+Für Energie aus nicht erneuerbaren Quellen wird der Betrag vergütet, der für die gleiche Energiemenge gleicher Qualität aus einer
+eigenen neuen Anlage vergleichbarer Grösse für die öffentliche Energieversorgung aufgewendet werden müsste.
 3
 Bei Elektrizität aus erneuerbaren Quellen werden mindestens neunzig Prozent des durchschnittlichen Bezugstarifes im Niederspannungsnetz vergütet.
 4
@@ -484,7 +485,8 @@ Energie- undWasserversorgung
 
 (VII.)2. Berichterstattung
 § 29.
-Der Kanton ist zu Erhebungen über den Energieverbrauch ermächtigt.
+Die zentrale Statistikstelle kann zu statistischen Zwecken Befragungen bei natürlichen und juristischen Personen zum Energieverbrauch
+durchführen. 23)
 2
 Der Kanton führt regelmässig Erfolgskontrollen über die eingeleiteten Massnahmen durch, wie etwa Kosten-/Nutzen-Analysen, Fristen,
 Ist/Soll-Vergleiche, und berichtet darüber.
@@ -516,10 +518,13 @@ Gleichzeitig mit der Einführung der Lenkungsabgabe tritt eine Senkung der Strom
 Der Strompreis-Bonus wird erstmals im Jahre 1999 ausgerichtet.
 Massgeblich für deren Höhe ist der Betrag von CHF 10 Mio. für
 Haushalte, von CHF 30 Mio. für Betriebe, ausgenommen Grossbezügerinnen bzw. Grossbezüger.
-3
-Die Finanzierung des im Jahre 1999 auszurichtenden Strompreis-Bonus erfolgt zu Lasten der Stromrechnung der Industriellen
-Werke Basel des Jahres 1998. Die bis Ende 1999 anfallenden Einführungskosten gehen gleichfalls zu Lasten der Stromrechnung der Industriellen Werke Basel.
 1
+
+23)
+
+§ 29 Abs. 1 in der Fassung von § 19 Ziff. 3 des Gesetzes über die öffentliche
+Statistik (StatG) vom 21. 5. 2014 (wirksam seit 1. 7. 2015; Geschäftsnr.
+13.0634).
 
 10
 
@@ -527,6 +532,9 @@ Energiegesetz
 
 772.100
 
+Die Finanzierung des im Jahre 1999 auszurichtenden Strompreis-Bonus erfolgt zu Lasten der Stromrechnung der Industriellen
+Werke Basel des Jahres 1998. Die bis Ende 1999 anfallenden Einführungskosten gehen gleichfalls zu Lasten der Stromrechnung der Industriellen Werke Basel.
+4
 Der im Jahre 2000 auszurichtende Strompreis-Bonus wird aus den
 Lenkungsabgaben des Jahres 1999 finanziert. Treten die Lenkungsabgaben und die damit verbundene Tarifsenkung erst nach dem 1. 1. 1999
 in Kraft, werden die zwischen dem 1. 1. 1999 und dem Zeitpunkt des
@@ -535,7 +543,7 @@ Industriellen Werke Basel finanziert.
 5
 Bei Inkrafttreten dieses Gesetzes sind Grossbezügerinnen Betriebe
 mit einem Jahresverbrauch von mindestens 40 GWh.
-4
+3
 
 § 33.
 1
@@ -549,7 +557,7 @@ Für Betriebe: Beim Hochtarif: 6,0 Rp./kWh; beim Niedertarif:
 
 IX. Änderung anderer Erlasse
 § 34.
-Das Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwasser durch die Industriellen Werke Basel (IWBGesetz) vom 21. April 1988 23) wird wie folgt geändert: 24)
+Das Gesetz über die Versorgung des Kantons Basel-Stadt mit Energie und Trinkwasser durch die Industriellen Werke Basel (IWBGesetz) vom 21. April 1988 24) wird wie folgt geändert: 25)
 1
 
 X. Schlussbestimmungen
@@ -559,15 +567,15 @@ Dieses Gesetz ist zu publizieren und der Gesamtheit der Stimmberechtigten als au
 Energiekanton 2000 vorzulegen, sofern dieses nicht zurückgezogen
 wird. Für den Fall des Rückzuges des Initiativbegehrens unterliegt das
 Gesetz dem fakultativen Referendum. Nach Eintritt der Rechtskraft
-bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 25)
+bestimmt der Regierungsrat den Zeitpunkt der Wirksamkeit. 26)
 1
 2
 
 SG 772.300
 § 34: Diese Änderung wird hier nicht gedruckt.
-25)
+26)
 Wirksam seit 1. 4. 1999.
-23)
 24)
+25)
 
 11
