@@ -4,8 +4,8 @@ sr: "814.557"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/601"
 title: "Ordonnance du 3 septembre 2002 sur les déchets radioactifs soumis à l'obligation de livraison"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20070101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/601/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-601-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,9 +15,9 @@ de livraison
 
 814.557
 
-du 3 septembre 2002 (Etat le 25 juillet 2006)
+du 3 septembre 2002 (Etat le 1er juillet 2015)
 
-Le Département fédéral de l’intérieur,
+Le Département fédéral de l’intérieur (DFI),
 vu l’art. 87, al. 4, de l’ordonnance du 22 juin 1994 sur la radioprotection (ORaP)1,2
 arrête:
 
@@ -70,7 +70,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 20 juin 2006, en vigueur depui
 814.557
 Art. 3
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Déchets réactifs et déchets toxiques
 
@@ -125,10 +125,10 @@ Marquage
 2
 
 RS 813.11
-Nouvelle teneur selon le ch. I de l’O du DFI du 20 juin 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 2947).
+Nouvelle teneur selon le ch. 4 de l’annexe 6 de l’O du 5 juin 2015 sur les produits
+chimiques, en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
 
-Déchets radioactifs soumis à l'obligation de livraison
+Déchets radioactifs soumis à l’obligation de livraison. O du DFI
 
 Section 4
 
@@ -186,7 +186,7 @@ RS 814.56
 
 814.557
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe
 (art. 2, al. 2)
@@ -206,11 +206,11 @@ G
 
 Ra-226*
 Am-241
-tous les autres émetteurs α
+tous les autres émetteurs 
 H-3
 C-14
-émetteurs β/γ (période > 60 jours,
-y compris les sources β et γ)
+émetteurs / (période > 60 jours,
+y compris les sources  et )
 sources de neutrons
 
 Classe
@@ -241,12 +241,10 @@ marchandise encombrante
 biologique (infectieux, putrescible, etc.)
 sources scellées selon ORaP
 
-*
+* Le radium 226 doit être traité
+comme un gaz:
 
 4
-
-Le radium 226 doit être traité
-comme un gaz:
 
 >1 MBq à livrer dans un emballage de type A
 ayant subi un test de type
