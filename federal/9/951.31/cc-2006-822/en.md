@@ -4,8 +4,8 @@ sr: "951.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/822"
 title: "Bundesgesetz vom 23. Juni 2006 über die kollektiven Kapitalanlagen (Kollektivanlagengesetz, KAG)"
 lang: "en"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20150101/en/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20150101-en-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/822/20150701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2006-822-20150701-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Collective Investment Schemes
 (Collective Investment Schemes Act, CISA)
-of 23 June 2006 (Status as of 1 January 2015)
+of 23 June 2006 (Status as of 1 July 2015)
 
-Please note: this translation does not yet include the amendments of 1.7.2015
+Please note: this translation does not yet include the amendments of 01.01.2016
 
 The Federal Assembly of the Swiss Confederation,
 based on Article 98 paragraphs 1 and 2 and 122 paragraph 1
@@ -568,18 +568,6 @@ SICAFs;
 
 e.33 custodian banks of Swiss collective investment schemes;
 f.34 asset managers of collective investment schemes;
-g.
-
-distributors;
-
-h.
-
-representatives of foreign collective investment schemes.
-
-3 Asset managers of collective investment schemes, distributors and representatives
-
-who are already subject to other equivalent official supervisory control may be
-granted exemption from the authorisation requirements by the Federal Council.35
 
 31
 32
@@ -587,6 +575,14 @@ granted exemption from the authorisation requirements by the Federal Council.35
 34
 
 8
+
+g.
+
+distributors;
+
+h.
+
+representatives of foreign collective investment schemes.
 
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
@@ -601,6 +597,9 @@ Collective Investments Schemes Act
 
 951.31
 
+3 Asset managers of collective investment schemes, distributors and representatives
+who are already subject to other equivalent official supervisory control may be
+granted exemption from the authorisation requirements by the Federal Council.35
 4 …36
 5 The persons cited in paragraph 2 letters a-d may only be entered in the Commercial
 
@@ -652,21 +651,14 @@ pliance with the codes of conduct of a specific industry body.
 
 or indirectly control at least 10 percent of the capital or votes in the persons specified in Article 13 paragraph 2 or can materially influence their business activities in
 another way:
-
+a.
 35
 36
 37
 38
 39
 
-a.
-
 natural and legal persons:
-
-b.
-
-general and limited partnerships;
-
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 Repealed by No I of the Federal Act of 28 Sept. 2012, with effect from 1 March 2013
@@ -680,9 +672,14 @@ Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 201
 9
 
 951.31
-c.
 
 Credit
+
+b.
+
+general and limited partnerships;
+
+c.
 
 financially related parties which meet this criterion on a combined basis.40
 
@@ -709,8 +706,11 @@ d.
 
 SICAFs, the articles of association and investment regulations;
 
-e.41 the relevant documents of foreign collective investment schemes which are
+e.41
+
+the relevant documents of foreign collective investment schemes which are
 distributed to non-qualified investors.
+
 2 If an investment fund or SICAV is structured as an open-ended collective invest-
 
 ment scheme with subfunds (Art. 92 et seq.), each subfund or category of shares
@@ -1535,7 +1535,7 @@ Relationship with the Stock Exchange Act
 The provisions of the Stock Exchange Act concerning public takeover offers (Art.
 22 et seq. of the Stock Exchange Act of 24 March 199572)) do not apply to SICAVs .
 
-Section 2: Shareholders' Rights
+Section 2: Shareholders' Rights and Obligations73
 Art. 46
 
 Membership rights
@@ -1543,16 +1543,17 @@ Membership rights
 1 Any person recognised as a shareholder by the SICAV may exercise membership
 
 rights.
-2 The shareholders may represent their shares at a general meeting in person or be
 
-represented by a third party. Unless the articles of association provide otherwise, the
-third party need not be a shareholder.
 71
 72
+73
 
 Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 SR 954.1
+Amended by No I 6 des Federal Act of 12 Dec. 2014 on the Implementation of therevised
+recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
+(AS 2015 1389; BBl 2014 605).
 
 21
 
@@ -1560,32 +1561,76 @@ SR 954.1
 
 Credit
 
+2 The shareholders may represent their shares at a general meeting in person or be
+represented by a third party. Unless the articles of association provide otherwise, the
+third party need not be a shareholder.
 3 A SICAV shall keep a register of the shares, in which the names and addresses of
 
-company shareholders are recorded.
+company shareholders are recorded. It shall also keep a register under Article 697l
+of the Code of Obligations74 of the beneficial owners of the shares held by company
+shareholders.75
 4 The articles of association may specify that the company shareholders and investor
 
 shareholders are both entitled to at least one seat on the board of directors in the case
-of self-managed as well as externally managed SICAVs.73
-Art. 4774
+of self-managed as well as externally managed SICAVs.76
+Art. 46a77
+
+Company shareholders’ obligation to give notice
+
+1 Company shareholders whose shares are not listed on a stock exchange are subject
+
+to the obligation to give notice under Article 697j of the Code of Obligations78.
+2 The consequences of failure to comply with obligation to give notice are governed
+
+by Article 697m of the Code of Obligations.
+Art. 4779
 
 Voting rights
 
 1 Each share carries one vote.
 2 The Federal Council may authorise FINMA to order the splitting or merging of
-shares in a share class.
 
+shares in a share class.
 Art. 48
 
 Inspection rights
 
-Inspection rights are based on the provisions of the Code of Obligations75 regarding
+Inspection rights are based on the provisions of the Code of Obligations80 regarding
 the shareholders’ inspection rights unless this Act provides otherwise.
 Art. 49
 
 Other rights
 
 In all other respects, Articles 78 et seq. apply.
+
+74
+75
+
+76
+77
+
+78
+79
+80
+
+22
+
+SR 220
+Second sentence inserted by No I 6 des Federal Act of 12 Dec. 2014 on the Implementation of the revised recommendations 2012 of the Financial Action Task Force, in force
+since 1 July 2015 (AS 2015 1389; BBl 2014 605).
+Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Inserted by No I 6 des Federal Act of 12 Dec. 2014 on the Implementation of the revised
+recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
+(AS 2015 1389; BBl 2014 605).
+SR 220
+Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
+in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+SR 220
+
+Collective Investments Schemes Act
+
+951.31
 
 Section 3: Organisation
 Art. 50
@@ -1598,8 +1643,8 @@ General meeting
 business year.
 3 Unless otherwise provided for by the Federal Council, in all other respects, the
 
-provisions of the Code of Obligations76 regarding the general meetings of companies
-limited by shares apply.77
+provisions of the Code of Obligations81 regarding the general meetings of companies
+limited by shares apply.82
 Art. 51
 
 Board of directors
@@ -1607,45 +1652,44 @@ Board of directors
 1 The board of directors consists of at least three but no more than seven members.
 2 The articles of association may authorise the board of directors to transfer management and representation in full or in part to individual members or third parties in
 accordance with the organizational regulations.
-
-73
-74
-75
-76
-77
-
-22
-
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
-in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-SR 220
-SR 220
-Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
-in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-
-Collective Investments Schemes Act
-
-951.31
-
 3 The persons holding executive powers at the SICAV and custodian bank must be
 
 independent of the other party.
 4 The board of directors draws up the prospectus as well as the Key Investor Infor-
 
-mation Document or the simplified prospectus.78
+mation Document or the simplified prospectus.83
 5 The administration of a SICAV may only be delegated to an authorised fund man-
 
 agement company in accordance with Article 28 et seq.
 6 Unless otherwise provided for by the Federal Council, in all other respects, the
 
-provisions of the Code of Obligations79 regarding the board of directors of companies limited by shares apply..80
+provisions of the Code of Obligations84 regarding the board of directors of companies limited by shares apply..85
 Art. 52
 
 Audit company
 
 A SICAV shall appoint an audit company (Art. 126 et seq.).
+
+81
+82
+83
+84
+85
+
+SR 220
+Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
+in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+SR 220
+Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
+in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+
+23
+
+951.31
+
+Credit
 
 Chapter 3:
 Types of Open-Ended Collective Investment Schemes and Investment
@@ -1667,8 +1711,8 @@ non-securitised rights having the same function (uncertified securities) and whi
 are traded on a stock exchange or another regulated market that is open to the public,
 in addition to other liquid financial assets.
 2 The fund management company may also hold a limited volume of other securities
-
 and rights, as well as adequate liquidity.
+
 Art. 55
 
 Investment techniques
@@ -1676,11 +1720,6 @@ Investment techniques
 1 The fund management company and the SICAV may employ the following in-
 
 vestment techniques for the purpose of efficient management:
-
-78
-79
-80
-
 a.
 
 securities lending;
@@ -1688,18 +1727,6 @@ securities lending;
 b.
 
 repurchase agreements;
-
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-SR 220
-Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
-in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-
-23
-
-951.31
-
-Credit
 
 c.
 
@@ -1724,6 +1751,9 @@ Use of derivatives
 
 fund management company and the SICAV may conduct transactions in
 derivatives provided:
+
+24
+
 a.
 
 such transactions do not result in a change to the investment characteristics
@@ -1738,8 +1768,11 @@ c.
 the persons entrusted with processing and monitoring are qualified to do so,
 and can at all times comprehend and track the effect of the derivatives used.
 
-2 The overall exposure to transactions involving derivatives may not exceed a certain
+Collective Investments Schemes Act
 
+951.31
+
+2 The overall exposure to transactions involving derivatives may not exceed a certain
 percentage of the fund's net assets. Exposure to transactions involving derivatives
 must be calculated in relation to the statutory and regulatory limits, specifically with
 regard to risk diversification.
@@ -1771,12 +1804,6 @@ Permitted investments
 
 1 Real estate funds may invest their assets in:
 
-24
-
-Collective Investments Schemes Act
-
-951.31
-
 a.
 
 property, including fixtures and fittings;
@@ -1805,6 +1832,13 @@ Securing liabilities
 In order to secure their liabilities, the fund management company and SICAV must
 maintain an adequate proportion of the fund's assets in short-term fixed-interest
 securities or in funds available at short notice.
+
+25
+
+951.31
+
+Credit
+
 Art. 61
 
 Use of derivatives
@@ -1838,27 +1872,24 @@ assets to them.
 
 from the ban on transactions with closely related persons as defined in paragraphs 2
 and 3 if this is in the interest of the investors. The Federal Council regulates the
-exemption criteria.81
-81
-
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-
-25
-
-951.31
-
-Credit
-
+exemption criteria.86
 Art. 64
 
-Valuation experts 82
+Valuation experts 87
 
 1 The fund management company and the SICAV shall appoint at least two natural
 
 persons or one legal person as valuation experts. Appointments require the approval
-of FINMA.83
-2 Approval is granted if the valuation experts:84
+of FINMA.88
+2 Approval is granted if the valuation experts:89
+
+86
+87
+88
+89
+90
+
+26
 
 a.
 
@@ -1870,17 +1901,32 @@ are independent;
 
 c.
 
-…85
+…90
+
+Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Repealed by No I of the Federal Act of 28 Sept. 2012, with effect from 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+
+Collective Investments Schemes Act
+
+951.31
 
 3 The valuation experts must conduct their valuations with the due diligence and
 
-expertise required of a valuation expert.86
+expertise required of a valuation expert.91
 4 FINMA may make recognition dependent on the conclusion of professional in-
 
-demnity insurance or on the evidence of financial guarantees.87
+demnity insurance or on the evidence of financial guarantees.92
 5 It may stipulate additional requirements for the valuation experts and describe the
 
-valuation methods to be adopted.88
+valuation methods to be adopted.93
 Art. 65
 
 Special powers
@@ -1905,36 +1951,7 @@ existing investors.
 2 The investors may request the redemption of their units at the end of a financial
 
 year provided they give twelve months' prior notice.
-82
-83
-84
-85
-86
-87
-88
-
-26
-
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Repealed by No I of the Federal Act of 28 Sept. 2012, with effect from 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-
-Collective Investments Schemes Act
-
 Art. 67
-
-951.31
 
 Trading
 
@@ -1949,7 +1966,24 @@ Definition
 
 Other funds for traditional and alternative investments are open-ended collective
 investment schemes that are neither securities funds nor real estate funds.
+
+91
+92
+93
+
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+
+27
+
+951.31
 Art. 69
+
+Credit
 
 Permitted investments
 
@@ -1984,8 +2018,8 @@ Other funds for traditional investments
 schemes which in terms of their investments, investment techniques and investment
 restrictions exhibit a risk profile that is typical for traditional investments.
 2 Other funds for traditional investments are subject to the provisions concerning the
-
 use of investment techniques and derivatives for securities funds.
+
 Art. 71
 
 Other funds for traditional investments
@@ -1995,23 +2029,21 @@ Other funds for traditional investments
 schemes whose investments, structure, investment techniques (short-selling, borrowing of funds, etc.) and investment restrictions exhibit a risk profile that is typical for
 alternative investments.
 2 Leverage is permitted only up to a certain percentage of the fund's net assets. The
-
 Federal Council determines the percentage rate. FINMA regulates the details.
 3 Reference must be made in the fund name, as well as in the prospectus and market-
 
 ing material, to the special risks involved in alternative investments.
 4 The prospectus must be offered free of charge to interested persons prior to an
-
 agreement being concluded or prior to subscription.
-27
-
-951.31
-
-Credit
-
 5 FINMA may allow the transaction-related settlement services of a directly investing other fund for alternative investments to be provided by a regulated institution
 specializing in such transactions (prime broker). It may specify which monitoring
 functions must be undertaken by the fund management company and the SICAV.
+
+28
+
+Collective Investments Schemes Act
+
+951.31
 
 Chapter 4: Common Provisions
 Section 1: Custodian Bank
@@ -2021,7 +2053,7 @@ Organisation
 
 1 The custodian bank must be a bank pursuant to the Federal Act on Banks and
 
-Savings Banks of 8 November 193489 and have an appropriate organisational structure to act as custodian bank to collective investment schemes.90
+Savings Banks of 8 November 193494 and have an appropriate organisational structure to act as custodian bank to collective investment schemes.95
 2 In addition to the persons entrusted with the management of the business opera-
 
 tions, the persons entrusted with the tasks of custodian bank activity must also
@@ -2038,35 +2070,19 @@ the investment fund.
 
 to third-party custodians and collective securities depositories in Switzerland or
 abroad, provided this is in the interest of efficient safekeeping. Investors must be
-informed in the prospectus about the risks associated with such transfers.91
+informed in the prospectus about the risks associated with such transfers.96
 2bis Financial instruments may only be transferred (paragraph 2) to regulated thirdparty custodians and collective securities depositories. This does not apply to mandatory safekeeping at a location where the transfer to regulated third-party custodians and collective securities depositories is not possible, in particular due to mandatory legal provisions or to the investment product’s modalities. Investors must be
 informed in the product documentation of safekeeping by non-regulated third-party
-custodians or collective securities depositories.92
+custodians or collective securities depositories.97
 3 The custodian bank ensures that the fund management company or the SICAV
 
-complies with this Act and with the fund regulations. It verifies whether:93
+complies with this Act and with the fund regulations. It verifies whether:98
 
-89
-90
-91
-92
-93
-
-28
-
-SR 952.0
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-
-Collective Investments Schemes Act
-
-951.31
+94
+95
+96
+97
+98
 
 a.
 
@@ -2082,9 +2098,25 @@ c.
 
 the income is appropriated in accordance with the fund regulations.
 
+SR 952.0
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+
+29
+
+951.31
+
+Credit
+
 4 The Federal Council regulates the requirements for acting as a custodian bank and
 
-may specify parameters for the protection of the securities investments.94
+may specify parameters for the protection of the securities investments.99
 Art. 74
 
 Change of custodian bank
@@ -2099,7 +2131,7 @@ must be approved in advance by FINMA.
 
 Section 2:
 Prospectus, Key Investor Information Document and Simplified
-Prospectus 95
+Prospectus 100
 Art. 75
 
 Prospectus
@@ -2115,31 +2147,13 @@ which other information must be contained in the prospectus.
 3 If requested, the prospectus must be provided free of charge to interested persons
 
 prior to an agreement being concluded or prior to subscription.
-Art. 7696
+Art. 76101
 
 Key Investors Information Document
 and simplified prospectus
 
 1 A document containing key information for investors must be published for securities funds and other funds for traditional investments, while a simplified prospectus
 must be published for real estate funds.
-
-94
-95
-96
-
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 June 2013
-(AS 2013 585; BBl 2012 3639).
-
-29
-
-951.31
-
-Credit
-
 2 The Key Investor Information Document contains factual information on the key
 
 features of the collective investment scheme concerned. It shall be presented in such
@@ -2148,6 +2162,21 @@ scheme and can make informed investment decisions on that basis.
 3 The simplified prospectus contains a summary of the key information provided in
 
 the prospectus. It must be easy to understand.
+99
+
+Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+100 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+101 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 June 2013
+(AS 2013 585; BBl 2012 3639).
+
+30
+
+Collective Investments Schemes Act
+
+951.31
+
 4 The
 
 Federal Council determines the key characteristics and information. The
@@ -2157,7 +2186,7 @@ FINMA may formalize the key information in accordance with international develop
 
 available free of charge to any interested person prior to subscription of the product
 and prior to concluding an agreement for subscription of the product
-Art. 7797
+Art. 77102
 
 Common provisions
 
@@ -2197,18 +2226,6 @@ Council regulates the details.
 4 FINMA may allow a derogation from the duty to make payments in and out of the
 
 fund in cash.
-
-97
-
-30
-
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 June 2013
-(AS 2013 585; BBl 2012 3639).
-
-Collective Investments Schemes Act
-
-951.31
-
 5 In the case of collective investment schemes with subfunds, the asset entitlements
 
 are based on Article 93 paragraph 2 and Article 94 paragraph 2.
@@ -2219,6 +2236,18 @@ Exceptions from the right to redeem at any time
 1 In accordance with the investment provisions (Art. 54 et seq., Art. 59 et seq. and
 
 Art. 69 et seq.), the Federal Council may in the case of collective investment
+
+102
+
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 June 2013
+(AS 2013 585; BBl 2012 3639).
+
+31
+
+951.31
+
+Credit
+
 schemes whose value is difficult to ascertain, or which have limited marketability,
 specify exemptions from the right to redeem at any time.
 2 However, it may only suspend the right to redeem at any time for a maximum
@@ -2238,8 +2267,8 @@ Deferred repayment
 
 fy a limited deferment of the repayment of the units in the interest of all investors.
 2 FINMA may in exceptional instances grant limited deferment for the repayment of
-the units in the interest of all investors.
 
+the units in the interest of all investors.
 Art. 82
 
 Enforced redemption
@@ -2271,13 +2300,7 @@ and the protective purpose of this Act is not impaired as a result.
 4 The fund management company and the SICAV publish the net asset values at
 
 regular intervals.
-
-31
-
-951.31
 Art. 84
-
-Credit
 
 Right to information
 
@@ -2285,11 +2308,18 @@ Right to information
 
 with information concerning the basis for the calculation of the net asset value per
 unit.
+
+32
+
+Collective Investments Schemes Act
+
+951.31
+
 2 If investors express an interest in more detailed information on specific business
 
 transactions effected by the fund management company or the SICAV, such as the
 exercising of membership and creditors' rights, or on risk management, they must be
-given such information at any time.98
+given such information at any time.103
 3 The investors may request at the courts of the registered office of the fund man-
 
 agement company or the SICAV that the audit company or another expert investigate the matter which requires clarification and furnish the investors with a report.
@@ -2326,28 +2356,27 @@ Accounting duty
 
 Separate books of account must be kept for each open-ended collective investment
 scheme. Unless this Act or the implementing regulations provide otherwise, Article
-662 et seq. of the Code of Obligations99 apply.
-
-98
-99
-
-32
-
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-SR 220
-
-Collective Investments Schemes Act
-
+662 et seq. of the Code of Obligations104 apply.
 Art. 88
-
-951.31
 
 Valuation at market value
 
 1 Investments which are listed on a stock exchange or another regulated market open
 
 to the public shall be valued at the prices paid on the main market.
+
+103
+
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+104 SR 220
+
+33
+
+951.31
+
+Credit
+
 2 Other investments for which no current price is available must be valued at the
 
 price that would probably be obtained in a diligent sale at the time of valuation.
@@ -2396,7 +2425,7 @@ specifically:
 2. material questions concerning interpretation of this Act and the fund
 regulations,
 3. a change of fund management company and custodian bank,
-4.100 changes concerning the executive officers at the fund management
+4.105 changes concerning the executive officers at the fund management
 company, SICAV or asset manager of collective investment schemes,
 5. legal disputes;
 
@@ -2414,21 +2443,21 @@ funds.
 2 The statement of net assets of the investment fund and the balance sheet of the
 
 SICAV must be prepared on the basis of market values.
+3 A semi-annual report must be issued within two months after the end of the first
 
-100
+half of the financial year. The report contains an unaudited statement of net assets or
+unaudited balance sheet and income statement, as well as information as per Paragraph 1b, c and e.
+105
+
+34
 
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 
-33
+Collective Investments Schemes Act
 
 951.31
 
-Credit
-
-3 A semi-annual report must be issued within two months after the end of the first
-half of the financial year. The report contains an unaudited statement of net assets or
-unaudited balance sheet and income statement, as well as information as per Paragraph 1b, c and e.
 4 The annual and semi-annual reports shall be filed with FINMA the latest at the
 time of publication.
 5 These are made available for inspection free of charge to interested parties for ten
@@ -2444,7 +2473,6 @@ assets or balance sheet and profit and loss account of the real estate fund and 
 associated real estate companies. Article 89 applies accordingly.
 2 The statement of net assets must show property assets at market value.
 3 The inventory of the fund's assets must state the purchase price and estimated
-
 market values of the individual property assets.
 4 In addition to the information required as per Article 89, the annual report and the
 annual accounts shall contain the particulars of the valuation expert, the valuation
@@ -2481,21 +2509,21 @@ SICAV with subfunds
 1 Investors are only entitled to participate in the assets and income of the respective
 
 subfund in accordance with the number of shares they hold.
-
-34
-
-Collective Investments Schemes Act
-
-951.31
-
 2 Each subfund is liable only for its own liabilities. In contracts with third parties, a
 
 SICAV must disclose that liability is restricted to a single subfund. If the restriction
+
+35
+
+951.31
+
+Credit
+
 is not disclosed, a SICAV is liable with its entire assets, subject to Article 55 and
-Article 100 paragraph 1 of the Code of Obligations101.
+Article 100 paragraph 1 of the Code of Obligations106.
 
 Section 6: Restructuring and Dissolution
-Art. 95102
+Art. 95107
 
 Restructuring
 
@@ -2514,7 +2542,7 @@ a conversion to a different legal status of a collective investment scheme;
 c.
 
 in the case of SICAVs: the transfer of assets in accordance with Articles 69–
-77 of the Mergers Act of 3 October 2003103.
+77 of the Mergers Act of 3 October 2003108.
 
 2 A restructuring in accordance with paragraph 1letters b and c may only be entered
 
@@ -2538,6 +2566,9 @@ c. by order of FINMA:
 3. in the cases specified in Article 13 paragraph 3 et seq.
 2 A SICAV is dissolved:
 
+106
+107
+
 a.
 
 if it was formed for an unlimited period: by resolution of the company
@@ -2551,28 +2582,24 @@ if it was formed for a fixed period: on expiry of such period;
 c.
 
 by order of FINMA:
-
-101
-102
+1. if it was formed for a fixed period: based on reasonable cause, by resolution of the company shareholders, provided such resolution is carried
+by at least two thirds of the company shares,
 
 SR 220
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
-103 SR 221.301
+108 SR 221.301
 
-35
+36
 
-951.31
+Collective Investments Schemes Act
 
-Credit
-
-1.
 2.
 3.
 d.
 
-if it was formed for a fixed period: based on reasonable cause, by resolution of the company shareholders, provided such resolution is carried
-by at least two thirds of the company shares,
+951.31
+
 if the minimum assets fall below the stipulated amount,
 in the cases specified in Article 133 et seq.;
 
@@ -2595,7 +2622,7 @@ the proceeds of liquidation.
 3 In the case of a SICAV, investors have the right to a proportionate share of the
 
 proceeds of the liquidation. The rights of company shareholders are subordinate. In
-all other respects, Articles 737 et seq. of the Code of Obligations104 apply.
+all other respects, Articles 737 et seq. of the Code of Obligations109 apply.
 
 Title 3: Closed-Ended Collective Investment Schemes
 Chapter 1: The Limited Partnership for Collective Investment
@@ -2611,28 +2638,30 @@ amount (limited partner’s contribution).
 
 in Switzerland. They may only be active as a general partner in one limited partnership for collective investment.
 2bis The conditions for obtaining an authorisation as defined in Article 14 also apply
-to the general partners.105
+to the general partners.110
 3 Limited partners must be qualified investors as defined in Article 10 paragraph 3.
 
-104
-105
+Art. 99
 
-36
+Relationship to the Code of Obligations
+
+Unless this Act provides otherwise, the provisions of the Code of Obligations111
+concerning limited partnerships apply.
+
+109
+110
 
 SR 220
 Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
+111 SR 220
 
-Collective Investments Schemes Act
-
-Art. 99
+37
 
 951.31
 
-Relationship to the Code of Obligations
+Credit
 
-Unless this Act provides otherwise, the provisions of the Code of Obligations106
-concerning limited partnerships apply.
 Art. 100
 
 Commercial Register
@@ -2642,7 +2671,7 @@ Commercial Register
 
 by all general partners in the Commercial Register or submitted in writing together
 with notarised signatures.
-Art. 101107
+Art. 101112
 
 Partnership name
 
@@ -2704,19 +2733,6 @@ Investments
 1 The partnership conducts investments in risk capital.
 2 The Federal Council may also permit other investments.
 
-106
-107
-
-SR 220
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-
-37
-
-951.31
-
-Credit
-
 Art. 104
 
 Non-competition clause
@@ -2725,6 +2741,17 @@ Non-competition clause
 
 conduct other business transactions for their own account and on behalf of third
 parties and to participate in other companies.
+112
+
+38
+
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+
+Collective Investments Schemes Act
+
+951.31
+
 2 Unless the partnership agreement provides otherwise, the general partners may
 without the consent of the limited partners conduct other business transactions for
 their own account and on behalf of third parties and participate in other companies,
@@ -2738,7 +2765,7 @@ Joining and departure of limited partners
 1 Where specified by the partnership agreement, the general partner may decide on
 
 the joining and departure of limited partners.
-2 This is subject to the provisions of the Code of Obligations108 regarding the exclu-
+2 This is subject to the provisions of the Code of Obligations113 regarding the exclu-
 
 sion of owners of the limited partnership.
 3 The Federal Council may prescribe compulsory exclusion. This shall be based on
@@ -2752,9 +2779,8 @@ Inspection and information
 
 at any time. Business confidentiality with regard to the companies in which the
 limited partnership invests shall be preserved.
-2 The limited partners are entitled to obtain information about the business perfor-
+2 The limited partners are entitled to obtain information about the business performance of the partnership at least once every quarter.
 
-mance of the partnership at least once every quarter.
 Art. 107
 
 Audit company
@@ -2775,9 +2801,7 @@ Dissolution
 
 The partnership is dissolved:
 
-108
-
-38
+113
 
 a.
 
@@ -2790,17 +2814,20 @@ for the reasons set forth in this Act and in the partnership agreement;
 c.
 
 by order of FINMA in the cases specified in Article 133 et seq.
+
 SR 220
 
-Collective Investments Schemes Act
+39
 
 951.31
+
+Credit
 
 Chapter 2: The Investment Company with Fixed Capital
 Art. 110
 Definition
 1 An investment company with fixed capital (SICAF) is a company limited by shares
-pursuant to the Code of Obligations109 (Art. 620 et seq. CO):
+pursuant to the Code of Obligations114 (Art. 620 et seq. CO):
 a.
 
 the sole object of which is the investment of collective capital;
@@ -2816,18 +2843,18 @@ which is not listed on a Swiss stock exchange.
 
 2 There must be an appropriate relationship between a SICAF’s equity and its total
 
-assets. The Federal Council defines this relationship.110
+assets. The Federal Council defines this relationship.115
 Art. 111
 Company name
 1 The company name must contain the designation of its legal status or the abbreviation thereof (SICAF).
-2 In all other respects, the provisions of the Code of Obligations111 regarding the
+2 In all other respects, the provisions of the Code of Obligations116 regarding the
 name of companies limited by shares apply.
 
 Art. 112
 
 Relationship with the Code of Obligations
 
-Unless this Act provides otherwise, the provisions of the Code of Obligations112
+Unless this Act provides otherwise, the provisions of the Code of Obligations117
 concerning companies limited by shares apply.
 Art. 113
 Shares
@@ -2837,28 +2864,28 @@ and preference shares is prohibited.
 3 The Federal Council may specify compulsory redemption. This is laid down in
 
 Article 82.
-Art. 114113
+Art. 114118
 
 Custodian bank
 
 The SICAF must appoint a custodian bank in accordance with Articles 72–74.
 
-109
-110
+114
+115
 
 SR 220
 Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
-111 SR 220
-112 SR 220
-113 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+116 SR 220
+117 SR 220
+118 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 
-39
+40
+
+Collective Investments Schemes Act
 
 951.31
-
-Credit
 
 Art. 115
 Investment policy and investment restrictions
@@ -2886,9 +2913,6 @@ Chapter 1: Definition and Approval
 Art. 119
 Definition
 1 The following are considered foreign open-ended collective investment schemes:
-
-2
-
 a.
 
 assets that were accumulated on the basis of a fund contract or another
@@ -2904,18 +2928,20 @@ whose investors have a legal right with regard to the company itself, or with
 regard to a closely associated company, to the redemption of their units at
 the net asset value.
 
+2
+
 Closed-end collective investment schemes are deemed to be companies and
 schemes with their registered office and main administrative office located abroad
 whose purpose is collective capital investment and whose investors have no legal
 right with regard to the company itself, or with regard to a closely connected company, to the redemption of their units at the net asset value.
 
-40
-
-Collective Investments Schemes Act
-
-Art. 120
+41
 
 951.31
+
+Credit
+
+Art. 120
 
 Duty to obtain approval
 
@@ -2923,12 +2949,12 @@ Duty to obtain approval
 
 to non-qualified investors this must be approved by FINMA. The representative
 shall submit the relevant binding documents such as sales prospectus, articles of
-association and fund contract to FINMA.114
+association and fund contract to FINMA.119
 2 Approval is granted if:
 
-a.115 the collective investment scheme, fund management company or company,
+a.120 the collective investment scheme, fund management company or company,
 asset manager of the collective investment scheme and depository are subject to public supervision intended to protect investors;
-b.116 with regard to organization, investor rights and investment policy, the fund
+b.121 with regard to organization, investor rights and investment policy, the fund
 management company or company and the depository are subject to regulations which are equivalent to the provisions of this Act;
 c.
 
@@ -2940,9 +2966,9 @@ d.
 a representative and a paying agent are appointed for the distribution of units
 in Switzerland;
 
-e.117 there is an agreement on cooperation and the exchange of information between FINMA and the relevant foreign supervisory authorities for distribution.
+e.122 there is an agreement on cooperation and the exchange of information between FINMA and the relevant foreign supervisory authorities for distribution.
 2bis The representative and the paying agent may only end their mandate with
-FINMA’s prior approval.118
+FINMA’s prior approval.123
 3 The Federal Council may specify a simplified, fast-track approval procedure for
 
 foreign collective investment schemes provided such investments have already been
@@ -2951,7 +2977,7 @@ approved by a foreign supervisory authority, such arrangement being reciprocal.
 
 collective investment schemes which are only distributed to qualified
 investors do not require approval but must meet the conditions pursuant to paragraph
-2 letters c and d at all times.119
+2 letters c and d at all times.124
 
 Art. 121
 
@@ -2959,14 +2985,16 @@ Paying agent
 
 1 The paying agent must be a bank pursuant to the Federal Act on Banks and Sav-
 
-ings Banks of 8 November 1934120.
-114
-115
-116
-117
-118
+ings Banks of 8 November 1934125.
 119
 120
+121
+122
+123
+124
+125
+
+42
 
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
@@ -2982,11 +3010,9 @@ Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 201
 (AS 2013 585; BBl 2012 3639).
 SR 952.0
 
-41
+Collective Investments Schemes Act
 
 951.31
-
-Credit
 
 2 The investors may request the issue and redemption of the units from the paying
 
@@ -3006,7 +3032,7 @@ Mandate
 
 the fund management company or the company must appoint a representative to
 undertake the duties specified in Article 124, subject to the provisions of Article
-122.121
+122.126
 2 The fund management and the investment scheme company undertake to provide
 
 the representative with the information the latter may require for the performance of
@@ -3036,18 +3062,18 @@ distributed in Switzerland is the registered office of the representative.
 of authorisation or following the dissolution of the foreign collective investment
 scheme.
 
-121
-
-42
+126
 
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 
-Collective Investments Schemes Act
+43
 
 951.31
 
-5. Title: Audit122 and Supervision
+Credit
+
+5. Title: Audit127 and Supervision
 Chapter 1: Audit
 Art. 126
 
@@ -3056,8 +3082,8 @@ Appointment
 1 The following persons must appoint an audit company licensed by Federal Audit
 
 Oversight Authority under Article 9a paragraph 1 of the Auditor Oversight Act of
-16 December 2005123 to carry out an audit under Article 24 of the Financial Market
-Supervision Act of 22 June 2007124:125
+16 December 2005128 to carry out an audit under Article 24 of the Financial Market
+Supervision Act of 22 June 2007129:130
 a.
 
 fund management companies for themselves and for the investment funds
@@ -3075,12 +3101,12 @@ d.
 
 SICAFs;
 
-e.126 asset managers of collective investment schemes;
+e.131 asset managers of collective investment schemes;
 f.
 
 representatives of foreign collective investment schemes.
 
-2 …127
+2 …132
 3 The same audit company must examine the following:
 
 a.
@@ -3098,17 +3124,19 @@ Article 51 Paragraph 5.
 
 companies belonging to real estate funds or real estate investment companies must
 have their annual accounts and if applicable their consolidated accounts audited by a
-state supervised audit firm in accordance with the principles of the Code of Obligations on the ordinary audit128.129
+state supervised audit firm in accordance with the principles of the Code of Obligations on the ordinary audit133.134
 
-122
-
-123
-124
-125
-126
 127
+
 128
 129
+130
+131
+132
+133
+134
+
+44
 
 Term in accordance with Annex No 14 of the Financial Market Supervision Act of
 22 June 2007, in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829). This
@@ -3125,18 +3153,16 @@ SR 220
 Inserted by Annex No 4 of the Federal Act of 20 June 2014 (Consolidation of Oversight
 through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
 
-43
+Collective Investments Schemes Act
 
 951.31
-
-Credit
 
 6 The Federal Council shall regulate the details. It may authorise FINMA to issue
 
 implementing provisions on matters of limited scope, and in particular on largely
-technical matters.130
-Art. 127–129131
-Art. 130132
+technical matters.135
+Art. 127–129136
+Art. 130137
 
 Duty to provide information
 
@@ -3148,10 +3174,10 @@ experts; moreover, they shall supply them with all the information needed to per
 2 The audit company of the custodian bank and the audit company of the other
 licensees cooperate with each other.
 
-Art. 131133
+Art. 131138
 
 Chapter 2: Supervision
-Art. 132134
+Art. 132139
 
 Supervision
 
@@ -3161,7 +3187,7 @@ supervises compliance with the statutory, contractual and regulatory provisions 
 well as the provisions of the articles of association.
 2 It does not review the expediency of the business decisions taken by the licensees.
 
-Art. 133135
+Art. 133140
 
 Supervisory instruments
 
@@ -3169,14 +3195,12 @@ Supervisory instruments
 
 provisions of the articles of association, the supervisory instruments pursuant to
 
-130
-131
-132
-133
-134
 135
-
-44
+136
+137
+138
+139
+140
 
 Inserted by Annex No 4 of the Federal Act of 20 June 2014 (Consolidation of Oversight
 through Audit Companies), in force since 1 Jan. 2015 (AS 2014 4073; BBl 2013 6857).
@@ -3191,12 +3215,14 @@ in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
 in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
-Collective Investments Schemes Act
+45
 
 951.31
 
-Articles 30–35 and 37 of the Financial Market Supervision Act of 22 June 2007136
-apply mutatis mutandis.137
+Credit
+
+Articles 30–35 and 37 of the Financial Market Supervision Act of 22 June 2007141
+apply mutatis mutandis.142
 2 Article 37 of the Financial Market Supervision Act of 22 June 2007 also applies
 
 mutatis mutandis to approval under the present Act.
@@ -3207,7 +3233,7 @@ provide the necessary collateral.
 within the deadline that has been set, FINMA may itself carry out the required
 actions at the expense of the negligent party.
 
-Art. 134138
+Art. 134143
 
 Liquidation
 
@@ -3234,7 +3260,7 @@ experts to value the assets of real estate funds or real estate investment compa
 2 It may dismiss the valuation experts appointed by the real estate fund or by the real
 
 estate investment company.
-Art. 137139
+Art. 137144
 
 Initiation of bankruptcy proceedings
 
@@ -3243,50 +3269,50 @@ Initiation of bankruptcy proceedings
 letters a–d or f is excessively indebted or has serious liquidity problems and there is
 no prospect of restructuring or restructuring has failed, FINMA shall withdraw
 authorisation from the licensee, initiate bankruptcy proceedings and make this
-public.140
+public.145
 
-136
-137
+141
+142
 
 SR 956.1
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
-138 Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
+143 Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
 in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-139 Amended by Annex No 3 of the Federal Act of 18 March 2011 (Securing Investments), in
+144 Amended by Annex No 3 of the Federal Act of 18 March 2011 (Securing Investments), in
 force since 1 Sept. 2011 (AS 2011 3919; BBl 2010 3993).
-140 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+145 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 
-45
+46
+
+Collective Investments Schemes Act
 
 951.31
 
-Credit
-
 2 The provisions on composition proceedings (Art. 293–336 of the Federal Act of 11
 
-April 1889141 on Debt Enforcement and Bankruptcy), on a stay of proceedings for
-companies (Art. 725 and 725a of the Code of Obligations142) and on notification of
+April 1889146 on Debt Enforcement and Bankruptcy), on a stay of proceedings for
+companies (Art. 725 and 725a of the Code of Obligations147) and on notification of
 the court (Art. 728c para. 3 of the Code of Obligations) do not apply to the licensee
 referred to in paragraph 1.
 3 FINMA appoints one or more bankruptcy liquidators. These are subject to supervi-
 
-sory control by FINMA and shall provide FINMA with a report if requested.143
-Art. 138144
+sory control by FINMA and shall provide FINMA with a report if requested.148
+Art. 138149
 
 Conduct of bankruptcy proceedings
 
 1 The bankruptcy order has the effect of a commencement of bankruptcy proceed-
 
 ings pursuant to Articles 197-220 of the Federal Act on Debt Enforcement and
-Bankruptcy of 11 April 1889145 (DEBA).
+Bankruptcy of 11 April 1889150 (DEBA).
 2 The bankruptcy proceedings are conducted in accordance with Articles 221–270
 
 DEBA. Article 138 letters a-c remain subject to reservation.
 3 FINMA may issue different rulings and orders.
 
-Art. 138a146
+Art. 138a151
 
 Creditors' meetings and creditors' committees
 
@@ -3306,7 +3332,7 @@ to designate a creditors' committee and determine its composition and powers.
 or creditors' committee may be established for each subfund.
 3 FINMA is under no obligation to follow the proposals of the bankruptcy liquidator.
 
-Art. 138b147
+Art. 138b152
 
 Distribution and closure of the proceedings
 
@@ -3316,15 +3342,13 @@ Distribution and closure of the proceedings
 
 final report.
 
-141
-142
-143
-144
-145
 146
 147
-
-46
+148
+149
+150
+151
+152
 
 SR 281.1
 SR 220
@@ -3338,21 +3362,23 @@ Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 201
 Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 
-Collective Investments Schemes Act
+47
 
 951.31
+
+Credit
 
 3 FINMA issues the necessary orders for the closure of the proceedings. It announc-
 
 es the closure publicly.
-Art. 138c148
+Art. 138c153
 
 Foreign insolvency proceedings
 
 Articles 37f and 37g of the Federal Act on Banks and Savings Banks of 8 November
-1934149 apply to recognising foreign bankruptcy decrees and insolvency measures,
+1934154 apply to recognising foreign bankruptcy decrees and insolvency measures,
 as well as for coordination with foreign insolvency proceedings.
-Art. 139150
+Art. 139155
 
 Duty to provide information
 
@@ -3361,7 +3387,7 @@ Duty to provide information
 all the information and documents that it requires to carry out its duties.
 2 FINMA may order licensees to provide it with the information it requires to carry
 
-out its duties.151
+out its duties.156
 Art. 140
 
 Service of judgments
@@ -3369,21 +3395,23 @@ Service of judgments
 The cantonal civil courts and the Federal Court shall provide FINMA with a full
 copy of their decisions in civil disputes between a person or company subject to this
 Act and an investor, in their entirety and free of charge.
-Art. 141152
+Art. 141157
 
 Administrative assistance
 
 FINMA may transmit to foreign financial market supervisory authorities information
 and documentation not available publicly concerning licensees as defined in Article
-13 paragraph 2 in accordance with Article 42 paragraphs 2–4 of the Financial Market Supervision Act of 22 June 2007153 , provided the requesting authority is in
+13 paragraph 2 in accordance with Article 42 paragraphs 2–4 of the Financial Market Supervision Act of 22 June 2007158 , provided the requesting authority is in
 effect responsible for supervising the activities of these licensees within their territories.
 
-148
-149
-150
-151
-152
 153
+154
+155
+156
+157
+158
+
+48
 
 Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
@@ -3396,40 +3424,38 @@ Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 SR 956.1
 
-47
+Collective Investments Schemes Act
 
 951.31
 
-Credit
-
-Art. 142154
-Art. 143155
+Art. 142159
+Art. 143160
 
 Cross-border audits
 
 1 FINMA may permit foreign financial market supervisory authorities to conduct
 
 direct audits of licensees as defined in Article 13 paragraph 2 in accordance with
-Article 43 paragraph 2 letters a and b and paragraph 4 of the Financial Market Supervision Act of 22 June 2007156, provided the requesting authority is in effect
+Article 43 paragraph 2 letters a and b and paragraph 4 of the Financial Market Supervision Act of 22 June 2007161, provided the requesting authority is in effect
 responsible for supervising the activities of these licensees within their territories.
 2 If, during its audit in Switzerland, a foreign supervisory authority wishes to inspect
 
 Swiss data which directly or indirectly relates to individual investors, FINMA shall
 collect this information and forward it to the requesting financial market supervisory
 authority The procedure is based on the Federal Act on Administrative Procedure of
-20 December 1968157.
+20 December 1968162.
 Art. 144
 
-Collection and reporting of data 158
+Collection and reporting of data 163
 
 1 FINMA is authorised to collect data concerning licensees’ business activities and
 the trend of collective investment schemes in order to maintain market transparency
 or to execute its supervisory function. It may appoint third parties to collect this
-information or order licensees to submit this data themselves.159
+information or order licensees to submit this data themselves.164
 2 Third parties appointed to collect data must treat such data as confidential.
 3 The statistical reporting duties vis-à-vis the Swiss National Bank, as specified in
 
-the Swiss National Bank Act of 3 October 2003160, together with the right of
+the Swiss National Bank Act of 3 October 2003165, together with the right of
 FINMA and the Swiss National Bank to exchange data are reserved.
 
 Title 6: Liability and Criminal Provisions
@@ -3443,15 +3469,13 @@ Principle
 investors and the company's creditors for the losses resulting therefrom, unless they
 prove that they are not at fault. Any person involved in the establishment, manage-
 
-154
-155
-156
-157
-158
 159
 160
-
-48
+161
+162
+163
+164
+165
 
 Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
 effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
@@ -3465,9 +3489,11 @@ Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 SR 951.11
 
-Collective Investments Schemes Act
+49
 
 951.31
+
+Credit
 
 ment, asset management, distribution, auditing or liquidation of any of the following
 entities may be held liable:
@@ -3509,16 +3535,16 @@ the liquidator.
 
 2 Liability as defined in paragraph 1 also applies to the valuation expert and the
 
-representative of the investors.161
+representative of the investors.166
 3 Any person who assigns the fulfilment of a task to a third party is liable for the
 
 losses caused by that third party unless they prove that they applied the degree of
 due diligence with regard to the selection, instruction and monitoring required in the
 given circumstances, subject to Article 31 paragraph 5, and Article 73 paragraph
-2.162
+2.167
 4 The liability of the executive and governing bodies of the fund management com-
 
-pany, SICAV and SICAF is based on the provisions of the Code of Obligations163
+pany, SICAV and SICAF is based on the provisions of the Code of Obligations168
 governing companies limited by shares.
 5 The liability of a limited partnership for collective investment is based on the
 
@@ -3539,21 +3565,21 @@ individual defendant's liability to pay compensation.
 
 the parties.
 
-161
+166
 
 Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
 effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-162 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+167 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
-163 SR 220
+168 SR 220
 
-49
+50
 
-951.31
-
-Credit
+Collective Investments Schemes Act
 
 Art. 147
+
+951.31
 
 Time limits
 
@@ -3569,14 +3595,14 @@ scribes a longer limitation period, this period also applies to the civil claim.
 Chapter 2: Criminal Provisions
 Art. 148
 
-Misdemeanours
+Felonies and misdemeanours169
 
 1 Any person who wilfully does any of the following is liable to a custodial sentence
 
-not exceeding three years or to a monetary penalty:
+not exceeding three years or to a monetary penalty:170
 a.
 
-…164
+…171
 
 b.
 
@@ -3584,17 +3610,18 @@ establishes a collective investment scheme without approval or authorisation;
 
 c.
 
-…165
+…172
 
-d.166 distributes domestic and foreign collective investment schemes without approval or authorisation;
+d.173 distributes domestic and foreign collective investment schemes without approval or authorisation;
 
-164
-165
-166
-167
-168
+169
 
-50
+170
+
+171
+172
+173
+174
 
 e.
 
@@ -3603,18 +3630,20 @@ fails to maintain the books of account in an orderly manner or does not archive 
 f.
 
 in the annual accounts, annual report, semi-annual report, prospectus, the
-Key Investor Information Document or simplified prospectus, or in other information:167
+Key Investor Information Document or simplified prospectus, or in other information:174
 1. provides false information or withholds material facts,
 2. does not provide all the mandatory information;
 
 g.
 
-with respect to the annual accounts, annual report, semi-annual report, prospectus, Key Investor Information Document or simplified prospectus:168
-1. fails to produce them or fails to produce them in an orderly manner,
-2. fails to publish them or fails to publish them by the specified deadline,
-3. fails to submit them to FINMA or fails to submit them to FINMA by
-the specified time,
+with respect to the annual accounts, annual report, semi-annual report, prospectus, Key Investor Information Document or simplified prospectus:175
 
+Amended by No I 1 of the Federal Act of 12 Dec. 2014 on Expanding the Offence of
+Breach of Professional Confidentiality, in force since 1 July 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
+Amended by No I 1 of the Federal Act of 12 Dec. 2014 on Expanding the Offence of
+Breach of Professional Confidentiality, in force since 1 July 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
 Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
 effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
@@ -3623,16 +3652,23 @@ Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
 
-Collective Investments Schemes Act
-
-4.
+51
 
 951.31
 
-…169
+Credit
+
+1.
+2.
+3.
+4.
+
+fails to produce them or fails to produce them in an orderly manner,
+fails to publish them or fails to publish them by the specified deadline,
+fails to submit them to FINMA or fails to submit them to FINMA by
+the specified time,
+…176
 
 h.
 
@@ -3642,7 +3678,7 @@ the requested information;
 
 i.
 
-…170
+…177
 
 j.
 
@@ -3656,12 +3692,18 @@ agent or liquidator of a fund management company, or that such person has
 become party to in the course of their duties, even after termination of the
 official or contractual relationship or the professional activity.
 
+l.178 discloses confidential information disclosed to them under letter k to other
+persons or exploits such information for their own benefit or for the benefit
+of another person.
+1bis Any person who secures a financial advantage for themselves or for another
+person through an act under paragraph 1 letters k or l shall be liable to a custodial
+sentence not exceeding five years or to monetary penalty.179
 2 Where the offender acts through negligence, the penalty is a fine not exceeding
 
 CHF 250,000.
 3 In the case of a repeated offence within five years of a legally binding conviction,
 
-the monetary penalty amounts to at least 45 daily penalty units.171
+the monetary penalty amounts to at least 45 daily penalty units.180
 Art. 149
 
 Contraventions
@@ -3669,6 +3711,37 @@ Contraventions
 1 Any person who wilfully does any of the following is liable to a fine not exceeding
 
 CHF 500,000:
+
+175
+176
+177
+178
+
+179
+
+180
+
+52
+
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
+effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
+effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Inserted by No I 1 of the Federal Act of 12 Dec. 2014 on Expanding the Offence of
+Breach of Professional Confidentiality, in force since 1 July 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
+Inserted by No I 1 of the Federal Act of 12 Dec. 2014 on Expanding the Offence of
+Breach of Professional Confidentiality, in force since 1 July 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
+Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
+in force since 1 Jan. 2009 AS 2008 5207 5205; BBl 2006 2829).
+
+Collective Investments Schemes Act
+
+951.31
+
 a.
 
 commits a breach of the provision concerning the protection against confusion or deception (Art. 12);
@@ -3677,15 +3750,7 @@ b.
 
 provides non-permissible, false or misleading information in advertising material for a collective investment scheme;
 
-c.172 distributes an in-house fund;
-
-169
-170
-171
-172
-173
-174
-
+c.181 distributes an in-house fund;
 d.
 
 fails to file the required notification with FINMA, the Swiss National Bank
@@ -3693,49 +3758,66 @@ or investors, or provides false information therein;
 
 e.
 
-distributes a structured product to non-qualified investors without:173
+distributes a structured product to non-qualified investors without:182
 1. complying with the conditions of Article 5 Paragraph 1 letter a,
 2. a simplified prospectus being available,
-3.174 the simplified prospectus making reference as per Article 5 Paragraph 2
+3.183 the simplified prospectus making reference as per Article 5 Paragraph 2
 letter c.
-Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
-effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
-effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
-in force since 1 Jan. 2009 AS 2008 5207 5205; BBl 2006 2829).
+
+f.184 fails to keep the share register in terms of Article 46 paragraph 3 correctly.
+2 Where the offender acts through negligence, the penalty is a fine not exceeding
+
+CHF 150,000.
+3 In the case of a repeated offence within five years of a legally binding conviction,
+
+the fine shall amount to at least CHF 10,000.185
+4 …186
+
+Art. 150187
+
+Prosecution of breaches of client confidentiality
+
+Responsibility for the prosecution and judgment of breaches of client confidentiality
+(Article 148 paragraph 1 letter k) rests with the cantons.
+Art. 151188
+
+181
+182
+183
+184
+
+185
+186
+187
+188
+
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
 Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
 in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Inserted by No I 6 des Federal Act of 12 Dec. 2014 on the Implementation of the revised
+recommendations 2012 of the Financial Action Task Force, in force since 1 July 2015
+(AS 2015 1389; BBl 2014 605).
+Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
+in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
+effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
+in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
+effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
-51
+53
 
 951.31
 
 Credit
 
-2 Where the offender acts through negligence, the penalty is a fine not exceeding
-
-CHF 150,000.
-3 In the case of a repeated offence within five years of a legally binding conviction,
-
-the fine shall amount to at least CHF 10,000.175
-4 …176
-
-Art. 150177
-
-Prosecution of breaches of client confidentiality
-
-Responsibility for the prosecution and judgment of breaches of client confidentiality
-(Article 148 paragraph 1 letter k) rests with the cantons.
-Art. 151178
-
-Title 7: Final Provisions179
-Chapter 1: Implementation; Repeal and Amendment of Existing Law180
-Art. 152181
+Title 7: Final Provisions189
+Chapter 1: Implementation; Repeal and Amendment of Existing Law190
+Art. 152191
 
 Implementation
 
@@ -3749,36 +3831,7 @@ Repeal and amendment of existing law
 
 The repeal and amendment of the existing law are set out in the Annex.
 
-175
-176
-177
-178
-179
-180
-181
-
-52
-
-Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
-in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
-effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
-in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Repealed by Annex No 14 of the Financial Market Supervision Act of 22 June 2007, with
-effect from 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
-in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-
-Collective Investments Schemes Act
-
-951.31
-
-Chapter 2: Transitional Provisions182
+Chapter 2: Transitional Provisions192
 Art. 154
 
 Transitional provisions for Swiss investment funds
@@ -3796,7 +3849,7 @@ a.
 publish a simplified prospectus for each real estate fund and for all other
 funds for traditional investments;
 
-b.183 provide evidence to FINMA that the asset managers of Swiss collective investment schemes which they appoint are subject to government supervision.
+b.193 provide evidence to FINMA that the asset managers of Swiss collective investment schemes which they appoint are subject to government supervision.
 3 Within one year of this Act coming into force, fund management companies must
 
 submit the amended fund regulations to FINMA for approval.
@@ -3809,9 +3862,32 @@ Transitional provisions for foreign collective investment schemes
 1 Within six months of this Act coming into force, foreign collective investment
 
 schemes which are newly subject to this Act must report to FINMA and file an
+
+189
+190
+191
+192
+193
+
+54
+
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by Annex No 14 of the Financial Market Supervision Act of 22 June 2007,
+in force since 1 Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+
+Collective Investments Schemes Act
+
+951.31
+
 application for approval. They may continue their activities until a decision regarding approval is reached.
 2 FINMA shall decide whether to grant approval within two years following the Act
-
 coming into force.
 3 In special cases, FINMA may extend the time limits given in this Article.
 
@@ -3821,27 +3897,13 @@ Transitional provisions for representatives of foreign collective
 investment schemes
 
 1 Within one year of this Act coming into force, representatives of foreign collective
-
 investment schemes must publish a simplified prospectus and submit it to FINMA in
 respect of each foreign collective investment scheme which they represent in Switzerland and which is comparable in Switzerland to a real estate fund or other fund
 for traditional investments.
 2 Within one year of this Act coming into force, representatives of foreign collective
+
 investment schemes must provide FINMA with evidence that they have appointed
 an audit company (Article 126 et seq.).
-
-182
-
-Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-183 Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-
-53
-
-951.31
-
-Credit
-
 Art. 157
 
 Transitional provisions for licensees and Swiss collective investment
@@ -3854,14 +3916,12 @@ a.
 
 SICAF;
 
-b.184 asset managers of collective investment schemes.
+b.194 asset managers of collective investment schemes.
 2 Within one year of this Act coming into force, they must satisfy the requirements
 
 of the Act and file an application for approval or authorisation. They may continue
 their activity until a decision regarding authorisation is reached.
-3 FINMA decides whether to grant approval or authorisation within two years fol-
-
-lowing the Act coming into force.
+3 FINMA decides whether to grant approval or authorisation within two years following the Act coming into force.
 4 In special cases, FINMA may extend the time limits given in this Article.
 
 Art. 158
@@ -3870,15 +3930,24 @@ Transitional provisions for legal entities which use a designation
 pursuant to Article 12
 
 1 Within one year of this Act coming into force, legal entities whose designation
-
 breaches Article 12 must amend such designation.
 2 If the necessary amendment of the designation is not completed within the given
-
 period, FINMA shall grant the legal entity a period of grace. If such period of grace
 expires with no action being taken, FINMA shall dissolve the legal entity for the
 purpose of liquidation and appoint the liquidators.
 
-Chapter 3:185
+194
+
+Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+
+55
+
+951.31
+
+Credit
+
+Chapter 3:195
 Transitional Provisions for the Amendment of 28 September 2012
 Art. 158a
 
@@ -3896,20 +3965,6 @@ of 28 September 2012 coming into force.
 decisions of Swiss collective investment schemes abroad where no corresponding
 agreement exists between FINMA and the relevant foreign supervisory authorities,
 despite the fact that foreign law requires such an agreement, shall report said delegations to FINMA forthwith. One year after this amendment coming into force, they
-
-184
-
-Amended by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-185 Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
-(AS 2013 585; BBl 2012 3639).
-
-54
-
-Collective Investments Schemes Act
-
-951.31
-
 must submit a statement in which such authorities agree to cooperate and exchange
 information with FINMA.
 3 In special cases, FINMA may extend the time limits given in this Article.
@@ -3939,6 +3994,17 @@ schemes
 1 Asset managers of foreign collective investment schemes which now are also
 
 subject to this Act must report to FINMA no later than six months after the amendment of 28 September 2012 has come into force.
+195
+
+56
+
+Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
+(AS 2013 585; BBl 2012 3639).
+
+Collective Investments Schemes Act
+
+951.31
+
 2 They
 
 must meet the statutory requirements no later than two years after this
@@ -3964,12 +4030,6 @@ their activities until a decision regarding their application has been reached.
 3 Representatives distributing foreign collective investment schemes under existing
 law, which previously did not require an agreement between FINMA and the relevant supervisory authority, must submit a statement to FINMA no later than one
 year after this amendment has come into force to confirm that such authorities agree
-55
-
-951.31
-
-Credit
-
 to cooperate and exchange information with FINMA in order to continue to distribute funds.
 4 Foreign collective investment schemes which are distributed exclusively to quali-
 
@@ -3990,25 +4050,31 @@ High net worth individuals are no longer permitted to invest in collective inves
 of Article 10 paragraph 3bis within two years after the amendment of 28 September
 2012 has come into force.
 
-Chapter 4: Referendum and Commencement186
+57
+
+951.31
+
+Credit
+
+Chapter 4: Referendum and Commencement196
 Art. 159
 
-…187
+…197
 
 1 This Act is subject to an optional referendum.
 2 The Federal Council determines its commencement date.
 
-Commencement date: 1 January 2007188
+Commencement date: 1 January 2007198
 
-186
+196
 
 Inserted by No I of the Federal Act of 28 Sept. 2012, in force since 1 March 2013
 (AS 2013 585; BBl 2012 3639).
-187 Repealed by No I of the Federal Act of 28 Sept. 2012, with effect from 1 March 2013
+197 Repealed by No I of the Federal Act of 28 Sept. 2012, with effect from 1 March 2013
 (AS 2013 585; BBl 2012 3639).
-188 Federal Council Decree of 22 Nov. 2006
+198 Federal Council Decree of 22 Nov. 2006
 
-56
+58
 
 Collective Investments Schemes Act
 
@@ -4018,21 +4084,21 @@ Annex
 
 Amendment of the existing law
 I
-The Investment Funds Act of 18 March 1994189 is repealed.
+The Investment Funds Act of 18 March 1994199 is repealed.
 II
 The following federal acts are amended as follows:
-…190
+…200
 
-189
-190
+199
+200
 
 [AS 1994 2523, 2000 2355 Annex No 27, 2004 1985 Annex No II 4]
 The amendments may be consulted under AS 2006 5379.
 
-57
+59
 
 951.31
 
-58
+60
 
 Credit
