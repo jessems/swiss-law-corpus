@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "104"
 title: "Gesetz über die Gewaltentrennung"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/104/versions/1080/show_as_json"
+version: "2015-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/104/versions/1815/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3684"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Gewaltentrennung
 
-Vom 23.06.1999 (Stand 01.01.2015)
+Vom 23.06.1999 (Stand 01.07.2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -35,7 +35,7 @@ beschliesst:[^2]
 
 - a. dem direkten Weisungsrecht des Direktionsvorstehers oder der Direktionsvorsteherin unterstehen;
 - b. regelmässig an Vorlagen des Regierungsrates an den Landrat mitarbeiten;
-- c. den Parlamentsdiensten des Landrates (Landeskanzlei, Finanzkontrolle, Rechtsdienst des Regierungsrates) angehören.
+- c. \* den Parlamentsdiensten des Landrats (Landeskanzlei, Finanzkontrolle, Rechtsdienst von Regierungsrat und Landrat) angehören.
 
 <sup>2</sup> Insbesondere können dem Landrat nicht angehören:
 
@@ -64,7 +64,7 @@ GS 33.0823
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/720)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2950)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -73,6 +73,7 @@ GS 33.0823
 | 23.06.1999 | 01.07.2003 | Erlass | Erstfassung | GS 33.0823 |
 | 16.05.2013 | 01.01.2015 | § 2 Abs. 1 | geändert | GS 38.0273 |
 | 16.05.2013 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 38.0273 |
+| 10.04.2014 | 01.07.2015 | § 3 Abs. 1, Bst. c. | geändert | GS 2014.099 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -80,6 +81,7 @@ GS 33.0823
 |---|---|---|---|---|
 | Erlass | 23.06.1999 | 01.07.2003 | Erstfassung | GS 33.0823 |
 | § 2 Abs. 1 | 16.05.2013 | 01.01.2015 | geändert | GS 38.0273 |
+| § 3 Abs. 1, Bst. c. | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
 | Anhang 1 | 16.05.2013 | 01.01.2015 | Name und Inhalt geändert | GS 38.0273 |
 
 [^1]: GS 29.276, SGS 100
