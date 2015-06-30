@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordinanza del 18 maggio 2005 sugli emolumenti per l'esecuzione della legislazione in materia di prodotti chimici da parte delle autorità federali (Ordinanza sugli emolumenti in materia di prodotti chimici, OEPChim)"
 short: "OEPChim"
 lang: "it"
-version: "2014-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20140715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20140715-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in materia di prodotti chimici da parte delle autorità
 federali
 (Ordinanza sugli emolumenti in materia di prodotti chimici,
 OEPChim)
-del 18 maggio 2005 (Stato 15 luglio 2014)
+del 18 maggio 2005 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 della legge del 15 dicembre 20001 sui prodotti chimici (LPChim);
@@ -149,7 +149,7 @@ O sugli emolumenti in materia di prodotti chimici
 Allegato6
 (art. 4 cpv. 1)
 
-I. Emolumenti secondo l’ordinanza del 18 maggio 20057 sui prodotti
+I. Emolumenti secondo l’ordinanza del 5 giugno 20157 sui prodotti
 chimici (OPChim)
 Fr.
 
@@ -159,86 +159,73 @@ Esame delle notifiche di nuove sostanze
 
 1.1
 
-Contenuto di una notifica secondo l’art. 18 cpv. 2 OPChim
-per una quantità determinante secondo l’art. 16a OPChim
-inferiore a 10 tonnellate all’anno
-
-500– 8 000
+Contenuto di una notifica secondo l’art. 27 cpv. 2 OPChim
+per una quantità inferiore a 10 tonnellate all’anno
 
 1.2
 
-Contenuto di una notifica secondo l’art. 18 cpv. 2 OPChim
-per una quantità determinante secondo l’art. 16a OPChim
-uguale o superiore a 10 tonnellate all’anno e inferiore
-a 100 tonnellate all’anno
-
-1 000– 13 000
+Contenuto di una notifica secondo l’art. 27 cpv. 2 OPChim
+per una quantità uguale o superiore a 10 tonnellate all’anno e
+inferiore a 100 tonnellate all’anno
 
 1.3
 
-Contenuto di una notifica secondo l’art. 18 cpv. 2 OPChim
-per una quantità determinante secondo l’art. 16a OPChim
-uguale o superiore a 100 tonnellate all’anno
-
-2 000– 25 000
-
-1.4
-
-Esame di una notifica secondo l’art. 18b cpv. 1 OPChim
+Contenuto di una notifica secondo l’art. 27 cpv. 2 OPChim
+per una quantità uguale o superiore a 100 tonnellate all’anno
 
 500– 8 000
 
-1.5
+1 000– 13 000
 
-Esame di una notifica secondo l’art. 20 OPChim
+2 000– 25 000
+1.4
+
+Esame di una notifica secondo l’art. 29 OPChim
 
 2
 
 Trattamento di ulteriori prove d’esame di sostanze notificate
 
+500
+
 2.1
 
-Informazioni secondo l’art. 60 cpv. 1 lett. a OPChim
+Informazioni secondo l’art. 47 cpv. 1 lett. a OPChim
 
 1 000–12 000
 
 2.2
 
-Informazioni secondo l’art. 60 cpv. 1 lett. b o c OPChim
+Informazioni secondo l’art. 47 cpv. 1 lett. b o c OPChim
 
 1 000–23 000
 
 3
 
-Trattamento di una comunicazione (art. 25 OPChim)
+Trattamento di una comunicazione (art. 34 OPChim)
 
 500
 
 4
 
-Trattamento di una domanda di utilizzo di una designazione
-chimica alternativa (art. 43 cpv. 3 OPChim)
+Trattamento di una domanda di impiego di una designazione
+chimica alternativa (art. 14 cpv. 3 OPChim)
 
 400
 
 4a
 
+Trattamento di una domanda di deroga alle disposizioni di
+etichettatura e di imballaggio (art. 12 OPChim)
+
 6
 
 7
 
-Trattamento di una domanda di deroga alle condizioni di
-etichettatura e di imballaggio (art. 48a OPChim)
-
-500
-
 200– 1 000
 
-Aggiornato dal n. I dell’O del 28 feb. 2007 (RU 2007 857), dal n. III dell’O del
-22 apr. 2009 (RU 2009 1759), dal n. 3 dell’all. all’O del 7 nov. 2012 (RU 2012 6103),
-dal n. III dell’O del 7 nov. 2012 (RU 2012 6161), dal n. I dell’O del 13 feb. 2013 (RU
-2013 571) e dall’all. 11 n. 2 dell’O del 20 giu. 2014, in vigore dal 15 lug. 2014 (RU 2014
-2073).
+Aggiornato dal n. III dell’O del 7 nov. 2012 (RU 2012 6161), dall’all. 11 n. 2 dell’O del
+20 giu. 2014 (RU 2014 2073) e dal n. 3 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore dal 1° lug. 2015 (RU 2015 1903).
 RS 813.11
 
 3

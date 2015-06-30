@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/469"
 title: "Ordonnance du 18 mai 2005 sur les émoluments perçus en application de la législation sur les produits chimiques (Ordonnance sur les émoluments relatifs aux produits chimiques, OEChim)"
 short: "OEChim"
 lang: "fr"
-version: "2014-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20140715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20140715-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/469/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-469-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ de la législation sur les produits chimiques
 
 (Ordonnance sur les émoluments relatifs aux produits chimiques,
 OEChim)
-du 18 mai 2005 (Etat le 15 juillet 2014)
+du 18 mai 2005 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 47 de la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -156,29 +156,29 @@ Francs
 
 1
 
-Examen des notifications ayant trait à de nouvelles
-substances
+Examen des notifications ayant trait à de nouvelles substances
 
 1.1
 
 Contenu d’une notification selon art. 18, al. 2, OChim pour
-une quantité déterminante selon art. 16a OChim inférieure
-à 10 tonnes par an
+une quantité déterminante selon art. 16a OChim inférieure à 10
+tonnes par an
 
 500– 8 000
 
-Contenu d’une notification selon art. 18, al. 2, OChim
-pour une quantité déterminante selon art. 16a OChim égale
-ou supérieure à 10 tonnes par an et inférieure à 100 tonnes
-par an
+1.2
+
+Contenu d’une notification selon art. 18, al. 2, OChim pour
+une quantité déterminante selon art. 16a OChim égale ou
+supérieure à 10 tonnes par an et inférieure à 100 tonnes par an
 
 1 000–13 000
 
 1.3
 
-Contenu d’une notification selon art. 18, al. 2, OChim
-pour une quantité déterminante selon art. 16a OChim égale
-ou supérieure à 100 tonnes par an
+Contenu d’une notification selon art. 18, al. 2, OChim pour
+une quantité déterminante selon art. 16a OChim égale ou
+supérieure à 100 tonnes par an
 
 2 000–25 000
 
@@ -192,8 +192,11 @@ Examen d’une notification selon art. 20 OChim
 
 2
 
-Traitement des données d’essais complémentaires ayant
-trait à des substances notifiées
+Traitement des données d’essais complémentaires ayant trait à
+des substances notifiées
+
+500– 8 000
+500
 
 2.1
 
@@ -215,33 +218,27 @@ Traitement d’une déclaration (art. 25 OChim)
 
 4
 
-Traitement d’une demande d’utilisation d’un nom chimique
-de remplacement (art. 43, al. 3, OChim)
+Traitement d’une demande d’utilisation d’un nom chimique de
+remplacement (art. 43, al. 3, OChim)
 
 400
 
-1.2
-
 4a
-
-6
-
-7
 
 Traitement d’une demande de dérogation aux conditions
 d’étiquetage et d’emballage (art. 48a OChim)
 
-500– 8 000
-500
+6
+
+Mise à jour selon le ch. 3 de l’annexe à l’O du 7 nov. 2012 (RO 2012 6103), le ch. III de
+l’O du 7 nov. 2012 (RO 2012 6161), le ch. 2 de l’annexe 11 à l’O du 20 juin 2014
+(RO 2014 2073) et le ch. 3 de l’annexe 6 de l’O du 5 juin 2015 sur les produits chimiques,
+en vigueur depuis le 1er juil. 2015 (RO 2015 1903).
+RS 813.11
+
+7
 
 200– 1 000
-
-Mise à jour selon le ch. I de l’O du 28 fév. 2007 (RO 2007 857), le ch. III de l’O du
-22 avril 2009 (RO 2009 1759), le ch. 3 de l’annexe à l’O du 7 nov. 2012 (RO 2012 6103),
-le ch. III de l’O du 7 nov. 2012 (RO 2012 6161), le ch. I de l’O du 13 fév. 2013
-(RO 2013 571) et le ch. 2 de l’annexe 11 à l’O du 20 juin 2014, en vigueur depuis le
-15 juil. 2014 (RO 2014 2073).
-RS 813.11
 
 3
 
@@ -279,41 +276,33 @@ Autorisation AL conformément à l’art. 7, al. 1, let. a,
 
 Autorisation AnL conformément à l’art. 7, al. 1, let. b,:
 
-1.2.1
-
-avec la recommandation d’une autorité d’un Etat membre
-de l’UE ou de l’AELE (art. 17, al. 2)
+1.2.1 avec la recommandation d’une autorité d’un Etat membre de
+l’UE ou de l’AELE (art. 17, al. 2)
 
 15 000–60 000
 
-1.2.2
+15 000–60 000
 
-sans la recommandation d’une autorité d’un Etat membre
-de l’UE ou de l’AELE (examen complet)
-
+1.2.2 sans la recommandation d’une autorité d’un Etat membre de
+l’UE ou de l’AELE (examen complet)
 30 000–120 000
-
 1.3
 
 Autorisation AN conformément à l’art. 7, al. 1, let. c:
 
-1.3.1
+600–2300
 
-en plus, pour l’évaluation des documents conformément à
+1.3.1 en plus, pour l’évaluation des documents conformément à
 l’annexe 8, ch. 1.2, al. 1, let. b
 
 5000–20 000
 
-Autorisation pour situations exceptionnelles conformément
-à l’art. 7, al. 1, let. e
-
-1300–32 000
-
 1.4
 
-15 000–60 000
+Autorisation pour situations exceptionnelles conformément à
+l’art. 7, al. 1, let. e
 
-600–2300
+1300–32 000
 
 1.5
 
@@ -325,12 +314,13 @@ Reconnaissance conformément à l’art. 7, al. 1, let. g
 
 1.7
 
-Autorisation pour un produit biocide identique conformément à l’art. 7, al. 1, let. i
+Autorisation pour un produit biocide identique conformément
+à l’art. 7, al. 1, let. i
 
 500
 
-Autorisation de commerce parallèle conformément
-à l’art. 7, al. 1, let. j
+Autorisation de commerce parallèle conformément à l’art. 7,
+al. 1, let. j
 
 2500
 
@@ -338,13 +328,13 @@ Autorisation de commerce parallèle conformément
 3
 
 Traitement des demandes relatives à des produits biocides
-non soumis à autorisation conformément à l’art. 3, al. 3,
-à savoir pour:
+non soumis à autorisation conformément à l’art. 3, al. 3, à
+savoir pour:
 
 3.1
 
-un produit biocide d’une famille de produits biocides
-(art. 19, al. 2, let. b)
+un produit biocide d’une famille de produits biocides (art. 19,
+al. 2, let. b)
 
 8
 
@@ -364,14 +354,17 @@ O sur les émoluments relatifs aux produits chimiques
 Francs
 
 3.2
-
-la dissémination de produits biocides pour la recherche
-et le développement (art. 19, al. 2, let. c)
-
 4
+
+la dissémination de produits biocides pour la recherche et le
+développement (art. 19, al. 2, let. c)
+
+1300–32 000
 
 Demande de confidentialité conformément à l’art. 33, al. 1;
 par substance
+
+500
 
 5
 
@@ -382,16 +375,8 @@ l’art. 26 OPBio
 
 Autorisation AL, AnL:
 
-5.1.1
-
-sans évaluation complète
-
-5.1.2
-
-avec une évaluation complète (art. 26, let. 5)
-
-1300–32 000
-500
+5.1.1 sans évaluation complète
+5.1.2 avec une évaluation complète (art. 26, let. 5)
 
 500–10 000
 11 000–45 000
@@ -418,22 +403,20 @@ Modification
 
 6.1
 
-en raison de nouvelles informations conformément
-à l’art. 24:
+en raison de nouvelles informations conformément à
+l’art. 24:
 
-6.1.1
+6.1.1 modification administrative
 
-modification administrative
+500–10 000
 
-6.1.2
+500
 
-modification mineure
+6.1.2 modification mineure
 
 1 000–3600
 
-6.1.3
-
-modification majeure
+6.1.3 modification majeure
 
 4000–10 000
 
@@ -443,17 +426,13 @@ Réglementation transitoire
 
 7.1
 
-Traitement d’une demande de modification conformément
-à l’art. 62a, al. 3
+Traitement d’une demande de modification conformément à
+l’art. 62a, al. 3
 
 7.2
 
 examen d’un nouveau dossier conformément à l’art. 62d,
 al. 1, let. c
-
-500–10 000
-
-500
 
 250
 5000–20 000
@@ -464,13 +443,13 @@ Francs
 
 1
 
-Autorisation des opérations de pulvérisation aérienne
-selon art. 4, let. b, ORRChim
+Autorisation des opérations de pulvérisation aérienne selon
+art. 4, let. b, ORRChim
 
 2
 
-Examen d’une demande de dérogation selon
-l’annexe 1.17, ch. 2, al. 4
+Examen d’une demande de dérogation selon l’annexe 1.17,
+ch. 2, al. 4
 
 2.1
 
@@ -478,11 +457,11 @@ Emolument de base pour une substance et un emploi
 
 9
 
+RS 814.81
+
 500
 
 10 000–40 000
-
-RS 814.81
 
 5
 
@@ -496,8 +475,8 @@ Francs
 
 2.3
 
-Emolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI,
-section 1.5, du règlement (CE) no 1907/200610
+Emolument supplémentaire pour une substance supplémentaire d’un groupe de substances selon l’annexe XI, section
+1.5, du règlement (CE) no 1907/200610
 
 1 000–10 000
 
@@ -509,9 +488,8 @@ IV. Emoluments perçus en application de l’ordonnance du 18 mai 2005
 sur les bonnes pratiques de laboratoire (OBPL)11
 Francs
 
-Contrôle du respect des bonnes pratiques de laboratoire,
-préparation, exécution, rédaction du rapport,
-par demi-journée et par inspecteur
+Contrôle du respect des bonnes pratiques de laboratoire, préparation, exécution, rédaction du rapport, par demi-journée et par
+inspecteur
 
 600–900
 
