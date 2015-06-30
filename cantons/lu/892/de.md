@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "892"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/57939/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/57944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10961"
 format: "pdf"
 ---
 
 Nr. 892
 Sozialhilfegesetz
-vom 24. Oktober 1989* (Stand 1. Juli 2014)
+vom 24. Oktober 1989* (Stand 1. Juli 2015)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 23. Dezember 1988 1,
@@ -109,7 +109,6 @@ Bevorschussung und der Mutterschaftsbeihilfe für den Unterhalt eines Kindes auf
 (ZGB) 8 der Unterhaltsanspruch mit allen Rechten auf sie über.
 
 4
-
 Gemäss Ziffer II der Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133), wurden in den §§ 5, 9, 21–23, 27, 31–35, 37, 45, 46, 49, 54 sowie 58–61 die Bezeichnungen «Bürgergemeinde, Bürgergemeinden» durch «Einwohnergemeinde, Einwohnergemeinden» ersetzt.
 5
 SR 851.1. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
@@ -539,14 +538,13 @@ Hat der Hilfebedürftige das Bürgerrecht mehrerer luzernischer Gemeinden, ist j
 Gemeinde kostenersatzpflichtig, deren Bürgerrecht er oder seine Vorfahren zuletzt erworben haben.
 
 33
-
 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
+34
 Fassung gemäss Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar 2003 (G 2002 257).
 35
 Eingefügt durch Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
 36
 Fassung gemäss Änderung vom 3. November 2004, in Kraft seit dem 1. Februar 2005 (G 2005 1).
-34
 
 10
 
@@ -940,23 +938,25 @@ Sozialhilfe für Asylsuchende und Schutzbedürftige
 Der Kanton gewährt Asylsuchenden und Schutzbedürftigen persönliche und wirtschaftliche Sozialhilfe, soweit nicht der Bund zuständig ist.
 2
 
-Er kann die Aufgabe Hilfswerken oder, wenn die Umstände dies erfordern, ganz oder
-teilweise den Gemeinden übertragen.
+Er kann die Erfüllung dieser Aufgabe ganz oder teilweise Dritten oder den Gemeinden
+übertragen. Eine Übertragung auf die Gemeinden ist nur möglich, wenn die Umstände
+dies erfordern. 57
 3
 
 Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
 
-§ 61 57
+§ 61 58
 
 Sozialhilfe für vorläufig aufgenommene Personen und für Flüchtlinge
+Der Kanton gewährt in der Schweiz vorläufig aufgenommenen Personen und Flüchtlingen, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe.
 
 1
 
-Der Kanton gewährt in der Schweiz vorläufig aufgenommenen Personen und Flüchtlingen, die sich im Kanton aufhalten, persönliche und wirtschaftliche Sozialhilfe.
-
 2
-Er kann die Aufgabe Hilfswerken oder, wenn die Umstände dies erfordern, ganz oder
-teilweise den Gemeinden übertragen.
+
+Er kann die Erfüllung dieser Aufgabe ganz oder teilweise Dritten oder den Gemeinden
+übertragen. Eine Übertragung auf die Gemeinden ist nur möglich, wenn die Umstände
+dies erfordern. 59
 3
 
 Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
@@ -965,11 +965,11 @@ Er trägt die Kosten, soweit sie nicht vom Bund erstattet werden.
 
 Halten sich vorläufig aufgenommene Personen oder Flüchtlinge mehr als zehn Jahre in
 der Schweiz auf, ist für die persönliche und wirtschaftliche Sozialhilfe die Einwohnergemeinde zuständig.
-
 53
 
 Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133), wurde Absatz 2
 neu eingefügt, die bisherigen Absätze 2–4 wurden zu Absätzen 3–5.
+54
 Gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133), wurde Absatz 2
 neu eingefügt, die bisherigen Absätze 2–4 wurden zu Absätzen 3–5.
 55
@@ -977,21 +977,24 @@ Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 20
 56
 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 57
+Fassung gemäss Änderung vom 1. Dezember 2014, in Kraft seit dem 1. Juli 2015 (G 2015 72).
+58
 Fassung gemäss Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-54
+59
+Fassung gemäss Änderung vom 1. Dezember 2014, in Kraft seit dem 1. Juli 2015 (G 2015 72).
 
 Nr. 892
 
 17
 
-... 58
+... 60
 
-§ 62 59
-§§ 63–68 60
+§ 62 61
+§§ 63–68 62
 
-e. Angebot der Gemeinden für Betagte und Pflegebedürftige 61
+e. Angebot der Gemeinden für Betagte und Pflegebedürftige 63
 
-§ 69 62
+§ 69 64
 
 Angebot der Gemeinden
 Die Gemeinden sorgen für ein angemessenes ambulantes und stationäres Angebot für
@@ -1001,37 +1004,36 @@ die Unterkunft, Betreuung und Pflege von Betagten und Pflegebedürftigen.
 2
 
 Sie regeln die Finanzierung und tragen die Kosten, soweit sie insbesondere nicht durch
-Vergütungen der betreuten Personen und der Versicherer gedeckt sind. Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 63 gilt das Pflegefinanzierungsgesetz vom 13. September 2010 64. 65
+Vergütungen der betreuten Personen und der Versicherer gedeckt sind. Für die Finanzierung der Pflegeleistungen im Sinn von Artikel 25a des Bundesgesetzes über die Krankenversicherung vom 18. März 1994 65 gilt das Pflegefinanzierungsgesetz vom 13. September 2010 66. 67
 3
 
-Die Krankenpflege und die Hilfe zu Hause (Spitex) richtet sich nach den Bestimmungen des Gesundheitsgesetzes 66.
+Die Krankenpflege und die Hilfe zu Hause (Spitex) richtet sich nach den Bestimmungen des Gesundheitsgesetzes 68.
 
-58
-
-Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung
-vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
-Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung
-vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 60
-Aufgehoben durch Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung
+vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 61
-Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
-Der ursprüngliche Zwischentitel sowie der ursprüngliche § 69 wurden durch Änderung vom 23. März
-1998 aufgehoben.
+Der Zwischentitel «d. Beiträge an die Baukosten von Justizheimen» sowie § 62 wurden durch Änderung
+vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 62
+Aufgehoben durch Änderung vom 30. Juni 1997, in Kraft seit dem 1. Januar 1998 (G 1997 295).
+63
 Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
 Der ursprüngliche Zwischentitel sowie der ursprüngliche § 69 wurden durch Änderung vom 23. März
 1998 aufgehoben.
-63
-SR 832.10
 64
-SRL Nr. 867 (G 2010 276)
+Eingefügt durch Änderung vom 10. September 2007, in Kraft seit dem 1. Januar 2008 (G 2007 342).
+Der ursprüngliche Zwischentitel sowie der ursprüngliche § 69 wurden durch Änderung vom 23. März
+1998 aufgehoben.
 65
+SR 832.10
+66
+SRL Nr. 867 (G 2010 276)
+67
 Fassung gemäss Pflegefinanzierungsgesetz vom 13. September 2010, in Kraft seit dem 1. Januar
 2011 (G 2010 276).
-66
+68
 SRL Nr. 800
-59
 
 18
 
@@ -1044,7 +1046,7 @@ Einrichtungen
 
 Aufnahme von Betagten, Behinderten oder Betreuungsbedürftigen
 Wer gewerbsmässig nicht mehr als drei Betagten über 65 Jahren, Behinderten oder Betreuungsbedürftigen Unterkunft, Betreuung und Pflege gewährt, bedarf der Bewilligung
-der Gemeinde, in der er diese Tätigkeit ausübt, und untersteht ihrer Aufsicht. 67
+der Gemeinde, in der er diese Tätigkeit ausübt, und untersteht ihrer Aufsicht. 69
 1
 
 2
@@ -1067,13 +1069,13 @@ Bewilligungsfreie Aufnahme und Aufnahmeverbot
 1
 
 Von der Bewilligungspflicht sind ausgenommen:
-a. die Pflege von Verwandten in gerader Linie, von Geschwistern, Ehegatten oder eingetragenen Partnern, 68
+a. die Pflege von Verwandten in gerader Linie, von Geschwistern, Ehegatten oder eingetragenen Partnern, 70
 b. die Aufnahme von Personen in kantonale, kommunale oder gemeinnützige Heime
 und sonstige Einrichtungen, die nach dem Gesundheitsrecht oder dem Gesetz über
-soziale Einrichtungen vom 19. März 2007 69 einer besonderen Aufsicht unterstehen,
+soziale Einrichtungen vom 19. März 2007 71 einer besonderen Aufsicht unterstehen,
 im Rahmen der Invalidenversicherung vom Bundesamt für Sozialversicherungen
 zugelassen oder für den Straf- und Massnahmenvollzug vom Bundesamt für Justiz
-anerkannt sind 70.
+anerkannt sind 72.
 2
 
 Die Aufnahme wird untersagt, wenn das Wohlergehen der betreuten Personen nicht
@@ -1085,23 +1087,23 @@ Aufnahme von Kindern und Jugendlichen
 
 Die Aufnahme von Kindern und Jugendlichen in Familien-, Tages- und Heimpflege
 richtet sich nach der eidgenössischen Verordnung über die Aufnahme von Pflegekindern.
-67
+69
 
 Fassung gemäss Änderung vom 19. März 2007, in Kraft seit dem 1. Januar 2008 (G 2007 108).
 Fassung gemäss Änderung vom 11. September 2006, in Kraft seit dem 1. Januar 2007 (G 2006 316).
 SRL Nr. 894
-70
+72
 Fassung gemäss Gesetz über soziale Einrichtungen vom 19. März 2007, in Kraft seit dem 1. Januar
 2008 (G 2007 297).
-68
-69
+70
+71
 
 Nr. 892
 
 19
 
-... 71
-§ 72a 72
+... 73
+§ 72a 74
 
 IV. Verfahren
 § 73
@@ -1122,7 +1124,7 @@ Meldepflicht bei Kostenersatz
 Das Gemeinwesen, das Kostenersatz beansprucht, hat die wirtschaftliche Sozialhilfe innert 20 Tagen seit der Gewährung dem kostenersatzpflichtigen Gemeinwesen anzuzeigen. Nichtbeachtung der Frist bewirkt den Verlust des Kostenersatzes für die weiter als
 20 Tage zurückliegende Hilfe.
 
-§ 74a 73
+§ 74a 75
 
 Verwirkung
 
@@ -1135,22 +1137,22 @@ Rechtsmittel
 
 1
 
-Gegen Entscheide über die wirtschaftliche Sozialhilfe, die Bevorschussung, die Mutterschaftsbeihilfe und die Rückerstattung ist die Einsprache an den Gemeinderat zulässig. 74
+Gegen Entscheide über die wirtschaftliche Sozialhilfe, die Bevorschussung, die Mutterschaftsbeihilfe und die Rückerstattung ist die Einsprache an den Gemeinderat zulässig. 76
 2
 
-Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 75.
+Im übrigen gelten die Vorschriften des Verwaltungsrechtspflegegesetzes 77.
 
-71
-Der Zwischentitel «5. Lastenausgleich» sowie § 72a wurden durch Änderung vom 10. September 2007,
-in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
-72
-Der Zwischentitel «5. Lastenausgleich» sowie § 72a wurden durch Änderung vom 10. September 2007,
-in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 73
-Eingefügt durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+Der Zwischentitel «5. Lastenausgleich» sowie § 72a wurden durch Änderung vom 10. September 2007,
+in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 74
-Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+Der Zwischentitel «5. Lastenausgleich» sowie § 72a wurden durch Änderung vom 10. September 2007,
+in Kraft seit dem 1. Januar 2008 (G 2007 342), aufgehoben.
 75
+Eingefügt durch Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+76
+Fassung gemäss Änderung vom 23. März 1998, in Kraft seit dem 1. Juli 1998 (G 1998 133).
+77
 SRL Nr. 40
 
 20
@@ -1183,28 +1185,28 @@ insoweit, als sie gemäss den Bestimmungen des Armengesetzes zu einer früheren 
 Vollzugsbestimmungen
 Bis zum Erlass neuer Verordnungen des Regierungsrates bleiben die bisherigen Verordnungen in Kraft, soweit sie mit diesem Gesetz nicht in Widerspruch stehen.
 
-§ 78a 76
+§ 78a 78
 § 79
 
 Aufhebung von Erlassen
 
 Es werden aufgehoben
-a. das Armengesetz vom 1. Oktober 1935 77,
-b. § 6 des Bürgerrechts-Gesetzes vom 29. Dezember 1922 78.
+a. das Armengesetz vom 1. Oktober 1935 79,
+b. § 6 des Bürgerrechts-Gesetzes vom 29. Dezember 1922 80.
 
 § 80
 
 Gesetzesänderungen
-Verschiedene Gesetze werden gemäss Anhang 79, der Bestandteil dieses Gesetzes ist, geändert.
+Verschiedene Gesetze werden gemäss Anhang 81, der Bestandteil dieses Gesetzes ist, geändert.
+78
 
-76
 Aufgehoben durch Gesetz über den Finanzausgleich vom 5. März 2002, in Kraft seit dem 1. Januar
 2003 (G 2002 257).
-77
-G XI 542 (SRL Nr. 892)
-78
-G X 487 (SRL Nr. 2)
 79
+G XI 542 (SRL Nr. 892)
+80
+G X 487 (SRL Nr. 2)
+81
 Die Gesetzesänderungen, die der Grosse Rat am 24. Oktober 1989 zusammen mit dem Sozialhilfegesetz beschlossen hat, bilden gemäss § 80 einen Bestandteil dieses Gesetzes. Sie wurden in einem Anhang wiedergegeben, der am 20. Januar 1990 in der Gesetzessammlung veröffentlicht wurde (G 1990
 225). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit den Gesetzesänderungen verzichtet.
 
@@ -1215,13 +1217,13 @@ Nr. 892
 21
 Inkrafttreten
 
-Dieses Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum 80.
+Dieses Gesetz tritt am 1. Januar 1991 in Kraft. Es unterliegt dem fakultativen Referendum 82.
 
 Luzern, 24. Oktober 1989
 Im Namen des Grossen Rates
 Der Präsident: Martin Senn
 Der Staatsschreiber: Viktor Baumeler
 
-80
+82
 
 Das Gesetz wurde am 28. Oktober 1989 im Kantonsblatt veröffentlicht (K 1989 2004). Die Referendumsfrist lief am 27. Dezember 1989 unbenützt ab.
