@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "651.112"
 title: "Ausführungsbestimmungen über die Jagdbann-, Wildschutz- und Sondergebiete"
 lang: "de"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/66862/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/66864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13000"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Jagdbann-, Wildschutz- und
 Sondergebiete
-vom 21. Mai 1991 (Stand 1. Juli 2014)
+vom 21. Mai 1991 (Stand 1. Juli 2015)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf die Verordnung über die eidgenössischen Jagdbanngebiete
 vom 19. August 19811) und Artikel 2, 16 und 29 der kantonalen Jagdverordnung vom 25. Januar 19912),
@@ -118,12 +118,10 @@ Richtung entlang bis zur Starkstromleitung EWO, die die Strasse
 von Engiberg Richtung Flüeli überquert, der Starkstromleitung in
 westlicher Richtung folgend über die Grosse Melchaa bis in die
 Strasse Flüeli-Melchtal und der Strasse in nördlicher Richtung entlang bis zum Hotel Paxmontana.
-f.
-Wasserwild-Schongebiet Sarnersee-Nord: Die Jagd auf Wasserwild
-ist unterhalb (nördlich) der durch Bojen und Uferzeichen markierten
-Wasserlinie Seehof, Sachseln, bis Bruder-Klausen-Hof, Wilen, auf
-der Wasserfläche und am angrenzenden Ufer bis zu einer Landtiefe
-von 50 m verboten.
+f. * Wasserwild-Schongebiete Sarnersee-Nord und Sarneraa: Die Jagd
+auf Wasserwild ist unterhalb (nördlich) der durch Bojen und Uferzeichen markierten Wasserlinie Seehof, Sachseln, bis Bruder-KlausenHof, Wilen, auf der Wasserfläche und am angrenzenden Ufer bis zu
+einer Landtiefe von 50 m sowie in einem beidseitig 10 m breiten
+Uferstreifen entlang der Sarneraa zwischen Sarnersee-Nord und Wichelsee verboten.
 g.
 Eugenisee Engelberg: Die Jagd auf Wasserwild ist auf dem ganzen
 Eugenisee in Engelberg und am angrenzenden Ufer bis zu einer
@@ -141,7 +139,8 @@ Anwendbare Vorschriften
 1
 
 Die Vorschriften der Verordnung über die eidgenössischen Jagdbanngebiete4), über das Jagdverbot, das Tragen von Schusswaffen, die Wildhut
-und die Hegeabschüsse sind auf die kantonalen Wildschutzgebiete sachgemäss anwendbar.
+und die Hegeabschüsse sind auf die kantonalen Wildschutzgebiete
+sachgemäss anwendbar.
 Art. 4 *
 
 Sondergebiete
@@ -161,11 +160,11 @@ Fluonalp zur Rüebenhütte, dann in südlicher Richtung zu den Hochspannungsmast
 bis zur Brünigstrasse, dieser entlang bis Abzweigung Obsee, der
 Obseestrasse entlang bis Diesselbach, von hier auf der linksufrigen
 Strasse dem Lungerersee entlang bis Kaiserstuhl, von hier der Brunnenmadstrasse folgend bis Brücke über Kl. Melchaa, der Strasse
-folgend über Wägis, Altersboden, Flüeli, Sachseln, Edisried zur Kantonsstrasse. In Giswil Abzweigung Mörlistrasse, über gedeckte
-Brücke über Laui nach Grossteil, Forst Wilen, Strasse über Husen
-nach Stalden, der Kantonsstrasse folgend nach Ramersberg, über
-Tumli zur Zimmertalstrasse, Schwandiriedstrasse, Schwarzenbergund Guberstrasse nach Schoried, über Chlewigen zur Schlierenbrücke der Kantonsstrasse, dieser folgend nach Alpnachstad, dem
-See entlang zum Lopper.
+folgend über Wägis, Altersboden, Flüeli, Sachseln, Edisried zur Kantonsstrasse. In Giswil Abzweigung Mörlistrasse, über gedeckte Brücke über Laui nach Grossteil, Forst Wilen, Strasse über Husen nach
+Stalden, der Kantonsstrasse folgend nach Ramersberg, über Tumli
+zur Zimmertalstrasse, Schwandiriedstrasse, Schwarzenberg- und
+Guberstrasse nach Schoried, über Chlewigen zur Schlierenbrücke
+der Kantonsstrasse, dieser folgend nach Alpnachstad, dem See entlang zum Lopper.
 b. * ...
 Art. 5
 1
@@ -195,7 +194,8 @@ geändert durch
 - Nachtrag vom 29. Mai 2007, in Kraft seit 1. Juli 2007 (OGS 2007, 30),
 - Nachtrag vom 2. Juni 2009, in Kraft seit 1. Juli 2009 (OGS 2009, 30),
 - Nachtrag vom 7. Juni 2011, in Kraft seit 1. Juli 2011 (OGS 2011, 34),
-- Nachtrag vom 26. Mai 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 26)
+- Nachtrag vom 26. Mai 2014, in Kraft seit 1. Juli 2014 (OGS 2014, 26),
+- Nachtrag vom 2. Juni 2015, in Kraft seit 1. Juli 2015 (OGS 2015, 33)
 
 6
 
@@ -233,6 +233,7 @@ Erstfassung
 02.06.2009
 07.06.2011
 26.05.2014
+02.06.2015
 
 25.06.1991
 01.07.1992
@@ -247,6 +248,7 @@ Erstfassung
 01.07.2009
 01.07.2011
 01.07.2014
+01.07.2015
 
 Art. 1 Abs. 1, a.
 Art. 2 Abs. 1, d.
@@ -261,6 +263,7 @@ Art. 4 Abs. 1, b.
 Art. 4 Abs. 1, a.
 Art. 2 Abs. 1, h.
 Art. 1 Abs. 1, c.
+Art. 2 Abs. 1, f.
 
 geändert
 geändert
@@ -275,6 +278,7 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 
 OGS 1991, 62 /
 ABl 1991, 582
@@ -291,6 +295,7 @@ OGS 2007, 30
 OGS 2009, 30
 OGS 2011, 34
 OGS 2014, 26
+OGS 2015, 33
 
 7
 
@@ -320,6 +325,7 @@ Art. 1 Abs. 1, c.
 Art. 2 Abs. 1, a.
 Art. 2 Abs. 1, d.
 Art. 2 Abs. 1, d.
+Art. 2 Abs. 1, f.
 Art. 2 Abs. 1, h.
 Art. 4
 Art. 4
@@ -334,6 +340,7 @@ Art. 4 Abs. 1, b.
 27.05.2002
 09.06.1992
 27.05.2002
+02.06.2015
 07.06.2011
 25.05.1999
 03.06.2003
@@ -348,6 +355,7 @@ Art. 4 Abs. 1, b.
 01.07.2002
 01.07.1992
 01.07.2002
+01.07.2015
 01.07.2011
 01.07.1999
 01.07.2003
@@ -359,6 +367,7 @@ Art. 4 Abs. 1, b.
 
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -378,6 +387,7 @@ OGS 2014, 26
 OGS 2002, 22
 OGS 1993, 35
 OGS 2002, 22
+OGS 2015, 33
 OGS 2011, 34
 OGS 1999, 79
 OGS 2003, 22
