@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/28694/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/28695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
@@ -1204,7 +1204,7 @@ Art. 35c Energiestadt-Label für Gemeinden
 Für die Studien in Verbindung mit den Verfahrensschritten zur Erlangung
 des Energiestadt-Labels legt die Volkswirtschaftsdirektion in einer
 Weisung die Hilfen fest, die den Gemeinden gewährt werden. Die
-Massnahme gilt bis am 31. Dezember 2015.
+Massnahme gilt bis 31. Dezember 2016.
 Art. 35d
 
 Besondere Vorhaben

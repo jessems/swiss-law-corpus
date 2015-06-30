@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.11"
 title: "Energiereglement"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/28694/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/28695/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6079"
 format: "pdf"
 ---
@@ -1197,7 +1197,7 @@ Label Cité de l’énergie pour les communes
 Pour les études relatives aux étapes du processus visant à l’obtention du
 label Cité de l’énergie, la Direction de l’économie et de l’emploi établit une
 directive définissant les aides accordées aux communes. La mesure est
-applicable jusqu’au 31 décembre 2015.
+applicable jusqu’au 31 décembre 2016.
 Art. 35d
 
 Projets particuliers
