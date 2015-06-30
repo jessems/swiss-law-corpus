@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/810"
 title: "Ordinanza del DFI del 23 novembre 2005 sui cosmetici (OCos)"
 short: "OCos"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/810/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-810-20121001-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/810/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-810-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ sui cosmetici
 817.023.31
 
 (OCos)
-del 23 novembre 2005 (Stato 1° ottobre 2012)
+del 23 novembre 2005 (Stato 1° luglio 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 35 capoverso 4 e 80 capoverso 9 dell’ordinanza del
 23 novembre 20051 sulle derrate alimentari e gli oggetti d’uso (ODerr),
 ordina:
+
 Art. 1
 
 Oggetto e campo d’applicazione
@@ -92,9 +93,11 @@ Derrate alimentari e oggetti d’uso
 
 5 Nei cosmetici è vietato l’utilizzo di sostanze cancerogene, mutagene o tossiche per
 
-il ciclo riproduttivo (sostanze CMR) classificate nelle categorie di pericolo 1A, 1B o
-2 dell’allegato VI parte 3 del regolamento (CE) n. 1272/20083. Sono escluse le
-sostanze CMR elencate nell’allegato 3 e utilizzate secondo le condizioni ivi fissate.
+la riproduzione (sostanze CMR) classificate nelle categorie di pericolo 1A, 1B o 2
+dell’allegato VI parte 3 del regolamento (CE) n. 1272/2008, nella versione di cui
+all’allegato 2 numero 1 OPChim; sono applicabili le disposizioni transitorie di cui
+all’allegato 2 numero 4 OPChim. Sono escluse dal divieto le sostanze CMR elencate
+nell’allegato 3 e utilizzate secondo le condizioni ivi fissate.3
 6 La composizione di gomme e caramelle per la cura dei denti e della bocca si basa
 
 sulle disposizioni relative agli articoli di confetteria e dolciumi. Sono inoltre ammissibili soltanto le sostanze menzionate nell’allegato 3 con la rispettiva destinazione
@@ -154,15 +157,12 @@ h.
 
 le avvertenze, in particolare secondo l’allegato 3.
 
-Regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio del 16 dic. 2008
-relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle
-miscele che modifica e abroga le direttive 67/548/CEE e 1999/45/CE e che reca modifica
-al regolamento (CE) n. 1907/2006, GU L 353 del 31.12.2008, pag. 1; modificato in
-ultimo dal regolamento (UE) n. 286/2011, GU L 83 del 30.3.2011, pag. 1.
+Nuovo testo giusta il n. II 4 dell’O del DFI del 5 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1981).
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Cosmetici
 
 2 Le indicazioni ai sensi del capoverso 1 lettera h devono figurare nelle tre lingue
 
@@ -184,10 +184,10 @@ Art. 4
 
 Adeguamento degli allegati
 
-1 L’UFSP adegua regolarmente gli allegati della presente ordinanza allo stato della
+1 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV)4 adegua
 
-scienza e della tecnica nonché al diritto dei più importanti partner commerciali della
-Svizzera.
+regolarmente gli allegati della presente ordinanza allo stato della scienza e della
+tecnica nonché al diritto dei più importanti partner commerciali della Svizzera.
 2 Esso può emanare istruzioni provvisorie ad uso delle autorità esecutive cantonali
 
 fino alla modifica delle liste negli allegati. Pubblica tali istruzioni sul Foglio ufficiale svizzero di commercio.
@@ -201,7 +201,7 @@ Art. 6
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFI del 26 giugno 19954 sui cosmetici è abrogata.
+L’ordinanza del DFI del 26 giugno 19955 sui cosmetici è abrogata.
 Art. 7
 
 Entrata in vigore
@@ -210,6 +210,11 @@ La presente ordinanza entra in vigore il 1º gennaio 2006.
 
 4
 
+5
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2014. Di detta mod. è tenuto conto in tutto il presente testo.
 [RU 1995 3387, 2002 791, 2004 2355, 2005 3389 II 2]
 
 3
@@ -218,33 +223,33 @@ La presente ordinanza entra in vigore il 1º gennaio 2006.
 
 Derrate alimentari e oggetti d’uso
 
-Disposizione transitoria della modifica del 12 ottobre 20105
+Disposizione transitoria della modifica del 12 ottobre 20106
 I cosmetici che non corrispondono alla modifica del 12 ottobre 2010 della presente
 ordinanza possono essere fabbricati, importati ed etichettati secondo il diritto anteriore fino al 31 ottobre 2011 e consegnati al consumatore secondo il diritto anteriore
 fino al 31 ottobre 2012.
 
-Disposizione transitoria della modifica del 15 agosto 20126
+Disposizione transitoria della modifica del 15 agosto 20127
 I cosmetici che non sono conformi alla modifica del 15 agosto 2012 della presente
 ordinanza possono essere fabbricati, importati ed etichettati secondo il diritto anteriore fino al 30 settembre 2013. Essi possono essere consegnati ai consumatori
 secondo il diritto anteriore fino a esaurimento delle scorte.
 
-5
 6
+7
 
 4
 
 RU 2010 4669
 RU 2012 4747
 
-Cosmetici
+Cosmetici. O del DFI
 
 817.023.31
-Allegato 17
+Allegato 18
 (art. 1 cpv. 2)
 
 Lista indicativa per categorie di cosmetici
 
-7
+8
 
 –
 
@@ -342,7 +347,7 @@ Nuovo testo giusta il n. II dell’O del DFI del 15 ago. 2012, in vigore dal 1°
 
 Derrate alimentari e oggetti d’uso
 
-Allegato 28
+Allegato 29
 (art. 2 cpv. 1, 3 cpv. 1 lett. a)
 
 Elenco dei coloranti che possono essere contenuti nei cosmetici,
@@ -362,7 +367,7 @@ solo brevemente a contatto con la pelle.
 che non contengono sostanze vietate secondo l’allegato 4.
 3 I coloranti il cui numero è accompagnato dalla lettera E devono soddisfare i requi-
 
-siti dei coloranti alimentari ai sensi dell’ordinanza del 22 giugno 20079 sugli additivi.
+siti dei coloranti alimentari ai sensi dell’ordinanza del 22 giugno 200710 sugli additivi.
 Numero Color
 Index o
 denominazione
@@ -403,8 +408,8 @@ bruno
 rosso
 giallo
 
-8
 9
+10
 
 6
 
@@ -444,7 +449,7 @@ RS 817.022.31
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 Numero Color
 Index o
@@ -673,6 +678,8 @@ violetto
 rosso
 giallo
 
+
+
 45370*
 
 arancione
@@ -757,8 +764,6 @@ E 142
 
 
 
-
-
 
 
 Massimo 6 % nel prodotto
@@ -779,7 +784,7 @@ Idem
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 Numero Color
 Index o
@@ -1103,7 +1108,7 @@ E 171
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 Numero Color
 Index o
@@ -1142,7 +1147,7 @@ insolubili, di tali coloranti.
 Derrate alimentari e oggetti d’uso
 
 817.023.31
-Allegato 310
+Allegato 311
 (art. 2 cpv. 2 e 3, 3 cpv. 1 lett. h)
 
 Elenco degli agenti antimicrobici, dei filtri ultravioletti e delle altre sostanze il cui uso è vietato nei cosmetici,
@@ -1150,7 +1155,7 @@ salvo a determinate condizioni
 Osservazioni sulla tabella:
 Sostanze ad attività antimicrobica (conservanti)
 
-10
+11
 
 12
 
@@ -1163,7 +1168,7 @@ microorganismi.
 
 Le sostanze contrassegnate dal simbolo (+) possono essere aggiunte ai cosmetici anche in concentrazioni diverse da quelle specificate nel
 presente elenco per altri scopi specifici risultanti dalla presentazione del prodotto, ad esempio: come deodorante nei saponi e come agente
-antiforfora negli shampoo. L’UFSP deve esserne informato.
+antiforfora negli shampoo. L’USAV deve esserne informato.
 
 3.
 
@@ -1185,7 +1190,7 @@ Nuovo testo giusta il n. II dell’O del DFI del 15 ago. 2012, in vigore dal 1°
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 Filtri UV
 1.
@@ -1318,7 +1323,7 @@ Conservare in recipienti esenti da nitriti
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -1505,7 +1510,7 @@ Vietato negli aerosol.
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -1529,6 +1534,11 @@ a. 1,5 %
 a.: Il rapporto di miscelazione dev’essere
 stampato sull’etichetta
 
+Prodotti per la cura dei
+capelli
+
+5,0 %
+
 Acido 2-idrossi-4-metossibenzofenone5-sulfonico; benzofenone-4
 (vedi Sulisobenzone)
 Acido 2-idrossi-4-metossibenzofenone5-sulfonico e sale di sodio;
@@ -1538,12 +1548,7 @@ alcalini
 
 17
 
-Prodotti per la cura dei
-capelli
-
 b. 2,0 %
-
-5,0 %
 
 Dopo miscelazione in
 condizioni di ossidazione, la concentrazione massima applicata sui capelli non
@@ -1557,11 +1562,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -1654,7 +1658,7 @@ presentazione del prodotto.
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -1802,9 +1806,10 @@ b. 0,6 %
 
 a. Dopo miscelazione
 in condizioni di
-ossidazione, la concentrazione massima applicata sui
-capelli non deve
-superare l’1,5 %
+ossidazione, la
+concentrazione
+massima applicata
+sui capelli non deve superare l’1,5 %
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
@@ -1818,11 +1823,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -1834,7 +1838,7 @@ Unicamente in prodotti da risciacquare.
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -1978,7 +1982,7 @@ essere inferiore allo 0,1 %
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -2098,18 +2102,17 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -2161,11 +2164,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -2179,9 +2181,8 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
 
 817.023.31
 
@@ -2211,8 +2212,8 @@ dev’essere superata
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -2225,11 +2226,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -2240,7 +2240,7 @@ Conservare in recipienti esenti da nitriti
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -2292,11 +2292,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -2310,9 +2309,8 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
 
 817.023.31
 
@@ -2361,8 +2359,8 @@ Calcolato in NH3
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -2375,11 +2373,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -2387,7 +2384,7 @@ Tenore superiore al 2 %: «Contiene ammoniaca.»
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -2537,7 +2534,7 @@ Calcolato in sulfonato
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -2609,8 +2606,7 @@ ossidanti per la tintura dei
 capelli
 b. Solvente nei prodotti
 b. 2,0 %
-non ossidanti per la tintura
-dei capelli
+non ossidanti per la tintura dei capelli
 0,6 %
 
 Proibito in aerosol (spray).
@@ -2705,7 +2701,7 @@ pelle,
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -2842,7 +2838,7 @@ mucose.
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -2866,6 +2862,14 @@ a. 1,5 %
 a.: Il rapporto di miscelazione dev’essere
 stampato sull’etichetta.
 
+Ad attività antimicrobica
+
+0,2 %
+
+Ad attività antimicrobica
+
+0,3 %
+
 Clorofene;
 2-Benzil-4-clorofenolo
 Clorofenesine;
@@ -2876,14 +2880,6 @@ Etere p-clorofenilglicerico
 35
 
 b. 3,0 %
-
-Ad attività antimicrobica
-
-0,2 %
-
-Ad attività antimicrobica
-
-0,3 %
 
 a. Dopo miscelazione
 in condizioni di
@@ -2899,11 +2895,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné nero.»
 a. e b.:
@@ -2988,7 +2983,7 @@ vicino agli occhi.
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -3102,18 +3097,17 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -3139,9 +3133,10 @@ b. 1,2 %
 
 a. Dopo miscelazione
 in condizioni di
-ossidazione, la concentrazione massima applicata sui
-capelli non deve
-superare l’1,2 %
+ossidazione, la
+concentrazione
+massima applicata
+sui capelli non deve superare l’1,2 %
 calcolato in base
 libera (1,8 % come
 sale tetracloridrato)
@@ -3161,11 +3156,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -3183,7 +3177,7 @@ b. Impiego
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-Diamminotolueni (orto, meta, para)11, loro
+Diamminotolueni (orto, meta, para)12, loro
 derivati sostituiti all’azoto e loro sali
 ad eccezione delle sostanze Diaminotoluene2,5 e suoi sali del presente allegato e delle
 sostanze n. 364, 1310 e 1313 dell’allegato 4)
@@ -3195,7 +3189,7 @@ b. uso professionale
 
 10,0 %
 
-11
+12
 
 40
 
@@ -3212,11 +3206,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné nero.»
 a.: «Contiene diamminotolueni.»
@@ -3230,13 +3223,13 @@ concentrazione massima autorizzata) delle singole sostanze non deve superare l�
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
 b. Impiego
 
-Diaminotoluene-2,5 e suoi sali12
+Diaminotoluene-2,5 e suoi sali13
 (n. CAS 95-70-5)
 
 Tintura ossidante per
@@ -3244,7 +3237,7 @@ i capelli
 a. uso generale
 b. uso professionale
 
-12
+13
 
 41
 
@@ -3266,11 +3259,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -3352,7 +3344,7 @@ allergica.»
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -3406,11 +3398,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -3436,11 +3427,10 @@ nel prodotto pronto per l’applicazione
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -3506,7 +3496,7 @@ bocca.
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -3645,7 +3635,7 @@ all’inizio del presente allegato).
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -3725,13 +3715,13 @@ Derivati per sostituzione dell’azoto della pTintura ossidante per
 Fenilendiammina e loro sali; derivati per
 i capelli
 sostituzione dell’azoto dell’oa. uso generale
-13
+14
 fenilendiammina , ad eccezione di quelli che
 b. uso professionale
 figurano altrove nel presente allegato e le
 sostanze n. 1309, 1311 e 1312 dell’allegato 4
 
-13
+14
 
 48
 
@@ -3758,11 +3748,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -3777,13 +3766,13 @@ concentrazione massima autorizzata) delle singole sostanze non deve superare 1.
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
 b. Impiego
 
-p-Fenilendiammina e suoi sali 14
+p-Fenilendiammina e suoi sali 15
 (n. CAS 106-50-3)
 
 Tintura ossidante per
@@ -3798,7 +3787,7 @@ bisimidazilato
 
 Filtro UV
 
-14
+15
 
 49
 
@@ -3822,11 +3811,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -3900,18 +3888,17 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -4070,7 +4057,7 @@ a partire dallo 0,05 % di glutaraldeide libera.
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -4099,8 +4086,6 @@ e suoi sali
 Tintura non ossidante
 per i capelli
 
-2,0 %
-
 «Il prodotto può provocare una reazione
 allergica.»
 Non impiegare con sistemi nitrosanti
@@ -4110,14 +4095,16 @@ Non impiegare con sistemi nitrosanti
 Tenore massimo di nitrosamine: 50 μg/kg
 Conservare in recipienti esenti da nitriti
 
+53
+
 a. Tintura ossidante per
 i capelli
 b. Tintura non ossidante
 per i capelli
 
-a. 0,75 %
+2,0 %
 
-53
+a. 0,75 %
 
 a. Dopo miscelazione
 in condizioni di
@@ -4137,11 +4124,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4189,11 +4175,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4212,13 +4197,12 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -4246,8 +4230,8 @@ non dev’essere superata (come cloridrato)
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4261,11 +4245,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4332,11 +4315,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4350,12 +4332,13 @@ allergica.»
 – tenore massimo di nitrosamine: 50 μg/kg
 – Conservare in recipienti esenti da nitriti
 – Non impiegare con sistemi nitrosanti
-– Tenore massimo di nitrosamine: 50 μg/kg
+– Tenore massimo di nitrosamine:
+50 μg/kg
 – Conservare in recipienti esenti da nitriti
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -4414,11 +4397,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4451,14 +4433,17 @@ per i capelli
 
 0,2 %
 
-– Non impiegare con sistemi nitrosanti
-– Tenore massimo di nitrosamine: 50 μg/kg
-– Conservare in recipienti esenti da nitriti
-
 Tintura ossidante
 per i capelli
 
 1,5 %
+
+– Non impiegare con sistemi nitrosanti
+– Tenore massimo di nitrosamine:
+50 μg/kg
+– Conservare in recipienti esenti da nitriti
+Il rapporto di miscelazione dev’essere
+stampato sull’etichetta
 
 58
 
@@ -4466,8 +4451,6 @@ Dopo miscelazione in
 condizioni di ossidazione, la concentrazione massima applicata sui capelli non
 dev’essere superata
 
-Il rapporto di miscelazione dev’essere
-stampato sull’etichetta
 I coloranti per capelli possono causa«
 re gravi reazioni allergiche.
 Si prega di leggere e di seguire le istruzioni.
@@ -4475,11 +4458,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4489,7 +4471,7 @@ nero.»
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -4560,11 +4542,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4622,22 +4603,19 @@ Calcolato in Zr
 
 Calcolato in NaOH
 
-b. Prodotti per lo stiraggio
-dei capelli
-1. Per uso generale
-
 2,0 %
 
 Calcolato in NaOH
 
-2. Per uso professionale
-
-4,5 %
+2. Per uso professionale 4,5 %
 
 Calcolato in NaOH
 
 a. Prodotti solventi delle
 pipite delle unghie
+b. Prodotti per lo stiraggio
+dei capelli
+1. Per uso generale
 
 c. Regolatore del pH nei
 prodotti per la depilazione
@@ -4661,8 +4639,8 @@ pelle,
 1. Il rapporto tra il numero di atomi di Al e
 di Zr deve essere compreso tra 2 e 10.
 2. Il rapporto tra il numero di atomi di (Al +
-Zr) e di Cl deve essere compreso tra 0,9 e
-2,1.
+Zr) e di Cl deve essere compreso tra 0,9
+e 2,1.
 3. Vietato negli aerosol.
 «Non applicare sulla cute irritata o lesa.»
 a.: «Contiene un agente alcalino. Evitare il
@@ -4677,7 +4655,7 @@ c.: «Tenere lontano dalla portata dei bambini; evitare il contatto con gli occh
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -4804,11 +4782,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4818,7 +4795,7 @@ a. e b.: «Contiene bis(idrossimetil)-1,3tione-2-imidazolidina».
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -4873,11 +4850,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -4927,7 +4903,8 @@ d. Modalità d’impiego/avvertenze (in corsivo)
 
 a. e b.:
 – Non impiegare con sistemi nitrosanti
-– Tenore massimo di nitrosamine: 50 μg/kg
+– Tenore massimo di nitrosamine:
+50 μg/kg
 – Conservare in recipienti esenti da nitriti
 Sostanza che scinde la formaldeide (vedi
 indicazioni all’inizio del presente allegato).
@@ -4952,7 +4929,7 @@ anni.»
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -5075,7 +5052,7 @@ b. 0,002 %
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -5103,20 +5080,18 @@ della bocca
 b. Altri prodotti
 
 b. 0,002 % se
-usato da solo.
-Se usato in
-combinazione con carbonato di
+usato da solo. Se usato
+in combinazione con
+carbonato di
 metileptino,
 il livello
 combinato
 nel prodotto
 finito non
-deve superare
-lo 0,01 % (il
-contenuto di
-carbonato di
-metilottino
-non deve
+deve superare lo 0,01 %
+(il contenuto
+di carbonato
+di metilottino non deve
 superare lo
 0,002 %)
 
@@ -5188,15 +5163,14 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -5235,10 +5209,12 @@ nero.»
 50 μg/kg
 – Conservare in recipienti esenti da nitriti
 – Non impiegare con sistemi nitrosanti
-– Tenore massimo di nitrosamine: 50 μg/kg
+– Tenore massimo di nitrosamine:
+50 μg/kg
 – Conservare in recipienti esenti da nitriti
 
 0,15 %
+
 10,0 %
 
 1,5 %
@@ -5256,9 +5232,8 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irrita-
 
 817.023.31
 
@@ -5301,8 +5276,9 @@ non dev’essere superata
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+to o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -5320,18 +5296,17 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
 
 817.023.31
 
-Cosmetici
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -5395,10 +5370,7 @@ Derrate alimentari e oggetti d’uso
 
 a. Sostanze
 
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-d. Modalità d’impiego/avvertenze (in corsivo)
+b. Impiego
 
 6-Metossi-N2-metil-2,3-clori-drato di piridin- a. Tintura ossidante per
 diammina e suo sale di cloridrato (***);
@@ -5408,32 +5380,28 @@ HCl
 per i capelli
 (n. CAS 90817-34-8)
 
+72
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
 a. Dopo miscelazione
 in condizioni di
-b. 0,68 % come ossidazione, la concentrazione massibase libera
-ma applicata sui
+b. 0,68 % come ossidazione, la
+concentrazione
+base libera
+massima applicata
 (1,0 % come
-capelli non deve
-dicloridrato)
-superare lo 0,68 %
-calcolato in base
+sui capelli non dedicloridrato)
+ve superare lo 0,68
+% calcolato in base
 libera (1,0 % come
 sale dicloridrato)
 
 a.: Il rapporto di miscelazione dev’essere
 stampato sull’etichetta.
-
-Monoalchilamine, monoalcanolamine e loro
-sali
-
-Tenore massimo
-di amine secondarie:
-0,5 %
-
-72
-
-b. Impiego
-
 I coloranti per capelli possono
 a.: «
 causare gravi reazioni allergiche.
@@ -5442,20 +5410,39 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
 a. e b.:
 – Non impiegare con sistemi nitrosanti
-– Tenore massimo di nitrosamine: 50 μg/kg
+– Tenore massimo di nitrosamine:
+50 μg/kg
 – Conservare in recipienti esenti da nitriti
 b.: «Il prodotto può provocare una reazione
 allergica.»
+
+817.023.31
+
+Cosmetici. O del DFI
+
+a. Sostanze
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+Monoalchilamine, monoalcanolamine e loro
+sali
+
+Tenore massimo
+di amine secondarie:
+0,5 %
+
 Non impiegare con sistemi nitrosanti.
 Purezza minima: 99 %.
 Tenore massimo di amine secondarie: 0,5 %
@@ -5463,14 +5450,6 @@ Tenore massimo di amine secondarie: 0,5 %
 Tenore massimo di nitrosamine: 50 μg/kg
 Conservare in recipienti che non contengono
 nitriti.
-
-817.023.31
-
-Cosmetici
-
-a. Sostanze
-
-b. Impiego
 
 Myroxylon balsamum var. pereirae extracts e
 distillates Olio di balsamo del Perù, assoluto e
@@ -5483,34 +5462,14 @@ capelli
 b. Tintura non ossidante
 per i capelli
 
-2,7-Naftalendiolo
-(n. CAS 582-17-2)
+0,4 %
 
 73
 
-a. Tintura ossidante per
-capelli
-b. Tintura non ossidante
-per i capelli
-
-c. Concentrazione massima autorizzata
-nel prodotto pronto per l’applicazione
-
-d. Modalità d’impiego/avvertenze (in corsivo)
-
-0,4 %
+b. Impiego
 
 a. 1,0 %
 b. 1,0 %
-
-a. 1,0 %
-b. 1,0 %
-
-a. Dopo miscelazione
-in condizioni di
-ossidazione, la concentrazione massima
-applicata sui capelli
-non dev’essere superata
 
 a. Dopo miscelazione
 in condizioni di
@@ -5528,22 +5487,13 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
-a.: Il rapporto di miscelazione dev’essere
-stampato sull’etichetta
-I coloranti per capelli possono
-a.: «
-causare gravi reazioni allergiche.
-Si prega di leggere e di seguire le istruzioni.
-Questo prodotto non è destinato a essere
-usato su persone di età inferiore a 16 anni.
 
 817.023.31
 
@@ -5556,18 +5506,57 @@ b. Impiego
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
+2,7-Naftalendiolo
+(n. CAS 582-17-2)
+
+a. Tintura ossidante per
+capelli
+b. Tintura non ossidante
+per i capelli
+
+a. 1,0 %
+
+74
+
+b. 1,0 %
+
+a. Dopo miscelazione
+in condizioni di
+ossidazione, la concentrazione massima
+applicata sui capelli
+non dev’essere superata
+
 d. Modalità d’impiego/avvertenze (in corsivo)
 
+a.: Il rapporto di miscelazione dev’essere
+stampato sull’etichetta
+I coloranti per capelli possono
+a.: «
+causare gravi reazioni allergiche.
+Si prega di leggere e di seguire le istruzioni.
+Questo prodotto non è destinato a essere
+usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
+
+817.023.31
+
+Cosmetici. O del DFI
+
+a. Sostanze
+
+b. Impiego
+
+c. Concentrazione massima autorizzata
+nel prodotto pronto per l’applicazione
+
 -Naftolo
 (n. CAS 90-15-3) e suoi sali
 
@@ -5584,34 +5573,43 @@ sopracciglia
 
 4,0 %
 
-74
+Nitrito di sodio
+
+Anticorrosivo
+
+0,2 %
+
+75
 
 In combinazione con
 perossido d’idrogeno
 al massimo 1,0 %
 
-I coloranti per capelli possono causa«
-re gravi reazioni allergiche.
+d. Modalità d’impiego/avvertenze (in corsivo)
+
+«
+I coloranti per capelli possono causare gravi reazioni allergiche.
 Si prega di leggere e di seguire le istruzioni.
 Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
 «Se il prodotto viene a contatto con gli
 occhi, sciacquarli immediatamente.»
 «Contiene nitrato d’argento»
+Da non usare con le ammine secondarie o
+terziarie o altre sostanze che formino nitrosammine.
 
 817.023.31
 
-Cosmetici
+Derrate alimentari e oggetti d’uso
 
 a. Sostanze
 
@@ -5621,12 +5619,6 @@ c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
 d. Modalità d’impiego/avvertenze (in corsivo)
-
-Nitrito di sodio
-
-Anticorrosivo
-
-0,2 %
 
 3-Nitro-p-idrossietilamminofenolo
 (n. CAS 65235-31-6)
@@ -5638,12 +5630,10 @@ per i capelli
 
 a. 3,0 %
 
-Da non usare con le ammine secondarie o
-terziarie o altre sostanze che formino nitrosammine.
 a.: Il rapporto di miscelazione dev’essere
 stampato sull’etichetta
 
-75
+76
 
 b. 1,85 %
 
@@ -5661,22 +5651,22 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
 a. e b.:
 – Non impiegare con sistemi nitrosanti
-– Tenore massimo di nitrosamine: 50 μg/kg
+– Tenore massimo di nitrosamine:
+50 μg/kg
 – Conservare in recipienti esenti da nitriti
 
 817.023.31
 
-Derrate alimentari e oggetti d’uso
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -5700,15 +5690,15 @@ a. 0,25 %
 a.: Il rapporto di miscelazione dev’essere
 stampato sull’etichetta
 
-Nitrometano
-
-76
-
 Anticorrosivo
 
-b. 0,5 %
-
 0,3 %
+
+Nitrometano
+
+77
+
+b. 0,5 %
 
 a. Dopo miscelazione
 in condizioni di
@@ -5724,22 +5714,22 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
 a. e b.:
 – Non impiegare con sistemi nitrosanti
-– Tenore massimo di nitrosamine: 50 μg/kg
+– Tenore massimo di nitrosamine:
+50 μg/kg
 – Conservare in recipienti esenti da nitriti
 
 817.023.31
 
-Cosmetici
+Derrate alimentari e oggetti d’uso
 
 a. Sostanze
 
@@ -5775,7 +5765,7 @@ N-(2 e 4)-[(2-Ossoborn-3-ilidene)-metil]benzile}-acrilamide, polimere di;
 solfonico e sali
 (vedi acido solfonico di benzilidene canfora)
 
-77
+78
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -5812,7 +5802,7 @@ Proibito in aerosol
 
 817.023.31
 
-Derrate alimentari e oggetti d’uso
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -5850,7 +5840,7 @@ le che liberano perossido di idrogeno, compretrattamento dei capelli
 so perossido di carbammide e perossido di
 zinco
 
-78
+79
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -5882,11 +5872,11 @@ a.: «Indossare guanti appropriati.»
 
 817.023.31
 
-Cosmetici
+Derrate alimentari e oggetti d’uso
 
 a. Sostanze
 
-79
+80
 
 b. Impiego
 
@@ -5937,7 +5927,7 @@ giorno.»
 
 817.023.31
 
-Derrate alimentari e oggetti d’uso
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -5996,7 +5986,7 @@ Pinus pumila leaf e twig oil e extract
 Pinus species leaf e twig oil e extract
 (n. CAS 94266-48-5)
 
-80
+81
 
 Calcolato in Sr nel
 prodotto pronto per
@@ -6015,7 +6005,7 @@ Valore di perossido inferiore a 10 mmol/L
 
 817.023.31
 
-Cosmetici
+Derrate alimentari e oggetti d’uso
 
 a. Sostanze
 
@@ -6037,8 +6027,7 @@ Poliacrilamidometilbenzilidencanfora
 (INCI); N-(2 e 4)-[2-Ossoborn-3-ilidenmetil]-benzil}-acrilamide, polimere di
 Poliacrilammide:
 a. In prodotti per la cura del
-corpo che rimangono sulla
-pelle
+corpo che rimangono sulla pelle
 b. Altri prodotti cosmetici
 Poliesametilen-biguanide cloridrato
 Ad attività antimicrobica
@@ -6063,7 +6052,7 @@ Ad attività antimicrobica
 Cloruro di 1-(3-cloroallil)-3,5,7
 -triaza-1-azonia adamantano
 
-81
+82
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
@@ -6081,7 +6070,7 @@ allegato).
 
 817.023.31
 
-Derrate alimentari e oggetti d’uso
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -6090,7 +6079,7 @@ b. Impiego
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
 
-Resorcina15
+Resorcina16
 
 a. Tintura ossidante per i
 capelli
@@ -6102,9 +6091,9 @@ shampoo
 
 b. 0,5 %
 
-15
+16
 
-82
+83
 
 d. Modalità d’impiego/avvertenze (in corsivo)
 
@@ -6116,11 +6105,10 @@ Questo prodotto non è destinato a essere
 usato su persone di età inferiore a 16 anni.
 I tatuaggi temporanei all’henné nero possono aumentare il rischio di allergia.
 Non tingere i capelli:
-– in presenza di eruzione cutanea sul viso o
-se il cuoio capelluto è sensibile, irritato o
-danneggiato;
-– se si sono avute reazioni dopo aver tinto i
-capelli;
+– in presenza di eruzione cutanea sul viso
+o se il cuoio capelluto è sensibile, irritato o danneggiato;
+– se si sono avute reazioni dopo aver tinto
+i capelli;
 – se in passato si sono avute reazioni dopo
 un tatuaggio temporaneo con henné
 nero.»
@@ -6139,7 +6127,7 @@ Queste sostanze possono essere impiegate da sole o mescolate tra loro. Nel caso 
 
 817.023.31
 
-Cosmetici
+Derrate alimentari e oggetti d’uso
 
 a. Sostanze
 
@@ -6167,7 +6155,7 @@ trans-Rose ketone-1 (**);
 1-(2,6,6-trimetil-3-cicloesen-1-il)- 2buten-1-one (trans-α-damascone)
 (n. CAS 24720-09-0)
 
-83
+84
 
 b. Impiego
 
@@ -6220,7 +6208,7 @@ b. 0,02 %
 
 817.023.31
 
-Derrate alimentari e oggetti d’uso
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -6242,7 +6230,7 @@ Solfiti e bisolfiti inorganici
 
 Solfiti e bisolfiti inorganici (+)
 
-84
+85
 
 b. Impiego
 
@@ -6298,7 +6286,7 @@ prodotto.
 
 817.023.31
 
-Cosmetici
+Derrate alimentari e oggetti d’uso
 
 a. Sostanze
 
@@ -6346,11 +6334,11 @@ per il limonene (d-, l-, e dl-isomers)
 p-Menta-1,3-diene
 (n. CAS 99-86-5)
 
-85
+86
 
 a. Prodotti polverulenti per Libera
-bambini di età inferiore a 3Libera
-anni
+bambini di età inferiore a Libera
+3 anni
 b. Altri prodotti
 Filtro UV
 10,0 %
@@ -6378,7 +6366,7 @@ Valore di perossido inferiore a 10 mmol/L
 
 817.023.31
 
-Derrate alimentari e oggetti d’uso
+Cosmetici. O del DFI
 
 a. Sostanze
 
@@ -6401,7 +6389,7 @@ Toluene
 Tosilchloramidum Natrium;
 (vedi Clorammina-T)
 
-86
+87
 
 b. Impiego
 
@@ -6447,7 +6435,7 @@ adulte.»
 
 817.023.31
 
-Cosmetici
+Derrate alimentari e oggetti d’uso
 
 a. Sostanze
 
@@ -6512,13 +6500,15 @@ Trialchilamine, trialcanolamine e loro sali
 Triclocarban;
 Triclorocarbono (+)
 
-87
+88
 
 817.023.31
 
-Derrate alimentari e oggetti d’uso
+Cosmetici. O del DFI
 
 a. Sostanze
+
+b. Impiego
 
 N,N,N-Trimetil 4-(2-osso-3-ili- denemetil)anilina metilsolfato
 (vedi Canfora benzalconio metilsolfato)
@@ -6541,9 +6531,7 @@ Zinco fenolsolfonato
 (**)
 (***)
 
-88
-
-b. Impiego
+89
 
 c. Concentrazione massima autorizzata
 nel prodotto pronto per l’applicazione
@@ -6583,16 +6571,17 @@ prodotti per la cura della bocca.
 Calcolato in
 anidride
 
-«Evitare il contatto con gli occhi.»
-
 Questo limite si applica soltanto alle sostanze e non al prodotto cosmetico finito.
 La somma dei composti non deve superare i limiti riportati nella colonna c.
-L’utilizzazione della base libera e dei sali di questo colorante è autorizzata, salvo divieto a titolo dell’allegato 4.
+L’utilizzazione della base libera e dei sali di questo colorante è autorizzata, salvo divieto a titolo dell’all. 4.
 
-Cosmetici
+«Evitare il contatto con gli occhi.»
 
 817.023.31
-Allegato 416
+
+Derrate alimentari e oggetti d’uso
+
+Allegato 417
 (art. 2 cpv. 4)
 
 Elenco delle sostanze vietate nei cosmetici
@@ -6658,16 +6647,16 @@ sostanze nelle tinture per capelli (n. CAS 2788-74-1)
 1264.
 1290.
 
-16
+17
+
+90
 
 Nuovo testo giusta il n. II dell’O del DFI del 15 ago. 2012, in vigore dal 1° ott. 2012
 (RU 2012 4747).
 
-89
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -6743,11 +6732,11 @@ bis(2-clorobenzile), sali di)
 19.
 132.
 
-90
-
-Cosmetici
+91
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -6826,11 +6815,11 @@ sostanze nelle tinture per capelli
 156.
 1303.
 
-91
+92
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -6911,11 +6900,11 @@ utilizzo come sostanza nelle tinture per capelli
 47.
 1357.
 
-92
-
-Cosmetici
+93
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7004,11 +6993,11 @@ contenenti benzopireni
 408.
 420.
 
-93
+94
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7089,11 +7078,11 @@ per capelli
 1304.
 1305.
 
-94
-
-Cosmetici
+95
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7180,11 +7169,11 @@ Deanoli aceglumas*
 301.
 3.
 
-95
+96
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7266,11 +7255,11 @@ Dietilammino-3 propil cinnamato
 1223.
 130.
 
-96
-
-Cosmetici
+97
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7353,11 +7342,11 @@ sali, se usati come sostanze nelle tinture per capelli
 1312.
 1288.
 
-97
+98
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7442,11 +7431,11 @@ capelli
 260.
 1355.
 
-98
-
-Cosmetici
+99
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7522,11 +7511,11 @@ tinture per capelli
 1275.
 1306.
 
-99
+100
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7611,11 +7600,11 @@ nelle tinture per capelli
 395.
 1246.
 
-100
-
-Cosmetici
+101
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7695,11 +7684,11 @@ tinture per capelli
 210.
 1358.
 
-101
+102
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7783,11 +7772,11 @@ tinture per capelli
 1248.
 1247.
 
-102
-
-Cosmetici
+103
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7865,11 +7854,11 @@ Mofebutazonum*
 292.
 64.
 
-103
+104
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -7954,11 +7943,11 @@ Nitrostilbeni, omologhi e loro derivati
 1235.
 1324.
 
-104
-
-Cosmetici
+105
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -8047,11 +8036,11 @@ Pilocarpus jaborandi Holmes e suoi preparati
 283.
 311.
 
-105
+106
+
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -8137,11 +8126,11 @@ Solvent Red I (Cl 12150), se usato come sostanza nelle tinture per capelli
 73.
 1231.
 
-106
-
-Cosmetici
+107
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -8159,7 +8148,7 @@ Sostanza
 305.
 306.
 
-Sostanze radioattive17
+Sostanze radioattive18
 Sparteina e suoi sali
 Spironolactonum*
 Stricnina e suoi sali
@@ -8181,7 +8170,7 @@ Tallio e suoi composti
 Tefazolinum* e suoi sali
 Tellurio e suoi composti
 I materiali di categoria 1 e i materiali di categoria 2, quali definiti rispettivamente agli
-articoli 4 e 5 dell’ordinanza del 25 maggio 201118 concernente l’eliminazione dei
+articoli 4 e 5 dell’ordinanza del 25 maggio 201119 concernente l’eliminazione dei
 sottoprodotti di origine animale (OESA)
 Tetrabenazinum* e suoi sali
 Tetrabromosalicilanilidi
@@ -8223,17 +8212,17 @@ Thevetia neriifolia Juss., glicoside
 61.
 280.
 318.
-17
 18
+19
+
+108
 
 Ai sensi dell’O del 22 giu. 1994 sulla radioprotezione (RS 814.501).
 RS 916.441.22
 
-107
+Cosmetici. O del DFI
 
 817.023.31
-
-Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -8320,11 +8309,11 @@ Uragoga ipecacuanha Baill. e specie vicine, radici e loro preparati
 1286.
 215.
 
-108
-
-Cosmetici
+109
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
 
 N.
 
@@ -8341,7 +8330,7 @@ Sostanza
 1335.
 
 Urginea scilla Stern e suoi preparati
-Vaccini, tossine o sieri riportati nell’allegato della direttiva 75/319/CEE19
+Vaccini, tossine o sieri riportati nell’allegato della direttiva 75/319/CEE20
 Valnoctamidum*
 Veratrina e suoi sali
 Veratrum Ssp. e suoi preparati
@@ -8361,21 +8350,21 @@ Zoxazolaminum*
 337.
 391.
 24.
-*
 
-Nel presente allegato è apposto un asterisco accanto alle denominazioni conformi
-al «Computer printout 1975, International Nonproprietary Names (INN) for pharmaceutical products, List 1–33 of proposed INN», pubblicato dall’Organizzazione
-mondiale della sanità, Ginevra, agosto 1975.
+* Nel presente all. è apposto un asterisco accanto alle denominazioni conformi
+al «Computer printout 1975, International Nonproprietary Names (INN) for pharmaceutical
+products, List 1–33 of proposed INN», pubblicato dall’Organizzazione mondiale della
+sanità, Ginevra, agosto 1975.
 
-19
+20
+
+110
 
 Seconda direttiva 75/319/CEE del Consiglio, del 20 mag. 1975, concernente il ravvicinamento delle disposizioni legislative, regolamentari ed amministrative relative alle specialità medicinali, nella versione secondo GU L 147 del 9.6.1975, pag. 13.
 
-109
-
 817.023.31
 
-Derrate alimentari e oggetti d’uso
+Cosmetici. O del DFI
 
 Allegato 5
 (art. 3 cpv. 1 lett. e)
@@ -8383,11 +8372,12 @@ Allegato 5
 Pittogramma per l’indicazione della conservabilità
 dei cosmetici dopo l’apertura
 
-110
-
-Cosmetici
+111
 
 817.023.31
+
+Derrate alimentari e oggetti d’uso
+
 Allegato 6
 (art. 3 cpv. 3)
 
@@ -8395,10 +8385,4 @@ Pittogramma per l’indicazione della composizione
 o delle avvertenze riportate sul foglietto illustrativo
 o in un altro luogo accessibile ai consumatori
 
-111
-
-817.023.31
-
 112
-
-Derrate alimentari e oggetti d’uso
