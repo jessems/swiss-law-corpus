@@ -3,140 +3,119 @@ jurisdiction: "FR"
 number: "114.22.1"
 title: "Ausführungsgesetz zum Bundesgesetz über die Ausländerinnen und Ausländer"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/26140/fr"
+version: "2015-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/114.22.1/versions/4972/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5725"
-format: "pdf"
+format: "lexwork"
 ---
 
 114.22.1
-Loi
-du 13 novembre 2007
 
-d’application de la loi fédérale sur les étrangers (LALEtr)
+Loi d'application de la loi fédérale sur les étrangers
+
+(LALEtr)
+
+du 13.11.2007 (version entrée en vigueur le 01.07.2015)
 
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr) ;
-Vu le message du Conseil d’Etat du 10 septembre 2007 ;
+
+Vu la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr);
+
+Vu le message du Conseil d'Etat du 10 septembre 2007;
+
 Sur la proposition de cette autorité,
 
-Décrète :
-Art. 1
-Objet
-1 La présente loi désigne les autorités compétentes en matière de droit des
-étrangers et fixe des règles de procédure applicables aux mesures de
-contrainte.
-2 Les dispositions relatives à l’intégration des étrangers font l’objet d’une
-loi spéciale.
-Art. 2
+Décrète:
 
-Droit complémentaire
+###### Art. 1 Objet
 
-1 Le Conseil d’Etat édicte les dispositions nécessaires à l’application de la
+<sup>1</sup> La présente loi désigne les autorités compétentes en matière de droit des étrangers et fixe des règles de procédure applicables aux mesures de contrainte.
 
-loi fédérale sur les étrangers et de ses ordonnances d’exécution.
-2 Il détermine le lieu et le régime de détention pour l’exécution des mesures
+<sup>2</sup> Les dispositions relatives à l'intégration des étrangers font l'objet d'une loi spéciale.
 
-de contrainte ; les conventions intercantonales à ce sujet sont réservées.
-3 Il fixe le tarif des taxes et émoluments cantonaux.
-4 Il peut créer un bureau cantonal d’aide au retour et à la réintégration.
+###### Art. 2 Droit complémentaire
 
-Art. 3
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la loi fédérale sur les étrangers et de ses ordonnances d'exécution.
 
-Autorités compétentes
+<sup>2</sup> Il détermine le lieu et le régime de détention pour l'exécution des mesures de contrainte; les conventions intercantonales à ce sujet sont réservées.
 
-1 La Direction chargée de la police des étrangers et de la main-d’œuvre
+<sup>3</sup> Il fixe le tarif des taxes et émoluments cantonaux.
 
-étrangère 1) (ci-après : la Direction) dispose, pour l’accomplissement de ses
-tâches, d’un service spécialisé 2 (ci-après : le Service).
-2 Le Service exerce, sous l’autorité de la Direction, toutes les compétences
-prévues par la législation fédérale en la matière.
+<sup>4</sup> Il peut créer un bureau cantonal d'aide au retour et à la réintégration.
 
-1
+###### Art. 3 Autorités compétentes
 
-114.22.1
+<sup>1</sup> La Direction chargée de la police des étrangers et de la main-d'œuvre étrangère[^1] (ci-après: la Direction) dispose, pour l'accomplissement de ses tâches, d'un service spécialisé[^2] (ci-après: le Service).
 
-Etrangers – L
+<sup>2</sup> Le Service exerce, sous l'autorité de la Direction, toutes les compétences prévues par la législation fédérale en la matière.
 
-3 Sont réservées les tâches et compétences spéciales attribuées à d’autres
+<sup>3</sup> Sont réservées les tâches et compétences spéciales attribuées à d'autres organes, en particulier dans les domaines de l'intégration des migrants, de l'aide au retour et à la réintégration et des mesures de contrainte.
 
-organes, en particulier dans les domaines de l’intégration des migrants, de
-l’aide au retour et à la réintégration et des mesures de contrainte.
-1) Actuellement : Direction de la sécurité et de la justice.
-2) Actuellement : Service de la population et des migrants.
+###### Art. 4 Mesures de contrainte – Autorité compétente
 
-Art. 4
+<sup>1</sup> Dans le domaine des mesures de contrainte, le Tribunal des mesures de contrainte est compétent pour:
 
-Mesures de contrainte
-a) Autorité compétente
-1 Dans le domaine des mesures de contrainte, le Tribunal des mesures de
-contrainte est compétent pour :
-a) examiner la légalité et l’adéquation de la détention ;
-b) examiner, a posteriori, la légalité de la rétention ;
-c) consentir à la prolongation de la détention en vue du renvoi ou de
-l’expulsion ou de la détention pour insoumission ;
-d) traiter les demandes de levée de détention ;
-e) traiter les recours dirigés contre l’interdiction de quitter un territoire
-assigné et l’interdiction de pénétrer dans une région déterminée ;
-f) ordonner la perquisition d’un appartement ou d’autres locaux.
-2 La décision du Tribunal des mesures de contrainte n’est pas susceptible de
-recours sur le plan cantonal.
-Art. 5
-b) Droit applicable
-Sous réserve du droit fédéral, les règles du code de procédure et de
-juridiction administrative sont applicables aux procédures concernant
-l’application des mesures de contrainte en matière de droit des étrangers.
-2 Toutefois, un ou une défenseur-e est désigné-e sans délai à la personne
-détenue indigente qui en fait la demande. En outre, un ou une défenseur-e
-est d’office désigné-e après trente jours de détention si la personne détenue
-ne s’est pas constitué de défenseur-e.
-1
+- a) examiner la légalité et l'adéquation de la détention;
+- b) examiner, a posteriori , la légalité de la rétention;
+- c) consentir à la prolongation de la détention en vue du renvoi ou de l'expulsion ou de la détention pour insoumission;
+- d) traiter les demandes de levée de détention;
+- e) traiter les recours dirigés contre l'interdiction de quitter un territoire assigné et l'interdiction de pénétrer dans une région déterminée;
+- f) ordonner la perquisition d'un appartement ou d'autres locaux.
 
-Art. 6
+<sup>2</sup> …
 
-c) Droits des personnes détenues
+###### Art. 5 Mesures de contrainte – Droit applicable
 
-Les droits des personnes détenues en application des mesures de contrainte
-en matière de droit des étrangers ne sont limités que dans la mesure exigée
-par le but de la détention et la bonne marche de l’établissement.
+<sup>1</sup> Sous réserve du droit fédéral, les règles du code de procédure et de juridiction administrative sont applicables aux procédures concernant l'application des mesures de contrainte en matière de droit des étrangers.
 
-2
+<sup>2</sup> Toutefois, un ou une défenseur-e est désigné-e sans délai à la personne détenue indigente qui en fait la demande. En outre, un ou une défenseur-e est d'office désigné-e après trente jours de détention si la personne détenue ne s'est pas constitué de défenseur-e.
 
-114.22.1
+###### Art. 6 Mesures de contrainte – Droits des personnes détenues
 
-Etrangers – L
+<sup>1</sup> Les droits des personnes détenues en application des mesures de contrainte en matière de droit des étrangers ne sont limités que dans la mesure exigée par le but de la détention et la bonne marche de l'établissement.
 
-Art. 7
+###### Art. 7 Procédure – En général
 
-Procédure
-a) En général
-1 Les décisions prises en application de la présente loi sont sujettes à
-recours, conformément au code de procédure et de juridiction
-administrative, sous réserve de l'article 4 al. 2.
-2 Toutefois, les décisions prises par le Service sont sujettes à recours
-directement auprès du Tribunal cantonal.
-Art. 8
+<sup>1</sup> Les décisions prises en application de la présente loi sont sujettes à recours, conformément au code de procédure et de juridiction administrative.
 
-b) Infractions pénales
+<sup>2</sup> Toutefois, les décisions prises par le Service sont sujettes à recours directement auprès du Tribunal cantonal.
 
-La poursuite et le jugement des infractions ont lieu conformément à la loi
-sur la justice.
-Art. 9
+###### Art. 8 Procédure – Infractions pénales
 
-Abrogation
+<sup>1</sup> La poursuite et le jugement des infractions ont lieu conformément à la loi sur la justice.
 
-La loi du 17 novembre 1933 d’application de la loi fédérale du 26 mars
-1931 sur le séjour et l’établissement des étrangers (RSF 114.22.1) est
-abrogée.
-Art. 10
+###### Art. 9 Abrogation
 
-Entrée en vigueur et referendum
+<sup>1</sup> La loi du 17 novembre 1933 d'application de la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers (RSF 114.22.1) est abrogée.
 
-1 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi. 1)
-2
+###### Art. 10 Entrée en vigueur et referendum
 
-La présente loi est soumise au referendum législatif. Elle n’est pas
-soumise au referendum financier.
-1) Date d’entrée en vigueur : 1er janvier 2008 (ACE 8.1.2008).
+<sup>1</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^3]
 
-3
+<sup>2</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
+
+2007_106
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 13.11.2007 | Acte | acte de base | 01.01.2008 | 2007_106 |
+| 31.05.2010 | Art. 8 | modifié | 01.01.2011 | 2010_066 |
+| 20.12.2010 | Art. 4 | modifié | 01.01.2011 | 2010_164 |
+| 19.12.2014 | Art. 4 | modifié | 01.07.2015 | 2014_103 |
+| 19.12.2014 | Art. 7 | modifié | 01.07.2015 | 2014_103 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 13.11.2007 | 01.01.2008 | 2007_106 |
+| Art. 4 | modifié | 20.12.2010 | 01.01.2011 | 2010_164 |
+| Art. 4 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 7 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 8 | modifié | 31.05.2010 | 01.01.2011 | 2010_066 |
+
+[^1]: Actuellement: Direction de la sécurité et de la justice.
+[^2]: Actuellement: Service de la population et des migrants.
+[^3]: Date d'entrée en vigueur: 1<sup>er</sup> janvier 2008 (ACE 08.01.2008).
