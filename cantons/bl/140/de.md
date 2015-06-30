@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140/versions/1112/show_as_json"
+version: "2015-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140/versions/1113/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3204"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Verwaltungsorganisationsgesetz)
 
-Vom 06.06.1983 (Stand 01.01.2015)
+Vom 06.06.1983 (Stand 01.07.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -190,7 +190,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>2</sup> Der Zeitpunkt des Inkrafttretens soll in der Regel nicht früher als 8 Tage nach der Veröffentlichung angesetzt werden.
 
-# 2 Die Landeskanzlei und weitere Stabsstellen des Regierungsrates
+# 2 Landeskanzlei, der Rechtsdienst von Regierungsrat und Landrat und weitere Stabstellen des Regierungsrates \*
 
 ## 2.1 Die Landeskanzlei
 
@@ -200,7 +200,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 27 Leitung
 
-<sup>1</sup> Die Landeskanzlei wird vom Landschreiber geleitet. Sein Stellvertreter ist der 2. Landschreiber.
+<sup>1</sup> Die Landeskanzlei wird vom Landschreiber bzw. von der Landschreiberin geleitet. Sein Stellvertreter bzw. seine Stellvertreterin ist der 2. Landschreiber bzw. die 2. Landschreiberin. \*
+
+## 2.1<sup>bis</sup> Rechtsdienst von Regierungsrat und Landrat \*
+
+###### § 27a \* Aufgaben
+
+<sup>1</sup> Der Rechtsdienst von Regierungsrat und Landrat ist die Stabstelle des Regierungsrates und des Landrats in rechtlichen Belangen.
+
+<sup>2</sup> Regierungsrat und Landrat legen für ihre Bereiche die Aufgaben fest.
 
 ## 2.2 Weitere Stabsstellen des Regierungsrates
 
@@ -319,6 +327,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 47 \* …
 
+# 4<sup>bis</sup> Beteiligungen \*
+
+###### § 47a \* Beteiligungen
+
+<sup>1</sup> Der Regierungsrat legt die Eigentümerziele für folgende Beteiligungen fest:
+
+- a. Öffentlich-rechtliche Körperschaften und Anstalten;
+- b. privatrechtliche Institutionen, sofern sie vom Kanton kapital- und stimmenmässig beherrscht werden oder für den Kanton von grosser strategischer Bedeutung sind.
+
 # 5 Schlussbestimmungen
 
 ###### § 48 Verordnungskompetenz
@@ -379,7 +396,7 @@ GS 28.436
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/810)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/812)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -410,6 +427,13 @@ GS 28.436
 | 13.02.2014 | 01.01.2015 | § 35 | Titel geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | § 35 Abs. 1 | geändert | GS 2014.067 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.067 |
+| 10.04.2014 | 01.07.2015 | Titel 2 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27 Abs. 1 | geändert | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | Titel 2.1<sup>bis</sup> | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 27a | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | Titel 4<sup>bis</sup> | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | § 47a | eingefügt | GS 2014.099 |
+| 10.04.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2014.099 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -419,6 +443,10 @@ GS 28.436
 | § 7a | 12.06.1995 | 01.01.1996 | eingefügt | GS 32.285 |
 | § 16 Abs. 3 | 10.02.2011 | 01.01.2013 | aufgehoben | wg. GS 37.1165 |
 | § 23 Abs. 3 | 21.11.1994 | 01.07.1995 | eingefügt | GS 32.75 |
+| Titel 2 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| § 27 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.099 |
+| Titel 2.1<sup>bis</sup> | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| § 27a | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
 | § 31 | 25.09.2008 | 01.01.2009 | totalrevidiert | GS 36.874 |
 | § 31a | 25.09.2008 | 01.01.2009 | eingefügt | GS 36.874 |
 | § 32 | 25.09.2008 | 01.01.2009 | totalrevidiert | GS 36.874 |
@@ -438,8 +466,11 @@ GS 28.436
 | § 45 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1080 |
 | § 46 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1080 |
 | § 47 | 22.03.2012 | 01.01.2014 | aufgehoben | GS 37.1080 |
+| Titel 4<sup>bis</sup> | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
+| § 47a | 10.04.2014 | 01.07.2015 | eingefügt | GS 2014.099 |
 | § 49 | 21.11.1995 | 01.07.1995 | aufgehoben | GS 32.75 |
 | Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.067 |
+| Anhang 1 | 10.04.2014 | 01.07.2015 | Inhalt geändert | GS 2014.099 |
 
 [^1]: In der Volksabstimmung vom 4. Dezember 1983 angenommen.
 [^2]: GS 21.303
