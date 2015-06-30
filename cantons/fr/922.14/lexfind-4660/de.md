@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Reglement über die Ausübung der Jagd"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/20258/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/20259/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4660"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Reglement
 vom 20. Juni 2000
 
 über die Ausübung der Jagd (JaAusR)
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Bundesgesetz vom 20. Juni 1986 über die Jagd und den
 Schutz wildlebender Säugetiere und Vögel sowie die dazugehörige
@@ -33,27 +34,23 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-
 Zweck und Geltungsbereich (Art. 24 JaG)
-
 1 Die Bestimmungen dieses Reglementes regeln die Ausübung der Jagd in
-
 Ausführung der Bestimmungen des Bundes und des Kantons.
-gelten für die Inhaber von Jagdpatenten und, sinngemäss, für die
+2 Sie gelten für die Inhaber von Jagdpatenten und, sinngemäss, für die
 Inhaber der Bewilligungen nach Artikel 21 Abs. 2 JaG.
-
-2 Sie
-
 Art. 2
+
 Rechte der Patentinhaber (Art. 21 JaG)
+
 Ein besonderer Beschluss regelt im Einzelnen, welche Tierarten die Inhaber
 des Grundpatents und von Spezialpatenten jagen dürfen, und legt
 
 1
 
-922.14
-
 Ausübung der Jagd – R
+
+922.14
 
 gegebenenfalls die Gegenden, Sektoren und Orte fest, wo gejagt werden
 darf.
@@ -63,7 +60,6 @@ Art. 3
 
 Zeitliche Beschränkungen (Art. 24 JaG)
 a) Tage, an denen die Jagd verboten ist
-
 Die Jagd ist verboten:
 a) am Sonntag;
 b) an Neujahr (1. Januar), an Allerheiligen (1. November), an Mariä
@@ -73,8 +69,12 @@ Oktober für die Jagd im Flachland sowie an den Freitagen in den
 Monaten November, Dezember, Januar und Februar;
 d) ausserhalb der verschiedenen Jagdsaisons.
 Art. 4
+
 b) Jagdzeiten
-1 Bei genügender Sicht ist die Schussabgabe innerhalb folgender
+
+1
+
+Bei genügender Sicht ist die Schussabgabe innerhalb folgender
 Tageszeiten gestattet:
 – im September:
 von 6.30 Uhr bis 20.00 Uhr (Sommerzeit)
@@ -82,48 +82,24 @@ von 5.30 Uhr bis 19.00 Uhr (Winterzeit)
 – im Oktober:
 von 7.00 Uhr bis 19.30 Uhr (Sommerzeit)
 von 6.00 Uhr bis 18.30 Uhr (Winterzeit)
-–
-
-im November:
-
+– im November:
 von 7.00 Uhr bis 18.30 Uhr
-
-–
-
-im Dezember:
-
+– im Dezember:
 von 7.30 Uhr bis 18.00 Uhr
-
-–
-
-im Januar:
-
+– im Januar:
 von 7.30 Uhr bis 18.00 Uhr
-
-–
-
-im Februar:
+– im Februar:
 von 7.00 Uhr bis 18.30 Uhr.
-genügender Sicht ist die Schussabgabe auf die Wildschweine im
+2 Bei genügender Sicht ist die Schussabgabe auf die Wildschweine im
 Flachland innerhalb folgender Tageszeiten gestattet:
-
-2 Bei
-
-–
-–
-–
-
-im September:
-im Oktober:
-
+– im September:
 von 6.30 Uhr bis 20.30 Uhr (Sommerzeit)
+– im Oktober:
 von 7.00 Uhr bis 20.00 Uhr (Sommerzeit)
 von 6.00 Uhr bis 19.00 Uhr (Winterzeit)
-in den übrigen Monaten: innerhalb der Tageszeiten nach Absatz 1
+– in den übrigen Monaten: innerhalb der Tageszeiten nach Absatz 1
 dieses Artikels.
-
 3 ...
-
 2
 
 Ausübung der Jagd – R
@@ -133,9 +109,10 @@ Ausübung der Jagd – R
 4 Ausserhalb der in diesem Artikel aufgeführten Zeiten müssen die Waffen
 
 entladen sein.
-
 Art. 5
+
 c) Tragen von Waffen ausserhalb der Jagdsaison
+
 Es ist gestattet, sich mit ungeladener Waffe am Vortag der Jagderöffnung
 sowie an den Sonntagen während der Jagdsaison auf den üblichen Wegen
 ins Gebirge zu begeben.
@@ -143,9 +120,7 @@ Art. 6
 
 Örtliche Einschränkungen
 a) Allgemeines
-
 1 Jegliches Jagen und Schiessen ist verboten:
-
 a) in den Schutzgebieten nach dem Beschluss über die Wildschutzgebiete,
 ausser mit Ausnahmebewilligung;
 b) in den Sektoren, die durch einen besonderen Beschluss vorübergehend
@@ -170,7 +145,9 @@ weniger als 200 m von Häfen und Schiffslandestegen, die eine
 3 Die Jagd auf Wasservögel vom Ufer aus und auf gefrorenen Seen und
 Weihern ist verboten, sobald mehr als die Hälfte der Fläche gefroren ist.
 Art. 7
+
 b) Durchquerung von Gebieten, in denen die Jagd verboten ist
+
 Bei der Jagdausübung dürfen die Personen, die sich aktiv an der Jagd
 beteiligen, die in Artikel 6 Abs. 1 Bst. a, b und c dieses Reglements
 3
@@ -188,10 +165,8 @@ Art. 8
 
 c) Einsammeln von erlegten Tieren und Nachsuche von
 verletzten Tieren
-
 1 Rechtmässig erlegte Tiere dürfen überall eingesammelt werden.
 2 Wer ein verletztes Tier sucht, das in ein Gebiet geflüchtet ist, wo nicht
-
 gejagt werden darf, muss ihm nachfolgen, darf aber keine andere Waffe als
 die Schusswaffe nach Artikel 23 dieses Reglements mitführen, um ihm den
 Fangschuss zu geben.
@@ -199,10 +174,10 @@ Fangschuss zu geben.
 betritt, die Zustimmung des betroffenen Wildhüter-Fischereiaufsehers
 einholen.
 Art. 9
+…
 
 Jagd im Gebirge und im Flachland
 
-…
 Art. 10
 
 Schussdistanz
@@ -212,7 +187,9 @@ a) 35 m für den Schrot- und Kugelschuss mit glattem Lauf;
 b) 200 m für den Kugelschuss (ausser für das Murmeltier);
 c) 100 m für den Abschuss des Murmeltiers.
 Art. 11
+
 Waffenproben
+
 Jagdwaffen dürfen nur auf den vom eidgenössischen Schiessoffizier
 anerkannten Schiessplätzen und unter Vorbehalt der Zustimmung der
 Verantwortlichen dieser Plätze und der Grundeigentümer erprobt werden.
@@ -232,6 +209,8 @@ Ausübung der Jagd – R
 
 922.14
 
+2
+
 Die für den Transport von Jägern und erlegten Tieren verwendeten
 Fahrzeuge müssen ausserhalb des Waldes und von Schilfbeständen, gut
 sichtbar und in unmittelbarer Nähe von Strassen oder Wegen oder auf
@@ -239,11 +218,11 @@ Parkplätzen beim Eingang der Wälder parkiert werden.
 3 Die Vorschriften über den Verkehr und die Strassensignalisation und die
 Bestimmungen der Waldgesetzgebung in Bezug auf den Fahrzeugverkehr
 bleiben vorbehalten.
-2
-
 Art. 13
 
 b) Verkehr im Gebirge
+
+1
 
 Im Gebirge und in den angrenzenden Regionen werden die Strassen und
 Wege, auf denen Fahrzeuge mit Jägern oder erlegten Tieren verkehren
@@ -255,8 +234,6 @@ Fahrzeug auf Strassen oder Wegen transportiert werden, die nicht in der
 Verordnung der Direktion aufgeführt sind.
 3 Der Wildhüter-Fischereiaufseher kann bei besonderen Umständen eine
 Bewilligung gemäss Absatz 2 für eine erlegte Gämse erteilen.
-1
-
 Art. 14
 
 c) Verfolgung und Schiessen von einem Motorfahrzeug aus
@@ -266,7 +243,6 @@ c) Verfolgung und Schiessen von einem Motorfahrzeug aus
 folgen und von diesem aus zu schiessen.
 2 Bei der Schussabgabe darf weder der Schütze noch seine Waffe das
 Fahrzeug berühren.
-
 Art. 15
 d) Luftfahrzeuge
 Die Verwendung von Luftfahrzeugen für die Fahrt ins Jagdgebiet und
@@ -278,11 +254,8 @@ e) Luftseilbahnen
 
 Das Schiessen von einer Luftseilbahn aus ist verboten.
 Art. 17
-
 f) Wasserfahrzeuge
-
 1 Nur die Inhaber der Patente E, F und G dürfen ein Wasserfahrzeug (Boot,
-
 Floss oder anderes schwimmendes Gerät) verwenden, um zu jagen und zu
 schiessen.
 2 Es darf nur ein Wasserfahrzeug ohne Motor oder mit einem Motor, dessen
@@ -327,14 +300,12 @@ i) das Ausgraben von Tieren, mit Ausnahme für die Nachsuche der
 Hunde; das Ausgraben darf aber nur mit Zustimmung des
 Grundeigentümers oder des Bewirtschafters erfolgen.
 2 Die Verwendung von Funkgeräten ist zur Ausübung der Jagd verboten.
-
-Die Verwendung von künstlichen Lichtquellen, Nachtsichtgeräten,
+3 Die Verwendung von künstlichen Lichtquellen, Nachtsichtgeräten,
 Tonwiedergabegeräten oder anderen elektronischen Hilfsmitteln mit dem
 Ziel, wildlebende Tiere in der Nacht aufzuspüren oder nach Wildspuren zu
 suchen, ist verboten.
 4 Die Bestimmungen über die verbotenen Hilfsmittel und die für die Jagd
 verbotenen Hilfsmittel der Bundesverordnung bleiben vorbehalten.
-3
 
 6
 
@@ -384,22 +355,22 @@ mm (Kaliber 12) und mindestens 15,7 mm (Kaliber 20) verwendet werden.
 2 Die Verwendung von Schrotkörnern mit mehr als 4,5 mm Durchmesser ist
 
 verboten.
-Für die Jagd auf Wasservögel ist die Verwendung von Bleischrot
+3 Für die Jagd auf Wasservögel ist die Verwendung von Bleischrot
 verboten. Die Verwendung von vernickeltem Bleischrot ist jedoch gestattet.
 4 Für den Abschuss des Wildschweins, des Hirschs, der Gämse, des
 Steinwilds und des Murmeltiers ist die Verwendung von Schrot verboten.
-3
-
 7
 
-922.14
-
 Ausübung der Jagd – R
+
+922.14
 
 5 Für den Abschuss aller Arten, die weder in Absatz 4 noch in Artikel 22
 
 dieses Reglements aufgeführt sind, darf nur Schrot verwendet werden.
+
 6 Die Verwendung von Flintenlaufgeschossen ist nur für den Abschuss des
+
 Wildschweins gestattet.
 Art. 22
 
@@ -420,21 +391,10 @@ diesem Zweck verwendet werden.
 Art. 24
 d) Sicherheit
 1 Alle
-für die Jagd verwendeten
+für die Jagd verwendeten Waffen müssen mit einem
 Sicherheitsdispositiv versehen sein.
-
-Waffen
-
-müssen
-
-mit
-
-einem
-
 2 Ausserhalb der Jagdhandlung muss jede Waffe entladen sein.
-3 Während
-
-der Jagdsaison, einschliesslich der Tage, an denen die Jagd
+3 Während der Jagdsaison, einschliesslich der Tage, an denen die Jagd
 verboten ist, muss jede in einem Fahrzeug transportierte Waffe entladen
 und in einem geschlossenen Futteral hinten im Wagen mitgeführt werden.
 Gemäss der Gesetzgebung des Bundes über die Waffen müssen Waffen und
@@ -465,21 +425,24 @@ Hunde jagen lassen.
 2 Während der Jagdsaison müssen sie Inhaber eines Jagdpatentes sein, das
 zum gegebenen Zeitpunkt und an dem Ort, wo sie sich befinden, gültig ist.
 3…
-
 Art. 27
+
 c) Impfung
+
 Die auf der Jagd eingesetzten Hunde sind gemäss der einschlägigen
 Gesetzgebung zu impfen.
 Art. 28
+
 d) Verwendung und Verbote
+
 1 Wer die Bedingungen nach Artikel 26 Abs. 1 und 2 dieses Reglements
+
 erfüllt, kann an allen Tagen, an denen die Jagd erlaubt ist, und innerhalb
 der Jagdzeiten Hunde jagen lassen.
 2 Wer die Bedingungen nach Artikel 26 dieses Reglements erfüllt, kann ab
 dem 1. September, ausser an Dienstagen und Freitagen, Hunde jagen
 lassen.
 3 Es ist jedoch verboten, Hunde jagen zu lassen:
-
 a) an Orten, wo die Jagd verboten ist;
 b) im Gebirge, ausgenommen innerhalb von Gebäuden während der
 Winterjagd;
@@ -514,8 +477,11 @@ geführt werden, mit Ausnahme für die Nachsuche eines Tiers.
 Bestimmungen dieses Reglements über die Transportmittel, die
 Kommunikationsmittel und die Waffen zum Fangschuss vorsehen.
 Art. 30
+
 f) Verwendung von Jagdhunden
+
 1 Die Inhaber des Grundpatents dürfen vom 1. September bis 31. Oktober
+
 im Flachland alle Hunde verwenden, die zu den Gruppen nach Artikel 25
 dieses Reglements gehören.
 2 Die Inhaber des Grundpatents dürfen vom 1. November bis zum 15.
@@ -539,11 +505,14 @@ von einem Boot aus gejagt.
 3 In den in diesem Artikel vorgesehenen Fällen können zwei Jäger
 denselben Hund verwenden, wenn sie nicht mehr als 100 m voneinander
 entfernt sind.
-
 Art. 33
+
 i) Nachsuche der Hunde
+
 1 Jagdhunde, die Tieren in ein mit einem Jagdverbot belegtes Gebiet oder
+
 ins Gebirge nachfolgen, müssen unverzüglich eingefangen werden.
+
 2 Wer diese Hunde sucht, darf keine Waffe tragen.
 
 4. KAPITEL
@@ -570,10 +539,12 @@ aufgefunden werden, so muss der Wildhüter-Fischereiaufseher der Gegend
 am gleichen Tag benachrichtigt werden. Dies gilt auch, wenn die
 Nachsuche an einem Tag, an dem die Jagd verboten ist, oder ausserhalb der
 Jagdzeiten erfolgt.
-
 Art. 35
+
 Erlegte Tiere, Eingeweide, Verstümmelung (Art. 29 JaG)
+
 1 Die erlegten Tiere müssen mitgenommen werden; es ist verboten, sie im
+
 Gelände liegen zu lassen.
 2 Die Eingeweide, die nicht in eine Sammelstelle für tierische Abfälle
 gebracht werden können, dürfen nicht in einer Entfernung von weniger als
@@ -587,10 +558,15 @@ Milchdrüsen von Gämsen und Rehen im Jagdgebiet und diejenigen von
 Hirschen und Wildschweinen vor der Vorführung bei den Kontrollorganen
 zu entfernen.
 Art. 36
+
 Kontrollmarken (Art. 30 JaG)
+
 1 Hirsche, Gämsen und Rehe müssen unmittelbar nach dem Abschuss an
+
 Ort und Stelle mit der entsprechenden Kontrollmarke versehen werden.
+
 2 Die Kontrollmarke muss bei den Säugetieren am Sprunggelenk und bei
+
 den Vögeln am Hals so befestigt werden, dass sie nicht mehr geöffnet
 werden kann. Vorher sind bei den Kontrollmarken des Typs «Armband»
 die Marken des Erlegungsmonats und -tags abzuschneiden.
@@ -615,9 +591,7 @@ Ausübung der Jagd – R
 spätestens vor dem Versand oder der Abgabe des Formulars an den
 Wildhüter-Fischereiaufseher eingesetzt werden muss.
 2…
-3 Das Kontrollformular für die Gämse und das Reh muss dem Wildhüter-
-
-Fischereiaufseher des Wildsektors, in dem das Tier erlegt wurde, übergeben
+3 Das Kontrollformular für die Gämse und das Reh muss dem WildhüterFischereiaufseher des Wildsektors, in dem das Tier erlegt wurde, übergeben
 oder per A-Post zugestellt werden. Das Formular muss innerhalb von 72
 Stunden nach dem Abschuss im Gebirge und innerhalb von 48 Stunden
 nach dem Abschuss im Flachland übergeben oder auf der Post abgegeben
@@ -633,10 +607,15 @@ verschiebt, die Tierart sowie den Abschusstag und den Ort oder den
 Wildsektor, in dem das Tier erlegt wurde, in seinem Kontroll- und
 Statistikheft unauslöschlich eintragen.
 Art. 39
+
 Abschuss für einen anderen Jäger (Art. 30 JaG)
+
 1 Der Abschuss von Tieren für einen anderen Jäger und die Übertragung der
+
 Kontrollmarken und -formulare sind verboten.
+
 2 Im Gebirge ist der Abschuss von Hirschen, im Flachland der Abschuss
+
 von Rehen und Hirschen, für einen anderen Jäger sowie die Übertragung
 der entsprechenden Kontrollmarken und -formulare jedoch unter den
 folgenden Bedingungen gestattet:
@@ -715,11 +694,14 @@ beschlagnahmt.
 
 Ausübung der Jagd – R
 
+Art. 43
+
 922.14
 
-Art. 43
 Markierte Tiere (Art. 29 JaG)
+
 1 Ein Jäger, der ein mit einer besonderen Marke (Ohrmarke, Ring usw.)
+
 versehenes Tier erlegt, muss diese dem Amt oder einem
 Wildhüter-Fischereiaufseher übergeben.
 2 Tiere, die mit einem Sender oder Ortungsgerät versehen sind, dürfen nicht
@@ -752,12 +734,14 @@ die Ausübung der Jagd festgesetzt wird.
 
 14
 
-922.14
-
 Ausübung der Jagd – R
 
 Art. 45
+
+922.14
+
 Beschlagnahmung des Patentes (Art. 20 JaG)
+
 Bei Verstössen gegen Artikel 36, 37 Abs. 1 und 3, 38 und 39 dieses
 Reglements wird das Patent gemäss den Bestimmungen von Artikel 20
 Abs. 3 und 4 des Gesetzes beschlagnahmt.
@@ -768,27 +752,134 @@ Fahrlässigkeit
 Bei nicht schwerwiegender Fahrlässigkeit kann auf die von Artikel 44 und
 45 dieses Reglements vorgesehene Beschlagnahmung des Tieres und des
 Patentes verzichtet werden.
+Art. 46a Ordnungsbussen (Art. 54a JaG)
+Widerhandlungen gegen die Bestimmungen der Artikel 10–12, 18–21, 24,
+28 und 34–38 dieses Reglements werden mit einer Ordnungsbusse im Sinne
+von Artikel 54a JaG bestraft.
+Art. 46b
+
+Pauschalbetrag der Ordnungsbussen
+
+Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
+Pauschalbetrag
+Fr.
+
+Nr.
+
+Widerhandlungen
+
+FR 201
+
+Schussdistanzen
+(Art. 29 Abs. 2 JaG / Art. 10 JaAusR)
+
+250.–
+
+FR 202
+
+Waffenproben
+(Art. 10 Abs. 1 JaG / Art. 11 JaAusR)
+
+300.–
+
+FR 203
+
+Transportmittel
+(Art. 24 JaG / Art. 12 JaAusR)
+
+150.–
+
+FR 204
+
+Verbotene Jagdarten und Hilfsmittel
+(Art. 24 JaG / Art. 18 JaAusR)
+
+300.–
+
+FR 205
+
+Patronen und Abschuss
+(Art. 24 und 29 JaG / Art. 21 JaAusR)
+
+250.–
+
+FR 206
+
+Sicherheit
+(Art. 24 und 29 JaG / Art. 24 JaAusR)
+
+300.–
+
+FR 207
+
+Einsatz und Verbot des Einsatzes von
+Hunden
+(Art. 27 JaG / Art. 28 JaAusR)
+
+100.–
+
+FR 208
+
+Nachsuche der verletzten Tiere
+(Art. 29 JaG / Art. 34 JaAusR)
+
+200.–
+
+15
+
+Ausübung der Jagd – R
+
 Art. 47
+
+922.14
+Pauschalbetrag
+Fr.
+
+Nr.
+
+Widerhandlungen
+
+FR 209
+
+Erlegte Tiere, Eingeweide, Verstümmelung
+(Art. 29 JaG / Art. 35 JaAusR)
+
+200.–
+
+FR 210
+
+Kontrollmarken
+(Art. 30 JaG / Art. 36 JaAusR)
+
+100.–
+
+FR 211
+
+Kontrollformulare
+(Art. 30 JaG / Art. 37 JaAusR)
+
+50.–
+
+FR 212
+
+Kontrollformular und Statistikheft
+(Art. 30 JaG / Art. 38 JaAusR)
+
+100.–
+
 Übertretungen (Art. 54 JaG)
-Widerhandlungen gegen die Bestimmungen der Artikel 3–43 (mit
-Ausnahme von Artikel 40 Abs. 5) dieses Reglements gelten als
-Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG.
+
+Widerhandlungen gegen die Bestimmungen der Artikel 3–9, 13–17, 19 und
+20, 22 und 23, 25–27, 29–33 und 39–43 (mit Ausnahme von Artikel 40
+Abs. 5) dieses Reglements stellen Übertretungen im Sinne von Artikel 54
+Abs. 1 Bst. b und Abs. 3 JaG dar.
 Art. 48
 Vollzug, Inkrafttreten und Veröffentlichung
 1 Die Direktion der Institutionen und der Land- und Forstwirtschaft wird
 mit dem Vollzug dieses Reglements beauftragt.
 2 Dieses Reglement tritt am 1. August 2000 in Kraft.
-
-Es wird im Amtsblatt veröffentlicht
+3 Es
+wird im Amtsblatt veröffentlicht und in die Amtliche
 Gesetzessammlung aufgenommen.
-3
 
-und
-
-in
-
-die
-
-Amtliche
-
-15
+16
