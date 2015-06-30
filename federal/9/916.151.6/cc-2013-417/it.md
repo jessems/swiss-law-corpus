@@ -4,8 +4,8 @@ sr: "916.151.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/417"
 title: "Ordinanza dell'UFAG del 12 giugno 2013 concernente i cataloghi delle varietà e gli elenchi delle varietà di specie vegetali utilizzate a scopo agricolo (Ordinanza sulle varietà)"
 lang: "it"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20140701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20140701-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/417/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-417-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,12 +14,13 @@ Ordinanza dell’UFAG
 concernente i cataloghi delle varietà e gli elenchi
 delle varietà di specie vegetali utilizzate a scopo agricolo
 (Ordinanza sulle varietà)
-del 12 giugno 2013 (Stato 1° luglio 2014)
+del 12 giugno 2013 (Stato 1° luglio 2015)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 visti gli articoli 4 capoverso 3 e 9 capoverso 3 dell’ordinanza del 7 dicembre 19981
 sul materiale di moltiplicazione,
 ordina:
+
 Art. 1
 
 Cataloghi ed elenchi negli allegati
@@ -39,10 +40,8 @@ Allegato 1 Elenco A
 Allegato 1 Elenco B
 
 b. Varietà di patate i cui tuberi-seme possono essere
-certificati e commercializzati come materiale certificato
-
 Allegato 2
-
+certificati e commercializzati come materiale certificato
 c. Varietà delle specie di piante foraggere le cui sementi
 possono essere certificate e commercializzate come
 materiale certificato
@@ -78,7 +77,7 @@ RS 916.151
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 Catalogo / Elenco
 
@@ -96,16 +95,13 @@ Allegato 8 Elenco A
 Allegato 8 Elenco B
 
 i. Varietà stralciate dal catalogo, ma le cui sementi
-possono essere commercializzate fino alla data indicata
-
 Allegato 9
-
+possono essere commercializzate fino alla data indicata
 j. Responsabili della selezione per la conservazione
 delle varietà delle specie riportate negli allegati 1–6
+Art. 2
 
 Allegato 10
-
-Art. 2
 
 Abrogazione del diritto previgente
 
@@ -140,8 +136,7 @@ Catalogo delle varietà delle specie di cereali
 Elenco A:
 Varietà le cui sementi possono essere prodotte, certificate
 e commercializzate come materiale certificato
-Designazione
-della varietà
+Designazione della varietà
 
 Ammissione
 
@@ -153,11 +148,9 @@ conservazione delle
 varietà
 
 Avena a grano nero, forma primaverile
-Avena a grano giallo, forma primaverile
 Avena a grano bianco, forma primaverile
 
 134
-79
 156
 
 Forma autunnale, 6 ranghi
@@ -178,11 +171,9 @@ Forma autunnale
 
 1. Avena/Avena sativa L.
 Ebène
-Expander
 President
 
 1990
-1995
 2003
 
 2. Orzo/Hordeum vulgare L.
@@ -223,6 +214,8 @@ Carasso
 Caroti
 Casana
 Cassia
+Cervino
+Chaumont
 4
 
 1983
@@ -244,6 +237,8 @@ Cassia
 2010
 2006
 2007
+2011
+2012
 
 Forma primaverile
 Forma primaverile
@@ -260,6 +255,8 @@ Forma autunnale
 Forma primaverile
 Forma autunnale
 Forma primaverile
+Forma primaverile
+Forma autunnale
 Forma primaverile
 Forma autunnale
 Forma primaverile
@@ -284,18 +281,19 @@ Forma autunnale
 266
 41
 56
+41
+41
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 6 giu. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1601).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 2 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1765).
 
 3
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
-Designazione
-della varietà
+Designazione della varietà
 
 Ammissione
 
@@ -306,8 +304,6 @@ selezione per la
 conservazione delle
 varietà
 
-Cervino
-Chaumont
 Chasseral
 CH Camedo
 CH Campala
@@ -319,6 +315,7 @@ CH Rubli
 Ciavena
 Cimetta
 Clivio
+Colmetta
 Corbetta
 Delloro
 Digana
@@ -342,16 +339,19 @@ Mayen
 Moiry
 Molera
 Molinera
-Montaldo
+Montalto
+Montdor
 Muretto
 Muveran
 Nadro
+Nendaz
 Orsino
 Orzival
 Pegassos
 Piotta
 Pizol
 Pizza
+Poesie
 Pollux
 Prosa
 Rigi
@@ -359,11 +359,7 @@ Runal
 Scaletta
 Scaro
 Segor
-Sella
-Sertori
 
-2011
-2012
 2012
 2007
 2008
@@ -375,6 +371,7 @@ Sertori
 2013
 2007
 2007
+2015
 2012
 2007
 2011
@@ -399,15 +396,18 @@ Sertori
 1997
 2010
 2014
+2015
 2007
 2004
 2002
+2014
 1997
 2010
 1998
 2004
 1997
 2013
+2015
 2004
 2011
 2004
@@ -415,20 +415,17 @@ Sertori
 2005
 2006
 2003
-2007
-2009
 
 Forma primaverile
 Forma autunnale
 Forma primaverile
 Forma autunnale
-Forma primaverile
-Forma autunnale
 Forma autunnale
 Forma primaverile
 Forma autunnale
 Forma primaverile
 Forma primaverile
+Forma autunnale
 Forma autunnale
 Forma autunnale
 Forma primaverile
@@ -457,13 +454,6 @@ Forma autunnale
 Forma autunnale
 Forma autunnale
 Forma autunnale
-Forma primaverile
-Forma autunnale
-Forma autunnale
-Forma autunnale
-Forma autunnale
-Forma primaverile
-Forma autunnale
 Forma autunnale
 Forma primaverile
 Forma autunnale
@@ -472,10 +462,16 @@ Forma autunnale
 Forma autunnale
 Forma autunnale
 Forma primaverile
+Forma autunnale
+Forma autunnale
+Forma autunnale
+Forma primaverile
+Forma autunnale
+Forma autunnale
+Forma autunnale
+Forma autunnale
 Forma autunnale
 
-41
-41
 41
 41
 41
@@ -493,10 +489,11 @@ Forma autunnale
 41
 41
 41
+41
 116
 41
 41
-41
+61
 41
 41
 56
@@ -516,18 +513,19 @@ Forma autunnale
 41
 41
 41
+41
+41
 121
 41
 41
 56
 56
+56
 41
 41
 41
 41
 56
-41
-41
 41
 
 4
@@ -536,8 +534,7 @@ Forma autunnale
 
 O sulle varietà
 
-Designazione
-della varietà
+Designazione della varietà
 
 Ammissione
 
@@ -548,6 +545,8 @@ selezione per la
 conservazione delle
 varietà
 
+Sella
+Sertori
 Siala
 Simano
 Soliat
@@ -569,6 +568,8 @@ Vully
 Wiwa
 Zinal
 
+2007
+2009
 2005
 2011
 2010
@@ -590,6 +591,8 @@ Zinal
 2005
 2003
 
+Forma primaverile
+Forma autunnale
 Forma autunnale
 Forma autunnale
 Forma primaverile
@@ -611,6 +614,8 @@ Forma primaverile
 Forma autunnale
 Forma autunnale
 
+41
+41
 41
 41
 41
@@ -719,25 +724,44 @@ Forma primaverile
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 Designazione
 della varietà
 
-Ammissione Tipo di utilizza- Regione di
-zione*
-prova**
+Ammissione Tipo di
+utilizzazione*
+
+Regione
+di prova**
 
 Precocità
 
 Responsabile della
 selezione per la conservazione delle varietà
 
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+N
+
 Semitardiva
 Semiprecoce
-Tardiva
 Semiprecoce
 Semitardiva
+Precoce
+Precoce
 Precoce
 Precoce
 Precoce
@@ -755,7 +779,6 @@ Banguy
 
 1996
 
-Cecilia
 Ceresia
 Delcampo
 Delizia
@@ -765,10 +788,11 @@ Gottardo KWS
 Maeva
 Poya
 Pralinia
+Quattro
 Stuard
+Suvitan
 Tiago
 
-1995
 2011
 2011
 2009
@@ -778,7 +802,9 @@ Tiago
 2006
 2010
 2008
+2015
 2007
+2015
 2009
 
 *
@@ -791,7 +817,6 @@ S:
 
 M.G.
 M.I.
-M.G.
 M.G./M.I.
 M.G.
 M.I.
@@ -802,24 +827,10 @@ M.I.
 M.I.
 M.I.
 M.I.
+M.G.
+M.G.
 M.I.
 
-N
-N
-S
-N
-N
-N
-N
-N
-N
-N
-N
-N
-N
-N
-
-106
 41
 41
 41
@@ -829,7 +840,9 @@ N
 41
 41
 41
+41
 78
+41
 41
 
 ammissione sulla base delle prove d’omologazione come mais da granella
@@ -843,6 +856,8 @@ ma non commercializzate
 Designazione della varietà
 
 Ammissione
+
+Osservazioni
 
 Responsabile della
 selezione per la conservazione delle varietà
@@ -922,7 +937,7 @@ Blaue St. Galler
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 Allegato 35
 (art. 1 lett. c)
@@ -956,15 +971,15 @@ Bromo compresso/Bromus catharticus Vahl
 Bromo d’Alasca/Bromus sitchensis Trin.
 –
 Erba mazzolina/Dactylis glomerata L.
+Beluga
 2008
 Da semitardiva a tardiva
-Beluga
+2005
+Da semitardiva a tardiva
 Foly
-2005
-Da semitardiva a tardiva
-2005
-Da semitardiva a tardiva
 Greenly
+2005
+Da semitardiva a tardiva
 Pizza
 2013
 Da semitardiva a tardiva
@@ -989,15 +1004,12 @@ Belfine
 2005
 Dulcia
 2005
-Molva
-2004
 Otaria
 2009
 
 262
 162
 116
-162
 162
 
 Festuca ovina/Festuca ovina L.
@@ -1009,6 +1021,10 @@ Pardus
 2006
 Pradel
 1998
+Praniza
+2012
+Preval
+1993
 5
 
 8
@@ -1016,9 +1032,11 @@ Pradel
 162
 162
 162
+162
+162
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 6 giu. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1601).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 2 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1765).
 
 916.151.6
 
@@ -1028,12 +1046,8 @@ Designazione della varietà
 
 Ammissione
 
-Praniza
-Preval
 Tetrax
 
-2012
-1993
 2013
 
 Osservazioni
@@ -1041,8 +1055,6 @@ Osservazioni
 Responsabile della
 selezione per la conservazione delle varietà
 
-162
-162
 162
 
 Festuca rossa/Festuca rubra L.
@@ -1066,6 +1078,7 @@ Meribel
 Midas
 Morunga
 Oryx
+Rabiosa
 Rangifer
 Zebra
 Zebu
@@ -1081,6 +1094,7 @@ Zebu
 2011
 2010
 2000
+2015
 2000
 2011
 2000
@@ -1093,6 +1107,7 @@ Zebu
 202
 162
 202
+162
 162
 162
 162
@@ -1199,7 +1214,7 @@ Tardiva
 
 Designazione della varietà
 
-Agricoltura
+Produzione agricola
 
 Ammissione
 
@@ -1233,8 +1248,6 @@ Rusa
 2000
 Sorex
 2011
-Tirna
-2000
 
 162
 162
@@ -1248,7 +1261,6 @@ Tirna
 162
 162
 162
-21
 
 Fleolo/Phleum pratense L.
 2005
@@ -1308,8 +1320,8 @@ Elite II
 1980
 Per 1 unico sfalcio
 Tabor
-2001
 Winner
+2001
 
 10
 
@@ -1401,6 +1413,9 @@ Trifoglio bianco/Trifolium repens L.
 2000
 Grandi foglie
 Apis
+Beaumont
+2015
+Grandi foglie
 Bombus
 2000
 Grandi foglie
@@ -1410,23 +1425,24 @@ Grandi foglie
 Hebe
 2000
 Foglie piccole-medie
-Mundia
+Munida
 2014
 Grandi foglie
+Pepsi
 2009
 Foglie piccole-medie
-Pepsi
 Regal
 1987
 Grandi foglie
 Seminole
 1995
 Grandi foglie
+Vysocan
 2000
 Foglie piccole-medie
-Vysocan
 
 162
+165
 162
 162
 139
@@ -1452,7 +1468,7 @@ Favetta/Vicia faba L.
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 Allegato 46
 (art. 1 lett. d)
@@ -1471,7 +1487,6 @@ conservazione delle
 varietà
 
 1. Canapa/Cannabis sativa
-
 Designazione della varietà
 
 Ammissione
@@ -1490,6 +1505,7 @@ varietà
 2014
 2000
 2013
+2015
 2000
 2014
 2009
@@ -1502,8 +1518,11 @@ varietà
 2014
 2000
 2013
+2015
 2005
 
+41
+41
 41
 41
 41
@@ -1537,6 +1556,7 @@ Ceresia
 Coraline
 Estel
 Falbala
+Galice
 Gallec
 Obélix
 Opaline
@@ -1549,6 +1569,7 @@ Sierra
 Tequila
 Toliman
 Tourmaline
+Toutatis
 Vanessa
 
 3. Colza/Brassica napus L. (partim)
@@ -1593,7 +1614,7 @@ Responsabile della selezione per la conservazione delle varietà
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 Allegato 6
 (art. 1 lett. f)
@@ -1667,7 +1688,6 @@ Prunus St. Julien GF
 Prunus cerasifera
 Myrobolana
 Prunus St. Julien A
-
 7
 
 Nuovo testo giusta il n. I dell’O dell’UFAG del 6 giu. 2014, in vigore dal 1° lug. 2014
@@ -1679,7 +1699,7 @@ Nuovo testo giusta il n. I dell’O dell’UFAG del 6 giu. 2014, in vigore dal 1
 
 Designazione della varietà
 
-Agricoltura
+Produzione agricola
 
 Clone
 
@@ -1845,7 +1865,7 @@ Otava
 
 Designazione della varietà
 
-Agricoltura
+Produzione agricola
 
 Clone
 
@@ -1987,7 +2007,7 @@ Curé
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 Designazione della varietà
 
@@ -2129,7 +2149,7 @@ Wölflinsteiner
 
 Designazione della varietà
 
-Agricoltura
+Produzione agricola
 
 Clone
 
@@ -2235,9 +2255,9 @@ Zimmers
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
-Allegato 8
+Allegato 88
 (art. 1 lett. h)
 
 Elenco delle varietà di vite
@@ -2254,15 +2274,9 @@ Designazione della varietà
 
 5BB
 
-5C
-
-Fercal
 Gravesac
-SO4
 
 24
-
-Clone
 
 3
 5 Gm
@@ -2272,15 +2286,30 @@ Clone
 144
 173
 RAC 1
+
+6-13 Gm
+6-16 Gm
+6-22 Gm
+
+Fercal
+
+8
+
+Sinonimo/osservazioni
+
 13-13 Gm
 13-21 Gm
 137 Wü
 48 We
 FR 148
 RAC 3
-6-13 Gm
-6-16 Gm
-6-22 Gm
+
+5C
+
+SO4
+
+Clone
+
 ENTAV 242
 ENTAV 264
 102 Wü
@@ -2292,7 +2321,8 @@ ENTAV 264
 762
 FR 78
 
-Sinonimo
+Nuovo testo giusta il n. I dell’O dell’UFAG del 2 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1765).
 
 916.151.6
 
@@ -2311,21 +2341,7 @@ Chardonnay B
 Charmont B
 Chasselas B
 
-Diolinoir N
-Divico
-Doral B
-Galotta N
-Gamaret N
-Gamay N
-
-Gamay de Chaudenay N
-Garanoir N
-Gewürztraminer RS
-Humagne blanc B
-Humagne rouge N
-Johanniter B
-
-Sinonimo
+Sinonimo/osservazioni
 
 RAC 32
 RAC 22
@@ -2346,6 +2362,23 @@ RAC 7
 RAC 8
 
 Gutedel
+
+Landroter/Rouge du Pays
+
+Cornalin N
+RAC 41
+Diolinoir N
+Divico
+Doral B
+Galotta N
+Gamaret N
+Gamay N
+
+Gamay de Chaudenay N
+Garanoir N
+Gewürztraminer RS
+Humagne blanc B
+Humagne rouge N
 
 RAC 16
 RMW 1
@@ -2368,7 +2401,6 @@ Roter Traminer/Savagnin rose aromatique/Traminer
 
 RAC 33
 RAC 38
-FR 340
 
 25
 
@@ -2376,9 +2408,13 @@ FR 340
 
 Designazione della varietà
 
-Agricoltura
+Johanniter B
+
+Produzione agricola
 
 Clone
+
+FR 340
 
 Mara N
 RAC 31
@@ -2417,9 +2453,7 @@ Rheinriesling B
 Savagnin blanc B
 Solaris B
 
-FR 52
-Gm 239-25
-RAC 34
+Ermitage/Hermitage/Marsanne blanche
 
 Rivaner
 
@@ -2429,20 +2463,20 @@ Grauburgunder/Pinot grigio/Malvoisie/Ruländer
 Blauburgunder/Blauer Burgunder/Blauer Spätburgunder/Clevner/Frühburgunder/Klevner/
 Pinot nero
 
+48C
+FR 52
+Gm 239-25
+RAC 34
+
 Weisser Riesling
 Heida/Païen/Weisser Traminer
 
 FR 240-75
+
+Sylvaner B
 RAC 39
 
 26
-
-Ermitage/Hermitage/Marsanne blanche
-
-48C
-
-Sylvaner B
-Syrah N
 
 Ammissione provvisoria in virtù dell’articolo 9
 capoverso 6 dell’ordinanza del DEFR sulle piante di
@@ -2458,9 +2492,7 @@ Pinot noir N
 
 Pinotage N
 
-Sinonimo
-
-ENTAV 470
+Sinonimo/osservazioni
 
 Gros Rhin/Grüner Sylvaner/
 Johannisberg/Rhin/Silvaner
@@ -2468,6 +2500,16 @@ Johannisberg/Rhin/Silvaner
 916.151.6
 
 O sulle varietà
+
+Designazione della varietà
+
+Clone
+
+Syrah N
+
+Sinonimo/osservazioni
+
+ENTAV 470
 
 Elenco B:
 Varietà il cui materiale di moltiplicazione può essere prodotto e
@@ -2502,7 +2544,6 @@ Chambourcin N
 Chasselas rose RS
 Chenin blanc B
 Completer B
-Cornalin N
 Dakapo N
 Dirju Campbell early N
 Dornfelder N
@@ -2517,12 +2558,6 @@ Freisamer B
 Gamay de Bouze N
 Gamay Fréaux N
 Gf Ga 48-12 N
-Gouais B
-Himbertscha B
-Isabella N
-Kerner B
-Königliche Magdalenen B
-Lafnetscha B
 
 Sinonimo
 
@@ -2531,23 +2566,27 @@ VB 91-26-01
 VB 91-26-17
 
 Gutedel Rot
-Landroter/Rouge du pays
 
 Freiburger
 Färbertraube/Gamay teinturier
 Färbertraube/Gamay teinturier
-Gwäss
 
 27
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 Designazione della varietà
 
 Sinonimo
 
+Gouais B
+Himbertscha B
+Isabella N
+Kerner B
+Königliche Magdalenen B
+Lafnetscha B
 Limberger N
 Léon Millot N
 Magliasina N
@@ -2589,9 +2628,11 @@ Viognier B
 Zalagyöngye B
 Zweigelt N
 
-Blauer Lemberger/Blaufränkisch/Lemberger
+Gwäss
 
 28
+
+Blauer Lemberger/Blaufränkisch/Lemberger
 
 Muscat blanc/Muscat en Valais
 Moscato giallo/Muscat en Valais
@@ -2611,7 +2652,7 @@ Zweigeltrebe
 
 O sulle varietà
 
-Allegato 98
+Allegato 99
 (art. 1 lett. i)
 
 Varietà stralciate dal rispettivo catalogo,
@@ -2621,26 +2662,31 @@ Designazione della varietà
 
 Commercializzabile fino al
 
+Avena/Avena sativa L.
+Expander
+
+30 giugno 2017
+
+Mais/Zea mays L.
+Cecilia
+
+30 giugno 2017
+
 Erba mazzolina/Dactylis glomerata L.
 Barexcel
 
 30 giugno 2016
 
-Festuca pratense/Festuca pratensis Hudson
-Merifest
+9
 
-1° giugno 2015
-
-8
-
-Nuovo testo giusta il n. I dell’O dell’UFAG del 6 giu. 2014, in vigore dal 1° lug. 2014
-(RU 2014 1601).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 2 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1765).
 
 29
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 Allegato 10
 (art. 1 lett. j)
@@ -2881,7 +2927,7 @@ ZNRO, PL
 
 916.151.6
 
-Agricoltura
+Produzione agricola
 
 N.
 
@@ -3061,4 +3107,4 @@ Südwestsaat GbR, Rastatt, DE
 
 34
 
-Agricoltura
+Produzione agricola
