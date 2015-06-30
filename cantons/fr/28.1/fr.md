@@ -1,341 +1,181 @@
 ---
 jurisdiction: "FR"
 number: "28.1"
-title: "Gesetz betreffend Einführung des Bundesgesetzes über Schuldbetreibung und Konkurs"
+title: "Ausführungsgesetz zur Bundesgesetzgebung über Schuldbetreibung und Konkurs"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/25405/fr"
+version: "2015-07-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/28.1/versions/7148/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5626"
-format: "pdf"
+format: "lexwork"
 ---
 
 28.1
-Loi
-du 11 mai 1891
 
-concernant l’exécution de la loi fédérale sur la poursuite
-pour dettes et la faillite
+Loi d'application de la législation fédérale sur la poursuite pour dettes et la faillite
+
+(LALP)
+
+du 12.02.2015 (version entrée en vigueur le 01.07.2015)
+
 Le Grand Conseil du canton de Fribourg
-Vu la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite ;
-Sur la proposition du Conseil d’Etat,
 
-Décrète :
-I. Organisation
-Offices de poursuite et de faillite
-Art. 1
-1 Le territoire de chaque district administratif forme un arrondissement de
+Vu la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite (LP);
 
-poursuite.
+Vu la loi fédérale du 4 décembre 1947 réglant la poursuite pour dettes contre les communes et autres collectivités de droit public cantonal;
 
-2 Le territoire du canton forme un seul arrondissement de faillite.
+Vu le message 2014-DSJ-92 du Conseil d'Etat du 4 novembre 2014;
 
-Art. 2
-1 Le siège des offices de poursuite est au chef-lieu du district.
-2 Le siège de l’Office cantonal des faillites est à Fribourg.
-3 Les états de collocation, états des charges et documents analogues dont le
+Sur la proposition de cette autorité,
 
-dépôt doit être porté par publication à la connaissance des créanciers sont
-mis à la disposition de ceux-ci à l’office des poursuites du for de la faillite
-(LP, art. 46). Une copie de ces documents est déposée à l’Office cantonal
-des faillites.
-4 Les assemblées des créanciers et les enchères publiques sont tenues au
-chef-lieu de ce district. L’autorité de surveillance peut autoriser des
-exceptions.
-5 Les alinéas 3 et 4 sont applicables par analogie en matière de concordat.
+Décrète:
 
-1
+# 1 Dispositions générales
 
-Poursuite pour dettes et faillite – L
+###### Art. 1 Champ d'application
 
-28.1
+<sup>1</sup> La présente loi édicte les dispositions d'application de la législation fédérale sur la poursuite pour dettes et la faillite.
 
-Art. 3
-Les préposés des offices des poursuites, le préposé de l’Office cantonal des
-faillites, leurs substituts ainsi que les collaborateurs de ces offices sont
-engagés par la Direction en charge des relations avec le Pouvoir
-judiciaire 1).
-1) Actuellement : Direction de la sécurité et de la justice.
+<sup>2</sup> Les dispositions de la présente loi s'appliquent, par analogie, aux administrations spéciales de faillite, aux commissions de surveillance ou aux organes des concordats judiciaires prévus aux articles 237 et 293 à 350 LP.
 
-Art. 4 et 5
-...
-Art. 6
-1 Le préposé accomplit tous les actes de la poursuite qui, aux termes de la
-loi fédérale ou de la présente loi, ne ressortissent pas à une autre autorité.
-2 ...
+###### Art. 2 Arrondissements (art. 1 et 2 LP)
 
-Art. 7 et 8
-...
-Art. 9
-1 Les huissiers font les significations qui ne peuvent avoir lieu par la poste
+<sup>1</sup> Le territoire de chaque district administratif forme un arrondissement des poursuites. Le siège des offices des poursuites est au chef-lieu du district.
 
-aux termes de la loi fédérale et transmettent les autres communications dont
-ils sont chargés par le préposé.
-2 Ils pratiquent la saisie ou le séquestre, estiment les objets, au besoin avec
-l’aide d’experts, procèdent aux inventaires et aux ventes. Ils dressent
-procès-verbal de leurs opérations.
-Art. 10 à 12
-...
-Autorité de surveillance
-Art. 13
+<sup>2</sup> Le territoire du canton forme un seul arrondissement de faillites. Le siège de l'Office des faillites est à Fribourg.
 
-La surveillance des offices de poursuite et de faillite appartient au Tribunal
-cantonal. Cette autorité désigne chaque année, parmi ses membres, une
-Chambre des poursuites et faillites, composée de trois juges et de deux
-suppléants.
-Art. 14
-La Chambre des poursuites et faillites adresse au Conseil d’Etat un rapport
-annuel sur le fonctionnement des offices de poursuite et de faillite.
-2
+###### Art. 3 Formation requise
 
-Poursuite pour dettes et faillite – L
+<sup>1</sup> Les préposé-e-s doivent être en possession d'un titre universitaire adéquat ou d'un titre délivré par une haute école ou encore bénéficier d'une formation spécifique en matière d'exécution forcée. Ils doivent en outre disposer de bonnes connaissances théoriques et pratiques en la matière.
 
-28.1
+<sup>2</sup> Les compétences des autres employé-e-s spécialisés des offices, notamment des substituts et substitutes, doivent être attestées par un certificat de formation générale en matière de poursuite et de faillite reconnu par le Tribunal cantonal.
 
-Art. 15
-La plainte ou réquisition destinée à l’autorité de surveillance est adressée
-par écrit à la Chambre des poursuites et faillites. Elle est communiquée au
-préposé, qui présente ses observations dans le délai fixé.
-Art. 16
-La Chambre vérifie, au besoin, les faits, prononce et communique sa
-décision aux intéressés par lettre recommandée.
-Art. 17
-1 Les peines disciplinaires prévues dans la loi fédérale sont infligées par la
+###### Art. 4 Responsabilité (art. 5 à 7 LP)
 
-Chambre des poursuites et faillites. ...
-2 ...
+<sup>1</sup> La procédure applicable aux prétentions en responsabilité civile fondées sur les articles 5 à 7 LP est régie par le code de procédure civile et la loi sur la justice.
 
-Autorités judiciaires
-Art. 18
-1 Le président du tribunal d’arrondissement connaît :
+<sup>2</sup> L'action récursoire de l'Etat contre l'auteur-e du dommage qui est soumis-e à la législation sur le personnel de l'Etat est régie par la loi sur la responsabilité civile des collectivités publiques et de leurs agents.
 
-a) ...
-b) de l’opposition à la participation à une saisie sans poursuite préalable
-(art. 111, loi fédérale sur la poursuite pour dettes et la faillite et art. 529,
-code des obligations) ;
-c) de la réintégration des objets soumis au droit de rétention (art. 284, loi
-fédérale sur la poursuite pour dettes et la faillite) ;
-d) des contestations au sujet de l’état de collocation (art. 148, 157, 250 et
-251, loi fédérale sur la poursuite pour dettes et la faillite) ;
-e) de l’action en constatation négative (art. 85a, loi fédérale sur la
-poursuite pour dettes et la faillite) ;
-f) de l’action en revendication (art. 107 al. 5 et 108 al. 1, loi fédérale sur
-la poursuite pour dettes et la faillite) ;
-g) de l’action en contestation de l’épuration de l’état des charges (art. 140,
-loi fédérale sur la poursuite pour dettes et la faillite) ;
-h) de l’action en constatation du retour à meilleure fortune (art. 265a al. 4,
-loi fédérale sur la poursuite pour dettes et la faillite). Dans ce cas, la
-valeur du litige est déterminée par le montant de l’acte de défaut de
-biens.
-2…
+<sup>3</sup> L'action récursoire de l'Etat contre d'autres organes prévus par la LP, en particulier les commissaires externes, les liquidateurs, l'administration spéciale de la faillite, la commission de surveillance de celle-ci ou un organe d'un concordat judiciaire, est régie par le droit civil.
 
-3
+# 2 Surveillance
 
-Poursuite pour dettes et faillite – L
+###### Art. 5 Désignation (art. 13 LP)
 
-28.1
+<sup>1</sup> Le Tribunal cantonal est l'autorité de surveillance des offices des poursuites et de l'Office des faillites.
 
-Art. 19
-1 Le président du tribunal d’arrondissement connaît des causes suivantes :
+###### Art. 6 Compétences générales (art. 14 LP)
 
-a) recevabilité d’une opposition (art. 77, loi fédérale) ;
-b) mainlevée de l’opposition (art. 80ss et 153a, loi fédérale) ;
-c) demande d’inventaire (art. 83, loi fédérale) ;
-d) annulation et suspension de la poursuite (art. 85, loi fédérale) ;
-dbis) réquisition de faillite dans la poursuite pour effet de change (art.
-189, loi fédérale) ;
-e) révocation de la faillite (art. 195, 196, loi fédérale) ;
-f) suspension de la liquidation d’une faillite (art. 230, loi fédérale) ;
-g) liquidation sommaire de la faillite (art. 231, loi fédérale) ;
-h) clôture de la faillite (art. 268, loi fédérale) ;
-i) ...
-j) décision relative au retour à meilleure fortune (art. 265a al. 1 à 3, loi
-fédérale) ;
-k) autorisation de séquestre (art. 272, loi fédérale) ;
-l) demande de règlement amiable des dettes et décisions y relatives (art.
-333 à 335, loi fédérale).
-2…
+<sup>1</sup> Outre ses compétences découlant de la LP, l'autorité de surveillance adresse au Conseil d'Etat, pour information, un rapport annuel sur le fonctionnement des offices des poursuites et de l'Office des faillites.
 
-Art. 20
-1 Le président du tribunal d’arrondissement connaît :
+<sup>2</sup> L'ouverture et la clôture d'une procédure disciplinaire en application de la LP sont communiquées à la Direction chargée des relations avec le Pouvoir judiciaire[^1] (ci-après: la Direction). De son côté, celle-ci communique à l'autorité de surveillance l'ouverture et la clôture d'une procédure en application de la législation sur le personnel de l'Etat.
 
-a) de la recevabilité de l’opposition faite à une poursuite pour effet de
-change (art. 181, 182, 183, 185, loi fédérale) ;
-b) des réquisitions de faillite (art. 166ss, 171ss et 190ss, loi fédérale ;
-c) de l’ordonnance de faillite en cas de répudiation ou de vacance d’une
-succession (art. 917, 971 et suivants du code civil, 193, loi fédérale) ;
-d) de la demande de concordat et de sursis concordataire (art. 293 à 295 et
-332, loi fédérale) ;
-e) de l’homologation du concordat (art. 306, loi fédérale) ;
-f) de la révocation du concordat (art. 313 et 316, loi fédérale) ;
-g) de l’opposition à l’ordonnance de séquestre (art. 278, loi fédérale) ;
-h) du sursis extraordinaire (art. 337ss, loi fédérale).
-2…
+###### Art. 7 Plainte (art. 17ss LP) – Forme
 
-4
+<sup>1</sup> La plainte à l'autorité de surveillance doit être formulée par écrit. Elle doit être motivée, signée et accompagnée des pièces auxquelles elle renvoie.
 
-Poursuite pour dettes et faillite – L
+<sup>2</sup> S'il y a vice de forme tel que l'absence de signature ou de procuration ou si la plainte est illisible, inconvenante, incompréhensible ou prolixe, l'autorité de surveillance fixe un délai pour la rectification. A défaut, la plainte n'est pas prise en considération.
 
-28.1
+###### Art. 8 Plainte (art. 17ss LP) – Communication
 
-Art. 21
-Le président du tribunal d'arrondissement connaît en outre de toutes les
-affaires soumises à la procédure sommaire en vertu de l'article 251 du code
-de procédure civile ou de la loi fédérale sur la poursuite pour dettes et la
-faillite qui ne sont pas déjà mentionnées aux articles 18 à 20 ci-dessus.
-Art. 22
-La compétence pour connaître des autres contestations qui peuvent surgir
-au cours d'une poursuite ou d'une faillite est déterminée par la loi sur la
-justice.
-Caisse de dépôt et de consignation
-Art. 23
-Tout établissement bancaire soumis à la loi fédérale sur les banques et les
-caisses d’épargne et ayant son siège, une succursale ou une agence dans le
-canton peut être désigné caisse de dépôt et de consignation.
-II. Procédure
-Art. 24 à 34
-…
-III. Règles spéciales
-Poursuite contre les communes
-Art. 35
-1 L’exécution forcée ne peut être opérée contre une commune que par voie
+<sup>1</sup> Sauf si la plainte est manifestement irrecevable, l'autorité de surveillance la communique au ou à la préposé-e concerné-e et lui impartit un délai pour déposer ses observations.
 
-de saisie. Si la poursuite aboutit à un acte de défaut de biens, le créancier
-s’adresse au Conseil d’Etat.
-2 Le Conseil d’Etat ordonne la levée des impôts et prend les mesures
-nécessaires pour liquider la situation, la garantie des créanciers de la
-commune étant formée non seulement des biens de la commune poursuivie
-comme personne morale, mais encore de la fortune imposable.
-3 En aucun cas la faillite d’une commune ne peut être prononcée.
+###### Art. 9 Plainte (art. 17ss LP) – Procédure
 
-5
+<sup>1</sup> L'autorité de surveillance peut citer les parties et le ou la préposé-e à comparaître.
 
-Poursuite pour dettes et faillite – L
+<sup>2</sup> La procédure de plainte est régie par les articles 17 et suivants LP. Au surplus, le code de procédure et de juridiction administrative s'applique pour tout ce qui n'est pas réglé par le droit fédéral.
 
-28.1
+###### Art. 10 Plainte (art. 17ss LP) – Usage de l'électronique
 
-Participation à la saisie sans poursuite préalable
-Art. 36
-Les personnes autorisées à participer à la saisie sans poursuite préalable
-durant un délai de quarante jours à compter de l’exécution de la saisie sont
-énoncées à l’article 111 de la loi fédérale.
-Privilège de la femme du failli
-Art. 37
-La femme du failli a droit au privilège de la quatrième classe prévue à
-l’article 219 de la loi fédérale pour les sommes constatées par la
-reconnaissance ou l’assignat non payées par la réalisation du gage.
-Ordre des créanciers hypothécaires
-(Art. 157 et 219 de la loi fédérale)
-Art. 38
-Les articles 666 à 670 du code civil déterminent l’ordre des créanciers
-hypothécaires et la mesure dans laquelle les intérêts profitent de la
-préférence conférée par le gage.
-Droit du créancier hypothécaire sur la récolte
-Art. 39
-Le créancier hypothécaire a droit à la récolte du fonds pendante par
-racines à l’ouverture de la poursuite en réalisation de gage, à moins qu’elle
-n’ait été auparavant saisie ou vendue dans les délais prévus à l’article 94 de
-la loi fédérale.
-2 Il a le droit aussi aux fruits civils dès la signification aux fermiers ou
-locataires (art. 94, loi fédérale).
-1
+<sup>1</sup> La plainte, sa communication au ou à la préposé-e ainsi que la notification de la décision de l'autorité de surveillance peuvent aussi avoir lieu par voie électronique.
 
-Mutation en cas d’expropriation d’immeubles
-Art. 40
-1 Dans la poursuite par voie de saisie ou en réalisation de gage, l’immeuble
+<sup>2</sup> Les exigences relatives à l'utilisation de la voie électronique sont réglées par le droit fédéral (art. 33a et 34 al. 2 LP).
 
-est vendu avec ses charges, spécialement avec les hypothèques préférables
-à celles du créancier poursuivant.
-2 Dans la faillite l’immeuble est vendu franc et libre.
+# 3 Compétences
 
-6
+###### Art. 11 Préposé-e
 
-Poursuite pour dettes et faillite – L
+<sup>1</sup> Le ou la préposé-e accomplit tous les actes de poursuite ou de faillite qui, aux termes de la loi fédérale ou de la présente loi, ne ressortissent pas à une autre autorité.
 
-28.1
+<sup>2</sup> Lorsqu'un acte législatif fait de l'absence d'un acte de défaut de biens une condition pour l'exercice d'une profession, les préposé-e-s communiquent aux autorités compétentes tout acte de défaut de biens délivré à l'encontre d'un membre de cette profession.
 
-Art. 41
-1 La mutation de propriété au cadastre, en cas d’expropriation d’immeubles,
-est opérée sur la présentation d’un extrait de l’acte d’adjudication.
-2 L’extrait est délivré par le préposé.
+<sup>3</sup> Ils adressent au Conseil d'Etat une copie de tout avis de saisie et toute réquisition de vente contre les communes.
 
-Art. 42
-Si la vente est faite au comptant, la mutation est définitive.
-Art. 43
-1 Si la vente est faite à terme, l’acquittement du prix payable à cinq mois
+<sup>4</sup> Ils veillent au respect de la législation sur la protection des données dans leur office.
 
-avec intérêt au 4 % est garanti par l’hypothèque de l’immeuble. Elle n’est
-pas inscrite au registre hypothécaire.
-2 Il est de plus exigé des sûretés reconnues suffisantes, par le préposé, à
-moins que l’adjudicataire ne paie comptant le quart du prix.
-3 La mutation de propriété au cadastre est provisoire.
+###### Art. 12 Substitut et substitute
 
-Art. 44
-L’acquéreur ne peut aussi longtemps que la mutation est provisoire, aliéner
-ni hypothéquer l’immeuble vendu.
-Art. 45
-La mutation provisoire est convertie en mutation définitive sur la
-déclaration du préposé attestant l’acquittement du prix.
-Art. 46
-La mutation provisoire tombe et l’immeuble est reporté au chapitre du
-débiteur exproprié si la mutation définitive n’intervient pas dans les six
-mois dès la date de l’adjudication.
-Art. 47
-La créance hypothécaire non acquittée sur le prix de l’immeuble subsiste
-comme créance chirographaire, le cas échéant, avec ses autres garanties.
-Conséquences de droit public attachées à la saisie infructueuse et à la
-faillite (art. 26, loi fédérale)
-Art. 48 à 52
-...
+<sup>1</sup> Le substitut ou la substitute remplace le ou la préposé-e en cas d'empêchement ou de récusation. Si le substitut ou la substitute est lui-même ou elle-même empêché-e, la Direction nomme un remplaçant ou une remplaçante extraordinaire.
 
-7
+###### Art. 13 Huissiers et huissières
 
-Poursuite pour dettes et faillite – L
+<sup>1</sup> L'huissier ou l'huissière pratique la saisie ou le séquestre, estime les objets – au besoin avec l'aide d'experts ou d'expertes –, procède aux inventaires et aux ventes. Il ou elle dresse un procès-verbal de ses opérations.
 
-28.1
+<sup>2</sup> L'huissier ou l'huissière fait les significations qui ne peuvent pas avoir lieu par la poste selon la LP et transmet les autres communications dont il ou elle est chargé-e par le ou la préposé-e.
 
-IV. Dispositions pénales
-Art. 53 à 59
-...
-V. Dispositions transitoires
-Art. 60 à 63
-...
-Art. 64 à 66
-...
-VI. Dispositions finales
-Art. 67
-Sont abrogées les dispositions contraires à la présente loi et spécialement :
-a) la loi sur les poursuites juridiques pour dettes du 24 octobre 1849 ;
-b) le code de la discussion des biens du 12 mai 1851 ;
-c) la loi sur le commerce du 14 décembre 1882 ;
-d) le code de commerce du mois d’octobre 1849 ;
-e) le décret du 14 novembre 1859 concernant l’exercice de la poursuite ;
-f) la loi du 18 mai 1867 sur le recouvrement des frais en matière pénale ;
-g) le tarif des émoluments dus aux agents d’affaires du 6 mars 1874 ;
-h) la loi du 12 mai 1880 modifiant la section II, chapitre II, titre II, de la
-loi du 25 septembre 1848 concernant l’impôt sur les fortunes ;
-i) la loi du 16 mai 1881 sur le séquestre ;
-j) les articles 257, 258, 264 let. f, 265, 267, 427, 428, No 4 et 435 du code
-pénal.
-Art. 68
-Le Conseil d’Etat est chargé de la publication de la présente loi qui entrera
-en vigueur le 1er janvier 1892.
+###### Art. 14 Autorité judiciaire (art. 23 LP)
 
-8
+<sup>1</sup> Le président ou la présidente du tribunal d'arrondissement est compétent-e pour prendre toutes les décisions attribuées par la LP au tribunal ou au ou à la juge, au ou à la juge de la mainlevée, de la faillite, du séquestre ou du concordat. Il ou elle prononce également la révocation de la liquidation par voie de faillite d'une succession répudiée (art. 196 LP).
 
-Poursuite pour dettes et faillite – L
+<sup>2</sup> Toutefois, la compétence pour connaître des contestations de droit matériel liées à la LP est déterminée par la loi sur la justice. De même, demeure réservée la compétence de la juridiction administrative pour les contestations de droit matériel de nature administrative liées à la LP.
 
-28.1
+# 4 Dispositions diverses
 
-Approbation
-Cette loi a été approuvée par le Conseil fédéral le 6.6.1891.
-Les modifications suivantes ont été approuvées :
-1. loi du 17.11.1916 : approuvée par le Conseil fédéral le 29.12.1916
-2. code du 28.4.1953 : approuvé par le Conseil fédéral le 28.10.1954
-3. loi du 20.2.1997 : approuvée par le Département fédéral de justice et
-police le 8.7.1997
-4. loi du 17.9.1998 : approuvée par le Département fédéral de justice et
-police le 11.12.1998
-5. loi du 11.12.2002 : approuvée par le Département fédéral de justice et
-police le 24.1.2003
+###### Art. 15 Dépôt et consignation (art. 24 LP)
 
-9
+<sup>1</sup> Tout établissement bancaire soumis à la loi fédérale sur les banques et les caisses d'épargne et ayant son siège, une succursale ou une agence dans le canton peut être désigné caisse de dépôt et de consignation.
+
+###### Art. 16 Publications des offices (art. 35 LP)
+
+<sup>1</sup> La Feuille officielle est l'organe cantonal pour l'insertion des publications prévues par la LP.
+
+<sup>2</sup> Le ou la préposé-e peut procéder à d'autres publications, notamment dans la presse locale ou au moyen d'autres vecteurs de communication.
+
+###### Art. 17 Poursuite contre l'Etat et les communes (art. 65 LP)
+
+<sup>1</sup> Les actes de poursuite dirigés contre l'Etat sont notifiés à la Chancellerie d'Etat. Celle-ci désigne en son sein les personnes habilitées à recevoir le commandement de payer et à y faire opposition.
+
+<sup>2</sup> A défaut d'une règle communale contraire, les actes de poursuite dirigés contre une commune sont notifiés au secrétariat communal. Les personnes habilitées à faire opposition aux commandements de payer sont déterminées conformément à la loi sur les communes.
+
+###### Art. 18 Succession répudiée et personnes morales (art. 230a LP)
+
+<sup>1</sup> La Direction est l'autorité cantonale compétente au sens de l'article 230a al. 3 et 4 LP.
+
+###### Art. 19 Administration spéciale de la faillite (art. 237 LP)
+
+<sup>1</sup> L'administration spéciale de la faillite, décidée par les créanciers et créancières, doit informer l'autorité de surveillance de sa nomination. Elle lui adresse, sans délai, copie des procès-verbaux des séances qu'elle tient avec sa commission de surveillance. Il en va de même pour les organes de concordats judiciaires.
+
+<sup>2</sup> Les enchères publiques se déroulent sous l'autorité de l'Office des faillites.
+
+# 5 Dispositions finales
+
+###### Art. 20 Formation du personnel
+
+<sup>1</sup> L'article 3 relatif à la formation du personnel des offices des poursuites et de l'Office des faillites ne s'applique qu'au personnel dont le rapport de travail débute après l'entrée en vigueur de la présente loi.
+
+###### Art. 21 Abrogation
+
+<sup>1</sup> La loi du 11 mai 1891 concernant l'exécution de la loi fédérale sur la poursuite pour dettes et la faillite (RSF 28.1) est abrogée.
+
+###### Art. 22 Referendum et entrée en vigueur
+
+<sup>1</sup> La présente loi est soumise au referendum législatif. Elle n'est pas soumise au referendum financier.
+
+<sup>2</sup> Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.[^2]
+
+2015_016
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 12.02.2015 | Acte | acte de base | 01.07.2015 | 2015_016 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 12.02.2015 | 01.07.2015 | 2015_016 |
+
+[^1]: Actuellement: Direction de la sécurité, de la justice et du sport.
+[^2]: Date d'entrée en vigueur: 1<sup>er</sup> juillet 2015 (ACE 21.04.2015).
