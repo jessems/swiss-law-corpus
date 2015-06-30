@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2015-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/1036/show_as_json"
+version: "2015-07-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/1626/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,9 +13,13 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 01.01.2015)
+Vom 17.05.1984 (Stand 01.07.2015)
 
-Das Baselbieter Volk, eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am Wohle der Schwachen, in der Absicht, die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu erleichtern, entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in seiner Vielfalt zu erhalten, gibt sich folgende Verfassung:[^1]
+Das Baselbieter Volk,
+
+eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am Wohle der Schwachen, in der Absicht, die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft zu erleichtern, entschlossen, den Kanton als souveränen Stand in der Eidgenossenschaft zu festigen und ihn in seiner Vielfalt zu erhalten,
+
+gibt sich folgende Verfassung:[^1]
 
 # 1 Allgemeine Bestimmungen
 
@@ -193,7 +197,7 @@ Das Baselbieter Volk, eingedenk seiner Verantwortung vor Gott für Mensch, Gemei
 
 <sup>1</sup> Das Stimmrecht ist gewährleistet.
 
-<sup>2</sup> Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im Kanton Basel-Landschaftpolitischen Wohnsitz hat und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
+<sup>2</sup> Stimmberechtigt ist, wer das Schweizerbürgerrecht besitzt, das 18. Altersjahr zurückgelegt hat, im Kanton Basel-Landschaft politischen Wohnsitz hat und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt ist.
 
 <sup>3</sup> Das Stimmrecht der Auslandschweizer und die Stimmberechtigung in den Bürgergemeinden werden durch das Gesetz geregelt.
 
@@ -619,7 +623,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 ###### § 68 Konstituierung
 
-<sup>1</sup> Der Landrat wählt aus seiner Mitte den Präsidenten und den Vizepräsidenten für ein Jahr.
+<sup>1</sup> Der Landrat wählt aus seiner Mitte das Präsidium und 2 Vizepräsidien für ein Jahr. \*
 
 ###### § 69 Kommissionen und Fraktionen
 
@@ -913,7 +917,7 @@ Stimmrecht in Angelegenheiten des Kantons und der Gemeinde.
 
 <sup>1</sup> Kanton und Gemeinden fördern das künstlerische und wissenschaftliche Schaffen sowie kulturelle Bestrebungen und Tätigkeiten.
 
-<sup>2</sup> Sie bemühen sich, Erkenntnisse und Leistungen.aus Kunst und Wissenschaft allen zugänglich zu machen.
+<sup>2</sup> Sie bemühen sich, Erkenntnisse und Leistungen aus Kunst und Wissenschaft allen zugänglich zu machen.
 
 <sup>3</sup> Sie können Einrichtungen der Kulturpflege unterhalten und Bestrebungen zur Gestaltung der Freizeit unterstützen.
 
@@ -1375,7 +1379,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/621)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/2184)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1445,6 +1449,8 @@ GS 29.276
 | 09.02.2014 | 01.03.2014 | § 106a Abs. 5 | eingefügt | GS 2014.023 |
 | 13.02.2014 | 01.01.2015 | § 118 Abs. 3 | eingefügt | GS 2014.059 |
 | 13.02.2014 | 01.01.2015 | Anhang 1 | Name und Inhalt geändert | GS 2014.059 |
+| 10.04.2014 | 01.07.2015 | § 68 Abs. 1 | geändert | GS 2014.098 |
+| 10.04.2014 | 01.07.2015 | Anhang 1 | Inhalt geändert | GS 2014.098 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1477,6 +1483,7 @@ GS 29.276
 | § 58 Abs. 1 | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
 | § 60 Abs. 1 | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
 | § 61 Abs. 2 | 19.10.1989 | 01.01.1994 | geändert | GS 31.488 |
+| § 68 Abs. 1 | 10.04.2014 | 01.07.2015 | geändert | GS 2014.098 |
 | § 79 Abs. 1 | 22.03.2012 | 01.01.2014 | geändert | GS 37.1056 |
 | § 81 Abs. 1, Bst. b. | 25.09.1997 | 01.04.1998 | geändert | GS 32.1032 |
 | § 82 Abs. 2 | 22.02.2001 | 01.04.2002 | eingefügt | GS 34.158 |
@@ -1514,12 +1521,13 @@ GS 29.276
 | § 156 | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.112 |
 | § 157 | 12.03.2009 | 01.01.2011 | eingefügt | GS 37.112 |
 | Anhang 1 | 13.02.2014 | 01.01.2015 | Name und Inhalt geändert | GS 2014.059 |
+| Anhang 1 | 10.04.2014 | 01.07.2015 | Inhalt geändert | GS 2014.098 |
 
-[^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
-[^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
+[^1]: In der Volksabstimmung vom 4. November 1984 angenommen; mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
+[^2]: Satz 2 unter dem Vorbehalt von Art. 24<sup>quinquies</sup> der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
 [^3]: In der Volksabstimmung vom 6. Dezember 1992 angenommen; mit Bundesbeschluss vom 14. Dezember 1993 gewährleistet (GS 31.539).
 [^4]: In der Volksabstimmung vom 4. November 1984 angenommen.
-[^5]: Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681).
+[^5]: Mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, § 115 Absatz 2 Satz 2 jedoch unter dem Vorbehalt von Artikel 24<sup>quinquies</sup> der Bundesverfassung vom 29. Mai 1874 (Art. 90 der Bundesverfassung vom 18. April 1999) und der darauf beruhenden Bundesgesetzgebung (BBI 1986 II 681).
 [^6]: In Kraft seit 1. Januar 1987.
 [^7]: GS 14.177
 [^8]: GS 21.470, SGS 271
