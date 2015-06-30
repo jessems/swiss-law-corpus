@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.635"
 title: "Verordnung über die Weiterbildungsstudiengänge CAS, DAS und Master in Public Health an den Medizinischen Fakultäten der Universitäten Basel, Bern und Zürich"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/133565/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/133568/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23816"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ e. Master of Public Health der Universitäten Basel, Bern und Zürich
 2 Konkretisierende Bestimmungen dazu sind in der Studienordnung
 sowie in Merkblättern und Richtlinien enthalten.
 
-1. 7. 11 - 73
+1. 7. 15 - 89
 
 1
 
@@ -128,7 +128,7 @@ und Zürich üben gemeinsam die Aufsicht über die Studiengänge aus.
 und Biostatistik, CAS in Gesundheitsförderung und Prävention, CAS
 in Gesundheitssysteme und DAS in Public Health sowie den Titel Master of Public Health als Ausweise über erfolgreich abgeschlossene Weiterbildungsstudiengänge.
 
-1. 7. 11 - 73
+1. 7. 15 - 89
 
 3
 
@@ -204,7 +204,7 @@ Module,
 c. sie halten das Rahmenbudget für das Modul ein,
 d. sie tragen die Verantwortung für die Leistungskontrolle, die angemessene Rückmeldung an die Teilnehmenden sowie die Kursevaluation.
 
-1. 7. 11 - 73
+1. 7. 15 - 89
 
 5
 
@@ -228,9 +228,10 @@ b. dem Mantelstudium mit Wahlmodulen, die aus dem gesamten Angebot frei wählbar
 
 Inhalt des Lehrangebots CAS
 
-§ 16. 1 Der Abschluss CAS in Epidemiologie und Biostatistik wird
-verliehen, wenn die Pflichtmodule gemäss Kursausschreibung im Umfang von mindestens 12,5 ECTS-Punkten erfolgreich besucht sowie die
-Studiengebühren vollständig einbezahlt worden sind.
+§ 16. 1 Der Abschluss CAS in Epidemiologie und Biostatistik
+wird verliehen, wenn die Pflichtmodule gemäss Kursausschreibung im
+Umfang von mindestens 13 ECTS-Punkten erfolgreich besucht sowie
+die Studiengebühren vollständig einbezahlt worden sind.3
 2 Die Abschlüsse CAS in Gesundheitsförderung und Prävention
 sowie CAS in Gesundheitssysteme werden verliehen, wenn die Pflichtmodule gemäss Kursausschreibung im Umfang von mindestens 10 ECTSPunkten erfolgreich besucht sowie die Studiengebühren vollständig
 einbezahlt worden sind.
@@ -292,7 +293,7 @@ Kreditpunktesystem (ECTS) bemessen.
 2 ECTS-Punkte werden für bestandene Module sowie gesamthaft
 für die angenommene Projektskizze, für die angenommene Masterarbeit und für die bestandene Schlussprüfung vergeben.
 
-1. 7. 11 - 73
+1. 7. 15 - 89
 
 7
 
@@ -380,7 +381,7 @@ gewählten Studiengang festgelegte Studiengeld massgebend.
 3 Die Rechnungsführung richtet sich nach dem Finanzreglement2
 der Trägeruniversität, an der die Konti geführt werden.
 
-1. 7. 11 - 73
+1. 7. 15 - 89
 
 9
 
@@ -449,11 +450,13 @@ Juni 1997. Dieses wird vier Jahre nach Inkrafttreten dieser Verordnung
 aufgehoben.
 
 1
-2
 
 OS 66, 359; Begründung siehe ABl 2011, 943.
 LS 415.112.
+3 Fassung gemäss URB vom 7. April 2015 (OS 70, 233; ABl 2015-04-24). In
+Kraft seit 1. Juli 2015.
+2
 
-1. 7. 11 - 73
+1. 7. 15 - 89
 
 11
