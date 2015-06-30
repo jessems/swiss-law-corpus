@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/24604/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/24608/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Einführungsgesetz
 vom 6. Oktober 2006
 
 zum Strafgesetzbuch (EGStGB)
+
 Der Grosse Rat des Kantons Freiburg
 gestützt auf das Schweizerische Strafgesetzbuch vom 21. Dezember 1937,
 in der Fassung vom 13. Dezember 2002 mit den Änderungen vom 24. März
@@ -25,8 +26,11 @@ beschliesst:
 ERSTES KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Geltungsbereich
+
 1 Dieses Gesetz regelt die Anwendung des Strafgesetzbuches. Es bezeichnet
+
 insbesondere die zuständigen Behörden und legt die Regeln für den
 Vollzug und für die Vollstreckung der strafrechtlichen Sanktionen fest.
 2 Es regelt zudem die Polizeiübertretungen und die auf die Übertretungen
@@ -34,7 +38,9 @@ des kantonalen Rechts anwendbaren allgemeinen Bestimmungen.
 3 Das Strafprozessrecht sowie die mit der Rechtspflege betrauten Organe
 werden in der Spezialgesetzgebung geregelt.
 Art. 2
+
 Ausführungsbestimmungen
+
 Der Staatsrat erlässt die notwendigen Bestimmungen namentlich in Bezug
 auf:
 a) den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
@@ -67,14 +73,14 @@ Art. 3
 
 Im Allgemeinen
 
+1
+
 Die für den Vollzug und die Vollstreckung der strafrechtlichen
 Sanktionen zuständige Direktion 1) ist die zuständige Behörde und die
 Strafvollzugsbehörde im Sinne des Strafgesetzbuchs; anders lautende
 Bestimmungen bleiben vorbehalten.
 2 Gegen die Verfügungen der Verwaltungsbehörden kann gemäss dem
 Gesetz über die Verwaltungsrechtspflege Beschwerde geführt werden.
-1
-
 1) Heute: Sicherheits- und Justizdirektion.
 
 Art. 4
@@ -93,13 +99,9 @@ Gerichts.
 Vereinbarung begründen; dieses oder diese muss über die vom Straftäter
 geschuldete Schadenersatz- oder Genugtuungssumme Aufschluss geben.
 3 Das Verfahren ist kostenlos.
-
-Bei der Urteilseröffnung weist der Richter den Geschädigten auf den
+4 Bei der Urteilseröffnung weist der Richter den Geschädigten auf den
 Inhalt von Artikel 73 StGB und gegebenenfalls Artikel 240 Abs. 4 der
 Strafprozessordnung hin.
-
-4
-
 Art. 6
 
 Vernachlässigung von Unterhaltspflichten
@@ -115,17 +117,19 @@ c) den Friedensgerichten.
 
 Strafgesetzbuch – Einführungsgesetz
 
+Art. 7
+
 31.1
 
-Art. 7
 Begnadigung
+
 1 Das Recht der Begnadigung wird in den Fällen, die von den kantonalen
+
 Behörden in Anwendung des Strafgesetzbuches, eines anderen
 Bundesgesetzes oder des kantonalen Rechts abgeurteilt werden, vom
 Grossen Rat ausgeübt.
 2 Das begründete Begnadigungsgesuch ist beim Staatsrat einzureichen.
 3 Nachdem das für den Vollzug der Strafsanktionen zuständige Amt die
-
 nötigen Auskünfte eingeholt hat, übermittelt der Staatsrat das Gesuch dem
 Grossen Rat.
 4 Das für den Vollzug der Strafsanktionen zuständige Amt kann den
@@ -143,52 +147,42 @@ Durchsuchung beiwohnt.
 Widerhandlungen gegen das kantonale Recht
 1. Allgemeine Bestimmungen
 Art. 9
-
 Grundsätze
-
 1 Als Widerhandlungen gegen das kantonale Recht gelten:
-
 a) die Polizeiübertretungen gemäss den Artikeln 11–14;
-b) die Widerhandlungen gegen das kantonale VerwaltungsProzessrecht gemäss Spezialgesetzgebung.
-
-und
-
+b) die Widerhandlungen gegen das kantonale Verwaltungs- und
+Prozessrecht gemäss Spezialgesetzgebung.
 2 Widerhandlungen werden nach dem Justizgesetz verfolgt und beurteilt.
-
-Lediglich die Übertretungen nach kantonalem Recht, die auf dem
+Vorbehalten bleiben die Gesetze, die ein Ordnungsbussenverfahren
+vorsehen.
+3 Lediglich die Übertretungen nach kantonalem Recht, die auf dem
 Kantonsgebiet begangen werden, werden nach Freiburger Recht geahndet.
-
-3
-
-Art. 10
-
-Anwendbares Recht
-
-1 Die Bestimmungen der Artikel 103–109 des Strafgesetzbuches finden auf
-
-die Widerhandlungen gegen das kantonale Recht Anwendung.
 
 3
 
 Strafgesetzbuch – Einführungsgesetz
 
+Art. 10
+
 31.1
 
-Die Widerhandlungen gegen das kantonale Recht sind jedoch auch
+Anwendbares Recht
+
+1 Die Bestimmungen der Artikel 103–109 des Strafgesetzbuches finden auf
+
+die Widerhandlungen gegen das kantonale Recht Anwendung. Vorbehalten
+bleiben die Gesetze, die ein Ordnungsbussenverfahren vorsehen.
+2 Die Widerhandlungen gegen das kantonale Recht sind jedoch auch
 strafbar, wenn sie fahrlässig begangen wurden; anders lautende
 Bestimmungen bleiben vorbehalten.
 3 Die Bestimmungen über die Strafbarkeit des Unternehmens (Art. 102 und
 102a des Strafgesetzbuches) gelten sinngemäss.
-2
-
 4 Der Mindestbetrag der Busse beträgt stets 50 Franken.
-
 2. Polizeiübertretungen
 Art. 11
 
 Übertretungen gegen polizeiliche Vorschriften oder
 Massnahmen
-
 Mit Busse wird bestraft:
 a) wer den Entscheiden einer polizeilichen Behörde zur Wahrung oder zur
 Wiederherstellung der Ordnung, der Sicherheit oder der öffentlichen
@@ -213,12 +207,6 @@ a) wer durch Unordnung oder Lärm die öffentliche Ruhe stört;
 b) wer nicht die geeigneten Massnahmen trifft, um die Anwohner vor
 Belästigung durch Schreie von in seiner Obhut stehenden Tieren zu
 schützen.
-Art. 12a
-
-Vermummungsverbot und Verbot des Mitführens gefährlicher
-Gegenstände
-1 Wer sich bei Veranstaltungen mit einem gesteigerten Gemeingebrauch
-des öffentlichen Grundes unkenntlich macht oder Gegenstände mit sich
 
 4
 
@@ -226,6 +214,12 @@ Strafgesetzbuch – Einführungsgesetz
 
 31.1
 
+Art. 12a
+
+Vermummungsverbot und Verbot des Mitführens gefährlicher
+Gegenstände
+1 Wer sich bei Veranstaltungen mit einem gesteigerten Gemeingebrauch
+des öffentlichen Grundes unkenntlich macht oder Gegenstände mit sich
 führt, die die körperliche Integrität schädigen oder materielle Schäden
 verursachen können, wird mit Busse bestraft.
 2 Die Oberamtsperson kann, auf Antrag der Kantonspolizei und der
@@ -268,21 +262,26 @@ von Bellechasse und über die Gefängnisse.
 2
 Der Vollzug der gemeinnützigen Arbeit wird durch die
 Spezialgesetzgebung geregelt.
-Art. 16
-b) Beginn der Vollstreckung
-Das für den Vollzug der strafrechtlichen Sanktionen zuständige Amt
-bestimmt den Beginn der Vollstreckung der rechtskräftigen Urteile, sofern
-nicht der zuständige Richter die sofortige Vollstreckung angeordnet hat
+
 5
 
 Strafgesetzbuch – Einführungsgesetz
 
+Art. 16
+
 31.1
 
+b) Beginn der Vollstreckung
+
+Das für den Vollzug der strafrechtlichen Sanktionen zuständige Amt
+bestimmt den Beginn der Vollstreckung der rechtskräftigen Urteile, sofern
+nicht der zuständige Richter die sofortige Vollstreckung angeordnet hat
 oder der Verurteilte sich auf eigenes Verlangen bereits im Straf- oder
 Massnahmenvollzug befindet.
 Art. 17
+
 c) Vollzugskosten
+
 Der Verurteilte beteiligt sich gemäss den Bestimmungen des Bundesrechts
 und des Konkordats über den strafrechtlichen Freiheitsentzug an
 Erwachsenen an den Kosten des Straf- oder Massnahmenvollzugs.
@@ -293,10 +292,13 @@ a) Inkasso
 Die Behörde, die den Entscheid erlassen hat, ist für das Inkasso der
 Geldstrafe, der Busse und der Verfahrenskosten sowie für die damit
 zusammenhängenden Massnahmen zuständig.
-
 Art. 19
+
 b) Forderungen und Kostenerlass
-1 Die Forderungen des Staates verjähren nach zehn Jahren und sind
+
+1
+
+Die Forderungen des Staates verjähren nach zehn Jahren und sind
 verzinslich. Die Bestimmungen des Obligationenrechts gelten im Übrigen
 sinngemäss.
 2 Der Erlös der Geldstrafen und Bussen fällt dem Staat zu; anders lautende
@@ -304,23 +306,26 @@ Bestimmungen bleiben vorbehalten.
 3 Der Erlass der Verfahrenskosten und deren Stundung richten sich nach
 der Strafprozessordnung.
 Art. 20
+
 Andere Massnahmen
+
+1
+
 Die anderen Massnahmen werden gemäss den Bestimmungen des
 Bundesrechts und des kantonalen Rechts vollzogen. Artikel 5 bleibt
 vorbehalten.
 2 Die Bestimmungen über die Teilung der eingezogenen Vermögenswerte
 bleiben vorbehalten. Der Erlös fällt dem Staate zu; anders lautende
 Bestimmungen bleiben vorbehalten.
-1
-
 Art. 21
+
 Bekanntgabe von Personendaten
+
 Die für den Vollzug der strafrechtlichen Sanktionen zuständige Behörde,
 die für die Bewährungshilfe zuständige Behörde und die
 Strafvollzugsbehörden können einander mit einem Abrufverfahren Daten
 bekannt geben, die zur Identifizierung der verurteilten Personen dienen
 oder die die ausgesprochenen strafrechtlichen Sanktionen betreffen.
-
 6
 
 Strafgesetzbuch – Einführungsgesetz
@@ -330,9 +335,7 @@ Strafgesetzbuch – Einführungsgesetz
 5. KAPITEL
 Schlussbestimmungen
 Art. 22
-
 Aufhebung bisherigen Rechts
-
 Folgende Erlasse werden aufgehoben:
 a) das Einführungsgesetz vom 9. Mai 1974 zum Strafgesetzbuch (SGF
 31.1);

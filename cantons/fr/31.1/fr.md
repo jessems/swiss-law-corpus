@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "31.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/24604/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/24608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5506"
 format: "pdf"
 ---
@@ -14,6 +14,7 @@ Loi
 du 6 octobre 2006
 
 d’application du code pénal (LACP)
+
 Le Grand Conseil du canton de Fribourg
 Vu le code pénal suisse du 21 décembre 1937, dans sa teneur selon les
 modifications du 13 décembre 2002 et du 24 mars 2006 (ci-après : le code
@@ -25,8 +26,12 @@ Décrète :
 CHAPITRE PREMIER
 Dispositions générales
 Art. 1
+
 Champ d’application
-1 La présente loi régit l’application du code pénal. Elle détermine en
+
+1
+
+La présente loi régit l’application du code pénal. Elle détermine en
 particulier les autorités compétentes et pose les règles en matière
 d’application et d’exécution des sanctions pénales.
 2 Elle fixe aussi les contraventions de police et les dispositions générales
@@ -34,7 +39,9 @@ applicables aux infractions de droit cantonal.
 3 La procédure pénale et les organes chargés de l’administration de la
 justice sont déterminés par la législation spéciale.
 Art. 2
+
 Droit complémentaire
+
 Le Conseil d’Etat édicte les dispositions nécessaires concernant
 notamment :
 a) l’application et l’exécution des sanctions pénales ;
@@ -56,17 +63,19 @@ Art. 3
 
 En général
 
+1
+
 Sauf disposition contraire, la Direction chargée de l’application et de
 l’exécution des sanctions pénales 1) est l’autorité compétente et l’autorité
 d’exécution au sens du code pénal.
 2 Les décisions des autorités administratives sont sujettes à recours
 conformément au code de procédure et de juridiction administrative.
-1
-
 1) Actuellement : Direction de la sécurité et de la justice.
 
 Art. 4
+
 Levée de l’interdiction d’exercer une profession
+
 L’autorité compétente pour lever l’interdiction d’exercer une profession ou
 pour en limiter la durée ou le contenu est le magistrat ou le président du
 tribunal qui a connu de la cause.
@@ -83,12 +92,12 @@ convention établissant le montant des dommages et intérêts ou de
 l’indemnité pour tort moral dû par l’auteur de l’infraction.
 3 La procédure est gratuite.
 4 Lors du jugement, le juge informe le lésé du prescrit de l'article 73 du
-
 code pénal et, le cas échéant, de celui de l'article 240 al. 4 du code de
 procédure pénale.
-
 Art. 6
+
 Violation d’une obligation d’entretien
+
 Les autorités suivantes ont qualité pour porter plainte pour violation d’une
 obligation d’entretien au sens de l’article 217 al. 1 du code pénal :
 a) la commission sociale ;
@@ -100,11 +109,14 @@ c) les justices de paix.
 
 Code pénal – Loi d'application
 
+Art. 7
+
 31.1
 
-Art. 7
 Grâce
+
 1 Le droit de grâce est exercé par le Grand Conseil dans les causes jugées
+
 par les autorités cantonales en application du code pénal, d’une autre loi
 fédérale ou du droit cantonal.
 2 Le recours en grâce, qui doit être motivé, est adressé au Conseil d’Etat.
@@ -115,9 +127,10 @@ renseignements utiles.
 suspension provisoire de la peine prononcée, jusqu’à droit connu sur le
 recours en grâce, notamment lorsque à défaut de cette mesure la grâce
 serait rendue illusoire.
-
 Art. 8
+
 Perquisition en droit pénal administratif
+
 L’autorité compétente pour désigner l’officier public qui assiste à la
 perquisition ordonnée en application de la loi fédérale sur le droit pénal
 administratif est le procureur général.
@@ -125,22 +138,24 @@ CHAPITRE 3
 Infractions au droit cantonal
 1. Dispositions générales
 Art. 9
-
 Principes
-
 1 Sont des infractions au droit cantonal :
-
 a) les contraventions de police prévues aux articles 11 à 14 ;
 b) les infractions au droit cantonal administratif et de procédure prévues
 par la législation spéciale.
 2 La poursuite et le jugement des infractions ont lieu conformément à la loi
-sur la justice.
+sur la justice. Les lois prévoyant une procédure d’amendes d’ordre sont
+réservées.
 3 Seules les contraventions de droit cantonal commises sur le territoire du
 canton sont réprimées par le droit fribourgeois.
 Art. 10
+
 Droit applicable
+
 1 Les dispositions des articles 103 à 109 du code pénal sont applicables par
-analogie aux infractions au droit cantonal.
+
+analogie aux infractions au droit cantonal. Les lois prévoyant une procédure
+d’amendes d’ordre sont réservées.
 
 3
 
@@ -148,20 +163,17 @@ Code pénal – Loi d'application
 
 31.1
 
+2
+
 Toutefois, sauf disposition légale contraire, les infractions au droit
 cantonal sont punissables même quand elles ont été commises par
 négligence.
 3 Les dispositions concernant la responsabilité de l’entreprise (art. 102 et
 102a du code pénal) s’appliquent par analogie.
-2
-
 4 Le minimum de l’amende est toujours de 50 francs.
-
 2. Contraventions de police
 Art. 11
-
 Contraventions à des prescriptions ou mesures de police
-
 Est punie d’amende la personne qui :
 a) contrevient aux décisions prises par l’autorité de police pour maintenir
 ou rétablir l’ordre, la sécurité et la tranquillité publics ;
@@ -201,11 +213,11 @@ Code pénal – Loi d'application
 
 31.1
 
+3
+
 Le matériel porté ou utilisé en violation de l’interdiction peut être
 séquestré par la Police cantonale au titre de mesures de sûreté provisoire,
 au sens de l’article 263 al. 3 CPP.
-3
-
 Art. 13
 
 Mendicité
@@ -289,9 +301,7 @@ prononcées.
 CHAPITRE 5
 Dispositions finales
 Art. 22
-
 Abrogations
-
 Sont abrogées :
 a) la loi du 9 mai 1974 d’application du code pénal (RSF 31.1) ;
 b) la loi du 7 décembre 1967 concernant la modification du tarif, la
@@ -301,10 +311,12 @@ perception et la répartition des amendes (RSF 31.6).
 
 Code pénal – Loi d'application
 
+Art. 23
+
 31.1
 
-Art. 23
 Modifications
+
 Les actes législatifs suivants sont modifiés selon les dispositions figurant
 dans l’annexe, qui fait partie intégrante de la présente loi :
 1. la loi du 23 mai 1986 sur le contrôle des habitants (RSF 114.21.1) ;
@@ -339,6 +351,7 @@ diminution de l’aire agricole (RSF 635.6.1) ;
 (RSF 710.1) ;
 19. la loi du 12 novembre 1964 sur la police du feu et la protection contre
 les éléments naturels (RSF 731.0.1) ;
+
 7
 
 Code pénal – Loi d'application
