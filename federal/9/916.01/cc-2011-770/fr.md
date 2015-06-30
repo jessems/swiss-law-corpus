@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2015-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150601-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er juin 2015)
+du 26 octobre 2011 (Etat le 1er juillet 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7920,8 +7920,11 @@ des céréales, des aliments pour animaux, des oléagineux,
 des marchandises dont les sous-produits de transformation
 servent à l’alimentation des animaux et des céréales secondaires
 pour l’alimentation humaine
-Numéro
-tarifaire
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 0505.9011
 0511.9919
@@ -7965,50 +7968,50 @@ tarifaire
 
 60
 
-Droit de Numéro
-douane par tarifaire
+4.70
+3.70
+10.00 *
+1.00 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+10.00 *
+0.00
+0.00
+0.70
+0.70
+3.70
+0.00
+1.80 *
+1.80 *
+1.70 *
+3.90 *
+42.00
+1.00 *
+12.00
+18.00 *
+18.00 *
+0.20
+18.00 *
+3.00
+0.55 *
+57.00
+18.00 *
+20.00 *
+22.00 *
+23.00 *
+23.00 *
+25.00 *
+19.70 *
+
+Numéro Droit de
+tarifaire douane par
 100 kg brut
 (CHF)
 [1]
-
-4.70
-3.70
-5.00 *
-0.50 *
-4.00 *
-4.00 *
-0.40 *
-4.00 *
-4.00 *
-0.40 *
-5.00 *
-0.00
-0.00
-0.70
-0.70
-3.70
-0.00
-1.50 *
-1.50 *
-1.50 *
-3.70 *
-42.00
-0.50 *
-12.00
-16.00 *
-16.00 *
-0.20
-16.00 *
-3.00
-0.45 *
-57.00
-16.00 *
-17.00 *
-20.00 *
-20.00 *
-21.00 *
-22.00 *
-17.70 *
 
 0508.0091
 0708.9010
@@ -8049,23 +8052,17 @@ douane par tarifaire
 1103.2012
 1104.1290
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 4.70
-4.00 *
-0.50 *
-5.00 *
-4.00 *
-0.40 *
-4.00 *
-4.00 *
-0.40 *
-4.00 *
-5.00 *
+9.00 *
+1.00 *
+10.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
+10.00 *
 0.00
 0.00
 0.00
@@ -8075,24 +8072,30 @@ douane par tarifaire
 40.00
 55.00
 51.50
-16.00 *
-0.35 *
+18.00 *
+0.70 *
 43.00
 1.20
 0.00
-1.00 *
-16.00 *
+1.00
+18.00 *
 0.00
 0.10
-16.00 *
-16.00 *
-15.00 *
-24.30
 18.00 *
+18.00 *
+18.00 *
+24.30
 20.00 *
-14.70 *
-20.00 *
-20.60 *
+23.00 *
+16.70 *
+23.00 *
+21.15 *
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 0511.9110
 0709.9991
@@ -8133,50 +8136,50 @@ douane par tarifaire
 1103.2022
 1104.1912
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 0.00
 12.00
-5.00 *
-4.00 *
-0.40 *
-4.00 *
-4.00 *
-0.40 *
-4.00 *
-5.00 *
-0.50 *
+10.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
+10.00 *
+1.00 *
 0.00
 0.00
 0.00
 0.00
 0.00
-16.00 *
-16.00 *
-16.00 *
-8.00 *
-16.00 *
-16.00 *
+18.00 *
+18.00 *
+18.00 *
+8.50 *
+17.00 *
+18.00 *
 3.00
-16.00 *
-16.00 *
-16.00 *
+18.00 *
+18.00 *
+18.00 *
 3.00
 0.00
+18.00 *
+18.00 *
 16.00 *
-15.00 *
-15.00 *
-0.45 *
+0.55 *
 14.00
 1.70
 17.00
-20.55 *
-21.00 *
-20.00 *
+21.15 *
+23.00 *
+23.00 *
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 0511.9911
 0712.9070
@@ -8217,60 +8220,57 @@ douane par tarifaire
 1103.2092
 1104.1922
 
-Droit de
-douane par
-100 kg brut
-(CHF)
-[1]
-
 3.70
 12.00
-5.00 *
-0.40 *
-4.00 *
-4.00 *
-0.40 *
-4.00 *
-4.00 *
-0.50 *
-5.00 *
+10.00 *
+0.90 *
+9.00 *
+9.00 *
+0.90 *
+9.00 *
+9.00 *
+1.00 *
+10.00 *
 0.00
 0.00
 0.00
 0.00
 3.70
-15.00 *
-15.00 *
-15.00 *
-0.50 *
-2.40 *
-2.00 *
-16.00 *
+18.00 *
+18.00 *
+17.00 *
+0.50
+2.55 *
+4.00 *
+18.00 *
 0.00
-1.00 *
+1.00
 7.00
 0.10
-16.00 *
-15.00 *
-0.45 *
-1.50 *
-20.00 *
 18.00 *
-20.00 *
+18.00 *
+0.55 *
+1.60 *
+23.00 *
+19.00 *
+23.00 *
 26.00
 0.00
-22.00 *
-24.00 *
+25.00 *
+25.00 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 mai 2015, en vigueur depuis le
-1er juin 2015 (RO 2015 1523).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 juin 2015, en vigueur depuis le
+1er juil. 2015 (RO 2015 2483).
 
 916.01
 
 O sur les importations agricoles
 
-Numéro
-tarifaire
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1104.1929
 1104.2320
@@ -8327,22 +8327,16 @@ tarifaire
 1511.9091
 1512.2110
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
-25.30 *
+25.55 *
 7.00
-25.30 *
+25.55 *
 2.70
-7.70 *
+12.70 *
 2.70
 0.00
 3.70
 24.35
-0.30 *
+0.30
 43.75
 0.10
 0.10
@@ -8387,6 +8381,12 @@ douane par tarifaire
 0.00
 0.00
 0.00
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1104.1993
 1104.2390
@@ -8443,15 +8443,9 @@ douane par tarifaire
 1512.1110
 1512.2910
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
-26.00 *
+29.00 *
 28.35
-24.00 *
+25.00 *
 0.00
 0.00
 3.70
@@ -8492,7 +8486,7 @@ douane par tarifaire
 0.65
 2.70
 9.70
-3.00 *
+3.00
 0.00
 0.00
 0.00
@@ -8503,6 +8497,12 @@ douane par tarifaire
 0.00
 0.00
 0.00
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1104.2220
 1104.2912
@@ -8559,20 +8559,14 @@ douane par tarifaire
 1512.1911
 1513.1110
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
-20.55 *
-19.00 *
-25.00 *
+21.10 *
+22.00 *
+28.00 *
 8.70
 9.70
 4.70
 1.70
-3.00 *
+3.00
 0.10
 0.10
 0.10
@@ -8619,6 +8613,12 @@ douane par tarifaire
 0.00
 0.00
 0.00
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1104.2230
 1104.2923
@@ -8675,18 +8675,12 @@ douane par tarifaire
 1512.1991
 1513.1911
 
-Droit de
-douane par
-100 kg brut
-(CHF)
-[1]
-
-17.70 *
+19.70 *
 0.70
 2.70
 10.70
 1.70
-0.00
+2.00 *
 3.70
 0.10
 0.10
@@ -8740,8 +8734,13 @@ douane par
 
 916.01
 
-Numéro
-tarifaire
+Production agricole
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1513.1991
 1514.1110
@@ -8764,14 +8763,6 @@ tarifaire
 3505.1010
 3823.1210
 
-Production agricole
-
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8783,7 +8774,7 @@ douane par tarifaire
 0.00
 0.00
 0.00
-6.00 *
+6.00
 0.00
 0.00
 0.00
@@ -8792,6 +8783,12 @@ douane par tarifaire
 0.00
 0.00
 3.70
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1513.2110
 1514.1910
@@ -8814,12 +8811,6 @@ douane par tarifaire
 3505.2010
 3823.1910
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8837,9 +8828,15 @@ douane par tarifaire
 0.00
 0.00
 7.00
-161.40 *
+161.50 *
 11.70
 0.00
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1513.2911
 1514.9110
@@ -8861,12 +8858,6 @@ douane par tarifaire
 2309.9082
 3809.1010
 
-Droit de Numéro
-douane par tarifaire
-100 kg brut
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8877,15 +8868,21 @@ douane par tarifaire
 0.00
 0.00
 0.00
-6.00 *
+6.00
 0.00
 1.00
 0.00
 0.00
 2.70
 3.00
-9.20 *
+10.25 *
 17.70
+
+Numéro Droit de
+tarifaire douane par
+100 kg brut
+(CHF)
+[1]
 
 1513.2991
 1514.9910
@@ -8907,12 +8904,6 @@ douane par tarifaire
 2309.9089
 3823.1110
 
-Droit de
-douane par
-100 kg brut
-(CHF)
-[1]
-
 0.00
 0.00
 0.00
@@ -8923,14 +8914,14 @@ douane par
 1.70
 0.00
 0.00
-10.00 *
+10.00
 13.00
 0.00
 0.00
 5.00
 0.00
-9.20 *
-9.20 *
+10.25 *
+10.25 *
 0.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -9021,8 +9012,9 @@ Contingent tarifaire
 36
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. II al. 3 de l’O du
-23 oct. 2013 (RO 2013 3931), le ch. I de l’O de l’OFAG du 27 avr. 2015, en vigueur
-depuis le 15 mai 2015 (RO 2015 1209).
+23 oct. 2013 (RO 2013 3931), le ch. I de l’O de l’OFAG du 27 avr. 2015
+(RO 2015 1209) et le ch. I de l’O du 20 mai 2015, en vigueur depuis le 1er juil. 2015
+(RO 2015 1759).
 Applicable à partir du 1er juil. 2012.
 
 63
@@ -9271,12 +9263,15 @@ Désignation de la marchandise
 09
 09.1
 09.1.1
+
 09.2
 
 Œufs d’oiseaux, en coquille, dont:
 Œufs de consommation
 Augmentation temporaire
-du contingent tarifaire pour 2013
+du contingent tarifaire pour 2015
+Augmentation temporaire
+du contingent tarifaire pour 2016
 Œufs de fabrication destinés à l’industrie alimentaire
 
 10
@@ -9293,6 +9288,8 @@ Produits d’œufs autres que séchés
 6866
 [2]
 
+09.1.2
+
 [1]
 
 Contingent tarifaire
@@ -9301,6 +9298,7 @@ Contingent tarifaire
 
 33 735
 16 428
+1 000
 1 000
 17 307
 
@@ -9497,10 +9495,6 @@ Numéro du contingent tarifaire
 
 Désignation de la marchandise
 
-Contingent tarifaire
-(en tonnes)
-[1]
-
 26
 
 Froment (blé) dur, pour l’alimentation humaine
@@ -9515,10 +9509,19 @@ Céréales panifiables
 70 000
 [2]
 
-28
+27.1
 
+Augmentation temporaire
+du contingent tarifaire pour 2015
 Céréales secondaire destinées à l’alimentation humaine
 
+28
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+20 000
 70 000
 [2]
 
@@ -9526,13 +9529,22 @@ Céréales secondaire destinées à l’alimentation humaine
 L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
-[2] Le contingent tarifaire peut être dépassé.
 
 68
 
 O sur les importations agricoles
 
+Numéro du contingent tarifaire
+
+Désignation de la marchandise
+
 916.01
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+[2] Le contingent tarifaire peut être dépassé.
 
 13. Marché du vin, du jus de raisin et du moût de raisin
 Numéro du contingent tarifaire
@@ -9574,12 +9586,12 @@ Annexe 437
 Libération du contingent tarifaire de céréales panifiables
 Partie de contingent tarifaire
 
-Périodes réservées à l’importation au taux du contingent
+Période réservée à l’importation au taux du contingent
 
 30 000 t brut
 30 000 t brut
-5 000 t brut
-5 000 t brut
+20 000 t brut
+10 000 t brut
 
 5 janvier – 31 décembre
 7 avril – 31 décembre
@@ -9590,8 +9602,8 @@ Périodes réservées à l’importation au taux du contingent
 
 70
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 29 oct. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 4003).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 20 mai 2015, en vigueur depuis le
+1er juil. 2015 (RO 2015 1761).
 
 O sur les importations agricoles
 
