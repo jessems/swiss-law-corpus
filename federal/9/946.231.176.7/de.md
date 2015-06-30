@@ -4,8 +4,8 @@ sr: "946.231.176.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/121"
 title: "Verordnung vom 26. Februar 2014 über Massnahmen gegen gewisse Personen aus der Ukraine"
 lang: "de"
-version: "2015-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150401-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/121/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-121-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aus der Ukraine
 
 946.231.176.7
 
-vom 26. Februar 2014 (Stand am 1. April 2015)
+vom 26. Februar 2014 (Stand am 1. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -30,7 +30,6 @@ Sperrung von Geldern und wirtschaftlichen Ressourcen
 
 trolle der natürlichen Personen, Unternehmen und Organisationen gemäss Anhang
 befinden, sind gesperrt.
-
 2 Ausnahmsweise kann die Direktion für Völkerrecht (DV) des Eidgenössischen
 
 Departements für auswärtige Angelegenheiten (EDA) nach Rücksprache mit den
@@ -92,7 +91,6 @@ Meldepflichten
 
 lichen Ressourcen wissen, von denen anzunehmen ist, dass sie unter die Sperrung
 nach Artikel 1 Absatz 1 fallen, müssen dies der DV unverzüglich melden.
-
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
@@ -103,8 +101,8 @@ Art. 5
 
 Artikel 1 Absatz 1 verfügt oder diese ins Ausland überweist, wird mit Busse von bis
 zum zehnfachen Betrag dieser Gelder oder wirtschaftlichen Ressourcen bestraft.
-
 2 Wer vorsätzlich oder fahrlässig die Meldepflichten verletzt, wird mit Busse bis zu
+
 20 000 Franken bestraft.
 3 Das Bundesgesetz vom 22. März 19742 über das Verwaltungsstrafrecht ist an-
 
@@ -167,20 +165,22 @@ Yuriy Volodymyrovych KOLOBOV, geboren am 8. April 1973,
 ehemaliger Finanzminister
 Volodymyr Vasylovych KOZAK, geboren am 9. August 1959,
 ehemaliger Minister für Infrastruktur
-Olena Leonidivna LUKASH, geboren am 12. November 1976,
-ehemalige Justizministerin
+
 3
 
 4
 
 Bereinigt gemäss Ziff. I der V des EDA vom 7. März 2014 (AS 2014 635), Ziff. I und II
-der V des EDA vom 29. Dez. 2014 (AS 2015 51) und Ziff. I der V des EDA vom
-13. März 2015, in Kraft seit 1. April 2015 (AS 2015 937).
+der V des EDA vom 29. Dez. 2014 (AS 2015 51), Ziff. I der V des EDA vom
+13. März 2015 (AS 2015 937) und vom 5. Juni 2015, in Kraft seit 1. Juli 2015
+(AS 2015 2029).
 
 Massnahmen gegen gewisse Personen aus der Ukraine. V
 
 946.231.176.7
 
+Olena Leonidivna LUKASH, geboren am 12. November 1976,
+ehemalige Justizministerin
 Mykola Volodymyrovych PRYSYAZHNYUK, geboren am 3. Januar 1960,
 ehemaliger Minister für Agrarpolitik und Nahrungsmittelindustrie
 Viktor Pavlovych PSHONKA, geboren am 6. Februar 1954,
@@ -206,9 +206,6 @@ Viktor Ivanovych RATUSHNIAK, geboren am 16. Oktober 1959,
 ehemaliger stellvertretender Innenminister
 Dmytro Volodymyrovych TABACHNYK, geboren 28. November 1963,
 ehemaliger Minister für Bildung und Wissenschaft
-Viktor Viktorovych Yanukovych, geboren 16. Juli 1981,
-Sohn des ehemaligen Staatspräsidenten, Mitglied der Werchowna Rada
-(ukrainisches Parlament)
 
 5
 
