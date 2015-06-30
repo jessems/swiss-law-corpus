@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordinanza del DFI del 23 novembre 2005 sugli oggetti che vengono a contatto con le mucose, la pelle e i capelli nonché sulle candele, sui fiammiferi, sugli accendini e sugli articoli per scherzi (Ordinanza sugli oggetti che vengono a contatto con il corpo umano, OCCU)"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20140101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20140101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli oggetti che vengono a contatto con le mucose,
 la pelle e i capelli nonché sulle candele, sui fiammiferi,
 sugli accendini e sugli articoli per scherzi
 (Ordinanza sugli oggetti che vengono a contatto con il corpo umano)1
-del 23 novembre 2005 (Stato 1° gennaio 2014)
+del 23 novembre 2005 (Stato 1° luglio 2015)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 31 capoverso 5, 38–40, 41 capoverso 2, 42 capoversi 2 e 3, 43
@@ -226,10 +226,12 @@ d.
 
 sostanze di cui all’allegato 4 OCos;
 
-e.
+e.18
 
-sostanze di cui all’articolo 5 lettere g–i dell’ordinanza del 18 maggio 200518
-sui prodotti chimici;
+le sostanze classificate come cancerogene, mutagene e tossiche per la riproduzione (CMR) delle categorie 1A, 1B o 2 conformemente alla versione del
+regolamento (CE) n. 1272/2008 di cui all’allegato 2 numero 1 OPChim;
+sono applicabili le disposizioni transitorie di cui all’allegato 2 numero 4
+OPChim;
 
 f.
 
@@ -259,7 +261,8 @@ sono ammesse le combinazioni di diversi conservanti che figurano nella OCos.21
 Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
 (RU 2008 1161).
 RS 817.023.31
-RS 813.11
+Nuovo testo giusta il n. II 5 dell’O del DFI del 5 giu. 2015, in vigore dal 1° lug. 2015
+(RU 2015 1981).
 Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
 (RU 2013 5301).
 Introdotto dal n. I dell’O del DFI del 25 nov. 2013, in vigore dal 1° gen. 2014
@@ -871,7 +874,8 @@ la o-nitrobenzaldeide;
 
 g.
 
-il solfuro d’ammonio, l’idrogensolfuro d’ammonio ed i polisolfuri d’ammonio;
+il solfuro d’ammonio, l’idrogensolfuro d’ammonio ed i polisolfuri
+d’ammonio;
 
 h.
 
@@ -973,6 +977,7 @@ Disposizioni transitorie della modifica del 25 novembre 201359
 
 presente ordinanza possono essere importati, fabbricati e caratterizzati secondo il
 diritto anteriore fino al 31 dicembre 2015. Essi possono essere consegnati ai consumatori fino a esaurimento delle scorte. È fatto salvo il capoverso 2.
+
 55
 56
 57
@@ -1217,6 +1222,7 @@ Solvent Orange 7
 Solvent Red 24
 Solvent Red 49
 Solvent Violet 9
+Solvent Yellow 1
 
 12768-78-4
 3761-53-3
@@ -1251,6 +1257,7 @@ Solvent Violet 9
 85-83-6
 509-34-2
 467-63-0
+60-09-3
 
 44025
 16150
@@ -1285,6 +1292,7 @@ Solvent Violet 9
 26105
 45170:1
 42555:1
+11000
 
 64
 
@@ -1302,15 +1310,12 @@ Numero CAS
 
 Numero CI
 
-Solvent Yellow 1
 Solvent Yellow 2
 Solvent Yellow 3
 
-60-09-3
 60-11-7
 97-56-3
 
-11000
 11020
 11160
 
@@ -1395,36 +1400,52 @@ Requisiti di sicurezza e metodi di prova
 
 SN EN 1400-1:2002
 
+GU C 38
+del 17.2.2009,
+pag. 12
+GU C 38
+del 17.2.2009,
+pag. 12
+
 Articoli per puericultura – Succhietti
 per neonati e bambini piccoli –
 Parte 1: requisiti generali di sicurezza e
 informazioni relative al prodotto
+GU C 38
 Articoli per puericultura – Succhietti
+del 17.2.2009,
 per neonati e bambini piccoli –
+pag. 12
 Parte 2: Requisiti meccanici e prove
+GU C 38
 Articoli per puericultura – Succhietti
+del 17.2.2009,
 per neonati e bambini piccoli –
+pag. 12
 Parte 3: Requisiti chimici e prove
+GU C 38
 Articoli per puericultura – Sacche porta
-bambini e supporti – Requisiti di sicurezza e
-metodi di prova
+del 17.2.2009,
+bambini e supporti – Requisiti di sicurezza
+pag. 13
+e metodi di prova
+GU C 38
 Articoli per puericultura – Sacche porta
-bambini e supporti – Requisiti di sicurezza e
-metodi di prova
+del 17.2.2009,
+bambini e supporti – Requisiti di sicurezza
+pag. 13
+e metodi di prova
+Articoli per puericultura – Zaini porta-bambini – GU C 38
+del 17.2.2009,
+Requisiti di sicurezza e metodi di prova –
+pag. 13
+Parte 1: Zaini porta-bambini con telaio
+GU C 38
 Articoli per puericultura –
-Zaini porta-bambini – Requisiti di sicurezza e
-metodi di prova – Parte 1: Zaini porta-bambini
-con telaio
-Articoli per puericultura – Parte 1: Dispositivi
-per bere – Requisiti generali meccanici e
-prove
-
-GU C 38
 del 17.2.2009,
-pag. 12
-GU C 38
-del 17.2.2009,
-pag. 12
+Parte 1: Dispositivi per bere –
+pag. 14
+Requisiti generali meccanici e prove
 
 SN EN 1400-2:2002
 SN EN 1400-3:2002
@@ -1432,31 +1453,11 @@ SN EN 1466:2004
 SN EN 12586:1999 con
 emendamento AC:2002
 SN EN 13209-1:2004
-
 SN EN 14350-1:2004
 
 67
 
 68
-
-GU C 38
-del 17.2.2009,
-pag. 12
-GU C 38
-del 17.2.2009,
-pag. 12
-GU C 38
-del 17.2.2009,
-pag. 13
-GU C 38
-del 17.2.2009,
-pag. 13
-GU C 38
-del 17.2.2009,
-pag. 13
-GU C 38
-del 17.2.2009,
-pag. 14
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del DFI del 13 ott. 2010 (RU 2010 4763).
 Aggiornato dal n. II cpv. 2 dell’O del DFI del 21 dic. 2011 (RU 2012 401) e dal n. II
@@ -1473,7 +1474,8 @@ Derrate alimentari e oggetti d’uso
 Allegato 469
 (art. 15)
 
-Norme tecniche concernenti gli oggetti d’uso per lattanti e bambini piccoli70
+Norme tecniche concernenti gli oggetti d’uso per lattanti e
+bambini piccoli70
 Numero
 
 Titolo
@@ -1491,8 +1493,8 @@ Articoli per puericultura – Succhietti per neonati
 e bambini piccoli – Parte 2: Requisiti meccanici
 e prove
 Articoli per puericultura – Succhietti per neonati
-e bambini piccoli – Parte 3: Requisiti chimici e
-prove
+e bambini piccoli – Parte 3: Requisiti chimici
+e prove
 Articoli per puericultura – Sacche porta bambini
 e supporti – Requisiti di sicurezza e metodi
 di prova
@@ -1831,7 +1833,7 @@ SN EN 14682:2007
 
 Sicurezza dell’abbigliamento per bambini –
 Cordoncini e lacci nell’abbigliamento per
-bambini – Specifiche
+bambini –-Specifiche
 
 GU C 115 del
 13.4.2011,

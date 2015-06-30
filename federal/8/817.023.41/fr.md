@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20140101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20140101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ la peau ou le système pileux et capillaire, et sur les bougies,
 les allumettes, les briquets et les articles de farces et attrapes
 (Ordonnance sur les objets destinés à entrer en contact
 avec le corps humain)1
-du 23 novembre 2005 (Etat le 1er janvier 2014)
+du 23 novembre 2005 (Etat le 1er juillet 2015)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, 38 à 40, 41, al. 2, 42, al. 2 et 3, 43, al. 3, et 80, al. 9,
@@ -47,6 +47,10 @@ al. 1, ODAlOUs et leur étiquetage,
 cuir,
 8.4 cordons et cordons coulissants sur des vêtements d’enfants;
 
+b.
+
+aux bougies, allumettes, briquets, articles de farces et attrapes.
+
 RO 2005 6487
 1
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
@@ -63,18 +67,15 @@ Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er
 1
 
 817.023.41
-b.
 
 Denrées alimentaires et objets usuels
 
-aux bougies, allumettes, briquets, articles de farces et attrapes.
-
 Chapitre 2
-Objets usuels destinés à entrer en contact avec les muqueuses,
-la peau ou le système pileux et capillaire
+Objets usuels destinés à entrer en contact avec les muqueuses, la peau
+ou le système pileux et capillaire
 Section 1
-Exigences s’appliquant aux objets contenant du métal et destinés
-à entrer en contact avec la peau5
+Exigences s’appliquant aux objets contenant du métal et destinés à
+entrer en contact avec la peau5
 Art. 26
 
 Objets contenant du nickel7
@@ -104,6 +105,7 @@ Objets contenant du cadmium
 1 Les objets ci-après ne doivent pas comporter de parties métalliques dont la teneur
 
 en cadmium est supérieure à 0,01 % du poids du métal:
+a.
 
 5
 6
@@ -114,6 +116,9 @@ en cadmium est supérieure à 0,01 % du poids du métal:
 11
 
 2
+
+les perles en métal et les autres éléments en métal utilisés dans la fabrication
+des bijoux;
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le
 1er janv. 2014 (RO 2013 5301).
@@ -133,14 +138,9 @@ selon le ch. I de l’O du DFI du 21 déc. 2011, en vigueur depuis le 1er fév. 
 
 O sur les objets destinés à entrer en contact avec le corps humain
 
-817.023.41
-
-a.
-
-les perles en métal et les autres éléments en métal utilisés dans la fabrication
-des bijoux;
-
 b.
+
+817.023.41
 
 les parties en métal des articles de bijouterie et de bijouterie fantaisie et des
 accessoires pour les cheveux incluant bracelets, colliers, bagues, bijoux de
@@ -153,9 +153,9 @@ Art. 2b13
 
 Objets contenant du plomb
 
-1 Les objets mentionnés à l’art. 2a, al. 1, ne doivent pas contenir de parties métalli-
+1 Les objets mentionnés à l’art. 2a, al. 1, ne doivent pas contenir de parties métal-
 
-ques externes dont la teneur en plomb est supérieure à 0,05 % du poids du métal.
+liques externes dont la teneur en plomb est supérieure à 0,05 % du poids du métal.
 2 L’al. 1 ne s’applique pas aux objets d’occasion visés à l’art. 1, al. 4, let. a, de la loi
 
 fédérale du 12 juin 2009 sur la sécurité des produits14.
@@ -187,6 +187,12 @@ Devoir de diligence
 Les personnes qui pratiquent le piercing, le tatouage et le maquillage permanent sur
 des tiers doivent prendre toutes les précautions raisonnablement nécessaires afin de
 prévenir la transmission de toute infection.
+Art. 5
+
+Exigences s’appliquant au piercing, aux couleurs de tatouage et aux
+couleurs de maquillage permanent
+
+1 Le piercing ne doit provoquer aucune coloration durable de la peau.
 
 12
 13
@@ -200,14 +206,9 @@ RS 930.11
 3
 
 817.023.41
-Art. 5
 
 Denrées alimentaires et objets usuels
 
-Exigences s’appliquant au piercing, aux couleurs de tatouage
-et aux couleurs de maquillage permanent
-
-1 Le piercing ne doit provoquer aucune coloration durable de la peau.
 2 Les couleurs de tatouage et les couleurs de maquillage permanent ne doivent pas
 
 mettre en danger la santé du consommateur lorsqu’elles sont utilisées conformément
@@ -230,11 +231,11 @@ d.
 
 les substances figurant à l’annexe 4 OCos;
 
-e.
-
-les substances visées à l’art. 5, let. g à i, de l’ordonnance du 18 mai 2005 sur
-les produits chimiques17;
-
+e.17 les substances classées comme étant cancérogènes, mutagènes ou toxiques
+pour la reproduction (CMR), de catégorie 1A, 1B ou 2 conformément à la
+version du règlement (CE) no 1272/2008 mentionnée à l’annexe 2, ch. 1,
+OChim; les dispositions transitoires de l’annexe 2, ch. 4, OChim
+s’appliquent.
 f.
 
 les substances aromatisantes et les substances parfumantes.
@@ -265,7 +266,8 @@ est exclu.20
 Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
 1er avril 2008 (RO 2008 1161).
 RS 817.023.31
-RS 813.11
+Nouvelle teneur selon le ch. II 5 de l’O du DFI du 5 juin 2015, en vigueur depuis le
+1er juil. 2015 (RO 2015 1981).
 Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
 (RO 2013 5301).
 Introduit par le ch. I de l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014
@@ -279,8 +281,8 @@ Art. 6
 
 817.023.41
 
-Exigences s’appliquant à l’hygiène des couleurs de tatouage,
-des couleurs de maquillage permanent et des tiges de piercing21
+Exigences s’appliquant à l’hygiène des couleurs de tatouage, des
+couleurs de maquillage permanent et des tiges de piercing21
 
 1 Les couleurs de tatouage et les couleurs de maquillage permanent doivent être
 
@@ -290,8 +292,8 @@ première utilisation. Une fois l’emballage ouvert, il faut prendre toutes les
 
 Art. 723
 
-Exigences concernant les appareils et les instruments utilisés
-pour le piercing, le tatouage et le maquillage permanent
+Exigences concernant les appareils et les instruments utilisés pour le
+piercing, le tatouage et le maquillage permanent
 
 Les appareils et les instruments, ou les parties de ceux-ci, utilisés pour le piercing, le
 tatouage et le maquillage permanent doivent être stériles dans la mesure où ils entrent en contact avec la peau des consommateurs.
@@ -318,8 +320,7 @@ l’année) jusqu’à laquelle la couleur conserve ses caractéristiques spéci
 dans des conditions de conservation appropriées;
 e.
 
-les conditions de conservation qui doivent être respectées pour que la
-conservation minimale soit garantie;
+les conditions de conservation qui doivent être respectées pour que la conservation minimale soit garantie;
 
 f.
 
@@ -973,23 +974,21 @@ présente ordonnance peuvent être fabriqués, importés et remis au consommateu
 selon l’ancien droit jusqu’au 31 octobre 2011 (un an après l’entrée en vigueur).
 2 Les objets non conformes à l’art. 22, al. 1ter, dans la modification du 13 octobre
 
-2010 de la présente ordonnance peuvent être fabriqués, importés et remis au
-consommateur selon l’ancien droit jusqu’au 31 décembre 2011.
+2010 de la présente ordonnance peuvent être fabriqués, importés et remis au consommateur selon l’ancien droit jusqu’au 31 décembre 2011.
 
 Dispositions transitoires de la modification du 21 décembre 201159
 Les objets non conformes à l’art. 2a dans la modification du 21 décembre 2011 de la
-présente ordonnance peuvent être fabriqués, étiquetés, importés et remis aux
-consommateurs selon l’ancien droit jusqu’au 31 juillet 2012.
+présente ordonnance peuvent être fabriqués, étiquetés, importés et remis aux consommateurs selon l’ancien droit jusqu’au 31 juillet 2012.
 
 Dispositions transitoires relatives à la modification du
 25 novembre 201360
 1 Les objets non conformes à la modification du 25 novembre 2013 de la présente
 
-ordonnance peuvent être importés, fabriqués et étiquetés selon l’ancien droit jusqu’au 31 décembre 2015. Ils peuvent être remis au consommateur jusqu’à épuisement des stocks. L’al. 2 demeure réservé.
+ordonnance peuvent être importés, fabriqués et étiquetés selon l’ancien droit
+jusqu’au 31 décembre 2015. Ils peuvent être remis au consommateur jusqu’à épuisement des stocks. L’al. 2 demeure réservé.
 2 Les objets non conformes à l’art. 2b, dans la version du 25 novembre 2013 de la
 
-présente ordonnance, peuvent être importés, fabriqués, étiquetés et remis au
-consommateur selon l’ancien droit jusqu’au 31 décembre 2014.
+présente ordonnance, peuvent être importés, fabriqués, étiquetés et remis au consommateur selon l’ancien droit jusqu’au 31 décembre 2014.
 56
 57
 58
@@ -1019,12 +1018,12 @@ Titre
 SN EN 1811:2011
 avec rectificatif AC:2012
 
-Méthode d’essai de référence relative à la libération du nickel
-par les assemblages de tiges qui sont introduites dans les parties
+Méthode d’essai de référence relative à la libération du nickel par
+les assemblages de tiges qui sont introduites dans les parties
 percées du corps humain et les produits destinés à entrer en
 contact direct et prolongé avec la peau
-Méthode de simulation de l’usure et de la corrosion pour
-la détermination du nickel libéré par les objets revêtus
+Méthode de simulation de l’usure et de la corrosion pour la
+détermination du nickel libéré par les objets revêtus
 Méthode d’essai de référence relative à la libération du nickel par
 les parties des montures de lunettes et lunettes de soleil destinées
 à entrer en contact direct et prolongé avec la peau
@@ -1052,8 +1051,8 @@ Denrées alimentaires et objets usuels
 Annexe 1a63
 (art. 5, al. 3, let. a)
 
-Liste des amines aromatiques interdites dans les couleurs
-de tatouage et les couleurs de maquillage permanent
+Liste des amines aromatiques interdites dans les couleurs de
+tatouage et les couleurs de maquillage permanent
 No CAS64
 
 Numéro d’index
@@ -1181,8 +1180,8 @@ O sur les objets destinés à entrer en contact avec le corps humain
 Annexe 2
 (art. 5, al. 3, let. b)
 
-Liste des colorants interdits dans les couleurs de tatouage
-et les couleurs de maquillage permanent
+Liste des colorants interdits dans les couleurs de tatouage et les
+couleurs de maquillage permanent
 Nom CI65
 
 N° CAS
@@ -1325,14 +1324,14 @@ O sur les objets destinés à entrer en contact avec le corps humain
 Annexe 2a66
 (art. 5, al. 3bis)
 
-Liste des métaux lourds et autres substances dont
-les concentrations dans les couleurs de tatouage et les couleurs
-de maquillage permanent ne peuvent pas être supérieures
-aux concentrations ci-dessous
+Liste des métaux lourds et autres substances dont les
+concentrations dans les couleurs de tatouage et les couleurs de
+maquillage permanent ne peuvent pas être supérieures aux
+concentrations ci-dessous
 Elément ou composé
 
-Concentration maximale dans
-le produit prêt à l’emploi
+Concentration maximale dans le
+produit prêt à l’emploi
 
 1 Métaux lourds
 Arsenic (As)
@@ -1382,8 +1381,8 @@ Denrées alimentaires et objets usuels
 Annexe 368
 (art. 10, 11, al. 3, et 12, al. 1)
 
-Normes techniques s’appliquant aux lentilles
-de contact cosmétiques afocales69
+Normes techniques s’appliquant aux lentilles de contact
+cosmétiques afocales69
 N° de référence
 
 Titre
@@ -1415,8 +1414,8 @@ O sur les objets destinés à entrer en contact avec le corps humain
 Annexe 470
 (art. 15)
 
-Normes techniques s’appliquant aux objets usuels destinés
-aux nourrissons et aux enfants en bas âge71
+Normes techniques s’appliquant aux objets usuels destinés aux
+nourrissons et aux enfants en bas âge71
 Numéro
 
 Titre
@@ -1435,31 +1434,29 @@ relatives au produit
 JO C 38 du
 Articles de puériculture – Sucettes pour
 17.2.2009, p. 12
-nourrissons et jeunes enfants –
-Partie 2: Exigences mécaniques et essais
+nourrissons et jeunes enfants – Partie 2:
+Exigences mécaniques et essais
 JO C 38 du
 Articles de puériculture – Sucettes pour
 17.2.2009, p. 12
 nourrissons et jeunes enfants – Partie 3:
 Exigences chimiques et essais
-Articles de puériculture – Couffins et
-JO C 38 du
-supports – Exigences de sécurité et méthodes
-17.2.2009, p. 13
-d’essai
-JO C 38 du
-Articles de puériculture – Attache-sucette –
+Articles de puériculture – Couffins et supports – JO C 38 du
 17.2.2009, p. 13
 Exigences de sécurité et méthodes d’essai
+Articles de puériculture – Attache-sucette –
+JO C 38 du
+Exigences de sécurité et méthodes d’essai
+17.2.2009, p. 13
 Articles de puériculture – Porte-enfants –
 JO C 38 du
 Exigences de sécurité et méthodes d’essai –
 17.2.2009, p. 13
 Partie 1: Porte-enfants dorsaux avec armature
-JO C 38 du
 Articles de puériculture – Articles pour
-17.2.2009, p. 14
+JO C 38 du
 l’alimentation liquide – Partie 1: Exigences
+17.2.2009, p. 14
 générales et mécaniques et essais
 
 SN EN 1400-1:2002
@@ -1493,8 +1490,8 @@ Denrées alimentaires et objets usuels
 Annexe 572
 (art. 20, al. 1)
 
-Normes techniques pour la détermination de la résistance
-des produites textiles au feu73
+Normes techniques pour la détermination de la résistance des
+produites textiles au feu73
 Numéro
 
 Titre
@@ -1527,15 +1524,14 @@ l’O du DFI du 25 nov. 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 5301)
 Les normes mentionnées peuvent être consultées ou commandées auprès de l’Association
 suisse de normalisation (SNV), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
-817.023.41
-
 O sur les objets destinés à entrer en contact avec le corps humain
 
+817.023.41
 Annexe 674
 (art. 21, al. 1)
 
-Textiles et articles en cuir qui ne peuvent contenir aucun
-des colorants azoïques visés à l’art. 21, al. 1
+Textiles et articles en cuir qui ne peuvent contenir aucun des
+colorants azoïques visés à l’art. 21, al. 1
 Ne peuvent contenir aucun des colorants azoïques visés à l’art. 21, al. 1, les textiles,
 les articles en cuir et les parties teintes de ceux-ci susceptibles d’entrer en contact
 direct et prolongé avec le corps humain, tels que:
@@ -1751,14 +1747,15 @@ o-anisidine
 
 612-099-00-3
 
+817.023.41
+
 O sur les objets destinés à entrer en contact avec le corps humain
 
-817.023.41
 Annexe 875
 (art. 21, al. 2)
 
-Normes techniques s’appliquant à la détermination
-des amines aromatiques76
+Normes techniques s’appliquant à la détermination des
+amines aromatiques76
 Numéro
 
 Titre
