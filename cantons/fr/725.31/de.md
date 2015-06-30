@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "725.31"
 title: "Reglement über die Hundehaltung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/30141/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/30144/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6278"
 format: "pdf"
 ---
@@ -610,11 +610,11 @@ Franken pro Ereignis für Personen- und Sachschäden vorsieht.
 
 12
 
+725.31
+
 Hundehaltung – R
 
 Art. 51
-
-725.31
 
 Streunende oder nicht versicherte Hunde (Art. 42 HHG)
 
@@ -626,12 +626,114 @@ Million Franken pro Fall mit einer Franchise von 500 Franken zu Lasten
 der geschädigten Person.
 2 Die Versicherungsprämie wird auf alle im Kanton steuerpflichtigen
 Hundehalterinnen und -halter verteilt.
+IIIa. KAPITEL
+Sanktionen (Art. 44 ff. HHG)
+Art. 51a Ordnungsbussen (Art. 44a HHG)
+Widerhandlungen gegen die Artikel 20 Abs. 2, 35 Abs. 2, 36 Abs. 1 und 38
+Abs. 1 und 2 des Gesetzes vom 2. November 2006 über die Hundehaltung
+sowie gegen Artikel 49 Abs. 1 dieses Reglements werden mit einer
+Ordnungsbusse im Sinne von Artikel 44a HHG bestraft.
+Art. 51b
+
+Pauschalbetrag der Ordnungsbussen
+
+Es gelten die folgenden Pauschalbeträge für Ordnungsbussen:
+Pauschalbetrag
+Fr.
+
+Nr.
+
+Widerhandlungen
+
+FR 101
+
+Verbringen von verbotenen,
+gesetzeswidrig gehaltenen Hunden (ohne
+Leine und/oder Maulkorb) in das
+Kantonsgebiet für einen längeren als den
+gesetzlich erlaubten Zeitraum
+(Art. 20 Abs. 2 HHG)
+
+300.–
+
+FR 102
+
+Verbringen von verbotenen,
+gesetzeswidrig gehaltenen Hunden (ohne
+Leine und/oder Maulkorb) in das
+Kantonsgebiet bis zum Ablauf des
+gesetzlich erlaubten Zeitraums
+(Art. 20 Abs. 2 HHG)
+
+250.–
+
+13
+
+725.31
+
+Hundehaltung – R
+
+Pauschalbetrag
+Fr.
+
+Nr.
+
+Widerhandlungen
+
+FR 103
+
+Verbringen von verbotenen,
+gesetzeskonform gehaltenen Hunden (mit
+Leine und/oder Maulkorb) in das
+Kantonsgebiet für einen längeren als den
+gesetzlich erlaubten Zeitraum
+(Art. 20 Abs. 2 HHG)
+
+200.–
+
+FR 104
+
+Schlecht erzogener, nicht unter Kontrolle
+stehender Hund
+(Art. 35 Abs. 2 HHG)
+
+100.–
+
+FR 105
+
+Anwendung verbotener Praktiken
+(Art. 36 Abs. 1 HHG)
+
+250.–
+
+FR 106
+
+Hund, der landwirtschaftlichen Betrieben,
+der Natur oder anderen Tieren Schaden
+zufügt
+(Art. 38 Abs. 1 HHG)
+
+150.–
+
+FR 107
+
+Verstoss gegen die Vorschriften über den
+eingeschränkten Zutritt
+(Art. 38 Abs. 2 HHG / Art. 49 Abs. 1
+HHR)
+
+150.–
+
 4. KAPITEL
 Gebühren (Art. 45 ff HHG)
 1. Kantonale Hundesteuer
 Art. 52
+
 Betrag der Steuer (Art. 45 Abs. 1 HHG)
-1 Die auf dem Gebiet des Kantons Freiburg wohnhaften ordentlichen
+
+1
+
+Die auf dem Gebiet des Kantons Freiburg wohnhaften ordentlichen
 Hundehalterinnen und -halter müssen pro Hund und Jahr eine Steuer von
 100 Franken entrichten. Der Betrag muss innert 30 Tagen ab
 Rechnungsstellung bezahlt werden.
@@ -644,11 +746,20 @@ Steuernachweis (Art. 48 HHG)
 1 Gleichzeitig mit der Rechnung wird den Hundehalterinnen und -haltern
 
 ein Steuernachweis zugestellt.
-2 Der Steuernachweis wird erst rechtswirksam, wenn die Steuerrechnung
-vollumfänglich bezahlt ist.
 
+14
+
+Hundehaltung – R
+
+725.31
+
+2 Der Steuernachweis wird erst rechtswirksam, wenn die Steuerrechnung
+
+vollumfänglich bezahlt ist.
 Art. 54
+
 Gebühr (Art. 45 Abs. 2 HHG)
+
 Für jeden ausgestellten Steuernachweis wird eine Verwaltungsgebühr von 5
 Franken erhoben. Dazu kommt eine Gebühr, mit der die
 Versicherungsprämie nach Artikel 51 abgedeckt wird.
@@ -660,16 +771,7 @@ a) Fälle der Steuerbefreiung
 als gemeinnützig anerkannten Zentrum ausgebildet wurden und die zum
 Ziel die soziale und professionelle Integration der Hundehalterin oder des
 Hundehalters haben.
-
-13
-
-Hundehaltung – R
-
-725.31
-
-2
-
-Ebenfalls von der Steuer befreit sind Hunde, die zur aktiven Rettung
+2 Ebenfalls von der Steuer befreit sind Hunde, die zur aktiven Rettung
 eingesetzt werden, wie Trümmersuchhunde, Lawinenhunde und
 Flächensuchhunde, sowie Hunde, die im Rahmen des Projekts zur
 Vorbeugung von Bissverletzungen eingesetzt werden.
@@ -690,18 +792,21 @@ Nachsuche von verletzten oder toten Tieren: vom Amt für Wald, Wild
 und Fischerei.
 2 Die Steuerbefreiung betrifft die nach den Artikeln 52 und 54 geschuldete
 Steuer und Gebühr.
+
+15
+
+Hundehaltung – R
+
+725.31
+
 2. Hundesteuer der Gemeinden
 Art. 57
-
 Händlerinnen und Händler (Art. 51 HHG)
-
 Wenn das Gemeindereglement die Erhebung einer kommunalen
 Hundesteuer vorsieht, wird die Steuer für Händlerinnen und Händler mit
 Hundehandelspatent nach Artikel 59 berechnet.
 Art. 58
-
 Befreiung
-
 Die Fälle der Steuerbefreiung gemäss Artikel 55 gelten auch für die
 Gemeindehundesteuer.
 3. Besteuerung der Händlerinnen und Händler mit Patent
@@ -711,12 +816,6 @@ Berechnung der Steuer
 Hundehandelspatent entrichten müssen, setzt sich aus folgenden Elementen
 zusammen:
 a) einer Grundgebühr von 150 Franken;
-14
-
-Hundehaltung – R
-
-725.31
-
 b) einer Umsatzgebühr von 10 Franken für jeden umgesetzten Hund.
 2 Die Höhe der Umsatzgebühr wird aufgrund der Anzahl der Geschäfte, die
 im Gesuch um das Hundehandelspatent angegeben wurde, provisorisch
@@ -726,27 +825,30 @@ Grundlage der in der Datenbank ANIS gespeicherten Daten erfolgen.
 Umsatzgebühren tiefer ansetzen als in Absatz 1 dieses Artikels vorgesehen.
 4. Erhebung und Hinterziehung
 Art. 60
-
 Im Verlauf des Jahres geborene oder erworbene Hunde
-
 1 Für die Haltung von Hunden, die im Verlaufe des Jahres geboren oder
-
 erworben wurden, wird die ganze Jahressteuer erhoben.
 2 Die Steuer wird innert einer Frist von drei Monaten nach der Geburt oder
 dem Erwerb des Hundes in Rechnung gestellt.
 Art. 61
-
 Bezugsbehörde
-
-1
-
-Die Besteuerung der Hunde untersteht der Finanzverwaltung. Für die
+1 Die Besteuerung der Hunde untersteht der Finanzverwaltung. Für die
 Ausführung gewisser Aufgaben wird sie von den Oberämtern unterstützt.
 2 Der kantonale Finanzdienst kann mit der Erhebung der Gemeindesteuer
 für die Hunde beauftragt werden. Die Inkassoprovision beträgt 5 %.
+16
+
+Hundehaltung – R
+
 Art. 62
+
+725.31
+
 Hinterziehung der Hundesteuer (Art. 49 HHG)
-1 Jede Hinterziehung der Hundesteuer wird von der Kantons- oder
+
+1
+
+Jede Hinterziehung der Hundesteuer wird von der Kantons- oder
 Gemeindebehörde dem Oberamt angezeigt, das über den begangenen
 Verstoss entscheidet.
 2 Die ausgesprochene Busse fällt dem Staat zu. Sie beträgt mindestens 140
@@ -756,19 +858,9 @@ Kosten und Rechtsmittel
 Art. 62a Kosten
 Der Tarif der Kosten des Amts wird in einer besonderen Verordnung
 geregelt.
-
-15
-
-Hundehaltung – R
-
 Art. 63
-
-725.31
-
 Rechtsmittel
-
 1 Beschwerden gegen Entscheide, die im Auftrag der Direktion vom Amt
-
 betreffend Hundehandelspatente getroffenen werden, sind direkt an die
 Verwaltungsrechtliche Abteilung des Kantonsgerichts zu richten.
 2…
@@ -785,11 +877,20 @@ Bewilligungs- oder Anerkennungsgesuchen verwendet werden.
 Verfahren der Zivil-, Straf- und Verwaltungsrechtspflege bleiben
 vorbehalten.
 Art. 65
+
 Sicherheit
+
 Die mit der Bearbeitung der Personendaten betrauten Personen sind für die
 Sicherheit dieser Daten verantwortlich. Sie ergreifen alle zweckmässigen
 Massnahmen.
+
+17
+
+Hundehaltung – R
+
 Art. 66
+
+725.31
 
 Aufbewahrung und Vernichtung
 
@@ -804,17 +905,8 @@ Art. 67
 Artikel 24 des vorliegenden Reglements bis am 30. Juni 2008 an das Amt
 gerichtet werden.
 2 Für verspätete Gesuche gilt sinngemäss Artikel 26.
-
-16
-
-Hundehaltung – R
-
 Art. 68
-
-725.31
-
 Änderung bisherigen Rechts
-
 Das Reglement vom 20. Juni 2000 über die Jagd sowie den Schutz wild
 lebender Säugetiere und Vögel und ihrer Lebensräume (JaR) (SGF 922.11)
 wird wie folgt geändert:
@@ -829,8 +921,10 @@ a) der Beschluss vom 21. Dezember 1982 betreffend die Hundesteuer
 b) die Verordnung vom 26. Juni 2007 über die Hundehaltung (HHV) (SGF
 725.31).
 Art. 70
+
 Inkrafttreten
+
 Dieses Reglement wird rückwirkend auf den 1. Januar 2008 in Kraft
 gesetzt.
 
-17
+18
