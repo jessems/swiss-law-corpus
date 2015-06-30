@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.410"
 title: "Règlement d'application de la loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/59147/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/226029/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11193"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement d'application
 de la loi sur le fonds d'aide aux communes (RALFAC)
 
 Etat au
-er
-1 août 2013
+1er janvier 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 20011);
@@ -70,18 +69,12 @@ Contenu
 Art. 6 1La demande comprend une description détaillée de l'investissement
 pour lequel l'aide est requise.
 
-o
-
-FO 2003 N 82
-1)
-RSN 172.41
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+FO 2003 No 82
+1) RSN 172.41
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-3)
-RSN 171.1
+(FO 2013 N° 31), avec effet au 1er août 2013.
+3) RSN 171.1
 
 1
 
@@ -220,16 +213,35 @@ partiellement ou totalement par le fonds.
 Calcul du subside
 d'aide à la fusion
 
-Art. 17 1Le subside octroyé pour la fusion est calculé en multipliant, pour
-chacune des communes fusionnées, le montant de 400 francs par le chiffre de
-leur population, pondéré par le coefficient d'impôt relatif moyen et l'inverse du
-revenu fiscal relatif moyen de l'ensemble des communes fusionnées.
+Art. 174) 1Le subside octroyé pour les projets de fusion de communes soumis
+à la population des communes concernées jusqu'au 31 décembre 2016 est de:
+a) 800 francs par habitant, si la fusion a été acceptée;
+b) 600 francs par habitant, si la fusion a été rejetée et qu'un nouveau projet de
+fusion réunissant au moins deux communes parties au premier projet est
+accepté jusqu'au 31 décembre 2020.
 2
+
+Le subside octroyé pour les projets de fusion de communes qui ne
+remplissent pas les conditions de l'alinéa premier est de 200 francs par
+habitant.
+3
+
+Ces montants sont pondérés par le coefficient d'impôt relatif moyen et
+l'inverse du revenu fiscal moyen de l'ensemble des communes concernées.
+4
 
 Le chiffre de la population ainsi que le coefficient d'impôt relatif moyen et le
 revenu fiscal relatif moyen sont ceux connus au moment de la décision
 préalable rendue par le Conseil d'Etat en application de l'article 21 ci-après.
+
+4)
+
+Teneur selon A du 22 juin 2015 (FO 2015 N° 25) avec effet rétroactif au 1 er janvier 2015
+
 3
+
+172.410
+5
 
 Exceptionnellement, le Conseil d'Etat peut allouer un subside supérieur au
 montant par habitant fixé à l'alinéa premier, s'agissant de communes dans une
@@ -244,10 +256,6 @@ sur une population de 2500 habitants.
 Un plafond plus élevé, de 5000 habitants au maximum, peut
 exceptionnellement être admis pour des communes de plus de 10.000
 habitants.
-
-3
-
-172.410
 Aide en cas de
 fusions
 successives
@@ -259,7 +267,7 @@ pour le calcul du ou des subsides complémentaires.
 Convention de
 fusion
 
-Art. 204) 1Les communes qui envisagent une fusion adoptent une convention
+Art. 205) 1Les communes qui envisagent une fusion adoptent une convention
 de fusion qui comprend au moins les indications suivantes:
 a) noms des anciennes communes et nom de la commune fusionnée;
 b) date de la fusion;
@@ -300,6 +308,14 @@ La fusion exige l'accord de toutes les communes intéressées.
 
 Une fois acquis l'accord de celles-ci, la convention de fusion est transmise au
 Conseil d'Etat, pour sanction.
+
+5)
+
+4
+
+Teneur selon A du 23 avril 2007 (FO 2007 N° 30)
+
+172.410
 6
 
 La sanction n'intervient qu'après l'approbation de la fusion par le Grand
@@ -308,31 +324,21 @@ soumise au référendum facultatif.
 Versement du
 subside
 
-Art. 225) 1Le subside d'aide à la fusion est versé en 3 tranches successives,
+Art. 226) 1Le subside d'aide à la fusion est versé en 3 tranches successives,
 le premier tiers étant versé l'année de l'entrée en vigueur de la fusion.
 2
 
 L'Etat peut, selon ses disponibilités, verser des acomptes annuels supérieurs
 à ceux prévus à l'alinéa 1er et diminuer ainsi l'échelonnement des versements.
 
-4)
-5)
-
-4
-
-Teneur selon A du 23 avril 2007 (FO 2007 N° 30)
-er
-Teneur selon A du 24 octobre 2012 (FO 2012 N° 44) avec effet au 1 novembre 2012
-
-172.410
 V. Dispositions finales
 Abrogation
 
 Art. 23 Sont abrogés:
 – le règlement d'exécution de la loi concernant la création et l'utilisation du
 fonds de compensation destiné à venir en aide aux communes dont la
-situation financière est difficile, du 8 février 19526),
-– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20027).
+situation financière est difficile, du 8 février 19527),
+– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20028).
 
 Exécution
 
@@ -353,7 +359,9 @@ neuchâteloise.
 
 6)
 7)
+8)
 
+Teneur selon A du 24 octobre 2012 (FO 2012 N° 44) avec effet au 1 er novembre 2012
 RLN II 354
 Non publié
 
