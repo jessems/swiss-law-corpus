@@ -4,8 +4,8 @@ sr: "0.232.141.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/942_941_941"
 title: "Ausführungsordnung vom 19. Juni 1970 zum Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens"
 lang: "de"
-version: "2014-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20140701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20140701-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/942_941_941/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-942_941_941-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1977
 In Kraft getreten für die Schweiz am 24. Januar 1978
 In der ab 1. Juli 2010 geltenden Fassung3
 
-(Stand am 1. Juli 2014)
+(Stand am 1. Juli 2015)
 
 Teil A
 Einleitende Regeln
@@ -294,8 +294,8 @@ Im Antrag können für verschiedene Bestimmungsstaaten verschiedene Anmelder ang
 
 e)
 
-Ist der Anmelder bei dem als Anmeldeamt handelnden nationalen Amt registriert, so kann der Antrag die Nummer oder sonstige Angabe enthalten,
-unter welcher der Anmelder registriert ist.
+Ist der Anmelder bei dem als Anmeldeamt handelnden nationalen Amt registriert, so kann der Antrag die Nummer oder sonstige Angabe enthalten, unter
+welcher der Anmelder registriert ist.
 
 4.6
 
@@ -463,8 +463,7 @@ der die frühere Recherche durchgeführt worden ist, zu bezeichnen;
 ii)
 
 so kann der Antrag gegebenenfalls eine Erklärung enthalten, dass die internationale Anmeldung die gleiche oder im wesentlichen gleiche ist wie die
-Anmeldung, hinsichtlich der die frühere Recherche durchgeführt wurde,
-oder dass die internationale Anmeldung die gleiche oder im wesentlichen
+Anmeldung, hinsichtlich der die frühere Recherche durchgeführt wurde, oder dass die internationale Anmeldung die gleiche oder im wesentlichen
 gleiche wie diese frühere Anmeldung ist, ausser dass sie in einer anderen
 Sprache eingereicht worden ist.
 
@@ -593,7 +592,8 @@ die Beschreibung irgendeines Weges zur Ausführung (gleichgültig, ob
 er als der beste angesehen wird) genügen, so hat die Nichtangabe des
 besten Weges zur Ausführung in diesem Staat keine Folgen;
 vi) ist im einzelnen anzugeben, falls dies nicht nach der Beschreibung oder
-der Natur der Erfindung offensichtlich ist, in welcher Weise der Gegenstand der Erfindung gewerblich verwertet, hergestellt und verwendet werden kann oder, wenn er nur verwendet werden kann, auf welche
+der Natur der Erfindung offensichtlich ist, in welcher Weise der Gegenstand der Erfindung gewerblich verwertet, hergestellt und verwendet
+werden kann oder, wenn er nur verwendet werden kann, auf welche
 Weise er verwendet werden kann; der Begriff «gewerblich» ist im weitesten Sinne wie in der Pariser Verbandsübereinkunft zum Schutz des
 gewerblichen Eigentums zu verstehen.
 
@@ -693,8 +693,8 @@ einen kennzeichnenden Teil – eingeleitet durch die Worte «dadurch gekennzeich
 bezeichnet, für die in Verbindung mit den unter Ziffer i angegebenen
 Merkmalen Schutz begehrt wird.
 
-Fordert das nationale Recht des Bestimmungsstaats die in Absatz b vorgeschriebene Art der Formulierung der Ansprüche nicht, so hat der Nichtgebrauch dieser Formulierung in diesem Staat keine Folgen, sofern die Art
-der Formulierung der Ansprüche dem nationalen Recht dieses Staats genügt.
+Fordert das nationale Recht des Bestimmungsstaats die in Absatz b vorgeschriebene Art der Formulierung der Ansprüche nicht, so hat der Nichtgebrauch dieser Formulierung in diesem Staat keine Folgen, sofern die Art der
+Formulierung der Ansprüche dem nationalen Recht dieses Staats genügt.
 Abhängige Ansprüche
 
 a)
@@ -729,8 +729,7 @@ Gebrauchsmuster
 
 Jeder Bestimmungsstaat, in dem auf der Grundlage einer internationalen Anmeldung
 um die Erteilung eines Gebrauchsmusters nachgesucht wird, kann hinsichtlich der in
-den Regeln 6.1–6.4 geregelten Fragen an Stelle dieser Regeln sein nationales
-Gebrauchsmusterrecht anwenden, sobald mit der Bearbeitung der internationalen
+den Regeln 6.1–6.4 geregelten Fragen an Stelle dieser Regeln sein nationales Gebrauchsmusterrecht anwenden, sobald mit der Bearbeitung der internationalen
 Anmeldung in diesem Staat begonnen worden ist, unter der Voraussetzung, dass
 dem Anmelder eine Frist von mindestens zwei Monaten nach Ablauf der nach
 Artikel 22 massgeblichen Frist gewährt wird, damit er seine Anmeldung den genannten Bestimmungen des nationalen Rechts anpassen kann.
@@ -1212,8 +1211,9 @@ einer Abbildung auf den einzelnen Blättern verdeckt wird.
 
 j)
 
-Die einzelnen Abbildungen sind auf einem Blatt oder mehreren Blättern ohne Platzverschwendung vorzugsweise im Hochformat und eindeutig voneinander getrennt anzuordnen. Sind die Abbildungen nicht im Hochformat dargestellt, so sind sie im Querformat mit dem Kopf der Abbildungen auf der
-linken Seite des Blattes anzuordnen.
+Die einzelnen Abbildungen sind auf einem Blatt oder mehreren Blättern ohne Platzverschwendung vorzugsweise im Hochformat und eindeutig voneinander getrennt anzuordnen. Sind die Abbildungen nicht im Hochformat
+dargestellt, so sind sie im Querformat mit dem Kopf der Abbildungen auf
+der linken Seite des Blattes anzuordnen.
 
 k)
 
@@ -1345,8 +1345,7 @@ a)
 
 Wenn die Sprache, in der die internationale Anmeldung eingereicht worden
 ist, von der Internationalen Recherchenbehörde, die die internationale Recherche durchführen soll, nicht zugelassen ist, muss der Anmelder innerhalb
-eines Monats nach Eingang der internationalen Anmeldung beim Anmeldeamt bei diesem Amt eine Übersetzung der internationalen Anmeldung in
-einer Sprache einreichen, die sowohl:
+eines Monats nach Eingang der internationalen Anmeldung beim Anmeldeamt bei diesem Amt eine Übersetzung der internationalen Anmeldung in einer Sprache einreichen, die sowohl:
 i) eine von dieser Behörde zugelassene Sprache; als auch
 ii) eine Veröffentlichungssprache; und
 iii) eine vom Anmeldeamt nach Regel 12.1 Absatz a zugelassene Sprache
@@ -1413,8 +1412,8 @@ c)
 
 Hat der Anmelder die in Absatz a genannte Übersetzung nicht innerhalb der
 in diesem Absatz genannten Frist eingereicht, fordert ihn das Anmeldeamt
-auf, die erforderliche Übersetzung innerhalb von 16 Monaten nach dem Prioritätsdatum einzureichen und gegebenenfalls die Gebühr für verspätete Einreichung nach Absatz e zu entrichten. Geht die Übersetzung beim Anmeldeamt ein, bevor dieses Amt die Aufforderung nach dem vorangehenden
-Satz abgesandt hat, gilt sie als vor Ablauf der Frist nach Absatz a eingegangen.
+auf, die erforderliche Übersetzung innerhalb von 16 Monaten nach dem Prioritätsdatum einzureichen und gegebenenfalls die Gebühr für verspätete Einreichung nach Absatz e zu entrichten. Geht die Übersetzung beim Anmeldeamt ein, bevor dieses Amt die Aufforderung nach dem vorangehenden Satz
+abgesandt hat, gilt sie als vor Ablauf der Frist nach Absatz a eingegangen.
 
 Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
@@ -1452,9 +1451,8 @@ a)
 
 Hat der Anmelder gemäss Regel 4.12 beantragt, dass die Internationale Recherchenbehörde die Ergebnisse einer früheren Recherche, die von derselben
 oder einer anderen Internationalen Recherchenbehörde oder von einem nationalen Amt durchgeführt worden ist, berücksichtigt, so muss der Anmelder
-vorbehaltlich der Absätze c–f beim Anmeldeamt zusammen mit der internationalen Anmeldung eine Kopie der Ergebnisse der früheren Recherche einreichen in der Form, in der sie von der betreffenden Behörde oder dem
-betreffenden Amt abgefasst worden sind (zum Beispiel in Form eines Recherchenberichts, einer Auflistung der zum Stand der Technik gehörenden
-Unterlagen oder eines Prüfungsberichts).
+vorbehaltlich der Absätze c–f beim Anmeldeamt zusammen mit der internationalen Anmeldung eine Kopie der Ergebnisse der früheren Recherche einreichen in der Form, in der sie von der betreffenden Behörde oder dem betreffenden Amt abgefasst worden sind (zum Beispiel in Form eines
+Recherchenberichts, einer Auflistung der zum Stand der Technik gehörenden Unterlagen oder eines Prüfungsberichts).
 
 b)
 
@@ -1492,10 +1490,10 @@ e)
 
 Wenn der Antrag eine Erklärung gemäss Regel 4.12 Ziffer ii enthält mit der
 Massgabe, dass die internationale Anmeldung die gleiche oder im wesentlichen gleiche ist wie die Anmeldung, hinsichtlich der die frühere Recherche
-durchgeführt wurde, oder dass die internationale Anmeldung die gleiche
-oder im wesentlichen gleiche ist wie diese frühere Anmeldung, ausser dass
-sie in einer anderen Sprache eingereicht worden ist, so ist es nicht erforderlich, die in Absatz b Ziffern i und ii genannte Kopie oder Übersetzung nach
-den genannten Absätzen einzureichen.
+durchgeführt wurde, oder dass die internationale Anmeldung die gleiche oder im wesentlichen gleiche ist wie diese frühere Anmeldung, ausser dass sie
+in einer anderen Sprache eingereicht worden ist, so ist es nicht erforderlich,
+die in Absatz b Ziffern i und ii genannte Kopie oder Übersetzung nach den
+genannten Absätzen einzureichen.
 
 f)
 
@@ -2052,7 +2050,8 @@ nationalen oder internationalen Anmeldung
 
 a)
 
-Wird für die internationale Anmeldung nach Artikel 8 die Priorität einer früheren nationalen oder internationalen Anmeldung beansprucht, so hat der
+Wird für die internationale Anmeldung nach Artikel 8 die Priorität einer
+früheren nationalen oder internationalen Anmeldung beansprucht, so hat der
 Anmelder, vorbehaltlich der Absätze b und bbis, spätestens 16 Monate nach
 dem Prioritätsdatum eine vom Hinterlegungsamt beglaubigte Abschrift dieser früheren Anmeldung («Prioritätsbeleg») beim Internationalen Büro oder
 beim Anmeldeamt einzureichen, sofern dieser Prioritätsbeleg nicht schon
@@ -2079,8 +2078,9 @@ Internationalen Büro beantragen, dass es den Prioritätsbeleg aus der digitalen
 c)
 
 Werden die Erfordernisse keines der drei vorstehenden Absätze erfüllt, so
-kann jedes Bestimmungsamt vorbehaltlich des Absatzes d den Prioritätsanspruch unberücksichtigt lassen mit der Massgabe, dass kein Bestimmungsamt den Prioritätsanspruch unberücksichtigt lassen darf, ohne dem Anmelder zuvor Gelegenheit zu geben, den Prioritätsbeleg innerhalb einer den
-Umständen angemessenen Frist einzureichen.
+kann jedes Bestimmungsamt vorbehaltlich des Absatzes d den Prioritätsanspruch unberücksichtigt lassen mit der Massgabe, dass kein Bestimmungsamt den Prioritätsanspruch unberücksichtigt lassen darf, ohne dem
+Anmelder zuvor Gelegenheit zu geben, den Prioritätsbeleg innerhalb einer
+den Umständen angemessenen Frist einzureichen.
 
 d)
 
@@ -2151,8 +2151,7 @@ begründet worden ist, als dessen Staatsangehörige.
 
 c)
 
-Wird die internationale Anmeldung beim Internationalen Büro als Anmeldeamt eingereicht, so ersucht dieses in den in den Verwaltungsvorschriften
-genannten Fällen das nationale Amt des betreffenden Vertragsstaats oder das
+Wird die internationale Anmeldung beim Internationalen Büro als Anmeldeamt eingereicht, so ersucht dieses in den in den Verwaltungsvorschriften genannten Fällen das nationale Amt des betreffenden Vertragsstaats oder das
 für diesen Staat handelnde Amt, die Frage nach Absatz a zu entscheiden.
 Das Internationale Büro unterrichtet den Anmelder hiervon. Der Anmelder
 kann eine Stellungnahme direkt beim nationalen Amt einreichen. Das nationale Amt entscheidet diese Frage unverzüglich.
@@ -2460,8 +2459,7 @@ Reicht der Anmelder, sei es nach Aufforderung nach Absatz a oder auf sonstige We
 einen in Absatz a genannten fehlenden Teil beim Anmeldeamt ein, um die
 internationale Anmeldung zu vervollständigen, so wird dieser Teil in die
 Anmeldung aufgenommen, und das Anmeldeamt berichtigt das internationale Anmeldedatum zu dem Datum, an dem dieser Teil beim Anmeldeamt
-eingegangen ist, benachrichtigt den Anmelder davon und verfährt nach
-Massgabe der Verwaltungsvorschriften.
+eingegangen ist, benachrichtigt den Anmelder davon und verfährt nach Massgabe der Verwaltungsvorschriften.
 
 d)
 
@@ -2552,14 +2550,14 @@ Unvereinbarkeit mit nationalem Recht
 a)
 
 Ist eine der Regeln 20.3 Absätze a Ziffer ii und b Ziffer ii, 20.5 Absätze a
-Ziffer ii und d, und 20.6 am 5. Oktober 2005 nicht mit dem vom Anmeldeamt anzuwendenden nationalen Recht vereinbar, so gelten die betreffenden Regeln für eine bei diesem Anmeldeamt eingereichte internationale
-Anmeldung nicht, solange die Unvereinbarkeit besteht, sofern dieses Amt
-das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.10
+Ziffer ii und d, und 20.6 am 5. Oktober 2005 nicht mit dem vom Anmeldeamt anzuwendenden nationalen Recht vereinbar, so gelten die betreffenden
+Regeln für eine bei diesem Anmeldeamt eingereichte internationale Anmeldung nicht, solange die Unvereinbarkeit besteht, sofern dieses Amt das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese Mitteilung
+wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.10
 
 abis) Kann ein fehlender Bestandteil oder Teil wegen der Durchführung des Absatzes a dieser Regel nicht durch Verweis nach den Regeln 4.18 und 20.6 in
-die internationale Anmeldung einbezogen werden, so verfährt das Anmeldeamt entsprechend der Regel 20.3 Absatz b Ziffer i, 20.5 Absatz b bzw.
-20.5 Absatz c. Verfährt das Anmeldeamt nach Regel 20.5 Absatz c, so kann
-der Anmelder nach Regel 20.5 Absatz e verfahren.
+die internationale Anmeldung einbezogen werden, so verfährt das Anmeldeamt entsprechend der Regel 20.3 Absatz b Ziffer i, 20.5 Absatz b bzw. 20.5
+Absatz c. Verfährt das Anmeldeamt nach Regel 20.5 Absatz c, so kann der
+Anmelder nach Regel 20.5 Absatz e verfahren.
 b)
 
 9
@@ -2569,8 +2567,8 @@ b)
 
 Ist eine der Regeln 20.3 Absätze a Ziffer ii und b Ziffer ii, 20.5 Absätze a
 Ziffer ii und d, und 20.6 am 5. Oktober 2005 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten die betreffenden Regeln für dieses Bestimmungsamt hinsichtlich einer internationalen
-Anmeldung, für die die in Artikel 22 genannten Handlungen bei diesem
-Bestimmungsamt vorgenommen wurden, nicht, solange die Unvereinbarkeit
+Anmeldung, für die die in Artikel 22 genannten Handlungen bei diesem Bestimmungsamt vorgenommen wurden, nicht, solange die Unvereinbarkeit
+besteht, sofern dieses Amt das Internationale Büro bis zum 5. April 2006
 
 Fassung gemäss der von der PCT-Versammlung am 5. Okt. 2011 angenommenen Änd.,
 in Kraft seit 1. Juli 2012 (AS 2012 3541).
@@ -2582,7 +2580,6 @@ des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-besteht, sofern dieses Amt das Internationale Büro bis zum 5. April 2006
 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.10
 c)
 
@@ -2638,13 +2635,13 @@ Ist die Feststellung nach Artikel 11 Absatz 1 positiv und stehen Vorschriften
 über die nationale Sicherheit der Behandlung der Anmeldung als internationaler Anmeldung nicht entgegen, so übersendet das Anmeldeamt das Aktenexemplar an das Internationale Büro. Die Übersendung wird unverzüglich
 nach dem Eingang der internationalen Anmeldung oder, falls eine Überprüfung zum Schutz der nationalen Sicherheit erforderlich ist, sobald diese Prüfung erfolgreich abgeschlossen worden ist, vorgenommen. In jedem Fall
 sendet das Anmeldeamt das Aktenexemplar so rechtzeitig ab, dass es beim
-43
+Internationalen Büro mit dem Ablauf des 13. Monats seit dem Prioritäts43
 
 0.232.141.11
 
 Gewerblicher Rechtsschutz
 
-Internationalen Büro mit dem Ablauf des 13. Monats seit dem Prioritätsdatum eingeht. Wird durch die Post übermittelt, so darf das Anmeldeamt das
+datum eingeht. Wird durch die Post übermittelt, so darf das Anmeldeamt das
 Aktenexemplar nicht später als fünf Tage vor dem Ablauf des 13. Monats ab
 Prioritätsdatum absenden.
 
@@ -2693,8 +2690,8 @@ h)
 
 Ist die internationale Anmeldung in der Sprache einer nach Regel 12.3 oder
 12.4 eingereichten Übersetzung zu veröffentlichen, so übermittelt das Anmeldeamt diese Übersetzung dem Internationalen Büro zusammen mit dem
-Aktenexemplar nach Absatz a oder, wenn das Anmeldeamt das Aktenexemplar dem Internationalen Büro nach diesem Absatz bereits übermittelt hat,
-unverzüglich nach Eingang der Übersetzung.
+Aktenexemplar nach Absatz a oder, wenn das Anmeldeamt das Aktenexemplar dem Internationalen Büro nach diesem Absatz bereits übermittelt
+hat, unverzüglich nach Eingang der Übersetzung.
 
 Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
@@ -2768,8 +2765,7 @@ einer früheren Anmeldung anzugeben, deren Priorität in Anspruch ge45
 
 Gewerblicher Rechtsschutz
 
-nommen wird. In der Mitteilung an den Anmelder sind ferner die
-Bestimmungsämter anzugeben sowie, im Falle eines Bestimmungsamts,
+nommen wird. In der Mitteilung an den Anmelder sind ferner die Bestimmungsämter anzugeben sowie, im Falle eines Bestimmungsamts,
 das für die Erteilung regionaler Patente zuständig ist, die Vertragsstaaten, die für ein regionales Patent bestimmt worden sind.
 b)
 
@@ -3016,9 +3012,8 @@ i) die Angabe des in Regel 4.10 Absatz a Ziffer ii genannten Aktenzeichens der f
 ii) eine Angabe im Prioritätsanspruch unvereinbar mit der entsprechenden
 Angabe im Prioritätsbeleg ist oder
 iii) die internationale Anmeldung ein internationales Anmeldedatum hat,
-das nach dem Datum, an dem die Prioritätsfrist abgelaufen ist, liegt,
-vorausgesetzt, das internationale Anmeldedatum liegt innerhalb einer
-Frist von zwei Monaten seit diesem Datum.
+das nach dem Datum, an dem die Prioritätsfrist abgelaufen ist, liegt, vorausgesetzt, das internationale Anmeldedatum liegt innerhalb einer Frist
+von zwei Monaten seit diesem Datum.
 
 d)
 
@@ -3605,9 +3600,10 @@ Absatz a Ziffer iii Anmeldeamt ist
 
 a)
 
-Wird die internationale Anmeldung beim Internationalen Büro als Anmeldeamt nach Regel 19.1 Absatz a Ziffer iii eingereicht, so ist für die Recherche zu dieser Anmeldung diejenige Internationale Recherchenbehörde zuständig, die zuständig gewesen wäre, wenn die Anmeldung bei einem nach
-Regel 19.1 Absatz a Ziffer i oder ii, b oder c oder nach Regel 19.2 Ziffer i
-zuständigen Anmeldeamt eingereicht worden wäre.
+Wird die internationale Anmeldung beim Internationalen Büro als Anmeldeamt nach Regel 19.1 Absatz a Ziffer iii eingereicht, so ist für die Recherche
+zu dieser Anmeldung diejenige Internationale Recherchenbehörde zuständig,
+die zuständig gewesen wäre, wenn die Anmeldung bei einem nach Regel
+19.1 Absatz a Ziffer i oder ii, b oder c oder nach Regel 19.2 Ziffer i zuständigen Anmeldeamt eingereicht worden wäre.
 
 b)
 
@@ -3670,8 +3666,12 @@ Erstellung der Bezeichnung
 Enthält die internationale Anmeldung keine Bezeichnung und hat das Anmeldeamt
 die Internationale Recherchenbehörde nicht davon unterrichtet, dass der Anmelder
 zur Vorlage einer Bezeichnung aufgefordert worden ist, oder ist die Internationale
-Recherchenbehörde der Auffassung, dass die Bezeichnung gegen Regel 4.3 verstösst, so erstellt sie selbst eine Bezeichnung. Diese Bezeichnung wird in der Sprache, in der die internationale Anmeldung veröffentlicht wird, oder, wenn eine Übersetzung in einer anderen Sprache nach Regel 23.1 Absatz b übermittelt worden ist
-und die Internationale Recherchenbehörde dies wünscht, in der Sprache der Übersetzung erstellt.
+Recherchenbehörde der Auffassung, dass die Bezeichnung gegen Regel 4.3
+verstösst, so erstellt sie selbst eine Bezeichnung. Diese Bezeichnung wird in der
+Sprache, in der die internationale Anmeldung veröffentlicht wird, oder, wenn eine
+Übersetzung in einer anderen Sprache nach Regel 23.1 Absatz b übermittelt worden
+ist und die Internationale Recherchenbehörde dies wünscht, in der Sprache der
+Übersetzung erstellt.
 
 60
 
@@ -3964,11 +3964,9 @@ gibt die Internationale Recherchenbehörde die benutzte Klassifikation an.
 
 b)
 
-Hat sich die internationale Recherche auf Patente, Erfinderscheine,
-Gebrauchszertifikate, Gebrauchsmuster, Zusatzpatente oder -zertifikate, Zusatzerfinderscheine, Zusatzgebrauchszertifikate oder veröffentlichte Anmeldungen einer dieser Schutzrechtsarten aus anderen Staaten, aus anderen Zeiträumen oder in anderen Sprachen erstreckt, als sie in dem Mindestprüfstoff
-nach Regel 34 aufgeführt sind, so werden im internationalen Recherchenbericht, falls durchführbar, die Art der Unterlagen, die Staaten, die Zeiträume
-und die Sprachen, auf die sich der Recherchenbericht erstreckt, angegeben.
-Auf diesen Absatz ist Artikel 2 Ziffer ii nicht anzuwenden.
+Hat sich die internationale Recherche auf Patente, Erfinderscheine, Gebrauchszertifikate, Gebrauchsmuster, Zusatzpatente oder -zertifikate, Zusatzerfinderscheine, Zusatzgebrauchszertifikate oder veröffentlichte Anmeldungen einer dieser Schutzrechtsarten aus anderen Staaten, aus anderen
+Zeiträumen oder in anderen Sprachen erstreckt, als sie in dem Mindestprüfstoff nach Regel 34 aufgeführt sind, so werden im internationalen Recherchenbericht, falls durchführbar, die Art der Unterlagen, die Staaten, die Zeiträume und die Sprachen, auf die sich der Recherchenbericht erstreckt,
+angegeben. Auf diesen Absatz ist Artikel 2 Ziffer ii nicht anzuwenden.
 
 c)
 
@@ -4107,8 +4105,10 @@ auf die sich der internationale Recherchenbericht bezieht, an gestellt werden.
 
 b)
 
-Die Internationale Recherchenbehörde kann verlangen, dass der Antragsteller (Anmelder oder Bestimmungsamt) die Kosten der Herstellung und
-Versendung der Kopien erstattet. Die Höhe der Herstellungskosten der Kopien wird in den in Artikel 16 Absatz 3 Buchstabe b genannten Vereinbarungen zwischen den Internationalen Recherchenbehörden und dem Internationalen Büro festgesetzt.
+Die Internationale Recherchenbehörde kann verlangen, dass der Antragsteller (Anmelder oder Bestimmungsamt) die Kosten der Herstellung und Versendung der Kopien erstattet. Die Höhe der Herstellungskosten der Kopien
+wird in den in Artikel 16 Absatz 3 Buchstabe b genannten Vereinbarungen
+zwischen den Internationalen Recherchenbehörden und dem Internationalen
+Büro festgesetzt.
 
 c)
 
@@ -4190,9 +4190,10 @@ dem es dem Amt den Bericht übermittelt.
 d)
 
 In dem in Regel 44bis.2 Absatz b genannten Fall ist der nach Regel 43bis.1
-erstellte schriftliche Bescheid auf Antrag des betreffenden Bestimmungsamts vom Internationalen Büro oder unter dessen Verantwortung in die
-englische Sprache zu übersetzen. Das Internationale Büro übermittelt innerhalb von zwei Monaten nach dem Eingangsdatum des Übersetzungsantrags
-dem betreffenden Bestimmungsamt eine Kopie der Übersetzung; gleichzeitig übermittelt es dem Anmelder eine Kopie.
+erstellte schriftliche Bescheid auf Antrag des betreffenden Bestimmungsamts vom Internationalen Büro oder unter dessen Verantwortung in die englische Sprache zu übersetzen. Das Internationale Büro übermittelt innerhalb
+von zwei Monaten nach dem Eingangsdatum des Übersetzungsantrags dem
+betreffenden Bestimmungsamt eine Kopie der Übersetzung; gleichzeitig
+übermittelt es dem Anmelder eine Kopie.
 
 44bis.4
 
@@ -4486,21 +4487,15 @@ einer Beschränkung oder Bedingung nach Regel 45bis.9 Absatz a beschliessen, die
 wird im ergänzenden internationalen Recherchenbericht hierauf hingewiesen.
 
 45bis.6
-
-Einheitlichkeit der Erfindung
-
 a)
 
+Einheitlichkeit der Erfindung
 Stellt die für die ergänzende Recherche bestimmte Behörde fest, dass die internationale Anmeldung das Erfordernis der Einheitlichkeit der Erfindung
 nicht erfüllt,
-
-i)
-
-so erstellt sie den ergänzenden internationalen Recherchenbericht über diejenigen Teile der internationalen Anmeldung, die sich auf die in den Ansprüchen zuerst genannte Erfindung («Haupterfindung») beziehen,
-
-ii)
-
-so benachrichtigt sie den Anmelder von ihrer Auffassung, dass die internationale Anmeldung das Erfordernis der Einheitlichkeit der Erfindung nicht erfüllt, und gibt die Gründe für diese Auffassung an und
+i) so erstellt sie den ergänzenden internationalen Recherchenbericht über
+diejenigen Teile der internationalen Anmeldung, die sich auf die in den
+Ansprüchen zuerst genannte Erfindung («Haupterfindung») beziehen,
+ii) so benachrichtigt sie den Anmelder von ihrer Auffassung, dass die internationale Anmeldung das Erfordernis der Einheitlichkeit der Erfindung nicht erfüllt, und gibt die Gründe für diese Auffassung an und
 
 73
 
@@ -4508,7 +4503,8 @@ so benachrichtigt sie den Anmelder von ihrer Auffassung, dass die internationale
 
 Gewerblicher Rechtsschutz
 
-iii) so unterrichtet sie den Anmelder über die Möglichkeit, innerhalb der in Absatz c genannten Frist eine Überprüfung der Auffassung zu beantragen.
+iii) so unterrichtet sie den Anmelder über die Möglichkeit, innerhalb der in
+Absatz c genannten Frist eine Überprüfung der Auffassung zu beantragen.
 
 74
 
@@ -4807,8 +4803,7 @@ vor der internationalen Veröffentlichung
 47.4
 
 Stellt der Anmelder vor der internationalen Veröffentlichung der internationalen
-Anmeldung einen ausdrücklichen Antrag nach Artikel 23 Absatz 2 bei einem
-Bestimmungsamt, so nimmt das Internationale Büro auf Antrag des Anmelders oder
+Anmeldung einen ausdrücklichen Antrag nach Artikel 23 Absatz 2 bei einem Bestimmungsamt, so nimmt das Internationale Büro auf Antrag des Anmelders oder
 des Bestimmungsamts die in Artikel 20 vorgesehene Übermittlung an dieses Amt
 unverzüglich vor.
 Regel 48
@@ -4830,8 +4825,7 @@ i) eine normierte Titelseite,
 ii) die Beschreibung,
 iii) die Ansprüche,
 iv) die Zeichnungen falls vorhanden,
-v) vorbehaltlich des Absatzes g den internationalen Recherchenbericht
-oder die Erklärung nach Artikel 17 Absatz 2 Buchstabe a,
+v) vorbehaltlich des Absatzes g den internationalen Recherchenbericht oder die Erklärung nach Artikel 17 Absatz 2 Buchstabe a,
 vi) jede Erklärung nach Artikel 19 Absatz 1, sofern das Internationale Büro
 nicht zu dem Ergebnis gelangt, dass die Erklärung die Erfordernisse der
 Regel 46.4 nicht erfüllt,
@@ -5053,8 +5047,9 @@ das Internationale Büro bis zum Ablauf der gemäss Artikel 22 massgebenden Fris
 übermittelt hat, teilt dies dem Internationalen Büro mit.
 ater) Jeder Vertragsstaat, der als Bestimmungsstaat die in Artikel 11 Absatz 3
 vorgesehene Wirkung gemäss Artikel 24 Absatz 2 aufrechterhält, auch wenn
-der Anmelder bei Ablauf der nach Artikel 22 massgebenden Frist ein Exemplar der internationalen Anmeldung nicht übermittelt hat, teilt dies dem
-Internationalen Büro mit.
+der Anmelder bei Ablauf der nach Artikel 22 massgebenden Frist ein
+Exemplar der internationalen Anmeldung nicht übermittelt hat, teilt dies
+dem Internationalen Büro mit.
 b)
 
 Das Internationale Büro veröffentlicht jede ihm nach Absatz a, abis oder ater
@@ -5203,10 +5198,7 @@ nach Artikel 2221
 a)
 
 Endet die Wirkung einer internationalen Anmeldung nach Artikel 11 Absatz 3, weil der Anmelder es versäumt hat, die in Artikel 22 genannten
-Handlungen innerhalb der anwendbaren Frist vorzunehmen, setzt das
-Bestimmungsamt den Anmelder auf seinen Antrag und vorbehaltlich der
-Absätze b–e in seine Rechte in Bezug auf diese internationale Anmeldung
-wieder ein, wenn es feststellt, dass die Fristversäumung unbeabsichtigt war
+Handlungen innerhalb der anwendbaren Frist vorzunehmen, setzt das Bestimmungsamt den Anmelder auf seinen Antrag und vorbehaltlich der Absätze b–e in seine Rechte in Bezug auf diese internationale Anmeldung wieder ein, wenn es feststellt, dass die Fristversäumung unbeabsichtigt war
 oder, nach Wahl des Bestimmungsamtes, dass die Fristversäumung trotz Beachtung der nach den gegebenen Umständen gebotenen Sorgfalt geschehen
 ist.
 
@@ -5272,8 +5264,9 @@ zu nehmen.
 
 f)
 
-Sind die Absätze a–e am 1. Oktober 2002 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze
-für dieses Bestimmungsamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt das Internationale Büro bis zum 1. Januar 2003 davon unterrichtet. Die Mitteilung wird vom Internationalen Büro unverzüglich im Blatt
+Sind die Absätze a–e am 1. Oktober 2002 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze für
+dieses Bestimmungsamt nicht, solange diese Unvereinbarkeit besteht, sofern
+dieses Amt das Internationale Büro bis zum 1. Januar 2003 davon unterrichtet. Die Mitteilung wird vom Internationalen Büro unverzüglich im Blatt
 veröffentlicht.22
 
 Regel 49bis
@@ -5297,8 +5290,7 @@ b)
 
 Wünscht der Anmelder, dass die internationale Anmeldung in einem Bestimmungsstaat, auf den Artikel 44 anzuwenden ist, als Antrag auf Erteilung
 mehrerer in Artikel 43 genannter Schutzrechtsarten behandelt wird, so hat er
-dies, wenn er die in Artikel 22 genannten Handlungen vornimmt, dem
-Bestimmungsamt anzugeben, gegebenenfalls mit der Angabe, um welche
+dies, wenn er die in Artikel 22 genannten Handlungen vornimmt, dem Bestimmungsamt anzugeben, gegebenenfalls mit der Angabe, um welche
 
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
@@ -5342,8 +5334,8 @@ kein Bestimmungsamt von ihm die Übermittlung von Angaben gemäss Regel 49bis.1 
 
 b)
 
-Der Anmelder kann, soweit dies nach dem für das betreffende Bestimmungsamt geltende nationale Recht zugelassen ist, solche Angaben zu einem späteren Zeitpunkt machen oder gegebenenfalls zu einem späteren Zeitpunkt
-von einer Schutzrechtsart zu einer anderen wechseln.
+Der Anmelder kann, soweit dies nach dem für das betreffende Bestimmungsamt geltende nationale Recht zugelassen ist, solche Angaben zu einem späteren Zeitpunkt machen oder gegebenenfalls zu einem späteren
+Zeitpunkt von einer Schutzrechtsart zu einer anderen wechseln.
 
 Regel 49ter
 
@@ -5405,10 +5397,9 @@ eingereicht worden ist.
 
 g)
 
-Sind die Absätze a–d am 5. Oktober 2005 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze
-für dieses Amt nicht, solange diese Unvereinbarkeit besteht, sofern dieses
-Amt das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese
-Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.23
+Sind die Absätze a–d am 5. Oktober 2005 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze für
+dieses Amt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt
+das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.23
 
 49ter.2
 a)
@@ -5439,12 +5430,16 @@ ii) unbeabsichtigt war.
 Jedes Bestimmungsamt hat mindestens eines dieser Kriterien anzuwenden
 und kann beide anwenden.
 
+24
+
 90
 
 b)
 
 Ein Antrag nach Absatz a muss:
-i) innerhalb einer Frist von einem Monat ab der nach Artikel 22 anwendbaren Frist beim Bestimmungsamt eingereicht werden,
+i)24 innerhalb einer Frist von einem Monat ab der nach Artikel 22 anwendbaren Frist beim Bestimmungsamt eingereicht werden oder, sofern der
+Anmelder einen ausdrücklichen Antrag nach Artikel 23 Absatz 2 beim
+einem Bestimmungsamt stellt, innerhalb eines Monats nach dem Eingangsdatum des Antrags beim dem betreffenden Bestimmungsamt,
 ii) die Gründe für das Versäumnis, die internationale Anmeldung innerhalb der Prioritätsfrist einzureichen, darlegen und vorzugsweise eine
 Erklärung oder andere Nachweise nach Absatz c enthalten,
 iii) gegebenenfalls zusammen mit der nach Absatz d erforderlichen Gebühr für den Antrag auf Wiederherstellung eingereicht werden.
@@ -5474,22 +5469,26 @@ Sieht das vom Bestimmungsamt anzuwendende nationale Recht in bezug auf
 die Wiederherstellung des Prioritätsrechts Erfordernisse vor, die aus der
 Sicht des Anmelders günstiger sind als die in den Absätzen a und b genannten Erfordernisse, so kann das Bestimmungsamt bei der Feststellung des Prioritätsrechts anstatt der in diesen Absätzen genannten Erfordernissen diejenige des nationalen Rechts anwenden.
 
+Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd.,
+in Kraft seit 1. Juli 2015 (AS 2015 4287).
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
+0.232.141.11
+
 g)
 
 Jedes Bestimmungsamt unterrichtet das Internationale Büro über die von
 ihm angewandten Wiederherstellungskriterien und gegebenenfalls über das
 von ihm nach Absatz f anzuwendende nationale Recht sowie über jede diesbezügliche nachträgliche Änderung. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.
 
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
-
 h)
 
-0.232.141.11
-
-Sind die Absätze a–g am 5. Oktober 2005 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze
-für dieses Amt nicht, solange sie nicht mit diesem Recht vereinbar sind, sofern dieses Amt das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im
-Blatt veröffentlicht.24
+Sind die Absätze a–g am 5. Oktober 2005 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gelten diese Absätze für
+dieses Amt nicht, solange sie nicht mit diesem Recht vereinbar sind, sofern
+dieses Amt das Internationale Büro bis zum 5. April 2006 davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt
+veröffentlicht.25
 
 Regel 50
 
@@ -5537,11 +5536,7 @@ Kopie der Mitteilung
 
 Beantragt der Anmelder, der eine negative Feststellung nach Artikel 11 Absatz 1
 erhalten hat, beim Internationalen Büro nach Artikel 25 Absatz 1 Kopien aus den
-Akten der vorgeblichen internationalen Anmeldung einem der Ämter zuzuschicken,
-die er versucht hat, als Bestimmungsämter zu benennen, so hat er mit dem Antrag
-eine Kopie der Nachricht nach Regel 20.4 Ziffer i zu übersenden.
-
-24
+25
 
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
@@ -5550,12 +5545,15 @@ WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlich
 
 0.232.141.11
 
-51.3
-
 Gewerblicher Rechtsschutz
 
+Akten der vorgeblichen internationalen Anmeldung einem der Ämter zuzuschicken,
+die er versucht hat, als Bestimmungsämter zu benennen, so hat er mit dem Antrag
+eine Kopie der Nachricht nach Regel 20.4 Ziffer i zu übersenden.
 Frist zur Zahlung der nationalen Gebühr und zur Vorlegung einer
 Übersetzung
+
+51.3
 
 Die Frist nach Artikel 25 Absatz 2 Buchstabe a läuft zum gleichen Zeitpunkt wie die
 in Regel 51.1 vorgeschriebene Frist ab.
@@ -5567,7 +5565,7 @@ Nach Artikel 27 zulässige nationale Erfordernisse
 
 Zulässige nationale Erfordernisse
 
-25
+26
 
 92
 
@@ -5581,7 +5579,7 @@ ii) Unterlagen über die Berechtigung des Anmelders, ein Patent zu beantragen od
 iii) Unterlagen zum Nachweis der Berechtigung des Anmelders, die Priorität einer früheren Anmeldung zu beanspruchen, wenn der Anmelder
 nicht die frühere Anmeldung eingereicht hat, oder sich der Name des
 Anmelders nach Einreichung der früheren Anmeldung geändert hat,
-iv)25 wenn die internationale Anmeldung einen Staat bestimmt, dessen nationales Recht am 9. Oktober 2012 die Übermittlung einer eidesstattlichen Versicherung oder einer Erfindererklärung verlangt, Unterlagen,
+iv)26 wenn die internationale Anmeldung einen Staat bestimmt, dessen nationales Recht am 9. Oktober 2012 die Übermittlung einer eidesstattlichen Versicherung oder einer Erfindererklärung verlangt, Unterlagen,
 die eine eidesstattliche Versicherung oder eine Erfindererklärung enthalten,
 v) Nachweise über unschädliche Offenbarungen oder Ausnahmen von der
 Neuheitsschädlichkeit, wie zum Beispiel Offenbarungen, die auf einen
@@ -5595,8 +5593,6 @@ b)
 Das für das Bestimmungsamt geltende nationale Recht kann gemäss Artikel 27 Absatz 7 vorschreiben, dass
 i) der Anmelder durch einen zur Vertretung vor diesem Amt befugten
 Anwalt vertreten ist oder für den Empfang von Mitteilungen eine Anschrift in dem Bestimmungsstaat angibt,
-ii) der Anwalt, der den Anmelder gegebenenfalls vertritt, vom Anmelder
-ordnungsgemäss bestellt ist.
 
 Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
 in Kraft seit 1. Jan. 2013 (AS 2013 823).
@@ -5604,9 +5600,14 @@ in Kraft seit 1. Jan. 2013 (AS 2013 823).
 Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
 
-26
+ii)
+
+27
 
 0.232.141.11
+
+der Anwalt, der den Anmelder gegebenenfalls vertritt, vom Anmelder
+ordnungsgemäss bestellt ist.
 
 c)
 
@@ -5629,17 +5630,15 @@ ii) wenn das internationale Anmeldedatum vom Anmeldeamt nach Regel
 20.3 Absatz b Ziffer ii oder 20.5 Absatz d aufgrund einer Einbeziehung
 eines Bestandteils oder Teils durch Verweis nach den Regeln 4.18 und
 20.6 zuerkannt wurde, für die Zwecke der Feststellung nach Regel
-82ter.1 Absatz b, ob dieser Bestandteil oder Teil vollständig in dem
-betreffenden Prioritätsbeleg enthalten ist; in diesem Fall kann das vom
+82ter.1 Absatz b, ob dieser Bestandteil oder Teil vollständig in dem betreffenden Prioritätsbeleg enthalten ist; in diesem Fall kann das vom
 Bestimmungsamt anzuwendende nationale Recht vom Anmelder auch
 verlangen, dass dieser, im Fall eines Teils der Beschreibung, der Ansprüche oder der Zeichnungen, angibt, wo dieser Teil in der Übersetzung des Prioritätsbelegs enthalten ist.
 
 f)
 
-Ist der Vorbehalt des Absatzes e am 17. März 2000 nicht mit dem vom
-Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gilt dieser
+Ist der Vorbehalt des Absatzes e am 17. März 2000 nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht vereinbar, so gilt dieser
 Vorbehalt für das Bestimmungsamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt das Internationale Büro bis zum 30. November 2000
-davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.26
+davon unterrichtet. Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.27
 
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
@@ -5648,7 +5647,7 @@ WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlich
 
 0.232.141.11
 
-51bis.227
+51bis.228
 
 Gewerblicher Rechtsschutz
 
@@ -5677,7 +5676,7 @@ Antrag enthalten ist oder unmittelbar beim Bestimmungsamt eingereicht
 wird.
 51bis.3
 
-27
+28
 
 94
 
@@ -5689,8 +5688,7 @@ Ist eines der Erfordernisse nach Regel 51bis.1 Absatz a Ziffern i–iv und c–e
 oder ein anderes Erfordernis des für das Bestimmungsamt geltenden nationalen Rechts, das das Bestimmungsamt gemäss Artikel 27 Absatz 1 oder 2 anwenden kann, nicht bereits innerhalb der für die Erfüllung der Erfordernisse
 nach Artikel 22 geltenden Frist erfüllt, so fordert das Bestimmungsamt den
 Anmelder auf, das Erfordernis innerhalb einer Frist von nicht weniger als
-zwei Monaten ab dem Zeitpunkt der Aufforderung zu erfüllen. Jedes
-Bestimmungsamt kann vom Anmelder für die Erfüllung der nationalen Erfordernisse, die nach Aufforderung erfolgt, die Zahlung einer Gebühr verlangen.
+zwei Monaten ab dem Zeitpunkt der Aufforderung zu erfüllen. Jedes Bestimmungsamt kann vom Anmelder für die Erfüllung der nationalen Erfordernisse, die nach Aufforderung erfolgt, die Zahlung einer Gebühr verlangen.
 
 b)
 
@@ -5712,7 +5710,7 @@ Ist Absatz a am 17. März 2000 hinsichtlich der in diesem Absatz bestimmten
 Frist nicht mit dem vom Bestimmungsamt anzuwendenden nationalen Recht
 vereinbar, so gilt dieser Absatz hinsichtlich dieser Frist für dieses Bestimmungsamt nicht, solange diese Unvereinbarkeit besteht, sofern dieses Amt
 das Internationale Büro bis zum 30. November 2000 davon unterrichtet.
-Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.28
+Diese Mitteilung wird vom Internationalen Büro unverzüglich im Blatt veröffentlicht.29
 
 Regel 52
 
@@ -5750,7 +5748,7 @@ Formblatt
 
 a)
 
-28
+29
 
 Der Antrag ist auf einem gedruckten Formblatt zu stellen oder als Computerausdruck einzureichen. Die Gestaltung des vorgedruckten Formblatts und
 eines als Computerausdruck eingereichten Antrags wird durch die Verwaltungsvorschriften vorgeschrieben.
@@ -5818,12 +5816,12 @@ Benennung von Staaten als ausgewählte Staaten
 
 Mit der Einreichung eines Antrags werden alle Vertragsstaaten, die bestimmt sind
 und für die Kapitel II des Vertrags verbindlich ist, als ausgewählte Staaten benannt.
-53.829
+53.830
 
 Unterschrift
 
 Der Antrag ist vom Anmelder oder, bei mehreren Anmeldern, von allen antragstellenden Anmeldern zu unterzeichnen.
-29
+30
 
 96
 
@@ -5842,7 +5840,7 @@ Erklärung betreffend Änderungen
 a)
 
 Sind Änderungen nach Artikel 19 vorgenommen worden, so hat der Anmelder in der Erklärung betreffend Änderungen anzugeben, ob diese Änderungen für die Zwecke der internationalen vorläufigen Prüfung:
-i)30 berücksichtigt werden sollen, in diesem Fall ist eine Kopie der Änderungen und des nach Regel 46.5 Absatz b erforderlichen Begleitschreibens vorzugsweise zusammen mit dem Antrag einzureichen; oder
+i)31 berücksichtigt werden sollen, in diesem Fall ist eine Kopie der Änderungen und des nach Regel 46.5 Absatz b erforderlichen Begleitschreibens vorzugsweise zusammen mit dem Antrag einzureichen; oder
 ii) aufgrund einer Änderung nach Artikel 34 als überholt gelten sollen.
 
 b)
@@ -5889,7 +5887,7 @@ Berechtigung zur Antragstellung
 
 Die Berechtigung zur Stellung eines Antrags nach Artikel 31 Absatz 2 ist gegeben,
 wenn der antragstellende Anmelder oder, bei zwei oder mehr Anmeldern, wenigstens einer von ihnen, seinen Sitz oder Wohnsitz in einem Vertragsstaat hat, für den
-30
+31
 
 Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
 in Kraft seit 1. Juli 2011 (AS 2011 4311).
@@ -5975,8 +5973,7 @@ einzureichen, die sowohl
 i) von dieser Behörde zugelassen ist als auch
 ii) eine Veröffentlichungssprache ist.
 abis) Eine Übersetzung der internationalen Anmeldung in eine in Absatz a genannte Sprache muss jeden vom Anmelder nach Regel 20.3 Absatz b oder
-20.6 Absatz a eingereichten in Artikel 11 Absatz 1 Ziffer iii Buchstabe d
-oder e genannten Bestandteil und jeden nach Regel 20.5 Absatz b oder 20.6
+20.6 Absatz a eingereichten in Artikel 11 Absatz 1 Ziffer iii Buchstabe d oder e genannten Bestandteil und jeden nach Regel 20.5 Absatz b oder 20.6
 Absatz a vom Anmelder eingereichten Teil der Beschreibung, der Ansprüche oder der Zeichnungen enthalten, der als in der internationalen Anmeldung nach Regel 20.6 Absatz b enthalten gilt.
 ater) Die mit der internationalen vorläufigen Prüfung beauftragte Behörde prüft
 eine nach Absatz a eingereichte Übersetzung insoweit auf die Erfüllung der
@@ -6005,10 +6002,10 @@ Kommt der Anmelder der Aufforderung innerhalb der Frist nach Absatz c
 nach, so gilt das Erfordernis als erfüllt. Andernfalls gilt der Antrag als nicht
 gestellt und wird von der mit der internationalen vorläufigen Prüfung beauftragten Behörde für nicht gestellt erklärt.
 
-55.331
+55.332
 a)
 
-31
+32
 
 Übersetzung von Änderungen
 Ist die internationale Anmeldung in einer anderen Sprache als der Veröffentlichungssprache eingereicht worden, so sind alle Änderungen nach Arti-
@@ -6028,8 +6025,7 @@ b)
 
 Ist eine Übersetzung der internationalen Anmeldung nach Regel 55.2 erforderlich:
 i) sind alle Änderungen und alle Begleitschreiben nach Absatz a; und
-ii) alle Änderungen nach Artikel 19, die nach Regel 66.1 Absatz c
-oder d berücksichtigt werden sollen, sowie alle Begleitschreiben nach
+ii) alle Änderungen nach Artikel 19, die nach Regel 66.1 Absatz c oder d berücksichtigt werden sollen, sowie alle Begleitschreiben nach
 Regel 46.5 Absatz b;
 in der Sprache der Übersetzung abzufassen. Sind oder werden diese Änderungen oder Begleitschreiben in einer anderen Sprache vorgelegt, so ist auch
 eine Übersetzung vorzulegen.
@@ -6317,8 +6313,7 @@ Eingangsdatum auf dem Antrag.
 
 c)
 
-Wird der Antrag nach Absatz a an das Internationale Büro weitergeleitet
-oder nach Absatz b bei ihm gestellt, so nimmt das Internationale Büro unverzüglich folgende Handlungen vor:
+Wird der Antrag nach Absatz a an das Internationale Büro weitergeleitet oder nach Absatz b bei ihm gestellt, so nimmt das Internationale Büro unverzüglich folgende Handlungen vor:
 i) ist nur eine einzige mit der internationalen vorläufigen Prüfung beauftragte Behörde zuständig, so leitet es den Antrag an diese Behörde weiter und unterrichtet den Anmelder entsprechend; oder
 ii) sind zwei oder mehr mit der internationalen vorläufigen Prüfung beauftragte Behörden zuständig, so fordert es den Anmelder auf, innerhalb
 der Frist nach Regel 54bis.1 Absatz a oder innerhalb von 15 Tagen nach
@@ -6480,7 +6475,7 @@ Veröffentlichung im Blatt
 Das Internationale Büro veröffentlicht entsprechend den Verwaltungsvorschriften
 unverzüglich nach der Antragstellung, jedoch nicht vor der internationalen Veröffentlichung der internationalen Anmeldung, Angaben über den Antrag und die
 ausgewählten Staaten im Blatt.
-Regel 6232
+Regel 6233
 
 Kopie des schriftlichen Bescheids der Internationalen
 Recherchenbehörde und der Änderungen nach Artikel 19 für die
@@ -6515,7 +6510,7 @@ Behörde einreichen. Das Internationale Büro leitet in jedem Fall eine Kopie di
 Änderungen, der Erklärung und des fraglichen Begleitschreibens unverzüglich an
 diese Behörde weiter.
 
-32
+33
 
 Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
 in Kraft seit 1. Juli 2011 (AS 2011 4311).
@@ -6529,7 +6524,8 @@ Gewerblicher Rechtsschutz
 Regel 62bis
 
 Übersetzung des schriftlichen Bescheids der Internationalen
-Recherchenbehörde für die mit der internationalen vorläufigen Prüfung beauftragte Behörde
+Recherchenbehörde für die mit der internationalen vorläufigen
+Prüfung beauftragte Behörde
 
 62bis.1
 
@@ -6673,8 +6669,7 @@ Grundlagen der internationalen vorläufigen Prüfung
 a)
 
 Vorbehaltlich Absätze b–d wird der internationalen vorläufigen Prüfung die
-internationale Anmeldung in der ursprünglich eingereichten Fassung
-zugrunde gelegt.
+internationale Anmeldung in der ursprünglich eingereichten Fassung zugrunde gelegt.
 
 b)
 
@@ -6725,7 +6720,7 @@ für schriftliche Bescheide gilt, die nach Regel 43bis.1 von einer oder mehreren
 angewandt wird, in denen das nationale Amt oder die zwischenstaatliche
 Organisation, das beziehungsweise die als Internationale Recherchenbehörde
 tätig war, auch als mit der internationalen vorläufigen Prüfung beauftragte
-Behörde handelt. Das Internationale Büro veröffentlicht derartige Mitteilungen unverzüglich im Blatt.33
+Behörde handelt. Das Internationale Büro veröffentlicht derartige Mitteilungen unverzüglich im Blatt.34
 
 c)
 
@@ -6742,7 +6737,7 @@ Zwecke der Regel 66.2 Absatz a nicht als schriftlicher Bescheid der mit der
 internationalen vorläufigen Prüfung beauftragten Behörde gilt, wird von der
 mit der internationalen vorläufigen Prüfung beauftragten Behörde im Verfahren nach Regel 66.2 Absatz a dennoch berücksichtigt.
 
-66.1ter34
+66.1ter35
 
 Abschliessende Recherche
 
@@ -6753,8 +6748,8 @@ Recherche nicht sinnvoll ist. Stellt die Behörde fest, dass einer der in Artike
 Absatz 3 oder 4 oder Regel 66.1 Buchstabe e genannten Fälle vorliegt, bezieht sich
 die abschliessende Recherche nur auf diejenigen Teile der internationalen Anmeldung, die Gegenstand einer internationalen vorläufigen Prüfung sind.
 
-33
 34
+35
 
 Anmerkung des Herausgebers: Diese Information wird auch auf der Internetseite der
 WIPO unter www.wipo.int/pct/de/texts/reservations/res_incomp.html veröffentlicht.
@@ -6940,7 +6935,7 @@ des Patentwesens. Ausführungsordnung
 wendbaren Regel 46.5 eingereicht wurde, ersetzt alle ursprünglich eingereichten oder früher nach Artikel 19 oder 34 geänderten Ansprüche.
 66.9
 
-…35
+…36
 
 Regel 67
 
@@ -6990,7 +6985,7 @@ gesamte internationale Anmeldung fort, weist jedoch in allen schriftlichen Besch
 Auffassung das Erfordernis der Einheitlichkeit der Erfindung nicht erfüllt ist, und
 gibt die Gründe hierfür an.
 
-35
+36
 
 Aufgehoben gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen
 Änd., mit Wirkung seit 1. Juli 2011 (AS 2011 4311).
@@ -7135,8 +7130,7 @@ c)
 Enthält die Erklärung betreffend Änderungen eine Angabe, dass Änderungen
 nach Artikel 19 zu berücksichtigen sind (Regel 53.9 Absatz a Ziffer i), so
 beginnt die mit der internationalen vorläufigen Prüfung beauftragte Behörde
-mit der internationalen vorläufigen Prüfung erst, wenn sie eine Kopie der
-betreffenden Änderungen erhalten hat.
+mit der internationalen vorläufigen Prüfung erst, wenn sie eine Kopie der betreffenden Änderungen erhalten hat.
 
 d)
 
@@ -7210,7 +7204,7 @@ Auffassung, dass eine Änderung über den Offenbarungsgehalt der internationalen
 Bericht ohne Berücksichtigung der Änderung erstellt und hierauf im Bericht
 hingewiesen. Die Behörde gibt ausserdem die Gründe an, aus denen nach ihrer Auffassung die Änderung über den Offenbarungsgehalt hinausgeht.
 
-cbis)36 Sind die Ansprüche, die Beschreibung oder die Zeichnungen geändert worden und war dem Ersatzblatt oder den Ersatzblättern kein Begleitschreiben
+cbis)37 Sind die Ansprüche, die Beschreibung oder die Zeichnungen geändert worden und war dem Ersatzblatt oder den Ersatzblättern kein Begleitschreiben
 beigefügt, in dem die Grundlage für die Änderung in der ursprünglich eingereichten Anmeldung gemäss der nach Regel 66.8 Absatz c bzw. Regel 66.8
 Absatz a geltenden Regel 46.5 Absatz b Ziffer iii angegeben war, so kann
 der Bericht so erstellt werden, als wären die Änderungen nicht vorgenommen worden; in diesem Fall ist hierauf in dem Bericht hinzuweisen.
@@ -7225,10 +7219,10 @@ dies, wenn möglich, im Bericht angegeben; andernfalls hat die mit der internati
 davon zu unterrichten, und das Internationale Büro verfährt nach Massgabe
 der Verwaltungsvorschriften.
 
-f)37 In dem Bericht ist entweder anzugeben, an welchem Datum eine abschliessende Recherche gemäss Regel 66.1ter durchgeführt wurde, oder dass keine
+f)38 In dem Bericht ist entweder anzugeben, an welchem Datum eine abschliessende Recherche gemäss Regel 66.1ter durchgeführt wurde, oder dass keine
 abschliessende Recherche durchgeführt wurde.
-36
 37
+38
 
 Fassung gemäss der von der PCT-Versammlung am 29. Sept. 2010 angenommenen Änd.,
 in Kraft seit 1. Juli 2011 (AS 2011 4311).
@@ -7283,8 +7277,7 @@ Feststellung nach Artikel 35 Absatz 2
 
 a)
 
-Die Feststellung nach Artikel 35 Absatz 2 besteht aus den Wörtern «JA»
-oder «NEIN» oder den entsprechenden Wörtern in der im Bericht verwendeten Sprache oder aus geeigneten, in den Verwaltungsvorschriften vorgesehenen Symbolen und soll gegebenenfalls die Angaben, Erklärungen und
+Die Feststellung nach Artikel 35 Absatz 2 besteht aus den Wörtern «JA» oder «NEIN» oder den entsprechenden Wörtern in der im Bericht verwendeten Sprache oder aus geeigneten, in den Verwaltungsvorschriften vorgesehenen Symbolen und soll gegebenenfalls die Angaben, Erklärungen und
 Bemerkungen nach Artikel 35 Absatz 2 letzter Satz enthalten.
 
 b)
@@ -7418,10 +7411,10 @@ dem Gebiet des Patentwesens)» und enthält eine Angabe, dass es sich um
 den internationalen vorläufigen Prüfungsbericht der mit der internationalen
 vorläufigen Prüfung beauftragten Behörde handelt.
 
-70.1638
+70.1639
 a)
 
-38
+39
 
 122
 
@@ -7656,25 +7649,27 @@ Artikel 39 anwendbaren Frist eine Übersetzung des Prioritätsbelegs zu übermit
 Anwendung bestimmter Regeln auf das Verfahren vor den ausgewählten Ämtern
 
 Die Regeln 13ter.3, 20.8 Absatz c, 22.1 Absatz g, 47.1, 49, 49bis, 49ter und 51bis
-finden mit der Massgabe Anwendung, dass
+finden mit der Massgabe Anwendung, dass:
 i)
 
 jede Bezugnahme in diesen Regeln auf das Bestimmungsamt oder den Bestimmungsstaat als Bezugnahme auf das ausgewählte Amt oder den ausgewählten Staat zu verstehen ist;
 
-ii)
-
-jede Bezugnahme auf Artikel 22 oder Artikel 24 Absatz 2 in diesen Regeln
-als Bezugnahme auf Artikel 39 Absatz 1 oder Artikel 39 Absatz 3 zu verstehen ist;
-
+ii)40 jede Bezugnahme auf Artikel 22, Artikel 23 Absatz 2 oder Artikel 24 Absatz
+2 in diesen Regeln als Bezugnahme auf Artikel 39 Absatz 1, Artikel 40 Absatz 2 oder Artikel 39 Absatz 3 zu verstehen ist;
 iii) in Regel 49.1 Absatz c die Worte «internationale Anmeldungen» durch das
 Wort «Anträge» ersetzt werden;
 iv) bei Vorliegen des internationalen vorläufigen Prüfungsberichts eine Übersetzung einer Änderung nach Artikel 19 für die Zwecke des Artikels 39 Absatz 1 nur dann erforderlich ist, wenn diese Änderung dem Bericht als Anlage beigefügt ist;
 v)
 
+40
+
 126
 
 die Bezugnahme in Regel 47.1 Absatz a auf Regel 47.4 als Bezugnahme auf
 Regel 61.2 Absatz d zu verstehen ist.
+
+Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd.,
+in Kraft seit 1. Juli 2015 (AS 2015 4287).
 
 Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
@@ -7788,8 +7783,8 @@ Tages dieses Monats.
 In Monaten bestimmte Fristen
 
 Ist als Frist ein Monat oder eine Anzahl von Monaten bestimmt, so wird bei der
-Berechnung der Frist mit dem Tag begonnen, der dem Tag folgt, in den das massgebliche Ereignis fällt; die Frist endet in dem massgeblichen folgenden Monat an
-dem Tag, der durch seine Zahl dem Tag entspricht, in den das massgebliche Ereignis
+Berechnung der Frist mit dem Tag begonnen, der dem Tag folgt, in den das massgebliche Ereignis fällt; die Frist endet in dem massgeblichen folgenden Monat an dem
+Tag, der durch seine Zahl dem Tag entspricht, in den das massgebliche Ereignis
 fällt; fehlt in dem betreffenden Monat der für den Ablauf der Frist massgebliche
 Tag, so endet die Frist mit dem Ablauf des letzten Tages dieses Monats.
 80.3
@@ -7965,8 +7960,7 @@ angeboten werden, wenn die Aufgabe zur Post eingeschrieben erfolgte.
 b)
 
 Ist die Aufgabe eines Schriftstücks oder Schreibens bei der Post nach Absatz
-a dem nationalen Amt oder der zwischenstaatlichen Organisation, an das
-oder die die Sendung gerichtet ist, hinreichend nachgewiesen worden, so ist
+a dem nationalen Amt oder der zwischenstaatlichen Organisation, an das oder die die Sendung gerichtet ist, hinreichend nachgewiesen worden, so ist
 die Verzögerung der Zustellung als entschuldigt anzusehen; ist das Schriftstück oder Schreiben auf dem Postweg verlorengegangen, so ist dessen Ersatz durch ein neues Exemplar zu gestatten, wenn der Beteiligte dem Amt
 oder der Organisation hinreichend nachweist, dass das als Ersatz vorgelegte
 Schriftstück oder Schreiben mit dem verlorengegangenen Schriftstück oder
@@ -7989,23 +7983,21 @@ Internationalen Büro mitgeteilt hat, dass es so verfahren wird. Der letzte Satz
 von Absatz a ist jedoch nicht anzuwenden, und Beweis kann nur angeboten
 werden, wenn der Übermittlungsdienst die Einzelheiten der Beförderung bei
 der Aufgabe aufgezeichnet hat. In der Mitteilung kann angegeben werden,
-dass dies nur für die Beförderung durch bestimmte Übermittlungsdienste
-oder Dienste gilt, die näher bezeichnete Anforderungen erfüllen. Das Internationale Büro veröffentlicht diese Angaben im Blatt.
+dass dies nur für die Beförderung durch bestimmte Übermittlungsdienste oder Dienste gilt, die näher bezeichnete Anforderungen erfüllen. Das Internationale Büro veröffentlicht diese Angaben im Blatt.
 
 e)
 
 Ein nationales Amt oder eine zwischenstaatliche Organisation kann auch
 dann nach Absatz d verfahren, wenn
 i) der benutzte Übermittlungsdienst nicht in der Mitteilung nach Absatz d
-angegeben ist oder nicht die darin genannten Anforderungen erfüllt,
-oder
+angegeben ist oder nicht die darin genannten Anforderungen erfüllt, oder
 ii) das Amt oder die Organisation dem Internationalen Büro keine Mitteilung nach Absatz d übermittelt hat.
 
 82.2
 
-39
+41
 
-…39
+…41
 
 Aufgehoben gemäss der von der PCT-Versammlung am 5. Okt. 2011 angenommenen
 Änd., in Kraft seit 1. Juli 2012 (AS 2012 3541).
@@ -8113,22 +8105,21 @@ dass der betreffende fehlende Teil für das nationale Verfahren vor diesem
 Amt nicht berücksichtigt wird; in diesem Fall gilt dieser Teil als nicht eingereicht, und das Amt wird die internationale Anmeldung nicht so behandeln,
 als ob das internationale Anmeldedatum berichtigt worden wäre.
 
-Regel 82quater40
+Regel 82quater42
 82quater.1
 a)
 
-40
+42
 
 Entschuldigung einer Fristüberschreitung
 
 Zu entschuldigende Fristüberschreitung
 
-Jeder Beteiligte kann den Beweis anbieten, dass eine in der Ausführungsordnung genannte Frist für die Vornahme einer Handlung beim Anmeldeamt, bei der Internationalen Recherchenbehörde, bei der für die ergänzende Recherche bestimmten Behörde, bei der mit der internationalen
-vorläufigen Prüfung beauftragten Behörde oder beim Internationalen Büro
-als Folge eines Krieges, einer Revolution, einer Störung der öffentlichen
-Ordnung, eines Streiks, einer Naturkatastrophe oder ähnlicher Ursachen an
-seinem Sitz, Wohnsitz, dem Ort der Geschäftstätigkeit oder dem gewöhnlichen Aufenthaltsort nicht eingehalten wurde, und dass die notwendigen
-Massnahmen getroffen wurden, sobald dies vernünftigerweise möglich war.
+Jeder Beteiligte kann den Beweis anbieten, dass eine in der Ausführungsordnung genannte Frist für die Vornahme einer Handlung beim Anmeldeamt, bei der Internationalen Recherchenbehörde, bei der für die ergänzende
+Recherche bestimmten Behörde, bei der mit der internationalen vorläufigen
+Prüfung beauftragten Behörde oder beim Internationalen Büro als Folge eines Krieges, einer Revolution, einer Störung der öffentlichen Ordnung, eines
+Streiks, einer Naturkatastrophe oder ähnlicher Ursachen an seinem Sitz,
+Wohnsitz, dem Ort der Geschäftstätigkeit oder dem gewöhnlichen Aufenthaltsort nicht eingehalten wurde, und dass die notwendigen Massnahmen getroffen wurden, sobald dies vernünftigerweise möglich war.
 
 Eingefügt gemäss der von der PCT-Versammlung am 5. Okt. 2011 angenommenen Änd.,
 in Kraft seit 1. Juli 2012 (AS 2012 3541).
@@ -8258,8 +8249,7 @@ iv) wenn und soweit Bestimmungsämter und ausgewählte Ämter sie dem Internatio
 der Artikel 22 oder 39 in bezug auf internationale Anmeldungen erfüllt worden sind, für welche die betreffenden Ämter bestimmt oder ausgewählt sind;
 v)
 
-jede andere zweckdienliche Mitteilung, welche durch die Verwaltungsvorschriften vorgeschrieben ist, falls solche Mitteilungen nach dem Vertrag
-oder dieser Ausführungsordnung nicht unzulässig sind.
+jede andere zweckdienliche Mitteilung, welche durch die Verwaltungsvorschriften vorgeschrieben ist, falls solche Mitteilungen nach dem Vertrag oder dieser Ausführungsordnung nicht unzulässig sind.
 135
 
 0.232.141.11
@@ -8479,12 +8469,11 @@ c)
 
 In den Verwaltungsvorschriften werden die Vorschriften und Erfordernisse
 für die Einreichung und Bearbeitung internationaler Anmeldungen festgelegt, die ganz oder teilweise in elektronischer Form oder mit elektronischen
-Mitteln eingereicht werden, einschliesslich, aber nicht begrenzt auf Vorschriften und Erfordernisse betreffend die Empfangsbescheinigung, die Verfahren für die Zuerkennung eines internationalen Anmeldedatums, die
-Formerfordernisse und die Folgen im Fall einer Nichterfüllung dieser Erfordernisse, die Unterzeichnung von Schriftstücken, die Mittel zur Bescheinigung der Echtheit von Schriftstücken und der Identität von Beteiligten im
-Schriftverkehr mit den Ämtern und Behörden, und die Durchführung des Artikels 12 im Zusammenhang mit dem Anmeldeamts-, dem Akten- und dem
-Recherchenexemplar; sie können ferner unterschiedliche Vorschriften und
-Erfordernisse für in unterschiedlichen Sprachen eingereichte internationale
-Anmeldungen enthalten.
+Mitteln eingereicht werden, einschliesslich, aber nicht begrenzt auf Vorschriften und Erfordernisse betreffend die Empfangsbescheinigung, die Verfahren für die Zuerkennung eines internationalen Anmeldedatums, die Formerfordernisse und die Folgen im Fall einer Nichterfüllung dieser
+Erfordernisse, die Unterzeichnung von Schriftstücken, die Mittel zur Bescheinigung der Echtheit von Schriftstücken und der Identität von Beteiligten im Schriftverkehr mit den Ämtern und Behörden, und die Durchführung
+des Artikels 12 im Zusammenhang mit dem Anmeldeamts-, dem Akten- und
+dem Recherchenexemplar; sie können ferner unterschiedliche Vorschriften
+und Erfordernisse für in unterschiedlichen Sprachen eingereichte internationale Anmeldungen enthalten.
 
 d)
 
@@ -8619,33 +8608,38 @@ Vertreten zwei oder mehr Anwälte den- oder dieselben Anmelder, so hat eine von 
 die gleiche Wirkung wie eine von diesem oder diesen Anmeldern oder
 ihm/ihnen gegenüber vorgenommene Handlung.
 
-c)
-
-Vorbehaltlich Regel 90bis.5 Absatz a Satz 2 hat eine von einem gemeinsamen Vertreter oder dessen Anwalt oder ihm gegenüber vorgenommene
-Handlung die gleiche Wirkung wie eine von allen Anmeldern oder ihnen gegenüber vorgenommene Handlung.
-
+c)43 Vorbehaltlich Regel 90bis.5 zweiter Satz hat eine von einem gemeinsamen
+Vertreter oder dessen Anwalt oder ihm gegenüber vorgenommene Handlung
+die gleiche Wirkung wie eine von allen Anmeldern oder ihnen gegenüber
+vorgenommene Handlung.
 90.4
 
 Bestellung eines Anwalts oder gemeinsamen Vertreters
 
 a)
 
+43
+
 Ein Anwalt ist vom Anmelder durch Unterzeichnung des Antrags, des Antrags auf internationale vorläufige Prüfung oder einer gesonderten Vollmacht zu bestellen. Die Bestellung eines gemeinsamen Anwalts oder gemeinsamen Vertreters erfolgt bei zwei oder mehr Anmeldern durch jeden
 Anmelder und zwar wahlweise durch Unterzeichnung des Antrags, des Antrags auf internationale vorläufige Prüfung oder einer gesonderten Vollmacht.
+
+Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd.,
+in Kraft seit 1. Juli 2015 (AS 2015 4287).
+
+141
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
 
 b)
 
 Vorbehaltlich der Regel 90.5 ist eine gesonderte Vollmacht entweder beim
 Anmeldeamt oder beim Internationalen Büro einzureichen; wird jedoch mit
 der Vollmacht ein Anwalt nach Regel 90.1 Absatz b, bbis, c oder d Ziffer ii
-bestellt, so ist sie bei der Internationalen Recherchenbehörde, der für die er141
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
-gänzende Recherche bestimmten Behörde oder der mit der internationalen
+bestellt, so ist sie bei der Internationalen Recherchenbehörde, der für die ergänzende Recherche bestimmten Behörde oder der mit der internationalen
 vorläufigen Prüfung beauftragten Behörde einzureichen.
+
 c)
 
 Ist die gesonderte Vollmacht nicht unterzeichnet, fehlt sie oder entspricht die
@@ -8670,7 +8664,8 @@ Allgemeine Vollmacht
 
 a)
 
-In bezug auf eine bestimmte internationale Anmeldung kann ein Anwalt dadurch bestellt werden, dass im Antrag, im Antrag auf internationale vorläufige Prüfung oder in einer gesonderten Mitteilung auf eine bereits vorhandene gesonderte Vollmacht, in der dieser Anwalt zur Vertretung des
+In bezug auf eine bestimmte internationale Anmeldung kann ein Anwalt
+dadurch bestellt werden, dass im Antrag, im Antrag auf internationale vorläufige Prüfung oder in einer gesonderten Mitteilung auf eine bereits vorhandene gesonderte Vollmacht, in der dieser Anwalt zur Vertretung des
 Anmelders für alle internationalen Anmeldungen dieses Anmelders bestellt
 worden ist (d.h. eine «allgemeine Vollmacht»), Bezug genommen wird, sofern
 i) die allgemeine Vollmacht nach Absatz b hinterlegt worden ist und
@@ -8691,20 +8686,17 @@ Jedes Anmeldeamt, jede Internationale Recherchenbehörde, jede für ergänzende 
 a Ziffer ii absehen, wonach eine Abschrift der allgemeinen Vollmacht dem
 Antrag, dem Antrag auf internationale vorläufige Prüfung oder der gesonderten Mitteilung beigefügt sein muss.
 
-d)
-
-Reicht der Anwalt beim Anmeldeamt, bei der Internationalen Recherchenbehörde, der für die ergänzende Recherche bestimmten Behörde oder der mit
-der internationalen vorläufigen Prüfung beauftragten Behörde eine Zurücknahmeerklärung nach Regel 90bis.1–90bis.4 ein, so ist diesem Amt oder dieser Behörde ungeachtet des Absatzes c eine Abschrift der allgemeinen
-Vollmacht vorzulegen.
-
 142
 
 Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
 
-90.6
-
 0.232.141.11
+
+d)44 Reicht der Anwalt beim Anmeldeamt, bei der für die ergänzende Recherche
+bestimmten Behörde, der mit der internationalen vorläufigen Prüfung beauftragten Behörde oder beim Internationalen Büro eine Zurücknahmeerklärung
+nach Regel 90bis.1 ‒ 90bis.4 ein, so ist diesem Amt, dieser Behörde oder diesem Büro ungeachtet des Absatzes c eine Abschrift der allgemeinen Vollmacht vorzulegen.
+90.6
 
 Widerruf und Verzicht
 
@@ -8741,6 +8733,8 @@ Zurücknahmen
 
 Zurücknahme der internationalen Anmeldung
 
+44
+
 a)
 
 Der Anmelder kann die internationale Anmeldung vor Ablauf von 30 Monaten seit dem Prioritätsdatum jederzeit zurücknehmen.
@@ -8758,7 +8752,16 @@ Die internationale Veröffentlichung der internationalen Anmeldung unterbleibt, 
 die mit der internationalen vorläufigen Prüfung beauftragte Behörde übermittelte Zurücknahmeerklärung beim Internationalen Büro vor Abschluss
 der technischen Vorbereitungen für die internationale Veröffentlichung eingeht.
 
+Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd.,
+in Kraft seit 1. Juli 2015 (AS 2015 4287).
+
+143
+
+0.232.141.11
+
 90bis.2
+
+Gewerblicher Rechtsschutz
 
 Zurücknahme von Bestimmungen
 
@@ -8772,11 +8775,6 @@ b)
 Ist ein Staat zur Erlangung sowohl eines nationalen als auch eines regionalen
 Patents bestimmt worden, so gilt die Zurücknahme der Bestimmung dieses
 Staats nur als Zurücknahme der Bestimmung für ein nationales Patent, sofern nichts anderes angegeben ist.
-143
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
 
 c)
 
@@ -8830,7 +8828,14 @@ wenn die vom Anmelder übersandte oder durch das Anmeldeamt oder die
 mit der internationalen vorläufigen Prüfung beauftragte Behörde übermittelte Zurücknahmeerklärung beim Internationalen Büro nach Abschluss der
 technischen Vorbereitungen für die internationale Veröffentlichung eingeht.
 
+144
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
+
 90bis.3bis
+
+0.232.141.11
 
 Zurücknahme des Antrags auf eine ergänzende Recherche
 
@@ -8844,18 +8849,11 @@ b)
 
 Die Zurücknahme wird wirksam mit Eingang einer Erklärung des Anmelders innerhalb der in Absatz a genannten Frist wahlweise bei der für die ergänzende Recherche bestimmten Behörde oder beim Internationalen Büro.
 Wenn die Erklärung nicht rechtzeitig bei der für die ergänzende Recherche
-
-144
-
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
-
-0.232.141.11
-
 bestimmten Behörde eingeht, um die in Absatz a genannte Übermittlung des
 Berichts oder der Erklärung zu verhindern, findet die Übermittlung dieses
 Berichts oder dieser Erklärung nach Artikel 20 Absatz 1, der nach Regel
 45bis.8 Absatz b anzuwenden ist, dennoch statt.
+
 90bis.4
 
 Zurücknahme des Antrags oder von Auswahlerklärungen
@@ -8874,7 +8872,7 @@ c)
 Reicht der Anmelder die Zurücknahmeerklärung bei der mit der internationalen vorläufigen Prüfung beauftragten Behörde ein, so vermerkt diese das
 Eingangsdatum auf der Erklärung und leitet sie unverzüglich an das Internationale Büro weiter. Die Erklärung gilt als an dem so vermerkten Eingangsdatum beim Internationalen Büro eingereicht.
 
-90bis.541
+90bis.545
 
 Unterschrift
 
@@ -8883,16 +8881,24 @@ bei zwei oder mehr Anmeldern von ihnen allen zu unterzeichnen. Ein Anmelder, der
 als gemeinsamer Vertreter nach Regel 90.2 Buchstabe b gilt, ist nicht berechtigt,
 eine solche Erklärung für die anderen Anmelder zu unterzeichnen.
 90bis.6
-
-Wirkung der Zurücknahme
-
 a)
 
+45
+
+Wirkung der Zurücknahme
 Die nach Regel 90bis erfolgte Zurücknahme der internationalen Anmeldung,
 einer Bestimmung, eines Prioritätsanspruchs, des Antrags oder einer Auswahlerklärung hat keine Wirkung für ein Bestimmungsamt oder ausgewähltes Amt, in dem die Bearbeitung oder Prüfung der internationalen Anmeldung nach Artikel 23 Absatz 2 oder Artikel 40 Absatz 2 bereits begonnen
 hat.
 
+Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
+in Kraft seit 1. Jan. 2013 (AS 2013 823).
+
+145
+
+0.232.141.11
 b)
+
+Gewerblicher Rechtsschutz
 
 Wird die internationale Anmeldung nach Regel 90bis.1 zurückgenommen, so
 wird die internationale Bearbeitung der internationalen Anmeldung eingestellt.
@@ -8901,22 +8907,11 @@ bbis) Wird ein Antrag auf eine ergänzende Recherche nach Regel 90bis.3bis zurü
 betreffenden Behörde eingestellt.
 c)
 
-41
-
 Werden der Antrag auf internationale vorläufige Prüfung oder alle Auswahlerklärungen nach Regel 90bis.4 zurückgenommen, so wird die Bearbeitung
 der internationalen Anmeldung durch die mit der internationalen vorläufigen
 Prüfung beauftragte Behörde eingestellt.
 
-Fassung gemäss der von der PCT-Versammlung am 9. Okt. 2012 angenommenen Änd.,
-in Kraft seit 1. Jan. 2013 (AS 2013 823).
-
-145
-
-0.232.141.11
-
 90bis.7
-
-Gewerblicher Rechtsschutz
 
 Regelung nach Artikel 37 Absatz 4 Buchstabe b
 
@@ -8960,16 +8955,6 @@ Zeichnungen oder in einer Berichtigung derselben, oder in einer Änderung nach A
 beginnen muss, abgelaufen ist – der mit der internationalen vorläufigen
 Prüfung beauftragten Behörde,
 iv) im Falle eines Fehlers in einem Schriftstück, das nicht unter den Ziffern i–iii genannt ist und beim Anmeldeamt, bei der internationalen Recherchenbehörde, bei der mit der internationalen vorläufigen Prüfung
-beauftragten Behörde oder beim Internationalen Büro eingereicht wurde, unter Ausschluss eines Fehlers in der Zusammenfassung oder in einer Änderung nach Artikel 19 – dieses Amtes, der Behörde bzw. des
-Büros.
-
-c)
-
-Die zuständige Behörde stimmt der Berichtigung eines Fehlers nach dieser
-Regel nur dann zu, wenn es für die zuständige Behörde offensichtlich ist,
-dass am nach Absatz f anwendbaren Datum etwas anderes beabsichtigt war
-als das, was im betreffenden Schriftstück enthalten ist, und dass nichts anderes beabsichtigt sein konnte als das, was als Berichtigung vorgeschlagen
-wird.
 
 146
 
@@ -8977,6 +8962,16 @@ Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
 
 0.232.141.11
+
+beauftragten Behörde oder beim Internationalen Büro eingereicht wurde, unter Ausschluss eines Fehlers in der Zusammenfassung oder in einer Änderung nach Artikel 19 – dieses Amtes, der Behörde bzw. des
+Büros.
+c)
+
+Die zuständige Behörde stimmt der Berichtigung eines Fehlers nach dieser
+Regel nur dann zu, wenn es für die zuständige Behörde offensichtlich ist,
+dass am nach Absatz f anwendbaren Datum etwas anderes beabsichtigt war
+als das, was im betreffenden Schriftstück enthalten ist, und dass nichts anderes beabsichtigt sein konnte als das, was als Berichtigung vorgeschlagen
+wird.
 
 d)
 
@@ -9010,26 +9005,25 @@ iii) sich der Fehler in einer Änderung nach Artikel 19 befindet, es sei denn,
 die mit der internationalen vorläufigen Prüfung beauftragte Behörde ist
 die für die Zustimmung zur Berichtigung eines solchen Fehlers nach
 Absatz b Ziffer iii zuständige Behörde, oder
-iv) sich der Fehler in einem Prioritätsanspruch oder in einer Mitteilung
-über die Berichtigung oder Hinzufügung eines Prioritätsanspruchs nach
-Regel 26bis.1 Absatz a befindet und die Berichtigung des Fehlers zu einer Änderung des Prioritätsdatums führen würde,
-mit der Massgabe, dass dieser Absatz keinen Einfluss auf die Geltung der
-Regeln 20.4, 20.5, 26bis und 38.3 hat.
-
-h)
-
-Findet das Anmeldeamt, die internationale Recherchenbehörde, die mit der
-internationalen vorläufigen Prüfung beauftragte Behörde oder das Internationale Büro in der internationalen Anmeldung oder in einem anderen Schrift147
+147
 
 0.232.141.11
 
 Gewerblicher Rechtsschutz
 
-stück einen dem Anschein nach berichtigungsfähigen offensichtlichen Fehler, so kann dieses Amt, diese Behörde bzw. das Internationale Büro den
-Anmelder auffordern, einen Antrag auf Berichtigung nach dieser Regel zu
-stellen.
+iv) sich der Fehler in einem Prioritätsanspruch oder in einer Mitteilung
+über die Berichtigung oder Hinzufügung eines Prioritätsanspruchs nach
+Regel 26bis.1 Absatz a befindet und die Berichtigung des Fehlers zu einer Änderung des Prioritätsdatums führen würde,
+mit der Massgabe, dass dieser Absatz keinen Einfluss auf die Geltung der
+Regeln 20.4, 20.5, 26bis und 38.3 hat.
+h)
+
 91.2
 
+Findet das Anmeldeamt, die internationale Recherchenbehörde, die mit der
+internationalen vorläufigen Prüfung beauftragte Behörde oder das Internationale Büro in der internationalen Anmeldung oder in einem anderen Schriftstück einen dem Anschein nach berichtigungsfähigen offensichtlichen Fehler, so kann dieses Amt, diese Behörde bzw. das Internationale Büro den
+Anmelder auffordern, einen Antrag auf Berichtigung nach dieser Regel zu
+stellen.
 Anträge auf Berichtigung
 
 Ein Antrag auf Berichtigung nach Regel 91.1 muss bei der zuständigen Behörde
@@ -9047,11 +9041,10 @@ a)
 Die zuständige Behörde entscheidet unverzüglich darüber, ob sie einer Berichtigung nach Regel 91.1 zustimmt oder die Zustimmung verweigert, und
 unterrichtet den Anmelder und das Internationale Büro unverzüglich über
 die Zustimmung oder die Verweigerung der Zustimmung und, im Fall einer
-Verweigerung, über die Gründe. Das Internationale Büro verfährt nach
-Massgabe der Verwaltungsvorschriften und unterrichtet, soweit erforderlich,
-das Anmeldeamt, die internationale Recherchenbehörde, die mit der internationalen vorläufigen Prüfung beauftragte Behörde, die Bestimmungsämter
-und die ausgewählten Ämter über die Zustimmung oder die Verweigerung
-der Zustimmung.
+Verweigerung, über die Gründe. Das Internationale Büro verfährt nach Massgabe der Verwaltungsvorschriften und unterrichtet, soweit erforderlich, das
+Anmeldeamt, die internationale Recherchenbehörde, die mit der internationalen vorläufigen Prüfung beauftragte Behörde, die Bestimmungsämter und
+die ausgewählten Ämter über die Zustimmung oder die Verweigerung der
+Zustimmung.
 
 b)
 
@@ -9066,14 +9059,6 @@ i) im Falle eines Fehlers in der internationalen Anmeldung in der ursprüngliche
 ii) im Falle eines Fehlers in einem anderen Schriftstück als der internationalen Anmeldung in der ursprünglich eingereichten Fassung, einschliesslich eines Fehlers in einer Berichtigung oder Änderung der internationalen Anmeldung, ab dem Datum, an dem dieses Schriftstück
 eingereicht wurde.
 
-d)
-
-Verweigert die zuständige Behörde die Zustimmung zur Berichtigung nach
-Regel 91.1, so veröffentlicht das Internationale Büro auf Antrag des Anmelders, der innerhalb einer Frist von zwei Monaten ab dem Datum der Verweigerung der Zustimmung an das Internationale Büro zu senden ist, und vorbehaltlich der Entrichtung einer besonderen Gebühr, deren Höhe in den
-Verwaltungsvorschriften festgesetzt wird, den Antrag auf Berichtigung, die
-Gründe für die Verweigerung durch die Behörde sowie gegebenenfalls jede
-weitere durch den Anmelder eingereichte kurze Stellungnahme, sofern möglich, zusammen mit der internationalen Anmeldung. Eine Kopie des Antrags, der Begründung und gegebenenfalls der Stellungnahme wird, wenn
-
 148
 
 Vertrag über die internationale Zusammenarbeit auf dem Gebiet
@@ -9081,7 +9066,15 @@ des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
+d)
+
+Verweigert die zuständige Behörde die Zustimmung zur Berichtigung nach
+Regel 91.1, so veröffentlicht das Internationale Büro auf Antrag des Anmelders, der innerhalb einer Frist von zwei Monaten ab dem Datum der Verweigerung der Zustimmung an das Internationale Büro zu senden ist, und vorbehaltlich der Entrichtung einer besonderen Gebühr, deren Höhe in den
+Verwaltungsvorschriften festgesetzt wird, den Antrag auf Berichtigung, die
+Gründe für die Verweigerung durch die Behörde sowie gegebenenfalls jede
+weitere durch den Anmelder eingereichte kurze Stellungnahme, sofern möglich, zusammen mit der internationalen Anmeldung. Eine Kopie des Antrags, der Begründung und gegebenenfalls der Stellungnahme wird, wenn
 möglich, in die Übermittlung nach Artikel 20 aufgenommen, sofern die internationale Anmeldung aufgrund des Artikels 64 Absatz 3 nicht veröffentlicht wird.
+
 e)
 
 Die Berichtigung eines offensichtlichen Fehlers muss von einem Bestimmungsamt, das mit der Bearbeitung oder Prüfung der internationalen Anmeldung bereits vor dem Datum begonnen hat, an dem dieses Amt nach Regel 91.3 Absatz a durch die zuständige Behörde von der Zustimmung durch
@@ -9119,26 +9112,24 @@ hiervon unterrichtet und aufgefordert, das Versäumnis innerhalb einer in der
 Aufforderung festgesetzten Frist nachzuholen. Die festgesetzte Frist hat den
 Umständen nach angemessen zu sein; auch wenn die festgesetzte Frist später
 abläuft als die für die Einreichung des Schriftstücks massgebende Frist (oder
-diese Frist bereits abgelaufen ist), darf sie jedoch nicht weniger als zehn Tage und nicht mehr als einen Monat seit der Absendung der Aufforderung
-betragen. Wird das Versäumnis innerhalb der in der Aufforderung festgesetzten Frist nachgeholt, so bleibt das Versäumnis ausser Betracht; andernfalls wird der Anmelder davon unterrichtet, dass das Schriftstück unberücksichtigt bleibt.
-
-c)
-
-Waren die Erfordernisse des Absatzes a nicht erfüllt, ist das Schriftstück jedoch im internationalen Verfahren berücksichtigt worden, so bleibt die
-Nichterfüllung ausser Betracht.
-
-149
+diese Frist bereits abgelaufen ist), darf sie jedoch nicht weniger als zehn Tage und nicht mehr als einen Monat seit der Absendung der Aufforderung betragen. Wird das Versäumnis innerhalb der in der Aufforderung festgesetz149
 
 0.232.141.11
 
-92.2
-
 Gewerblicher Rechtsschutz
 
+ten Frist nachgeholt, so bleibt das Versäumnis ausser Betracht; andernfalls
+wird der Anmelder davon unterrichtet, dass das Schriftstück unberücksichtigt bleibt.
+c)
+
+92.2
+
+Waren die Erfordernisse des Absatzes a nicht erfüllt, ist das Schriftstück jedoch im internationalen Verfahren berücksichtigt worden, so bleibt die
+Nichterfüllung ausser Betracht.
 Sprachen
 
-a)42 Vorbehaltlich der Regeln 55.1 und 55.3 sowie Absatz b ist ein vom Anmelder bei der Internationalen Recherchenbehörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde eingereichtes Schreiben
-oder Schriftstück in derselben Sprache abzufassen wie die zugehörige internationale Anmeldung. Ist jedoch eine Übersetzung der internationalen Anmeldung nach Regel 23.1 Absatz b übermittelt oder nach Regel 55.2 eingereicht worden, so ist die Sprache der Übersetzung zu verwenden.
+a)46 Vorbehaltlich der Regeln 55.1 und 55.3 sowie Absatz b ist ein vom Anmelder bei der Internationalen Recherchenbehörde oder der mit der internationalen vorläufigen Prüfung beauftragten Behörde eingereichtes Schreiben oder Schriftstück in derselben Sprache abzufassen wie die zugehörige internationale Anmeldung. Ist jedoch eine Übersetzung der internationalen
+Anmeldung nach Regel 23.1 Absatz b übermittelt oder nach Regel 55.2 eingereicht worden, so ist die Sprache der Übersetzung zu verwenden.
 b)
 
 Jedes Schreiben des Anmelders an die Internationale Recherchenbehörde
@@ -9176,15 +9167,9 @@ a)
 
 Unbeschadet der Regeln 11.14 und 92.1 Absatz a und vorbehaltlich des Absatzes h können die Unterlagen der internationalen Anmeldung und alle sie
 betreffenden späteren Schriftstücke oder Schreiben, soweit möglich, mittels
-Telegraf, Fernschreiber, Telefax oder ähnlicher Einrichtungen zur Nachrichtenübermittlung, die zur Einreichung eines gedruckten oder geschriebenen
-Schriftstücks führen, übermittelt werden.
+Telegraf, Fernschreiber, Telefax oder ähnlicher Einrichtungen zur Nachrich-
 
-b)
-
-Eine Unterschrift auf einem durch Telefax übermittelten Schriftstück wird
-für die Zwecke des Vertrags und dieser Ausführungsordnung als ordnungsgemässe Unterschrift anerkannt.
-
-42
+46
 
 150
 
@@ -9195,6 +9180,13 @@ Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
 
 0.232.141.11
+
+tenübermittlung, die zur Einreichung eines gedruckten oder geschriebenen
+Schriftstücks führen, übermittelt werden.
+b)
+
+Eine Unterschrift auf einem durch Telefax übermittelten Schriftstück wird
+für die Zwecke des Vertrags und dieser Ausführungsordnung als ordnungsgemässe Unterschrift anerkannt.
 
 c)
 
@@ -9235,19 +9227,17 @@ i) um die internationale Anmeldung, so gilt diese als zurückgenommen
 und wird vom Anmeldeamt für zurückgenommen erklärt,
 ii) um ein zur internationalen Anmeldung nachgereichtes Schriftstück, so
 gilt das Schriftstück als nicht eingereicht.
-
-h)
-
-Ein nationales Amt und eine zwischenstaatliche Organisation ist nicht verpflichtet, ein durch die in Absatz a genannten Einrichtungen übermitteltes
-Schriftstück entgegenzunehmen, es sei denn, das Amt oder die zwischenstaatliche Organisation hat dem Internationalen Büro mitgeteilt, dass so
-
 151
 
 0.232.141.11
+h)
 
 Gewerblicher Rechtsschutz
 
+Ein nationales Amt und eine zwischenstaatliche Organisation ist nicht verpflichtet, ein durch die in Absatz a genannten Einrichtungen übermitteltes
+Schriftstück entgegenzunehmen, es sei denn, das Amt oder die zwischenstaatliche Organisation hat dem Internationalen Büro mitgeteilt, dass so
 übermittelte Schriftstücke entgegengenommen werden, und das Internationale Büro Angaben hierüber im Blatt veröffentlicht hat.
+
 Regel 92bis
 
 Eintragung von Änderungen bestimmter Angaben im Antrag oder
@@ -9302,19 +9292,19 @@ der internationalen vorläufigen Prüfung beauftragten Behörden
 
 Jede Internationale Recherchenbehörde und jede mit der internationalen vorläufigen
 Prüfung beauftragte Behörde bewahrt die Akten über jede ihr übermittelte internationale Anmeldung für eine Zeitdauer von mindestens zehn Jahren nach dem internationalen Anmeldedatum auf.
-93.4
-
-Vervielfältigungen
-
-Für die Zwecke dieser Regel können Vorgänge, Exemplare und Akten als fotografische, elektronische oder sonstige Vervielfältigungen aufbewahrt werden, vorausgesetzt, dass die Vervielfältigungen so beschaffen sind, dass den Verpflichtungen zur
 
 152
 
 Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
 
+93.4
+
 0.232.141.11
 
+Vervielfältigungen
+
+Für die Zwecke dieser Regel können Vorgänge, Exemplare und Akten als fotografische, elektronische oder sonstige Vervielfältigungen aufbewahrt werden, vorausgesetzt, dass die Vervielfältigungen so beschaffen sind, dass den Verpflichtungen zur
 Aufbewahrung von Vorgängen, Exemplaren und Akten nach den Regeln 93.1–93.3
 Genüge getan ist.
 Regel 93bis
@@ -9336,10 +9326,9 @@ b)
 
 Eine Übermittlung nach Absatz a gilt, wenn das Internationale Büro und das
 betreffende Bestimmungsamt oder das betreffende ausgewählte Amt dies
-miteinander vereinbart haben, als zu dem Zeitpunkt erfolgt, zu dem das Internationale Büro dem Amt die Unterlage in elektronischer Form nach
-Massgabe der Verwaltungsvorschriften in einer digitalen Bibliothek zur Verfügung stellt, aus der dieses Amt berechtigt ist, die Unterlage abzurufen.
+miteinander vereinbart haben, als zu dem Zeitpunkt erfolgt, zu dem das Internationale Büro dem Amt die Unterlage in elektronischer Form nach Massgabe der Verwaltungsvorschriften in einer digitalen Bibliothek zur Verfügung stellt, aus der dieses Amt berechtigt ist, die Unterlage abzurufen.
 
-Regel 9443
+Regel 9447
 
 Akteneinsicht
 
@@ -9349,13 +9338,9 @@ Akteneinsicht beim Internationalen Büro
 
 a)
 
+47
+
 Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person erteilt das Internationale Büro, gegen Erstattung der entstehenden Kosten, Kopien von allen in seiner Akte befindlichen Schriftstücken.
-
-b)44 Vorbehaltlich des Artikels 38, erteilt das Internationale Büro nach der internationalen Veröffentlichung der internationalen Anmeldung jedermann auf
-
-43
-
-44
 
 Anmerkung des Herausgebers: Regel 94 in der ab dem 1. Juli 1998 geltenden Fassung
 findet nur Anwendung auf internationale Anmeldungen, die an diesem Datum oder später
@@ -9370,8 +9355,6 @@ die mit der internationalen vorläufigen Prüfung beauftragte Behörde
 Verpflichtung zur Erteilung
 Auf Antrag des Anmelders oder einer von ihm bevollmächtigten Person erteilen das Internationale Büro und die mit der internationalen vorläufigen Prüfung beauftragte Behörde gegen Erstattung der entstehenden Auslagen Kopien eines jeden Schriftstücks, das sich
 in den Akten der internationalen Anmeldung oder vorgeblichen internationalen Anmeldung des Anmelders befindet.»
-Fassung gemäss der von der PCT-Versammlung am 2. Okt. 2013 angenommenen Änd, in
-Kraft seit 1. Juli 2014 (AS 2014 2387).
 
 153
 
@@ -9379,14 +9362,15 @@ Kraft seit 1. Juli 2014 (AS 2014 2387).
 
 Gewerblicher Rechtsschutz
 
+b)48 Vorbehaltlich des Artikels 38, erteilt das Internationale Büro nach der internationalen Veröffentlichung der internationalen Anmeldung jedermann auf
 Antrag, gegen Erstattung der entstehenden Kosten, Kopien von allen in seiner Akte befindlichen Schriftstücken.
-c)45 Auf Antrag eines ausgewählten Amts stellt das Internationale Büro im Namen dieses Amtes Kopien des internationalen vorläufigen Prüfungsberichts
+c)49 Auf Antrag eines ausgewählten Amts stellt das Internationale Büro im Namen dieses Amtes Kopien des internationalen vorläufigen Prüfungsberichts
 nach Absatz b zur Verfügung. Das Internationale Büro veröffentlicht die
-Einzelheiten eines solchen Antrags unverzüglich im Blatt.46
-94.2
-
+Einzelheiten eines solchen Antrags unverzüglich im Blatt.50
 Akteneinsicht bei der mit der internationalen vorläufigen Prüfung
 beauftragten Behörde
+
+94.2
 
 Auf Antrag des Anmelders, jeder von ihm bevollmächtigten Person oder – nach
 Erstellung des internationalen vorläufigen Prüfungsberichts – jeden ausgewählten
@@ -9417,12 +9401,15 @@ b)
 Auf Antrag und gegen Kostenerstattung übersendet das Internationale Büro
 Kopien der nach Absatz a erhaltenen Übersetzungen an jedermann.
 
-45
+48
+49
 
-46
+50
 
 154
 
+Fassung gemäss der von der PCT-Versammlung am 2. Okt. 2013 angenommenen Änd, in
+Kraft seit 1. Juli 2014 (AS 2014 2387).
 Anmerkung des Herausgebers: Regel 94.1 Absatz c in der ab dem 1. Jan. 2004 geltenden
 Fassung findet Anwendung auf internationale Anmeldungen, die an diesem Datum oder
 später eingereicht werden. Regel 94.1 Absatz c findet auch Anwendung auf die Erteilung
@@ -9457,7 +9444,7 @@ im Anhang zu dieser Ausführungsordnung erscheint und Bestandteil hiervon ist.
 
 Gewerblicher Rechtsschutz
 
-Anhang
+Anhang51
 
 Gebührenverzeichnis
 Gebühren
@@ -9467,7 +9454,7 @@ Beträge
 1. Internationale Anmeldegebühr:
 (Regel 15.2)
 
-1,330 Schweizer Franken
+1330 Schweizer Franken
 zuzüglich
 15 Schweizer Franken für das
 31. und jedes weitere Blatt der
@@ -9476,68 +9463,65 @@ internationalen Anmeldung
 2. Bearbeitungsgebühr für die ergänzende
 Recherche:
 (Regel 45bis.2)
+
+200 Schweizer Franken
+
 3. Bearbeitungsgebühr:
 (Regel 57.2)
 
 200 Schweizer Franken
-200 Schweizer Franken
 
 Ermässigungen
 
-4. Die internationale Anmeldegebühr ermässigt sich um folgenden Betrag, wenn die internationale Anmeldung in einer der in den
-Verwaltungsvorschriften vorgesehenen
+4. Die internationale Anmeldegebühr ermässigt sich um folgenden Betrag, wenn die
+internationale Anmeldung in einer der in
+den Verwaltungsvorschriften vorgesehenen
 Formen eingereicht wird:
-a) in Papierform zusammen mit einer Kopie
-in elektronischer Form des Antrags und
-der Zusammenfassung im zeichenkodiertem Format:
+a) in elektronischer Form, wenn der Antrag
+nicht zeichenkodiert ist
 b) in elektronischer Form, wenn der Antrag
-nicht zeichenkodiert ist:
-c) in elektronischer Form, wenn der Antrag
 zeichenkodiert ist:
-d) in elektronischer Form, wenn Antrag,
-Beschreibung, Ansprüche und Zusammenfassung zeichen-kodiert sind:
+c) in elektronischer Form, wenn Antrag,
+Beschreibung, Ansprüche und Zusammenfassung zeichenkodiert sind:
 
-156
-
-100 Schweizer Franken
 100 Schweizer Franken
 200 Schweizer Franken
 300 Schweizer Franken
+
+5. Die internationale Anmeldegebühr gemäss Nummer 1 (gegebenenfalls ermässigt
+um den in Nummer 4 genannten Betrag), die Bearbeitungsgebühr für die ergänzende Recherche gemäss Nummer 2 und die Bearbeitungsgebühr gemäss Nummer 3 ermässigen sich um 90 %, wenn die internationale Anmeldung von einem
+Anmelder eingereicht wird, der:
+a) eine natürliche Person und Staatsangehöriger eines Staates ist und in einem
+Staat seinen Wohnsitz hat, welcher als Staat geführt wird, dessen Pro-KopfBruttoinlandsprodukt unter 25 000 US-Dollar liegt (entsprechend den Zahlen,
+die für das durchschnittliche Pro-Kopf-Bruttoinlandsprodukt der letzten zehn
+Jahre, bei einem konstantem 2005 US Dollar Wert, von den Vereinten Nationen veröffentlicht wurden) und dessen Staatsangehörige, die natürliche Personen sind und ihren Wohnsitz in diesem Staat haben, weniger als 10 internationale Anmeldungen pro Jahr (pro Million Einwohner) oder 50 inter51
+
+156
+
+Fassung gemäss der von der PCT-Versammlung am 30. Sept. 2014 angenommenen Änd.,
+in Kraft seit 1. Juli 2015 (AS 2015 4287).
 
 Vertrag über die internationale Zusammenarbeit auf dem Gebiet
 des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-5. Die internationale Anmeldegebühr gemäss Nummer 1 (gegebenenfalls ermässigt
-um den in Nummer 4 genannten Betrag), die Bearbeitungsgebühr für die ergänzende Recherche gemäss Nummer 2 und die Bearbeitungsgebühr gemäss Nummer 3 ermässigen sich um 90 %, wenn die internationale Anmeldung von einem
-Anmelder eingereicht wird, der
-a) eine natürliche Person und Staatsangehöriger eines Staates ist und in einem
-Staat seinen Wohnsitz hat, dessen nationales Pro-Kopf-Einkommen unter
-3000 US-Dollar liegt (entsprechend dem von den Vereinten Nationen für die
-Festlegung ihrer Beitragsskala für die in den Jahren 1995, 1996 und 1997 zu
-zahlenden Beiträge verwendeten durchschnittlichen nationalen Pro-KopfEinkommen), oder, bis zu einer Entscheidung der PCT-Versammlung über die
-in diesem Unterabsatz erwähnten Berechtigungskriterien, eines der folgenden
-Staaten: Antigua und Barbuda, Bahrain, Barbados, Libysch-Arabische
-Dschamahirija, Oman, Seychellen, Singapur, Trinidad und Tobago und Vereinigte Arabische Emirate, oder
+nationale Anmeldungen pro Jahr (in absoluten Zahlen), gemäss den vom Internationalen Büro veröffentlichten Zahlen für den letzten Fünf-JahresDurchschnitt der jährlichen internationalen Anmeldungen, eingereicht haben;
+oder
 b) unabhängig davon, ob es sich um eine natürliche Person handelt oder nicht,
 Staatsangehöriger eines Staates ist und seinen Wohnsitz oder Sitz in einem
-Staat hat, der von den Vereinten Nationen als eines der am wenigsten entwickelten Länder eingestuft wird;
+Staat hat, der von den Vereinten Nationen als eines der am wenigsten entwickelten Länder geführt wird;
 wobei bei mehreren Anmeldern jeder die in Unterabsatz a oder b genannten
-Kriterien erfüllen muss.
+Kriterien erfüllen muss. Die Liste der in Unterabsatz a und b genannten Staaten
+ist vom Generaldirektor mindestens alle fünf Jahre gemäss den Weisungen der
+Versammlung zu aktualisieren. Die in Unterabsatz a und b genannten Kriterien
+sind von der Versammlung mindestens alle fünf Jahre zu überprüfen.
 
 157
 
 0.232.141.11
 
-158
-
 Gewerblicher Rechtsschutz
-
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
-
-0.232.141.11
 
 Inhaltsverzeichnis
 
@@ -9566,23 +9550,27 @@ Regel 4 Der Antrag (Inhalt)
 4.6 Erfinder
 4.7 Anwalt
 4.8 Gemeinsamer Vertreter
-4.9 Bestimmung von Staaten; Schutzrechtsarten; nationale und regionale Patente
+4.9 Bestimmung von Staaten; Schutzrechtsarten; nationale und
+regionale Patente
 4.10 Prioritätsanspruch
 4.11 Bezugnahme auf eine Fortsetzung oder Teilfortsetzung oder
 Hauptanmeldung oder Hauptpatent
 4.12 Berücksichtigung der Ergebnisse einer früheren Recherche
 4.13 [Gestrichen]
 4.14 [Gestrichen]
-159
+
+158
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
-
-Gewerblicher Rechtsschutz
 
 4.14bis Wahl der Internationalen Recherchenbehörde
 4.15 Unterschrift
 4.16 Transkription oder Übersetzung bestimmter Wörter
-4.17 Erklärungen im Hinblick auf nationale Erfordernisse nach Regel 51bis.1 Absatz a Ziffern i bis v
+4.17 Erklärungen im Hinblick auf nationale Erfordernisse nach
+Regel 51bis.1 Absatz a Ziffern i bis v
 4.18 Erklärung über die Einbeziehung durch Verweis
 4.19 Weitere Angaben
 Regel 5 Die Beschreibung
@@ -9608,21 +9596,21 @@ Regel 9 Nicht zu verwendende Ausdrücke usw.
 Regel 10 Terminologie und Zeichen
 10.1 Terminologie und Zeichen
 10.2 Einheitlichkeit
-Regel 11 Bestimmungen über die äussere Form der internationalen Anmeldung
+Regel 11 Bestimmungen über die äussere Form der internationalen
+Anmeldung
 11.1 Anzahl von Exemplaren
 11.2 Vervielfältigungsfähigkeit
 11.3 Zu verwendendes Material
 11.4 Einzelne Blätter usw.
 11.5 Blattformat
 11.6 Ränder
-11.7 Numerierung der Blätter
-160
-
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
+159
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+11.7 Numerierung der Blätter
 11.8 Numerierung von Zeilen
 11.9 Schreibweise von Texten
 11.10 Zeichnungen, Formeln und Tabellen innerhalb des Textes
@@ -9631,16 +9619,20 @@ des Patentwesens. Ausführungsordnung
 11.13 Besondere Bestimmungen für Zeichnungen
 11.14 Nachgereichte Unterlagen
 Regel 12 Sprache der internationalen Anmeldung und Übersetzungen für
-die Zwecke der internationalen Recherche und der internationalen Veröffentlichung
+die Zwecke der internationalen Recherche und der internationalen
+Veröffentlichung
 12.1 Für die Einreichung internationaler Anmeldungen zugelassene
 Sprachen
-12.1bis Sprache der nach Regel 20.3, 20.5 oder 20.6 eingereichten Bestandteile und Teile
+12.1bis Sprache der nach Regel 20.3, 20.5 oder 20.6 eingereichten
+Bestandteile und Teile
 12.1ter Sprache der nach Regel 13bis.4 eingereichten Angaben
 12.2 Sprache von Änderungen in der internationalen Anmeldung
 12.3 Übersetzung für die Zwecke der internationalen Recherche
 12.4 Übersetzung für die Zwecke der internationalen Veröffentlichung
-Regel 12bis Kopie der Ergebnisse einer früheren Recherche und der früheren Anmeldung; Übersetzung
-12bis.1 Kopie der Ergebnisse einer früheren Recherche und der früheren Anmeldung; Übersetzung
+Regel 12bis Kopie der Ergebnisse einer früheren Recherche und der
+früheren Anmeldung; Übersetzung
+12bis.1 Kopie der Ergebnisse einer früheren Recherche und der
+früheren Anmeldung; Übersetzung
 Regel 13 Einheitlichkeit der Erfindung
 13.1 Erfordernis
 13.2 Fälle, in denen das Erfordernis der Einheitlichkeit der Erfindung
@@ -9654,14 +9646,18 @@ Regel 13bis Erfindungen, die sich auf biologisches Material beziehen
 13bis.2 Bezugnahmen (Allgemeines)
 13bis.3 Bezugnahmen: Inhalt; Fehlen einer Bezugnahme oder Angabe
 13bis.4 Bezugnahmen: Frist zur Einreichung von Angaben
-13bis.5 Bezugnahmen und Angaben für die Zwecke eines oder mehrerer Bestimmungsstaaten; verschiedene Hinterlegungen für verschiedene Bestimmungsstaaten; bei anderen als den mitgeteilten Hinterlegungsstellen vorgenommene Hinterlegungen
-13bis.6 Abgabe von Proben
-161
+13bis.5 Bezugnahmen und Angaben für die Zwecke eines oder
+mehrerer Bestimmungsstaaten; verschiedene Hinterlegungen für
+verschiedene Bestimmungsstaaten; bei anderen als den mitgeteilten
+Hinterlegungsstellen vorgenommene Hinterlegungen
+160
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
+13bis.6 Abgabe von Proben
 13bis.7 Nationale Erfordernisse: Mitteilung und Veröffentlichung
 Regel 13ter Protokoll der Nucleotid- und/oder Aminosäuresequenzen
 13ter.1 Verfahren vor der Internationalen Recherchenbehörde
@@ -9683,27 +9679,30 @@ Regel 16bis Verlängerung von Fristen für die Zahlung von Gebühren
 16bis.1 Aufforderung durch das Anmeldeamt
 16bis.2 Gebühr für verspätete Zahlung
 Regel 17 Der Prioritätsbeleg
-17.1 Verpflichtung zur Einreichung einer Abschrift der früheren nationalen oder internationalen Anmeldung
+17.1 Verpflichtung zur Einreichung einer Abschrift der früheren
+nationalen oder internationalen Anmeldung
 17.2 Bereitstellung von Abschriften
 Regel 18 Der Anmelder
 18.1 Sitz, Wohnsitz und Staatsangehörigkeit
 18.2 [Gestrichen]
 18.3 Zwei oder mehr Anmelder
-18.4 Informationen über nationale Erfordernisse in bezug auf Anmelder
+18.4 Informationen über nationale Erfordernisse in bezug auf
+Anmelder
 Regel 19 Zuständigkeit des Anmeldeamts
 19.1 Zuständiges Anmeldeamt
 19.2 Zwei oder mehr Anmelder
-19.3 Veröffentlichung der Übertragung von Aufgaben des Anmeldeamts
+19.3 Veröffentlichung der Übertragung von Aufgaben des
+Anmeldeamts
 19.4 Übermittlung an das Internationale Büro als Anmeldeamt
-Regel 20 Internationales Anmeldedatum
-20.1 Feststellung nach Artikel 11 Absatz 1
-162
 
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
+161
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+Regel 20 Internationales Anmeldedatum
+20.1 Feststellung nach Artikel 11 Absatz 1
 20.2 Positive Feststellung nach Artikel 11 Absatz 1
 20.3 Mängel nach Artikel 11 Absatz 1
 20.4 Negative Feststellung nach Artikel 11 Absatz 1
@@ -9725,30 +9724,38 @@ des Sequenzprotokolls
 Regel 24 Eingang des Aktenexemplars beim Internationalen Büro
 24.1 [Gestrichen]
 24.2 Mitteilung über den Eingang des Aktenexemplars
-Regel 25 Eingang des Recherchenexemplars bei der Internationalen Recherchenbehörde
+Regel 25 Eingang des Recherchenexemplars bei der Internationalen
+Recherchenbehörde
 25.1 Benachrichtigung über den Eingang des Recherchenexemplars
-Regel 26 Prüfung und Berichtigung bestimmter Bestandteile der internationalen Anmeldung vor dem Anmeldeamt
+Regel 26 Prüfung und Berichtigung bestimmter Bestandteile der
+internationalen Anmeldung vor dem Anmeldeamt
 26.1 Aufforderung zur Mängelbeseitigung nach Artikel 14 Absatz 1
 Buchstabe b
 26.2 Frist für die Mängelbeseitigung
-26.2bis Prüfung der Erfordernisse nach Artikel 14 Absatz 1 Buchstabe a Ziffern i und ii
-26.3 Prüfung der Formerfordernisse nach Artikel 14 Absatz 1 Buchstabe a Ziffer v
-26.3bis Aufforderung nach Artikel 14 Absatz 1 Buchstabe b zur Beseitigung von Mängeln nach Regel 11
+26.2bis Prüfung der Erfordernisse nach Artikel 14 Absatz 1
+Buchstabe a Ziffern i und ii
+26.3 Prüfung der Formerfordernisse nach Artikel 14 Absatz 1
+Buchstabe a Ziffer v
+26.3bis Aufforderung nach Artikel 14 Absatz 1 Buchstabe b zur
+Beseitigung von Mängeln nach Regel 11
 26.3ter Aufforderung zur Mängelbeseitigung nach Artikel 3 Absatz 4
 Ziffer i
-26.4 Verfahren
-26.5 Entscheidung des Anmeldeamts
-163
+
+162
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
+26.4 Verfahren
+26.5 Entscheidung des Anmeldeamts
 Regel 26bis Berichtigung oder Hinzufügung eines Prioritätsanspruchs
 26bis.1 Berichtigung oder Hinzufügung eines Prioritätsanspruchs
 26bis.2 Mängel in Prioritätsansprüchen
 26bis.3 Wiederherstellung des Prioritätsrechts durch das Anmeldeamt
-Regel 26ter Berichtigung oder Hinzufügung von Erklärungen nach Regel 4.17
+Regel 26ter Berichtigung oder Hinzufügung von Erklärungen nach
+Regel 4.17
 26ter.1 Berichtigung oder Hinzufügung von Erklärungen
 26ter.2 Behandlung von Erklärungen
 Regel 27 Unterlassene Gebührenzahlung
@@ -9768,25 +9775,28 @@ Regel 31 Nach Artikel 13 erforderliche Exemplare
 31.2 Herstellung der Exemplare
 Regel 32 Erstreckung der Wirkungen der internationalen Anmeldung auf
 bestimmte Nachfolgestaaten
-32.1 Erstreckung der internationalen Anmeldung auf den Nachfolgestaat
+32.1 Erstreckung der internationalen Anmeldung auf den
+Nachfolgestaat
 32.2 Wirkungen der Erstreckung auf den Nachfolgestaat
 Regel 33 Einschlägiger Stand der Technik für die internationale Recherche
 33.1 Einschlägiger Stand der Technik für die internationale Recherche
-33.2 Bei der internationalen Recherche zu berücksichtigende Sachgebiete
+33.2 Bei der internationalen Recherche zu berücksichtigende
+Sachgebiete
 33.3 Ausrichtung der internationalen Recherche
 Regel 34 Mindestprüfstoff
 34.1 Begriffsbestimmung
-Regel 35 Zuständige Internationale Recherchenbehörde
-35.1 Zuständigkeit nur einer Internationalen Recherchenbehörde
-35.2 Zuständigkeit mehrerer Internationaler Recherchenbehörden
-164
 
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
+163
 
 0.232.141.11
 
-35.3 Zuständigkeit, wenn das Internationale Büro nach Regel19.1 Absatz a Ziffer iii Anmeldeamt ist
+Gewerblicher Rechtsschutz
+
+Regel 35 Zuständige Internationale Recherchenbehörde
+35.1 Zuständigkeit nur einer Internationalen Recherchenbehörde
+35.2 Zuständigkeit mehrerer Internationaler Recherchenbehörden
+35.3 Zuständigkeit, wenn das Internationale Büro nach Regel19.1
+Absatz a Ziffer iii Anmeldeamt ist
 Regel 36 Mindestanforderungen an die Internationale Recherchenbehörde
 36.1 Aufzählung der Mindestanforderungen
 Regel 37 Fehlende oder mangelhafte Bezeichnung
@@ -9799,7 +9809,8 @@ Regel 38 Fehlende oder mangelhafte Zusammenfassung
 Regel 39 Anmeldungsgegenstand nach Artikel 17 Absatz 2 Buchstabe a
 Ziffer i
 39.1 Begriffsbestimmung
-Regel 40 Mangelnde Einheitlichkeit der Erfindung (Internationale Recherche)
+Regel 40 Mangelnde Einheitlichkeit der Erfindung (Internationale
+Recherche)
 40.1 Aufforderung zur Zahlung zusätzlicher Gebühren; Frist
 40.2 Zusätzliche Gebühren
 Regel 41 Berücksichtigung der Ergebnisse einer früheren Recherche
@@ -9820,19 +9831,21 @@ Regel 43 Der internationale Recherchenbericht
 43.10 Form
 Regel 43bis Schriftlicher Bescheid der Internationalen Recherchenbehörde
 43bis.1 Schriftlicher Bescheid
-Regel 44 Übermittlung des internationalen Recherchenberichts, des
-schriftlichen Bescheids und so weiter
+164
 
-165
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
-44.1 Kopien des Berichts oder der Erklärung und des schriftlichen Bescheids
+Regel 44 Übermittlung des internationalen Recherchenberichts, des
+schriftlichen Bescheids und so weiter
+44.1 Kopien des Berichts oder der Erklärung und des schriftlichen
+Bescheids
 44.2 Bezeichnung oder Zusammenfassung
 44.3 Kopien angegebener Unterlagen
-Regel 44bis Internationaler vorläufiger Bericht der Internationalen Recherchenbehörde zur Patentfähigkeit
+Regel 44bis Internationaler vorläufiger Bericht der Internationalen
+Recherchenbehörde zur Patentfähigkeit
 44bis.1 Erstellung des Berichts; Übermittlung an den Anmelder
 44bis.2 Übermittlung an die Bestimmungsämter
 44bis.3 Übersetzung für die Bestimmungsämter
@@ -9844,14 +9857,17 @@ Regel 45bis Ergänzende internationale Recherchen
 45bis.1 Antrag auf eine ergänzende Recherche
 45bis.2 Bearbeitungsgebühr für die ergänzende Recherche
 45bis.3 Gebühr für die ergänzende Recherche
-45bis.4 Prüfung des Antrags auf eine ergänzende Recherche; Mängelbeseitigung; verspätete Entrichtung der Gebühren; Übermittlung an die
-für die ergänzende Recherche bestimmte Behörde
-45bis.5 Beginn, Grundlage und Umfang der ergänzenden internationalen Recherche
+45bis.4 Prüfung des Antrags auf eine ergänzende Recherche;
+Mängelbeseitigung; verspätete Entrichtung der Gebühren;
+Übermittlung an die für die ergänzende Recherche bestimmte Behörde
+45bis.5 Beginn, Grundlage und Umfang der ergänzenden
+internationalen Recherche
 45bis.6 Einheitlichkeit der Erfindung
 45bis.7 Ergänzender internationaler Recherchenbericht
 45bis.8 Übermittlung und Wirkung des ergänzenden internationalen
 Recherchenberichts
-45bis.9 Für die Durchführung einer ergänzenden internationalen Recherche zuständige Internationale Recherchenbehörden
+45bis.9 Für die Durchführung einer ergänzenden internationalen
+Recherche zuständige Internationale Recherchenbehörden
 Regel 46 Änderung von Ansprüchen vor dem Internationalen Büro
 46.1 Frist
 46.2 Wo sind die Änderungen einzureichen?
@@ -9861,15 +9877,15 @@ Regel 46 Änderung von Ansprüchen vor dem Internationalen Büro
 Regel 47 Übermittlung an die Bestimmungsämter
 47.1 Verfahren
 47.2 Kopien
-47.3 Sprachen
-47.4 Ausdrücklicher Antrag nach Artikel 23 Absatz 2 vor der internationalen Veröffentlichung
-166
-
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
+165
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+47.3 Sprachen
+47.4 Ausdrücklicher Antrag nach Artikel 23 Absatz 2 vor der
+internationalen Veröffentlichung
 Regel 48 Internationale Veröffentlichung
 48.1 Form und Art und Weise
 48.2 Inhalt
@@ -9877,22 +9893,26 @@ Regel 48 Internationale Veröffentlichung
 48.4 Vorzeitige Veröffentlichung auf Antrag des Anmelders
 48.5 Unterrichtung über die nationale Veröffentlichung
 8.6 Veröffentlichung bestimmter Tatsachen
-Regel 49 Übermittlung eines Exemplars und einer Übersetzung der Anmeldung sowie Gebührenzahlung nach Artikel 22
+Regel 49 Übermittlung eines Exemplars und einer Übersetzung der
+Anmeldung sowie Gebührenzahlung nach Artikel 22
 49.1 Mitteilung
 49.2 Sprachen
 49.3 Erklärungen nach Artikel 19; Angaben nach Regel 13bis.4
 49.4 Verwendung eines nationalen Formblatts
 49.5 Inhalt und äussere Form der Übersetzung
-49.6 Wiedereinsetzung nach Versäumung der Vornahme der Handlungen nach Artikel 22
+49.6 Wiedereinsetzung nach Versäumung der Vornahme der
+Handlungen nach Artikel 22
 Regel 49bis Angaben zum Schutzbegehren für die Zwecke des nationalen
 Verfahrens
 49bis.1 Wahl bestimmter Schutzrechtsarten
 49bis.2 Zeitpunkt der Übermittlung von Angaben
 Regel 49ter Wirkung der Wiederherstellung des Prioritätsrechts durch das
-Anmeldeamt; Wiederherstellung des Prioritätsrechts durch das Bestimmungsamt
+Anmeldeamt; Wiederherstellung des Prioritätsrechts durch das
+Bestimmungsamt
 49ter.1 Wirkung der Wiederherstellung des Prioritätsrechts durch das
 Anmeldeamt
-49ter.2 Wiederherstellung des Prioritätsrechts durch das Bestimmungsamt
+49ter.2 Wiederherstellung des Prioritätsrechts durch das
+Bestimmungsamt
 Regel 50 Befugnis nach Artikel 22 Absatz 3
 50.1 Ausübung der Befugnis
 Regel 51 Nachprüfung durch die Bestimmungsämter
@@ -9902,15 +9922,19 @@ Regel 51 Nachprüfung durch die Bestimmungsämter
 Übersetzung
 Regel 51bis Nach Artikel 27 zulässige nationale Erfordernisse
 51bis.1 Zulässige nationale Erfordernisse
-51bis.2 Umstände, unter denen Unterlagen oder Nachweise nicht verlangt werden dürfen
-51bis.3 Gelegenheit, nationale Erfordernisse zu erfüllen
-167
+
+166
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
-Regel 52 Änderung der Ansprüche, der Beschreibung und der Zeichnungen vor den Bestimmungsämtern
+51bis.2 Umstände, unter denen Unterlagen oder Nachweise nicht
+verlangt werden dürfen
+51bis.3 Gelegenheit, nationale Erfordernisse zu erfüllen
+Regel 52 Änderung der Ansprüche, der Beschreibung und der
+Zeichnungen vor den Bestimmungsämtern
 52.1 Frist
 
 Teil C: Regeln zu Kapitel II des Vertrags
@@ -9927,7 +9951,8 @@ Regel 53 Der Antrag
 Regel 54 Zur Antragstellung berechtigter Anmelder
 54.1 Sitz, Wohnsitz und Staatsangehörigkeit
 54.2 Berechtigung zur Antragstellung
-54.3 Beim Internationalen Büro als Anmeldeamt eingereichte internationale Anmeldungen
+54.3 Beim Internationalen Büro als Anmeldeamt eingereichte
+internationale Anmeldungen
 54.4 Zur Antragstellung nicht berechtigter Anmelder
 Regel 54bis Frist für die Antragstellung
 54bis.1 Frist für die Antragstellung
@@ -9941,9 +9966,52 @@ Regel 57 Bearbeitungsgebühr
 57.2 Betrag
 57.3 Zahlungsfrist; zu zahlender Betrag
 57.4 Rückerstattung
+
+167
+
+0.232.141.11
+
+Gewerblicher Rechtsschutz
+
 Regel 58 Gebühr für die vorläufige Prüfung
 58.1 Befugnis zur Erhebung einer Gebühr
 58.2 [Gestrichen]
+58.3 Rückerstattung
+Regel 58bis Verlängerung der Fristen für die Zahlung von Gebühren
+58bis.1 Aufforderung durch die mit der internationalen vorläufigen
+Prüfung beauftragte Behörde
+58bis.2 Gebühr für verspätete Zahlung
+Regel 59 Zuständige mit der internationalen vorläufigen Prüfung
+beauftragte Behörde
+59.1 Anträge nach Artikel 31 Absatz 2 Buchstabe a
+59.2 Anträge nach Artikel 31 Absatz 2 Buchstabe b
+59.3 Übermittlung des Antrags an die zuständige mit der
+internationalen vorläufigen Prüfung beauftragte Behörde
+Regel 60 Bestimmte Mängel des Antrags
+60.1 Mängel des Antrags
+Regel 61 Mitteilung über den Antrag und die Auswahlerklärung
+61.1 Mitteilungen an das Internationale Büro und den Anmelder
+61.2 Mitteilung an die ausgewählten Ämter
+61.3 Unterrichtung des Anmelders
+61.4 Veröffentlichung im Blatt
+Regel 62 Kopie des schriftlichen Bescheids der Internationalen
+Recherchenbehörde und der Änderungen nach Artikel 19 für die mit der
+internationalen vorläufigen Prüfung beauftragte Behörde
+62.1 Kopie des schriftlichen Bescheids der Internationalen
+Recherchenbehörde und der vor Antragstellung eingereichten
+Änderungen
+62.2 Nach Antragstellung eingereichte Änderungen
+Regel 62bis Übersetzung des schriftlichen Bescheids der Internationalen
+Recherchenbehörde für die mit der internationalen vorläufigen Prüfung
+beauftragte Behörde
+62bis.1 Übersetzung und Stellungnahme
+Regel 63 Mindestanforderungen für die mit der internationalen
+vorläufigen Prüfung beauftragten Behörden
+63.1 Aufzählung der Mindestanforderungen
+Regel 64 Stand der Technik für die internationale vorläufige Prüfung
+64.1 Stand der Technik
+64.2 Nicht-schriftliche Offenbarungen
+64.3 Bestimmte veröffentlichte Unterlagen
 
 168
 
@@ -9952,44 +10020,8 @@ des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-58.3 Rückerstattung
-Regel 58bis Verlängerung der Fristen für die Zahlung von Gebühren
-58bis.1 Aufforderung durch die mit der internationalen vorläufigen
-Prüfung beauftragte Behörde
-58bis.2 Gebühr für verspätete Zahlung
-Regel 59 Zuständige mit der internationalen vorläufigen Prüfung beauftragte Behörde
-59.1 Anträge nach Artikel 31 Absatz 2 Buchstabe a
-59.2 Anträge nach Artikel 31 Absatz 2 Buchstabe b
-59.3 Übermittlung des Antrags an die zuständige mit der internationalen vorläufigen Prüfung beauftragte Behörde
-Regel 60 Bestimmte Mängel des Antrags
-60.1 Mängel des Antrags
-Regel 61 Mitteilung über den Antrag und die Auswahlerklärung
-61.1 Mitteilungen an das Internationale Büro und den Anmelder
-61.2 Mitteilung an die ausgewählten Ämter
-61.3 Unterrichtung des Anmelders
-61.4 Veröffentlichung im Blatt
-Regel 62 Kopie des schriftlichen Bescheids der Internationalen Recherchenbehörde und der Änderungen nach Artikel 19 für die mit der internationalen vorläufigen Prüfung beauftragte Behörde
-62.1 Kopie des schriftlichen Bescheids der Internationalen Recherchenbehörde und der vor Antragstellung eingereichten Änderungen
-62.2 Nach Antragstellung eingereichte Änderungen
-Regel 62bis Übersetzung des schriftlichen Bescheids der Internationalen
-Recherchenbehörde für die mit der internationalen vorläufigen Prüfung
-beauftragte Behörde
-62bis.1 Übersetzung und Stellungnahme
-Regel 63 Mindestanforderungen für die mit der internationalen vorläufigen Prüfung beauftragten Behörden
-63.1 Aufzählung der Mindestanforderungen
-Regel 64 Stand der Technik für die internationale vorläufige Prüfung
-64.1 Stand der Technik
-64.2 Nicht-schriftliche Offenbarungen
-64.3 Bestimmte veröffentlichte Unterlagen
-
 Regel 65 Erfinderische Tätigkeit oder Nichtoffensichtlichkeit
 65.1 Bewertung des Standes der Technik
-169
-
-0.232.141.11
-
-Gewerblicher Rechtsschutz
-
 65.2 Massgeblicher Zeitpunkt
 Regel 66 Verfahren vor der mit der internationalen vorläufigen Prüfung
 beauftragten Behörde
@@ -10013,27 +10045,28 @@ beansprucht wird
 Regel 67 Anmeldungsgegenstand nach Artikel 34 Absatz 4 Buchstabe a
 Ziffer i
 67.1 Begriffsbestimmung
-Regel 68 Mangelnde Einheitlichkeit der Erfindung (internationale vorläufige Prüfung)
+Regel 68 Mangelnde Einheitlichkeit der Erfindung (internationale
+vorläufige Prüfung)
 68.1 Keine Aufforderung zur Einschränkung oder Zahlung
 68.2 Aufforderung zur Einschränkung oder Zahlung
 68.3 Zusätzliche Gebühren
 68.4 Verfahren im Fall der nicht ausreichenden Einschränkung der
 Ansprüche
 68.5 Haupterfindung
-Regel 69 Beginn der internationalen vorläufigen Prüfung und Prüfungsfrist
+Regel 69 Beginn der internationalen vorläufigen Prüfung und
+Prüfungsfrist
 69.1 Beginn der internationalen vorläufigen Prüfung
 69.2 Frist für die internationale vorläufige Prüfung
 
-Regel 70 Der internationale vorläufige Bericht zur Patentfähigkeit seitens
-der mit der internationalen vorläufigen Prüfung beauftragten Behörde (Internationaler vorläufiger Prüfungsbericht)
-
-170
-
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
+169
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+Regel 70 Der internationale vorläufige Bericht zur Patentfähigkeit seitens
+der mit der internationalen vorläufigen Prüfung beauftragten Behörde
+(Internationaler vorläufiger Prüfungsbericht)
 70.1 Begriffsbestimmung
 70.2 Grundlage für den Bericht
 70.3 Angaben
@@ -10058,30 +10091,37 @@ Regel 72 Übersetzung des internationalen vorläufigen Prüfungsberichts
 und des schriftlichen Bescheids der Internationalen Recherchenbehörde
 72.1 Sprachen
 72.2 Kopie der Übersetzung für den Anmelder
-72.2bis Übersetzung des nach Regel 43bis.1 erstellten schriftlichen Bescheids der Internationalen Recherchenbehörde
+72.2bis Übersetzung des nach Regel 43bis.1 erstellten schriftlichen
+Bescheids der Internationalen Recherchenbehörde
 72.3 Stellungnahme zu der Übersetzung
 Regel 73 Übersendung des internationalen vorläufigen Prüfungsberichts
 oder des schriftlichen Bescheids der Internationalen Recherchenbehörde
 73.1 Herstellung der Kopien
 73.2 Übersendung an die ausgewählten Ämter
-Regel 74 Übersetzung der Anlagen des internationalen vorläufigen Prüfungsberichts und ihre Übermittlung
+Regel 74 Übersetzung der Anlagen des internationalen vorläufigen
+Prüfungsberichts und ihre Übermittlung
 74.1 Inhalt der Übersetzung und Frist für ihre Übermittlung
 Regel 75 [Gestrichen]
-Regel 76 Übersetzung des Prioritätsbelegs; Anwendung bestimmter Regeln auf Verfahren vor den ausgewählten Ämtern
-171
+
+170
+
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
+Regel 76 Übersetzung des Prioritätsbelegs; Anwendung bestimmter
+Regeln auf Verfahren vor den ausgewählten Ämtern
 76.1 [Gestrichen]
 76.2 [Gestrichen]
 76.3 [Gestrichen]
 76.4 Frist für die Übersetzung des Prioritätsbelegs
-76.5 Anwendung bestimmter Regeln auf das Verfahren vor den ausgewählten Ämtern
+76.5 Anwendung bestimmter Regeln auf das Verfahren vor den
+ausgewählten Ämtern
 Regel 77 Befugnis nach Artikel 39 Absatz 1 Buchstabe b
 77.1 Ausübung der Befugnis
-Regel 78 Änderung der Ansprüche, der Beschreibung und der Zeichnungen vor den ausgewählten Ämtern
+Regel 78 Änderung der Ansprüche, der Beschreibung und der
+Zeichnungen vor den ausgewählten Ämtern
 78.1 Frist
 78.2 [Gestrichen]
 78.3 Gebrauchsmuster
@@ -10106,18 +10146,19 @@ Regel 82 Störungen im Postdienst
 82.1 Verzögerung oder Verlust bei der Postzustellung
 82.2 [Gestrichen]
 
-Regel 82bis Vom Bestimmungsstaat oder ausgewählten Staat zu entschuldigende Fristüberschreitungen
-82bis.1 Bedeutung von «Frist» in Artikel 48 Absatz 2
-172
-
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
+171
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+Regel 82bis Vom Bestimmungsstaat oder ausgewählten Staat zu
+entschuldigende Fristüberschreitungen
+82bis.1 Bedeutung von «Frist» in Artikel 48 Absatz 2
 82bis.2 Wiedereinsetzung in den vorigen Stand und
 andere Vorschriften, auf die Artikel 48 Absatz 2 anzuwenden ist
-Regel 82ter Berichtigung von Fehlern des Anmeldeamts oder des Internationalen Büros
+Regel 82ter Berichtigung von Fehlern des Anmeldeamts oder des
+Internationalen Büros
 82ter.1 Fehler hinsichtlich des internationalen Anmeldedatums oder des
 Prioritätsanspruchs
 Regel 82quater Entschuldigung einer Fristüberschreitung
@@ -10134,7 +10175,8 @@ Regel 85 Fehlen des Quorums in der Versammlung
 85.1 Schriftliche Abstimmung
 Regel 86 Blatt
 86.1 Inhalt
-86.2 Sprachen; Form und Art und Weise der Veröffentlichung; Zeitvorgaben
+86.2 Sprachen; Form und Art und Weise der Veröffentlichung;
+Zeitvorgaben
 86.3 Erscheinungsfolge
 86.4 Verkauf
 86.5 Titel
@@ -10147,15 +10189,15 @@ Regel 88 Änderung der Ausführungsordnung
 88.3 Erfordernis, dass bestimmte Staaten nicht widersprechen
 88.4 Verfahren
 
-Regel 89 Verwaltungsvorschriften
-89.1 Umfang
+172
 
-173
+Vertrag über die internationale Zusammenarbeit auf dem Gebiet
+des Patentwesens. Ausführungsordnung
 
 0.232.141.11
 
-Gewerblicher Rechtsschutz
-
+Regel 89 Verwaltungsvorschriften
+89.1 Umfang
 89.2 Entstehung
 89.3 Erlass und Inkrafttreten
 
@@ -10187,22 +10229,22 @@ Regel 90bis Zurücknahmen
 90bis.5 Unterschrift
 90bis.6 Wirkung der Zurücknahme
 90bis.7 Regelung nach Artikel 37 Absatz 4 Buchstabe b
-Regel 91 Berichtigung offensichtlicher Fehler in der internationalen Anmeldung und in anderen Schriftstücken
+Regel 91 Berichtigung offensichtlicher Fehler in der internationalen
+Anmeldung und in anderen Schriftstücken
 91.1 Berichtigung offensichtlicher Fehler
 91.2 Anträge auf Berichtigung
 91.3 Zustimmung zu und Wirkung von Berichtigungen
-Regel 92 Schriftverkehr
-92.1 Erfordernis von Begleitschreiben und Unterschriften
-
-174
-
-Vertrag über die internationale Zusammenarbeit auf dem Gebiet
-des Patentwesens. Ausführungsordnung
+173
 
 0.232.141.11
 
+Gewerblicher Rechtsschutz
+
+Regel 92 Schriftverkehr
+92.1 Erfordernis von Begleitschreiben und Unterschriften
 92.2 Sprachen
-92.3 Postversand durch nationale Ämter oder zwischenstaatliche Organisationen
+92.3 Postversand durch nationale Ämter oder zwischenstaatliche
+Organisationen
 92.4 Benutzung des Telegrafen, Fernschreibers, Telefaxgeräts usw.
 Regel 92bis Eintragung von Änderungen bestimmter Angaben im Antrag
 oder im Antrag auf internationale vorläufige Prüfung
@@ -10210,10 +10252,12 @@ oder im Antrag auf internationale vorläufige Prüfung
 Regel 93 Aufbewahrung von Vorgängen und Akten
 93.1 Das Anmeldeamt
 93.2 Das Internationale Büro
-93.3 Die Internationalen Recherchenbehörden und die mit der internationalen vorläufigen Prüfung beauftragten Behörden
+93.3 Die Internationalen Recherchenbehörden und die mit der
+internationalen vorläufigen Prüfung beauftragten Behörden
 93.4 Vervielfältigungen
 Regel 93bis Art der Übermittlung von Unterlagen
-93bis.1 Übermittlung auf Antrag; Übermittlung über eine digitale Bibliothek
+93bis.1 Übermittlung auf Antrag; Übermittlung über eine digitale
+Bibliothek
 Regel 94 Akteneinsicht
 94.1 Akteneinsicht beim Internationalen Büro
 94.2 Akteneinsicht bei der mit der internationalen vorläufigen Prüfung
@@ -10226,4 +10270,4 @@ Regel 96 Gebührenverzeichnis
 Anhang
 Gebührenverzeichnis
 
-175
+174
