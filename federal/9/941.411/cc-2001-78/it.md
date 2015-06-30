@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Ordinanza del 27 novembre 2000 sugli esplosivi (OEspl)"
 short: "OEspl"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20130101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli esplosivi
 941.411
 
 (OEspl)
-del 27 novembre 2000 (Stato 1° gennaio 2013)
+del 27 novembre 2000 (Stato 1° luglio 2015)
 
 Il Consiglio federale svizzero,
 visti gli articoli 34a e 42 della legge federale del 25 marzo 19771 sugli esplosivi
@@ -41,10 +41,9 @@ dell’ambiente
 secondo le prescrizioni della presente ordinanza, indipendentemente dalla pericolosità per la salute e per l’ambiente delle sostanze che contengono; sono eccettuati i
 pezzi pirotecnici per la produzione di gas tossici, nebbie o polveri. La distruzione e
 lo smaltimento sono retti dagli articoli 107–109 della presente ordinanza.
-2 Sono fatte salve le disposizioni dell’ordinanza del 18 maggio 20058 sui prodotti
-
+2 Sono fatte salve le prescrizioni dell’ordinanza del 5 giugno 20158 sui prodotti
 chimici e dell’ordinanza del 27 febbraio 19919 sulla protezione contro gli incidenti
-rilevanti.
+rilevanti.10
 
 RU 2001 334
 1
@@ -68,13 +67,16 @@ dal 1° ago. 2005 (RU 2005 2695).
 RS 813.11
 9
 RS 814.012
+10
+Nuovo testo giusta il n. 8 dell’all. 6 all’O del 5 giu. 2015 sui prodotti chimici, in vigore
+dal 1° lug. 2015 (RU 2015 1903).
 
 1
 
 941.411
-Art. 1a10
+Art. 1a11
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Definizioni
 
@@ -114,19 +116,19 @@ d’uso ai sensi dell’articolo 14 capoverso 2 LEspl.
 
 2 La tabella delle concordanze tra le espressioni della presente ordinanza e quelle
 
-utilizzate nelle direttive 2007/23/CE11 e 2008/43/CE12 è riportata nell’allegato 15.13
+utilizzate nelle direttive 2007/23/CE12 e 2008/43/CE13 è riportata nell’allegato 15.14
 Art. 2
 
 Materie esplosive
 
 Sono considerate materie esplosive in particolare:
 
-10
 11
-
 12
 
 13
+
+14
 
 2
 
@@ -183,14 +185,14 @@ Pezzi pirotecnici
 
 1 I pezzi pirotecnici contengono almeno una carica innescante o esplosiva. La loro
 
-energia è destinata a produrre luce, calore, rumore, fumo, gas, pressione, un movimento o effetti analoghi.14
+energia è destinata a produrre luce, calore, rumore, fumo, gas, pressione, un movimento o effetti analoghi.15
 2 Le cariche innescanti bruciano, quelle esplosive producono un’onda di pressione o
 
 d’urto, abbinata a uno scoppio.
 3 Sono considerati pezzi pirotecnici anche quelli che sono utilizzati mediante un
 
 dispositivo di accensione.
-Art. 615
+Art. 616
 
 Pezzi pirotecnici per scopi professionali
 
@@ -212,8 +214,8 @@ prescrizioni sui pezzi pirotecnici.
 casi, un pezzo pirotecnico in un’altra categoria se ciò è necessario per motivi di
 ordine pubblico, pubblica sicurezza, incolumità delle persone o protezione ambientale.
 
-14
 15
+16
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
@@ -223,9 +225,9 @@ Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 3
 
 941.411
-Art. 716
+Art. 717
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Fuochi d’artificio
 
@@ -254,14 +256,14 @@ Titolo 2: Requisiti concernenti gli esplosivi e i pezzi pirotecnici
 Capitolo 1: Esplosivi
 Art. 8
 
-Condizioni per l’immissione sul mercato17
+Condizioni per l’immissione sul mercato18
 
 1 Gli esplosivi possono essere immessi sul mercato se:
 
 a.
 
 sono conformi ai requisiti essenziali in materia di sicurezza secondo
-l’allegato I della direttiva 93/15/CEE18;
+l’allegato I della direttiva 93/15/CEE19;
 
 b.
 
@@ -270,15 +272,15 @@ all’allegato 14;
 
 c.
 
-adempiono le condizioni di cui agli articoli 18–23.19
+adempiono le condizioni di cui agli articoli 18–23.20
 
 2 Le disposizioni del presente capitolo non si applicano:
 
-16
 17
 18
-
 19
+
+20
 
 4
 
@@ -298,17 +300,14 @@ Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 
 Esplosivi. O
 
-a.20 agli esplosivi utilizzati in quantità limitata a fini scientifici, di ricerca, di sviluppo o di prova;
+a.21 agli esplosivi utilizzati in quantità limitata a fini scientifici, di ricerca, di sviluppo o di prova;
 b.
 
 a eccezione dell’articolo 19, agli esplosivi destinati a essere utilizzati dalla
 polizia;
 
-c.
-
-...21
-
-Art. 922
+c. 22 ...
+Art. 923
 Art. 10
 
 Norme tecniche
@@ -316,7 +315,7 @@ Norme tecniche
 1 L’UCEP definisce, d’intesa con la Segreteria di Stato dell’economia (SECO), le
 
 norme tecniche atte a concretare i requisiti essenziali di cui alla direttiva
-93/15/CEE23.24
+93/15/CEE24.25
 2 In merito tiene conto delle norme internazionali armonizzate.
 3 Le norme tecniche così definite sono pubblicate nel Foglio federale con menzione
 
@@ -328,10 +327,9 @@ Dichiarazione di conformità
 1 Chi immette sul mercato esplosivi deve poter esibire una dichiarazione di confor-
 
 mità dalla quale risulta che gli esplosivi soddisfano i requisiti essenziali di cui alla
-direttiva 93/15/CEE25.26
+direttiva 93/15/CEE26.27
 2 La dichiarazione di conformità è redatta in una lingua ufficiale svizzera o in inglese e contiene le seguenti indicazioni:
 
-20
 21
 22
 23
@@ -339,6 +337,7 @@ direttiva 93/15/CEE25.26
 25
 26
 27
+28
 
 a.
 
@@ -348,7 +347,7 @@ nome e l’indirizzo dell’importatore;
 b.
 
 una descrizione circostanziata dell’esplosivo con i dati per l’identificazione,
-compreso il numero d’identificazione delle Nazioni Unite27;
+compreso il numero d’identificazione delle Nazioni Unite28;
 
 c.
 
@@ -379,7 +378,7 @@ della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna.
 941.411
 e.
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 il nome e l’indirizzo della persona che firma la dichiarazione di conformità
 in nome del fabbricante o dell’importatore.
@@ -397,8 +396,8 @@ Adempimento dei requisiti
 1 La
 
 prova della concordanza con i requisiti essenziali di cui alla direttiva
-93/15/CEE28 è considerata fornita quando l’esplosivo è stato certificato conforme da
-un organismo preposto alla valutazione della conformità ai sensi dell’articolo 15.29
+93/15/CEE29 è considerata fornita quando l’esplosivo è stato certificato conforme da
+un organismo preposto alla valutazione della conformità ai sensi dell’articolo 15.30
 2 Si presume che gli esplosivi adempiano i requisiti essenziali, se sono stati fabbri-
 
 cati conformemente alle norme tecniche ai sensi dell’articolo 10.
@@ -420,8 +419,8 @@ Documentazione tecnica
 
 contiene le seguenti indicazioni:
 
-28
 29
+30
 
 6
 
@@ -495,7 +494,7 @@ rapporti o rilasciano gli attestati relativi alle procedure di cui all’articol
 essere:
 a.
 
-accreditati conformemente all’ordinanza del 17 giugno 199630 sull’accreditamento e sulla designazione;
+accreditati conformemente all’ordinanza del 17 giugno 199631 sull’accreditamento e sulla designazione;
 
 b.
 
@@ -513,15 +512,15 @@ Art. 16
 
 Controlli susseguenti
 
-1 L’UCEP31 centrale controlla a caso e a intervalli irregolari se gli esplosivi messi in
+1 L’UCEP32 centrale controlla a caso e a intervalli irregolari se gli esplosivi messi in
 
 commercio soddisfano i requisiti di conformità della presente ordinanza. A tal fine
 collabora con gli organi esecutivi cantonali e può fare capo a esperti.
 2 Gli organi esecutivi cantonali informano immediatamente l’UCEP quando riscon-
 
 trano esplosivi non conformi.
-30
 31
+32
 
 RS 946.512
 Nuova espr. giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
@@ -531,7 +530,7 @@ Nuova espr. giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3 Per verificare la conformità, gli organi di controllo sono autorizzati, durante il
 
@@ -584,9 +583,6 @@ Marcatura delle micce di sicurezza e delle micce detonanti
 
 ghezza di un marchio che permetta di risalire al fabbricante nonché al luogo, anno e
 mese di fabbricazione.
-2 Il marchio delle micce di sicurezza deve permanere anche dopo che la miccia è
-
-stata usata.
 
 8
 
@@ -594,17 +590,20 @@ stata usata.
 
 Esplosivi. O
 
-3 Dev’essere inoltre conforme all’allegato 14.32
+2 Il marchio delle micce di sicurezza deve permanere anche dopo che la miccia è
+
+stata usata.
+3 Dev’essere inoltre conforme all’allegato 14.33
 
 Art. 21
 
-Imballaggio, indicazioni e designazioni33
+Imballaggio, indicazioni e designazioni34
 
 1 Gli imballaggi per la spedizione di esplosivi devono essere etichettati ed essere
 
-conformi alle prescrizioni dell’Accordo europeo del 30 settembre 195734 relativo al
+conformi alle prescrizioni dell’Accordo europeo del 30 settembre 195735 relativo al
 trasporto internazionale su strada delle merci pericolose (ADR). Devono recare
-inoltre le indicazioni di cui all’articolo 19 capoverso 3 LEspl e all’allegato 14.35
+inoltre le indicazioni di cui all’articolo 19 capoverso 3 LEspl e all’allegato 14.36
 2 Oltre alle indicazioni secondo il capoverso 1, ogni ulteriore unità d’imballaggio
 
 reca almeno le seguenti indicazioni e designazioni:
@@ -651,11 +650,10 @@ l’isolamento di uno di tali fili deve essere di colore blu.
 2 I detonatori devono recare sul bossolo il marchio del fabbricante e il livello di
 
 ritardamento. Inoltre, sulla linea d’innesco, oltre a queste indicazioni, deve figurare
-l’intervallo di ritardamento oppure il ritardamento complessivo. Se il livello, l’intervallo o il ritardamento complessivo non sono definiti, questo fatto deve essere esplicitamente indicato sulla linea d’innesco.
-32
 33
 34
 35
+36
 
 Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
@@ -668,15 +666,16 @@ Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
+l’intervallo di ritardamento oppure il ritardamento complessivo. Se il livello, l’intervallo o il ritardamento complessivo non sono definiti, questo fatto deve essere esplicitamente indicato sulla linea d’innesco.
 3 Le capsule detonanti devono recare sul bossolo il marchio del fabbricante.
 4 La marcatura dei detonatori e delle capsule detonanti deve inoltre essere conforme
 
-alle indicazioni stabilite dalle norme tecniche di cui all’allegato 14.36
+alle indicazioni stabilite dalle norme tecniche di cui all’allegato 14.37
 
 Capitolo 2: Pezzi pirotecnici
-Art. 2437
+Art. 2438
 
 Condizioni per l’immissione sul mercato
 
@@ -685,7 +684,7 @@ Condizioni per l’immissione sul mercato
 a.
 
 sono conformi ai requisiti essenziali di sicurezza secondo l’allegato I della
-direttiva 2007/23/CE38;
+direttiva 2007/23/CE39;
 
 b.
 
@@ -710,24 +709,24 @@ b.
 
 destinati a essere utilizzati dalla polizia.
 
-Art. 2539
+Art. 2540
 
 Norme tecniche
 
 1 L’UCEP definisce, d’intesa con la SECO, le norme tecniche atte a concretare i
 
-requisiti essenziali di cui alla direttiva 2007/23/CE40.
+requisiti essenziali di cui alla direttiva 2007/23/CE41.
 2 Nel farlo, tiene conto delle norme standardizzate a livello internazionale.
 3 Le norme così definite sono pubblicate sul Foglio federale con menzione del titolo
 
 e della fonte.
 4 Per il resto sono applicabili per analogia le disposizioni di cui agli articoli 11–17.
 
-36
 37
 38
 39
 40
+41
 
 10
 
@@ -743,13 +742,13 @@ Cfr. nota relativa all’art. 1a cpv. 2.
 
 Esplosivi. O
 
-Art. 2641
+Art. 2642
 
 Imballaggio, indicazioni e designazioni
 
 1 Gli imballaggi per la spedizione di pezzi pirotecnici devono essere etichettati ed
 
-essere conformi alle prescrizioni dell’ADR42 relativo al trasporto internazionale su
+essere conformi alle prescrizioni dell’ADR43 relativo al trasporto internazionale su
 strada delle merci pericolose.
 2 Su ogni unità elementare d’imballaggio destinata alla vendita (imballaggio singolo
 
@@ -793,7 +792,7 @@ attribuito dall’UCEP.
 inequivocabile.
 
 Titolo 3: Diritto di commercio
-Capitolo 1: Fabbricazione e importazione43
+Capitolo 1: Fabbricazione e importazione44
 Sezione 1: Fabbricazione
 Art. 27
 
@@ -801,13 +800,13 @@ Autorizzazione
 
 1 Le autorizzazioni per la fabbricazione di esplosivi, di pezzi pirotecnici per usi civili
 
-nonché di polvere da sparo sono rilasciate dall’UCEP.44
+nonché di polvere da sparo sono rilasciate dall’UCEP.45
 2 Anche chi prepara direttamente gli esplosivi o i pezzi pirotecnici sul luogo di utilizzazione deve avere un’autorizzazione di fabbricazione.
 
-41
 42
 43
 44
+45
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
@@ -822,7 +821,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 941.411
 Art. 28
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Domanda di autorizzazione per la fabbricazione
 
@@ -847,7 +846,7 @@ la forma giuridica e la direzione dell’azienda.
 a.
 
 una descrizione circostanziata dell’esplosivo con i dati per l’identificazione,
-compreso il numero d’identificazione delle Nazioni Unite45;
+compreso il numero d’identificazione delle Nazioni Unite46;
 
 b.
 
@@ -880,12 +879,12 @@ Autorizzazione d’importazione
 
 1 Le autorizzazioni per l’importazione di esplosivi, di pezzi pirotecnici per usi civili
 
-nonché di polvere da sparo sono rilasciate dall’UCEP.46
+nonché di polvere da sparo sono rilasciate dall’UCEP.47
 2 L’autorizzazione non è necessaria per l’importazione di:
 
-45
-
 46
+
+47
 
 12
 
@@ -900,7 +899,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 
 Esplosivi. O
 
-a.47 fuochi d’artificio delle categorie 1–3 fino a un peso lordo totale di 2,5 kg nel
+a.48 fuochi d’artificio delle categorie 1–3 fino a un peso lordo totale di 2,5 kg nel
 traffico turistico, ad eccezione dei fuochi d’artificio che scoppiano a terra;
 b.
 
@@ -909,7 +908,7 @@ pezzi pirotecnici incorporati in prodotti che sottostanno a loro volta a un obbl
 3 Una copia dell’autorizzazione d’importazione va inviata al Cantone nel quale si
 
 trova il domicilio d’affari dell’importatore.
-Art. 3248
+Art. 3249
 
 Domanda di autorizzazione
 
@@ -939,7 +938,7 @@ il mezzo di trasporto.
 
 a.
 
-una descrizione dettagliata con i dati per l’identificazione compreso il numero d’identificazione delle Nazioni Unite49;
+una descrizione dettagliata con i dati per l’identificazione compreso il numero d’identificazione delle Nazioni Unite50;
 
 b.
 
@@ -957,13 +956,13 @@ Art. 33
 Autorizzazioni eccezionali
 
 L’articolo 30 è applicabile anche all’importazione.
-Art. 3450
+Art. 3451
 
-47
 48
 49
-
 50
+
+51
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
@@ -978,7 +977,7 @@ Abrogato dal n. I dell’O del 21 nov. 2001, con effetto dal 1° mar. 2002 (RU 2
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Capitolo 2: Vendita
 Art. 35
@@ -1014,12 +1013,12 @@ Autorità competenti
 verso 2 della LEspl. In caso di succursali in più Cantoni, il Cantone che rilascia l’autorizzazione chiede l’approvazione degli altri. Se un Cantone si oppone, l’autorizzazione è negata oppure è limitata in conseguenza.
 2 Il Cantone che rilascia l’autorizzazione ne informa l’UCEP, trasmettendogli copia
 
-del documento.51
+del documento.52
 Art. 37
 
 Autorizzazione per la fornitura di esplosivi da parte di uffici militari
 
-Il Dipartimento federale dell’economia, della formazione e della ricerca52 rilascia
+Il Dipartimento federale dell’economia, della formazione e della ricerca53 rilascia
 all’esercito, alle amministrazioni militari federali e cantonali o alle loro regie
 l’autorizzazione di fornire esplosivi a uffici civili e a privati.
 Art. 38
@@ -1030,8 +1029,8 @@ Il Dipartimento federale di giustizia e polizia, dopo aver sentito i Cantoni, de
 circa il numero di depositi che possono essere costruiti e sulla loro distribuzione
 regionale.
 
-51
 52
+53
 
 14
 
@@ -1106,7 +1105,7 @@ Le indicazioni fornite nelle domande sottostanno al segreto d’ufficio.
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Capitolo 4: Acquisto
 Art. 45
@@ -1115,7 +1114,7 @@ Permesso per l’acquisto di esplosivi
 
 1 Chi intende ottenere un permesso per l’acquisto di esplosivi deve fornire le indica-
 
-zioni richieste nell’allegato 4 e confermarle con la sua firma.53 La domanda per un
+zioni richieste nell’allegato 4 e confermarle con la sua firma.54 La domanda per un
 permesso d’acquisto è presentata all’autorità designata dal Cantone.
 2 Nel permesso d’acquisto figurano tutte le indicazioni necessarie al suo rilascio.
 3 Il permesso d’acquisto vale per un anno.
@@ -1133,7 +1132,7 @@ modo conforme alle prescrizioni.
 bisogno, al massimo nella quantità indicata al capoverso 1.
 3 Il permesso d’acquisto per piccoli utilizzatori vale per tre mesi.
 
-Art. 4754
+Art. 4755
 
 Permesso per l’acquisto di pezzi pirotecnici
 
@@ -1161,8 +1160,8 @@ copie.
 
 d’acquisto va inviata anche loro.
 
-53
 54
+55
 
 16
 
@@ -1199,8 +1198,8 @@ essere ritirati presso lo stesso venditore, previa consegna dell’originale del
 
 3 Possono essere ritirati in più volte.
 
-Capitolo 5: Permesso d’uso55
-Sezione 1: Abilitazioni al brillamento e all’utilizzazione56
+Capitolo 5: Permesso d’uso56
+Sezione 1: Abilitazioni al brillamento e all’utilizzazione57
 Art. 51
 
 Principi
@@ -1210,7 +1209,7 @@ Principi
 
 Art. 52
 
-Menzioni57
+Menzioni58
 
 1 La menzione A abilita a eseguire in modo indipendente brillamenti ordinari con
 
@@ -1229,9 +1228,9 @@ miccia di sicurezza.
 rispettando le seguenti limitazioni:
 a.
 
-55
 56
 57
+58
 
 con fino a 25 kg di materia esplosiva per brillamento, in modo indipendente;
 
@@ -1247,7 +1246,7 @@ Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 941.411
 b.
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 con quantità superiori di materia esplosiva, secondo le necessarie istruzioni
 scritte (piano di brillamento ecc.) di una persona con menzione C e sotto la
@@ -1274,7 +1273,7 @@ brillamento speciale. Fatto salvo il capoverso 5, l’abilitazione presume una m
 5 L’abilitazione ai brillamenti per staccare valanghe non presume alcun’altra menzione.
 6 Il permesso d’uso di pezzi pirotecnici abilita a utilizzare in modo indipendente i
 
-pezzi pirotecnici delle categorie T2, P2 e 4 menzionati nel permesso.58
+pezzi pirotecnici delle categorie T2, P2 e 4 menzionati nel permesso.59
 Art. 53
 
 Definizioni
@@ -1288,7 +1287,7 @@ massi, di legname, di ceppi d’albero e simili.
 brillamenti per staccare valanghe, abbattere edifici, distruggere grandi quantità di
 esplosivo nonché quelli subacquei.
 3 Il rischio di danni connesso ai brillamenti è classificato nei livelli «scarso», «medio» ed «elevato». I limiti fra i livelli sono stabiliti dalla Segreteria di Stato per la
-formazione, la ricerca e l’innovazione (SEFRI)59 sotto forma di promemoria di
+formazione, la ricerca e l’innovazione (SEFRI)60 sotto forma di promemoria di
 pianificazione. Quest’ultimo tiene conto della formazione relativa alle singole abilitazioni.
 4 Un brillamento comprende l’accensione contemporanea o ritardata di una o più
 cariche.
@@ -1298,8 +1297,8 @@ ciali e al di sopra della media nonché in base alla propria esperienza, è in g
 valutare un rischio elevato e di pianificare secondo le regole dell’arte la sua parte di
 progetto di brillamento.
 
-58
 59
+60
 
 18
 
@@ -1361,10 +1360,10 @@ Consegna del permesso
 1 Chi supera l’esame riceve un certificato e il permesso.
 2 Il permesso è rilasciato dalla SEFRI. È firmato dal presidente di uno dei comitati
 
-che costituiscono la commissione d’esame e da un rappresentante della SEFRI.60
-3 ...61
+che costituiscono la commissione d’esame e da un rappresentante della SEFRI.61
+3 ...62
 
-Art. 57a62
+Art. 57a63
 
 Registro dei permessi
 
@@ -1372,9 +1371,9 @@ Registro dei permessi
 
 seguenti:
 
-60
 61
 62
+63
 
 a.
 
@@ -1396,7 +1395,7 @@ Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 d.
 
@@ -1436,7 +1435,7 @@ Durata della validità e formazione complementare
 
 permesso ha ottenuto un’abilitazione o frequentato una formazione complementare,
 egli è tenuto a partecipare a un corso complementare prima di utilizzare esplosivi o
-pezzi pirotecnici.63
+pezzi pirotecnici.64
 3 La SEFRI disciplina mediante direttive il programma della formazione comple-
 
 mentare.
@@ -1444,7 +1443,7 @@ Art. 59
 
 Riconoscimento di altri permessi
 
-1 La Commissione d'esame64 decide nel singolo caso:
+1 La Commissione d'esame65 decide nel singolo caso:
 
 a.
 
@@ -1471,8 +1470,8 @@ o per un reato in materia di esplosivi e la sentenza è passata in giudicato.
 non offre più la garanzia di un’utilizzazione lecita e conforme alle regole dell’arte
 degli esplosivi o dei pezzi pirotecnici.
 
-63
 64
+65
 
 20
 
@@ -1554,7 +1553,7 @@ per approvazione.
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 2 Se i regolamenti sono conformi alle prescrizioni, la SEFRI pubblica una pertinente
 
@@ -1569,7 +1568,7 @@ Adattamento dei regolamenti e revoca dell’approvazione
 1 Se nuove condizioni lo esigono, segnatamente se le regole generali riconosciute
 
 della tecnica sono cambiate, la SEFRI può chiedere agli organizzatori di adeguare i
-regolamenti.65
+regolamenti.66
 2 La SEFRI può revocare l’approvazione del regolamento, se l’organizzatore non
 
 svolge il corso o non effettua gli esami conformemente alle prescrizioni.
@@ -1583,18 +1582,18 @@ missione d'esame la documentazione relativa alla formazione o all’esame.
 2 La documentazione deve essere conforme alle regole generali riconosciute dalla
 
 tecnica e al tenore dell’abilitazione secondo il regolamento e deve essere approvata
-da un comitato di esperti in materia.66
+da un comitato di esperti in materia.67
 
-Sezione 4: Comitati di esperti67
+Sezione 4: Comitati di esperti68
 Art. 66
 1 I comitati di esperti sono istituiti ad hoc e consigliano la SEFRI in particolare nei
 
-seguenti ambiti:68
+seguenti ambiti:69
 
-65
 66
 67
 68
+69
 
 22
 
@@ -1634,19 +1633,20 @@ Esplosivi. O
 2 La SEFRI decide, secondo i compiti e l’ambito specifico, in merito all’istituzione e
 
 alla composizione di un comitato di esperti. Ne assume inoltre la presidenza e la
-segreteria.69
+segreteria.70
 
 Sezione 5: Commercio agevolato
 Art. 67
 Nei casi in cui gli esplosivi o i pezzi pirotecnici, in quantità limitate, servono per
-scopi scientifici, di ricerca, di sviluppo o di prova ai sensi degli articoli 8 capoverso 2 e 24 capoverso 3, si applicano le disposizioni seguenti ambiti:70
+scopi scientifici, di ricerca, di sviluppo o di prova ai sensi degli articoli 8 capoverso 2 e 24 capoverso 3, si applicano le disposizioni seguenti ambiti:71
 a.
 
-le autorizzazioni d’importazione possono essere rilasciate anche per gli esplosivi non conformi alle disposizioni d’ammissione degli articoli 8–23;
+le autorizzazioni d’importazione possono essere rilasciate anche per gli
+esplosivi non conformi alle disposizioni d’ammissione degli articoli 8–23;
 
-abis.71 le autorizzazioni d’importazione possono essere rilasciate anche per i pezzi
+abis.72 le autorizzazioni d’importazione possono essere rilasciate anche per i pezzi
 pirotecnici non conformi alle disposizioni degli articoli 24–26;
-b.72 il rilascio del permesso d’acquisto non può essere subordinato all’esistenza
+b.73 il rilascio del permesso d’acquisto non può essere subordinato all’esistenza
 di un permesso d’uso;
 c.
 
@@ -1656,7 +1656,7 @@ d.
 
 l’acquirente sottostà all’obbligo di tenere registri, analogo a quello dei grandi utilizzatori;
 
-e.73 per l’utilizzazione degli esplosivi e dei pezzi pirotecnici a scopo vincolato
+e.74 per l’utilizzazione degli esplosivi e dei pezzi pirotecnici a scopo vincolato
 non è necessario un permesso d’uso; la loro manipolazione è tuttavia consentita soltanto alle persone o sotto la sorveglianza di persone che possono
 dimostrare di possedere sufficienti conoscenze tecniche nella manipolazione
 delle sostanze esplosive.
@@ -1670,11 +1670,11 @@ Prevenzione di accensioni involontarie
 2 In prossimità di esplosivi o di pezzi pirotecnici è parimenti vietato mantenere o
 
 tollerare qualsiasi fuoco o fiamma libera anche a solo scopo d’illuminazione.
-69
 70
 71
 72
 73
+74
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
@@ -1690,7 +1690,7 @@ Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3 I liquidi e le sostanze facilmente infiammabili vanno tenuti lontano dagli esplosivi
 
@@ -1717,7 +1717,7 @@ Art. 70
 La costruzione, le attrezzature e l’esercizio degli impianti e degli edifici nei quali si
 fabbricano esplosivi, pezzi pirotecnici e polvere da sparo devono essere conformi
 alle prescrizioni della legge sul lavoro e delle relative ordinanze d’esecuzione 3 e 4
-del 18 agosto 199374.
+del 18 agosto 199375.
 
 Titolo 6: Deposito
 Capitolo 1: Fabbriche
@@ -1737,7 +1737,7 @@ nienti dalla produzione propria.
 
 nuare a essere utilizzati, se:
 a.
-74
+75
 
 24
 
@@ -1773,7 +1773,7 @@ c.
 l’adeguamento risulta necessario per escludere altri pericoli seri per la sicurezza pubblica.
 
 Sezione 2: Pezzi pirotecnici
-Art. 7275
+Art. 7276
 
 Depositi di pezzi pirotecnici per uso professionale
 presso il fabbricante
@@ -1792,7 +1792,7 @@ Deposito di fuochi d’artificio presso le fabbriche
 
 ti, a un solo piano, distanti almeno 15 m dalla parte pericolosa della fabbrica e
 almeno 20 m dai fondi limitrofi. Fra i singoli depositi, la distanza può essere ridotta
-a 7,5 m, a condizione che siano rispettate le prescrizioni antincendio dell’Associazione degli istituti cantonali di assicurazione antincendio (AICAA)76.77
+a 7,5 m, a condizione che siano rispettate le prescrizioni antincendio dell’Associazione degli istituti cantonali di assicurazione antincendio (AICAA)77.78
 2 Le porte e le finestre dei locali di deposito non devono guardare verso porte o fine-
 
 stre di altri edifici.
@@ -1804,9 +1804,9 @@ tetti da terrapieni o pareti di protezione sufficientemente alti e spessi.
 essere sufficientemente aerati. Le porte devono aprire verso l’esterno. Per il resto,
 vanno attrezzati e gestiti secondo le prescrizioni della presente ordinanza vigenti per
 i venditori (art. 87 e 88).
-75
 76
 77
+78
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
@@ -1819,7 +1819,7 @@ Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 5 La quantità totale di fuochi d’artificio nel singolo deposito non deve superare
 
@@ -1942,14 +1942,14 @@ verde.
 941.411
 Art. 78
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Porte
 
 1 Tutte le porte degli edifici adibiti a deposito o magazzino aprirono verso l’esterno.
 2 Le porte esterne sono conformi almeno alla classe 5 di resistenza antiscasso secon-
 
-do la norma europea (ENV) 162778 come pure alla norma EI60 secondo le prescrizioni antincendio dell’AICAA79 e hanno una battuta coperta sui quattro lati.80
+do la norma europea (ENV) 162779 come pure alla norma EI60 secondo le prescrizioni antincendio dell’AICAA80 e hanno una battuta coperta sui quattro lati.81
 3 Le porte interne fra il locale dei mezzi d’innesco, un’eventuale anticamera e il
 
 deposito di materie esplosive vero e proprio sono costruite, a seconda delle loro
@@ -1981,14 +1981,14 @@ Impianti elettrici
 
 1 Gli impianti elettrici sono installati secondo le regole riconosciute della tecnica per
 
-i locali esposti a pericolo d’incendio. Come regole riconosciute della tecnica valgono in particolare le norme IEC81 e CENELEC82. In mancanza di norme internazionali armonizzate valgono le norme svizzere.
+i locali esposti a pericolo d’incendio. Come regole riconosciute della tecnica valgono in particolare le norme IEC82 e CENELEC83. In mancanza di norme internazionali armonizzate valgono le norme svizzere.
 2 Come illuminazione è ammessa unicamente quella elettrica.
-78
 79
 80
 81
-
 82
+
+83
 
 28
 
@@ -2015,7 +2015,7 @@ diare, né decomporre le merci depositate.
 
 deposito e magazzino sono collegati fra loro mediante buoni conduttori elettrici e
 messi a terra per evitare gli influssi elettrostatici. La protezione contro i fulmini è
-installata secondo i principi dell’Associazione svizzera degli elettricisti (ASE)83.
+installata secondo i principi dell’Associazione svizzera degli elettricisti (ASE)84.
 Art. 81
 
 Dispositivi particolari e avvertimenti
@@ -2061,7 +2061,7 @@ terra conformemente all’articolo 80 capoverso 4; se previsti in superficie, po
 su suolo stabile e sono ricoperti con uno strato protettivo di inerti fini spesso almeno
 50 cm. Se installati in roccia compatta, sono ancorati a essa (cfr. allegato 10.2).
 
-83
+84
 
 I principi sono ottenibili presso l’Associazione per l’elettrotecnica, la tecnica energetica e
 l’’informatica (SEV), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.ch
@@ -2070,7 +2070,7 @@ l’’informatica (SEV), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.c
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3 Gli armadi per esplosivi, prodotti in serie con un involucro d’acciaio dello spessore
 
@@ -2116,14 +2116,14 @@ Sui cantieri e su altri luoghi d’utilizzazione, le scorte non devono eccedere 
 in caso di difficoltà d’approvvigionamento (p. es. in inverno).
 
 Sezione 2: Pezzi pirotecnici
-Art. 8684
+Art. 8685
 
 Pezzi pirotecnici per scopi professionali
 
 1 I pezzi pirotecnici della categoria P2 devono essere depositati e custoditi secondo
 
 le prescrizioni in materia di esplosivi (art. 74–84). La loro custodia in contenitori per
-84
+85
 
 30
 
@@ -2158,8 +2158,8 @@ trassegnata come uscita di soccorso.
 4 Gli impianti elettrici vanno installati secondo le regole riconosciute della tecnica
 
 per i locali esposti a pericolo d’incendio. Come regole riconosciute della tecnica
-valgono in particolare le norme IEC85 e CENELEC86. In mancanza di norme internazionali armonizzate valgono le norme svizzere. Gli edifici sono muniti di una
-protezione contro i fulmini secondo i principi dell’ASE87.
+valgono in particolare le norme IEC86 e CENELEC87. In mancanza di norme internazionali armonizzate valgono le norme svizzere. Gli edifici sono muniti di una
+protezione contro i fulmini secondo i principi dell’ASE88.
 5 I locali destinati al deposito di fuochi d’artificio in quantità pari o inferiore a
 
 300 kg di peso lordo sono considerati piccoli depositi. Possono essere situati in zone
@@ -2180,11 +2180,11 @@ Prescrizioni d’esercizio per grandi e piccoli depositi
 
 immagazzinamento e di spedizione. Cartelli ben visibili devono ricordare il divieto
 di fumare e di utilizzare fiamme e luci libere. I pezzi pirotecnici vanno depositati in
-85
-
 86
 
 87
+
+88
 
 International Electrotechnical Commission; le norme sono ottenibili presso
 l’Associazione svizzera di normalizzazione, Bürglistrasse 29, 8400 Winterthur;
@@ -2199,10 +2199,10 @@ l’’informatica (SEV), Luppmenstrasse 1, 8320 Fehraltorf; www.electrosuisse.c
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 luogo fresco e asciutto e, per quanto possibile, nel loro imballaggio di spedizione o
-di confezione.88
+di confezione.89
 2 L’accesso ai locali è autorizzato soltanto alle persone ivi occupate secondo le
 
 istruzioni dei sorveglianti responsabili. In assenza del personale, i locali sono chiusi
@@ -2247,7 +2247,7 @@ vigilare sul deposito, sulla spedizione e sulla vendita dei pezzi pirotecnici. T
 prescrizioni legali e, in caso di esplosione o d’incendio, essere in grado di prendere i
 necessari provvedimenti di sicurezza.
 
-88
+89
 
 32
 
@@ -2258,10 +2258,10 @@ Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 201
 
 Esplosivi. O
 
-Titolo 7: Trasporto di esplosivi89
+Titolo 7: Trasporto di esplosivi90
 Art. 91
 
-Trasporto su strade industriali e fino a luogo d’utilizzazione90
+Trasporto su strade industriali e fino a luogo d’utilizzazione91
 
 1 Sulle strade e vie che servono esclusivamente all’uso privato, le materie esplosive
 
@@ -2277,14 +2277,14 @@ di esplosivi sotto forma di grani sciolti hanno la chiusura ermetica.
 
 luogo d’utilizzazione sono consentiti soltanto in imballaggi o contenitori chiusi e
 resistenti.
-Art. 91a91
+Art. 91a92
 
-Documentazione per il trasporto intracomunitario92
+Documentazione per il trasporto intracomunitario93
 
 1 Gli
 
 esplosivi trasportati sono accompagnati dal «documento sul trasferimento
-intracomunitario di esplosivi» previsto dalla decisione 2004/388/CE93, sprovvisto
+intracomunitario di esplosivi» previsto dalla decisione 2004/388/CE94, sprovvisto
 degli emblemi dell’Unione europea.
 2 Gli eventuali emblemi dell’Unione europea già apposti in conformità alle norme
 
@@ -2301,11 +2301,11 @@ Disposizione comune
 la distruzione di esplosivi e di pezzi pirotecnici, vanno rispettate le regole generali
 riconosciute della tecnica.
 
-89
 90
 91
 92
 93
+94
 
 Nuovo testo giusta il n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen.
 2013 (RU 2012 6781).
@@ -2321,7 +2321,7 @@ modificata da ultimo dalla decisione 2010/347/UE, GU L 155 del 22.6.2010, pag. 5
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 2 Per definire tali regole occorre segnatamente far capo alla documentazione relativa
 
@@ -2329,12 +2329,12 @@ alla formazione e agli esami nonché alle indicazioni del fabbricante e alle ist
 per l’uso.
 Art. 93
 
-Responsabilità dei titolari di permesso d’uso94
+Responsabilità dei titolari di permesso d’uso95
 
 1 I lavori di brillamento e i lavori che implicano l’uso di pezzi pirotecnici delle
 categorie T2, P2 o 4 devono essere diretti da persone titolari di un permesso d’uso.
 Queste ultime sono responsabili dell’osservanza delle prescrizioni e delle regole
-generali riconosciute dalla tecnica.95
+generali riconosciute dalla tecnica.96
 2 Quando si ricorre a esperti qualificati, questi sono responsabili che l’esecuzione dei
 
 lavori della loro parte del progetto avvenga secondo le loro istruzioni.
@@ -2375,8 +2375,8 @@ Caricamento
 1 Per caricare i fori di mina si possono utilizzare unicamente calcatoi di legno, tubi e
 
 imbuti di carica antistatici che non generano scintille.
-94
 95
+96
 
 34
 
@@ -2428,8 +2428,8 @@ apparecchi devono figurare i dati tecnici necessari per un’utilizzazione
 sicura.
 4 Gli apparecchi devono inoltre essere conformi ai requisiti essenziali di sicurezza
 
-secondo la legge federale del 12 giugno 200996 sulla sicurezza dei prodotti e
-dell’ordinanza del 19 maggio 201097 sulla sicurezza dei prodotti.98
+secondo la legge federale del 12 giugno 200997 sulla sicurezza dei prodotti e
+dell’ordinanza del 19 maggio 201098 sulla sicurezza dei prodotti.99
 Art. 99
 
 Distanza di sicurezza dagli impianti di energia elettrica
@@ -2444,9 +2444,9 @@ Controlli e innesco
 1 Per l’attivazione dei detonatori elettrici si devono utilizzare unicamente appositi
 
 apparecchi omologati.
-96
 97
 98
+99
 
 RS 930.11
 RS 930.111
@@ -2457,7 +2457,7 @@ prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 2 Prima di procedere alla sua attivazione, il circuito d’innesco pronto all’uso deve
 
@@ -2498,7 +2498,7 @@ Misure di sicurezza e di protezione
 
 1 Il capo minatore provvede affinché:
 
-99
+100
 
 36
 
@@ -2511,7 +2511,7 @@ b.
 
 tutte le strade e gli accessi che portano nella zona di pericolo del brillamento
 siano sorvegliati e sbarrati per la durata del pericolo; per lo sbarramento delle vie di comunicazione pubbliche sono applicabili le prescrizioni
-dell’ordinanza del 13 novembre 196299 sulle norme della circolazione stradale (ONC);
+dell’ordinanza del 13 novembre 1962100 sulle norme della circolazione stradale (ONC);
 
 c.
 
@@ -2598,7 +2598,7 @@ coperto e si accerta che non vi siano più pericoli.
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 2 Le cariche inesplose accertate vanno immediatamente neutralizzate secondo le
 regole dell’arte. Il capo minatore istruisce dettagliatamente la sua squadra anche sul
@@ -2637,19 +2637,19 @@ Distruzione
 1 Piccole quantità di esplosivi, come singole cartucce di esplosivo o singoli detona-
 
 tori, possono essere distrutte mediante brillamento dai titolari di un permesso, anche
-se in esso non figura un’abilitazione esplicita.100
+se in esso non figura un’abilitazione esplicita.101
 2 La distruzione di quantità più grandi di esplosivi è considerata brillamento speciale
 
 e va effettuata secondo le istruzioni dell’INSAI.
 3 I pezzi pirotecnici per scopi professionali e i fuochi d’artificio professionali posso-
 
-no essere distrutti unicamente da fabbricanti, importatori o esperti.101
+no essere distrutti unicamente da fabbricanti, importatori o esperti.102
 
-100
+101
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
-101 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+102 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
 
 38
@@ -2665,7 +2665,7 @@ Smaltimento o riconsegna
 Gli esplosivi e i pezzi pirotecnici che non possono essere distrutti in base all’articolo 108 sono smaltiti dal proprietario in modo rispettoso dell’ambiente o riconsegnati a tale scopo al fabbricante.
 
 Titolo 9:
-Registri, sorveglianza, tasse e collaborazione tecnico-scientifica102
+Registri, sorveglianza, tasse e collaborazione tecnico-scientifica103
 Capitolo 1: Registri
 Art. 110
 1 Come utilizzatore di esplosivi è obbligato a tenere registri, chi ritira materie esplo-
@@ -2685,8 +2685,8 @@ b.
 il nome e l’indirizzo dei fornitori e dei clienti nonché le date delle operazioni
 commerciali;
 
-c.103 i dati di cui all’allegato 14.
-2bis Gli elenchi devono soddisfare i requisiti di cui all’allegato 14.104
+c.104 i dati di cui all’allegato 14.
+2bis Gli elenchi devono soddisfare i requisiti di cui all’allegato 14.105
 3 Gli elenchi forniscono informazioni sulle mutazioni quotidiane e sulla ricapitola-
 
 zione mensile.
@@ -2694,7 +2694,7 @@ zione mensile.
 
 le fatture e i permessi d’acquisto. Gli utilizzatori devono inoltre poter presentare le
 attestazioni per tutte le forniture giornaliere destinate ai cantieri, firmate da una
-persona con conoscenze specialistiche.105
+persona con conoscenze specialistiche.106
 5 Se le materie esplosive sono preparate, in caricatori, soltanto sul luogo d’utilizza-
 
 zione, è tenuto un registro sul genere e le quantità dei loro componenti.
@@ -2704,23 +2704,23 @@ devono tenere un registro per ciascun genere d’articolo, eccettuati i fuochi d
 delle categorie 1–3 ammessi nel commercio al dettaglio, mentre gli utilizzatori vi
 sono obbligati soltanto per i pezzi pirotecnici delle categorie T2, P2 e 4. I registri, i
 
-102
+103
 
 Nuovo testo giusta il n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen.
 2013 (RU 2012 6781).
-103 Introdotta dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-104 Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-105 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+104 Introdotta dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+105 Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+106 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
 
 39
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 permessi d’acquisto nonché le autorizzazioni per l’accensione vanno conservati in
-modo ordinato per almeno dieci anni.106
+modo ordinato per almeno dieci anni.107
 
 Capitolo 2: Vigilanza
 Art. 111
@@ -2758,23 +2758,23 @@ manca l’autorizzazione d’esportazione;
 b.
 
 per il transito manca la prova della fornitura giuridicamente conforme
-(art. 25 dell’O del 25 giu. 1977107 sul controllo dei beni a duplice impiego).
+(art. 25 dell’O del 25 giu. 1977108 sul controllo dei beni a duplice impiego).
 
 Capitolo 3: Tasse
-Art. 112a108
+Art. 112a109
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004109 sugli emolumenti.
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 2004110 sugli emolumenti.
 
-106
+107
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
-107 RS 946.202.1
-108 Introdotto dal n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
+108 RS 946.202.1
+109 Introdotto dal n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6781).
-109 RS 172.041.1
+110 RS 172.041.1
 
 40
 
@@ -2813,13 +2813,13 @@ permessi d’acquisto (art. 45)
 
 da 20 a 200
 
-e.110 permessi d’acquisto per piccoli utilizzatori (art. 46)
+e.111 permessi d’acquisto per piccoli utilizzatori (art. 46)
 
 da
 
 5 a 200
 
-f. 111 permessi d’acquisto per le categorie T2, P2 e 4
+f. 112 permessi d’acquisto per le categorie T2, P2 e 4
 
 da
 
@@ -2833,14 +2833,14 @@ autorizzazioni eccezionali ai sensi degli articoli 30 e 33
 
 2 Le tasse per il rilascio dei permessi d’uso (art. 57) sono disciplinate dall’ordinanza
 
-del 16 giugno 2006112 sugli emolumenti della SEFRI.113
+del 16 giugno 2006113 sugli emolumenti della SEFRI.114
 Art. 114
 
 Per gli esami di capacità cantonali
 
 Per gli esami presso un Cantone in vista del conseguimento del permesso d’uso, la
-tassa ammonta a 300–1000 franchi.114
-Art. 115115
+tassa ammonta a 300–1000 franchi.115
+Art. 115116
 
 Per i controlli
 
@@ -2857,13 +2857,13 @@ franchi. Sono considerati tali i controlli eseguiti in seguito a infrazioni alla
 all’ordinanza e quelli cagionati dal comportamento del titolare di un’autorizzazione
 o permesso.
 
-110
 111
 112
 113
-
 114
+
 115
+116
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
@@ -2883,7 +2883,7 @@ Nuovo testo giusta il n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore d
 941.411
 Art. 116
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Esborsi
 
@@ -2900,13 +2900,13 @@ c.
 
 i costi per i compiti che l’autorità competente fa eseguire a terzi.
 
-Capitolo 4: Collaborazione tecnico-scientifica116
-Art. 117117
+Capitolo 4: Collaborazione tecnico-scientifica117
+Art. 117118
 L’UCEP può collaborare con servizi tecnico-scientifici, in particolare con il Servizio
 scientifico di ricerca dell’Istituto forense di Zurigo. La collaborazione è disciplinata
 su base contrattuale.
 
-Titolo 9a:118 Banca dati BARBARA
+Titolo 9a:119 Banca dati BARBARA
 Art. 117a
 
 Scopo
@@ -2924,7 +2924,7 @@ Struttura
 
 BARBARA è composta di:
 
-116
+117
 
 a.
 
@@ -2945,9 +2945,9 @@ documentazione tecnica.
 
 Introdotto dal n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6781).
-117 Nuovo testo giusta il n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen.
+118 Nuovo testo giusta il n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen.
 2013 (RU 2012 6781).
-118 Introdotto dal n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
+119 Introdotto dal n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6781).
 
 42
@@ -3011,9 +3011,9 @@ sugli esplosivi;
 
 b.
 
-la Polizia giudiziaria federale per l’adempimento dei suoi compiti disciplinati dalla legge federale del 7 ottobre 1994119 sugli Uffici centrali di polizia
-giudiziaria della Confederazione, dal Codice di procedura penale120 e dalla
-legge federale del 23 dicembre 2011121 sulla protezione extraprocessuale dei
+la Polizia giudiziaria federale per l’adempimento dei suoi compiti disciplinati dalla legge federale del 7 ottobre 1994120 sugli Uffici centrali di polizia
+giudiziaria della Confederazione, dal Codice di procedura penale121 e dalla
+legge federale del 23 dicembre 2011122 sulla protezione extraprocessuale dei
 testimoni.
 
 c.
@@ -3038,9 +3038,9 @@ per adempiere i loro compiti legali e siano autorizzati a trattarli.
 
 alle seguenti autorità, nella misura in cui esse ne abbiano bisogno per adempiere i
 loro compiti legali e siano autorizzate a trattarli:
-119
 120
 121
+122
 
 RS 360
 RS 312.0
@@ -3050,7 +3050,7 @@ RS 312.2
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 a.
 
@@ -3089,15 +3089,15 @@ Art. 117i
 Archiviazione
 
 L’offerta di dati all’Archivio federale è retta dall’articolo 21 della legge federale del
-19 giugno 1992122 sulla protezione dei dati e dall’articolo 6 della legge del 26 giugno 1998123 sull’archiviazione.
+19 giugno 1992123 sulla protezione dei dati e dall’articolo 6 della legge del 26 giugno 1998124 sull’archiviazione.
 Art. 117j
 
 Sicurezza dei dati
 
 1 La sicurezza dei dati è retta dall’articolo 7 della legge federale del 19 giugno
 
-1992124 sulla protezione dei dati, dall’ordinanza del 9 dicembre 2011125 sull’informatica nell’Amministrazione federale nonché dalle istruzioni del CIC del
-27 settembre 2004126 sulla sicurezza informatica nell’Amministrazione federale.
+1992125 sulla protezione dei dati, dall’ordinanza del 9 dicembre 2011126 sull’informatica nell’Amministrazione federale nonché dalle istruzioni del CIC del
+27 settembre 2004127 sulla sicurezza informatica nell’Amministrazione federale.
 2 L’UCEP adotta le misure organizzative necessarie per impedire l’accesso non
 
 autorizzato ai dati.
@@ -3105,13 +3105,13 @@ Art. 117k
 
 Diritto all’informazione
 
-Il diritto all’informazione, alla rettifica e alla distruzione dei dati è retto dalle disposizioni della legge federale del 19 giugno 1992127 sulla protezione dei dati.
+Il diritto all’informazione, alla rettifica e alla distruzione dei dati è retto dalle disposizioni della legge federale del 19 giugno 1992128 sulla protezione dei dati.
 
-122
 123
 124
 125
 126
+127
 
 RS 235.1
 RS 152.1
@@ -3120,7 +3120,7 @@ RS 172.010.58
 Le istruzioni possono essere consultate al seguente indirizzo Internet:
 www.isb.admin.ch > Temi > Sicurezza > Basi per la sicurezza > Istruzioni sulla sicurezza
 informatica
-127 RS 235.1
+128 RS 235.1
 
 44
 
@@ -3135,14 +3135,14 @@ Regolamento sul trattamento dei dati
 Fedpol emana un regolamento sul trattamento dei dati in BARBARA.
 
 Titolo 10: Disposizioni finali
-Art. 118128
+Art. 118129
 
 Allegati
 
 Il Dipartimento federale di giustizia e polizia può adeguare gli allegati 1–16 alle
 circostanze.
-Art. 119129
-Art. 119a130
+Art. 119130
+Art. 119a131
 
 Disposizioni transitorie concernenti la modifica del 12 maggio 2010
 
@@ -3167,7 +3167,7 @@ b.
 
 necessitano di alcun attestato di conformità, se la loro ammissione è avvenuta conformemente al diritto anteriore e non è ancora scaduta. Quest’esenzione è valida fino
 alla scadenza dell’ammissione, tuttavia non oltre il 3 luglio 2017.
-4 ...131
+4 ...132
 5 Se per un pezzo pirotecnico non sono state ancora definite le norme necessarie per
 
 la procedura di valutazione della conformità, prevista dall’articolo 25, l’UCEP è
@@ -3179,19 +3179,19 @@ d’acquisto per questa categoria non saranno disponibili, tuttavia al massimo f
 1° gennaio 2014.
 7 I pezzi pirotecnici della categoria 4 possono essere forniti all’acquirente, dopo che
 
-questi è stato informato dal venditore in merito all’uso e alle disposizioni da osser128
+questi è stato informato dal venditore in merito all’uso e alle disposizioni da osser129
 
 Nuovo testo giusta il n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
-129 Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
-130 Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
-131 Abrogata dal n. I dell’O del 21 mar. 2012, con effetto dal 4 apr. 2012 (RU 2012 1485).
+130 Abrogato dal n. I dell’O del 12 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2229).
+131 Introdotto dal n. I dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2229).
+132 Abrogata dal n. I dell’O del 21 mar. 2012, con effetto dal 4 apr. 2012 (RU 2012 1485).
 
 45
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 vare in materia di sicurezza e finché il permesso d’uso per pezzi pirotecnici e il
 permesso d’acquisto per questa categoria non saranno disponibili, tuttavia al massimo fino al 1° gennaio 2014.
@@ -3203,7 +3203,7 @@ tuttavia rette dalle disposizioni della presente modifica.
 
 zione speciale per staccare valanghe con data d’esame anteriore al 1° gennaio 1988
 abilitano soltanto all’utilizzazione entro i limiti finora ammessi.
-Art. 119b132
+Art. 119b133
 
 Disposizione transitoria concernente l’identificazione e
 la tracciabilità degli esplosivi
@@ -3211,33 +3211,32 @@ la tracciabilità degli esplosivi
 I requisiti in materia d’identificazione e di tracciabilità degli esplosivi di cui agli
 articoli 20, 21, 23 e all’allegato 14 devono essere soddisfatti a decorrere dal 5 aprile
 2013. I requisiti di cui all’allegato 14 numero 2 capoverso 10 e numeri 12 e 13
-devono essere invece soddisfatti soltanto a decorrere dal 5 aprile 2015.133
+devono essere invece soddisfatti soltanto a decorrere dal 5 aprile 2015.134
 Art. 120
 
 Abrogazione del diritto previgente
 
-L’ordinanza sugli esplosivi del 26 marzo 1980134 è abrogata.
+L’ordinanza sugli esplosivi del 26 marzo 1980135 è abrogata.
 Art. 121
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° febbraio 2001.
 
-132
 133
+134
 
 Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 4 apr. 2012 (RU 2012 1485).
 Nuovo testo del per. giusta il n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012
 (RU 2012 5315).
-134 [RU 1980 536, 1984 424, 1990 1982, 1998 993, 2000 187 art. 21 n. 9 291 n. II 8]
+135 [RU 1980 536, 1984 424, 1990 1982, 1998 993, 2000 187 art. 21 n. 9 291 n. II 8]
 
 46
 
-941.411
-
 Esplosivi. O
 
-Allegato 1135
+941.411
+Allegato 1136
 (art. 6 e 7)
 
 Classificazione dei pezzi pirotecnici
@@ -3279,19 +3278,8 @@ Categoria P3
 Cartucce o cartocci contenenti una carica propellente che attivano o producono
 un’operazione meccanica di lavoro.
 
-135
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2229).
-
-47
-
-941.411
-
 2
 2.1
-
-Commercio
 
 Fuochi d’artificio
 Categoria 1
@@ -3300,8 +3288,18 @@ Fuochi d’artificio che presentano un rischio potenziale molto ridotto e un liv
 rumorosità trascurabile e che sono destinati a essere utilizzati in spazi confinati,
 compresi i fuochi d’artificio destinati a essere utilizzati all’interno di edifici
 d’abitazione.
+136
+
+Nuovo testo giusta il n. II cpv. 1 dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2229).
+
+47
+
+941.411
 
 2.2
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Categoria 2
 
@@ -3330,7 +3328,7 @@ meccanici ed elettrici. Non si tratta tuttavia di pezzi pirotecnici ai sensi del
 Esplosivi. O
 
 941.411
-Allegato 2136
+Allegato 2137
 (art. 26 cpv. 2)
 
 Indicazioni e designazioni supplementari per pezzi pirotecnici
@@ -3338,8 +3336,8 @@ Indicazioni e designazioni supplementari per pezzi pirotecnici
 
 Pezzi pirotecnici per scopi professionali della categoria T1:
 «Non può essere fornito alle persone di età inferiore ai 18 anni. È vietato per
-legge utilizzare il presente pezzo per scopi diversi da quelli previsti» ed eventualmente «Da usarsi soltanto in spazi aperti», nonché la distanza minima
-di sicurezza.
+legge utilizzare il presente pezzo per scopi diversi da quelli previsti» ed
+eventualmente «Da usarsi soltanto in spazi aperti», nonché la distanza minima di sicurezza.
 
 2.
 
@@ -3383,7 +3381,7 @@ Fuochi d’artificio della categoria 3:
 in spazi aperti» ed eventualmente la distanza minima o le distanze minime di
 sicurezza.
 
-136
+137
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 12 mag. 2010 (RU 2010 2229). Aggiornato
 dal n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
@@ -3391,9 +3389,10 @@ dal n. I dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
 49
 
 941.411
+
 8.
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Fuochi d’artificio della categoria 4:
 «Può essere fornito soltanto dietro presentazione di un permesso d’acquisto
@@ -3424,9 +3423,9 @@ attraverso il detonatore sotto prova e una resistenza in serie di 2,0 ohm in tot
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 4137
+Allegato 4138
 (art. 45 cpv. 1 e 47 cpv. 2)
 
 Informazioni da fornire per ottenere un permesso per l’acquisto
@@ -3497,7 +3496,7 @@ Categoria (soltanto per i pezzi pirotecnici)
 Luogo d’acquisto
 Uso
 
-137
+138
 
 52
 
@@ -3605,7 +3604,13 @@ h = Altezza del terrapieno, almeno pari all’altezza del deposito o magazzino
 
 941.411
 
-Commercio
+54
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+941.411
+
+Esplosivi. O
 
 Allegato 6
 (art. 74 cpv. 2 e 5, 76 cpv. 4)
@@ -3613,15 +3618,15 @@ Allegato 6
 Deposito o magazzino di esplosivi sotterraneo in roccia
 asciutta e compatta
 
-54
+55
 
 941.411
-
-Esplosivi. O
 
 Quantità di materie esplosive in kg
 e per caverna
 Quantità depositata (M)
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 L = Lunghezza dell’accesso in m
 
@@ -3684,12 +3689,11 @@ E=2,3 M(1/3)
 
 Le cifre della tabella sono arrotondate al prossimo multiplo di cinque.
 
-55
+56
+
+Esplosivi. O
 
 941.411
-
-Commercio
-
 Allegato 7
 (art. 74 cpv. 4)
 
@@ -3699,11 +3703,11 @@ L = Quantità depositata in chilogrammi
 rK = Raggio del cratere in metri
 rK = 0,7·L(1/3)
 
-56
+57
 
 941.411
 
-Esplosivi. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 8.1
 (art. 75 cpv. 4)
@@ -3723,11 +3727,11 @@ Armatura:
 S 500 (norma SIA 162) diametro minimo 10 mm
 larghezza maglia massimo 10 cm (anche rete)
 
-57
+58
 
 941.411
 
-Commercio
+Esplosivi. O
 
 Allegato 8.2
 (art. 75 cpv. 2)
@@ -3742,24 +3746,14 @@ Griglia di protezione:
 
 filo d’acciaio Ø 2 mm: larghezza di maglia 10 mm
 
-58
-
-Esplosivi. O
-
-941.411
-Allegato 9.1
-(art. 75 cpv. 1, 76 cpv. 2)
-
-Depositi o magazzini di esplosivi in superficie
-
 59
 
 941.411
 
-Commercio
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 9.2
-(art. 77 cpv. 2 e 3)
+Allegato 9.1
+(art. 75 cpv. 1, 76 cpv. 2)
 
 Depositi o magazzini di esplosivi in superficie
 
@@ -3768,12 +3762,22 @@ Depositi o magazzini di esplosivi in superficie
 Esplosivi. O
 
 941.411
+Allegato 9.2
+(art. 77 cpv. 2 e 3)
+
+Depositi o magazzini di esplosivi in superficie
 
 61
 
 941.411
 
-Commercio
+62
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
+941.411
+
+Esplosivi. O
 
 Allegato 10.1
 (art. 83 cpv. 1)
@@ -3797,11 +3801,11 @@ larghezza maglia massimo 10 cm (anche rete)
 
 In superficie ricoperto di terra oppure in roccia compatta
 
-62
+63
 
 941.411
 
-Esplosivi. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Allegato 10.2
 (art. 83 cpv. 2)
@@ -3835,11 +3839,11 @@ larghezza maglia massimo 10 cm (anche rete)
 
 In superficie ricoperto di terra oppure in roccia compatta
 
-63
+64
 
 941.411
 
-Commercio
+Esplosivi. O
 
 Allegato 11.1
 (art. 84 cpv. 1)
@@ -3847,19 +3851,24 @@ Allegato 11.1
 Contenitori per esplosivi
 
 Legenda:
-A =
-B =
-C =
+A
+B
+C
 
-64
+=
+=
+=
 
 scompartimento per mezzi d’innesco (rivestito di materiale assorbente)
 scompartimento per materie esplosive
 serratura di sicurezza
 
-Esplosivi. O
+65
 
 941.411
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 Allegato 11.2
 (art. 84 cpv. 1, 91 cpv. 2)
 
@@ -3873,6 +3882,8 @@ D
 E
 F
 G
+
+66
 
 =
 =
@@ -3890,12 +3901,9 @@ chiusura
 bretella per trasporto
 materia esplosiva
 
-65
+Esplosivi. O
 
 941.411
-
-Commercio
-
 Allegato 12.1
 (art. 14 lett. a)
 
@@ -3955,11 +3963,11 @@ i rapporti sulle prove effettuate.
 4.1. esamina la documentazione tecnica, verifica che il tipo sia stato fabbricato in
 conformità con tale documentazione ed individua gli elementi progettati in conformità delle disposizioni delle norme di cui all’articolo 4 (della direttiva sugli esplosivi) nonché gli elementi progettati senza applicare le disposizioni previste da tali
 norme;
-66
-
-Esplosivi. O
+67
 
 941.411
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 4.2. effettua o fa effettuare gli esami appropriati e le prove necessarie per verificare
 se le soluzioni adottate dal fabbricante soddisfano i requisiti essenziali della direttiva
@@ -3994,13 +4002,12 @@ Nel caso in cui né il fabbricante né il suo mandatario siano stabiliti nella C
 l’obbligo di tenere a disposizione la documentazione tecnica incombe alla persona
 responsabile dell’immissione del prodotto nel mercato comunitario.
 
-67
+68
+
+Esplosivi. O
 
 941.411
-
-Commercio
-
-Allegato 12.2138
+Allegato 12.2139
 (art. 14 lett. a)
 
 Conformità al tipo
@@ -4024,18 +4031,18 @@ verificare la conformità della produzione ai requisiti della direttiva corrispo
 Qualora uno o più esemplari dei prodotti esaminati non risultino conformi,
 l’organismo notificato prende gli opportuni provvedimenti.
 
-138
-
-68
+139
 
 Aggiornato dal n. II cpv. 3 lett. a dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
 
+69
+
 941.411
 
-Esplosivi. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 12.3139
+Allegato 12.3140
 (art. 14 lett. a)
 
 Garanzie di qualità della produzione
@@ -4073,7 +4080,9 @@ documentati in modo sistematico e ordinato sotto forma di misure, procedure e
 istruzioni scritte. Questa documentazione relativa al sistema di qualità deve permettere un’interpretazione uniforme di programmi, schemi, manuali e rapporti riguardanti la qualità.
 Detta documentazione include in particolare un’adeguata descrizione:
 
-139
+140
+
+70
 
 –
 
@@ -4087,11 +4096,9 @@ controllo e garanzia della qualità;
 Aggiornato dal n. II cpv. 3 lett. b dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
 
-69
+Esplosivi. O
 
 941.411
-
-Commercio
 
 –
 
@@ -4146,11 +4153,11 @@ fabbricante. In tale occasione, l’organismo notificato può svolgere o far svo
 prove per verificare il buon funzionamento del sistema di qualità, se necessario.
 Esso fornisce al fabbricante un rapporto sulla visita e, se sono state svolte prove, una
 relazione sulle stesse.
-70
-
-Esplosivi. O
+71
 
 941.411
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 5. Il fabbricante tiene a disposizione delle autorità nazionali per almeno dieci anni
 dall’ultima data di fabbricazione del prodotto:
@@ -4169,13 +4176,13 @@ comma, e ai numeri 4.3 e 4.4.
 
 6. Ogni organismo notificato comunica agli altri organismi notificati le informazioni utili riguardanti le approvazioni dei sistemi di qualità rilasciate o ritirate.
 
-71
+72
 
 941.411
 
-Commercio
+Esplosivi. O
 
-Allegato 12.4140
+Allegato 12.4141
 (art. 14 lett. a)
 
 Garanzie di qualità del prodotto
@@ -4215,9 +4222,7 @@ un’interpretazione uniforme di programmi, piani, manuali e rapporti aventi att
 con la qualità.
 Detta documentazione include in particolare un’adeguata descrizione:
 
-140
-
-72
+141
 
 –
 
@@ -4231,9 +4236,11 @@ degli esami e delle prove che saranno effettuati dopo la fabbricazione;
 Aggiornato dal n. II cpv. 3 lett. c dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
 
-Esplosivi. O
+73
 
 941.411
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 –
 
@@ -4288,13 +4295,13 @@ una relazione sulle stesse.
 5. Il fabbricante tiene a disposizione delle autorità nazionali per almeno dieci anni
 dall’ultima data di fabbricazione del prodotto:
 –
+74
 
 la documentazione di cui al numero 3.1, terzo trattino;
-73
+
+Esplosivi. O
 
 941.411
-
-Commercio
 
 –
 
@@ -4307,13 +4314,13 @@ comma, e ai numeri 4.3 e 4.4.
 
 6. Ogni organismo notificato comunica agli altri organismi notificati le informazioni riguardanti le approvazioni di sistemi di qualità rilasciate o ritirate.
 
-74
+75
 
 941.411
 
-Esplosivi. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 12.5141
+Allegato 12.5142
 (art. 14 lett. a)
 
 Verifica su prodotto
@@ -4338,18 +4345,18 @@ esplosivi o pezzi pirotecnici.
 4.3. Il fabbricante, o il suo mandatario, deve essere in grado di esibire, a richiesta,
 gli attestati di conformità dell’organismo notificato.
 
-141
+142
+
+76
 
 Aggiornato dal n. II cpv. 3 lett. d dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
 
-75
-
 941.411
 
-Commercio
+Esplosivi. O
 
-Allegato 13142
+Allegato 13143
 (art. 14 lett. b)
 
 Verifica di un unico prodotto
@@ -4367,9 +4374,7 @@ dell’esplosivo o pezzo pirotecnico ai requisiti della direttiva sugli esplosiv
 pirotecnici, nonché di comprenderne il progetto, la fabbricazione ed il funzionamento.
 La documentazione tecnica contiene, se necessario ai fini della valutazione:
 
-142
-
-76
+143
 
 –
 
@@ -4404,15 +4409,18 @@ i rapporti sulle prove effettuate.
 Aggiornato dal n. II cpv. 3 lett. e dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
 
+77
+
 941.411
 
-Esplosivi. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 14143
+Allegato 14144
 (art. 8 cpv. 1 lett. abis, 20 cpv. 3, 21 cpv. 1, 23 cpv. 4 e 110 cpv. 2 lett. c e 2bis)
 
 Requisiti in materia d’identificazione e di tracciabilità
 degli esplosivi per uso civile
+
 1
 
 Campo d’applicazione
@@ -4463,7 +4471,9 @@ d’importazione, che consenta la tracciabilità dell’esplosivo.
 
 a.
 
-143
+144
+
+78
 
 una parte leggibile a occhio nudo contenente il nome del fabbricante, un
 codice alfanumerico composto delle lettere CH che indicano il territorio
@@ -4473,12 +4483,11 @@ prodotto e delle informazioni logistiche indicate dal fabbricante;
 Introdotto dal n. II cpv. 4 dell’O del 12 mag. 2010 (RU 2010 2229). Nuovo testo giusta il
 n. II cpv. 1 dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
 
-77
+Esplosivi. O
 
-941.411
 b.
 
-Commercio
+941.411
 
 un numero d’identificazione a lettura elettronica, sotto forma di codice a
 barre o di codice a matrice, direttamente collegato al codice d’identificazione alfanumerico secondo l’esempio qui riportato:
@@ -4515,13 +4524,13 @@ fabbricante non ha sede né in Svizzera né nel SEE, l’importatore degli esplo
 questione deve contattare l’UCEP o l’autorità nazionale dello Stato d’importazione
 membro del SEE per richiedere l’assegnazione di un codice per il sito di fabbricazione.
 
-78
+79
 
 941.411
 
-Esplosivi. O
-
 3
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 Marcatura e apposizione dell’identificazione
 
@@ -4572,13 +4581,13 @@ detonatori.
 2 Le imprese possono inoltre utilizzare una piastrina elettronica di materiale inerte e
 passivo da apporre su ogni detonatore e una targhetta elettronica parallela da applicare su ogni confezione di detonatori.
 
-79
+80
 
-941.411
+Esplosivi. O
 
 8
 
-Commercio
+941.411
 
 Inneschi e cariche di rinforzo
 
@@ -4635,16 +4644,16 @@ Raccolta dei dati
 
 sugli esplosivi che comprende la loro identificazione univoca lungo tutta la catena di
 fornitura e durante l’intero ciclo di vita dell’esplosivo.
-
-80
-
-941.411
-
-Esplosivi. O
-
 2 Il sistema di raccolta dei dati consente alle imprese di rintracciare gli esplosivi in
 modo da poterne identificare l’impresa detentrice o il singolo detentore in qualsiasi
 momento.
+
+81
+
+941.411
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
+
 3 I dati raccolti, compresi quelli relativi all’identificazione univoca, sono registrati e
 
 conservati per un periodo di dieci anni a decorrere dalla consegna o dalla fine del
@@ -4681,17 +4690,17 @@ ciclo di vita e lungo tutta la catena di fornitura.
 di comunicare le informazioni di cui al capoverso 6 al di fuori del normale orario di
 lavoro delle imprese.
 
-81
+82
 
 941.411
 
-Commercio
+Esplosivi. O
 
-Allegato 15144
+Allegato 15145
 (art. 1 cpv. 2)
 
 Concordanze tra le espressioni utilizzate nelle direttive
-2007/23/CE145 e 2008/43/CE146 e le espressioni utilizzate
+2007/23/CE146 e 2008/43/CE147 e le espressioni utilizzate
 nell’OEspl
 Per interpretare correttamente le direttive 2007/23/CE e 2008/43/CE cui fa riferimento la presente ordinanza, occorre tener conto delle concordanze seguenti:
 1. Espressioni in tedesco
@@ -4770,18 +4779,18 @@ production sur site
 production dans des mélangeurs sur
 le lieu d’utilisation
 
-144
+145
 
 Introdotto dal n. II cpv. 4 dell’O del 12 mag. 2010 (RU 2010 2229). Aggiornato dal
 n. II cpv. 2 dell’O del 21 set. 2012, in vigore dal 1° ott. 2012 (RU 2012 5315).
-145 Cfr. la nota corrispondente relativa all’art. 1a cpv. 2
 146 Cfr. la nota corrispondente relativa all’art. 1a cpv. 2
+147 Cfr. la nota corrispondente relativa all’art. 1a cpv. 2
 
-82
+83
 
 941.411
 
-Esplosivi. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
 3. Espressioni in italiano
 Espressione UE
@@ -4809,13 +4818,13 @@ produzione «in loco»
 produzione in caricatori sul luogo
 d’utilizzazione
 
-83
+84
 
 941.411
 
-Commercio
+Esplosivi. O
 
-Allegato 16147
+Allegato 16148
 (art. 119a cpv. 5)
 
 Ammissione
@@ -4854,18 +4863,18 @@ Tasse
 
 Per l’ammissione è riscossa una tassa di 50–3000 franchi.
 
-147
-
-84
+148
 
 Introdotto dal n. II cpv. 4 dell’O del 12 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2229).
 
+85
+
 941.411
 
-Esplosivi. O
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
 
-Allegato 17148
+Allegato 17149
 (art. 117e)
 
 Diritti d’accesso a BARBARA
@@ -4999,18 +5008,18 @@ Biblioteca
 
 Polizia giudiziaria federale
 
-148
+149
+
+86
 
 Biblioteca
 
 Introdotto dal n. 3 del appendice 2 all’O del 21 nov. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6781).
 
-85
-
 941.411
 
-Commercio
+Esplosivi. O
 
 Dati sulle
 autorizzazioni
@@ -5062,6 +5071,12 @@ Autorità cantonali competenti
 
 Uffici degli esplosivi
 
-86
-
 Biblioteca
+
+87
+
+941.411
+
+88
+
+Moneta. Pesi e misure. Metalli preziosi. Esplosivi
