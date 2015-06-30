@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.131"
 title: "Verordnung über die Wahl des Nationalrates"
 lang: "de"
-version: "2010-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.131/versions/1283/show_as_json"
+version: "2015-07-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.131/versions/2104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/761"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Wahl des Nationalrates
 
-Vom 25.01.1995 (Stand 01.09.2010)
+Vom 25.01.1995 (Stand 01.07.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -55,6 +55,10 @@ beschliesst:
 
 <sup>1</sup> Der Wahlzettel ist vor dem Einlegen in die Urne von einem Mitglied des Wahlbüros auf der Rückseite mit einem amtlichen Stempel zu versehen. Wahlzettel ohne Stempelaufdruck sind ungültig.
 
+###### § 5a \*
+
+<sup>1</sup> Bei durchzuführenden Losziehungen obliegt die Ziehung des Loses dem Landammann. Gehört er einer von der Losziehung betroffenen Partei oder Gruppierung an, tritt der Landstatthalter an seine Stelle beziehungsweise bei dessen Betroffenheit das nicht betroffene amtsälteste Mitglied des Regierungsrats.
+
 ###### § 6
 
 <sup>1</sup> Soweit die Bundesgesetzgebung keine Vorschriften enthält, kommt das Gesetz über die politischen Rechte (GPR) vom 10. März 1992[^3] sinngemäss zur Anwendung.
@@ -87,6 +91,7 @@ i.V. Meier
 |---|---|---|---|---|
 | 25.01.1995 | 01.03.1995 | Erlass | Erstfassung | 1995 S. 24 |
 | 19.05.2010 | 01.09.2010 | § 2 | totalrevidiert | 2010 S. 199 |
+| 11.03.2015 | 01.07.2015 | § 5a | eingefügt | 2015/3-07 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -94,6 +99,7 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 25.01.1995 | 01.03.1995 | Erstfassung | 1995 S. 24 |
 | § 2 | 19.05.2010 | 01.09.2010 | totalrevidiert | 2010 S. 199 |
+| § 5a | 11.03.2015 | 01.07.2015 | eingefügt | 2015/3-07 |
 
 [^1]: SR 161.1
 [^2]: SR 161.11
