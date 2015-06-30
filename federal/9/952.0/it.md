@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Legge federale dell'8 novembre 1934 sulle banche e le casse di risparmio (Legge sulle banche, LBCR)"
 short: "LBCR"
 lang: "it"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20150101/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20150101-it-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20150701-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle banche e le casse di risparmio
 952.0
 
 (Legge sulle banche, LBCR)1
-dell’8 novembre 1934 (Stato 1° gennaio 2015)
+dell’8 novembre 1934 (Stato 1° luglio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 34ter, 64 e 64bis della Costituzione federale2;
@@ -2043,12 +2043,42 @@ membro di un organo o impiegato di una società di audit;
 
 b.
 
-ovvero tenta di indurre a siffatta violazione del segreto professionale.
+ovvero tenta di indurre a siffatta violazione del segreto professionale;
 
+c.162 divulga un segreto che gli è stato rivelato ai sensi della lettera a, oppure lo
+sfrutta per sé o per altri.
+1bis È punito con una pena detentiva sino a cinque anni o con una pena pecuniaria
+chiunque, commettendo un atto di cui al capoverso 1 lettera a o c, ottiene per sé o
+per altri un vantaggio patrimoniale.163
 2 Chi ha agito per negligenza è punito con la multa sino a 250 000 franchi.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la pena
 
 pecuniaria è di almeno 45 aliquote giornaliere.
+
+159
+160
+161
+162
+
+163
+
+Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004 (RU 2004 2767;
+FF 2002 7175).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+Introdotta dal n. I 2 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014 5347
+5357).
+Introdotto dal n. I 2 della LF del 12 dic. 2014 sull’estensione della punibilità della violazione del segreto professionale, in vigore dal 1° lug. 2015 (RU 2015 1535; FF 2014 5347
+5357).
+
+31
+
+952.0
+
+Banche e casse di risparmio
+
 4 La rivelazione del segreto è punibile anche dopo la cessazione della carica, della
 
 funzione o dell’esercizio della professione.
@@ -2058,26 +2088,9 @@ di dare informazioni all’autorità e di testimoniare in giudizio.
 6 Il perseguimento e il giudizio delle azioni punibili in conformità di queste disposi-
 
 zioni competono ai Cantoni. Sono applicabili le disposizioni generali del Codice
-penale162.
-
-159
-
-Abrogati dal n. I della LF del 3 ott. 2003, con effetto dal 1° lug. 2004 (RU 2004 2767;
-FF 2002 7175).
-160 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-161 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-162 RS 311.0
-
-31
-
-952.0
-
-Banche e casse di risparmio
-
-Art. 48163
-Art. 49164
+penale164.
+Art. 48165
+Art. 49166
 1 È punito con la multa sino a 500 000 franchi chiunque, intenzionalmente:
 
 a.
@@ -2098,32 +2111,59 @@ senza disporre dell’autorizzazione legale necessaria.
 3 In caso di recidiva entro cinque anni da una condanna passata in giudicato, la multa
 
 è di almeno 10 000 franchi.
-Art. 50165
-Art. 50bis 166
-Art. 51167
-Art. 51bis 168
+
+164
+165
+
+RS 311.0
+Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+166 Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
+
+32
+
+L sulle banche
+
+952.0
+
+Art. 50167
+Art. 50bis 168
+Art. 51169
+Art. 51bis 170
 
 Capo quindicesimo: Disposizioni transitorie e finali
-Art. 52169
+Art. 52171
 Al più tardi tre anni dopo l’entrata in vigore dei capi quinto e sesto della modifica
 del 30 settembre 2011, e in seguito ogni due anni, il Consiglio federale esamina le
 disposizioni interessate paragonando la loro attuazione con quella delle norme
-163
-164
-165
-166
+internazionali corrispondenti all’estero. Esso ne riferisce all’Assemblea federale e
+presenta gli eventuali bisogni di modifica di leggi e di ordinanze.
+Art. 53
+1 Con l’entrata in vigore della presente legge sono abrogati:
 
+a.172 le disposizioni cantonali sulle banche, ad eccezione di quelle che si riferiscono alle banche cantonali, le disposizioni che disciplinano il commercio, a
+titolo professionale, delle cartevalori, come anche le disposizioni concernenti
+la vigilanza sul rispetto delle norme di diritto cantonale contro gli abusi in
+materia d’interesse;
+b.
+
+l’articolo 57 del titolo finale del Codice civile svizzero173.
+
+2 Le disposizioni cantonali sul privilegio legale in favore dei depositi a risparmio
+
+cessano di essere valide se, entro tre anni a contare dall’entrata in vigore della presente legge, non sono state sostituite da nuove disposizioni che siano conformi agli
+articoli 15 e 16.
 167
 168
 
 169
+170
 
-32
+171
+172
+173
 
-Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
-Nuovo testo giusta il n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Abrogato dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finanziari,
 con effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Introdotto dal n. 22 dell’all. al DPA (RU 1974 1857; FF 1971 I 727). Abrogato dal n. 15
@@ -2136,51 +2176,57 @@ dal n. 15 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati finan
 effetto dal 1° gen. 2009 (RU 2008 5207 5205; FF 2006 2625).
 Nuovo testo giusta il n. I della LF del 30 set. 2011 (Rafforzamento della stabilità nel
 settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
-
-L sulle banche
-
-952.0
-
-internazionali corrispondenti all’estero. Esso ne riferisce all’Assemblea federale e
-presenta gli eventuali bisogni di modifica di leggi e di ordinanze.
-Art. 53
-1 Con l’entrata in vigore della presente legge sono abrogati:
-
-a.170 le disposizioni cantonali sulle banche, ad eccezione di quelle che si riferiscono alle banche cantonali, le disposizioni che disciplinano il commercio, a
-titolo professionale, delle cartevalori, come anche le disposizioni concernenti
-la vigilanza sul rispetto delle norme di diritto cantonale contro gli abusi in
-materia d’interesse;
-b.
-
-l’articolo 57 del titolo finale del Codice civile svizzero171.
-
-2 Le disposizioni cantonali sul privilegio legale in favore dei depositi a risparmio
-
-cessano di essere valide se, entro tre anni a contare dall’entrata in vigore della presente legge, non sono state sostituite da nuove disposizioni che siano conformi agli
-articoli 15 e 16.
-Art. 54172
-Art. 55173
-Art. 56
-Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore ed emana
-le disposizioni necessarie per la sua esecuzione.
-Data dell’entrata in vigore: 1° marzo 1935174
-
-Disposizioni finali della modifica del 21 marzo 1971175
-1 Le banche e le società finanziarie fondate prima dell’entrata in vigore della presen-
-
-te legge176 non devono sollecitare una nuova autorizzazione per continuare l’attività.
-
-170
-171
-172
-173
-174
-175
-176
-
 Nuovo testo giusta il n. 17 dell’all. della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 RS 210
+
+33
+
+952.0
+
+Banche e casse di risparmio
+
+Art. 54174
+Art. 55175
+Art. 56
+Il Consiglio federale fissa il giorno in cui la presente legge entra in vigore ed emana
+le disposizioni necessarie per la sua esecuzione.
+Data dell’entrata in vigore: 1° marzo 1935176
+
+Disposizioni finali della modifica del 21 marzo 1971177
+1 Le banche e le società finanziarie fondate prima dell’entrata in vigore della presen-
+
+te legge178 non devono sollecitare una nuova autorizzazione per continuare l’attività.
+2 Le società finanziarie che d’ora in poi soggiacciono alla presente legge devono
+
+notificarsi alla Commissione delle banche entro tre mesi a contare dall’entrata in
+vigore della legge.
+3 Le banche e le società finanziarie devono adeguarsi, nel biennio successivo all’en-
+
+trata in vigore della presente legge, alle prescrizioni dell’articolo 3 capoverso 2 lettere a, c e d e a quelle dell’articolo 3bis capoverso 1 lettera c179, altrimenti l’autorizzazione può essere revocata.
+4 Per tener conto del carattere particolare delle società finanziarie e delle casse di
+
+credito a termine differito, il Consiglio federale è autorizzato a emanare prescrizioni
+speciali.
+
+Disposizioni finali della modifica del 18 marzo 1994180
+1 Le persone fisiche o giuridiche che, al momento dell’entrata in vigore della modi-
+
+ficazione del 18 marzo 1994 della presente legge, detengono depositi del pubblico
+illegittimi ai sensi dell’articolo 1 capoverso 2, devono rimborsarli entro due anni
+dall’entrata in vigore della modificazione. La Commissione delle banche può, se
+sussistono circostanze particolari, prolungare o abbreviare il termine nei singoli casi.
+
+174
+175
+176
+177
+178
+179
+180
+
+34
+
 Abrogato dal n. 17 dell’all. della LF del 16 dic. 1994, con effetto dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 Abrogato dal n. I della LF dell’11 mar. 1971, con effetto dal 1° lug. 1971 (RU 1971 809;
@@ -2189,32 +2235,13 @@ DCF del 26 feb. 1935 (RU 51 151).
 RU 1971 809; FF 1970 I 885
 Questa L è entrata in vigore il 1° lug. 1971 (art. 1 del DCF del 24 giu. 1971 –
 RU 1971 825).
+Questa disp. è abrogata.
+RU 1995 246; FF 1993 I 609
 
-33
+L sulle banche
 
 952.0
 
-Banche e casse di risparmio
-
-2 Le società finanziarie che d’ora in poi soggiacciono alla presente legge devono
-
-notificarsi alla Commissione delle banche entro tre mesi a contare dall’entrata in
-vigore della legge.
-3 Le banche e le società finanziarie devono adeguarsi, nel biennio successivo all’en-
-
-trata in vigore della presente legge, alle prescrizioni dell’articolo 3 capoverso 2 lettere a, c e d e a quelle dell’articolo 3bis capoverso 1 lettera c177, altrimenti l’autorizzazione può essere revocata.
-4 Per tener conto del carattere particolare delle società finanziarie e delle casse di
-
-credito a termine differito, il Consiglio federale è autorizzato a emanare prescrizioni
-speciali.
-
-Disposizioni finali della modifica del 18 marzo 1994178
-1 Le persone fisiche o giuridiche che, al momento dell’entrata in vigore della modi-
-
-ficazione del 18 marzo 1994 della presente legge, detengono depositi del pubblico
-illegittimi ai sensi dell’articolo 1 capoverso 2, devono rimborsarli entro due anni
-dall’entrata in vigore della modificazione. La Commissione delle banche può, se
-sussistono circostanze particolari, prolungare o abbreviare il termine nei singoli casi.
 2 Le società finanziarie di carattere bancario che, prima dell’entrata in vigore della
 
 presente modificazione e con l’autorizzazione della Commissione delle banche, si
@@ -2228,7 +2255,7 @@ no soddisfare le disposizioni dell’articolo 3 capoverso 2 lettere cbis e d e d
 4 capoverso 2bis.
 4 Entro tre anni dall’entrata in vigore della presente modificazione, i Cantoni devono
 
-garantire l’osservanza delle disposizioni dell’articolo 3a179 capoverso 1 e
+garantire l’osservanza delle disposizioni dell’articolo 3a181 capoverso 1 e
 dell’articolo 18 capoverso 1. Ove la vigilanza ai sensi dell’articolo 3a capoverso 2
 fosse trasferita alla Commissione delle banche prima dello spirare di questo termine,
 la condizione posta dall’articolo 18 capoverso 1 deve essere soddisfatta al momento
@@ -2241,27 +2268,13 @@ presente modificazione.
 6 Le banche sono tenute a procedere al primo annuncio annuale ai sensi dell’articolo
 
 3 capoverso 6 al più tardi entro un anno dall’entrata in vigore della presente modificazione.
-177
-178
-179
-
-34
-
-Questa disp. è abrogata.
-RU 1995 246; FF 1993 I 609
-Oggi, questo art. ha un nuovo testo.
-
-L sulle banche
-
-952.0
-
 7 Entro tre mesi dall’entrata in vigore della presente modificazione, le banche orga-
 
 nizzate secondo il diritto svizzero devono annunciare alla Commissione delle banche
 tutte le filiali, succursali, agenzie ed uffici di rappresentanza che hanno istituito
 all’estero.
 
-Disposizioni finali della modifica del 22 aprile 1999180
+Disposizioni finali della modifica del 22 aprile 1999182
 1 Le banche cantonali già sottoposte integralmente alla vigilanza della Commissione
 
 delle banche al momento dell’entrata in vigore della presente legge sono considerate
@@ -2275,7 +2288,19 @@ l’assenso del Cantone.
 assimilata alla partecipazione del Cantone secondo l’articolo 3a purché questi non
 riduca la sua partecipazione.
 
-Disposizioni finali della modifica del 3 ottobre 2003181
+181
+182
+
+Oggi, questo art. ha un nuovo testo.
+RU 1999 2405; FF 1998 3007
+
+35
+
+952.0
+
+Banche e casse di risparmio
+
+Disposizioni finali della modifica del 3 ottobre 2003183
 1 Entro un anno dall’entrata in vigore della presente modifica, l’autodisciplina deve
 
 essere presentata alla Commissione delle banche per approvazione.
@@ -2284,7 +2309,7 @@ essere presentata alla Commissione delle banche per approvazione.
 trata in vigore della presente modifica, per la liquidazione così come per la moratoria
 per le banche o la moratoria concordataria è determinante il diritto anteriore.
 
-Disposizioni finali della modifica del 17 dicembre 2004182
+Disposizioni finali della modifica del 17 dicembre 2004184
 1 Chiunque gestisce effettivamente a partire dalla Svizzera un gruppo finanziario o
 
 un conglomerato finanziario senza gestire una banca in Svizzera deve annunciarsi
@@ -2297,32 +2322,22 @@ nuove prescrizioni entro due anni dall’entrata in vigore della presente modifi
 
 motivata.
 
-180
-181
-182
-
-RU 1999 2405; FF 1998 3007
-RU 2004 2767; FF 2002 7175
-RU 2005 5269; FF 2003 3233
-
-35
-
-952.0
-
-Banche e casse di risparmio
-
-Disposizione transitoria della modifica del 30 settembre 2011183
+Disposizione transitoria della modifica del 30 settembre 2011185
 La prima adozione delle norme di cui all’articolo 10 capoverso 4 dev’essere sottoposta per approvazione all’Assemblea federale.
 
-Disposizione transitoria della modifica del 22 marzo 2013184
+Disposizione transitoria della modifica del 22 marzo 2013186
 Per gli averi che al momento dell’entrata in vigore della modifica del 22 marzo 2013
 non sono rivendicati da oltre 50 anni, il termine per la pubblicazione è di cinque
 anni.
 
 183
 184
+185
+186
 
 36
 
+RU 2004 2767; FF 2002 7175
+RU 2005 5269; FF 2003 3233
 RU 2012 811; FF 2011 4211
 RU 2014 1267; FF 2010 6629

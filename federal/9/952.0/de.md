@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/51/117_121_129"
 title: "Bundesgesetz vom 8. November 1934 über die Banken und Sparkassen (Bankengesetz, BankG)"
 short: "BankG"
 lang: "de"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20150101/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20150101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-51-117_121_129-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 952.0
 
 (Bankengesetz, BankG)1
-vom 8. November 1934 (Stand am 1. Januar 2015)
+vom 8. November 1934 (Stand am 1. Juli 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 34ter, 64 und 64bis der Bundesverfassung2,
@@ -48,7 +48,9 @@ ihrer Kunden verwalten und keinen Bankbetrieb führen.
 4 Der Ausdruck «Bank» oder «Bankier», allein oder in Wortverbindungen, darf in
 
 der Firma, in der Bezeichnung des Geschäftszweckes und in der Geschäftsreklame
-nur für Institute verwendet werden, die eine Bewilligung der Eidgenössischen FiAS 51 117 und BS 10 337
+nur für Institute verwendet werden, die eine Bewilligung der Eidgenössischen Fi-
+
+AS 51 117 und BS 10 337
 1
 Fassung des Titels gemäss Ziff. I des BG vom 22. April 1999, in Kraft seit 1. Okt. 1999
 (AS 1999 2405; BBl 1998 3847).
@@ -2018,8 +2020,11 @@ wahrgenommen hat;
 
 b.
 
-zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht.
+zu einer solchen Verletzung des Berufsgeheimnisses zu verleiten sucht;
 
+c.160 ein ihm nach Buchstabe a offenbartes Geheimnis weiteren Personen offenbart oder für sich oder einen anderen ausnützt.
+1bis Mit Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe wird bestraft, wer sich oder
+einem anderen durch eine Handlung nach Absatz 1 Buchstabe a oder c einen Vermögensvorteil verschafft.161
 2 Wer fahrlässig handelt, wird mit Busse bis zu 250 000 Franken bestraft.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
@@ -2032,17 +2037,20 @@ oder dienstlichen Verhältnisses oder der Berufsausübung strafbar.
 Zeugnispflicht und über die Auskunftspflicht gegenüber einer Behörde.
 6 Verfolgung und Beurteilung der Handlungen nach dieser Bestimmung obliegen
 
-den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches160 kommen
+den Kantonen. Die allgemeinen Bestimmungen des Strafgesetzbuches162 kommen
 zur Anwendung.
-Art. 48161
 
 159
 
 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-160 SR 311.0
-161 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
+160 Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit
+der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
+161 Eingefügt durch Ziff. I 2 des BG vom 12. Dez. 2014 über die Ausweitung der Strafbarkeit
+der Verletzung des Berufsgeheimnisses, in Kraft seit 1. Juli 2015 (AS 2015 1535;
+BBl 2014 6231 6241).
+162 SR 311.0
 
 31
 
@@ -2050,7 +2058,8 @@ mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
 Banken und Sparkassen
 
-Art. 49162
+Art. 48163
+Art. 49164
 1 Mit Busse bis zu 500 000 Franken wird bestraft, wer vorsätzlich:
 
 a.
@@ -2072,29 +2081,23 @@ die gesetzlich erforderliche Bewilligung zu verfügen.
 3 Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurtei-
 
 lung beträgt die Busse mindestens 10 000 Franken.
-Art. 50163
-Art 50bis 164
-Art. 51165
-Art. 51bis 166
+Art. 50165
+Art 50bis 166
+Art. 51167
+Art. 51bis 168
 
-Fünfzehnter Abschnitt: Übergangs- und Schlussbestimmungen
-Art. 52167
-Der Bundesrat hat spätestens 3 Jahre nach Inkrafttreten des fünften und sechsten
-Abschnitts der Änderung vom 30. September 2011 und danach jeweils innert
-2 Jahren die Bestimmungen im Hinblick auf die Vergleichbarkeit und den Grad der
-Umsetzung der entsprechenden internationalen Standards im Ausland zu prüfen. Er
-
-162
 163
 164
-
 165
 166
 
 167
+168
 
 32
 
+Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
+mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 Fassung gemäss Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
@@ -2107,49 +2110,47 @@ mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 Eingefügt durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
 Aufgehoben durch Anhang Ziff. 15 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
 mit Wirkung seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
-Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
 
 Bankengesetz
 
 952.0
 
+Fünfzehnter Abschnitt: Übergangs- und Schlussbestimmungen
+Art. 52169
+Der Bundesrat hat spätestens 3 Jahre nach Inkrafttreten des fünften und sechsten
+Abschnitts der Änderung vom 30. September 2011 und danach jeweils innert
+2 Jahren die Bestimmungen im Hinblick auf die Vergleichbarkeit und den Grad der
+Umsetzung der entsprechenden internationalen Standards im Ausland zu prüfen. Er
 erstattet der Bundesversammlung jeweils darüber Bericht und zeigt den allfälligen
 Anpassungsbedarf auf Gesetzes- und Verordnungsstufe auf.
 Art. 53
 1 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
 
-a.168 die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der
+a.170 die kantonalen Bestimmungen über Banken; vorbehalten bleiben die Bestimmungen über Kantonalbanken, die Bestimmungen über den gewerbsmässigen Wertpapierhandel sowie die Bestimmungen über die Überwachung der
 Einhaltung kantonalrechtlicher Vorschriften gegen Missbräuche im Zinswesen;
 b.
 
-Artikel 57 des Schlusstitels zum Zivilgesetzbuch169.
+Artikel 57 des Schlusstitels zum Zivilgesetzbuch171.
 
 2 Bisherige kantonale Bestimmungen über ein gesetzliches Pfandrecht zugunsten
 
 von Spareinlagen, die nicht innert drei Jahren nach Inkrafttreten dieses Gesetzes
 durch neue Vorschriften gemäss den Artikeln 15 und 16 ersetzt sind, fallen dahin.
-Art. 54170
-Art. 55171
+Art. 54172
+Art. 55173
 Art. 56
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes und erlässt
 die zum Vollzug nötigen Vorschriften.
-Datum des Inkrafttretens: 1. März 1935172
+Datum des Inkrafttretens: 1. März 1935174
 
-Schlussbestimmungen der Änderung vom 11. März 1971173
-1 Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes174 gegründet
-worden sind, brauchen keine neue Bewilligung zum Geschäftsbetrieb einzuholen.
-2 Finanzgesellschaften, die neu dem Gesetz unterstehen, haben sich innert drei
-Monaten seit dessen Inkrafttreten175 bei der Bankenkommission zu melden.
-
-168
 169
 170
 171
 172
 173
 174
-175
 
+Fassung gemäss Ziff. I des BG vom 30. Sept. 2011 (Stärkung der Stabilität im Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
 Fassung gemäss Anhang Ziff. 17 des BG vom 16. Dez. 1994, in Kraft seit 1. Jan. 1997
 (AS 1995 1227; BBl 1991 III 1).
 SR 210
@@ -2157,11 +2158,6 @@ Aufgehoben durch Anhang Ziff. 17 des BG vom 16. Dez. 1994 (AS 1995 1227;
 BBl 1991 III 1).
 Aufgehoben durch Ziff. I des BG vom 11. März 1971 (AS 1971 808; BBl 1970 I 1144).
 BRB vom 26. Febr. 1935
-AS 1971 808; BBl 1970 I 1144
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
 
 33
 
@@ -2169,16 +2165,21 @@ AS 1971 824 Art. 1).
 
 Banken und Sparkassen
 
+Schlussbestimmungen der Änderung vom 11. März 1971175
+1 Banken und Finanzgesellschaften, die vor Inkrafttreten des Gesetzes176 gegründet
+worden sind, brauchen keine neue Bewilligung zum Geschäftsbetrieb einzuholen.
+2 Finanzgesellschaften, die neu dem Gesetz unterstehen, haben sich innert drei
+Monaten seit dessen Inkrafttreten177 bei der Bankenkommission zu melden.
 3 Banken und Finanzgesellschaften haben sich innert zwei Jahren seit Inkrafttreten
 
-des Gesetzes176 den Vorschriften von Artikel 3 Absatz 2 Buchstaben a, c und d
-sowie von Artikel 3bis Absatz 1 Buchstabe c177 anzupassen. Erfolgt die Anpassung
+des Gesetzes178 den Vorschriften von Artikel 3 Absatz 2 Buchstaben a, c und d
+sowie von Artikel 3bis Absatz 1 Buchstabe c179 anzupassen. Erfolgt die Anpassung
 nicht fristgemäss, kann die Bewilligung entzogen werden.
 4 Um den Besonderheiten von Finanzgesellschaften und Kreditkassen mit Wartezeit
 
 Rechnung zu tragen, wird der Bundesrat ermächtigt, Sondervorschriften zu erlassen.
 
-Schlussbestimmungen der Änderung vom 18. März 1994178
+Schlussbestimmungen der Änderung vom 18. März 1994180
 1 Natürliche
 
 und juristische Personen, die bei Inkrafttreten der Änderung vom
@@ -2195,11 +2196,37 @@ schriften nach den Artikeln 3 Absatz 2 Buchstaben cbis und d sowie 4 Absatz 2bis
 erfüllen.
 4 Die Kantone haben innert drei Jahren nach Inkrafttreten dieser Änderung die Ein-
 
-haltung der Vorschriften der Artikel 3a179 Absatz 1 und 18 Absatz 1 sicherzustellen.
+haltung der Vorschriften der Artikel 3a181 Absatz 1 und 18 Absatz 1 sicherzustellen.
 Wird die Aufsicht gemäss Artikel 3a Absatz 2 vor Ablauf dieser Frist der Bankenkommission übertragen, so muss die Vorschrift nach Artikel 18 Absatz 1 bereits bei
 der Übertragung eingehalten werden.
 5 Jede natürliche oder juristische Person, welche bei Inkrafttreten dieser Änderung
 an einer Bank eine qualifizierte Beteiligung nach Artikel 3 Absatz 2 Buchstabe cbis
+
+175
+176
+177
+178
+179
+180
+181
+
+34
+
+AS 1971 808; BBl 1970 I 1144
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
+AS 1971 824 Art. 1).
+Diese Bestimmung ist aufgehoben.
+AS 1995 246; BBl 1993 I 805
+Diese Bestimmung hat heute eine neue Fassung.
+
+Bankengesetz
+
+952.0
+
 hält, hat diese der Bankenkommission spätestens ein Jahr nach Inkrafttreten dieser
 Änderung zu melden.
 6 Die Banken haben der Bankenkommission die erste jährliche Meldung nach Arti-
@@ -2210,21 +2237,7 @@ kel 3 Absatz 6 spätestens ein Jahr nach Inkrafttreten dieser Änderung zu ersta
 innert drei Monaten nach Inkrafttreten dieser Änderung alle im Ausland errichteten
 Tochtergesellschaften, Zweigniederlassungen, Agenturen und Vertretungen zu melden.
 
-176
-
-Das Gesetz ist am 1. Juli 1971 in Kraft getreten (Art. 1 des BRB vom 24. Juni 1971 –
-AS 1971 824 Art. 1).
-177 Diese Bestimmung ist aufgehoben.
-178 AS 1995 246; BBl 1993 I 805
-179 Diese Bestimmung hat heute eine neue Fassung.
-
-34
-
-Bankengesetz
-
-952.0
-
-Schlussbestimmungen der Änderung vom 22. April 1999180
+Schlussbestimmungen der Änderung vom 22. April 1999182
 1 Bei den Kantonalbanken, die im Zeitpunkt des Inkrafttretens dieses Gesetzes der
 
 vollständigen Aufsicht der Bankenkommission unterstellt sind, gilt die Bewilligung
@@ -2238,7 +2251,7 @@ werden sowie sichergestellt bleibt, dass wichtige Beschlüsse nicht ohne die Zus
 
 den der Beteiligung des Kantons nach Artikel 3a gleichgestellt, sofern die bestehende Kapitalbeteiligung durch den Kanton nicht reduziert wird.
 
-Schlussbestimmungen der Änderung vom 3. Oktober 2003181
+Schlussbestimmungen der Änderung vom 3. Oktober 2003183
 1 Die Selbstregulierung ist innert eines Jahres nach Inkrafttreten dieser Änderung der
 
 Bankenkommission zur Genehmigung einzureichen.
@@ -2247,7 +2260,7 @@ Bankenkommission zur Genehmigung einzureichen.
 einer Bank, so ist für die Liquidation sowie eine Banken- oder Nachlassstundung das
 bisherige Recht massgebend.
 
-Schlussbestimmungen der Änderung vom 17. Dezember 2004182
+Schlussbestimmungen der Änderung vom 17. Dezember 2004184
 1 Wer von der Schweiz aus tatsächlich eine Finanzgruppe oder ein Finanzkonglome-
 
 rat leitet, ohne in der Schweiz eine Bank zu führen, hat sich innert drei Monaten
@@ -2255,24 +2268,14 @@ nach Inkrafttreten dieser Änderung bei der Bankenkommission zu melden.
 2 Bestehende Finanzgruppen und Finanzkonglomerate haben sich innert zwei Jahren
 
 nach Inkrafttreten dieser Änderung den neuen Vorschriften anzupassen.
-3 Die
 
-Bankenkommission kann diese Fristen auf rechtzeitiges und begründetes
-Gesuch hin verlängern.
-
-Übergangsbestimmung zur Änderung vom 30. September 2011183
-Die erstmalige Verabschiedung der Regelungen nach Artikel 10 Absatz 4 ist der
-Bundesversammlung zur Genehmigung zu unterbreiten.
-
-180
-181
 182
 183
+184
 
 AS 1999 2405; BBl 1998 3847
 AS 2004 2767; BBl 2002 8060
 AS 2005 5269; BBl 2003 3789
-AS 2012 811; BBl 2011 4717
 
 35
 
@@ -2280,12 +2283,23 @@ AS 2012 811; BBl 2011 4717
 
 Banken und Sparkassen
 
-Übergangsbestimmung zur Änderung vom 22. März 2013184
+3 Die
+
+Bankenkommission kann diese Fristen auf rechtzeitiges und begründetes
+Gesuch hin verlängern.
+
+Übergangsbestimmung zur Änderung vom 30. September 2011185
+Die erstmalige Verabschiedung der Regelungen nach Artikel 10 Absatz 4 ist der
+Bundesversammlung zur Genehmigung zu unterbreiten.
+
+Übergangsbestimmung zur Änderung vom 22. März 2013186
 Für Vermögenswerte, die bei Inkrafttreten der Änderung vom 22. März 2013 seit
 über 50 Jahren nachrichtenlos sind, läuft eine Publikationsfrist von 5 Jahren.
 
-184
+185
+186
 
 36
 
+AS 2012 811; BBl 2011 4717
 AS 2014 1267; BBl 2010 7495
