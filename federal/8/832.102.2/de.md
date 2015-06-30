@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/828"
 title: "Verordnung des EDI vom 13. November 2012 über den Datenaustausch für die Prämienverbilligung (VDPV-EDI)"
 short: "VDPV-EDI"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20140101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20140101-de-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/828/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-828-20150701-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung des EDI
 über den Datenaustausch für die Prämienverbilligung
 (VDPV-EDI)
-vom 13. November 2012 (Stand am 1. Januar 2014)
+vom 13. November 2012 (Stand am 1. Juli 2015)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 106c Absatz 2 und 106d Absatz 2 der Verordnung
@@ -26,6 +26,7 @@ Mitgliedstaat der Europäischen Gemeinschaft, in Island oder Norwegen wohnen
 und Artikel 54a Absatz 6 der Verordnung vom 15. Januar 19713 über
 die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
 verordnet:
+
 Art. 1
 
 Gegenstand
@@ -116,14 +117,12 @@ Art. 6
 
 Standard für den Datenaustausch
 
-1 Die
+1 Die Verbundsteilnehmerinnen müssen für die Meldeprozesse nach Artikel 5 Ab-
 
-Verbundsteilnehmerinnen müssen für die Meldeprozesse nach Artikel 5
-Absatz 1 die Struktur und Semantik der zu meldenden Daten (Meldeformat), die
-Aktionen, Reaktionen und Optionen der am Verbund Beteiligten (Verhalten) sowie
-die Grundlagen zur technischen Einbindung in den Verbund (Meldungsübermittlung) gemäss dem «Konzept Datenaustausch Prämienverbilligung», Version 2.2
-vom 15. Juli 20138, (PV-Standard) einhalten.9
-
+satz 1 die Struktur und Semantik der zu meldenden Daten (Meldeformat), die Aktionen, Reaktionen und Optionen der am Verbund Beteiligten (Verhalten) sowie die
+Grundlagen zur technischen Einbindung in den Verbund (Meldungsübermittlung)
+gemäss dem «Konzept Datenaustausch Prämienverbilligung», Version 2.3 vom
+31. Juli 20148 (PV-Standard) einhalten.9
 2 Ziffer 3.2.4 des PV-Standards ist nicht anwendbar, es sei denn das kantonale Recht
 
 sieht eine zeitliche Beschränkung im Sinne dieser Ziffer vor.
@@ -133,9 +132,9 @@ sieht eine zeitliche Beschränkung im Sinne dieser Ziffer vor.
 
 2
 
-Das Dokument ist einsehbar unter www.bag.admin.ch/vdpv
-Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2013, in Kraft seit 1. Jan. 2014
-(AS 2013 4525).
+Das Dokument ist einsehbar unter www.bag.admin.ch/vdpv/.
+Fassung gemäss Ziff. I der V des EDI vom 19. Mai 2015, in Kraft seit 1. Juli 2015
+(AS 2015 1661).
 
 Datenaustausch für die Prämienverbilligung. V des EDI
 
@@ -145,9 +144,9 @@ Art. 7
 
 Zu meldende Daten
 
-1 Die Verbundsteilnehmerinnen melden die nach dem PV-Standard für die Melde-
+1 Die Verbundsteilnehmerinnen melden die nach dem PV-Standard für die Mel-
 
-prozesse nach Artikel 5 Absatz 1 notwendigen Daten.
+deprozesse nach Artikel 5 Absatz 1 notwendigen Daten.
 2 Sie dürfen Zusatzdaten im Sinne von Ziffer 3.2.15 des PV-Standards melden, wenn
 
 das kantonale Recht dies vorsieht.
