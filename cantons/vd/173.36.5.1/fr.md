@@ -1,260 +1,242 @@
 ---
 jurisdiction: "VD"
 number: "173.36.5.1"
-title: "TARIF des frais judiciaires en matière de droit administratif et public"
+title: "TARIF des frais judiciaires et des dépens en matière administrative"
 lang: "fr"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/135294/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/135297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24197"
 format: "pdf"
 ---
 
-Adopté le 11.12.2007, entrée en vigueur le 01.01.2008 - Etat au 01.04.2009 (en vigueur)
+Entrée en vigueur dès le 01.07.2015 jusqu'au 30.04.2019 (Actuelle)
 
 TARIF
-des frais judiciaires en matière de droit administratif et public
-(TFJAP)
-
 173.36.5.1
-
-du 11 décembre 2007
-
+des frais judiciaires et des dépens en matière
+administrative
+(TFJDA)
+du 28 avril 2015
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
+vu l'article 8, alinéa 4 de la loi du 12 décembre 1979 d'organisation judiciaire[A]
+vu l'article 46, alinéa 3 de la loi du 28 octobre 2008 sur la procédure
+administrative[B]
 
-vu l'article 8, alinéa 4 de la loi du 12 décembre 1979 d’organisation judiciaire A
-vu l'article 38, alinéa 1 de la loi du 18 décembre 1989 sur la juridiction et la procédure administratives B
 arrête
+[A] Loi du 12.12.1979 d'organisation judiciaire (BLV 173.01)
 
+[B] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
+Chapitre I
 Art. 1
-Principes et définitions
-1
-L'instruction et le jugement des recours en matière de droit administratif et public donnent lieu à la perception d'un
-émolument de 100 à 10 000 francs et au recouvrement des frais qu'ils ont occasionnés.
-2
-L'émolument couvre les opérations accomplies par le tribunal.
-3
-Les frais (ou débours) consistent dans les montants versés par celui-ci à des tiers pour l'accomplissement de certaines
-opérations.
-4
-Le montant de l'émolument et des frais est fixé par l'arrêt ou par la décision du juge instructeur mettant fin à la procédure.
+
+Frais judiciaires
+Principes
+
+1 L'instruction et le jugement des causes en matière administrative (art. 92 ss, 106 ss,
+
+110 ss et 113 ss LPA-VD[B] ) donnent lieu à la perception d'un émolument et au
+recouvrement des frais qu'ils ont occasionnés, sous réserve des cas où le droit fédéral
+ou le droit cantonal prévoient la gratuité de la procédure.
+2 L'émolument couvre les opérations accomplies par le tribunal.
+3 Les frais consistent dans les montants versés par le tribunal à des tiers pour
+
+l'accomplissement de certaines opérations.
+
+4 Le montant de l'émolument et des frais est fixé par l'arrêt, par le jugement ou par la
+
+décision du juge instructeur mettant fin à la procédure.
+
+[B] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+
 Art. 2
 
-Emolument ordinaire
-a) affaires fiscales
+Emolument
+a) Affaires fiscales
+
+1 L'émolument pour les affaires fiscales (FI) est fixé en fonction de la valeur litigieuse,
+
+selon le barème suivant :
 
 1
 
-L'émolument ordinaire pour les affaires fiscales (FI) est fixé en fonction de la valeur litigieuse, selon le barème suivant :
-jusqu'à 5'000 francs
-500 francs
-de 5'000 à 30'000 francs
-de 500 à 2'000 francs
-de 30'000 à 50'000 francs
-de 2'000 à 3'000 francs
-de 50'000 à 100'000 francs
-de 3'000 à 5'000 francs
-au-dessus de 100'000 francs
-de 5'000 à 10'000 francs
+jusqu'à 10'000 francs
+
+de 200 à 1'000 francs
+
+de 10'001 à 100'000 francs de 1'000 à 5'000 francs
+de 100'001 à 500'000 francs de 5'000 à 10'000 francs
+au-dessus de 500'000 francs de 10'000 à 20'000 francs
+
 Art. 3
 
-b) estimations fiscales
+b) Marchés publics
 
-1
+1 L'émolument pour les affaires de marchés publics (MPU) est fixé en fonction de la
 
-L'émolument ordinaire pour les affaires d'estimation fiscale (EF) est fixé en fonction de la valeur d'estimation arrêtée par
-la décision contestée, selon le barème suivant :
-jusqu'à 100'000 francs
-800 francs
-de 100'000 à 500'000 francs
-de 800 à 1'000 francs
-de 500'000 à 1'000'000 de francs
-de 1'000 à 1'500 francs
-de 1'000'000 à 5'000'000 de francs
+valeur du marché, selon le barème suivant :
+jusqu'à 250'000 francs
+
 de 1'500 à 2'500 francs
-de 5'000'000 à 10'000'000 de francs
+
+de 250'001 à 500'000 francs
+
 de 2'500 à 5'000 francs
-au-dessus de 10'000'000 de francs
+
+de 500'001 à 1'000'000 francs
+
 de 5'000 à 10'000 francs
+
+de 1'000'001 à 10'000'000 francs de 10'000 à 15'000 francs
+de 10'000'001 à 30'000'000 francs de 15'000 à 20'000 francs
+au-dessus de 30'000'000 francs
+
+de 20'000 à 30'000 francs
+
+2 Lorsque la valeur du marché n'est pas déterminante, l'émolument est compris
+
+entre 1'500 et 15'000 francs.
+
 Art. 4
-1
 
-c) autres affaires 2
+c) Autres affaires
 
-Dans les autres affaires, l'émolument ordinaire est fixé comme suit :
-- aménagement et constructions (AC)
-2'500 francs
-- circulation routière (CR)
-600 francs
-- affaires foncières et agricoles (FO)
-2'000 francs
-- améliorations foncières (AF)
-2'500 francs
-- police des étrangers (PE)
-500 francs
-- bourses d'études (BO)
-100 francs
-- recours incident (RE)
-500 francs
+1 Dans les autres affaires, l'émolument est fixé en fonction de l'importance et de la
+
+difficulté de la cause. Il est compris entre 100 et 10'000 francs.
+
+2 Pour les affaires en matière d'assurance-invalidité, l'émolument est compris
+
+entre 200 et 1'000 francs (art. 69, al. 1bis LAI[C] ).
+
+3 La procédure dans les affaires de prestations sociales (PS) et de subsides pour le
+
+paiement des primes d'assurance-maladie obligatoire est gratuite, sous réserve des
+recours téméraires.
+4 La procédure en matière de contentieux communal de la fonction publique est gratuite,
+
+lorsque la valeur litigieuse ne dépasse pas 30'000 francs. Au-delà de cette limite, un
+émolument est fixé conformément à l'alinéa 1 de cette disposition.
+
+5 Dans les procédures de modération d'honoraires, l'émolument est régi par le tarif des
+
+frais judiciaires en matière civile[D] .
+
 2
-La procédure dans les affaires de prestations sociales (PS) est gratuite, sous réserve des recours téméraires et des causes
-relevant de la loi sur la protection de la jeunesse et de la loi sur l'enseignement spécialisé.
-3
-Pour les affaires générales (GE), l'émolument est fixé de cas en cas, en fonction de l'importance et de la difficulté de la
-cause.
-4
-Pour les recours contre la décision de modération d'une note d'honoraires d'avocat, l'émolument est régi par le tarif des
-frais judiciaires en matière civile A.
 
-173.36.5.1
+[C] Loi fédérale du 19.06.1959 sur l'assurance-invalidité (RS 831.20)
 
-T. frais judiciaires droit administratif et public
+[D] Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
 
 Art. 5
+
 Majoration de l'émolument
-1
-L'émolument ordinaire peut être augmenté en fonction d'opérations nombreuses ou complexes, de l'importance de la
-cause, notamment sur le plan économique, et des difficultés particulières qu'elle comporte pour l'établissement des faits ou
-l'application du droit.
+
+1 L'émolument peut dépasser les montants maximaux visés aux articles 2 à 4, si des
+
+motifs particuliers le justifient, notamment une procédure d'une ampleur ou d'une
+complexité spéciales.
+
 Art. 6
+
 Réduction de l'émolument
-1
-L'émolument ordinaire peut être réduit dans les causes liquidées avant jugement, ainsi que dans les affaires
-particulièrement simples ou encore si l'équité l'exige.
+
+1 L'émolument peut être réduit dans les causes liquidées avant jugement, ainsi que dans
+
+les affaires particulièrement simples ou encore si l'équité l'exige.
+
 Art. 7
-Dépôt de garantie 1
-1
-En règle générale, le montant que le recourant est invité à déposer pour garantir le paiement de l'émolument et des frais
-(art. 47, al. 2 LPA-VD A) correspond au minimum à l'émolument ordinaire.
-Art. 8
+
 Frais
-1
-Les frais s'ajoutent à l'émolument. Ils comprennent notamment les honoraires d'expert, les indemnités de témoin et autres
-dépenses causées par l'administration des preuves.
-Art. 9
+
+1 Les frais s'ajoutent à l'émolument.
+2 Ils comprennent notamment les honoraires d'expert, les indemnités de témoin et
+
+autres dépenses causées par l'administration des preuves. Ils comprennent également,
+dans les litiges soumis au Tribunal arbitral des assurances, les honoraires d'arbitre.
+
+Art. 8
+
 Emoluments de chancellerie
-1
-Demeure réservée la perception d'émoluments de chancellerie, notamment pour la remise de copies ou d'attestations, la
-consultation de dossiers relatifs à une cause liquidée, la communication d'arrêts ou de renseignements, et les recherches
-dans les archives.
-Art. 10
+
+1 Demeure réservée la perception d'émoluments de chancellerie, notamment pour la
+
+remise de copies ou d'attestations, la consultation de dossiers relatifs à une cause
+liquidée, la communication d'arrêts ou de renseignements, et les recherches dans les
+archives.
+
+Art. 9
+
 Cour constitutionnelle
-1
-Les émoluments perçus par la Cour constitutionnelle font l'objet d'un règlement particulier.
+
+1 Les émoluments perçus par la Cour constitutionnelle font l'objet d'un règlement
+
+particulier[E] .
+
+[E] Tarif du 11.12.2007 des frais judiciaires perçus par la Cour constitutionnelle (
+
+BLV 173.32.5)
+
+Chapitre II
+Art. 10
+
+Dépens
+
+Principe et définition
+
+1 Les dépens alloués à la partie qui obtient gain de cause comprennent les frais d'avocat
+
+ou d'autres représentants professionnels et les autres frais indispensables occasionnés
+par le litige.
+
+3
+
 Art. 11
-Disposition finale
-1
-Le présent tarif abroge le règlement du 24 juin 1998 sur les émoluments et les frais perçus par le Tribunal administratif.
-2
-Il entre en vigueur le 1er janvier 2008.
 
-en vigueur
-Etat au 01.04.2009
+Frais d'avocat ou d'autres représentants professionnels
 
-Tableau des modifications ( TFJAP )
+1 Les frais d'avocat ou d'autres représentants professionnels comprennent une
 
-173.36.5.1
+participation aux honoraires et les débours indispensables.
 
-Tarif des frais judiciaires en matière de droit administratif et
-public (TFJAP)
-du 11.12.2007
+2 Les honoraires sont fixés d'après l'importance de la cause, ses difficultés et l'ampleur
 
-(RA/FAO 21.12.2007)
+du travail effectué. Ils sont compris entre 500 et 10'000 francs. Ils peuvent dépasser ce
+montant maximal, si des motifs particuliers le justifient, notamment une procédure
+d'une ampleur ou d'une complexité spéciales.
+3 Les honoraires sont fixés en chiffres ronds, incluant la taxe sur la valeur ajoutée.
 
-ev le 01.01.2008
+Chapitre III
+Art. 12
 
-(RA/FAO 21.12.2007)
+Dispositions finales
 
-Abrogé par Tarif du 28.04.2015 des frais judiciaires et des dépens en matière administrative (RSV 173.36.5.1)
+Abrogation du droit en vigueur
 
-173.36.5.1-01
+1 Les tarifs suivants sont abrogés :
 
-modif. en
-bloc le 02.12.2008
+1.
 
-(RA/FAO 16.12.2008)
+tarif du 11 décembre 2007 des frais judiciaires en matière de droit administratif
+et public ;
 
-ev le 01.01.2009
+2.
 
-(RA/FAO 16.12.2008)
-Actes liés
+tarif du 2 décembre 2008 des frais judiciaires et des dépens en matière de droit
+des assurances sociales.
 
-Art.
-7
+Art. 13
 
-Alinéa(s)
+Disposition transitoire
 
-173.36.5.1-02
+1 Le présent tarif s'applique à toutes les décisions en matière de frais et dépens rendues
 
-En vigueur le
+après son entrée en vigueur.
 
-Etat
-Modification
+Art. 14
 
-modif. en
-bloc le 10.03.2009
+Entrée en vigueur
 
-(RA/FAO 24.03.2009)
+1 Le présent tarif entre en vigueur le 1er juillet 2015.
 
-historique
-
-ev le 01.04.2009
-
-(RA/FAO 24.03.2009)
-Actes liés
-
-Art.
 4
-
-Alinéa(s)
-4
-
-173.36.5.1-99
-Art.
-
-En vigueur le
-
-Etat
-Introduction
-
-acte
-abrogé le 28.04.2015
-Alinéa(s)
-
-(RA/FAO 08.05.2015)
-
-En vigueur le
-
-historique
-
-ev le 01.07.2015
-
-Etat
-
-(RA/FAO 08.05.2015)
-
-173.36.5.1
-
-Tableau des commentaires (TFJAP)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Tarif des frais judiciaires en matière de droit administratif et public (TFJAP)
-du 11.12.2007
-
-Préambule
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
-Comm. B : Actuellement loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Tarif du 28.09.2010 des frais judiciaires civils (RSV 270.11.5)
-
-Art. 7
-
-lien vers article
-
-Comm. A : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
