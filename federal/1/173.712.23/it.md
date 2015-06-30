@@ -4,243 +4,167 @@ sr: "173.712.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/651"
 title: "Ordinanza dell'Assemblea federale del 1° ottobre 2010 concernente i rapporti di lavoro e la retribuzione del procuratore generale della Confederazione e dei sostituti procuratori generali"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/651/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-651-20110101-it-pdf-a.pdf"
-format: "pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/651/20150701/it/xml/fedlex-data-admin-ch-eli-cc-2010-651-20150701-it-xml-1.xml"
+format: "akn"
 ---
 
-Ordinanza dell’Assemblea federale
-concernente i rapporti di lavoro e la retribuzione
-del procuratore generale della Confederazione e
-dei sostituti procuratori generali
-
 173.712.23
 
-del 1° ottobre 2010 (Stato 1° gennaio 2011)
+Ordinanza dell’Assemblea federale<br>concernente i rapporti di lavoro e la retribuzione <br>del procuratore generale della Confederazione e <br>dei sostituti procuratori generali
+
+del 1° ottobre 2010 (Stato 1° luglio 2015) (Stato 1° luglio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 22 capoverso 1 della legge del 19 marzo 20101 sull’organizzazione
-delle autorità penali (LOAP);
-visto il rapporto della Commissione degli affari giuridici del Consiglio degli Stati
-del 20 maggio 20102;
-visto il parere del Consiglio federale del 4 giugno 20103,
+
+visto l’articolo 22 capoverso 1 della legge del 19 marzo 2010[^1] sull’organizzazione delle autorità penali (LOAP);<br>visto il rapporto della Commissione degli affari giuridici del Consiglio degli Stati del 20 maggio 2010[^2];<br>visto il parere del Consiglio federale del 4 giugno 2010[^3],
+
 decreta:
 
-Sezione 1: Oggetto
-Art. 1
-La presente ordinanza disciplina i rapporti di lavoro e la retribuzione del procuratore
-generale della Confederazione e dei sostituti procuratori generali della Confederazione.
+# Sezione 1: Oggetto
 
-Sezione 2: Costituzione e risoluzione del rapporto di lavoro
-Art. 2
+###### Art. 1
 
-Costituzione del rapporto di lavoro
+La presente ordinanza disciplina i rapporti di lavoro e la retribuzione del procuratore generale della Confederazione e dei sostituti procuratori generali della Confederazione.
 
-1 Il rapporto di lavoro sorge in forza della decisione di nomina dell’Assemblea
+# Sezione 2: Costituzione e risoluzione del rapporto di lavoro
 
-federale, fermo restando l’accordo dell’interessato.
-2 I dettagli del rapporto di lavoro (inizio, stipendio iniziale, previdenza professio-
+###### Art. 2 Costituzione del rapporto di lavoro
 
-nale) sono determinati dalla Commissione giudiziaria di regola prima dell’elezione e
-con riserva della stessa.
-Art. 3
+<sup>1</sup> Il rapporto di lavoro sorge in forza della decisione di nomina dell’Assemblea federale, fermo restando l’accordo dell’interessato.
 
-Giuramento e promessa solenne
+<sup>2</sup> I dettagli del rapporto di lavoro (inizio, stipendio iniziale, previdenza professionale) sono determinati dalla Commissione giudiziaria di regola prima dell’elezione e con riserva della stessa.
 
-1 Prima di entrare in carica, il procuratore generale e i sostituti procuratori generali
+###### Art. 3 Giuramento e promessa solenne
 
-giurano o promettono solennemente di adempiere coscienziosamente il loro dovere.
+<sup>1</sup> Prima di entrare in carica, il procuratore generale e i sostituti procuratori generali giurano o promettono solennemente di adempiere coscienziosamente il loro dovere.
 
-RU 2010 4545
-1
-RS 173.31
-2
-FF 2010 3601
-3
-FF 2010 3629
+<sup>2</sup> Prestano giuramento o promessa solenne dinanzi all’autorità di vigilanza sul Ministero pubblico della Confederazione (autorità di vigilanza).
 
-1
+###### Art. 4 Durata della carica
 
-173.712.23
+<sup>1</sup> La durata della carica è disciplinata dall’articolo 20 capoverso 3 LOAP.
 
-Autorità giudiziarie federali
+<sup>2</sup> Il procuratore generale e i sostituti procuratori generali che raggiungono l’età ordinaria di pensionamento secondo le disposizioni in materia di rapporti di lavoro del personale federale lasciano la carica alla fine dell’anno civile.
 
-2 Prestano giuramento o promessa solenne dinanzi all’autorità di vigilanza sul Mini-
+<sup>3</sup> I seggi divenuti vacanti sono riassegnati per il resto del periodo.
 
-stero pubblico della Confederazione (autorità di vigilanza).
-Art. 4
+###### Art. 5 Disdetta
 
-Durata della carica
+<sup>1</sup> Il procuratore generale e i sostituti procuratori generali possono disdire il rapporto di lavoro per la fine di ogni mese con un termine di disdetta di sei mesi.
 
-1 La durata della carica è disciplinata dall’articolo 20 capoverso 3 LOAP.
-2 Il procuratore generale e i sostituti procuratori generali che raggiungono l’età
+<sup>2</sup> In singoli casi, la Commissione giudiziaria può accordare un termine di disdetta più breve se nessun interesse essenziale vi si oppone.
 
-ordinaria di pensionamento secondo le disposizioni in materia di rapporti di lavoro
-del personale federale lasciano la carica alla fine dell’anno civile.
-3 I seggi divenuti vacanti sono riassegnati per il resto del periodo.
+# Sezione 3: Retribuzione
 
-Art. 5
+###### Art. 6 Stipendio
 
-Disdetta
+<sup>1</sup> Il procuratore generale della Confederazione è classificato nella classe di stipendio 36 e i sostituti procuratori generali nella classe di stipendio 33 secondo l’articolo 36 dell’ordinanza del 3 luglio 2001[^4] sul personale federale (OPers).
 
-1 Il procuratore generale e i sostituti procuratori generali possono disdire il rapporto
+<sup>2</sup> La Commissione giudiziaria determina lo stipendio iniziale. Al riguardo tiene conto dell’età, della formazione e dell’esperienza professionale e di vita del candidato, nonché della situazione sul mercato del lavoro.
 
-di lavoro per la fine di ogni mese con un termine di disdetta di sei mesi.
-2 In singoli casi, la Commissione giudiziaria può accordare un termine di disdetta
+<sup>3</sup> Lo stipendio aumenta il 1° gennaio di ogni anno del tre percento dell’importo massimo della classe di stipendio fino raggiungere tale importo massimo.
 
-più breve se nessun interesse essenziale vi si oppone.
+<sup>4</sup> Non sono versati premi di prestazione secondo l’articolo 49 OPers.
 
-Sezione 3: Retribuzione
-Art. 6
+###### Art. 7 Indennità di residenza, compensazione del rincaro, <br>assegno familiare, assegno per l’assistenza a congiunti
 
-Stipendio
+L’indennità di residenza, la compensazione del rincaro, l’assegno familiare e l’assegno per l’assistenza a congiunti sono disciplinati dalle disposizioni concernenti i rapporti di lavoro del personale federale.
 
-1 Il procuratore generale della Confederazione è classificato nella classe di stipendio
+# Sezione 4: Prestazioni sociali
 
-36 e i sostituti procuratori generali nella classe di stipendio 33 secondo l’articolo 36
-dell’ordinanza del 3 luglio 20014 sul personale federale (OPers).
-2 La
+###### Art. 8
 
-Commissione giudiziaria determina lo stipendio iniziale. Al riguardo tiene
-conto dell’età, della formazione e dell’esperienza professionale e di vita del candidato, nonché della situazione sul mercato del lavoro.
+<sup>1</sup> Le prestazioni che il datore di lavoro versa in caso d’impedimento al lavoro dovuto a malattia, infortunio, invalidità, servizio militare, servizio di protezione civile, servizio civile e maternità, nonché le prestazioni che il datore di lavoro versa ai superstiti in caso di decesso, sono disciplinate dalle disposizioni concernenti i rapporti di lavoro del personale federale.
 
-3 Lo stipendio aumenta il 1° gennaio di ogni anno del tre percento dell’importo
+<sup>2</sup> Il procuratore generale e i sostituti procuratori generali sono assicurati presso la cassa di previdenza della Confederazione PUBLICA contro le conseguenze economiche di vecchiaia, invalidità e morte.
 
-massimo della classe di stipendio fino raggiungere tale importo massimo.
-4 Non sono versati premi di prestazione secondo l’articolo 49 OPers.
+# Sezione 5: Grado di occupazione, vacanze e congedi
 
-Art. 7
+###### Art. 9 Grado di occupazione
 
-Indennità di residenza, compensazione del rincaro,
-assegno familiare, assegno per l’assistenza a congiunti
+Il procuratore generale e i sostituti procuratori generali esercitano la loro attività a tempo pieno.
 
-L’indennità di residenza, la compensazione del rincaro, l’assegno familiare e
-l’assegno per l’assistenza a congiunti sono disciplinati dalle disposizioni concernenti
-i rapporti di lavoro del personale federale.
+###### Art. 10 Vacanze
 
-4
+<sup>1</sup>
 
-2
+Ogni anno civile il procuratore generale e i sostituti procuratori generali hanno diritto a:
 
-RS 172.220.111.3
+- a. 5 settimane di vacanza fino all’anno civile in cui compiono il 49° anno d’età;
+- b. 6 settimane di vacanza a partire dall’anno civile in cui compiono il 50° anno d’età;
+- c. 7 settimane di vacanza a partire dall’anno civile in cui compiono il 60° anno d’età.
 
-Rapporti di lavoro e retribuzione del procuratore generale
-della Confederazione e dei sostituti procuratori generali
+<sup>2</sup> Di regola, le vacanze devono essere prese nel corso dell’anno civile in cui nasce il diritto. Se non è possibile, devono essere prese l’anno successivo.
 
-173.712.23
+###### Art. 11 Congedo
 
-Sezione 4: Prestazioni sociali
-Art. 8
-1 Le prestazioni che il datore di lavoro versa in caso d’impedimento al lavoro dovuto
+<sup>1</sup> Su richiesta, l’autorità di vigilanza può concedere un congedo al procuratore generale e ai sostituti procuratori generali.
 
-a malattia, infortunio, invalidità, servizio militare, servizio di protezione civile,
-servizio civile e maternità, nonché le prestazioni che il datore di lavoro versa ai
-superstiti in caso di decesso, sono disciplinate dalle disposizioni concernenti i rapporti di lavoro del personale federale.
-2 Il procuratore generale e i sostituti procuratori generali sono assicurati presso la
+<sup>2</sup> Nell’esame della richiesta, l’autorità di vigilanza tiene conto delle disposizioni concernenti il congedo del personale federale.
 
-cassa di previdenza della Confederazione PUBLICA contro le conseguenze economiche di vecchiaia, invalidità e morte.
+# Sezione 6: Rimborso delle spese
 
-Sezione 5: Grado di occupazione, vacanze e congedi
-Art. 9
+###### Art. 12
 
-Grado di occupazione
+<sup>1</sup> Al procuratore generale e ai sostituti procuratori generali sono rimborsate le spese supplementari sostenute nell’esercizio della loro funzione.
 
-Il procuratore generale e i sostituti procuratori generali esercitano la loro attività a
-tempo pieno.
-Art. 10
+<sup>2</sup>
 
-Vacanze
+Gli importi stabiliti dal Dipartimento federale delle finanze per il personale federale si applicano in analogia per:
 
-1 Ogni anno civile il procuratore generale e i sostituti procuratori generali hanno
+- a. pasti, alloggio e viaggi;
+- b. viaggi di servizio all’estero;
+- c. partecipazione a conferenze internazionali;
+- d. trasloco per motivi di servizio;
+- e. spese di rappresentanza.
 
-diritto a:
-a.
+# Sezione 7: Obblighi
 
-5 settimane di vacanza fino all’anno civile in cui compiono il 49° anno d’età;
+###### Art. 13 Domicilio
 
-b.
+Il procuratore generale e i sostituti procuratori generali devono avere domicilio in Svizzera.
 
-6 settimane di vacanza a partire dall’anno civile in cui compiono il 50° anno
-d’età;
+###### Art. 14 Segreto d’ufficio
 
-c.
+<sup>1</sup> Il procuratore generale e i sostituti procuratori generali sono tenuti a mantenere il segreto d’ufficio sui fatti di cui sono venuti a conoscenza nell’esercizio della loro funzione.
 
-7 settimane di vacanza a partire dall’anno civile in cui compiono il 60° anno
-d’età.
+<sup>2</sup> L’autorità di vigilanza è considerata autorità superiore competente per sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale[^5]).
 
-2 Di regola, le vacanze devono essere prese nel corso dell’anno civile in cui nasce il
+# Sezione 7a:[^6] Indennità in caso di risoluzione del rapporto di lavoro
 
-diritto. Se non è possibile, devono essere prese l’anno successivo.
-Art. 11
+###### Art. 14a
 
-Congedo
+<sup>1</sup> In caso di risoluzione del rapporto di lavoro, e se la situazione lo giustifica, l’autorità di vigilanza può versare al procuratore generale o ai sostituti procuratori generali un’indennità pari al massimo a uno stipendio annuo. Tiene conto in particolare dell’età, della situazione personale e professionale, della durata dell’impiego e delle circostanze della risoluzione del rapporto di lavoro.
 
-1 Su richiesta, l’autorità di vigilanza può concedere un congedo al procuratore gene-
+<sup>2</sup> Il versamento dell’indennità necessita dell’approvazione della Delegazione delle finanze delle Camere federali.
 
-rale e ai sostituti procuratori generali.
-2 Nell’esame della richiesta, l’autorità di vigilanza tiene conto delle disposizioni
+<sup>3</sup>
 
-concernenti il congedo del personale federale.
+Il versamento di un’indennità è escluso se il procuratore generale o il sostituto procuratore generale:
 
-3
+- a. lascia la funzione poiché raggiunge l’età ordinaria di pensionamento;
+- b. è stato destituito o non è stato rieletto per aver violato gravemente i doveri d’ufficio; o
+- c. di propria iniziativa ha disdetto il rapporto di lavoro o non si candida alla rielezione.
 
-173.712.23
+<sup>4</sup> L’indennità è versata sotto forma di prestazione in capitale.
 
-Autorità giudiziarie federali
+<sup>5</sup>
 
-Sezione 6: Rimborso delle spese
-Art. 12
-1 Al procuratore generale e ai sostituti procuratori generali sono rimborsate le spese
+Il beneficiario deve restituire tutta o parte dell’indennità se:
 
-supplementari sostenute nell’esercizio della loro funzione.
-2 Gli importi stabiliti dal Dipartimento federale delle finanze per il personale fede-
+- a. inizia un nuovo rapporto di lavoro entro un anno dalla risoluzione del rapporto di lavoro; e
+- b. l’autorità di vigilanza ritiene opportuno chiederne la restituzione tenendo conto dell’ammontare dell’indennità, del numero di mesi trascorsi senza rapporto di lavoro e dell’importo del nuovo stipendio.
 
-rale si applicano in analogia per:
-a.
+# Sezione 8: Entrata in vigore
 
-pasti, alloggio e viaggi;
+###### Art. 15
 
-b.
-
-viaggi di servizio all’estero;
-
-c.
-
-partecipazione a conferenze internazionali;
-
-d.
-
-trasloco per motivi di servizio;
-
-e.
-
-spese di rappresentanza.
-
-Sezione 7: Obblighi
-Art. 13
-
-Domicilio
-
-Il procuratore generale e i sostituti procuratori generali devono avere domicilio in
-Svizzera.
-Art. 14
-
-Segreto d’ufficio
-
-1 Il procuratore generale e i sostituti procuratori generali sono tenuti a mantenere il
-
-segreto d’ufficio sui fatti di cui sono venuti a conoscenza nell’esercizio della loro
-funzione.
-2 L’autorità di vigilanza è considerata autorità superiore competente per sciogliere
-
-dal segreto d’ufficio (art. 320 n. 2 del Codice penale5).
-
-Sezione 8: Entrata in vigore
-Art. 15
 La presente ordinanza entra in vigore il 1° gennaio 2011.
 
-5
-
-4
-
-RS 311.0
+[^1]: RS 173.71
+[^2]: FF 2010 3601
+[^3]: FF 2010 3629
+[^4]: RS 172.220.111.3
+[^5]: RS 311.0
+[^6]: Introdotta dal n. I 2 dell’O dell’AF del 19 giu. 2015 concernente l’indennità in caso di risoluzione del rapporto di lavoro, in vigore dal 1° lug. 2015 e applicabile per la prima volta alle elezioni a partire dal 2015 (RU 2015 2057; FF 2015 1861 1885).
