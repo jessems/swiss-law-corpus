@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Ordonnance du DEFR du 22 septembre 1997 sur l'agriculture biologique"
 lang: "fr"
-version: "2015-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150101-fr-pdf-a.pdf"
+version: "2015-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150701-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’agriculture biologique
 
 910.181
 
-du 22 septembre 1997 (Etat le 1er janvier 2015)
+du 22 septembre 1997 (Etat le 1er juillet 2015)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
 vu les art. 11, al. 2, 12, al. 2, 13, al. 3bis, 15, al. 2, 16a, al. 1 et 2, 16h, 16k, al. 1,
@@ -2833,8 +2833,8 @@ www.argencert.com
 38
 
 Nouvelle teneur selon le ch. I al. 2 de l’O du DEFR du 23 oct. 2013 (RO 2013 3885).
-Mise à jour selon le ch. II al. 2 de l’O du DEFR du 29 oct. 2014, en vigueur depuis le
-1er janv. 2015 (RO 2014 3979).
+Mise à jour selon le ch. II al. 2 de l’O du DEFR du 29 oct. 2014 (RO 2014 3979) et le ch.
+I de l’O du DEFR du 20 mai 2015, en vigueur depuis le 1er juil. 2015 (RO 2015 1749).
 
 910.181
 
@@ -3384,7 +3384,7 @@ b.
 d’un pays reconnu conformément à la présente annexe.
 
 3. Prescriptions de production:
-National Standard for organically grown plants and their products
+Law for the Regulation of Organic Produce, 5765-2005, and its relevant Regulations.
 4. Autorité compétente:
 Plant Protection and Inspection Services (PPIS), www.ppis.moag.gov.il
 5. Organismes de certification:
@@ -3392,7 +3392,7 @@ Numéro de code
 
 Nom
 
-Adresse Internet
+Adresse internet
 
 IL-ORG-001
 IL-ORG-002
@@ -3403,18 +3403,17 @@ Certification
 IQC Institute of Quality & Control
 Plant Protection and Inspection Services
 (PPIS)
-LAB-PATH Ltd.
 
 www.skal.co.il
 www.agrior.co.il
 
 IL-ORG-003
 IL-ORG-004
-IL-ORG-005
 
 www.iqc.co.il
 www.ppis.moag.gov.il
-www.lab-path.co.il
+
+6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
 
 45
 
@@ -3422,7 +3421,6 @@ www.lab-path.co.il
 
 Promotion de l’agriculture en général
 
-6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
 7. Admission valable jusqu’au 31 décembre 2018.
 
 Japon
@@ -3479,13 +3477,6 @@ Labelling and Standards Division, Food Safety and Consumer Affairs Bureau,
 Ministry of Agriculture, Forestry and Fisheries, www.maff.go.jp/j/jas/index.html
 sowie Food and Agricultural Materials Inspection Center (FAMIC),
 www.famic.go.jp.
-
-46
-
-910.181
-
-Agriculture biologique. O du DEFR
-
 5. Organismes de certification:
 Numéro de code
 
@@ -3502,10 +3493,6 @@ NPO Kagoshima Organic Agriculture
 Association
 Center of Japan Organic Farmers Group
 Japan Organic & Natural Foods Association
-Ecocert Japan Ltd.
-Japan Certification Services, Inc.
-OCIA Japan
-Overseas Merchandise Inspection Co. Ltd.
 
 www.hyoyuken.org
 
@@ -3513,10 +3500,34 @@ JP-BIO-002
 JP-BIO-003
 JP-BIO-004
 JP-BIO-005
+
+46
+
+www.afasseq.com
+www.koaa.or.jp
+www.yu-ki.or.jp
+http://jona-japan.org/english/
+
+910.181
+
+Agriculture biologique. O du DEFR
+
+Numéro de code
+
+Nom
+
+Adresse Internet
+
 JP-BIO-006
 JP-BIO-007
 JP-BIO-008
 JP-BIO-009
+
+Ecocert Japan Ltd.
+Japan Certification Services, Inc.
+OCIA Japan
+Overseas Merchandise Inspection Co. Ltd.
+
 JP-BIO-010
 JP-BIO-011
 
@@ -3529,6 +3540,14 @@ Environmentally Friendly Rice Network
 Ooita Prefecture Organic Agricultural
 Research Center
 AINOU
+
+http://ecocert.co.jp
+www.pure-foods.co.jp
+www.ocia-jp.com
+www.omicnet.com/
+index.html.en
+www3.ocn.ne.jp/~yusuikyo
+www.axis-asac.net
 
 JP-BIO-015
 
@@ -3567,27 +3586,12 @@ JP-BIO-027
 JP-BIO-028
 JP-BIO-029
 JP-BIO-030
+JP-BIO-031
+JP-BIO-032
+JP-BIO-033
+JP-BIO-034
+JP-BIO-035
 
-Tokushima Organic Certified Association
-Association of Certified Organic Hokkaido
-NPO Kumamoto Organic Agriculture
-Association
-Hokkaido Organic Promoters Association
-Association of organic agriculture
-certification Kochi corporation NPO
-LIFE Co., Ltd.
-
-www.afasseq.com
-www.koaa.or.jp
-www.yu-ki.or.jp
-http://jona-japan.org/english/
-http://ecocert.co.jp
-www.pure-foods.co.jp
-www.ocia-jp.com
-www.omicnet.com/
-index.html.en
-www3.ocn.ne.jp/~yusuikyo
-www.axis-asac.net
 www.epfnetwork.org/okome
 www.d-b.ne.jp/oitayuki
 www.ainou.or.jp/ainohtm/
@@ -3602,50 +3606,44 @@ www.npo-jefa.com
 www.kanhokyo.or.jp/jigyo/
 jigyo_05A.html
 www.accis.jp
+
 www.oco45.net
 http://inasaku.or.tv
 www.town.aya.miyazaki.jp/
 ayatown/organicfarming/
 index.html
+Tokushima Organic Certified Association
 www.tokukaigi.or.jp/yuuki/
+Association of Certified Organic Hokkaido
 www.acohorg.org/
+NPO Kumamoto Organic Agriculture
 www.kumayuken.org/jas/
+Association
 certification/index.html
+Hokkaido Organic Promoters Association
 www.hosk.jp/CCP.html
 www8.ocn.ne.jp/~koaa/
+Association of organic agriculture
 jisseki.html
+certification Kochi corporation NPO
+LIFE Co., Ltd.
 www.life-silver.com/jas/“
+www.vaw.ne.jp/aso/woca
+Wakayama Organic Certified Association
+Shimane Organic Agriculture Association
+www.shimane-yuki.or.jp/
+index.html
+The Mushroom Research Institute of Japan
+www.kinoko.or.jp
+International Nature Farming Research Center www.infrc.or.jp
+Organic Certification Center
+www.organic-cert.or.jp
 
 47
 
 910.181
 
 Promotion de l’agriculture en général
-
-Numéro de code
-
-Nom
-
-JP-BIO-031
-JP-BIO-032
-
-Wakayama Organic Certified Association
-Shimane Organic Agriculture Association
-
-JP-BIO-033
-JP-BIO-034
-JP-BIO-035
-
-Adresse Internet
-
-www.vaw.ne.jp/aso/woca
-www.shimane-yuki.or.jp/
-index.html
-www.kinoko.or.jp
-The Mushroom Research Institute of Japan
-International Nature Farming Research Center www.infrc.or.jp
-Organic Certification Center
-www.organic-cert.or.jp
 
 6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
 7. Admission valable jusqu’au 31 décembre 2016.
@@ -3655,6 +3653,8 @@ Nouvelle-Zélande
 Catégorie de produits
 
 Code
+
+Limitations
 
 Produits végétaux non transformés
 
@@ -3671,7 +3671,7 @@ indications faisant référence à la conversion
 à l’agriculture biologique.
 
 Produits agricoles transformés destinés
-à l’alimentation humaine1
+à l’alimentation1
 
 C
 
@@ -3688,17 +3688,12 @@ E
 
 1
 
-Limitations
-
-Vins et levures non inclus
+Levure non incluse
 
 2. Provenance:
 Les produits des catégories A, B et E et les composants de la catégorie C, issus d’un
 mode de production biologique, doivent avoir été produits en Nouvelle-Zélande ou
 importés en Nouvelle-Zélande:
-
-48
-
 a.
 
 de Suisse;
@@ -3714,17 +3709,19 @@ d’un pays dont les prescriptions relatives à la production et au contrôle on
 Organic Assurance Programme» sur la base des garanties et informations
 fournies par l’autorité compétente conformément aux prescriptions édictées
 par le MPI, à condition que seuls des ingrédients issus de l’agriculture biologique, destinés à des produits transformés en Nouvelle-Zélande entrant dans
+la catégorie C, avec un maximum de 5 % des produits d’origine agricole,
+soient importés.
+
+3. Prescriptions de production:
+MPI Official Organic Assurance Programme Technical Rules for Organic Production
+4. Autorité compétente:
+New Zealand Ministry for Primary Industries (MPI), www.mpi.govt.nz
+48
 
 910.181
 
 Agriculture biologique. O du DEFR
 
-la catégorie C, avec un maximum de 5 % des produits d’origine agricole,
-soient importés.
-3. Prescriptions de production:
-MPI Official Organic Assurance Programme Technical Rules for Organic Production
-4. Autorité compétente:
-New Zealand Ministry for Primary Industries (MPI), www.mpi.govt.nz
 5. Organismes de certification:
 Numéro de code
 
@@ -3786,13 +3783,6 @@ mode de production biologique, doivent avoir été produits en Tunisie.
 Loi no 99-30 du 5 avril 1999, relative à l’agriculture biologique; Arrêté du ministre
 de l’agriculture du 28 février 2001, portant approbation du cahier des charges type
 de la production végétale selon le mode biologique.
-
-49
-
-910.181
-
-Promotion de l’agriculture en général
-
 4. Autorité compétente:
 Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
 l’Environnement), www.agriportail.tn
@@ -3801,35 +3791,41 @@ Numéro de code
 
 Nom
 
-Adresse Internet
+Adresse internet
 
 TN-BIO-001
-TN-BIO-002
 TN-BIO-003
-TN-BIO-004
-TN-BIO-005
+TN-BIO-006
 
 Ecocert S.A. en Tunisie
-Istituto Mediterraneo di Certificazione IMC
 BCS
-Lacon
-Instituto per la certificazione etica e
-ambientale (ICEA)
-Institut National de la Normalisation et de
-la Propriété Intellectuelle (INNORPI)
-Suolo e Salute
+Institut National de la Normalisation et
+de la Propriété Intellectuelle (INNORPI)
 
 www.ecocert.com
-www.imcert.it
 www.bcs-oeko.com
-www.lacon-institut.com
-www.icea.info
-
-TN-BIO-006
-TN-BIO-007
-
 www.innorpi.tn
+
+49
+
+910.181
+
+Promotion de l’agriculture en général
+
+Numéro de code
+
+Nom
+
+Adresse internet
+
+TN-BIO-007
+TN-BIO-008
+
+Suolo e Salute
+CCPB Srl
+
 www.suoloesalute.it
+www.ccpb.it
 
 6. Autorité délivrant le certificat de contrôle: comme au ch. 5.
 7. Admission valable jusqu’au 31 décembre 2015.
