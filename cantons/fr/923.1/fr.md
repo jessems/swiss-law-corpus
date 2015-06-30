@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "923.1"
 title: "Gesetz über die Fischerei"
 lang: "fr"
-version: "2014-07-01"
-source: "https://www.lexfind.ch/tolv/21251/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/21253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4846"
 format: "pdf"
 ---
@@ -665,9 +665,60 @@ Pêche – L
 CHAPITRE VII
 Dispositions pénales
 Art. 45
-Pénalités
-Toute infraction à la présente loi ou à ses dispositions d’application est
-passible des sanctions prévues par la législation fédérale.
+Sanctions
+1 Est passible d’une amende jusqu’à 5000 francs, ou jusqu’à 10 000 francs
+en cas de récidive dans les deux ans à compter du moment de l’infraction,
+la personne qui contrevient aux articles 22 al. 2, 28, 30, 32, 37 et 39 de la
+présente loi. La législation spéciale est réservée.
+2 Les contraventions sujettes à la procédure d’amendes d’ordre demeurent
+réservées.
+Art. 45a
+
+Procédure
+
+1 L’amende est prononcée par le préfet.
+2 La poursuite et le jugement des infractions ont lieu conformément à la
+
+présente loi et à la loi sur la justice.
+Art. 45b
+
+Amendes d’ordre
+a) Principes
+1 Le Conseil d’Etat fixe les cas dans lesquels des contraventions de peu
+d’importance peuvent être sanctionnées par des amendes d’ordre et
+détermine le montant forfaitaire de ces amendes.
+2 La limite supérieure du montant des amendes d’ordre correspond à celle
+qui est prévue par la loi fédérale sur les amendes d’ordre.
+Art. 45c
+
+b) Concours de plusieurs contraventions
+
+En cas de contraventions à une ou plusieurs dispositions réprimées par
+plusieurs amendes d’ordre, celles-ci sont cumulées pour constituer une
+amende globale.
+Art. 45d
+
+c) Compétence et mode de sanction
+
+1 Le personnel de surveillance du Service constate les contraventions.
+2 Le cas échéant, il inflige les amendes d’ordre au moyen de formules
+officielles.
+
+Art. 45e d) Paiement ou dénonciation
+1 Le contrevenant peut payer l’amende d’ordre immédiatement ou dans les
+trente jours.
+2 En cas de paiement immédiat, une quittance est établie.
+
+14
+
+923.1
+
+Pêche – L
+3 A
+
+défaut de paiement immédiat ou dans les trente jours qui suivent,
+l’infraction est dénoncée au préfet, qui statue conformément à la loi sur la
+justice.
 Art. 46
 
 Privation du droit de pêche
@@ -716,7 +767,7 @@ loi est communiquée au Service dès qu’elle est exécutoire.
 est faite par le Service à l’Office fédéral de la protection de
 l’environnement, Division de la pêche.
 
-14
+15
 
 923.1
 
@@ -739,4 +790,4 @@ date d’entrée en vigueur. 1)
 Approbation
 Cette loi a été approuvée par le Conseil fédéral le 9.10.1979.
 
-15
+16
