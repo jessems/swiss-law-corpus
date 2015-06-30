@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/76285/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/76286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "pdf"
 ---
 
 111.1
 Verfassung des Kantons Solothurn (KV)
-Vom 8. Juni 1986 (Stand 1. Januar 2014)
+Vom 8. Juni 1986 (Stand 1. Juli 2015)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -88,7 +88,8 @@ Art. 11 Meinungs- und Informationsfreiheit
 Jeder darf sich seine Meinung frei bilden und sie in Wort, Schrift, Bild
 oder in anderer Weise äussern und verbreiten sowie die Meinungsäusserung anderer frei empfangen.
 2
-Jeder hat das Recht, allgemein zugängliche Informationsquellen zu benützen.
+Jeder hat das Recht, allgemein zugängliche Informationsquellen zu
+benützen.
 3
 Jeder hat das Recht auf Zugang zu amtlichen Dokumenten. Das Gesetz
 umschreibt dieses Recht.*
@@ -634,7 +635,8 @@ der Beamten.
 111.1
 Art. 60 Ämterbesetzung
 1
-Öffentliche Ämter sind durch die am besten geeigneten Personen zu besetzen. Nach Möglichkeit sind die verschiedenen Bevölkerungskreise, namentlich die Regionen und die politischen Richtungen, angemessen zu berücksichtigen.
+Öffentliche Ämter sind durch die am besten geeigneten Personen zu besetzen. Nach Möglichkeit sind die verschiedenen Bevölkerungskreise, namentlich die Regionen und die politischen Richtungen, angemessen zu
+berücksichtigen.
 Art. 61 Amtsperiode
 1
 Die Amtsperiode für alle Beamten und Behörden des Kantons und der
@@ -665,7 +667,8 @@ Mitglieder des Kantonsrates und des Regierungsrates rechtlich nicht verantwortli
 5.2. Der Kantonsrat
 Art. 66 Stellung
 1
-Der Kantonsrat ist die gesetzgebende und oberste aufsichtführende Behörde des Kantons. Er zählt 100 Mitglieder.*
+Der Kantonsrat ist die gesetzgebende und oberste aufsichtführende
+Behörde des Kantons. Er zählt 100 Mitglieder.*
 Art. 67 Wahl und Sitzverteilung
 1
 Der Kantonsrat wird nach Proporz gewählt.
@@ -773,9 +776,11 @@ d)
 übt das Recht der Amnestie und, soweit es durch Gesetz nicht dem
 Regierungsrat übertragen ist, der Begnadigung aus;
 e)
-befindet über Beschwerden und Petitionen im Rahmen seiner Zuständigkeit;
+befindet über Beschwerden und Petitionen im Rahmen seiner
+Zuständigkeit;
 f)
-entscheidet über Kompetenzkonflikte, soweit nicht ein Gericht zuständig ist;
+entscheidet über Kompetenzkonflikte, soweit nicht ein Gericht
+zuständig ist;
 g)
 übt die den Kantonen in der Bundesverfassung eingeräumten Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 BV)1)
 h)
@@ -823,7 +828,8 @@ Der Regierungsrat erlässt Verordnungen auf der Grundlage und im Rahmen der Gese
 3
 17 Kantonsräte können innert 60 Tagen gegen eine vom Regierungsrat
 beschlossene Verordnung oder Verordnungsänderung Einspruch einlegen.
-Wird der Einspruch durch die Mehrheit der anwesenden Kantonsräte bestätigt, so ist die Vorlage an den Regierungsrat zurückgewiesen. Das
+Wird der Einspruch durch die Mehrheit der anwesenden Kantonsräte
+bestätigt, so ist die Vorlage an den Regierungsrat zurückgewiesen. Das
 Kantonsratsgesetz regelt das nähere Verfahren.*
 4
 Der Regierungsrat kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar drohenden Störungen der öffentlichen Ordnung und
@@ -1171,9 +1177,10 @@ Kanton und Gemeinden sichern die Trink- und Brauchwasserversorgung
 zur Deckung des regionalen Wasserbedarfs.
 Art. 117 Energieversorgung
 1
-Kanton und Gemeinden können Massnahmen treffen zur Sicherstellung
-einer umweltgerechten und wirtschaftlichen Versorgung mit Energie und
-zu ihrer sparsamen Verwendung.
+Kanton und Gemeinden können Massnahmen treffen zu einer der Volkswirtschaft förderlichen, umweltgerechten, sicheren und wirtschaftlich
+betriebenen Versorgung mit Energie.*
+2
+Sie fördern den sparsamen Energieverbrauch, die effiziente Energienutzung, die Nutzung von erneuerbaren Energien sowie die dezentrale Energieversorgung.*
 
 22
 
@@ -1299,7 +1306,8 @@ Personen;
 b)
 Gewinn- und Kapitalsteuer von den juristischen Personen;
 c)
-Steuern auf Grundstückgewinnen und auf nicht periodischen Einkünften;
+Steuern auf Grundstückgewinnen und auf nicht periodischen
+Einkünften;
 d)
 Finanzausgleichssteuer von den juristischen Personen;
 e)
@@ -1499,7 +1507,8 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 26. September 2010 am 12. September 2011 (SR), 29. September 2011 (NR);
 11. März 2012 am 4. März 2013 (SR), 11. März 2013 (NR);
 23. September 2012 am 16. September 2013 (SR), 23. September 2013 (NR);
-14. April 2013 am 17. September 2014 (SR), 24. September 2014 (NR).
+14. April 2013 am 17. September 2014 (SR), 24. September 2014 (NR);
+18. Mai 2014 am 5. März 2015 (SR), 11. März 2015 (NR).
 
 28
 
@@ -2003,6 +2012,29 @@ GS 2013, 11
 -
 
 111.1
+Beschluss
+18.05.2014
+18.05.2014
+
+Inkrafttreten
+01.07.2015
+01.07.2015
+
+Element
+Art. 117 Abs. 1
+Art. 117 Abs. 2
+
+Änderung
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2014, 21
+GS 2014, 21
+
+31
+
+111.1
 * Änderungstabelle - Nach Artikel
 Element
 Art. 11 Abs. 3
@@ -2240,9 +2272,9 @@ eingefügt
 eingefügt
 totalrevidiert
 
--
+32
 
-31
+-
 
 111.1
 Element
@@ -2300,11 +2332,12 @@ Art. 105 Abs. 1
 Art. 105 Abs. 1
 Art. 105 Abs. 2
 Art. 111
+Art. 117 Abs. 1
+Art. 117 Abs. 2
 Art. 121 Abs. 5
 Art. 127
 Art. 133 Abs. 1
 Art. 133 Abs. 2
-Art. 149
 
 16.05.2004
 
@@ -2468,43 +2501,62 @@ aufgehoben
 14.04.2013
 14.04.2013
 26.09.2010
+18.05.2014
+18.05.2014
 11.03.2012
 04.12.1994
 12.06.1994
 25.09.1988
-04.12.1994
 
 01.08.2005
 01.08.2012
 01.01.2014
 01.01.2014
 01.08.2012
+01.07.2015
+01.07.2015
 11.03.2012
 16.12.1994
 12.05.1995
 21.06.1989
-14.03.1996
 
 eingefügt
 geändert
 geändert
 geändert
 aufgehoben
+geändert
+eingefügt
 eingefügt
 aufgehoben
 geändert
 geändert
-eingefügt
 
 GS 105, 196
 GS 2013, 11
 GS 2013, 11
 GS 105, 196
+GS 2014, 21
+GS 2014, 21
 GS 2012, 15
 -
 
-32
+33
 
 111.1
+Element
+Art. 149
 
-33
+34
+
+Beschluss
+04.12.1994
+
+Inkrafttreten
+14.03.1996
+
+Änderung
+eingefügt
+
+GS Fundstelle
+-
