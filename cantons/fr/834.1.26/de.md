@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.26"
 title: "Beschluss über die Kostenbeteiligung der in Sonderheimen untergebrachten Personen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/29224/de"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/29225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6159"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ vom 19. Dezember 2000
 
 über die Kostenbeteiligung der in Sonderheimen
 untergebrachten Personen
+
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 10 Bst. e des Gesetzes vom 20. Mai 1986 für Hilfe
 an Sonderheime für Behinderte oder Schwererziehbare;
@@ -39,7 +40,9 @@ Auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
 
 beschliesst:
 Art. 1
-1 Die gesetzlichen Vertreter beteiligen sich an den Kosten der
+1
+
+Die gesetzlichen Vertreter beteiligen sich an den Kosten der
 Unterbringung Minderjähriger in Sonderheimen.
 
 1
@@ -54,7 +57,6 @@ Minderjährige, die in den vom Bundesamt für Sozialversicherung
 anerkannten Sonderschulen untergebracht sind, und für hilflose
 Minderjährige beträgt die Beteiligung:
 a) 16 Franken je Nacht für interne Pensionärinnen und Pensionäre;
-
 b) 8 Franken je Mahlzeit für externe Schülerinnen und Schüler;
 c) 18 Franken je Tag und 15 Franken je Nacht für invalide Minderjährige,
 die dem Heim für Kurzaufenthalte am Wochenende oder während der
@@ -85,16 +87,13 @@ der der obligatorischen Schulzeit folgt;
 c) 15 Franken für Kinder und Jugendliche, die dauerhaft in einem
 Tagesheim untergebracht sind;
 d) 13 Franken pro Intervention bei externer Betreuung.
-4 Die Einnahme einer der drei Hauptmahlzeiten im Heim gilt als Präsenz-
-
-oder Betreuungstag.
-Die Direktion für Gesundheit und Soziales (die Direktion) kann bei
+4 Die Einnahme einer der drei Hauptmahlzeiten im Heim gilt als Präsenzoder Betreuungstag.
+5 Die Direktion für Gesundheit und Soziales (die Direktion) kann bei
 Minderjährigen, die durch erzieherische Massnahme untergebracht werden,
 den Beitrag um 5 Franken je Tag und Pensionärin bzw. Pensionär
 herabsetzen, wenn mehrere Minderjährige aus der gleichen Familie im
-Heim untergebracht sind.
-
-5
+Heim untergebracht sind. Artikel 163a des Justizgesetzes vom 31. Mai
+2010 bleibt vorbehalten.
 
 2
 
@@ -135,7 +134,6 @@ auf 80 % des je Präsenztag verrechneten Preises.
 IV/AHV-Rente noch eine Ergänzungsleistung beziehen können, beträgt
 100 Franken je Präsenztag und 80 Franken je Absenztag.
 8 Die Kostenbeteiligung der in Tagesheimen betreuten Personen beträgt:
-
 a) 36 Franken je Präsenztag für Personen ohne Hilflosenentschädigung;
 b) 39.50 Franken je Tag für Personen mit einer Entschädigung wegen
 Hilflosigkeit leichteren Grades;
@@ -147,6 +145,7 @@ Den Personen, die Mahlzeiten im Tagesheim einnehmen, wird zusätzlich
 ein Beitrag von 8.50 Franken je Mahlzeit verrechnet.
 9 Vorübergehend aufgenommene Personen zahlen die von der Direktion
 festgesetzte Tagestaxe.
+
 3
 
 834.1.26
@@ -155,12 +154,13 @@ Beteiligung an den Kosten der Sonderheime – B
 
 Art. 3
 1 Behinderte Personen, die in Werkstätten arbeiten und dort das Mittag- und
+
 Abendessen einnehmen, zahlen einen Beitrag von 8.50 Franken je Mahlzeit
 und die tatsächlichen Transportkosten nach Abzug jeder Subvention.
 2…
 3…
-
 Art. 4
+
 Die in den Artikeln 2 und 3 genannten Personen teilen den Institutionen
 alle Informationen über ihre Einkünfte mit.
 Art. 5
@@ -178,10 +178,10 @@ Der Beschluss vom 21. Dezember 1993 über die Kostenbeteiligung der in
 Sonderheimen untergebrachten Personen (SGF 834.1.26) wird aufgehoben.
 Art. 7
 1 Dieser Beschluss tritt am 1. Januar 2001 in Kraft.
+2
 
 Er wird im Amtsblatt veröffentlicht
 Gesetzessammlung aufgenommen.
-2
 
 und
 

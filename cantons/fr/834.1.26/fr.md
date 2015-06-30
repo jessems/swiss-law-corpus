@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "834.1.26"
 title: "Beschluss über die Kostenbeteiligung der in Sonderheimen untergebrachten Personen"
 lang: "fr"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/29224/fr"
+version: "2015-07-01"
+source: "https://www.lexfind.ch/tolv/29225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6159"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ du 19 décembre 2000
 
 fixant la contribution aux frais des personnes prises en
 charge dans les institutions spécialisées
+
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 10 let. e de la loi du 20 mai 1986 d’aide aux institutions
 spécialisées pour personnes handicapées ou inadaptées ;
@@ -39,14 +40,10 @@ sociales,
 Arrête :
 Art. 1
 1 Les représentants légaux contribuent aux frais de placements de mineurs
-
 dans les institutions spécialisées.
-
 2 Pour les mineurs placés dans les écoles spéciales reconnues par l’Office
-
 fédéral des assurances sociales et pour les mineurs impotents, la
 contribution est de :
-
 1
 
 Contribution aux frais des institutions spécialisées – A
@@ -77,28 +74,28 @@ scolarité obligatoire ;
 c) 15 francs pour les enfants et adolescents placés durablement en foyer de
 jour ;
 d) 13 francs par intervention en cas de prise en charge extérieure.
-fait de prendre un des trois repas quotidiens dans l’institution est
+4 Le fait de prendre un des trois repas quotidiens dans l’institution est
 considéré comme journée de présence ou de prise en charge.
 5 La Direction de la santé et des affaires sociales (ci-après : la Direction)
 peut, pour les mineurs placés par mesure éducative, abaisser la contribution
 de 5 francs par jour et par pensionnaire lorsque plusieurs mineurs d’une
-même famille sont placés en institution.
-4 Le
-
+même famille sont placés en institution. L’article 163a de la loi du 31 mai
+2010 sur la justice est réservé.
 Art. 2
 1 Les personnes handicapées adultes contribuent aux frais de leur séjour en
+
 homes ou appartements protégés, aux frais de repas et de prise en charge en
 ateliers.
 2 Lorsque le droit à la prestation complémentaire est modifié en raison
 d’une absence, la contribution aux frais pour les séjours en home ou en
 appartement protégé est déterminée sur la base des ressources figurant dans
-la nouvelle décision de prestation complémentaire, diminuées du montant
 2
 
 Contribution aux frais des institutions spécialisées – A
 
 834.1.26
 
+la nouvelle décision de prestation complémentaire, diminuées du montant
 de 600 francs par mois pour les dépenses personnelles et de l’aide au
 paiement des primes d’assurance-maladie.
 3 Pour déterminer le montant journalier de la contribution aux frais, les
@@ -131,29 +128,33 @@ personnes qui prennent des repas dans les foyers de jour.
 9 Les personnes en accueil temporaire paient la taxe par jour fixée par la
 Direction.
 Art. 3
-1 Les personnes handicapées qui travaillent dans les ateliers et qui y
+1
+
+Les personnes handicapées qui travaillent dans les ateliers et qui y
 prennent le repas de midi et du soir paient une contribution de 8 fr. 50 par
 repas et les frais effectifs de transport, après déduction de toute subvention.
 2…
-3…
-
 3
 
 Contribution aux frais des institutions spécialisées – A
 
 834.1.26
 
+3…
+
 Art. 4
 Les personnes visées aux articles 2 et 3 communiquent aux institutions
 toutes les informations sur leurs revenus.
 Art. 5
-1 Les personnes dépendant de l’alcool ou de la drogue, placées en
+Les personnes dépendant de l’alcool ou de la drogue, placées en
 institutions en vue d’une réinsertion socioprofessionnelle, contribuent aux
 frais de leur prise en charge à raison de 35 francs par jour de présence.
 2 Les absences sont facturées au même tarif durant trois jours ; dès le
 quatrième jour et dans la mesure où la place reste réservée, la contribution
 aux frais est facturée à raison de 25 francs par jour, durant trente jours au
 maximum.
+1
+
 Art. 6
 L’arrêté du 21 décembre 1993 fixant la contribution aux frais des personnes
 prises en charge dans les institutions spécialisées (RSF 834.1.26) est
