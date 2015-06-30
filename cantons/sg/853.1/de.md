@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "853.1"
 title: "Gesetz über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sowie deren Lebensräume"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.1/versions/442/show_as_json"
+version: "2015-07-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/853.1/versions/1909/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15318"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Jagd, den Schutz der wildlebenden Säugetiere und Vögel sow
 
 (JG)
 
-vom 17.11.1994 (Stand 16.11.2010)
+vom 17.11.1994 (Stand 01.07.2015)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -52,13 +52,13 @@ als Gesetz:[^3]
 
 ###### Art. 3 b) Jagdgebiet und Jagdreviere
 
-<sup>1</sup> Das zuständige Departement[^4] bezeichnet nach Anhören oder auf Begehren der politischen Gemeinde Jagd- und Nichtjagdgebiete in der Regel auf Pachtbeginn.
+<sup>1</sup> Die zuständige Stelle des Kantons bezeichnet nach Anhören der politischen Gemeinde Jagd- und Nichtjagdgebiete.\*
 
-<sup>2</sup> Das Jagdgebiet wird in Jagdreviere (im Folgenden Reviere) aufgeteilt.
+<sup>2</sup> Sie teilt das Jagdgebiet in Reviere auf.\*
 
 # (2.) II. Reviere
 
-## (2.1.) 1. Festlegung, Bewertung und Mindestpächterzahl
+## (2.1.) 1. Festlegung und Bewertung\*
 
 ###### Art. 4 Festlegung a) Grenze und Grösse
 
@@ -68,82 +68,106 @@ als Gesetz:[^3]
 
 ###### Art. 5 b) Benennung
 
-<sup>1</sup> Hat eine politische Gemeinde mehrere Reviere, benennt sie die eine Hälfte der Reviere als einheimische und die andere als auswärtige. Bei ungerader Revierzahl ist sie in der Benennung des letzten Reviers frei.
+<sup>1</sup> Hat die politische Gemeinde mehrere Reviere, benennt die zuständige Stelle des Kantons die eine Hälfte der Reviere als einheimische und die andere als auswärtige. Bei ungerader Revierzahl ist das letzte Revier in der Regel ein einheimisches.\*
 
-<sup>2</sup> Hat sie nur ein Revier, ist es ein einheimisches.
+<sup>2</sup> Hat die politische Gemeinde nur ein Revier, ist es ein einheimisches.\*
 
-<sup>3</sup> In besonderen Fällen kann das zuständige Departement[^5] Ausnahmen bewilligen.
+<sup>3</sup> In besonderen Fällen kann die zuständige Stelle des Kantons Ausnahmen festlegen.\*
 
-###### Art. 6 c) Zuständigkeit
-
-<sup>1</sup> Die politische Gemeinde legt die Reviere fest.
-
-<sup>2</sup> Grenze und Grösse bedürfen der Zustimmung des zuständigen Departementes.[^6]
-
-<sup>3</sup> Können sich die politischen Gemeinden über grenzüberschreitende Reviere nicht einigen, entscheidet das zuständige Departement[^7] über die Festlegung.
+###### Art. 6\* …
 
 ###### Art. 7\* Bewertung
 
-<sup>1</sup> Die zuständige Stelle des Kantons bewertet nach Anhören der politischen Gemeinden die Reviere auf Pachtbeginn.
+<sup>1</sup> Die zuständige Stelle des Kantons bewertet die Reviere auf Pachtbeginn.\*
 
 <sup>2</sup> Sie berücksichtigt insbesondere:
 
 - a) Fläche;
+- a<sup>bis</sup>)\* Lebensraumkapazität;
 - b) Lebensraumqualität;
 - c) Vielfalt der jagdlichen Nutzungsmöglichkeiten;
 - d) Schwierigkeitsgrad und Aufwand für die Bejagung.
 
-<sup>3</sup> Eine Zwischenbewertung wird durchgeführt, wenn sich die Verhältnisse im Revier wesentlich und auf Dauer ändern.
+<sup>3</sup> …\*
 
-###### Art. 8\* Mindestpächterzahl
+## (2.1<sup>bis</sup>) 1bis. Anzahl Pächterinnen und Pächter\*
 
-<sup>1</sup> Ein Revier hat mindestens drei Pächter.
+###### Art. 8\* Bemessung\*
 
-<sup>2</sup> Die zuständige Stelle des Kantons bestimmt aufgrund der Bewertung die Mindestpächterzahl jedes Reviers.
+<sup>1</sup> Die zuständige Stelle des Kantons legt für jedes Revier die notwendige Anzahl Pächterinnen und Pächter fest.\*
 
-<sup>3</sup> Sie kann die Mindestpächterzahl während der Pacht veränderten Verhältnissen anpassen.
+<sup>2</sup> Die notwendige Anzahl Pächterinnen und Pächter bemisst sich nach der Bewertung des Reviers, weist jedoch wenigstens drei Pächterinnen oder Pächter auf. Sie gilt für die ganze Pachtdauer.\*
+
+<sup>3</sup> …\*
+
+###### Art. 8<sup>bis</sup>\* Anrechenbarkeit
+
+<sup>1</sup> Eine Person wird nur in einem einzigen Revier an die notwendige Anzahl Pächterinnen und Pächter angerechnet.
+
+<sup>2</sup> Nach vollendetem 70. Altersjahr wird eine Person nicht mehr an die notwendige Anzahl Pächterinnen und Pächter angerechnet.
 
 ## (2.2.) 2. Pacht
 
-###### Art. 9 Verpachtung a) Ausschreibung
+###### Art. 9 Ausschreibung\*
 
 <sup>1</sup> Die Reviere werden im Kanton gleichzeitig zur Bewerbung ausgeschrieben.
 
-<sup>2</sup> Die politische Gemeinde legt zugleich die Pachtbestimmungen auf.
+<sup>2</sup> …\*
 
-###### Art. 10 b) Vergabe 1. Voraussetzungen
+###### Art. 10 Vergabe a) Voraussetzungen\*
 
-<sup>1</sup> Ein Revier kann einer Bewerbergruppe vergeben werden, wenn sie mit Ablauf der Bewerbungsfrist:
+<sup>1</sup> Das Revier wird an die Personengruppe vergeben, die:\*
 
-- a) für die Jagd im Sinn der Ziele der Jagdgesetzgebung Gewähr bietet;
-- b) nur Mitglieder hat, die als Pächter jagdberechtigt sind;
-- c) die Mindestpächterzahl aufweist.
+- a)\* Gewähr bietet, die Aufgaben einer Jagdgesellschaft ordnungsgemäss zu erfüllen;
+- b)\* nur Mitglieder hat, die als Pächterinnen oder Pächter zur Jagd berechtigt sind;
+- c)\* die notwendige Anzahl Pächterinnen und Pächter aufweist.
 
-<sup>2</sup> Erreicht keine Bewerbergruppe die Mindestpächterzahl, kann das Revier nach einer zweiten Ausschreibung der Bewerbergruppe vergeben werden, welche die Mindestpächterzahl am ehesten erreicht.
+<sup>2</sup> Die Voraussetzungen müssen spätestens bei Ablauf der Bewerbungsfrist erfüllt sein.\*
 
-###### Art. 11 2. Vorzug
+###### Art. 11 b) Auswahl 1. wenn mehrere Personengruppen die Voraussetzungen erfüllen\*
 
-<sup>1</sup> Erfüllen mehrere Bewerbergruppen die Voraussetzungen zur Vergabe eines Reviers, hat jene den Vorzug, die in bezug auf die Mindestpächterzahl bei einem einheimischen Revier mehr einheimische Bewerber und bei einem auswärtigen Revier mehr auswärtige Bewerber zählt.
+<sup>1</sup> Erfüllen mehrere Personengruppen die Voraussetzungen für eine Vergabe, wird vergeben:\*
 
-<sup>2</sup> Einheimische Bewerber wohnen in der Gemeinde, auswärtige Bewerber ausserhalb der Gemeinde im Kanton. Sie müssen den Wohnsitz mindestens sechs Monate vor Abgabe der Bewerbung um das Revier begründet haben.
+- a)\* das einheimische Revier an die Personengruppe mit den meisten einheimischen Bewerberinnen und Bewerbern;
+- b)\* das auswärtige Revier an die Personengruppe mit den meisten auswärtigen Bewerberinnen und Bewerbern.
 
-###### Art. 12 c) Pachtverfügung
+<sup>2</sup> Massgebend sind ausschliesslich Bewerberinnen und Bewerber, die für das Revier an die notwendige Anzahl Pächterinnen und Pächter angerechnet werden und im Kanton wohnen.\*
 
-<sup>1</sup> Die politische Gemeinde vergibt die Reviere durch Pachtverfügung.
+<sup>3</sup> Als einheimisch gilt, wer bei Ablauf der Bewerbungsfrist seit wenigstens sechs Monaten ununterbrochen in einer Standortgemeinde des Reviers wohnt.\*
+
+###### Art. 11<sup>bis</sup>\* 2. wenn keine Personengruppe die Voraussetzungen erfüllt
+
+<sup>1</sup> Erfüllt keine Personengruppe die Voraussetzungen für eine Vergabe, wird das Revier erneut ausgeschrieben.
+
+<sup>2</sup> Erfüllt auch nach erneuter Ausschreibung keine Personengruppe die Voraussetzungen für eine Vergabe, wird das Revier an die Personengruppe vergeben, welche:
+
+- a) die Voraussetzungen von Art. 10 Abs. 1 Bst. a und b dieses Erlasses erfüllt und
+- b) die notwendige Anzahl Pächterinnen und Pächter am ehesten erreicht.
+
+###### Art. 12 Pachtverfügung\*
+
+<sup>1</sup> Die zuständige Stelle des Kantons vergibt die Reviere nach Anhören der Standortgemeinden durch Pachtverfügung.\*
 
 ###### Art. 13 Dauer
 
 <sup>1</sup> Die Pacht dauert acht Jahre. Das Pachtjahr beginnt am 1. April.
 
-<sup>2</sup> Wird ein Revier während der Pachtdauer frei, vergibt es die politische Gemeinde für den Rest der Pachtdauer.
+<sup>2</sup> Wird ein Revier während der Pachtdauer frei, vergibt es die zuständige Stelle des Kantons für den Rest der Pachtdauer.\*
 
-###### Art. 14 Vorzeitige Auflösung
+###### Art. 14 Vorzeitige Auflösung der Pacht und Ausschluss aus der Jagdgesellschaft\*
 
-<sup>1</sup> Das zuständige Departement[^8] löst nach Anhören der politischen Gemeinde und der Jagdgesellschaft aus wichtigen Gründen die Pacht vor Ablauf der Pachtdauer auf.
+<sup>1</sup> Die zuständige Stelle des Kantons kann aus wichtigen Gründen:\*
 
-<sup>2</sup> Die politische Gemeinde löst die Pacht nach einer Pachtzinserhöhung auf Begehren der Jagdgesellschaft auf.
+- a)\* die Pacht vor Ablauf der Pachtdauer auflösen;
+- b)\* eine Pächterin oder einen Pächter aus der Jagdgesellschaft ausschliessen.
 
-<sup>3</sup> Aus der Auflösung der Pacht entsteht kein Anspruch auf Entschädigung.
+<sup>2</sup> Die Auflösung oder der Ausschluss ist insbesondere zulässig, wenn:\*
+
+- a)\* die Voraussetzungen der Vergabe nicht mehr erfüllt sind;
+- b)\* wesentliche Pachtbestimmungen missachtet werden;
+- c)\* die Jagdgesellschaft ihre Aufgaben, insbesondere die Abschussvorgaben, grob oder wiederholt nicht erfüllt.
+
+<sup>3</sup> Aus der Auflösung der Pacht oder dem Ausschluss entsteht kein Anspruch auf Entschädigung.\*
 
 # (3.) III. Jagdgesellschaft und Hegegemeinschaft
 
@@ -155,29 +179,31 @@ als Gesetz:[^3]
 
 <sup>2</sup> Sie wirkt nach Anweisung der zuständigen Stelle des Kantons beim Vollzug dieses Erlasses mit.
 
-###### Art. 16 Mindestpächterzahl
+###### Art. 16\* …
 
-<sup>1</sup> Die Jagdgesellschaft weist während der Pachtdauer wenigstens die Mindestpächterzahl auf.
+###### Art. 16<sup>bis</sup>\* Doppelmitgliedschaft
 
-<sup>2</sup> Ein Pächter zählt nur in einer Jagdgesellschaft zur Mindestpächterzahl.
+<sup>1</sup> Eine Person darf höchstens in zwei Jagdgesellschaften gleichzeitig Mitglied sein.
 
-<sup>3</sup> Nach vollendetem 70. Altersjahr wird ein Pächter nicht mehr an die Mindestpächterzahl angerechnet.
+###### Art. 17 Jagdausübung a) Grundsatz\*
 
-###### Art. 17 Jagdausübung a) Pächter
+<sup>1</sup> In einem Revier jagen:\*
 
-<sup>1</sup> Der Pächter jagt in höchstens zwei Revieren, jedoch nur in einem Revier je politische Gemeinde und in einem Revier mit mehrheitlichem Hochwildvorkommen.
+- a)\* die Pächterinnen und Pächter des Reviers;
+- b)\* angehende Jägerinnen und Jäger;
+- c)\* Jagdgäste.
 
-###### Art. 18 b) angehende Jäger
+###### Art. 18 b) angehende Jägerinnen und Jäger\*
 
-<sup>1</sup> Die Jagdgesellschaft ermöglicht angehenden Jägern die Jagdausübung.
+<sup>1</sup> Die Jagdgesellschaft ermöglicht angehenden Jägerinnen und Jägern die Jagdausübung.\*
 
-<sup>2</sup> Angehende Jäger stehen unter Aufsicht eines Pächters.
+<sup>2</sup> Angehende Jägerinnen und Jäger stehen unter Aufsicht einer Pächterin oder eines Pächters.\*
 
 ###### Art. 19 c) Jagdgäste
 
-<sup>1</sup> Die Jagdgesellschaft kann Gästen die Jagdausübung für einzelne Tage erlauben.
+<sup>1</sup> Die Jagdgesellschaft kann Gästen die Jagdausübung erlauben.\*
 
-<sup>2</sup> Gäste stehen unter Aufsicht eines Pächters.
+<sup>2</sup> Gäste stehen unter Aufsicht einer Pächterin oder eines Pächters.\*
 
 <sup>3</sup> Die Jagdgesellschaft kann auf die Aufsicht über Gäste mit Fähigkeitsausweis verzichten.
 
@@ -185,7 +211,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Jagdgesellschaft tritt im öffentlich-rechtlichen Verhältnis in Form einer Personenverbindung ohne Rechtspersönlichkeit auf.
 
-<sup>2</sup> Für Verpflichtungen der Jagdgesellschaft haften die Pächter solidarisch.
+<sup>2</sup> Für Verpflichtungen der Jagdgesellschaft haften die Pächterinnen und Pächter solidarisch.\*
 
 ## (3.2.) 2. Hegegemeinschaft
 
@@ -204,11 +230,13 @@ als Gesetz:[^3]
 - a) Wildarten;
 - b) Hegegebiete.
 
-<sup>2</sup> Sie regelt durch Verordnung insbesondere:
+<sup>2</sup> Sie regelt durch Verordnung im Weiteren:\*
 
 - 1. Aufgaben, Befugnisse und Verhältnis gegenüber Jagdgesellschaften und zuständiger Stelle des Kantons;
 - 2. Finanzhaushalt der Hegegemeinschaft sowie das finanzielle Verhältnis zu den Jagdgesellschaften;
-- 3. Massnahmen und Sanktionen bei Nichterfüllung der Pflichten durch Hegegemeinschaft, Jagdgesellschaft und Pächter.
+- 3.\* Massnahmen und Sanktionen bei Nichterfüllung der Pflichten durch Hegegemeinschaft, Jagdgesellschaft und Pächterin oder Pächter.
+
+<sup>3</sup> Die Regierung kann den Erlass der Verordnung nach Abs. 1 dieser Bestimmung auf die zuständige Stelle des Kantons übertragen.\*
 
 ###### Art. 24\* Streitigkeiten
 
@@ -252,9 +280,9 @@ als Gesetz:[^3]
 
 ###### Art. 31\* b) Jägerprüfung 1. allgemein
 
-<sup>1</sup> Die Regierung regelt die Jägerprüfung durch Verordnung.[^9]
+<sup>1</sup> Die Regierung regelt die Jägerprüfung durch Verordnung.[^4]
 
-<sup>2</sup> Das zuständige Departement[^10] ernennt eine Jägerprüfungskommission.
+<sup>2</sup> Das zuständige Departement[^5] ernennt eine Jägerprüfungskommission.
 
 <sup>3</sup> Es kann andere Jägerprüfungen ganz oder teilweise anerkennen und Gegenrechtsvereinbarungen abschliessen.
 
@@ -268,7 +296,7 @@ als Gesetz:[^3]
 
 - a) wenigstens 18 Jahre alt ist;
 - b) über den Fähigkeitsausweis verfügt;
-- c) für die Jagd versichert ist.[^11]
+- c) für die Jagd versichert ist.[^6]
 
 ###### Art. 34 b) Ausnahmen 1. angehender Jäger
 
@@ -282,7 +310,7 @@ als Gesetz:[^3]
 
 ###### Art. 36 c) Versicherung
 
-<sup>1</sup> Die Versicherung richtet sich nach der Bundesgesetzgebung.[^12]
+<sup>1</sup> Die Versicherung richtet sich nach der Bundesgesetzgebung.[^7]
 
 <sup>2</sup> Die Jagdgesellschaft kontrolliert die Versicherung.
 
@@ -323,9 +351,9 @@ als Gesetz:[^3]
 - a) Berücksichtigung des Zwecks dieses Gesetzes in Richt-, Regional- und Ortsplanung sowie in anderen Planungen;
 - b) Bedingungen und Auflagen in Bewilligungen für Eingriffe in den Lebensraum;
 - c) Beschränkung von Nutzungen des Lebensraumes, wenn diese Tiere erheblich stören oder Pflanzen erheblich schädigen;
-- d) Schutzmassnahmen.[^13]
+- d) Schutzmassnahmen.[^8]
 
-<sup>2</sup> Das für die Jagd zuständige Departement[^14] stellt den Schutz von Lebensraum und Lebensgemeinschaft sicher durch:
+<sup>2</sup> Das für die Jagd zuständige Departement[^9] stellt den Schutz von Lebensraum und Lebensgemeinschaft sicher durch:
 
 - 1. jagdplanerische Massnahmen;
 - 2. Regelung der Jagd in Schutzgebieten;
@@ -338,7 +366,7 @@ als Gesetz:[^3]
 
 <sup>2</sup> Wildernde Hunde und verwilderte Hauskatzen können beseitigt werden.
 
-<sup>3</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^15]
+<sup>3</sup> Die Regierung regelt die Einzelheiten durch Verordnung.[^10]
 
 ###### Art. 41 b) Anlagen
 
@@ -480,7 +508,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die zuständige Stelle des Kantons kann Entscheide über die Entschädigung für Verhütungsmassnahmen und Wildschaden sowie über die Rückerstattung nach diesem Erlass mit Rekurs und Beschwerde weiterziehen.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965.[^16]
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965.[^11]
 
 # (9.) IX. Aufsicht und Kosten für Dienstleistungen
 
@@ -544,7 +572,7 @@ als Gesetz:[^3]
 
 <sup>1</sup> Die Jagdkommission besteht aus neun Mitgliedern.
 
-<sup>2</sup> Der Vorsteher des zuständigen Departementes[^17] führt den Vorsitz.
+<sup>2</sup> Der Vorsteher des zuständigen Departementes[^12] führt den Vorsitz.
 
 <sup>3</sup> Die Regierung ernennt die Mitglieder. Dabei achtet sie darauf, dass die Interessen der Jagd, der Forstwirtschaft, der Landwirtschaft, der politischen Gemeinden sowie des Natur- und Tierschutzes vertreten sind.
 
@@ -577,7 +605,7 @@ als Gesetz:[^3]
 
 ###### Art. 66 b) Mitteilung
 
-<sup>1</sup> Strafurteile, die sich auf die eidgenössische oder kantonale Jagdgesetzgebung[^18] stützen, werden dem zuständigen Departement[^19] mitgeteilt.
+<sup>1</sup> Strafurteile, die sich auf die eidgenössische oder kantonale Jagdgesetzgebung[^13] stützen, werden dem zuständigen Departement[^14] mitgeteilt.
 
 ###### Art. 67\* Einziehung
 
@@ -585,17 +613,17 @@ als Gesetz:[^3]
 
 <sup>2</sup> Jagdbares Wild aus Revieren fällt der Jagdgesellschaft, andere eingezogene Gegenstände fallen dem Kanton zu.
 
-<sup>3</sup> Im Übrigen gelten für die Einziehung die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937.[^20]
+<sup>3</sup> Im Übrigen gelten für die Einziehung die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937.[^15]
 
-###### Art. 68 [^21]
+###### Art. 68 [^16]
 
-###### Art. 69 [^22]
+###### Art. 69 [^17]
 
-###### Art. 70 [^23]
+###### Art. 70 [^18]
 
 ###### Art. 71 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Jagdgesetz vom 5. März 1950[^24] wird aufgehoben.
+<sup>1</sup> Das Jagdgesetz vom 5. März 1950[^19] wird aufgehoben.
 
 ###### Art. 72 Übergangsbestimmungen a) Pacht
 
@@ -603,21 +631,21 @@ als Gesetz:[^3]
 
 <sup>2</sup> Die Vorschriften dieses Gesetzes über die Zusammensetzung der Jagdgesellschaft werden ab Neuvergabe der Reviere angewendet, ausgenommen beim Wechsel von Pächtern.
 
-<sup>3</sup> Die Pachtzinse werden auf Vollzugsbeginn dieses Gesetzes[^25] neu festgesetzt.
+<sup>3</sup> Die Pachtzinse werden auf Vollzugsbeginn dieses Gesetzes[^20] neu festgesetzt.
 
 ###### Art. 73 b) Jagdkasse
 
-<sup>1</sup> Die Jagdkasse wird bei Vollzugsbeginn dieses Gesetzes[^26] aufgelöst.
+<sup>1</sup> Die Jagdkasse wird bei Vollzugsbeginn dieses Gesetzes[^21] aufgelöst.
 
 <sup>2</sup> Der Kassabestand wird der Jagdrechnung gutgeschrieben.
 
 ###### Art. 74 c) Jagdplanung
 
-<sup>1</sup> Das zuständige Departement[^27] erlässt innert zwei Jahren seit Vollzugsbeginn dieses Gesetzes[^28] die Jagdplanung.
+<sup>1</sup> Das zuständige Departement[^22] erlässt innert zwei Jahren seit Vollzugsbeginn dieses Gesetzes[^23] die Jagdplanung.
 
 ###### Art. 75\* Vollzugsbeginn
 
-<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^29]
+<sup>1</sup> Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.[^24]
 
 nGS 31–50
 
@@ -628,11 +656,70 @@ nGS 31–50
 | Erlass | Grunderlass | 31–50 | 17.11.1994 | 01.06.1996 |
 | Art. 1 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 2 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 3, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 3, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Gliederungstitel 2.1. | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 5, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 5, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 5, Abs. 3 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 6 | aufgehoben | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 7 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 7, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 7, Abs. 2, a<sup>bis</sup>) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 7, Abs. 3 | aufgehoben | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Gliederungstitel 2.1<sup>bis</sup> | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 8 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 8 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 8, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 8, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 8, Abs. 3 | aufgehoben | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 8<sup>bis</sup> | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 9 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 9, Abs. 2 | aufgehoben | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 10 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 10, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 10, Abs. 1, a) | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 10, Abs. 1, b) | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 10, Abs. 1, c) | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 10, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 11 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 11, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 11, Abs. 1, a) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 11, Abs. 1, b) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 11, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 11, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 11<sup>bis</sup> | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 12 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 12, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 13, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14, Abs. 1, a) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14, Abs. 1, b) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14, Abs. 2, a) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14, Abs. 2, b) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14, Abs. 2, c) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 14, Abs. 3 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 15 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 16 | aufgehoben | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 16<sup>bis</sup> | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 17 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 17, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 17, Abs. 1, a) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 17, Abs. 1, b) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 17, Abs. 1, c) | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 18 | Artikeltitel geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 18, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 18, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 19, Abs. 1 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 19, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 20 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 20, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 23 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
+| Art. 23, Abs. 2 | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 23, Abs. 2, 3. | geändert | 2015-063 | 18.11.2014 | 01.07.2015 |
+| Art. 23, Abs. 3 | eingefügt | 2015-063 | 18.11.2014 | 01.07.2015 |
 | Art. 24 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 25 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
 | Art. 26 | geändert | 39–123 | 29.06.2004 | *keine Angabe* |
@@ -726,33 +813,87 @@ nGS 31–50
 | 21.11.2006 | *keine Angabe* | Art. 37 | geändert | 42–30 |
 | 21.11.2006 | *keine Angabe* | Art. 65 | geändert | 42–30 |
 | 16.11.2010 | *keine Angabe* | Art. 45 | geändert | 47–82 |
+| 18.11.2014 | 01.07.2015 | Art. 3, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 3, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Gliederungstitel 2.1. | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 5, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 5, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 5, Abs. 3 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 6 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 7, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 7, Abs. 2, a<sup>bis</sup>) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 7, Abs. 3 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Gliederungstitel 2.1<sup>bis</sup> | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 8 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 8, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 8, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 8, Abs. 3 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 8<sup>bis</sup> | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 9 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 9, Abs. 2 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 10 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 10, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 10, Abs. 1, a) | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 10, Abs. 1, b) | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 10, Abs. 1, c) | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 10, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 11 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 11, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 11, Abs. 1, a) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 11, Abs. 1, b) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 11, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 11, Abs. 3 | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 11<sup>bis</sup> | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 12 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 12, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 13, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14, Abs. 1, a) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14, Abs. 1, b) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14, Abs. 2, a) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14, Abs. 2, b) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14, Abs. 2, c) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 14, Abs. 3 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 16 | aufgehoben | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 16<sup>bis</sup> | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 17 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 17, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 17, Abs. 1, a) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 17, Abs. 1, b) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 17, Abs. 1, c) | eingefügt | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 18 | Artikeltitel geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 18, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 18, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 19, Abs. 1 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 19, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 20, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 23, Abs. 2 | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 23, Abs. 2, 3. | geändert | 2015-063 |
+| 18.11.2014 | 01.07.2015 | Art. 23, Abs. 3 | eingefügt | 2015-063 |
 
 [^1]: ABl 1993, 1928.
 [^2]: BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0.
 [^3]: Abgekürzt JG. nGS 31–50. Vom Grossen Rat erlassen am 28. September 1994, nach unbenützter Referendumsfrist rechtsgültig geworden am 17. November 1994, in Vollzug ab 1. Juni 1996. Art. 39, 40, 41, 43, 49 und 70 dieses Gesetzes vom Eidgenössischen Departement des Innern genehmigt am 8. Dezember 1994.
-[^4]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^4]: VJP, sGS 853.15.
 [^5]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^6]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^7]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^8]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^9]: VJP, sGS 853.15.
-[^10]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^11]: Art. 36 dieses G.
-[^12]: Art. 16 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0 in Verbindung mit Art. 14 der eidgV über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01.
-[^13]: Insbesondere nach Art. 99 Abs. 1 BauG, sGS 731.1.
+[^6]: Art. 36 dieses G.
+[^7]: Art. 16 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0 in Verbindung mit Art. 14 der eidgV über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdverordnung) vom 29. Februar 1988, SR 922.01.
+[^8]: Insbesondere nach Art. 99 Abs. 1 BauG, sGS 731.1.
+[^9]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^10]: JV, sGS 853.11.
+[^11]: sGS 951.1.
+[^12]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^13]: Art. 17 und 18 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0, sowie Art. 65 dieses G.
 [^14]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^15]: JV, sGS 853.11.
-[^16]: sGS 951.1.
-[^17]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^18]: Art. 17 und 18 des BG über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz) vom 20. Juni 1986, SR 922.0, sowie Art. 65 dieses G.
-[^19]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^20]: SR 311.0.
-[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^23]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^24]: nGS 14–33 (sGS 853.1).
-[^25]: 1. Juni 1996.
-[^26]: 1. Juni 1996.
-[^27]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
-[^28]: 1. Juni 1996.
-[^29]: 1. Juni 1996.
+[^15]: SR 311.0.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^19]: nGS 14–33 (sGS 853.1).
+[^20]: 1. Juni 1996.
+[^21]: 1. Juni 1996.
+[^22]: Finanzdepartement; Art. 24 lit. m GeschR, sGS 141.3.
+[^23]: 1. Juni 1996.
+[^24]: 1. Juni 1996.
