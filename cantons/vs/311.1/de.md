@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/96812/de"
+version: "2015-07-03"
+source: "https://www.lexfind.ch/tolv/96816/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -381,6 +381,75 @@ Gesundheit fällt
 Das Departement, in dessen Aufgabenbereich die öffentliche Gesundheit fällt,
 ist die zuständige Behörde für die Meldung von Schwangerschaftsabbrüchen
 zu statistischen Zwecken (Art. 119 Abs. 5 StGB).
+Art. 28a 6 Auskunftspflicht
+1
+
+Die mit dem Straf- und Massnahmenvollzug betrauten Verwaltungsbehörden
+gewähren sich gegenseitig Hilfe und erteilen einander alle nötigen Auskünfte
+zur Erfüllung ihrer Aufgaben.
+2
+Die Justizbehörden, die Staatsanwaltschaft, die Kantonspolizei und die
+Gemeindepolizeien, ebenso wie die Dienststellen der Kantonsverwaltung und
+der kommunalen Verwaltungen liefern den mit dem Straf- und
+Massnahmenvollzug betrauten Justiz- und Verwaltungsbehörden die zur
+Erfüllung ihrer Aufgaben nötigen Auskünfte.
+3
+Die öffentlich-rechtlichen Partner des Bewährungsnetzes unterstehen der
+gleichen Auskunftspflicht.
+4
+Die Bestimmungen der Strafprozessordnung betreffend das Vorgehen bei
+Begehren um Akteneinsicht bleiben vorbehalten.
+Art. 28b 6 Meldepflicht
+1
+
+Der Psychiater und der Psychologe, die einen mutmasslich
+gemeingefährlichen Verurteilten behandeln (Art. 75a Abs. 1 Bst. a und Abs. 3
+StGB), der:
+a) zu einer stationären therapeutischen Massnahme (Art. 59 StGB),
+b) zu
+einer
+Behandlung
+wegen
+erheblich
+gestörter
+Persönlichkeitsentwicklung (Art. 61 StGB),
+
+311.1
+-8c) zu einer ambulanten Behandlung (Art. 63 StGB),
+d) zur Verwahrung (Art. 64 StGB),
+e) zu einer Bewährungshilfe (Art. 93 StGB),
+f) zu einer Weisung medizinischer oder psychotherapeutischer (Art. 94
+StGB),
+verpflichtet wurde, müssen schriftlich den Psychiater, der Mitglied der
+Kommission zur Beurteilung der Gemeingefährlichkeit ist (Art. 52 Abs. 2 lit.
+e), betreffend die relevanten Tatsachen, die vom Gesichtspunkt der
+öffentlichen Sicherheit aus einen Einfluss auf die laufenden Massnahmen, auf
+die Vollzugsöffnungen (Art. 75a Abs. 2 StGB) oder grundsätzlich auf die
+Beurteilung der Gefährlichkeit der betreuten Person haben können,
+informieren.
+2
+Sie beurteilen von Fall zu Fall, ob der Sachverhalt, von dem sie Kenntnis
+haben, eine relevante Tatsache im Sinne der Verordnung darstellt, ohne dabei
+eine Diagnose zu stellen oder über eine Rückfallgefahr zu befinden.
+3
+Der benachrichtigte Psychiater informiert unverzüglich den Straf- und
+Massnahmenvollzugsrichter (Art. 5) und die Dienststelle (Art. 18 lit. c) über
+das Vorhandensein der relevanten Tatsache, die ihm mitgeteilt worden ist. Es
+liegt an der zuständigen Strafbehörde, die nötigen superprovisorischen und
+vorsorglichen Massnahmen anzuordnen.
+4
+Die Dienststelle lädt die Kommission zur Beurteilung der
+Gemeingefährlichkeit unverzüglich vor und informiert sie über die gemeldete
+relevante Tatsache. Es liegt an ihr, die Situation des gemeingefährlichen
+Verurteilten abzuschätzen und dem Straf- und Massnahmenvollzugs¬richter
+und der Dienststelle Bericht zu erstatten.
+5
+Die für den Strafvollzug zuständige Verwaltungs- oder Gerichtsbehörde
+informiert den Psychiater oder den Psychologen über den Status des
+Verurteilten, gegenüber dem er eine Meldepflicht hat.
+6
+Nach Anhörung des Walliser Ärzteverbands und des Spital Wallis hält der
+Staatsrat die relevanten zu meldenden Tatsachen in einer Verordnung fest.
 Art. 29
 Verfahren
 1
@@ -402,6 +471,9 @@ der Beschwerde befassten Richters keine aufschiebende Wirkung zu.
 Geldstrafen, gemeinnützige Arbeit,
 Begleitmassnahmen, Strafregister
 
+311.1
+-9-
+
 2.1 Geldstrafe - Busse
 Art. 30
 Geldstrafe – Busse
@@ -410,9 +482,7 @@ Die Dienststelle gewährt dem Verurteilten in der Regel die Möglichkeit, die
 Geldstrafe oder Busse in Raten (Art. 35 Abs. 1, Art. 106 Abs. 5 StGB)
 aufgrund der Anzahl der Tagessätze oder der Höhe der Strafe zu bezahlen.
 Die Zahlung hat innerhalb von zwölf Monaten zu erfolgen. Bei Vorliegen
-
-311.1
--8wichtiger persönlicher, familiärer oder beruflicher Gründe kann die
+wichtiger persönlicher, familiärer oder beruflicher Gründe kann die
 Zahlungsfrist verdoppelt werden.
 2
 Bei nicht rechtzeitiger Bezahlung einer Rate wird das Vollzugsverfahren für
@@ -461,16 +531,17 @@ Die gemeinnützige Arbeit ist in der Freizeit zu leisten; sie ist unentgeltlich.
 2
 Die Reise- und Verpflegungszeiten gelten nicht als geleistete gemeinnützige
 Arbeit. Die Verpflegungs- und die Reisekosten zwischen Wohn- und
-Arbeitsort sind vom Verurteilten zu tragen.
+
+311.1
+- 10 Arbeitsort sind vom Verurteilten zu tragen.
 3
 Die gemeinnützige Arbeit ist während des von der zuständigen Behörde
 fallweise festgelegten Zeitraums zu leisten; dieser darf jedoch zwei Jahre nicht
 überschreiten. Grundsätzlich sind pro Woche mindestens zehn Arbeitsstunden
 zu leisten. Aus wichtigen Gründen kann der Strafvollzug vorläufig suspendiert
 werden.
-
-311.1
--9Die Dauer der gemeinnützigen Arbeit kann mit der in der
+4
+Die Dauer der gemeinnützigen Arbeit kann mit der in der
 Arbeitsgesetzgebung vorgesehenen Arbeitszeit kumuliert werden. Die
 wöchentliche Dauer der herkömmlichen Arbeitstätigkeit und jene der
 gemeinnützigen Arbeit darf jedoch die betroffene Person nicht jeglicher
@@ -483,8 +554,6 @@ wurde, anwendbar.
 6
 Der Verurteilte, der eine Strafe in Form von gemeinnütziger Arbeit verbüsst,
 ist durch den Staat zusätzlich gegen allfällige Unfallrisiken versichert.
-4
-
 Art. 33
 Verfahren
 1
@@ -519,6 +588,9 @@ die Dienststelle die Umwandlung des Strafrests.
 7
 Im Übrigen wird das Verfahren in einer Verordnung des Staatsrats geregelt.
 
+311.1
+- 11 -
+
 2.3 Bewährungshilfe - Weisungen - Freiwillige soziale Betreuung Verbotsmassnahmen
 Art. 34
 Urteil
@@ -526,9 +598,7 @@ Die richterliche Behörde entscheidet in ihrem Urteil über die Anordnung der
 Bewährungshilfe oder die Erteilung von Weisungen (Art. 44 Abs. 2, 46 Abs.
 2, 62 Abs. 3, 62a Abs. 1 und 5 lit. b und c, 63 Abs. 2, 64a Abs. 1, 87 Abs. 2,
 89 Abs. 2, 94, 95 Abs. 1 und 2 StGB).
-
-311.1
-- 10 Art. 35
+Art. 35
 Leistungsauftrag, interdisziplinäre Zusammenarbeit
 1
 Der Vollzug des die Bewährungshilfe anordnenden oder Weisungen
@@ -574,10 +644,15 @@ Art. 37
 Ambulante Massnahmen medizinischer Art
 Die Artikel 47 und 48 sind auf die Kostenübernahme von ambulanten
 Massnahmen medizinischer Art anwendbar.
-Art. 38 2
-1
+
+311.1
+- 12 Art. 38
+
+2
 
 Freiwillige soziale Betreuung
+
+1
 
 Indem er sich an einen Partner der Bewährungshilfe wendet, kann von der
 sozialen Betreuung profitieren:
@@ -587,14 +662,7 @@ b) der Verurteilte, welcher seine Strafe im offenen Vollzug verbüsst.
 2
 Im Bedarfsfall führt die Dienststelle die notwendigen Vorkehrungen bei den
 Partnern der Bewährungshilfe durch.
-
-311.1
-- 11 Art. 38a
-
-5
-
-Kontakt- und Rayonverbot
-
+Art. 38a 5 Kontakt- und Rayonverbot
 1
 
 Der Richter für den Straf- und Massnahmenvollzug ist die zuständige
@@ -637,7 +705,9 @@ c) Kontrolle und nötigenfalls Entfernung des Eintrags von Amtes wegen
 (Art. 369 StGB);
 d) Information der Öffentlichkeit und der betroffenen Behörden betreffend
 das informatisierte Strafregister.
-Art. 40
+
+311.1
+- 13 Art. 40
 Mitteilungsfrist
 1
 Alle der Eintragung unterworfenen Urteile und nachträglichen Entscheide
@@ -647,13 +717,10 @@ Behörde.
 2
 Die dem Departement ausgehändigte Kopie des Urteils enthält das Datum
 des Eintritts der Rechtskraft
-
-311.1
-- 12 Tritt das Urteil aufgrund einer Einsprache oder einer Berufung eines oder
+3
+Tritt das Urteil aufgrund einer Einsprache oder einer Berufung eines oder
 mehrer Verurteilter nur teilweise in Rechtskraft, wird dies auf der Kopie
 erwähnt.
-3
-
 Art. 41
 Auszug und Auskunft
 Die Mitteilung eines Strafregisterauszugs an Privatpersonen (Art. 371 StGB)
@@ -698,7 +765,9 @@ Mitgefangenen beachtet werden.
 Die Rekrutierung, die Aus- und Weiterbildung und die Arbeitsbedingungen
 müssen ermöglichen, dass das Personal die Betreuung der inhaftierten
 Personen auf hohem Niveau gewährleisten kann, in Übereinstimmung mit
-dem im Strafgesetzbuch für den Vollzug von freiheitsentziehenden Strafen
+
+311.1
+- 14 dem im Strafgesetzbuch für den Vollzug von freiheitsentziehenden Strafen
 und Massnahmen festgelegten Zielen.
 3
 Das Personal hat die Pflicht:
@@ -707,9 +776,7 @@ Menschenwürde zu behandeln;
 b) keinen unmittelbaren Zwang anzuwenden, mit Ausnahme von
 gerechtfertigter Notwehr, im Falle eines Fluchtversuchs oder einer
 Widersetzlichkeit gegen eine rechtmässige Anordnung; in diesen Fällen
-
-311.1
-- 13 darf die Anwendung unmittelbaren Zwangs nur als letztes Mittel erfolgen
+darf die Anwendung unmittelbaren Zwangs nur als letztes Mittel erfolgen
 und muss verhältnismässig sein;
 c) aktiv mit den Aufsichtsbehörden zusammenzuarbeiten.
 4
@@ -758,16 +825,17 @@ a) die Empfehlung des Ministerkomitees des Europarates zu den
 Europäischen Strafvollzugsgrundsätzen berücksichtigen;
 b) einen Lebensrahmen im Freiheitsentzug fördern, der so weit als möglich
 auf die positiven Aspekte des Lebens in der Gesellschaft ausgerichtet ist;
-c) die Rechte der inhaftierten Person nur so weit beschränken oder ihr nur so
+
+311.1
+- 15 c) die Rechte der inhaftierten Person nur so weit beschränken oder ihr nur so
 weit Pflichten auferlegen, wie es der Freiheitsentzug und das
 Zusammenleben in der Anstalt erfordern;
 d) die Anwendung von unmittelbaren Zwangsmassnahmen auf die Fälle
 begrenzen, bei denen sie für die Aufrechterhaltung der Ordnung, der
 Sicherheit und des Anstaltsbetriebs unumgänglich sind, oder wenn die
 Belange der öffentlichen Sicherheit es erfordern.
-
-311.1
-- 14 Die Beschwerde gegen eine Disziplinarsanktion ist bei einem Einzelrichter
+3
+Die Beschwerde gegen eine Disziplinarsanktion ist bei einem Einzelrichter
 des Kantonsgerichts einzureichen. Sie hat, unter Vorbehalt eines gegenteiligen
 Entscheids des befassten Richters, keine aufschiebende Wirkung. Im Übrigen
 ist
@@ -779,8 +847,6 @@ Verwaltungsverfahren
 und
 die
 Verwaltungsrechtspflege anwendbar.
-3
-
 Art. 45
 Arbeit, Arbeitsentgelt
 1
@@ -824,7 +890,9 @@ an den Staatsrat angefochten werden. Dessen Entscheid unterliegt der
 Beschwerde ans Kantonsgericht. Der Anspruch des Staats verjährt mit Ablauf
 eines Jahres, in jedem Fall aber mit Ablauf von zehn Jahren seit der
 definitiven Entlassung.
-Art. 47
+
+311.1
+- 16 Art. 47
 
 Heilungskosten
 a) nach KVG versicherter Gefangener
@@ -832,9 +900,8 @@ a) nach KVG versicherter Gefangener
 Das Bundesgesetz über die Krankenversicherung (KVG) regelt die
 Kostenübernahme für Leistungen, die für einen nach KVG versicherten
 Gefangenen erbracht werden.
-
-311.1
-- 15 Die Übernahme der Prämien der obligatorischen Krankenpflegeversicherung,
+2
+Die Übernahme der Prämien der obligatorischen Krankenpflegeversicherung,
 des Franchisebetrages, des die Franchise übersteigenden Selbstbehalts und des
 Kostenbeitrags an die Spitalkosten werden durch die Gesetzgebung des
 Kantons bestimmt, in welchem sich der Gefangene im Zeitpunkt seiner
@@ -847,8 +914,6 @@ seiner Verurteilung gewöhnlich aufgehalten hat.
 4
 Die nicht durch das KVG gedeckten Behandlungskosten stellen Kosten des
 Straf- und Massnahmenvollzugs dar.
-2
-
 Art. 48 2
 
 b) nicht nach KVG versicherter Gefangener
@@ -886,7 +951,9 @@ Art. 50
 Stationäre therapeutische Behandlung
 Ohne anders lautende Vereinbarung regeln die Artikel 47 bis 49 die Tragung
 der Heilungskosten bei Einweisung in eine therapeutische Einrichtung.
-Art. 51
+
+311.1
+- 17 Art. 51
 Berufliche Unfall- und Krankheitsgefahren
 1
 Arbeitet der Gefangene im Arbeitsexternat ausserhalb der Anstalt, informiert
@@ -901,9 +968,6 @@ der
 beruflichen
 Unfallund
 Krankheitsgefahren.
-
-311.1
-- 16 -
 
 4. Abschnitt:
 
@@ -942,7 +1006,9 @@ Der Straf- und Massnahmenvollzugsrichter und die Dienststelle können der
 Kommission andere Gefangene zur Beurteilung unterbreiten.
 
 4. Kapitel:
-Art. 54 1
+Art. 54
+1
+
 1
 
 Begnadigungsrecht
@@ -957,7 +1023,9 @@ richten.
 2
 Das Begnadigungsgesuch muss begründet und begleitet sein von:
 a) den zur Prüfung des Falles notwendigen Akten;
-b) den Unterlagen, die alle nützlichen Auskünfte geben über die persönliche,
+
+311.1
+- 18 b) den Unterlagen, die alle nützlichen Auskünfte geben über die persönliche,
 familiäre, berufliche und finanzielle Situation des Gesuchstellers;
 c) einer Kopie des Urteils oder der Urteile, die sich auf die Sache beziehen;
 d) einem Auszug aus dem Strafregister;
@@ -967,9 +1035,7 @@ einer kurzen Begründung, warum diese Zahlung nicht erfolgt ist.
 Wenn diese Bedingungen erfüllt sind, ist das Gesuch unverzüglich zu
 behandeln. Sind sie nicht vorhanden, wird nach erfolgter Mahnung das
 Gesuch aufgrund der Akten durch den Grossen Rat für unzulässig erklärt.
-
-311.1
-- 17 Art. 55
+Art. 55
 Untersuchung, Bericht
 1
 Der Staatsrat untersucht den Fall und erstellt einen Bericht, der den
@@ -1014,25 +1080,28 @@ nach Ablauf eines Jahres seit dem Entscheid wieder gestellt werden.
 Vorbehalten bleiben ausserordentliche Umstände, welche vom Gesuchsteller
 ordnungsgemäss geltend gemacht werden müssen.
 
+311.1
+- 19 -
+
 5. Kapitel:
-Art. 59 2
-1
+Art. 59
+
+2
 
 Kantonales Strafrecht
 
 Materielles Recht und Verfahrensrecht
+
+1
 
 Die Bestimmungen des Ersten Buchs des Strafgesetzbuchs, ausgenommen
 jene über die Umwandlung der Busse und über die gemeinnützige Arbeit, sind
 für die Ahndung von Widerhandlungen gegen kantonales oder kommunales
 Recht anwendbar. Die besonderen Bestimmungen der kantonalen oder
 kommunalen Gesetzgebung bleiben vorbehalten.
-
-311.1
-- 18 Das Verfahren wird von der Schweizerischen Strafprozessordnung und ihrer
-Einführungsgesetzgebung geregelt.
 2
-
+Das Verfahren wird von der Schweizerischen Strafprozessordnung und ihrer
+Einführungsgesetzgebung geregelt.
 Art. 60
 Gemeindereglemente
 Im Rahmen der Bundesgesetzgebung und Artikel 61 des vorliegenden
@@ -1078,7 +1147,9 @@ Art. 64
 Übergangsregelung
 Die Bestimmungen des vorliegenden Gesetzes, welche die Zuständigkeiten
 der Gerichts- und Verwaltungsbehörden regeln, finden für den Vollzug der
-unter altem Recht ergangenen Strafurteile Anwendung.
+
+311.1
+- 20 unter altem Recht ergangenen Strafurteile Anwendung.
 Art. 65
 Änderung bisherigen Rechts
 1. Das Gesetz über die Gerichtsbehörden vom 27. Juni 2000 wird wie folgt
@@ -1092,9 +1163,7 @@ durch
 das
 Einführungsgesetz
 zur
-
-311.1
-- 19 Schweizerischen Strafprozessordnung (EGStPO) vom 11. Februar 2009;
+Schweizerischen Strafprozessordnung (EGStPO) vom 11. Februar 2009;
 SGS/VS 312.0)
 3. Das
 Gesetz
@@ -1144,7 +1213,9 @@ für bedingte Entlassung vom 26. März 1997;
 e) das Reglement zur Beurteilung der Gemeingefährlichkeit von Straftätern
 vom 9. April 1997;
 f) das Reglement über die Schutzaufsicht vom 14. Oktober 1992;
-g) die Ausführungsverordnung zur Verordnung 3 zum Schweizerischen
+
+311.1
+- 21 g) die Ausführungsverordnung zur Verordnung 3 zum Schweizerischen
 Strafgesetzbuch über die gemeinnützige Arbeit vom 18. August 1999
 (VGA);
 2
@@ -1157,9 +1228,7 @@ Gesetzes und erlässt die notwendigen Vollziehungsbestimmungen.
 2
 Bis zum Inkrafttreten der im vorliegenden Gesetz vorgesehenen
 Verordnungen und Reglemente bleiben die vom Staatsrat in Vollziehung des
-
-311.1
-- 20 Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 16. Mai 1990
+Einführungsgesetzes zum Schweizerischen Strafgesetzbuch vom 16. Mai 1990
 erlassenen Verordnungen und Reglemente, soweit sie den vorgenannten
 Bestimmungen nicht widersprechen, in Kraft.
 Art. 69
@@ -1173,6 +1242,10 @@ So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14.
 September 2006.
 Der Präsident des Grossen Rates: Albert Bétrisey
 Der Chef des Parlamentsdienstes: Claude Bumann
+
+Übergangsbestimmungen der Ändergung vom. 12. März 2015
+Die Artikel 28a und 28b gelten ab ihrem Inkrafttreten für die laufenden
+Massnahmen.
 Titel und Änderungen
 1
 
@@ -1191,13 +1264,6 @@ Verfolgung und Beurteilung von
 Übertretungen des kantonalen und
 kommunalen Rechts und die Verhängung von
 Ordnungsbussen vom 13.09.2012
-4
-Fassung gemäss Dekret vom 13.12.2012
-(gültig längstens bis zum 31.12.2017)
-5
-Änderung vom 13. November 2014
-
-Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
 GS/VS 2006, 25;
@@ -1216,13 +1282,29 @@ Abl. Nr. 39/2012
 
 1.01.2013
 
+1.03.2009
+
+311.1
+- 22 4
+
+Fassung gemäss Dekret vom 13.12.2012
+(gültig längstens bis zum 31.12.2017)
+5
+Änderung vom 13. November 2014
+6
+
+Powered by TCPDF (www.tcpdf.org)
+
+Änderung vom 12. März 2015
+
 Abl. Nr. 51/2012
 
 1.01.2013
 
 Abl. Nr. 51/2014;
 Abl. Nr. 4/2015
+Abl. Nr. 14/2015;
+Abl. Nr. 27/2015
 
 01.01.2015
-
-1.03.2009
+03.07.2015
