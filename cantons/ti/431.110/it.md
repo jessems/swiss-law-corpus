@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "431.110"
 title: "Regolamento della legge sugli aiuti allo studio"
 lang: "it"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/130655/it"
+version: "2015-07-03"
+source: "https://www.lexfind.ch/tolv/130657/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23220"
 format: "pdf"
 ---
@@ -138,6 +138,10 @@ dispongono di alcuna tassazione relativa al periodo fiscale determinante.
 3La decisione provvisoria determina il periodo fiscalmente determinante o le entrate determinanti
 che saranno alla base della decisione definitiva.
 
+Indipendenza economica dai genitori
+1
+Art. 7a Il salario netto mensile corrisponde a un reddito annuo netto di fr. 30’000.– (fr. 2’500.–
+netti mensili per 12 mensilità).
 Reddito ipotetico
 Art. 8
 Nei casi di cui all’art. 12 cpv. 2 della legge, se può essere ragionevolmente pretesa
@@ -191,11 +195,14 @@ Il minimo vitale e il supplemento d’integrazione sono definiti dalle direttive
 
 Capitolo quinto
 Procedura
+1
+
+Art. introdotto dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 384.
+
 Richiesta
 Art. 14
 La richiesta di aiuto allo studio è presentata mediante l’apposito formulario dal
 richiedente e dev’essere sottoscritta, oltre che dal richiedente, anche dai suoi genitori,
-
 dall’eventuale coniuge, partner registrato o partner convivente e altro rappresentante legale. Se il
 richiedente è minorenne, la richiesta è presentata in sua vece dai suoi genitori o da chi ne detiene
 l’autorità parentale oppure, in caso di tutela, dal tutore.
