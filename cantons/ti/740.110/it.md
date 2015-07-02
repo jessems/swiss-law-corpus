@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "740.110"
 title: "Regolamento sull’utilizzazione dell’energia"
 lang: "it"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/127819/it"
+version: "2015-07-03"
+source: "https://www.lexfind.ch/tolv/127824/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22799"
 format: "pdf"
 ---
@@ -67,19 +67,16 @@ c) esegue direttamente oppure tramite incarichi a terzi, i controlli, le indagin
 la messa in esercizio degli impianti nuovi, modificati o risanati, con facoltà di richiedere al loro
 titolare la presentazione di rapporti o perizie atti ad attestarne la conformità;
 
+d) sorveglia la corretta osservanza delle norme applicabili in materia di risparmio energetico.
+4…2
+
 1
 
-d) sorveglia la corretta osservanza delle norme applicabili in materia di risparmio energetico.
-4L’Ufficio della protezione dell’aria (in seguito UPA) è responsabile dell’applicazione dell’art. 17 sui
-generatori di calore con sfruttamento della condensazione.
-5I Municipi provvedono alla verifica del rispetto delle prescrizioni sugli edifici, gli impianti e le
-installazioni nell’ambito delle competenze a loro assegnate dalla legislazione in materia edilizia e
-rispettivamente da quella in materia energetica.
 Definizioni
 1Le definizioni formulate all’art. 1 dell’Ordinanza sull’energia (OEn) del 7 dicembre
 Art. 3
 1998, come pure al capitolo 1 (Terminologia) della norma SIA 380/1 «L’energia termica
-2
+3
 nell’edilizia» valgono fintanto che appaiono in modo analogo nel presente regolamento.
 2Inoltre i seguenti termini presenti nel regolamento sono definiti:
 a) Costruzione / edificio: manufatto, appoggiato o affondato nel terreno, artificiale, destinato a
@@ -105,7 +102,7 @@ e dell’igiene dell’aria, devono essere concepiti ed eseguiti conformemente a
 valgono quale «stato della tecnica» le esigenze e i metodi di calcolo delle vigenti norme e
 raccomandazioni edite dalle associazioni professionali o dalla Conferenza dei direttori cantonali
 dell’energia (in seguito EnDK) o dalla Conferenza dei servizi cantonali dell’energia (in seguito
-3
+4
 EnFK). La pubblicazione di tali norme è curata dall’UACER.
 Deroghe generali
 1Se delle condizioni straordinarie rendono eccessivamente difficoltoso e sproporzionato
@@ -128,16 +125,18 @@ sono quelli stabiliti dai cpv. da 2 a 8, eccetto per i locali frigoriferi e di c
 spazi coperti con strutture pressostatiche che sono regolati separatamente.
 2Per la verifica dell’isolamento termico si applicano le due procedure definite nella norma SIA
 380/1 «L’energia termica nell’edilizia» con le seguenti delimitazioni:
+a) Il rispetto delle esigenze puntuali per l’isolamento termico delle singole parti dell’involucro
+costruttivo:
 1
 
 Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+Cpv. abrogato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 382.
 3
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+4
 Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
 2
 
-Il rispetto delle esigenze puntuali per l’isolamento termico delle singole parti dell’involucro
-costruttivo:
 – per i nuovi edifici, e per i nuovi elementi costruttivi nel caso di trasformazioni o
 cambiamenti di destinazione, devono essere soddisfatte le esigenze secondo l’allegato
 1a);
@@ -146,12 +145,12 @@ trasformazione o da un cambiamento di destinazione, si applicano le esigenze sec
 l’allegato 1b).
 b) Il rispetto delle esigenze globali sottoforma del calcolo del fabbisogno specifico di calore per il
 riscaldamento e la produzione di acqua calda sanitaria. L’esigenza specifica da soddisfare
-4
+5
 deve essere calcolata utilizzando i valori indicati nell’allegato 1c).
 3La stesura del giustificativo tramite le esigenze globali si effettua con i dati climatici di una delle
 seguenti stazioni climatiche: Locarno-Monti, Lugano, Magadino, Robbia, San Bernardino. In base
 alla località in cui sorge l’edificio e alla similitudine del clima viene determinata la stazione di
-5
+6
 riferimento, secondo la lista di collegamento pubblicata dall’UACER.
 4Nel calcolo e nella valutazione delle esigenze puntuali non sono applicabili le correzioni
 climatiche.
@@ -169,8 +168,6 @@ in precedenza.
 8Nelle trasformazioni e nei cambiamenti di destinazione le esigenze puntuali valgono per tutti gli
 elementi costruttivi che sono stati toccati da trasformazione, da cambiamento di destinazione o
 che sono sostituiti.
-a)
-
 Esigenze e verifiche concernenti
 la protezione termica estiva
 1Le esigenze per la protezione termica estiva devono essere verificate, in base allo
@@ -185,7 +182,7 @@ sono quelle dettate dallo stato della tecnica.
 secondo lo stato della tecnica.
 4Nel caso dell’installazione di singole unità di raffreddamento fisse per appartamento o per locale,
 l’UACER può esigere delle verifiche supplementari per le esigenze e i provvedimenti di protezione
-6
+7
 estiva in base allo stato della tecnica.
 Deroghe
 1Delle deroghe al rispetto delle esigenze in materia d’isolamento termico invernale
@@ -198,18 +195,16 @@ c) gli edifici la cui licenza di costruzione è limitata a non più di tre anni 
 d) i cambiamenti di destinazione che non implicano un elevamento della temperatura ambiente
 e, di conseguenza, non portano ad un innalzamento della differenza di temperatura tra interno
 e esterno misurata al livello dell’involucro termico dell’edificio.
-4
-
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-6
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+2Sono dispensati dal rispetto delle esigenze in materia d’isolamento termico invernale
+sull’involucro secondo l’art. 6 i cambiamenti di destinazione che non comportano un aumento o un
 5
 
-2Sono
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+7
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+6
 
-dispensati dal rispetto delle esigenze in materia d’isolamento termico invernale
-sull’involucro secondo l’art. 6 i cambiamenti di destinazione che non comportano un aumento o un
 abbassamento della temperatura ambiente e che di conseguenza non aumentano la differenza di
 temperatura misurata al livello dell’involucro termico dell’edificio.
 3Sono dispensati dal rispetto delle esigenze in materia di protezione termica estiva secondo l’art.
@@ -243,7 +238,7 @@ soddisfare le esigenze richieste nella raccomandazione «Serre riscaldate» dell
 raccomandazione «spazi riscaldati realizzati con strutture pressostatiche» dell’EnFK.
 Esigenze energetiche accresciute per gli
 edifici pubblici, parastatali o sussidiati
-7
+8
 1Gli edifici nuovi e le trasformazioni di proprietà pubblica, parastatale o sussidiati
 Art. 11
 dall’ente pubblico devono essere certificati secondo gli standard MINERGIE®.
@@ -255,44 +250,50 @@ valori previsti per gli edifici nuovi (Allegato 1a).
 Capitolo terzo
 Esigenze accresciute a favore dell’uso di energia rinnovabile
 Parte massima di energia non rinnovabile
-8
-1Gli edifici nuovi e gli ampliamenti di edifici esistenti (sopraelevazioni, annessi, ecc.) e
+9
+1La costruzione di nuovi edifici, la ricostruzione o la costruzione sostitutiva di edifici
 Art. 12
-le trasformazioni assimilabili al nuovo devono essere costruiti ed equipaggiati in modo che
-l’energia non rinnovabile copra al massimo l’80% del fabbisogno ammissibile di calore per il
-riscaldamento e l’acqua calda sanitaria.
-2In aggiunta gli edifici abitativi con più di due unità d’uso di nuova costruzione, i loro ampliamenti,
-così come quelli esistenti soggetti a risanamento completo del sistema di riscaldamento e/o di
-quello di produzione di acqua calda sanitaria, devono essere muniti di collettori solari termici così
-da coprire almeno il 30% del fabbisogno energetico per la produzione di acqua calda sanitaria.
+demoliti o distrutti e gli ampliamenti sono realizzati in modo che l’energia non rinnovabile copra al
+massimo l’80% del fabbisogno ammissibile di calore per il riscaldamento e l’acqua calda sanitaria.
+2Gli edifici abitativi con tre o più unità d’uso di nuova costruzione, i loro ampliamenti, così come
+quelli esistenti soggetti a risanamento completo del sistema di riscaldamento e/o di quello di
+produzione di acqua calda sanitaria devono essere muniti di collettori solari termici così da coprire
+almeno il 30% del fabbisogno energetico per la produzione di acqua calda sanitaria.
+Il risanamento completo del sistema di riscaldamento e/o di quello di produzione di acqua calda
+sanitaria è da intendersi comprensivo del sistema di distribuzione del calore.
 3Sono esentati dalle esigenze dei cpv. 1 e 2 gli ampliamenti di edifici esistenti quando la parte
 nuova ha una superficie di riferimento energetico inferiore a 50 m 2, oppure essa rappresenta
 meno del 20% della superficie di riferimento energetico della parte esistente, ma senza superare i
 1000 m2.
 4Sono esentati dall’esigenza del cpv. 2 gli edifici:
-7
 8
 
 Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+Art. modificato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 382; precedente modifica: BU 2014,
+553.
+9
 
-–
-–
-–
-–
+a)
+b)
+c)
+d)
+e)
 
 per i quali è dimostrabile uno scarso potenziale solare;
-facenti parte di nuclei storici protetti o protetti quali beni culturali;
+situati nei nuclei e negli insediamenti elencati nell’inventario federale degli insediamenti
+svizzeri da proteggere d’importanza nazionale (ISOS);
+protetti ai sensi della legge sulla protezione dei beni culturali del 13 maggio 1997 o situati nei
+relativi perimetri di rispetto;
 allacciati ad una rete di teleriscaldamento;
-che soddisfano la soluzione standard lett. g) o la soluzione standard lett. f) dell’art. 14 cpv. 1 e
-che sono muniti di un impianto fotovoltaico di potenza pari ad almeno 6 W per ogni m 2 di
+che soddisfano la soluzione standard lett. f) o la soluzione standard lett. g) dell’art. 14 cpv. 1 e
+che sono muniti di un impianto fotovoltaico di potenza pari ad almeno e per ogni m 2 di
 superficie di riferimento energetica (AE), concepito in modo da prevedere l’autoconsumo.
 
 Principi di calcolo
 1Il fabbisogno termico ammesso per gli edifici nuovi è determinato sommando il valore
 Art. 13
 limite per il fabbisogno termico per il riscaldamento con quello per la produzione di acqua calda
-9
+10
 sanitaria calcolati secondo le condizioni d’utilizzazione standard stabilite nella norma SIA 380/1.
 2L’elettricità destinata al riscaldamento e all’acqua calda sanitaria è ponderata con un fattore 2.
 3Negli edifici dotati di una installazione meccanica di ventilazione, il calcolo dei bisogni termici per
@@ -301,20 +302,20 @@ ventilazione includendo la domanda d’energia per il trasporto dell’aria. Il 
 medio deve corrispondere a quello fissato dalle condizioni d’utilizzazione standard. L’apporto di
 aria fresca deve comunque soddisfare le esigenze minime per l’igiene dell’aria interna.
 Giustificativo tramite le soluzioni standard
-10
+11
 1L’esigenza richiesta nell’art. 12 cpv. 1 è considerata soddisfatta quando il progetto
 Art. 14
 risponde ad una delle seguenti soluzioni standard realizzate secondo le regole dell’arte:
 a) Isolamento termico maggiorato:
 – Valori U degli elementi costruttivi opachi verso l’esterno ≤ 0,12 W/m 2K, valore U delle
-finestre ≤ 1,0 W/m 2K.
+finestre ≤ 1,0 W/m2K.
 b) Isolamento termico maggiorato, aerazione controllata:
 – Valori U degli elementi costruttivi opachi verso l’esterno ≤ 0,15 W/m 2K, valore U delle
 finestre ≤ 1,0 W/m 2K.
 – Impianto di aerazione controllata con immissione e aspirazione d’aria e recupero di calore.
 c) Isolamento termico maggiorato, collettori solari ≥ 2% AE:
 – Valori U degli elementi costruttivi opachi verso l’esterno ≤ 0,15 W/m 2K, valore U delle
-finestre ≤ 1,0 W/m2K.
+finestre ≤ 1,0 W/m 2K.
 – Collettori solari, per la produzione di acqua calda sanitaria, con una superficie pari almeno
 al 2% della superficie di riferimento energetica (AE). La superficie dei collettori solari
 vetrati corrisponde alla superficie netta dell’assorbitore con rivestimento selettivo.
@@ -339,15 +340,16 @@ e acqua calda) per tutto l’edificio senza ulteriori appoggi elettrici. La temp
 di andata per il riscaldamento è di 35° C.
 h) Aerazione controllata, collettori solari ≥ 5% AE:
 – Impianto di aerazione controllata con immissione e aspirazione d’aria e recupero di calore;
-– Collettori solari, per la produzione di acqua calda sanitaria, con una superficie pari almeno
-al 5% della superficie di riferimento energetica (AE). La superficie dei collettori solari
-vetrati corrisponde alla superficie netta dell’assorbitore con rivestimento selettivo.
-9
 10
+11
 
 Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
 Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
 
+– Collettori solari, per la produzione di acqua calda sanitaria, con una superficie pari almeno
+al 5% della superficie di riferimento energetica (AE). La superficie dei collettori solari
+vetrati corrisponde alla superficie netta dell’assorbitore con rivestimento selettivo.
+i)
 Collettori solari ≥ 7% AE:
 – Collettori solari, per la produzione di acqua calda sanitaria e il riscaldamento, con una
 superficie pari almeno al 7% della superficie di riferimento energetica (AE). La superficie
@@ -367,11 +369,9 @@ calda sanitaria.
 solari per la produzione di acqua calda sanitaria con una superficie pari almeno al 2% della
 superficie di riferimento energetico (AE) dell’edificio. La superficie dei collettori solari vetrati
 corrisponde alla superficie netta dell’assorbitore con rivestimento selettivo.
-i)
-
 Esigenze accresciute per le energie rinnovabili
 negli edifici pubblici, parastatali o sussidiati
-11
+12
 1Di principio non è ammessa l’installazione di sistemi alimentati con combustibili fossili
 Art. 15
 per il riscaldamento e la produzione di acqua calda sanitaria in edifici pubblici, parastatali o
@@ -395,29 +395,35 @@ Art. 16
 produzione di calore devono di regola essere concepiti come impianti di cogenerazione per la
 produzione di elettricità, calore e/o freddo.
 2L’UACER può esigere in questi casi la presentazione di uno studio di fattibilità tecnica ed
-12
+13
 economica.
 Generatori di calore con sfruttamento
 della condensazione
-13
-1Gli impianti a combustione installati nei nuovi edifici, così come quelli sostituiti negli
+14
+1Gli impianti a combustione alimentati a olioEL o a gas installati nei nuovi edifici, così
 Art. 17
-edifici esistenti, devono sfruttare la tecnologia della condensazione. Vale la definizione di
-«impianto a condensazione» indicata all’art. 6 delle Direttive per i controlli della combustione.
+come quelli sostituiti negli edifici esistenti, devono sfruttare la tecnologia della condensazione. La
+definizione di “impianto a condensazione” è indicata all’art. 6 delle Direttive per i controlli della
+EL
+15
+combustione degli impianti alimentati con olio o gas e potenza termica pari o inferiore a 1 MW.
 2…
-3…
-4Deroghe possono essere ammesse per gli impianti ad aria calda, per gli impianti in cui la
-temperatura di mandata deve superare i 110° C, e per gli impianti speciali ai sensi dell’art. 5 delle
-Direttive per i controlli della combustione.
-11
+12
 
 Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553; precedente modifica: BU
 2013, 91.
-12
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
 13
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+14
 Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+15
+Cpv. modificato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 382.
 
+3…
+4Deroghe possono essere ammesse per gli impianti ad aria calda, per gli impianti in cui la
+
+temperatura di mandata deve superare i 110° C, e per gli impianti speciali ai sensi dell’art. 5 delle
+Direttive per i controlli della combustione.
 Scaldacqua e accumulatori di calore
 1L’isolante termico degli scaldacqua come pure quella degli accumulatori per l’acqua
 Art. 18
@@ -475,13 +481,13 @@ recupero del calore, o di un sistema per l’utilizzo del calore espulso qualora
 estratta supera i 1000 m 3/h e il tempo di esercizio supera le 500 h/anno. In questo senso più
 impianti semplici di estrazione dell’aria nello stesso edificio sono da considerare come un unico
 impianto.
+
 3Deroghe o alleggerimenti possono essere concessi quando il volume d’aria estratta non supera i
 1000 m3/h e/o il tempo d’esercizio non supera le 500 h/anno. Se nel medesimo edificio vi sono più
+
 sistemi meccanici di ventilazione o di estrazione dell’aria questi sono da considerare al pari di un
 unico impianto.
-
 4La velocità dell’aria, rapportata alla sezione netta, deve essere inferiore a 2 m/s negli apparecchi
-
 mentre nei canali di distribuzione non deve superare le seguenti velocità:
 Fino a
 1 000 m3/h 3 m/s
@@ -526,7 +532,7 @@ gestita secondo lo stato della tecnica.
 specificato al cpv. 1 può essere eccezionalmente ammesso a dipendenza dell’utilizzazione
 particolare dell’edificio, del locale o della sua posizione. In questi casi l’UACER può chiedere di
 dimostrare il fabbisogno di raffreddamento in accordo alle norme SIA 382/1 e 382/2 e al quaderno
-14
+16
 tecnico SIA 2044.
 5La tipologia dell’edificio non è motivo sufficiente per giustificare la realizzazione di un impianto di
 climatizzazione.
@@ -541,17 +547,19 @@ riscaldamento, è considerato quale riscaldamento d’appoggio ogni installazion
 un impianto di riscaldamento principale che non è in grado di coprire totalmente il fabbisogno
 di potenza;
 d) riscaldamenti di soccorso a resistenza elettrica.
-2Sono nondimeno ammessi i riscaldamenti di soccorso per le pompe di calore quando la
-temperatura esterna è inferiore alla temperatura minima di calcolo o per gli impianti di
-riscaldamento a legna, a carica manuale, con una potenza che copre al massimo il 50% del
-fabbisogno.
-14
+16
 
 Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
 
-3L’URE può concedere delle deroghe o degli alleggerimenti in casi giustificati, se sono stati
+2Sono
 
+nondimeno ammessi i riscaldamenti di soccorso per le pompe di calore quando la
+temperatura esterna è inferiore alla temperatura minima di calcolo o per gli impianti di
+riscaldamento a legna, a carica manuale, con una potenza che copre al massimo il 50% del
+fabbisogno.
+3L’UACER può concedere delle deroghe o degli alleggerimenti in casi giustificati, se sono stati
 adottati tutti i provvedimenti per ridurre la potenza e il fabbisogno e non è possibile la posa di un
+17
 altro sistema di riscaldamento.
 Valori limite per il fabbisogno di elettricità
 1Negli edifici nuovi, nelle trasformazioni o nei cambiamenti di destinazione che toccano
@@ -559,6 +567,7 @@ Art. 24
 una superficie di riferimento energetico (SRE) superiore a 1000 m 2 occorre verificare e
 comprovare il rispetto dei valori limite per il fabbisogno d’elettricità annuo secondo la Norma SIA
 380/4 «L’energia elettrica nella costruzione» edizione 2006, per l’illuminazione E’Li, la ventilazione
+18
 E’V o la ventilazione/climatizzazione E’Vc.
 2Le esigenze di cui al cpv. 1 non si applicano agli edifici o alle parti che rientrano nelle categorie I
 e II della Norma SIA (abitazioni plurifamiliari e monofamiliari).
@@ -583,7 +592,7 @@ a) la sicurezza delle persone e delle cose o la protezione di equipaggiamenti te
 b) delle misure costruttive (protezione tramite copertura) o delle misure di esercizio (sgombero
 della neve) sono impossibili o richiedono dei mezzi sproporzionati;
 c) il sistema di riscaldamento all’aperto è equipaggiato di una regolazione termica ed
-15
+19
 igrometrica.
 3Il Dipartimento può emanare delle direttive per regolare l’utilizzazione di sistemi di riscaldamento
 mobili all’aperto.
@@ -603,25 +612,29 @@ regolare a distanza (per es. tramite telefono, SMS, internet) almeno due livelli
 ambiente.
 2Nelle nuove residenze plurifamiliari, con un sistema di riscaldamento automatico, destinate ad
 essere utilizzate in maniera discontinua, ogni singolo appartamento deve essere dotato di un
+
+17
+
+Cpv. modificato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 382.
+Cpv. modificato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 382.
+19
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+18
+
 sistema per regolare a distanza almeno due livelli di temperatura ambiente (per es. tramite
 telefono, SMS, internet).
 3Le stesse prescrizioni sono applicabili alle residenze plurifamiliari esistenti, con un sistema di
 riscaldamento automatico, nel caso della sostituzione della distribuzione e la resa del calore e a
 quelle monofamiliari nel caso della sostituzione del generatore di calore.
 Sfruttamento del calore residuo
-15
-
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-
 1Il calore residuo, in particolare quello proveniente dalla produzione di freddo e da
 Art. 28
 processi artigianali o industriali, deve sempre essere recuperato nel limite consentito dalle
 condizioni d’esercizio, dalla fattibilità tecnica ed economica.
 2L’UACER può chiedere l’allestimento di un bilancio energetico e delle verifiche sul potenziale
 calore residuo a disposizione e delle valutazioni sulla fattibilità tecnica ed economica del suo
-16
+20
 sfruttamento.
-
 Capitolo quinto
 Conteggio individuale delle spese per il riscaldamento e per l’acqua calda
 Equipaggiamento obbligatorio
@@ -630,11 +643,14 @@ Art. 29
 d’uso devono essere equipaggiate con i necessari apparecchi per la determinazione individuale
 del consumo di energia termica per il riscaldamento e l’acqua calda sanitaria.
 2Nel caso di superfici riscaldanti, l’elemento costruttivo che separa il sistema di emissione del
-calore e l’unità d’uso adiacente, deve presentare un valore U ≤ 0,7 W/m 2K.
+calore e l’unità d’uso adiacente, deve presentare un valore U ≤ 0,7 W/m2K.
 3Gli edifici esistenti con la produzione del calore centralizzata per cinque o più unità d’uso nel caso
 del risanamento completo del sistema di riscaldamento e/o dell’acqua calda sanitaria devono
 essere equipaggiate con i necessari apparecchi per la determinazione individuale del consumo
-termico per il riscaldamento e l’acqua calda sanitaria.
+termico per il riscaldamento e l’acqua calda sanitaria. Il risanamento completo del sistema di
+riscaldamento e/o di quello di produzione di acqua calda sanitaria è da intendersi comprensivo del
+21
+sistema di distribuzione del calore.
 4Gruppi di edifici esistenti con la produzione del calore centralizzata devono essere equipaggiate
 con i necessari apparecchi per la determinazione del consumo termico per il riscaldamento e
 l’acqua calda sanitaria per ogni edificio quando più del 75% dell’involucro di uno o più edifici è
@@ -663,7 +679,14 @@ per la produzione di energia elettrica
 Art. 32
 ammessa solo per impianti di soccorso o per prove tecniche di funzionamento il cui tempo di
 esercizio è inferiore a 50 ore all’anno.
+20
+21
+
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+Cpv. modificato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 382.
+
 2L’esercizio d’impianti per la produzione di energia elettrica alimentati con combustibili fossili è
+
 ammesso soltanto a condizione che il calore residuo venga completamente utilizzato in maniera
 conforme allo stato della tecnica. Fanno eccezione gli impianti che non possono essere allacciati
 alla rete elettrica pubblica e dove i costi di questo allacciamento oppure del recupero di calore
@@ -673,16 +696,12 @@ rinnovabili è ammesso soltanto a condizione che la maggior parte del calore res
 utilizzato in maniera conforme allo stato della tecnica. Fanno eccezione gli impianti che non
 possono essere allacciati alla rete di distribuzione del gas o dove i costi di questo allacciamento
 oppure del recupero di calore risultino sproporzionati.
-16
-
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-
 4L’esercizio d’impianti per la produzione di energia elettrica alimentati con combustibili rinnovabili
-
 solidi o liquidi è ammesso soltanto a condizione che la maggior parte del calore residuo venga
 utilizzato conformemente allo stato della tecnica.
-5L’URE può chiedere l’allestimento di un bilancio energetico e ambientale complessivo, e delle
+5L’UACER può chiedere l’allestimento di un bilancio energetico e ambientale complessivo e delle
 valutazioni sulla fattibilità tecnica ed economica dello sfruttamento di tutto il calore residuo a
+22
 disposizione.
 Capitolo settimo
 Grandi consumatori di energia
@@ -691,7 +710,7 @@ Grandi consumatori di energia
 Art. 33
 proprio consumo energetico e ad adottare delle ragionevoli misure costruttive e/o organizzative
 per l’ottimizzazione del fabbisogno energetico, come ad esempio la designazione di un
-17
+23
 responsabile per le questioni energetiche.
 2Sono considerati dei grandi consumatori i soggetti per i quali:
 a) il cui consumo annuo lordo di calore supera i 5 GWh; oppure
@@ -723,8 +742,15 @@ in materia energetica
 1Per ogni progetto che comporta dei cambiamenti nell’uso di energia, deve essere
 Art. 34
 inoltrato all’UACER l’incarto energia con i giustificativi sui provvedimenti adottati che comprovino
+
+22
+23
+
+Cpv. modificato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 382.
+Cpv. modificato dal R 9.12.2008; in vigore dal 12.12.2008 - BU 2008, 694.
+
 un uso razionale dell’energia e il rispetto delle prescrizioni in materia di risparmio energetico e
-18
+24
 sfruttamento delle energie rinnovabili.
 2La certificazione provvisoria MINERGIE può essere ritenuta valida quale giustificativo. Il
 certificato MINERGIE vale come verifica energetica dell’edificio.
@@ -735,17 +761,9 @@ Attestato di conformità della realizzazione
 Art. 35
 all’istante o al proprietario l’attestato di conformità con cui si certifica che l’esecuzione dei lavori è
 conforme al progetto approvato.
-
-17
-18
-
-Cpv. modificato dal R 9.12.2008; in vigore dal 12.12.2008 - BU 2008, 694.
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-
 2Entro 30 giorni dal collaudo, il Municipio trasmette all’UACER una copia dell’attestato di cui al
-
 cpv. 1. L’UACER può chiedere al Municipio, all’istante o al proprietario delle verifiche
-19
+25
 supplementari.
 3La certificazione definitiva Minergie può essere ritenuta valida come attestato di conformità.
 Certificazione energetica cantonale
@@ -760,15 +778,16 @@ edifici (CECE) tenendo conto delle direttive elaborate dalla Conferenza dei serv
 dell’energia (EnFK).
 Capitolo nono
 Norme transitorie e finali
-Norme transitorie
-20
 Art. 37
-Le prescrizioni tecniche e le procedure vigenti al momento dell’entrata in vigore del
-presente regolamento possono essere applicate sino al 31 dicembre 2008.
+
+26
+
+…
+
 Entrata in vigore
 1Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 Art. 38
-21
+27
 esecutivi ed entra immediatamente in vigore.
 2Il Decreto esecutivo sui provvedimenti di risparmio energetico nell’edilizia del 5 febbraio 2002 è
 abrogato.
@@ -790,19 +809,22 @@ pavimento
 Elementi opachi con
 integrato sistema di
 riscaldamento
-Finestre, porte vetrate
-e porte
-Finestre con
-anteposto un corpo
-riscaldante
-Porte oltre i 6 m2
-CassonettI degli
-avvolgibili
+24
 
 locali non
 riscaldati o
 interrati a meno
 di 2 m
+
+Valori limite Uli in W/(m2K)
+senza giustificativo per i ponti
+termici
+esterno o
+locali non
+interrati a
+riscaldati o
+meno di 2 m interrati a
+meno di 2 m
 
 0,20
 
@@ -820,6 +842,24 @@ di 2 m
 0,17
 
 0,25
+
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
+26
+Art. abrogato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 382; precedente modifica: BU 2014,
+553.
+27
+Entrata in vigore: 19 settembre 2008 - BU 2008, 528.
+25
+
+Finestre, porte vetrate
+e porte
+Finestre con
+anteposto un corpo
+riscaldante
+Porte oltre i 6 m2
+CassonettI degli
+avvolgibili
 
 1,3
 
@@ -857,35 +897,13 @@ Coefficiente di trasmissione termica lineare 
 Tipo 1: parti sporgenti quali balconi o gronde
 Tipo 2: interruzioni dell’isolante termico causato da pareti,
 pavimenti o soffitti
-19
-
-Valori limite Uli in W/(m2K)
-senza giustificativo per i ponti
-termici
-esterno o
-locali non
-interrati a
-riscaldati o
-meno di 2 m interrati a
-meno di 2 m
-
-Valori limite W/(m·K)
-0.30
-0.20
-
-Cpv. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-Art. modificato dal R 17.12.2014; in vigore dal 1.1.2015 - BU 2014, 553.
-21
-Entrata in vigore: 19 settembre 2008 - BU 2008, 528.
-20
-
-Coefficiente di trasmissione termica lineare 
 Tipo 3: interruzioni dell’isolante termico dovuto a spigoli verticali
 o orizzontali
 Tipo 5: collegamento di serramenti (mazzette, davanzale,
 architrave)
 
 Valori limite W/(m·K)
+0.30
 0.20
 
 Coefficiente di trasmissione termica puntuale
@@ -894,6 +912,7 @@ Elemento puntuale che attraversa l’isolante termico
 Valore limite W/K
 0.30
 
+0.20
 0.10
 
 Allegato 1b
@@ -914,7 +933,9 @@ Elementi opachi con integrato sistema di
 riscaldamento
 Finestre, porte vetrate e porte
 Finestre con anteposto un corpo riscaldante
-Porte con più di 6 m2
+2
+
+Porte con più di 6 m
 Cassonetti per gli avvolgibili
 
 0,25
@@ -994,12 +1015,6 @@ Piscine coperte
 75
 70
 
-Valori limite per trasformazioni o
-cambiamenti di destinazione
-Qh,li trasformazione o
-cambiamento di destinazione
-MJ/m2
-
 65
 65
 85
@@ -1013,20 +1028,27 @@ MJ/m2
 70
 90
 
+Valori limite per trasformazioni o
+cambiamenti di destinazione
+Qh,li trasformazione o
+cambiamento di destinazione
+MJ/m2
+
 1,25 * Qh,li edificii nuovi
 
 Allegato 2:
 Spessore dell’isolamento termico di scaldacqua, di accumulatori d’acqua calda o di calore (art. 18)
-Capacità in litri
-Fino a 400
->400 fino a 2000
-> 2000
 
 Spessore dell’isolante termico se
  > 0,03 fino a  < 0,05 W/mK
 110 mm
 130 mm
 160 mm
+
+Capacità in litri
+Fino a 400
+>400 fino a 2000
+> 2000
 
 Spessore dell’isolante
 termico se  < 0,03 W/mK
@@ -1037,7 +1059,6 @@ termico se  < 0,03 W/mK
 Allegato 3:
 Spessore minimo dell’isolamento termico delle tubazioni di riscaldamento e dell’acqua calda
 sanitaria (art. 19)
-
 Diametro del tubo DN
 
 Pollici
