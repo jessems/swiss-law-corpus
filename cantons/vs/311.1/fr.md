@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Schweizerischen Strafgesetzbuch"
 lang: "fr"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/96812/fr"
+version: "2015-07-03"
+source: "https://www.lexfind.ch/tolv/96816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "pdf"
 ---
@@ -358,6 +358,68 @@ d) département dont relève la santé publique
 Le département dont relève la santé publique est l'autorité compétente pour
 recevoir, à des fins statistiques, les annonces en matière d'interruption de
 grossesse (art. 119 al. 5 CP).
+Art. 28a 6 Obligation de renseigner
+1
+
+Les autorités administratives chargées de l'exécution des peines et mesures se
+prêtent mutuellement assistance et se communiquent tous les renseignements
+nécessaires à l'accomplissement de leurs missions.
+2
+Les autorités judiciaires, le ministère public, la police cantonale et les polices
+municipales, ainsi que les services de l'administration cantonale et des
+administrations communales fournissent aux autorités administratives et
+judiciaires chargées de l'exécution des peines et mesures les renseignements
+nécessaires à l'accomplissement de leurs missions.
+3
+Les partenaires de droit public du réseau probation sont astreints à la même
+obligation de renseigner.
+4
+Demeurent réservées les dispositions du code de procédure pénale
+concernant les modalités appli-cables en cas de demande de consultation de
+dossiers.
+Art. 28b 6 Devoir de signalement
+1
+
+Le médecin psychiatre et le psychologue en charge d'un condamné dont le
+caractère dangereux est présumé (art. 75a al. 1 let. a et al. 3 CP) et qui est
+astreint:
+a) à un traitement institutionnel (art. 59 CP),
+b) à un traitement pour graves troubles du développement de la personnalité
+(art. 61 CP),
+c) à un traitement ambulatoire (art. 63 CP),
+d) à un internement (art. 64 CP),
+e) à une assistance de probation (art. 93 CP),
+f) à une règle de conduite à caractère médical ou psychothérapeutique (art.
+94 CP),
+sont tenus d'informer par écrit le médecin psychiatre membre de la
+commission de dangerosité (art. 52 al. 2 let. e) sur les faits pertinents qui
+peuvent avoir une influence, du point de vue de la sécurité publique, sur les
+mesures en cours, sur les allégements dans l'exécution (art. 75a al. 2 CP) ou,
+d'une manière générale, sur l'appréciation de la dangerosité de la personne
+suivie.
+2
+Ils apprécient de cas en cas si l'état de fait dont ils ont connaissance constitue
+un fait pertinent au sens de l'ordonnance, sans pour autant transmettre un
+diagnostic ni se prononcer sur un risque de récidive.
+3
+Le médecin psychiatre ainsi avisé informe immédiatement le juge de
+l'application des peines et mesures (art. 5) et le service (art. 18 let. c) sur le fait
+pertinent qui lui a été signalé, à charge pour l'autorité pénale compétente de
+prendre les mesures super-provisionnelles et provisionnelles nécessaires.
+4
+Le service convoque sans délai la commission de dangerosité et la renseigne
+sur le fait pertinent signalé, à charge pour celle-ci d'évaluer la situation du
+
+311.1
+-8condamné dangereux et de faire rapport au juge de l'application des peines et
+mesures et au service.
+5
+L'autorité administrative ou judiciaire compétente en matière d'exécution de
+la sanction informe le médecin psychiatre ou le psychologue sur le statut du
+condamné à l'égard duquel il a un devoir de signalement.
+6
+Le Conseil d'Etat arrête dans une ordonnance les faits pertinents à signaler, la
+Société Médicale du Valais et l'Hôpital du Valais entendus.
 Art. 29
 Procédure
 1
@@ -404,6 +466,9 @@ Abrogé4
 Le recouvrement de la peine pécuniaire et de l'amende est arrêté, pour le
 surplus, dans une ordonnance du Conseil d'Etat.
 
+311.1
+-9-
+
 2.2 Travail d'intérêt général
 Art. 31
 Principes
@@ -411,9 +476,8 @@ Principes
 Le travail d'intérêt général est aménagé de telle manière que les atteintes aux
 droits de la personne condamnée soient globalement comparables à celles
 occasionnées par d'autres méthodes d'exécution.
-
-311.1
--8Il est accompli au profit d'institutions sociales, d'oeuvres d'utilité publique ou
+2
+Il est accompli au profit d'institutions sociales, d'oeuvres d'utilité publique ou
 de personnes dans le besoin, ou encore pour le compte d'une administration
 (bénéficiaire). A défaut de bénéficiaire, cette peine peut être accomplie auprès
 d'un atelier exploité par l'Etat, exécutant des tâches au profit de la collectivité.
@@ -427,8 +491,6 @@ manquement commis par le condamné, et de tout incident causé ou subi
 par ce dernier;
 d) l'obligation pour le bénéficiaire d'attester de l'exécution du travail en fin
 d'exercice.
-2
-
 Art. 32
 Régime juridique
 1
@@ -464,8 +526,9 @@ Procédure
 Dans le but de désigner le bénéficiaire, le service se renseigne sur la
 personnalité du condamné, vérifie son aptitude à accomplir un travail
 déterminé et entend l'intéressé.
-2
-Il détermine la nature et la forme du travail à exécuter, ainsi que les jours et
+
+311.1
+- 10 Il détermine la nature et la forme du travail à exécuter, ainsi que les jours et
 heures auxquels il doit être accompli.
 3
 Avant de commencer son travail, la personne condamnée signe une
@@ -473,9 +536,7 @@ attestation par laquelle elle déclare:
 a) ne pas être atteinte, à sa connaissance, d'une affection dangereuse pour
 autrui;
 b) être apte au travail qui lui est assigné;
-
-311.1
--9c) s'astreindre à un devoir de confidentialité à propos des faits parvenus à sa
+c) s'astreindre à un devoir de confidentialité à propos des faits parvenus à sa
 connaissance lors de l'exécution de sa peine.
 4
 Si la personne condamnée ne respecte pas les conditions fixées dans
@@ -495,6 +556,7 @@ service sollicite la conversion du solde de la peine.
 7
 La procédure est arrêtée, pour le surplus, dans une ordonnance du Conseil
 d'Etat.
+2
 
 2.3 Assistance de probation - Règles de conduite - Assistance
 sociale facultative - Mesures d'interdiction
@@ -523,16 +585,16 @@ pluridisciplinaire, et en cours d'exercice, le service aménage des entretiens d
 réseau réunissant tous les partenaires concernés. L'entretien de réseau a pour
 objectif:
 a) l'identification des problèmes faisant obstacle à l'insertion sociale;
-b) le choix des moyens à mettre en oeuvre et l'attribution de mandats de
+
+311.1
+- 11 b) le choix des moyens à mettre en oeuvre et l'attribution de mandats de
 prestation;
 c) la définition des étapes du processus d'insertion;
 d) l'évaluation périodique du processus d'insertion.
 5
 Les autres modalités de collaboration avec les partenaires du réseau sont
 arrêtées dans une ordonnance du Conseil d'Etat.
-
-311.1
-- 10 Art. 36
+Art. 36
 
 Prévention de la récidive, échec de la mise à l'épreuve,
 insoumission
@@ -583,13 +645,12 @@ mesures commandées par les circonstances en cas d'inobservation de
 l'interdiction.
 3
 La police cantonale:
-a) réceptionne l'alerte communiquée par l'organe de surveillance technique en
+
+311.1
+- 12 a) réceptionne l'alerte communiquée par l'organe de surveillance technique en
 cas d'inobservation de l'interdiction;
 b) intervient sans délai auprès du condamné en infraction et le dénonce au
 service ainsi qu'au Ministère public.
-
-311.1
-- 11 -
 
 2.4 Casier judiciaire
 Art. 39
@@ -641,21 +702,17 @@ mesures en adhérant, par une loi spéciale, à un accord intercantonal
 (concordat). Il réalise et gère les établissements et sections d'établissement que
 le concordat met à sa charge; il place les condamnés relevant de son autorité
 dans les structures concordataires (art. 58, 59 à 61, 64, 76 à 80, 377, 378 CP).
-2
-Il crée et exploite de manière indépendante les établissements d'exécution des
+
+311.1
+- 13 Il crée et exploite de manière indépendante les établissements d'exécution des
 peines et mesures soustraits au champ d'application du concordat (art. 377
 CP). Demeure réservé le placement auprès d'établissements privés de
 condamnés exécutant une peine sous forme de semi-détention ou de travail
 externe, ou une mesure au sens des articles 59 à 61 et 63 alinéa 3 du code
 pénal (art. 379 CP).
+2
 
-311.1
-- 12 Art. 42a
-
-4
-
-Personnel pénitentiaire et personnel éducatif
-
+Art. 42a 4 Personnel pénitentiaire et personnel éducatif
 1
 
 En fonction des principes retenus aux alinéas 2 et 3, le Conseil d'Etat arrête
@@ -707,16 +764,16 @@ régime de détention, les droits et devoirs de la personne détenue sont arrêt
 dans une ordonnance du Conseil d'Etat traitant, notamment, des domaines
 suivants:
 a) accueil et élargissement;
-b) locaux de détention, literie et vêtements;
+
+311.1
+- 14 b) locaux de détention, literie et vêtements;
 c) santé, médication et alimentation forcées;
 d) ordre, droit disciplinaire et mesures de contrainte;
 e) travail et formation;
 f) loisirs et relations avec le monde extérieur;
 g) contrôles et inspections;
 h) procédure, réclamation et plainte;
-
-311.1
-- 13 i) exécution en semi-détention et par journées séparées.
+i) exécution en semi-détention et par journées séparées.
 2
 L'ordonnance doit:
 a) prendre en compte la Recommandation du Comité des Ministres aux Etats
@@ -764,21 +821,20 @@ fournie dans l'établissement d'exécution (rémunération en nature);
 b) 30 pour cent du gain qu'il réalise par une activité dans le cadre de la
 semi-détention et du travail externe, mais au plus à concurrence du prix de
 pension concordataire;
-c) 30 pour cent de son revenu et jusqu'au 50 pour cent de sa fortune s'il
+
+311.1
+- 15 c) 30 pour cent de son revenu et jusqu'au 50 pour cent de sa fortune s'il
 refuse, sans droit, d'exécuter le travail qui lui est attribué, mais au plus à
 concurrence du prix de pension concordataire.
 3
 Les frais d'exécution occasionnés par le condamné en provenance d'un autre
 canton sont réclamés à l'autorité de placement par le service, sous déduction
 de la participation du condamné à ces frais.
-
-311.1
-- 14 La décision fixant la participation du condamné aux frais d'exécution pour
+4
+La décision fixant la participation du condamné aux frais d'exécution pour
 refus sans droit d'exécuter un travail est sujette à recours au Conseil d'Etat,
 puis au Tribunal cantonal. La prétention de l'Etat se prescrit par un an dès la
 libération définitive, mais au plus tard par dix ans à compter de celle-ci.
-4
-
 Art. 47
 
 Frais médicaux
@@ -816,10 +872,9 @@ b) en conformité des dispositions du concordat des cantons latins sur la
 détention pénale des adultes pendant l'exécution de la peine privative de
 liberté, de la mesure ou de l'internement.
 Art. 49 2
+1
 
 c) frais dentaires
-
-1
 
 Les frais dentaires, qui ne sont pas à la charge de l'assurance obligatoire des
 soins, sont supportés par le détenu lorsque sa situation de fortune ou le produit
@@ -830,14 +885,14 @@ a) par le canton qui a ordonné la détention avant jugement, pendant la durée
 de cette mesure;
 b) en conformité des dispositions du concordat des cantons latins sur la
 détention pénale des adultes pendant l'exécution de la peine privative de
-liberté, de la mesure ou de l'internement.
+
+311.1
+- 16 liberté, de la mesure ou de l'internement.
 Art. 50
 Placement thérapeutique institutionnel
 Sauf convention contraire, les articles 47 à 49 règlent la prise en charge des
 frais médicaux en cas de placement dans un établissement thérapeutique.
-
-311.1
-- 15 Art. 51
+Art. 51
 Risque d'accident et de maladie professionnels
 1
 Le service qui place un détenu contre rémunération hors de l'établissement
@@ -885,11 +940,15 @@ situation, à sa personnalité, à ses antécédents et à son état mental.
 Le juge de l'application des peines et mesures et le service peuvent soumettre
 d'autres condamnés à l'examen de la commission.
 
+311.1
+- 17 -
+
 Chapitre 4: Droit de grâce
 Art. 54 1
-1
 
 Mémoire recours
+
+1
 
 Le recours en grâce doit être présenté sous la forme d'un mémoire signé par
 le condamné ou par son représentant autorisé. Le mémoire doit être adressé au
@@ -898,9 +957,7 @@ Conseil réservée à l'examen des recours en grâce.
 2
 Le recours en grâce doit être motivé et accompagné:
 a) des pièces nécessaires à l'examen du cas;
-
-311.1
-- 16 b) des pièces donnant tous renseignements utiles sur la situation personnelle,
+b) des pièces donnant tous renseignements utiles sur la situation personnelle,
 familiale, professionnelle et financière du recourant;
 c) d'une copie du (des) jugement(s) se rapportant à la cause;
 d) d'un extrait du casier judiciaire;
@@ -945,17 +1002,16 @@ Décision sur recours
 1
 La décision du Grand Conseil intervient par vote au bulletin secret; de plus, il
 sera fait en sorte que l'identité du requérant ne soit pas connue du public.
-2
-La grâce peut comporter la remise partielle ou totale des peines principales et
+
+311.1
+- 18 La grâce peut comporter la remise partielle ou totale des peines principales et
 accessoires, consister dans une commutation de peine et être assortie de
 certaines conditions.
 3
 En cas de rejet total ou partiel de la grâce, une nouvelle demande ne peut être
 introduite avant le délai d'une année à compter de la décision, sauf
 circonstance exceptionnelle dûment établie par le recourant.
-
-311.1
-- 17 -
+2
 
 Chapitre 5: Droit pénal cantonal
 Art. 59 2
@@ -1006,7 +1062,9 @@ thérapeutique (art. 59 à 61 ou 63 CP).
 2
 Dans l'affirmative, le juge ordonne cette mesure. Dans le cas contraire,
 l'internement se poursuit conformément au nouveau droit.
-Art. 63
+
+311.1
+- 19 Art. 63
 Casier judiciaire cantonal
 Après l'introduction complète du casier judiciaire informatisé, les fiches du
 casier judiciaire cantonal servent exclusivement à l'exécution des peines.
@@ -1014,9 +1072,7 @@ Art. 64
 Régime transitoire
 Les dispositions de la présente loi définissant les compétences des autorités
 judiciaires et administratives s'appliquent à l'exécution des jugements pénaux
-
-311.1
-- 18 prononcés en application de l'ancien droit.
+prononcés en application de l'ancien droit.
 Art. 65
 Modification du droit en vigueur
 1. La loi d'organisation judiciaire du 27 juin 2000 est modifiée comme il suit:
@@ -1063,7 +1119,9 @@ de libération conditionnelle du 26 mars 1997;
 e) le règlement concernant l'examen des condamnés présentant un risque
 accru du 9 avril 1997;
 f) le règlement sur le patronage du 14 octobre 1992;
-g) l'ordonnance d'application de l'ordonnance 3 relative au code pénal suisse
+
+311.1
+- 20 g) l'ordonnance d'application de l'ordonnance 3 relative au code pénal suisse
 sur le travail d'intérêt général (OTIG) du 18 août 1999.
 2
 L'article 68 alinéa 2 de la présente loi demeure réservé.
@@ -1072,15 +1130,12 @@ Entrée en vigueur
 1
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi et édicte
 les dispositions d'exécution nécessaires.
-
-311.1
-- 19 Jusqu'à l'entrée en vigueur des ordonnances et règlements prévus par la
+2
+Jusqu'à l'entrée en vigueur des ordonnances et règlements prévus par la
 présente loi, demeurent en force, dans la mesure où leurs dispositions ne
 contreviennent pas aux règles susmentionnées, les ordonnances et règlements
 du Conseil d'Etat adoptés en exécution de la loi d'application du code pénal
 suisse du 16 mai 1990.
-2
-
 Art. 69
 Votation populaire
 1
@@ -1092,14 +1147,13 @@ Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le
 14septembre 2006.
 Le président du Grand Conseil: Albert Bétrisey
 Le chef du Service parlementaire: Claude Bumann
+
+Dispositions transitoires selon modification du 12 mars 2015
+Les articles 28a et 28b s'appliquent dès leur entrée en vigueur aux mesures
+d'exécution en cours.
 Intitulé et modifications
-
+Loi d'application du code pénal suisse
 1
-
-Publication
-RO/VS 2006, 24;
-320
-BO No 45/2008
 
 Nouvelle teneur selon ch. II de la
 modification du 9.10.2008 de la loi sur
@@ -1107,35 +1161,58 @@ l'organisation des Conseils et les rapports entre
 les pouvoirs
 2
 Nouvelle teneur selon l'art. 47 ch. 5 de la loi
-BO No 13/2009
 d'application du code de procédure pénale
-26/2010
 suisse du 11.02.2009
 3
 Nouvelle teneur selon ch. III de la loi
-BO No 39/2012
 modifiant le droit applicable à la poursuite et
 au jugement des contraventions de droit
 cantonal et communal, et au prononcé des
 amendes d'ordre du 13.09.2012
 4
 Nouvelle teneur selon le décret du 13.12.2012
-BO No 51/2012
 (valable jusqu'au 31.12.2017)
-5
-Modification du 13 novembre 2014
-BO No 51/2014; BO
-No 4/2015
 
-Powered by TCPDF (www.tcpdf.org)
+Publication
+RO/VS 2006, 24;
+320
+BO No 45/2008
 
 Entrée en
 vigueur
 1.01.2007
 1.03.2009
 
+BO No 13/2009
+26/2010
+
 1.01.2011
-1.01.2013
+
+BO No 39/2012
 
 1.01.2013
+
+BO No 51/2012
+
+1.01.2013
+
+311.1
+- 21 -
+
+Powered by TCPDF (www.tcpdf.org)
+
+5
+
+Modification du 13 novembre 2014
+
+6
+
+Modification du 12 mars 2015
+
+BO No 51/2014; BO
+No 4/2015
+BO No 14/2015; BO
+No 27/2015
+
 01.01.2015
+03.07.2015
