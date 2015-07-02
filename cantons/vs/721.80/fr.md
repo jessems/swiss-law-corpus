@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.80"
 title: "Dekret betreffend die Genehmigung bestimmter kommunaler Verfügungen und Vereinbarungen über die Nutzbarmachung der Wasserkräfte öffentlicher Gewässer"
 lang: "fr"
-version: "2012-09-28"
-source: "https://www.lexfind.ch/tolv/99935/fr"
+version: "2015-07-03"
+source: "https://www.lexfind.ch/tolv/99937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19525"
 format: "pdf"
 ---
@@ -94,15 +94,14 @@ sont suspendues.
 Art. 7
 Durée, référendum et entrée en vigueur
 1
-Le présent décret a effet jusqu’à l’entrée en vigueur d’une législation
-spécifique mais au plus tard jusqu'à trois ans à dater de son entrée en vigueur.
-Le Grand Conseil peut sur proposition du Conseil d'Etat prolonger la durée du
-décret au total pour deux ans au maximum.
+Le présent décret est prolongé pour la période du 28 septembre 2015 au 28
+septembre 2017, sous réserve de l'entrée en vigueur d'une législation
+spécifique.1
 2
 Le présent décret est soumis au référendum résolutoire.
 3
 Le Conseil d’Etat publie le présent décret et en fixe immédiatement l'entrée
-en vigueur.1
+en vigueur.
 4
 L’article 2 alinéa 2 entre en vigueur avec effet rétroactif au 7 mars 2012.
 Ainsi adopté en lecture unique (art. 101 RGC) en séance du Grand Conseil, à
@@ -110,8 +109,24 @@ Sion, le 13 septembre 2012.
 Le président du Grand Conseil: Felix Ruppen
 Le chef du Service parlementaire: Claude Bumann
 
+721.80
+-3Intitulé et modifications
+Décret concernant l'approbation de
+certaines dispositions et conventions
+communales relatives à l'utilisation des
+forces hydrauliques des eaux publiques du
+13 septembre 2012
 1
+Modification du 10 juin 2015
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 28 septembre 2012
+Publication
+
+Entrée en
+vigueur
+28.09.2012
+
+BO No 27/2015
+
+03.07.2015

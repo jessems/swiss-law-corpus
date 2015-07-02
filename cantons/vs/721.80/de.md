@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "721.80"
 title: "Dekret betreffend die Genehmigung bestimmter kommunaler Verfügungen und Vereinbarungen über die Nutzbarmachung der Wasserkräfte öffentlicher Gewässer"
 lang: "de"
-version: "2012-09-28"
-source: "https://www.lexfind.ch/tolv/99935/de"
+version: "2015-07-03"
+source: "https://www.lexfind.ch/tolv/99937/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19525"
 format: "pdf"
 ---
@@ -112,25 +112,39 @@ Bestimmungen sind suspendiert.
 Art. 7
 Dauer, Referendum und Inkrafttreten
 1
-Die Gültigkeitsdauer des vorliegenden Dekrets ist bis zum Inkrafttreten einer
-spezifischen Gesetzgebung, längstens jedoch bis drei Jahre ab seinem
-Inkrafttreten befristet. Der Grosse Rat kann auf Vorschlag des Staatsrates die
-Gültigkeitsdauer des Dekrets insgesamt um maximal zwei Jahre verlängern.
+Das vorliegende Dekret wird vom 28. September 2015 bis zum 28.
+September 2017 verlängert, unter Vorbehalt des Inkrafttretens einer
+spezifischen Gesetzgebung.1
 2
 Das vorliegende Dekret untersteht dem Resolutivreferendum.
 3
 Der Staatsrat veröffentlicht das vorliegende Dekret und bestimmt
-unverzüglich dessen Inkrafttreten.1
+unverzüglich dessen Inkrafttreten.
 4
 Artikel 2 Absatz 2 tritt rückwirkend auf den 7. März 2012 in Kraft.
-1
-
-Inkrafttreten am 28. September 2012
+So angenommen in einziger Lesung (Art. 101 RGR) im Grossen Rat in Sitten,
+den 13. September 2012.
 
 721.80
--3So angenommen in einziger Lesung (Art. 101 RGR) im Grossen Rat in Sitten,
-den 13. September 2012.
-Der Präsident des Grossen Rates: Felix Ruppen
+-3Der Präsident des Grossen Rates: Felix Ruppen
 Der Chef des Parlamentsdienstes: Claude Bumann
 
+Titel und Änderungen
+Dekret betreffend die Genehmigung
+bestimmter kommunaler Verfügungen und
+Vereinbarungen über die Nutzbarmachung
+der Wasserkräfte öffentlicher Gewässer
+vom 13. September 2012
+1
+Änderung vom 10. Juni 2015
+
 Powered by TCPDF (www.tcpdf.org)
+
+Veröffentlichung
+
+Inkrafftreten
+28.09.2012
+
+Abl. Nr. 27/2015
+
+03.07.2015
