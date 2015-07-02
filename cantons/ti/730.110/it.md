@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "730.110"
 title: "Regolamento di applicazione della legge sulle commesse pubbliche e del concordato intercantonale sugli appalti pubblici"
 lang: "it"
-version: "2015-04-17"
-source: "https://www.lexfind.ch/tolv/125352/it"
+version: "2015-07-03"
+source: "https://www.lexfind.ch/tolv/125354/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22459"
 format: "pdf"
 ---
@@ -490,67 +490,54 @@ Capitolo IV
 Offerente
 
 Idoneità degli offerenti
-1Per le commesse edili sono legittimati a concorrere:
+8
+1Gli offerenti devono essere iscritti nel rispettivo albo professionale, se esistente per la
 Art. 34
-a) per le opere da impresario-costruttore e di pavimentazione: le imprese nelle quali almeno un
-titolare, membro dirigente effettivo o direttore iscritto a RC con diritto di firma è in possesso di
-un diploma di studio conferito da una scuola universitaria professionale (già STS) oppure di
-un diploma federale di impresario-costruttore o titoli equivalenti, di architetto o ingegnere del
-ramo (ETH, EPFL);
-b) per gli impianti tecnici speciali: le ditte nelle quali almeno un titolare, membro dirigente
-effettivo o direttore iscritto a RC con diritto di firma soddisfa i requisiti della legge sulla
-protezione e sull’esercizio delle professioni di ingegnere e architetto. Per impianti speciali si
-intendono in particolare:
-1. impianti di ventilazione, condizionamento e raffreddamento;
-2. impianti di rilevazione incendi;
-3. impianti di trasporto verticali e orizzontali;
-c) per le opere artigianali: le ditte nelle quali un titolare, membro dirigente effettivo o direttore
-iscritto a RC con diritto di firma è in possesso del diploma di maestria federale riconosciuta
-dalle singole categorie, tecnico ST nell’impiantistica o titolo equivalente. Per le categorie in cui
-non esiste la maestria, il certificato di fine tirocinio nel ramo specifico o certificato equivalente.
-Per le ditte che erano abilitate ad esercitare secondo il diritto antecedente il cui titolare,
-membro dirigente effettivo o direttore iscritto a RC con diritto di firma, non è in possesso del
-titolo di maestria richiesto è concesso un periodo di 10 (dieci) anni dalla presente modifica per
-conformarsi. Esse hanno comunque l’obbligo di conformarsi in caso di sostituzione del titolare
-o membro dirigente effettivo;
-d) per tutte le altre commesse i concorrenti che operano nel settore della rispettiva commessa,
-secondo criteri di idoneità stabiliti di volta in volta dal committente.
-2Per le prestazioni di servizio sono legittimati a concorrere:
-a) nel campo della progettazione e direzione lavori, gli uffici che operano con titolari o membri
-dirigenti effettivi che soddisfano i requisiti previsti dalla Legge sulla protezione e sull’esercizio
-8
-delle professioni di ingegnere, architetto e dei tecnici progettisti (Lepia);
-b) nei settori delle installazioni elettriche, degli impianti sanitari e di riscaldamento, della
-costruzione e manutenzione dei giardini, oltre a coloro che soddisfano i requisiti dell’OTIA per
-le rispettive specializzazioni, i titolari di un diploma professionale superiore (maestria) - nel
-campo del titolo in loro possesso - rilasciato in conformità all’art. 55 cpv. 2 della legge
-federale sulla formazione professionale, con almeno tre anni di pratica presso un ufficio
+professione e adempiere almeno ai seguenti requisiti di idoneità:
+a) per le opere da impresario-costruttore e di pavimentazione: di un titolare, membro dirigente
+effettivo o direttore iscritti a RC con diritto di firma, in possesso di un diploma di studio
+conferito da una scuola universitaria professionale (SUPSI) oppure di un diploma federale di
+impresario-costruttore (EPS) o titoli equivalenti, di architetto o ingegnere del ramo
+(segnatamente ETHZ, EPFL, USI);
+b) per gli impianti tecnici speciali (in particolare ventilazione, condizionamento, raffreddamento,
+rilevazione incendi, trasporto verticali e orizzontali): di almeno un titolare, membro dirigente
+effettivo o direttore iscritti a RC con diritto di firma, che soddisfa i requisiti della legge
+cantonale sull’esercizio delle professioni di ingegnere e di architetto;
+c) per le opere artigianali: di un titolare, membro dirigente effettivo o direttore iscritti a RC con
+diritto di firma, che, nello specifico ramo professionale, è in possesso dell’Attestato Federale
+di Capacità (AFC) o un titolo equivalente e ha maturato almeno cinque anni di esperienza, dei
+quali almeno tre quale dirigente di cantiere;
+d) per le prestazioni di servizio nel campo della progettazione e direzione lavori: di un titolare,
+membro dirigente effettivo che soddisfa i requisiti previsti dalla legge cantonale sull’esercizio
+delle professioni di ingegnere e di architetto;
+e) per le prestazioni di servizio nei settori delle installazioni elettriche, degli impianti sanitari e di
+riscaldamento, della manutenzione dei giardini: oltre a coloro che soddisfano i requisiti
+dell’OTIA per le rispettive specializzazioni, di titolari di un diploma professionale superiore
+(maestria) - nel campo del titolo in loro possesso - rilasciato in conformità alla legge federale
+sulla formazione professionale (LFPr), con almeno tre anni di pratica presso un ufficio
 pubblico o privato del ramo, dopo il conseguimento del diploma;
-
+f) per le prestazioni di servizio nei settori del condizionamento, della ventilazione e della
+refrigerazione: di tecnici di impianti specialistici che al momento dell’entrata in vigore della
+legge esercitavano la professione quali titolari o contitolari di studi da almeno dieci anni.
+2Qualora l’offerente sia una società di capitali, una società di persone o una ditta individuale,
+almeno uno dei titolari o un membro dirigente effettivo deve possedere i requisiti stabiliti dal cpv. 1
+e prestarvi la parte preponderante della sua attività professionale.
+3Il committente, nell’ambito delle singole procedure di commesse pubbliche, può richiedere
+requisiti di idoneità superiori.
 8
 
-Lett. modificata dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157 e 208.
+Art. modificato dal R 1.7.2015; in vigore dal 3.7.2015 - BU 2015, 381; precedente modifica: BU 2009,
+157 e 208.
+Norma transitoria: la modifica dell’art. 34 è applicabile nelle procedure in corso e non ancora sfociate in
+una decisione di aggiudicazione.
 
-c)
-
-i tecnici di impianti specialistici nei settori del condizionamento, della ventilazione e della
-refrigerazione che al momento dell’entrata in vigore della legge esercitavano la professione
-quali titolari o contitolari di studi da almeno dieci anni;
-d) per tutte le altre prestazioni di servizio i concorrenti che operano nel settore della rispettiva
-9
-commessa secondo criteri di idoneità stabiliti di volta in volta dal committente.
-3In caso di esercizio della professione nella forma di una persona giuridica, società di persone o
-ditta individuale, almeno uno dei suoi titolari o membro dirigente effettivo deve possedere i requisiti
-stabiliti dalla presente legge e partecipare effettivamente in modo prevalente alla gestione
-10
-dell’attività societaria.
 Incompatibilità
 Art. 35
 Le persone e le imprese, che hanno partecipato alla preparazione della
 documentazione e della procedura di aggiudicazione in maniera tale da poter influenzare
 l’aggiudicazione a loro favore, non possono prendere parte alla procedura.
 Subappalto
-11
+9
 1Se gli atti di gara prevedono la possibilità di subappalto, valgono le seguenti
 Art. 36
 condizioni:
@@ -582,7 +569,7 @@ lavoro.
 vigilanza sottopone al Consiglio di Stato una proposta di sanzione ai sensi dell’art. 45 della
 LCPubb.
 Prestito di manodopera
-12
+10
 1Il concorrente deve di principio eseguire la commessa completa in proprio.
 Art. 37
 2La messa a disposizione di personale da una ditta all’altra è concessa alle seguenti condizioni:
@@ -593,17 +580,6 @@ condizioni previste dal contratto collettivo di lavoro vigente nel Cantone per i
 commessa per i lavoratori messi a disposizione;
 c) la ditta deliberataria, per il periodo di durata del contratto deve vincolarsi solidalmente con chi
 mette a disposizione il personale nei confronti della committenza al rispetto dell'adempimento
-9
-
-Lett. modificata dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157 e 208.
-Cpv. introdotto dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
-11
-Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354; precedente modifica: BU
-2012, 106.
-12
-Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
-10
-
 degli obblighi verso le istituzioni sociali, l’adempimento del pagamento delle imposte e del
 riversamento delle imposte alla fonte, il rispetto delle disposizioni in materia di protezione dei
 lavoratori e dei contratti collettivi di lavoro vigenti nei Cantoni per categorie di arti e mestieri;
@@ -616,8 +592,16 @@ di agenzie interinali è disciplinato in funzione del numero di operai previsti 
 della commessa:
 – sino a 5, nessun prestito è ammesso;
 – tra 6 e 10, è ammesso il prestito di un solo operaio;
+9
+
+Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354; precedente modifica: BU
+2012, 106.
+10
+Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
+
 – più di 11, al massimo il 10% degli operai.
 3Informazioni sul numero dei dipendenti verranno verificate presso le associazioni di categoria o
+
 presso le commissioni paritetiche cantonali o presso l’Ufficio cantonale del lavoro.
 4La presente disposizione vale anche per le ditte che fanno capo a manodopera proveniente da
 aziende di collocamento e lavoro temporaneo.
@@ -665,10 +649,7 @@ richiederle immediatamente, assegnando un termine di almeno 5 giorni per produrl
 entro il termine impartito.
 5Le dichiarazioni svizzere sono valide unicamente se attestano l’avvenuto pagamento degli oneri
 sociali trimestrali:
-
-a)
-
-per i concorsi da inoltrare dal 1° gennaio al 31 marzo il pagamento dei contributi fino al 30
+a) per i concorsi da inoltrare dal 1° gennaio al 31 marzo il pagamento dei contributi fino al 30
 settembre dell’anno precedente;
 b) per i concorsi da inoltrare dal 1° aprile al 30 giugno il pagamento dei contributi fino al 31
 dicembre dell’anno precedente;
@@ -679,12 +660,14 @@ giugno.
 6La data di emissione delle dichiarazioni comprovanti l’avvenuto pagamento delle imposte
 cantonali e comunali, non deve essere antecedente a 3 mesi rispetto alla data di scadenza del
 concorso.
+
 6bisPer commesse fino a fr. 5000.-- le dichiarazioni di cui ai capoversi precedenti sono sostituite da
-13
+11
+
 un’autocertificazione dell’offerente.
 7Con l’inoltro dell’offerta il concorrente autorizza il committente a verificare presso gli enti preposti
 l’esattezza delle dichiarazioni effettuate dall’offerente in sede di autocertificazione, segnatamente
-14
+12
 l’adempimento del pagamento dei diversi contributi sociali e delle imposte.
 8Le dilazioni di pagamento degli oneri sociali e delle imposte non sono ammesse e comportano
 l’esclusione dell’offerta.
@@ -703,7 +686,7 @@ contenute negli atti di gara.
 purché non costituiscano condizioni in deroga alle prescrizioni del capitolato d’appalto e del
 capitolato d’oneri.
 Sicurezza sul lavoro
-15
+13
 1Per le commesse edili il progettista è tenuto a sviluppare un concetto di sicurezza per
 Art. 41
 lo svolgimento del cantiere che preveda le misure proprie pianificate nelle varie fasi di lavoro.
@@ -725,15 +708,6 @@ sicurezza e salute sul cantiere coordinato tra la direzione dei lavori e tutte l
 dall’appalto. Quale strumento operativo può essere utilizzato il «Piano di sicurezza e salute sul
 cantiere» elaborato dalla SUVA o strumenti simili.
 Motivi di esclusione
-13
-
-Cpv. introdotto dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 194.
-Cpv. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
-15
-Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354; precedente modifica: BU
-2012, 106.
-14
-
 1Sono escluse in particolare le offerte:
 Art. 42
 a) giunte in busta aperta o dopo il termine di scadenza della gara;
@@ -743,11 +717,24 @@ d) mancanti di prezzi unitari o di prezzi a corpo;
 e) mancanti delle firme richieste;
 f) che contengono proposte di sconto non richieste dai documenti di gara;
 g) che nel capitolato presentano correzioni o raschiamenti a prezzi unitari o a corpo e non fanno
-16
+14
 uso del foglio di correzione.
-2Errori aritmetici presenti nell’elenco prezzi non sono motivo di esclusione e devono essere
-rettificati dal committente previa comunicazione a tutti i concorrenti.
 
+11
+
+Cpv. introdotto dal R 15.4.2014; in vigore dal 18.4.2014 - BU 2014, 194.
+Cpv. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
+13
+Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354; precedente modifica: BU
+2012, 106.
+14
+Lett. introdotta dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
+12
+
+2Errori aritmetici presenti nell’elenco
+
+prezzi non sono motivo di esclusione e devono essere
+rettificati dal committente previa comunicazione a tutti i concorrenti.
 Facoltà d'indagine
 1Il concorrente è tenuto a presentare in sede d’esame dell’offerta tutte le analisi
 Art. 43
@@ -795,10 +782,6 @@ Fr. 50'000.- per le altre categorie artigianali.
 3Il presente articolo non si applica alle commesse di prestazioni di servizio.
 Capitolo VI
 Appalto generale e appalto totale
-16
-
-Lett. introdotta dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
-
 Principio
 Art. 49
 mestieri.
@@ -812,7 +795,9 @@ ricorrere all’appalto dell’intera opera ad un unico offerente che si rende r
 dell’appaltante per la sua prestazione e per quelle delle altre categorie artigianali.
 2Tutti gli aggiudicatari che concorrono all’esecuzione dell’opera devono individualmente soddisfare
 ai requisiti della legge.
+
 3Le prestazioni di servizio sono escluse per definizione dall’appalto generale.
+
 Garanzie
 1Per l’appalto generale alla firma del contratto il committente deve richiedere una
 Art. 51
@@ -860,15 +845,9 @@ totalmente o parzialmente alla commessa, escluso ogni obbligo di risarcimento in
 quando:
 a) nessuna delle offerte presentate soddisfa ai criteri e alle esigenze tecniche fissate nei
 documenti di gara;
-
-b)
-c)
-d)
-
-si può contare su offerte più convenienti a seguito del mutamento delle condizioni tecnichequadro o viene a mancare il principio della concorrenza;
-quando il progetto viene modificato in modo sostanziale;
-quando le offerte valide presentate superano manifestamente il limite dei crediti allocati.
-
+b) si può contare su offerte più convenienti a seguito del mutamento delle condizioni tecnichequadro o viene a mancare il principio della concorrenza;
+c) quando il progetto viene modificato in modo sostanziale;
+d) quando le offerte valide presentate superano manifestamente il limite dei crediti allocati.
 Notifica delle decisioni
 1Il committente rende note le sue decisioni e le rispettive motivazioni ai concorrenti.
 Art. 56
@@ -877,8 +856,13 @@ contenere le seguenti indicazioni:
 a) nome e indirizzo del o degli aggiudicatari o selezionati;
 b) tipo di procedura impiegata;
 c) oggetto e entità della commessa;
-d) motivi essenziali dell’esclusione dall’aggiudicazione;
-e) termini di ricorso e tribunale competente.
+
+d)
+e)
+
+motivi essenziali dell’esclusione dall’aggiudicazione;
+termini di ricorso e tribunale competente.
+
 Pubblicazione dell’aggiudicazione
 1Per gli appalti relativi al settore sottoposto ai trattati internazionali, il committente
 Art. 57
@@ -900,7 +884,7 @@ Art. 58
 documentazione di gara.
 2Per l’acquisto di prodotti alla borsa merci, il committente può rinunciare alla forma scritta.
 Pagamenti
-17
+15
 1Il pagamento della mercede deve avvenire in valuta, e di regola in CHF (franchi
 Art. 59
 svizzeri).
@@ -910,7 +894,7 @@ Compiti del Dipartimento
 Art. 60
 Quando il sussidio ai sensi dell’art. 3 della Legge sui sussidi cantonali del 22 giugno
 1994 da parte di enti pubblici supera il 50% della spesa sussidiabile o 1’000’000.-- di franchi,
-18
+16
 valgono le seguenti norme complementari:
 a) il capitolato d’appalto deve essere sottoposto per approvazione preventiva al Dipartimento
 competente;
@@ -925,12 +909,6 @@ f) la delibera o la decisione di riapertura della gara devono essere sottoposte 
 Dipartimento competente;
 g) tosto l’aggiudicazione è ratificata, l’appaltante dà comunicazione scritta a tutti i concorrenti,
 nel modo indicato dall’art. 56 del presente Regolamento.
-17
-18
-
-Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
-Frase modificata dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
-
 Capitolo IX
 Vigilanza
 Vigilanza
@@ -941,9 +919,17 @@ Sanzioni
 1Le sanzioni previste dall’art. 45 della LCPubb sono pure applicabili per le commesse
 Art. 62
 sottoposte ai trattati internazionali.
-2Le decisioni di esclusione ai sensi dell’art. 45 LCPubb sono comunicate ai committenti
+15
+16
+
+Art. modificato dal R 10.7.2012; in vigore dal 13.7.2012 - BU 2012, 354.
+Frase modificata dal R 3.3.2009; in vigore dal 10.3.2009 - BU 2009, 157.
+
+2Le
+
+decisioni di esclusione ai sensi dell’art. 45 LCPubb sono comunicate ai committenti
 assoggettati alla LCPubb tramite pubblicazione sul Foglio ufficiale e/o sul sito internet dell’Ufficio
-19
+17
 dei lavori sussidiati e degli appalti.
 Capitolo X
 Norme finali
@@ -971,10 +957,10 @@ a) il nome del committente;
 b) il valore e il genere della commessa;
 c) il Paese d’origine della prestazione;
 d) la disposizione dell’art. 13 cpv. 1 in base alla quale la commessa è stata aggiudicata
-20
+18
 mediante incarico diretto.
 Pubblicazione della lista delle commesse del Cantone
-21
+19
 Art. 64a 1La lista delle commesse pubbliche a invito o incarico con importi superiori a fr. 5000.-ai sensi dell’art. 7 cpv. 3 LCPubb contiene i dati seguenti:
 a) committente;
 b) tipo di commessa;
@@ -985,18 +971,7 @@ f) importo della commessa.
 2Dopo l’approvazione da parte del Consiglio di Stato, la lista è trasmessa alla Commissione della
 gestione delle finanze su supporto informatico, per l’adempimento dei compiti di esame, verifica e
 preavviso dei conti consuntivi del Cantone.
-
-19
-
-Cpv. introdotto dal R 8.2.2011; in vigore dall’11.2.2011 - BU 2011, 103.
-Lett. modificata dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
-21
-Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 137; precedenti modifiche: BU
-2009, 157; BU 2013, 437.
-20
-
 3Con l’approvazione da parte del Gran Consiglio dei conti consuntivi e dei rendiconti dell’anno di
-
 riferimento, la lista viene pubblicata sul sito internet del Cantone per un periodo di cinque anni; la
 pubblicazione è annunciata sul Foglio ufficiale e in Internet.
 4Gli interessati possono richiedere all’Ufficio della legislazione, delle pari opportunità e della
@@ -1008,10 +983,19 @@ Norma abrogativa
 Art. 65
 È abrogato il Regolamento di applicazione della legge sulle commesse pubbliche del 1°
 ottobre 2001.
+17
+
+Cpv. introdotto dal R 8.2.2011; in vigore dall’11.2.2011 - BU 2011, 103.
+Lett. modificata dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 437.
+19
+Art. modificato dal R 14.4.2015; in vigore dal 17.4.2015 - BU 2015, 137; precedenti modifiche: BU
+2009, 157; BU 2013, 437.
+18
+
 Entrata in vigore
 Art. 66
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-22
+20
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2006, 326.
@@ -1053,25 +1037,17 @@ L’avviso di concorso deve contenere le seguenti informazioni:
 obbligatoriamente da elencare solo quando sono condizioni contrattuali).
 1.
 2.
-3.
-
-4.
-5.
-22
 
 Nome, indirizzo, numeri di telefono e di fax del committente.
 Breve descrizione dell’oggetto del concorso (luogo d’esecuzione, caratteristiche, quantità
 principali).
-Il concorso è soggetto [alla LCPubb del 20 febbraio 2001]* [al CIAP del 15 marzo 2001]*
+3. Il concorso è soggetto [alla LCPubb del 20 febbraio 2001]* [al CIAP del 15 marzo 2001]*
 e successive norme integrative, e sarà aggiudicato nell’ambito di una procedura
 selettiva.
-Criteri di idoneità.
-Termini di esecuzione dei lavori (inizio, termini intermedi, fine).
-
-Entrata in vigore: 15 settembre 2006 - BU 2006, 326.
-
-Informazioni su varianti, offerte parziali e suddivisione dell’opera in lotti.
-Indicazioni concernenti i requisiti particolari dei concorrenti, o che limitano la partecipazione a
+4. Criteri di idoneità.
+5. Termini di esecuzione dei lavori (inizio, termini intermedi, fine).
+6. Informazioni su varianti, offerte parziali e suddivisione dell’opera in lotti.
+7. Indicazioni concernenti i requisiti particolari dei concorrenti, o che limitano la partecipazione a
 certe categorie professionali, o che vietano la formazione di consorzi.
 8. Servizio presso il quale possono essere richieste informazioni supplementari.
 9. Termine e modalità d’iscrizione al concorso.
@@ -1083,8 +1059,9 @@ certe categorie professionali, o che vietano la formazione di consorzi.
 15. Luogo, data e ora dell’apertura delle offerte.
 16. Termini e modalità di ricorso.
 [..]* Indicare la legge (LCPubb o CIAP) alla quale il concorso è assoggettato
-6.
-7.
+20
+
+Entrata in vigore: 15 settembre 2006 - BU 2006, 326.
 
 Avviso di concorso per forniture: procedura libera
 
@@ -1143,7 +1120,6 @@ consorzi.
 13. Luogo, data e ora dell’apertura delle offerte.
 14. Termini e modalità di ricorso.
 [..]* Indicare la legge (LCPubb o CIAP) alla quale il concorso è assoggettato
-
 Commesse soggette agli accordi internazionali
 Lavori edilizi e genio civile (prestazioni edili)
 
@@ -1154,7 +1130,6 @@ Lavori edilizi e genio civile (prestazioni edili)
 5.
 6.
 7.
-8.
 
 Allegato 4
 Classificazione
@@ -1162,19 +1137,23 @@ centrale dei prodotti (CPC)
 N. di riferimento
 
 Preparazione dei luoghi e dei cantieri di costruzione
-511
 Lavori edilizi
-512
 Lavori di genio civile
-513
 Montaggio e costruzione di opere prefabbricate
-514
 Lavori di aziende di costruzione specializzate
-515
 Lavori d’installazione
-516
 Lavori di ristrutturazione e finitura
+
+511
+512
+513
+514
+515
+516
 517
+
+8.
+
 Locazione o leasing di attrezzature di costruzione
 518
 o demolizione, comprese le prestazioni per il personale
@@ -1217,7 +1196,7 @@ progetti edili
 18. Smaltimento dei rifiuti e eliminazione delle acque luride;
 servizi sanitari e simili
 
-23
+21
 
 Ad eccezione dei servizi d’arbitrato e di conciliazione.
 
@@ -1234,7 +1213,7 @@ Ad eccezione dei servizi d’arbitrato e di conciliazione.
 84
 862
 864
-23
+21
 865, 866
 867
 867
