@@ -1,99 +1,76 @@
 ---
 jurisdiction: "NE"
 number: "410.510.2"
-title: "Arrêté concernant l'intégration des élèves externes dans les écoles publiques"
+title: "Arrêté relatif à l'intégration d'un élève externe dans la scolarité obligatoire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60793/fr"
+version: "2015-07-03"
+source: "https://www.lexfind.ch/tolv/60796/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11506"
 format: "pdf"
 ---
 
 410.510.2
-27
-août
-2003
+20
+mai
+2015
 
 Arrêté
-concernant l'intégration des élèves externes dans les
-écoles publiques
-
-Etat au
-er
-1 août 2013
+relatif à l'intégration d'un élève externe dans la scolarité
+obligatoire
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi concernant les autorités scolaires, du 18 octobre 19831);
-vu la loi sur l'organisation scolaire, du 28 mars 19842);
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
+sur la proposition de la conseillère d'Etat, cheffe du Département de
+l'éducation et de la famille,
 arrête:
 
-Article premier 1L'élève en provenance d'un autre canton, d'une école privée
-ou de l'étranger est en principe intégré au degré scolaire correspondant à son
-âge selon la législation neuchâteloise.
+Article premier Le présent arrêté définit les modalités d'intégration d'un
+élève qui n'est pas issu de l'enseignement public neuchâtelois dans les
+années, les niveaux et les sections de la scolarité obligatoire.
+Art. 2 1L'élève en provenance d'un autre canton, d'une école privée, de
+l'étranger ou qui était scolarisé à domicile, est en principe intégré dans l'année
+scolaire correspondant à son âge.
 2
 
-La commission scolaire ou la direction d'école procède à l'intégration, la
-communique aux responsables légaux et en informe le service de
-l'enseignement obligatoire.
+Après examen du parcours scolaire et des compétences de l'élève,
+l'intégration peut avoir lieu dans une autre année si cela se justifie.
+Art. 3 1L'autorité scolaire communale ou intercommunale compétente
+détermine l'année de scolarité et cas échéant les niveaux ou la section que
+l'élève va intégrer.
+2
+
+Elle peut recourir, en cas de besoin, aux conseils d'un psychologue conseiller
+en orientation de l'office cantonal d'orientation scolaire et professionnelle
+(OCOSP) qui transmet son avis d'orientation scolaire par écrit.
 3
 
-Elle recourt aux conseils d'un psychologue d'un office régional d'orientation
-scolaire et professionnelle (OROSP) dans les cas de retardement,
-d'avancement scolaire ou si le choix d'une section de l'enseignement
-secondaire est problématique, voire si d'autres difficultés d'intégration
-l'imposent. Le psychologue donne alors, par écrit, un avis d'orientation
-scolaire.
-Art. 2 1L'élève qui réintègre l'enseignement officiel après avoir passé moins
-d'une année scolaire hors du canton ou dans l'enseignement privé entre dans
-le degré correspondant aux dernières conditions de promotion obtenues dans
-l'enseignement officiel.
-2
+La direction communique la décision aux représentants légaux.
 
-L'élève qui réintègre l'enseignement officiel après avoir passé une année
-scolaire hors du canton ou dans l'enseignement privé entre dans la section de
-l'école secondaire correspondant aux dernières conditions de promotion et
-d'orientation obtenues dans l'enseignement officiel.
-Art. 33) Les décisions en matière d'intégration peuvent faire l'objet d'un
-recours auprès du Département de l'éducation et de la famille (ci-après: le
-département) puis au Tribunal cantonal, conformément à la loi sur la procédure
-et la juridiction administratives.
-o
-
-FO 2003 N 66
-1)
-RSN 410.23
-2)
-RSN 410.10
-3)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011. La
-désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+Art. 4 L'arrêté concernant l'intégration des élèves externes dans les écoles
+publiques, du 27 août 20033), est abrogé.
+Art. 5
 
 1
 
-410.510.2
-Art. 44) Tous les cas qui ne sont pas expressément prévus dans le présent
-arrêté sont réglés par le département.
-Art. 55) 1Le présent arrêté abroge l'arrêté, du 5 juin 19976), concernant
-l'intégration des élèves externes dans les écoles publiques.
-2
-
-Le département est chargé de l'application du présent arrêté qui entre en
-vigueur dès le début de l'année scolaire 2003-2004 et qui sera publié dans la
-Feuille officielle et inséré au Recueil de la législation neuchâteloise.
-
-4)
-5)
-6)
+Le présent arrêté entre en vigueur le 3 juillet 2015.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
 o
-FO 1997 N 44
+
+FO 2015 N 20
+1)
+2)
+
+3)
+
+RSN 410.23
+RSN 410.10
+
+FO 2003 N° 66
+
+1
