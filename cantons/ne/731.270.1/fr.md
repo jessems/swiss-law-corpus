@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54686/fr"
+version: "2015-07-06"
+source: "https://www.lexfind.ch/tolv/54688/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-er
-1 août 2013
+6 juillet 2015
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -49,6 +48,11 @@ Entreprises:
 
 Communes:
 
+Eli10 SA
+
+Boudry, Milvignes (localités
+d'Auvernier et de Bôle)
+
 Groupe E SA
 
 Bevaix, Brot-Dessous, Brot-Plamboz,
@@ -58,16 +62,11 @@ La Chaux-du-Milieu, La Côte-auxFées, La Sagne, La Tène, Le
 Cerneux-Péquignot, Les Ponts-deMartel, Les Verrières, Lignières,
 Milvignes (localité de Colombier),
 Montalchez, Rochefort, Saint-AubinSauges, Val-de-Ruz, Val-de-Travers,
-Valangin, Vaumarcus,
+Valangin, Vaumarcus
 
 La Goule St-Imier
 
 Les Brenets
-
-Service de l'Électricité
-Auvernier
-
-Milvignes (localité d'Auvernier)
 
 o
 
@@ -81,20 +80,12 @@ départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31),
 er
 1 août 2013.
 3)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) A du 26 janvier 2009 (FO 2009 N° 4)
-et A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
+Teneur selon A du 26 janvier 2009 (FO 2009 N° 4), A du 22 mai 2013 (FO 2013 N° 21) avec
+effet immédiat et A du 6 juillet 2015 (FO 2015 N° 27) avec effet immédiat
 
 1
 
 731.270.1
-SI Bôle
-
-Milvignes (localité de Bôle)
-
-SI Boudry
-
-Boudry
-
 SI Cornaux
 
 Cornaux
