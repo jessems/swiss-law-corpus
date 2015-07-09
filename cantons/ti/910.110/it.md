@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "910.110"
 title: "Regolamento sull’agricoltura"
 lang: "it"
-version: "2014-03-01"
-source: "https://www.lexfind.ch/tolv/115554/it"
+version: "2015-07-10"
+source: "https://www.lexfind.ch/tolv/115559/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21157"
 format: "pdf"
 ---
@@ -30,18 +30,18 @@ L’esecuzione del presente Regolamento e della legislazione federale in materia
 agricola è affidata alla Sezione dell’agricoltura (in seguito Sezione) del Dipartimento delle finanze
 e dell’economia (in seguito Dipartimento) in quanto determinate competenze non siano
 espressamente riservate ad altri organi.
-Ordine della DOC
 1
+
 Art. 2
-L’Interprofessione della vite e del vino ticinese (in seguito IVVT) è competente per il
-disciplinamento, la gestione e il controllo dell’utilizzo delle Denominazioni di Origine Controllata (in
-seguito DOC); lo Statuto è approvato dal Dipartimento.
-Associazione VITI
-2
+
+…
+
 Art. 3
-L’Associazione VITI è competente per la gestione e l’assegnazione delle marche di
-garanzia «VITI», «Grappa controllata - Ticino» e «Acquavite d’uva controllata - Ticino»; lo Statuto
-è approvato dal Dipartimento.
+
+…
+
+2
+
 Formazione adeguata
 Art. 4
 È data formazione adeguata se il gestore dell’azienda agricola soddisfa le esigenze
@@ -67,16 +67,21 @@ mezzi di produzione e per i prodotti, impianti d’evacuazione dei liquami, leta
 colaticcio, recinti fissi per garantire la pascolazione sicura o per razionalizzare il pascolo;
 b) la costruzione, la trasformazione e il risanamento di abitazioni per il conduttore e il personale
 agricolo commisurate alle loro esigenze minime;
-1
-2
-
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-
-l’esecuzione di bonifiche di terreni agricoli in funzione di un impiego migliore dei mezzi
+c) l’esecuzione di bonifiche di terreni agricoli in funzione di un impiego migliore dei mezzi
 meccanici in particolare movimenti di materiale, modellamenti dei terreni, opere di accesso ai
 fondi e di prosciugamento, seminagioni;
-d) la costruzione, la trasformazione e il risanamento di edifici alpestri, comprese le installazioni e le
+
+1
+
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
+169.
+2
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
+169.
+
+d)
+
+la costruzione, la trasformazione e il risanamento di edifici alpestri, comprese le installazioni e le
 infrastrutture di base in particolare quelli per il personale, il deposito dei prodotti caseari e il
 ricovero del bestiame come pure le migliorie delle strutture alpestri abbinate alla riorganizzazione
 dello sfruttamento dei pascoli (migliorie integrali);
@@ -111,8 +116,6 @@ p) il ripristino di manufatti rurali ad alto valore naturalistico e/o paesaggist
 a secco e corsi d’acqua;
 q) la costruzione di serre in sostituzione dei tunnel, escluse quelle per la coltivazione di piante
 fuori suolo (hors-sol).
-c)
-
 Aliquote del contributo
 1Per le opere di cui all’art. 7 sono concessi i seguenti contributi:
 Art. 8
@@ -148,10 +151,9 @@ Interesse credito agricolo
 1Il Cantone assume l’1% del tasso d’interesse per le operazioni di credito agricolo
 Art. 9
 concesso dalla Banca dello Stato alle aziende agricole se il tasso è inferiore al 4%.
-
 2Se il tasso d’interesse supera la soglia del 4% il Cantone assume pure la parte eccedente.
-
 Ammortamento credito agricolo
+
 1Se l’azienda agricola si trova in condizioni finanziarie particolarmente gravi il Cantone
 Art. 10
 può assumere parte dell’ammortamento per le operazioni di credito agricolo concesso dalla Banca
@@ -159,6 +161,7 @@ dello Stato.
 2La parte di ammortamento assunta dal Cantone non può superare l’1%.
 3La Sezione valuta l’opportunità della concessione sulla base della situazione finanziaria
 dell’azienda agricola.
+
 Credito d’investimento
 1I crediti d’investimento giusta l’OMSt sono depositati presso la Banca dello Stato.
 Art. 11
@@ -208,14 +211,14 @@ Stato e la Banca dello Stato.
 TITOLO IV
 Promozione dello smercio
 Rappresentatività delle organizzazioni
-
 1Le organizzazioni dei produttori e le organizzazioni di categoria sono riconosciute in
 Art. 17
 base ai criteri definiti dalle disposizioni relative alla rappresentatività dell’Ordinanza federale sulle
 organizzazioni di categoria e sulle organizzazioni di produttori (OOCOP) del 30 ottobre 2002.
-2Per prodotto o gruppo di prodotti può essere riconosciuta soltanto un’unica organizzazione dei
-produttori e un’unica organizzazione di categoria.
 
+2Per prodotto o gruppo di prodotti può essere riconosciuta soltanto un’unica organizzazione dei
+
+produttori e un’unica organizzazione di categoria.
 Domanda di riconoscimento
 Art. 18
 Le domande di riconoscimento sono inoltrate dalle organizzazioni alla Sezione e
@@ -259,12 +262,15 @@ Cantone.
 precedente che comprende pure il numero dei mercati, dei capi presentati e sussidiati suddivisi
 per specie.
 Misure di solidarietà
-1Solo le organizzazioni dei produttori e di categoria riconosciute possono estendere
+4
+1Solo le organizzazioni dei produttori e di categoria riconosciute possono domandare
 Art. 21
-l’obbligo del pagamento dei contributi (in seguito estensione) giusto l’art. 14 della Legge
-sull’agricoltura.
+l’estensione dell’obbligo del pagamento dei contributi (in seguito estensione) giusta l’art. 14 della
+legge sull’agricoltura.
 2Spetta all’assemblea dei rappresentanti dell’organizzazione dei produttori o dell’organizzazione di
 categoria accettare le misure promozionali e chiedere al Consiglio di Stato la sua estensione.
+3Possono essere estese le misure di solidarietà per le attività di cui all’art. 10 cpv. 3 della Legge
+sull’agricoltura.
 Domanda di estensione
 1Le organizzazioni dei produttori e le organizzazioni di categoria inoltrano le domande
 Art. 22
@@ -276,32 +282,46 @@ b) un’argomentazione dettagliata in merito alla necessità di estendere la mis
 interesse pubblico;
 
 3
+4
 
 Art. modificato dal R 18.9.2007; in vigore dal 21.9.2007 - BU 2007, 615.
+Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
 
 il verbale dell’assemblea dei rappresentanti, che attesti che la misura è stata esposta
 chiaramente e approvata a ogni livello dalla maggioranza dei due terzi, nonché indichi il
 risultato della votazione relativa alla richiesta di estensione;
 d) i contributi massimi che i non membri interessati dalle misure sono tenuti a versare;
-e) la descrizione dettagliata dell’attuazione, del finanziamento e del controllo della misura,
-segnatamente del modo in cui l’organizzazione intende tenere conto delle quantità
-commercializzate direttamente, non sottoposte alla misura;
+5
+e) la descrizione dettagliata dell’attuazione, del finanziamento e del controllo della misura;
 f) un preventivo e la descrizione dettagliata della destinazione dei fondi.
 3La Sezione pubblica nel Foglio ufficiale le richieste di estensione delle misure di solidarietà
 presentate dalle organizzazioni dei produttori e dalle organizzazioni di categoria.
+4Chiunque può inoltrare il proprio parere alla Sezione dell’agricoltura nei 15 giorni successivi alla
+6
+pubblicazione.
 c)
 
 Contributi versati dai non membri
-1I contributi dei non membri non devono superare l’importo dei contributi dei membri
+7
+1Nell’allegato al presente regolamento sono fissati:
 Art. 23
-delle organizzazioni dei produttori e delle organizzazioni di categoria.
-2Essi non devono in alcun caso essere destinati al finanziamento di misure i cui benefici sono
-riservati ai membri delle organizzazioni dei produttori e delle organizzazioni di categoria.
-3Le organizzazioni dei produttori e le organizzazioni di categoria tengono un conto separato il cui
-controllo è affidato ad un organo di revisione indipendente.
-4Le organizzazioni dei produttori e le organizzazioni di categoria, le cui misure promozionali
-beneficiano di un’estensione, sono tenute a presentare alla Sezione entro il 31 marzo un rapporto
-sull’esecuzione e l’efficacia delle misure dell’anno precedente.
+a) i contributi che i non membri interessati dalle misure di solidarietà sono tenuti a versare alle
+diverse organizzazioni di categoria e alle organizzazioni di produttori;
+b) l’utilizzazione dei contributi;
+c) la trasmissione dei dati;
+d) l’incasso dei contributi;
+e) la durata dell’obbligo contributivo dei non membri;
+f) le vie di ricorso.
+2Se un’organizzazione di categoria o un’organizzazione di produttori riduce l’importo dei contributi
+dei suoi membri durante la durata di validità dell’obbligo contributivo dei non membri, il contributo
+dei non membri è ridotto in modo corrispondente.
+3L’organizzazione informa il Dipartimento sulle modifiche dei contributi. Il Dipartimento adegua
+l’allegato in modo corrispondente.
+Obbligo di rendere conto
+8
+Art. 23a Le organizzazioni dei produttori e le organizzazioni di categoria, le cui misure
+promozionali beneficiano di un’estensione, sono tenute a presentare alla Sezione entro il 31
+marzo un rapporto sull’esecuzione e sull’efficacia delle misure dell’anno precedente.
 Conferenza agro-alimentare
 1La Conferenza agro-alimentare è nominata ogni 4 anni dal Consiglio di Stato ed è
 Art. 24
@@ -340,6 +360,16 @@ c) favorire il coordinamento dei progetti di promozione dell’agricoltura prese
 organizzazioni dei produttori e di categoria identificando obiettivi e risorse comuni;
 d) istituire l’Organismo comune per promuovere lo smercio previsto dall’art. 10 cpv. 2 della
 Legge sull’agricoltura.
+5
+
+Lett. modificata dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
+Cpv. introdotto dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
+7
+Art. modificato dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
+8
+Art. introdotto dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
+6
+
 TITOLO V
 Avvicendamento generazionale
 Capitolo I
@@ -352,15 +382,13 @@ all’art. 16 della Legge sull’agricoltura.
 essere versato già dal primo anno di cogestione, dei 3 necessari per acquisire la formazione
 adeguata giusta l’art. 4 cpv. 2 OMSt.
 Contributo
-Art. 27
-
 1Il contributo annuo per azienda ammonta:
-
+Art. 27
 a) nella regione di pianura
 fr. 15'000.-b) nella Ia e IIa zona di montagna
 fr. 17'000.-c) nella IIIa e IVa zona di montagna fr. 20'000.-2Se le superfici dell’azienda si estendono su più zone il contributo è calcolato in rapporto alle parti
 di superficie per zona.
-3A partire dal 6° anno il contributo è ridotto del 50% e a partire dall’ottavo del 75%. 4
+3A partire dal 6° anno il contributo è ridotto del 50% e a partire dall’ottavo del 75%. 9
 Capitolo II
 Azienda senza successione familiare
 Beneficiari
@@ -394,6 +422,11 @@ dell’azienda nei parametri adottati per il sussidiamento;
 d) possono dimostrare il rispetto delle norme di produzione biologiche nell’azienda agricola in
 base alle normative federali per una durata minima di 10 anni.
 Contributo
+
+9
+
+Cpv. introdotto dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 435.
+
 1Il contributo unico iniziale massimo di 15'000.-- franchi è calcolato proporzionalmente
 Art. 32
 al numero delle USM necessarie all’azienda agricola, ritenuto un minimo di 0,25 e un massimo di
@@ -406,15 +439,11 @@ pagamenti diretti.
 media dei dati registrati in base al cpv. 2.
 5Superfici aziendali servite per raggiungere i parametri di cui al cpv. 1 di aziende agricole in
 conversione non possono più essere computate per nuove richieste di contributi.
+
 Dichiarazione dell’Associazione
 Art. 33
 Al termine del processo di conversione va presentata una certificazione dell’avvenuta
 conversione da parte dell’Associazione di cui all’art. 30 cpv. 1.
-
-4
-
-Cpv. introdotto dal R 22.10.2013; in vigore dal 1.1.2014 - BU 2013, 435.
-
 TITOLO VII
 Pagamenti diretti
 Declività
@@ -459,6 +488,7 @@ Art. 39
 Se un agricoltore non intende più rispettare le condizioni previste per l’attribuzione di un
 determinato contributo o vuole rinunciare allo stesso è tenuto ad informarne la Sezione, a mezzo
 raccomandata, prima di intraprendere atti contrari alle condizioni per la concessione del contributo.
+
 TITOLO VIII
 Qualità ecologica
 Capitolo I
@@ -474,10 +504,7 @@ e l’interconnessione ecologica
 Art. 41
 sono quelle stabilite dall’OPD e dall’Ordinanza federale sulla qualità ecologica del 4 aprile 2001
 (OQE).
-
-2La superficie di compensazione ecologica combinata con il frutteto ad alto
-
-fusto non deve
+2La superficie di compensazione ecologica combinata con il frutteto ad alto fusto non deve
 distanziare più di 100 metri da quest’ultimo per essere computabile.
 3La notifica delle superfici dei biotopi indicati negli inventari naturalistici deve essere
 accompagnata da un accordo scritto fra il gestore e l’UPN.
@@ -522,261 +549,15 @@ b) per l’interconnessione
 500.-- fr./ettaro di SCE
 c) per albero da frutto ad alto fusto nei campi
 20.-- fr./albero
+
 2Questi importi comprendono pure la partecipazione finanziaria della Confederazione ai contributi
+
 versati dal Cantone.
 TITOLO IX
-Viticoltura
-Capitolo I
-Impianto vigneti e catasto viticolo
-Nuovo impianto
-Art. 46
-Per nuovo impianto, oltre a quanto previsto dall’Ordinanza federale sul vino del 7
-dicembre 1998 (in seguito Ordinanza sul vino), s’intende:
-a) la sostituzione di prati vignati aventi una densità inferiore a 1000 ceppi per ettaro con vigneti
-intensivi;
-b) l’ampliamento di superfici vitate esistenti;
-c) la ricostituzione di vigneti non iscritti nel Catasto o nel precedente Registro dei vigneti retto
-dal Regolamento sulla viticoltura del 28 maggio 1997.
-
-Vigneti per il fabbisogno personale
-Art. 47
-Chi intende piantare un vigneto il cui prodotto è destinato unicamente all’uso famigliare
-nell’ambito dell’applicazione dell’art. 2 cpv. 4 dell’Ordinanza sul vino, è tenuto ad annunciare
-l’inizio dei lavori alla Sezione con almeno 30 giorni di anticipo.
-Autorizzazioni d’impianto
-1Ad eccezione dei vigneti realizzati in base all’art. 47, l’impianto di nuovi vigneti
-Art. 48
-necessita di un’autorizzazione, indipendentemente da una realizzazione a tappe o immediata.
-2La richiesta per l’autorizzazione di impianto per nuovi vigneti è da inoltrare in forma scritta alla
-Sezione prima dell’inizio previsto dei lavori munita di:
-a) firme del promotore e del proprietario del fondo;
-b) coordinate e descrizione del fondo;
-c) piano di localizzazione;
-d) piano dell’area che si intende vitare con indicazione dei confini del vigneto;
-e) indicazione del sistema di allevamento;
-f) indicazione del numero totale previsto di ceppi per varietà;
-g) indicazione sull’utilizzazione dell’uva;
-3La richiesta di cui al cpv. 2 può essere inoltrata alla Sezione, per il tramite delle autorità comunali,
-nell’ambito di una procedura di richiesta di licenza edilizia.
-Ricostituzioni di vigneti
-Art. 49
-Le ricostituzioni, anche parziali, di vigneti soggetti all’iscrizione nel Catasto sono
-notificate entro il termine annuale definito dalla Sezione.
-Inizio dei lavori
-1L’inizio dei lavori non può avvenire prima della crescita in giudicato dell’autorizzazione.
-Art. 50
-2L’autorizzazione di impianto decade se i lavori non sono portati a termine entro tre anni dalla loro
-crescita in giudicato.
-3L’autorizzazione d’impianto rilasciata dalla Sezione, rispettivamente la notifica a quest’ultima, non
-esonera il promotore dell’impianto o della ricostituzione dalla notifica o dall’ottenimento delle
-autorizzazioni di competenza di altre autorità.
-Ammissione alla produzione commerciale di vino
-Art. 51
-La vendita di vino come pure di uve o di mosto d’uva al fine di produrre vino è
-ammessa unicamente se conforme all’art. 5 dell’Ordinanza sul vino o se l’impianto in conversione
-alla produzione commerciale di vino è preventivamente autorizzata dalla Sezione conformemente
-ai criteri fissati all’art. 2 cpv. 2 dell’Ordinanza sul vino.
-Catasto viticolo
-1La Sezione tiene il Catasto viticolo (detto in seguito Catasto) nel quale, oltre ai dati
-Art. 52
-previsti dalla legislazione federale, può rilevare:
-a) numero di ceppi per varietà e classe di età;
-b) forma di allevamento;
-c) anno di impianto o ricostituzione;
-d) destinazione prevista delle uve;
-e) informazioni necessarie al rilascio dei certificati di produzione.
-2Il gestore o il proprietario annuncia alla Sezione per l’iscrizione nel Catasto le superfici vitate a
-2
-partire da 200 ceppi o 400 m , quelle con dimensioni inferiori, le cui uve o i relativi derivati sono
-commercializzati e quelle per i quali vengono chiesti i pagamenti diretti.
-3Annualmente, entro il 15 maggio il gestore, rispettivamente il proprietario, sono tenuti a
-comunicare in forma scritta alla Sezione le informazioni che comportano una modifica dei dati
-registrati a Catasto.
-Capitolo II
-Produzione
-Limitazione della produzione
-1Sentita l’IVVT, la Sezione può fissare limiti di produzione inferiori a quelli previsti dal
-Art. 53
-5
-diritto federale per le uve DOC.
-5
-
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169; precedente modifica: BU
-2004, 409.
-
-2…6
-3I limiti di produzione si riferiscono alla superficie occupata dal vigneto e alla varietà; in caso di
-2
-
-vigneti estensivi è ammesso un computo massimo di 3 m /ceppo per le forme di allevamento su
-2
-filare e di 4 m /ceppo per quelle a pergola.
-4Per il computo pieno possono venire prese in considerazione unicamente viti con un’età minima
-7
-di 3 anni; per le viti con più di 2 anni viene computato solo il 50% dei limiti di produzione fissati.
-Certificato di produzione
-1Sulla base del Catasto, la Sezione rilascia i Certificati di produzione.
-Art. 54
-2Di principio, per produttore, vigneto, varietà e destinatario è rilasciato un Certificato di produzione
-se vi è uva destinata alla produzione di vino commerciale o vinificazione ad uso proprio presso
-8
-terzi.
-3Nessuna fornitura e elaborazione d’uva può avvenire senza che una copia del Certificato di
-produzione sia stata depositata in precedenza presso chi ritira o trasforma le uve.
-Controllo della vendemmia
-1Chi compera o elabora uve allestisce un «Attestato di controllo» e lo trasmette il
-Art. 55
-giorno stesso alla Sezione.
-2In conformità a quanto indicato nel Certificato di produzione, l’Attestato di controllo riporta i
-seguenti dati:
-a) numero del certificato di produzione;
-b) nome e domicilio del viticoltore;
-c) nome del vinificatore (persona o ditta che trasforma l’uva a proprio rischio);
-d) comune ed eventuali designazioni particolari relative alla provenienza dell’uva;
-e) varietà dell’uva;
-f) tenore naturale in zucchero (% Brix);
-g) peso netto dell’uva da elaborare;
-h) tipo di elaborazione;
-i)
-osservazioni relative alla presenza di uve di altre varietà, al declassamento volontario delle
-uve o allo stato non ottimale delle stesse;
-l)
-luogo e data del controllo;
-m) firma della persona responsabile incaricata dal vinificatore;
-n) eventualmente firma del viticoltore o di un suo rappresentante.
-3La trasmissione giornaliera degli Attestati di controllo alla Sezione può essere omessa previo
-9
-accordo scritto della Sezione, se i dati sono trasmessi alla stessa tramite supporto elettronico.
-4Per l’emissione degli Attestati di controllo sono usati solo i moduli ufficiali o moduli approvati dalla
-Sezione.
-5Nessuna elaborazione dell’uva può iniziare se non è stato emesso l’Attestato di controllo.
-6Il cpv. 1 non si applica alle uve provenienti dai vigneti di cui all’art. 47, a condizione che
-l’elaborazione avvenga in locali o stabilimenti in cui non è elaborata o conservata altra uva o vino.
-Dichiarazione della vendemmia
-1I vinificatori inviano alla Sezione entro 10 giorni dall’ultima elaborazione delle uve, ma
-Art. 56
-al più tardi entro fine ottobre una Dichiarazione della vendemmia sulla base degli Attestati di
-controllo emessi.
-2Nella Dichiarazione della vendemmia sono indicati i chilogrammi di uva trattati, suddivisi per:
-a) varietà;
-b) classificazione (categoria);
-c) denominazione geografiche e particolari usate per la vinificazione;
-d) tipo di elaborazione (vinificazione in bianco di uve rosse, succo d’uva, grappa, acquavite, uva
-da tavola, uva rivenduta);
-e) destinazione (uso proprio, vendita, vinificazione per conto terzi);
-6
-
-Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-7
-Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-8
-Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-9
-Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-
-f)
-
-stima di eventuali quantitativi da elaborare ma non ancora raccolti.
-
-Controllo Ufficiale
-Art. 57
-La Sezione vigila sulla corretta esecuzione dei controlli e verifica per campionatura la
-compilazione degli «Attestati di controllo».
-Conseguenze dell’inosservanza
-1Per il superamento dei limiti di produzione fissati in virtù del presente Regolamento
-Art. 58
-fanno stato le norme di declassamento previste dalle disposizioni federali e cantonali.
-2La consegna di miscele di uve implica il declassamento di tutta la partita. Nel caso di varietà
-sottoposte a limiti di produzione, tutte le uve dei vigneti e delle varietà in questione possono
-essere declassate ad una categoria inferiore.
-3Per consegne a più vinificatori il declassamento avviene in proporzione ai quantitativi consegnati.
-4Prodotti ottenuti con uve i cui Attestati di controllo o le cui Dichiarazioni della vendemmia non
-sono giunti nei tempi stabiliti non possono essere messi in commercio utilizzando denominazioni
-di origine controllata o di provenienza.
-5Sulla base dei dati ottenuti, la Sezione comunica ai vinificatori le partite di uva declassate per il
-superamento dei limiti di produzione.
-Commercio di uve e derivati
-1L’uva oggetto di transazioni e trasferimenti è accompagnata dalla relativa copia
-Art. 59
-dell’Attestato di controllo.
-2L’uva e i suoi sottoprodotti provenienti da vigneti di cui all’art. 47 e da vigneti piantati senza
-autorizzazione o illecitamente non possono essere messi in commercio.
-3Il prodotto ottenuto da uva trasformata senza l’emissione e trasmissione tempestiva del relativo
-Attestato di controllo non può essere messo in commercio.
-Documentazione
-Art. 60
-Chi produce e commercia prodotti viti-vinicoli tiene una documentazione chiara e
-ordinata sulle quantità di uva, vino, grappa e acquavite prodotti e acquistati, nonché sulla loro
-origine e destinazione.
-Capitolo III
-Classificazione e denominazioni
-Classificazione dei vini
-1I vini ottenuti da uve prodotte e vinificate sul territorio del Cantone sono suddivisi in
-Art. 61
-base alle uve utilizzate per la loro vinificazione e del loro tenore di zucchero, nelle seguenti 3
-categorie:
-a) categoria 1: vini con denominazione di origine controllata;
-b) categoria 2: vini con denominazione di provenienza;
-c) categoria 3: vini senza indicazione d’origine, né di provenienza.
-2I vini ottenuti con uve prodotte in Mesolcina e vinificate in Ticino possono portare una DOC
-cantonale a condizione che per la loro produzione siano rispettati i criteri vigenti per i vini DOC
-10
-ticinesi.
-Denominazione di origine controllata (DOC)
-11
-1I vini della prima categoria sono vini ottenuti con uve prodotte e vinificate nel Cantone,
-Art. 62
-per la produzione dei quali sono state rispettate le corrispondenti norme vigenti e i disposti
-12
-emanati dall’IVVT.
-2Per denominazioni di origine controllate (DOC) si intendono i termini «Ticino», «del Ticino» o
-«Ticinese» che sono riservati ai vini di cui al cpv. 1.
-3Denominazioni geografiche, di località, toponimi e nomi simili o che richiamano concetti territoriali
-riferiti a perimetri più piccoli di quelli del Cantone sono riservati ai vini DOC.
-4I termini particolari quali tenuta, azienda, fattoria, castello e simili sono riservati ai vini DOC.
 10
 
-Cpv. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-11
-Art. modificato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-12
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
+Art. 46-64 …
 
-5I termini laudativi e specificazioni quali riserva, crus e simili sono riservati ai vini DOC.
-6Non sono ammessi nomi di fantasia per eludere le norme di cui ai cpv. precedenti.
-13
-
-Denominazione tradizionale
-14
-Art. 63
-Per la produzione di vino con indicazione geografica tipica e denominazione
-tradizionale propria «Nostrano», possono essere usate solo uve di ceppo europeo, esclusi gli
-incroci interspecifici ad eccezione di varietà principali o complementari esplicitamente ammesse
-per la produzione di vini DOC.
-Capitolo IV
-Vini DOC
-Condizioni per l’uso delle DOC
-15
-1L’IVVT può emanare direttive per l’uso delle DOC.
-Art. 64
-2L’IVVT, oltre a quelle previste dalle norme federali e cantonali, può prevedere altre misure volte a
-garantire l’uso, la gestione e il controllo ottimali delle DOC, in particolare può:
-a) fissare obblighi, restrizioni o vincoli sulle forme di produzione, smercio e annuncio;
-b) definire normative per l’uso di denominazioni e indicazioni geografiche particolari, termini
-descrittivi o laudativi;
-c) prevedere controlli e analisi;
-d) istituire registri di produttori, fruitori, imbottigliatori e commercianti;
-e) proporre all’autorità competente le sanzioni da adottare per le violazioni delle normative.
-3L’IVVT comunica ai diretti interessati, al Laboratorio Cantonale, al Controllo svizzero del
-commercio dei vini e alla Sezione, la non conformità riscontrata, compresa quella di cui può
-essere venuto a conoscenza riguardante normative generali sulla produzione, vendita, stoccaggio
-e commercio dei prodotti viti-vinicoli.
 TITOLO X
 Protezione dei vegetali
 Capitolo I
@@ -804,15 +585,6 @@ trasgressore.
 Capitolo II
 Utilizzazione di prodotti per il trattamento delle piante
 Autorizzazione
-13
-
-Nota marginale modificata dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 582.
-Art. modificato dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 582; precedente modifica: BU 2004,
-409.
-15
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-14
-
 Art. 68
 La Scuola agraria, Mezzana (in seguito Scuola) è l’autorità preposta per il rilascio
 dell’autorizzazione speciale per l’impiego di prodotti per il trattamento delle piante giusta
@@ -836,6 +608,11 @@ In deroga all’art. 69 lett. a) ricevono automaticamente l’autorizzazione le 
 hanno superato un esame riconosciuto dal Dipartimento federale dell’interno nel quadro di una
 formazione professionale svolta nel Cantone.
 TITOLO XI
+10
+
+Art. abrogati dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedenti modifiche: BU 2004,
+409; BU 2008, 582; BU 2010, 169.
+
 Obbligo di tollerare la gestione dei terreni incolti
 Procedura
 1Chi intende gestire un terreno incolto, nell’impossibilità di giungere ad un accordo su
@@ -872,10 +649,9 @@ Specie animali
 Art. 75
 Il presente Regolamento si applica all’allevamento di animali delle specie bovina,
 caprina, ovina, suina ed equina.
-
 Art. 76
 
-16
+11
 
 …
 
@@ -899,6 +675,10 @@ Art. 79
 titolari sono notificati alla Sezione almeno 15 giorni prima della conclusione del contratto.
 2La Sezione pubblica la lista dei contingenti in vendita o in affitto sul Foglio Ufficiale del Cantone
 Ticino.
+11
+
+Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
+
 TITOLO XIII
 Condotte veterinarie
 Condotta veterinaria
@@ -938,13 +718,8 @@ Veterinario di condotta
 1Il veterinario di Condotta deve essere in possesso del diploma federale in medicina
 Art. 84
 veterinaria e disporre dell’autorizzazione al libero esercizio nel Cantone.
-16
-
-Art. abrogato dal R 19.12.2007; in vigore dal 21.12.2007 - BU 2007, 731.
-
 2Il concorso per l’assunzione del veterinario di Condotta è pubblicato sul Foglio ufficiale.
 3Il veterinario di Condotta può essere chiamato a svolgere, su incarico dell’Ufficio del veterinario
-
 cantonale, le mansioni ufficiali in conformità alla legislazione federale e cantonale sulla lotta contro
 le epizoozie e l’igiene delle carni.
 Tariffa di condotta
@@ -966,7 +741,10 @@ contributo totale di 400'000.-- franchi.
 2La Sezione determina l’importo del contributo per Condotta, ritenuto un contributo base di
 20'000.-- franchi per Condotta e l’importo rimanente calcolato in funzione di:
 a) numero delle aziende, con fattore di ponderazione 1;
-b) numero ponderato delle UBG al beneficio dei pagamenti diretti, con fattore di ponderazione 4.
+
+b)
+
+numero ponderato delle UBG al beneficio dei pagamenti diretti, con fattore di ponderazione 4.
 Per il calcolo del numero ponderato delle UBG si tiene conto di un fattore 4 per i bovini e un
 fattore 1 per gli altri animali;
 c) distanza chilometrica delle aziende dal domicilio del veterinario di condotta, con fattore di
@@ -1005,10 +783,7 @@ Statuto
 1La Cassa è retta da uno Statuto che definisce:
 Art. 92
 a) il comprensorio e la sede della Cassa;
-
-b)
-
-le condizioni di ammissione degli animali da assicurare, il valore massimo di stima, il tasso
+b) le condizioni di ammissione degli animali da assicurare, il valore massimo di stima, il tasso
 per il calcolo dei premi, che non può essere inferiore all’1,5% del valore di stima;
 c) i limiti di età del bestiame assicurabile, ritenuto l’obbligo di assicurazione dei capi dal sesto
 mese di età;
@@ -1033,6 +808,7 @@ Art. 93
 L’affiliazione del bestiame alla Cassa è definita dalla collocazione principale
 dell’azienda. In caso di contestazione decide la Sezione.
 Bestiame non assicurabile
+
 Art. 94
 Non è assicurabile il bestiame:
 a) d’età inferiore a 2 mesi;
@@ -1072,19 +848,11 @@ credito, in modo che dopo 10 anni esso sia almeno pari al 5% del capitale assicu
 Obbligo di informare
 Art. 99
 Le Casse al beneficio del contributo cantonale trasmettono annualmente alla Sezione:
-
-a)
-b)
-c)
-d)
-e)
-
-il rendiconto finanziario;
-l’ammontare dei contributi versati dai possessori;
-il numero dei proprietari di bestiame affiliati;
-il numero dei capi e delle unità di bestiame grosso (UBG) assicurati;
-il numero dei capi di bestiame indennizzati.
-
+a) il rendiconto finanziario;
+b) l’ammontare dei contributi versati dai possessori;
+c) il numero dei proprietari di bestiame affiliati;
+d) il numero dei capi e delle unità di bestiame grosso (UBG) assicurati;
+e) il numero dei capi di bestiame indennizzati.
 Contributo cantonale
 Art. 100 Il contributo annuo alle Casse è pari al 40% dei contributi versati dai possessori
 nell’anno precedente.
@@ -1099,6 +867,7 @@ giugno l’elenco delle aziende richiedenti i pagamenti diretti. L’UCT fornisc
 2Contestazioni sulla trattenuta di cui al cpv. 1 sono intimate direttamente all’UCT, la quale riversa
 all’avente diritto la trattenuta.
 Organizzazioni agricole nazionali
+
 Art. 102 Sono considerati di interesse generale per il settore agricolo gli enti e le associazioni
 intercantonali o nazionali seguenti:
 a) Associazione svizzera per il promovimento della consulenza agricola (ASCA);
@@ -1129,9 +898,7 @@ Protezione giuridica, misure amministrative e disposizioni penali
 Capitolo I
 Protezione giuridica
 Reclamo
-
-17
-
+12
 Art. 106 Contro le decisioni della Sezione relative alla concessione di contributi è data facoltà di
 reclamo entro il termine di 30 giorni dalla notifica.
 Opposizione
@@ -1148,15 +915,23 @@ date.
 3Chiunque, intenzionalmente o per negligenza, fornisce indicazioni false o inesatte per
 l’ottenimento dei contributi può essere escluso, per un periodo di 5 anni al massimo, dal diritto ai
 contributi.
-4A chi viola in modo grave o ripetutamente le normative sull’uso delle DOC, l’IVVT vieta l’uso delle
-18
-medesime fino ad un massimo di 5 anni.
+13
+4…
 5Le spese causate da provvedimenti presi a seguito di indicazioni false, inesatte o mancanti sono
 a carico dell’ente o della persona responsabile.
-Vigneti impiantati illecitamente
-Art. 109 Il Dipartimento ordina l’estirpazione delle viti piantate illecitamente e, in casi di
-inottemperanza dell’ordine entro 12 mesi dalla sua notificazione, può farle rimuovere a spese del
-trasgressore, senza ulteriore ingiunzione.
+12
+
+Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
+Cpv. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
+169.
+13
+
+Art. 109
+
+14
+
+…
+
 Restituzione dei contributi
 Art. 110 1L’obbligo di restituzione dei contributi versati giusta il Titolo V si estingue dopo un
 periodo di 15 anni a far capo dall’erogazione del sussidio.
@@ -1180,19 +955,9 @@ Art. 113 1I Municipi, le Cancellerie comunali, le Amministrazioni patriziali, gl
 di categoria e gli Uffici dell’Amministrazione cantonale sono tenuti a collaborare con la Sezione.
 2La Sezione può delegare le rilevazioni dei dati delle aziende agricole giusta il Titolo XVI ai
 Comuni o a altri Enti, nella misura in cui la protezione dei dati sia garantita.
-
-17
-18
-
-Art. modificato dal R 18.2.2014; in vigore dal 1.3.2014 - BU 2014, 119.
-Cpv. modificato dal R 27.4.2010, in vigore dal 4.5.2010 - BU 2010, 169.
-
 3La Sezione è autorizzata a trasmettere all’IVVT, alle Condotte, all’UCT e al Servizio di cui all’art.
-
+15
 16 cpv. 2 OPD i dati necessari allo svolgimento dei propri compiti.
-
-19
-
 Obbligo di informare
 Art. 114 Il richiedente è tenuto a fornire alle autorità e agli organi competenti all’applicazione del
 Regolamento tutte le informazioni necessarie, a presentare i documenti giustificativi e a
@@ -1213,6 +978,12 @@ Decisioni
 Art. 117 L’autorità competente esamina la domanda, determina l’ammontare di un eventuale
 contributo e comunica la decisione al gestore che ha fatto la domanda.
 Direttive e istruzioni
+14
+15
+
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
+Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
+
 Art. 118 1Le autorità competenti e gli organi competenti all’applicazione del presente
 Regolamento emanano regolamenti, direttive o istruzioni e conducono rilevamenti relativi ai
 compiti di loro competenza.
@@ -1228,45 +999,17 @@ Art. 120 1A copertura delle spese, la Sezione può prelevare una tassa corrispon
 massimo di fr. 100.--.
 2Chi chiede contributi di declività per superfici che non adempiono i relativi presupposti è tenuto a
 pagare una tassa base di fr. 50.-- più 5.-- franchi per particella.
-3L’iscrizione nel Catasto di vigneti piantati prima del 1999 e annunciati dopo il 10 maggio 1999 per
-l’iscrizione nel previgente Registro dei vigneti, rispettivamente nel Catasto viticolo attuale, è
-soggetta a una tassa minima di fr. 50.-- e massima di fr. 100.--, da anticipare dal richiedente.
-4Richieste di modifiche dei dati iscritti a Catasto o di Certificati di produzione, inoltrate dopo i
-termini, sono soggette a una tassa di fr. 50.--, da anticipare dal richiedente.
-5Modifiche nel Catasto non annunciate entro i termini prescritti ed effettuate d’ufficio sono soggette
-a una tassa di fr. 50.--.
+16
+3-5…
 6La Sezione per il rilascio di certificati fitosanitari per l’esportazione riscuote, a copertura dei costi,
 una tassa in conformità dell’OPV.
 7I richiedenti sono solidalmente responsabili del pagamento della tassa.
 8La Sezione può esigere un anticipo equivalente alle presunte spese di cui al cpv. 1.
-DOC
 Art. 121
-19
 
-20
+17
 
-1L’uso delle DOC è soggetto al pagamento delle tasse fissate dall’IVVT.
-
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-
-2Per le seguenti attività, le tasse di cui al cpv. 1 non possono superare:
-
-per l’esame delle etichette;
-fr. 100.-per vino analizzato;
-fr. 100.-per vino analizzato in sede di contestazione;
-fr. 1500.-all’ora per altri lavori, esclusi gli onorari di terzi
-fr. 150.-computati al costo effettivo;
-e)
-al quintale di uva vinificata DOC per anno, quale
-fr.
-0.80
-tassa base per la gestione e i controlli.
-3Le decisioni e fatture dell’IVVT emanate per l’esecuzione di compiti attribuiti dal presente
-Regolamento, indicano i termini di ricorso.
-a)
-b)
-c)
-d)
+…
 
 Autorizzazione utilizzazione di prodotti
 per il trattamento delle piante
@@ -1302,27 +1045,23 @@ Disposizioni transitorie
 Commissione ecologica
 Art. 124 Quale prova del rispetto delle esigenze di cui all’art. 16 OPD, fino al 31 dicembre 2004,
 sono ammessi attestati analoghi rilasciati dalla Commissione Ecologia Agricola.
-Viticoltura
-Art. 125 1Le superfici vitate computate, definite dal previgente Regolamento sulla viticoltura e
-iscritte nel Registro dei vigneti al momento dell’entrata in vigore del presente Regolamento, sono
-iscritte d’ufficio nel Catasto viticolo a condizione che la loro produzione per l’uso commerciale di
-vino non sia espressamente stata limitata.
-2…21
-3…22
+16
+
+Cpv. abrogati dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421.
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2010,
+169.
+17
+
+Art. 125
+
+18
+
+…
+
 Condotte veterinarie
 Art. 126 Gli Statuti delle Condotte sono da adeguare alle normative del presente Regolamento
 entro 1 anno dall’entrata in vigore dello stesso.
 Capitolo IV
-20
-
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 169.
-Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-22
-Cpv. abrogato dal R 23.11.2004; in vigore dal 1.10.2004 e sono applicabili a partire dalla vendemmia
-2004 - BU 2004, 409.
-21
-
 Abrogazione
 Abrogazione
 Art. 127 Con l’entrata in vigore del presente Regolamento sono abrogati i seguenti regolamenti:
@@ -1354,11 +1093,61 @@ Capitolo V
 Entrata in vigore
 Entrata in vigore
 Art. 128 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-23
+19
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2004, 3.
 
-23
+18
 
+Art. abrogato dal R 8.7.2015; in vigore dal 10.7.2015 - BU 2015, 421; precedente modifica: BU 2004,
+409.
+19
 Entrata in vigore: 2 gennaio 2004 - BU 2004, 3.
+
+20
+
+Allegato
+Misure di solidarietà
+Misure di solidarietà volte alla promozione dei prodotti viti-vinicoli ticinesi
+Organizzazione di categoria: Interprofessione della vite e del vino ticinese
+
+1. Importo dei contributi
+1.1 I produttori che non sono membri devono versare all’Interprofessione della vite e del vino
+ticinese, quale organizzazione di categoria ai sensi dell’articolo 9 capoverso 3 della Legge
+sull’agricoltura, riconosciuta con risoluzione n. 3174 del 13 luglio 2004 dal Consiglio di Stato
+quale «organizzazione di categoria» per il prodotto «vino», i seguenti contributi annuali
+massimi per quintale di uve trasformate in Ticino in vino commerciale, per finanziare la
+propaganda dei prodotti vitivinicoli ticinesi:
+a) fr. 10.–/q. per tutte le uve destinate alla produzione di vino commerciale e potenzialmente
+destinabili alla produzione di vini a Denominazione di Origine Controllata;
+b) fr. 5.–/q. per tutte le altre uve destinate alla produzione di vino commerciale.
+1.2 L’uso proprio annunciato nell’ambito della dichiarazione della vendemmia, inteso come
+consumo in famiglia, è esentato da queste tasse fino al quantitativo massimo previsto dall’art.
+39 cpv. 1 bis dell’ordinanza sul vino del 14 novembre 2007.
+2. Misure di solidarietà
+2.1 Il contributo da versare secondo il numero 1 può essere impiegato solo per:
+a) promozioni delle vendite mirate, con creazione di eventi e degustazioni;
+b) manifestazioni ed esposizioni (partecipazione coordinata con i produttori);
+c) pubblicità e sponsoring di manifestazioni legate al vino;
+d) misure di marketing e comunicazione.
+3. Trasmissione di dati
+3.1 La Sezione dell’agricoltura è autorizzata a trasmettere all’IVVT i dati relativi ai quantitativi di
+uve ufficialmente tassate e alla corrispondente classificazione.
+4. Incasso dei contributi
+4.1 L’Interprofessione della vite e del vino ticinese procede all’imposizione ed al prelevamento
+annuale in base ai quantitativi ufficialmente controllati.
+4.2 Le tasse sono dovute dai vinificatori; essi sono responsabili del versamento dell’intera tassa
+dovuta all’Interprofessione.
+5. Validità
+5.1 La misura è applicabile a decorrere dalla vendemmia 2013 e fino al 30 giugno 2018 e
+sostituisce le risoluzioni del Consiglio di Stato n. 4009 del 7 settembre 2004 e n. 5565 del 5
+novembre 2008.
+6. Ricorsi
+6.1. Contro le singole decisioni di imposizione della tassa è dato ricorso al Dipartimento delle
+finanze e dell’economia secondo le norme della legge sulla procedura amministrativa del 24
+settembre 2013.
+
+20
+
+Allegato introdotto dal R 8.7.2014; in vigore dal 11.7.2014 - BU 2014, 391.
