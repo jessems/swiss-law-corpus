@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150620/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150620-it-pdf-a.pdf"
+version: "2015-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150710/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150710-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 20 giugno 2015)
+del 16 maggio 2007 (Stato 10 luglio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -260,10 +260,10 @@ lug. 2014 (RU 2014 2469), del 15 set. 2014 (RU 2014 3017), del 24 set. 2014 (RU 
 3139), del 7 ott. 2014 (RU 2014 3191), del 10 dic. 2014 (RU 2014 4679), del 17 dic. 2014
 (RU 2014 4683), del 4 dic. 2014 (RU 2014 4517), del 17 dic. 2014 (RU 2015 43), del 9
 feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2015
-633), del 26 feb. 2015 (RU 2015 725), del 5 mar. 2015 (RU 2015 793), del 13 mar. 2015
-(RU 2015 931), del 13 apr. 2015 (RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del
-22 apr. 2015 (RU 2015 1211), del 27 mag. 2015 (RU 2015 1665) e del 18 giu. 2015, in
-vigore dal 20 giu. 2015 (RU 2015 2069).
+633), del 26 feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 13 apr. 2015
+(RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211), del
+27 mag. 2015 (RU 2015 1665), del 18 giu. 2015 (RU 2015 2069) e dell’8 lug. 2015, in
+vigore dal 10 lug. 2015 (RU 2015 2405).
 
 916.443.106
 
@@ -1222,16 +1222,16 @@ Decisione 2002/994/CE della Commissione, del
 20 dicembre 2002, recante misure di protezione nei confronti
 di prodotti di origine animale importati dalla Cina, GU L 348
 del 21.12.2002, pag. 154;
-modificata in ultimo dalla decisione di esecuzione
-2012/482/UE, GU L 226 del 22.8.2012, pag. 5.
+modificata in ultimo dalla decisione di esecuzione (UE)
+2015/1068, GU L 174 del 3.7.2015, pag. 30.
 Regolamento di esecuzione (UE) n. 322/2014 della
 Commissione, del 28 marzo 2014, che impone condizioni
 speciali per l’importazione di alimenti per animali e prodotti
 alimentari originari del Giappone o da esso provenienti, a
 seguito dell’incidente alla centrale nucleare di Fukushima,
 GU L 95 del 29.3.2014, pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
-2015/328, GU L 58 del 3.3.2015, pag. 50.
+modificato dal regolamento di esecuzione (UE) 2015/328,
+GU L 58 del 3.3.2015, pag. 50.
 
 2. suini domestici vivi
 
@@ -1454,7 +1454,7 @@ n. 142/2011.
 6. Certificato 14(B) per la spedizione / il transito di derivati lipidici
 non destinati al consumo umano, da utilizzare come mangimi o
 per usi esterni alla catena dei mangimi secondo l’allegato XV del
-regolamento (UE) n. 142/2011
+regolamento (UE) n. 142/2011.
 
 4.3.2011
 
