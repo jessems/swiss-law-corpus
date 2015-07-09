@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150620-fr-pdf-a.pdf"
+version: "2015-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150710-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 20 juin 2015)
+du 16 mai 2007 (Etat le 10 juillet 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -198,8 +198,8 @@ JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la D d’exécution 20
 JO L 21 du 24.1.2012, p. 1.
 Introduit par le ch. I de l’O du DFI du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4443).
-Introduit par le ch. I de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1er mai 2009 (RO
-2009 1619).
+Introduit par le ch. I de l’O du DFI du 8 avr. 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1619).
 Les mod. peuvent être consultées au RO 2007 2717.
 Abrogé par le ch. I de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 5273).
@@ -266,11 +266,10 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 24 sept. 2014 (RO 2014 3139), du 7 oct. 2014 (RO 2014 3191), du 10 déc. 2014
 (RO 2014 4679), du 17 déc. 2014 (RO 2014 4683), du 4 déc. 2014 (RO 2014 4517), du
 17 déc. 2014 (RO 2015 43), du 9 fév. 2015 (RO 2015 561), du 10 fév. 2015 (RO 2015
-565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015, en vigueur depuis le 28 dév. 2015
-(RO 2015 725), du 5 mars 2015 (RO 2015 793), du 13 mars 2015 (RO 2015 931), du
-13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141), du 22 avr. 2015
-(RO 2015 1211), du 27 mai 2015 (RO 2015 1665) et du 18 juin 2015, en vigueur depuis
-le 20 juin 2015 (RO 2015 2069).
+565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015 (RO 2015 725), du 13 mars 2015
+(RO 2015 931), du 13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141),
+du 22 avr. 2015 (RO 2015 1211), du 27 mai 2015 (RO 2015 1665), du 18 juin 2015
+(RO 2015 2069) et du 8 juil. 2015, en vigueur depuis le 10 juil. 2015 (RO 2015 2405).
 
 916.443.106
 
@@ -1268,16 +1267,16 @@ Décision 2002/994/CE de la Commission du
 20 décembre 2002 relative à certaines mesures de protection
 à l’égard des produits d’origine animale importés de Chine,
 JO L 348 du 21.12.2002, p. 154;
-modifiée en dernier lieu par la décision d’exécution
-2012/482/UE, JO L 226 du 22.8.2012, p. 5.
+modifiée en dernier lieu par la décision d’exécution (UE)
+2015/1068, JO L 174 du 3.7.2015, p. 30.
 Règlement d’exécution (UE) no 322/2014 de la Commission
 du 28 mars 2014 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
 animaux originaires ou en provenance du Japon à la suite
 de l’accident survenu à la centrale nucléaire de Fukushima,
 JO L 95 du 29.3.2014, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE)
-2015/328, JO L 58 du 3.3.2015, p. 50.
+modifié par le règlement d’exécution (UE) 2015/328, JO L 58
+du 3.3.2015, p. 50.
 
 2. porcs domestiques vivants
 

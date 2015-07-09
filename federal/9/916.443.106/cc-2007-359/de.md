@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150620/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150620-de-pdf-a.pdf"
+version: "2015-07-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150710/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150710-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 20. Juni 2015)
+vom 16. Mai 2007 (Stand am 10. Juli 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -252,9 +252,10 @@ vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 4. Dez.
 2014 (AS 2014 4517), vom 10. Dez. 2014 (AS 2014 4679), vom 17. Dez. 2014 (AS 2014
 4683), vom 17. Dez. 2014 (AS 2015 43), vom 9. Febr. 2015 (AS 2015 561), vom 10.
 Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS
-2015 725), vom 5. März 2015 (AS 2015 793), vom 13. März 2015 (AS 2015 931), vom
-13. April 2015 (AS 2015 1107), vom 15. April 2015 (AS 2015 1141), vom 27. Mai 2015
-(AS 2015 1665) und vom 18. Juni 2015, in Kraft seit 20. Juni 2015 (AS 2015 2069).
+2015 725), vom 13. März 2015 (AS 2015 931), vom 13. April 2015 (AS 2015 1107), vom
+15. April 2015 (AS 2015 1141), vom 22. April 2015 (AS 2015 1211), vom 27. Mai 2015
+(AS 2015 1665), vom 18. Juni 2015 (AS 2015 2069) und vom 8. Juli 2015, in Kraft seit
+10. Juli 2015 (AS 2015 2405).
 
 916.443.106
 
@@ -1189,15 +1190,15 @@ Entscheidung 2002/994/EG der Kommission vom
 20. Dezember 2002 über Schutzmassnahmen betreffend aus
 China eingeführte Erzeugnisse tierischen Ursprungs,
 ABl. L 348 vom 21.12.2002, S. 154;
-zuletzt geändert durch Durchführungsbeschluss 2012/482/EU,
-ABl. L 226 vom 22.8.2012, S. 5.
+zuletzt geändert durch Durchführungsbeschluss (EU)
+2015/1068, ABl. L 174 vom 3.7.2015, S. 30.
 Durchführungsverordnung (EU) Nr. 322/2014 der Kommission
-vom 28. März 2014 zum Erlass von Sondervorschriften
-für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung
-oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk
+vom 28. März 2014 zum Erlass von Sondervorschriften für die
+Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk
 Fukushima, ABl. L 95 vom 29.3.2014, S. 1;
-zuletzt geändert durch Durchführungsverordnung (EU)
-2015/328, ABl. L 58 vom 3.3.2015, S. 50.
+geändert durch Durchführungsverordnung (EU) 2015/328,
+ABl. L 58 vom 3.3.2015, S. 50.
 
 2. lebende Hausschweine
 
