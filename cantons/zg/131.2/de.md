@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2014-07-26"
-source: "https://www.lexfind.ch/tolv/115582/de"
+version: "2015-07-11"
+source: "https://www.lexfind.ch/tolv/115592/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 zum Wahl- und Abstimmungsgesetz
 (Wahl- und Abstimmungsverordnung, WAV)
-Vom 29. April 2008 (Stand 26. Juli 2014)
+Vom 29. April 2008 (Stand 11. Juli 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 72 des Wahl- und Abstimmungsgesetzes (WAG) vom 28. September 20061),
@@ -472,11 +472,12 @@ oder archivarische Zwecke länger benötigt werden, bis zur verbindlichen
 Feststellung der Wahl- und Abstimmungsergebnisse aufzubewahren.
 
 9. Besondere Bestimmungen über die Wahlen
+9.1. Wahlvorschläge *
 § 41
 Wahlvorschläge
 1
 Die Wahlvorschläge müssen mindestens enthalten: Name und Vornamen,
-Jahrgang und Wohnadresse sowohl der Unterzeichnenden als auch der Vorgeschlagenen. Der Zusatz «bisher» oder «neu» ist zulässig.
+Jahrgang und Wohnadresse sowohl der Unterzeichnenden als auch der Vorgeschlagenen sowie gegebenenfalls den Zusatz «bisher». *
 2
 Die Unterzeichnenden der Wahlvorschläge müssen am Tag, an dem die
 Wahlvorschläge eingereicht werden, im Stimmregister eingetragen sein. *
@@ -485,13 +486,13 @@ Unzulässige Bezeichnung des Wahlvorschlages
 1
 Weist ein Wahlvorschlag eine irreführende oder gegen die guten Sitten
 verstossende Bezeichnung auf, so setzt die Staatskanzlei bzw. die Gemeindeschreiberin oder der Gemeindeschreiber der Vertreterin oder dem Vertreter der Unterzeichnenden eine kurze Frist zur Behebung des Mangels.
-2
-Wird ein Mangel nicht fristgemäss behoben, so erklärt die Behörde den
-Wahlvorschlag als ungültig.
-
 11
 
 131.2
+2
+
+Wird ein Mangel nicht fristgemäss behoben, so erklärt die Behörde den
+Wahlvorschlag als ungültig.
 § 43
 Annahme des Wahlvorschlages
 1
@@ -507,6 +508,8 @@ Einladung zur Ergänzung von Wahlvorschlägen
 1
 Die Einladung zur Ergänzung von Wahlvorschlägen ergeht durch die
 Staatskanzlei bzw. durch die Gemeindeschreiberin oder den Gemeindeschreiber.
+
+9.2. Wahlzettel *
 § 46
 Gestaltung der Wahlzettel
 1
@@ -514,19 +517,81 @@ Auf allen Wahlzetteln ist die Zahl der zu vergebenden Mandate anzugeben.
 2
 Sofern nicht für alle Mandate Wahlvorschläge vorliegen, ist die entsprechende Zahl leerer Linien zu drucken.
 3
-Der leere Wahlzettel enthält eine Linie für die Listenbezeichnung und so
-viele leere Linien für die Kandidatennamen, als Mandate zu besetzen sind.
+Der leere Wahlzettel enthält so viele leere Linien für die Kandidatennamen, als Mandate zu besetzen sind. *
+3a
+Bei Proporzwahlen enthält der leere Wahlzettel zusätzlich eine Linie für
+den Listentitel. *
 4
 Finden gleichzeitig Wahlen verschiedener Behörden statt, so sind für jede
 Behörde getrennte Wahlzettel unterschiedlicher Farbe zu drucken.
+
+9.3. Wahlzettelbogen *
 § 47
 Wahlzettelbogen
 1
 Für alle Wahlen werden amtliche Wahlzettelbogen gedruckt.
 2
-Der Wahlzettelbogen enthält, durch Perforation voneinander getrennt, eine
-amtliche Wegleitung für die Stimmabgabe, für jede Liste einen separaten
-Wahlzettel sowie einen leeren Wahlzettel.
+…*
+
+12
+
+131.2
+§ 47a *
+Wahlzettelbogen bei Proporzwahlen
+1
+Der Wahlzettelbogen enthält:
+a) eine amtliche Wegleitung für die Stimmabgabe;
+b) für jede Liste einen separaten vorgedruckten Wahlzettel;
+c) einen leeren Wahlzettel.
+2
+Die amtliche Wegleitung, die separaten vorgedruckten Wahlzettel sowie
+der leere Wahlzettel sind durch Perforation voneinander getrennt.
+3
+Für die Wahlzettelbogengestaltung im Proporzverfahren ist im Weiteren
+das Muster im Anhang 11) massgebend.
+§ 47b *
+Wahlzettelbogen bei Majorzwahlen
+1
+Der Wahlzettelbogen enthält:
+a) eine amtliche Wegleitung für die Stimmabgabe;
+b) ein Beiblatt gemäss § 39 Abs. 1a des Wahl- und Abstimmungsgesetzes2);
+c) einen einzigen leeren Wahlzettel.
+2
+Durch Perforation voneinander getrennt sind nur das Beiblatt und der leere
+Wahlzettel.
+3
+Auf dem Beiblatt wird ausdrücklich erwähnt, dass dieses nicht als Wahlzettel verwendet werden darf.
+4
+Auf dem leeren Wahlzettel wird ausdrücklich erwähnt, dass nur dieser in
+das Wahlzettelkuvert oder in die Urne gelegt werden darf.
+5
+Für die Wahlzettelbogengestaltung im Majorzverfahren sind im Weiteren
+die Muster in den Anhängen 2 bis 43) massgebend.
+§ 47c *
+Geringfügige Anpassungen
+1
+Im Einvernehmen mit der Wahlaufsicht (§ 6 Abs. 1 Wahl- und Abstimmungsgesetz4)) kann die Staatskanzlei geringfügige Anpassungen an den
+Mustern der Wahlzettelbogen gemäss den Anhängen 1 bis 45) vornehmen, so
+namentlich redaktionelle Bereinigungen, Anpassungen der Schriftgrössen
+oder Veränderungen der grafischen Elemente. Die Staatskanzlei orientiert
+die Einwohnergemeinden.
+
+1)
+2)
+3)
+4)
+5)
+
+BGS 131.2-A1
+BGS 131.1
+BGS 131.2-A2, BGS 131.2-A3, BGS 131.2-A4
+BGS 131.1
+BGS 131.2-A1, BGS 131.2-A2, BGS 131.2-A3, BGS 131.2-A4
+
+13
+
+131.2
+9.4. Weitere Bestimmungen *
 § 48
 Bereinigung veränderter Wahlzettel
 1
@@ -534,10 +599,6 @@ Streichungen sind vom Stimmbüro so vorzunehmen, dass sie als solche erkennbar s
 2
 Ergänzungen am Text der Zettel wie die Verbesserung von Namen sind
 nicht zulässig.
-
-12
-
-131.2
 § 49
 Unzulässige Wiederholung von Kandidatennamen
 1
@@ -564,6 +625,9 @@ oder deren Stellvertretung.
 3
 Die betroffenen Kandidatinnen und Kandidaten sind zur Losziehung einzuladen.
 
+14
+
+131.2
 10. Verschiedene Bestimmungen
 § 52
 Amtsführung bis zur Wahl des Präsidiums
@@ -576,9 +640,6 @@ Weiterführung der Amtsgeschäfte bei Beschwerden
 Wird eine Wahl kassiert, haben die bisherigen Mitglieder der Behörde die
 Amtsgeschäfte so lange weiterzuführen, bis eine gültige Neuwahl zustande
 gekommen ist.
-13
-
-131.2
 § 54
 Statistische Auswertung der Wahl- und Abstimmungsergebnisse
 1
@@ -602,7 +663,7 @@ Inkrafttreten
 1
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
-14
+15
 
 131.2
 
@@ -617,6 +678,19 @@ Beschluss
 01.07.2014
 18.07.2014
 18.07.2014
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+
+16
 
 Inkrafttreten
 01.07.2008
@@ -628,6 +702,17 @@ Inkrafttreten
 12.07.2014
 26.07.2014
 26.07.2014
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
 
 Element
 Erlass
@@ -639,6 +724,17 @@ Erlass
 § 32bis
 § 41 Abs. 2
 § 50 Abs. 1
+Titel 9.1.
+§ 41 Abs. 1
+Titel 9.2.
+§ 46 Abs. 3
+§ 46 Abs. 3a
+Titel 9.3.
+§ 47 Abs. 2
+§ 47a
+§ 47b
+§ 47c
+Titel 9.4.
 
 Änderung
 Erstfassung
@@ -650,6 +746,17 @@ aufgehoben
 eingefügt
 geändert
 aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 29, 707
@@ -661,8 +768,17 @@ GS 2014/037
 GS 2014/037
 GS 2014/040
 GS 2014/040
-
-15
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
 
 131.2
 
@@ -674,11 +790,20 @@ Erlass
 § 5 Abs. 1
 §6
 § 32bis
+Titel 9.1.
+§ 41 Abs. 1
 § 41 Abs. 2
 § 41 Abs. 2
+Titel 9.2.
+§ 46 Abs. 3
+§ 46 Abs. 3a
+Titel 9.3.
+§ 47 Abs. 2
+§ 47a
+§ 47b
+§ 47c
+Titel 9.4.
 § 50 Abs. 1
-
-16
 
 Beschluss
 29.04.2008
@@ -687,8 +812,19 @@ Beschluss
 27.11.2012
 01.07.2014
 01.07.2014
+07.07.2015
+07.07.2015
 29.06.2010
 18.07.2014
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
+07.07.2015
 18.07.2014
 
 Inkrafttreten
@@ -698,8 +834,19 @@ Inkrafttreten
 01.01.2013
 12.07.2014
 12.07.2014
+11.07.2015
+11.07.2015
 03.07.2010
 26.07.2014
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
+11.07.2015
 26.07.2014
 
 Änderung
@@ -709,8 +856,19 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
 geändert
 geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 aufgehoben
 
 GS Fundstelle
@@ -720,6 +878,19 @@ GS 31, 687
 GS 31, 687
 GS 2014/037
 GS 2014/037
+GS 2015/032
+GS 2015/032
 GS 30, 519
 GS 2014/040
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
+GS 2015/032
 GS 2014/040
+
+17
