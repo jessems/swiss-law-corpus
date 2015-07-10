@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.32"
 title: "Kantonaler Richtplan, Richtplankarte"
 lang: "de"
-version: "2014-06-26"
-source: "https://www.lexfind.ch/tolv/118684/de"
+version: "2015-07-11"
+source: "https://www.lexfind.ch/tolv/118687/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21527"
 format: "pdf"
 ---
@@ -32,6 +32,8 @@ A
 B
 
 B
+
+C
 
 Teilkarte G 1.1: Teilräume
 1 Agglomeration Zug
@@ -77,9 +79,8 @@ Naherholungsgebiet
 
 Kantonaler Richtplan
 Richtplankarte
-Rechtskräftige Beschlüsse bis 26. Juni 2014
-
-C
+Kantonsratsbeschlüsse bis 2. Juli 2015
+Bereits vom Bundesrat genehmigt: Kantonsratsbeschlüsse bis 26. Juni 2014
 
 C
 
@@ -161,11 +162,9 @@ mit dem Kanton Zürich
 
 Kanton Zug
 
-G
+22
 
 21
-
-22
 
 23
 
@@ -283,14 +282,6 @@ L 11
 
 Lorzenebene
 
-L 11
-
-Skiabfahrt
-
-L 11
-
-Skilift
-
 V2
 
 Nationalstrassenanschluss/ -halbanschluss
@@ -304,6 +295,11 @@ J
 K
 
 K
+
+M
+
+Koordinationsaufgaben
+mit dem Kanton Aargau
 
 L
 
@@ -322,19 +318,22 @@ N
 
 N
 
-O
+L
 
-O
+1 225 000
+
+1 225 000
 
 L
 
-M
-
-Koordinationsaufgaben
-mit dem Kanton Aargau
+Amt für Raumplanung
 
 V 2 - V 3 National-/Kantonsstrasse (offene Strecke / Tunnel)
 V 4 - V 5 Bahnverkehr/Grob- und Mittelverteiler (offene Strecke / Tunnel)
+
+O
+
+Bahnhof/Station / Abstellanlage
 
 V6
 
@@ -376,14 +375,6 @@ E6
 
 Grundwasserschutzzone
 
-E7
-
-Hochspannungsleitung
-
-E9
-
-Gasleitung
-
 E 11
 
 Abbau- und Rekultivierungsgebiet
@@ -392,15 +383,17 @@ E 13
 
 Militärische Baute oder Anlage
 
-V
+E 15
 
-Bahnhof/Station / Abstellanlage
+Hochspannungsleitung
+
+E 15
+
+Gasleitung
 
 P
 
 P
-
-1 220 000
 
 Q
 
@@ -473,9 +466,15 @@ E
 
 1 220 000
 
+1 220 000
+
 R
 
 V5
+
+V
+
+O
 
 25
 Massstab 1:150'000
@@ -532,9 +531,8 @@ V
 
 500
 
-1000
+© Amt für Raumplanung | 06.07.2015 | wa
 
-© Amt für Raumplanung des Kantons Zug, 12.05.2014/wa
 680000
 
 9
@@ -565,31 +563,23 @@ V
 
 20
 
-2000
-
-Ver- und Entsorgung
-
-L
-
-1 225 000
-
-L
-
-1 225 000
-
-Amt für Raumplanung
+1000
 
 Siedlung
 
 G
 
-F
-
 S
+
+G
 
 F
 
 Landschaft
+
+F
+
+Verkehr
 
 - Landschaftsentwicklungskonzept (LEK) koordinieren
 - Wildtierkorridore
@@ -598,8 +588,10 @@ Landschaft
 - Hirzeltunnel
 - Kiesabbau
 
-Verkehr
+Ver- und Entsorgung
 
 1 230 000
+
+2000
 
 3000m
