@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.2"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz"
 lang: "de"
-version: "2014-07-26"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/1357/show_as_json"
+version: "2015-07-11"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.2/versions/1445/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21161"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Wahl- und Abstimmungsgesetz
 
 (Wahl- und Abstimmungsverordnung, WAV)
 
-Vom 29. April 2008 (Stand 26. Juli 2014)
+Vom 29. April 2008 (Stand 11. Juli 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -314,9 +314,11 @@ beschliesst:
 
 # 9. Besondere Bestimmungen über die Wahlen
 
+## 9.1. Wahlvorschläge \*
+
 ###### § 41 Wahlvorschläge
 
-<sup>1</sup> Die Wahlvorschläge müssen mindestens enthalten: Name und Vornamen, Jahrgang und Wohnadresse sowohl der Unterzeichnenden als auch der Vorgeschlagenen. Der Zusatz «bisher» oder «neu» ist zulässig.
+<sup>1</sup> Die Wahlvorschläge müssen mindestens enthalten: Name und Vornamen, Jahrgang und Wohnadresse sowohl der Unterzeichnenden als auch der Vorgeschlagenen sowie gegebenenfalls den Zusatz «bisher». \*
 
 <sup>2</sup> Die Unterzeichnenden der Wahlvorschläge müssen am Tag, an dem die Wahlvorschläge eingereicht werden, im Stimmregister eingetragen sein. \*
 
@@ -338,21 +340,61 @@ beschliesst:
 
 <sup>1</sup> Die Einladung zur Ergänzung von Wahlvorschlägen ergeht durch die Staatskanzlei bzw. durch die Gemeindeschreiberin oder den Gemeindeschreiber.
 
+## 9.2. Wahlzettel \*
+
 ###### § 46 Gestaltung der Wahlzettel
 
 <sup>1</sup> Auf allen Wahlzetteln ist die Zahl der zu vergebenden Mandate anzugeben.
 
 <sup>2</sup> Sofern nicht für alle Mandate Wahlvorschläge vorliegen, ist die entsprechende Zahl leerer Linien zu drucken.
 
-<sup>3</sup> Der leere Wahlzettel enthält eine Linie für die Listenbezeichnung und so viele leere Linien für die Kandidatennamen, als Mandate zu besetzen sind.
+<sup>3</sup> Der leere Wahlzettel enthält so viele leere Linien für die Kandidatennamen, als Mandate zu besetzen sind. \*
+
+<sup>3a</sup> Bei Proporzwahlen enthält der leere Wahlzettel zusätzlich eine Linie für den Listentitel. \*
 
 <sup>4</sup> Finden gleichzeitig Wahlen verschiedener Behörden statt, so sind für jede Behörde getrennte Wahlzettel unterschiedlicher Farbe zu drucken.
+
+## 9.3. Wahlzettelbogen \*
 
 ###### § 47 Wahlzettelbogen
 
 <sup>1</sup> Für alle Wahlen werden amtliche Wahlzettelbogen gedruckt.
 
-<sup>2</sup> Der Wahlzettelbogen enthält, durch Perforation voneinander getrennt, eine amtliche Wegleitung für die Stimmabgabe, für jede Liste einen separaten Wahlzettel sowie einen leeren Wahlzettel.
+<sup>2</sup> … \*
+
+###### § 47a \* Wahlzettelbogen bei Proporzwahlen
+
+<sup>1</sup> Der Wahlzettelbogen enthält:
+
+- a) eine amtliche Wegleitung für die Stimmabgabe;
+- b) für jede Liste einen separaten vorgedruckten Wahlzettel;
+- c) einen leeren Wahlzettel.
+
+<sup>2</sup> Die amtliche Wegleitung, die separaten vorgedruckten Wahlzettel sowie der leere Wahlzettel sind durch Perforation voneinander getrennt.
+
+<sup>3</sup> Für die Wahlzettelbogengestaltung im Proporzverfahren ist im Weiteren das Muster im Anhang 1[^5] massgebend.
+
+###### § 47b \* Wahlzettelbogen bei Majorzwahlen
+
+<sup>1</sup> Der Wahlzettelbogen enthält:
+
+- a) eine amtliche Wegleitung für die Stimmabgabe;
+- b) ein Beiblatt gemäss § 39 Abs. 1a des Wahl- und Abstimmungsgesetzes[^6];
+- c) einen einzigen leeren Wahlzettel.
+
+<sup>2</sup> Durch Perforation voneinander getrennt sind nur das Beiblatt und der leere Wahlzettel.
+
+<sup>3</sup> Auf dem Beiblatt wird ausdrücklich erwähnt, dass dieses nicht als Wahlzettel verwendet werden darf.
+
+<sup>4</sup> Auf dem leeren Wahlzettel wird ausdrücklich erwähnt, dass nur dieser in das Wahlzettelkuvert oder in die Urne gelegt werden darf.
+
+<sup>5</sup> Für die Wahlzettelbogengestaltung im Majorzverfahren sind im Weiteren die Muster in den Anhängen 2 bis 4[^7] massgebend.
+
+###### § 47c \* Geringfügige Anpassungen
+
+<sup>1</sup> Im Einvernehmen mit der Wahlaufsicht (§ 6 Abs. 1 Wahl- und Abstimmungsgesetz[^8]) kann die Staatskanzlei geringfügige Anpassungen an den Mustern der Wahlzettelbogen gemäss den Anhängen 1 bis 4[^9] vornehmen, so namentlich redaktionelle Bereinigungen, Anpassungen der Schriftgrössen oder Veränderungen der grafischen Elemente. Die Staatskanzlei orientiert die Einwohnergemeinden.
+
+## 9.4. Weitere Bestimmungen \*
 
 ###### § 48 Bereinigung veränderter Wahlzettel
 
@@ -423,6 +465,17 @@ GS 29, 707
 | 01.07.2014 | 12.07.2014 | § 32<sup>bis</sup> | eingefügt | GS 2014/037 |
 | 18.07.2014 | 26.07.2014 | § 41 Abs. 2 | geändert | GS 2014/040 |
 | 18.07.2014 | 26.07.2014 | § 50 Abs. 1 | aufgehoben | GS 2014/040 |
+| 07.07.2015 | 11.07.2015 | Titel 9.1. | eingefügt | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | § 41 Abs. 1 | geändert | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | Titel 9.2. | eingefügt | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | § 46 Abs. 3 | geändert | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | § 46 Abs. 3a | eingefügt | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | Titel 9.3. | eingefügt | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | § 47 Abs. 2 | aufgehoben | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | § 47a | eingefügt | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | § 47b | eingefügt | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | § 47c | eingefügt | GS 2015/032 |
+| 07.07.2015 | 11.07.2015 | Titel 9.4. | eingefügt | GS 2015/032 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -434,11 +487,27 @@ GS 29, 707
 | § 5 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 6 | 01.07.2014 | 12.07.2014 | aufgehoben | GS 2014/037 |
 | § 32<sup>bis</sup> | 01.07.2014 | 12.07.2014 | eingefügt | GS 2014/037 |
+| Titel 9.1. | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
+| § 41 Abs. 1 | 07.07.2015 | 11.07.2015 | geändert | GS 2015/032 |
 | § 41 Abs. 2 | 29.06.2010 | 03.07.2010 | geändert | GS 30, 519 |
 | § 41 Abs. 2 | 18.07.2014 | 26.07.2014 | geändert | GS 2014/040 |
+| Titel 9.2. | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
+| § 46 Abs. 3 | 07.07.2015 | 11.07.2015 | geändert | GS 2015/032 |
+| § 46 Abs. 3a | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
+| Titel 9.3. | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
+| § 47 Abs. 2 | 07.07.2015 | 11.07.2015 | aufgehoben | GS 2015/032 |
+| § 47a | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
+| § 47b | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
+| § 47c | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
+| Titel 9.4. | 07.07.2015 | 11.07.2015 | eingefügt | GS 2015/032 |
 | § 50 Abs. 1 | 18.07.2014 | 26.07.2014 | aufgehoben | GS 2014/040 |
 
 [^1]: BGS 131.1
 [^2]: SR 161.5
 [^3]: BGS 131.7
 [^4]: SR 161.1
+[^5]: BGS 131.2-A1
+[^6]: BGS 131.1
+[^7]: BGS 131.2-A2, BGS 131.2-A3, BGS 131.2-A4
+[^8]: BGS 131.1
+[^9]: BGS 131.2-A1, BGS 131.2-A2, BGS 131.2-A3, BGS 131.2-A4
