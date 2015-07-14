@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/326"
 title: "Ordinanza del DATEC del 20 maggio 2015 concernente le norme di circolazione per aeromobili (ONCA)"
 short: "ONCA"
 lang: "it"
-version: "2015-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/326/20150615/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-326-20150615-it-pdf-a.pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/326/20150715/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-326-20150715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza del DATEC
 concernente le norme di circolazione per aeromobili
 (ONCA)
-del 20 maggio 2015 (Stato 15 giugno 2015)
+del 20 maggio 2015 (Stato 15 luglio 2015)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni (DATEC),
@@ -202,6 +202,25 @@ b.
 
 zone pericolose secondo l’articolo 2 numero 65 del regolamento di esecuzione (UE) n. 923/2012.
 
+Art. 10a7
+
+Restrizioni per il pilotaggio di determinati aeromobili
+negli aeroporti nazionali
+
+Negli aeroporti di Ginevra e Zurigo è vietato il pilotaggio di autogiri e velivoli a
+propulsione elettrica dotati di comandi aerodinamici.
+
+7
+
+Introdotto dal n. I dell’O del DATEC del 24 giu. 2015, in vigore dal 15 lug. 2015
+(RU 2015 2177).
+
+3
+
+748.121.11
+
+Aviazione
+
 Sezione 2: Prevenzione di collisioni
 Art. 11
 
@@ -209,13 +228,7 @@ Voli in formazione
 
 Ai voli in formazione si applicano soltanto le condizioni previste dalla norma
 SERA.3135.
-
-3
-
-748.121.11
 Art. 12
-
-Aviazione
 
 Incontro di aeromobili lungo un pendio
 
@@ -245,16 +258,28 @@ Art. 15
 
 Zona d’informazione di volo
 
-1 Una zona d’informazione di volo (FIZ7) è uno spazio aereo definito attorno a un
+1 Una zona d’informazione di volo (FIZ8) è uno spazio aereo definito attorno a un
 
 aerodromo all’interno del quale un servizio informazioni di volo aeroportuale
-(AFIS8) offre un servizio d’informazione di volo e un servizio d’allarme.
+(AFIS9) offre un servizio d’informazione di volo e un servizio d’allarme.
 2 Un AFIS è un servizio che fornisce ai piloti informazioni per garantire uno svolgi-
 
 mento del volo sicuro ed efficiente nei pressi dell’aerodromo nonché sulle piste e
 sulle vie di rullaggio.
 3 All’interno di una FIZ è obbligatorio il contatto radio permanente con l’AFIS.
 4 Per il resto, sono valide le regole della classe di spazio aereo in cui si trova la FIZ.
+
+8
+9
+
+4
+
+FIZ = Flight Information Zone
+AFIS = Aerodrome Flight Information Service.
+
+Norme di circolazione per aeromobili. O del DATEC
+
+748.121.11
 
 Sezione 3:
 Piano di volo, annuncio di volo e lasciapassare per voli di distanza
@@ -266,21 +291,8 @@ Presentazione di un piano di volo
 2 Per i voli con alianti e con palloni oltre i confini nazionali non è necessario presen-
 
 tare un piano di volo se gli Stati esteri interessati non lo richiedono (SERA.4001
-
-7
-8
-
-4
-
-FIZ = Flight Information Zone
-AFIS = Aerodrome Flight Information Service.
-
-Norme di circolazione per aeromobili. O del DATEC
-
-748.121.11
-
-lett. b n. 5). Nella Pubblicazione di informazioni aeronautiche9 sono elencati gli Stati
-che non richiedono il piano di volo.
+lett. b n. 5). Nella Pubblicazione di informazioni aeronautiche10 sono elencati gli
+Stati che non richiedono il piano di volo.
 3 Per facilitare il compito del servizio di ricerca e salvataggio, un piano di volo può
 
 essere presentato anche per voli a vista per i quali non vige l’obbligo di presentazione.
@@ -288,12 +300,12 @@ Art. 17
 
 Contenuto del piano di volo
 
-1 Un piano di volo deve contenere le informazioni previste dal modulo standard10
+1 Un piano di volo deve contenere le informazioni previste dal modulo standard11
 
-dell’ICAO11.
+dell’ICAO12.
 2 Un piano di volo semplificato ai sensi della norma SERA.4001 lettera a che consi-
 
-dera soltanto la parte di un volo per cui è necessaria un’autorizzazione ATC12, può
+dera soltanto la parte di un volo per cui è necessaria un’autorizzazione ATC13, può
 essere presentato per radio contemporaneamente alla richiesta d’autorizzazione.
 3 Se impiegato nel piano di volo, il termine «aerodromo» può designare anche luoghi
 
@@ -311,15 +323,15 @@ Modulo per voli di distanza
 
 Per i voli con aliante o le ascensioni con palloni all’estero, per il quali non deve
 essere presentato alcun piano di volo (art. 16 cpv. 2), deve essere compilato e recato
-a bordo il modulo per voli di distanza13 rilasciato dall’UFAC.
-
-9
+a bordo il modulo per voli di distanza14 rilasciato dall’UFAC.
 
 10
 
 11
+
 12
 13
+14
 
 La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a
 Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale
@@ -343,7 +355,7 @@ Aviazione
 Sezione 4: Servizi della sicurezza aerea
 Art. 20
 
-Servizio di controllo del traffico aereo14
+Servizio di controllo del traffico aereo15
 
 1 Si deve ricorrere al servizio di controllo del traffico aereo per i voli seguenti:
 
@@ -381,7 +393,7 @@ Segnalazione di posizione
 
 1 Al momento del sorvolo di ogni punto di riporto dichiarato obbligatorio nella Pub-
 
-blicazione di informazioni aeronautiche15 devono essere spontaneamente trasmesse
+blicazione di informazioni aeronautiche16 devono essere spontaneamente trasmesse
 al competente organo di controllo del traffico aereo le pertinenti informazioni richieste, sempre che tale organo non abbia espressamente ordinato il contrario.
 2 Ove i punti di riporto non siano specificati, i singoli riporti vengono trasmessi
 
@@ -394,9 +406,9 @@ Interruzione dei collegamenti radio
 
 collegamento radio viene interrotto, occorre:
 a.
-14
-
 15
+
+16
 
 6
 
@@ -456,7 +468,7 @@ di volo presentato.
 5 Sono
 
 fatte salve le procedure locali speciali contenute nella Pubblicazione di
-informazioni aeronautiche16.
+informazioni aeronautiche17.
 
 Capitolo 3: Regole del volo a vista
 Sezione 1: Minimi applicabili
@@ -476,7 +488,7 @@ vista permanente del suolo.
 
 visibilità minima in volo di 1500 m è ammessa per voli effettuati:
 
-16
+17
 
 La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a
 Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale
@@ -490,7 +502,7 @@ Aviazione
 
 a.
 
-a velocità pari a 140 nodi IAS17, o inferiori, che consentano di vedere altri
+a velocità pari a 140 nodi IAS18, o inferiori, che consentano di vedere altri
 aeromobili o eventuali ostacoli in tempo utile per evitare collisioni;
 
 b.
@@ -506,7 +518,7 @@ inferiori a 800 m possono essere consentite in casi speciali, per esempio per vo
 servizio medico, operazioni di ricerca e salvataggio e operazioni antincendio.
 6 I limiti diurni e notturni sono fissati nella Pubblicazione di informazioni aeronauti-
 
-che18.
+che19.
 7 In caso di utilizzo di elicotteri in situazioni speciali, come voli del servizio medico,
 
 operazioni di ricerca e salvataggio e operazioni antincendio, è ammessa una deroga
@@ -552,8 +564,8 @@ essere di almeno 300 m.
 
 controllo del traffico aereo lo ha autorizzato.
 
-17
 18
+19
 
 8
 
@@ -572,7 +584,7 @@ Zone di volo a vela
 
 1 Le zone di volo a vela sono fissate nella Pubblicazione di informazioni aeronauti-
 
-che19. Sono pubblicate come zone regolamentate.
+che20. Sono pubblicate come zone regolamentate.
 2 All’interno delle zone di volo a vela dello spazio aereo della classe E gli alianti
 
 devono mantenere, in deroga all’articolo 23 capoverso 1, le seguenti distanze
@@ -589,11 +601,11 @@ b.
 
 a.
 
-all’interno delle zone di controllo attive (CTR20);
+all’interno delle zone di controllo attive (CTR21);
 
 b.
 
-nelle regioni di controllo terminali (TMA21);
+nelle regioni di controllo terminali (TMA22);
 
 c.
 
@@ -605,7 +617,7 @@ nelle altre zone regolamentate o pericolose.
 
 4 Una regione di controllo terminale è la parte di un’area di controllo normalmente
 
-situata alla confluenza di rotte ATS22 nelle vicinanze di uno o più aerodromi importanti.
+situata alla confluenza di rotte ATS23 nelle vicinanze di uno o più aerodromi importanti.
 5 I voli strumentali sono vietati all’interno delle zone di volo a vela.
 
 Art. 27
@@ -638,11 +650,11 @@ distanza verticale dalle nubi: 300 m.
 4 La deroga ai valori minimi del capoverso 3 è ammessa se l’aeromobile e l’aero-
 
 dromo permangono in contatto visivo e se vi è l’autorizzazione del competente
-19
-
 20
+
 21
 22
+23
 
 La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a
 Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale
@@ -743,7 +755,7 @@ transponder.
 
 sulla base del regolamento di esecuzione (UE) n. 923/2012, la presenza a bordo e
 l’utilizzo di un transponder in modo S che risponda ai requisiti elencati al capoverso 1 sono obbligatori.
-5 I codici da utilizzare figurano nella Pubblicazione di informazioni aeronautiche23.
+5 I codici da utilizzare figurano nella Pubblicazione di informazioni aeronautiche24.
 6 Gli operatori di aeromobili si accertano che i dati trasmessi dal transponder in
 
 modo S siano corretti, completi e aggiornati. Ciò vale anche per i dati trasmessi su
@@ -781,7 +793,7 @@ dati di base della sorveglianza di tipo elementare (Elementary Surveillance).
 
 esiga lo spegnimento del transponder.
 
-23
+24
 
 La Pubblicazione di informazioni aeronautiche può essere richiesta, a pagamento, a
 Skyguide (aipversand@skyguide.ch) e consultata gratuitamente presso l’Ufficio federale
@@ -803,7 +815,7 @@ Art. 32
 
 Abrogazione e modifica di altri atti normativi
 
-1 L’ordinanza del DATEC del 4 maggio 198124 concernente le norme di circolazione
+1 L’ordinanza del DATEC del 4 maggio 198125 concernente le norme di circolazione
 
 per aeromobili è abrogata.
 2 La modifica di un altro atto normativo è disciplinata nell’allegato 2.
@@ -822,7 +834,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 giugno 2015.
 
-24
+25
 
 12
 
@@ -847,7 +859,7 @@ C
 
 Non utilizzata in Svizzera
 Non utilizzata in Svizzera
-– Spazio aereo superiore a FL19525
+– Spazio aereo superiore a FL19526
 – Aree terminali di controllo (TMA) con forte
 traffico di volo strumentale
 – Giura-Altipiano FL100 fino a FL195
@@ -864,16 +876,16 @@ di volo strumentale
 D
 E
 
-25
 26
 27
+28
 
 13
 
 Utilizzazione
 
-secondo carta aeronautica 1:500 00026 e
-Pubblicazione di informazioni aeronautiche27
+secondo carta aeronautica 1:500 00027 e
+Pubblicazione di informazioni aeronautiche28
 
 secondo carta aeronautica 1:500 000 e Pubblicazione di informazioni aeronautiche
 secondo carta aeronautica 1:500 000 e Pubblicazione di informazioni aeronautiche
@@ -896,9 +908,9 @@ F
 G
 
 Non utilizzata in Svizzera
-– Dal suolo fino a 600 m AGL28
+– Dal suolo fino a 600 m AGL29
 
-28
+29
 
 14
 
@@ -915,9 +927,9 @@ Allegato 2
 (art. 32 cpv. 2)
 
 Modifica di un altro atto normativo
-…29
+…30
 
-29
+30
 
 La mod. può essere consultata alla RU 2015 1643.
 

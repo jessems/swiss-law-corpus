@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/326"
 title: "Verordnung des UVEK vom 20. Mai 2015 über die Verkehrsregeln für Luftfahrzeuge (VRV-L)"
 short: "VRV-L"
 lang: "de"
-version: "2015-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/326/20150615/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-326-20150615-de-pdf-a.pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/326/20150715/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-326-20150715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK
 748.121.11
 
 (VRV-L)
-vom 20. Mai 2015 (Stand am 15. Juni 2015)
+vom 20. Mai 2015 (Stand am 15. Juli 2015)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -210,6 +210,25 @@ b.
 Gefahrengebiete nach Artikel 2 Ziffer 65 der Durchführungsverordnung
 (EU) Nr. 923/2012.
 
+Art. 10a7
+
+Einschränkungen für den Betrieb von bestimmten Luftfahrzeugen
+auf Landesflughäfen
+
+Auf den Flughäfen Genf und Zürich ist der Betrieb von Tragschraubern und
+elektrisch angetriebenen aerodynamisch gesteuerten Flugzeugen untersagt.
+
+7
+
+Eingefügt durch Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015
+(AS 2015 2177).
+
+3
+
+748.121.11
+
+Luftfahrt
+
 2. Abschnitt: Verhütung von Zusammenstössen
 Art. 11
 
@@ -224,12 +243,7 @@ Begegnen sich zwei Luftfahrzeuge am Hang in ganz oder nahezu entgegengesetzter
 Flugrichtung und ungefähr auf gleicher Höhe, so weicht das Luftfahrzeug, das den
 Hang zu seiner Linken hat, nach rechts aus. Es darf das andere Luftfahrzeug nicht
 unter- oder überfliegen.
-3
-
-748.121.11
 Art. 13
-
-Luftfahrt
 
 Überholen am Hang mit Segelflugzeugen
 
@@ -252,15 +266,27 @@ Art. 15
 
 Fluginformationszone
 
-1 Eine Fluginformationszone (FIZ7) ist ein definierter Luftraum um einen Flugplatz,
+1 Eine Fluginformationszone (FIZ8) ist ein definierter Luftraum um einen Flugplatz,
 
-in dem ein Fluginformations- und Alarmdienst durch einen Flugplatz-Fluginformationsdienst (AFIS8) angeboten wird.
+in dem ein Fluginformations- und Alarmdienst durch einen Flugplatz-Fluginformationsdienst (AFIS9) angeboten wird.
 2 Ein AFIS ist ein Dienst, der Luftfahrzeugführerinnen und -führern Informationen
 
 zum sicheren und effizienten Verlauf des Fluges in der Umgebung des Flugplatzes
 sowie auf Pisten und Rollwegen übermittelt.
 3 Innerhalb einer FIZ muss ein ständiger Funkkontakt zum AFIS bestehen.
 4 Im Übrigen gelten die Regeln der Luftraumklasse, in der sich die FIZ befindet.
+
+8
+9
+
+4
+
+FIZ = Flight Information Zone
+AFIS = Aerodrome Flight Information Service
+
+Verkehrsregeln für Luftfahrzeuge. V des UVEK
+
+748.121.11
 
 3. Abschnitt: Flugplan, Fluganmeldung und Streckenflugausweis
 Art. 16
@@ -271,38 +297,22 @@ Einreichen eines Flugplans
 2 Bei Flügen mit Segelflugzeugen und Fahrten mit Ballonen über die Landesgrenze
 
 ist kein Flugplan erforderlich, sofern die betreffenden ausländischen Staaten auf
-einen solchen verzichten (SERA.4001 Bst. b Ziff. 5). Im Luftfahrthandbuch9 wird
+einen solchen verzichten (SERA.4001 Bst. b Ziff. 5). Im Luftfahrthandbuch10 wird
 publiziert, welche Staaten darauf verzichten.
 3 Zur
 
 Erleichterung des Such- und Rettungsdienstes können Flugpläne auch für
 Sichtflüge, für die keine Flugplanpflicht gilt, eingereicht werden.
-
-7
-8
-9
-
-4
-
-FIZ = Flight Information Zone
-AFIS = Aerodrome Flight Information Service
-Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
-bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
-
-748.121.11
-
-Verkehrsregeln für Luftfahrzeuge. V des UVEK
-
 Art. 17
 
 Flugplandaten
 
-1 Ein Flugplan hat die Angaben gemäss dem Standardformular10 der ICAO11 zu
+1 Ein Flugplan hat die Angaben gemäss dem Standardformular11 der ICAO12 zu
 
 enthalten.
 2 Ein abgekürzter Flugplan im Sinn von SERA.4001 Buchstabe a, der sich nur auf
 
-denjenigen Teil des Fluges bezieht, für den eine ATC-Freigabe12 eingeholt werden
+denjenigen Teil des Fluges bezieht, für den eine ATC-Freigabe13 eingeholt werden
 muss, kann unmittelbar beim Einholen der Freigabe über Funk eingereicht werden.
 3 Der im Flugplan verwendete Begriff «Flugplatz» kann sich auch auf Landestellen
 
@@ -320,12 +330,36 @@ Streckenflugformular
 
 Bei Flügen mit Segelflugzeugen und Fahrten mit Ballonen ins Ausland, bei denen
 kein Flugplan eingereicht werden muss (Art. 16 Abs. 2), muss das vom BAZL
-herausgegebene Streckenflugformular13 mitgeführt und ausgefüllt werden.
+herausgegebene Streckenflugformular14 mitgeführt und ausgefüllt werden.
+
+10
+
+11
+
+12
+13
+14
+
+Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
+bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
+Das Standardformular befindet sich im Luftfahrthandbuch. Das Luftfahrthandbuch kann
+bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung bezogen und beim Bundesamt
+für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
+ICAO = International Civil Aviation Organisation (Internationale ZivilluftfahrtOrganisation)
+ATC = Air Traffic Control (Flugsicherung)
+Das Streckenflugformular kann beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern,
+bezogen werden.
+
+5
+
+748.121.11
+
+Luftfahrt
 
 4. Abschnitt: Dienste der Flugsicherung
 Art. 20
 
-Flugverkehrskontrolldienst14
+Flugverkehrskontrolldienst15
 
 1 Der Flugverkehrskontrolldienst muss in Anspruch genommen werden für:
 
@@ -342,32 +376,9 @@ Sichtflüge gemäss SERA.8001 Buchstaben b, c und d.
 Flugverkehrskontrollstelle als Ausnahme von den
 SERA.8005 eine Freigabe für einen Flug erteilen, wenn:
 
-10
-
-11
-12
-13
-14
-
 Staffelungsvorgaben
 
 in
-
-Das Standardformular befindet sich im Luftfahrthandbuch. Das Luftfahrthandbuch kann
-bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung bezogen und beim Bundesamt
-für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
-ICAO = International Civil Aviation Organisation (Internationale ZivilluftfahrtOrganisation)
-ATC = Air Traffic Control (Flugsicherung)
-Das Streckenflugformular kann beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern,
-bezogen werden.
-Der «Flugverkehrskontrolldienst» nach dieser Verordnung und nach der Durchführungsverordnung (EU) Nr. 923/2012 entspricht dem «Flugverkehrsleitdienst» nach Artikel 1
-Buchstabe a und Anhang 1 Ziffer 1 der Verordnung vom 18. Dez. 1995 über den Flugsicherungsdienst (SR 748.132.1).
-
-5
-
-748.121.11
-
-Luftfahrt
 
 a.
 
@@ -389,7 +400,7 @@ Art. 21
 
 Standortmeldungen
 
-1 Über den im Luftfahrthandbuch15 als obligatorisch bezeichneten Meldepunkten
+1 Über den im Luftfahrthandbuch16 als obligatorisch bezeichneten Meldepunkten
 
 sind der zuständigen Flugverkehrskontrollstelle unaufgefordert die verlangten Angaben zu melden, es sei denn, von der Flugverkehrskontrollstelle wurde ausdrücklich das Gegenteil angeordnet.
 2 Sind keine solchen Meldepunkte festgelegt, so ist der jeweilige Standort nach den
@@ -402,6 +413,13 @@ Unterbruch der Funkverbindung
 1 Wird bei einem kontrollierten Flug unter Sichtwetterbedingungen die Funkverbin-
 
 dung unterbrochen, so gilt Folgendes:
+
+15
+
+16
+
+6
+
 a.
 
 Der Flug wird nach der zuletzt erhaltenen Freigabe fortgesetzt.
@@ -410,18 +428,22 @@ b.
 
 Es ist auf dem nächsten geeigneten Flugplatz zu landen.
 
+Der «Flugverkehrskontrolldienst» nach dieser Verordnung und nach der Durchführungsverordnung (EU) Nr. 923/2012 entspricht dem «Flugverkehrsleitdienst» nach Artikel 1
+Buchstabe a und Anhang 1 Ziffer 1 der Verordnung vom 18. Dez. 1995 über den Flugsicherungsdienst (SR 748.132.1).
+Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
+bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
+
+Verkehrsregeln für Luftfahrzeuge. V des UVEK
+
 c.
+
+748.121.11
 
 Die Landung ist durch das rascheste Mittel der zuständigen Flugverkehrskontrollstelle zu melden.
 
 2 Wird bei einem Flug unter Instrumentenwetterbedingungen die Funkverbindung
 
 unterbrochen, so gilt Folgendes:
-
-15
-
-6
-
 a.
 
 Der Flug wird nach dem geltenden Flugplan fortgesetzt.
@@ -436,14 +458,7 @@ c.
 Es wird ein normales Instrumentenanflugverfahren befolgt, wie es für den
 betreffenden Flugplatz angegeben ist.
 
-Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
-bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
-
-Verkehrsregeln für Luftfahrzeuge. V des UVEK
-
 d.
-
-748.121.11
 
 Es ist innerhalb von 30 Minuten nach der Ankunftszeit zu landen, die sich
 aus dem geltenden Flugplan ergibt.
@@ -453,7 +468,7 @@ aus dem geltenden Flugplan ergibt.
 zuletzt zugewiesenen und bestätigten Flughöhen bis zu den in der Freigabe genannten Punkten beizubehalten. Anschliessend sind die Reiseflughöhen des eingereichten
 Flugplans einzuhalten.
 4 Der Sekundärradar-Code A 7600 ist einzuschalten.
-5 Vorbehalten bleiben die im Luftfahrthandbuch16 veröffentlichten besonderen
+5 Vorbehalten bleiben die im Luftfahrthandbuch17 veröffentlichten besonderen
 örtlichen Verfahren.
 
 3. Kapitel: Sichtflugregeln
@@ -474,11 +489,23 @@ Sicht auf den Grund durchzuführen.
 sicht von 1500 m ist für folgende Flüge zulässig:
 a.
 
-für Flüge mit einer Geschwindigkeit von 140 kt IAS17 oder weniger, sodass
+17
+
+18
+
+für Flüge mit einer Geschwindigkeit von 140 kt IAS18 oder weniger, sodass
 anderer Verkehr und Hindernisse rechtzeitig erkannt werden können, um
 Zusammenstösse zu vermeiden;
+Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
+bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
+IAS = Indicated Airspeed (angezeigte Fluggeschwindigkeit)
 
+7
+
+748.121.11
 b.
+
+Luftfahrt
 
 für Flüge unter Umständen, in denen die Wahrscheinlichkeit eines Zusammentreffens mit anderem Verkehr in der Regel gering ist, zum Beispiel in
 Gebieten mit geringem Verkehrsaufkommen und bei Arbeitsflügen in geringer Höhe.
@@ -489,22 +516,7 @@ Gebieten mit geringem Verkehrsaufkommen und bei Arbeitsflügen in geringer Höhe
 dass anderer Verkehr und Hindernisse rechtzeitig erkannt werden, um Zusammenstösse zu vermeiden. Bei einer Mindestflugsicht unter 800 m kann in Sonderfällen
 geflogen werden, zum Beispiel bei medizinischen Flügen, Such- und Rettungsflügen
 und Flügen zur Brandbekämpfung.
-
-16
-
-17
-
-Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
-bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
-IAS = Indicated Airspeed (angezeigte Fluggeschwindigkeit)
-
-7
-
-748.121.11
-
-Luftfahrt
-
-6 Die Tag- und Nachtgrenzen sind im Luftfahrthandbuch18 festgelegt.
+6 Die Tag- und Nachtgrenzen sind im Luftfahrthandbuch19 festgelegt.
 7 Beim
 
 Betrieb von Hubschraubern in Sonderfällen, wie medizinischen Flügen,
@@ -555,19 +567,23 @@ Art. 26
 
 Segelflugzonen
 
-1 Die Segelflugzonen sind im Luftfahrthandbuch19 festgelegt. Sie werden als Flug-
+1 Die Segelflugzonen sind im Luftfahrthandbuch20 festgelegt. Sie werden als Flug-
 
 beschränkungsgebiete publiziert.
-2 In den Segelflugzonen gelten im Luftraum der Klasse E, in Abweichung von
-
-Artikel 23 Absatz 1, für Segelflugzeuge folgende Mindestabstände:
-
-18
-
 19
 
 8
 
+Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
+bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
+
+Verkehrsregeln für Luftfahrzeuge. V des UVEK
+
+748.121.11
+
+2 In den Segelflugzonen gelten im Luftraum der Klasse E, in Abweichung von
+
+Artikel 23 Absatz 1, für Segelflugzeuge folgende Mindestabstände:
 a.
 
 50 m vertikal zu den Wolken;
@@ -576,24 +592,15 @@ b.
 
 100 m horizontal zu den Wolken.
 
-Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
-bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
-Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
-bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
-
-Verkehrsregeln für Luftfahrzeuge. V des UVEK
-
-748.121.11
-
 3 Die Regeln der Segelflugzonen gelten nicht:
 
 a.
 
-innerhalb aktiver Kontrollzonen (CTR20);
+innerhalb aktiver Kontrollzonen (CTR21);
 
 b.
 
-in Nahkontrollbezirken (TMA21);
+in Nahkontrollbezirken (TMA22);
 
 c.
 
@@ -605,7 +612,7 @@ in den übrigen Flugbeschränkungs- und Gefahrengebieten.
 
 4 Der Nahkontrollbezirk ist der Kontrollbezirk, der in der Regel am Knotenpunkt
 
-von ATS22-Strecken in der Nähe eines oder mehrerer grösserer Flugplätze errichtet
+von ATS23-Strecken in der Nähe eines oder mehrerer grösserer Flugplätze errichtet
 ist.
 5 Instrumentenflüge sind innerhalb von Segelflugzonen verboten.
 
@@ -645,6 +652,24 @@ Luftfahrzeug, so kann mit Bewilligung der zuständigen Flugverkehrskontrollstell
 oder, wenn keine solche vorhanden ist, mit Bewilligung des Flugplatzleiters von den
 Mindestwerten nach Absatz 3 abgewichen werden.
 
+20
+
+21
+22
+23
+
+Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
+bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
+CTR = Control Zone
+TMA = Terminal Control Area
+ATS = Air Traffic Service (Flugsicherung)
+
+9
+
+748.121.11
+
+Luftfahrt
+
 5 Bei Hubschrauberflügen kann in Sonderfällen von diesen Bedingungen abgewi-
 
 chen werden, zum Beispiel bei medizinischen Flügen, Such- und Rettungsflügen
@@ -660,21 +685,7 @@ solcher verfügbar ist.
 nach Sichtflugregeln in Kontrollzonen sind gemäss SERA.5010
 
 möglich.
-
-20
-21
-22
-
-CTR = Control Zone
-TMA = Terminal Control Area
-ATS = Air Traffic Service (Flugsicherung)
-
-9
-
-748.121.11
 Art. 28
-
-Luftfahrt
 
 Mindestflughöhen
 
@@ -718,6 +729,9 @@ Art. 29
 
 den Fällen einen Mode-S-Transponder von mindestens Level 2 mit SI-Code und
 Elementary-Surveillance-Funktionalität mitführen und betreiben:
+
+10
+
 a.
 
 bei Flügen in den Lufträumen der Klassen C und D;
@@ -730,6 +744,10 @@ c.
 
 bei Sichtflügen bei Nacht in allen Luftraumklassen.
 
+Verkehrsregeln für Luftfahrzeuge. V des UVEK
+
+748.121.11
+
 2 Sofern ein Transponder mitgeführt wird, ist er auch ausserhalb der in Absatz 1
 
 genannten Lufträume zu betreiben.
@@ -741,14 +759,7 @@ Transponder entgegen der Regelung in den Absätzen 1 und 2 auszuschalten.
 4 Überdies sind in den vom BAZL gestützt auf die Verordnung (EU) 923/2012
 
 festgelegten Zonen mit Transponderpflicht Mode-S-Transponder, welche die Anforderungen gemäss Absatz 1 erfüllen, mitzuführen und zu betreiben.
-
-10
-
-Verkehrsregeln für Luftfahrzeuge. V des UVEK
-
-748.121.11
-
-5 Die zu verwendenden Codes werden im Luftfahrthandbuch23 publiziert.
+5 Die zu verwendenden Codes werden im Luftfahrthandbuch24 publiziert.
 6 Die
 
 Luftfahrzeugbetreiber stellen sicher, dass die von Mode-S-Transpondern
@@ -794,31 +805,28 @@ Luftfahrzeugbetreiber stellen sicher, dass die von Mode-S-Transpondern
 übermittelten Daten korrekt, vollständig und aktuell sind. Dies gilt auch für Daten,
 die freiwillig übermittelt werden.
 
+24
+
+Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
+bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
+
+11
+
+748.121.11
+
+Luftfahrt
+
 5. Kapitel: Schlussbestimmungen
 Art. 32
 
 Aufhebung und Änderung anderer Erlasse
 
-1 Die Verordnung des UVEK vom 4. Mai 198124 über die Verkehrsregeln für Luft-
+1 Die Verordnung des UVEK vom 4. Mai 198125 über die Verkehrsregeln für Luft-
 
 fahrzeuge wird aufgehoben.
 2 Die Änderung eines anderen Erlasses ist in Anhang 2 geregelt.
 
-23
-
-24
-
-Das Luftfahrthandbuch kann bei Skyguide (aipversand@skyguide.ch) gegen Bezahlung
-bezogen und beim Bundesamt für Zivilluftfahrt (BAZL), 3003 Bern, kostenlos eingesehen werden.
-[AS 1981 1066, 1985 1908 Ziff. II, 1989 560, 1992 548, 1993 1377, 1994 3076 Art. 22
-Ziff. 1, 1997 905, 2001 511, 2006 4279 4701, 2008 639, 2011 1153]
-
-11
-
-748.121.11
 Art. 33
-
-Luftfahrt
 
 Übergangsbestimmung
 
@@ -833,7 +841,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 15. Juni 2015 in Kraft.
 
+25
+
 12
+
+[AS 1981 1066, 1985 1908 Ziff. II, 1989 560, 1992 548, 1993 1377, 1994 3076 Art. 22
+Ziff. 1, 1997 905, 2001 511, 2006 4279 4701, 2008 639, 2011 1153]
 
 748.121.11
 
@@ -853,7 +866,7 @@ C
 
 In der Schweiz nicht verwendet
 In der Schweiz nicht verwendet
-– Luftraum oberhalb FL19525
+– Luftraum oberhalb FL19526
 – Nahkontrollbezirke mit starkem Instrumentenflugverkehr
 – Jura-Mittelland FL100 bis FL195
 – Luftstrasse in Alpen
@@ -863,22 +876,19 @@ FL195, ausserhalb mil. Flugbetriebszeiten
 FL150 bis FL195
 – Nahkontrollbezirke (TMA) mit Instrumentenflugverkehr
 – Kontrollzonen (CTR)
-– Ausserhalb G, D und C
 
 D
-E
 
-25
 26
 27
+28
 
 13
 
 Anwendung
 
-gemäss Luftfahrtkarte 1:500 00026 und Luftfahrthandbuch27
+gemäss Luftfahrtkarte 1:500 00027 und Luftfahrthandbuch28
 
-gemäss Luftfahrtkarte 1:500 000 und Luftfahrthandbuch
 gemäss Luftfahrtkarte 1:500 000 und Luftfahrthandbuch
 
 FL = Flight Level (Flugfläche)
@@ -895,19 +905,25 @@ Luftraumklasse
 
 Hauptanwendungsgebiete
 
+Anwendung
+
+E
+
+– Ausserhalb G, D und C
+
+gemäss Luftfahrtkarte 1:500 000 und Luftfahrthandbuch
+
 F
 G
 
 In der Schweiz nicht verwendet
-– Grund bis 600 m AGL28
+– Grund bis 600 m AGL29
 
-28
+29
 
 AGL = Above Ground Level (Höhe über Grund)
 
 14
-
-Anwendung
 
 gemäss Luftfahrtkarte 1:500 000 und Luftfahrthandbuch
 
@@ -918,9 +934,9 @@ Anhang 2
 (Art. 32 Abs. 2)
 
 Änderung eines anderen Erlasses
-…29
+…30
 
-29
+30
 
 Die Änd. kann unter AS 2015 1643 konsultiert werden.
 
