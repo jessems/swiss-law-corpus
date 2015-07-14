@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Verordnung vom 14. November 1973 über die Luftfahrt (Luftfahrtverordnung, LFV)"
 short: "LFV"
 lang: "de"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20141001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20141001-de-pdf-a.pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20150715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20150715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 748.01
 
 (Luftfahrtverordnung, LFV)1
-vom 14. November 1973 (Stand am 1. Oktober 2014)
+vom 14. November 1973 (Stand am 15. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 21. Dezember 19482 über die Luftfahrt
@@ -502,8 +502,7 @@ nach den geltenden schweizerischen Bestimmungen;
 
 b.
 
-nach internationalen Normen, die auch für die Schweiz verbindlich sind,
-oder
+nach internationalen Normen, die auch für die Schweiz verbindlich sind, oder
 
 c.
 
@@ -2341,9 +2340,9 @@ b.
 
 andere Massnahmen, die sicherstellen sollen, dass keine verbotenen Gegenstände, welche zu widerrechtlichen Handlungen gegen die Sicherheit der zivilen Luftfahrt verwendet werden können, an Bord von Luftfahrzeugen gelangen.
 
-4 Das UVEK ordnet im Einvernehmen mit dem Eidgenössischen Justiz- und Polizei-
+4 Das UVEK ordnet im Einvernehmen mit dem Eidgenössischen Justiz- und Poli-
 
-departement die Sicherheitsmassnahmen an. Zuvor hört es die zuständige Kantonspolizei, den betroffenen Flugplatzhalter und die betroffenen Luftverkehrsunternehmen an.
+zeidepartement die Sicherheitsmassnahmen an. Zuvor hört es die zuständige Kantonspolizei, den betroffenen Flugplatzhalter und die betroffenen Luftverkehrsunternehmen an.
 
 125
 
@@ -2399,9 +2398,9 @@ Art. 122d
 
 Vollzug
 
-1 Das UVEK erlässt im Einvernehmen mit dem Eidgenössischen Justiz- und Polizei-
+1 Das UVEK erlässt im Einvernehmen mit dem Eidgenössischen Justiz- und Poli-
 
-departement Vorschriften über:
+zeidepartement Vorschriften über:
 
 126
 
@@ -2839,11 +2838,10 @@ höher
 
 700.136
 
-2 Absatz
+2 Absatz 1 gilt nicht für Fesselballone, Hängegleiter, Hängegleiter mit elektrischem
 
-1 gilt nicht für Fesselballone, Hängegleiter, Fallschirme, Drachen und
-Drachenfallschirme. Für diese Luftfahrzeuge setzt das UVEK die Versicherungssumme fest.137
-
+Antrieb, Fallschirme, Drachen und Drachenfallschirme. Für diese Luftfahrzeuge
+setzt das UVEK die Versicherungssumme fest.137
 3 Für Flüge, die namentlich wegen der Art der beförderten Güter eine besondere
 
 Gefährdung darstellen, kann das BAZL die Erteilung der Betriebsbewilligung vom
@@ -2868,8 +2866,8 @@ bei einem Wechsel des Halters während der Vertragsdauer auch die Ansprüche geg
 
 Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in
 Kraft seit 5. Sept. 2005 (AS 2005 4243).
-137 Fassung gemäss Anhang Ziff. II der V vom 17. Aug. 2005 über den Lufttransport, in
-Kraft seit 5. Sept. 2005 (AS 2005 4243).
+137 Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 15. Juli 2015
+(AS 2015 2175).
 138 Eingefügt durch Ziff. I der V vom 28. Okt. 1998, in Kraft seit 15. Nov. 1998
 (AS 1998 2570).
 
@@ -3057,7 +3055,8 @@ bei öffentlichen Flugveranstaltungen ohne Tiefflugakrobatik, aber mit akrobatis
 
 4 000 000
 
-bei öffentlichen Flugveranstaltungen mit akrobatischen Patrouillenflügen und mit Tiefflugakrobatik
+bei öffentlichen Flugveranstaltungen mit akrobatischen
+Patrouillenflügen und mit Tiefflugakrobatik
 
 10 000 000.143
 
@@ -3320,14 +3319,108 @@ Aufgehoben durch Ziff. I der V vom 23. Nov. 1994, mit Wirkung seit 1. Jan. 1995
 
 47
 
+748.01
+
 Luftfahrt
 
-748.01
 Anhang160
 (Art. 2 Abs. 1 und Art. 23 Abs. 1)
+Fluggeräte
+
+Flugkörper
+
+Luftfahrzeuge
+
+leichter als Luft
+
+schwerer als Luft
+
+ohne motorischen
+Antrieb
+
+mit motorischem
+Antrieb
+
+Ballone
+
+Luftschiffe
+
+Fesselballone
+
+mit motorischem
+Antrieb
+
+ohne motorischen
+Antrieb
+
+Flugzeuge
+
+Segelflugzeuge
+
+Raketen
+
+Geschosse
+
+Übrige
+Flugkörper
+
+(zu zivilen
+Zwecken
+eingesetzte
+Raketen, z.B.
+Forschungsraketen,
+Modellraketen)
+
+(zu zivilen
+Zwecken
+eingesetzte
+Geschosse, z.B.
+Hagelabwehrgeschosse)
+
+(z.B. Raketemrucksack usw.;
+ohne Luftkissenfahrzeuge)
+
+Freiballone
+
+Drehflügler
+
+Fallschirme
+
+Hängegleiter
+ohne motorischen Antrieb
+
+Tragschrauber
+
+Hubschrauber
+
+Motorsegler
 
 160
 
 48
 
-Eingefügt durch Ziff. I der V vom 23. Nov. 1994, in Kraft seit 1. Jan. 1995 (AS 1994 3028).
+Delta
+
+Gleitschirme
+
+ohne motorischen Antrieb
+
+ohne motorischen Antrieb
+
+Drachen
+
+Drachenfallschirme
+
+Hängegleiter
+mit motorischem Antrieb
+
+Delta
+
+Gleitschirme
+
+mit motorischem Antrieb
+
+mit motorischem Antrieb
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 1994 (AS 1994 3028). Fassung gemäss Ziff. II der V vom 24. Juni 2015, in Kraft seit 15. Juli 2015
+(AS 2015 2175).
