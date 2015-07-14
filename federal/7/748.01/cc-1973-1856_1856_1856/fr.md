@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856"
 title: "Ordonnance du 14 novembre 1973 sur l'aviation (OSAv)"
 short: "OSAv"
 lang: "fr"
-version: "2014-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20141001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20141001-fr-pdf-a.pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1856_1856_1856/20150715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-1856_1856_1856-20150715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’aviation
 748.01
 
 (OSAv)1
-du 14 novembre 1973 (Etat le 1er octobre 2014)
+du 14 novembre 1973 (Etat le 15 juillet 2015)
 
 Le Conseil fédéral suisse,
 vu la loi fédérale du 21 décembre 1948 sur l’aviation (loi sur l’aviation, LA)2,3
@@ -131,9 +131,9 @@ Nouvelle teneur selon le ch. I de l’O du 12 sept. 2014, en vigueur depuis le 1
 (RO 2014 3009).
 Règlement (CE) no 216/2008 du Parlement européen et du Conseil du 20 février 2008
 concernant des règles communes dans le domaine de l’aviation civile et instituant une
-Agence européenne de la sécurité aérienne, et abrogeant la directive 91/670/CEE du
-Conseil, le règlement (CE) no 1592/2002 et la directive 2004/36/CE, dans la version qui
-lie la Suisse en vertu du ch. 3 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
+Agence européenne de la sécurité aérienne, et abrogeant la directive 91/670/CEE du Conseil, le règlement (CE) no 1592/2002 et la directive 2004/36/CE, dans la version qui lie la
+Suisse en vertu du ch. 3 de l’annexe de l’Accord du 21 juin 1999 entre la Confédération
+suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
 
 748.01
 
@@ -704,9 +704,10 @@ cantons peuvent imposer des restrictions supplémentaires.
 
 peuvent être utilisés ou lancés qu’avec l’autorisation de l’OFAC. L’OFAC peut fixer
 des conditions d’admission et d’exploitation.
-4 Les projectiles antigrêles ne doivent pénétrer ni dans les espaces aériens des clas-
+4 Les
 
-ses C et D ni dans le secteur des routes ATS de l’espace aérien de la classe E.
+projectiles antigrêles ne doivent pénétrer ni dans les espaces aériens des
+classes C et D ni dans le secteur des routes ATS de l’espace aérien de la classe E.
 L’organe du contrôle de la circulation aérienne peut autoriser des exceptions.
 
 54
@@ -791,9 +792,9 @@ et des sports, élaborée en accord avec le DETEC.60
 59
 60
 
-Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avril 1988
+Introduit par le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avr. 1988
 (RO 1988 534).
-Nouvelle teneur selon le ch. I de l’O du 4 avril 2001, en vigueur depuis le 1er avr. 2001
+Nouvelle teneur selon le ch. I de l’O du 4 avr. 2001, en vigueur depuis le 1er avr. 2001
 (RO 2001 1067).
 
 11
@@ -889,8 +890,8 @@ préparés.
 34
 341
 
-Protection de la santé des membres d’équipage
-des aéronefs65
+Protection de la santé des membres d’équipage des
+aéronefs65
 Dispositions générales66
 
 Art. 3067
@@ -1095,11 +1096,11 @@ b.
 
 l’art. 36, al. 3, de la loi du 13 mars 1964 sur le travail.
 
-487
+4
 
 …
 
-Art. 38 à 74
+Art. 38 à 7487
 
 5
 5188
@@ -1141,7 +1142,7 @@ Nouvelle teneur selon le ch. I de l’O du 18 sept. 2009, en vigueur depuis le 1
 RS 822.11
 Anciennement avant l’art. 30. Abrogé par le ch. I de l’O du 23 nov. 1994, avec effet au
 1er janv. 1995 (RO 1994 3028).
-Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1139).
 
 748.01
@@ -1150,8 +1151,8 @@ Aviation. O
 
 52
 
-Système de comptes rendus d’événements
-dans l’aviation89
+Système de comptes rendus d’événements dans
+l’aviation89
 
 Art. 77
 
@@ -1212,7 +1213,7 @@ accidents d’aviation et sur les incidents graves92.
 92
 
 Anciennement avant l’art. 78. Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en
-vigueur depuis le 1er avril 2011 (RO 2011 1139).
+vigueur depuis le 1er avr. 2011 (RO 2011 1139).
 JO L 167 du 4.7.2003, p. 27 ss
 La version la plus récente de la directive applicable en Suisse est indiquée dans l’annexe
 de l’Accord entre la Confédération suisse et la Communauté européenne sur le transport
@@ -1335,7 +1336,8 @@ ou
 rendu sont impliquées dans l’événement: par chacune d’elles ou sous
 forme d’un compte rendu commun, permettant d’identifier clairement
 le cercle des personnes soumises à l’obligation de compte rendu impliquées dans l’événement et d’attester par une déclaration individuelle ou
-une signature, la volonté de communiquer un compte rendu chez chaque personne soumise à l’obligation de compte rendu.
+une signature, la volonté de communiquer un compte rendu chez
+chaque personne soumise à l’obligation de compte rendu.
 
 Art. 77f
 
@@ -1353,10 +1355,9 @@ Protection et communication de données
 dentifiées.
 2 Le centre de traitement peut, en cas de demande précise, communiquer les infor-
 
-mations sauvegardées dans la base de données à toute entité suisse chargée du
-contrôle de la sécurité aérienne ou de l’enquête sur des accidents et des perturbations
-de l’aviation civile ou à toute entité étrangère assimilée à l’entité suisse en vertu
-d’un accord international94.
+mations sauvegardées dans la base de données à toute entité suisse chargée du contrôle de la sécurité aérienne ou de l’enquête sur des accidents et des perturbations de
+l’aviation civile ou à toute entité étrangère assimilée à l’entité suisse en vertu d’un
+accord international94.
 
 94
 
@@ -1831,7 +1832,7 @@ Chicago sont réservées.
 
 La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
 La liste des accords peut être consultée à l’Office fédéral de l’aviation civile.
-Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avril 2011
+Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1139).
 Introduit par ch. I de l’O du 5 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6005).
@@ -1885,8 +1886,8 @@ Somme de la responsabilité civile et obligation de s’assurer
 a.
 
 s’il dispose des sûretés suivantes:
-1. au titre de sa responsabilité civile en cas de mort ou de lésion corporelle: d’une couverture minimale de 250 000 droits de tirage spéciaux tels
-qu’ils sont définis par le Fonds monétaire international par passager,
+1. au titre de sa responsabilité civile en cas de mort ou de lésion corporelle: d’une couverture minimale de 250 000 droits de tirage spéciaux
+tels qu’ils sont définis par le Fonds monétaire international par passager,
 2. au titre de sa responsabilité civile en cas de dommage causé à des bagages: d’une couverture minimale de 1000 droits de tirage spéciaux par
 passager,
 3. au titre de sa responsabilité civile en cas de dommage causé à des marchandises: d’une couverture minimale de 17 droits de tirage spéciaux
@@ -1894,8 +1895,7 @@ par kilogramme, et
 
 b.
 
-s’il prouve qu’il est couvert, au titre de sa responsabilité civile, jusqu’à
-concurrence des montants visés à la let. a. 120
+s’il prouve qu’il est couvert, au titre de sa responsabilité civile, jusqu’à concurrence des montants visés à la let. a. 120
 
 118
 
@@ -2194,8 +2194,8 @@ Durée de validité de la concession
 l’échéance de la concession. L’art. 115 est en outre applicable. 126
 Art. 117
 
-Modification ou transfert des droits et obligations découlant
-d’une concession
+Modification ou transfert des droits et obligations découlant d’une
+concession
 
 1 L’OFAC peut modifier ou transférer des droits et obligations découlant d’une
 
@@ -2212,7 +2212,7 @@ lorsque la sécurité de l’exploitation est garantie;
 
 b.
 
-lorsque l’autorité chargée de la surveillance est clairement établie, et
+lorsque l’autorité chargée de la surveillance est clairement établie; et
 
 Nouvelle teneur selon le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
 (RO 2011 1139).
@@ -2231,8 +2231,8 @@ lorsque le public est informé du transfert.
 entreprises suisses ou étrangères.
 Art. 118127
 
-Transfert à la concurrence de concessions de routes
-en cas de non-usage
+Transfert à la concurrence de concessions de routes en
+cas de non-usage
 
 1 Si une entreprise ne fait pas usage des droits de trafic qui lui ont été octroyés en
 
@@ -2358,9 +2358,8 @@ Mesures de sûreté des entreprises de transport aérien
 
 1 Toute entreprise de transport aérien dont les aéronefs sont affectés au trafic com-
 
-mercial international est tenue de garantir l’exploitation sûre de ses appareils,
-conformément aux exigences fixées par le DETEC. Les mesures qu’elle prend
-doivent être décrites dans un programme de sûreté.
+mercial international est tenue de garantir l’exploitation sûre de ses appareils, conformément aux exigences fixées par le DETEC. Les mesures qu’elle prend doivent
+être décrites dans un programme de sûreté.
 2 Le programme de sûreté est soumis à l’approbation de l’OFAC.
 
 129
@@ -2751,8 +2750,8 @@ Aviation. O
 711
 
 Responsabilité civile
-Responsabilité de l’exploitant d’un aéronef
-envers les tiers au sol
+Responsabilité de l’exploitant d’un aéronef envers les tiers
+au sol
 Nature de la couverture
 
 Art. 123
@@ -2807,26 +2806,23 @@ a. aéronefs d’un poids au décollage inférieur à 500 kg
 
 0,75
 
-b. aéronefs d’un poids au décollage égal ou supérieur à 500 kg
-mais inférieur à 1000 kg
+b. aéronefs d’un poids au décollage égal ou supérieur à 500 kg mais
+inférieur à 1000 kg
 
 1,5
 
-c. aéronefs d’un poids au décollage égal ou supérieur à 1000 kg
-mais inférieur à 2700 kg
+c. aéronefs d’un poids au décollage égal ou supérieur à 1000 kg mais
+inférieur à 2700 kg
 
 3
 
-d. aéronefs d’un poids au décollage égal ou supérieur à 2700 kg
-mais inférieur à 6000 kg
+d. aéronefs d’un poids au décollage égal ou supérieur à 2700 kg mais
+inférieur à 6000 kg
 
 7
 
-e. aéronefs d’un poids au décollage égal ou supérieur à 6000 kg
-mais inférieur à 12 000 kg
-
-18
-
+e. aéronefs d’un poids au décollage égal ou supérieur à 6000 kg mais 18
+inférieur à 12 000 kg
 f. aéronefs d’un poids au décollage égal ou supérieur à 12 000 kg
 mais inférieur à 25 000 kg
 
@@ -2842,27 +2838,29 @@ mais inférieur à 200 000 kg
 
 300
 
-i. aéronefs d’un poids au décollage égal ou supérieur à
-200 000 kg mais inférieur à 500 000 kg
+i. aéronefs d’un poids au décollage égal ou supérieur à 200 000 kg
+mais inférieur à 500 000 kg
 
 500
 
-j. aéronefs d’un poids au décollage égal ou supérieur à
-500 000 kg
+j. aéronefs d’un poids au décollage égal ou supérieur à 500 000 kg
 
 700.140
 
-2 L’al. 1 ne s’applique pas aux ballons captifs, aux planeurs de pente, aux parachutes, aux cerfs-volants et aux parachutes ascensionnels. Pour ces aéronefs, le DETEC
-fixe le montant de la couverture.141
+2 L’al. 1 ne s’applique pas aux ballons captifs, aux planeurs de pente, aux planeurs
+
+de pente à propulsion électrique, aux parachutes, aux cerfs-volants et aux parachutes
+ascensionnels. Pour ces aéronefs, le DETEC fixe le montant de la couverture.141
 3 Pour les vols qui constituent un danger particulier, notamment en raison de la
 
 nature des marchandises transportées, l’OFAC peut faire dépendre l’octroi de l’autorisation d’exploitation de la preuve d’une couverture supplémentaire de la responsabilité civile envers les tiers au sol.142
+
 140
 
 Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien,
 en vigueur depuis le 5 sept. 2005 (RO 2005 4243).
-141 Nouvelle teneur selon le ch. II de l’annexe à l’O du 17 août 2005 sur le transport aérien,
-en vigueur depuis le 5 sept. 2005 (RO 2005 4243).
+141 Nouvelle teneur selon le ch. I de l’O du 24 juin 2015, en vigueur depuis le 15 juil. 2015
+(RO 2015 2175).
 142 Introduit par le ch. I de l’O du 28 oct. 1998, en vigueur depuis le 15 nov. 1998
 (RO 1998 2570).
 
@@ -3004,8 +3002,8 @@ sûreté fournie et le rayon géographique de validité.
 
 71a148
 
-Responsabilité de l’exploitant d’un aéronef
-envers les passagers
+Responsabilité de l’exploitant d’un aéronef envers les
+passagers
 
 Art. 132a
 1 La couverture minimale au titre de la responsabilité civile envers les passagers est
@@ -3034,25 +3032,25 @@ par l’OFAC que si le requérant prouve que l’organisateur est couvert pour s
 2 En cas de sinistre, la responsabilité civile doit être au moins couverte comme suit
 
 (dommages corporels et dommages matériels réunis):
-Montant de
-la couverture
+Montant de la
+couverture
 Fr.
-
-a.
-
-b.
 
 148
 
+a.
+
 lors de manifestations publiques d’aviation sans vols
-acrobatiques de patrouille et sans vols acrobatiques à
-basse altitude
+acrobatiques de patrouille et sans vols acrobatiques à basse
+altitude
 
 2 000 000
 
+b.
+
 lors de manifestations publiques d’aviation sans vols
-acrobatiques de patrouille, mais avec vols acrobatiques
-à basse altitude
+acrobatiques de patrouille, mais avec vols acrobatiques à
+basse altitude
 
 4 000 000
 
@@ -3065,25 +3063,23 @@ depuis le 5 sept. 2005 (RO 2005 4243).
 
 Aviation
 
-Montant de
-la couverture
+Montant de la
+couverture
 Fr.
 
 c.
 
 lors de manifestations publiques d’aviation sans vols
-acrobatiques à basse altitude, mais avec vols acrobatiques
-de patrouille
-
+acrobatiques à basse altitude, mais avec vols acrobatiques de
+patrouille
 4 000 000
 
 d.
 
 lors de manifestations publiques d’aviation avec vols
-acrobatiques de patrouille et avec vols acrobatiques à
-basse altitude.
-
+acrobatiques de patrouille et avec vols acrobatiques à basse
 10 000 000.149
+altitude.
 
 3 Lors
 
@@ -3168,11 +3164,27 @@ aux art. 106 et 108.156
 
 obligations157 sur la responsabilité.
 
+8
+
+Informations aéronautiques
+
+Art. 138
+L’OFAC publie les informations aéronautiques ci-après:
+
 153
 154
 155
 156
 157
+
+a.
+
+la Publication d’information aéronautique suisse (AIP-Suisse), laquelle contient des informations de caractère durable qui sont essentielles à la sécurité
+de la navigation aérienne;
+
+b.
+
+les avis au personnel chargé des opérations aériennes (NOTAM) et les circulaires d’information aéronautique (AIC), donnant sur l’établissement, l’état
 
 Nouvelle teneur selon le ch. I de l’O du 27 janv. 1988, en vigueur depuis le 1er avr. 1988
 (RO 1988 534).
@@ -3189,20 +3201,6 @@ RS 220
 
 Aviation
 
-8
-
-Informations aéronautiques
-
-Art. 138
-L’OFAC publie les informations aéronautiques ci-après:
-a.
-
-la Publication d’information aéronautique suisse (AIP-Suisse), laquelle contient des informations de caractère durable qui sont essentielles à la sécurité
-de la navigation aérienne;
-
-b.
-
-les avis au personnel chargé des opérations aériennes (NOTAM) et les circulaires d’information aéronautique (AIC), donnant sur l’établissement, l’état
 ou la modification d’installations pour la navigation aérienne, ainsi que sur
 les services de la circulation, les procédures et les dangers pour la navigation
 aérienne, des renseignements dont la communication, à temps, est importante pour le personnel aéronautique.
@@ -3238,6 +3236,19 @@ Formules
 
 demandes d’octroi ou de renouvellement de concessions, d’autorisations, de licences
 et de titres personnels doivent être présentées sur les formules établies par l’OFAC.
+2 Ces formules peuvent être obtenues à l’OFAC ou auprès des directions des aéro-
+
+dromes.
+3 Dans les cas urgents, les demandes peuvent être faites par téléphone, télégraphe ou
+
+téléscripteur.
+Art. 140
+
+Taxes
+
+Pour les opérations officielles des autorités de surveillance, les taxes figurant dans le
+règlement des taxes perçues en application de la loi sur la navigation aérienne du
+8 mars 1976161 sont perçues.
 
 158
 
@@ -3253,19 +3264,6 @@ Introduit par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 
 
 Aviation. O
 
-2 Ces formules peuvent être obtenues à l’OFAC ou auprès des directions des aéro-
-
-dromes.
-3 Dans les cas urgents, les demandes peuvent être faites par téléphone, télégraphe ou
-
-téléscripteur.
-Art. 140
-
-Taxes
-
-Pour les opérations officielles des autorités de surveillance, les taxes figurant dans le
-règlement des taxes perçues en application de la loi sur la navigation aérienne du
-8 mars 1976161 sont perçues.
 Art. 141
 
 Statistique
@@ -3307,21 +3305,6 @@ Art. 143
 Abrogation de dispositions antérieures
 
 Sont abrogés:
-161
-
-[RO 1976 668, 1979 778. RO 1983 1526 art. 35 let. a]. Voir actuellement l’O du
-28 sept. 2007 sur les émoluments de l’Office fédéral de l’aviation civile
-(RS 748.112.11).
-162 Introduit par le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
-(RO 2011 1139).
-163 Abrogé par le ch. I de l’O du 23 nov. 1994, avec effet au 1er janv. 1995 (RO 1994 3028).
-
-47
-
-748.01
-
-Aviation
-
 a.
 
 le règlement d’exécution de la loi sur la navigation aérienne, du 5 juin
@@ -3337,29 +3320,121 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1974.
 
+161
+
+162
+163
 164
 
+165
+
+[RO 1976 668, 1979 778. RO 1983 1526 art. 35 let. a]. Voir actuellement l’O du
+28 sept. 2007 sur les émoluments de l’Office fédéral de l’aviation civile
+(RS 748.112.11).
+Introduit par le ch. I 1 de l’O du 4 mars 2011, en vigueur depuis le 1er avr. 2011
+(RO 2011 1139).
+Abrogé par le ch. I de l’O du 23 nov. 1994, avec effet au 1er janv. 1995 (RO 1994 3028).
 [RO 1950 I 517, 1951 970 art. 15, 1958 720, 1960 388 art. 37 al. 2 1314 art. 45,
 1964 321, 1966 1556 art. 5 al. 2, 1967 915 941 art. 33 ch. 1, 1968 972 art. 8 al. 2 1389
 1632, 1969 1159]
-165 [RO 1966 1556]
+[RO 1966 1556]
+
+47
+
+748.01
+
+Aviation
+
+Annexe166
+(art. 2, al. 1, et 23, al. 1)
+Appareils volants
+
+Engins ballistiques
+
+Aéronefs
+
+aéerostats
+
+aérodynes
+
+sans moteur
+
+avec moteur
+
+ballons
+
+dirigeables
+
+ballons captifs
+
+avec moteur
+
+sans moteur
+
+avions
+
+planeurs
+
+autogires
+
+autres engins
+
+(utilisées à des fins
+civiles, p. ex.
+fusées de
+recherche, fusées
+modèles)
+
+(utilisés à des fins
+civiles, p. ex.
+projectiles antigrêles)
+
+(p. ex. sacs à
+fusées ; sans les
+véhicules à coussin
+d’air)
+
+planeurs de pente
+sans moteur
+
+deltas
+sans moteur
+
+hélicoptères
+
+motoplaneurs
+
+parachutes
+
+cerfs-volants
+
+parachutes
+ascensionnels
+
+parapentes
+sans moteur
+
+Planeurs de pente
+avec moteur
+
+deltas
+avec moteur
 
 48
 
-Aviation. O
+projectiles
 
-748.01
-Annexe166
-(art. 2, al. 1, et 23, al. 1)
+ballons libres
+
+aéronefs à voilure
+tournante
 
 166
 
-49
+fusées
 
-Introduite par le ch. I de l’O du 23 nov. 1994, en vigueur depuis le 1er janv. 1995 (RO 1994 3028).
+parapentes
+avec moteur
 
-748.01
-
-50
-
-Aviation
+Introduite par le ch. I de l’O du 23 nov. 1994 (RO 1994 3028). Nouvelle teneur selon le ch. II de l’O du 24 juin 2015, en vigueur depuis le 15 juil. 2015
+(RO 2015 2175).
