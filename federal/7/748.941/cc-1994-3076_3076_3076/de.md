@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Verordnung des UVEK vom 24. November 1994 über Luftfahrzeuge besonderer Kategorien (VLK)"
 short: "VLK"
 lang: "de"
-version: "2015-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20150615/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20150615-de-pdf-a.pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20150715/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20150715-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des UVEK
 748.941
 
 (VLK)1
-vom 24. November 1994 (Stand am 15. Juni 2015)
+vom 24. November 1994 (Stand am 15. Juli 2015)
 
 Das Eidgenössische Departement für Umwelt, Verkehr,
 Energie und Kommunikation2 (UVEK),
@@ -31,15 +31,9 @@ Luftverkehr jeweils verbindlichen Fassung,7
 verordnet:
 
 1. Abschnitt: Geltungsbereich
-Art. 1
-Diese Verordnung gilt für Hängegleiter, Drachen, Drachenfallschirme, Fesselballone, Fallschirme und unbemannte Luftfahrzeuge.
-
-2. Abschnitt: Gemeinsame Bestimmungen
-Art. 2
-
-Luftfahrzeugregister und Lufttüchtigkeit
-
-1 Luftfahrzeuge nach Artikel 1 werden nicht in das Luftfahrzeugregister eingetragen.
+Art. 18
+Diese Verordnung gilt für Hängegleiter ohne Antrieb oder mit elektrischem Antrieb,
+Drachen, Drachenfallschirme, Fesselballone, Fallschirme und unbemannte Luftfahrzeuge.
 
 AS 1994 3076
 1
@@ -62,6 +56,9 @@ SR 0.748.127.192.68
 7
 Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
 für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+8
+Fassung gemäss Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015
+(AS 2015 2193).
 
 1
 
@@ -69,6 +66,12 @@ für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
 
 Luftfahrt
 
+2. Abschnitt: Gemeinsame Bestimmungen
+Art. 2
+
+Luftfahrzeugregister und Lufttüchtigkeit
+
+1 Luftfahrzeuge nach Artikel 1 werden nicht in das Luftfahrzeugregister eingetragen.
 2 Die Lufttüchtigkeit wird nicht geprüft.
 3 Es werden keine Lärmzeugnisse ausgestellt.
 
@@ -76,9 +79,9 @@ Art. 3
 
 Start- und Landeort
 
-1 Für Luftfahrzeuge nach Artikel 1 besteht kein Zwang, auf einem Flugplatz abzu-
+1 Für Luftfahrzeuge nach Artikel 1, ausgenommen für Hängegleiter mit elektrischem
 
-fliegen oder zu landen.
+Antrieb, besteht kein Zwang, auf einem Flugplatz abzufliegen oder zu landen.9
 2 Die Rechte der an einem Grundstück Berechtigten auf Abwehr von Besitzesstö-
 
 rungen und Ersatz ihres Schadens bleiben in allen Fällen vorbehalten.
@@ -87,66 +90,78 @@ Art. 4
 Öffentliche Flugveranstaltungen
 
 Für öffentliche Flugveranstaltungen, an denen ausschliesslich Luftfahrzeuge nach
-Artikel 1 eingesetzt werden, ist keine Bewilligung des Bundesamtes für Zivilluftfahrt (BAZL)8 erforderlich.
+Artikel 1 eingesetzt werden, ist keine Bewilligung des Bundesamtes für Zivilluftfahrt (BAZL)10 erforderlich.
 Art. 5
 
 Gewerbsmässige Flüge
 
 Für gewerbsmässige Flüge mit Luftfahrzeugen nach Artikel 1 ist keine Bewilligung
 des BAZL erforderlich.
-Art. 5a9
+Art. 5a11
 
 Verweise auf SERA
 
 Auf die Bestimmungen des Anhangs der Durchführungsverordnung (EU)
-Nr. 923/2012 wird mit «SERA»10 und der entsprechenden Ziffer verwiesen.
+Nr. 923/2012 wird mit «SERA»12 und der entsprechenden Ziffer verwiesen.
 
 3. Abschnitt: Hängegleiter
-Art. 6
+Art. 613
 
 Begriff
 
-Hängegleiter sind alle zum Fussstart geeigneten Fluggeräte, namentlich Deltas und
-Gleitschirme, soweit sie unmittelbar nach dem Start zur Ausführung von Gleit- oder
-Segelflügen eingesetzt werden.
+Hängegleiter sind:
+
+9
+10
+11
+12
+13
+
+2
+
+Fassung gemäss Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015
+(AS 2015 2193).
+Ausdruck gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5399). Die Anpassung wurde im ganzen Text vorgenommen.
+Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+SERA = Standardised European Rules of the Air (Standardisierte europäische Flugverkehrsregeln)
+Fassung gemäss Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015
+(AS 2015 2193).
+
+Luftfahrzeuge besonderer Kategorien. V des UVEK
+
+748.941
+
+a.
+
+alle zum Fussstart geeigneten Fluggeräte, namentlich Deltas und Gleitschirme, soweit sie unmittelbar nach dem Start zur Ausführung von Gleit- oder
+Segelflügen eingesetzt werden;
+
+b.
+
+zum Fussstart geeignete oder mit einem Fahrgestell ausgerüstete Deltas und
+Gleitschirme mit elektrischem Antrieb, soweit sie nach dem Start und einer
+nachfolgenden Flugphase zur Ausführung von Gleit- oder Segelflügen eingesetzt werden können.
+
 Art. 7
 
 Mindestalter, Ausweise und Prüfungen
 
 1 Das Mindestalter für Ausbildungsflüge beträgt 15 Jahre; das Mindestalter zum
 
-Erwerb des amtlichen Ausweises beträgt 16 Jahre.11
-
-8
-9
-10
-11
-
-2
-
-Ausdruck gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
-(AS 2009 5399). Die Anpassung wurde im ganzen Text vorgenommen.
-Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-SERA = Standardised European Rules of the Air (Standardisierte europäische Flugverkehrsregeln)
-Fassung gemäss Ziff. I der V des UVEK vom 1. Mai 2001, in Kraft seit 1. Juni 2001
-(AS 2001 1392).
-
-Luftfahrzeuge besonderer Kategorien. V des UVEK
-
-748.941
-
+Erwerb des amtlichen Ausweises beträgt 16 Jahre.14
 2 Hängegleiterflüge darf nur ausführen, wer den entsprechenden schweizerischen
 
 amtlichen Ausweis besitzt. Für gelegentliche Flüge genügt ein nach Absatz 7 als
-gleichwertig anerkannter ausländischer Ausweis.12
+gleichwertig anerkannter ausländischer Ausweis.15
 3 Ausbildungsflüge dürfen nur unter der unmittelbaren Aufsicht einer Person ausge-
 
 führt werden, die den entsprechenden amtlichen Lehrausweis besitzt.
 4 Hängegleiterflüge mit einer Begleitperson darf nur ausführen, wer den entspre-
 
 chenden schweizerischen amtlichen Ausweis besitzt. Für gelegentliche nicht kommerzielle Flüge genügt ein nach Absatz 7 als gleichwertig anerkannter ausländischer
-Ausweis.13
+Ausweis.16
 5 Die Ausweise müssen bei Hängegleiterflügen mitgeführt werden.
 6 Prüfungen zum Erwerb der Ausweise werden nach vom BAZL genehmigten Wei-
 
@@ -154,7 +169,7 @@ sungen von Sachverständigen abgenommen, die vom BAZL anerkannt sind.
 7 Das BAZL bezeichnet eine Stelle, die für die Anerkennung der Gleichwertigkeit
 
 von ausländischen Ausweisen zuständig ist. Die Stelle anerkennt die ausländischen
-Ausweise nach den vom BAZL erlassenen Richtlinien.14
+Ausweise nach den vom BAZL erlassenen Richtlinien.17
 Art. 8
 
 Verkehrs- und Betriebsregeln
@@ -164,6 +179,26 @@ Verkehrs- und Betriebsregeln
 
 im Freien, Gebäude, öffentliche Strassen, Skipisten,
 öffentliche Transportanlagen wie Bahnen, Luftseilbahnen und Skilifte sowie elektrische Freileitungen und andere Kabel sind in einem genügenden Abstand zu überfliegen oder zu umfliegen.
+
+14
+15
+16
+17
+
+Fassung gemäss Ziff. I der V des UVEK vom 1. Mai 2001, in Kraft seit 1. Juni 2001
+(AS 2001 1392).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 313).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 313).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
+(AS 2013 313).
+
+3
+
+748.941
+
+Luftfahrt
 
 3 Flüge über die Landes- und Zollgrenze sind gestattet, wenn keine Waren mitge-
 
@@ -178,29 +213,9 @@ vorbehalten.
 eine Höhe von mehr als 150 m über Grund ist eine Bewilligung des BAZL erforderlich.
 6 Im Übrigen sind die für Segelflugzeuge geltenden Vorschriften der Verordnung
 
-(EU) Nr. 923/2012 und der Verordnung des UVEK vom 20. Mai 201515 über die
-
-12
-13
-14
-15
-
-Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
-(AS 2013 313).
-Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
-(AS 2013 313).
-Fassung gemäss Ziff. I der V des UVEK vom 16. Jan. 2013, in Kraft seit 1. Febr. 2013
-(AS 2013 313).
-SR 748.121.11
-
-3
-
-748.941
-
-Luftfahrt
-
+(EU) Nr. 923/2012 und der Verordnung des UVEK vom 20. Mai 201518 über die
 Verkehrsregeln für Luftfahrzeuge anwendbar; ausgenommen sind die Vorschriften
-über die Mindestflughöhen.16
+über die Mindestflughöhen.19
 Art. 9
 
 Flugbeschränkungen
@@ -239,10 +254,37 @@ Schweiz Ansprüche von Dritten deckt.
 
 führen.
 
+18
+19
+
+4
+
+SR 748.121.11
+Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+
+Luftfahrzeuge besonderer Kategorien. V des UVEK
+
+Art. 10a20
+
+748.941
+
+Sonderbestimmungen für Hängegleiter mit elektrischem Antrieb
+
+1 Hängegleiter mit elektrischem Antrieb müssen den Lufttüchtigkeitsanforderungen
+
+des deutschen Luftfahrtbundesamtes (LBA) für schwerkraftgesteuerte Ultraleichtflugzeuge der Bauart Fussstart-UL und Trike in der Fassung vom 17. März 200521
+oder in einer früheren, zum Zeitpunkt der Musterzulassung geltenden Fassung
+entsprechen.
+2 Sie dürfen nur auf Flugfeldern abfliegen und landen.
+3 Für den Abflug und die Landung ist eine Bewilligung des Flugplatzleiters erfor-
+
+derlich.
+
 4. Abschnitt: Drachen, Drachenfallschirme und Fesselballone
 Art. 11
 
-Bewilligungspflicht und Haftpflichtversicherung17
+Bewilligungspflicht und Haftpflichtversicherung22
 
 1 Drachen, Drachenfallschirme und Fesselballone dürfen nur mit Bewilligung des
 
@@ -251,27 +293,19 @@ Betriebsbedingungen im Einzelfall fest.
 2 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
-
-16
-17
-
-4
-
-Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-
-Luftfahrzeuge besonderer Kategorien. V des UVEK
-
-Art. 11a18
-
-748.941
+Art. 11a23
 
 Verkehrsregeln
 
 Mit Ausnahme der Vorschriften über die Mindestflughöhen gelten für Drachen,
 Drachenfallschirme und Fesselballone folgende Verkehrsregeln:
+
+20
+21
+
+22
+23
+
 a.
 
 in erster Linie diejenigen nach der Durchführungsverordnung (EU)
@@ -281,14 +315,30 @@ b.
 
 ergänzend diejenigen nach der vorliegenden Verordnung.
 
+Eingefügt durch Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015
+(AS 2015 2193).
+Die Lufttüchtigkeitsanforderungen können beim deutschen Luftfahrt-Bundesamt bzw. bei
+dem von diesem beauftragten Verlag gegen Bezahlung bezogen werden über www.lba.de
+> A–Z > Gesetze und Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
+Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+
+5
+
+748.941
+
+Luftfahrt
+
 5. Abschnitt: Fallschirme
-Art. 1219
+Art. 1224
 
 Verkehrsregeln
 
 Für Fallschirmabsprünge sind die Bestimmungen SERA.3101, 3115, 3125, 3145,
 3201 und 3205 anwendbar.
-Art. 12a20
+Art. 12a25
 
 Bewilligungspflicht
 
@@ -298,7 +348,7 @@ men der Klassen C und D bedürfen einer Bewilligung.
 2 Die Bewilligung wird von der zuständigen Flugverkehrsleitstelle oder, wenn auf
 
 einem Flugplatz keine solche vorhanden ist, vom Flugplatzleiter erteilt.
-Art. 12b21
+Art. 12b26
 
 Landeplatz bei Fallschirmabsprüngen ausserhalb von Flugplätzen
 
@@ -318,27 +368,7 @@ Berechtigten einzuholen.
 
 Zonen von Ortschaften sowie auf öffentlichen Gewässern sind nur im Einvernehmen
 mit den zuständigen Polizeiorganen erlaubt.
-
-18
-19
-20
-21
-
-Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-
-5
-
-748.941
-Art. 12c22
-
-Luftfahrt
+Art. 12c27
 
 Absprungleitung
 
@@ -358,6 +388,26 @@ Haftpflichtversicherung
 1 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
+24
+25
+26
+27
+
+6
+
+Fassung gemäss Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+
+Luftfahrzeuge besonderer Kategorien. V des UVEK
+
+748.941
+
 2 Bei einem Notabsprung muss sich die für das Luftfahrzeug geleistete Sicherstel-
 
 lung der Haftpflichtansprüche Dritter auf der Erde auch auf den Gebrauch des Fallschirms erstrecken.
@@ -375,19 +425,13 @@ dürfen nur mit Bewilligung des BAZL eingesetzt werden. Das BAZL legt die Zulass
 2 Die Haftpflichtansprüche von Dritten auf der Erde sind vom Halter oder von der
 
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
-Art. 14a23
+Art. 14a28
 
 Verkehrsregeln
 
 1 Für unbemannte Luftfahrzeuge über 30 kg gelten, mit Ausnahme der Vorschriften
 
 über die Mindestflughöhen, folgende Verkehrsregeln:
-
-22
-23
-
-6
-
 a.
 
 in erster Linie diejenigen nach der Durchführungsverordnung (EU)
@@ -396,15 +440,6 @@ Nr. 923/2012;
 b.
 
 ergänzend diejenigen nach der vorliegenden Verordnung.
-
-Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-
-Luftfahrzeuge besonderer Kategorien. V des UVEK
-
-748.941
 
 2 Für Modellluftfahrzeuge gelten folgende Verkehrsregeln:
 
@@ -417,13 +452,17 @@ b.
 ergänzend diejenigen nach der vorliegenden Verordnung.
 
 7. Abschnitt: Unbemannte Luftfahrzeuge bis 30 kg Gewicht
-Art. 14b24
+Art. 14b29
 
 Verkehrsregeln
 
 1 Für unbemannte Luftfahrzeuge bis 30 kg gelten, mit Ausnahme der Vorschriften
 
 über die Mindestflughöhen, folgende Verkehrsregeln:
+
+28
+29
+
 a.
 
 in erster Linie diejenigen gemäss der Durchführungsverordnung (EU)
@@ -432,6 +471,17 @@ Nr. 923/2012;
 b.
 
 ergänzend diejenigen der vorliegenden Verordnung.
+
+Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
+für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
+
+7
+
+748.941
+
+Luftfahrt
 
 2 Für Modelluftfahrzeuge gelten folgende Verkehrsregeln:
 
@@ -472,27 +522,13 @@ b.
 mit mehr als 1 m3 Inhalt, in einem Abstand von weniger als 5 km von den
 Pisten eines zivilen oder militärischen Flugplatzes.
 
-Art. 1725
+Art. 1730
 
 Einschränkungen für Modelluftfahrzeuge
 
 1 Wer ein Modellluftfahrzeug mit einem Gewicht bis 30 kg betreibt, muss stets
 
 direkten Augenkontakt zum Luftfahrzeug halten.
-24
-25
-
-Eingefügt durch Anhang 2 der V des UVEK vom 20. Mai 2015 über die Verkehrsregeln
-für Luftfahrzeuge, in Kraft seit 15. Juni 2015 (AS 2015 1643).
-Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
-(AS 2009 5399).
-
-7
-
-748.941
-
-Luftfahrt
-
 2 Der Betrieb von Modelluftfahrzeugen mit einem Gewicht zwischen 0,5 und 30 kg
 
 ist untersagt:
@@ -506,21 +542,38 @@ b.
 in Kontrollzonen (CTR), sofern dabei eine Höhe von 150 m über Grund
 überstiegen wird;
 
-c.26 im Umkreis von weniger als 100 Metern um Menschenansammlungen im
+c.31 im Umkreis von weniger als 100 Metern um Menschenansammlungen im
 Freien, es sei denn, es handle sich um öffentliche Flugveranstaltungen nach
 Artikel 4.
-Art. 1827
+Art. 1832
 
 Ausnahmen von den Einschränkungen
 
 1 Es können Ausnahmen von den folgenden Einschränkungen bewilligt werden:
 
+30
+31
+32
+
+8
+
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5399).
+Eingefügt durch Ziff. I der V des UVEK vom 30. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2315).
+Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
+(AS 2009 5399).
+
+Luftfahrzeuge besonderer Kategorien. V des UVEK
+
 a.
+
+748.941
 
 von den Einschränkungen nach den Artikeln 15 Buchstabe b, 16 Buchstabe b
 und 17 Absatz 2: von der Flugverkehrsleitstelle oder dem Flugplatzleiter;
 
-b.28 von den Einschränkungen nach den Artikeln 15 Buchstabe a, 16 Buchstabe a
+b.33 von den Einschränkungen nach den Artikeln 15 Buchstabe a, 16 Buchstabe a
 und 17 Absätze 1 und 2 Buchstabe c: vom BAZL.
 2 Solche Ausnahmen dürfen nur bewilligt werden, wenn die übrigen Benützerinnen
 
@@ -543,12 +596,6 @@ Haftpflichtversicherung
 Halterin durch eine Haftpflichtversicherung mit einer Garantiesumme von mindestens 1 Million Franken sicherzustellen.
 2 Die Sicherstellung der Haftpflichtansprüche ist nicht erforderlich für:
 
-26
-27
-28
-
-8
-
 a.
 
 Drachen und Drachenfallschirme mit einem Gewicht von weniger als 1,0 kg
@@ -558,17 +605,6 @@ b.
 
 Fesselballone mit einer Nutzlast von weniger als 0,5 kg, einem Inhalt von
 weniger als 30 m3 und einer Steighöhe von weniger als 60 m;
-
-Eingefügt durch Ziff. I der V des UVEK vom 30. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2315).
-Fassung gemäss Ziff. I der V des UVEK vom 16. Okt. 2009, in Kraft seit 1. Dez. 2009
-(AS 2009 5399).
-Fassung gemäss Ziff. I der V des UVEK vom 30. Juni 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2315).
-
-Luftfahrzeuge besonderer Kategorien. V des UVEK
-
-748.941
 
 c.
 
@@ -581,10 +617,24 @@ Modelluftfahrzeuge mit einem Gewicht von weniger als 0,5 kg.
 
 3 Der Haftpflichtversicherungsnachweis ist beim Betrieb mitzuführen.
 
-7a. Abschnitt:29 Strafbestimmung
+7a. Abschnitt:34 Strafbestimmung
 Art. 20a
 Wer eine Pflicht nach Artikel 10 verletzt, wird nach Artikel 91 Absatz 1 Buchstabe i
 LFG bestraft.
+
+33
+34
+
+Fassung gemäss Ziff. I der V des UVEK vom 30. Juni 2014, in Kraft seit 1. Aug. 2014
+(AS 2014 2315).
+Eingefügt durch Ziff. I 8 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1155).
+
+9
+
+748.941
+
+Luftfahrt
 
 8. Abschnitt: Schlussbestimmungen
 Art. 21
@@ -594,18 +644,18 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Hängegleiterverordnung vom 14. März 198830;
+die Hängegleiterverordnung vom 14. März 198835;
 
 b.
 
-die Verordnung vom 14. März 198831 über Einschränkungen für bestimmte
+die Verordnung vom 14. März 198836 über Einschränkungen für bestimmte
 Fluggeräte und Flugkörper.
 
 Art. 22
 
 Änderung bisherigen Rechts
 
-…32
+…37
 Art. 23
 
 Übergangsbestimmung
@@ -618,21 +668,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-29
-30
-31
-32
-
-Eingefügt durch Ziff. I 8 der V des UVEK vom 4. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1155).
-[AS 1988 549]
-[AS 1988 554, 1992 548 Ziff. II 2]
-Die Änd. können unter AS 1994 3076 konsultiert werden.
-
-9
-
-748.941
+35
+36
+37
 
 10
 
-Luftfahrt
+[AS 1988 549]
+[AS 1988 554, 1992 548 Ziff. II 2]
+Die Änd. können unter AS 1994 3076 konsultiert werden.
