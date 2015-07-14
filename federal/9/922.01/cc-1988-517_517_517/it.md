@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20150301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20150301-it-pdf-a.pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20150715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20150715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.01
 
 (Ordinanza sulla caccia, OCP)
-del 29 febbraio 1988 (Stato 1° marzo 2015)
+del 29 febbraio 1988 (Stato 15 luglio 2015)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19861 sulla caccia (Legge sulla caccia);
@@ -308,12 +308,11 @@ zioni (Dipartimento)19 stabilisce in un’ordinanza la regolazione dell’effett
 stambecchi. Consulta previamente i Cantoni.
 Art. 4bis 20
 
-Zone di tranquillità per la selvaggina
+Regolazione del lupo
 
-1 Se necessario per proteggere sufficientemente i mammiferi e gli uccelli selvatici dai
+1 L’abbattimento di lupi secondo l’articolo 4 capoverso 1 è autorizzato unicamente in
 
-disturbi provocati dalle attività ricreative e dal turismo, i Cantoni hanno facoltà di
-13
+branchi di lupi riprodottisi con successo durante l’anno in cui è effettuata la regola13
 14
 15
 16
@@ -338,12 +337,35 @@ La designazione dell’unità amministrativa è stata adattata in applicazione d
 conto in tutto il presente testo.
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2207).
 
 922.01
 
 O sulla caccia
 
+zione. È ammesso l’abbattimento di un numero di lupi non superiore alla metà dei
+cuccioli nati nel corso dell’anno. I genitori vanno risparmiati.
+2 In caso di danni ad animali da reddito, la regolazione è autorizzata se nell’areale
+
+abituale di attività di un branco di lupi riprodottosi con successo sono stati uccisi
+almeno 15 animali da reddito nell’arco di quattro mesi. Per valutare i danni è applicabile per analogia l’articolo 9bis capoversi 3 e 4.
+3 In caso di grave pericolo per l’uomo, la regolazione è autorizzata se lupi apparte-
+
+nenti a un branco si aggirano regolarmente e spontaneamente all’interno o nelle
+immediate vicinanze di insediamenti mostrandosi aggressivi o troppo poco timorosi
+nei confronti dell’uomo.
+4 Le
+
+autorizzazioni di abbattimento devono essere limitate all’areale abituale di
+attività del branco di lupi. Devono essere rilasciate entro il 31 dicembre dell’anno in
+questione e la loro validità non può andare oltre il 31 marzo dell’anno successivo.
+Art. 4ter 21
+
+Zone di tranquillità per la selvaggina
+
+1 Se necessario per proteggere sufficientemente i mammiferi e gli uccelli selvatici dai
+
+disturbi provocati dalle attività ricreative e dal turismo, i Cantoni hanno facoltà di
 definire zone di tranquillità per la selvaggina e i percorsi e sentieri utilizzabili al loro
 interno.
 2 Nel definire dette zone, i Cantoni tengono conto del collegamento tra queste zone e
@@ -370,6 +392,9 @@ Cantone.
 3 Chi vuole imbalsamare un animale delle seguenti specie protette deve dichiararlo
 
 all’amministrazione della caccia del Cantone da cui proviene l’animale:
+
+21
+
 a.
 
 tutti i mammiferi protetti;
@@ -381,6 +406,14 @@ tutti i podicipidi e le strolaghe;
 c.
 
 l’airone purpureo, l’airone nano, la cicogna bianca;
+Originario art. 4bis . Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
+(RU 2012 3683).
+
+5
+
+922.01
+
+Caccia
 
 d.
 
@@ -419,14 +452,7 @@ l’animale è portato nel laboratorio dell’imbalsamatore.
 
 tiva sono vietati. I Cantoni possono prevedere eccezioni per il commercio di vecchi
 prodotti imbalsamati restaurati.
-
-5
-
-922.01
-
-Caccia
-
-Art. 621
+Art. 622
 
 Tenuta in cattività e cura di animali protetti
 
@@ -445,7 +471,7 @@ limitata.
 3 Se necessario e previa consultazione dell’Ufficio federale della sicurezza alimen-
 
 tare e di veterinaria (USAV), l’UFAM emana direttive sulla cura di animali protetti.
-Art. 6bis 22
+Art. 6bis 23
 
 Tenuta in cattività di rapaci per falconeria
 
@@ -466,6 +492,19 @@ gli uccelli tenuti in cattività per falconeria hanno sufficienti possibilità d
 volare liberamente conformemente ai loro bisogni naturali.
 
 2 I rapaci in cattività per falconeria possono essere tenuti:
+
+22
+23
+
+6
+
+Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
+(RU 2013 4315).
+Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+
+922.01
+
+O sulla caccia
 
 a.
 
@@ -496,24 +535,10 @@ Commercio di animali protetti
 animali nati in cattività per i quali esiste un attestato di allevamento oppure che sono
 adeguatamente contrassegnati nonché gli stambecchi catturati giusta l’articolo 4
 capoverso 4.
+2 Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 201324 sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e
+all’esportazione.25
 
-21
-22
-
-6
-
-Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
-(RU 2013 4315).
-Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-
-922.01
-
-O sulla caccia
-
-2 Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 201323 sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e
-all’esportazione.24
-
-Art. 825
+Art. 826
 
 Messa in libertà di animali indigeni
 
@@ -541,7 +566,23 @@ animali di specie protette già esistenti in Svizzera ma minacciate d’estinzio
 L’autorizzazione è rilasciata solo se sono adempiute le condizioni di cui al capoverso 1.
 3 Gli animali messi in libertà devono essere marcati e annunciati (art. 13 cpv. 4).
 
-Art. 8bis 26
+24
+25
+26
+
+RS 453.0
+Nuovo testo giusta il n. II 5 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di
+fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
+Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
+(RU 2012 3683).
+
+7
+
+922.01
+
+Caccia
+
+Art. 8bis 27
 
 Gestione di animali non indigeni
 
@@ -561,30 +602,9 @@ dimostra che gli animali e i loro discendenti non possono ritornare allo stato s
 
 a.
 
-23
-24
-25
-26
-27
+per l’autorizzazione di importazione: l’Ufficio federale della sicurezza alimentare e di veterinaria28, previa approvazione dell’UFAM;
 
-per l’autorizzazione di importazione: l’Ufficio federale della sicurezza alimentare e di veterinaria27, previa approvazione dell’UFAM;
-
-RS 453.0
-Nuovo testo giusta il n. II 5 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di
-fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
-Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
-(RU 2012 3683).
-Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
-dal 1° gen. 2014.
-
-7
-
-922.01
 b.
-
-Caccia
 
 per l’autorizzazione di detenzione: le autorità cantonali.
 
@@ -601,18 +621,77 @@ Misure di autodifesa contro gli animali di specie protette
 
 1 Possono essere prese misure di autodifesa contro gli animali delle seguenti specie:
 
-stornelli e merli.28
+stornelli e merli.29
 2 I Cantoni designano i mezzi autorizzati e determinano chi può prendere misure di
 
 autodifesa, in quale regione e in quale momento.
-Art. 1029
+Art. 9bis 30
+
+Misure contro singoli lupi
+
+1 Il Cantone può rilasciare un’autorizzazione di abbattimento per singoli lupi che
+
+causano danni rilevanti ad animali da reddito.
+
+27
+28
+
+29
+30
+
+8
+
+Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto
+dal 1° gen. 2014.
+Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
+(RU 2012 3683).
+Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2207).
+
+922.01
+
+O sulla caccia
+
+2 Un danno ad animali da reddito causato da un singolo lupo è considerato rilevante
+
+se nel suo areale abituale di attività:
+a.
+
+sono uccisi almeno 35 animali da reddito nell’arco di quattro mesi;
+
+b.
+
+sono uccisi almeno 25 animali da reddito nell’arco di un mese; o
+
+c.
+
+sono uccisi almeno 15 animali da reddito dopo che l’anno precedente erano
+già stati registrati danni causati da lupi.
+
+3 Per valutare il danno di cui al capoverso 2 non sono considerati gli animali da
+
+reddito che sono uccisi in una regione in cui, malgrado precedenti danni causati da
+lupi, non è stata adottata alcuna misura di protezione ragionevolmente esigibile.
+4 In caso di danni a bovini o equini, il numero minimo di animali da reddito uccisi di
+
+cui al capoverso 2 può essere ridotto adeguatamente.
+5 I danni verificatisi sul territorio di due o più Cantoni devono essere valutati in
+
+modo coordinato dai Cantoni interessati.
+6 L’autorizzazione di abbattimento deve servire a prevenire altri danni ad animali da
+
+reddito. La sua validità deve essere limitata a un massimo di 60 giorni e a un perimetro di abbattimento adeguato. Quest’ultimo corrisponde al perimetro dell’alpeggio, se
+al suo interno non può essere adottata alcuna misura di protezione ragionevolmente
+esigibile.
+Art. 1031
 
 Risarcimento e prevenzione dei danni
 
 1 La Confederazione paga ai Cantoni le seguenti indennità per il risarcimento di
 
 danni causati dalla selvaggina:
-a.30 l’80 per cento dei costi dovuti a danni causati da linci, orsi, lupi e sciacalli
+a.32 l’80 per cento dei costi dovuti a danni causati da linci, orsi, lupi e sciacalli
 dorati;
 b.
 
@@ -623,23 +702,17 @@ il 50 per cento dei costi dovuti a danni causati da castori, lontre e aquile.
 costi rimanenti.
 4 La Confederazione promuove misure per prevenire danni causati da linci, orsi, lupi
 
-e sciacalli dorati.31
+e sciacalli dorati.33
 5 L’UFAM può ordinare misure contro castori, lontre e aquile che causano danni
 
-rilevanti.32
-6 ...33
-
-28
-29
-30
+rilevanti.34
+6 ...35
 31
 32
 33
+34
+35
 
-8
-
-Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
-(RU 2012 3683).
 Nuovo testo giusta il n. I dell’O del 28 mar. 2001, in vigore dal 15 apr. 2001
 (RU 2001 1005).
 Nuovo testo giusta il n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014
@@ -650,11 +723,13 @@ Nuovo testo giusta il n. I dell’O del 15 gen. 2003, in vigore dal 1° feb. 200
 (RU 2003 269).
 Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
 
+9
+
 922.01
 
-O sulla caccia
+Caccia
 
-Art. 10bis 34
+Art. 10bis 36
 
 Strategie di tutela di singole specie animali
 
@@ -679,10 +754,12 @@ e.
 
 il risarcimento di misure di prevenzione e di danni;
 
-f.
+f.37
 
-la dissuasione, la cattura o l’abbattimento, in particolare in base all’entità dei
-danni e dei pericoli, il perimetro delle misure nonché la consultazione preliminare dell’UFAM in caso di misure contro singoli orsi, lupi o linci;
+la dissuasione, la cattura o, sempreché non già disciplinato agli articoli 4bis e
+9bis, l’abbattimento, in particolare in base all’entità dei danni e dei pericoli, il
+perimetro delle misure nonché la consultazione preliminare dell’UFAM in
+caso di misure contro singoli orsi o linci;
 
 g.
 
@@ -693,7 +770,7 @@ h.
 il coordinamento di misure secondo la presente ordinanza con misure di altri
 settori ambientali.
 
-Art. 10ter 35
+Art. 10ter 38
 
 Prevenzione dei danni causati dai grandi predatori
 
@@ -723,24 +800,27 @@ che forniscono.
 autorità e alle cerchie interessate informazioni e consulenza in materia di protezione
 del bestiame e delle api. Per il coordinamento intercantonale delle misure può fare
 appello a tali organizzazioni.
-Art. 10quater 36 Cani da protezione del bestiame
+
+36
+37
+38
+
+10
+
+Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
+Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015
+(RU 2015 2207).
+Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+
+922.01
+
+O sulla caccia
+
+Art. 10quater 39 Cani da protezione del bestiame
 1 L’impiego di cani da protezione del bestiame ha come obiettivo la sorveglianza
 
 perlopiù autonoma degli animali da reddito e la loro difesa contro animali estranei.
 2 L’UFAM promuove la protezione del bestiame con cani che:
-34
-35
-36
-
-Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
-
-9
-
-922.01
-
-Caccia
 
 a.
 
@@ -755,12 +835,12 @@ c.
 
 sono impiegati prevalentemente per sorvegliare animali da reddito la cui
 detenzione o estivazione è promossa secondo l’ordinanza del 23 ottobre
-201337 sui pagamenti diretti; e
+201340 sui pagamenti diretti; e
 
 d.
 
 sono notificati quali cani da protezione del bestiame secondo l’articolo 16
-capoverso 3bis lettera b dell’ordinanza del 27 giugno 199538 sulle epizoozie.
+capoverso 3bis lettera b dell’ordinanza del 27 giugno 199541 sulle epizoozie.
 
 3 Previa consultazione dell’USAV, l’UFAM emana direttive concernenti l’idoneità,
 
@@ -795,24 +875,26 @@ Marcatura di mammiferi e uccelli selvatici
 1 I Cantoni possono autorizzare campagne di marcatura di mammiferi e uccelli che
 
 possono essere cacciati purché queste campagne servano a scopi scientifici, alla pianificazione della caccia o alla conservazione della diversità della specie.
+39
+40
+41
+
+Introdotto dal n. I dell’O del 6 nov. 2013, in vigore dal 1° gen. 2014 (RU 2013 4315).
+RS 910.13
+RS 916.401
+
+11
+
+922.01
+
+Caccia
+
 2 L’UFAM, sentiti i Cantoni, può autorizzare campagne di marcatura di mammiferi e
 
 uccelli protetti purché queste campagne servano a scopi scientifici o alla conservazione della diversità delle specie.
 3 L’UFAM designa gli organi che coordinano le campagne di marcatura. Questi
 
 stabiliscono il tipo di marcatura, disciplinano l’informazione reciproca sugli animali
-37
-38
-
-10
-
-RS 910.13
-RS 916.401
-
-922.01
-
-O sulla caccia
-
 marcati e informano i servizi e le persone partecipanti. Allestiscono annualmente un
 rapporto per l’UFAM.
 4 Tutti gli animali marcati e messi in libertà devono essere annunciati agli organi di
@@ -827,37 +909,31 @@ cacciatore è di 2 milioni di franchi.
 Sezione 6: Esecuzione
 Art. 15
 
-Esecuzione della legge sulla caccia39 da parte dei Cantoni
+Esecuzione della legge sulla caccia42 da parte dei Cantoni
 
 1 I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in
 
 vigore della legge sulla caccia.
 2 Nei loro piani direttori e di utilizzazione, essi tengono conto delle esigenze della
 
-protezione delle specie e dei biotopi.40
-Art. 15a41
+protezione delle specie e dei biotopi.43
+Art. 15a44
 
 Esecuzione della legge sulla caccia da parte della Confederazione
 
 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62a e 62b
-della legge federale del 21 marzo 199742 sull’organizzazione del Governo e dell’Amministrazione.
-Art. 16
-
-Statistica federale della caccia
-
-1 Ogni anno entro il 30 giugno i Cantoni comunicano all’UFAM l’effettivo delle più
-
-importanti specie animali cacciabili e protette, il numero degli animali uccisi e morti
-nonché gli animali protetti imbalsamati annunciati. Inoltre danno indicazioni sul
-numero dei cacciatori, sui mezzi ausiliari di caccia vietati che sono stati usati e sui
-39
-40
-
-41
+della legge federale del 21 marzo 199745 sull’organizzazione del Governo e dell’Amministrazione.
 
 42
+43
+
+44
+
+45
+
+12
 
 Nuova espr. giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
 (RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
@@ -869,12 +945,19 @@ coordinamento e la semplificazione delle procedure d’approvazione dei piani, i
 dal 1° mar. 2000 (RU 2000 703).
 RS 172.010
 
-11
-
 922.01
 
-Caccia
+O sulla caccia
 
+Art. 16
+
+Statistica federale della caccia
+
+1 Ogni anno entro il 30 giugno i Cantoni comunicano all’UFAM l’effettivo delle più
+
+importanti specie animali cacciabili e protette, il numero degli animali uccisi e morti
+nonché gli animali protetti imbalsamati annunciati. Inoltre danno indicazioni sul
+numero dei cacciatori, sui mezzi ausiliari di caccia vietati che sono stati usati e sui
 mezzi impiegati per la prevenzione e il risarcimento dei danni causati dalla selvaggina.
 2 In casi particolari, soprattutto quando l’effettivo di una specie aumenta o diminui-
 
@@ -893,13 +976,13 @@ UFAM
 1 L’UFAM vigila sull’esecuzione della legge sulla caccia.
 2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11
 
-capoverso 1.43
+capoverso 1.46
 3 Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200844 sulla geoinformazione.45
-Art. 18bis 46
+200847 sulla geoinformazione.48
+Art. 18bis 49
 
 Modifica degli elenchi di cui agli allegati 1 e 2
 
@@ -912,22 +995,13 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 197147, della legge federale su la caccia e la
+L’ordinanza d’esecuzione, del 7 giugno 197150, della legge federale su la caccia e la
 protezione degli uccelli è abrogata.
-Art. 20
-
-Modificazione del diritto vigente
-
-…48
-
-43
-44
-45
 46
 47
 48
-
-12
+49
+50
 
 Introdotto dal n. I 28 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze
 decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
@@ -936,30 +1010,37 @@ Introdotto dal n. 14 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazion
 dal 1° lug. 2008 (RU 2008 2809).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [RU 1971 851]
-Le mod. possono essere consultate alla RU 1988 517
+
+13
 
 922.01
+Art. 20
 
-O sulla caccia
+Caccia
 
-Art. 2149
+Modificazione del diritto vigente
+
+…51
+Art. 2152
 Art. 22
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1988.
 
-49
+51
+52
 
+14
+
+Le mod. possono essere consultate alla RU 1988 517
 Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
-
-13
 
 922.01
 
-Caccia
+O sulla caccia
 
-Allegato 150
+Allegato 153
 (art. 8bis cpv. 2)
 
 Specie animali non indigene la cui importazione e detenzione
@@ -1013,23 +1094,23 @@ Parrocchetto monaco
 Parrocchetto dal collare
 Ibridi fra animali selvatici e
 animali domestici che secondo l’articolo 86
-dell’ordinanza del 23 aprile 200851 sulla
+dell’ordinanza del 23 aprile 200854 sulla
 protezione degli animali sono equiparati agli
 animali selvatici.
 
-50
-51
-
-14
+53
+54
 
 Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 RS 455.1
 
+15
+
 922.01
 
-O sulla caccia
+Caccia
 
-Allegato 252
+Allegato 255
 (art. 8bis cpv. 2)
 
 Specie animali non indigene la cui importazione e
@@ -1045,14 +1126,8 @@ Scoiattolo grigio
 Gobbo della Giamaica
 Ibridi di rapace
 
-52
-
-Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
-
-15
-
-922.01
+55
 
 16
 
-Caccia
+Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
