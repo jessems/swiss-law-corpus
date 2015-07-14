@@ -5,756 +5,339 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/298_298_298"
 title: "Ordinanza del 21 gennaio 1991 sulle riserve d'importanza internazionale e nazionale d'uccelli acquatici e migratori (ORUAM)"
 short: "ORUAM"
 lang: "it"
-version: "2014-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20140901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20140901-it-pdf-a.pdf"
-format: "pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/298_298_298/20150715/it/xml/fedlex-data-admin-ch-eli-cc-1991-298_298_298-20150715-it-xml-2.xml"
+format: "akn"
 ---
 
-Ordinanza
-sulle riserve d’importanza internazionale
-e nazionale d’uccelli acquatici e migratori
-
 922.32
+
+Ordinanza<br>sulle riserve d’importanza internazionale <br>e nazionale d’uccelli acquatici e migratori
 
 (ORUAM)
-del 21 gennaio 1991 (Stato 1° settembre 2014)
+
+del 21 gennaio 1991 (Stato 15 luglio 2015) (Stato 15 luglio 2015)
 
 Il Consiglio federale svizzero,
-visto l’articolo 11 della legge federale del 20 giugno 19861 su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia) e l’articolo 26
-della legge federale del 1° luglio 19662 sulla protezione della natura e del paesaggio,
-nonché in applicazione della Convenzione del 2 febbraio 19713 sulle zone umide
-d’importanza internazionale segnatamente come habitat degli uccelli acquatici e
-palustri,
+
+visto l’articolo 11 della legge federale del 20 giugno 1986[^1] su la caccia e la protezione dei mammiferi e degli uccelli selvatici (Legge sulla caccia) e l’articolo 26 <br>della legge federale del 1° luglio 1966[^2] sulla protezione della natura e del paesaggio,<br>nonché in applicazione della Convenzione del 2 febbraio 1971[^3] sulle zone umide d’importanza internazionale segnatamente come habitat degli uccelli acquatici e <br>palustri,
+
 ordina:
 
-Sezione 1:
-Riserve d’importanza internazionale e nazionale di uccelli acquatici
-e migratori
-Art. 1
+# Sezione 1: Riserve d’importanza internazionale e nazionale di uccelli acquatici e migratori
 
-Scopo
+###### Art. 1 Scopo
 
-Le riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
-hanno per scopo la protezione e la conservazione degli uccelli migratori e degli uccelli acquatici che vivono tutto l’anno in Svizzera.
-Art. 2
+Le riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori hanno per scopo la protezione e la conservazione degli uccelli migratori e degli uccelli acquatici che vivono tutto l’anno in Svizzera.
 
-Designazione
+###### Art. 2 Designazione
 
-1 Sono riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori
+<sup>1</sup> Sono riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori quelle enumerate nell’allegato 1.
 
-quelle enumerate nell’allegato 1.
-2 L’inventario federale delle riserve d’importanza internazionale e nazionale d’uc-
+<sup>2</sup>
 
-celli acquatici e migratori (inventario) comprende per ogni zona protetta:
-a.
+L’inventario federale delle riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori (inventario) comprende per ogni zona protetta:
 
-una rappresentazione cartografica del perimetro e una descrizione della zona;
+- a. una rappresentazione cartografica del perimetro e una descrizione della zona;
+- b. lo scopo della protezione;
+- c.[^4] le disposizioni particolari e la loro durata di validità (art. 5 e 6);
+- d. eventualmente, un perimetro all’esterno della zona protetta, nel quale sono indennizzati i danni causati dalla selvaggina.
 
-b.
+<sup>3</sup> L’inventario, parte integrante della presente ordinanza, non è pubblicato nella Raccolta ufficiale delle leggi federali (RU), bensì esclusivamente in forma elettronica nel sito Internet dell’Ufficio federale dell’ambiente (UFAM)[^5] (art. 5 della L del 18 giu. 2004[^6] sulle pubblicazioni ufficiali).[^7]
 
-lo scopo della protezione;
+###### Art. 3[^8] Modifiche minime
 
-c.4 le disposizioni particolari e la loro durata di validità (art. 5 e 6);
+D’intesa con i Cantoni, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni ha facoltà di arrecare lievi modifiche alla designazione degli oggetti, a condizione che la diversità delle specie sia protetta.[^9] Sono considerate lievi:
 
-RU 1991 298
-1
-RS 922.0
-2
-RS 451
-3
-RS 0.451.45
-4
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2525).
+- a. la modifica del perimetro per un massimo del cinque per cento della superficie dell’oggetto;
+- b. la riduzione del perimetro per un massimo del dieci per cento della superficie dell’oggetto se il perimetro viene ampliato con una superficie nuova almeno equivalente.
 
-1
+###### Art. 4 Misure particolari in caso di soppressione o di modificazione di zone protette
 
-922.32
-d.
+Nelle zone riaperte alla caccia, i Cantoni provvedono affinché l’attività venatoria sia in un primo tempo praticata con moderazione e espletata appieno soltanto dopo un periodo di transizione appropriato.
 
-Caccia
+# Sezione 2: Protezione della diversità delle specie e dei biotopi
 
-eventualmente, un perimetro all’esterno della zona protetta, nel quale sono
-indennizzati i danni causati dalla selvaggina.
+###### Art. 5 Protezione delle specie
 
-3 L’inventario,
+<sup>1</sup>
 
-parte integrante della presente ordinanza, non è pubblicato nella
-Raccolta ufficiale delle leggi federali (RU), bensì esclusivamente in forma elettronica nel sito Internet dell’Ufficio federale dell’ambiente (Ufficio federale)5 (art. 5 della
-legge del 18 giu. 20046 sulle pubblicazioni ufficiali).7
+Nelle riserve d’uccelli acquatici e migratori valgono le seguenti disposizioni generali:
 
-Art. 38
+- a.[^10] la caccia è vietata;
+- b. gli animali non devono essere disturbati, braccati o attirati fuori della zona;
+- b<sup>bis</sup>.[^11] il foraggiamento degli animali selvatici e la posa di lecche saline sono vietati. I Cantoni possono accordare deroghe nelle zone residenziali;
+- c.[^12] i cani devono essere condotti al guinzaglio; ne sono esclusi i cani d’utilità impiegati nell’agricoltura;
+- d. è vietato portare seco o conservare armi e trappole. I Cantoni possono autorizzare eccezioni per persone che abitano all’interno della zona. Le persone autorizzate a cacciare o obbligate al servizio militare hanno il diritto, rispettivamente durante la caccia o per adempiere gli obblighi militari (servizio, tiro e ispezione obbligatori), di attraversare la zona lungo sentieri o strade muniti di armi scariche;
+- e.[^13] gli esercizi militari con munizioni di guerra o d’esercizio come pure il decollo e l’atterraggio di aeromobili militari per scopi d’istruzione e addestramento sono vietati. Sono fatte salve l’utilizzazione vincolata da contratto di speciali poligoni di tiro e impianti militari nonché le regolamentazioni derogatorie per gli aeromobili militari stabilite dalle Forze aeree d’intesa con l’UFAM[^14];
+- f.[^15] sono vietati il decollo e l’atterraggio di aeromobili civili con occupanti, eccetto nell’ambito dell’esercizio di aerodromi esistenti e fatte salve le disposizioni degli articoli 19 capoverso 3 lettera a, nonché 28 capoverso 1 dell’ordinanza del 14 maggio 2014[^16] sugli atterraggi esterni;
+- f<sup>bis</sup>.[^17] la circolazione di aeromobili civili senza occupanti è vietata;
+- g.[^18] la pratica del kitesurf o l’impiego di attrezzature analoghe come pure la pratica del modellismo navale sono vietati;
+- h.[^19] i Cantoni possono autorizzare misure speciali di promozione e protezione del patrimonio ittico (misure di gestione alieutica), nella misura in cui ciò non comprometta l’obiettivo delle riserve d’uccelli acquatici e migratori.
 
-Modifiche minime
+<sup>2</sup> L’organizzazione di gare sportive o altre manifestazioni collettive è ammessa soltanto se non compromette lo scopo della protezione. Gli organizzatori necessitano di un’autorizzazione cantonale.
 
-D’intesa con i Cantoni, il Dipartimento federale dell’ambiente, dei trasporti,
-dell’energia e delle comunicazioni (Dipartimento) ha facoltà di arrecare lievi modifiche alla designazione degli oggetti, a condizione che la diversità delle specie sia
-protetta. Sono considerate lievi:
-a.
+<sup>3</sup> Sono fatte salve le disposizioni particolari di cui all’articolo 2 capoverso 2, nonché i provvedimenti di cui agli articoli 8−10 e 12.[^20]
 
-la modifica del perimetro per un massimo del cinque per cento della superficie dell’oggetto;
+###### Art. 6 Protezione dei biotopi
 
-b.
+<sup>1</sup> Nell’adempimento dei loro compiti, la Confederazione e i Cantoni provvedono affinché sia tenuto conto degli obiettivi della protezione delle riserve di uccelli acquatici e migratori. Se, nel caso concreto, vi sono altri interessi, la decisione è presa ponderando i diversi interessi in causa.
 
-la riduzione del perimetro per un massimo del dieci per cento della superficie
-dell’oggetto se il perimetro viene ampliato con una superficie nuova almeno
-equivalente.
+<sup>1bis</sup> Se l’esecuzione compete ad autorità federali diverse dall’UFAM, la collaborazione di quest’ultimo è retta dagli articoli 62*a* e 62*b* della legge federale del 21 marzo 1997[^21] sull’organizzazione del Governo e dell’Amministrazione.[^22]
 
-Art. 4
+<sup>2</sup> Le riserve di uccelli acquatici e migratori devono essere prese in considerazione durante l’elaborazione dei piani direttori e dei piani di utilizzazione.
 
-Misure particolari in caso di soppressione o di modificazione
-di zone protette
+<sup>3</sup> Sono fatte salve le disposizioni più severe o di altro tenore per la protezione dei biotopi di cui all’articolo 2 capoverso 2 della presente ordinanza o agli articoli 18 e seguenti della legge federale del 1° luglio 1966[^23] sulla protezione della natura e del paesaggio.[^24]
 
-Nelle zone riaperte alla caccia, i Cantoni provvedono affinché l’attività venatoria sia
-in un primo tempo praticata con moderazione e espletata appieno soltanto dopo un
-periodo di transizione appropriato.
+###### Art. 7 Segnaletica e informazione
 
-Sezione 2: Protezione della diversità delle specie e dei biotopi
-Art. 5
+<sup>1</sup> I Cantoni provvedono affinché i titolari di una patente di caccia e il pubblico siano informati sulle riserve di uccelli acquatici e migratori.
 
-Protezione delle specie
+<sup>2</sup> Essi provvedono a segnalare in loco le riserve d’uccelli acquatici e migratori.
 
-1 Nelle riserve d’uccelli acquatici e migratori valgono le seguenti disposizioni gene-
+<sup>3</sup> Alle entrate principali delle riserve come pure, nel caso di biotopi particolarmente degni di protezione all’interno di queste zone, vanno collocati pannelli con indicazioni sulla zona protetta, sullo scopo della protezione e sui principali provvedimenti.
 
-rali:
+# Sezione 3: Danni causati dalla selvaggina
 
-5
-6
-7
-8
+###### Art. 8 Prevenzione dei danni causati dalla selvaggina
 
-2
+<sup>1</sup> I sorveglianti delle riserve di uccelli acquatici e migratori possono, per ordine del servizio cantonale competente, prendere in ogni tempo provvedimenti contro determinati animali selvatici cacciabili che causino danni considerevoli.
 
-a.
+<sup>2</sup> Per il resto sono valide le disposizioni cantonali concernenti la prevenzione dei danni causati dalla selvaggina.
 
-la caccia è vietata; sono fatte salve le disposizioni speciali in virtù dell’articolo 2 capoverso 2;
-
-b.
-
-gli animali non devono essere disturbati, braccati o attirati fuori della zona;
-
-c.
+###### Art. 9 Provvedimenti particolari
 
-i cani devono essere condotti al guinzaglio; sono fatte salve le disposizioni
-speciali in virtù dell’articolo 2 capoverso 2;
+<sup>1</sup> Nelle riserve d’uccelli acquatici e migratori, i Cantoni possono prevedere provvedimenti particolari per la regolazione delle popolazioni animali appartenenti a specie cacciabili, qualora ciò sia necessario per la protezione del biotopo, per la conservazione della diversità della specie, per la cura della selvaggina o per la prevenzione di eccessivi danni da essa provocati e a condizione che non venga compromessa la realizzazione degli scopi della protezione.[^25]
 
-www.bafu.admin.ch/jagd_wildtiere/00483/00789/index.html?lang=it
-RS 170.512
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2525).
-Nuovo testo giusta il n. II dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004
-(RU 2004 1265).
+<sup>1bis</sup>
 
-Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori. O
+Le condizioni di cui al capoverso 1 devono essere verificate in particolare sulla base dei seguenti criteri:
 
-d.
+- a. l’entità della popolazione animale interessata dal provvedimento all’interno e nelle immediate vicinanze della zona protetta;
+- b. la natura, l’entità e l’area interessata dal pericolo o dal danno;
+- c. la riconducibilità del pericolo o del danno agli effettivi di specie animali da regolare che vivono all’interno della zona protetta;
+- d. la possibilità di adottare misure più protettive per l’eliminazione del pericolo o per la prevenzione del danno;
+- e. i possibili effetti indesiderati dell’intervento sulla zona protetta.[^26]
 
-922.32
+<sup>1ter</sup>
 
-è vietato portare seco o conservare armi e trappole. I Cantoni possono autorizzare eccezioni per persone che abitano all’interno della zona. Le persone
-autorizzate a cacciare o obbligate al servizio militare hanno il diritto, rispettivamente durante la caccia o per adempiere gli obblighi militari (servizio,
-tiro e ispezione obbligatori), di attraversare la zona lungo sentieri o strade
-muniti di armi scariche;
+Se tali provvedimenti per la zona protetta interessata non sono già ammessi secondo l’articolo 2 capoverso 2, devono essere:
 
-e.9 gli esercizi militari con munizioni di guerra o d’esercizio come pure il decollo e l’atterraggio di aeromobili militari per scopi d’istruzione e addestramento sono vietati. Sono fatte salve l’utilizzazione vincolata da contratto di
-speciali poligoni di tiro e impianti militari nonché le regolamentazioni derogatorie per gli aeromobili militari stabilite dalle Forze aeree d’intesa con
-l’Ufficio federale;
-f.10 sono vietati il decollo e l’atterraggio di aeromobili civili con occupanti, fatte
-salve le disposizioni degli articoli 19 capoverso 3 lettera a nonché 28
-capoverso 1 dell’ordinanza del 14 maggio 201411 sugli atterraggi esterni;
-fbis.12 la pratica dell’aeromodellismo è vietata, fatto salvo l’articolo 2 capoverso
-2;
-g.13 la pratica del kitesurf o l’impiego di attrezzature analoghe come pure la pratica del modellismo navale sono vietati; sono fatte salve le disposizioni particolari di cui all’articolo 2 capoverso 2;
-h.14 i Cantoni possono autorizzare misure speciali di promozione e protezione del
-patrimonio ittico (misure di gestione alieutica), nella misura in cui ciò non
-comprometta l’obiettivo delle riserve d’uccelli acquatici e migratori.
-2 L’organizzazione di gare sportive o altre manifestazioni collettive è ammessa sol-
+- a. per le riserve d’importanza internazionale d’uccelli acquatici e migratori: previamente autorizzati dall’UFAM;
+- b. per le riserve d’importanza nazionale d’uccelli acquatici e migratori: previamente sottoposti a un’indagine conoscitiva da parte dell’UFAM.[^27]
 
-tanto se non compromette lo scopo della protezione. Gli organizzatori necessitano di
-un’autorizzazione cantonale.
-3 Sono fatte salve le disposizioni per la protezione delle specie più severe o di altro
+<sup>2</sup> Il servizio cantonale competente provvede a coordinare tali provvedimenti con i servizi cantonali della protezione della natura e delle foreste.[^28]
 
-tenore di cui all’articolo 2 capoverso 2.15
-Art. 6
+<sup>3</sup> Per l’esecuzione di questi provvedimenti i Cantoni possono far capo, oltre che ai sorveglianti delle riserve, anche ai guardiani della selvaggina, ai guardiacaccia e ai cacciatori autorizzati.
 
-Protezione dei biotopi
+###### Art. 9a[^29] Prevenzione dei danni causati dai cormorani
 
-1 Nell’adempimento dei loro compiti, la Confederazione e i Cantoni provvedono
+Per prevenire i danni causati dai cormorani agli attrezzi da pesca nell’ambito della pesca professionale, l’UFAM emana, su domanda dei Cantoni e in collaborazione con gli stessi, un aiuto all’esecuzione per la prevenzione dei danni, la stima dei danni, la regolazione delle colonie nelle riserve d’uccelli acquatici e migratori, nonché per il coordinamento intercantonale.
 
-affinché sia tenuto conto degli obiettivi della protezione delle riserve di uccelli
-acquatici e migratori. Se, nel caso concreto, vi sono altri interessi, la decisione è
-presa ponderando i diversi interessi in causa.
-9
-10
-11
-12
-13
-14
-15
+###### Art. 10[^30] Abbattimenti selettivi e provvedimenti contro gli animali non indigeni
 
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2525).
-Nuovo testo giusta il n. 7 dell’all. all’O del 14 mag. 204 sugli atterraggi esterni, in vigore
-dal 1° set. 2014 (RU 2014 1339).
-RS 748.132.3
-Introdotta dal n. 7 dell’all. all’O del 14 mag. 204 sugli atterraggi esterni, in vigore dal
-1° set. 2014 (RU 2014 1339).
-Introdotta dal n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-Introdotta dal n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2525).
+<sup>1</sup> I sorveglianti delle riserve d’uccelli acquatici e migratori possono abbattere in qualsiasi momento animali malati o feriti, se ciò è necessario per prevenire la diffusione di malattie o per ragioni legate alla protezione degli animali.
 
-3
+<sup>1bis</sup> Prendono i provvedimenti contro gli animali non indigeni di cui all’articolo 8<sup>bis</sup> capoverso 5 dell’ordinanza del 29 febbraio 1988[^31] sulla caccia.
 
-922.32
+<sup>2</sup> Annunciano immediatamente tali abbattimenti e provvedimenti al servizio cantonale competente.
 
-Caccia
+###### Art. 10a[^32] Rendiconto
 
-1bis Se l’esecuzione compete ad autorità federali diverse dall’Ufficio federale, la
-collaborazione di quest’ultimo è retta dagli articoli 62a e 62b della legge federale del
-21 marzo 199716 sull’organizzazione del Governo e dell’Amministrazione.17
-2 Le riserve di uccelli acquatici e migratori devono essere prese in considerazione
+I Cantoni presentano ogni anno all’UFAM un rapporto sui provvedimenti adottati secondo gli articoli 8–10.
 
-durante l’elaborazione dei piani direttori e dei piani di utilizzazione.
-3 Sono fatte salve le disposizioni più severe o di altro tenore per la protezione dei
+# Sezione 4: Sorveglianti delle riserve
 
-biotopi di cui all’articolo 2 capoverso 2 della presente ordinanza o agli articoli 18 e
-seguenti della legge federale del 1° luglio 196618 sulla protezione della natura e del
-paesaggio.19
-Art. 7
+###### Art. 11 Statuto e nomina
 
-Segnaletica e informazione
+<sup>1</sup> I Cantoni designano uno o più sorveglianti per ogni riserva d’uccelli acquatici e migratori. Conferiscono loro i diritti di polizia giudiziaria secondo l’articolo 26 della legge sulla caccia.
 
-1 I Cantoni provvedono affinché i titolari di una patente di caccia e il pubblico siano
+<sup>2</sup> I sorveglianti delle riserve d’uccelli acquatici e migratori fanno parte del personale cantonale.[^33]
 
-informati sulle riserve di uccelli acquatici e migratori.
-2 Essi provvedono a segnalare in loco le riserve d’uccelli acquatici e migratori.
-3 Alle entrate principali delle riserve come pure, nel caso di biotopi particolarmente
+<sup>3</sup> Sono subordinati al servizio cantonale competente.
 
-degni di protezione all’interno di queste zone, vanno collocati pannelli con indicazioni sulla zona protetta, sullo scopo della protezione e sui principali provvedimenti.
+<sup>4</sup> Sono nominati dal Cantone. L’UFAM dev’essere consultato preventivamente.[^34]
 
-Sezione 3: Danni causati dalla selvaggina
-Art. 8
+<sup>5</sup> Se le riserve di uccelli acquatici e migratori sono in prossimità delle frontiere nazionali, i compiti di polizia della caccia devono essere affidati anche alle guardie di confine.
 
-Prevenzione dei danni causati dalla selvaggina
+###### Art. 12 Compiti
 
-1 I sorveglianti delle riserve di uccelli acquatici e migratori possono, per ordine del
+<sup>1</sup>
 
-servizio cantonale competente, prendere in ogni tempo provvedimenti contro determinati animali selvatici cacciabili che causino danni considerevoli.
-2 Per il resto sono valide le disposizioni cantonali concernenti la prevenzione dei
+Il servizio cantonale competente affida i compiti seguenti ai sorveglianti delle riserve:
 
-danni causati dalla selvaggina.
-Art. 9
+- a. esecuzione dei compiti di polizia della caccia secondo la legge sulla caccia;
+- b. censimento e sorveglianza delle popolazioni d’animali selvatici nella riserva;
+- c. partecipazione alla pianificazione, alla cura e alla manutenzione di particolari biotopi;
+- d. demarcazione e segnaletica in loco delle riserve;
+- e.[^35] informazione, gestione e sorveglianza dei visitatori della riserva;
+- f. partecipazione alla pianificazione di misure di prevenzione contro i danni causati dalla selvaggina, nonché all’esecuzione di questi provvedimenti;
+- f<sup>bis</sup>.[^36] coordinamento e sorveglianza di provvedimenti particolari per la regolazione degli animali appartenenti a specie cacciabili (art. 9);
+- g. organizzazione ed esecuzione della ricerca di animali feriti nella riserva;
+- h. allacciamento di contatti, informazione e collaborazione con i rappresentanti dei Comuni, dell’agricoltura e della selvicoltura, della protezione della natura e del paesaggio, nonché della caccia;
+- i. difesa degli interessi della protezione delle specie all’atto dell’elaborazione dei piani direttori e dei piani d’utilizzazione comunali e regionali, nella misura in cui questi ultimi concernano la riserva;
+- k. presa di contatto con i servizi regionali responsabili delle piazze d’armi e dei poligoni di tiro, nella misura in cui la riserva ne sia coinvolta, e consulenza ai comandanti di truppe in loco;
+- l.[^37] sostegno alle ricerche scientifiche e collaborazione alle medesime, d’intesa con il servizio cantonale competente.
 
-Provvedimenti particolari
+<sup>2</sup> °Il servizio cantonale competente può, di propria iniziativa o su domanda dell’UFAM, affidare altri compiti ai sorveglianti delle riserve. Per la sorveglianza delle riserve può ricorrere ad altri specialisti.[^38]
 
-1 Nelle riserve d’uccelli acquatici e migratori, i Cantoni possono prevedere provve-
+<sup>3</sup> I sorveglianti delle riserve tengono un diario sui lavori eseguiti.
 
-dimenti particolari per la regolazione delle popolazioni animali appartenenti a specie
-cacciabili, qualora ciò sia necessario per la prevenzione di danni intollerabili e non
-comprometta la realizzazione degli scopi della protezione. Questi provvedimenti
-devono essere previamente autorizzati dall’Ufficio federale.20
-16
-17
+<sup>4</sup> Sull’adempimento di questi compiti viene fatto rapporto ogni anno all’UFAM.
 
-18
-19
-20
+###### Art. 13 Formazione
 
-4
+<sup>1</sup> I Cantoni si occupano della formazione di base dei sorveglianti delle riserve.
 
-RS 172.010
-Introdotto dal II 21 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e
-la semplificazione delle procedure d’approvazione dei piani (RU 2000 703). Nuovo testo
-giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
-RS 451
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2525).
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2525).
+<sup>2</sup> L’UFAM organizza corsi di perfezionamento sui problemi particolari relativi alle riserve degli uccelli acquatici e migratori.
 
-Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori. O
+# Sezione 5:[^39] Indennità
 
-922.32
+###### Art. 14 Sorveglianza
 
-2 Il servizio cantonale competente provvede a coordinare siffatti provvedimenti con
+<sup>1</sup>
 
-il servizio della protezione della natura e il servizio forestale.
-3 Per l’esecuzione di questi provvedimenti i Cantoni possono far capo, oltre che ai
+L’ammontare delle indennità globali per la sorveglianza nelle riserve d’uccelli acquatici e migratori è negoziato tra l’UFAM e il Cantone interessato. È stabilito in base:
 
-sorveglianti delle riserve, anche ai guardiani della selvaggina, ai guardiacaccia e ai
-cacciatori autorizzati.
-Art. 10
+- a. all’importanza internazionale o nazionale delle riserve;
+- b. ai costi della formazione di base e dell’equipaggiamento, nonché del rinforzo temporaneo oppure del personale ausiliario per gli addetti alla sorveglianza delle riserve;
+- c. all’infrastruttura necessaria per la sorveglianza e per la segnaletica in loco delle riserve;
+- d. ai piani di utilizzazione allestiti con la partecipazione dell’UFAM e volti a prevenire disturbi rilevanti.
 
-Abbattimenti selettivi
+<sup>2</sup>
 
-1 I sorveglianti delle riserve di uccelli acquatici e migratori sono tenuti ad abbattere
+Il sussidio di base annuo è fissato come segue:
 
-gli animali malati o feriti.
-2 Annunciano immediatamente questi tiri al servizio cantonale competente.
+- a. per tutte le riserve d’importanza internazionale: 28 000 franchi;
+- b. per tutte le riserve d’importanza nazionale: 14 000 franchi.
 
-Sezione 4: Sorveglianti delle riserve
-Art. 11
+###### Art. 15 Danni arrecati dalla selvaggina
 
-Statuto e nomina
+<sup>1</sup>
 
-1 I Cantoni designano uno o più sorveglianti per ogni riserva d’uccelli acquatici e
+Indennità globali sono accordate per coprire i costi:
 
-migratori. Conferiscono loro i diritti di polizia giudiziaria secondo l’articolo 26 della
-legge sulla caccia.
-2 I sorveglianti delle riserve di uccelli acquatici e migratori sono funzionari cantonali.
-3 Sono subordinati al servizio cantonale competente.
-4 Sono nominati dal Cantone. La documentazione in vista delle nomine deve essere
+- a. del risarcimento di danni arrecati dalla selvaggina in una riserva d’uccelli acquatici o all’interno di un perimetro designato secondo l’articolo 2 capoverso 2 nel quale sono indennizzati i danni causati dalla selvaggina;
+- b. della prevenzione di tali danni.
 
-sottoposta per parere all’Ufficio cantonale.
-5 Se le riserve di uccelli acquatici e migratori sono in prossimità delle frontiere
+<sup>2</sup>
 
-nazionali, i compiti di polizia della caccia devono essere affidati anche alle guardie
-di confine.
-Art. 12
+L’ammontare delle indennità è stabilito in base:
 
-Compiti
+- a. all’importanza internazionale o nazionale delle riserve;
+- b. in via eccezionale, all’entità dei danni superiori alla media.
 
-1 Il servizio cantonale competente affida i compiti seguenti ai sorveglianti delle
+<sup>3</sup> L’ammontare delle indennità è negoziato tra l’UFAM e il Cantone interessato.
 
-riserve:
-a.
+<sup>4</sup> Non è versata alcuna indennità o ne viene chiesta la restituzione se non sono stati presi i provvedimenti di cui all’articolo 8 o 9, sebbene siano necessari e opportuni.[^40]
 
-esecuzione dei compiti di polizia della caccia secondo la legge sulla caccia;
+###### Art. 16
 
-b.
-
-censimento e sorveglianza delle popolazioni d’animali selvatici nella riserva;
-
-c.
-
-partecipazione alla pianificazione, alla cura e alla manutenzione di particolari
-biotopi;
-
-d.
-
-demarcazione e segnaletica in loco delle riserve;
-
-e.
-
-informazione e sorveglianza dei visitatori della riserva;
-
-f.
-
-partecipazione alla pianificazione di misure di prevenzione contro i danni
-causati dalla selvaggina, nonché all’esecuzione di questi provvedimenti;
-
-g.
-
-organizzazione ed esecuzione della ricerca di animali feriti nella riserva;
-
-5
-
-922.32
-
-Caccia
-
-h.
-
-allacciamento di contatti, informazione e collaborazione con i rappresentanti
-dei Comuni, dell’agricoltura e della selvicoltura, della protezione della natura
-e del paesaggio, nonché della caccia;
-
-i.
-
-difesa degli interessi della protezione delle specie all’atto dell’elaborazione
-dei piani direttori e dei piani d’utilizzazione comunali e regionali, nella misura in cui questi ultimi concernano la riserva;
-
-k.
-
-presa di contatto con i servizi regionali responsabili delle piazze d’armi e dei
-poligoni di tiro, nella misura in cui la riserva ne sia coinvolta, e consulenza ai
-comandanti di truppe in loco;
-
-l.
-
-sostegno alle ricerche scientifiche e collaborazione alle medesime, d’intesa
-con il servizio cantonale competente e l’Ufficio federale.
-
-2 Il servizio cantonale competente può, di moto proprio o su domanda dell’Ufficio
-
-federale, affidare altri compiti ai sorveglianti delle riserve.
-3 I sorveglianti delle riserve tengono un diario sui lavori eseguiti.
-4 Sull’adempimento di questi compiti viene fatto rapporto ogni anno all’Ufficio fede-
-
-rale.
-Art. 13
-
-Formazione
-
-1 I Cantoni si occupano della formazione di base dei sorveglianti delle riserve.
-2 L’Ufficio federale organizza corsi di perfezionamento sui problemi particolari relativi alle riserve degli uccelli acquatici e migratori.
-
-Sezione 5:21 Indennità
-Art. 14
-
-Sorveglianza
-
-1 L’ammontare delle indennità globali per la sorveglianza nelle riserve d’uccelli
-
-acquatici e migratori è negoziato tra l’Ufficio federale e il Cantone interessato. È
-stabilito in base:
-
-21
-
-6
-
-a.
-
-all’importanza internazionale o nazionale delle riserve;
-
-b.
-
-ai costi della formazione di base e dell’equipaggiamento, nonché del rinforzo
-temporaneo oppure del personale ausiliario per gli addetti alla sorveglianza
-delle riserve;
-
-c.
-
-all’infrastruttura necessaria per la sorveglianza e per la segnaletica in loco
-delle riserve;
-
-d.
-
-ai piani di utilizzazione allestiti con la partecipazione dell’Ufficio federale e
-volti a prevenire disturbi rilevanti.
-
-Nuovo testo giusta il n. I 23 dell’O del 7 nov. 2007 sulla Nuova impostazione della
-perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni,
-in vigore dal 1° gen. 2008 (RU 2007 5823).
-
-Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori. O
-
-922.32
-
-2 Il sussidio di base annuo è fissato come segue:
-
-a.
-
-per tutte le riserve d’importanza internazionale: 28 000 franchi;
-
-b.
-
-per tutte le riserve d’importanza nazionale: 14 000 franchi.
-
-Art. 15
-
-Danni arrecati dalla selvaggina
-
-1 Indennità globali sono accordate per coprire i costi:
-
-a.
-
-del risarcimento di danni arrecati dalla selvaggina in una riserva d’uccelli
-acquatici o all’interno di un perimetro designato secondo l’articolo 2 capoverso 2 nel quale sono indennizzati i danni causati dalla selvaggina;
-
-b.
-
-della prevenzione di tali danni.
-
-2 L’ammontare delle indennità è stabilito in base:
-
-a.
-
-all’importanza internazionale o nazionale delle riserve;
-
-b.
-
-in via eccezionale, all’entità dei danni superiori alla media.
-
-3 L’ammontare delle indennità è negoziato tra l’Ufficio federale e il Cantone interes-
-
-sato.
-4 Non è versata alcuna indennità se non sono stati presi provvedimenti conforme-
-
-mente all’articolo 8 o 10.
-Art. 16
 Abrogato
-Art. 16a
 
-Competenza e procedura
+###### Art. 16a Competenza e procedura
 
-1 L’Ufficio federale stipula gli accordi programmatici con l’autorità cantonale com-
+<sup>1</sup> L’UFAM stipula gli accordi programmatici con l’autorità cantonale competente.
 
-petente.
-2 L’Ufficio federale emana direttive relative alla procedura in materia di accordi
+<sup>2</sup> L’UFAM emana direttive relative alla procedura in materia di accordi programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto dell’accordo programmatico.
 
-programmatici, nonché alle informazioni e ai documenti riguardanti l’oggetto
-dell’accordo programmatico.
-3 Per
+<sup>3</sup> Per il pagamento del sussidio, la rendicontazione e il controllo, nonché per l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio 1991[^41] sulla protezione della natura e del paesaggio.
 
-il pagamento del sussidio, la rendicontazione e il controllo, nonché per
-l’adempimento parziale dell’obbligo di rendicontazione e di fornitura delle prestazioni si applicano per analogia gli articoli 10–11 dell’ordinanza del 16 gennaio
-199122 sulla protezione della natura e del paesaggio.
+# Sezione 6: Entrata in vigore
 
-Sezione 6: Entrata in vigore
-Art. 17
+###### Art. 17
+
 La presente ordinanza entra in vigore il 1° febbraio 1991.
-22
 
-RS 451.1
+Allegato 1
 
-7
-
-922.32
-
-Caccia
-
-Allegato 123
 (art. 2 cpv. 1)
 
-Riserve d’importanza internazionale
-N.
+# Riserve d’importanza internazionale
 
-Località
+| N. | Località | Cantone(i) | Iscrizione | Revisione(i) |
+|---|---|---|---|---|
+| 1 | Ermatingerbecken | TG | 1991 |  |
+| 2 | Stein am Rhein | SH, TG | 1991 | 2001/2009 |
+| 3 | Klingnauerstausee | AG | 1991 | 2009 |
+| 4 | Fanel – Chablais de Cudrefin, Pointe de Marin | BE, FR, <br>VD, NE | 1991 | 2001/2009/2015 |
+| 5 | Chevroux jusqu’à Portalban | FR, VD | 1991 | 2001/2015 |
+| 6 | Yvonand jusqu’à Cheyres | FR, VD | 1991 | 2001/2015 |
+| 7 | Grandson jusqu’à Champ-Pittet | VD | 1991 | 2001/2015 |
+| 8 | Les Grangettes | VD, VS | 1991 | 2001/2009 |
+| 9 | Rade et Rhône genevois | GE | 1991 | 2001/2009 |
+| 11 | Rive droite du Petit-Lac | GE, VD | 2001 | 2015 |
 
-Cantone(i)
+# Riserve d’importanza nazionale
 
-Iscrizione
+| N. | Località | Cantone(i) | Iscrizione | Revisione(i) |
+|---|---|---|---|---|
+| 101 | Col de Bretolet | VS | 1991 | 2001 |
+| 102 | Witi | BE, SO | 1992 | 2001 |
+| 103 | Alter Rhein: Thal | SG | 2001 | 2015 |
+| 104 | Rorschacher Bucht/Arbon | SG | 2001 |  |
+| 105 | Zürich – Obersee: Guntliweid bis <br>Bätzimatt | SZ | 2001 |  |
+| 106 | Reuss: Bremgarten – Zufikon bis <br>Brücke Rottenschwil | AG | 2001 | 2009 |
+| 108 | Kanderdelta bis Hilterfingen | BE | 2001 |  |
+| 109 | Wohlensee <br>(Halenbrücke bis Wohleibrücke) | BE | 2001 |  |
+| 110 | Stausee Niederried | BE | 2001 |  |
+| 111 | Hagneckdelta und St. Petersinsel | BE | 2001 | 2009 |
+| 112 | Häftli bei Büren | BE | 2001 |  |
+| 113 | Aare bei Solothurn und Naturschutzreservat Aare Flumenthal | SO | 2001 |  |
+| 114 | Plaine de l’Orbe – Chavornay | VD | 2001 | 2015 |
+| 115 | Salavaux | VD | 2001 |  |
+| 117 | Pointe de Promenthoux | VD | 2001 | 2009 |
+| 118 | Rive gauche du Petit-Lac | GE | 2001 | 2015 |
+| 119 | Bolle di Magadino | TI | 2001 | 2015 |
+| 120 | Pfäffikersee | ZH | 2009 | 2015 |
+| 121 | Greifensee | ZH | 2009 | 2015 |
+| 122 | Neeracher Ried | ZH | 2009 | 2015 |
+| 123 | Wauwilermoos | LU | 2009 |  |
+| 124 | Lac de Pérolles | FR | 2009 | 2015 |
+| 125 | Lac de la Gruyère à Broc | FR | 2009 |  |
+| 126 | Chablais (Lac de Morat) | FR | 2009 |  |
+| 127 | Benkner-, Burger- und Kaltbrunner-Riet | SG | 2009 | 2015 |
 
-Revisione(i)
+Allegato 2
 
-1
-2
-3
-4
-
-Ermatingerbecken
-Stein am Rhein
-Klingnauerstausee
-Fanel–Chablais de Cudrefin, Pointe
-de Marin
-Chevroux jusqu’à Portalban
-Yvonand jusqu’à Cheyres
-Grandson jusqu’à Champ-Pittet
-Les Grangettes
-Rade et Rhône genevois
-Versoix jusqu’à Genève
-
-TG
-SH, TG
-AG
-BE, FR,
-VD, NE
-FR, VD
-FR, VD
-VD
-VD, VS
-GE
-GE
-
-1991
-1991
-1991
-1991
-
-2001/2009
-2009
-2001/2009
-
-1991
-1991
-1991
-1991
-1991
-2001
-
-2001
-2001
-2001
-2001/2009
-2001/2009
-
-5
-6
-7
-8
-9
-11
-
-Riserve d’importanza nazionale
-N.
-
-Località
-
-Cantone(i)
-
-Iscrizione
-
-Revisione(i)
-
-101
-102
-103
-104
-105
-
-Col de Bretolet
-Witi
-Alter Rhein: Rheineck
-Rorschacher Bucht/Arbon
-Zürich-Obersee: Guntliweid bis
-Bätzimatt
-Reuss: Bremgarten–Zufikon bis
-Brücke Rottenschwil
-Kanderdelta bis Hilterfingen
-Wohlensee
-(Halenbrücke bis Wohleibrücke)
-Stausee Niederried
-Hagneckdelta und St. Petersinsel
-Häftli bei Büren
-Aare bei Solothurn und Naturschutzreservat Aare Flumenthal
-Plaine de l’Orbe: Chavornay jusqu’à
-Bochuz
-Salavaux
-Mies/Versoix
-
-VS
-BE, SO
-SG
-SG
-SZ
-
-1991
-1992
-2001
-2001
-2001
-
-2001
-2001
-
-AG
-
-2001
-
-2009
-
-BE
-BE
-
-2001
-2001
-
-BE
-BE
-BE
-SO
-
-2001
-2001
-2001
-2001
-
-VD
-
-2001
-
-VD
-VD, GE
-
-2001
-2001
-
-106
-108
-109
-110
-111
-112
-113
-114
-115
-116
-23
-
-8
-
-2009
-
-Nuovo testo giusta il n. II cpv. 1 dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009
-(RU 2009 2525).
-
-Riserve d’importanza internazionale e nazionale d’uccelli acquatici e migratori. O
-
-922.32
-
-N.
-
-Località
-
-Cantone(i)
-
-Iscrizione
-
-Revisione(i)
-
-117
-118
-119
-120
-121
-122
-123
-124
-125
-126
-127
-
-Pointe de Promenthoux
-Port Noir jusqu’à Hermance
-Bolle di Magadino
-Pfäffikersee
-Greifensee
-Neeracher Ried
-Wauwilermoos
-Lac de Pérolles
-Lac de la Gruyère à Broc
-Chablais (Lac de Morat)
-Kaltbrunner Riet
-
-VD
-GE
-TI
-ZH
-ZH
-ZH
-LU
-FR
-FR
-FR
-SG
-
-2001
-2001
-2001
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-
-2009
-
-9
-
-922.32
-
-Caccia
-
-Allegato 224
-
-24
-
-10
-
-Abrogato dal n. II cpv. 2 dell’O del 13 mag. 2009, con effetto dal 1° lug. 2009
-(RU 2009 2525).
+[^1]: RS 922.0
+[^2]: RS 451
+[^3]: RS 0.451.45
+[^4]: Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^5]: www.bafu.admin.ch > Pagina iniziale > Temi > Tema Biodiversità > Informazioni per gli specialisti > Misure > Infrastruttura ecologica > Riserve di uccelli acquatici e migratori
+[^6]: RS 170.512
+[^7]: Nuovo testo giusta il n. I e III dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^8]: Nuovo testo giusta il n. II dell’O del 18 feb. 2004, in vigore dal 1° mar. 2004 (RU 2004 1265).
+[^9]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^10]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^11]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^12]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^13]: Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^14]: Nuova esp. giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209. Di detta mod. é tenuto conto in tutto il presente testo
+[^15]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^16]: RS 748.132.3
+[^17]: Introdotta dal n. 7 dell’all. all’O del 14 mag. 204 sugli atterraggi esterni (RU 2014 1339). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^18]: Introdotta dal n. I dell’O del 13 mag. 2009 (RU 2009 2525). Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^19]: Introdotta dal n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^20]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^21]: RS 172.010
+[^22]: Introdotto dal II 21 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703). Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^23]: RS 451
+[^24]: Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° lug. 2009 (RU 2009 2525).
+[^25]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209(.
+[^26]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^27]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209)-
+[^28]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^29]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^30]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^31]: RS 922.01
+[^32]: Introdotto dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^33]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^34]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^35]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^36]: Introdotta dal n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209
+[^37]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^38]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^39]: Nuovo testo giusta il n. I 23 dell’O del 7 nov. 2007 sulla Nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, in vigore dal 1° gen. 2008 (RU 2007 5823).
+[^40]: Nuovo testo giusta il n. I dell’O del 1° lug. 2015, in vigore dal 15 lug. 2015 (RU 2015 2209).
+[^41]: RS 451.1
