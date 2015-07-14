@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2015-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20150301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20150301-fr-pdf-a.pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20150715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20150715-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et oiseaux sauvages
 922.01
 
 (Ordonnance sur la chasse, OChP)
-du 29 février 1988 (Etat le 1er mars 2015)
+du 29 février 1988 (Etat le 15 juillet 2015)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 1986 sur la chasse et la protection des mammifères et
@@ -272,19 +272,16 @@ mettent en péril la diversité des espèces;
 
 c.14 causent d’importants dommages aux forêts, aux cultures ou aux animaux de
 rente;
-d.
-
-constituent une menace considérable pour l’être humain;
-
+d.15 représentent un grave danger pour l’homme;
 e.
 
 répandent des épizooties;
 
-f.15 constituent une grave menace pour les zones habitées ou les bâtiments et
+f.16 constituent une grave menace pour les zones habitées ou les bâtiments et
 installations d’intérêt public;
-g.16 causent des pertes sévères dans l’utilisation des régales cantonales de la
+g.17 causent des pertes sévères dans l’utilisation des régales cantonales de la
 chasse.
-2 Dans leur proposition, les cantons indiquent à l’OFEV:17
+2 Dans leur proposition, les cantons indiquent à l’OFEV:18
 
 a.
 
@@ -308,12 +305,11 @@ le genre d’intervention prévue et son impact sur les populations;
 
 f.
 
-l’état de régénération des peuplements forestiers.18
+l’état de régénération des peuplements forestiers.19
 
-3 Ils communiquent chaque année à l’OFEV19 le lieu, le moment et le résultat des
+3 Ils communiquent chaque année à l’OFEV20 le lieu, le moment et le résultat des
 
 interventions.
-
 13
 14
 15
@@ -321,6 +317,7 @@ interventions.
 17
 18
 19
+20
 
 4
 
@@ -328,11 +325,13 @@ Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15
 (RO 2012 3683).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015
+(RO 2015 2207).
 Introduite par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 Introduite par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avril 2001
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
 (RO 2001 1005).
 Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
@@ -346,8 +345,30 @@ O sur la chasse
 
 4 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
-communication20 (Département) détermine dans une ordonnance le mode de régulation des populations de bouquetins. Il prend au préalable l’avis des cantons.
-Art. 4bis 21
+communication21 (Département) détermine dans une ordonnance le mode de régulation des populations de bouquetins. Il prend au préalable l’avis des cantons.
+Art. 4bis 22
+
+Régulation du loup
+
+1 Un tir de régulation au sens de l’art. 4, al. 1, est admissible uniquement si les loups
+
+font partie d’une meute qui s’est reproduite avec succès durant l’année où a lieu la
+régulation. Le nombre d’individus abattus ne doit pas dépasser la moitié des jeunes
+animaux nés l’année en question. Les géniteurs doivent être épargnés.
+2 Une régulation lorsque les loups causent d’importants dommages aux animaux de
+
+rente est admissible si au moins quinze animaux de rente ont été tués en quatre mois
+sur le territoire d’une meute de loups qui s’est reproduite avec succès. Pour l’évaluation des dommages, l’art. 9bis, al. 3 et 4, s’applique par analogie.
+3 Une régulation lorsque les loups représentent un grave danger pour l’homme est
+
+admissible si, de leur propre initiative, des loups vivant en meute s’approchent
+régulièrement de zones habitées ou y pénètrent en se montrant trop peu farouches ou
+agressifs envers l’homme.
+4 Les autorisations de tir sont restreintes au territoire de la meute concernée. Elles
+sont accordées au plus tard le 31 décembre de l’année en question pour une durée
+limitée au 31 mars de l’année suivante.
+
+Art. 4ter 23
 
 Zones de tranquillité pour la faune sauvage
 
@@ -369,6 +390,24 @@ zones au public.
 
 sauvage ainsi que les itinéraires autorisés sur les cartes nationales avec activités
 sportives de neige.
+
+21
+22
+23
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015
+(RO 2015 2207).
+Anciennement art. 4bis. Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le
+15 juil. 2012 (RO 2012 3683).
+
+5
+
+922.01
+
+Chasse
+
 Art. 5
 
 Naturalisation d’animaux protégés
@@ -382,10 +421,6 @@ son canton.
 3 Celui qui souhaite naturaliser un animal des espèces suivantes doit le déclarer à
 
 l’administration de la chasse du canton de provenance de l’animal en question:
-
-20
-21
-
 a.
 
 tous les mammifères protégés;
@@ -416,17 +451,6 @@ g.
 
 le râle des genêts, le courlis cendré, la bécassine des marais;
 
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
-(RO 2012 3683).
-
-5
-
-922.01
-
-Chasse
-
 h.
 
 les rapaces nocturnes;
@@ -447,7 +471,7 @@ dans l’atelier de naturalisation.
 
 les concernant sont interdits. Les cantons peuvent prévoir des exceptions pour
 d’anciens produits de naturalisation qui ont été restaurés.
-Art. 622
+Art. 624
 
 Détention d’animaux protégés et soins à leur prodiguer
 
@@ -461,10 +485,22 @@ matière de chasse et de conservation des espèces.
 sont destinés à des animaux qui en ont un besoin avéré et prodigués dans
 l’installation adéquate, par une personne qui en a les compétences. Sa durée est
 limitée.
+
+24
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4315).
+
+922.01
+
+O sur la chasse
+
 3 L’OFEV édicte au besoin des directives sur les soins à prodiguer aux animaux
 
 protégés, après avoir consulté l’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV).
-Art. 6bis 23
+Art. 6bis 25
 
 Détention de rapaces pour la fauconnerie
 
@@ -486,12 +522,6 @@ de voler librement conformément à leur besoin naturel.
 2 Si les rapaces sont détenus pour la fauconnerie, les modes de détention suivants
 
 sont admis:
-
-22
-23
-
-6
-
 a.
 
 dans une chambre de mue pendant la mue et la reproduction;
@@ -504,14 +534,6 @@ c.
 
 à la longe sur un perchoir pendant une courte période, lorsqu’il s’agit de
 transport, d’éducation des jeunes oiseaux, d’entraînement à voler et d’exercice de la chasse.
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4315).
-Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4315).
-
-922.01
-
-O sur la chasse
 
 3 La durée de la détention à la longe doit être documentée.
 4 L’OFEV édicte une directive sur la détention des rapaces, après avoir consulté
@@ -527,9 +549,9 @@ gées. Font exception les animaux qui sont nés en captivité et pour lesquels i
 une attestation d’élevage, ou qui portent une marque distinctive correspondante, ainsi
 que les bouquetins qui ont été capturés en vertu de l’art. 4, al. 4.
 Les dispositions de l’ordonnance du 4 septembre 2013 sur la circulation des espèces
-de faune et de flore protégées24 relatives à l’importation, au transit et à l’exportation
-demeurent réservées.25
-Art. 826
+de faune et de flore protégées26 relatives à l’importation, au transit et à l’exportation
+demeurent réservées.27
+Art. 828
 
 Lâcher d’animaux indigènes
 
@@ -537,6 +559,25 @@ Lâcher d’animaux indigènes
 
 d’animaux qui faisaient autrefois partie de l’ensemble des espèces indigènes mais
 qu’on ne rencontre plus en Suisse. Pour ce faire, il faut que soit prouvé:
+25
+26
+27
+28
+
+Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4315).
+RS 453.0
+Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 4 sept. 2013 sur la circulation des
+espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
+(RO 2012 3683).
+
+7
+
+922.01
+
+Chasse
+
 a.
 
 qu’il existe des biotopes spécifiques à l’espèce qui soient de dimension suffisante;
@@ -553,10 +594,10 @@ que le lâcher d’animaux ne portera pas préjudice à la sauvegarde de la dive
 
 tenant à des espèces protégées qu’on rencontre déjà en Suisse et qui sont menacées
 d’extinction. L’autorisation n’est accordée que si les conditions de l’al. 1 sont
-remplies.27
+remplies.29
 3 Les animaux lâchés doivent être marqués et annoncés (art. 13, al. 4).
 
-Art. 8bis 28
+Art. 8bis 30
 
 Gestion des animaux non indigènes
 
@@ -565,27 +606,6 @@ Gestion des animaux non indigènes
 
 sont soumises à autorisation. Une autorisation d’importer est accordée si le requérant
 prouve que les animaux et leurs descendants ne peuvent retourner à l’état sauvage.
-24
-25
-26
-27
-28
-
-RS 453.0
-Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 4 sept. 2013 sur la circulation des
-espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
-(RO 2012 3683).
-Erratum du 15 oct. 2013 (RO 2013 3325).
-Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
-(RO 2012 3683).
-
-7
-
-922.01
-
-Chasse
-
 3 L’importation et la détention d’espèces animales non indigènes selon l’annexe 2
 
 sont interdites. Des dérogations peuvent être accordées pour des élevages existants
@@ -596,7 +616,7 @@ que les animaux et leurs descendants ne peuvent retourner à l’état sauvage. 
 a.
 
 pour l’autorisation d’importer: l’Office fédéral de la sécurité alimentaire et
-des affaires vétérinaires29 avec l’accord préalable de l’OFEV;
+des affaires vétérinaires31 avec l’accord préalable de l’OFEV;
 
 b.
 
@@ -607,6 +627,22 @@ l’autorisation de détenir: les autorités cantonales.
 retournés à l’état sauvage et à éviter leur multiplication; dans la mesure du possible,
 ils les retirent s’ils menacent la diversité des espèces indigènes. Ils en informent
 l’OFEV, qui coordonne les mesures si nécessaire.
+
+29
+30
+31
+
+8
+
+Erratum du 15 oct. 2013 (RO 2013 3325).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
+(RO 2012 3683).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
+922.01
+
+O sur la chasse
 
 Chapitre 3
 
@@ -619,11 +655,49 @@ appartenant à des espèces protégées
 
 1 Des mesures individuelles peuvent être prises pour lutter contre les animaux appar-
 
-tenant aux espèces suivantes: l’étourneau et le merle noir.30
+tenant aux espèces suivantes: l’étourneau et le merle noir.32
 2 Les cantons désignent les moyens et engins autorisés et déterminent qui peut pren-
 
 dre des mesures individuelles de protection, dans quelle région et à quel moment.
-Art. 1031
+Art. 9bis 33
+
+Mesures contre des loups isolés
+
+1 Les cantons peuvent accorder une autorisation de tir pour des loups isolés causant
+
+d’importants dommages aux animaux de rente.
+2 Un loup isolé cause d’importants dommages aux animaux de rente lorsque, sur son
+
+territoire, il tue:
+a.
+
+au moins 35 animaux de rente en quatre mois;
+
+b.
+
+au moins 25 animaux de rente en un mois; ou
+
+c.
+
+au moins 15 animaux de rente, alors que des congénères ont déjà causé des
+dommages l’année précédente.
+
+3 L’évaluation des dommages au sens de l’al. 2 ne tient pas compte des animaux de
+
+rente tués dans une région où aucune mesure de protection raisonnable n’a été prise
+bien que des loups y aient déjà causé des dommages.
+4 En cas de dommages à des bovins ou à des équidés, le nombre minimal d’animaux
+
+de rente tués au sens de l’al. 2 peut être ramené à un chiffre approprié.
+5 Les dommages survenant sur le territoire de deux cantons ou plus sont évalués par
+
+les cantons concernés de manière coordonnée.
+6 L’autorisation de tir doit servir à empêcher que les animaux de rente ne subissent
+
+d’autres dommages. D’une durée limitée à 60 jours, elle est restreinte à un périmètre
+de tir approprié. Celui-ci correspond au périmètre de l’alpage, si aucune mesure de
+protection raisonnable ne peut y être prise.
+Art. 1034
 
 Indemnisation et prévention des dégâts
 
@@ -632,47 +706,41 @@ Indemnisation et prévention des dégâts
 sés par la faune sauvage:
 a.
 
+32
+33
+34
+
 80 % des coûts des dégâts causés par des lynx, des ours, des loups et des
 chacals dorés;
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
+(RO 2012 3683).
+Introduit par le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015
+(RO 2015 2207).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avr. 2001
+(RO 2001 1005).
 
+9
+
+922.01
 b.
 
-50 % des coûts des dégâts causés par des castors, des loutres et des aigles.32
+Chasse
+
+50 % des coûts des dégâts causés par des castors, des loutres et des aigles.35
 
 2 Les cantons déterminent le montant du dégât et ses causes.
 3 La Confédération ne verse l’indemnité que si le canton prend à sa charge les frais
 
 restants.
-
-29
-30
-31
-32
-
-8
-
-La désignation de l’unité administrative a été adaptée au 1er janv. 2014 en application de
-l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
-(RO 2012 3683).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avril 2001
-(RO 2001 1005).
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4315).
-
-922.01
-
-O sur la chasse
-
 4 La Confédération encourage des mesures prises pour prévenir les dégâts causés par
 
-des lynx, des ours, des loups et des chacals dorés.33
+des lynx, des ours, des loups et des chacals dorés.36
 5 L’OFEV peut ordonner des mesures contre les castors, les loutres et les aigles si ces
 
-animaux causent des dommages importants.34
-6 …35
+animaux causent des dommages importants.37
+6 …38
 
-Art. 10bis 36
+Art. 10bis 39
 
 Plans applicables à certaines espèces animales
 
@@ -698,11 +766,12 @@ e.
 
 l’indemnisation pour les mesures de prévention et les dégâts;
 
-f.
+f.40
 
-l’effarouchement, la capture ou le tir, notamment selon l’importance des risques et des dégâts, le périmètre de l’intervention, ainsi que la consultation
-préalable de l’OFEV en cas de mesures contre des ours, des loups ou des
-lynx;
+l’effarouchement, la capture ou, pour autant qu’il ne soit pas déjà régi par les
+art. 4bis et 9bis, le tir, notamment selon l’importance des risques et des dégâts,
+le périmètre de l’intervention, ainsi que la consultation préalable de l’OFEV
+en cas de mesures contre des ours ou des lynx;
 
 g.
 
@@ -713,13 +782,41 @@ h.
 l’harmonisation des mesures prises en application de la présente ordonnance
 avec les mesures prises dans d’autres domaines environnementaux.
 
-Art. 10ter 37
+Art. 10ter 41
 
 Prévention des dégâts causés par les grands prédateurs
 
 1 Pour prévenir les dégâts aux animaux de rente causés par les grands prédateurs,
 
 l’OFEV encourage:
+35
+36
+37
+38
+39
+40
+41
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4315).
+Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4315).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2003, en vigueur depuis le 1er fév. 2003
+(RO 2003 269).
+Abrogé par le ch. I de de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
+(RO 2012 3683).
+Nouvelle teneur selon le ch. I de l’O du 1er juil. 2015, en vigueur depuis le 15 juil. 2015
+(RO 2015 2207).
+Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4315).
+
+O sur la chasse
+
+922.01
+
 a.
 
 l’élevage, l’éducation, la détention et l’emploi de chiens de protection des
@@ -734,29 +831,6 @@ la protection des ruches par des clôtures électriques.
 peut
 encourager d’autres mesures des cantons visant à protéger les troupeaux et les
 ruches.
-
-33
-34
-35
-36
-37
-
-Nouvelle teneur selon le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4315).
-Nouvelle teneur selon le ch. I de l’O du 15 janv. 2003, en vigueur depuis le 1er fév. 2003
-(RO 2003 269).
-Abrogé par le ch. I de de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
-Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
-(RO 2012 3683).
-Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4315).
-
-9
-
-922.01
-
-Chasse
-
 3 Il soutient et coordonne la planification territoriale par les cantons des mesures
 
 visant à protéger les troupeaux et les ruches. Il édicte une directive sur ce point.
@@ -768,7 +842,7 @@ tion agricole.
 conseillent les autorités et les milieux concernés sur la protection des troupeaux et
 des ruches. Il peut demander à ces organisations de contribuer à la coordination
 intercantonale des mesures.
-Art. 10quater 38 Chiens de protection des troupeaux
+Art. 10quater 42 Chiens de protection des troupeaux
 1 L’emploi des chiens de protection des troupeaux a pour objectif la surveillance
 
 quasi autonome des animaux de rente et la défense contre les animaux intrus.
@@ -786,17 +860,32 @@ des troupeaux;
 c.
 
 sont principalement employés pour la garde des animaux de rente dont la détention et l’estivage sont encouragés selon l’ordonnance du 23 octobre 2013
-sur les paiements directs39; et
+sur les paiements directs43; et
 
 d.
 
 sont annoncés comme chiens de protection des troupeaux conformément à
-l’art. 16, al. 3bis, let. b, de l’ordonnance du 27 juin 1995 sur les épizooties40.
+l’art. 16, al. 3bis, let. b, de l’ordonnance du 27 juin 1995 sur les épizooties44.
 
 3 Il édicte, après avoir consulté l’OSAV, des directives sur l’aptitude, l’élevage,
 
 l’éducation, la détention, l’emploi et la déclaration des chiens de protection des
 troupeaux subventionnés.
+
+42
+43
+44
+
+Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
+(RO 2013 4315).
+RS 910.13
+RS 916.401
+
+11
+
+922.01
+
+Chasse
 
 Chapitre 4
 
@@ -815,22 +904,6 @@ public. Cette aide peut être liée à des conditions.
 matière de biologie de la faune sauvage et d’ornithologie, orientée vers la pratique,
 en particulier les recherches sur la protection des espèces, les atteintes portées aux
 biotopes, les dégâts dus au gibier et les maladies des animaux sauvages.
-
-38
-39
-40
-
-10
-
-Introduit par le ch. I de l’O du 6 nov. 2013, en vigueur depuis le 1er janv. 2014
-(RO 2013 4315).
-RS 910.13
-RS 916.401
-
-922.01
-
-O sur la chasse
-
 3 Pour le soutien de recherches scientifiques, l’OFEV peut, avec l’accord des autori-
 
 tés cantonales de la chasse, faire appel à des organes de surveillance de la chasse ou
@@ -869,11 +942,11 @@ Art. 14
 Le montant minimal de la couverture de l’assurance responsabilité civile est de
 2 millions de francs.
 
-11
+12
 
 922.01
 
-Chasse
+O sur la chasse
 
 Chapitre 6
 
@@ -881,21 +954,21 @@ Exécution
 
 Art. 15
 
-Exécution de la loi sur la chasse41 par les cantons
+Exécution de la loi sur la chasse45 par les cantons
 
 1 Les cantons édictent des dispositions d’exécution dans un délai de cinq ans à dater
 
 de l’entrée en vigueur de la loi sur la chasse.
 2 Ils tiennent compte, dans leurs plans directeurs et leurs plans d’affectation, des
 
-besoins de la protection des espèces et des biotopes.42
-Art. 15a43
+besoins de la protection des espèces et des biotopes.46
+Art. 15a47
 
 Exécution de la loi sur la chasse par la Confédération
 
 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent
 les cantons avant de rendre leur décision. La collaboration de l’OFEV est régie par
-les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration44.
+les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration48.
 Art. 16
 
 Statistique fédérale de la chasse
@@ -919,14 +992,12 @@ L’OFEV remet chaque année aux cantons une liste des personnes auxquelles
 l’autorisation de chasser a été retirée en vertu de l’art. 20, al. 1, de la loi sur la
 chasse.
 
-41
-42
+45
+46
 
-43
+47
 
-44
-
-12
+48
 
 Nouvelle expression selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le
 15 juil. 2012 (RO 2012 3683). Il est tenu compte de cette mod. dans tout le texte.
@@ -938,22 +1009,23 @@ simplification des procédures de décision, en vigueur depuis le 1er mars 2000
 (RO 2000 703).
 RS 172.010
 
+13
+
 922.01
-
-O sur la chasse
-
 Art. 18
+
+Chasse
 
 OFEV
 
 1 La surveillance de l’exécution de la loi sur la chasse incombe à l’OFEV.
-2 Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.45
+2 Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.49
 3 Il prescrit les modèles de géodonnées et les modèles de représentation minimaux
 
 pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné
 comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21
-mai 2008 sur la géoinformation46.47
-Art. 18bis 48
+mai 2008 sur la géoinformation50.51
+Art. 18bis 52
 
 Modification des listes aux annexes 1 et 2
 
@@ -969,27 +1041,29 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance d’exécution de la loi fédérale du 7 juin 197149 sur la chasse et la protection des oiseaux est abrogée.
+L’ordonnance d’exécution de la loi fédérale du 7 juin 197153 sur la chasse et la protection des oiseaux est abrogée.
 Art. 20
 
 Modification du droit en vigueur
 
-…50
-Art. 2151
+…54
+Art. 2155
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1988.
 
-45
-
-46
-47
-48
 49
+
 50
 51
+52
+53
+54
+55
+
+14
 
 Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
 de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
@@ -1003,13 +1077,11 @@ Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2
 Les mod. peuvent être consultées au RO 1988 517.
 Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
 
-13
-
 922.01
 
-Chasse
+O sur la chasse
 
-Annexe 152
+Annexe 156
 (art. 8bis, al. 2)
 
 Liste des espèces animales non indigènes dont l’importation et la
@@ -1064,21 +1136,21 @@ Perruche à collier
 Hybrides d’animaux sauvages et domestiques
 assimilés à des animaux sauvages selon l’art. 86
 de l’ordonnance du 23 avril 2008 sur la protection
-des animaux53.
+des animaux57.
 
-52
-53
-
-14
+56
+57
 
 Introduite par l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
 RS 455.1
 
+15
+
 922.01
 
-O sur la chasse
+Chasse
 
-Annexe 254
+Annexe 258
 (art. 8bis, al. 2)
 
 Liste des espèces animales non indigènes dont l’importation et la
@@ -1094,14 +1166,8 @@ Ecureuil gris
 Erismature rousse
 Rapaces hybrides
 
-54
-
-Introduite par l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
-
-15
-
-922.01
+58
 
 16
 
-Chasse
+Introduite par l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
