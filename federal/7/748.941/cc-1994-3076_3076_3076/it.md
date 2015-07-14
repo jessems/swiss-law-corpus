@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076"
 title: "Ordinanza del DATEC del 24 novembre 1994 sulle categorie speciali di aeromobili (OACS)"
 short: "OACS"
 lang: "it"
-version: "2015-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20150615/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20150615-it-pdf-a.pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3076_3076_3076/20150715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3076_3076_3076-20150715-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle categorie speciali di aeromobili
 748.941
 
 (OACS)1
-del 24 novembre 1994 (Stato 15 giugno 2015)
+del 24 novembre 1994 (Stato 15 luglio 2015)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC)2,
@@ -31,17 +31,9 @@ sul trasporto aereo,7
 ordina:
 
 Sezione 1: Campo d’applicazione
-Art. 1
-La presente ordinanza si applica agli alianti da pendio, ai cervi volanti, ai paracadute
-ascensionali, ai palloni frenati, ai paracadute e agli aeromobili senza occupanti.
-
-Sezione 2: Disposizioni comuni
-Art. 2
-
-Registro aeronautico e navigabilità
-
-1 Gli aeromobili di cui all’articolo 1 non sono iscritti nel registro aeronautico.
-2 La navigabilità di tali aeromobili non è oggetto di esame.
+Art. 18
+La presente ordinanza si applica agli alianti da pendio senza propulsione o a propulsione elettrica, ai cervi volanti, ai paracadute ascensionali, ai palloni frenati, ai
+paracadute e agli aeromobili senza occupanti.
 
 RU 1994 3076
 1
@@ -63,6 +55,9 @@ RS 0.748.127.192.68
 7
 Nuovo testo giusta l’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di
 circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+8
+Nuovo testo giusta il n. I dell’O del DATEC del 24 giu. 2015, in vigore dal 15 lug. 2015
+(RU 2015 2193).
 
 1
 
@@ -70,15 +65,22 @@ circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
 
 Aviazione
 
+Sezione 2: Disposizioni comuni
+Art. 2
+
+Registro aeronautico e navigabilità
+
+1 Gli aeromobili di cui all’articolo 1 non sono iscritti nel registro aeronautico.
+2 La navigabilità di tali aeromobili non è oggetto di esame.
 3 Non vengono rilasciati certificati relativi al rumore.
 
 Art. 3
 
 Luogo di decollo e d’atterraggio
 
-1 Gli aeromobili di cui all’articolo 1 non sono obbligati a decollare o atterrare su un
+1 Per gli aeromobili di cui all’articolo 1, ad eccezione degli alianti da pendio a pro-
 
-aerodromo.
+pulsione elettrica, non vi è alcun obbligo di decollare o atterrare su un aerodromo.9
 2 È fatto salvo in tutti i casi il diritto dei possessori di fondi di difendersi dalle tur-
 
 bative del possesso e di farsi risarcire i danni.
@@ -87,65 +89,77 @@ Art. 4
 Manifestazioni aeronautiche pubbliche
 
 Le manifestazioni aeronautiche pubbliche cui partecipano esclusivamente gli aeromobili di cui all’articolo 1 non necessitano dell’autorizzazione dell’Ufficio federale
-dell’aviazione (qui di seguito: UFAC8).
+dell’aviazione (qui di seguito: UFAC10).
 Art. 5
 
 Voli commerciali
 
 I voli commerciali con aeromobili menzionati all’articolo 1 non necessitano dell’autorizzazione dell’UFAC.
-Art. 5a9
+Art. 5a11
 
 Rinvio alle norme SERA
 
 Alle disposizioni dell’allegato al regolamento di esecuzione (UE) n. 923/2012 si farà
-riferimento con la sigla «SERA»10 e il numero corrispondente.
+riferimento con la sigla «SERA»12 e il numero corrispondente.
 
 Sezione 3: Alianti da pendio
-Art. 6
+Art. 613
 
 Definizione
 
-Sono considerati alianti da pendio tutti gli apparecchi volanti che si prestano al
-decollo a piedi, segnatamente i deltaplani e i parapendio, se, immediatamente dopo il
-decollo, sono utilizzati per l’esecuzione di voli a vela o planati.
+Sono considerati alianti da pendio:
+
+9
+10
+11
+12
+13
+
+2
+
+Nuovo testo giusta il n. I dell’O del DATEC del 24 giu. 2015, in vigore dal 15 lug. 2015
+(RU 2015 2193).
+Nuova espr. giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
+(RU 2009 5399). Di detta mod. é tenuto conto in tutto il presente testo.
+Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+SERA = Standardised European Rules of the Air (norme europee standardizzate sullo
+spazio aereo).
+Nuovo testo giusta il n. I dell’O del DATEC del 24 giu. 2015, in vigore dal 15 lug. 2015
+(RU 2015 2193).
+
+Categorie speciali di aeromobili. O del DATEC
+
+748.941
+
+a.
+
+tutti gli apparecchi volanti che si prestano al decollo a piedi, segnatamente i
+deltaplani e i parapendio, se, immediatamente dopo il decollo, sono utilizzati
+per l'esecuzione di voli a vela o planati;
+
+b.
+
+tutti i deltaplani e i parapendio a propulsione elettrica che si prestano al
+decollo a piedi o dotati di carrello se, dopo il decollo e una fase di volo successiva, possono essere utilizzati per l’esecuzione di voli a vela o planati.
+
 Art. 7
 
 Età minima, licenza e esami
 
 1 L’età minima è di 15 anni per effettuare voli d’istruzione e di 16 anni per conse-
 
-guire una licenza ufficiale.11
-
-8
-9
-10
-11
-
-2
-
-Nuova espr. giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
-(RU 2009 5399). Di detta mod. é tenuto conto in tutto il presente testo.
-Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-SERA = Standardised European Rules of the Air (norme europee standardizzate sullo
-spazio aereo).
-Nuovo testo giusta il n. I dell’O del DATEC del 1° mag. 2001, in vigore dal 1° giu. 2001
-(RU 2001 1392).
-
-Categorie speciali di aeromobili. O del DATEC
-
-748.941
-
+guire una licenza ufficiale.14
 2 Solo le persone titolari di una licenza ufficiale svizzera possono effettuare voli con
 
 alianti da pendio. Per effettuare voli occasionali è sufficiente una licenza straniera
-riconosciuta come equivalente secondo il capoverso 7.12
+riconosciuta come equivalente secondo il capoverso 7.15
 3 I voli d’istruzione devono essere effettuati sotto la sorveglianza diretta di una per-
 
 sona titolare di un permesso ufficiale d’istruttore.
 4 Solo le persone titolari di una licenza ufficiale speciale svizzera possono effettuare
 
 voli con un passeggero. Per effettuare voli occasionali non commerciali è sufficiente
-una licenza straniera riconosciuta come equivalente secondo il capoverso 7.13
+una licenza straniera riconosciuta come equivalente secondo il capoverso 7.16
 5 Durante ogni volo, il titolare deve recare seco la licenza.
 6 Gli esami per il conseguimento della licenza si svolgono, conformemente alle
 
@@ -153,7 +167,7 @@ istruzioni dell’UFAC, a cura di esperti riconosciuti dallo stesso.
 7 L’UFAC designa un organo competente per il riconoscimento dell’equivalenza
 
 delle licenze straniere. L’organo riconosce le licenze straniere in base alle direttive
-emanate dall’UFAC.14
+emanate dall’UFAC.17
 Art. 8
 
 Norme di circolazione e d’esercizio
@@ -167,6 +181,26 @@ garantire una sicurezza sufficiente.
 3 I voli oltre i confini nazionali e doganali sono autorizzati a condizione che non
 
 venga trasportata nessuna merce; occorre recare seco i documenti necessari per valicare la frontiera. Rimane salvo il diritto estero.
+14
+15
+16
+17
+
+Nuovo testo giusta il n. I dell’O del DATEC del 1° mag. 2001, in vigore dal 1° giu. 2001
+(RU 2001 1392).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
+(RU 2013 313).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
+(RU 2013 313).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
+(RU 2013 313).
+
+3
+
+748.941
+
+Aviazione
+
 4 Qualora alianti da pendio fossero utilizzati sulle acque pubbliche, sono fatti salvi la
 
 legislazione federale sulla navigazione interna e il diritto cantonale in materia.
@@ -175,32 +209,10 @@ legislazione federale sulla navigazione interna e il diritto cantonale in materi
 tezza di oltre 150 m sopra il suolo occorre un’autorizzazione dell’UFAC.
 6 Per il resto sono applicabili le disposizioni relative agli alianti che figurano nel
 
-regolamento (UE) n. 923/2012 e nell’ordinanza del DATEC del 20 maggio 201515
+regolamento (UE) n. 923/2012 e nell’ordinanza del DATEC del 20 maggio 201518
 concernente le norme di circolazione per aeromobili; fanno eccezione le disposizioni
-che stabiliscono le quote minime di volo.16
-
-12
-13
-14
-15
-16
-
-Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
-(RU 2013 313).
-Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
-(RU 2013 313).
-Nuovo testo giusta il n. I dell’O del DATEC del 16 gen. 2013, in vigore dal 1° feb. 2013
-(RU 2013 313).
-RS 748.121.11
-Nuovo testo giusta l’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di
-circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-
-3
-
-748.941
+che stabiliscono le quote minime di volo.19
 Art. 9
-
-Aviazione
 
 Restrizioni di volo
 
@@ -239,9 +251,42 @@ suo nome, a condizione che la copertura sia dello stesso ammontare e che l’ass
 responsabilità civile.
 
 Sezione 4: Cervi volanti, paracadute ascensionali e palloni frenati
+Art. 10a20
+
+Disposizioni speciali per alianti da pendio a propulsione elettrica
+
+1 Gli
+
+alianti da pendio a propulsione elettrica devono soddisfare le esigenze di
+navigabilità del Luftfahrtbundesamt tedesco (LBA) per velivoli ultraleggeri pilotati
+mediante lo spostamento del centro di gravità che si prestano al decollo a piedi o
+18
+19
+20
+
+4
+
+RS 748.121.11
+Nuovo testo giusta l’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di
+circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+Introdotto dal n. I dell’O del DATEC del 24 giu. 2015, in vigore dal 15 lug. 2015
+(RU 2015 2193).
+
+Categorie speciali di aeromobili. O del DATEC
+
+748.941
+
+trike, nella versione del 17 marzo 200521 o in una versione precedente in vigore al
+momento dell’omologazione.
+2 Gli alianti da pendio a propulsione elettrica possono decollare o atterrare soltanto
+
+su un aerodromo.
+3 Per il decollo e l’atterraggio è necessaria l’autorizzazione della direzione dell’aero-
+
+dromo.
 Art. 11
 
-Obbligo di autorizzazione e assicurazione di responsabilità civile17
+Obbligo di autorizzazione e assicurazione di responsabilità civile22
 
 1 L’utilizzazione di cervi volanti, paracadute ascensionali e palloni frenati necessita
 
@@ -250,17 +295,11 @@ d’ammissione e di utilizzazione.
 2 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
 
 una copertura assicurativa di almeno un milione di franchi.
-Art. 11a18
+Art. 11a23
 
 Norme di circolazione
 
 A eccezione delle disposizioni sulle quote minime di volo, ai cervi volanti, paracadute ascensionali e palloni frenati si applicano le norme di circolazione seguenti:
-
-17
-18
-
-4
-
 a.
 
 in primo luogo le norme di cui al regolamento di esecuzione (UE)
@@ -270,31 +309,46 @@ b.
 
 a titolo complementare le disposizioni della presente ordinanza.
 
-Introdotta dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-
-Categorie speciali di aeromobili. O del DATEC
-
-748.941
-
 Sezione 5: Paracadute
-Art. 1219
+Art. 1224
 
 Norme di circolazione
 
 I lanci con paracadute sono disciplinati dalle norme SERA.3101, 3115, 3125, 3145,
 3201 e 3205.
-Art. 12a20
+Art. 12a25
 
 Obbligo di autorizzazione
 
 1 I lanci con paracadute al di sopra o nelle vicinanze degli aerodromi e negli spazi
 
 aerei delle classi C e D necessitano di un’autorizzazione.
+
+21
+
+22
+23
+24
+25
+
+Le esigenze di navigabilità sono ottenibili, contro pagamento, presso il Luftfahrtbundesamt tedesco o l’editore da esso incaricato, sul sito www.lba.de > A–Z > Gesetze
+und Verordnungen > Nachrichten für Luftfahrer und Luftfahrthandbuch.
+Introdotta dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+Nuovo testo giusta l’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di
+circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+
+5
+
+748.941
+
+Aviazione
+
 2 L’autorizzazione è rilasciata dal competente organo di controllo del traffico aereo
 
 o, in mancanza di tale organo, dal capo dell’aerodromo.
-Art. 12b21
+Art. 12b26
 
 Aree di atterraggio in caso di lanci con paracadute
 al di fuori degli aerodromi
@@ -311,7 +365,7 @@ proprietario fondiario.
 
 sulle acque pubbliche sono autorizzati soltanto d’intesa con i competenti organi di
 polizia.
-Art. 12c22
+Art. 12c27
 
 Sorveglianza dei lanci
 
@@ -327,24 +381,6 @@ Assicurazione responsabilità civile
 1 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
 
 una copertura assicurativa di almeno un milione di franchi.
-
-19
-20
-21
-22
-
-Nuovo testo giusta l’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di
-circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-
-5
-
-748.941
-
-Aviazione
-
 2 La copertura assicurativa dell’aeromobile verso terzi a terra deve estendersi anche
 
 all’impiego di paracadute per lanci d’emergenza.
@@ -363,10 +399,22 @@ Categorie
 dute ascensionali, palloni frenati, palloni liberi e aeromodelli di peso superiore a
 30 kg, necessita dell’autorizzazione dell’UFAC. L’UFAC stabilisce in ogni singolo
 caso le condizioni d’ammissione e di utilizzazione.
+26
+27
+
+6
+
+Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+
+Categorie speciali di aeromobili. O del DATEC
+
+748.941
+
 2 La responsabilità civile verso terzi a terra dev’essere garantita dall’esercente con
 
 una copertura assicurativa di almeno un milione di franchi.
-Art. 14a23
+Art. 14a28
 
 Norme di circolazione
 
@@ -395,7 +443,7 @@ a titolo complementare le disposizioni della presente ordinanza.
 
 Sezione 7:
 Aeromobili senza occupanti, di peso inferiore o uguale a 30 kg
-Art. 14b24
+Art. 14b29
 
 Norme di circolazione
 
@@ -405,21 +453,10 @@ eccezione delle disposizioni sulle quote minime di volo, le norme di circolazion
 seguenti:
 a.
 
-23
-24
-
-6
-
 in primo luogo le norme di cui al regolamento di esecuzione (UE)
 n. 923/2012;
-Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
-
-Categorie speciali di aeromobili. O del DATEC
 
 b.
-
-748.941
 
 a titolo complementare le disposizioni della presente ordinanza.
 
@@ -439,6 +476,10 @@ Art. 15
 Restrizioni per cervi volanti, paracadute ascensionali e palloni frenati
 
 È proibito far salire cervi volanti, paracadute ascensionali e palloni frenati:
+
+28
+29
+
 a.
 
 ad un’altezza superiore a 60 m sopra il suolo;
@@ -447,7 +488,15 @@ b.
 
 ad una distanza inferiore a 3 km dalle piste di un aerodromo civile o militare.
 
+Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+Introdotto dall’all. 2 dell’O del DATEC del 20 mag. 2015 concernente le norme di circolazione per aeromobili, in vigore dal 15 giu. 2015 (RU 2015 1643).
+
+7
+
+748.941
 Art. 16
+
+Aviazione
 
 Restrizioni per palloni liberi
 
@@ -461,7 +510,7 @@ b.
 ad una distanza inferiore a 5 km dalle piste di un aerodromo civile e militare
 se la capacità è superiore a 1 m3.
 
-Art. 1725
+Art. 1730
 
 Restrizioni per aeromodelli
 
@@ -479,10 +528,10 @@ b.
 nelle zone di controllo (CTR), ad un’altezza superiore a 150 m sopra il
 suolo;
 
-c.26 ad una distanza inferiore a 100 m dagli assembramenti di persone all’aperto,
+c.31 ad una distanza inferiore a 100 m dagli assembramenti di persone all’aperto,
 sempre che non si tratti di manifestazioni aeronautiche pubbliche ai sensi
 dell’articolo 4.
-Art. 1827
+Art. 1832
 
 Eccezioni alle restrizioni
 
@@ -490,26 +539,10 @@ Eccezioni alle restrizioni
 
 a.
 
-25
-26
-27
-
 alle restrizioni previste agli articoli 15 lettera b, 16 lettera b e 17 capoverso 2: l’organo di controllo della circolazione aerea o la direzione
 dell’aerodromo;
-Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
-(RU 2009 5399).
-Introdotta dal n. I dell’O del DATEC del 30 giu. 2014, in vigore dal 1° ago. 2014
-(RU 2014 2315).
-Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
-(RU 2009 5399).
 
-7
-
-748.941
-
-Aviazione
-
-b.28 alle restrizioni previste agli articoli 15 lettera a, 16 lettera a e 17 capoversi 1
+b.33 alle restrizioni previste agli articoli 15 lettera a, 16 lettera a e 17 capoversi 1
 e 2 lettera c: l’UFAC.
 2 Tali eccezioni possono essere autorizzate solamente se gli altri utenti dello spazio
 
@@ -523,7 +556,28 @@ Diritto cantonale
 In vista di ridurre l’impatto ambientale e i rischi cui sono esposti persone e beni a
 terra, i Cantoni possono emanare prescrizioni applicabili agli aeromobili senza
 occupanti, di peso inferiore o uguale a 30 kg (art. 51 cpv. 3 LNA).
+
+30
+31
+32
+33
+
+8
+
+Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
+(RU 2009 5399).
+Introdotta dal n. I dell’O del DATEC del 30 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2315).
+Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2009, in vigore dal 1° dic. 2009
+(RU 2009 5399).
+Nuovo testo giusta il n. I dell’O del DATEC del 30 giu. 2014, in vigore dal 1° ago. 2014
+(RU 2014 2315).
+
+Categorie speciali di aeromobili. O del DATEC
+
 Art. 20
+
+748.941
 
 Assicurazione responsabilità civile
 
@@ -553,24 +607,10 @@ gli aeromodelli il cui peso è inferiore a 0,5 kg.
 
 responsabilità civile.
 
-Sezione 7a:29 Disposizione penale
+Sezione 7a:34 Disposizione penale
 Art. 20a
 Chi viola uno degli obblighi di cui all’articolo 10 è punito in virtù dell’articolo 91
 capoverso 1 lettera i LNA.
-
-28
-29
-
-8
-
-Nuovo testo giusta il n. I dell’O del DATEC del 30 giu. 2014, in vigore dal 1° ago. 2014
-(RU 2014 2315).
-Introdotta dal n. I 8 dell’O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
-(RU 2011 1155).
-
-Categorie speciali di aeromobili. O del DATEC
-
-748.941
 
 Sezione 8: Disposizioni finali
 Art. 21
@@ -580,18 +620,35 @@ Diritto previgente: abrogazione
 Sono abrogate:
 a.
 
-l’ordinanza del 14 marzo 198830 sugli alianti da pendio e taluni altri aeromobili;
+l’ordinanza del 14 marzo 198835 sugli alianti da pendio e taluni altri aeromobili;
 
 b.
 
-l’ordinanza del 14 marzo 198831 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
+l’ordinanza del 14 marzo 198836 sulle restrizioni applicabili a taluni apparecchi volanti e proiettili.
 
 Art. 22
 
 Diritto vigente: modifica
 
-…32
+…37
+
+34
+35
+36
+37
+
+Introdotta dal n. I 8 dell’O del DATEC del 4 mar. 2011, in vigore dal 1° apr. 2011
+(RU 2011 1155).
+[RU 1988 549]
+[RU 1988 554, 1992 548]
+Le mod. possono essere consultate alla RU 1994 3076.
+
+9
+
+748.941
 Art. 23
+
+Aviazione
 
 Disposizione transitoria
 
@@ -603,18 +660,4 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1995.
 
-30
-31
-32
-
-[RU 1988 549]
-[RU 1988 554, 1992 548]
-Le mod. possono essere consultate alla RU 1994 3076.
-
-9
-
-748.941
-
 10
-
-Aviazione
