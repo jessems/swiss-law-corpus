@@ -5,273 +5,162 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/431"
 title: "Verordnung des UVEK vom 26. Juni 2009 über die Emissionen von Luftfahrzeugen (VEL)"
 short: "VEL"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/431/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-431-20130901-de-pdf-a.pdf"
-format: "pdf"
+version: "2015-07-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/431/20150715/de/xml/fedlex-data-admin-ch-eli-cc-2009-431-20150715-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung des UVEK
-über die Emissionen von Luftfahrzeugen
-
 748.215.3
+
+Verordnung des UVEK <br>über die Emissionen von Luftfahrzeugen
 
 (VEL)
-vom 26. Juni 2009 (Stand am 1. September 2013)
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie
-und Kommunikation (UVEK),
-gestützt auf Artikel 58 Absatz 2 des Luftfahrtgesetzes vom 21. Dezember 19481,
+vom 26. Juni 2009 (Stand am 15. Juli 2015)
+
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK),
+
+gestützt auf Artikel 58 Absatz 2 des Luftfahrtgesetzes vom 21. Dezember 1948[^1],
+
 verordnet:
 
-1. Abschnitt:
-Emissionsgrenzwerte und Lärmzeugnisse für im schweizerischen
-Luftfahrzeugregister eingetragene Luftfahrzeuge
-Art. 1
+# 1. Abschnitt: Emissionsgrenzwerte und Lärmzeugnisse für im schweizerischen Luftfahrzeugregister eingetragene Luftfahrzeuge
 
-Geltungsbereich und anwendbares Recht
+###### Art. 1 Geltungsbereich und anwendbares Recht
 
-1 Dieser Abschnitt regelt die Grenzwerte für Lärm- und Schadstoffemissionen für
+<sup>1</sup> Dieser Abschnitt regelt die Grenzwerte für Lärm- und Schadstoffemissionen für Luftfahrzeuge mit motorischem Antrieb, die im schweizerischen Luftfahrzeugregister eingetragen sind oder eingetragen werden sollen.
 
-Luftfahrzeuge mit motorischem Antrieb, die im schweizerischen Luftfahrzeugregister eingetragen sind oder eingetragen werden sollen.
-2 Er gilt jedoch nur für diejenigen Luftfahrzeuge, für die nicht eine der nachstehen-
+<sup>2</sup>
 
-den Regelungen gilt:
-a.2 die Verordnung (EG) Nr. 216/20083 in Verbindung mit den Durchführungsbestimmungen in der Verordnung (EG) Nr. 748/20124 in der für die Schweiz
-jeweils verbindlichen Fassung gemäss Anhang Ziffer 3 zum Abkommen
-vom 21. Juni 19995 zwischen der Schweizerischen Eidgenossenschaft und
-der Europäischen Gemeinschaft über den Luftverkehr (Luftverkehrsabkommen);
+Er gilt jedoch nur für diejenigen Luftfahrzeuge, für die nicht eine der nachstehenden Regelungen gilt:
 
-AS 2009 3513
-1
-SR 748.0
-2
-Fassung gemäss Ziff. I der V des UVEK vom 29. Juli 2013, in Kraft seit 1. Sept. 2013
-(AS 2013 2647).
-3
-Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom
-20. Febr. 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur
-Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie
-91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie
-2004/36/EG
-4
-Verordnung (EU) Nr. 748/2012 der Kommission vom 3. Aug. 2012 zur Festlegung der
-Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Produkte, Bau- und Ausrüstungsteile sowie für
-die Zulassung von Entwicklungs- und Herstellungsbetrieben
-5
-SR 0.748.127.192.68
+- a.[^2] die Verordnung (EG) Nr. 216/2008[^3] in Verbindung mit den Durchführungsbestimmungen in der Verordnung (EG) Nr. 748/2012[^4] in der für die Schweiz jeweils verbindlichen Fassung gemäss Anhang Ziffer 3 zum Abkommen vom 21. Juni 1999[^5] zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Luftverkehr (Luftverkehrsabkommen);
+- b. der Anhang 16 zum Übereinkommen vom 7. Dezember 1944[^6] über die Internationale Zivilluftfahrt (Chicago-Übereinkommen); vorbehalten bleiben die von der Schweiz nach Artikel 38 des Übereinkommens gemeldeten Abweichungen[^7].
 
-1
+###### Art. 2 Ausnahmen
 
-748.215.3
-b.
+<sup>1</sup>
 
-Art. 2
+Das Bundesamt für Zivilluftfahrt (BAZL) kann im Einzelfall Abweichungen von den in Artikel 1 Absatz 2 aufgeführten Bestimmungen über die Emissionsgrenzwerte bewilligen für:
 
-Luftfahrt
+- a. Luftfahrzeuge, die ausschliesslich für die Brandbekämpfung eingesetzt werden;
+- b. Luftfahrzeuge, die eigens für den Kunstflug gebaut wurden und nur für den Kunstflug eingesetzt werden;
+- c. Luftfahrzeuge, die eigens für landwirtschaftliche Arbeitsflüge gebaut wurden und nur für solche Flüge eingesetzt werden;
+- d. historische Luftfahrzeuge.
 
-der Anhang 16 zum Übereinkommen vom 7. Dezember 19446 über die
-Internationale Zivilluftfahrt (Chicago-Übereinkommen); vorbehalten bleiben
-die von der Schweiz nach Artikel 38 des Übereinkommens gemeldeten
-Abweichungen7.
-Ausnahmen
+<sup>2</sup> Es bewilligt den Betrieb solcher Luftfahrzeuge mit Auflagen, insbesondere indem es ihre Verwendung im Wesentlichen auf den besonderen Zweck einschränkt.
 
-1 Das Bundesamt für Zivilluftfahrt (BAZL) kann im Einzelfall Abweichungen von
+###### Art. 3 Flugzeuge der Klasse Ecolight
 
-den in Artikel 1 Absatz 2 aufgeführten Bestimmungen über die Emissionsgrenzwerte bewilligen für:
-a.
+<sup>1</sup> Für Flugzeuge der Klasse Ecolight ist das Messverfahren von Band I Kapitel 10 Ziffern 10.2–10.6 des Anhangs 16 zum Chicago-Übereinkommen[^8] anwendbar.
 
-Luftfahrzeuge, die ausschliesslich für die Brandbekämpfung eingesetzt werden;
+<sup>2</sup> Der Schallpegel dieser Flugzeuge darf, in Abweichung von Band I Kapitel 10 Ziffer 10.4 des Anhangs 16 zum Chicago-Übereinkommen, 65 dB(A) nicht übersteigen.
 
-b.
+<sup>3</sup> Ihre Motorenleistung, gemessen am eingebauten Motor im betreffenden Flugzeug (installierte Motorenleistung, Wellenleistung), darf unter Normalatmosphäre-Bedingungen (International Standard Atmosphere; ISA) 90 kW (121 PS) nicht überschreiten.
 
-Luftfahrzeuge, die eigens für den Kunstflug gebaut wurden und nur für den
-Kunstflug eingesetzt werden;
+<sup>4</sup> Sind sie mit Verbrennungsmotoren ausgerüstet, so müssen diese mit einem bleifreien Treibstoff gemäss Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^9] betrieben werden können.
 
-c.
+###### Art. 3a[^10] In der Sonderkategorie zugelassene Tragschrauber
 
-Luftfahrzeuge, die eigens für landwirtschaftliche Arbeitsflüge gebaut wurden und nur für solche Flüge eingesetzt werden;
+<sup>1</sup> Für die in der Sonderkategorie zugelassenen Tragschrauber ist das Messverfahren von Band I Kapitel 10 Ziffern 10.2–10.6 des Anhangs 16 zum Chicago-Übereinkommen[^11] anwendbar.
 
-d.
+<sup>2</sup> Der Schallpegel dieser Luftfahrzeuge darf, in Abweichung von Band I Kapitel 10 Ziffer 10.4 des Anhangs 16 zum Chicago-Übereinkommen, 65 dB(A) nicht übersteigen.
 
-historische Luftfahrzeuge.
+<sup>3</sup> Sind sie mit Verbrennungsmotoren ausgerüstet, so darf die Motorenleistung, gemessen am eingebauten Motor (installierte Motorenleistung, Wellenleistung), unter Normalatmosphäre-Bedingungen (International Standard Atmosphere; ISA) 90 kW (121 PS) nicht überschreiten.
 
-2 Es bewilligt den Betrieb solcher Luftfahrzeuge mit Auflagen, insbesondere indem
+<sup>4</sup> Sind sie mit Verbrennungsmotoren ausgerüstet, so müssen diese mit einem bleifreien Treibstoff gemäss Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^12] betrieben werden können.
 
-es ihre Verwendung im Wesentlichen auf den besonderen Zweck einschränkt.
-Art. 3
+###### Art. 3b[^13] In der Sonderkategorie zugelassene Flugzeuge mit Elektroantrieb
 
-Flugzeuge der Klasse Ecolight
+<sup>1</sup> Für die in der Sonderkategorie zugelassenen Flugzeuge mit Elektroantrieb ist das Messverfahren von Band I Kapitel 10 Ziffern 10.2–10.6 des Anhangs 16 zum Chicago-Übereinkommen[^14] anwendbar.
 
-1 Für Flugzeuge der Klasse Ecolight ist das Messverfahren von Band I Kapitel 10
+<sup>2</sup> Der Schallpegel dieser Flugzeuge darf, in Abweichung von Band I Kapitel 10 Ziffer 10.4 des Anhangs 16 zum Chicago-Übereinkommen, 65 dB(A) nicht übersteigen.
 
-Ziffern 10.2–10.6 des Anhangs 16 zum Chicago-Übereinkommen8 anwendbar.
-2 Der Schallpegel dieser Flugzeuge darf, in Abweichung von Band I Kapitel 10
+###### Art. 4 Grundschul- und Schleppflugzeuge
 
-Ziffer 10.4 des Anhangs 16 zum Chicago-Übereinkommen, 65 dB(A) nicht übersteigen.
-3 Ihre
+<sup>1</sup>
 
-Motorenleistung, gemessen am eingebauten Motor im betreffenden Flugzeug (installierte Motorenleistung, Wellenleistung), darf unter NormalatmosphäreBedingungen (International Standard Atmosphere; ISA) 90 kW (121 PS) nicht
-überschreiten.
+Für Grundschulungen und für Segelflug-Schleppflüge dürfen nur Flugzeuge verwendet werden, welche eine der folgenden Voraussetzungen erfüllen:
 
-4 Sind sie mit Verbrennungsmotoren ausgerüstet, so müssen diese mit einem blei-
+- a. Das Flugzeug verfügt über eine Lärmzulassung nach Band I Kapitel 6 des Anhangs 16 zum Chicago-Übereinkommen[^15] und sein Schallpegel beträgt gemäss dem Messverfahren nach Kapitel 6 nicht mehr als 68 dB(A).
+- b. Das Flugzeug verfügt über eine Lärmzulassung nach Band I Kapitel 10 des Anhangs 16 zum Chicago-Übereinkommen und sein Schallpegel beträgt gemäss dem Messverfahren nach Kapitel 10 nicht mehr als 75 dB(A).
 
-freien Treibstoff gemäss Anhang 5 der Luftreinhalte-Verordnung vom 16. Dezember
-19859 betrieben werden können.
+<sup>1bis</sup> Mit Tragschraubern dürfen keine Grundschulungen durchgeführt werden.[^16]
 
-6
+<sup>2</sup>
 
-7
-8
-9
+Das BAZL kann in begründeten Einzelfällen befristete Ausnahmen gestatten, insbesondere:
 
-2
+- a. für Segelflug-Grossanlässe, wenn mehr Schleppflugzeuge benötigt werden, als mit vernünftigem Aufwand beschafft werden können, oder wenn einzelne Flugzeuge technische Pannen haben;
+- b. für die Grundschulung auf einem bestimmten Flugzeug, wenn die auszubildende Person glaubhaft macht, dass sie nach dem Abschluss der Ausbildung hauptsächlich mit diesem Flugzeug fliegen wird.
 
-SR 0.748.0. Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Er kann beim
-BAZL eingesehen, bei der Internationalen Zivilluftfahrt-Organisation (Orga nisation de
-l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Université, Montréal, Québec, Canada H3C 5H7) oder über www.icao.int bezogen werden.
-Die von der Schweiz gemeldeten Abweichungen können beim BAZL eingesehen werden.
-SR 0.748.0
-SR 814.318.142.1
+###### Art. 5 Lärmzeugnisse
 
-Emissionen von Luftfahrzeugen
+Für Luftfahrzeuge, die kein Lärmzeugnis nach den Vorgaben der Verordnung (EG) Nr. 748/2012[^17] oder von Anhang 16 Band I zum Chicago-Übereinkommen[^18] erhalten, stellt das BAZL die folgenden Lärmzeugnisse aus:[^19]
 
-Art. 4
+- a. für Luftfahrzeuge der Klasse Ecolight: ein Lärmzeugnis, das die Einhaltung der in Artikel 3 festgelegten Emissionsgrenzwerte bescheinigt;
+- a<sup>bis</sup>.[^20] für die in der Sonderkategorie zugelassenen Tragschrauber und Flugzeuge mit Elektroantrieb: ein Lärmzeugnis, das die Einhaltung der in Artikel 3*a* beziehungsweise 3*b* festgelegten Emissionsgrenzwerte bescheinigt;
+- b.
+  für Luftfahrzeuge der Klasse Eigenbau:
+  - 1. bei Flächenflugzeugen: ein Lärmzeugnis nach den Vorgaben von Band I Kapitel 6 oder 10 (je nach Eingangsdatum der Bauanmeldung) des Anhangs 16 zum Chicago-Übereinkommen,
+  - 2. bei Hubschraubern: ein Lärmzeugnis nach den Vorgaben von Band I Kapitel 11 des Anhangs 16 zum Chicago-Übereinkommen.
 
-748.215.3
+# 2. Abschnitt: Betriebseinschränkungen für nicht im schweizerischen Luftfahrzeugregister eingetragene Luftfahrzeuge
 
-Grundschul- und Schleppflugzeuge
+###### Art. 6 Verbot zu lauter Flugzeuge
 
-1 Für Grundschulungen und für Segelflug-Schleppflüge dürfen nur Flugzeuge ver-
+<sup>1</sup> Unterschallstrahlflugzeuge mit einer Lärmzulassung, welche den Normen von Anhang 16 Band I Teil II Kapitel 3 des Chicago-Übereinkommens[^21] nicht entspricht, dürfen schweizerische Flugplätze nicht benützen.
 
-wendet werden, welche eine der folgenden Voraussetzungen erfüllen:
-a.
+<sup>2</sup>
 
-Das Flugzeug verfügt über eine Lärmzulassung nach Band I Kapitel 6 des
-Anhangs 16 zum Chicago-Übereinkommen10 und sein Schallpegel beträgt
-gemäss dem Messverfahren nach Kapitel 6 nicht mehr als 68 dB(A).
+Das BAZL kann aus wichtigen Gründen Ausnahmen bewilligen, namentlich für:
 
-b.
+- a. Flugzeuge, die in Entwicklungsländern eingetragen sind;
+- b. historische Flugzeuge;
+- c. Flüge zu Instandhaltungszwecken.
 
-Das Flugzeug verfügt über eine Lärmzulassung nach Band I Kapitel 10 des
-Anhangs 16 zum Chicago-Übereinkommen und sein Schallpegel beträgt
-gemäss dem Messverfahren nach Kapitel 10 nicht mehr als 75 dB(A).
+<sup>3</sup> Der Flugplatzhalter kann für Flüge oder Flugzeuge, für die das BAZL eine Ausnahme bewilligt, im Betriebsreglement Auflagen festlegen.
 
-2 Das
-
-BAZL kann in begründeten Einzelfällen befristete Ausnahmen gestatten,
-insbesondere:
-a.
-
-für Segelflug-Grossanlässe, wenn mehr Schleppflugzeuge benötigt werden,
-als mit vernünftigem Aufwand beschafft werden können, oder wenn einzelne Flugzeuge technische Pannen haben;
-
-b.
-
-für die Grundschulung auf einem bestimmten Flugzeug, wenn die auszubildende Person glaubhaft macht, dass sie nach dem Abschluss der Ausbildung
-hauptsächlich mit diesem Flugzeug fliegen wird.
-
-Art. 5
-
-Lärmzeugnisse
-
-Für Luftfahrzeuge, die kein Lärmzeugnis nach den Vorgaben der Verordnung (EG)
-Nr. 748/201211 oder von Anhang 16 Band I zum Chicago-Übereinkommen12 erhalten, stellt das BAZL die folgenden Lärmzeugnisse aus:13
-
-10
-11
-12
-13
-
-a.
-
-für Luftfahrzeuge der Klasse Ecolight: ein Lärmzeugnis, das die Einhaltung
-der in Artikel 3 festgelegten Emissionsgrenzwerte bescheinigt;
-
-b.
-
-für Luftfahrzeuge der Klasse Eigenbau:
-1. bei Flächenflugzeugen: ein Lärmzeugnis nach den Vorgaben von
-Band I Kapitel 6 oder 10 (je nach Eingangsdatum der Bauanmeldung)
-des Anhangs 16 zum Chicago-Übereinkommen,
-2. bei Hubschraubern: ein Lärmzeugnis nach den Vorgaben von Band I
-Kapitel 11 des Anhangs 16 zum Chicago-Übereinkommen.
-
-SR 0.748.0
-Siehe Fussnote zu Art. 1 Abs. 2 Bst. a.
-SR 0.748.0
-Fassung gemäss Ziff. I der V des UVEK vom 29. Juli 2013, in Kraft seit 1. Sept. 2013
-(AS 2013 2647).
-
-3
-
-748.215.3
-
-Luftfahrt
-
-2. Abschnitt:
-Betriebseinschränkungen für nicht im schweizerischen
-Luftfahrzeugregister eingetragene Luftfahrzeuge
-Art. 6
-
-Verbot zu lauter Flugzeuge
-
-1 Unterschallstrahlflugzeuge
-
-mit einer Lärmzulassung, welche den Normen von
-Anhang 16 Band I Teil II Kapitel 3 des Chicago-Übereinkommens14 nicht entspricht, dürfen schweizerische Flugplätze nicht benützen.
-
-2 Das BAZL kann aus wichtigen Gründen Ausnahmen bewilligen, namentlich für:
-
-a.
-
-Flugzeuge, die in Entwicklungsländern eingetragen sind;
-
-b.
-
-historische Flugzeuge;
-
-c.
-
-Flüge zu Instandhaltungszwecken.
-
-3 Der Flugplatzhalter kann für Flüge oder Flugzeuge, für die das BAZL eine Aus-
-
-nahme bewilligt, im Betriebsreglement Auflagen festlegen.
-Art. 7
-
-Einschränkungen durch den Flugplatzhalter
+###### Art. 7 Einschränkungen durch den Flugplatzhalter
 
 Der Flugplatzhalter kann im Betriebsreglement den Betrieb ausländischer Luftfahrzeuge einschränken, die:
-a.
 
-die Emissionsgrenzwerte nicht einhalten, die für im schweizerischen Luftfahrzeugregister eingetragene Luftfahrzeuge gelten; und
+- a. die Emissionsgrenzwerte nicht einhalten, die für im schweizerischen Luftfahrzeugregister eingetragene Luftfahrzeuge gelten; und
+- b. länger als sechs Monate auf dem Flugplatz stationiert sind.
 
-b.
+# 3. Abschnitt: Schlussbestimmungen
 
-länger als sechs Monate auf dem Flugplatz stationiert sind.
+###### Art. 8 Aufhebung bisherigen Rechts
 
-3. Abschnitt: Schlussbestimmungen
-Art. 8
+Die Verordnung des UVEK vom 10. Januar 1996[^22] über die Emissionen von Luftfahrzeugen wird aufgehoben.
 
-Aufhebung bisherigen Rechts
+###### Art. 9 Übergangsbestimmung
 
-Die Verordnung des UVEK vom 10. Januar 199615 über die Emissionen von Luftfahrzeugen wird aufgehoben.
-Art. 9
+Lärmzeugnisse und die nach Artikel 2 für einzelne Flugzeuge erteilten Bewilligungen, die beim Inkrafttreten dieser Verordnung nach bisherigem Recht gültig sind, aber den Bestimmungen dieser Verordnung nicht entsprechen, bleiben längstens bis zum 31. Juli 2010 gültig.
 
-Übergangsbestimmung
-
-Lärmzeugnisse und die nach Artikel 2 für einzelne Flugzeuge erteilten Bewilligungen, die beim Inkrafttreten dieser Verordnung nach bisherigem Recht gültig sind,
-aber den Bestimmungen dieser Verordnung nicht entsprechen, bleiben längstens bis
-zum 31. Juli 2010 gültig.
-Art. 10
-
-Inkrafttreten
+###### Art. 10 Inkrafttreten
 
 Diese Verordnung tritt am 1. August 2009 in Kraft.
-14
-15
 
-4
-
-SR 0.748.0
-[AS 1996 653 1648, 2000 1659, 2002 3569, 2005 2521. AS 2009 3513 Art. 8]
+[^1]: SR 748.0
+[^2]: Fassung gemäss Ziff. I der V des UVEK vom 29. Juli 2013, in Kraft seit 1. Sept. 2013 (AS 2013 2647).
+[^3]: Verordnung (EG) Nr. 216/2008 des Europäischen Parlaments und des Rates vom 20. Febr. 2008 zur Festlegung gemeinsamer Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur für Flugsicherheit, zur Aufhebung der Richtlinie 91/670/EWG des Rates, der Verordnung (EG) Nr. 1592/2002 und der Richtlinie 2004/36/EG
+[^4]: Verordnung (EU) Nr. 748/2012 der Kommission vom 3. Aug. 2012 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Produkte, Bau- und Ausrüstungsteile sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben
+[^5]: SR 0.748.127.192.68
+[^6]: SR 0.748.0. Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Er kann beim BAZL eingesehen, bei der Internationalen Zivilluftfahrt-Organisation (Orga nisation de l’aviation civile internationale, Groupe de la vente des documents, 999, rue de l’Univer-sité, Montréal, Québec, Canada H3C 5H7) oder über www.icao.int bezogen werden.
+[^7]: Die von der Schweiz gemeldeten Abweichungen können beim BAZL eingesehen werden.
+[^8]: SR 0.748.0
+[^9]: SR 814.318.142.1
+[^10]: Eingefügt durch Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2191).
+[^11]: SR 0.748.0
+[^12]: SR 814.318.142.1
+[^13]: Eingefügt durch Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2191).
+[^14]: SR 0.748.0
+[^15]: SR 0.748.0
+[^16]: Eingefügt durch Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2191).
+[^17]: Siehe Fussnote zu Art. 1 Abs. 2 Bst. a.
+[^18]: SR 0.748.0
+[^19]: Fassung gemäss Ziff. I der V des UVEK vom 29. Juli 2013, in Kraft seit 1. Sept. 2013 (AS 2013 2647).
+[^20]: Eingefügt durch Ziff. I der V des UVEK vom 24. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2191).
+[^21]: SR 0.748.0
+[^22]: [AS 1996 653,1648;2000 1659;2002 3569;2005 2521. AS 2009 3513 Art. 8]
