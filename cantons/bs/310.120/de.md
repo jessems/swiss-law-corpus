@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2013-10-27"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/2829/show_as_json"
+version: "2015-07-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/3512/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen
 
 (Bewilligungsverordnung)
 
-Vom 6. Dezember 2011 (Stand 27. Oktober 2013)
+Vom 6. Dezember 2011 (Stand 16. Juli 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -116,17 +116,17 @@ beschliesst:
 
 <sup>2</sup> Fachpersonen, die in einem Betrieb in medizinisch oder fachlich leitender Stellung tätig waren, werden in Bezug auf Abs. 1 den selbstständigen Bewilligungsinhabern gleichgestellt.
 
-## III.3. Meldepflicht gemäss Art. 35 MedBG
+## III.3. Meldepflicht gemäss Art. 35 MedBG und Art. 23 PsyG \*
 
 ###### § 9
 
-<sup>1</sup> Meldungen gemäss Art. 35 MedBG sind schriftlich bei der zuständigen Behörde einzureichen.
+<sup>1</sup> Meldungen gemäss Art. 35 Abs. 2 MedBG und Art. 23 Abs. 1 PsyG sind schriftlich bei der zuständigen Behörde einzureichen. \*
 
-<sup>2</sup> Der Meldung gemäss Art. 35 Abs. 1 MedBG sind die Unterlagen nach Art. 13 der Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom 27. Juni 2007 (Medizinalberufeverordnung, MedBV) beizufügen.
+<sup>2</sup> Für Meldungen gemäss Abs. 1 gilt § 11 sinngemäss. \*
 
-<sup>3</sup> Für die Meldung gemäss Art. 35 Abs. 2 MedBG gilt Abs. 2 hiervor sinngemäss.
+<sup>3</sup> … \*
 
-<sup>4</sup> Für universitäre Medizinalpersonen, welche in ausserkantonalen Betrieben im Sinne von § 36 Abs. 1 GesG in der medizinischen oder fachlichen Leitung eines Betriebs tätig sind, gelten die Abs. 1 bis 3 sinngemäss.
+<sup>4</sup> Für universitäre Medizinalpersonen sowie Psychotherapeutinnen und Psychotherapeuten, welche in ausserkantonalen Betrieben im Sinne von § 36 Abs. 1 GesG in der medizinischen oder fachlichen Leitung eines Betriebs tätig sind, gelten die Abs. 1 und 2 sinngemäss. \*
 
 # IV. Bewilligungsverfahren
 
@@ -172,9 +172,9 @@ beschliesst:
 
 ###### § 13 Weitere Urkunden
 
-<sup>1</sup> Die zuständige Behörde kann bei Bedarf Urkunden einfordern, die den Nachweis einer Bewilligungsvoraussetzung gemäss den §§ 32 oder 36 Abs. 2 GesG oder gemäss MedBG erbringen können, insbesondere:
+<sup>1</sup> Die zuständige Behörde kann bei Bedarf Urkunden einfordern, die den Nachweis einer Bewilligungsvoraussetzung gemäss den §§ 32 oder 36 Abs. 2 GesG sowie gemäss MedBG oder PsyG erbringen können, insbesondere: \*
 
-- a) Nachweis über genügende Kenntnisse der deutschen Sprache;
+- a) \* Nachweis über genügende Kenntnisse der deutschen Sprache; die Spracherfordernisse des PsyG bleiben vorbehalten;
 - b) Arztzeugnis, das sich über den Gesundheitszustand der Gesuchstellerin oder des Gesuchstellers oder der Mitglieder der medizinischen oder fachlichen Leitung eines Betriebs im Hinblick auf die Berufsausübung ausspricht;
 - c) Urkunden im Sinne von § 11 Abs. 1, welche die Fähigkeit zur Berufsausübung von unselbstständig tätigen Fachpersonen nachweisen.
 
@@ -336,13 +336,15 @@ beschliesst:
 
 <sup>1</sup> Stellvertreterinnen und Stellvertreter erfüllen die gleichen Voraussetzungen wie die zu vertretende Fachperson; das Stellvertretungsverhältnis ist der zuständigen Behörde unter Beilage der Urkunden gemäss §§ 11 Abs. 1 und 13 zu melden, sofern § 29 nichts anderes bestimmt.
 
-###### § 29 Stellvertretung in den Gebieten der universitären Medizinalberufe und Drogerie
+<sup>2</sup> Für die Stellvertretung in Apotheken kann auf die Anforderungen an die praktische unselbstständige Tätigkeit gemäss § 35 Abs. 1 verzichtet werden. \*
 
-<sup>1</sup> Die Stellvertretung in den Tätigkeitsgebieten der universitären Medizinalberufe und in den Berufen und Tätigkeiten im Gebiet der Drogerie ist mit Ausnahme von Abs. 2, 3 und 5 bewilligungspflichtig.
+###### § 29 Stellvertretung in den Gebieten der universitären Medizinalberufe, Psychotherapie und Drogerie \*
+
+<sup>1</sup> Die Stellvertretung in den Tätigkeitsgebieten der universitären Medizinalberufe und Psychotherapie sowie in den Berufen und Tätigkeiten im Gebiet der Drogerie ist mit Ausnahme von Abs. 2, 3 und 5 bewilligungspflichtig. \*
 
 <sup>2</sup> Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur selbstständigen Berufsausübung des Kantons Basel-Stadt oder ist sie oder er Mitglied der medizinischen oder fachlichen Leitung eines Betriebs im Kanton Basel-Stadt, so genügt eine Meldung an die zuständige Behörde.
 
-<sup>3</sup> Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur selbstständigen Berufsausübung eines andern Kantons oder ist sie oder er Mitglied der medizinischen oder fachlichen Leitung eines Betriebs in einem anderen Kanton, so genügt eine Meldung im Sinne von Art. 35 MedBG auch für die Stellvertretung, welche den Zeitrahmen von 90 Tagen überschreitet (vgl. § 9).
+<sup>3</sup> Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur selbstständigen Berufsausübung eines andern Kantons oder ist sie oder er Mitglied der medizinischen oder fachlichen Leitung eines Betriebs in einem anderen Kanton, so genügt eine Meldung im Sinne von Art. 35 Abs. 2 MedBG oder Art. 23 Abs. 1 PsyG auch für die Stellvertretung, welche den Zeitrahmen von 90 Tagen überschreitet (vgl. § 9). \*
 
 <sup>4</sup> Die Bewilligung wird unbefristet erteilt.
 
@@ -354,7 +356,7 @@ beschliesst:
 
 <sup>1</sup> Die Assistentin oder der Assistent verfügt über ein Zertifikat gemäss § 34.
 
-<sup>2</sup> Das Assistenzverhältnis ist der zuständigen Behörde unter Beilage der Urkunden gemäss §§ 11 Abs. 1 und 13 zu melden, sofern § 31 nichts anderes bestimmt.
+<sup>2</sup> Das Assistenzverhältnis ist der zuständigen Behörde unter Beilage der Urkunden gemäss §§ 11 Abs. 1 und 13 zu melden. \*
 
 <sup>3</sup> Die Assistentin oder der Assistent ist nicht zur Stellvertretung berechtigt.
 
@@ -362,15 +364,15 @@ beschliesst:
 
 ###### § 31 Assistenz in den Gebieten der universitären Medizinalberufe
 
-<sup>1</sup> Die Assistenz in den Gebieten der universitären Medizinalberufe ist bewilligungspflichtig mit Ausnahme von Abs. 5.
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Assistentin oder der Assistent erfüllt die Bewilligungsvoraussetzungen gemäss Art. 15 und 36 Abs. 1 und 3 MedBG.
 
-<sup>3</sup> Die Assistentin oder der Assistent ist gemäss § 35 Abs. 3 zu beaufsichtigen; pro Fachperson mit Vollzeitpensum kann die Assistenz im Umfang von maximal 200 Stellenprozenten bewilligt werden; diese dürfen auf maximal vier Assistentinnen oder Assistenten aufgeteilt werden.
+<sup>3</sup> Die Assistentin oder der Assistent ist gemäss § 35 Abs. 3 zu beaufsichtigen; pro Fachperson mit Vollzeitpensum kann die Assistenz im Umfang von maximal 200 Stellenprozenten ausgeübt werden; diese dürfen auf maximal vier Assistentinnen oder Assistenten aufgeteilt werden. \*
 
-<sup>4</sup> Die Bewilligung wird auf zwei Jahre befristet erteilt; Verlängerungen sind möglich.
+<sup>4</sup> … \*
 
-<sup>5</sup> Die Assistenztätigkeit in Spitälern ist von der Bewilligungs- und Meldepflicht befreit.
+<sup>5</sup> Die Assistenztätigkeit in Spitälern ist von der Meldepflicht befreit. \*
 
 ## VII.4. Praktikum
 
@@ -382,9 +384,9 @@ beschliesst:
 
 ###### § 33 Praktikum im Gebiet der universitären Medizinalberufe
 
-<sup>1</sup> Die Beschäftigung von Praktikantinnen und Praktikanten im Gebiet der universitären Medizinalberufe ausserhalb von Spitälern ist bewilligungspflichtig. Die Bewilligung erfordert den Nachweis des erfolgreichen Bachelorabschlusses an einer Ausbildungsstätte nach § 34 Abs. 1 Bst. a in Verbindung mit § 34 Abs. 2 und 3.
+<sup>1</sup> Die Beschäftigung von Praktikantinnen und Praktikanten im Gebiet der universitären Medizinalberufe ausserhalb von Spitälern ist meldepflichtig. Die Praktikantin oder der Praktikant verfügt über einen Bachelorabschluss an einer Ausbildungsstätte nach § 34 Abs. 1 Bst. a in Verbindung mit § 34 Abs. 2 und 3. \*
 
-<sup>2</sup> Die Bewilligung wird auf sechs Monate befristet erteilt; Verlängerungen sind möglich.
+<sup>2</sup> … \*
 
 # VIII. Anforderungen an die Aus- und Weiterbildung und an die praktische unselbstständige Tätigkeit
 
@@ -560,44 +562,21 @@ beschliesst:
 
 <sup>6</sup> Sie kann jederzeit Massnahmen im Sinne von § 21 ergreifen.
 
-###### § 51 Fachkommission nicht ärztliche Alternativ- und Komplementärmedizin
-
-<sup>1</sup> Die Fachkommission nicht ärztliche Alternativ- und Komplementärmedizin wird vom Gesundheitsdepartement eingesetzt und besteht aus sieben bis neun Mitgliedern; sie setzt sich wie folgt zusammen:
-
-- a) Kantonsärztin oder Kantonsarzt (Vorsitz);
-- b) eine Ärztin oder ein Arzt;
-- c) eine Naturwissenschafterin oder ein Naturwissenschafter;
-- d) vier bis sechs Fachpersonen mit Berufserfahrung im Bereich nicht ärztliche Alternativ- und Komplementärmedizin.
-
-<sup>2</sup> Die Fachkommission führt Prüfungen durch und entscheidet im Einzelfall, ob eine Gesuchstellerin oder ein Gesuchsteller über ein genügendes Zertifikat und über genügende Fähigkeitsnachweise im Sinne von § 52 verfügt.
+###### § 51 \* …
 
 ###### § 52 Zertifikat und Fähigkeitsnachweise
 
 <sup>1</sup> Als Zertifikat im Sinne von § 11 Abs. 1 Bst. a gilt der eidgenössisch oder interkantonal anerkannte in- oder ausländische Nachweis des erfolgreichen Abschlusses einer Ausbildung für die in § 49 genannten Fachrichtungen.
 
-<sup>2</sup> Zudem wird die Bewilligung erteilt, wenn sich die Gesuchstellerin oder der Gesuchsteller über eine entsprechende Ausbildung und den erfolgreichen Abschluss einer kantonalen Prüfung in nicht ärztlicher Alternativ- und Komplementärmedizin ausweisen kann.
+<sup>1<sup>bis</sup></sup> Der Bereich Gesundheitsdienste entscheidet im Einzelfall, ob eine Gesuchstellerin oder ein Gesuchsteller über ein genügendes Zertifikat und über genügende Fähigkeitsnachweise im Sinne von Abs. 1 verfügt. \*
 
-<sup>3</sup> Auf die Prüfung gemäss Abs. 2 kann verzichtet werden, wenn die Fachkommission nicht ärztliche Alternativ- und Komplementärmedizin die vorgelegten Zertifikate als für die Berufsausübung genügend erachtet; sie richtet sich dabei nach den Anforderungen der kantonalen Prüfung gemäss § 53.
+<sup>2</sup> … \*
 
-<sup>4</sup> Bewilligungen, die gemäss Abs. 2 oder 3 erteilt werden, gelten bis fünf Jahre nach Einführung eines eidgenössisch oder interkantonal anerkannten Zertifikats im entsprechenden Gebiet der nicht ärztlichen Alternativ- und Komplementärmedizin; ist das Zertifikat gemäss Abs. 2 oder 3 dem eidgenössischen oder interkantonal anerkannten Zertifikat gleichwertig, so wird die Bewilligung erneuert.
+<sup>3</sup> … \*
 
-###### § 53 Kantonale Prüfung in nicht ärztlicher Alternativ- und Komplementärmedizin
+<sup>4</sup> … \*
 
-<sup>1</sup> Die kantonalen Prüfungen in nicht ärztlicher Alternativ- und Komplementärmedizin beziehen sich auf allgemeine Regeln der:
-
-- a) Heilkunde;
-- b) Anamnese;
-- c) Diagnose;
-- d) jeweiligen Therapieform;
-- e) Rechtskunde.
-
-<sup>2</sup> Die Prüfung besteht aus einem schriftlichen Teil und kann mit einem mündlichen Teil ergänzt werden.
-
-<sup>3</sup> Jährlich wird mindestens eine Prüfung durchgeführt.
-
-<sup>4</sup> Die schriftlichen Prüfungen können gemeinsam mit anderen Kantonen durchgeführt werden.
-
-<sup>5</sup> Das Gesundheitsdepartement erlässt ein Prüfungsreglement.
+###### § 53 \* …
 
 # XI. Übergangs- und Schlussbestimmungen
 
@@ -609,7 +588,7 @@ beschliesst:
 
 ###### § 55
 
-<sup>1</sup> Während fünf Jahren nach Wirksamkeit dieses Erlasses können Stellvertretungen in Drogerien während 40% der allgemein üblichen Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen.
+<sup>1</sup> Während sechs Jahren nach Wirksamkeit dieses Erlasses können Stellvertretungen in Drogerien während 40% der allgemein üblichen Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. \*
 
 <sup>2</sup> Während dieser Zeit muss die fachliche Rücksprache mit der Bewilligungsinhaberin oder dem Bewilligungsinhaber, der fachlichen Leitung oder einer Stellvertretung gemäss § 29 gewährleistet werden.
 
@@ -617,39 +596,13 @@ beschliesst:
 
 ## XI.3. Psychotherapie
 
-###### § 56
+###### § 56 \* …
 
-<sup>1</sup> Bis zum Inkrafttreten des PsyG gelten anstelle von § 34 Abs. 1 Bst. b und § 47 die nachfolgenden §§ 57 bis 59.
+###### § 57 \* …
 
-###### § 57 Fachkommission Psychotherapie
+###### § 58 \* …
 
-<sup>1</sup> Die Fachkommission Psychotherapie ist paritätisch aus Fachärztinnen und Fachärzten und Psychologinnen und Psychologen zusammengesetzt.
-
-<sup>2</sup> Die Bestellung der Mitglieder erfolgt aufgrund der Vereinbarung mit der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft.
-
-<sup>3</sup> Die Kantonsärztinnen oder die Kantonsärzte der Kantone Basel-Landschaft und Basel-Stadt führen alternierend den Vorsitz.
-
-<sup>4</sup> Die Vertreterinnen und Vertreter des Kantons Basel-Stadt werden auf Antrag des Gesundheitsdepartements vom Regierungsrat gewählt.
-
-###### § 58 Zertifikat und Kenntnisse
-
-<sup>1</sup> Als Zertifikat im Sinne von § 11 Abs. 1 Bst. a gilt der Nachweis des erfolgreichen Abschlusses einer Ausbildung an einer schweizerischen oder an einer vergleichbaren ausländischen Hochschule in Psychologie oder in einer entsprechenden Fächerverbindung.
-
-<sup>2</sup> Die Fachkommission Psychotherapie entscheidet im Einzelfall über die ausnahmsweise Anerkennung einer von dieser Bestimmung abweichenden Grundausbildung.
-
-<sup>3</sup> Zusätzlich sind folgende Kenntnisse sowie Aus- und Weiterbildungen nachzuweisen:
-
-- a) ausreichende theoretische Kenntnisse im Gesamtbereich der psychischen Erkrankungen auf wissenschaftlich anerkannter Grundlage;
-- b) einjährige praxisorientierte Weiterbildung, wovon mindestens ein halbes Jahr bei einer psychiatrischen Einrichtung absolviert wurde;
-- c) Ausbildung in Psychotherapie, welche auf einer wissenschaftlich anerkannten Psychotherapiemethode basiert, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt und die vertiefte Anwendung der gewählten Methoden auf die eigene Person sowie auf andere Personen umfasst; die Fachkommission Psychotherapie beurteilt diese Ausbildung in qualitativer und quantitativer Hinsicht und berücksichtigt dabei die Ausbildungsanforderungen der entsprechenden Fachrichtungen.
-
-<sup>4</sup> Die Vorlage einer Bewilligung zur selbstständigen Berufsausübung des Kantons Basel-Landschaft gilt als Nachweis der in den Abs. 1 bis 3 geforderten Voraussetzungen.
-
-###### § 59 Bewilligungserteilung
-
-<sup>1</sup> Die Fachkommission Psychotherapie entscheidet, ob die Gesuchstellerin oder der Gesuchsteller die Anforderungen dieser Verordnung erfüllt und stellt Antrag auf Erteilung der Bewilligung.
-
-<sup>2</sup> Die zuständige Behörde entscheidet ohne Antrag der Fachkommission Psychotherapie, wenn die Gesuchstellerin oder der Gesuchsteller die Bewilligungsvoraussetzungen von § 32 Abs. 1 Bst. b und c GesG nicht erfüllt oder wenn eine Bewilligung zur selbstständigen Berufsausübung des Kantons Basel-Landschaft vorliegt.
+###### § 59 \* …
 
 # XI.4. Änderung und Aufhebung bisheriger Erlasse
 
@@ -683,13 +636,71 @@ KB 10.12.2011
 |---|---|---|---|---|
 | 06.12.2011 | 01.01.2012 | Erlass | Erstfassung | KB 10.12.2011 |
 | 22.10.2013 | 27.10.2013 | § 54 | aufgehoben | - |
+| 07.07.2015 | 16.07.2015 | Titel III.3. | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 9 Abs. 1 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 9 Abs. 2 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 9 Abs. 3 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 9 Abs. 4 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 13 Abs. 1 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 13 Abs. 1, lit. a) | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 28 Abs. 2 | eingefügt | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 29 | Titel geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 29 Abs. 1 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 29 Abs. 3 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 30 Abs. 2 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 31 Abs. 1 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 31 Abs. 3 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 31 Abs. 4 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 31 Abs. 5 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 33 Abs. 1 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 33 Abs. 2 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 51 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 52 Abs. 1<sup>bis</sup> | eingefügt | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 52 Abs. 2 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 52 Abs. 3 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 52 Abs. 4 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 53 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 55 Abs. 1 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 56 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 57 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 58 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 59 | aufgehoben | KB 15.07.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | KB 10.12.2011 |
+| Titel III.3. | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 9 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 9 Abs. 2 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 9 Abs. 3 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 9 Abs. 4 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 13 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 13 Abs. 1, lit. a) | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 28 Abs. 2 | 07.07.2015 | 16.07.2015 | eingefügt | KB 15.07.2015 |
+| § 29 | 07.07.2015 | 16.07.2015 | Titel geändert | KB 15.07.2015 |
+| § 29 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 29 Abs. 3 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 30 Abs. 2 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 31 Abs. 1 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 31 Abs. 3 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 31 Abs. 4 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 31 Abs. 5 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 33 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 33 Abs. 2 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 51 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 52 Abs. 1<sup>bis</sup> | 07.07.2015 | 16.07.2015 | eingefügt | KB 15.07.2015 |
+| § 52 Abs. 2 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 52 Abs. 3 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 52 Abs. 4 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 53 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 | § 54 | 22.10.2013 | 27.10.2013 | aufgehoben | - |
+| § 55 Abs. 1 | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 56 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 57 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 58 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
+| § 59 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 
 [^1]: SG 300.100.
 [^2]: SR 811.11.
