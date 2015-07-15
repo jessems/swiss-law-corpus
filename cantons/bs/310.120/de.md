@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2013-10-27"
-source: "https://www.lexfind.ch/tolv/18866/de"
+version: "2015-07-16"
+source: "https://www.lexfind.ch/tolv/18868/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Bewilligungsverordnung
 
 Verordnung über die Fachpersonen und Betriebe im
 Gesundheitswesen (Bewilligungsverordnung)
-Vom 6. Dezember 2011 (Stand 27. Oktober 2013)
+Vom 6. Dezember 2011 (Stand 16. Juli 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 21 bis 49 und § 65 des Gesundheitsgesetzes
 (GesG) vom 21. September 2011 1) und Art. 34ff. des Bundesgesetzes
@@ -59,7 +59,8 @@ II.3. Bewilligungsbehörden
 
 Gesundheitsdienste
 
-Der Bereich Gesundheitsdienste erteilt die Bewilligung zur selbstständigen Berufsausübung für:
+Der Bereich Gesundheitsdienste erteilt die Bewilligung zur
+selbstständigen Berufsausübung für:
 a)
 Ärztinnen und Ärzte, Chiropraktorinnen und Chiropraktoren
 sowie Apothekerinnen und Apotheker;
@@ -104,7 +105,8 @@ Rettungsdienste.
 
 Gesundheitsschutz
 
-Der Bereich Gesundheitsschutz erteilt die Bewilligung zur selbstständigen Berufsausübung für
+Der Bereich Gesundheitsschutz erteilt die Bewilligung zur
+selbstständigen Berufsausübung für
 a)
 Zahnärztinnen und Zahnärzte sowie Tierärztinnen und
 Tierärzte;
@@ -193,24 +195,22 @@ Bewilligung zur selbstständigen Berufsausübung auf die Betreuung
 und Behandlung von Angehörigen und nahen Bekannten eingeschränkt.
 2
 Fachpersonen, die in einem Betrieb in medizinisch oder fachlich
-leitender Stellung tätig waren, werden in Bezug auf Abs. 1 den selbstständigen Bewilligungsinhabern gleichgestellt.
+leitender Stellung tätig waren, werden in Bezug auf Abs. 1 den
+selbstständigen Bewilligungsinhabern gleichgestellt.
 1
 
-III.3. Meldepflicht gemäss Art. 35 MedBG
+III.3. Meldepflicht gemäss Art. 35 MedBG und Art. 23 PsyG 4)
 § 9.
-Meldungen gemäss Art. 35 MedBG sind schriftlich bei der zuständigen Behörde einzureichen.
+Meldungen gemäss Art. 35 Abs. 2 MedBG und Art. 23 Abs. 1
+PsyG sind schriftlich bei der zuständigen Behörde einzureichen. 5)
 2
-Der Meldung gemäss Art. 35 Abs. 1 MedBG sind die Unterlagen
-nach Art. 13 der Verordnung über Diplome, Ausbildung, Weiterbildung und Berufsausübung in den universitären Medizinalberufen vom
-27. Juni 2007 (Medizinalberufeverordnung, MedBV) beizufügen.
+Für Meldungen gemäss Abs. 1 gilt § 11 sinngemäss. 6)
 3
-Für die Meldung gemäss Art. 35 Abs. 2 MedBG gilt Abs. 2 hiervor
-sinngemäss.
+… 7)
 4
-Für universitäre Medizinalpersonen, welche in ausserkantonalen
-Betrieben im Sinne von § 36 Abs. 1 GesG in der medizinischen oder
-fachlichen Leitung eines Betriebs tätig sind, gelten die Abs. 1 bis 3
-sinngemäss.
+Für universitäre Medizinalpersonen sowie Psychotherapeutinnen
+und Psychotherapeuten, welche in ausserkantonalen Betrieben im
+Sinne von § 36 Abs. 1 GesG in der medizinischen oder fachlichen Leitung eines Betriebs tätig sind, gelten die Abs. 1 und 2 sinngemäss. 8)
 1
 
 IV. Bewilligungsverfahren
@@ -219,6 +219,17 @@ IV.1. Bewilligungsgesuch
 Das Bewilligungsgesuch ist der zuständigen Behörde spätestens zwei
 Monate vor der Tätigkeits- oder Betriebsaufnahme schriftlich einzureichen.
 1
+
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+7)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+8)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+4)
+5)
+6)
 
 4
 
@@ -249,7 +260,8 @@ a)
 ein angemessenes Qualitätssicherungssystem nachweisen;
 b)
 eine Haftpflichtversicherung oder eine andere, gleichwertige
-Sicherheit zur Deckung der Ersatzansprüche der Geschädigten und der Rückgriffsansprüche Dritter aus den mit der Tätigkeit verbundenen Risiken nachweisen;
+Sicherheit zur Deckung der Ersatzansprüche der Geschädigten und der Rückgriffsansprüche Dritter aus den mit der
+Tätigkeit verbundenen Risiken nachweisen;
 c)
 die Räumlichkeiten, Einrichtungen und Ausrüstungen der
 Praxis oder des Betriebs beschreiben.
@@ -293,9 +305,10 @@ Weitere Urkunden
 
 Die zuständige Behörde kann bei Bedarf Urkunden einfordern, die
 den Nachweis einer Bewilligungsvoraussetzung gemäss den §§ 32 oder
-36 Abs. 2 GesG oder gemäss MedBG erbringen können, insbesondere:
-a)
-Nachweis über genügende Kenntnisse der deutschen Sprache;
+36 Abs. 2 GesG sowie gemäss MedBG oder PsyG erbringen können,
+insbesondere: 9)
+a) 10) Nachweis über genügende Kenntnisse der deutschen Sprache;
+die Spracherfordernisse des PsyG bleiben vorbehalten;
 b)
 Arztzeugnis, das sich über den Gesundheitszustand der Gesuchstellerin oder des Gesuchstellers oder der Mitglieder der
 medizinischen oder fachlichen Leitung eines Betriebs im Hinblick auf die Berufsausübung ausspricht;
@@ -341,10 +354,17 @@ eine Inspektion der Räumlichkeiten, Einrichtungen und Ausrüstungen durchzufüh
 d)
 eine Fachexpertin oder einen Fachexperten beizuziehen.
 3
-Unvollständig eingereichte Gesuche sind innert einer von der zuständigen Behörde angesetzten Nachfrist zu vervollständigen.
+Unvollständig eingereichte Gesuche sind innert einer von der
+zuständigen Behörde angesetzten Nachfrist zu vervollständigen.
 1
 
+9)
+10)
+
 6
+
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 
 Bewilligungsverordnung
 
@@ -356,7 +376,8 @@ Einrichtungen und Ausrüstungen erteilt.
 5
 Das Gesundheitsdepartement kann für die Durchführung von
 Kontrollen und Inspektionen Kommissionen einsetzen oder geeignete
-externe Stellen beauftragen; diese unterstehen den Weisungen der zuständigen Behörden.
+externe Stellen beauftragen; diese unterstehen den Weisungen der
+zuständigen Behörden.
 4
 
 § 16.
@@ -533,35 +554,44 @@ VII.2. Stellvertretung
 
 Allgemeines
 
-Stellvertreterinnen und Stellvertreter erfüllen die gleichen Voraussetzungen wie die zu vertretende Fachperson; das Stellvertretungsverhältnis ist der zuständigen Behörde unter Beilage der Urkunden gemäss §§ 11 Abs. 1 und 13 zu melden, sofern § 29 nichts anderes bestimmt.
+Stellvertreterinnen und Stellvertreter erfüllen die gleichen Voraussetzungen wie die zu vertretende Fachperson; das Stellvertretungsverhältnis ist der zuständigen Behörde unter Beilage der Urkunden
+gemäss §§ 11 Abs. 1 und 13 zu melden, sofern § 29 nichts anderes bestimmt.
+2
+Für die Stellvertretung in Apotheken kann auf die Anforderungen
+an die praktische unselbstständige Tätigkeit gemäss § 35 Abs. 1 verzichtet werden. 11)
 1
 
-§ 29.
+11)
 
-Stellvertretung in den Gebieten der universitären Medizinalberufe und Drogerie
-
-Die Stellvertretung in den Tätigkeitsgebieten der universitären Medizinalberufe und in den Berufen und Tätigkeiten im Gebiet der Drogerie ist mit Ausnahme von Abs. 2, 3 und 5 bewilligungspflichtig.
-1
+Eingefügt am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 
 10
 
 Bewilligungsverordnung
 
+§ 29.
+
 310.120
 
+Stellvertretung in den Gebieten der universitären Medizinalberufe, Psychotherapie und Drogerie 12)
+
+Die Stellvertretung in den Tätigkeitsgebieten der universitären Medizinalberufe und Psychotherapie sowie in den Berufen und Tätigkeiten im Gebiet der Drogerie ist mit Ausnahme von Abs. 2, 3 und 5 be willigungspflichtig. 13)
+2
 Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur selbstständigen Berufsausübung des
 Kantons Basel-Stadt oder ist sie oder er Mitglied der medizinischen
-oder fachlichen Leitung eines Betriebs im Kanton Basel-Stadt, so genügt eine Meldung an die zuständige Behörde.
+oder fachlichen Leitung eines Betriebs im Kanton Basel-Stadt, so
+genügt eine Meldung an die zuständige Behörde.
 3
 Verfügt die Stellvertreterin oder der Stellvertreter nach Abs. 1 bereits über eine Bewilligung zur selbstständigen Berufsausübung eines
 andern Kantons oder ist sie oder er Mitglied der medizinischen oder
 fachlichen Leitung eines Betriebs in einem anderen Kanton, so genügt
-eine Meldung im Sinne von Art. 35 MedBG auch für die Stellvertretung, welche den Zeitrahmen von 90 Tagen überschreitet (vgl. § 9).
+eine Meldung im Sinne von Art. 35 Abs. 2 MedBG oder Art. 23 Abs. 1
+PsyG auch für die Stellvertretung, welche den Zeitrahmen von 90 Tagen überschreitet (vgl. § 9). 14)
 4
 Die Bewilligung wird unbefristet erteilt.
 5
 Die Stellvertretungstätigkeit in Spitälern ist von der Bewilligungsund Meldepflicht befreit.
-2
+1
 
 VII.3. Assistenz
 § 30.
@@ -572,8 +602,7 @@ Die Assistentin oder der Assistent verfügt über ein Zertifikat gemäss
 § 34.
 2
 Das Assistenzverhältnis ist der zuständigen Behörde unter Beilage
-der Urkunden gemäss §§ 11 Abs. 1 und 13 zu melden, sofern § 31
-nichts anderes bestimmt.
+der Urkunden gemäss §§ 11 Abs. 1 und 13 zu melden. 15)
 3
 Die Assistentin oder der Assistent ist nicht zur Stellvertretung berechtigt.
 4
@@ -587,28 +616,37 @@ im Einzelfall die nötigen Auflagen und Einschränkungen an.
 
 Assistenz in den Gebieten der universitären Medizinalberufe
 
-Die Assistenz in den Gebieten der universitären Medizinalberufe ist
-bewilligungspflichtig mit Ausnahme von Abs. 5.
-2
+… 16)
 Die Assistentin oder der Assistent erfüllt die Bewilligungsvoraussetzungen gemäss Art. 15 und 36 Abs. 1 und 3 MedBG.
-3
-Die Assistentin oder der Assistent ist gemäss § 35 Abs. 3 zu beaufsichtigen; pro Fachperson mit Vollzeitpensum kann die Assistenz im
-Umfang von maximal 200 Stellenprozenten bewilligt werden; diese
-dürfen auf maximal vier Assistentinnen oder Assistenten aufgeteilt
-werden.
-4
-Die Bewilligung wird auf zwei Jahre befristet erteilt; Verlängerungen
-sind möglich.
-5
-Die Assistenztätigkeit in Spitälern ist von der Bewilligungs- und
-Meldepflicht befreit.
 1
+2
+
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+15)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+16)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+12)
+13)
+14)
 
 11
 
 310.120
 
 Medizinalpersonen / Komplementärmedizin
+
+Die Assistentin oder der Assistent ist gemäss § 35 Abs. 3 zu beaufsichtigen; pro Fachperson mit Vollzeitpensum kann die Assistenz im
+Umfang von maximal 200 Stellenprozenten ausgeübt werden; diese
+dürfen auf maximal vier Assistentinnen oder Assistenten aufgeteilt
+werden. 17)
+4
+… 18)
+5
+Die Assistenztätigkeit in Spitälern ist von der Meldepflicht befreit. 19)
+3
 
 VII.4. Praktikum
 § 32.
@@ -626,10 +664,10 @@ Die aufgetragenen fachlichen Tätigkeiten sind dem jeweiligen Ausbildungsstand a
 Praktikum im Gebiet der universitären Medizinalberufe
 
 Die Beschäftigung von Praktikantinnen und Praktikanten im Gebiet
-der universitären Medizinalberufe ausserhalb von Spitälern ist bewilligungspflichtig. Die Bewilligung erfordert den Nachweis des erfolgreichen Bachelorabschlusses an einer Ausbildungsstätte nach § 34
-Abs. 1 Bst. a in Verbindung mit § 34 Abs. 2 und 3.
+der universitären Medizinalberufe ausserhalb von Spitälern ist meldepflichtig. Die Praktikantin oder der Praktikant verfügt über einen Bachelorabschluss an einer Ausbildungsstätte nach § 34 Abs. 1 Bst. a in
+Verbindung mit § 34 Abs. 2 und 3. 20)
 2
-Die Bewilligung wird auf sechs Monate befristet erteilt; Verlängerungen sind möglich.
+… 21)
 1
 
 VIII. Anforderungen an die Aus- und Weiterbildung und an die
@@ -642,8 +680,29 @@ a)
 Hochschule für universitäre Medizinalberufe gemäss Art. 2
 MedBG oder für das selbstständige Führen eines medizinischen Laboratoriums (Master oder entsprechender altrechtlicher Titel);
 b)
-Hochschule oder Fachhochschule für Psychologieberufe gemäss Art. 2ff. PsyG;
+Hochschule oder Fachhochschule für Psychologieberufe
+gemäss Art. 2ff. PsyG;
+1
+
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+20)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+21)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+17)
+18)
+19)
+
+12
+
+Bewilligungsverordnung
+
+310.120
+
 c)
+
 Fachhochschule für Berufe und Tätigkeiten in den Gebieten
 Augenoptik (Optometrie), Ergotherapie, Ernährungsberatung, Logopädie, Physiotherapie oder Geburtshilfe (Bachelor
 oder entsprechender altrechtlicher Titel);
@@ -655,14 +714,7 @@ höheren Fachschule für Berufe und Tätigkeiten in den Gebieten Dentalhygiene, 
 Krankenpflege oder des Rettungswesens (Diplom HF);
 f)
 vom Gesundheitsdepartement anerkannten Ausbildungsstätte für Berufe und Tätigkeiten im Gebiet Zahnprothetik (Diplom).
-1
-
-12
-
-Bewilligungsverordnung
-
-310.120
-
+2
 Ist das Zertifikat nach altrechtlichen Standards erlangt worden oder
 handelt es sich um ein ausländisches Zertifikat, ist es dem entsprechenden Zertifikat in Abs. 1 gleichgestellt, wenn es von der zuständigen eidgenössischen oder interkantonalen Behörde oder Institution
 als gleichwertig anerkannt wurde.
@@ -675,7 +727,6 @@ Bestimmung des § 52.
 5
 Wer beantragt, medizinische Ferndienstleistungen vom Kanton Basel-Stadt aus zu erbringen, hat ein Zertifikat gemäss den Abs. 1 bis 4 in
 dem Gebiet nachzuweisen, in welchem die medizinische Ferndienstleistung erbracht werden soll.
-2
 
 VIII.2. Nachweis der praktischen unselbstständigen Tätigkeit
 § 35.
@@ -695,10 +746,6 @@ Alternativ- und Komplementärmedizin.
 Sofern diese Verordnung nichts anderes bestimmt, hat die fachliche
 Anleitung und Aufsicht durch eine Fachperson zu erfolgen, welche die
 Bewilligungsvoraussetzungen gemäss § 32 GesG für die entsprechende Tätigkeit erfüllt.
-4
-Fachpersonen, welche ein Zertifikat gemäss § 34 Abs. 2 oder 3 besitzen, können verpflichtet werden, eine praktische unselbstständige Tätigkeit im Sinne von Abs. 2 auszuüben, bevor ihnen die selbstständige
-Berufsausübung oder die Mitgliedschaft in der medizinischen oder
-fachlichen Leitung eines Betriebs gestattet wird.
 1
 
 13
@@ -706,6 +753,11 @@ fachlichen Leitung eines Betriebs gestattet wird.
 310.120
 
 Medizinalpersonen / Komplementärmedizin
+
+Fachpersonen, welche ein Zertifikat gemäss § 34 Abs. 2 oder 3 besitzen, können verpflichtet werden, eine praktische unselbstständige
+Tätigkeit im Sinne von Abs. 2 auszuüben, bevor ihnen die selbstständige Berufsausübung oder die Mitgliedschaft in der medizinischen oder
+fachlichen Leitung eines Betriebs gestattet wird.
+4
 
 IX. Bestimmungen zu den Betrieben
 IX.1. Medizinische oder fachliche Leitung
@@ -724,7 +776,8 @@ ab.
 IX.2. Betriebskonzept und Stellenplan
 § 37.
 Das Betriebskonzept gewährleistet die strukturellen und fachlichen
-Voraussetzungen für eine medizinisch oder fachlich zweckmässige Tätigkeitsausübung.
+Voraussetzungen für eine medizinisch oder fachlich zweckmässige
+Tätigkeitsausübung.
 2
 Der Stellenplan gewährleistet die personellen Voraussetzungen für
 die Führung des jeweiligen Betriebs.
@@ -823,8 +876,10 @@ zur selbstständigen Berufsausübung erfüllt.
 Supervision
 
 Anstelle einer praktischen unselbstständigen Tätigkeit gemäss § 35
-Abs. 2 Bst. b kann die Gesuchstellerin oder der Gesuchsteller nachweisen, dass sie oder er die medizinische Massage selbstständig während zwei Jahren in fachlicher Begleitung einer Fachperson ausgeübt
-hat, welche die Bewilligungsvoraussetzungen der selbstständigen Berufsausübung in der medizinischen Massage, Chiropraktik oder Physiotherapie erfüllt und mindestens fünf Jahre im entsprechenden Gebiet tätig war.
+Abs. 2 Bst. b kann die Gesuchstellerin oder der Gesuchsteller nachweisen, dass sie oder er die medizinische Massage selbstständig
+während zwei Jahren in fachlicher Begleitung einer Fachperson ausgeübt hat, welche die Bewilligungsvoraussetzungen der selbstständigen Berufsausübung in der medizinischen Massage, Chiropraktik oder
+Physiotherapie erfüllt und mindestens fünf Jahre im entsprechenden
+Gebiet tätig war.
 2
 Während der Supervision hat mindestens alle 15 Tage ein Beratungsgespräch stattzufinden.
 3
@@ -833,7 +888,8 @@ Während der Supervision hat mindestens alle 15 Tage ein Beratungsgespräch stat
 Die Protokolle sind vierteljährlich der zuständigen Behörde einzureichen.
 5
 Die Gesuchstellerin oder der Gesuchsteller erhält für die Zeit der
-Supervision eine provisorische und befristete Bewilligung zur selbstständigen Berufsausübung.
+Supervision eine provisorische und befristete Bewilligung zur
+selbstständigen Berufsausübung.
 1
 
 X.6. Psychotherapie
@@ -911,184 +967,94 @@ Die zuständige Behörde führt eine Liste mit den gemeldeten Fachpersonen, Betr
 Sie kann jederzeit Massnahmen im Sinne von § 21 ergreifen.
 1
 
-17
+§ 51. 22)
 
-310.120
-§ 51.
-
-Medizinalpersonen / Komplementärmedizin
+22)
 
 Fachkommission nicht ärztliche Alternativ- und Komplementärmedizin
 
-Die Fachkommission nicht ärztliche Alternativ- und Komplementärmedizin wird vom Gesundheitsdepartement eingesetzt und besteht
-aus sieben bis neun Mitgliedern; sie setzt sich wie folgt zusammen:
-a)
-Kantonsärztin oder Kantonsarzt (Vorsitz);
-b)
-eine Ärztin oder ein Arzt;
-c)
-eine Naturwissenschafterin oder ein Naturwissenschafter;
-d)
-vier bis sechs Fachpersonen mit Berufserfahrung im Bereich
-nicht ärztliche Alternativ- und Komplementärmedizin.
-2
-Die Fachkommission führt Prüfungen durch und entscheidet im Einzelfall, ob eine Gesuchstellerin oder ein Gesuchsteller über ein genügendes Zertifikat und über genügende Fähigkeitsnachweise im Sinne
-von § 52 verfügt.
-1
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 
+17
+
+310.120
 § 52.
+
+Medizinalpersonen / Komplementärmedizin
 
 Zertifikat und Fähigkeitsnachweise
 
 Als Zertifikat im Sinne von § 11 Abs. 1 Bst. a gilt der eidgenössisch
 oder interkantonal anerkannte in- oder ausländische Nachweis des erfolgreichen Abschlusses einer Ausbildung für die in § 49 genannten
 Fachrichtungen.
+1bis
+Der Bereich Gesundheitsdienste entscheidet im Einzelfall, ob eine
+Gesuchstellerin oder ein Gesuchsteller über ein genügendes Zertifikat
+und über genügende Fähigkeitsnachweise im Sinne von Abs. 1 verfügt. 23)
 2
-Zudem wird die Bewilligung erteilt, wenn sich die Gesuchstellerin
-oder der Gesuchsteller über eine entsprechende Ausbildung und den
-erfolgreichen Abschluss einer kantonalen Prüfung in nicht ärztlicher
-Alternativ- und Komplementärmedizin ausweisen kann.
+… 24)
 3
-Auf die Prüfung gemäss Abs. 2 kann verzichtet werden, wenn die
-Fachkommission nicht ärztliche Alternativ- und Komplementärmedizin die vorgelegten Zertifikate als für die Berufsausübung genügend
-erachtet; sie richtet sich dabei nach den Anforderungen der kantonalen Prüfung gemäss § 53.
+… 25)
 4
-Bewilligungen, die gemäss Abs. 2 oder 3 erteilt werden, gelten bis
-fünf Jahre nach Einführung eines eidgenössisch oder interkantonal
-anerkannten Zertifikats im entsprechenden Gebiet der nicht ärztlichen Alternativ- und Komplementärmedizin; ist das Zertifikat gemäss
-Abs. 2 oder 3 dem eidgenössischen oder interkantonal anerkannten
-Zertifikat gleichwertig, so wird die Bewilligung erneuert.
+… 26)
 1
 
-§ 53.
+§ 53. 27)
 
 Kantonale Prüfung in nicht ärztlicher Alternativ- und
 Komplementärmedizin
 
-Die kantonalen Prüfungen in nicht ärztlicher Alternativ- und Komplementärmedizin beziehen sich auf allgemeine Regeln der:
-a)
-Heilkunde;
-b)
-Anamnese;
-c)
-Diagnose;
-d)
-jeweiligen Therapieform;
-e)
-Rechtskunde.
+XI. Übergangs- und Schlussbestimmungen
+XI.1. Gebühren
+§ 54. 28)
+
+XI.2. Stellvertretung Drogerie
+§ 55.
+Während sechs Jahren nach Wirksamkeit dieses Erlasses können
+Stellvertretungen in Drogerien während 40% der allgemein üblichen
+Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen und eine von der Kantonsapothekervereinigung Schweiz anerkannte Zusatzausbildung besucht haben, welche dazu befähigt, befristet die fachtechnische Verantwortung in einer Drogerie zu übernehmen. 29)
 2
-Die Prüfung besteht aus einem schriftlichen Teil und kann mit einem
-mündlichen Teil ergänzt werden.
-3
-Jährlich wird mindestens eine Prüfung durchgeführt.
+Während dieser Zeit muss die fachliche Rücksprache mit der Bewilligungsinhaberin oder dem Bewilligungsinhaber, der fachlichen Leitung oder einer Stellvertretung gemäss § 29 gewährleistet werden.
 1
+
+Eingefügt am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+26)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+27)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+28)
+§ 54 aufgehoben durch § 17 Abs. 1 lit. a der Verordnung über die Gebühren
+im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
+29)
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+23)
+24)
+25)
 
 18
 
 Bewilligungsverordnung
+3
 
 310.120
 
-Die schriftlichen Prüfungen können gemeinsam mit anderen Kantonen durchgeführt werden.
-5
-Das Gesundheitsdepartement erlässt ein Prüfungsreglement.
-4
-
-XI. Übergangs- und Schlussbestimmungen
-XI.1. Gebühren
-§ 54. 4)
-
-XI.2. Stellvertretung Drogerie
-§ 55.
-Während fünf Jahren nach Wirksamkeit dieses Erlasses können Stellvertretungen in Drogerien während 40% der allgemein üblichen Wochenöffnungszeiten von Drogistinnen oder Drogisten mit eidgenössischem Fähigkeitszeugnis ausgeübt werden, wenn sie den Nachweis einer zweijährigen praktischen unselbstständigen Tätigkeit erbringen
-und eine von der Kantonsapothekervereinigung Schweiz anerkannte
-Zusatzausbildung besucht haben, welche dazu befähigt, befristet die
-fachtechnische Verantwortung in einer Drogerie zu übernehmen.
-2
-Während dieser Zeit muss die fachliche Rücksprache mit der Bewilligungsinhaberin oder dem Bewilligungsinhaber, der fachlichen Leitung oder einer Stellvertretung gemäss § 29 gewährleistet werden.
-3
 Die Stellvertretung gemäss Abs. 1 ist bewilligungspflichtig.
-1
 
 XI.3. Psychotherapie
-§ 56.
-Bis zum Inkrafttreten des PsyG gelten anstelle von § 34 Abs. 1 Bst. b
-und § 47 die nachfolgenden §§ 57 bis 59.
-1
-
-§ 57.
+§ 56. 30)
+§ 57. 31)
 
 Fachkommission Psychotherapie
 
-Die Fachkommission Psychotherapie ist paritätisch aus Fachärztinnen und Fachärzten und Psychologinnen und Psychologen zusammengesetzt.
-2
-Die Bestellung der Mitglieder erfolgt aufgrund der Vereinbarung mit
-der Volkswirtschafts- und Gesundheitsdirektion des Kantons Basel-Landschaft.
-3
-Die Kantonsärztinnen oder die Kantonsärzte der Kantone Basel-Landschaft und Basel-Stadt führen alternierend den Vorsitz.
-1
-
-4)
-
-§ 54 aufgehoben durch § 17 Abs. 1 lit. a der Verordnung über die Gebühren
-im Gesundheitswesen vom 22. 10. 2013 (wirksam seit 27. 10. 2013).
-
-19
-
-310.120
-
-Medizinalpersonen / Komplementärmedizin
-
-Die Vertreterinnen und Vertreter des Kantons Basel-Stadt werden
-auf Antrag des Gesundheitsdepartements vom Regierungsrat gewählt.
-4
-
-§ 58.
+§ 58. 32)
 
 Zertifikat und Kenntnisse
 
-Als Zertifikat im Sinne von § 11 Abs. 1 Bst. a gilt der Nachweis des
-erfolgreichen Abschlusses einer Ausbildung an einer schweizerischen
-oder an einer vergleichbaren ausländischen Hochschule in Psychologie oder in einer entsprechenden Fächerverbindung.
-2
-Die Fachkommission Psychotherapie entscheidet im Einzelfall über
-die ausnahmsweise Anerkennung einer von dieser Bestimmung abweichenden Grundausbildung.
-3
-Zusätzlich sind folgende Kenntnisse sowie Aus- und Weiterbildungen
-nachzuweisen:
-a)
-ausreichende theoretische Kenntnisse im Gesamtbereich der
-psychischen Erkrankungen auf wissenschaftlich anerkannter
-Grundlage;
-b)
-einjährige praxisorientierte Weiterbildung, wovon mindestens
-ein halbes Jahr bei einer psychiatrischen Einrichtung absolviert wurde;
-c)
-Ausbildung in Psychotherapie, welche auf einer wissenschaftlich anerkannten Psychotherapiemethode basiert, deren
-Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt und die vertiefte Anwendung der gewählten Methoden auf die eigene Person sowie auf andere Personen umfasst;
-die Fachkommission Psychotherapie beurteilt diese Ausbildung in qualitativer und quantitativer Hinsicht und berücksichtigt dabei die Ausbildungsanforderungen der entsprechenden Fachrichtungen.
-4
-Die Vorlage einer Bewilligung zur selbstständigen Berufsausübung
-des Kantons Basel-Landschaft gilt als Nachweis der in den Abs. 1 bis 3
-geforderten Voraussetzungen.
-1
-
-§ 59.
+§ 59. 33)
 
 Bewilligungserteilung
-
-Die Fachkommission Psychotherapie entscheidet, ob die Gesuchstellerin oder der Gesuchsteller die Anforderungen dieser Verordnung erfüllt und stellt Antrag auf Erteilung der Bewilligung.
-2
-Die zuständige Behörde entscheidet ohne Antrag der Fachkommission Psychotherapie, wenn die Gesuchstellerin oder der Gesuchsteller
-die Bewilligungsvoraussetzungen von § 32 Abs. 1 Bst. b und c GesG
-nicht erfüllt oder wenn eine Bewilligung zur selbstständigen Berufsausübung des Kantons Basel-Landschaft vorliegt.
-1
-
-20
-
-Bewilligungsverordnung
-
-310.120
 
 XI.4. Änderung und Aufhebung bisheriger Erlasse
 § 60.
@@ -1096,7 +1062,7 @@ XI.4. Änderung und Aufhebung bisheriger Erlasse
 
 Folgende Erlasse werden geändert oder aufgehoben:
 a)
-§§ 1 bis 5 der Verordnung betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexverordnung) vom 1. Februar 1994 5);
+§§ 1 bis 5 der Verordnung betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexverordnung) vom 1. Februar 1994 34);
 b)
 Verordnung betreffend das Verfahren bei Erteilung von Bewilligungen zur selbstständigen Tätigkeit als Ärztin oder Arzt
 (Ärztliche Berufsausübungs-Verordnung) vom 27. März 2001;
@@ -1119,22 +1085,36 @@ Durchführung von klinischen Studien mit Arzneimitteln vom
 i)
 Verordnung betreffend Betrieb medizinisch-chemischer, hämatologischer und ähnlicher Laboratorien vom 15. November
 1960;
+
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+33)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+34)
+SG 329.110.
+30)
+31)
+32)
+
+19
+
+310.120
 j)
-Verordnung betreffend den Betrieb von Alters- und Pflegeheimen (Alters- und Pflegeheimverordnung) vom 11. Dezember 1990;
 k)
-Verordnung zum Spitalgesetz vom 4. Mai 1982;
 l)
+m)
+
+Medizinalpersonen / Komplementärmedizin
+
+Verordnung betreffend den Betrieb von Alters- und Pflegeheimen (Alters- und Pflegeheimverordnung) vom 11. Dezember 1990;
+Verordnung zum Spitalgesetz vom 4. Mai 1982;
 Verordnung über die Apotheken (Apothekenverordnung)
 vom 18. Mai 1982;
-m)
 Verordnung über die Drogerien (Drogerieverordnung) vom 7.
 September 2004.
 
 Schlussbestimmung
 Diese Verordnung ist zu publizieren. Sie wird am 1. Januar 2012 wirksam.
 
-5)
-
-SG 329.110.
-
-21
+20
