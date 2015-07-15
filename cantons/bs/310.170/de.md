@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.170"
 title: "Verordnung über die Gebühren im Gesundheitswesen"
 lang: "de"
-version: "2013-10-27"
-source: "https://www.lexfind.ch/tolv/19269/de"
+version: "2015-07-16"
+source: "https://www.lexfind.ch/tolv/19271/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4468"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gebühren im Gesundheitswesen: Verordnung
 310.170
 
 Verordnung über die Gebühren im Gesundheitswesen
-Vom 22. Oktober 2013 (Stand 27. Oktober 2013)
+Vom 22. Oktober 2013 (Stand 16. Juli 2015)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 34 Abs. 4 und Art. 65 Abs. 1 des Bundesgesetzes
 über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)
@@ -24,7 +24,7 @@ Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 4),
 beschliesst:
 
 I. Bewilligungspflichtige Tätigkeiten und Betriebe
-§ 1.
+§ 1
 
 Selbstständige Berufsausübung
 
@@ -66,7 +66,7 @@ SG 834.400.
 1
 
 310.170
-§ 2.
+§ 2
 
 Medizinalpersonen / Komplementärmedizin
 
@@ -77,7 +77,7 @@ Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember 2011
 beträgt die Hälfte der Gebühren gemäss § 1.
 1
 
-§ 3.
+§ 3
 
 Betriebe
 
@@ -121,7 +121,7 @@ Ist die Bewilligungsnehmerin oder der Bewilligungsnehmer bereits
 in einem anderen Kanton zugelassen, wird keine Gebühr erhoben.
 1
 
-§ 4.
+§ 4
 
 Stellvertretungsbewilligung
 
@@ -130,7 +130,7 @@ oder Stellvertreter gemäss § 29 Abs. 1 Bewilligungsverordnung beträgt
 Fr. 150.
 1
 
-§ 5.
+§ 5
 
 Herstellungsbewilligung
 
@@ -143,7 +143,7 @@ b)
 für die Herstellung von allen anderen Arzneimitteln Fr. 400
 1
 
-§ 6.
+§ 6
 
 Detailhandelsbewilligung und Abgabebewilligung
 
@@ -162,14 +162,14 @@ Die Gebühr für die Bewilligung der Abgabe von Heilmitteln an Ausstellungen und
 200.
 2
 
-§ 7.
+§ 7
 
 Versandhandelsbewilligung
 
 Die Gebühr für die Bewilligung des Versandhandels mit Arzneimitteln gemäss § 17 Heilmittelverordnung beträgt Fr. 500 bis 2’000.
 1
 
-§ 8.
+§ 8
 
 Betäubungsmittelbewilligung
 
@@ -179,7 +179,7 @@ BetmG beträgt Fr. 200 bis 1'000.
 Die Gebühr für den Bezug von Betäubungsmittelrezeptblöcken beträgt Fr. 30 pro Rezeptblock.
 1
 
-§ 9.
+§ 9
 
 Bewilligung zur Lagerung von Blut und Blutprodukten
 
@@ -188,7 +188,7 @@ Die Gebühr für die Bewilligung zur Lagerung von Blut und Blutprodukten gemäss
 Die Gebühr für die Erneuerung der Bewilligung beträgt Fr. 200.
 1
 
-§ 10.
+§ 10
 
 Fortpflanzungsmedizin
 
@@ -197,7 +197,7 @@ Dezember 1998 beträgt Fr. 700.
 1
 
 II. Bewilligungsänderungen
-§ 11.
+§ 11
 
 Veränderte Verhältnisse
 
@@ -211,7 +211,7 @@ Fr. 200-500
 1
 
 III. Meldungen und Bescheinigungen
-§ 12.
+§ 12
 
 Meldungen
 
@@ -230,7 +230,7 @@ gemäss § 29 Abs. 2 und 3 sowie § 30 Abs. 2 Bewilligungsverordnung
 beträgt Fr. 100.
 2
 
-§ 13.
+§ 13
 
 Bescheinigungen
 
@@ -240,8 +240,8 @@ Die Gebühr für die Beglaubigung von ärztlichen Zeugnissen oder
 Rezepten beträgt Fr. 30.
 1
 
-IV. Inspektionen, Kontrollen, Prüfungen
-§ 14.
+IV. Inspektionen, Kontrollen 5)
+§ 14
 
 Inspektionen und Kontrollen
 
@@ -257,21 +257,12 @@ Nordwestschweiz (RHI) durchgeführt, richtet sich die Gebühr nach
 dessen Gebührenreglement vom 22. März 2004.
 1
 
-§ 15.
+§ 15 6)
 
 Prüfungen in nicht ärtzlicher Alternativ- und Komplementärmedizin
 
-Die Gebühr für Prüfungen in nicht ärztlicher Alternativ- und Komplementärmedizin gemäss § 53 Bewilligungsverordnung beträgt:
-a)
-für die schriftliche Prüfung
-Fr. 500
-b)
-für die mündliche Prüfung
-Fr. 500
-1
-
 V. Tarifaufsicht
-§ 16.
+§ 16
 
 Tariffestsetzung sowie Genehmigung und Verlängerung
 von Tarifverträgen
@@ -283,27 +274,32 @@ b)
 wenn sie für mehrere Verfahren derselben Art geschuldet ist,
 die sich inhaltlich gleichen und in der gleichen Tarifperiode
 rechtshängig gemacht worden sind.
+2
+Die Gebühr für die Verfahren der Genehmigung und der Verlängerung von Tarifverträgen gemäss Art. 46 Abs. 4 und Art. 47 Abs. 3 des
+Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März
+1994 beträgt pro Parteiseite des Tarifvertrages Fr. 75.
 1
 
+5)
+6)
+
 4
+
+Fassung vom 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
+Aufgehoben am 7. Juli 2015, wirksam seit 16. Juli 2015 (KB 15.07.2015)
 
 Gebühren im Gesundheitswesen: Verordnung
 
 310.170
 
-Die Gebühr für die Verfahren der Genehmigung und der Verlängerung von Tarifverträgen gemäss Art. 46 Abs. 4 und Art. 47 Abs. 3 des
-Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März
-1994 beträgt pro Parteiseite des Tarifvertrages Fr. 75.
-2
-
 VI. Änderung und Aufhebung bisherigen Rechts
-§ 17.
-Folgende Erlasse werden geändert: 5)
+§ 17
+Folgende Erlasse werden geändert: 7)
 a)
 Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember
-2011 6);
+2011 8);
 b)
-Heilmittelverordnung vom 6. Dezember 2011 7).
+Heilmittelverordnung vom 6. Dezember 2011 9).
 2
 Folgende Erlasse werden aufgehoben:
 a)
@@ -319,15 +315,15 @@ Verordnung über die Gebühren der Prüfung in nicht ärztlicher Alternativ- und
 
 VII. Schlussbestimmung
 
-Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 8)
+Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 10)
 
 Diese Änderungen werden hier nicht abgedruckt.
 SG 310.120.
 SG 340.100.
-8)
+10)
 Wirksam seit 27. 10. 2013.
-5)
-6)
 7)
+8)
+9)
 
 5
