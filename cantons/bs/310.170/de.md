@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.170"
 title: "Verordnung über die Gebühren im Gesundheitswesen"
 lang: "de"
-version: "2013-10-27"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.170/versions/2730/show_as_json"
+version: "2015-07-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.170/versions/3513/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4468"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Gebühren im Gesundheitswesen
 
-Vom 22. Oktober 2013 (Stand 27. Oktober 2013)
+Vom 22. Oktober 2013 (Stand 16. Juli 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -118,7 +118,7 @@ beschliesst:
 
 <sup>2</sup> Die Gebühr für die Beglaubigung von ärztlichen Zeugnissen oder Rezepten beträgt Fr. 30.
 
-# IV. Inspektionen, Kontrollen, Prüfungen
+# IV. Inspektionen, Kontrollen \*
 
 ###### § 14 Inspektionen und Kontrollen
 
@@ -128,12 +128,7 @@ beschliesst:
 
 <sup>3</sup> Wird die Inspektion durch das Regionale Heilmittelinspektorat Nordwestschweiz (RHI) durchgeführt, richtet sich die Gebühr nach dessen Gebührenreglement vom 22. März 2004.
 
-###### § 15 Prüfungen in nicht ärtzlicher Alternativ- und Komplementärmedizin
-
-<sup>1</sup> Die Gebühr für Prüfungen in nicht ärztlicher Alternativ- und Komplementärmedizin gemäss § 53 Bewilligungsverordnung beträgt:
-
-- a) für die schriftliche Prüfung
-- b) für die mündliche Prüfung
+###### § 15 \* …
 
 # V. Tarifaufsicht
 
@@ -172,12 +167,16 @@ KB 26.10.2013
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 22.10.2013 | 27.10.2013 | Erlass | Erstfassung | KB 26.10.2013 |
+| 07.07.2015 | 16.07.2015 | Titel IV. | geändert | KB 15.07.2015 |
+| 07.07.2015 | 16.07.2015 | § 15 | aufgehoben | KB 15.07.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.10.2013 | 27.10.2013 | Erstfassung | KB 26.10.2013 |
+| Titel IV. | 07.07.2015 | 16.07.2015 | geändert | KB 15.07.2015 |
+| § 15 | 07.07.2015 | 16.07.2015 | aufgehoben | KB 15.07.2015 |
 
 [^1]: SR 812.21.
 [^2]: SG 153.800.
