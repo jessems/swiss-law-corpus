@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.211"
 title: "Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.211/versions/853/show_as_json"
+version: "2015-07-18"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.211/versions/1453/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19814"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersona
 
 (Personalverordnung)
 
-Vom 12. Dezember 1994 (Stand 1. Januar 2012)
+Vom 12. Dezember 1994 (Stand 18. Juli 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -27,15 +27,30 @@ beschliesst:
 
 ###### § 1 Öffentlich-rechtliches Arbeitsverhältnis
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die im Sinne des Personalgesetzes und dieser Verordnung in einem öffentlich-rechtlichen Arbeitsverhältnis stehen, sind das Verwaltungspersonal einschliesslich der Landschreiberin/des Landschreibers, das Lehrpersonal der kantonalen Schulen sowie das Justizpersonal einschliesslich der vom Volk gewählten hauptamtlichen Richterinnen und Richter.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die im Sinne des Personalgesetzes und dieser Verordnung in einem öffentlich-rechtlichen Arbeitsverhältnis stehen, sind \*
+
+- a) \* das Verwaltungspersonal einschliesslich der Landschreiberin, des Landschreibers;
+- b) \* das Lehrpersonal der kantonalen Schulen;
+- c) \* das Justizpersonal einschliesslich der vom Volk gewählten hauptamtlichen Richterinnen und Richter;
+- d) \* die Datenschutzbeauftragte, der Datenschutzbeauftragte, deren bzw. dessen Stellvertretung sowie die Mitarbeiterinnen, Mitarbeiter der Datenschutzstelle;
+- e) \* die Ombudsperson, deren Stellvertretung sowie die Mitarbeiterinnen und Mitarbeiter der Ombudsstelle;
+- f) \* Praktikantinnen und Praktikanten sowie Auditorinnen und Auditoren;
+- g) \* Aushilfspersonal;
+- h) \* Hilfskräfte.
+
+<sup>2</sup> Auf die Mitarbeiterinnen und Mitarbeiter gemäss Abs. 1 Bst. c bis e sind die personalrechtlichen Bestimmungen nur insoweit anwendbar, als es mit den entsprechenden spezialgesetzlichen Regelungen[^2] vereinbar ist. \*
+
+<sup>3</sup> Beim Aushilfspersonal handelt es sich um Personen, die stellvertretend die Arbeit vorübergehend ausfallender Mitarbeiterinnen und Mitarbeiter übernehmen (z. B. bei Krankheit, Militärdienst, Beurlaubung). \*
+
+<sup>4</sup> Hilfskräfte sind Personen, die zur Erledigung eines vorübergehenden ausserordentlichen Arbeitsanfalls oder im Büroreinigungsdienst und dgl. befristet und/oder stundenweise angestellt sind. \*
 
 ###### § 2 Zivilrechtliches Arbeitsverhältnis
 
-<sup>1</sup> Lehrlinge sind Personen, die befristet zum Zwecke ihrer Ausbildung beim Kanton tätig sind. Praktikantinnen und Praktikanten sowie Auditorinnen und Auditoren sind bezüglich der Art des Arbeitsverhältnisses (zivilrechtlicher Vertrag) den Lehrlingen gleichgestellt.
+<sup>1</sup> Lernende sind Personen, die befristet zum Zwecke ihrer Ausbildung beim Kanton in einem zivilrechtlichen Arbeitsverhältnis gemäss Art. 344 ff. OR [^3] tätig sind. \*
 
-<sup>2</sup> Beim Aushilfspersonal handelt es sich um Personen, die stellvertretend die Arbeit vorübergehend ausfallender Mitarbeiterinnen und Mitarbeiter übernehmen (z.B. bei Krankheit, Militärdienst, Beurlaubung).
+<sup>2</sup> … \*
 
-<sup>3</sup> Hilfskräfte sind Personen, die zur Erledigung eines vorübergehenden ausserordentlichen Arbeitsanfalles, im Büroreinigungsdienst und dgl. stundenweise angestellt werden.
+<sup>3</sup> … \*
 
 ###### § 3 Zuständigkeiten
 
@@ -43,37 +58,73 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat, das Obergericht und das Verwaltungsgericht können ihre gesetzlichen Zuständigkeiten an Direktionen sowie an die Ämter und Abteilungen gemäss Gesetz über die Organisation der Staatsverwaltung delegieren. Eine weitergehende Delegation ist nur mit dem Einverständnis des Regierungsrates, im Bereich der Justizverwaltung mit dem Einverständnis des Obergerichts bzw. des Verwaltungsgerichts zulässig.
 
+<sup>3</sup> Die Leiterinnen und Leiter der Ämter sind verantwortlich für die ordnungsgemässe Führung und Aufbewahrung der Personaldossiers ihrer Mitarbeiterinnen und Mitarbeiter. Für die Personaldossiers der Amtsleiterinnen und Amtsleiter ist die zuständige Direktionsvorsteherin bzw. der zuständige Direktionsvorsteher verantwortlich. Die Verantwortlichen können die damit zusammenhängenden Aufgaben delegieren. \*
+
+<sup>4</sup> Die zuständigen Stellen führen die Personaldossiers nach den Vorgaben und Grundsätzen der Verordnung über die Aktenführung[^4]. Die Dossiers werden entweder unter Verwendung des hierfür vom Personalamt zur Verfügung gestellten Systems vollständig elektronisch oder vollständig physisch geführt. \*
+
+<sup>5</sup> Das Personalamt führt eine Datensammlung mit Kopien der ihm zugestellten gehaltsrelevanten Personalakten. \*
+
 ###### § 3a \* Koordination
 
-<sup>1</sup> Der Regierungsrat erlässt Weisungen, die für den rechtsgleichen Vollzug des Personalrechts nötig sind. Die Finanzdirektion erlässt ein entsprechendes Handbuch.
+<sup>1</sup> Der Regierungsrat erlässt Weisungen, die für den rechtsgleichen Vollzug des Personalrechts nötig sind. \*
 
-<sup>2</sup> Die Direktionen, die Staatskanzlei und die Ämter treffen die personalrelevanten Entscheide nach Rücksprache mit dem Personalamt.
+<sup>2</sup> Die Direktionen, die Staatskanzlei und die Ämter treffen die personalrelevanten Entscheide nach Rücksprache mit dem Personalamt. Es sind dies insbesondere \*
+
+- a) \* Festlegung der Anstellungsbedingungen und Besoldungseinreihungen;
+- b) \* Beförderungen;
+- c) \* personalrechtliche Massnahmen;
+- d) \* Modalitäten einer einvernehmlichen Auflösung;
+- e) \* Abschluss einer Weiterbildungsvereinbarung.
+
+<sup>2a</sup> Von der Pflicht zur Rücksprache ausgenommen sind personalrelevante Entscheide im Bereich der Justizverwaltung, der Datenschutzstelle sowie der Ombudsstelle. \*
 
 <sup>3</sup> Stellt das Personalamt im Einzelfall fest, dass personalrechtliche Bestimmungen verletzt oder nicht einheitlich angewendet werden, versucht es, eine Einigung zu erzielen. Gelingt dies nicht, erstattet das Personalamt der Finanzdirektion Bericht. Die Finanzdirektion legt das Geschäft dem Regierungsrat zum Entscheid vor. Zudem entscheidet der Regierungsrat in Fragen grundsätzlicher personalrechtlicher Bedeutung. \*
 
-<sup>4</sup> Das Personalamt führt eine Sammlung der wichtigsten personalrechtlichen Entscheide und berichtet regelmässig der Finanzdirektion zuhanden des Regierungsrates über die Einhaltung und die einheitliche Anwendung der personalrechtlichen Bestimmungen. \*
+<sup>4</sup> Das Personalamt führt ein Personalhandbuch sowie eine Sammlung der wichtigsten personalrechtlichen Entscheide und berichtet der Finanzdirektion zuhanden des Regierungsrats regelmässig über die Einhaltung und die einheitliche Anwendung der personalrechtlichen Bestimmungen. \*
 
 <sup>5</sup> Um eine einheitliche Anwendung des Personalrechts zu überprüfen, kann das Personalamt kantonale Personal-Datensammlungen auswerten, namentlich im zentralen Personalinformationssystem.
 
+###### § 3b \* Aufgaben des Personalamts
+
+<sup>1</sup> Das Personalamt
+
+- a) erarbeitet und begutachtet rechtsetzende Erlasse, Richtlinien sowie Weisungen und bearbeitet grundsätzlich Fragen und Massnahmen im Personalwesen;
+- b) stellt die Auslegung und Anwendung des Personalrechts und der Lohnordnung nach rechtsgleichen und wirtschaftlichen Grundsätzen sicher, namentlich durch die Koordination der Praxis zwischen den Direktionen und die Abgabe von Empfehlungen;
+- c) betreibt das zentrale Personalinformationssystem sowie die zentrale Lohnverarbeitung;
+- d) plant und entwickelt in Zusammenarbeit mit weiteren Stellen organisatorische, administrative und technische Hilfsmittel für die Personalführung und -förderung;
+- e) begutachtet Fragen aus den einzelnen Arbeitsverhältnissen und nimmt mittels Mitberichten in personalrechtlichen Rechtsmittelverfahren Stellung;
+- f) plant und organisiert die zentrale Weiterbildung, führt Schulungsmassnahmen durch oder gibt sie Dritten in Auftrag;
+- g) koordiniert und überwacht die Ausbildung von kaufmännischen Lernenden, unterstützt die Berufsbildenden in allen anderen Lehrberufen sowie bei Praktika und berät die Direktionen bei der Schaffung neuer Lehrstellen und Praktikumsplätze;
+- h) sorgt für die angemessene Information und Instruktion der Ämter und des Personals über personelle Angelegenheiten;
+- i) berät und unterstützt im Einvernehmen mit den beteiligten Direktionen die Ämter und das Personal in personellen Angelegenheiten;
+- j) ist im Sinne einer verwaltungsinternen Koordinationspflicht verantwortlich für die Verwirklichung der tatsächlichen und rechtlichen Gleichstellung von Frau und Mann im Personalbereich;
+- k) erledigt weitere ihm vom Regierungsrat oder der Finanzdirektion zugewiesene Aufgaben im Personalbereich.
+
 ###### § 4 Vorbehaltenes und ergänzendes Recht
 
-<sup>1</sup> Diese Verordnung gilt unter dem Vorbehalt abweichender Vorschriften für bestimmte Kategorien des Staatspersonals (z.B. Polizei, Rettungsdienste, Strafvollzug, Strassenunterhaltsdienst, Lehrpersonal) sowie für bestimmte Arbeitsverhältnisse (z.B. Teilzeitbeschäftigung, Aushilfspersonal, Hilfskräfte). Abweichende Regelungen dürfen nur erlassen werden, wenn besondere Verhältnisse dies erfordern.
+<sup>1</sup> Vom Personalgesetz oder dieser Verordnung abweichende Vorschriften oder vertragliche Regelungen dürfen nur erlassen werden, wenn besondere Verhältnisse dies erfordern. \*
 
-<sup>2</sup> Vorbehalten sind ferner ergänzende Vorschriften in bestimmten Sachbereichen (z.B. Regelung der Arbeitszeit).
+<sup>2</sup> Vorbehalten bleiben abweichende oder ergänzende Vorschriften bzw. Regelungen für: \*
+
+- a) \* bestimmte Personalkategorien (z. B. Polizei, Lehrpersonen);
+- b) \* bestimmte Arbeitsverhältnisse (z. B. Ausbildungs- und Praktikumsverhältnisse, Aushilfen oder Hilfskräfte);
+- c) \* bestimmte Sachbereiche (z. B. Regelung der Arbeitszeit).
 
 <sup>3</sup> Soweit dem Personalgesetz und dieser Verordnung sowie darauf gestützten weiteren Erlassen für Fragen, zu deren Entscheidung es notwendigerweise eines Rechtssatzes bedarf, keine Regelung entnommen werden kann (echte Lücken), sind die Bestimmungen des Zivilrechts sinngemäss anwendbar.
 
 # 2. Begründung des Arbeitsverhältnisses
 
-###### § 5 Stellenausschreibung
+###### § 5 Personalgewinnung \*
 
-<sup>1</sup> Offene Stellen sind in der Regel öffentlich zur freien Bewerbung auszuschreiben. Sind geeignete Bewerberinnen und Bewerber bekannt, so kann die Anstellung ausnahmsweise auf dem Berufungswege erfolgen.
+<sup>1</sup> Offene Stellen sind in der Regel zur freien Bewerbung über das Personalamt in den geeigneten Medien veröffentlichen zu lassen. Sind geeignete Bewerberinnen und Bewerber bekannt, so kann auf eine öffentliche Ausschreibung verzichtet werden und die Anstellung auf dem Berufungswege erfolgen. \*
 
 <sup>2</sup> Stellenausschreibungen und Personalwerbung sind so zu gestalten, dass sie sich an beide Geschlechter richten.
 
+<sup>3</sup> Der Beizug externer Beratungsstellen für die Personalbeschaffung liegt bis zu einem Kostendach von 2000 Franken in der Verantwortung der jeweiligen Direktion. Weitergehende Kosten bedürfen der Zustimmung der Finanzdirektion. \*
+
 ###### § 6 Teilzeitbeschäftigung
 
-<sup>1</sup> Die Ämter und Abteilungen prüfen vor der Besetzung einer Stelle, ob diese ohne Beeinträchtigung der einwandfreien Aufgabenerfüllung und zu vertretbaren Arbeitsplatz-Mehrkosten auch durch mehrere Mitarbeiterinnen und Mitarbeiter im Teilzeitpensum besetzt werden kann.
+<sup>1</sup> Die Ämter und Abteilungen prüfen vor der Besetzung einer Stelle, ob diese auch durch mehrere Mitarbeiterinnen und Mitarbeiter im Teilzeitpensum besetzt werden kann. \*
 
 <sup>2</sup> Steht der Besetzung einer offenen Stelle durch mehrere Mitarbeiterinnen und Mitarbeiter im Teilzeitpensum nichts entgegen, so ist bei der Stellenausschreibung darauf hinzuweisen.
 
@@ -81,21 +132,27 @@ beschliesst:
 
 ###### § 7 Arztzeugnis und Eignungstest
 
-<sup>1</sup> Die Anstellung kann vom Ergebnis einer ärztlichen Untersuchung sowie von Eignungstests abhängig gemacht werden. Die Kosten trägt der Kanton.
+<sup>1</sup> Die Anstellung kann vom Ergebnis einer ärztlichen Untersuchung sowie von Eignungstests abhängig gemacht werden. Die Kosten trägt der Kanton. \*
 
 ###### § 8 Probezeit
 
-<sup>1</sup> Die Verlängerung der Probezeit bis zu 6 Monaten kann entweder vertraglich vereinbart oder nach Anhörung der Betroffenen von der zuständigen Direktion spätestens 2 Wochen vor Ablauf der gesetzlichen Probezeit angeordnet werden. \*
+<sup>1</sup> Die Verlängerung der Probezeit bis zu 6 Monaten kann entweder vertraglich vereinbart oder nach Anhörung der Betroffenen von der zuständigen Stelle spätestens 2 Wochen vor Ablauf der gesetzlichen Probezeit angeordnet werden. \*
+
+<sup>2</sup> Die Festsetzung der Probezeit auf über 3 Monate bzw. die Verlängerung der Probezeit bei befristeten Arbeitsverhältnissen ist nur bei mindestens einjähriger Vertragsdauer möglich. \*
+
+<sup>3</sup> Bei einem Stellenwechsel innerhalb der Kantonsverwaltung kann auf die Ansetzung einer Probezeit verzichtet werden. \*
 
 # 3. Beendigung des Arbeitsverhältnisses
 
 ###### § 9 Kündigung seitens der Mitarbeiterin/des Mitarbeiters
 
-<sup>1</sup> Die Kündigung ist der vorgesetzten Stelle zuhanden der Direktionsvorsteherin/des Direktionsvorstehers schriftlich einzureichen.
+<sup>1</sup> Die Kündigung ist der vorgesetzten Stelle schriftlich einzureichen. Adressatin der Kündigung ist die für die Kündigung seitens des Kantons zuständige Stelle. \*
 
-<sup>2</sup> Arbeitszeugnisse werden von den Leiterinnen/Leitern der Ämter und Abteilungen ausgestellt und von der Direktionsvorsteherin/dem Direktionsvorsteher mitunterzeichnet.
+<sup>2</sup> Arbeitszeugnisse werden von der unmittelbar vorgesetzten Stelle ausgestellt und von der für die Anstellung der betreffenden Mitarbeiterin bzw. des betreffenden Mitarbeiters zuständigen Stelle unterschrieben. \*
 
-<sup>3</sup> Mitarbeiterinnen und Mitarbeiter, die gemäss den Bestimmungen des Personalgesetzes von ihrem Recht auf vorzeitigen Altersrücktritt Gebrauch machen, haben dies unter Einhaltung der Kündigungsfrist und des Kündigungstermins der vorgesetzten Stelle zuhanden der Direktionsvorsteherin / des Direktionsvorstehers schriftlich zu melden.
+<sup>3</sup> Mitarbeiterinnen und Mitarbeiter, die gemäss den Bestimmungen des Personalgesetzes von ihrem Recht auf vorzeitigen Altersrücktritt Gebrauch machen, haben diese Erklärung unter Einhaltung der Kündigungsfrist und des Kündigungstermins der vorgesetzten Stelle zuhanden der zuständigen Direktion schriftlich einzureichen. \*
+
+<sup>4</sup> Die Länge der Kündigungsfrist richtet sich nach der im Zeitpunkt der Kündigung oder der Mitteilung des vorzeitigen Altersrücktritts massgeblichen Frist. \*
 
 ###### § 10 Kündigung seitens des Kantons
 
@@ -105,47 +162,130 @@ beschliesst:
 
 <sup>3</sup> … \*
 
+###### § 10a \* Vorsorgliche Massnahmen
+
+<sup>1</sup> Die für die Kündigung zuständige Stelle kann vorsorgliche Massnahmen anordnen.
+
+<sup>2</sup> Unaufschiebbare vorsorgliche Massnahmen können durch alle vorgesetzten Stellen angeordnet werden. Die Anordnung ist unverzüglich der in Abs. 1 genannten Stelle zur Genehmigung vorzulegen, die auch über die Weiterausrichtung, Kürzung oder den Entzug des Lohns entscheidet.
+
+###### § 10b \* Aufgeschobener Altersrücktritt
+
+<sup>1</sup> Eine nahtlose Weiterbeschäftigung beim Kanton in gleicher oder anderer Funktion ist nach Erreichen der Altersgrenze in der Regel nur im Rahmen einer aufgeschobenen Pensionierung, das heisst nur bei vollständigem oder teilweisem Aufschub des Bezugs der Altersleistungen, möglich.
+
+<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter hat der vorgesetzten Stelle mindestens sechs Monate vor Erreichen der Altersgrenze mitzuteilen, dass und unter welchen Bedingungen sie bzw. er gewillt ist, die Pensionierung aufzuschieben.
+
+<sup>3</sup> Die Weiterbeschäftigung nach Erreichen der Altersgrenze erfolgt im Rahmen eines befristeten Arbeitsverhältnisses und nach den hierfür geltenden Bestimmungen. Im Hinblick auf die Ausrichtung der Treue- und Erfahrungszulage und des Dienstaltersgeschenks, sind zur Berechnung der massgebenden Dienstjahre die Dienstzeiten vor und nach Erreichen der Altersgrenze zusammenzuzählen. Bei einer Wiederaufnahme der Tätigkeit im Rahmen eines Arbeitsverhältnisses als Aushilfe oder Hilfskraft nach ordentlicher Pensionierung wird weder die Treue- und Erfahrungszulage noch ein allfälliges Dienstaltersgeschenk ausgerichtet.
+
 # 4. Pflichten und Rechte
 
 ## 4.1. Allgemeines
 
 ###### § 11 Amtsgeheimnis
 
-<sup>1</sup> Bestehen Zweifel, ob an einer Tatsache ein öffentliches oder ein schützenswertes privates Geheimhaltungsinteresse besteht, so wird bis zum Entscheid durch die vorgesetzte Direktion das Bestehen eines Amtsgeheimnisses vermutet.
+<sup>1</sup> Bestehen Zweifel, ob an einer Tatsache ein öffentliches oder ein schützenswertes privates Geheimhaltungsinteresse besteht, so wird bis zum Entscheid durch die zuständige Direktion das Bestehen eines Amtsgeheimnisses vermutet. \*
 
 ###### § 12 Ausstandspflicht
 
-<sup>1</sup> Bezüglich der Ausstandsgründe gelten die einschlägigen Vorschriften des Verwaltungsrechtspflegegesetzes und der Geschäftsordnung des Regierungsrates und der Direktionen.
+<sup>1</sup> Bezüglich der Ausstandsgründe gelten die einschlägigen Vorschriften des Verwaltungsrechtspflegegesetzes[^5] und der Geschäftsordnung des Regierungsrats[^6]. \*
 
 <sup>2</sup> Mitarbeiterinnen und Mitarbeiter, die nach diesen Vorschriften zum Ausstand verpflichtet sind, haben dies der vorgesetzten Stelle zu melden. In Zweifelsfällen entscheidet die zuständige Direktion.
 
-<sup>3</sup> Die Ausstandspflicht der Rechtspflegeorgane regelt die Schweizerische Zivilprozessordnung[^2], die Schweizerische Strafprozessordnung[^3], das Gerichtsorganisationsgesetz[^4] und das Verwaltungsrechtspflegegesetz[^5]. \*
+<sup>3</sup> Die Ausstandspflicht der Rechtspflegeorgane regelt die Schweizerische Zivilprozessordnung[^7], die Schweizerische Strafprozessordnung[^8], das Gerichtsorganisationsgesetz[^9] und das Verwaltungsrechtspflegegesetz[^10]. \*
 
 ###### § 13 Stellvertretung
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich bei Abwesenheit nach den Weisungen der vorgesetzten Stelle gegenseitig zu vertreten. Daraus entsteht kein Anspruch auf Entschädigung. Vorbehalten bleiben abweichende Beschlüsse des Regierungsrates im Einzelfall bei längerfristigen Absenzen (z.B. langdauernde Krankheit oder Dienstleistung, Mutterschaftsurlaub).
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, sich bei Abwesenheit nach den Weisungen der vorgesetzten Stelle gegenseitig zu vertreten. Daraus entsteht kein Anspruch auf Entschädigung. Vorbehalten bleiben abweichende Beschlüsse des Regierungsrats im Einzelfall bei längerfristigen Absenzen (z. B. langdauernde Krankheit oder Dienstleistung, Mutterschaftsurlaub). \*
+
+###### § 13a \* Telearbeit
+
+<sup>1</sup> Mit Genehmigung der Leiterin bzw. des Leiters des Amts können Mitarbeiterinnen und Mitarbeiter ihre Arbeitsleistung in Form von Telearbeit erbringen. Weder besteht ein Rechtsanspruch auf Telearbeit noch kann diese angeordnet werden.
+
+<sup>2</sup> Telearbeit liegt vor, wenn Mitarbeiterinnen und Mitarbeiter ihre Arbeitsleistung regelmässig ganz oder teilweise an einem auswärtigen, mit der kantonalen Informatikstruktur vernetzten Arbeitsort erbringen.
+
+<sup>3</sup> Nicht als Telearbeit gelten der gelegentliche Fernzugriff auf die Informatiksysteme und das Datennetz der Kantonsverwaltung sowie Tätigkeiten, die sporadisch ausserhalb des ordentlichen Arbeitsplatzes ausgeführt werden.
+
+<sup>4</sup> Das Personalamt regelt das Weitere.
 
 ###### § 14 \* …
 
-###### § 15 Öffentliche Nebenämter und Nebenerwerb
+###### § 14a \* Öffentliches Nebenamt
 
-<sup>1</sup> Wird die dienstliche Aufgabenerfüllung durch die Ausübung eines öffentlichen Nebenamtes oder einer Nebenerwerbstätigkeit nicht beeinträchtigt, so besteht Anspruch auf eine entsprechende Bewilligung. Für die Bewilligung einer Nebenerwerbstätigkeit im gemeinnützigen, kulturellen und sportlichen Bereich sind die Direktionen zuständig.
+<sup>1</sup> Als öffentliches Nebenamt gilt:
 
-<sup>2</sup> Besteht eine Beeinträchtigung der dienstlichen Aufgabenerfüllung nur in zeitlicher Hinsicht, so kann die Bewilligung von einer Reduktion des Arbeitspensums abhängig gemacht werden.
+- a) eine entgeltliche oder unentgeltliche Tätigkeit als Mitglied eines Parlaments, einer Exekutive, eines Gerichts oder einer Kommission der Eidgenossenschaft, eines Kantons, einer Gemeinde oder einer anderen Körperschaft des öffentlichen Rechts;
+- b) die freiwillige Dienstleistung (Dienstleistung nach Erreichen des Höchstalters für die Feuerwehrpflicht, Dienstleistung trotz Vorliegens eines Befreiungsgrunds) in einer Feuerwehr.
+
+<sup>2</sup> Nicht als öffentliches Nebenamt gilt die bewilligungspflichtige Tätigkeit als Mitglied einer Kommission oder einer Arbeitsgruppe sowie als Organ eines öffentlichen oder gemischtwirtschaftlichen Unternehmens, welche zum Aufgabenbereich einer Stelle gehört bzw. einen direkten Bezug zur Arbeit in der Kantonsverwaltung hat.
+
+<sup>3</sup> Die Bewilligung zur Ausübung eines öffentlichen Nebenamts ist vor der Kandidatur oder im Falle der Berufung vor der Annahme des Amts bei der zuständigen Stelle einzuholen.
+
+<sup>4</sup> Die Ausübung eines öffentlichen Nebenamts einschliesslich aller damit verbundenen Arbeiten soll nach Möglichkeit in der arbeitsfreien Zeit unter Ausnützung der Jahresarbeitszeit erfolgen. Soweit dies nicht möglich ist, besteht Anspruch auf bezahlten Urlaub von höchstens 12 Arbeitstagen pro Jahr. Über die Gewährung des Urlaubs in diesem Rahmen entscheidet die zuständige Stelle.
+
+###### § 14b \* Nebenerwerb
+
+<sup>1</sup> Als Nebenerwerb gilt eine üblicherweise besoldete Tätigkeit, die ausserhalb des bestehenden Arbeitsverhältnisses mit dem Kanton stattfindet, unabhängig von deren Umfang. Der Nebenerwerb kann wirtschaftlicher, politischer oder ideeller Natur sein.
+
+<sup>2</sup> Nebenerwerbstätigkeiten von Mitarbeiterinnen und Mitarbeitern, welche mit einem Beschäftigungsumfang von unter 50 % angestellt sind, gelten als bewilligt, sofern nicht die Bewilligung innert 20 Arbeitstagen seit der Meldung schriftlich verweigert wird.
+
+###### § 15 Bewilligung von öffentlichen Nebenämtern und Nebenerwerb \*
+
+<sup>1</sup> Wird die dienstliche Aufgabenerfüllung durch die Ausübung eines öffentlichen Nebenamts oder einer Nebenerwerbstätigkeit nicht beeinträchtigt, so besteht Anspruch auf eine entsprechende Bewilligung. \*
+
+<sup>2</sup> Besteht eine Beeinträchtigung der dienstlichen Aufgabenerfüllung nur in zeitlicher Hinsicht, so kann die Bewilligung von einer Reduktion des Beschäftigungsgrads abhängig gemacht werden. \*
 
 <sup>3</sup> Die Bewilligung kann unter Bedingungen und Auflagen erteilt werden. Sie kann zurückgezogen werden, wenn die Voraussetzungen der Bewilligungserteilung nicht mehr erfüllt sind.
 
-<sup>4</sup> Die Bewilligung zur Ausübung eines öffentlichen Nebenamtes ist vor der Kandidatur einzuholen.
+<sup>4</sup> … \*
 
-<sup>5</sup> Die Ausübung eines öffentlichen Nebenamtes einschliesslich aller damit verbundenen Arbeiten soll nach Möglichkeit in der arbeitsfreien Zeit und unter Ausnützung der gleitenden Arbeitszeit erfolgen. Soweit dies nicht möglich ist, besteht Anspruch auf bezahlten Urlaub von höchstens 12 Arbeitstagen pro Jahr. Über die Gewährung des Urlaubs in diesem Rahmen entscheidet die zuständige Direktion.
+<sup>5</sup> … \*
+
+<sup>6</sup> Die Direktionen sorgen dafür, dass über die in ihrem Bereich erteilten Bewilligungen ein Verzeichnis geführt wird. \*
 
 ###### § 16 Meldepflicht
 
 <sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind verpflichtet, den Eintritt und die Änderung sämtlicher Tatsachen, die auf die Berechnung und Ausrichtung des Gehaltes sowie der Zulagen, Entschädigungen und Vergütungen aller Art Einfluss haben, unaufgefordert dem Personalamt zu melden.
 
+<sup>2</sup> Öffentliche Nebenämter und Nebenerwerbstätigkeiten sind bei der Anstellung offen zu legen und von den Mitarbeiterinnen und Mitarbeitern während der Anstellung unaufgefordert der zuständigen Stelle zwecks Bewilligung zu melden. \*
+
+<sup>3</sup> In besonderen Fällen, namentlich bei Lehrpersonen und beim Reinigungspersonal mit einem Beschäftigungsumfang von weniger als 50 %, können die Direktionen von der unaufgeforderten Pflicht zur Meldung von Nebenerwerbstätigkeiten absehen und eine periodische Meldepflicht einführen. \*
+
 ###### § 17 Urheberrecht
 
-<sup>1</sup> Werden von Mitarbeiterinnen und Mitarbeitern in Erfüllung ihrer dienstlichen Obliegenheiten Werke mit wissenschaftlichem, kulturellem oder technischem Inhalt geschaffen (z.B. Abhandlungen, Gutachten, Pläne, Computerprogramme), so stehen die Urheberrechte, insbesondere die Verwendungsbefugnisse, ausschliesslich dem Kanton zu.
+<sup>1</sup> Werden von Mitarbeiterinnen und Mitarbeitern in Erfüllung ihrer dienstlichen Obliegenheiten Werke mit wissenschaftlichem, kulturellem oder technischem Inhalt geschaffen (z. B. Abhandlungen, Gutachten, Pläne, Computerprogramme), so stehen die Urheberrechte, insbesondere die Verwendungsbefugnisse, ausschliesslich dem Kanton zu. \*
+
+## 4.1a. Meldung von Missständen, Korruptionsprävention \*
+
+###### § 17a \* Meldung von Missständen
+
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter können Missstände im Sinne von § 28<sup>bis</sup> Personalgesetz[^11] der Ombudsstelle des Kantons Zug melden.
+
+<sup>2</sup> Soweit diese Verordnung keine abweichenden Regelungen enthält, sind für das Verfahren zur Meldung von Missständen die Bestimmungen über das Verfahren im Gesetz über die Ombudsstelle[^12] sinngemäss anwendbar.
+
+###### § 17b \* Aufgaben der Meldestelle
+
+<sup>1</sup> Die Ombudsstelle klärt die meldenden Mitarbeiterinnen und Mitarbeiter über das Verfahren sowie über ihre Rechte und Pflichten bzw. die möglichen Konsequenzen einer treuwidrigen Meldung auf.
+
+<sup>2</sup> Erachtet die Ombudsstelle die Anordnung einer Massnahme als geboten, so informiert sie die unmittelbar vorgesetzte oder eine andere übergeordnete Stelle der vom Missstand betroffenen Verwaltungs-, Gerichts- oder kantonalen Schulabteilung bzw. das zuständige Organ der vom Missstand betroffenen Anstalt über die Meldung.
+
+<sup>3</sup> Wenn keine überwiegenden privaten oder öffentlichen Interessen entgegenstehen, erteilt die Ombudsstelle der meldenden Mitarbeiterin oder dem meldenden Mitarbeiter Auskunft über die Erledigung der Meldung.
+
+###### § 17c \* Mitwirkung der Aufgabenträger
+
+<sup>1</sup> Die vorgesetzten Stellen der vom Missstand betroffenen Verwaltungs-, Gerichts- oder kantonalen Schuleinheit bzw. das zuständige Organ der betroffenen kantonalen Anstalt informieren die Ombudsstelle sowohl über beabsichtigte als auch über umgesetzte Massnahmen.
+
+###### § 17d \* Geschenkannahmeverbot
+
+<sup>1</sup> Als Geschenke und Vorteile gelten geldwerte Zuwendungen wie Sach- und Geldleistungen, Einladungen zum Essen oder zu Veranstaltungen, Vergütungen oder Rabatte usw.
+
+<sup>2</sup> Ein Geschenk oder Vorteil von geringem Wert liegt vor und darf angenommen werden, wenn:
+
+- a) der Wert des Geschenks oder Vorteils nicht mehr als 150 Franken beträgt, wobei mehrere Geschenke von der gleichen Geberin bzw. dem gleichen Geber innerhalb eines Jahres zur Bestimmung des Werts zusammenzuzählen sind; und
+- b) das Geschenk oder der Vorteil nicht geeignet ist, einen Beschaffungs- oder Entscheid-Prozess zu beeinflussen; und
+- c) das Geschenk oder der Vorteil eine erbrachte Dienstleistung honoriert oder Ausdruck einer allgemeinen Wertschätzung des Kantons oder seiner Vertreterin bzw. seines Vertreters ist.
+
+<sup>3</sup> Bestehen Zweifel, ob ein Geschenk von geringem Wert vorliegt, entscheidet die vorgesetzte Stelle über die Zulässigkeit der Annahme.
+
+<sup>4</sup> Die Direktionen bzw. das Ober- oder Verwaltungsgericht können das Geschenkannahmeverbot für einzelne Ämter oder Abteilungen weiter einschränken.
 
 ## 4.2. Lohn und lohnähnliche Vergütungen
 
@@ -157,11 +297,11 @@ beschliesst:
 
 <sup>1</sup> Bei Beendigung des Arbeitsverhältnisses zwischen dem 30. und dem 35. Dienstjahr wird das zweite Dienstaltersgeschenk anteilsmässig zu je einem Fünftel pro vollendetes oder mindestens zur Hälfte erfülltes Dienstjahr ausgerichtet.
 
-<sup>2</sup> Wird der Bezug der Hälfte des Dienstaltersgeschenks als Urlaub bezogen, so beträgt dieser 11 Arbeitstage. Der Urlaub ist in der Regel spätestens im auf die Entstehung des Anspruchs folgenden Kalenderjahr zu beziehen. Beim Vorliegen besonderer Gründe kann die zuständige Direktion Ausnahmen bewilligen.
+<sup>2</sup> Wird die Hälfte des Dienstaltersgeschenks als Urlaub bezogen, so beträgt dieser 11 Arbeitstage. Massgebend für die Anrechnung der Stundenzahl dieser 11 Arbeitstage ist der Durchschnitt aus der Anzahl der täglichen Sollstunden während der letzten fünf Dienstjahre einschliesslich des Monats des Dienstjubiläums. Der Urlaub ist in der Regel spätestens im auf die Entstehung des Anspruchs folgenden Kalenderjahr zu beziehen. Beim Vorliegen besonderer Gründe kann die zuständige Direktion Ausnahmen bewilligen. \*
 
 ###### § 20 Entgelt für ausserordentliche Inanspruchnahme
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die funktionsgemäss mit einer gewissen Regelmässigkeit während der arbeitsfreien Zeit eingesetzt werden oder deren Dienst mit besonderen Belastungen verbunden ist (z.B. Polizei, Rettungsdienste, Strafvollzug, Strassenunterhaltsdienst), haben, sofern diese Beanspruchung nicht mit dem Gehalt abgegolten ist, Anspruch auf besondere Entschädigungen und Zulagen (z.B. Inkonvenienz-, Pikett-, Nacht- und Sonntagsdienst-, Schichtdienstzulagen).
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter, die funktionsgemäss mit einer gewissen Regelmässigkeit während der arbeitsfreien Zeit eingesetzt werden oder deren Dienst mit besonderen Belastungen verbunden ist, haben, sofern diese Beanspruchung nicht mit dem Gehalt abgegolten ist, Anspruch auf besondere Entschädigungen und Zulagen (z. B. Belastungs-, Pikett-, Nacht- und Sonntagsdienst-, Schichtdienstzulagen). \*
 
 <sup>2</sup> Der Regierungsrat regelt das Nähere.
 
@@ -169,9 +309,9 @@ beschliesst:
 
 ###### § 22 Vergütungen durch Dritte
 
-<sup>1</sup> Honorare und Entschädigungen Dritter für Leistungen, die zum dienstlichen Aufgabenbereich gehören, fallen in die Staatskasse.
+<sup>1</sup> Honorare und Entschädigungen Dritter für Leistungen, die zum dienstlichen Aufgabenbereich gehören, namentlich für Tätigkeiten gemäss § 14a Abs. 2, fallen in die Staatskasse. \*
 
-<sup>2</sup> Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfügungen der Direktionen. Diese bedürfen der Zustimmung der Finanzdirektion.
+<sup>2</sup> Vorbehalten bleiben anderslautende gesetzliche Vorschriften oder Verfügungen der Direktionen, z. B. für den Fall, dass die Leistungen ausnahmsweise ausserhalb der Arbeitszeiten erbracht werden. Diese bedürfen der Zustimmung der Finanzdirektion. \*
 
 ## 4.3. Spesenersatz
 
@@ -187,17 +327,34 @@ beschliesst:
 
 ###### § 28 Fort- und Weiterbildungskosten
 
-<sup>1</sup> Soweit die Mitarbeiterinnen und Mitarbeiter zur beruflichen Fort- und Weiterbildung durch Teilnahme an bestimmten Veranstaltungen (Kurse, Seminarien, Tagungen zur Fachausbildung, Führungsschulung oder zum Erfahrungsaustausch) verpflichtet werden, trägt der Kanton die Kosten.
+<sup>1</sup> Soweit die Mitarbeiterinnen und Mitarbeiter zur beruflichen Fort- und Weiterbildung bzw. zur Aus- und Zusatzbildung durch Teilnahme an bestimmten Veranstaltungen (Kurse, Seminare, Tagungen zur Fachausbildung, Führungsschulung oder zum Erfahrungsaustausch) verpflichtet werden, trägt der Kanton die Kosten. \*
 
-<sup>2</sup> An die Kosten der freiwilligen Fort- und Weiterbildung kann ein Beitrag bewilligt werden, sofern die Fort- und Weiterbildung im Interesse des Kantons liegt. Die Beitragsleistung kann unter dem Vorbehalt der Rückerstattung bewilligt werden für den Fall, dass das Arbeitsverhältnis innerhalb einer bestimmten Frist nach Beendigung der Weiterbildung seitens der Mitarbeiterin oder des Mitarbeiters gekündigt wird.
+<sup>2</sup> An die Kosten der freiwilligen Fort- und Weiterbildung bzw. Zusatzbildung kann ein Beitrag bewilligt werden, sofern die Fort- und Weiterbildung bzw. Zusatzbildung im Interesse des Kantons liegt. Die Beitragsleistung kann für den Fall, dass das Arbeitsverhältnis innerhalb einer bestimmten Frist nach Beendigung der Weiterbildung seitens der Mitarbeiterin oder des Mitarbeiters gekündigt wird, unter dem Vorbehalt der Rückerstattung bewilligt werden. \*
 
-<sup>3</sup> Zur Bewilligung eines Beitrages sind die Direktionen mit Zustimmung der Finanzdirektion zuständig, soweit die Bewilligung von Urlaub zum Zwecke der freiwilligen Fort- und Weiterbildung in den Zuständigkeitsbereich der Leiterinnen/Leiter der Ämter und Abteilungen oder der Direktionen fällt.
+<sup>3</sup> … \*
+
+<sup>4</sup> Die Voraussetzungen und den Umfang der Kostenbeteiligung des Kantons sowie der Rückerstattungsverpflichtung der Mitarbeiterinnen und Mitarbeiter legt der Regierungsrat in einem separaten Reglement[^13] fest. \*
 
 ## 4.4. Rechnungsstellung
 
 ###### § 29 Frist
 
 <sup>1</sup> Besondere Entschädigungen wie Zulagen, sofern es sich nicht um feste und regelmässig ausbezahlte Entschädigungen handelt, ferner die Entschädigungen für Überstundenarbeit sowie die Spesenentschädigungen sind mit detaillierter Abrechnung in der Regel vierteljährlich, spätestens jedoch am 15. Januar für das vorausgegangene Kalenderjahr geltend zu machen. \*
+
+###### § 29a \* Rechtsschutz
+
+<sup>1</sup> Gewähren die Direktionen den Mitarbeiterinnen und Mitarbeitern Rechtsschutz nach § 56<sup>bis</sup> Personalgesetz[^14], so haben diese Anspruch auf:
+
+- a) Deckung bzw. Übernahme der Anwaltskosten für eine Rechtsvertreterin oder einen Rechtsvertreter nach freier Wahl bis zu einem Stundenansatz von maximal 300 Franken.
+- b) Ersatz der ihrer Rechtsvertreterin oder ihrem Rechtsvertreter entstandenen Barauslagen (bezahlte Gerichtskosten, Reisespesen, Porto und Telefonauslagen, Fotokopien etc.). Der Ersatz notwendiger Auslagen kann von der Rechtsvertreterin oder dem Rechtsvertreter pauschal mit 3 % des Honorars, höchstens 1000 Franken, berechnet werden.
+- c) Übernahme der ihnen auferlegten Gerichts- und Parteikosten;
+- d) Übernahme der ihnen auferlegten Prozessentschädigung an die Gegenpartei;
+- e) Übernahme der Kosten für das Inkasso der ihnen aus dem Rechtsfall zustehenden Forderungen;
+- f) Übernahme von Strafkautionen zur Vermeidung der Anordnung von Untersuchungshaft;
+- g) Übernahme der Kosten für das Mediationsverfahren bis zu einem Stundenansatz von maximal 300 Franken.
+- h) Ersatz der der Mediatorin oder dem Mediator entstandenen Barauslagen. Der Ersatz notwendiger Auslagen kann von der Mediatorin oder dem Mediator pauschal mit 3 % des Honorars, höchstens 1000 Franken, berechnet werden.
+
+<sup>2</sup> Ergibt das Verfahren, dass die Mitarbeiterin bzw. der Mitarbeiter die Amtspflichten vorsätzlich verletzt hat, so hat sie bzw. er die übernommenen Kosten vollumfänglich zurückzuerstatten. Hat sie bzw. er grobfahrlässig gehandelt, so hat sie bzw. er die übernommenen Kosten in einem dem Grad des Verschuldens entsprechenden Verhältnis zurückzuerstatten.
 
 ## 4.5. Ferien und Urlaub
 
@@ -215,7 +372,7 @@ beschliesst:
 - b) von ledigen Mitarbeiterinnen und Mitarbeitern sowie von Lehrlingen und Pensionierten Reisechecks im Nennwert von Fr. 800.–;
 - c) von Mitarbeiterinnen und Mitarbeitern, die nach den Vorschriften des Gesetzes über die Kinderzulage Anspruch auf Kinderzulagen haben, zusätzliche Reisechecks im Nennwert von Fr. 200.– für jedes Kind.
 
-<sup>3</sup> Bei Teilzeitarbeit oder Beginn oder Ende des Arbeitsverhältnisses während des Jahres besteht der Anspruch auf Reisechecks anteilsmässig nach Massgabe des Teilpensums bzw. der Beschäftigungsdauer.
+<sup>3</sup> Bei Teilzeitarbeit oder Beginn bzw. Ende des Arbeitsverhältnisses während des Jahres besteht der Anspruch auf Reisechecks anteilsmässig nach Massgabe des Teilpensums bzw. der Beschäftigungsdauer. \*
 
 ###### § 33 \* …
 
@@ -237,19 +394,13 @@ beschliesst:
 
 ###### § 39 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 1967[^6].
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden alle widersprechenden Vorschriften aufgehoben, insbesondere die Vollziehungsverordnung zum Gesetz über das Dienstverhältnis und die Besoldung der hauptamtlichen Beamten und Angestellten (Personalverordnung) vom 4. April 1967[^15].
 
-###### § 40 [^7]
+###### § 40 [^16]
 
-###### § 41 Besitzstandswahrung bei der Treue- und Erfahrungszulage
+###### § 41 \* …
 
-<sup>1</sup> Sofern die Berechnung der Treue- und Erfahrungszulage nach § 53 Abs. 2 des neuen Personalgesetzes einen tieferen als den gemäss bisherigem Recht zuletzt bezogenen Betrag ergibt, wird der Besitzstand gewahrt.
-
-###### § 42 Fortsetzung des Arbeitsverhältnisses über die Altersgrenze hinaus
-
-<sup>1</sup> Männliche Mitarbeiter, die gemäss den Übergangsbestimmungen zum Personalgesetz von ihrem Recht auf Fortsetzung des Arbeitsverhältnisses bis zur Erfüllung des 65. Altersjahres Gebrauch machen, müssen dies spätestens 6 Monate vor Erreichen der gesetzlichen Altersgrenze der vorgesetzten Stelle zuhanden der Direktionsvorsteherin/des Direktionsvorstehers melden; andernfalls verlieren sie den Anspruch.
-
-<sup>2</sup> Abs. 1 gilt nicht für Mitarbeiter, welche das 64. Altersjahr in der ersten Hälfte des Jahres 1995 erfüllen. Diese melden die Geltendmachung ihres Anspruchs auf Fortsetzung des Arbeitsverhältnisses möglichst frühzeitig der vorgesetzten Stelle zuhanden der Direktion.
+###### § 42 \* …
 
 GS 24, 591
 
@@ -286,31 +437,187 @@ GS 24, 591
 | 04.10.2011 | 01.01.2012 | § 34 | aufgehoben | GS 31, 301 |
 | 04.10.2011 | 01.01.2012 | § 36 | aufgehoben | GS 31, 301 |
 | 04.10.2011 | 01.01.2012 | § 37 | aufgehoben | GS 31, 301 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1, a) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1, b) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1, c) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1, d) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1, e) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1, f) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1, g) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 1, h) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 2 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 3 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 1 Abs. 4 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 2 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 2 Abs. 2 | aufgehoben | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 2 Abs. 3 | aufgehoben | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3 Abs. 3 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3 Abs. 4 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3 Abs. 5 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 2 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 2, a) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 2, b) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 2, c) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 2, d) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 2, e) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 2a | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3a Abs. 4 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 3b | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 4 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 4 Abs. 2 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 4 Abs. 2, a) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 4 Abs. 2, b) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 4 Abs. 2, c) | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 5 | Titel geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 5 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 5 Abs. 3 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 6 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 7 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 8 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 8 Abs. 2 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 8 Abs. 3 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 9 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 9 Abs. 2 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 9 Abs. 3 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 9 Abs. 4 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 10a | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 10b | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 11 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 12 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 13 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 13a | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 14a | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 14b | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 15 | Titel geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 15 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 15 Abs. 2 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 15 Abs. 4 | aufgehoben | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 15 Abs. 5 | aufgehoben | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 15 Abs. 6 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 16 Abs. 2 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 16 Abs. 3 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 17 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | Titel 4.1a. | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 17a | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 17b | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 17c | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 17d | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 19 Abs. 2 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 20 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 22 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 22 Abs. 2 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 28 Abs. 1 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 28 Abs. 2 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 28 Abs. 3 | aufgehoben | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 28 Abs. 4 | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 29a | eingefügt | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 32 Abs. 3 | geändert | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 41 | aufgehoben | GS 2015/033 |
+| 07.07.2015 | 18.07.2015 | § 42 | aufgehoben | GS 2015/033 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.12.1994 | 01.01.1995 | Erstfassung | GS 24, 591 |
+| § 1 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 1 Abs. 1, a) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 1, b) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 1, c) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 1, d) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 1, e) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 1, f) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 1, g) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 1, h) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 2 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 3 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 1 Abs. 4 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 2 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 2 Abs. 2 | 07.07.2015 | 18.07.2015 | aufgehoben | GS 2015/033 |
+| § 2 Abs. 3 | 07.07.2015 | 18.07.2015 | aufgehoben | GS 2015/033 |
+| § 3 Abs. 3 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 3 Abs. 4 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 3 Abs. 5 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 3a | 23.11.1999 | 01.01.2000 | totalrevidiert | GS 26, 471 |
+| § 3a Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 3a Abs. 2 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 3a Abs. 2, a) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 3a Abs. 2, b) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 3a Abs. 2, c) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 3a Abs. 2, d) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 3a Abs. 2, e) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 3a Abs. 2a | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 3a Abs. 3 | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 3a Abs. 4 | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
+| § 3a Abs. 4 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 3b | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 4 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 4 Abs. 2 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 4 Abs. 2, a) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 4 Abs. 2, b) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 4 Abs. 2, c) | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 5 | 07.07.2015 | 18.07.2015 | Titel geändert | GS 2015/033 |
+| § 5 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 5 Abs. 3 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 6 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 7 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
 | § 8 Abs. 1 | 03.06.2008 | 01.01.2009 | geändert | GS 29, 947 |
+| § 8 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 8 Abs. 2 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 8 Abs. 3 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 9 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 9 Abs. 2 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 9 Abs. 3 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 9 Abs. 4 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 10 Abs. 2 | 03.06.2008 | 01.01.2009 | aufgehoben | GS 29, 947 |
 | § 10 Abs. 3 | 03.06.2008 | 01.01.2009 | aufgehoben | GS 29, 947 |
+| § 10a | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 10b | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 11 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 12 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
 | § 12 Abs. 3 | 14.12.2010 | 01.01.2011 | geändert | GS 30, 801 |
+| § 13 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 13a | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 14 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
+| § 14a | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 14b | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 15 | 07.07.2015 | 18.07.2015 | Titel geändert | GS 2015/033 |
+| § 15 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 15 Abs. 2 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 15 Abs. 4 | 07.07.2015 | 18.07.2015 | aufgehoben | GS 2015/033 |
+| § 15 Abs. 5 | 07.07.2015 | 18.07.2015 | aufgehoben | GS 2015/033 |
+| § 15 Abs. 6 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 16 Abs. 2 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 16 Abs. 3 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 17 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| Titel 4.1a. | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 17a | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 17b | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 17c | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 17d | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
+| § 19 Abs. 2 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 20 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
 | § 21 | 26.11.1996 | 01.01.1997 | totalrevidiert | GS 25, 429 |
 | § 21 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
+| § 22 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 22 Abs. 2 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
 | § 23 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 24 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 25 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 26 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
 | § 27 | 10.08.2010 | 01.01.2011 | aufgehoben | GS 30, 561 |
+| § 28 Abs. 1 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 28 Abs. 2 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
+| § 28 Abs. 3 | 07.07.2015 | 18.07.2015 | aufgehoben | GS 2015/033 |
+| § 28 Abs. 4 | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 29 Abs. 1 | 10.08.2010 | 01.01.2011 | geändert | GS 30, 561 |
+| § 29a | 07.07.2015 | 18.07.2015 | eingefügt | GS 2015/033 |
 | § 30 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 31 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 32 Abs. 2, a) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
+| § 32 Abs. 3 | 07.07.2015 | 18.07.2015 | geändert | GS 2015/033 |
 | § 33 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 33 Abs. 1, a) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
 | § 33 Abs. 1, c) | 02.10.2007 | 01.01.2008 | geändert | GS 29, 349 |
@@ -320,11 +627,22 @@ GS 24, 591
 | § 35 | 03.06.2008 | 01.01.2009 | aufgehoben | GS 29, 947 |
 | § 36 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
 | § 37 | 04.10.2011 | 01.01.2012 | aufgehoben | GS 31, 301 |
+| § 41 | 07.07.2015 | 18.07.2015 | aufgehoben | GS 2015/033 |
+| § 42 | 07.07.2015 | 18.07.2015 | aufgehoben | GS 2015/033 |
 
 [^1]: BGS 154.21
-[^2]: SR 272
-[^3]: SR 312.0
-[^4]: BGS 161.1
+[^2]: vgl. BGS 161.1, 162.1, 157.1, 156.1
+[^3]: SR 220
+[^4]: BGS 152.42
 [^5]: BGS 162.1
-[^6]: GS 19, 293
-[^7]: erledigte Übergangsbestimmung
+[^6]: BGS 151.1
+[^7]: SR 272
+[^8]: SR 312.0
+[^9]: BGS 161.1
+[^10]: BGS 162.1
+[^11]: BGS 154.21
+[^12]: BGS 156.1
+[^13]: Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals; BGS 154.215
+[^14]: BGS 154.21
+[^15]: GS 19, 293
+[^16]: erledigte Übergangsbestimmung
