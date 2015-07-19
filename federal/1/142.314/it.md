@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150701-it-pdf-a.pdf"
+version: "2015-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150720/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa al trattamento di dati personali
 142.314
 
 (Ordinanza 3 sull’asilo, OAsi 3)
-dell’11 agosto 1999 (Stato 1° luglio 2015)
+dell’11 agosto 1999 (Stato 20 luglio 2015)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -607,18 +607,155 @@ centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 O 3 sull’asilo
 
 Art. 1134
-Art. 12
+
+Esperto in dattiloscopia
+(art. 102ater LAsi)
+
+1 La verifica dei risultati delle consultazioni Eurodac è affidata a un esperto in datti-
+
+loscopia dei Servizi AFIS DNA dell’Ufficio federale di polizia (fedpol).
+2 In caso di risultato positivo della consultazione Eurodac, la SEM lo rende accessi-
+
+bile ai Servizi AFIS DNA. L’esperto procede alla verifica il più presto possibile e
+trasmette senza indugio l’esito della sua verifica alla SEM.
+3 Se dalla verifica emerge che le impronte digitali non corrispondono, la SEM can-
+
+cella senza indugio il risultato della consultazione.
+4 La SEM informa la Commissione europea e l’Agenzia eu-LISA quanto prima
+
+possibile ma al più tardi entro tre giorni lavorativi della mancata corrispondenza
+delle impronte digitali.
+5 I Servizi AFIS DNA devono parimenti esaminare le impronte digitali, se:
+
+a.
+
+dopo la concessione della protezione internazionale a una persona da parte di
+uno Stato Dublino e dopo il corrispondente contrassegno dei dati in Eurodac,
+la SEM è informata del fatto che essa ha già registrato i dati di tale persona e
+ottiene le impronte digitali del sistema centrale per apposizione del contrassegno; oppure
+
+b.
+
+al momento della cancellazione anticipata dei dati di una persona in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per cancellazione.
+
+Art. 11a35
+
+Diritto d’accesso e diritto di rettifica o di cancellazione
+dei dati Eurodac
+
+1 Chiunque fa valere il proprio diritto d’accesso, il proprio diritto di rettifica o il
+
+proprio diritto di cancellazione dei dati Eurodac deve fornire tutte le indicazioni
+necessarie alla propria identificazione, comprese le impronte digitali, e presentare
+una domanda scritta alla SEM.
+2 La SEM tratta la domanda di diritto d’accesso d’intesa con l’autorità che ha regi-
+
+strato i dati o con lo Stato che ha trasferito i dati all’unità centrale.
+3 Essa registra le domande di diritto d’accesso e le trasmette all’Incaricato federale
+
+della protezione dei dati e della trasparenza (IFPDT). Informa l’IFPDT in merito alle
+modalità secondo cui ha trattato le domande.
+4 Se una persona fa valere il proprio diritto di rettifica o di cancellazione di dati
+
+Eurodac che non sono stati registrati da autorità svizzere, la SEM contatta entro un
+termine adeguato gli Stati che hanno registrato i dati e trasmette loro la domanda. La
+SEM informa la persona interessata della trasmissione della domanda.
+34
+
+35
+
+Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
+(RU 2015 1849).
+Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU
+2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+
+9
+
+142.314
+
+Migrazione
+
+5 La SEM tratta senza indugio le domande d’accesso, di rettifica o di cancellazione.
+6 Essa conferma per scritto e senza indugio alla persona interessata tutte le rettifiche
+
+o cancellazioni di dati. Se non è disposta a rettificare o cancellare i dati, ne rende
+noti i motivi.
+7 Le indicazioni necessarie per l’identificazione di cui al capoverso 1, comprese le
+
+impronte digitali, sono cancellate senza indugio dopo il trattamento della domanda.
+Art. 11b36
+
+Responsabilità in relazione con la gestione di Eurodac
+
+La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta
+dalla legge del 14 marzo 195837 sulla responsabilità, in particolare dagli articoli 19a–19c, che si applicano per analogia.
+Art. 11c38
+
+Vigilanza sul trattamento dei dati Eurodac
+
+1 Nell’esercizio delle proprie funzioni, l’IFPDT coopera con il Garante europeo della
+
+protezione dei dati; per quest’ultimo funge da referente nazionale.
+2 L’IFPDT è l’autorità nazionale secondo gli articoli 29 paragrafi 11–13 e 30 del
+
+regolamento (UE) 603/201339. Gli incombono i compiti definiti in tali articoli.
+Art. 1240
 
 Sicurezza dei dati
 
-1 La SEM prende i provvedimenti tecnici e organizzativi appropriati secondo le
+La sicurezza dei dati è retta:
 
-disposizioni di protezione dei dati per prevenire la perdita, la falsificazione, la distruzione e il trattamento non autorizzato dei dati.
-2 …35
-3 In caso di trasporto o di trasmissione di dati personali occorre garantire che non
+36
 
-possano essere letti, copiati, modificati o cancellati senza autorizzazione.
-4 e 5 …36
+37
+38
+
+39
+
+40
+
+41
+42
+
+10
+
+a.
+
+dall’ordinanza del 14 giugno 199341 relativa alla legge federale sulla protezione dei dati;
+
+b.
+
+dal capitolo dell’ordinanza del 9 dicembre 201142 sull’informatica nell’Amministrazione federale concernente la sicurezza informatica;
+
+Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU
+2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+RS 170.32
+Introdotto dal n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU
+2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
+Regolamento (UE) 603/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013,
+che istituisce l’«Eurodac» per il confronto delle impronte digitali per l’efficace applicazione del regolamento (UE) 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un
+apolide e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, e che modifica il regolamento
+(UE) 1077/2011 che istituisce un’agenzia europea per la gestione operativa dei sistemi IT
+su larga scala nello spazio di libertà, sicurezza e giustizia (rifusione), nella versione della
+GU L 180 del 29.6.2013, pag. 1.
+Nuovo testo giusta il n. I 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in
+seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
+(RU 2015 1849).
+RS 235.11
+RS 172.010.58
+
+142.314
+
+O 3 sull’asilo
+
+dalle istruzioni del Consiglio federale del 14 agosto 201343 sulla sicurezza
+TIC nell’Amministrazione federale.
+
+c.
 
 Art. 13
 
@@ -630,7 +767,7 @@ Art. 14
 
 Statistica, pianificazione e ricerca
 
-1 …37
+1 …44
 2 A scopo di ricerca o di pianificazione, la SEM può comunicare dati personali ad
 
 autorità, a università e a loro istituti nonché a organizzazioni private. I dati devono
@@ -643,31 +780,26 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-34
-35
-36
-37
+43
 
-Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 20 mag. 2006 (RU 2006 1945).
-Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
-centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
+44
+
+Le istruzioni possono essere consultate al seguente indirizzo Internet dell’Organo direzione informatica della Confederazione (ODIC): www.isb.admin.ch > Temi > Sicurezza >
+Basi per la sicurezza > Istruzioni sulla sicurezza informatica.
 Abrogato dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
 
-9
+11
 
 142.314
 
 Migrazione
 
-Allegati 1 e 238
+Allegati 1 e 245
 
-38
+45
 
-10
+12
 
 Abrogati dal n. 5 dell’all. 3 all’O del 12 apr. 2006 concernente il sistema d’informazione
 centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
@@ -678,55 +810,55 @@ O 3 sull’asilo
 Allegato 3
 
 Modifica del diritto vigente
-…39
+…46
 
-39
+46
 
 Le mod. possono essere consultate alla RU 1999 2351.
 
-11
+13
 
 142.314
 
 Migrazione
 
-Allegato 440
+Allegato 447
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-40
-41
-42
-43
-44
+47
+48
+49
+50
+51
 
-12
+14
 
 a.
 
-Accordo del 26 ottobre 200441 tra la Confederazione Svizzera e la Comunità
+Accordo del 26 ottobre 200448 tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 Stato competente per l’esame di una domanda di asilo introdotta in uno degli
 Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 200442 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 200449 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 200843 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 200850 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 200844 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 200851 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
 stati membri o in Svizzera.
@@ -742,7 +874,7 @@ RS 0.142.395.141
 
 O 3 sull’asilo
 
-Allegato 545
+Allegato 552
 (art. 1i)
 
 Livelli d’accesso e autorizzazioni per il trattamento
@@ -818,12 +950,12 @@ Sicurezza:
 
 Collaboratori esterni settore Sicurezza
 
-45
+52
 
 Introdotto dal n. II dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5775).
 
-13
+15
 
 142.314
 
@@ -851,7 +983,7 @@ Stato civile
 Rappresentante legale
 Persona di fiducia
 
-14
+16
 
 SEM
 
@@ -1311,7 +1443,7 @@ IX
 
 2. Alloggio
 
-15
+17
 
 142.314
 
@@ -1357,7 +1489,7 @@ Possibile pratica SIMIC
 Data dell’evento (audizione)
 Tipo di disbrigo
 Data del disbrigo
-16
+18
 
 IV
 
@@ -1609,7 +1741,7 @@ A
 A
 A
 
-17
+19
 
 IV
 
@@ -1751,7 +1883,7 @@ B
 B
 B
 
-18
+20
 
 IV
 
@@ -1902,7 +2034,7 @@ rappresentanza Stato terzo
 Domanda d’asilo anteriore in Svizzera/rappresentanza
 svizzera
 
-19
+21
 
 SEM
 
@@ -2118,7 +2250,7 @@ B
 B
 B
 
-20
+22
 
 IV
 
@@ -2240,7 +2372,7 @@ Durata dell’audizione
 Categoria d’identità
 Ritraduzione del verbale, lingua dell’audizione
 
-21
+23
 
 SEM
 
@@ -2310,6 +2442,6 @@ AFIS
 
 142.314
 
-22
+24
 
 Migrazione
