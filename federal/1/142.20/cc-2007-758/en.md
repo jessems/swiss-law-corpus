@@ -4,8 +4,8 @@ sr: "142.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer und über die Integration (Ausländer- und Integrationsgesetz, AIG)"
 lang: "en"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20150701/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20150701-en-pdf-a.pdf"
+version: "2015-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20150720/en/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20150720-en-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ provided for information purposes only and has no legal force.
 Federal Act
 on Foreign Nationals
 (Foreign Nationals Act, FNA)1
-of 16 December 2005 (Status as of 1 July 2015)
+of 16 December 2005 (Status as of 20 July 2015)
 
-Please note: this translation does not yet include the amendments of 20.7.2015
 Please note: this translation does not yet include the amendments of 29.9.2015
+Please note: this translation does not yet include the amendments of 1.10.2015
 
 The Federal Assembly of the Swiss Confederation,
 on the basis of Article 121 paragraph 1 of the Federal Constitution2,
@@ -4395,26 +4395,41 @@ person concerned.
 4 The Federal Council shall determine the extent of the guarantees required and the
 
 modalities for providing the guarantees.
-Art. 111e199
+5 Die aus der Datenbank Eurodac gewonnenen Daten dürfen unter keinen Umstän-
+
+den übermittelt werden an:
+a.
+
+einen Staat, der durch keines der Dublin-Assoziierungsabkommen gebunden
+ist;
+
+b.
+
+internationale Organisationen;
+
+c.
+
+private Stellen.199
+
+Art. 111e200
 Art. 111f
 
 Right to information
 
 The right to information is governed by the federal or cantonal data protection
-provisions200. The proprietor of the data collection shall also furnish information on
+provisions201. The proprietor of the data collection shall also furnish information on
 the details available on the origin of the data.
-Art. 111g and Art. 111h201
 
 framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
 2010 (AS 2010 3387 3418; BBl 2009 6749).
-199 Repealed by No 1 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
+199 Inserted by Annex No 2 of the Federal Decree of 26 Sept. 2014 (Adoption of R [EU]
+No 603/2013 on the Establishment of Eurodac and the amendment to R [EU]
+No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015
+(AS 2015 2323; BBl 2014 2675).
+200 Repealed by No 1 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
 (AS 2010 3387 3418; BBl 2009 6749).
-200 Amended by No 1 of the Federal Act of 19 March 2010 on the Implementation of
+201 Amended by No 1 of the Federal Act of 19 March 2010 on the Implementation of
 Framework Decision 2008/977/JHA on the protection of personal data processed in the
-framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
-2010 (AS 2010 3387 3418; BBl 2009 6749).
-201 Repealed by No 1 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
 
 60
 
@@ -4422,14 +4437,24 @@ Foreign Nationals Act
 
 142.20
 
-Chapter 14ter:202 Eurodac
-Art. 111i
+Art. 111g and Art. 111h202
+
+Chapter 14ter:203 Eurodac
+Art. 111i204
 1 The border posts and the police authorities in the cantons and communes shall
 
 immediately obtain a full set of fingerprints from any foreign national who is over
-the age of 14, if the person concerned comes from a state that is not bound by any of
-the Dublin Association Agreements, has entered Switzerland illegally and has not
+the age of 14, if the person concerned, has entered Switzerland illegally and has not
 been returned.
+a.
+
+enters Switzerland illegally from a state that is not bound by any of the Dublin Association Agreements;
+
+b.
+
+has not been returned or has with a view to deportation been under arrest or
+in detention for the entire period between their apprehension and their removal.
+
 2 In addition to the fingerprints, the following data shall be obtained:
 
 a.
@@ -4437,27 +4462,61 @@ b.
 c.
 d.
 e.
+f.
 
 the place and date of apprehension in Switzerland;
 the sex of the apprehended person;
 the date on which the fingerprints were taken;
 the Swiss code number for the fingerprints;
-the date on which the date was transmitted to the Central Unit.
+the date on which the data was transmitted to the Central Unit.
+the user password.
 
+3 The data recorded under paragraphs 1 and 2 shall be transmitted to the Central Unit
+
+within 72 hours of the person concerned being apprehended. If the person concerned
+is held in detention for longer than 72 hours, the data must be transmitted before
+they are released.
+4 If the condition of the fingers of the person concerned do not allow fingerprints to
+
+be taken, the fingerprints must be transmitted to the Central Unit within 48 hours of
+fingerprints of acceptable quality being taken. If it is impossible to take fingerprints
+due to the state of health of the person concerned or due to public health measures,
+the fingerprints must be transmitted to the Central Unit within 48 hours of the impediment ceasing to apply.
+
+framework of police and judicial cooperation in criminal matters, in force since 1 Dec.
+2010 (AS 2010 3387 3418; BBl 2009 6749).
+202 Repealed by No 1 of the Federal Act of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+203 Inserted by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
+204 Amended by Annex No 2 of the Federal Decree of 26 Sept. 2014 (Adoption of R [EU]
+No 603/2013 on the Establishment of Eurodac and the amendment to R [EU]
+No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015
+(AS 2015 2323; BBl 2014 2675).
+
+61
+
+142.20
+
+Migration
+
+5 If the transmission of data is prevented by serious technical problems, an additional
+
+period of 48 hours shall be allowed in order to take the measures required to ensure
+that the system operates correctly again
 3 The border posts and the immigration and police authorities in the cantons and
 
 communes may obtain a full set of fingerprints from any foreign national who is
 over the age of 14 and who is residing illegally in Switzerland in order to establish
 whether they have already made an application for asylum in another state that is
 bound by any of the Dublin Association Agreements.
-4 The data obtained in accordance with paragraphs 2 and 3 shall be transmitted to the
+4 The data obtained in accordance with paragraphs 1,2 and 6 shall be transmitted to
+the SEM for passing on to the Central Unit.
+5 The data transmitted in accordance with paragraphs 1 and 2 shall be stored by the
 
-SEM for passing on to the Central Unit.
-5 The data transmitted in accordance with paragraph 2 shall be stored by the Central
-
-Unit in the Eurodac database and shall be automatically erased two years after the
-fingerprints are taken. The SEM shall immediately request the Central Unit to erase
-the data before this date as soon as it is notified that the foreign national concerned:
+Central Unit in the Eurodac database and shall be automatically erased 18 months
+after the fingerprints are taken. The SEM shall immediately request the Central Unit
+to erase the data before this date as soon as it is notified that the foreign national
+concerned:
 a.
 
 has been granted a residence permit in Switzerland;
@@ -4470,24 +4529,12 @@ c.
 
 has been granted citizenship of a state that is bound by any of the Dublin Association Agreements.
 
-6 Articles 102b–102g AsylA203 apply to the procedures under paragraphs 1–5.
-
-202
-203
-
-Inserted by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-SR 142.31
-
-61
-
-142.20
-
-Migration
+6 Articles 102b–102g AsylA205 apply to the procedures under paragraphs 1–8.
 
 Chapter 15: Legal Remedies
 Art. 112
 
-…204
+…206
 
 1 The procedure of the federal authorities is governed by the general provisions of
 
@@ -4495,7 +4542,24 @@ the administration of federal justice.
 2 The provisions on time limits do not apply to the procedures in accordance with
 
 Articles 65 and 76 paragraph 1 letter b number 5.
-Art. 113 and 114205
+Art. 113 and 114207
+
+205
+206
+
+SR 142.31
+Repealed by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
+Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the
+Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599,
+BBl 2006 7759).
+207 Repealed by No 1 1 Ordinance of the Federal Assembly of 20 Dec. 2006 on the Adaptation
+of Legislation to the Provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599, BBl 2006 7759).
+
+62
+
+Foreign Nationals Act
+
+142.20
 
 Chapter 16: Criminal Provisions and Administrative Penalties
 Art. 115
@@ -4537,27 +4601,12 @@ Encouraging unlawful entry, exit or an unlawful period of stay
 
 1 Any person who:
 
-204
-
-Repealed by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the
-Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the
-Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599,
-BBl 2006 7759).
-205 Repealed by No 1 1 Ordinance of the Federal Assembly of 20 Dec. 2006 on the Adaptation
-of Legislation to the Provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599, BBl 2006 7759).
-
-62
-
-Foreign Nationals Act
-
 a.
-
-142.20
 
 in Switzerland or abroad, facilitates the unlawful entry or departure or the
 unlawful period of stay in Switzerland of a foreign national or assists a foreign national to prepare for the same;
 
-abis.206 from within Switzerland facilitates the unlawful entry or departure or the
+abis.208 from within Switzerland facilitates the unlawful entry or departure or the
 unlawful period of stay in a Schengen State of a foreign national or assists a
 foreign national to prepare for the same.
 b.
@@ -4573,6 +4622,17 @@ violation of the entry provisions applicable there or assists that foreign natio
 
 is liable on conviction to a custodial sentence not exceeding one year or to a monetary penalty.
 2 In minor cases, a fine may be imposed.
+208
+
+Inserted by No I of the Federal Act of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
+(AS 2010 5755; BBl 2009 8881).
+
+63
+
+142.20
+
+Migration
+
 3 The penalty is a custodial sentence not exceeding five years or a monetary penalty
 
 and the custodial sentence must be combined with a fine if the offender:
@@ -4602,21 +4662,7 @@ custodial sentence not exceeding three years or a monetary penalty. The custodia
 sentence must be combined with a monetary penalty.
 3 If the offence is committed through negligence, the penalty is a fine not exceeding
 
-20,000 francs.207
-
-206
-
-Inserted by No I of the Federal Act of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011
-(AS 2010 5755; BBl 2009 8881).
-207 Inserted by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-
-63
-
-142.20
-
-Migration
-
+20,000 francs.209
 Art. 118
 
 Fraudulent conduct towards the authorities
@@ -4635,6 +4681,11 @@ exceeding three years or to a monetary penalty.
 3 The penalty is a custodial sentence not exceeding five years or a monetary penalty
 
 and the custodial sentence must be combined with a monetary penalty if the offender:
+
+209
+
+64
+
 a.
 
 acts intentionally for their own or another's unlawful financial gain, or;
@@ -4643,7 +4694,14 @@ b.
 
 acts for an association or group that was formed for the purpose of the continued perpetration of this offence.
 
+Inserted by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+Foreign Nationals Act
+
 Art. 119
+
+142.20
 
 Failure to comply with restriction or exclusion orders
 
@@ -4694,13 +4752,7 @@ is liable on conviction to a fine.
 2 In the case of offences against the implementing provisions of this Act, the Federal
 
 Council may provide for fines not exceeding 5000 francs.
-64
-
-Foreign Nationals Act
-
-Art. 120a208
-
-142.20
+Art. 120a210
 
 Violation of the carriers' duty of care
 
@@ -4709,6 +4761,8 @@ Violation of the carriers' duty of care
 care under Article 92 paragraph 1 are liable on conviction to a fine not exceeding
 one million Swiss francs.
 2 The fine is not imposed if:
+
+210
 
 a.
 
@@ -4727,18 +4781,27 @@ the carrier was coerced into carrying a person;
 d.
 
 the entry of the person concerned into Switzerland has been authorised under
-Article 22 AsylA 209;
+Article 22 AsylA 211;
 
+Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation
+of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+
+65
+
+142.20
 e.
+
+Migration
 
 the Federal Council has provided for additional exceptions, in particular in
 the event of war or natural disasters.
 
-3 In minor cases a fine may be waived.210
+3 In minor cases a fine may be waived.212
 4 If there is an agreement on cooperation in accordance with Article 92 paragraph 3,
 
 this shall be taken into account in determining the level of the fine.
-Art. 120b211
+Art. 120b213
 
 Violation of the air carriers' duty to provide data
 
@@ -4755,44 +4818,47 @@ to transmit data.
 4 If there is an agreement on cooperation in accordance with Article 92 paragraph 3,
 
 this shall be taken into account in determining the level of fine.
-
-208
-
-Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation
-of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-209 SR 142.31
-210 Amended by No I 1 of the Federal Act of 18 June 2010 on the amendment of provisions
-on the recording of data in relation to migration, in force since 24 Jan. 2011 (AS 2011 95;
-BBl 2010 51).
-211 Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation
-of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-
-65
-
-142.20
-Art. 120c212
-
-Migration
+Art. 120c214
 
 General provisions on the penalties for carriers
 
 1 Any violation of the duty of care (Article 120a) or the duty to report (Article 120b)
 
 is also liable to prosecution if it was committed abroad. Article 6 paragraphs 3 and 4
-of the Criminal Code213 apply mutatis mutandis.
+of the Criminal Code215 apply mutatis mutandis.
 2 The representation of the carrier is governed by Article 102a of the Criminal Code.
 3 The time limit for prosecution is seven years and for execution of the penalty, five
 
 years.
-Art. 120d214
+
+211
+212
+
+SR 142.31
+Amended by No I 1 of the Federal Act of 18 June 2010 on the amendment of provisions
+on the recording of data in relation to migration, in force since 24 Jan. 2011 (AS 2011 95;
+BBl 2010 51).
+213 Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation
+of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+214 Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation
+of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
+(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+215 SR 311.0
+
+66
+
+Foreign Nationals Act
+
+Art. 120d216
+
+142.20
 
 Improper processing of personal data in the C-VIS
 
 Any person who processes personal data in the C-VIS for purposes other than those
 specified in Article 109a shall be liable to a fine.
-Art. 120e215
+Art. 120e217
 
 Prosecution
 
@@ -4802,8 +4868,8 @@ responsibility of the cantons. If an offence has been committed in more than one
 canton, then the canton that initiates the prosecution has jurisdiction.
 2 The SEM is responsible as the first instance for the prosecution and trial of offenc-
 
-es under Articles 120a and 120b. The Federal Act of 22 March 1974216 on Administrative Criminal Law applies, unless this Act provides otherwise.
-Art. 121217
+es under Articles 120a and 120b. The Federal Act of 22 March 1974218 on Administrative Criminal Law applies, unless this Act provides otherwise.
+Art. 121219
 
 Seizure and confiscation of documents
 
@@ -4813,40 +4879,6 @@ Forged and falsified travel documents and identity papers, and genuine travel
 documents and identity papers where there is specific evidence that they are being
 used unlawfully may, as directed by of the SEM, be forfeited to authorities or offices
 or seized for return to their rightful owners.
-
-212
-
-213
-214
-
-215
-
-216
-217
-
-66
-
-Inserted by No 1 of the Federal Act of 13 June 2008 (Amendments in implementation
-of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008
-(AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-SR 311.0
-Inserted by No I of the Federal Act of 13 June 2008 (Amendments in implementation
-of the Schengen and Dublin Association Agreements (AS 2008 5407 5405 Art. 2 let. c;
-BBl 2007 7937). Amended by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the
-Approval and Implementation of the Exchange of Notes between Switzerland and the EU
-on the Adoption of the Regulation and Decision concerning the Visa Information System
-(VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449;
-BBl 2009 4245).
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-SR 313.0
-Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-
-Foreign Nationals Act
-
-142.20
 
 2 The forfeiture or return under paragraph 1 is also possible if there is specific evi-
 
@@ -4867,6 +4899,28 @@ of foreign employees who are not entitled to be granted a permit.
 3 An employer who has employed or sought to employ foreign employees who are
 
 not entitled to work shall assume any uncovered costs incurred by the community
+216
+
+Inserted by No I of the Federal Act of 13 June 2008 (Amendments in implementation
+of the Schengen and Dublin Association Agreements (AS 2008 5407 5405 Art. 2 let. c;
+BBl 2007 7937). Amended by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the
+Approval and Implementation of the Exchange of Notes between Switzerland and the EU
+on the Adoption of the Regulation and Decision concerning the Visa Information System
+(VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449;
+BBl 2009 4245).
+217 Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
+Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
+force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+218 SR 313.0
+219 Amended by Annex No 1 of the Federal Act of 14 Dec. 2012, in force since 1 Feb. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+67
+
+142.20
+
+Migration
+
 for subsistence, any accident or illness, and the return journey of the persons concerned.
 
 Chapter 17: Fees
@@ -4902,11 +4956,6 @@ Transitional provisions
 
 previous legislation remains applicable to requests that were filed before
 commencement of this Act.
-67
-
-142.20
-
-Migration
 
 2 The procedure is governed by the new legislation.
 3 The time limits in terms of Article 47 paragraph 1 begin with the commencement
@@ -4918,18 +4967,28 @@ mencement of this Act provided they are not as severe for the offenders.
 5 Article 107 applies only to readmission and transit agreements concluded after
 
 1 March 1999.
-6 On the commencement of the Federal Act of 20 June 2003218 on the Information
+6 On the commencement of the Federal Act of 20 June 2003220 on the Information
 
 System for Foreign Nationals and Asylum Matters, Articles 108 and 109 shall be
 repealed.
-Art. 126a219
+220
+
+68
+
+SR 142.51
+
+Foreign Nationals Act
+
+Art. 126a221
+
+142.20
 
 Transitional provisions to the Amendment of 16 December 2005
-to the AsylA220
+to the AsylA222
 
 1 If there is a reason to issue an intermediate or final account in accordance with
 
-Article 87 of the AsylA in the version of 26 June 1998221, before the commencement
+Article 87 of the AsylA in the version of 26 June 1998223, before the commencement
 the amendment of 16 December 2005 of the AsylA, the intermediate or final account
 and the netting of the account are effected in accordance with the previous legislation.
 2 The Federal Council shall regulate the accounting procedure as well as the extent
@@ -4955,47 +5014,45 @@ ment of 16 December 2005, the Confederation shall pay the cantons flat-rate paym
 duration of temporary admission, but for a maximum of seven years from the date of
 entry. In addition the Confederation shall pay the cantons to a one-time contribution
 for persons who were temporarily admitted at the time of the commencement of the
-218
-219
-
-SR 142.51
-Inserted by No IV 2 of the Federal Act of 16 Dec. 2005, in force since 1 Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 3709).
-220 SR 142.31
-221 AS 1999 2262
-
-68
-
-Foreign Nationals Act
-
-142.20
-
 Amendment of 16 December 2005 to the AsylA with the intention in particular of
 facilitating professional integration. The Federal Council shall determine the
 amount.
 6 The current legislation applies to procedures in accordance with Article 20 para-
 
-graph 1 letter b of the Federal Act of 26 March 1931 on the Residence and Permanent Settlement of Foreign Nationals (ANAG) in its version of 19 December 2003222
+graph 1 letter b of the Federal Act of 26 March 1931 on the Residence and Permanent Settlement of Foreign Nationals (ANAG) in its version of 19 December 2003224
 that are pending at the time of the commencement of the Amendment of
 16 December 2005 to the AsylA.
 7 If temporary admission was revoked in a legally binding decision before the com-
 
 mencement of the Amendment of 16 December 2005 to the AsylA, the Confederation shall pay the cantons a one-time flat-rate payment of 15 000 francs, provided
 the persons concerned have not yet left Switzerland.
-Art. 126b223
+221
+
+Inserted by No IV 2 of the Federal Act of 16 Dec. 2005, in force since 1 Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 3709).
+222 SR 142.31
+223 AS 1999 2262
+224 AS 2004 1633
+
+69
+
+142.20
+Art. 126b225
+
+Migration
 
 Transitional provision to the Amendment of 11 December 2009
 
 Until the national visa system comes into force, Articles 109c and 120d are worded
 as follows:
-…224
+…226
 Art. 127
 
 Coordination with the Schengen Association Agreements
 
 With the commencement the Schengen Association Agreements, this Act shall be
 amended as follows:
-…225
+…227
 Art. 128
 
 Referendum and commencement
@@ -5003,33 +5060,10 @@ Referendum and commencement
 1 This Act is subject to an optional referendum.
 2 The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2008226
-Articles 92–95, and 127: 12 December 2008227
+Commencement date: 1 January 2008228
+Articles 92–95, and 127: 12 December 2008229
 
-222
-223
-
-224
-225
-226
-227
-
-AS 2004 1633
-Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
-Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
-force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-The amendments may be consulted under AS 2011 4449.
-Text inserted above.
-Federal Council Decree of 24 Oct. 2007 (AS 2007 5489)
-Art. 2 let. a of the Ordinance of 26 Nov. 2008 (AS 2008 5405 Art. 2 let. a)
-
-69
-
-142.20
-
-Migration
-
-Transitional Provision to the Amendment of 14 December 2012228
+Transitional Provision to the Amendment of 14 December 2012230
 1 Subject to paragraph 2 below, the new law applies to proceedings that are pending
 
 at the time that the Amendment of 14 December 2012 to this act comes into force.
@@ -5042,59 +5076,72 @@ force.
 accordance with Article 95a available within two years of the Amendment of
 14 December 2012 to this Act coming into force.
 
+225
+
+226
+227
 228
+229
+230
 
 70
 
+Inserted by Art. 2 No 1 of the Federal Decree of 11 Dec. 2009 on the Approval and
+Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in
+force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+The amendments may be consulted under AS 2011 4449.
+Text inserted above.
+Federal Council Decree of 24 Oct. 2007 (AS 2007 5489)
+Art. 2 let. a of the Ordinance of 26 Nov. 2008 (AS 2008 5405 Art. 2 let. a)
 AS 2013 4375; BBl 2010 4455, 2011 7325
 
 Foreign Nationals Act
 
 142.20
-Annex 1229
+Annex 1231
 (Art. 2 para. 4 and 64a para. 4)
 
 1. Schengen Association Agreements
 The Schengen Association Agreements comprise:
 
-229
-
-230
 231
+
 232
 233
 234
+235
+236
 
 a.
 
-the Agreement of 26 October 2004230 between the Swiss Confederation, the
+the Agreement of 26 October 2004232 between the Swiss Confederation, the
 European Union and the European Community on the association of that
 State with the implementation, application and development of the Schengen
 Acquis (SAA);
 
 b.
 
-the Agreement of 26 October 2004231 in the form of an exchange of letters
+the Agreement of 26 October 2004233 in the form of an exchange of letters
 between the Council of the European Union and the Swiss Confederation on
 the Committees that assist the European Commission in the exercise of its
 executive powers;
 
 c.
 
-the Agreement of 17 December 2004232 between the Swiss Confederation,
+the Agreement of 17 December 2004234 between the Swiss Confederation,
 the Republic of Iceland and the Kingdom of Norway on the Implementation,
 Application and Development of the Schengen Acquis and on the Criteria
 and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
 
 d.
 
-the Agreement of 28 April 2005233 between the Swiss Confederation and the
+the Agreement of 28 April 2005235 between the Swiss Confederation and the
 Kingdom of Denmark on the implementation, application and development
 of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
 
 e.
 
-the Protocol of 28 February 2008234 between the Swiss Confederation, the
+the Protocol of 28 February 2008236 between the Swiss Confederation, the
 European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement
 between the Swiss Confederation, the European Union and the European
 Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
@@ -5116,22 +5163,22 @@ Migration
 2. Dublin Association Agreements
 The Dublin Association Agreements comprise:
 
-235
-236
 237
 238
+239
+240
 
 72
 
 a.
 
-the Agreement of 26 October 2004235 between the Swiss Confederation and
+the Agreement of 26 October 2004237 between the Swiss Confederation and
 the European Community on the criteria and procedure for determining the
 State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
 
 b.
 
-the Agreement of 17 December 2004236 between the Swiss Confederation,
+the Agreement of 17 December 2004238 between the Swiss Confederation,
 the Republic of Iceland and the Kingdom of Norway on the implementation,
 application and development of the Schengen Acquis and on the criteria and
 procedure for determining the State responsible for examining an application
@@ -5139,13 +5186,13 @@ for asylum lodged in Switzerland, Iceland or Norway;
 
 c.
 
-the Protocol of 28 February 2008237 between the Swiss Confederation, the
+the Protocol of 28 February 2008239 between the Swiss Confederation, the
 European Community and the Principality of Liechtenstein to the Agreement
 between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
 
 d.
 
-the Protocol of 28 February 2008238 between the Swiss Confederation, the
+the Protocol of 28 February 2008240 between the Swiss Confederation, the
 European Community and the Principality of Liechtenstein on the accession
 of the Principality of Liechtenstein to the Agreement between the Swiss
 Confederation and the European Community on the criteria and procedure
@@ -5159,19 +5206,19 @@ SR 0.142.395.141; not yet published.
 Foreign Nationals Act
 
 142.20
-Annex 2239
+Annex 2241
 (Art. 125)
 
 Repeal and Amendment of Current Legislation
 I
-The Federal Act of 26 March 1931240 on the Residence and Permanent Settlement of
+The Federal Act of 26 March 1931242 on the Residence and Permanent Settlement of
 Foreign Nationals is repealed.
 II
 The following federal acts are amended as follows:
-…241
+…243
 
-239
-240
+241
+242
 
 Originally Annex.
 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 para. 2, 1991 362
@@ -5179,7 +5226,7 @@ No II 11 1034 No III, 1995 146, 1999 1111 2262 Annex No 1, 2000 1891 No IV 2,
 2002 685 No I 1 701 No I 1 3988 Annex No 3, 2003 4557 Annex No II 2, 2004 1633
 No I 1 4655 No I 1, 2005 5685 Annex No 2, 2006 979 Art. 2 No 1 1931 Art. 18
 No 1 2197 Annex No 3 3459 Annex No 1 4745, 2007 359 Annex No 1]
-241 The amendments may be consulted under AS 2007 5437.
+243 The amendments may be consulted under AS 2007 5437.
 
 73
 
