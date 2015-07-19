@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20150701-it-pdf-a.pdf"
+version: "2015-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20150720/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-759-20150720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ammissione, il soggiorno e l’attività lucrativa
 142.201
 
 (OASA)
-del 24 ottobre 2007 (Stato 1° luglio 2015)
+del 24 ottobre 2007 (Stato 20 luglio 2015)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20051 sugli stranieri (LStr);
@@ -3007,15 +3007,6 @@ particolare dagli articoli 2, 4, 9, 11, nonché 16–19 dell’ordinanza SIMIC.
 4 L’immagine del volto e le due impronte digitali di cui all’articolo 71c sono utilizzate per il rilascio di una carta di soggiorno conformemente al regolamento (CE)
 1030/2002102. L’accesso a tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).103
 
-Capitolo 11: Competenze, comunicazioni e termini
-Art. 88
-
-Autorità competenti per l’esecuzione
-
-1 I Cantoni designano le autorità competenti per l’esecuzione della LStr e delle
-
-relative ordinanze d’esecuzione nell’ambito di competenza cantonale.
-
 97
 98
 99
@@ -3043,16 +3034,117 @@ Ammissione, soggiorno ed attività lucrativa. O
 
 142.201
 
+Capitolo 10a:104 Eurodac
+Art. 87a
+
+Esperto in dattiloscopia
+(art. 111i LStr)
+
+1 Nel quadro delle consultazioni Eurodac secondo l’articolo 111i capoverso 6 LStr,
+
+la verifica delle impronte digitali è affidata a un esperto dei Servizi AFIS DNA dell’Ufficio federale di polizia conformemente all’articolo 102ater LAsi.
+2 La procedura è retta dall’articolo 11 dell’ordinanza 3 dell’11 agosto 1999105 sull’asilo (OAsi 3). L’esperto trasmette il risultato della propria verifica alla SEM,
+nonché ai servizi (Corpo guardie di confine, polizie cantonali e comunali) che hanno
+proceduto al confronto Eurodac.
+
+Art. 87b
+
+Diritto d’accesso e diritto di rettifica o di cancellazione
+dei dati Eurodac
+
+La procedura relativa all’esercizio del diritto d’accesso e del diritto di rettifica o di
+cancellazione dei dati Eurodac è retta dall’articolo 11a OAsi 3106.
+Art. 87c
+
+Responsabilità in relazione con la gestione di Eurodac
+
+La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta
+dalla legge del 14 marzo 1958107 sulla responsabilità, in particolare dagli articoli 19a–19c, che si applicano per analogia.
+Art. 87d
+
+Vigilanza sul trattamento dei dati Eurodac e sicurezza dei dati
+
+Gli articoli 11c e 12 OAsi 3108 si applicano per analogia alla vigilanza sul trattamento dei dati Eurodac e alla sicurezza dei dati.
+
+Capitolo 11: Competenze, comunicazioni e termini
+Art. 88
+
+Autorità competenti per l’esecuzione
+
+1 I Cantoni designano le autorità competenti per l’esecuzione della LStr e delle
+
+relative ordinanze d’esecuzione nell’ambito di competenza cantonale.
 2 La SEM è competente per tutti i compiti d’esecuzione della LStr e delle relative
+
 ordinanze d’esecuzione che non sono stati assegnati né a un’autorità cantonale né a
 un’altra autorità federale.
 
+104
+
+105
+106
+107
+108
+
+Introdotto dal n. I 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
+(RU 2015 1849).
+RS 142.314
+RS 142.314
+RS 170.32
+RS 142.314
+
+43
+
+142.201
+Art. 88a109
+
+Migrazione
+
+Situazione particolare dei minorenni non accompagnati
+(art. 64 cpv. 4 e 5 e 64a cpv. 3bis LStr)
+
+1 Nel quadro della procedura di allontanamento può essere chiarito, facendo capo a
+
+metodi scientifici, se l’età indicata dalla persona interessata corrisponde all’età
+effettiva.
+2 Per il minorenne non accompagnato, se non è possibile designare subito un curato-
+
+re o un tutore, l’autorità cantonale competente nomina immediatamente una persona
+di fiducia conformemente all’articolo 64 capoverso 4 o all’articolo 64a capoverso
+3bis LStr per la durata della procedura d’allontanamento, ma al massimo fino alla
+nomina di un curatore o di un tutore oppure fino al raggiungimento della maggiore
+età.
+3 La persona di fiducia deve disporre di conoscenze del diritto in materia di stranieri
+e del diritto concernente la procedura Dublino. Accompagna e sostiene il minorenne
+non accompagnato nella procedura di allontanamento, comprese le procedure concernenti misure coercitive ordinate secondo gli articoli 73–81 LStr.
+4 Essa adempie segnatamente i compiti seguenti:
+
+a.
+
+consulenza nel quadro della procedura di allontanamento e della procedura
+concernente l’adozione di misure coercitive;
+
+b.
+
+sostegno nell’indicazione e acquisizione di mezzi di prova;
+
+c.
+
+assistenza in particolare nei contatti con le autorità e con le istituzioni sanitarie.
+
+5 Qualora sia nominata una persona di fiducia o siano ordinate misure tutorie, la
+competente autorità cantonale ne informa senza indugio le altre autorità cantonali e
+federali che partecipano alla procedura, nonché il minorenne.
+6 Le persone incaricate dell’audizione di minorenni devono tenere conto degli aspetti
+
+specifici della minore età.
 Art. 89
 
 Istruzioni della SEM
 
 La SEM emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
-Art. 89a104
+Art. 89a110
 
 Comunicazione di dati personali a uno Stato non vincolato da
 nessuno degli Accordi di associazione alla normativa di Schengen
@@ -3060,8 +3152,21 @@ nessuno degli Accordi di associazione alla normativa di Schengen
 È data una protezione adeguata dello straniero in questione ai sensi dell’articolo 102c capoverso 3 LAsi se sono fornite garanzie sufficienti, risultanti segnatamente dalle clausole contrattuali, sui punti seguenti:
 a.
 
+109
+
 i principi della legittimità e della buona fede nel trattamento dei dati nonché
 dell’esattezza dei dati sono rispettati;
+
+Introdotto dal n. I 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a
+innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015
+(RU 2015 1849).
+110 Introdotto dal n. I 3 dell’O del 22 ott. 2008, in vigore dal 12 dic. 2008 (RU 2008 5421).
+
+44
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+142.201
 
 b.
 
@@ -3111,17 +3216,7 @@ Calcolo dei termini
 
 Nel calcolo dei termini di notificazione è computato il giorno dell’arrivo in Svizzera.
 
-104
-
-Introdotto dal n. I 3 dell’O del 22 ott. 2008, in vigore dal 12 dic. 2008 (RU 2008 5421).
-
-43
-
-142.201
-
-Migrazione
-
-Capitolo 11a:105 Disposizioni penali
+Capitolo 11a:111 Disposizioni penali
 (art. 120 cpv. 2 LStr)
 
 Art. 90a
@@ -3136,26 +3231,39 @@ Diritto previgente: abrogazione
 Le seguenti ordinanze sono abrogate:
 1.
 
-l’ordinanza d’esecuzione del 1° marzo 1949106 della legge federale concernente la dimora e il domicilio degli stranieri;
+111
+112
+
+l’ordinanza d’esecuzione del 1° marzo 1949112 della legge federale concernente la dimora e il domicilio degli stranieri;
+
+Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
+[RU 1949 233, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 cpv. 2, 1987 1669 art. 13
+n. 2, 1989 2234 art. 57 cpv. 2, 1996 2243 n. I 31, 2006 965 all. n. 2 4705 n. II 2]
+
+45
+
+142.201
+
+Migrazione
 
 2.
 
-l’ordinanza del 20 aprile 1983107 concernente la procedura di approvazione
+l’ordinanza del 20 aprile 1983113 concernente la procedura di approvazione
 nel diritto in materia di stranieri;
 
 3.
 
-l’ordinanza del 20 gennaio 1971108 concernente la notificazione degli stranieri partenti;
+l’ordinanza del 20 gennaio 1971114 concernente la notificazione degli stranieri partenti;
 
 4.
 
-l’ordinanza del 19 gennaio 1965109 concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
+l’ordinanza del 19 gennaio 1965115 concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
 
 5.
 
-l’ordinanza del 6 ottobre 1986110 che limita l’effettivo degli stranieri.
+l’ordinanza del 6 ottobre 1986116 che limita l’effettivo degli stranieri.
 
-Art. 91a111
+Art. 91a117
 
 Disposizione transitoria concernente i contingenti autonomi
 per i cittadini della Croazia
@@ -3165,36 +3273,6 @@ per i cittadini della Croazia
 libera circolazione delle persone alla Croazia, la Confederazione dispone di contingenti annuali supplementari per il rilascio di permessi di soggiorno di breve durata ai
 sensi dell’articolo 19 e di permessi di dimora ai sensi dell’articolo 20 ai cittadini
 della Croazia.
-
-105
-106
-107
-108
-109
-110
-
-111
-
-44
-
-Introdotto dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
-[RU 1949 233, 1980 1730 art. 16, 1983 534, 1986 1791 art. 57 cpv. 2, 1987 1669 art. 13
-n. 2, 1989 2234 art. 57 cpv. 2, 1996 2243 n. I 31, 2006 965 all. n. 2 4705 n. II 2]
-[RU 1983 535, 1986 1482, 1996 2243 n. I 32, 1998 846, 2002 1769 n. III 2, 2006 1945
-all. 3 n.1]
-[RU 1971 69, 1996 2243 n. I 33]
-[RU 1965 62, 1996 2243 n. I 34, 2002 1741 art. 35 n. 1]
-[RU 1986 1791, 1987 518 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
-1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
-2002 1769 3571 4167 n. II, 2004 4389 5397, 2005 4841, 2006 1945 all. 3
-n. 12 4705 n. II 87 4739 n. I 4 4869 n. I 6, 2007 4967]
-Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Nuovo testo giusta n. I dell’O
-del 29 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 4371, 2014 997).
-
-Ammissione, soggiorno ed attività lucrativa. O
-
-142.201
-
 2 Per le persone di cui al capoverso 1, la Confederazione dispone pro rata temporis
 
 dei contingenti annuali seguenti:
@@ -3212,13 +3290,31 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-45
+113
+114
+115
+116
+
+117
+
+46
+
+[RU 1983 535, 1986 1482, 1996 2243 n. I 32, 1998 846, 2002 1769 n. III 2, 2006 1945
+all. 3 n.1]
+[RU 1971 69, 1996 2243 n. I 33]
+[RU 1965 62, 1996 2243 n. I 34, 2002 1741 art. 35 n. 1]
+[RU 1986 1791, 1987 518 1334, 1989 2234, 1990 1720, 1991 2236, 1992 2040,
+1993 1460 2944, 1994 2310, 1995 4869 5243, 1997 2410, 1998 860 2726,
+2002 1769 3571 4167 n. II, 2004 4389 5397, 2005 4841, 2006 1945 all. 3
+n. 12 4705 n. II 87 4739 n. I 4 4869 n. I 6, 2007 4967]
+Introdotto dal n. I dell’O del 18 giu. 2008 (RU 2008 2737). Nuovo testo giusta n. I dell’O
+del 29 nov. 2013, in vigore dal 1° lug. 2014 (RU 2013 4371, 2014 997).
 
 142.201
 
-Migrazione
+Ammissione, soggiorno ed attività lucrativa. O
 
-Allegato 1112
+Allegato 1118
 (art. 19 e 19a)
 
 Contingenti dei permessi di soggiorno di breve durata
@@ -3255,8 +3351,6 @@ Uri
 8
 
 San Gallo
-
-3
 
 Svitto
 
@@ -3306,6 +3400,7 @@ Vallese
 
 65
 
+3
 121
 
 Soletta
@@ -3337,7 +3432,7 @@ b.
 Contingente a disposizione della Confederazione: 2000
 
 2. I contingenti sono validi dal 1° gennaio 2015 al 31 dicembre 2015.
-3. I contingenti liberati in virtù della modifica del 29 novembre 2013113 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+3. I contingenti liberati in virtù della modifica del 29 novembre 2013119 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di soggiorno di breve durata per le persone di cui
 all’articolo 19a sono stabiliti complessivamente a 2000:
@@ -3360,21 +3455,11 @@ all’articolo 19a sono stabiliti complessivamente a 2000:
 5. I contingenti sono validi dal 1° gennaio 2015 al 31 dicembre 2015 e sono liberati
 trimestralmente.
 
-112
+118
 
 Nuovo testo giusta il n. II dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4441).
-113 RU 2013 4371
-
-46
-
-Ammissione, soggiorno ed attività lucrativa. O
-
-142.201
-
-6. I contingenti liberati in virtù della modifica del 29 novembre 2013 della presente
-ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
-sul primo trimestre dell’anno successivo.
+119 RU 2013 4371
 
 47
 
@@ -3382,7 +3467,17 @@ sul primo trimestre dell’anno successivo.
 
 Migrazione
 
-Allegato 2114
+6. I contingenti liberati in virtù della modifica del 29 novembre 2013 della presente
+ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
+sul primo trimestre dell’anno successivo.
+
+48
+
+142.201
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+Allegato 2120
 (art. 20 e 20a)
 
 Contingenti dei permessi di dimora
@@ -3501,7 +3596,7 @@ b.
 Contingente a disposizione della Confederazione: 1250
 
 2. I contingenti sono validi dal 1° gennaio 2015 al 31 dicembre 2015.
-3. I contingenti liberati in virtù della modifica del 29 novembre 2013115 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
+3. I contingenti liberati in virtù della modifica del 29 novembre 2013121 della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono
 computati sul contingente della Confederazione (n. 1 lett. b).
 4. I contingenti dei permessi di dimora per le persone di cui all’articolo 20a sono
 stabiliti complessivamente a 250:
@@ -3524,21 +3619,11 @@ stabiliti complessivamente a 250:
 5. I contingenti sono validi dal 1° gennaio 2015 al 31 dicembre 2015 e sono liberati
 trimestralmente.
 
-114
+120
 
 Nuovo testo giusta il n. II dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015
 (RU 2014 4441).
-115 RU 2013 4371
-
-48
-
-Ammissione, soggiorno ed attività lucrativa. O
-
-142.201
-
-6. I contingenti liberati in virtù della modifica del 29 novembre 2013 della presente
-ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
-sul primo trimestre dell’anno successivo.
+121 RU 2013 4371
 
 49
 
@@ -3546,49 +3631,56 @@ sul primo trimestre dell’anno successivo.
 
 Migrazione
 
-Allegato 3116
+6. I contingenti liberati in virtù della modifica del 29 novembre 2013 della presente
+ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono riportati
+sul primo trimestre dell’anno successivo.
+
+50
+
+Ammissione, soggiorno ed attività lucrativa. O
+
+142.201
+Allegato 3122
 (art. 1 cpv. 2)
 
 Accordi di associazione alla normativa di Schengen
 Gli Accordi di associazione alla normativa di Schengen comprendono gli accordi
 seguenti:
 
-116
-117
-118
-119
-120
-121
-
-50
+122
+123
+124
+125
+126
+127
 
 a.
 
-Accordo del 26 ottobre 2004117 tra la Confederazione Svizzera, l’Unione
+Accordo del 26 ottobre 2004123 tra la Confederazione Svizzera, l’Unione
 europea e la Comunità europea, riguardante l’associazione della Svizzera
 all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen
 (AAS);
 
 b.
 
-Accordo del 26 ottobre 2004118 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+Accordo del 26 ottobre 2004124 sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
 
 c.
 
-Accordo del 17 dicembre 2004119 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004125 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 d.
 
-Accordo del 28 aprile 2005120 tra la Confederazione Svizzera e il Regno di
+Accordo del 28 aprile 2005126 tra la Confederazione Svizzera e il Regno di
 Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti
 dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato
 che istituisce la Comunità europea;
 
 e.
 
-Protocollo del 28 febbraio 2008121 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
+Protocollo del 28 febbraio 2008127 tra l’Unione europea, la Comunità europea, la Confederazione Svizzera e il Principato del Liechtenstein
 sull’adesione del Principato del Liechtenstein all’accordo tra l’Unione europea, la Comunità europea e la Confederazione Svizzera riguardante
 l’associazione della Confederazione Svizzera all’attuazione, all’applicazione
 e allo sviluppo dell’acquis di Schengen.
@@ -3600,45 +3692,50 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
-Ammissione, soggiorno ed attività lucrativa. O
+51
 
 142.201
-Allegato 4122
+
+Migrazione
+
+Allegato 4128
 (art. 1 cpv. 3)
 
 Accordi di associazione alla normativa di Dublino
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi
 seguenti:
 
-122
+128
 
-123
-124
-125
-126
+129
+130
+131
+132
+
+52
 
 a.
 
-Accordo del 26 ottobre 2004123 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
+Accordo del 26 ottobre 2004129 tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare
 lo Stato competente per l’esame di una domanda di asilo introdotta in uno
 degli Stati membri o in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004124 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004130 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per
 determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008125 tra la Confederazione Svizzera, Comunità
+Protocollo del 28 febbraio 2008131 tra la Confederazione Svizzera, Comunità
 europea e il Principato del Liechtenstein dell’accordo tra la Confederazione
 Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di
 asilo introdotta in uno degli Stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008126 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008132 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità
 europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
@@ -3651,11 +3748,3 @@ RS 0.142.392.68
 RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
-
-51
-
-142.201
-
-52
-
-Migrazione
