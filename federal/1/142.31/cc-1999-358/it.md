@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Legge del 26 giugno 1998 sull'asilo (LAsi)"
 short: "LAsi"
 lang: "it"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150701-it-pdf-a.pdf"
+version: "2015-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150720/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150720-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sull’asilo
 142.31
 
 (LAsi)
-del 26 giugno 1998 (Stato 1° luglio 2015)
+del 26 giugno 1998 (Stato 20 luglio 2015)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 121 capoverso 1 della Costituzione federale1;2
@@ -3205,8 +3205,9 @@ Eurodac
 1 La SEM, insieme all’unità centrale del sistema Eurodac, è competente nell’ambito
 
 dell’applicazione degli accordi di associazione alla normativa di Dublino230.
-2 Trasmette all’unità centrale i dati seguenti:
+2 La SEM trasmette i seguenti dati all’unità centrale entro 72 ore dalla presentazione
 
+della domanda:
 a.
 
 il luogo e la data della presentazione della domanda in Svizzera;
@@ -3217,31 +3218,29 @@ il sesso della persona richiedente;
 
 c.
 
-le impronte digitali rilevate in base all’articolo 99 capoverso 1;
+le impronte digitali rilevate conformemente all’articolo 99 capoverso 1;
 
 d.
 
-il numero d’identificazione svizzero delle impronte digitali;
+la data del rilevamento delle impronte digitali;
 
 e.
 
-la data del rilevamento delle impronte digitali;
+il numero d’identificazione svizzero delle impronte digitali;
 
 f.
 
-la data della trasmissione dei dati all’unità centrale.
+la data della trasmissione dei dati all’unità centrale;
 
-3 I dati trasmessi sono memorizzati nella banca dati Eurodac e confrontati con quelli
+g.
 
-che vi sono già memorizzati. Il risultato del confronto è comunicato alla SEM.
-4 I dati trasmessi all’unità centrale sono distrutti automaticamente dieci anni dopo il
+il codice d’identificazione dell’operatore.231
 
-rilevamento delle impronte digitali. La SEM chiede all’unità centrale di distruggerli
-anzitempo non appena viene a conoscenza del fatto che uno Stato vincolato da un
-accordo di associazione alla normativa di Dublino ha nel frattempo concesso la
-cittadinanza a una persona i cui dati sono stati trasmessi dalla Svizzera alla banca
-dati Eurodac.
-228
+2bis Se lo stato delle dita dell’interessato impedisce il rilevamento dattiloscopico, le
+
+impronte digitali devono essere trasmesse all’unità centrale entro 48 ore dopo che il
+rilevamento sia nuovamente possibile con la qualità richiesta. Se lo stato di salute
+dell’interessato o misure adottate per motivi di salute pubblica impediscono il rile228
 
 Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
 2007 5573; FF 2002 6087).
@@ -3257,12 +3256,97 @@ di Dublino (RS 0.142.393.141); Acc. del 17 dic. 2004 tra la Confederazione Svizz
 Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo
 dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia
 (RS 0.362.32).
+231 Nuovo testo giusta il n. 2 dell’all. al DF del 26 set. 2014 (recepimento del R [UE]
+n. 603/2013 che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
 
 47
 
 142.31
 
 Migrazione
+
+vamento dattiloscopico, le impronte digitali devono essere trasmesse all’unità centrale entro 48 ore dopo che il motivo dell’impedimento sia cessato.232
+2ter Se gravi problemi tecnici impediscono la trasmissione dei dati, è accordato un
+
+termine supplementare di 48 ore per adottare le misure necessarie al fine di garantire
+il funzionamento del sistema.233
+2quater La SEM trasmette parimenti i seguenti dati all’unità centrale:
+
+a.
+
+se il richiedente è preso in carico conformemente al regolamento (UE)
+n. 604/2013234, la data dell’arrivo in Svizzera;
+
+b.
+
+se il richiedente è ripreso in carico conformemente al regolamento (UE)
+n. 604/2013, la data dell’arrivo in Svizzera;
+
+c.
+
+se vi è la prova che un richiedente di cui la Svizzera è tenuta a trattare la
+domanda d’asilo in virtù del regolamento (UE) n. 604/2013 ha lasciato per
+almeno tre mesi il territorio degli Stati Dublino, la data della partenza;
+
+d.
+
+se l’allontanamento è eseguito con successo, la data dell’espulsione o della
+partenza del richiedente dal territorio degli Stati Dublino;
+
+e.
+
+se in virtù della clausola di sovranità del regolamento (UE) n. 604/2013 la
+Svizzera diventa volontariamente lo Stato Dublino competente per l’esame
+della domanda, la data di tale decisione.235
+
+3 I dati trasmessi sono registrati nella banca dati Eurodac e confrontati automatica-
+
+mente con i dati che già vi si trovano. Il risultato del confronto è comunicato alla
+SEM.236
+4 I dati trasmessi all’unità centrale sono distrutti automaticamente dieci anni dopo il
+
+rilevamento delle impronte digitali. La SEM chiede all’unità centrale di distruggerli
+anzitempo non appena viene a conoscenza del fatto che uno Stato vincolato da un
+accordo di associazione alla normativa di Dublino ha nel frattempo concesso la
+cittadinanza a una persona i cui dati sono stati trasmessi dalla Svizzera alla banca
+dati Eurodac.
+
+232
+
+233
+
+234
+
+235
+
+236
+
+48
+
+Introdotto dal n. 2 dell’all. al DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013
+che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia
+IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
+Introdotto dal n. 2 dell’all. al DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013
+che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia
+IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
+Regolamento (UE) n. 604/2013 del Parlamento europeo e del Consiglio, del 26 giugno
+2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un paese terzo o da un apolide (rifusione), versione della
+GU L 180 del 29.6.2013, pag. 31.
+Introdotto dal n. 2 dell’all. al DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013
+che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia
+IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
+Nuovo testo giusta il n. 2 dell’all. al DF del 26 set. 2014 (recepimento del R [UE]
+n. 603/2013 che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
+
+142.31
+
+Asilo. L
+
+Art. 102ater237 Verifica delle impronte digitali Eurodac
+1 Un esperto in dattiloscopia controlla le impronte digitali in caso di risultato posi-
+
+tivo della consultazione Eurodac.
+2 La SEM definisce le qualifiche di cui deve disporre l’esperto in dattiloscopia.
 
 Art. 102b
 
@@ -3301,34 +3385,47 @@ la comunicazione è necessaria per tutelare un interesse pubblico preponderante 
 nali anche quando, nel caso specifico, garanzie sufficienti assicurano una protezione
 adeguata della persona interessata.
 4 Il Consiglio federale definisce la portata delle garanzie da prestare e le relative modalità.
+5 I dati provenienti dalla banca dati Eurodac non possono in nessun caso essere
 
-Art. 102d231
+trasmessi a:
+a.
+
+uno Stato non vincolato da un accordo di associazione alla normativa di
+Dublino;
+
+b.
+
+organizzazioni internazionali;
+
+c.
+
+soggetti di diritto privato.238
+
+237
+
+Introdotto dal n. 2 dell’all. al DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013
+che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia
+IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
+238 Introdotto dal n. 2 dell’all. al DF del 26 set. 2014 (recepimento del R [UE] n. 603/2013
+che istituisce l’«Eurodac» e che modifica il R [UE] n. 1077/2011 che istituisce l’agenzia
+IT), in vigore dal 20 lug. 2015 (RU 2015 2323; FF 2014 2411).
+
+49
+
+142.31
+
+Migrazione
+
+Art. 102d239
 Art. 102e
 
 Diritto d’accesso
 
-Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.232 Il detentore della collezione di dati fornisce inoltre le informazioni
+Il diritto d’accesso è retto dalle disposizioni federali o cantonali in materia di protezione dei dati.240 Il detentore della collezione di dati fornisce inoltre le informazioni
 di cui dispone sull’origine dei dati.
+Art. 102f e 102g241
 
-231
-
-Abrogato dal n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
-quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010
-3387 3417; FF 2009 5873).
-232 Nuovo testo giusta il n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la
-decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito
-della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010
-(RU 2010 3387 3417; FF 2009 5873).
-
-48
-
-142.31
-
-Asilo. L
-
-Art. 102f e 102g233
-
-Capitolo 8: Tutela giurisdizionale, riesame e domande multiple234
+Capitolo 8: Tutela giurisdizionale, riesame e domande multiple242
 Sezione 1: Procedura di ricorso a livello cantonale
 Art. 103
 1 I Cantoni prevedono almeno un’istanza di ricorso contro le decisioni delle autorità
@@ -3338,13 +3435,34 @@ cantonali prese sulla base della presente legge e delle relative disposizioni d�
 
 generali della procedura federale, a meno che la presente legge non disponga altrimenti.
 
+239
+
+Abrogato dal n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
+quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010
+3387 3417; FF 2009 5873).
+240 Nuovo testo giusta il n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la
+decisione quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito
+della cooperazione giudiziaria e di polizia in materia penale, in vigore dal 1° dic. 2010
+(RU 2010 3387 3417; FF 2009 5873).
+241 Abrogati dal n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
+quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010
+3387 3417; FF 2009 5873).
+242 Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
+4375 5357; FF 2010 3889, 2011 6503).
+
+50
+
+142.31
+
+Asilo. L
+
 Sezione 2: Procedura di ricorso a livello federale
-Art. 104235
-Art. 105236
+Art. 104243
+Art. 105244
 
 Ricorsi contro le decisioni della SEM
 
-Contro le decisioni della SEM può essere interposto ricorso secondo la legge federale del 17 giugno 2005237 sul Tribunale amministrativo federale.
+Contro le decisioni della SEM può essere interposto ricorso secondo la legge federale del 17 giugno 2005245 sul Tribunale amministrativo federale.
 Art. 106
 
 Motivi di ricorso
@@ -3360,38 +3478,8 @@ b.
 
 l’accertamento inesatto o incompleto dei fatti giuridicamente rilevanti.
 
-c.238 …
-233
-
-234
-235
-236
-
-237
-238
-
-Abrogati dal n. 2 della LF del 19 mar. 2010 che traspone nel diritto svizzero la decisione
-quadro 2008/977/GAI sulla protezione dei dati personali trattati nell’ambito della cooperazione giudiziaria e di polizia in materia penale, con effetto dal 1° dic. 2010 (RU 2010
-3387 3417; FF 2009 5873).
-Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
-4375 5357; FF 2010 3889, 2011 6503).
-Abrogato dal n. 4 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-Nuovo testo giusta il n. I 3 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
-normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573; FF 2006
-7109).
-RS 173.32
-Abrogata dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-
-49
-
-142.31
-
-Migrazione
-
-2 Rimangono salvi gli articoli 27 capoverso 3 e 68 capoverso 2.239
+c.246 …
+2 Rimangono salvi gli articoli 27 capoverso 3 e 68 capoverso 2.247
 
 Art. 107
 
@@ -3400,8 +3488,8 @@ Decisioni incidentali impugnabili
 1 Le
 
 decisioni incidentali prese in applicazione degli articoli 10 capoversi 1–3
-e 18–48 della presente legge nonché dell’articolo 71 LStr240 possono essere impugnate soltanto con ricorso contro la decisione finale. È fatto salvo il ricorso contro le
-decisioni prese in applicazione dell’articolo 27 capoverso 3.241
+e 18–48 della presente legge nonché dell’articolo 71 LStr248 possono essere impugnate soltanto con ricorso contro la decisione finale. È fatto salvo il ricorso contro le
+decisioni prese in applicazione dell’articolo 27 capoverso 3.249
 2 Si possono inoltre impugnare con ricorso distinto, nella misura in cui possono cau-
 
 sare un pregiudizio irreparabile:
@@ -3414,9 +3502,42 @@ b.
 le decisioni con le quali si sospende la procedura, salvo quelle secondo
 l’articolo 69 capoverso 3.
 
-3 …242
+3 …250
+243
+244
 
-Art. 107a243
+245
+246
+247
+
+248
+249
+250
+
+Abrogato dal n. 4 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+Nuovo testo giusta il n. I 3 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
+normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573; FF 2006
+7109).
+RS 173.32
+Abrogata dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+Nuovo testo giusta il n. I 2 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
+normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
+RS 142.20
+Nuovo testo giusta il n. II 1 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
+1° gen. 2008 (RU 2007 5437 2008 5405; FF 2002 3327).
+Abrogato dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+
+51
+
+142.31
+Art. 107a251
+
+Migrazione
 
 Procedura per i casi Dublino
 
@@ -3429,32 +3550,39 @@ dell’effetto sospensivo.
 
 della richiesta di cui al capoverso 2. Se l’effetto sospensivo non è accordato entro
 tale termine, l’allontanamento può essere eseguito.
-Art. 108244
+Art. 108252
 
 Termini di ricorso
 
 1 Il ricorso deve essere interposto entro 30 giorni o, se si tratta di decisioni inciden-
 
 tali, entro dieci giorni dalla notifica della decisione.
-239
+2 Il termine di ricorso contro le decisioni di non entrata nel merito e contro le decisi-
 
-240
-241
-242
-243
+oni di cui agli articoli 23 capoverso 1 e 40 in combinato disposto con l’articolo 6a
+capoverso 2 lettera a è di cinque giorni lavorativi.253
+3 Il ricorso contro il rifiuto dell’entrata in Svizzera secondo l’articolo 22 capoverso 2
 
-244
+può essere interposto fino al momento della notifica di una decisione secondo l’articolo 23 capoverso 1.
+4 La verifica della legalità e dell’adeguatezza dell’assegnazione di un luogo di sog-
 
-50
+giorno all’aeroporto o in un altro luogo appropriato conformemente all’articolo 22
+capoversi 3 e 4, nonché della carcerazione ordinata dalla SEM secondo l’articolo 76
+capoverso 1 lettera b numero 5 o 76a LStr254 può essere chiesta in qualsiasi momento mediante ricorso.255
+5 Gli atti scritti trasmessi per telefax sono considerati consegnati validamente se
 
-Nuovo testo giusta il n. I 2 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
-normativi alle disposizioni della L sul Tribunale federale e della L sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 5599; FF 2006 7109).
-RS 142.20
-Nuovo testo giusta il n. II 1 dell’all. alla LF del 16 dic. 2005 sugli stranieri, in vigore dal
-1° gen. 2008 (RU 2007 5437 2008 5405; FF 2002 3327).
-Abrogato dal n. I della L del 16 dic. 2005, con effetto dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
+pervengono tempestivamente al Tribunale amministrativo federale e sono regolarizzati mediante l’invio ulteriore dell’originale firmato, conformemente alle norme
+
+251
+
+252
+253
+
+254
+255
+
+52
+
 Introdotto dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
 Schengen e Dublino (RU 2008 447; FF 2004 5273). Nuovo testo giusta n. I 2 dell’all. al
@@ -3463,55 +3591,6 @@ domanda di protezione internazionale), in vigore dal 1° lug. 2015 (RU 2015 1841
 2014 2411).
 Nuovo testo giusta il n. I e IV 1 della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 (RU 2006 4745 2007 5573; FF 2002 6087).
-
-142.31
-
-Asilo. L
-
-2 Il termine di ricorso contro le decisioni di non entrata nel merito e contro le decisi-
-
-oni di cui agli articoli 23 capoverso 1 e 40 in combinato disposto con l’articolo 6a
-capoverso 2 lettera a è di cinque giorni lavorativi.245
-3 Il ricorso contro il rifiuto dell’entrata in Svizzera secondo l’articolo 22 capoverso 2
-
-può essere interposto fino al momento della notifica di una decisione secondo l’articolo 23 capoverso 1.
-4 La verifica della legalità e dell’adeguatezza dell’assegnazione di un luogo di sog-
-
-giorno all’aeroporto o in un altro luogo appropriato conformemente all’articolo 22
-capoversi 3 e 4, nonché della carcerazione ordinata dalla SEM secondo l’articolo 76
-capoverso 1 lettera b numero 5 o 76a LStr246 può essere chiesta in qualsiasi momento mediante ricorso.247
-5 Gli atti scritti trasmessi per telefax sono considerati consegnati validamente se
-
-pervengono tempestivamente al Tribunale amministrativo federale e sono regolarizzati mediante l’invio ulteriore dell’originale firmato, conformemente alle norme
-dell’articolo 52 capoversi 2 e 3 della legge federale del 20 dicembre 1968248 sulla
-procedura amministrativa.249
-Art. 108a250
-
-Coordinamento con la procedura d’estradizione
-
-Se contro il richiedente è pendente una domanda d’estradizione ai sensi della legge
-del 20 marzo 1981251 sull’assistenza in materia penale, le autorità di ricorso decidono sul ricorso in materia d’asilo tenendo conto degli atti della procedura
-d’estradizione.
-Art. 109252
-
-Termine d’evasione dei ricorsi
-
-1 Il Tribunale amministrativo federale decide di norma entro cinque giorni lavorativi
-
-sui ricorsi contro le decisioni di non entrata nel merito e contro le decisioni di cui
-245
-
-246
-247
-
-248
-249
-
-250
-
-251
-252
-
 Nuovo testo giusta il n. I della LF del 28 set. 2012 (Modifiche urgenti della legge
 sull’asilo), in vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889,
 2011 6503).
@@ -3520,6 +3599,54 @@ Nuovo testo giusta il n. I 2 dell’all. al DF del 26 set. 2014 (Recepimento del
 [UE] n. 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato
 membro competente per l’esame di una domanda di protezione internazionale), in vigore
 dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
+
+142.31
+
+Asilo. L
+
+dell’articolo 52 capoversi 2 e 3 della legge federale del 20 dicembre 1968256 sulla
+procedura amministrativa.257
+Art. 108a258
+
+Coordinamento con la procedura d’estradizione
+
+Se contro il richiedente è pendente una domanda d’estradizione ai sensi della legge
+del 20 marzo 1981259 sull’assistenza in materia penale, le autorità di ricorso decidono sul ricorso in materia d’asilo tenendo conto degli atti della procedura
+d’estradizione.
+Art. 109260
+
+Termine d’evasione dei ricorsi
+
+1 Il Tribunale amministrativo federale decide di norma entro cinque giorni lavorativi
+
+sui ricorsi contro le decisioni di non entrata nel merito e contro le decisioni di cui
+agli articoli 23 capoverso 1 e 40 in combinato disposto con l’articolo 6a capoverso 2
+lettera a.261
+2 …262
+3 Il Tribunale amministrativo federale decide senza indugio, di norma sulla base
+
+degli atti, sui ricorsi contro le decisioni di cui all’articolo 22 capoversi 2–4 e all’articolo 76 capoverso 1 lettera b numero 5 LStr263.
+4 Negli altri casi, il Tribunale amministrativo federale decide sui ricorsi di norma
+entro 20 giorni.264
+5 Se il richiedente è incarcerato in vista d’estradizione, il Tribunale amministrativo
+
+federale decide con particolare celerità.265
+
+256
+257
+
+258
+
+259
+260
+
+261
+
+262
+263
+264
+265
+
 RS 172.021
 Nuovo testo giusta il n. I 3 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
 normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
@@ -3533,30 +3660,29 @@ Nuovo testo giusta il n. I 3 dell’O dell’AF del 20 dic. 2006 che adegua talu
 normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
 amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573; FF 2006
 7109).
+Nuovo testo giusta il n. I della LF del 28 set. 2012 (Modifiche urgenti della legge
+sull’asilo), in vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889,
+2011 6503).
+Abrogato dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+RS 142.20
+Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
+4375 5357; FF 2010 3889, 2011 6503).
+Introdotto dal n. I 1 della LF del 1° ott. 2010 sul coordinamento tra la procedura d’asilo e
+la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925; FF 2010 1295).
 
-51
+53
 
 142.31
 
 Migrazione
 
-agli articoli 23 capoverso 1 e 40 in combinato disposto con l’articolo 6a capoverso 2
-lettera a.253
-2 …254
-3 Il Tribunale amministrativo federale decide senza indugio, di norma sulla base
-
-degli atti, sui ricorsi contro le decisioni di cui all’articolo 22 capoversi 2–4 e all’articolo 76 capoverso 1 lettera b numero 5 LStr255.
-4 Negli altri casi, il Tribunale amministrativo federale decide sui ricorsi di norma
-entro 20 giorni.256
-5 Se il richiedente è incarcerato in vista d’estradizione, il Tribunale amministrativo
-
-federale decide con particolare celerità.257
-Art. 109a258
+Art. 109a266
 
 Scambio di informazioni
 
 Il DFGP e il Tribunale amministrativo federale si scambiano regolarmente informazioni sulle priorità e l’iter amministrativo delle procedure di prima e seconda istanza.
-Art. 109b259
+Art. 109b267
 
 Strategia del Tribunale amministrativo federale
 in materia di evasione dei ricorsi
@@ -3578,41 +3704,7 @@ Termini di procedura
 1 Il termine supplementare per regolarizzare un ricorso è di sette giorni; è di soli tre
 
 giorni per i ricorsi contro le decisioni di non entrata nel merito e contro le decisioni
-di cui all’articolo 23 capoverso 1 o all’articolo 111b.260
-
-253
-
-254
-255
-256
-257
-258
-259
-260
-
-52
-
-Nuovo testo giusta il n. I della LF del 28 set. 2012 (Modifiche urgenti della legge
-sull’asilo), in vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889,
-2011 6503).
-Abrogato dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-RS 142.20
-Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
-4375 5357; FF 2010 3889, 2011 6503).
-Introdotto dal n. I 1 della LF del 1° ott. 2010 sul coordinamento tra la procedura d’asilo e
-la procedura d’estradizione, in vigore dal 1° apr. 2011 (RU 2011 925; FF 2010 1295).
-Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
-4375 5357; FF 2010 3889, 2011 6503).
-
-142.31
-
-Asilo. L
-
+di cui all’articolo 23 capoverso 1 o all’articolo 111b.268
 2 Il termine per produrre le prove è di sette giorni se si tratta di mezzi di prova che si
 
 trovano in Svizzera e di 30 giorni se si tratta di mezzi di prova che si trovano
@@ -3622,6 +3714,14 @@ all’estero. Le perizie devono essere fornite entro 30 giorni.
 segnatamente per ragioni di salute o infortunio, sono impediti d’agire entro il termine fissato.
 4 I termini sono al massimo di due giorni lavorativi per le procedure concernenti:
 
+266
+267
+268
+269
+270
+
+54
+
 a.
 
 il rifiuto dell’entrata in Svizzera e l’assegnazione di un luogo di soggiorno
@@ -3630,9 +3730,25 @@ all’aeroporto secondo l’articolo 22 capoversi 2–4;
 b.
 
 l’ordine di carcerazione secondo l’articolo 76 capoverso 1 lettera b numero 5
-LStr261.262
+LStr269.270
 
-Art. 110a263
+Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
+4375 5357; FF 2010 3889, 2011 6503).
+RS 142.20
+Nuovo testo giusta il n. I 3 e II dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
+normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573; FF 2006
+7109).
+
+142.31
+
+Asilo. L
+
+Art. 110a271
 
 Gratuito patrocinio
 
@@ -3651,7 +3767,7 @@ decisioni di revoca e di termine dell’asilo secondo gli articoli 63 e 64;
 c.
 
 la revoca dell’ammissione provvisoria per le persone del settore dell’asilo
-secondo l’articolo 84 capoversi 2 e 3 LStr264;
+secondo l’articolo 84 capoversi 2 e 3 LStr272;
 
 d.
 
@@ -3663,31 +3779,11 @@ capitolo 4 della presente legge.
 (art. 31a cpv. 1 lett. b), di procedure di riesame e di revisione e di procedure relative
 a domande multiple. Ai ricorsi di questo genere e a tutti gli altri ricorsi, eccettuati
 quelli di cui al capoverso 1, si applica l’articolo 65 capoverso 2 della legge federale
-del 20 dicembre 1968265 sulla procedura amministrativa.
+del 20 dicembre 1968273 sulla procedura amministrativa.
 3 Per i ricorsi presentati in base alla presente legge il gratuito patrocinio può essere
 
 garantito anche da titolari di un diploma universitario in giurisprudenza che svolgono per professione attività di consulenza e rappresentanza dei richiedenti l’asilo.
-
-261
-262
-
-RS 142.20
-Nuovo testo giusta il n. I 3 e II dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
-normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573; FF 2006
-7109).
-263 Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-264 RS 142.20
-265 RS 172.021
-
-53
-
-142.31
-
-Migrazione
-
-Art. 111266
+Art. 111274
 
 Competenza del giudice unico
 
@@ -3705,46 +3801,23 @@ c.
 decisione relativa al rifiuto provvisorio dell’entrata in Svizzera all’aeroporto
 e all’assegnazione di un luogo di soggiorno presso l’aeroporto;
 
-d.267 ordine di carcerazione della SEM secondo gli articoli 76 capoverso 1 lettera b numero 5 e 76a LStr268.
+d.275 ordine di carcerazione della SEM secondo gli articoli 76 capoverso 1 lettera b numero 5 e 76a LStr276.
 e.
-
-ricorsi manifestamente fondati o manifestamente infondati, con l’approvazione di un secondo giudice.
-
-Art. 111a269
-
-Procedura e decisione
-
-1 Il Tribunale amministrativo federale può rinunciare allo scambio di scritti.270
-2 Le decisioni su ricorso secondo l’articolo 111 sono motivate solo sommariamente.
-
-Sezione 3: Riesame e domande multiple271
-Art. 111b272
-
-Riesame
-
-1 La domanda di riesame motivata dev’essere indirizzata per scritto alla SEM entro
-
-30 giorni dalla scoperta del motivo di riesame. Per il rimanente, la procedura è retta
-dagli articoli 66–68 della legge federale del 20 dicembre 1968273 sulla procedura
-amministrativa.
-2 Di norma, la decisione di non entrata nel merito è presa entro cinque giorni lavora-
-
-tivi dal deposito della domanda di riesame. Negli altri casi la decisione è presa di
-norma entro dieci giorni lavorativi dal deposito della domanda.
-
-266
-267
-
-268
-269
-270
 
 271
 272
 273
+274
+275
 
-54
+276
 
+ricorsi manifestamente fondati o manifestamente infondati, con l’approvazione di un secondo giudice.
+
+Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+RS 142.20
+RS 172.021
 Nuovo testo giusta il n. I e IV 1 della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 (RU 2006 4745 2007 5573; FF 2002 6087).
 Nuovo testo giusta il n. I 2 dell’all. al DF del 26 set. 2014 (Recepimento del regolamento
@@ -3752,22 +3825,33 @@ Nuovo testo giusta il n. I 2 dell’all. al DF del 26 set. 2014 (Recepimento del
 membro competente per l’esame di una domanda di protezione internazionale), in vigore
 dal 1° lug. 2015 (RU 2015 1841; FF 2014 2411).
 RS 142.20
-Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-Nuovo testo giusta il n. I 3 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
-normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
-amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573; FF 2006
-7109).
-Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-RS 172.021
+
+55
 
 142.31
+Art. 111a277
 
-Asilo. L
+Migrazione
 
+Procedura e decisione
+
+1 Il Tribunale amministrativo federale può rinunciare allo scambio di scritti.278
+2 Le decisioni su ricorso secondo l’articolo 111 sono motivate solo sommariamente.
+
+Sezione 3: Riesame e domande multiple279
+Art. 111b280
+
+Riesame
+
+1 La domanda di riesame motivata dev’essere indirizzata per scritto alla SEM entro
+
+30 giorni dalla scoperta del motivo di riesame. Per il rimanente, la procedura è retta
+dagli articoli 66–68 della legge federale del 20 dicembre 1968281 sulla procedura
+amministrativa.
+2 Di norma, la decisione di non entrata nel merito è presa entro cinque giorni lavora-
+
+tivi dal deposito della domanda di riesame. Negli altri casi la decisione è presa di
+norma entro dieci giorni lavorativi dal deposito della domanda.
 3 La presentazione di una domanda di riesame non sospende l’esecuzione. L’autorità
 
 competente per il disbrigo può, su richiesta, concedere l’effetto sospensivo se il
@@ -3775,7 +3859,7 @@ richiedente è esposto a un pericolo concreto nello Stato d’origine o di prove
 4 Le domande di riesame infondate o presentate ripetutamente con gli stessi motivi
 
 sono stralciate senza formalità.
-Art. 111c274
+Art. 111c282
 
 Domande multiple
 
@@ -3787,7 +3871,36 @@ capoversi 1–3.
 2 Le domande multiple infondate o presentate ripetutamente con gli stessi motivi
 
 sono stralciate senza formalità.
-Art. 111d275
+
+277
+278
+
+279
+280
+281
+282
+
+56
+
+Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+Nuovo testo giusta il n. I 3 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti
+normativi alle disposizioni della legge sul Tribunale federale e della legge sul Tribunale
+amministrativo federale, in vigore dal 1° gen. 2008 (RU 2006 5599 2007 5573; FF 2006
+7109).
+Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+RS 172.021
+Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+
+142.31
+
+Asilo. L
+
+Art. 111d283
 
 Emolumenti
 
@@ -3814,32 +3927,34 @@ nella procedura riguardante minori non accompagnati, la domanda di riesame o la 
 4 Il Consiglio federale disciplina il calcolo dell’emolumento e l’ammontare dell’an-
 
 ticipo.
-Art. 112276
+Art. 112284
 
-274
+Sezione 4: Sospensione della prescrizione285
+Art. 112a286
+Durante la procedura di ricorso, la prescrizione delle pretese finanziarie della Confederazione nei confronti di beneficiari di sussidi o dell’aiuto sociale non comincia, o,
+se cominciata, è sospesa.
+
+283
 
 Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
 5357; FF 2010 3889, 2011 6503).
-275 Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+284 Abrogato dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
 5357; FF 2010 3889, 2011 6503).
-276 Abrogato dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
+285 Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
 5357; FF 2010 3889, 2011 6503).
+286 Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
+4375 5357; FF 2010 3889, 2011 6503).
 
-55
+57
 
 142.31
 
 Migrazione
 
-Sezione 4: Sospensione della prescrizione277
-Art. 112a278
-Durante la procedura di ricorso, la prescrizione delle pretese finanziarie della Confederazione nei confronti di beneficiari di sussidi o dell’aiuto sociale non comincia, o,
-se cominciata, è sospesa.
+Capitolo 8a: Procedura d’asilo nell’ambito di fasi di test287
+Art. 112b288
 
-Capitolo 8a: Procedura d’asilo nell’ambito di fasi di test279
-Art. 112b280
-
-…281
+…289
 
 1 Il Consiglio federale può prevedere fasi di test per valutare le nuove procedure che
 
@@ -3848,7 +3963,7 @@ una fase di test prima di varare una modifica di legge.
 2 Il Consiglio federale disciplina i dettagli delle fasi di test mediante ordinanza. A tal
 
 fine, nel definire la procedura d’asilo di prima istanza e la procedura di allontanamento come pure le questioni finanziarie connesse può derogare alla presente legge
-e alla LStr282.
+e alla LStr290.
 3 Durante le fasi di test, il Consiglio federale può ridurre a dieci giorni il termine di
 
 ricorso di 30 giorni previsto dall’articolo 108 capoverso 1 se ai richiedenti l’asilo
@@ -3857,19 +3972,25 @@ adeguati.
 4 L’ordinanza elenca tutti le disposizioni di legge a cui deroga.
 5 La durata delle fasi di test è di due anni al massimo.
 
-277
-278
-279
-280
-281
-282
+Capitolo 9: Collaborazione internazionale291
+Art. 113
 
-56
+…292
 
-Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
-4375 5357; FF 2010 3889, 2011 6503).
+La Confederazione partecipa all’armonizzazione a livello internazionale della politica europea in materia di rifugiati e alla soluzione dei problemi dei rifugiati
+all’estero. Essa sostiene l’attività delle istituzioni internazionali di soccorso. Collabora segnatamente con l’Alto Commissariato delle Nazioni Unite per i rifugiati.
+Art 114293
+
+287
+288
+289
+290
+291
+292
+293
+
+58
+
 Introdotto dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
 5357; FF 2010 3889, 2011 6503).
 Introdotto dal n. I della LF del 28 set. 2012 (Modifiche urgenti della legge sull’asilo), in
@@ -3877,55 +3998,63 @@ vigore dal 29 set. 2012 sino al 28 set. 2015 (RU 2012 5359; FF 2010 3889, 2011 6
 Abrogata dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
 5357; FF 2010 3889, 2011 6503).
 RS 142.20
-
-142.31
-
-Asilo. L
-
-Capitolo 9: Collaborazione internazionale283
-Art. 113
-
-…284
-
-La Confederazione partecipa all’armonizzazione a livello internazionale della politica europea in materia di rifugiati e alla soluzione dei problemi dei rifugiati
-all’estero. Essa sostiene l’attività delle istituzioni internazionali di soccorso. Collabora segnatamente con l’Alto Commissariato delle Nazioni Unite per i rifugiati.
-Art 114285
-
-Capitolo 10: Disposizioni penali286
-Sezione 1: Disposizioni penali concernenti il capitolo 5 sezione 2287
-Art. 115
-
-Delitti
-
-È punito con una pena pecuniaria fino a 180 aliquote giornaliere, se non si tratta di
-un crimine o di un delitto per il quale il Codice penale commina una pena più grave,
-chiunque:288
-a.
-
-ottiene abusivamente un vantaggio pecuniario per sé o altri, sulla base della
-presente legge, facendo dichiarazioni inveritiere o incomplete o in qualsiasi
-altro modo;
-
-b.289 si sottrae totalmente o in parte all’obbligo di versare il contributo speciale di
-cui all’articolo 86 facendo dichiarazioni inveritiere o incomplete o in qualsiasi altro modo;
-c.290in qualità di datore di lavoro, deduce contributi speciali dal salario di un impiegato non usandoli per lo scopo previsto;
-283
-284
-285
-286
-
-287
-
-288
-289
-290
-
 Nuovo testo giusta il n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013
 4375 5357; FF 2010 3889, 2011 6503).
 Abrogata dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
 5357; FF 2010 3889, 2011 6503).
 Abrogato dal n. I della LF del 14 dic. 2012, con effetto dal 1° feb. 2014 (RU 2013 4375
 5357; FF 2010 3889, 2011 6503).
+
+142.31
+
+Asilo. L
+
+Capitolo 10: Disposizioni penali294
+Sezione 1: Disposizioni penali concernenti il capitolo 5 sezione 2295
+Art. 115
+
+Delitti
+
+È punito con una pena pecuniaria fino a 180 aliquote giornaliere, se non si tratta di
+un crimine o di un delitto per il quale il Codice penale commina una pena più grave,
+chiunque:296
+a.
+
+ottiene abusivamente un vantaggio pecuniario per sé o altri, sulla base della
+presente legge, facendo dichiarazioni inveritiere o incomplete o in qualsiasi
+altro modo;
+
+b.297 si sottrae totalmente o in parte all’obbligo di versare il contributo speciale di
+cui all’articolo 86 facendo dichiarazioni inveritiere o incomplete o in qualsiasi altro modo;
+c.298in qualità di datore di lavoro, deduce contributi speciali dal salario di un impiegato non usandoli per lo scopo previsto;
+d.299 con l’intenzione di arricchirsi, ha aiutato altri alla commissione di un reato ai
+sensi dell’articolo 116 lettera c, in particolare alla sua pianificazione o organizzazione.
+Art. 116
+
+Contravvenzioni
+
+È punito con la multa, a meno che il fatto non rientri nel campo d’applicazione
+dell’articolo 115, chiunque:
+
+294
+
+295
+
+296
+297
+298
+
+299
+
+a.
+
+viola l’obbligo d’informare, facendo scientemente dichiarazioni inveritiere o
+rifiutando di fornire un’informazione;
+
+b.
+
+si oppone a un controllo ordinato dall’autorità competente o lo rende impossibile in qualsiasi altro modo;
+
 Nuovo testo giusta l’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
 svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
 Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a; FF 2004
@@ -3941,35 +4070,20 @@ Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008
 Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
 Nuovo testo giusta il n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006
 4745 2007 5573; FF 2002 6087).
+Introdotta dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
 
-57
+59
 
 142.31
 
 Migrazione
 
-d.291 con l’intenzione di arricchirsi, ha aiutato altri alla commissione di un reato ai
-sensi dell’articolo 116 lettera c, in particolare alla sua pianificazione o organizzazione.
-Art. 116
-
-Contravvenzioni
-
-È punito con la multa, a meno che il fatto non rientri nel campo d’applicazione
-dell’articolo 115, chiunque:
-a.
-
-viola l’obbligo d’informare, facendo scientemente dichiarazioni inveritiere o
-rifiutando di fornire un’informazione;
-
-b.
-
-si oppone a un controllo ordinato dall’autorità competente o lo rende impossibile in qualsiasi altro modo;
-
-c.292 quale richiedente l’asilo svolge pubblicamente attività politiche in Svizzera
+c.300 quale richiedente l’asilo svolge pubblicamente attività politiche in Svizzera
 al solo scopo di creare motivi soggettivi insorti dopo la fuga ai sensi
 dell’articolo 54;
-d.293 ha aiutato altri alla commissione di un reato ai sensi della lettera c, in particolare alla sua pianificazione o organizzazione.
-Art. 116a294
+d.301 ha aiutato altri alla commissione di un reato ai sensi della lettera c, in particolare alla sua pianificazione o organizzazione.
+Art. 116a302
 
 Multa disciplinare
 
@@ -3986,31 +4100,9 @@ Delitti e contravvenzioni commessi in un’azienda
 
 Delitti e contravvenzioni commessi nella gestione di una persona giuridica, di una
 società di persone o di una ditta individuale o nella gestione di un ente o di uno stabilimento di diritto pubblico sono retti dagli articoli 6 e 7 della legge federale del
-22 marzo 1974295 sul diritto penale amministrativo.
+22 marzo 1974303 sul diritto penale amministrativo.
 
-291
-292
-293
-294
-295
-
-58
-
-Introdotta dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-Introdotta dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-Introdotta dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
-5357; FF 2010 3889, 2011 6503).
-Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
-2007 5573; FF 2002 6087).
-RS 313.0
-
-142.31
-
-Asilo. L
-
-Sezione 2:296 Disposizioni penali concernenti il capitolo 7 sezione 2
+Sezione 2:304 Disposizioni penali concernenti il capitolo 7 sezione 2
 Art. 117a
 
 Trattamento indebito di dati personali
@@ -4020,10 +4112,34 @@ l’esame di una domanda d’asilo presentata da un cittadino di uno Stato terzo
 Stato cui si applicano gli accordi di associazione a Dublino, tratta dati personali
 registrati in Eurodac è punito con la multa.
 
-Sezione 3: Perseguimento penale297
+300
+301
+302
+303
+304
+
+60
+
+Introdotta dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+Introdotta dal n. I della LF del 14 dic. 2012, in vigore dal 1° feb. 2014 (RU 2013 4375
+5357; FF 2010 3889, 2011 6503).
+Introdotto dal n. I della L del 16 dic. 2005, in vigore dal 1° gen. 2008 (RU 2006 4745
+2007 5573; FF 2002 6087).
+RS 313.0
+Introdotta dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
+FF 2004 5273).
+
+142.31
+
+Asilo. L
+
+Sezione 3: Perseguimento penale305
 Art. 118
 
-…298
+…306
 
 Il perseguimento penale incombe ai Cantoni.
 
@@ -4039,46 +4155,14 @@ Art. 120
 Diritto previgente: abrogazione
 
 Sono abrogati:
-
-296
-
-297
-
-298
-
-299
-300
-
 a.
 
-la legge sull’asilo del 5 ottobre 1979299;
+la legge sull’asilo del 5 ottobre 1979307;
 
 b.
 
-il decreto federale del 16 dicembre 1994300 concernente provvedimenti di
+il decreto federale del 16 dicembre 1994308 concernente provvedimenti di
 risparmio nel settore dell’asilo e degli stranieri.
-
-Introdotta dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
-FF 2004 5273).
-Introdotta dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
-FF 2004 5273).
-Abrogata dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
-svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
-Schengen e Dublino, con effetto dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
-FF 2004 5273).
-[RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv.1, 1994 1634 n. I 8.1
-2876, 1995 146 n. II 1126 n. II 14356, 1997 2373 2394, 1998 1582]
-[RU 1994 2876]
-
-59
-
-142.31
-
-Migrazione
 
 Art. 121
 
@@ -4096,7 +4180,38 @@ tenti in merito alle procedure di ricorso pendenti davanti ai loro servizi all�
 vigore della presente legge. È fatto salvo il capoverso 2.
 4 Con l’entrata in vigore della presente legge, gli stranieri ammessi provvisoriamente
 
-in gruppo in virtù dell’attuale articolo 14a capoverso 5 LDDS301 sottostanno alle
+in gruppo in virtù dell’attuale articolo 14a capoverso 5 LDDS309 sottostanno alle
+
+305
+
+306
+
+307
+308
+309
+
+Introdotta dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
+Schengen e Dublino, in vigore dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
+FF 2004 5273).
+Abrogata dall’art. 3 n. 2 del DF del 17 dic. 2004 che approva e traspone nel diritto
+svizzero gli Acc. bilaterali con l’UE per l’associazione della Svizzera alla normativa di
+Schengen e Dublino, con effetto dal 12 dic. 2008 (RU 2008 447 5405 art. 1 lett. a;
+FF 2004 5273).
+[RU 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3 cpv.1, 1994 1634 n. I 8.1
+2876, 1995 146 n. II 1126 n. II 14356, 1997 2373 2394, 1998 1582]
+[RU 1994 2876]
+[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
+1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
+701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
+n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
+
+61
+
+142.31
+
+Migrazione
+
 disposizioni del capitolo 4. La durata della presenza delle persone ammesse provvisoriamente in gruppo è computata per il calcolo dei termini previsti dall’articolo 74
 capoversi 2 e 3.
 5 Il versamento delle prestazioni assistenziali a rifugiati titolari di un permesso di
@@ -4105,7 +4220,7 @@ dimora è retto dal diritto previgente durante due anni a contare dall’entrata
 della presente legge.
 Art. 122
 
-Rapporto con il decreto federale del 26 giugno 1998302 concernente
+Rapporto con il decreto federale del 26 giugno 1998310 concernente
 misure urgenti nel settore dell’asilo e degli stranieri
 
 Se il decreto federale del 26 giugno 1998 concernente misure urgenti nel settore
@@ -4131,34 +4246,29 @@ d.
 articolo 32 capoverso 2 lettera b (non entrata nel merito in caso di inganno
 sull’identità);
 in questo caso il testo dell’articolo 16 capoverso 1 lettera b nella versione
-conforme al numero I del decreto federale del 22 giugno 1990303 concernente la procedura d’asilo sostituisce la disposizione prevista dall’articolo 32
+conforme al numero I del decreto federale del 22 giugno 1990311 concernente la procedura d’asilo sostituisce la disposizione prevista dall’articolo 32
 capoverso 2 lettera b; e
-
-301
-
-[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
-1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
-701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
-n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
-359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS
-142.20).
-302 RU 1998 1582 n. III. Questo art. è senza oggetto a causa dell’accettazione di questo DF
-nella votazione popolare del 13 giu. 1999.
-303 RU 1990 938
-
-60
-
-142.31
-
-Asilo. L
 
 e.
 
 articolo 45 capoverso 2 (esecuzione immediata in caso di decisione di non
 entrata nel merito);
 in questo caso il testo dell’articolo 17a capoverso 2 nella versione conforme
-al numero II della legge federale del 18 marzo 1994304 concernente misure
+al numero II della legge federale del 18 marzo 1994312 concernente misure
 coercitive in materia di diritto degli stranieri sostituisce l’articolo 45 capoverso 2, previo adeguamento dei rinvii agli articoli ivi citati.
+
+359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS
+142.20).
+310 RU 1998 1582 n. III. Questo art. è senza oggetto a causa dell’accettazione di questo DF
+nella votazione popolare del 13 giu. 1999.
+311 RU 1990 938
+312 RU 1995 146 151
+
+62
+
+142.31
+
+Asilo. L
 
 Art. 123
 
@@ -4167,16 +4277,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 1999305
+Data dell’entrata in vigore: 1° ottobre 1999313
 
-Disposizioni finali della modifica del 19 dicembre 2003306
+Disposizioni finali della modifica del 19 dicembre 2003314
 1 Per le domande d’asilo presentate prima dell’entrata in vigore della presente modi-
 
 fica di legge, il termine di disbrigo è retto dall’ex articolo 37.
 2 Per le decisioni di prima istanza di non entrata nel merito di cui agli articoli 32–34
 
 emanate prima dell’entrata in vigore della presente modifica di legge, il termine di
-ricorso è retto dall’articolo 50 della legge federale del 20 dicembre 1968307 sulla
+ricorso è retto dall’articolo 50 della legge federale del 20 dicembre 1968315 sulla
 procedura amministrativa.
 3 Per i ricorsi contro decisioni di non entrata nel merito di cui agli articoli 32–34 pre-
 
@@ -4188,23 +4298,7 @@ della presente modifica di legge. I Cantoni che fino all’entrata in vigore del
 dell’allontanamento ricevono nondimeno l’assistenza secondo l’articolo 88 capoverso 1 al massimo per nove mesi dopo l’entrata in vigore della presente modifica di
 legge.
 
-304
-305
-306
-307
-
-RU 1995 146 151
-DCF dell’11 agosto 1999
-RU 2004 1633; FF 2003 4857
-RS 172.021
-
-61
-
-142.31
-
-Migrazione
-
-Disposizioni transitorie della modifica del 16 dicembre 2005308
+Disposizioni transitorie della modifica del 16 dicembre 2005316
 1 Ai procedimenti pendenti al momento dell’entrata in vigore della presente modifica
 
 è applicabile il nuovo diritto.
@@ -4212,14 +4306,31 @@ Disposizioni transitorie della modifica del 16 dicembre 2005308
 
 prima dell’entrata in vigore della presente modifica sorge un motivo per
 l’allestimento del conteggio finale secondo l’articolo 87 della legge nella versione
-del 26 giugno 1998309, il conteggio e il pagamento del saldo sono effettuati secondo
+del 26 giugno 1998317, il conteggio e il pagamento del saldo sono effettuati secondo
 il diritto previgente.
-
 3 Il Consiglio federale disciplina la procedura di conteggio; stabilisce l’entità e la
 
 durata del contributo speciale e del prelevamento di valori patrimoniali nei confronti
 delle persone che esercitavano un’attività lucrativa prima dell’entrata in vigore della
 presente modifica e per le quali, al momento dell’entrata in vigore della presente
+313
+314
+315
+316
+
+DCF dell’11 agosto 1999
+RU 2004 1633; FF 2003 4857
+RS 172.021
+RU 2006 4745 2007 5573; FF 2002 6087. Il cpv. 1 è in vigore dal 1° gen. 2007, i cpv. 2–4
+dal 1° gen. 2008.
+317 RU 1999 2262; FF 1996 II 1
+
+63
+
+142.31
+
+Migrazione
+
 modifica, non è sorto un motivo di conteggio intermedio o finale a tenore del capoverso 2.
 4 Riguardo alle persone nei cui confronti è stata pronunciata una decisione in materia
 
@@ -4227,12 +4338,12 @@ d’asilo o d’allontanamento passata in giudicato prima dell’entrata in vigo
 presente modifica, la Confederazione paga ai Cantoni una somma forfettaria unica di
 15 000 franchi, sempreché tali persone non abbiano ancora lasciato la Svizzera.
 
-Disposizione transitoria della modifica del 28 settembre 2012310
+Disposizione transitoria della modifica del 28 settembre 2012318
 Le domande d’asilo depositate all’estero prima dell’entrata in vigore della modifica
 del 28 settembre 2012 della presente legge sono rette dagli articoli 12, 19, 20, 41
 capoverso 2, 52 e 68, nel tenore previgente.
 
-Disposizioni transitorie della modifica del 14 dicembre 2012311
+Disposizioni transitorie della modifica del 14 dicembre 2012319
 1 Fatti salvi i capoversi 2–4, le procedure pendenti al momento dell’entrata in vigore
 
 della modifica del 14 dicembre 2012 della presente legge sono rette dal nuovo
@@ -4246,21 +4357,6 @@ articoli 43 capoverso 2 e 82 capoverso 2 sono retti dal capoverso 1.
 
 fica del 14 dicembre 2012 della presente legge, a mettere a disposizione gli alloggi
 negli aeroporti secondo l’articolo 22 capoverso 3.
-
-308
-
-RU 2006 4745 2007 5573; FF 2002 6087. Il cpv. 1 è in vigore dal 1° gen. 2007, i cpv. 2–4
-dal 1° gen. 2008.
-309 RU 1999 2262; FF 1996 II 1
-310 RU 2012 5359; FF 2010 3889, 2011 6503
-311 RU 2013 4375 5357; FF 2010 3889, 2011 6503
-
-62
-
-Asilo. L
-
-142.31
-
 4 Per le domande d’asilo presentate prima dell’entrata in vigore della modifica del 14
 
 dicembre 2012 della presente legge si applicano gli articoli 17 e 26 del diritto anteriore. L’articolo 26bis non è applicabile alle procedure d’asilo pendenti al momento
@@ -4272,47 +4368,51 @@ modifica del 14 dicembre 2012.
 alle persone che sono state riconosciute quali rifugiati secondo l’articolo 51 del
 diritto anteriore.
 
-63
+318
+319
+
+64
+
+RU 2012 5359; FF 2010 3889, 2011 6503
+RU 2013 4375 5357; FF 2010 3889, 2011 6503
 
 142.31
 
-Migrazione
+Asilo. L
 
-Allegato 1312
+Allegato 1320
 (art. 21 cpv. 3)
 
 Accordi di associazione alla normativa di Dublino
 Gli accordi di associazione alla normativa di Dublino comprendono:
 
-312
+320
 
-313
-314
-315
-316
-
-64
+321
+322
+323
+324
 
 a.
 
-Accordo del 26 ottobre 2004313 tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente
+Accordo del 26 ottobre 2004321 tra la Confederazione Svizzera e la Comunità europea sui criteri e i meccanismi per determinare lo Stato competente
 per l’esame di una domanda di asilo presentata in uno degli Stati membri o
 in Svizzera (AAD);
 
 b.
 
-Accordo del 17 dicembre 2004314 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
+Accordo del 17 dicembre 2004322 tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo
 sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda d’asilo presentata
 in Svizzera, in Islanda o in Norvegia;
 
 c.
 
-Protocollo del 28 febbraio 2008315 tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi
+Protocollo del 28 febbraio 2008323 tra la Confederazione Svizzera e la Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi
 che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
 
 d.
 
-Protocollo del 28 febbraio 2008316 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
+Protocollo del 28 febbraio 2008324 tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del
 Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo
 stato competente per l’esame di una domanda di asilo introdotta in uno degli
 stati membri o in Svizzera.
@@ -4325,24 +4425,21 @@ RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
 
-Asilo. L
-
-142.31
-Allegato 2317
-
-Modifica del diritto in vigore
-…318
-
-317
-318
-
-Originario all.
-Le mod. possono essere consultate alla RU 1999 2262.
-
 65
 
 142.31
 
+Migrazione
+
+Allegato 2325
+
+Modifica del diritto in vigore
+…326
+
+325
+326
+
 66
 
-Migrazione
+Originario all.
+Le mod. possono essere consultate alla RU 1999 2262.
