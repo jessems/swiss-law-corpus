@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordonnance 3 du 11 août 1999 sur l'asile relative au traitement de données personnelles (Ordonnance 3 sur l'asile, OA 3)"
 short: "OA 3"
 lang: "fr"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150701-fr-pdf-a.pdf"
+version: "2015-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150720/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150720-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relative au traitement de données personnelles
 142.314
 
 (Ordonnance 3 sur l’asile, OA 3)
-du 11 août 1999 (Etat le 1er juillet 2015)
+du 11 août 1999 (Etat le 20 juillet 2015)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile (LAsi)1,
@@ -34,7 +34,7 @@ Art. 12
 Art. 1a3
 
 Systèmes d’information
-(art. 96 et 99a à 102 LAsi; art. 2 LDEA4)
+(art. 96 et 99a à 102 LAsi; art. 2 LDEA)4
 
 Le Secrétariat d’Etat aux migrations (SEM)5 exploite les systèmes d’information
 suivants dans le cadre de l’exécution de ses tâches légales:
@@ -597,9 +597,9 @@ l’objectif défini en la matière par la loi.
 
 R (CE) n° 1560/2003 de la Commission du 2 septembre 2003 portant modalités
 d’application du R (CE) n° 343/2003 du Conseil établissant les critères et mécanismes de
-détermination de l’État membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers,
-JO L 222 du 5.9.2003, p. 3; règlement modifié en dernier lieu par le R (UE) n° 118/2014,
-JO L 39 du 8.2.2014, p. 1.
+détermination de l’État membre responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers, JO L 222 du
+5.9.2003, p. 3; R modifié en dernier lieu par le R (UE) n° 118/2014, JO L 39 du 8.2.2014,
+p. 1.
 R (UE) n° 604/2013 du Parlement européen et du Conseil du 26 juin 2013 établissant les
 critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une
 demande de protection internationale introduite dans l’un des Etats membres par un ressortissant de pays tiers ou un apatride (refonte), version du JO L 180 du 29.6.2013, p. 31.
@@ -614,20 +614,162 @@ O 3 sur l’asile
 
 n’est pas autorisée.
 Art. 1134
-Art. 12
+
+Expert en empreintes digitales
+(art. 102ater LAsi)
+
+1 Un expert en empreintes digitales des Services AFIS ADN de l’Office fédéral de la
+
+police (fedpol) est chargé de vérifier les résultats obtenus lors de la consultation de
+la banque de données Eurodac.
+2 En cas de réponse positive à une consultation de la banque de données Eurodac, le
+
+SEM rend les résultats accessibles aux Services AFIS ADN. L’expert procède à la
+vérification dans les plus brefs délais et transmet immédiatement le résultat de sa
+vérification au SEM.
+3 S’il ressort de la vérification que les empreintes digitales ne concordent pas, le
+
+SEM efface immédiatement le résultat de la consultation.
+4 Le
+
+SEM informe la Commission européenne et l’agence eu-LISA de la nonconcordance des empreintes digitales dès que possible, mais au plus tard dans un
+délai de trois jours ouvrables.
+
+5 Les Services AFIS ADN vérifient également les empreintes digitales:
+
+a.
+
+lorsque, à la suite de l’octroi de la protection internationale à une personne
+par un Etat Dublin et du marquage consécutif des données dans Eurodac, le
+SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit
+les empreintes digitales de l’unité centrale en vue de leur marquage; ou
+
+b.
+
+lorsque, lors de l’effacement anticipé des données d’une personne dans
+Eurodac, le SEM est informé qu’il avait déjà saisi les données de cette personne et reçoit les empreintes digitales de l’unité centrale en vue de leur
+effacement.
+
+Art. 11a35
+
+Droit d’accès et droit à la rectification ou à l’effacement
+des données Eurodac
+
+1 Si une personne fait valoir son droit d’accès, son droit à la rectification ou son droit
+
+à l’effacement de données Eurodac, elle doit fournir les indications nécessaires à son
+identification, empreintes digitales comprises, et présenter une demande écrite au
+SEM.
+2 Le SEM traite la demande de droit d’accès en accord avec l’autorité qui a saisi les
+
+données ou avec l’Etat qui a transféré les données à l’unité centrale.
+
+34
+
+35
+
+Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+20 juil. 2015 (RO 2015 1849).
+Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015
+(RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien
+(RO 2015 2237).
+
+9
+
+142.314
+
+Migration
+
+3 Il enregistre toute demande de droit d’accès et la transmet au préposé fédéral à la
+
+protection des données et à la transparence (PFPDT). Il informe ce dernier de la
+façon dont la demande a été traitée.
+4 Si une personne fait valoir son droit à la rectification ou à l’effacement de données
+
+Eurodac qui n’ont pas été saisies par les autorités suisses, le SEM prend contact dans
+un délai raisonnable avec les Etats qui ont saisi les données et leur transmet la
+demande. Le SEM informe la personne concernée de la transmission de la requête.
+5 Le SEM traite les demandes d’accès, de rectification ou d’effacement sans délai.
+6 Il confirme par écrit, sans délai, toute rectification ou tout effacement des données
+à la personne concernée. S’il n’est pas disposé à rectifier ou à effacer les données, il
+fait connaître ses motifs.
+7 Les
+
+indications nécessaires à l’identification de la personne visées à l’al. 1,
+empreintes digitales comprises, sont effacées immédiatement après le traitement de
+la demande.
+Art. 11b36
+
+Responsabilité en lien avec l’exploitation d’Eurodac
+
+La responsabilité en cas de dommages liés à l’exploitation d’Eurodac est régie par la
+loi du 14 mars 1958 sur la responsabilité37, notamment par ses art. 19a à 19c, qui
+s’appliquent par analogie.
+Art. 11c38
+
+Surveillance du traitement des données Eurodac
+
+1 Dans l’exercice de ses tâches, le PFPDT collabore avec le Contrôleur européen de
+
+la protection des données; il est le point de contact national de ce dernier.
+2 Le PFPDT est l’autorité nationale au sens des art. 29, par. 11 à 13, et 30 du règle-
+
+ment (UE) n° 603/201339. Il est chargé de remplir les tâches définies dans ces
+articles.
+36
+
+37
+38
+
+39
+
+10
+
+Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015
+(RO 2015 1849). Eerratum du 7 juil. 2015, ne concerne que le texte italien
+(RO 2015 2237).
+RS 170.32
+Introduit par le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en raison de
+nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 20 juil. 2015
+(RO 2015 1849). Erratum du 7 juil. 2015, ne concerne que le texte italien
+(RO 2015 2237).
+Règlement (UE) n° 603/2013 du Parlement européen et du Conseil du 26 juin 2013 relatif
+à la création d’Eurodac pour la comparaison des empreintes digitales aux fins de
+l’application efficace du règlement (UE) n° 604/2013 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande de
+protection internationale introduite dans l’un des Etats membres par un ressortissant de
+pays tiers ou un apatride et relatif aux demandes de comparaison avec les données
+d’Eurodac présentées par les autorités répressives des Etats membres et Europol à des fins
+répressives, et modifiant le règlement (UE) n° 1077/2011 portant création d’une agence
+européenne pour la gestion opérationnelle des systèmes d’information à grande échelle
+au sein de l’espace de liberté, de sécurité et de justice (refonte), version du JO L 180
+du 29.6.2013, p. 1.
+
+142.314
+
+O 3 sur l’asile
+
+Art. 1240
 
 Sécurité des données
 
-1 Le SEM prend les mesures organisationnelles et techniques appropriées confor-
+La sécurité des données est régie par:
+a.
 
-mément aux dispositions sur la protection des données pour prévenir la perte, la
-falsification, la destruction et le traitement non autorisé des données.
-2 …35
-3 Lors du transport ou de la transmission des données personnelles, il y a lieu de
+l’ordonnance du 14 juin 1993 relative à la loi fédérale sur la protection des
+données41;
 
-s’assurer qu’il n’est pas possible de les lire, de les copier, de les modifier ou de les
-effacer sans autorisation.
-4 et 5 …36
+b.
+
+le chapitre de l’ordonnance du 9 décembre 2011 sur l’informatique dans
+l’administration fédérale42 relatif à la sécurité informatique;
+
+c.
+
+les directives du Conseil fédéral du 14 août 2013 concernant la sécurité des
+TIC dans l’administration fédérale43.
 
 Art. 13
 
@@ -638,7 +780,7 @@ Art. 14
 
 Statistiques, planification et recherche
 
-1 …37
+1 …44
 2 Le SEM peut communiquer aux autorités, aux universités et à leurs instituts ainsi
 
 qu’à des organisations privées des données personnelles à des fins relevant de la
@@ -651,31 +793,35 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1999.
 
-34
-35
-36
-37
+40
 
-Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
-central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
-central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
-Abrogés par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
-central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
+41
+42
+43
+
+44
+
+Nouvelle teneur selon le ch. I 4 de l’O du 12 juin 2015 portant adaptation d’actes en
+raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le
+20 juil. 2015 (RO 2015 1849).
+RS 235.11
+RS 172.010.58
+Ces directives peuvent être consultées sur le site Internet de l’Unité de pilotage informatique de la Confédération: www.isb.admin.ch > Thèmes > Sécurité > Bases de sécurité >
+Directives de la sécurité informatique
 Abrogé par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
 central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
 
-9
+11
 
 142.314
 
 Migration
 
-Annexes 1 et 238
+Annexes 1 et 245
 
-38
+45
 
-10
+12
 
 Abrogées par le ch. 5 de l’annexe 3 à l’O du 12 avr. 2006 sur le système d’information
 central sur la migration, avec effet au 29 mai 2006 (RO 2006 1945).
@@ -686,38 +832,38 @@ O 3 sur l’asile
 Annexe 3
 
 Modification du droit en vigueur
-…39
+…46
 
-39
+46
 
 Les mod. peuvent être consultées au RO 1999 2351.
 
-11
+13
 
 142.314
 
 Migration
 
-Annexe 440
+Annexe 447
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-40
-41
-42
-43
-44
+47
+48
+49
+50
+51
 
-12
+14
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)41;
+Etat membre ou en Suisse (AAD)48;
 
 b.
 
@@ -725,21 +871,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège42;
+d’asile introduite en Suisse, en Islande ou en Norvège49;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse43;
+présentée dans un Etat membre ou en Suisse50;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse44.
+Membre ou en Suisse51.
 
 Introduite par le ch. I 5 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -752,7 +898,7 @@ RS 0.142.395.141
 
 O 3 sur l’asile
 
-Annexe 545
+Annexe 552
 (art. 1i)
 
 Niveaux d’accès et autorisations de traitement des données dans
@@ -822,12 +968,12 @@ Domaine Saisie et mise à jour des données
 
 Domaine Analyses linguistiques
 
-45
+52
 
 Introduite par le ch. II de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5775).
 
-13
+15
 
 142.314
 
@@ -855,7 +1001,7 @@ Etat civil
 Représentant légal
 Personne de confiance
 
-14
+16
 
 SEM
 
@@ -1311,7 +1457,7 @@ A
 
 2. Hébergement
 
-15
+17
 
 142.314
 
@@ -1357,7 +1503,7 @@ Possible affaire SYMIC
 Date de l’événement (audition)
 Genre de règlement
 Date du règlement
-16
+18
 
 IV
 
@@ -1612,7 +1758,7 @@ Date de la disparition
 Date d’entrée du recours au Tribunal administratif fédéral
 (TAF)
 
-17
+19
 
 IV
 
@@ -1752,7 +1898,7 @@ B
 B
 B
 
-18
+20
 
 IV
 
@@ -1900,7 +2046,7 @@ Demande d’asile antérieure dans un pays tiers/
 représentation pays tiers
 Demande d’asile antérieure en Suisse/représentation suisse
 
-19
+21
 
 SEM
 
@@ -2114,7 +2260,7 @@ B
 B
 B
 
-20
+22
 
 IV
 
@@ -2234,7 +2380,7 @@ Durée de l’audition
 Catégorie d’identité
 Retraduction du procès-verbal, langue de l’audition
 
-21
+23
 
 SEM
 
@@ -2302,6 +2448,6 @@ AFIS
 
 142.314
 
-22
+24
 
 Migration

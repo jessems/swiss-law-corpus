@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Asylverordnung 3 vom 11. August 1999 über die Bearbeitung von Personendaten (Asylverordnung 3, AsylV 3)"
 short: "AsylV 3"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150701-de-pdf-a.pdf"
+version: "2015-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20150720/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-361-20150720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 3
 142.314
 
 (Asylverordnung 3, AsylV 3)
-vom 11. August 1999 (Stand am 1. Juli 2015)
+vom 11. August 1999 (Stand am 20. Juli 2015)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG),
@@ -61,10 +61,6 @@ f.
 
 Datenbank Medizinalfälle;
 
-g.
-
-Datenbank individuelle Rückkehrhilfe;
-
 AS 1999 2351
 1
 SR 142.31
@@ -88,6 +84,10 @@ SR 142.513
 142.314
 
 Migration
+
+g.
+
+Datenbank individuelle Rückkehrhilfe;
 
 h.
 
@@ -201,8 +201,7 @@ Datenbank Medizinalfälle
 
 1 In der Datenbank Medizinalfälle werden Sachverhalt und Entscheid bei Medizinal-
 
-fällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen
-erleichtert werden.
+fällen gesammelt. Dadurch soll ein einheitlicher Umgang mit Medizinalfällen erleichtert werden.
 2 Zugriff auf die Daten haben die Mitarbeiterinnen und Mitarbeiter des SEM, die mit
 
 Medizinalfällen befasst sind.
@@ -471,9 +470,8 @@ Bekanntgabe von Personendaten an einen Staat, der durch
 keines der Dublin-Assoziierungsabkommen gebunden ist
 (Art. 102c Abs. 3 und 4 AsylG)
 
-Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102c
-Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und
-ihrer Bearbeitung Folgendes gewährleisten:
+Ein angemessener Schutz der betroffenen Person im Sinne von Artikel 102c Absatz 3 AsylG liegt vor, wenn hinreichende Garantien sich insbesondere aus entsprechenden Vertragsklauseln ergeben und bezüglich der übermittelten Daten und ihrer
+Bearbeitung Folgendes gewährleisten:
 a.
 
 Die Grundsätze der Rechtmässigkeit, von Treu und Glauben der Datenbearbeitung sowie der Richtigkeit der Daten werden beachtet.
@@ -557,16 +555,14 @@ b.
 
 die Informationen über den körperlichen und geistigen Gesundheitszustand
 der betroffenen Person gemäss Anhang IX der Verordnung (EG) Nr. 1560/
-2003, wenn diese Informationen für die medizinische Versorgung oder
-Behandlung erforderlich sind.
+2003, wenn diese Informationen für die medizinische Versorgung oder Behandlung erforderlich sind.
 
 2 Die Informationen gemäss Absatz 1 Buchstabe b dürfen nur zwischen Angehöri-
 
 gen der Gesundheitsberufe oder Personen, die einem entsprechenden Berufsgeheimnis unterliegen, und nur mit ausdrücklicher Einwilligung der betroffenen Person
 oder ihres Vertreters oder ihrer Vertreterin übermittelt werden. Ist die betroffene
 Person aus physischen oder rechtlichen Gründen ausserstande, ihre Einwilligung zu
-geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der
-betroffenen Person oder einer Drittperson erfordert.
+geben, so können Informationen ausnahmsweise auch ohne ausdrückliche Einwilligung übermittelt werden, wenn es der Schutz lebenswichtiger Interessen der betroffenen Person oder einer Drittperson erfordert.
 3 Das Verfahren der Datenübermittlung richtet sich nach den Artikeln 31 und 32 der
 
 Verordnung (EU) Nr. 604/201332 und nach den Artikeln 8 Absatz 3 und 15a der
@@ -623,19 +619,142 @@ ersuchende Behörde mit dem Bearbeitungszweck nach dem Gesetz vereinbar ist.
 2 Die Abgabe von Listen mit Personendaten an Privatpersonen ist nicht zulässig.
 
 Art. 1134
-Art. 12
+
+Fingerabdruckspezialistinnen und -spezialisten
+(Art. 102ater AsylG)
+
+1 Für die Überprüfung von Treffern bei Eurodac-Abfragen werden Fingerabdruck-
+
+spezialinnen und -spezialisten der AFIS/DNA-Services des Bundesamtes für Polizei
+(fedpol) eingesetzt.
+2 Bei Treffern macht das SEM den AFIS/DNA-Services die Resultate der Eurodac-
+
+Abfragen zugänglich. Die Spezialistinnen und -spezialisten nehmen die Überprüfung
+so rasch wie möglich vor und übermitteln das Resultat der Überprüfung unverzüglich dem SEM.
+3 Ergibt die Überprüfung, dass die Fingerabdrücke nicht übereinstimmen, so löscht
+
+das SEM unverzüglich das Resultat der Abfrage.
+4 Das SEM informiert die Europäische Kommission und die Agentur EU-LISA so
+
+bald wie möglich, spätestens jedoch innerhalb von drei Arbeitstagen, über die NichtÜbereinstimmung der Fingerabdrücke.
+5 Die AFIS/DNA-Services müssen die Fingerabdrücke ebenfalls überprüfen, wenn:
+
+a.
+
+nach der Gewährung internationalen Schutzes durch einen Dublin-Staat und
+die entsprechende Markierung der Daten im Eurodac das SEM informiert
+wird, dass es die Daten dieser Person bereits erfasst hat und die Fingerabdrücke vom Zentralsystem zur Markierung erhält; oder
+
+b.
+
+bei der vorzeitigen Löschung der Daten einer Person im Eurodac das SEM
+informiert wird, dass es die Daten dieser Person bereits erfasst hat und die
+Fingerabdrücke der Zentraleinheit zur Löschung erhält.
+
+Art. 11a35
+
+Recht auf Auskunft und Recht auf Berichtigung oder Löschung
+von Daten im Eurodac
+
+1 Macht eine Person ihr Recht auf Auskunft oder ihr Recht auf Berichtigung oder
+
+Löschung von Daten im Eurodac geltend, so muss sie die zu ihrer Identifizierung
+erforderlichen Angaben einschliesslich der Fingerabdrücke und ein schriftliches
+Gesuch beim SEM einreichen.
+34
+
+35
+
+Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849).
+Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+
+9
+
+142.314
+
+Migration
+
+2 Das SEM bearbeitet Auskunftsgesuche im Einvernehmen mit der Behörde, die die
+
+Daten erfasst hat, oder mit dem Staat, der die Daten an die Zentraleinheit übermittelt
+hat.
+3 Es registriert die Auskunftsgesuche und übermittelt sie an den Eidgenössischen
+
+Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB). Es informiert diesen darüber, wie es die Gesuche behandelt hat.
+4 Macht eine Person ihr Recht auf Berichtigung oder Löschung von Daten im Euro-
+
+dac geltend, die nicht von schweizerischen Behörden erfasst wurden, so nimmt das
+SEM mit den Staaten, die die Daten erfasst haben, innert einer angemessenen Frist
+Kontakt auf und übermittelt ihnen das Gesuch. Das SEM unterrichtet die betroffene
+Person über die Übermittlung des Gesuchs.
+5 Das SEM bearbeitet Auskunfts-, Berichtigungs- und Löschungsgesuche unverzüg-
+
+lich.
+6 Es bestätigt der betroffenen Person unverzüglich schriftlich, dass es die Daten
+
+berichtigt oder gelöscht hat. Ist es nicht bereit, die Daten zu berichtigen oder zu
+löschen, so gibt es die Gründe dafür an.
+7 Die zur Identifizierung erforderlichen Angaben einschliesslich der Fingerabdrücke
+
+gemäss Absatz 1 werden nach der Bearbeitung des Gesuchs unverzüglich gelöscht.
+Art. 11b36
+
+Haftung in Zusammenhang mit dem Betrieb des Eurodac
+
+Die Haftung für Schäden im Zusammenhang mit dem Betrieb des Eurodac richtet
+sich nach dem Verantwortlichkeitsgesetz vom 14. März 195837, insbesondere nach
+dessen Artikeln 19a–19c, die sinngemäss anwendbar sind.
+Art. 11c38
+
+Aufsicht über die Bearbeitung von Daten im Eurodac
+
+1 Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen
+
+Datenschutzbeauftragten zusammen; für diesen ist er nationale Ansprechstelle.
+
+36
+
+37
+38
+
+10
+
+Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+SR 170.32
+Eingefügt durch Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849). Die Berichtigung vom 7. Juli 2015 betrifft nur den italienischen Text (AS 2015 2237).
+
+Asylverordnung 3
+
+142.314
+
+2 Der EDÖB ist die nationale Behörde nach den Artikeln 29 Absätze 11–13 und 30
+
+der Verordnung (EU) Nr. 603/201339. Er ist für die Wahrnehmung der in diesen
+Artikeln festgelegten Aufgaben verantwortlich.
+Art. 1240
 
 Datensicherheit
 
-1 Das SEM trifft die nach den datenschutzrechtlichen Bestimmungen angemessenen
+Die Datensicherheit richtet sich nach:
+a.
 
-organisatorischen und technischen Massnahmen gegen Verlust, Verfälschung,
-Zerstörung und unbefugtes Bearbeiten der Daten.
-2 …35
-3 Beim Transport oder bei der Weitergabe von Personendaten ist sicherzustellen,
+der Verordnung vom 14. Juni 199341 zum Bundesgesetz über den Datenschutz;
 
-dass diese nicht unbefugt gelesen, kopiert, verändert oder gelöscht werden können.
-4–5 …36
+b.
+
+dem Kapitel über die Informatiksicherheit in der Bundesinformatikverordnung vom 9. Dezember 201142;
+
+c.
+
+den Weisungen des Bundesrates vom 14. August 201343 über die IKTSicherheit in der Bundesverwaltung.
 
 Art. 13
 
@@ -648,60 +767,41 @@ Art. 14
 
 Statistik, Planung und Forschung
 
-1 …37
+1 …44
 2 Das SEM kann Personendaten zu Forschungs- oder Planungszwecken Behörden,
 
 Universitäten und deren Instituten sowie privaten Organisationen bekannt geben.
 Die Daten müssen anonymisiert werden, soweit der Zweck des Bearbeitens es
 erlaubt. Die Ergebnisse sind so zu veröffentlichen, dass die betroffenen Personen
-nicht bestimmbar sind. Die Weiterleitung dieser Daten ist nur mit Zustimmung des
-SEM zulässig.
-Art. 15
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
-34
-35
-36
-37
-
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-
-9
-
-142.314
-
-Migration
-
-Anhänge 1 und 238
-
-38
-
-10
-
-Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
-Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
-
-Asylverordnung 3
-
-142.314
-Anhang 3
-
-Änderung bisherigen Rechts
-
-…39
 
 39
 
-Die Änderung kann unter AS 1999 2351 konsultiert werden.
+40
+
+41
+42
+43
+
+44
+
+Verordnung (EU) Nr. 603/2013 des Europäischen Parlaments und des Rates über die
+Einrichtung von Eurodac für den Abgleich von Fingerabdruckdaten zum Zwecke der
+effektiven Anwendung der Verordnung (EU) Nr. 604/2013 zur Festlegung der Kriterien
+und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines von einem
+Drittstaatsangehörigen oder Staatenlosen in einem Mitgliedstaat gestellten Antrags auf
+internationalen Schutz zuständig ist und über die Gefahrenabwehr und Strafverfolgung
+dienende Anträge der Gefahrenabwehr- und Strafverfolgungsbehörden der Mitgliedstaaten und Europols auf den Abgleich mit Eurodac-Daten sowie zur Änderung der Verordnung (EU) Nr. 1077/2011 zur Einreichung einer Europäischen Agentur für das Betriebsmanagement von IT-Grosssystemen im Raum der Freiheit, der Sicherheit und des Rechts
+(Neufassung), Fassung gemäss ABl. L 180 vom 29.6.2013, S. 1.
+Fassung gemäss Ziff. I 4 der V vom 12. Juni 2015 über die Anpassung von Verordnungen
+aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit
+20. Juli 2015 (AS 2015 1849).
+SR 235.11
+SR 172.010.58
+Diese Weisungen sind im Internet auf den Seiten des Informatiksteuerorgans des Bundes
+(ISB) abrufbar: www.isb.admin.ch > Themen > Sicherheit > Sicherheitsgrundlagen >
+Weisungen Informatiksicherheit.
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
 
 11
 
@@ -709,42 +809,82 @@ Die Änderung kann unter AS 1999 2351 konsultiert werden.
 
 Migration
 
-Anhang 440
+nicht bestimmbar sind. Die Weiterleitung dieser Daten ist nur mit Zustimmung des
+SEM zulässig.
+Art. 15
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
+
+12
+
+142.314
+
+Asylverordnung 3
+
+Anhänge 1 und 245
+
+45
+
+Aufgehoben durch Anhang 3 Ziff. 5 der V vom 12. April 2006 über das Zentrale
+Migrationsinformationssystem, mit Wirkung seit 29. Mai 2006 (AS 2006 1945).
+
+13
+
+142.314
+
+Migration
+
+Anhang 3
+
+Änderung bisherigen Rechts
+
+…46
+
+46
+
+14
+
+Die Änderung kann unter AS 1999 2351 konsultiert werden.
+
+Asylverordnung 3
+
+142.314
+Anhang 447
 (Art. 1 Abs. 2)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-40
-41
-42
-43
-44
-
-12
+47
+48
+49
+50
+51
 
 a.
 
-Abkommen vom 26. Oktober 200441 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 200448 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 200442 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200449 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 200843 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+Protokoll vom 28. Februar 200850 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
 Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 200844 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+Protokoll vom 28. Februar 200851 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
@@ -756,10 +896,13 @@ SR 0.362.32
 SR 0.142.393.141
 SR 0.142.395.141
 
-Asylverordnung 3
+15
 
 142.314
-Anhang 545
+
+Migration
+
+Anhang 552
 (Art. 1i)
 
 Umfang des Zugriffs und Berechtigung zur Datenbearbeitung
@@ -835,16 +978,16 @@ Sicherheit:
 
 Externe Mitarbeitende Bereich Sicherheit
 
-45
+52
+
+16
 
 Eingefügt durch Ziff. II der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5775).
 
-13
-
 142.314
 
-Migration
+Asylverordnung 3
 
 Datenkatalog MIDES
 MIDES-Datenfelder
@@ -868,7 +1011,7 @@ Zivilstand
 Rechtsvertreter/in
 Vertrauensperson
 Personenart (Hauptperson/Nebenperson)
-14
+17
 
 SEM
 
@@ -1109,7 +1252,7 @@ A
 
 142.314
 
-Asylverordnung 3
+Migration
 
 MIDES-Datenfelder
 
@@ -1332,11 +1475,11 @@ A
 
 2. Unterbringung
 
-15
+18
 
 142.314
 
-Migration
+Asylverordnung 3
 
 MIDES-Datenfelder
 
@@ -1378,7 +1521,7 @@ Mögliches ZEMIS-Geschäft
 Ereignisdatum (Interview)
 Erledigungsart
 Erledigungsdatum
-16
+19
 
 IV
 
@@ -1541,7 +1684,7 @@ AFIS
 
 142.314
 
-Asylverordnung 3
+Migration
 
 MIDES-Datenfelder
 
@@ -1636,7 +1779,7 @@ A
 A
 A
 
-17
+20
 
 IV
 
@@ -1718,7 +1861,7 @@ AFIS
 
 142.314
 
-Migration
+Asylverordnung 3
 
 MIDES-Datenfelder
 
@@ -1778,7 +1921,7 @@ B
 B
 B
 
-18
+21
 
 IV
 
@@ -1903,7 +2046,7 @@ AFIS
 
 142.314
 
-Asylverordnung 3
+Migration
 
 MIDES-Datenfelder
 
@@ -1972,7 +2115,7 @@ A
 A
 A
 
-19
+22
 
 IV
 
@@ -2066,7 +2209,7 @@ AFIS
 
 142.314
 
-Migration
+Asylverordnung 3
 
 MIDES-Datenfelder
 
@@ -2241,7 +2384,7 @@ B
 
 B
 
-20
+23
 
 Sicherheit
 
@@ -2251,7 +2394,7 @@ AFIS
 
 142.314
 
-Asylverordnung 3
+Migration
 
 MIDES-Datenfelder
 
@@ -2297,7 +2440,7 @@ A
 A
 A
 
-21
+24
 
 IV
 
@@ -2356,9 +2499,3 @@ Sicherheit
 Betreuung
 
 AFIS
-
-Migration
-
-22
-
-142.314
