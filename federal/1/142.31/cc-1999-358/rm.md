@@ -4,24 +4,21 @@ sr: "142.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 lang: "rm"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150701/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150701-rm-pdf-a.pdf"
+version: "2015-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150720/rm/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150720-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 142.31
-Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
-Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
-nagina validitad legala.
+Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha.
+La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
 Lescha d’asil
 (LAsil)
-dals 26 da zercladur 1998 (versiun dal 1. da favrer 2014)
+dals 26 da zercladur 1998 (versiun dals 20 da fanadur 2015)
 
-Attenziun: Las midadas per il 1.7.2015 n’èn betg anc integradas
-Attenziun: Las midadas per il 20.7.2015 n’èn betg anc integradas
-Attenziun: Las midadas per il 29.9.2015 n’èn betg anc integradas
+Attenziun: Las midadas per il 29-09-2015 n’èn betg anc integradas
+Attenziun: Las midadas per il 1-10-2015 n’èn betg anc integradas
 
 L’Assamblea federala da la Confederaziun svizra,
 sa basond sin l’artitgel 121 alinea 1 da la Constituziun federala1,2
@@ -58,12 +55,13 @@ Noziun «fugitiv»
 1 Fugitivs èn persunas ch’èn exponidas a dischavantatgs serius u che han ina tema
 
 motivada da vegnir exponids a tals dischavantatgs en lur patria u en quel pajais, nua
+
 CULF 1999 2262
 1
 CS 101
 2
-Versiun tenor la cifra I 1 da la LF dal 1. d’october 2010 davart la coordinaziun tranter
-la procedura d’asil e la procedura d’extradiziun, en vigur dapi il 1. d’avrigl 2011
+Versiun tenor la cifra I 1 da la LF dal 1. d’october 2010 davart la coordinaziun tranter la
+procedura d’asil e la procedura d’extradiziun, en vigur dapi il 1. d’avrigl 2011
 (CULF 2011 925; Fegl uffizial federal 2010 1467)
 3
 Fegl uffizial federal 1996 II 1
@@ -490,7 +488,6 @@ nent la sistida dals termins n’è betg applitgabla per la procedura d’asil.
 2 Il Cussegl federal decretescha disposiziuns cumplementaras davart la procedura
 
 d’asil, en spezial per tegnair quint da la situaziun speziala da las dunnas e dals minorens en la procedura.
-2bis Las dumondas d’asil da minorens betg accumpagnads vegnan tractadas cun prioritad.32
 
 29
 30
@@ -508,6 +505,7 @@ CS 172.021
 
 Migraziun
 
+2bis Las dumondas d’asil da minorens betg accumpagnads vegnan tractadas cun prioritad.32
 3 Las autoritads chantunalas cumpetentas designeschan immediatamain ina persuna
 
 da confidenza che defenda ils interess da requirents d’asil minorens betg accumpagnads per la durada:
@@ -518,28 +516,71 @@ da la procedura a la plazza aviatica, sch’i vegnan fatgs là pass da la proced
 b.
 
 da la dimora en in center d’accoglientscha e da procedura, sch’i vegnan fatgs
-là pass da la procedura ch’èn relevants per la decisiun e che surpassan l’interrogaziun curta tenor l’artitgel 26 alinea 2; u
+là pass da la procedura ch’èn relevants per la decisiun e che surpassan l’interrogaziun curta tenor l’artitgel 26 alinea 2;
 
 c.
 
-da la procedura suenter l’attribuziun al chantun.33
+da la procedura suenter l’attribuziun al chantun;33
 
+d.34 da la procedura da Dublin.35
 3bis Sch’i dat indizis ch’in requirent d’asil che pretenda dad esser minoren haja gia
+
 cuntanschì la maiorennitad, po il SEM laschar far in’expertisa per determinar la
-vegliadetgna.34
+vegliadetgna.36
 4 Il Cussegl federal regla l’access a la cussegliaziun giuridica ed a la represchentanza
 
-legala en ils centers d’accoglientscha e da procedura e sin las plazzas aviaticas.35
+legala en ils centers d’accoglientscha e da procedura e sin las plazzas aviaticas.37
 5 Sch’igl è vegnì ordinà d’exequir la spedida, trametta il SEM, ensemen cun la com-
 
 municaziun da la decisiun tenor ils artitgels 23 alinea 1, 31a u 111c, er las actas da
-procedura al requirent d’asil u a la persuna che quel ha autorisà.36
-Art. 17a37
+procedura al requirent d’asil u a la persuna che quel ha autorisà.38
+6 Il Cussegl federal definescha la rolla, las cumpetenzas e las incumbensas da la
+
+persuna da confidenza.39
+
+32
+33
+34
+
+35
+36
+37
+38
+39
+
+8
+
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+Integrà tras la cifra I 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841; Fegl uffizial federal 2014 2675)
+Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Integrà tras la cifra I 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841; Fegl uffizial federal 2014 2675)
+
+142.31
+
+Lescha d’asil
+
+Art. 17a40
 
 Taxas per prestaziuns da servetsch
 
 Il SEM po metter a quint a terzas parts taxas ed expensas per prestaziuns da servetsch ch’èn vegnidas furnidas ad ellas.
-Art. 17b38
+Art. 17b41
 
 2. secziun:
 
@@ -551,52 +592,61 @@ Dumonda d’asil
 
 Mintga decleraziun, cun la quala ina persuna dat da chapir ch’ella dumonda la Svizra
 da la proteger cunter persecuziun, vala sco dumonda d’asil.
-32
-33
-34
-35
-36
-37
-38
-
-8
-
-Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Integrà tras la cifra I da la LF dals 16 da december 2005 (CULF 2006 4745; Fegl uffizial
-federal 2002 6845). Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi
-il 1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-
-142.31
-
-Lescha d’asil
-
-Art. 1939
+Art. 1942
 
 Inoltraziun
 
 1 La dumonda d’asil sto vegnir inoltrada a la controlla da cunfin sin ina plazza avia-
 
 tica svizra ubain, tar l’entrada en Svizra, ad in post da cunfin avert u ad in center
-d’accoglientscha e da procedura.40
+d’accoglientscha e da procedura.43
 1bis Ina dumonda po vegnir inoltrada mo da quella persuna che sa chatta al cunfin
-svizzer u sin il territori da la Svizra.41
-2 …42
+svizzer u sin il territori da la Svizra.44
+2 …45
 3 Cur ch’els inoltreschan la dumonda, vegnan ils requirents d’asil rendids attents a
 
 lur dretgs ed a lur obligaziuns en la procedura d’asil.
-Art. 2043
-Art. 2144
+Art. 2046
+
+40
+41
+
+42
+43
+
+44
+
+45
+
+46
+
+Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+Integrà tras la cifra I da la LF dals 16 da december 2005 (CULF 2006 4745; Fegl uffizial
+federal 2002 6845). Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi
+il 1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Vesair er la disposiziun transitorica tar la midada dals 29 da settember 2012 a la fin dal
+text
+Versiun tenor la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da
+la Lescha d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
+Integrà tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
+d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
+Abolì tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
+d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
+Abolì tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
+d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325). Vesair er la disposiziun
+transitorica da questa midada a la fin dal text
+
+9
+
+142.31
+Art. 2147
+
+Migraziun
 
 Dumonda d’asil fatga al cunfin ubain suenter ina fermanza en il
 territori damanaivel dal cunfin en cas d’ina entrada illegala ubain
@@ -613,44 +663,7 @@ dond las disposiziuns da las cunvegnas d’associaziun a la reglamentaziun da Du
 
 cunvegnas d’associaziun a la reglamentaziun da Dublin èn inditgadas en
 l’agiunta 1.
-
-39
-40
-
-41
-
-42
-
-43
-
-44
-
-Vesair er la disposiziun transitorica tar la midada dals 29 da settember 2012 a la fin dal
-text
-Versiun tenor la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da
-la Lescha d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
-Integrà tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
-d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
-Abolì tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
-d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
-Abolì tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
-d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325). Vesair er la disposiziun
-transitorica da questa midada a la fin dal text
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (Cumplettaziuns
-en il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2
-lit. c; Fegl uffizial federal 2007 7937)
-
-9
-
-142.31
-
-Migraziun
-
-Art. 2245
+Art. 2248
 
 Procedura a la plazza aviatica
 
@@ -659,46 +672,29 @@ Procedura a la plazza aviatica
 ritad cumpetenta las persunalias e fa artgas cun las improntas dals dets e fotografias.
 Ella po registrar ulteriuras datas biometricas ed interrogar ils requirents d’asil en
 moda summarica davart lur itinerari e davart ils motivs, per ils quals els han bandunà
-lur pajais.46
+lur pajais.49
 1bis Il SEM examinescha sch’el è cumpetent per realisar la procedura d’asil resguardond las disposiziuns da las cunvegnas d’associaziun a la reglamentaziun da
-Dublin.47
+Dublin.50
 1ter El permetta d’entrar en Svizra, sche la Svizra è cumpetenta per realisar la proce-
 
-dura d’asil sin basa da l’Ordinaziun (CE) nr. 343/2003 dal Cussegl dals 18 da favrer
-200348 e sch’ils requirents d’asil:
-a.
-
-paran dad esser periclitads per in motiv tenor l’artitgel 3 alinea 1 u dad esser
-smanatschads da tractament inuman en in pajais, dal qual els èn arrivads
-directamain en Svizra;
-
-b.
-
-pon far valair vardaivlamain ch’il pajais, dal qual els arrivan directamain, als
-sfurzass – violond il scumond d’expulsiun – da returnar en in pajais, nua
-ch’els paran periclitads.49
-
-2 Sche las mesiras tenor l’alinea 1 e l’examinaziun tenor l’alinea 1bis na permettan
-betg da constatar immediatamain, sche las premissas per ina permissiun d’entrar en
-Svizra tenor l’artitgel 1ter èn dadas, vegn l’entrada en Svizra refusada per entant.50
-2bis Per evitar cas da direzza po il Cussegl federal fixar, en tge ulteriurs cas che
-
-l’entrada en Svizra vegn permessa.51
-45
-46
+dura d’asil sin basa da l’Ordinaziun (UE) nr. 604/201351 e sch’ils requirents d’asil:52
 
 47
 
 48
-
 49
 
 50
 
 51
 
+52
+
 10
 
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (Cumplettaziuns
+en il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2
+lit. c; Fegl uffizial federal 2007 7937)
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 Versiun tenor la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns
@@ -709,32 +705,42 @@ Integrà tras la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (Cum
 il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen e
 da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
 Fegl uffizial federal 2007 7937)
-Ordinaziun (CE) nr. 343/2003 dal Cussegl dals 18 da favrer 2003 per stabilir ils criteris
-ed ils mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina
-dumonda d’asil inoltrada en in dals stadis commembers tras in burgais d’in terz stadi;
-Fegl uffizial L 50 dals 25 da favrer 2003, p. 1
-Integrà tras la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns en
-il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen
-e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937)
-Versiun tenor la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns
-en il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da
-Schengen e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405
-art. 2 lit. c; Fegl uffizial federal 2007 7937)
-Integrà tras la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns en
-il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen
-e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937)
-
-142.31
+Ordinaziun (UE) nr. 604/2013 dal Parlament europeic e dal Cussegl dals 26 da zercladur
+2013 davart la fixaziun dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun internaziunala inoltrada en
+in dals stadis commembers tras in burgais d’in terz stadi u tras ina persuna senza naziunalitad (nova versiun); versiun tenor Fegl uffizial da l’Uniun europeica L 180 dals 29 da
+zercladur 2013, p. 31
+Versiun tenor la cifra I 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841; Fegl uffizial federal 2014 2675)
 
 Lescha d’asil
 
+142.31
+
+a.
+
+paran dad esser periclitads per in motiv tenor l’artitgel 3 alinea 1 u dad esser
+smanatschads da tractament inuman en in pajais, dal qual els èn arrivads
+directamain en Svizra;
+
+b.
+
+pon far valair vardaivlamain ch’il pajais, dal qual els arrivan directamain, als
+sfurzass – violond il scumond d’expulsiun – da returnar en in pajais, nua
+ch’els paran periclitads.53
+
+2 Sche las mesiras tenor l’alinea 1 e l’examinaziun tenor l’alinea 1bis na permettan
+betg da constatar immediatamain, sche las premissas per ina permissiun d’entrar en
+Svizra tenor l’artitgel 1ter èn dadas, vegn l’entrada en Svizra refusada per entant.54
+2bis Per evitar cas da direzza po il Cussegl federal fixar, en tge ulteriurs cas che
+
+l’entrada en Svizra vegn permessa.55
 3 Il medem mument sco quai ch’el refusa als requirents d’asils d’entrar en Svizra, als
 
 attribuescha il SEM in lieu da dimora e procura per in alloschi adequat. El surpiglia
 ils custs per la collocaziun. Ils gestiunaris da plazzas aviaticas èn responsabels per
-metter a disposiziun in alloschi favuraivel.52
+metter a disposiziun in alloschi favuraivel.56
 4 La disposiziun davart la refusa d’entrar en Svizra e l’attribuziun d’in lieu da
 
 dimora sco er l’indicaziun dals meds legals èn da communitgar al requirent d’asil
@@ -749,49 +755,55 @@ cun vigur legala po il requirent d’asil vegnir retegnì vinavant en ina prasch
 
 drizza l’ulteriura procedura sin la plazza aviatica tenor ils artitgels 23, 29, 30, 36 e
 37.
-Art. 2353
+
+53
+
+54
+
+55
+
+56
+
+Integrà tras la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns en
+il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen
+e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
+Fegl uffizial federal 2007 7937)
+Versiun tenor la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns
+en il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da
+Schengen e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405
+art. 2 lit. c; Fegl uffizial federal 2007 7937)
+Integrà tras la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns en
+il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen
+e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
+Fegl uffizial federal 2007 7937)
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325). Vesair er las
+disposiziuns transitoricas tar questa midada a la fin dal text
+
+11
+
+142.31
+Art. 2357
+
+Migraziun
 
 Decisiuns a la plazza aviatica
 
 1 Sch’il SEM refusa l’entrada en Svizra, po el ubain betg entrar sin la dumonda
 
-d’asil ubain refusar quella.54
+d’asil ubain refusar quella.58
 2 La decisiun sto vegnir communitgada entaifer 20 dis suenter l’inoltraziun da la
 
 dumonda. Sche la procedura dura pli ditg, attribuescha il SEM il requirent d’asil ad
 in chantun.
-Art. 2455
-
-52
-
-53
-54
-55
-
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325). Vesair er las
-disposiziuns transitoricas tar questa midada a la fin dal text
-Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Abolì tras la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns en
-il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen
-e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
-Fegl uffizial federal 2007 7937)
-
-11
-
-142.31
+Art. 2459
 
 3. secziun:
 
-Migraziun
-
 Procedura davant l’emprima instanza
 
-Art. 2556
-Art. 25a57
+Art. 2560
+Art. 25a61
 
 Discurs preliminar consultativ
 
@@ -803,7 +815,7 @@ vegn organisà il return. Per quest discurs preliminar consultativ po il SEM eng
 terzas parts.
 Art. 26
 
-Centers d’accoglientscha e da procedura, fasa preparatorica58
+Centers d’accoglientscha e da procedura, fasa preparatorica62
 
 1 La Confederaziun creescha centers d’accoglientscha e da procedura che vegnan
 
@@ -814,33 +826,72 @@ blica u che disturban cun lur cumportament considerablamain il manaschi ordinari
 dals centers d’accoglientscha e da procedura en centers spezials che vegnan mess a
 disposiziun e manads dal SEM u da las autoritads chantunalas. En quests centers pon
 requirents d’asil, ch’èn vegnids attribuids ad in chantun, vegnir collocads sut las
-medemas premissas. La Confederaziun ed ils chantuns sa participeschan proporziunalmain als custs dals centers en la dimensiun da lur utilisaziun.59
-1ter En centers tenor l’alinea 1bis pon vegnir realisadas las medemas proceduras sco
 
-en ils centers d’accoglientscha e da procedura; exceptada da quai è l’inoltraziun
-d’ina dumonda d’asil.60
-1quater Suenter l’inoltraziun da la dumonda d’asil cumenza la fasa preparatorica.
-Quella dura maximalmain 3 emnas.61
-2 Durant la fasa preparatorica registrescha il SEM las persunalias e fa per regla
-
-artgas cun las improntas dals dets e fotografias. El po registrar ulteriuras datas biometricas, far expertisas per determinar la vegliadetgna (art. 17 al. 3bis), controllar ils
-meds da cumprova sco er ils documents da viadi e d’identitad e far scleriments spe56
 57
 58
 59
 
 60
-
 61
+62
 
 12
 
+Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Abolì tras la cifra 1 da l’agiunta tar la LF dals 13 da zercladur 2008 (cumplettaziuns en
+il rom da la realisaziun da las cunvegnas d’associaziun a la reglamentaziun da Schengen
+e da Dublin), en vigur dapi ils 12 da december 2008 (CULF 2008 5407 5405 art. 2 lit. c;
+Fegl uffizial federal 2007 7937)
 Abolì tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+
+Lescha d’asil
+
+142.31
+
+medemas premissas. La Confederaziun ed ils chantuns sa participeschan proporziunalmain als custs dals centers en la dimensiun da lur utilisaziun.63
+1ter En centers tenor l’alinea 1bis pon vegnir realisadas las medemas proceduras sco
+
+en ils centers d’accoglientscha e da procedura; exceptada da quai è l’inoltraziun
+d’ina dumonda d’asil.64
+1quater Suenter l’inoltraziun da la dumonda d’asil cumenza la fasa preparatorica.
+Quella dura maximalmain 3 emnas.65
+2 Durant la fasa preparatorica registrescha il SEM las persunalias e fa per regla
+
+artgas cun las improntas dals dets e fotografias. El po registrar ulteriuras datas biometricas, far expertisas per determinar la vegliadetgna (art. 17 al. 3bis), controllar ils
+meds da cumprova sco er ils documents da viadi e d’identitad e far scleriments specifics concernent la derivanza e l’identitad. El po interrogar ils requirents d’asil davart lur identitad, davart lur itinerari ed en moda summarica davart ils motivs, per ils
+quals els han bandunà lur pajais.66
+2bis La cumparegliaziun da las datas tenor l’artitgel 102abis alineas 2 e 3 sco er la dumonda d’admissiun u da readmissiun al stadi cumpetent lià tras ina da las cunvegnas
+d’associaziun a la reglamentaziun da Dublin han per regla lieu durant la fasa preparatorica.67
+2ter Il SEM po surdar a terzas parts incumbensas per garantir il manaschi dals centers
+
+d’accoglientscha e da procedura e dals centers spezials tenor l’alinea 1bis sco er ulteriuras incumbensas tenor l’alinea 2; exceptada da quai è l’interrogaziun dal requirent
+d’asil tenor l’alinea 2. Las terzas parts incumbensadas suttastattan a la medema obligaziun da discreziun sco il persunal da la Confederaziun.68
+3 Il Departament federal da giustia e polizia (DFGP69) decretescha disposiziuns per
+
+garantir ina procedura speditiva ed in manaschi ordinà.
+3 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) erlässt Bestimmungen,
+
+um ein rasches Verfahren und einen geordneten Betrieb sicherzustellen.
+63
+
+64
+
+65
+66
+67
+
+68
+
+69
+
 Integrà tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
 d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015 (CULF 2012
 5359; Fegl uffizial federal 2010 4455, 2011 7325)
@@ -849,26 +900,26 @@ d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015 (CULF
 5359; Fegl uffizial federal 2010 4455, 2011 7325)
 Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Integrà tras la cifra I da la LF dals 16 da december 2005 (CULF 2006 4745, 2007 5573;
+Fegl uffizial federal 2002 6845). Versiun tenor la cifra I da la LF dals 14 da december
+2012, en vigur dapi il 1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal
+2010 4455, 2011 7325)
+Integrà tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
+d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
+Expressiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325). Questa
+midada è resguardada en l’entir decret
+
+13
 
 142.31
 
-Lescha d’asil
+Migraziun
 
-cifics concernent la derivanza e l’identitad. El po interrogar ils requirents d’asil davart lur identitad, davart lur itinerari ed en moda summarica davart ils motivs, per ils
-quals els han bandunà lur pajais.62
-2bis La cumparegliaziun da las datas tenor l’artitgel 102abis alineas 2 e 3 sco er la dumonda d’admissiun u da readmissiun al stadi cumpetent lià tras ina da las cunvegnas
-d’associaziun a la reglamentaziun da Dublin han per regla lieu durant la fasa preparatorica.63
-2ter Il SEM po surdar a terzas parts incumbensas per garantir il manaschi dals centers
-
-d’accoglientscha e da procedura e dals centers spezials tenor l’alinea 1bis sco er ulteriuras incumbensas tenor l’alinea 2; exceptada da quai è l’interrogaziun dal requirent
-d’asil tenor l’alinea 2. Las terzas parts incumbensadas suttastattan a la medema obligaziun da discreziun sco il persunal da la Confederaziun.64
-3 Il Departament federal da giustia e polizia (DFGP65) decretescha disposiziuns per
-
-garantir ina procedura speditiva ed in manaschi ordinà.
-3 Das Eidgenössische Justiz- und Polizeidepartement (EJPD) erlässt Bestimmungen,
-
-um ein rasches Verfahren und einen geordneten Betrieb sicherzustellen.
-Art. 26bis 66
+Art. 26bis 70
 
 Constataziun dals fatgs medicinals
 
@@ -885,39 +936,9 @@ parts.
 
 persuna medicala spezialisada pon vegnir resguardads en la procedura d’asil e da
 spedida, sch’els vegnan cumprovads. Excepziunalmain basti da far valair ils problems da la sanadad, sch’i èn avant maun motivs perstgisabels per il retard u sch’ina
-62
-63
-
-64
-
-65
-
-66
-
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Integrà tras la cifra I da la LF dals 16 da december 2005 (CULF 2006 4745, 2007 5573;
-Fegl uffizial federal 2002 6845). Versiun tenor la cifra I da la LF dals 14 da december
-2012, en vigur dapi il 1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal
-2010 4455, 2011 7325)
-Integrà tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
-d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
-Expressiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325). Questa
-midada è resguardada en l’entir decret
-Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325). Vesair er las disposiziuns transitoricas tar questa midada a la fin dal text
-
-13
-
-142.31
-
-Migraziun
-
 cumprova na po betg vegnir furnida en il cas singul per motivs medicinals. Il SEM
 po consultar in medi da confidenza.
-Art. 26a67
+Art. 26a71
 
 Utilisaziun d’edifizis e da stabiliments federals per collocar
 requirents d’asil
@@ -950,6 +971,23 @@ construcziuns moviblas.
 
 da staziunament la midada da l’utilisaziun il pli tard 60 dis avant che prender en
 funcziun l’alloschi.
+
+70
+
+71
+
+14
+
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325). Vesair er las disposiziuns transitoricas tar questa midada a la fin dal text
+Integrà tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
+d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
+
+142.31
+
+Lescha d’asil
+
 Art. 27
 
 Repartiziun sin ils chantuns
@@ -962,44 +1000,25 @@ d’asil.
 2 Sch’ils chantuns na chattan betg in’enclegientscha, fixescha il Cussegl federal ils
 
 criteris da repartiziun en in’ordinaziun suenter avair tadlà lur opiniun.
-3 Il SEM attribuescha ils requirents d’asil als chantuns (chantuns d’attribuziun).68
+3 Il SEM attribuescha ils requirents d’asil als chantuns (chantuns d’attribuziun).72
 
 Quai fa el cun tegnair quint dals interess degns da vegnir protegids dals chantuns e
 dals requirents d’asil. La decisiun d’attribuziun po vegnir contestada mo cun la motivaziun ch’ella violeschia il princip da l’unitad da la famiglia.
 4 Betg attribuidas als chantuns na vegnan persunas, tar las qualas i n’è betg vegnì en-
 
 trà sin la dumonda d’asil en il center d’accoglientscha e da procedura u da las qualas
-la dumonda è vegnida refusada là. Exceptadas da quai èn en spezial persunas:69
+la dumonda è vegnida refusada là. Exceptadas da quai èn en spezial persunas:73
 a.
-
-67
-
-68
-
-69
-
-14
 
 che han fatg recurs, senza ch’i saja dentant avant maun ina decisiun entaifer
 in termin adequat suenter l’inoltraziun da la dumonda d’asil;
-Integrà tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
-d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
-Versiun tenor la cifra I 2 da la LF dals 19 da december 2003 davart il program da distgargia 2003, en vigur dapi il 1. d’avrigl 2004 (CULF 2004 1633; Fegl uffizial federal
-2003 5615)
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-
-142.31
-
-Lescha d’asil
 
 b.
 
 che vegnan persequitadas penalmain u ch’èn gia vegnidas sentenziadas
 pervia d’in crim u d’in delict commess en Svizra;
 
-c.70 …71
+c.74 …75
 Art. 28
 
 Attribuziun d’in lieu da dimora ed alloschi
@@ -1010,12 +1029,21 @@ d’asil.
 2 Els pon attribuir in alloschi als requirents d’asil, en spezial als collocar en moda
 
 collectiva. Ils chantuns garanteschan in manaschi ordinari; per quest intent pon els
-decretar disposiziuns e prender mesiras.72
+decretar disposiziuns e prender mesiras.76
 Art. 29
 
 Audiziun davart ils motivs d’asil
 
 1 Il SEM taidla ils motivs d’asil dals requirents d’asil:
+
+72
+
+73
+74
+75
+
+76
+77
 
 a.
 
@@ -1023,34 +1051,12 @@ en ils centers d’accoglientscha e da procedura; u
 
 b.
 
-entaifer 20 dis suenter la decisiun davart l’attribuziun en il chantun.73
+entaifer 20 dis suenter la decisiun davart l’attribuziun en il chantun.77
 
-1bis En cas da basegn consultescha el in interpret.74
-2 Ils requirents d’asil pon sa laschar accumpagnar d’in represchentant e d’in interpret
-
-da lur tscherna che n’èn sezs betg requirents d’asil.
-3 L’audiziun vegn protocollada. Il protocol vegn suttascrit da las persunas participa-
-
-das, cun excepziun da la represchentanza da las ovras d’agid.
-4 Il SEM po incumbensar las autoritads chantunalas da tadlar ils requirents d’asil,
-
-sche quai permetta d’accelerar considerablamain la procedura. L’audiziun sa drizza
-tenor ils alineas 1–3.75
-Art. 29a76
-
-Collavuraziun per eruir ils fatgs
-
-Il Cussegl federal po far cunvegnas cun terzs stadis e cun organisaziuns internaziunalas davart la collavuraziun per eruir ils fatgs. En spezial po el far cunvegnas davart
-il barat vicendaivel d’infurmaziuns per sclerir ils motivs, per ils quals in requirent
-70
-71
-
-72
-73
-74
-75
-76
-
+Versiun tenor la cifra I 2 da la LF dals 19 da december 2003 davart il program da distgargia 2003, en vigur dapi il 1. d’avrigl 2004 (CULF 2004 1633; Fegl uffizial federal
+2003 5615)
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Integrà tras la cifra I 2 da la LF dals 19 da december 2003 davart il program da distgargia
@@ -1060,12 +1066,6 @@ Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. 
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 
 15
 
@@ -1073,6 +1073,23 @@ Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. 
 
 Migraziun
 
+1bis En cas da basegn consultescha el in interpret.78
+2 Ils requirents d’asil pon sa laschar accumpagnar d’in represchentant e d’in interpret
+
+da lur tscherna che n’èn sezs betg requirents d’asil.
+3 L’audiziun vegn protocollada. Il protocol vegn suttascrit da las persunas participa-
+
+das, cun excepziun da la represchentanza da las ovras d’agid.
+4 Il SEM po incumbensar las autoritads chantunalas da tadlar ils requirents d’asil,
+
+sche quai permetta d’accelerar considerablamain la procedura. L’audiziun sa drizza
+tenor ils alineas 1–3.79
+Art. 29a80
+
+Collavuraziun per eruir ils fatgs
+
+Il Cussegl federal po far cunvegnas cun terzs stadis e cun organisaziuns internaziunalas davart la collavuraziun per eruir ils fatgs. En spezial po el far cunvegnas davart
+il barat vicendaivel d’infurmaziuns per sclerir ils motivs, per ils quals in requirent
 d’asil ha bandunà ses stadi d’origin u da derivanza, sco er per sclerir ses itinerari e
 sia dimora en in terz stadi.
 Art. 30
@@ -1096,12 +1113,33 @@ dretgs da partida. Cun suttascriver il protocol conferma ella sia cooperaziun, e
 è suttamessa a l’obligaziun da discreziun envers terzas parts. Ella po laschar far
 dumondas per sclerir ils fatgs, proponer ulteriurs scleriments e far remartgas davart
 il protocol.
-Art. 3177
+Art. 3181
 
 Preparaziun da las decisiuns tras ils chantuns
 
 En enclegientscha cun ils chantuns po il DFGP fixar ch’ils emploiads da las autoritads chantunalas preparian decisiuns per mauns dal SEM sut la direcziun dal SEM.
-Art. 31a78
+
+78
+79
+80
+81
+
+16
+
+Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+
+142.31
+
+Lescha d’asil
+
+Art. 31a82
 
 Decisiuns dal SEM
 
@@ -1129,27 +1167,13 @@ pon dumandar protecziun;
 e.
 
 pon ir vinavant en in terz stadi, nua ch’ils proxims parents vivan u nua ch’i
-vivan persunas, cun las qualas els han stretgas relaziuns.
+vivan persunas, cun las qualas els han stretgas relaziuns;
 
+f.83 pon vegnir spedids en lur stadi d’origin u da derivanza tenor l’artitgel 31b.
 2 L’alinea 1 literas c–e n’è betg applitgabel, sch’i dat indizis ch’il terz stadi na por-
 
 schia en il cas singul betg ina protecziun effectiva cunter in’expulsiun tenor l’artitgel
 5 alinea 1.
-
-77
-78
-
-16
-
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-
-142.31
-
-Lescha d’asil
-
 3 Il SEM n’entra per regla betg sin dumondas che n’adempleschan betg las premissas
 
 da l’artitgel 18. Quai vala en spezial, sche la dumonda d’asil vegn inoltrada
@@ -1158,9 +1182,59 @@ exclusivamain per motivs economics u medicinals.
 
 betg vegnì cumprovà u vegnì fatg valair vardaivlamain u sch’igl è avant maun in
 motiv d’exclusiun d’asil tenor ils artitgels 52–54.
-Art. 32–3579
-Art. 35a80
-Art. 3681
+Art. 31b84
+
+Renconuschientscha da decisiuns d’asil e da spedida
+dals stadis da Dublin
+
+1 In requirent d’asil, cunter il qual ina decisiun d’asil negativa ed ina decisiun da
+
+spedida cun vigur legala èn vegnidas pronunziadas en in stadi ch’è lià tras ina da las
+cunvegnas d’associaziun a la reglamentaziun da Dublin (stadi da Dublin), po vegnir
+spedì directamain en ses stadi d’origin u da derivanza tenor las premissas da la
+Directiva 2011/40/CE85, sche:
+a.
+
+82
+83
+84
+85
+
+il stadi da Dublin cumpetent n’exequescha durant in temp pli lung naginas
+spedidas en il stadi d’origin u da derivanza dal requirent d’asil; e
+
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur
+2015 (CULF 2015 1871; Fegl uffizial federal 2014 3373)
+Integrà tras la cifra I da la LF dals 26 da settember 2014, en vigur dapi il 1. da fanadur
+2015 (CULF 2015 1871; Fegl uffizial federal 2014 3373)
+Directiva 2001/40/CE dal Cussegl dals 28 da matg 2001 davart la renconuschientscha
+vicendaivla da decisiuns davart il repatriament da burgais da terzs stadis, Fegl uffizial da
+l’Uniun europeica L 149 dals 2 da zercladur 2001, p. 34
+
+17
+
+142.31
+b.
+
+Migraziun
+
+la spedida da la Svizra po previsiblamain vegnir exequida svelt.
+
+2 Il SEM sa procura – tar las autoritads cumpetentas dal stadi da Dublin respectiv –
+
+las infurmaziuns ch’èn necessarias per exequir la spedida e fa las cunvegnas necessarias.
+Art. 32–3586
+Art. 35a87
+
+Reavertura da la procedura d’asil
+en il rom da la procedura da Dublin
+
+En cas che la Svizra è cumpetenta per examinar ina dumonda d’asil sin fundament
+da l’Ordinaziun (UE) nr. 604/201388, vegn la procedura d’asil reaverta, e quai er,
+sche la dumonda d’asil era vegnida stritgada avant.
+Art. 3689
 
 Procedura avant decisiuns
 
@@ -1184,61 +1258,56 @@ violescha en autra moda grevamain e culpaivlamain sia obligaziun da cooperar.
 
 2 En ils ulteriurs cas ha lieu in’audiziun tenor l’artitgel 29.
 
-Art. 3782
+Art. 3790
 
 Termins da procedura davant l’emprima instanza
 
 1 Decisiuns da betg entrar en chaussa èn per regla da prender entaifer 5 dis da lavur
 
 suenter che la dumonda è vegnida inoltrada u suenter ch’il stadi da Dublin pertutgà
-ha approvà la dumonda da transferiment tenor ils artitgels 19 e 20 da l’Ordinaziun
-(CE) nr. 343/200383.84
 
-79
-80
+86
+87
 
-81
-82
-83
+88
+89
+90
 
-84
+18
 
 Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Integrà tras la cifra I da la LF dals 16 da december 2005 (CULF 2006 4745, 2007 5573;
-Fegl uffizial federal 2002 6845). Abolì tras la cifra I da la LF dals 14 da december 2012,
-en vigur dapi il 1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal
-2010 4455, 2011 7325)
+Integrà tras la cifra I da la LF dals 16 da december 2005 (CULF 2006 4745; Fegl uffizial
+federal 2002 6845). Versiun tenor la cifra I 2 da l’agiunta dal COF dals 26 da settember
+2014 (Surpigliada da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e
+dals mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina
+dumonda da protecziun internaziunala), en vigur dapi il 1. da fanadur 2015
+(CULF 2015 1841; Fegl uffizial federal 2014 2675)
+Vesair annotaziun tar l’art. 22 al. 1ter
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Ordinaziun (CE) nr. 343/2003 dal Cussegl dals 18 da favrer 2003 per stabilir ils criteris
-ed ils mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina
-dumonda d’asil inoltrada en in dals stadis commembers tras in burgais d’in terz stadi;
-Fegl uffizial L 50 dals 25 da favrer 2003, p. 1
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-
-17
 
 142.31
 
-Migraziun
+Lescha d’asil
 
+ha approvà la dumonda da transferiment tenor ils artitgels 19 e 20 da l’Ordinaziun
+(CE) nr. 343/200391.92
 2 En ils ulteriurs cas èn las decisiuns per regla da prender entaifer 10 dis da lavur
 
-suenter l’inoltraziun da la dumonda.85
-3 …86
+suenter l’inoltraziun da la dumonda.93
+3 …94
 4 Il SEM decida en moda spezialmain speditiva, sch’il requirent d’asil sa chatta en
 
-arrest d’extradiziun.87
-Art. 37a88
+arrest d’extradiziun.95
+Art. 37a96
 
 Motivaziun
 
 Decisiuns da betg entrar en chaussa ston vegnir motivadas en moda summarica.
-Art. 37b89
+Art. 37b97
 
 Strategia dal SEM da tractar las dumondas
 
@@ -1246,35 +1315,32 @@ En ina strategia fixescha il SEM, tge dumondas d’asil che vegnan tractadas cun
 prioritad. Quai fa el resguardond ils termins legals da tractament, la situaziun en ils
 stadis da derivanza, la dumonda, sche las dumondas èn evidentamain motivadas u
 nunmotivadas, sco er il cumportament dals requirents d’asil.
-Art. 3890
-Art. 3991
+Art. 3898
+Art. 3999
 
 Concessiun da protecziun provisorica
 
 Sche l’interrogaziun en in center d’accoglientscha e da procedura u sche l’audiziun
 mussa che requirents d’asil tutgan tar ina gruppa da persunas cun basegn da protecziun tenor l’artitgel 66, survegnan els protecziun provisorica.
-Art. 40
 
-Refusa senza ulteriurs scleriments
-
-1 Sche l’audiziun mussa ch’ils requirents d’asil na pon ni cumprovar ni far valair
-
-vardaivlamain lur status da fugitiv e sche nagins motivs na s’opponan a lur spedida
-or da la Svizra, vegn la dumonda refusada senza ulteriurs scleriments.
-2 La decisiun sto vegnir motivada almain en moda summarica.92
-
-85
-86
-87
-
-88
-89
-90
 91
+
 92
+93
+94
+95
 
-18
+96
+97
+98
+99
 
+Ordinaziun (CE) nr. 343/2003 dal Cussegl dals 18 da favrer 2003 per stabilir ils criteris
+ed ils mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina
+dumonda d’asil inoltrada en in dals stadis commembers tras in burgais d’in terz stadi;
+Fegl uffizial L 50 dals 25 da favrer 2003, p. 1
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
@@ -1290,20 +1356,29 @@ Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+
+19
 
 142.31
+Art. 40
 
-Lescha d’asil
+Migraziun
 
-Art. 4193
-Art. 41a94
+Refusa senza ulteriurs scleriments
+
+1 Sche l’audiziun mussa ch’ils requirents d’asil na pon ni cumprovar ni far valair
+
+vardaivlamain lur status da fugitiv e sche nagins motivs na s’opponan a lur spedida
+or da la Svizra, vegn la dumonda refusada senza ulteriurs scleriments.
+2 La decisiun sto vegnir motivada almain en moda summarica.100
+
+Art. 41101
+Art. 41a102
 
 Coordinaziun cun la procedura d’extradiziun
 
 Sch’ina dumonda d’extradiziun en il senn da la Lescha federala dals 20 da mars
-198195 davart l’assistenza giudiziala internaziunala è pendenta cunter il requirent
+1981103 davart l’assistenza giudiziala internaziunala è pendenta cunter il requirent
 d’asil, consultescha il SEM las actas da la procedura d’extradiziun per decider davart
 la dumonda d’asil.
 
@@ -1311,7 +1386,7 @@ la dumonda d’asil.
 
 Status durant la procedura d’asil
 
-Art. 4296
+Art. 42104
 
 Dimora durant la procedura d’asil
 
@@ -1326,25 +1401,22 @@ Permissiun d’exercitar in’activitad da gudogn
 requirents d’asil exercitar nagina activitad da gudogn. Sche l’emprima instanza prenda ina decisiun negativa entaifer quest termin, po il chantun refusar per 3 ulteriurs
 mais la permissiun d’exercitar in’activitad da gudogn.
 1bis Las ulteriuras premissas per l’admissiun ad in’activitad da gudogn sa drizzan
-tenor la Lescha federala dals 16 da december 200597 davart las persunas estras
-(LEst).98
-2 Sche la procedura d’asil è vegnida refusada cun vigur legala, scroda la permissiun
+tenor la Lescha federala dals 16 da december 2005105 davart las persunas estras
+(LEst).106
 
-d’exercitar in’activitad da gudogn suenter la scadenza dal termin da partenza fixà, er
-sch’ina procedura extraordinaria da meds legals è vegnida introducida e sche l’execuziun da la spedida è vegnida suspendida. Sch’il SEM prolunghescha il termin da
-partenza en il rom da la procedura ordinaria, po vinavant vegnir permessa in’activitad da gudogn. Durant ina procedura tenor l’artitgel 111c na vegnan permessas
-naginas activitads da gudogn.99
+100
+101
+102
 
-93
-94
+103
+104
+105
+106
 
-95
-96
-97
-98
+20
 
-99
-
+Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Integrà tras la cifra I 1 da la LF dal 1. d’october 2010 davart la coordinaziun tranter la
@@ -1356,24 +1428,26 @@ Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. 
 CS 142.20
 Integrà tras la cifra II 1 da l’agiunta tar la LF dals 16 da december 2005 davart las persunas estras, en vigur dapi il 1. da schaner 2008 (CULF 2007 5437, 2008 5405; Fegl uffizial
 federal 2002 3709)
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-
-19
 
 142.31
 
-Migraziun
+Lescha d’asil
 
+2 Sche la procedura d’asil è vegnida refusada cun vigur legala, scroda la permissiun
+
+d’exercitar in’activitad da gudogn suenter la scadenza dal termin da partenza fixà, er
+sch’ina procedura extraordinaria da meds legals è vegnida introducida e sche l’execuziun da la spedida è vegnida suspendida. Sch’il SEM prolunghescha il termin da
+partenza en il rom da la procedura ordinaria, po vinavant vegnir permessa in’activitad da gudogn. Durant ina procedura tenor l’artitgel 111c na vegnan permessas
+naginas activitads da gudogn.107
 3 En enclegientscha cun il Departament d’economia, furmaziun e retschertga po il
 
 DFGP autorisar ils chantuns da prolungar las permissiuns d’exercitar in’activitad da
 gudogn per tschertas categorias da persunas sur la scadenza dal termin da partenza
 ora, sche circumstanzas spezialas giustifitgeschan quai. Quai vala tenor il senn er per
-proceduras d’asil tenor l’artitgel 111c.100
+proceduras d’asil tenor l’artitgel 111c.108
 3bis Il Cussegl federal po decretar in scumond da lavur limità per tschertas gruppas
 
-da requirents d’asil.101
+da requirents d’asil.109
 4 Requirents d’asil che han il dretg d’exercitar in’activitad da gudogn tenor las
 
 disposiziuns da la polizia d’esters u che prendan part da programs d’occupaziun
@@ -1381,44 +1455,28 @@ d’utilitad publica n’èn betg suttamess al scumond da lavur.
 
 5. secziun:
 
-Execuziun da la spedida e mesiras substitutivas102
+Execuziun da la spedida e mesiras substitutivas110
 
-Art. 44103
+Art. 44111
 
 Spedida ed admissiun provisorica
 
 Sch’il SEM refusa la dumonda d’asil u n’entra betg sin la dumonda, dispona el per
 regla la spedida or da la Svizra ed ordinescha l’execuziun; el resguarda dentant il
 princip da l’unitad da la famiglia. Dal rest vegnan applitgads ils artitgels 83 ed 84
-LEst104 per ordinar l’execuziun da la spedida.
-Art. 44a105
-Art. 45
+LEst112 per ordinar l’execuziun da la spedida.
+Art. 44a113
 
-Disposiziun da spedida106
+107
+108
+109
+110
+111
+112
+113
 
-1 La disposiziun da spedida cuntegna:
-
-100
-101
-102
-103
-104
-105
-
-106
-
-20
-
-a.
-
-l’obligaziun dal requirent d’asil da bandunar la Svizra;
-
-b.
-
-il termin, fin il qual el sto avair bandunà la Svizra; sch’i vegn ordinada
-in’admissiun provisorica, vegn il termin da partenza fixà pir cur che questa
-mesira vegn abolida;
-
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
@@ -1432,13 +1490,27 @@ Integrà tras la cifra I 2 da la LF dals 19 da december 2003 davart il program d
 2003 (CULF 2004 1633; Fegl uffizial federal 2003 5615). Abolì tras la cifra I da la LF
 dals 16 da december 2005, en vigur dapi il 1. da schaner 2008 (CULF 2006 4745,
 2007 5573; Fegl uffizial federal 2002 6845)
-Versiun tenor l’art. 2 cifra 2 dal COF dals 18 da zercladur 2010 concernent la surpigliada
-da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il 1. da
-schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881)
+
+21
 
 142.31
+Art. 45
 
-Lescha d’asil
+Migraziun
+
+Disposiziun da spedida114
+
+1 La disposiziun da spedida cuntegna:
+
+a.
+
+l’obligaziun dal requirent d’asil da bandunar la Svizra;
+
+b.
+
+il termin, fin il qual el sto avair bandunà la Svizra; sch’i vegn ordinada
+in’admissiun provisorica, vegn il termin da partenza fixà pir cur che questa
+mesira vegn abolida;
 
 c.
 
@@ -1461,39 +1533,39 @@ substitutiva.
 2 Cun la disposiziun da spedida sto vegnir fixà in termin da partenza adequat tranter
 7 e 30 dis. Sche circumstanzas spezialas, sco la situaziun famigliara, problems da la
 sanadad u ina lunga durada da la dimora, pretendan quai, vegn fixà in termin da
-partenza pli lung u vegn prolungà il termin da partenza.107
+partenza pli lung u vegn prolungà il termin da partenza.115
 3 La spedida po vegnir exequida immediatamain u i po vegnir fixà in termin da
 
 partenza da main che 7 dis, sche la persuna pertutgada vegn spedida or da la Svizra
-sin basa da las cunvegnas d’associaziun a la reglamentaziun da Dublin108.109
+sin basa da las cunvegnas d’associaziun a la reglamentaziun da Dublin116.117
 4 Al requirent d’asil sto vegnir surdà in fegl d’infurmaziun cun explicaziuns davart la
-disposiziun da spedida.110
+disposiziun da spedida.118
 
 Art. 46
 
 Execuziun tras ils chantuns
 
-1 Il chantun d’attribuziun è obligà d’exequir la disposiziun da spedida.111
+1 Il chantun d’attribuziun è obligà d’exequir la disposiziun da spedida.119
 1bis Per exequir la spedida da persunas che n’èn, tenor l’artitgel 27 alinea 4, betg
 vegnidas attribuidas ad in chantun, è cumpetent il chantun ch’è vegnì designà en la
 disposiziun da spedida tenor l’artitgel 45 alinea 1 litera f. Per designar il chantun
-ch’è cumpetent per exequir la spedida vala tenor il senn la clav per reparter ils
-requirents d’asil sin ils chantuns.112
-2 Sch’i sa mussa che l’execuziun n’è betg pussaivla, propona il chantun al SEM
 
-d’ordinar in’admissiun provisorica.
+114
 
-107
+115
 
-108
-109
+116
+117
 
-110
+118
 
-111
+119
 
-112
+22
 
+Versiun tenor l’art. 2 cifra 2 dal COF dals 18 da zercladur 2010 concernent la surpigliada
+da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il 1. da
+schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881)
 Versiun tenor l’art. 2 cifra 2 dal COF dals 18 da zercladur 2010 concernent la surpigliada
 da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi il 1. da
 schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881)
@@ -1506,16 +1578,17 @@ da la Directiva da repatriament da la CE (Directiva 2008/115/CE), en vigur dapi 
 schaner 2011 (CULF 2010 5925; Fegl uffizial federal 2009 8881)
 Versiun tenor la cifra I 2 da la LF dals 19 da december 2003 davart il program da distgargia 2003, en vigur dapi il 1. d’avrigl 2004 (CULF 2004 1633; Fegl uffizial federal
 2003 5615)
-Integrà tras la cifra I 2 da la LF dals 19 da december 2003 davart il program da distgargia
-2003, en vigur dapi il 1. d’avrigl 2004 (CULF 2004 1633; Fegl uffizial federal
-2003 5615)
-
-21
 
 142.31
-Art. 47
 
-Migraziun
+Lescha d’asil
+
+ch’è cumpetent per exequir la spedida vala tenor il senn la clav per reparter ils
+requirents d’asil sin ils chantuns.120
+2 Sch’i sa mussa che l’execuziun n’è betg pussaivla, propona il chantun al SEM
+
+d’ordinar in’admissiun provisorica.
+Art. 47
 
 Mesiras en cas da dimora nunenconuschenta
 
@@ -1550,45 +1623,43 @@ Asil per famiglias
 
 1 Conjugals da fugitivs e lur uffants minorens vegnan renconuschids sco fugitivs e
 
-survegnan asil, sche naginas circumstanzas spezialas na s’opponan a quai.113
+survegnan asil, sche naginas circumstanzas spezialas na s’opponan a quai.121
 1bis Sche la procedura d’asil porta indizis ch’igl existia in motiv da nunvalaivladad
-
-tenor l’artitgel 105 cifra 5 u 6 dal Cudesch civil svizzer114 (CCS), annunzia il SEM
+tenor l’artitgel 105 cifra 5 u 6 dal Cudesch civil svizzer122 (CCS), annunzia il SEM
 quai a l’autoritad cumpetenta tenor l’artitgel 106 CCS. La procedura vegn sistida, fin
-che questa autoritad ha prendì ina decisiun. Sche l’autoritad porta plant, vegn la procedura sistida fin ch’ina sentenzia cun vigur legala è avant maun.115
-2 …116
 
-113
+120
 
-Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
+Integrà tras la cifra I 2 da la LF dals 19 da december 2003 davart il program da distgargia
+2003, en vigur dapi il 1. d’avrigl 2004 (CULF 2004 1633; Fegl uffizial federal
+2003 5615)
+121 Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
 federal 2011 2185)
-114 CS 210
-115 Integrà tras la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
-federal 2011 2185)
-116 Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+122 CS 210
 
-22
+23
 
 142.31
 
-Lescha d’asil
+Migraziun
 
+che questa autoritad ha prendì ina decisiun. Sche l’autoritad porta plant, vegn la procedura sistida fin ch’ina sentenzia cun vigur legala è avant maun.123
+2 …124
 3 Uffants naschids en Svizra da fugitivs vegnan er renconuschids sco fugitivs, sche
 
-naginas circumstanzas spezialas na s’opponan a quai.117
+naginas circumstanzas spezialas na s’opponan a quai.125
 4 Sche las persunas cun dretg d’asil tenor l’alinea 1 èn vegnidas separadas tras la
 
 fugia e sch’ellas sa chattan a l’exteriur, sto lur entrada en Svizra vegnir permessa sin
-dumonda.118
-5 …119
+dumonda.126
+5 …127
 
 Art. 52
 
 Admissiun en in terz stadi
 
-1 …120
-2 …121
+1 …128
+2 …129
 
 Art. 53
 
@@ -1604,26 +1675,22 @@ Motivs subjectivs resultads suenter la fugia
 A fugitivs na vegn betg concedì asil, sch’els èn pir daventads fugitivs en il senn da
 l’artitgel 3 tras la partenza or da lur stadi d’origin u da derivanza u pervia da lur
 cumportament suenter la partenza.
-Art. 55
 
-Situaziuns excepziunalas
+123
 
-1 En temps da tensiuns internaziunalas augmentadas, en cas da conflicts armads, en
+124
+125
+126
+127
+128
+129
 
-ils quals la Svizra n’è betg involvida, u en cas d’in chatsch extraordinari da requirents d’asil en temps da pasch conceda la Svizra asil als fugitivs, uschè ditg che las
-circumstanzas permettan da far quai.
-2 Il Cussegl federal prenda la mesiras necessarias. En divergenza da la lescha po el
+24
 
-restrenscher las premissas per conceder asil ed il status giuridic dals fugitivs e fixar
-disposiziuns da procedura particularas. El infurmescha immediatamain l’Assamblea
-federala en chaussa.
-
-117
-118
-119
-120
-121
-
+Integrà tras la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
+federal 2011 2185)
+Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
@@ -1637,12 +1704,23 @@ d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
 (CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325). Vesair er la disposiziun
 transitorica da questa midada a la fin dal text
 
-23
-
 142.31
 
-Migraziun
+Lescha d’asil
 
+Art. 55
+
+Situaziuns excepziunalas
+
+1 En temps da tensiuns internaziunalas augmentadas, en cas da conflicts armads, en
+
+ils quals la Svizra n’è betg involvida, u en cas d’in chatsch extraordinari da requirents d’asil en temps da pasch conceda la Svizra asil als fugitivs, uschè ditg che las
+circumstanzas permettan da far quai.
+2 Il Cussegl federal prenda la mesiras necessarias. En divergenza da la lescha po el
+
+restrenscher las premissas per conceder asil ed il status giuridic dals fugitivs e fixar
+disposiziuns da procedura particularas. El infurmescha immediatamain l’Assamblea
+federala en chaussa.
 3 Sche l’alloschament permanent da fugitivs surpassa las pussaivladads da la Svizra,
 
 poi er mo vegnir concedì provisoricamain asil, fin che las persunas admessas pon ir
@@ -1685,8 +1763,19 @@ Princip
 
 Il status giuridic dals fugitivs en Svizra sa drizza tenor il dretg che vala per persunas
 estras, uschenavant ch’i n’èn betg applitgablas disposiziuns spezialas, en spezial
-quellas da questa lescha e da la Convenziun dals 28 da fanadur 1951122 davart il
+quellas da questa lescha e da la Convenziun dals 28 da fanadur 1951130 davart il
 statut dals fugitivs.
+
+130
+
+CS 0.142.30
+
+25
+
+142.31
+
+Migraziun
+
 Art. 59
 
 Effect
@@ -1694,28 +1783,15 @@ Effect
 Persunas, a las qualas la Svizra ha concedì asil u las qualas èn vegnidas recepidas
 provisoricamain sco fugitivs, valan envers tut las autoritads federalas e chantunalas
 sco fugitivs en il senn da questa lescha sco er da la Convenziun dals 28 da fanadur
-1951123 davart il statut dals fugitivs.
-
-122
-123
-
-24
-
-CS 0.142.30
-CS 0.142.30
-
-142.31
-
-Lescha d’asil
-
-Art. 60124
+1951131 davart il statut dals fugitivs.
+Art. 60132
 
 Regulaziun da la dimora
 
 1 Persunas che han survegnì asil han il dretg d’ina permissiun da dimora en il chan-
 
 tun, nua ch’ellas sa trategnan legalmain.
-2 La concessiun da la permissiun da domicil sa drizza tenor l’artitgel 34 LEst125.126
+2 La concessiun da la permissiun da domicil sa drizza tenor l’artitgel 34 LEst133.134
 
 Art. 61
 
@@ -1748,7 +1824,7 @@ faussas u cun zuppentar fatgs impurtants;
 b.
 
 per motivs tenor l’artitgel 1 litera C cifras 1–6 da la Convenziun dals 28 da
-fanadur 1951127 davart il statut dals fugitivs.
+fanadur 1951135 davart il statut dals fugitivs.
 
 2 Il SEM revochescha l’asil, sche fugitivs han violà u pericliteschan la segirezza
 interna u externa da la Svizra u sch’els han commess acts chastiabels spezialmain
@@ -1756,38 +1832,33 @@ condemnabels.
 3 La revocaziun da l’asil u dal status da fugitiv vala envers tut las autoritads fede-
 
 ralas e chantunalas.
-4 La revocaziun da l’asil u dal status da fugitiv na s’extenda betg sin il conjugal e sin
+131
+132
 
-ils uffants.128
-
-124
-125
-126
-127
-128
-
+CS 0.142.30
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-CS 142.20
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+133 CS 142.20
+134 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-CS 0.142.30
-Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
-federal 2011 2185)
+135 CS 0.142.30
 
-25
+26
 
 142.31
 
-Migraziun
+Lescha d’asil
 
+4 La revocaziun da l’asil u dal status da fugitiv na s’extenda betg sin il conjugal e sin
+
+ils uffants.136
 Art. 64
 
 Scadenza
 
 1 L’asil en Svizra scada, sche:
 
-a.129 fugitivs èn sa trategnids durant dapli che 1 onn a l’exteriur;
+a.137 fugitivs èn sa trategnids durant dapli che 1 onn a l’exteriur;
 b.
 
 fugitivs han survegnì asil en in auter pajais u la permissiun da star là
@@ -1797,24 +1868,23 @@ c.
 
 ils fugitivs desistan da l’asil;
 
-d.130 la spedida u l’expulsiun è vegnida exequida.
+d.138 la spedida u l’expulsiun è vegnida exequida.
 2 Il SEM po prolungar il termin tenor l’alinea 1 litera a, sche circumstanzas spezialas
 
 èn avant maun.
 3 Il status da fugitiv e l’asil scadan, sche la persuna estra acquista la naziunalitad
 
-svizra tenor l’artitgel 1 part C cifra 3 da la Convenziun dals 28 da fanadur 1951131
-davart il statut dals fugitivs.132
-Art. 65133
+svizra tenor l’artitgel 1 part C cifra 3 da la Convenziun dals 28 da fanadur 1951139
+davart il statut dals fugitivs.140
+Art. 65141
 
 Spedida u expulsiun
 
-La spedida u l’expulsiun da fugitivs sa drizza tenor l’artitgel 64 LEst134 en cumbinaziun cun l’artitgel 63 alinea 1 litera b e cun l’artitgel 68 LEst. L’artitgel 5 resta
+La spedida u l’expulsiun da fugitivs sa drizza tenor l’artitgel 64 LEst142 en cumbinaziun cun l’artitgel 63 alinea 1 litera b e cun l’artitgel 68 LEst. L’artitgel 5 resta
 resalvà.
 
-4. chapitel:
-Concessiun da protecziun provisorica e status giuridic da las persunas
-cun basegn da protecziun
+4. chapitel: Concessiun da protecziun provisorica e status giuridic da
+las persunas cun basegn da protecziun
 1. secziun: Disposiziuns generalas
 Art. 66
 
@@ -1823,20 +1893,18 @@ Decisiun da princip dal Cussegl federal
 1 Il Cussegl federal decida, sche e tenor tge criteris che gruppas da persunas cun
 
 basegn da protecziun tenor l’artitgel 4 survegnan protecziun provisorica.
-2 L’emprim consultescha el represchentants dals chantuns, da las ovras d’agid ed
 
-eventualmain d’autras organisaziuns nunguvernamentalas sco er l’Autcumissariat da
-las Naziuns Unidas per ils fugitivs.
+136
 
-129
-130
-131
-132
-133
-134
+137
+138
+139
+140
+141
+142
 
-26
-
+Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
+federal 2011 2185)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
@@ -1848,10 +1916,16 @@ Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. 
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 CS 142.20
 
+27
+
 142.31
 
-Lescha d’asil
+Migraziun
 
+2 L’emprim consultescha el represchentants dals chantuns, da las ovras d’agid ed
+
+eventualmain d’autras organisaziuns nunguvernamentalas sco er l’Autcumissariat da
+las Naziuns Unidas per ils fugitivs.
 Art. 67
 
 Mesiras da la politica exteriura
@@ -1880,7 +1954,7 @@ quest connex il princip da l’unitad da la famiglia.
 2 La decisiun davart la concessiun da protecziun provisorica po vegnir contestada
 
 mo cun la motivaziun ch’ella violeschia il princip da l’unitad da la famiglia.
-3 …135
+3 …143
 
 Art. 69
 
@@ -1901,25 +1975,26 @@ in’eventuala dumonda da vegnir renconuschì sco fugitiv.
 4 Sch’il SEM ha l’intenziun da refusar la protecziun provisorica, cuntinuescha el
 
 immediatamain cun la procedura per la renconuschientscha sco fugitiv u cun la procedura da spedida.
-Art. 70
 
-Reavertura da la procedura per la renconuschientscha sco fugitiv
+143
 
-Persunas cun basegn da protecziun che han fatg la dumonda da vegnir renconuschidas sco fugitivs pon pretender il pli baud 5 onns suenter la decisiun da sistida
-tenor l’artitgel 69 alinea 3 che la procedura per la renconuschientscha sco fugitiv
-135
+28
 
 Abolì tras la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da la Lescha
 d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
 (CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325). Vesair er la disposiziun
 transitorica da questa midada a la fin dal text
 
-27
-
 142.31
 
-Migraziun
+Lescha d’asil
 
+Art. 70
+
+Reavertura da la procedura per la renconuschientscha sco fugitiv
+
+Persunas cun basegn da protecziun che han fatg la dumonda da vegnir renconuschidas sco fugitivs pon pretender il pli baud 5 onns suenter la decisiun da sistida
+tenor l’artitgel 69 alinea 3 che la procedura per la renconuschientscha sco fugitiv
 vegnia reaverta. Sche questa procedura vegn reaverta, vegn abolida la protecziun
 provisorica.
 Art. 71
@@ -1928,7 +2003,7 @@ Concessiun da protecziun provisorica a famiglias
 
 1 Als conjugals da persunas cun basegn da protecziun ed a lur uffants minorens vegn
 
-concedida protecziun provisorica, sche:136
+concedida protecziun provisorica, sche:144
 a.
 
 els dumondan cuminaivlamain protecziun ed i n’existan nagins motivs
@@ -1940,11 +2015,11 @@ la famiglia è vegnida separada tras eveniments tenor l’artitgel 4, vul sa reu
 en Svizra e naginas circumstanzas spezialas na s’opponan a quai.
 
 1bis Sche la procedura per la concessiun da protecziun provisorica porta indizis ch’igl
-existia in motiv da nunvalaivladad tenor l’artitgel 105 cifra 5 u 6 CCS137, annunzia il
+existia in motiv da nunvalaivladad tenor l’artitgel 105 cifra 5 u 6 CCS145, annunzia il
 SEM quai a l’autoritad cumpetenta tenor l’artitgel 106 CCS. La dumonda per ina
 reuniun da la famiglia vegn sistida, fin che questa autoritad ha prendì ina decisiun.
 Sche l’autoritad porta plant, vegn la dumonda sistida fin ch’ina sentenzia cun vigur
-legala è avant maun.138
+legala è avant maun.146
 2 Als
 
 uffants naschids en Svizra da persunas cun basegn da protecziun vegn
@@ -1961,28 +2036,28 @@ Art. 72
 Procedura
 
 Per las proceduras tenor ils artitgels 68, 69 e 71 èn dal rest applitgablas tenor il senn
-las disposiziuns da la 1. e 3. secziun dal 2. chapitel139.
+las disposiziuns da la 1. e 3. secziun dal 2. chapitel147.
+
+144
+
+Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
+federal 2011 2185)
+145 CS 210
+146 Integrà tras la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial federal 2011 2185)
+147 Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 33 al. 1 da la
+Lescha davart las relaziuns tranter las Chombras – CULF 1974 1051)
+
+29
+
+142.31
 Art. 73
+
+Migraziun
 
 Motivs d’exclusiun
 
 Nagina protecziun provisorica na vegn concedida, sche la persuna cun basegn da
 protecziun ademplescha in causal tenor l’artitgel 53 u sch’ella ha violà u periclitescha en moda gravanta la segirezza publica e l’urden public.
-
-136
-
-Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
-federal 2011 2185)
-137 CS 210
-138 Integrà tras la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial federal 2011 2185)
-139 Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 33 al. 1 da la
-Lescha davart las relaziuns tranter las Chombras – CULF 1974 1051)
-
-28
-
-142.31
-
-Lescha d’asil
 
 3. secziun:
 
@@ -2009,7 +2084,7 @@ Permissiun d’exercitar in’activitad da gudogn
 1 Durant ils emprims 3 mais suenter l’entrada en Svizra na dastgan las persunas cun
 
 basegn da protecziun betg exercitar in’activitad da gudogn. Suenter sa drizzan las
-premissas per l’admissiun ad in’activitad da gudogn tenor la LEst140.141
+premissas per l’admissiun ad in’activitad da gudogn tenor la LEst148.149
 2 Il Cussegl federal po decretar cundiziuns pli favuraivlas per exercitar in’activitad
 
 da gudogn.
@@ -2032,33 +2107,31 @@ Aboliziun da la protecziun provisorica e spedida
 tualmain d’autras organisaziuns nunguvernamentalas, l’Autcumissariat da las Naziuns Unidas per ils fugitivs sco er organisaziuns internaziunalas fixescha il Cussegl
 federal la data che la protecziun provisorica per tschertas gruppas da persunas cun
 basegn da protecziun vegn abolida; el prenda quest conclus en furma d’ina disposiziun generala.
-2 Il SEM conceda l’attenziun giuridica a las persunas pertutgadas dal conclus tenor
+148
+149
 
-l’alinea 1.
-3 Sche l’attenziun giuridica porta indizis per ina persecuziun, ha lieu in’audiziun
-
-tenor l’artitgel 29.142
-140
-141
+30
 
 CS 142.20
 Versiun da la segunda frasa tenor la cifra II 1 da l’agiunta tar la LF dals 16 da december
 2005 davart las persunas estras, en vigur dapi il 1. da schaner 2008 (CULF 2007 5437,
 2008 5405; Fegl uffizial federal 2002 3709)
-142 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-
-29
 
 142.31
 
-Migraziun
+Lescha d’asil
 
+2 Il SEM conceda l’attenziun giuridica a las persunas pertutgadas dal conclus tenor
+
+l’alinea 1.
+3 Sche l’attenziun giuridica porta indizis per ina persecuziun, ha lieu in’audiziun
+
+tenor l’artitgel 29.150
 4 Sche las persunas pertutgadas na prendan nagina posiziun cur ch’ellas survegnan
 
 l’attenziun giuridica, dispona il SEM la spedida. Per exequir la spedida valan ils
-artitgels 10 alinea 4 e 46–48 da questa lescha sco er l’artitgel 71 LEst143 tenor il
-senn.144
+artitgels 10 alinea 4 e 46–48 da questa lescha sco er l’artitgel 71 LEst151 tenor il
+senn.152
 Art. 77
 
 Return
@@ -2097,49 +2170,44 @@ protecziun sa renda en ses stadi d’origin u da derivanza cun il consentiment d
 autoritads cumpetentas.
 3 La revocaziun da la protecziun provisorica na s’extenda betg sin il conjugal e sin
 
-ils uffants, nun ch’i sa mussia che quels na basegnan nagina protecziun.145
+ils uffants, nun ch’i sa mussia che quels na basegnan nagina protecziun.153
 4 Sche la protecziun provisorica duai vegnir revocada, ha per regla lieu in’audiziun
 
 tenor ils artitgels 29 e 30.
-Art. 79146
+
+150
+
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+151 CS 142.20
+152 Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 16 da december 2005 davart las
+persunas estras, en vigur dapi il 1. da schaner 2008 (CULF 2007 5437, 2008 5405; Fegl
+uffizial federal 2002 3709)
+153 Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
+federal 2011 2185)
+
+31
+
+142.31
+Art. 79154
+
+Migraziun
 
 Scadenza
 
 La protecziun provisorica scada, sche la persuna cun basegn da protecziun transferescha il center da sias relaziuns da viver a l’exteriur, sch’ella desista da la protecziun
-provisorica u sch’ella ha survegnì ina permissiun da domicil sin basa da la LEst147.
-
-143
-144
-
-CS 142.20
-Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 16 da december 2005 davart las
-persunas estras, en vigur dapi il 1. da schaner 2008 (CULF 2007 5437, 2008 5405; Fegl
-uffizial federal 2002 3709)
-145 Versiun tenor la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
-federal 2011 2185)
-146 Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 16 da december 2005 davart las
-persunas estras, en vigur dapi il 1. da schaner 2008 (CULF 2007 5437, 2008 5405; Fegl
-uffizial federal 2002 3709)
-147 CS 142.20
-
-30
-
-142.31
-
-Lescha d’asil
-
-Art. 79a148
+provisorica u sch’ella ha survegnì ina permissiun da domicil sin basa da la LEst155.
+Art. 79a156
 
 Partenadi registrà
 
 Las disposiziuns dal 3. e 4. chapitel davart ils conjugals valan tenor il senn per il
 partenadi registrà da pèrs da la medema schlattaina.
 
-5. chapitel: Agid social ed agid d’urgenza149
-1. secziun:
-Pajament da prestaziuns d’agid social, d’agid d’urgenza e da
-supplements per uffants150
-Art. 80151
+5. chapitel: Agid social ed agid d’urgenza157
+1. secziun: Pajament da prestaziuns d’agid social, d’agid d’urgenza e
+da supplements per uffants158
+Art. 80159
 
 Cumpetenza
 
@@ -2155,23 +2223,24 @@ oravant tut a las ovras d’agid admessas tenor l’artitgel 30 alinea 2.
 procedura u en in center d’emprima integraziun per gruppas da fugitivs, garantescha
 la Confederaziun l’agid social. Ella po transferir questa incumbensa parzialmain u
 cumplainamain a terzas parts. Per il provediment da la sanadad vala l’artitgel 82a
-tenor il senn.152
-Art. 81153
+tenor il senn.160
 
-Dretg da prestaziuns d’agid social u dretg d’agid d’urgenza
+154
 
-Persunas che sa trategnan en Svizra sin basa da questa lescha e che na pon betg
-finanziar lur vita cun agens meds survegnan las prestaziuns d’agid social necessarias, sch’i na dat betg ina terza part che sto finanziar quella sin basa d’ina obligaziun
-legala u contractuala, respectivamain l’agid d’urgenza, sch’ellas dumondan tal.
+155
+156
 
-148
+157
+158
+159
+160
 
-149
-150
-151
-152
-153
+32
 
+Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 16 da december 2005 davart las
+persunas estras, en vigur dapi il 1. da schaner 2008 (CULF 2007 5437, 2008 5405; Fegl
+uffizial federal 2002 3709)
+CS 142.20
 Integrà tras la cifra I 2 da la LF dals 15 da zercladur 2012 davart mesiras cunter maridaglias sfurzadas, en vigur dapi il 1. da fanadur 2013 (CULF 2013 1035; Fegl uffizial
 federal 2011 2185)
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
@@ -2182,41 +2251,45 @@ Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. 
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-
-31
 
 142.31
-Art. 82154
 
-Migraziun
+Lescha d’asil
+
+Art. 81161
+
+Dretg da prestaziuns d’agid social u dretg d’agid d’urgenza
+
+Persunas che sa trategnan en Svizra sin basa da questa lescha e che na pon betg
+finanziar lur vita cun agens meds survegnan las prestaziuns d’agid social necessarias, sch’i na dat betg ina terza part che sto finanziar quella sin basa d’ina obligaziun
+legala u contractuala, respectivamain l’agid d’urgenza, sch’ellas dumondan tal.
+Art. 82162
 
 Prestaziuns d’agid social ed agid d’urgenza
 
 1 Per il pajament da prestaziuns d’agid social e d’agid d’urgenza vala il dretg chan-
 
 tunal. Persunas cun ina decisiun da spedida cun vigur legala, per las qualas è vegnì
-fixà in termin da partenza, vegnan exclusas da l’agid social.155
+fixà in termin da partenza, vegnan exclusas da l’agid social.163
 2 Per la durada d’ina procedura extraordinaria da meds legals u d’ina procedura
 
 d’asil tenor l’artitgel 111c survegnan las persunas tenor l’alinea 1 ed ils requirents
 d’asil agid d’urgenza sin dumonda. Quai vala er, sche l’execuziun da la spedida è
-vegnida suspendida.156
+vegnida suspendida.164
 3 Requirents d’asil e persunas cun basegn da protecziun senza permissiun da dimora
 
 ston sche pussaivel vegnir sustegnids en furma da prestaziuns realas. La tariffa per il
-sustegn è pli bassa che la tariffa per la populaziun indigena.157
+sustegn è pli bassa che la tariffa per la populaziun indigena.165
 4 L’agid d’urgenza sto sche pussaivel vegnir prestà en furma da prestaziuns realas en
 
 ils lieus designads dals chantuns u da la Confederaziun. La tariffa per il sustegn è pli
 bassa che la tariffa per l’agid social che vegn concedì als requirents d’asil ed a las
-persunas cun basegn da protecziun senza permissiun da dimora.158
+persunas cun basegn da protecziun senza permissiun da dimora.166
 5 Ins sto tegnair quint da la situaziun speziala da fugitivs e da persunas cun basegn
 
 da protecziun che han il dretg d’ina permissiun da dimora; oravant tut duai vegnir
 facilitada l’integraziun professiunala, sociala e culturala.
-Art. 82a159
+Art. 82a167
 
 Assicuranza da malsauns per requirents d’asil e per persunas cun
 basegn da protecziun senza permissiun da dimora
@@ -2224,27 +2297,19 @@ basegn da protecziun senza permissiun da dimora
 1 L’assicuranza da malsauns per requirents d’asil e per persunas cun basegn da
 
 protecziun senza permissiun da dimora sto vegnir concepida tenor la Lescha federala
-dals 18 da mars 1994160 davart l’assicuranza da malsauns (LAMal) cun resalva da
+dals 18 da mars 1994168 davart l’assicuranza da malsauns (LAMal) cun resalva da
 las suandantas disposiziuns.
-2 Per requirents d’asil e per persunas cun basegn da protecziun senza permissiun da
+161
+162
+163
+164
+165
+166
+167
+168
 
-dimora pon ils chantuns restrenscher la tscherna da l’assicuranza e designar ina u
-pliras assicuranzas che porschan ina furma d’assicuranza speziala tenor l’artitgel 41
-alinea 4 LAMal.
-3 Per requirents d’asil e per persunas cun basegn da protecziun senza permissiun da
-
-dimora pon els restrenscher la tscherna dals furniturs da prestaziuns tenor ils arti-
-
-154
-155
-156
-157
-158
-159
-160
-
-32
-
+Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
@@ -2259,11 +2324,20 @@ Integrà tras la cifra II da la LF dals 16 da december 2005, en vigur dapi il 1.
 2008 (CULF 2006 4823, 2007 5575; Fegl uffizial federal 2002 6845)
 CS 832.10
 
+33
+
 142.31
 
-Lescha d’asil
+Migraziun
 
-tgels 36–40 LAMal. Els pon far quai avant che designar in’assicuranza en il senn da
+2 Per requirents d’asil e per persunas cun basegn da protecziun senza permissiun da
+
+dimora pon ils chantuns restrenscher la tscherna da l’assicuranza e designar ina u
+pliras assicuranzas che porschan ina furma d’assicuranza speziala tenor l’artitgel 41
+alinea 4 LAMal.
+3 Per requirents d’asil e per persunas cun basegn da protecziun senza permissiun da
+
+dimora pon els restrenscher la tscherna dals furniturs da prestaziuns tenor ils artitgels 36–40 LAMal. Els pon far quai avant che designar in’assicuranza en il senn da
 l’alinea 2.
 4 Els pon designar ina u pliras assicuranzas che porschan in’assicuranza cun ina
 
@@ -2284,12 +2358,15 @@ puspè quest dretg cur ch’els vegnan renconuschids sco fugitivs, han – sco p
 cun basegn da protecziun – in dretg da survegnir ina permissiun da dimora u na retiran pli nagin agid social.
 Art. 83
 
-Restricziuns da las prestaziuns d’agid social161
+Restricziuns da las prestaziuns d’agid social169
 
 1 Las prestaziuns d’agid social u las prestaziuns reducidas tenor l’artitgel 82 alinea 3
 
 ston vegnir refusadas, reducidas u retratgas cumplainamain u parzialmain, sche la
-persuna favurisada:162
+persuna favurisada:170
+
+169
+
 a.
 
 ha survegnì u ha empruvà da survegnir quellas faschond indicaziuns faussas
@@ -2318,66 +2395,62 @@ f.
 
 dovra las prestaziuns d’agid social en moda abusiva;
 
+Expressiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845). Questa midada
+è resguardada en l’entir decret
+170 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+
+34
+
+142.31
+
+Lescha d’asil
+
 g.
 
 n’observa betg las ordinaziuns dal post cumpetent, malgrà la smanatscha
 ch’ella vegnia privada da las prestaziuns d’agid social;
 
-h.163 periclitescha la segirezza publica e l’urden public;
-
-161
-
-Expressiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845). Questa midada
-è resguardada en l’entir decret
-162 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-163 Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-
-33
-
-142.31
-
-Migraziun
-
-i.164 vegn persequitada penalmain u è vegnida sentenziada;
-j.165 violescha culpaivlamain e grevamain sia obligaziun da cooperar, refusond en
+h.171 periclitescha la segirezza publica e l’urden public;
+i.172 vegn persequitada penalmain u è vegnida sentenziada;
+j.173 violescha culpaivlamain e grevamain sia obligaziun da cooperar, refusond en
 spezial da tradir sia identitad;
-k.166 na respecta betg las ordinaziuns dals collavuraturs da la procedura u da las
+k.174 na respecta betg las ordinaziuns dals collavuraturs da la procedura u da las
 instituziuns da collocaziun e periclitescha uschia l’urden e la segirezza.
-1bis Per fugitivs vala l’alinea 1 mo cun la resalva ch’il tractament egual cun la populaziun indigena saja garantì.167
+1bis Per fugitivs vala l’alinea 1 mo cun la resalva ch’il tractament egual cun la populaziun indigena saja garantì.175
 2 Prestaziuns d’agid social retratgas senza dretg ston vegnir restituidas cumplaina-
 
 main. L’import che sto vegnir restituì po numnadamain vegnir deducì da prestaziuns
 d’agid social futuras. Il chantun fa valair il dretg da restituziun. L’artitgel 85 alinea 3
-è applitgabel.168
-Art. 83a169
+è applitgabel.176
+Art. 83a177
 
 Premissas per survegnir agid d’urgenza
 
 La persuna pertutgada ha da cooperar tar l’execuziun d’ina spedida cun vigur legala
 ch’è admissibla, raschunaivla e pussaivla, sco er tar l’eruida da las premissas da
 l’agid d’urgenza.
-Art. 84170
+Art. 84178
 
 Supplements per uffants
 
 Supplements per uffants per uffants che vivan a l’exteriur da requirents d’asil
 vegnan tegnids enavos durant la procedura d’asil. Els vegnan pajads ora, sch’il
 requirent d’asil vegn renconuschì sco fugitiv u vegn admess provisoricamain tenor
-l’artitgel 83 alineas 3 e 4 LEst171.
+l’artitgel 83 alineas 3 e 4 LEst179.
 
-164
-165
-166
-167
-168
-169
-170
 171
+172
+173
+174
+175
+176
+177
+178
+179
 
-34
-
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
@@ -2394,19 +2467,21 @@ Versiun tenor la cifra IV 1 da la LF dals 16 da december 2005, en vigur dapi il 
 schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 CS 142.20
 
+35
+
 142.31
 
-Lescha d’asil
+Migraziun
 
 2. secziun:
 
-Obligaziun da restituziun e taxa speziala172
+Obligaziun da restituziun e taxa speziala180
 
 Art. 85
 
 Obligaziun da restituziun
 
-1 Uschenavant che quai è pretendibel, ston ils custs da l’agid social173, ils custs per
+1 Uschenavant che quai è pretendibel, ston ils custs da l’agid social181, ils custs per
 
 la partenza da la Svizra ed ils custs d’execuziun sco er ils custs per la procedura da
 meds legals vegnir restituids.
@@ -2416,13 +2491,13 @@ bensa als chantuns.
 3 Il dretg da restituziun surannescha 1 onn suenter che l’autoritad cumpetenta ha
 
 prendì enconuschientscha da tal, ma en mintga cas 10 onns suenter il cumenzament
-da quest dretg. Sin pretensiuns da restituziun na vegn incassà nagin tschains.174
+da quest dretg. Sin pretensiuns da restituziun na vegn incassà nagin tschains.182
 4 Il
 
 Cussegl federal regla ils detagls sco er las excepziuns da l’obligaziun da
-restituziun.175
+restituziun.183
 
-Art. 86176
+Art. 86184
 
 Taxa speziala
 
@@ -2448,11 +2523,13 @@ speziala e decretescha prescripziuns davart la procedura da pajament e d’admon
 
 Confederaziun surdar a terzas parts.
 
-172
-173
-174
-175
-176
+180
+181
+182
+183
+184
+
+36
 
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
@@ -2464,13 +2541,11 @@ Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. 
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 
-35
-
 142.31
 
-Migraziun
+Lescha d’asil
 
-Art. 87177
+Art. 87185
 
 Sequestraziun da las valurs da facultad
 
@@ -2509,7 +2584,7 @@ controlladamain da la Svizra entaifer 7 mais dapi l’inoltraziun da la dumonda 
 u da la dumonda da survegnir protecziun provisorica.
 
 6. chapitel: Contribuziuns federalas
-Art. 88178
+Art. 88186
 
 Indemnisaziun pauschala
 
@@ -2521,31 +2596,31 @@ tenor ils artitgels 91–93.
 
 permissiun da dimora cuvran spezialmain ils custs per l’agid social sco er l’assicuranza obligatorica per la tgira da malsauns e cuntegnan ina contribuziun als custs
 d’assistenza.
-3 Las pauschalas per requirents d’asil e per persunas cun basegn da protecziun cun
 
-permissiun da dimora cuvran spezialmain ils custs per l’agid social e cuntegnan ina
-
-177
+185
 
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-178 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+186 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 
-36
+37
 
 142.31
 
-Lescha d’asil
+Migraziun
 
+3 Las pauschalas per requirents d’asil e per persunas cun basegn da protecziun cun
+
+permissiun da dimora cuvran spezialmain ils custs per l’agid social e cuntegnan ina
 contribuziun als custs d’assistenza e d’administraziun. Ellas vegnan pajadas durant
-maximalmain 5 onns suenter l’inoltraziun da la dumonda d’asil.179
+maximalmain 5 onns suenter l’inoltraziun da la dumonda d’asil.187
 4 Las pauschalas per persunas che han mo il dretg d’agid d’urgenza tenor l’artitgel
 
-82 èn ina indemnisaziun per la concessiun d’agid d’urgenza.180
-5 …181
+82 èn ina indemnisaziun per la concessiun d’agid d’urgenza.188
+5 …189
 
-Art. 89182
+Art. 89190
 
 Fixaziun da las pauschalas
 
@@ -2569,7 +2644,7 @@ che tschertas finamiras da la politica sociala vegnian cuntanschidas.
 4 Las pauschalas vegnan adattadas periodicamain al svilup da la chareschia e con-
 
 trolladas, sche quai è necessari.
-Art. 89a183
+Art. 89a191
 
 Obligaziun da cooperar dals retschaviders da subvenziuns
 
@@ -2577,19 +2652,21 @@ Obligaziun da cooperar dals retschaviders da subvenziuns
 
 necessarias per la surveglianza da las finanzas sco er per la fixaziun e l’adattaziun da
 las indemnisaziuns finanzialas da la Confederaziun tenor ils artitgels 88 e 91 alinea
-2bis da questa lescha e tenor ils artitgels 55 ed 87 LEst184 u d’endatar quellas en il
+2bis da questa lescha e tenor ils artitgels 55 ed 87 LEst192 u d’endatar quellas en il
 Sistem d’infurmaziun central davart la migraziun (SIMIC) dal SEM.
 2 Sch’in chantun n’ademplescha betg questa obligaziun, po il SEM reducir las in-
 
 demnisaziuns finanzialas per quest chantun u fixar las indemnisaziuns sin basa da las
 datas disponiblas.
 
-179
-180
-181
-182
-183
-184
+187
+188
+189
+190
+191
+192
+
+38
 
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
@@ -2603,12 +2680,11 @@ Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. 
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 CS 142.20
 
-37
-
 142.31
-Art. 90
 
-Migraziun
+Lescha d’asil
+
+Art. 90
 
 Finanziaziun d’alloschis collectivs
 
@@ -2627,36 +2703,34 @@ Art. 91
 
 Ulteriuras contribuziuns
 
-1 e 2…185
+1 e 2…193
 2bis Per requirents d’asil e per persunas cun basegn da protecziun senza permissiun
 da dimora paja la Confederaziun als chantuns ina contribuziun pauschala als custs
-d’administraziun.186
+d’administraziun.194
 2ter La Confederaziun po pajar als chantuns, en ils quals sa chatta in center d’acco-
 
-glientscha e da procedura u in center spezial tenor l’artitgel 26 alinea 1bis, ina contribuziun pauschala als custs da segirezza.187
+glientscha e da procedura u in center spezial tenor l’artitgel 26 alinea 1bis, ina contribuziun pauschala als custs da segirezza.195
 3 Ad instituziuns per persunas traumatisadas che sa trategnan en Svizra sin basa da
 
 questa lescha po ella pajar contribuziuns.
-4 …188
+4 …196
 4bis Ella po pajar contribuziuns a la realisaziun da programs d’occupaziun per persunas che sa trategnan en centers d’accoglientscha e da procedura federals u en in
 center spezial tenor l’artitgel 26 alinea 1bis. Per quest intent fa ella cunvegnas da
 prestaziun cun ils chantuns e las vischnancas, en ils quals sa chattan tals centers, u
-cun terzas parts incumbensadas.189
-5 …190
+cun terzas parts incumbensadas.197
+5 …198
 6 La Confederaziun indemnisescha als chantuns ils custs da persunal che resultan per
 
 els tras la preparaziun da decisiun tenor l’artitgel 31.
 
-185
-186
-187
+193
+194
+195
 
-188
-189
+196
+197
 
-190
-
-38
+198
 
 Abolì tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
@@ -2673,9 +2747,11 @@ d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
 Abolì tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 
+39
+
 142.31
 
-Lescha d’asil
+Migraziun
 
 7 En il rom da la collavuraziun internaziunala tenor l’artitgel 113 po ella pajar contri-
 
@@ -2696,14 +2772,14 @@ la Svizra da fugitivs renconuschids e da persunas cun basegn da protecziun.
 da las qualas ins ha refusà la dumonda d’asil, tar las qualas ins n’è betg entrà sin la
 dumonda d’asil u las qualas han retratg lur dumonda d’asil e da persunas ch’èn
 vegnidas spedidas suenter l’aboliziun da la protecziun provisorica, uschenavant
-ch’ellas n’han sezzas betg ils meds finanzials.191
+ch’ellas n’han sezzas betg ils meds finanzials.199
 3 Ella po pajar contribuziuns als chantuns per ils custs che stattan en in connex direct
 
 cun l’organisaziun da la partenza da la Svizra.
 4 Il Cussegl federal regla las premissas e la procedura per il pajament ed il renda-
 
 quint da las contribuziuns. Sche pussaivel fixescha el pauschalas.
-Art. 93192
+Art. 93200
 
 Agid da return e prevenziun da la migraziun irregulara
 
@@ -2739,19 +2815,20 @@ ziuns internaziunalas ed installar in post da coordinaziun.
 4 Il Cussegl federal regla las premissas e la procedura per il pajament ed il renda-
 
 quint da las contribuziuns.
-191
+199
 
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-192 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+200 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 
-39
+40
 
 142.31
-Art. 94
 
-Migraziun
+Lescha d’asil
+
+Art. 94
 
 Contribuziuns ad ovras d’agid
 
@@ -2764,7 +2841,7 @@ raziun tar l’audiziun tenor l’artitgel 30.
 3 Il Cussegl federal fixescha l’autezza da las contribuziuns tenor l’alinea 1 e da la
 
 pauschala tenor l’alinea 2.
-Art. 95193
+Art. 95201
 
 Surveglianza
 
@@ -2784,8 +2861,8 @@ il proceder adattà, coordineschan lur activitads e s’infurmeschan vicendaivla
 davart lur enconuschientschas.
 
 7. chapitel: Elavuraziun da datas persunalas
-1. secziun: Princips194
-Art. 96195
+1. secziun: Princips202
+Art. 96203
 
 Elavuraziun da datas persunalas
 
@@ -2793,34 +2870,34 @@ Elavuraziun da datas persunalas
 
 incumbensas che sa basan sin questa lescha pon elavurar u laschar elavurar datas
 persunalas, surtut er datas spezialmain sensiblas u profils da persunalitads tenor
-l’artitgel 3 literas c e d da la Lescha federala dals 19 da zercladur 1992196 davart la
+l’artitgel 3 literas c e d da la Lescha federala dals 19 da zercladur 1992204 davart la
 protecziun da datas (LPD), d’in requirent d’asil u d’ina persuna cun basegn da protecziun e da ses confamigliars, uschenavant ch’els dovran questas datas per ademplir
 lur incumbensas legalas.
-193
+201
 
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-194 Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
+202 Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
 realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
 reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da december 2008
 (CULF 2008 447 5405 art. 1 lit. a; Fegl uffizial federal 2004 5965)
-195 Versiun tenor l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e
+203 Versiun tenor l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e
 la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
 reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da december 2008
 (CULF 2008 447 5405 art. 1 lit. a; Fegl uffizial federal 2004 5965)
-196 CS 235.1
+204 CS 235.1
 
-40
+41
 
 142.31
 
-Lescha d’asil
+Migraziun
 
 2 Las
 
 datas ch’èn necessarias per cumbatter la lavur illegala dastgan vegnir
 communitgadas da las autoritads tenor l’alinea 1 sin fundament dals artitgels 11 e 12
-da la Lescha federala dals 17 da zercladur 2005197 davart la lavur illegala.198
+da la Lescha federala dals 17 da zercladur 2005205 davart la lavur illegala.206
 
 Art. 97
 
@@ -2830,24 +2907,26 @@ Communitgar datas persunalas al stadi d’origin u da derivanza
 
 basegn da protecziun na dastgan betg vegnir communitgadas al stadi d’origin u da
 derivanza, sche quai periclitass la persuna pertutgada u ses confamigliars. Davart ina
-dumonda d’asil na dastgan vegnir fatgas naginas indicaziuns.199
+dumonda d’asil na dastgan vegnir fatgas naginas indicaziuns.207
 2 L’autoritad ch’è cumpetenta per organisar la partenza po contactar il stadi d’origin
 
 u da derivanza, sch’i sa tracta d’organisar ils documents da viadi ch’èn necessaris
 per exequir la disposiziun da spedida, en cas che l’existenza dal status da fugitiv è
-vegnida snegada en emprima instanza.200
+vegnida snegada en emprima instanza.208
 3 Per exequir ina spedida en il stadi d’origin u da derivanza po l’autoritad ch’è
 
 cumpetenta per organisar la partenza communitgar las suandantas datas a l’autoritad
 estra:
 
-197
-198
+205
+206
 
-199
-200
-201
-202
+207
+208
+209
+210
+
+42
 
 a.
 
@@ -2880,8 +2959,8 @@ g.
 
 indicaziuns davart proceduras penalas, sche quai è necessari en il cas concret
 per reglar la readmissiun e per mantegnair la segirezza publica e l’urden
-public en il stadi d’origin e sche la persuna pertutgada na vegn betg periclitada tras quai; l’artitgel 2 da la Lescha federala dals 20 da mars 1981201 davart
-l’assistenza giudiziala vala tenor il senn.202
+public en il stadi d’origin e sche la persuna pertutgada na vegn betg periclitada tras quai; l’artitgel 2 da la Lescha federala dals 20 da mars 1981209 davart
+l’assistenza giudiziala vala tenor il senn.210
 
 CS 822.41
 Integrà tras la cifra 2 da l’agiunta tar la LF dals 17 da zercladur 2005 davart la lavur
@@ -2895,11 +2974,9 @@ CS 351.1
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 
-41
-
 142.31
 
-Migraziun
+Lescha d’asil
 
 Art. 98
 
@@ -2950,9 +3027,9 @@ indicaziuns davart permissiuns da star en il pajais e davart visums concedids;
 i.
 
 indicaziuns davart ina dumonda d’asil (lieu e data da l’inoltraziun, stadi da la
-procedura, indicaziuns summaricas davart il cuntegn d’ina decisiun prendida).203
+procedura, indicaziuns summaricas davart il cuntegn d’ina decisiun prendida).211
 
-Art. 98a204
+Art. 98a212
 
 Collavuraziun cun las autoritads da persecuziun penala
 
@@ -2960,22 +3037,22 @@ Il SEM u il Tribunal administrativ federal transferescha a las autoritads ch’�
 dretg internaziunal, oravant tut in crim cunter la pasch, in crim da guerra, in crim
 cunter l’umanitad, in genocid u acts da tortura.
 
-203
+211
 
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-204 Versiun tenor l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e
+212 Versiun tenor l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e
 la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
 reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da december 2008
 (CULF 2008 447 5405 art. 1 lit. a; Fegl uffizial federal 2004 5965)
 
-42
+43
 
 142.31
 
-Lescha d’asil
+Migraziun
 
-Art. 98b205
+Art. 98b213
 
 Datas biometricas
 
@@ -2985,7 +3062,7 @@ ziun pon las autoritads cumpetentas elavurar lur datas biometricas.
 1bis Il SEM po incumbensar terzas parts cun l’elavuraziun da datas biometricas. El
 
 controllescha che las terzas parts incumbensadas observian las prescripziuns davart
-la protecziun da las datas e davart la segirezza da l’informatica.206
+la protecziun da las datas e davart la segirezza da l’informatica.214
 2 Il Cussegl federal fixescha, tge datas biometricas che vegnan registradas, e regla
 
 l’access.
@@ -2996,12 +3073,12 @@ Prender ed evaluar improntas dals dets
 1 Da requirents d’asil e da persunas cun basegn da protecziun vegnan prendidas las
 
 improntas da tut ils dets e fatgas fotografias. Il Cussegl federal po prevair excepziuns
-per minorens sut 14 onns.207
+per minorens sut 14 onns.215
 2 Las improntas dals dets e las fotografias vegnan arcunadas senza las persunalias
 
-correspundentas en ina banca da datas che vegn manada da l’Uffizi federal da polizia e dal SEM.208
+correspundentas en ina banca da datas che vegn manada da l’Uffizi federal da polizia e dal SEM.216
 3 Novas improntas dals dets vegnan cumparegliadas cun la collecziun d’improntas
-dals dets da l’Uffizi federal da polizia.209
+dals dets da l’Uffizi federal da polizia.217
 4 Sche l’Uffizi federal da polizia constatescha ina congruenza cun improntas dals
 
 dets ch’èn gia avant maun, communitgescha el quest fatg al SEM sco er a las autoritads chantunalas da polizia pertutgadas ed al Corp da guardias da cunfin ensemen
@@ -3009,16 +3086,18 @@ cun las persunalias da la persuna pertutgada (num, prenum, pseudonims, data da
 naschientscha, schlattaina, numer da referenza, numer da persuna, naziunalitad,
 numer da controlla dal process e chantun, al qual ella è vegnida attribuida). Da las
 registraziuns da la polizia vegnan ultra da quai communitgads en furma da code la
-data, il lieu ed il motiv, per il qual ins ha prendì improntas dals dets.210
+data, il lieu ed il motiv, per il qual ins ha prendì improntas dals dets.218
 5 Il SEM dovra questas indicaziuns per:
 
-205
-206
+213
+214
 
-207
-208
-209
-210
+215
+216
+217
+218
+
+44
 
 a.
 
@@ -3043,11 +3122,9 @@ Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. 
 Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 
-43
-
 142.31
 
-Migraziun
+Lescha d’asil
 
 c.
 
@@ -3065,7 +3142,7 @@ faciliteschan l’agid uffizial a las autoritads polizialas.
 6 Las datas persunalas transferidas tenor l’alinea 4 na dastgan betg vegnir communi-
 
 tgadas a l’exteriur senza il consentiment dal possessur da la collecziun da datas.
-L’artitgel 6 alinea 1 da la Lescha federala dals 19 da zercladur 1992211 davart la
+L’artitgel 6 alinea 1 da la Lescha federala dals 19 da zercladur 1992219 davart la
 protecziun da datas vala tenor il senn.
 7 Las datas vegnan stizzadas:
 
@@ -3079,12 +3156,11 @@ il pli tard 10 onns suenter che la dumonda d’asil è vegnida refusada cun
 vigur legala, suenter ch’ella è vegnida retratga u annullada ubain suenter ina
 decisiun da betg entrar en chaussa;
 
-c.212 tar persunas cun basegn da protecziun il pli tard 10 onns suenter l’aboliziun
+c.220 tar persunas cun basegn da protecziun il pli tard 10 onns suenter l’aboliziun
 da la protecziun provisorica.
 
-1a. secziun:213
-Sistems d’infurmaziun per ils centers d’accoglientscha e da procedura e
-per ils alloschis sin las plazzas aviaticas
+1a. secziun:221 Sistems d’infurmaziun per ils centers d’accoglientscha e
+da procedura e per ils alloschis sin las plazzas aviaticas
 Art. 99a
 
 Princips
@@ -3099,7 +3175,7 @@ a.
 ad elavurar datas persunalas da requirents d’asil e da persunas cun basegn da
 protecziun, inclusiv datas persunalas spezialmain sensiblas e profils da la
 persunalitad tenor l’artitgel 3 literas c e d da la Lescha federala dals 19 da
-zercladur 1992214 davart la protecziun da datas; e
+zercladur 1992222 davart la protecziun da datas; e
 
 b.
 
@@ -3108,27 +3184,27 @@ ad organisar la collocaziun.
 
 3 MIDES cuntegna las suandantas datas persunalas:
 
-211
-212
-
-CS 235.1
-Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-213 Integrà tras l’agiunta tar la LF dals 18 da zercladur 2010 (Controlla da cunfin automatisada, cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi il 1. da
-schaner 2011 (CULF 2010 5755; Fegl uffizial federal 2009 8881)
-214 CS 235.1
-
-44
-
-142.31
-
-Lescha d’asil
-
 a.
 
 datas davart l’identitad da las persunas registradas, particularmain il num, il
 prenum, la schlattaina, la data ed il lieu da naschientscha, la naziunalitad,
 l’etnia, la religiun, il stadi civil, l’adressa ed ils nums dals geniturs;
+
+219
+220
+
+CS 235.1
+Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+221 Integrà tras l’agiunta tar la LF dals 18 da zercladur 2010 (Controlla da cunfin automatisada, cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi il 1. da
+schaner 2011 (CULF 2010 5755; Fegl uffizial federal 2009 8881)
+222 CS 235.1
+
+45
+
+142.31
+
+Migraziun
 
 b.
 
@@ -3192,6 +3268,8 @@ Surveglianza ed execuziun
 da las datas persunalas.
 2 Il Cussegl federal regla:
 
+46
+
 a.
 
 l’organisaziun e la gestiun da MIDES;
@@ -3204,12 +3282,7 @@ c.
 
 ils dretgs d’access;
 
-45
-
-142.31
 d.
-
-Migraziun
 
 las mesiras da protecziun tecnicas ed organisatoricas cunter in’elavuraziun
 nunautorisada;
@@ -3218,15 +3291,19 @@ e.
 
 quant ditg che las datas vegnan tegnidas en salv;
 
+142.31
+
+Lescha d’asil
+
 f.
 
 l’archivaziun e la destrucziun da las datas, cur ch’il termin da las tegnair en
 salv è scadì.
 
-1b. secziun: Auters sistems d’infurmaziun215
-Art. 100216
+1b. secziun: Auters sistems d’infurmaziun223
+Art. 100224
 
-Sistem d’infurmaziun da las autoritads da recurs217
+Sistem d’infurmaziun da las autoritads da recurs225
 
 1 Las autoritads da recurs mainan in sistem d’infurmaziun per registrar ils recurs
 
@@ -3238,9 +3315,9 @@ siblas e profils da la persunalitad, uschenavant che quai è necessari per ademp
 l’incumbensa legala.
 2bis Datas faussas ston vegnir curregidas d’uffizi. Sche las datas faussas pon vegnir
 attribuidas al fatg ch’ina persuna ha violà l’obligaziun da cooperar, pon ils custs da
-la correctura vegnir mess a quint a questa persuna.218
+la correctura vegnir mess a quint a questa persuna.226
 
-Art. 101219
+Art. 101227
 Art. 102
 
 Sistem d’infurmaziun e da documentaziun
@@ -3250,18 +3327,17 @@ Sistem d’infurmaziun e da documentaziun
 d’infurmaziun e da documentaziun automatisà. En quel vegnan arcunads en differentas bancas da datas infurmaziuns e documentaziuns che sa refereschan a la
 chaussa e che appartegnan al champ d’incumbensas dal SEM e dal Tribunal administrativ federal. Sche quai è necessari, pon er vegnir arcunadas datas persunalas
 ch’èn cuntegnidas en ils texts, particularmain persunalias sco er datas persunalas
-spezialmain sensiblas e profils da la persunalitad.220
-215
+spezialmain sensiblas e profils da la persunalitad.228
 
-216
+223
 
-217
+224
 
-218
-219
-220
+225
 
-46
+226
+227
+228
 
 Integrà tras l’agiunta tar la LF dals 18 da zercladur 2010 (Controlla da cunfin automatisada, cussegliaders da documents, sistem d’infurmaziun MIDES), en vigur dapi il 1. da
 schaner 2011 (CULF 2010 5755; Fegl uffizial federal 2009 8881)
@@ -3277,13 +3353,15 @@ Versiun tenor la cifra 4 da l’agiunta tar la LF dals 17 da zercladur 2005 dava
 administrativ federal, en vigur dapi il 1. da schaner 2007 (CULF 2006 2197 1069; Fegl
 uffizial federal 2001 4202)
 
+47
+
 142.31
 
-Lescha d’asil
+Migraziun
 
 2 A bancas da datas che cuntegnan datas persunalas spezialmain sensiblas e profils
 
-da la persunalitad han access mo ils collavuraturs dal SEM e dal Tribunal administrativ federal.221
+da la persunalitad han access mo ils collavuraturs dal SEM e dal Tribunal administrativ federal.229
 3 Bancas da datas che cuntegnan oravant tut infurmaziuns che sa refereschan a la
 
 chaussa e che derivan da funtaunas publicas pon – sin dumonda – vegnir rendidas
@@ -3291,7 +3369,7 @@ accessiblas ad utilisaders externs cun agid d’ina procedura d’invista.
 4 Il SEM regla ils detagls, particularmain l’access al sistem e la protecziun da las
 
 datas persunalas ch’èn registradas en tal.
-Art. 102a222
+Art. 102a230
 
 Statistica davart retschaviders d’agid social
 
@@ -3299,17 +3377,20 @@ Per controllar l’indemnisaziun finanziala als chantuns transferescha l’Uffiz
 da statistica periodicamain al SEM, en furma anonimisada ed agregada, datas davart
 persunas dal sectur d’asil che retiran prestaziuns da l’agid social public.
 
-2. secziun:223
-Elavuraziun da datas en il rom da las cunvegnas d’associaziun a la
-reglamentaziun da Dublin
+2. secziun:231 Elavuraziun da datas en il rom da las cunvegnas
+d’associaziun a la reglamentaziun da Dublin
 Art. 102abis
 
 Eurodac
 
 1 En il rom da l’applicaziun da las cunvegnas d’associaziun a la reglamentaziun da
 
-Dublin224 è il SEM cumpetent per il traffic cun l’unitad centrala dal sistem Eurodac.
-2 El transferescha las suandantas datas a l’unitad centrala:
+Dublin232 è il SEM cumpetent per il traffic cun l’unitad centrala dal sistem Eurodac.
+2 Entaifer 72 uras suenter l’inoltraziun da la dumonda transmetta el las suandantas
+
+datas a l’unitad centrala:
+
+229
 
 a.
 
@@ -3323,18 +3404,16 @@ c.
 
 las improntas dals dets prendidas tenor l’artitgel 99 alinea 1;
 
-221
-
 Versiun tenor la cifra 4 da l’agiunta tar la LF dals 17 da zercladur 2005 davart il Tribunal
 administrativ federal, en vigur dapi il 1. da schaner 2007 (CULF 2006 2197 1069; Fegl
 uffizial federal 2001 4202)
-222 Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+230 Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-223 Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e
+231 Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e
 la realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
 reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da december 2008
 (CULF 2008 447 5405 art. 1 lit. a; Fegl uffizial federal 2004 5965)
-224 Cunvegna dals 26 d’october 2004 tranter la Confederaziun svizra e la Communitad europeica davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar
+232 Cunvegna dals 26 d’october 2004 tranter la Confederaziun svizra e la Communitad europeica davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar
 ina dumonda d’asil inoltrada en in stadi commember u en Svizra (CS 0.142.392.68); Protocol dals 28 da favrer 2008 tranter la Confederaziun svizra, la Communitad europeica
 ed il Principadi da Liechtenstein davart la Cunvegna tranter la Confederaziun svizra e la
 Communitad europeica davart ils criteris e las proceduras per determinar il stadi cumpetent per examinar ina dumonda d’asil inoltrada en in stadi commember u en Svizra (CS
@@ -3343,28 +3422,95 @@ Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun, l
 ed il svilup da l’acquist a Schengen e davart ils criteris e las proceduras per determinar il
 stadi cumpetent per examinar ina dumonda d’asil inoltrada en Svizra, en Islanda u en Norvegia (CS 0.362.32)
 
-47
+48
 
-142.31
-
-Migraziun
+Lescha d’asil
 
 d.
 
-il numer distinctiv svizzer da las improntas dals dets;
+la data, cur che las improntas dals dets èn vegnidas prendidas;
 
 e.
 
-la data, cur che las improntas dals dets èn vegnidas prendidas;
+il numer distinctiv svizzer da las improntas dals dets;
 
 f.
 
-la data, cur che las datas èn vegnidas transferidas a l’unitad centrala.
+la data, cur che las datas èn vegnidas transmessas a l’unitad centrala;
 
-3 Las datas transferidas vegnan arcunadas en la banca da datas Eurodac e cumpa-
+g.
 
-regliadas cun las datas ch’èn gia arcunadas en questa banca da datas. Il resultat da
-questa cumparegliaziun vegn communitgà al SEM.
+il pled-clav da l’utilisadra u da l’utilisader.233
+
+142.31
+
+2bis Sch’ils dets da la persuna pertutgada na permettan betg da prender las improntas,
+
+ston las improntas vegnir transmessas a l’unitad centrala entaifer 48 uras, suenter
+ch’igl è puspè pussaivel da prender improntas irreproschablas. Sch’i n’è betg pussaivel da prender las improntas dals dets pervia dal stadi da sanadad da la persuna pertutgada u pervia da mesiras da la sanadad publica, ston questas improntas vegnir
+transmessas a l’unitad centrala entaifer 48 uras suenter ch’il motiv d’impediment è
+crudà davent.234
+2ter Sche problems tecnics gravants impedeschan la transmissiun da las datas, vegn
+
+concedì in termin supplementar da 48 uras per prender las mesiras necessarias, per
+ch’il sistem funcziunia puspè senza problems.235
+2quater Il SEM transferescha las suandantas datas a l’unitad centrala:
+
+a.
+
+en cas d’ina admissiun d’ina persuna tenor l’Ordinaziun (UE) nr.
+604/2013236: la data da l’arrivada en Svizra;
+
+b.
+
+en cas d’ina readmissiun d’ina persuna tenor l’Ordinaziun (UE) nr.
+604/2013: la data da l’arrivada en Svizra;
+
+c.
+
+sch’igl è cumprovà ch’in requirent, dal qual la dumonda sto vegnir tractada
+da la Svizra tenor l’Ordinaziun (UE) nr. 604/2013, ha bandunà per almain
+3 mais il territori dals stadis ch’èn liads tras ina da las cunvegnas d’associaziun a la reglamentaziun da Dublin: la data da la partenza;
+
+d.
+
+suenter che la spedida è vegnida exequida cun success: la data ch’il requirent
+è vegnì expulsà respectivamain è partì dal territori dals stadis ch’èn liads tras
+ina da las cunvegnas d’associaziun a la reglamentaziun da Dublin;
+
+233
+
+Versiun tenor la cifra 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT, en vigur
+dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675)
+234 Integrà tras la cifra 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT, en vigur
+dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675)
+235 Integrà tras la cifra 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT, en vigur
+dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675)
+236 Ordinaziun (UE) nr. 604/2013 dal Parlament europeic e dal Cussegl dals 26 da zercladur
+2013 davart la fixaziun dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun internaziunala inoltrada en
+in dals stadis commembers tras in burgais d’in terz stadi u tras ina persuna senza naziunalitad (nova versiun); versiun tenor Fegl uffizial da l’Uniun europeica L 180 dals 29 da zercladur 2013, p. 31
+
+49
+
+142.31
+e.
+
+Migraziun
+
+sche la Svizra daventa sin basa da la clausula da suveranitad da l’Ordinaziun
+(UE) nr. 604/2013 voluntarmain il stadi da Dublin ch’è cumpetent per tractar
+ina dumonda d’asil: la data da questa decisiun.237
+
+3 Las datas transmessas vegnan arcunadas en la banca da datas Eurodac e cumpare-
+
+gliadas automaticamain cun las datas ch’èn gia arcunadas en questa banca da datas.
+Il resultat da questa cumparegliaziun vegn communitgà al SEM.238
 4 Las datas vegnan destruidas automaticamain da l’unitad centrala 10 onns suenter
 
 che las improntas dals dets èn vegnidas prendidas. Sch’ina persuna, da la quala èn
@@ -3372,6 +3518,12 @@ vegnidas transferidas da la Svizra datas a la banca da datas Eurodac, survegn av
 la scadenza da quest termin la naziunalitad d’in stadi ch’è lià tras ina da las cunvegnas d’associaziun a la reglamentaziun da Dublin, dumonda il SEM l’unitad centrala
 da destruir anticipadamain questas datas, uschespert ch’el ha enconuschientscha da
 quest fatg.
+Art. 102ater 239 Verificaziun da las improntas dals dets en Eurodac
+1 In spezialist verifitgescha las improntas dals dets, sche la consultaziun d’Eurodac
+
+ha purtà in resultat positiv.
+2 Il SEM fixescha, tge qualificaziuns ch’il spezialist d’improntas da dets sto avair.
+
 Art. 102b
 
 Communicaziun da datas persunalas ad in stadi ch’è lià tras ina da
@@ -3391,6 +3543,28 @@ stadis garanteschan in nivel da protecziun da datas adequat.
 2 Sch’in terz stadi na garantescha betg in nivel da protecziun da datas adequat, al pon
 
 vegnir communitgadas datas persunalas en il cas singul, sche:
+
+237
+
+Integrà tras la cifra 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT, en vigur
+dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675)
+238 Versiun tenor la cifra 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT, en vigur
+dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675)
+239 Integrà tras la cifra 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT, en vigur
+dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675)
+
+50
+
+142.31
+
+Lescha d’asil
+
 a.
 
 la persuna pertutgada ha dà ses consentiment senza il minim dubi; sch’i sa
@@ -3411,25 +3585,58 @@ saja protegida adequatamain.
 4 Il Cussegl federal fixescha la dimensiun da las garanzias che ston vegnir prestadas
 
 e las modalitads per prestar questas garanzias.
+5 Las datas che derivan da la banca da datas Eurodac na dastgan vegnir transmessas
 
-48
+sut naginas circumstanzas:
+a.
 
-142.31
+ad in stadi che n’è betg lià tras ina da las cunvegnas d’associaziun a la reglamentaziun da Dublin;
 
-Lescha d’asil
+b.
 
-Art. 102d225
+ad organisaziuns internaziunalas;
+
+c.
+
+a posts privats.240
+
+Art. 102d241
 Art. 102e
 
 Dretg da dar infurmaziuns
 
 Il dretg da dar infurmaziuns sa drizza tenor las disposiziuns davart la protecziun da
-datas da la Confederaziun u dals chantuns.226 Il possessur da la collecziun da datas
+datas da la Confederaziun u dals chantuns.242 Il possessur da la collecziun da datas
 dat er infurmaziuns davart las indicaziuns disponiblas da la derivanza da las datas.
-Art. 102f e 102g227
+Art. 102f e 102g243
+
+240
+
+Integrà tras la cifra 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 603/2013 davart la constituziun d’Eurodac sco er davart la midada
+da l’Ordinaziun [UE] nr. 1077/2011 pertutgant la constituziun da l’Agentura IT, en vigur
+dapi ils 20 da fanadur 2015 (CULF 2015 2323; Fegl uffizial federal 2014 2675)
+241 Abolì tras la cifra 2 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
+basa 2008/977/JI davart la protecziun da datas persunalas en il rom da la collavuraziun
+poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
+(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749)
+242 Versiun tenor la cifra 2 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus
+da basa 2008/977/JI davart la protecziun da datas persunalas en il rom da la collavuraziun
+poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
+(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749)
+243 Abolì tras la cifra 2 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
+basa 2008/977/JI davart la protecziun da datas persunalas en il rom da la collavuraziun
+poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
+(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749)
+
+51
+
+142.31
+
+Migraziun
 
 8. chapitel:
-Protecziun giuridica, reponderaziun e dumondas multiplas228
+Protecziun giuridica, reponderaziun e dumondas multiplas244
 1. secziun: Procedura da recurs sin plaun chantunal
 Art. 103
 1 Ils chantuns prevesan almain ina instanza da recurs, tar la quala i po vegnir recurrì
@@ -3444,48 +3651,14 @@ ziuns generalas da la giurisdicziun federala, uschenavant che questa lescha na d
 
 Procedura da recurs sin plaun federal
 
-Art. 104229
-
-225
-
-226
-
-227
-
-228
-229
-
-Abolì tras la cifra 2 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
-basa 2008/977/JI davart la protecziun da datas persunalas en il rom da la collavuraziun
-poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
-(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749)
-Versiun tenor la cifra 2 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus
-da basa 2008/977/JI davart la protecziun da datas persunalas en il rom da la collavuraziun
-poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
-(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749)
-Abolì tras la cifra 2 da la LF dals 19 da mars 2010 davart la realisaziun dal conclus da
-basa 2008/977/JI davart la protecziun da datas persunalas en il rom da la collavuraziun
-poliziala e giudiziala en chaussas penalas, en vigur dapi il 1. da december 2010
-(CULF 2010 3387 3418; Fegl uffizial federal 2009 6749)
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Abolì tras la cifra 4 da l’agiunta tar la LF dals 17 da zercladur 2005 davart il Tribunal
-administrativ federal, en vigur dapi il 1. da schaner 2007 (CULF 2006 2197 1069; Fegl
-uffizial federal 2001 4202)
-
-49
-
-142.31
-
-Migraziun
-
-Art. 105230
+Art. 104245
+Art. 105246
 
 Recurs cunter disposiziuns dal SEM
 
 Cunter disposiziuns dal SEM poi vegnir recurrì a norma da la Lescha federala dals
-17 da zercladur 2005231 davart il Tribunal administrativ federal.
-Art. 106232
+17 da zercladur 2005247 davart il Tribunal administrativ federal.
+Art. 106248
 
 Motivs da recurs
 
@@ -3499,8 +3672,40 @@ b.
 
 la constataziun faussa ed incumpletta dals fatgs giuridicamain relevants;
 
-c.233 …
+c.249 …
 2 Ils artitgels 27 alinea 3 e 68 alinea 2 restan resalvads.
+244
+245
+
+246
+
+247
+248
+
+249
+
+52
+
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Abolì tras la cifra 4 da l’agiunta tar la LF dals 17 da zercladur 2005 davart il Tribunal
+administrativ federal, en vigur dapi il 1. da schaner 2007 (CULF 2006 2197 1069; Fegl
+uffizial federal 2001 4202)
+Versiun tenor la cifra I 3 tar la cifra IV da l’Ordinaziun da l’Assamblea federala dals
+20 da december 2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha
+federala davart il Tribunal federal e da la Lescha federala davart il Tribunal administrativ
+federal, en vigur dapi il 1. da schaner 2008 (CULF 2006 5599, 2007 5573; Fegl uffizial
+federal 2006 7759)
+CS 173.32
+Versiun tenor la cifra I 2 da l’Ordinaziun da l’Assamblea federala dals 20 da december
+2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il Tribunal federal e da la Lescha federala davart il Tribunal administrativ federal, en vigur
+dapi il 1. da schaner 2007 (CULF 2006 5599; Fegl uffizial federal 2006 7759)
+Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+
+142.31
+
+Lescha d’asil
 
 Art. 107
 
@@ -3508,9 +3713,9 @@ Disposiziuns intermediaras contestablas
 
 1 Disposiziuns intermediaras che vegnan prendidas en applicaziun dals artitgels 10
 
-alineas 1–3 e 18–48 da questa lescha sco er da l’artitgel 71 LEst234 pon mo vegnir
+alineas 1–3 e 18–48 da questa lescha sco er da l’artitgel 71 LEst250 pon mo vegnir
 contestadas cun recurs cunter la disposiziun finala. Il recurs cunter disposiziuns
-tenor l’artitgel 27 alinea 3 resta resalvà.235
+tenor l’artitgel 27 alinea 3 resta resalvà.251
 2 Contestablas en moda independenta èn ultra da quai, sch’ellas pon chaschunar in
 
 dischavantatg irreparabel:
@@ -3523,68 +3728,58 @@ b.
 disposiziuns, cun las qualas la procedura vegn sistida, cun excepziun da
 disposiziuns tenor l’artitgel 69 alinea 3.
 
-3 …236
+3 …252
 
-230
+Art. 107a253
 
-231
-232
-
-233
-234
-235
-
-236
-
-50
-
-Versiun tenor la cifra I 3 tar la cifra IV da l’Ordinaziun da l’Assamblea federala dals
-20 da december 2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha
-federala davart il Tribunal federal e da la Lescha federala davart il Tribunal administrativ
-federal, en vigur dapi il 1. da schaner 2008 (CULF 2006 5599, 2007 5573; Fegl uffizial
-federal 2006 7759)
-CS 173.32
-Versiun tenor la cifra I 2 da l’Ordinaziun da l’Assamblea federala dals 20 da december
-2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il Tribunal federal e da la Lescha federala davart il Tribunal administrativ federal, en vigur
-dapi il 1. da schaner 2007 (CULF 2006 5599; Fegl uffizial federal 2006 7759)
-Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-CS 142.20
-Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 16 da december 2005 davart las
-persunas estras, en vigur dapi il 1. da schaner 2008 (CULF 2007 5437; Fegl uffizial
-federal 2002 3709)
-Abolì tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-
-142.31
-
-Lescha d’asil
-
-Art. 107a237
-
-Procedura tenor Dublin
+Procedura per ils cas da Dublin
 
 1 Il recurs cunter ina decisiun da betg entrar sin ina dumonda d’in requirent d’asil,
 
 che po partir en in stadi ch’è – sin basa d’in contract internaziunal – cumpetent per
-l’execuziun da la procedura d’asil e da spedida, n’ha nagin effect suspensiv.
+exequir la procedura d’asil e da spedida, n’ha nagin effect suspensiv.
 2 Entaifer il termin da recurs po il requirent d’asil pretender la concessiun da l’effect
 
-suspensiv mo, sch’el è exponì ad ina periclitaziun concreta en il stadi cumpetent.
+suspensiv.
 3 Il Tribunal administrativ federal decida entaifer 5 dis suenter che la dumonda tenor
 
 l’alinea 2 è vegnida inoltrada. Sche l’effect suspensiv na vegn betg concedì entaifer
 5 dis, po la spedida vegnir exequida.
-Art. 108238
+Art. 108254
 
 Termins da recurs
 
 1 Il recurs è d’inoltrar entaifer 30 dis, il recurs cunter disposiziuns intermediaras
 
 entaifer 10 dis dapi la communicaziun da la disposiziun.
+
+250
+251
+
+CS 142.20
+Versiun tenor la cifra II 1 da l’agiunta tar la LF dals 16 da december 2005 davart las
+persunas estras, en vigur dapi il 1. da schaner 2008 (CULF 2007 5437; Fegl uffizial
+federal 2002 3709)
+252 Abolì tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+253 Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
+realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
+reglamentaziun da Schengen e da Dublin (CULF 2008 447; Fegl uffizial federal 2004
+5965). Versiun tenor la cifra I 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per determinar il stadi commember ch’è cumpetent per examinar ina dumonda da
+protecziun internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841; Fegl
+uffizial federal 2014 2675)
+254 Versiun tenor las cifras I e IV 1 da la LF dals 16 da december 2005, en vigur dapi il 1. da
+schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+
+53
+
+142.31
+
+Migraziun
+
 2 Il termin da recurs importa 5 dis da lavur en cas da decisiuns da betg entrar en
 
-chaussa sco er da decisiuns tenor l’artitgel 23 alinea 1 e tenor l’artitgel 40 en cumbinaziun cun l’artitgel 6a alinea 2 litera a.239
+chaussa sco er da decisiuns tenor l’artitgel 23 alinea 1 e tenor l’artitgel 40 en cumbinaziun cun l’artitgel 6a alinea 2 litera a.255
 3 Cunter la refusa da l’entrada en Svizra tenor l’artitgel 22 alinea 2 poi vegnir fatg
 
 recurs fin al mument da la communicaziun d’ina disposiziun tenor l’artitgel 23
@@ -3592,103 +3787,115 @@ alinea 1.
 4 L’examinaziun da la legalitad e da la commensurabladad da l’attribuziun d’in lieu
 
 da dimora sin la plazza aviatica u en in auter lieu adattà tenor l’artitgel 22 alineas 3 e
-4 e da l’arrest tenor l’artitgel 76 alinea 1 litera b cifra 5 LEst240 po vegnir dumandada da tut temp tras in recurs.
+4 e da l’arrest ordinà dal SEM tenor ils artitgels 76 alinea 1 litera b cifra 5 u 76a
+LEst256 po vegnir dumandada da tut temp tras in recurs.257
 5 Las scrittiras giuridicas che vegnan transferidas per telefax valan sco inoltradas
 
 legalmain, sch’ellas arrivan entaifer il termin tar il Tribunal administrativ federal e
 sch’ellas vegnan confermadas tras l’inoltraziun posteriura da l’original suttascrit
 tenor las reglas confurm a l’artitgel 52 alineas 2 e 3 da la Lescha federala dals 20 da
-december 1968241 davart la procedura administrativa.242
-
-237
-
-238
-239
-
-240
-241
-242
-
-Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
-realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
-reglamentaziun da Schengen e da Dublin (CULF 2008 447; Fegl uffizial federal
-2004 5965). Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il
-1. da favrer 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Versiun tenor las cifras I e IV 1 da la LF dals 16 da december 2005, en vigur dapi il 1. da
-schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-Versiun tenor la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da
-la Lescha d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
-(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
-CS 142.20
-CS 172.021
-Versiun tenor la cifra I 3 da l’Ordinaziun da l’Assamblea federala dals 20 da december
-2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il Tribunal federal e da la Lescha federala davart il Tribunal administrativ federal, en vigur dapi
-il 1. da schaner 2008 (CULF 2006 5599, 2007 5573; Fegl uffizial federal 2006 7759)
-
-51
-
-142.31
-Art. 108a243
-
-Migraziun
+december 1968258 davart la procedura administrativa.259
+Art. 108a260
 
 Coordinaziun cun la procedura d’extradiziun
 
 Sch’ina dumonda d’extradiziun en il senn da la Lescha federala dals 20 da mars
-1981244 davart l’assistenza giudiziala internaziunala è pendenta cunter il requirent
+1981261 davart l’assistenza giudiziala internaziunala è pendenta cunter il requirent
 d’asil, consulteschan las instanzas da recurs las actas da la procedura d’extradiziun
 per prender la decisiun da recurs en il sectur d’asil.
-Art. 109245
 
-Termin da tractament
+255
 
-1 Il Tribunal administrativ federal decida per regla entaifer 5 dis da lavur davart re-
+256
+257
 
-curs cunter decisiuns da betg entrar en chaussa sco er cunter decisiuns tenor l’artitgel
-23 alinea 1 e tenor l’artitgel 40 en cumbinaziun cun l’artitgel 6a alinea 2 litera a.246
-2 …247
-3 Il Tribunal administrativ federal decida immediatamain, e per regla sin basa da las
+258
+259
 
-actas, davart recurs cunter decisiuns tenor l’artitgel 22 alineas 2–4 e tenor l’artitgel
-76 alinea 1 litera b cifra 5 LEst248.
-4 En ils ulteriurs cas decida il Tribunal administrativ federal per regla entaifer 20 dis
+260
 
-davart ils recurs.249
-5 Il
+261
 
-Tribunal administrativ federal decida en moda spezialmain speditiva, sch’il
-requirent d’asil sa chatta en arrest d’extradiziun.250
+54
 
-Art. 109a251
-
-Barat d’infurmaziuns
-
-Tranter il DFGP ed il Tribunal administrativ federal ha lieu in barat d’infurmaziuns
-regular davart la priorisaziun e davart ils andaments administrativs da las proceduras
-d’emprima e da segunda instanza.
-
-243
-
-244
-245
-
-246
-
-247
-248
-249
-250
-
-251
-
-52
-
+Versiun tenor la cifra I da la LF dals 28 da settember 2012 (Midadas urgentas da
+la Lescha d’asil), en vigur dals 29 da settember 2012 fin ils 28 da settember 2015
+(CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325)
+CS 142.20
+Versiun tenor la cifra I 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada
+da l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841; Fegl uffizial federal 2014 2675)
+CS 172.021
+Versiun tenor la cifra I 3 da l’Ordinaziun da l’Assamblea federala dals 20 da december
+2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il Tribunal federal e da la Lescha federala davart il Tribunal administrativ federal, en vigur dapi
+il 1. da schaner 2008 (CULF 2006 5599, 2007 5573; Fegl uffizial federal 2006 7759)
 Integrà tras la cifra I 2 da la LF dals 19 da december 2003 davart il program da distgargia
 2003 (CULF 2004 1633; Fegl uffizial federal 2003 5615). Versiun tenor la cifra I 1 da la
 LF dal 1. d’october 2010 davart la coordinaziun tranter la procedura d’asil e la procedura
 d’extradiziun, en vigur dapi il 1. d’avrigl 2011 (CULF 2011 925; Fegl uffizial federal
 2010 1467)
 CS 351.1
+
+142.31
+
+Lescha d’asil
+
+Art. 109262
+
+Termin da tractament
+
+1 Il Tribunal administrativ federal decida per regla entaifer 5 dis da lavur davart re-
+
+curs cunter decisiuns da betg entrar en chaussa sco er cunter decisiuns tenor l’artitgel
+23 alinea 1 e tenor l’artitgel 40 en cumbinaziun cun l’artitgel 6a alinea 2 litera a.263
+2 …264
+3 Il Tribunal administrativ federal decida immediatamain, e per regla sin basa da las
+
+actas, davart recurs cunter decisiuns tenor l’artitgel 22 alineas 2–4 e tenor l’artitgel
+76 alinea 1 litera b cifra 5 LEst265.
+4 En ils ulteriurs cas decida il Tribunal administrativ federal per regla entaifer 20 dis
+
+davart ils recurs.266
+5 Il
+
+Tribunal administrativ federal decida en moda spezialmain speditiva, sch’il
+requirent d’asil sa chatta en arrest d’extradiziun.267
+
+Art. 109a268
+
+Barat d’infurmaziuns
+
+Tranter il DFGP ed il Tribunal administrativ federal ha lieu in barat d’infurmaziuns
+regular davart la priorisaziun e davart ils andaments administrativs da las proceduras
+d’emprima e da segunda instanza.
+Art. 109b269
+
+Strategia dal Tribunal administrativ federal da tractar ils recurs
+
+Il Tribunal administrativ federal fixescha ina strategia da tractar ils recurs; en quest
+connex resguarda el:
+
+262
+
+263
+
+264
+265
+266
+267
+
+268
+269
+
+a.
+
+la strategia dal SEM da tractar las dumondas tenor l’artitgel 37b;
+
+b.
+
+ils termins legals per far recurs e per tractar quests recurs.
+
 Versiun tenor la cifra I 3 da l’Ordinaziun da l’Assamblea federala dals 20 da december
 2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il
 Tribunal federal e da la Lescha federala davart il Tribunal administrativ federal, en vigur
@@ -3706,24 +3913,14 @@ procedura d’asil e la procedura d’extradiziun, en vigur dapi il 1. d’avrig
 (CULF 2011 925; Fegl uffizial federal 2010 1467)
 Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+
+55
 
 142.31
 
-Lescha d’asil
-
-Art. 109b252
-
-Strategia dal Tribunal administrativ federal da tractar ils recurs
-
-Il Tribunal administrativ federal fixescha ina strategia da tractar ils recurs; en quest
-connex resguarda el:
-a.
-
-la strategia dal SEM da tractar las dumondas tenor l’artitgel 37b;
-
-b.
-
-ils termins legals per far recurs e per tractar quests recurs.
+Migraziun
 
 Art. 110
 
@@ -3732,7 +3929,7 @@ Termins da procedura
 1 La prolungaziun dal termin per la correctura dal recurs importa 7 dis; ella importa
 
 3 dis en cas da recurs cunter decisiuns da betg entrar en chaussa e cunter decisiuns
-tenor l’artitgel 23 alinea 1 sco er cunter disposiziuns tenor l’artitgel 111b.253
+tenor l’artitgel 23 alinea 1 sco er cunter disposiziuns tenor l’artitgel 111b.270
 2 Il termin per procurar cumprovas dura 7 dis, sche la cumprova sto vegnir orga-
 
 nisada en Svizra, e 30 dis, sche la cumprova sto vegnir organisada a l’exteriur.
@@ -3751,23 +3948,15 @@ aviatica tenor l’artitgel 22 alineas 2–4;
 
 b.
 
-l’ordinaziun d’arrest tenor l’artitgel 76 alinea 1 litera b cifra 5 LEst254.255
+l’ordinaziun d’arrest tenor l’artitgel 76 alinea 1 litera b cifra 5 LEst271.272
 
-Art. 110a256
+Art. 110a273
 
 Giurisdicziun gratuita
 
 1 Sin dumonda dal requirent d’asil, ch’è vegnì dispensà da pajar ils custs da proce-
 
 dura, nominescha il Tribunal administrativ federal in assistent giuridic uffizial exclusivamain per recurs cunter:
-
-252
-253
-254
-255
-
-256
-
 a.
 
 decisiuns da betg entrar en chaussa sco er decisiuns d’asil e da spedida negativas tenor ils artitgels 31a e 44;
@@ -3777,27 +3966,10 @@ b.
 decisiuns davart la revocaziun e la scadenza da l’asil tenor ils artitgels 63 e
 64;
 
-Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
-2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-CS 142.20
-Versiun tenor las cifras I 3 e II da l’Ordinaziun da l’Assamblea federala dals 20 da december 2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il
-Tribunal federal e da la Lescha federala davart il Tribunal administrativ federal, en vigur
-dapi il 1. da schaner 2008 (CULF 2006 5599, 2007 5573; Fegl uffizial federal 2006 7759)
-Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
-(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
-
-53
-
-142.31
-
-Migraziun
-
 c.
 
 l’aboliziun da l’admissiun provisorica tar persunas dal sectur d’asil tenor
-l’artitgel 84 alineas 2 e 3 LEst257;
+l’artitgel 84 alineas 2 e 3 LEst274;
 
 d.
 
@@ -3808,14 +3980,38 @@ decisiuns en il rom da la concessiun da protecziun provisorica tenor il
 
 Dublin (art. 31a al. 1 lit. b), da proceduras da reponderaziun e da revisiun sco er da
 dumondas multiplas. Per tals recurs e per ils ulteriurs recurs vala, cun excepziun da
-l’alinea 1, l’artitgel 65 alinea 2 da la Lescha federala dals 20 da december 1968258
+
+270
+271
+272
+
+273
+274
+
+56
+
+Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
+2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+CS 142.20
+Versiun tenor las cifras I 3 e II da l’Ordinaziun da l’Assamblea federala dals 20 da december 2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il
+Tribunal federal e da la Lescha federala davart il Tribunal administrativ federal, en vigur
+dapi il 1. da schaner 2008 (CULF 2006 5599, 2007 5573; Fegl uffizial federal 2006 7759)
+Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
+(CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
+CS 142.20
+
+142.31
+
+Lescha d’asil
+
+l’alinea 1, l’artitgel 65 alinea 2 da la Lescha federala dals 20 da december 1968275
 davart la procedura administrativa.
 3 A l’assistenza giudiziala uffiziala en cas da recurs fatgs sin basa da questa lescha
 
 èn admessas er persunas cun in diplom universitar da giurisprudenza che sa
 fatschentan da professiun cun la cussegliaziun e la represchentanza da requirents
 d’asil.
-Art. 111259
+Art. 111276
 
 Cumpetenza dal derschader singul
 
@@ -3833,54 +4029,59 @@ c.
 decisiun davart la refusa provisorica d’entrar en Svizra sin la plazza aviatica
 e davart l’attribuziun d’in lieu da dimora sin la plazza aviatica;
 
-d.
-
-ordinaziun d’arrest tenor l’artitgel 76 alinea 1 litera b cifra 5 LEst260;
-
+d.277 ordinaziun d’arrest tras il SEM tenor ils artitgels 76 alinea 1 litera b cifra 5 e
+76a LEst278;
 e.
 
 cun il consentiment d’in segund derschader: recurs evidentamain giustifitgads u betg giustifitgads.
 
-Art. 111a261
+Art. 111a279
 
 Procedura e decisiun
 
-1 Il Tribunal administrativ federal po renunziar da realisar la correspundenza.262
+1 Il Tribunal administrativ federal po renunziar da realisar la correspundenza.280
 2 Decisiuns da recurs tenor l’artitgel 111 vegnan motivadas mo summaricamain.
 
-257
-258
-259
+275
+276
+277
 
-CS 142.20
+278
+279
+280
+
 CS 172.021
 Versiun tenor las cifras I e IV 1 da la LF dals 16 da december 2005, en vigur dapi il 1. da
 schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-260 CS 142.20
-261 Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+Versiun tenor la cifra I 2 da l’agiunta dal COF dals 26 da settember 2014 (Surpigliada da
+l’Ordinaziun [UE] nr. 604/2013 davart la fixaziun dals criteris e dals mecanissems per
+determinar il stadi commember ch’è cumpetent per examinar ina dumonda da protecziun
+internaziunala), en vigur dapi il 1. da fanadur 2015 (CULF 2015 1841; Fegl uffizial federal 2014 2675)
+CS 142.20
+Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
-262 Versiun tenor la cifra I 3 da l’Ordinaziun da l’Assamblea federala dals 20 da december
+Versiun tenor la cifra I 3 da l’Ordinaziun da l’Assamblea federala dals 20 da december
 2006 davart l’adattaziun da decrets a las disposiziuns da la Lescha federala davart il Tribunal federal e da la Lescha federala davart il Tribunal administrativ federal, en vigur dapi
 il 1. da schaner 2008 (CULF 2006 5599, 2007 5573; Fegl uffizial federal 2006 7759)
 
-54
+57
 
 142.31
 
-Lescha d’asil
+Migraziun
 
 3. secziun:
 
-Reponderaziun e dumondas multiplas263
+Reponderaziun e dumondas multiplas281
 
-Art. 111b264
+Art. 111b282
 
 Reponderaziun
 
 1 La dumonda da reponderaziun sto vegnir inoltrada al SEM en scrit e cun motiva-
 
 ziun entaifer 30 dis dapi ch’il motiv da reponderaziun è vegnì scuvrì. Dal rest sa
-drizza la procedura tenor ils artitgels 66–68 da la Lescha federala dals 20 da december 1968265 davart la procedura administrativa.
+drizza la procedura tenor ils artitgels 66–68 da la Lescha federala dals 20 da december 1968283 davart la procedura administrativa.
 2 Decisiuns da betg entrar en chaussa èn per regla da prender entaifer 5 dis da lavur
 
 suenter l’inoltraziun d’ina dumonda da reponderaziun. En ils ulteriurs cas èn las
@@ -3894,7 +4095,7 @@ d’origin.
 4 Dumondas da reponderaziun nunmotivadas u inoltradas repetidamain cun la mede-
 
 ma motivaziun vegnan stritgadas nunformalmain.
-Art. 111c266
+Art. 111c284
 
 Dumondas multiplas
 
@@ -3905,7 +4106,7 @@ motivs da betg entrar en chaussa tenor l’artitgel 31a alineas 1–3 èn applit
 2 Dumondas multiplas nunmotivadas u inoltradas repetidamain cun la medema moti-
 
 vaziun vegnan stritgadas nunformalmain.
-Art. 111d267
+Art. 111d285
 
 Taxas
 
@@ -3919,11 +4120,13 @@ deliberescha il SEM sin dumonda il requirent da pajar ils custs da procedura, sc
 è basegnus e sche sias dumondas na paran betg a priori invanas.
 3 Il SEM po pretender dal requirent in pajament anticipà da la taxa en l’autezza dals
 
-custs da procedura presumptivs. Per far quest pajament fixescha el in termin ade263
-264
-265
-266
-267
+custs da procedura presumptivs. Per far quest pajament fixescha el in termin ade281
+282
+283
+284
+285
+
+58
 
 Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
@@ -3935,11 +4138,9 @@ Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. 
 Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 
-55
-
 142.31
 
-Migraziun
+Lescha d’asil
 
 quat, smanatschond ch’el n’entria uschiglio betg en chaussa. D’in pajament anticipà
 da la taxa vegni renunzià:
@@ -3955,20 +4156,20 @@ reponderaziun u la dumonda multipla na para betg a priori invana.
 4 Il Cussegl federal regla la fixaziun da la taxa e l’autezza dal pajament anticipà da la
 taxa.
 
-Art. 112268
+Art. 112286
 
 4. secziun:
 
-Impediment e suspensiun da la surannaziun269
+Impediment e suspensiun da la surannaziun287
 
-Art. 112a270
+Art. 112a288
 Per la durada d’ina procedura da meds legals na cumenza la surannaziun da pretensiuns finanzialas da la Confederaziun envers ils retschaviders da subvenziuns u
 d’agid social betg u vegn suspendida, sch’ella ha gia cumenzà.
 
-8a. chapitel: Proceduras d’asil en il rom da fasas da test271
-Art. 112b272
+8a. chapitel: Proceduras d’asil en il rom da fasas da test289
+Art. 112b290
 
-…273
+…291
 
 1 Il Cussegl federal po prevair fasas da test per giuditgar novs andaments da proce-
 
@@ -3977,21 +4178,19 @@ dura, sche quels pretendan – pervia da mesiras organisatoricas e tecnicas cump
 2 Il Cussegl federal regla ils detagls da las fasas da test en in’ordinaziun. Concepind
 
 la procedura d’asil d’emprima instanza e la procedura da spedida e las dumondas da
-finanziaziun che dependan da quai po el divergiar da questa lescha e da la LEst274.
+finanziaziun che dependan da quai po el divergiar da questa lescha e da la LEst292.
 3 Per fasas da test po el reducir il termin da recurs da 30 dis tenor l’artitgel 108 ali-
 
 nea 1 a 10 dis, sche la protecziun giuridica efficazia dals requirents d’asil pertutgads
 è garantida tras mesiras adattadas.
-268
-269
-270
-271
-272
+286
+287
+288
+289
+290
 
-273
-274
-
-56
+291
+292
 
 Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer 2014
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
@@ -4008,48 +4207,54 @@ Abolì tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 CS 142.20
 
+59
+
 142.31
 
-Lescha d’asil
+Migraziun
 
-4 L’ordinaziun enumerescha tut las disposiziuns legalas, da las qualas i vegn diver-
-
-già.
+4 L’ordinaziun enumerescha tut las disposiziuns legalas, da las qualas i vegn divergià.
 5 Las fasas da test duran maximalmain 2 onns.
 
-9. chapitel: Collavuraziun internaziunala275
+9. chapitel: Collavuraziun internaziunala293
 Art. 113
 
-…276
+…294
 
 La Confederaziun sa participescha a l’armonisaziun da la politica europeica da fugitivs sin plaun internaziunal sco er a la soluziun da problems da fugitivs a l’exteriur.
 Ella sustegna l’activitad d’ovras d’agid internaziunalas. Ella collavura cunzunt cun
 l’Autcumissariat da las Naziuns Unidas per ils fugitivs.
-Art. 114277
+Art. 114295
 
-10. chapitel: Disposiziuns penalas278
-1. secziun: Disposiziuns penalas tar il 5. chapitel 2. secziun279
+10. chapitel: Disposiziuns penalas296
+1. secziun: Disposiziuns penalas tar il 5. chapitel 2. secziun297
 Art. 115
 
 Delicts
 
 Cun in chasti pecuniar fin a 180 taxas per di vegn chastià, uschenavant ch’i n’è betg
 avant maun in crim u in delict smanatschà cun in chasti pli aut tenor il Cudesch
-penal:280
+penal:298
 a.
-
-275
-276
-277
-278
-
-279
-
-280
 
 tgi che survegn – tras indicaziuns faussas u incumplettas u en autra moda –
 per sasez u per in auter in avantatg pecuniar sin basa da questa lescha, dal
 qual el n’ha nagin dretg;
+
+b.299 tgi che fugia dal tuttafatg u per part da l’obligaziun da pajar la taxa speziala
+tenor l’artitgel 86 tras indicaziuns faussas u incumplettas u en autra moda;
+293
+294
+295
+296
+
+297
+
+298
+
+299
+
+60
 
 Versiun tenor la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. da favrer
 2014 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
@@ -4068,18 +4273,16 @@ reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da december 2008
 Versiun tenor l’art. 333 dal Cudesch penal en la versiun da la LF dals 13 da december
 2002, en vigur dapi il 1. da schaner 2007 (CULF 2006 3459; Fegl uffizial federal
 1999 1979)
-
-57
+Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
+2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
 
 142.31
 
-Migraziun
+Lescha d’asil
 
-b.281 tgi che fugia dal tuttafatg u per part da l’obligaziun da pajar la taxa speziala
-tenor l’artitgel 86 tras indicaziuns faussas u incumplettas u en autra moda;
-c.282 tgi che deducescha sco patrun taxas spezialas dal salari d’in lavurant e na
+c.300 tgi che deducescha sco patrun taxas spezialas dal salari d’in lavurant e na
 dovra quellas betg per l’intent previs;
-d.283 tgi che ha, cun l’intenziun d’enritgir sasez, gidà auters a commetter in
+d.301 tgi che ha, cun l’intenziun d’enritgir sasez, gidà auters a commetter in
 malfatg en il senn da l’artitgel 116 litera c, en spezial cun planisar u cun
 organisar il malfatg.
 Art. 116
@@ -4096,11 +4299,11 @@ b.
 s’oppona ad ina controlla ch’è ordinada dal post cumpetent u impedescha ina
 tala en autra moda;
 
-c.284 exercitescha, sco requirent d’asil, activitads politicas publicas en Svizra mo
+c.302 exercitescha, sco requirent d’asil, activitads politicas publicas en Svizra mo
 cun l’intenziun da stgaffir motivs subjectivs resultads suenter la fugia en il
 senn da l’artitgel 54;
-d.285 tgi che ha gidà auters a commetter in malfatg en il senn da la litera c, en spezial cun planisar u cun organisar il malfatg.
-Art. 116a286
+d.303 tgi che ha gidà auters a commetter in malfatg en il senn da la litera c, en spezial cun planisar u cun organisar il malfatg.
+Art. 116a304
 
 Multa disciplinara
 
@@ -4110,18 +4313,23 @@ vegnir chastià cun ina multa disciplinara fin a 1000 francs, suenter ch’el è
 admonì. En cas da repetiziun entaifer 2 onns po vegnir pronunziada ina multa disciplinara fin a 5000 francs.
 2 Il SEM è cumpetent per pronunziar ina multa disciplinara.
 
-281
-282
+Art. 117
 
-283
-284
-285
-286
+Delicts e surpassaments en ina fatschenta
 
-58
+Sch’il delict u il surpassament vegn fatg en la fatschenta d’ina persuna giuridica,
+d’ina societad da persunas u d’ina firma singula u en la gestiun d’ina corporaziun u
+d’ina instituziun da dretg public, valan ils artitgels 6 e 7 da la Lescha federala dals
+22 da mars 1974305 davart il dretg penal administrativ.
 
-Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
-2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+300
+
+301
+302
+303
+304
+305
+
 Rectifitgà da la Cumissiun da redacziun da l’Assamblea federala (art. 58 al. 1 LParl –
 CS 171.10). Versiun tenor la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1.
 da schaner 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
@@ -4133,21 +4341,15 @@ Integrà tras la cifra I da la LF dals 14 da december 2012, en vigur dapi il 1. 
 (CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325)
 Integrà tras la cifra I da la LF dals 16 da december 2005, en vigur dapi il 1. da schaner
 2008 (CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845)
+CS 313.0
+
+61
 
 142.31
 
-Lescha d’asil
+Migraziun
 
-Art. 117
-
-Delicts e surpassaments en ina fatschenta
-
-Sch’il delict u il surpassament vegn fatg en la fatschenta d’ina persuna giuridica,
-d’ina societad da persunas u d’ina firma singula u en la gestiun d’ina corporaziun u
-d’ina instituziun da dretg public, valan ils artitgels 6 e 7 da la Lescha federala dals
-22 da mars 1974287 davart il dretg penal administrativ.
-
-2. secziun:288 Disposiziuns penalas tar il 7. chapitel 2. secziun
+2. secziun:306 Disposiziuns penalas tar il 7. chapitel 2. secziun
 Art. 117a
 
 Elavuraziun scumandada da datas persunalas
@@ -4159,11 +4361,11 @@ cunvegnas d’associaziun a la reglamentaziun da Dublin, vegn chastià cun multa
 
 3. secziun:
 
-Persecuziun penala289
+Persecuziun penala307
 
 Art. 118
 
-…290
+…308
 
 La persecuziun penala è chaussa dals chantuns.
 
@@ -4180,37 +4382,45 @@ Aboliziun dal dretg vertent
 
 Ils suandants decrets vegnan abolids:
 
-287
-288
+306
 
-CS 313.0
+307
+
+308
+
+309
+310
+
+62
+
+a.
+
+la Lescha d’asil dals 5 d’october 1979309;
+
+b.
+
+il Conclus federal dals 16 da december 1994310 davart las mesiras da spargn
+en il sectur d’asil e da persunas estras.
+
 Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
 realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
 reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da december 2008
 (CULF 2008 447 5405 art. 1 lit. a; Fegl uffizial federal 2004 5965)
-289 Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
+Integrà tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
 realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
 reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da december 2008
 (CULF 2008 447 5405 art. 1 lit. a; Fegl uffizial federal 2004 5965)
-290 Abolì tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
+Abolì tras l’art. 3 cifra 2 dal COF dals 17 da december 2004 davart l’approvaziun e la
 realisaziun da las cunvegnas bilateralas tranter la Svizra e la UE per l’associaziun a la
 reglamentaziun da Schengen e da Dublin, en vigur dapi ils 12 da december 2008
 (CULF 2008 447 5405 art. 1 lit. a; Fegl uffizial federal 2004 5965)
-
-59
+[CULF 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3, 1994 1634 cifra I 8.1
+2876, 1995 146 cifra II 1126 cifra II 1 4356, 1997 2372 2394, 1998 1582]
+[CULF 1994 2876]
 
 142.31
 
-Migraziun
-
-a.
-
-la Lescha d’asil dals 5 d’october 1979291;
-
-b.
-
-il Conclus federal dals 16 da december 1994292 davart las mesiras da spargn
-en il sectur d’asil e da persunas estras.
+Lescha d’asil
 
 Art. 121
 
@@ -4228,22 +4438,19 @@ dents tar els il mument che questa lescha entra en vigur. Resalvà resta l’ali
 4 Cun l’entrada en vigur da questa lescha vegnan applitgadas las disposiziuns dal
 
 chapitel 4 per las persunas estras ch’èn vegnidas admessas provisoricamain en gruppas tenor l’artitgel 14a alinea 5 vertent da la Lescha federala davart la dimora ed il
-domicil dals esters293. La durada da la dimora sco persuna estra ch’è vegnida admessa provisoricamain en gruppas vegn messa a quint per ils termins tenor l’artitgel 74
+domicil dals esters311. La durada da la dimora sco persuna estra ch’è vegnida admessa provisoricamain en gruppas vegn messa a quint per ils termins tenor l’artitgel 74
 alineas 2 e 3.
 5 Per pajar provediments d’assistenza a fugitivs che han ina permissiun da dimora
 vala il dretg vertent fin 2 onns suenter l’entrada en vigur da questa lescha.
 
 Art. 122
 
-Relaziun tar il Conclus federal dals 26 da zercladur 1998294 davart
+Relaziun tar il Conclus federal dals 26 da zercladur 1998312 davart
 mesiras urgentas en il sectur d’asil e d’esters
 
 Sch’i vegn fatg in referendum cunter il Conclus federal dals 26 da zercladur 1998
 davart mesiras urgentas sin il sectur d’asil e d’esters e sche quel vegn refusà en ina
 votaziun dal pievel, valan las disposiziuns menziunadas qua sutvart sco stritgadas:
-
-291
-
 a.
 
 artitgel 8 alinea 4 (obligaziun da cooperar tar la procuraziun da documents
@@ -4259,38 +4466,37 @@ c.
 artitgel 33 (decisiun da betg entrar en chaussa en cas d’ina inoltraziun
 posteriura abusiva d’ina dumonda d’asil),
 
-[CULF 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 art. 3, 1994 1634 cifra I 8.1
-2876, 1995 146 cifra II 1126 cifra II 1 4356, 1997 2372 2394, 1998 1582]
-292 [CULF 1994 2876]
-293 [CRLF 1 121; CULF 1949 221, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362
+d.
+
+artitgel 32 alinea 2 litera b (decisiun da betg entrar en chaussa en cas d’in
+engion d’identitad); en quest cas vegn il cuntegn da l’artitgel 16 alinea 1
+litera b en la versiun tenor la cifra 1 dal Conclus federal dals 22 da zercladur
+1990313 davart la procedura d’asil integrà empè da la disposiziun stritgada da
+l’artitgel 32 alinea 2 litera b; ed
+
+311
+
+[CRLF 1 121; CULF 1949 221, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362
 cifra II 11 1034 cifra III, 1995 146, 1999 1111, 2000 1891 cifra IV 2, 2002 685 cifra I 1
 701 cifra I 1 3988 agiunta cifra 3, 2003 4557 agiunta cifra II 2, 2004 1633 cifra I 1 4655
 cifra I 1, 2005 5685 agiunta cifra 2, 2006 979 art. 2 cifra 1 1931 art. 18 cifra 1 2197
 agiunta cifra 3 3459 agiunta cifra 1 4745 agiunta cifra 1, 2007 359 agiunta cifra 1.
 CULF 2007 5437 agiunta cifra I]. Vesair ussa: LF dals 16 da december 2005 davart
 las persunas estras (CS 142.20)
-294 CULF 1998 1582 cifra III. Perquai che quest COF è vegnì acceptà en la votaziun dal
+312 CULF 1998 1582 cifra III. Perquai che quest COF è vegnì acceptà en la votaziun dal
 pievel dals 13 da zercladur 1999, è quest art. obsolet
+313 CULF 1990 938
 
-60
+63
 
 142.31
-
-Lescha d’asil
-
-d.
-
-artitgel 32 alinea 2 litera b (decisiun da betg entrar en chaussa en cas d’in
-engion d’identitad); en quest cas vegn il cuntegn da l’artitgel 16 alinea 1
-litera b en la versiun tenor la cifra 1 dal Conclus federal dals 22 da zercladur
-1990295 davart la procedura d’asil integrà empè da la disposiziun stritgada da
-l’artitgel 32 alinea 2 litera b; ed
-
 e.
+
+Migraziun
 
 artitgel 45 alinea 2 (execuziun immediata en cas da decisiuns da betg entrar
 en chaussa); en quest cas vegn il cuntegn da l’artitgel 17a alinea 2 en la
-versiun tenor la cifra II da la Lescha federala dals 18 da mars 1994296 davart
+versiun tenor la cifra II da la Lescha federala dals 18 da mars 1994314 davart
 las mesiras repressivas en il dretg da persunas estras integrà empè da la
 disposiziun stritgada da l’artitgel 45 alinea 2 cun adattar ils renviaments als
 artitgels.
@@ -4302,30 +4508,28 @@ Referendum ed entrada en vigur
 1 Questa lescha è suttamessa al referendum facultativ.
 2 Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. d’october 1999297
+Data da l’entrada en vigur: 1. d’october 1999315
 
-295
-296
-297
+314
+315
 
-CULF 1990 938
+64
+
 CULF 1995 146 151
 COCF dals 11 d’avust 1999
 
-61
+Lescha d’asil
 
 142.31
 
-Migraziun
-
-Disposiziuns finalas tar la midada dals 19 da december 2003298
+Disposiziuns finalas tar la midada dals 19 da december 2003316
 1 Per dumondas d’asil che vegnan inoltradas avant l’entrada en vigur da questa
 
 midada da lescha, vala per il termin da tractament il dretg vertent tenor l’artitgel 37.
 2 Per decisiuns d’emprima instanza da betg entrar en chaussa tenor ils artitgels 32–
 
 34 che vegnan decretadas avant l’entrada en vigur da questa midada da lescha vala
-per il termin da recurs l’artitgel 50 da la Lescha federala davart la procedura administrativa299.
+per il termin da recurs l’artitgel 50 da la Lescha federala davart la procedura administrativa317.
 3 Per recurs cunter decisiuns da betg entrar en chaussa tenor ils artitgels 32–34 che
 
 vegnan inoltrads avant l’entrada en vigur da questa midada da lescha, vala per il
@@ -4337,13 +4541,13 @@ en vigur da questa midada da lescha in sustegn tenor l’artitgel 88 alinea 1, s
 l’Uffizi federal per fugitivs ha sustegnì ils chantuns tar l’execuziun da la spedida fin
 a l’entrada en vigur da questa midada da lescha.
 
-Disposiziuns transitoricas tar la midada dals 16 da december 2005300
+Disposiziuns transitoricas tar la midada dals 16 da december 2005318
 1 Per proceduras ch’èn pendentas il mument che questa midada da lescha entra en
 
 vigur vala il dretg nov.
 2 Sch’i resulta avant l’entrada en vigur da questa midada da lescha in motiv per in
 
-rendaquint final tenor l’artitgel 87 en la versiun dals 26 da zercladur 1998301, vegnan
+rendaquint final tenor l’artitgel 87 en la versiun dals 26 da zercladur 1998319, vegnan
 fatgs il rendaquint e la saldaziun dal conto tenor il dretg vertent.
 3 Il Cussegl federal regla la procedura da rendaquint; el fixescha, en tge dimensiun e
 
@@ -4358,28 +4562,28 @@ avant l’entrada en vigur da questa midada da lescha, paja la Confederaziun als
 chantuns ina pauschala unica da 15 000 francs, sche questas persunas n’han anc betg
 bandunà la Svizra.
 
-298
-299
-300
+316
+317
+318
 
 CULF 2004 1633; Fegl uffizial federal 2003 5615
 CS 172.021
 CULF 2006 4745, 2007 5573; Fegl uffizial federal 2002 6845. L’al. 1 è en vigur dapi il
 1. da schaner 2007 ed ils al. 2–4 dapi il 1. da schaner 2008
-301 CULF 1999 2262
+319 CULF 1999 2262
 
-62
-
-Lescha d’asil
+65
 
 142.31
 
-Disposiziun transitorica tar la midada dals 28 da settember 2012302
+Migraziun
+
+Disposiziun transitorica tar la midada dals 28 da settember 2012320
 Per dumondas d’asil ch’èn vegnidas inoltradas a l’exteriur avant che la midada dals
 28 da settember 2012 da questa lescha è entrada en vigur, valan ils artitgels 12, 19,
 20, 41 alinea 2, 52 e 68 en la versiun vertenta.
 
-Disposiziuns transitoricas tar la midada dals 14 da december 2012303
+Disposiziuns transitoricas tar la midada dals 14 da december 2012321
 1 Per las proceduras ch’èn pendentas il mument da l’entrada en vigur da la midada
 
 dals 14 da december 2012 da questa lescha vala il dretg nov cun excepziun dals alineas 2–4.
@@ -4402,42 +4606,40 @@ mument da l’entrada en vigur da la midada dals 14 da december 2012.
 
 vegnids renconuschidas sco fugitivs tenor l’artitgel 51 dal dretg vertent.
 
-302
-303
+320
+321
+
+66
 
 CULF 2012 5359; Fegl uffizial federal 2010 4455, 2011 7325
 CULF 2013 4375 5357; Fegl uffizial federal 2010 4455, 2011 7325
 
-63
-
 142.31
 
-Migraziun
+Lescha d’asil
 
-Agiunta 1304
+Agiunta 1322
 (art. 21 al. 3)
 
 Cunvegnas d’associaziun a la reglamentaziun da Dublin
 Las cunvegnas d’associaziun a la reglamentaziun da Dublin cumpiglian:
 
-304
+322
 
-305
-306
-307
-308
-
-64
+323
+324
+325
+326
 
 a.
 
-la Cunvegna dals 26 d’october 2004305 tranter la Confederaziun svizra e la
+la Cunvegna dals 26 d’october 2004323 tranter la Confederaziun svizra e la
 Communitad europeica davart ils criteris e las proceduras per determinar il
 stadi cumpetent per examinar ina dumonda d’asil inoltrada en in stadi commember u en Svizra (CAD);
 
 b.
 
-la Cunvegna dals 17 da december 2004306 tranter la Confederaziun svizra, la
+la Cunvegna dals 17 da december 2004324 tranter la Confederaziun svizra, la
 Republica da l’Islanda ed il Reginavel da la Norvegia davart la realisaziun,
 l’applicaziun ed il svilup da l’acquist a Schengen e davart ils criteris e las
 proceduras per determinar il stadi cumpetent per examinar ina dumonda
@@ -4445,7 +4647,7 @@ d’asil inoltrada en Svizra, en Islanda u en Norvegia;
 
 c.
 
-il Protocol dals 28 da favrer 2008307 tranter la Confederaziun svizra, la
+il Protocol dals 28 da favrer 2008325 tranter la Confederaziun svizra, la
 Communitad europeica ed il Principadi da Liechtenstein davart la Cunvegna
 tranter la Confederaziun svizra e la Communitad europeica davart ils criteris
 e las proceduras per determinar il stadi cumpetent per examinar ina dumonda
@@ -4453,7 +4655,7 @@ d’asil inoltrada en in stadi commember u en Svizra;
 
 d.
 
-il Protocol dals 28 da favrer 2008308 tranter la Confederaziun svizra, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun
+il Protocol dals 28 da favrer 2008326 tranter la Confederaziun svizra, la Communitad europeica ed il Principadi da Liechtenstein davart la participaziun
 dal Principadi da Liechtenstein a la Cunvegna tranter la Confederaziun
 svizra e la Communitad europeica davart ils criteris e las proceduras per
 determinar il stadi cumpetent per examinar ina dumonda d’asil inoltrada en
@@ -4468,24 +4670,21 @@ CS 0.362.32
 CS 0.142.393.141
 CS 0.142.395.141
 
-Lescha d’asil
+67
 
 142.31
-Agiunta 2309
+
+Migraziun
+
+Agiunta 2327
 
 Midada dal dretg vertent
-…310
+…328
 
-309
-310
+327
+328
+
+68
 
 Pli baud: Agiunta
 Las midadas pon vegnir consultadas sut CULF 1999 2262
-
-65
-
-142.31
-
-66
-
-Migraziun

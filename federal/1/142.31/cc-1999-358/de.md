@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/358"
 title: "Asylgesetz vom 26. Juni 1998 (AsylG)"
 short: "AsylG"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150701-de-pdf-a.pdf"
+version: "2015-07-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/358/20150720/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-358-20150720-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 
 Asylgesetz
 (AsylG)
-vom 26. Juni 1998 (Stand am 1. Juli 2015)
+vom 26. Juni 1998 (Stand am 20. Juli 2015)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 121 Absatz 1 der Bundesverfassung1,2
@@ -3233,7 +3233,9 @@ Eurodac
 1 Im Rahmen der Anwendung der Dublin-Assoziierungsabkommen231 ist das SEM
 
 für den Verkehr mit der Zentraleinheit des Systems Eurodac zuständig.
-2 Es übermittelt folgende Daten an die Zentraleinheit:
+2 Es übermittelt folgende Daten innerhalb von 72 Stunden nach Einreichung des
+
+Gesuchs an die Zentraleinheit:
 
 229
 
@@ -3251,15 +3253,11 @@ die nach Artikel 99 Absatz 1 abgenommenen Fingerabdrücke;
 
 d.
 
-die schweizerische Kennnummer der Fingerabdrücke;
+das Datum der Abnahme der Fingerabdrücke;
 
 e.
 
-das Datum der Abnahme der Fingerabdrücke;
-
-f.
-
-das Datum der Übermittlung der Daten an die Zentraleinheit.
+die schweizerische Kennnummer der Fingerabdrücke;
 
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
@@ -3282,18 +3280,103 @@ eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags (SR 0.36
 
 48
 
+Asylgesetz
+
+f.
+
+das Datum der Übermittlung der Daten an die Zentraleinheit;
+
+g.
+
+das Benutzerkennwort.232
+
 142.31
 
-Asylgesetz
+2bis Lassen die Finger der betroffenen Person keine Erfassung der Fingerabdrücke
+
+zu, so müssen die Fingerabdrücke innerhalb von 48 Stunden, nachdem eine qualitativ einwandfreie Erfassung wieder möglich ist, an die Zentraleinheit übermittelt
+werden. Können die Fingerabdrücke wegen des Gesundheitszustands der betroffenen Person oder wegen Massnahmen der öffentlichen Gesundheit nicht abgenommen werden, so müssen diese Fingerabdrücke innerhalb von 48 Stunden nach Wegfallen des Hinderungsgrundes an die Zentraleinheit übermittelt werden.233
+2ter Wird die Datenübermittlung durch schwerwiegende technische Probleme verhin-
+
+dert, so wird eine Nachfrist von 48 Stunden gewährt, um die notwendigen Massnahmen zu treffen, damit das System wieder einwandfrei funktioniert.234
+2quater Das SEM übermittelt zudem die folgenden Daten an die Zentraleinheit:
+
+232
+
+233
+
+234
+
+235
+
+236
+
+a.
+
+bei Aufnahme einer Person nach der Verordnung (EU) Nr. 604/2013235: den
+Zeitpunkt der Ankunft in der Schweiz;
+
+b.
+
+bei Wiederaufnahme einer Person nach der Verordnung (EU) Nr. 604/2013:
+den Zeitpunkt der Ankunft in der Schweiz;
+
+c.
+
+bei Nachweis, dass eine gesuchstellende Person, für welche die Schweiz
+nach der Verordnung (EU) Nr. 604/2013 für die Behandlung ihres Gesuchs
+zuständig ist, für mindestens drei Monate das Gebiet der Staaten, die durch
+eines der Dublin-Assoziierungsabkommen gebunden sind, verlassen hat: den
+Zeitpunkt der Ausreise;
+
+d.
+
+nach erfolgreichem Vollzug der Wegweisung, den Zeitpunkt der Ausschaffung beziehungsweise der Ausreise der gesuchstellenden Person aus dem
+Gebiet der Staaten, die durch eines der Dublin-Assoziierungsabkommen gebunden sind;
+
+e.
+
+sofern die Schweiz aufgrund der Souveränitätsklausel der Verordnung (EU)
+Nr. 604/2013 freiwillig der zuständige Dublin-Staat für die Behandlung eines Asylgesuchs wird: den Zeitpunkt dieser Entscheidung.236
+Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
+Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
+Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
+Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+Verordnung (EU) Nr. 604/2013 des Europäischen Parlaments und des Rates vom 26. Juni
+2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats,
+der für die Prüfung eines von einem Drittstaatsangehörigen oder Staatenlosen in einem
+Mitgliedstaat gestellten Antrags auf internationalen Schutz zuständig ist (Neufassung),
+Fassung gemäss ABl. L 180 vom 29.6.2013, S. 31.
+Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
+Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+
+49
+
+142.31
+
+Migration
 
 3 Die übermittelten Daten werden in der Datenbank Eurodac gespeichert und mit den
 
-in dieser Datenbank bereits gespeicherten Daten verglichen. Das Ergebnis des Vergleichs wird dem SEM mitgeteilt.
+in dieser Datenbank bereits gespeicherten Daten automatisch verglichen. Das Ergebnis des Vergleichs wird dem SEM mitgeteilt.237
 4 Die Daten werden zehn Jahre nach Abnahme der Fingerabdrücke von der Zentral-
 
 einheit automatisch vernichtet. Erhält eine Person, deren Daten von der Schweiz an
 die Datenbank Eurodac übermittelt wurden, vor Ablauf dieser Frist die Staatsangehörigkeit eines Staates, der durch eines der Dublin-Assoziierungsabkommen gebunden ist, so ersucht das SEM, sobald es von diesem Umstand Kenntnis erhält, die
 Zentraleinheit um vorzeitige Vernichtung der Daten.
+Art. 102ater 238 Überprüfung der Fingerabdrücke in Eurodac
+1 Eine Spezialistin oder ein Spezialist nimmt eine Überprüfung der Fingerabdrücke
+
+vor, wenn die Eurodac-Abfrage einen Treffer ergeben hat.
+2 Das SEM bestimmt, über welche Qualifikationen die Fingerabdruckspezialistin
+
+oder der Fingerabdruckspezialist verfügen muss.
 Art. 102b
 
 Bekanntgabe von Personendaten an einen Staat, der durch eines der
@@ -3312,6 +3395,9 @@ ein angemessenes Datenschutzniveau gewährleisten.
 2 Gewährleistet ein Drittstaat kein angemessenes Datenschutzniveau, so können ihm
 
 Personendaten im Einzelfall bekannt gegeben werden, wenn:
+
+237
+
 a.
 
 die betroffene Person ohne jeden Zweifel eingewilligt hat; handelt es sich
@@ -3328,6 +3414,19 @@ die Bekanntgabe zur Wahrung überwiegender öffentlicher Interessen oder
 zur Feststellung, Ausübung oder Durchsetzung von Rechtsansprüchen vor
 Gericht erforderlich ist.
 
+Fassung gemäss Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
+Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+238 Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
+Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+
+50
+
+142.31
+
+Asylgesetz
+
 3 Neben den in Absatz 2 genannten Fällen können Personendaten auch bekannt
 
 gegeben werden, wenn im Einzelfall hinreichende Garantien einen angemessenen
@@ -3336,29 +3435,54 @@ Schutz der betroffenen Person gewährleisten.
 
 Bundesrat bestimmt den Umfang der zu erbringenden Garantien und die
 Modalitäten der Garantieerbringung.
-Art. 102d232
 
-232
+5 Die aus der Datenbank Eurodac gewonnenen Daten dürfen unter keinen Umstän-
 
-Aufgehoben durch Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
-und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
+den übermittelt werden an:
+a.
 
-49
+einen Staat, der durch keines der Dublin-Assoziierungsabkommen gebunden
+ist;
 
-142.31
+b.
+
+internationale Organisationen;
+
+c.
+
+private Stellen.239
+
+Art. 102d240
 Art. 102e
-
-Migration
 
 Auskunftsrecht
 
 Das Auskunftsrecht richtet sich nach den Datenschutzbestimmungen des Bundes
-oder der Kantone.233 Die Inhaberin oder der Inhaber der Datensammlung erteilt auch
+oder der Kantone.241 Die Inhaberin oder der Inhaber der Datensammlung erteilt auch
 Auskunft über die verfügbaren Angaben zur Herkunft der Daten.
-Art. 102f und 102g234
+Art. 102f und 102g242
 
-8. Kapitel: Rechtsschutz, Wiedererwägung und Mehrfachgesuche235
+239
+
+Eingefügt durch Anhang Ziff. 2 des BB vom 26. Sept. 2014 (Übernahme der V [EU]
+Nr. 603/2013 über die Errichtung von Eurodac sowie Änd. der V [EU] Nr. 1077/2011 zur
+Errichtung der IT-Agentur), in Kraft seit 20. Juli 2015 (AS 2015 2323; BBl 2014 2675).
+240 Aufgehoben durch Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
+und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+241 Fassung gemäss Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+242 Aufgehoben durch Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
+und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
+(AS 2010 3387 3418; BBl 2009 6749).
+
+51
+
+142.31
+
+Migration
+
+8. Kapitel: Rechtsschutz, Wiedererwägung und Mehrfachgesuche243
 1. Abschnitt: Beschwerdeverfahren auf Kantonsebene
 Art. 103
 1 Die Kantone sehen mindestens eine Beschwerdeinstanz vor, bei der gegen Verfü-
@@ -3370,44 +3494,14 @@ allgemeinen Bestimmungen über die Bundesrechtspflege, soweit dieses Gesetz
 nichts Abweichendes vorsieht.
 
 2. Abschnitt: Beschwerdeverfahren auf Bundesebene
-Art. 104236
-Art. 105237
+Art. 104244
+Art. 105245
 
 Beschwerde gegen Verfügungen des SEM
 
 Gegen Verfügungen des SEM kann nach Massgabe des Verwaltungsgerichtsgesetzes
-vom 17. Juni 2005238 Beschwerde geführt werden.
-
-233
-
-234
-
-235
-236
-237
-
-238
-
-50
-
-Fassung gemäss Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen und justiziellen Zusammenarbeit in Strafsachen, in Kraft seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-Aufgehoben durch Ziff. 2 des BG vom 19. März über die Umsetzung des Rahmenbeschlusses 2008/977/JI über den Schutz von Personendaten im Rahmen der polizeilichen
-und justiziellen Zusammenarbeit in Strafsachen, mit Wirkung seit 1. Dez. 2010
-(AS 2010 3387 3418; BBl 2009 6749).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Aufgehoben durch Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-Fassung gemäss Ziff. I 3 zu Ziff. IV der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573;
-BBl 2006 7759).
-SR 173.32
-
-142.31
-
-Asylgesetz
-
-Art. 106239
+vom 17. Juni 2005246 Beschwerde geführt werden.
+Art. 106247
 
 Beschwerdegründe
 
@@ -3422,8 +3516,35 @@ b.
 
 unrichtige und unvollständige Feststellung des rechtserheblichen Sachverhalts;
 
-c.240 …
+c.248 …
 2 Artikel 27 Absatz 3 und Artikel 68 Absatz 2 bleiben vorbehalten.
+
+243
+244
+245
+
+246
+247
+
+248
+
+52
+
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Aufgehoben durch Anhang Ziff. 4 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Fassung gemäss Ziff. I 3 zu Ziff. IV der V der BVers vom 20. Dez. 2006 über die Anpassung von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573;
+BBl 2006 7759).
+SR 173.32
+Fassung gemäss Ziff. I 2 der V der BVers vom 20. Dez. 2006 über die Anpassung von
+Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+142.31
+
+Asylgesetz
 
 Art. 107
 
@@ -3431,9 +3552,9 @@ Anfechtbare Zwischenverfügungen
 
 1 Zwischenverfügungen, die in Anwendung der Artikel 10 Absätze 1–3 und 18–48
 
-dieses Gesetzes sowie Artikel 71 AuG241 ergehen, können nur durch Beschwerde
+dieses Gesetzes sowie Artikel 71 AuG249 ergehen, können nur durch Beschwerde
 gegen die Endverfügung angefochten werden. Vorbehalten bleibt die Anfechtung
-von Verfügungen nach Artikel 27 Absatz 3.242
+von Verfügungen nach Artikel 27 Absatz 3.250
 2 Selbständig
 
 anfechtbar sind ausserdem, sofern sie einen nicht wieder gutzumachenden Nachteil bewirken können:
@@ -3446,9 +3567,9 @@ b.
 Verfügungen, mit denen das Verfahren sistiert wird, ausser Verfügungen
 nach Artikel 69 Absatz 3.
 
-3 …243
+3 …251
 
-Art. 107a244
+Art. 107a252
 
 Verfahren für die Dublin-Fälle
 
@@ -3456,36 +3577,6 @@ Verfahren für die Dublin-Fälle
 
 asylsuchenden Person, die in einen Staat ausreisen kann, der aufgrund eines Staatsvertrags für die Durchführung des Asyl- und Wegweisungsverfahrens zuständig ist,
 hat keine aufschiebende Wirkung.
-
-239
-
-240
-241
-242
-243
-244
-
-Fassung gemäss Ziff. I 2 der V der BVers vom 20. Dez. 2006 über die Anpassung von
-Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2007 (AS 2006 5599; BBl 2006 7759).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 142.20
-Fassung gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über Ausländerinnen und
-Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
-Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 6845).
-Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die
-Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und an Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Anhang Ziff. I 2 des BB vom 26. Sept. 2014 (Übernahme der V[EU]
-Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines Antrags auf internationalen Schutz zuständig ist), in Kraft
-seit 1. Juli 2015 (AS 2015 1841; BBl 2014 2675).
-
-51
-
-142.31
-
-Migration
-
 2 Die asylsuchende Person kann innerhalb der Beschwerdefrist die Gewährung der
 
 aufschiebenden Wirkung beantragen.
@@ -3493,17 +3584,40 @@ aufschiebenden Wirkung beantragen.
 
 des Antrags nach Absatz 2 darüber. Wird die aufschiebende Wirkung innerhalb von
 fünf Tagen nicht gewährt, kann die Wegweisung vollzogen werden.
-Art. 108245
+Art. 108253
 
 Beschwerdefristen
 
 1 Die Beschwerde ist innerhalb von 30 Tagen, die Beschwerde gegen Zwischenver-
 
 fügungen innerhalb von zehn Tagen seit Eröffnung der Verfügung einzureichen.
+
+249
+250
+
+SR 142.20
+Fassung gemäss Anhang Ziff. II 1 des BG vom 16. Dez. 2005 über Ausländerinnen und
+Ausländer, in Kraft seit 1. Jan. 2008 (AS 2007 5437; BBl 2002 3709).
+251 Aufgehoben durch Ziff. I des BG vom 16. Dez. 2005, mit Wirkung seit 1. Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+252 Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und die
+Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
+Assoziierung an Schengen und an Dublin (AS 2008 447; BBl 2004 5965). Fassung gemäss Anhang Ziff. I 2 des BB vom 26. Sept. 2014 (Übernahme der V[EU]
+Nr. 604/2013 zur Festlegung der Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines Antrags auf internationalen Schutz zuständig ist), in Kraft
+seit 1. Juli 2015 (AS 2015 1841; BBl 2014 2675).
+253 Fassung gemäss Ziff. I und IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
+
+53
+
+142.31
+
+Migration
+
 2 Die Beschwerdefrist beträgt bei Nichteintretensentscheiden sowie bei Entscheiden
 
 nach Artikel 23 Absatz 1 und Artikel 40 in Verbindung mit Artikel 6a Absatz 2
-Buchstabe a fünf Arbeitstage.246
+Buchstabe a fünf Arbeitstage.254
 3 Die Verweigerung der Einreise nach Artikel 22 Absatz 2 kann bis zum Zeitpunkt
 
 der Eröffnung einer Verfügung nach Artikel 23 Absatz 1 angefochten werden.
@@ -3511,27 +3625,43 @@ der Eröffnung einer Verfügung nach Artikel 23 Absatz 1 angefochten werden.
 
 eines Aufenthaltsortes am Flughafen oder an einem anderen geeigneten Ort nach
 Artikel 22 Absätze 3 und 4 und der vom SEM angeordneten Haft nach Artikel 76
-Absatz 1 Buchstabe b Ziffer 5 oder 76a AuG247 kann jederzeit mittels Beschwerde
-beantragt werden.248
+Absatz 1 Buchstabe b Ziffer 5 oder 76a AuG255 kann jederzeit mittels Beschwerde
+beantragt werden.256
 5 Per Telefax übermittelte Rechtsschriften gelten als rechtsgültig eingereicht, wenn
 
 sie innert Frist beim Bundesverwaltungsgericht eintreffen und mittels Nachreichung
 des unterschriebenen Originals nach den Regeln gemäss Artikel 52 Absätze 2 und 3
-des Bundesgesetzes vom 20. Dezember 1968249 über das Verwaltungsverfahren verbessert werden.250
+des Bundesgesetzes vom 20. Dezember 1968257 über das Verwaltungsverfahren verbessert werden.258
+Art. 108a259
 
-245
-246
+Koordination mit dem Auslieferungsverfahren
 
-247
-248
+Liegt gegen die asylsuchende Person ein Auslieferungsersuchen im Sinne des
+Rechtshilfegesetzes vom 20. März 1981260 vor, so ziehen die Rechtsmittelinstanzen
+für den Beschwerdeentscheid im Asylbereich die Akten aus dem Auslieferungsverfahren bei.
+Art. 109261
 
-249
-250
+Behandlungsfrist
 
-52
+1 Das Bundesverwaltungsgericht entscheidet über Beschwerden gegen Nichteintre-
 
-Fassung gemäss Ziff. I und IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 6845).
+tensentscheide sowie Verfügungen nach Artikel 23 Absatz 1 und Artikel 40 in
+
+254
+
+255
+256
+
+257
+258
+
+259
+
+260
+261
+
+54
+
 Fassung gemäss Ziff. I des BG vom 28. Sept. 2012 (Dringliche Änderungen des
 Asylgesetzes), in Kraft vom 29. Sept. 2012 bis zum 28. Sept. 2015 (AS 2012 5359;
 BBl 2010 4455, 2011 7325).
@@ -3542,59 +3672,6 @@ seit 1. Juli 2015 (AS 2015 1841; BBl 2014 2675).
 SR 172.021
 Fassung gemäss Ziff. I 3 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
-
-142.31
-
-Asylgesetz
-
-Art. 108a251
-
-Koordination mit dem Auslieferungsverfahren
-
-Liegt gegen die asylsuchende Person ein Auslieferungsersuchen im Sinne des
-Rechtshilfegesetzes vom 20. März 1981252 vor, so ziehen die Rechtsmittelinstanzen
-für den Beschwerdeentscheid im Asylbereich die Akten aus dem Auslieferungsverfahren bei.
-Art. 109253
-
-Behandlungsfrist
-
-1 Das Bundesverwaltungsgericht entscheidet über Beschwerden gegen Nichteintre-
-
-tensentscheide sowie Verfügungen nach Artikel 23 Absatz 1 und Artikel 40 in
-Verbindung mit Artikel 6a Absatz 2 Buchstabe a in der Regel innerhalb von fünf
-Arbeitstagen.254
-2 …255
-3 Das Bundesverwaltungsgericht entscheidet über Beschwerden gegen Entscheide
-
-nach Artikel 22 Absätze 2–4 und nach Artikel 76 Absatz 1 Buchstabe b Ziffer 5
-AuG256 unverzüglich in der Regel auf Grund der Akten.
-4 In den übrigen Fällen entscheidet das Bundesverwaltungsgericht über Beschwer-
-
-den in der Regel innerhalb von 20 Tagen.257
-5 Das Bundesverwaltungsgericht entscheidet mit besonderer Beförderlichkeit, wenn
-
-die asylsuchende Person in Auslieferungshaft ist.258
-Art. 109a259
-
-Informationsaustausch
-
-Zwischen dem EJPD und dem Bundesverwaltungsgericht findet ein regelmässiger
-Informationsaustausch über die Priorisierung und die administrativen Abläufe von
-erst- und zweitinstanzlichen Verfahren statt.
-
-251
-
-252
-253
-
-254
-
-255
-256
-257
-258
-259
-
 Eingefügt durch Ziff. I 2 des BG vom 19. Dez. 2003 über das Entlastungsprogramm 2003
 (AS 2004 1633; BBl 2003 5615). Fassung gemäss Ziff. I 1 des BG vom 1. Okt 2010 über
 die Koordination des Asyl- und des Auslieferungsverfahrens, in Kraft seit 1. April 2011
@@ -3602,26 +3679,32 @@ die Koordination des Asyl- und des Auslieferungsverfahrens, in Kraft seit 1. Apr
 SR 351.1
 Fassung gemäss Ziff. I 3 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
-Fassung gemäss Ziff. I des BG vom 28. Sept. 2012 (Dringliche Änderungen des
-Asylgesetzes), in Kraft vom 29. Sept. 2012 bis zum 28. Sept. 2015 (AS 2012 5359;
-BBl 2010 4455, 2011 7325).
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 142.20
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Eingefügt durch Ziff. I 1 des BG vom 1. Okt 2010 über die Koordination des Asyl- und
-des Auslieferungsverfahrens, in Kraft seit 1. April 2011 (AS 2011 925; BBl 2010 1467).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-
-53
 
 142.31
 
-Migration
+Asylgesetz
 
-Art. 109b260
+Verbindung mit Artikel 6a Absatz 2 Buchstabe a in der Regel innerhalb von fünf
+Arbeitstagen.262
+2 …263
+3 Das Bundesverwaltungsgericht entscheidet über Beschwerden gegen Entscheide
+
+nach Artikel 22 Absätze 2–4 und nach Artikel 76 Absatz 1 Buchstabe b Ziffer 5
+AuG264 unverzüglich in der Regel auf Grund der Akten.
+4 In den übrigen Fällen entscheidet das Bundesverwaltungsgericht über Beschwer-
+
+den in der Regel innerhalb von 20 Tagen.265
+5 Das Bundesverwaltungsgericht entscheidet mit besonderer Beförderlichkeit, wenn
+
+die asylsuchende Person in Auslieferungshaft ist.266
+Art. 109a267
+
+Informationsaustausch
+
+Zwischen dem EJPD und dem Bundesverwaltungsgericht findet ein regelmässiger
+Informationsaustausch über die Priorisierung und die administrativen Abläufe von
+erst- und zweitinstanzlichen Verfahren statt.
+Art. 109b268
 
 Behandlungsstrategie des Bundesverwaltungsgerichts
 
@@ -3641,7 +3724,41 @@ Verfahrensfristen
 
 1 Die Nachfrist für die Verbesserung der Beschwerde beträgt sieben Tage, bei Be-
 
-schwerden gegen Nichteintretensentscheide und Entscheide nach Artikel 23 Absatz 1 sowie Verfügungen nach Artikel 111b drei Tage.261
+schwerden gegen Nichteintretensentscheide und Entscheide nach Artikel 23 Absatz 1 sowie Verfügungen nach Artikel 111b drei Tage.269
+
+262
+
+263
+264
+265
+266
+267
+268
+269
+
+Fassung gemäss Ziff. I des BG vom 28. Sept. 2012 (Dringliche Änderungen des
+Asylgesetzes), in Kraft vom 29. Sept. 2012 bis zum 28. Sept. 2015 (AS 2012 5359;
+BBl 2010 4455, 2011 7325).
+Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 142.20
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Eingefügt durch Ziff. I 1 des BG vom 1. Okt 2010 über die Koordination des Asyl- und
+des Auslieferungsverfahrens, in Kraft seit 1. April 2011 (AS 2011 925; BBl 2010 1467).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+55
+
+142.31
+
+Migration
+
 2 Die Frist für die Beibringung von Beweisen dauert sieben Tage, wenn der Beweis
 
 im Inland, und 30 Tage, wenn der Beweis im Ausland beschafft werden muss. Gutachten sind binnen 30 Tagen beizubringen.
@@ -3659,9 +3776,9 @@ die Verweigerung der Einreise in die Schweiz und die Zuweisung eines Aufenthalts
 b.
 
 die Anordnung der Haft nach Artikel 76 Absatz 1 Buchstabe b Ziffer 5
-AuG262.263
+AuG270.271
 
-Art. 110a264
+Art. 110a272
 
 Unentgeltliche Rechtspflege
 
@@ -3669,16 +3786,6 @@ Unentgeltliche Rechtspflege
 
 von der Bezahlung der Verfahrenskosten befreit wurde, eine amtliche Rechtsbeiständin oder einen amtlichen Rechtsbeistand ausschliesslich bei Beschwerden
 gegen:
-
-260
-261
-262
-263
-
-264
-
-54
-
 a.
 
 Nichteintretensentscheide, ablehnende Asyl- sowie Wegweisungsentscheide
@@ -3688,24 +3795,10 @@ b.
 
 Entscheide über den Widerruf und das Erlöschen des Asyls nach den Artikeln 63 und 64;
 
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 142.20
-Fassung gemäss Ziff. I 3 und II der V der BVers vom 20. Dez. 2006 über die Anpassung
-von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-
-142.31
-
-Asylgesetz
-
 c.
 
 die Aufhebung der vorläufigen Aufnahme bei Personen aus dem Asylbereich
-nach Artikel 84 Absätze 2 und 3 AuG265;
+nach Artikel 84 Absätze 2 und 3 AuG273;
 
 d.
 
@@ -3715,14 +3808,31 @@ dem 4. Kapitel des vorliegenden Gesetzes.
 2 Ausgenommen
 
 sind Beschwerden nach Absatz 1, wenn sie im Rahmen von
-Dublin-Verfahren (Art. 31a Abs. 1 Bst. b), von Wiedererwägungs- und Revisionsverfahren und von Mehrfachgesuchen ergehen. Für solche und für die übrigen Beschwerden mit Ausnahme von Absatz 1 gilt Artikel 65 Absatz 2 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968266.
+Dublin-Verfahren (Art. 31a Abs. 1 Bst. b), von Wiedererwägungs- und Revisionsverfahren und von Mehrfachgesuchen ergehen. Für solche und für die übrigen Beschwerden mit Ausnahme von Absatz 1 gilt Artikel 65 Absatz 2 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968274.
 
 3 Bei Beschwerden, die gestützt auf dieses Gesetz ergehen, sind auch Personen mit
 
 universitärem juristischem Hochschulabschluss zur amtlichen Verbeiständung
 zugelassen, die sich beruflich mit der Beratung und Vertretung von Asylsuchenden
 befassen.
-Art. 111267
+270
+271
+
+SR 142.20
+Fassung gemäss Ziff. I 3 und II der V der BVers vom 20. Dez. 2006 über die Anpassung
+von Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
+272 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+273 SR 142.20
+274 SR 172.021
+
+56
+
+142.31
+
+Asylgesetz
+
+Art. 111275
 
 Einzelrichterliche Zuständigkeit
 
@@ -3740,31 +3850,45 @@ c.
 Entscheid über die vorläufige Verweigerung der Einreise am Flughafen und
 Zuweisung eines Aufenthaltsorts am Flughafen;
 
-d.268 Anordnung der Haft durch das SEM nach den Artikeln 76 Absatz 1 Buchstabe b Ziffer 5 und 76a AuG269;
+d.276 Anordnung der Haft durch das SEM nach den Artikeln 76 Absatz 1 Buchstabe b Ziffer 5 und 76a AuG277;
 e.
 
 mit Zustimmung eines zweiten Richters: offensichtlich begründete oder unbegründete Beschwerden.
 
-Art. 111a270
+Art. 111a278
 
 Verfahren und Entscheid
 
 1 Das Bundesverwaltungsgericht kann auf die Durchführung des Schriftenwechsels
 
-verzichten.271
+verzichten.279
 2 Beschwerdeentscheide nach Artikel 111 werden nur summarisch begründet.
 
-265
-266
-267
-268
+3. Abschnitt: Wiedererwägung und Mehrfachgesuche280
+Art. 111b281
 
-269
-270
-271
+Wiedererwägung
 
-SR 142.20
-SR 172.021
+1 Das Wiedererwägungsgesuch ist dem SEM innert 30 Tagen nach Entdeckung des
+
+Wiedererwägungsgrundes schriftlich und begründet einzureichen. Im Übrigen richtet
+sich das Verfahren nach den Artikeln 66–68 des Verwaltungsverfahrensgesetzes
+vom 20. Dezember 1968282.
+2 Nichteintretensentscheide sind in der Regel innerhalb von fünf Arbeitstagen nach
+
+der Einreichung eines Wiedererwägungsgesuches zu treffen. In den übrigen Fällen
+sind Entscheide in der Regel innerhalb von zehn Arbeitstagen nach der Gesuchstellung zu treffen.
+275
+276
+
+277
+278
+279
+
+280
+281
+282
+
 Fassung gemäss Ziff. I und IV 1 des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
 Fassung gemäss Anhang Ziff. I 2 des BB vom 26. Sept. 2014 (Übernahme der V[EU]
@@ -3775,27 +3899,18 @@ Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
 Fassung gemäss Ziff. I 3 der V der BVers vom 20. Dez. 2006 über die Anpassung von
 Erlassen an die Bestimmungen des Bundesgerichtsgesetzes und des Verwaltungsgerichtsgesetzes, in Kraft seit 1. Jan. 2008 (AS 2006 5599, 2007 5573; BBl 2006 7759).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+SR 172.021
 
-55
+57
 
 142.31
 
 Migration
 
-3. Abschnitt: Wiedererwägung und Mehrfachgesuche272
-Art. 111b273
-
-Wiedererwägung
-
-1 Das Wiedererwägungsgesuch ist dem SEM innert 30 Tagen nach Entdeckung des
-
-Wiedererwägungsgrundes schriftlich und begründet einzureichen. Im Übrigen richtet
-sich das Verfahren nach den Artikeln 66–68 des Verwaltungsverfahrensgesetzes
-vom 20. Dezember 1968274.
-2 Nichteintretensentscheide sind in der Regel innerhalb von fünf Arbeitstagen nach
-
-der Einreichung eines Wiedererwägungsgesuches zu treffen. In den übrigen Fällen
-sind Entscheide in der Regel innerhalb von zehn Arbeitstagen nach der Gesuchstellung zu treffen.
 3 Die Einreichung eines Wiederwägungsgesuches hemmt den Vollzug nicht. Die für
 
 die Behandlung zuständige Behörde kann auf Ersuchen wegen einer konkreten
@@ -3803,7 +3918,7 @@ Gefährdung der gesuchstellenden Person im Herkunfts- oder Heimatstaat die aufsc
 4 Unbegründete oder wiederholt gleich begründete Wiedererwägungsgesuche wer-
 
 den formlos abgeschrieben.
-Art. 111c275
+Art. 111c283
 
 Mehrfachgesuche
 
@@ -3815,7 +3930,7 @@ finden Anwendung.
 2 Unbegründete oder wiederholt gleich begründete Mehrfachgesuche werden form-
 
 los abgeschrieben.
-Art. 111d276
+Art. 111d284
 
 Gebühren
 
@@ -3827,28 +3942,6 @@ wird die Gebühr ermässigt. Es werden keine Entschädigungen gewährt.
 
 gungs- oder Mehrfachgesuchs auf Gesuch hin von der Bezahlung der Verfahrenskosten, sofern sie bedürftig ist und ihre Begehren nicht von vornherein aussichtslos
 erscheinen.
-272
-273
-274
-275
-276
-
-56
-
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-SR 172.021
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-
-142.31
-
-Asylgesetz
-
 3 Das SEM kann von der gesuchstellenden Person einen Gebührenvorschuss in der
 
 Höhe der mutmasslichen Verfahrenskosten verlangen. Es setzt zu dessen Leistung
@@ -3864,16 +3957,31 @@ im Verfahren mit unbegleiteten Minderjährigen, wenn das Wiedererwägungs- oder 
 4 Der Bundesrat regelt die Bemessung der Gebühr und die Höhe des Gebührenvor-
 
 schusses.
-Art. 112277
+Art. 112285
 
-4. Abschnitt: Hinderung und Stillstand der Verjährung278
-Art. 112a279
+283
+
+Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+284 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+285 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
+(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+
+58
+
+142.31
+
+Asylgesetz
+
+4. Abschnitt: Hinderung und Stillstand der Verjährung286
+Art. 112a287
 Während der Dauer eines Rechtsmittelverfahrens beginnt die Verjährung von finanziellen Ansprüchen des Bundes gegenüber Subventionsempfängern oder Sozialhilfeempfängerinnen und –empfängern nicht oder steht still, falls sie begonnen hat.
 
-8a. Kapitel: Asylverfahren im Rahmen von Testphasen280
-Art. 112b281
+8a. Kapitel: Asylverfahren im Rahmen von Testphasen288
+Art. 112b289
 
-…282
+…290
 
 1 Der Bundesrat kann Testphasen zur Beurteilung neuer Verfahrensabläufe vorse-
 
@@ -3881,18 +3989,25 @@ hen, wenn diese aufgrund von aufwendigen, organisatorischen und technischen
 Massnahmen eine Testphase vor dem Erlass einer Gesetzesänderung erfordern.
 2 Der Bundesrat regelt die Einzelheiten der Testphasen in einer Verordnung. Dabei
 
-kann er bei der Ausgestaltung des erstinstanzlichen Asylverfahrens und des Wegweisungsverfahrens und damit zusammenhängenden Finanzierungsfragen von diesem Gesetz und dem AuG283 abweichen.
-277
-278
-279
-280
-281
+kann er bei der Ausgestaltung des erstinstanzlichen Asylverfahrens und des Wegweisungsverfahrens und damit zusammenhängenden Finanzierungsfragen von diesem Gesetz und dem AuG291 abweichen.
+3 Er kann für Testphasen die Beschwerdefrist von 30 Tagen gemäss Artikel 108
+Absatz 1 auf zehn Tage verkürzen, wenn der wirksame Rechtsschutz der betroffenen
+Asylsuchenden durch geeignete Massnahmen gewährleistet ist.
+4 Die
 
-282
-283
+Verordnung listet alle Gesetzesbestimmungen auf, von denen abgewichen
 
-Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
-(AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+wird.
+5 Die Dauer der Testphasen beträgt höchstens zwei Jahre.
+
+286
+287
+288
+289
+
+290
+291
+
 Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
@@ -3906,55 +4021,51 @@ Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 201
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 SR 142.20
 
-57
+59
 
 142.31
 
 Migration
 
-3 Er kann für Testphasen die Beschwerdefrist von 30 Tagen gemäss Artikel 108
-Absatz 1 auf zehn Tage verkürzen, wenn der wirksame Rechtsschutz der betroffenen
-Asylsuchenden durch geeignete Massnahmen gewährleistet ist.
-4 Die
-
-Verordnung listet alle Gesetzesbestimmungen auf, von denen abgewichen
-
-wird.
-5 Die Dauer der Testphasen beträgt höchstens zwei Jahre.
-
-9. Kapitel: Internationale Zusammenarbeit284
+9. Kapitel: Internationale Zusammenarbeit292
 Art. 113
 
-…285
+…293
 
 Der Bund beteiligt sich an der Harmonisierung der europäischen Flüchtlingspolitik
 auf internationaler Ebene sowie an der Lösung von Flüchtlingsproblemen im Ausland. Er unterstützt die Tätigkeit internationaler Hilfswerke. Er arbeitet namentlich
 mit dem Hochkommissariat der Vereinten Nationen für die Flüchtlinge zusammen.
-Art. 114286
+Art. 114294
 
-10. Kapitel: Strafbestimmungen287
-1. Abschnitt: Strafbestimmungen zum 5. Kapitel 2. Abschnitt288
+10. Kapitel: Strafbestimmungen295
+1. Abschnitt: Strafbestimmungen zum 5. Kapitel 2. Abschnitt296
 Art. 115
 
 Vergehen
 
 Mit Geldstrafe bis zu 180 Tagessätzen wird bestraft, sofern nicht ein mit einer höheren Strafe bedrohtes Verbrechen oder Vergehen des Strafgesetzbuches vorliegt,
-wer:289
+wer:297
 a.
-
-284
-285
-286
-287
-
-288
-
-289
-
-58
 
 durch unwahre oder unvollständige Angaben oder in anderer Weise aufgrund
 dieses Gesetzes für sich oder einen anderen einen geldwerten Vorteil erwirkt, der ihm nicht zukommt;
+
+b.298 sich durch unwahre oder unvollständige Angaben oder in anderer Weise der
+Pflicht zur Leistung der Sonderabgabe nach Artikel 86 ganz oder teilweise
+entzieht;
+
+292
+293
+294
+295
+
+296
+
+297
+298
+
+60
+
 Fassung gemäss Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Aufgehoben durch Ziff. I des BG vom 14. Dez. 2012, mit Wirkung seit 1. Febr. 2014
@@ -3971,16 +4082,15 @@ Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447
 5405 Art. 1 Bst. a; BBl 2004 5965).
 Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez.
 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
+(AS 2006 4745, 2007 5573; BBl 2002 6845).
 
 142.31
 
 Asylgesetz
 
-b.290 sich durch unwahre oder unvollständige Angaben oder in anderer Weise der
-Pflicht zur Leistung der Sonderabgabe nach Artikel 86 ganz oder teilweise
-entzieht;
-c.291 als Arbeitgeber einer Arbeitnehmerin oder einem Arbeitnehmer Sonderabgaben vom Lohn abzieht und sie nicht für den vorgesehenen Zweck verwendet;
-d.292 in der Absicht, sich zu bereichern, zu einer Straftat im Sinne von Artikel 116
+c.299 als Arbeitgeber einer Arbeitnehmerin oder einem Arbeitnehmer Sonderabgaben vom Lohn abzieht und sie nicht für den vorgesehenen Zweck verwendet;
+d.300 in der Absicht, sich zu bereichern, zu einer Straftat im Sinne von Artikel 116
 Buchstabe c Hilfe geleistet hat, insbesondere durch Planung oder Organisation.
 Art. 116
 
@@ -3997,10 +4107,10 @@ b.
 sich einer von der zuständigen Stelle angeordneten Kontrolle widersetzt oder
 diese in anderer Weise verunmöglicht;
 
-c.293 als asylsuchende Person einzig mit der Absicht, subjektive Nachfluchtgründe im Sinne von Artikel 54 zu schaffen, öffentliche politische Tätigkeiten in der Schweiz entfaltet;
-d.294 zu einer Straftat im Sinne von Buchstabe c Hilfe geleistet hat, insbesondere
+c.301 als asylsuchende Person einzig mit der Absicht, subjektive Nachfluchtgründe im Sinne von Artikel 54 zu schaffen, öffentliche politische Tätigkeiten in der Schweiz entfaltet;
+d.302 zu einer Straftat im Sinne von Buchstabe c Hilfe geleistet hat, insbesondere
 durch Planung und Organisation.
-Art. 116a295
+Art. 116a303
 
 Ordnungsbusse
 
@@ -4011,16 +4121,21 @@ Im Wiederholungsfall innert zwei Jahren kann eine Ordnungsbusse bis zu
 5000 Franken ausgesprochen werden.
 2 Zuständig für die Aussprechung einer Ordnungsbusse ist das SEM.
 
-290
-291
+Art. 117
 
-292
-293
-294
-295
+Vergehen und Übertretungen im Geschäftsbetrieb
 
-Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
-(AS 2006 4745, 2007 5573; BBl 2002 6845).
+Wird das Vergehen oder die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Personengesellschaft oder einer Einzelfirma oder im Betrieb einer öffentlich-rechtlichen Körperschaft oder Anstalt begangen, so gelten die Artikel 6 und 7
+des Verwaltungsstrafrechtsgesetzes vom 22. März 1974304.
+
+299
+
+300
+301
+302
+303
+304
+
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 Fassung gemäss Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
@@ -4032,20 +4147,15 @@ Eingefügt durch Ziff. I des BG vom 14. Dez. 2012, in Kraft seit 1. Febr. 2014
 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
 Eingefügt durch Ziff. I des BG vom 16. Dez. 2005, in Kraft seit 1. Jan. 2008
 (AS 2006 4745, 2007 5573; BBl 2002 6845).
+SR 313.0
 
-59
+61
 
 142.31
-Art. 117
 
 Migration
 
-Vergehen und Übertretungen im Geschäftsbetrieb
-
-Wird das Vergehen oder die Übertretung im Geschäftsbetrieb einer juristischen Person, einer Personengesellschaft oder einer Einzelfirma oder im Betrieb einer öffentlich-rechtlichen Körperschaft oder Anstalt begangen, so gelten die Artikel 6 und 7
-des Verwaltungsstrafrechtsgesetzes vom 22. März 1974296.
-
-2. Abschnitt:297 Strafbestimmungen zum 7. Kapitel 2. Abschnitt
+2. Abschnitt:305 Strafbestimmungen zum 7. Kapitel 2. Abschnitt
 Art. 117a
 
 Zweckwidriges Bearbeiten von Personendaten
@@ -4055,10 +4165,10 @@ zur Feststellung, welcher Staat für die Prüfung des von einem Drittstaatsangeh
 in einem Staat des Geltungsbereichs der Dublin-Assoziierungsabkommen gestellten
 Asylgesuchs zuständig ist, wird mit Busse bestraft.
 
-3. Abschnitt: Strafverfolgung298
+3. Abschnitt: Strafverfolgung306
 Art. 118
 
-…299
+…307
 
 Die Strafverfolgung ist Sache der Kantone.
 
@@ -4068,43 +4178,51 @@ Art. 119
 Vollzug
 
 Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die Ausführungsbestimmungen.
-
-296
-297
-
-SR 313.0
-Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
-die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447
-5405 Art. 1 Bst. a; BBl 2004 5965).
-298 Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
-die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447
-5405 Art. 1 Bst. a; BBl 2004 5965).
-299 Aufgehoben durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
-die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
-Assoziierung an Schengen und an Dublin, mit Wirkung seit 12. Dez. 2008 (AS 2008 447
-5405 Art. 1 Bst. a; BBl 2004 5965).
-
-60
-
-142.31
-
-Asylgesetz
-
 Art. 120
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
+
+305
+
+306
+
+307
+
+308
+309
+
+62
+
 a.
 
-das Asylgesetz vom 5. Oktober 1979300;
+das Asylgesetz vom 5. Oktober 1979308;
 
 b.
 
-der Bundesbeschluss vom 16. Dezember 1994301 über Sparmassnahmen im
+der Bundesbeschluss vom 16. Dezember 1994309 über Sparmassnahmen im
 Asyl- und Ausländerbereich.
+
+Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
+die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
+Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447
+5405 Art. 1 Bst. a; BBl 2004 5965).
+Eingefügt durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
+die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
+Assoziierung an Schengen und an Dublin, in Kraft seit 12. Dez. 2008 (AS 2008 447
+5405 Art. 1 Bst. a; BBl 2004 5965).
+Aufgehoben durch Art. 3 Ziff. 2 des BB vom 17. Dez. 2004 über die Genehmigung und
+die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die
+Assoziierung an Schengen und an Dublin, mit Wirkung seit 12. Dez. 2008 (AS 2008 447
+5405 Art. 1 Bst. a; BBl 2004 5965).
+[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 Ziff. I 8.1 2876,
+1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582]
+[AS 1994 2876]
+
+142.31
+
+Asylgesetz
 
 Art. 121
 
@@ -4122,7 +4240,7 @@ Inkrafttretens dieses Gesetzes bei ihnen hängigen Beschwerden. Vorbehalten blei
 Absatz 2.
 4 Mit Inkrafttreten dieses Gesetzes werden auf die nach dem bisherigen Artikel 14a
 
-Absatz 5 des ANAG302 gruppenweise vorläufig aufgenommenen Ausländerinnen
+Absatz 5 des ANAG310 gruppenweise vorläufig aufgenommenen Ausländerinnen
 und Ausländer die Bestimmungen des 4. Kapitels angewendet. Die Anwesenheitsdauer als gruppenweise vorläufig aufgenommene Person wird auf die Fristen nach
 Artikel 74 Absätze 2 und 3 angerechnet.
 5 Für die Ausrichtung von Fürsorgeleistungen an Flüchtlinge mit Aufenthaltsbewil-
@@ -4130,7 +4248,7 @@ Artikel 74 Absätze 2 und 3 angerechnet.
 ligung gilt bis zwei Jahre nach Inkrafttreten dieses Gesetzes das bisherige Recht.
 Art. 122
 
-Verhältnis zum Bundesbeschluss vom 26. Juni 1998303
+Verhältnis zum Bundesbeschluss vom 26. Juni 1998311
 über dringliche Massnahmen im Asyl- und Ausländerbereich
 
 Wird gegen den Bundesbeschluss vom 26. Juni 1998 über dringliche Massnahmen
@@ -4141,27 +4259,6 @@ a.
 
 Artikel 8 Absatz 4 (Mitwirkungspflicht bei der Beschaffung von gültigen
 Reisepapieren),
-
-300
-
-[AS 1980 1718, 1986 2062, 1987 1674, 1990 938 1587 Art. 3, 1994 1634 Ziff. I 8.1 2876,
-1995 146 Ziff. II 1126 Ziff. II 1 4356, 1997 2372 2394, 1998 1582]
-301 [AS 1994 2876]
-302 [BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
-Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1
-701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655
-Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197
-Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1.
-AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005 über die
-Ausländerinnen und Ausländer (SR 142.20).
-303 AS 1998 1582 Ziff. III. Aufgrund der Annahme dieses BB in der Volksabstimmung vom
-13. Juni 1999 ist dieser Art. gegenstandslos.
-
-61
-
-142.31
-
-Migration
 
 b.
 
@@ -4174,14 +4271,32 @@ Artikel 33 (Nichteintreten bei missbräuchlicher Nachreichung eines Gesuchs),
 d.
 
 Artikel 32 Absatz 2 Buchstabe b (Nichteintreten bei Identitätstäuschung); in
-diesem Fall wird der Inhalt von Artikel 16 Absatz 1 Buchstabe b in der Fassung gemäss Ziffer I des Bundesbeschlusses vom 22. Juni 1990304 über das
+diesem Fall wird der Inhalt von Artikel 16 Absatz 1 Buchstabe b in der Fassung gemäss Ziffer I des Bundesbeschlusses vom 22. Juni 1990312 über das
 Asylverfahren anstelle der gestrichenen Bestimmung von Artikel 32 Absatz 2 Buchstabe b eingefügt; und
 
+310
+
+[BS 1 121; AS 1949 221, 1987 1665, 1988 332, 1990 1587 Art. 3 Abs. 2, 1991 362
+Ziff. II 11 1034 Ziff. III, 1995 146, 1999 1111, 2000 1891 Ziff. IV 2, 2002 685 Ziff. I 1
+701 Ziff. I 1 3988 Anhang Ziff. 3, 2003 4557 Anhang Ziff. II 2, 2004 1633 Ziff. I 1 4655
+Ziff. I 1, 2005 5685 Anhang Ziff. 2, 2006 979 Art. 2 Ziff. 1 1931 Art. 18 Ziff. 1 2197
+Anhang Ziff. 3 3459 Anhang Ziff. 1 4745 Anhang Ziff. 1, 2007 359 Anhang Ziff. 1.
+AS 2007 5437 Anhang Ziff. I]. Siehe heute: das BG vom 16. Dez. 2005 über die
+Ausländerinnen und Ausländer (SR 142.20).
+311 AS 1998 1582 Ziff. III. Aufgrund der Annahme dieses BB in der Volksabstimmung vom
+13. Juni 1999 ist dieser Art. gegenstandslos.
+312 AS 1990 938
+
+63
+
+142.31
 e.
+
+Migration
 
 Artikel 45 Absatz 2 (Sofortiger Vollzug bei Nichteintretensentscheiden); in
 diesem Fall wird der Inhalt von Artikel 17a Absatz 2 in der Fassung gemäss
-Ziffer II des Bundesgesetzes vom 18. März 1994305 über Zwangsmassnahmen im Ausländerrecht anstelle der gestrichenen Bestimmung von Artikel 45 Absatz 2 unter Anpassung der Artikelverweise eingefügt.
+Ziffer II des Bundesgesetzes vom 18. März 1994313 über Zwangsmassnahmen im Ausländerrecht anstelle der gestrichenen Bestimmung von Artikel 45 Absatz 2 unter Anpassung der Artikelverweise eingefügt.
 
 Art. 123
 
@@ -4190,30 +4305,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 1999306
+Datum des Inkrafttretens: 1. Oktober 1999314
 
-304
-305
-306
-
-62
-
-AS 1990 938
-AS 1995 146 151
-BRB vom 11. Aug. 1999
-
-Asylgesetz
-
-142.31
-
-Schlussbestimmungen zur Änderung vom 19. Dezember 2003307
+Schlussbestimmungen zur Änderung vom 19. Dezember 2003315
 1 Für Asylgesuche, die vor dem Inkrafttreten dieser Gesetzesänderung eingereicht
 
 werden, gilt für die Behandlungsfrist das bisherige Recht nach Artikel 37.
 2 Für erstinstanzliche Nichteintretensentscheide nach den Artikeln 32–34, die vor
 
 Inkrafttreten dieser Gesetzesänderung erlassen werden, gilt für die Beschwerdefrist
-Artikel 50 des Verwaltungsverfahrensgesetzes308.
+Artikel 50 des Verwaltungsverfahrensgesetzes316.
 3 Für Beschwerden gegen Nichteintretensentscheide nach den Artikeln 32–34, die
 
 vor Inkrafttreten dieser Gesetzesänderung eingereicht werden, gilt für die Behandlungsfrist das bisherige Recht nach Artikel 109.
@@ -4222,13 +4323,33 @@ den Artikeln 32–34, die vor Inkrafttreten dieses Gesetzes rechtskräftig wurde
 Kantone erhalten jedoch bis längstens neun Monate nach Inkrafttreten dieser Gesetzesänderung eine Unterstützung nach Artikel 88 Absatz 1, wenn das Bundesamt für
 Flüchtlinge bis zum Inkrafttreten dieser Gesetzesänderung die Kantone beim Vollzug der Wegweisung unterstützt hat.
 
-Übergangsbestimmungen zur Änderung vom 16. Dezember 2005309
+Übergangsbestimmungen zur Änderung vom 16. Dezember 2005317
 1 Für die im Zeitpunkt des Inkrafttretens dieser Gesetzesänderung hängigen Verfah-
 
 ren gilt neues Recht.
+
+313
+314
+315
+316
+317
+
+64
+
+AS 1995 146 151
+BRB vom 11. Aug. 1999
+AS 2004 1633; BBl 2003 5615
+SR 172.021
+AS 2006 4745, 2007 5573; BBl 2002 6845. Abs. 1 in Kraft seit 1. Jan. 2007 und Abs. 2–4
+in Kraft seit 1. Jan. 2008.
+
+Asylgesetz
+
+142.31
+
 2 Entsteht vor Inkrafttreten dieser Gesetzesänderung ein Schlussabrechnungsgrund
 
-nach Artikel 87 in der Fassung vom 26. Juni 1998310, so erfolgen die Abrechnung
+nach Artikel 87 in der Fassung vom 26. Juni 1998318, so erfolgen die Abrechnung
 und die Saldierung des Kontos nach bisherigem Recht.
 3 Der Bundesrat regelt das Abrechnungsverfahren; er legt fest, in welchem Umfang
 
@@ -4241,28 +4362,12 @@ scheid vor Inkrafttreten dieser Gesetzesänderung rechtskräftig geworden ist, e
 einmalige Pauschale von 15 000 Franken, sofern diese Personen die Schweiz noch
 nicht verlassen haben.
 
-307
-308
-309
-
-AS 2004 1633; BBl 2003 5615
-SR 172.021
-AS 2006 4745, 2007 5573; BBl 2002 6845. Abs. 1 in Kraft seit 1. Jan. 2007 und Abs. 2–4
-in Kraft seit 1. Jan. 2008.
-310 AS 1999 2262
-
-63
-
-142.31
-
-Migration
-
-Übergangsbestimmung zur Änderung vom 28. September 2012311
+Übergangsbestimmung zur Änderung vom 28. September 2012319
 Für Asylgesuche, die im Ausland vor dem Inkrafttreten der Änderung vom
 28. September 2012 dieses Gesetzes gestellt worden sind, gelten die Artikel 12, 19,
 20, 41 Absatz 2, 52 und 68 in der bisherigen Fassung.
 
-Übergangsbestimmungen zur Änderung vom 14. Dezember 2012312
+Übergangsbestimmungen zur Änderung vom 14. Dezember 2012320
 1 Für die im Zeitpunkt des Inkrafttretens der Änderung vom 14. Dezember 2012
 
 dieses Gesetzes hängigen Verfahren gilt mit Ausnahme der Absätze 2–4 das neue
@@ -4280,54 +4385,63 @@ Inkrafttreten der Änderung vom 14. Dezember 2012 dieses Gesetzes, die Unterkün
 bisherigen Rechts. Artikel 26bis ist nicht auf die im Zeitpunkt des Inkrafttretens der
 Änderung vom 14. Dezember 2012 hängigen Asylverfahren anwendbar. Artikel 110a ist nicht auf die im Zeitpunkt des Inkrafttretens der Änderung vom
 14. Dezember 2012 hängigen Beschwerdeverfahren anwendbar.
+
+318
+319
+320
+
+AS 1999 2262
+AS 2012 5359; BBl 2010 4455, 2011 7325
+AS 2013 4375 5357; BBl 2010 4455, 2011 7325
+
+65
+
+142.31
+
+Migration
+
 5 Der Asylwiderruf oder die Aberkennung der Flüchtlingseigenschaft erstreckt sich
 nicht auf Personen, die nach Artikel 51 des bisherigen Rechts als Flüchtlinge anerkannt wurden.
 
-311
-312
-
-64
-
-AS 2012 5359; BBl 2010 4455, 2011 7325
-AS 2013 4375 5357; BBl 2010 4455, 2011 7325
+66
 
 Asylgesetz
 
 142.31
-Anhang 1313
+Anhang 1321
 (Art. 21 Abs. 3)
 
 Dublin-Assoziierungsabkommen
 Die Dublin-Assoziierungsabkommen umfassen:
 
-313
+321
 
-314
-315
-316
-317
+322
+323
+324
+325
 
 a.
 
-Abkommen vom 26. Oktober 2004314 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Abkommen vom 26. Oktober 2004322 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
 Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
 einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Übereinkommen vom 17. Dezember 2004315 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 2004323 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
 c.
 
-Protokoll vom 28. Februar 2008316 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
+Protokoll vom 28. Februar 2008324 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
 
 d.
 
-Protokoll vom 28. Februar 2008317 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Protokoll vom 28. Februar 2008325 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
 Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
 Schweiz gestellten Asylantrags.
 
@@ -4339,22 +4453,22 @@ SR 0.362.32
 SR 0.142.393.141
 SR 0.142.395.141
 
-65
+67
 
 142.31
 
 Migration
 
-Anhang 2318
+Anhang 2326
 
 Änderung bisherigen Rechts
 
-…319
+…327
 
-318
-319
+326
+327
 
-66
+68
 
 Ursprünglich Anhang.
 Die Änderungen können unter AS 1999 2262 konsultiert werden.
