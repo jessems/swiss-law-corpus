@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2015-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150710/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150710-fr-pdf-a.pdf"
+version: "2015-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150722/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150722-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 10 juillet 2015)
+du 16 mai 2007 (Etat le 22 juillet 2015)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -269,7 +269,8 @@ du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du 6 août 2013
 565), du 17 fév. 2015 (RO 2015 633), du 26 fév. 2015 (RO 2015 725), du 13 mars 2015
 (RO 2015 931), du 13 avr. 2015 (RO 2015 1107), du 15 avr. 2015 (RO 2015 1141),
 du 22 avr. 2015 (RO 2015 1211), du 27 mai 2015 (RO 2015 1665), du 18 juin 2015
-(RO 2015 2069) et du 8 juil. 2015, en vigueur depuis le 10 juil. 2015 (RO 2015 2405).
+(RO 2015 2069), du 8 juil. 2015 (RO 2015 2405) et du 21 juil. 2015, en vigueur depuis le
+22 juil. 2015 (RO 2015 2495).
 
 916.443.106
 
@@ -338,7 +339,7 @@ Communauté et transiter par celle-ci ainsi que les règles en
 matière de certification vétérinaire, JO L 226 du 23.8.2008,
 p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/908, JO L 148 du 13.6.2015, p. 11.
+2015/1153, JO L 187 du 15.7.2015, p. 10.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -866,7 +867,7 @@ Communauté et transiter par celle-ci ainsi que les règles en
 matière de certification vétérinaire, JO L 226 du 23.8.2008,
 p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-2015/908, JO L 148 du 13.6.2015, p. 11.
+2015/1153, JO L 187 du 15.7.2015, p. 10.
 
 8. embryons d’animaux de
 l’espèce bovine
