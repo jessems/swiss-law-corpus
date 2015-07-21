@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2015-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150710/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150710-de-pdf-a.pdf"
+version: "2015-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150722/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150722-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 10. Juli 2015)
+vom 16. Mai 2007 (Stand am 22. Juli 2015)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -254,8 +254,8 @@ vom 24. Sept. 2014 (AS 2014 3139), vom 7. Okt. 2014 (AS 2014 3191), vom 4. Dez.
 Febr. 2015 (AS 2015 565), vom 17. Febr. 2015 (AS 2015 633), vom 26. Febr. 2015 (AS
 2015 725), vom 13. März 2015 (AS 2015 931), vom 13. April 2015 (AS 2015 1107), vom
 15. April 2015 (AS 2015 1141), vom 22. April 2015 (AS 2015 1211), vom 27. Mai 2015
-(AS 2015 1665), vom 18. Juni 2015 (AS 2015 2069) und vom 8. Juli 2015, in Kraft seit
-10. Juli 2015 (AS 2015 2405).
+(AS 2015 1665), vom 18. Juni 2015 (AS 2015 2069), vom 8. Juli 2015 (AS 2015 2405)
+und vom 21. Juli 2015, in Kraft seit 22. Juli 2015 (AS 2015 2495).
 
 916.443.106
 
@@ -321,7 +321,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/908, ABl. L 148 vom 13.6.2015, S. 11.
+2015/1153, ABl. L 187 vom 15.7.2015, S. 10.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -807,9 +807,11 @@ ABl. L 167 vom 4.6.2014, S. 52.
 7. Geflügel; Eintagsküken;
 Bruteier; spezifiziert
 pathogenfreie Eier; Fleisch,
-Hackfleisch und Separatorenfleisch von Geflügel,
-einschliesslich Laufvögeln
-und Wildgeflügel; Eier und
+Hackfleisch und
+Separatorenfleisch von
+Geflügel, einschliesslich
+Laufvögeln und
+Wildgeflügel; Eier und
 Eiprodukte
 
 Verordnung (EG) Nr. 798/2008 der Kommission vom
@@ -820,7 +822,7 @@ und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-2015/908, ABl. L 148 vom 13.6.2015, S. 11.
+2015/1153, ABl. L 187 vom 15.7.2015, S. 10.
 
 8. Rinderembryonen
 
@@ -1393,15 +1395,17 @@ Nr. 142/2011.
 
 4.3.2011
 
-gültig bis
-
 3. Bescheinigung 8 für die Einfuhr oder Durchfuhr von tierischen
-4.3.2011
 Nebenprodukten zur Verwendung ausserhalb der Futtermittelkette oder für Handelsmuster nach Anhang XV der Verordnung
 (EU) Nr. 142/2011.
-4. Bescheinigung 10(B) für die Einfuhr oder Durchfuhr von nicht
+
 4.3.2011
+
+4. Bescheinigung 10(B) für die Einfuhr oder Durchfuhr von nicht
 zum menschlichen Verzehr bestimmten ausgeschmolzenen Fetten, für bestimmte Verwendungszwecke ausserhalb der Futtermittelkette nach Anhang XV der Verordnung (EU) Nr. 142/2011.
+
+4.3.2011
+
 5. Bescheinigung 14(A) für die Einfuhr oder Durchfuhr von nicht
 zum menschlichen Verzehr bestimmten Fettderivaten zur Verwendung ausserhalb der Futtermittelkette nach Anhang XV der
 Verordnung (EU) Nr. 142/2011.
@@ -1417,6 +1421,8 @@ nach Anhang XV der Verordnung (EU) Nr. 142/2011.
 22
 
 23
+
+gültig bis
 
 Eingefügt gemäss Ziff. II der V des EDI vom 27. Aug. 2008 (AS 2008 4443).
 Fassung gemäss Ziff. I Abs. 2 der V des BLV vom 22. April 2013 (AS 2013 1263).
@@ -1439,21 +1445,23 @@ Fundstelle
 
 gültig ab
 
+gültig bis
+
 7. Mustererklärung 16 zur Erklärung des Einführers oder der
-4.3.2011
 Einführerin von Knochen und Knochenprodukten (ausgenommen Knochenmehl), Hörnern und Hornprodukten (ausgenommen
 Hornmehl) sowie Hufen und Hufprodukten (ausgenommen
 Hufmehl), die nicht zur Verwendung als Futtermittel-Ausgangserzeugnisse, organische Düngemittel oder Bodenverbesserungsmittel bestimmt sind, nach Anhang XV der Verordnung (EU) Nr.
 142/2011.
+
+4.3.2011
+
 8. Bescheinigung 18 für die Einfuhr oder Durchfuhr von Hörnern
 und Hornprodukten (ausser Hornmehl) sowie Hufen und Hufprodukten (ausser Hufmehl), die zur Herstellung von organischen Düngemitteln oder Bodenverbesserungsmitteln bestimmt
 sind, nach Anhang XV der Verordnung (EU) Nr. 142/2011.
 
-22
-
 4.3.2011
 
-gültig bis
+22
 
 916.443.106
 
