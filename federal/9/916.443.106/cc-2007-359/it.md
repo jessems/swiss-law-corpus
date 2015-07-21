@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2015-07-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150710/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150710-it-pdf-a.pdf"
+version: "2015-07-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20150722/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20150722-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 10 luglio 2015)
+del 16 maggio 2007 (Stato 22 luglio 2015)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -263,7 +263,8 @@ feb. 2015 (RU 2015 561), del 10 feb. 2015, (RU 2015 565), del 17 feb. 2015 (RU 2
 633), del 26 feb. 2015 (RU 2015 725), del 13 mar. 2015 (RU 2015 931), del 13 apr. 2015
 (RU 2015 1107), del 15 apr. 2015 (RU 2015 1141), del 22 apr. 2015 (RU 2015 1211), del
 27 mag. 2015 (RU 2015 1665), del 18 giu. 2015 (RU 2015 2069) e dell’8 lug. 2015, in
-vigore dal 10 lug. 2015 (RU 2015 2405).
+vigore dal 10 lug. 2015 (RU 2015 2405) e del 21 lug. 2015, in vigore dal 22 lug. 2015
+(RU 2015 2495).
 
 916.443.106
 
@@ -327,7 +328,7 @@ territori, zone o compartimenti da cui sono consentiti le importazioni e il tran
 di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/908, GU L 148 del 13.6.2015, pag. 11.
+2015/1153, GU L 187 del 15.7.2015, pag. 10.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -830,7 +831,7 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato da ultimo dal regolamento di esecuzione (UE)
-2015/908, GU L 148 del 13.6.2015, pag. 11.
+2015/1153, GU L 187 del 15.7.2015, pag. 10.
 
 8. embrioni di bovini
 
