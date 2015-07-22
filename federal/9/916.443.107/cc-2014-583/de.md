@@ -4,8 +4,8 @@ sr: "916.443.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/583"
 title: "Verordnung des BLV vom 21. Oktober 2014 über Massnahmen zur Verhinderung der Einschleppung der Afrikanischen Schweinepest aus bestimmten Mitgliedstaaten der Europäischen Union"
 lang: "de"
-version: "2015-06-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150602/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150602-de-pdf-a.pdf"
+version: "2015-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/583/20150723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2014-583-20150723-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des BLV
 über Massnahmen zur Verhinderung der Einschleppung
 der Afrikanischen Schweinepest aus bestimmten
 Mitgliedstaaten der Europäischen Union
-vom 21. Oktober 2014 (Stand am 2. Juni 2015)
+vom 21. Oktober 2014 (Stand am 23. Juli 2015)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 gestützt auf Artikel 24 Absatz 3 Buchstabe a des Tierseuchengesetzes vom
@@ -193,15 +193,31 @@ Die folgenden Gebiete in Estland:
 
 –
 
-Põlvamaa maakond;
-
-–
-
 Jõgeva maakond;
 
 –
 
+Põlvamaa maakond;
+
+–
+
 Alatskivi vald;
+
+–
+
+Albu vald;
+
+–
+
+Ambla vald;
+
+–
+
+Anija vald;
+
+–
+
+Are vald;
 
 –
 
@@ -213,7 +229,27 @@ Haaslava vald;
 
 –
 
+Halinga vald;
+
+–
+
 Imavere vald;
+
+–
+
+Järva-Jaani vald;
+
+–
+
+Järvakandi vald;
+
+–
+
+Juuru vald;
+
+–
+
+Kaiu vald;
 
 –
 
@@ -221,7 +257,41 @@ Kambja vald;
 
 –
 
+Kareda vald;
+
+–
+
+Kehtna vald;
+
+–
+
+Koeru vald;
+
+–
+
+Kohila vald;
+
+–
+
+Koigi vald;
+
+–
+
 Kõpu vald;
+
+–
+
+Kose vald;
+
+–
+
+Kõue vald;
+
+Fassung gemäss Ziff. I der V des BLV vom 21. Juli 2015, in Kraft seit 23. Juli 2015
+(AS 2015 2543).
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -245,6 +315,10 @@ Mäksa vald;
 
 –
 
+Märjamaa vald;
+
+–
+
 Meeksi vald;
 
 –
@@ -254,6 +328,10 @@ Meremäe vald;
 –
 
 Nõo vald;
+
+–
+
+Paide vald;
 
 –
 
@@ -273,7 +351,23 @@ Rägavere vald;
 
 –
 
+Raikküla vald;
+
+–
+
+Rapla vald;
+
+–
+
+Roosna-Alliku vald;
+
+–
+
 Saarde vald;
+
+–
+
+Sauga vald;
 
 –
 
@@ -287,12 +381,6 @@ Surju vald;
 
 Tahkuranna vald;
 
-Fassung gemäss Ziff. I der V des BLV vom 29. Mai 2015, in Kraft seit 2. Juni 2015
-(AS 2015 1669).
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
 –
 
 Tähtvere vald;
@@ -303,11 +391,11 @@ Tartu vald;
 
 –
 
-Tori vald;
+Tootsi vald;
 
 –
 
-Türi vald;
+Tori vald;
 
 –
 
@@ -327,12 +415,21 @@ Vastseliina vald;
 
 –
 
+Vigala vald;
+
+–
+
 Vinni vald;
 
 –
 
 Viru-Nigula vald;
 
+916.443.107
+
+5
+
+916.443.107
 –
 
 Võnnu vald;
@@ -347,15 +444,11 @@ Kunda linn;
 
 –
 
+Paide linn;
+
+–
+
 Tartu linn;
-
-–
-
-Vändra linn;
-
-–
-
-Võhma linn;
 
 –
 
@@ -365,12 +458,11 @@ Võru linn.
 
 Lettland
 
-916.443.107
+Landwirtschaftliche Produktion
 
 Die folgenden Gebiete in Lettland:
-–
 
-Aizkraukles novads;
+6
 
 –
 
@@ -378,15 +470,19 @@ im Alūksnes novads die pagasti Ilzenes, Zeltiņu, Kalncempju, Annas, Malienas, 
 
 –
 
+im Apes novads die pagasts Virešu;
+
+–
+
 im Krimuldas novads die pagasts Krimuldas;
 
 –
 
-Amatas novads;
+Aizkraukles novads;
 
 –
 
-im Apes novads die pagasts Virešu;
+Amatas novads;
 
 –
 
@@ -416,12 +512,9 @@ Inčukalna novads;
 
 Jaunjelgavas novads;
 
-5
-
-916.443.107
 –
 
-Jaunbiepalgas novads;
+Jaunpiebalgas novads;
 
 –
 
@@ -467,6 +560,9 @@ Rugāju novads;
 
 Salas novads;
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
 –
 
 Sējas novads;
@@ -501,44 +597,34 @@ Viļakas novads.
 
 1.3
 
-Landwirtschaftliche Produktion
+916.443.107
 
 Litauen
 
 Die folgenden Gebiete in Litauen:
+–
 
-6
+im Jurbarkas rajono savivaldybė die seniūnijos Raudonės, Veliuonos,
+Seredžiaus und Juodaičių;
 
 –
 
-im Kėdainiai rajono savivaldybė die seniūnijos Josvainių, Pernaravos, Krakių, Kėdainių miesto, Dotnuvos, Gudžiūnų und Surviliškio;
+im Pakruojis rajono savivaldybė die seniūnijos Klovainių, Rozalimo und
+Pakruojo;
 
 –
 
-im Panevežys rajono savivaldybė die seniūnijos Krekenavos, Upytės, Velžio, Miežiškių, Karsakiškio, Naujamiesčio, Paįstrio, Panevėžio und Smilgių;
+im Panevežys rajono savivaldybė die seniūnijos Krekenavos, Upytės, Naujamiesčio und Smilgių;
 
 –
 
-im Radviliškis rajono savivaldybė die seniūnijos Skėmių und Sidabravo;
+im Raseiniai rajono savivaldybė die seniūnijos Ariogalos, Ariogalos miestas,
+Betygalos, Pagojukų und Šiluvos;
 
 –
 
-im Kaunas rajono savivaldybė die seniūnijos Akademijos, Alšėnų, Babtų,
-Batniavos, Čekiškės, Ežerėlio, Garliavos, Garliavos apylinkių, Kačerginės,
-Kulautuvos, Linksmakalnio, Raudondvario, Ringaudų, Rokų, Taurakiemio,
-Vilkijos, Vilkijos apylinkių und Zapyškio;
-
-–
-
-im Kaišiadorys rajono savivaldybė die seniūnijos Kruonio, Nemaitonių,
-Žiežmarių, Žiežmarių apylinkės sowie der südlich der Strasse N. A1 gelegene Teil der seniūnija Rumšiškių;
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
-
-–
-
-Panevežys miesto savivaldybė;
+im Šakiai rajono savivaldybė die seniūnijos Plokščių, Kriūkų, Lekėčių,
+Lukšių, Griškabūdžio, Barzdų, Žvirgždaičių, Sintautų, Kudirkos Naumiesčio, Slavikų und Šakių;
 
 –
 
@@ -546,11 +632,11 @@ Pasvalys rajono savivaldybė;
 
 –
 
-Prienai rajono savivaldybė;
+Vilkaviškis rajono savivaldybė;
 
 –
 
-Birštonas savivaldybė;
+Radviliškis rajono savivaldybė;
 
 –
 
@@ -558,15 +644,13 @@ Kalvarija savivaldybė;
 
 –
 
-Kazlu Ruda savivaldybė;
+Kazlų Rūda savivaldybė;
 
 –
 
-Marijampole savivaldybė.
+Marijampolė savivaldybė.
 
 1.4
-
-916.443.107
 
 Polen
 
@@ -574,46 +658,22 @@ Die folgenden Gebiete in Polen:
 In der Woiwodschaft Podlachien (Podlaskie):
 –
 
-powiat M. Suwałki;
-
-–
-
-powiat M. Białystok;
-
-–
-
-im powiat Suwalski die gminy Rutka-Tartak, Szypliszki, Suwałki, Raczki;
-
-–
-
-im powiat sejneński die gminy Krasnopol und Puńsk;
-
-–
-
 im powiat augustowski die gminy Augustów mit der Stadt Augustów, Nowinka, Sztabin und Bargłów Kościelny;
 
-–
+7
 
-powiat moniecki;
-
-–
-
-im powiat sokólski die gminy Suchowola und Korycin;
-
+916.443.107
 –
 
 im powiat białostocki die gminy Choroszcz, Juchnowiec Kościelny, Suraż,
-Turośń Kościelna, Tykocin, Zabłudów, Łapy, Poświętne, Zawady und
-Dobrzyniewo Duże;
+Turośń Kościelna, Tykocin, Łapy, Poświętne, Zawady, Dobrzyniewo Duże
+und ein Teil von Zabłudów (der südwestliche Teil der gmina, abgegrenzt
+durch die durch die Straße Nr. 19 geschaffene und die Straße Nr. 685 verlängerte Linie);
 
 –
 
-powiat bielski;
-
-–
-
-im powiat hajnowski die gminy Narew, Czyże, Hajnówka mit der Stadt
-Hajnówka, Dubicze Cerkiewne, Kleszczele und Czeremcha;
+im powiat hajnowski die gminy Czyże, Hajnówka mit der Stadt Hajnówka,
+Dubicze Cerkiewne, Kleszczele und Czeremcha;
 
 –
 
@@ -621,16 +681,40 @@ im powiat siemiatycki die gminy Grodzisk, Dziadkowice und Milejczyce;
 
 –
 
+im powiat wysokomazowiecki die gminy Kobylin-Borzymy, Kulesze
+Kościelne, Sokoły, Wysokie Mazowieckie mit der Stadt Wysokie Mazowieckie, Nowe Piekuty, Szepietowo, Klukowo und Ciechanowiec;
+
+–
+
+im powiat sejnénski die gminy Krasnopol und Puńsk;
+
+–
+
+im powiat suwalski die gminy Rutka-Tartak, Szypliszki, Suwałki, Raczki;
+
+–
+
 im powiat zambrowski die gmina Rutki;
 
 –
 
-im powiat wysokomazowiecki die gminy Kobylin-Borzymy, Kulesze
-Kościelne, Sokoły, Wysokie Mazowieckie mit der Stadt Wysokie Mazowieckie, Nowe Piekuty, Szepietowo, Klukowo und Ciechanowiec.
+im powiat sokólski die gminy Suchowola und Korycin;
 
-7
+–
 
-916.443.107
+powiat bielski;
+
+–
+
+powiat M. Białystok;
+
+–
+
+powiat M. Suwałki;
+
+–
+
+powiat moniecki.
 
 2
 2.1
@@ -671,7 +755,11 @@ Halliste vald;
 
 –
 
-Karksi vald;
+Karksi vald
+
+–
+
+Käru vald;
 
 –
 
@@ -688,6 +776,9 @@ Kõo vald;
 –
 
 Misso vald;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -735,7 +826,15 @@ Tarvastu vald;
 
 –
 
+Türi vald;
+
+–
+
 Urvaste vald;
+
+–
+
+Vändra vald;
 
 –
 
@@ -747,10 +846,15 @@ Viiratsi vald;
 
 –
 
-Viljandi linn.
+Vändra linn;
 
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+–
+
+Viljandi linn;
+
+–
+
+Võhma linn.
 
 2.2
 
@@ -759,10 +863,6 @@ Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 Lettland
 
 Die folgenden Gebiete in Lettland:
-–
-
-Aknīstes novads;
-
 –
 
 im Alūksnes novads die pagasti Veclaicenes, Jaunlaicenes, Ziemeru, Alsviķu, Mārkalnes, Jaunalūksnes und Pededzes;
@@ -774,6 +874,10 @@ im Apes novads die pagasti Gaujienas, Trapenes und Apes;
 –
 
 im Krimuldas novads die pagasts Lēdurgas;
+
+–
+
+Aknīstes novads;
 
 –
 
@@ -793,16 +897,15 @@ Ilūkstes novads;
 
 –
 
-Jēkabpils republikas pilsēta;
-
-–
-
 Jēkabpils novads;
 
 –
 
 Kocēnu novads;
 
+9
+
+916.443.107
 –
 
 Kokneses novads;
@@ -813,15 +916,15 @@ Krustpils novads;
 
 –
 
+Limbažu novads;
+
+–
+
 Līvānu novads;
 
 –
 
 Lubānas novads;
-
-–
-
-Limbažu novads;
 
 –
 
@@ -849,28 +952,26 @@ Varakļānu novads;
 
 –
 
+Jēkabpils republikas pilsēta;
+
+–
+
 Valmiera republikas pilsēta.
 
 2.3
 
+Landwirtschaftliche Produktion
+
 Litauen
 
 Die folgenden Gebiete in Litauen:
-–
 
-im Anykščia rajono savivaldybė, die seniūnijos Andrioniškis, Anykščiai,
-Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai und Viešintos sowie der südlich der Strasse Nr. 118 gelegene Teil von Svėdasai;
+10
 
 –
 
-im Kėdainiai rajono savivaldybė die seniūnijos Pelėdnagių, Vilainių,
-Truskavos und Šėtos;
-
-9
-
-916.443.107
-
-Landwirtschaftliche Produktion
+im Anykščiai rajono savivaldybė die seniūnijos Andrioniškis, Anykščiai,
+Debeikiai, Kavarskas, Kurkliai, Skiemonys, Traupis, Troškūnai und Viešintos sowie der südlich der Straße Nr. 118 gelegene Teil von Svėdasai;
 
 –
 
@@ -879,22 +980,20 @@ und Subačius;
 
 –
 
-im Panevėžys rajono savivaldybė die seniūnijos Ramygalos, Vadoklių und
-Raguvos;
-
-–
-
-im Kaunas rajono savivaldybė die seniūnijos Domeikavos, Karmėlavos,
-Kauno miesto, Lapių, Neveronių, Samylų, Užliedžių und Vandžiogalos;
-
-–
-
-im Kaišiadorys rajono savivaldybė die seniūnijos Kaišiadorių miesto, Kaišiadorių apylinkės, Palomenės, Paparčių, Pravieniškių, Žąslių und der nördlich
-der Strasse N. A1 gelegene Teil der seniūnija Rumšiškių;
+im Panevėžys rajono savivaldybė die seniūnijos Karsakiškio, Miežiškių,
+Paįstrio, Panevėžio, Ramygalos, Raguvos, Vadoklių und Velžio;
 
 –
 
 Alytus apskritis;
+
+–
+
+Kaunas miesto savivaldybė;
+
+–
+
+Panevėžys miesto savivaldybė;
 
 –
 
@@ -910,11 +1009,30 @@ Jonava rajono savivaldybė;
 
 –
 
-Šalcininkai rajono savivaldybė;
+Kaišiadorys rajono savivaldybė;
+
+–
+
+Kaunas rajono savivaldybė;
+
+–
+
+Kėdainiai rajono savivaldybė;
+
+–
+
+Prienai rajono savivaldybė;
+
+–
+
+Šalčininkai rajono savivaldybė;
 
 –
 
 Širvintos rajono savivaldybė;
+
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
 
 –
 
@@ -922,7 +1040,7 @@ Trakai rajono savivaldybė;
 
 –
 
-Ukmerge rajono savivaldybė;
+Ukmergė rajono savivaldybė;
 
 –
 
@@ -930,16 +1048,31 @@ Vilnius rajono savivaldybė;
 
 –
 
-Elektrenai savivaldybė.
+Birštonas savivaldybė;
+
+–
+
+Elektrėnai savivaldybė.
 
 2.4
+
+916.443.107
 
 Polen
 
 Die folgenden Gebiete in Polen:
 In der Woiwodschaft Podlachien (Podlaskie):
+–
 
-10
+im powiat białostocki die gminy Czarna Białostocka, Supraśl, Wasilków und
+ein Teil von Zabłudów (der nordöstliche Teil der gmina, abgegrenzt durch
+die durch die Straße Nr. 19 geschaffene und die Straße Nr. 685 verlängerte
+Linie);
+
+–
+
+im powiat sokólski die gminy Dąbrowa Białostocka, Janów, Nowy Dwór
+und Sidra;
 
 –
 
@@ -951,30 +1084,16 @@ im powiat augustowski die gminy Lipsk und Płaska;
 
 –
 
-im powiat sokólski die gminy Dąbrowa Białostocka, Janów, Nowy Dwór
-und Sidra.;
-
-–
-
-im powiat białostocki die gminy Czarna Białostocka, Supraśl und Wasilków;
-
-–
-
-im powiat hajnowski die gminy Narewka und Białowieża.
-
-Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
-Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+im powiat hajnowski die gminy Narew, Narewka und Białowieża.
 
 3
 
 3.1
 
-916.443.107
-
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
-Schweinepest infizierte Schweinehaltungsbetriebe und
-durch die mit diesem Virus infizierte Wildschweinpopulation:
-Gebiete mit instabiler epidemiologischer Lage
+Schweinepest infizierte Schweinehaltungsbetriebe und durch
+die mit diesem Virus infizierte Wildschweinpopulation: Gebiete
+mit instabiler epidemiologischer Lage
 Lettland
 
 Die folgenden Gebiete in Lettland:
@@ -1017,7 +1136,9 @@ Ludzas novads;
 –
 
 Naukšēnu novads;
+11
 
+916.443.107
 –
 
 Preiļu novads;
@@ -1064,9 +1185,20 @@ Rēzeknee republikas pilsēta.
 
 3.2
 
+Landwirtschaftliche Produktion
+
 Litauen
 
 Die folgenden Gebiete in Litauen:
+–
+
+im Anykščiai rajono savivaldybė der nördlich der Straße Nr. 118 gelegene
+Teil der seniūnija Svėdasai;
+
+–
+
+im Kupiškis rajono savivaldybė die seniūnijos Šimonys und Skapiškis;
+
 –
 
 Ignalina rajono savivaldybė;
@@ -1082,11 +1214,6 @@ Rokiškis rajono savivaldybė;
 –
 
 Švencionys rajono savivaldybė;
-11
-
-916.443.107
-
-Landwirtschaftliche Produktion
 
 –
 
@@ -1098,16 +1225,7 @@ Zarasai rajono savivaldybė;
 
 –
 
-Visaginas savivaldybė;
-
-–
-
-im Kupiškis rajono savivaldybė die seniūnijos Šimonys und Skapiškis;
-
-–
-
-im Anykščiai rajono savivaldybė der nördlich der Strasse Nr. 118 gelegene
-Teil der seniūnija Svėdasai.
+Visaginas savivaldybė.
 
 3.3
 
@@ -1116,7 +1234,7 @@ Polen
 Die folgenden Gebiete in Polen:
 In der Woiwodschaft Podlachien (Podlaskie):
 
-4
+12
 
 –
 
@@ -1126,12 +1244,25 @@ im powiat białostocki die gminy Gródek und Michałowo;
 
 im powiat sokólski die gminy Krynki, Kuźnica, Sokółka und Szudziałowo.
 
+Massnahmen zur Verhinderung der Einschleppung der Afrikanischen
+Schweinepest aus bestimmten Mitgliedstaaten der EU. V des BLV
+
+4
+
+916.443.107
+
 Risiko hervorgerufen durch mit dem Virus der Afrikanischen
-Schweinepest infizierte Schweinehaltungsbetriebe und
-durch die mit diesem Virus infizierte Wildschweinpopulation:
-Gebiete, in denen die Krankheit endemisch vorkommt
+Schweinepest infizierte Schweinehaltungsbetriebe und durch
+die mit diesem Virus infizierte Wildschweinpopulation: Gebiete,
+in denen die Krankheit endemisch vorkommt
 
 Die folgenden Gebiete in Italien:
 Alle Gebiete Sardiniens.
 
-12
+13
+
+916.443.107
+
+14
+
+Landwirtschaftliche Produktion
