@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 20"
 title: "Loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi)"
 lang: "fr"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/177024/fr"
+version: "2015-07-25"
+source: "https://www.lexfind.ch/tolv/177025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31561"
 format: "pdf"
 ---
@@ -56,8 +56,10 @@ a) le remplacement de locaux à destination de logements par des résidences meu
 b) le remplacement de résidences meublées ou d’hôtels par des locaux commerciaux, lorsque ces résidences ou ces hôtels répondent aux besoins prépondérants de la
 population;
 c) l’aliénation d’appartements loués, en application de l’article 39.
-4 Il n’y a pas de changement d’affectation lorsque des locaux à usage commercial, administratif, artisanal ou industriel ont été temporairement affectés à l’habitation et qu’ils retrouvent
-leur destination commerciale, administrative, artisanale ou industrielle antérieure, pour autant qu’ils n’aient jamais été précédemment affectés au logement.(2)
+4 Il n’y a pas de changement d’affectation au sens de la présente loi lorsque des locaux à usage commercial, administratif, artisanal ou industriel sont affectés à l’habitation. Il n’y a
+également pas de changement d’affectation au sens de la présente loi lorsque ces locaux retrouvent leur destination commerciale, administrative, artisanale ou industrielle antérieure.
+Le loyer ou le prix des locaux convertis en logement ne peut pas être contrôlé au sens de la présente loi. Est réservé l’éventuel contrôle existant déjà au sens d’une autre loi en matière
+d’immeubles subventionnés et se poursuivant aux conditions de celle-ci.(20)
 Art. 4 Compétence
 Le département de l’aménagement, du logement et de l’énergie (18) (ci-après : département) est l’autorité compétente pour l’application de la présente loi.
 
@@ -107,9 +109,9 @@ Pour les loyers situés, avant travaux, au-delà des besoins prépondérants de 
 mois.(13)
 
 Chapitre III Changements d’affectation
-
-Art. 7 Principe
-Nul ne peut, sous réserve de l’octroi d’une dérogation au sens de l’article 8, changer l’affectation de tout ou partie d’un bâtiment au sens de l’article 2, alinéa 1, occupé ou inoccupé.
+Art. 7 (20) Principe
+Sous réserve de l’article 3, alinéa 4, nul ne peut, sauf si une dérogation lui est accordée au sens de l’article 8, changer l’affectation de tout ou partie d’un bâtiment au sens de l’article 2,
+alinéa 1, occupé ou inoccupé.
 Art. 8 Dérogations
 1 Si une dérogation est souhaitable et compatible avec les conditions de vie du quartier, le département peut l’accorder si les circonstances le justifient, notamment :
 – le maintien ou le développement des activités existantes et les conditions d’habitation précaires dans un immeuble, ou
@@ -198,10 +200,10 @@ Les loyers et les prix de vente maximaux ainsi fixés sont soumis au contrôle d
 ans pour les immeubles transformés ou rénovés, durée qui peut être portée à 5 ans en cas de transformation lourde. (2)
 Art. 13 Affectation locative
 Lorsqu’une autorisation est accordée, le département impose, en règle générale, l’affectation locative des logements pendant la durée du contrôle des loyers institué par l’article 12.
+
 Art. 14 Modifications pendant le contrôle
 1 Pendant la période de contrôle, les loyers et les prix de vente fixés par le département ne peuvent être dépassés.
 2 Lorsque l’évolution des critères de fixation de loyers au sens des articles 269 et suivants du code des obligations le justifie, une demande de modification des loyers ou des prix peut
-
 être présentée au département, qui statue en regard des articles précités.
 3 Toute hausse du loyer admise par le département reste soumise aux dispositions du droit fédéral sur le bail à loyer.
 
@@ -301,7 +303,6 @@ Voie de recours
 2 Cette décision est susceptible d'un recours au Conseil d'Etat dans les 10 jours dès sa notification. (11)
 
 Chapitre VII Mesures visant à lutter contre la pénurie d’appartements locatifs
-
 Section 1 Appartements assujettis
 Art. 25 Principe
 1 Pour remédier à la pénurie d’appartements locatifs dont la population a besoin, tout appartement jusqu’alors destiné à la location doit conserver son affectation locative, dans les
@@ -387,12 +388,12 @@ Exception
 logement n’est présumé l’emporter sur l’intérêt public que si les conditions suivantes sont réunies :
 – 60% des locataires en place acceptent formellement cette acquisition; dans ce cas cependant, les locataires restants devront obtenir la garantie de ne pas être contraints
 d’acheter leur appartement ou de partir.(5)
+
 Motifs d’autorisation
 
 4 Le département autorise l’aliénation d’un appartement si celui-ci :
 a) a été dès sa construction soumis au régime de la propriété par étages ou à une forme de propriété analogue;
 b) était, le 30 mars 1985, soumis au régime de la propriété par étages ou à une forme de propriété analogue et qu’il avait déjà été cédé de manière individualisée;
-
 c) n’a jamais été loué;
 d) a fait une fois au moins l’objet d’une autorisation d’aliéner en vertu de la présente loi.
 L’autorisation ne porte que sur un appartement à la fois. Une autorisation de vente en bloc peut toutefois être accordée en cas de mise en vente simultanée, pour des motifs
@@ -475,11 +476,11 @@ Art. 49 Clause abrogatoire
 2 Cette loi demeure cependant applicable aux infractions commises avant son abrogation. Il en est de même des infractions commises en vertu de la loi sur les démolitions,
 transformations et rénovations de maisons d’habitation, du 26 juin 1983, et de la loi restreignant les démolitions et transformations de maisons d’habitation en raison de la pénurie de
 logements, du 17 octobre 1962, conformément à l’article 19 de la loi abrogée.
+
 Art. 50 Entrée en vigueur
 1 La présente loi entre en vigueur dès le lendemain de la publication de l’arrêté de promulgation.
 2 Ses dispositions s’appliquent aux demandes d’autorisation pendantes devant le département au jour de son entrée en vigueur, ainsi qu’à celles qui, à ce même jour, font l’objet de
 procédures pendantes devant la commission de recours ou le Tribunal administratif.
-
 3 Les alinéas 1 et 2 s’appliquent également aux modifications apportées à la présente loi. (2)
 
 RSG
@@ -535,6 +536,7 @@ faveur des locataires et de l’emploi)
 03.09.2012
 15.05.2014
 01.09.2014
+19.09.2014
 
 01.01.2011
 01.01.2011
@@ -542,6 +544,7 @@ faveur des locataires et de l’emploi)
 03.09.2012
 15.05.2014
 01.09.2014
+25.07.2015
 
 Modifications :
 1. n. : (d. : 17/5-7 >> 17/6-8) 17/5
@@ -567,3 +570,4 @@ a. : 9/5b, 9/5c
 17. n.t. : rectification selon 7C/1, B 2 05 (4)
 18. n.t. : rectification selon 7C/1, B 2 05 (4, 17/8, 29)
 19. n.t. : rectification selon 7C/1, B 2 05 (31/1, 35/1, 42/5)
+20. n.t. : 3/4, 7
