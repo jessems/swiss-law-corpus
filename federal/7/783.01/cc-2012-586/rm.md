@@ -4,20 +4,20 @@ sr: "783.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Postverordnung vom 29. August 2012 (VPG)"
 lang: "rm"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20121001/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2012-586-20121001-rm-pdf-a.pdf"
+version: "2015-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20150728/rm/pdf-a/fedlex-data-admin-ch-eli-cc-2012-586-20150728-rm-pdf-a.pdf"
 format: "pdf"
 ---
 
 783.01
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la
 Confederaziun, numnadamain en la correspundenza cun persunas da lingua
-rumantscha. La translaziun d’in relasch federal serva a l’infurmaziun, n’ha dentant
+rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant
 nagina validitad legala.
 
 Ordinaziun da posta
 (OPO)
-dals 29 d’avust 2012 (versiun dal 1. d’october 2012)
+dals 29 d’avust 2012 (versiun dals 28 da fanadur 2015)
 
 Il Cussegl federal svizzer,
 sa basond sin ils artitgels 4 alinea 2, 6 alinea 5, 7 alinea 5, 9 alinea 2, 10, 12 alinea 1,
@@ -26,9 +26,9 @@ alinea 4, 30 alinea 3, 31 alinea 3, 32 alineas 2 e 4, 34 e 36 da la Lescha da po
 17 da december 20101 (LPO),
 decretescha:
 
-1. chapitel:
-Noziuns ed adempliment da l’obligaziun da prestar il provediment da
-basa
+1. chapitel
+Noziuns ed adempliment da l’obligaziun da prestar il
+provediment da basa
 Art. 1
 
 Noziuns
@@ -61,11 +61,11 @@ societad da la gruppa Posta: la PostFinance e las interpresas controlladas
 directamain u indirectamain da la Posta, particularmain societads da
 chapital;
 
-CULF 2012 5009
+AS 2012 5009
 1
-CS 783.0
+SR 783.0
 2
-CS 783.1
+SR 783.1
 
 1
 
@@ -106,8 +106,8 @@ da la gruppa Posta en l’agen num.
 
 autoritads da surveglianza.
 
-2. chapitel: Dretgs ed obligaziuns da las purschidras
-1. part:
+2. chapitel Dretgs ed obligaziuns da las purschidras
+1. part
 Obligaziun d’annunzia per purschidras cun in retgav annual da la
 svieuta d’almain 500 000 francs (obligaziun d’annunzia ordinaria)
 Art. 3
@@ -118,7 +118,7 @@ Obligaziun d’annunzia ordinaria
 
 da la svieuta d’almain 500 000 francs, ston annunziar a la Cumissiun da la posta
 (PostCom) il cumenzament da lur activitads entaifer 2 mais ed inoltrar ad ella las
-indicaziuns e las cumprovas tenor ils artitgels 4 e 5.
+indicaziuns e las cumprovas tenor ils artitgels 4 e 5.3
 2 La PostCom regla ils detagls administrativs.
 
 Art. 4
@@ -128,6 +128,8 @@ Indicaziuns
 1 La purschidra sto inoltrar a la PostCom en furma electronica e sin palpiri las
 
 suandantas indicaziuns:
+
+3
 
 2
 
@@ -143,6 +145,12 @@ c.
 
 descripziun da l’organisaziun;
 
+La correctura dals 28 da fanadur 2015 concerna be il text franzos (AS 2015 2521).
+
+783.01
+
+Posta. O
+
 d.
 
 indicaziuns tar il retgav annual da la svieuta cun servetschs postals en l’agen
@@ -152,11 +160,7 @@ e.
 
 cumprova da la sedia, dal domicil u da l’agentura en Svizra;
 
-Ordinaziun da posta
-
 f.
-
-783.01
 
 cumprova che las cundiziuns da lavur usitadas en la branscha vegnian
 observadas.
@@ -217,7 +221,7 @@ artitgels 8–10.
 
 Posta
 
-2. part:
+2. part
 Obligaziun d’annunzia per purschidras cun in retgav annual da la
 svieuta da main che 500 000 francs (obligaziun d’annunzia
 simplifitgada)
@@ -299,11 +303,14 @@ per la purschidra las obligaziuns per purschidras tenor l’artitgel 3 alinea 1.
 
 4
 
-Ordinaziun da posta
-
 783.01
 
-3. part: Obligaziuns da dar infurmaziuns
+Posta. O
+
+3. part
+
+Obligaziuns da dar infurmaziuns
+
 Art. 11
 
 Publicaziun da las glistas da pretschs e da las cundiziuns da
@@ -348,7 +355,10 @@ infurmaziuns tenor ils artitgels 11–15.
 
 2 L’infurmaziun po vegnir messa a disposiziun en furma electronica u sin palpiri.
 
-4. part: Access als indrizs da chaschas postalas
+4. part
+
+Access als indrizs da chaschas postalas
+
 Art. 17
 
 Dretg d’access ad indrizs da chaschas postalas
@@ -447,9 +457,9 @@ c.
 d’in supplement che la PostCom fixescha uschia ch’el garantescha, ch’ina
 gestiunaria d’in indriz da chaschas postalas che maina ses manaschi en moda
 
-Ordinaziun da posta
-
 783.01
+
+Posta. O
 
 effizienta, na vegnia betg discriminada, sch’ella prenda en consegna ina
 spediziun postala, sco sch’ella avess survegnì la spediziun postala da la
@@ -477,7 +487,10 @@ gestiunaria d’in indriz da chaschas postalas ch’èn gia avant maun cun autra
 purschidras che garanteschan la distribuziun a chasa. Cuntegns ch’èn suttamess al
 secret da fatschenta vegnan exceptads da quai.
 
-5. part: Barat d’unitads da datas
+5. part
+
+Barat d’unitads da datas
+
 Art. 22
 
 Dretg sin in barat d’unitads da datas
@@ -597,11 +610,11 @@ garanteschan la distribuziun a chasa, ch’èn annunziadas e ch’èn participad
 d’unitads da datas.
 8
 
-Ordinaziun da posta
+783.01
+
+Posta. O
 
 Art. 27
-
-783.01
 
 Nundiscriminaziun e prender invista da cunvegnas
 
@@ -620,7 +633,10 @@ il barat d’unitads da datas sin dumonda invista en cunvegnas da la purschidra
 d’unitads da datas ch’èn gia avant maun cun autras purschidras. Cuntegns ch’èn
 suttamess al secret da fatschenta vegnan exceptads da quai.
 
-6. part: Traffic postal en situaziuns extraordinarias
+6. part
+
+Traffic postal en situaziuns extraordinarias
+
 Art. 28
 1 Il
 
@@ -644,8 +660,12 @@ l’autezza da l’indemnisaziun.
 
 3 El po restrenscher u scumandar la furniziun da servetschs postals.
 
-3. chapitel: Provediment da basa cun servetschs postals
-1. part: Obligaziun
+3. chapitel
+1. part
+
+Provediment da basa cun servetschs postals
+Obligaziun
+
 Art. 29
 
 Purschidas
@@ -708,7 +728,7 @@ respediziun.
 
 a.
 
-spedir suenter
+spedir suenter;
 
 b.
 
@@ -756,11 +776,11 @@ la chasa respectiva tutga tar in abitadi che consista d’almain tschintg chasas
 ch’èn occupadas durant l’entir onn e che cumpiglia ina surfatscha da
 maximalmain 1 hectara; u
 
-Ordinaziun da posta
+783.01
+
+Posta. O
 
 b.
-
-783.01
 
 il temp da viadi per purtar la posta tar ina chasa ch’è occupada durant l’entir
 onn d’in abitadi tenor la litera a n’importa tut en tut betg dapli che 2
@@ -913,11 +933,11 @@ che vegnan exclusas da la spediziun.
 
 12
 
-Ordinaziun da posta
-
 783.01
 
-2. part:
+Posta. O
+
+2. part
 Promoziun da la pressa regiunala e locala sco er da la pressa da
 commembranza e da fundaziuns
 Art. 36
@@ -1095,15 +1115,15 @@ ademplidas.
 
 14
 
-Ordinaziun da posta
-
 783.01
 
-6 Dal rest valan las disposiziuns da la Lescha da subvenziuns dals 5 d’october 19903.
+Posta. O
 
-3. part:
-Marcas postalas spezialas cun e senza supplement sin il pretsch da
-vendita
+6 Dal rest valan las disposiziuns da la Lescha da subvenziuns dals 5 d’october 19904.
+
+3. part
+Marcas postalas spezialas cun e senza supplement sin
+il pretsch da vendita
 Art. 38
 
 Princip
@@ -1145,7 +1165,7 @@ Ediziun da marcas postalas spezialas senza supplement
 
 1 La Posta po edir marcas postalas spezialas senza supplement, particularmain:
 
-3
+4
 
 a.
 
@@ -1161,7 +1181,7 @@ caracter social e cultural;
 c.
 
 per undrar persunalitads defunctas da la Svizra e da l’exteriur.
-CS 616.1
+SR 616.1
 
 15
 
@@ -1176,7 +1196,10 @@ definitivamain davart las dumondas.
 
 3 Ils petents na pon betg far valair pretensiuns finanzialas.
 
-4. chapitel: Provediment da basa cun servetschs da pajament
+4. chapitel
+
+Provediment da basa cun servetschs da pajament
+
 Art. 43
 
 Purschidas
@@ -1251,11 +1274,11 @@ l’utilisaziun dals servetschs da pajament vegn excludida.
 
 16
 
-Ordinaziun da posta
-
 783.01
 
-5. chapitel:
+Posta. O
+
+5. chapitel
 Finanziaziun dal provediment da basa cun servetschs postals e cun
 servetschs da pajament
 Art. 46
@@ -1390,9 +1413,9 @@ Ils imports da promoziun tenor l’artitgel 16 alinea7 LPO ston vegnir duvrads
 per reducir il pretsch da spediziun da quellas gasettas e revistas che han il
 dretg d’ina reducziun per la distribuziun.
 
-Ordinaziun da posta
-
 783.01
+
+Posta. O
 
 b.
 
@@ -1430,7 +1453,7 @@ in’eventuala gulivaziun dals custs nets.
 senza las expensas che n’èn betg resultadas en il manaschi e resguardond ils custs
 calculatorics da las amortisaziuns e dal chapital sco er in’eventuala gulivaziun dals
 custs nets. Ils custs da chapital vegnan determinads cun agid da la metoda da
-calcular la media valitada dals custs da chapital (metoda WACC4) sin basa da la
+calcular la media valitada dals custs da chapital (metoda WACC5) sin basa da la
 structura da chapital d’interpresas cumparegliablas e da tschains che correspundan a
 la ristga.
 5 La basa per calcular ils custs nets tenor ils artitgels 49 e 50 èn ils custs ed ils
@@ -1440,7 +1463,7 @@ gulivaziun dals custs nets tenor l’artitgel 51 è vegnida fatga. Per observar 
 d’in subvenziunament traversal tenor l’artitgel 48 èn decisivs ils custs ed ils retgavs
 da la svieuta suenter che la gulivaziun dals custs nets è vegnida fatga.
 
-4
+5
 
 Weighted Average Cost of Capital
 
@@ -1450,8 +1473,8 @@ Weighted Average Cost of Capital
 
 Posta
 
-6. chapitel: Surveglianza
-1. part:
+6. chapitel Surveglianza
+1. part
 Surveglianza dal provediment da basa cun servetschs postals e cun
 servetschs da pajament
 Art. 53
@@ -1503,11 +1526,11 @@ custs unics dal servetsch relevant.
 
 20
 
-Ordinaziun da posta
+783.01
+
+Posta. O
 
 Art. 56
-
-783.01
 
 Approvaziun da la calculaziun dals custs nets
 
@@ -1523,7 +1546,7 @@ Controlla independenta
 
 La Posta incumbensescha ina interpresa da revisiun che stat sut la surveglianza dal
 stadi tenor l’artitgel 7 da la Lescha davart la surveglianza da la revisiun dals 16 da
-december 20055 che controlla per mauns da la PostCom:
+december 20056 che controlla per mauns da la PostCom:
 a.
 
 la calculaziun dals custs nets tenor ils artitgels 49 e 50 e l’observanza da las
@@ -1545,10 +1568,10 @@ Prescripziuns administrativas
 
 La PostCom po decretar prescripziuns administrativas per controllar la calculaziun
 dals custs nets tenor ils artitgels 49 e 50 e per cumprovar ch’il scumond d’in
-subvenziunament traversal saja observà en il cas singul tenor l’artitgel 55 alineas 4 e
-5.
+subvenziunament traversal saja observà en il cas singul tenor l’artitgel 55 alineas 4
+e 5.
 
-2. part:
+2. part
 Obligaziuns da dar infurmaziuns envers la PostCom ed incumbensas
 da la PostCom
 Art. 59
@@ -1562,7 +1585,7 @@ l’onn precedent, e quai en moda electronica u sin palpiri.
 
 fin ils 31 da mars ils suandants documents:
 
-5
+6
 
 a.
 
@@ -1577,7 +1600,7 @@ c.
 
 la descripziun dals intschess da provediment ed il dumber dals lieus
 occupads, nua che vegnan purschids servetschs postals;
-CS 221.302
+SR 221.302
 
 21
 
@@ -1671,18 +1694,18 @@ sancziuns.
 
 22
 
-Ordinaziun da posta
-
 783.01
+
+Posta. O
 
 2 Ella
 
 po publitgar ina glista da las purschidras annunziadas e datas davart il
 provediment da basa cun servetschs postals.
 
-3. part:
-Cumpetenza dal UFCOM ed obligaziun da dar infurmaziuns envers il
-UFCOM
+3. part
+Cumpetenza dal UFCOM ed obligaziun da dar infurmaziuns
+envers il UFCOM
 Art. 63
 
 Cumpetenza
@@ -1726,7 +1749,10 @@ UFCOM la calculaziun ed ils pretschs reducids tenor l’artitgel 47 alineas 3
 
 2
 
-4. part: Post da mediaziun
+4. part
+
+Post da mediaziun
+
 Art. 65
 
 Nominaziun
@@ -1734,14 +1760,14 @@ Nominaziun
 1 La PostCom nominescha il post da mediaziun per in tschert temp. Ella po far ina
 
 publicaziun uffiziala per occupar quest post. Questa publicaziun na suttastat betg als
-artitgels 3239 da l’Ordinaziun dals 11 da december 19956 davart las acquisiziuns
+artitgels 3239 da l’Ordinaziun dals 11 da december 19957 davart las acquisiziuns
 publicas.
 2 Ella sto approvar la nominaziun da las persunas natiralas ch’èn responsablas per il
 
 post da mediaziun.
 3 Il post da mediaziun sto:
 
-6
+7
 
 a.
 
@@ -1751,7 +1777,7 @@ b.
 
 avair in concept per finanziar la lavur da mediaziun;
 
-CS 172.056.11
+SR 172.056.11
 
 23
 
@@ -1836,11 +1862,11 @@ cumpromiss tracta la chaussa.
 
 24
 
-Ordinaziun da posta
+783.01
+
+Posta. O
 
 Art. 69
-
-783.01
 
 Obligaziuns da las purschidras
 
@@ -1860,7 +1886,7 @@ uschenavant che quai è necessari per ademplir sia incumbensa. El tegna en salv
 questas datas, cur che la procedura da mediaziun è finida, maximalmain 5 onns.
 2 Persunas che adempleschan ina incumbensa per il post da mediaziun èn liadas al
 
-secret d’uffizi tenor l’artitgel 320 dal Cudesch penal svizzer7. La PostCom po
+secret d’uffizi tenor l’artitgel 320 dal Cudesch penal svizzer8. La PostCom po
 deliberar la persuna pertutgada dal secret d’uffizi, uschenavant che quai è necessari
 per la mediaziun d’ina dispita.
 3 Il post da mediaziun po publitgar sias propostas da mediaziun en furma
@@ -1900,9 +1926,9 @@ el pajar ils custs da la controlla.
 3 Sche la PostCom constatescha ch’il post da mediaziun n’ademplescha betg sias
 
 obligaziuns, po ella:
-7
+8
 
-CS 311.0
+SR 311.0
 
 25
 
@@ -1928,7 +1954,10 @@ PostCom il contract.
 
 midadas e sche la schliaziun è necessaria per proteger interess publics predominants.
 
-7. chapitel: Chaschas da brevs ed indrizs da chaschas da brevs
+7. chapitel
+
+Chaschas da brevs ed indrizs da chaschas da brevs
+
 Art. 73
 
 Obligaziun da montar ina chascha da brevs u in indriz da chaschas
@@ -1977,11 +2006,11 @@ a.
 avess per consequenza direzzas excessivas per motivs da sanadad per il
 possessur da l’abitaziun u per il possessur da l’immobiglia;
 
-Ordinaziun da posta
+783.01
+
+Posta. O
 
 b.
-
-783.01
 
 disturbass l’estetica d’in edifizi ch’è vegnì designà da las autoritads sco degn
 da vegnir protegì.
@@ -1997,7 +2026,10 @@ Cumpetenza en cas da dispitas
 
 En cas da dispitas tenor ils artitgels 7375 dispona la PostCom.
 
-8. chapitel: Taxas e taxas da surveglianza
+8. chapitel
+
+Taxas e taxas da surveglianza
+
 Art. 77
 
 Taxas administrativas
@@ -2035,7 +2067,7 @@ l’artitgel 71.
 
 4 Dal rest valan las disposiziuns da l’Ordinaziun generala davart las taxas dals 8 da
 
-settember 20048.
+settember 20049.
 Art. 78
 
 Taxas da surveglianza
@@ -2051,9 +2083,9 @@ surveglianza ina taxa da surveglianza annuala da las purschidras.
 59 alinea 2 litera a che tut las purschidras tenor l’artitgel 3 alinea 1 annunzian
 mintga onn a la PostCom.
 
-8
+9
 
-CS 172.041.1
+SR 172.041.1
 
 27
 
@@ -2084,9 +2116,13 @@ PostCom ina disposiziun.
 
 3 Il termin da pajament da la taxa, la prorogaziun e la surannaziun sa drizzan tenor
 
-las disposiziuns da l’Ordinaziun generala davart las taxas dals 8 da settember 20049.
+las disposiziuns da l’Ordinaziun generala davart las taxas dals 8 da settember
+200410.
 
-9. chapitel: Fatgs internaziunals
+9. chapitel
+
+Fatgs internaziunals
+
 Art. 81
 1 Il
 
@@ -2103,7 +2139,7 @@ cunvegnas internaziunalas.
 UFCOM, la PostCom e la Posta represchentan la Svizra en organisaziuns
 internaziunalas. Il UFCOM coordinescha la represchentanza.
 
-Ils 10 chapitel: Disposiziuns finalas
+10. chapitel Disposiziuns finalas
 Art. 82
 
 Aboliziun e midada dal dretg vertent
@@ -2116,30 +2152,29 @@ Disposiziuns transitoricas
 1 Fin al mument da la midada tenor l’artitgel 13 alinea 2 LPO valan las prescripziuns
 
 da questa ordinaziun per la Posta svizra tenor la Lescha davart l’organisaziun da la
-Posta dals 30 d’avrigl 199710.
+Posta dals 30 d’avrigl 199711.
 2 Purschidras tenor ils artitgels 3 alinea 1 ed 8 alinea 1 da questa ordinaziun ston
 
 s’annunziar tar la PostCom entaifer 2 mais suenter che questa ordinaziun è entrada
-
-9
 10
+11
 
 28
 
-CS 172.041.1
-[CULF 1997 2465, 2000 2355 agiunta cifra 22, 2001 707 art. 31 cifra 3, 2003 3385,
-2007 4703. CULF 2012 5043 agiunta cifra I]
-
-Ordinaziun da posta
+SR 172.041.1
+[AS 1997 2465, 2000 2355 agiunta cifra 22, 2001 707 art. 31 cifra 3, 2003 3385,
+2007 4703. AS 2012 5043 agiunta cifra I]
 
 783.01
+
+Posta. O
 
 en vigur. Quai vala er per purschidras che han ina concessiun tenor il dretg vertent u
 ch’èn annunziadas tenor il dretg vertent.
 3 Ina
 
 dumonda per abolir ina concessiun ch’è vegnida concedida sin basa da
-l’artitgel 5 da la Lescha davart l’organisaziun da la Posta dals 30 d’avrigl 199711 sto
+l’artitgel 5 da la Lescha davart l’organisaziun da la Posta dals 30 d’avrigl 199712 sto
 vegnir inoltrada al DATEC entaifer 6 mais suenter che questa ordinaziun è entrada
 en vigur. La dumonda vegn tractada gratuitamain.
 
@@ -2158,9 +2193,9 @@ Entrada en vigur
 
 Questa ordinaziun entra en vigur il 1. d’october 2012.
 
-11
+12
 
-[CULF 1997 2452, 2003 4297]
+[AS 1997 2452, 2003 4297]
 
 29
 
@@ -2175,15 +2210,11 @@ Las dimensiuns minimalas per chaschas da brevs
 Per il caum per las brevs e per il caum da deposit valan las suandantas dimensiuns
 minimalas:
 Indicaziuns en cm
-Caum per
-las brevs
+Caum per las brevs
 
 Orizontal
 Traversal
 Vertical
-*
-
-30
 
 Caum da deposit
 
@@ -2191,8 +2222,7 @@ Autezza
 
 Ladezza
 
-Profundi Sfessa da brevs
-tad
+Profunditad Sfessa da brevs
 
 10
 10
@@ -2214,8 +2244,7 @@ Autezza
 
 Ladezza
 
-Profundi Avertura
-tad
+Profunditad Avertura
 
 15
 15
@@ -2233,11 +2262,14 @@ tad
 15  35,5
 35,5  25
 
-8 cm sch’i sa tracta d’in caum per las brevs/caum da deposit cumbinà da tip vertical
+* 8 cm sch’i sa tracta d’in caum per las brevs/caum da deposit cumbinà da tip vertical
 
-Ordinaziun da posta
+30
 
 783.01
+
+Posta. O
+
 Agiunta 2
 (art. 82)
 
@@ -2246,23 +2278,23 @@ I
 Las suandantas ordinaziuns vegnan abolidas:
 1.
 
-Ordinaziun da posta dals 26 da november 200312
+Ordinaziun da posta dals 26 da november 200313
 
 2.
 
-Ordinaziun dal DATEC dals 18 da mars 199813 tar l’Ordinaziun da posta
+Ordinaziun dal DATEC dals 18 da mars 199814 tar l’Ordinaziun da posta
 
 II
 Las ordinaziuns qua sutvart vegnan midadas sco suonda:
-…14
+…15
 
-12
 13
 14
+15
 
-[CULF 2003 4753, 2006 3 4705 cifra II 78, 2007 5649, 2009 1665, 2011 5227 cifra I 7.1]
-[CULF 1998 1609]
-Las midadas pon vegnir consultadas en la CULF 2012 5009.
+[AS 2003 4753, 2006 3 4705 cifra II 78, 2007 5649, 2009 1665, 2011 5227 cifra I 7.1]
+[AS 1998 1609]
+Las midadas pon vegnir consultadas en la AS 2012 5009.
 
 31
 
