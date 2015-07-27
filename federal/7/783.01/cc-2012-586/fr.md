@@ -5,16 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Ordonnance du 29 août 2012 sur la poste (OPO)"
 short: "OPO"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-586-20121001-fr-pdf-a.pdf"
+version: "2015-07-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20150728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-586-20150728-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-783.01
 Ordonnance
 sur la poste
+
+783.01
+
 (OPO)
-du 29 août 2012 (Etat le 1er octobre 2012)
+du 29 août 2012 (Etat le 28 juillet 2015)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 2, 6, al. 5, 7, al. 5, 9, al. 2, 10, 12, al. 1, 13, al. 2, 14, al. 3, 6 et 8,
@@ -62,6 +64,11 @@ g.
 
 coûts incrémentaux: coûts marginaux d’une prestation et coûts fixes spécifiques à la prestation;
 
+h.
+
+coûts de fourniture isolée (stand-alone costs): coûts d’une prestation pour
+autant qu’elle soit seule à être proposée.
+
 RO 2012 5009
 1
 RS 783.0
@@ -71,14 +78,10 @@ RS 783.1
 1
 
 783.01
-h.
-
 Art. 2
 
 Poste
 
-coûts de fourniture isolée (stand-alone costs): coûts d’une prestation pour
-autant qu’elle soit seule à être proposée.
 Exécution de l’obligation de fournir le service universel
 
 1 La Poste peut confier à des sociétés du groupe Poste l’exécution de l’obligation de
@@ -104,8 +107,9 @@ Obligation d’annonce ordinaire
 
 1 Les prestataires qui réalisent en leur nom propre un chiffre d’affaires annuel de
 
-500 000 francs au moins sont tenus d’annoncer le début de leur activité à la Commission de la poste (PostCom) dans les deux mois et de lui fournir les informations
-et justificatifs mentionnés aux art. 4 et 5.
+500 000 francs au moins par la fourniture de services postaux sont tenus d’annoncer
+le début de leur activité à la Commission de la poste (PostCom) dans les deux mois
+et de lui fournir les informations et justificatifs mentionnés aux art. 4 et 5.3
 2 La PostCom règle les modalités administratives.
 
 Art. 4
@@ -146,11 +150,16 @@ présentant un extrait du registre du commerce ou une attestation de domicile.
 3 Si le siège ou le domicile d’un prestataire se trouve à l’étranger, ce dernier doit
 
 fournir l’attestation visée à l’al. 1, let. e, en présentant un extrait du registre du
+
+3
+
 2
+
+Erratum du 28 juil. 2015 (RO 2015 2521).
 
 783.01
 
-O
+Poste. O
 
 commerce, une attestation de domicile ou un document équivalent et désigner un
 domicile de notification en Suisse.
@@ -203,25 +212,25 @@ Obligation d’annonce simplifiée
 
 1 Les prestataires qui réalisent en leur nom propre un chiffre d’affaires annuel infé-
 
-rieur à 500 000 francs sont tenus d’annoncer le début de leur activité à la PostCom
-dans les deux mois et de lui fournir les informations suivantes:
+rieur à 500 000 francs par la fourniture de services postaux sont tenus d’annoncer le
+début de leur activité à la PostCom dans les deux mois et de lui fournir les informations suivantes:
 a.
 
 le nom, la raison sociale et l’adresse;
-
-b.
-
-la description des prestations;
 3
 
 783.01
 
-c.
-
 Poste
 
+b.
+
+la description des prestations;
+
+c.
+
 le chiffre d’affaires annuel réalisé en leur nom propre par la fourniture de
-services postaux.
+services postaux.4
 
 2 La PostCom règle les modalités administratives.
 
@@ -229,7 +238,7 @@ Art. 9
 
 Dispositions non applicables
 
-Les prestataires mentionnés à l’art. 8, al. 1, sont libérés des obligations suivantes:
+Les prestataires sont libérés des obligations suivantes:5
 a.
 
 fournir les informations et justificatifs mentionnés aux art. 4 à 7;
@@ -259,7 +268,8 @@ Modification du chiffre d’affaires annuel
 un chiffre d’affaires annuel de 500 000 francs au moins durant deux années consécutives, il doit:
 a.
 
-communiquer à la PostCom, dans les deux mois suivant la clôture des comptes, la modification du chiffre d’affaires annuel réalisé en nom propre;
+communiquer à la PostCom, dans les deux mois suivant la clôture des
+comptes, la modification du chiffre d’affaires annuel réalisé en nom propre;
 
 b.
 
@@ -288,19 +298,25 @@ Informations sur l’organe de conciliation
 
 Le prestataire informe ses clients de la possibilité de saisir l’organe de conciliation
 visé à l’art. 65 et les renseigne sur les tâches de ce dernier.
+
+4
+5
+
+4
+
+Erratum du 28 juil. 2015 (RO 2015 2521).
+Erratum du 28 juil. 2015 (RO 2015 2521).
+
+783.01
+
+Poste. O
+
 Art. 13
 
 Utilisation des données d’adresses
 
 Le prestataire informe ses clients de l’utilisation des données d’adresses et des
 possibilités de former opposition.
-
-4
-
-783.01
-
-O
-
 Art. 14
 
 Identification des envois postaux, des véhicules
@@ -359,6 +375,12 @@ la réception, le dépôt et la remise des envois postaux visés à l’art. 2, 
 e, LPO qui, en raison de leurs dimensions ou de leurs caractéristiques, ne se
 prêtent pas à la mise en case, y compris l’information du destinataire.
 
+5
+
+783.01
+
+Poste
+
 2 Il désigne le lieu et les heures où les prestataires assurant la distribution à domicile
 
 peuvent remettre les envois postaux. Ce faisant, il tient compte des processus existants et des besoins des ayants droit.
@@ -366,13 +388,7 @@ peuvent remettre les envois postaux. Ce faisant, il tient compte des processus e
 
 n’est pas davantage engagée que celle des prestataires assurant la distribution à
 domicile à l’égard de leurs clients.
-
-5
-
-783.01
 Art. 19
-
-Poste
 
 Envoi postal non distribuable
 
@@ -430,14 +446,14 @@ postales au plus tard deux semaines après sa conclusion.
 
 cile qui négocie avec l’exploitant d’une installation de cases postales les conditions
 d’accès à une installation de cases postales, le droit de consulter les accords déjà
-conclus par ledit exploitant avec d’autres prestataires assurant la distribution à
-domicile. Cette règle ne s’applique pas aux contenus soumis au secret commercial.
-
 6
 
 783.01
 
-O
+Poste. O
+
+conclus par ledit exploitant avec d’autres prestataires assurant la distribution à
+domicile. Cette règle ne s’applique pas aux contenus soumis au secret commercial.
 
 Section 5
 
@@ -449,7 +465,7 @@ Droit d’échanger des séquences de données
 
 1 Les prestataires assurant la distribution à domicile ont le droit d’échanger des
 
-données d’adresses dans le but d’exécuter les ordres des clients (séquences de données).
+données d’adresses contenues dans les ordres des clients (séquences de données).6
 2 Ils ont le droit d’échanger des données d’adresses en vue de les traiter pour autant
 
 que la distribution des envois postaux le requière aux fins suivantes:
@@ -511,18 +527,22 @@ Aspects techniques
 1 Les prestataires assurant la distribution à domicile transmettent les séquences de
 
 données par une interface définie ou par voie électronique.
+6
+
+Erratum du 28 juil. 2015 (RO 2015 2521).
+
+7
+
+783.01
+
+Poste
+
 2 Ils définissent les interfaces selon une norme technique reconnue.
 3 Ils
 
 transmettent les séquences de données dans un format standard largement
 répandu.
-
-7
-
-783.01
 Art. 25
-
-Poste
 
 Coûts en cas de décision relative à la conclusion
 d’un accord d’échange
@@ -582,7 +602,7 @@ Cette règle ne s’applique pas aux contenus soumis au secret commercial.
 
 783.01
 
-O
+Poste. O
 
 Section 6
 Fourniture de services postaux dans des situations extraordinaires
@@ -717,14 +737,16 @@ a.
 si la maison concernée fait partie d’une zone comprenant au moins cinq maisons habitées à l’année et regroupées sur une surface maximale d’un hectare,
 ou
 
-b.
-
-si le temps nécessaire pour desservir une maison habitée à l’année située
-dans une zone au sens de la let. a ne dépasse pas deux minutes.
-
+b.7 si le temps nécessaire pour desservir une maison habitée à l’année à partir
+d’une zone au sens de la let. a ne dépasse pas deux minutes.
 2 Elle n’est pas tenue de distribuer les envois postaux à domicile conformément à
 
 l’al. 1:
+
+7
+
+10
+
 a.
 
 si des difficultés démesurées telles que des mauvaises conditions de circulation ou la mise en danger du personnel de distribution l’en empêchent;
@@ -739,15 +761,15 @@ c.
 si les prescriptions régissant les boîtes aux lettres et les batteries de boîtes
 aux lettres selon les art. 73 à 75 ne sont pas respectées.
 
-3 La Poste propose une solution de remplacement au destinataire si elle n’a pas
-
-l’obligation d’assurer la distribution à domicile. Elle peut réduire la fréquence de
-10
+Erratum du 28 juil. 2015 (RO 2015 2521).
 
 783.01
 
-O
+Poste. O
 
+3 La Poste propose une solution de remplacement au destinataire si elle n’a pas
+
+l’obligation d’assurer la distribution à domicile. Elle peut réduire la fréquence de
 distribution ou désigner un autre point de distribution. Le destinataire doit être
 consulté au préalable.
 Art. 32
@@ -808,10 +830,6 @@ accord avec celles-ci.
 2 La Poste informe le service cantonal compétent du début des entretiens et de leur
 
 résultat.
-3 Si aucun accord n’est trouvé, les autorités des communes concernées peuvent saisir
-
-la PostCom dans les 30 jours suivant la communication de la décision de la Poste.
-4 La PostCom peut inviter les services concernés à une séance de négociation.
 
 11
 
@@ -819,6 +837,9 @@ la PostCom dans les 30 jours suivant la communication de la décision de la Post
 
 Poste
 
+3 Si aucun accord n’est trouvé, les autorités des communes concernées peuvent saisir
+la PostCom dans les 30 jours suivant la communication de la décision de la Poste.
+4 La PostCom peut inviter les services concernés à une séance de négociation.
 5 Après avoir été saisie, la PostCom émet une recommandation à l’attention de la
 
 Poste dans un délai de six mois. Ce faisant, elle examine:
@@ -893,6 +914,10 @@ c.
 
 qui sont diffusés principalement en Suisse;
 
+783.01
+
+Poste. O
+
 d.
 
 qui paraissent au moins une fois par semaine;
@@ -901,10 +926,6 @@ e.
 
 qui ne servent pas de manière prépondérante à des fins commerciales ou à la
 promotion de produits ou de prestations;
-
-783.01
-
-O
 
 f.
 
@@ -985,6 +1006,12 @@ g.
 qui comprennent une partie rédactionnelle représentant 50 % au moins de
 l’ensemble de la publication;
 
+13
+
+783.01
+
+Poste
+
 h.
 
 qui ont un tirage moyen compris entre 1000 et 300 000 exemplaires par édition, certifié par un organe de contrôle indépendant et reconnu;
@@ -992,12 +1019,6 @@ qui ont un tirage moyen compris entre 1000 et 300 000 exemplaires par édition, 
 i.
 
 qui ne relèvent pas majoritairement du domaine public;
-
-13
-
-783.01
-
-Poste
 
 j.
 
@@ -1033,7 +1054,7 @@ l’octroi du rabais peut être suspendu.
 
 en avise l’OFCOM par écrit dans les 30 jours. Le droit au rabais prend fin le dernier
 jour du mois durant lequel les conditions n’ont plus été remplies.
-6 Les dispositions de la loi du 5 octobre 1990 sur les subventions3 sont applicables
+6 Les dispositions de la loi du 5 octobre 1990 sur les subventions8 sont applicables
 au demeurant.
 
 Section 3
@@ -1051,6 +1072,17 @@ organisations
 
 Les organisations culturelles, sociales ou d’aide à la jeunesse d’intérêt national
 peuvent demander à la Poste d’émettre un timbre-poste spécial avec supplément.
+
+8
+
+14
+
+RS 616.1
+
+783.01
+
+Poste. O
+
 Art. 40
 
 Utilisation des contributions
@@ -1059,17 +1091,6 @@ Utilisation des contributions
 
 sur l’utilisation des recettes générées par la vente de timbres-poste spéciaux.
 2 Les contrats règlent le montant des sommes allouées aux différentes organisations.
-
-3
-
-14
-
-RS 616.1
-
-783.01
-
-O
-
 3 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication (DETEC) est responsable de l’approbation des contrats.
@@ -1135,18 +1156,17 @@ d.
 
 le versement en espèces sur le propre compte pour le trafic des paiements;
 
+15
+
+783.01
 e.
+
+Poste
 
 le retrait d’espèces du propre compte pour le trafic des paiements, à condition que le montant soit disponible au point de retrait.
 
 2 Sur demande, PostFinance fournit un justificatif imprimé ou électronique pour les
 services mentionnés à l’al. 1, let. b à e.
-
-15
-
-783.01
-
-Poste
 
 Art. 44
 
@@ -1200,24 +1220,23 @@ Fixation des tarifs
 des principes économiques, en fonction du financement du service universel.
 2 La Poste fixe les tarifs pour les envois postaux mentionnés à l’art. 29, al. 1, let. a,
 
-indépendamment de la distance et selon des principes uniformes. La PostCom
-contrôle périodiquement si les tarifs sont fixés indépendamment de la distance.
+indépendamment de la distance et selon des principes uniformes. La PostCom contrôle périodiquement si les tarifs sont fixés indépendamment de la distance.
 3 La Poste fixe les tarifs de la distribution des journaux et périodiques mentionnés à
 
 l’art. 29, al. 1, let. c, indépendamment de la distance. L’OFCOM contrôle périodiquement si les tarifs sont fixés indépendamment de la distance.
+16
+
+783.01
+
+Poste. O
+
 4 Les journaux et périodiques ayant droit à un rabais sur la distribution au sens de
 
 l’art. 36 bénéficient d’un rabais à l’exemplaire sur le tarif visé à l’al. 3.
 5 La Poste calcule chaque année le rabais sur la distribution sur la base du volume de
 
 l’année précédente de la presse régionale et locale ainsi que de la presse associative
-et de la presse des fondations ayant droit à un rabais sur la distribution. D’éven16
-
-783.01
-
-O
-
-tuelles différences sont compensées l’année suivante au moment de fixer les nouveaux rabais.
+et de la presse des fondations ayant droit à un rabais sur la distribution. D’éventuelles différences sont compensées l’année suivante au moment de fixer les nouveaux rabais.
 6 Le Conseil fédéral vérifie les calculs effectués par la Poste conformément aux al. 3
 à 5 et approuve les tarifs réduits.
 7 Les envois postaux non fermés visés à l’art. 29, al. 1, let. a, avec mention «Céco-
@@ -1274,18 +1293,19 @@ globalement pour chaque prestation liée à cette obligation.
 3 Les coûts évités sont calculés en tenant compte de tous les processus concernés par
 
 l’obligation de fournir le service universel.
+17
+
+783.01
+
+Poste
+
 4 Les recettes non générées sont calculées en tenant compte des services postaux et
 
 des services de paiement qui contribuent à raison de 1 % au moins au chiffre
 d’affaires de la Poste et des sociétés du groupe Poste.
 5 Les calculs se font dans le cadre d’un calcul autonome des coûts nets.
 
-17
-
-783.01
 Art. 51
-
-Poste
 
 Compensation des coûts nets
 
@@ -1336,16 +1356,10 @@ d’une éventuelle compensation des coûts nets.
 bilité financière, déduction faite des charges étrangères à l’exploitation et compte
 tenu des coûts d’amortissement et des coûts du capital calculés ainsi que d’une
 éventuelle compensation des coûts nets. Les coûts du capital sont déterminés à l’aide
-de la méthode de calcul du coût moyen pondéré du capital (méthode WACC4) sur la
+de la méthode de calcul du coût moyen pondéré du capital (méthode WACC9) sur la
 base de la structure du capital d’entreprises similaires et d’intérêts conformes au
 risque.
-5 Le calcul des coûts nets au sens des art. 49 et 50 se base sur les coûts et les recettes
-
-de la comptabilité d’entreprise mentionnée aux al. 2 à 4 avant compensation des
-coûts nets selon l’art. 51. Les coûts et recettes après compensation des coûts nets
-sont déterminants pour le respect de l’interdiction des subventions croisées au sens
-de l’art. 48.
-4
+9
 
 18
 
@@ -1353,7 +1367,14 @@ Weighted Average Cost of Capital
 
 783.01
 
-O
+Poste. O
+
+5 Le calcul des coûts nets au sens des art. 49 et 50 se base sur les coûts et les recettes
+
+de la comptabilité d’entreprise mentionnée aux al. 2 à 4 avant compensation des
+coûts nets selon l’art. 51. Les coûts et recettes après compensation des coûts nets
+sont déterminants pour le respect de l’interdiction des subventions croisées au sens
+de l’art. 48.
 
 Chapitre 6 Surveillance
 Section 1
@@ -1400,6 +1421,13 @@ des processus principaux et des processus partiels pertinents à la prestation c
 5 Si la preuve visée à l’al. 4 ne peut être fournie, la Poste présente les coûts de four-
 
 niture isolée de la prestation pertinente.
+
+19
+
+783.01
+
+Poste
+
 Art. 56
 
 Approbation du calcul des coûts nets
@@ -1409,18 +1437,12 @@ Approbation du calcul des coûts nets
 des coûts nets selon les art. 49 et 50 et la preuve du respect des prescriptions relatives à la compensation des coûts nets selon l’art. 51.
 2 La PostCom est responsable de l’approbation.
 
-19
-
-783.01
-
-Poste
-
 Art. 57
 
 Contrôle indépendant
 
 La Poste charge une entreprise de révision soumise à la surveillance de l’Etat selon
-l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision5 de contrôler
+l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision10 de contrôler
 pour le compte de la PostCom:
 a
 
@@ -1456,6 +1478,11 @@ l’année précédente sur papier ou sous forme électronique.
 2 Le 31 mars de chaque année au plus tard, ils fournissent à la PostCom les docu-
 
 ments suivants sur papier ou sous forme électronique:
+
+10
+
+20
+
 a.
 
 les informations concernant le chiffre d’affaires réalisé en nom propre avec
@@ -1477,6 +1504,11 @@ e.
 
 la preuve du respect des conditions de travail usuelles dans la branche selon
 l’art. 5;
+RS 221.302
+
+783.01
+
+Poste. O
 
 f.
 
@@ -1489,17 +1521,6 @@ des informations sur les sous-traitants.
 3 Si les documents fournis sont lacunaires, la PostCom fixe un délai convenable pour
 
 les compléter.
-
-5
-
-20
-
-RS 221.302
-
-783.01
-
-O
-
 Art. 60
 
 Obligation de la Poste de renseigner la PostCom
@@ -1564,6 +1585,12 @@ tration des prestataires. Elle peut en particulier y inscrire des mesures, des o
 
 aux services postaux relevant du service universel.
 
+21
+
+783.01
+
+Poste
+
 Section 3
 Compétence de l’OFCOM et obligation de renseigner l’OFCOM
 Art. 63
@@ -1574,12 +1601,6 @@ L’OFCOM est notamment compétent pour:
 a.
 
 la surveillance des services de paiement relevant du service universel;
-
-21
-
-783.01
-
-Poste
 
 b.
 
@@ -1626,11 +1647,15 @@ Nomination
 1 La PostCom nomme l’organe de conciliation pour une durée déterminée. Elle peut
 
 le faire en lançant un appel d’offres public. Celui-ci n’est pas soumis aux art. 32 à 39
-de l’ordonnance du 11 décembre 1995 sur les marchés publics6.
+de l’ordonnance du 11 décembre 1995 sur les marchés publics11.
 2 Elle approuve la nomination des personnes physiques responsables de l’organe de
 
 conciliation.
 3 L’organe de conciliation doit:
+
+11
+
+22
 
 a.
 
@@ -1651,6 +1676,12 @@ garantir la transparence de son activité à l’égard de la PostCom et de
 l’ensemble de la collectivité, et s’engager en particulier à publier chaque
 année un rapport d’activité.
 
+RS 172.056.11
+
+783.01
+
+Poste. O
+
 4 La nomination revêt la forme d’un contrat de droit administratif.
 
 Art. 66
@@ -1660,17 +1691,6 @@ Tâches
 1 L’organe de conciliation connaît de tout différend relevant du droit civil survenant
 
 entre un client et son prestataire de services postaux.
-
-6
-
-22
-
-RS 172.056.11
-
-783.01
-
-O
-
 2 Il exerce sa tâche de conciliation de manière indépendante, impartiale, transparente
 
 et efficace. Il ne peut être soumis à aucune directive générale ou particulière concernant le règlement d’un litige.
@@ -1702,7 +1722,6 @@ d.
 si aucun tribunal ou aucun tribunal arbitral n’a été saisi de l’affaire.
 
 3 La procédure de conciliation se déroule, au choix du client, dans l’une des langues
-
 officielles de la Confédération.
 4 L’organe de conciliation rend une proposition de conciliation en équité lorsque les
 
@@ -1730,6 +1749,13 @@ procédure de conciliation.
 2 Il communique à l’organe de conciliation, si celui-ci en fait la demande, les don-
 
 nées nécessaires à la conciliation.
+
+23
+
+783.01
+
+Poste
+
 Art. 70
 
 Protection des données
@@ -1738,16 +1764,9 @@ Protection des données
 
 ties à un litige si cela est nécessaire à l’accomplissement de sa tâche. Il conserve ces
 données au maximum pendant cinq ans après la fin de la procédure de conciliation.
-
-23
-
-783.01
-
-Poste
-
 2 Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont
 
-tenues au secret de fonction au sens de l’art. 320 du code pénal7. La PostCom est
+tenues au secret de fonction au sens de l’art. 320 du code pénal12. La PostCom est
 habilitée à délier la personne concernée du secret de fonction pour autant que le
 règlement du litige le requière.
 3 L’organe de conciliation peut publier ses propositions de conciliation de manière
@@ -1798,11 +1817,7 @@ ou l’assortir de charges.
 4 Si l’organe de conciliation cesse toute activité ou fait faillite, la PostCom résilie le
 
 contrat.
-5 Elle peut résilier le contrat si les conditions de fait ou de droit ont changé et si la
-
-résiliation est nécessaire pour préserver des intérêts publics prépondérants.
-
-7
+12
 
 24
 
@@ -1810,7 +1825,11 @@ RS 311.0
 
 783.01
 
-O
+Poste. O
+
+5 Elle peut résilier le contrat si les conditions de fait ou de droit ont changé et si la
+
+résiliation est nécessaire pour préserver des intérêts publics prépondérants.
 
 Chapitre 7
 
@@ -1870,17 +1889,18 @@ de protection.
 
 propriétaire du bien-fonds. Les prestataires qui ne sont pas parties au contrat et qui
 assurent la distribution à domicile dans la région doivent être consultés au préalable.
-Art. 76
-
-Compétence
-
-La PostCom tranche en cas de litige résultant des art. 73 à 75.
 
 25
 
 783.01
 
 Poste
+
+Art. 76
+
+Compétence
+
+La PostCom tranche en cas de litige résultant des art. 73 à 75.
 
 Chapitre 8
 
@@ -1918,7 +1938,7 @@ du travail requis.
 
 DETEC. Les émoluments de traitement et de procédure visés à l’art. 71 y sont
 réglés.
-4 L’ordonnance générale du 8 septembre 2004 sur les émoluments8 s’applique au
+4 L’ordonnance générale du 8 septembre 2004 sur les émoluments13 s’applique au
 
 demeurant.
 Art. 78
@@ -1943,6 +1963,17 @@ et prend fin lors de la cessation de l’exploitation.
 
 l’assujettissement ne débute pas ou ne prend pas fin en même temps que
 l’exercice comptable, la taxe de surveillance est due prorata temporis.
+
+13
+
+26
+
+RS 172.041.1
+
+783.01
+
+Poste. O
+
 Art. 80
 
 Facturation, échéance, sursis et prescription
@@ -1951,20 +1982,9 @@ Facturation, échéance, sursis et prescription
 2 En cas de contestation de la facture finale par les prestataires, la PostCom rend une
 
 décision.
-
-8
-
-26
-
-RS 172.041.1
-
-783.01
-
-O
-
 3 L’échéance, le sursis et la prescription sont régis par les dispositions de l’ordon-
 
-nance générale du 8 septembre 2004 sur les émoluments9.
+nance générale du 8 septembre 2004 sur les émoluments14.
 
 Chapitre 9
 
@@ -1997,7 +2017,7 @@ Dispositions transitoires
 
 1 Les dispositions de la présente ordonnance s’appliquent à La Poste Suisse au sens
 
-de la loi du 30 avril 1997 sur l’organisation de la Poste10 jusqu’à la date du passage à
+de la loi du 30 avril 1997 sur l’organisation de la Poste15 jusqu’à la date du passage à
 la nouvelle forme juridique au sens de l’art. 13, al. 2, LOP.
 2 Les prestataires visés à l’art. 3, al. 1, ou 8, al. 1, de la présente ordonnance doivent
 
@@ -2006,19 +2026,12 @@ la présente ordonnance. Il en va de même des prestataires qui sont titulaires 
 concession octroyée sous l’ancien droit ou qui se sont annoncés selon l’ancien droit.
 3 Une demande d’annulation de la concession octroyée sur la base de l’art. 5 de la loi
 
-fédérale du 30 avril 1997 sur la poste11 doit être déposée auprès du DETEC dans les
+fédérale du 30 avril 1997 sur la poste16 doit être déposée auprès du DETEC dans les
 six mois suivant l’entrée en vigueur de la présente ordonnance. Le traitement de la
 demande est gratuit.
-4 Pour 2012, les demandes d’octroi d’un rabais sur la distribution des journaux et
-
-périodiques au sens de l’art. 36 sont examinées sur la base de l’ancien droit et des
-tarifs alors en vigueur.
-5 Pour 2012, la Poste fournit la présentation régulatoire portant sur le service uni-
-
-versel et le rapport visé aux art. 60 et 64 selon l’ancien droit.
-9
-10
-11
+14
+15
+16
 
 RS 172.041.1
 [RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703].
@@ -2031,6 +2044,13 @@ RO 2012 5043 annexe ch. I.
 
 Poste
 
+4 Pour 2012, les demandes d’octroi d’un rabais sur la distribution des journaux et
+
+périodiques au sens de l’art. 36 sont examinées sur la base de l’ancien droit et des
+tarifs alors en vigueur.
+5 Pour 2012, la Poste fournit la présentation régulatoire portant sur le service uni-
+
+versel et le rapport visé aux art. 60 et 64 selon l’ancien droit.
 6 Dans les quinze mois suivant l’entrée en vigueur de la présente ordonnance, la
 
 PostCom institue un organe de conciliation ou délègue cette tâche à un tiers.
@@ -2044,7 +2064,7 @@ La présente ordonnance entre en vigueur le 1er octobre 2012.
 
 783.01
 
-O
+Poste. O
 
 Annexe 1
 (art. 73, al. 2)
@@ -2127,20 +2147,20 @@ I
 Sont abrogées:
 1.
 
-l’ordonnance du 26 novembre 2003 sur la poste12;
+l’ordonnance du 26 novembre 2003 sur la poste17;
 
 2.
 
 l’ordonnance du DETEC du 18 mars 1998 relative à l’ordonnance sur la
-poste13.
+poste18.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…14
+…19
 
-12
-13
-14
+17
+18
+19
 
 30
 
