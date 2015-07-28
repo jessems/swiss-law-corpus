@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2014-06-01"
-source: "https://www.lexfind.ch/tolv/178037/fr"
+version: "2015-07-29"
+source: "https://www.lexfind.ch/tolv/178038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -334,8 +334,8 @@ pour l'application de l'article 14, alinéa 7, de la loi.
 3 Les grands consommateurs qui participent au système d'échange de quotas d'émissions au sens des articles 15 ou 16 de la loi fédérale sur la réduction des émissions de CO2, du
 23 décembre 2011, ainsi que ceux qui s'engagent envers la Confédération à limiter leurs émissions de gaz à effet de serre au sens de l'article 31, alinéa 1, lettre b, de la loi fédérale
 précitée et qui en apportent la preuve au département dans le délai imparti, sont considérés s'engager à atteindre un objectif d'évolution spécifique de leur consommation au sens de
-l'article 14, alinéa 7, de la loi, sous réserve de la réalisation d'un audit énergétique de leur consommation d'électricité et d'eau, et de la réalisation et du suivi des mesures qui en
-résultent au sens des alinéas 4 à 6 du présent article.
+l'article 14, alinéa 7, de la loi, sous réserve de la réalisation d'un audit énergétique de leur consommation d'énergie électrique et/ou thermique et d'eau, et de la réalisation et du suivi
+des mesures qui en résultent, aux conditions fixées dans la directive visée à l'alinéa 17 du présent article.(29)
 Audit énergétique
 
 4 A la fin de ce délai, si l'article 14, alinéa 7, de la loi n'est pas applicable, le département ordonne aux grands consommateurs de réaliser à leurs frais, dans un délai d'une année, un
@@ -359,36 +359,31 @@ Ces conventions d'objectifs comprennent des objectifs intermédiaires annuels, u
 article pour atteindre lesdits objectifs et le protocole de mesures et de vérification des consommations d'énergie qui permettra de contrôler l'efficacité réelle des mesures
 raisonnables d'optimisation au sens de l'alinéa 19 du présent article une fois qu'elles auront été mises en œuvre;
 b) les conventions d'objectifs conclues sous l'égide de la Confédération avec un organisme agréé sont validées par le département si les objectifs et les obligations qu'elles
-comprennent sont équivalents à ceux des conventions d'objectifs cantonales ou si elles sont complétées par un audit énergétique de leur consommation d'énergie électrique et/ou
-thermique et d'eau, ainsi que par la réalisation des mesures raisonnables d'optimisation au sens des alinéas 4 à 6 du présent article.
+comprennent concernent un ou plusieurs sites de consommation se trouvant sur le territoire cantonal et respectent les conditions alternatives suivantes :
+1° la réalisation dans les 2 ans des mesures raisonnables d'optimisation de la consommation au sens de l'alinéa 19 du présent article, qui sont rentables individuellement ou
+conjointement en 3 ans,
+2° la réalisation dans les 10 ans des mesures raisonnables d'optimisation de la consommation au sens de l'alinéa 19 du présent article, qui sont rentables individuellement ou
+conjointement en 4 ans pour les procédés et en 8 ans pour les bâtiments.(29)
 10 Lorsque les conventions d'objectifs ont été conclues au sens de l'alinéa 9, lettre a, du présent article, les grands consommateurs remettent un rapport annuel au département, qui
 fait état du résultat des mesures raisonnables d'optimisation mises en œuvre au sens de l'alinéa 19 du présent article, obtenu selon le protocole de mesures et de vérification agréé.
 Dans le cas de l'alinéa 9, lettre b, du présent article, un rapport annuel est remis au département par l'organisme agréé par la Confédération.
 11 Le département peut dispenser du strict respect des exigences prévues aux articles 14, alinéa 3, et 15C, alinéa 4, de la loi, les grands consommateurs qui optent pour l'application
 de l'article 14, alinéa 7, de la loi ou ceux qui relèvent de l'alinéa 3 du présent article, s'ils démontrent qu'ils atteindront une efficacité au moins équivalente par des mesures d'optimisation
+
 au sens de l'alinéa 18 du présent article.
 Régime applicable en cas de non respect des objectifs
 
 12 Dans le cas où, durant 3 années consécutives, l'efficacité atteinte s'écarte de plus de 15% des objectifs intermédiaires annuels prévus dans la convention d'objectifs cantonale, le
 département peut, alternativement :
-
-a) résilier la convention d'objectifs cantonale avec effet immédiat, les grands consommateurs étant alors soumis au régime de l'article 14, alinéa 4, de la loi, aux conditions
-suivantes :
-1° si ce cas se présente dans les 4 ans suivant la signature de la convention, les grands consommateurs sont tenus de réaliser dans les 2 ans les mesures raisonnables
-d'optimisation au sens de l'alinéa 19 du présent article, qui sont rentables individuellement ou conjointement en moins de 5 ans,
-2° si ce cas se présente entre la cinquième et la septième année suivant la signature de la convention, les grands consommateurs sont tenus de réaliser dans les 2 ans
-lesdites mesures rentables en moins de 4 ans;
+a) résilier la convention d'objectifs cantonale avec effet immédiat, les grands consommateurs étant alors soumis au régime de l'article 14, alinéa 4, de la loi, aux conditions fixées
+dans la directive d'application;(29)
 b) valider de nouveaux objectifs intermédiaires, si les grands consommateurs justifient être en mesure d'atteindre l'objectif prévu au terme des 10 ans.
 13 En cas de non respect, au terme des 10 ans, de l'objectif prévu dans la convention d'objectifs cantonale, les grands consommateurs sont soumis au régime de l'article 14, alinéa 4,
 de la loi. Le département peut néanmoins prolonger le délai de 10 ans de 2 années supplémentaires au maximum pour autant que l'écart à l'objectif fixé à 10 ans soit inférieur à 30% et
 qu'un plan de mesures d'optimisation au sens de l'alinéa 18 du présent article lui soit remis, qui permette d'atteindre l'objectif fixé dans les 2 années suivantes.
 14 A l'échéance du délai de 10 ans ou de son éventuelle prolongation, si l'objectif visé a été atteint, l'alinéa 2 du présent article est applicable aux grands consommateurs.
 15 En cas de dénonciation, avant leur échéance, des conventions d'objectifs conclues sous l'égide de la Confédération avec un organisme agréé ou dans le cas où l'objectif visé n'a pas
-été atteint à cette échéance, les grands consommateurs sont soumis au régime de l'article 14, alinéa 4, de la loi, aux conditions suivantes :
-a) si ce cas se présente dans les 4 ans suivant la signature de la convention, les grands consommateurs sont tenus de réaliser dans les 2 ans les mesures raisonnables
-d'optimisation au sens de l'alinéa 19 du présent article, qui sont rentables individuellement ou conjointement en moins de 5 ans;
-b) si ce cas se présente entre la cinquième et la septième année suivant la signature de la convention, les grands consommateurs sont tenus de réaliser dans les 2 ans lesdites
-mesures rentables en moins de 4 ans.
+été atteint à cette échéance, les grands consommateurs sont soumis au régime de l'article 14, alinéa 4, de la loi, aux conditions fixées dans la directive d'application.(29)
 Contrats à la performance
 
 16 Les grands consommateurs fournissent au département copie des contrats à la performance conclus en application de l'article 14, alinéa 8, de la loi. Ceux qui exploitent eux-mêmes
@@ -472,10 +467,10 @@ technique.
 4 L’office cantonal(26) établit des directives sur les modalités d'élaboration, la forme et le contenu du concept énergétique.
 5 Le requérant retient la variante optimale sur le plan énergétique, pour autant que son coût ne soit pas disproportionné. N'est pas disproportionné un coût d'investissement, de
 maintenance et d'achat d'énergie qui, réparti sur la durée de vie de la construction, n'est pas supérieur de plus de 10% à celui de la variante la moins coûteuse parmi celles étudiées et
-
 qui tient compte des subventions à disposition tant sur le plan fédéral que cantonal.
 6 Le concept énergétique de bâtiment intègre les orientations et recommandations des concepts énergétiques territoriaux y afférents. En l'absence de tels concepts territoriaux, les
 variantes retenues découlent d'une analyse rigoureuse du contexte énergétique, intégrant notamment un inventaire exhaustif des énergies disponibles.
+
 7 Le concept énergétique inclut l'élaboration et la mise en œuvre d'un concept de mesure et de suivi mensuel des consommations d'électricité, de chaleur et de froid. Les données sont
 archivées et tenues à la disposition du département.
 8 Un concept énergétique de bâtiment n'est notamment pas exigé :
@@ -560,10 +555,10 @@ c) leurs rejets de chaleurs sont valorisés dans le bâtiment ou mis à disposit
 d) le requérant s'engage à ce que l'installation respecte toutes les prescriptions énergétiques définies par l'article 12J du présent règlement;
 e) l'eau de refroidissement est valorisée à sa sortie si l'installation est alimentée par le réseau d'eau potable.
 3 Les installations de climatisation de confort d'une puissance frigorifique supérieure à 20 kW font l'objet d'un suivi annuel de leur consommation d'énergie. Il en va de même pour
-
 plusieurs installations de climatisation de confort utilisées par un même preneur de froid et situées dans un même bâtiment dont la puissance frigorifique cumulée est supérieure à
 20 kW. Les installations de climatisation de confort d'une puissance frigorifique supérieure à 100 kW font l'objet d'un suivi journalier de la puissance énergétique maximale mise en
 œuvre.
+
 4 Les données découlant des suivis de consommation d'énergie sont tenues à la disposition du département.
 5 Les rejets de chaleur des installations de climatisation sont valorisés. Des dérogations sont possibles sur la base d'un justificatif de disproportion économique et/ou de non faisabilité
 technique. La disproportion est avérée s'il est démontré un surcoût de plus de 10% sur la base d'un calcul s'effectuant sur la durée de vie des installations et intégrant le coût des
@@ -658,9 +653,9 @@ ils en sont dispensés pendant 10 ans. Au terme des 10 ans, ils sont tenus de ca
 chaleur doit également être calculé pendant 3 années consécutives après des travaux d'amélioration énergétique, soit notamment d'isolation d'un élément de l'enveloppe du bâtiment,
 d'installation de panneaux solaires thermiques, de remplacement des fenêtres ou d'installation d'un générateur de chaleur.(25)
 3 Le département organise un réseau de concessionnaires tiers professionnellement qualifiés habilités à calculer et à communiquer l'indice de dépense de chaleur. (25)
-
 4 Le propriétaire peut mandater un de ces concessionnaires en lui communiquant toutes les données nécessaires au calcul de l'indice de dépense de chaleur. Le concessionnaire
 procède au calcul et communique le résultat au département et au propriétaire.(25)
+
 5 Dans le cas où le propriétaire ne mandate pas de concessionnaire, il remet au département les données nécessaires au calcul de l’indice de dépense de chaleur. Le département
 procède au calcul et communique le résultat au propriétaire.(25)
 6 L’office cantonal(26) publie une directive relative notamment aux données nécessaires au calcul de l'indice, à la manière de le calculer et aux délais à observer.
@@ -770,6 +765,7 @@ Présentation
 2 Le décompte individuel annuel envoyé au preneur doit être présenté de manière à permettre sa vérification.
 
 Section 5(19) Aide financière de l’Etat
+
 Art. 15 Principes
 1 L’Etat peut participer par une aide financière à des travaux, notamment en matière d’amélioration thermique des bâtiments ou d’utilisation d’énergies renouvelables, conformes aux
 objectifs de la loi.
@@ -856,6 +852,7 @@ personne intéressée par les techniques de production, de distribution et de ge
 Art. 26A(19)
 
 Chapitre V(15)
+
 [Art. 27, 28, 28A, 28B] (15)
 
 Chapitre VI Emoluments
@@ -914,6 +911,13 @@ b) Expertise et autres prestations équivalentes
 
 100 F / heure(25)
 
+Art. 30(29) Disposition transitoire
+Modifications du 22 juillet 2015
+
+Les nouvelles conditions prévues à l'article 12O, alinéas 3, 9, lettre b, et 15, s'appliquent également aux grands consommateurs qui ont déjà conclu une convention d'objectifs sous
+l'égide de la Confédération qui a été validée par le département, à ceux qui participent au système d'échange de quotas d'émission et à ceux qui s'engagent envers la Confédération à
+limiter leurs émissions de gaz à effet de serre au sens de la loi fédérale sur la réduction des émissions de CO2, du 23 décembre 2011, et qui en ont apporté la preuve au département.
+
 ANNEXE(19)
 I. Isolation
 Isolation des chauffe-eau
@@ -959,17 +963,21 @@ Epaisseur d'isolation en mm pour λ tel que
 
 3. Isolation thermique des conduites
 Les épaisseurs minimales de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire, au sens de l'article 12E, alinéa 4, sont les suivantes :
+
 Diamètre
-nominal [DN]
-10 - 15
 
 Pouces
+
+nominal [DN]
 
 si
 
 si
 
 0,03W/mK< λ ≤ 0,05 W/mK λ ≤ 0,03 W/mK
+
+10 - 15
+
 3/8" - 1/2" 40 mm
 
 30 mm
@@ -1144,6 +1152,8 @@ a. : 29B/2° (d. : 29B/3° >> 29B/2°)
 26. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2A/2, 12A/2, 12A/4, 12A/6, 12D/7, 12M/1, 12O/8, 12O/17, 12P/3b, 12P/6b, 13/4, 13K/2, 14/6)
 27. n.t. : 12J/10
 28. n.t. : rectification selon 7C/1, B 2 05 (13L/2, 13L/4)
+29. n. : 30;
+n.t. : 12O/3, 12O/9b, 12O/12a, 12O/15
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1175,3 +1185,4 @@ a. : 29B/2° (d. : 29B/3° >> 29B/2°)
 04.03.2013 04.03.2013
 04.12.2013 01.06.2014
 15.05.2014 15.05.2014
+22.07.2015 29.07.2015
