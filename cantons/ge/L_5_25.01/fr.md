@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 25.01"
 title: "Règlement d’application de la loi sur le ramonage et les contrôles spécifiques des émanations de fumée"
 lang: "fr"
-version: "2015-03-04"
-source: "https://www.lexfind.ch/tolv/170677/fr"
+version: "2015-07-29"
+source: "https://www.lexfind.ch/tolv/170678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30970"
 format: "pdf"
 ---
@@ -81,31 +81,34 @@ un maître ramoneur officiel à exécuter des travaux dans un autre arrondisseme
 3 Le maître ramoneur officiel de l’arrondissement concerné doit être informé de la dérogation accordée par le département chargé de la sécurité civile. (19)
 Art. 8 (12) Nombre d’arrondissements
 1 Le territoire est divisé en 7 arrondissements de ramonage.
-2 La carte des arrondissements peut être consultée auprès du département chargé de la sécurité civile. (19)
-Art. 9 Retrait
-1 Le département chargé de la sécurité civile peut retirer, en tout temps, la concession accordée au maître ramoneur officiel qui a contrevenu de façon grave ou répétée aux devoirs de
-sa fonction.(19)
-2 Le retrait de la concession peut être accompagné d’une amende. Il ne donne droit à aucune indemnité.
+2 La carte des arrondissements est publiée par le département chargé de la sécurité civile. (23)
+Art. 9 (23) Violation des devoirs
+1 En cas de violation par un maître ramoneur officiel des devoirs de sa fonction, le département chargé de la sécurité civile le met en demeure de s'y conformer.
+2 Le département chargé de la sécurité civile peut retirer, en tout temps, la concession accordée au maître ramoneur officiel qui a contrevenu de façon grave ou répétée aux devoirs de
+sa fonction.
+3 Le retrait de la concession ne donne droit à aucune indemnité.
+4 Une amende administrative peut également être infligée au maître ramoneur officiel.
 
 Chapitre III Travaux exécutés par le maître ramoneur officiel
 Art. 10 Obligations du maître ramoneur officiel
 Le maître ramoneur officiel doit, dans les limites de sa concession :
+
 a) procéder aux ramonages obligatoires;
 b) procéder aux contrôles spécifiques;
 c) vérifier les cheminées et les chaufferies avant leur mise en service;
-
-d) tenir l’inventaire des installations de chauffage de l’arrondissement quant à leur nombre et à leurs caractéristiques principales;
-e) donner suite à toute requête d’un intéressé ou d’un service public; (19)
-f) annoncer son passage aux intéressés 48 heures à l’avance au moins; (19)
-g) inscrire au fur et à mesure, dans un carnet à souche, les travaux effectués en précisant leur nature, leur date et le prix détaillé et remettre le bulletin détachable aux
-intéressés;(19)
-h) donner les renseignements nécessaires relatifs à leur profession et tenir à la disposition des intéressés la loi sur le ramonage et les contrôles spécifiques des émanations de
-fumées, du 17 décembre 1981, et le présent règlement; (19)
-i) engager exclusivement des ouvriers ramoneurs au bénéfice d'un certificat de fin d'apprentissage (certificat fédéral de capacité ou équivalent), sous réserve de dérogations
-accordées par le département chargé de la sécurité civile en cas de pénurie de main-d'œuvre; (19)
-j) tenir son personnel au courant de toutes les dispositions légales fédérales et cantonales ainsi que des directives intéressant l’exécution du travail; (19)
-k) participer, ainsi que son personnel, aux cours d'instruction organisés par le département compétent, selon l'article 1, qui en assume les charges; (19)
-l) faire appliquer et faire respecter dans son entreprise les conditions d’hygiène et de sécurité du travail que la profession impose. (19)
+d) tenir l'inventaire informatisé des installations de chauffage de l'arrondissement quant à leur nombre et à leurs caractéristiques principales; (23)
+e) transmettre et synchroniser de manière informatisée les informations requises par l'Etat; (23)
+f) donner suite à toute requête d’un intéressé ou d’un service public; (23)
+g) annoncer son passage aux intéressés 48 heures à l’avance au moins; (23)
+h) inscrire au fur et à mesure, dans un carnet à souche, les travaux effectués en précisant leur nature, leur date et le prix détaillé et remettre le bulletin détachable aux
+intéressés;(23)
+i) donner les renseignements nécessaires relatifs à leur profession et tenir à la disposition des intéressés la loi sur le ramonage et les contrôles spécifiques des émanations de
+fumées, du 17 décembre 1981, et le présent règlement; (23)
+j) engager exclusivement des ouvriers ramoneurs au bénéfice d'un certificat de fin d'apprentissage (certificat fédéral de capacité ou équivalent), sous réserve de dérogations
+accordées par le département chargé de la sécurité civile en cas de pénurie de main-d'œuvre; (23)
+k) tenir son personnel au courant de toutes les dispositions légales fédérales et cantonales ainsi que des directives intéressant l’exécution du travail; (23)
+l) participer, ainsi que son personnel, aux cours d'instruction organisés par le département compétent, selon l'article 1, qui en assume les charges; (23)
+m) faire appliquer et faire respecter dans son entreprise les conditions d’hygiène et de sécurité du travail que la profession impose. (23)
 Art. 11 Fonctionnement défectueux
 1 Lorsque le maître ramoneur officiel constate des défectuosités sur les installations, des difficultés d'exécution des travaux de ramonage ou des risques d'incendie, il établit un rapport
 qu'il remet aux intéressés et au département chargé de la sécurité civile. (19)
@@ -174,11 +177,11 @@ c) Installations à combustible gazeux uniquement
 d) Installations à combustibles solides, liquides et gazeux
 Le ramonage d’une chaudière mixte est effectué à la fréquence correspondant au genre de combustible employé.
 
-§ 2(12)
-[Art. 19, 20] (12)
-
 tous les 2 ans
 1
+
+§ 2(12)
+[Art. 19, 20] (12)
 
 § 3 Installations professionnelles de production de chaleur (12)
 Art. 21(12) Définition
@@ -283,6 +286,7 @@ tous les 2 ans
 (contrôles visuel et du tirage)
 
 Section 3 Brûlage de cheminée
+
 Art. 29 Brûlage de cheminée
 1 Aucun brûlage de cheminée bistrée ne peut avoir lieu sans l'autorisation écrite du département chargé de la sécurité civile. (19)
 Autorisation
@@ -382,12 +386,12 @@ par conduit supplémentaire
 
 3° Cheminée collective
 supplément par étage
-Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
-4° Cheminée de salon
 
 31,70 F
 2,30 F
 
+Les sous-sols et les combles comptent pour un étage à partir de 3 m de longueur de cheminée
+4° Cheminée de salon
 4.1°
 
 4.2°
@@ -402,10 +406,9 @@ ramonage effectué seul
 
 cheminée de salon avec récupérateur de chaleur
 
-tarif à l’heure
-
 5° Cheminée pour centrales thermiques industrielles
 
+tarif à l’heure
 de gré à gré
 art. 24 du
 règlement
@@ -476,7 +479,6 @@ tarif à l’heure
 
 Chauffages centraux et services d’eaux chaudes
 18° Appareil de chauffage à foyer non surpressé
-
 L’unité de tarif est un nombre obtenu en multipliant la surface de chauffe par un facteur correctif variable en fonction de la durée et de la difficulté du travail. Pour chaque type de
 chaudière, cette unité est déterminée et le tableau en est publié par la Société suisse des maîtres ramoneurs, dans un fascicule périodique. Lorsqu’un appareil ne peut être tarifé
 selon le présent règlement, ni selon les publications de la Société suisse des maîtres ramoneurs, on calcule :
@@ -549,14 +551,15 @@ la pièce
 
 1,20 F
 
+23° Les briques réfractaires
+24° Contrôle spécifique des émanations de fumée des installations jusqu’à 70 kW
+
+24.1° 1 re installation
+
 tarif de
 base
 
 55 F
-
-23° Les briques réfractaires
-24° Contrôle spécifique des émanations de fumée des installations jusqu’à 70 kW
-24.1° 1 re installation
 
 24.2° par installation suivante (dans le même local et pour le même utilisateur)
 
@@ -709,10 +712,12 @@ R d’application de la loi sur le ramonage et les contrôles spécifiques des �
 07.11.2012
 19.12.2012
 25.02.2015
+22.07.2015
 
 14.11.2012
 01.01.2013
 04.03.2015
+29.07.2015
 
 Modifications :
 1. n. : 13A; n.t. : 58/d 24°
@@ -746,3 +751,5 @@ a. : 10/e (d. : 10/f-m >> 10/e-l)
 20. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 1/3, 2/1b
 21. n.t. : 1/2, 2/1a, 2/2, 2/6
 22. n.t. : 30C/1
+23. n. : (d. : 10/e-l >> 10/f-m) 10/e;
+n.t. : 8/2, 9, 10/d
