@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2015-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150430/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150430-it-pdf-a.pdf"
+version: "2015-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150730-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire 
 30 gennaio 2015
 Entrato in vigore per la Svizzera il 30 aprile 2015
 
-(Stato 30 aprile 2015)
+(Stato 30 luglio 2015)
 
 Preambolo
 Gli Stati Parte al presente Trattato,
@@ -725,10 +725,11 @@ Fatto a New York, il 2 aprile 2013.
 
 Protezione delle vittime della guerra
 
-Campo d’applicazione il 30 gennaio 20157
-Stati parte
+Campo d’applicazione il 30 luglio 20157
+Stati partecipanti
 
 Ratifica
+Adesione
 
 Albania
 Antigua e Barbuda
@@ -736,14 +737,19 @@ Argentina
 Australia
 Austria
 Bahamas
+Barbados
 Belgio*
+Belize
 Bosnia ed Erzegovina
 Bulgaria
 Burkina Faso
 Ceca, Repubblica
+Ciad
+Costa d’Avorio
 Costa Rica
 Croazia
 Danimarcaa
+Dominica
 Dominicana, Repubblica
 El Salvador
 Estonia
@@ -759,18 +765,12 @@ Irlanda
 Islanda
 Italia
 Lettonia
+Liberia
 Liechtenstein*
 Lituania
 Lussemburgo
 Macedonia
 Mali
-Malta
-Messico
-Montenegro
-Nigeria
-Norvegia
-Nuova Zelanda* b
-Paesi Bassi
 
 19 marzo
 12 agosto
@@ -778,14 +778,19 @@ Paesi Bassi
 3 giugno
 3 giugno
 25 settembre
+20 maggio
+3 giugno
+19 marzo
+25 settembre
+2 aprile
 3 giugno
 25 settembre
-2 aprile
-3 giugno
+25 marzo
+26 febbraio
 25 settembre
-25 settembre
 2 aprile
 2 aprile
+21 maggio
 7 agosto
 2 aprile
 2 aprile
@@ -801,18 +806,12 @@ Paesi Bassi
 2 luglio
 2 aprile
 2 aprile
+21 aprile
 16 dicembre
 18 dicembre
 3 giugno
 6 marzo
 3 dicembre
-2 aprile
-25 settembre
-18 agosto
-12 agosto
-12 febbraio
-2 settembre
-18 dicembre
 
 7
 
@@ -826,27 +825,21 @@ Entrata in vigore
 2014
 2014
 2014
+2015
+2014
+2015
 2014
 2014
 2014
 2014
-2014
+2015
+2015
 2013
 2014
 2014
+2015
 2014
 2014
-2014
-2014
-2014
-2014
-2014
-2014
-2013
-2014
-2013
-2014
-2013
 2014
 2014
 2014
@@ -860,7 +853,12 @@ Entrata in vigore
 2013
 2014
 2014
+2015
 2014
+2014
+2014
+2014
+2013
 
 24 dicembre
 24 dicembre
@@ -868,14 +866,19 @@ Entrata in vigore
 24 dicembre
 24 dicembre
 24 dicembre
+18 agosto
+24 dicembre
+17 giugno
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
+23 giugno
+27 maggio
 24 dicembre
 24 dicembre
 24 dicembre
-24 dicembre
+19 agosto
 24 dicembre
 24 dicembre
 24 dicembre
@@ -891,19 +894,14 @@ Entrata in vigore
 24 dicembre
 24 dicembre
 24 dicembre
+20 luglio
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
 24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-24 dicembre
-14 dicembre
 
+RU 2015 595 1291 e 2733.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -913,102 +911,19 @@ DFAE (www.dfae.admin.ch/trattati).
 2014
 2014
 2014
+2015
+2014
+2015
 2014
 2014
 2014
 2014
+2015
+2015
 2014
 2014
 2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-
-0.518.61
-
-Commercio delle armi. Tratt.
-
-Stati parte
-
-Ratifica
-
-Parte caraibica (Bonaire,
-Sant’Eustachio e Saba)
-Panama
-Polonia
-Portogallo
-Regno Unito
-Romania
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-Senegal
-Serbia
-Sierra Leone
-Slovacchia
-Slovenia
-Spagna
-Sudafrica
-Svezia
-Svizzera*
-Trinidad e Tobago
-Ungheria
-Uruguay
-
-18 dicembre
-11 febbraio
-17 dicembre
-25 settembre
-2 aprile
-2 aprile
-15 dicembre
-25 settembre
-3 giugno
-3 giugno
-25 settembre
-5 dicembre
-12 agosto
-2 aprile
-2 aprile
-2 aprile
-22 dicembre
-16 giugno
-30 gennaio
-25 settembre
-2 aprile
-25 settembre
-
-Entrata in vigore
-
-2014
-2014
-2014
+2015
 2014
 2014
 2014
@@ -1025,12 +940,149 @@ Entrata in vigore
 2014
 2014
 2015
+2014
+2014
+2014
+2014
+2014
+
+0.518.61
+
+Commercio delle armi. Tratt.
+
+Stati partecipanti
+
+Ratifica
+Adesione
+
+Malta
+Maurizio
+Messico
+Montenegro
+Niger
+Nigeria
+Norvegia
+Nuova Zelanda* b
+Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Panama
+Paraguay
+Polonia
+Portogallo
+Regno Unito
+Romania
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+San Marino
+Senegal
+Serbia
+Sierra Leone
+Slovacchia
+Slovenia
+Spagna
+Sudafrica
+Svezia
+Svizzera*
+Trinidad e Tobago
+Ungheria
+Uruguay
+
+2 aprile
+23 luglio
+25 settembre
+18 agosto
+24 luglio
+12 agosto
+12 febbraio
+2 settembre
+18 dicembre
+
+2014
+2015
+2013
+2014
+2015
+2013
+2014
+2014
+2014
+
+24 dicembre
+21 ottobre
+24 dicembre
+24 dicembre
+22 ottobre
+24 dicembre
+24 dicembre
+24 dicembre
+14 dicembre
+
+2014
+2015
+2014
+2014
+2015
+2014
+2014
+2014
+2014
+
+18 dicembre
+11 febbraio
+9 aprile
+17 dicembre
+25 settembre
+2 aprile
+2 aprile
+15 dicembre
+25 settembre
+3 giugno
+3 giugno
+29 luglio
+25 settembre
+5 dicembre
+12 agosto
+2 aprile
+2 aprile
+2 aprile
+22 dicembre
+16 giugno
+30 gennaio
+25 settembre
+2 aprile
+25 settembre
+
+2014
+2014
+2015
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2015
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2014
+2015
 2013
 2014
 2014
 
 24 dicembre
 24 dicembre
+8 luglio
 24 dicembre
 24 dicembre
 24 dicembre
@@ -1039,6 +1091,7 @@ Entrata in vigore
 24 dicembre
 24 dicembre
 24 dicembre
+27 ottobre
 24 dicembre
 24 dicembre
 24 dicembre
@@ -1054,6 +1107,7 @@ Entrata in vigore
 
 2014
 2014
+2015
 2014
 2014
 2014
@@ -1062,6 +1116,7 @@ Entrata in vigore
 2014
 2014
 2014
+2015
 2014
 2014
 2014
@@ -1075,14 +1130,21 @@ Entrata in vigore
 2014
 2014
 
-* Riserve e dichiarazioni.
+*
+
+a
+b
+
+Entrata in vigore
+
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della
 Svizzera. I testi francese e inglese potranno essere consultati sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://treaties.un.org o essere ottenuti presso la
 Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali,
 3003 Berna.
-a Il Trattato non si applica alle Isole Färöer e alla Groenlandia.
-b Il Trattato non si applica al Tokélau.
+Il Trattato non si applica alle Isole Färöer e alla Groenlandia.
+Il Trattato non si applica al Tokélau.
 
 15
 

@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2015-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150430-fr-pdf-a.pdf"
+version: "2015-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150730-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Instrument de ratification déposé par la Suisse le 30 janvier 2015
 Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015
 Entré en vigueur pour la Suisse le 30 avril 2015
 
-(Etat le 30 avril 2015)
+(Etat le 30 juillet 2015)
 
 Préambule
 Les Etats Parties au présent Traité,
@@ -732,7 +732,7 @@ Fait à New York, le deux avril deux mil treize.
 
 Protection des victimes de la guerre
 
-Champ d’application le 30 janvier 20156
+Champ d’application le 30 juillet 20156
 Etats parties
 
 Ratification
@@ -745,13 +745,17 @@ Argentine
 Australie
 Autriche
 Bahamas
+Barbade
 Belgique*
+Belize
 Bosnie et Herzégovine
 Bulgarie
 Burkina Faso
 Costa Rica
+Côte d’Ivoire
 Croatie
 Danemarka
+Dominique
 El Salvador
 Espagne
 Estonie
@@ -767,17 +771,12 @@ Italie
 Jamaïque
 Japon
 Lettonie
+Libéria
 Liechtenstein*
 Lituanie
 Luxembourg
 Macédoine
 Mali
-Malte
-Mexique
-Monténégro
-Nigéria
-Norvège
-Nouvelle-Zélande* b
 
 22 décembre
 19 mars
@@ -787,13 +786,17 @@ Nouvelle-Zélande* b
 3 juin
 3 juin
 25 septembre
+20 mai
 3 juin
+19 mars
 25 septembre
 2 avril
 3 juin
 25 septembre
+26 février
 2 avril
 2 avril
+21 mai
 2 avril
 2 avril
 2 avril
@@ -809,17 +812,12 @@ Nouvelle-Zélande* b
 3 juin
 9 mai
 2 avril
+21 avril
 16 décembre
 18 décembre
 3 juin
 6 mars
 3 décembre
-2 avril
-25 septembre
-18 août
-12 août
-12 février
-2 septembre
 
 6
 
@@ -835,27 +833,17 @@ Entrée en vigueur
 2014
 2014
 2014
+2015
 2014
-2014
-2014
-2014
-2013
-2014
-2014
-2014
-2014
+2015
 2014
 2014
 2014
 2013
-2014
-2013
-2014
-2014
-2013
+2015
 2014
 2014
-2014
+2015
 2014
 2014
 2014
@@ -865,9 +853,18 @@ Entrée en vigueur
 2014
 2013
 2014
+2014
 2013
 2014
 2014
+2014
+2014
+2015
+2014
+2014
+2014
+2014
+2013
 
 24 décembre
 24 décembre
@@ -877,13 +874,17 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
+18 août
+24 décembre
+17 juin
 24 décembre
 24 décembre
 24 décembre
 24 décembre
+27 mai
 24 décembre
 24 décembre
-24 décembre
+19 août
 24 décembre
 24 décembre
 24 décembre
@@ -899,12 +900,7 @@ Entrée en vigueur
 24 décembre
 24 décembre
 24 décembre
-24 décembre
-24 décembre
-24 décembre
-24 décembre
-24 décembre
-24 décembre
+20 juillet
 24 décembre
 24 décembre
 24 décembre
@@ -919,6 +915,17 @@ Entrée en vigueur
 2014
 2014
 2014
+2015
+2014
+2015
+2014
+2014
+2014
+2014
+2015
+2014
+2014
+2015
 2014
 2014
 2014
@@ -934,27 +941,16 @@ Entrée en vigueur
 2014
 2014
 2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
-2014
+2015
 2014
 2014
 2014
 2014
 2014
 
-RO 2015 595. Une version du champ d'application mise à jour est publiée sur le site web
-du DFAE (www.dfae.admin.ch/traites).
+RO 2015 595 1291 2733.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.518.61
 
@@ -966,7 +962,16 @@ Ratification
 
 Entrée en vigueur
 
+Malte
+Maurice
+Mexique
+Monténégro
+Niger
+Nigéria
+Norvège
+Nouvelle-Zélande* b
 Panama
+Paraguay
 Pays-Bas
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
@@ -977,6 +982,7 @@ Royaume-Uni
 République dominicaine
 République tchèque
 Saint-Kitts-et-Nevis
+Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Samoa
@@ -987,19 +993,56 @@ Slovénie
 Suède
 Suisse*
 Sénégal
+Tchad
 Trinité-et-Tobago
 Uruguay
 
+2 avril
+23 juillet
+25 septembre
+18 août
+24 juillet
+12 août
+12 février
+2 septembre
 11 février
+9 avril
 18 décembre
 
 2014
+2015
+2013
+2014
+2015
+2013
+2014
+2014
+2014
+2015
 2014
 
 24 décembre
+21 octobre
+24 décembre
+24 décembre
+22 octobre
+24 décembre
+24 décembre
+24 décembre
+24 décembre
+8 juillet
 14 décembre
 
 2014
+2015
+2014
+2014
+2015
+2014
+2014
+2014
+2014
+2015
 2014
 
 18 décembre
@@ -1010,6 +1053,7 @@ Uruguay
 7 août
 25 septembre
 15 décembre
+29 juillet
 3 juin
 25 septembre
 3 juin
@@ -1020,6 +1064,7 @@ Uruguay
 16 juin
 30 janvier
 25 septembre
+25 mars
 25 septembre
 25 septembre
 
@@ -1031,6 +1076,7 @@ Uruguay
 2014
 2014
 2014
+2015
 2014
 2014
 2014
@@ -1041,6 +1087,7 @@ Uruguay
 2014
 2015
 2014
+2015
 2013
 2014
 
@@ -1052,6 +1099,7 @@ Uruguay
 24 décembre
 24 décembre
 24 décembre
+27 octobre
 24 décembre
 24 décembre
 24 décembre
@@ -1062,6 +1110,7 @@ Uruguay
 24 décembre
 30 avril
 24 décembre
+23 juin
 24 décembre
 24 décembre
 
@@ -1073,6 +1122,7 @@ Uruguay
 2014
 2014
 2014
+2015
 2014
 2014
 2014
@@ -1083,6 +1133,7 @@ Uruguay
 2014
 2015
 2014
+2015
 2014
 2014
 
