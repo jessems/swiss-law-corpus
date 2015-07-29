@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Internationales Kaffee-Übereinkommen von 2007 vom 28. September 2007 (mit Anlagen und Resolution)"
 lang: "de"
-version: "2013-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20130829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20130829-de-pdf-a.pdf"
+version: "2015-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20150730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20150730-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 10. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2009
 Für die Schweiz in Kraft getreten am 2. Februar 2011
 
-(Stand am 29. August 2013)
+(Stand am 30. Juli 2015)
 
 Präambel
 Die Vertragsregierungen dieses Übereinkommens,
@@ -51,7 +51,7 @@ AS 2011 4419
 
 0.916.117.1
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 vermieden werden, die zu ausgeprägten Preisschwankungen zum Nachteil sowohl
 der Erzeuger als auch der Verbraucher führen können;
@@ -110,15 +110,6 @@ und Studien sowie Ergebnisse der Forschung und Entwicklung in Kaffeeangelegenhei
 
 den Verbrauch und die Märkte für alle Arten und Formen von Kaffee zu fördern, auch in den Erzeugerländern;
 
-8.
-
-Projekte, die den Mitgliedern und der Weltkaffeewirtschaft zugute kommen;
-
-9.
-
-die Qualität des Kaffees zu fördern, um die Zufriedenheit der Verbraucher
-und die Gewinne der Produzenten zu steigern;
-
 [AS 1965 558]
 [AS 1968 1522]
 [AS 1976 2300]
@@ -129,6 +120,15 @@ und die Gewinne der Produzenten zu steigern;
 Internationales Kaffee-Übereinkommen von 2007
 
 0.916.117.1
+
+8.
+
+Projekte, die den Mitgliedern und der Weltkaffeewirtschaft zugute kommen;
+
+9.
+
+die Qualität des Kaffees zu fördern, um die Zufriedenheit der Verbraucher
+und die Gewinne der Produzenten zu steigern;
 
 10. Mitglieder dazu zu ermutigen, angemessene Lebensmittelsicherheitsverfahren für den Kaffeesektor zu entwickeln;
 11. Schulungs- und Informationsprogramme zu fördern, die den Transfer von
@@ -161,15 +161,15 @@ Kaffeestrauchs bezeichnet; um das Äquivalent der getrockneten Kaffeekirsche zum
 (c) als nicht geschälter Kaffee wird die grüne Kaffeebohne in der Pergamenthaut bezeichnet; um das Äquivalent des nicht geschälten Kaffees
 zum Rohkaffee festzustellen, ist das Nettogewicht des nicht geschälten
 Kaffees mit 0,8 zu multiplizieren,
-(d) als Röstkaffee wird gerösteter Rohkaffee unabhängig vom Röstgrad einschliesslich des gemahlenen Kaffees bezeichnet,
-(e) als entkoffeinierter Kaffee wird roher, gerösteter oder löslicher Kaffee
-bezeichnet, dem Koffein entzogen ist,
 3
 
 0.916.117.1
 
-Landwirtschaft
+Landwirtschafte Produktion
 
+(d) als Röstkaffee wird gerösteter Rohkaffee unabhängig vom Röstgrad einschliesslich des gemahlenen Kaffees bezeichnet,
+(e) als entkoffeinierter Kaffee wird roher, gerösteter oder löslicher Kaffee
+bezeichnet, dem Koffein entzogen ist,
 (f) als flüssiger Kaffee werden die wasserlöslichen festen Bestandteile bezeichnet, die aus Röstkaffee gewonnen und in flüssige Form gebracht
 sind, und
 (g) als löslicher Kaffee werden die aus Röstkaffee gewonnenen getrockneten wasserlöslichen festen Bestandteile bezeichnet;
@@ -221,18 +221,18 @@ Entscheid des Rates unter dem internationalen Kaffee-Übereinkommen von
 2001 bestimmt wird. Dieser Entscheid muss bis spätestens 31. Januar 2008
 durch Konsens getroffen werden und ist integraler Bestandteil dieses Übereinkommens.
 
-Kapitel III: Allgemeine Verpflichtungen der Mitglieder
-Art. 3
-
-Allgemeine Verpflichtungen der Mitglieder
-
-(1) Die Mitglieder verpflichten sich, alle Massnahmen zu ergreifen, die zur Erfüllung ihrer Pflichten aus diesem Übereinkommen notwendig sind, und für die Erreichung der Ziele des Übereinkommens uneingeschränkt zusammenzuarbeiten; insbe4
+4
 
 Internationales Kaffee-Übereinkommen von 2007
 
 0.916.117.1
 
-sondere verpflichten sich die Mitglieder, alle notwendigen Informationen zur Verfügung zu stellen, welche die Durchführung dieses Übereinkommens erleichtern.
+Kapitel III: Allgemeine Verpflichtungen der Mitglieder
+Art. 3
+
+Allgemeine Verpflichtungen der Mitglieder
+
+(1) Die Mitglieder verpflichten sich, alle Massnahmen zu ergreifen, die zur Erfüllung ihrer Pflichten aus diesem Übereinkommen notwendig sind, und für die Erreichung der Ziele des Übereinkommens uneingeschränkt zusammenzuarbeiten; insbesondere verpflichten sich die Mitglieder, alle notwendigen Informationen zur Verfügung zu stellen, welche die Durchführung dieses Übereinkommens erleichtern.
 (2) Die Mitglieder erkennen an, dass Ursprungszeugnisse eine wichtige Quelle der
 Information über den Kaffeehandel darstellen. Daher übernehmen die Ausfuhrmitglieder
 die Verantwortung für die Gewährleistung der ordnungsgemässen Ausstellung und
@@ -257,6 +257,12 @@ Gruppenmitgliedschaft
 Zwei oder mehr Vertragsparteien können durch eine an den Rat und an den Depositar gerichtete entsprechende Notifikation, die an einem durch die betreffenden Vertragsparteien festzulegenden Datum und unter durch den Rat zu genehmigenden
 Voraussetzungen Geltung erlangt, erklären, dass sie an der Organisation als Mitgliedergruppe teilnehmen.
 
+5
+
+0.916.117.1
+
+Landwirtschafte Produktion
+
 Kapitel V: Die Internationale Kaffee-Organisation
 Art. 6
 
@@ -266,13 +272,6 @@ Sitz und Aufbau der Internationalen Kaffee-Organisation
 Internationale Kaffee-Organisation besteht zur Durchführung dieses Übereinkommens und zur Überwachung seiner Anwendung fort.
 (2) Der Sitz der Organisation ist London, es sei denn, der Rat beschliesse etwas
 anderes.
-
-5
-
-0.916.117.1
-
-Landwirtschaft
-
 (3) Die höchste Instanz der Organisation ist der Internationale Kaffeerat. Der Rat
 wird gegebenenfalls durch den Finanz- und Verwaltungsausschuss, den Förder- und
 Marktentwicklungsausschuss und den Projektausschuss unterstützt. Ausserdem wird
@@ -301,6 +300,12 @@ die ordnungsgemässe Durchführung dieses Übereinkommens erforderlich sind.
 der Organisation dieselben Erleichterungen hinsichtlich der Währungs- und Devisenbeschränkungen, der Unterhaltung von Bankkonten und der Überweisung von
 Geldern, wie sie den Sonderorganisationen der Vereinten Nationen gewährt werden.
 
+6
+
+Internationales Kaffee-Übereinkommen von 2007
+
+0.916.117.1
+
 Kapitel VI: Der Internationale Kaffeerat
 Art. 8
 
@@ -311,14 +316,7 @@ zusammen.
 (2) Jedes Mitglied ernennt einen Vertreter im Rat und gegebenenfalls einen oder
 mehrere Stellvertreter. Ein Mitglied kann ferner einen oder mehrere Berater für
 seinen Vertreter oder seine Stellvertreter benennen.
-
-6
-
-Internationales Kaffee-Übereinkommen von 2007
-
 Art. 9
-
-0.916.117.1
 
 Befugnisse und Aufgaben des Rates
 
@@ -349,7 +347,13 @@ Mitgliederkategorien.
 (3) Der Vorsitzende oder der den Vorsitz führende stellvertretende Vorsitzende ist
 nicht stimmberechtigt. In diesem Fall übt der jeweilige Stellvertreter das Stimmrecht
 des Mitglieds aus.
+
+7
+
+0.916.117.1
 Art. 11
+
+Landwirtschafte Produktion
 
 Tagungen des Rates
 
@@ -359,12 +363,6 @@ denen die Einberufung von Tagungen mindestens 10 Tage im Voraus erfolgt.
 Organisation statt. Wenn ein Mitglied dem Rat anbietet, die Tagung in seinem
 Hoheitsgebiet abzuhalten, und der Rat zustimmt, trägt dieses Mitglied die zusätzlichen der Organisation entstehenden Kosten, soweit sie die Kosten übersteigen, die
 bei der Abhaltung der Tagung am Sitz der Organisation entstehen.
-7
-
-0.916.117.1
-
-Landwirtschaft
-
 (3) Der Rat kann jedes Nichtmitgliedland oder jede in den Artikeln 15 und 16
 genannte Organisation einladen, an seinen Tagungen als Beobachter teilzunehmen.
 An jeder Tagung entscheidet der Rat über die Zulassung von Beobachtern.
@@ -392,6 +390,12 @@ der Durchschnittsmenge ihrer jeweiligen Kaffeeeinfuhren während der vorangegang
 nach Artikel 4 Absatz 3 funktionieren hinsichtlich der Stimmen als Einzelmitglieder;
 sie haben fünf Grundstimmen sowie zusätzliche Stimmen im Verhältnis der Durchschnittsmenge ihrer jeweiligen Kaffeeeinfuhren oder Kaffeeausfuhren während der
 vorangegangenen vier Kalenderjahre.
+8
+
+Internationales Kaffee-Übereinkommen von 2007
+
+0.916.117.1
+
 (6) Die Verteilung der Stimmen wird vom Rat zu Beginn eines jeden Kaffeejahrs
 nach Massgabe dieses Artikels festgelegt und gilt vorbehaltlich des Absatzes 7 für
 die Dauer dieses Jahres.
@@ -401,18 +405,12 @@ Mitglied nach Artikel 21 das Stimmrecht entzogen oder zurückgegeben wird.
 (8) Kein Mitglied darf zwei Drittel der Stimmen in seiner Kategorie oder mehr
 haben.
 (9) Teilstimmen sind nicht zulässig.
-
-8
-
-Internationales Kaffee-Übereinkommen von 2007
-
 Art. 13
-
-0.916.117.1
 
 Abstimmungsverfahren des Rates
 
-(1) Jedes Mitglied ist berechtigt, die Anzahl der ihm zustehenden Stimmen abzugeben, darf aber seine Stimmen nicht teilen. Mit den ihm nach Absatz 2 übertragenen Stimmen kann es jedoch anders abstimmen.
+(1) Jedes Mitglied ist berechtigt, die Anzahl der ihm zustehenden Stimmen abzugeben, darf aber seine Stimmen nicht teilen. Mit den ihm nach Absatz 2 übertragenen
+Stimmen kann es jedoch anders abstimmen.
 (2) Jedes Ausfuhrmitglied kann ein anderes Ausfuhrmitglied und jedes Einfuhrmitglied ein anderes Einfuhrmitglied schriftlich ermächtigen, auf den Sitzungen des
 Rates seine Interessen zu vertreten und sein Stimmrecht auszuüben.
 Art. 14
@@ -439,6 +437,12 @@ Zusammenarbeit mit anderen Organisationen
 (1) Der Rat kann Vereinbarungen über Konsultationen und die Zusammenarbeit mit
 den Vereinten Nationen und deren Sonderorganisationen, mit anderen in Betracht
 kommenden zwischenstaatlichen Organisationen sowie mit entsprechenden internationalen und regionalen Organisationen treffen. Er nimmt die Fazilitäten des
+9
+
+0.916.117.1
+
+Landwirtschafte Produktion
+
 Gemeinsamen Fonds für Rohstoffe sowie andere Finanzierungsquellen voll in Anspruch. Diese Vereinbarungen können finanzielle Vereinbarungen umfassen, die der
 Rat zur Erreichung der Ziele dieses Übereinkommens für zweckmässig hält. Hinsichtlich der Durchführung von Vorhaben im Rahmen solcher Vereinbarungen geht
 die Organisation jedoch keine finanziellen Verpflichtungen für Bürgschaften ein, die
@@ -446,13 +450,7 @@ einzelne Mitglieder oder andere Rechtsträger übernehmen. Kein Mitglied ist auf
 sich aus der Kreditaufnahme oder der Kreditvergabe durch ein anderes Mitglied oder
 einen anderen Rechtsträger im Zusammenhang mit solchen Vorhaben ergeben.
 (2) Soweit möglich, kann die Organisation auch von Mitgliedern, Nichtmitgliedern
-sowie Geberorganisationen und anderen Organisationen Informationen über Ent9
-
-0.916.117.1
-
-Landwirtschaft
-
-wicklungsvorhaben und -programme mit Schwerpunkt im Bereich Kaffee sammeln.
+sowie Geberorganisationen und anderen Organisationen Informationen über Entwicklungsvorhaben und -programme mit Schwerpunkt im Bereich Kaffee sammeln.
 Soweit angebracht, kann die Organisation diese Informationen mit Einverständnis
 der Betroffenen anderen Organisationen sowie Mitgliedern zur Verfügung stellen.
 Art. 16
@@ -485,6 +483,11 @@ Stellung als internationale Bedienstete, die nur der Organisation verantwortlich
 beeinträchtigen könnten. Jedes Mitglied verpflichtet sich, den ausschliesslich internationalen Charakter der Obliegenheiten des Exekutivdirektors und des Personals zu
 achten und nicht zu versuchen, diese bei der Wahrnehmung ihrer Aufgaben zu
 beeinflussen.
+10
+
+Internationales Kaffee-Übereinkommen von 2007
+
+0.916.117.1
 
 Kapitel VIII: Finanzen und Verwaltung
 Art. 18
@@ -492,13 +495,7 @@ Art. 18
 Finanz- und Verwaltungsausschuss
 
 Ein Finanz- und Verwaltungsausschuss wird gebildet. Der Rat bestimmt seine Zusammensetzung und seinen Auftrag. Dieser Ausschuss beaufsichtigt die Vorbereitung des Verwaltungshaushalts, der dem Rat zur Genehmigung vorgelegt wird,
-und führt weitere Aufgaben aus, die ihm vom Rat zugewiesen werden; unter anderem überwacht er die Einnahmen und Ausgaben sowie weitere Verwaltungsangele10
-
-Internationales Kaffee-Übereinkommen von 2007
-
-0.916.117.1
-
-genheiten der Organisation. Der Finanz- und Verwaltungsausschuss erstattet dem
+und führt weitere Aufgaben aus, die ihm vom Rat zugewiesen werden; unter anderem überwacht er die Einnahmen und Ausgaben sowie weitere Verwaltungsangelegenheiten der Organisation. Der Finanz- und Verwaltungsausschuss erstattet dem
 Rat Bericht über seine Arbeiten.
 Art. 19
 
@@ -529,7 +526,13 @@ oder die sich daraus ergebende Neuverteilung der Stimmen ausser Betracht bleibt.
 dieses Übereinkommens gemäss Artikel 42 beitritt, wird vom Rat auf der Grundlage
 der diesem Mitglied zustehenden Stimmenzahl und des für das laufende Rechnungsjahr verbleibenden Zeitabschnitts festgesetzt, ohne dass die für das laufende
 Rechnungsjahr für die übrigen Mitglieder festgesetzten Beiträge geändert werden.
+
+11
+
+0.916.117.1
 Art. 21
+
+Landwirtschafte Produktion
 
 Beitragszahlung
 
@@ -541,12 +544,6 @@ zum Verwaltungshaushalt nicht binnen sechs Monaten nach Fälligkeit des Beitrags
 nach, so wird ihm sein Stimmrecht und sein Recht zur Teilnahme an den Tagungen
 der Fachausschüsse so lange entzogen, bis der Beitrag vollständig entrichtet ist.
 Jedoch werden dem Mitglied weder seine anderen Rechte entzogen, noch wird es
-11
-
-0.916.117.1
-
-Landwirtschaft
-
 von seinen Verpflichtungen aus diesem Übereinkommen befreit, es sei denn, dass
 der Rat dies beschliesst.
 (3) Ein Mitglied, dem sein Stimmrecht nach Absatz 2 dieses Artikels zeitweilig
@@ -580,19 +577,18 @@ Art. 24
 Beseitigung von Handels- und Verbrauchshindernissen
 
 (1) Die Mitglieder anerkennen die Bedeutung einer nachhaltigen Entwicklung des
-Kaffeesektors und der Beseitigung der gegenwärtigen Hindernisse sowie der Vermeidung neuer Hindernisse für den Handel und den Verbrauch. Zugleich anerkennen sie das Recht der Mitglieder auf Regulierung und auf die Einführung neuer
-Regulierungen, um nationale gesundheits- und umweltpolitische Ziele zu erreichen,
-in Übereinstimmung mit ihren Engagements und Verpflichtungen unter internationalen Vereinbarungen, namentlich derjenigen, welche den internationalen Handel
-betreffen.
-(2) Die Mitglieder erkennen an, dass zurzeit Massnahmen angewendet werden, die
-eine Erhöhung des Kaffeeverbrauchs mehr oder weniger behindern können, insbesondere:
-
-12
+Kaffeesektors und der Beseitigung der gegenwärtigen Hindernisse sowie der Ver12
 
 Internationales Kaffee-Übereinkommen von 2007
 
 0.916.117.1
 
+meidung neuer Hindernisse für den Handel und den Verbrauch. Zugleich anerkennen sie das Recht der Mitglieder auf Regulierung und auf die Einführung neuer
+Regulierungen, um nationale gesundheits- und umweltpolitische Ziele zu erreichen,
+in Übereinstimmung mit ihren Engagements und Verpflichtungen unter internationalen Vereinbarungen, namentlich derjenigen, welche den internationalen Handel
+betreffen.
+(2) Die Mitglieder erkennen an, dass zurzeit Massnahmen angewendet werden, die
+eine Erhöhung des Kaffeeverbrauchs mehr oder weniger behindern können, insbesondere:
 (a) Einfuhrregelungen für Kaffee, einschliesslich der Präferenz- und anderen
 Zölle, Kontingente, Anwendung staatlicher Monopole und Tätigkeit amtlicher Einkaufsstellen, sowie sonstige Verwaltungsregelungen und Handelspraktiken;
 (b) Ausfuhrregelungen in Bezug auf direkte oder indirekte Subventionen und
@@ -620,6 +616,13 @@ Förderung und Marktentwicklung
 (1) Die Mitglieder anerkennen den Nutzen, sowohl für Ausfuhrmitglieder als auch
 für Einfuhrmitglieder, von Anstrengungen zur Förderung des Verbrauchs, zur Verbesserung der Qualität des Produkts und zur Entwicklung der Kaffeemärkte, auch in
 den Ausfuhrländern.
+
+13
+
+0.916.117.1
+
+Landwirtschafte Produktion
+
 (2) Förderungs- und Marktentwicklungsmassnahmen umfassen unter anderem
 Informationskampagnen, Forschung, Stärkung der Kapazitäten und Studien in Bezug auf die Erzeugung und den Verbrauch von Kaffee.
 (3) Solche Massnahmen können Teil des Jahresarbeitsprogramms des Rates sein
@@ -627,13 +630,7 @@ oder im Rahmen der Projekttätigkeiten der Organisation nach Artikel 28 erfolgen
 und sie können mit freiwilligen Beiträgen von Mitgliedern, Nichtmitgliedern, anderen Organisationen und dem privaten Sektor finanziert werden.
 (4) Ein Förder- und Marktentwicklungsausschuss wird gegründet. Der Rat legt
 dessen Zusammensetzung und Aufgaben fest.
-
-13
-
-0.916.117.1
 Art. 26
-
-Landwirtschaft
 
 Massnahmen in Bezug auf verarbeiteten Kaffee
 
@@ -666,7 +663,15 @@ genehmigten strategischen Aktionsplan festgelegt wurden.
 Genehmigung, Priorisierung und Finanzierung von Projekten fest, sowie für ihre
 Umsetzung, Überwachung und Evaluation und die Verbreitung der Ergebnisse.
 (3) An jeder Tagung des Rates berichtet der Exekutivdirektor über den Status aller
-vom Rat genehmigten Projekte, einschliesslich derjenigen in der Finanzierungsphase, in der Umsetzungsphase und derjenigen, die seit der vorangegangenen Ratstagung abgeschlossen wurden.
+vom Rat genehmigten Projekte, einschliesslich derjenigen in der Finanzierungs-
+
+14
+
+Internationales Kaffee-Übereinkommen von 2007
+
+0.916.117.1
+
+phase, in der Umsetzungsphase und derjenigen, die seit der vorangegangenen Ratstagung abgeschlossen wurden.
 (4) Ein Projektausschuss wird gebildet. Der Rat legt seine Zusammensetzung und
 seine Aufgaben fest.
 
@@ -676,13 +681,7 @@ Art. 29
 Das Beratende Direktorium des privaten Sektors
 
 (1) Das Beratende Direktorium des privaten Sektors (im Folgenden als «BDpS»
-bezeichnet) ist ein beratendes Gremium, das Empfehlungen hinsichtlich aller Kon14
-
-Internationales Kaffee-Übereinkommen von 2007
-
-0.916.117.1
-
-sultationen des Rates aussprechen und den Rat dazu auffordern kann, Angelegenheiten im Zusammenhang mit diesem Übereinkommen in Erwägung zu ziehen.
+bezeichnet) ist ein beratendes Gremium, das Empfehlungen hinsichtlich aller Konsultationen des Rates aussprechen und den Rat dazu auffordern kann, Angelegenheiten im Zusammenhang mit diesem Übereinkommen in Erwägung zu ziehen.
 (2) Das BDpS setzt sich aus acht Vertretern des privaten Sektors in Ausfuhrländern
 und acht Vertretern des privaten Sektors in Einfuhrländern zusammen.
 (3) Mitglieder des BDpS sind Vertreter von Verbänden oder Gremien, die vom Rat
@@ -704,6 +703,13 @@ Sitzung in seinem Hoheitsgebiet abzuhalten, so tritt auch das BDpS in diesem Hoh
 Sitz der Organisation entstehen.
 (7) Vorbehaltlich der Zustimmung des Rates kann das BDpS ausserordentliche
 Sitzungen abhalten.
+
+15
+
+0.916.117.1
+
+Landwirtschafte Produktion
+
 (8) Das BDpS legt dem Rat regelmässig Berichte vor.
 (9) Das BdpS legt im Einklang mit diesem Übereinkommen seine Geschäftsordnung selbst fest.
 Art. 30
@@ -716,13 +722,6 @@ Ausfuhr- und Einfuhrmitgliedern, Vertretern des privaten Sektors sowie weiteren
 interessierten Teilnehmern, einschliesslich Teilnehmern aus Nichtmitgliedstaaten,
 zusammensetzt. Der Rat stellt in Abstimmung mit dem Vorsitzenden der Konferenz
 sicher, dass die Konferenz zur Förderung der Ziele dieses Übereinkommens beiträgt.
-
-15
-
-0.916.117.1
-
-Landwirtschaft
-
 (2) Die Konferenz hat einen Vorsitzenden, der nicht von der Organisation besoldet
 wird. Der Vorsitzende wird vom Rat für einen angemessenen Zeitraum ernannt und
 wird zur Teilnahme an Sitzungen des Rates als Beobachter eingeladen.
@@ -746,6 +745,11 @@ interessierten Nichtmitgliedsländern sowie anderen Fachleuten des Bereichs zusa
 selbst.
 (3) Der Rat legt die Geschäftsordnung für das Funktionieren des Forums, die Bestimmung des Vorsitzenden und die weite Verbreitung seiner Ergebnisse fest und
 verwendet dabei soweit angemessen Mechanismen in Übereinstimmung mit Artikel 34. Der Vorsitzende erstattet dem Rat über die Ergebnisse des Forums Bericht.
+16
+
+Internationales Kaffee-Übereinkommen von 2007
+
+0.916.117.1
 
 Kapitel XII: Statistische Information, Studien und Untersuchungen
 Art. 32
@@ -755,13 +759,6 @@ Statistische Information
 (1) Die Organisation dient als Zentralstelle für die Sammlung, den Austausch und
 die Veröffentlichung:
 (a) statistischer Informationen über Weltproduktion, Preise, Ausfuhren, Einfuhren und Wiederausfuhren sowie Vertrieb und Verbrauch von Kaffee, einschliesslich Informationen über Produktion, Verbrauch, Handel und Preise
-
-16
-
-Internationales Kaffee-Übereinkommen von 2007
-
-0.916.117.1
-
 für Kaffee in verschiedenen Marktkategorien und Kaffee enthaltende Produkte; und
 (b) technischer Informationen über Anbau, Verarbeitung und Verwendung von
 Kaffee, soweit dies für zweckdienlich erachtet wird.
@@ -792,6 +789,12 @@ erleichtern und die Kaffeemengen zu ermitteln, die von jedem Ausfuhrmitglied
 ausgeführt wurden, errichtet die Organisation ein System von Ursprungszeugnissen,
 das vom Rat genehmigten Vorschriften unterliegt.
 (2) Jede Kaffeeausfuhr eines Ausfuhrmitglieds muss von einem gültigen Ursprungszeugnis begleitet sein. Die Ursprungszeugnisse müssen nach Massgabe der vom Rat
+17
+
+0.916.117.1
+
+Landwirtschafte Produktion
+
 erlassenen Vorschriften von einer von dem Mitglied benannten und von der Organisation anerkannten Stelle ausgestellt sein.
 (3) Jedes Ausfuhrmitglied notifiziert der Organisation die staatliche oder nicht
 staatliche Stelle, welche die in Absatz 2 genannten Aufgaben wahrnimmt. Die
@@ -799,12 +802,6 @@ Organisation erkennt eine nicht staatliche Stelle nach den vom Rat genehmigten
 Vorschriften ausdrücklich an.
 (4) Ein Ausfuhrmitglied kann den Rat ausnahmsweise und aus triftigen Gründen um
 Genehmigung ersuchen, dass die in den Ursprungszeugnissen enthaltenen Daten
-17
-
-0.916.117.1
-
-Landwirtschaft
-
 über seine Kaffeeausfuhren unter Verwendung einer anderen Methode an die Organisation übermittelt werden.
 Art. 34
 
@@ -836,6 +833,12 @@ Vorbereitungen für ein neues Übereinkommen
 
 (1) Der Rat kann die Möglichkeit der Aushandlung eines neuen Internationalen
 Kaffee-Übereinkommens prüfen.
+18
+
+Internationales Kaffee-Übereinkommen von 2007
+
+0.916.117.1
+
 (2) Zur Durchführung dieser Bestimmung überprüft der Rat die Fortschritte, welche
 die Organisation bei der Erreichung der in Artikel 1 genannten Ziele dieses Übereinkommens gemacht hat.
 Art. 36
@@ -845,12 +848,6 @@ Nachhaltiger Kaffeesektor
 Die Mitglieder richten ihr Augenmerk in gebührendem Masse auf die nachhaltige
 Bewirtschaftung der Kaffeeressourcen und -verarbeitung, wobei sie die Grundsätze
 und Ziele der nachhaltigen Entwicklung beachten, die in der auf der Konferenz der
-18
-
-Internationales Kaffee-Übereinkommen von 2007
-
-0.916.117.1
-
 Vereinten Nationen über Umwelt und Entwicklung 1992 in Rio De Janeiro beschlossenen Agenda 21 enthalten sind, sowie diejenigen, die am Weltgipfel für
 nachhaltige Entwicklung 2002 in Johannesburg verabschiedet wurden.
 Art. 37
@@ -885,6 +882,12 @@ die nicht durch Verhandlungen beigelegt werden kann, wird auf Antrag eines Mitgl
 (2) Der Rat legt ein Verfahren zur Beilegung von Streitigkeiten und Beschwerden
 fest.
 
+19
+
+0.916.117.1
+
+Landwirtschafte Produktion
+
 Kapitel XV: Schlussbestimmungen
 Art. 40
 
@@ -892,12 +895,6 @@ Unterzeichnung und Ratifikation, Annahme oder Genehmigung
 
 (1) Ohne anderslautende Bestimmung liegt dieses Übereinkommen vom 1. Februar
 2008 bis einschliesslich zum 31. August 2008 am Sitz des Depositars für die Vertragsparteien des Internationalen Kaffee-Übereinkommens von 2001 und für die zu
-19
-
-0.916.117.1
-
-Landwirtschaft
-
 der Tagung des Rates, auf der dieses Übereinkommen verabschiedet wurde, eingeladenen Regierungen zur Unterzeichnung auf.
 (2) Dieses Übereinkommen bedarf der Ratifikation, Annahme oder Genehmigung
 durch die Unterzeichnerregierungen nach Massgabe ihrer rechtlichen Verfahren.
@@ -927,17 +924,17 @@ Stimmen verfügen, Ratifikations-, Annahme- oder Genehmigungsurkunden hinterlegt
 nach Absatz 2 vorläufig in Kraft getreten ist und wenn die genannten erforderlichen
 Prozentsätze durch die Hinterlegung von Ratifikations-, Annahme- oder Genehmigungsurkunden erreicht worden sind.
 (2) Ist dieses Übereinkommen am 25. September 2008 noch nicht endgültig in Kraft
-getreten, tritt es an diesem Datum oder an einem Datum innerhalb der zwölf darauffolgenden Monaten vorläufig in Kraft, falls Unterzeichnerregierungen, die über die
-in Absatz 1 erwähnten Stimmen verfügen, Ratifikations-, Annahme- oder Genehmigungsurkunden hinterlegt haben oder falls sie den Depositar nach Artikel 41 benachrichtigt haben.
-(3) Ist dieses Übereinkommen am 25. September 2009 vorläufig aber noch nicht
-endgültig in Kraft getreten, endet seine vorläufige Geltung, es sei denn, diejenigen
-Unterzeichnerregierungen, die Ratifikations-, Annahme- oder Genehmigungsurkun20
+getreten, tritt es an diesem Datum oder an einem Datum innerhalb der zwölf darauf20
 
 Internationales Kaffee-Übereinkommen von 2007
 
 0.916.117.1
 
-den hinterlegt haben oder die den Depositar nach Artikel 41 benachrichtigt haben,
+folgenden Monaten vorläufig in Kraft, falls Unterzeichnerregierungen, die über die
+in Absatz 1 erwähnten Stimmen verfügen, Ratifikations-, Annahme- oder Genehmigungsurkunden hinterlegt haben oder falls sie den Depositar nach Artikel 41 benachrichtigt haben.
+(3) Ist dieses Übereinkommen am 25. September 2009 vorläufig aber noch nicht
+endgültig in Kraft getreten, endet seine vorläufige Geltung, es sei denn, diejenigen
+Unterzeichnerregierungen, die Ratifikations-, Annahme- oder Genehmigungsurkunden hinterlegt haben oder die den Depositar nach Artikel 41 benachrichtigt haben,
 beschliessen im gegenseitigen Einvernehmen, dass das Übereinkommen für eine
 spezifische Zeitperiode zwischen ihnen vorläufig in Kraft bleibt. Diese Unterzeichnerregierungen können auch im gegenseitigen Einvernehmen beschliessen, dass das
 Übereinkommen zwischen ihnen endgültig in Kraft tritt.
@@ -972,17 +969,17 @@ Art. 46
 Ausschluss
 
 Stellt der Rat fest, dass ein Mitglied seine Verpflichtungen aus diesem Übereinkommen verletzt hat, und stellt er ferner fest, dass durch diese Verletzung die
+21
+
+0.916.117.1
+
+Landwirtschafte Produktion
+
 Durchführung des Übereinkommens erheblich beeinträchtigt wird, so kann er dieses
 Mitglied aus der Organisation ausschliessen. Der Rat notifiziert diesen Beschluss
 alsbald dem Depositar. Das Mitglied verliert seine Mitgliedschaft in der Organisation und seine Eigenschaft als Vertragspartei des Übereinkommens 90 Tage nach
 dem Beschluss des Rates.
-
-21
-
-0.916.117.1
 Art. 47
-
-Landwirtschaft
 
 Kontenabrechnung mit zurücktretenden oder ausgeschlossenen
 Mitgliedern
@@ -1018,6 +1015,13 @@ gesetzt.
 lange weiter bestehen, bis die für die Liquidation der Organisation, die Abrechnung
 ihrer Konten und die Veräusserung ihrer Vermögenswerte notwendigen Entscheidungen während dieses Zeitraums getroffen sind.
 (6) Jede Entscheidung, die hinsichtlich der Geltungsdauer und/oder Ausserkraftsetzung dieses Übereinkommens getroffen wird, sowie jede Notifikation, die beim
+
+22
+
+Internationales Kaffee-Übereinkommen von 2007
+
+0.916.117.1
+
 Rat nach diesem Artikel eingeht, wird dem Depositar vom Rat ordnungsgemäss
 übermittelt.
 Art. 49
@@ -1026,13 +1030,7 @@ Art. 49
 
 (1) Der Rat kann eine Änderung dieses Übereinkommens empfehlen und teilt eine
 solche Empfehlung allen Vertragsparteien mit. Die Änderung wird 100 Tage nach
-dem Zeitpunkt für alle Mitglieder der Organisation wirksam, zu dem die Annahme22
-
-Internationales Kaffee-Übereinkommen von 2007
-
-0.916.117.1
-
-notifikationen von Vertragsparteien, die mindestens zwei Drittel der den Ausfuhrmitgliedern zustehenden Stimmen vertreten und von Vertragsparteien, die mindestens zwei Drittel der den Einfuhrmitgliedern zustehenden Stimmen vertreten, beim
+dem Zeitpunkt für alle Mitglieder der Organisation wirksam, zu dem die Annahmenotifikationen von Vertragsparteien, die mindestens zwei Drittel der den Ausfuhrmitgliedern zustehenden Stimmen vertreten und von Vertragsparteien, die mindestens zwei Drittel der den Einfuhrmitgliedern zustehenden Stimmen vertreten, beim
 Depositar eingegangen sind. Diese zwei Drittel werden auf der Grundlage der Anzahl Vertragsparteien des Übereinkommens zu dem Zeitpunkt berechnet, zu dem der
 Änderungsvorschlag an die betroffenen Vertragsparteien zur Annahme übermittelt
 wurde. Der Rat legt eine Frist fest, innerhalb der die Vertragsparteien dem Depositar
@@ -1062,7 +1060,7 @@ unterschrieben.
 
 0.916.117.1
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 Anhang
 
@@ -1124,7 +1122,7 @@ SR 0.111
 
 26
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 b)
 
@@ -1166,7 +1164,7 @@ im Fall von Fragen zur Erfüllung der Aufgaben des Depositars, die Unterzeichner
 
 Internationales Kaffee-Übereinkommen von 2007
 
-Geltungsbereich am 29. August 201310
+Geltungsbereich am 30. Juli 201510
 Vertragsstaaten
 
 Ratifikation
@@ -1176,7 +1174,7 @@ Inkrafttreten
 
 Angola
 Äthiopien
-Boliviena
+Bolivien
 Brasilien
 Burundi
 Costa Rica
@@ -1190,38 +1188,35 @@ Guatemala
 Honduras
 Indien
 Indonesien
+Japan
 Jemen
 Kamerun
 Kenia
-Kolumbienb
+Kolumbien
 Kuba
 Liberia
+Madagaskar
 Malawi
 Mexiko
 Nicaragua
 Norwegen
 Panama
-Papua-Neuguineac
+Papua-Neuguineaa
 Paraguay
 Philippinen
 Ruanda
+Russland
 Sambia
 Schweiz
 Sierra Leone
 Simbabwe
 Tansania
 Thailand
-Timor-Leste
-Togo
-Tunesien
 
 22. September 2009
 8. Juli
 2010
-
-2. Februar
-2. Februar
-
+22. September 2014
 2. Februar
 2011
 21. September 2009
@@ -1243,12 +1238,34 @@ Tunesien
 22. September 2008
 5. Februar
 2009
+23. Juli
+2015 B
 14. Juli
 2010
 17. September 2012
 22. Mai
 2008
+22. Juli
+2015
+4. Dezember 2008
+6. Oktober
+2009
+26. November 2014
+18. Juli
+2012
+8. April
+2010
+12. August
+2009
+21. September 2010
+12. März
+2009
 
+2. Februar
+2011
+2. Februar
+2011
+22. September 2014
 2. Februar
 2011
 2. Februar
@@ -1275,39 +1292,29 @@ Tunesien
 2011
 2. Februar
 2011
+23. Juli
+2015
 2. Februar
 2011
 17. September 2012
 2. Februar
 2011
-
-4. Dezember 2008
-6. Oktober
-2009
+22. Juli
+2015
+2. Februar
+2011
+2. Februar
+2011
+26. November 2014
 18. Juli
 2012
-8. April
-2010
-12. August
-2009
-21. September 2010
-12. März
-2009
-
 2. Februar
-2. Februar
-18. Juli
-2. Februar
-2. Februar
-2. Februar
-2. Februar
-
 2011
+2. Februar
 2011
-2012
+2. Februar
 2011
-2011
-2011
+2. Februar
 2011
 
 21. August
@@ -1316,6 +1323,8 @@ Tunesien
 2011 B
 17. Mai
 2012
+24. April
+2015 B
 3. August
 2011
 11. September 2009
@@ -1326,95 +1335,92 @@ Tunesien
 21. September 2010
 4. August
 2009
-5. Januar
-2009
-21. September 2010
-21. September 2010
 
 21. August
 29. März
 17. Mai
+24. April
 3. August
 2. Februar
 5. Mai
 24. Mai
 2. Februar
 2. Februar
-2. Februar
-2. Februar
-2. Februar
+
+10
 
 2013
 2011
 2012
+2015
 2011
 2011
 2011
 2012
 2011
 2011
-2011
-2011
-2011
 
-10
-
-2011
-2011
-
-AS 2011 4421 und 2013 3035. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2011 4421, 2013 3035 und 2015 2737. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 27
 
 0.916.117.1
 
-Landwirtschaft
+Landwirtschafte Produktion
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Timor-Leste
+Togo
+Tunesien
+Türkei
 Uganda
 Vereinigte Staaten
 Vietnam
 Zentralafrikanische Republik
 
+5. Januar
+2009
+21. September 2010
+21. September 2010
+28. März
+2011
 1. März
+2010
 28. August
+2008
 28. August
+2008
 24. August
-
-*
-
-a
-b
-c
-
-28
-
-Inkrafttreten
-
-2010
-2008
-2008
 2010
 
 2. Februar
 2. Februar
 2. Februar
+28. März
+2. Februar
+2. Februar
+2. Februar
 2. Februar
 
 2011
 2011
 2011
 2011
+2011
+2011
+2011
+2011
 
-Vorbehalte und Erklärungen:
+* Vorbehalte und Erklärungen:
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
 3003 Bern, bezogen werden.
-Vorläufige Anwendung des Übereinkommens seit dem 10. April 2012.
-Vorläufige Anwendung des Übereinkommens seit dem 2. Dezember 2008.
-Vorläufige Anwendung des Übereinkommens seit dem 6. November 2009.
+a Vorläufige Anwendung des Übereinkommens seit dem 6. November 2009.
+
+28
