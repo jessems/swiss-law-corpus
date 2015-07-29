@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione)"
 lang: "it"
-version: "2013-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20130829/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20130829-it-pdf-a.pdf"
+version: "2015-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20150730/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20150730-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 10 marzo 20092
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2009
 Entrato in vigore per la Svizzera il 2 febbraio 2011
 
-(Stato 29 agosto 2013)
+(Stato 30 luglio 2015)
 
 Preambolo
 I Governi Parte del presente Accordo,
@@ -51,8 +51,7 @@ mercato che può essere pregiudizievole per i produttori e i consumatori; e
 
 RU 2011 4421; FF 2009 535
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
+Dal testo originale francese.
 2
 RU 2011 4419
 
@@ -60,7 +59,7 @@ RU 2011 4419
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 prendendo atto dei vantaggi ottenuti grazie alla cooperazione internazionale scaturita
 dall’attuazione degli Accordi internazionali del 19623, 19684, 19765, 19836, 19947 e
@@ -120,6 +119,7 @@ elaborare e valutare progetti nell’interesse dei Membri e dell’economia caff
 promuovere la qualità del caffè per accrescere la soddisfazione del consumatore e i benefici per i produttori;
 
 10. incoraggiare i Membri a elaborare procedure appropriate di sicurezza alimentare nel settore caffeario;
+
 3
 4
 5
@@ -184,7 +184,7 @@ partire dal caffè torrefatto.
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 2.
 
@@ -296,7 +296,7 @@ nel settore del caffè.
 0.916.117.1
 Art. 7
 
-Agricoltura
+Produzione agricola
 
 Privilegi ed immunità
 
@@ -395,7 +395,7 @@ quorum non è ancora stato raggiunto, il Presidente può nuovamente differire pe
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 almeno altre due ore l’inizio della sessione o della riunione plenaria. Se alla fine di
 questo nuovo rinvio il quorum non è ancora stato raggiunto, si rinvia la questione sui
@@ -497,7 +497,7 @@ disposizioni degli articoli 15, 29, 30 e 31, avviare e rafforzare attività di c
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 Capitolo VII: Direttore esecutivo e personale
 Art. 17
@@ -597,7 +597,7 @@ autorizzata a farlo dai Membri; in particolare essa non è qualificata a prender
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 denaro in prestito. Nell’esercizio della sua facoltà di stipulare contratti, l’Organizzazione inserisce nei suoi contratti le condizioni del presente articolo in modo da
 farne prendere atto alle altre Parti interessate; tuttavia, qualora tali condizioni non
@@ -704,7 +704,7 @@ meno dell’equivalente del 95 per cento di caffè verde come materia prima di b
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 2) Il Direttore esecutivo presenta periodicamente al Consiglio una relazione riguardo all’osservanza delle norme del presente articolo.
 
@@ -797,7 +797,7 @@ carico del Paese responsabile di tale invito.
 0.916.117.1
 Art. 31
 
-Agricoltura
+Produzione agricola
 
 Forum consultivo sul finanziamento nel settore caffeario
 
@@ -898,7 +898,7 @@ tendenze della produzione e del consumo.
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 4) Al fine di attuare le disposizioni del paragrafo 1) del presente articolo, il Consiglio adotta un programma di lavoro annuale di studi, inchieste e rapporti, accompagnato da valutazioni riguardanti le risorse necessarie. Tali attività sono finanziate
 mediante gli accantonamenti del bilancio preventivo amministrativo o fonti non
@@ -998,7 +998,7 @@ presente Accordo a titolo provvisorio conformemente alle sue procedure giuridich
 0.916.117.1
 Art. 42
 
-Agricoltura
+Produzione agricola
 
 Entrata in vigore
 
@@ -1095,7 +1095,7 @@ vigore e prende le decisioni appropriate.
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 3) Il Consiglio può decidere di prorogare il presente Accordo oltre la data di scadenza per uno o più periodi successivi che non eccedano otto anni in totale. Il Membro che non accetta tale proroga del presente Accordo ne informa per scritto il
 Consiglio e il depositario prima dell’inizio del periodo di proroga e cessa di essere
@@ -1118,7 +1118,8 @@ Membri esportatori e le Parti contraenti aventi almeno due terzi dei voti dei Me
 importatori hanno notificato la loro accettazione al depositario. I suddetti due terzi
 sono calcolati in base al numero delle Parti contraenti dell’Accordo al momento in
 cui la proposta di emendamento è comunicata alle Parti contraenti interessate dal
-processo di accettazione. Il Consiglio fissa un termine entro il quale le Parti contraenti notificano al depositario che esse accettano l’emendamento; il Consiglio comunica il termine a tutte le Parti contraenti e al depositario. Se, allo scadere di tale
+processo di accettazione. Il Consiglio fissa un termine entro il quale le Parti contraenti notificano al depositario che esse accettano l’emendamento; il Consiglio
+comunica il termine a tutte le Parti contraenti e al depositario. Se, allo scadere di tale
 termine, le condizioni relative alla percentuale richiesta per l’entrata in vigore non
 sono soddisfatte, l’emendamento deve intendersi ritirato.
 2) Fatta salva una decisione contraria del Consiglio, se una Parte contraente non ha
@@ -1155,7 +1156,7 @@ firma.
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 Allegato
 
@@ -1218,18 +1219,12 @@ depositario
 2. chiedere al Direttore esecutivo, in qualità di principale funzionario amministrativo dell’Organizzazione internazionale del caffè, di prendere le misure necessarie per
 vigilare sull’assolvimento, da parte dell’Organizzazione, delle sue funzioni di depositario dell’Accordo del 2007 conformemente alla Convenzione di Vienna del 1969
 sul diritto dei trattati, segnatamente:
+a)
 
 9
 
-a)
-
 assicurare la custodia del testo originale dell’Accordo e dei pieni poteri che
 gli verranno consegnati;
-
-b)
-
-redigere copie certificate conformi del testo originale e provvedere alla loro
-distribuzione;
 
 RS 0.111
 
@@ -1239,7 +1234,12 @@ RS 0.111
 
 26
 
-Agricoltura
+Produzione agricola
+
+b)
+
+redigere copie certificate conformi del testo originale e provvedere alla loro
+distribuzione;
 
 c)
 
@@ -1274,18 +1274,18 @@ internazionale del caffè.
 
 Acc. internazionale del 2007 sul caffè
 
-Campo d’applicazione il 29 agosto 201310
+Campo d’applicazione il 30 luglio 201510
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Angola
-Boliviaa
+Bolivia
 Brasile
 Burundi
 Camerun
-Colombiab
+Colombia
 Costa Rica
 Côte d’Ivoire
 Cuba
@@ -1295,55 +1295,37 @@ Etiopia
 Filippine
 Gabon
 Ghana
+Giappone
 Guatemala
 Honduras
 India
 Indonesia
 Kenya
 Liberia
+Madagascar
 Malawi
 Messico
 Nicaragua
 Norvegia
 Panama
-Papua Nuova Guineac
+Papua Nuova Guineaa
 Paraguay
 Rep. Centrafricana
 Ruanda
+Russia
 Sierra Leone
 Stati Uniti
 Svizzera
 Tanzania
 Thailandia
 Timor-Leste
-Togo
-Tunisia
-Uganda
 
 22 settembre
-
-2009
-
-2 febbraio
-
-2011
-
+22 settembre
 2 febbraio
 21 settembre
 17 settembre
-
-2011
-2009
-2012
-
-2 febbraio
-2 febbraio
-17 settembre
-
-2011
-2011
-2012
-
+22 luglio
 11 dicembre
 15 ottobre
 4 dicembre
@@ -1353,18 +1335,26 @@ Uganda
 29 marzo
 25 febbraio
 17 agosto
+23 luglio
 23 marzo
 7 giugno
 22 settembre
 5 febbraio
 22 maggio
 6 ottobre
+26 novembre
 18 luglio
 8 aprile
 12 agosto
 21 settembre
 12 marzo
 
+2009
+2014
+2011
+2009
+2012
+2015
 2009
 2008
 2008
@@ -1374,18 +1364,26 @@ Uganda
 2011 A
 2009
 2009
+2015 A
 2011
 2010
 2008
 2009
 2008
 2009
+2014
 2012
 2010
 2009
 2010
 2009
 
+2 febbraio
+22 settembre
+2 febbraio
+2 febbraio
+17 settembre
+22 luglio
 2 febbraio
 2 febbraio
 2 febbraio
@@ -1395,12 +1393,14 @@ Uganda
 29 marzo
 2 febbraio
 2 febbraio
+23 luglio
 23 marzo
 2 febbraio
 2 febbraio
 2 febbraio
 2 febbraio
 2 febbraio
+26 novembre
 18 luglio
 2 febbraio
 2 febbraio
@@ -1408,6 +1408,11 @@ Uganda
 2 febbraio
 
 2011
+2014
+2011
+2011
+2012
+2015
 2011
 2011
 2011
@@ -1417,11 +1422,14 @@ Uganda
 2011
 2011
 2011
+2015
 2011
 2011
 2011
 2011
 2011
+2011
+2014
 2012
 2011
 2011
@@ -1431,36 +1439,30 @@ Uganda
 21 agosto
 24 agosto
 17 maggio
+24 aprile
 5 maggio
 28 agosto
 11 settembre
 21 settembre
 4 agosto
 5 gennaio
-21 settembre
-21 settembre
-1° marzo
 
 2013
 2010
 2012
+2015 A
 2011 A
 2008
 2009
 2010
 2009
 2009
-2010
-2010
-2010
 
 21 agosto
 2 febbraio
 17 maggio
+24 aprile
 5 maggio
-2 febbraio
-2 febbraio
-2 febbraio
 2 febbraio
 2 febbraio
 2 febbraio
@@ -1470,9 +1472,7 @@ Uganda
 2013
 2011
 2012
-2011
-2011
-2011
+2015
 2011
 2011
 2011
@@ -1484,7 +1484,7 @@ Uganda
 
 Entrata in vigore
 
-Completa quello in RU 2011 4421 e 2013 3035.
+RU 2011 4421, 2013 3035 e 2015 2737.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1492,19 +1492,27 @@ DFAE (www.dfae.admin.ch/trattati).
 
 0.916.117.1
 
-Agricoltura
+Produzione agricola
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Togo
+Tunisia
+Turchia
+Uganda
 Unione europea*
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+21 settembre
+21 settembre
+28 marzo
+1° marzo
 17 giugno
 28 agosto
 14 luglio
@@ -1513,13 +1521,15 @@ Zimbabwe
 
 *
 a
-b
-c
 
 28
 
 Entrata in vigore
 
+2010
+2010
+2011
+2010
 2008
 2008
 2010
@@ -1528,10 +1538,18 @@ Entrata in vigore
 
 2 febbraio
 2 febbraio
+28 marzo
+2 febbraio
+2 febbraio
+2 febbraio
 2 febbraio
 3 agosto
 24 maggio
 
+2011
+2011
+2011
+2011
 2011
 2011
 2011
@@ -1541,6 +1559,4 @@ Entrata in vigore
 Riserve e dichiarazioni. Le riserve e dichiarazioni non sono pubblicate nella RU. I testi
 francese e inglese sono ottenibili presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
-Applicazione provvisoria dell’Acc. dal 10 apr. 2012.
-Applicazione provvisoria dell’Acc. dal 2 dic. 2008.
 Applicazione provvisoria dell’Acc. dal 6 nov. 2009.

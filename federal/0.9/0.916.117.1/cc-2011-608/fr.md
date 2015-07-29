@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accord international de 2007 sur le café du 28 septembre 2007 (avec annexe et résolution)"
 lang: "fr"
-version: "2013-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20130829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20130829-fr-pdf-a.pdf"
+version: "2015-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20150730/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20150730-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 10 mars 20091
 Instrument de ratification suisse déposé le 11 septembre 2009
 Entré en vigueur pour la Suisse le 2 février 2011
 
-(Etat le 29 août 2013)
+(Etat le 30 juillet 2015)
 
 Préambule
 Les Gouvernements Parties au présent Accord,
@@ -45,7 +45,6 @@ le secteur privé et toutes les autres parties prenantes peut contribuer au dév
 reconnaissant qu’un meilleur accès à l’information sur le café et aux stratégies de
 gestion des risques du marché peut aider à éviter les déséquilibres entre la production et la consommation de café qui pourraient être à l’origine d’une instabilité
 marquée du marché pouvant être préjudiciable aux producteurs et aux consommateurs; et
-
 RO 2011 4421; FF 2009 573
 1
 RO 2011 4419
@@ -54,7 +53,7 @@ RO 2011 4419
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
 prenant note des avantages procurés par la coopération internationale née de la mise
 en œuvre des Accords internationaux de 19622, 19683, 19764, 19835, 19946 et 20017
@@ -151,10 +150,9 @@ visant à accroître la capacité des communautés locales et des petits product
 13. Faciliter la mise à disposition d’information sur les outils et services financiers pouvant aider les producteurs de café, y compris l’accès au crédit et
 aux méthodes de gestion des risques.
 
-Chapitre II
+Chapitre II Définitions
 Art. 2
 
-Définitions
 Définitions
 
 Aux fins du présent Accord:
@@ -187,7 +185,7 @@ café torréfié et présentés sous forme liquide; et
 0.916.117.1
 g)
 
-Agriculture
+Production agricole
 
 Café soluble désigne les solides, déshydratés et solubles dans l’eau,
 obtenus à partir du café torréfié.
@@ -222,13 +220,15 @@ Membre signifie une Partie Contractante.
 
 7.
 
-Membre exportateur ou pays exportateur désigne respectivement un Membre ou un pays qui est exportateur net de café, c’est-à-dire un Membre ou un
-pays dont les exportations dépassent les importations.
+Membre exportateur ou pays exportateur désigne respectivement un
+Membre ou un pays qui est exportateur net de café, c’est-à-dire un Membre
+ou un pays dont les exportations dépassent les importations.
 
 8.
 
-Membre importateur ou pays importateur désigne respectivement un Membre ou un pays qui est importateur net de café, c’est-à-dire un Membre ou un
-pays dont les importations dépassent les exportations.
+Membre importateur ou pays importateur désigne respectivement un
+Membre ou un pays qui est importateur net de café, c’est-à-dire un Membre
+ou un pays dont les importations dépassent les exportations.
 
 9.
 
@@ -236,15 +236,14 @@ Majorité répartie signifie un vote requérant 70 % au moins des voix exprimée
 voix exprimées par les Membres importateurs présents votant, comptées
 séparément.
 
-10. Dépositaire signifie l’organisation intergouvernementale ou la Partie
-Contractante à l’Accord international de 2001 sur le Café désignée par décision du Conseil dans le cadre de l’Accord international de 2001 sur le Café,
-prise par consensus avant le 31 janvier 2008 au plus tard. Cette décision fait
-partie intégrante du présent Accord.
+10. Dépositaire signifie l’organisation intergouvernementale ou la Partie Contractante à l’Accord international de 2001 sur le Café désignée par décision
+du Conseil dans le cadre de l’Accord international de 2001 sur le Café, prise
+par consensus avant le 31 janvier 2008 au plus tard. Cette décision fait partie
+intégrante du présent Accord.
 
-Chapitre III
+Chapitre III Engagements généraux des membres
 Art. 3
 
-Engagements généraux des membres
 Engagements généraux des Membres
 
 1) Les Membres s’engagent à prendre toutes les mesures nécessaires pour leur
@@ -268,10 +267,9 @@ caféière mondiale. En conséquence, les Membres importateurs s’engagent à f
 des informations régulières et précises sur les réexportations, sous la forme et de la
 manière qui sont déterminées par le Conseil.
 
-Chapitre IV
+Chapitre IV Membres
 Art. 4
 
-Membres
 Membres de l’Organisation
 
 1) Chaque Partie Contractante constitue un seul et même Membre de l’Organisation.
@@ -288,10 +286,9 @@ Deux Parties Contractantes ou plus peuvent, par notification appropriée adress�
 Conseil et au dépositaire, prenant effet à une date spécifiée par les Parties Contractantes intéressées et aux conditions fixées par le Conseil, déclarer qu’elles sont
 Membres de l’Organisation en tant que groupe.
 
-Chapitre V
+Chapitre V Organisation internationale du café
 Art. 6
 
-Organisation internationale du café
 Siège et structure de l’Organisation internationale du Café
 
 1) L’Organisation internationale du Café créée par l’Accord international de 1962
@@ -303,7 +300,7 @@ surveiller le fonctionnement.
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
 3) Le Conseil international du Café est l’autorité suprême de l’Organisation. Le
 Conseil bénéficie du concours, le cas échéant, du Comité des finances et de
@@ -345,16 +342,14 @@ monétaires ou de change, le maintien de comptes bancaires et le transfert de fo
 que celles qui sont accordées aux institutions spécialisées de l’Organisation des
 Nations Unies.
 
-Chapitre VI
+Chapitre VI Conseil international du café
 Art. 8
 
-Conseil international du café
 Composition du Conseil international du Café
 
 1) Le Conseil international du Café est composé de tous les Membres de l’Organisation.
 2) Chaque Membre nomme un représentant au Conseil et, s’il le désire, un ou
-plusieurs suppléants. En outre, chaque Membre peut désigner un ou plusieurs
-conseillers pour accompagner son représentant ou ses suppléants.
+plusieurs suppléants. En outre, chaque Membre peut désigner un ou plusieurs conseillers pour accompagner son représentant ou ses suppléants.
 
 6
 
@@ -412,7 +407,7 @@ art. 15 et 16 à assister à n’importe laquelle de ses sessions en qualité d�
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
 A chaque session, le Conseil statue sur les demandes d’admission à titre d’observateur.
 4) Le quorum exigé pour toute réunion du Conseil destinée à prendre des décisions
@@ -447,9 +442,7 @@ quatre années civiles précédentes.
 6) Le Conseil répartit les voix au début de chaque année caféière en vertu du présent article et cette répartition reste en vigueur pendant l’année en question, sauf
 dans les cas prévus au par. 7) du présent article.
 7) Quand un changement survient dans la participation à l’Organisation ou si les
-droits de vote d’un Membre sont suspendus ou rétablis en vertu de l’art. 21, le
-Conseil procède à une nouvelle répartition des voix, qui obéit aux dispositions du
-présent article.
+droits de vote d’un Membre sont suspendus ou rétablis en vertu de l’art. 21, le Conseil procède à une nouvelle répartition des voix, qui obéit aux dispositions du présent article.
 8) Aucun Membre n’a les deux tiers ou plus des deux tiers des voix de sa catégorie.
 9) Il ne peut y avoir de fraction de voix.
 
@@ -513,9 +506,11 @@ consentis par tout autre Membre ou toute autre entité dans le cadre de tels pro
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
-2) Lorsque cela est possible, l’Organisation peut recueillir auprès des pays Membres, des pays non membres et des agences donatrices et autres agences, des informations sur les projets et programmes de développement centrés sur le secteur
+2) Lorsque cela est possible, l’Organisation peut recueillir auprès des pays
+Membres, des pays non membres et des agences donatrices et autres agences, des
+informations sur les projets et programmes de développement centrés sur le secteur
 caféier. Le cas échéant et avec l’accord des parties en cause, l’Organisation peut
 mettre ces informations à la disposition de ces autres organisations ainsi que des
 Membres.
@@ -600,7 +595,7 @@ autres Membres pour l’exercice en cours restent inchangées.
 0.916.117.1
 Art. 21
 
-Agriculture
+Production agricole
 
 Versement des cotisations
 
@@ -640,10 +635,9 @@ financier, le Conseil est saisi d’un état, vérifié par expert agréé, de l
 des revenus et des dépenses de l’Organisation pendant cet exercice financier. Cet
 état est présenté au Conseil pour approbation dès sa prochaine session.
 
-Chapitre IX
+Chapitre IX Promotion et développement des marchés
 Art. 24
 
-Promotion et développement des marchés
 Elimination des obstacles au commerce et à la consommation
 
 1) Les Membres reconnaissent l’importance du développement durable du secteur
@@ -677,14 +671,13 @@ présent article, les Membres s’efforcent de poursuivre la réduction des tari
 café ou de prendre d’autres mesures pour éliminer les obstacles à l’augmentation de
 la consommation.
 4) En considération de leur intérêt commun, les Membres s’engagent à rechercher
-les moyens par lesquels les obstacles au développement du commerce et de la
-consommation mentionnés au par. 2) du présent article pourraient être progressivement réduits et à terme, dans la mesure du possible, éliminés, ou les moyens par
-lesquels leurs effets pourraient être substantiellement diminués.
+les moyens par lesquels les obstacles au développement du commerce et de la consommation mentionnés au par. 2) du présent article pourraient être progressivement
+réduits et à terme, dans la mesure du possible, éliminés, ou les moyens par lesquels
+leurs effets pourraient être substantiellement diminués.
 5) Eu égard aux engagements contractés aux termes du par. 4) du présent article, les
 Membres informent chaque année le Conseil de toutes les mesures qu’ils ont prises
 en vue de donner suite aux dispositions de cet article.
-6) Le Directeur exécutif prépare périodiquement une étude des obstacles à la
-consommation, qui est passée en revue par le Conseil.
+6) Le Directeur exécutif prépare périodiquement une étude des obstacles à la consommation, qui est passée en revue par le Conseil.
 7) Pour atteindre les objectifs visés dans le présent article, le Conseil peut faire des
 recommandations aux Membres qui lui font rapport aussitôt que possible sur les
 mesures qu’ils ont prises en vue de mettre en œuvre les recommandations en question.
@@ -702,10 +695,9 @@ capacités et des études ayant trait à la production et à la consommation de 
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
-3) De telles activités peuvent figurer dans le programme annuel de travail du
-Conseil ou parmi les activités de l’Organisation en matière de projets mentionnées à
+3) De telles activités peuvent figurer dans le programme annuel de travail du Conseil ou parmi les activités de l’Organisation en matière de projets mentionnées à
 l’art. 28 et peuvent être financées par des contributions volontaires des Membres,
 des non membres, d’autres organisations et du secteur privé.
 4) Un Comité de promotion et de développement des marchés est établi. Le Conseil
@@ -730,10 +722,9 @@ de l’équivalent de 95 % de café vert comme matière première de base.
 2) Le Directeur exécutif soumet périodiquement au Conseil un rapport sur la
 manière dont sont observées les dispositions du présent article.
 
-Chapitre X
+Chapitre X Activités de l’organisation en matière de projets
 Art. 28
 
-Activités de l’organisation en matière de projets
 Elaboration et financement de projets
 
 1) Les Membres et le Directeur exécutif peuvent soumettre des propositions de
@@ -753,12 +744,11 @@ attente de financement, ceux en cours de mise en œuvre ou terminés depuis la d
 
 Ac. international de 2007 sur le café
 
-Chapitre XI
-Art. 29
-
 0.916.117.1
 
-Secteur privé du café
+Chapitre XI Secteur privé du café
+Art. 29
+
 Comité consultatif du secteur privé
 
 1) Le Comité consultatif du secteur privé (ci-après dénommé le CCSP) est un
@@ -807,7 +797,7 @@ privé et des autres participants intéressés, y compris les participants de pa
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
 membres. Le Conseil s’assure, avec la collaboration du Président de la Conférence,
 que la Conférence contribue à promouvoir l’objet du présent Accord.
@@ -904,23 +894,21 @@ appropriée, demander au Conseil d’autoriser que les données ayant trait à s
 0.916.117.1
 Art. 34
 
-Agriculture
+Production agricole
 
 Etudes, enquêtes et rapports
 
 1) Dans le but d’aider les Membres, l’Organisation favorise la préparation d’études,
 d’enquêtes, de rapports techniques et d’autres documents sur des aspects pertinents
 du secteur du café.
-2) Il peut s’agir notamment de travaux sur les conditions économiques de la production et de la distribution de café, l’analyse de la chaîne de valeur du café, les approches de la gestion des risques financiers et autres, l’incidence des mesures prises par
-les gouvernements sur la production et la consommation de café, les aspects liés à la
-durabilité du secteur caféier, les liens entre le café et la santé et les possibilités de
-développement des marchés du café dans ses usages traditionnels et éventuellement
-par de nouveaux usages.
+2) Il peut s’agir notamment de travaux sur les conditions économiques de la production et de la distribution de café, l’analyse de la chaîne de valeur du café, les approches de la gestion des risques financiers et autres, l’incidence des mesures prises
+par les gouvernements sur la production et la consommation de café, les aspects liés
+à la durabilité du secteur caféier, les liens entre le café et la santé et les possibilités
+de développement des marchés du café dans ses usages traditionnels et éventuellement par de nouveaux usages.
 3) L’information recueillie, classée, analysée et diffusée peut également comprendre, lorsque cela est techniquement réalisable:
 a)
 
-les volumes et les prix des cafés en fonction de facteurs comme les différences de zones géographiques et de conditions de production liées à la qualité;
-et
+les volumes et les prix des cafés en fonction de facteurs comme les différences de zones géographiques et de conditions de production liées à la qualité; et
 
 b)
 
@@ -1008,7 +996,7 @@ gouvernements signataires, conformément à leurs procédures juridiques.
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
 3) Sauf dans les cas prévus par l’art. 42, les instruments de ratification, d’acceptation ou d’approbation seront déposés auprès du dépositaire au plus tard le 30 septembre 2008. Cependant, le Conseil peut décider d’accorder des prorogations de
 délai aux gouvernements signataires qui ne sont pas en mesure de déposer leurs
@@ -1030,12 +1018,14 @@ Entrée en vigueur
 
 1) Le présent Accord entrera en vigueur à titre définitif quand des gouvernements
 signataires détenant au moins les deux tiers des voix des Membres exportateurs, et
-des gouvernements signataires détenant au moins les deux tiers des voix des Membres importateurs, selon la répartition à la date du 28 septembre 2007, sans qu’il soit
-fait référence à une suspension éventuelle au titre de l’art. 21, auront déposé des
-instruments de ratification, d’acceptation ou d’approbation. A défaut, le présent
-Accord entrera en vigueur à titre définitif à n’importe quel moment s’il est provisoirement en vigueur conformément aux dispositions du par. 2) du présent article et si
-les conditions concernant le pourcentage sont satisfaites par le dépôt des instruments
-de ratification, d’acceptation ou d’approbation.
+des gouvernements signataires détenant au moins les deux tiers des voix des
+Membres importateurs, selon la répartition à la date du 28 septembre 2007, sans
+qu’il soit fait référence à une suspension éventuelle au titre de l’art. 21, auront
+déposé des instruments de ratification, d’acceptation ou d’approbation. A défaut, le
+présent Accord entrera en vigueur à titre définitif à n’importe quel moment s’il est
+provisoirement en vigueur conformément aux dispositions du par. 2) du présent
+article et si les conditions concernant le pourcentage sont satisfaites par le dépôt des
+instruments de ratification, d’acceptation ou d’approbation.
 2) Si le présent Accord n’est pas entré en vigueur définitivement le 25 septembre
 2008, il entre en vigueur provisoirement ce même jour ou n’importe quel jour dans
 les douze mois suivants, sous réserve que des gouvernements signataires détenant le
@@ -1047,15 +1037,15 @@ le 25 septembre 2009, il cesse d’être en vigueur provisoirement à moins que 
 gouvernements signataires qui ont déposé des instruments de ratification, d’acceptation ou d’approbation, ou qui ont notifié le dépositaire conformément aux dispositions de l’art. 41, décident, d’un commun accord, qu’il continue d’être en vigueur
 provisoirement pour une durée spécifique. Ces gouvernements signataires peuvent
 également décider, d’un commun accord, que le présent Accord entrera définitivement en vigueur entre eux.
-4) Si le présent Accord n’est pas entré en vigueur, provisoirement ou définitivement, le 25 septembre 2009 conformément aux dispositions du par. 1) ou du par. 2)
+4) Si le présent Accord n’est pas entré en vigueur, provisoirement ou définitivement, le 25 septembre 2009 conformément aux dispositions du par. 1) ou du
 20
 
 Ac. international de 2007 sur le café
 
 0.916.117.1
 
-du présent article, les gouvernements signataires qui ont déposé des instruments de
-ratification, d’acceptation ou d’approbation, conformément à leurs lois et règlements, peuvent, d’un commun accord, décider qu’il entrera définitivement en
+par. 2) du présent article, les gouvernements signataires qui ont déposé des instruments de ratification, d’acceptation ou d’approbation, conformément à leurs lois et
+règlements, peuvent, d’un commun accord, décider qu’il entrera définitivement en
 vigueur entre eux.
 Art. 43
 
@@ -1066,7 +1056,9 @@ Membre de l’Organisation des Nations Unies ou d’une de ses institutions spé
 l’art. 4 peut adhérer au présent Accord selon les procédures que fixe le Conseil.
 2) Les instruments d’adhésion sont déposés auprès du dépositaire. L’adhésion prend
 effet au moment du dépôt de l’instrument.
-3) Dès le dépôt d’un instrument d’adhésion, toute organisation intergouvernementale telle que définie au par. 3) de l’art. 4, dépose une déclaration confirmant sa compétence exclusive pour les questions visées par le présent Accord. Les Etats Membres de ladite organisation n’ont pas qualité pour devenir Partie Contractante au
+3) Dès le dépôt d’un instrument d’adhésion, toute organisation intergouvernementale telle que définie au par. 3) de l’art. 4, dépose une déclaration confirmant sa
+compétence exclusive pour les questions visées par le présent Accord. Les Etats
+Membres de ladite organisation n’ont pas qualité pour devenir Partie Contractante au
 présent Accord.
 Art. 44
 
@@ -1102,7 +1094,7 @@ lui semble équitable.
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
 2) Un Membre qui a cessé de participer au présent Accord n’a droit à aucune part
 du produit de la liquidation ou des autres avoirs de l’Organisation; il ne peut non
@@ -1178,7 +1170,7 @@ ont signé le présent Accord aux dates qui figurent en regard de leur signature
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
 Annexe
 
@@ -1233,18 +1225,12 @@ l’Accord international de 2007 sur le Café.
 pour veiller à ce que l’Organisation s’acquitte de ses fonctions de dépositaire de
 l’Accord de 2007 conformément à la Convention de Vienne de 1969 sur le droit des
 traités, notamment:
+a)
 
 8
 
-a)
-
 Assurer la garde du texte original de l’Accord et des pleins pouvoirs qui lui
 seraient remis.
-
-b)
-
-Etablir des copies certifiées conformes du texte original de l’Accord et les
-distribuer.
 
 RS 0.111
 
@@ -1254,7 +1240,12 @@ RS 0.111
 
 26
 
-Agriculture
+Production agricole
+
+b)
+
+Etablir des copies certifiées conformes du texte original de l’Accord et les
+distribuer.
 
 c)
 
@@ -1289,20 +1280,18 @@ En cas de questions au sujet de l’accomplissement des fonctions du dépositair
 
 Ac. international de 2007 sur le café
 
-Champ d’application le 29 août 20139
+Champ d’application le 30 juillet 20159
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
 Angola
-Bolivie a
+Bolivie
 Brésil
 Burundi
 Cameroun
-Colombie b
+Colombie
 Costa Rica
 Cuba
 Côte d’Ivoire
@@ -1316,42 +1305,33 @@ Guatemala
 Honduras
 Inde
 Indonésie
+Japon
 Kenya
 Libéria
+Madagascar
 Malawi
 Mexique
 Nicaragua
 Norvège
 Ouganda
 Panama
-Papouasie-Nouvelle-Guinée c
+Papouasie-Nouvelle-Guinée a
 Paraguay
 Philippines
 République centrafricaine
+Russie
 Rwanda
 Sierra Leone
 Suisse
 Tanzanie
 Thaïlande
-Timor-Leste
-Togo
-Tunisie
 
-22 septembre 2009
-
+22 septembre
+22 septembre
 2 février
-
-2 février
-2011
-21 septembre 2009
-17 septembre 2012
-
-2 février
-2011
-2 février
-2011
-17 septembre 2012
-
+21 septembre
+17 septembre
+22 juillet
 11 décembre
 4 décembre
 15 octobre
@@ -1365,8 +1345,10 @@ Tunisie
 7 juin
 22 septembre
 5 février
+23 juillet
 22 mai
 6 octobre
+26 novembre
 18 juillet
 8 avril
 12 août
@@ -1374,6 +1356,12 @@ Tunisie
 1er mars
 12 mars
 
+2009
+2014
+2011
+2009
+2012
+2015
 2009
 2008
 2008
@@ -1387,8 +1375,10 @@ Tunisie
 2010
 2008
 2009
+2015 A
 2008
 2009
+2014
 2012
 2010
 2009
@@ -1396,6 +1386,12 @@ Tunisie
 2010
 2009
 
+2 février
+22 septembre
+2 février
+2 février
+17 septembre
+22 juillet
 2 février
 2 février
 2 février
@@ -1409,8 +1405,10 @@ Tunisie
 2 février
 2 février
 2 février
+23 juillet
 2 février
 2 février
+26 novembre
 18 juillet
 2 février
 2 février
@@ -1419,6 +1417,11 @@ Tunisie
 2 février
 
 2011
+2014
+2011
+2011
+2012
+2015
 2011
 2011
 2011
@@ -1432,7 +1435,10 @@ Tunisie
 2011
 2011
 2011
+2015
 2011
+2011
+2014
 2012
 2011
 2011
@@ -1443,46 +1449,38 @@ Tunisie
 21 août
 29 mars
 24 août
+24 avril
 17 mai
 5 mai
 11 septembre
 21 septembre
 4 août
-5 janvier
-21 septembre
-21 septembre
 
 2013
 2011 A
 2010
+2015 A
 2012
 2011 A
 2009
 2010
 2009
-2009
-2010
-2010
 
 21 août
 29 mars
 2 février
+24 avril
 17 mai
 5 mai
 2 février
 2 février
 2 février
-2 février
-2 février
-2 février
 
 2013
 2011
 2011
+2015
 2012
-2011
-2011
-2011
 2011
 2011
 2011
@@ -1490,9 +1488,9 @@ Tunisie
 
 9
 
-2011
+Entrée en vigueur
 
-RO 2011 4421, 2013 3035.
+RO 2011 4421, 2013 3035, 2015 2737.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1500,35 +1498,39 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.916.117.1
 
-Agriculture
+Production agricole
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Timor-Leste
+Togo
+Tunisie
+Turquie
 Union européenne*
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+5 janvier
+21 septembre
+21 septembre
+28 mars
 17 juin
 28 août
 14 juillet
 3 août
 24 mai
 
-*
-
-a
-b
-c
-
-28
-
 Entrée en vigueur
 
+2009
+2010
+2010
+2011
 2008
 2008
 2010
@@ -1538,6 +1540,10 @@ Entrée en vigueur
 2 février
 2 février
 2 février
+28 mars
+2 février
+2 février
+2 février
 3 août
 24 mai
 
@@ -1545,12 +1551,16 @@ Entrée en vigueur
 2011
 2011
 2011
+2011
+2011
+2011
+2011
 2012
 
-Réserves et déclarations:
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais peuvent être obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne.
-Application provisoire de l’accord à partir du 10 avril 2012.
-Application provisoire de l’accord à partir du 2 décembre 2008.
-Application provisoire de l’accord dès le 6 novembre 2009.
+* Réserves et déclarations:
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+peuvent être obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
+a Application provisoire de l’accord dès le 6 novembre 2009.
+
+28
