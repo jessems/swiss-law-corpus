@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2015-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150430/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150430-de-pdf-a.pdf"
+version: "2015-07-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20150730/de/pdf-a/fedlex-data-admin-ch-eli-cc-2015-93-20150730-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015
 Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015
 In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 30. April 2015)
+(Stand am 30. Juli 2015)
 
 Präambel
 Die Vertragsstaaten dieses Vertrags,
@@ -47,7 +47,7 @@ Generalversammlung vom 6. Dezember 1991;
 
 AS 2015 595; BBl 2014 1541
 1
-Übersetzung des französischen Originaltextes
+Übersetzung des französischen Originaltextes.
 2
 AS 2015 593
 3
@@ -767,7 +767,7 @@ Geschehen zu New York am 2. April 2013.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 30. Januar 201515
+Geltungsbereich am 30. Juli 201515
 Vertragsstaaten
 
 Ratifikation
@@ -779,14 +779,18 @@ Antigua und Barbuda
 Argentinien
 Australien
 Bahamas
+Barbados
 Belgien*
+Belize
 Bosnien und Herzegowina
 Bulgarien
 Burkina Faso
 Costa Rica
-Deutschland
-Dominikanische Republik
+Côte d’Ivoire
 Dänemarka
+Deutschland
+Dominica
+Dominikanische Republik
 El Salvador
 Estland
 Finnland
@@ -801,20 +805,16 @@ Jamaika
 Japan
 Kroatien
 Lettland
+Liberia
 Liechtenstein*
 Litauen
 Luxemburg
 Mali
 Malta
+Mauritius
 Mazedonien
 Mexiko
 Montenegro
-Neuseeland* b
-Niederlande
-Karibische Gebiete (Bonaire,
-Sint Eustatius und Saba)
-Nigeria
-Norwegen
 
 19. März
 2014
@@ -824,19 +824,27 @@ Norwegen
 3. Juni
 2014
 25. September 2014
+20. Mai
+2015
 3. Juni
 2014
+19. März
+2015
 25. September 2014
 2. April
 2014
 3. Juni
 2014
 25. September 2013
+26. Februar
+2015
 2. April
 2014
+2. April
+2014
+21. Mai
+2015
 7. August
-2014
-2. April
 2014
 2. April
 2014
@@ -866,6 +874,8 @@ Norwegen
 2014
 2. April
 2014
+21. April
+2015
 16. Dezember 2014
 18. Dezember 2014
 3. Juni
@@ -873,26 +883,34 @@ Norwegen
 3. Dezember 2013
 2. April
 2014
+23. Juli
+2015
 6. März
 2014
 25. September 2013
 18. August
 2014
-2. September 2014
-18. Dezember 2014
 
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+18. August
+2015
+24. Dezember 2014
+17. Juni
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+27. Mai
+2015
 24. Dezember 2014
 24. Dezember 2014
-24. Dezember 2014
+19. August
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -909,23 +927,15 @@ Norwegen
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+20. Juli
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
-24. Dezember 2014
-14. Dezember 2014
-
-18. Dezember 2014
-12. August
-2013
-12. Februar
-2014
-
+21. Oktober
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
@@ -934,8 +944,8 @@ Norwegen
 
 16
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2015 595 1291 und 2733. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.518.61
 
@@ -947,12 +957,21 @@ Ratifikation
 
 Inkrafttreten
 
+Neuseeland* b
+Niederlande
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Niger
+Nigeria
+Norwegen
 Österreich
 Panama
+Paraguay
 Polen
 Portugal
 Rumänien
 Samoa
+San Marino
 Schweden
 Schweiz*
 Senegal
@@ -966,21 +985,39 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Trinidad und Tobago
+Tschad
 Tschechische Republik
 Ungarn
 Uruguay
 Vereinigtes Königreich
 
+2. September 2014
+18. Dezember 2014
+
+24. Dezember 2014
+14. Dezember 2014
+
+18. Dezember 2014
+24. Juli
+2015
+12. August
+2013
+12. Februar
+2014
 3. Juni
 2014
 11. Februar
 2014
+9. April
+2015
 17. Dezember 2014
 25. September 2014
 2. April
 2014
 3. Juni
 2014
+29. Juli
+2015
 16. Juni
 2014
 30. Januar
@@ -1001,6 +1038,8 @@ Vereinigtes Königreich
 2014
 22. Dezember 2014
 25. September 2013
+25. März
+2015
 25. September 2014
 2. April
 2014
@@ -1009,11 +1048,20 @@ Vereinigtes Königreich
 2014
 
 24. Dezember 2014
+22. Oktober
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+8. Juli
+2015
 24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+24. Dezember 2014
+27. Oktober
+2015
 24. Dezember 2014
 30. April
 2015
@@ -1028,6 +1076,8 @@ Vereinigtes Königreich
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
+23. Juni
+2015
 24. Dezember 2014
 24. Dezember 2014
 24. Dezember 2014
