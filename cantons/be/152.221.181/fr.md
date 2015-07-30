@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/126862/fr"
+version: "2015-07-31"
+source: "https://www.lexfind.ch/tolv/126865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -210,8 +210,7 @@ d'organisation de la Direction; [Teneur du 25. 5. 2011]
 
 g
 
-met en œuvre le programme Education et culture et prend les décisions y afférentes; [Teneur du
-25. 5. 2011]
+... [Abrogée le 25. 5. 2011]
 
 h
 
@@ -655,6 +654,6 @@ administratives; en vigueur dès le 1. 1. 2009
 3.3.2010 O
 ROB 10–27 (II.); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2010
 25.5.2011 O
-ROB 11–53; en vigueur dès le 1. 6. 2011
+ROB 11–53; en vigueur dès le 1. 6. 2011; L'article 9, alinéa 1, lettre g est abrogé le 31 juillet 2015
 10.1.2013 O
 ROB 13–9 (art. 38); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2013
