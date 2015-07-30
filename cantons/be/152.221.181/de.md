@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/126862/de"
+version: "2015-07-31"
+source: "https://www.lexfind.ch/tolv/126865/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -143,17 +143,6 @@ zusammen.
 unterstellten Mitarbeiterinnen und Mitarbeiter schriftlich fest und umschreiben die Organisation und die Abläufe ihrer Organisation
 die Regelung der Direktorin oder des Direktors über die Organisation und die Führung der Ergänzung bedarf. Diese Bestimmunge
 Vorsteherinnen und Vorsteher von Stäben, Fachbereichen, Abteilungen und Unterabteilungen. [Fassung vom 5. 3. 2008]
-Art. 8
-Französischsprachige stellvertretende Generalsekretärin oder französischsprachiger stellvertretender Generalsekretär
-
-1 Die französischsprachige stellvertretende Generalsekretärin oder der französischsprachige stellvertretende Generalsekretär ist
-
-Koordination verantwortlich und sorgt für die Erfüllung der Aufgaben in diesem Bereich. Sie oder er arbeitet dabei mit den Organis
-Verwaltung sowie mit verwaltungsexternen Stellen zusammen.
-
-2 Die französischsprachige stellvertretende Generalsekretärin oder der französischsprachige stellvertretende Generalsekretär lei
-
-Koordinationskonferenz.
 4. Aufgaben der Organisationseinheiten
 Art. 9
 Generalsekretariat (GS ERZ)
@@ -189,7 +178,7 @@ Planungs- und Organisationsfragen der Direktion, [Fassung vom 25. 5. 2011]
 
 g
 
-setzt das Programm Bildung und Kultur um und trifft die entsprechenden Entscheide und Verfügungen, [Fassung vom 25. 5. 2
+... [Aufgehoben am 25. 5. 2011]
 
 h
 
@@ -573,6 +562,6 @@ BAG 08–122, in Kraft am 1. 1. 2009
 3.3.2010 V
 über die Anstellung der Lehrkräfte, BAG 10–27 (II.), in Kraft am 1. 8. 2010
 25.5.2011 V
-BAG 11–53, in Kraft am 1. 6. 2011
+BAG 11–53, in Kraft am 1. 6. 2011; Artikel 9 Absatz 1 Buchstabe g tritt auf den 31. Juli 2015 ausser Kraft.
 10.1.2013 V
 Volksschulverordnung, BAG 13–9 (Art. 38), in Kraft am 1. 8. 2013
