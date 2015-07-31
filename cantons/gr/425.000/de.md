@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.000"
 title: "Gesetz über die Mittelschulen im Kanton Graubünden"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/47469/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/47471/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8908"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz über die Mittelschulen im Kanton Graubünden
 (Mittelschulgesetz)
-Vom 7. Oktober 1962 (Stand 1. August 2013)
+Vom 7. Oktober 1962 (Stand 1. August 2015)
 
 Vom Volke angenommen am 7. Oktober 19621)
 
@@ -71,18 +71,42 @@ Schularztdienst
 1
 Der schulärztliche Dienst wird in allen Mittelschulen nach den Vorschriften des
 Bundes und des Kantons durchgeführt.1) Kontrolluntersuchungen sind obligatorisch.
+Art. 3ter *
+Zusammenarbeit
+1
+Die Regierung beschliesst im Geltungsbereich dieses Gesetzes über den Abschluss
+verwaltungsrechtlicher Vereinbarungen, insbesondere von Schulgeldvereinbarungen
+und solcher über die Zusammenarbeit sowie die Koordination mit anderen Kantonen
+und mit dem Ausland, einschliesslich deren Finanzierung.
+2
+Der Kanton trägt die Kosten, welche sich aus verwaltungsrechtlichen Vereinbarungen ergeben.
+Art. 3quater * Besonderer Förderbedarf
+1
+Schüler mit besonderem Förderbedarf haben Anspruch auf Fördermassnahmen
+gemäss Artikel 43 Absatz 2 Litera a bis c des Schulgesetzes.
+Art. 3quinquies * Besondere Talente
+1
+Die Mittelschulen können Schüler mit besonderen Talenten insbesondere im Bereich Sport fördern. Das Förderprogramm ist der Regierung zur Genehmigung einzureichen.
 
 2. Die Bündner Kantonsschule
 Art. 4 *
-Zweck
+Auftrag *
 1
-Die Kantonsschule in Chur vermittelt in ihren Abteilungen
-a)
-eine abgeschlossene Mittelschulbildung als Vorbereitung auf ein Hochschulstudium oder auf eine berufliche Ausbildung;
-b)
-eine berufliche Ausbildung
-und fördert auf christlicher Grundlage die geistig-seelische und körperliche Entwicklung der Schüler. Sie betont über der kulturellen, sprachlichen und konfessionellen
-Mannigfaltigkeit des Landes das Einigende und Gemeinsame und soll von den Angehörigen aller Bekenntnisse ohne Beeinträchtigung der Glaubens- und Gewissensfreiheit besucht werden können.
+Die Kantonsschule in Chur vermittelt in ihren Abteilungen eine Mittelschulbildung
+als Vorbereitung auf ein Hochschulstudium. *
+a) * …
+1)
+
+2
+
+Vgl. dazu RV über den schulärztlichen Dienst, BR 421.800
+
+425.000
+b) * …
+2
+Sie fördert auf christlicher Grundlage die geistig-seelische und körperliche Entwicklung der Schüler. Sie betont über der kulturellen, sprachlichen und konfessionellen Mannigfaltigkeit des Landes das Einigende und Gemeinsame und soll von
+den Angehörigen aller Bekenntnisse ohne Beeinträchtigung der Glaubens- und
+Gewissensfreiheit besucht werden können. *
 Art. 5 *
 Organisation
 1
@@ -91,41 +115,33 @@ a)
 das Gymnasium mit einer Dauer von sechs beziehungsweise vier Jahren;
 b)
 die Handelsmittelschule;
-c)
-die Fachmittelschule.
+c) * die Fachmittelschule.
 2
-Über die Führung der Fachmittelschule entscheidet der Grosse Rat.
+…*
 Art. 6 *
 Ziel des Gymnasiums
 1
 Das Gymnasium vermittelt eine breite Allgemeinbildung und bereitet auf das Studium an einer Universität oder an einer Eidgenössischen Technischen Hochschule
 vor. Die Ausbildung schliesst mit der gymnasialen Maturität ab.
-1)
-
 2
-
-Vgl. dazu RV über den schulärztlichen Dienst, BR 421.800
-
-425.000
-2
-
 Die Regierung erlässt Bestimmungen zur Ausbildungsqualität und regelt das einheitliche Aufnahmeverfahren. Sie kann Massnahmen zum Vergleich der Schulleistungen anordnen.
 Art. 7
 Ziel der Handelsmittelschule *
 1
-Die Handelsmittelschule bereitet die Schüler auf den kaufmännischen Beruf und
-den Verwaltungsdienst vor und vermittelt ihnen ausser den grundlegenden Fachkenntnissen eine angemessene Allgemeinbildung. Sie schliesst mit dem Diplom 1)
-ab. *
+Die Handelsmittelschule bereitet die Schüler auf den kaufmännischen Beruf vor
+und vermittelt ihnen ausser den grundlegenden Fachkenntnissen eine angemessene
+Allgemeinbildung. Sie wird gemäss Gesetzgebung des Bundes und des Kantons mit
+dem eidgenössischen Fähigkeitszeugnis Kaufmann mit Berufsmaturität abgeschlossen. *
 2
 …*
 Art. 7bis *
-Ziel der Fachmittelschule
+Ziel der Fachmittelschule *
 1
-Die Fachmittelschule vermittelt eine gute Allgemeinbildung als Vorbereitung auf
-die anschliessende Berufsausbildung im Bereich sozialer und erzieherischer Tätigkeit sowie im Bereich medizinischer Hilfsberufe. Die Ausbildung schliesst mit dem
-Fachmittelschulausweis ab.
+Die Fachmittelschule vermittelt eine praxisbezogene Allgemeinbildung als Vorbereitung auf das anschliessende Studium an Fachhochschulen der sozialen Arbeit und
+medizinischen Tätigkeit sowie an pädagogischen Hochschulen. Die Ausbildung
+schliesst mit dem Fachmittelschulausweis und der Fachmaturität ab. *
 2
-Die Regierung regelt die Erlangung der Fachmaturität.
+…*
 Art. 8 *
 
 …
@@ -134,50 +150,64 @@ Art. 9 *
 
 …
 
+3
+
+425.000
 Art. 10
 Schulgeld
 1
 Die Schüler entrichten ein Schulgeld, dessen Höhe die Regierung festsetzt. Es kann
-abgestuft werden. Bedürftigen Schülern kann das Schulgeld erlassen werden. 2)
+abgestuft werden. Bedürftigen Schülern kann das Schulgeld erlassen werden. 1)
 Art. 11 *
 Konvikt
 1
 Der Kanton unterhält oder unterstützt ein oder mehrere Kosthäuser (Konvikte), in
-welchen Kantonsschüler in häuslicher Gemeinschaft Kost und Unterkunft zu angemessenen Preisen erhalten.3)
+welchen Kantonsschüler in häuslicher Gemeinschaft Kost und Unterkunft zu angemessenen Preisen erhalten.2)
 Art. 12 *
-
-1)
-2)
-3)
 
 …
 
-Nunmehr Fachmittelschulausweis
-Siehe RV über Schulgeld und Gebühren der Kantonsschule, BR 425.120
-Vgl. dazu RV über die Wohnheime der kantonalen Schulen, BR 420.200
-
-3
-
-425.000
 3. Die privaten Mittelschulen
 Art. 13
 Begriff
 1
 Private Mittelschulen im Sinne dieses Gesetzes sind alle nicht vom Kanton geführ ten Mittelschulen.
 Art. 14
-Anerkennung von Ausweisen
+Anerkennung von Ausweisen *
 1
-Die Regierung kann Maturitäts- Handelsdiplom- und Fachmittelschulausweise privater Mittelschulen im Kanton Graubünden anerkennen, wenn eine ausgewogene regionale Verteilung der Mittelschulen und deren Bestand gewährleistet sind, die
-Schule Gewähr für gute Erziehung und Ausbildung bietet und die Aufnahme- und
-Promotionsbedingungen sowie die Lehrpläne den Bestimmungen für die Kantonsschule entsprechen. Lehrpläne und Prüfungsordnungen bedürfen der Genehmigung
+Die Regierung kann an privaten Mittelschulen erlangte Abschlüsse des Gymnasiums und der Fachmittelschule anerkennen, wenn eine ausgewogene regionale Verteilung der Mittelschulen und deren Bestand gewährleistet sind, die Schule Gewähr
+für gute Erziehung und Ausbildung bietet und die Aufnahme- und Promotionsbedingungen sowie die Lehrpläne im Wesentlichen den Bestimmungen für die Kantonsschule entsprechen. Lehrpläne und Prüfungsordnungen bedürfen der Genehmigung
 der Regierung. *
 2
 Die Abschlussprüfungen finden an den privaten Mittelschulen statt. Das Erziehungsdepartement ordnet kantonale Experten zu den Prüfungen ab. *
 3
-Die vom Kanton anerkannten Ausweise werden vom Vorsteher des Erziehungsdepartementes mitunterzeichnet.
+Die vom Kanton anerkannten Ausweise werden von der zuständigen kantonalen
+Behörde gemäss übergeordnetem Recht unterzeichnet. *
 4
 Die Regierung kann den zuständigen Instanzen beantragen, kantonal anerkannten
 Ausweisen die Anerkennung zu verleihen. *
+Art. 14bis *
+Handelsmittelschulen
+1
+Handelsmittelschulen an privaten Mittelschulen werden mindestens mit einem eidgenössischen Fähigkeitszeugnis abgeschlossen.
+
+1)
+2)
+
+4
+
+Siehe RV über Schulgeld und Gebühren der Kantonsschule, BR 425.120
+Vgl. dazu RV über die Wohnheime der kantonalen Schulen, BR 420.200
+
+425.000
+2
+
+Die Regierung kann Handelsmittelschulen beitragsrechtlich anerkennen, wenn die
+einschlägigen bundesrechtlichen und kantonalen Bestimmungen für die Berufs- und
+Allgemeinbildung eingehalten werden, die Aufnahme- und Abschlussbedingungen
+den kantonalen Vorgaben entsprechen und der Bestand der Schule gesichert ist.
+3
+Der Kantonsbeitrag pro Schüler entspricht dem Beitrag pro Schüler privater Mittelschulen.
 Art. 15 *
 
 Beiträge
@@ -196,22 +226,34 @@ deren Tode der zivilrechtliche Wohnsitz des Kindes.
 2
 Die private Mittelschule darf von Schülern, für die ein Kantonsbeitrag ausgerichtet
 wird, ein Schulgeld im Rahmen der regierungsrätlichen Verordnung über das Schulgeld und die Gebühren für die Schüler der Bündner Kantonsschule verlangen.
-
-4
-
-425.000
 Art. 17
 3. Bemessung
 1
-Der Beitrag an die einzelne private Mittelschule wird jährlich je Schüler im Sinne
-von Artikel 16 ausgerichtet. Er entspricht in seiner Höhe den Nettokosten, welche
-dem Kanton für einen Schüler der Bündner Kantonsschule entstehen. Bei der
-Kostenberechnung werden Aufwendungen für den Neubau, den umfassenden Umbau und die Erweiterung von Schulanlagen mit einer Investitionspauschale
-von neun Prozent der Nettobetriebskosten berücksichtigt. Die Berechnung der
-Kosten erfolgt jährlich. *
+Der Kanton richtet den privaten Mittelschulen jährlich je Schüler im Sinne von Artikel 16 einen Beitrag aus, welcher sich aus der Betriebs- und der Investitionspauschale zusammensetzt. Die Betriebspauschale entspricht den Nettokosten, welche
+dem Kanton für einen Schüler der Kantonsschule entstehen, und einer Verwaltungskostenpauschale. Die Investitionspauschale ist zweckgebunden und beträgt
+3009 Franken (Stand 31. Dezember 2012, Schweizerischer Baupreisindex Hochbau,
+Basisindex Oktober 2010 = 100 Punkte). Auf Beginn desjenigen Schuljahres, in wel chem ein allfälliger Neubau Mensa/Mediothek in Betrieb genommen wird, erhöht
+sich die Investitionspauschale auf 3487 Franken. *
 2
-Den Beitrag an reine Handelsmittelschulen bestimmt die Regierung nach freiem
-Ermessen; als Höchstgrenze gilt jedoch Absatz 1.
+Die Schulen erhalten eine Zusatzpauschale, welche sich mit steigender Schülerzahl
+linear von 15 Prozent bei 30 beitragsberechtigten Schülern auf 2 Prozent bei 300
+beitragsberechtigten Schülern reduziert. Für Schulen mit mehr als 300 beitragsberechtigten Schülern beträgt die Zusatzpauschale 2 Prozent. *
+4
+Für den Unterricht in der Erstsprache Rätoromanisch oder Italienisch in Kombina tion mit einem Immersionsfach in der entsprechenden Sprache wird eine Sprachpauschale in der Höhe von 39 000 Franken pro Klassenzug ausgerichtet (Stand 31. Dezember 2013, Landesindex der Konsumentenpreise, Basisindex Dezember 2010 =
+100 Punkte). *
+
+5
+
+425.000
+5
+
+Mittelschulen mit genehmigten Förderprogrammen gemäss Artikel 3quinquies wird
+eine Talentpauschale von jährlich 1000 Franken pro teilnehmenden Schüler bezahlt. *
+6
+Die Betriebspauschale wird jährlich neu berechnet. Die Investitionspauschale wird
+jährlich an den Schweizerischen Baupreisindex Hochbau angepasst. Die Sprach- und
+Talentpauschalen werden jährlich nach den Vorgaben der Regierung der Teuerung
+angepasst. *
 Art. 17bis *
 Beiträge an Maturitätsschulen für Erwachsene
 1
@@ -220,18 +262,22 @@ Graubünden Beiträge an eidgenössisch anerkannte Maturitätsschulen für Erwac
 Art. 17ter *
 Beiträge an Mittelschulen im Kanton Tessin
 1
-Der Kanton kann für Absolventen mit zivilrechtlichem Wohnsitz im Kanton
-Graubünden Beiträge an Mittelschulen im Kanton Tessin gewähren. Die Beiträge
-werden abschliessend im Rahmen der jährlich im Budget bereitgestellten Mittel
-gewährt.
+Der Kanton kann für Schüler, von denen mindestens ein Elternteil im Kanton
+Graubünden zivilrechtlichen Wohnsitz hat, Beiträge an Mittelschulen im Kanton
+Tessin gewähren. Die Beiträge werden abschliessend im Rahmen der jährlich im
+Budget bereitgestellten Mittel gewährt. *
 Art. 18
-4. Aufhebung, Entzug der Beitragsleistung
+Änderung der Beiträge, Sanktionen *
 1
 Sollte der Kanton kantonale Mittelschulen in Talschaften, in denen private Mittelschulen bestehen, neu errichten, so kann der Grosse Rat in diesen Talschaften die
-Beitragsleistungen an private Mittelschulen herabsetzen oder aufheben.
+Beiträge an private Mittelschulen herabsetzen oder aufheben. *
 2
-Privaten Mittelschulen, deren Führung und Ausbildung nicht befriedigen, kann die
-Regierung den Beitrag entziehen.
+Privaten Mittelschulen, deren Führung und Ausbildungsqualität nicht befriedigen,
+kann die Regierung den Beitrag kürzen oder entziehen. *
+3
+Mittelschulen, welche dieses Gesetz oder gestützt darauf beruhende Erlasse oder
+Verfügungen vorsätzlich missachten, werden vom Departement mit einer Busse bis
+zu 100 000 Franken bestraft. *
 
 4. Rechtsweg *
 Art. 18bis *
@@ -247,7 +293,7 @@ Entscheide betreffend Nichtbestehen der Abschlussprüfung an Bündner Mittelschu
 2
 Die Beschwerdefrist beträgt zehn Tage. *
 
-5
+6
 
 425.000
 5. Vollzug und In-Kraft-Treten *
@@ -271,10 +317,10 @@ aufgehoben.
 1)
 2)
 
-6
-
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Die Teilrevision vom 28. September 1986 tritt auf das Schuljahr 1987/88 in Kraft.
+
+7
 
 425.000
 
@@ -312,6 +358,36 @@ Beschluss
 25.09.2012
 25.09.2012
 21.03.2013
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+
+8
 
 Inkrafttreten
 07.10.1962
@@ -346,6 +422,34 @@ Inkrafttreten
 01.12.2012
 01.12.2012
 01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Element
 Erlass
@@ -380,6 +484,34 @@ Art. 9
 Art. 17bis
 Art. 17ter
 Art. 2 Abs. 1, 1.
+Art. 3ter
+Art. 3quater
+Art. 3quinquies
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 2
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 2
+Art. 7 Abs. 1
+Art. 7bis
+Art. 7bis Abs. 1
+Art. 7bis Abs. 2
+Art. 14
+Art. 14 Abs. 1
+Art. 14 Abs. 3
+Art. 14bis
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 17 Abs. 6
+Art. 17ter Abs. 1
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
 
 Änderung
 Erstfassung
@@ -414,15 +546,68 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+Titel geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 2005, 2724
 2005, 2724
 2006, 1797
 2006, 3315
--
-
-7
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
 
 425.000
 
@@ -436,32 +621,58 @@ Art. 2 Abs. 1, 1.
 Art. 2 Abs. 2
 Art. 2bis
 Art. 2bis Abs. 3
+Art. 3ter
+Art. 3quater
+Art. 3quinquies
 Art. 4
+Art. 4
+Art. 4 Abs. 1
+Art. 4 Abs. 1, a)
+Art. 4 Abs. 1, b)
+Art. 4 Abs. 2
 Art. 5
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 2
 Art. 6
 Art. 7
 Art. 7 Abs. 1
+Art. 7 Abs. 1
 Art. 7 Abs. 2
 Art. 7bis
+Art. 7bis
+Art. 7bis Abs. 1
+Art. 7bis Abs. 2
 Art. 8
 Art. 9
 Art. 11
 Art. 12
+Art. 14
+Art. 14 Abs. 1
 Art. 14 Abs. 1
 Art. 14 Abs. 2
+Art. 14 Abs. 3
 Art. 14 Abs. 4
+Art. 14bis
 Art. 15
 Art. 16
 Art. 17 Abs. 1
+Art. 17 Abs. 1
+Art. 17 Abs. 2
+Art. 17 Abs. 4
+Art. 17 Abs. 5
+Art. 17 Abs. 6
 Art. 17bis
 Art. 17ter
+Art. 17ter Abs. 1
+Art. 18
+Art. 18 Abs. 1
+Art. 18 Abs. 2
+Art. 18 Abs. 3
 Titel 4.
 Art. 18bis
 Art. 18bis Abs. 2
 Titel 5.
 Art. 19bis
-
-8
 
 Beschluss
 07.10.1962
@@ -472,25 +683,53 @@ Beschluss
 22.04.2008
 25.04.2006
 21.12.2006
+30.06.2015
+30.06.2015
+30.06.2015
 12.03.1995
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 22.04.2008
+30.06.2015
+30.06.2015
 22.04.2008
 22.04.2004
 28.09.1986
+30.06.2015
 22.04.2008
 22.04.2008
+30.06.2015
+30.06.2015
+30.06.2015
 25.08.2005
 21.03.2012
 27.09.1998
 28.09.1986
+30.06.2015
 22.04.2008
+30.06.2015
 27.09.1998
+30.06.2015
 12.03.1995
+30.06.2015
 28.09.1986
 28.09.1986
 27.09.1998
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 25.09.2012
 25.09.2012
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 10.08.2004
 10.08.2004
 02.09.2008
@@ -506,25 +745,53 @@ Inkrafttreten
 01.09.2008
 01.01.2007
 01.01.2007
+01.08.2015
+01.08.2015
+01.08.2015
 01.01.1996
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.09.2008
+01.08.2015
+01.08.2015
 01.09.2008
 01.09.2008
 01.08.1987
+01.08.2015
 01.09.2008
 01.09.2008
+01.08.2015
+01.08.2015
+01.08.2015
 01.09.2005
 01.08.2013
 01.08.1999
 01.08.1987
+01.08.2015
 01.09.2008
+01.08.2015
 01.08.1999
+01.08.2015
 01.01.1996
+01.08.2015
 01.08.1987
 01.08.1987
 01.08.1999
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.12.2012
 01.12.2012
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 15.08.2004
 15.08.2004
 01.09.2008
@@ -540,25 +807,53 @@ geändert
 geändert
 eingefügt
 aufgehoben
-totalrevidiert
-totalrevidiert
+eingefügt
+eingefügt
+eingefügt
 totalrevidiert
 Titel geändert
 geändert
 aufgehoben
+aufgehoben
+eingefügt
 totalrevidiert
+geändert
+aufgehoben
+totalrevidiert
+Titel geändert
+geändert
+geändert
+aufgehoben
+totalrevidiert
+Titel geändert
+geändert
 aufgehoben
 aufgehoben
+aufgehoben
 totalrevidiert
 aufgehoben
+Titel geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+eingefügt
 totalrevidiert
 totalrevidiert
 geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 totalrevidiert
 totalrevidiert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -569,5 +864,39 @@ AGS Fundstelle
 2005, 2724
 2006, 1797
 2006, 3315
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
 2005, 2724
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
 -
+
+9
+
+425.000
+
+10
