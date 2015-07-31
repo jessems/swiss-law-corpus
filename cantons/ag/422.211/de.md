@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2015-05-01"
-source: "https://www.lexfind.ch/tolv/4823/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/4825/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. Mai 2015)
+Vom 7. November 2007 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 9 Abs. 3, 10 Abs. 1, 11 Abs. 3, 16 Abs. 2 und
@@ -54,8 +54,8 @@ AGS 2007 S. 397
 § 2
 Aufgaben der Berufsbildungskommission
 Die Berufsbildungskommission berät das Departement Bildung, Kultur und Sport
-in strategischen Fragen der Berufsbildung, namentlich betreffend Berufsvorbereitung, berufliche Grundbildung inklusive Berufsmaturität, höhere Berufsbildung
-und Weiterbildung.
+in strategischen Fragen der Berufsbildung, namentlich betreffend Berufsvorbereitung, berufliche Grundbildung inklusive Berufsmaturität, höhere Berufsbildung und
+Weiterbildung.
 2
 Die Berufsbildungskommission nimmt insbesondere Stellung zu folgenden Geschäften:
 a)
@@ -173,11 +173,10 @@ Die Kosten für Organisation und Durchführung der obligatorisch erklärten Vera
 
 § 14
 Mitsprache der Lernenden
+1
 Das Organisationsstatut regelt die Mitsprache der Lernenden.
 2
 Zur Wahrnehmung der Mitsprache können sich die Lernenden organisieren.
-1
-
 § 15
 Schulabsenzen
 Als Entschuldigungsgründe für Schulversäumnisse gelten insbesondere:
@@ -189,6 +188,7 @@ c)
 Erfüllung gesetzlicher Pflichten,
 d)
 auswärtige Arbeit, wenn zufolge der Entfernung des Arbeitsorts der Schulbesuch nicht zugemutet werden kann, jedoch höchstens während zwei Schultagen pro Semester.
+
 1
 
 1)
@@ -235,7 +235,6 @@ zu verwenden.
 Organe
 Die Organe der Berufsfachschulen sind der Schulvorstand, die Schulleitung und
 die Lehrpersonenkonferenz.
-
 1
 
 § 18
@@ -284,10 +283,10 @@ Die Aufgaben und Befugnisse der Rektorin beziehungsweise des Rektors sowie
 der weiteren Mitglieder der Schulleitung werden vom Schulvorstand festgelegt.
 § 21
 Lehrpersonenkonferenz
+1
 Die Lehrpersonen jeder Berufsfachschule bilden eine Konferenz.
 2
 Das Organisationsstatut regelt Organisation, Aufgaben und Befugnisse der Lehrpersonenkonferenz sowie Art der Vertretung im Schulvorstand.
-1
 
 2.2.3. Schulübergreifende Sitzungen und Konferenzen
 § 22
@@ -364,12 +363,11 @@ Lernenden, eines Anbietenden der Bildung in beruflicher Praxis, einer Lehrperson
 oder einer erziehungsberechtigten Person unentgeltlich eine erste allgemeine Situationsanalyse.
 § 29
 FIB bei beruflicher Grundbildung mit Berufsattest
+1
 Nach Erstellung der Situationsanalyse können Lernende in der zweijährigen beruflichen Grundbildung mit Berufsattest unentgeltliche FIB beanspruchen.
 2
 Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden, soweit
 diese mit der Ausbildung zusammenhängt.
-1
-
 § 30
 Durchführung der FIB und anderer Angebote
 Die für die FIB zuständige Fachperson bietet ihrer Kompetenz entsprechend fachkundige individuelle Begleitung an.
@@ -390,9 +388,8 @@ Berufsattest Leistungen im Sinne von § 30 dieser Verordnung, müssen sie allfä
 Kosten übernehmen.
 § 32
 Qualitätssicherung
-Für die Qualitätssicherung im Bereich der FIB ist die Schulleitung zuständig.
-
 1
+Für die Qualitätssicherung im Bereich der FIB ist die Schulleitung zuständig.
 
 8
 
@@ -423,6 +420,7 @@ jeweiligen Schulen beziehungsweise die von den Schulen beauftragten Prüfungslei
 
 § 35
 Durchführung
+1
 Die von der Abteilung Berufsbildung und Mittelschule mit der Durchführung des
 Qualifikationsverfahrens Beauftragten verfügen im Rahmen der bundesrechtlichen
 Vorgaben über Weisungsbefugnisse bezüglich Abnahme der Prüfungen und Korrektur der Prüfungsarbeiten.
@@ -431,7 +429,6 @@ An der Notengebung sind zwei Prüfungsexpertinnen beziehungsweise Prüfungsexper
 3
 Alle am Qualifikationsverfahren beteiligten Personen haben über ihre Tätigkeit
 Stillschweigen zu wahren.
-1
 
 1)
 
@@ -474,11 +471,10 @@ Die Kandidatinnen und Kandidaten sind vor Beginn des Qualifikationsverfahrens
 durch die Berufsfachschule schriftlich auf die Folgen des unentschuldigten Nichterscheinens zur Prüfung und des unredlichen Verhaltens aufmerksam zu machen.
 § 39
 Prüfungslokale
+1
 Die subventionierten Räumlichkeiten und Einrichtungen von Institutionen der
 Berufsbildung sind für die Durchführung der Qualifikationsverfahren und Schlussfeiern sowie für die Ausstellung der Prüfungsarbeiten unentgeltlich zur Verfügung
 zu stellen.
-1
-
 § 40
 Überwachung
 1
@@ -487,8 +483,10 @@ Die Prüfungsleitungen und Berufinspektorinnen beziehungsweise Berufsinspektoren
 Aus wichtigen Gründen, namentlich bei Befangenheit, kann die Abteilung für Berufsbildung und Mittelschule Expertinnen und Experten vom Einsatz bei den Qualifikationsverfahren ausschliessen.
 § 41
 Instruktionskurse für Expertinnen und Experten
-1
 Die Abteilung Berufsbildung und Mittelschule ordnet Instruktionskurse für Expertinnen und Experten an.
+
+1
+
 10
 
 422.211
@@ -526,14 +524,12 @@ erworbener Bildung Dritten übertragen.
 Abgabe der Ausweise der beruflichen Grundbildung
 Die Abteilung Berufsbildung und Mittelschule stellt die Ausweise in der Regel den
 Anbietenden der Bildung in beruflicher Praxis zu.
-
 1
 
 § 45
 Diplome an höheren Fachschulen
-Das Diplom wird von der Schule ausgestellt und von der Schulleiterin beziehungsweise dem Schulleiter sowie bei kantonalen Schulen von der Vorsteherin beziehungsweise dem Vorsteher des Departements Bildung, Kultur und Sport unterzeichnet.
-
 1
+Das Diplom wird von der Schule ausgestellt und von der Schulleiterin beziehungsweise dem Schulleiter sowie bei kantonalen Schulen von der Vorsteherin beziehungsweise dem Vorsteher des Departements Bildung, Kultur und Sport unterzeichnet.
 
 11
 
@@ -567,6 +563,7 @@ Fr. 200.–
 Fr. 200.–
 Fr. 400.–
 Fr. 40.–
+
 Fr. 40.–
 Fr. 300.–
 Fr. 1'500.–
@@ -591,6 +588,7 @@ Bildungsstatistik des Bundesamts für Statistik abgestellt.
 2
 Die Erhebung der Anzahl Lernenden ohne Lehrvertrag erfolgt am Montag der
 zweiten Schulwoche. Massgebend ist der stipendienrechtliche Wohnsitz.
+
 12
 
 422.211
@@ -604,16 +602,17 @@ folgenden Jahrs massgebend.
 
 § 51
 Jahrespflichtlektionenzahlen
-Die Pflichtlektionenzahlen ergeben sich aus den eidgenössischen Ausbildungsreglementen beziehungsweise den eidgenössischen Verordnungen über die
-berufliche Grundbildung. Wo solche Verordnungen fehlen, wird der jeweilige Rahmenlehrplan respektive die jeweilige Lektionentafel zur Bestimmung der Pflichtlektionenzahl herangezogen.
+1
+Die Pflichtlektionenzahlen ergeben sich aus den eidgenössischen Ausbildungsreglementen beziehungsweise den eidgenössischen Verordnungen über die berufliche
+Grundbildung. Wo solche Verordnungen fehlen, wird der jeweilige Rahmenlehrplan
+respektive die jeweilige Lektionentafel zur Bestimmung der Pflichtlektionenzahl
+herangezogen.
 2
 Bei Lehrgängen der beruflichen Grundbildung für Erwachsene (Nachholbildung)
 werden die nach Absatz 1 ermittelten Pflichtlektionenzahlen halbiert.
 3
 Für die Berechnung der durchschnittlichen Jahrespflichtlektionenzahl wird die
 nach Absatz 1 und 2 ermittelte Pflichtlektionenzahl durch die Anzahl Jahre der ganzen Ausbildungsdauer geteilt.
-1
-
 § 52
 Berufliche Grundbildung mit Berufsattest
 1
@@ -725,11 +724,12 @@ Mittelschule des Departements Bildung, Kultur und Sport bezogen werden. Zur Zeit
 15
 
 422.211
+
 § 62
 Überbetriebliche Kurse und vergleichbare Angebote
-Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge in der Höhe von 120 % der Tarife, die gestützt auf die
-entsprechende interkantonale Vereinbarung 1) festgelegt worden sind. Aus wichtigen
-Gründen kann die Abteilung Berufsbildung und Mittelschule Ausnahmen bewilligen. 2) *
+Der Kanton leistet den Anbietenden von überbetrieblichen Kursen und vergleichbaren Angeboten Beiträge gemäss den Tarifen, die gestützt auf die entsprechende
+interkantonale Vereinbarung 1) festgelegt worden sind. Aus wichtigen Gründen kann
+die Abteilung Berufsbildung und Mittelschule Ausnahmen bewilligen. *
 2
 Die Anbietenden der beruflichen Praxis übernehmen die Kosten pro Lernende
 beziehungsweise Lernenden, welche nach Abzug der Kantonsbeiträge und weiterer
@@ -763,17 +763,16 @@ Mittelschule.
 2
 …*
 3
-Spesen werden nach Massgabe des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 3) entschädigt. *
+Spesen werden nach Massgabe des Dekrets über Spesen, Sitzungsgelder und übrige Entschädigungen vom 14. März 2000 2) entschädigt. *
 
 1)
+
 2)
-3)
 
 16
 
-Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen
-Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006 (SAR 400.562)
-Änderung befristet auf drei Jahre (AGS 2012/3-9)
+Die interkantonale Vereinbarung kann bei der Abteilung Berufsbildung und Mittelschule
+des Departements Bildung, Kultur und Sport bezogen werden. Zur Zeit ist dies die interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung (Berufsfachschulvereinbarung, BFSV) vom 22. Juni 2006.
 SAR 165.170
 
 422.211
@@ -942,9 +941,8 @@ ein Gesuch um Zusicherung des Kantonsbeitrags zu stellen.
 Das Gesuch hat den Bedürfnisnachweis und den Entwurf des Mietvertrags zu enthalten.
 § 77
 Anrechenbare Mietzinse
-Anrechenbar sind 90 % der marktüblichen Nettomietzinse.
-
 1
+Anrechenbar sind 90 % der marktüblichen Nettomietzinse.
 
 4.3.3. Zweckentfremdung
 § 78
@@ -978,7 +976,7 @@ von längerfristigem Nutzen sind und nachhaltige Wirkung entfalten.
 
 20
 
-Änderung befristet auf drei Jahre (AGS 2012/3-9)
+Änderung befristet bis 31. Dezember 2016
 
 422.211
 2
@@ -1041,6 +1039,7 @@ Beschluss
 19.05.2010
 14.03.2012
 14.03.2012
+14.03.2012
 07.11.2012
 07.11.2012
 05.12.2012
@@ -1068,6 +1067,7 @@ Beschluss
 14.01.2015
 14.01.2015
 11.03.2015
+06.05.2015
 
 22
 
@@ -1088,6 +1088,7 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.08.2015
 01.08.2012
 01.08.2012
 01.01.2013
@@ -1117,6 +1118,7 @@ Inkrafttreten
 01.03.2015
 01.03.2015
 01.05.2015
+01.08.2015
 
 Element
 § 23
@@ -1135,6 +1137,7 @@ Element
 § 69 Abs. 2
 Titel 4.2.6.
 § 70a
+§ 62 Abs. 1
 § 62 Abs. 1
 § 79 Abs. 1
 § 46 Abs. 1, lit. f)
@@ -1164,6 +1167,7 @@ Titel 4.2.6.
 § 46 Abs. 1, lit. c)
 § 47
 § 42 Abs. 2
+§ 79 Abs. 1
 
 Änderung
 totalrevidiert
@@ -1185,6 +1189,7 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1211,6 +1216,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 AGS Fundstelle
 AGS 2010 S. 89
@@ -1229,6 +1235,7 @@ AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2010 S. 89
+AGS 2012/3-9
 AGS 2012/3-9
 AGS 2012/3-9
 AGS 2012/7-29
@@ -1258,6 +1265,7 @@ AGS 2014/3-18
 AGS 2015/1-6
 AGS 2015/1-6
 AGS 2015/2-5
+AGS 2015/3-14
 
 422.211
 
@@ -1285,6 +1293,7 @@ Element
 § 55 Abs. 1
 § 55 Abs. 1bis
 § 62 Abs. 1
+§ 62 Abs. 1
 § 62 Abs. 3
 § 64 Abs. 1
 § 64 Abs. 1, lit. a)
@@ -1307,6 +1316,7 @@ Element
 Titel 4.2.6.
 § 70a
 § 78 Abs. 1
+§ 79 Abs. 1
 § 79 Abs. 1
 
 Beschluss
@@ -1332,6 +1342,7 @@ Beschluss
 19.05.2010
 14.05.2014
 14.03.2012
+14.03.2012
 19.05.2010
 14.05.2014
 14.05.2014
@@ -1355,6 +1366,7 @@ Beschluss
 19.05.2010
 05.12.2012
 14.03.2012
+06.05.2015
 
 Inkrafttreten
 01.08.2010
@@ -1379,6 +1391,7 @@ Inkrafttreten
 01.08.2010
 01.08.2014
 01.08.2012
+01.08.2015
 01.08.2010
 01.08.2014
 01.08.2014
@@ -1402,6 +1415,7 @@ Inkrafttreten
 01.08.2010
 01.08.2013
 01.08.2012
+01.08.2015
 
 Änderung
 totalrevidiert
@@ -1426,6 +1440,7 @@ aufgehoben
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
 eingefügt
@@ -1447,6 +1462,7 @@ aufgehoben
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 
@@ -1473,6 +1489,7 @@ AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2014/3-18
 AGS 2012/3-9
+AGS 2012/3-9
 AGS 2010 S. 89
 AGS 2014/3-18
 AGS 2014/3-18
@@ -1496,6 +1513,7 @@ AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2013/1-17
 AGS 2012/3-9
+AGS 2015/3-14
 
 23
 
