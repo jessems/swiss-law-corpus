@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2014-08-01"
-source: "https://zh.odat.ch/cc/412.311-085.html"
+version: "2015-08-01"
+source: "https://zh.odat.ch/cc/412.311-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -62,12 +62,13 @@ Anstellungsrechtlich beginnt das Schuljahr am 1. August und endet im Folgejahr a
 
 <sup>3</sup> Umfasst das Gebiet einer Gemeinde[^3] mehrere politische Gemeinden, werden die Sozialindizes der betroffenen politischen Gemeinden nach ihrer Bevölkerungszahl gewichtet.
 
-###### § 2c[^9] Zusätzliche Vollzeiteinheiten
+###### § 2c Zusätzliche Vollzeiteinheiten
 
-<sup>1</sup> Die Bildungsdirektion teilt den Gemeinden für die Schulleitung folgende zusätzliche Vollzeiteinheiten zu:
+<sup>1</sup> Die Bildungsdirektion teilt den Gemeinden für die Schulleitung folgende zusätzliche Vollzeiteinheiten zu:[^9]
 
-- a. in Gemeinden mit zehn oder mehr Vollzeiteinheiten 0,04 pro Vollzeiteinheit,
-- b. in Gemeinden mit weniger als zehn Vollzeiteinheiten 0,02 pro Vollzeiteinheit und zusätzlich 0,2.
+- a. 0,2 in jeder Gemeinde,
+- b. 0,04 pro Vollzeiteinheit,
+- c. in Gemeinden mit 25 oder mehr Vollzeiteinheiten weitere 0,125 pro 25 Vollzeiteinheiten.
 
 <sup>2</sup> Die Vollzeiteinheiten für die Schulleitungen werden jeweils für drei Jahre zugeteilt. Vorbehalten bleiben grössere Veränderungen der Lehrerstellen, die sich in Vollzeiteinheiten in einer Gemeinde auswirken.
 
@@ -94,15 +95,15 @@ Anstellungsrechtlich beginnt das Schuljahr am 1. August und endet im Folgejahr a
 
 <sup>1</sup> Die Gemeinden sind verpflichtet, auf eigene Kosten 0,011 Vollzeiteinheiten für jede ihnen auf der Sekundarstufe zugeteilte Vollzeiteinheit für Koordinationsaufgaben einzusetzen. Damit werden Lehrpersonen entlastet oder die Pensen der Schulleitungen erhöht.[^10]
 
-<sup>2</sup> Die Gemeinden dürfen auf eigene Kosten zusätzliche Vollzeiteinheiten ausschliesslich einsetzen für[^9]
+<sup>2</sup> Die Gemeinden dürfen auf eigene Kosten zusätzliche Vollzeiteinheiten ausschliesslich einsetzen für[^11]
 
-- a. [^9] Wahlfächer und Wahlpflichtfächer, ohne Wahlpflichtfächer im Sprachbereich, sowie Projektunterricht der 3. Klassen der Sekundarstufe,
+- a. [^11] Wahlfächer und Wahlpflichtfächer, ohne Wahlpflichtfächer im Sprachbereich, sowie Projektunterricht der 3. Klassen der Sekundarstufe,
 - b. Freifächer,
 - c. Therapien,
 - d. Aufnahmeunterricht,
-- e. [^11] Kompensation von nicht verwendeten Vollzeiteinheiten für Therapien gemäss § 8 der Verordnung über die sonderpädagogischen Massnahmen[^12],
+- e. [^12] Kompensation von nicht verwendeten Vollzeiteinheiten für Therapien gemäss § 8 der Verordnung über die sonderpädagogischen Massnahmen[^13],
 - f. [^8] die Schulleitung, wenn dieser zusätzliche Aufgaben übertragen werden und das Volksschulamt die Erhöhung des Anstellungspensums bewilligt hat,
-- g. [^13] das Fach Religion und Kultur an 4. bis 6. Primarklassen sowie an mehrklassigen Klassen, die zumindest teilweise aus solchen Klassen gebildet werden.
+- g. [^14] das Fach Religion und Kultur an 4. bis 6. Primarklassen sowie an mehrklassigen Klassen, die zumindest teilweise aus solchen Klassen gebildet werden.
 
 ###### § 3[^8] Zuständigkeiten
 
@@ -112,7 +113,7 @@ Anstellungsrechtlich beginnt das Schuljahr am 1. August und endet im Folgejahr a
 
 - a. die Auflösung des Arbeitsverhältnisses infolge Invalidität,
 - b. die Ausrichtung einer Abfindung und die Festlegung deren Höhe oder für eine allfällige Verlängerung des Anstellungsverhältnisses für die Abfindungsdauer,
-- c. die Weiterausrichtung des Lohnes gemäss § 99 Abs. 4 und 5 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^14],
+- c. die Weiterausrichtung des Lohnes gemäss § 99 Abs. 4 und 5 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)[^15],
 - d. die Genehmigung des Verzichts auf eine Bewährungsfrist gemäss § 18 Abs. 3 VVO,
 - e. die Freistellung gemäss § 15 Abs. 2 VVO.
 
@@ -124,7 +125,7 @@ Anstellungsrechtlich beginnt das Schuljahr am 1. August und endet im Folgejahr a
 
 <sup>2</sup> Sie verwenden dafür die vom Volksschulamt zur Verfügung gestellten Formulare.
 
-###### § 5[^15]
+###### § 5[^16]
 
 ###### § 6[^8] Personalkommission
 
@@ -147,7 +148,7 @@ Anstellungsrechtlich beginnt das Schuljahr am 1. August und endet im Folgejahr a
 
 <sup>4</sup> Die Tätigkeit, die durch die Pflichtlektionenzahl abgegolten wird, richtet sich nach dem Lehrplan und den Lektionentafeln. Das Volksschulamt kann weitere Tätigkeiten ganz oder teilweise anrechnen.[^8]
 
-###### § 7a[^16] Vollpensum auf der Kindergartenstufe
+###### § 7a[^17] Vollpensum auf der Kindergartenstufe
 
 <sup>1</sup> Das Vollpensum einer Lehrperson auf der Kindergartenstufe besteht aus 23 Stunden pro Woche. In dieser Zeit finden der Unterricht, die begleiteten Pausen und höchstens fünf Stunden Auffangzeit statt.
 
@@ -155,9 +156,9 @@ Anstellungsrechtlich beginnt das Schuljahr am 1. August und endet im Folgejahr a
 
 <sup>3</sup> Eine Lektion entspricht auf der Kindergartenstufe einer vollen Stunde.
 
-<sup>4</sup> Teilen sich zwei Lehrpersonen das ganze Pensum einer Regelklasse, können sie im Einverständnis mit der Schulleitung den Unterricht am Mittwoch abwechslungsweise erteilen. Der Beschäftigungsgrad wird als Durchschnitt von zwei Wochen bestimmt.[^17]
+<sup>4</sup> Teilen sich zwei Lehrpersonen das ganze Pensum einer Regelklasse, können sie im Einverständnis mit der Schulleitung den Unterricht am Mittwoch abwechslungsweise erteilen. Der Beschäftigungsgrad wird als Durchschnitt von zwei Wochen bestimmt.[^18]
 
-###### § 8[^18] Teilpensen
+###### § 8[^19] Teilpensen
 
 Teilbeschäftigte Lehrpersonen sowie Schulleiterinnen und Schulleiter können nicht zur Erhöhung ihres Pensums verpflichtet werden.
 
@@ -179,7 +180,7 @@ Auf Beginn des Schuljahrs, in dem eine Lehrperson das 57. Altersjahr vollendet, 
 
 ###### § 12 Erfüllung weiterer Berufspflichten
 
-<sup>1</sup> Die Zusammenarbeit im Schulhaus, in der Gemeinde[^3], mit den Eltern und anderen Erziehungsberechtigten sowie mit den Behörden und die Erledigung administrativer Arbeiten finden in der unterrichtsfreien Zeit statt. Gemeindeeigene Weiterbildung fällt mindestens zur Hälfte in die unterrichtsfreie Zeit.[^19]
+<sup>1</sup> Die Zusammenarbeit im Schulhaus, in der Gemeinde[^3], mit den Eltern und anderen Erziehungsberechtigten sowie mit den Behörden und die Erledigung administrativer Arbeiten finden in der unterrichtsfreien Zeit statt. Gemeindeeigene Weiterbildung fällt mindestens zur Hälfte in die unterrichtsfreie Zeit.[^20]
 
 <sup>2</sup> Die Erfüllung dieser Berufspflichten ist vom Pensum unabhängig. Die Schulpflege[^3] trägt den anstellungsrechtlichen und persönlichen Verhältnissen der Lehrpersonen Rechnung.
 
@@ -187,7 +188,7 @@ Auf Beginn des Schuljahrs, in dem eine Lehrperson das 57. Altersjahr vollendet, 
 
 <sup>1</sup> Die Arbeitszeit und die Ferien der Lehrpersonen bestimmen sich durch den Schuljahresplan, die ordnungsgemässe Erfüllung der Unterrichtsverpflichtung gemäss Lektionenplan und die weiteren Berufspflichten sowie durch die obligatorische und freiwillige Weiterbildung.
 
-<sup>2</sup> Die §§ 81–83, § 96 Abs. 5 sowie §§ 116–134 VVO[^20] sind nicht anwendbar.[^3]
+<sup>2</sup> Die §§ 81–83, § 96 Abs. 5 sowie §§ 116–134 VVO[^21] sind nicht anwendbar.[^3]
 
 # III. Lohn
 
@@ -195,7 +196,7 @@ Auf Beginn des Schuljahrs, in dem eine Lehrperson das 57. Altersjahr vollendet, 
 
 <sup>1</sup> Die Lehrpersonen werden aufgrund ihrer Anstellung in folgende Lohnkategorien gemäss Anhang eingereiht:
 
-| Kategorie I: | Lehrpersonen in Regelklassen auf der Kindergartenstufe;<sup>[^21]</sup> |
+| Kategorie I: | Lehrpersonen in Regelklassen auf der Kindergartenstufe;<sup>[^22]</sup> |
 |---|---|
 | Kategorie II: | Förderlehrpersonen auf der Kindergartenstufe ohne Lehrdiplom in Schulischer Heilpädagogik;<sup>[^10]</sup> |
 | Kategorie III: | a. Lehrpersonen in Regel- und Aufnahmeklassen auf der Primarstufe, b. Fachlehrpersonen auf der Primarstufe, c. Förderlehrpersonen und Lehrpersonen in Einschulungs- und Kleinklassen auf der Primarstufe ohne Lehrdiplom in Schulischer Heilpädagogik, d. Förderlehrpersonen auf der Kindergartenstufe mit Lehrdiplom in Schulischer Heilpädagogik;<sup>[^10]</sup> |
@@ -208,19 +209,19 @@ Auf Beginn des Schuljahrs, in dem eine Lehrperson das 57. Altersjahr vollendet, 
 
 <sup>4</sup> Ein Wechsel in der Lohnkategorie erfolgt auf Beginn des Schuljahres oder des Monats nach Erhalt des Fähigkeitszeugnisses oder Diploms.
 
-###### § 15[^9] Unterrichtstätigkeit in verschiedenen Kategorien
+###### § 15[^11] Unterrichtstätigkeit in verschiedenen Kategorien
 
 <sup>1</sup> Üben Lehrpersonen Unterrichtstätigkeiten verschiedener Lohnkategorien aus, erhalten sie den Lohn in der Regel anteilmässig.
 
 <sup>2</sup> Unterrichtet eine Förderlehrperson der Primarstufe gleichzeitig auf der Kindergartenstufe, erhält sie den Lohn der Primarstufe, wenn das Pensum auf der Kindergartenstufe weniger als ein Drittel des gesamten Unterrichtspensums als Förderlehrperson beträgt.
 
-###### § 16[^22] Einstufung
+###### § 16[^23] Einstufung
 
 <sup>1</sup> Neu in den Schuldienst eintretende Lehrpersonen werden in Stufe 1 eingestuft, sofern nicht die Anrechnung von Unterrichts- und Berufstätigkeiten zu einer höheren Einstufung führt.
 
-<sup>2</sup> Unterrichts-, Schulleitungs- und andere Berufstätigkeiten werden ab dem vollendeten 22. (Kindergartenstufe), dem vollendeten 23. (Primarstufe) oder dem vollendeten 24. Altersjahr (Sekundarstufe) gegen schriftlichen Nachweis wie folgt angerechnet[^20]
+<sup>2</sup> Unterrichts-, Schulleitungs- und andere Berufstätigkeiten werden ab dem vollendeten 22. (Kindergartenstufe), dem vollendeten 23. (Primarstufe) oder dem vollendeten 24. Altersjahr (Sekundarstufe) gegen schriftlichen Nachweis wie folgt angerechnet[^21]
 
-- a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG[^23], an Sonderschulen oder in Sonderschulheimen,
+- a. zu 100%: Unterrichtstätigkeiten in Klassen und als Förderlehrpersonen sowie Schulleitungstätigkeit an der Volksschule, an Privatschulen gemäss § 68 VSG[^24], an Sonderschulen oder in Sonderschulheimen,
 - b. zu 75%: anderweitige Unterrichtstätigkeit oder schulische Therapietätigkeiten mit Schülerinnen und Schülern der Volksschulstufe oder der Sekundarstufe II sowie Unterrichtstätigkeit in der Lehrerbildung, sofern dieselbe Zeitspanne nicht bereits unter lit. a angerechnet wurde,
 - c. zu 50%: anderweitige Berufstätigkeit, Aus- und Weiterbildung sowie Haus-, Erziehungs- und Betreuungsarbeit, sofern dieselbe Zeitspanne nicht bereits unter lit. a oder b angerechnet wurde.
 
@@ -230,19 +231,27 @@ Auf Beginn des Schuljahrs, in dem eine Lehrperson das 57. Altersjahr vollendet, 
 
 <sup>5</sup> Eine Anrechnung von Tätigkeiten gemäss Abs. 2 erfolgt höchstens bis zur Stufe, in welche die Lehrperson eingestuft wäre, wenn sie während der anrechenbaren Zeit unterrichtet hätte. Fachlehrpersonen und nicht stufengerecht ausgebildete Lehrpersonen werden tiefer eingestuft. Die Bildungsdirektion legt die Einstufungen in einer Tabelle fest.
 
-###### § 17[^20] Lohnzahlung
+###### § 16a[^25] Lohnanspruch bei Anstellungen gestützt auf § 7 Abs. 4 LPG
+
+Lehrpersonen ohne Lehrdiplom für die Volksschule erhalten den monatlichen Lohn
+
+- a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
+- b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über die Pädagogische Hochschule vom 25. Oktober 1999[^26],
+- c. zu 80% in den übrigen Fällen.
+
+###### § 17[^21] Lohnzahlung
 
 <sup>1</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter, die auf Beginn eines Schuljahres angestellt werden, beziehen den Lohn ab 1. August. Bei der Beendigung des Arbeitsverhältnisses auf Ende eines Schuljahres wird der Lohn bis 31. Juli ausgerichtet.
 
 <sup>2</sup> Bei Anstellung oder Auflösung des Arbeitsverhältnisses während des Schuljahres beginnt oder endet das Anstellungsverhältnis der Lehrperson mit dem ersten oder letzten Schultag. Der Lohn wird unter Anrechnung des Schulferienanteils gemäss § 18 gerundet auf ganze Besoldungstage ausgerichtet.
 
-###### § 18[^20] Schulferienanteil
+###### § 18[^21] Schulferienanteil
 
 Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendertage umgerechnet. Die Erfüllung des Vollpensums während einer Schulwoche entspricht einem Wert von 9,83 Kalendertagen. Die Grundlage der Berechnung bilden 39 Schulwochen und 365 bzw. 366 Kalendertage pro Jahr.
 
-###### § 19[^24] Einmalzulage
+###### § 19[^27] Einmalzulage
 
-<sup>1</sup> Die Schulpflege gewährt Lehrpersonen, Schulleiterinnen und Schulleitern auf der Grundlage von § 26 Abs. 3 der Personalverordnung vom 16. Dezember 1998[^25] eine Einmalzulage in Form eines Geldbetrags. Sie berücksichtigt zusätzlich zu den in § 44 Abs. 2 VVO[^14] erwähnten Voraussetzungen insbesondere die Tätigkeit an mehrklassigen Klassen und an überdurchschnittlich grossen Klassen.
+<sup>1</sup> Die Schulpflege gewährt Lehrpersonen, Schulleiterinnen und Schulleitern auf der Grundlage von § 26 Abs. 3 der Personalverordnung vom 16. Dezember 1998[^28] eine Einmalzulage in Form eines Geldbetrags. Sie berücksichtigt zusätzlich zu den in § 44 Abs. 2 VVO[^15] erwähnten Voraussetzungen insbesondere die Tätigkeit an mehrklassigen Klassen und an überdurchschnittlich grossen Klassen.
 
 <sup>2</sup> Das Volksschulamt legt für jede Gemeinde den Betrag für die Einmalzulagen fest. Dieser setzt sich zusammen aus
 
@@ -253,7 +262,7 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>4</sup> Vikarinnen und Vikare erhalten keine Zulagen.
 
-###### § 19a[^26] Verpflegungszulage
+###### § 19a[^29] Verpflegungszulage
 
 <sup>1</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter erhalten entsprechend ihrem Beschäftigungsgrad als Beitrag an die Mittagsverpflegung bei einem Vollpensum eine monatliche Zulage von Fr. 100. Die Regelungen des Regierungsrates auf der Grundlage von § 69 Abs. 3 VVO gelten sinngemäss.
 
@@ -277,19 +286,19 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>3</sup> Die Gemeinde meldet im Einvernehmen mit der Lehrperson, der Schulleiterin oder dem Schulleiter dem Volksschulamt bis spätestens einen Monat vor Fälligkeit, in welcher Form das Dienstaltersgeschenk bezogen wird.[^8]
 
-§§ 22 und 22 a.[^27]
+§§ 22 und 22 a.[^30]
 
 # IV. Beurteilungsverfahren
 
 ###### § 23 Mitarbeiterbeurteilung
 
-<sup>1</sup> Die Schulpflege führt die Mitarbeiterbeurteilung für alle Lehrpersonen sowie Schulleiterinnen und Schulleiter mindestens alle vier Jahre durch. Bei der Mitarbeiterbeurteilung der Lehrpersonen wirkt die Schulleitung mit. Die Mitarbeiterbeurteilung findet erstmals im Schuljahr statt, in dem die Lehrperson in der Stufe 3 oder höher eingestuft ist. Sie kann ausnahmsweise früher durchgeführt werden. Im letzten Schuljahr vor der Alterspensionierung kann die Lehrperson auf die Mitarbeiterbeurteilung verzichten.[^20]
+<sup>1</sup> Die Schulpflege führt die Mitarbeiterbeurteilung für alle Lehrpersonen sowie Schulleiterinnen und Schulleiter mindestens alle vier Jahre durch. Bei der Mitarbeiterbeurteilung der Lehrpersonen wirkt die Schulleitung mit. Die Mitarbeiterbeurteilung findet erstmals im Schuljahr statt, in dem die Lehrperson in der Stufe 3 oder höher eingestuft ist. Sie kann ausnahmsweise früher durchgeführt werden. Im letzten Schuljahr vor der Alterspensionierung kann die Lehrperson auf die Mitarbeiterbeurteilung verzichten.[^21]
 
 <sup>2</sup> Eine Mitarbeiterbeurteilung mit der Qualifikation «Ungenügend» wird spätestens nach einem Jahr überprüft.
 
 <sup>3</sup> Die Schulpflege[^3] kann für die Mitarbeiterbeurteilung Fachpersonen beiziehen.
 
-###### § 24[^22] Lohnerhöhung und Rückstufung
+###### § 24[^23] Lohnerhöhung und Rückstufung
 
 <sup>1</sup> In den Lohnstufen 1 und 2 (Anlaufstufen) wird der Lohn auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht.
 
@@ -301,7 +310,7 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>5</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter, die mit «Ungenügend» qualifiziert werden, können durch das Volksschulamt auf Antrag der Schulpflege in eine tiefere Stufe zurückversetzt werden. Voraussetzung für die Rückstufung ist die Einräumung einer Bewährungsfrist von drei bis sechs Monaten. Nach Ablauf der Bewährungsfrist ist eine neuerliche Mitarbeiterbeurteilung durchzuführen. Diese beschränkt sich auf die beanstandeten Tätigkeiten.[^8]
 
-###### § 25[^22] Ergänzende Bestimmungen
+###### § 25[^23] Ergänzende Bestimmungen
 
 <sup>1</sup> Individuelle Lohnerhöhungen sind nur im Rahmen der bewilligten Kredite und Quoten zulässig.
 
@@ -309,7 +318,7 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 # V. Weitere Rechte und Pflichten
 
-###### § 26[^20] Einhaltung des Stundenplans
+###### § 26[^21] Einhaltung des Stundenplans
 
 <sup>1</sup> Der Unterricht findet in der Regel gemäss Stundenplan statt. Über Abweichungen vom Stundenplan und die Einstellung des Unterrichts sowie über den Abtausch von Unterrichtslektionen zwischen Lehrpersonen entscheidet
 
@@ -318,17 +327,17 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>2</sup> Die Gesuche sind in der Regel spätestens 14 Tage vor der geplanten Abweichung einzureichen.
 
-<sup>3</sup> Fehlt eine Lehrperson unvorhergesehen an einer Klasse, übernehmen die anderen Lehrpersonen oder die Schulleitung im Rahmen ihres Pensums die Stellvertretung, bis ein Ersatz zur Verfügung steht. Die Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden, sofern die Betreuungszeiten gemäss § 26 Abs. 3 der Volksschulverordnung[^28] gewährleistet sind. In Ausnahmefällen kann die Schulpflege von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
+<sup>3</sup> Fehlt eine Lehrperson unvorhergesehen an einer Klasse, übernehmen die anderen Lehrpersonen oder die Schulleitung im Rahmen ihres Pensums die Stellvertretung, bis ein Ersatz zur Verfügung steht. Die Wochenlektionenzahl der betroffenen Klasse kann angemessen eingeschränkt werden, sofern die Betreuungszeiten gemäss § 26 Abs. 3 der Volksschulverordnung[^31] gewährleistet sind. In Ausnahmefällen kann die Schulpflege von der Stellvertretung absehen, insbesondere bei Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
 
 <sup>4</sup> Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
 ###### § 27[^3] Bezahlte Abwesenheiten
 
-<sup>1</sup> Zusätzlich zu den im allgemeinen Personalrecht in den §§ 84–115 VVO[^20] genannten Gründen kann auch zur beruflichen Weiterbildung, für Aufgaben im Schulwesen oder aus anderen wichtigen Gründen bezahlter Urlaub gewährt werden.
+<sup>1</sup> Zusätzlich zu den im allgemeinen Personalrecht in den §§ 84–115 VVO[^21] genannten Gründen kann auch zur beruflichen Weiterbildung, für Aufgaben im Schulwesen oder aus anderen wichtigen Gründen bezahlter Urlaub gewährt werden.
 
 <sup>2</sup> Lehrpersonen sowie Schulleiterinnen und Schulleiter, die infolge ansteckender Krankheiten in der Familie oder in der Schule an der Ausübung ihrer Tätigkeit verhindert sind, erhalten dieselben Lohnleistungen wie im Falle eigener Erkrankung.
 
-<sup>3</sup> Die gemäss §§ 85–90 VVO[^20] vorgesehenen Urlaube können nicht kompensiert werden, falls sie nicht in die Unterrichtszeit fallen. Ebenso berechtigen Krankheit, Unfall, Mutterschaftsurlaub, Militärdienst-, Zivilschutz- und Zivildienstleistungen nicht zur Kompensation während der Unterrichtszeit.
+<sup>3</sup> Die gemäss §§ 85–90 VVO[^21] vorgesehenen Urlaube können nicht kompensiert werden, falls sie nicht in die Unterrichtszeit fallen. Ebenso berechtigen Krankheit, Unfall, Mutterschaftsurlaub, Militärdienst-, Zivilschutz- und Zivildienstleistungen nicht zur Kompensation während der Unterrichtszeit.
 
 <sup>4</sup> Fallen die letzten zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin in die Schulferien, wird diese Zeit an den Mutterschaftsurlaub angerechnet. Ersucht die Lehrerin oder die Schulleiterin nach der Niederkunft um Entlassung, wird das Arbeitsverhältnis auf Ende des bezahlten Schwangerschafts- und Mutterschaftsurlaubs aufgelöst.
 
@@ -339,7 +348,7 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 <sup>2</sup> Das Volksschulamt bewilligt:
 
 - a. Urlaub von mehr als einer Woche auf Antrag der Schulpflege,
-- b. Urlaub gemäss §§ 87–90 und 98 VVO[^20] auf Antrag der Gemeinde.
+- b. Urlaub gemäss §§ 87–90 und 98 VVO[^21] auf Antrag der Gemeinde.
 
 <sup>3</sup> Das Volksschulamt entscheidet auf Antrag der Gemeinde über die Auferlegung der Stellvertretungskosten.
 
@@ -347,19 +356,19 @@ Zur Abgeltung der Schulferien und der Ruhetage werden die Schultage in Kalendert
 
 <sup>1</sup> Für die Bewilligung von unbezahltem Urlaub ist die Gemeinde zuständig. Die Stellvertretung muss gewährleistet sein.
 
-<sup>2</sup> Der auf den unbezahlten Urlaub entfallende Schulferienanteil gemäss § 18 wird auf ganze Besoldungstage abgerundet und an die Dauer der Lohnsistierung angerechnet.[^20]
+<sup>2</sup> Der auf den unbezahlten Urlaub entfallende Schulferienanteil gemäss § 18 wird auf ganze Besoldungstage abgerundet und an die Dauer der Lohnsistierung angerechnet.[^21]
 
 ###### § 29a[^8] Berufspflichtverletzung
 
 Werden im Rahmen einer Fachaufsicht Berufspflichtverletzungen festgestellt, kann das Volksschulamt die Erlaubnis zur Fortführung oder Aufnahme der Lehrtätigkeit in einer anderen Gemeinde mit Auflagen versehen.
 
-# VI. Besondere Bestimmungen für Schulleitungen[^29]
+# VI. Besondere Bestimmungen für Schulleitungen[^32]
 
 ###### § 29b[^1] Nicht anwendbare Bestimmungen
 
-Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 dieser Verordnung sowie die §§ 132–134 VVO[^20] finden auf die Anstellungen der Schulleiterinnen und Schulleiter keine Anwendung.
+Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 dieser Verordnung sowie die §§ 132–134 VVO[^21] finden auf die Anstellungen der Schulleiterinnen und Schulleiter keine Anwendung.
 
-###### § 29c[^18] Ausbildung
+###### § 29c[^19] Ausbildung
 
 <sup>1</sup> Schulleiterinnen und Schulleiter ohne entsprechende Ausbildung können für höchstens drei Jahre eingesetzt werden, wenn sie während dieser Zeit die Ausbildung absolvieren.
 
@@ -367,7 +376,7 @@ Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 diese
 
 <sup>3</sup> Es kann im Einzelfall gleichwertige Ausbildungen oder berufsspezifische Aus- und Weiterbildungen in Kombination mit Berufserfahrung als Schulleiterin oder Schulleiter als genügende Ausbildung anerkennen.
 
-###### § 29d[^30] Einreihung und Einstufung der Schulleitung
+###### § 29d[^33] Einreihung und Einstufung der Schulleitung
 
 <sup>1</sup> Schulleiterinnen und Schulleiter mit entsprechender Ausbildung werden in der Lohnkategorie V gemäss Teil A des Anhangs eingereiht. Ohne Ausbildung werden sie in der Lohnkategorie IV eingereiht.
 
@@ -382,22 +391,22 @@ Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 diese
 - a. ein Lehrdiplom für die Primarstufe verfügt: um eine Lohnstufe,
 - b. ein Lehrdiplom für die Sekundarstufe verfügt: um zwei Lohnstufen.
 
-###### § 29e[^29] Ferien und unbezahlter Urlaub
+###### § 29e[^32] Ferien und unbezahlter Urlaub
 
 <sup>1</sup> Die Schulleiterinnen und Schulleiter beziehen ihre Ferien während der Schulferien.
 
 <sup>2</sup> Für die Bewilligung von unbezahltem Urlaub ist die Schulpflege zuständig.
 
-###### § 29f[^29] Stellvertretung
+###### § 29f[^32] Stellvertretung
 
 <sup>1</sup> Bei längeren Abwesenheiten kann die Schulpflege die Stellvertretung der Schulleitung einer anderen in der entsprechenden Schule tätigen Lehrperson oder einer anderen Schulleitung wie folgt übertragen:
 
 - a. bei unvorhergesehenen Abwesenheiten ab der 2. Schulwoche,
-- b. [^20] bei vorhergesehenen Abwesenheiten von mehr als drei Schulwochen ab der 1. Schulwoche.
+- b. [^21] bei vorhergesehenen Abwesenheiten von mehr als drei Schulwochen ab der 1. Schulwoche.
 
-<sup>2</sup> Das Volksschulamt errichtet für den Unterricht der Stellvertreterin oder des Stellvertreters ein Vikariat. Ausnahmsweise und mit Bewilligung des Volksschulamts kann die Schulpflege eine Aushilfe auf der Grundlage von § 161 VVO[^14] anstellen.[^8]
+<sup>2</sup> Das Volksschulamt errichtet für den Unterricht der Stellvertreterin oder des Stellvertreters ein Vikariat. Ausnahmsweise und mit Bewilligung des Volksschulamts kann die Schulpflege eine Aushilfe auf der Grundlage von § 161 VVO[^15] anstellen.[^8]
 
-# VII. Besondere Bestimmungen für Vikariate[^9]
+# VII. Besondere Bestimmungen für Vikariate[^11]
 
 ###### § 30[^8] Arbeitsverhältnis der Vikarinnen und Vikare
 
@@ -409,19 +418,19 @@ Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 und 29 diese
 
 ###### § 31 Lohnanspruch
 
-<sup>1</sup> Der Lohn wird für die tatsächlich erteilten Unterrichtslektionen ausgerichtet. Die Lektionenansätze gemäss Teil C des Anhangs enthalten die Vergütungen für Sonntage, weitere Ruhetage und Ferien.[^30]
+<sup>1</sup> Der Lohn wird für die tatsächlich erteilten Unterrichtslektionen ausgerichtet. Die Lektionenansätze gemäss Teil C des Anhangs enthalten die Vergütungen für Sonntage, weitere Ruhetage und Ferien.[^33]
 
 <sup>2</sup> Als Berechnungsgrundlage dienen die §§ 7, 14 und 18 sowie die Stufen 1 der Lohnskalen gemäss Anhang.
 
 <sup>3</sup> Wird ein Vikariat während insgesamt 16 Schulwochen an der gleichen Stelle geleistet, richtet das Volksschulamt auf Antrag der Vikarin oder des Vikars oder der Gemeinde den monatlichen Lohn gemäss §§ 14–19 aus. Der Antrag ist spätestens innert sechs Monaten nach Abschluss des Vikariats zu stellen. Das Volksschulamt kann den monatlichen Lohn für kürzere Einsätze bewilligen. Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den monatlichen Lohn[^8]
 
 - a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
-- b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über die Pädagogische Hochschule[^31],
+- b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über die Pädagogische Hochschule[^26],
 - c. zu 80% in den übrigen Fällen.
 
 <sup>4</sup> Steht vor der Abordnung fest, dass das Vikariat länger als 16 Schulwochen dauern wird, kann ab Beginn des Vikariats der Lohn einer Lehrperson ausbezahlt werden.
 
-###### § 31a[^32]
+###### § 31a[^34]
 
 # VIII. Schlussbestimmungen[^3]
 
@@ -431,9 +440,9 @@ Die Schulpflegen[^3] erlassen bis spätestens Ende 2000 Anstellungsverfügungen 
 
 ###### § 33 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung der §§ 14 und 19 sowie den Teilen A und B des Anhanges durch den Kantonsrat[^33] am 1. Oktober 2000 in Kraft.
+<sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung der §§ 14 und 19 sowie den Teilen A und B des Anhanges durch den Kantonsrat[^35] am 1. Oktober 2000 in Kraft.
 
-<sup>2</sup> Die §§ 8 Abs. 1, 9 und 10 treten am 16. August 2001 in Kraft. Für Lehrpersonen mit Geburtsdatum vor 16. August 1944 gelten die Regeln der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfällt der Besitzstand.[^19]
+<sup>2</sup> Die §§ 8 Abs. 1, 9 und 10 treten am 16. August 2001 in Kraft. Für Lehrpersonen mit Geburtsdatum vor 16. August 1944 gelten die Regeln der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfällt der Besitzstand.[^20]
 
 <sup>3</sup> § 21 und der Lektionenansatz der Vikariate gemäss Anhang C treten am 1. Januar 2001 in Kraft.
 
@@ -520,7 +529,7 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 
 ## A. Lohnskala
 
-(§§ 14–29 d)[^34]
+(§§ 14–29 d)[^36]
 
 |  | Stufe | Kategorie I<br>in Franken | Kategorie II<br>in Franken | Kategorie III<br>in Franken | Kategorie IV<br>in Franken | Kategorie V<br>in Franken |
 |---|---|---|---|---|---|---|
@@ -552,7 +561,9 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 | Anlaufstufen | 2 | 76 930 | 88 185 | 94 109 | 99 758 | 106 749 |
 |  | 1 | 74 197 | 85 047 | 90 754 | 96 168 | 102 905 |
 
-## C. Vikariate, Lektionenansatz[^34]
+## B.[^37]
+
+## C. Vikariate, Lektionenansatz[^36]
 
 <sup>1</sup> Vikarinnen und Vikare mit Lehrdiplom erhalten folgenden Lohn:
 
@@ -565,7 +576,8 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 | d. Lehrperson und Fachlehrperson an 1.–3. Regelklassen der Primarstufe | 81.16 |
 | e. Lehrperson und Fachlehrperson an 4.–6. Regelklassen der Primarstufe | 84.06 |
 | f. Lehrperson und Fachlehrperson an Aufnahmeklassen der Primarstufe | 84.06 |
-| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe | 84.06 |
+| g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie |  |
+| Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe | 84.06 |
 | h. Förderlehrperson und Lehrperson an Ein- schulungs- und Kleinklassen der Primarstufe mit Lehrdiplom in Schulischer Heilpädagogik | 92.50 |
 | i. Lehrperson und Fachlehrperson an Regelklassen der Sekundarstufe | 92.50 |
 | j. Lehrperson und Fachlehrperson an Aufnahmeklassen der Sekundarstufe | 92.50 |
@@ -574,15 +586,15 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 
 \*Lohn pro Unterrichtsstunde
 
-<sup>2</sup> Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 1[^9]
+<sup>2</sup> Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 1[^11]
 
 - a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
-- b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über die Pädagogische Hochschule[^31],
+- b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über die Pädagogische Hochschule[^26],
 - c. zu 80% in den übrigen Fällen.
 
 <sup>3</sup> Die Pensenreduktion gemäss § 9 wird anteilmässig berücksichtigt.
 
-## D.[^32]
+## D.[^34]
 
 [^1]: Fassung gemäss RRB vom 23. April 2008 (OS 63, 191; ABl 2008, 652). In Kraft seit 1. Mai 2008.
 [^2]: OS 56, 309.
@@ -592,31 +604,33 @@ Im Kalenderjahr 2014 erfolgt die Meldung gemäss § 19 Abs. 3 bis Ende Oktober.
 [^6]: Fassung gemäss RRB vom 20. August 2008 (OS 63, 485; ABl 2008, 1441). In Kraft seit 16. August 2009.
 [^7]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2012.
 [^8]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 220; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^9]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
+[^9]: Fassung gemäss RRB vom 9. Juli 2014 (OS 69, 386; ABl 2014-08-22). In Kraft seit 1. August 2015.
 [^10]: Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 1. Januar 2008.
-[^11]: Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft seit 16. August 2008.
-[^12]: LS 412.103.
-[^13]: Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In Kraft seit 16. August 2008.
-[^14]: LS 177.111.
-[^15]: Aufgehoben durch RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. Januar 2014.
-[^16]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 1. Januar 2008.
-[^17]: Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
-[^18]: Fassung gemäss RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. August 2014.
-[^19]: Fassung gemäss RRB vom 30. Mai 2001 (OS 56, 585). In Kraft seit 16. August 2001.
-[^20]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. Mai 2011.
-[^21]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft seit 1. Januar 2011.
-[^22]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 882; ABl 2010, 2623). In Kraft seit 1. Januar 2011.
-[^23]: LS 412.100.
-[^24]: Fassung gemäss RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
-[^25]: LS 177.11.
-[^26]: Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. Januar 2012.
-[^27]: Aufgehoben durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 31. Dezember 2007.
-[^28]: LS 412.101.
-[^29]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 16. August 2007.
-[^30]: Fassung gemäss RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. Januar 2014.
-[^31]: LS 414.41.
-[^32]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
-[^33]: Vom Kantonsrat genehmigt am 25. September 2000.
-[^34]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
-[^35]: Wortlaut siehe Anhang.
-[^36]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
+[^11]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
+[^12]: Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft seit 16. August 2008.
+[^13]: LS 412.103.
+[^14]: Eingefügt gemäss RRB vom 13. August 2008 (OS 63, 479; ABl 2008, 1417). In Kraft seit 16. August 2008.
+[^15]: LS 177.111.
+[^16]: Aufgehoben durch RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. Januar 2014.
+[^17]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 1. Januar 2008.
+[^18]: Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
+[^19]: Fassung gemäss RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. August 2014.
+[^20]: Fassung gemäss RRB vom 30. Mai 2001 (OS 56, 585). In Kraft seit 16. August 2001.
+[^21]: Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. Mai 2011.
+[^22]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 879; ABl 2010, 985). In Kraft seit 1. Januar 2011.
+[^23]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 882; ABl 2010, 2623). In Kraft seit 1. Januar 2011.
+[^24]: LS 412.100.
+[^25]: Eingefügt durch RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. August 2015.
+[^26]: LS 414.41.
+[^27]: Fassung gemäss RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
+[^28]: LS 177.11.
+[^29]: Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. Januar 2012.
+[^30]: Aufgehoben durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 31. Dezember 2007.
+[^31]: LS 412.101.
+[^32]: Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft seit 16. August 2007.
+[^33]: Fassung gemäss RRB vom 27. November 2013 (OS 68, 522; ABl 2013-12-06). In Kraft seit 1. Januar 2014.
+[^34]: Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In Kraft seit 1. August 2011.
+[^35]: Vom Kantonsrat genehmigt am 25. September 2000.
+[^36]: Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In Kraft seit 1. Januar 2012.
+[^37]: Aufgehoben durch RRB vom 26. Juni 2013 (OS 69, 244; ABl 2013-07-05). In Kraft seit 1. August 2014.
+[^38]: Wortlaut siehe Anhang.
