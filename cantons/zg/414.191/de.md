@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.191"
 title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/110738/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/110744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Reglement
 über die Abschlussprüfungen an der Fachmittelschule
-Vom 18. Juli 2008 (Stand 1. August 2013)
+Vom 18. Juli 2008 (Stand 1. August 2015)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf § 3 Bst. d des Gesetzes über die kantonalen Schulen vom 27.
@@ -38,10 +38,12 @@ Hilfsmittel. Sie sind den Expertinnen und Experten zur Kenntnis zu bringen.
 § 2
 Unregelmässigkeiten
 1
-Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie jede andere Unredlichkeit können die Wegweisung von der ganzen Prüfung, die
-Verweigerung oder die Ungültigerklärung des Abschlusszeugnisses zur Folge haben. Die Prüfungskommission entscheidet, ob und gegebenenfalls
-wann die Prüfung wiederholt werden kann.
-
+Unregelmässigkeiten im Zusammenhang mit Abschlussarbeiten (z. B. Einreichung eines Plagiats) oder den Abschlussprüfungen (insbesondere Mitbringen oder Gebrauch unerlaubter Hilfsmittel sowie Zuspätkommen oder
+Nichterscheinen) können mit einem Notenabzug, einem Ausschluss von den
+Prüfungen oder der Nichtbestanden-Erklärung der Abschlussprüfungen
+sanktioniert werden. *
+2
+…*
 1)
 2)
 
@@ -53,12 +55,8 @@ GS 29, 887
 1
 
 414.191
-2
-
-Liegt der begründete Verdacht einer Unregelmässigkeit vor, so erhält die
-Kandidatin bzw. der Kandidat im Einvernehmen mit der Schulleitung im
-betreffenden Fach neue Aufgaben.
 3
+
 Über jeden Vorfall ist von der Aufsichtsperson sofort ein Protokoll aufzunehmen und an die Schulleitung weiterzuleiten.
 4
 Während der Prüfung darf das Prüfungslokal nur ausnahmsweise und mit
@@ -75,9 +73,9 @@ Bestimmungen aufmerksam zu machen.
 Prüfungskommission
 1
 Die Direktion für Bildung und Kultur wählt die Prüfungskommission. Sie
-setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen
-(Präsident), zwei Vertreterinnen und Vertretern der Schulkommission, einer
-Vertretung der Schulleitung, einer Vertretung der PHZ Zug sowie einer Vertretung für die Bereiche Gesundheit und/oder Soziale Arbeit. *
+setzt sich zusammen aus der Leiterin oder dem Leiter des Amtes für Mittelschulen (Präsidentin oder Präsident), zwei Vertreterinnen und Vertretern der
+Schulkommission, einer Vertretung der Schulleitung, einer Vertretung
+der PH Zug sowie einer Vertretung für die Bereiche Gesundheit bzw. Soziale Arbeit. *
 2
 Die Prüfungskommission hat insbesondere folgende Aufgaben:
 a) Beaufsichtigung der Prüfungen;
@@ -95,15 +93,16 @@ Expertinnen und Experten.
 § 4
 Prüfungskonferenz
 1
-Die Schulleitung leitet die Prüfungskonferenz mit einem Mitglied der Prüfungskommission sowie mit jenen Lehrpersonen, welche die Prüfungen abgenommen und in den für die Abschlussprüfungen relevanten Fächern den
-abschliessenden Unterricht erteilt haben.
+Die Schulleitung leitet die Prüfungskonferenz mit einem Mitglied der
+Prüfungskommission sowie mit jenen Lehrpersonen, welche die Prüfungen
+abgenommen und in den für die Abschlussprüfungen relevanten Fächern
+den abschliessenden Unterricht erteilt haben.
+2
+Die Prüfungskonferenz stellt die Ergebnisse fest und prüft diese auf Korrektheit.
 
 2
 
 414.191
-2
-
-Die Prüfungskonferenz stellt die Ergebnisse fest und prüft diese auf Korrektheit.
 § 5
 Fachlehrpersonen und Expertinnen bzw. Experten
 1
@@ -143,16 +142,14 @@ g) Sport
 h) zwei berufsfeldbezogenen Fächern gemäss gewähltem Berufsfeld
 i)
 einer selbstständigen Arbeit
-
-3
-
-414.191
 2
-
 Die berufsfeldbezogenen Fächer sind:
 a) im Berufsfeld Gesundheit: berufsfeldbezogene Naturwissenschaften
 und Sozialwissenschaften
 b) im Berufsfeld Pädagogik und Soziales: Musische Aktivitäten und Sozialwissenschaften
+3
+
+414.191
 § 8
 Selbstständige Arbeit
 1
@@ -190,13 +187,14 @@ Inhalte
 Die Schülerinnen und Schüler haben sich durch die Abschlussprüfung über
 die von der Schule vermittelten Kenntnisse und die von Höheren Fachschulen, Pädagogischen Hochschulen bzw. Fachhochschulen geforderte allgemeine Bildung auszuweisen. *
 2
-Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
+Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu
+prüfen.
+3
+Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechendem Lehrplan und werden von den Fachlehrpersonen festgelegt.
+
 4
 
 414.191
-3
-
-Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechendem Lehrplan und werden von den Fachlehrpersonen festgelegt.
 § 11
 Form der Prüfungen
 1
@@ -232,16 +230,16 @@ Teilgebieten zu prüfen.
 Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf
 der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung schriftlich
 fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit der Fachlehrperson.
-
-5
-
-414.191
 § 14
 Notenskala
 1
 Die Leistungsbewertungen in den Prüfungsfächern werden in ganzen und
 halben Noten ausgedrückt. 6 ist die höchste, 1 die tiefste Note. Noten unter
 4 stehen für ungenügende Leistungen.
+
+5
+
+414.191
 § 15
 Noten
 1
@@ -255,8 +253,8 @@ Dezimalstelle.
 2
 Prüfungsfächer:
 a) Die Erfahrungsnote entspricht dem arithmetischen Mittel der Einzelwertungen des letzten Jahres, in welchem das jeweilige Fach unterrichtet wurde, gerundet auf eine Dezimalstelle.
-b) * Im Fach Sozialwissenschaften entspricht die Erfahrungsnote dem
-arithmetischen Mittel der je auf eine Dezimalstelle gerundeten Jahresnoten der beiden Fächer Psychologie und Gesellschaftskunde, gerundet auf eine Dezimalstelle.
+b) * Im Fach Sozialwissenschaften entspricht die Erfahrungsnote dem arithmetischen Mittel der je auf eine Dezimalstelle gerundeten Jahresnoten der beiden Fächer Psychologie und Gesellschaftskunde, gerundet
+auf eine Dezimalstelle.
 c) * Die schriftlichen und mündlichen Prüfungen werden mit ganzen oder
 halben Noten bewertet.
 d) * Die Prüfungsnote in den schriftlich und mündlich bzw. praktisch geprüften Fächern entspricht dem arithmetischen Mittel der Noten der
@@ -266,12 +264,7 @@ f) * Die Fachnote im Bereich Musische Aktivitäten entspricht dem arithmetischen
 beiden Teilbereiche abgelegt.
 3
 Das arithmetische Mittel aller Fachnoten ist die Gesamtnote. Die Gesamtnote wird auf eine Dezimalstelle gerundet.
-
-6
-
-414.191
 4
-
 Besondere Fälle: Alle nicht speziell mit diesem Reglement aufgezeigten
 Fälle werden von der Schulleitung in Rücksprache mit der Leiterin bzw.
 dem Leiter des Amtes für Mittelschulen geregelt.
@@ -280,9 +273,16 @@ Bestehensnorm
 1
 Der Fachmittelschulausweis wird erteilt, wenn gleichzeitig
 a) der Durchschnitt aus allen Fachnoten mindestens 4.0 beträgt,
-b) höchstens drei Fachnoten ungenügend sind und
-c) die Summe der Notenabweichungen von 4.0 nach unten nicht mehr als
+6
+
+414.191
+b)
+c)
+
+höchstens drei Fachnoten ungenügend sind und
+die Summe der Notenabweichungen von 4.0 nach unten nicht mehr als
 2.0 Punkte beträgt.
+
 § 17
 Wiederholen der Prüfung
 1
@@ -307,13 +307,11 @@ Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des
 Absolventen,
 c) den Vermerk «gesamtschweizerisch anerkannter Fachmittelschulausweis»,
 d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
+e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen
+Fächer,
 f)
 das Thema und die Bewertung der selbstständigen Arbeit.
 
-7
-
-414.191
 4. Fachmaturität Pädagogik
 § 19
 Organisation
@@ -321,6 +319,10 @@ Organisation
 Zu den Fachmaturitätsprüfungen werden Kandidatinnen und Kandidaten
 zugelassen, die den Fachmittelschulausweis im Profil Pädagogik erworben,
 den einsemestrigen Fachmaturitätslehrgang absolviert und die Fachmaturitätsarbeit mindestens mit der Note 4.0 abgeschlossen haben.
+
+7
+
+414.191
 § 20
 Zweck, Inhalte
 1
@@ -328,7 +330,8 @@ Die Lernenden haben sich durch die Prüfung über die Kenntnisse aus der
 zusätzlichen Allgemeinbildung auszuweisen, die für das Studium an einer
 Pädagogischen Hochschule erforderlich sind.
 2
-Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
+Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu
+prüfen.
 3
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen
 den Richtlinien für die Umsetzung der Fachmaturität im Berufsfeld Pädagogik der EDK vom 30. April 2007 und den Lehrplänen der Fachmittelschulrektorenkonferenz der Zentralschweiz vom 8. Mai 2008.
@@ -356,12 +359,7 @@ Fachmaturitätsarbeit
 Mit der Fachmaturitätsarbeit weisen die Lernenden nach, dass sie ein Thema aus dem Bereich der Allgemeinbildung selbstständig bearbeiten, ihre Erkenntnisse reflektieren und präsentieren können.
 2
 Die Schule erlässt dazu eine Wegleitung.
-
-8
-
-414.191
 3
-
 Das Verfassen der Fachmaturitätsarbeit und die Präsentation erfolgen innerhalb eines klar definierten Zeitraums und werden von einer Lehrperson
 begleitet.
 4
@@ -372,15 +370,22 @@ die Zulassung zur mündlichen Präsentation.
 6
 Falls der schriftliche Teil ungenügend ist, kann die Arbeit innert einer von
 der Schule festgelegten Frist verbessert werden.
+
+8
+
+414.191
 7
-Die mündliche Präsentation zählt zu einem Viertel für die Note der Fachmaturitätsarbeit.
+
+Die mündliche Präsentation zählt zu einem Drittel für die Note der Fachmaturitätsarbeit. *
 § 23
 Prüfungsfächer und Dauer
 1
 Geprüft wird in folgenden Fächern:
 a) Deutsch; schriftlich und mündlich
 b) Französisch oder Englisch; Prüfung im Rahmen eines externen
-Sprachzertifikats; mindestens Niveau B2. Für die Berechnung der Prüfungsnoten sind die Umrechnungstabellen der Eidgenössischen Berufsmaturitätskommission (Aide Mémoire IV) massgebend.
+Sprachzertifikats; mindestens Niveau B2. Für die Berechnung der
+Prüfungsnoten sind die Umrechnungstabellen der Eidgenössischen
+Berufsmaturitätskommission (Aide Mémoire IV) massgebend.
 c) * Mathematik; schriftlich und mündlich
 d) Naturwissenschaften: Biologie, Chemie, Physik; schriftlich
 e) Geistes- und Sozialwissenschaften: Geschichte und Geografie; mündlich
@@ -401,16 +406,17 @@ a) der Durchschnitt aller fünf Prüfungsnoten und der Fachmaturitätsarbeit min
 b) höchstens zwei Abschlussnoten ungenügend sind,
 c) die Summe der Notenabweichung von 4.0 nach unten nicht mehr als
 1.0 Punkt beträgt.
-9
-
-414.191
 2
-
 Zur Feststellung des Prüfungsergebnisses zählen ausser der Note der Fachmaturitätsarbeit ausschliesslich die an der Prüfung erworbenen Noten.
 3
 Die Noten aus Geschichte und Geografie werden zu einer Note in Sozialwissenschaften verrechnet.
 4
-Die Noten aus Biologie, Chemie und Physik werden zu einer Note in Naturwissenschaften verrechnet. *
+Die Noten aus Biologie, Chemie und Physik werden zu einer Note in
+Naturwissenschaften verrechnet. *
+
+9
+
+414.191
 § 26
 Wiederholung der Prüfung
 1
@@ -424,8 +430,7 @@ Expertenwesen
 1
 Die Aufgaben für die schriftlichen Prüfungen werden durch Dozierende einer Pädagogischen Hochschule validiert. *
 2
-Für die mündlichen Abschlussprüfungen werden Dozierende einer
-Pädagogischen Hochschule als Expertinnen und Experten eingesetzt. *
+Für die mündlichen Abschlussprüfungen werden Dozierende einer Pädagogischen Hochschule als Expertinnen und Experten eingesetzt. *
 3
 …*
 § 28
@@ -441,7 +446,8 @@ Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des
 Absolventen,
 c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»
 d) die Bestätigung und Bewertung der Fächer der Allgemeinbildung,
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer,
+e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen
+Fächer,
 f)
 die Bestätigung von Thema und Bewertung der selbstständigen Arbeit,
 g) die Bewertungen der Abschlussprüfungen für die Fachmaturität,
@@ -588,7 +594,8 @@ i)
 
 den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
 die Bestätigung und Bewertung der Allgemeinbildung aus dem Fachmittelschulausweis;
-die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer aus dem Fachmittelschulausweis;
+die Bestätigung und Bewertung der belegten berufsfeldbezogenen
+Fächer aus dem Fachmittelschulausweis;
 die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
 die Bestätigung und Bewertung des Praktikums;
 den Titel und die Bewertung der Fachmaturitätsarbeit sowie
@@ -717,7 +724,8 @@ Staatsangehörigkeit) sowie Geburtsdatum der Absolventin bzw. des
 Absolventen;
 c) den Vermerk «gesamtschweizerisch anerkanntes Fachmaturitätszeugnis»;
 d) die Bestätigung und Bewertung der Allgemeinbildung aus dem Fachmittelschulausweis;
-e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen Fächer aus dem Fachmittelschulausweis;
+e) die Bestätigung und Bewertung der belegten berufsfeldbezogenen
+Fächer aus dem Fachmittelschulausweis;
 f)
 die Bestätigung von Thema und Bewertung der selbstständigen Arbeit;
 g) die Bestätigung und Bewertung des Fachmaturitätspraktikums;
@@ -961,6 +969,10 @@ Beschluss
 31.08.2013
 31.08.2013
 31.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Inkrafttreten
 01.08.2012
@@ -985,6 +997,10 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Element
 § 37 Abs. 1
@@ -1009,6 +1025,10 @@ Titel 6.
 § 23 Abs. 2
 § 25 Abs. 4
 § 27 Abs. 3
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 1
+§ 22 Abs. 7
 
 Änderung
 geändert
@@ -1033,6 +1053,10 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
 
 GS Fundstelle
 GS 31, 565
@@ -1057,6 +1081,10 @@ GS 2013/054
 GS 2013/054
 GS 2013/054
 GS 2013/054
+GS 2015/038
+GS 2015/038
+GS 2015/038
+GS 2015/038
 
 19
 
@@ -1066,6 +1094,9 @@ GS 2013/054
 Element
 Erlass
 Ingress
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 3 Abs. 1
 § 3 Abs. 1
 § 3 Abs. 1
 § 5 Abs. 2
@@ -1080,6 +1111,7 @@ Ingress
 § 15 Abs. 2, d)
 § 15 Abs. 2, e)
 § 15 Abs. 2, f)
+§ 22 Abs. 7
 § 23 Abs. 1, c)
 § 23 Abs. 2
 § 25 Abs. 4
@@ -1096,18 +1128,17 @@ Titel 5.
 § 33 Abs. 5
 § 34
 § 35
-§ 36
-§ 37
-§ 37 Abs. 1
-§ 37 Abs. 2
 
 20
 
 Beschluss
 18.07.2008
 17.09.2010
+01.08.2015
+01.08.2015
 17.09.2010
 27.06.2012
+01.08.2015
 27.06.2012
 27.06.2012
 27.06.2012
@@ -1120,6 +1151,7 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+01.08.2015
 31.08.2013
 31.08.2013
 31.08.2013
@@ -1136,16 +1168,15 @@ Beschluss
 27.06.2012
 17.09.2010
 17.09.2010
-17.09.2010
-17.09.2010
-27.06.2012
-27.06.2012
 
 Inkrafttreten
 01.08.2008
 01.10.2010
+01.08.2015
+01.08.2015
 01.10.2010
 01.08.2012
+01.08.2015
 01.08.2012
 01.08.2012
 01.08.2012
@@ -1158,6 +1189,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.08.2015
 01.08.2013
 01.08.2013
 01.08.2013
@@ -1174,28 +1206,28 @@ Inkrafttreten
 01.08.2012
 01.10.2010
 01.10.2010
-01.10.2010
-01.10.2010
-01.08.2012
-01.08.2012
 
 Änderung
 Erstfassung
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
-eingefügt
-eingefügt
 geändert
 geändert
 geändert
 geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
 geändert
 geändert
 eingefügt
@@ -1212,16 +1244,15 @@ geändert
 geändert
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
 
 GS Fundstelle
 GS 29, 887
 GS 30, 605
+GS 2015/038
+GS 2015/038
 GS 30, 605
 GS 31, 565
+GS 2015/038
 GS 31, 565
 GS 31, 565
 GS 31, 565
@@ -1234,6 +1265,7 @@ GS 31, 565
 GS 31, 565
 GS 31, 565
 GS 31, 565
+GS 2015/038
 GS 2013/054
 GS 2013/054
 GS 2013/054
@@ -1250,13 +1282,13 @@ GS 31, 565
 GS 31, 565
 GS 30, 605
 GS 30, 605
-GS 30, 605
-GS 30, 605
-GS 31, 565
-GS 31, 565
 
 414.191
 Element
+§ 36
+§ 37
+§ 37 Abs. 1
+§ 37 Abs. 2
 § 37 Abs. 3
 § 38
 Titel 6.
@@ -1281,6 +1313,10 @@ Titel 7.
 § 50
 
 Beschluss
+17.09.2010
+17.09.2010
+27.06.2012
+27.06.2012
 27.06.2012
 17.09.2010
 17.09.2010
@@ -1305,6 +1341,10 @@ Beschluss
 27.06.2012
 
 Inkrafttreten
+01.10.2010
+01.10.2010
+01.08.2012
+01.08.2012
 01.08.2012
 01.10.2010
 01.10.2010
@@ -1331,6 +1371,10 @@ Inkrafttreten
 Änderung
 eingefügt
 eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -1353,6 +1397,10 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 30, 605
+GS 30, 605
+GS 31, 565
+GS 31, 565
 GS 31, 565
 GS 30, 605
 GS 30, 605
