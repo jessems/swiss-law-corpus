@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850"
 title: "Gesetz über die Sozial-, die Jugend- und die Behindertenhilfe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/14390/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/14396/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3444"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Gesetz
 über die Sozial-, die Jugend- und die Behindertenhilfe
 (Sozialhilfegesetz, SHG)
-Vom 21. Juni 2001 (Stand 1. Januar 2014)
+Vom 21. Juni 2001 (Stand 1. August 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 63 Absatz 1, § 103, § 105 und § 107 Absatz 2 der Kantonsverfassung vom 17. Mai 19841),
@@ -453,12 +453,14 @@ Beiträgen gemäss § 28 zu beteiligen. *
 1bis
 Die Beteiligungspflicht gemäss Absatz 1 gilt auch für minderjährige Jugendliche, die ein eigenes Einkommen erzielen oder die Unterhaltsbeiträge oder
 Verwandtenunterstützung erhalten, sowie für volljährige Jugendliche. *
+1ter
+Die finanzielle Leistungskraft der Unterhaltspflichtigen bestimmt sich unter
+Einbezug des Beistands der gesetzlich verpflichteten Personen sowie einer anderen Person in einer gefestigten Lebensgemeinschaft. *
+1quater
+Eine Lebensgemeinschaft gilt als gefestigt, wenn sie seit mindestens
+2 Jahren besteht oder wenn ihr eines oder mehrere Kinder entsprungen sind. *
 2
 Der Regierungsrat legt eine obere Beteiligungsgrenze fest.
-§ 29
-Behindertenhilfe
-1
-Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthaltsund Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -468,8 +470,11 @@ GS 34.0143
 
 850
 
+§ 29
+Behindertenhilfe
+1
+Der Kanton gewährt behinderten Erwachsenen Beiträge an die Aufenthaltsund Betreuungskosten in anerkannten Heimen, sofern sie keine oder reduzierte Ergänzungsleistungen erhalten und ihre finanzielle Leistungskraft nicht ausreicht. *
 1bis
-
 Er kann die Beiträge, die er wegen eines Einkünfte- oder Vermögenswerteverzichts auszurichten hat, bei den Begünstigten zurückfordern. Der zulässige
 Umfang der Rückforderung nimmt in demjenigen Mass ab, wie die Bundesgesetzgebung über die Ergänzungsleistungen die Abnahme der Anrechnung von
 verzichteten Einkünften und Vermögenswerten regelt. *
@@ -501,14 +506,6 @@ Die Gemeinden vollziehen die Bestimmungen über die Unterstützung bedürftiger 
 Die Gemeinde trägt die Kosten für die Unterstützung bedürftiger Personen,
 die in ihr Niederlassung haben und im Kanton weilen. Vorbehalten bleibt die
 Weiterbelastung der Kosten aufgrund des Zuständigkeitsgesetzes 1). *
-3
-Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen, *
-a.
-die im Kanton weilen und in keiner Gemeinde Niederlassung haben;
-b.
-für die der Kanton aufgrund des Zuständigkeitsgesetzes vergütungspflichtig ist.
-4
-... *
 1) SR 851.1
 
 * Änderungstabellen am Schluss des Erlasses
@@ -519,6 +516,15 @@ GS 34.0143
 
 850
 
+3
+
+Der Kanton trägt die Kosten für die Unterstützung bedürftiger Personen, *
+a.
+die im Kanton weilen und in keiner Gemeinde Niederlassung haben;
+b.
+für die der Kanton aufgrund des Zuständigkeitsgesetzes vergütungspflichtig ist.
+4
+... *
 § 32
 Im Bereich der Unterstützung Asylsuchender
 1
@@ -555,6 +561,14 @@ legt die Voraussetzungen sowie eine Obergrenze für die Kantonsvergütungen
 fest.
 3
 Er vergütet der Niederlassungsgemeinde die Hälfte der ausgerichteten Anreizbeiträge.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+12
 § 35
 
 Im Bereich der Unterstützungen für stationäre Drogentherapien
@@ -564,15 +578,6 @@ Vorbehalten bleibt Absatz 2.
 2
 Die Niederlassungsgemeinde vergütet dem Kanton 1/4 seiner Kosten für die
 Unterstützungen für eine stationäre Drogentherapie. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-12
-
-850
-
 § 36
 Im Bereich der Jugendhilfe
 1
@@ -610,7 +615,15 @@ Kosten der Rechtsmittelverfahren und der unentgeltlichen
 Rechtspflege
 1
 Das Einspracheverfahren ist kostenlos.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0143
+
+850
+
+13
 2
+
 Das dem Einspracheverfahren nachfolgende Beschwerdeverfahren ist unter
 Vorbehalt von § 20 Absatz 2 des Verwaltungsverfahrensgesetzes Basel-Landschaft vom 13. Juni 19881) kostenlos. *
 3
@@ -619,16 +632,6 @@ a.
 für das Einspracheverfahren zu Lasten der Gemeinde,
 b.
 für das Beschwerdeverfahren zu Lasten des Kantons.
-1) SGS 175, GS 29.677
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0143
-
-850
-
-13
-
 § 40
 Rückzahlung
 1
@@ -662,24 +665,12 @@ Kanton und Gemeinden bekämpfen den Missbrauch von Sozialhilfe.
 § 44
 Änderung des Einführungsgesetzes zur AHV und IV
 1
-Das Einführungsgesetz vom 22. September 1994 1) zu den Bundesgesetzen
+Das Einführungsgesetz vom 22. September 1994 2) zu den Bundesgesetzen
 über die Alters- und Hinterlassenenversicherung und die Invalidenversicherung
-(EG AHVG/IVG - BL) wird wie folgt geändert: ...2)
-§ 45
-Änderung des Einführungsgesetzes zur Krankenversicherung
-1
-Das Einführungsgesetz vom 25. März 19963) zum Bundesgesetz über die
-Krankenversicherung wird wie folgt geändert: ...4)
-
-1)
-2)
-3)
-4)
-
-SGS 831, GS 31.882
-GS 34.154
-SGS 362, GS 32.474
-GS 34.154
+(EG AHVG/IVG - BL) wird wie folgt geändert: ...3)
+1) SGS 175, GS 29.677
+2) SGS 831, GS 31.882
+3) GS 34.154
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -689,59 +680,60 @@ GS 34.0143
 
 850
 
+§ 45
+Änderung des Einführungsgesetzes zur Krankenversicherung
+1
+Das Einführungsgesetz vom 25. März 19961) zum Bundesgesetz über die
+Krankenversicherung wird wie folgt geändert: ...2)
 § 46
 Änderung des Gesundheitsgesetzes
 1
-Das Gesundheitsgesetz vom 10. Dezember 19731) wird wie folgt geändert: ...2)
+Das Gesundheitsgesetz vom 10. Dezember 19733) wird wie folgt geändert: ...4)
 § 47
 Änderung des Jugendstrafrechtspflegegesetzes
 1
-Das Gesetz vom 1. Dezember 1980 3) über die Jugendstrafrechtspflege wird
-wie folgt geändert: ...4)
+Das Gesetz vom 1. Dezember 1980 5) über die Jugendstrafrechtspflege wird
+wie folgt geändert: ...6)
 § 48
 Änderung des Gemeindegesetzes
 1
-Das Gesetz vom 28. Mai 19705) über die Organisation und die Verwaltung der
-Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...6)
+Das Gesetz vom 28. Mai 19707) über die Organisation und die Verwaltung der
+Gemeinden (Gemeindegesetz) wird wie folgt geändert: ...8)
 § 49
 Änderung des Steuer- und Finanzgesetzes
 1
-Das Gesetz vom 7. Februar 1974 7) über die Staats- und Gemeindesteuern
+Das Gesetz vom 7. Februar 1974 9) über die Staats- und Gemeindesteuern
 und den Finanzausgleich (Steuer- und Finanzgesetz) wird wie folgt
-geändert: ...8)
+geändert: ...10)
 § 50
 Aufhebung bisherigen Rechts
 1
 Es werden aufgehoben:
 a.
-das Gesetz vom 24. September 19519) über die Kinder- und Erziehungsheime;
+das Gesetz vom 24. September 1951 11) über die Kinder- und Erziehungsheime;
 b.
-das Gesetz vom 29. April 196510) betreffend das Fürsorgewesen für Alkoholgefährdete;
+das Gesetz vom 29. April 196512) betreffend das Fürsorgewesen für Alkoholgefährdete;
 c.
-das Dekret vom 27. September 1965 11) über das Fürsorgewesen für Alkoholgefährdete;
+das Dekret vom 27. September 1965 13) über das Fürsorgewesen für Alkoholgefährdete;
 d.
-das Fürsorgegesetz vom 6. Mai 197412);
+das Fürsorgegesetz vom 6. Mai 197414);
 e.
-das Fürsorgedekret vom 17. April 197513);
-f.
-die Verordnung von 17. Oktober 198314) über die Bevorschussung von Alimenten;
-g.
-die Verordnung vom 27. Mai 199715) über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
-1) SGS 901, GS 25.379
+das Fürsorgedekret vom 17. April 197515);
+1) SGS 362, GS 32.474
 2) GS 34.154
-3) SGS 242, GS 27.672
-4) GS 34.155
-5) SGS 180, GS 24.293
+3) SGS 901, GS 25.379
+4) GS 34.154
+5) SGS 242, GS 27.672
 6) GS 34.155
-7) SGS 331, GS 25.427
-8) GS 34.156
-9) GS 20.352, SGS 855
-10) GS 23.164, SGS 852
-11) GS 23.183, SGS 852.1
-12) GS 25.568, SGS 851
-13) GS 25.829, SGS 851.1
-14) GS 28.514, SGS 851.2
-15) GS 32.822, SGS 837.11
+7) SGS 180, GS 24.293
+8) GS 34.155
+9) SGS 331, GS 25.427
+10) GS 34.156
+11) GS 20.352, SGS 855
+12) GS 23.164, SGS 852
+13) GS 23.183, SGS 852.1
+14) GS 25.568, SGS 851
+15) GS 25.829, SGS 851.1
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -751,21 +743,25 @@ GS 34.0143
 
 850
 
-h.
+f.
 
-§ 13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973 1)
+die Verordnung von 17. Oktober 19831) über die Bevorschussung von Alimenten;
+die Verordnung vom 27. Mai 1997 2) über Unterstützungsleistungen zugunsten ausgesteuerter Personen (ULAP);
+§ 13 Absatz 2 des Ergänzungsleistungsgesetzes vom 15. Februar 1973 3)
 zur AHV und IV,
-§ 16a Absatz 4 des Spitalgesetzes vom 24. Juni 19762);
-§ 22 Satz 2 des Gesetzes vom 7. Januar 1980 3) über die Erbschafts- und
+§ 16a Absatz 4 des Spitalgesetzes vom 24. Juni 19764);
+§ 22 Satz 2 des Gesetzes vom 7. Januar 1980 5) über die Erbschafts- und
 die Schenkungssteuer.
 
+g.
+h.
 i.
 k.
 
 § 51
 Inkrafttreten
 1
-Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 4). Er kann ein
+Der Regierungsrat bestimmt das Inkrafttreten dieses Gesetzes 6). Er kann ein
 gestaffeltes Inkrafttreten vorsehen.
 § 52 *
 
@@ -773,9 +769,13 @@ gestaffeltes Inkrafttreten vorsehen.
 2)
 3)
 4)
+5)
+6)
 
 …
 
+GS 28.514, SGS 851.2
+GS 32.822, SGS 837.11
 GS 25.130, SGS 833
 GS 26.187, SGS 930
 GS 27.476, SGS 334
@@ -1467,6 +1467,36 @@ geändert
 
 GS 38.229
 
+30.06.2015
+
+01.08.2015
+
+§ 28a Abs. 1ter
+
+eingefügt
+
+GS 2015.045
+
+30.06.2015
+
+01.08.2015
+
+§ 28a Abs. 1quater
+
+eingefügt
+
+GS 2015.045
+
+30.06.2015
+
+01.08.2015
+
+Anhang 1
+
+Inhalt geändert
+
+GS 2015.045
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
@@ -1903,6 +1933,26 @@ geändert
 
 wg. GS 37.893
 
+§ 28a Abs. 1ter
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.045
+
+§ 28a Abs. 1quater
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.045
+
 § 29 Abs. 1
 
 21.06.2007
@@ -2153,6 +2203,16 @@ aufgehoben
 
 GS 38.204
 
+Anhang 1
+
+30.06.2015
+
+01.08.2015
+
+Inhalt geändert
+
+GS 2015.045
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0143
@@ -2186,6 +2246,14 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+31.10.2013
+
+2015.045
+
+01.08.2015
+
+LRV 2013-137
 
 30.05.2013
 
