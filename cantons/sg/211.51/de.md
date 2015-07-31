@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "211.51"
 title: "Stipendienverordnung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/74488/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/74493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14748"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 211.51
 
 Stipendienverordnung
-vom 13. Mai 2003 (Stand 1. August 2014)
+vom 13. Mai 2003 (Stand 1. August 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -33,13 +33,30 @@ a) Grundsatz3
 
 Soweit Ausbildungsstätte und Ausbildung durch Bund, interkantonale Organe,
 Kanton St.Gallen oder Standortkanton anerkannt wurden, werden Beiträge geleistet für:
-a) die Ausbildung zur Erlangung eines eidgenössischen Fähigkeitszeugnisses
-oder Berufsattests nach der Bundesgesetzgebung über die Berufsbildung; 4
+a)* die Ausbildung zur Erlangung eines eidgenössischen Fähigkeitszeugnisses
+oder Berufsattests nach der Bundesgesetzgebung über die Berufsbildung sowie
+die Ausbildung zur Erlangung eines eidgenössischen Fähigkeitszeugnisses
+nach erlangtem Berufsattest;4
 b) die Ausbildung an einer Mittelschule zur Erlangung einer Maturität oder eines
 anerkannten Diploms;
+bbis)* die Ausbildung an einer höheren Fachschule, wenn sie als Erst- oder Zweitausbildung wenigstens zwei Jahre oder als Weiterbildung wenigstens sechs
+Monate dauert;
 c) das Studium an einer Universität oder Fachhochschule.
 1
 
+1
+2
+3
+4
+
+sGS 211.5.
+Abgekürzt StipV. In Vollzug ab 1. August 2003.
+Art. 4 StipG, sGS 211.5.
+SR 412.10.
+
+nGS 38–41
+
+211.51
 Art. 2
 
 b) Einzelfall5
@@ -49,21 +66,6 @@ eine Ausbildung feststellen, wenn Aufnahmeverfahren, Lehrplan, Qualifikation der
 Lehrkräfte sowie Art des Abschlusses zweckmässig sind und eine Erst- oder Zweitausbildung wenigstens zwei Jahre oder eine Weiterbildung wenigstens sechs Monate dauert.
 1
 
-1
-2
-3
-4
-5
-
-sGS 211.5.
-Abgekürzt StipV. In Vollzug ab 1. August 2003.
-Art. 4 StipG, sGS 211.5.
-SR 412.10.
-Art. 4 StipG, sGS 211.5.
-
-nGS 38–41
-
-211.51
 Art. 3
 
 c) Vorbildung
@@ -71,66 +73,66 @@ c) Vorbildung
 Für eine Vorbildung werden Beiträge geleistet, wenn sie für die Zulassung zu einer beitragsberechtigten Ausbildung vorausgesetzt wird.
 1
 
-Art. 4
+Art. 4*
 
-d) Höhere Fachschule6
-
-Wie für ein Hochschulstudium werden Beiträge für eine eidgenössisch anerkannte Ausbildung an einer höheren Fachschule geleistet, wenn sie als Erst- oder
-Zweitausbildung wenigstens zwei Jahre oder als Weiterbildung wenigstens sechs
-Monate dauert.
-1
+…
 
 Art. 5
 
-e) Dauer7
+e) Dauer6
 
 Die Beitragsberechtigung dauert bis zum tatsächlichen Abschluss der Ausbildung, in der Regel längstens bis zwei Semester nach dem frühestmöglichen Abschluss.
 1
 
+Bei einem Ausbildungswechsel entspricht die Beitragsberechtigung der ordentlichen Dauer der neuen Ausbildung abzüglich der Beitragsdauer der ersten Ausbildung.*
+2
+
 Art. 6
 
-f) Anrechnung an die zulässige Ausbildungszeit8
+f) Anrechnung an die zulässige Ausbildungszeit7
 
 Die Anrechnung an die zulässige Ausbildungszeit von zwölf Jahren richtet sich
-nach dem European Credit Transfer System (ECTS)9. 60 ECTS-Punkte gelten als
+nach dem European Credit Transfer System (ECTS)8. 60 ECTS-Punkte gelten als
 ein Jahr.
 1
 
 Wendet eine Ausbildungsstätte das ECTS nicht an, wird sachgemäss auf die Angaben und Vorschriften der Ausbildungsstätte über Dauer und Intensität der Ausbildung abgestellt.
 2
 
-Art. 7
-
-g) Verlust
-
-Die Beitragsberechtigung verliert, wer die Ausbildung vorzeitig abbricht oder von
-der Ausbildungsstätte weggewiesen wird.
-1
-
-Wurde die Ausbildung aus wichtigen Gründen abgebrochen, können ausnahmsweise weitere Beiträge gewährt werden.
-2
-
+5
 6
 7
 8
-9
 
 2
 
-Art. 3bis StipG, sGS 211.5.
+Art. 4 StipG, sGS 211.5.
 Art. 10 Abs. 1 StipG, sGS 211.5.
 Art. 10 Abs. 2 StipG, sGS 211.5.
 Vgl. Empfehlungen der Rektorenkonferenz der Schweizer Universitäten für die Anwendung
 von ECTS an den universitären Hochschulen der Schweiz vom 7. März 2003 und Richtlinien
 der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren für die Umsetzung der
 Erklärung von Bologna an den Fachhochschulen und den Pädagogischen Hochschulen vom
-5. Dezember 2002. Zu beziehen bei: Rektorenkonferenz der Schweizer Universitäten, Generalsekretariat, Sennweg 2, 3012 Bern; Schweizerische Erziehungsdirektorenkonferenz,
-Zähringerstrasse 25, Postfach 5975, 3001 Bern.
+5. Dezember 2002. Zu beziehen bei: Rektorenkonferenz der Schweizer Universitäten, Generalsekretariat, Sennweg 2, 3012 Bern; Schweizerische Erziehungsdirektorenkonferenz, Zähringerstrasse 25, Postfach 5975, 3001 Bern.
 
 211.51
+Art. 7
+
+g) Verlust
+
+Die Beitragsberechtigung geht bei einem einmaligen Wechsel der Ausbildung
+nicht verloren.*
+1
+
+Die Beitragsberechtigung verliert, wer ein zweites Mal die Ausbildung wechselt
+oder von der Ausbildungsstätte weggewiesen wird. Wurde die Ausbildung aus
+wichtigen Gründen gewechselt, können ausnahmsweise weitere Beiträge gewährt
+werden.*
+2
+
 Art. 8*
 
-Stipendienrechtlicher Wohnsitz10
+Stipendienrechtlicher Wohnsitz9
 
 Gesuchstellende Personen ohne Eltern haben stipendienrechtlichen Wohnsitz im
 Kanton, wenn hier die zuletzt zuständige Kindes- und Erwachsenenschutzbehörde
@@ -147,7 +149,7 @@ Art. 9
 
 (1.2.)
 
-Zweitausbildung und Weiterbildungen11
+Zweitausbildung und Weiterbildungen10
 
 An eine Zweitausbildung und an Weiterbildungen können Stipendien gewährt
 werden:
@@ -158,59 +160,47 @@ c) bei einer unverschuldeten Notlage.
 
 Art. 10
 
-Altersbegrenzung12
+Altersbegrenzung11
 
 Stipendien werden gewährt, wenn die Zeit zwischen dem voraussichtlichen Abschluss der Ausbildung und der Berechtigung auf Altersleistungen der eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung wenigstens dreimal länger ist als die ordentliche Ausbildungsdauer.
 1
 
+9
+10
+11
+
+Art. 6sexies StipG, sGS 211.5.
+Art. 3 Abs. 1 zweiter Satz StipG, sGS 211.5.
+Art. 10 StipG, sGS 211.5.
+
+3
+
+211.51
 3. Studiendarlehen
 Art. 11
 
 (1.3.)
 
 Erstausbildung
-a) Grundsätze13
+a) Grundsätze12
 
-An die Erstausbildung können Studiendarlehen gewährt werden, wenn:
+An die Erstausbildung können an volljährige Personen Studiendarlehen gewährt
+werden, wenn:*
 a) die gesuchstellende Person auf Grund der finanziellen Verhältnisse der Eltern
 keine oder nur tiefe Stipendien beanspruchen kann;
 b) wegen besonderer Umstände hohe Ausbildungs- und Lebenshaltungskosten
 anfallen;
-1
-
-10
-11
-12
-13
-
-Art. 6sexies StipG, sGS 211.5.
-Art. 3 Abs. 1 zweiter Satz StipG, sGS 211.5.
-Art. 10 StipG, sGS 211.5.
-Art. 2 Abs. 1 zweiter Satz StipG, sGS 211.5.
-
-3
-
-211.51
-c)
-
-wegen Überschreitung der ordentlichen Ausbildungsdauer keine Stipendien
+c) wegen Überschreitung der ordentlichen Ausbildungsdauer keine Stipendien
 mehr gewährt werden.
-
-Art. 12
-
-b) Abtretung
-
-An die Erstausbildung können Studiendarlehen gewährt werden, wenn die gesuchstellende Person einen Anspruch auf Unterhaltsbeiträge der Eltern dem Staat
-schriftlich abgetreten hat.
 1
 
-Art. 13
+Art. 12*
 
-Umwandlung eines Studiendarlehens
+…
 
-Bei einer unverschuldeten Notlage kann ein Studiendarlehen in ein Stipendium
-umgewandelt werden.
-1
+Art. 13*
+
+…
 
 Art. 14
 
@@ -219,7 +209,7 @@ Altersbegrenzung
 Studiendarlehen werden gewährt, wenn die Ausbildung vor Erreichen des 48. Altersjahrs abgeschlossen werden kann.
 1
 
-II. Bemessung14
+II. Bemessung13
 1. Gemeinsame Bestimmungen
 Art. 15
 1
@@ -230,7 +220,7 @@ Art. 15
 Ausbildungskosten
 a) Schul- oder Studiengelder
 
-Als Schul- oder Studiengelder werden je Jahr höchstens Fr. 9000.-- angerechnet.
+Als Schul- oder Studiengelder werden je Jahr höchstens Fr. 6500.– angerechnet.*
 
 Art. 16
 
@@ -240,6 +230,15 @@ Als Kosten für Material und Lehrmittel, das für die Ausbildung notwendig ist,
 und als Nebenkosten werden je Jahr in der Regel höchstens Fr. 2500.-- angerechnet.
 1
 
+12
+13
+
+4
+
+Art. 2 Abs. 1 zweiter Satz StipG, sGS 211.5.
+Art. 9 StipG, sGS 211.5.
+
+211.51
 Kosten für Material und Lehrmittel, das der gesuchstellenden Person auch nach
 Abschluss der Ausbildung dient, werden nach Massgabe der üblichen Amortisationsgrundsätze angerechnet.
 2
@@ -251,13 +250,6 @@ c) Reisespesen
 Reisespesen zum Ausbildungsort werden angerechnet, soweit sie ausbildungsbedingt sind.
 1
 
-14
-
-4
-
-Art. 9 StipG, sGS 211.5.
-
-211.51
 Angerechnet werden die Kosten für den günstigsten Fahrausweis für das öffentliche Verkehrsmittel.
 2
 
@@ -304,6 +296,9 @@ c) ab dem vollendeten zwölften Altersjahr: Fr. 6‘000.--.
 wenn sie gerichtlich verfügt oder genehmigt sind.
 2
 
+5
+
+211.51
 Art. 21*
 
 …
@@ -317,9 +312,6 @@ a) Einkünfte und Zuwendungen
 Als Eigenleistung werden die gesamten um die steuerlich anerkannten Gewinnungskosten gekürzten Einkünfte und erhaltenen Zuwendungen der gesuchstellenden Person und ihrer Ehegattin bzw. ihres Ehegatten angerechnet.
 1
 
-5
-
-211.51
 Angerechnet werden auch:
 a) die für sie bestimmten Versicherungsleistungen, insbesondere Renten, soweit
 sie nicht im steuerbaren Einkommen der Eltern enthalten sind;
@@ -346,8 +338,12 @@ Art. 24
 b) Vermögen
 
 Der gesuchstellenden Person wird der nach Abzug eines Freibetrags verbleibende
-Rest des Vermögens als Eigenleistung angerechnet.
+Rest des Vermögens als Eigenleistung angerechnet. Massgebend ist das Reinvermögen nach Veranlagung für die Staats- und Gemeindesteuern jener Steuerperiode, die dem Kalenderjahr vorangeht, in dem die erste Bemessungsperiode beginnt.*
 1
+
+Ein zwischenzeitlicher Vermögensverzehr wird angerechnet, wenn er in engem
+Zusammenhang mit der beitragsberechtigten Ausbildung steht.*
+1bis
 
 Der Freibetrag beträgt:
 a) für eine nicht verheiratete Person Fr. 15‘000.--;
@@ -355,7 +351,11 @@ b) für eine verheiratete Person Fr. 30‘000.--;
 c) zusätzlich für jede Person, für welche die gesuchstellende Person unterhaltspflichtig ist und Unterhaltsbeiträge leistet, Fr. 10‘000.--.
 2
 
-Das anrechenbare Vermögen wird auf die verbleibende ordentliche Ausbildungsdauer anteilmässig verteilt.
+6
+
+211.51
+Das anrechenbare Vermögen wird auf die verbleibende ordentliche Ausbildungsdauer anteilmässig verteilt. Erhöht sich das Reinvermögen während der Ausbildung, wird das anrechenbare Vermögen neu berechnet und anteilmässig auf die
+verbleibenden Ausbildungsjahre verteilt.*
 3
 
 Art. 25
@@ -368,6 +368,10 @@ Erlass angerechnet. Massgebend ist das Reineinkommen nach der Veranlagung für
 die Staats- und Gemeindesteuern der Eltern.
 1
 
+Stehen Geschwister der gesuchstellenden Person in einer anerkannten Ausbildung und erfüllen sie die stipendienrechtlichen Anspruchsvoraussetzungen, wird
+der anrechenbare Elternbeitrag anteilig unter ihnen und der gesuchstellenden Person aufgeteilt.*
+1bis
+
 Bei einem wiederverheirateten Elternteil wird auf die Hälfte des Reineinkommens beider Ehegatten abgestellt.
 2
 
@@ -375,9 +379,6 @@ Das Reineinkommen entspricht wenigstens dem Aufwand der davon lebenden
 Personen.
 3
 
-6
-
-211.51
 Art. 26
 
 b) Zuschläge
@@ -390,6 +391,23 @@ c) den Liegenschaftsaufwand, soweit dieser den Pauschalabzug von 20 Prozent
 der Mieteinnahmen übersteigt.
 1
 
+Bei der Berechnung des anrechenbaren Vermögens nach Abs. 1 Bst. a dieser Bestimmung von Eltern mit Wohnsitz ausserhalb des Kantons:*
+a) wird auf die Sozialabzüge nach Art. 64 Abs. 1 des Steuergesetzes vom 9. April
+199814 abgestellt;
+b) kann die Bewertung von Liegenschaften nach dem Steuerrecht des Kantons
+St.Gallen15 vorgenommen werden, wenn die steuerliche Bewertung am Wohnsitz erheblich davon abweicht.
+2
+
+14
+15
+
+sGS 811.1.
+Art. 57 Abs. 1 und Art. 58 des Steuergesetzes, sGS 811.1, i.V.m. Art. 30bis der Steuerverordnung, sGS 811.11, und dem Gesetz über die Durchführung der Grundstückschätzung, sGS
+814.1.
+
+7
+
+211.51
 Art. 27*
 
 c) Abzüge
@@ -434,19 +452,21 @@ Art. 30
 Höchstansätze
 
 Die jährlichen Höchstansätze für Stipendien betragen für eine:
-a) nicht verheiratete Person: Fr. 13‘000.--;
+a)* nicht verheiratete Person:
+1.* auf Sekundarstufe II: Fr. 13‘000.--;
+2.* auf Tertiärstufe: Fr. 16‘000.--;
 b) verheiratete Person: Fr. 22‘000.--.
 1
 
-7
-
-211.51
-Die jährlichen Höchstansätze werden um Fr. 3000.-- je Kind unter elterlicher Obhut der gesuchstellenden Person erhöht.
+Die jährlichen Höchstansätze werden um Fr. 4000.-- je Kind unter elterlicher Obhut der gesuchstellenden Person erhöht.*
 2
 
 Die jährlichen Höchstansätze werden um die den Betrag von Fr. 4000.-- übersteigenden Schul- und Studiengelder erhöht.
 3
 
+8
+
+211.51
 3. Studiendarlehen
 Art. 31
 
@@ -503,9 +523,6 @@ Die Gemeinde und die zuständigen Stellen des Kantons stellen der Stipendienabte
 Verfügung.
 1
 
-8
-
-211.51
 2. Stipendien
 Art. 35
 
@@ -517,6 +534,9 @@ Die Stipendienabteilung bestimmt und veröffentlicht jährlich die Eingabefrist 
 Stipendiengesuche.
 1
 
+9
+
+211.51
 Nach Ablauf der Eingabefrist eingereichte Gesuche werden für die nächste Bemessungsperiode entgegengenommen.
 2
 
@@ -567,23 +587,26 @@ Werden Zinsen oder Rückzahlungen von Studiendarlehen nicht rechtzeitig geleiste
 dem Inkasso erwachsen.
 2
 
-9
-
-211.51
-
 IV. Schlussbestimmungen
 Art. 41
-
-(4.)
 
 Aufhebung bisherigen Rechts
 
 Aufgehoben werden:
-a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 1969;15
-b) Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen
-vom 3. Dezember 1974.16
+a) Vollzugsverordnung zum Stipendiengesetz vom 22. September 1969;16
 1
 
+16
+
+10
+
+nGS 26–81 (sGS 211.51).
+
+(4.)
+
+211.51
+b) Regierungsbeschluss über die Bemessung der Stipendien und Studiendarlehen
+vom 3. Dezember 1974.17
 Art. 42
 
 Übergangsrecht
@@ -603,69 +626,175 @@ Vollzug
 
 Dieser Erlass wird ab 1. August 2003 angewendet.
 
-Übergangsbestimmung des II. Nachtrags vom 27. Mai 201417
-II.
+Art. 44*
+
+Übergangsbestimmung des III. Nachtrags vom 28. April 2015
+
+Das Gesuch um Beiträge an eine Ausbildung, für die bereits vor dem 1. August
+2015 für eine andere Ausbildungsperiode Beiträge ausgerichtet wurden, wird nach
+bisherigem Recht beurteilt, wenn dieses für die Gesuchstellerin oder den Gesuchsteller günstiger ist. Ausgenommen ist die Berechnung des anrechenbaren Vermögens der Eltern nach Art. 26 Abs. 2 Bst. a dieses Erlasses.
+1
+
+Übergangsbestimmung des II. Nachtrags vom 27. Mai 201418
 Für zusätzliche Lebenshaltungskosten kann bei der Bemessung der Stipendien in
 aussergewöhnlichen Fällen ein Zuschlag von höchstens 10 Prozent des Grundbetrages nach Art. 19 angerechnet werden, wenn bereits vor dem 1. August 2014 für
 eine andere Ausbildungsperiode der gleichen Ausbildung Stipendien ausgerichtet
 wurden.
 
-15
-16
 17
+18
 
-10
-
-nGS 26–81 (sGS 211.51).
 nGS 28–54 (sGS 211.53).
 nGS 2014-047.
+
+11
 
 211.51
 
 * Änderungstabelle - Nach Bestimmung
 Bestimmung
 Erlass
+Art. 1, Abs. 1, a)
+Art. 1, Abs. 1, bbis)
+Art. 4
+Art. 5, Abs. 2
+Art. 7, Abs. 1
+Art. 7, Abs. 2
 Art. 8
+Art. 11, Abs. 1
+Art. 12
+Art. 13
+Art. 15, Abs. 1
 Art. 21
+Art. 24, Abs. 1
+Art. 24, Abs. 1bis
+Art. 24, Abs. 3
+Art. 25, Abs. 1bis
+Art. 26, Abs. 2
 Art. 27
+Art. 30, Abs. 1, a)
+Art. 30, Abs. 1, a), 1.
+Art. 30, Abs. 1, a), 2.
+Art. 30, Abs. 2
 Art. 31, Abs. 1bis
 Art. 40
+Art. 44
 Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 geändert
 eingefügt
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
 Inhalt geändert
 
 nGS-Fundstelle
 38–41
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
 48–47
+2015-053
+2015-053
+2015-053
+2015-053
 2014-047
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
 42–63
+2015-053
+2015-053
+2015-053
+2015-053
 2014-047
 42–101
+2015-053
 2014-047
 
 Erlassdatum
 13.05.2003
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
 11.12.2012
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
 27.05.2014
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
 09.01.2007
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
 27.05.2014
 30.10.2007
+28.04.2015
 27.05.2014
 
 Vollzugsbeginn
 01.08.2003
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.01.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+keine Angabe
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2014
 keine Angabe
-01.08.2014
-keine Angabe
+01.08.2015
 01.08.2014
 
 Änderungstyp
@@ -696,6 +825,8 @@ Erlassdatum
 27.05.2014
 27.05.2014
 
+12
+
 Vollzugsbeginn
 01.08.2003
 keine Angabe
@@ -714,7 +845,118 @@ Art. 21
 Art. 31, Abs. 1bis
 Anhang 1
 
-11
+211.51
+Erlassdatum
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+28.04.2015
+
+Vollzugsbeginn
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Bestimmung
+Art. 1, Abs. 1, a)
+Art. 1, Abs. 1, bbis)
+Art. 4
+Art. 5, Abs. 2
+Art. 7, Abs. 1
+Art. 7, Abs. 2
+Art. 11, Abs. 1
+Art. 12
+Art. 13
+Art. 15, Abs. 1
+Art. 24, Abs. 1
+Art. 24, Abs. 1bis
+Art. 24, Abs. 3
+Art. 25, Abs. 1bis
+Art. 26, Abs. 2
+Art. 30, Abs. 1, a)
+Art. 30, Abs. 1, a), 1.
+Art. 30, Abs. 1, a), 2.
+Art. 30, Abs. 2
+Art. 44
+
+Änderungstyp
+geändert
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+
+nGS-Fundstelle
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+2015-053
+
+13
 
 211.51
 Anhang1
