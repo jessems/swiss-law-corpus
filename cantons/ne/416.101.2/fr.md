@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.2"
 title: "Règlement d'admission à l'Université de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63592/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/63594/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12133"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'admission à l'Université de Neuchâtel (RAUN)
 
 Etat au
 er
-1 août 2013
+1 août 2015
 
 Le rectorat,
 vu en particulier les articles 17, alinéa 1, 64ss, de la loi sur l’Université, du
@@ -110,10 +110,20 @@ de la durée
 maximale des
 études
 
-Art. 5 1L'étudiant qui a subi un échec définitif dans une autre université ou qui
-y a dépassé la durée maximale des études ne peut être admis pour des études
-de même nature.
+Art. 56) 1Une personne qui a subi un échec définitif à l’Université de
+Neuchâtel ou dans une autre Haute école universitaire ou qui y a dépassé la
+durée maximale des études ne peut être admise pour des études de même
+nature sauf si un délai d’au moins cinq années depuis l’élimination s’est
+écoulé.
+2
 
+Si des doutes subsistent quant à la nature des études concernées, le service
+chargé de l’immatriculation demande un préavis au doyen de la faculté
+intéressée.
+3
+
+Exceptionnellement, les facultés peuvent accorder des équivalences pour des
+prestations antérieures ayant valu une note supérieure ou égale à 5.0.
 3. Connaissances
 linguistiques
 suffisantes
@@ -124,12 +134,6 @@ d’enseignement n’est pas le français doivent réussir le test de français
 organisé par l’UniNE au plus tard une année après l’immatriculation, à moins
 qu’elles ne démontrent d’une autre manière qu’elles possèdent les
 compétences linguistiques suffisantes.
-
-2
-
-Si des doutes subsistent quant à la nature des études concernées, le service
-académique demande un préavis au doyen de la faculté intéressée.
-
 2
 
 Le rectorat établit une directive fixant les modalités du test, contenant une liste
@@ -141,26 +145,42 @@ cursus.
 
 Les doctorants sont dispensés du test de français.
 
-4. Autres causes Art. 7 L'immatriculation à l'UniNE est refusée dans les cas suivants:
-de refus
-d’immatriculation a) l’étudiant est déjà immatriculé dans une autre université; des exceptions
-
-sont possibles sur requête motivée;
-b) l'étudiant a été exclu pour des motifs disciplinaires d'une université; à titre
-exceptionnel et sur requête motivée, le rectorat peut déroger;
-
 5)
+6)
 
 2
 
 RS 413.11
+er
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
 
 416.101.2
-c) l'étudiant a été immatriculé dans une ou plusieurs universités sans avoir
-obtenu au moins une moyenne de 10 crédits ECTS ("European Credit
-Transfer System") ou leur équivalent par semestre dès son troisième
-semestre. Des exceptions, en particulier fondées sur le règlement de
-l’université tierce, sont possibles sur requête motivée.
+4. Causes de
+refus d’immatriculation et
+exceptions
+
+Art. 77)
+
+1
+
+L'immatriculation à l'UniNE est refusée dans les cas suivants:
+
+a) la personne est déjà immatriculée dans une autre université; des exceptions
+sont possibles sur requête motivée;
+b) la personne a été exclue de l’Université de Neuchâtel ou d’une autre Haute
+école universitaire pour des motifs disciplinaires; son immatriculation peut
+toutefois être admise sur requête spéciale, par dérogation décidée par le
+Rectorat sur préavis de la Faculté concernée, après l’écoulement d’un délai
+de huit années depuis l’élimination;
+c) la personne a été immatriculée dans une ou plusieurs hautes écoles
+universitaires sans avoir obtenu au moins une moyenne de 10 crédits ECTS
+(«European Credit Transfer System») ou leur équivalent par semestre dès
+son troisième semestre; son immatriculation peut toutefois être admise
+lorsqu’un délai d’au moins cinq années s’est écoulé depuis l’interruption des
+études antérieures.
+2
+
+L’article 5, alinéa 3, est applicable par analogie.
 
 Section 3: Conditions d’admission à la Maîtrise universitaire, à la
 Maîtrise universitaire spécialisée et au doctorat
@@ -171,16 +191,17 @@ a) Généralités
 Art. 8 L’admission aux études de maîtrise universitaire
 baccalauréat universitaire ou un titre jugé équivalent.
 
-requiert
-
-un
-
 b) Principe
 
 Art. 9 1Sont admis sans conditions additionnelles dans les filières de maîtrise
 universitaire les titulaires d’un baccalauréat universitaire délivré par une
 université suisse dans la branche d’études correspondante, ou d’un titre jugé
 équivalent.
+
+requiert
+
+un
+
 2
 
 Les facultés déterminent pour chaque filière de maîtrise universitaire les
@@ -211,6 +232,16 @@ règlement d’études et d’examens en tenant compte des recommandations
 
 Art. 12 1L’admission aux études de doctorat requiert au moins une maîtrise
 universitaire ou un titre jugé équivalent.
+
+7)
+
+er
+
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
+
+3
+
+416.101.2
 2
 
 Les facultés sont compétentes pour fixer d'autres conditions d’admission
@@ -218,11 +249,11 @@ additionnelles aux études de doctorat. Elles les déterminent dans un
 règlement.
 4. Procédure
 
-Art. 13 1Lorsque la faculté doit préaviser de l'équivalence des titres et/ou du
+Art. 138) 1Lorsque la faculté doit préaviser de l'équivalence des titres et/ou du
 respect de conditions additionnelles, le dossier lui est transmis.
 2
 
-Dans sa décision, le service académique est lié par ce préavis.
+Dans sa décision, le service chargé de l’immatriculation est lié par ce préavis.
 
 Section 4: Conditions supplémentaires d’admission
 1. Principe
@@ -232,21 +263,17 @@ des études, les facultés peuvent, pour certaines voies d’études et par voie
 réglementaire, fixer des conditions d’admission supplémentaires soumises à la
 ratification du rectorat.
 
-3
-
-416.101.2
 2. Procédure
 
 Art. 15 L'article 13 s'applique par analogie.
 
 Section 5: Conditions particulières d’admission
-1. Admission sans Art. 16
+1. Admission sans Art. 16 1Peuvent également
 titre
+baccalauréat universitaire des
 
-1
-
-Peuvent également être admises aux études menant au
-baccalauréat universitaire des personnes qui ne sont pas titulaires d’une
+être admises aux études menant au
+personnes qui ne sont pas titulaires d’une
 maturité fédérale ou d’un titre jugé équivalent.
 2
 
@@ -298,7 +325,15 @@ dérogation.
 Art. 20 Les étudiants sont rattachés à la faculté dans laquelle ils sont inscrits.
 S’ils sont inscrits dans plusieurs facultés, ils sont rattachés à chacune d’entre
 elles.
+8)
 
+4
+
+er
+
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
+
+416.101.2
 4. Equivalences,
 réduction de la
 durée des
@@ -325,9 +360,6 @@ En outre, ils doivent avoir été inscrits en tant que doctorant durant deux
 semestres au minimum pour pouvoir soutenir leur thèse. Les facultés peuvent
 prolonger cette durée.
 
-4
-
-416.101.2
 CHAPITRE 3
 Congé, changement de faculté ou de voie d’études
 1. Congé
@@ -382,6 +414,9 @@ sein d’une
 voie d’études en leur sein.
 faculté
 
+5
+
+416.101.2
 TITRE III
 Auditeurs
 1. Conditions
@@ -401,9 +436,6 @@ limité à six par semestre; des exceptions sont possibles sur requête motivée
 Art. 27 Les auditeurs sont inscrits à un enseignement, mais ne sont ni
 immatriculés, ni inscrits dans une faculté.
 
-5
-
-416.101.2
 3. Examen
 
 Art. 28 1Les auditeurs peuvent demander à la faculté de passer un examen
@@ -454,18 +486,22 @@ l’UniNE.
 Dans le cadre des études suivies à l’UniNE, les étudiants hôtes ont les
 mêmes droits et obligations que les étudiants immatriculés à l’UniNE, sous
 réserve de dispositions contraires.
+
+6
+
+416.101.2
 5. Procédure
 
-Art. 34 Les demandes d’admission des étudiants hôtes doivent être
-déposées auprès du service académique, au besoin par le service compétent
-de l’université d’origine.
+Art. 349) Les demandes d’admission des étudiants hôtes doivent être
+déposées auprès du service chargé de l’immatriculation, au besoin par le
+service compétent de l’université d’origine.
 
 TITRE V
 Exmatriculation
 1. Sur demande
 
-Art. 35 1L’étudiant qui quitte définitivement l’UniNE doit demander son
-exmatriculation au service académique.
+Art. 3510) 1L’étudiant qui quitte définitivement l’UniNE doit demander son
+exmatriculation au service chargé de l’immatriculation.
 2
 
 L’exmatriculation peut être demandée en tout temps. Cependant, l’étudiant
@@ -474,9 +510,6 @@ retirer sans être en échec, ne peut pas demander son exmatriculation pendant
 la période allant du délai d'inscription jusqu'au 10e jour suivant la remise
 officielle des notes. Le cas échéant, sa demande est réputée introduite en ce
 10e jour.
-6
-
-416.101.2
 3
 
 Lorsque l’exmatriculation est requise pour le semestre en cours et que la
@@ -512,8 +545,9 @@ TITRE VI
 Procédure et compétence
 1. Généralités
 
-Art. 37 1Sauf disposition contraire, les organes compétents pour
-l’immatriculation et l’exmatriculation sont le rectorat et le service académique.
+Art. 3711) 1Sauf disposition contraire, les organes compétents pour
+l’immatriculation et l’exmatriculation sont le rectorat et le service chargé de
+l’immatriculation.
 2
 
 Sauf disposition contraire, les facultés décident de l’inscription en leur sein.
@@ -522,53 +556,65 @@ Les décisions d’inscription peuvent être tacites.
 
 Art. 38 1Le rectorat s’assure du bon déroulement des procédures prévues par
 le présent règlement.
+9)
+
+er
+
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
+er
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
+11)
+er
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
+10)
+
+7
+
+416.101.2
 2
 
 Il exerce les compétences qui lui sont réservées et émet les directives
 nécessaires; il édicte notamment une directive prévoyant les formes et les
 délais dans lesquels les demandes doivent être présentées.
-3. Service
-académique
+3. Service chargé
+de l'immatriculation
 
-Art. 39 1Le service académique décide dans tous les cas où cette
-compétence n’est pas réservée au rectorat ou à une autre autorité.
+Art. 3912) 1Le service chargé de l’immatriculation décide dans tous les cas où
+cette compétence n’est pas réservée au rectorat ou à une autre autorité.
 2
 
-Chaque année, le service académique rédige à l’attention du recteur un
-rapport quant aux modifications à apporter aux directives qui doivent être
-établies selon l'article 4, alinéas 1 et 2, du présent règlement. Il tient compte
-des recommandations émises par les organes de coordination compétents.
+Chaque année, le service chargé de l’immatriculation rédige à l’attention du
+recteur un rapport quant aux modifications à apporter aux directives qui
+doivent être établies selon l'article 4, alinéas 1 et 2, du présent règlement. Il
+tient compte des recommandations émises par les organes de coordination
+compétents.
 4. Production des
 documents
 
-Art. 40 1La demande d’admission du candidat est accompagnée d’une copie,
-le cas échéant légalisée, de tout document requis.
+Art. 4013) 1La demande d’admission du candidat est accompagnée d’une
+copie, le cas échéant légalisée, de tout document requis.
 2
 
 Le cas échéant, une traduction originale dans une langue nationale ou en
 anglais, certifiée officiellement conforme, est jointe à chaque document.
 3
 
-Le service académique peut en tout temps exiger que lui soient présentés les
-documents originaux.
-
-7
-
-416.101.2
+Le service chargé de l’immatriculation peut en tout temps exiger que lui soient
+présentés les documents originaux.
 4
 
 Pour les candidats qui présentent une demande moins de deux ans après une
-précédente demande ou exmatriculation, le service académique peut renoncer
-à demander la production des documents indiqués.
+précédente demande ou exmatriculation, le service chargé de l’immatriculation
+peut renoncer à demander la production des documents indiqués.
 5. Voies de
 recours
 
-Art. 416) 1Les décisions prises par le service académique ou une faculté
-peuvent faire l’objet d’un recours auprès du rectorat.
+Art. 4114) 1Les décisions prises par le service chargé de l’immatriculation ou
+une faculté peuvent faire l’objet d’un recours auprès du rectorat.
 2
 
 Les décisions du rectorat peuvent faire l’objet d'un recours auprès du
-Département de l’éducation et de la famille.
+Département de l’éducation et de la famille15).
 
 TITRE VII
 Dispositions finales et transitoires
@@ -600,12 +646,21 @@ de la législation neuchâteloise.
 
 Le Conseil de l’Université s'est prononcé sur le présent règlement lors de sa
 séance du 12 juin 2008.
+12)
 
-6)
+er
 
-8
-
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
+er
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
+14)
+er
+Teneur selon A du 22 juin 2015 (FO 2015 N° 34) avec effet au 1 août 2015
+15)
 La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
+13)
+
+8
