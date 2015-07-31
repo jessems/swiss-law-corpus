@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/1305/show_as_json"
+version: "2015-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/640/versions/1345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Bildungsgesetz
 
-Vom 06.06.2002 (Stand 01.08.2014)
+Vom 06.06.2002 (Stand 01.08.2015)
 
 Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
@@ -1069,8 +1069,8 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 - a. an die Einrichtungen und Veranstaltungen der Berufsbildung, welche sich nach der Beitragsgewährung des Bundes richten. Vorbehalten bleiben Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
 - b. an die Prüfungskosten bei Zwischen- und Lehrabschlussprüfungen;
-- c. an die Kosten von Überbetrieblichen Kursen durch Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der Interkantonalen Berufsfachschulvereinbarung definierten Ansätzen;
-- d. an die Kosten für Baselbieter Lernende, deren Kurszentrum sich im Kanton Basel-Landschaft befindet, darüber hinaus durch einen Zuschlag von 100% auf die unter c. genannten Ansätze.
+- c. \* an die Kosten von Überbetrieblichen Kursen durch um 100% erhöhte Pro-Kopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen Berufsfachschulvereinbarung vom 22. Juni 2006[^4] definierten Ansätzen.
+- d. \* …
 
 <sup>2</sup> Der Kanton kann zudem Beiträge leisten:
 
@@ -1166,15 +1166,15 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 103 Änderung des Personalgesetzes
 
-<sup>1</sup> Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^4] wird wie folgt geändert: ...[^5]
+<sup>1</sup> Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalgesetz) vom 25. September 1997[^5] wird wie folgt geändert: ...[^6]
 
 ###### § 104 Änderung des Verwaltungsverfahrensgesetzes
 
-<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^6] wird wie folgt geändert: ...[^7]
+<sup>1</sup> Das Verwaltungsverfahrensgesetz vom 13. Juni 1988[^7] wird wie folgt geändert: ...[^8]
 
 ###### § 105 Änderung des Gemeindegesetzes
 
-<sup>1</sup> Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970[^8] wird wie folgt geändert: ...[^9]
+<sup>1</sup> Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970[^9] wird wie folgt geändert: ...[^10]
 
 ## 7.2 Aufhebung bisherigen Rechts
 
@@ -1182,10 +1182,10 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>1</sup> Es werden folgende Gesetze aufgehoben:
 
-- a. Schulgesetz vom 26. April 1979[^10];
-- b. Gesetz über die Berufsbildung vom 10. Juni 1985[^11];
-- c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976[^12];
-- d. Dekret zum Schulgesetz vom 3. Dezember 1979[^13].
+- a. Schulgesetz vom 26. April 1979[^11];
+- b. Gesetz über die Berufsbildung vom 10. Juni 1985[^12];
+- c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976[^13];
+- d. Dekret zum Schulgesetz vom 3. Dezember 1979[^14].
 
 ## 7.3 Übergangsbestimmungen
 
@@ -1209,7 +1209,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 108 Klassengrössen
 
-<sup>1</sup> Klassen, welche schon in den Schuljahren vor Inkrafttreten des Bildungsgesetzes bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979[^14] weitergeführt werden.
+<sup>1</sup> Klassen, welche schon in den Schuljahren vor Inkrafttreten des Bildungsgesetzes bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979[^15] weitergeführt werden.
 
 ###### § 109 Unterrichtszeiten
 
@@ -1233,7 +1233,7 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 <sup>3</sup> Die bisherigen Sekundarschulpflegen sind nach Inkrafttreten des Bildungsgesetzes als Schulräte für die aus den bisherigen Real- und Sekundarschulen neu gebildeten Sekundarschulen zuständig.
 
-<sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^15] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
+<sup>4</sup> Die gemäss Schulgesetz vom 26. April 1979[^16] ausschliesslich für Realschulen zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
 
 ###### § 112 Bildungsrat
 
@@ -1333,13 +1333,13 @@ Der Landrat des Kantons Basel-Landschaft beschliesst:[^1]
 
 ###### § 113 Inkrafttreten
 
-<sup>1</sup> Das Gesetz tritt mit Beginn des Schuljahres 2003/04[^16] in Kraft.
+<sup>1</sup> Das Gesetz tritt mit Beginn des Schuljahres 2003/04[^17] in Kraft.
 
 GS 34.0637
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1092)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/1096)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1466,6 +1466,9 @@ GS 34.0637
 | 08.03.2012 | 01.01.2013 | § 90 Abs. 3 | geändert | wg. GS 37.893 |
 | 20.09.2012 | 01.08.2013 | § 11 Abs. 1 | geändert | GS 38.33 |
 | 20.09.2012 | 01.08.2013 | § 11 Abs. 4<sup>bis</sup> | eingefügt | GS 38.34 |
+| 25.06.2015 | 01.08.2015 | § 98 Abs. 1, Bst. c. | geändert | GS 2015.056 |
+| 25.06.2015 | 01.08.2015 | § 98 Abs. 1, Bst. d. | aufgehoben | GS 2015.056 |
+| 25.06.2015 | 01.08.2015 | Anhang 1 | Inhalt geändert | GS 2015.056 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1556,6 +1559,8 @@ GS 34.0637
 | § 97 Abs. 1 | 22.09.2011 | 01.01.2012 | aufgehoben | GS 37.759 |
 | § 97 Abs. 2 | 22.09.2011 | 01.01.2012 | aufgehoben | GS 37.759 |
 | § 98 | 11.09.2008 | 01.01.2008 | totalrevidiert | GS 36.848 |
+| § 98 Abs. 1, Bst. c. | 25.06.2015 | 01.08.2015 | geändert | GS 2015.056 |
+| § 98 Abs. 1, Bst. d. | 25.06.2015 | 01.08.2015 | aufgehoben | GS 2015.056 |
 | § 100 Abs. 2 | 11.09.2008 | 01.08.2009 | geändert | GS 36.873 |
 | § 102 | 10.02.2011 | 01.08.2011 | totalrevidiert | GS 37.505 |
 | § 102a | 10.02.2011 | 01.08.2011 | eingefügt | GS 37.505 |
@@ -1592,20 +1597,22 @@ GS 34.0637
 | § 112p | 10.02.2011 | 01.08.2011 | totalrevidiert | GS 37.505 |
 | § 112q | 10.02.2011 | 01.08.2011 | aufgehoben | GS 37.505 |
 | Titel 7.4 | 14.12.2005 | 01.08.2003 | eingefügt | GS 35.901 |
+| Anhang 1 | 25.06.2015 | 01.08.2015 | Inhalt geändert | GS 2015.056 |
 
 [^1]: In der Volksabstimmung vom 22. September 2002 angenommen.
 [^2]: SGS 642.1, GS 37.174
 [^3]: SGS 642.1, GS 37.174
-[^4]: SGS 150, GS 32.1008
-[^5]: GS 34.666
-[^6]: SGS 175, GS 29.677
-[^7]: GS 34.666
-[^8]: SGS 180, GS 24.293
-[^9]: GS 34.666
-[^10]: GS 27.169, SGS 640
-[^11]: GS 29.124, SGS 681
-[^12]: GS 26.112, SGS 664
-[^13]: GS 27.245, SGS 640.1
-[^14]: GS 27.169, SGS 640
+[^4]: SGS 681.22, GS 36.0854
+[^5]: SGS 150, GS 32.1008
+[^6]: GS 34.666
+[^7]: SGS 175, GS 29.677
+[^8]: GS 34.666
+[^9]: SGS 180, GS 24.293
+[^10]: GS 34.666
+[^11]: GS 27.169, SGS 640
+[^12]: GS 29.124, SGS 681
+[^13]: GS 26.112, SGS 664
+[^14]: GS 27.245, SGS 640.1
 [^15]: GS 27.169, SGS 640
-[^16]: 1. August 2003
+[^16]: GS 27.169, SGS 640
+[^17]: 1. August 2003
