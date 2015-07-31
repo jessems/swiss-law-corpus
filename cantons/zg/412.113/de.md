@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.113"
 title: "Reglement über die Promotion an den öffentlichen Schulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/1262/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.113/versions/1458/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19772"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Promotion an den öffentlichen Schulen \*
 
-Vom 5. Juni 1982 (Stand 1. August 2013)
+Vom 5. Juni 1982 (Stand 1. August 2015)
 
 Der Bildungsrat des Kantons Zug,
 
@@ -119,6 +119,8 @@ als Normbereich definiert.
 
 <sup>3</sup> In der 5. und 6. Primarklasse richten sich die Orientierungsgespräche nach dem «Reglement betreffend das Übertrittsverfahren[^3]».
 
+<sup>4</sup> In der 2. Klasse der Sekundarstufe I wird im Rahmen des Orientierungsgesprächs die Lernvereinbarung für die 3. Klasse der Sekundarstufe I getroffen. \*
+
 # 2. Primarstufe der gemeindlichen Schulen \*
 
 ###### § 8 \* Promotion
@@ -211,6 +213,11 @@ als Normbereich definiert.
 
 <sup>1a</sup> Die Zeugnisnoten in den Pflichtfächern Deutsch, Englisch und Französisch setzen sich aus Hören, Lesen, Sprechen, Schreiben und Sprachformales zusammen. \*
 
+<sup>1b</sup> In den nachstehenden Pflichtfächern wird im Zeugnis nur der Besuch des entsprechenden Fachs mit dem Vermerk «besucht» bestätigt: \*
+
+- a) Lebenskunde
+- b) Studium
+
 <sup>2</sup> In den nachstehenden Wahlpflicht- und Wahlfächern sind Zeugnisnoten zu erteilen:
 
 - a) Französisch
@@ -231,8 +238,25 @@ als Normbereich definiert.
 - a) Deutsch für Jugendliche mit Sprachdefiziten
 - b) Deutsch Förderstunde
 - c) Informatik
-- d) Lebenskunde
-- e) Studium
+- d) \* …
+- e) \* …
+- f) \* Begleitetes Studium
+
+<sup>4</sup> Im zweiten Semester der 3. Klasse der Sekundarstufe I ist für die Abschlussarbeit eine Note zu erteilen. Titel und Note der Abschlussarbeit sind im Zeugnis auszuweisen. \*
+
+<sup>5</sup> Am Ende des 2. Semesters der 3. Klasse der Sekundarstufe I erhalten die Schüler ein Abschlussdossier. Darin enthalten sind: \*
+
+- a) Zeugnis
+- b) Beurteilung der Abschlussarbeit
+- c) Dokumentation der Lernvereinbarung
+
+###### § 22a \* Abschlussarbeit
+
+<sup>1</sup> Die Schüler führen im Projektunterricht eine Abschlussarbeit durch. Die Abschlussarbeit findet in der Regel im 2. Semester der 3. Klasse der Sekundarstufe I statt. Zu Beginn der Abschlussarbeit trifft die Lehrperson mit dem Schüler eine Projektvereinbarung.
+
+<sup>2</sup> Die Abschlussarbeit besteht aus drei Teilen: Produkt, Projektdokumentation und -präsentation.
+
+<sup>3</sup> Die Beurteilung der Abschlussarbeit erfolgt aufgrund von vorgegebenen, den Schülern kommunizierten Kriterien und wird im Abschlussdossier ausgewiesen.
 
 ###### § 23 \* …
 
@@ -391,13 +415,15 @@ als Normbereich definiert.
 
 ###### § 32 Übergangsbestimmung \*
 
-<sup>1</sup> Das Reglement in der vorliegenden Fassung gilt erstmals für die Schüler der 1. Klassen der Sekundarstufe I im Schuljahr 2000/01. Für jene Schüler, die sich im Schuljahr 2000/01 in den 2. und 3. Klassen der Sekundarstufe I der gemeindlichen Schulen befinden, gelten weiterhin die bisherigen Bestimmungen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Für den Wechsel von der Sekundarschule an die Diplommittelschule und an die Handelsmittelschule werden die Leistungen in Englisch bei der Berechnung der Erfahrungsnote gemäss § 23 erst ab Schuljahr 2002/03 berücksichtigt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Für den Wechsel von der Sekundarschule ans Gymnasium werden die Leistungen in Englisch bei der Berechnung der Erfahrungsnote gemäss § 23 für die Schüler der 2. Sekundarklasse ab Schuljahr 2001/02 und für die Schüler der 3. Sekundarklasse ab Schuljahr 2002/03 berücksichtigt.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Noten in Französisch und Englisch werden ab Schuljahr 2008/09 gestaffelt eingeführt. Ab Schuljahr 2008/09 erfolgt die Notengebung in Englisch im Zeugnis der 4. Klasse (2. Semester). Ab Schuljahr 2009/10 werden zudem Zeugnisnoten in Französisch und Englisch in der 5. Primarklasse, ab Schuljahr 2010/11 auch in der 6. Klasse erteilt. \*
+<sup>4</sup> … \*
+
+<sup>5</sup> Die im Zusammenhang mit dem Projekt «Sek I plus: Neugestaltung 9. Schuljahr» eingefügten Bestimmungen in den §§ 7 Abs. 4, 22 Abs. 1c, 22 Abs. 3 Bst. f, 22 Abs. 4 und 22a sind bis zum Schuljahr 2021/22 umzusetzen. Ab dem Schuljahr 2015/16 können diese Bestimmungen angewendet werden. Sie gelten spätestens für die Schüler der 3. Klassen der Sekundarstufe I im Schuljahr 2021/22. \*
 
 GS 22, 291
 
@@ -551,6 +577,19 @@ GS 22, 291
 | 20.03.2013 | 01.08.2013 | § 30a | eingefügt | GS 2013/044 |
 | 20.03.2013 | 01.08.2013 | § 30b | eingefügt | GS 2013/044 |
 | 20.03.2013 | 01.08.2013 | § 30c | eingefügt | GS 2013/044 |
+| 01.08.2015 | 01.08.2015 | § 7 Abs. 4 | eingefügt | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 22 Abs. 1b | eingefügt | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 22 Abs. 3, d) | aufgehoben | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 22 Abs. 3, e) | aufgehoben | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 22 Abs. 3, f) | eingefügt | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 22 Abs. 4 | eingefügt | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 22 Abs. 5 | eingefügt | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 22a | eingefügt | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 32 Abs. 1 | aufgehoben | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 32 Abs. 2 | aufgehoben | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 32 Abs. 3 | aufgehoben | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 32 Abs. 4 | aufgehoben | GS 2015/036 |
+| 01.08.2015 | 01.08.2015 | § 32 Abs. 5 | eingefügt | GS 2015/036 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -587,6 +626,7 @@ GS 22, 291
 | § 6 Abs. 3 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
 | § 7 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
 | § 7 Abs. 2 | 20.03.2013 | 01.08.2013 | geändert | GS 2013/044 |
+| § 7 Abs. 4 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
 | Titel 2. | 28.02.2011 | 01.08.2011 | geändert | GS 31, 83 |
 | § 8 | 28.02.2011 | 01.08.2011 | totalrevidiert | GS 31, 83 |
 | § 8a | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
@@ -637,7 +677,14 @@ GS 22, 291
 | § 22 Abs. 1, k) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 22 Abs. 1, l) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 22 Abs. 1a | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
+| § 22 Abs. 1b | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
 | § 22 Abs. 2, f) | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
+| § 22 Abs. 3, d) | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
+| § 22 Abs. 3, e) | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
+| § 22 Abs. 3, f) | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
+| § 22 Abs. 4 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
+| § 22 Abs. 5 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
+| § 22a | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
 | § 23 | 28.02.2011 | 01.08.2011 | aufgehoben | GS 31, 83 |
 | § 23 | 20.03.2013 | 01.08.2013 | aufgehoben | GS 2013/044 |
 | § 24 | 18.08.1999 | 01.08.2000 | Titel geändert | GS 26, 405 |
@@ -701,7 +748,12 @@ GS 22, 291
 | § 30b | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 30c | 20.03.2013 | 01.08.2013 | eingefügt | GS 2013/044 |
 | § 32 | 18.08.1999 | 01.08.2000 | Titel geändert | GS 26, 405 |
+| § 32 Abs. 1 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
+| § 32 Abs. 2 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
+| § 32 Abs. 3 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
 | § 32 Abs. 4 | 14.01.2009 | 01.02.2009 | eingefügt | GS 30, 265 |
+| § 32 Abs. 4 | 01.08.2015 | 01.08.2015 | aufgehoben | GS 2015/036 |
+| § 32 Abs. 5 | 01.08.2015 | 01.08.2015 | eingefügt | GS 2015/036 |
 
 [^1]: BGS 412.11
 [^2]: BGS 414.11
