@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "215.11"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2012-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.11/versions/1877/show_as_json"
+version: "2015-08-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/215.11/versions/1881/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14967"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Mittelschulverordnung
 
 (MSV)
 
-vom 17.03.1981 (Stand 27.03.2012)
+vom 17.03.1981 (Stand 01.08.2015)
 
 Landammann und Regierung des Kantons St.Gallen
 
@@ -276,6 +276,12 @@ als Verordnung:[^2]
 
 <sup>3</sup> Anspruch auf Urlaub besteht nicht.
 
+###### Art. 38a\* Fortbildungskurse und -veranstaltungen
+
+<sup>1</sup> Fortbildungskurse werden in der Regel in der unterrichtsfreien Zeit besucht.
+
+<sup>2</sup> Die Rektorin oder der Rektor kann in Randwochen der unterrichtsfreien Zeit Fortbildungsveranstaltungen anordnen. Sie oder er kündigt diese Arbeitstage rechtzeitig an.
+
 ###### Art. 39\* Fortbildungssemester
 
 <sup>1</sup> Das Bildungsdepartement kann Hauptlehrpersonen nach dem 15. Laufbahnjahr[^8] und nach wenigstens fünfjährigem Schuldienst an einer staatlichen Mittelschule im Kanton ein bezahltes Fortbildungssemester gewähren.
@@ -397,6 +403,7 @@ nGS 47–70
 | Art. 37 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
 | Gliederungstitel 4. | geändert | 47-69 | 27.03.2012 | *keine Angabe* |
 | Art. 38 | aufgehoben | 47–69 | 27.03.2012 | *keine Angabe* |
+| Art. 38a | eingefügt | 2015-046 | 24.03.2015 | 01.08.2015 |
 | Art. 39 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
 | Art. 40 | geändert | 47–69 | 27.03.2012 | *keine Angabe* |
 | Art. 41 | geändert | 24–31 | 02.05.1989 | *keine Angabe* |
@@ -456,6 +463,7 @@ nGS 47–70
 | 27.03.2012 | *keine Angabe* | Art. 42 | geändert | 47–69 |
 | 27.03.2012 | *keine Angabe* | Art. 44 | aufgehoben | 47–69 |
 | 27.03.2012 | *keine Angabe* | Art. 45 | geändert | 47–69 |
+| 24.03.2015 | 01.08.2015 | Art. 38a | eingefügt | 2015-046 |
 
 [^1]: sGS 215.1.
 [^2]: Abgekürzt MSV. nGS 16–19; nGS 44–76. Im Amtlichen Schulblatt veröffentlicht am 15. April 1981, SchBl 1981, 99; in Vollzug ab Beginn des Schuljahres 1981/82.
