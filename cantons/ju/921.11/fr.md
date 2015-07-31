@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "921.11"
 title: "Loi sur les forêts"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45407/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/45409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8465"
 format: "pdf"
 ---
@@ -152,7 +152,7 @@ L'autorisation de défrichement peut être subordonnée à d'autres
 conditions et charges.
 4
 
-L'Office de l'environnement requiert l'inscription d'une mention au
+L'Office de l'environnement19) requiert l'inscription d'une mention au
 Registre foncier relative à l'obligation de procéder à une compensation au
 sens de l'article 7, alinéas 1 à 3, de la loi fédérale sur les forêts.
 c) Dépôt public,
@@ -179,7 +179,7 @@ former opposition. L'article 46 de la loi fédérale sur les forêts est réserv
 4
 
 Avant de transmettre la demande de défrichement au Département,
-l'Office de l'environnement tente de concilier les parties. Le résultat des
+l'Office de l'environnement19) tente de concilier les parties. Le résultat des
 pourparlers est consigné dans un procès-verbal.
 d) Coordination
 des procédures
@@ -276,13 +276,13 @@ la nature
 forestière
 
 Art. 14 1 Quiconque prouve un intérêt digne d'être protégé peut demander
-à l'Office de l'environnement de constater si un bien-fonds est à considérer
-ou non comme forêt.
+à l'Office de l'environnement19) de constater si un bien-fonds est à
+considérer ou non comme forêt.
 2
 
 Lors de l'établissement et de la révision des plans de zones et des plans
 spéciaux au sens de la législation sur les constructions et l'aménagement
-du territoire, l'Office de l'environnement procède à la constatation de la
+du territoire, l'Office de l'environnement19) procède à la constatation de la
 nature forestière là où les zones à bâtir confinent ou confineront à la forêt.
 Il consulte les instances concernées, notamment le Service de l'économie
 rurale. Il communique sa décision au Service de l'aménagement du
@@ -305,7 +305,7 @@ construire
 a) Constructions
 forestières
 
-Art. 15 1 L'Office de l'environnement donne son préavis avant la
+Art. 15 1 L'Office de l'environnement19) donne son préavis avant la
 délivrance de l'autorisation de construire nécessaire aux constructions et
 aux installations forestières (bâtiments forestiers, voies de desserte,
 ouvrages de protection, etc.).
@@ -331,7 +331,7 @@ fédérale du 30 novembre 1992 sur les forêts (OFo)5) est réservé.
 Pour les petites constructions ou installations non forestières en forêt,
 une autorisation exceptionnelle au sens de l'article 24 de la loi fédérale sur
 l'aménagement du territoire ne peut être délivrée qu'en accord avec l'Office
-de l'environnement.
+de l'environnement19).
 
 SECTION 4 : Accès aux forêts et circulation en forêt
 Accès aux
@@ -342,7 +342,7 @@ toutes les forêts sont accessibles aux piétons. La pose de clôtures et de
 barrières est interdite, sauf dans les cas prévus par la loi.
 2
 
-L'Office de l'environnement, après consultation de la commune et des
+L'Office de l'environnement19), après consultation de la commune et des
 propriétaires, est compétent pour ordonner ou pour autoriser les mesures
 visant à empêcher l'accès aux zones forestières dont la conservation est
 menacée ou dans lesquelles un intérêt public rend nécessaires pareilles
@@ -354,7 +354,7 @@ Art. 18 1 Les activités de sport et de loisirs qui portent atteinte à la
 conservation des forêts sont interdites à l'intérieur des peuplements.
 2
 
-L'Office de l'environnement peut interdire ces activités sur les voies qui
+L'Office de l'environnement19) peut interdire ces activités sur les voies qui
 servent à l'exploitation et à l'entretien des forêts (routes, pistes de
 débardage, layons non stabilisés) lorsqu'elles peuvent y causer des
 dommages importants.
@@ -368,7 +368,7 @@ en forêt
 
 Art. 19 1 Les manifestations importantes en forêt pouvant porter préjudice
 à la forêt, à la flore et à la faune sont soumises à une autorisation de
-l'Office de l'environnement. Les organisateurs des manifestations
+l'Office de l'environnement19). Les organisateurs des manifestations
 requièrent préalablement l'accord des propriétaires.
 2
 
@@ -456,7 +456,7 @@ b) les constructions et les installations situées à proximité de la limite de
 pâturages boisés dont le boisement se situe à 30 mètres au moins.
 3
 
-L'Office de l'environnement peut autoriser des dérogations si la
+L'Office de l'environnement19) peut autoriser des dérogations si la
 conservation, le traitement et l'exploitation de la forêt ne sont pas
 compromis et en tenant compte de la situation et de la hauteur prévisible
 du peuplement.
@@ -466,7 +466,7 @@ La distance par rapport à la forêt peut être agrandie ou diminuée pour un
 secteur déterminé par un alignement établi conformément à la législation
 sur les constructions et l'aménagement du territoire. Une réduction de la
 distance par rapport à la forêt ne peut être approuvée qu'avec l'accord de
-l'Office de l'environnement.
+l'Office de l'environnement19).
 5
 
 Substances
@@ -483,10 +483,10 @@ dangereuses en forêt, conformément à la législation sur la protection de
 l'environnement, est délivrée par l'arrondissement forestier.
 2
 
-L'Office de l'environnement veille à l'organisation de cours sur l'utilisation
-en forêt de substances dangereuses pour l'environnement. A cette fin, il
-peut collaborer avec d'autres cantons ou institutions. Il délivre le permis
-aux personnes qui ont subi avec succès l'examen y relatif.
+L'Office de l'environnement19) veille à l'organisation de cours sur
+l'utilisation en forêt de substances dangereuses pour l'environnement. A
+cette fin, il peut collaborer avec d'autres cantons ou institutions. Il délivre le
+permis aux personnes qui ont subi avec succès l'examen y relatif.
 Parcours du
 bétail
 
@@ -513,7 +513,7 @@ Les petits feux de campeurs, pique-niqueurs, etc., sont tolérés. Ils sont
 surveillés et ne peuvent être quittés qu'après leur extinction.
 3
 
-En cas de sécheresse, l'Office de l'environnement peut décider
+En cas de sécheresse, l'Office de l'environnement19) peut décider
 l'interdiction de tout feu en forêt.
 Autres
 utilisations
@@ -525,7 +525,7 @@ gestion de la forêt sont interdites.
 
 Si des raisons importantes ne permettent pas d'éviter de telles
 utilisations, ces dernières sont soumises à l'autorisation de l'Office de
-l'environnement qui fixe les conditions et les charges.
+l'environnement19) qui fixe les conditions et les charges.
 3
 
 Au besoin, le Gouvernement ordonne le rachat par le propriétaire de la
@@ -563,7 +563,7 @@ l'agriculture et de l'aménagement du territoire.
 Documents de
 base
 
-Art. 27 1 L'Office de l'environnement fait établir les documents de base
+Art. 27 1 L'Office de l'environnement19) fait établir les documents de base
 relatifs aux dangers dus aux glissements de terrain, à l'érosion et aux
 chutes de pierres, ainsi qu'aux torrents forestiers à endiguer.
 2
@@ -576,7 +576,14 @@ Gestion
 
 Art. 28 Le propriétaire est responsable de la gestion de sa forêt. Il tient
 compte de la législation et de l'aménagement forestier. Il peut recourir aux
-conseils de l'Office de l'environnement.
+conseils de l'Office de l'environnement19).
+
+Forêts
+domaniales
+
+Art. 28a20) Le Gouvernement peut confier, totalement ou partiellement, la
+gestion courante et l'exploitation des forêts domaniales à des tiers. Le cas
+échéant, les modalités sont fixées par un contrat de droit administratif.
 
 Situations
 particulières
@@ -598,8 +605,12 @@ peut classer des forêts en réserves forestières pour assurer la
 conservation de la diversité des espèces végétales et animales. Le
 classement en réserves forestières fait l'objet d'une mention au registre
 foncier.14)
-SECTION 2 : Aménagement forestier
 
+10
+
+921.11
+
+SECTION 2 : Aménagement forestier
 But
 
 Art. 30 1 L'aménagement forestier a pour but de garantir durablement la
@@ -608,10 +619,6 @@ qualité, leurs fonctions protectrice et sociale, ainsi que leurs valeurs
 naturelles et paysagères. Il définit le développement souhaitable de la
 forêt, compte tenu des intérêts publics et privés et des principes d'une
 sylviculture respectueuse de la nature.
-
-10
-
-921.11
 2
 
 Coordination,
@@ -653,20 +660,20 @@ b) plan de gestion forestière;
 c) plans découlant d'autres législations et portant sur l'aire forestière.17)
 2
 
+Il comprend en outre la documentation de base.
+
+11
+
+921.11
+
 Documentation
 de base
-
-Il comprend en outre la documentation de base.
 
 Art. 34 La documentation de base regroupe les informations les plus
 récentes sur l'espace forestier, en particulier :
 a) les résultats des inventaires forestiers;
 b) les relevés des conditions de station;
 c) les études et les inventaires sectoriels.
-
-11
-
-921.11
 
 Plan directeur
 cantonal des
@@ -710,6 +717,11 @@ d) un plan ou une mesure fondés sur une autre législation.
 
 Elles peuvent également être mises en œuvre par le biais du conseil et
 de la vulgarisation.
+
+12
+
+921.11
+
 Plan de gestion
 forestière
 
@@ -723,11 +735,6 @@ le volume de bois exploitable au regard d'une production durable.17)
 Sont soumis à l'obligation d'établir un plan de gestion forestière les
 propriétaires de forêts et les communautés forestières, à partir d'une
 surface de cinquante hectares.
-
-12
-
-921.11
-
 3
 
 Le Gouvernement peut obliger tout propriétaire, syndicat de gestion ou
@@ -740,7 +747,7 @@ Toute surexploitation doit être compensée les années suivantes.
 5
 
 Le plan de gestion forestière est soumis pour approbation à l'Office de
-l'environnement, qui désigne les mesures d'intérêt public ayant un
+l'environnement19), qui désigne les mesures d'intérêt public ayant un
 caractère obligatoire pour le propriétaire. Le plan de gestion forestière des
 forêts domaniales est approuvé par le Gouvernement.
 SECTION 4 : Dispositions financières relatives aux forêts publiques
@@ -748,7 +755,7 @@ Compte forestier
 
 Art. 38 1 Les propriétaires de forêts publiques tiennent une comptabilité
 forestière. Une ordonnance du Gouvernement en règle le contenu ainsi
-que les compétences de l'Office de l'environnement en matière de
+que les compétences de l'Office de l'environnement19) en matière de
 contrôle.
 2
 
@@ -761,13 +768,18 @@ Art. 39 1 Les propriétaires de forêts publiques sont tenus de constituer un
 fonds d'exploitation et un fonds d'anticipation.
 2
 
-L'Office de l'environnement peut, sur demande, dispenser les
+L'Office de l'environnement19) peut, sur demande, dispenser les
 propriétaires de forêts publiques peu étendues de l'obligation de constituer
 des fonds de réserve.
 3
 
 L'alimentation, l'utilisation et le contrôle des fonds sont réglés par une
 ordonnance du Gouvernement.
+
+13
+
+921.11
+
 SECTION 5 : Exigences relatives à la main-d'œuvre
 Formation
 minimale
@@ -776,12 +788,8 @@ Art. 40 En vue d'assurer la sécurité et la qualité du travail, ainsi que de
 préserver le peuplement et le sol forestier, le Gouvernement fixe les
 exigences minimales relatives à la formation des ouvriers forestiers qui
 exécutent des coupes de bois pour des tiers.
-
-13
-
-921.11
-
 SECTION 6 : Autres dispositions relatives à la gestion
+
 Autorisation
 d'exploitation du
 bois
@@ -827,17 +835,17 @@ publiques sont soumis à l'autorisation du Gouvernement.
 
 Le partage de parcelles forestières d'autres catégories de propriétaires
 est soumis à l'autorisation du Département.
+
+14
+
+921.11
+
 3
 
 Lorsque la vente ou le partage sont aussi soumis à autorisation en vertu
 de la loi fédérale du 4 octobre 1991 sur le droit foncier rural7), l'autorisation
 est délivrée par l'autorité désignée par la législation cantonale en la
 matière, en accord avec le Département.
-
-14
-
-921.11
-
 CHAPITRE V : Prévention et réparation des dommages aux forêts
 Maladies,
 attaques
@@ -869,8 +877,8 @@ Gibier
 
 Art. 46 1 L'équilibre entre les peuplements forestiers et les populations de
 gibier doit être assuré. Les inventaires et les études nécessaires réalisés
-par l'Office de l'environnement servent de base au plan directeur forestier
-cantonal.
+par l'Office de l'environnement19) servent de base au plan directeur
+forestier cantonal.
 2
 
 En cas de surpopulation de certaines espèces mettant en péril la
@@ -884,44 +892,43 @@ Art. 47 1 Le Département est l'autorité de surveillance compétente pour la
 formation de forestier-bûcheron. Il délivre les certificats de capacité.
 2
 
-L'Office de l'environnement exerce notamment les compétences
+L'Office de l'environnement19) exerce notamment les compétences
 suivantes :
 a) il ratifie les contrats d'apprentissage;
 b) il surveille le déroulement de l'apprentissage;
+15
+
+921.11
 c) il surveille l'enseignement professionnel;
 d) il organise les examens intermédiaires et finals en collaboration avec
 l'école professionnelle;
 e) il organise les cours d'introduction.
-
-15
-
-921.11
 3
 
 Le Gouvernement, sur proposition du Département, nomme une
 commission d'apprentissage de cinq membres chargée de conseiller
-l'Office de l'environnement. Il règle, par voie d'ordonnance, la composition
-et le fonctionnement de la commission, ainsi que l'indemnisation de ses
-membres.
+l'Office de l'environnement19). Il règle, par voie d'ordonnance, la
+composition et le fonctionnement de la commission, ainsi que
+l'indemnisation de ses membres.
 Formation
 continue et
 perfectionnement
 
-Art. 48 L'Office de l'environnement organise la formation continue et le
+Art. 48 L'Office de l'environnement19) organise la formation continue et le
 perfectionnement professionnel du personnel forestier.
 
 Ouvriers
 forestiers
 
-Art. 49 L'Office de l'environnement veille à la formation minimale des
+Art. 49 L'Office de l'environnement19) veille à la formation minimale des
 ouvriers forestiers.
 
 Collaboration
 
-Art. 50 L'Office de l'environnement collabore, au besoin, avec les cantons
-voisins et les associations forestières et agricoles dans les domaines de la
-formation et du perfectionnement professionnels, ainsi que de la
-vulgarisation.
+Art. 50 L'Office de l'environnement19) collabore, au besoin, avec les
+cantons voisins et les associations forestières et agricoles dans les
+domaines de la formation et du perfectionnement professionnels, ainsi que
+de la vulgarisation.
 CHAPITRE VII : Information
 
 Information
@@ -942,7 +949,7 @@ Organisation
 forestière
 
 Art. 52 L'organisation forestière comprend :
-a) l'Office de l'environnement;
+a) l'Office de l'environnement19);
 b) les triages forestiers.
 
 16
@@ -953,7 +960,7 @@ Division
 territoriale
 
 Art. 53 1 Le territoire cantonal est divisé en arrondissements forestiers
-rattachés à l'Office de l'environnement.
+rattachés à l'Office de l'environnement19).
 2
 
 Le nombre et les tâches des arrondissements forestiers sont fixés par
@@ -967,16 +974,16 @@ Conditions
 d'éligibilité
 
 Art. 54 1 Les ingénieurs forestiers qui assument une fonction dans l'Office
-de l'environnement doivent être porteurs du certificat fédéral d'éligibilité.
+de l'environnement19) doivent être porteurs du certificat fédéral d'éligibilité.
 2
 
 Les gardes forestiers ne peuvent être engagés que s'ils sont en
 possession du diplôme fédéral ou d'un diplôme jugé équivalent.
-SECTION 2 : L'Office de l'environnement
+SECTION 2 : L'Office de l'environnement19)
 Mission,
 organisation
 
-Art. 55 1 L'Office de l'environnement est chargé de l'application de la
+Art. 55 1 L'Office de l'environnement19) est chargé de l'application de la
 législation et de la politique forestières.
 2
 
@@ -984,8 +991,8 @@ Il donne au Département son préavis dans les affaires techniques et
 celles qui relèvent de la politique forestière.
 3
 
-Le Parlement règle l'organisation de l'Office de l'environnement et définit
-ses attributions par voie de décret.
+Le Parlement règle l'organisation de l'Office de l'environnement19) et
+définit ses attributions par voie de décret.
 SECTION 3 : Le triage forestier
 But, constitution
 et organisation
@@ -1298,7 +1305,7 @@ et exécution par
 substitution
 
 Art. 76 1 En présence d'une situation illicite, l'Office de l'environnement
-ordonne le rétablissement de l'état conforme à la loi. Il impartit un délai
+ordonne19) le rétablissement de l'état conforme à la loi. Il impartit un délai
 approprié à l'obligé pour s'exécuter, sous menace d'exécution par
 substitution.
 
@@ -1309,15 +1316,15 @@ substitution.
 2
 
 Lorsque les mesures ordonnées n'ont pas été exécutées dans le délai ou
-ne l'ont pas été de la manière prescrite, l'Office de l'environnement les fait
-exécuter aux frais de l'obligé.
+ne l'ont pas été de la manière prescrite, l'Office de l'environnement19) les
+fait exécuter aux frais de l'obligé.
 3
 
-L'Office de l'environnement est l'autorité de police des constructions pour
-toutes les constructions et installations en forêt. Dans ce cas, la procédure
-de rétablissement de l'état conforme à la loi et d'exécution pas substitution
-est régie par la législation sur les constructions et l'aménagement du
-territoire.
+L'Office de l'environnement19) est l'autorité de police des constructions
+pour toutes les constructions et installations en forêt. Dans ce cas, la
+procédure de rétablissement de l'état conforme à la loi et d'exécution pas
+substitution est régie par la législation sur les constructions et
+l'aménagement du territoire.
 Expropriation
 
 Art. 77
@@ -1450,8 +1457,15 @@ Introduit par le ch. l de la loi du 23 avril 2008, en vigueur depuis le 1er janv
 19)
 Nouvelle dénomination selon le ch. I de la modification du décret d'organisation du
 Gouvernement et de l'administration cantonale du 20 juin 2007, en vigueur depuis le
-1er janvier 2008 (RSJU 172.111). Il a été tenu compte de cette modification dans toute
-la présente loi
+1er janvier 2008 (RSJU 172.111)
+20)
+Introduit par le ch. l de la loi du 17 décembre 2014 portant modification des actes
+législatifs liés à l'externalisation des forêts domaniales, en vigueur depuis le 1er août
+2015
 5)
 
 25
+
+921.11
+
+26
