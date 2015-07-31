@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "164.520"
 title: "Verordnung betreffend Festlegung der Löhne von Lehrpersonen als Aushilfen sowie für Stellvertretungen"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.520/versions/3256/show_as_json"
+version: "2015-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.520/versions/3519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4030"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung betreffend Festlegung der Löhne von Lehrpersonen als Aushilfen sowie für Stellvertretungen
 
-Vom 23. September 2003 (Stand 1. August 2003)
+Vom 23. September 2003 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Basel-Stadt
 
@@ -23,7 +23,7 @@ erlässt, gestützt auf § 8 Abs. 3 des Lohngesetzes vom 18. Januar 1995[^1], fo
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt die Entlöhnung der Aushilfen und Stellvertretungen an den Schulen des Kantons Basel-Stadt.
+<sup>1</sup> Diese Verordnung regelt die Entlöhnung der Aushilfen und Stellvertretungen an den vom Kanton Basel-Stadt geführten Schulen. \*
 
 ###### § 2 Definitionen
 
@@ -39,58 +39,38 @@ erlässt, gestützt auf § 8 Abs. 3 des Lohngesetzes vom 18. Januar 1995[^1], fo
 
 # II. Aushilfen
 
-###### § 5 Löhne von Lehrpersonen mit fehlender / unvollständiger Ausbildung an Schulen für Allgemeinbildung
+###### § 5 Löhne von an Volks- und Mittelschulen und in Schulheimen angestellten Aushilfen \*
 
-<sup>1</sup> Die als Aushilfen angestellten Lehrpersonen werden entsprechend ihrem Ausbildungsstand mit einem Lohn, der maximal 5 Lohnklassen (LK) unter der Ziel-Lohnklasse liegt, eingereiht:
+<sup>1</sup> … \*
 
-| Schulstufe | Ausbildung der Aushilfe |  |
-|---|---|---|
-| Kindergarten | – ohne Lehrdiplom | LK 10 |
-| Kindergarten mit heilpädagogischem Auftrag | – Kindergarten-Lehrperson ohne Diplom für Heilpädagogik in Vorschulbereich | LK 12 |
-| Primarschule | – ohne Lehrdiplom | LK 11 |
-|  | – Lehrdiplom Kindergarten/Primarschulunterstufe (Basisstufen-Lehrperson) in der 1. bis 4. Primarklasse | LK 13 |
-|  | – Unterricht in Textilarbeit und Werken ohne Lehrdiplom | LK 11 |
-| – Orientierungs- und Weiterbildungsschule I, Schule für Brückenangebote (SBA) – ohne Lehrdiplom | – ohne Lehrdiplom und fachwissenschaftlichen Abschluss, ohne Universitäts- oder Berufsabschluss | LK 12 |
-|  | – ohne Lehrdiplom und fachwissenschaftlichen Abschluss, mit Universitäts- oder Berufsabschluss | LK 13 |
-|  | – Unterricht in Textilarbeit und Werken oder Hauswirtschaft ohne Lehrdiplom | LK 11 |
-|  | – Lehrdiplom als Primarschullehrperson | LK 15 |
-|  | – fachwissenschaftlicher Abschluss für die Sekundarstufe I (SLA I) – Ausbildung in 3 Fächern | LK 14 |
-|  | – Sportunterricht ohne Lehrdiplom | LK 11 |
-| Obere Schulen | – ohne Lehrdiplom und fachwissenschaftlichen Abschluss, ohne Universitäts- oder Berufsabschluss | LK 13 |
-|  | – ohne Lehrdiplom und fachwissenschaftlichen Abschluss, mit Universitäts- oder Berufsabschluss | LK 14 |
-|  | – fachwissenschaftlicher Abschluss (Lizentiat, Diplom, Master) für die Sekundarstufe II (SLA II, HLA) – Ausbildung in |  |
-|  | – zwei Fächern | LK 16 |
-|  | – einem Fach | LK 15 |
-|  | – Lehrdiplom SLA I (zusätzlich Stufenkorrektur für fehlende Ausbildung im A2) | LK 17 |
-|  | – Sportunterricht mit dem Eidg. Turn- und Sportlehrer/innen – Diplom 1 | LK 15 |
-|  | – Sportunterricht ohne Lehrdiplom | LK 12 |
-| Kleinklassen Primarstufe | – ohne Lehrdiplom | LK 12 |
-|  | – Lehrdiplom für die Primarstufe ohne Diplom in schulischer Heilpädagogik (SHP-Diplom) | LK 14 |
-| Kleinklassen OS/WBS-Stufe | – ohne Lehrdiplom | LK 13 |
-|  | – Lehrdiplom für die Primarstufe mit SHP-Diplom | LK 17 |
-|  | – Lehrdiplom SLA I ohne SHP-Diplom auf OS/WBS-Stufe | LK 16 |
-| Heim- und Sonderschulen | – Lehrdiplom für die Primarstufe ohne SHP-Diplom | LK 15 |
-|  | – Kindergarten-Lehrperson ohne Diplom für Heilpädagogik im Vorschulbereich | LK 12 |
-|  | – ohne Diplom für allgemeinbildenden Unterricht | LK 12 |
+<sup>1<sup>bis</sup></sup> Aushilfen werden entsprechend ihrem Ausbildungsstand und den Diplomen, über die sie verfügen, wie folgt eingereiht: \*
 
-###### § 6 Löhne von Lehrpersonen mit fehlender / unvollständiger Ausbildung an Berufsschulen
+- a) Auf der Primarstufe (1. bis 8. Schuljahr) sowie an den Schulen in den kantonalen Schulheimen:
+  -  mit stufenfremdem Lehrdiplom: eine Lohnklasse unterhalb der Lohnklasse der betreffenden Funktion;
+  -  ohne Lehrdiplom für die betreffende Funktion: drei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  wenn sie als schulische Heilpädagogin oder schulischer Heilpädagoge angestellt sind, mit Stufenlehrdiplom, jedoch ohne Master-Diplom in schulischer Heilpädagogik: in die Lohnklasse der Regellehrperson für die betreffende Funktion.
+- b) Auf der Sekundarstufe I (9. bis 11. Schuljahr):
+  -  mit stufenfremdem Lehrdiplom: eine Lohnklasse unterhalb der Lohnklasse der betreffenden Funktion;
+  -  mit Master-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: zwei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  mit Bachelor-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: drei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  ohne Lehrdiplom und ohne Fachausbildung für die betreffende Funktion: vier Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  wenn sie als schulische Heilpädagogin oder schulischer Heilpädagoge angestellt sind, mit Lehrdiplom, jedoch ohne Master-Diplom in schulischer Heilpädagogik: in die Lohnklasse der Regellehrperson für die betreffende Funktion.
+- c) Auf der Sekundarstufe II (12. bis 15. Schuljahr):
+  -  mit Lehrdiplom für die Sekundarstufe I: eine Lohnklasse unterhalb der Lohnklasse der betreffenden Funktion;
+  -  mit Master-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: zwei Lohnklassen unterhalb der betreffenden Funktion;
+  -  mit Bachelor-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: drei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  ohne Lehrdiplom und ohne Fachausbildung für die betreffende Funktion: fünf Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion.
 
-<sup>1</sup> Die als Aushilfen angestellten Lehrpersonen im Allgemeinbildenden Unterricht an den Berufsschulen werden entsprechend ihrem Ausbildungsstand mit einem Lohn, der maximal 5 LK unter der Ziel-LK liegt, eingereiht:
+###### § 6 Löhne von an Berufsfachschulen für den allgemeinbildenden Unterricht angestellten Aushilfen \*
 
-| Schulstufe | Ausbildung der Aushilfe |  |
-|---|---|---|
-| Niveau Berufslehre | – ohne Lehrdiplom und fachwissenschaftlichen Abschluss | LK 13 |
-|  | – fachwissenschaftlicher Abschluss für die Sekundarstufe I (SLA I) – Ausbildung in 3 Fächern | LK 15 |
-|  | – fachwissenschaftlicher Abschluss (Lizentiat, Diplom, Master) für die Sekundarstufe II (SLA II, HLA) – Ausbildung in 2 Fächern | LK 15 |
-|  | – Sportunterricht mit Eidg. Turn- und Sportlehrer/innen-Diplom 1 | LK 15 |
-|  | – Primarschul-Lehrperson, in Ausbildung zur Berufsschul-Lehrperson | LK 15 |
-| Niveau Berufsmaturität | – ohne Lehrdiplom und fachwissenschaftlichen Abschluss | LK 13 |
-|  | – fachwissenschaftlicher Abschluss (Lizentiat, Diplom, Master) für die Sekundarstufe II (SLA II, HLA) – Ausbildung in 2 Fächern | LK 16 |
-|  | – Lehrdiplom SLA I (zusätzlich Stufenkorrektur für fehlende Ausbildung im A2) | LK 17 |
-| Niveau Tertiärstufe | – ohne Lehrdiplom und fachwissenschaftlichen Abschluss | LK 13 |
-|  | – fachwissenschaftlicher Abschluss (Lizentiat, Diplom, Master) für die Sekundarstufe II (SLA II, HLA) – Ausbildung in 2 Fächern | LK 16 |
-|  | – fachwissenschaftlicher Abschluss für die Sekundarstufe I (SLA I) – Ausbildung in 3 Fächern | LK 16 |
-|  | – Lehrdiplom SLA I (zusätzlich Stufenkorrektur für fehlende Ausbildung im A2) | LK 17 |
+<sup>1</sup> … \*
+
+<sup>1<sup>bis</sup></sup> An den Berufsfachschulen werden Aushilfen für den allgemeinbildenden Unterricht entsprechend ihrem Ausbildungsstand und den Diplomen, über die sie verfügen, wie folgt eingereiht: \*
+
+- a) mit Lehrdiplom, jedoch ohne Fachausbildung für die betreffende Funktion: zwei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+- b) mit Master-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: zwei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+- c) mit Bachelor-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: vier Lohnklassen unterhalb der betreffenden Funktion;
+- d) ohne Lehrdiplom und ohne Fachausbildung für die betreffende Funktion: fünf Lohnklassen unterhalb der betreffenden Funktion.
 
 ###### § 7
 
@@ -162,12 +142,26 @@ KB 27.09.2003
 |---|---|---|---|---|
 | 23.09.2003 | 01.08.2003 | Erlass | Erstfassung | KB 27.09.2003 |
 | 17.02.2004 | 01.08.2003 | § 13 Abs. 2 | eingefügt | - |
+| 07.07.2015 | 01.08.2015 | § 1 Abs. 1 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 5 | Titel geändert | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 5 Abs. 1 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 5 Abs. 1<sup>bis</sup> | eingefügt | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 6 | Titel geändert | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 6 Abs. 1 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 6 Abs. 1<sup>bis</sup> | eingefügt | KB 15.07.2015 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.09.2003 | 01.08.2003 | Erstfassung | KB 27.09.2003 |
+| § 1 Abs. 1 | 07.07.2015 | 01.08.2015 | geändert | KB 15.07.2015 |
+| § 5 | 07.07.2015 | 01.08.2015 | Titel geändert | KB 15.07.2015 |
+| § 5 Abs. 1 | 07.07.2015 | 01.08.2015 | aufgehoben | KB 15.07.2015 |
+| § 5 Abs. 1<sup>bis</sup> | 07.07.2015 | 01.08.2015 | eingefügt | KB 15.07.2015 |
+| § 6 | 07.07.2015 | 01.08.2015 | Titel geändert | KB 15.07.2015 |
+| § 6 Abs. 1 | 07.07.2015 | 01.08.2015 | aufgehoben | KB 15.07.2015 |
+| § 6 Abs. 1<sup>bis</sup> | 07.07.2015 | 01.08.2015 | eingefügt | KB 15.07.2015 |
 | § 13 Abs. 2 | 17.02.2004 | 01.08.2003 | eingefügt | - |
 
 [^1]: SG 164.100.
