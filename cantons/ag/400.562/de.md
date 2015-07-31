@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "400.562"
 title: "Interkantonale Vereinbarung über die Beiträge an die Ausbildungskosten in der beruflichen Grundbildung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/5019/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/5021/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1364"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Interkantonale Vereinbarung
 über die Beiträge an die Ausbildungskosten in der
 beruflichen Grundbildung (Berufsfachschulvereinbarung,
 BFSV)
-Vom 22. Juni 2006 (Stand 1. August 2014)
+Vom 22. Juni 2006 (Stand 1. August 2015)
 
 1. Allgemeine Bestimmungen
 Art. 1 Zweck
@@ -23,7 +23,8 @@ Art. 1 Zweck
 Die Vereinbarung regelt die Abgeltung der Vereinbarungskantone an die Kosten
 des beruflichen Unterrichts sowie an die Kosten der beruflichen Vollzeitausbildungen.
 2
-Sie benennt die Bereiche, für die gesonderte Verfahren gelten, und regelt die Zuständigkeit.
+Sie benennt die Bereiche, für die gesonderte Verfahren gelten, und regelt die
+Zuständigkeit.
 3
 Sie trägt damit zu einer koordinierten Berufsbildungspolitik bei.
 Art. 2 Geltungsbereich
@@ -257,11 +258,19 @@ Inkrafttreten
 Element
 Anhang 1
 
+25.10.2013
+
+01.08.2015
+
+Anhang 1
+
 Änderung
 Name und Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-5
+AGS 2015/2-1
 
 7
 
@@ -271,23 +280,31 @@ AGS 2014/3-5
 Element
 Anhang 1
 
-8
-
 Beschluss
 26.10.2012
 
 Inkrafttreten
 01.08.2014
 
+Anhang 1
+
+25.10.2013
+
+01.08.2015
+
+8
+
 Änderung
 Name und Inhalt geändert
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-5
+AGS 2015/2-1
 
 400.562
-Anhang * (Stand 1. August 2014) **
-1. Angebote und Tarife
+Anhang * (Stand 1. August 2015)
+1. Angebote und Tarife (Schuljahr 2015/16)
 Angebotsbereich
 
 Umfang
@@ -314,7 +331,8 @@ der Lehre
 Kurse (üK)
 Interkantonale
 Fachkurse (IFK)
-Qualifikationsverfahren 5)
+
+*
 
 Hinweise
 
@@ -322,48 +340,67 @@ Tarif 1) pro
 Schuljahr
 Fr.
 7'300
-13'200
+12'400
 
 1–7 Jahreslektionen
 Duale Lehre (1–2 Tage), mit oder ohne
-lehrbegleitende
-Berufsmaturität,
-Nachholbildung
-(inkl. individuelle
-Begleitung EBA) 3)
+lehrbegleitende Berufsmaturität, Nachholbildung (inkl. individuelle Begleitung
+EBA) 3)
 Lehrwerkstätten,
 HMS, Basislehrjahr
-(inkl. üK und
-individuelle
-Begleitung EBA)
+(inkl. üK und individuelle Begleitung
+EBA)
 
 910
 pro
 Jahreslektion
 7'300
 
-13'200
+12'400
 
 Vollzeit 1 Jahr 4)
 
-13'200
+12'400
 
 berufsbegleitend,
 2 Jahre 4)
-Pauschale pro üKTeilnehmertag
+Pauschale pro üKTeilnehmertag 5)
 
 7'300
+
+Tarif festgelegt
+aufgrund
+Vorjahresrechnung
+
+Reglement zur
+Subventionierung
+von üK vom
+16. September 2010
+Leistungsvereinbarungen zwischen
+Anbieter und SBBK
+
+http://www.
+sbbk.ch/dyn/
+21108.php
+http://www.
+sbbk.ch/dyn/
+20862.php
+
+Anhang zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in
+der beruflichen Grundbildung (Berufsfachschulvereinbarung; BFSV) vom 22. Juni 2006
+(SAR 400.562)
+
+1
+
+400.562
+Qualifikationsverfahren 6)
 
 Pauschale für
 administrativen
 Aufwand
 Teilpauschalen pro
-Phase 6)
+Phase 7)
 
-Klärung durch SBBK
-(Art. 6)
-Klärung durch SBBK
-(Art. 6)
 Reguläres Verfahren
 gemäss Art. 30 BBV
 Validierungsverfahren gemäss
@@ -375,24 +412,12 @@ Maximal 7'300
 pro
 Validierungsverfahren
 
-*
-
-Anhang zur Interkantonalen Vereinbarung über die Beiträge an die Ausbildungskosten in
-der beruflichen Grundbildung (Berufsfachschulvereinbarung; BFSV) vom 22. Juni 2006
-(SAR 400.562)
-**
-AGS 2014/3-5
-
-1
-
-AGS 2014/3-5
-
 In diesen Beiträgen ist ein pauschaler Infrastrukturaufwand in der Höhe von 10 %
 der Nettobetriebskosten enthalten (gemäss Art. 5 Abs. 2 lit. b).
 1)
 
-Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für die Jahre 2009
-bis 2011.
+Die Basis für die Beiträge bilden die Ergebnisse der Erhebung des BBT für die Jahre 2010
+bis 2012.
 2)
 Beim Besuch von weniger als 8 Lektionen pro Woche kommt der Einzellektionentarif zur
 Anwendung.
@@ -401,11 +426,13 @@ In Fällen, in denen der berufliche und der allgemeinbildende Unterricht an zwei
 verschiedenen ausserkantonalen Orten stattfindet, ist maximal der ordentliche Tarif fällig.
 Die Aufteilung wird zwischen den beteiligten Kantonen geregelt.
 4)
-Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 13'200.–).
+Andere Formen: Beitrag je nach Dauer (Gesamtbeitrag über die ganze Dauer Fr. 12'400.–).
 5)
+Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2007
+6)
 Entscheid der Konferenz der Vereinbarungskantone BFSV vom 26. Oktober 2012,
 Inkrafttreten per 1. August 2013.
-6)
+7)
 Gemäss Empfehlung SBBK-Vorstand vom 15. März 2012 betreffend interkantonale
 Abgeltung von Validierungsverfahren.
 
