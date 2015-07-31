@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 164.110"
 title: "Reglement über das Gehalt der Mitarbeiterinnen und Mitarbeiter der Gemeinde Riehen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/21541/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/21542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4914"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ RiE 164.110
 
 Reglement über das Gehalt der Mitarbeiterinnen und
 Mitarbeiter der Gemeinde Riehen (Lohnreglement)
-Vom 9. Dezember 2008 (Stand 1. Januar 2014)
+Vom 9. Dezember 2008 (Stand 1. August 2015)
 Der Gemeinderat Riehen,
 gestützt auf die Lohnordnung vom 24. September 2008 1),
 erlässt folgendes Reglement:
@@ -35,9 +35,9 @@ Funktionen, Funktionsgruppen oder Stellen besondere Bestimmungen gelten.
 Privatrechtliche Arbeitsverhältnisse
 
 Die Gemeindeverwalterin oder der Gemeindeverwalter erlässt
-gemeinsam mit der Leitung Personelles für die Festlegung des Lohns
-bei privatrechtlichen Arbeitsverhältnissen Richtlinien und regelt die
-Lohnansätze nach einheitlichen Gesichtspunkten.
+gemeinsam mit der Leitung Fachbereich Personal für die Festlegung
+des Lohns bei privatrechtlichen Arbeitsverhältnissen Richtlinien und
+regelt die Lohnansätze nach einheitlichen Gesichtspunkten. 2)
 2
 Der Funktionsraster und die Lohntabelle gemäss den Anhängen 1
 und 3 zur Lohnordnung dienen dabei als Grundlage.
@@ -49,18 +49,23 @@ II. Individuelles Gehalt
 Zuständigkeit zur Zuordnung der Stellen und zur Lohnfestsetzung
 
 Zuständig für die Zuordnung der einzelnen Stellen zu einem bestimmten Anforderungsniveau sowie für die Lohnfestsetzung bei
-Neueintritt oder Stellenwechsel ist die Leitung Personelles. Sie trifft
-ihren Entscheid in Absprache mit der Anstellungsinstanz.
+Neueintritt oder Stellenwechsel ist die Leitung Fachbereich Personal.
+Sie trifft ihren Entscheid in Absprache mit der Anstellungsinstanz. 3)
 2
 Zuständig für die Lohnfestsetzung bei internem Stellenwechsel und
 veränderten Anforderungen an eine Stelle gemäss den §§ 12 und 13
 Abs. 2 der Lohnordnung ist die Gemeindeverwalterin oder der
-Gemeindeverwalter in Absprache mit der Leitung Personelles.
+Gemeindeverwalter in Absprache mit der Leitung Fachbereich Personal. 4)
 1
 
-1)
-
 RIE 164.100.
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+4)
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+1)
+2)
+3)
 
 1
 
@@ -76,7 +81,7 @@ pro Funktionskette die verschiedenen Anforderungsniveaus.
 2
 Zuständig für die Erstellung der Modellumschreibungen ist die
 Gemeindeverwalterin oder der Gemeindeverwalter gemeinsam mit
-der Leitung Personelles.
+der Leitung Fachbereich Personal. 5)
 1
 
 § 5.
@@ -99,7 +104,8 @@ Ausserberuflich oder nebenberuflich erworbene nutzbare Erfahrungen werden mit in
 angerechnet.
 4
 Die Gemeindeverwalterin oder der Gemeindeverwalter regelt
-gemeinsam mit der Leitung Personelles in einer Richtlinie die Modalitäten der Anrechnung von nutzbarer Erfahrung.
+gemeinsam mit der Leitung Fachbereich Personal in einer Richtlinie
+die Modalitäten der Anrechnung von nutzbarer Erfahrung. 6)
 1
 
 § 6.
@@ -129,19 +135,28 @@ E bedeutet: «erfüllt die Erwartungen teilweise».
 
 Wenn Mitarbeiterinnen oder Mitarbeiter mit der Leistungsbeurteilung nicht einverstanden sind, können sie sich für eine Überprüfung
 der Beurteilung an die Anstellungsinstanz wenden.
-2
-In Konfliktfällen kann die Leitung Personelles beigezogen werden.
-3
-Kommt keine einvernehmliche Lösung zustande, werden die unterschiedlichen Haltungen zu Handen der Leitung Personelles dokumentiert.
 1
 
+5)
+6)
+
 2
+
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
 
 Lohnreglement
 
-§ 8.
-
 RiE 164.110
+
+In Konfliktfällen kann die Leitung Fachbereich Personal beigezogen
+werden. 7)
+3
+Kommt keine einvernehmliche Lösung zustande, werden die unterschiedlichen Haltungen zu Handen der Leitung Fachbereich Personal
+dokumentiert. 8)
+2
+
+§ 8.
 
 Individuelle Lohnentwicklung
 
@@ -190,21 +205,31 @@ eine rekurs- oder einsprachefähige Verfügung verlangen.
 Zuwachs an Erfahrungsstufen
 
 Der Zuwachs an Erfahrungsstufen erfolgt jährlich mit dem Kalenderjahr.
-2
-Findet ein Neueintritt oder ein Stellenwechsel bis spätestens am
-1. Juli statt, so wird das laufende Kalenderjahr voll angerechnet.
 1
+
+7)
+8)
+
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
 
 3
 
 RiE 164.110
-§ 10a. 2)
 
 Riehen: Einwohnergemeinde
 
+Findet ein Neueintritt oder ein Stellenwechsel bis spätestens am
+1. Juli statt, so wird das laufende Kalenderjahr voll angerechnet.
+2
+
+§ 10a. 9)
+
 Lange Abwesenheit
 
-Ist eine Mitarbeiterin oder ein Mitarbeiter während eines Kalenderjahres mehr als sechs Monate abwesend, so wird das laufende Kalenderjahr für die zweijährige Beurteilungsphase gemäss § 8 nicht berücksichtigt und es erfolgt kein Zuwachs der Erfahrungsstufe im folgenden Kalenderjahr.
+Ist eine Mitarbeiterin oder ein Mitarbeiter während eines Kalenderjahres mehr als sechs Monate abwesend, so wird das laufende Kalenderjahr für die zweijährige Beurteilungsphase gemäss § 8 nicht
+berücksichtigt und es erfolgt kein Zuwachs der Erfahrungsstufe im
+folgenden Kalenderjahr.
 2
 Davon ausgenommen sind Mitarbeiterinnen oder Mitarbeiter, welche während mehr als sechs Monate nur teilweise arbeitsfähig sind.
 1
@@ -236,7 +261,7 @@ Massnahmen vereinbart.
 Der Gemeinderat überprüft periodisch das Lohnsystem. Dabei werden der interne Quervergleich der Funktionen, der Marktvergleich sowie vergleichbare Stellen in der kantonalen Verwaltung berücksichtigt.
 1
 
-2)
+9)
 
 4
 
@@ -247,7 +272,7 @@ Lohnreglement
 RiE 164.110
 
 III. Lohnnebenleistungen
-III. 1. Vergütungen 3)
+III. 1. Vergütungen 10)
 § 13.
 
 Vergütung für ausserordentliche Einsätze
@@ -298,7 +323,7 @@ der Gemeinde Riehen absolvierte Dienstzeit, einschliesslich einer allfälligen A
 Unbezahlter Urlaub von mehr als zwei Monaten wird bei der Berechnung der effektiven Dienstjahre in Abzug gebracht.
 1
 
-3)
+10)
 
 Redaktionelle, softwarebedingte Einfügung von Gliederungszahlen und
 -buchstaben.
@@ -395,8 +420,8 @@ Höhe der Zulage
 
 Die Zulage beträgt zwischen 5–15% des Bruttolohns der stellvertretenden Person.
 2
-Die Anstellungsinstanz legt unter Beizug der Leitung Personelles die
-jeweilige Zulage fest.
+Die Anstellungsinstanz legt unter Beizug der Leitung Fachbereich
+Personal die jeweilige Zulage fest. 11)
 3
 Der als Zulage festgelegte Betrag wird gegebenenfalls nach Massgabe von § 29 Lohnordnung der Teuerung angepasst.
 1
@@ -423,6 +448,10 @@ nicht überschreiten.
 3
 Der als Zulage festgelegte Betrag wird gegebenenfalls nach Massgabe von § 29 Lohnordnung der Teuerung angepasst.
 1
+
+11)
+
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
 
 7
 
@@ -451,7 +480,8 @@ Ein Anspruch auf eine Unterhaltszulage für die Unterstützung einer
 verwandten Person gemäss § 22 Abs. 2 der Lohnordnung entsteht,
 wenn
 a)
-die Voraussetzungen für eine Verwandtenunterstützung gemäss Art. 328 ZGB erfüllt sind, und
+die Voraussetzungen für eine Verwandtenunterstützung
+gemäss Art. 328 ZGB erfüllt sind, und
 b)
 die unterstützte Person im gleichen Haushalt wie die Mitarbeiterin oder der Mitarbeiter lebt.
 3
@@ -468,7 +498,8 @@ erreicht wird.
 
 Erlöschen des Anspruchs
 
-Der Anspruch auf eine Unterhaltszulage erlischt in den Fällen gemäss § 26 Abs. 1 mit dem Erlöschen des Anspruchs auf Familienzulagen.
+Der Anspruch auf eine Unterhaltszulage erlischt in den Fällen
+gemäss § 26 Abs. 1 mit dem Erlöschen des Anspruchs auf Familienzulagen.
 2
 Der Anspruch auf Unterhaltszulagen für erwerbsunfähige Kinder,
 für welche keine Familienzulagen mehr gemäss § 26 Abs. 1 ausgerichtet werden, erlischt grundsätzlich mit dem 20. Altersjahr, spätestens
@@ -626,8 +657,8 @@ RiE 164.110
 
 Ausführungsrichtlinien
 
-Die Gemeindeverwalterin oder der Gemeindeverwalter legt gemeinsam mit der Leitung Personelles weitere Richtlinien fest. Diese regeln
-insbesondere
+Die Gemeindeverwalterin oder der Gemeindeverwalter legt gemeinsam mit der Leitung Fachbereich Personal weitere Richtlinien fest.
+Diese regeln insbesondere 12)
 a)
 das Mitarbeiterförderungssystem;
 b)
@@ -685,9 +716,11 @@ In der Regel zieht der Gemeinderat bei Rekursen oder Einsprachen
 den Beirat in Lohnsachen zur Entscheidvorbereitung bei.
 2
 Der Gemeinderat ist nicht an die Anträge des Beirats gebunden.
-3
-Bei einfachen Sachverhalten und offensichtlich aussichtslosen Rekursen kann der Gemeinderat Entscheidungen ohne Beizug des Beirats fällen. Er teilt dem Beirat seine Entscheidungen mit.
 1
+
+12)
+
+Fassung vom 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
 
 11
 
@@ -695,9 +728,11 @@ RiE 164.110
 
 Riehen: Einwohnergemeinde
 
+Bei einfachen Sachverhalten und offensichtlich aussichtslosen Rekursen kann der Gemeinderat Entscheidungen ohne Beizug des Beirats fällen. Er teilt dem Beirat seine Entscheidungen mit.
+4
 Der Gemeinderat stellt die an ihn gerichteten Rekurse oder Einsprachen mit Ausnahme der in Abs. 3 genannten Fälle unverzüglich dem
 Beirat zur Stellungnahme und Antragstellung zu.
-4
+3
 
 § 43.
 
@@ -752,23 +787,22 @@ anordnen.
 Die Akteneinsicht der rekurrierenden oder einsprechenden Mitarbeiterinnen und Mitarbeiter richtet sich nach dem kantonalen Datenschutzrecht.
 1
 
+12
+
+Lohnreglement
+
 § 47.
+
+RiE 164.110
 
 Entschädigung
 
 Die Mitglieder des Beirats in Lohnsachen werden wie Mitglieder von
 gemeinderätlichen Kommissionen entschädigt.
-1
-
-12
-
-Lohnreglement
-
-RiE 164.110
-
+2
 Die Sekretärin oder der Sekretär wird nach Aufwand entschädigt.
 Die Entschädigung richtet sich nach den Ansätzen der Lohnordnung.
-2
+1
 
 § 48.
 
@@ -785,6 +819,7 @@ verpflichtet.
 
 VII. Übergangs- und Schlussbestimmungen
 VII. 1. Übergangsregelung
+a) Neue Lohnordnung per 1.1.2009 13)
 § 49.
 
 Erstmalige Einreihung
@@ -814,16 +849,22 @@ zeitlichen Anteil.
 4
 Werden ausserberufliche oder nebenberufliche Tätigkeiten als nutzbare Erfahrungen geltend gemacht, so können diese analog zu § 5
 Abs. 3 hiervor angemessen angerechnet werden.
-5
-Das konkrete Vorgehen und die Berechnung der nutzbaren Erfahrung werden in der gemäss § 5 Abs. 4 zu erlassenden Richtlinie geregelt.
 1
+
+13)
+
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
 
 13
 
 RiE 164.110
-§ 51.
 
 Riehen: Einwohnergemeinde
+
+Das konkrete Vorgehen und die Berechnung der nutzbaren Erfahrung werden in der gemäss § 5 Abs. 4 zu erlassenden Richtlinie geregelt.
+5
+
+§ 51.
 
 Erste lohnwirksame Leistungsbeurteilung
 
@@ -847,7 +888,8 @@ Bei Mitarbeiterinnen und Mitarbeitern, deren Gehalt erst ab dem
 
 Treueprämie und Besitzstand Jubiläumsgeschenk
 
-Mitarbeiterinnen und Mitarbeiter, welche am 1. Januar 2009 zwischen 15 und 19 Dienstjahre bei der Gemeinde geleistet haben, erhalten beim Erreichen des 20. Dienstjahres neben der Treueprämie gemäss § 18 der Lohnordnung den ihnen noch zustehenden Anteil des
+Mitarbeiterinnen und Mitarbeiter, welche am 1. Januar 2009 zwischen 15 und 19 Dienstjahre bei der Gemeinde geleistet haben, erhalten beim Erreichen des 20. Dienstjahres neben der Treueprämie
+gemäss § 18 der Lohnordnung den ihnen noch zustehenden Anteil des
 altrechtlichen Jubiläumsgeschenks, welcher einem halben Monatslohn
 entspricht.
 2
@@ -857,7 +899,8 @@ beim Erreichen des 15. Dienstjahres die Treueprämie gemäss
 § 18 der Lohnordnung und
 b)
 beim Erreichen des 20. Dienstjahres neben der Treueprämie
-den ihnen noch zustehenden Anteil des altrechtlichen Jubiläumsgeschenks, welcher einem Viertel des Monatslohns entspricht.
+den ihnen noch zustehenden Anteil des altrechtlichen Jubiläumsgeschenks, welcher einem Viertel des Monatslohns
+entspricht.
 3
 Mitarbeiterinnen und Mitarbeiter, welche am 1. Januar 2009 zwischen 26 und 34 Dienstjahre bei der Gemeinde geleistet haben, erhalten beim Erreichen des 30. und 35. Dienstjahres neben der Treueprämie gemäss § 18 der Lohnordnung den ihnen noch zustehenden Anteil des altrechtlichen Jubiläumsgeschenks, welcher je einem Monatslohn entspricht.
 1
@@ -887,11 +930,123 @@ Abs. 2 Lohnordnung bei der Überführung der betreffenden Arbeitsverhältnisse i
 von CHF 194 pro Monat wird dem Überführungslohn als fester Betrag (nicht indexiert) zugeschlagen.
 1
 
-VII. 2. Änderungen anderer Erlasse 4)
+b) Neueinreihung der pädagogischen Funktionen ohne
+Leistungslohnkomponente per 1.8.2015 14)
+§ 55a. 15)
+
+Gehalt auf Erfahrungsstufe 25
+
+Das Gehalt von Mitarbeitenden in einer pädagogischen Funktion
+ohne Leistungslohnkomponente, welches per 31. Juli 2015 gemäss bisheriger Regelung auf der Erfahrungsstufe 25 liegt, wird per 1. August
+2015 mit 25 Erfahrungsstufen auf die entsprechende spezielle Lohnkurve überführt.
+2
+Das Gehalt wächst ab 1. Januar 2016 jährlich um je eine Erfahrungsstufe gemäss dem Lohnkurvenverlauf in Anhang 2A der Lohnordnung weiter an.
+1
+
+§ 55b. 16)
+
+Befristete Anstellungen
+
+Lehr- und Fachpersonen, welche am 31. Juli 2015 befristet angestellt
+sind, werden in ein unbefristetes Arbeitsverhältnis überführt, wenn
+nach Ablauf der zweijährigen Befristung gemäss § 21 Abs. 2 des
+Schulreglements die Voraussetzungen für ein unbefristetes Arbeitsverhältnis per 1. August 2015 erfüllt sind. In diesem Fall werden die
+Arbeitsverhältnisse gemäss den §§ 42b bis 42g überführt.
+2
+Sind sie zu diesem Zeitpunkt erst ein Jahr befristet angestellt, werden sie mit einem befristeten Arbeitsvertrag überführt. Für die Überführung gelten die Regelungen des Neueintritts. Erfolgt im Ausnahmefall bereits nach einem Jahr Befristung eine unbefristete Anstellung per 1. August 2015 gelten ebenfalls die Regelungen des Neueintritts.
+1
+
+§ 55c. 17)
+
+Ausbildungen ohne EDK-Anerkennung
+
+Das Gehalt von Lehr- und Fachpersonen, deren Ausbildung von der
+Erziehungsdirektorenkonferenz (EDK) nicht anerkannt wird bzw. für
+die keine Gleichwertigkeitsanerkennung der EDK vorliegt, wird
+gemäss § 11 Abs. 4 der Lohnordnung auf die entsprechende spezielle
+Lohnkurve überführt.
+1
+
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+17)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+14)
+15)
+16)
+
+15
+
+RiE 164.110
+
+Riehen: Einwohnergemeinde
+
+Sobald die oder der betroffene Mitarbeitende die notwendige Anerkennung oder Gleichwertigkeitsankerkennung der EDK nachweist,
+erfolgt zu Beginn des folgenden Semesters ein Zuwachs der Erfahrungsstufe.
+2
+
+§ 55d. 18)
+
+Anstellungen «ad personam»
+
+Das Gehalt von Lehr- und Fachpersonen, welche mit Bewilligung des
+Kantons «ad personam» angestellt wurden, wird im Rahmen der
+Überführung entsprechend derjenigen Funktion festgesetzt, welche
+die betroffenen Lehr- und Fachpersonen am 31. Juli 2015 ausüben.
+1
+
+§ 55e. 19)
+
+Pensionierungen im 2015
+
+Das Gehalt von Lehr- und Fachpersonen, welche bis Ende 2015 vorzeitig oder ordentlich pensioniert werden und ab dem 1. August 2015
+nicht mehr unterrichten, wird per 1. August 2015 nicht in das neue
+Entlöhnungssystem überführt.
+2
+Der Abbau der Guthaben aus dem Urlaubs- und Einzellektionen
+bzw. das Gehalt basieren bis zur Pensionierung weiterhin auf der bisherigen Entlöhnungsregelung.
+1
+
+§ 55f. 20)
+
+Nachqualifikation für Kindergartenlehrpersonen
+
+Die Nachqualifikation für Kindergartenlehrpersonen mit Unterrichtsberechtigung für den Kindergarten 1 und 2 im Sinne von § 42g
+der Lohnordnung muss die Lehrperson fachdidaktisch befähigen, insbesondere in den Bereichen Mathematik und Sprachen die Primarstufen 3 bis 5 unterrichten zu können.
+2
+Die Schulleitung und die betroffene Kindergartenlehrperson vereinbaren die Modalitäten der Nachqualifikation.
+3
+Die Nachqualifikation umfasst 100 Stunden, welche zusätzlich zu der
+ordentlichen in der Jahresarbeitszeit enthaltenen Weiterbildungszeit
+geleistet werden müssen. Sie wird in der unterrichtsfreien Zeit geleistet und muss schriftlich belegt werden. Der notwendige Zeitaufwand
+geht zu Lasten der Lehrperson.
+4
+Bisher geleistete Weiterbildungen können angerechnet werden,
+wenn sie den Anforderungen von Abs. 1 entsprechen und während
+den letzten sechs Jahren vor dem Abschluss der Vereinbarung geleistet wurden.
+5
+Die Leitung Gemeindeschulen regelt die Anforderungen der Nachqualifikation, das Verfahren und die Zuständigkeiten in einem Weiterbildungskonzept, welches vom Gemeinderat genehmigt wird.
+1
+
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+20)
+Eingefügt am 7. Juli 2015, wirksam seit 1. August 2015 (KB 18.07.2015)
+18)
+19)
+
+16
+
+Lohnreglement
+
+RiE 164.110
+
+VII. 2. Änderungen anderer Erlasse 21)
 § 56.
-Das Personalreglement vom 16. Juli 2002 5) wird wie folgt geändert:
+Das Personalreglement vom 16. Juli 2002 22) wird wie folgt geändert:
 Das Reglement des Kindergartenwesens der Gemeinde Riehen
-(Kindergartenreglement) vom 25. Juni 2002 6) wird wie folgt geändert:
+(Kindergartenreglement) vom 25. Juni 2002 23) wird wie folgt geändert:
 1
 2
 
@@ -919,12 +1074,12 @@ Dieses Reglement wird publiziert; es wird am 1. Januar 2009 wirksam.
 
 Die Änderungen anderer Erlasse werden hier nicht abgedruckt.
 RiE 162.110.
-6)
+23)
 RiE 412.210.
-4)
-5)
+21)
+22)
 
-15
+17
 
 Lohnreglement
 
