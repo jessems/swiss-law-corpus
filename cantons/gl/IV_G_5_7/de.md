@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV G/5/7"
 title: "Beschluss über den Schutz des Hochplateaus Mutten, Gemeinde Linthal"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/38545/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/38548/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7564"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV G/5/7
 Beschluss über den Schutz des Hochplateaus Mutten,
 Gemeinde Linthal
-Vom 23. März 2010 (Stand 1. Mai 2010)
+Vom 23. März 2010 (Stand 1. August 2015)
 
 Der Regierungsrat,
 gestützt auf Artikel 11 des Gesetzes vom 2. Mai 1971 über den Natur- und
@@ -24,7 +24,8 @@ Geltungsbereich
 
 1
 
-Dieser Beschluss legt die Schutzbestimmungen für das Hochplateau Mutten während der Bauzeit der für den Betrieb des Kraftwerks «Limmern» benötigten Anlagen fest.
+Dieser Beschluss legt die Schutzbestimmungen für das Hochplateau Mutten während der Bauzeit der für den Betrieb des Kraftwerks «Limmern»
+benötigten Anlagen fest.
 2
 Der Schutzzonenplan (Anhang) ist integrierender Bestandteil dieses Beschlusses. Das Schutzgebiet umfasst das Plateau von Mutten zwischen der
 Muttenwand, dem Absturz ins Mörtel und zum Limmernsee, dem Muttenbach, dem Hang zum Ruchi und dem Muttsee ohne Baustellenbereich, die
@@ -74,7 +75,8 @@ IV G/5/7
 2
 
 Für zwingend notwendige Eingriffe bzw. Ausnahmen, bei denen Schäden
-zu erwarten sind, ist die Wiederherstellung oder ausreichender Ersatz gemäss Artikel 8 des Gesetzes über den Natur- und Heimatschutz zu verlangen.
+zu erwarten sind, ist die Wiederherstellung oder ausreichender Ersatz
+gemäss Artikel 8 des Gesetzes über den Natur- und Heimatschutz zu verlangen.
 Art. 5
 
 Vollzug
@@ -154,7 +156,83 @@ Keine Einsprachen
 3
 
 IV G/5/7
-Anhang: Plan
-Stand: 15. Juli 1984
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+23.06.2015
+
+01.08.2015
+
+Anhang 1
+
+Inhalt geändert
+
+SBE 2015 38
+
+4
+
+IV G/5/7
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Anhang 1
+
+23.06.2015
+
+01.08.2015
+
+Inhalt geändert
+
+SBE 2015 38
+
+5
+
+SBE 2015 38
+
+Änderung des Beschlusses über den Schutz des
+Hochplateaus Mutten
+(Vom 23. Juni 2015)
+
+(Erlassen vom Regierungsrat am 23. Juni 2015)
+
+I.
+GS IV G/5/7, Beschluss über den Schutz des Hochplateaus Mutten, Gemeinde Linthal vom 23. März 2010 (Stand 1. Mai 2010), wird wie folgt geändert:
+Anhänge
+Plan (geändert)
+
+1
+
+II.
+Keine anderen Erlasse geändert.
+
+III.
+Keine anderen Erlasse aufgehoben.
+
+IV.
+Diese Änderungen treten vorbehältlich der rechtskräftigen Erledigung allfälliger Einsprachen am 1. August 2015 in Kraft1).
+
+1)
+
+Keine Einsprachen
+
+SBE
 
 1
