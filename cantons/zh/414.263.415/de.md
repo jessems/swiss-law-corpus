@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.263.415"
 title: "Besondere Studienordnung für den Master of Arts in Fine Arts der Zürcher Hochschule der Künste"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/133326/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/133329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23759"
 format: "pdf"
 ---
@@ -26,20 +26,21 @@ A. Allgemeines
 § 1. 1 Die Besondere Studienordnung (BSO) regelt die Grundsätze Gegenstand und
 der Zulassung zum Studium und der Organisation des Studiengangs Geltungsbereich
 Master of Arts in Fine Arts.
-2 Soweit die BSO keine Regelung enthält, gelten die Bestimmungen der ASO2.
+2 Soweit die BSO keine Regelung enthält, gelten die Bestimmungen
+der ASO2.
 3 Das Ausbildungskonzept regelt die inhaltlichen Ziele und Grundlagen.
 § 2. 1 Der Studiengang hat das Ziel, Persönlichkeiten (Künstle- Ziele
 rinnen und Künstler, Medienautorinnen und -autoren, Theoretikerin- des Studiums
 nen und Theoretiker, Kuratorinnen und Kuratoren, Kulturarbeiterinnen
-und -arbeiter) auszubilden, die ihre Autorschaft auf hohem ästhetischem und technologischem Niveau und in vertiefter Kenntnis der
-übrigen künstlerischen Praxen sowie in Reflexion gesellschaftlicher
-Gegebenheiten ausüben.
+und -arbeiter) auszubilden, die ihre Autorschaft auf hohem ästhetischem
+und technologischem Niveau und in vertiefter Kenntnis der übrigen
+künstlerischen Praxen sowie in Reflexion gesellschaftlicher Gegebenheiten ausüben.
 2 Die Absolventinnen und Absolventen sind nach dem Studium
 fähig, eine aktive und prägende Rolle sowohl im «System Kunst», in
 der Forschung, als auch in anderen, vielfältigen und an gesellschaftlicher Bedeutung gewinnenden Arbeitsfeldern der Kulturwirtschaft zu
 spielen.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 1
 
@@ -102,8 +103,8 @@ Rahmen des Studiums zu realisieren, soll deutlich gemacht werden,
 e. Bachelordiplom oder gleichwertiges Diplom.
 § 6. 1 Die positive Beurteilung der eingereichten Unterlagen ist AufnahmeVoraussetzung für die Einladung zur Eignungsabklärung. Diese besteht gespräch
 aus einem individuellen Aufnahmegespräch oder, im Fall von Bewerbungen als Gruppe, in der Gruppe.
-2 Aufnahmen aufgrund einer positiven Beurteilung der eingereichten Unterlagen und insbesondere des Portfolios sind im Einzelfall
-ohne Aufnahmegespräch möglich.
+2 Aufnahmen aufgrund einer positiven Beurteilung der eingereichten Unterlagen und insbesondere des Portfolios sind im Einzelfall ohne
+Aufnahmegespräch möglich.
 § 7. 1 Die positive Gesamtbeurteilung der eingereichten Unter- Bewertung
 lagen und des Aufnahmegesprächs ist Voraussetzung für die Aufnahme
 in den Studiengang.
@@ -126,7 +127,7 @@ D. Struktur des Studiums
 § 9. 1 Der Studiengang ist modular aufgebaut.
 2 Das Modulangebot richtet sich nach dem Ausbildungskonzept.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 Studienangebot
 und
@@ -140,8 +141,8 @@ Master of Arts in Fine Arts – ZHdK
 
 Studiendauer
 
-§ 10. 1 Der Studiengang umfasst Studienleistungen im Umfang von
-120 ECTS-Punkten.
+§ 10. 1 Der Studiengang umfasst Studienleistungen im Umfang
+von 120 ECTS-Punkten.
 2 Der Studiengang wird als Vollzeitstudium absolviert.
 3 Das Studium ist in mindestens vier und höchstens sechs Semestern zu absolvieren.
 
@@ -156,7 +157,7 @@ E. Studienleistungen und Bewertung
 Leistungsnachweise
 
 § 12. 1 Studienleistungen können in Einzel- oder in Gruppenarbeit erbracht werden.
-2 Als Leistungsnachweise gelten insbesondere:
+2 Als Leistungsnachweise gelten insbesondere:4
 a. schriftliche oder mündliche Prüfungen,
 b. schriftliche Arbeiten, Übungen und Berichte,
 c. Projektarbeiten,
@@ -164,8 +165,7 @@ d. Referate,
 e. Absolvierung von Kursen oder Modulen,
 f. Standortgespräche,
 g. Kolloquien,
-h. Diplomarbeiten und -prüfungen,
-i. Mentorate.
+h. Mentorate.
 3 Die Bedingungen der Durchführung, insbesondere Zeitpunkt,
 Form und Umfang der Leistungsnachweise, werden in der Modulausschreibung vor Semesterbeginn veröffentlicht.
 4 Zuständig für die Leistungsnachweise sind die Modulverantwortlichen. In Zweifelsfällen entscheidet die Studiengangsleitung.
@@ -199,29 +199,36 @@ theoretisches Wissen,
 Reflexionsfähigkeit,
 Kommunikationsfähigkeit.
 
-§ 14. 1 Folgende Leistungsnachweise sind für das Diplom mass- Diplomprüfungen und Diplomgebend:
-arbeiten
-a. künstlerische Arbeit (praktischer Teil),
-b. theoretische Arbeit (diskursiver, schriftlicher Teil),
-c. im Falle eines Theorieabschlusses: theoretische Arbeit,
-d. Präsentation der Diplomarbeit vor einer Jury,
-e. Teilnahme an einer öffentlichen Präsentation.
-2 Diplomarbeiten von Gruppen werden als Gruppenarbeit bewertet.
-3 Alle für das Diplom massgeblichen Leistungsnachweise werden
-gesamthaft als «bestanden», «nicht bestanden» oder «mit Auszeichnung» bewertet.
-4 Jeder einzelne Leistungsnachweis muss als bestanden bewertet
-werden, damit der Mastertitel vergeben werden kann.
-5 Einzelne, als «nicht bestanden» bewertete Teile der Diplomprüfung müssen innerhalb von zwei Semestern wiederholt werden.
-6 Die Studiengangsleitung bestimmt für Durchführung und Bewertung der Diplomprüfung und der Diplomarbeit eine Prüfungskommission, bestehend aus drei Dozierenden des Studienganges und drei
-externen Expertinnen und Experten, die sich über besondere Kenntnisse im Prüfungsfach ausweisen.
-§ 15. 1 ECTS-Punkte werden in den Modulen erteilt, wenn min- Erteilung von
-destens 80% eines Studienangebotes besucht wurden und die Leistung ECTS-Punkten
-als «bestanden» bewertet wird.
-2 Die Zahl der für die einzelnen Kategorien von Leistungsnachweisen zu vergebenden ECTS-Punkte wird im Ausbildungskonzept festgelegt.
-3 ECTS-Punkte für ein Modul werden entweder vollständig oder
-gar nicht vergeben.
+§ 14.4 1 Die Studierenden melden sich ein Semester vor dem Ab- Diplomprüfung
+schluss zur Diplomprüfung mit mindestens 90 ECTS-Punkten an, nach a. Anmeldung
+einer Studiendauer von mindestens drei oder höchstens fünf Semes- und Leistungsnachweise
+tern.
+2 Folgende Leistungsnachweise sind für die Diplomprüfung massgebend:
+a. Praxis und Präsentation der Praxis anhand ausgewählter Arbeiten
+aus der Studienzeit vor der Diplomprüfungskommission,
+b. diskursiver, schriftlicher Teil und Präsentation des diskursiven,
+schriftlichen Teils vor der Diplomprüfungskommission.
+§ 14 a.3 1 Für die Beurteilung der Praxis und ihrer Präsentation b. Bewertungskriterien
+sind folgende Kriterien massgebend:
+a. Qualität der konzeptionellen Grundlagen, der Recherche und der
+Ausführung,
+b. Entwicklung der eigenen Praxis im Verlauf des Studiums,
+c. Präsenz in der Öffentlichkeit mit Ausstellungen, Präsentationen
+oder anderen Veröffentlichungsformaten,
+d. Potenzial der Praxis für die eigene Weiterentwicklung,
+e. Qualität der Darlegung und Reflexion der Praxis.
+2 Für die Beurteilung des diskursiven, schriftlichen Teils sind folgende Kriterien massgebend:
+a. Qualität der Recherche und der konzeptionellen Grundlagen,
+b. sprachlich und inhaltlich angemessene Darlegung und Reflektion
+des gewählten Themas.
+§ 14 b.3 1 Alle für die Diplomprüfung massgebenden Leistungs- c. Bewertung
+nachweise werden gesamthaft beurteilt gemäss der Bewertungsskala
+(Anhang zur Allgemeinen Studienordnung).
+2 Wird der diskursive, schriftliche Teil von der Konzeption her als
+«bestanden» beurteilt, die Ausführung jedoch mit «nicht bestanden»,
+kann die Diplomprüfungskommission auf eine Nachbearbeitung innerhalb von drei Monaten entscheiden.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 5
 
@@ -229,6 +236,32 @@ gar nicht vergeben.
 
 Master of Arts in Fine Arts – ZHdK
 
+3 Einzelne, als «nicht bestanden» bewertete Teile der Diplomprüfung können innerhalb von einem Semester wiederholt werden. Zu
+diesem Zweck wird eine Prüfungskommission einberufen, die aus dem
+Departementsleiter oder der Departementsleiterin, dem Studiengangsleiter oder der Studiengangsleiterin und einem Experten oder einer
+Expertin besteht.
+4 Das Prüfungsergebnis wird schriftlich mitgeteilt. Im Falle von
+«nicht bestanden» oder «Nachbearbeitung» wird der Entscheid begründet.
+
+d. Ablauf
+
+§ 14 c.3 1 Die Studiengangsleitung bestimmt für die Durchführung
+der Diplomprüfung eine Diplomprüfungskommission, bestehend aus
+zwei Dozierenden des Studiengangs und zwei externen Expertinnen
+oder Experten.
+2 Die Studiengangsleitung informiert rechtzeitig über die Einzelheiten des Prüfungsablaufes.
+3 Die Verleihung des Mastertitels verpflichtet zur Teilnahme an der
+öffentlichen Abschlusspräsentation.
+4 Die definitive Auswahl der an der Abschlusspräsentation gezeigten Arbeiten obliegt der Studiengangsleitung.
+
+Erteilung von
+ECTS-Punkten
+
+§ 15. 1 ECTS-Punkte werden in den Modulen erteilt, wenn mindestens 80% eines Studienangebotes besucht wurden und die Leistung
+als «bestanden» bewertet wird.
+2 Die Zahl der für die einzelnen Kategorien von Leistungsnachweisen zu vergebenden ECTS-Punkte wird im Ausbildungskonzept festgelegt.
+3 ECTS-Punkte für ein Modul werden entweder vollständig oder
+gar nicht vergeben.
 4 Bei Gruppenarbeiten wird das gemeinsam erzielte Arbeitsprodukt allen Gruppenmitgliedern gleichmässig zugerechnet.
 5 Wer ungenügende Leistungen erbringt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss
 § 18 nachgewiesen werden.
@@ -240,49 +273,35 @@ andernorts
 erworbener
 ECTS-Punkte
 
-§ 16. 1 Studienleistungen aus anderen Modulen oder CampusPunkte können anstelle eines oder mehrerer Pflicht- oder WahlpflichtModule angerechnet werden, wenn sie in Inhalt und Lernzielen vergleichbar und von der Studiengangsleitung vorgängig anerkannt worden
-sind.
-2 Beim Nachweis gleichwertiger Studienleistungen, die innerhalb
-vorangegangener abgeschlossener Ausbildungen erbracht wurden, kann
-der Erlass von Teilen der Ausbildung beantragt werden. Zuständig für
-den Entscheid ist die Departementsleitung auf Antrag der Studiengangsleitung.
-
-Unbegründet
-versäumte Leistungsnachweise
-
-§ 17. Ein unbegründet versäumter Leistungsnachweis gilt als
-nicht bestanden.
-
-Begründet
-versäumte Leistungsnachweise
-
-§ 18. 1 Wer einen Leistungsnachweis begründet versäumt, muss
-diesen nachholen. Als Gründe gelten insbesondere höhere Gewalt,
-Krankheit, Militärdienst, Unfall, Todesfall oder Betreuungsnotfall in
-der Familie.
-2 Der Hinderungsgrund muss der Studiengangsleitung unverzüglich gemeldet und belegt werden.
-
-Ersatz für
-begründet
-versäumte Leistungsnachweise
-
-§ 19. 1 Die Studiengangsleitung kann für begründet versäumte
-Leistungsnachweise Ersatzleistungsnachweise festlegen. Sie entscheidet über die Einzelheiten.
-2 Werden keine Ersatzleistungsnachweise durchgeführt, sind begründet versäumte Leistungsnachweise am nächstmöglichen regulären Termin nachzuholen.
-
-Wiederholung,
-Ersatz und
-Nachbesserung
-
-§ 20. 1 Bestandene Module und Leistungsnachweise können nicht
-wiederholt werden.
-
+§ 16. 1 Studienleistungen aus anderen Modulen oder CampusPunkte können anstelle eines oder mehrerer Pflicht- oder WahlpflichtModule angerechnet werden, wenn sie in Inhalt und Lernzielen vergleichbar und von der Studiengangsleitung vorgängig anerkannt worden sind.
 6
 
 Master of Arts in Fine Arts – ZHdK
 
 414.263.415
 
+2 Beim Nachweis gleichwertiger Studienleistungen, die innerhalb
+vorangegangener abgeschlossener Ausbildungen erbracht wurden, kann
+der Erlass von Teilen der Ausbildung beantragt werden. Zuständig für
+den Entscheid ist die Departementsleitung auf Antrag der Studiengangsleitung.
+
+§ 17. Ein unbegründet versäumter Leistungsnachweis gilt als nicht Unbegründet
+versäumte Leisbestanden.
+tungsnachweise
+
+§ 18. 1 Wer einen Leistungsnachweis begründet versäumt, muss Begründet
+diesen nachholen. Als Gründe gelten insbesondere höhere Gewalt, versäumte LeisKrankheit, Militärdienst, Unfall, Todesfall oder Betreuungsnotfall in tungsnachweise
+der Familie.
+2 Der Hinderungsgrund muss der Studiengangsleitung unverzüglich gemeldet und belegt werden.
+§ 19. 1 Die Studiengangsleitung kann für begründet versäumte Ersatz für
+Leistungsnachweise Ersatzleistungsnachweise festlegen. Sie entschei- begründet
+versäumte Leisdet über die Einzelheiten.
+tungsnachweise
+2 Werden keine Ersatzleistungsnachweise durchgeführt, sind begründet versäumte Leistungsnachweise am nächstmöglichen regulären Termin nachzuholen.
+§ 20. 1 Bestandene Module und Leistungsnachweise können nicht Wiederholung,
+Ersatz und
+wiederholt werden.
+Nachbesserung
 2 Nicht bestandene Leistungsnachweise, für die keine Prüfungen
 durchgeführt werden, können durch gleichwertige Module oder durch
 gleichwertige Leistungsnachweise ersetzt werden. Über die Gleichwertigkeit von Ersatzleistungsnachweisen entscheidet die Studiengangsleitung.
@@ -294,30 +313,38 @@ F. Organisation des Studiums
 von §§ 4–8 sinngemäss.
 Wechsel an die
 2 Allfällige Wechsel erfolgen zu Semesterbeginn. Die StudiengangsZHdK
-leitung bestimmt den Termin zur Eignungsabklärung. In der Regel
-wird dieser auf das Ende des vorangehenden Semesters angesetzt.
-3 Über die Zulassung, die Einstufung in ein Studiensemester und
-die Anrechnung von ECTS-Punkten und weiterer quantitativer Studienleistungen entscheidet die Studiengangsleitung auf Antrag der
-Prüfungskommission.
-§ 22. 1 Die Studierenden können an Studienangeboten anderer Studienangebote anderer
-Schweizer und ausländischer Hochschulen teilnehmen.
-Hochschulen
-2 Die erfolgreiche Teilnahme ist nachzuweisen. Die Studiengangsleitung entscheidet über die Anerkennung und Vergabe von ECTSPunkten.
-§ 23. 1 Gast- und Austauschsemester können an anderen Hoch- Gast- und Ausschulen im In- und Ausland absolviert werden, wenn die Studienange- tauschsemester
-bote dem Ausbildungsziel entsprechen.
-2 Die Studiengangsleitung entscheidet vorgängig über die Bewilligung von Gast- oder Austauschsemestern und die Anerkennung von
-Studienangeboten.
-§ 24. 1 Die Studierenden haben neben der allgemeinen Studien- Studienberatung der ZHdK Anspruch auf eine Studienberatung im Studien- beratung
-gang.
-2 Für die Studienberatung ist die Departementsleitung verantwortlich. Sie kann diese Aufgabe delegieren.
+leitung bestimmt den Termin zur Eignungsabklärung. In der Regel wird
+dieser auf das Ende des vorangehenden Semesters angesetzt.
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 7
 
 414.263.415
 
 Master of Arts in Fine Arts – ZHdK
+
+3 Über die Zulassung, die Einstufung in ein Studiensemester und
+die Anrechnung von ECTS-Punkten und weiterer quantitativer Studienleistungen entscheidet die Studiengangsleitung auf Antrag der
+Prüfungskommission.
+
+Studienangebote anderer
+Hochschulen
+
+§ 22. 1 Die Studierenden können an Studienangeboten anderer
+Schweizer und ausländischer Hochschulen teilnehmen.
+2 Die erfolgreiche Teilnahme ist nachzuweisen. Die Studiengangsleitung entscheidet über die Anerkennung und Vergabe von ECTSPunkten.
+
+Gast- und Austauschsemester
+
+§ 23. 1 Gast- und Austauschsemester können an anderen Hochschulen im In- und Ausland absolviert werden, wenn die Studienangebote dem Ausbildungsziel entsprechen.
+2 Die Studiengangsleitung entscheidet vorgängig über die Bewilligung von Gast- oder Austauschsemestern und die Anerkennung von
+Studienangeboten.
+
+Studienberatung
+
+§ 24. 1 Die Studierenden haben neben der allgemeinen Studienberatung der ZHdK Anspruch auf eine Studienberatung im Studiengang.
+2 Für die Studienberatung ist die Departementsleitung verantwortlich. Sie kann diese Aufgabe delegieren.
 
 Kommunikation
 und Information
@@ -338,42 +365,45 @@ und Peripherie. Einzelheiten werden in der Gebührenordnung geregelt.
 3 Den Studierenden stehen an der ZHdK persönliche Arbeitsplätze
 zur Verfügung.
 
-Studienort
-
-§ 27. 1 Studienort ist grundsätzlich die ZHdK.
-2 Ausnahmen ergeben sich bei der Absolvierung von Gast- oder
-Austauschsemestern und bei der Teilnahme an Studienangeboten im
-Rahmen des «Master of Fine Arts Plattform Schweiz» oder an anderen
-Hochschulen.
-
-G. Diplom
-Diplom
-
-§ 28. 1 Der Abschluss des Masterstudiums setzt insgesamt vier
-und mindestens drei im Studiengang absolvierte Semester voraus.
-2 Der Mastertitel wird verliehen, wenn 120 ECTS-Punkte nachgewiesen werden und die Masterarbeit als «bestanden» oder «mit Auszeichnung» bewertet wird.
-
-H. Schlussbestimmungen
-Akkreditierung
-
-§ 29. Der Studiengang ist im Zeitpunkt des Erlasses der Studienordnung von den zuständigen Behörden versuchsweise und befristet
-genehmigt und befindet sich im Prozess der Akkreditierung. Die Akkreditierung hängt vom Entscheid des EVD ab.
-
 8
 
 Master of Arts in Fine Arts – ZHdK
 
 414.263.415
 
+§ 27. 1 Studienort ist grundsätzlich die ZHdK.
+Studienort
+2 Ausnahmen ergeben sich bei der Absolvierung von Gast- oder
+Austauschsemestern und bei der Teilnahme an Studienangeboten im
+Rahmen des «Master of Fine Arts Plattform Schweiz» oder an anderen
+Hochschulen.
+
+G. Diplom
+§ 28. 1 Der Abschluss des Masterstudiums setzt insgesamt vier Diplom
+und mindestens drei im Studiengang absolvierte Semester voraus.
+2 Der Mastertitel wird verliehen, wenn 120 ECTS-Punkte nachgewiesen werden und die Diplomprüfung bestanden wurde.4
+
+H. Schlussbestimmungen
+§ 29. Der Studiengang ist im Zeitpunkt des Erlasses der Studien- Akkreditierung
+ordnung von den zuständigen Behörden versuchsweise und befristet
+genehmigt und befindet sich im Prozess der Akkreditierung. Die Akkreditierung hängt vom Entscheid des EVD ab.
 § 30. Diese BSO tritt nach der Genehmigung durch den Fach- Inkrafttreten
 hochschulrat am 1. Mai 2010 in Kraft.
 
+I. Übergangsbestimmung zur Änderung vom 4. Februar 20153
+§ 31.3 Für Studierende des Studiengangs Master of Arts in Fine
+Arts, die im Zeitpunkt des Inkrafttretens von §§ 14–14 c das Diplomsemester bereits begonnen haben, gelten die Regelungen vom 3. Februar 2010.
+
 1
-2
 
 OS 65, 199. Vom Fachhochschulrat genehmigt am 16. März 2010.
 LS 414.262.
+3 Eingefügt durch B vom 4. Februar 2015 (OS 70, 120; ABl 2015-03-20). In Kraft
+seit 1. August 2015.
+4 Fassung gemäss B vom 4. Februar 2015 (OS 70, 120; ABl 2015-03-20). In Kraft
+seit 1. August 2015.
+2
 
-1. 7. 10 - 69
+1. 7. 15 - 89
 
 9
