@@ -3,949 +3,1521 @@ jurisdiction: "VS"
 number: "400.200"
 title: "Reglement zur Festlegung der Weisungen und Richtlinien über Schulhausbauten"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/98079/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/98083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19234"
 format: "pdf"
 ---
 
 400.200
--1-
 
 Règlement
 fixant les normes et directives concernant les
 constructions scolaires
-du 23 mars 2005
+du 23.03.2005 (état 01.08.2015)
+
 Le Conseil d'Etat du canton du Valais
-vu les dispositions des articles 8, 27, 111 à 113, 118 à 120 de la loi sur
-l'instruction publique du 4 juillet 1962;
+vu les dispositions des articles 8, 27, 111 à 113, 118 à 120 de la loi sur l'ins truction publique du 4 juillet 1962;
 vu la loi sur les subventions du 13 novembre 1995 et l'ordonnance du 14
 février 1996;
 vu le règlement concernant l'octroi de subventions diverses du 13 janvier
 1988;
-vu la loi concernant l'adhésion du canton du Valais à l'accord intercantonal sur
-les marchés publics du 8 mai 2003;
-vu le règlement concernant l'inspection de l'enseignement du 23 mars 2005;
+vu la loi concernant l'adhésion du canton du Valais à l'accord intercantonal
+sur les marchés publics du 8 mai 2003;
+vu le règlement concernant l'inspection de l'enseignement du 23 mars
+2005;
 vu le règlement sur le statut de la commission scolaire du 9 janvier 1991;
 vu la loi sur la promotion de la culture du 15 novembre 1996 et le règlement
 du 7 juillet 1999;
-vu les dispositions de l'article 19 de l'ordonnance fédérale sur la formation en
-matière d'économie familiale;
-sur la proposition du département de l'éducation, de la culture et du sport et du
-département des transports, de l'équipement et de l'environnement,
+vu les dispositions de l'article 19 de l'ordonnance fédérale sur la formation
+en matière d'économie familiale;
+sur la proposition du Département de l'éducation, de la culture et du sport
+et du Département des transports, de l'équipement et de l'environnement,
 arrête:
 Art. 1
+
 Champ d'application
+
+Le présent règlement concerne l’achat, la construction, l'agrandissement
+des édifices et des locaux scolaires destinés à l’enseignement public de la
+scolarité obligatoire ainsi que la rénovation qui touche la structure, l’enveloppe des bâtiments et la location des locaux mis temporairement à la disposition des communes. L’aménagement des places de récréation ou de
+gymnastique, les bibliothèques scolaires ou de lecture publique sont également soumis au présent règlement. *
 1
-Le présent règlement concerne l’achat, la construction, l'agrandissement des
-édifices et des locaux scolaires destinés à l’enseignement public de la scolarité
-obligatoire ainsi que la rénovation qui touche la structure, l’enveloppe des
-bâtiments et la location des locaux mis temporairement à la disposition des
-communes. L’aménagement des places de récréation ou de gymnastique, les
-bibliothèques scolaires ou de lecture publique sont également soumis au
-présent règlement. 2
-2
+
+* Tableaux des modifications à la fin du document
+
+1
+
+400.200
 Il s'applique aux écoles communales et régionales de même que, par
 analogie, à toutes les constructions scolaires subventionnées par l'Etat.
+2
+
 Art. 2
+
 Moyens d'enseignement
-Les moyens qui sont indispensables à l'enseignement font l'objet de
-dispositions particulières non comprises dans le présent règlement.
 
-Chapitre 1: Programme de construction
+Les moyens qui sont indispensables à l'enseignement font l'objet de dispositions particulières non comprises dans le présent règlement.
+1
 
-400.200
--2-
-
-Section 1:
-
-Planification générale et réservation des terrains
-
+1 Programme de construction
+1.1 Planification générale et réservation des terrains
 Art. 3
+
 Planification à long terme
+
+Les communes définissent leur politique générale des constructions scolaires en tenant compte:
 1
-Les communes définissent leur politique générale des constructions scolaires
-en tenant compte:
-- des normes relatives à l'aménagement du territoire;
-- de l'évolution prévue de la population et des naissances;
-- des locaux existants et de leurs possibilités de transformation;
-- des centralisations et des décentralisations souhaitables;
-- des collaborations possibles avec les autres communes;
-- de leur situation financière.
+
+a)
+b)
+c)
+d)
+e)
+f)
+
+des normes relatives à l'aménagement du territoire;
+de l'évolution prévue de la population et des naissances;
+des locaux existants et de leurs possibilités de transformation;
+des centralisations et des décentralisations souhaitables;
+des collaborations possibles avec les autres communes;
+de leur situation financière.
+
+Elles s'assurent à cet effet la collaboration du département de l'éducation,
+de la culture et du sport (ci-après: le département).
 2
-Elles s'assurent à cet effet la collaboration du département de l'éducation, de
-la culture et du sport (appelé ci-après le département).
+
+Les éléments de planification scolaire doivent être constamment tenus à
+jour et adaptés à l'évolution de la situation.
 3
-Les éléments de planification scolaire doivent être constamment tenus à jour
-et adaptés à l'évolution de la situation.
+
 Art. 4
+
 Terrains
+
+Le plan d'aménagement local doit prévoir la réservation des terrains nécessaires aux besoins scolaires.
 1
-Le plan d'aménagement local doit prévoir la réservation des terrains
-nécessaires aux besoins scolaires.
-2
-La réservation des terrains est soumise à l'approbation du département. Les
-critères suivants doivent être pris en considération:
-- situation géographique;
-- tranquillité;
-- ensoleillement;
-- nuisances;
-- conditions géologiques, topographiques et morphologiques;
-- sécurité des accès piétons;
-- accès routiers;
-- possibilité d'extension.
-3
-Les surfaces des terrains à prendre en considération doivent comporter:
-- l'aire d'emprise des bâtiments;
-- les espaces nécessaires à l'aménagement des cours de récréation, des places
-de jeux, de gymnastique et de sports ainsi que des préaux couverts;
-- les espaces verts.
-4
-La valeur totale des surfaces indiquées ci-dessus doit en principe
-correspondre à 500 m2 par salle de classe de base admise par le département.
-Art. 5
-Construction par étapes
-Une construction scolaire d'une certaine importance dont la totalité ne serait
-pas utilisée dans un délai prévisible de dix ans doit être réalisée par étapes. En
-ce cas, un plan d'ensemble de l'oeuvre est établi, définissant clairement la
-succession des travaux.
 
-Section 2:
+La réservation des terrains est soumise à l'approbation du département.
+Les critères suivants doivent être pris en considération:
 2
 
-Ordre de priorité
+a)
+b)
+c)
+2
 
-Art. 6
-Possibilités financières et priorités
-Le subventionnement de constructions scolaires doit tenir compte de l'état des
-finances cantonales. En cas d'insuffisance des disponibilités budgétaires,
+situation géographique;
+tranquillité;
+ensoleillement;
 
 400.200
--3l'ordre de priorité est en règle générale le suivant:
-a) construction de salles de classes nécessitées par la croissance
-démographique;
-b) remplacement de locaux vétustes devenus impropres à l'enseignement;
-c) réfection de bâtiments anciens;
-d) construction de salles de gymnastique et de bibliothèques;
-e) aménagement de places de récréation, de jeux et de gymnastique.
-Art. 7
-Degrés d'urgence pour l'équipement en salles de gymnastique
-L'équipement des communes et des régions en salles de gymnastique tient
-compte de l'ordre de priorité suivant:
-a) établissements appliquant un programme à maîtres multiples;
-b) communes ou régions encore totalement dépourvues de salle de
-gymnastique;
-c) communes ou régions non encore équipées pour permettre à toutes les
-classes de disposer du nombre d'heures d'éducation physique prévu par les
-directives en la matière.
+d)
+e)
+f)
+g)
+h)
+3
 
-Section 3:
+nuisances;
+conditions géologiques, topographiques et morphologiques;
+sécurité des accès piétons;
+accès routiers;
+possibilité d'extension.
 
-Centralisation et décentralisation
+Les surfaces des terrains à prendre en considération doivent comporter:
 
-Art. 8
-Opportunité
-L'opportunité d'une centralisation scolaire doit être examinée en fonction des
-critères suivants:
-- besoins de l'enseignement;
-- coût des investissements;
-- coût des transports;
-- frais de salaires et de fonctionnement.
-Art. 9
-Centralisation obligatoire
-Une centralisation est obligatoire, au degré primaire, dans les cas suivants :
-a) dès que l'effectif d'une école se réduit à vingt élèves et que ce nombre ne
-va pas subir d'augmentation durant les trois prochaines années;
-b) lorsqu'une agglomération, distante de moins de quatre kilomètres d'un
-centre scolaire, ne compte plus que deux classes à plusieurs degrés et qu'il
-y aurait lieu d'y construire de nouveaux locaux;
-c) dans certains cas particuliers décidés par le Conseil d'Etat.
-Art. 10
-Centralisations conseillées
+a)
+b)
+
+c)
+
+l'aire d'emprise des bâtiments;
+les espaces nécessaires à l'aménagement des cours de récréation,
+des places de jeux, de gymnastique et de sports ainsi que des préaux
+couverts;
+les espaces verts.
+
+La valeur totale des surfaces indiquées ci-dessus doit en principe correspondre à 500 mètres carrés par salle de classe de base admise par le département.
+4
+
+Art. 5
+
+Construction par étapes
+
+Une construction scolaire d'une certaine importance dont la totalité ne serait pas utilisée dans un délai prévisible de dix ans doit être réalisée par
+étapes. En ce cas, un plan d'ensemble de l'oeuvre est établi, définissant
+clairement la succession des travaux.
 1
+
+1.2 Ordre de priorité
+Art. 6
+
+Possibilités financières et priorités
+
+Le subventionnement de constructions scolaires doit tenir compte de l'état
+des finances cantonales. En cas d'insuffisance des disponibilités budgétaires, l'ordre de priorité est en règle générale le suivant: *
+1
+
+a)
+b)
+c)
+d)
+e)
+
+construction de salles de classes nécessitées par la croissance démographique;
+remplacement de locaux vétustes devenus impropres à l'enseignement;
+réfection de bâtiments anciens;
+construction de salles de gymnastique et de bibliothèques;
+aménagement de places de récréation, de jeux et de gymnastique.
+
+3
+
+400.200
+Art. 7
+
+Degrés d'urgence pour l'équipement en salles de gymnastique
+
+L'équipement des communes et des régions en salles de gymnastique
+tient compte de l'ordre de priorité suivant:
+1
+
+a)
+b)
+c)
+
+établissements appliquant un programme à maîtres multiples;
+communes ou régions encore totalement dépourvues de salle de
+gymnastique;
+communes ou régions non encore équipées pour permettre à toutes
+les classes de disposer du nombre d'heures d'éducation physique
+prévu par les directives en la matière.
+
+1.3 Centralisation et décentralisation
+Art. 8
+
+Opportunité
+
+L'opportunité d'une centralisation scolaire doit être examinée en fonction
+des critères suivants:
+1
+
+a)
+b)
+c)
+d)
+
+besoins de l'enseignement;
+coût des investissements;
+coût des transports;
+frais de salaires et de fonctionnement.
+
+Art. 9
+
+Centralisation obligatoire
+
+Une centralisation est obligatoire, au degré primaire, dans les cas suivants:
+1
+
+a)
+
+b)
+
+c)
+
+4
+
+dès que l'effectif d'une école se réduit à vingt élèves et que ce
+nombre ne va pas subir d'augmentation durant les trois prochaines
+années;
+lorsqu'une agglomération, distante de moins de quatre kilomètres
+d'un centre scolaire, ne compte plus que deux classes à plusieurs degrés et qu'il y aurait lieu d'y construire de nouveaux locaux;
+dans certains cas particuliers décidés par le Conseil d'Etat.
+
+400.200
+Art. 10
+
+Centralisations conseillées
+
 Sont en outre conseillées, soit sur le territoire d'une même commune, soit
 entre plusieurs communes, les centralisations suivantes:
-a) afin d'éviter une nouvelle construction, lorsque le temps de marche
+1
+
+a)
+b)
+c)
+
+afin d'éviter une nouvelle construction, lorsque le temps de marche
 jusqu'au centre voisin ne dépasse pas 20 minutes;
-b) lorsqu'il n'existe qu'une seule classe à tous les degrés;
-c) lorsqu'il n'existe que deux classes à plusieurs degrés et que le temps de
-déplacement jusqu'au centre le plus rapproché n'excède pas 20 minutes en
-car.
-2
+lorsqu'il n'existe qu'une seule classe à tous les degrés;
+lorsqu'il n'existe que deux classes à plusieurs degrés et que le temps
+de déplacement jusqu'au centre le plus rapproché n'excède pas 20
+minutes en car.
+
 Une centralisation peut parfois être avantageusement remplacée par un
 échange d'élèves.
+2
+
+Art. 11
+
+Ecoles de quartier
+
+Dans les villes ou dans les agglomérations importantes, la création de
+nouveaux locaux peut revêtir la forme d'écoles de quartier destinées à recevoir des élèves des classes des quatre premiers degrés de l'enseignement primaire, si les conditions suivantes sont remplies: *
+1
+
+a)
+b)
+c)
+d)
+
+l'école de quartier se situe à 500 mètres au moins du centre scolaire
+le plus rapproché;
+les dangers de la circulation imposent une telle solution;
+l'école de quartier reçoit au minimum deux classes à effectifs normaux;
+la création de l'école de quartier ne porte pas préjudice à l'organisation rationnelle de l'enseignement dans le centre scolaire le plus rapproché.
+
+1.4 Programme de réalisation
+Art. 12
+Le programme des locaux est déterminé sur la base du nombre d'élèves
+en fonction des normes relatives aux ouvertures et suppressions de
+classes fixées par le Conseil d'Etat.
+1
+
+La correspondance entre le nombre d'élèves, le nombre de classes et le
+nombre de locaux à créer s'établit en général selon les tabelles qui figurent
+en annexe I pour l'enseignement primaire et annexe II pour le cycle d'orientation.
+2
+
+5
 
 400.200
--4Art. 11
-Ecoles de quartier
-Dans les villes ou dans les agglomérations importantes, la création de
-nouveaux locaux peut revêtir la forme d'écoles de quartier destinées à recevoir
-des élèves des classes enfantines et des deux premiers degrés de
-l'enseignement primaire, si les conditions suivantes sont remplies:
-a) l'école de quartier se situe à 500 mètres au moins du centre scolaire le plus
-rapproché;
-b) les dangers de la circulation imposent une telle solution;
-c) l'école de quartier reçoit au minimum deux classes à effectifs normaux;
-d) la création de l'école de quartier ne porte pas préjudice à l'organisation
-rationnelle de l'enseignement dans le centre scolaire le plus rapproché.
-
-Section 4:
-
-Programme de réalisation
-
-Art. 12
-1
-Le programme des locaux est déterminé sur la base du nombre d'élèves en
-fonction des normes relatives aux ouvertures et suppressions de classes fixées
-par le Conseil d'Etat.
-2
-La correspondance entre le nombre d'élèves, le nombre de classes et le
-nombre de locaux à créer s'établit en général selon les tabelles qui figurent en
-annexe I pour l'enseignement primaire et annexe II pour le cycle d'orientation.
-
-Chapitre 2: Normes de construction
-Section 1:
-
-Généralités
-
+2 Normes de construction
+2.1 Généralités
 Art. 13
+
 Répartition des activités
-La localisation des activités dans le bâtiment et leur répartition aux différents
-étages doit tenir compte des principes suivants:
-- groupement des activités de même nature;
-- séparation entre zones calmes et zones bruyantes;
-- organisation claire et réduite des circulations.
-Art. 14
-Polyvalence des locaux
+
+La localisation des activités dans le bâtiment et leur répartition aux différents étages doit tenir compte des principes suivants:
 1
-Afin d'obtenir un coefficient maximum d'occupation des surfaces de
-plancher, le principe de la polyvalence des locaux doit être appliqué par le
-regroupement en un même lieu des activités qui ne nécessitent qu'un temps
+
+a)
+b)
+c)
+
+groupement des activités de même nature;
+séparation entre zones calmes et zones bruyantes;
+organisation claire et réduite des circulations.
+
+Art. 14
+
+Polyvalence des locaux
+
+Afin d'obtenir un coefficient maximum d'occupation des surfaces de plancher, le principe de la polyvalence des locaux doit être appliqué par le regroupement en un même lieu des activités qui ne nécessitent qu'un temps
 d'utilisation hebdomadaire limité.
-2
+1
+
 L'utilisation des locaux d'enseignement pour des besoins parascolaires,
 culturels ou autres ne doit pas perturber la bonne marche de l'école.
-Art. 15
-Etages
-1
-En règle générale, les bâtiments scolaires comportent au plus cinq étages.
 2
-Le Conseil d'Etat est toutefois compétent pour admettre des exceptions si des
-circonstances particulières le justifient, notamment dans le cas de problèmes
-d'intégration au site.
+
+Art. 15
+
+Etages
+
+En règle générale, les bâtiments scolaires comportent au plus cinq
+étages.
+1
+
+Le Conseil d'Etat est toutefois compétent pour admettre des exceptions si
+des circonstances particulières le justifient, notamment dans le cas de problèmes d'intégration au site.
+2
+
+Art. 16
+
+Surfaces de circulation
+
+La largeur des corridors et des escaliers dépend du nombre d'élèves qui y
+ont accès. Il est toutefois prescrit une largeur de circulation de 2.4 mètres
+au moins pour les corridors et de 1.2 mètres au moins pour les escaliers et
+les portes de sortie de l'immeuble; ces dernières s'ouvrent à l'extérieur.
+1
+
+Les vestiaires doivent être disposés dans les dégagements, à proximité
+de chaque salle de classe.
+2
+
+6
 
 400.200
--5Art. 16
-Surfaces de circulation
-1
-La largeur des corridors et des escaliers dépend du nombre d'élèves qui y ont
-accès. Il est toutefois prescrit une largeur de circulation de 2,4 m au moins
-pour les corridors et de 1,2 m au moins pour les escaliers et les portes de sortie
-de l'immeuble; ces dernières s'ouvrent à l'extérieur.
-2
-Les vestiaires doivent être disposés dans les dégagements, à proximité de
-chaque salle de classe.
 Art. 17
+
 Hauteur des salles de classe
-La hauteur des salles de classe (vide d'étage) doit être de 2,8 m au minimum.
-Les auditoires en gradins font l'objet de dispositions spéciales à étudier de cas
-à cas.
-Art. 18
-Forme des salles de classe
+
+La hauteur des salles de classe (vide d'étage) doit être de 2.8 mètres au
+minimum. Les auditoires en gradins font l'objet de dispositions spéciales à
+étudier de cas à cas.
 1
-Les possibilités d'éclairage naturel déterminent, pour une part considérable,
-la forme des salles de classe:
-- un éclairage unilatéral permet une profondeur pouvant atteindre au
-maximum 7 m;
-- un éclairage mixte comportant un apport principal de lumière depuis la
-gauche et un apport supplémentaire provenant de la paroi arrière, du
-corridor ou zénithal permet une profondeur de salle pouvant atteindre 8 m
-au maximum;
-- un éclairage mixte autorise la construction de salles de forme carrée.
-2
+
+Art. 18
+
+Forme des salles de classe
+
+Les possibilités d'éclairage naturel déterminent, pour une part considérable, la forme des salles de classe:
+1
+
+a)
+b)
+
+c)
+
+un éclairage unilatéral permet une profondeur pouvant atteindre au
+maximum 7 mètres;
+un éclairage mixte comportant un apport principal de lumière depuis
+la gauche et un apport supplémentaire provenant de la paroi arrière,
+du corridor ou zénithal permet une profondeur de salle pouvant atteindre 8 mètres au maximum;
+un éclairage mixte autorise la construction de salles de forme carrée.
+
 Les baies vitrées principales se situent à gauche par rapport à la position
 normale des élèves.
+2
+
 Art. 19
+
 Confort et technique
+
 Afin que soient créées des conditions de travail agréables à l'école, les
 dispositions adéquates doivent être prises en ce qui concerne les éléments
 suivants:
-- éclairage;
-- isolation thermique et phonique;
-- ventilation;
-- protection solaire;
-- acoustique.
+1
+
+a)
+b)
+c)
+d)
+e)
+
+éclairage;
+isolation thermique et phonique;
+ventilation;
+protection solaire;
+acoustique.
+
 Art. 20
+
 Techniques de construction
-Les bâtiments doivent être conformes aux normes en vigueur en matière de
-feu, de sécurité, de résistance aux séismes, d'éclairage, de protection contre le
-bruit et d'économie d'énergie.
-Art. 21
-Handicapés
-Les barrières architecturales doivent être éliminées. Dans les cas ou le fait de
-rendre la totalité du bâtiment accessible aux handicapés représente des coûts
-disproportionnés, au minimum un étage, une salle de classe normale et toutes
-les salles spéciales doivent être accessibles aux handicapés.
+
+Les bâtiments doivent être conformes aux normes en vigueur en matière
+de feu, de sécurité, de résistance aux séismes, d'éclairage, de protection
+contre le bruit et d'économie d'énergie.
+1
+
+7
 
 400.200
--6Art. 22
-Décoration et art appliqué
+Art. 21
+
+Handicapés
+
+Les barrières architecturales doivent être éliminées. Dans les cas ou le
+fait de rendre la totalité du bâtiment accessible aux handicapés représente
+des coûts disproportionnés, au minimum un étage, une salle de classe normale et toutes les salles spéciales doivent être accessibles aux handicapés.
 1
-La réalisation d'oeuvres d'art dans le cadre de la construction ou de
-l'aménagement de bâtiments scolaires est recommandée.
+
+Art. 22
+
+Décoration et art appliqué
+
+La réalisation d'oeuvres d'art dans le cadre de la construction ou de l'aménagement de bâtiments scolaires est recommandée.
+1
+
+Les projets peuvent faire l'objet d'un concours organisé conformément à
+la loi sur la promotion de la culture. Ils sont soumis à l'approbation du département.
 2
-Les projets peuvent faire l'objet d'un concours organisé conformément à la
-loi sur la promotion de la culture. Ils sont soumis à l'approbation du
-département.
-3
+
 Il est souhaitable de réserver une partie de la décoration à l'initiative et au
 talent des enfants, au moyen de supports interchangeables.
-Art. 23
-Locaux annexes
-1
-Les locaux de service, toilettes, dépôts, sont aménagés de manière
-fonctionnelle et économique.
-2
-Il est recommandé d'aménager un appartement pour le concierge dans tout
-complexe scolaire important. Cet appartement n'est cependant pas
-subventionné.
 3
-Si les circonstances l'exigent, des locaux extra-scolaires non subventionnés
-peuvent être inclus dans le programme de construction à condition qu'ils ne
-portent pas préjudice à l'école et à son environnement. On veillera en
-particulier à aménager des entrées distinctes afin d'établir clairement la
+
+Art. 23
+
+Locaux annexes
+
+Les locaux de service, toilettes, dépôts, sont aménagés de manière fonctionnelle et économique.
+1
+
+Il est recommandé d'aménager un appartement pour le concierge dans
+tout complexe scolaire important. Cet appartement n'est cependant pas
+subventionné.
+2
+
+Si les circonstances l'exigent, des locaux extra-scolaires non subventionnés peuvent être inclus dans le programme de construction à condition
+qu'ils ne portent pas préjudice à l'école et à son environnement. On veillera
+en particulier à aménager des entrées distinctes afin d'établir clairement la
 séparation entre la partie scolaire et les locaux extra-scolaires d'un même
 bâtiment.
+3
 
-Section 2:
-
-Dimensions et aménagement des salles de classe
-
+2.2 Dimensions et aménagement des salles de classe
 Art. 24
+
 Salles de classe standards
+
+Sont considérés comme salles de classe standards les locaux dans lesquels est donné l'enseignement des branches générales. La surface d'une
+salle standard est de 72 mètres carrés. Des surfaces inférieures peuvent
+être autorisées par le département.
 1
-Sont considérés comme salles de classe standards les locaux dans lesquels est
-donné l'enseignement des branches générales. La surface d'une salle standard
-est de 72 m2. Des surfaces inférieures peuvent être autorisées par le
-département.
+
+8
+
+400.200
+En règle générale, les locaux et places de jeux des classes de la 1 re et de
+la 2e année de programme doivent être situés de façon à ne pas gêner le
+travail des autres classes et réciproquement. *
 2
-En règle générale, les locaux et places de jeux des classes enfantines doivent
-être situés de façon à ne pas gêner le travail des autres classes et
-réciproquement.
+
 Art. 25
+
 Salles spéciales
-1
-Les salles spéciales sont celles qui nécessitent des aménagements
-particuliers, en raison de leur destination propre, des exigences de certaines
+
+Les salles spéciales sont celles qui nécessitent des aménagements particuliers, en raison de leur destination propre, des exigences de certaines
 disciplines ou de la nature des groupes d'élèves qui y sont reçus.
-2
+1
+
 Les salles et locaux spéciaux pour l'enseignement primaire sont les suivants:
-- la salle d'activité créatrice manuelle et textile (ACM/ACT) (72 m2);
-- la salle de chant (voir annexe);
-- la bibliothèque (voir art. 34);
-- la salle des maîtres (voir annexe);
-- le local pour l'appui et le soutien pédagogiques (voir annexe);
-- les locaux administratifs (voir annexe).
+2
+
+a)
+b)
+c)
+d)
+e)
+f)
 3
+
+la salle d'activité créatrice manuelle et textile (ACM/ACT) (72m²);
+la salle de chant (voir annexe);
+la bibliothèque (voir art. 34);
+la salle des maîtres (voir annexe);
+le local pour l'appui et le soutien pédagogiques (voir annexe);
+les locaux administratifs (voir annexe).
+
 Les salles et locaux spéciaux pour le cycle d'orientation sont:
-- salle de sciences y.c. local de préparation (108 m2);
-- salle de dessin, y compris rangement et préparation (72 m2);
 
-400.200
--7- salle d'informatique (72 m2);
-- salle de chant et de musique (72 m2);
-- salle multi-activité (voir annexe);
-- salle d'étude (voir annexe);
-- travaux manuels métal, y compris rangement (108 m2);
-- travaux manuels bois, y compris rangement (108 m2);
-- travaux manuels, y compris rangement (72 m2);
-- économie familiale + repassage (voir annexe);
-- la cuisine, la salle à manger et l'économat (voir annexe);
-- les locaux administratifs (voir annexe);
-- la salle des maîtres (voir annexe);
-- la bibliothèque (voir art. 34).
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+j)
+k)
+l)
+m)
+n)
+
+salle de sciences y compris local de préparation (108m²);
+salle de dessin, y compris rangement et préparation (72m²);
+salle d'informatique (72m²);
+salle de chant et de musique (72m²);
+salle multi-activité (voir annexe);
+salle d'étude (voir annexe);
+travaux manuels métal, y compris rangement (108m²);
+travaux manuels bois, y compris rangement (108m²);
+travaux manuels, y compris rangement (72m²);
+économie familiale et repassage (voir annexe);
+la cuisine, la salle à manger et l'économat (voir annexe);
+les locaux administratifs (voir annexe);
+la salle des maîtres (voir annexe);
+la bibliothèque (voir art. 34).
+
+Les salles de classe AI et de développement font l'objet de directives spéciales du département, de l'OFAS et, le cas échéant, du Département fédéral de justice et police.
 4
-Les salles de classe AI et de développement font l'objet de directives
-spéciales du département, de l'OFAS et, le cas échéant, du Département
-fédéral de justice et police.
+
+9
+
+400.200
 Art. 26
+1
+
+Les installations fixes (subventionnées) comprennent:
+
+a)
+b)
+c)
+d)
+e)
+2
+
 Aménagement et équipement des salles de classe
-a) Les installations fixes (subventionnées) comprennent:
-- tableau et écran de projection;
-- lavabo;
-- armoires de rangement;
-- porte-cartes;
-- panneaux d'exposition.
-b) Le mobilier (non subventionné) comprend:
-- pupitre du maître;
-- pupitres à deux places ou tables individuelles pour les élèves réglables
-en hauteur;
-- chaises.
+
+tableau et écran de projection;
+lavabo;
+armoires de rangement;
+porte-cartes;
+panneaux d'exposition.
+
+Le mobilier (non subventionné) comprend:
+
+a)
+b)
+c)
+
+pupitre du maître;
+pupitres à deux places ou tables individuelles pour les élèves réglables en hauteur;
+chaises.
+
 Art. 27
+
 Aménagement et équipement des salles spéciales
+
+Les salles spéciales sont conçues et équipées en fonction de l'activité
+exercée dans chaque local.
 1
-Les salles spéciales sont conçues et équipées en fonction de l'activité exercée
-dans chaque local.
+
+L'aménagement requis pour les locaux types de chaque discipline fait l'objet de directives périodiques du département.
 2
-L'aménagement requis pour les locaux types de chaque discipline fait l'objet
-de directives périodiques du département.
 
-Section 3:
-
-Salles de gymnastique
-
+2.3 Salles de gymnastique
 Art. 28
+
 Nombre et dimension des salles
-1
+
 Le nombre de salles de gymnastique doit être suffisant pour permettre
-d'assurer le nombre d'heures d'éducation physique prévu par les normes en
-vigueur.
-2
+d'assurer le nombre d'heures d'éducation physique prévu par les normes
+en vigueur.
+1
+
 Dans la pratique entrent en considération les possibilités financières des
-communes et de l'Etat ainsi que l'ordre de priorité défini aux articles 6 et 7 du
-présent règlement.
+communes et de l'Etat ainsi que l'ordre de priorité défini aux articles 6 et 7
+du présent règlement.
+2
+
+Les dimensions minimales de la salle de gym sont les suivantes: 12 x 24 x
+6 mètres.
 3
-Les dimensions minimales de la salle de gym sont les suivantes: 12 x 24 x 6
-mètres.
+
+10
 
 400.200
--8Art. 29
+Art. 29
+
 Situation
-Autant que faire se peut, les salles de gymnastique sont intégrées aux groupes
-scolaires; dans tous les cas, elles se situent à proximité de ceux-ci; lorsque les
-salles de gymnastique sont prévues également pour des utilisations
-extra-scolaires, il y a lieu d'aménager des entrées et des toilettes séparées.
+
+Autant que faire se peut, les salles de gymnastique sont intégrées aux
+groupes scolaires; dans tous les cas, elles se situent à proximité de ceuxci; lorsque les salles de gymnastique sont prévues également pour des utilisations extra-scolaires, il y a lieu d'aménager des entrées et des toilettes
+séparées.
+1
+
 Art. 30
+1
+
 Locaux accessoires
+
 Une salle de gymnastique doit posséder les locaux accessoires suivants:
-- un local d'engins, d'au minimum 70 m2, communiquant directement avec la
-salle;
-- deux vestiaires avec douches de 35 m2 chacun;
-- un local pour le maître de 15 m2 servant également de poste de premier
-secours.
+
+a)
+b)
+c)
+
+un local d'engins, d'au minimum 70 mètres carrés, communiquant directement avec la salle;
+deux vestiaires avec douches de 35 mètres carrés chacun;
+un local pour le maître de 15 mètres carrés servant également de
+poste de premier secours.
+
 Art. 31
+
 Scène fixe
-Si une scène fixe s'ajoute aux dimensions de la salle, le volume
-supplémentaire est subventionné. Ces dispositions ne s'appliquent toutefois
-qu'à une salle par centre scolaire mais au maximum, dans la même
-agglomération, à une salle pour 5'000 habitants.
+
+Si une scène fixe s'ajoute aux dimensions de la salle, le volume supplémentaire est subventionné. Ces dispositions ne s'appliquent toutefois qu'à
+une salle par centre scolaire mais au maximum, dans la même agglomération, à une salle pour 5'000 habitants.
+1
+
 Art. 32
+
 Exigences de construction
-Les exigences de construction fixées par les "normes fédérales" de l'EFGS
-doivent être respectées, en particulier sur les points suivants:
-- sol élastique non glissant;
-- parois lisses, sans embrasures ni parties saillantes;
-- éclairage naturel suffisant;
-- aération suffisante.
+
+Les exigences de construction fixées par les "normes fédérales" de
+l'EFGS doivent être respectées, en particulier sur les points suivants:
+1
+
+a)
+b)
+c)
+d)
+
+sol élastique non glissant;
+parois lisses, sans embrasures ni parties saillantes;
+éclairage naturel suffisant;
+aération suffisante.
+
 Art. 33
+
 Equipement des salles
-L'équipement des salles en engins fixes et mobiles est arrêté par le maître de
-l'oeuvre selon les directives émises périodiquement par le département.
 
-Section 4:
+L'équipement des salles en engins fixes et mobiles est arrêté par le
+maître de l'oeuvre selon les directives émises périodiquement par le département.
+1
 
-Bibliothèques et médiathèques
+11
 
+400.200
+2.4 Bibliothèques et médiathèques
 Art. 34
+Les trois types de bibliothèques sont: la bibliothèque scolaire, la bibliothèque mixte qui est à la fois scolaire et publique et la bibliothèque de lecture publique. La Médiathèque Valais vérifie la conformité du projet avec le
+plan directeur des bibliothèques et centres de documentation valaisans
+(art. 28 du règlement sur la promotion de la culture du 7 juillet 1999) et
+avec les directives spécifiques du département.
 1
-Les trois types de bibliothèques sont : la bibliothèque scolaire, la
-bibliothèque mixte qui est à la fois scolaire et publique et la bibliothèque de
-lecture publique. La Médiathèque Valais vérifie la conformité du projet avec
-le plan directeur des bibliothèques et centres de documentation valaisans (art.
-28 du règlement sur la promotion de la culture du 7 juillet 1999) et avec les
-directives spécifiques du département.
+
+Dans la mesure du possible, la bibliothèque à usage scolaire est intégrée
+au groupe scolaire ou située à proximité; lorsque la bibliothèque est à la
+fois scolaire et de lecture publique, il y a lieu d'aménager des entrées et
+des toilettes séparées.
 2
-Dans la mesure du possible, la bibliothèque à usage scolaire est intégrée au
-groupe scolaire ou située à proximité; lorsque la bibliothèque est à la fois
-scolaire et de lecture publique, il y a lieu d'aménager des entrées et des
-toilettes séparées.
+
+L'aménagement et l'équipement des bibliothèques sont arrêtés par le
+maître d'oeuvre d'entente avec la Médiathèque Valais.
 3
-L'aménagement et l'équipement des bibliothèques sont arrêtés par le maître
-d'oeuvre d'entente avec la Médiathèque Valais.
 
-400.200
--9-
-
-Section 5:
-
-Aménagements extérieurs
-
+2.5 Aménagements extérieurs
 Art. 35
-L'aire scolaire est répartie en plusieurs zones distinctes de par leur affectation.
-Elle comprend:
-a) la zone des accès et de circulation
-Les accès des véhicules et des piétons doivent être complètement distincts.
-Des places de stationnement pour véhicules peuvent être admises au
-subventionnement. Un espace couvert suffisant pour abriter les cycles et
-cyclomoteurs doit être prévu dans cette zone.
-b) la zone de récréation et de jeux
-Les préaux et places de jeux doivent être accessibles directement du bâtiment
-et situés dans une zone ensoleillée et à l'abri des vents dominants. Des préaux
-couverts peuvent être prévus. Ils ne dépassent pas 10 m2 par salle de classe de
-base.
-c) la zone sportive extérieure
-La zone sportive extérieure doit se situer en un endroit ne troublant pas la
-tranquillité des classes.
-d) la zone de verdure
-Une zone de verdure comprenant des surfaces gazonnées et des plantations
-doit être aménagée aux alentours du préau et des constructions. La recherche
-d'un équilibre harmonieux avec le voisinage est déterminante quant à l'étendue
-et à la composition de cette zone.
+L'aire scolaire est répartie en plusieurs zones distinctes de par leur affectation. Elle comprend:
+1
 
-Chapitre 3: Procédure
+a)
+
+b)
+
+c)
+d)
+
+12
+
+la zone des accès et de circulation: les accès des véhicules et des
+piétons doivent être complètement distincts. Des places de stationnement pour véhicules peuvent être admises au subventionnement. Un
+espace couvert suffisant pour abriter les cycles et cyclomoteurs doit
+être prévu dans cette zone;
+la zone de récréation et de jeux: les préaux et places de jeux doivent
+être accessibles directement du bâtiment et situés dans une zone ensoleillée et à l'abri des vents dominants. Des préaux couverts peuvent
+être prévus. Ils ne dépassent pas 10 mètres carrés par salle de
+classe de base;
+la zone sportive extérieure: la zone sportive extérieure doit se situer
+en un endroit ne troublant pas la tranquillité des classes;
+la zone de verdure: une zone de verdure comprenant des surfaces
+gazonnées et des plantations doit être aménagée aux alentours du
+préau et des constructions. La recherche d'un équilibre harmonieux
+avec le voisinage est déterminante quant à l'étendue et à la composition de cette zone.
+
+400.200
+3 Procédure
 Art. 36
+
 Commission de construction
+
+Le conseil communal est responsable de l'établissement du programme
+de construction. Il peut déléguer ses compétences à la commission scolaire
+ou à une commission "ad hoc". Dans tous les cas, la commission scolaire
+et le personnel enseignant sont consultés. Un contact permanent est établi
+avec le département.
 1
-Le conseil communal est responsable de l'établissement du programme de
-construction. Il peut déléguer ses compétences à la commission scolaire ou à
-une commission "ad hoc". Dans tous les cas, la commission scolaire et le
-personnel enseignant sont consultés. Un contact permanent est établi avec le
-département.
+
+La chronologie des étapes des procédures définies aux articles 37 et 38
+doit être strictement respectée.
 2
-La chronologie des étapes des procédures définies aux articles 37 et 38 doit
-être strictement respectée.
+
 Art. 37
+
 Procédure réduite
+
+Les cas d'importance faible ou moyenne dont le devis total représente
+une dépense comprise entre 50'000 et 500'000 francs font l'objet de la procédure réduite décrite ci-après:
 1
-Les cas d'importance faible ou moyenne dont le devis total représente une
-dépense comprise entre 50'000 et 500'000 francs font l'objet de la procédure
-réduite décrite ci-après:
-1. Requête auprès du département avec justification des besoins et
-présentation du programme des travaux;
-2. Décision de principe du département;
-3. Elaboration du projet et du coût définitif sur la base des propositions
+
+a)
+b)
+c)
+d)
+e)
+
+f)
+g)
+h)
+
+requête auprès du département avec justification des besoins et présentation du programme des travaux;
+décision de principe du département;
+élaboration du projet et du coût définitif sur la base des propositions
 d'adjudication;
-4. Présentation du dossier en deux exemplaires au département;
-5. Décision du Conseil d'Etat ou du département et approbation des
-propositions d'adjudication sur la base des préavis des différents services
-compétents;
-6. Exécution des travaux;
+présentation du dossier en deux exemplaires au département;
+décision du Conseil d'Etat ou du département et approbation des propositions d'adjudication sur la base des préavis des différents services compétents;
+exécution des travaux;
+présentation des comptes au département (selon CFC à 3 chiffres;
+factures et justificatifs de payements originaux);
+approbation des comptes par les services compétents.
+
+L'attribution des mandats et l'adjudication des travaux se fait sur la base
+des dispositions sur les marchés publics en vigueur.
+2
+
+13
 
 400.200
-- 10 7. Présentation des comptes au département (selon CFC à 3 chiffres; factures
-et justificatifs de payements originaux);
-8. Approbation des comptes par les services compétents.
-2
-L'attribution des mandats et l'adjudication des travaux se fait sur la base des
-dispositions sur les marchés publics en vigueur.
 Art. 38
+
 Procédure normale
-Les cas dont le devis total représente une dépense supérieure à 500'000 francs
-font l'objet de la procédure administrative décrite ci-après:
-1. Requête
-L'administration ou l'organe qui en tient lieu présente au département une
-requête avec justification du projet: nécessité, rationalité et exposé des motifs,
-accompagnée des pièces suivantes en deux exemplaires:
-a) des propositions quant au choix de l'emplacement (uniquement pour les
-nouvelles constructions et les transformations importantes);
-b) le plan de situation (uniquement pour les nouvelles constructions et les
-transformations importantes);
-c) le programme des locaux;
-d) une estimation sommaire du coût des travaux (CFC à 1 chiffre).
-Toute requête ne répondant pas à ces exigences est retournée pour être
-complétée.
-2. Examen préalable et approbation du programme
-Le département procède à un examen préalable et approuve le choix de
-l'emplacement et le programme de construction.
-3. Attribution du mandat d'architecte et des mandats d'étude
-L'attribution des mandats se fait sur la base des dispositions sur les marchés
-publics en vigueur.
-En principe:
-- pour les montants d'honoraires inférieurs à 50'000 francs, l'attribution se
-fera sur la base de la procédure de gré à gré (mandat direct);
-- pour les montants d'honoraires compris entre 50'000 et 250'000 francs,
-l'attribution se fera sur la base de la procédure sur invitation (commandes
-d'avant projets);
-- pour les montants d'honoraires de plus de 250'000 francs, l'attribution se
-fera sur la base des procédures ouverte ou sélective (concours
-d'architecture).
-Les concours doivent être organisés selon le règlement SIA 142, règlement
-des concours d'architecture et d'ingénierie, et les commandes d'avant-projets
-selon l'annexe relative aux mandats d'études parallèles du règlement SIA 142.
-4. Avant-projet et estimation sommaire des coûts de construction (SIA 102 /
-31 version 2003)
-Le maître d'oeuvre adresse au département l'avant-projet et l'estimation
-sommaire du coût de construction selon le détail suivant:
-- un plan de situation, échelle 1/500 avec implantation de l'ouvrage
-projeté;
-- un jeu de plans, façades et coupes, échelle 1/200, comprenant:
-a) la désignation des surfaces et locaux;
-b) le dessin de l'ameublement;
-c) le profil du terrain.
-- l'estimation sommaire du coût de construction (CFC à 2 chiffres).
 
-400.200
-- 11 5. Approbation de l'avant-projet et de l'estimation sommaire du coût de
-construction
-Le département se prononce sur l'avant-projet et l'estimation sommaire des
-coûts de construction et détermine le montant approximatif admis au
-subventionnement.
-6. Projet de l'ouvrage et devis général (SIA 102 / 4.32 version 2003)
-Le maître d'oeuvre adresse le projet de l'ouvrage et le devis général au
-département accompagnés des documents suivants en 2 exemplaires:
-- un plan de situation officiel à l'échelle 1/500 avec implantation de
-l'ouvrage et distances aux limites;
-- les plans - façades et coupes - à l'échelle 1/100 - 1/50 sur lesquels
-figurent particulièrement les indications suivantes:
-a) les dimensions principales;
-b) la désignation et la surface des locaux;
-c) le dessin de l'ameublement;
-d) le profil du terrain;
-- le devis général, établi selon le code des frais de construction (CFC à 3
-chiffres), avec mention de l'indice suisse des prix à la construction sur
-lequel il est fondé. Pour l'indice voir sous (http://www.bbl.admin.ch)
-- le calcul du cube SIA selon la norme 116, accompagné d’un schéma de
-calculation contrôlable
-- le calcul du prix au mètre cube selon les frais du CFC 2;
-- le descriptif de la construction et des matériaux prévus;
-- le cahier des exigences énergétiques et techniques signé par les
-mandataires (formulaire à demander au service des bâtiments,
-monuments et archéologie);
-- Le plan de financement ainsi que les attestations prouvant que les crédits
-nécessaires ont été accordés et que leur consolidation est assurée.
-Les bâtiments de salles de classes, les salles de gymnastiques et les locaux
-extra-scolaires (abris publics, locaux communaux, etc.) doivent faire l'objet de
-devis séparés.
-7. Décision de subvention
-La décision de subvention du Conseil d'Etat ou du Grand Conseil porte sur le
-projet de l'ouvrage et le devis général.
-8. Mise en soumission et adjudication
-La mise en soumission de tous les travaux doit se faire selon les dispositions
-sur les marchés publics en vigueur.
-9. Exécution des travaux
-En aucun cas, le chantier ne doit être ouvert avant l'approbation du projet de
-l'ouvrage, l'octroi de la subvention par le département, respectivement par le
-Conseil d'Etat et par le Grand Conseil et l'obtention de l'autorisation de
-construire par l'autorité compétente.
-Art. 39
-Modification du programme de construction
-Toute modification du programme de construction en cours d'exécution doit
-être soumise au préalable à l'approbation de l'autorité cantonale compétente,
-sous peine d'une réduction partielle ou totale de la subvention promise. Si la
-modification du programme de construction entraîne des coûts
-supplémentaires par rapport au crédit initial, elle doit faire l'objet d'une
-demande préalable de crédit complémentaire.
-
-400.200
-- 12 Art. 40
-Présentation du décompte final
+Les cas dont le devis total représente une dépense supérieure à 500'000
+francs font l'objet de la procédure administrative décrite ci-après:
 1
-Les travaux terminés et les comptes bouclés, le maître de l'oeuvre adresse au
-département les documents suivants:
-1. la récapitulation des frais d'après CFC, ceci séparément pour chaque
-ouvrage (bâtiment de salles de classe, salle de gym, locaux
-extra-scolaires), en double exemplaire;
-2. une attestation du maître d'oeuvre (compte bancaire ou CCP) de même que
-les factures originales correspondantes, classées par CFC;
-3. les dates du début et de l'achèvement des travaux;
-4. une explication des variations des coûts entre le devis et le décompte final;
-ainsi que le calcul du renchérissement selon article 41 alinéa 2.
-5. un jeu de plans, façades et coupes selon exécution;
-6. le "label minergie" ou une dérogation accordée par le service de l'énergie.
-2
+
+a)
+
+b)
+
+c)
+
+d)
+
+14
+
+requête: l'administration ou l'organe qui en tient lieu présente au département une requête avec justification du projet: nécessité, rationalité et exposé des motifs, accompagnée des pièces suivantes en deux
+exemplaires: (toute requête ne répondant pas à ces exigences est retournée pour être complétée)
+1.
+des propositions quant au choix de l'emplacement (uniquement
+pour les nouvelles constructions et les transformations importantes),
+2.
+le plan de situation (uniquement pour les nouvelles constructions et les transformations importantes),
+3.
+le programme des locaux,
+4.
+une estimation sommaire du coût des travaux (CFC à 1 chiffre);
+examen préalable et approbation du programme: le département procède à un examen préalable et approuve le choix de l'emplacement
+et le programme de construction;
+attribution du mandat d'architecte et des mandats d'étude: (les
+concours doivent être organisés selon le règlement SIA 142, règlement des concours d'architecture et d'ingénierie, et les commandes
+d'avant-projets selon l'annexe relative aux mandats d'études parallèles du règlement SIA 142) l'attribution des mandats se fait sur la
+base des dispositions sur les marchés publics en vigueur. En principe:
+1.
+pour les montants d'honoraires inférieurs à 50'000 francs, l'attribution se fera sur la base de la procédure de gré à gré (mandat
+direct),
+2.
+pour les montants d'honoraires compris entre 50'000 et 250'000
+francs, l'attribution se fera sur la base de la procédure sur invitation (commandes d'avant projets),
+3.
+pour les montants d'honoraires de plus de 250'000 francs, l'attribution se fera sur la base des procédures ouverte ou sélective
+(concours d'architecture);
+avant-projet et estimation sommaire des coûts de construction (SIA
+102/31 version 2003): le maître d'oeuvre adresse au département
+l'avant-projet et l'estimation sommaire du coût de construction selon
+le détail suivant:
+1.
+un plan de situation, échelle 1:500 avec implantation de l'ouvrage projeté,
+
+400.200
+2.
+2.1.
+2.2.
+2.3
+3.
+e)
+
+f)
+
+un jeu de plans, façades et coupes, échelle 1:200, comprenant:
+la désignation des surfaces et locaux,
+le dessin de l'ameublement,
+le profil du terrain,
+l'estimation sommaire du coût de construction (CFC à 2
+chiffres);
+approbation de l'avant-projet et de l'estimation sommaire du coût de
+construction: le département se prononce sur l'avant-projet et l'estimation sommaire des coûts de construction et détermine le montant
+approximatif admis au subventionnement;
+projet de l'ouvrage et devis général (SIA 102/4.32 version 2003): le
+maître d'oeuvre adresse le projet de l'ouvrage et le devis général au
+département accompagnés des documents suivants en 2 exemplaires: (les bâtiments de salles de classes, les salles de gymnastiques et les locaux extra-scolaires (abris publics, locaux communaux,
+etc.) doivent faire l'objet de devis séparés)
+1.
+un plan de situation officiel à l'échelle 1:500 avec implantation
+de l'ouvrage et distances aux limites,
+2.
+les plans - façades et coupes - à l'échelle 1:100 - 1:50 sur lesquels figurent particulièrement les indications suivantes:
+2.1. les dimensions principales,
+2.2. la désignation et la surface des locaux,
+2.3. le dessin de l'ameublement,
+2.4. le profil du terrain,
+3.
+le devis général, établi selon le code des frais de construction
+(CFC à 3 chiffres), avec mention de l'indice suisse des prix à la
+construction sur lequel il est fondé. Pour l'indice voir sous
+(http://www.bbl.admin.ch),
+4.
+le calcul du cube SIA selon la norme 116, accompagné d’un
+schéma de calculation contrôlable,
+5.
+le calcul du prix au mètre cube selon les frais du CFC 2,
+6.
+le descriptif de la construction et des matériaux prévus,
+7.
+le cahier des exigences énergétiques et techniques signé par
+les mandataires (formulaire à demander au service des bâtiments, monuments et archéologie),
+8.
+le plan de financement ainsi que les attestations prouvant que
+les crédits nécessaires ont été accordés et que leur consolidation est assurée;
+15
+
+400.200
+g)
+
+h)
+
+i)
+
+décision de subvention: la décision de subvention du Conseil d'Etat
+ou du Grand Conseil porte sur le projet de l'ouvrage et le devis général;
+mise en soumission et adjudication: la mise en soumission de tous les
+travaux doit se faire selon les dispositions sur les marchés publics en
+vigueur;
+exécution des travaux: en aucun cas, le chantier ne doit être ouvert
+avant l'approbation du projet de l'ouvrage, l'octroi de la subvention par
+le département, respectivement par le Conseil d'Etat et par le Grand
+Conseil et l'obtention de l'autorisation de construire par l'autorité compétente.
+
+Art. 39
+
+Modification du programme de construction
+
+Toute modification du programme de construction en cours d'exécution
+doit être soumise au préalable à l'approbation de l'autorité cantonale compétente, sous peine d'une réduction partielle ou totale de la subvention promise. Si la modification du programme de construction entraîne des coûts
+supplémentaires par rapport au crédit initial, elle doit faire l'objet d'une demande préalable de crédit complémentaire.
+1
+
+Art. 40
+
+Présentation du décompte final
+
+Les travaux terminés et les comptes bouclés, le maître de l'oeuvre
+adresse au département les documents suivants:
+1
+
+a)
+
+b)
+
+c)
+d)
+e)
+f)
+
+la récapitulation des frais d'après CFC, ceci séparément pour chaque
+ouvrage (bâtiment de salles de classe, salle de gym, locaux extrascolaires), en double exemplaire;
+une attestation du maître d'oeuvre (compte bancaire ou CCP) de
+même que les factures originales correspondantes, classées par
+CFC;
+les dates du début et de l'achèvement des travaux;
+une explication des variations des coûts entre le devis et le décompte
+final ainsi que le calcul du renchérissement selon article 41 alinéa 2;
+un jeu de plans, façades et coupes selon exécution;
+le "label minergie" ou une dérogation accordée par le service de
+l'énergie.
+
 Les comptes définitifs doivent être présentés au département au plus tard
 dans un délai de deux ans après la mise en service de l'oeuvre.
+2
+
+16
+
+400.200
 Art. 41
+
 Approbation du décompte final
-1
+
 Le décompte final de la subvention est arrêté par le Conseil d'Etat ou le
 département après contrôle et reconnaissance des travaux par le SBMA.
-2
+1
+
 Les variations de "l'indice suisse des prix à la construction" sont prises en
 considération de la manière suivante:
-- évolution intégrale de l'indice entre la date du devis et la date de la décision
-de subventionnement.
-- 1/3 de l'évolution de l'indice entre la date de la décision de
-subventionnement et la date de la fin des travaux.
+2
+
+a)
+b)
+
+évolution intégrale de l'indice entre la date du devis et la date de la
+décision de subventionnement;
+1/3 de l'évolution de l'indice entre la date de la décision de subventionnement et la date de la fin des travaux.
+
 Art. 42
+
 Paiement de la subvention
-1
+
 Sur présentation d'une situation détaillée des travaux et des paiements
 accomplis et selon les disponibilités budgétaires de l'Etat, des acomptes de
 subventions peuvent être versés en cours d'exécution de l'oeuvre. Ils ne
 peuvent cependant excéder le 80 pour cent du montant de la subvention
 promise.
-2
+1
+
 Le solde de la subvention est payé après la décision d'approbation des
-comptes selon l'échéance déterminée lors de la promesse de subvention de
-l'Etat.
+comptes selon l'échéance déterminée lors de la promesse de subvention
+de l'Etat.
+2
 
-Chapitre 4: Taux et modalités de la subvention
-Section 1:
+4 Taux et modalités de la subvention
+4.1 Etendue de la subvention
 Art. 43
-1
 
-1
-
-Etendue de la subvention
 Dépenses subventionnées
 
-Sont considérées comme dépenses d’achat, de construction, d'agrandissement
-et de transformation admises au subventionnement celles qui figurent sous les
-postes suivants: 2
-a) concours ou commandes d'avant-projet;
-b) coût de construction selon programme des locaux admis par l'Etat;
-c) aménagements extérieurs;
+Sont considérées comme dépenses d’achat, de construction, d'agrandissement et de transformation admises au subventionnement celles qui figurent sous les postes suivants: *
+1
+
+a)
+b)
+c)
+d)
+e)
+
+concours ou commandes d'avant-projet;
+coût de construction selon programme des locaux admis par l'Etat;
+aménagements extérieurs;
+oeuvre d'art, jusqu'à concurrence de deux pour cent du coût du CFC
+2 Bâtiment admis au subventionnement;
+équipement des salles de gymnastique et des bibliothèques;
+
+17
 
 400.200
-- 13 d) oeuvre d'art, jusqu'à concurrence de deux pour cent du coût du CFC 2
-Bâtiment admis au subventionnement;
-e) équipement des salles de gymnastique et des bibliothèques;
-f) installations fixes (armoires, tableaux, écrans, porte-carte) selon article 26
-lettre a du présent règlement;
-g) aménagement et équipement des salles spéciales selon article 27 du
+f)
+g)
+
+installations fixes (armoires, tableaux, écrans, porte-carte) selon article 26 alinéa 1 du présent règlement;
+aménagement et équipement des salles spéciales selon article 27 du
 présent règlement.
+
+Sont considérées comme dépenses de rénovation admises au subventionnement celles qui touchent à l'enveloppe et à la structure du bâtiment
+comme: *
 2
-Sont considérées comme dépenses de rénovation admises au
-subventionnement celles qui touchent à l'enveloppe et à la structure du
-bâtiment comme: 2
-a) couverture;
-b) statique;
-c) façades;
-d) fenêtres + stores;
+
+a)
+b)
+c)
+d)
+
+couverture;
+statique;
+façades;
+fenêtres et stores;
+
 ou celles qui concernent les interventions sur les installations techniques et
 autres mesures permettant des économies d'énergie.
+Sont également admises au subventionnement les dépenses de location
+selon les dispositions de l'article 46 du présent règlement.
 3
-Sont également admises au subventionnement les dépenses de location selon
-les dispositions de l'article 46 du présent règlement.
+
+Les cas représentant un montant subventionnable égale ou inférieure à
+50'000 francs ne sont pas pris en considération pour le subventionnement. *
 4
-Les cas représentant un montant subventionnable égale ou inférieure à 50'000
-francs ne sont pas pris en considération pour le subventionnement.
+
 Art. 44
+
 Dépenses non subventionnées
+
 Ne sont pas admises au subventionnement les autres dépenses résultant
 notamment des postes suivants:
-a) terrain (CFC 0);
-b) travaux préparatoires, analyse du sol, raccordements d'eau, d'égouts et
-d'électricité et accès (CFC 1);
-c) bassin de natation (CFC 2);
-d) locaux extra-scolaires (CFC 2);
-e) logement du personnel enseignant et du concierge (CFC 2);
-f) aménagement de scènes fixes ou mobiles (CFC 3);
-g) intérêts intercalaires (CFC 5);
-h) frais administratifs; première pierre, bouquet, inauguration, (CFC 5);
-i) mobilier, selon dispositions de l'article 26 lettre b du présent règlement
-(CFC 9);
-j) entretien des édifices et des constructions de moins de 40 ans, excepté les
-travaux figurants à l'article 43 alinéa 2, sauf si ces travaux sont liés à une
-réfection totale du bâtiment. Dans ce cas un calcul prorata temporis est
-effectué, sur la base du montant forfaitaire admis pour une construction
-neuve.
-Art. 45
-Suppression ou diminution de la subvention
 1
-Les travaux de réfection rendus nécessaires à la suite d'une mauvaise qualité
-manifeste du bâtiment ne sont pas subventionnés.
-2
-Lorsqu'une étude insuffisante ou de mauvaise qualité d'un projet nécessite de
-la part des services techniques de l'Etat des travaux importants dépassant ceux
-d'un contrôle approfondi, la contre-valeur des prestations fournies est déduite
-de la subvention.
+
+a)
+b)
+c)
+d)
+e)
+f)
+g)
+h)
+i)
+
+18
+
+terrain (CFC 0);
+travaux préparatoires, analyse du sol, raccordements d'eau, d'égouts
+et d'électricité et accès (CFC 1);
+bassin de natation (CFC 2);
+locaux extra-scolaires (CFC 2);
+logement du personnel enseignant et du concierge (CFC 2);
+aménagement de scènes fixes ou mobiles (CFC 3);
+intérêts intercalaires (CFC 5);
+frais administratifs; première pierre, bouquet, inauguration, (CFC 5);
+mobilier, selon dispositions de l'article 26 alinéa 2 du présent règlement (CFC 9);
 
 400.200
-- 14 Art. 46
-Subvention à la location
+j)
+
+entretien des édifices et des constructions de moins de 40 ans, excepté les travaux figurants à l'article 43 alinéa 2, sauf si ces travaux
+sont liés à une réfection totale du bâtiment. Dans ce cas un calcul
+prorata temporis est effectué, sur la base du montant forfaitaire admis
+pour une construction neuve.
+
+Art. 45
+
+Suppression ou diminution de la subvention
+
+Les travaux de réfection rendus nécessaires à la suite d'une mauvaise
+qualité manifeste du bâtiment ne sont pas subventionnés.
 1
-L'Etat subventionne aux taux fixés à l'article 47, la location de bâtiments ou
-de locaux mis temporairement à la disposition des communes pour les besoins
-de l'enseignement. Les loyers entrant en considération pour le
-subventionnement ne doivent pas excéder cependant les prix normaux de
-location dans le secteur géographique considéré. 2
+
+Lorsqu'une étude insuffisante ou de mauvaise qualité d'un projet nécessite de la part des services techniques de l'Etat des travaux importants dépassant ceux d'un contrôle approfondi, la contre-valeur des prestations
+fournies est déduite de la subvention.
 2
-L'Etat subventionne aux taux fixés à l'article 47, les locaux provisoires mis
-temporairement à disposition par les communes, pour les besoins de
-l’enseignement, notamment les pavillons scolaires préfabriqués. 2
-3
-Cette subvention est versée chaque année jusqu'à concurrence du montant
-versé en cas de subventionnement à l'investissement d'une construction
-similaire (par unité de base).
 
-Section 2:
+Art. 46
 
-Taux de subventionnement
+Subvention à la location
 
-Art. 47 2 Taux de la subvention
-Les dépenses faisant l'objet des articles 43 et 46 du présent règlement sont
-subventionnées à raison de 30 pour cent.
-Art. 48 2
-Abrogé
-
-Section 3:
-
-Mode de subventionnement
-
-Art. 49
-Bases
+L'Etat subventionne aux taux fixés à l'article 47, la location de bâtiments
+ou de locaux mis temporairement à la disposition des communes pour les
+besoins de l'enseignement. Les loyers entrant en considération pour le subventionnement ne doivent pas excéder cependant les prix normaux de location dans le secteur géographique considéré. *
 1
+
+L'Etat subventionne aux taux fixés à l'article 47, les locaux provisoires mis
+temporairement à disposition par les communes, pour les besoins de l’enseignement, notamment les pavillons scolaires préfabriqués. *
+2
+
+Cette subvention est versée chaque année jusqu'à concurrence du montant versé en cas de subventionnement à l'investissement d'une construction similaire (par unité de base).
+3
+
+4.2 Taux de subventionnement
+Art. 47
+
+Taux de la subvention
+
+Les dépenses faisant l'objet des articles 43 et 46 du présent règlement
+sont subventionnées à raison de 30 pour cent. *
+1
+
+Art. 48 *
+
+…
+
+19
+
+400.200
+4.3 Mode de subventionnement
+Art. 49
+
+Bases
+
 La base du subventionnement est le programme des locaux admis par le
 département.
-2
+1
+
 Les travaux de construction ou d'agrandissement de bâtiments scolaires,
-bibliothèques et salles de gymnastique sont subventionnés sur la base de leur
-coût effectif mais au maximum sur la base d'un montant forfaitaire par unité.
+bibliothèques et salles de gymnastique sont subventionnés sur la base de
+leur coût effectif mais au maximum sur la base d'un montant forfaitaire par
+unité.
+2
+
+Le montant forfaitaire à l'unité comprend la surface de la salle d'enseignement et les surfaces annexes qui s'y réfèrent (circulation, vestiaires, sanitaires, etc.). Il se monte à 300'000 francs valeur au 1 er avril 2000 pour une
+unité de 72 mètres carrés.
 3
-Le montant forfaitaire à l'unité comprend la surface de la salle
-d'enseignement et les surfaces annexes qui s'y réfèrent (circulation, vestiaires,
-sanitaires...). Il se monte à 300'000 francs valeur au 1er avril 2000 pour une
-unité de 72 m2.
+
+Pour les locaux dont la surface est inférieure à 72 mètres carrés le montant est réduit proportionnellement.
 4
-Pour les locaux dont la surface est inférieure à 72 m2 le montant est réduit
-proportionnellement.
+
+Ce montant est indexé deux fois par année suivant l'indice suisse des
+coûts à la construction.
 5
-Ce montant est indexé deux fois par année suivant l'indice suisse des coûts à
-la construction.
+
+Le SBMA contrôle périodiquement (au moins tous les cinq ans, la première fois en 2010) la concordance du montant forfaitaire à l'unité avec le
+coût réel de construction en se basant sur les décomptes finaux de bâtiments récents. En cas de modification, sur proposition du département, le
+Conseil d'Etat décide des ajustements à apporter.
 6
-Le SBMA contrôle périodiquement (au moins tous les cinq ans, la première
-fois en 2010) la concordance du montant forfaitaire à l'unité avec le coût réel
-de construction en se basant sur les décomptes finaux de bâtiments récents. En
-cas de modification, sur proposition du département, le Conseil d'Etat décide
-des ajustements à apporter.
+
+Art. 50
+
+Transformations et réfections
+
+Les cas de transformation, de réfection ou de rénovation sont analysés
+par le SBMA sur la base de la durée de vie des éléments de construction
+selon le système en vigueur pour les bâtiments de l'Etat. Le montant maximal admis au subventionnement ne peut dépasser celui d'une construction
+neuve.
+1
+
+Art. 51
+1
+
+Salles de gymnastiques et scène
+
+Les salles de gymnastiques sont converties en unités.
+
+La salle de 12/24 m (288m²) correspond à 6.5 unités; la scène correspond
+à 0.45 unité.
+2
+
+La commune a la possibilité de construire une salle plus grande. Les
+coûts supplémentaires ne sont pas subventionnés.
+3
+
+20
 
 400.200
-- 15 Art. 50
-Transformations et réfections
-Les cas de transformation, de réfection ou de rénovation sont analysés par le
-SBMA sur la base de la durée de vie des éléments de construction selon le
-système en vigueur pour les bâtiments de l'Etat. Le montant maximal admis au
-subventionnement ne peut dépasser celui d'une construction neuve.
-Art. 51
-Salles de gymnastiques et scène
-1
-Les salles de gymnastiques sont converties en unités.
-2
-La salle de 12 / 24 m (288 m2) correspond à 6.5 unités; la scène correspond à
-0.45 unité.
-3
-La commune a la possibilité de construire une salle plus grande. Les coûts
-supplémentaires ne sont pas subventionnés.
 Art. 52
-Constructions en montagne
-Pour tenir compte du coût, en général plus élevé, des constructions en
-montagne une augmentation de cinq pour cent du montant admis pour le CFC
-2 bâtiment peut être acceptée pour les bâtiments se situant au-dessus de 750 m
-d'altitude.
-Art. 53
-Minergie
-Les coûts liés à l'application du standard minergie qui dépassent les cinq pour
-cent compris dans le montant forfaitaire admis pour le CFC 2, sont
-subventionnés par le service de l'énergie.
-Art. 54
-CFC 0
-CFC 1
-CFC 2
-CFC 3
-CFC 4
 
-CFC 5
-CFC 9
+Constructions en montagne
+
+Pour tenir compte du coût, en général plus élevé, des constructions en
+montagne une augmentation de cinq pour cent du montant admis pour le
+CFC 2 bâtiment peut être acceptée pour les bâtiments se situant au-dessus de 750 mètres d'altitude.
+1
+
+Art. 53
+
+Minergie
+
+Les coûts liés à l'application du standard minergie qui dépassent les cinq
+pour cent compris dans le montant forfaitaire admis pour le CFC 2, sont
+subventionnés par le service de l'énergie.
+1
+
+Art. 54
+1
 
 Subventionnement par CFC
-- Terrain: non subventionné
-- Travaux préparatoires: non subventionné
-- Bâtiment: le subventionnement se base sur le coût de construction
-"d'une unité de 72 m2".
-- Equipement d'exploitation: compris dans le montant forfaitaire.
-- Aménagements extérieurs
-Ils sont subventionnés de la manière suivante :
-- surface aménagée
-50.--/m2
-- surface en revêtement dur
-70.--/m2
-- surface en revêtement sportif synthétique
-200.--/m2
-la surface maximale admise ne dépassera pas la surface de terrain
-recommandée selon article 4 alinéa 4 moins la surface d'emprise
-au sol des bâtiments.
-- Frais secondaires
-Seuls les frais de concours ou de commande d'avant-projets sont
-subventionnés.
-- Ameublement et décoration
-Ils sont subventionnés sur la base des montants forfaitaires
-suivants, par unité de 72 m2 admise:
-Salle de classe normale:
-Fr. 12'000.--
+
+Subventionnement par CFC:
+
+a)
+b)
+c)
+d)
+e)
+
+f)
+g)
+
+CFC 0 terrain: non subventionné;
+CFC 1 travaux préparatoires: non subventionné;
+CFC 2 bâtiment: le subventionnement se base sur le coût de
+construction "d'une unité de 72m²";
+CFC 3 équipement d'exploitation: compris dans le montant forfaitaire;
+CFC 4 aménagements extérieurs: ils sont subventionnés de la manière suivante:
+1.
+surface aménagée
+Fr. 50/m²
+2.
+surface en revêtement dur
+Fr. 70/m²
+3.
+surface en revêtement sportif synthétique
+Fr. 200/m²
+4.
+la surface maximale admise ne dépassera pas la surface de terrain recommandée selon article 4 alinéa 4 moins la surface
+d'emprise au sol des bâtiments
+CFC 5 frais secondaires: seuls les frais de concours ou de commande d'avant-projets sont subventionnés;
+CFC 9 ameublement et décoration: ils sont subventionnés sur la base
+des montants forfaitaires suivants, par unité de 72 mètres carrés admise:
+1.
+salle de classe normale
+Fr. 12'000
+2.
+bibliothèque
+Fr. 50'000
+3.
+salle d'informatique
+Fr. 12'000
+4.
+atelier bois
+Fr. 25'000
+21
 
 400.200
-- 16 Bibliothèque:
-Fr. 50'000.-Salle d'informatique :
-Fr. 12'000.-Atelier bois:
-Fr. 25'000.-Atelier métal:
-Fr. 25'000.-Travaux manuels / ACM/ACT:
-Fr. 18'000.-Economie familiale:
-Fr. 25'000.-Cuisine + salle à manger:
-Fr. 37'000.-Sciences naturelles :
-Fr. 25'000.-Dessin:
-Fr. 12'000.-Chant et musique:
-Fr. 12'000.-Salle des maîtres:
-Fr.
-2'000.-Salle de gymnastique:
-Fr. 12'000.-Appui ou soutien:
-Fr. 12'000.-Scène:
-Fr.
-0.-Décoration et oeuvre d'art:
-selon art. 22 et 43 al. 1 lettre d
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13
+14.
+15.
+16.
+2
+
+atelier métal
+travaux manuels / ACM/ACT
+économie familiale
+cuisine et salle à manger
+sciences naturelles
+dessin
+chant et musique
+salle des maîtres
+salle de gymnastique
+appui ou soutien
+scène
+décoration et oeuvre d'artselon article 22 et 43 alinéa 1 lettre d
+
+Fr. 25'000
+Fr. 18'000
+Fr. 25'000
+Fr. 37'000
+Fr. 25'000
+Fr. 12'000
+Fr. 12'000
+Fr. 2'000
+Fr. 12'000
+Fr. 12'000
+Fr. 0
+
 Ces montants sont revus périodiquement au minimum tous les cinq ans.
 
-Chapitre 5: Dispositions diverses et finales
+5 Dispositions diverses et finales
 Art. 55
+
 Obligations des communes
-1
+
 Les communes sont tenues d'assurer à leurs frais un entretien parfait et
-constant des objets subventionnés. Par entretien au sens de l'article 44 lettre j,
-on entend les travaux de nettoyage, de réparations diverses et ceux nécessaires
-au maintien de la valeur du bâtiment. Il s'agit notamment des
+constant des objets subventionnés. Par entretien au sens de l'article 44
+lettre j, on entend les travaux de nettoyage, de réparations diverses et ceux
+nécessaires au maintien de la valeur du bâtiment. Il s'agit notamment des
 rafraîchissements et des renouvellements des revêtements.
+1
+
+Les communes éditent un règlement d'école à l'attention des enseignants
+et des élèves de façon à assurer l'ordre, la propreté et la conservation du
+matériel, du mobilier, des locaux et des abords de l'école.
 2
-Les communes éditent un règlement d'école à l'attention des enseignants et
-des élèves de façon à assurer l'ordre, la propreté et la conservation du matériel,
-du mobilier, des locaux et des abords de l'école.
+
 Art. 56
+
 Affectation à une autre destination
-Si des immeubles scolaires subventionnés par l'Etat sont affectés à des fins
-extra-scolaires avant l'expiration d'un délai de quarante ans, les subventions de
-l'Etat doivent être remboursées à raison de 2.5 pour cent pour chaque année à
-courir jusqu'à l'expiration du délai mentionné ci-dessus. Sont réservés les cas
-dans lesquels cette désaffectation est indépendante de la volonté communale.
-Art. 57
-Dispositions transitoires
-Tous les dossiers qui ont fait l'objet d'une décision de principe du département
-avant l'entrée en vigueur des présentes normes et directives sont traités sur la
-base des normes et directives de 1975 à condition qu'une suite au dossier soit
-donnée dans un délai d'une année dès l'entrée en vigueur du présent règlement.
-Art. 58
-Recours
-Tout différend pouvant surgir de l'application du présent règlement est tranché
-par le département, sous réserve de recours au Conseil d'Etat dans un délai de
+
+Si des immeubles scolaires subventionnés par l'Etat sont affectés à des
+fins extra-scolaires avant l'expiration d'un délai de quarante ans, les subventions de l'Etat doivent être remboursées à raison de 2.5 pour cent pour
+chaque année à courir jusqu'à l'expiration du délai mentionné ci-dessus.
+Sont réservés les cas dans lesquels cette désaffectation est indépendante
+de la volonté communale.
+1
+
+22
 
 400.200
-- 17 30 jours.
+Art. 57
+
+Dispositions transitoires
+
+Tous les dossiers qui ont fait l'objet d'une décision de principe du département avant l'entrée en vigueur des présentes normes et directives sont traités sur la base des normes et directives du 30 juillet 1975 à condition
+qu'une suite au dossier soit donnée dans un délai d'une année dès l'entrée
+en vigueur du présent règlement.
+1
+
+Art. 58
+
+Recours
+
+Tout différend pouvant surgir de l'application du présent règlement est
+tranché par le département, sous réserve de recours au Conseil d'Etat
+dans un délai de 30 jours.
+1
+
 Art. 59
+
 Entrée en vigueur
-1
-Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur le
-1er mars 2005.
-2
-Il abroge les normes et directives concernant les constructions scolaires du
-30 juillet 1975 ainsi que toutes les autres dispositions contraires.
-Ainsi arrêté en Conseil d'Etat à Sion, le 23 mars 2005.
-Le président du Conseil d'Etat: Jean-René Fournier
-Le chancelier d'Etat: Henri v. Roten
-Intitulé et modifications
+
+Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur
+le 1er mars 2005.
 1
 
-Modification du 15.02.2006
+Il abroge les normes et directives concernant les constructions scolaires
+du 30 juillet 1975 ainsi que toutes les autres dispositions contraires.
 2
-Modification du 21.12.2011
 
-Powered by TCPDF (www.tcpdf.org)
+23
 
-Publication
-BO No 16/2005
-BO No 8/2006
-BO No 1/2012
+400.200
+
+Tableau des modifications par date de décision
+Décision
+
+Elément
+
+Modification
+
+Source publication
+
+23.03.2005
 
 Entrée en
 vigueur
-1.03.2005
-1.01.2006
-1.01.2012
+01.03.2005
+
+Acte législatif
+
+BO/Abl. 16/2005
+
+15.02.2006
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+16.03.2016
+
+01.01.2006
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.08.2015
+
+Art. 43 al. 4
+Art. 1 al. 1
+Art. 6 al. 1
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 47 al. 1
+Art. 48
+Art. 11 al. 1
+
+première
+version
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+
+16.03.2016
+
+01.08.2015
+
+Art. 24 al. 2
+
+modifié
+
+24
+
+BO/Abl. 8/2006
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 13/2016,
+8/2015
+BO/Abl. 13/2016,
+8/2015
+
+400.200
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Acte législatif
+
+23.03.2005
+
+Entrée en
+vigueur
+01.03.2005
+
+Modification
+
+Source publication
+BO/Abl. 16/2005
+
+01.01.2012
+01.01.2012
+01.08.2015
+
+première
+version
+modifié
+modifié
+modifié
+
+Art. 1 al. 1
+Art. 6 al. 1
+Art. 11 al. 1
+
+21.12.2011
+21.12.2011
+16.03.2016
+
+Art. 24 al. 2
+
+16.03.2016
+
+01.08.2015
+
+modifié
+
+Art. 43 al. 1
+Art. 43 al. 2
+Art. 43 al. 4
+Art. 46 al. 1
+Art. 46 al. 2
+Art. 47 al. 1
+Art. 48
+
+21.12.2011
+21.12.2011
+15.02.2006
+21.12.2011
+21.12.2011
+21.12.2011
+21.12.2011
+
+01.01.2012
+01.01.2012
+01.01.2006
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 13/2016,
+8/2015
+BO/Abl. 13/2016,
+8/2015
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 8/2006
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+BO/Abl. 1/2012
+
+25
