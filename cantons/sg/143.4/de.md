@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.4"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/70541/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/70542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Mittelschul-Lehrpersonen
-vom 15. Juni 2004 (Stand 1. August 2013)
+vom 15. Juni 2004 (Stand 1. August 2015)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -71,7 +71,7 @@ Art. 4a*
 
 d) Wahl als Hauptlehrperson
 
-Als Hauptlehrperson gewählt werden kann, wer in einem unbefristeten Arbeitsverhältnis steht und wem eine Unterrichtsverpflichtung nach Art. 13 dieses Erlasses zugesichert werden kann.
+Als Hauptlehrperson gewählt werden kann, wer in einem unbefristeten Arbeitsverhältnis mit einem Beschäftigungsgrad von wenigstens 50 Prozent steht.*
 1
 
 Das Amt für Mittelschulen kann den Unterricht an einer anderen kantonalen
@@ -122,6 +122,9 @@ Berufsauftrag;
 c) Erziehungsarbeit.
 2
 
+Zu einem Viertel als Laufbahnjahr wird eine andere Berufstätigkeit nach entsprechender abgeschlossener Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent ohne Bezug zum Berufsauftrag angerechnet.
+3
+
 4
 
 2
@@ -129,9 +132,6 @@ c) Erziehungsarbeit.
 sGS 143.11.
 
 143.4
-Zu einem Viertel als Laufbahnjahr wird eine andere Berufstätigkeit nach entsprechender abgeschlossener Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent ohne Bezug zum Berufsauftrag angerechnet.
-3
-
 Art. 8
 
 2. Anrechnung
@@ -143,20 +143,16 @@ Berücksichtigt wird nur eine Tätigkeit je Kalenderjahr. Halbe Laufbahnjahre we
 
 In besonderen Fällen können weitere Tätigkeiten angerechnet werden.
 
-Art. 9
+Art. 9*
 
-Marktzulage
-
-Erfordert es der Arbeitsmarkt, kann das Amt für Mittelschulen im Einzelfall eine
-Zulage bewilligen.
-1
+…
 
 Art. 10*
 
 Funktionszulage
 
-Der Rektorin oder dem Rektor steht je Entlastungslektion nach Art. 17 dieses Erlasses ein jährlicher Betrag von Fr. 538.– zur Gewährung von Funktionszulagen für
-Lehrpersonen mit besonderen Aufgaben zur Verfügung.
+Der Rektorin oder dem Rektor steht je vier Stellenprozente nach Art. 14d Abs. 2
+dieses Erlasses ein jährlicher Betrag von Fr. 538.– zur Gewährung von Funktionszulagen für Schulleitungsmitglieder mit Personalführungsaufgaben zur Verfügung.*
 1
 
 Die Rektorin oder der Rektor bestimmt die Funktionszulage im Einzelfall nach
@@ -190,104 +186,113 @@ nicht erfüllt, kann innerhalb einer Lohnklasse höchstens drei Mal befördert w
 
 2
 
-5
-6
-
 Der Wechsel der Lohnklasse ist ausgeschlossen.
-sGS 143.11.
-sGS 215.1.
 
-3
-
-143.4
 Bei Erfüllung der Voraussetzungen erfolgt die Einreihung in den nächsthöheren
 Lohn der neuen Laufbahn.
 3
 
 Art. 12bis*
 
-Dienstjahre für die Treueprämien
+5
+6
 
-Für die Treueprämien werden die an einer öffentlichen Schule des Kantons oder
-einer St.Galler Gemeinde geleisteten Dienstjahre angerechnet.
-1
+…
 
-II. Unterrichtsverpflichtung und Entlastung
+sGS 143.11.
+sGS 215.1.
+
+3
+
+143.4
+
+II. Jahresarbeitszeit und Lehrauftrag*
 Art. 13*
+
+…
+
+Art. 13a*
+
+Jahresarbeitszeit
 
 (2.)
 
-Unterrichtsverpflichtung
-a) im Allgemeinen
-
-Die Unterrichtsverpflichtung beträgt:
-a) in wissenschaftlichen Fächern: 12 bis 23 Jahreswochenlektionen
-b) in Gesang, Bildnerischem Gestalten, Werken und berufskundlichen Fächern:
-13 bis 25 Jahreswochenlektionen
-c) in Methodik und Sport: 14 bis 27 Jahreswochenlektionen
-d) in Instrumentalunterricht und an der Übungsschule: 14 bis 28 Jahreswochenlektionen
+Bei einem Beschäftigungsgrad von 100 Prozent beträgt die Jahresarbeitszeit 1906
+Stunden.
 1
-
-2
-
-...
 
 Art. 14*
-
-b) im Einzelfall
-
-Das Amt für Mittelschulen bestimmt auf Antrag der Rektorin oder des Rektors:
-a) die Unterrichtsverpflichtung der Lehrperson im Grundsatz;
-b) jährlich die Anzahl der zu erteilenden Lektionen.
 1
 
-Es setzt bei Unterricht in mehreren Fächergruppen nach Art. 13 dieses Erlasses
-die Unterrichtsverpflichtung fest.
+…*
+
 2
 
-Art. 15*
+…*
 
-c) zusätzliche Lektionen
+Beschäftigungsgrad und Lehrauftrag*
 
-Die Lehrperson mit unbefristetem Arbeitsverhältnis erteilt im Jahresdurchschnitt
-höchstens drei zusätzliche Lektionen.
-1
-
-Zusätzliche Lektionen werden nicht entschädigt, soweit damit eine nicht erfüllte
-Unterrichtsverpflichtung der letzten drei Schuljahre oder eine voraussichtlich nicht
-erfüllte Unterrichtsverpflichtung der nächsten drei Schuljahre ausgeglichen werden.
-2
-
-Das Amt für Mittelschulen kann Ausnahmen bewilligen. Massgebend ist der
-Grundlohn.
+Die Rektorin oder der Rektor vereinbart mit der Lehrperson den im Arbeitsvertrag festzuhaltenden Beschäftigungsgrad und bestimmt jährlich den Lehrauftrag.*
 3
+
+Das Amt für Mittelschulen genehmigt für jede Lehrperson auf Antrag der Rektorin oder des Rektors den Arbeitsvertrag und den Lehrauftrag.*
+4
+
+Art. 14a*
+
+Lehrauftrag
+a) Zusammensetzung
+
+Der Lehrauftrag setzt sich zusammen aus:
+a) dem Kernauftrag Unterricht;
+b) dem erweiterten Auftrag;
+c) den besonderen Aufträgen.
+1
+
+2
+
+Der Erziehungsrat regelt die Einzelheiten.
+
+Art. 14b*
+
+b) Kernauftrag Unterricht
+
+Der Unterricht je Jahreswochenlektion wird im Lehrauftrag angerechnet mit:
+a) in wissenschaftlichen Fächern: 4,09 Stellenprozenten;
+b) in Chorgesang, Gestalten, Werken und berufskundlichen Fächern: 3,76 Stellenprozenten;
+c) in Sport: 3,48 Stellenprozenten;
+d) in Instrumentalunterricht: 3,36 Stellenprozenten.
+1
+
+Art. 14c*
+
+c) erweiterter Auftrag
+
+Bei einem Beschäftigungsgrad von 100 Prozent beträgt der erweiterte Auftrag
+6 Stellenprozente. Bei einem geringeren Beschäftigungsgrad wird der Umfang des
+erweiterten Auftrags anteilmässig angepasst.
+1
 
 4
 
 143.4
-Art. 16
+Art. 14d*
 
-d) Ausfall von Unterricht
+d) besondere Aufträge
 
-Lektionen, die wegen Praktika der Schülerinnen und Schüler, besonderer Unterrichtswochen oder infolge von Aufnahme- oder Schlussprüfungen ausfallen, werden kompensiert.
+Der Rektorin oder dem Rektor stehen für die Erteilung besonderer Aufträge an
+Lehrpersonen zur Verfügung:
+a) je Klasse: 4 Stellenprozente;
+b) je Schülerin und Schüler der obersten Klassen: 0,9 Stellenprozente.
 1
 
-Art. 17*
-
-Entlastung
-a) im Allgemeinen
-
-Der Rektorin oder dem Rektor steht zur Entlastung der Lehrpersonen für die Erfüllung besonderer Unterrichtsaufgaben zur Verfügung:
-a) je Klasse: 0,9 Jahreswochenlektionen
-b) je Schülerin und Schüler der obersten Klassen: 0,2 Jahreswochenlektionen
-1
-
-Der Rektorin oder dem Rektor steht zur Entlastung der Lehrpersonen mit Schulleitungsfunktionen zur Verfügung:
-1. je Schule: 19 Jahreswochenlektionen
-2. je Abteilung: 2 Jahreswochenlektionen
-3. je Klasse: 0,9 Jahreswochenlektionen
-4. bei mehr als 50 Klassen zusätzlich je Schule: 27 Jahreswochenlektionen
-5. je 10 Lehrpersonen: 0,4 Jahreswochenlektionen
+Der Rektorin oder dem Rektor stehen für die Ausübung von Leitungsfunktionen
+durch Lehrpersonen zudem zur Verfügung:
+1. je Schule: 83 Stellenprozente;
+2. je Abteilung: 9 Stellenprozente;
+3. je Klasse: 4 Stellenprozente;
+4. bei mehr als 50 Klassen zusätzlich je Schule: 117 Stellenprozente;
+5. je 10 Lehrpersonen: 1,7 Stellenprozente.
 2
 
 Als Abteilungen gelten:
@@ -299,45 +304,96 @@ Als Abteilungen gelten:
 3
 
 Die Rektorin oder der Rektor reicht dem Amt für Mittelschulen eine Aufstellung
-der gewährten Entlastungen ein.
+der besonderen Aufträge nach Abs. 1 und 2 dieser Bestimmung ein.
 4
 
-Das Amt für Mittelschulen kann auf Gesuch der Rektorin oder des Rektors Funktionszulagen in Entlastungslektionen oder Entlastungslektionen in Funktionszulagen umwandeln.
+Das Amt für Mittelschulen kann auf Gesuch der Rektorin oder des Rektors Funktionszulagen in Stellenprozente umrechnen und diese im Lehrauftrag anrechnen.
 5
 
-Art. 18*
+Art. 15*
 
-b) Altersentlastung
+e) Abweichungen vom Beschäftigungsgrad*
 
-Die Lehrperson wird von der Unterrichtsverpflichtung um 3 Lektionen entlastet,
-wenn sie zu Beginn des Schuljahres:
-a) das 60. Altersjahr erfüllt hat;
-b) das 59. oder 58. Altersjahr erfüllt und den Übertritt in den Ruhestand auf das
-Ende des Schuljahres nach erfülltem 64. oder 63. Altersjahr schriftlich zugesichert hat.
+Der Lehrauftrag einer Lehrperson mit unbefristetem Arbeitsverhältnis kann im
+Jahresdurchschnitt den vertraglich vereinbarten Beschäftigungsgrad um höchstens
+13 Stellenprozente über- oder unterschreiten. Die Anrechnung erfolgt nach
+Art. 14b dieses Erlasses.*
 1
+
+Abweichungen vom Beschäftigungsgrad werden auf den Lehrauftrag des Folgejahres übertragen.*
+2
+
+Das Amt für Mittelschulen kann in besonderen Fällen:*
+a)* eine im Vergleich zu Abs. 1 dieser Bestimmung weitergehende Über- oder Unterschreitung des Beschäftigungsgrads bewilligen. Eine solche ist in der Regel
+innert zweier Jahre abzubauen;
+3
 
 5
 
 143.4
-Wird der Übertritt in den Ruhestand auf das Ende des Schuljahres nach erfülltem
-63. Altersjahr angeordnet, wird die entgangene Entlastung nachträglich gewährt.
+b)* die Auszahlung einer Überschreitung des Beschäftigungsgrads bewilligen. Die
+Entschädigung ergibt sich aus dem Betrag des Jahreslohns einschliesslich
+13. Monatslohn, jedoch ohne Sozialzulagen 7, geteilt durch die zur Auszahlung
+bewilligten Stellenprozente.
+Art. 16
+
+f) Unterrichtsausfall und Mehrleistungen*
+
+Lektionen, die wegen Praktika der Schülerinnen und Schüler, besonderer Unterrichtswochen oder infolge von Aufnahme- oder Schlussprüfungen ausfallen, werden kompensiert.
+1
+
+Lehrpersonen mit einem Beschäftigungsgrad von weniger als 100 Prozent, deren
+Arbeitsumfang während der Praktika, besonderer Unterrichtswochen oder
+während der Aufnahme- oder Schlussprüfungen ihren Beschäftigungsgrad überschreitet, wird der Mehreinsatz im Lehrauftrag gutgeschrieben oder ausbezahlt.*
 2
+
+Art. 17*
+
+…
+
+Art. 18*
+
+g) Altersentlastung*
+
+Die Lehrperson mit einem Beschäftigungsgrad von 100 Prozent wird für längstens fünf Jahre im Lehrauftrag um 12,3 Stellenprozente entlastet, wenn sie zu Beginn des Schuljahres:*
+a) das 60. Altersjahr erfüllt hat;
+b)* das 59. oder 58. Altersjahr erfüllt hat und schriftlich zusichert, dass sie auf das
+Ende des Schuljahres nach erfülltem 64. oder 63. Altersjahr:
+1.* den Beschäftigungsgrad um 12,3 Stellenprozent reduziert oder
+2.* in den Ruhestand übertritt.
+1
+
+2
+
+…*
+
+Bei einem geringeren Beschäftigungsgrad wird die Altersentlastung anteilmässig
+gewährt.*
+3
 
 Art. 18a*
 
-bbis) Entlastung für die Schulentwicklung
+Besondere Ressourcen
+a) Schulentwicklung*
 
-Das Amt für Mittelschulen kann für die Schulentwicklung als Entlastungen bewilligen:
-a) je Schule: 5 Jahreswochenlektionen
-b) je Klasse: 0,2 Jahreswochenlektionen
+Das Amt für Mittelschulen kann für die Schulentwicklung zur Verfügung stellen:*
+a)* je Schule: 22 Stellenprozente;
+b)* je Klasse: 0,9 Stellenprozente.
 1
 
+7
+
+6
+
+Art. 57 der Personalverordnung, sGS 143.11.
+
+143.4
 Art. 19
 
-c) besondere Fälle
+b) Amtspool*
 
-Das Amt für Mittelschulen kann in besonderen Fällen auf Antrag der Rektorin
-oder des Rektors weitere Entlastungen bewilligen. Die zusätzliche Entlastung beträgt für alle Mittelschulen zusammen höchstens 40 Jahreswochenlektionen.
+Dem Amt für Mittelschulen steht für gesamtkantonale Aufträge oder besondere
+Fälle ein Amtspool im Umfang von 175 Stellenprozenten zur Verfügung.*
 1
 
 III. Rektorin oder Rektor
@@ -363,60 +419,34 @@ Art. 21
 Unterrichtsverpflichtung
 
 Die Rektorin oder der Rektor erteilt im Rahmen der Führungsaufgabe Unterricht
-im Umfang von rund einem Viertel der höchsten Unterrichtsverpflichtung der entsprechenden Fächergruppe nach Art. 13 dieses Erlasses.
+im Umfang von rund 25 Prozent des Beschäftigungsgrads.*
 1
 
-Die Wahlbehörde setzt die Unterrichtsverpflichtung im Einzelfall fest. Zusätzliche
-Lektionen werden nicht entschädigt.
+Die Wahlbehörde setzt die Unterrichtsverpflichtung im Einzelfall fest. Zusätzlicher Unterricht wird nicht entschädigt.*
 2
 
-Die Differenz zur höchsten Unterrichtsverpflichtung der entsprechenden Fächergruppe nach Art. 13 dieses Erlasses wird von der Anzahl der Entlastungen nach
-Art. 17 dieses Erlasses abgezogen.
+Die Differenz zwischen dem Beschäftigungsgrad und den für die Unterrichtsverpflichtung eingesetzten Stellenprozenten wird auf die für die Ausübung von Schulleitungsfunktionen zur Verfügung stehende Summe der Stellenprozente nach
+Art. 14d Abs. 2 dieses Erlasses angerechnet.*
 3
 
-6
-
-143.4
-
 IV. Schlussbestimmungen
-Art. 22
+Art. 22*
+
+…
+
+Art. 23*
+
+…
+
+Art. 24*
+
+…*
 
 (4.)
 
-Funktionszulage und Entlastung
-a) Seminare
+7
 
-Das Amt für Mittelschulen bestimmt Funktionszulagen und Entlastungen für die
-Lehrpersonen mit besonderen Aufgaben an den Seminaren und Seminarabteilungen.
-1
-
-2
-
-Es bestimmt die Entschädigungen für Praktikums- und Vikariatsleitung.
-
-Art. 23
-
-b) Kantonsschule Wil
-
-Das Amt für Mittelschulen bestimmt Funktionszulagen und Entlastungen für die
-Lehrpersonen mit besonderen Aufgaben an der Kantonsschule Wil für die Schuljahre 2004/05 bis 2007/08.
-1
-
-Art. 24
-
-Lohn*
-
-Lehrbeauftragten, deren Lohn im Februar 2001 nach dem ab 1. Februar 2001 geltenden Recht7 unter derjenigen im Januar 2001 nach dem bis 31. Januar 2001 geltenden Recht lag, wird nach dem 1. Februar 2001 den Lohn, der im Januar 2001
-ausgerichtet wurde, aufgerundet auf die nächste Stufe nach dem ab 1. Februar 2001
-geltenden Recht, ausgerichtet, solange dieser höher ist als der Lohn nach dem ab
-1. Februar 2001 geltenden Recht.
-1
-
-Lehrbeauftragten, deren Lohn im Februar 2001 nach dem ab 1. Februar 2001 geltenden Recht über demjenigen im Januar 2001 nach dem bis 31. Januar 2001 geltenden Recht lag, wird ab dem 1. Februar 2001 den nächsthöheren Lohn nach dem
-ab 1. Februar 2001 geltenden Recht ausgerichtet, bis der ordentliche Lohn nach
-dem ab 1. Februar 2001 geltenden Recht erreicht ist.
-2
-
+143.4
 Art. 25
 
 Aufhebung bisherigen Rechts
@@ -427,17 +457,15 @@ Die Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern 
 Art. 26
 1
 
-7
+8
+
 8
 
 Vollzugsbeginn
 
 Dieser Erlass wird ab 1. August 2004 angewendet.
-Ergänzende Dienst- und Besoldungsordnung für die Inhaber von Schulämtern und die Leh rer der staatlichen Mittelschulen vom 2. März 1982 in der Fassung gemäss IX. Nachtrag vom
-19. Dezember 2000, nGS 36–2 (sGS 143.4).
-nGS 36–48 (sGS 143.4).
 
-7
+nGS 36–48 (sGS 143.4).
 
 143.4
 
@@ -449,19 +477,35 @@ Art. 2
 Art. 3
 Art. 4
 Art. 4a
+Art. 4a, Abs. 1
 Art. 5
+Art. 9
 Art. 10
+Art. 10, Abs. 1
 Art. 11
 Art. 12
 Art. 12bis
+Art. 12bis
+Gliederungstitel 2.
 Art. 13
+Art. 13
+Art. 13a
 Art. 14
+Art. 14
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Art. 14, Abs. 3
+Art. 14, Abs. 4
+Art. 14a
+Art. 14b
+Art. 14c
+Art. 14d
 Art. 15
-Art. 17
-Art. 18
-Art. 18a
-Art. 20
-Art. 24
+Art. 15
+Art. 15, Abs. 1
+Art. 15, Abs. 2
+Art. 15, Abs. 3
+Art. 15, Abs. 3, a)
 
 Änderungstyp
 Grunderlass
@@ -472,17 +516,37 @@ geändert
 eingefügt
 geändert
 geändert
-Artikeltitel geändert
-Artikeltitel geändert
+aufgehoben
+geändert
+geändert
+Artikeltitel
+geändert
+Artikeltitel
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
+Artikeltitel
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Artikeltitel
 geändert
 geändert
 geändert
 geändert
 eingefügt
-geändert
-Artikeltitel geändert
 
 nGS-Fundstelle
 39–66
@@ -491,8 +555,11 @@ nGS-Fundstelle
 47–62
 47–62
 47–62
+2015-046
 47–62
+2015-046
 47–62
+2015-046
 47–32
 
 Erlassdatum
@@ -502,8 +569,11 @@ Erlassdatum
 27.03.2012
 27.03.2012
 27.03.2012
+24.03.2015
 27.03.2012
+24.03.2015
 27.03.2012
+24.03.2015
 13.12.2011
 
 Vollzugsbeginn
@@ -513,8 +583,11 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2015
 keine Angabe
+01.08.2015
 keine Angabe
+01.08.2015
 keine Angabe
 
 47–32
@@ -524,45 +597,261 @@ keine Angabe
 keine Angabe
 
 47–32
+2015-046
+2015-046
 47–62
+2015-046
+2015-046
 47–62
+2015-046
+
+13.12.2011
+24.03.2015
+24.03.2015
+27.03.2012
+24.03.2015
+24.03.2015
+27.03.2012
+24.03.2015
+
+keine Angabe
+01.08.2015
+01.08.2015
+keine Angabe
+01.08.2015
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 47–62
+2015-046
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+27.03.2012
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-046
+2015-046
+2015-046
+2015-046
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+9
+
+143.4
+Bestimmung
+Art. 15, Abs. 3, b)
+Art. 16
+Art. 16, Abs. 2
+Art. 17
+Art. 17
+Art. 18
+Art. 18
+Art. 18, Abs. 1
+Art. 18, Abs. 1, b)
+Art. 18, Abs. 1, b), 1.
+Art. 18, Abs. 1, b), 2.
+Art. 18, Abs. 2
+Art. 18, Abs. 3
+Art. 18a
+Art. 18a
+Art. 18a, Abs. 1
+Art. 18a, Abs. 1, a)
+Art. 18a, Abs. 1, b)
+Art. 19
+Art. 19, Abs. 1
+Art. 20
+Art. 21, Abs. 1
+Art. 21, Abs. 2
+Art. 21, Abs. 3
+Art. 22
+Art. 23
+Art. 24
+Art. 24
+Anhang 1
+
+Änderungstyp
+eingefügt
+Artikeltitel
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+Artikeltitel
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+Artikeltitel
+geändert
+geändert
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+Artikeltitel
+geändert
+aufgehoben
+Inhalt geändert
+
+nGS-Fundstelle
+2015-046
+2015-046
+
+Erlassdatum Vollzugsbeginn
+24.03.2015
+01.08.2015
+24.03.2015
+01.08.2015
+
+2015-046
 47–62
+2015-046
 47–32
+2015-046
+
+24.03.2015
+27.03.2012
+24.03.2015
+13.12.2011
+24.03.2015
+
+01.08.2015
+keine Angabe
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 48–78
+2015-046
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+05.02.2013
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.01.2013
+01.08.2015
+
+2015-046
+2015-046
+2015-046
+2015-046
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+2015-046
 47–62
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 47–32
 
-13.12.2011
+24.03.2015
 27.03.2012
-27.03.2012
-27.03.2012
-27.03.2012
-13.12.2011
-05.02.2013
-27.03.2012
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
 13.12.2011
 
+01.08.2015
 keine Angabe
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.01.2013
-keine Angabe
-keine Angabe
+
+2015-046
+2015-046
+
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
 
 Änderungstyp
 Grunderlass
-Artikeltitel geändert
-Artikeltitel geändert
-eingefügt
+Artikeltitel
 geändert
-Artikeltitel geändert
-geändert
-aufgehoben
-aufgehoben
+Artikeltitel
 geändert
 
 nGS-Fundstelle
@@ -582,18 +871,26 @@ Art. 11
 
 13.12.2011
 
-keine Angabe
-
 Art. 12
 
+10
+
+keine Angabe
+
+47–32
+
+143.4
+Erlassdatum
 13.12.2011
 13.12.2011
 13.12.2011
 
+Vollzugsbeginn
 keine Angabe
 keine Angabe
 keine Angabe
 
+Bestimmung
 Art. 12bis
 Art. 18
 Art. 24
@@ -602,30 +899,6 @@ Art. 24
 27.03.2012
 27.03.2012
 27.03.2012
-
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Art. 1
-Art. 2
-Art. 3
-Art. 4
-
-8
-
-47–32
-47–32
-47–32
-47–32
-47–62
-47–62
-47–62
-47–62
-
-143.4
-Erlassdatum
 27.03.2012
 27.03.2012
 27.03.2012
@@ -635,8 +908,19 @@ Erlassdatum
 27.03.2012
 27.03.2012
 05.02.2013
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
 
-Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -646,8 +930,19 @@ keine Angabe
 keine Angabe
 keine Angabe
 01.01.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
-Bestimmung
+Art. 1
+Art. 2
+Art. 3
+Art. 4
 Art. 4a
 Art. 5
 Art. 10
@@ -657,10 +952,77 @@ Art. 15
 Art. 17
 Art. 20
 Art. 18a
+Art. 4a, Abs. 1
+Art. 9
+Art. 10, Abs. 1
+Art. 12bis
+Gliederungstitel 2.
+Art. 13
+Art. 13a
+Art. 14
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 14, Abs. 1
+Art. 14, Abs. 2
+Art. 14, Abs. 3
+Art. 14, Abs. 4
+Art. 14a
+Art. 14b
+Art. 14c
+Art. 14d
+Art. 15
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 15, Abs. 1
+Art. 15, Abs. 2
+Art. 15, Abs. 3
+Art. 15, Abs. 3, a)
+Art. 15, Abs. 3, b)
+Art. 16
 
 Änderungstyp
 eingefügt
 geändert
+Artikeltitel
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -668,8 +1030,41 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+eingefügt
+Artikeltitel
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel
+geändert
 
 nGS-Fundstelle
+47–32
+47–32
+47–32
+47–62
+47–62
+47–62
+47–62
 47–62
 47–62
 47–62
@@ -679,14 +1074,170 @@ nGS-Fundstelle
 47–62
 47–62
 48–78
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 
-9
+11
+
+143.4
+Erlassdatum
+24.03.2015
+24.03.2015
+24.03.2015
+
+Vollzugsbeginn
+01.08.2015
+01.08.2015
+01.08.2015
+
+Bestimmung
+Art. 16, Abs. 2
+Art. 17
+Art. 18
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 18, Abs. 1
+Art. 18, Abs. 1, b)
+Art. 18, Abs. 1, b), 1.
+Art. 18, Abs. 1, b), 2.
+Art. 18, Abs. 2
+Art. 18, Abs. 3
+Art. 18a
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 18a, Abs. 1
+Art. 18a, Abs. 1, a)
+Art. 18a, Abs. 1, b)
+Art. 19
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 19, Abs. 1
+Art. 21, Abs. 1
+Art. 21, Abs. 2
+Art. 21, Abs. 3
+Art. 22
+Art. 23
+Art. 24
+Anhang 1
+
+12
+
+Änderungstyp
+eingefügt
+aufgehoben
+Artikeltitel
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+Artikeltitel
+geändert
+geändert
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+Inhalt geändert
+
+nGS-Fundstelle
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
+2015-046
 
 143.4
 Anhang 1
 Lohn nach Art. 6 der Ergänzenden Verordnung über das Arbeitsverhältnis der Mittelschul-Lehrpersonen vom 15. Juni 20042
-Kursiv hervorgehobene Stufen kennzeichnen einen Klassenwechsel, dem das Verfahren
-zur Standortbestimmung und beruflichen Weiterentwicklung der Lehrkräfte an Mittelschulen vorangeht.
 Laufbahn 145: Klassen A 22–A 29
 –	Lehrpersonen mit Hochschulabschluss, in wissenschaftlichen Fächern unterrichtend;
 – Turnlehrpersonen II mit Hochschulabschluss;
@@ -757,7 +1308,7 @@ Stufe
 28 / 8
 29 / 8
 
-1	Geändert durch Personalverordnung vom 13. Dezember 2011, nGS 47–32 (sGS 143.11).
+1	Geändert durch III. Nachtrag vom 24. März 2015, nGS 2015-046.
 2
 sGS 143.4.
 
