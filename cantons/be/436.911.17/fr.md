@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "436.911.17"
-title: "Reglement über die Gebühren für die Dienstleistungen für Dritte sowie die Kanzlei- und Bearbeitungsgebühren der deutschsprachigen Pädagogischen Hochschule"
+title: "Reglement über die Gebühren für Dienstleistungen für Dritte"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/133698/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/133700/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23852"
 format: "pdf"
 ---
