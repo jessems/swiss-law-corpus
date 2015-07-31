@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2014-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/1962/show_as_json"
+version: "2015-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/2095/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die integrative Schulung von Kindern und Jugendlichen mit Be
 
 (V Sonderschulung)
 
-Vom 08.11.2006 (Stand 01.08.2014)
+Vom 08.11.2006 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -328,7 +328,7 @@ beschliesst:
 
 <sup>1</sup> Den Gemeinden beziehungsweise den Sprachheilverbänden der Gemeinden steht für den Sprachheilunterricht ein Pensenpool zur Verfügung. \*
 
-<sup>2</sup> Auf jeweils 100 Kinder, die den Regelkindergarten, die Primarschule oder ein entsprechendes Angebot einer Privatschule in der Gemeinde besuchen, werden der Gemeinde oder dem Sprachheilverband pro Schuljahr 6,35 Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. \*
+<sup>2</sup> Auf jeweils 100 Kinder, die den Regelkindergarten, die Primarschule oder ein entsprechendes Angebot einer Privatschule in der Gemeinde besuchen, werden der Gemeinde oder dem Sprachheilverband pro Schuljahr 6,02 Wochenlektionen zugesprochen. Basis für die Berechnung bilden die Schülerzahlen des Vorjahrs. \*
 
 <sup>2<sup>bis</sup></sup> Sprachheilunterricht gemäss § 6 geht nicht zu Lasten des Pensenpools. \*
 
@@ -497,6 +497,7 @@ Dr. Grünenfelder
 | 27.06.2012 | 01.08.2013 | § 41 | aufgehoben | 2012/7-16 |
 | 27.06.2012 | 01.08.2013 | § 42 | aufgehoben | 2012/7-16 |
 | 27.06.2012 | 01.08.2013 | § 43 | aufgehoben | 2012/7-16 |
+| 21.01.2015 | 01.08.2015 | § 33 Abs. 2 | geändert | 2015/2-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -572,6 +573,7 @@ Dr. Grünenfelder
 | § 33 Abs. 2 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 33 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 33 Abs. 2 | 27.06.2012 | 01.08.2014 | geändert | 2012/7-16 |
+| § 33 Abs. 2 | 21.01.2015 | 01.08.2015 | geändert | 2015/2-03 |
 | § 33 Abs. 2<sup>bis</sup> | 27.04.2011 | 01.08.2012 | eingefügt | 2011/3-22 |
 | § 36 Abs. 1<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 36 Abs. 1<sup>bis</sup> | 27.06.2012 | 01.01.2013 | geändert | 2012/7-16 |
