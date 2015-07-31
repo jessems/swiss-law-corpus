@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2014-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2008/show_as_json"
+version: "2015-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/2079/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.08.2014)
+Vom 17.03.1981 (Stand 01.08.2015)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -143,6 +143,12 @@ beschliesst:
 <sup>2</sup> Für den Stufen- und Typenwechsel gilt ein Empfehlungsverfahren. Bei fehlender Übereinstimmung zwischen der Schulpflege und den Eltern der betroffenen Schülerin oder des betroffenen Schülers können Stufen- und Typenwechsel von einer Prüfung abhängig gemacht werden.
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten zu allen schulischen Laufbahnentscheiden.
+
+###### § 13b \* Abschlusszertifikat
+
+<sup>1</sup> Die Leistungen der Schülerinnen und Schüler in den letzten beiden Schuljahren der Oberstufe können neben dem Notenzeugnis in einem interkantonal vergleichenden, nicht selektionswirksamen Abschlusszertifikat erfasst werden.
+
+<sup>2</sup> Der Regierungsrat regelt die Einführung des Abschlusszertifikats und die darin zu zertifizierenden Leistungen durch Verordnung.
 
 ###### § 14 Schülerzahl der Abteilungen
 
@@ -1146,6 +1152,7 @@ Bd. 10 S. 529
 | 06.12.2011 | 01.01.2013 | § 38d Abs. 2 | geändert | 2012/6-03 |
 | 08.05.2012 | 01.01.2014 | § 74 Abs. 1 | geändert | 2013/7-01 |
 | 20.11.2013 | 01.08.2014 | § 15a | eingefügt | 2014/3-06 |
+| 02.07.2014 | 01.08.2015 | § 13b | eingefügt | 2015/2-02 |
 | 02.07.2014 | 01.08.2014 | § 57a Abs. 1 | geändert | 2014/4-12 |
 
 # Änderungstabelle - Nach Paragraph
@@ -1191,6 +1198,7 @@ Bd. 10 S. 529
 | § 13 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 13 Abs. 3 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 13a | 04.12.2007 | 01.08.2010 | eingefügt | 2010 S. 39 |
+| § 13b | 02.07.2014 | 01.08.2015 | eingefügt | 2015/2-02 |
 | § 14 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 14 Abs. 1 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
 | § 14 Abs. 2 | 08.11.2011 | 01.08.2014 | geändert | 2012/7-04 |
