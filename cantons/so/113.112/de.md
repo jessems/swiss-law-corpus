@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/80569/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/80571/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16302"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 113.112
 Verordnung über die politischen Rechte
 (VpR)
-Vom 28. Oktober 1996 (Stand 1. Januar 2013)
+Vom 28. Oktober 1996 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 79 Absatz 2 der Kantonsverfassung vom 8. Juni 1986 1).
@@ -54,8 +54,7 @@ den Aufenthalt in einer Arbeits- oder Erziehungsanstalt;
 c)
 den Aufenthalt in einem Alters- oder Pflegeheim.
 2
-Einen politischen Wohnsitz, der nicht dem zivilrechtlichen entspricht,
-können insbesondere haben:
+Einen politischen Wohnsitz, der nicht dem zivilrechtlichen entspricht, können insbesondere haben:
 a)*
 Personen, die unter umfassender Beistandschaft stehen;
 b)
@@ -122,7 +121,8 @@ rechtskräftig eine umfassende Beistandschaft errichtet oder aufgehoben
 haben. *
 6
 Der Stimmregisterführer oder die -führerin hat eine Person, die vom
-Stimmrecht ausgeschlossen ist und aus der Gemeinde wegzieht, der zuständigen ausserkantonalen Behörde oder Amtsstelle zu melden.
+Stimmrecht ausgeschlossen ist und aus der Gemeinde wegzieht, der
+zuständigen ausserkantonalen Behörde oder Amtsstelle zu melden.
 
 2
 
@@ -140,7 +140,12 @@ G § 10
 1
 Niemand darf in zwei gleichartigen Gemeinden zugleich im Stimmregister eingetragen sein.
 2
-Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung nötigenfalls bei den Behörden der Heimatgemeinden, bei weiteren Wohngemeinden oder Behörden (Gerichte, Erwachsenenschutzbehörden usw.) abzuklären.*
+Der Stimmregisterführer oder die Stimmregisterführerin hat die Stimmberechtigung nötigenfalls bei den Behörden der Heimatgemeinden, bei weiteren
+Wohngemeinden
+oder
+Behörden
+(Gerichte,
+Erwachsenenschutzbehörden usw.) abzuklären.*
 § 10
 
 Rechtliches Gehör
@@ -199,7 +204,7 @@ Anforderungen
 G § 24
 1
 Das Wahllokal und der Arbeitsraum der Gemeindezentralwahlbüros soll
-sich in einem öffentlichen Gebäude (z. B. Schul- oder Gemeindehaus) befinden.
+sich in einem öffentlichen Gebäude (z. B. Schul- oder Gemeindehaus) be finden.
 § 15
 
 Gleichzeitige Benützung desselben Wahllokals durch verschiedene Wahlbüros G § 24
@@ -283,8 +288,8 @@ bei den Nationalratswahlen: von der Staatskanzlei im Amtsblatt;
 b)
 bei den Kantonsratswahlen: von der Staatskanzlei im Amtsblatt;
 c)
-bei kantonalen Majorzwahlen im ersten und zweiten Wahlgang:
-von der Staatskanzlei im Amtsblatt;
+bei kantonalen Majorzwahlen im ersten und zweiten Wahlgang: von
+der Staatskanzlei im Amtsblatt;
 d)
 bei kommunalen Wahlen: von der Gemeindeverwaltung im Publikationsorgan der Gemeinde oder mit öffentlichem Anschlag.
 § 22
@@ -305,7 +310,7 @@ Gruppierung einen Wahlvorschlag als Stammliste. Dieser werden die Zusatzstimmen 
 § 23*
 
 Wahlzettel
-G § 54 ff.
+G § 56*
 1
 Der Wahlzettel enthält die Bezeichnung der Wahl und so viele leere Linien als Stellen zu besetzen sind.
 2
@@ -355,7 +360,8 @@ Verantwortung für die rechtzeitige Zustellung
 G § 66
 1
 Der Gemeindepräsident oder die -präsidentin ist verantwortlich dafür,
-dass das amtliche Wahl- und Stimmaterial und das der Gemeinde fristgemäss zum Versand übermittelte Wahlpropagandamaterial rechtzeitig zugestellt wird.
+dass das amtliche Wahl- und Stimmaterial und das der Gemeinde fristgemäss zum Versand übermittelte Wahlpropagandamaterial rechtzeitig
+zugestellt wird.
 
 12. Stille Wahlen
 § 29
@@ -424,7 +430,7 @@ Abstimmungszeit
 1
 Der Urnengang darf nicht vor dem festgesetzten Zeitpunkt beginnen.
 2
-Die Wahllokale sind pünktlich zur festgesetzten Zeit zu schliessen; die anwesenden Stimmberechtigten können ihr Stimmrecht noch ausüben.
+Die Wahllokale sind pünktlich zur festgesetzten Zeit zu schliessen; die an wesenden Stimmberechtigten können ihr Stimmrecht noch ausüben.
 § 35
 
 2. Vorzeitige Wahl- und Stimmabgabe
@@ -452,7 +458,7 @@ G § 89
 Die Urnen sind vor versammeltem Wahlbüro zu versiegeln oder zu plombieren und wieder zu öffnen. Das Petschaft oder die Plombierzange, der
 Schlüssel des Lokals und der Kastenschlüssel sind von mindestens zwei, verschiedenen Parteien angehörenden Wahlbüromitgliedern, aufzubewahren.
 2
-Bevor die versiegelte oder plombierte Urne geöffnet wird, hat das Wahlbüro zu prüfen, ob die Versiegelung oder Plombierung unversehrt ist.
+Bevor die versiegelte oder plombierte Urne geöffnet wird, hat das Wahl büro zu prüfen, ob die Versiegelung oder Plombierung unversehrt ist.
 § 39
 
 Stimmabgabe
@@ -485,15 +491,32 @@ d)
 missbräuchlich erfolgt ist.
 3
 Im Weiteren gelten die Bestimmungen der Gesetzgebung über die politischen Rechte.
+§ 39ter* Schliessung elektronische Urne
+G § 91bis
+1
+Die elektronische Urne schliesst am Samstag vor dem Urnengang 12.00
+Uhr Schweizer Zeit. Dies entspricht während der Sommerzeit der mitteleuropäischen Zeit (MEZ) plus einer Stunde.
 
 15. Die Feststellung der Ergebnisse durch die
 Gemeindewahlbüros
 § 40
 
-Auszählen in einem vom Wahllokal getrennten Raum
-G § 92
+Grundsätze
+G § 92*
+
 1
-Die an den Vortagen abgegebenen Wahl- und Stimmzettel sind von mindestens zwei Wahlbüromitgliedern auszuzählen, die unterschiedlichen Parteien angehören.
+
+…*
+Für Bundesurnengänge dürfen am Vortag einzig Vorbereitungshandlungen (Sortierung, Kontrolle der Stimmrechtsausweise und Trennung von
+den Stimmzetteln) vorgenommen werden.*
+2
+Wird bei kantonalen, regionalen oder kommunalen Urnengängen mit der
+Ermittlung der Ergebnisse der brieflich abgegebenen Wahl- und Stimmzettel bereits am Vortag des Urnengangs ab 18.00 Uhr begonnen, hat das
+Wahlbüro alle für die Geheimhaltung der Ergebnisse notwendigen Vorkehren zu treffen.*
+3
+Die an den Vortagen abgegebenen Wahl- und Stimmzettel sind von mindestens zwei Wahlbüromitgliedern auszuzählen, die unterschiedlichen Parteien angehören.*
+1bis
+
 § 41
 
 Überprüfung der ungültigen Wahl- und Stimmzettel
@@ -501,6 +524,10 @@ G § 94
 1
 Das Wahlbüro entscheidet, unter Vorbehalt des Beschwerderechts, über
 die Ungültigkeit der Wahl- und Stimmzettel.
+
+9
+
+113.112
 § 42
 
 Mehr Namen als Mandate
@@ -520,14 +547,9 @@ vom Oberamt und für kommunale Urnengänge von der Gemeinde vorbereitet.
 2
 Die Wahl- und Abstimmungsprotokolle sind von sämtlichen Mitgliedern
 des Wahlbüros, jene der Bezirke und Amteien vom Vorsteher des Oberamtes im Namen des regionalen Wahlbüros zu unterzeichnen.
-
-9
-
-113.112
+3
 Entscheide des Wahlbüros über die Gültigkeit von Wahl- und Stimmzetteln, über die Stimmabgabe bei fehlendem Stimmregistereintrag und bei
 Zuzug sind in den Wahl- und Abstimmungsprotokollen zu vermerken.
-3
-
 § 44
 
 2. Inhalt
@@ -570,6 +592,10 @@ Ist das Protokoll erstellt, hat das versammelte Wahlbüro die gültigen, ungült
 gesondert zu verpacken und zu versiegeln. Die Pakete sind mit der Wahl
 oder Abstimmung, dem Datum und dem Inhalt zu bezeichnen.*
 
+10
+
+113.112
+
 16. Die Meldung der Ergebnisse
 eidgenössischer und kantonaler Wahlen und
 Abstimmungen
@@ -584,12 +610,7 @@ die festgestellten Gemeindeergebnisse sofort den Oberämtern zu melden.
 Die Oberämter stellen darauf die Bezirksresultate fest und melden diese
 sofort der Staatskanzlei.
 
-10
-
 17. Die Auswertung der Ergebnisse
-
-113.112
-
 § 48
 
 Losziehung
@@ -624,6 +645,9 @@ einer Vorlage sind im Amtsblatt zu publizieren; die Abstimmungsergebnisse auf ko
 sind im Publikationsorgan der Gemeinde oder durch öffentlichen Anschlag
 zu publizieren.
 
+11
+
+113.112
 19. Die Aufbewahrung der Wahl- und
 Stimmzettelpakete
 § 51
@@ -636,9 +660,6 @@ verwahren, welcher die Wahl- und Stimmzettelpakete nicht zugänglich
 sind. Diese Person soll nicht derselben Partei angehören wie jene, welche
 Zugang zu den Wahl- und Stimmzettelpaketen hat.
 
-11
-
-113.112
 20. Stimmrechtsbescheinigung
 § 52
 
@@ -679,6 +700,7 @@ Beschluss
 03.09.2012
 03.09.2012
 03.09.2012
+24.03.2015
 
 Inkrafttreten
 01.08.2004
@@ -690,6 +712,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2015
 
 Element
 § 23
@@ -701,6 +724,31 @@ Titel 14bis
 § 4 Abs. 2, a)
 § 7 Abs. 5
 § 9 Abs. 2
+§ 23
+
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+
+§ 39ter
+§ 40
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+§ 40 Abs. 1
+§ 40 Abs. 1bis
+§ 40 Abs. 2
+§ 40 Abs. 3
 
 Änderung
 totalrevidiert
@@ -712,11 +760,27 @@ eingefügt
 geändert
 geändert
 geändert
+Sachüberschrift
+geändert
+eingefügt
+Sachüberschrift
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
 GS 2012, 55
 GS 2012, 55
 GS 2012, 55
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
 
 13
 
@@ -728,12 +792,7 @@ Element
 § 7 Abs. 5
 § 9 Abs. 2
 § 23
-§ 26
-Titel 14bis
-§ 39bis
-§ 46 Abs. 1
-
-14
+§ 23
 
 Beschluss
 03.09.2012
@@ -741,10 +800,7 @@ Beschluss
 03.09.2012
 03.09.2012
 06.04.2004
-06.04.2004
-02.03.2010
-02.03.2010
-06.04.2004
+24.03.2015
 
 Inkrafttreten
 01.01.2013
@@ -752,10 +808,45 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.08.2004
+01.08.2015
+
+§ 26
+Titel 14bis
+§ 39bis
+§ 39ter
+§ 40
+
+06.04.2004
+02.03.2010
+02.03.2010
+24.03.2015
+24.03.2015
+
 01.08.2004
 01.07.2010
 01.07.2010
+01.08.2015
+01.08.2015
+
+§ 40 Abs. 1
+§ 40 Abs. 1bis
+§ 40 Abs. 2
+§ 40 Abs. 3
+§ 46 Abs. 1
+
+24.03.2015
+24.03.2015
+24.03.2015
+24.03.2015
+06.04.2004
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2004
+
+14
 
 Änderung
 geändert
@@ -763,7 +854,16 @@ totalrevidiert
 geändert
 geändert
 totalrevidiert
+Sachüberschrift
+geändert
 totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 geändert
@@ -772,4 +872,11 @@ GS Fundstelle
 GS 2012, 55
 GS 2012, 55
 GS 2012, 55
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
+GS 2015, 10
 -
