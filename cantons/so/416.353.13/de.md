@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.353.13"
 title: "Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.353.13/versions/3554/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.353.13/versions/4381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16407"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Absenzen- und Disziplinarordnung der kantonalen Berufsfachschulen
 
-Vom 22.06.2009 (Stand 01.08.2010)
+Vom 22.06.2009 (Stand 01.08.2015)
 
 Das Departement für Bildung und Kultur
 
@@ -153,7 +153,7 @@ verfügt:
 
 <sup>1</sup> Das Rektorat verwarnt Lernende, die dem Unterricht erstmals unentschuldigt fernbleiben, schriftlich.
 
-<sup>2</sup> Es auferlegt Lernenden, die innerhalb eines Jahres nach einer Verwarnung dem Unterricht wiederum unentschuldigt fernbleiben, eine Busse von 20 Franken pro versäumte Lektion. Diese ist innert Monatsfrist zu bezahlen; wird die Zahlungsfrist nicht eingehalten, wird eine Mahngebühr von 30 Franken erhoben.
+<sup>2</sup> Es auferlegt Lernenden, die innerhalb eines Jahres nach einer Verwarnung dem Unterricht wiederum unentschuldigt fernbleiben, eine Busse von 20 Franken pro versäumte Lektion. Diese ist innert Monatsfrist zu bezahlen.\*
 
 <sup>3</sup> Das Rektorat teilt dem Amt unverzüglich mit, wenn eine lernende Person unentschuldigt 20 oder mehr Lektionen pro Schuljahr versäumt hat.
 
@@ -230,6 +230,7 @@ GS 104, 103
 | 25.05.2010 | 01.08.2010 | § 2 | totalrevidiert | - |
 | 25.05.2010 | 01.08.2010 | § 10<sup>bis</sup> | eingefügt | - |
 | 25.05.2010 | 01.08.2010 | § 21 Abs. 1, b), 5. | eingefügt | - |
+| 30.03.2015 | 01.08.2015 | § 18 Abs. 2 | geändert | GS 2015, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -238,6 +239,7 @@ GS 104, 103
 | Erlass | 22.06.2009 | 01.08.2009 | Erstfassung | GS 104, 103 |
 | § 2 | 25.05.2010 | 01.08.2010 | totalrevidiert | - |
 | § 10<sup>bis</sup> | 25.05.2010 | 01.08.2010 | eingefügt | - |
+| § 18 Abs. 2 | 30.03.2015 | 01.08.2015 | geändert | GS 2015, 13 |
 | § 21 Abs. 1, b), 5. | 25.05.2010 | 01.08.2010 | eingefügt | - |
 
 [^1]: BGS 416.111.
