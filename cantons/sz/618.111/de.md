@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "618.111"
 title: "Weisungen zur Führung von privaten Volksschulen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85805/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/85807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17446"
 format: "pdf-layout"
 ---
@@ -91,9 +91,9 @@ Privatschulen melden Ein- und Austritte innert Monatsfrist der Schulbehörde der
 
 ###### § 5[^13] Aufsicht
 
-<sup>1</sup> Privatschulen unterstehen dem kantonalen Schulcontrolling. Zu diesem Zweck werden sie von der Schulaufsicht beaufsichtigt und von der Schulevaluation evaluiert.
+<sup>1</sup> Privatschulen unterstehen dem kantonalen Schulcontrolling.
 
-<sup>2</sup> Der Privatunterricht wird von der Schulaufsicht in geeigneter Form beaufsichtigt.
+<sup>2</sup> Der Privatunterricht wird von der Abteilung Schulcontrolling in geeigneter Form beaufsichtigt.
 
 <sup>3</sup> Auf Ende jedes Schuljahres haben die Privatschulen dem Amt für Volksschulen und Sport einen Jahresbericht analog demjenigen der öffentlichen Schule zuzustellen.
 
@@ -103,7 +103,7 @@ Privatschulen melden Ein- und Austritte innert Monatsfrist der Schulbehörde der
 
 ###### § 6[^14] Weitere Leistungen
 
-<sup>1</sup> Im Kanton Schwyz schulpflichtige Schülerinnen und Schüler, die privat unterrichtet werden oder die eine private Volksschule besuchen, haben Anspruch auf die Leistungen folgender kantonaler Spezialdienste: Schulgesundheitsdienst, Abteilung Logopädie und Abteilung Schulpsychologie. Die Leistungen erfolgen ausschliesslich in deutscher Sprache.
+<sup>1</sup> Im Kanton Schwyz schulpflichtige Schülerinnen und Schüler, die privat unterrichtet werden oder die eine private Volksschule besuchen, haben Anspruch aufdie Leistungen folgender kantonaler Spezialdienste: Schulgesundheitsdienst, Abteilung Logopädie und Abteilung Schulpsychologie. Die Leistungen erfolgen ausschliesslich in deutscher Sprache.
 
 <sup>2</sup> Lehrpersonen, die Privatunterricht erteilen oder die an einer Privatschule unterrichten, sind berechtigt, an der Weiterbildung für Lehrpersonen der öffentlichen Schulen teilzunehmen.
 
@@ -123,7 +123,7 @@ II. Übergangsbestimmung zur Änderung vom 16. September 2010[^16]
 
 <sup>2</sup> Bereits bewilligte Privatschulen haben bis 1. August 2012 die geänderten Weisungen zu erfüllen und innerhalb von vier Jahren seit der letzten Bewilligung ein Gesuch zur Weiterführung des Schulangebots beim Amt für Volksschulen und Sport einzureichen.
 
-[^1]: GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d,. vom 16. September 2010 (GS 22-119) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+[^1]: GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d,. vom 16. September 2010 (GS 22-119), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98) und vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42f).
 [^2]: SRSZ 611.210.
 [^3]: Fassung vom 12. Dezember 2013.
 [^4]: Fassung vom 16. September 2010.
@@ -135,7 +135,7 @@ II. Übergangsbestimmung zur Änderung vom 16. September 2010[^16]
 [^10]: Neu eingefügt am 16. September 2010.
 [^11]: Neu eingefügt am 16. September 2010.
 [^12]: Neu eingefügt am 16. September 2010.
-[^13]: Abs. 1 und 2 in der Fassung vom 2. Juli 2008. Abs. 3 und 4 neu eingefügt am 16. September 2010; bisheriger Abs. 3 wird zu Abs. 5.
+[^13]: Abs. 3 und 4 neu eingefügt am 16. September 2010, bisheriger Abs. 3 wird zu Abs. 5; Abs. 1 und 2 in der Fassung vom 24. April 2015.
 [^14]: Abs. 1 in der Fassung vom 16. September 2010 und Abs. 3 in der Fassung vom 2. Juli 2008.
-[^15]: 1. August 2006 (Abl 2006 1117); Änderungen: vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 16. September 2010 am 1. August 2010 (Abl 2010 2213) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
+[^15]: 1. August 2006 (Abl 2006 1117); Änderungen: vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 16. September 2010 am 1. August 2010 (Abl 2010 2213), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) und vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) in Kraft getreten.
 [^16]: Neu eingefügt am 16. September 2010.
