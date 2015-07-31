@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.121"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/5573/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/5576/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1470"
 format: "pdf"
 ---
@@ -13,19 +13,19 @@ format: "pdf"
 
 Verordnung
 über die Mittelschulen (Mittelschulverordnung)
-Vom 19. Mai 2010 (Stand 1. August 2014)
+Vom 19. Mai 2010 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
 vom 6. März 2007 1), die §§ 3, 4 Abs. 4, 7, 10 Abs. 2, 11, 20 Abs. 2, 24 Abs. 2, 26
-Abs. 2, 30 Abs. 2, 43 Abs. 2, 44 Abs. 2, 45 Abs. 3 und 4, 46 Abs. 4, 47 Abs. 4 und 50
-des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2) sowie Art. 12 Abs. 2 der Verordnung über die Berufsmaturität (Berufsmaturitätsverord nung) vom 30. November 1998 3),
+Abs. 2, 30 Abs. 2, 43 Abs. 2, 44 Abs. 2, 45 Abs. 3 und 4, 46 Abs. 4, 47 Abs. 4 und
+50 des Dekrets über die Mittelschulen (Mittelschuldekret) vom 20. Oktober 2009 2)
+sowie Art. 12 Abs. 2 der Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung) vom 30. November 1998 3),
 beschliesst:
 
 1. Allgemeines
 § 1
 Geltungsbereich, Schultypen
-1
 Die vorliegende Verordnung gilt für folgende Mittelschulen:
 a)
 Alte Kantonsschule Aarau,
@@ -45,7 +45,9 @@ a)
 das Gymnasium an sämtlichen Kantonsschulen,
 b)
 die Handels- und die Informatikmittelschule an der Alten Kantonsschule Aarau und der Kantonsschule Baden,
-c) * die Fachmittelschule an der Neuen Kantonsschule Aarau und an den Kantonsschulen Wettingen und Wohlen.
+
+1
+
 1)
 2)
 3)
@@ -60,29 +62,26 @@ AGS 2010 S. 96
 1
 
 423.121
+c) * die Fachmittelschule mit den Berufsfeldern Erziehung und Gestaltung, Gesundheit, Soziale Arbeit und Kommunikation sowie mit den Fachmaturitätslehrgängen Pädagogik, Gesundheit, Soziale Arbeit, Kommunikation und Gestaltung an der Neuen Kantonsschule Aarau und an der Kantonsschule Wettingen. An der Fachmittelschule Wohlen werden die vorerwähnten Berufsfelder und Fachmaturitätslehrgänge mit Ausnahme des Berufsfelds und des
+Fachmaturitätslehrgangs Kommunikation geführt.
 § 2
 Anhänge und Ressourcenzuteilung
-1
-In den Anhängen festgelegt sind
-a)
-die Fächer der Maturitäts-, Berufsmaturitäts-, Fachmittelschullehrgänge und
-diejenigen des Fachmaturitätslehrgangs Pädagogik sowie die Anzahl Wochenlektionen pro Fach,
-b)
-der betriebliche Praxisaufenthalt (Langzeitpraktikum) für die Erlangung der
-Berufsmaturität an der Handels- und Informatikmittelschule,
-c)
-die Gliederung der Fachmaturitätslehrgänge Gesundheit, Soziale Arbeit und
-Kommunikation sowie der Inhalt der einzelnen Teile des jeweiligen Lehrgangs.
+Die Anhänge regeln die Stundentafeln sowie die dazugehörigen Bestimmungen
+zum betrieblichen Praxisaufenthalt (Langzeitpraktikum) und die Lehrpläne. *
+a) * …
+b) * …
+c) * …
 2
-Das Departement Bildung, Kultur und Sport teilt den Schulen die verfügbaren Ressourcen gestützt auf die Stundentafeln im Rahmen des Globalbudgets zu.
+Das Departement Bildung, Kultur und Sport teilt den Schulen die verfügbaren
+Ressourcen gestützt auf die Stundentafeln im Rahmen des Globalbudgets zu.
 3
 Die Kantonsschulen können im Rahmen der bewilligten Kredite zweisprachige
 Maturitätslehrgänge mit International Baccalaureate (IB) Diploma Programme anbieten. *
+1
 
 2. Schülerinnen und Schüler der Mittelschulen
 § 3
 Schülerinnen und Schüler
-1
 Schülerinnen und Schüler der Mittelschulen sind Personen, die entweder eine der
 ordentlichen Ausbildungen an den Mittelschulen absolvieren oder den Unterricht als
 Hospitantinnen und Hospitanten besuchen.
@@ -90,6 +89,8 @@ Hospitantinnen und Hospitanten besuchen.
 Hospitantinnen und Hospitanten besuchen den Unterricht gemäss den vereinbarten
 Bedingungen für eine im Voraus festgelegte Zeitspanne. Über die Aufnahme von
 Hospitantinnen und Hospitanten entscheidet die Schulleitung.
+1
+
 § 4
 Unterrichtsbesuch
 1
@@ -99,20 +100,21 @@ Die Schulleitung kann die Teilnahme an Veranstaltungen im Zusammenhang mit
 dem Unterricht für obligatorisch erklären.
 § 5
 Dispensation vom Unterricht
-1
 Die Schulleitung entscheidet über Gesuche betreffend Dispensation vom Besuch
 einzelner Fächer.
 2
 Soll eine Dispensation aus gesundheitlichen Gründen erfolgen, kann die Schulärztin beziehungsweise der Schularzt beigezogen werden.
+1
 
 2
 
 423.121
 § 6
 Absenzen und Urlaub
-1
 Das Absenzen- und Urlaubswesen ist in der von der Schulleitung zu erlassenden
 Schulordnung geregelt.
+1
+
 § 7
 Schulfreie Tage
 1
@@ -122,15 +124,17 @@ Volksschule vom 29. April 1985 1) anwendbar.
 Die Schulleitung entscheidet über allfällige zusätzliche schulfreie Tage.
 § 8
 Einhaltung der Schulordnung
-1
 Die Schülerinnen und Schüler haben die Schulordnung zu befolgen.
 2
 Soweit nicht disziplinarische Massnahmen gemäss § 48 des Mittelschuldekrets zu
-treffen sind, können bei Verstössen gegen die Schulordnung im Rahmen der geltenden gesetzlichen Bestimmungen pädagogisch sinnvolle Anordnungen getroffen werden:
+treffen sind, können bei Verstössen gegen die Schulordnung im Rahmen der geltenden gesetzlichen Bestimmungen pädagogisch sinnvolle Anordnungen getroffen
+werden:
 a)
 während des Unterrichts durch die betreffenden Lehrpersonen,
 b)
 im Übrigen durch die Abteilungslehrperson.
+1
+
 § 9
 Freiwilliger Austritt
 1
@@ -151,7 +155,7 @@ Bei schulischen Problemen können sich die Schülerinnen und Schüler jederzeit 
 die zuständigen Fach- und Abteilungslehrpersonen sowie an die Mitglieder der
 Schulleitung wenden.
 2
-Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskon ferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
+Die einzelnen Abteilungen haben das Recht, die Einberufung einer Abteilungskonferenz zu beantragen und vor dieser ihr Anliegen zu vertreten.
 
 1)
 
@@ -172,18 +176,16 @@ bei Schülerinnen und Schülern in der Regel bei 18 Jahren.
 § 13
 Definitive Aufnahme in die 1. Klasse
 1
-In die 1. Klasse des Gymnasiums, der Handelsmittelschule, der Informatikmittelschule und der Fachmittelschule wird definitiv aufgenommen, wer an der
-Bezirksschulabschlussprüfung die Übertrittsberechtigung erlangt hat.
+In die 1. Klasse des Gymnasiums, der Handelsmittelschule, der Informatikmittelschule und der Fachmittelschule wird definitiv aufgenommen, wer an der Bezirksschulabschlussprüfung die Übertrittsberechtigung erlangt hat.
 2
 Nach den Bestimmungen über die Abschlussprüfung an den aargauischen Bezirksschulen richtet sich auch das Anmeldeverfahren und der Anmeldetermin.
 § 14
 Provisorische Aufnahme in die 1. Klasse
 1
-In die 1. Klasse des Gymnasiums, der Handelsmittelschule, der Informatikmittelschule und der Fachmittelschule wird provisorisch aufgenommen, wer im
-Zwischenbericht für das 1. Semester der Abschlussklasse der Bezirksschule in denjenigen Fächern, die bei der Abschlussprüfung den Erfahrungsteil bilden, einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7
-beziehungsweise 4,4 erzielt hat und diesen Notendurchschnitt an der Bezirksschulabschlussprüfung nicht erreicht. *
+In die 1. Klasse des Gymnasiums, der Handelsmittelschule, der Informatikmittelschule und der Fachmittelschule wird provisorisch aufgenommen, wer im Zwischenbericht für das 1. Semester der Abschlussklasse der Bezirksschule in denjenigen Fächern, die bei der Abschlussprüfung den Erfahrungsteil bilden, einen arithmetisch auf eine Dezimalstelle gerundeten Notendurchschnitt von mindestens 4,7 beziehungsweise 4,4 erzielt hat und diesen Notendurchschnitt an der Bezirksschulabschlussprüfung nicht erreicht. *
 2
-Die Noten in den Fächern Musik und Bildnerisches Gestalten werden dabei zu ei ner Note zusammen gefasst.
+Die Noten in den Fächern Musik und Bildnerisches Gestalten werden dabei zu
+einer Note zusammen gefasst.
 3
 Die in Absatz 1 aufgeführten Notendurchschnitte berechtigen zum einmaligen
 Übertritt an eine entsprechende Schule auf Beginn eines der beiden auf die Bezirksschulabschlussprüfung folgenden Schuljahre. Schülerinnen und Schüler, die im Laufe des Schuljahrs aus dem Gymnasium austreten, sind berechtigt, in die Handelsmittelschule, Informatikmittelschule, Fachmittelschule oder Berufsmittelschule überzutreten.
@@ -198,10 +200,13 @@ Für das Anmeldeverfahren und den Anmeldetermin gilt § 13 Abs. 2.
 § 15
 Aufnahme in die 1. Klasse
 1
-In die 1. Klasse des Gymnasiums wird definitiv aufgenommen, wer die Aufnahme prüfung auf dem Niveau der Abschlussprüfung an den Bezirksschulen und mit der
-entsprechenden Fächerkombination besteht.
+In die 1. Klasse des Gymnasiums wird definitiv aufgenommen, wer die Aufnahmeprüfung auf dem Niveau der Abschlussprüfung an den Bezirksschulen und mit
+der entsprechenden Fächerkombination besteht.
 2
-Die schriftlichen Prüfungen sind an allen Mittelschulen gleich und finden zum gleichen Zeitpunkt statt wie die Bezirksschulabschlussprüfung. Die mündlichen Teilprüfungen werden von den jeweiligen Mittelschulen individuell erarbeitet und organisiert. *
+Die schriftlichen Prüfungen sind an allen Mittelschulen gleich und finden zum
+gleichen Zeitpunkt statt wie die Bezirksschulabschlussprüfung. Die mündlichen
+Teilprüfungen werden von den jeweiligen Mittelschulen individuell erarbeitet und
+organisiert. *
 3
 Der Anmeldetermin für die Aufnahmeprüfung wird vom Departement Bildung,
 Kultur und Sport auf Vorschlag der Rektorenkonferenz jeweils öffentlich ausgeschrieben.
@@ -241,7 +246,8 @@ Wer am Ende der 3. Klasse die erforderlichen Leistungen für den weiteren Besuch
 des IB Diploma Programmes nicht erfüllt, wird einer anderen Abteilung zugeteilt.
 § 17
 
-Aufnahme in den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler
+Aufnahme in den Lehrgang für Spitzensportlerinnen beziehungsweise
+Spitzensportler
 1
 Schülerinnen und Schüler, die in die 1. Klasse des Gymnasiums eintreten, können
 im Rahmen der verfügbaren Plätze den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolvieren, sofern sie die Eignungsabklärung erfolgreich durchlaufen.
@@ -258,7 +264,8 @@ Informatikmittelschule mittels Aufnahmeprüfung
 § 18
 Aufnahme in die 1. Klasse
 1
-In die 1. Klasse der Handels- und Informatikmittelschule wird definitiv aufgenommen, wer die Aufnahmeprüfung gemäss den §§ 5 ff. der Verordnung über die Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November
+In die 1. Klasse der Handels- und Informatikmittelschule wird definitiv aufgenommen, wer die Aufnahmeprüfung gemäss den §§ 5 ff. der Verordnung über die
+Berufsmaturität an Berufsmittelschulen (V Berufsmaturität BMS) vom 7. November
 2007 1) besteht
 2
 Die Schulleitung entscheidet über die Aufnahme und eröffnet den Entscheid.
@@ -283,7 +290,6 @@ SAR 422.251
 423.121
 § 20
 Aufnahmeprüfungen: Zulassung, Durchführung und Anmeldung *
-1
 Zur Aufnahmeprüfung wird zugelassen, wer *
 a) * die Bezirksschulabschlussprüfung absolviert hat oder
 b) * die 4. Klasse der Sekundarschule besucht oder diese bereits abgeschlossen hat
@@ -297,12 +303,15 @@ Die Aufnahmeprüfungen werden an der Neuen Kantonsschule Aarau und an den
 Kantonsschulen Wettingen und Wohlen durchgeführt. Die schriftlichen Prüfungsaufgaben sind an den drei Schulen gleich. *
 4
 Das Departement Bildung, Kultur und Sport schreibt auf Vorschlag der Schulleitungen die Aufnahmeprüfungen aus. Anmeldungen sind an die zuständigen Schulleitungen zu richten. *
+1
+
 § 21
 Prüfungsfächer und Prüfungsdauer
 1
 Die Fächer Deutsch, Mathematik und wahlweise Französisch oder Englisch werden schriftlich, das gewählte Fach Französisch oder Englisch wird zusätzlich mündlich geprüft.
 2
-Die schriftlichen Prüfungen dauern 2 Stunden, die mündlichen Prüfungen 15 Minuten.
+Die schriftlichen Prüfungen dauern 2 Stunden, die mündlichen Prüfungen
+15 Minuten.
 § 22
 Aufnahmeprüfungskommission
 1
@@ -316,15 +325,13 @@ vier Mittelschullehrpersonen,
 d) * je ein Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der
 Kantonsschulen Wettingen und Wohlen mit beratender Stimme.
 2
-Für die Wahl der vier Mittelschullehrpersonen haben die Rektorinnen beziehungsweise Rektoren der in Absatz 1 lit. d genannten Kantonsschulen ein Vorschlagsrecht,
-für jene der Sekundarschullehrpersonen der Vorstand des Vereins Sekundarlehrpersonen Aargau.
+Für die Wahl der vier Mittelschullehrpersonen haben die Rektorinnen beziehungsweise Rektoren der in Absatz 1 lit. d genannten Kantonsschulen ein Vorschlagsrecht, für jene der Sekundarschullehrpersonen der Vorstand des Vereins Sekundarlehrpersonen Aargau.
 
 7
 
 423.121
 § 23
 Aufgaben und Befugnisse der Aufnahmeprüfungskommission
-1
 Die Aufnahmeprüfungskommission ist für die Gestaltung und Durchführung der
 Aufnahmeprüfung zuständig. Sie hat insbesondere folgende Aufgaben und Befugnisse:
 a)
@@ -346,21 +353,27 @@ sie validiert die Prüfungsergebnisse an einer gemeinsamen Sitzung mit den
 Examinatorinnen beziehungsweise Examinatoren und den Expertinnen beziehungsweise Experten. Sie beschliesst über Aufnahme oder Abweisung,
 g)
 sie erstattet dem Departement Bildung, Kultur und Sport zuhanden des Erziehungsrats Bericht über die Ergebnisse der Aufnahmeprüfung.
+1
+
 § 24
 Bewertung der Prüfungsarbeiten
-1
-Die schriftlichen und mündlichen Prüfungen werden von den Examinatorinnen beziehungsweise Examinatoren und den Expertinnen beziehungsweise Experten mit
+Die schriftlichen und mündlichen Prüfungen werden von den Examinatorinnen
+beziehungsweise Examinatoren und den Expertinnen beziehungsweise Experten mit
 ganzen oder halben Noten bewertet.
 2
-Die Prüfungsnote im Fach Französisch oder Englisch ist das Mittel der schriftli chen und mündlichen Prüfungsnote. Bei einem Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
+Die Prüfungsnote im Fach Französisch oder Englisch ist das Mittel der schriftlichen und mündlichen Prüfungsnote. Bei einem Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
 3
-Können sich Examinatorinnen beziehungsweise Examinatoren und Expertinnen beziehungsweise Experten in der Notengebung nicht einigen, setzt die Aufnahmeprüfungskommission die Noten fest.
+Können sich Examinatorinnen beziehungsweise Examinatoren und Expertinnen
+beziehungsweise Experten in der Notengebung nicht einigen, setzt die Aufnahmeprüfungskommission die Noten fest.
+1
+
 § 25
 Verstösse gegen die Prüfungsordnung
 1
 Bei nachgewiesenen unredlichen Handlungen wird die ganze Aufnahmeprüfung
-von der Aufnahmeprüfungskommission für ungültig erklärt. Die Kandidatinnen beziehungsweise Kandidaten sind vor Beginn der Prüfung von der Schulleitung darauf
-aufmerksam zu machen.
+von der Aufnahmeprüfungskommission für ungültig erklärt. Die Kandidatinnen
+beziehungsweise Kandidaten sind vor Beginn der Prüfung von der Schulleitung
+darauf aufmerksam zu machen.
 2
 Die Prüfung kann am nächsten Prüfungstermin wiederholt werden, sofern es sich
 bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
@@ -371,20 +384,21 @@ bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
 3.5.2. Aufnahme in Fachmaturitätslehrgänge
 § 26
 Aufnahme in den Fachmaturitätslehrgang Pädagogik
-1
 In den Fachmaturitätslehrgang Pädagogik wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Erziehung beziehungsweise Pädagogik und Gestaltung
 oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und
 während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder
 Freifach und mindestens ein Jahr Instrumentalunterricht als Freifach besucht hat.
+1
+
 § 27
 Aufnahme in den Fachmaturitätslehrgang Gesundheit
 1
 In den Fachmaturitätslehrgang Gesundheit wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Gesundheit oder wer den Fachmittelschulausweis in
-einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige
-Arbeit im Bereich Naturwissenschaften mit Praktikum absolviert hat.
+einem anderen Berufsfeld erworben hat und während zwei Jahren Psychologie/Pädagogik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Naturwissenschaften mit Praktikum absolviert hat.
 2
-Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen der Bildungsgangs Pflegefachfrau/Pflegefachmann HF oder Fachfrau/Fachmann Operationstechnik HF an der Höheren Fachschule Gesundheit und Soziales Aarau absolvieren, müssen einen Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerwähnten Bildungsgänge erfolgreich durchlaufen haben, um in den Fachmaturitätslehrgang
-aufgenommen zu werden.
+Schülerinnen und Schüler, die das Praktikum, das Einführungs- und das Vertiefungsmodul des Fachmaturitätslehrgangs im Rahmen der Bildungsgangs Pflegefachfrau/Pflegefachmann HF oder Fachfrau/Fachmann Operationstechnik HF an der
+Höheren Fachschule Gesundheit und Soziales Aarau absolvieren, müssen einen
+Fachmittelschulausweis besitzen und das Zulassungsverfahren zu einem der vorerwähnten Bildungsgänge erfolgreich durchlaufen haben, um in den Fachmaturitätslehrgang aufgenommen zu werden.
 § 28
 Aufnahme in den Fachmaturitätslehrgang Soziale Arbeit
 1
@@ -396,19 +410,20 @@ in den Fachmaturitätslehrgang aufgenommen zu werden.
 § 29
 Aufnahme in den Fachmaturitätslehrgang Kommunikation
 1
-In den Fachmaturitätslehrgang Kommunikation wird aufgenommen, wer den Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren (2. und 3.
-Klasse) Informatik als berufsfeldbezogenes Fach oder Freifach besucht und die selbständige Arbeit im Bereich Medienkunde absolviert hat.
+In den Fachmaturitätslehrgang Kommunikation wird aufgenommen, wer den
+Fachmittelschulausweis im Berufsfeld Kommunikation oder wer den Fachmittelschulausweis in einem anderen Berufsfeld erworben hat und während zwei Jahren
+(2. und 3. Klasse) Informatik als berufsfeldbezogenes Fach oder Freifach besucht
+und die selbständige Arbeit im Bereich Medienkunde absolviert hat.
 9
 
 423.121
 § 29a * Aufnahme in den Fachmaturitätslehrgang Gestaltung
-1
 In den Fachmaturitätslehrgang Gestaltung wird aufgenommen, wer einen Fachmittelschulausweis erworben und das Aufnahmeverfahren in das gestalterische Propädeutikum an der Schule für Gestaltung Aargau erfolgreich durchlaufen hat.
+1
 
 3.6. Aufnahme in alle Schultypen im Lauf des Lehrgangs
 § 30
 Aufnahme von Schülerinnen und Schülern im Lauf des Lehrgangs
-1
 Hospitantinnen und Hospitanten können nach Ablauf ihres Hospitiums als Schülerinnen und Schüler aufgenommen werden und eine der ordentlichen Ausbildungen
 an den Mittelschulen absolvieren. Die Schulleitung entscheidet über die Aufnahme
 und eröffnet den Entscheid.
@@ -416,22 +431,25 @@ und eröffnet den Entscheid.
 Schülerinnen und Schüler, die gestützt auf § 4 Abs. 3 des Mittelschuldekrets eintreten, behalten ihren bisherigen Promotionsstatus bei.
 3
 Über die Aufnahme übriger Bewerberinnen und Bewerber entscheidet die Schulleitung.
+1
 
 4. Lehrpersonen und weitere Mitarbeitende
 § 31
 Amt als Abteilungslehrperson
-1
-Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungs lehrperson ein.
+Die Rektorin beziehungsweise der Rektor setzt für jede Abteilung eine Abteilungslehrperson ein.
 2
 Das Amt als Abteilungslehrperson umfasst insbesondere die Betreuung der Abteilung und der Schülerinnen und Schüler, den Kontakt zu den Eltern und deren Beratung sowie organisatorische und administrative Arbeiten.
+
+1
+
 § 32
 Weitere Mitarbeitende
-1
-Für die Verwaltung und den Betrieb verfügt die Schule über administra tive und
+Für die Verwaltung und den Betrieb verfügt die Schule über administrative und
 technische Mitarbeitende. Sie sind der Rektorin beziehungsweise dem Rektor unterstellt.
 2
 Die Rektorin beziehungsweise der Rektor erlässt Pflichtenhefte für die Aufgaben
 und Pflichten dieser Mitarbeitenden.
+1
 
 10
 
@@ -440,8 +458,8 @@ und Pflichten dieser Mitarbeitenden.
 5.1. Gesamtkonferenz
 § 33
 Organisation
-1
-Die Rektorin beziehungsweise der Rektor führt oder bestimmt den Vorsitz der Gesamtkonferenz.
+Die Rektorin beziehungsweise der Rektor führt oder bestimmt den Vorsitz der
+Gesamtkonferenz.
 2
 Die Rektorin beziehungsweise der Rektor beruft die Gesamtkonferenz ein, wenn es
 die Geschäfte erfordern oder auf Begehren von mindestens einem Viertel der Konferenzmitglieder. Über die Sitzung ist ein Protokoll zu führen. Die Teilnahme ist für
@@ -449,25 +467,29 @@ die Mitglieder obligatorisch.
 3
 Die Delegation der Schülerorganisation wird zu allen Geschäften eingeladen. Davon ausgenommen sind Geschäfte, die Disziplinarfälle und personelle Entscheide
 betreffen.
+1
+
 § 34
 Aufgaben und Befugnisse
 1
 Die Gesamtkonferenz behandelt Geschäfte, die ihr von der Rektorin beziehungsweise vom Rektor zugewiesen oder die von der Lehrerschaft eingebracht werden.
 2
-Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen Anträge zur Prüfung unterbreiten.
+Sie kann der Schulleitung in allen mit der Schule zusammenhängenden Fragen
+Anträge zur Prüfung unterbreiten.
 
 5.2. Konferenzausschuss
 § 35
 Konferenzausschuss
 1
 Die Gesamtkonferenz kann einen Konferenzausschuss wählen. Dieser setzt sich
-aus drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn herangetragen werden.
+aus drei, fünf oder sieben Mitgliedern der Gesamtkonferenz zusammen. Der Konferenzausschuss konstituiert sich selbst. Er behandelt Geschäfte, die ihm von der Rektorin beziehungsweise vom Rektor zugewiesen oder aus der Lehrerschaft an ihn
+herangetragen werden.
 
 5.3. Abteilungskonferenz
 § 36
 Abteilungskonferenz
 1
-Alle am Unterricht einer Abteilung beteiligten Lehrpersonen bilden die Abteilungskonferenz. Sie wird von einem Mitglied der Schulleitung oder von der Abteilungs lehrperson einberufen, die den Vorsitz führt.
+Alle am Unterricht einer Abteilung beteiligten Lehrpersonen bilden die Abteilungskonferenz. Sie wird von einem Mitglied der Schulleitung oder von der Abteilungslehrperson einberufen, die den Vorsitz führt.
 2
 Die Abteilungskonferenz hat den Unterricht der Abteilung in den verschiedenen
 Fächern abzustimmen und erzieherische Fragen zu behandeln.
@@ -532,7 +554,6 @@ der Schulleitung und den vereinbarten Pflichtenheften.
 6.2. Schulkommission
 § 42
 Organisation
-1
 Die Amtszeit der Mitglieder der Schulkommission ist auf drei Amtsdauern beschränkt.
 2
 Die Schulkommission wird von der Präsidentin beziehungsweise vom Präsidenten
@@ -544,6 +565,8 @@ Die Schulkommission ist beschlussfähig, wenn die Mehrheit der Mitglieder anwese
 den Stichentscheid.
 4
 Beschlüsse dürfen auch auf dem Zirkulationsweg gefasst werden.
+1
+
 § 43
 Aufgaben und Kompetenzen
 1
@@ -568,15 +591,16 @@ Sie kann dem Departement Bildung, Kultur und Sport in allen mit der Schule zusam
 7.1. Rektorenkonferenz
 § 44
 Organisation
-1
 Die Rektorinnen und Rektoren der aargauischen Mittelschulen sowie die Rektorin
-beziehungsweise der Rektor der Aargauischen Maturitätsschule für Erwachsene bilden die Rektorenkonferenz.
+beziehungsweise der Rektor der Aargauischen Maturitätsschule für Erwachsene
+bilden die Rektorenkonferenz.
 2
-Die Präsidentin beziehungsweise der Präsident der Rektorenkonferenz ist die direkte Ansprechperson des Departements Bildung, Kultur und Sport. Sie beziehungsweise er ist zuständig für den Informationsfluss zwischen der Rektorenkonferenz und
-der vorgesetzten Behörde.
+Die Präsidentin beziehungsweise der Präsident der Rektorenkonferenz ist die direkte Ansprechperson des Departements Bildung, Kultur und Sport. Sie beziehungsweise er ist zuständig für den Informationsfluss zwischen der Rektorenkonferenz und der vorgesetzten Behörde.
 3
 Eine Vertreterin beziehungsweise ein Vertreter des Departements Bildung, Kultur
 und Sport hat Einsitz in der Rektorenkonferenz.
+1
+
 § 45
 Aufgaben und Befugnisse
 1
@@ -597,8 +621,8 @@ der Sekundarstufe II.
 7.2. Kantonale Mittelschulkommission
 § 46
 Organisation
-1
 Die Kantonale Mittelschulkommission wird von ihrer Präsidentin oder ihrem Präsidenten zu einer Sitzung einberufen, wenn es die Geschäfte erfordern oder auf Begehren aus dem Kreis ihrer Mitglieder.
+1
 
 14
 
@@ -625,21 +649,31 @@ die Stundentafel gemäss Anhang 1.
 Für Schülerinnen und Schüler, die ihre Maturitätsprüfung in den Jahren 2014 bis
 und mit 2016 ablegen, gilt die Stundentafel gemäss Anhang 2. *
 3
-Für Schülerinnen und Schüler, die den Lehrgang an der Handelsmittelschule vor
-dem Schuljahr 2010/11 begonnen haben, gilt die Stundentafel gemäss Anhang 5.
+…*
 4
-Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule vor
-dem Schuljahr 2010/11 begonnen haben, gilt die Stundentafel gemäss Anhang 8.
+…*
 5
-Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und Spitzensportler besuchen und ihre Maturitätsprüfung bis und mit im Jahr 2017 ablegen,
-gilt die Stundentafel gemäss Anhang 3. *
+Für Schülerinnen und Schüler, die den Lehrgang für Spitzensportlerinnen und
+Spitzensportler besuchen und ihre Maturitätsprüfung bis und mit im Jahr 2017 ablegen, gilt die Stundentafel gemäss Anhang 3. *
 6
 Für Schülerinnen und Schüler, die den zweisprachigen Maturitätslehrgang mit dem
 IB Diploma Programme ab Schuljahr 2014/15 besuchen, gilt die Stundentafel gemäss Anhang 2b. *
+7
+Für Schülerinnen und Schüler, die den Lehrgang an der Handelsmittelschule vor
+dem Schuljahr 2015/16 begonnen haben, gilt die Stundentafel gemäss Anhang 6. *
+8
+Für Schülerinnen und Schüler, die den Lehrgang an der Informatikmittelschule vor
+dem Schuljahr 2015/16 begonnen haben, gilt die Stundentafel gemäss Anhang 9. *
+
+15
+
+423.121
+
 § 49
 Publikation und Inkrafttreten
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2010 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
+1. August 2010 in Kraft.
 
 Aarau, 19. Mai 2010
 
@@ -649,7 +683,7 @@ BEYELER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-15
+16
 
 423.121
 
@@ -683,13 +717,14 @@ Beschluss
 10.04.2013
 10.04.2013
 10.04.2013
+10.04.2013
 
 Inkrafttreten
 01.05.2011
 01.05.2011
 01.05.2011
-01.08.2011
 01.08.2013
+01.08.2011
 01.08.2013
 01.08.2013
 01.08.2013
@@ -710,6 +745,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.09.2013
 01.08.2013
 01.09.2013
 01.08.2013
@@ -743,14 +779,12 @@ Anhang 04c
 Anhang 02a
 Anhang 02a
 Anhang 03a
+Anhang 03a
 
 10.04.2013
-10.04.2013
 
-01.09.2013
 01.08.2013
 
-Anhang 03a
 Anhang 04
 
 10.04.2013
@@ -763,6 +797,20 @@ Anhang 04
 15.01.2014
 15.01.2014
 15.01.2014
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
 
 01.08.2013
 01.08.2013
@@ -774,6 +822,20 @@ Anhang 04
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Anhang 04a
 Anhang 04b
@@ -785,8 +847,20 @@ Anhang 04f
 § 16a
 § 48 Abs. 6
 Anhang 02b
-
-16
+§ 1 Abs. 2, lit. c)
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
+§ 48 Abs. 3
+§ 48 Abs. 4
+§ 48 Abs. 7
+§ 48 Abs. 8
+Anhang 05
+Anhang 06
+Anhang 08
+Anhang 09
+Anhang 13
 
 Änderung
 geändert
@@ -816,9 +890,11 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
-Name und Inhalt geändert
 Inhalt geändert
-Name und Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -829,13 +905,28 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
 
 AGS Fundstelle
 AGS 2011/2-2
 AGS 2011/2-2
 AGS 2011/2-2
-AGS 2011/3-31
 AGS 2013/1-4
+AGS 2011/3-31
 AGS 2013/1-4
 AGS 2013/1-4
 AGS 2013/1-4
@@ -871,12 +962,33 @@ AGS 2014/3-9
 AGS 2014/3-9
 AGS 2014/3-9
 AGS 2014/3-9
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+
+17
 
 423.121
 
 Änderungstabelle - Nach Paragraph
 Element
 § 1 Abs. 2, lit. c)
+§ 1 Abs. 2, lit. c)
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. a)
+§ 2 Abs. 1, lit. b)
+§ 2 Abs. 1, lit. c)
 § 2 Abs. 3
 § 14 Abs. 1
 § 15 Abs. 2
@@ -895,8 +1007,12 @@ Element
 § 29a
 § 48 Abs. 2
 § 48 Abs. 2
+§ 48 Abs. 3
+§ 48 Abs. 4
 § 48 Abs. 5
 § 48 Abs. 6
+§ 48 Abs. 7
+§ 48 Abs. 8
 Anhang 02
 Anhang 02a
 Anhang 02a
@@ -906,9 +1022,15 @@ Anhang 03
 Anhang 03
 Anhang 03a
 Anhang 03a
+Anhang 03a
 
 Beschluss
 27.03.2013
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
 15.01.2014
 27.06.2012
 02.03.2011
@@ -927,8 +1049,12 @@ Beschluss
 02.03.2011
 11.05.2011
 11.05.2011
+20.05.2015
+20.05.2015
 11.05.2011
 15.01.2014
+20.05.2015
+20.05.2015
 11.05.2011
 11.05.2011
 10.04.2013
@@ -937,10 +1063,16 @@ Beschluss
 11.05.2011
 11.05.2011
 11.05.2011
+10.04.2013
 10.04.2013
 
 Inkrafttreten
 01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2014
 01.08.2014
 01.05.2011
@@ -950,8 +1082,8 @@ Inkrafttreten
 01.09.2012
 01.09.2012
 01.09.2012
-01.08.2014
 01.09.2012
+01.08.2014
 01.09.2012
 01.08.2013
 01.09.2012
@@ -959,8 +1091,12 @@ Inkrafttreten
 01.05.2011
 01.08.2011
 01.08.2013
+01.08.2015
+01.08.2015
 01.08.2013
 01.08.2014
+01.08.2015
+01.08.2015
 01.08.2013
 01.08.2013
 01.08.2013
@@ -969,15 +1105,13 @@ Inkrafttreten
 01.08.2013
 01.08.2011
 01.08.2013
+01.09.2013
 01.08.2013
 
-Anhang 03a
 Anhang 04
 
 10.04.2013
-10.04.2013
 
-01.09.2013
 01.08.2013
 
 Anhang 04a
@@ -987,7 +1121,11 @@ Anhang 04c
 Anhang 04d
 Anhang 04e
 Anhang 04f
-Anhang 18
+Anhang 05
+Anhang 06
+Anhang 08
+Anhang 09
+Anhang 13
 
 10.04.2013
 10.04.2013
@@ -996,7 +1134,11 @@ Anhang 18
 10.04.2013
 10.04.2013
 10.04.2013
-02.03.2011
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
+20.05.2015
 
 01.08.2013
 01.08.2013
@@ -1005,10 +1147,27 @@ Anhang 18
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Anhang 18
+
+02.03.2011
+
 01.05.2011
+
+18
 
 Änderung
 geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 geändert
 geändert
@@ -1027,6 +1186,10 @@ geändert
 eingefügt
 geändert
 geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 Inhalt geändert
@@ -1037,9 +1200,11 @@ eingefügt
 Inhalt geändert
 Inhalt geändert
 eingefügt
-Name und Inhalt geändert
 Inhalt geändert
-Name und Inhalt geändert
+Name und Inhalt
+geändert
+Name und Inhalt
+geändert
 eingefügt
 eingefügt
 Inhalt geändert
@@ -1047,10 +1212,21 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt
+geändert
 eingefügt
 
 AGS Fundstelle
 AGS 2013/3-14
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
 AGS 2014/3-9
 AGS 2014/3-4
 AGS 2011/2-2
@@ -1060,8 +1236,8 @@ AGS 2012/5-11
 AGS 2012/5-11
 AGS 2012/5-11
 AGS 2012/5-11
-AGS 2014/3-4
 AGS 2012/5-11
+AGS 2014/3-4
 AGS 2012/5-11
 AGS 2013/3-14
 AGS 2012/5-11
@@ -1069,8 +1245,12 @@ AGS 2013/3-14
 AGS 2011/2-2
 AGS 2011/3-31
 AGS 2013/1-4
+AGS 2015/3-15
+AGS 2015/3-15
 AGS 2013/1-4
 AGS 2014/3-9
+AGS 2015/3-15
+AGS 2015/3-15
 AGS 2013/1-4
 AGS 2013/1-4
 AGS 2013/3-21
@@ -1089,9 +1269,12 @@ AGS 2013/3-21
 AGS 2013/3-21
 AGS 2013/3-21
 AGS 2013/3-21
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
+AGS 2015/3-15
 AGS 2011/2-2
-
-17
 
 423.121
 
@@ -137702,38 +137885,35 @@ Darlehensvertrag und Konsumkreditverträge vergleichen.
 278
 
 423.121
-
-Anhang 5
-
-Anhang 5*
+Anhang 5 * (Stand 1. August 2015)
 
 1. Stundentafel Handelsmittelschule
 A. Obligatorische Fächer
-1. Pflichtfächer
-GF Deutsch
-GF Französisch bzw. Italienisch 1)
-GF Englisch
-GF Betriebswirtschaft/Recht/
-Volkswirtschaft
-SF Rechnungswesen
-GF Geschichte und Staatslehre
-GF Mathematik
-EF Wirtschaftsgeografie
-EF Naturwissenschaften
-SF Informationstechnologie/
-Geschäftskommunikation/
-Wirtschaftsinformatik
+1. Grundlagenfächer
+Deutsch
+Französisch bzw. Italienisch 1)
+Englisch
+Mathematik
+2. Schwerpunktfächer
+Finanz- und Rechnungswesen
+Wirtschaft und Recht
+3. Ergänzungsfächer
+Geschichte und Politik
+Technik und Umwelt
+4. EFZ-Fächer
+Information, Kommunikation, Administration
+(IKA)
+Projekte Vertiefen und Vernetzen
+Integrierte Praxisteile (IPT) 2)
+5. Weitere obligatorische Fächer
+SOG+-Fächer 3)
 Sport
-Projektunterricht
-2. Kaufmännisches Praktikum
+Interdisziplinäre Projektarbeit (IDPA)
+Total Wochenlektionen
 
-3. Wahlpflichtfächer 3)
-EF Wirtschaft und Recht
-EF Italienisch oder Spanisch 4)
-EF Wirtschafts- und Kulturgeografie
-EF Naturwissenschaften (Biologie
-und Chemie)
-Total Wochenlektionen 5)
+B. Freifächer
+Italienisch oder Spanisch
+
 *
 
 Klasse
@@ -137744,83 +137924,64 @@ Klasse
 3.
 
 4
-3
-3
+4
+4
 3
 
 4
 3
 3
-5
+2
 
 4
-3/2
-3/2
-5
+3
+3
+3
 
 3
-2
 3
-2
-2
+
+3
 4
 
 3
-l**
-2
-3
+4
 
-3
 2
-2
-2
+4
 
-3
-3
-3
-1
-Die Schülerinnen und Schüler haben ein
-kaufmännisches Praktikum von in der
-Regel 5 Wochen zu absolvieren.2)
+2
 -
 
 2
+-
+
+4
+
 3
-2
-2
 
-2
 3
+
+-
+
 2
-2
+4
 
-32
+-
 
-31 bzw. 32
+3
+34
 
-31 bzw. 32
+2/3
+3
+35/36
 
-Dieser Anhang gilt für diejenigen Schülerinnen und Schüler, die den Lehrgang vor
-Schuljahr 2010/11 begonnen haben.
-
-dem
-
+2/3
+3
 1
-
-423.121
-
-Anhang 5
-
-B. Freifächer 6)
+31/32
 
 Klasse
-
-Italienisch oder Spanisch
-Bildnerisches Gestalten oder Musik
-GF: Grundlagenfächer
-
-SF: Schwerpunktfach
-
 1.
 
 2.
@@ -137829,66 +137990,57 @@ SF: Schwerpunktfach
 
 3
 
--
+3
 
--
+3
+
+Anhang 5 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai
+2010 (SAR 423.121)
 
 1
 
-1
-
-1
-
-EF: Ergänzungsfach
+423.121
 1)
 
-(Bezeichnung nach der Verordnung über die Berufsmaturität vom 30. November 1998)
-1)
 Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B.
 anderssprachige Zugezogene).
 2)
-Die Schulen legen den Zeitpunkt des kaufmännischen Praktikums fest. Es kann teilweise in
-die Schulferien gelegt werden.
+Bestandteil der integrierten Praxisteile ist ein Kurzzeitpraktikum (kaufmännisches
+Praktikum) von in der Regel fünf Wochen. Es kann wahlweise in die Schulferien gelegt
+werden.
 3)
-2 von 4 Wahlpflichtfächern sind obligatorisch. Ein Wahlpflichtfach muss während zwei
-Jahren besucht werden.
-4)
-Italienisch oder Spanisch kann nur wählen, wer die entsprechende Fremdsprache in der 1.
-Klasse als Freifach belegt hat. Italienisch als Grundlagenfach schliesst Italienisch als
-Wahlpflichtfach aus.
-5)
-Durchschnitt beider Semester.
-6)
-Die Schulen können im Rahmen des verfügbaren Lektionenpools weitere Freifächer
-anbieten.
-**
+Zusätzliche, allgemeinbildende Fächer der schulisch organisierten Grundbildung gemäss
+Bildungsplan (SOG+-Fächer). Die Schulen setzen das Angebot fest. Die Dotation von drei
+Jahreslektionen in der 2. und 3. Klasse bezieht sich auf die Fächer Italienisch oder Spanisch.
+Die anderen SOG+-Fächer werden in einer Dotation von zwei Lektionen in der 2. und
+3. Klasse angeboten. Die Schülerinnen und Schüler besuchen mindestens ein SOG+-Fach.
+Italienisch oder Spanisch kann nur wählen, wer die entsprechende Fremdsprache in der
+1. Klasse als Freifach belegt hat. Italienisch als Grundlagenfach schliesst Italienisch als
+SOG+-Fach aus.
 
-Die Aufteilung der Jahreslektion auf das 3. und 4. Semester kann unterschiedlich erfolgen.
-Die Schulleitung setzt die Aufteilung fest.
-
-2. Betrieblicher Praxisaufenthalt
+2. Betrieblicher Praxisaufenthalt (Langzeitpraktikum)
 Dauer
-Der betriebliche Praxisaufenthalt dauert mindestens 39 Wochen (exkl. Ferien).
-Praxisstelle
-Die Schülerinnen und Schüler suchen ihre Praxisstelle selbst. Die Schule entscheidet
-über die Genehmigung der Praxisstelle, nachdem sie Einsicht in den Entwurf des
-Arbeitsvertrags und den Einsatzplan erhalten hat.
+Der betriebliche Praxisaufenthalt (Langzeitpraktikum) dauert mindestens ein
+Kalenderjahr (inkl. überbetriebliche Kurse von mindestens vier Tagen, inkl. Ferien
+von fünf Wochen).
+Praktika
+Die Schülerinnen und Schüler suchen ihren Praktikumsplatz selbst. Hinsichtlich der
+Praktika gelten die massgebenden Bestimmungen des Bundes.
 Begleitung
-Die Berufsmaturandinnen und Berufsmaturanden werden von einer Lehrperson der
-Schule während der betrieblichen Praxis und bei der Berufsmaturität begleitet. Die
-Lehrperson ist gleichzeitig Kontaktperson zwischen Schule und Praxisstelle.
+Die Schülerinnen und Schüler werden während des Praktikums von einer
+Lehrperson der Handelsmittelschule und einer vom Praktikumsbetrieb bezeichneten
+Person begleitet. Eine Lehrperson der Handelsmittelschule ist Kontaktperson
+zwischen Schule und Praktikumsstelle.
 
-1)
+3. Freifächer
+Die Schulen können weitere Freifächer im Rahmen der verfügbaren Ressourcen
+anbieten.
 
 2
 
-AS 1999 1367
-
 423.121
 
-Anhang 6
-
-Anhang 6
+Anhang 6 * (Stand 1. August 2015)
 1. Stundentafel Handelsmittelschule
 Klasse
 
@@ -137913,6 +138065,8 @@ Projektunterricht/Interdisziplinäre Projektarbeit (IDPA)
 Integrierte Praxisteile 4)
 Sport
 Total Wochenlektionen
+
+*
 
 1.
 
@@ -137984,12 +138138,13 @@ Total Wochenlektionen
 33 bzw.
 34
 
+Anhang 6 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai
+2010 (SAR 423.121). Dieser Anhang gilt für Schülerinnen und Schüler, die den Lehrgang
+vor dem Schuljahr 2015/16 begonnen haben.
+
 1
 
 423.121
-
-Anhang 6
-
 B. Freifächer
 Italienisch oder Spanisch
 Instrumentalunterricht
@@ -138003,9 +138158,9 @@ Klasse
 0,5
 
 3.
-1)
+-
 
-(Bezeichnung nach der Verordnung über die Berufsmaturität vom 30. November 1998)
+(Bezeichnung nach der Verordnung über die Berufsmaturität vom 30. November 1998) *)
 1)
 Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B.
 anderssprachige Zugezogene).
@@ -138038,7 +138193,7 @@ zwischen Schule und Praktikumsstelle.
 Die Schulen können weitere Freifächer im Rahmen der verfügbaren Ressourcen
 anbieten.
 
-1)
+*)
 
 2
 
@@ -138065,139 +138220,7 @@ Staatskanzlei bezogen werden.
 Anhang 7
 
 423.121
-
-Anhang 8
-
-Anhang 8*
-
-1. Stundentafel Informatikmittelschule
-A. Obligatorische Fächer
-Deutsch
-Französisch bzw. Italienisch 1)
-Englisch
-Betriebswirtschaft/Recht/ Volkswirtschaft
-Rechnungswesen
-Geschichte und Staatslehre
-Mathematik
-Interdisziplinäre Projektarbeit
-Sport
-Total Wochenlektionen 2) während
-4 bzw. 3.5 Tagen
-Informatik (Schwerpunkt Applikationsentwicklung) und Naturwissenschaften 3)
-Kaufmännisches Praktikum 4)
-
-1.
-4
-3
-3
-3
-
-Klasse
-2.
-4
-3
-3
-4
-
-3.
-4
-3
-3
-5
-
-3
-2
-3
-3
-24
-
-2
-2
-2
-3
-23
-
-3
-2
-2
-1
-3
-26
-
-1 Tag pro
-1,5 Tage
-1 Tag pro
-Woche
-pro Woche
-Woche
-Die Schülerinnen und Schüler haben
-ein kaufmännisches Praktikum von
-in der Regel fünf Wochen zu absolvieren.
-
-B. Freifächer 5)
-Italienisch oder Spanisch
-Bildnerisches Gestalten oder Musik
-*
-
-1.
-3
-1
-
-Klasse
-2.
-3
-1
-
-3.
-3
-1
-
-Dieser Anhang gilt für diejenigen Schülerinnen und Schüler, die den Lehrgang vor
-Schuljahr 2010/11 begonnen haben.
-
-dem
-
-1)
-
-Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B.
-anderssprachige Zugezogene).
-2)
-Durchschnitt beider Semester.
-3)
-Der Unterricht in Informatik (Schwerpunkt Applikationsentwicklung) und Naturwissenschaften ist modular aufgebaut und findet an einer Berufsfachschule statt.
-4)
-Die Schulen legen den Zeitpunkt des kaufmännischen Praktikums fest. Es kann wahlweise in
-die Schulferien gelegt werden.
-5)
-Die Schulen können im Rahmen des verfügbaren Lektionenpools weitere Freifächer
-anbieten.
-
-1
-
-423.121
-
-Anhang 8
-
-2. Betrieblicher Praxisaufenthalt
-Dauer
-Der betriebliche Praxisaufenthalt dauert mindestens 39 Wochen (exkl. Ferien).
-Praxisstelle
-Die Schülerinnen und Schüler suchen ihre Praxisstelle selbst. Die Schule entscheidet
-über die Genehmigung der Praxisstelle, nachdem sie Einsicht in den Entwurf des
-Arbeitsvertrags und den Einsatzplan erhalten hat.
-Begleitung
-Die Schülerinnen und Schüler werden von mindestens einer Lehrperson während der
-betrieblichen Praxis, dem Erstellen der individuellen praktischen Arbeit und bei der
-Berufsmaturität begleitet. Eine der begleitenden Lehrpersonen ist gleichzeitig
-Kontaktperson zwischen Schule und Praxisstelle.
-
-2
-
-423.121
-
-Anhang 9
-
-Anhang 9
+Anhang 8 * (Stand 1. August 2015)
 
 1. Stundentafel Informatikmittelschule
 A. Obligatorische Fächer
@@ -138205,20 +138228,25 @@ A. Obligatorische Fächer
 Deutsch
 Französisch bzw. Italienisch 1)
 Englisch
-Geschichte und Staatslehre
-Volkswirtschaft/Betriebswirtschaft/
-Recht
 Mathematik
-2. Schwerpunktfach
+2. Schwerpunktfächer
 Finanz- und Rechnungswesen
-3. Weitere obligatorische Fächer
-Projektunterricht/Interdisziplinäre Projektarbeit
+Wirtschaft und Recht
+3. Ergänzungsfächer
+Geschichte und Politik
+Technik und Umwelt
+4. EFZ-Fach
+Informatik (Fachrichtung Applikationsentwicklung) 2)
+5. Weitere obligatorische Fächer
 Sport
-Total Wochenlektionen 2) während
-4 bzw. 3,5 Tagen
-4. Ergänzungsfach
-Informatik (Schwerpunkt Applikationsentwicklung) und Naturwissenschaften 3)
-Kaufmännisches Praktikum 4)
+Interdisziplinäre Projektarbeit (IDPA)
+Kurzzeitpraktikum (Kaufmännisches Praktikum) 3)
+Total Wochenlektionen 4)
+
+B. Freifächer
+Italienisch oder Spanisch
+
+*
 
 1.
 
@@ -138230,61 +138258,120 @@ Klasse
 4
 3
 3
-2
 3
 
-4
+3
 3
 3
 2
-4
 
-4
+3
 3
 3
 2
+
+3
+3
+
+3
+3
+
+3
 5
 
+2
 3
 
 2
+-
 
-2
+-
+
+10
+
+15
+
+10
 
 3
-
-2
+-
 
 3
+-
+
+3
+1
 
 -
 
 -
+
+-
+
+37
+
+37
+
+33
+
+1.
+3
+
+Klasse
+2.
+3
+
+3.
+3
+
+Anhang 8 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai
+2010 (SAR 423.121)
 
 1
 
-3
-24
+423.121
 
-3
-23
+1)
 
-3
-26
+Italienisch nur für Schülerinnen und Schüler ohne Vorkenntnisse in Französisch (z.B.
+anderssprachige Zugezogene).
+2)
+Der Unterricht in Informatik (Fachrichtung Applikationsentwicklung) ist modular aufgebaut
+und findet an einer Berufsfachschule statt.
+3)
+Die Schulen legen den Zeitpunkt des Kurzzeitpraktikums (kaufmännisches Praktikum) fest.
+Dieses dauert in der Regel fünf Wochen. Es kann wahlweise in die Schulferien gelegt werden.
+4)
+Durchschnitt beider Semester..
 
-1 Tag pro
-1,5 Tage
-1 Tag pro
-Woche
-pro Woche
-Woche
-Die Schülerinnen und Schüler haben
-ein kaufmännisches Praktikum von
-in der Regel fünf Wochen zu absolvieren.
+2. Betrieblicher Praxisaufenthalt (Langzeitpraktikum)
+Dauer
+Der betriebliche Praxisaufenthalt (Langzeitpraktikum) dauert mindestens ein
+Kalenderjahr (inkl. der individuellen praktischen Arbeit [IPA] von zehn Tagen, inkl.
+Ferien von fünf Wochen).
+Praktika
+Die Schülerinnen und Schüler suchen ihren Praktikumsplatz selbst. Hinsichtlich der
+Praktika gelten die massgebenden Bestimmungen des Bundes.
+Begleitung
+Die Schülerinnen und Schüler werden während des Praktikums von einer Lehrperson der Informatikmittelschule und einer vom Praktikumsbetrieb bezeichneten
+Person begleitet. Eine Lehrperson der Informatikmittelschule ist Kontaktperson
+zwischen Schule und Praktikumsstelle.
 
-B. Freifächer
-Italienisch oder Spanisch
-Instrumentalunterricht
+3. Freifächer
+Die Schulen können weitere Freifächer im Rahmen der verfügbaren Ressourcen
+anbieten.
+
+2
+
+423.121
+Anhang 9 * (Stand 1. August 2015)
+
+1. Stundentafel Informatikmittelschule
+A. Obligatorische Fächer
+1.
+
+Klasse
+2.
 
 1.
 3
@@ -138294,6 +138381,66 @@ Klasse
 2.
 3
 0,5
+
+3.
+1. Grundlagenfächer
+Deutsch
+4
+4
+4
+Französisch bzw. Italienisch 1)
+3
+3
+3
+Englisch
+3
+3
+3
+Geschichte und Staatslehre
+2
+2
+2
+Volkswirtschaft/Betriebswirtschaft/
+3
+4
+5
+Recht
+Mathematik
+3
+2
+2
+2. Schwerpunktfach
+Finanz- und Rechnungswesen
+3
+2
+3
+3. Weitere obligatorische Fächer
+Projektunterricht/Interdisziplinäre Projek1
+tarbeit
+Sport
+3
+3
+3
+Total Wochenlektionen 2) während
+24
+23
+26
+4 bzw. 3,5 Tagen
+4. Ergänzungsfach
+Informatik (Schwerpunkt Applikations1 Tag pro
+1,5 Tage
+1 Tag pro
+entwicklung) und Naturwissenschaften 3)
+Woche
+pro Woche
+Woche
+Kaufmännisches Praktikum 4)
+Die Schülerinnen und Schüler haben
+ein kaufmännisches Praktikum von
+in der Regel fünf Wochen zu absolvieren.
+B. Freifächer
+Italienisch oder Spanisch
+Instrumentalunterricht
 
 3.
 3
@@ -138310,13 +138457,15 @@ Der Unterricht in Informatik (Schwerpunkt Applikationsentwicklung) und Naturwiss
 4)
 Die Schulen legen den Zeitpunkt des kaufmännischen Praktikums fest. Es kann wahlweise in
 die Schulferien gelegt werden.
+*
+
+Anhang 9 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai
+2010 (SAR 423.121). Dieser Anhang gilt für Schülerinnen und Schüler, die den Lehrgang
+vor dem Schuljahr 2015/16 begonnen haben.
 
 1
 
 423.121
-
-Anhang 9
-
 2. Betrieblicher Praxisaufenthalt (Langzeitpraktikum)
 Dauer
 Der betriebliche Praxisaufenthalt (Langzeitpraktikum) dauert mindestens ein
@@ -138630,11 +138779,9 @@ Anhang 12
 
 423.121
 
-Anhang 13
+Anhang 13 * (Stand 1. August 2015)
 
-Anhang 13
-
-Lektionentafel Fachmaturitätslehrgang Pädagogik 1)
+Stundentafel Fachmaturitätslehrgang Pädagogik 1)
 Obligatorische Fächer
 1. Grundlagenfächer
 Deutsch
@@ -138679,13 +138826,12 @@ Die Schulen können festlegen, ob sie den Fachmaturitätslehrgang im 1. oder
 2)
 Es muss eines der beiden Wahlpflichtfächer besucht werden.
 
+*
+
+Anhang 13 zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai
+2010 (SAR 423.121)
+
 1
-
-423.121
-
-2
-
-Anhang 13
 
 Anhang 14
 
