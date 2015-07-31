@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/1/3"
 title: "Gesetz über Schule und Bildung"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/34669/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/34672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6994"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/1/3
 Gesetz über Schule und Bildung
 (Bildungsgesetz)
-Vom 6. Mai 2001 (Stand 1. September 2014)
+Vom 6. Mai 2001 (Stand 1. August 2015)
 
 Erlassen von der Landsgemeinde am 6. Mai 2001
 
@@ -25,7 +25,7 @@ Geltungsbereich
 
 Dieses Gesetz regelt die Bildung und Erziehung an den öffentlichen Schulen und an Privatschulen. Es enthält zudem Bestimmungen über die Förderung anderer Bildungsbereiche und über die Tagesstrukturen. *
 2
-Auf die Berufsbildung ist dieses Gesetz anwendbar, soweit nicht das Bundesgesetz über die Berufsbildung oder das betreffende kantonale Einführungsrecht1) besondere Regelungen enthalten.
+Auf die Berufsbildung ist dieses Gesetz anwendbar, soweit nicht das Bundesgesetz über die Berufsbildung oder das betreffende kantonale Einführungsrecht besondere Regelungen enthalten.
 3
 …… *
 Art. 2
@@ -63,18 +63,13 @@ mit öffentlicher Aufgabenerfüllung (Art. 8) führen. *
 2
 Es gewährleistet nach Massgabe dieses Gesetzes, dass jedes Kind eine
 öffentliche Schule besuchen kann.
-1)
-
-GS IV B/5
-
+3
+Die Gemeinde legt die Standorte ihrer Schulen fest und bestimmt die Anzahl der dort geführten Klassen. *
 SBE VII/9 448
 
 1
 
 IV B/1/3
-3
-
-Die Gemeinde legt die Standorte ihrer Schulen fest und bestimmt die Anzahl der dort geführten Klassen. *
 Art. 5 *
 1
 2
@@ -131,7 +126,12 @@ Privater Einzelunterricht
 
 Wollen die Erziehungsberechtigten ihre schulpflichtigen Kinder einzeln unterrichten lassen oder selbst unterrichten, so bedürfen sie einer Bewilligung
 des Departements.
-
+2
+Die Bewilligung wird erteilt, wenn
+a.
+der Einzelunterricht durch Personen erfolgt, die im Besitz eines anerkannten, stufengemässen Fähigkeitsausweises sind, und
+b.
+eine Schulbildung gewährleistet wird, die derjenigen öffentlicher Schulen gleichwertig ist.
 1)
 
 2
@@ -139,15 +139,10 @@ des Departements.
 GS II E/2
 
 IV B/1/3
-2
-
-Die Bewilligung wird erteilt, wenn
-a.
-der Einzelunterricht durch Personen erfolgt, die im Besitz eines anerkannten, stufengemässen Fähigkeitsausweises sind, und
-b.
-eine Schulbildung gewährleistet wird, die derjenigen öffentlicher Schulen gleichwertig ist.
 3
+
 Das Departement übt die Aufsicht über den privaten Einzelunterricht aus.
+
 Art. 10
 
 Konfessionelle Neutralität
@@ -196,14 +191,15 @@ Freiwilliges Schulisches Zusatzangebot (Brückenangebot)
 c.
 Sekundarstufe II: Fachmittelschule, Zweiter Teil Mittel- und Oberstufe
 Gymnasium, Berufsfachschulen
+2
+Jeder Schultyp kann in ein- oder mehrklassigen Abteilungen geführt werden. Ober-, Real- und Sekundarschule können mit Bewilligung des Departements organisatorisch eng verknüpft oder zu einem Schultyp im Sinne der
+kooperativen oder integrativen Schulstruktur verbunden werden.
+
 3
 
 IV B/1/3
-2
-
-Jeder Schultyp kann in ein- oder mehrklassigen Abteilungen geführt werden. Ober-, Real- und Sekundarschule können mit Bewilligung des Departements organisatorisch eng verknüpft oder zu einem Schultyp im Sinne der
-kooperativen oder integrativen Schulstruktur verbunden werden.
 3
+
 Die Gemeinden führen die Angebote der Volksschule, ausgenommen das
 Gymnasium und die Sonderschulen. Erweist sich die selbstständige
 Führung eines Schultyps für eine einzelne Gemeinde als unzweckmässig, so
@@ -218,13 +214,14 @@ Kindergarten
 1
 
 Der Kindergarten umfasst die ersten zwei Schuljahre. *
-2
 …… *
 3
 Der Kindergarten ergänzt die Erziehung der Kinder in der Familie und in an deren Lebensgemeinschaften. Er fördert die geistig-seelische, die soziale
 und körperliche Entwicklung der Kinder. Er führt sie zur Schulfähigkeit.
 4
 …… *
+2
+
 Art. 14
 
 Primarstufe
@@ -261,6 +258,7 @@ das achte Schuljahr an und dauert drei Schuljahre. *
 Sie umfasst die Oberschule, die Realschule, die Sekundarschule, die Unterstufe und den ersten Teil der Mittelstufe des Gymnasiums. Die Gemeinden können das elfte Schuljahr der Oberschule auch als Angebot mit hohem
 Praxisanteil alleine oder gemäss Artikel 12 Absatz 3 gemeinsam führen. Sie
 können die Führung von Teilbereichen dieses Angebots Dritten übertragen. *
+
 4
 
 IV B/1/3
@@ -649,11 +647,12 @@ Blockzeiten und Tagesstrukturen
 Die Gemeinden organisieren den Unterricht im Kindergarten und auf der
 Primarstufe die Blockzeiten.
 2
-Sie sorgen für bedarfsgerechte Tagesstrukturen. Die Nutzung dieses Angebots ist fakultativ.
+Sie sorgen für bedarfsgerechte Tagesstrukturen für Schulpflichtige. Die
+Nutzung dieses Angebots ist fakultativ. *
 3
 Sie erheben von den Erziehungsberechtigten für die Nutzung der Tagesstrukturen einen angemessenen Kostenbeitrag.
 4
-Der Regierungsrat regelt die Grundzüge1).
+Die Aufsicht richtet sich nach den Bestimmungen des Bundes (Pflegekinderverordnung). Der Regierungsrat regelt die Übertragung der Aufsicht. *
 
 4. Erziehungsberechtigte
 Art. 55 *
@@ -695,10 +694,6 @@ die schulische Situation des Kindes von Bedeutung sind.
 3
 Sie haben Einsicht in die Beurteilung ihres Kindes zu nehmen und das
 Zeugnis oder den Schulbericht zu unterzeichnen.
-
-1)
-
-GS IV B/31/2
 
 11
 
@@ -1228,11 +1223,13 @@ Der Kanton trägt die Kosten der Sonderschulung gemäss Artikel 25 sowie
 die Kosten der kantonalen Schulen, soweit das Gesetz nichts Abweichendes
 vorsieht.
 3
-Der Kanton leistet für die Tagesstrukturen gemäss Artikel 54 Absatz 2 pauschale Beiträge an die Gemeinden. Der Landrat regelt die Bemessung der
-Beiträge durch Verordnung und befindet über deren Höhe mit dem Voranschlag.
+Der Kanton leistet für die Tagesstrukturen gemäss Artikel 54 Absatz 2 pauschale Beiträge. Der Landrat regelt die Bemessung der Beiträge durch Verordnung und befindet über deren Höhe mit dem Budget. *
+Art. 105a * Beiträge an die Betreuung vorschulpflichtiger Kinder
+1
+
+Der Kanton richtet Institutionen für die Betreuung von vorschulpflichtigen
+Kindern Beiträge gemäss Artikel 105 Absatz 3 aus.
 Art. 106 * ……
-Art. 107 * ……
-Art. 108 * ……
 1)
 
 20
@@ -1240,6 +1237,8 @@ Art. 108 * ……
 GS IV B/31/1
 
 IV B/1/3
+Art. 107 * ……
+Art. 108 * ……
 Art. 109 * ……
 Art. 110 * ……
 Art. 111 * ……
@@ -1275,7 +1274,18 @@ Gegen Verfügungen des Departements sowie gegen Verfügungen und Entscheide des 
 Schulen kann beim Regierungsrat und gegen dessen Beschwerdeentscheide beim Verwaltungsgericht Beschwerde erhoben werden. *
 4
 …… *
+
+1)
+2)
+
+GS III G/1
+GS II F/2
+
+21
+
+IV B/1/3
 5
+
 Die Beschwerdefrist beträgt unter Vorbehalt der nachfolgenden Ausnahmen 30 Tage; in Promotions- und Prüfungsangelegenheiten sowie bei allen
 übrigen Entscheiden betreffend den Zugang zu oder den Verbleib in Bildungsgängen beträgt sie zehn Tage.
 Art. 115
@@ -1286,17 +1296,7 @@ Privatschulen
 
 Die bestehenden Privatschulen gelten unter den heutigen Voraussetzungen
 als bewilligt.
-1)
-2)
-
-GS III G/1
-GS II F/2
-
-21
-
-IV B/1/3
 2
-
 Der Landrat bestimmt im Rahmen seiner Verordnungskompetenz gemäss
 Artikel 104, welchen Privatschulen die Gewährleistung eines bestimmten Bildungsangebotes übertragen oder der Charakter einer öffentlichen Schule
 zuerkannt wird (Art. 8). *
@@ -2832,6 +2832,46 @@ aufgehoben
 
 SBE 2014 38
 
+03.05.2015
+
+01.08.2015
+
+Art. 54 Abs. 2
+
+geändert
+
+SBE 2015 23
+
+03.05.2015
+
+01.08.2015
+
+Art. 54 Abs. 4
+
+geändert
+
+SBE 2015 23
+
+03.05.2015
+
+01.08.2015
+
+Art. 105 Abs. 3
+
+geändert
+
+SBE 2015 23
+
+03.05.2015
+
+01.08.2015
+
+Art. 105a
+
+eingefügt
+
+SBE 2015 23
+
 26
 
 IV B/1/3
@@ -3500,6 +3540,26 @@ totalrevidiert
 
 SBE XI/2 144
 
+Art. 54 Abs. 2
+
+03.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 23
+
+Art. 54 Abs. 4
+
+03.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 23
+
 Art. 55
 
 04.05.2014
@@ -3620,6 +3680,19 @@ geändert
 
 SBE XI/2 144
 
+28
+
+IV B/1/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 63 Abs. 2
 
 03.05.2009
@@ -3639,19 +3712,6 @@ Art. 63 Abs. 3
 geändert
 
 SBE XI/2 144
-
-28
-
-IV B/1/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 63 Abs. 3
 
@@ -4043,6 +4103,19 @@ geändert
 
 SBE XI/2 144
 
+29
+
+IV B/1/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 98
 
 03.05.2009
@@ -4062,19 +4135,6 @@ Art. 99
 totalrevidiert
 
 SBE XI/2 144
-
-29
-
-IV B/1/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 100 Abs. 2
 
@@ -4145,6 +4205,26 @@ Art. 105
 totalrevidiert
 
 SBE XI/2 144
+
+Art. 105 Abs. 3
+
+03.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 23
+
+Art. 105a
+
+03.05.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 23
 
 Art. 106
 
