@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "400.140"
 title: "Regolamento sui corsi di lingua italiana e le attività di integrazione"
 lang: "it"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/102475/it"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/102486/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19852"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ sui corsi di lingua italiana e le attività di integrazione1
 (del 31 maggio 1994)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-richiamati l’art. 72 della Legge della scuola del 1° febbraio 1990 e l’art. 9, cpv. 2, della Legge
+richiamati l’art. 72 della legge della scuola del 1° febbraio 1990 e l’art. 9, cpv. 2, della legge
 sull’ordinamento degli impiegati dello Stato e dei docenti del 24 novembre 1987,
 decreta:
 2
@@ -26,7 +26,7 @@ Generalità
 Campo di applicazione
 1Il presente regolamento disciplina le modalità organizzative dei corsi di lingua italiana e
 Art. 1
-delle attività d’integrazione in conformità ai principi indicati dall’art. 72 della Legge della scuola del 1°
+delle attività d’integrazione in conformità ai principi indicati dall’art. 72 della legge della scuola del 1°
 3
 febbraio 1990.
 2I corsi e le attività possono essere organizzati in ogni ordine e grado di scuola.
@@ -255,10 +255,10 @@ Art. 16
 a) attività di regola a tempo parziale, con orario flessibile a seconda delle esigenze;
 b) assunzione e dipendenza amministrativa dal Cantone, rispettivamente dal Comune/Consorzio, a
 seconda del grado di scuola.
-2I docenti di lingua e di integrazione scolastica hanno lo statuto del personale ausiliario ai sensi della
-legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 e sono retribuiti in
+2I docenti hanno lo statuto del personale ausiliario ai sensi della legge sull’ordinamento degli impiegati
+dello Stato e dei docenti del 15 marzo 1995 e sono retribuiti in base alle classi di stipendio dei docenti
 26
-base alle tariffe in uso per le supplenze di lunga durata nelle scuole elementari (materie speciali).
+di scuola elementare.
 27
 
 Capitolo quarto
@@ -281,7 +281,7 @@ Norme finali
 30
 
 Commissione
-1È istituita la Commissione allievi alloglotti con i seguenti compiti: 31
+1È istituita la Commissione allievi alloglotti con i seguenti compiti:31
 Art. 17
 a) seguire l’evoluzione dei fenomeni d’immigrazione in relazione alle loro conseguenze di natura
 scolastica;
@@ -297,8 +297,8 @@ sono definiti dal Dipartimento.
 25
 
 Art. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393; precedente modifica: BU 2004, 196.
-Cpv. modificato dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393; precedente modifica: BU 2003,
-374.
+Cpv. modificato dal R 14.10.2014; in vigore dal 1.8.2015 - BU 2014, 471-482; precedenti modifiche: BU
+2003, 374, BU 2014, 393.
 27
 Capitolo introdotto dal R 8.7.2014; in vigore dal 1.8.2014 - BU 2014, 393.
 28
