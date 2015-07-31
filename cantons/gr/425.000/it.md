@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.000"
 title: "Gesetz über die Mittelschulen im Kanton Graubünden"
 lang: "it"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/47469/it"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/47471/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8908"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Legge concernente le scuole medie del Cantone dei Grigioni
 (Legge sulle scuole medie)
-del 7 ottobre 1962 (stato 1 agosto 2013)
+del 7 ottobre 1962 (stato 1 agosto 2015)
 
 accettata dal Popolo il 7 ottobre 19621)
 
@@ -67,21 +67,39 @@ Servizio medico scolastico
 1
 In tutte le scuole medie si effettua il servizio medico secondo le disposizioni della
 Confederazione e del Cantone.1) Le visite di controllo sono obbligatorie.
+Art. 3ter *
+Collaborazione
+1
+Nel campo d'applicazione della presente legge, il Governo decide in merito alla stipulazione di accordi di diritto amministrativo, in particolare in merito ad accordi sul le tasse scolastiche, nonché ad accordi sulla collaborazione e sul coordinamento con
+altri Cantoni e con l'estero, incluso il relativo finanziamento.
+2
+Il Cantone si fa carico delle spese che risultano da accordi di diritto amministrati vo.
+Art. 3quater * Bisogni educativi speciali
+1
+Gli allievi con bisogni educativi speciali hanno diritto a misure di sostegno confor memente all'articolo 43 capoverso 2 lettere a – c della legge scolastica.
+Art. 3quinquies * Talenti particolari
+1
+Le scuole medie possono sostenere gli allievi dotati di particolari talenti, segnatamente nello sport. Il programma di sostegno va inoltrato al Governo per approvazione.
 
 2. La Scuola cantonale grigione
 Art. 4 *
-Scopo
+Incarico *
 1
-Nelle sue diverse sezioni la Scuola cantonale, con sede a Coira, impartisce agli al lievi
-a)
-un insegnamento medio completo quale preparazione agli studi universitari o
-a una formazione professionale;
-b)
-una formazione professionale
-e promuove su fondamento cristiano il loro sviluppo intellettuale, spirituale e fisico.
-Al di sopra delle differenze in campo culturale, linguistico e confessionale essa pone
-l'accento sui fattori di reciproca comprensione e sui caratteri comuni e deve poter essere frequentata dagli appartenenti a tutte le confessioni senza pregiudizio della loro
-libertà di credenza e di coscienza.
+Nelle sue sezioni, la Scuola cantonale, con sede a Coira, impartisce agli allievi un
+insegnamento medio quale preparazione agli studi universitari. *
+a) * …
+1)
+
+2
+
+Cfr. l'ordinanza governativa sul servizio medico scolastico, CSC 421.800
+
+425.000
+b) * …
+2
+Essa promuove su fondamento cristiano il loro sviluppo intellettuale, spirituale e fisico. Al di sopra delle differenze in campo culturale, linguistico e confessionale essa
+pone l'accento sui fattori di reciproca comprensione e sui caratteri comuni e deve poter essere frequentata dagli appartenenti a tutte le confessioni senza pregiudizio della
+loro libertà di credenza e di coscienza. *
 Art. 5 *
 Organizzazione
 1
@@ -90,18 +108,9 @@ a)
 il ginnasio della durata di sei rispettivamente quattro anni;
 b)
 la scuola media di commercio;
-c)
-la scuola media di diploma.
+c) * la scuola specializzata.
 2
-Il Gran Consiglio decide circa la gestione della scuola media di diploma.
-
-1)
-
-2
-
-Cfr. l'ordinanza governativa sul servizio medico scolastico, CSC 421.800
-
-425.000
+…*
 Art. 6 *
 Scopo del ginnasio
 1
@@ -114,19 +123,19 @@ prestazioni scolastiche.
 Art. 7
 Obiettivo della scuola media di commercio *
 1
-La scuola media di commercio prepara alle professioni commerciali e al servizio
-amministrativo e dà agli allievi non solo le cognizioni fondamentali in materia, ma
-anche una buona cultura generale. Essa assegna diplomi commerciali. *
+La scuola media di commercio prepara gli allievi alle professioni commerciali e
+trasmette loro, oltre alle conoscenze specifiche di base, un'adeguata cultura generale.
+Essa si conclude conformemente alla legislazione della Confederazione e del Cantone con l'attestato federale di capacità di impiegato di commercio con maturità professionale. *
 2
 …*
 Art. 7bis *
-Obiettivo della scuola media di diploma
+Obiettivo della scuola specializzata *
 1
-La scuola media di diploma conferisce una buona cultura generale come prepara zione alla susseguente formazione professionale nel settore delle attività sociali ed
-educative e in quello delle professioni medico-sanitarie ausiliarie. La formazione si
-conclude con il diploma.
+La scuola specializzata conferisce una cultura generale pratica come preparazione
+ai successivi studi presso scuole universitarie professionali di lavoro sociale e di professioni sanitarie, nonché presso alte scuole pedagogiche. La formazione si conclude
+con l'attestato di scuola specializzata e la maturità professionale. *
 2
-Il Governo disciplina l'ottenimento della maturità professionale.
+…*
 Art. 8 *
 
 …
@@ -135,6 +144,9 @@ Art. 9 *
 
 …
 
+3
+
+425.000
 Art. 10
 Tassa scolastica
 1
@@ -147,18 +159,8 @@ cantonale possono avere vitto e alloggio in ambiente familiare contro versamento
 una retta modesta.2)
 Art. 12 *
 
-1)
-
-2)
-
 …
 
-Vedi l'ordinanza governativa sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione, CSC 425.120
-Vedi ordinanza governativa sui pensionati delle scuole cantonali, CSC 420.200
-
-3
-
-425.000
 3. Le scuole medie private
 Art. 13
 Nozione
@@ -166,20 +168,43 @@ Nozione
 Sono scuole medie private ai sensi della presente legge tutte quelle non dipendenti
 dal Cantone.
 Art. 14
-Riconoscimento dei diplomi
+Riconoscimento di attestati *
 1
-Il Governo può riconoscere i diplomi di maturità, commerciali e di scuola media di
-diploma rilasciati da scuole medie private del Cantone dei Grigioni, se sono garantite una ripartizione regionale equilibrata delle scuole medie e la loro esistenza, se la
-scuola offre garanzie per una buona educazione e formazione e le sue condizioni di
-ammissione e promozione nonché i programmi d'insegnamento sono conformi alle
-disposizioni concernenti la Scuola cantonale. Programmi d'insegnamento e regolamenti d'esame necessitano dell'approvazione del Governo. *
+Il Governo può riconoscere i diplomi di maturità e di scuola specializzata conseguiti presso scuole medie private, se sono garantite una ripartizione regionale equilibrata delle scuole medie e la loro esistenza, se la scuola offre garanzie per una buona
+educazione e formazione e se le sue condizioni di ammissione e promozione nonché
+i programmi d'insegnamento sono sostanzialmente conformi alle disposizioni concernenti la Scuola cantonale. Programmi d'insegnamento e regolamenti d'esame necessitano dell'approvazione del Governo. *
 2
 Gli esami finali hanno luogo nelle scuole medie private. Il Dipartimento dell'educazione vi delega esperti cantonali. *
 3
-I titoli di studio riconosciuti dal Cantone vengono firmati anche dal capo del Dipartimento dell'educazione.
+Gli attestati riconosciuti dal Cantone vengono firmati dall'autorità cantonale competente conformemente al diritto di rango superiore. *
 4
 Il Governo può richiedere alle autorità federali competenti di riconoscere anche in
 sede federale titoli di studio riconosciuti dal Cantone. *
+Art. 14bis *
+Scuole medie di commercio
+1
+Le scuole medie di commercio presso scuole medie private si concludono almeno
+con un attestato federale di capacità.
+
+1)
+
+2)
+
+4
+
+Vedi l'ordinanza governativa sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione, CSC 425.120
+Vedi ordinanza governativa sui pensionati delle scuole cantonali, CSC 420.200
+
+425.000
+2
+
+Il Governo può riconoscere dal punto di vista del diritto a sussidi le scuole medie di
+commercio, se sono rispettate le disposizioni del diritto federale e cantonale relative
+alla formazione professionale e alla cultura generale, se le condizioni di ammissione
+e di diploma corrispondono alle direttive cantonali e se la stabilità della scuola è garantita.
+3
+Il sussidio cantonale per allievo corrisponde al sussidio per allievo versato a scuole
+medie private.
 Art. 15 *
 
 Sussidi
@@ -196,20 +221,39 @@ Grigioni col consenso del rappresentante legale e per quanto almeno un genitore 
 loro morte subentra il domicilio di diritto civile del figlio.
 2
 Agli allievi per i quali il Cantone versa tali sussidi le scuole private possono richie dere una tassa scolastica nell'ambito dell'ordinanza governativa sulle tasse e i contributi dovuti dagli allievi della Scuola cantonale grigione.
-
-4
-
-425.000
 Art. 17
 c) Computo
 1
-I sussidi vengono versati annualmente alle singole scuole medie private per il numero di allievi computabile ai sensi dell'articolo 16. L'importo per allievo corrisponde all'ammontare delle spese nette che risultano al Cantone per un allievo della
-Scuola cantonale grigione. Nel calcolo delle spese si tiene conto dei costi per la nuova costruzione, la trasformazione completa e l'ampliamento di scuole con una forfettaria d'investimento pari al 9 per cento delle spese nette di esercizio. Le spese sono
-ricalcolate annualmente. *
+Il Cantone versa annualmente alle scuole medie private per ciascun allievo ai sensi
+dell'articolo 16 un sussidio composto dalla forfetaria d'esercizio e dalla forfetaria
+d'investimento. La forfetaria d'esercizio corrisponde alle spese nette che risultano al
+Cantone per un allievo della Scuola cantonale e a una forfetaria per spese ammini strative. La forfetaria d'investimento è a destinazione vincolata e ammonta a
+3009 franchi (stato 31 dicembre 2012, indice svizzero dei prezzi delle costruzioni
+nell'edilizia, indice base ottobre 2010 = 100 punti). Per l'inizio dell'anno scolastico
+nel quale sarà posto in esercizio un eventuale nuovo edificio con mensa/mediateca,
+la forfetaria d'investimento salirà a 3487 franchi. *
 2
-Per le scuole medie d'indirizzo esclusivamente commerciale il sussidio è stabilito
-dal Governo secondo il suo libero apprezzamento, ma non può essere superiore a
-quello del capoverso 1.
+Le scuole ricevono una forfetaria supplementare che con l'aumento del numero di
+allievi si riduce in modo lineare dal 15 per cento in caso di 30 allievi aventi diritto a
+sussidi fino al 2 per cento in caso di 300 allievi aventi diritto a sussidi. Per scuole
+con oltre 300 allievi aventi diritto a sussidi, la forfetaria supplementare ammonta al
+2 per cento. *
+
+5
+
+425.000
+4
+
+Per l'insegnamento nella prima lingua romancio o italiano in combinazione con una
+materia immersiva nella corrispondente lingua viene versata una forfetaria per le lingue dell'ammontare di 39 000 franchi per ciascun anno di scolarità (stato 31 dicembre 2013, indice nazionale dei prezzi al consumo, indice base dicembre 2010 =
+100 punti). *
+5
+Alle scuole medie i cui programmi di sostegno conformemente all'articolo 3quinquies
+sono stati approvati viene versata una forfetaria per talenti pari a 1000 franchi per allievo partecipante. *
+6
+La forfetaria d'esercizio viene ricalcolata ogni anno. La forfetaria d'investimento
+viene adeguata annualmente all'indice svizzero dei prezzi delle costruzioni. Le forfetarie per le lingue e per talenti vengono adeguate annualmente al rincaro secondo le
+direttive del Governo. *
 Art. 17bis *
 Sussidi a scuole di maturità per adulti
 1
@@ -218,17 +262,22 @@ Cantone dei Grigioni. I sussidi vengono concessi nei limiti dei mezzi stanziati 
 Art. 17ter *
 Sussidi a scuole medie nel Cantone del Ticino
 1
-Il Cantone può concedere dei sussidi per diplomati con domicilio di diritto civile
-nel Cantone dei Grigioni a scuole medie del Canton Ticino. I sussidi vengono concessi in via definitiva nei limiti dei mezzi stanziati annualmente nel preventivo.
+Il Cantone può concedere per allievi con almeno un genitore che ha il domicilio di
+diritto civile nel Cantone dei Grigioni sussidi a scuole medie del Cantone Ticino. I
+sussidi vengono concessi in via definitiva nei limiti dei mezzi stanziati annualmente
+nel preventivo. *
 Art. 18
-d) Riduzione o soppressione di sussidi
+Modifica dei sussidi, sanzioni *
 1
 Se il Cantone dovesse fondare scuole medie proprie in vallate già provviste di
 scuole medie private, il Gran Consiglio potrà ridurre o revocare i sussidi di queste
-ultime.
+ultime. *
 2
-Il sussidi possono essere soppressi se in una scuola media privata la gestione o
-l'insegnamento sono insoddisfacenti.
+I sussidi possono essere ridotti o revocati dal Governo se in una scuola media privata la gestione o la qualità dell'insegnamento sono insoddisfacenti. *
+3
+Le scuole medie che disattendono intenzionalmente alla presente legge o ad atti
+normativi basati su di essa sono punite dal Dipartimento con una multa fino a
+100 000 franchi. *
 
 4. Vie legali *
 Art. 18bis *
@@ -238,17 +287,18 @@ Nella procedura di ricorso il Dipartimento giudica:
 a)
 le decisioni concernenti il mancato superamento dell’esame di ammissione
 alle scuole medie grigionesi;
+6
+
+425.000
 b)
-le decisioni concernenti la mancata promozione nelle scuole medie grigionesi;
 c)
+
+le decisioni concernenti la mancata promozione nelle scuole medie grigionesi;
 le decisioni concernenti il mancato superamento dell’esame finale nelle scuole
 medie grigionesi.
 2
 Il termine di ricorso è di dieci giorni. *
 
-5
-
-425.000
 5. Esecuzione ed entrata in vigore *
 Art. 19
 Esecuzione
@@ -267,9 +317,9 @@ Da tal momento sono abrogate tutte le disposizioni in contraddizione con essa.
 
 1)
 
-6
-
 Le modifiche del diritto previgente non vengono indicate.
+
+7
 
 425.000
 
@@ -307,6 +357,36 @@ Decisione
 25.09.2012
 25.09.2012
 21.03.2013
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+
+8
 
 Entrata in vigore
 07.10.1962
@@ -341,6 +421,34 @@ Entrata in vigore
 01.12.2012
 01.12.2012
 01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Elemento
 atto normativo
@@ -375,6 +483,34 @@ Art. 9
 Art. 17bis
 Art. 17ter
 Art. 2 cpv. 1, 1.
+Art. 3ter
+Art. 3quater
+Art. 3quinquies
+Art. 4
+Art. 4 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 2
+Art. 5 cpv. 1, c)
+Art. 5 cpv. 2
+Art. 7 cpv. 1
+Art. 7bis
+Art. 7bis cpv. 1
+Art. 7bis cpv. 2
+Art. 14
+Art. 14 cpv. 1
+Art. 14 cpv. 3
+Art. 14bis
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17 cpv. 4
+Art. 17 cpv. 5
+Art. 17 cpv. 6
+Art. 17ter cpv. 1
+Art. 18
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 18 cpv. 3
 
 Cambiamento
 prima versione
@@ -409,15 +545,68 @@ abrogazione
 revisione totale
 revisione totale
 modifica
+introduzione
+introduzione
+introduzione
+modifica titolo
+modifica
+abrogazione
+abrogazione
+introduzione
+modifica
+abrogazione
+modifica
+modifica titolo
+modifica
+abrogazione
+modifica titolo
+modifica
+modifica
+introduzione
+modifica
+modifica
+introduzione
+introduzione
+introduzione
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
 
 Rimando AGS
 2005, 2724
 2005, 2724
 2006, 1797
 2006, 3315
--
-
-7
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
 
 425.000
 
@@ -431,32 +620,58 @@ Art. 2 cpv. 1, 1.
 Art. 2 cpv. 2
 Art. 2bis
 Art. 2bis cpv. 3
+Art. 3ter
+Art. 3quater
+Art. 3quinquies
 Art. 4
+Art. 4
+Art. 4 cpv. 1
+Art. 4 cpv. 1, a)
+Art. 4 cpv. 1, b)
+Art. 4 cpv. 2
 Art. 5
+Art. 5 cpv. 1, c)
+Art. 5 cpv. 2
 Art. 6
 Art. 7
 Art. 7 cpv. 1
+Art. 7 cpv. 1
 Art. 7 cpv. 2
 Art. 7bis
+Art. 7bis
+Art. 7bis cpv. 1
+Art. 7bis cpv. 2
 Art. 8
 Art. 9
 Art. 11
 Art. 12
+Art. 14
+Art. 14 cpv. 1
 Art. 14 cpv. 1
 Art. 14 cpv. 2
+Art. 14 cpv. 3
 Art. 14 cpv. 4
+Art. 14bis
 Art. 15
 Art. 16
 Art. 17 cpv. 1
+Art. 17 cpv. 1
+Art. 17 cpv. 2
+Art. 17 cpv. 4
+Art. 17 cpv. 5
+Art. 17 cpv. 6
 Art. 17bis
 Art. 17ter
+Art. 17ter cpv. 1
+Art. 18
+Art. 18 cpv. 1
+Art. 18 cpv. 2
+Art. 18 cpv. 3
 Titolo 4.
 Art. 18bis
 Art. 18bis cpv. 2
 Titolo 5.
 Art. 19bis
-
-8
 
 Decisione
 07.10.1962
@@ -467,25 +682,53 @@ Decisione
 22.04.2008
 25.04.2006
 21.12.2006
+30.06.2015
+30.06.2015
+30.06.2015
 12.03.1995
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 22.04.2008
+30.06.2015
+30.06.2015
 22.04.2008
 22.04.2004
 28.09.1986
+30.06.2015
 22.04.2008
 22.04.2008
+30.06.2015
+30.06.2015
+30.06.2015
 25.08.2005
 21.03.2012
 27.09.1998
 28.09.1986
+30.06.2015
 22.04.2008
+30.06.2015
 27.09.1998
+30.06.2015
 12.03.1995
+30.06.2015
 28.09.1986
 28.09.1986
 27.09.1998
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 25.09.2012
 25.09.2012
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
+30.06.2015
 10.08.2004
 10.08.2004
 02.09.2008
@@ -501,25 +744,53 @@ Entrata in vigore
 01.09.2008
 01.01.2007
 01.01.2007
+01.08.2015
+01.08.2015
+01.08.2015
 01.01.1996
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.09.2008
+01.08.2015
+01.08.2015
 01.09.2008
 01.09.2008
 01.08.1987
+01.08.2015
 01.09.2008
 01.09.2008
+01.08.2015
+01.08.2015
+01.08.2015
 01.09.2005
 01.08.2013
 01.08.1999
 01.08.1987
+01.08.2015
 01.09.2008
+01.08.2015
 01.08.1999
+01.08.2015
 01.01.1996
+01.08.2015
 01.08.1987
 01.08.1987
 01.08.1999
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.12.2012
 01.12.2012
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 15.08.2004
 15.08.2004
 01.09.2008
@@ -535,25 +806,53 @@ modifica
 modifica
 introduzione
 abrogazione
-revisione totale
-revisione totale
+introduzione
+introduzione
+introduzione
 revisione totale
 modifica titolo
 modifica
 abrogazione
+abrogazione
+introduzione
 revisione totale
+modifica
+abrogazione
+revisione totale
+modifica titolo
+modifica
+modifica
+abrogazione
+revisione totale
+modifica titolo
+modifica
 abrogazione
 abrogazione
+abrogazione
 revisione totale
 abrogazione
+modifica titolo
 modifica
 modifica
 modifica
+modifica
+modifica
+introduzione
 revisione totale
 revisione totale
 modifica
+modifica
+modifica
+introduzione
+introduzione
+introduzione
 revisione totale
 revisione totale
+modifica
+modifica titolo
+modifica
+modifica
+introduzione
 introduzione
 introduzione
 modifica
@@ -564,5 +863,39 @@ Rimando AGS
 2005, 2724
 2006, 1797
 2006, 3315
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
 2005, 2724
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
+2015-023
 -
+
+9
+
+425.000
+
+10
