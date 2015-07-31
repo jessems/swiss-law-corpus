@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.2"
 title: "Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/99799/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/99811/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19507"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 Loi
 sur le personnel de la scolarité obligatoire et de
 l'enseignement secondaire du deuxième degré
-général et professionnel
+général et professionnel (LPSO)
 du 14 septembre 2011
 Le Grand Conseil du canton du Valais
 vu les articles 31 alinéa 1 chiffre 1 et 42 alinéa 1 de la Constitution cantonale;
@@ -30,7 +30,7 @@ Art. 1
 Objet et but
 1
 La présente loi régit les rapports de service – de droit public – des
-ensei-gnants, des directeurs et recteurs (ci-après: les directeurs), des titulaires
+enseignants, des directeurs et recteurs (ci-après: les directeurs), des titulaires
 d’autres fonctions hiérarchiques ainsi que des inspecteurs de la scolarité
 obligatoire (y c. école enfantine) et de l’enseignement secondaire du deuxième
 degré général et professionnel (ci-après: le personnel). Sont cependant
@@ -133,7 +133,7 @@ Le Conseil d’Etat peut engager des inspecteurs dont le mandat et les missions
 sont fixés dans un cahier des charges défini par le Département.
 Art. 11
 Mise au concours
-ut poste vacant dans une école/établissement doit être mis au concours au
+Tout poste vacant dans une école/établissement doit être mis au concours au
 moins dans le Bulletin officiel.
 Art. 12
 Conditions d’engagement
@@ -175,7 +175,7 @@ d’ordonnance, au chef du Département.
 
 400.2
 -4Les enseignants en charge d’une fonction pédagogique particulière
-(anima-teurs, mandataires) sont engagés par le Département sur proposition
+(animateurs, mandataires) sont engagés par le Département sur proposition
 des Services concernés.
 2
 
@@ -752,20 +752,19 @@ Engagement à l’essai
 En règle générale, le personnel enseignant est engagé à l’essai pour une
 année.
 2
-L’autorité compétente peut prolonger d’un an l’engagement à l’essai pour
-permettre à l’intéressé d’améliorer ses prestations pédagogiques ou son
-comportement. La prolongation est notifiée pour le 1er mars.
+L'autorité compétente peut prolonger d'un an l'engagement à l'essai pour
+permettre à l'intéressé d'améliorer ses prestations pédagogiques ou son
+comportement. La prolongation est notifiée pour le 1er mai.1
 3
 Elle peut exempter un enseignant de l’engagement à l’essai et l’engager
 directement pour une durée indéterminée si l’intéressé est au bénéfice d’une
 expérience professionnelle de cinq ans complets d’enseignement et qu’il était
 engagé pour une telle durée au poste antérieur.
 4
-Pendant la durée de l’engagement à l’essai, la résiliation des rapports de
-service ne peut, en principe, intervenir de part et d’autre que pour la fin de
-l’année administrative, par décision respectivement avis notifiés pour le 1er
-mars au plus tard. Ces échéances peuvent être modifiées moyennant entente
-entre les parties.
+Pendant la durée de l'engagement à l'essai, la résiliation des rapports de
+service ne peut, en principe, intervenir de part et d'autre que pour la fin de
+l'année administrative, par décision notifiée pour le 1er mai au plus tard. Ces
+échéances peuvent être modifiées moyennant entente entre les parties.1
 Art. 61
 Engagement pour une durée indéterminée
 1
@@ -774,10 +773,10 @@ durée indéterminée.
 2
 L’engagement pour une durée indéterminée, qui se fonde notamment sur un
 rapport circonstancié de la direction et de l’inspecteur, fait l’objet d’une
+nouvelle décision écrite de l’autorité compétente.
 
 400.2
-- 14 nouvelle décision écrite de l’autorité compétente.
-Art. 62
+- 14 Art. 62
 Engagement pour une durée déterminée
 Au terme de l’engagement à l’essai et dans la mesure où la personne donne
 satisfaction, l’engagement pour une période déterminée est en principe
@@ -794,14 +793,30 @@ c) trois mois après la disparition de l’intéressé en danger de mort ou rest
 sans donner de nouvelles;
 d) à l’expiration du temps d’engagement à durée déterminée; la prolongation
 de l’engagement est réservée.
-Art. 64
+Art. 64 1
 
 Résiliation ordinaire par l’autorité compétente d’un engagement de
 durée indéterminée
-Pendant l’engagement de durée indéterminée, l’autorité compétente peut, pour
-motifs objectivement fondés, résilier les rapports de service pour la fin d’une
-année administrative moyennant décision notifiée pour le 1er mars au plus
-tard.
+1
+Pendant l'engagement de durée indéterminée, l'autorité compétente peut,
+pour motifs objectivement fondés, résilier les rapports de service pour la fin
+d'une année administrative moyennant décision notifiée pour le 1er mai au
+plus tard.
+2
+Un tel motif existe notamment dans les cas suivants:
+a) manquements répétés ou persistants dans les prestations et/ou le
+comportement;
+b) aptitudes ou capacités insuffisantes à accomplir les tâches liées à la
+fonction;
+c) disparition de l'une des conditions d'engagement fixées dans l'ordonnance
+ou dans la décision d'engagement.
+3
+En cas d'incapacité de travail, par suite de maladie ou d'accident durant le
+délai de résiliation, le délai légal de 4 mois est prolongé d'une durée égale au
+nombre de jours effectifs d'incapacité, mais au maximum de 30 jours au cours
+de la première année de service, de 90 jours au cours des deuxième et
+troisième années de service ainsi que de 180 jours à partir de la quatrième
+année de service.
 Art. 65
 
 Résiliation par l’autorité compétente d’un engagement de durée
@@ -813,24 +828,28 @@ Art. 66
 Démission
 1
 Le personnel engagé pour une durée indéterminée peut donner sa démission
-pour la fin de l’année administrative en cours par avis notifié pour le 1er mars
-au plus tard.
-2
-Sur demande de l’intéressé, l’autorité compétente peut accepter une
+pour la fin de l'année administrative en cours par avis notifié pour le 1er mai
+au plus tard.1
+
+400.2
+- 15 Sur demande de l’intéressé, l’autorité compétente peut accepter une
 démission en cours d’année scolaire, pour autant que l’enseignement n’ait pas
 à en souffrir.
+2
+
 Art. 67
 Suppression de poste
 1
-En cas de suppression totale ou partielle d’un poste les rapports de service du
+En cas de suppression totale ou partielle d'un poste, les rapports de service du
 personnel engagé pour une durée déterminée ou indéterminée peuvent être
-résiliés ou réduits par décision notifiée pour le 1er mars au plus tard.
+résiliés ou réduits pour la fin d'une année administrative par décision notifiée
+pour le 1er mai au plus tard. Si la décision intervient au-delà de cette date, le
+délai de résiliation est de quatre mois pour la fin d'un mois à compter de la
+date de notification.1
 2
 Dans ces cas, l’autorité compétente propose, si possible, un autre poste
 correspondant dans le degré considéré à la personne concernée.
-
-400.2
-- 15 Art. 68
+Art. 68
 Résiliation pour justes motifs
 1
 L’autorité compétente peut résilier en tout temps pour justes motifs
@@ -873,13 +892,16 @@ d’un directeur.
 3
 Le directeur assume la responsabilité soit d’une école primaire soit d’un cycle
 d’orientation, soit des deux.
-4
-A ce titre, il exerce son autorité sur l’ensemble des enseignants et des élèves
+
+400.2
+- 16 A ce titre, il exerce son autorité sur l’ensemble des enseignants et des élèves
 conformément aux dispositions de l’ordonnance et de ses cahiers des charges.
 5
 Un responsable de centre doit être engagé exceptionnellement lorsque les
 conditions locales respectivement régionales ou d’effectifs ne permettent pas
 l’engagement d’un directeur.
+4
+
 Art. 71
 
 Autorité d’engagement des directeurs des écoles ou des
@@ -889,9 +911,7 @@ L’autorité communale ou intercommunale engage, respectivement licencie, le
 directeur ou le responsable de centre.
 2
 Le directeur donne son préavis sur les candidats à une fonction hiérarchique.
-
-400.2
-- 16 Art. 72
+Art. 72
 Direction des écoles du deuxième degré général et professionnel
 Les établissements cantonaux de l’enseignement secondaire du deuxième
 degré général et professionnel sont placés sous la responsabilité d’un directeur
@@ -930,9 +950,11 @@ Attributions et autonomie
 1
 Le directeur assume la responsabilité générale de l’école pour laquelle il est
 engagé.
-2
-L’ordonnance et les cahiers des charges de la direction précisent les
+
+400.2
+- 17 L’ordonnance et les cahiers des charges de la direction précisent les
 attributions.
+2
 
 Chapitre 6: Conseillers pédagogiques
 Art. 79
@@ -946,9 +968,7 @@ spécialisé et à les superviser.
 Ils collaborent notamment avec les parents, les inspecteurs scolaires, les
 autorités communales ou intercommunales et les responsables des jeunes
 ayant des besoins particuliers.
-
-400.2
-- 17 Art. 80
+Art. 80
 Rapports de service
 Les rapports de service des conseillers pédagogiques sont régis par les mêmes
 dispositions que ceux des inspecteurs, sous réserve des dispositions prévues
@@ -988,7 +1008,9 @@ Art. 84
 Conditions d’engagement
 1
 Le candidat à la fonction d'inspecteur doit remplir les conditions suivantes:
-a) faire preuve des qualités humaines et des compétences professionnelles
+
+400.2
+- 18 a) faire preuve des qualités humaines et des compétences professionnelles
 requises;
 b) posséder les titres exigés par la loi ou reconnus équivalents pour
 l'enseignement;
@@ -1004,9 +1026,7 @@ a) le temps de travail annuel;
 b) l'horaire de travail quotidien;
 c) le droit aux vacances;
 d) les mesures disciplinaires.
-
-400.2
-- 18 Art. 86
+Art. 86
 Rattachement administratif
 Le Département fixe la subordination de l'inspecteur.
 Art. 87
@@ -1038,7 +1058,9 @@ Art. 91
 Procédure
 La procédure de recours est régie par la loi sur la procédure et la juridiction
 administratives.
-Art. 92
+
+400.2
+- 19 Art. 92
 Modifications du droit en vigueur
 1. La loi d’application sur la Haute Ecole spécialisée Valais (HES/VS) du
 22 septembre 1999 est modifiée comme suit:
@@ -1049,9 +1071,7 @@ Modifications du droit en vigueur
 3. La loi concernant la Haute Ecole pédagogique du Valais (HEP-VS) du
 4 octobre 1996 est modifiée comme suit:
 (Les modifications peuvent être consultées au RS/VS No 419.1)
-
-400.2
-- 19 4. La loi fixant le traitement du personnel des écoles de formation
+4. La loi fixant le traitement du personnel des écoles de formation
 professionnelle supérieure du 17 novembre 1988 est modifiée comme suit:
 (Les modifications peuvent être consultées au RS/VS No 417.03)
 5. La loi concernant la création d’un centre de formation pédagogique et
@@ -1066,12 +1086,26 @@ de la loi sur l’instruction publique du 4 juillet 1962;
 b) le règlement concernant les conditions d’engagement du personnel
 enseignant des écoles primaires et secondaires du 20 juin 1963.
 Ainsi adopté en deuxième lecture en séance du Grand Conseil, à Sion, le 14
-septembre 2011.1
+septembre 2011.
 Le président du Grand Conseil: Jean-Albert Ferrez
 Le chef du Service parlementaire: Claude Bumann
 
+400.2
+- 20 Intitulé et modifications
+Loi sur le personnel de la scolarité
+obligatoire et de l'enseignement secondaire
+du deuxième degré général et professionnel
 1
+Modification du 18 décembre 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 1er septembre 2012 selon l'arrêté du Conseil d'Etat du 23 décembre 2011 (BO No 52/2011
+Publication
+BO No 52/2011
+BO No 5/2015; BO
+No 24/2015
+
+Entrée en
+vigueur
+01.09.2012
+01.08.2015
