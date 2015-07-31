@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "312.11"
 title: "Vollzugsverordnung zum Gesetz über die Volksschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/181188/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/181190/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32129"
 format: "pdf"
 ---
 
-312.11 Vollzugsverordnung zum Gesetz über die Volksschule (Volksschulverordnung, VSV 24 )
+312.11 Vollzugsverordnung zum Gesetz über die Volksschule (Volksschulverordnung, VSV) 24
 vom 1. Juli 2003 1
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung von Art. 76 des Gesetzes vom 17. April 2002
@@ -341,7 +341,7 @@ C.
 Primarstufe
 Stundentafel, Unterrichtsfächer
 
-1 Die wöchentliche Unterrichtszeit der Primarschule wird gemäss der folgenden Stundentafel gegliedert: 20
+1 Die wöchentliche Unterrichtszeit der Primarschule wird gemäss der folgenden Stundentafel gegliedert: 29
 
 Fach / Klasse
 
@@ -353,15 +353,7 @@ Fach / Klasse
 
 4.
 
-5.
-
-6.
-
 1.
-
-1
-
-1
 
 1
 
@@ -380,120 +372,68 @@ Mensch und Umwelt
 3.
 
 Sprachen:
-–
+– Deutsch
 
-Deutsch
+4
 
-–
+4
 
-Englisch
+4
 
-–
+4
 
-Französisch
+5.5
 
+5.5
+
+5.5
+
+5.5
+
+3
+
+3
+
+– Englisch
+– Französisch
 4.
 
 Mathematik
 
+5.5
+
+5.5
+
+5.5
+
+5.5
+
 5.
 
 Gestalten / Musik / Bewegung
-–
-
-Bildnerisches Gestalten
-
-–
-
-Musik
-
-–
-
-Technisches Gestalten
-
-–
-
-Sport
-
-4
-
-4
-
-4
-
-4
-
-4
-
-4
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-3
-
-3
-
-2
-
-2
-
-2
-
-2
-
-5
+}6
 
 }6
 
-5
+2
 
-}6
+2
 
-5
-
-5
-
-5
-
-5
+– Musik
 
 2
 
 2
 
-2
+– Technisches Gestalten
 
 2
 
 2
 
-2
+– Bildnerisches Gestalten
 
-1
-
-1
-
-2
-
-2
-
-3
-
-3
-
-3
-
-3
+– Sport
 
 3
 
@@ -505,20 +445,15 @@ Sport
 
 Lektionen je Woche
 
-24
+25
 
-24
-
-27
-
-27
+25
 
 28
 
 28
 
-zusätzliche individuelle Förderung gemäss § 28
-maximal
+zusätzliche individuelle Förderung gemäss § 28 maximal
 
 2
 
@@ -528,14 +463,9 @@ maximal
 
 2
 
-zusätzliche konfessioneller Religionsunterricht
-gemäss § 10 maximal
+zusätzliche konfessioneller Religionsunterricht gemäss § 10 maximal
 
 1
-
-2
-
-2
 
 2
 
@@ -614,25 +544,14 @@ Fachbereich
 
 2. Klasse
 
-Pflichtfach
-
-Pflichtfach
-
 3. Klasse
-Wahlfach
 
 Pflichtfach
 
-Wahlfach
+Pflichtfach
 
-Mensch und Umwelt
-
-2.
-
-–
-
-Lebenskunde, Beruf und
-Wirtschaft, Klassenstunde
+– Lebenskunde, Beruf und Wirtschaft,
+Klassenstunde
 
 2
 
@@ -640,10 +559,7 @@ Wirtschaft, Klassenstunde
 
 2
 
-–
-
-Geographie, Geschichte und
-Naturlehre
+– Geographie, Geschichte und Naturlehre
 
 6
 
@@ -651,111 +567,78 @@ Naturlehre
 
 6
 
-–
+Wahlfach
 
-Hauswirtschaft
+Pflichtfach
 
-–
+Mensch und Umwelt
 
-Tastaturschreiben
-
-–
-
-Informatik
+– Hauswirtschaft
+– Tastaturschreiben
 
 4
-
-2
-4
-
 1
-1
+
+– Informatik
+2.
 
 1
 
 Sprachen:
+– Deutsch
 
+4
+
+4
+
+4
+
+– Französisch
+
+3
+
+A: 3
+
+B: 3*
+
+A: 3
+
+– Englisch
+
+3
+
+A: 3
+
+B: 3*
+
+A: 3
+
+– Italienisch
 3.
-
-–
-
-Deutsch
-
-4
-
-4
-
-4
-
-–
-
-Französisch
-
-3
-
-A: 3
-
-B: 3*
-
-A: 3
-
-B: 3*
-
-–
-
-Englisch
-
-3
-
-A: 3
-
-B: 3*
-
-A: 3
-
-B: 3*
-
-–
-
-Italienisch
-
-3
 
 Gestalten, Musik und Sport
 
 4.
 
-–
-
-Musik
+– Musik
 
 1
 
 2**
 
-2
-
-–
-
-Bildnerisches Gestalten
+– Bildnerisches Gestalten
 
 2
 
 2**
 
-2
-
-–
-
-Technisches Gestalten
+– Technisches Gestalten
 
 3
 
 2
 
-–
-
-Sport
+– Sport
 
 3
 
@@ -769,20 +652,6 @@ Sport
 
 5
 
-3
-
-Mathematik
-–
-
-Mathematik
-
-–
-
-Technisches Zeichnen
-
-minimale Unterrichtszeit
-
-2
 A: 33
 
 A: 31
@@ -790,8 +659,6 @@ A: 31
 A: 2
 
 A: 26
-
-A: 6
 
 B: 33
 
@@ -801,35 +668,35 @@ B: 5
 
 B: 20
 
-B: 9
-
-konfessioneller Religionsunterricht
-gemäss § 10, zusätzlich bis zu
-
 2
 
 2
 
+Mathematik
+– Mathematik
+– Technisches Zeichnen
+
+minimale Unterrichtszeit
+
+konfessioneller Religionsunterricht gemäss § 10,
+zusätzlich bis zu
 *
 
 Wahlpflicht gemäss § 34 Abs. 1
-
-***
 
 **
 
 Wahlpflicht gemäss § 34 Abs. 2
 
-A/B:
-
-§ 33
-
-Förder- und Stützangebote
-
-2
+***
 
 Anrechnung zusätzlicher Sportangebote gemäss § 35a
+
+A/B:
+
 Unterricht in Stammklasse oder Niveaugruppe A beziehungsweise B
+
+2
 
 § 33
 
@@ -904,10 +771,6 @@ Schulrat der Wohngemeinde ein viertes Werkschuljahr genehmigen.
 E. 24
 
 Heilpädagogische Schule
-
-§ 35e
-
-Aufgaben
 
 § 35e
 
@@ -1045,8 +908,8 @@ Schulweg
 
 1 Die Schülerinnen und Schüler benutzen nach Möglichkeit öffentliche Verkehrsmittel.
 2 Die Schulleitung organisiert nach erfolgter Kostengutsprache aufgrund einer Einigung oder eines Entscheides
-gemäss Art. 68 Abs. 2 des Volksschulgesetzes 2 den Transport.
 
+gemäss Art. 68 Abs. 2 des Volksschulgesetzes 2 den Transport.
 III. 24
 A.
 
@@ -1121,7 +984,6 @@ Verstärkte sonderpädagogische Massnahmen
 
 1 Erweisen sich die vor der Einschulung oder die in der Regelschule getroffenen Massnahmen als ungenügend, ist
 aufgrund der Ermittlung des individuellen Bedarfs über die Anordnung verstärkter sonderpädagogischer Massnahmen zu
-
 entscheiden.
 2 Verstärkte Massnahmen zeichnen sich durch einzelne oder alle der folgenden Merkmale aus:
 
@@ -1292,8 +1154,8 @@ Heilpädagogik, Therapie (Logopädie und Psychomotorik) und persönliche Assiste
 1 Die persönliche Assistenz übernimmt Betreuungsaufgaben, die notwendig sind, um der oder dem Lernenden mit
 einer Behinderung die Teilnahme am Unterricht zu ermöglichen. Diese Betreuungsaufgaben umfassen je nach
 persönlichem Bedarf unterrichtsbegleitende, unterstützende oder pflegerische Tätigkeiten.
-2 Art und Umfang der persönlichen Assistenz werden im Rahmen des Abklärungsverfahrens festgelegt.
 
+2 Art und Umfang der persönlichen Assistenz werden im Rahmen des Abklärungsverfahrens festgelegt.
 3 Die persönliche Assistenz wird durch Personen ausgeführt, die über die notwendigen Voraussetzungen für ihre
 Tätigkeit verfügen. Sie wird von der Gemeinde angestellt. Die Kosten trägt der Kanton.
 4 Lektionen für die persönliche Assistenz werden bei der Berechnung von verstärkten Massnahmen als halbe
@@ -1386,8 +1248,8 @@ Beurteilung des Arbeits- und Sozialverhaltens 28
 1 Im Arbeitsverhalten werden die Lernziele "selbständig arbeiten", "sorgfältig arbeiten", "sich aktiv am Unterricht
 beteiligen" und "eigene Fähigkeiten realistisch einschätzen" beurteilt.
 2 Im Sozialverhalten werden die Lernziele "mit anderen Zusammenarbeiten", "konstruktiv mit Kritik umgehen",
-"respektvoll mit anderen umgehen" und "Regeln einhalten" beurteilt.
 
+"respektvoll mit anderen umgehen" und "Regeln einhalten" beurteilt.
 3 Die Lernziele im Arbeits- und Sozialverhalten werden mit den Prädikaten "vollumfänglich erfüllt", "mehrheitlich erfüllt",
 "teilweise erfüllt" und "nicht erfüllt" beurteilt.
 4 Die Beurteilung der Schülerinnen und Schüler im Arbeits- und Sozialverhalten erfolgt durch die Klassenlehrperson.
@@ -1547,7 +1409,6 @@ während des Schuljahres, Fremdsprachigkeit, den Besuch des Deutschunterrichts f
 Absenzen
 
 1 In der Primarschule werden entschuldigte und unentschuldigte Absenzen in Anzahl Halbtagen eingetragen. Längere
-
 Abwesenheiten werden in der Rubrik "Bemerkungen" begründet. 28
 2 In der Orientierungsschule werden entschuldigte Absenzen in Anzahl Halbtagen eingetragen, unentschuldigte
 Absenzen in Anzahl Lektionen.
@@ -1578,7 +1439,6 @@ Auf der Primarstufe gibt es die Promotionsbereiche Deutsch, Mathematik sowie Men
 2. Beförderung in die nächste Klasse
 
 Schülerinnen und Schüler der Primarstufe, die am Ende des 2. Semesters eines Schuljahres in zwei der drei
-
 Promotionsbereiche genügende Beurteilungen vorweisen, steigen in die nächste Klasse auf.
 § 56
 
@@ -1673,7 +1533,6 @@ Ende des Schuljahres schriftlich darüber zu informieren.
 2. Rückversetzung
 
 Eine Rückversetzung in die nächsttiefere Klasse ist im gegenseitigen Einvernehmen jederzeit möglich.
-
 § 62
 
 3. Nichtpromotion
@@ -1764,8 +1623,8 @@ berücksichtigen.
 Privatschulen
 
 Für den Übertritt von Schülerinnen und Schülern, die eine Privatschule besucht haben, richtet sich das Verfahren
-sinngemäss nach § 63–§ 82.
 
+sinngemäss nach § 63–82.
 2.
 
 Übertrittsverfahren
@@ -1821,6 +1680,7 @@ Orientierungsschule übertreten.
 Zuweisung zu den Stammklassen der Kooperativen Orientierungsschule
 
 1 Für den Eintritt in die Stammklasse A ist in den drei Leistungsbereichen Deutsch mündlich, Deutsch schriftlich sowie
+
 Mensch und Umwelt im Durchschnitt der beiden massgebenden Semesterzeugnisse die Note 4.8 erforderlich. 27
 2 Schülerinnen und Schüler, die diese Bedingung nicht erfüllen, treten in die Stammklasse B ein. Vorbehalten bleibt §
 
@@ -1848,8 +1708,8 @@ Die Lehrperson teilt den Eltern ihre Zuweisungsempfehlung schriftlich mit. Der T
 Anmeldung durch die Eltern
 
 Die Eltern melden ihr Kind bis zum Termin gemäss Zeitplan der Übertrittskommission für den von ihnen gewünschten
-Schultyp an. Die Anmeldungen werden von der Lehrperson entgegen genommen und an die Schulleitung weitergeleitet.
 
+Schultyp an. Die Anmeldungen werden von der Lehrperson entgegen genommen und an die Schulleitung weitergeleitet.
 § 80
 
 Verfahren bei Uneinigkeit
@@ -1944,8 +1804,8 @@ Wechsel in einem Fach vom Niveau B ins Niveau A
 1. Voraussetzungen
 
 Voraussetzung für ein Gesuch auf probeweisen Wechsel sind gute bis sehr gute Leistungen im betreffenden Fach im
-Niveau B während mindestens zehn Schulwochen sowie der Wille, Rückstände im Lernstoff aufzuarbeiten.
 
+Niveau B während mindestens zehn Schulwochen sowie der Wille, Rückstände im Lernstoff aufzuarbeiten.
 § 87
 
 2. Gesuch
@@ -2028,10 +1888,11 @@ die Vermittlung von Kenntnissen über medizinische und gesundheitsbezogene Theme
 verantwortungsvollen Gesundheitsverhaltens in allen Lebensbereichen;
 
 2. 18
-3.
 
 das rechtzeitige Erkennen von gesundheitlichen Problemen durch Untersuchungen des allgemeinen
 Gesundheitszustandes sowie der Zähne;
+
+3.
 
 die Durchführung vorbeugender Massnahmen.
 
@@ -2142,6 +2003,7 @@ organisiert oder vermittelt Weiterbildungsveranstaltungen für die schulärztlic
 Mitwirkung der Lehrpersonen
 
 1 Die Lehrpersonen wirken bei der Organisation und Durchführung von schulärztlichen Massnahmen mit.
+
 2 Sie haben insbesondere:
 
 1.
@@ -2227,6 +2089,7 @@ der Klassenlehrperson während einer Doppellektion eine Gesundheitsberatung durc
 dem Schularzt beziehungsweise ihrer Ärztin oder ihrem Arzt zur Klärung gesundheitlicher Probleme oder persönlicher
 Fragen.
 3 Sie erhalten einen Gutschein für das Individualgespräch.
+
 4 Der Gutschein kann von der Schülerin oder dem Schüler spätestens bis zum 30. Juni eingelöst werden.
 
 § 124
@@ -2320,10 +2183,11 @@ Kontrolle 18
 1 Die Schulzahnärztin oder der Schulzahnarzt meldet der Klassenlehrperson vernachlässigte Fälle.
 2 Die Klassenlehrperson kontrolliert anhand des Schulzahnpflegehefts, ob die Schülerinnen und Schüler mit einem
 festgestellten Zahnschaden behandelt worden sind.
+
 3 Eltern, welche ihr Kind innerhalb des vorgegebenen Zeitraums keiner Behandlung zugeführt haben, werden von der
 Schulleitung oder der Klassenlehrperson auf die Notwendigkeit einer Behandlung gemäss dem Befund im
-
 Zahnpflegeheft hingewiesen.
+
 § 133
 
 Zahnbehandlung
@@ -2412,9 +2276,8 @@ je ¼ Std.: 23 TP;
 3.
 
 Reihenuntersuchung in der Praxis
-je Schülerin bzw. Schüler:
 
-6 TP.
+je Schülerin bzw. Schüler: 6 TP.
 
 2 Bei mehr als 15 Schülerinnen oder Schülern je Stunde wird der Tarif nach Zeitaufwand verrechnet. 18
 
@@ -2465,7 +2328,13 @@ Stundentafel 20
 
 § 144b
 
-Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122–§ 122c wird erst wirksam ab dem Schuljahr 2006/07.
+Die ärztliche Untersuchung im 1. Schuljahr gemäss § 122–122c wird erst wirksam ab dem Schuljahr 2006/07.
+Übergangsbestimmung zur Änderung vom 27. Mai 2014 29
+
+§ 144c
+
+Für die 1. bis 4. Klasse beträgt die wöchentliche Unterrichtszeit in den Fächern Deutsch und Mathematik bis zum Ende
+des Schuljahres 2015/2016 je 5 Lektionen.
 § 145
 
 Aufhebung bisherigen Rechts
@@ -2618,3 +2487,7 @@ Fassung gemäss Regierungsratsbeschluss vom 22. Juni 2010, A 2010, 1266; in Kraf
 28
 
 Fassung gemäss Regierungsratsbeschluss vom 28. Februar 2012, A 2012, 371; in Kraft seit 1. August 2012
+
+29
+
+Fassung gemäss Regierungsratsbeschluss vom 27. Mai 2014, A 2014, 1004; in Kraft seit 1. August 2015
