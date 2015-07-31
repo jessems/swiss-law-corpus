@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.001"
 title: "Verordnung des Erziehungsrates betreffend die Kindergärten"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/72999/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/73002/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14439"
 format: "pdf"
 ---
@@ -116,16 +116,11 @@ III. Organisation
 
 14)
 
-2)
+17)
 
 § 8
-1 In Kindergärten mit mindestens 16 Kindern beträgt die wöchentli- Unterrichtszeit
-8)
-che Unterrichtszeit für die Kindergärtnerin 22 volle Stunden.
-2 Bei Kindergärten mit weniger als 16 Kindern ergibt sich die Unterrichtszeit für die Kindergärtnerin aus dem jeweils gültigen Regierungsratsbeschluss über die Bewilligungspraxis für die Lektionen8)
-zuteilung am Kindergarten und an der Volksschule.
-3... 13)
-4... 13)
+Die Unterrichtszeit für die Kindergärtnerin ergibt sich aus dem je- Unterrichtszeit
+weils gültigen Regierungsratsbeschluss über die Bewilligungspraxis für die Lektionenzuteilung am Kindergarten und an der Volksschule.
 § 9
 
 9)
@@ -155,7 +150,7 @@ kantonalen Erziehungsberatungsstelle.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2015
+1/2016
 
 3
 
@@ -188,27 +183,39 @@ chen und in die kantonale Gesetzessammlung aufzunehmen.
 Vom Regierungsrat genehmigt am 19. November 1985.
 
 Fussnoten:
-1) SHR 410.100.
-2) Fassung gemäss ERB vom 5. Juli 1990, in Kraft getreten am 1. August 1990 (Amtsblatt 1990, S. 763).
-3) SHR 410.110.
-5) SHR 180.100.
-6) SHR 172.200.
-7) Amtsblatt 1985, S. 993.
-8) Fassung gemäss ERB vom 25. Juni 2003, in Kraft getreten am
-1. August 2003 (Amtsblatt 2003, S. 1077).
-9) Aufgehoben durch ERB vom 25. Juni 2003, in Kraft getreten am
-1. August 2003 (Amtsblatt 2003, S. 1077).
-10) Fassung gemäss ERB vom 23. Juni 2004, in Kraft getreten am
-1. August 2004 (Amtsblatt 2004, S. 935).
-13) Aufgehoben durch ERB vom 31. Mai 2006, in Kraft getreten am
-1. August 2006 (Amtsblatt 2006, S. 750).
-14) Aufgehoben durch ERB vom 25. Juni 2014, in Kraft getreten am
-1. August 2014 (Amtsblatt 2014, S. 964).
-15) Fassung gemäss ERB vom 25. Juni 2014, in Kraft getreten am
-1. August 2014 (Amtsblatt 2014, S. 964).
-16) heute: während der gesamten Kindergartenzeit (vgl. Art. 17 und 17a
-des Schulgesetzes [SHR 410.100]).
+1)
+3)
+5)
+6)
+7)
+9)
+10)
+13)
+14)
+15)
+16)
+17)
 
 4
+
+SHR 410.100.
+SHR 410.110.
+SHR 180.100.
+SHR 172.200.
+Amtsblatt 1985, S. 993.
+Aufgehoben durch ERB vom 25. Juni 2003, in Kraft getreten am
+1. August 2003 (Amtsblatt 2003, S. 1077).
+Fassung gemäss ERB vom 23. Juni 2004, in Kraft getreten am
+1. August 2004 (Amtsblatt 2004, S. 935).
+Aufgehoben durch ERB vom 31. Mai 2006, in Kraft getreten am
+1. August 2006 (Amtsblatt 2006, S. 750).
+Aufgehoben durch ERB vom 25. Juni 2014, in Kraft getreten am
+1. August 2014 (Amtsblatt 2014, S. 964).
+Fassung gemäss ERB vom 25. Juni 2014, in Kraft getreten am
+1. August 2014 (Amtsblatt 2014, S. 964).
+heute: während der gesamten Kindergartenzeit (vgl. Art. 17 und 17a
+des Schulgesetzes [SHR 410.100]).
+Fassung gemäss ERB vom 24. Juni 2015, in Kraft getreten am
+1. August 2015 (Amtsblatt 2015, S. 906).
 
 Schaffhauser Rechtsbuch 1997
