@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "172.111"
 title: "Décret d'organisation du Gouvernement et de l'administration cantonale"
 lang: "fr"
-version: "2015-06-01"
-source: "https://www.lexfind.ch/tolv/48761/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/48763/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9197"
 format: "pdf"
 ---
@@ -713,27 +713,46 @@ SECTION 3 : Office de l'environnement55)
 Attributions
 
 Art. 5555) L'Office de l'environnement a les attributions suivantes :
-a) élaboration, en collaboration avec le Service juridique, de la législation
-relative à la protection de l'environnement, des eaux, de la nature et du
-paysage, à l'approvisionnement en eau, à l'utilisation des eaux, aux cours
-d'eau, aux produits chimiques, à la forêt, à la chasse et à la pêche;
-b) exécution des tâches découlant de la législation fédérale et cantonale;
-c) examen des projets et des demandes de subventions dans les domaines
-précités;
-d) exercice et surveillance de la police dans les domaines relevant de sa
-compétence;
-e) exécution des mesures de protection des réserves naturelles et des objets
-d'importance nationale ou régionale;
-f) gestion et surveillance des forêts de l'Etat;
-g) surveillance technique et financière de la gestion des forêts appartenant à
-d'autres collectivités publiques et haute surveillance sur les forêts privées;
-h) surveillance des gravières et des carrières;
-i) administration de la régale des mines;
-j) toute autre attribution conférée par la législation.
+a)
 
+b)
+c)
+d)
+e)
+f)88)
+g)
+
+h)
+i)
+j)
 Siège
 
+élaboration, en collaboration avec le Service juridique, de la législation
+relative à la protection de l'environnement, des eaux, de la nature et du
+paysage, à l'approvisionnement en eau, à l'utilisation des eaux, aux
+cours d'eau, aux produits chimiques, à la forêt, à la chasse et à la
+pêche;
+exécution des tâches découlant de la législation fédérale et cantonale;
+examen des projets et des demandes de subventions dans les
+domaines précités;
+exercice et surveillance de la police dans les domaines relevant de sa
+compétence;
+exécution des mesures de protection des réserves naturelles et des
+objets d'importance nationale ou régionale;
+gestion et surveillance des forêts de l'Etat, sous réserve de l'article 28a
+de la loi sur les forêts89);
+surveillance technique et financière de la gestion des forêts appartenant
+à d'autres collectivités publiques et haute surveillance sur les forêts
+privées;
+surveillance des gravières et des carrières;
+administration de la régale des mines;
+toute autre attribution conférée par la législation.
+
 Art. 5656)
+
+13
+
+172.111
 
 Commissions
 
@@ -741,12 +760,8 @@ Art. 5755) A l'Office de l'environnement sont adjointes :
 a) la commission de la protection de la nature et du paysage;
 b) la commission de la faune;
 c) la commission de la pêche.
-
-13
-
-172.111
-
 SECTION 4 : …58)
+
 Attributions
 
 Art. 5856)
@@ -775,8 +790,7 @@ forestiers;
 cbis)57) collaboration à la surveillance des mesures subventionnées;
 d)
 participation à l'aménagement forestier;
-bis 57)
-d ) collaboration à l'exercice de la police forestière;
+dbis)57) collaboration à l'exercice de la police forestière;
 e)
 surveillance des triages et coordination de leurs activités;
 f)
@@ -804,6 +818,9 @@ b) négociation et exécution des contrats de prestations dans le domaine des
 routes nationales;
 c) exercice de la police des routes;
 d) coordination et surveillance des activités et actions des sections.
+14
+
+172.111
 
 Subdivisions
 
@@ -814,9 +831,6 @@ Le Service des infrastructures comprend les subdivisions
 
 a) la Section des bâtiments et des domaines;
 b) la Section des constructions routières;
-14
-
-172.111
 c) la Section de l'entretien des routes;
 d) la Section des équipements d'exploitation et de sécurité.
 SECTION 6 : …82)
@@ -870,14 +884,13 @@ d) toute autre attribution conférée par la législation.
 
 a) réalisation des équipements d'exploitation et de sécurité;
 b) exploitation et maintenance de ces équipements;
-c) exécution des tâches confiées par la Confédération ou toute autre entité
-dans le domaine de l'entretien des routes nationales;
-d) toute autre attribution conférée par la législation.
 
 15
 
 172.111
-
+c) exécution des tâches confiées par la Confédération ou toute autre entité
+dans le domaine de l'entretien des routes nationales;
+d) toute autre attribution conférée par la législation.
 CHAPITRE VI : Département de la Formation, de la Culture et des
 Sports44)
 SECTION 1 : Dispositions générales
@@ -944,7 +957,6 @@ Art. 68b46) 1 Le Conseil de la formation est à la disposition du Département.
 
 Le Gouvernement définit dans une ordonnance sa composition, ses
 attributions et son fonctionnement.
-
 16
 
 172.111
@@ -1540,20 +1552,19 @@ administratives
 
 Art. 100 La Chancellerie d'Etat comprend :
 a)
-b)
-c)
-d)50)
-e)
-f)
-
 la Chancellerie proprement dite;
-…54)
+54)
+b)
+le Secrétariat du Parlement;
+c)
 l'Economat cantonal;
-le Service de l'information et de la communication;
+d)50) le Service de l'information et de la communication;
+e)
 …51)
+f)
 …51)
-
 SECTION 2 : Chancellerie proprement dite
+
 Attributions
 
 Art. 101 La Chancellerie a les attributions suivantes :
@@ -1589,8 +1600,20 @@ la Chancellerie d'Etat.
 Une loi fixe son caractère, sa mission, sa composition et son
 fonctionnement.
 SECTION 3 : Secrétariat du Parlement
-Art. 10354)
+Attributions
+
+Art. 10354) Le Secrétariat du Parlement a les attributions suivantes :
+a) secrétariat des séances plénières du Parlement, du président, du bureau
+et des commissions parlementaires;
+b) service de la documentation à l’intention du Parlement, en collaboration
+avec le Service de l’information et de la communication;
+c) transmission au Parlement des documents fournis par le Gouvernement et
+l’administration;
+d) rédaction du compte rendu des délibérations du Parlement;
+e) comptabilité du Parlement;
+f) toute autre attribution conférée par la législation.
 SECTION 4 : Economat cantonal
+
 Attributions
 
 Art. 104 L'Economat cantonal a les attributions suivantes :
@@ -1610,20 +1633,29 @@ Art. 10550) Le Service de l'information et de la communication a les
 attributions suivantes :
 a) conception, rédaction et diffusion des informations relatives à l'activité
 gouvernementale et administrative;
-b) organisation des conférences de presse relatives à l'activité du
-Gouvernement et de ses départements, du Parlement et de
-l'administration;
-c) relations ordinaires avec les médias;
-d) conception et mise en œuvre d'une politique de valorisation de l'image de
-la République et Canton du Jura à l'extérieur du territoire;
-e) conception et mise en œuvre d'une politique de communication interne à
-l'administration;
-f) information et documentation du Gouvernement, du Parlement, de
-l'administration et des particuliers;
+
 27
 
 172.111
-g)67) établissement et mise à jour des statistiques à l'usage de
+b)
+
+organisation des conférences de presse relatives à l'activité du
+Gouvernement et de ses départements, du Parlement et de
+l'administration;
+c)
+relations ordinaires avec les médias;
+d)
+conception et mise en œuvre d'une politique de valorisation de l'image
+de la République et Canton du Jura à l'extérieur du territoire;
+e)
+conception et mise en œuvre d'une politique de communication interne à
+l'administration;
+f)
+information et documentation du Gouvernement, du Parlement, de
+l'administration et des particuliers;
+67)
+g)
+établissement et mise à jour des statistiques à l'usage de
 l'administration de l'Etat et des particuliers; le Gouvernement peut, par
 voie de convention, confier l'exécution de cette tâche à un organisme
 public ou privé;
@@ -1653,39 +1685,39 @@ l'étranger;
 e) préparation des décisions du Parlement dans le domaine des prises à
 partie;
 f) …75)
-g) à la demande du Département de la Justice, surveillance administrative
+28
+
+172.111
+g)
+
+à la demande du Département de la Justice, surveillance administrative
 du registre foncier et du registre du commerce;
 h) …66);
 i)72) tâches de l’autorité de surveillance des fondations ressortissant au
 Canton;
 j)
 surveillance des notaires;
-k) exécution des peines;
+k)
+exécution des peines;
 l)
 gestion des prisons;
 m) relations avec le casier judiciaire fédéral;
-
-28
-
-172.111
 n)
-o)
-p)
-q)
-r)
-s)
-t)
-
 autorisations d'acquérir des immeubles délivrées à des personnes
 domiciliées à l'étranger;
+o)
 …75)
+p)
 instruction des recours au Gouvernement;
+q)
 présidence de la commission foncière rurale;
+r)
 décisions d'indemnisation LAVI;
+s)
 secrétariat de la Chambre des avocats;
+t)
 toute autre attribution découlant de concordats ou autres conventions,
 ainsi que de la législation.
-
 Commission
 
 Art. 10973) La commission cantonale d'estimation foncière est adjointe au
@@ -1714,6 +1746,11 @@ autorité administrative rattachée au Département de la Justice.
 Sa composition, ses attributions et son fonctionnement sont réglés par une
 loi spéciale.
 Art. 112 et 11349)
+
+29
+
+172.111
+
 SECTION 2 bis : Service du
 commerce13)
 Organisation
@@ -1734,11 +1771,6 @@ Art. 11412) 1 Le Service du registre foncier et du registre du commerce
 assume la tenue du registre foncier et du registre du commerce. Il est dirigé
 par le conservateur du registre foncier qui exerce aussi la fonction de préposé
 du registre du commerce.
-
-29
-
-172.111
-
 2
 
 Le territoire cantonal forme un seul arrondissement pour la tenue du registre
@@ -1793,6 +1825,9 @@ suivantes :
 
 Le Service de la population a notamment les attributions
 
+30
+
+172.111
 a) autorité inférieure de surveillance en matière d'état civil;
 b) surveillance administrative de l'Office de l'état civil du Jura;
 c) tâches confiées par la Confédération en lien avec le système informatisé
@@ -1802,12 +1837,7 @@ fédérales et cantonales;
 e) préparation des décisions relatives aux requêtes de changement de nom;
 f) préparation des décisions relatives aux demandes de naturalisation et de
 libération des liens du droit de cité;
-
-30
-
-172.111
 g)
-
 surveillance du contrôle des habitants des communes et des
 bourgeoisies;
 h)
@@ -1819,7 +1849,8 @@ k)65) établissement des passeports et des cartes d'identité;
 l)65) légalisation des actes officiels;
 m)65) toute autre attribution conférée par la législation.
 Office de l'état
-civil du Jura59)
+59)
+civil du Jura
 
 Art. 12036) 1 L'Office de l'état civil du Jura est rattaché administrativement au
 Service de la population.59)
@@ -1851,17 +1882,18 @@ a)
 
 élaboration, en collaboration avec le Service juridique, de la législation
 relative à la police;
-b)42) maintien de la sécurité et de l'ordre publics;
+42)
+maintien de la sécurité et de l'ordre publics;
+b)
 c)
 exécution des mandats des autorités judiciaires et administratives;
-d)42) formation des membres de la police cantonale;
-e)
-toute autre attribution conférée par la législation.
 
 31
 
 172.111
-
+d)42) formation des membres de la police cantonale;
+e)
+toute autre attribution conférée par la législation.
 Etat-major
 
 Art. 12442) 1 La police cantonale dispose d'un état-major composé :
@@ -1917,12 +1949,12 @@ a) prévention des crimes, des délits et des contraventions;
 b) lutte contre la criminalité;
 c) recherche et identification des auteurs d'infractions;
 d) recherche de personnes, objets et véhicules;
-e) identification judiciaire;
-f) tenue de registres et de fichiers;
 
 32
 
 172.111
+e) identification judiciaire;
+f) tenue de registres et de fichiers;
 g) gestion des dossiers d'alarmes;
 h) exécution de la législation sur les armes, les explosifs et les entreprises de
 sécurité;
@@ -2314,8 +2346,8 @@ Nouvelle teneur selon le ch. l. du décret du 16 mai 2001, en vigueur depuis le 
 2001
 24)
 Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
-le 1er août 1991. Nouvelle teneur selon le ch. l. du décret du 16 mai 2001, en vigueur
-depuis le 1er août 2001. (RSJU 410.11)
+le 1er août 1991 (RSJU 410.11). Nouvelle teneur selon le ch. l du décret du 16 mai 2001,
+en vigueur depuis le 1er août 2001
 25)
 Introduit par le ch. l du décret du 16 mai 2001, en vigueur depuis le 1er décembre 2001
 26)
@@ -2333,8 +2365,8 @@ Nouvelle teneur selon le ch. l du décret du 16 mai 2001, en vigueur depuis le 1
 2002
 31)
 Nouvelle teneur selon l'art. 158 de la loi scolaire du 20 décembre 1990, en vigueur depuis
-le 1er août 1991. Nouvelle teneur selon le ch. l du décret du 26 juin 2002, en vigueur
-depuis le 1er octobre 2002. (RSJU 410.11)
+le 1er août 1991 (RSJU 410.11). Nouvelle teneur selon le ch. l du décret du 26 juin 2002,
+en vigueur depuis le 1er octobre 2002
 32)
 Introduit(e) par le ch. l du décret du 26 juin 2002, en vigueur depuis le 1er octobre 2002
 33)
@@ -2412,7 +2444,9 @@ Nouvelle dénomination selon l'art. 78 de la loi du 15 décembre 2000 sur l'acti
 (RSJU 850.1), en vigueur depuis le 1er janvier 2002
 54)
 Abrogé(e) par le ch. ll, alinéa 2, de la loi du 13 décembre 2006, en vigueur depuis le
-1er mars 2007
+1er mars 2007. Introduit(e) par le ch. II de la loi du 17 décembre 2014 modifiant les actes
+législatifs liés au rattachement administratif du Secrétariat du Parlement à la Chancellerie
+d'Etat, en vigueur depuis le 1er août 2015
 55)
 Nouvelle teneur selon le ch. I du décret du 20 juin 2007, en vigueur depuis le 1er janvier
 2008
@@ -2470,16 +2504,15 @@ Introduit(e) par le ch. I du décret du 23 mai 2012, en vigueur depuis le 1er ja
 77)
 Nouvelle teneur selon le ch. I du décret du 12 décembre 2012, en vigueur depuis le
 1er janvier 2013
-78)
-Introduit(e) par le ch. I du décret du 12 décembre 2012, en vigueur depuis le 1er janvier
-2013
 
 41
 
 172.111
+78)
 
+Introduit(e) par le ch. I du décret du 12 décembre 2012, en vigueur depuis le 1er janvier
+2013
 79)
-
 Abrogé(e) par le ch. I du décret du 12 décembre 2012, en vigueur depuis le 1er janvier
 2013
 80)
@@ -2506,6 +2539,12 @@ Nouvelle teneur selon le ch. I du décret du 3 décembre 2014, en vigueur depuis
 2015
 87)
 Abrogé(e)s le ch. I du décret du 3 décembre 2014, en vigueur depuis le 1er juin 2015
+88)
+Nouvelle teneur selon le ch. II de la loi du 17 décembre 2014 portant modification des
+actes législatifs liés à l'externalisation des forêts domaniales, en vigueur depuis le 1er août
+2015
+89)
+RSJU 921.11
 
 42
 
@@ -2692,7 +2731,7 @@ SECTION 2 : Chancellerie proprement dite
 Attributions ................................................................................................................. 101
 Conseil consultatif des Jurassiens de l'extérieur........................................................ 102
 SECTION 3 : Secrétariat du Parlement
-(article 103 abrogé)
+Attributions ................................................................................................................. 103
 SECTION 4 : Economat cantonal
 Attributions ................................................................................................................. 104
 SECTION 5 : Service de l'information et de la documentation
