@@ -3,19 +3,19 @@ jurisdiction: "GL"
 number: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/34205/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/34206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6925"
 format: "pdf"
 ---
 
 IV B/31/1
 Verordnung über die Volksschule
-Vom 23. Dezember 2009 (Stand 1. August 2013)
+Vom 23. Dezember 2009 (Stand 1. August 2015)
 
 Der Landrat,
-gestützt auf die Artikel 25, 43, 104, 105 und 115 des Gesetzes vom 6. Mai
-2001 über Schule und Bildung (Bildungsgesetz)1),
+gestützt auf die Artikel 25, 43, 104, 105, 105a und 115 des Gesetzes vom
+6. Mai 2001 über Schule und Bildung (Bildungsgesetz) 1), *
 verordnet:
 
 1. Allgemeine Bestimmungen
@@ -336,8 +336,8 @@ Ausbildung der Lehrpersonen
 
 1
 
-Wer als Lehrperson im Rahmen einer Sonderschulung unterrichtet, benötigt die dafür vorgesehene, zusätzliche Ausbildung. Werden die anerkannten
-Ausbildungsanforderungen nicht erfüllt, so ist eine Tätigkeit nur unter fachlicher Aufsicht von ausgebildetem Personal zulässig.
+Wer als Lehrperson im Rahmen einer Sonderschulung unterrichtet,
+benötigt die dafür vorgesehene, zusätzliche Ausbildung. Werden die anerkannten Ausbildungsanforderungen nicht erfüllt, so ist eine Tätigkeit nur unter fachlicher Aufsicht von ausgebildetem Personal zulässig.
 2
 Die Kompetenzzentren sorgen dafür, dass sie über genügend Personal mit
 anerkannter Ausbildung verfügen.
@@ -354,24 +354,24 @@ abschliessen.
 3. Finanzielle Bestimmungen
 Art. 22
 
-Kantonsbeiträge an die Kosten der Tagesstrukturen
+Bemessung der Beiträge an die Tagesstrukturen für Schulpflichtige und an die Betreuung vorschulpflichtiger Kinder *
 
 1
 
-Der Kanton richtet den Gemeinden jährlich für jedes betreute Kind einen
-pauschalen Beitrag an die Betreuungskosten aus.
+Der Kanton richtet jährlich für jedes betreute Kind einen pauschalen Bei trag an die Betreuungskosten aus. *
 2
 Die Beitragshöhe richtet sich nach dem Umfang der täglich in Anspruch
-genommenen Betreuungseinheiten vor dem Unterricht, über Mittag und am
-Nachmittag sowie nach der wirtschaftlichen Leistungsfähigkeit der Erziehungsberechtigten gemäss Sozialtarif.
+genommenen Betreuung und nach der wirtschaftlichen Leistungsfähigkeit
+der Erziehungsberechtigten gemäss Sozialtarif. *
 3
-Der Regierungsrat bestimmt die Höhe der pauschalen Beiträge und legt die
-Abstufung der Sozialtarife fest.
+Der Landrat bestimmt auf Antrag des Regierungsrates jährlich mit dem
+Budget den Höchstwert einer Beitragspauschale mit Wirkung auf Beginn
+des folgenden Schuljahres. *
 4
-Die Ausrichtung der Beiträge erfolgt im Rahmen des vom Landrat bewilligten Budgets. Falls die Mittel nicht ausreichen, werden alle Beiträge prozentual gekürzt.
+Der Regierungsrat legt die Abstufung der Sozialtarife fest. *
 5
-Von den Gesamtkosten der Tagesstrukturen trägt jede Gemeinde einen
-Anteil in der Höhe von mindestens 10 Prozent.
+Von den Gesamtkosten der Tagesstrukturen für Schulpflichtige trägt jede
+Gemeinde einen Anteil in der Höhe von mindestens 10 Prozent. *
 Art. 23
 
 Kosten der integrativen Sonderschulung
@@ -390,14 +390,12 @@ Elternbeiträge für die Sonderschulung
 An die Kosten von Verpflegung, Betreuung und Unterbringung von Lernenden in Tagessonderschulen oder Internaten haben die Erziehungsberechtigten Pauschalbeiträge zu leisten.
 2
 Der Regierungsrat legt die Höhe der Pauschalen fest.
+3
+Bei Bedürftigkeit können diese Beiträge vom Departement teilweise oder
+ganz erlassen werden.
 6
 
 IV B/31/1
-3
-
-Bei Bedürftigkeit können diese Beiträge vom Departement teilweise oder
-ganz erlassen werden.
-
 4. Rechtsschutz und Schlussbestimmungen
 Art. 25
 
@@ -482,6 +480,76 @@ geändert
 
 SBE XII/5
 
+24.06.2015
+
+01.08.2015
+
+Ingress
+
+geändert
+
+SBE 2015 24
+
+24.06.2015
+
+01.08.2015
+
+Art. 22
+
+Sachüberschrift geänd.
+
+SBE 2015 24
+
+24.06.2015
+
+01.08.2015
+
+Art. 22 Abs. 1
+
+geändert
+
+SBE 2015 24
+
+24.06.2015
+
+01.08.2015
+
+Art. 22 Abs. 2
+
+geändert
+
+SBE 2015 24
+
+24.06.2015
+
+01.08.2015
+
+Art. 22 Abs. 3
+
+geändert
+
+SBE 2015 24
+
+24.06.2015
+
+01.08.2015
+
+Art. 22 Abs. 4
+
+geändert
+
+SBE 2015 24
+
+24.06.2015
+
+01.08.2015
+
+Art. 22 Abs. 5
+
+geändert
+
+SBE 2015 24
+
 8
 
 IV B/31/1
@@ -496,6 +564,16 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Ingress
+
+24.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 24
 
 Art. 6 Abs. 1, a1.
 
@@ -526,5 +604,65 @@ Art. 16 Abs. 1
 geändert
 
 SBE XII/5
+
+Art. 22
+
+24.06.2015
+
+01.08.2015
+
+Sachüberschrift geänd.
+
+SBE 2015 24
+
+Art. 22 Abs. 1
+
+24.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 24
+
+Art. 22 Abs. 2
+
+24.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 24
+
+Art. 22 Abs. 3
+
+24.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 24
+
+Art. 22 Abs. 4
+
+24.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 24
+
+Art. 22 Abs. 5
+
+24.06.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 24
 
 9
