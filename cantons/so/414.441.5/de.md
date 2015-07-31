@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/79250/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/79252/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Promotion und Entlassung für die
 Maturitätsschulen des Kantons
 Solothurn* (Promotionsreglement
 Maturitätsschulen)
-Vom 30. März 1998 (Stand 1. August 2013)
+Vom 30. März 1998 (Stand 1. August 2015)
 
 Das Erziehungs-Departement1) des Kantons Solothurn
 gestützt auf § 12 Absatz 1 des Gesetzes über die Kantonsschule Solothurn
@@ -88,7 +88,7 @@ Die Schulleitungen sind verantwortlich, dass die Eltern und die vorbereitenden S
 § 9
 Aufnahme in eine höhere Klasse
 1
-Jede Aufnahme in eine höhere Klasse erfolgt provisorisch für ein Semester. Für Nacharbeit in einzelnen Fächern kann den Schülern und Schülerinnen in besonderen Fällen eine längere Frist eingeräumt werden.
+Jede Aufnahme in eine höhere Klasse erfolgt provisorisch für ein Semester. Für Nacharbeit in einzelnen Fächern kann den Schülern und Schülerin nen in besonderen Fällen eine längere Frist eingeräumt werden.
 2
 Schüler oder Schülerinnen einer auswärtigen eidgenössisch oder kantonal
 anerkannten Schule können in der Regel nur in die Klasse eintreten, in der
@@ -116,12 +116,14 @@ Aufnahmeverfahren mit Prüfung und Globalurteil.*
 2
 
 414.441.5
+2
+
 Schüler oder Schülerinnen, die in einem anderen Kanton ein Verfahren
 bestanden haben, das zum Eintritt in die Maturitätsschule berechtigt, werden ohne weiteres Verfahren aufgenommen.*
 3
 …*
-2
-
+4
+Für die Aufnahme in die Sonderklasse für sportlich oder musisch besonders Begabte muss zusätzlich eine qualifizierte Bestätigung der besonderen Begabung eingereicht werden.*
 § 12
 Globalurteil
 1
@@ -139,7 +141,7 @@ Kann ein Kandidat oder eine Kandidatin aus triftigen Gründen ein aussagekräfti
 Prüfungsfreie Aufnahme*
 1
 Schüler und Schülerinnen der zweiten Klasse der Sekundarschule P werden prüfungsfrei aufgenommen, wenn sie am Ende der zweiten Klasse die
-Promotionsbedingungen erfüllen. Vorbehalten bleibt § 11 Absatz 3.*
+Promotionsbedingungen erfüllen.*
 a)*
 …
 b)* …
@@ -170,16 +172,17 @@ werden kann (§ 12 Abs. 3), 16 Punkte.
 b)* …
 2
 …*
-§ 18* Zuständige Instanzen
-1
-Bei Aufnahmen aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung und Globalurteil entscheidet die Prüfungskonferenz.*
+
 3
 
 414.441.5
+§ 18* Zuständige Instanzen
+1
+Bei Aufnahmen aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung und Globalurteil entscheidet die Prüfungskonferenz.*
 2
-
 …*
-
+3
+Über die Aufnahme in die Sonderklasse für sportlich oder musisch besonders Begabte entscheidet die Schulleitung in Absprache mit dem Amt.*
 § 19* Form der Aufnahme
 1
 Die Aufnahme in die Maturitätsschule erfolgt definitiv.*
@@ -226,6 +229,10 @@ erteilt.
 Zeugnisse werden im ersten und zweiten Jahr des Ausbildungsgangs am
 Ende jeden Semesters, im dritten, vierten und fünften Jahr am Ende des
 Schuljahrs erteilt.
+
+4
+
+414.441.5
 § 23
 Zwischenberichte während des Semesters
 1
@@ -233,9 +240,6 @@ Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
 Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, von unmündigen Schülern
 und Schülerinnen auch deren Erziehungsberechtigte, wie folgt schriftlich
 benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten und vierten Jahr nach dem 1. Semester.
-4
-
-414.441.5
 § 23bis* Zwischenberichte während des Semesters Sonderklassen
 1
 Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
@@ -245,7 +249,9 @@ benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im
 § 24
 Beurteilung der Leistung
 1
-Für die Zeugnisnoten und Zwischenberichte können grössere und kleinere Arbeiten bewertet werden. Es können schriftliche und mündliche Leistungen berücksichtigt werden. Die Schüler und Schülerinnen werden vorgängig über die Art und Weise, wie ihre Leistungen bewertet und gewichtet werden, informiert.
+Für die Zeugnisnoten und Zwischenberichte können grössere und kleinere
+Arbeiten bewertet werden. Es können schriftliche und mündliche Leistungen berücksichtigt werden. Die Schüler und Schülerinnen werden vorgängig über die Art und Weise, wie ihre Leistungen bewertet und gewichtet
+werden, informiert.
 2
 Werden Semesterzeugnisse erteilt, so sind mindestens so viele Bewertungen (Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen) vorzunehmen, wie das Fach Wochenstunden zählt. Mindestens die
 Hälfte der Bewertungen hat sich auf Klausuren zu stützen.
@@ -264,6 +270,10 @@ für eine Gruppenarbeit Noten zu erteilen, so müssen die Beurteilungskriterien 
 Nachprüfungen
 1
 Verpasste Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen müssen in der von der Lehrkraft gewählten Form nachgeholt werden. Für eine versäumte Nachprüfung wird die Note 1 gesetzt. Nachprüfungen dürfen nicht zu einer Bevorzugung führen.
+
+5
+
+414.441.5
 § 27
 Promotionsfächer
 1
@@ -283,13 +293,6 @@ f)
 Chemie;
 g)
 Biologie;
-1)
-
-Die Aufzählung wurde gemäss RRB Nr. 2010/980 vom 1. Juni 2010 angepasst.
-
-5
-
-414.441.5
 h)
 Geschichte;
 i)
@@ -336,6 +339,14 @@ c)
 3. Jahr: Ende des Schuljahrs;
 d)
 4. Jahr: Ende des Schuljahrs.
+
+1)
+
+6
+
+Die Aufzählung wurde gemäss RRB Nr. 2010/980 vom 1. Juni 2010 angepasst.
+
+414.441.5
 § 29
 Promotionsbedingungen
 1
@@ -345,8 +356,7 @@ a)
 Die doppelte Summe aller Notenabweichungen von 4 nach unten
 darf nicht grösser sein als die Summe aller Notenabweichungen von
 4 nach oben.
-b)*
-Die Summe der 5 tiefsten Noten muss mindestens 19 Punkte ergeben.
+b)* Die Summe der 5 tiefsten Noten muss mindestens 19 Punkte ergeben.
 c)
 Die Summe aller Abweichungen von 4 nach unten darf höchstens 2,5
 Punkte betragen.
@@ -354,10 +364,6 @@ Punkte betragen.
 Definitive Beförderung
 1
 Schüler und Schülerinnen, die beim Zeugnistermin die Promotionsbedingungen erfüllen, werden definitiv befördert. Zeugnisvermerk: definitiv.
-
-6
-
-414.441.5
 § 31
 Versetzung ins Provisorium und Zurückversetzung
 1
@@ -380,8 +386,8 @@ Schüler oder Schülerinnen die Promotionsbedingungen erfüllen, andernfalls mü
 § 33
 Repetenten und Repetentinnen
 1
-Repetenten oder Repetentinnen müssen beim nächsten und beim übernächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls
-müssen sie die Schule verlassen. Zeugnisvermerk: tritt aus.
+Repetenten oder Repetentinnen müssen beim nächsten und beim
+übernächsten Zeugnistermin die Promotionsbedingungen erfüllen, andernfalls müssen sie die Schule verlassen. Zeugnisvermerk: tritt aus.
 2
 Es ist nur eine Repetition zulässig.
 3
@@ -395,6 +401,10 @@ Härtefälle
 1
 Die Klassenkonferenz kann in Härtefällen zugunsten des Schülers oder
 der Schülerin von den Regelungen in den §§ 29 - 33 abweichen.
+
+7
+
+414.441.5
 § 35
 Besuch von Freifächern
 1
@@ -406,12 +416,8 @@ Freifächern untersagen.
 § 36
 Zuständigkeit
 1
-Für die Festsetzung der Zeugnisnoten und die Beschlüsse in Promotionsfragen ist die Klassenkonferenz zuständig. Sie kann auf Antrag der Schulleitung und nach Anhörung der zuständigen Fachlehrkraft Änderungen
+Für die Festsetzung der Zeugnisnoten und die Beschlüsse in Promotionsfragen ist die Klassenkonferenz zuständig. Sie kann auf Antrag der Schul leitung und nach Anhörung der zuständigen Fachlehrkraft Änderungen
 vornehmen.
-
-7
-
-414.441.5
 § 37* Hospitanten und Hospitantinnen
 1
 Schüler und Schülerinnen, die mangels genügender Leistungen die Schule
@@ -435,21 +441,11 @@ Liegen besonders gute schulische Leistungen vor, so kann die Klassenkonferenz vo
 Inkraftsetzung
 1
 Dieses Reglement tritt auf den 1. August 1998 in Kraft. Es gilt für alle
-Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang gemäss der Verordnung über die Maturitätsschulen des Kantons Solothurn
+Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang
+gemäss der Verordnung über die Maturitätsschulen des Kantons Solothurn
 vom 30. Juni 19971) beginnen.
-§ 39bis* Schlussbestimmungen der Teilrevision vom 31. Mai 2006; Inkrafttreten und Befristung
-1
-Die Änderungen treten am 1. August 2006 in Kraft. Vorbehalten bleibt
-das Inkrafttreten der Änderung der Verordnung über die Maturitätsschulen des Kantons Solothurn2) und das Inkrafttreten der Änderung der Verordnung über die Erteilung der Maturität an den Maturitätsschulen des
-Kantons Solothurn (Maturitätsverordnung)3).
-2
-Die §§ 11 Absatz 3, 17 Absatz 2 und 18 Absatz 2 treten am 31. Juli 2013
-ausser Kraft, die §§ 22 bis, 23bis, 28bis, 32bis, 33 Absatz 4 und 39 bis am 31. Juli
-2018.*
-§ 39ter* Übergangsbestimmung
-1
-Für Schüler und Schülerinnen des Untergymnasiums und der Bezirksschule
-gilt im Schuljahr 2012/2013 noch das bisherige Recht.
+§ 39bis* …
+§ 39ter* …
 § 40*
 
 …
@@ -457,14 +453,10 @@ gilt im Schuljahr 2012/2013 noch das bisherige Recht.
 Publiziert im Amtsblatt vom 11. April 1998.
 
 1)
-2)
-3)
 
 8
 
 BGS 414.114.
-BGS 414.114.
-BGS 414.471.11.
 
 414.441.5
 * Änderungstabelle - Nach Beschluss
@@ -550,8 +542,8 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
-01.08.2012
 01.08.2013
+01.08.2012
 01.08.2012
 01.08.2012
 01.08.2012
@@ -659,8 +651,8 @@ eingefügt
 geändert
 geändert
 geändert
-geändert
 aufgehoben
+geändert
 geändert
 aufgehoben
 Sachüberschrift
@@ -752,16 +744,31 @@ Titel 2.
 01.07.2013
 01.07.2013
 01.07.2013
+16.03.2015
+16.03.2015
+16.03.2015
+16.03.2015
+16.03.2015
 
 01.08.2013
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 § 20 Abs. 1
 § 20 Abs. 2
 § 20 Abs. 2bis
 § 27 Abs. 1
+§ 11 Abs. 4
+§ 14 Abs. 1
+§ 18 Abs. 3
+§ 39bis
+§ 39ter
 
 10
 
@@ -787,6 +794,11 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 2012, 33
@@ -808,6 +820,11 @@ GS 2013, 24
 GS 2013, 24
 GS 2013, 24
 GS 2013, 24
+GS 2015, 9
+GS 2015, 9
+GS 2015, 9
+GS 2015, 9
+GS 2015, 9
 
 414.441.5
 * Änderungstabelle - Nach Artikel
@@ -827,6 +844,7 @@ Titel 2.
 § 11 Abs. 3
 § 11 Abs. 3
 § 11 Abs. 3
+§ 11 Abs. 4
 § 12 Abs. 1
 § 12 Abs. 2
 § 13
@@ -848,6 +866,7 @@ Beschluss
 31.05.2006
 21.05.2012
 21.05.2012
+16.03.2015
 21.05.2012
 10.12.2001
 21.05.2012
@@ -869,11 +888,13 @@ Inkrafttreten
 01.08.2006
 01.08.2012
 01.08.2013
+01.08.2015
 01.08.2012
 01.08.2002
 01.08.2012
 01.08.2012
 
+§ 14 Abs. 1
 § 14 Abs. 1
 § 14 Abs. 1, a)
 § 14 Abs. 1, a)
@@ -885,6 +906,7 @@ Inkrafttreten
 § 15
 
 21.05.2012
+16.03.2015
 13.03.2007
 21.05.2012
 13.03.2007
@@ -895,6 +917,7 @@ Inkrafttreten
 21.05.2012
 
 01.08.2012
+01.08.2015
 01.08.2007
 01.08.2012
 01.08.2007
@@ -914,6 +937,7 @@ Inkrafttreten
 § 18
 § 18 Abs. 1
 § 18 Abs. 2
+§ 18 Abs. 3
 § 19
 § 19 Abs. 1
 § 19 Abs. 2
@@ -931,6 +955,7 @@ Inkrafttreten
 31.05.2006
 21.05.2012
 21.05.2012
+16.03.2015
 06.04.2000
 30.07.2003
 30.07.2003
@@ -948,24 +973,13 @@ Inkrafttreten
 01.08.2006
 01.08.2012
 01.08.2013
+01.08.2015
 01.08.2000
 01.08.2003
 01.08.2003
 01.08.2003
 01.08.2003
 01.08.2012
-
-§ 20
-
-01.07.2013
-
-01.08.2013
-
-§ 20 Abs. 1
-
-01.07.2013
-
-01.08.2013
 
 Änderung
 geändert
@@ -983,10 +997,12 @@ geändert
 eingefügt
 geändert
 aufgehoben
+eingefügt
 geändert
 geändert
 aufgehoben
 Sachüberschrift
+geändert
 geändert
 geändert
 geändert
@@ -1008,15 +1024,13 @@ aufgehoben
 totalrevidiert
 geändert
 aufgehoben
+eingefügt
 totalrevidiert
 geändert
 aufgehoben
 aufgehoben
 totalrevidiert
 Sachüberschrift
-geändert
-Sachüberschrift
-geändert
 geändert
 
 GS Fundstelle
@@ -1028,6 +1042,12 @@ GS 2012, 33
 GS 2012, 33
 GS 2012, 33
 GS 2012, 33
+GS 2015, 9
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2015, 9
 GS 2012, 33
 GS 2012, 33
 GS 2012, 33
@@ -1041,18 +1061,22 @@ GS 2012, 33
 GS 2012, 33
 GS 2012, 33
 GS 2012, 33
+GS 2015, 9
 GS 2012, 33
-GS 2012, 33
-GS 2012, 33
-GS 2012, 33
-GS 2012, 33
-GS 2013, 24
-GS 2013, 24
 
 11
 
 414.441.5
 Element
+§ 20
+
+Beschluss
+01.07.2013
+
+Inkrafttreten
+01.08.2013
+
+§ 20 Abs. 1
 § 20 Abs. 2
 § 20 Abs. 2bis
 § 20 Abs. 3
@@ -1070,14 +1094,14 @@ Element
 § 33 Abs. 4
 § 37
 § 39bis
+§ 39bis
 § 39bis Abs. 2
 § 39bis Abs. 2
 § 39ter
+§ 39ter
 § 40
 
-12
-
-Beschluss
+01.07.2013
 01.07.2013
 01.07.2013
 21.05.2012
@@ -1095,12 +1119,14 @@ Beschluss
 31.05.2006
 30.07.2003
 31.05.2006
+16.03.2015
 21.05.2012
 21.05.2012
 21.05.2012
+16.03.2015
 30.07.2003
 
-Inkrafttreten
+01.08.2013
 01.08.2013
 01.08.2013
 01.08.2012
@@ -1118,12 +1144,19 @@ Inkrafttreten
 01.08.2006
 01.08.2003
 01.08.2006
+01.08.2015
 01.08.2012
 01.08.2013
 01.08.2012
+01.08.2015
 01.08.2003
 
+12
+
 Änderung
+Sachüberschrift
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -1141,17 +1174,23 @@ geändert
 eingefügt
 totalrevidiert
 eingefügt
+aufgehoben
 geändert
 geändert
 eingefügt
+aufgehoben
 aufgehoben
 
 GS Fundstelle
 GS 2013, 24
 GS 2013, 24
-GS 2012, 33
+GS 2013, 24
 GS 2013, 24
 GS 2012, 33
+GS 2013, 24
+GS 2015, 9
 GS 2012, 33
 GS 2012, 33
+GS 2012, 33
+GS 2015, 9
 -
