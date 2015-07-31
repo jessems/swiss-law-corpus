@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "618.111"
 title: "Weisungen zur Führung von privaten Volksschulen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85805/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/85807/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17446"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ Weiterbildung und Weiterentwicklung;
 
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
@@ -89,6 +89,7 @@ Stundenplan einzureichen.
 Titel: Bedingungen
 a) Schulische Bedingungen
 
+1
 Die für die öffentlichen Schulen vorgeschriebenen Lehrpläne sind verbindlich.
 Der Übertritt der Schülerinnen und Schüler in die öffentliche Schule ist durch
 entsprechende Massnahmen sicherzustellen.
@@ -99,7 +100,6 @@ minimale Angaben über Leistung und Verhalten aufzuführen sind. Die Erziehungsb
 Die Leistungsmessungen nach den kantonalen Weisungen sowie die Absolvierung des kantonalen Sporttests sind obligatorisch.
 4
 Der kantonale Rahmenferienplan ist einzuhalten. Für die jährliche Unterrichtszeit sind 326 – 334 Schulhalbtage auszuweisen.
-1
 
 § 4a 9
 
@@ -155,11 +155,9 @@ Vorgaben betreffend Ausbildung der unterrichtenden Lehrperson.
 
 Aufsicht
 
-Privatschulen unterstehen dem kantonalen Schulcontrolling. Zu diesem Zweck
-werden sie von der Schulaufsicht beaufsichtigt und von der Schulevaluation
-evaluiert.
-2
-Der Privatunterricht wird von der Schulaufsicht in geeigneter Form beaufsichtigt.
+Privatschulen unterstehen dem kantonalen Schulcontrolling.
+Der Privatunterricht wird von der Abteilung Schulcontrolling in geeigneter Form
+beaufsichtigt.
 3
 Auf Ende jedes Schuljahres haben die Privatschulen dem Amt für Volksschulen
 und Sport einen Jahresbericht analog demjenigen der öffentlichen Schule zuzustellen.
@@ -169,28 +167,29 @@ und Sport einen Jahresbericht analog demjenigen der öffentlichen Schule zuzuste
 Die Bewilligungsbehörde kann bei Nichteinhaltung der Rahmenbedingungen
 die Bewilligung für das Führen einer Privatschule bzw. für den Besuch von Privatunterricht entziehen.
 1
+2
 
 § 6 14
 
 Weitere Leistungen
 
-Im Kanton Schwyz schulpflichtige Schülerinnen und Schüler, die privat unterrichtet werden oder die eine private Volksschule besuchen, haben Anspruch auf
-
+Im Kanton Schwyz schulpflichtige Schülerinnen und Schüler, die privat unterrichtet werden oder die eine private Volksschule besuchen, haben Anspruch
+aufdie Leistungen folgender kantonaler Spezialdienste: Schulgesundheitsdienst,
+Abteilung Logopädie und Abteilung Schulpsychologie. Die Leistungen erfolgen
+ausschliesslich in deutscher Sprache.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
 618.111
-die Leistungen folgender kantonaler Spezialdienste: Schulgesundheitsdienst,
-Abteilung Logopädie und Abteilung Schulpsychologie. Die Leistungen erfolgen
-ausschliesslich in deutscher Sprache.
-2
 Lehrpersonen, die Privatunterricht erteilen oder die an einer Privatschule unterrichten, sind berechtigt, an der Weiterbildung für Lehrpersonen der öffentlichen Schulen teilzunehmen.
 3
 Die Privatschulen werden mit den Informationen des Amtes für Volksschulen
 und Sport bedient.
+2
+
 §7
 
 Inkrafttreten
@@ -215,7 +214,8 @@ ein Gesuch zur Weiterführung des Schulangebots beim Amt für Volksschulen
 und Sport einzureichen.
 
 1
-GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d,. vom 16. September 2010 (GS 22119) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+GS 21-75 mit Änderungen vom 2. Juli 2008 (GS 22-23d,. vom 16. September 2010 (GS 22119), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98) und
+vom 24. April 2015 (Weisungen für das kantonale Schulcontrolling, GS 24-42f).
 2
 SRSZ 611.210.
 3
@@ -239,14 +239,15 @@ Neu eingefügt am 16. September 2010.
 12
 Neu eingefügt am 16. September 2010.
 13
-Abs. 1 und 2 in der Fassung vom 2. Juli 2008. Abs. 3 und 4 neu eingefügt am 16. September
-2010; bisheriger Abs. 3 wird zu Abs. 5.
+Abs. 3 und 4 neu eingefügt am 16. September 2010, bisheriger Abs. 3 wird zu Abs. 5; Abs. 1
+und 2 in der Fassung vom 24. April 2015.
 14
 Abs. 1 in der Fassung vom 16. September 2010 und Abs. 3 in der Fassung vom 2. Juli 2008.
 15
 1. August 2006 (Abl 2006 1117); Änderungen: vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
-1512), vom 16. September 2010 am 1. August 2010 (Abl 2010 2213) und vom 12. Dezember
-2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
+1512), vom 16. September 2010 am 1. August 2010 (Abl 2010 2213), vom 12. Dezember
+2013 am 1. Januar 2014 (Abl 2014 10) und vom 24. April 2015 am 1. August 2015 (Abl 2015
+1190) in Kraft getreten.
 16
 Neu eingefügt am 16. September 2010.
 
