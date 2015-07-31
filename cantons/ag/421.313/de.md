@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.313"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/6267/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/6270/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1651"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Volksschule
-Vom 27. Juni 2012 (Stand 1. September 2014)
+Vom 27. Juni 2012 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 4, 7 Abs. 5, 13 Abs. 2 und 3, 16 Abs. 3, 38 Abs. 3, 38e
@@ -375,6 +375,13 @@ Sicherungsmassnahmen und Veröffentlichung von Testergebnissen
 Das BKS trifft die geeigneten und notwendigen Sicherungsmassnahmen zur Vermeidung eines unbefugten Zugriffs durch Dritte auf Daten, die bei den Leistungs tests anfallen.
 2
 Die Veröffentlichung von Testergebnissen, die Rückschlüsse auf einzelne Schülerinnen und Schüler, Lehrpersonen und Schulen ermöglichen, ist unzulässig.
+§ 31a * Rechtsstreitigkeiten
+1
+Bei Rechtsstreitigkeiten steht den zuständigen Schulbehörden auch in Einzelfällen ein umfassendes Einsichtsrecht zu.
+
+8
+
+421.313
 § 32
 Erhebung der sozioökonomischen Herkunft
 1
@@ -382,7 +389,39 @@ Erhebung der sozioökonomischen Herkunft
 der Testergebnisse nach der sozioökonomischen Herkunft der Schülerinnen und
 Schüler dienen. Die Daten werden ausschliesslich anonymisiert ausgewertet.
 
-8
+2.6. Abschlusszertifikat *
+§ 32a * Zweck
+1
+Das Abschlusszertifikat dokumentiert unabhängig vom besuchten Oberstufentyp
+den Leistungsstand der betreffenden Schülerin beziehungsweise des betreffenden
+Schülers in ausgewählten Bereichen. Es dient nicht als Selektionsinstrument für die
+Aufnahme in weiterführende schulische Ausbildungsgänge.
+2
+Es wird den Schülerinnen und Schülern am Ende der obligatorischen Schulzeit abgegeben.
+3
+Bei Schülerinnen und Schülern mit besonderen schulischen Bedürfnissen oder einer Behinderung entscheidet die Schulpflege in Berücksichtigung der spezifischen
+Ausgangslage und der konkreten Umstände über die Ausstellung des Abschlusszertifikats.
+§ 32b * Inhalt
+1
+Das Abschlusszertifikat umfasst in der Regel die Ergebnisse der Leistungstests des
+10. und 11. Schuljahrs, die Zeugnisnoten der Fächer Deutsch, Mathematik, Fremdsprachen, Natur und Technik im letzten Schuljahr sowie das Ergebnis einer Projektarbeit im letzten Jahr.
+§ 32c * Projektarbeit
+1
+Mit der Projektarbeit wird ausgewiesen, wie gut die Schülerinnen und Schüler über
+eine längere Zeit hinweg ein Thema vertieft und eigenständig erarbeiten können.
+Dokumentiert und beurteilt werden damit insbesondere die Schlüsselqualifikationen
+Selbständigkeit, Kooperation, Planung und Problemlösefähigkeit.
+2
+Für die Beurteilung der Projektarbeit stellt das BKS ein geeignetes Instrument zur
+Verfügung.
+3
+In Bezug auf den Umgang mit der Projektarbeit gelten sinngemäss die Regelungen
+der §§ 26–31a dieser Verordnung zu den kantonalen Leistungstests.
+§ 32d * Form
+1
+Das BKS macht verbindliche Vorgaben zur Form des Abschlusszertifikats.
+
+9
 
 421.313
 3. Privatschulen und private Schulung
@@ -431,7 +470,7 @@ werden, wenn der Unterricht mittels geeignetem Fernstudium erfolgt, wobei ein en
 Eine vom BKS beauftragte Person überprüft mindestens einmal jährlich den Entwicklungsstand des Kinds in Bezug auf dessen Sach-, Selbst- und Sozialkompetenzen. Erweist sich der Unterricht als ungenügend, beantragt sie der zuständigen
 Schulpflege die Zuweisung des Kinds in die öffentliche Schule.
 
-9
+10
 
 421.313
 4. Schulsozialarbeit
@@ -488,7 +527,7 @@ und Projekte für Jugendliche sowie Netzwerke bis 40 % der ausgewiesenen
 Kosten der subventionsberechtigten Ausgaben,
 b)
 kommunale und regionale Kurse und Veranstaltungen bis 20 % der ausgewiesenen Kosten der subventionsberechtigten Ausgaben.
-10
+11
 
 421.313
 4
@@ -520,7 +559,7 @@ HOCHULI
 Staatsschreiber
 GRÜNENFELDER
 
-11
+12
 
 421.313
 
@@ -539,8 +578,15 @@ Beschluss
 26.03.2014
 26.03.2014
 25.06.2014
-
-12
+02.07.2014
+02.07.2014
+02.07.2014
+02.07.2014
+02.07.2014
+02.07.2014
+02.07.2014
+21.01.2015
+11.02.2015
 
 Inkrafttreten
 01.08.2014
@@ -556,6 +602,15 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.09.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Element
 §4
@@ -571,6 +626,15 @@ Anhang 3
 Anhang 4
 Anhang 5
 Anhang 2
+§ 31a
+Titel 2.6.
+§ 32a
+§ 32b
+§ 32c
+§ 32d
+Anhang 4
+Anhang 3
+Anhang 5
 
 Änderung
 Titel geändert
@@ -585,6 +649,15 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 
 AGS Fundstelle
@@ -601,6 +674,17 @@ AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/4-9
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/2-3
+AGS 2015/3-6
+
+13
 
 421.313
 
@@ -612,13 +696,24 @@ Element
 § 4 Abs. 1, lit. b)
 § 4 Abs. 2
 § 26 Abs. 1
+§ 31a
+Titel 2.6.
+§ 32a
+§ 32b
+§ 32c
+§ 32d
 § 35 Abs. 1
 § 35 Abs. 2
 Anhang 2
 Anhang 2
 Anhang 3
+Anhang 3
+Anhang 4
 Anhang 4
 Anhang 5
+Anhang 5
+
+14
 
 Beschluss
 26.03.2014
@@ -627,13 +722,22 @@ Beschluss
 26.03.2014
 26.03.2014
 26.03.2014
+02.07.2014
+02.07.2014
+02.07.2014
+02.07.2014
+02.07.2014
+02.07.2014
 26.03.2014
 26.03.2014
 26.03.2014
 25.06.2014
 26.03.2014
+21.01.2015
 26.03.2014
+02.07.2014
 26.03.2014
+11.02.2015
 
 Inkrafttreten
 01.08.2014
@@ -642,13 +746,22 @@ Inkrafttreten
 01.08.2014
 01.08.2014
 01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 01.08.2014
 01.08.2014
 01.08.2014
 01.09.2014
 01.08.2014
+01.08.2015
 01.08.2014
+01.08.2015
 01.08.2014
+01.08.2015
 
 Änderung
 Titel geändert
@@ -657,13 +770,22 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 aufgehoben
 eingefügt
 Inhalt geändert
 eingefügt
+Inhalt geändert
 eingefügt
+Inhalt geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 AGS 2014/3-13
@@ -672,15 +794,22 @@ AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
+AGS 2015/3-3
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/3-13
 AGS 2014/4-9
 AGS 2014/3-13
+AGS 2015/2-3
 AGS 2014/3-13
+AGS 2015/3-3
 AGS 2014/3-13
-
-13
+AGS 2015/3-6
 
 421.313
 Anhang 1 1 (Stand 1. August 2013) 2
@@ -3000,25 +3129,27 @@ Die unten stehende Darstellung zeigt die jeweilige Zielhierarchie auf.
 
 Anhang 3
 
-SAR 421.313
-AGS 2013/4-13
-
 DEPARTEMENT
 BILDUNG, KULTUR UND SPORT
 Abteilung Volksschule
 
-Lehrplan Volksschule (Stand 1. August 2014)
+Lehrplan Volksschule
 
 Primarschule und Oberstufe
+
+Inkrafttreten: 1. August 2015
+
+SAR 421.313
 
 Herausgeber
 Departement Bildung, Kultur und Sport
 Abteilung Volksschule
 Bachstrasse 15
 5001 Aarau
-
 Copyright
-© 2014 Kanton Aargau
+© 2015 Kanton Aargau
+
+2 von 2
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
 
@@ -3033,8 +3164,6 @@ LEITIDEEN
 LERNORGANISATION
 - Stundentafeln (Primar-, Real-, Sekundar-, Bezirksschule)
 - Bestimmungen zum Stundenplan
-- Fachlehrpersoneneinsatz
-- Hausaufgaben
 - Erläuterungen zum Aufbau der Fachlehrpläne
 - Glossar
 DEUTSCH
@@ -3078,7 +3207,6 @@ FACHBEREICH GESTALTEN
 - Bildnerisches Gestalten
 - Werken
 - Textiles Werken
-- Freies Gestalten
 HAUSWIRTSCHAFT
 
 MUSIK
@@ -3461,14 +3589,12 @@ Lernorganisation
 - Wahlfächer
 - Bestimmungen zu einzelnen Fächern
 - Fächerübergreifende Aufgaben
-
-3. HAUSAUFGABEN
-4. ERLÄUTERUNGEN ZUM AUFBAU DER FACHLEHRPLÄNE
+3. ERLÄUTERUNGEN ZUM AUFBAU DER FACHLEHRPLÄNE
 - Fachspezifische Leitideen
 - Ziele und Inhalte
 - Unterrichtsthema und Unterrichtsorganisation
 
-5. GLOSSAR
+4. GLOSSAR
 
 0Lernorganisation
 
@@ -3596,22 +3722,25 @@ Bildnerisches Gestalten
 1
 2
 
-2
-
-2
 3
 
 117
 
 Textiles Werken
+Klassenunterricht
 
+2
+
+2
 1
 
 156
 
 1
 
-Klassenunterricht
+195
+
+2
 
 1
 1
@@ -3634,30 +3763,20 @@ Bewegung und Sport
 117
 
 Pflichtlektionen pro Woche
-Pflichtlektionen pro Jahr
 
-20*
+20
 
 Musikgrundschule
-Instrumentalunterricht
 
+1
+
+2
 1
 
 2
 195
 
-1
-
 2
-
-2
-
-1
-
-39 1½
-
-2
-195
 
 1
 
@@ -3688,41 +3807,57 @@ Musik
 2
 
 2
+
+1
+
+39
+
+1½
+
 58½ 1½
+
+3
+
+117
+
+3
+
+117
 
 58½ 2
 
 78
 
-117
+3
 
 117
 
-117
+Instrumentalunterricht/
+2
+
+Ensemble
+
+Pflichtlektionen pro Jahr
 
 1
 
-22*
+22
 780
 
-3
-
-117
+1
 
 27
 858
-
-3
 
 28
 1053
 
 3
 
+117
+
 28
 1092
-
-3
 
 31
 1092
@@ -3731,10 +3866,14 @@ Musik
 
 1
 
-Wahlfach ab 6. Klasse
-* Gemeinden mit durchgehendem 4-Stundenblock (sowohl Unterrichtsmodell wie Betreuungsmodell) am
-Vormittag können die Wochenlektionen bis max. 24 erweitern. Zusätzliche Lektionen der Schülerinnen
-und Schüler werden durch ordentliches Pensum der Lehrpersonen abgedeckt (weniger Halbklassenunterricht und Zusammenlegung von Klassen).
+Gemeinden mit durchgehendem 4-Stundenblock (sowohl Unterrichtsmodell wie Betreuungsmodell) am
+Vormittag können die Wochenlektionen bis max. 24 erweitern. Zusätzliche Lektionen der Schülerinnen und
+Schüler werden durch ordentliches Pensum der Lehrpersonen abgedeckt (weniger Halbklassenunterricht
+und Zusammenlegung von Klassen).
+
+2
+
+Ab 6. Klasse. Geregelt in der Verordnung über den Instrumentalunterricht (SAR 421.391).
 
 0Lernorganisation
 
@@ -3746,84 +3885,106 @@ und Schüler werden durch ordentliches Pensum der Lehrpersonen abgedeckt (wenige
 
 REALSCHULE
 Bereich / Fach
+Lektionen pro
+Mathematik
 
 1. Klasse
 
-Lektionen pro
-
-W
-
 2. Klasse
 
-J
-
 W
 5
 1
 
 195
-
-5
-1
-
-195
-
-39
 
 Deutsch
 
-5
-
-195
-
-5
-
-195
-
-5
-
-195
-
 Realien
 
-5
+Fremdsprachen
 
-195
-
-7
-
-273
-
-7
-
-273
-
-1
-
-78
-
-2
-
-1
-
-117
+Mathematik
+Geometrisch - technisches
+Zeichnen
 
 Französisch
 Englisch
 Italienisch
 
-2
+J
+
+195
+
+39
+
+W
+5
+1
+
+5
+
+195
+
+5
+
 1
 
 3
 1
 3
+
+195
+
+39
+
+W
+5
+1
+
+5
+
+195
+
+5
+
+195
+
+195
+
+7
+
+273
+
+7
+
+273
+
+117
+
+3
+1
+3
+1
+2
+
+117
+
+3
+1
+3
+1
+2
+
+117
+
+39
+
+117
+
 1
 
 Ethik und Religionen
-
-117
-117
 
 39
 
@@ -3835,38 +3996,20 @@ Musik
 
 Sport
 
-Pflichtlektionen pro Jahr (J)
+3. Klasse
+J
 
-3
 1
-3
-1
-3
 
 117
-
-1
-
 78
 
-3
-1
-3
-1
-3
-
 1
 
 117
+78
 
 39
-
-117
-117
-
-39
-
-1
 
 1
 
@@ -3874,11 +4017,11 @@ Pflichtlektionen pro Jahr (J)
 
 156
 
-3
+2
 
 3
 
-117
+78
 
 2
 24
@@ -3895,14 +4038,6 @@ Pflichtlektionen pro Jahr (J)
 2
 
 78
-
-1
-
-1
-
-117
-
-39
 
 Bildnerisches Gestalten
 Werken
@@ -3917,8 +4052,9 @@ Textiles Werken
 78
 
 Musik
-Chor / Ensemble
-Instrumentalunterricht
+Chor
+5
+Instrumentalunterricht / Ensemble
 
 2
 1
@@ -3956,47 +4092,46 @@ Schulsport
 
 117
 
-Pflichtlektionen pro Woche (W)
+39-78
 
-4
+1-2
 
-J
+39-78
 
-39
+1-2
 
-Fremdsprachen
+Praktikum
 
-3
+1-2
 
-W
+16
 
-195
+78
+78
 
-Mathematik
-Geometrisch - technisches Zeichnen
+16
 
-Realienpraktikum
+78
+78
 
 2
 
+Projekte und Recherchen
+
+Pflichtlektionen pro Woche (W)
+Pflichtlektionen pro Jahr (J)
+
+39
+
+1
+
+1
+
+1
+
 J
 
-5
-1
-
-Mathematik
-
-1
-
-3. Klasse
-
-78
-78
-
 26
-
-78
-78
 
 30
 1014
@@ -4006,16 +4141,44 @@ Mathematik
 
 39
 
-26 / 27
+16
+
+39-78
+
+3
+
+78
+
+26
 1170
 
-1014 / 1053
+1014
+
+1
 
 Wahlfach
+
+2
+
 Wahlpflichtfach: Eines der Wahlpflichtfächer Werken und Textiles Werken muss besucht werden.
-Wahlpflichtfach: Eines der Wahlpflichtfächer Werken, Textiles Werken und Hauswirtschaft muss
-besucht werden.
+
+3
+
+Wahlpflichtfach: Eines der Wahlpflichtfächer Werken, Textiles Werken, Hauswirtschaft sowie Projekte und
+Recherchen muss besucht werden.
+
+4
+
 Werken und Textiles Werken kann zusätzlich zum Wahlpflichtfach als Wahlfach gewählt werden.
+
+5
+
+Geregelt in der Verordnung über den Instrumentalunterricht (SAR 421.391).
+
+6
+
+Das Fach Praktikum kann gemäss dem schulischen Angebot belegt werden. Ressourcen geregelt in der
+Verordnung über die Ressourcierung der Volksschule (SAR 421.321).
 
 0Lernorganisation
 
@@ -4027,38 +4190,35 @@ Werken und Textiles Werken kann zusätzlich zum Wahlpflichtfach als Wahlfach gew
 
 SEKUNDARSCHULE
 Bereich / Fach
-
-1. Klasse
-
 Lektionen pro
 Mathematik
 
-W
+1. Klasse
+
 Mathematik
-Geometrisch - technisches Zeichnen
+Geometrisch - technisches
+Zeichnen
 
 Realien
 
 J
-
-W
 195
 
-1
-2
-3
-4
+Sport
 
-5
+195
 
-5
-1
-2
+J
 
 195
 
 78
 
+W
+5
+1
+2
+
 195
 
 5
@@ -4069,7 +4229,7 @@ W
 5
 3
 1
-3
+2
 
 117
 
@@ -4079,6 +4239,49 @@ W
 117
 
 156
+
+39
+
+1
+
+1
+
+39
+
+4
+
+156
+
+2
+
+4
+
+78
+
+2
+23
+2
+23
+2
+
+78
+
+2
+24
+2
+24
+2
+
+78
+
+5
+
+Französisch
+Englisch
+Italienisch
+
+4
+3
 
 156
 
@@ -4086,7 +4289,7 @@ W
 5
 3
 1
-3
+2
 
 117
 
@@ -4101,92 +4304,71 @@ Geschichte / Geografie
 
 117
 
-1
-
-78
 156
+
+1
 
 39
 
-5
+1
 
-117
 117
 
 78
 
-5
+Hauswirtschaft
 
-117
-117
+Musik
+
+W
+5
+1
+2
 
 195
 
-2
+Ethik und Religionen
 
-1
+Gestalten
 
-78
+3. Klasse
 
-2
+5
 
-1
+Deutsch
 
-78
+Fremdsprachen
 
-1
+W
+5
 
-1
+2. Klasse
 
-39
-
-1
-
-1
-
-39
-
-4
-
-156
-
-3
-
-4
+5
 
 117
-
-2
-23
-2
-23
-2
-
 78
 
-2
-24
-2
-24
-2
+1
 
+3
+4
+
+5
+6
+7
+
+117
 78
 
-Bildnerisches Gestalten
-Werken
-Textiles Werken
-
-2
-23
-2
-23
-2
+195
 
 78
 
 Musik
-Chor / Ensemble
-Instrumentalunterricht
+Chor
+6
+Instrumentalunterricht / Ensemble
 
 2
 1
@@ -4224,65 +4406,57 @@ Schulsport
 
 117
 
+39-78
+
+1-2
+
+39-78
+
+1-2
+
 Pflichtlektionen pro Woche (W)
-Pflichtlektionen pro Jahr (J)
 
-195
-
-4
-3
-
-117
-
-J
-
-5
-1
 2
 
-Französisch
-Englisch
-Italienisch
-
-Hauswirtschaft
-
-Sport
-
-W
-
 5
 
-Ethik und Religionen
+2
+23
+2
+23
+2
 
-Musik
+1-2
+
+17
+
+78
+78
+
+17
+
+78
+78
+
+2
+
+Projekte und Recherchen
+
+1
+
+78
+
+Bildnerisches Gestalten
+Werken
+Textiles Werken
+
+Praktikum
+
+Pflichtlektionen pro Jahr (J)
 
 J
 
-195
-
-Realienpraktikum
-
-Gestalten
-
-3. Klasse
-
-5
-
-Deutsch
-
-Fremdsprachen
-
-5
-
-2. Klasse
-
-78
-78
-
 33
-
-78
-78
 
 32
 1287
@@ -4292,17 +4466,28 @@ Fremdsprachen
 
 39
 
-29 / 30
+17
+
+39-78
+
+4
+
+78
+
+29
 1248
 
-1131 / 1170
+1131
 
 Wahlfach
 Als Wahlfach kann nur eines der Fächer Werken und Textiles Werken gewählt werden.
 Wahlpflichtfach: Eines der Wahlpflichtfächer Werken und Textiles Werken muss besucht werden.
-Wahlpflichtfach: Eines der Wahlpflichtfächer Werken, Textiles Werken und Hauswirtschaft muss
-besucht werden.
+Wahlpflichtfach: Eines der Wahlpflichtfächer Werken, Textiles Werken, Hauswirtschaft sowie Projekte und
+Recherchen muss besucht werden.
 Wahlpflichtfach: Eines der Wahlpflichtfächer Englisch und Französisch muss besucht werden.
+Geregelt in der Verordnung über den Instrumentalunterricht (SAR 421.391).
+Das Fach Praktikum kann gemäss dem schulischen Angebot belegt werden. Ressourcen geregelt in der
+Verordnung über die Ressourcierung der Volksschule (SAR 421.321).
 
 0Lernorganisation
 
@@ -4320,20 +4505,36 @@ Bereich / Fach
 Lektionen pro
 Mathematik
 
-W
 Mathematik
-Geometrisch - technisches Zeichnen
+Geometrisch - technisches
+Zeichnen
+
+Deutsch
+Fremdsprachen
+
+Französisch
+Englisch
+Italienisch
 
 2. Klasse
+
+3. Klasse
+
+W
 
 J
 
 W
-195
+
+J
+
+W
+
+J
 
 5
 
-W
+195
 
 5
 1
@@ -4341,14 +4542,14 @@ W
 
 195
 
-J
-
 5
 
 195
 
 78
 
+4
+
 156
 
 5
@@ -4359,10 +4560,6 @@ J
 
 195
 
-Französisch
-Englisch
-Italienisch
-
 3
 3
 
@@ -4371,34 +4568,26 @@ Italienisch
 3
 3
 1
-3
-
-117
-
-117
+2
 
 117
 
 3
 3
 1
-3
+2
+
+117
+
+1
+
+156
 
 Alte Sprachen
 
 Latein
 
 3
-
-1
-
-156
-
-4
-
-1
-
-156
 
 Realien
 
@@ -4409,20 +4598,7 @@ Naturkunde
 - Physik
 - Chemie
 
-78
-
-2
-
-78
-
-2
-
-78
-
-Fremdsprachen
-
 117
-
 1
 
 117
@@ -4435,60 +4611,40 @@ Fremdsprachen
 78
 
 2
-2
-
-2
 
 78
 
 78
 
 117
-
-117
-117
-
 78
-
-78
-
-2
-
-78
-
-2
-
-Realienpraktikum
-
-2
 
 1
+
+4
+
+2
+2
 
 78
 
 2
 
-1
-
 78
 
-1
-
-1
-
-39
-
-2
-1
-2
-1
-2
-1
 2
 
 78
 
-Ethik und Religionen
+2
+
+78
+
+2
+
+78
+
+78
 
 1
 
@@ -4506,19 +4662,16 @@ Hauswirtschaft
 
 156
 
-3
+2
 
 1
 
-117
+78
 
 Bildnerisches Gestalten
 Textiles Werken
 Werken
-Freies Gestalten
 
-2
-1
 2
 1
 2
@@ -4527,8 +4680,6 @@ Freies Gestalten
 
 78
 
-2
-1
 2
 1
 2
@@ -4538,21 +4689,15 @@ Freies Gestalten
 78
 
 Musik
-Chor / Ensemble
-Instrumentalunterricht
+Chor
+3
+Instrumentalunterricht / Ensemble
 
 2
 1
 1
 
 78
-
-2
-1
-1
-
-78
-39
 
 2
 1
@@ -4571,64 +4716,111 @@ Schulsport
 
 3
 
+39-78
+
+1-2
+
+Musik
+
+Sport
+Praktikum
+
+1-2
+
+78
+78
+
+14
+
+1
+
+39
+
+2
+1
+2
+1
+2
+
+78
+
+2
+1
+1
+
+78
+
+39
+
 117
 
 3
 
 117
 
-Klassenlehrerstunden
+39-78
+
+1-2
+
+78
+78
+
+14
 
 1
-
-39
-
-1
-
-39
-
-1
-
-39
 
 Pflichtlektionen pro Woche (W)
 
 34
 
-Gestalten
-
-Musik
-
-Sport
-
 Pflichtlektionen pro Jahr (J)
 
+1
 2
 
-J
-
+3
 4
-
-Deutsch
 
 1
 
-3. Klasse
+2
 
-78
-78
-78
+Projekte und Recherchen
+Klassenlehrerstunde
 
-78
-78
-78
+39
+
+1
+
+39
 
 30
 1326
 
 78
+
+156
+
+Ethik und Religionen
+
+Gestalten
+
+117
+
 78
 78
+
+39
+
+14
+
+39-78
+
+1
+
+78
+
+1
 
 39
 
@@ -4638,8 +4830,11 @@ Deutsch
 1170
 
 Wahlfach
-Als Wahlfach kann nur eines der Fächer Werken und Textiles Werken zusätzlich zum Pflichtfach
-Werken und Textiles Werken gewählt werden.
+Als Wahlfach kann nur eines der Fächer Werken und Textiles Werken zusätzlich zum Pflichtfach Werken
+und Textiles Werken gewählt werden.
+Geregelt in der Verordnung über den Instrumentalunterricht (SAR 421.391).
+Das Fach Praktikum kann gemäss dem schulischen Angebot belegt werden. Ressourcen geregelt in der
+Verordnung über die Ressourcierung der Volksschule (SAR 421.321).
 0Lernorganisation
 
 4000000
@@ -4666,9 +4861,9 @@ und Wochen geändert werden. Eltern und Behörden sind rechtzeitig darüber zu i
 HALBKLASSENUNTERRICHT
 _________________________________________________________________________________________________________
 
-Werken ab der 6. Klasse der Primarschule, Freies Gestalten, Textiles
-Werken ab der 3. Klasse der Primarschule, Hauswirtschaft, Realienpraktikum und Geometrisch-technisches Zeichnen werden in den Abteilungen
-mit mehr als 14 Schülerinnen und Schülern in Halbklassen unterrichtet.
+Für ausgewählte Fächer gelten besondere Höchstzahlen pro Lerngruppe.
+Diese sind geregelt in der Verordnung über die Ressourcierung der
+Volksschule (SAR 421.321).
 
 0Lernorganisation
 
@@ -4681,10 +4876,7 @@ mit mehr als 14 Schülerinnen und Schülern in Halbklassen unterrichtet.
 WAHLFÄCHER / WAHLPFLICHTFÄCHER
 _________________________________________________________________________________________________________
 
-Die in der Stundentafel aufgeführten Wahlpflicht und Wahlfächer sind anzubieten, eventuell abteilungs- und klassenübergreifend oder in Zusammenarbeit mit anderen Schulen.
-Die Wahlpflicht- und Wahlfächer können geführt werden, wenn sich mindestens 8 Schülerinnen bzw. Schüler pro Fach angemeldet haben.
-In begründeten Fällen kann das Departement Bildung, Kultur und Sport
-Ausnahmen bewilligen.
+Für das Zustandekommen eines Wahlfaches gelten die minimalen Gruppengrössen, die in der Verordnung über die Ressourcierung der Volksschule (SAR 421.321) geregelt sind. In begründeten Fällen kann das Departement Bildung, Kultur und Sport Ausnahmen bewilligen.
 Die Schülerin bzw. der Schüler muss mindestens ein Wahlpflichtfach belegen. Soweit die maximale Unterrichtszeit nicht überschritten wird, können auch mehrere Wahlpflichtfächer besucht werden.
 Die Schülerinnen und Schüler dürfen die in der Stundentafel erwähnten
 Wahl- und Wahlpflichtfächer nur soweit belegen, als ihre Unterrichtszeit
@@ -4712,12 +4904,11 @@ eine Lektion als Halbklassenunterricht geführt werden.
 Sekundarschule: Eine Lektion wird in Abteilungen mit mehr als 14 Schülerinnen und Schülern als Halbklassenunterricht geführt.
 Bezirksschule: Eine Lektion wird in Abteilungen mit mehr als 14 Schülerinnen und Schülern wahlweise in der 1. bzw. in der 3. Klasse als Halbklassenunterricht geführt.
 Englisch
+Sekundarschule: Anstelle des Halbklassenunterrichts im Fach Französisch (siehe oben) kann dieser im Fach Englisch angeboten werden.
 Bezirksschule: Anstelle des Halbklassenunterrichts im Fach Französisch
 (siehe oben) kann dieser im Fach Englisch angeboten werden.
-Sekundarschule: Anstelle des Halbklassenunterrichts im Fach Französisch (siehe oben) kann dieser im Fach Englisch angeboten werden.
 Latein
-Das Fach Latein wird bei kleineren Schülerzahlen reduziert angeboten
-und als klassenübergreifender Unterricht angeboten.
+Das Fach Latein wird bei kleineren Schülerzahlen reduziert und als klassenübergreifender Unterricht angeboten.
 Mathematik
 Geometrisch-technisches Zeichnen: Ausgangspunkt für die Gestaltung
 dieses Fachs bildet der Mathematiklehrplan, insbesondere Geometrie.
@@ -4737,7 +4928,7 @@ ________________________________________________________________________________
 
 Bewegung und Sport
 Der Unterricht kann koedukativ, geschlechtergetrennt oder in einer
-Mischform geführt werden
+Mischform geführt werden.
 Realien
 Sekundarschule: Werden einzelne Fächer oder Fachgruppen abgetauscht oder von Fachlehrpersonen unterrichtet, wird folgende zeitliche
 Gewichtung empfohlen:
@@ -4771,15 +4962,49 @@ Physik / Chemie
 
 2
 
-Realienpraktikum
-Das Realienpraktikum kann semester- oder jahresweise angeboten werden. Im Realienpraktikum können Ziele und Inhalte aus allen Themenschwerpunkten und Fächern der Realien auch themenschwerpunkt- und
-fächerübergreifend bearbeitet werden.
-Finden sich in der 3. Klasse der Oberstufe zwei Lehrpersonen zur Zusammenarbeit für die Gestaltung eines solchen themenschwerpunkt- und
-fächerübergreifenden Unterrichts, werden für die zwei Lektionen der
-Schülerinnen und Schüler drei Lektionen für die Lehrpersonen bewilligt.
-Dabei muss die Unterrichtsform des Teamteachings angewendet werden,
-d. h. die zwei Lehrpersonen bereiten die Unterrichtslektionen bzw. die
-Unterrichtseinheit gemeinsam vor, führen sie gemeinsam durch und werten sie gemeinsam aus.
+Praktikum
+Das Praktikum kann semester- oder jahresweise angeboten werden. Im
+Praktikum können Ziele und Inhalte aus allen Themenschwerpunkten und
+Fächern auch themenschwerpunkt- und fächerübergreifend bearbeitet
+werden.
+Im Zentrum steht dabei das selbstständige forschende Lernen der Schülerinnen und Schüler. Sie lernen zu beobachten, zu experimentieren und
+zu analysieren. Sie lernen so Vorgehensweisen bei der Gewinnung von
+Wissen und Erkenntnissen kennen. Im Praktikum besteht die Möglichkeit,
+sich fächerübergreifend mit einem Problem zu beschäftigen.
+Das Praktikum kann sich auch der kreativen Auseinandersetzung mit Zielen und Inhalten des Lehrplans widmen (z.B. Theater, Film, Kunst und
+Gestaltung) oder Ziele und Inhalte aus den Bereichen Hauswirtschaft,
+Mensch und Wirtschaft oder Informatik aufnehmen. Ebenfalls möglich ist
+Konversation in den schulischen Fremdsprachen. Diese Aufzählung ist
+nicht abschliessend.
+Der Unterricht wird so gestaltet, dass die Schülerinnen und Schüler ermutigt werden, ihr Lernen selbst in die Hand zu nehmen und zu erleben,
+dass Lernen Veränderung bedeutet.
+
+0Lernorganisation
+
+8000000
+
+0Lehrplan für die Volksschule des Kantons Aargau00000
+
+0L E R N O R G A N I S A T I O N 0000
+
+BESTIMMUNGEN ZU EINZELNEN FÄCHERN
+_________________________________________________________________________________________________________
+
+Projekte und Recherchen
+Das Fach Projekte und Recherchen hat zum Ziel, die Schülerinnen und
+Schüler im projektartigen Arbeiten zu schulen. Der Arbeitsprozess steht
+dabei genauso im Zentrum wie das fertiggestellte Produkt (Projektarbeit).
+Im Fach Projekte und Recherchen bestimmen die Schülerinnen und
+Schüler nach ihren eigenen Interessen ein durchzuführendes Projekt.
+Das Thema der Projektarbeit kann losgelöst von den Schulfächern der
+Stundentafel gewählt werden. Anhand der Projektrealisierung zeigen die
+Schülerinnen und Schüler ihre Fähigkeit, sich über eine längere Zeit hinweg ein Thema vertieft und eigenständig zu erarbeiten. Schlüsselqualifikationen wie Selbstständigkeit, Eigenverantwortung, Kooperationsfähigkeit, Organisationsfähigkeit, Informationsbeschaffung, Problemlösefähigkeit, Durchhaltewillen, Selbstreflexionsfähigkeit und Leistungsfähigkeit
+werden geschult, reflektiert und dokumentiert.
+Die Beurteilung der Projektarbeit wird im Teilzertifikat Projektarbeit ausgewiesen. Das Teilzertifikat Projektarbeit ist Bestandteil des Abschlusszertifikats Volksschule. Die Beurteilung der Projektarbeit erfolgt
+über ein verbindliches Bewertungsraster in Form einer Punktzahl. Das
+Bewertungsraster ermöglicht ein klassen- und schultyp-unabhängiges
+Ausweisen der erreichten Leistungen. Die umfassenden Rahmenbedingungen des Projektunterrichts sind in der Wegleitung zur Projektarbeit
+beschrieben.
 
 Klassenlehrerstunde
 Bezirksschule: Diese dient dazu, aktuelle Probleme der Schülerinnen und
@@ -4789,7 +5014,7 @@ zu gestalten. Zu bearbeiten sind in der Klassenlehrerstunde Zielsetzungen aus de
 
 0Lernorganisation
 
-8000000
+9000000
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
 
@@ -4816,23 +5041,6 @@ zur Integration von Informatik.
 
 Soziale Mitwelt
 Dieser Bereich wird in der 1.- 3. Klasse der Sekundar- und der Bezirksschule thematisiert. In der 1.- 3. Klasse der Realschule wird "Soziale Mitwelt" im Fach Realien behandelt.
-
-0Lernorganisation
-
-9000000
-
-0Lehrplan für die Volksschule des Kantons Aargau00000
-
-0L E R N O R G A N I S A T I O N 0000
-
-Hausaufgaben
-
-Wenn Hausaufgaben erteilt werden, dürfen sie keine tragende Funktion
-für den Unterricht haben, das heisst, der Unterricht darf nicht auf den
-Hausaufgaben aufbauen. Sie sind massvoll zu erteilen, und die Schülerin
-resp. der Schüler soll sie in der Regel selbständig lösen können. Über
-das Schulwochenende sowie vom Vortag eines Feiertags auf den nächsten Schultag und über die Ferien dürfen keine Hausaufgaben erteilt werden.
-In Hausaufgaben kann das im Unterricht Gelernte vertieft werden. Hausaufgaben bieten auch die Möglichkeit, Arbeits- und Lerntechniken einzuüben. Zudem haben Hausaufgaben auch eine Brückenfunktion zum Elternhaus.
 
 0Lernorganisation
 
@@ -4870,7 +5078,7 @@ Gestaltung des Unterrichts offen lassen, sei es durch die Wahl des Inhalts, mit 
 dem ein Inhalt beherrscht werden soll. In Themenschwerpunkten bzw.
 Lernbereichen, in denen dem fachsystematischen Aufbau grosse Bedeutung zukommt, sind die Ziele stärker operationalisiert und nach Klassen
 geordnet, in andern sind sie für mehrere Klassen zusammengefasst (z.B.
-1./2., 3.-5. Klasse).
+1./2., 3.-6. Klasse).
 Dadurch soll die Auswahl der Ziele und Inhalte vor allem in mehrklassigen Abteilungen erleichtert werden. Die verbindlichen Ziele müssen jeweils spätestens am Ende eines solchen Abschnitts erreicht werden.
 
 0Lernorganisation
@@ -4892,7 +5100,7 @@ ________________________________________________________________________________
 
 0L E R N O R G A N I S A T I O N 0000
 
-GLOSSAR
+Glossar
 _________________________________________________________________________________________________________
 
 REPRODUKTIVES
@@ -5168,7 +5376,6 @@ sprachlichen Umgang liegen und werden sich bewusst, dass der
 Sprachgebrauch von ihnen Verantwortung erfordert, weil Sprache
 immer auch etwas bewirkt.
 
-Zurück
 Deutsch 01
 00
 
@@ -5231,7 +5438,6 @@ Gesprächssituationen und -formen erfahren die Schülerinnen und
 Schüler, dass es verschiedene Möglichkeiten gibt, Beobachtetes,
 Gemeintes und Empfundenes auszudrücken.
 
-Zurück
 20 Deutsch
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -5396,8 +5602,6 @@ Bibliotheken und Mediotheken. Dort finden sie altersgerechte Medien, in denen si
 Leseecken, z.B. in Bibliotheken, regen die Schülerinnen und Schüler
 zum Lesen an.
 
-Zurück
-
 Deutsch 05
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -5509,8 +5713,6 @@ Szenisch und musikalisch umsetzen:
 Rollenspiele, Pantomimen, Puppenspiele, mit
 Musik verbinden
 
-Zurück
-
 Deutsch 07
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -5616,7 +5818,6 @@ Schrift erarbeiten
 Gerade oder schräg
 Rhythmische Übungen
 
-Zurück
 Deutsch 09
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -5682,7 +5883,6 @@ Mit Informationsquellen umgehen lernen
 Bibliotheken und Mediotheken
 nutzen, Interviews führen, Fernsehen machen
 
-Zurück
 10 Deutsch
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -5758,7 +5958,6 @@ Ein Buch oder eine Fernsehsendung vorstellen,
 für ein Buch Werbung machen, ein Sachthema
 aufarbeiten
 
-Zurück
 Deutsch 11
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -5831,7 +6030,6 @@ Sätze und verbale Wortketten auseinander halten
 
 Verbale Wortkette erkennen
 
-Zurück
 12 Deutsch
 
 Grundform I
@@ -5911,8 +6109,6 @@ Direkte Rede in Texten erkennen
 
 Zeichensetzung bei einfachen Formen
 
-Zurück
-
 Deutsch 13
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -5978,8 +6174,6 @@ Gerade oder schräg
 Lesbarkeit, Flüssigkeit, Regelmässigkeit
 
 Adressatenbezogen schreiben und gestalten
-
-Zurück
 
 14 Deutsch
 
@@ -6065,7 +6259,6 @@ Referate, Vorträge
 Führung durch Wandzeitung oder Ausstellung,
 als TV-Streitgespräch
 
-Zurück
 Deutsch 15
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6140,7 +6333,6 @@ Kontakt zum Autor/zur Autorin eines Werkes
 suchen
 Führung durch einen Medienbetrieb
 
-Zurück
 16 Deutsch
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6210,7 +6402,6 @@ Berufserkundung dokumentieren
 Verwendung des Computers als Infoquelle,
 zur Textüberarbeitung und Textgestaltung
 
-Zurück
 Deutsch 17
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6287,7 +6478,6 @@ im Klassenverband nachdenken
 
 Sprachen in Peergroups
 
-Zurück
 18 Deutsch
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6304,7 +6494,6 @@ entwickeln
 
 Steigerung der Geläufigkeit
 
-Zurück
 Deutsch 19
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6390,7 +6579,6 @@ Arbeitsergebnisse vorstellen und auswerten
 Referate, Vorträge, Reportagen
 Einbezug von Medien
 
-Zurück
 20 Deutsch
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6469,7 +6657,6 @@ Kontakt zu Autoren/Autorinnen, Kulturschaffenden
 suchen
 Führung durch einen Medienbetrieb
 
-Zurück
 Deutsch 21
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6543,7 +6730,6 @@ Berufserkundung dokumentieren
 Verwendung des Computers als Infoquelle,
 zur Textüberarbeitung und Textgestaltung
 
-Zurück
 22 Deutsch
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6614,7 +6800,6 @@ korrekt anwenden
 Regelmässiges Üben an eigenen Texten und
 an Sachtexten
 
-Zurück
 Deutsch 23
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -6645,8 +6830,6 @@ Sprachen in Peergroups
 HANDSCHRIFT
 Adressatenbezogen schreiben und gestalten und
 eine gut lesbare persönliche Schrift entwickeln
-
-Zurück
 
 24 Deutsch
 
@@ -6733,7 +6916,6 @@ Referate, Vorträge
 Führung durch Wandzeitung oder Ausstellung,
 als TV-Streitgespräch
 
-Zurück
 Deutsch 25
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -6808,8 +6990,6 @@ Kontakt zum Autor/zur Autorin eines Werkes
 suchen
 Führung durch einen Medienbetrieb
 
-Zurück
-
 26 Deutsch
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -6881,7 +7061,6 @@ Berufserkundung dokumentieren
 Verwendung des Computers als Infoquelle,
 zur Textüberarbeitung und Textgestaltung
 
-Zurück
 Deutsch 27
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -6954,8 +7133,6 @@ anwenden
 Regelmässiges Üben an eigenen Texten und
 an Sachtexten
 
-Zurück
-
 28 Deutsch
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -6993,8 +7170,6 @@ und eine gut lesbare persönliche Schrift
 entwickeln
 
 Steigerung der Geläufigkeit
-
-Zurück
 
 Deutsch 29
 
@@ -7087,7 +7262,6 @@ Arbeitsergebnisse vorstellen und auswerten
 Referate, Vorträge, Reportagen
 Führung durch Ausstellung, als TV-Streitgespräch
 
-Zurück
 30 Deutsch
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -7165,8 +7339,6 @@ aufarbeiten, eine Lesewerkstatt aufarbeiten
 Kontakt zu Autoren/Autorinnen, Kulturschaffenden
 suchen
 Führung durch einen Medienbetrieb
-
-Zurück
 
 Deutsch 31
 
@@ -7247,8 +7419,6 @@ Schulausstellung schreiben, Berufserkundung
 dokumentieren
 Verwendung des Computers als Infoquelle,
 zur Textüberarbeitung und Textgestaltung
-
-Zurück
 
 32 Deutsch
 
@@ -7333,8 +7503,6 @@ Einschüben richtig anwenden
 Regelmässiges Üben an eigenen Texten und
 an Sachtexten
 
-Zurück
-
 Deutsch 33
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -7372,8 +7540,6 @@ Computersprache
 HANDSCHRIFT
 Adressatenbezogen schreiben und gestalten und
 eine gut lesbare persönliche Schrift entwickeln
-
-Zurück
 
 34 Deutsch
 
@@ -7461,8 +7627,6 @@ Referate, Vorträge
 Führung durch Wandzeitung oder Ausstellung,
 als TV-Streitgespräch
 
-Zurück
-
 Deutsch 35
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -7540,8 +7704,6 @@ aufarbeiten, ein gelesenes Buch vorstellen
 Kontakt zum Autor/zur Autorin eines Werkes
 suchen
 Führung durch einen Medienbetrieb
-
-Zurück
 
 36 Deutsch
 
@@ -7622,7 +7784,6 @@ Berufserkundung dokumentieren
 Verwendung des Computers als Infoquelle,
 zur Textüberarbeitung und Textgestaltung
 
-Zurück
 Deutsch 37
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -7698,7 +7859,6 @@ anwenden
 Regelmässiges Üben an eigenen Texten und
 an Sachtexten
 
-Zurück
 38 Deutsch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -7737,8 +7897,6 @@ und eine gut lesbare persönliche Schrift
 entwickeln
 
 Steigerung der Geläufigkeit
-
-Zurück
 
 Deutsch 39
 
@@ -7815,8 +7973,6 @@ setzen
 Aussprache, Sprachbilder, Intonation,
 Klangbilder, Körpersprache
 
-Zurück
-
 40 Deutsch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -7843,8 +7999,6 @@ Arbeitsergebnisse vorstellen und auswerten
 
 Vorträge, Reportagen, szenische Darstellung
 Führung durch Ausstellung, als TV-Streitgespräch
-
-Zurück
 
 Deutsch 41
 
@@ -7927,8 +8081,6 @@ aufarbeiten, eine Lesewerkstatt aufarbeiten
 Kontakt zu Autoren/Autorinnen, Kulturschaffenden
 suchen
 Führung durch einen Medienbetrieb
-
-Zurück
 
 42 Deutsch
 
@@ -8078,8 +8230,6 @@ Formen, Zeichensetzung,
 Funktionen
 Eigenen Schreibstil gestalten
 
-Zurück
-
 44 Deutsch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -8144,8 +8294,6 @@ Computersprache
 HANDSCHRIFT
 Adressatenbezogen schreiben und gestalten und
 eine gut lesbare persönliche Schrift entwickeln
-
-Zurück
 
 Deutsch 45
 
@@ -8285,7 +8433,6 @@ Die Schülerinnen und Schüler lernen, die Sprache als mündliches
 und schriftliches Kommunikationsmittel in wichtigen Lebensbereichen möglichst geläufig und korrekt anzuwenden. Für die Mehrzahl
 der Lernenden steht der Erwerb sprachlich-kommunikativer Fertigkeiten und Fähigkeiten im Vordergrund.
 
-Zurück
 Fremdsprachen 01
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -8341,7 +8488,6 @@ Wort, so können sie es umschreiben, zurückfragen und nichtsprachliche Ausdruck
 Die Schülerinnen und Schüler lernen, sich situations- und adressatengerecht zu verständigen und werden fähig, sich in Alltagssituationen mit Hilfe eines Grundwortschatzes verständlich und möglichst
 spontan auszudrücken.
 
-Zurück
 20 Fremdsprachen
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -8401,7 +8547,6 @@ Lebensraum. Sie setzen sich mit den Denk- und Lebensweisen der
 Bewohnerinnen und Bewohner auseinander. Damit wird das Interesse an diesen Kulturkreisen geweckt und gefördert, und die Schülerinnen und Schüler lernen, Offenheit und Toleranz gegenüber
 andern Lebensformen zu entwickeln.
 
-Zurück
 Fremdsprachen 03
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -8454,7 +8599,6 @@ verstehen. Die Schülerinnen und Schüler müssen die Anwendung
 des passé composé und des imparfait noch nicht ohne Hilfestellung
 kennen.
 
-Zurück
 4 Fremdsprachen
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -8503,7 +8647,6 @@ In der deutschen Schweiz begegnen wir dem Italienischen als Landessprache, in in
 Ziel des Italienischunterrichts ist es, die Schülerinnen und Schüler zu
 befähigen, den Inhalt von Mitteilungen in der Zielsprache zu verstehen und sich verständigen zu können.
 
-Zurück
 Fremdsprachen 05
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -8596,8 +8739,6 @@ Oberstufe
 
 LEGENDE:
 
-Hauptmenu
-
 Informatik
 Gesundheitsförderung
 Berufswahlvorbereitung
@@ -8646,7 +8787,6 @@ und handelnd angemessen reagieren
 
 Bitten, Wünsche, Mitteilungen, Gefühle
 
-Zurück
 Französisch 01
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -8693,7 +8833,6 @@ Empfindungen und Gefühle äussern
 LESEN
 Einfache Texte lesen und verstehen
 
-Zurück
 20 Französisch
 
 Reime, Rätsel, einfache Liedertexte, Gedichte,
@@ -8761,7 +8900,6 @@ Frankofone Welt kennen lernen
 Suisse romande, Französisch in der Welt
 Fernsehen, Video, Film
 
-Zurück
 Französisch 03
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -8803,7 +8941,6 @@ und handelnd angemessen reagieren
 Anweisungen, Mitteilungen, Bitten
 Dialogszenen
 
-Zurück
 40 Französisch
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -8861,7 +8998,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 Französisch 05
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -8908,7 +9044,6 @@ INFORMATION ÜBER LAND UND LEUTE
 Einblick in Lebensweise, Alltag, Geografie und
 Kultur der Suisse romande erhalten
 
-Zurück
 60 Französisch
 
 Welsche Kantone
@@ -8957,7 +9092,6 @@ Absichten, Aufforderungen in der Zukunft
 
 Freizeitpläne, Berufsabsichten, Handlungsabläufe
 
-Zurück
 Französisch 07
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -9017,7 +9151,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 80 Französisch
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -9067,7 +9200,6 @@ Familie aus der Suisse romande, Paris,
 Flughafen Cointrin, Künstler/in, Feste
 Fernsehen, Video, Film
 
-Zurück
 Französisch 09
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -9111,7 +9243,6 @@ mit sprachlichen Schwierigkeiten umgehen lernen
 Unverstandenes rückfragen, Einsatz von Mimik
 und Gestik
 
-Zurück
 10 Französisch
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -9168,7 +9299,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 Französisch 11
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -9221,7 +9351,6 @@ Wirtschaft, Bildung und Kunst in der Suisse
 romande, in Frankreich und in der frankofonen
 Welt kennen lernen
 
-Zurück
 12 Französisch
 
 Leben in der Grossstadt, Reisen, regionale
@@ -9269,7 +9398,6 @@ und handelnd angemessen reagieren
 
 Bitten, Wünsche, Mitteilungen, Gefühle
 
-Zurück
 Französisch 13
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9328,7 +9456,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 14 Französisch
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9399,7 +9526,6 @@ Frankofone Welt kennen lernen
 Suisse romande geografisch, Französisch in der Welt
 Fernsehen, Video, Film
 
-Zurück
 Französisch 15
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9436,7 +9562,6 @@ wiedergeben
 
 Tagesablauf, Besuche in der Romandie, Ferien
 
-Zurück
 16 Französisch
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9499,7 +9624,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 Französisch 17
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9580,7 +9704,6 @@ Suisse romande und Frankreichs erhalten
 Traditionen, Sport, regionale Besonderheiten
 Fernsehen, Video, Film
 
-Zurück
 18 Französisch
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9624,7 +9747,6 @@ Umschreibungen ausgleichen
 
 Arbeitsanweisungen, gehörte Fragen und Antworten
 
-Zurück
 Französisch 19
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9687,7 +9809,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 20 Französisch
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9750,7 +9871,6 @@ Suisse romande, Frankreich, weltweite Nationalfeiertage, Pariser Familie, Rezept
 Cointrin, Schriftsteller/in, Feste
 Fernsehen, Video, Film
 
-Zurück
 Französisch 21
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9798,7 +9918,6 @@ Umschreibungen ausgleichen
 
 Arbeitsanweisungen, gehörte Fragen und Antworten
 
-Zurück
 22 Französisch
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9855,7 +9974,6 @@ von Aussprache und Intonation fliessend vorlesen
 
 Ausschnitte aus Erzählungen, Gedichte
 
-Zurück
 Französisch 23
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -9910,7 +10028,6 @@ Tourismus, Bildung, Kultur, Wirtschaft und Kunst
 in der Suisse romande, in Frankreich und in der
 frankofonen Welt kennen lernen
 
-Zurück
 24 Französisch
 
 Paris, Reisen in Frankreich und in Afrika
@@ -9957,7 +10074,6 @@ und handelnd angemessen reagieren
 
 Bitten, Wünsche, Mitteilungen, Gefühle
 
-Zurück
 Französisch 25
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10016,7 +10132,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 26 Französisch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10084,7 +10199,6 @@ kennen lernen
 
 Wörter, Satzteile
 
-Zurück
 Französisch 27
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10107,7 +10221,6 @@ Frankofone Welt kennen lernen
 Suisse romande geografisch, Französisch in der Welt
 Fernsehen, Video, Film
 
-Zurück
 28 Französisch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10147,7 +10260,6 @@ wiedergeben
 
 Tagesablauf, Besuche in der Romandie, Ferien
 
-Zurück
 Französisch 29
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10210,7 +10322,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 30 Französisch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10287,7 +10398,6 @@ Französisch mit Deutsch vergleichen
 Parallelen, Unterschiede
 Reihenfolge von Satzgliedern
 
-Zurück
 Französisch 31
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10311,7 +10421,6 @@ Suisse romande und Frankreichs erhalten
 Traditionen, Sport, regionale Besonderheiten
 Fernsehen, Video, Film
 
-Zurück
 32 Französisch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10356,7 +10465,6 @@ Umschreibungen ausgleichen
 
 Arbeitsanweisungen, gehörte Fragen und Antworten, Begriffe
 
-Zurück
 Französisch 33
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10420,7 +10528,6 @@ Tonträger
 Aussprache, Betonung
 Intonation, Rhythmus
 
-Zurück
 34 Französisch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10487,7 +10594,6 @@ Nationalfeiertage, Pariser Familie, Rezepte,
 Flughafen Cointrin, Schriftsteller/in, Winzerfest
 Fernsehen, Video, Film
 
-Zurück
 Französisch 35
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10537,7 +10643,6 @@ Umschreibungen ausgleichen
 
 Arbeitsanweisungen, Gehörtes, Gelesenes, Begriffe
 
-Zurück
 36 Französisch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10596,7 +10701,6 @@ und Intonation fliessend vorlesen
 
 Kurzgeschichten, Erzählungen, Gedichte
 
-Zurück
 Französisch 37
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -10658,7 +10762,6 @@ Tourismus, Bildung, Kultur, Wirtschaft und Kunst
 in der Suisse romande, in Frankreich und in der
 frankofonen Welt kennen lernen
 
-Zurück
 38 Französisch
 
 Paris, Reisen in Frankreich und in Afrika, regionale
@@ -12024,8 +12127,6 @@ Oberstufe
 
 LEGENDE:
 
-Hauptmenu
-
 Informatik
 Gesundheitsförderung
 Berufswahlvorbereitung
@@ -12069,7 +12170,6 @@ und handelnd angemessen reagieren
 
 Bitten, Mitteilungen, Vorschläge, Überraschung
 
-Zurück
 Italienisch 01
 
 Lehrplan für die Real- und die Sekundarschule des Kantons Aargau
@@ -12125,7 +12225,6 @@ Sich verständigen auf dem Bahnhof, auf der Post,
 auf der Bank, im Reisebüro, im Restaurant, in
 Geschäften, am Telefon
 
-Zurück
 20 Italienisch
 
 Lehrplan für die Real- und die Sekundarschule des Kantons Aargau
@@ -12192,7 +12291,6 @@ Traditionen, typische Produkte, Musik, Sport, Essgewohnheiten
 Reiseführer
 Fernsehen, Video, Film
 
-Zurück
 Italienisch 03
 
 Lehrplan für die Real- und die Sekundarschule des Kantons Aargau
@@ -12228,7 +12326,6 @@ erweiterten Grundwortschatzes verständigen
 
 Vorschläge, Erdachtes, Überraschung
 
-Zurück
 40 Italienisch
 
 Lehrplan für die Real- und die Sekundarschule des Kantons Aargau
@@ -12285,7 +12382,6 @@ Sich verständigen auf dem Bahnhof, auf der Post,
 auf der Bank, im Reisebüro, im Restaurant, in
 Geschäften, am Telefon
 
-Zurück
 Italienisch 15
 
 Lehrplan für die Real- und die Sekundarschule des Kantons Aargau
@@ -12349,7 +12445,6 @@ INFORMATION ÜBER LAND UND LEUTE
 Beispiele aus Tradition, Kultur, Wirtschaft, Kunst
 in italienischsprachigen Regionen kennen lernen
 
-Zurück
 62 Italienisch
 
 Nationalfeiertag, Feste, Sportarten, Schulen, typische
@@ -12391,7 +12486,6 @@ Umschreibungen ausgleichen
 Arbeitsanweisungen, gehörte Fragen und
 Antworten, Begriffe
 
-Zurück
 Italienisch 07
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -12449,7 +12543,6 @@ Sich verständigen auf dem Bahnhof, auf der Post,
 auf der Bank, im Reisebüro, im Restaurant, in
 Geschäften, am Telefon
 
-Zurück
 80 Italienisch
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -12493,7 +12586,6 @@ Mit geeigneten Hilfsmitteln überarbeiten
 
 Handlungsabläufe, Erzählungen, Zusammenfassungen, Beschreibungen
 
-Zurück
 Italienisch 09
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -12537,7 +12629,6 @@ INFORMATION ÜBER LAND UND LEUTE
 Weitere Beispiele aus Tradition, Kultur, Wirtschaft,
 Kunst in italienischsprachigen Regionen kennen
 
-Zurück
 10 Italienisch
 
 Feste, Reisen, Musik, Persönlichkeiten,
@@ -12591,9 +12682,6 @@ LATEIN
 LEGENDE:
 
 Informatik
-
-Hauptmenu
-
 Gesundheitsförderung
 Berufswahlvorbereitung
 Soziale Mitwelt
@@ -12647,7 +12735,6 @@ Im Lateinunterricht setzen sich die Schülerinnen und Schüler mit
 antiker Kultur, antiker Lebenseinstellung und Weltanschauung auseinander. Die Bedeutung der Antike in der europäischen Tradition
 wird aufgezeigt. Die Fähigkeit, heutige Lebenssituationen zu verstehen und kritisch zu beurteilen, wird dadurch gefördert.
 
-Zurück
 Latein 01
 
 Lehrplan für die Volksschule des Kantons AarL
@@ -12698,7 +12785,6 @@ befähigt, antike und moderne Lebensformen zu vergleichen.
 
 3. DIDAKTISCHE HINWEISE
 
-Zurück
 20 Latein
 
 Im Zentrum des Unterrichts steht die Lektüre von Texten. Soweit
@@ -12746,8 +12832,6 @@ Bezirksschule
 5. KULTURGESCHICHTE
 
 Bezirksschule
-
-Zurück
 
 LEGENDE:
 
@@ -12831,7 +12915,6 @@ Infinitiv- und Partizipialkonstruktionen
 Überreste von lateinischen Strukturen in modernen
 Sprachen
 
-Zurück
 Latein 01
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -12905,7 +12988,6 @@ Akkusativ mit Infinitiv (A.c.I)
 Participium coniunctum
 Ablativus absolutus
 
-Zurück
 20 Latein
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -12953,7 +13035,6 @@ Weiterentwicklung antiker Mythen
 Einflüsse römischer Zivilisation auf die
 Entwicklungsgeschichte Europas
 
-Zurück
 Latein 03
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -13128,7 +13209,6 @@ Analysieren, verständliches Darstellen und Argumentieren.
 Mathematisieren ist in der Regel eine Art Übersetzungsprozess, bei
 dem Sachverhalte so bearbeitet werden, dass sie mit mathematischen Methoden gelöst werden können.
 
-Zurück
 Mathematik 01
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -13205,7 +13285,6 @@ Kriterien zum Ordnen, Vergleichen, Beschreiben, Erklären und systematischen Aus
 auf abzählbare Situationen, die einen handelnden Zugang erlauben,
 und verzichtet auf formale, abstrakte Zugänge.
 
-Zurück
 20 Mathematik
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -13605,7 +13684,6 @@ Kalender, Geburtstage, Schulhaus
 
 MP
 
-Zurück
 Mathematik 07
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -13620,7 +13698,6 @@ Inhalte
 GEOMETRIE
 Grundbegriffe
 
-Zurück
 8 Mathematik
 
 Gegenstände in Bezug auf
@@ -13708,7 +13785,6 @@ Division mit Rest ausführen
 
 K
 
-Zurück
 Mathematik 09
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -13794,7 +13870,6 @@ Grundbegriffe
 STOCHASTIK
 Grundbegriffe
 
-Zurück
 10 Mathematik
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -13876,7 +13951,6 @@ Umkehroperatoren und Operatorketten
 
 K
 
-Zurück
 Mathematik 11
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -13971,7 +14045,6 @@ GEOMETRIE
 STOCHASTIK
 Grundbegriffe
 
-Zurück
 12 Mathematik
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -14203,7 +14276,6 @@ MP
 STOCHASTIK
 Grundbegriffe
 
-Zurück
 Mathematik 15
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -14285,7 +14357,6 @@ Die vier Grundrechenarten mit
 positiven ganzen Zahlen und
 mit Dezimalbrüchen in Grundrechnungen anwenden
 
-Zurück
 16 Mathematik
 
 Längen, Gewichte, CH-Währung
@@ -14350,7 +14421,6 @@ kennen
 
 Kreislinie, Kreiszentrum, Radius, Durchmesser, Kreisfläche
 
-Zurück
 Mathematik 17
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -14510,7 +14580,6 @@ dem Computer sammeln
 Arbeitsblätter, einfache Tabellen,
 Formelsammlung
 
-Zurück
 Mathematik 19
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -14599,7 +14668,6 @@ vierte berechnen
 
 Körper
 
-Zurück
 20 Mathematik
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -14678,7 +14746,6 @@ Aspekte beim Problemlösen:
 Fragen stellen, beobachten und formulieren,
 argumentieren, begründen
 
-Zurück
 Mathematik 21
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -14814,7 +14881,6 @@ Proportionalität
 Proportionalitäten tabellarisch
 und grafisch darstellen
 
-Zurück
 Mathematik 23
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -14883,7 +14949,6 @@ Würfeln darstellen
 Oberfläche und Volumen von
 senkrechten Prismen bestimmen
 
-Zurück
 24 Mathematik
 
 Einfache Konstruktionen
@@ -14973,7 +15038,6 @@ argumentieren, begründen
 Weitere Aspekte beim Problemlösen:
 Nach Mustern und Strukturmerkmalen suchen
 
-Zurück
 Mathematik 25
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -15037,7 +15101,6 @@ erläutern
 
 Prozentrechnen
 
-Zurück
 26 Mathematik
 
 Physikalische Quotienten
@@ -15124,7 +15187,6 @@ Prozentrechnungen
 Sicherheit im Umgang mit
 Prozenten und Prozentrechnungen gewinnen
 
-Zurück
 Mathematik 27
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -15198,7 +15260,6 @@ Vierecke konstruieren
 Einfache Konstruktionen: Quadrat, Rechteck,
 Parallelogramm, Trapez, Rhombus, Drachenviereck
 
-Zurück
 28 Mathematik
 
 Achsenspiegelung
@@ -15271,7 +15332,6 @@ Buchhaltung
 Kristalle
 Fraktale
 
-Zurück
 Mathematik 29
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -15319,7 +15379,6 @@ Modelle benutzen
 
 ·
 
-Zurück
 30 Mathematik
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -15411,7 +15470,6 @@ dem Computer sammeln
 Übungsprogramme, elektronische Arbeitsblätter,
 einfache Tabellen
 
-Zurück
 Mathematik 31
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -15477,7 +15535,6 @@ Umrechnungen ausführen
 Eigenschaften von Rechtecken
 und Quadraten kennen
 
-Zurück
 32 Mathematik
 
 Flächen von Rechtecken und
@@ -15574,7 +15631,6 @@ Klassenlager planen und durchführen
 Klassenkasse
 Abrechnung von einem Schulanlass
 
-Zurück
 Mathematik 33
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -15656,7 +15712,6 @@ Operationen ausführen
 Die Bedeutung von Termen
 verstehen
 
-Zurück
 34 Mathematik
 
 Term als Rechenvorschrift; Term, Variable,
@@ -15800,7 +15855,6 @@ Schrägbilder und Abwicklungen
 von Quadern und Würfeln
 zeichnen
 
-Zurück
 36 Mathematik
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -15888,7 +15942,6 @@ Weitere Aspekte beim Problemlösen:
 Nach Mustern und Strukturmerkmalen suchen,
 Modelle benutzen
 
-Zurück
 Mathematik 37
 
 Lehrplan für die Sekundarschule des Kantons AarZ I E L E U N D I N H A LT E
@@ -15960,7 +16013,6 @@ Ungleichungen ableiten
 Einfache Terme umformen
 Grundoperationen mit einfachen Termen ausführen
 
-Zurück
 38 Mathematik
 
 Kommutativ-, Assoziativ- und Distributivgesetz
@@ -16032,7 +16084,6 @@ Arithmetisches Mittel und Zentralwert als
 Entscheidungsgrundlage in Politik, Wirtschaft,
 Klimatologie
 
-Zurück
 Mathematik 39
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -16121,7 +16172,6 @@ Oberfläche und Volumen von
 senkrechten Prismen bestimmen
 Senkrechte Prismen zeichnen
 
-Zurück
 40 Mathematik
 
 Einfache Konstruktionen
@@ -16197,7 +16247,6 @@ Symmetrie in der Kunst
 Daten sammeln, darstellen, interpretieren
 Diagramme vergleichen, auswerten
 
-Zurück
 Mathematik 41
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -16208,7 +16257,6 @@ Z I E L E U N D I N H A LT E
 Ziele
 Strategien
 
-Zurück
 42 Mathematik
 
 Inhalte
@@ -16282,7 +16330,6 @@ Tabellarische Darstellung
 Grafische Darstellung
 Darstellung in formaler Schreibweise
 
-Zurück
 Mathematik 43
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -16337,7 +16384,6 @@ Variablen lösen und in Sachaufgaben anwenden
 
 Zins und Zinseszins
 
-Zurück
 44 Mathematik
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -16409,7 +16455,6 @@ Regelmässige n-Ecke konstruieren
 Flächen von regelmässigen
 n-Ecken bestimmen
 
-Zurück
 Mathematik 45
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -16474,7 +16519,6 @@ Statistische und kombinatorische Fragestellungen und
 Sachverhalte grafisch
 darstellen und erläutern
 
-Zurück
 46 Mathematik
 
 Fächerübergreifende Projekte:
@@ -16532,7 +16576,6 @@ Weitere Aspekte beim Problemlösen:
 Nach Mustern und Strukturmerkmalen suchen,
 Modelle benutzen
 
-Zurück
 Mathematik 47
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -16608,7 +16651,6 @@ berücksichtigen
 Elektronische
 Hilfsmittel
 
-Zurück
 48 Mathematik
 
 Erfahrungen im Umgang mit
@@ -16682,7 +16724,6 @@ Vertikal, horizontal
 
 Geometrie
 
-Zurück
 Mathematik 49
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -16748,7 +16789,6 @@ vierte berechnen
 Schrägbilder und Abwicklungen von Würfeln und Quadern
 zeichnen
 
-Zurück
 50 Mathematik
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -16832,7 +16872,6 @@ Weitere Aspekte beim Problemlösen:
 Nach Mustern und Strukturmerkmalen suchen,
 Modelle benutzen, verschiedene Diagramme
 
-Zurück
 Mathematik 51
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -16894,7 +16933,6 @@ gewöhnlichen Brüchen ausführen
 Zahlenterme unter Anwendung
 der Rechengesetze berechnen
 
-Zurück
 52 Mathematik
 
 Gleichnamig machen von Brüchen
@@ -16958,7 +16996,6 @@ Notationen
 Schnittmengen kennen und
 bestimmen
 
-Zurück
 Mathematik 53
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -17013,7 +17050,6 @@ Stochastik
 Einführung in
 die Statistik
 
-Zurück
 54 Mathematik
 
 Methoden von Statistik und
@@ -17098,7 +17134,6 @@ Oberfläche und Volumen von
 senkrechten Prismen bestimmen
 Senkrechte Prismen zeichnen
 
-Zurück
 Mathematik 55
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -17187,7 +17222,6 @@ Weitere Aspekte beim Problemlösen:
 Nach Mustern und Strukturmerkmalen suchen,
 Modelle benutzen
 
-Zurück
 56 Mathematik
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -17267,7 +17301,6 @@ Proportionalität
 Eindeutige Zuordnungen als
 Funktionen verstehen
 
-Zurück
 Mathematik 57
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -17333,7 +17366,6 @@ Stochastik
 Einführung
 in die Statistik
 
-Zurück
 58 Mathematik
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -17429,7 +17461,6 @@ durchführen
 Umfang und Flächeninhalt von Kreis und
 Kreissektoren
 
-Zurück
 Mathematik 59
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -17487,7 +17518,6 @@ Sachverhalte grafisch darstellen und erläutern
 Beweisen und
 begründen
 
-Zurück
 60 Mathematik
 
 Bei Problemlösungsprozessen
@@ -17534,7 +17564,6 @@ Weitere Aspekte beim Problemlösen:
 Nach Mustern und Strukturmerkmalen suchen,
 Modelle benutzen
 
-Zurück
 Mathematik 61
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -17591,7 +17620,6 @@ Lineare Gleichungssysteme
 mit zwei Variablen lösen
 Relationen
 
-Zurück
 62 Mathematik
 
 Sachverhalte mit der geeigneten grafischen Darstellung
@@ -17676,7 +17704,6 @@ Flächeninhalte und Längen von Strecken
 Berührungsprobleme von
 Kreisen und Geraden erklären
 
-Zurück
 Mathematik 63
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -17724,7 +17751,6 @@ Aus Natur,
 Kunst und
 Technik
 
-Zurück
 64 Mathematik
 
 Beziehungen zwischen Mathematik, Kunst, Natur und
@@ -17791,7 +17817,6 @@ Weitere Aspekte beim Problemlösen:
 Nach Mustern und Strukturmerkmalen suchen,
 Modelle benutzen
 
-Zurück
 Mathematik 65
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -17928,7 +17953,6 @@ Realschule
 
 Primarschule
 
-Hauptmenu
 LEGENDE:
 
 Informatik
@@ -17992,7 +18016,6 @@ und Zusammenhängen lernen die Schülerinnen und Schüler
 Arbeits- und Denkweisen kennen und diese ihren Möglichkeiten
 entsprechend selbstständig anwenden.
 
-Zurück
 Realien0 1
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -18044,7 +18067,6 @@ Die Schülerinnen und Schüler können mit Hilfe ihrer Kenntnisse die
 gegenwärtige Situation besser beurteilen und werden fähig, eigene
 Meinungen zu bilden und Handlungsmöglichkeiten für die Gegenwart und die Zukunft zu finden.
 
-Zurück
 20 Realien
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -18097,7 +18119,6 @@ entsprechenden Begriffen sprachlich gefasst und Beobachtungen
 gesammelt und geordnet werden. Dadurch wird der Einstieg ins
 naturwissenschaftliche Denken ermöglicht.
 
-Zurück
 Realien0 3
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -18143,7 +18164,6 @@ Die Schülerinnen und Schüler handeln verantwortungsbewusst
 gegenüber sich selbst und ihrem Körper und tragen Sorge zur eigenen Gesundheit und der ihrer Mitmenschen.
 Sie lernen, Freiräume verantwortungsbewusst zu nutzen.
 
-Zurück
 40 Realien
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -18199,41 +18219,7 @@ Jede Erkenntnis und jedes Wissen sollen nach Möglichkeit durch
 eigenes Beobachten, Tun und Denken erworben und in das Gerüst
 bereits vorhandener Kenntnisse eingeordnet werden.
 
-Zurück
 Realien0 5
-
-Lehrplan für die Volksschule des Kantons Aargau
-L
-
-E
-
-I
-
-T
-
-I
-
-D
-
-E
-
-E
-
-N
-
-Realienpraktikum
-Im Wahlfach Realienpraktikum der Oberstufe können Themen aus
-dem Fachbereich Realien vertieft behandelt werden. Im Realienpraktikum gelten die Ziele und Inhalte der Realien. Im Zentrum steht
-dabei das selbstständige forschende Lernen der Schülerinnen und
-Schüler. Sie lernen zu beobachten, zu experimentieren und zu analysieren. Sie lernen so Vorgehensweisen bei der Gewinnung von
-Wissen und Erkenntnissen kennen. Im Praktikum besteht die Möglichkeit, sich fächerübergreifend mit einem Problem zu beschäftigen.
-Der Unterricht wird so gestaltet, dass die Schülerinnen und Schüler
-ermutigt werden, ihr Lernen selbst in die Hand zu nehmen und zu
-erleben, dass Lernen Veränderung bedeutet. Die Wahl der Inhalte
-richtet sich nach den bereits vorhandenen Kenntnissen der Schülerinnen und Schüler, dem Standort der Schule, dem Stand ihrer Ausrüstung und der jeweiligen Jahreszeit.
-
-Zurück
-60 Realien
 
 Lehrplan für die Primarschule des Kantons Aargau
 Z I E L E U N D I N H A LT E
@@ -18288,7 +18274,6 @@ Erzählungen von Eltern und Grosseltern
 Märchen, Mythen und Sagen
 Geschichten von früher
 
-Zurück
 Realien 07
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18332,7 +18317,6 @@ Orientierungsspiel im Schulzimmer, im
 Schulhaus und im Quartier
 Verkehrserziehung: Fussgänger, Velofahrer
 
-Zurück
 80 Realien
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18411,7 +18395,6 @@ Keimen und wachsen
 Wiesen ansäen
 Schulgarten
 
-Zurück
 Realien 09
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18460,7 +18443,6 @@ Mechanische Geräte: Velo, Werkzeug
 
 Sich von der Technik faszinieren lassen, gleichzeitig Grenzen und Gefahren wahrnehmen
 
-Zurück
 10 Realien
 
 Konsum, Mobilität, Abfall, Gesundheit
@@ -18520,7 +18502,6 @@ darüber nachdenken
 Medien
 Süchte
 
-Zurück
 Realien 11
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18573,7 +18554,6 @@ Nahrung, Wärme, Zugehörigkeit, Bestätigung,
 Identität, intensive Erlebnisse, Bewältigung von
 Belastungen
 
-Zurück
 12 Realien
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18638,7 +18618,6 @@ Mythen unterscheiden
 
 Schweizer und Aargauer Sagen
 
-Zurück
 Realien 13
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18704,7 +18683,6 @@ Lebensform kennen lernen
 Lebensweisen und Wohnformen bei uns und in
 anderen Kulturen
 
-Zurück
 14 Realien
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18771,7 +18749,6 @@ Stoffkreisläufe: Lebensvorgänge im Kompost,
 Abfall
 Energieverbrauch
 
-Zurück
 Realien 15
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18800,7 +18777,6 @@ Mit den Lebenszeiten vertraut werden
 
 Fortpflanzung und Tod
 
-Zurück
 16 Realien
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18870,7 +18846,6 @@ Sich von der Technik faszinieren lassen, gleichzeitig Grenzen und Gefahren wahrn
 
 Konsum, Mobilität, Abfall, Gesundheit
 
-Zurück
 Realien 17
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18930,7 +18905,6 @@ Klassenlager
 Eigene und andere Feste
 Freizeitaktivitäten
 
-Zurück
 18 Realien
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -18985,7 +18959,6 @@ Taschengeld
 Geld, eine Erfindung des Menschen
 Werbung: Dichtung und Wirklichkeit
 
-Zurück
 Realien 19
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19050,7 +19023,6 @@ Fremde Kulturen schätzen lernen und als gleichwertig anerkennen
 
 Antike, europäische und amerikanische Hochkulturen, Drittweltländer
 
-Zurück
 20 Realien
 
 Schulordnungen, Alltagsbräuche, Reisen, Kindheit,
@@ -19121,7 +19093,6 @@ Lebensform erforschen
 Klimaveränderungen, Wachstum und Verteilung
 der Bevölkerung
 
-Zurück
 Realien 21
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19203,7 +19174,6 @@ Sehnen
 Funktion, Schutz, Pflege
 Vermeidung von Haltungsschäden
 
-Zurück
 22 Realien
 
 Lehrausgänge
@@ -19276,7 +19246,6 @@ Verantwortungsvolles Denken und Handeln entwickeln
 Konsum, Status
 Energieverbrauch, Abfall, Gesundheit
 
-Zurück
 Realien 23
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19333,7 +19302,6 @@ Verschiedene gesellschaftliche Gruppen
 Behinderte Menschen, Randgruppen, ethnische
 Gruppen
 
-Zurück
 24 Realien
 
 Klassenrat, Schüler/innen-Rat
@@ -19399,7 +19367,6 @@ Zusammenhang Arbeit, Lohn, Status
 Verteilung der Erwerbsarbeit: Frau und Mann,
 Schweizer/in und Ausländer/in
 
-Zurück
 Realien 25
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19467,7 +19434,6 @@ Menschenrechte, Rechte von Frau und Mann,
 Rechte der Kinder, Krieg und Frieden, Konfliktlösungen
 Sich als Klassengemeinschaft für ein Projekt einsetzen
 
-Zurück
 26 Realien
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19533,7 +19499,6 @@ Klimaveränderungen, Naturkatastrophen, Hunger
 und Überfluss, Monokulturen, Abwanderung,
 Landgewinnung
 
-Zurück
 Realien 27
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19608,7 +19573,6 @@ entwickeln
 
 Konsum, Freizeit, Mobilität, Abfall, Gesundheit
 
-Zurück
 28 Realien
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19674,7 +19638,6 @@ Rohstoffe: Ihre Gewinnung, Verarbeitung, Verwendung und Entsorgung
 Bautechnik: Vom Bau der ägyptischen Pyramiden
 zum Bau eines Hochhauses
 
-Zurück
 Realien 29
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19741,7 +19704,6 @@ Anpassung und Widerstand
 Wege zu Entscheidungen
 Rechte und Pflichten
 
-Zurück
 30 Realien
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19804,7 +19766,6 @@ Berufsberatung, Berufswahlschule: Entscheidungshilfen zur Berufsfindung
 Erkundungsblatt, Lernprotokoll, Lerntagebuch,
 Fotos, Berufsdokumentation
 
-Zurück
 Realien 31
 
 Lehrplan für die Realschule des Kantons Aargau
@@ -19865,7 +19826,6 @@ und Familie, zwischen Schweizer/innen und
 Ausländer/innen
 Sicherheiten, Abhängigkeiten
 
-Zurück
 32 Realien
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -19914,8 +19874,6 @@ THEMENSCHWERPUNKTE
 5. CHEMIE
 
 ->
-
-Untermenu
 
 LEGENDE:
 
@@ -19979,7 +19937,6 @@ und Zusammenhängen lernen die Schülerinnen und Schüler
 Arbeits- und Denkweisen kennen und diese ihren Möglichkeiten
 entsprechend selbstständig anwenden.
 
-Zurück
 Realien0 1
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -20040,41 +19997,7 @@ Jede Erkenntnis und jedes Wissen sollen nach Möglichkeit durch
 eigenes Beobachten, Tun und Denken erworben und in das Gerüst
 bereits vorhandener Kenntnisse eingeordnet werden.
 
-Zurück
 20 Realien
-
-Lehrplan für die Volksschule des Kantons Aargau
-L
-
-E
-
-I
-
-T
-
-I
-
-D
-
-E
-
-E
-
-N
-
-Realienpraktikum
-Im Wahlfach Realienpraktikum der Oberstufe können Themen aus
-dem Fachbereich Realien vertieft behandelt werden. Im Realienpraktikum gelten die Ziele und Inhalte der Realien. Im Zentrum steht
-dabei das selbstständige forschende Lernen der Schülerinnen und
-Schüler. Sie lernen zu beobachten, zu experimentieren und zu analysieren. Sie lernen so Vorgehensweisen bei der Gewinnung von
-Wissen und Erkenntnissen kennen. Im Praktikum besteht die Möglichkeit, sich fächerübergreifend mit einem Problem zu beschäftigen.
-Der Unterricht wird so gestaltet, dass die Schülerinnen und Schüler
-ermutigt werden, ihr Lernen selbst in die Hand zu nehmen und zu
-erleben, dass Lernen Veränderung bedeutet. Die Wahl der Inhalte
-richtet sich nach den bereits vorhandenen Kenntnissen der Schülerinnen und Schüler, dem Standort der Schule, dem Stand ihrer Ausrüstung und der jeweiligen Jahreszeit.
-
-Zurück
-Realien0 3
 
 Lehrplan für die Volksschule des Kantons Aargau
 I
@@ -20114,8 +20037,6 @@ Klasse
 
 Sekundarschule Sekundarschule Sekundarschule Sekundarschule
 Bezirksschule Bezirksschule Bezirksschule Bezirksschule
-
-Hauptmenu
 
 LEGENDE:
 
@@ -20162,7 +20083,6 @@ und wertschätzenden Haltung, die Ermutigung zur Teilnahme am
 gesellschaftlichen und politischen Leben sowie eine Schärfung des
 Gerechtigkeitsgefühls.
 
-Zurück
 Geschichte 0 1
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -20195,7 +20115,6 @@ Themen aus der Gegenwart unterstützt.
 Die Schülerinnen und Schüler erwerben sich die nötigen Fertigkeiten, Informationen zu untersuchen, zu verarbeiten und ihre Erkenntnisse mit verschiedenen Mitteln darzustellen. Sie befassen sich mit
 Wertvorstellungen und bilden sich eine eigene Meinung.
 
-Zurück
 2 0 Geschichte
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -20244,7 +20163,6 @@ Ursprünge der Eidgenossenschaft
 Stilrichtungen
 Themen aus aktuellem Geschehen
 
-Zurück
 Geschichte 03
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -20270,7 +20188,6 @@ Sich mit Personen und ihren Wertvorstellungen
 auseinander setzen
 Machtstrukturen und Auswirkungen der absolutistischen Politik auf das Leben der Menschen erkennen und verstehen
 
-Zurück
 4 0 Geschichte
 
 Die Neuzeit:
@@ -20334,7 +20251,6 @@ zeitlichen Kontext erkennen
 Über Wertvorstellungen nachdenken und sich ein
 eigenes Urteil bilden
 
-Zurück
 Geschichte 05
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -20365,7 +20281,6 @@ kennen lernen, kritisch überprüfen und politische
 Strategien zur Machtergreifung verstehen
 Über die Vielfalt von Wertvorstellungen nachdenken und Toleranz als Grundlage des Zusammenlebens wahrnehmen
 
-Zurück
 6 0 Geschichte
 
 Das 20. Jahrhundert:
@@ -20441,7 +20356,6 @@ Wahrnehmen, dass die Menschen den Lauf der
 Geschichte beeinflussen und dafür Verantwortung
 tragen
 
-Zurück
 Geschichte 07
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -20480,7 +20394,6 @@ Wahrnehmen, dass die Menschen den Lauf der
 Geschichte beeinflussen und dafür Verantwortung
 tragen
 
-Zurück
 8 0 Geschichte
 
 Die Neuzeit:
@@ -20551,7 +20464,6 @@ zeitlichen Kontext erkennen
 Über Wertvorstellungen nachdenken und sich ein
 eigenes Urteil bilden
 
-Zurück
 Geschichte 09
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -20615,7 +20527,6 @@ und der Mitwelt erkennen
 Toleranz als Grundlage des Zusammenlebens
 wahrnehmen
 
-Zurück
 10 Geschichte
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -20668,8 +20579,6 @@ NATURRAUM
 Sekundarschule Sekundarschule Sekundarschule Sekundarschule
 Bezirksschule Bezirksschule Bezirksschule
 
-Hauptmenu
-
 LEGENDE:
 
 Informatik
@@ -20718,7 +20627,6 @@ Welt als ganzheitliches Wirkungsgefüge zu sehen. Sie erfahren,
 dass alle Nutzungen zu Veränderungen führen und Gefahren der
 Zerstörung in sich bergen.
 
-Zurück
 Geografie 0 1
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -20768,7 +20676,6 @@ lernen, eigene raumwirksame Haltungen und Verhaltensweisen zu
 hinterfragen, unterschiedliche Handlungsstrategien zu entwickeln
 und zu überprüfen.
 
-Zurück
 2 0 Geografie
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -20818,7 +20725,6 @@ kennen lernen
 Bevölkerungsdichte, Niederschläge, Temperaturen,
 Wirtschaft
 
-Zurück
 Geografie 0 3
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -20905,7 +20811,6 @@ Menschen
 Europäische Verkehrsströme und daraus erwachsende Probleme
 Das Wachstum des Strassenverkehrs
 
-Zurück
 4 0 Geografie
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -20939,7 +20844,6 @@ die Landschaft erfassen
 Einfluss der Gletscher auf die Landschaft:
 Wirkung des fliessenden Eises, glaziale Überprägung der Schweiz
 
-Zurück
 Geografie 0 5
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -21011,7 +20915,6 @@ Entwicklungen und heutigen
 Zustand ihrer Wirtschaftssektoren und des Handels kennen
 lernen
 
-Zurück
 6 0 Geografie
 
 Touristische Erschliessungen in den Tropen:
@@ -21063,7 +20966,6 @@ zwischen Förder- und Konsumländern erläutern, Verkehrsströme kennen
 
 Handel zwischen Erster und Dritter Welt
 
-Zurück
 Geografie 0 7
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -21103,7 +21005,6 @@ Sich nach der Karte im Gelände orientieren
 Einfache thematische Karten
 interpretieren
 
-Zurück
 8 0 Geografie
 
 Bevölkerungsdichte, Niederschläge, Temperaturen,
@@ -21161,7 +21062,6 @@ Bevölkerungsverteilung und -entwicklung
 Migration
 Wirtschaftliche Entwicklung verschiedener Regionen
 
-Zurück
 Geografie 0 9
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -21185,7 +21085,6 @@ Erosion, Einzugsgebiet
 Kampf der Menschen gegen Unwetter
 Problem der Überregulierung
 
-Zurück
 10 Geografie
 
 Die Wirkung der Gletscher auf
@@ -21272,7 +21171,6 @@ heutigen Probleme und Chancen erkennen und vergleichen
 
 London, Paris, Rom, Madrid, Berlin, Moskau
 
-Zurück
 Geografie 11
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -21287,7 +21185,6 @@ Inhalte
 DER MENSCH NUTZT DEN NATURRAUM
 Aufbau der Erde
 
-Zurück
 12 Geografie
 
 Den Aufbau der Erde und ihre
@@ -21385,7 +21282,6 @@ Weitere wichtige Regionen: Indien, Südostasien,
 arabisch-islamischer Raum, Zentral- und
 Südamerika, Australien
 
-Zurück
 Geografie 13
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -21400,7 +21296,6 @@ Inhalte
 DER MENSCH NUTZT DEN NATURRAUM
 Ressourcen
 
-Zurück
 14 Geografie
 
 An ausgewählten Beispielen
@@ -21516,7 +21411,6 @@ Bezirksschule
 
 LEGENDE:
 
-Hauptmenu
 Informatik
 Gesundheitsförderung
 Berufswahlvorbereitung
@@ -21579,13 +21473,11 @@ Gesundheit und Krankheit
 Zellen und Strukturen
 Umwelt und Vernetzung
 
-Zurück
 Biologie01
 
 Lehrplan für die Sekundarschule des Kantons Aargau
 Z I E L E U N D I N H A LT E
 
-Zurück
 Biologie 01
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -21634,7 +21526,6 @@ GESUNDHEIT UND KRANKHEIT
 Ursache einer Krankheit und geeignete
 Vorbeugemassnahmen kennen
 
-Zurück
 20 Biologie
 
 Lebensraum: Wiese, Wald, Stadt, Kiesgrube,
@@ -21702,7 +21593,6 @@ Eigenes Verhalten im Umgang mit der Natur
 überdenken und verantwortungsbewusstes
 Handeln entwickeln
 
-Zurück
 Biologie 03
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -21766,7 +21656,6 @@ Veränderung des Menschen in der Pubertät wahrnehmen
 Fortpflanzung und Entwicklung des Menschen
 kennen
 
-Zurück
 40 Biologie
 
 Ökologie:
@@ -21801,7 +21690,6 @@ Störfaktoren und ihre Auswirkungen auf ein Ökosystem erkennen
 Eigenes Verhalten im Umgang mit der Natur
 überdenken und verantwortungsbewusstes Handeln entwickeln
 
-Zurück
 Biologie 05
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -21849,7 +21737,6 @@ beobachten und beschreiben
 GESUNDHEIT UND KRANKHEIT
 Ursache einer Krankheit und geeignete Vorbeugemassnahmen kennen
 
-Zurück
 60 Biologie
 
 Einfache Versuche
@@ -21896,7 +21783,6 @@ Eigenes Verhalten im Umgang mit der Natur
 überdenken und verantwortungsbewusstes
 Handeln entwickeln
 
-Zurück
 Biologie 07
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -21955,7 +21841,6 @@ beschreiben
 Bau und Aufgaben eines weiteren Gewebes/
 Organs kennen und beschreiben
 
-Zurück
 80 Biologie
 
 Atmung und Blutkreislauf beim Menschen:
@@ -21995,7 +21880,6 @@ Eigenes Verhalten im Umgang mit der Natur
 überdenken und verantwortungsbewusstes
 Handeln entwickeln
 
-Zurück
 Biologie 09
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -22076,7 +21960,6 @@ Stammesgeschichtliche Entwicklung von
 ausgewählten Organismen
 Wurzeln der Menschheit
 
-Zurück
 10 Biologie
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -22115,7 +21998,6 @@ Eigenes Verhalten im Umgang mit der Natur
 überdenken und verantwortungsbewusstes
 Handeln entwickeln
 
-Zurück
 Biologie 11
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -22177,8 +22059,6 @@ UND MODELLE
 Sekundarschule Sekundarschule
 Bezirksschule
 
-Hauptmenu
-
 LEGENDE:
 
 Informatik
@@ -22225,7 +22105,6 @@ Umgang mit der Technik gefahren- und umweltbewusst zu handeln
 und technische Hilfen sinnvoll und unter Schonung der natürlichen
 Lebensgrundlagen zu gebrauchen.
 
-Zurück
 Physik 0 1
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -22254,7 +22133,6 @@ Technische Anlagen und Alltagsgeräte
 Eigenschaften von Stoffen
 Physikalische Begriffe, Gesetzmässigkeiten und Modelle
 
-Zurück
 2 0 Physik
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -22307,7 +22185,6 @@ erkennen
 Energie- und Rohstoffbedarf, Welthandel,
 Umweltschutz
 
-Zurück
 Physik 0 3
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -22360,7 +22237,6 @@ Sammeln, vergleichen, messen, ordnen, deuten,
 kommentieren
 Handhabung von Hilfsmitteln
 
-Zurück
 4 0 Physik
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -22412,7 +22288,6 @@ erkennen
 Energie- und Rohstoffbedarf, Welthandel,
 Umweltschutz
 
-Zurück
 Physik 0 5
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -22464,7 +22339,6 @@ Sammeln, vergleichen, messen, ordnen, deuten,
 kommentieren
 Handhabung von Hilfsmitteln
 
-Zurück
 6 0 Physik
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -22522,8 +22396,6 @@ Bezirksschule
 Sekundarschule Sekundarschule
 Bezirksschule
 
-Hauptmenu
-
 LEGENDE:
 
 Informatik
@@ -22566,7 +22438,6 @@ Die Schülerinnen und Schüler erkennen die Bedeutung chemischer
 Grundlagen und chemischer Technologie für die Existenz der
 Menschheit. Diese wichtigen Erkenntnisse befähigen sie, die Wechselwirkungen zwischen Mensch, Ökologie und Technik zu erkennen.
 
-Zurück
 Chemie01
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -22595,7 +22466,6 @@ Aufbau von Stoffen
 Stoffumwandlungen
 Ökologie und Technik
 
-Zurück
 20 Chemie
 
 Lehrplan für die Sekundarschule des Kantons Aargau
@@ -22659,7 +22529,6 @@ Sich von den Phänomenen der belebten und der
 unbelebten Natur faszinieren lassen, gleichzeitig
 Grenzen und Gefahren erkennen, verantwortungsvolles Denken und Handeln entwickeln
 
-Zurück
 Chemie 03
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -22723,7 +22592,6 @@ Sich von den Phänomenen der belebten und der
 unbelebten Natur faszinieren lassen, gleichzeitig
 Grenzen und Gefahren erkennen, verantwortungsvolles Denken und Handeln entwickeln
 
-Zurück
 40 Chemie
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -22876,7 +22744,6 @@ Der Unterricht unterstützt das Entwickeln von Wertehaltungen, die
 geprägt sind von Verantwortung gegenüber dem kulturellen Erbe
 und der natürlichen Mitwelt.
 
-Zurück
 Ethik und Religionen 1
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -22920,7 +22787,6 @@ zurückgeführt werden.
 Sie lernen andere Werte und Normen als gleichwertig achten und
 erwerben eine kritische Haltung gegenüber totalitärem und fundamentalistischem Gedankengut.
 
-Zurück
 2 Ethik und Religionen
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -22967,7 +22833,6 @@ Konfessioneller Religionsunterricht
 Nach dem aargauischen Schulgesetz vom 17. März 1981, §72 können öffentlich-rechtlich anerkannte Religionsgemeinschaften konfessionellen Religionsunterricht innerhalb der Unterrichtszeit erteilen. Dieser konfessionelle Religionsunterricht steht in der alleinigen
 Verantwortung der jeweiligen Religionsgemeinschaft.
 
-Zurück
 Ethik und Religionen 3
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -22983,12 +22848,11 @@ I
 
 D
 
-E
-
-E
-
-Zurück
 Ethik und Religionen 4
+
+E
+
+E
 
 4
 
@@ -23058,7 +22922,6 @@ Körper und Seele
 Freundschaft und Feindschaft
 Streit und Versöhnung
 
-Zurück
 Ethik und Religionen 5
 
 Lehrplan für die Primarschule des Kantons AarZIELE UND INHALTE
@@ -23096,7 +22959,6 @@ Menschen in anderen Lebenssituationen achten
 Minderheiten:
 Behinderte Menschen, kranke Menschen
 
-Zurück
 Ethik und Religionen
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -23167,7 +23029,6 @@ Ostergeschichten
 Geschichten der Religionsstifter: Jesus, Buddha,
 Mohammed, Mose
 
-Zurück
 Ethik und Religionen
 
 Lehrplan für die Primarschule des Kantons AarZIELE UND INHALTE
@@ -23229,7 +23090,6 @@ Minderheiten:
 Fremde, indigene Völker, behinderte Menschen,
 kranke Menschen
 
-Zurück
 Ethik und Religionen
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -23296,7 +23156,6 @@ und -stifter: Mère Sophie, Ruth Pfau, Rigoberta
 Menchu, Mahatma Gandhi, Nelson Mandela,
 Häuptling Seattle, Franziskus, Amos und Kohelet
 
-Zurück
 Ethik und Religionen
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -23368,73 +23227,34 @@ Minderheiten:
 Flüchtlinge, Fahrende, alte Menschen, behinderte
 Menschen, kranke Menschen
 
-Zurück
 Ethik und Religionen
 
-Lehrplan für die Volksschule des Kantons Aargau
-I
+0Lehrplan für die Volksschule des Kantons Aargau00000
 
-N
-
-H
-
-A
+0I N H A L T 0000
 
 1. WAHRNEHMUNGS- UND VORSTELLUNGSFÄHIGKEIT
 
-->
-
 2. AUSDRUCKS- UND GESTALTUNGSFÄHIGKEIT
-
-->
 
 3. FÄHIGKEITEN UND FERTIGKEITEN
 
-->
-
 4. GESTALTEN ALS PROZESS
-
-->
 
 5. ZUGANG ZUR GESTALTETEN UMWELT
 
-->
-
 6. UMWELTBEWUSSTES VERHALTEN
 
-->
-
-L
-
-T
-
 THEMENSCHWERPUNKTE
-
 1. BILDNERISCHES GESTALTEN
-
-->
-
 2. WERKEN
-
-->
-
 3. TEXTILES WERKEN
 
-->
+LEGENDE
 
-4. FREIES GESTALTEN
+0Fachbereich Gestalten
 
-->
-
-LEGENDE:
-
-Informatik
-Gesundheitsförderung
-Berufswahlvorbereitung
-Soziale Mitwelt
-Medienerziehung
-
-Fachbereich Gestalten00
+0000000
 
 Lehrplan für die Volksschule des Kantons Aargau
 L
@@ -23485,53 +23305,40 @@ Gestalten als Prozess
 Das Gestalten bietet den Schülerinnen und Schülern die Möglichkeit, durch spielerisch entdeckendes Handeln und gezieltes Arbeiten im Zusammenspiel von Denken, Fühlen und Handeln Sachverhalte und Zusammenhänge zu verstehen. Die Schülerinnen und
 Schüler erfahren, wie sie gestalterische Vorhaben planen und realisieren und eigene Lösungswege suchen und finden können.
 
-Zurück
 Fachbereich Gestalten 01
 
-Lehrplan für die Volksschule des Kantons Aargau
-L
+0Lehrplan für die Volksschule des Kantons Aargau00000
 
-E
-
-I
-
-T
-
-I
-
-D
-
-E
-
-E
-
-N
+L L E I T I D E E N0000
 
 Zugang zur gestalteten Umwelt
-Die Begegnung mit Bildern und Objekten aus der eigenen Umgebung, aus andern Kulturen und verschiedenen Epochen eröffnet
-den Schülerinnen und Schülern vielfältige Zugänge zur Natur und
-zur gestalteten Umwelt. Sie erkennen, dass Gestaltetes jeder Epoche durch gesellschaftliche Einflüsse geprägt wird und auch Ausdruck von Rollenvorstellungen und Werthaltungen ist. Sie begegnen den Werken eigener und anderer Kulturen mit Achtung. Sie
-bauen einen Wortschatz auf zur Besprechung und Reflexion gestalterischer Aufgaben.
-
+Die Begegnung mit Bildern und Objekten aus der eigenen Umgebung,
+aus andern Kulturen und verschiedenen Epochen eröffnet den Schülerinnen und Schülern vielfältige Zugänge zur Natur und zur gestalteten
+Umwelt. Sie erkennen, dass Gestaltetes jeder Epoche durch gesellschaftliche Einflüsse geprägt wird und auch Ausdruck von Rollenvorstellungen und Werthaltungen ist. Sie begegnen den Werken eigener
+und anderer Kulturen mit Achtung. Sie bauen einen Wortschatz auf zur
+Besprechung und Reflexion gestalterischer Aufgaben.
 Umweltbewusstes Verhalten
-In der Auseinandersetzung mit dem Spannungsfeld zwischen Konsum und eigenem Gestalten entwickeln die Schülerinnen und
-Schüler Wertmassstäbe für ihr Konsumverhalten und üben umweltbewusstes Verhalten.
+In der Auseinandersetzung mit dem Spannungsfeld zwischen Konsum
+und eigenem Gestalten entwickeln die Schülerinnen und Schüler
+Wertmassstäbe für ihr Konsumverhalten und üben umweltbewusstes
+Verhalten.
 
-2. G L I E D E R U N G D E S
+2. GLIEDERUNG DES
 FACHBEREICHS
 
-Der Fachbereich Gestalten gliedert sich in folgende vier Fächer:
+Der Fachbereich Gestalten gliedert sich in die folgenden drei Fächer:
 Bildnerisches Gestalten
 Werken
 Textiles Werken
-Fr ei es Gestal ten
-Die Allgemeinen Ziele gelten für alle vier Fächer.
-Diese vier Fächer sind einerseits durch Auswahl und Eingrenzung
-von Inhalten und Themen, andererseits durch die Art und Weise des
-Umgangs mit Inhalten und Themen voneinander abgegrenzt.
 
-Zurück
-20 Fachbereich Gestalten
+Die allgemeinen Ziele gelten für alle drei Fächer.
+
+Diese drei Fächer sind einerseits durch Auswahl und Eingrenzung von
+Inhalten und Themen, andererseits durch die Art und Weise des Umgangs mit Inhalten und Themen voneinander abgrenzt.
+
+0Fachbereich Gestalten
+
+2000000
 
 Lehrplan für die Volksschule des Kantons Aargau
 I
@@ -23653,7 +23460,6 @@ Berufswahlvorbereitung
 Soziale Mitwelt
 Medienerziehung
 
-Zurück
 Bildnerisches Gestalten 00
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -24076,7 +23882,6 @@ Bilder mit erzählerischem Inhalt: Gemälde,
 Illustrationen
 Bildzeichen: Verkehrszeichen, Logos, Piktogramme
 
-Zurück
 Bildnerisches Gestalten 09
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24135,7 +23940,6 @@ ziehen
 Bildideen hinsichtlich der Ausgangssituation
 hinterfragen
 
-Zurück
 10 Bildnerisches Gestalten
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24197,7 +24001,6 @@ Veränderungen und Handlungsabläufe in Bildfolgen übertragen
 Bildergeschichten, Comics: Situationen,
 Verwandlungen, Daumenkino
 
-Zurück
 Bildnerisches Gestalten 11
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24277,7 +24080,6 @@ Hochdruckverfahren: Papier-, Material- oder
 Linoldruck, vorgefundene oder selber hergestellte
 Stempel
 
-Zurück
 12 Bildnerisches Gestalten
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24302,7 +24104,6 @@ weiterführen
 Begegnungsort: Schulraum, Museen,
 Ausstellungen
 
-Zurück
 Bildnerisches Gestalten 13
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24396,7 +24197,6 @@ Medien entwickeln
 
 Schriftzeichen, Piktogramme, Verkehrszeichen
 
-Zurück
 14 Bildnerisches Gestalten
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24483,7 +24283,6 @@ Objekte mit Einblick ins Innere
 Bildbetrachtung: Kunstwerke, Bilderbücher,
 Illustrationen
 
-Zurück
 Bildnerisches Gestalten 15
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24547,7 +24346,6 @@ ziehen
 Bildideen hinsichtlich der Ausgangssituation
 hinterfragen
 
-Zurück
 16 Bildnerisches Gestalten
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24612,7 +24410,6 @@ Bewegungen: von links unten nach rechts oben
 Bildergeschichten, Comics: Situationen,
 Verwandlungen, Daumen- und Streifenkino
 
-Zurück
 Bildnerisches Gestalten 17
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24679,7 +24476,6 @@ Dreidimensionale Objekte: Burganlage
 Zweidimensionale Darstellungen: Bauernhaus,
 Einblick in den Stall
 
-Zurück
 18 Bildnerisches Gestalten
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24749,7 +24545,6 @@ imitieren, Bilder umgestalten
 Begegnungsort: Schulraum, Museum,
 Ausstellungen
 
-Zurück
 Bildnerisches Gestalten 19
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24829,7 +24624,6 @@ Mensch — Technik — Mitwelt
 Ritter, Römer
 Brauchtum, Konzert
 
-Zurück
 20 Bildnerisches Gestalten
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -24866,7 +24660,6 @@ Gewalt in TV und Video
 Computerspiele
 Virtualität
 
-Zurück
 Bildnerisches Gestalten 21
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -24949,7 +24742,6 @@ Symbol- und Signalwirkung: Tarnung im
 Tierreich, Verkehrszeichen
 Bildbetrachtung
 
-Zurück
 22 Bildnerisches Gestalten
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25013,7 +24805,6 @@ Ziele bestimmen und beschreiben
 Bildideen hinsichtlich der Ausgangssituation
 hinterfragen
 
-Zurück
 Bildnerisches Gestalten 23
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25022,11 +24813,9 @@ ZIELE UND INHALTE
 1./2. Klasse
 
 Ziele
-
-Inhalte
-
 Verwirklichungsphase
 
+Inhalte
 Allein oder im Team Lösungsstrategien entwickeln und
 anwenden
 
@@ -25077,7 +24866,6 @@ Veränderungen und Handlungsabläufe in Bildfolgen übertragen
 Bildergeschichten, Comics
 Verwandlungen, Bewegungsphasen
 
-Zurück
 24 Bildnerisches Gestalten
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25135,7 +24923,6 @@ Dreidimensionale Objekte: Köpfe aus Modellierton
 Zweidimensionale Darstellungen: figürliches
 Zeichnen, Gegenstandszeichnen
 
-Zurück
 Bildnerisches Gestalten 25
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25199,7 +24986,6 @@ Konzern
 Merkmale und Vewendungszwecke verschiedener visueller
 Medien vergleichen und interpretieren
 
-Zurück
 26 Bildnerisches Gestalten
 
 Schriftzeichen: Piktogramme, Signete
@@ -25281,7 +25067,6 @@ Mensch — Technik — Mitwelt
 Schweizer Geschichte, aktuelle Geschehnisse
 Mythen, Riten, Theater/Musical
 
-Zurück
 Bildnerisches Gestalten 27
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25316,7 +25101,6 @@ Gewalt in TV, Video und Film
 Computerspiele
 Virtualität
 
-Zurück
 28 Bildnerisches Gestalten
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25407,7 +25191,6 @@ und anderen Kulturen
 
 Einfache Kenntnisse über die Farbwahrnehmung
 
-Zurück
 Bildnerisches Gestalten 29
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25470,7 +25253,6 @@ Ziele bestimmen und beschreiben
 Bildideen hinsichtlich der Ausgangssituation
 hinterfragen
 
-Zurück
 30 Bildnerisches Gestalten
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25536,7 +25318,6 @@ Bewegungsphasen, Metamorphosen
 Anwendungsbereiche: Illustrationen
 Schrift, Heftgestaltung
 
-Zurück
 Bildnerisches Gestalten 31
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25593,7 +25374,6 @@ Zweidimensionale Darstellungen:
 Körperlinien, Hell-Dunkel- und
 Farbmodellierung, Eigenschaften
 
-Zurück
 32 Bildnerisches Gestalten
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25673,7 +25453,6 @@ Bilder aller Art: Handzeichnungen, Druckgrafiken,
 Fotografien, Computerzeichnungen
 Printmedien, analoge und digitale Medien
 
-Zurück
 Bildnerisches Gestalten 33
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25754,7 +25533,6 @@ Weltgeschichte
 Subkulturen, zeitgenössische Kunst, kulturelle
 Anlässe von Emigranten
 
-Zurück
 34 Bildnerisches Gestalten
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -25787,7 +25565,6 @@ Frauendarstellungen in der Kunst
 Gewalt im TV, Video und Film, am Computer
 Virtualität
 
-Zurück
 Bildnerisches Gestalten 35
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -25877,7 +25654,6 @@ Berufswahlvorbereitung
 Soziale Mitwelt
 Medienerziehung
 
-Zurück
 Werken 00
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -26221,7 +25997,6 @@ Gleichgewicht am eigenen Körper erfahren
 Weitere Themen: Schachteltiere, Fahrzeuge,
 Spielfiguren
 
-Zurück
 Werken 0 7
 
 Lehrplan für die P
@@ -26299,7 +26074,6 @@ Den Arbeitsplatz einrichten
 
 Sicherheit, individuelle Bedürfnisse, Ergonomie
 
-Zurück
 8 0 Werken
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -26345,7 +26119,6 @@ erproben
 Lösungswege diskutieren
 Arbeitsteilung, Hilfsbereitschaft, Teamwork
 
-Zurück
 Werken 0 9
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -26407,7 +26180,6 @@ Gefaltete, gewellte Flächen
 Themen als Beispiele:
 Pausenplatz, Spielgeräte, Hängebrücke, Unterstände, Kulissen, Marktstände, Kugelbahnen
 
-Zurück
 10 Werken
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -26470,7 +26242,6 @@ glasieren
 Draht
 ablängen, verdrehen, biegen, strecken, weichlöten
 
-Zurück
 Werken 11
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -26511,7 +26282,6 @@ Erscheinung und Ausdruck von Objekten bewusst beeinflussen
 Farben, Formen, Struktur und Material als Bedeutungsträger wahrnehmen und beim Gestalten
 anwenden
 
-Zurück
 12 Werken
 
 Form und Struktur: Punkt, Linie, Fläche, Körper,
@@ -26572,7 +26342,6 @@ Arbeitsteilung, Hilfsbereitschaft, Teamwork
 Hilfsmittel für die Problemerkennung:
 Probestücke, Materialproben, Gestaltungsentwürfe
 
-Zurück
 Werken 13
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -26614,7 +26383,6 @@ und sicher bedienen
 
 Handhabung, Sicherheit, Zweckmässigkeit
 
-Zurück
 14 Werken
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -26670,7 +26438,6 @@ Selbstbestätigung durch Erfolg, positiver Umgang
 mit Misserfolg, Freude am Gestaltungsprozess,
 Selbstwertgefühl
 
-Zurück
 Werken 15
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -26713,7 +26480,6 @@ und sicher bedienen
 Handhabung, Sicherheit, Zweckmässigkeit
 Einfache Einstell- und Unterhaltsarbeiten
 
-Zurück
 16 Werken
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -26763,7 +26529,6 @@ Selbstbestätigung durch Erfolg, positiver Umgang
 mit Misserfolg, Freude am Gestaltungsprozess,
 Selbstwertgefühl
 
-Zurück
 Werken 17
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -26870,7 +26635,6 @@ Berufswahlvorbereitung
 Soziale Mitwelt
 Medienerziehung
 
-Zurück
 Textiles Werken 00
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -27123,7 +26887,6 @@ Sticken, Malen, Drucken, Färben
 Farbnamen
 Einfache Grundformen
 
-Zurück
 Textiles Werken 05
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -27165,7 +26928,6 @@ Eine selbstständige Arbeitshaltung entwickeln
 
 Individuelle und gemeinsame Arbeiten
 
-Zurück
 60 Textiles Werken
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -27231,7 +26993,6 @@ und Funktionen für Gestaltungsaufgaben sachgerecht auswählen und anwenden
 Experimente
 Arbeitsvorhaben
 
-Zurück
 Textiles Werken 07
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -27289,7 +27050,6 @@ Den eigenen Arbeitsplatz einrichten
 Sicherheit, Ergonomie
 Individuelle Bedürfnisse
 
-Zurück
 80 Textiles Werken
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -27321,7 +27081,6 @@ Auswerten von Arbeitsvorhaben
 Eigene und fremde Arbeiten
 Lerntagebuch, Lernprotokoll
 
-Zurück
 Textiles Werken 09
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -27392,7 +27151,6 @@ Beschreibungen in Katalogen, Zeitschriften,
 Büchern
 Arbeitsvorhaben
 
-Zurück
 10 Textiles Werken
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -27452,7 +27210,6 @@ Den eigenen Arbeitsplatz einrichten
 Sicherheit, Ökonomie, Ergonomie
 Individuelle Bedürfnisse
 
-Zurück
 Textiles Werken 11
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -27491,7 +27248,6 @@ Lerntagebuch, Lernprotokoll
 
 Umweltbewusstes Verhalten entwickeln
 
-Zurück
 12 Textiles Werken
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -27565,7 +27321,6 @@ Arbeitsanleitungen
 Beschreibungen in Zeitschriften, Büchern
 Persönliche Arbeitsvorhaben
 
-Zurück
 Textiles Werken 13
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -27625,7 +27380,6 @@ Den eigenen Arbeitsplatz einrichten
 Sicherheit, Ökonomie, Ergonomie
 Individuelle Bedürfnisse
 
-Zurück
 14 Textiles Werken
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -27665,422 +27419,7 @@ Lerntagebuch, Lernprotokoll
 
 Umweltbewusstes Verhalten entwickeln
 
-Zurück
 Textiles Werken 15
-
-Lehrplan für die Volksschule des Kantons Aargau
-I
-
-N
-
-H
-
-A
-
-1. WAHRNEHMUNGS - UND VORSTELLUNGSFÄHIGKEIT
-
-->
-
-2. AUSDRUCKS - UND GESTALTUNGSFÄHIGKEIT
-
-->
-
-3. FÄHIGKEITEN UND FERTIGKEITEN
-
-->
-
-4. GESTALTEN ALS PROZESS
-
-->
-
-5. ZUGANG ZUR GESTALTETEN UMWELT
-
-->
-
-6. UMWELTBEWUSSTES VERHALTEN
-
-->
-
-L T
-
-FACHSPEZIFISCHE THEMENSCHWERPUNKTE
-
-1. GESTALTERISCHE
-KOMPETENZ ENTWICKELN
-
-1.
-
-2.
-
-3.
-
-4.
-
-Bezirksschule
-
-Bezirksschule
-
-Bezirksschule
-
-Bezirksschule
-
-Klasse
-
-LEGENDE:
-
-Informatik
-Gesundheitsförderung
-Berufswahlvorbereitung
-Soziale Mitwelt
-Medienerziehung
-
-Zurück
-Freies Gestalten 00
-
-Lehrplan für die Volksschule des Kantons Aargau
-L
-
-E
-
-I
-
-T
-
-I
-
-D
-
-E
-
-E
-
-N
-
-1. B E D E U T U N G
-
-2. THEMENSCHWERPUNKT
-
-3. D I D A K T I S C H E H I N W E I S E
-
-1. B E D E U T U N G
-
-Das Freie Gestalten ermöglicht den Jugendlichen, sich aktiv gestaltend mit sich und ihrer Mitwelt auseinander zu setzen.
-Im Zentrum steht hier der «homo ludens» – der spielende Mensch:
-In Freiheit spielend und intuitiv Gestaltungen hervorbringen, offen
-dem folgen, was sich einstellt. Gelingt es, die Jugendlichen in gestalterische Prozesse zu verwickeln, nimmt der Mut zu, sich mehr
-zuzutrauen, schwierigere Unternehmungen anzugehen, allein und
-gemeinsam in einer Gruppe. Das Freie Gestalten kann einen Beitrag
-für eine ganzheitliche Erziehung leisten.
-Jugendliche, die starke Neigungen verspüren, sich mit ihren Erfahrungen und mit dem erworbenen Wissen gestalterisch zu betätigen,
-kommen hier zusammen. Sie lernen, sich auszudrücken, ihre kreativen Kräfte wahrzunehmen, sie zu entfalten und mitzuteilen. Im projektartigen Schaffen wird das Vernetzen von individuellen Erkenntnissen und Erfahrungen prozessorientiert erlebt. Die Lehrpersonen
-entwickeln zusammen mit den Jugendlichen individuelle oder
-gemeinsame Vorhaben, helfen ihnen, mit Problemstellungen umzugehen, Krisen zu überwinden, ein Projekt ins Ziel zu tragen.
-Gestalterisch begabten Jugendlichen sollte es schliesslich möglich
-sein, die Anforderungen, die an die Schulabgänger/innen für gestalterische Berufe gestellt werden, zu erfüllen.
-
-Freies Gestalten 01
-
-Lehrplan für die Volksschule des Kantons Aargau
-L
-
-E
-
-I
-
-T
-
-I
-
-D
-
-E
-
-E
-
-N
-
-2. THEMENSCHWERPUNKT
-
-Gestalterische Kompetenz entwickeln
-
-Kreatives Verhalten wecken
-Fast alle unsere Dinge und Gebrauchsgüter gehen aus gestalterischen Prozessen hervor. Manche Dinge eignen sich, mit ihnen weiter zu gestalten (etwa eine Zeitung). Hier kann ein Ansatz erwachen
-für kreatives Verhalten.
-
-Verheissung des Spielens einlösen
-Spielen ist Wagnis. Sich einlassen auf den jeweiligen Moment, zulassen, was sich einstellt. Spontan wählen aus der Mitte des Jetzt,
-der Intuition folgen. Der Zuwachs an Erfahrungen mit Materialqualitäten und das Erlebnis des Bewirkenkönnens bringen die Motivation, zielorientiert und planmässig zu schaffen, dies im Gefühl, dem
-Prozess frei nachzugehen.
-
-Gestalterische Kompetenz und Urteilsfähigkeit entwickeln
-Im spielerischen Ringen um eigene Gestaltfindungen und im gemeinsam auch sprachlich geführten Diskurs über Formwirkungen,
-Aussagekraft u.a. erwachsen den Schaffenden Bewusstsein und Begrifflichkeit, die sie allmählich befähigen, eigene und fremde Gestaltungen zu beurteilen.
-
-Die Welt der Jugendlichen mit der Welt der Erwachsenen verbinden
-Beim Gestalten eigener Botschaften zu aktuellen Themen entdecken
-die Jugendlichen die Welt der Erwachsenen: wie sie sich in der
-Arbeitswelt bewegen, welche Regeln dort gelten, wie sie neben
-materiellen Werten auch immaterielle Werte leben und gestalten.
-Das Interesse für Kultur und Kunst erwacht.
-
-Vertrauen in die eigenen Formkräfte aufbauen
-Durch die Erfahrung herausfordernder, erfolgreich bewältigter Prozesse des Gestaltens wird das Vertrauen in die eigene Gestaltungsfähigkeit und die Freude daran gestärkt.
-
-20 Freies Gestalten
-
-Lehrplan für die Volksschule des Kantons Aargau
-L
-
-3. DIDAKTISCHE HINWEISE
-
-E
-
-I
-
-T
-
-I
-
-D
-
-E
-
-E
-
-N
-
-Der Unterricht richtet sich nach den didaktischen Leitsätzen in den
-allgemeinen Leitideen. Im Folgenden werden Besonderheiten des
-Freien Gestaltens dargestellt.
-
-Unterrichtsgestaltung
-Weil das Arbeitsfeld Freies Gestalten nur Sinn macht, wenn es wirklich frei ist, werden nur beispielhafte Inhalte formuliert. Möglichkeiten und Einschränkungen ergeben sich von Schule zu Schule durch
-äussere Umstände, wie zur Verfügung stehende Räume und Einrichtungen. Eine Mindesteinrichtung ist Bedingung.
-
-Lernen im Freien Gestalten
-Das Lernen ist projektartig und prozessorientiert. Der individualisierte Unterricht lässt Erfahrungen allein und in der Gruppe zu und
-fördert gleichzeitig die Teamfähigkeit.
-
-Werkzeuge und Maschinen
-Die selbstständige Verwendung von Werkzeugen und Maschinen
-geschieht in der Regel nach den einschlägigen Bestimmungen der
-SUVA und des KIGA. Wo nicht anders erwähnt, entscheidet die
-Lehrperson in eigener Verantwortung, welche Schülerinnen und
-Schüler an bestimmten Maschinen arbeiten dürfen.
-Folgende Maschinen und Anlagen dürfen von den Schülerinnen
-und Schülern nur nach gründlicher Ausbildung und unter Aufsicht
-der Lehrperson betrieben werden: Autogenschweiss- und Wärmeanlagen mit Acetylen als Brenngas, Fräsmaschinen, Schleifmaschinen mit Schleifscheiben, Drehbank, Drechselbänke. Die vorherige
-Ausbildung muss Gewähr dafür bieten, dass die Schülerinnen und
-Schüler die Gefahren, die mit der betreffenden Maschine oder Anlage verbunden sind, erkennen und selbstständig eine sichere
-Ausserbetriebsetzung vornehmen können.
-
-Freies Gestalten 03
-
-Lehrplan für die Volksschule des Kantons Aargau
-L
-
-E
-
-I
-
-T
-
-I
-
-D
-
-40 Freies Gestalten
-
-E
-
-E
-
-N
-
-Lehrplan für die Bezirksschule des Kantons Aargau
-ZIELE UND INHALTE
-
-1.–4. Klasse
-Ziele
-
-Inhalte
-
-GESTALTERISCHE KOMPETENZ ENTWICKELN
-Gestalten mit
-leicht formbaren
-Materialien
-
-Im zweidimensionalen und vor
-allem im dreidimensionalen
-Bereich Erfahrungen sammeln
-
-Papiere, Kartons, Ton, Gips, Schaumstoff,
-Gasbeton, Draht, Blech, Recyclingmaterialien,
-Naturmaterialien
-
-Methoden zur Ideenfindung
-kennen lernen
-Umgang mit
-Werkzeugen und
-Materialien
-
-Werkzeuge selber entwickeln
-und anwenden
-
-Experimentieren
-
-Einen materialgerechten sowie
-ökologischen Umgang mit
-Materialien, Werkzeugen und
-Energie entwickeln
-
-Einkauf, Verbrauch, Recycling
-
-Eigene und gemeinsame
-Werke hegen und pflegen
-Den Arbeitsplatz selbstständig
-einrichten und pflegen
-
-Sicherheit, Sorgfalt, individuelle Bedürfnisse,
-Ergonomie
-
-Brücken zum
-aktuellen
-Geschehen
-
-Gemeinsame prozessorientierte
-Projekte entwickeln und dabei
-die Arbeitsorganisation planen
-und umsetzen
-
-Im Schulhaus: Aktion, Theater, Denkmal, Musical,
-Film, Mode, Werbung
-Auf dem Pausenplatz
-In der Öffentlichkeit
-Kunstpädagogische Anlässe
-Ausstellungsbesuche
-
-Fächerübergreifende Projekte
-
-Erkenntnisse aus allen Lebensgebieten und aus den anderen
-Schulfächern vernetzen und in
-Projekten umsetzen
-
-Musik: Instrumente bauen, spielen lernen, Orchester
-bilden, komponieren
-Physik: Windspiele, Drachen, Spiel mit Naturkräften
-
-Die Vernetzung von inhaltlichen
-und ästhetischen Gestaltungskriterien erfahren und selbst
-anwenden lernen
-
-Religion: Liebe, Friede, Götter, Trauer
-Aktuelle Geschichte: Zeitbilder, Meinungsbilder,
-Aktionen
-Geografie: Landschaften, fliessen
-Stilgeschichte: Theaterkulissen, Schülerfeste
-
-Zurück
-Freies Gestalten 05
-
-Lehrplan für ddiiee BBeezziirrkksssscchhuullee ddeessKKaannto
-tonnssAAaarg
-rgaauu
-ZIELE UND INHALTE
-
-1.–4. Klasse
-
-Ziele
-
-Inhalte
-
-Arbeiten zu
-«Kultur im
-Schulhaus»
-
-Erfinderisch werden beim Lösen von Problemen gestalterischer, technischer, inhaltlicher
-und finanzieller Art
-
-Schattentheater: fächerübergreifend
-Herstellen von Stabpuppen und Spielen zu aktuellen
-Inhalten: Gewalt, Sucht, Konsum, Liebe, Freundschaft
-Arbeiten zu Gegensätzen: originell — angepasst,
-laut — leise, grob — kultiviert
-Arbeiten zu aktuellen Inhalten
-
-Arbeiten zum
-Bereich
-Medien
-
-Aufmerksam werden auf verschlüsselte Botschaften, diese
-erkennen und verstehen
-
-Werbung, Verpackungen, deutsch- und fremdsprachige Plakate, schulinterne Anlässe
-Grafik in diversen Druckverfahren
-Design
-Hauszeitung
-
-Gestalterische Mittel der Fotografie erproben und anwenden
-
-Fotografie-Grundkurs
-Gestalten wortloser Botschaften
-Gestaltungskritische Untersuchungen in der
-Werbung, versteckte Botschaften
-Digitale Fotografie
-
-Gestalterische Mittel der Videografie der Computerprogramme erproben und anwenden
-
-Video:
-Elementare Grundlagen in der Bildsprache des
-bewegten Bildes
-Kleine Filme mit gestaltetem Inhalt
-Werbung im bewegten Bild
-Filmtricks
-Digitale Bildbearbeitung:
-Zeichen- und Malprogramme
-3D-Programme
-Bildmanipulation
-Kombination verschiedener Ein- oder Ausgabemedien wie Scanner, Drucker, Video, Foto-CD
-(intermedial)
-Beiträge für die Homepage der Schule
-
-Zurück
-60 Freies Gestalten
-
-Lehrplan für die Bezirksschule des Kantons Aargau
-ZIELE UND INHALTE
-
-1.–4. Klasse
-
-Ziele
-Gestalten der
-persönlichen
-Lebenshaltung
-
-Inhalte
-Ich-Kraft und Mut zum Eigenen
-entwickeln
-
-Mein Lebensraum:
-Kleidung, Papierkleider, bemalte Kleider
-Daheim, mein Zimmer
-Ich selbst
-Meine Hefte, meine Bücher
-Unser Klassenzimmer, Schulhausgänge
-Unser Pausenplatz
-
-Ausdauer und Selbsteinschätzung des eigenen Tuns als
-erfolgreiche Lernstrategie
-entwickeln
-Die persönliche gestalterische
-Entwicklung dokumentieren
-
-Dokumentationsmappe: Grafik, Modelle,
-Fotografien
-Unterlagen für Vorstellungsgespräche
-
-Zurück
-Freies Gestalten 07
 
 Lehrplan für die Volksschule des Kantons Aargau
 I
@@ -28194,7 +27533,6 @@ partnerschaftliche Arbeitsteilung thematisiert.
 Der Unterricht unterstützt einen verantwortungsvollen Umgang mit
 Ressourcen und Konsumgütern jeglicher Art.
 
-Zurück
 Hauswirtschaft 01
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -28234,7 +27572,6 @@ Bedürfnisse und in Verantwortung gegenüber der Mitwelt.
 Schülerinnen und Schüler lernen, Haushaltmaschinen und -geräte
 sachgerecht einzusetzen und zu pflegen. Reinigungs- und Pflegearbeiten werden situationsgerecht ausgeführt.
 
-Zurück
 20 Hauswirtschaft
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -28281,7 +27618,6 @@ Gruppenarbeit oder allein planen, ausführen und beurteilen.
 Der Hauswirtschaftsunterricht in der 3. und 4. Klasse ermöglicht die
 Vertiefung und Differenzierung der gelernten Fertigkeiten und Grundkenntnisse.
 
-Zurück
 Hauswirtschaft 03
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -28297,7 +27633,6 @@ I
 
 D
 
-Zurück
 40 Hauswirtschaft
 
 E
@@ -28401,7 +27736,6 @@ Selbst- und Fremdbeurteilung
 
 AH
 
-Zurück
 Hauswirtschaft 05
 
 Lehrplan für die Real- und Sekundarschule des Kantons Aargau
@@ -28467,7 +27801,6 @@ Gifte
 
 A
 
-Zurück
 60 Hauswirtschaft
 
 Lehrplan für die Real- und Sekundarschule des Kantons Aargau
@@ -28557,7 +27890,6 @@ Selbst- und Fremdbeurteilung
 
 AH
 
-Zurück
 Hauswirtschaft 07
 
 Lehrplan für die Real- und Sekundarschule des Kantons Aargau
@@ -28612,7 +27944,6 @@ Planung und Organisation
 
 A
 
-Zurück
 80 Hauswirtschaft
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -28710,7 +28041,6 @@ Selbst- und Fremdbeurteilung
 
 AH
 
-Zurück
 Hauswirtschaft 9
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -28776,7 +28106,6 @@ Gifte
 
 A
 
-Zurück
 10 Hauswirtschaft
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -28866,7 +28195,6 @@ Selbst- und Fremdbeurteilung
 
 AH
 
-Zurück
 Hauswirtschaft 11
 
 Lehrplan für die Bezirksschule des Kantons Aargau
@@ -28921,7 +28249,6 @@ Planung und Organisation
 
 A
 
-Zurück
 12 Hauswirtschaft
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -29229,7 +28556,6 @@ Sprache psychische und physische Dimensionen des Empfindens,
 Erlebens und Mitteilens.
 Ein ausgewogener Musikunterricht leistet einen wesentlichen Beitrag zur Persönlichkeitsbildung und vermittelt gleichermassen musikalische Grundkenntnisse, -fähigkeiten und -fertigkeiten.
 
-Zurück
 Musik01
 thematik 00
 
@@ -29294,7 +28620,6 @@ Musik im Zeitalter der Tonträger mit ein. In diesem Sinne fördert der
 Unterricht in Musik die kritische und aktive Teilnahme an einem vielfältigen musikalischen Leben. Er entwickelt Massnahmen gegen
 akustische Umweltbelastung und schafft Voraussetzungen für Verän-
 
-Zurück
 20 Musik
 
 Musik Leitideen.qxp:Musik Leitideen.qxd
@@ -29367,7 +28692,6 @@ und gefördert. Die Freude und das Interesse der Schülerinnen und
 Schüler an der Musik und am Musizieren werden gefördert.
 In der Primarschule ist es wünschenswert, wenn im Unterricht möglichst oft – unabhängig vom Fach Musik – gesungen wird.
 
-Zurück
 Musik 03
 
 Musik Leitideen.qxp:Musik Leitideen.qxd
@@ -29402,7 +28726,6 @@ Der selbst bestimmte, handelnde Umgang mit Musik steht im Zentrum des
 Unterrichts. Kenntnisse und Fertigkeiten werden so aufgebaut, dass sie als
 Grundlage zum selbstständigen Umgang mit Musik und zur Auseinandersetzung mit der musikalischen Umwelt dienen können.
 
-Zurück
 40 Musik
 
 Musik Leitideen.qxp:Musik Leitideen.qxd
@@ -29471,7 +28794,6 @@ In der Musikgrundschule geht es um die Sensibilisierung des Kindes
 für die hörbare Umwelt, um die Hinführung zu immer differenzierterem, bewussterem Zuhören.
 Die Kinder sollen dazu angeregt werden, Musik zu hören, zu empfin-
 
-Zurück
 Musik 05
 
 Musik Leitideen.qxp:Musik Leitideen.qxd
@@ -29538,7 +28860,6 @@ die Ideen anderer akzeptieren, hervortreten und sich anpassen.
 Das Erlebnis des gemeinsamen Musizierens bringt Freude und motiviert die Kinder. Sie lernen die Musik als Ausdrucksmedium kennen,
 das für sie eine Bedeutung hat.
 
-Zurück
 60 Musik
 
 Musik Leitideen.qxp:Musik Leitideen.qxd
@@ -29576,7 +28897,6 @@ Der Weg zur Notenschrift führt von freiem und abstraktem Zeichnen
 Umgang mit der traditionellen Notation. Die auf dem Weg zur Notation gesammelten Erfahrungen bilden eine Grundlage für ein schöpferisches, eigenständiges musikalisches Tun. Das rein kognitive
 Erlernen der konventionellen Notenschrift ist nicht Ziel der Musikgrundschule.
 
-Zurück
 Musik 07
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -29649,7 +28969,6 @@ zeichnend, malend, tanzend darstellen
 
 U
 
-Zurück
 Musik 08
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -29709,7 +29028,6 @@ Stimmungen kennen lernen und erleben
 MUSIKALISCHE GLIEDERUNG UND FORMVERLÄUFE
 Gliederung in der Musik erfahren
 
-Zurück
 9 Musik
 
 Melodische und rhythmische Gliederung
@@ -29788,7 +29106,6 @@ oder szenische Aktionen umsetzen
 
 MUSIK – GRAFIK – SCHRIFT
 
-Zurück
 Musik 10
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -29862,7 +29179,6 @@ Vokabular zum Beschreiben von Klangeigenschaften erweitern
 
 Analytisches Hören entwickeln
 
-Zurück
 11 Musik
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -29943,7 +29259,6 @@ Szenische Darstellung von Klangexperimenten
 
 HMV
 
-Zurück
 Musik 12
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30003,7 +29318,6 @@ und darstellen
 
 Musik planen, notieren und umsetzen
 
-Zurück
 13 Musik
 
 Melodische und rhythmische Gliederung
@@ -30096,7 +29410,6 @@ Bewegungsabläufe in Klang umsetzen
 
 MU
 
-Zurück
 Musik 14
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30144,7 +29457,6 @@ Klangexperimente mit dem Tonband, PC
 Eigene Produktionen: Werbespots,
 Vertonungen
 
-Zurück
 15 Musik
 
 HMV
@@ -30224,7 +29536,6 @@ Geräuschen und Klängen aus unserer Umwelt
 
 Musikgrundschule
 
-Zurück
 Musik 16
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30295,7 +29606,6 @@ FORM
 – musikalische Formen in der Bewegung
 darstellen
 
-Zurück
 17 Musik
 
 – Kreisspiele, Tänze zu Liedern, Reigen, sowie
@@ -30376,7 +29686,6 @@ Taktart- und Pausendarstellungen
 
 – Notieren und Lesen rhythmischer Muster
 
-Zurück
 Musik 18
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30412,7 +29721,6 @@ FORM
 – Gestalten und erkennen von Lied und
 Versphrasen mit Formen und Farben
 
-Zurück
 19 Musik
 
 – Grafisches Aufzeichnen und Wiedererkennen
@@ -30463,7 +29771,6 @@ VERBRAUCHSMATERIAL
 
 Jährlicher Budgetbetrag für kleinere Anschaffungen!
 
-Zurück
 Musik 20
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30539,7 +29846,6 @@ KLANGDIFFERENZIERUNG
 Dreiklänge und Tonleitern in Dur/Moll hören
 und in der Liedbegleitung anwenden
 
-Zurück
 21 Musik
 
 Lieder, Arrangements und Spielstücke
@@ -30602,7 +29908,6 @@ beschreiben
 Musik als Kunstwerk in Bezug zu Werken aus
 Literatur, Malerei, Architektur
 
-Zurück
 Musik 22
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30677,7 +29982,6 @@ Formverläufe als Klangexperimente
 Eigene Vor-, Zwischen- und Nachspiele zu
 Liedern und «Songs»
 
-Zurück
 23 Musik
 
 MUV
@@ -30741,7 +30045,6 @@ Schulung von Ausdruck und Dynamik
 
 M
 
-Zurück
 Musik 24
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30831,7 +30134,6 @@ Klangexperimente mit Tonband, PC
 Playback
 Eigene Produktionen: Werbespots, Vertonungen
 
-Zurück
 25 Musik
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30914,7 +30216,6 @@ Dreiklänge und Tonleitern in Dur/Moll hören
 und in der Liedbegleitung anwenden
 Tongeschlecht und Hauptdreiklänge erkennen
 
-Zurück
 Musik 26
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -30994,7 +30295,6 @@ reflektieren
 
 WERKHÖREN
 
-Zurück
 27 Musik
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -31079,7 +30379,6 @@ MUV
 Eigene Vor-, Zwischen- und Nachspiele zu
 Liedern und «Songs»
 
-Zurück
 Musik 28
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -31147,7 +30446,6 @@ Sprech- und Stimmschulung, Artikulation
 Schulung von Ausdruck und Dynamik
 Physiologische Voraussetzungen für das Singen
 
-Zurück
 29 Musik
 
 Musik Ziele und Inhalte.qxp:Musik Ziele und Inhalte.qxd
@@ -31237,7 +30535,6 @@ Klangexperimente mit Tonband, PC
 Playback
 Eigene Produktionen: Werbespots, Vertonungen
 
-Zurück
 Musik 30
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -31444,7 +30741,6 @@ Die koordinativen Fähigkeiten (Gleichgewicht, Rhythmisierung, Orientierung, Dif
 Grundlage für eine gesunde Entwicklung der Motorik von Kindern
 und Jugendlichen. Sie sollen intensiv gefördert und trainiert werden.
 
-Zurück
 Bewegung und Sport 01
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -31747,7 +31043,6 @@ Hüpfspiele, springen in die Höhe und
 in die Weite
 Werfen mit verschiedenen Geräten
 
-Zurück
 Bewegung und Sport 07
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -31793,7 +31088,6 @@ Mit dem Wasser vertraut werden
 Gefahren erkennen und Verhaltensregeln
 einhalten lernen
 
-Zurück
 80 Bewegung und Sport
 
 Mit dem Kopf unter Wasser
@@ -31868,7 +31162,6 @@ Springen in die Höhe und in die Weite
 Werfen, stossen, schleudern
 Testformen
 
-Zurück
 Bewegung und Sport 09
 
 Lehrplan für die Primarschule des Kantons Aargau
@@ -31914,8 +31207,6 @@ In freier Technik eine Strecke schwimmen
 Gefahren erkennen und Verhaltensregeln
 einhalten
 
-Zurück
-
 10 Bewegung und Sport
 
 100 m schwimmen
@@ -31949,8 +31240,6 @@ Dauerschwimmen
 
 Gefahren erkennen und Verhaltensregeln
 einhalten
-
-Zurück
 
 Bewegung und Sport 11
 
@@ -32015,7 +31304,6 @@ LAUFEN, SPRINGEN, WERFEN
 Die Tätigkeiten Laufen, Werfen, Springen zu
 leichathletischen Disziplinen entwickeln
 
-Zurück
 12 Bewegung und Sport
 
 Kurz, lang, über und um Hindernisse laufen
@@ -32075,7 +31363,6 @@ Alter in Minuten
 Gefahren erkennen und Verhaltensregeln
 einhalten
 
-Zurück
 Bewegung und Sport 13
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -32110,7 +31397,6 @@ Dauerschwimmen
 Gefahren erkennen und Verhaltensregeln
 einhalten
 
-Zurück
 14 Bewegung und Sport
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -32186,7 +31472,6 @@ Sie sind in der Lage, für ihr eigenes Leben Entscheidungen im
 Bereich von Lebensstil und Verhalten zu treffen sowie sich für soziale und ökologische Bedingungen einzusetzen, die die Gesundheit
 erhalten und fördern.
 
-Zurück
 Gesundheitsförderung 01
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -32199,7 +31484,6 @@ in allen Schuljahren von Bedeutung. In verschiedenen Fächern und
 Unterrichtsbereichen finden sich integrierte Ziele und Inhalte. Insbesondere in Realien, Hauswirtschaft, Sport, Religion und in fächerübergreifenden Projekten werden die Anliegen thematisiert.
 Verbindliche Ziele und mögliche Inhalte werden hier zusammenfassend dargestellt. Die Auswahl der Inhalte bleibt der Lehrperson überlassen.
 
-Zurück
 20 Gesundheitsförderung
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -32271,7 +31555,6 @@ Freudige Ereignisse geniessen
 Möglichkeiten um sich zu beruhigen, um Schmerz
 zu lindern
 
-Zurück
 Gesundheitsförderung 03
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -32311,7 +31594,6 @@ Lebensmittelzusätze, Gentechnologie, Strahlen,
 Hautschutz, Wasserqualität, Lärmvermeidung,
 Gehörschutz, Verkehrsberuhigung, Allergien
 
-Zurück
 40 Gesundheitsförderung
 
 Lehrplan für die Volksschule des Kantons Aargau
@@ -32335,26 +31617,19 @@ Herstellung von eigenen Medienprodukten durch die Schülerinnen
 und Schüler intensiviert deren Wahrnehmung, schafft neue Zugänge
 zu den darzustellenden Inhalten und ermöglicht kreative und kritische Nutzung der Medien. Die Schülerinnen und Schüler sollen erleben, wie die mediale Darstellung die Inhalte verändert.
 
-Zurück
 Medienerziehung 05
 
-Lehrplan für die Volksschule des Kantons Aargau
-EINLEITUNG
+0Lehrplan für die Volksschule des Kantons Aargau00000
 
-2.
+L L E I T I D E E N0000
 
-ZIELE UND INHALTE
+2. ZIELE UND INHALTE
 
-Medienerzieherische Anliegen sind grundsätzlich im gesamten
-Unterricht in allen Schuljahren von Bedeutung. In verschiedenen
-Fächern und Unterrichtsbereichen finden sich integrierte Ziele und
-Inhalte. Insbesondere in Realien, Deutsch, Fremdsprachen, Bildnerisches und Freies Gestalten, Musik, Gesundheitserziehung, Informatik und in fächerübergreifenden Projekten werden die Anliegen
-thematisiert.
-Verbindliche Ziele und mögliche Inhalte werden hier zusammenfassend dargestellt. Die Auswahl der Inhalte bleibt der Lehrperson
-überlassen.
+Medienerzieherische Anliegen sind grundsätzlich im gesamten Unterricht in allen Schuljahren von Bedeutung. In verschiedenen Fächern
+und Unterrichtsbereichen finden sich integrierte Ziele und Inhalte. Insbesondere in Realien, Deutsch, Fremdsprachen, Bildnerisches Gestalten, Musik, Gesundheitserziehung, Informatik und in fächerübergreifenden Projekten werden die Anliegen thematisiert.
+Verbindliche Ziele und mögliche Inhalte werden hier zusammenfassend dargestellt. Die Auswahl der Inhalte bleibt der Lehrperson überlassen.
 
-Zurück
-60 Medienerziehung
+m Medienerziehung 6000000
 
 Lehrplan für die Volksschule des Kantons Aargau
 ZIELE UND INHALTE
@@ -32405,14 +31680,7 @@ Kommunikationswege
 Einfluss auf das Weltbild
 Werbung, Propaganda
 
-Zurück
 Medienerziehung 07
-
-Lehrplan für die Volksschule des Kantons Aargau
-ZIELE UND INHALTE
-
-Zurück
-80 Medienerziehung
 
 Lehrplan für die Oberstufe des Kantons Aargau
 EINLEITUNG
@@ -32450,7 +31718,6 @@ anzugehen und für den individuellen Lernprozess sinnvoll zu nutzen.
 Es unterstützt ein zukunftsgerichtetes Lernen mit den Schwerpunkten: Umgang mit Informationen, Medienkompetenz, Teamfähigkeit,
 Kreativität, Kritikfähigkeit, Flexibilität, Offenheit, Kommunikationsfähigkeit.
 
-Zurück
 Informatik 9
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -32463,7 +31730,6 @@ Bedeutung. In verschiedenen Fächern und Unterrichtsbereichen finden sich integr
 Mathematik, Deutsch, Fremdsprachen, Gestalten und in fächerübergreifenden Projekten werden die Anliegen thematisiert.
 Verbindliche Ziele und mögliche Inhalte werden hier zusammenfassend dargestellt. Die Auswahl der Inhalte bleibt der Lehrperson überlassen.
 
-Zurück
 10 Informatik
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -32544,13 +31810,11 @@ Informationen aus Datenbanken für spezielle
 Themen beschaffen, auswählen, verarbeiten,
 darstellen (Referate, Projekte)
 
-Zurück
 Informatik 11
 
 Lehrplan für die Oberstufe des Kantons Aargau
 ZIELE UND INHALTE
 
-Zurück
 12 Informatik
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -32577,7 +31841,6 @@ geöffnet.
 Die Berufswahlvorbereitung geschieht in enger Zusammenarbeit mit
 den Eltern. Zur individuellen Unterstützung, Beratung und Information stehen Berufsberatungsstellen zur Verfügung.
 
-Zurück
 Berufswahlvorbereitung 13
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -32593,7 +31856,6 @@ Inhalte. Insbesondere in Realien, Deutsch, Hauswirtschaft, Gestalten
 werden die Anliegen thematisiert.
 Verbindliche Ziele und mögliche Inhalte werden hier zusammenfassend dargestellt. Die Auswahl der Inhalte bleibt der Lehrperson überlassen.
 
-Zurück
 14 Berufswahlvorbereitung
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -32676,7 +31938,6 @@ Schnupperlehren
 Arbeitsplätze von Personen
 Berufswahlschule
 
-Zurück
 Berufswahlvorbereitung 15
 
 Lehrplan für die Oberstufe des Kantons Aargau
@@ -32706,7 +31967,6 @@ Rechtliche Grundlagen kennen lernen
 Rechte und Pflichten in der Ausbildung
 Lehrvertrag
 
-Zurück
 16 Berufswahlvorbereitung
 
 Lehrplan für die Sekundar- und die Bezirksschule des Kantons Aargau
@@ -32729,7 +31989,6 @@ Sie lernen, dass im Zusammenleben mit Menschen das Einhalten
 von Regeln, gegenseitige Rücksichtnahme und Toleranz unerlässlich
 sind. Sie lernen Gruppenverhalten kennen und Konflikte offenzulegen und zu lösen.
 
-Zurück
 Soziale Mitwelt 17
 
 Lehrplan für die S e k u n d a r - u n d d i e B e z i r k s s c h u l e des Kantons Aargau
@@ -32744,7 +32003,6 @@ Verbindliche Ziele und mögliche Inhalte werden hier zusammenfassend dargestellt
 Lebenswelt und die längerfristige Lebensplanung der Schülerinnen
 und Schüler und bleibt der Lehrperson überlassen.
 
-Zurück
 18 Soziale Mitwelt
 
 Lehrplan für die Sekundar- und die Bezirksschule des Kantons Aargau
@@ -32815,7 +32073,6 @@ Rücksichtnahme, Hilfsbereitschaft
 Verhalten in der Gruppe
 Rechte und Pflichten, Menschenrechte
 
-Zurück
 Soziale Mitwelt 19
 
 Lehrplan für die S e k u n d a r - u n d d i e B e z i r k s s c h u l e des Kantons Aargau
@@ -32857,7 +32114,6 @@ Behinderte Menschen, Randgruppen, ethnische
 Gruppen
 Respekt, Toleranz, Achtung, Rücksichtnahme
 
-Zurück
 20 Soziale Mitwelt
 
 Anhang 4
@@ -32866,12 +32122,15 @@ DEPARTEMENT
 BILDUNG, KULTUR UND SPORT
 Abteilung Volksschule
 
-Lehrplan Volksschule (Stand 1. August 2014)
+Lehrplan Volksschule
 
 Lehrplan 6. Klasse Primarschule
 
+Inkrafttreten: 1. August 2015
+
 SAR 421.313
-AGS 2014/3-13
+
+2. Juli 2014
 
 Herausgeber
 Departement Bildung, Kultur und Sport
@@ -32883,20 +32142,22 @@ Copyright
 © 2014 Kanton Aargau
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Vorwort
 Am 11. März 2012 hat das Aargauer Stimmvolk die Vorlage zur "Stärkung der Volksschule" angenommen. Bestandteil dieser Reform ist die Angleichung der Schulstrukturen im Aargau an die nationalen
 Standards. Ab dem Schuljahr 2014/15 dauert die Primarschule sechs und die Oberstufe drei Jahre.
 Auf nationaler Ebene wird zur Zeit der Deutschschweizer Lehrplan (Lehrplan 21) erarbeitet. Bis zur Einführung dieses Lehrplans im Kanton Aargau gilt für die sechste Klasse der Primarschule der vorliegende
-Lehrplan.
-Grundlage für den Lehrplan der 6. Klasse bilden die Ziele und Inhalte des bisherigen Lehrplans der 1.
-Sekundarschule, welcher im Jahr 2000 durch den Regierungsrat in Kraft gesetzt wurde. Um einen optimalen Anschluss an die Lehrpläne der Bezirksschule zu gewährleisten, werden für leistungsstarke Schülerinnen und Schüler in einzelnen Fächern erweiterte Lernziele ausgewiesen. Es wurden keine neuen
-Lernziele hinzugefügt.
+Übergangslehrplan.
+Grundlage für den Übergangslehrplan bilden die Ziele und Inhalte des bisherigen Lehrplans der 1. Sekundarschule, welcher im Jahr 2000 durch den Regierungsrat in Kraft gesetzt wurde. Um einen optimalen
+Anschluss an die Lehrpläne der Bezirksschule zu gewährleisten, werden für leistungsstarke Schülerinnen
+und Schüler in einzelnen Fächern erweiterte Lernziele ausgewiesen. Es wurden keine neuen Lernziele
+hinzugefügt.
 Für die 1. bis 5. Klasse der Primarschule gilt weiterhin der bestehende Lehrplan. Für die neue 1. bis 3.
 Klasse der Oberstufe gilt der Lehrplan der bisherigen 2. bis 4. Klasse der Oberstufe. Im Fach Englisch ist
-der Lehrplan Englisch 3. - 9. Schuljahr einzusetzen.
-Im vorliegenden Lehrplan für die 6. Klasse werden die Ziele und Inhalte pro Fach aufgenommen (Fächerlehrpläne). Dem bisherigen Lehrplan zu entnehmen sind folgende Bereiche:
+der aktuelle Lehrplan Englisch 3. - 9. Schuljahr einzusetzen.
+Im Übergangslehrplan werden die Ziele und Inhalte pro Fach aufgenommen (Fächerlehrpläne). Dem
+bisherigen Lehrplan zu entnehmen sind folgende Bereiche:
 -
 
 Lernorganisation
@@ -32959,9 +32220,10 @@ Fächerübergreifende Themen
 00000000000000000000000000000Vorwort000001==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Inhalt
+(Elektronische Version: Auf den entsprechenden Fachbereich klicken)
 
 Lernorganisation (Stundentafel, Erläuterungen zur Darstellung)
 Deutsch
@@ -32978,7 +32240,7 @@ Bewegung und Sport
 00000000000000000000000000000Inhalt000002==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Lernorganisation
 Stundentafel Primarschule
@@ -33098,18 +32360,31 @@ Gestalten
 
 Bildnerisches Gestalten
 
-3
+2
+
+5
+
+78
+
+Französisch
 
 117
+
+Textiles Werken
+Klassenunterricht
+
+2
+
+2
+3
+
+Werken
 
 1
 
 156
 
 1
-
-Klassenunterricht
-
 1
 1
 
@@ -33133,34 +32408,13 @@ Bewegung und Sport
 Pflichtlektionen pro Woche
 Pflichtlektionen pro Jahr
 
-20*
-
-Musikgrundschule
-Instrumentalunterricht
-
-*
-
-2
-
-2
-
-Textiles Werken
-
-1
-
-2
-
-5
-
-78
-
-Französisch
-
-Werken
+201
 
 Musik
 
 5½
+
+Musikgrundschule
 
 1
 
@@ -33211,9 +32465,12 @@ Musik
 
 117
 
-1
+Instrumentalunterricht/
+2
 
-22*
+Ensemble
+
+221
 780
 
 3
@@ -33240,14 +32497,19 @@ Musik
 
 1209
 
-Wahlfach ab 6. Klasse
+1
+
 Gemeinden mit durchgehendem 4-Stundenblock (sowohl Unterrichtsmodell wie Betreuungsmodell) am Vormittag können die Wochenlektionen bis max. 24 erweitern. Zusätzliche Lektionen der
-Schülerinnen und Schüler werden durch ordentliches Pensum der Lehrpersonen abgedeckt (weniger Halbklassenunterricht und Zusammenlegung von Klassen)
+Schülerinnen und Schüler werden durch ordentliches Pensum der Lehrpersonen abgedeckt (weniger Halbklassenunterricht und Zusammenlegung von Klassen).
+
+2
+
+Ab 6. Klasse. Geregelt in der Verordnung über den Instrumentalunterricht (SAR 421.391).
 
 000000000000Lernorganisation000003==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Erläuterungen zur Darstellung der Fächerlehrpläne
 Bezüge zu überfachlichen Themen werden über die nachfolgenden Piktogramme ausgewiesen:
@@ -33311,7 +32573,7 @@ Kombilehrplan 1. - 3. Klasse. Thematische Schwerpunktsetzung
 000000000000Lernorganisation000004==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Deutsch
 
@@ -33390,7 +32652,7 @@ Führung durch Wandzeitung oder Ausstellung, als TVStreitgespräch
 00====0000000000000000000000Deutsch000005==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -33455,7 +32717,7 @@ Führung durch einen Medienbetrieb
 00====0000000000000000000000Deutsch000006==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -33519,7 +32781,7 @@ Textüberarbeitung und Textgestaltung
 00====0000000000000000000000Deutsch000007==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -33583,7 +32845,7 @@ Sachtexten
 00====0000000000000000000000Deutsch000008==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -33612,7 +32874,7 @@ Steigerung der Geläufigkeit
 00====0000000000000000000000Deutsch000009==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Französisch
 
@@ -33674,7 +32936,7 @@ Zahlen bis 100
 0000000000000000000000Französisch0000010==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -33708,7 +32970,7 @@ TEXTE SCHREIBEN
 Den Grundwortschatz korrekt schreiben
 Dabei mit der französischen Rechtschreibung vertraut werden
 
-Lehrmittel. Französisches Wörterbuch, Rechtschreibekarten, Computer
+Lehrmittel. Französisches Wörterbuch, Rechtschreibe-
 
 Im Umgang mit dem französischen Wörterbuch
 vertraut werden
@@ -33723,10 +32985,12 @@ Fragen und Antworten schreiben
 
 Gehörter Text. gelesener Text
 
+karten, Computer
+
 0000000000000000000000Französisch0000011==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -33768,7 +33032,7 @@ Video, Film
 0000000000000000000000Französisch0000012==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Mathematik
 
@@ -33831,9 +33095,8 @@ Halbschriftlich und schriftlich rechnen
 Die Bedeutung von Termen
 verstehen
 
-Term als Rechenvorschrift: Term, Variable, Formel
-
 *Grundoperationen in Tabellenkalkulation auf PC
+Term als Rechenvorschrift: Term, Variable, Formel
 
 Terme und Formeln mit Zahlen
 und Variablen kennen lernen
@@ -33864,7 +33127,7 @@ Inhalte
 00000000000000000000000Mathematik0000013==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Geometrie
 Grundbegriffe
@@ -33958,7 +33221,7 @@ Abrechnung von einem Schulanlass
 00000000000000000000000Mathematik0000014==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 Wetter, Klima, Produktion, Konsum
 Aus Natur, Kunst
 und Technik
@@ -33977,23 +33240,25 @@ Lernen lernen
 Eigene Lern- und Lösungswege
 in eigenen Worten beschreiben
 
+Lernjournal
+
 Strategien
 
 Spiel- und Lösungsstrategien
 entwickeln und erproben
+
+Spielen.
+
 Mathematische Lösungsstrategien kennen lernen
+
+Aspekte beim Problemlösen:
 
 Wachstum von Pflanzen
 Flächen in der Umwelt
 *Flächen, Raum- und Hohlmasse in der Umwelt,
 Strichgrafiken, Ornamente mit Kreisen
 
-Lernjournal
-Spielen.
-
 Magische Quadrate, Puzzle, Tangram, Denkspiele
-Aspekte beim Problemlösen:
-
 Fragen stellen, beobachten und formulieren, argumentieren und begründen.
 Weitere Aspekte beim Problemlösen:
 
@@ -34006,7 +33271,7 @@ Planung, Durchführung und Rückblick.
 00000000000000000000000Mathematik0000015==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Realien
 
@@ -34059,7 +33324,7 @@ Fremde Kulturen schätzen lernen und als gleichwertig anerkennen
 00000000000000000000000000Realien0000016==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -34139,7 +33404,7 @@ Charakteristische Dorf- und Haustypen in verschiedenen Landschaften
 00000000000000000000000000Realien0000017==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -34170,7 +33435,7 @@ Problem der Überregulierung
 00000000000000000000000000Realien0000018==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -34226,7 +33491,7 @@ Vermeidung von Haltungsschäden: Vorbeugung
 00000000000000000000000000Realien0000019==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ethik und Religionen
 
@@ -34238,16 +33503,13 @@ ZUSAMMENHÄNGE ERKENNEN
 Kulturellen Hintergrund religiöser Texte verstehen
 und ihre Bedeutung und Auswirkungen auf unsere
 gegenwärtige Lebenssituation erkennen
-
-Erzählungen, Texte verschiedener Kulturen und Religionen
-
 Die symbolische Bedeutung religiöser Texte erschliessen und menschliche Grunderfahrungen
 nachvollziehen
-
-Bedürfnisse, Gefühle und Symbole
-
 Eigenes Verhalten in der Begegnung mit anderen
 Menschen reflektieren
+
+Erzählungen, Texte verschiedener Kulturen und Religionen
+Bedürfnisse, Gefühle und Symbole
 
 Geborgenheit, Leben, Geburt, Tod, Hass, Liebe, Verzweiflung Hoffnung, Schuld, Vergebung, Widerstand,
 Solidarität
@@ -34280,6 +33542,9 @@ Frieden und Gerechtigkeit eingesetzt haben
 
 Propheten und Friedensstifterinnen und –stifter:
 
+Mère Sophie, Ruth Pfau, Rigoberta Menchu, Mahatma
+Ghandi, Nelson Mandela, Häuptling Seattle, Franziskus, Amos und Kohelet
+
 Sich mit biblischen Texten beschäftigen und wichtige Aussagen und Deutungen zu verschiedenen
 Zeiten erfahren
 
@@ -34303,14 +33568,10 @@ Körper und Seele
 Freundschaft und Feindschaft
 Streit und Versöhnung
 Familie, Schulklasse, Gleichaltrigengruppe
-
-Mère Sophie, Ruth Pfau, Rigoberta Menchu, Mahatma
-Ghandi, Nelson Mandela, Häuptling Seattle, Franziskus, Amos und Kohelet
-
 0000000000000000Ethik & Religionen0000020==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -34321,10 +33582,12 @@ Im Zusammenleben und in der Zusammenarbeit
 Verantwortung übernehmen und sich gegenseitig
 Fehler zugestehen
 
+Regeln fürs Zusammenleben:
+
 Wertvorstellungen anderer Kulturen kennen lernen
 Vorurteile und Feindbilder erkennen und ablehnen
 
-Regeln fürs Zusammenleben:
+Feste: Klassenfest, Neujahrsfest, Geburtstagsfest
 
 Toleranz und Solidarität
 Wertschätzung
@@ -34332,14 +33595,15 @@ Interessen
 Hoffnungen – Ängste
 Mädchen – Knaben
 Gerecht - ungerecht
-Feste: Klassenfest, Neujahrsfest, Geburtstagsfest
 
 Verschiedene Werte und Normen kennen lernen
 und dadurch für das eigene Handeln Wertvorstellungen entwickeln
 Wandel der Wertvorstellungen erkennen
-Menschen in anderen Lebenssituationen achten
 
 Lebenswege, Auswege, Fluchtwege
+
+Menschen in anderen Lebenssituationen achten
+
 Minderheiten:
 
 Flüchtlinge, Fahrende, alte Menschen, behinderte
@@ -34348,7 +33612,7 @@ Menschen, kranke Menschen
 0000000000000000Ethik & Religionen0000021==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Bildnerisches Gestalten
 
@@ -34430,7 +33694,7 @@ Bildbetrachtung
 00000000000Bildnerisches Gestalten0000022==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -34514,7 +33778,7 @@ Spiel
 00000000000Bildnerisches Gestalten0000023==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -34595,7 +33859,7 @@ Zeichnen, Gegenstandszeichnen
 00000000000Bildnerisches Gestalten0000024==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 Gestaltungsmittel,
@@ -34661,7 +33925,7 @@ Fotografien, Computerzeichnungen
 00000000000Bildnerisches Gestalten0000025==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -34697,6 +33961,7 @@ Daseins und des menschlichen
 Zusammenlebens reflektieren
 und individuelle Antworten entdecken
 
+Eigene Philosophien und Allgemeinbegriffe:
 Ethische Fragen und religiöse Themen: Hass -
 
 Künstlerische und fachtypische
@@ -34730,20 +33995,19 @@ Kunstwerke und medial erzeugte
 Bilder als Vermittler und Urheber
 von Wirklichkeit und Wirklichkeitsverständnis kennen lernen,
 deuten und verstehen
+
+Bilder und Objekte aus verschiedenen Bereichen:
+
 Den Inhalt der Bilder mit den
 eigenen Erlebnissen und Erfahrungen vergleichen und interpretieren
 
-Eigene Philosophien und Allgemeinbegriffe:
+Helden in Kunst und Werbung Gewalt in TV, Video
+und Film Computerspiele Virtualität
 
 Heimat, Freiheit
 Liebe, Tod und Leben
 
-Bilder und Objekte aus verschiedenen Bereichen:
-
 Kunst, Werbung, Film, Comics, Video Computer
-
-Helden in Kunst und Werbung Gewalt in TV, Video
-und Film Computerspiele Virtualität
 
 Eine eigene Meinung vertreten
 und einen bewussten Umgang
@@ -34752,7 +34016,7 @@ mit Bildern und Medien entwickeln
 00000000000Bildnerisches Gestalten0000026==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Werken
 
@@ -34815,7 +34079,6 @@ Mit Zusammenarbeitsformen vertraut werden und
 sie anwenden
 
 Gegenseitige Hilfe, Teamwork, Toleranz, gegenseitige
-Achtung, Lernpartnerschaften
 
 Zunehmend Verantwortung im Gestaltungsprozess
 wahrnehmen
@@ -34832,10 +34095,12 @@ Freude am Gestalten und am Produkt erleben
 Selbstbestätigung durch Erfolg, positiver Umgang mit
 Misserfolg, Freude am Gestaltungsprozess, Selbstwertgefühl
 
+Achtung, Lernpartnerschaften
+
 0000000000000000000000000Werken0000027==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Textiles Werken
 
@@ -34867,6 +34132,7 @@ Objekte, Produkte
 Die Gestaltungsmittel, ihre Aussage und ihre Wirkung kennen
 
 Material: Materialeigenschaften, Materialwirkung,
+
 Materialkombinationen
 Strukturen, Texturen
 Farbe: Farbordnungen, Farbwirkungen,
@@ -34903,7 +34169,7 @@ Arbeitsvorhaben
 000000000000000000Textiles Werken0000028==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -34985,7 +34251,7 @@ Umweltbewusstes Verhalten entwickeln
 000000000000000000Textiles Werken0000029==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Musik
 
@@ -35036,6 +34302,10 @@ von Musik bewusst werden
 
 Hinhörmusik, Mitmachmusik, Weghörmusik: Konzert,
 
+Disco, Radio, Filmmusik,
+MUZAK, Musik der Jugendkultur
+Musik zu Anlässen: Feste, Rituale, Feiern
+
 Den eigenen Musikgeschmack finden
 
 Wer macht welche Musik?
@@ -35045,15 +34315,10 @@ Musik als Ware, Produktionsbedingungen
 Ziele
 
 Inhalte
-
-Disco, Radio, Filmmusik,
-MUZAK, Musik der Jugendkultur
-Musik zu Anlässen: Feste, Rituale, Feiern
-
 00000000000000000000000000Musik0000030==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 WERKHÖREN
 Neugier genwart, Beschäftigung mit der Musik anderer Völker
@@ -35101,10 +34366,6 @@ hörend erkennen
 Melodische und rhythmische Gliederung im Lied und in
 Musikstücken
 
-Gliederung verdeutlichen: unterschiedliche Farben,
-Bewegungen, mitklatschen, mitspielen
-Musikalisches Thema eines Werks erkennen und mitverfolgen
-
 Musik planen, festhalten und realisieren
 
 Formverläufe als Klangexperimente
@@ -35116,6 +34377,10 @@ Ziele
 
 Inhalte
 
+Gliederung verdeutlichen: unterschiedliche Farben,
+Bewegungen, mitklatschen, mitspielen
+Musikalisches Thema eines Werks erkennen und mitverfolgen
+
 MUSIK VOKAL UND INSTRUMENTAL - LIEDERREPERTOIRE
 Mit Stimme, Körper und Instrumenten differenziert
 musizieren
@@ -35126,7 +34391,7 @@ Improvisationen
 00000000000000000000000000Musik0000031==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 Arrangements aktueller Musik
 Spielvorlagen
 Das Liederrepertoire pflegen und ständig erweitern
@@ -35180,7 +34445,7 @@ Klangexperimente mit dem Tonband, PC Eigene Produktionen: Werbespots, Vertonunge
 00000000000000000000000000Musik0000032==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Bewegung und Sport
 
@@ -35244,7 +34509,7 @@ Werfen, stossen, schleudern
 0000000000000Bewegung und Sport0000033==0
 
 0Lehrplan für die Volksschule des Kantons Aargau00000
-0LEHRPLAN 6. KLASSE 0000
+0L E H R P L A N 6. K L A S S E 0000
 
 Ziele
 
@@ -35320,12 +34585,13 @@ DEPARTEMENT
 BILDUNG, KULTUR UND SPORT
 Abteilung Volksschule
 
-Lehrmittel Volksschule (Stand 1. August 2014)
+Lehrmittel Volksschule
 
 Verzeichnis über die obligatorischen und alternativ-obligatorischen Lehrmittel
 
+Inkrafttreten. 1. August 2015
+
 SAR 421.313
-AGS 2014/3-13
 
 Hinweis
 Im Anhang zur Verordnung über die Volksschule sind die Titel der obligatorischen und alternativ-obligatorischen
@@ -35701,7 +34967,7 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
 
 Mathbu.ch 8
 
@@ -35710,7 +34976,7 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
 
 Mathbu.ch 9
 
@@ -35719,7 +34985,34 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
+
+Mathematik Sekundarstufe I
+Band 1
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Mathematik Sekundarstufe I
+Band 2
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Mathematik Sekundarstufe I
+Band 3
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
 
 Sprachwelt Deutsch
 
@@ -35801,7 +35094,7 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
 
 Mathbu.ch 8
 
@@ -35810,7 +35103,7 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
 
 Mathbu.ch 9
 
@@ -35819,7 +35112,34 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
+
+Mathematik Sekundarstufe I
+Band 1
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Mathematik Sekundarstufe I
+Band 2
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Mathematik Sekundarstufe I
+Band 3
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
 
 Sprachwelt Deutsch
 
@@ -35920,21 +35240,10 @@ Max Hueber
 
 a
 
-Cursus Continuus
+Hrsg. Clement Utz, Andrea
+Kammerer
 
-Gerhard Fink, Friedrich Maier
-
-C. C. Buchners / J.
-Lindauer /
-Oldenbourg
-
-v
-
-Ordo
-
-Gerhard Fink, Friedrich Maier
-
-R. Oldenbourg
+C. C. Buchner
 
 v
 
@@ -35945,7 +35254,7 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
 
 Mathbu.ch 8
 
@@ -35954,7 +35263,7 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
 
 Mathbu.ch 9
 
@@ -35963,7 +35272,34 @@ Autorenteam
 Schulverlag plus /
 Klett und Balmer
 
-v
+a
+
+Mathematik Sekundarstufe I
+Band 1
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Mathematik Sekundarstufe I
+Band 2
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
+
+Mathematik Sekundarstufe I
+Band 3
+
+Autorenteam
+
+LMV Zürich / ilz
+
+a
 
 Englisch
 
@@ -35972,6 +35308,7 @@ Französisch
 Italienisch
 
 Latein
+prima.nova
 
 Mathematik
 
