@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2014-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/1994/show_as_json"
+version: "2015-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/2092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen
 
-Vom 28.06.2000 (Stand 01.08.2014)
+Vom 28.06.2000 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -103,15 +103,15 @@ beschliesst:
 
 ###### § 12 \* Deutsch im Kindergarten
 
-<sup>1</sup> Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist, bewilligt das Departement Bildung, Kultur und Sport pro Abteilung für 3 Kinder 3, für 4 bis 6 Kinder 4, für 7 bis 10 Kinder 6, für 11 bis 13 Kinder 8 Lektionen und für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen bewilligen. \*
+<sup>1</sup> Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist, bewilligt das Departement Bildung, Kultur und Sport pro Abteilung für 3 bis 4 Kinder 3, für 5 bis 7 Kinder 4, für 8 bis 11 Kinder 6, für 12 bis 14 Kinder 7 Lektionen und für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen bewilligen. \*
 
 ###### § 13 Stützkurse
 
-<sup>1</sup> Schülerinnen und Schüler der 1. und 2. Klasse der Primarschule, deren Erstsprache nicht Deutsch ist, haben während dieser Zeit einen Anspruch auf den Besuch eines Stützkurses. \*
+<sup>1</sup> Schülerinnen und Schüler der Einschulungsklasse sowie der 1. und 2. Klasse der Primarschule und der Kleinklasse, deren Erstsprache nicht Deutsch ist, haben während dieser Zeit einen Anspruch auf den Besuch eines Stützkurses. \*
 
 <sup>1<sup>bis</sup></sup> Schülerinnen und Schüler höherer Klassen, die im Anschluss an einen Intensivkurs oder einen Integrationskurs weiterer Förderung zur Beherrschung der deutschen Sprache bedürfen, haben für eine Dauer von bis zu drei Jahren Anspruch auf den Besuch eines Stützkurses. \*
 
-<sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse im Umfang von zwei Lektionen pro Woche und kann in Ausnahmefällen eine Verlängerung von maximal einem Semester gewähren. In der Regel werden in einem Kurs maximal sechs Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als zwei Lektionen pro Woche bewilligt werden. Werden nicht mindestens zwei Schülerinnen oder Schüler unterrichtet, besteht nur Anspruch auf eine Lektion. \*
+<sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse im Umfang von zwei Lektionen pro Woche und kann in Ausnahmefällen eine Verlängerung von maximal einem Semester gewähren. In der Regel werden in einem Kurs maximal sechs Schülerinnen und Schüler gemeinsam unterrichtet, in einem Kurs der Einschulungsklasse maximal zehn Schülerinnen und Schüler. Bei der Bildung grösserer Kurse können mehr als zwei Lektionen pro Woche bewilligt werden. Werden nicht mindestens zwei Schülerinnen oder Schüler unterrichtet, besteht nur ein Anspruch auf eine Lektion. \*
 
 <sup>3</sup> Die Lektionen sind gleichmässig über die Woche zu verteilen. \*
 
@@ -373,6 +373,9 @@ Pfirter
 | 26.03.2014 | 01.08.2014 | § 13 Abs. 1 | geändert | 2014/3-15 |
 | 26.03.2014 | 01.08.2014 | § 13 Abs. 1<sup>bis</sup> | eingefügt | 2014/3-15 |
 | 26.03.2014 | 01.08.2014 | § 13 Abs. 2 | geändert | 2014/3-15 |
+| 21.01.2015 | 01.08.2015 | § 12 Abs. 1 | geändert | 2015/2-03 |
+| 21.01.2015 | 01.08.2015 | § 13 Abs. 1 | geändert | 2015/2-03 |
+| 21.01.2015 | 01.08.2015 | § 13 Abs. 2 | geändert | 2015/2-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -404,11 +407,14 @@ Pfirter
 | § 12 | 20.06.2006 | 01.01.2007 | totalrevidiert | 2006 S. 137 |
 | § 12 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 12 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
+| § 12 Abs. 1 | 21.01.2015 | 01.08.2015 | geändert | 2015/2-03 |
 | § 13 Abs. 1 | 11.03.2009 | 01.08.2010 | geändert | 2010 S. 41 |
 | § 13 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 13 Abs. 1 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
+| § 13 Abs. 1 | 21.01.2015 | 01.08.2015 | geändert | 2015/2-03 |
 | § 13 Abs. 1<sup>bis</sup> | 26.03.2014 | 01.08.2014 | eingefügt | 2014/3-15 |
 | § 13 Abs. 2 | 26.03.2014 | 01.08.2014 | geändert | 2014/3-15 |
+| § 13 Abs. 2 | 21.01.2015 | 01.08.2015 | geändert | 2015/2-03 |
 | § 13 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
 | § 14 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 14 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
