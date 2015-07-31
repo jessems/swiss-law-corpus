@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.15"
 title: "Verordnung über die Kinder- und Jugendhilfe"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/14271/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/14280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3431"
 format: "pdf"
 ---
@@ -15,8 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Kinder- und Jugendhilfe
-Vom 3. Dezember 2013 (Stand 1. Januar 2014)
-
+Vom 3. Dezember 2013 (Stand 1. August 2015)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 19841) sowie
 § 28a des Gesetzes vom 21. Juni 20012) über die Sozial-, die Jugend- und die
@@ -28,7 +27,7 @@ Regelungsbereich
 Diese Verordnung regelt den Vollzug des Sozialhilfegesetzes im Bereich der
 Hilfe an Kinder und Jugendliche in Wohnheimen und in Pflegefamilien.
 2
-Sie regelt
+Sie regelt:
 a.
 die Anerkennung von Wohnheimen und von Pflegefamilien;
 b.
@@ -45,15 +44,15 @@ sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 Sozialhilfegesetz weite
 § 2
 Anerkennung
 1
-Wohnheime im Kanton können anerkannt werden, wenn
+Wohnheime im Kanton können anerkannt werden, wenn:
 a.
 sie eine Einrichtung der stationären Jugendhilfe sind;
 b.
 sie überwiegend Minderjährige zur Betreuung aufnehmen;
 c.
-sie im Besitze einer Betriebsbewilligung sind,
-1) SGS 100, GS 29.276
-2) SGS 850, GS 34.0143
+sie im Besitze einer Betriebsbewilligung sind;
+1) GS 29.276, SGS 100
+2) GS 34.0143, SGS 850
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -106,7 +105,7 @@ Einrichtungen unterstellt hat.
 2
 In Ausnahmefällen kann er die Anerkennung verweigern oder widerrufen.
 
-1) SGS 855.2, GS 35.0726
+1) GS 35.0726, SGS 855.2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -120,9 +119,9 @@ GS 38.0318
 Weitere Anerkennung
 1
 Der Kanton kann ausserkantonale Wohnheime für Kinder und Jugendliche,
-die nicht der Vereinbarung für soziale Einrichtungen unterstellt sind, anerkennen, wenn
+die nicht der Vereinbarung für soziale Einrichtungen unterstellt sind, anerkennen, wenn:
 a.
-sie vom Bundesamt für Justiz Betriebsbeiträge erhalten, oder wenn
+sie vom Bundesamt für Justiz Betriebsbeiträge erhalten oder wenn
 b.
 sie den Nachweis spezifischer-sozialpädagogischer Betreuungsarbeit erbringen.
 2
@@ -169,29 +168,29 @@ GS 38.0318
 
 850.15
 
-2
-
 Anerkannt werden können auch Pflegefamilien, die Minderjährige zur regelmässigen Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege in ihren
 Haushalt aufnehmen.
 3
 Die Anerkennung wird wie folgt abgestuft:
 a.
-Pflegefamilie,
+Pflegefamilie;
 b.
-Fachpflegefamilie,
+Fachpflegefamilie;
 c.
 Pflegefamilie für Kriseninterventionen.
+2
+
 § 10
 Anerkennung als Pflegefamilie
 1
-Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden,
+Eine Pflegefamilie kann als Pflegefamilie für ein bestimmtes Pflegekind anerkannt werden:
 a.
 wenn sie im Besitze einer Bewilligung zur Aufnahme des Pflegekindes
-gemäss § 76 Absatz 1 des Gesetzes vom 16. November 20062) über die
-Einführung des Zivilgesetzbuches (EG ZGB) ist, oder
+gemäss § 76 Absatz 1 des Gesetzes vom 16. November 2006 2) über die
+Einführung des Zivilgesetzbuches (EG ZGB) ist oder
 b.
 wenn sie einen empfehlenden Bericht einer Fachstelle in Sozial- oder Familienberatung vorlegt, sofern sie in einem Kanton wohnt, der für das
-fragliche Pflegekinderverhältnis keine Bewilligung vorsieht, oder
+fragliche Pflegekinderverhältnis keine Bewilligung vorsieht oder
 c.
 wenn sie eine Minderjährige oder einen Minderjährigen, die oder der nicht
 bereits untergebracht ist, zur regelmässigen Kurzzeit- (Wochenende oder
@@ -199,11 +198,11 @@ Einzeltage) oder Ferienpflege aufnimmt.
 2
 Die Anerkennung setzt einen schriftlichen Pflegevertrag zwischen den Pflegeeltern und der gesetzlichen Vertretung des Pflegekindes voraus.
 3
-Der Pflegevertrag muss mindestens regeln
+Der Pflegevertrag muss mindestens regeln:
 a.
 den Zeitpunkt des Beginns des Pflegekinderverhältnisses;
 b.
-das Pflegegeld, welches nicht höher ist als der maximale kantonale Bei trag;
+das Pflegegeld, welches nicht höher ist als der maximale kantonale Beitrag;
 c.
 die Kostenträgerschaften für alle finanziellen Aufwendungen für das Pflegekind wie Kleider, Schulauslagen, Versicherungsprämien usw.;
 d.
@@ -216,7 +215,7 @@ Anerkennung als Fachpflegefamilie
 Eine anerkannte Pflegefamilie für ein bestimmtes Pflegekind kann als Fachpflegefamilie für das Pflegekind anerkannt werden, wenn sie die besondere
 Fachlichkeit, eine entsprechende Ausbildung sowie eine kontinuierliche Fortbildung nachweisen kann.
 
-2) SGS 211, GS 36.0153
+2) GS 36.0153, SGS 211
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -279,10 +278,10 @@ GS 38.0318
 
 850.15
 
-4
-
 Er gewährt Beiträge an die Aufenthalts- und Betreuungskosten von Kindern
 und Jugendlichen in dezentralen, sozialpädagogischen Zusatzangeboten anerkannter Heime, sofern die Angebote gemäss den Regelungen des Bundesamtes für Justiz als beitragsberechtigt anerkannt sind.
+4
+
 § 15
 Gesuch
 1
@@ -304,20 +303,20 @@ Der Kanton gewährt Beiträge an die Aufenthalts- und Betreuungskosten von
 Kindern und Jugendlichen mit zivilrechtlichem Wohnsitz im Kanton in anerkannten, inländischen Pflegefamilien, Fachpflegefamilien und Pflegefamilien für
 Kriseninterventionen, sofern die Unterbringung fachlich indiziert oder kindesschutzrechtlich angeordnet ist.
 2
-Der Beitrag für die Unterbringung in einer anerkannten Pflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens
+Der Beitrag für die Unterbringung in einer anerkannten Pflegefamilie entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 a.
-bei Wochenpflege CHF 1'250 für ein Pflegekind pro Monat,
+bei Wochenpflege CHF 1'250 für ein Pflegekind pro Monat;
 b.
-bei Dauerpflege CHF 1'680 für ein Pflegekind pro Monat,
+bei Dauerpflege CHF 1'680 für ein Pflegekind pro Monat;
 c.
 bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 52 für ein Pflegekind pro Tag.
 3
 Der Beitrag für die Unterbringung in einer anerkannten Fachpflegefamilie entspricht
-dem vereinbarten Pflegegeld, beträgt jedoch höchstens
+dem vereinbarten Pflegegeld, beträgt jedoch höchstens:
 a.
-bei Wochenpflege CHF 2'030 für ein Pflegekind pro Monat,
+bei Wochenpflege CHF 2'030 für ein Pflegekind pro Monat;
 b.
-bei Dauerpflege CHF 2'560 für ein Pflegekind pro Monat,
+bei Dauerpflege CHF 2'560 für ein Pflegekind pro Monat;
 c.
 bei regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege CHF 85 für ein Pflegekind pro Tag.
 * Änderungstabellen am Schluss des Erlasses
@@ -328,15 +327,12 @@ GS 38.0318
 
 850.15
 
-4
-
 In begründeten, strukturbedingten Fällen kann bei ausserkantonalen Unterbringungen von den Höchstbeträgen gemäss Absätzen 2 und 3 abgewichen
 werden.
 5
 Bei Wochenpflege und Dauerpflege wird der Beitrag unabhängig vom Eintritts- und Austrittsdatum für den ganzen Eintritts- und Austrittsmonat ausgerichtet.
 6
-Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld,
-beträgt jedoch höchstens CHF 96 für ein Pflegekind pro Tag. Er wird höchstens
+Der Beitrag an die Pflege in einer Krisensituation durch eine anerkannte Pflegefamilie für Kriseninterventionen entspricht dem vereinbarten Pflegegeld, beträgt jedoch höchstens CHF 96 für ein Pflegekind pro Tag. Er wird höchstens
 während 90 Tagen ausgerichtet.
 7
 Die Beträge gemäss Absätze 2, 3, 4 und 6 beinhalten pauschalierte Auslagen
@@ -345,6 +341,8 @@ und regelmässiger Kurzzeit- (Wochenende oder Einzeltage) oder Ferienpflege.
 8
 Hat ein Pflegekind Anspruch auf Hilflosenentschädigung bzw. Intensivpflegezuschlag, werden diese Leistungen für die Aufenthaltstage in der Pflegefamilie
 zusätzlich an die Pflegefamilie ausgerichtet.
+4
+
 § 18
 AHV-rechtlicher Arbeitgeber
 1
@@ -368,7 +366,7 @@ höchstens 1 Wochenende pro Kalendermonat.
 2
 Als Dauerpflege gilt jede längere Aufnahme als diejenige gemäss Absatz 1.
 
-1) SGS 153.18, GS 38.0081
+1) GS 38.0081, SGS 153.18
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -406,7 +404,7 @@ Beiträge für junge Erwachsene (§ 28 Absatz 3 SHG)
 1
 Als wichtige Gründe für die Beitragsgewährung über den Zeitpunkt der Volljährigkeit hinaus gelten insbesondere:
 a.
-der bevorstehende Abschluss einer schulischen Ausbildung,
+der bevorstehende Abschluss einer schulischen Ausbildung;
 b.
 der bevorstehende Abschluss einer beruflichen Ausbildung.
 § 24
@@ -448,13 +446,13 @@ Fachliche Indikation (§ 28 Abs. 2 SHG)
 1
 Die fachliche Indikation umfasst insbesondere:
 a.
-die anspruchsbegründende Situation,
+die anspruchsbegründende Situation;
 b.
-den erzieherischen Bedarf,
+den erzieherischen Bedarf;
 c.
-die bisherigen Unterstützungsmassnahmen,
+die bisherigen Unterstützungsmassnahmen;
 d.
-die geeigneten Unterstützungsmassnahmen,
+die geeigneten Unterstützungsmassnahmen;
 e.
 die notwendigen Leistungen.
 2
@@ -465,12 +463,20 @@ Kindesschutzrechtliche Anordnungen (§ 28 Abs. 2 SHG)
 1
 Kindesschutzrechtliche Anordnungen im Sinne dieser Verordnung sind:
 a.
-die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB4 gegenüber Minderjährigen angeordneten Unterbringungen,
+die durch die Kindesschutzbehörde gestützt auf Artikel 310 ZGB1) gegenüber Minderjährigen angeordneten Unterbringungen,
 b.
 die durch die Kindesschutzbehörde gestützt auf Artikel 327c Absatz 3/Artikel 428 Absatz 1 ZGB oder durch den Vormund gestützt auf Artikel 327c Absatz 1 ZGB gegenüber Kindern unter Vormundschaft angeordneten Unterbringungen,
 c.
 die durch das Gericht gestützt auf Artikel 315a Absatz 1 ZGB gegenüber
 Minderjährigen angeordneten Unterbringungen.
+§ 27a *
+
+Indikationsstellung und kindesschutzrechtliche Anordnung im
+Zusammenhang mit schulischen Massnahmen
+1
+Sind zusätzlich zur Fremdunterbringung von Kindern und Jugendlichen mögli cherweise schulische Massnahmen indiziert, sind vor dem Entscheid über die
+Unterbringung angemessene, insbesondere auch integrative schulische Massnahmen unter Beiziehung der zuständigen Fachstelle zu prüfen.
+1) SR 210
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -484,11 +490,15 @@ GS 38.0318
 
 4.1 Allgemeine Bestimmungen
 § 28
-Grundsätze (§ 28a Abs. 1 und 2 SHG)
+Grundsätze (§ 28a SHG) *
 1
 Die Unterhaltspflichtigen, die Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie die jungen Erwachsenen,
 die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, haben sich nach Massgabe ihrer finanziellen Leistungskraft an
 den Beiträgen gemäss den §§ 14 und 17 zu beteiligen.
+1bis
+Bei Unterhaltspflichtigen mit Beistand einer gesetzlich verpflichteten Person
+und bei Unterhaltspflichtigen in gefestigter Lebensgemeinschaft wird die finanzielle Leistungskraft der gesetzlich verpflichteten Person oder der Partnerin
+bzw. des Partners in gefestigter Lebensgemeinschaft angemessen berücksichtigt. *
 2
 Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft ist unabhängig
 von der Anzahl untergebrachter Kinder oder Jugendlicher einer unterhaltspflichtigen Person.
@@ -497,16 +507,29 @@ Die gesamte Kostenbeteiligung darf den Kantonsbeitrag nicht übersteigen.
 4
 Bei Unterbringungen von Personen, die der kantonalen Asylverordnung unterstehen, beteiligt sich die Gemeinde mit 2/3 der Pauschale gemäss § 18 Absatz 1 Buchstabe a oder b der kantonalen Asylverordnung vom 16. Oktober
 20071) an der Deckung der Kosten der stationären Unterbringung.
+5
+Bei Härtefällen kann das Amt auf Gesuch der Unterhaltspflichtigen, der Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Ansprüche auf Beiträge haben, die Kostenbeteiligung angemessen reduzieren. *
 § 29
 Kostenbeteiligung nach Monaten
 1
 Die Kostenbeteiligung wird nach Kalendermonaten erhoben. Vorbehalten bleiben §§ 30 und 36.
 2
 Sie entfällt für den betreffenden Kalendermonat, wenn sich ein Kind oder eine
-Jugendliche bzw. ein Jugendlicher regulär weniger als 10 Tage eines Kalendermonats im Wohnheim oder in der Pflegefamilie aufhält.
+Jugendliche bzw. ein Jugendlicher regulär weniger als 10 Tage eines Kalen dermonats im Wohnheim oder in der Pflegefamilie aufhält.
 3
 Ist ein Kind oder eine Jugendliche bzw. ein Jugendlicher zur Wochenpflege
 oder im gleichen Umfang im Heim untergebracht, reduziert sich die Kostenbe teiligung um 20%.
+
+1) GS 36.0303, SGS 850.19
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+11
+
+850.15
+
 § 30
 Kostenbeteiligung nach Tagen
 1
@@ -519,19 +542,8 @@ Verfügung
 1
 Die indizierende Stelle bzw. die Kindesschutzbehörde klären den Sachverhalt
 für die Verfügung der Kostenbeteiligung ab.
-1) SGS 850.19, GS 36.0303
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-11
-
-850.15
-
 2
-
-Das Amt prüft bei Unterbringungen den Sachverhalt, verfügt die Kostenbeteiligungen und zieht diese bei den Unterhaltspflichtigen sowie den jungen Er wachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, und gegebenenfalls bei den Minderjährigen mit
+Das Amt prüft bei Unterbringungen den Sachverhalt, verfügt die Kostenbeteiligungen und zieht diese bei den Unterhaltspflichtigen sowie den jungen Erwachsenen, die gemäss § 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, und gegebenenfalls bei den Minderjährigen mit
 eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung ein.
 3
 Es kann bei Heimaufenthalt den Kosteneinzug dem Heim übertragen.
@@ -539,100 +551,140 @@ Es kann bei Heimaufenthalt den Kosteneinzug dem Heim übertragen.
 4.2 Finanzielle Leistungskraft
 § 32
 
-Kostenbeteiligung bei gemeinsamem Haushalt (§ 28a Abs. 2
-SHG)
+Kostenbeteiligung der Unterhaltspflichtigen in gemeinsamem
+Haushalt, mit Beistand einer gesetzlich verpflichteten Person
+sowie gefestigter Lebensgemeinschaft (§ 28a Abs. 2 SHG) *
 1
-Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für
-gemeinsam Unterhaltspflichtige, die in gemeinsamem Haushalt leben, mit einem massgebenden Jahreseinkommen
+Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für in
+gemeinsamem Haushalt lebende gemeinsam Unterhaltspflichtige, Unterhaltspflichtige mit Beistand einer gesetzlich verpflichteten Person und Unterhaltspflichtige in gefestigter Lebensgemeinschaft mit einem massgebenden
+Jahreseinkommen: *
 a.
-über CHF 100'000 13,5% desselben pro rata, jedoch höchstens CHF
-2'500 pro Monat,
+über CHF 100'000
+13,5% desselben pro rata, jedoch höchstens CHF
+2'500 pro Monat;
 b.
-über CHF 95'000 bis CHF 100'000 12,5% desselben pro rata,
+über CHF 95'000 bis CHF 100'000
+12,5% desselben pro rata;
 c.
-über CHF 90'000 bis CHF 95'000 11,5% desselben pro rata,
+über CHF 90'000 bis CHF 95'000
+11,5% desselben pro rata;
 d.
-über CHF 85'000 bis CHF 90'000 10,5% desselben pro rata,
+über CHF 85'000 bis CHF 90'000
+10,5% desselben pro rata;
 e.
-über CHF 80'000 bis CHF 85'000 9,5% desselben pro rata,
+über CHF 80'000 bis CHF 85'000
+9,5% desselben pro rata;
 f.
-über CHF 75'000 bis CHF 80'000 8,5% desselben pro rata,
+über CHF 75'000 bis CHF 80'000
+8,5% desselben pro rata;
 g.
-über CHF 70'000 bis CHF 75'000 7,5% desselben pro rata,
+über CHF 70'000 bis CHF 75'000
+7,5% desselben pro rata;
 h.
-über CHF 65'000 bis CHF 70'000 6,5% desselben pro rata,
+über CHF 65'000 bis CHF 70'000
+6,5% desselben pro rata;
 i.
-über CHF 60'000 bis CHF 65'000 5,5% desselben pro rata,
+über CHF 60'000 bis CHF 65'000
+5,5% desselben pro rata;
 j.
-über CHF 55'000 bis CHF 60'000 4,5% desselben pro rata,
+über CHF 55'000 bis CHF 60'000
+4,5% desselben pro rata;
 k.
-bis CHF 55'000 null.
-§ 33
-Kostenbeteiligung der übrigen Unterhaltspflichtigen
-1
-Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für die
-übrigen Unterhaltspflichtigen mit einem massgebenden Jahreseinkommen
-a.
-über CHF 95'000 15% desselben pro rata, jedoch höchstens CHF 2'500
-pro Monat,
-b.
-über CHF 90'000 bis CHF 95'000 14% desselben pro rata,
-c.
-über CHF 85'000 bis CHF 90'000 13% desselben pro rata,
-d.
-über CHF 80'000 bis CHF 85'000 12% desselben pro rata,
-e.
-über CHF 75'000 bis CHF 80'000 11% desselben pro rata,
-f.
-über CHF 70'000 bis CHF 75'000 10% desselben pro rata,
-g.
-über CHF 65'000 bis CHF 70'000 9% desselben pro rata,
+bis CHF 55'000
+null.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
 
+12
+
 850.15
 
-12
+§ 33
+Kostenbeteiligung der übrigen Unterhaltspflichtigen
+1
+Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für die
+übrigen Unterhaltspflichtigen mit einem massgebenden Jahreseinkommen:
+a.
+über CHF 95'000
+15% desselben pro rata,jedoch höchstens CHF 2'500
+pro Monat;
+b.
+über CHF 90'000 bis CHF 95'000
+14% desselben pro rata;
+c.
+über CHF 85'000 bis CHF 90'000
+13% desselben pro rata;
+d.
+über CHF 80'000 bis CHF 85'000
+12% desselben pro rata;
+e.
+über CHF 75'000 bis CHF 80'000
+11% desselben pro rata;
+f.
+über CHF 70'000 bis CHF 75'000
+10% desselben pro rata;
+g.
+über CHF 65'000 bis CHF 70'000
+9% desselben pro rata;
 h.
+über CHF 60'000 bis CHF 65'000
+8% desselben pro rata;
 i.
+über CHF 55'000 bis CHF 60'000
+7% desselben pro rata;
 j.
+über CHF 50'000 bis CHF 55'000
+6% desselben pro rata;
 k.
+über CHF 45'000 bis CHF 50'000
+5% desselben pro rata;
 l.
-m.
-
-über CHF 60'000 bis CHF 65'000 8% desselben pro rata,
-über CHF 55'000 bis CHF 60'000 7% desselben pro rata,
-über CHF 50'000 bis CHF 55'000 6% desselben pro rata,
-über CHF 45'000 bis CHF 50'000 5% desselben pro rata,
-über CHF 40'000 bis CHF 45'000 4% desselben pro rata,
-bis CHF 40'000 null.
-
+über CHF 40'000 bis CHF 45'000
+4% desselben pro rata;
+m. bis CHF 40'000
+null.
 § 34
 
-Kostenbeteiligung der Minderjährigen ohne Unterhaltspflichtige sowie der jungen Erwachsenen (§ 28a Abs. 1 bis SHG)
+Kostenbeteiligung der Minderjährigen ohne Unterhaltspflichtige sowie der jungen Erwachsenen (§ 28a Abs. 1bis SHG)
 1
 Die Kostenbeteiligung aufgrund der finanziellen Leistungskraft beträgt für Minderjährige ohne Unterhaltspflichtige, die ein eigenes Einkommen erzielen bzw.
-Verwandtenunterstützung erhalten, sowie für junge Erwachsene, die gemäss §
-28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben,
+Verwandtenunterstützung erhalten, sowie für junge Erwachsene, die gemäss
+§ 28 Absatz 3 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben,
 mit einem massgebenden Jahreseinkommen
 a.
-über CHF 35'000 60% desselben pro rata, jedoch höchstens CHF
-2'500 pro Monat;
+über CHF 35'000 60% desselben pro rata, jedoch höchstens CHF 2'500
+pro Monat;
 b.
-über CHF 30'000 bis CHF 35'000 55% desselben pro rata;
+über CHF 30'000 bis CHF 35'000
+55% desselben pro rata;
 c.
-über CHF 25'000 bis CHF 30'000 45% desselben pro rata;
+über CHF 25'000 bis CHF 30'000
+45% desselben pro rata;
 d.
-über CHF 20'000 bis CHF 25'000 35% desselben pro rata;
+über CHF 20'000 bis CHF 25'000
+35% desselben pro rata;
 e.
-über CHF 15'000 bis CHF 20'000 25% desselben pro rata;
+über CHF 15'000 bis CHF 20'000
+25% desselben pro rata;
 f.
-über CHF 10'000 bis CHF 15'000 15% desselben pro rata;
+über CHF 10'000 bis CHF 15'000
+15% desselben pro rata;
 g.
-über CHF 9'000 bis CHF 10'000 5% desselben pro rata;
+über CHF 9'000 bis CHF 10'000
+5% desselben pro rata;
 h.
-bis CHF 9'000 null.
+bis CHF 9'000
+null.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+13
+
+850.15
+
 § 35
 
 Kostenbeteiligung der Minderjährigen, deren Einkommen, Unterhaltsbeiträge bzw. Verwandtenunterstützung nicht den Unterhaltspflichtigen zukommen
@@ -647,14 +699,6 @@ Die Kostenbeteiligung beträgt für die oder den untergebrachten Minderjährigen
 3
 Die Kostenbeteiligung beträgt für die Unterhaltspflichtigen die Differenz zwischen der Kostenbeteiligung der oder des untergebrachten Minderjährigen und
 der berechneten Kostenbeteiligung gemäss § 32 oder § 33, sofern die errechnete Kostenbeteiligung gemäss § 32 oder § 33 höher ist als die Kostenbeteiligung gemäss § 34.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 38.0318
-
-13
-
-850.15
-
 § 36
 Spezielle Kostenbeteiligung
 1
@@ -667,9 +711,9 @@ Massgebendes Jahreseinkommen
 1
 Das massgebende Jahreseinkommen besteht aus dem im vorangegangenen
 Kalenderjahr erzielten Gesamteinkommen:
-a.
-beider unterhaltspflichtiger Personen sowie der bzw. des untergebrachten
-Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung im Falle von § 32;
+a. * beider unterhaltspflichtiger Personen oder der unterhaltspflichtigen Person unter Beizug des anrechenbaren Gesamteinkommens des Beistands
+einer gesetzlich verpflichteten Person oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw.
+Verwandtenunterstützung im Falle von § 32;
 b.
 der unterhaltspflichtigen Person sowie der bzw. des untergebrachten Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung im Falle von § 33;
 c.
@@ -677,24 +721,30 @@ der bzw. des jungen Erwachsenen, die oder der gemäss § 28 Absatz 3
 des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge hat, oder der
 bzw. des Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen
 bzw. Verwandtenunterstützung im Falle von § 34.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 38.0318
+
+14
+
+850.15
+
 Das Gesamteinkommen besteht aus:
-a.
-Erwerbseinkommen, abzüglich der AHV-, ALV-, Pensionskassen-, NBUund Krankentaggeld- Beiträge;
-b.
-Familienzulagen;
-c.
-Renten der AHV, der IV und anderer Sozialversicherungen;
-d.
-Leistungen der privaten und beruflichen Vorsorge;
-e.
-Einkünften aus Vermögen;
-f.
-Unterhaltsbeiträgen;
-g.
-Ersatzeinkünften der Sozialversicherungen;
-h.
-weiteren Einkünften.
+a. * dem Zwischentotal der steuerbaren Einkünfte gemäss Steuergesetzgebung, wobei aus nicht selbst bewohnten Liegenschaften das Nettoeinkommen angerechnet wird;
+b. * 10% des steuerbaren Vermögens.
+c. * …
+d. * …
+e. * …
+f. * …
+g. * …
+h. * …
+2bis
+Das Nettoeinkommen aus nicht selbst bewohnten Liegenschaften gemäss
+Absatz 2 Buchstabe b entspricht den steuerbaren Einkünften aus diesen Liegenschaften abzüglich dem Pauschalabzug für Liegenschaftsunterhaltskosten. *
+2ter
+Das anrechenbare Gesamteinkommen der gesetzlich verpflichteten Person
+oder der Partnerin bzw. des Partners in gefestigter Lebensgemeinschaft beträgt 50%. *
 3
 Vom Gesamteinkommen werden abgezogen:
 a.
@@ -706,6 +756,13 @@ c.
 für jedes im gemeinsamen Haushalt lebende Kind die für eine Tagesbetreuung aufgebrachten jährlichen Kosten;
 d.
 die abzugsberechtigten Kosten für Krankheit, Unfall und behinderungsbedingten Kosten gemäss Staatssteuerverfügung.
+4
+Bei erheblicher Veränderung der Verhältnisse der Unterhaltspflichtigen, der
+Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3
+des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, richtet sich
+das massgebende Jahreseinkommen für den Rest des laufenden Kalenderjahres sowie für das folgende Kalenderjahr nach den Einkommensverhältnissen
+im 1. Kalendermonat nach Eintritt der Veränderung.
+2
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -713,16 +770,9 @@ GS 38.0318
 
 850.15
 
-14
-4
-
-Bei erheblicher Veränderung der Verhältnisse der Unterhaltspflichtigen, der
-Minderjährigen mit eigenem Einkommen, Unterhaltsbeiträgen bzw. Verwandtenunterstützung sowie der jungen Erwachsenen, die gemäss § 28 Absatz 3
-des Sozialhilfegesetzes weiterhin Anspruch auf Beiträge haben, richtet sich
-das massgebende Jahreseinkommen für den Rest des laufenden Kalenderjahres sowie für das folgende Kalenderjahr nach den Einkommensverhältnissen
-im 1. Kalendermonat nach Eintritt der Veränderung.
-
+15
 5 Übergangs- und Schlussbestimmungen
+
 § 38
 Übergangsbestimmungen
 1
@@ -738,10 +788,11 @@ für den Rest ihrer Dauer beantragen.
 § 39
 Änderung bisherigen Rechts
 1
-Die Verordnung vom 15. Januar 2002 über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt
-geändert: ...2)3)
+Die Verordnung vom 15. Januar 20022) über die Kosten des Straf- und Massnahmenvollzugs sowie von Untersuchungsgefangenen wird wie folgt
+geändert: ...3)
 2
-Die Verordnung vom 12. März 2013 über die Vergütung von Mandaten an unselbständig Erwerbende wird wie folgt geändert: ... 4)5)
+Die Verordnung vom 12. März 2013 4) über die Vergütung von Mandaten an
+unselbständig Erwerbende wird wie folgt geändert: ... 5)
 § 40
 Aufhebung bisherigen Rechts
 1
@@ -759,10 +810,10 @@ Diese Verordnung tritt am 1. Januar 2014 in Kraft.
 5)
 6)
 
-SGS 850.15, GS 35.971
-SGS 261.31, GS 34.0399
+GS 35.971, SGS 850.15
+GS 34.0399, SGS 261.31
 GS 38.330
-SGS 153.18, GS 38.0081
+GS 38.0081, SGS 153.18
 GS 38.331
 GS 35.971, SGS 850.15
 
@@ -772,7 +823,7 @@ GS 38.0318
 
 850.15
 
-15
+16
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -795,13 +846,183 @@ Erstfassung
 
 GS 38.0318
 
+30.06.2015
+
+01.08.2015
+
+§ 27a
+
+eingefügt
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 28
+
+Titel geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 28 Abs. 1bis
+
+eingefügt
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 28 Abs. 5
+
+eingefügt
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 32
+
+Titel geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 32 Abs. 1
+
+geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 1, lit. a.
+
+geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. a.
+
+geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. b.
+
+geändert
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. c.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. d.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. e.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. f.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. g.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2, lit. h.
+
+aufgehoben
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2bis
+
+eingefügt
+
+GS 2015.043
+
+30.06.2015
+
+01.08.2015
+
+§ 37 Abs. 2ter
+
+eingefügt
+
+GS 2015.043
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 38.0318
 
 850.15
 
-16
+17
 
 Änderungstabelle - Nach Artikel
 Element
@@ -823,6 +1044,176 @@ Erlass
 Erstfassung
 
 GS 38.0318
+
+§ 27a
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.043
+
+§ 28
+
+30.06.2015
+
+01.08.2015
+
+Titel geändert
+
+GS 2015.043
+
+§ 28 Abs. 1bis
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.043
+
+§ 28 Abs. 5
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.043
+
+§ 32
+
+30.06.2015
+
+01.08.2015
+
+Titel geändert
+
+GS 2015.043
+
+§ 32 Abs. 1
+
+30.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.043
+
+§ 37 Abs. 1, lit. a.
+
+30.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. a.
+
+30.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. b.
+
+30.06.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. c.
+
+30.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. d.
+
+30.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. e.
+
+30.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. f.
+
+30.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. g.
+
+30.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.043
+
+§ 37 Abs. 2, lit. h.
+
+30.06.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.043
+
+§ 37 Abs. 2bis
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.043
+
+§ 37 Abs. 2ter
+
+30.06.2015
+
+01.08.2015
+
+eingefügt
+
+GS 2015.043
 
 * Änderungstabellen am Schluss des Erlasses
 
