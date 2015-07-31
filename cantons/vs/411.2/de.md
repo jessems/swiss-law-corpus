@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "411.2"
 title: "Gesetz über die Orientierungsschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/94740/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/94744/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18773"
 format: "pdf"
 ---
@@ -47,8 +47,8 @@ Funktion in gleicher Weise für Mann oder Frau.
 Art. 3
 Definition
 1
-Die OS folgt nach der sechsten Primarklasse. Sie umfasst die drei letzten
-Jahre der obligatorischen Schulzeit.
+Die OS folgt nach der achten Primarklasse. Sie umfasst die drei letzten Jahre
+der obligatorischen Schulzeit.1
 2
 Für den Schüler im schulpflichtigen Alter, der das erste Jahr des
 Gymnasiums besucht, gelten die Bestimmungen für den Unterricht der
@@ -260,24 +260,24 @@ Schüler geregelt. Es kann ein Schülerrat gebildet werden.
 
 Übergang Primarschule – OS
 
+1
+
 Art. 17
 Besondere Massnahmen
-Zur Gewährleistung eines harmonischen Übertritts von der 6. Primarklasse in
+Zur Gewährleistung eines harmonischen Übertritts von der 8. Primarklasse in
 die OS werden besondere Massnahmen getroffen, namentlich Bestimmungen
 und spezifische Aufgaben, die das Departement für die betreffenden
 Lehrpersonen festlegt.
-Art. 18
-Beurteilungsgespräche
+Art. 18 1 Beurteilungsgespräche
 Im Hinblick auf die Aufnahme in die OS finden Einzelgespräche zwischen der
-Lehrperson der 6. Primarklasse, dem Schüler und den Eltern statt. Es kann der
-Beizug einer Fachperson verlangt werden.
-Art. 19
-Evaluationsbericht
-Am Ende des Schuljahres erstellt die Lehrperson der 6. Primarklasse aufgrund
-verschiedener Beurteilungselemente einen Evaluationsbericht, der auch die
-Niveaus angibt, in die der Schüler im ersten Jahr der OS (1. 0S) eingeteilt
-wird. Dieses offizielle Dokument wird den Eltern zur Unterzeichnung
-vorgelegt und an die Schuldirektion der OS weitergeleitet.
+Klassenlehrperson der 8. Primarklasse, dem Schüler und den Eltern statt. Es
+kann der Beizug einer Fachperson verlangt werden.
+Art. 19 1 Evaluationsbericht
+Am Ende des Schuljahres erstellt die Klassenlehrperson der 8. Primarklasse
+aufgrund verschiedener Beurteilungselemente einen Evaluationsbericht, der
+auch die Niveaus angibt, in die der Schüler im ersten Jahr der OS (1. OS)
+eingeteilt wird. Dieses offizielle Dokument wird den Eltern zur
+Unterzeichnung vorgelegt und an die Direktion der OS weitergeleitet.
 Art. 20
 Anmeldungen für die 1. OS
 Die Gemeinden sind über die Schulkommissionen oder die Schuldirektionen
@@ -294,27 +294,26 @@ Aufnahme
 Art. 21
 Aufgenommene Schüler
 1
-Nach der 6. Primarklasse wird in die OS aufgenommen:
+Nach der 8. Primarklasse wird in die OS aufgenommen:1
 a) der Schüler, der bestanden hat, d.h. dessen Notendurchschnitt in den
 Fächern der ersten Gruppe und dessen Gesamtdurchschnitt 4,0 oder mehr
 beträgt;
 b) der Schüler, der nicht bestanden hat, dem aber zur Erfüllung der
-Schulpflicht nicht mehr als zwei Jahre fehlen;
-c) der Schüler, der in einem oder in mehreren Fächern der 6. Primarklasse in
+Schulpflicht nur noch zwei Jahre fehlen;
+c) der Schüler, der in einem oder in mehreren Fächern der 8. Primarklasse in
 den Genuss eines angepassten Programms gekommen ist.
 2
 Auf Vormeinung der Schuldirektion und nach Anhörung der Eltern
 entscheidet der Schulinspektor über die Sonderfälle. Gegebenenfalls ist ein
 Departementsentscheid erforderlich.
-Art. 22
-Ausnahmen – Verantwortung der Eltern
-Aufgrund der Gesamtbeurteilung am Ende der 6. Primarklasse können Eltern
-eigenverantwortlich entscheiden, ihr Kind, das die 6. Primarklasse bestanden
+Art. 22 1 Ausnahmen – Verantwortung der Eltern
+Aufgrund der Gesamtbeurteilung am Ende der 8. Primarklasse können Eltern
+eigenverantwortlich entscheiden, ihr Kind, das die 8. Primarklasse bestanden
 hat, die Klasse dennoch wiederholen zu lassen, wenn sein Jahresdurchschnitt
-in den Fächern der ersten Gruppe und/oder sein Gesamtdurchschnitt zwischen
 
 411.2
--64,0 und 4,2 liegen und sofern ihm noch drei Jahre für die Erfüllung der
+-6in den Fächern der ersten Gruppe und/oder sein Gesamtdurchschnitt zwischen
+4,0 und 4,2 liegen und sofern ihm noch drei Jahre für die Erfüllung der
 Schulpflicht verbleiben.
 
 2. Abschnitt:
@@ -355,7 +354,7 @@ infrastrukturellen Gründen erfolgen. Die Schuldirektion unterbreitet die
 Organisation dem Departement zur Genehmigung.
 3
 Die Niveaueinteilung in der 1. OS erfolgt aufgrund des Jahresdurchschnitts
-am Ende der 6. Primarklasse in jedem der betreffenden Fächer:
+am Ende der 8. Primarklasse in jedem der betreffenden Fächer:1
 a) Jahresdurchschnitt 5,0 oder mehr: Möglichkeit, am Unterricht in Niveau I
 teilzunehmen;
 b) Jahresdurchschnitt 4,7 oder weniger: Niveau II;
@@ -364,7 +363,7 @@ nachstehenden drei Kriterien erfüllt sind, ansonsten Niveau II:
 - Resultat der kantonalen Prüfung: 5,0 und mehr: Niveau I; 4,9 und
 weniger: Niveau II;
 - Meinung der Eltern;
-- Meinung der Lehrperson der 6. Primarklasse aufgrund einer
+- Meinung der Lehrperson der 8. Primarklasse aufgrund einer
 Gesamtbeurteilung.
 Art. 25
 Zweites Jahr der OS (2. OS) – Merkmale – Einteilung der Schüler
@@ -377,10 +376,10 @@ werden.
 Ausgenommen für die Niveaufächer gewährt das Departement pro
 Stammklasse bis zu sieben Wochenlektionen, damit gewisse
 Unterrichtseinheiten in Halbklassen erteilt oder reorganisiert werden können,
-primär für die L3. Dies kann aus pädagogischen, personellen oder
 
 411.2
--7infrastrukturellen Gründen erfolgen. Die Schuldirektion unterbreitet die
+-7primär für die L3. Dies kann aus pädagogischen, personellen oder
+infrastrukturellen Gründen erfolgen. Die Schuldirektion unterbreitet die
 Organisation dem Departement zur Genehmigung.
 3
 Für die neuen Fächer, die in Niveaus unterrichtet werden (L2 und
@@ -614,19 +613,18 @@ eingeschult, und zwar entweder im Niveau I oder II.
 Der Unterricht wird von einem Fachlehrer erteilt, der in der Regel eine
 spezifische Weiterbildung für den Unterricht mit fremdsprachigen Schülern
 absolviert hat.
-Art. 42
-Beaufsichtigtes Studium
+Art. 42 1 Beaufsichtigtes Studium
 Der Schuldirektor kann ein beaufsichtigtes Studium organisieren, das den
-Bedürfnissen der Schüler entspricht. Dieses Studium wird vom Departement
-subventioniert.
+Bedürfnissen der Schüler entspricht.
 Art. 43
 Besondere Platzierung
 Beim Schüler, der besondere Schwierigkeiten bereitet und bei dem alle
 gängigen Lösungsmassnahmen nicht zum Erfolg geführt haben, kann das
 Departement auf Antrag des Schulinspektors eine Verlegung in eine andere
+Struktur anordnen.
 
 411.2
-- 11 Struktur anordnen.
+- 11 -
 
 5. Abschnitt:
 
@@ -687,20 +685,21 @@ Es wird angestrebt, Schüler mit besonderen Bedürfnissen zu integrieren.
 Bei seinem Eintritt in die OS kann der Schüler, der eines der in den Artikeln
 45 und 46 aufgeführten Kriterien erfüllt, in einem oder mehreren betroffenen
 Fächern in das Niveau II eintreten, wenn mindestens zwei der drei
-nachstehenden Kriterien erfüllt sind:
+nachstehenden Kriterien erfüllt sind:1
 a) Bestehen der kantonalen Prüfung in dem oder den betroffenen Fächern;
 b) Meinung der Eltern;
-c) Meinung der Lehrperson der 6. Primarklasse aufgrund einer
+c) Meinung der Lehrperson der 8. Primarklasse aufgrund einer
 Gesamtbeurteilung.
+Andernfalls sind für ihn grundsätzlich Hilfs- und Sonderschulmassnahmen
+vorgesehen.
 
 411.2
-- 12 Andernfalls sind für ihn grundsätzlich Hilfs- und Sonderschulmassnahmen
-vorgesehen.
-3
-Wenn ein Schüler in der 2. oder 3. OS eines der in den Artikeln 45 und 46
+- 12 Wenn ein Schüler in der 2. oder 3. OS eines der in den Artikeln 45 und 46
 aufgeführten Kriterien erfüllt, jedoch die Fähigkeit besitzt, dem einen oder
 anderen Fach im Niveau II zu folgen, kann er in dasselbe aufgenommen
 werden.
+3
+
 Art. 48
 Organisation
 1
@@ -748,9 +747,6 @@ a) die integrierten oder zentralisierten Sonderschulklassen gemäss Artikel 23
 des Gesetzes über das Hilfs- und Sonderschulwesen;
 b) die Einschulung in eine Sonderschulinstitution.
 
-411.2
-- 13 -
-
 6. Abschnitt:
 
 Orientierungsauftrag
@@ -761,7 +757,9 @@ Angebot der Berufs-, Studien- und Laufbahnberatung
 Die Berufs-, Studien- und Laufbahnberatung bildet die spezifische kantonale
 Struktur für die Berufswahlorientierung. Sie arbeitet eng mit den
 Berufsverbänden sowie den Schulen der Sekundarstufe II zusammen, um die
-Schüler vollumfänglich über die verschiedenen Ausbildungsmöglichkeiten
+
+411.2
+- 13 Schüler vollumfänglich über die verschiedenen Ausbildungsmöglichkeiten
 informieren zu können.
 2
 Sie führt dezentrale Beratungsstellen in jeder OS. Ein Reglement legt die
@@ -809,16 +807,16 @@ ihn während seiner Zeit in der OS.
 2
 Das Berufswahlportfolio umfasst namentlich ein Dokument, das vom
 Klassenlehrer auf Vormeinung des Klassenrats erstellt wird und in dem die
-
-411.2
-- 14 allgemeinen Fähigkeiten des Jugendlichen aufgeführt sind. Ausserdem enthält
+allgemeinen Fähigkeiten des Jugendlichen aufgeführt sind. Ausserdem enthält
 das Portfolio eigene Bescheinigungen und Dokumente des Schülers.
 Art. 55
 Schnupperlehren
 1
 Die Schnupperlehren werden gefördert, um dem Schüler dabei zu helfen,
 seine berufliche Eignung zu entdecken, sich zu orientieren und sich ins
-Berufsleben zu integrieren. Sie können während der Schulferien oder während
+
+411.2
+- 14 Berufsleben zu integrieren. Sie können während der Schulferien oder während
 der Schulzeit stattfinden.
 2
 Vor Ende der 2. OS ist das Absolvieren einer Schnupperlehre in einem von
@@ -857,8 +855,9 @@ Art. 57
 Diplom und Bestätigung am Ende der obligatorischen Schulzeit in
 der OS
 1
-Der Schüler erhält am Ende seiner obligatorischen Schulzeit (15-jährig und 9
-Jahre Schulzeit) eine Bestätigung zur Befreiung von der Schulpflicht.
+Der Schüler erhält am Ende seiner obligatorischen Schulzeit (grundsätzlich
+auf das am 31. Juli vollendet 15. Altersjahr und elf Jahre Schulzeit) eine
+Bestätigung zur Befreiung von der Schulpflicht.1
 2
 Der Schüler, der die 3. OS bestanden hat, erhält ein Diplom.
 3
@@ -878,15 +877,14 @@ OS abgeschlossen haben). Die betroffenen Jugendlichen haben in der Regel
 ein bestimmtes Berufsziel und sind motiviert, ein schulisches und berufliches
 Zusatzjahr zu absolvieren, das ihren Bedürfnissen und ihrem Niveau
 angepasst ist.
-
-411.2
-- 15 Eine Weisung des Departements regelt diesen Schultyp.
+3
+Eine Weisung des Departements regelt diesen Schultyp.
 4
 Der Schüler, der eine Vorlehrklasse besucht hat, erhält eine spezifische
 Bestätigung.
-3
 
-Art. 59
+411.2
+- 15 Art. 59
 Verlängerung der obligatorischen Schulzeit
 1
 Auf Anfrage der Eltern und Antrag des Klassenrats kann der Schuldirektor
@@ -916,11 +914,9 @@ Schulzeit und Urlaubstage
 Art. 61
 Dauer des Schuljahres
 Die Dauer des Schuljahres wird in den einschlägigen Bestimmungen geregelt.
-Art. 62
-Urlaubstage
-Die Urlaubstage der Schüler an der OS werden im Reglement betreffend
-Sonderurlaube und die im Rahmen der obligatorischen Schulpflicht
-anwendbaren Disziplinarmassnahmen geregelt.
+Art. 62 1 Urlaubstage
+Die Urlaubstage der Schüler an der OS werden in einer Verordnung des
+Staatsrates geregelt.
 Art. 63
 
 Urlaub für sportliche, künstlerische, kulturelle oder spirituelle
@@ -938,11 +934,12 @@ stichhaltigen Gründen einen Dispens verlangen.
 Für eine Reise, die länger als einen Tag dauert, ist das vorherige
 Einverständnis der Eltern erforderlich. Der Schuldirektor wacht darüber, dass
 diese Tätigkeiten für die Eltern nicht zu übermässigen Ausgaben führen.
+3
+Dispensierte Schüler müssen in jedem Fall die Schule besuchen, wo für sie
+schulische oder ausserschulische Tätigkeiten geplant werden müssen.
 
 411.2
-- 16 Dispensierte Schüler müssen in jedem Fall die Schule besuchen, wo für sie
-schulische oder ausserschulische Tätigkeiten geplant werden müssen.
-3
+- 16 -
 
 6. Kapitel:
 
@@ -1000,19 +997,16 @@ Der Schüler, der die 3. OS nicht bestanden hat, kann ebenfalls in eine
 berufsvorbereitende Schule übertreten, wenn er folgende Bedingungen
 kumulativ erfüllt:
 a) Gesamtdurchschnitt von 4,0 oder mehr;
+b) höchstens ein Fach im Niveau II unter der Note 4,0;
+c) keine Kombination ungenügender Noten, welche die Promotion
+ausschliessen.
 
 411.2
-- 17 b) höchstens ein Fach im Niveau II unter der Note 4,0;
-c) keine Kombination ungenügender Noten, welche
-ausschliessen.
 3
-Das Departement regelt die besonderen Fälle.
+
+- 17 Das Departement regelt die besonderen Fälle.
 
 7. Kapitel:
-
-die
-
-Promotion
 
 Übergangs- und Schlussbestimmungen
 
@@ -1032,6 +1026,11 @@ aufgehoben, namentlich:
 a) das Gesetz über die Orientierungsschule vom 13. März 1987;
 b) die Artikel 16 und 46 bis 56 des Gesetzes über das öffentliche
 Unterrichtswesen vom 4. Juli 1962.
+Art. 71bis 1
+Analoge Anwendung
+Die Artikel 3 bis 15, 17, 18, 19 Absätze 1 bis 4, 20, 21, 23 bis 26, 28 bis 34,
+37, 38, 40, 42 bis 44 und 66 bis 72 des Gesetzes über die Primarschule sind
+für die Orientierungsschule ebenfalls anwendbar.
 Art. 72
 Übergangsbestimmungen
 1
@@ -1046,16 +1045,33 @@ Inkrafttreten
 Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 2
 Der Staatsrat bestimmt das Datum des Inkrafttretens des vorliegenden
-Gesetzes.1
+Gesetzes.
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 10.
 September 2009.
 Der Präsident des Grossen Rates: Gilbert Loretan
 Der Chef des Parlamentsdienstes: Claude Bumann
 
-1
-
-Inkrafttreten gemäss Beschluss vom 11. August 2010 (Abl. Nr. 37/2010): für die 1. OS zu Beginn des Schuljahres
-2011-2012; für die 1. OS und die 2. OS zu Beginn des Schuljahres 2012-2013; für die gesamte OS zu Beginn des
-Schuljahres 2013-2014
+411.2
+- 18 -
 
 Powered by TCPDF (www.tcpdf.org)
+
+Titel und Änderungen
+
+Veröffentlichung
+
+Gesetz über die Orientierungsschule vom
+10. September 2009
+1
+Änderung vom 15. November 2013 (Gesetz
+über die Primarschule vom 15. November
+2013, art. 73)
+
+Abl. Nr. 39/2009;
+Abl. Nr. 37/2010
+Abl. Nr. 51/2013;
+Abl. Nr. 8/2015
+
+Inkrafftreten
+
+01.08.2015
