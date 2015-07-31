@@ -1,32 +1,32 @@
 ---
 jurisdiction: "ZH"
 number: "415.433.1"
-title: "Verordnung über die Promotion zur Doktorin oder zum Doktor der Medizin und zur Doktorin oder zum Doktor der Zahnmedizin an der Medizinischen Fakultät der Universität Zürich"
+title: "Verordnung über die Promotion zur Doktorin oder zum Doktor der Medizin, der Zahnmedizin und der Chiropraktischen Medizin an der Medizinischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2012-03-01"
-source: "https://zh.odat.ch/cc/415.433.1-076.html"
+version: "2015-08-01"
+source: "https://zh.odat.ch/cc/415.433.1-089.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22433"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Promotion zur Doktorin oder zum Doktor der Medizin und zur Doktorin oder zum Doktor der Zahnmedizin an der Medizinischen Fakultät der Universität Zürich (Promotionsverordnung Dr. med. / Dr. med. dent.)
+Verordnung über die Promotion zur Doktorin oder zum Doktor der Medizin, der Zahnmedizin und der Chiropraktischen Medizin an der Medizinischen Fakultät der Universität Zürich (Promotionsverordnung Dr. med. / Dr. med. dent. / Dr. med. chiro.)
 
-(vom 12. Dezember 2011)[^1][^2]
+(vom 7. April 2015)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
 # 1. Teil: Allgemeine Bestimmungen
 
-###### § 1 Anwendungsbereich
+###### § 1 Geltungsbereich
 
-Diese Promotionsverordnung regelt die Promotion zur Doktorin bzw. zum Doktor der Medizin und zur Doktorin bzw. zum Doktor der Zahnmedizin an der Medizinischen Fakultät der Universität Zürich (im Folgenden: Fakultät).
+Diese Promotionsverordnung regelt die Promotion zur Doktorin bzw. zum Doktor der Medizin, der Zahnmedizin und der Chiropraktischen Medizin an der Medizinischen Fakultät der Universität Zürich (UZH) (im Folgenden: Fakultät).
 
 ###### § 2 Struktur des medizinischen Doktorats
 
 <sup>1</sup> Das Doktorat umfasst das Verfassen der Dissertation, aus der die Befähigung zu selbstständiger wissenschaftlicher Forschung hervorgeht.
 
-<sup>2</sup> Die Dissertation kann auch aufbauend auf die Master-Arbeit des Studiengangs «Master of Science in Medical Biology» oder im Rahmen des kombinierten MD-PhD-Programms der Medizinischen Fakultät und der Mathematisch-naturwissenschaftlichen Fakultät der Universität Zürich verfasst werden. Zulassung, Verfahren und Dissertationsabschluss werden in einer separaten gemeinsamen Verordnung der Mathematisch-naturwissenschaftlichen und der Medizinischen Fakultät geregelt.
+<sup>2</sup> Die Dissertation kann thematisch aufbauend auf die Masterarbeit der medizinischen Studiengänge verfasst werden.
 
 # 2. Teil: Zweck und Titel
 
@@ -36,136 +36,156 @@ Die Promotion dient dem Nachweis der Fähigkeit der Kandidatin bzw. des Kandidat
 
 ###### § 4 Titel
 
-<sup>1</sup> Die Medizinische Fakultät verleiht die Würde einer Doktorin oder eines Doktors der Medizin (Doctor medicinae, Dr. med.) oder der Zahnmedizin (Doctor medicinae dentium, Dr. med. dent.).
+<sup>1</sup> Die Fakultät verleiht den Titel einer Doktorin oder eines Doktors der Medizin (Doctor medicinae, Dr. med.), der Zahnmedizin (Doctor medicinae dentium, Dr. med. dent.) oder der Chiropraktischen Medizin (Doctor medicinae chiropracticae, Dr. med. chiro.).
 
-<sup>2</sup> Der Titel «Doctor medicinae» (Dr. med.) wird auf Englisch mit «Medical Doctor» (MD) übersetzt; der Titel «Doctor medicinae dentium» lautet auf Englisch «Doctor of Medical Dentistry» (DMD).
+<sup>2</sup> Der Titel «Doctor medicinae» (Dr. med.) wird auf Englisch mit «Medical Doctor» (MD) übersetzt, der Titel «Doctor medicinae dentium» mit «Doctor of Medical Dentistry» (DMD) und der Titel «Doctor medicinae chiropracticae» mit «Doctor of Chiropractic Medicine» (DCM).
 
 # 3. Teil: Zulassung zur Doktoratsstufe
 
-###### § 5 Zulassung
+###### § 5 Voraussetzung
 
-<sup>1</sup> Die Zulassung zum Doktorat erfordert grundsätzlich einen universitären Masterabschluss oder einen äquivalenten universitären Abschluss in Medizin oder Zahnmedizin sowie das Eidgenössische Arztdiplom oder das Eidgenössische Zahnarztdiplom oder ein vom Bundesamt für Gesundheit durch die Medizinalberufekommission anerkanntes Arztdiplom oder Zahnarztdiplom.
+<sup>1</sup> Voraussetzung für den Beginn der medizinischen Dissertation ist die Einwilligung eines Fakultätsmitgliedes, diese Dissertation zu leiten (Dissertationsleitung).
 
-<sup>2</sup> Für die Zulassung zum MD-PhD-Programm gelten besondere Zulassungsbedingungen.
+<sup>2</sup> Titularprofessorinnen oder Titularprofessoren der Fakultät, die an den universitären Spitälern, den Partnerspitälern, den Lehrspitälern oder als im Vorlesungsverzeichnis der UZH genannte Lehrbeauftragte der Fakultät tätig sind, können bei der Dekanin bzw. dem Dekan das Promotionsrecht beantragen und sind nach Zustimmung des zuständigen Fachbereiches und nachfolgend der Fakultät berechtigt, die Dissertationsleitung alleinverantwortlich zu übernehmen.
 
-<sup>3</sup> Es besteht kein Anspruch auf Zulassung.
+###### § 6 Zulassung
 
-###### § 6 Bewerbung
+<sup>1</sup> Die Zulassung zum jeweiligen Doktorat erfordert grundsätzlich einen entsprechenden universitären Masterabschluss oder einen äquivalenten universitären Abschluss in Medizin, Zahnmedizin oder Chiropraktischer Medizin sowie das eidgenössische Arztdiplom, das eidgenössische Zahnarztdiplom, das eidgenössische Chiropraktorendiplom oder ein vom Bundesamt für Gesundheit durch die Medizinalberufekommission anerkanntes Arztdiplom, Zahnarztdiplom oder Chiropraktorendiplom.
 
-<sup>1</sup> Die Bewerbung ist schriftlich bei der Dekanin oder beim Dekan einzureichen.
-
-<sup>2</sup> Es sind beizulegen:
-
-- 1. Lebenslauf,
-- 2.
-  - a. Eidgenössisches Arztdiplom oder Eidgenössisches Zahnarztdiplom nach bestandener eidgenössischer Prüfung Humanmedizin oder Zahnmedizin, oder
-  - b. Ausweis über ein vom Bundesamt für Gesundheit durch die Medizinalberufekommission anerkanntes Arztdiplom oder Zahnarztdiplom,
-- 3. Beleg über die Immatrikulation an der Medizinischen Fakultät der UZH während der gesamten Doktoratszeit und des Semesters der Bewerbung,
-- 4. Dissertationsschrift.
+<sup>2</sup> Es besteht kein Anspruch auf Zulassung.
 
 # 4. Teil: Dissertation
 
 ###### § 7 Inhalt der Dissertation
 
-<sup>1</sup> Die Dissertation stellt eine selbstständig abgefasste wissenschaftliche Arbeit dar. Sie ist eine Abhandlung, aus der die Befähigung der oder des Doktorierenden erkennbar wird, ein wissenschaftliches Problem aus den naturwissenschaftlichen und/oder humanwissenschaftlichen Bereichen zu erfassen, selbstständig zu bearbeiten und unter Berücksichtigung der aktuellen Literatur verständlich darzustellen.
+<sup>1</sup> Die Dissertation stellt eine selbstständig abgefasste wissenschaftliche Arbeit dar. Sie ist eine Abhandlung, aus der die Befähigung der oder des Doktorierenden erkennbar wird, ein wissenschaftliches Problem aus den human- oder naturwissenschaftlichen Bereichen zu erfassen, selbstständig zu bearbeiten, neue Erkenntnisse zu gewinnen und unter Berücksichtigung der aktuellen Literatur verständlich darzustellen.
 
-<sup>2</sup> Die Dissertation kann zudem eine zur Veröffentlichung akzeptierte oder bereits veröffentlichte Publikation darstellen. Eine Übersichtsarbeit / Review muss in diesem Fall in einer Zeitschrift mit Peer-Review publiziert sein. Dabei hat die Bewerberin oder der Bewerber als Erst- oder Letztautorin bzw. -autor zu erscheinen. Gleichwertige Ko-Erstautorenschaften oder Ko-Letztautorenschaften werden nur dann akzeptiert, wenn diese in der Publikation explizit deklariert sind. Das Gutachten des zuständigen Fakultätsmitglieds muss in diesem Fall zur Eigenleistung Stellung beziehen.
+<sup>2</sup> Die Dissertation kann aus einer zur Veröffentlichung akzeptierten oder bereits veröffentlichten Originalarbeit bestehen, deren wissenschaftlicher Wert die Anerkennung als Dissertation rechtfertigt.
 
-<sup>3</sup> Die Dissertation ist in deutscher oder englischer Sprache abzufassen. Die Dekanin oder der Dekan kann die Abfassung in einer anderen Sprache bewilligen.
+<sup>3</sup> Bei Mehrautorenwerken hat die Bewerberin oder der Bewerber als Erst- oder Letztautorin bzw. -autor zu erscheinen. Gleichwertige Co-Erstautorenschaften oder Co-Letztautorenschaften werden nur dann akzeptiert, wenn diese in der Publikation explizit deklariert sind. Zudem muss die Bewerberin oder der Bewerber eine strukturierte Zusammenfassung der eigenen wissenschaftlichen Leistung vorlegen. Das Gutachten der Dissertationsleitung muss ebenfalls zur Eigenleistung Stellung beziehen.
+
+<sup>4</sup> Die Dissertation ist in deutscher oder englischer Sprache abzufassen. Die Dekanin oder der Dekan kann die Abfassung in einer anderen Sprache bewilligen.
 
 ###### § 8 Einreichen der Dissertation
 
-Die Dissertation kann nicht vor Ablauf eines Jahres nach dem Studienabschluss «Master of Medicine» oder «Master of Dental Medicine» eingereicht werden.
+<sup>1</sup> Die Dissertation kann nicht vor Ablauf eines Jahres nach dem Studienabschluss «Master of Medicine», «Master of Dental Medicine» oder «Master of Chiropractic Medicine» eingereicht werden.
 
-###### § 9 Mediendissertation
+<sup>2</sup> Die Bewerbung ist schriftlich bei der Dekanin oder beim Dekan einzureichen.
 
-<sup>1</sup> Auf Antrag der gemäss § 10 zuständigen Dissertationsleiterin oder des zuständigen Dissertationsleiters und mit Zustimmung der Fakultät kann die Dissertation auch in der Form eines audiovisuellen Selbstunterrichtsprogrammes (Ton- und Bildträger) oder eines Computerprogrammes erstellt werden. Neben zwei Exemplaren der Mediendissertation sind zwei Exemplare einer begleitenden wissenschaftlichen Dokumentation einzureichen.
+<sup>3</sup> Es sind beizulegen:
 
-<sup>2</sup> Nach Annahme der Mediendissertation hat die Bewerberin oder der Bewerber ein zusätzliches Exemplar der Arbeit und die Zusammenfassung in der ihr oder ihm auferlegten Zahl von Pflichtexemplaren an die Zentralbibliothek abzuliefern.
+- 1. Lebenslauf,
+- 2.
+  - a. eidgenössisches Arztdiplom, eidgenössisches Zahnarztdiplom oder eidgenössisches Chiropraktorendiplom nach bestandener eidgenössischer Prüfung Humanmedizin, Zahnmedizin oder Chiropraktischer Medizin oder
+  - b. Ausweis über ein vom Bundesamt für Gesundheit durch die Medizinalberufekommission anerkanntes Arztdiplom, Zahnarztdiplom oder Chiropraktorendiplom,
+- 3. Beleg über die Immatrikulation an der Fakultät während der gesamten Doktoratszeit und des Semesters der Bewerbung,
+- 4. Dissertationsvereinbarung,
+- 5. Dissertationsschrift,
+- 6. Fachgutachten, erstellt durch Dissertationsleitung (§ 14).
 
-<sup>3</sup> Die Bewerberin oder der Bewerber hat der Universität Zürich das Recht einzuräumen, die Mediendissertation umfassend zu nutzen. Im Falle von Verwertungserlösen ist die Bewerberin oder der Bewerber angemessen zu beteiligen.
+###### § 9 Betrugshandlungen
+
+<sup>1</sup> Bei Betrugshandlungen, insbesondere bei Plagiaten, erklärt die Fakultätsversammlung die Dissertation als abgelehnt.
+
+<sup>2</sup> Wurde bereits ein Doktortitel verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällige bereits ausgestellte Urkunden werden eingezogen.
+
+<sup>3</sup> Die Fakultätsversammlung beschliesst, ob ein Disziplinarverfahren beantragt werden soll.
 
 # 5. Teil: Betreuung der Doktorierenden
 
-###### § 10 Betreuung
+###### § 10 Dissertationsleitung
 
-<sup>1</sup> Die Doktorierenden werden von einer Dissertationsleiterin oder einem Dissertationsleiter betreut. Sie oder er gewährleistet die regelmässige Rückmeldung zu Qualität und Fortschritt der Forschungsarbeit und verfasst ein Fachgutachten.
+<sup>1</sup> Die Dissertationsleitung wird ausgeübt durch ein Fakultätsmitglied oder eine Titularprofessorin oder einen Titularprofessor mit Promotionsrecht, das bzw. die oder der sich gemäss § 5 zur Leitung der Dissertation bereit erklärt hat.
 
-<sup>2</sup> Die Dissertationsleiterin oder der Dissertationsleiter ist mindestens promoviert und verfügt über selbstständige Forschungserfahrung.
+<sup>2</sup> Auf Antrag der Dissertationsleitung an die Dekanin oder den Dekan kann diese oder dieser ein Mitglied einer anderen Fakultät als alleinverantwortliche Dissertationsleitung einsetzen.
 
-<sup>3</sup> Auf Antrag an die Fakultät und mit Zustimmung des zuständigen Fachkreises sind Titularprofessorinnen oder Titularprofessoren neben den Fakultätsmitgliedern zur alleinigen Leitung der Dissertation berechtigt.
+###### § 11 Betreuung der Dissertation
 
-<sup>4</sup> Als Dissertationsleiterin bzw. als Dissertationsleiter kann von der Dekanin bzw. vom Dekan auch ein Mitglied einer anderen Fakultät eingesetzt werden.
+<sup>1</sup> Die Dissertation kann betreut werden von einer Person oder ausnahmsweise mehreren Personen, die mindestens promoviert sind und über selbstständige Forschungserfahrung verfügen. Sie gewährleisten die regelmässige Rückmeldung zu Qualität und Fortschritt der Forschungsarbeit.
 
-<sup>5</sup> Ist die Dissertationsleiterin oder der Dissertationsleiter kein Fakultätsmitglied oder gemäss Abs. 3 berechtigte Titularprofessorin oder berechtigter Titularprofessor der Medizinischen Fakultät, erarbeitet diese oder dieser gemeinsam mit dem für das Fachgebiet der Dissertation zuständigen Fakultätsmitglied ein Fachgutachten.
+<sup>2</sup> Die Dissertationsleitung bestimmt die Betreuerin oder den Betreuer der Dissertation oder übernimmt die Betreuung der Dissertation selbst.
 
-# 6. Teil: Doktoratsabschluss
+###### § 12 Dissertationsvereinbarung
 
-###### § 11 Annahme der Dissertation
+Zwischen der oder dem Doktorierenden, der Dissertationsleitung und gegebenenfalls der Betreuerin oder dem Betreuer wird vor Beginn der Dissertation eine Dissertationsvereinbarung geschlossen, in der das Promotionsthema, die voraussichtliche Dauer der Promotion sowie insbesondere ein zeitlich strukturierter Arbeitsplan festgelegt werden.
 
-<sup>1</sup> Die Dissertation wird nach Vorankündigung anlässlich der Fakultätsversammlung mit sämtlichen Unterlagen während zweier Wochen im Dekanat zur Einsicht aufgelegt. Die Dissertation ist zugelassen, wenn in dieser Zeit kein Einspruch erhoben wird. Wird von einem Fakultätsmitglied gegen die Zulassung einer Kandidatin oder eines Kandidaten bei der Dekanin oder beim Dekan Einspruch erhoben, wird durch die Dekanin oder den Dekan eine Kommission ad hoc mit einer näheren Untersuchung und Berichterstattung beauftragt. Sobald der Bericht vorliegt, beschliesst die Fakultät mit einfachem Mehr über die Zulassung.
+# 6. Teil: Begutachtung der Dissertation
 
-<sup>2</sup> Wenn eine Bewerberin oder ein Bewerber zur Promotion zugelassen worden ist und ein positives Fachgutachten der Dissertationsleiterin bzw. des Dissertationsleiters vorliegt, so gilt die Dissertation als angenommen.
+###### § 13 Dissertationskommission
 
-###### § 12 Ablehnung der Dissertation
+Die Fakultät setzt eine ständige Dissertationskommission ein. Diese besteht aus zwei den Vorsitz führenden Fakultätsmitgliedern sowie mindestens einer oder einem Fachbereichsdelegierten.
 
-Die Wiedervorlage einer abgelehnten Dissertation ist einmalig nach erfolgter Überarbeitung möglich und wird gleichbehandelt wie eine Neuvorlage.
+###### § 14 Fachgutachten
 
-###### § 13 Fachgutachten
+Nach Fertigstellung der Dissertation erstellt die Dissertationsleitung das Fachgutachten.
 
-Die Dissertationsleiterin bzw. der Dissertationsleiter und die Doktorierende bzw. der Doktorierende können auf schriftlichen Antrag bei der Dekanin bzw. dem Dekan ein weiteres Fachgutachten bestellen.
+###### § 15 Zweitgutachten
 
-###### § 14 Pflichtexemplare
+<sup>1</sup> Die Dissertation und das Fachgutachten werden bei der Dissertationskommission eingereicht. Die Dissertationskommission prüft die Dissertation und legt, gegebenenfalls auf Vorschlag der Dissertationsleitung, die Zweitgutachterin oder den Zweitgutachter fest.
 
-<sup>1</sup> Die Promotion wird rechtsgültig, wenn innerhalb von zwei Jahren nach Promotionsbeschluss der Zentralbibliothek die Pflichtexemplare der genehmigten Dissertation abgeliefert werden. Dies erfolgt durch die Abgabe einer CD-ROM mit den notwendigen Dateien und von vier Ausdrucken als Pflichtexemplare. Nach Ablieferung der Pflichtexemplare wird der Bewerberin oder dem Bewerber eine von der Universität ausgefertigte Urkunde ausgehändigt. Ein Duplikat der Urkunde wird im Universitätsarchiv aufbewahrt.
+<sup>2</sup> Die Zweitgutachterin oder der Zweitgutachter ist Mitglied der Fakultät, einer anderen Fakultät der UZH oder einer Fakultät einer anderen Universität und stammt nicht aus der gleichen Klinik bzw. dem gleichen Institut wie die Dissertationsleitung.
 
-<sup>2</sup> Der Titel «Doctor medicinae» (Dr. med.) oder «Doctor medicinae dentium» (Dr. med. dent.) darf erst nach Ablieferung der Pflichtexemplare geführt werden.
+<sup>3</sup> Bei der Publikation der Dissertation in einem Journal mit Peer Review kann diese Begutachtung, die der Dissertationskommission in Kopie vorliegen muss, nach Zustimmung der Dissertationskommission als Zweitgutachten anerkannt werden.
 
-# 7. Teil: Abschlussdokumentation
+# 7. Teil: Doktoratsabschluss
 
-###### § 15 Promotionsurkunde
+###### § 16 Beurteilung durch die Dissertationskommission
+
+<sup>1</sup> Nach Vorliegen des Fachgutachtens der Dissertationsleitung und Eingang des Zweitgutachtens erfolgt die Beurteilung der Dissertation durch die Dissertationskommission.
+
+<sup>2</sup> Wird die Dissertation durch die Dissertationskommission als genügend bewertet, so empfiehlt sie die Dissertation zuhanden der Fakultätsversammlung zur Annahme.
+
+<sup>3</sup> Wird die Dissertation durch die Dissertationskommission als ungenügend bewertet, wird die Dissertationsleitung informiert und eine Überarbeitung veranlasst.
+
+<sup>4</sup> Wird die überarbeitete Dissertation ein zweites Mal von der Dissertationskommission als ungenügend bewertet, empfiehlt die Dissertationskommission der Fakultät, die Dissertation abzulehnen.
+
+###### § 17 Promotionsbeschluss
+
+<sup>1</sup> Die von der Dissertationskommission als genügend bewertete Dissertation oder die von der Dissertationskommission zur Ablehnung empfohlene Dissertation wird nach Vorankündigung in der Fakultätsversammlung mit sämtlichen Gutachten während zweier Wochen im Dekanat zur Einsicht aufgelegt.
+
+<sup>2</sup> Die Fakultätsversammlung entscheidet abschliessend mit einfachem Mehr über die Annahme oder Ablehnung einer Dissertation.
+
+<sup>3</sup> Wird von einem Fakultätsmitglied bei der Dekanin oder beim Dekan Einspruch erhoben, beauftragt diese oder dieser die Dissertationskommission mit der näheren Untersuchung des Einspruchs und der Berichterstattung. Der Bericht wird der Fakultätsversammlung vorgelegt. Die Fakultätsversammlung entscheidet abschliessend mit einfachem Mehr über Annahme oder Ablehnung der Dissertation.
+
+<sup>4</sup> Wird die Promotion nicht erteilt, kann maximal zweimal eine neue Dissertation zu einem neuen Thema an der Fakultät verfasst werden.
+
+###### § 18 Publikation
+
+<sup>1</sup> Die Promotion wird rechtsgültig, wenn innerhalb von zwei Jahren nach Promotionsbeschluss der Zentralbibliothek die Pflichtexemplare der genehmigten Dissertation abgeliefert werden. Dies erfolgt durch die Abgabe eines geeigneten Datenträgers mit den notwendigen Dateien und von vier Ausdrucken als Pflichtexemplare. Nach Ablieferung der Pflichtexemplare wird der Bewerberin oder dem Bewerber eine von der UZH ausgefertigte Urkunde ausgehändigt. Ein Duplikat der Urkunde wird im Universitätsarchiv aufbewahrt.
+
+<sup>2</sup> Der Titel «Doctor medicinae» (Dr. med.), «Doctor medicinae dentium» (Dr. med. dent.) oder «Doctor medicinae chiropracticae» (Dr. med. chiro.) darf erst nach Ablieferung der Pflichtexemplare geführt werden.
+
+###### § 19 Promotionsurkunde
 
 <sup>1</sup> Die Promotionsurkunde enthält den Titel der Dissertation.
 
 <sup>2</sup> Die Promotionsurkunde wird in deutscher Sprache mit einer englischen Übersetzung ausgestellt.
 
-<sup>3</sup> Die Promotionsurkunde trägt die Unterschriften der Rektorin bzw. des Rektors und der Dekanin bzw. des Dekans sowie die Siegel der Universität und der Fakultät.
+<sup>3</sup> Die Promotionsurkunde trägt die Unterschriften der Rektorin bzw. des Rektors und der Dekanin bzw. des Dekans sowie die Siegel der UZH und der Fakultät.
 
 # 8. Teil: Rechtsschutz
 
-###### § 16 Einsprache und Rekurs
+###### § 20 Einsprache und Rekurs
 
-<sup>1</sup> Der Beschluss der Fakultätsversammlung betreffend Abnahme oder Ablehnung der Dissertation und betreffend den Entzug des Titels unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+<sup>1</sup> Sämtliche Verfügungen, die gestützt auf diese Verordnung ergehen, unterliegen der Einsprache an die Dekanin bzw. den Dekan. Die schriftliche Einsprache ist innert 30 Tagen ab Erhalt der Verfügung dem Dekanat einzureichen.
 
-<sup>2</sup> Sämtliche übrigen Verfügungen, die gestützt auf diese Promotionsverordnung ergehen, unterliegen der Einsprache an die Dekanin oder den Dekan. Die Einsprache ist innert 30 Tagen seit Empfang der Verfügung beim Dekanat einzureichen.
-
-<sup>3</sup> Der Einspracheentscheid unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
-
-###### § 17 Akteneinsicht
-
-Den Promovierten steht nach Abschluss des Promotionsverfahrens das Akteneinsichtsrecht zu.
+<sup>2</sup> Der Einspracheentscheid unterliegt dem Rekurs. Für den Rekurs zuständig ist die Rekurskommission der Zürcher Hochschulen.
 
 # 9. Teil: Ehrenpromotion
 
-###### § 18 Ehrenpromotion
+###### § 21 Ehrenpromotion
 
-<sup>1</sup> Die Fakultät kann als Anerkennung für hervorragende Verdienste um ideelle oder praktische Ziele der Medizin oder der Zahnmedizin die Würde einer Doktorin oder eines Doktors der Medizin oder einer Doktorin oder eines Doktors der Zahnmedizin ehrenhalber (Doctor medicinae honoris causa, Dr. med. h. c.; Doctor medicinae dentium honoris causa, Dr. med. dent. h. c.) verleihen.
+<sup>1</sup> Die Fakultät kann als Anerkennung für hervorragende Verdienste um ideelle oder praktische Ziele der Medizin, der Zahnmedizin oder der Chiropraktik die Würde einer Doktorin oder eines Doktors der Medizin, einer Doktorin oder eines Doktors der Zahnmedizin oder einer Doktorin oder eines Doktors der Chiropraktischen Medizin ehrenhalber (Doctor medicinae honoris causa, Dr. med. h.c.; Doctor medicinae dentium honoris causa, Dr. med. dent. h. c. oder Doctor medicinae chiropracticae honoris causa, Dr. med. chiro. h.c.) verleihen.
 
 <sup>2</sup> Eine Ehrenpromotion muss von einem Fakultätsmitglied schriftlich bei der Dekanin oder beim Dekan begründet und beantragt werden. Diese oder dieser unterrichtet die Fakultät darüber schriftlich unter möglichster Wahrung der Diskretion.
 
-<sup>3</sup> Die Abstimmung über eine Ehrenpromotion erfolgt in der Fakultätsversammlung. Es wird schriftlich abgestimmt. Der Antrag ist angenommen, wenn die Mehrheit der anwesenden Stimmberechtigten zustimmt.
+<sup>3</sup> Die geheime Abstimmung über eine Ehrenpromotion erfolgt in der Fakultätsversammlung. Der Antrag ist angenommen, wenn die Mehrheit der anwesenden Stimmberechtigten zustimmt.
 
-# 10. Teil: Schluss- und Übergangsbestimmungen
+# 10. Teil: Übergangsbestimmungen
 
-###### § 19 Aufhebung bisherigen Rechts
+###### § 22 Übergangsbestimmungen
 
-Diese Promotionsverordnung ersetzt die bisherige Promotionsordnung zur Doktorin oder zum Doktor der Medizin an der Medizinischen Fakultät der Universität Zürich vom 30. Oktober 2000 sowie die bisherige Promotionsordnung zur Doktorin oder zum Doktor der Zahnmedizin an der Medizinischen Fakultät der Universität Zürich vom 30. Oktober 2000.
+Diese Promotionsverordnung gilt für alle Doktorierenden, die bereits ein Doktorat in Medizin, Zahnmedizin oder Chiropraktischer Medizin absolvieren oder neu aufnehmen. Die Bestimmungen zur Dissertationsvereinbarung (§ 8 Abs. 3 Ziff. 4 und § 12) gelten für Doktorierende, die das Doktorat in Medizin, Zahnmedizin oder Chiropraktischer Medizin ab Herbstsemester 2015 beginnen.
 
-###### § 20 Übergangsbestimmungen
-
-<sup>1</sup> Es besteht für den Übergang von der bisherigen Promotionsordnung zur neuen Promotionsverordnung eine Übergangsfrist von 3 Jahren. Nach Studienabschluss der letztmalig nach bisheriger Studienordnung studierenden Kohorte kann der Titel «Dr. med.» nach bisheriger Promotionsordnung noch 3 Jahre lang erworben werden (bis zum 31. Juli 2015), der Titel «Dr. med. dent.» noch 2 Jahre (bis zum 31. Juli 2014).
-
-<sup>2</sup> Studierende, die das Studium im Bachelor-Studiengang begonnen haben, müssen den Titel Dr. med. / Dr. med. dent. in der Doktoratsstufe gemäss der vorliegenden Verordnung erwerben.
-
-[^1]: OS 67, 67; Begründung siehe ABl 2011, 3905.
-[^2]: Inkrafttreten: 1. März 2012.
+[^1]: OS 70, 189; Begründung siehe ABl 2015-04-24.
+[^2]: Inkrafttreten: 1. August 2015.
