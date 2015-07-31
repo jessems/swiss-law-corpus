@@ -3,14 +3,17 @@ jurisdiction: "SZ"
 number: "623.110"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84917/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/84921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf"
 ---
 
 623.110
-Mittelschulgesetz 1
+Mittelschulgesetz
+
+1
+
 (Vom 20. Mai 2009)
 
 Der Kantonsrat des Kantons Schwyz,
@@ -18,6 +21,7 @@ gestützt auf § 2 des Gesetzes über die Mittelschulen im Kanton Schwyz vom
 23. März 1972, 2 nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
+
 I. Allgemeine Bestimmungen
 §13
 
@@ -36,6 +40,7 @@ sind.
 
 Grundsatz
 
+1
 Die Mittelschulen vermitteln den Schülerinnen und Schülern eine umfassende
 Allgemein- und Persönlichkeitsbildung als Vorbereitung auf das Studium an
 einer Hochschule oder einer anderen Bildungsinstitution auf der Tertiärstufe
@@ -45,7 +50,6 @@ Sie fördern die Fähigkeit des vernetzten Denkens, die Willenskraft zur Leistun
 sowie die physischen Fähigkeiten ihrer Schülerinnen und Schüler.
 3
 Sie orientieren sich an christlichen, humanistischen und demokratischen Wertvorstellungen.
-1
 
 §3
 
@@ -63,7 +67,7 @@ Qualitätssicherung und -entwicklung
 Die Qualität der Mittelschulen ist zu sichern, zu entwickeln und regelmässig zu
 überprüfen. Der Regierungsrat legt die Rahmenbedingungen fest.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
@@ -135,6 +139,7 @@ Organisationseinheit
 
 Eine kantonale Mittelschule ist eine geleitete, pädagogische und betriebliche
 Organisationseinheit. Sie umfasst die Schulleitung, die Lehrpersonen, die Schülerinnen und Schüler sowie das Betriebspersonal.
+
 III. Schulbetrieb
 § 11
 
@@ -180,7 +185,7 @@ Bewilligung des Erziehungsrates.
 Schulversuche an kantonalen Mittelschulen, die Strukturänderungen beinhalten oder Mehrkosten verursachen, bedürfen der Bewilligung des Regierungsrates; der Erziehungsrat stellt ihm hiezu Antrag.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
@@ -235,11 +240,11 @@ Sie können sich in einer Schülerorganisation zusammenschliessen.
 
 Pflichten
 
-1
 Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern sowie an den übrigen obligatorischen Schulveranstaltungen teilzunehmen.
 2
 Sie haben die Anordnung von Lehrpersonen und Schulbehörden zu befolgen
 und die Schul- und Hausordnung einzuhalten.
+1
 
 4
 
@@ -248,6 +253,7 @@ und die Schul- und Hausordnung einzuhalten.
 
 Disziplinarmassnahmen
 
+1
 Gegen Schülerinnen und Schüler, deren Verhalten zu Beanstandungen Anlass
 gibt, können sowohl die Lehrpersonen als auch die Schulleitung pädagogisch
 sinnvolle Massnahmen ergreifen.
@@ -263,7 +269,6 @@ e) Wegweisung aus der Schule.
 Lehrpersonen können Disziplinarmassnahmen gemäss Abs. 2 Bst. a-b, die
 Schulleitung kann Disziplinarmassnahmen gemäss Abs. 2 Bst. a-e verfügen. Sie
 informiert die Eltern über Disziplinarmassnahmen gemäss Abs. 2 Bst. c-e.
-1
 
 V. Erziehungsberechtigte
 § 20
@@ -276,7 +281,6 @@ Schweizerischen Zivilgesetzbuches 7 berechtigt sind, die Schülerinnen und Schü
 
 Information und Zusammenarbeit
 
-1
 Die Schulen informieren die Erziehungsberechtigten über wichtige Schulangelegenheiten sowie insbesondere über Leistung und Verhalten der Jugendlichen.
 2
 Die Erziehungsberechtigten sind für den regelmässigen Besuch des Unterrichts
@@ -285,6 +289,7 @@ und der Schulveranstaltungen der ihnen anvertrauten minderjährigen Jugendlichen
 Sie arbeiten bei der Ausbildung und Erziehung der Jugendlichen ihrer Verantwortlichkeit gemäss mit den Lehrpersonen und der Schulleitung zusammen.
 Nach Absprache mit der Schulleitung haben sie das Recht, den Unterricht und
 die Schulveranstaltungen ihrer Kinder zu besuchen. Die Leitbilder oder Schulordnungen der einzelnen Schulen können weitere Mitwirkungsrechte vorsehen.
+1
 
 VI. Lehrpersonen
 § 22
@@ -293,7 +298,8 @@ Auftrag
 
 Lehrpersonen erfüllen ihren beruflichen Auftrag, indem sie Aufgaben in den
 Bereichen Unterricht und Erziehung, Gestaltung und qualitative Weiterentwicklung der Schule sowie regelmässige Weiterbildung wahrnehmen.
-SRSZ 1.1.2015
+
+SRSZ 1.2.2016
 
 5
 
@@ -311,6 +317,7 @@ Anstellung
 
 Das Anstellungsverhältnis der Lehrpersonen an den kantonalen Mittelschulen
 wird im Personalgesetz 8 und den entsprechenden Ausführungserlassen geregelt.
+
 VII. Organe
 § 25
 
@@ -355,14 +362,13 @@ Amt
 
 Das zuständige Amt vollzieht die Mittelschulgesetzgebung und überwacht die
 Einhaltung der gesetzlichen Bestimmungen.
+2
+Es trifft alle notwendigen Massnahmen und Verfügungen, die nicht ausdrücklich einem anderen Organ zugewiesen sind.
 1
 
 6
 
 623.110
-2
-Es trifft alle notwendigen Massnahmen und Verfügungen, die nicht ausdrücklich einem anderen Organ zugewiesen sind.
-3
 Zu seinen Aufgaben gehören insbesondere:
 a) Führung der Rektorinnen und Rektoren der kantonalen Mittelschulen durch
 den Amtsvorsteher oder die Amtsvorsteherin;
@@ -370,6 +376,8 @@ b) Aufsicht über die Aufnahme- und Abschlussprüfungen;
 c) Leitung des Prüfungsverfahrens;
 d) Schulzuweisungen (§ 16);
 e) Vertretung des Kantons in Fachgremien.
+
+3
 
 § 29
 
@@ -423,7 +431,7 @@ zusätzliche Schulgelder erhoben werden.
 Der Regierungsrat legt die Schulgelder in der Vollzugsverordnung fest.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 7
 
@@ -444,12 +452,12 @@ Kantonsbeiträge
 
 Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein
 Angebot der Mittelschulbildung erbringen.
+
 IX. Private Mittelschulen
 § 35
 
 Anerkennung
 
-1
 Der Regierungsrat entscheidet über die kantonale Anerkennung der angebotenen Schultypen sowie der Abschlusszeugnisse, die an privaten Mittelschulen
 erworben werden.
 2
@@ -462,6 +470,7 @@ kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden,
 sofern die Voraussetzungen nicht mehr erfüllt sind.
 4
 Anerkannte private Mittelschulen unterstehen der Aufsicht des Kantons.
+1
 
 § 36
 
@@ -492,7 +501,7 @@ die Konferenz der Rektorinnen und Rektoren.
 8
 
 623.110
-§ 38
+§ 38 12
 
 Beiträge
 
@@ -500,10 +509,10 @@ Der Kanton richtet den anerkannten privaten Mittelschulen für Schwyzer Schüler
 2
 Die Kantonsbeiträge bestehen aus einem Sockelbetrag sowie einem Investitionszuschlag.
 3
-Der Sockelbetrag umfasst einen Anteil von 80% der durchschnittlichen Nettobetriebskosten pro Schülerin oder Schüler an den kantonalen Mittelschulen.
+Der Sockelbetrag umfasst einen Anteil von 75% der durchschnittlichen Nettobetriebskosten pro Schülerin oder Schüler an den kantonalen Mittelschulen.
 Massgebend sind die Nettokosten gemäss Staatsrechnung des Vorjahres, abzüglich der Abschreibungen und der Kapitalzinsen.
 4
-Der Investitionszuschlag beträgt 20% des Sockelbetrags gemäss Abs. 3.
+Der Investitionszuschlag beträgt 15% des Sockelbetrags gemäss Abs. 3.
 5
 Der Regierungsrat legt, gestützt auf die entsprechenden Zahlen der Staatsrechnung des Vorjahres, den Beitrag für das folgende Schuljahr bis spätestens Ende
 Juni fest.
@@ -515,7 +524,7 @@ X. Verfahrens-, Übergangs- und Schlussbestimmungen
 Verfahren und Rechtsschutz
 
 Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide
-des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes 12 bezeichneten Instanzen.
+des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes 13 bezeichneten Instanzen.
 2
 Entscheide der anerkannten privaten Mittelschulen unterliegen der Beschwerde
 an den Regierungsrat, soweit öffentliches Recht angewendet wird.
@@ -523,7 +532,7 @@ an den Regierungsrat, soweit öffentliches Recht angewendet wird.
 Verfahren und Rechtsmittel richten sich im Weiteren nach dem Verwaltungsrechtspflegegesetz.
 1
 
-§ 40 13
+§ 40 14
 
 Übergangsbestimmungen
 a) Amtsdauer
@@ -534,7 +543,7 @@ endet mit Inkrafttreten dieses Erlasses.
 
 b) Handelsmittelschule
 
-Gestützt auf das Berufsbildungsgesetz 14 und die Verordnung über die Berufsbildung 15 gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr
+Gestützt auf das Berufsbildungsgesetz 15 und die Verordnung über die Berufsbildung 16 gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr
 als Mittelschul-, sondern als Berufsbildungsangebot.
 2
 Schülerinnen und Schüler, welche die Handelsmittelschule nach der bisherigen Regelung als Mittelschulangebot besuchen und bis zum Schuljahr 2012/13
@@ -542,25 +551,25 @@ noch nicht abgeschlossen haben, können das Schulangebot an der bisherigen
 Mittelschule beenden. Es gelten die bisherigen Bestimmungen.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 9
 
 623.110
-§ 42 16
+§ 42 17
 
 Aufhebung und Änderung des bisherigen Rechts
 
 Mit dem Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
-a) Verordnung über die Mittelschulen vom 9. Mai 1973; 17
+a) Verordnung über die Mittelschulen vom 9. Mai 1973; 18
 b) Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum
-Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967; 18
-c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976; 19
+Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967; 19
+c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976; 20
 d) Verordnung über die Ausbildung von Lehrkräften für die Primarschule auf
-dem zweiten Bildungsweg. 20
+dem zweiten Bildungsweg. 21
 2
 Die Verordnung über die Organisation des Regierungsrates und der kantonalen
-Verwaltung 21 wird wie folgt geändert:
+Verwaltung 22 wird wie folgt geändert:
 1
 
 § 24 Abs. 2
@@ -568,7 +577,7 @@ Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten
 oder an private Organisationen übertragen werden. Unselbständige Anstalten
 werden einem Departement oder einem Amt unterstellt, selbständige Anstalten
 zugeordnet.
-§ 43 22
+§ 43 23
 
 Referendum, Publikation, Inkrafttreten
 
@@ -577,14 +586,15 @@ Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfa
 Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 3
 Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt
-des Inkrafttretens. 23
+des Inkrafttretens. 24
 1
 
 1
 
 Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS
 22-66 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung,
-GS 23-80ao) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 2397).
+GS 23-80ao), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97)
+und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10e).
 2
 SRSZ 623.100.
 3
@@ -606,36 +616,39 @@ SRSZ 623.100.
 11
 Abs. 2 in der Fassung vom 25. September 2013.
 12
-SRSZ 234.110.
+Abs. 3 und 4 in der Fassung vom 21. Mai 2014.
 13
-Fassung vom 25. September 2013.
+SRSZ 234.110.
 14
-SR 412.10.
+Fassung vom 25. September 2013.
 15
-SR 412.101.
-16
-Abs. 1 Einleitungssatz in der Fassung vom 25. September 2013.
+SR 412.10.
+
 10
 
 623.110
-17
+16
 
+SR 412.101.
+Abs. 1 Einleitungssatz in der Fassung vom 25. September 2013.
+18
 GS 16-275.
-SRSZ 625.110; GS 15-467.
 19
-SRSZ 625.111; GS 15-469.
+SRSZ 625.110; GS 15-467.
 20
-SRSZ 625.210; GS 18-233.
+SRSZ 625.111; GS 15-469.
 21
-SRSZ 143.110; GS 17-620.
+SRSZ 625.210; GS 18-233.
 22
+SRSZ 143.110; GS 17-620.
+23
 Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17.
 Dezember 2013.
-23
-Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17.
-Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
-18
+24
+Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. August 2015 (Abl
+2014 2178) in Kraft getreten.
+17
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 11
