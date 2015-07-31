@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/31/2"
 title: "Verordnung über den Vollzug der Gesetzgebung zur Volksschule"
 lang: "de"
-version: "2014-09-01"
-source: "https://www.lexfind.ch/tolv/36300/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/36301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7246"
 format: "pdf"
 ---
@@ -13,13 +13,12 @@ IV B/31/2
 Verordnung über den Vollzug der Gesetzgebung zur
 Volksschule *
 (Volksschulvollzugsverordnung)
-Vom 9. Februar 2010 (Stand 1. September 2014)
+Vom 9. Februar 2010 (Stand 1. August 2015)
 
 Der Regierungsrat,
 gestützt auf die Artikel 49 Absatz 2, 50 Absatz 2, 51 Absatz 2, 54 Absatz 4,
-79, 82 Absatz 3, 93 Absatz 2 und 94 Absatz 3 des Gesetzes vom 6. Mai 2001
-über Schule und Bildung (Bildungsgesetz, BiG) 1) sowie auf Artikel 3 der
-Volksschulverordnung vom 23. Dezember 20092),
+79, 82 Absatz 3, 93 Absatz 2 und 94 Absatz 3 des Gesetzes über Schule und
+Bildung (Bildungsgesetz)1), Artikel 2 Absatz 2 Buchstabe a der eidgenössischen Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) sowie auf Artikel 3 der Volksschulverordnung2), *
 verordnet:
 
 1. Allgemeines
@@ -185,7 +184,7 @@ Art. 12
 Der besondere Förderbedarf und die Zweckmässigkeit der angeordneten
 Massnahmen sind im Rahmen von Standortgesprächen periodisch zu überprüfen und der Schulleitung entsprechend Antrag zu stellen.
 
-3. Tagesstrukturen
+3. Tagesstrukturen und Betreuung vorschulpflichtiger Kinder *
 Art. 13
 
 Trägerschaft
@@ -194,30 +193,66 @@ Trägerschaft
 
 Die Gemeinden können Angebote für Tagesstrukturen selber führen oder
 Dritte damit beauftragen.
+Art. 14 *
 
+……
 3
 
 IV B/31/2
-Art. 14
-
-Organisation
-
+Art. 14a * Betriebsbewilligung, Zuständigkeit
 1
 
-Die Angebote sind zeitlich und örtlich auf den Schulbetrieb abzustimmen.
-An jedem Standort ist eine hauptverantwortliche Person tätig, welche über
-eine spezifische Ausbildung verfügt oder eine langjährige, erfolgreiche Berufspraxis ausweist.
+Die Ausrichtung von Beiträgen nach Artikel 22 der Volksschulverordnung
+an Einrichtungen, die tagsüber vorschul- und schulpflichtige Kinder betreuen, setzt die Erteilung einer Betriebsbewilligung voraus.
+2
+Die Voraussetzungen für die Erteilung einer Betriebsbewilligung richten
+sich nach den Bestimmungen der eidgenössischen Pflegekinderverordnung.
+3
+Gesuche sind bei der Fachstelle Familie einzureichen.
+4
+Das Departement Bildung und Kultur entscheidet auf Antrag der Fachstelle.
+Art. 14b * Aufsicht
+1
+
+Die Fachstelle übt die Aufsicht über die Einrichtungen aus.
+Stellt sie Mängel fest, beantragt sie beim Departement die notwendigen
+Massnahmen.
 2
 
+Art. 14c * Bekanntmachung
+1
+
+Die Fachstelle führt ein kantonales Verzeichnis über die Angebote im Familienbereich.
+2
+Das Verzeichnis enthält sämtliche Betriebsbewilligungen und ist öffentlich
+zugänglich.
+Art. 14d * Sozialtarif
+1
+
+Bemessungsbasis für die Abstufung des Sozialtarifes gemäss Artikel 22
+Absatz 3 der Volksschulverordnung bildet das anrechenbare Einkommen,
+welches der Summe des steuerbaren Einkommens zuzüglich zehn Prozent des steuerbaren Vermögens der Erziehungsberechtigten entspricht.
+2
+Bis zu einem anrechenbaren jährlichen Einkommen von 30'000 Franken
+wird eine volle Pauschale ausgerichtet.
+3
+Bei einem anrechenbaren jährlichen Einkommen von mehr als 30'000 Franken wird die Pauschale pro 10'000 Franken um jeweils zehn Prozent
+gekürzt.
+4
+Übertrifft das Einkommen 90'000 Franken, wird keine Pauschale mehr ausgerichtet.
 Art. 15
+1
 
 Benutzungsordnung
 
-1
+Die Gemeinden erlassen für ihre Tagesstrukturen gemäss Artikel 54 Absatz
+2 des Bildungsgesetzes eine Benutzungsordnung. *
+2
+Die Benutzungsordnung regelt insbesondere den Umfang, die Betriebszeiten sowie den Benutzungstarif des Angebots. *
 
-Die Gemeinden erlassen eine Benutzungsordnung, welche namentlich über
-den Umfang und die Betriebszeiten aller Angebote, den Benutzungstarif sowie die Leistungen der Gemeinde Auskunft erteilt und die Verantwortlichkeiten und die Aufsicht regelt.
+4
 
+IV B/31/2
 4. Absenzen, Dispensation und Urlaub der Lernenden
 Art. 16
 
@@ -251,20 +286,17 @@ Gesuche um Dispensation vom Unterricht und um Urlaub sind zu bewilligen, wenn da
 2
 Achtenswerte Gründe liegen namentlich vor bei wichtigen Familienereignissen, hohen religiösen Feiertagen, Berufswahlpraktika sowie bei kulturellen und sportlichen Tätigkeiten.
 Art. 19
-1
 
 Absenzen
+
+1
 
 Ungerechtfertigte Absenzen können von der zuständigen Instanz disziplinarisch geahndet werden.
 2
 Die Gemeinden erlassen für ihre Schulen ein Absenzenreglement, regeln
 insbesondere das Bewilligungsverfahren und die Zuständigkeiten und können für Zuwiderhandlungen eine Bestrafung der Erziehungsberechtigten mit
 Busse vorsehen.
-4
-
-IV B/31/2
 3
-
 Für das Absenzenwesen an kantonalen Schulen richtet sich das Weitere
 nach deren eigenen Vorschriften.
 
@@ -275,9 +307,14 @@ Ausbildung
 
 1
 
-Mitglieder der Schulleitungen der Volksschulen sollen über eine spezifische, anerkannte Ausbildung oder über eine ausreichende Berufs- und Führungserfahrung verfügen.
+Mitglieder der Schulleitungen der Volksschulen sollen über eine spezifische, anerkannte Ausbildung oder über eine ausreichende Berufs- und
+Führungserfahrung verfügen.
 2
 Eine Mehrheit der Mitglieder verfügt über eine Lehrbefähigung.
+
+5
+
+IV B/31/2
 Art. 21
 
 Organisation
@@ -323,12 +360,7 @@ f.
 Vorschriften vom 9. Juni 1981 für den Verkehrsunterricht in der Schule;
 g.
 Richtlinien vom 31. Juli 2002 über das Erheben von Beiträgen der Erziehungsberechtigten während der obligatorischen Schulzeit.
-
-5
-
-IV B/31/2
 2
-
 Über den Zeitpunkt der Aufhebung folgender Erlasse befindet der Regierungsrat nach der Neuregelung des innerkantonalen Finanzausgleichs:
 a.
 Verordnung vom 14. Mai 2002 über familienergänzende Betreuungsangebote;
@@ -338,14 +370,18 @@ c.
 Reglement vom 20. März 1990 über die Berechnung des beitragsberechtigten Schuldefizits sowie die Zusicherung und Auszahlung von
 Ausgleichsbeiträgen.
 Art. 24
+1
 
 Inkrafttreten
 
-1
-
 Diese Verordnung tritt am 1. August 2011 in Kraft. Der Regierungsrat kann
 einzelne Bestimmungen vorzeitig in Kraft setzen.
+
+6
+
+IV B/31/2
 2
+
 Die Zahl der wöchentlichen Lektionen für die fünfte Klasse der Primarschule gemäss Artikel 2 Absatz 2 tritt am 1. August 2010 in Kraft.
 
 A-1 Anhang: Aufteilung des Halbklassenunterrichts (Art. 2 Abs. 2)
@@ -362,8 +398,6 @@ Klasse
 
 1)
 2)
-
-6
 
 Lektionen
 gesamt
@@ -382,9 +416,6 @@ Klasse
 24
 26
 26
-
-Textiles Gestalten
-musikalische Grundschulung
 
 Halbklasse TG1)
 total
@@ -415,6 +446,11 @@ weitere
 2
 2
 2
+
+Textiles Gestalten
+musikalische Grundschulung
+
+7
 
 IV B/31/2
 
@@ -449,7 +485,97 @@ geändert
 
 SBE 2014 24
 
-7
+02.07.2015
+
+01.08.2015
+
+Ingress
+
+geändert
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Titel 3.
+
+geändert
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Art. 14
+
+aufgehoben
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Art. 14a
+
+eingefügt
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Art. 14b
+
+eingefügt
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Art. 14c
+
+eingefügt
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Art. 14d
+
+eingefügt
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Art. 15 Abs. 1
+
+geändert
+
+SBE 2015 25
+
+02.07.2015
+
+01.08.2015
+
+Art. 15 Abs. 2
+
+eingefügt
+
+SBE 2015 25
+
+8
 
 IV B/31/2
 
@@ -474,6 +600,16 @@ geändert
 
 SBE 2014 24
 
+Ingress
+
+02.07.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 25
+
 Art. 2 Abs. 3, a.
 
 08.03.2011
@@ -484,4 +620,84 @@ geändert
 
 SBE XII/1 75
 
-8
+Titel 3.
+
+02.07.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 25
+
+Art. 14
+
+02.07.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 25
+
+Art. 14a
+
+02.07.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 25
+
+Art. 14b
+
+02.07.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 25
+
+Art. 14c
+
+02.07.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 25
+
+Art. 14d
+
+02.07.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 25
+
+Art. 15 Abs. 1
+
+02.07.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 25
+
+Art. 15 Abs. 2
+
+02.07.2015
+
+01.08.2015
+
+eingefügt
+
+SBE 2015 25
+
+9
