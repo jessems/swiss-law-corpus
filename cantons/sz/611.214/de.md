@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.214"
 title: "Weisungen für das kantonale Schulcontrolling"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/82405/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/82408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16714"
 format: "pdf"
 ---
@@ -14,253 +14,219 @@ Weisungen für das kantonale Schulcontrolling
 
 1
 
-(Vom 1. Februar 2006)
+(Vom 24. April 2015)
 
 Der Erziehungsrat des Kantons Schwyz,
-gestützt auf §§ 10 und 58 des Volksschulgesetzes vom 19. Oktober 2005, 2
+gestützt auf §§ 10 und 58 des Volksschulgesetzes vom 19. Oktober 2005 2,
 
 beschliesst:
-I. Allgemeines
-§13
+
+I.
+
+Allgemeines
+
+§1
 
 Geltungsbereich
 
-Die Weisungen regeln die Organisation, die Aufgaben und die Befugnisse der
-kantonalen Schulaufsicht und Schulevaluation im Amt für Volksschulen und
-Sport. Sie gelten für die öffentlichen und privaten Volksschulen einschliesslich
-der Sonderschulen.
-§24
+Die Weisungen regeln die Organisation, die Aufgaben und die Befugnisse des
+kantonalen Schulcontrollings im Amt für Volksschulen und Sport. Sie gelten für
+die öffentlichen und privaten Volksschulen einschliesslich der Sonderschulen.
+§2
 
 Auftrag
 
-1
-Die Schulaufsicht und die Schulevaluation sorgen im Rahmen des kantonalen
-Schulcontrollings für die Umsetzung und die Erreichung gesetzlicher Vorgaben
-sowie für die Qualitätssicherung und -entwicklung im System der geleiteten
-Volksschulen. Dies ist ein zyklisch angelegter Steuerungs-, Entwicklungs- und
-Kontrollprozess.
+Das kantonale Schulcontrolling sorgt für die Umsetzung und die Erreichung
+gesetzlicher Vorgaben sowie mit Hilfe eines systematischen Steuerungs-, Entwicklungs- und Kontrollprozesses für die Qualitätssicherung und –entwicklung
+im System der geleiteten Volksschulen.
 2
-Dazu dienen die Beurteilung, Beaufsichtigung und Überwachung der Volksschulen gemäss § 10 des Volksschulgesetzes.
+Dazu dienen die Beaufsichtigung, Unterstützung und Überprüfung der Volksschulen gemäss § 10 des Volksschulgesetzes.
 3
 Das Amt für Volksschulen und Sport erstattet dem Erziehungsrat periodisch
 Bericht und unterbreitet Vorschläge zur Steuerung und Weiterentwicklung des
-kantonalen Schulsystems.
-
-§35
-
-Fachstellen
-
-Das kantonale Schulcontrolling basiert auf dem Zusammenwirken der Schulaufsicht mit den Inspektorinnen und Inspektoren und der Schulevaluation mit
-den Evaluatorinnen und Evaluatoren.
-2
-Das Amt für Volksschulen und Sport sorgt für die Überprüfung und Abgrenzung
-der Aufgaben.
+kantonalen Volksschulsystems.
 1
 
-II. Schulaufsicht 6
-§47
+§3
 
 Organisation
 
-Die Schulaufsicht ist dem Amt für Volksschulen und Sport unterstellt und hat
-eine eigene Leitung.
-
+Das Schulcontrolling ist eine dem Amt für Volksschulen und Sport unterstellte
+Abteilung mit eigener Leitung.
+2
+Die Leitung ist zuständig für die fachliche, personelle und administrative Führung der Abteilung.
 1
 
-SRSZ 1.1.2015
+II. Aufgaben und Kompetenzen
+§4
+
+Zweck und Funktion
+
+Die Abteilung Schulcontrolling sorgt für den Vollzug des Volksschulgesetzes
+und dessen Vollzugserlasse.
+2
+Die Abteilung Schulcontrolling überwacht das Volksschulsystem des Kantons
+und liefert Steuerungswissen in Form eines Monitoringberichts.
+1
+
+SRSZ 1.2.2016
 
 1
 
 611.214
-Die Leitung ist zuständig für die fachliche, personelle und administrative Führung der Schulaufsicht.
+Sie nimmt folgende Funktionen wahr:
+sie stellt an der Volksschule vergleichbare Schulbedingungen sicher;
+sie ist Anlaufstelle für Fragen zu Schulorganisation, Schul- und Unterrichtsqualität
+- sie überprüft das Qualitätssystem an den Volksschulen;
+- sie verfasst Beurteilungsberichte, die den Schulen zur Rechenschaftslegung
+und Weiterentwicklung dienen.
 
-2
-
-§58
-
-Zweck und Funktion
-
-Die Schulaufsicht sorgt für den Vollzug des Volksschulgesetzes und dessen
-Vollzugserlasse.
-2
-Sie stellt an der Volksschule vergleichbare Schulbedingungen sicher.
 3
-Sie ist Anlaufstelle für Schulorganisations- und Unterrichtsfragen.
-1
 
-§69
+-
+
+§5
 
 Aufgaben
-a) Aufsicht und Kontrolle
 
-Die Schulaufsicht beaufsichtigt die geleiteten Schulen und nimmt dabei insbesondere folgende Aufgaben wahr:
-- sie überprüft die Einhaltung der gesetzlichen und schulorganisatorischen Vorgaben;
+a) Beaufsichtigung
+1
+Die Abteilung Schulcontrolling beaufsichtigt die Volksschulen und nimmt dabei
+insbesondere folgende Aufgaben wahr:
+- sie überprüft die Einhaltung der gesetzlichen und schulorganisatorischen
+Vorgaben;
 - sie beaufsichtigt die pädagogische Führungstätigkeit der Schulleitungen;
-- sie überwacht die Tätigkeit der Schulräte;
+- sie überwacht die Tätigkeit der Schulräte und der Organe der Schulträger der
+privaten Volksschulen;
 - sie überwacht die Einhaltung der Rahmenbedingungen bei der Schulentwicklung;
-- sie kontrolliert die Umsetzung der Entwicklungshinweise aus Schulevaluationen;
-- sie beurteilt den Unterricht der hauptverantwortlichen Schulleitungsperson und
-kann entsprechende Zielvereinbarungen treffen;
-- sie überwacht die Anordnung und Umsetzung von Massnahmen für Kinder mit
-besonderen Bedürfnissen;
+- sie beurteilt an den öffentlichen Volksschulen den Unterricht der hauptverantwortlichen Schulleitungsperson und kann entsprechende Zielvereinbarungen treffen;
+- sie überwacht an den öffentlichen Volksschulen die Anordnung und Umsetzung von Massnahmen für Kinder mit besonderen Bedürfnissen;
 - sie überprüft, ob die Schulanlagen den Bau- und Ausstattungsvorschriften
 entsprechen.
-§ 7 10
 
 b) Unterstützung
+Die Abteilung Schulcontrolling unterstützt die Volksschulen und nimmt dabei
+insbesondere folgende Aufgaben wahr:
+- sie unterstützt die Schulbehörden und Schulleitungen in pädagogischen,
+personellen und organisatorischen Fragen;
+- sie steht auch Lehrpersonen und Erziehungsberechtigten unter Einhaltung
+der Zuständigkeiten zur Verfügung;
+- sie berät die Schulträger bei schulischen Bauvorhaben und Einrichtungen
+und begutachtet Projekteingaben der öffentlichen Volksschulen.
 
-Die Schulaufsicht unterstützt Schulbehörden und Schulleitungen in pädagogischen, personellen und organisatorischen Fragen.
 2
-Sie steht auch Lehrpersonen und Erziehungsberechtigten unter Einhaltung der
-Zuständigkeiten zur Verfügung.
+
+c) Überprüfung
+Die Abteilung Schulcontrolling überprüft die Volksschulen und nimmt dabei
+insbesondere folgende Aufgaben wahr:
+- sie überprüft und beurteilt die Schulqualität in öffentlichen und privaten
+Volksschulen;
+- sie führt im Auftrag des Erziehungsrates Fokusevaluationen durch;
+- sie ist für die Organisation und die Durchführung der vom Erziehungsrat
+festgelegten Leistungsmessungen an den Volksschulen zuständig.
+
 3
-Sie berät die Schulträger bei Schulhausbauten und -einrichtungen. Sie begutachtet Projekteingaben.
-1
-
-§ 8 11
-
-Befugnisse
-
-1
-Die Inspektorinnen und Inspektoren der Schulaufsicht sind gegenüber Schulleitungen weisungsbefugt.
-2
-Sie können die Schulleitungspersonen oder die Lehrerschaft zu Veranstaltungen einberufen.
-3
-Sie erhalten die Schulratsprotokolle zur Einsicht und können die Einberufung
-einer Schulratssitzung verlangen.
 
 2
 
 611.214
-Sie informieren den Erziehungsrat oder weitere zuständige Stellen über Missstände an den Schulen.
-4
-
-III. Schulevaluation 12
-§ 9 13
-
-Organisation
-
-Die Schulevaluation ist dem Amt für Volksschulen und Sport unterstellt und
-hat eine eigene Leitung.
-2
-Die Leitung ist zuständig für die fachliche, personelle und administrative Führung der Schulevaluation.
-1
-
-§ 10 14
-
-Zweck und Funktion
-
-Die Schulevaluation beurteilt die Schul- und Unterrichtsqualität.
-Sie verfasst Evaluationsberichte, die den Schulen zur Rechenschaftslegung
-und Weiterentwicklung dienen.
-3
-Sie überprüft das Qualitätssystem an den Volksschulen.
-1
-2
-
-§ 11 15
-
-Aufgaben
-a) Schulevaluation
-
-Die Schulevaluation überprüft und beurteilt periodisch die Schulqualität in
-allen öffentlichen und privaten Volksschulen. Sie benennt Stärken und Schwächen und gibt Entwicklungshinweise.
-2
-Der Erziehungsrat legt das Verfahren fest.
-1
-
-§ 12 16
-
-b) Leistungsmessung
-
-1
-Die Schulevaluation ist für die Organisation und die Durchführung der Leistungsmessungen an den Volksschulen zuständig.
-2
-Der Erziehungsrat legt das Verfahren fest.
-
-§ 13 17
-
-c) Monitoring
-
-Die Schulevaluation überwacht das Bildungssystem des Kantons und liefert
-Steuerungswissen.
-2
-Sie bearbeitet und interpretiert dazu die kantonalen Statistiken und die Evaluationsberichte.
-1
-
-§ 14 18
+§6
 
 Befugnisse
 
-Die Schulevaluation hat Evaluations- und Beurteilungsbefugnis.
-Sie kann Schulleitungen und Lehrpersonen zu Veranstaltungen einberufen.
-3
-Sie kann statistische Daten erheben.
-4
-Gravierende Qualitätsmängel werden an die zuständigen Stellen gemeldet.
-1
-2
+Den Inspektorinnen und Inspektoren des Schulcontrollings kommen folgende
+Befugnisse zu:
+- sie sind gegenüber Schulleitungen weisungsbefugt;
+- sie können zur Beurteilung der Schul- und Unterrichtsqualität Daten erheben und auswerten;
+- sie können die Schulleitungspersonen oder die Lehrerschaft zu Veranstaltungen einberufen;
+- sie können statistische Daten erheben;
+- sie informieren den Erziehungsrat oder andere zuständige Stellen zeitgerecht
+über Missstände oder gravierende Qualitätsmängel an den Schulen;
+- sie erhalten von den Schulen die Schulratsprotokolle zur Einsicht und können die Einberufung einer Schulratssitzung verlangen.
 
-SRSZ 1.1.2015
+III.
+
+Schlussbestimmungen
+
+§7
+
+Aufhebung und Änderung bisherigen Rechts
+
+1
+Mit dem Inkrafttreten dieses Beschlusses werden die Weisungen für das kantonale Schulcontrolling vom 1. Februar 2006 aufgehoben.
+2
+Die nachfolgenden Weisungen sind wie folgt zu ändern:
+
+-
+
+Weisungen für geleitete Volksschulen vom 7. März 2006 3
+
+§ 4 Abs. 3, § 5 Abs. 2
+Schulaufsicht mit Abteilung Schulcontrolling ersetzen.
+-
+
+Weisungen über die Unterrichtsorganisation an der Volksschule vom 1.
+Februar 2006 4:
+
+§ 9 Abs. 2, § 16 Abs. 2, § 17
+Fachstelle für Schulaufsicht bzw. Schulaufsicht mit Abteilung Schulcontrolling
+ersetzen.
+-
+
+Weisungen über das sonderpädagogische Angebot vom 6. Juli 2006 5
+
+§ 6, § 10 Abs. 3, § 15 Abs. 4
+Schulaufsicht mit Abteilung Schulcontrolling ersetzen.
+-
+
+Promotionsreglement vom 13. April 2006 6
+
+§ 5, § 13, § 18 Abs. 2, § 25, § 26, § 27, § 29 Abs. 1, § 34 Abs. 2, § 42
+Fachstelle für Schulaufsicht bzw. Schulaufsicht mit Abteilung Schulcontrolling
+ersetzen.
+-
+
+Weisungen zur Führung von privaten Volksschulen 7
+
+SRSZ 1.2.2016
 
 3
 
 611.214
-IV. Schlussbestimmungen
-§ 15
+
+§ 5 Abs. 1 und 2
+1
+Privatschulen unterstehen dem kantonalen Schulcontrolling.
+2
+Der Privatunterricht wird von der Abteilung Schulcontrolling in geeigneter Form
+beaufsichtigt.
+§8
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 19
-Mit ihrem Inkrafttreten werden die Weisungen für die Schulinspektoren an
-Volksschulen vom 10. Juli 1974 20 aufgehoben.
-3
+Diese Weisungen treten auf den 1. August 2015 in Kraft. 8
 Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
+
 1
 2
 
 1
-GS 21-72 mit Änderung vom 2. Juli 2008 (GS 22-23f) und vom 12. Dezember 2013 (ERB
-Anpassung an neue Kantonsverfassung, GS 23-98).
-2
+
+GS 24-42.
 SRSZ 611.210.
 3
-Fassung vom 2. Juli 2008.
+SRSZ 611.213.
 4
-Abs. 3 in der Fassung vom 2. Juli 2008; Abs. 2 in der Fassung vom 12. Dezember 2013.
+SRSZ 613.111.
 5
-Abs. 1 und 2 in der Fassung vom 2. Juli 2008.
+SRSZ 613.131.
 6
-Fassung vom 2. Juli 2008.
+SRSZ 613.211.
 7
-Abs. 1 und 2 in der Fassung vom 2. Juli 2008.
+SRSZ 618.111.
 8
-Abs. 1 in der Fassung vom 12. Dezember 2013.
-9
-Fassung vom 2. Juli 2008.
-10
-Abs. 1 in der Fassung vom 2. Juli 2008.
-11
-Abs. 1 in der Fassung vom 2. Juli 2008.
-12
-Fassung vom 2. Juli 2008.
-13
-Abs. 1 und 2 in der Fassung vom 2. Juli 2008.
-14
-Abs. 1 in der Fassung vom 2. Juli 2008.
-15
-Abs. 1 in der Fassung vom 2. Juli 2008.
-16
-Abs. 1 in der Fassung vom 2. Juli 2008.
-17
-Abs. 1 in der Fassung vom 2. Juli 2008.
-18
-Abs. 1 in der Fassung vom 2. Juli 2008.
-19
-1. August 2006 (Abl 2006 1115); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
-1512) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
-20
-GS 16-500.
+Abl 2015 1190.
+2
 
 4
