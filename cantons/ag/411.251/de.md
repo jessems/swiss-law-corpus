@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/1576/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/1578/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten *
 (Gemeindebeteiligungsverordnung, GbV)
-Vom 16. November 2005 (Stand 1. August 2014)
+Vom 16. November 2005 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 2 des Dekrets über die Beteiligung am Personalaufwand der
@@ -55,12 +55,12 @@ AGS 2005 S. 700
 1
 
 411.251
-e)
+e) *
 f)
 g) *
 h) *
 
-Kleinklasse Werkjahr,
+…
 Berufswahljahr,
 …
 Assistenzperson Volksschule und Lehrperson im Bereich der Krisenassistenz
@@ -114,6 +114,7 @@ Beschluss
 27.06.2012
 27.06.2012
 26.03.2014
+21.01.2015
 
 Inkrafttreten
 01.01.2010
@@ -124,6 +125,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2014
+01.08.2015
 
 Element
 Erlasstitel
@@ -134,6 +136,7 @@ Erlasstitel
 § 2 Abs. 1, lit. h)
 § 2 Abs. 1, lit. i)
 § 2 Abs. 2
+§ 2 Abs. 1, lit. e)
 
 Änderung
 geändert
@@ -144,6 +147,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS2010 S.28
@@ -154,6 +158,7 @@ AGS 2011/3-30
 AGS 2012/7-13
 AGS 2012/7-13
 AGS 2014/3-14
+AGS 2015/2-3
 
 3
 
@@ -164,6 +169,7 @@ Element
 Erlasstitel
 § 1 Abs. 2
 § 2 Abs. 1, lit. d)
+§ 2 Abs. 1, lit. e)
 § 2 Abs. 1, lit. g)
 § 2 Abs. 1, lit. h)
 § 2 Abs. 1, lit. i)
@@ -176,6 +182,7 @@ Beschluss
 16.12.2009
 11.05.2011
 16.12.2009
+21.01.2015
 16.12.2009
 27.06.2012
 27.06.2012
@@ -186,6 +193,7 @@ Inkrafttreten
 01.01.2010
 01.08.2011
 01.01.2010
+01.08.2015
 01.01.2010
 01.08.2013
 01.08.2013
@@ -197,6 +205,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -206,6 +215,7 @@ AGS Fundstelle
 AGS2010 S.28
 AGS 2011/3-30
 AGS2010 S. 28
+AGS 2015/2-3
 AGS2010 S. 28
 AGS 2012/7-13
 AGS 2012/7-13
