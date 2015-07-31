@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/472"
 title: "Verordnung des UVEK vom 5. Juli 2011 über Angaben auf der Energieetikette von neuen Personenwagen (VEE-PW)"
 short: "VEE-PW"
 lang: "de"
-version: "2014-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/472/20140801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-472-20140801-de-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/472/20150801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-472-20150801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von neuen Personenwagen
 730.011.1
 
 (VEE-PW)
-vom 5. Juli 2011 (Stand am 1. August 2014)
+vom 5. Juli 2011 (Stand am 1. August 2015)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -60,7 +60,7 @@ CO2-Emissionen bei Elektrofahrzeugen
 Bei elektrisch angetriebenen Personenwagen, deren Batterien über das Stromnetz
 aufgeladen werden können, berechnen sich die CO2-Emissionen aufgrund der
 Stromproduktion für den in der Typengenehmigung ausgewiesenen elektrischen
-Energieverbrauch wie folgt: Energieverbrauch in kWh/km × 111 g CO2/kWh.
+Energieverbrauch wie folgt: Energieverbrauch in kWh/km × 82 g CO2/kWh.
 
 AS 2011 3499
 1
@@ -69,8 +69,8 @@ SR 730.01
 Berechnungsgrundlagen gemäss Angaben der Eidg. Materialprüfungsanstalt Empa für das
 Bundesamt für Energie 2010.
 3
-Fassung gemäss Ziff. I der V des UVEK vom 3. Juli 2012, in Kraft seit 1. Aug. 2012
-(AS 2012 4055).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2349).
 
 1
 
@@ -96,27 +96,24 @@ Art. 44
 Vergleichswert
 
 Der Durchschnittswert der CO2-Emissionen aller immatrikulierten Neuwagen nach
-Anhang 3.6 Ziffer 2.6.1 EnV (Vergleichswert) beträgt für das Jahr 2015 144 g/km.
+Anhang 3.6 Ziffer 2.6.1 EnV (Vergleichswert) beträgt für das Jahr 2016 139 g/km.
 Art. 55
 
-Mittelwerte und Standardabweichungen des absoluten Energieverbrauchs und der relativen Energieeffizienz
+Mittelwerte und Standardabweichungen des absoluten
+Energieverbrauchs und der relativen Energieeffizienz
 
-1 Der Mittelwert (Ē) des absoluten Energieverbrauchs für das Jahr 2015 beträgt
+1 Der Mittelwert (  ) des absoluten Energieverbrauchs für das Jahr 2016 beträgt
+6.119917587.
+2 Die Standardabweichung (σE) des absoluten Energieverbrauchs für das Jahr 2016
 
-6.394715162.
-2 Die Standardabweichung (σE) des absoluten Energieverbrauchs für das Jahr 2015
+beträgt 1.796394724.
 
-beträgt 1.924755502.
+3 Der Mittelwert (  ) der relativen Energieeffizienz für das Jahr 2016 beträgt
 
-3 Der
+0.003657757.
+4 Die Standardabweichung (σEE) der relativen Energieeffizienz für das Jahr 2016
 
-Mittelwert (EE
-¯¯ ) der relativen Energieeffizienz für das Jahr 2015 beträgt
-0.003877691.
-
-4 Die Standardabweichung (σEE) der relativen Energieeffizienz für das Jahr 2015
-
-beträgt 0.001051359.
+beträgt 0.000928759.
 Art. 66
 
 Berechnung der Primärenergie-Benzinäquivalente7
@@ -144,13 +141,14 @@ c.
 
 bei Personenwagen, die mit dem Autogas (LPG) betrieben werden: Energieverbrauch Autogas (LPG) in l/100 km × 0,68;
 
-Fassung gemäss Ziff. I der V des UVEK vom 1. Juli 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2313).
-Fassung gemäss Ziff. I der V des UVEK vom 1. Juli 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2313).
-Fassung gemäss Ziff. I der V des UVEK vom 1. Juli 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2313).
-Berechnungsgrundlagen gemäss der Ecoinvent-Datenbank (Datenbestand v2.2, Aktualisierung 2014); www.ecoinvent.ch; www.lc-inventories.ch.
+Fassung gemäss Ziff. I der V des UVEK vom 30. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2349).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2349).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2349).
+Berechnungsgrundlagen gemäss der Ecoinvent-Datenbank (Datenbestand v2.2+,
+Aktualisierung 2014); www.ecoinvent.ch; www.lc-inventories.ch.
 
 Angaben auf der Energieetikette von neuen Personenwagen. V des UVEK
 
@@ -159,18 +157,18 @@ Angaben auf der Energieetikette von neuen Personenwagen. V des UVEK
 d.
 
 bei Personenwagen, die mit dem Treibstoffgemisch E85 betrieben werden:
-Energieverbrauch (Treibstoffgemisch E85) in l/100 km × 1,72.
+Energieverbrauch (Treibstoffgemisch E85) in l/100 km × 1,72;
 
 e.
 
 bei Personenwagen die mit Strom betrieben werden: Energieverbrauch in
-kWh/100 km × 0,25 l/kWh.
+kWh/100 km × 0,24 l/kWh.
 
 Art. 78
 
 Einteilung in die Energieeffizienz-Kategorien
 
-Für das Jahr 2015 sind die Energieeffizienz-Kategorien A–G wie folgt festgelegt:
+Für das Jahr 2016 sind die Energieeffizienz-Kategorien A–G wie folgt festgelegt:
 Energieeffizienz-Kategorie
 
 Bewertungszahl
@@ -183,13 +181,13 @@ E
 F
 G
 
-≤ 420.70
-> 420.70 bis ≤ 439.49
-> 439.49 bis ≤ 468.55
-> 468.55 bis ≤ 497.53
-> 497.53 bis ≤ 527.05
-> 527.05 bis ≤ 579.22
-> 579.22
+≤ 417.51
+> 417.51 bis ≤ 442.00
+> 442.00 bis ≤ 465.11
+> 465.11 bis ≤ 495.91
+> 495.91 bis ≤ 530.38
+> 530.38 bis ≤ 586.83
+> 586.83
 
 Art. 8
 
@@ -200,10 +198,11 @@ neuen Personenwagen wird aufgehoben.
 Art. 910
 Art. 9a11
 
-Übergangsbestimmung zur Änderung vom 1. Juli 2014
+Übergangsbestimmung zur Änderung vom 30. Juni 2015
 
-Energieetiketten, deren Angaben den Artikeln 4, 5 und 7 in der Fassung vom 2. Juli
-201312 entsprechen, dürfen noch bis zum 31. Dezember 2014 verwendet werden.
+Energieetiketten, deren Angaben Artikel 2 in der Fassung vom 3. Juli 201212 und
+den Artikeln 4–7 in der Fassung vom 1. Juli 201413 entsprechen, dürfen bis zum
+31. Dezember 2015 verwendet werden.
 Art. 10
 
 Inkrafttreten
@@ -216,16 +215,18 @@ Diese Verordnung tritt am 1. August 2011 in Kraft.
 11
 
 12
+13
 
-Fassung gemäss Ziff. I der V des UVEK vom 1. Juli 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2313).
+Fassung gemäss Ziff. I der V des UVEK vom 30. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2349).
 [AS 2004 4269, 2008 1721, 2010 585]
 Aufgehoben durch Ziff. I der V des UVEK vom 3. Juli 2012, mit Wirkung seit
 1. Aug. 2012 (AS 2012 4055).
 Eingefügt durch Ziff. I der V des UVEK vom 3. Juli 2012 (AS 2012 4055). Fassung
-gemäss Ziff. I der V des UVEK vom 1. Juli 2014, in Kraft seit 1. Aug. 2014
-(AS 2014 2313).
-AS 2013 2407
+gemäss Ziff. I der V des UVEK vom 30. Juni 2015, in Kraft seit 1. Aug. 2015
+(AS 2015 2349).
+AS 2012 4055
+AS 2014 2313
 
 3
 
