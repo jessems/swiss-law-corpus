@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV B/11/5"
 title: "Weisung zur Schulgesundheitspflege"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/38812/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/38814/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7612"
 format: "pdf"
 ---
 
 IV B/11/5
 Weisung zur Schulgesundheitspflege
-Vom 26. Juni 2012 (Stand 1. August 2012)
+Vom 26. Juni 2012 (Stand 1. August 2015)
 
 (Erlassen vom Departement Finanzen und Gesundheit am 26. Juni 2012)
 Art. 1
@@ -20,24 +20,23 @@ Schulärztliche Untersuchungen
 
 1
 
-Es erfolgen insbesondere
-a.
-eine Untersuchung mit Schwergewicht auf Prüfung von Augen und
-Sehfähigkeit bei Eintritt des Kindes in die obligatorische Schulzeit (Kindergarten);
-b.
-eine Zwischenuntersuchung in der 5. Klasse sowie
-c.
-eine Schlussuntersuchung vor Austritt der Lernenden aus der obligatorischen Schule.
+Bei allen Lernenden erfolgt: *
+a. * die Untersuchung mit Schwergewicht auf Prüfung von Augen und Sehfähigkeit bei Eintritt des Kindes in die obligatorische Schulzeit (Kindergarten);
+b. * die Sechsjahres-Untersuchung sowie die Kontrolle des Impfstatus in
+der Unterstufe der Primarschule.
+c. * die Kontrolle des Impfstatus vor Austritt aus der obligatorischen
+Schulzeit.
 Art. 2
 
 Impfungen
 
 1
 
-Bei jeder schulärztlichen Untersuchung wird der Impfstatus kontrolliert.
-Das Einverständnis der Erziehungsberechtigten und von urteilsfähigen Lernenden ist rechtzeitig vor der Impfung einzuholen.
+…… *
+Das schriftliche Einverständnis der Erziehungsberechtigten und von urteilsfähigen Lernenden ist vor der Impfung einzuholen. *
 3
-Bei Lernenden ab dem zweitletzten obligatorischen Schuljahr wird von Urteilsfähigkeit ausgegangen. Diese ist aber von der Schulärztin oder vom
+Bei Lernenden ab dem zweitletzten obligatorischen Schuljahr wird von
+Urteilsfähigkeit ausgegangen. Diese ist aber von der Schulärztin oder vom
 Schularzt nach Massgabe von Artikel 16 des Zivilgesetzbuches einzelfallweise zu beurteilen, wenn unterschiedliche Haltungen von Erziehungsberechtigten und Lernenden vorliegen.
 4
 Die Erziehungsberechtigten sind bei Impfanfragen auf Artikel 9 Absatz 2
@@ -50,7 +49,9 @@ Dokumentation
 
 1
 
-Die Ergebnisse der schulärztlichen Untersuchung sowie die durchgeführten Impfungen sind von der Schulärztin oder vom Schularzt im Gesundheits heft festzuhalten.
+Die Ergebnisse der schulärztlichen Untersuchung und die durchgeführten
+Kontrollen des Impfstatus sind von der Schulärztin oder vom Schularzt im
+Gesundheitsheft festzuhalten. *
 2
 Gesundheitshefte, Impf- oder anderweitige Gesundheitsdokumentationen
 können von Schulärztinnen oder Schulärzten bei der Hauptabteilung Gesundheit kostenlos bezogen werden.
@@ -69,55 +70,408 @@ IV B/11/5
 5
 
 Die Ergebnisse aus der Untersuchung gemäss Artikel 1 Buchstabe a werden der behandelnden Ärztin oder dem behandelnden Arzt von der
-Schulärztin oder vom Schularzt ausführlich zur Kenntnis gebracht.
+Schulärztin oder vom Schularzt zur Kenntnis gebracht. *
 Art. 4
 
 Tarifliste
 
 1
 
-Die Vergütung der schulärztlichen Untersuchung beträgt:
-a.
-pro Eintrittsuntersuchung
-Fr. 20.--;
-b.
-pro Zwischenuntersuchung
-Fr. 45.--;
-c.
-pro Schlussuntersuchung
-Fr. 45.--;
-d.
-pro Spezialuntersuchung
-Fr. 45.--;
-e.
-Entschädigung für administrative Tätigkeiten, Abklärungen zu den Untersuchungen, Besprechungen mit Lehrpersonen oder Schulbehörden
-(pro 15 Minuten)
-Fr. 50.--.
+Die schulärztliche Untersuchung wird mit 45 Franken, die Kontrolle des
+Impfstatus mit 10 Franken pro Lernende oder Lernenden entschädigt. *
+a. * ……
+b. * ……
+c. * ……
+d. * ……
+e. * ……
 2
-Die Spesenentschädigung für die Leistungen der Schulgesundheitspflege
-richtet sich nach der Personalverordnung des Kantons Glarus.
-Art. 5
+…… *
+Art. 5 *
 
-Rechnungsstellung
+……
 
-1
+Art. 6 *
 
-Die Rechnungsstellung für Untersuchungen und Impfungen erfolgt spätestens bis zum Ende des Schuljahres mit den von der Hauptabteilung Gesundheit zur Verfügung gestellten Formularen.
-Art. 6
+……
 
-Vergütung
-
-1
-
-Das Departement vergütet die erbrachten Leistungen der Schulgesundheitspflege innert 30 Tagen auf die schweizerische Zahladresse der
-Schulärztin oder des Schularztes.
 Art. 7
-1
 
 Inkrafttreten
+
+1
 
 Die Weisung tritt mit der Verordnung über die Gesundheitspflege und die
 Zahnpflege während der obligatorischen Schulzeit am 1. August 2012 in
 Kraft.
 
 2
+
+IV B/11/5
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+05.05.2015
+
+01.08.2015
+
+Art. 1 Abs. 1
+
+geändert
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 1 Abs. 1, a.
+
+geändert
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 1 Abs. 1, b.
+
+geändert
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 1 Abs. 1, c.
+
+geändert
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 2 Abs. 1
+
+aufgehoben
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 2 Abs. 2
+
+geändert
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 3 Abs. 1
+
+geändert
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 3 Abs. 5
+
+geändert
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 4 Abs. 1
+
+geändert
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 4 Abs. 1, a.
+
+aufgehoben
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 4 Abs. 1, b.
+
+aufgehoben
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 4 Abs. 1, c.
+
+aufgehoben
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 4 Abs. 1, d.
+
+aufgehoben
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 4 Abs. 1, e.
+
+aufgehoben
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 4 Abs. 2
+
+aufgehoben
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 5
+
+aufgehoben
+
+SBE 2015 12
+
+05.05.2015
+
+01.08.2015
+
+Art. 6
+
+aufgehoben
+
+SBE 2015 12
+
+3
+
+IV B/11/5
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
+Art. 1 Abs. 1
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 12
+
+Art. 1 Abs. 1, a.
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 12
+
+Art. 1 Abs. 1, b.
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 12
+
+Art. 1 Abs. 1, c.
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 12
+
+Art. 2 Abs. 1
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+Art. 2 Abs. 2
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 12
+
+Art. 3 Abs. 1
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 12
+
+Art. 3 Abs. 5
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 12
+
+Art. 4 Abs. 1
+
+05.05.2015
+
+01.08.2015
+
+geändert
+
+SBE 2015 12
+
+Art. 4 Abs. 1, a.
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+Art. 4 Abs. 1, b.
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+Art. 4 Abs. 1, c.
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+Art. 4 Abs. 1, d.
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+Art. 4 Abs. 1, e.
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+Art. 4 Abs. 2
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+Art. 5
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+Art. 6
+
+05.05.2015
+
+01.08.2015
+
+aufgehoben
+
+SBE 2015 12
+
+4
