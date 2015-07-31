@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/12081/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/12083/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. Januar 2015)
+Vom 8. Juni 2000 (Stand 1. August 2015)
 
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Absatz 1 Buchstabe d der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841) sowie auf § 30, § 32 Absatz 1, § 39 Absatz 1, § 57 Absatz 4, § 59 Absatz 4, § 65 des Gesetzes vom 25. September
@@ -44,8 +44,8 @@ Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft *
 1
 Für die Mitarbeiterinnen und Mitarbeiter der Polizei Basel-Landschaft bestimmt deren Anstellungsbehörde den Inhalt und das Verfahren der Anlobung. *
 
-1) GS 29.276, SGS 100
-2) GS 32.1008, SGS 150
+1) SGS 100, GS 29.276
+2) SGS 150, GS 32.1008
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -69,8 +69,9 @@ Entschädigung von angeordneter Überzeit durch Kompensation oder Barvergütung
 § 4a *
 Jahresarbeitszeit der Ärztinnen und Ärzte
 1
-In Abweichung von § 4 Absatz 1 berechnet sich die Jahresarbeitszeit für Assistenzärztinnen und Assistenzärzte und für Oberärztinnen und Oberärzte auf
-der Basis von 50 Stunden pro Woche. Sie ist für Teilzeitarbeitende anteilsmässig zu kürzen.
+In Abweichung von § 4 Absatz 1 berechnet sich die Jahresarbeitszeit für
+Assistenzärztinnen und Assistenzärzte und für Oberärztinnen und Oberärzte
+auf der Basis von 50 Stunden pro Woche. Sie ist für Teilzeitarbeitende anteilsmässig zu kürzen.
 2
 In Abweichung von § 4 Absatz 1 berechnet sich die Jahresarbeitszeit für
 Chefärztinnen und Chefärzte und für Leitende Ärztinnen und Leitende Ärzte auf
@@ -82,10 +83,8 @@ Jahresarbeitszeit der Lehrpersonen
 1
 Die nachstehend bezeichneten Lektionen bilden einen Teil der Gesamtarbeitszeit gemäss § 4 Absatz 1. Die wöchentliche Unterrichtsverpflichtung der
 Lehrpersonen beträgt unter Vorbehalt anderer gesetzlicher Bestimmungen für:
-a.
-Kindergarten: 27 Lektionen
-b.
-Primarschule: 27 Lektionen
+a. * Kindergarten: 28 Lektionen
+b. * Primarschule: 28 Lektionen
 c.
 Sekundarstufe I: 26 Lektionen
 d.
@@ -132,7 +131,7 @@ Die Übernahme einer Spezialfunktion innerhalb des Schulbetriebes durch
 eine Lehrperson kann mit Lektionen angerechnet werden. Der Regierungsrat
 regelt die Einzelheiten.
 3
-Die Gemeinden bieten Kindergärtnerinnen und Kindergärtnern pro Kindergartenklasse wöchentlich mindestens 22 Lektionen an.
+…*
 4
 Der Regierungsrat legt Einzelheiten über den Berufsauftrag in der Verordnung
 fest.
@@ -148,10 +147,10 @@ Dekrets ist.
 Wird die Unterrichtsverpflichtung kurz vor dem 55. Altersjahr erhöht, um nachweislich nur der künftigen Erlangung der Unterrichtsentlastung zu dienen, bleibt
 sie unberücksichtigt.
 3
-Für Lehrpersonen, die an mehreren Schulen des Kantons oder der Einwohnergemeinden unterrichten, bemisst sich die Anspruchsberechtigung nach der
-Summe der Unterrichtsverpflichtung. Es werden nur Unterrichtsverpflichtungen
-von Schulen anerkannt, welche die Unterrichtsentlastung gemäss gesetzlicher
-Grundlage oder eigener Ordnung ausrichten.
+Für Lehrpersonen, die an mehreren Schulen des Kantons oder der
+Einwohnergemeinden unterrichten, bemisst sich die Anspruchsberechtigung
+nach der Summe der Unterrichtsverpflichtung. Es werden nur Unterrichtsverpflichtungen von Schulen anerkannt, welche die Unterrichtsentlastung gemäss
+gesetzlicher Grundlage oder eigener Ordnung ausrichten.
 4
 Die Unterrichtsentlastung ist mit der Übernahme von zusätzlichen Unterrichtsstunden nicht vereinbar.
 5
@@ -171,7 +170,8 @@ Gesamtpensum
 1
 Das Gesamtpensum umfasst alle Anstellungen beim Kanton Basel-Landschaft.
 2
-Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum gemäss § 4 beziehungsweise für Ärztinnen und Ärzte gemäss § 4a nicht übersteigen.
+Das Gesamtpensum der Mitarbeitenden darf in der Regel ein Vollpensum
+gemäss § 4 beziehungsweise für Ärztinnen und Ärzte gemäss § 4a nicht übersteigen.
 3
 Ein Gesamtpensum, das ein Vollpensum bis zu maximal 10% übersteigt, ist
 zulässig, wenn es arbeitsorganisatorisch bedingt ist und in der nächsten Planperiode, jedoch spätestens im folgenden Jahr ausgeglichen werden kann.
@@ -541,12 +541,12 @@ Vizepräsidentin bzw. Vizepräsident des Regierungsrates Ansatz A 2,
 c.
 übrige Mitglieder des Regierungsrates Ansatz A 3.
 2
-Den Mitgliedern des Regierungsrates wird zur Abgeltung der ordentlichen persönlichen Spesen eine nichtindexierte Jahrespauschale von 15'000 Fr. ausgerichtet.
+Den Mitgliedern des Regierungsrates wird zur Abgeltung der ordentlichen persönlichen Spesen eine nichtindexierte Jahrespauschale von CHF 15'000 ausgerichtet.
 § 32
 Andere Sonderregelungen
 1
 Der Präsidentin oder dem Präsidenten des Kantonsgerichts werden 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt gemäss Anhang II Ziffer 2,
-Ansatz A 4.1 ausgerichtet. Zur Abgeltung der ordentlichen persönlichen Spesen wird eine nichtindexierte Jahrespauschale von 5'000 Franken ausgerichtet. *
+Ansatz A 4.1 ausgerichtet. Zur Abgeltung der ordentlichen persönlichen Spesen wird eine nichtindexierte Jahrespauschale von CHF 5'000 ausgerichtet. *
 1 bis
 Der Vizepräsidentin oder dem Vizepräsidenten des Kantonsgerichts werden
 12 Monatslöhne ohne Anspruch auf das 13. Monatsgehalt gemäss Anhang II
@@ -578,7 +578,13 @@ GS 33.1248
 2bis
 
 Den Leitenden Ärztinnen und Leitenden Ärzten der Kantonsspitäler und
-Kantonalen Psychiatrischen Dienste werden 13 Monatslöhne gemäss Anhang II Ziffer 2 ausgerichtet: *
+Kantonalen
+Psychiatrischen
+Dienste
+werden
+13
+Monatslöhne
+gemäss Anhang II Ziffer 2 ausgerichtet: *
 a.
 operierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 1
 b.
@@ -586,7 +592,12 @@ nichtoperierende Leitende Ärztinnen/Leitende Ärzte 80% der Ansätze B 2
 c.
 Institutsleiterinnen/Institutsleiter 80% der Ansätze B 3
 d.
-Leitende Ärztinnen/Leitende Ärzte ohne vergütungsberechtigte Nebentätigkeit 80% der Ansätze B 2
+Leitende
+Ärztinnen/Leitende
+Ärzte
+ohne
+vergütungsberechtigte
+Nebentätigkeit 80% der Ansätze B 2
 Der Maximallohn wird in 5 einjährigen Stufen und einer vierjährigen Stufe erreicht.
 2ter
 Den Chefärztinnen und Chefärzten sowie den Leitenden Ärztinnen und
@@ -619,7 +630,8 @@ e.
 Den Leitenden Staatsanwältinnen I und den Leitenden Staatsanwälten I
 gemäss Anhang II Ziffer 2: Ansatz D4.
 f.
-Der Leitenden Jugendanwältin bzw. dem Leitenden Jugendanwalt gemäss Anhang II Ziffer 2: Ansatz D4.
+Der Leitenden Jugendanwältin bzw. dem Leitenden Jugendanwalt
+gemäss Anhang II Ziffer 2: Ansatz D4.
 g.
 Den Leitenden Staatsanwältinnen II und den Leitenden Staatsanwälten II
 gemäss Anhang II Ziffer 2: Ansatz D5.
@@ -664,13 +676,13 @@ Mitglieder des Kantonsgerichts Ansatz C 13.2.
 1
 Vizepräsidentinnen und Vizepräsidenten der erstinstanzlichen Gerichte, die
 eine Aufwandentschädigung (Entschädigung aus Sitzungsgeldern, Aktenstudium, Zuschlag für Sitzungspräsidium und Zuschlag für Referat) von mehr als
-20'000 Franken brutto jährlich beziehen, erhalten zusätzlich eine Pauschalvergütung in Höhe von
+CHF 20'000 brutto jährlich beziehen, erhalten zusätzlich eine Pauschalvergütung in Höhe von
 a.
 20% der Bruttoentschädigung ab einer jährlichen Bruttoentschädigung
-von Fr. 20'000;
+von CHF 20'000;
 b.
 25% der Bruttoentschädigung ab einer jährlichen Bruttoentschädigung
-von Fr. 40'000.
+von CHF 40'000.
 2
 Entschädigungen für aussergewöhnliche Inanspruchnahme nach § 38 Absatz 4 dieses Dekrets werden bei der Ermittlung der massgebenden jährlichen
 Aufwandentschädigung nicht angerechnet.
@@ -726,7 +738,7 @@ Zuschlag für Referat
 Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme
 der Präsidentinnen und Präsidenten, haben pro Referat Anspruch auf einen
 Zuschlag gemäss Ansatz C 9. *
-1) GS 32.581, SGS 112
+1) SGS 112, GS 32.581
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -739,7 +751,7 @@ GS 33.1248
 
 Die Mitglieder und die Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts, des Jugendgerichts sowie des Steuer- und Enteignungsgerichts, mit
 Ausnahme der Präsidentinnen und Präsidenten, haben pro Referat Anspruch
-auf einen Zuschlag von 50 - 200 Franken. *
+auf einen Zuschlag von CHF 50 - 200. *
 3
 Die Geschäftsleitung des Kantonsgerichts erlässt die Kriterien, nach denen
 die Präsidentin oder der Präsident des betreffenden Gerichts die Höhe des einzelnen Referatszuschlags festzulegen hat.
@@ -752,14 +764,16 @@ Für Aktenstudium von geringfügigem oder überdurchschnittlichem Umfang
 kann die Vergütung gemäss § 35 durch die Präsidentin bzw. den Präsidenten
 herabgesetzt beziehungsweise erhöht werden.
 3
-Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung gemäss § 37 für das Referat entsprechend der Beanspruchung erhöht beziehungsweise herabgesetzt werden.
+Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung
+gemäss § 37 für das Referat entsprechend der Beanspruchung erhöht beziehungsweise herabgesetzt werden.
 4
 Bei aussergewöhnlicher Inanspruchnahme eines Mitgliedes des Gerichtes
 kann die Präsidentin beziehungsweise der Präsident die Ausrichtung einer angemessenen zusätzlichen Pauschalvergütung anordnen.
 § 39 *
 Vergütungen für die Friedensrichterinnen und Friedensrichter
 1
-Friedensrichterinnen und Friedensrichter erhalten eine Jahresvergütung gemäss Ansatz C 8.
+Friedensrichterinnen und Friedensrichter erhalten eine Jahresvergütung
+gemäss Ansatz C 8.
 2
 Für jeden erledigten Fall erhalten sie eine Vergütung gemäss Ansatz C 4.
 3
@@ -848,15 +862,15 @@ Umfang
 1
 Die Treueprämie beträgt bei einer Vollzeitbeschäftigung nach
 a.
-10 Dienstjahren 1'500 Fr.,
+10 Dienstjahren CHF 1'500,
 b.
-15 Dienstjahren 2'000 Fr.,
+15 Dienstjahren CHF 2'000,
 c.
-20 Dienstjahren 3'000 Fr.,
+20 Dienstjahren CHF 3'000,
 d.
-25 Dienstjahren 4'000 Fr.,
+25 Dienstjahren CHF 4'000,
 e.
-30, 35, 40 oder 45 Dienstjahren 5'000 Fr.
+30, 35, 40 oder 45 Dienstjahren CHF 5'000.
 2
 Für die Berechnung der Treueprämie ist der durchschnittliche Beschäftigungsgrad während der der Fälligkeit vorausgegangenen 5 Jahre massgebend.
 § 48 *
@@ -914,8 +928,8 @@ Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 3
 …*
 4
-Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz gegenüber Mitarbeitenden, die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben,
-können auf dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
+Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörde aufgrund § 19 Absatz 3 Buchstabe b Personalgesetz gegenüber Mitarbeitenden, die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben, können auf dem Verordnungsweg weitere Kapitalabfindungen festgelegt
+werden. *
 2
 
 § 51
@@ -959,8 +973,8 @@ An den Kanton gehen bis zur Höhe der von ihm bei Krankheit, öffentlicher
 Dienstleistung, Unfall oder Tod erbrachten Leistungen über:
 a.
 Ansprüche der Mitarbeiterinnen und Mitarbeiter oder ihrer Hinterbliebenen
-gegen haftpflichtige Dritte, mit Ausnahme von Genugtuungs- und Integritätsentschädigungsforderungen, wobei der Kanton die Ausstellung einer
-Abtretungsurkunde verlangen kann, wenn die Durchsetzung seiner Rechte dadurch erleichtert wird;
+gegen haftpflichtige Dritte, mit Ausnahme von Genugtuungs- und Integritätsentschädigungsforderungen, wobei der Kanton die Ausstellung einer Abtretungsurkunde verlangen kann, wenn die Durchsetzung seiner
+Rechte dadurch erleichtert wird;
 b.
 Ansprüche der Mitarbeiterin oder des Mitarbeiters auf Taggelder der Unfall- oder Invalidenversicherung oder einer kollektiven Krankentaggeldversicherung des Kantons, solange der vertraglich vereinbarte Lohn weiterbezahlt wird;
 c.
@@ -1708,6 +1722,26 @@ geändert
 
 GS 37.57
 
+17.06.2010
+
+01.08.2015
+
+§ 5 Abs. 3
+
+aufgehoben
+
+GS 2015.035
+
+17.06.2010
+
+01.08.2015
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2015.035
+
 25.11.2010
 
 01.07.2011
@@ -2038,6 +2072,73 @@ totalrevidiert
 
 GS 37.885
 
+07.02.2013
+
+01.08.2015
+
+Ingress
+
+geändert
+
+GS 38.0060
+
+07.02.2013
+
+01.08.2015
+
+§ 5 Abs. 1, lit. a.
+
+geändert
+
+GS 38.0060
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+28
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+07.02.2013
+
+01.08.2015
+
+§ 5 Abs. 1, lit. b.
+
+geändert
+
+GS 38.0060
+
+07.02.2013
+
+01.08.2015
+
+§ 34 Abs. 1bis
+
+geändert
+
+GS 38.0060
+
+07.02.2013
+
+01.08.2015
+
+Anhang 3
+
+Inhalt geändert
+
+GS 38.0060
+
 16.05.2013
 
 01.01.2015
@@ -2077,23 +2178,6 @@ GS 38.0281
 aufgehoben
 
 GS 38.0281
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-28
-Beschluss
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 16.05.2013
 
@@ -2324,6 +2408,16 @@ geändert
 
 GS 34.1085
 
+Ingress
+
+07.02.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0060
+
 §3
 
 16.01.2014
@@ -2384,6 +2478,26 @@ totalrevidiert
 
 GS 37.885
 
+§ 5 Abs. 1, lit. a.
+
+07.02.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0060
+
+§ 5 Abs. 1, lit. b.
+
+07.02.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0060
+
 § 5 Abs. 1, lit. e.
 
 28.11.2013
@@ -2443,6 +2557,16 @@ GS 38.315
 geändert
 
 GS 38.315
+
+§ 5 Abs. 3
+
+17.06.2010
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.035
 
 § 5a
 
@@ -2644,6 +2768,23 @@ totalrevidiert
 
 GS 35.310
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 23
 
 17.11.2011
@@ -2683,23 +2824,6 @@ GS 35.310
 aufgehoben
 
 GS 37.391
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-30
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 27
 
@@ -2891,6 +3015,16 @@ eingefügt
 
 GS 35.882
 
+§ 34 Abs. 1bis
+
+07.02.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0060
+
 § 34 Abs. 2
 
 22.03.2012
@@ -3061,6 +3195,23 @@ eingefügt
 
 GS 34.871
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 50
 
 17.11.2011
@@ -3110,23 +3261,6 @@ GS 37.888
 aufgehoben
 
 GS 38.0281
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-31
-Element
-
-Beschluss
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 50a Abs. 2
 
@@ -3287,6 +3421,26 @@ Anhang 2
 Name und Inhalt geändert
 
 GS 2014.127
+
+Anhang 3
+
+17.06.2010
+
+01.08.2015
+
+Inhalt geändert
+
+GS 2015.035
+
+Anhang 3
+
+07.02.2013
+
+01.08.2015
+
+Inhalt geändert
+
+GS 38.0060
 
 Anhang 3
 
@@ -10192,6 +10346,14 @@ In Kraft seit
 
 Bemerkungen
 
+17.06.2010
+
+2015.035
+
+01.08.2015
+
+LRV 2009/351
+
 10.12.2014
 
 2014.127
@@ -10229,6 +10391,14 @@ LRV 2012/176
 01.07.2013
 
 wg. Personalpolitik, -strategie
+
+07.02.2013
+
+38.0060
+
+01.08.2015
+
+LRV 2012/225
 
 29.03.2012
 
@@ -10326,6 +10496,7 @@ mit EG StPO
 
 Traktandum 6; LRV 2009-220
 
+2
 07.05.2009
 
 36.1222
@@ -10338,7 +10509,6 @@ Traktandum 6; LRV 2009-220
 
 01.07.2009
 
-2
 05.06.2008
 
 36.672
