@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.135"
 title: "Aufnahmereglement für die Fachmittelschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/77172/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/77174/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15472"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 414.135
 Aufnahmereglement für die
 Fachmittelschule
-Vom 7. September 2012 (Stand 1. August 2013)
+Vom 7. September 2012 (Stand 1. August 2015)
 
 Das Departement für Bildung und Kultur
 gestützt auf § 9 Absatz 3 des Mittelschulgesetzes vom 29. Juni 2005 1) und
@@ -127,7 +127,14 @@ Das Amt übt die Aufsicht über das Aufnahmeverfahren aus.
 2
 Für die Durchführung der Aufnahmeprüfung sind folgende Teams zu bilden:
 a)
-ein Team für die Leitung der Aufnahmeprüfung (Organisationsteam);
+ein
+Team
+für
+die
+Leitung
+der
+Aufnahmeprüfung
+(Organisationsteam);
 b)
 ein Team pro Prüfungsfach für die Erstellung der Prüfungsarbeiten
 (Erstellungsteams);
@@ -167,22 +174,30 @@ Die Korrekturteams unterstehen der Leitung des Erstellungsteams des jeweiligen F
 
 3. Ausserordentliche Aufnahmen
 § 16
-Übertritt aus schweizerischen Mittelschulen
+Übertritt aus dem kantonalen Gymnasium*
 1
-Wer bei der Anmeldung das Verfahren für die Aufnahme in eine schweizerische Mittelschule bestanden hat oder wer in einer schweizerischen Mittelschule definitiv promoviert ist, wird ohne weiteres Verfahren in die
-Fachmittelschule aufgenommen.
-
+Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer
+solothurnischen Mittelschule definitiv promoviert ist, wird ohne weiteres
+Verfahren in die Fachmittelschule aufgenommen.*
+2
+Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer
+solothurnischen Mittelschule provisorisch promoviert ist, absolviert die
+Aufnahmeprüfung.*
 3
 
 414.135
 § 17
 
-Übertritt aus anderen schweizerischen oder ausländischen Schulen der Sekundarstufe II
+Übertritt aus anderen schweizerischen Schulen oder ausländischen Schulen*
 1
-Aus einer anderen schweizerischen oder ausländischen Schule der Sekundarstufe II wird aufgenommen, wer die Aufnahmebedingungen erfüllt. Es
-kann eine Prüfung durchgeführt werden.
+Aus einer anderen schweizerischen Schule wird ohne weiteres Verfahren
+aufgenommen, wer die Aufnahmebedingungen für die Fachmittelschule
+im Herkunftskanton erfüllt.*
 2
-Die Abteilungsleitung der Fachmittelschule legt die individuellen Bedingungen fest und entscheidet über die Aufnahme.
+Wer aus einer ausländischen Schule eintreten will, hat den Nachweis für
+einen genügenden Wissensstand zu erbringen. Die Abteilungsleitung der
+Fachmittelschule legt die individuellen Bedingungen fest und entscheidet
+über die Aufnahme. Es kann eine Prüfung durchgeführt werden.*
 § 18
 Aufnahme in ein höheres Semester
 1
@@ -212,3 +227,107 @@ Inkrafttreten am 1. August 2013.
 Publiziert im Amtsblatt vom 14. September 2012.
 
 4
+
+414.135
+* Änderungstabelle - Nach Beschluss
+Beschluss
+31.03.2015
+
+Inkrafttreten
+01.08.2015
+
+Element
+§ 16
+
+31.03.2015
+31.03.2015
+31.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 17
+
+31.03.2015
+31.03.2015
+
+01.08.2015
+01.08.2015
+
+§ 17 Abs. 1
+§ 17 Abs. 2
+
+Änderung
+Sachüberschrift
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2015, 15
+GS 2015, 15
+GS 2015, 15
+GS 2015, 15
+GS 2015, 15
+GS 2015, 15
+
+5
+
+414.135
+* Änderungstabelle - Nach Artikel
+Element
+§ 16
+
+Beschluss
+31.03.2015
+
+Inkrafttreten
+01.08.2015
+
+§ 16 Abs. 1
+§ 16 Abs. 2
+§ 17
+
+31.03.2015
+31.03.2015
+31.03.2015
+
+01.08.2015
+01.08.2015
+01.08.2015
+
+§ 17 Abs. 1
+§ 17 Abs. 2
+
+31.03.2015
+31.03.2015
+
+01.08.2015
+01.08.2015
+
+6
+
+Änderung
+Sachüberschrift
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2015, 15
+GS 2015, 15
+GS 2015, 15
+GS 2015, 15
+GS 2015, 15
+GS 2015, 15
