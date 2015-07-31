@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.114"
 title: "Verordnung über die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/79777/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/79778/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16098"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung über die gymnasialen
 Maturitätsschulen*
 (Gymnasiumsverordnung; GymV)
-Vom 30. Juni 1997 (Stand 1. August 2013)
+Vom 30. Juni 1997 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Solothurn
 in Ausführung der Verordnung über die Anerkennung von gymnasialen
@@ -36,8 +36,8 @@ den Bestimmungen dieser Verordnung abweichen.
 § 2
 Zweisprachiger Maturitätslehrgang*
 1
-Die kantonalen Mittelschulen können einen zweisprachigen Maturitätslehrgang anbieten, welcher der Verordnung vom 15. Februar 1995 über
-die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)5) entspricht.*
+Die kantonalen Mittelschulen können einen zweisprachigen Maturitätslehrgang anbieten, welcher der Verordnung vom 15. Februar 1995 über die
+Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)5) entspricht.*
 2
 Das Departement entscheidet über die Führung von zweisprachigen Gymnasialklassen.*
 
@@ -238,7 +238,7 @@ für das Gymnasium.*
 Besoldungswirksame Lektionen
 1
 Für den vierjährigen Maturitätslehrgang stehen den Schulen pro Klasse
-im Durchschnitt höchstens 158 Jahreswochenstunden für den ordentlichen
+im Durchschnitt höchstens 156 Jahreswochenstunden für den ordentlichen
 Unterricht und für die Freifächer (ohne Instrumentalunterricht und Kunstbetrachtung) zur Verfügung.*
 2
 Bei Klassen mit verschiedenen Schwerpunktfächern kann die Zahl der besoldungswirksamen Lektionen um höchstens drei Jahreswochenstunden
@@ -257,10 +257,10 @@ den Gymnasien.*
 4
 
 414.114
-Die Schulen unterstützen die Schüler und Schülerinnen bei der Wahl ihres
-Ausbildungsganges und ihrer späteren Studienrichtung.*
 2
 
+Die Schulen unterstützen die Schüler und Schülerinnen bei der Wahl ihres
+Ausbildungsganges und ihrer späteren Studienrichtung.*
 § 18
 Weiterbildung der Lehrpersonen*
 1
@@ -278,7 +278,8 @@ Inkraftsetzung
 1
 Diese Verordnung tritt auf den 1. August 1998 in Kraft. Sie gilt aufsteigend für alle Klassen, die ab diesem Zeitpunkt den vierjährigen Ausbildungsgang zur Maturität beginnen. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 2
-Für die höheren Klassen ist bis 31. Januar 2002 das bisherige Recht massgebend.
+Für die höheren Klassen ist bis 31. Januar 2002 das bisherige Recht
+massgebend.
 § 21*
 
 …
@@ -439,14 +440,17 @@ Erlasstitel
 02.04.2013
 02.04.2013
 02.04.2013
+03.06.2014
 
 01.08.2013
 01.08.2013
 01.08.2013
+01.08.2015
 
 § 18 Abs. 1
 § 21
 § 22
+§ 15 Abs. 1
 
 6
 
@@ -499,6 +503,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 2013, 10
@@ -524,6 +529,7 @@ GS 2013, 10
 GS 2013, 10
 GS 2013, 10
 GS 2013, 10
+GS 2014, 25
 
 414.114
 * Änderungstabelle - Nach Artikel
@@ -579,6 +585,7 @@ Inkrafttreten
 § 14 Abs. 1
 § 14 Abs. 2
 § 15 Abs. 1
+§ 15 Abs. 1
 § 15 Abs. 2
 § 16
 § 16 Abs. 3
@@ -615,6 +622,7 @@ Inkrafttreten
 02.04.2013
 06.05.2008
 27.04.2010
+03.06.2014
 11.04.2000
 02.04.2013
 11.04.2000
@@ -651,6 +659,7 @@ Inkrafttreten
 01.08.2013
 01.08.2008
 01.08.2010
+01.08.2015
 01.08.2000
 01.08.2013
 01.08.2000
@@ -714,6 +723,7 @@ geändert
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -744,6 +754,7 @@ GS 2013, 10
 GS 2013, 10
 GS 2013, 10
 GS 2013, 10
+GS 2014, 25
 GS 2013, 10
 GS 2013, 10
 GS 2013, 10
