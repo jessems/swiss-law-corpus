@@ -3,480 +3,166 @@ jurisdiction: "BS"
 number: "164.520"
 title: "Verordnung betreffend Festlegung der Löhne von Lehrpersonen als Aushilfen sowie für Stellvertretungen"
 lang: "de"
-version: "2003-08-01"
-source: "https://www.lexfind.ch/tolv/17463/de"
+version: "2015-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/164.520/versions/3519/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4030"
-format: "pdf"
+format: "lexwork"
 ---
 
-Löhne für Aushilfslehrpersonen: Verordnung
-
 164.520
 
-Verordnung betreffend Festlegung der Löhne von
-Lehrpersonen als Aushilfen sowie für Stellvertretungen
-Vom 23. September 2003 (Stand 1. August 2003)
+Verordnung betreffend Festlegung der Löhne von Lehrpersonen als Aushilfen sowie für Stellvertretungen
+
+Vom 23. September 2003 (Stand 1. August 2015)
+
 Der Regierungsrat des Kantons Basel-Stadt
-erlässt, gestützt auf § 8 Abs. 3 des Lohngesetzes vom 18. Januar
-1995 1), folgende Verordnung:
 
-I. Allgemeines
-§ 1.
+erlässt, gestützt auf § 8 Abs. 3 des Lohngesetzes vom 18. Januar 1995[^1], folgende Verordnung:
 
-Geltungsbereich
+# I. Allgemeines
 
-Diese Verordnung regelt die Entlöhnung der Aushilfen und Stellvertretungen an den Schulen des Kantons Basel-Stadt.
-1
+###### § 1 Geltungsbereich
 
-§ 2.
+<sup>1</sup> Diese Verordnung regelt die Entlöhnung der Aushilfen und Stellvertretungen an den vom Kanton Basel-Stadt geführten Schulen. \*
 
-Definitionen
+###### § 2 Definitionen
 
-Aushilfen werden gemäss § 96 des Schulgesetzes eingestellt, wenn
-eine freigewordene oder neu geschaffene Stelle nicht mit einer Lehrperson besetzt werden kann, welche ein für die Stufe und Schulart
-entsprechendes Lehrdiplom erworben hat.
-1
+<sup>1</sup> Aushilfen werden gemäss § 96 des Schulgesetzes eingestellt, wenn eine freigewordene oder neu geschaffene Stelle nicht mit einer Lehrperson besetzt werden kann, welche ein für die Stufe und Schulart entsprechendes Lehrdiplom erworben hat.
 
-§ 3.
-Stellvertretungen werden gemäss § 97 Schulgesetz eingesetzt bei Erkrankungen von Lehrpersonen oder falls aus anderen Gründen der
-Unterricht eingestellt werden müsste.
-1
+###### § 3
 
-§ 4.
+<sup>1</sup> Stellvertretungen werden gemäss § 97 Schulgesetz eingesetzt bei Erkrankungen von Lehrpersonen oder falls aus anderen Gründen der Unterricht eingestellt werden müsste.
 
-Entscheid
+###### § 4 Entscheid
 
-Über die Einreihung von Aushilfen und Stellvertretungen, die durch
-diese Verordnung nicht erfasst werden, entscheidet abschliessend das
-Erziehungsdepartement auf Antrag der Anstellungsbehörde.
-1
+<sup>1</sup> Über die Einreihung von Aushilfen und Stellvertretungen, die durch diese Verordnung nicht erfasst werden, entscheidet abschliessend das Erziehungsdepartement auf Antrag der Anstellungsbehörde.
 
-1)
+# II. Aushilfen
 
-SG 164.100.
+###### § 5 Löhne von an Volks- und Mittelschulen und in Schulheimen angestellten Aushilfen \*
 
-1
+<sup>1</sup> … \*
 
-164.520
+<sup>1<sup>bis</sup></sup> Aushilfen werden entsprechend ihrem Ausbildungsstand und den Diplomen, über die sie verfügen, wie folgt eingereiht: \*
 
-Staatspersonal: Löhne und Entschädigungen
+- a) Auf der Primarstufe (1. bis 8. Schuljahr) sowie an den Schulen in den kantonalen Schulheimen:
+  -  mit stufenfremdem Lehrdiplom: eine Lohnklasse unterhalb der Lohnklasse der betreffenden Funktion;
+  -  ohne Lehrdiplom für die betreffende Funktion: drei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  wenn sie als schulische Heilpädagogin oder schulischer Heilpädagoge angestellt sind, mit Stufenlehrdiplom, jedoch ohne Master-Diplom in schulischer Heilpädagogik: in die Lohnklasse der Regellehrperson für die betreffende Funktion.
+- b) Auf der Sekundarstufe I (9. bis 11. Schuljahr):
+  -  mit stufenfremdem Lehrdiplom: eine Lohnklasse unterhalb der Lohnklasse der betreffenden Funktion;
+  -  mit Master-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: zwei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  mit Bachelor-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: drei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  ohne Lehrdiplom und ohne Fachausbildung für die betreffende Funktion: vier Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  wenn sie als schulische Heilpädagogin oder schulischer Heilpädagoge angestellt sind, mit Lehrdiplom, jedoch ohne Master-Diplom in schulischer Heilpädagogik: in die Lohnklasse der Regellehrperson für die betreffende Funktion.
+- c) Auf der Sekundarstufe II (12. bis 15. Schuljahr):
+  -  mit Lehrdiplom für die Sekundarstufe I: eine Lohnklasse unterhalb der Lohnklasse der betreffenden Funktion;
+  -  mit Master-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: zwei Lohnklassen unterhalb der betreffenden Funktion;
+  -  mit Bachelor-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: drei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+  -  ohne Lehrdiplom und ohne Fachausbildung für die betreffende Funktion: fünf Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion.
 
-II. Aushilfen
-§ 5.
+###### § 6 Löhne von an Berufsfachschulen für den allgemeinbildenden Unterricht angestellten Aushilfen \*
 
-Löhne von Lehrpersonen mit fehlender / unvollständiger
-Ausbildung an Schulen für Allgemeinbildung
+<sup>1</sup> … \*
 
-Die als Aushilfen angestellten Lehrpersonen werden entsprechend
-ihrem Ausbildungsstand mit einem Lohn, der maximal 5 Lohnklassen
-(LK) unter der Ziel-Lohnklasse liegt, eingereiht:
-1
+<sup>1<sup>bis</sup></sup> An den Berufsfachschulen werden Aushilfen für den allgemeinbildenden Unterricht entsprechend ihrem Ausbildungsstand und den Diplomen, über die sie verfügen, wie folgt eingereiht: \*
 
-Schulstufe
+- a) mit Lehrdiplom, jedoch ohne Fachausbildung für die betreffende Funktion: zwei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+- b) mit Master-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: zwei Lohnklassen unterhalb der Lohnklasse der betreffenden Funktion;
+- c) mit Bachelor-Diplom, jedoch ohne Lehrdiplom für die betreffende Funktion: vier Lohnklassen unterhalb der betreffenden Funktion;
+- d) ohne Lehrdiplom und ohne Fachausbildung für die betreffende Funktion: fünf Lohnklassen unterhalb der betreffenden Funktion.
 
-Ausbildung der Aushilfe
+###### § 7
 
-Kindergarten
+<sup>1</sup> Die an Berufschulen als Aushilfen für berufskundlichen Unterricht angestellten Personen werden entsprechend ihrer Ausbildung analog den Lehrpersonen im berufskundlichen Unterricht eingereiht, mit Stufenkorrektur bei fehlender pädagogischer Qualifikation.
 
-– ohne Lehrdiplom
+###### § 8 Stufenanstieg
 
-Kindergarten mit
-heilpädagogischem
-Auftrag
+<sup>1</sup> Der Stufenanstieg erfolgt gemäss den Bestimmungen des Lohngesetzes.
 
-– Kindergarten-Lehr- LK 12
-person ohne Diplom
-für Heilpädagogik in
-Vorschulbereich
+<sup>2</sup> Die Berechnung der Stufe erfolgt ab Stufe 0A.
 
-Primarschule
+<sup>3</sup> Nach Abschluss eines anerkannten Diploms wird die Stufe neu berechnet.
 
-– ohne Lehrdiplom
+# III. Stellvertretungen
 
-LK 11
+###### § 9 Stellvertreter, Stellvertreterinnen im Monatslohn
 
-– Lehrdiplom Kindergarten/Primarschulunterstufe (BasisstufenLehrperson) in der 1.
-bis 4. Primarklasse
+<sup>1</sup> Die als Stellvertreter und Stellvertreterinnen angestellten Lehrpersonen werden wie die Aushilfen eingereiht, sofern die Ausbildung fehlt oder unvollständig ist.
 
-LK 13
+###### § 10 Stellvertreter und Stellvertreterinnen im Stundenlohn
 
-LK 10
+<sup>1</sup> Für die Ansätze pro Stunde der als Stellvertretungen angestellten Lehrpersonen gelten die gleichen Lohnklassen wie für die Stellvertreter und Stellvertreterinnen im Monatslohn. Der Ansatz pro Stunde bezieht sich auf eine Lektion à 45 Minuten.
 
-– Unterricht in Textil- LK 11
-arbeit und Werken
-ohne Lehrdiplom
-– Orientierungs- und
-Weiterbildungsschule
-I, Schule für
-Brückenangebote
-(SBA) – ohne Lehrdiplom
+<sup>2</sup> Massgebend für die Ermittlung des Stundenansatzes ist die festgelegte Pflichtlektionenzahl der auszuübenden Funktion.
 
-– ohne Lehrdiplom
-LK 12
-und fachwissenschaftlichen Abschluss,
-ohne Universitätsoder Berufsabschluss
-– ohne Lehrdiplom
-LK 13
-und fachwissenschaftlichen Abschluss, mit
-Universitäts- oder
-Berufsabschluss
-– Unterricht in Textil- LK 11
-arbeit und Werken
-oder Hauswirtschaft
-ohne Lehrdiplom
-– Lehrdiplom als Pri- LK 15
-marschullehrperson
+###### § 11
 
-2
+<sup>1</sup> Der Ansatz pro Lektion für Stellvertretungen mit fehlender / unvollständiger Ausbildung entspricht der Stufe 0A in der entsprechenden Lohnklasse.
 
-164.520
+###### § 12
 
-Löhne für Aushilfslehrpersonen: Verordnung
+<sup>1</sup> Die Ansätze pro Lektion für Stellvertretungen von Lehrpersonen mit anerkannter, vollständiger Ausbildung werden auf Grund der Bruttolöhne der Funktionseinreihung gemäss nachfolgender Tabelle berechnet:
 
-Schulstufe
+|  | Kindergarten / Primar | Sek I | Sek II |
+|---|---|---|---|
+| Bis zum 24. Altersjahr | Stufe B | – | – |
+| Ab 25. Altersjahr | Stufe C | Stufe B | Stufe A |
+| Ab 29. Altersjahr | Stufe 2 | Stufe C | Stufe B |
+| Ab 33. Altersjahr | Stufe 5 | Stufe 2 | Stufe 3 |
+| Ab 37. Altersjahr | Stufe 8 | Stufe 5 | Stufe 4 |
+| Ab 41. Altersjahr | Stufe 11 | Stufe 8 | Stufe 7 |
+| Ab 45. Altersjahr | Stufe 13 | Stufe 11 | Stufe 10 |
 
-Ausbildung der Aushilfe
-– fachwissenschaftli- LK 14
-cher Abschluss für
-die Sekundarstufe I
-(SLA I) – Ausbildung
-in 3 Fächern
-– Sportunterricht
-ohne Lehrdiplom
+<sup>2</sup> Der höhere Ansatz gilt ab dem Kalenderjahr, in dem das oben erwähnte Alter vollendet wird.
 
-Obere Schulen
+<sup>3</sup> Der berechnete Ansatz pro Lektion orientiert sich am entsprechenden Stundenansatz für die gleiche Lohnklasse und Stufe. Der berechnete Ansatz pro Stunde umfasst die Unterrichtszeit sowie deren Vorund Nachbereitung.
 
-LK 11
+# IV. Übergangsbestimmung
 
-– ohne Lehrdiplom
-LK 13
-und fachwissenschaftlichen Abschluss,
-ohne Universitätsoder Berufsabschluss
-– ohne Lehrdiplom
-LK 14
-und fachwissenschaftlichen Abschluss, mit
-Universitäts- oder
-Berufsabschluss
-– fachwissenschaftlicher Abschluss (Lizentiat, Diplom, Master) für die Sekundarstufe II (SLA II,
-HLA) – Ausbildung
-in
-– zwei Fächern
+###### § 13
 
-LK 16
+<sup>1</sup> Für alle Personen, welche vor Wirksamwerden dieser Verordnung dem Geltungsbereich der Verordnung betreffend Festlegung der Löhne für Vikare mit festem Pensum ohne Lehrerdiplom sowie Festlegung der Ansätze für freie Vikare vom 19. April 1971 unterstanden, gilt der frankenmässige Besitzstand.
 
-– einem Fach
+<sup>2</sup> Diese Regelung gilt nicht für diejenigen Personen, welche vor Wirksamwerden dieser Verordnung im Stundenlohn entlöhnt wurden. \*
 
-LK 15
+# V. Aufhebung von Erlassen
 
-– Lehrdiplom SLA I
-(zusätzlich Stufenkorrektur für fehlende Ausbildung im
-A2)
+###### § 14
 
-LK 17
+<sup>1</sup> Auf den Zeitpunkt der Wirksamkeit dieser Verordnung wird die Verordnung betreffend Festlegung der Löhne für Vikare mit festem Pensum ohne Lehrerdiplom sowie Festlegung der Ansätze für freie Vikare vom 19. April 1971 aufgehoben.
 
-– Sportunterricht mit LK 15
-dem Eidg. Turn- und
-Sportlehrer/innen –
-Diplom 1
+Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1. August 2003 wirksam.[^2]
 
-Kleinklassen Primarstufe
+KB 27.09.2003
 
-– Sportunterricht
-ohne Lehrdiplom
+# Änderungstabelle - Nach Beschluss
 
-LK 12
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 23.09.2003 | 01.08.2003 | Erlass | Erstfassung | KB 27.09.2003 |
+| 17.02.2004 | 01.08.2003 | § 13 Abs. 2 | eingefügt | - |
+| 07.07.2015 | 01.08.2015 | § 1 Abs. 1 | geändert | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 5 | Titel geändert | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 5 Abs. 1 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 5 Abs. 1<sup>bis</sup> | eingefügt | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 6 | Titel geändert | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 6 Abs. 1 | aufgehoben | KB 15.07.2015 |
+| 07.07.2015 | 01.08.2015 | § 6 Abs. 1<sup>bis</sup> | eingefügt | KB 15.07.2015 |
 
-– ohne Lehrdiplom
+# Änderungstabelle - Nach Artikel
 
-LK 12
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.09.2003 | 01.08.2003 | Erstfassung | KB 27.09.2003 |
+| § 1 Abs. 1 | 07.07.2015 | 01.08.2015 | geändert | KB 15.07.2015 |
+| § 5 | 07.07.2015 | 01.08.2015 | Titel geändert | KB 15.07.2015 |
+| § 5 Abs. 1 | 07.07.2015 | 01.08.2015 | aufgehoben | KB 15.07.2015 |
+| § 5 Abs. 1<sup>bis</sup> | 07.07.2015 | 01.08.2015 | eingefügt | KB 15.07.2015 |
+| § 6 | 07.07.2015 | 01.08.2015 | Titel geändert | KB 15.07.2015 |
+| § 6 Abs. 1 | 07.07.2015 | 01.08.2015 | aufgehoben | KB 15.07.2015 |
+| § 6 Abs. 1<sup>bis</sup> | 07.07.2015 | 01.08.2015 | eingefügt | KB 15.07.2015 |
+| § 13 Abs. 2 | 17.02.2004 | 01.08.2003 | eingefügt | - |
 
-3
-
-164.520
-
-Staatspersonal: Löhne und Entschädigungen
-
-Schulstufe
-
-Ausbildung der Aushilfe
-– Lehrdiplom für die LK 14
-Primarstufe ohne Diplom in schulischer
-Heilpädagogik (SHPDiplom)
-
-Kleinklassen
-OS/WBS-Stufe
-
-– ohne Lehrdiplom
-
-LK 13
-
-– Lehrdiplom für die LK 17
-Primarstufe mit SHPDiplom
-
-Heim- und Sonderschulen
-
-– Lehrdiplom SLA I
-ohne SHP-Diplom
-auf OS/WBS-Stufe
-
-LK 16
-
-– Lehrdiplom für die
-Primarstufe ohne
-SHP-Diplom
-
-LK 15
-
-– Kindergarten-Lehr- LK 12
-person ohne Diplom
-für Heilpädagogik im
-Vorschulbereich
-– ohne Diplom für
-allgemeinbildenden
-Unterricht
-§ 6.
-
-LK 12
-
-Löhne von Lehrpersonen mit fehlender / unvollständiger
-Ausbildung an Berufsschulen
-
-Die als Aushilfen angestellten Lehrpersonen im Allgemeinbildenden
-Unterricht an den Berufsschulen werden entsprechend ihrem Ausbildungsstand mit einem Lohn, der maximal 5 LK unter der Ziel-LK
-liegt, eingereiht:
-1
-
-Schulstufe
-
-Ausbildung der Aushilfe
-
-Niveau Berufslehre
-
-– ohne Lehrdiplom
-LK 13
-und fachwissenschaftlichen Abschluss
-– fachwissenschaftli- LK 15
-cher Abschluss für
-die Sekundarstufe I
-(SLA I) – Ausbildung
-in 3 Fächern
-
-4
-
-164.520
-
-Löhne für Aushilfslehrpersonen: Verordnung
-
-Schulstufe
-
-Ausbildung der Aushilfe
-– fachwissenschaftli- LK 15
-cher Abschluss (Lizentiat, Diplom, Master) für die Sekundarstufe II (SLA II,
-HLA) – Ausbildung
-in 2 Fächern
-– Sportunterricht mit LK 15
-Eidg. Turn- und
-Sportlehrer/innen-Diplom 1
-– Primarschul-Lehr- LK 15
-person, in Ausbildung
-zur Berufsschul-Lehrperson
-
-Niveau Berufsmaturität
-
-– ohne Lehrdiplom
-LK 13
-und fachwissenschaftlichen Abschluss
-– fachwissenschaftli- LK 16
-cher Abschluss (Lizentiat, Diplom, Master) für die Sekundarstufe II (SLA II,
-HLA) – Ausbildung
-in 2 Fächern
-– Lehrdiplom SLA I
-(zusätzlich Stufenkorrektur für fehlende Ausbildung im
-A2)
-
-Niveau Tertiärstufe
-
-LK 17
-
-– ohne Lehrdiplom
-LK 13
-und fachwissenschaftlichen Abschluss
-– fachwissenschaftli- LK 16
-cher Abschluss (Lizentiat, Diplom, Master) für die Sekundarstufe II (SLA II,
-HLA) – Ausbildung
-in 2 Fächern
-
-5
-
-164.520
-
-Staatspersonal: Löhne und Entschädigungen
-
-Schulstufe
-
-Ausbildung der Aushilfe
-– fachwissenschaftli- LK 16
-cher Abschluss für
-die Sekundarstufe I
-(SLA I) – Ausbildung
-in 3 Fächern
-– Lehrdiplom SLA I
-(zusätzlich Stufenkorrektur für fehlende Ausbildung im
-A2)
-
-LK 17
-
-§ 7.
-Die an Berufschulen als Aushilfen für berufskundlichen Unterricht
-angestellten Personen werden entsprechend ihrer Ausbildung analog
-den Lehrpersonen im berufskundlichen Unterricht eingereiht, mit
-Stufenkorrektur bei fehlender pädagogischer Qualifikation.
-1
-
-§ 8.
-
-Stufenanstieg
-
-Der Stufenanstieg erfolgt gemäss den Bestimmungen des Lohngesetzes.
-2
-Die Berechnung der Stufe erfolgt ab Stufe 0A.
-3
-Nach Abschluss eines anerkannten Diploms wird die Stufe neu berechnet.
-1
-
-III. Stellvertretungen
-§ 9.
-
-Stellvertreter, Stellvertreterinnen im Monatslohn
-
-Die als Stellvertreter und Stellvertreterinnen angestellten Lehrpersonen werden wie die Aushilfen eingereiht, sofern die Ausbildung
-fehlt oder unvollständig ist.
-1
-
-§ 10.
-
-Stellvertreter und Stellvertreterinnen im Stundenlohn
-
-Für die Ansätze pro Stunde der als Stellvertretungen angestellten
-Lehrpersonen gelten die gleichen Lohnklassen wie für die Stellvertreter und Stellvertreterinnen im Monatslohn. Der Ansatz pro Stunde
-bezieht sich auf eine Lektion à 45 Minuten.
-2
-Massgebend für die Ermittlung des Stundenansatzes ist die festgelegte Pflichtlektionenzahl der auszuübenden Funktion.
-1
-
-6
-
-164.520
-
-Löhne für Aushilfslehrpersonen: Verordnung
-
-§ 11.
-Der Ansatz pro Lektion für Stellvertretungen mit fehlender / unvollständiger Ausbildung entspricht der Stufe 0A in der entsprechenden
-Lohnklasse.
-1
-
-§ 12.
-Die Ansätze pro Lektion für Stellvertretungen von Lehrpersonen
-mit anerkannter, vollständiger Ausbildung werden auf Grund der
-Bruttolöhne der Funktionseinreihung gemäss nachfolgender Tabelle
-berechnet:
-1
-
-Kindergarten /
-Primar
-
-Sek I
-
-Sek II
-
-Bis zum 24. Altersjahr
-
-Stufe B
-
-–
-
-–
-
-Ab 25. Altersjahr
-
-Stufe C
-
-Stufe B
-
-Stufe A
-
-Ab 29. Altersjahr
-
-Stufe 2
-
-Stufe C
-
-Stufe B
-
-Ab 33. Altersjahr
-
-Stufe 5
-
-Stufe 2
-
-Stufe 3
-
-Ab 37. Altersjahr
-
-Stufe 8
-
-Stufe 5
-
-Stufe 4
-
-Ab 41. Altersjahr
-
-Stufe 11
-
-Stufe 8
-
-Stufe 7
-
-Ab 45. Altersjahr
-
-Stufe 13
-
-Stufe 11
-
-Stufe 10
-
-Der höhere Ansatz gilt ab dem Kalenderjahr, in dem das oben erwähnte Alter vollendet wird.
-3
-Der berechnete Ansatz pro Lektion orientiert sich am entsprechenden Stundenansatz für die gleiche Lohnklasse und Stufe. Der berechnete Ansatz pro Stunde umfasst die Unterrichtszeit sowie deren
-Vorund Nachbereitung.
-2
-
-7
-
-164.520
-
-Staatspersonal: Löhne und Entschädigungen
-
-IV. Übergangsbestimmung
-§ 13.
-Für alle Personen, welche vor Wirksamwerden dieser Verordnung
-dem Geltungsbereich der Verordnung betreffend Festlegung der Löhne für Vikare mit festem Pensum ohne Lehrerdiplom sowie Festlegung der Ansätze für freie Vikare vom 19. April 1971 unterstanden,
-gilt der frankenmässige Besitzstand.
-2
-Diese Regelung gilt nicht für diejenigen Personen, welche vor Wirksamwerden dieser Verordnung im Stundenlohn entlöhnt wurden. 2)
-1
-
-V. Aufhebung von Erlassen
-§ 14.
-Auf den Zeitpunkt der Wirksamkeit dieser Verordnung wird die Verordnung betreffend Festlegung der Löhne für Vikare mit festem Pensum ohne Lehrerdiplom sowie Festlegung der Ansätze für freie Vikare vom 19. April 1971 aufgehoben.
-1
-
-Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den 1.
-August 2003 wirksam. 3)
-
-§ 13 Abs. 2 beigefügt durch RRB vom 17. 2. 2004 (wirksam seit 1. 8. 2003, pu bliziert am 21. 2. 2004).
-3)
-Publiziert am 27. 9. 2003.
-2)
-
-8
+[^1]: SG 164.100.
+[^2]: Publiziert am 27. 9. 2003.
