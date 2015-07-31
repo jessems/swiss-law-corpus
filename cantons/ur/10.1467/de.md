@@ -1,285 +1,189 @@
 ---
 jurisdiction: "UR"
 number: "10.1467"
-title: "REGLEMENT über die Absenzen und Beurlaubungen für Schülerinnen und Schüler"
+title: "Reglement über die Absenzen und Beurlaubungen für Schülerinnen und Schüler"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/86553/de"
+version: "2015-08-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.1467/versions/888/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17599"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.1467
-REGLEMENT
-über die Absenzen und Beurlaubungen für Schülerinnen und Schüler
-(vom 28. Juni 2000 1 ; Stand am 1. Januar 2012)
 
-Der Erziehungsrat des Kantons Uri,
-gestützt auf Artikel 24 Absatz 4 und 25 Absatz 5 der Schulverordnung 2 ,
+Reglement<br>über die Absenzen und Beurlaubungen für Schülerinnen und Schüler
+
+Vom 28.06.2000 (Stand 01.08.2015)
+
+Der Erziehungsrat,
+
+gestützt auf Artikel 24 Absatz 4 und 25 Absatz 5 der Schulverordnung (RB 10.1115),
+
 beschliesst:
-1. Kapitel:
 
-ALLGEMEINE BESTIMMUNGEN
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Gegenstand
 
-Gegenstand
+<sup>1</sup> Dieses Reglement regelt die Absenzen und Beurlaubungen für alle Schülerinnen und Schüler, die der Schulgesetzgebung unterstehen.
 
-1 Dieses Reglement regelt die Absenzen und Beurlaubungen für alle Schü-
+<sup>2</sup> Die besonderen Bestimmungen der Schulgesetzgebung bleiben vorbehalten.
 
-lerinnen und Schüler, die der Schulgesetzgebung unterstehen.
-2 Die besonderen Bestimmungen der Schulgesetzgebung bleiben vorbehal-
+# 2 Absenzen
 
-ten.
-2. Kapitel:
+###### Artikel 2 Verfahren
 
-ABSENZEN
+<sup>1</sup> Die Eltern melden die Absenzen unverzüglich der zuständigen Lehrperson und begründen sie.
 
-Artikel 2
+<sup>2</sup> Die Meldung kann mündlich oder schriftlich erfolgen.
 
-Verfahren
+<sup>3</sup> Bei einer Absenz von mehr als fünf Schultagen haben die Eltern die Absenz schriftlich zu begründen. Die Lehrperson kann auch bei kürzerer Absenz eine schriftliche Begründung verlangen. Bei Absenz infolge Unfall oder Krankheit kann die zuständige Lehrperson ausnahmsweise (bspw. bei wiederholter oder länger dauernder Absenz) von den Eltern ein Arztzeugnis verlangen. Die Lehrperson leitet diese Unterlagen auf Ersuchen hin der Schulleitung respektive dem Schulrat weiter. \*
 
-1 Die Eltern melden die Absenzen unverzüglich der zuständigen Lehrperson
+<sup>4</sup> Absenzen, die nicht innerhalb von drei Tagen seit der Absenz begründet werden, gelten als unentschuldigt. Vorbehalten bleiben triftige Gründe für die Unterlassung.
 
-und begründen sie.
-2 Die Meldung kann mündlich oder schriftlich erfolgen.
-3 Bei Absenzen von mehr als fünf Schultagen legen die Eltern der zuständi-
+<sup>5</sup> Die zuständige Lehrperson meldet unentschuldigte Absenzen den Eltern und dem Schulratspräsidium, sofern der Schulrat nichts anderes bestimmt.
 
-gen Lehrperson bei Krankheit oder Unfall ein Arztzeugnis und in den übrigen Fällen eine schriftliche Begründung vor. Die Lehrperson leitet diese
-Unterlagen auf Ersuchen des Schulrates an diesen weiter.
-4 Absenzen, die nicht innerhalb von drei Tagen seit der Absenz begründet
-werden, gelten als unentschuldigt. Vorbehalten bleiben triftige Gründe für
-die Unterlassung.
-5 Die zuständige Lehrperson meldet unentschuldigte Absenzen den Eltern
-und dem Schulratspräsidium, sofern der Schulrat nichts anderes bestimmt.
+<sup>6</sup> Jede Lehrperson führt Kontrolle über die Absenzen. Sie trägt die entschuldigten und unentschuldigten Absenzen als entschuldigte und unentschuldigte Abwesenheit ins Zeugnis ein. \*
 
-___________
-1
-2
+# 3 Beurlaubungen
 
-AB vom 11. August 2000
-RB 10.1115
+## 3.1 Besondere Fälle
 
-1
+###### Artikel 3 Schuljahresanfang
 
-10.1467
-6 Jede Lehrperson führt Kontrolle über die Absenzen. Sie trägt die entschul-
+<sup>1</sup> Über Beurlaubungen für den Schuljahresanfang entscheidet der Schulrat. Die Eltern reichen dem Schulrat rechtzeitig ein Beurlaubungsgesuch ein und begründen es.
 
-digten und unentschuldigten Absenzen als entschuldigte und unentschuldigte Abwesenheit ins Zeugnis ein. 3
-3. Kapitel:
+###### Artikel 4 Alpzeit
 
-BEURLAUBUNGEN
+<sup>1</sup> Beurlaubungen für die Alpzeit werden nur bei familieneigenem Alpbetrieb bewilligt; und zwar frühestens ab dem Tag der Alpfahrt und längstens bis zum Schuljahresende.
 
-1. Abschnitt:
+###### Artikel 5 Begabtenförderung
 
-Besondere Fälle
+<sup>1</sup> Bei ausserordentlichen Begabungen kann die Beurlaubung für den Besuch spezieller Weiterbildungslager und ‑kurse, inner- und ausserschulische Zusatzangebote sowie für die Teilnahme an nationalen und internationalen Wettbewerben bewilligt werden.
 
-Artikel 3
+###### Artikel 6 Religiöse Feiertage
 
-Schuljahresanfang
+<sup>1</sup> Beurlaubungen für die höchsten Feiertage der verschiedenen Religionen sind möglich, wenn die Eltern beziehungsweise die Schülerin oder der Schüler als Angehörige einer Glaubensgemeinschaft besondere Feiertage achten.
 
-Über Beurlaubungen für den Schuljahresanfang entscheidet der Schulrat.
-Die Eltern reichen dem Schulrat rechtzeitig ein Beurlaubungsgesuch ein und
-begründen es.
-Artikel 4
+###### Artikel 7 Befreiung vom Besuch einzelner Unterrichtsfächer: im Allgemeinen
 
-Alpzeit
+<sup>1</sup> Über die Befreiung vom Besuch einzelner Unterrichtsfächer aus wichtigen Gründen entscheiden:
 
-Beurlaubungen für die Alpzeit werden nur bei familieneigenem Alpbetrieb
-bewilligt; und zwar frühestens ab dem Tag der Alpfahrt und längstens bis
-zum Schuljahresende.
-Artikel 5
+- a) die zuständige Lehrperson, wenn die Befreiung längstens sechs Monate dauert
+- b) der Schulrat, in den übrigen Fällen
 
-Begabtenförderung
+<sup>2</sup> Die Eltern legen dem Gesuch die zur Prüfung notwendigen Unterlagen bei Artikel 2 Absatz 3 gilt sinngemäss. \*
 
-Bei ausserordentlichen Begabungen kann die Beurlaubung für den Besuch
-spezieller Weiterbildungslager und -kurse, inner- und ausserschulische Zusatzangebote sowie für die Teilnahme an nationalen und internationalen
-Wettbewerben bewilligt werden.
-Artikel 6
+<sup>3</sup> Die Befreiung ist zu befristen; sie wird in der Regel höchstens für die Dauer des laufenden Schuljahres bewilligt.
 
-Religiöse Feiertage
+###### Artikel 8 \* Befreiung vom Besuch einzelner Unterrichtsfächer: Unterricht in heimatlicher Sprache und Kultur
 
-Beurlaubungen für die höchsten Feiertage der verschiedenen Religionen
-sind möglich, wenn die Eltern beziehungsweise die Schülerin oder der
-Schüler als Angehörige einer Glaubensgemeinschaft besondere Feiertage
-achten.
-Artikel 7
+<sup>1</sup> Schülerinnen und Schüler ausländischer Nationalität können den Unterricht in heimatlicher Sprache und Kultur besuchen. Der Entscheid über den Besuch steht den Eltern zu. Sie teilen ihren Entscheid der Klassenlehrperson mit.
 
-Befreiung vom Besuch einzelner Unterrichtsfächer
-a) im Allgemeinen
+<sup>2</sup> Überschneidet sich der Unterricht in heimatlicher Sprache und Kultur mit dem Klassenunterricht, sind die Schülerinnen und Schüler vom Klassenunterricht befreit.
 
-1 Über die Befreiung vom Besuch einzelner Unterrichtsfächer aus wichtigen
+<sup>3</sup> Die Befreiung umfasst höchstens einen halben Tag pro Woche.
 
-Gründen entscheiden:
-a) die zuständige Lehrperson, wenn die Befreiung längstens sechs Monate
-dauert;
-b) der Schulrat, in den übrigen Fällen.
-___________
-3
+<sup>4</sup> Der Unterrichtsbesuch und allfällige Noten sind im Zeugnis einzutragen. Die Abwesenheit hingegen nicht.
 
-Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 23. Mai 2008).
+###### Artikel 8a \* Befreiung vom Besuch einzelner Unterrichtsfächer: Dispensation vom Französischunterricht
 
-2
+<sup>1</sup> Schülerinnen und Schüler können vom Französischunterricht dispensiert werden:
 
-10.1467
-2 Die Eltern legen dem Gesuch die zur Prüfung der Gründe notwendigen
+- a) wenn sie angepasste Lernziele in Deutsch oder Englisch aufweisen
+- b) wenn sie im Durchschnitt der Fächer Deutsch und Englisch eine ungenügende Note aufweisen und eine Gesamtbeurteilung der Schülerin oder des Schülers den Unterricht in Französisch nicht als sinnvoll erscheinen lässt
 
-Unterlagen bei.
-3 Die Befreiung ist zu befristen; sie wird in der Regel höchstens für die Dau-
+<sup>2</sup> Die Dispensation für Schülerinnen und Schüler gemäss Buchstabe a kann im Rahmen des Übertritts von der 6. Klasse in die Oberstufe erfolgen.
 
-er des laufenden Schuljahres bewilligt.
-Artikel 8 4
+<sup>3</sup> Im Übrigen erfolgen die Dispensationen frühestens nach einem Jahr Schulbesuch in der Oberstufe. Die Dispensation wird durch die Klassenlehrperson mit Zustimmung der Schulleitung und der Eltern vorgenommen. \*
 
-b) Unterricht in heimatlicher Sprache und Kultur
+<sup>4</sup> Für dispensierte Schülerinnen und Schüler sind Ersatzangebote bereitzustellen.
 
-1 Schülerinnen und Schüler ausländischer Nationalität können den Unter-
+###### Artikel 9 Weitere Fälle
 
-richt in heimatlicher Sprache und Kultur besuchen. Der Entscheid über den
-Besuch steht den Eltern zu. Sie teilen ihren Entscheid der Klassenlehrperson mit.
-2 Überschneidet sich der Unterricht in heimatlicher Sprache und Kultur mit
-dem Klassenunterricht, sind die Schülerinnen und Schüler vom Klassenunterricht befreit.
-3 Die Befreiung umfasst höchstens einen halben Tag pro Woche.
-4 Der Unterrichtsbesuch und allfällige Noten sind im Zeugnis einzutragen.
-Die Abwesenheit hingegen nicht.
-Artikel 8a 5
+<sup>1</sup> Die Beurlaubung wird bewilligt:
 
-c) Dispensation vom Französischunterricht
+- a) bei voraussehbaren, dringenden persönlichen und familiären Angelegenheiten
+- b) bei Erkrankung eines Elternteils, wenn die Mithilfe zu Hause unentbehrlich ist
+- c) bei ansteckenden Krankheiten von Personen, die im gleichen Haushalt wohnen
 
-1 Schülerinnen und Schüler können vom Französischunterricht dispensiert
+<sup>2</sup> Für Langzeitbeurlaubungen schliessen die Eltern mit dem Schulrat eine schriftliche Vereinbarung ab.
 
-werden:
-a) wenn sie angepasste Lernziele in Deutsch oder Englisch aufweisen;
-b) wenn sie im Durchschnitt der Fächer Deutsch und Englisch eine ungenügende Note aufweisen und eine Gesamtbeurteilung der Schülerin
-oder des Schülers den Unterricht in Französisch nicht als sinnvoll erscheinen lässt.
-2 Die Dispensation für Schülerinnen und Schüler gemäss Buchstabe a kann
-im Rahmen des Übertritts von der 6. Klasse in die Oberstufe erfolgen.
-3 Im Übrigen erfolgen die Dispensationen frühestens nach einem Semester
-Schulbesuch in der Oberstufe. Die Dispensation wird durch die Klassenlehrperson mit Zustimmung der Schulleitung und der Eltern vorgenommen.
-4 Für dispensierte Schülerinnen und Schüler sind Ersatzangebote bereitzustellen.
-Artikel 9
+## 3.2 Verfahren
 
-Weitere Fälle
+###### Artikel 10 Verfahren
 
-1 Die Beurlaubung wird bewilligt:
+<sup>1</sup> Die Eltern reichen der zuständigen Lehrperson frühzeitig ein schriftliches Beurlaubungsgesuch ein und begründen es.
 
-a) bei voraussehbaren, dringenden persönlichen und familiären Angelegenheiten;
-___________
-4
+<sup>2</sup> Die zuständige Lehrperson beziehungsweise der Schulrat teilt den Eltern den Entscheid schriftlich mit.
 
-Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 23. Mai 2008).
-5
-Eingefügt durch ERB vom 7. Dezember 2011, in Kraft gesetzt auf den 1. Januar 2012
-(AB vom 6. Januar 2012).
+<sup>3</sup> Jede Lehrperson führt Kontrolle über die erteilten Beurlaubungen und trägt sie als entschuldigte Abwesenheit ins Zeugnis ein. \*
 
-3
+# 4 Selbstdispensation
 
-10.1467
-b) bei Erkrankung eines Elternteils, wenn die Mithilfe zu Hause unentbehrlich ist;
-c) bei ansteckenden Krankheiten von Personen, die im gleichen Haushalt
-wohnen.
-2 Für Langzeitbeurlaubungen schliessen die Eltern mit dem Schulrat eine
-schriftliche Vereinbarung ab.
-2. Abschnitt:
+###### Artikel 11 Grundsatz
 
-Verfahren
+<sup>1</sup> Der Schulrat der zuständigen Gemeinde oder Kreisschule entscheidet über die Einführung der Selbstdispensation durch die Eltern nach Artikel 25 Absatz 4 der Schulverordnung.
 
-Artikel 10
+###### Artikel 12 Verfahren
 
-Verfahren
+<sup>1</sup> Die Eltern zeigen der zuständigen Lehrperson die Selbstdispensation rechtzeitig an. Die Selbstdispensation muss nicht begründet werden.
 
-1 Die Eltern reichen der zuständigen Lehrperson frühzeitig ein schriftliches
+<sup>2</sup> Die in Selbstdispensation einziehbaren Schulhalbtage können einzeln oder zusammenhängend bezogen werden. Die Übertragung nicht bezogener Schulhalbtage auf das folgende Schuljahr ist nicht zulässig.
 
-Beurlaubungsgesuch ein und begründen es.
-2 Die zuständige Lehrperson beziehungsweise der Schulrat teilt den Eltern
+<sup>3</sup> Die Selbstdispensation für den Schuljahresanfang ist unzulässig. Der Schulrat kann weitere Einschränkungen der Selbstdispensation beschliessen.
 
-den Entscheid schriftlich mit.
-3 Jede Lehrperson führt Kontrolle über die erteilten Beurlaubungen und trägt
+<sup>4</sup> Die zuständige Lehrperson führt Kontrolle über die in Selbstdispensation bezogenen Schulhalbtage und trägt sie als entschuldigte Abwesenheit ins Zeugnis ein. \*
 
-sie als entschuldigte Abwesenheit ins Zeugnis ein. 6
+# 5 Rechtsschutz
 
-4. Kapitel:
+###### Artikel 13 Rechtsschutz
 
-SELBSTDISPENSATION
+<sup>1</sup> Der Rechtsschutz richtet sich nach dem Schulgesetz (RB 10.1111).
 
-Artikel 11
+# 6 Schlussbestimmungen
 
-Grundsatz
+###### Artikel 14 Aufhebung bisherigen Rechts
 
-Der Schulrat der zuständigen Gemeinde oder Kreisschule entscheidet über
-die Einführung der Selbstdispensation durch die Eltern nach Artikel 25 Absatz 4 der Schulverordnung.
-Artikel 12
+<sup>1</sup> Folgende Erlasse des Erziehungsrates werden aufgehoben:
 
-Verfahren
+- a) Richtlinien vom 29. September 1983 für die Erteilung von Dispensen für die Mithilfe in Landwirtschaftsbetrieben
+- b) Richtlinien vom 14. November 1980 zur Schuldispensation von Schülern in Sportkadern
 
-1 Die
+###### Artikel 15 Änderung bisherigen Rechts[^1]
 
-Eltern zeigen der zuständigen Lehrperson die Selbstdispensation
-rechtzeitig an. Die Selbstdispensation muss nicht begründet werden.
-2 Die in Selbstdispensation einziehbaren Schulhalbtage können einzeln
-oder zusammenhängend bezogen werden. Die Übertragung nicht bezogener Schulhalbtage auf das folgende Schuljahr ist nicht zulässig.
-3 Die Selbstdispensation für den Schuljahresanfang ist unzulässig. Der
-Schulrat kann weitere Einschränkungen der Selbstdispensation beschliessen.
-4 Die zuständige Lehrperson führt Kontrolle über die in Selbstdispensation
-bezogenen Schulhalbtage und trägt sie als entschuldigte Abwesenheit ins
-Zeugnis ein. 7
-___________
-6
+###### Artikel 16 Inkrafttreten
 
-Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 23. Mai 2008).
-7
-Fassung gemäss ERB vom 13. Februar 2008, in Kraft gesetzt auf den 1. August 2008
-(AB vom 23. Mai 2008).
+<sup>1</sup> Dieses Reglement tritt rückwirkend auf den 1. August 2000 in Kraft.
 
-4
+AB 11.08.2000
 
-10.1467
-5. Kapitel:
+# Änderungstabelle - Nach Beschluss
 
-RECHTSSCHUTZ
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 28.06.2000 | 01.08.2000 | Erlass | Erstfassung | AB 11.08.2000 |
+| 13.02.2008 | 01.08.2008 | Artikel 2 Abs. 6 | geändert | AB 23.05.2008 |
+| 13.02.2008 | 01.08.2008 | Artikel 8 | totalrevidiert | AB 23.05.2008 |
+| 13.02.2008 | 01.08.2008 | Artikel 10 Abs. 3 | geändert | AB 23.05.2008 |
+| 13.02.2008 | 01.08.2008 | Artikel 12 Abs. 4 | geändert | AB 23.05.2008 |
+| 07.12.2011 | 01.01.2012 | Artikel 8a | eingefügt | AB 06.01.2012 |
+| 21.01.2015 | 01.08.2015 | Artikel 8a Abs. 3 | geändert | AB 27.02.2015 |
+| 17.06.2015 | 01.08.2015 | Artikel 2 Abs. 3 | geändert | AB 26.06.2015 |
+| 17.06.2015 | 01.08.2015 | Artikel 7 Abs. 2 | geändert | AB 26.06.2015 |
 
-Artikel 13
+# Änderungstabelle - Nach Artikel
 
-Rechtsschutz
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 28.06.2000 | 01.08.2000 | Erstfassung | AB 11.08.2000 |
+| Artikel 2 Abs. 3 | 17.06.2015 | 01.08.2015 | geändert | AB 26.06.2015 |
+| Artikel 2 Abs. 6 | 13.02.2008 | 01.08.2008 | geändert | AB 23.05.2008 |
+| Artikel 7 Abs. 2 | 17.06.2015 | 01.08.2015 | geändert | AB 26.06.2015 |
+| Artikel 8 | 13.02.2008 | 01.08.2008 | totalrevidiert | AB 23.05.2008 |
+| Artikel 8a | 07.12.2011 | 01.01.2012 | eingefügt | AB 06.01.2012 |
+| Artikel 8a Abs. 3 | 21.01.2015 | 01.08.2015 | geändert | AB 27.02.2015 |
+| Artikel 10 Abs. 3 | 13.02.2008 | 01.08.2008 | geändert | AB 23.05.2008 |
+| Artikel 12 Abs. 4 | 13.02.2008 | 01.08.2008 | geändert | AB 23.05.2008 |
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz 8 .
-6. Kapitel:
-
-SCHLUSSBESTIMMUNGEN
-
-Artikel 14
-
-Aufhebung bisherigen Rechts
-
-Folgende Erlasse des Erziehungsrates werden aufgehoben:
-a) Richtlinien vom 29. September 1983 für die Erteilung von Dispensen für
-die Mithilfe in Landwirtschaftsbetrieben;
-b) Richtlinien vom 14. November 1980 zur Schuldispensation von Schülern
-in Sportkadern.
-Artikel 15
-...
-
-Änderung bisherigen Rechts
-
-9
-
-Artikel 16
-
-Inkrafttreten
-
-Dieses Reglement tritt rückwirkend auf den 1. August 2000 in Kraft.
-
-Im Namen des Erziehungsrates
-Der Präsident: Josef Arnold
-Der Sekretär: Dr. Peter Horat
-
-___________
-8
-9
-
-RB 10.1111
-Die Änderungen wurden in den entsprechenden Erlass eingefügt.
-
-5
+[^1]: Die Änderungen wurden in den entsprechenden Erlass eingefügt.
