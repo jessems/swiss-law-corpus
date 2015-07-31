@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.41"
 title: "Gesetz über die Pädagogische Hochschule"
 lang: "de"
-version: "2015-07-01"
-source: "https://www.lexfind.ch/tolv/124467/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/124470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22350"
 format: "pdf"
 ---
@@ -192,6 +192,12 @@ Gesetz über die Pädagogische Hochschule (PHG)
 Lehrdiplome anerkennen, sofern die dazu führenden Ausbildungen in
 inhaltlicher und qualitativer Hinsicht den zürcherischen Lehrdiplomen
 entsprechen.8
+3 Sie kann im Einzelfall eine gleichwertige Ausbildung oder eine
+berufsspezifische Aus- und Weiterbildung in Kombination mit Berufserfahrung als genügende Ausbildung anerkennen.15
+4 Sie kann im Einzelfall einer Person die Zulassung zu einer Unterrichtstätigkeit in einem Teilbereich erteilen, sofern sie die für diese
+Tätigkeit notwendigen Voraussetzungen erfüllt. Die Zulassung kann
+befristet und provisorisch erteilt sowie mit Auflagen und Bedingungen
+verbunden werden.15
 
 § 13.11
 § 14. Die Pädagogische Hochschule sorgt für die Berufseinfüh- Berufseinführung
@@ -220,12 +226,6 @@ Sekundarstufe I
 2 Das Diplomstudium umfasst die Bildungsinhalte, welche für die
 Lehrtätigkeit als Stufenlehrkraft an der Sekundarstufe I erforderlich
 sind. Es berücksichtigt die verschiedenen Anforderungsstufen.
-3 Der Bildungsrat legt die Fächerkombinationen von vier Unterrichtsfächern gemäss dem Lehrplan der Volksschule fest. Er kann ein
-fünftes Fach als Zusatzfach obligatorisch erklären.
-§ 18. 1 Der Bildungsrat kann für Fachlehrkräfte an der Primar- Besondere
-und Sekundarstufe I Bestimmungen über eine Ausbildung ohne vorhe- Ausbildungen
-riges Basisstudium und ohne ausserschulisches Praktikum erlassen.
-
 1. 7. 15 - 89
 
 5
@@ -234,6 +234,13 @@ riges Basisstudium und ohne ausserschulisches Praktikum erlassen.
 
 Gesetz über die Pädagogische Hochschule (PHG)
 
+3 Der Bildungsrat legt die Fächerkombinationen von vier Unterrichtsfächern gemäss dem Lehrplan der Volksschule fest. Er kann ein
+fünftes Fach als Zusatzfach obligatorisch erklären.
+
+Besondere
+Ausbildungen
+
+§ 18. 1 Der Bildungsrat kann für Fachlehrkräfte an der Primarund Sekundarstufe I Bestimmungen über eine Ausbildung ohne vorheriges Basisstudium und ohne ausserschulisches Praktikum erlassen.
 2 Der Bildungsrat kann für die gemäss § 7 b zugelassenen Studierenden besondere Ausbildungsgänge festlegen.13
 
 Lehrkräfte für
@@ -274,18 +281,15 @@ anerkannte Institutionen und Organisationen gewähren.
 2 Die Subvention kann für obligatorische Veranstaltungen bis zur
 vollen Höhe gewährt werden.
 
-4. Teil: Schluss- und Übergangsbestimmungen
-Übergangsbestimmung
-
-§ 24. Der Regierungsrat erlässt für die Einführung des Gesetzes
-eine Übergangsordnung6.
-
 6
 
 Gesetz über die Pädagogische Hochschule (PHG)
 
 414.41
 
+4. Teil: Schluss- und Übergangsbestimmungen
+§ 24. Der Regierungsrat erlässt für die Einführung des Gesetzes Übergangsbestimmung
+eine Übergangsordnung6.
 § 25. Das Lehrerbildungsgesetz vom 24. September 1978 wird auf- Aufhebung bisherigen Rechts
 gehoben.
 
@@ -314,6 +318,9 @@ Kraft seit 1. Januar 2015.
 Kraft seit 1. Januar 2015.
 14 Fassung gemäss G vom 22. September 2014 (OS 70, 146; ABl 2014-04-25). In
 Kraft seit 1. Juli 2015.
+15 Eingefügt durch G über die Anpassung des Personalrechts bei Lehrpersonen
+an der Volksschule vom 6. Februar 2012 (OS 68, 517; ABl 2011, 665). In Kraft
+seit 1. August 2015.
 2
 
 1. 7. 15 - 89
