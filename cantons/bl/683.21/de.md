@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "683.21"
 title: "Vertrag zwischen dem Kaufmännischen Verband Baselland und dem Kanton Basel-Landschaft über die Führung der Schulen des Kaufmännischen Verbands Baselland"
 lang: "de"
-version: "2014-08-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/683.21/versions/1280/show_as_json"
+version: "2015-08-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/683.21/versions/1317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1867"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vertrag zwischen dem Kaufmännischen Verband Baselland und dem Kanton Basel-Landschaft über die Führung der Schulen des Kaufmännischen Verbands Baselland
 
-Vom 10.07.2014 (Stand 01.08.2014)
+Vom 10.07.2014 (Stand 01.08.2015)
 
 Der Kanton Basel-Landschaft, vertreten durch die Bildungs-, Kultur- und Sportdirektion,
 
@@ -36,23 +36,25 @@ und der Kaufmännische Verband Baselland (KV BL) vereinbaren:
 
 <sup>2</sup> Der KV BL untersteht dabei den bundesgesetzlichen und kantonalgesetzlichen Bestimmungen und Ausführungserlassen.
 
-###### § 3 Lernende mit Lehrort beziehungsweise Wohnort in den Bezirken Arlesheim und Laufen
+###### § 3 \* Lehrbetriebsort in den Bezirken Arlesheim und Laufen \*
 
-<sup>1</sup> Lernende folgender Berufe mit einem Baselbieter Lehrvertrag haben die Möglichkeit, den beruflichen Unterricht in einer Berufsfachschule in Basel-Stadt zu besuchen:
+<sup>1</sup> Lernende in beruflichen Grundbildungen in den Kaufmännischen Berufen (EBA, EFZ, inklusive lehrbegleitende Berufsmaturität) mit Lehrbetriebsort in den Bezirken Arlesheim und Laufen haben die Möglichkeit, die Berufsfachschule im Kanton Basel-Stadt zu besuchen, wenn ihr Wohnort in den Bezirken Arlesheim oder Laufen oder ausserhalb des Kantons Basel-Landschaft ist. \*
 
-- a. Kaufleute (inklusive lehrbegleitende Berufsmaturität) mit Wohnort im Bezirk Arlesheim;
-- b. Kaufleute (inklusive lehrbegleitende Berufsmaturität), deren Lehrort im Bezirk Laufen liegt und die nicht in den Bezirken Liestal, Sissach oder Waldenburg Wohnsitz haben;
-- c. Büroassistentinnen/Büroassistenten mit Wohnort im Bezirk Arlesheim;
-- d. Büroassistentinnen/Büroassistenten, deren Lehrort im Bezirk Laufen liegt und die nicht in den Bezirken Liestal, Sissach oder Waldenburg Wohnsitz haben.
-- e. Detailhandelsfachleute mit Wohnort im Bezirk Arlesheim;
-- f. Detailhandelsfachleute, deren Lehrort im Bezirk Laufen liegt und die nicht in den Bezirken Liestal, Sissach oder Waldenburg Wohnsitz haben;
-- g. Detailhandelsfachleute mit lehrbegleitender Berufsmaturität;
-- h. Detailhandelsassistentinnen/Detailhandelsassistenten mit Wohnort im Bezirk Arlesheim;
-- i. Detailhandelsassistentinnen/Detailhandelsassistenten, deren Lehrort im Bezirk Laufen liegt und die nicht in den Bezirken Liestal, Sissach oder Waldenburg Wohnsitz haben.
+- a. \* …
+- b. \* …
+- c. \* …
+- d. \* …
+- e. \* …
+- f. \* …
+- g. \* …
+- h. \* …
+- i. \* …
 
-<sup>2</sup> Über Ausnahmen entscheidet das Amt für Berufsbildung und Berufsberatung auf Antrag der Schule oder einer Lehrvertragspartei.
+<sup>1<sup>bis</sup></sup> Lernende in beruflichen Grundbildungen im Detailhandel (EBA, EFZ) mit Lehrbetriebsort in den Bezirken Arlesheim und Laufen haben die Möglichkeit, die Berufsfachschule im Kanton Basel-Stadt zu besuchen, wenn ihr Wohnort in den Bezirken Arlesheim oder Laufen oder ausserhalb des Kantons Basel-Landschaft ist oder wenn eine EFZ-Ausbildung mit lehrbegleitender Berufsmaturität erfolgt. \*
 
-<sup>3</sup> Der KV BL ist in Zusammenarbeit mit der HKV Basel für die Umsetzung der Regelungen gemäss Absatz 1 Buchstaben a bis d zuständig.
+<sup>2</sup> Über Ausnahmen entscheidet das Amt für Berufsbildung und Berufsberatung auf Antrag einer Schule oder einer Lehrvertragspartei. \*
+
+<sup>3</sup> … \*
 
 ###### § 4 Leistungsauftrag
 
@@ -91,12 +93,42 @@ GS 2014.077
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 10.07.2014 | 01.08.2014 | Erlass | Erstfassung | GS 2014.077 |
+| 06.05.2015 | 01.08.2015 | § 3 | totalrevidiert | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 | Titel geändert | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1 | geändert | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. a. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. b. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. c. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. d. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. e. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. f. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. g. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. h. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1, Bst. i. | aufgehoben | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 1<sup>bis</sup> | eingefügt | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 2 | geändert | GS 2015.046 |
+| 16.06.2015 | 01.08.2015 | § 3 Abs. 3 | aufgehoben | GS 2015.046 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 10.07.2014 | 01.08.2014 | Erstfassung | GS 2014.077 |
+| § 3 | 06.05.2015 | 01.08.2015 | totalrevidiert | GS 2015.046 |
+| § 3 | 16.06.2015 | 01.08.2015 | Titel geändert | GS 2015.046 |
+| § 3 Abs. 1 | 16.06.2015 | 01.08.2015 | geändert | GS 2015.046 |
+| § 3 Abs. 1, Bst. a. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1, Bst. b. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1, Bst. c. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1, Bst. d. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1, Bst. e. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1, Bst. f. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1, Bst. g. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1, Bst. h. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1, Bst. i. | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
+| § 3 Abs. 1<sup>bis</sup> | 16.06.2015 | 01.08.2015 | eingefügt | GS 2015.046 |
+| § 3 Abs. 2 | 16.06.2015 | 01.08.2015 | geändert | GS 2015.046 |
+| § 3 Abs. 3 | 16.06.2015 | 01.08.2015 | aufgehoben | GS 2015.046 |
 
 [^1]: SGS 100, GS 29.276
 [^2]: SGS 640, GS 34.0637
