@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "415.01.1"
 title: "RÈGLEMENT d'application de la loi du 18 décembre 2012 sur l'éducation physique et le sport"
 lang: "fr"
-version: "2015-04-01"
-source: "https://www.lexfind.ch/tolv/102971/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/102984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19896"
 format: "pdf"
 ---
@@ -667,8 +667,8 @@ c. une crainte fondée existe que les conditions d'utilisation ne seront pas res
 Art. 56
 Participation aux frais d'exploitation (art. 29, al. 2 LEPS)
 1
-Le service en charge des bâtiments de l'EtatA édicte un barème unifié fixant les éléments de calcul des frais de location
-dus par le bénéficiaire, couvrant une partie des frais d'exploitation. A cet effet, il collabore avec les services concernés.
+Le service en charge des bâtiments de l'EtatAédicte un barème unifié fixant les éléments de calcul des frais de location dus
+par le bénéficiaire, couvrant une partie des frais d'exploitation. A cet effet, il collabore avec les services concernés.
 2
 La part des frais d'exploitation mis à la charge des bénéficiaires doit rester modeste.
 
@@ -730,8 +730,8 @@ Dans tous les cas, ce montant ne peut excéder Fr. 250'000.-. Le versement est e
 5
 En cas d'acquisition des locaux, le montant de l'aide est fixé selon les mêmes critères et ne peut excéder Fr. 250'000.-.
 Art. 61
-Aide partielle (art. 31, al. 3 LEPS)
 1
+
 Une aide financière réduite peut également être versée à une organisation internationale reconnue par le Comité
 international olympique et/ou affiliée à SportAccord qui :
 a. installe dans le canton une partie significative de son organisation du point de vue de ses activités, du nombre de
@@ -748,9 +748,55 @@ d. elles sont susceptibles d'apporter des compétences particulières ou un rayo
 e. leurs buts, structures, modalités de financement et de fonctionnement sont compatibles avec les objectifs de la
 politique de soutien au sport international.
 3
-Le montant de l'aide est calculé selon les mêmes critères et conditions que ceux fixés à l'article 60. Il ne peut excéder
-Fr. 125'000.- par organisation internationale, y compris en cas d'implantations échelonnées. Additionné à l'aide
-éventuellement octroyée au titre de l'article 60, le montant total ne peut excéder Fr. 250'000.-.
+L'aide financière correspond en principe à un semestre de location, y compris les locaux annexes, à l'exclusion des
+charges.
+4
+Le montant de l'aide peut être réduit si les surfaces et annexes louées sont disproportionnées par rapport au nombre de
+collaborateurs ou si le montant du loyer dépasse dans une large mesure les coûts moyens de location de locaux similaires.
+5
+Dans tous les cas, ce montant ne peut excéder Fr. 125'000.-. Le versement est en principe échelonné.
+6
+En cas d'acquisition des locaux, le montant de l'aide est fixé selon les mêmes critères et ne peut excéder Fr. 125'000.-.
+Additionné à l'aide éventuellement octroyée au titre de l'article 60, le montant total ne peut excéder Fr. 250'000.-.
+Art. 61a
+Aide particulière (art. 31, al. 2, 3 LEPS)
+1
+Une aide financière réduite peut également être versée à des organisations internationales si elles remplissent les
+conditions suivantes :
+a. installation de leur siège ou d'une partie significative de leur organisation du point de vue de leurs activités, du
+nombre de collaborateurs ou de son rayonnement dans le canton ;
+b. leur installation sur territoire vaudois représente un intérêt stratégique ou économique important pour le canton ;
+c. leurs buts ont des liens très étroits avec le sport ;
+d. leurs activités sont déployées de manière effective dans le canton ;
+e. leurs buts, structures, modalités de financement et de fonctionnement sont compatibles avec les objectifs de la
+politique de soutien au sport international.
+2
+L'aide financière correspond en principe :
+a. au loyer annuel des locaux loués, y compris les locaux annexes, à l'exclusion des charges si l'organisation
+internationale installe son siège dans le canton ou
+b. à un semestre de location, y compris les locaux annexes, à l'exclusion des charges si l'organisation internationale
+installe une partie significative de son organisation du point de vue de ses activités, du nombre de collaborateurs ou
+de son rayonnement dans le canton.
+3
+
+Le montant de l'aide peut être réduit si les surfaces et annexes louées sont disproportionnées par rapport au nombre de
+collaborateurs ou si le montant du loyer dépasse dans une large mesure les coûts moyens de location de locaux similaires.
+4
+Dans tous les cas, ce montant ne peut excéder :
+
+415.01.1
+
+R. d'applic. LEPS
+
+a. Fr. 250'000.- si l'organisation internationale installe son siège dans le canton ou
+b. Fr. 125'000.- si l'organisation internationale installe une partie significative de son organisation du point de vue de
+ses activités, du nombre de collaborateurs ou de son rayonnement dans le canton.
+5
+
+En cas d'acquisition des locaux, le montant de l'aide est fixé selon les mêmes critères et ne peut excéder :
+a. Fr. 250'000.- si l'organisation internationale installe son siège dans le canton ou
+b. Fr. 125'000.- si l'organisation internationale installe une partie significative de son organisation du point de vue de
+ses activités, du nombre de collaborateurs ou de son rayonnement dans le canton.
 
 SECTION III
 
@@ -789,13 +835,7 @@ Cette candidature doit viser l'obtention d'une manifestation ou d'un congrès g�
 canton en terme financier ou d'image.
 3
 La requête doit être déposée avant le dépôt du dossier de candidature.
-
-415.01.1
-
-R. d'applic. LEPS
-
 4
-
 L'aide est fixée en tenant compte de l'importance de la manifestation ou du congrès, des possibilités de financement et des
 coûts moyens généralement admis pour le financement de telles candidatures.
 Art. 67
@@ -833,21 +873,29 @@ a. Règlement du 20 août 2003 instituant les règles pour l'octroi par l'Etat d
 sportives (RAFMS ; RSV 415.01.3) ;
 b. Règlement du 20 mai 1977 sur Jeunesse+Sport (RJS ; RSV 415.11.1) ;
 c. Règlement du 20 mai 1977 sur l'éducation physique dans les écoles (REPE ; RSV 415.01.1).
+
+Gymnastique et sport
+
+415.01.1
+
 Art. 70
 Exécution et entrée en vigueur
 1
 Le Département de l'économie et du sport est chargé de l'exécution du présent règlement qui entre en vigueur le 1er
 août 2015.
 
-415.01.1
-
-Tableau des modifications ( RLEPS )
-
 en vigueur
 Etat au 01.08.2015
 
+Tableau des modifications ( RLEPS )
+
+415.01.1
+
 Règlement d'application de la loi du 18 décembre 2012 sur
 l'éducation physique et le sport (RLEPS)
+
+415.01.1-01
+
 du 24.06.2015
 
 (RA/FAO 10.07.2015)
@@ -855,6 +903,43 @@ du 24.06.2015
 ev le 01.04.2015
 
 (RA/FAO 10.07.2015)
+
+modif. en
+bloc le 26.04.2017
+
+(RA/FAO 15.12.2017)
+
+ev le 01.01.2018
+
+(RA/FAO 15.12.2017)
+Actes liés
+
+Art.
+61
+
+Alinéa(s)
+3
+
+61
+
+4-6
+
+61a
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+Introduction
+
+historique
+
+Introduction
+
+historique
 
 Tableau des commentaires (RLEPS)
 
