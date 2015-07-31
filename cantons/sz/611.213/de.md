@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.213"
 title: "Weisungen für geleitete Volksschulen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/85601/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/85612/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17404"
 format: "pdf-layout"
 ---
@@ -45,45 +45,48 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>2</sup> Die Aufgaben des Schulrates sind im Wesentlichen in § 63 des Volksschulgesetzes geregelt.
 
-<sup>3</sup> Der Schulrat führt und beurteilt die hauptverantwortliche Schulleitungsperson durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurteilung des Unterrichts durch die Schulaufsicht erfolgt.
+<sup>3</sup> Das Schulratspräsidium führt und beurteilt die hauptverantwortliche Schulleitungsperson durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurteilung des Unterrichts durch die Abteilung Schulcontrolling erfolgt. Der Schulrat hat Anspruch auf entsprechende Informationen.
 
 <sup>4</sup> Die Schulleitung des Schulträgers ist mit einem Mitglied im Schulrat in beratender Funktion vertreten und hat in allen das Schulwesen betreffenden Angelegenheiten Antragsrecht.
 
 ###### § 5[^4] Schulleitung – a) Aufgaben
 
-<sup>1</sup> Die Schulleitung nimmt die operativen Führungsaufgaben wahr. Im Rahmen ihrer Aufgaben und Kompetenzen hat die Schulleitung Weisungsbefugnis. Die Führungsspanne der Personalführung soll 20 Lehrpersonen nicht übersteigen.
+<sup>1</sup> Die Aufgaben der Schulleitung sind im Wesentlichen in § 65 des Volksschulgesetzes geregelt. Die Führungsspanne wird im Organisationsstatut festgelegt.
 
-<sup>2</sup> Die Aufgaben der Schulleitung sind im Wesentlichen in § 65 des Volksschulgesetzes geregelt. Daneben nimmt sie folgende Aufgaben wahr:
+<sup>2</sup> Daneben nimmt sie folgende Aufgaben bei allen Lehrpersonen und den vom Schulträger angestellten Fachpersonen wahr:
 
-- − jährliche Unterrichtsbesuche bei- und jährliche förderorientierte Mitarbeitergespräche mit allen Lehrpersonen und den vom Schulträger angestellten Fachpersonen;
-- − jährliche schriftliche Berichterstattung an den Schulrat und an die Schulaufsicht.
+- − jährliche förderorientierte Mitarbeitergespräche und jährliche beurteilende Unterrichtsbesuche. Die Unterrichtsbesuche können unter Einhaltung des Durchschnitts von einem Besuch pro Person und Jahr bedarfsgerecht umgesetzt werden, erfolgen jedoch mindestens alle zwei Jahre;
+- − jährliche schriftliche Berichterstattung an den Schulrat und an die Abteilung Schulcontrolling.
 
-###### § 6 b) Organe der Schulleitung
+<sup>3</sup> Bei Schulleitungen, die für mehrere Schulträger tätig sind, genehmigt das Amt für Volksschulen und Sport die Führungsspanne unter Berücksichtigung der Organisationsstatute aller beteiligten Schulen.
+
+###### § 6[^5] b) Organe der Schulleitung
 
 <sup>1</sup> Die Schulleitung umfasst folgende Bezeichnungen:
 
-- − Schulleiter oder Schulleiterin;
-- − Team-, Schulhaus- oder Schulteamleiter, -leiterin;
+- − Schulleiterin oder Schulleiter;
+- − Team- oder Schulteamleiterin oder –leiter;
+- − Rektorin oder Rektor (Schulen in mehreren Gemeinden oder Gemeindeteilen).
 
 <sup>2</sup> Pro Schulträger nimmt ein Schulleiter oder eine Schulleiterin die Hauptverantwortung wahr. Diese hauptverantwortliche Schulleitungsperson ist den übrigen Mitgliedern der Schulleitung, den Lehrpersonen und den vom Schulträger angestellten Fachpersonen vorgesetzt.
 
 <sup>3</sup> Bei Schulträgern mit Schulorten in verschiedenen Gemeinden kann in Abweichung zu Abs. 2 pro Schule als betrieblich-organisatorische Einheit eine hauptverantwortliche Schulleitungsperson eingesetzt werden.
 
-<sup>4</sup> Bei grossen und mittleren Schulen können Team-, Schulhaus- oder Schulteamleiter und -leiterinnen eingesetzt werden. Sie sind den zugeteilten Lehrpersonen vorgesetzt.
+<sup>4</sup> Bei grossen und mittleren Schulen können Team- oder Schulteamleiter und - leiterinnen eingesetzt werden. Sie sind den zugeteilten Lehrpersonen vorgesetzt.
 
 <sup>5</sup> Die Schulleitung wird, unter Berücksichtigung der Grösse der Schule, durch eine Schulverwaltung oder ein Sekretariat unterstützt.
 
-###### § 7 Steuergruppe
+###### § 7[^6] Steuergruppe
 
 <sup>1</sup> Jede Schule verfügt über eine Steuergruppe. Diese sorgt für die Schulentwicklungsplanung sowie die Erarbeitung, Einführung und Aktualisierung des Qualitätskonzepts.
 
 <sup>2</sup> Der Schulrat setzt die Steuergruppe als ständige Stabsstelle der Schulleitung ein.
 
-<sup>3</sup> Der Schulleiter oder die Schulleiterin ist Mitglied der Steuergruppe.
+<sup>3</sup> Ein Schulleitungsmitglied ist Mitglied der Steuergruppe.
 
 # III. Instrumente
 
-###### § 8[^5] Organisationsstatut
+###### § 8[^7] Organisationsstatut
 
 <sup>1</sup> Der Schulrat erlässt ein Organisationsstatut. Es legt im Rahmen der Rechtsordnung die Aufgaben und Kompetenzen des Schulrats, der Schulleitung, der Lehrpersonen und der Elternorganisation fest und regelt die interne und externe Zusammenarbeit.
 
@@ -116,7 +119,7 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>5</sup> Leitbild, Schul- und Jahresprogramm sind durch den Schulrat zu genehmigen.
 
-###### § 10[^6] Qualitätskonzept mit Selbst- und Fremdbeurteilung, interner und externer Evaluation
+###### § 10[^8] Qualitätskonzept mit Selbst- und Fremdbeurteilung, interner und externer Evaluation
 
 <sup>1</sup> Die Schule erarbeitet ein lokales Qualitätskonzept. Dieses dient der Schule zur Überprüfung der Schulqualität – mit Formen und Instrumenten der Selbst- und Fremdbeurteilung sowie der internen und externen Evaluation.
 
@@ -135,19 +138,17 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 # IV. Unterstützung durch den Kanton
 
-###### § 11[^7] Fachliche Unterstützung
+###### § 11[^9] Fachliche Unterstützung
 
-<sup>1</sup> Die Schulen werden durch die zuständigen Fachstellen des Amtes für Volksschulen und Sport unterstützt.
+Die Schulen werden durch die zuständigen Fachstellen des Amtes für Volksschulen und Sport unterstützt.
 
-<sup>2</sup> Die Schulen können eine externe Prozessbegleitung und –beratung auf eigene Kosten in Anspruch nehmen. Das Amt für Volksschulen und Sport führt eine Beraterliste.
+###### § 12[^10] Zeitliche Ressourcen
 
-###### § 12[^8] Zeitliche Ressourcen
+<sup>1</sup> Für die Schulleitungsaufgaben sind 1.3 bis 1.5 Lektionen Zeitressource pro Regelklasse einzusetzen. Darin sind alle Schulleitungsaufgaben enthalten. Diese Zeitressource ist ausschliesslich für Aufgaben im Rahmen der Führung und Leitung der Volksschule einzusetzen (siehe § 65 VSG).
 
-<sup>1</sup> Für die allgemeinen Schulleitungsaufgaben ist eine Lektion Zeitressource pro Regelklasse einzusetzen. Die Pensen im sonderpädagogischen Bereich werden mitberücksichtigt: Ein 100-%-Pensum entspricht einer zusätzlichen Regelklasse.
+<sup>2</sup> …
 
-<sup>2</sup> Für die jährlichen Mitarbeitergespräche und Unterrichtsbesuche werden zusätzlich pro Lehr- und Fachperson fünf Jahresarbeitsstunden (= 0.263 % eines Vollpensums) eingesetzt.
-
-<sup>3</sup> Der Schulrat kann Schulhalbtage für Schulentwicklungsaufgaben einsetzen. Die Hälfte der festgelegten Tage – maximal vier Schulhalbtage – wird bei der Berechnung der vorgeschriebenen Schulhalbtage mitgezählt.
+<sup>3</sup> Der Schulrat kann Schulhalbtage für Schulentwicklungsaufgaben einsetzen. Die Hälfte der festgelegten Tage – maximal vier Schulhalbtage – wird bei der Berechnung der vorgeschriebenen Schulhalbtage mitgezählt. Schulhalbtage für Schulentwicklungsaufgaben, die in der unterrichtsfreien Zeit der Schule liegen, sind für die individuelle Lehrpersonenweiterbildung anrechenbar.
 
 ###### § 13 Finanzielle Unterstützung
 
@@ -157,40 +158,31 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 # V. Übergangs- und Schlussbestimmungen
 
-###### § 14 Steuerung der Einführung
+###### § 14[^11]
 
-<sup>1</sup> Die Einführung der geleiteten Schule ist als prozesshaftes Weiterentwicklungsprojekt der Schule zu konzipieren und dauert erfahrungsgemäss insgesamt vier Jahre.
-
-<sup>2</sup> Der Kanton kann auf Gesuch hin einen Beitrag an die Kosten der externen Prozessbegleitung und –beratung gewähren.
-
-<sup>3</sup> Die Schulen haben eine Übergangsfrist bis Ende Schuljahr 2010/11, um alle Bestandteile der geleiteten Schule zu planen, zu erarbeiten und umzusetzen.
-
-###### § 15[^9] Projektvereinbarung
-
-<sup>1</sup> Die Schule regelt die Einführung der geleiteten Schule mit einer Projektvereinbarung, dabei sind die kantonalen Stellen beizuziehen.
-
-<sup>2</sup> Die Projektvereinbarung legt die Ziele der dreijährigen Hauptprojektphase auf Grund einer Standortbestimmung fest und erläutert Zielsetzungen, Organigramm, Rahmenbedingungen, Ablaufplan, Kostenplanung und Information.
-
-<sup>3</sup> Sie ist vom Schulträger, vom Schulrat sowie einer Vertretung der Lehrerschaft zu unterzeichnen und durch das Amt für Volksschulen und Sport zu genehmigen.
+###### § 15[^12] Projektvereinbarung
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^10]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^13]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976,[^11] die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar 2004[^12] und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom 31. März 2004[^13] aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976,[^14] die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar 2004[^15] und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom 31. März 2004[^16] aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-71 mit Änderungen vom 2. Juli 2008 (GS 22-23e), vom 4. Juli 2012 (GS 23-50) und vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+[^1]: GS 21-71 mit Änderungen vom 2. Juli 2008 (GS 22-23e), vom 4. Juli 2012 (GS 23-50), vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98), vom 10. Juni 2014 (GS 24-44 und GS 24-49) und vom 24. April 2015 (GS 24-42b).
 [^2]: SRSZ 611.210.
-[^3]: Abs. 3 in der Fassung vom 2. Juli 2008; Abs. 2 in der Fassung vom 12. Dezember 2013.
-[^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
-[^5]: Abs. 4 in der Fassung vom 2. Juli 2008.
-[^6]: Abs. 4 in der Fassung vom 2. Juli 2008.
-[^7]: Abs. 1 und 2 In der Fassung vom 2. Juli 2008.
-[^8]: Abs. 1 (erster Satz) in der Fassung 4. Juli 2012.
-[^9]: Abs. 3 in der Fassung vom 2. Juli 2008.
-[^10]: 1. August 2006 (Abl 2006 1125); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1907) und vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in Kraft getreten.
-[^11]: GS 16-751.
-[^12]: Nicht in GS.
-[^13]: Nicht in GS.
+[^3]: Abs. 2 in der Fassung vom 12. Dezember 2013; Abs. 3 in der Fassung vom 24. April 2015.
+[^4]: Abs. 1 in der Fassung vom und Abs. 3 neu eingefügt am 10. Juni 2014; Abs. 2 in der Fassung vom 24. April 2015.
+[^5]: Abs. 1 und 4 in der Fassung vom 10. Juni 2014.
+[^6]: Abs. 3 in der Fassung vom 10. Juni 2014.
+[^7]: Abs. 4 in der Fassung vom 2. Juli 2008.
+[^8]: Abs. 4 in der Fassung vom 2. Juli 2008.
+[^9]: Abs. 1 in der Fassung vom 2. Juli 2008; Abs. 2 aufgehoben am 10. Juni 2014.
+[^10]: Abs. 1 und 3 in der Fassung vom und Abs. 2 aufgehoben am 10. Juni 2014.
+[^11]: Aufgehoben am 10. Juni 2014.
+[^12]: Aufgehoben am 10. Juni 2014.
+[^13]: 1. August 2006 (Abl 2006 1125); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512), vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1907), vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10), vom 10. Juni 2014 am 1. August 2015 (Abl 2014 1621 und Abl 2015 1194) und vom 24. April 2015 am 1. August 2015 (Abl 2015 1190) in Kraft getreten.
+[^14]: GS 16-751.
+[^15]: Nicht in GS.
+[^16]: Nicht in GS.
