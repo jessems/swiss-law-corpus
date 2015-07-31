@@ -4,8 +4,8 @@ sr: "910.181"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519"
 title: "Verordnung des WBF vom 22. September 1997 über die biologische Landwirtschaft"
 lang: "de"
-version: "2015-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150701-de-pdf-a.pdf"
+version: "2015-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2519_2519_2519/20150801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2519_2519_2519-20150801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des WBF
 
 910.181
 
-vom 22. September 1997 (Stand am 1. Juli 2015)
+vom 22. September 1997 (Stand am 1. August 2015)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
 gestützt auf die Artikel 11 Absatz 2, 12 Absatz 2, 13 Absatz 3bis, 15 Absatz 2,
@@ -1198,6 +1198,7 @@ Senfmehl
 –
 
 Tonerdepräparate
+
 Fassung gemäss Ziff. II Abs. 1 der V des WBF vom 29. Okt. 2014, in Kraft seit
 1. Jan. 2015 (AS 2014 3979).
 
@@ -1211,7 +1212,8 @@ Förderung der Landwirtschaft im Allgemeinen
 Calciumhydoxid: nur bei Obstbäumen, einschliesslich in Obstbaumschulen,
 zur Bekämpfung der Nectria galligena
 
-3. Präparate gegen tierische Schädlinge (Insektizide, Akarizide, Molluskizide)
+3. Präparate gegen tierische Schädlinge (Insektizide, Akarizide,
+Molluskizide)
 –
 
 Azadirachtin (Neem-Extrakt)
@@ -1287,26 +1289,24 @@ Anhangs
 in Stallungen und Haltungseinrichtungen
 –
 
+18
+
 Rodentizide
+
+Biologische Landwirtschaft. V des WBF
+
+910.181
 
 7. Weitere Stoffe
 –
-
-18
 
 Ethylen:
 – zur Nachreifung von Bananen, Kiwis und Kakis,
 – zur Nachreifung von Zitrusfrüchten als Teil einer Strategie zur Vermeidung von Schäden durch Fruchtfliegen,
 – zur Blüteninduktion von Ananas,
-
-Biologische Landwirtschaft. V des WBF
+– zur Keimverhinderung bei Kartoffeln und Zwiebel;
 
 –
-–
-
-910.181
-
-zur Keimverhinderung bei Kartoffeln und Zwiebel;
 
 Laminarin: zur Anregung der Immunabwehr bei Nutzpflanzen
 
@@ -2548,6 +2548,8 @@ Unverarbeitete pflanzliche Erzeugnisse
 
 A
 
+Einschränkungen
+
 Lebende Tiere oder unverarbeitete
 tierische Erzeugnisse
 
@@ -2572,11 +2574,7 @@ und Saatgut für den Anbau
 
 E
 
-1
-
-Einschränkungen
-
-Wein und Hefe nicht eingeschlossen
+1 Wein und Hefe nicht eingeschlossen
 
 2. Herkunft:
 Die Erzeugnisse der Kategorien A, B und E und die aus biologischer Landwirtschaft
@@ -2593,9 +2591,9 @@ www.senasa.gov.ar
 
 36
 
-Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 23. Okt. 2013 (AS 2013 3885).
-Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014 (AS 2014 3979) und
-Ziff. I der V des WBF vom 20. Mai 2015, in Kraft seit 1. Juli 2015 (AS 2015 1749).
+Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 23. Okt. 2013 (AS 2013 3885). Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014 (AS 2014 3979), Ziff. I der
+V des WBF vom 20. Mai 2015 (AS 2015 1749) und vom 30. Juni 2015, in Kraft seit
+1. Aug. 2015 (AS 2015 2305).
 
 910.181
 
@@ -2608,27 +2606,35 @@ Name
 Internetadresse
 
 AR-BIO-001
-AR-BIO-002
 
 Food Safety S.A.
+
+www.foodsafety.com.ar
+
+AR-BIO-002
+
 Instituto Argentino para la Certificación
 y Promoción de Productos Agropecuari-os
 Orgánicos S.A. (Ar-gencert)
-Letis S.A.
-Organización Internacional Agropecuaria
-(OIA)
 
-www.foodsafety.com.ar
 www.argencert.com
 
 AR-BIO-003
-AR-BIO-004
+
+Letis S.A.
 
 www.letis.com.ar
+
+AR-BIO-004
+
+Organización Internacional Agropecuaria
+(OIA)
+
 www.oia.com.ar
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
 Australien
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -2650,14 +2656,12 @@ Saatgut für den Anbau
 
 E
 
-1
-
 Einschränkungen
 
 Im Wesentlichen aus einer oder mehreren
 Zutaten pflanzlichen Ursprungs bestehend.
 
-Wein und Hefe nicht eingeschlossen
+1 Wein und Hefe nicht eingeschlossen
 
 2. Herkunft:
 Die Erzeugnisse der Kategorien A und E und die aus biologischer Landwirtschaft
@@ -2716,6 +2720,7 @@ www.ausqual.com.au
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
 Costa Rica
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -2737,13 +2742,11 @@ Saatgut für den Anbau
 
 E
 
-1
-
 Einschränkungen
 
 Nur verarbeitete pflanzliche Erzeugnisse.
 
-Wein und Hefe nicht eingeschlossen
+1 Wein und Hefe nicht eingeschlossen
 
 2. Herkunft:
 Die Erzeugnisse der Kategorien A und E und die aus biologischer Landwirtschaft
@@ -2792,6 +2795,7 @@ Biologische Landwirtschaft. V des WBF
 Servicio Fitosanitario del Estado, Ministerio de Agricultura y Ganadería
 www.sfe.go.cr
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
 EU-Mitgliedstaaten
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -2886,6 +2890,7 @@ Nach Artikel 27 der Verordnung (EG) Nr. 834/2007 vorgesehene Kontrollstellen
 und -behörden
 6. Kontrollbescheinigung: es ist keine Kontrollbescheinigung notwendig.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
 Indien
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -3007,6 +3012,7 @@ Internetadresse
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
 Israel
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -3028,14 +3034,12 @@ und Saatgut für den Anbau
 
 E
 
-1
-
 Einschränkungen
 
 Ausgenommen tierische Erzeugnisse oder
 deren Verarbeitungsprodukte.
 
-Wein und Hefe nicht eingeschlossen
+1 Wein und Hefe nicht eingeschlossen
 
 41
 
@@ -3087,6 +3091,7 @@ www.ppis.moag.gov.il
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
 Japan
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -3310,6 +3315,7 @@ www.organic-cert.or.jp
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2016.
+
 Kanada
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -3331,10 +3337,6 @@ Lebensmittel bestimmt sind1
 
 C
 
-Verarbeitete landwirtschaftliche
-
-D
-
 44
 
 Einschränkungen
@@ -3343,13 +3345,24 @@ Einschränkungen
 
 Biologische Landwirtschaft. V des WBF
 
+Erzeugniskategorie
+
+Code
+
+Verarbeitete landwirtschaftliche
 Erzeugnisse, die zur Verwendung
 alsFuttermittel bestimmt sind
+
+D
+
 Vegetatives Vermehrungsmaterial und
 Saatgut für den Anbau
-1
 
 E
+
+1
+
+Einschränkungen
 
 Wein und Hefe nicht eingeschlossen
 
@@ -3390,7 +3403,6 @@ CA-ORG-014 Organic Producers Association of Manitoba
 Cooperative Incorporated (OPAM)
 CA-ORG-015 Pacific Agricultural Certification Society
 (PACS)
-CA-ORG-016 Pro-Cert Organic Systems Ltd (Pro-Cert)
 
 Internetadresse
 
@@ -3409,7 +3421,6 @@ www.organiccertifiers.com
 www.ocia.org
 www.opam-mb.com
 www.pacscertifiedorganic.ca
-www.ocpro.ca
 
 45
 
@@ -3423,18 +3434,21 @@ Name
 
 Internetadresse
 
+CA-ORG-016 Pro-Cert Organic Systems Ltd (Pro-Cert)
 CA-ORG-017 Quality Assurance International Incorporated
 (QAI)
 CA-ORG-018 Quality Certification Services (QCS)
 CA-ORG-019 Organisme de Certification Québec Vrai
 (OCQV)
 
+www.ocpro.ca
 www.qai-inc.com
 www.qcsinfo.org
 www.quebecvrai.org
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
 Neuseeland
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -3491,13 +3505,13 @@ Grundlage der Garantien und Informationen, die von der zuständigen Behörde des
 Assurance Programme» gleichwertig anerkannt worden sind, wobei nur aus
 ökologischem Landbau stammende Zutaten eingeführt werden dürfen, die
 für in Neuseeland aufbereitete Erzeugnisse der Kategorie C bestimmt sind
-und deren Anteil an den Erzeugnissen landwirtschaftlichen Ursprungs
-höchstens 5 Prozent beträgt.
 
 910.181
 
 Biologische Landwirtschaft. V des WBF
 
+und deren Anteil an den Erzeugnissen landwirtschaftlichen Ursprungs
+höchstens 5 Prozent beträgt.
 3. Produktionsvorschrift:
 MPI Official Organic Assurance Programme Technical Rules for Organic Production
 4. Zuständige Behörde:
@@ -3526,6 +3540,7 @@ NZ-BIO-003
 
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 4.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2018.
+
 Tunesien
 1. Erzeugniskategorien:
 Erzeugniskategorie
@@ -3563,15 +3578,16 @@ stammenden Bestandteile der Kategorie C müssen in Tunesien erzeugt worden sein.
 Loi No. 99-30 du 5 avril 1999, relative à l’agriculture biologique; Arrêté du ministre
 de l’agriculture du 28 février 2001, portant approbation du cahier des charges type
 de la production végétale selon le mode biologique.
-4. Zuständige Behörde:
-Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
-l’Environnement), www.agriportail.tn
+
 47
 
 910.181
 
 Förderung der Landwirtschaft im Allgemeinen
 
+4. Zuständige Behörde:
+Direction générale de l’Agriculture Biologique (Ministère de l’Agriculture et de
+l’Environnement), www.agriportail.tn
 5. Zertifizierungsstellen:
 Codenummer
 
@@ -3603,11 +3619,286 @@ www.ccpb.it
 6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
 7. Befristung der Aufnahme: bis zum 31. Dezember 2015.
 
+Vereinigte Staaten von Amerika
+1. Erzeugniskategorien:
+Erzeugniskategorie
+
+Code
+
+Unverarbeitete pflanzliche Erzeugnisse
+
+A
+
+Lebende Tiere oder unverarbeitete
+tierische Erzeugnisse
+
+B
+
+Verarbeitete landwirtschaftliche
+Erzeugnisse, die zur Verwendung als
+Lebensmittel bestimmt sind
+
+C
+
+Verarbeitete landwirtschaftliche
+Erzeugnisse, die zur Verwendung als
+Futtermittel bestimmt sind
+
+D
+
+Vegetatives Vermehrungsmaterial und
+Saatgut für den Anbau
+
+E
+
+Einschränkungen
+
+Nur Wein hergestellt und gekennzeichnet
+nach der Bio Verordnung
+
+2. Herkunft:
+Die Erzeugnisse der Kategorien A, B und E und die aus biologischer Landwirtschaft
+stammenden Bestandteile der Kategorien C und D müssen in den Vereinigten Staaten erzeugt oder in die Vereinigten Staaten eingeführt und im Einklang mit den USRechtsvorschriften in den Vereinigten Staaten verarbeitet oder verpackt worden
+sein.
+3. Produktionsvorschrift:
+Organic Foods Production Act of 1990 (7 U.S.C 65 et seq.), National Organic Program (7 CFR 205)
+
 48
+
+910.181
+
+Biologische Landwirtschaft. V des WBF
+
+4. Zuständige Behörde:
+United States Department of Agriculture (USDA), Agricultural Marketing Service
+(AMS), www.usda.gov
+5. Zertifizierungsstellen:
+Codenummer
+
+Name
+
+Internetadresse
+
+US-ORG-001
+US-ORG-002
+US-ORG-003
+US-ORG-004
+
+A Bee Organic
+Agricultural Services
+Baystate Organic Certifiers
+BCS — Oko Garantie GmbH
+
+www.abeeorganic.com
+www.ascorganic.com
+www.baystateorganic.org
+www.bcs-oeko.com/
+en_index.html
+www.bioagricert.org/English/
+index.php
+www.ccof.org
+www.colorado.gov
+www.skalint.com
+www.clemson.edu/public/
+regulatory/plant_industry/
+organic_certification
+www.ecocert.com
+www.certifiedseed.org
+www.globalculture.us
+www.goa-online.org
+www.globalorganicservices.
+com
+www.agri.idaho.gov/
+Categories/PlantsInsects/
+Organic/indexOrganicHome.
+php
+www.indianacertifiedorganic.
+com
+www.ics-intl.com
+www.agriculture.state.ia.us
+
+US-ORG-005 BioAgriCert
+US-ORG-006
+US-ORG-007
+US-ORG-008
+US-ORG-009
+
+CCOF Certification Services
+Colorado Department of Agriculture
+Control Union Certifications
+Department of Plant Industry
+
+US-ORG-010
+US-ORG-011
+US-ORG-012
+US-ORG-013
+US-ORG-014
+
+Ecocert S.A.
+Georgia Crop Improvement Association, Inc.
+Global Culture
+Global Organic Alliance, Inc.
+Global Organic Certification Services
+
+US-ORG-015 Idaho State Department of Agriculture
+
+US-ORG-016 Indiana Certified Organic LLC
+US-ORG-017 International Certification Services, Inc.
+US-ORG-018 Iowa Department of Agriculture and Land
+Stewardship
+US-ORG-019 Kentucky Department of Agriculture
+US-ORG-020 LACON GmbH
+US-ORG-022 Marin County
+US-ORG-023 Maryland Department of Agriculture
+US-ORG-024
+US-ORG-025
+US-ORG-026
+US-ORG-027
+
+Mayacert S.A.
+Midwest Organic Services Association, Inc.
+Minnesota Crop Improvement Association
+MOFGA Certification Services, LLC
+
+www.kyagr.com/marketing/
+plantmktg/organic/index.htm
+www.lacon-institut.com
+www.co.marin.ca.us/depts/ag/
+main/moca.cfm
+www.mda.state.md.us/
+md_products/certified_md_
+organic_farms/index.php
+www.mayacert.com
+www.mosaorganic.org
+www.mncia.org
+www.mofga.org/
+
+49
+
+910.181
+
+Codenummer
+
+Förderung der Landwirtschaft im Allgemeinen
+
+Name
+
+US-ORG-028 Montana Department of Agriculture
+US-ORG-029 Monterey County Certified Organic
+US-ORG-030
+US-ORG-031
+US-ORG-032
+US-ORG-033
+
+Natural Food Certifiers
+Nature’s International Certification Services
+Nevada State Department of Agriculture
+New Hampshire Department of Agriculture,
+Division of Regulatory Services,
+
+US-ORG-034 New Jersey Department of Agriculture
+US-ORG-035 New Mexico Department of Agriculture,
+Organic Program
+US-ORG-036
+US-ORG-037
+US-ORG-038
+US-ORG-039
+US-ORG-040
+US-ORG-041
+US-ORG-042
+US-ORG-043
+
+NOFA—New York Certified Organic, LLC
+Ohio Ecological Food and Farm Association
+OIA North America, LLC
+Oklahoma Department of Agriculture
+OneCert
+Oregon Department of Agriculture
+Oregon Tilth Certified Organic
+Organic Certifiers, Inc.
+
+US-ORG-044 Organic Crop Improvement Association
+US-ORG-045 Organic National & International Certifiers
+(ON&IC)
+US-ORG-046 Organizacion Internacional Agropecuraria
+US-ORG-047 Pennsylvania Certified Organic
+US-ORG-048 Primuslabs.com
+US-ORG-049 Pro-Cert Organic Systems, Ltd
+US-ORG-050 Quality Assurance International
+US-ORG-051 Quality Certification Services
+US-ORG-052 Rhode Island Department of Environmental
+Management
+US-ORG-053 Scientific Certification Systems
+US-ORG-054 Stellar Certification Services, Inc.
+US-ORG-055 Texas Department of Agriculture
+US-ORG-056 Utah Department of Agriculture
+US-ORG-057 Vermont Organic Farmers, LLC
+US-ORG-058 Washington State Department of Agriculture
+US-ORG-059 Yolo County Department of Agriculture
+US-ORG-060 Institute for Marketecology (IMO)
+
+50
+
+Internetadresse
+
+www.agr.mt.gov.organic/
+Program.asp
+www.ag.co.monterey.ca.us/
+pages/organics
+www.nfccertification.com
+www.naturesinternational.com/
+http://www.agri.state.nv.us
+http://agriculture.nh.gov/
+divisions/markets/
+organic_certification.htm
+www.state.nj.us/agriculture/
+http://nmdaweb.nmsu.edu/
+organics-program/
+Organic%20Program.html
+http://www.nofany.org
+www.oeffa.org
+www.oianorth.com
+www.oda.state.ok.us
+www.onecert.com
+www.oregon.gov/ODA/CID
+www.tilth.org
+http://www.organiccertifiers.
+com
+www.ocia.org
+http://www.on-ic.com
+www.oia.com.ar
+www.paorganic.org
+www.primuslabs.com
+www.pro-cert.org
+www.qai-inc.com
+www.QCSinfo.org
+www.dem.ri.gov/programs/
+bnatres/agricult/orgcert.htm
+www.SCScertified.com
+http://demeter-usa.org/
+www.agr.state.tx.us
+http://ag.utah.gov/divisions/
+plant/organic/index.html
+http://www.nofavt.org
+http://agr.wa.gov/FoodAnimal?
+Organic/default.htm
+www.yolocounty.org/
+Index.aspx?page=501
+http://imo.ch/
 
 Biologische Landwirtschaft. V des WBF
 
 910.181
+
+6. Kontrollbescheinigungserteilende Stellen: wie unter Ziffer 5.
+7. Befristung der Aufnahme: bis zum 31. Dezember 2020.
+
+51
+
+910.181
+
+Förderung der Landwirtschaft im Allgemeinen
+
 Anhang 571
 (Art. 4a Abs. 1)
 
@@ -3671,11 +3962,11 @@ SR 910.132.4
 
 72
 
-49
+52
+
+Biologische Landwirtschaft. V des WBF
 
 910.181
-
-Förderung der Landwirtschaft im Allgemeinen
 
 13
 
@@ -3742,11 +4033,11 @@ Teich oder einem See, wenn die klimatischen Bedingungen dies gestatten.
 Geflügel muss während mindestens einem Drittel seines Lebens Zugang zu
 den Auslaufflächen haben, soweit die Witterungsbedingungen dies erlauben.
 
-50
-
-Biologische Landwirtschaft. V des WBF
+53
 
 910.181
+
+Förderung der Landwirtschaft im Allgemeinen
 
 2
 
@@ -3788,11 +4079,11 @@ für die in Bezug auf die vorgenannten Kategorien genannten Zwecke verwendet wer
 Futtermittel, Futtermittel-Ausgangserzeugnisse, Mischfuttermittel, Futtermittelzusatzstoffe, Verarbeitungshilfsstoffe für die Futtermittelherstellung
 und bestimmte Erzeugnisse für die Tierernährung dürfen nicht unter Verwendung von gentechnisch veränderte Organismen oder von deren Derivaten hergestellt worden sein oder solche enthalten.
 
-51
+54
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Anhang 673
 (Art. 4a Abs. 2)
@@ -3840,16 +4131,17 @@ Die Anforderungen nach Anhang 2 der Ethoprogrammverordnung vom 25. Juni
 
 74
 
-52
-
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung
 gemäss Ziff. I 2 der V des WBF vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5829).
 SR 910.132.4
 
-Biologische Landwirtschaft. V des WBF
+55
 
 910.181
+
+Förderung der Landwirtschaft im Allgemeinen
+
 Anhang 775
 (Art. 4b)
 
@@ -3943,14 +4235,12 @@ Zellen inaktiviert oder abgetötet wurden:
 
 75
 
+56
+
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Fassung gemäss Ziff. III Abs. 2 der V des WBF vom 31. Okt. 2012 (AS 2012 6357). Bereinigt gemäss Ziff. II Abs. 2 der V des WBF vom 29. Okt. 2014, in Kraft seit 1. Jan. 2015
 (AS 2014 3979).
 
-53
-
-910.181
-
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 –
 
@@ -3959,6 +4249,8 @@ Saccharomyces cerevisiae
 –
 
 Saccharomyces carlsbergiensis
+
+910.181
 
 Teil B
 Futtermittelzusatzstoffe
@@ -4013,14 +4305,9 @@ E 560
 76
 77
 
-54
-
 1
 1
 1
-
-SR 916.307
-SR 916.307.1
 
 Beschreibung,
 Verwendungsbedingungen
@@ -4037,6 +4324,12 @@ Beschreibung,
 Verwendungsbedingungen
 
 Natriumferrocyanid
+
+Beschreibung,
+Verwendungsbedingungen
+Höchstgehalt: 20 mg/kg NaCl
+(berechnet als Ferrocyanidanion)
+
 Kolloidales Siliziumdioxid
 Kieselgur (Diatomeenerde,
 gereinigt)
@@ -4044,15 +4337,12 @@ Bentonit-Montmorillonit
 Kaolinit-Tone, asbestfrei
 Natürliche Mischungen von
 
-Beschreibung,
-Verwendungsbedingungen
-Höchstgehalt: 20 mg/kg NaCl
-(berechnet als Ferrocyanidanion)
+SR 916.307
+SR 916.307.1
+
+57
 
 910.181
-
-Biologische Landwirtschaft. V des WBF
-
 Code
 
 E 561
@@ -4060,6 +4350,8 @@ E 562
 E 566
 E 568
 E 599
+
+Förderung der Landwirtschaft im Allgemeinen
 
 Kategorie/ Stoff
 Funktionsgruppe
@@ -4113,6 +4405,8 @@ Kategorie/ Stoff
 Funktionsgruppe
 3a
 
+58
+
 Vitamine und Provitamine
 
 Beschreibung,
@@ -4128,16 +4422,15 @@ Erzeugnissen gewonnenen
 Vitaminen identisch sind
 –
 falls synthetisch
-55
 
-910.181
+Biologische Landwirtschaft. V des WBF
+
 Code
-
-Förderung der Landwirtschaft im Allgemeinen
 
 Kategorie/ Stoff
 Funktionsgruppe
 
+910.181
 Beschreibung,
 Verwendungsbedingungen
 gewonnen, für Wiederkäuer
@@ -4183,7 +4476,8 @@ E8
 3b
 Selen
 
-56
+Beschreibung,
+Verwendungsbedingungen
 
 –
 Eisen(III)-oxid
@@ -4230,30 +4524,27 @@ Natriummolybdat
 Natriumselenat
 Natriumselenit
 
-Beschreibung,
-Verwendungsbedingungen
-
-Biologische Landwirtschaft. V des WBF
+59
 
 910.181
+
+Förderung der Landwirtschaft im Allgemeinen
 
 4. Zootechnische Zusatzstoffe
 Code
 
 Kategorie/ Stoff
 Funktionsgruppe
+Enzyme und Mikroorganismen
+
+60
 
 Beschreibung,
 Verwendungsbedingungen
 
-Enzyme und Mikroorganismen
-
-57
+Biologische Landwirtschaft. V des WBF
 
 910.181
-
-Förderung der Landwirtschaft im Allgemeinen
-
 Anhang 878
 (Art. 4c)
 
@@ -4341,8 +4632,6 @@ schinen zugelassen sind79.
 
 79
 
-58
-
 Eingefügt durch Ziff. II der V des WBF vom 23. Aug. 2000 (AS 2000 2508). Bereinigt
 gemäss Ziff. II Abs. 1 der V des WBF vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5863).
@@ -4350,9 +4639,11 @@ Die Liste der notifizierten Wirkstoffe kann bei der Anmeldestelle für Chemikali
 3003 Bern, gegen Verrechnung bezogen oder kostenlos unter der Internetadresse
 www.cheminfo.ch abgerufen werden.
 
+61
+
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Anhang 980
 (Art. 16c und 16f)
@@ -4409,6 +4700,8 @@ Verkehrsbezeichnung der Ware
 
 80
 
+62
+
 14. gemeldete Menge
 in entsprechenden
 Einheiten (Kilogramm, Liter usw.)
@@ -4420,11 +4713,9 @@ des WBF vom 1. Mai 2009 (AS 2009 2577), Ziff. II Abs. 2 der V des WBF vom
 18. Nov. 2009 (AS 2009 6337) und Ziff. II der V des WBF vom 25. Mai 2011, in Kraft
 seit 1. Juli 2011 (AS 2011 2369).
 
-59
-
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 15. Erklärung der in Feld 1 angegebenen Stelle oder Behörde
 Hiermit wird bestätigt, dass die Produkte nach Feld 12 gemäss den Bestimmungen der
@@ -4457,17 +4748,17 @@ Name und Unterschrift der bevollmächtigten Person
 
 81
 
-60
-
 Verordnung (EG) Nr. 834/2007 des Rates vom 28. Juni 2007 über die ökologische/
 biologische Produktion und die Kennzeichnung von ökologischen/biologischen
 Erzeugnissen und zur Aufhebung der Verordnung (EWG) Nr. 2092/91, ABl. L 189 vom
 20.7.2007 S. 1; zuletzt geändert durch die Verordnung (EG) Nr. 967/2008 des Rates vom
 29. Sept. 2008, ABl. L 264 vom 3.10.2008, S. 1.
 
+63
+
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Teil B: Teilkontrollbescheinigung
 Schweizerische Eidgenossenschaft
@@ -4539,11 +4830,11 @@ Name und Unterschrift der bevollmächtigten Person
 
 Stempel der zuständigen Stelle
 
-61
+64
+
+Biologische Landwirtschaft. V des WBF
 
 910.181
-
-Förderung der Landwirtschaft im Allgemeinen
 
 15. Erklärung des Empfängers der Partie
 
@@ -4556,11 +4847,11 @@ Datum:
 
 Name und Unterschrift der bevollmächtigten Person
 
-62
+65
 
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Anhang 1082
 (Art. 16i)
@@ -4570,28 +4861,27 @@ zur Zeit noch kein Eintrag
 
 82
 
+66
+
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 26. Okt. 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 5357).
 
-63
+Biologische Landwirtschaft. V des WBF
 
 910.181
-
-Förderung der Landwirtschaft im Allgemeinen
-
 Anhang 1183
 
 83
-
-64
 
 Eingefügt durch Ziff. II Abs. 3 der V des WBF vom 18. Nov. 2009 (AS 2009 6337).
 Aufgehoben durch Ziff. II Abs. 2 der V des WBF vom 27. Nov. 2010, mit Wirkung seit
 1. Jan. 2011 (AS 2010 5863).
 
+67
+
 910.181
 
-Biologische Landwirtschaft. V des WBF
+Förderung der Landwirtschaft im Allgemeinen
 
 Anhang 1284
 (Art. 4e)
@@ -4600,7 +4890,7 @@ Vorlage für den jährlichen Bericht der Zertifizierungsstellen über die Kontro
 der biologischen Produktion
 1. Informationen über Unternehmenskontrollen
 
-65
+68
 
 Importeur Exporteur Andere
 Unternehmen
@@ -4712,7 +5002,7 @@ Unternehmen
 
 910.181
 
-Förderung der Landwirtschaft im Allgemeinen
+Biologische Landwirtschaft. V des WBF
 
 Zertifizierungsstelle
 
@@ -4768,4 +5058,10 @@ auch Importeure sind, sowie andere, nicht näher bestimmte gemischte Unternehmen
 ** «Verarbeiter» umfassen Verarbeiter, die ausschliesslich Verarbeiter sind, Verarbeiter, die auch Importeure sind, sowie andere, nicht näher bestimmte gemischte Verarbeitungsunternehmen.
 *** «Andere Unternehmen» umfassen Händler (Grosshändler, Einzelhändler), sowie andere, nicht näher bestimmte Unternehmen.
 
-66
+69
+
+910.181
+
+70
+
+Förderung der Landwirtschaft im Allgemeinen
