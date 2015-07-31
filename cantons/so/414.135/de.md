@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.135"
 title: "Aufnahmereglement für die Fachmittelschule"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.135/versions/4015/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.135/versions/4384/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15472"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Aufnahmereglement für die Fachmittelschule
 
-Vom 07.09.2012 (Stand 01.08.2013)
+Vom 07.09.2012 (Stand 01.08.2015)
 
 Das Departement für Bildung und Kultur
 
@@ -127,15 +127,17 @@ beschliesst:
 
 # 3. Ausserordentliche Aufnahmen
 
-###### § 16 Übertritt aus schweizerischen Mittelschulen
+###### § 16 Übertritt aus dem kantonalen Gymnasium\*
 
-<sup>1</sup> Wer bei der Anmeldung das Verfahren für die Aufnahme in eine schweizerische Mittelschule bestanden hat oder wer in einer schweizerischen Mittelschule definitiv promoviert ist, wird ohne weiteres Verfahren in die Fachmittelschule aufgenommen.
+<sup>1</sup> Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer solothurnischen Mittelschule definitiv promoviert ist, wird ohne weiteres Verfahren in die Fachmittelschule aufgenommen.\*
 
-###### § 17 Übertritt aus anderen schweizerischen oder ausländischen Schulen der Sekundarstufe II
+<sup>2</sup> Wer bei der Anmeldung im ersten Semesterzeugnis des Gymnasiums einer solothurnischen Mittelschule provisorisch promoviert ist, absolviert die Aufnahmeprüfung.\*
 
-<sup>1</sup> Aus einer anderen schweizerischen oder ausländischen Schule der Sekundarstufe II wird aufgenommen, wer die Aufnahmebedingungen erfüllt. Es kann eine Prüfung durchgeführt werden.
+###### § 17 Übertritt aus anderen schweizerischen Schulen oder ausländischen Schulen\*
 
-<sup>2</sup> Die Abteilungsleitung der Fachmittelschule legt die individuellen Bedingungen fest und entscheidet über die Aufnahme.
+<sup>1</sup> Aus einer anderen schweizerischen Schule wird ohne weiteres Verfahren aufgenommen, wer die Aufnahmebedingungen für die Fachmittelschule im Herkunftskanton erfüllt.\*
+
+<sup>2</sup> Wer aus einer ausländischen Schule eintreten will, hat den Nachweis für einen genügenden Wissensstand zu erbringen. Die Abteilungsleitung der Fachmittelschule legt die individuellen Bedingungen fest und entscheidet über die Aufnahme. Es kann eine Prüfung durchgeführt werden.\*
 
 ###### § 18 Aufnahme in ein höheres Semester
 
@@ -170,12 +172,24 @@ GS 2012, 64
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 07.09.2012 | 01.08.2013 | Erlass | Erstfassung | GS 2012, 64 |
+| 31.03.2015 | 01.08.2015 | § 16 | Sachüberschrift geändert | GS 2015, 15 |
+| 31.03.2015 | 01.08.2015 | § 16 Abs. 1 | geändert | GS 2015, 15 |
+| 31.03.2015 | 01.08.2015 | § 16 Abs. 2 | eingefügt | GS 2015, 15 |
+| 31.03.2015 | 01.08.2015 | § 17 | Sachüberschrift geändert | GS 2015, 15 |
+| 31.03.2015 | 01.08.2015 | § 17 Abs. 1 | geändert | GS 2015, 15 |
+| 31.03.2015 | 01.08.2015 | § 17 Abs. 2 | geändert | GS 2015, 15 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.09.2012 | 01.08.2013 | Erstfassung | GS 2012, 64 |
+| § 16 | 31.03.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 15 |
+| § 16 Abs. 1 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 15 |
+| § 16 Abs. 2 | 31.03.2015 | 01.08.2015 | eingefügt | GS 2015, 15 |
+| § 17 | 31.03.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 15 |
+| § 17 Abs. 1 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 15 |
+| § 17 Abs. 2 | 31.03.2015 | 01.08.2015 | geändert | GS 2015, 15 |
 
 [^1]: BGS 414.11.
 [^2]: BGS 414.132.
