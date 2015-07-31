@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.211"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/84988/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/84990/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf"
 ---
@@ -21,6 +21,7 @@ gestützt auf §§ 21, 25, 29, 32, 59 und 68 des Volksschulgesetzes vom 19.
 Oktober 2005, 2
 
 beschliesst:
+
 I. Volksschule
 §13
 
@@ -64,6 +65,7 @@ mehr als 50 % unterschritten, so ist beim Bildungsdepartement eine Genehmigung z
 
 Schulorte der Sekundarstufe I
 
+1
 Die Sekundarstufe I wird in regionalen Mittelpunktschulen an folgenden Schulorten geführt:
 a) im Bezirk Schwyz: Schwyz, Oberarth, Ingenbohl, Muotathal, Steinen, Rothenthurm und Unteriberg;
 b) im Bezirk Gersau: Gersau (die erste und zweite Klasse);
@@ -71,9 +73,8 @@ c) im Bezirk March: Lachen, Siebnen und Buttikon;
 d) im Bezirk Einsiedeln: Einsiedeln;
 e) im Bezirk Küssnacht: Küssnacht;
 f) im Bezirk Höfe: Wollerau, Freienbach und Pfäffikon.
-1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
@@ -88,7 +89,6 @@ festlegen.
 
 Schülerpauschale
 
-1
 Für die Festsetzung des jährlichen Pauschalbeitrages pro Schulkind ist die
 Anzahl Schülerinnen und Schüler am Stichtag gemäss kantonaler Schulstatistik
 massgebend.
@@ -98,6 +98,7 @@ Der Pauschalbeitrag wird dem öffentlichen Schulträger ausgerichtet:
 und für das kein anderer öffentlicher Schulträger Schulgeld leistet;
 - pro Schulkind, das bei einem anderen öffentlichen Schulträger den Unterricht oder eine öffentlich anerkannte Sonderklasse besucht und für das der
 entlastete Schulträger ein Schulgeld leistet.
+1
 
 §4
 
@@ -130,16 +131,15 @@ c) Einzelförderung.
 b) Therapie
 
 Für die Unterstützung von Schülerinnen und Schülern mit besonderen pädagogisch-therapeutischen Bedürfnissen können die Schulträger Psychomotoriktherapie anbieten.
-§7
-1
 
 2
+
+611.211
+§7
 
 c) Besondere Klassen
 
 Die Schulträger können verschiedene Formen von besonderen Klassen führen:
-
-611.211
 a) Kleinklasse zur Förderung von Kindern mit Lern- und Leistungsschwierigkeiten;
 b) Kleinklasse zur Förderung von Kindern mit Verhaltensauffälligkeiten;
 c) Kleinklasse zur Förderung und Integration fremdsprachiger Kinder;
@@ -147,17 +147,18 @@ d) spezielle Lerngruppen.
 2
 Auf der Sekundarstufe I werden die besonderen Klassen als Werkschule oder
 Stammklasse mit Grundansprüchen bezeichnet.
+1
+
 §85
 
 Umfang
 
-Die Schulträgerhaben haben für das Sonderpädagogische Angebot Pensenpools
-bereitzustellen, welche der Gemeinde- oder Bezirksrat auf Antrag des Schulrates
-festlegt.
+Die Schulträger haben für das Sonderpädagogische Angebot Pensenpools bereitzustellen, welche der Gemeinde- oder Bezirksrat auf Antrag des Schulrates
+festlegt. Die besonderen Klassen gemäss § 7 Abs. 1 Bst. a und b und Abs. 2
+werden nicht dem Pensenpool belastet.
 2
-Für die integrative Förderung und die besonderen Klassen gemäss § 7 Bst. a, b
-und d sind pro Schulkind minimal 0.13 und maximal 0.21 Lektionen für den
-Pensenpool bereitzustellen.
+Für die integrative Förderung sind pro Schulkind auf der Kindergarten- und
+Primarstufe minimal 0.16 und maximal 0.22 Lektionen sowie auf der Sekundarstufe I minimal 0.08 und maximal 0.16 Lektionen für den Pensenpool bereitzustellen.
 3
 Für die Psychomotoriktherapie können pro Schulkind maximal 0.03 Lektionen
 für den Pensenpool bereitgestellt werden.
@@ -165,9 +166,14 @@ für den Pensenpool bereitgestellt werden.
 Fremdsprachige Schulkinder haben Anspruch auf Förderung in der Unterrichtssprache, sofern sie dem Unterricht nicht zu folgen vermögen. Für die besonderen Klassen zur Förderung und Integration fremdsprachiger Kinder sind pro
 Schulkind maximal 0.08 Lektionen für den Pensenpool bereitzustellen.
 5
+Kleinstschulen, mit weniger als sechs Klassen, welche eine Schulleitungsvereinbarung mit einem anderen Schulträger haben, sind nicht an die Vorgaben
+gemäss Absatz 2 bis 4 gebunden. Schülerinnen und Schüler von Kleinstschulen
+haben Anspruch auf angemessene integrative Förderung und Förderung in der
+Unterrichtssprache.
+6
 Das Amt für Volksschulen und Sport kann auf ein begründetes Gesuch hin
 Abweichungen vom Umfang der Pensenpools gemäss Abs. 2 bis 4 genehmigen.
-6
+7
 Die Schulleitung kontrolliert die Einhaltung des Umfanges der festgelegten
 Förderangebote und prüft die angeordneten Massnahmen auf ihre Notwendigkeit
 und Wirksamkeit.
@@ -178,6 +184,7 @@ und Wirksamkeit.
 Zuweisung
 a) Integrative Förderung und besondere Klassen
 
+1
 Die Zuweisung in die integrative Förderung oder in eine besondere Klasse
 erfolgt durch die Schulleitung auf Antrag der Klassenlehrperson und im Einverständnis mit den Erziehungsberechtigten.
 2
@@ -185,8 +192,12 @@ Falls über die integrative Förderung oder den Besuch einer besonderen Klasse
 mit den Erziehungsberechtigten keine Einigung zustande kommt, entscheidet
 der Schulrat gestützt auf eine Abklärung der Abteilung Schulpsychologie und
 den Bericht der Klassenlehrperson.
-1
 
+SRSZ 1.2.2016
+
+3
+
+611.211
 § 10 7
 
 b) Psychomotoriktherapie
@@ -198,16 +209,10 @@ werden.
 2
 Die Klassenlehrperson oder die Abteilung Schulpsychologie können im Einverständnis mit den Erziehungsberechtigten Antrag auf Therapiezuweisung bei der
 Schulleitung stellen.
-1
-
-SRSZ 1.1.2015
-
 3
-
-611.211
 Falls mit den Erziehungsberechtigten über die Psychomotoriktherapie keine
 Einigung zustande kommt, entscheidet der Schulrat.
-3
+1
 
 III. Sonderschulung
 § 11 8
@@ -247,6 +252,10 @@ Finanzierung
 a) Angebote im Bereich Sonderschulung
 
 Der Regierungsrat kann zur Sicherung der Angebote im Bereich der Sonderschulung Leistungsvereinbarungen mit privaten Anbietern und Institutionen abschliessen.
+
+4
+
+611.211
 § 14
 
 b) Gemeindebeitrag
@@ -258,12 +267,7 @@ c) Beitrag der Erziehungsberechtigten
 
 Bei Sonderschulung in einer Tagesschule oder in einem Internat leisten die
 Erziehungsberechtigten einen Beitrag, der sich an den durchschnittlichen Aufwendungen einer Familie für die Verpflegung und Unterkunft eines Kindes orientiert.
-
-1
-
-4
-
-611.211
+2
 Der Beitrag beträgt pro Schuljahr bei interner Schulung Fr. 3510.--, bei einem
 Teilinternat (weniger als drei Übernachtungen pro Woche) Fr. 2180.-- und bei
 externer Schulung Fr. 1300.--.
@@ -273,7 +277,7 @@ der jährliche Beitrag anteilmässig nach Schulwochen berechnet.
 4
 Der Regierungsrat regelt die Beiträge für den reduzierten Schulbesuch, insbesondere an den kantonalen Sonderschulen, den Sprachheilschulen Steinen und
 Freienbach sowie für die Entlastungstage.
-2
+1
 
 § 16
 
@@ -307,26 +311,28 @@ c) Schulleitung
 
 Die Schulleitung ist für die pädagogische, administrative und personelle Leitung und Führung der Schule verantwortlich. Ihr obliegen alle Aufgaben, die
 nicht einem anderen Organ zugewiesen sind.
-2
-Sie nimmt insbesondere folgende Aufgaben wahr:
-- Umsetzung des Bildungs- sowie des Leistungsauftrags;
-- Weiterentwickeln des Schulkonzepts;
-- Vorbereiten der langfristigen Planung der Schulangebote;
-- Verwaltung der zugeteilten finanziellen Mittel;
-- Anstellung der Lehrpersonen und Fachpersonen im Rahmen des bewilligten
-Stellenplans;
+
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 5
 
 611.211
--
-
-Umsetzung der Qualitätskonzepte, insbesondere Beurteilung der Lehr- und
+Sie nimmt insbesondere folgende Aufgaben wahr:
+Umsetzung des Bildungs- sowie des Leistungsauftrags;
+Weiterentwickeln des Schulkonzepts;
+Vorbereiten der langfristigen Planung der Schulangebote;
+Verwaltung der zugeteilten finanziellen Mittel;
+Anstellung der Lehrpersonen und Fachpersonen im Rahmen des bewilligten
+Stellenplans;
+- Umsetzung der Qualitätskonzepte, insbesondere Beurteilung der Lehr- und
 Fachpersonen sowie Förderung und Koordination der Weiterbildung der Lehrund Fachpersonen;
-Zusammenarbeit mit den anderen kantonalen Sonderschulen.
+- Zusammenarbeit mit den anderen kantonalen Sonderschulen.
+
+2
+
+-
 
 IV. Übergangs- und Schlussbestimmungen
 § 20
@@ -367,21 +373,19 @@ Lehrperson die Mehrkosten zu übernehmen.
 Die Kurskosten der vom Erziehungsrat obligatorisch erklärten Weiterbildungskurse und der Intensivweiterbildung trägt der Kanton.
 4
 Die Kursspesen tragen die teilnehmenden Lehrpersonen.
-§ 8b
-Zusatzausbildung
-Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
-gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
-
-1
-
-An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines
-Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
-
-2
 
 6
 
 611.211
+
+§ 8b
+Zusatzausbildung
+1
+Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
+gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
+2
+An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines
+Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
 § 23
 
 Veröffentlichung, Inkrafttreten
@@ -394,7 +398,8 @@ Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlun
 1
 
 GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17.
-Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 2246), vom 26. Juni 2013 (GS 23-42), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 27. Mai 2014 (GS 24-12).
+Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 2246), vom 26. Juni 2013 (GS 23-42), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97), vom 27. Mai 2014 (GS 24-12) und vom 1. Juli 2014 (Pensenpool,
+GS 24-50a).
 2
 SRSZ 611.210.
 3
@@ -404,7 +409,8 @@ Juni 2008.
 Abs. 1 Bst. a in der Fassung vom 17. Juni 2008; Abs. 2 in der Fassung vom 17. Dezember
 2013.
 5
-Abs. 5 in der Fassung vom 17. Juni 2008.
+Abs. 5 (jetzt Abs. 6) in der Fassung vom 17. Juni 2008; Abs. 1 und 2 in der Fassung vom und
+Abs. 5 neu eingefügt am 1. Juli 2014, Abs. 5 und 6 werden zu Abs. 6 und 7.
 6
 Abs. 2 in der Fassung vom 17. Juni 2008.
 7
@@ -435,9 +441,10 @@ GS 20-319.
 Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007
 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339), vom 25. November 2008
 am 1. Januar 2008 (Abl 2008 2503), vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1626),
-vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 27. Mai 2014 am 1.
-August 2014 (Abl 2014 1410) in Kraft getreten.
+vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974), vom 27. Mai 2014 am 1. August
+2014 (Abl 2014 1410) und vom 1. Juli 2014 am 1. August 2015 (Abl 2015 1619) in Kraft
+getreten.
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 7
