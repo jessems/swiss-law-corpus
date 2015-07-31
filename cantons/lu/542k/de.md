@@ -1,244 +1,168 @@
 ---
 jurisdiction: "LU"
 number: "542k"
-title: "Studien- und Prüfungsordnung für den zweisprachigen Masterstudiengang Master of Arts in History at the Universities of Lucerne and Neuchâtel"
+title: "Studien- und Prüfungsordnung für den «Zweisprachigen Master of Arts in Geschichte der Universitäten Luzern und Neuchâtel»"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/62338/de"
+version: "2015-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/542k/versions/2172/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11782"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 542k
-Studien- und Prüfungsordnung
-für den zweisprachigen Masterstudiengang
-Master of Arts in History at the Universities
-of Lucerne and Neuchâtel
-vom 27. Januar 2010* (Stand 1. September 2010)
+542k
+
+Studien- und Prüfungsordnung<br>für den «Zweisprachigen Master of Arts in Geschichte der Universitäten Luzern und Neuchâtel» \*
+
+vom 27.01.2010 (Stand 01.08.2015)
 
 Der Universitätsrat der Universität Luzern,
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 20001,
+
+gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+
 auf Antrag des Senats,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-§1
+# 1 Allgemeine Bestimmungen
 
-Studienangebot und Geltungsbereich
-Die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (nachfolgend KSF) bietet zusammen mit der Faculté des lettres et sciences humaines der Université de Neuchâtel einen zweisprachigen Masterstudiengang in Geschichte (nachfolgend
-zweisprachiger MA Geschichte) an.
+###### § 1 Studienangebot und Geltungsbereich
 
-1
+<sup>1</sup> Die Fakultät II für Kultur- und Sozialwissenschaften der Universität Luzern (nachfolgend KSF) bietet zusammen mit der Faculté des lettres et sciences humaines der Université de Neuchâtel einen zweisprachigen Masterstudiengang in Geschichte (nachfolgend zweisprachiger MA Geschichte) an.
 
-2
+<sup>2</sup> Diese Studienordnung gilt für alle Studierenden, die an der Universität Luzern im zweisprachigen MA Geschichte eingeschrieben sind. Die Universität Luzern gilt für sie als Heimuniversität im Sinn der Kooperationsvereinbarung der Universitäten Luzern und Neuchâtel über den zweisprachigen Masterstudiengang «Master of Arts in History at the Universities of Lucerne and Neuchâtel» vom 22. September 2010 (nachfolgend Kooperationsvereinbarung).
 
-Diese Studienordnung gilt für alle Studierenden, die an der Universität Luzern im
-zweisprachigen MA Geschichte eingeschrieben sind. Die Universität Luzern gilt für sie
-als Heimuniversität im Sinne der Kooperationsvereinbarung der Universitäten Luzern
-und Neuchâtel über den zweisprachigen Masterstudiengang «Master of Arts in History
-at the Universities of Lucerne and Neuchâtel» vom 22. September 2010 (nachfolgend
-Kooperationsvereinbarung).
+###### § 2 Rechtsverweis
 
-* G 2010 245
-1
-SRL Nr. 539
+<sup>1</sup> Soweit diese Studienordnung keine besonderen Bestimmungen enthält, kommen die Bestimmungen der geltenden Studien- und Prüfungsordnung der KSF sinngemäss zur Anwendung.
 
-2
+###### § 3 Verliehener Grad
 
-Nr. 542k
+<sup>1</sup> Die Partnerfakultäten verleihen gemeinsam den Titel «Bilingual Master of Arts in History of the Lucerne and Neuchâtel Universities». In deutscher Übersetzung: «Zweisprachiger Master of Arts in Geschichte der Universitäten Luzern und Neuchâtel»; in französischer Übersetzung: «Master of Arts bilingue en Histoire des Universités de Lucerne et Neuchâtel». \*
 
-§2
+# 2 Organe
 
-Rechtsverweis
-Soweit diese Studienordnung keine besonderen Bestimmungen enthält, kommen die Bestimmungen der geltenden Studien- und Prüfungsordnung der KSF sinngemäss zur Anwendung.
+###### § 4 Studiengangsleitung
 
-§3
+<sup>1</sup> Die Zusammensetzung, Aufgaben und Kompetenzen der Studiengangsleitung sind in der Kooperationsvereinbarung geregelt.
 
-Verliehener Grad
-Die Partnerfakultäten verleihen gemeinsam den Titel «Master of Arts in History at the
-Universities of Lucerne and Neuchâtel». In deutscher Übersetzung: «Master of Arts in
-Geschichte der Universitäten Luzern und Neuchâtel»; in französischer Übersetzung:
-«Master of Arts en Histoire des Universités Lucerne et Neuchâtel».
+###### § 5 Fakultätsversammlung
 
-II. Organe
-§4
+<sup>1</sup> Die Fakultätsversammlung der KSF kann eine Wegleitung zu dieser Studien- und Prüfungsordnung erlassen.
 
-Studiengangsleitung
-Die Zusammensetzung, Aufgaben und Kompetenzen der Studiengangsleitung sind in
-der Kooperationsvereinbarung geregelt.
+# 3 Zulassungs- und Studienvoraussetzungen
 
-§5
+###### § 6 Zulassung
 
-Fakultätsversammlung
-Die Fakultätsversammlung der KSF kann eine Wegleitung zu dieser Studien- und Prüfungsordnung erlassen.
+<sup>1</sup> Zum zweisprachigen MA Geschichte wird zugelassen, wer mindestens über einen Bachelorabschluss oder einen äquivalenten Abschluss verfügt. Nicht zugelassen wird, wer in der Studienrichtung Geschichte an einer anderen Fakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
 
-III. Zulassungs- und Studienvoraussetzungen
-§6
+<sup>2</sup> Zum zweisprachigen MA Geschichte wird zugelassen, wer über ein Bachelordiplom in der Studienrichtung Geschichte verfügt, d.h. mindestens 60 Credits in dieser Studienrichtung erworben hat.
 
-Zulassung
+<sup>3</sup> Von Inhaberinnen und Inhabern von Bachelordiplomen anderer Studienrichtungen kann vor der Zulassung der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
 
-1
+<sup>4</sup> In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium nicht erworben wurden (Zulassung mit Auflagen).
 
-Zum zweisprachigen MA Geschichte wird zugelassen, wer mindestens über einen Bachelorabschluss oder einen äquivalenten Abschluss verfügt. Nicht zugelassen wird, wer
-in der Studienrichtung Geschichte an einer anderen Fakultät des In- oder Auslandes wegen ungenügender Leistungen endgültig abgewiesen worden ist.
-2
+# 4 Studienstruktur
 
-Zum zweisprachigen MA Geschichte wird zugelassen, wer über ein Bachelordiplom in
-der Studienrichtung Geschichte verfügt, d.h. mindestens 60 Credits in dieser Studienrichtung erworben hat.
-3
+###### § 7 Studienbeginn
 
-Von Inhaberinnen und Inhabern von Bachelordiplomen anderer Studienrichtungen
-kann vor der Zulassung der Erwerb zusätzlicher Kenntnisse und Fähigkeiten verlangt
-werden (Zulassung mit Bedingungen).
+<sup>1</sup> Der Studiengang kann zum Frühjahrs- oder zum Herbstsemester begonnen werden.
 
-Nr. 542k
+###### § 8 Studiendauer und Umfang
 
-3
+<sup>1</sup> Der zweisprachige MA Geschichte umfasst 120 Credits und hat eine Regelstudiendauer von 4 Semestern. Bei Teilzeitstudierenden verlängert sich die Studiendauer entsprechend.
 
-4
+<sup>2</sup> Für eine Verlängerung der Studiendauer über sechs Semester ist ein begründetes Gesuch an die Studiengangsleitung zu richten.
 
-In allen Fällen kann der Abschluss des Masterstudiums vom Nachweis weiterer Kenntnisse und Fähigkeiten abhängig gemacht werden, die im absolvierten Bachelorstudium
-nicht erworben wurden (Zulassung mit Auflagen).
+<sup>3</sup> Die Berechnung der Studienleistungen in Credits richtet sich nach dem European Credit Transfer and Accumulation System (ECTS).
 
-IV. Studienstruktur
-§7
+###### § 9 Studienanteile
 
-Studienbeginn
-Der Studiengang kann zum Frühjahrs- oder zum Herbstsemester begonnen werden.
+<sup>1</sup> Bei der jeweiligen Partnerfakultät sind mindestens 40 Credits zu erwerben.
 
-§8
+<sup>2</sup> An der Heimuniversität sind mindestens zwei Masterseminare in Geschichte zu besuchen und zwei Masterseminararbeiten in Geschichte zu verfassen. \*
 
-Studiendauer und Umfang
-Der zweisprachige MA Geschichte umfasst 120 Credits und hat eine Regelstudiendauer von 4 Semestern. Bei Teilzeitstudierenden verlängert sich die Studiendauer entsprechend.
-1
+<sup>3</sup> Der Erwerb der Studienanteile an der Universität Neuchâtel erfolgt nach deren Regelungen.
 
-2
+# 5 Studienleistungen und Credits
 
-Für eine Verlängerung der Studiendauer über sechs Semester ist ein begründetes Gesuch an die Studiengangsleitung zu richten.
-3
+###### § 10 Erwerb und Anrechnung von Credits
 
-Die Berechnung der Studienleistungen in Credits richtet sich nach dem European Credit Transfer and Accumulation System (ECTS).
+<sup>1</sup> Für Studienleistungen, die während des Studiums im zweisprachigen MA Geschichte erbracht werden, gelten die Bestimmungen der jeweiligen Institution, von der die Lehrveranstaltung angeboten wird.
 
-§9
-1
+<sup>2</sup> Credits werden durch erfolgreich erbrachte Studienleistungen erworben.
 
-Studienanteile
-Bei der jeweiligen Partnerfakultät sind mindestens 40 Credits zu erwerben.
+<sup>3</sup> Die im Rahmen des zweisprachigen MA Geschichte an der Partnerfakultät erbrachten Studienleistungen werden angerechnet.
 
-2
+<sup>4</sup> Extern und/oder vorgängig erbrachte Studienleistungen können angerechnet werden. Es sind nur Studienleistungen anrechenbar, deren Erwerb nicht mehr als zwölf Jahre zurückliegt. Darüber entscheidet die Studiengangsleitung.
 
-An der Heimuniversität sind mindestens zwei Masterseminare in Geschichte zu besuchen, zwei Masterseminararbeiten in Geschichte zu verfassen und vier Credits zur Erweiterung der Sozialkompetenz zu erwerben.
-3
+# 6 Masterverfahren und Studienabschluss
 
-Der Erwerb der Studienanteile an der Universität Neuchâtel erfolgt nach deren Regelungen.
+###### § 11 Masterverfahren
 
-V. Studienleistungen und Credits
-§ 10
+<sup>1</sup> Das Masterverfahren des zweisprachigen MA Geschichte wird – sofern im Folgenden nicht anders geregelt – nach den Bestimmungen der KSF durchgeführt.
 
-Erwerb und Anrechnung von Credits
-Für Studienleistungen, die während des Studiums im zweisprachigen MA Geschichte
-erbracht werden, gelten die Bestimmungen der jeweiligen Institution, von der die Lehrveranstaltung angeboten wird.
-1
+<sup>2</sup> Der Masterabschluss für den zweisprachigen MA Geschichte setzt sich zusammen aus der Teilnahme am Forschungskolloquium, einer angenommenen Masterarbeit und deren erfolgreicher mündlicher Verteidigung.
 
-2
+<sup>3</sup> Die Begutachtung der Masterarbeit hat zwingend durch mindestens je ein habilitiertes Mitglied beider Kooperationspartner zu erfolgen.
 
-Credits werden durch erfolgreich erbrachte Studienleistungen erworben.
+###### § 12 Studienabschluss und Zusammensetzung der Gesamtnote
 
-4
+<sup>1</sup> Den Masterstudiengang kann abschliessen, wer allfällige Auflagen erfüllt, alle erforderlichen Credits erworben und das Masterverfahren bestanden hat.
 
-Nr. 542k
+<sup>2</sup> Die Gesamtnote des Masterabschlusses berechnet sich wie folgt: \*
 
-3
-Die im Rahmen des zweisprachigen MA Geschichte an der Partnerfakultät erbrachten
-Studienleistungen werden angerechnet.
-4
+- a. zwei benotete schriftliche Masterseminararbeiten (jeweils dreifach gewichtet): 6⁄24;
+- b. Durchschnitt der in Neuenburg erworbenen Noten (sechsfach gewichtet): 6⁄24;
+- c. Masterarbeit (achtfach gewichtet): 8⁄24;
+- d. Verteidigung der Masterarbeit (vierfach gewichtet): 4⁄24.
 
-Extern und/oder vorgängig erbrachte Studienleistungen können angerechnet werden.
-Es sind nur Studienleistungen anrechenbar, deren Erwerb nicht mehr als zwölf Jahre zurückliegt. Darüber entscheidet die Studiengangsleitung.
+<sup>3</sup> Sind extern und/oder vorgängig erbrachte Studienleistungen anzurechnen, legt die Studiengangsleitung die Zusammensetzung der Gesamtnote fest.
 
-VI. Masterverfahren und Studienabschluss
-§ 11
+###### § 13 Diplom und Diplomzusatz
 
-Masterverfahren
-Das Masterverfahren des zweisprachigen MA Geschichte wird – sofern im Folgenden
-nicht anders geregelt – nach den Bestimmungen der KSF durchgeführt.
-1
+<sup>1</sup> Das Diplom bestätigt den erfolgreichen Abschluss des zweisprachigen MA Geschichte. Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad und die Gesamtnote. Auf die Zweisprachigkeit des Studienganges wird in einem Zusatz explizit hingewiesen.
 
-2
+<sup>2</sup> Mit dem Diplom erhält die Absolventin oder der Absolvent ein Diploma Supplement ausgestellt. Dieses enthält detaillierte Angaben zum absolvierten Studiengang und zu den in den Prüfungen und Arbeiten erzielten Einzelbewertungen.
 
-Der Masterabschluss für den zweisprachigen MA Geschichte setzt sich zusammen aus
-der Teilnahme am Forschungskolloquium, einer angenommenen Masterarbeit und deren
-erfolgreicher mündlicher Verteidigung.
+# 7 Schlussbestimmungen
 
-3
+###### § 14 Gebühren
 
-Die Begutachtung der Masterarbeit hat zwingend durch mindestens je ein habilitiertes
-Mitglied beider Kooperationspartner zu erfolgen.
+<sup>1</sup> Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate richten sich nach der Schulgeldverordnung[^2].
 
-§ 12
+###### § 15 Rechtsmittel
 
-Studienabschluss und Zusammensetzung der Gesamtnote
-Den Masterstudiengang kann abschliessen, wer allfällige Auflagen erfüllt, alle erforderlichen Credits erworben und das Masterverfahren bestanden hat.
-1
+<sup>1</sup> Gegen Entscheide im Zusammenhang mit dieser Studien- und Prüfungsordnung kann nach den Bestimmungen des Universitätsgesetzes[^3] und des Gesetzes über die Verwaltungsrechtspflege[^4] beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
 
-2
+<sup>2</sup> Die Beschwerdefrist beträgt 30 Tage.
 
-Die Gesamtnote des Masterabschlusses berechnet sich wie folgt:
-a. zwei benotete schriftliche Masterseminararbeiten (jeweils einfach gewichtet): 2⁄6;
-b. Masterarbeit (dreifach gewichtet): 3⁄6;
-c. Verteidigung der Masterarbeit (einfach gewichtet): 1⁄6.
-3
-Sind extern und/oder vorgängig erbrachte Studienleistungen anzurechnen, legt die Studiengangsleitung die Zusammensetzung der Gesamtnote fest.
+###### § 16 Inkrafttreten
 
-§ 13
+<sup>1</sup> Die Studien- und Prüfungsordnung tritt am 1. September 2010 in Kraft. Sie ist zu veröffentlichen.
 
-Diplom und Diplomzusatz
-Das Diplom bestätigt den erfolgreichen Abschluss des zweisprachigen MA Geschichte.
-Es enthält die genaue Bezeichnung des Studiengangs sowie den erworbenen Grad und
-die Gesamtnote. Auf die Zweisprachigkeit des Studienganges wird in einem Zusatz explizit hingewiesen.
-1
+G 2010 245
 
-2
-Mit dem Diplom erhält die Absolventin oder der Absolvent ein Diploma Supplement
-ausgestellt. Dieses enthält detaillierte Angaben zum absolvierten Studiengang und zu
-den in den Prüfungen und Arbeiten erzielten Einzelbewertungen.
+# Änderungstabelle - nach Paragraf
 
-Nr. 542k
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 27.01.2010 | 01.09.2010 | Erstfassung | G 2010 245 |
+| Erlasstitel | 22.04.2015 | 01.08.2015 | geändert | G 2015 167 |
+| § 3 Abs. 1 | 22.04.2015 | 01.08.2015 | geändert | G 2015 167 |
+| § 9 Abs. 2 | 22.04.2015 | 01.08.2015 | geändert | G 2015 167 |
+| § 12 Abs. 2 | 22.04.2015 | 01.08.2015 | geändert | G 2015 167 |
 
-5
+# Änderungstabelle - nach Beschlussdatum
 
-VII. Schlussbestimmungen
-§ 14
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 27.01.2010 | 01.09.2010 | Erlass | Erstfassung | G 2010 245 |
+| 22.04.2015 | 01.08.2015 | Erlasstitel | geändert | G 2015 167 |
+| 22.04.2015 | 01.08.2015 | § 3 Abs. 1 | geändert | G 2015 167 |
+| 22.04.2015 | 01.08.2015 | § 9 Abs. 2 | geändert | G 2015 167 |
+| 22.04.2015 | 01.08.2015 | § 12 Abs. 2 | geändert | G 2015 167 |
 
-Gebühren
-Die Gebühren für Studien, Prüfungen, Diplome, Abschlusszeugnisse und Zertifikate
-richten sich nach der Schulgeldverordnung2.
-
-§ 15
-
-Rechtsmittel
-Gegen Entscheide im Zusammenhang mit dieser Studien- und Prüfungsordnung kann
-nach den Bestimmungen des Universitätsgesetzes 3 und des Gesetzes über die Verwaltungsrechtspflege 4 beim Bildungs- und Kulturdepartement Verwaltungsbeschwerde geführt werden.
-1
-
-2
-
-Die Beschwerdefrist beträgt 30 Tage.
-
-§ 16
-
-Inkrafttreten
-Die Studien- und Prüfungsordnung tritt am 1. September 2010 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 27. Januar 2010
-Im Namen des Universitätsrates
-Der Präsident: Dr. Anton Schwingruber
-Der Rektor: Prof. Dr. Rudolf Stichweh
-
-2
-3
-4
-
-SRL Nr. 544
-SRL Nr. 539
-SRL Nr. 40
+[^1]: SRL Nr. 539
+[^2]: SRL Nr. 544
+[^3]: SRL Nr. 539
+[^4]: SRL Nr. 40
