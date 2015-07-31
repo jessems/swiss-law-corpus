@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "623.110"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84917/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/84921/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17209"
 format: "pdf-layout"
 ---
@@ -307,15 +307,15 @@ Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein 
 
 <sup>3</sup> Die Schulleitungen der bestehenden privaten Mittelschulen nehmen Einsitz in die Konferenz der Rektorinnen und Rektoren.
 
-###### § 38 Beiträge
+###### § 38[^12] Beiträge
 
 <sup>1</sup> Der Kanton richtet den anerkannten privaten Mittelschulen für Schwyzer Schülerinnen und Schüler, die ein Mittelschulangebot auf der Sekundarstufe II besuchen, Beiträge aus, sofern sie im Auftrag des Kantons ein Angebot der Mittelschulbildung erbringen und die Vorgaben im Leistungsauftrag erfüllen.
 
 <sup>2</sup> Die Kantonsbeiträge bestehen aus einem Sockelbetrag sowie einem Investitionszuschlag.
 
-<sup>3</sup> Der Sockelbetrag umfasst einen Anteil von 80% der durchschnittlichen Nettobetriebskosten pro Schülerin oder Schüler an den kantonalen Mittelschulen. Massgebend sind die Nettokosten gemäss Staatsrechnung des Vorjahres, abzüglich der Abschreibungen und der Kapitalzinsen.
+<sup>3</sup> Der Sockelbetrag umfasst einen Anteil von 75% der durchschnittlichen Nettobetriebskosten pro Schülerin oder Schüler an den kantonalen Mittelschulen. Massgebend sind die Nettokosten gemäss Staatsrechnung des Vorjahres, abzüglich der Abschreibungen und der Kapitalzinsen.
 
-<sup>4</sup> Der Investitionszuschlag beträgt 20% des Sockelbetrags gemäss Abs. 3.
+<sup>4</sup> Der Investitionszuschlag beträgt 15% des Sockelbetrags gemäss Abs. 3.
 
 <sup>5</sup> Der Regierungsrat legt, gestützt auf die entsprechenden Zahlen der Staatsrechnung des Vorjahres, den Beitrag für das folgende Schuljahr bis spätestens Ende Juni fest.
 
@@ -323,44 +323,44 @@ Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein 
 
 ###### § 39 Verfahren und Rechtsschutz
 
-<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes[^12] bezeichneten Instanzen.
+<sup>1</sup> Der Regierungsrat ist Beschwerdeinstanz gegen Verfügungen und Entscheide des Erziehungsrates sowie der in § 45 Abs. 1 Bst. b und c des Verwaltungsrechtspflegegesetzes[^13] bezeichneten Instanzen.
 
 <sup>2</sup> Entscheide der anerkannten privaten Mittelschulen unterliegen der Beschwerde an den Regierungsrat, soweit öffentliches Recht angewendet wird.
 
 <sup>3</sup> Verfahren und Rechtsmittel richten sich im Weiteren nach dem Verwaltungsrechtspflegegesetz.
 
-###### § 40[^13] Übergangsbestimmungen – a) Amtsdauer
+###### § 40[^14] Übergangsbestimmungen – a) Amtsdauer
 
 Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte endet mit Inkrafttreten dieses Erlasses.
 
 ###### § 41 b) Handelsmittelschule
 
-<sup>1</sup> Gestützt auf das Berufsbildungsgesetz[^14] und die Verordnung über die Berufsbildung[^15] gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr als Mittelschul-, sondern als Berufsbildungsangebot.
+<sup>1</sup> Gestützt auf das Berufsbildungsgesetz[^15] und die Verordnung über die Berufsbildung[^16] gilt die Handelsmittelschule ab dem Schuljahr 2010/11 nicht mehr als Mittelschul-, sondern als Berufsbildungsangebot.
 
 <sup>2</sup> Schülerinnen und Schüler, welche die Handelsmittelschule nach der bisherigen Regelung als Mittelschulangebot besuchen und bis zum Schuljahr 2012/13 noch nicht abgeschlossen haben, können das Schulangebot an der bisherigen Mittelschule beenden. Es gelten die bisherigen Bestimmungen.
 
-###### § 42[^16] Aufhebung und Änderung des bisherigen Rechts
+###### § 42[^17] Aufhebung und Änderung des bisherigen Rechts
 
 <sup>1</sup> Mit dem Inkrafttreten dieses Erlasses werden folgende Erlasse aufgehoben:
 
-- a) Verordnung über die Mittelschulen vom 9. Mai 1973;[^17]
-- b) Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967;[^18]
-- c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976;[^19]
-- d) Verordnung über die Ausbildung von Lehrkräften für die Primarschule auf dem zweiten Bildungsweg.[^20]
+- a) Verordnung über die Mittelschulen vom 9. Mai 1973;[^18]
+- b) Kantonsratsbeschluss über die Ermächtigung des Regierungsrates zum Abschluss von Verträgen betreffend das kantonale Lehrerseminar in Rickenbach-Schwyz vom 30. November 1967;[^19]
+- c) Vertrag betreffend das Lehrerseminar Rickenbach vom 26. August 1976;[^20]
+- d) Verordnung über die Ausbildung von Lehrkräften für die Primarschule auf dem zweiten Bildungsweg.[^21]
 
-<sup>2</sup> Die Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung[^21] wird wie folgt geändert:
+<sup>2</sup> Die Verordnung über die Organisation des Regierungsrates und der kantonalen Verwaltung[^22] wird wie folgt geändert:
 
 § 24 Abs. 2 Durch die Gesetzgebung können Verwaltungsaufgaben an kantonale Anstalten oder an private Organisationen übertragen werden. Unselbständige Anstalten werden einem Departement oder einem Amt unterstellt, selbständige Anstalten zugeordnet.
 
-###### § 43[^22] Referendum, Publikation, Inkrafttreten
+###### § 43[^23] Referendum, Publikation, Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz unterliegt dem Referendum gemäss §§ 34 oder 35 der Kantonsverfassung.
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^23]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^24]
 
-[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-66 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ao) und vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97).
+[^1]: Dieses Gesetz wurde als dem fakultativen Referendum unterstehende Verordnung erlassen: GS 22-66 mit Änderungen vom 25. September 2013 (KRB Anpassung an neue Kantonsverfassung, GS 23-80ao), vom 17. Dezember 2013 (RRB Anpassung an neue Kantonsverfassung, GS 23-97) und vom 21. Mai 2014 (KRB Entlastungsprogramm 2014-2017, GS 24-10e).
 [^2]: SRSZ 623.100.
 [^3]: Abs. 1 und 2 in der Fassung vom 25. September 2013.
 [^4]: Rechtssammlung der EDK 4.3.1.1.
@@ -371,15 +371,16 @@ Die Amtsdauer der nach bisherigem Recht bestellten kantonalen Mittelschulräte e
 [^9]: Fassung vom 25. September 2013.
 [^10]: SRSZ 623.100.
 [^11]: Abs. 2 in der Fassung vom 25. September 2013.
-[^12]: SRSZ 234.110.
-[^13]: Fassung vom 25. September 2013.
-[^14]: SR 412.10.
-[^15]: SR 412.101.
-[^16]: Abs. 1 Einleitungssatz in der Fassung vom 25. September 2013.
-[^17]: GS 16-275.
-[^18]: SRSZ 625.110; GS 15-467.
-[^19]: SRSZ 625.111; GS 15-469.
-[^20]: SRSZ 625.210; GS 18-233.
-[^21]: SRSZ 143.110; GS 17-620.
-[^22]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17. Dezember 2013.
-[^23]: Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851) und vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) in Kraft getreten.
+[^12]: Abs. 3 und 4 in der Fassung vom 21. Mai 2014.
+[^13]: SRSZ 234.110.
+[^14]: Fassung vom 25. September 2013.
+[^15]: SR 412.10.
+[^16]: SR 412.101.
+[^17]: Abs. 1 Einleitungssatz in der Fassung vom 25. September 2013.
+[^18]: GS 16-275.
+[^19]: SRSZ 625.110; GS 15-467.
+[^20]: SRSZ 625.111; GS 15-469.
+[^21]: SRSZ 625.210; GS 18-233.
+[^22]: SRSZ 143.110; GS 17-620.
+[^23]: Abs. 1 und 2 in der Fassung vom 25. September 2013; Überschrift in der Fassung vom 17. Dezember 2013.
+[^24]: Änderungen vom 25. September 2013 am 1. Januar 2014 (Abl 2013 2851), vom 17. Dezember 2013 am 1. Januar 2014 (Abl 2013 2974) und vom 21. Mai 2014 am 1. August 2015 (Abl 2014 2178) in Kraft getreten.
