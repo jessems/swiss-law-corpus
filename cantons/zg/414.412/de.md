@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.412"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2014-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.412/versions/1349/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.412/versions/1417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21544"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Pädagogischen Hochschule Zug
 
 (PHGeb)
 
-Vom 9. Juli 2013 (Stand 1. August 2014)
+Vom 9. Juli 2013 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -31,11 +31,11 @@ beschliesst:
 
 # 2. Vorbereitungskurs und Aufnahmeverfahren
 
-###### § 2 Einschreibung
+###### § 2 Einschreibung für den Vorbereitungskurs \*
 
 <sup>1</sup> Die Einschreibegebühr beträgt Fr. 200.–.
 
-###### § 3 Kursteilnahme
+###### § 3 Teilnahme am Vorbereitungskurs \*
 
 <sup>1</sup> Die Gebühr für die Teilnahme am Vorbereitungskurs beträgt
 
@@ -48,11 +48,13 @@ beschliesst:
 
 <sup>1</sup> Bei einer Abmeldung vom Vorbereitungskurs innerhalb der ersten zwei Wochen seit Kursbeginn werden die Kursgebühren gemäss § 3 Abs. 1 zurückerstattet. Teilnehmenden gemäss § 3 Abs. 1 Bst. b wird die Differenz zur Gebühr gemäss § 3 Abs. 1 Bst. a zurückerstattet.
 
-###### § 5 Aufnahmeprüfung
+###### § 5 Aufnahmeprüfung und Aufnahme sur Dossier \*
 
 <sup>1</sup> Die Gebühr für die Aufnahmeprüfung beträgt Fr. 250.–.
 
 <sup>2</sup> Im Wiederholungsfall beträgt die Gebühr Fr. 125.–.
+
+<sup>3</sup> Die Gebühr für das Aufnahmeverfahren sur Dossier beträgt Fr. 515.–. Im Wiederholungsfall gilt dieselbe Gebühr. \*
 
 ###### § 6 Instrumental- und Gesangsunterricht
 
@@ -102,7 +104,7 @@ beschliesst:
 
 <sup>1</sup> Die Kanzleigebühren betragen für die Ausstellung von
 
-- a) Abschlussdiplome (Bachelor und Stufen- oder Facherweiterung): Fr. 220.–;
+- a) \* Abschlussdiplomen (Bachelor und Stufen- oder Facherweiterung): Fr. 220.–;
 - b) Ausbildungsbestätigungen: Fr. 150.–;
 - c) Duplikaten pro Stück: Fr. 50.–.
 
@@ -186,11 +188,21 @@ GS 2013/040
 | 09.07.2013 | 01.08.2013 | Erlass | Erstfassung | GS 2013/040 |
 | 01.07.2014 | 01.08.2014 | § 3 Abs. 1, a) | geändert | GS 2014/036 |
 | 01.07.2014 | 01.08.2014 | § 3 Abs. 1, b) | geändert | GS 2014/036 |
+| 03.03.2015 | 01.08.2015 | § 2 | Titel geändert | GS 2015/008 |
+| 03.03.2015 | 01.08.2015 | § 3 | Titel geändert | GS 2015/008 |
+| 03.03.2015 | 01.08.2015 | § 5 | Titel geändert | GS 2015/008 |
+| 03.03.2015 | 01.08.2015 | § 5 Abs. 3 | eingefügt | GS 2015/008 |
+| 03.03.2015 | 01.08.2015 | § 12 Abs. 1, a) | geändert | GS 2015/008 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.07.2013 | 01.08.2013 | Erstfassung | GS 2013/040 |
+| § 2 | 03.03.2015 | 01.08.2015 | Titel geändert | GS 2015/008 |
+| § 3 | 03.03.2015 | 01.08.2015 | Titel geändert | GS 2015/008 |
 | § 3 Abs. 1, a) | 01.07.2014 | 01.08.2014 | geändert | GS 2014/036 |
 | § 3 Abs. 1, b) | 01.07.2014 | 01.08.2014 | geändert | GS 2014/036 |
+| § 5 | 03.03.2015 | 01.08.2015 | Titel geändert | GS 2015/008 |
+| § 5 Abs. 3 | 03.03.2015 | 01.08.2015 | eingefügt | GS 2015/008 |
+| § 12 Abs. 1, a) | 03.03.2015 | 01.08.2015 | geändert | GS 2015/008 |
