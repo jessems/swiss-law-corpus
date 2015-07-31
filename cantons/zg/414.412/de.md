@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.412"
 title: "Verordnung über die Gebühren an der Pädagogischen Hochschule Zug"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/118799/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/118805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21544"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verordnung
 über die Gebühren an der Pädagogischen Hochschule Zug
 (PHGeb)
-Vom 9. Juli 2013 (Stand 1. August 2014)
+Vom 9. Juli 2013 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 7 Abs. 3 Bst. d des Gesetzes über die Pädagogische Hochschule Zug vom 28. Februar 2013,
@@ -30,11 +30,11 @@ Diese Verordnung regelt die Gebühren, welche die Pädagogische Hochschule Zug v
 
 2. Vorbereitungskurs und Aufnahmeverfahren
 § 2
-Einschreibung
+Einschreibung für den Vorbereitungskurs *
 1
 Die Einschreibegebühr beträgt Fr. 200.–.
 § 3
-Kursteilnahme
+Teilnahme am Vorbereitungskurs *
 1
 Die Gebühr für die Teilnahme am Vorbereitungskurs beträgt
 a) * für Teilnehmerinnen und Teilnehmer mit Wohnsitz im Kanton Zug
@@ -59,11 +59,14 @@ Bei einer Abmeldung vom Vorbereitungskurs innerhalb der ersten zwei
 Wochen seit Kursbeginn werden die Kursgebühren gemäss § 3 Abs. 1 zurückerstattet. Teilnehmenden gemäss § 3 Abs. 1 Bst. b wird die Differenz
 zur Gebühr gemäss § 3 Abs. 1 Bst. a zurückerstattet.
 § 5
-Aufnahmeprüfung
+Aufnahmeprüfung und Aufnahme sur Dossier *
 1
 Die Gebühr für die Aufnahmeprüfung beträgt Fr. 250.–.
 2
 Im Wiederholungsfall beträgt die Gebühr Fr. 125.–.
+3
+Die Gebühr für das Aufnahmeverfahren sur Dossier beträgt Fr. 515.–. Im
+Wiederholungsfall gilt dieselbe Gebühr. *
 § 6
 Instrumental- und Gesangsunterricht
 1
@@ -86,13 +89,14 @@ Semester.
 2
 Finden für eine Studentin oder einen Studenten Nachprüfungen in den ersten vier Wochen eines neuen Semesters statt und benützt sie oder er keine
 weiteren Studienangebote, wird keine Studiengebühr erhoben.
+
+2
+
+414.412
 § 9
 Hörerinnen und Hörer
 1
 Die Teilnahmegebühr für die Benutzung des Studienangebotes durch Hörerinnen und Hörer beträgt pro Semesterwochenstunde Fr. 150.–.
-2
-
-414.412
 § 10
 Instrumental- oder Gesangsunterricht
 1
@@ -120,7 +124,7 @@ Im Wiederholungsfall wird die Hälfte der Gebühr gemäss Abs. 1 erhoben.
 Diplome und Bescheinigungen
 1
 Die Kanzleigebühren betragen für die Ausstellung von
-a) Abschlussdiplome (Bachelor und Stufen- oder Facherweiterung):
+a) * Abschlussdiplomen (Bachelor und Stufen- oder Facherweiterung):
 Fr. 220.–;
 b) Ausbildungsbestätigungen: Fr. 150.–;
 c) Duplikaten pro Stück: Fr. 50.–.
@@ -225,6 +229,11 @@ Beschluss
 09.07.2013
 01.07.2014
 01.07.2014
+03.03.2015
+03.03.2015
+03.03.2015
+03.03.2015
+03.03.2015
 
 6
 
@@ -232,48 +241,93 @@ Inkrafttreten
 01.08.2013
 01.08.2014
 01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
 Element
 Erlass
 § 3 Abs. 1, a)
 § 3 Abs. 1, b)
+§2
+§3
+§5
+§ 5 Abs. 3
+§ 12 Abs. 1, a)
 
 Änderung
 Erstfassung
 geändert
+geändert
+Titel geändert
+Titel geändert
+Titel geändert
+eingefügt
 geändert
 
 GS Fundstelle
 GS 2013/040
 GS 2014/036
 GS 2014/036
+GS 2015/008
+GS 2015/008
+GS 2015/008
+GS 2015/008
+GS 2015/008
 
 414.412
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§2
+§3
 § 3 Abs. 1, a)
 § 3 Abs. 1, b)
+§5
+§ 5 Abs. 3
+§ 12 Abs. 1, a)
 
 Beschluss
 09.07.2013
+03.03.2015
+03.03.2015
 01.07.2014
 01.07.2014
+03.03.2015
+03.03.2015
+03.03.2015
 
 Inkrafttreten
 01.08.2013
+01.08.2015
+01.08.2015
 01.08.2014
 01.08.2014
+01.08.2015
+01.08.2015
+01.08.2015
 
 Änderung
 Erstfassung
+Titel geändert
+Titel geändert
 geändert
+geändert
+Titel geändert
+eingefügt
 geändert
 
 GS Fundstelle
 GS 2013/040
+GS 2015/008
+GS 2015/008
 GS 2014/036
 GS 2014/036
+GS 2015/008
+GS 2015/008
+GS 2015/008
 
 7
