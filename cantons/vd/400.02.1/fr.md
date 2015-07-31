@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "400.02.1"
 title: "RÈGLEMENT d’application de la loi du 7 juin 2011 sur l’enseignement obligatoire"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/136077/fr"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/136081/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24291"
 format: "pdf"
 ---
 
-Adopté le 02.07.2012, entrée en vigueur le 01.08.2013 - Etat au 01.08.2013 (en vigueur)
+Adopté le 02.07.2012, entrée en vigueur le 01.08.2013 - Etat au 01.08.2015 (en vigueur)
 
 RÈGLEMENT
 d’application de la loi du 7 juin 2011 sur l’enseignement obligatoire
@@ -703,8 +703,9 @@ Art. 64
 Enseignement consolidé sous la forme d’appuis individualisés ou en groupes (LEO art. 86 al. 3)
 1
 Les élèves qui reçoivent un enseignement consolidé sous la forme d’appuis peuvent être dispensés de l’enseignement de
-certaines disciplines de la grille horaire, à l’exception du français, des mathématiques et de l’allemand. Le conseil de
-direction veille à diversifier les disciplines dont les élèves sont exemptés. Il notifie sa décision aux parents.
+certaines disciplines de la grille horaire, à l’exception du français et des mathématiques. Sauf situation exceptionnelle, ils
+ne peuvent pas non plus être dispensés de l’enseignement de l’allemand. Le conseil de direction veille à diversifier les
+disciplines dont les élèves sont exemptés. Il notifie sa décision aux parents.
 2
 Au besoin, ces élèves peuvent être mis au bénéfice d’un programme personnalisé, tel que prévu aux articles 91,
 alinéa 4 et 104 de la loi.
@@ -718,14 +719,15 @@ temps à ces disciplines.
 Au besoin, ces élèves peuvent être mis au bénéfice d’un programme personnalisé, tel que prévu aux articles 91,
 alinéa 4 et 104 de la loi.
 Art. 66
-Procédure d’orientation dans les voies et les niveaux (LEO art. 88 et 89)2
+Procédure d’orientation dans les voies et les niveaux (LEO art. 88 et 89)2, 3
 1
 A la fin du 1er semestre de la 8ème année, les enseignants rencontrent individuellement les parents pour une analyse de la
 situation scolaire de leur enfant.
 2
-En mai, tous les élèves de 8ème année sont soumis à une épreuve cantonale de référence (ci-après : ECR) en français, en
-mathématiques et en allemand.
+En avril et en mai, tous les élèves de 8ème année sont soumis à une épreuve cantonale de référence (ci-après : ECR) en
+français, en mathématiques et en allemand.
 3
+
 A la fin de l’année scolaire, sur préavis du conseil de classe, le conseil de direction décide, sur la base des résultats
 obtenus aux ECR et en fin d’année :
 a. de la promotion ;
@@ -762,22 +764,23 @@ Art. 70
 Options de compétences orientées métiers (OCOM) (LEO art. 94)2
 1
 Les options de compétences orientées métiers comportent deux groupes :
-a. le groupe des options de renforcement en français et en mathématiques :
-– ces options débouchent sur des applications pratiques. Elles visent à développer la maîtrise orale et écrite de la
-langue française et les outils mathématiques ou commerciaux, dans des situations diversifiées et en lien avec
-l’approche du monde professionnel ;
-b. le groupe des options artisanales, artistiques ou technologiques :
-– ces options visent à compléter la formation des élèves dans les disciplines artistiques, artisanales et
+a. le groupe formation générale :
+– ce groupe vise à accompagner progressivement les élèves dans leur choix professionnel en développant la maîtrise
+orale et écrite de la langue française et les outils mathématiques, au travers de projets en lien avec l’approche du
+monde professionnel et les médias, images et technologies de l’information et de la communication (MITIC) ;
+– il est confié au maître de classe qui y intègre les activités en lien avec la conduite de la classe.
+b. le groupe des options artisanales, artistiques, commerciales ou technologiques :
+– ces options visent à compléter la formation des élèves dans les disciplines artistiques, artisanales, commerciales et
 technologiques, notamment dans le domaine des médias et de l’image.
-2
-Le département fixe le cadre des options de compétences orientées métiers. Les directeurs les organisent après avoir
-soumis leurs objectifs et leur contenu à la validation du département.
 
 400.02.1
-3
+2
 
-Chaque option comporte deux périodes et est organisée en général sur plusieurs années. Les élèves suivent une option de
-chacun des deux groupes.
+Le département fixe le cadre des options de compétences orientées métiers. Les directeurs les organisent après avoir
+soumis leurs objectifs et leur contenu à la validation du département.
+3
+Chaque groupe d’options comporte deux périodes et est organisé en général sur plusieurs années. Les élèves suivent un
+enseignement dans chacun des deux groupes.
 
 Chapitre IX
 
@@ -824,14 +827,13 @@ b) Mesures renforcées (LEO art. 101)
 1
 
 La procédure d’octroi des mesures renforcées de pédagogie spécialisée est définie dans la législation spécifique.
+2
 Lorsqu’une mesure renforcée prévoit la scolarisation d’un élève au sein d’une classe régulière, l’avis du directeur et des
 enseignants concernés est sollicité et pris en compte, notamment en ce qui concerne les moyens qui devraient accompagner
 la mesure.
 3
 L’enseignant de classe régulière qui accueille un élève au bénéfice d’une mesure renforcée et son collègue enseignant
 spécialisé assument conjointement la responsabilité du suivi scolaire de l’élève et des relations avec ses parents.
-2
-
 Art. 74
 Cours intensifs de français (LEO art. 102)
 1
@@ -1059,6 +1061,8 @@ Evaluation et décisions concernant les élèves allophones (LEO art. 107 al. 3)
 1
 Des dispositions particulières sont adoptées pour l’évaluation du travail des élèves qui arrivent dans le canton en cours de
 scolarité et qui doivent apprendre le français.
+1bis
+Il en va de même pour les autres circonstances particulières ou les situations de handicap.
 2
 La promotion, l’orientation dans les voies et dans les niveaux, le passage d’une voie ou d’un niveau à l’autre et la
 certification de ces élèves sont examinés cas par cas par le conseil de direction.
@@ -1119,10 +1123,12 @@ Participation des élèves (LEO art. 117)
 Les élèves peuvent s’exprimer, par les conseils prévus à l’article 117 de la loi, sur les projets concernant la vie de
 l’établissement. Ils peuvent émettre des propositions ou élaborer des projets dans les domaines culturels, sportifs ou
 intellectuels à l’intention du conseil de direction ou de la conférence des maîtres.
-2
-Ils peuvent être reçus et entendus par le conseil d’établissement.
 
 400.02.1
+2
+
+Ils peuvent être reçus et entendus par le conseil d’établissement.
+
 Art. 99
 Absences des élèves et arrivées tardives (LEO art. 115)
 1
@@ -1334,7 +1340,7 @@ L'entrée en vigueur de l'article 72, alinéa 2 du présent règlement est suspe
 cantonale relative à la pédagogie spécialisée.
 
 en vigueur
-Etat au 01.08.2013
+Etat au 01.08.2015
 
 Tableau des modifications ( RLEO )
 
@@ -1494,10 +1500,50 @@ Art.
 Alinéa(s)
 2
 
+400.02.1-04
+
+En vigueur le
+
+modif. en
+bloc le 22.03.2017
+
+Etat
+Modification
+
+(RA/FAO 28.03.2017)
+
+historique
+
+ev le 01.08.2017
+
+(RA/FAO 28.03.2017)
+Actes liés
+
+Art.
+64
+
+Alinéa(s)
+1
+
+70
+94
+
 En vigueur le
 
 Etat
 Modification
+
+historique
+
+1,3
+
+Modification
+
+historique
+
+1bis
+
+Introduction
 
 historique
 
