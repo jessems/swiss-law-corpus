@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "641.11"
 title: "Verordnung für den Kindergarten und die Primarschule"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/7455/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/7457/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 für den Kindergarten und die Primarschule
-Vom 13. Mai 2003 (Stand 1. August 2014)
+Vom 13. Mai 2003 (Stand 1. August 2015)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
@@ -86,24 +86,23 @@ zuständig.
 § 5*
 Unterrichtsorganisation
 1
-Eine Lektion dauert im Kindergarten und an der Primarschule 50 Minuten.
+Eine Lektion dauert im Kindergarten und an der Primarschule 45 Minuten. *
 2
-Der tägliche Unterricht beginnt frühestens um 8.00 Uhr und endet spätestens
-um 12.00 Uhr; am Nachmittag endet er spätestens um 16.45 Uhr. Lokale Gegebenheiten können berücksichtigt werden und bedürfen einer Bewilligung
-durch das Amt für Volksschulen.
+Der tägliche Unterricht beginnt im Rahmen von Blockzeiten um 8 Uhr und endet um 12 Uhr; am Nachmittag endet er spätestens um 16.30 Uhr. Abweichungen, die durch lokale Gegebenheiten bedingt sind, bewilligt der Schulrat. *
 3
-Der Vormittagsunterricht besteht in der Regel aus je 4 Lektionen (exkl. Pausen).
+Der Vormittagsunterricht besteht aus je 4,6 Lektionen (exkl. Pausen). Darin
+enthalten ist eine Eingangslektion im Umfang von 0,6 Lektionen. *
 4
-Eine Lektion aus dem Wochenpensum kann in beliebige Sequenzen aufgeteilt
-und an andere Lektionen gefügt werden. Die wöchentliche Unterrichtszeit eines
-vollen Pensums muss garantiert sein.
+In Klassen des 5. und 6. Primarschuljahres kann der Vormittagsunterricht an
+einzelnen Tagen vor 8 Uhr beginnen und 5 Lektionen umfassen. Diesfalls werden eine oder mehrere Eingangslektionen mit einer oder mehreren Nachmittagslektionen ausgetauscht. *
 5
-Die Pausenzeit am Vormittag von mindestens 30 Minuten kann flexibel eingesetzt werden.
-Am Nachmittag ist zwischen 2 Lektionen eine Pause von mindestens 5 Minuten zu legen.
+Eine Nachmittagslektion oder im 5. und 6. Primarschuljahr bei Bedarf eine
+oder mehrere auf den Nachmittag verschobene Eingangslektionen können aufgeteilt und an den Nachmittagen an andere Lektionen angehängt werden. *
 6
-Alle Lektionen sind für die Erfüllung des Lehrplans einzusetzen.
+Die Pausenzeit von 33 Minuten am Vormittag kann flexibel eingesetzt werden. Am Nachmittag ist spätestens nach 2 Lektionen eine Pause zu legen. *
 7
-Die wöchentliche Unterrichtszeit dauert von Montag Morgen bis und mit Freitag Nachmittag. Am Freitag Nachmittag ist Unterricht zu halten.
+Alle Lektionen sind für die Erfüllung des Lehrplans einzusetzen. *
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -112,6 +111,9 @@ GS 34.0947
 
 641.11
 
+8
+
+Die Schulen organisieren die wöchentliche Unterrichtszeit von Montag Morgen bis und mit Freitag Nachmittag. Am Mittwoch Nachmittag findet in der Regel kein Unterricht statt. *
 § 6
 Haus- und Absenzenordnung
 1
@@ -156,21 +158,22 @@ f.
 für das Schuljahr 2017/2018 der 31. Juli 2017;
 g.
 für die nachfolgenden Schuljahre der 31. Juli des Jahres, in dem das jeweilige Schuljahr beginnt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+4
+
+641.11
+
 § 8a *
 Ausserordentlicher Eintritt in den Kindergarten
 1
 Auf Antrag der Erziehungsberechtigten kann die Schulleitung Kinder, die bis
 zu 15 Tagen vor oder nach dem Stichtag geboren sind, 1 Jahr früher einschulen bzw. die Einschulung um 1 Jahr zurückstellen. Voraussetzung für die frühere Einschulung ist, dass deshalb keine zusätzliche Klasse gebildet werden
 muss.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-4
 2
-
 Gestützt auf eine fachliche Beurteilung durch den Schulpsychologischen
 Dienst oder den Kinder- und Jugendpsychiatrischen Dienst können die Erziehungsberechtigten der Schulleitung beantragen, den Schuleintritt ihres Kindes
 um 1 Jahr aufzuschieben.
@@ -204,18 +207,17 @@ nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch des Kinde
 5
 Eine Tagesaufenthaltsgemeinde ist eine Gemeinde, in der ein Kind regelmässig während mindestens der Hälfte einer Arbeitswoche von einer verantwortlichen Person betreut wird. *
 
-3 Übertritt in die Primarschule
-§ 11 *
-
-…
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
-5
-
 641.11
+
+5
+3 Übertritt in die Primarschule
+§ 11 *
+
+…
 
 § 12
 Übertrittsverfahren
@@ -255,12 +257,6 @@ Schulbesuch am Tagesaufenthaltsort
 1
 Erziehungsberechtigte, die ihr Kind die Primarschule anstatt in der Wohngemeinde in der Tagesaufenthaltsgemeinde besuchen lassen möchten, richten
 ein entsprechendes Gesuch an die Schulleitung der Tagesaufenthaltsgemeinde.
-2
-Die Schulleitung der Tagesaufenthaltsgemeinde informiert die Gemeinderäte
-der Wohn- und Tagesaufenthaltsgemeinde sowie die Schulleitung der Wohngemeinde über die Bewilligungserteilung. *
-3
-Wird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind
-bei der Schulleitung ihrer Wohngemeinde ab.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -270,8 +266,14 @@ GS 34.0947
 
 641.11
 
-4
+2
 
+Die Schulleitung der Tagesaufenthaltsgemeinde informiert die Gemeinderäte
+der Wohn- und Tagesaufenthaltsgemeinde sowie die Schulleitung der Wohngemeinde über die Bewilligungserteilung. *
+3
+Wird dem Gesuch entsprochen, melden die Erziehungsberechtigten ihr Kind
+bei der Schulleitung ihrer Wohngemeinde ab.
+4
 Das Schulgeld, das die Wohngemeinde an die Tagesaufenthaltsgemeinde
 entrichtet, darf 80% des im Regionalen Schulabkommen festgesetzten Beitrags
 nicht übersteigen, der pro Schuljahr für den ausserkantonalen Besuch der Primarschule erhoben wird.
@@ -307,10 +309,6 @@ gezählt.
 2
 Das Auslösen der Doppelzählung durch die einzelne Schülerin oder den einzelnen Schüler wird beim Übertritt vom Kindergarten in die Primarschule sowie
 beim Wechsel in die 4. Primarschulklasse durch die Schulleitung überprüft.
-3
-Ausnahmeregelungen werden zwischen dem Schulträger und dem Amt für
-Volksschulen vereinbart. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -319,6 +317,10 @@ GS 34.0947
 
 641.11
 
+3
+
+Ausnahmeregelungen werden zwischen dem Schulträger und dem Amt für
+Volksschulen vereinbart. *
 § 20a * Klassen mit erweitertem Musikunterricht
 1
 Klassen mit erweitertem Musikunterricht können gebildet werden, wenn die
@@ -353,32 +355,31 @@ eine Pensenreduktion vorzunehmen.
 § 24
 Kurs-, Abteilungs- und Klassengrössen
 1
-Im textilen und nichttextilen Gestalten sowie im Musikalischen Grundkurs
+Im Textilen und Technischen Gestalten sowie im Musikalischen Grundkurs
 beträgt die Mindestzahl 6 und die Höchstzahl 13 Schülerinnen und Schüler pro
-Kurs oder Abteilung.
+Kurs oder Abteilung. *
 2
 Sinkt die Klassengrösse bei einstufigen Klassen auf 13 Schülerinnen und
 Schüler oder darunter, ist eine Pensenreduktion vorzunehmen.
-3
-Sinkt die Klassengrösse bei einstufigen Einführungs- oder Kleinklassen auf 7
-Schülerinnen und Schüler, ist eine Pensenreduktion vorzunehmen. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
-8
-
 641.11
 
-4
+8
+3
 
+Sinkt die Klassengrösse bei einstufigen Einführungs- oder Kleinklassen auf 7
+Schülerinnen und Schüler, ist eine Pensenreduktion vorzunehmen. *
+4
 In Einführungs- und Kleinklassen beträgt die maximale Abteilungsgrösse im
-Textilen-, im Nichttextilen Gestalten und im Musikalischen Grundkurs 9 Schülerinnen und Schüler. *
+Textilen und im Technischen Gestalten sowie im Musikalischen Grundkurs
+9 Schülerinnen und Schüler. *
 § 25
 Mehrjahrgangsklassen
 1
-Für Schulen mit 80 oder weniger Schülerinnen und Schülern gelten folgende
+Für Schulen mit 100 oder weniger Schülerinnen und Schülern gelten folgende
 Klassenzahlen: *
 a.
 bis 20 Schülerinnen und Schüler: 1 Klasse
@@ -390,43 +391,35 @@ d.
 61 - 80 Schülerinnen und Schüler: 4 Klassen
 e.
 81 und mehr Schülerinnen und Schüler: 5 Klassen
-2
 *
-...
+f.
+101 und mehr Schülerinnen und Schüler: 6 Klassen
+2
+... *
 3
 ... *
 3 bis
-Mehrjahrgangsklassen gilt die Lektionenzahl der Klasse mit der höchsten
-Dotation. *
+…*
 4
-Für mehrstufige Primar- und Kleinklassen können folgende Zusatzlektionen
-beantragt werden: *
-a.
-2-stufige Klassen: 1 Lektion
-b.
-3-stufige Klassen: 2 Lektionen
-c.
-4-stufige Klassen: 3 Lektionen
-d.
-5-stufige Klassen: 4 Lektionen
+…*
 
-5 Umfassende Blockzeiten
-5.1 Allgemeines
-§ 26
-Unterrichtsorganisation
+5 Unterrichtsorganisation *
+5.1 Allgemeine Bestimmungen *
+§ 26 *
+
+…
+
+§ 27
+Rhythmisierung des Unterrichts *
 1
-Im Rahmen von umfassenden Blockzeiten erhalten Schülerinnen und Schüler
-pro Schulwoche Unterricht: *
-1.
-im Kindergarten an 5 Vormittagen und maximal 2 Nachmittagen
-2. * in der Primarschule an 5 Vormittagen und 1 - 4 Nachmittagen
+Die Schülerinnen und Schüler erhalten pro Schulwoche Unterricht: *
+a. * im Kindergarten an 5 Vormittagen und 1 bis 2 Nachmittagen;
+b. * in der Primarschule an 5 Vormittagen und 1 bis 3 Nachmittagen.
 2
-... *
+Im Kindergarten ist im Anschluss an die Eingangslektion eine andere Rhyth misierung als mit 45-Minuten-Lektionen üblich. *
 3
-... *
-4
-Für die Kindergärten und Primarschulen einer Einwohnergemeinde gelten am
-Vormittag dieselben Anfangs- und Schlusszeiten.
+An der Primarschule wird der Unterricht mit 45-Minuten-Lektionen sowie am
+Vormittag zusätzlich mit einer Eingangslektion rhythmisiert. *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -436,112 +429,99 @@ GS 34.0947
 
 641.11
 
-§ 27
-Rhythmisierung der Vormittagslektionen
-1
-Im Kindergarten ist für die 4 Lektionen am Vormittag eine andere Rhythmisierung als mit 50-Minuten-Lektionen üblich.
-2
-An der Primarschule werden die 4 Lektionen am Vormittag in der Regel mit
-50-Minuten-Lektionen rhythmisiert. Das Amt für Volksschulen kann auf Antrag
-der Schulleitung abweichende Regelungen genehmigen.
 § 28
 Zusatzangebote der Einwohnergemeinden
 1
-Die Einwohnergemeinden können ausserhalb der umfassenden Blockzeiten
-und des Nachmittagsunterrichts auf ihre Kosten zusätzliche Angebote einschliesslich Aufgabenhilfe an der Primarschule einrichten. Eine Ausnahme bildet der freiwillige Grundkurs 2 der Musikschulen, der in den Stundenplan eingebaut werden kann und von den Gemeinden vollumfänglich finanziert wird. *
+Die Einwohnergemeinden können ausserhalb des regulären Unterrichts auf
+ihre Kosten zusätzliche Angebote am Kindergarten und an der Primarschule
+einrichten. *
 2
 Der Besuch dieser Angebote ist für die Schülerinnen und Schüler freiwillig.
 5.2 Kindergarten
 § 29
 Unterrichtsbeginn
 1
-Der Unterrichtsbeginn für die einzelnen Kinder kann sowohl am Vormittag als
-auch am Nachmittag individuell gestaltet werden.
-§ 30 *
-Unterricht am Nachmittag
-1
-Bei umfassenden Blockzeiten betragen die Lektionenzahlen für die Schülerinnen und Schüler im 1. Kindergartenjahr mindestens 20 Lektionen, im 2. Kindergartenjahr mindestens 22 Lektionen. *
+Der Besuch der Eingangslektion ist für jedes Kind freiwillig. *
 2
-Bei umfassenden Blockzeiten mit Unterricht an 3 Nachmittagen betragen die
-Lektionenzahlen für die Schülerinnen und Schüler
-a.
-im 1. Kindergartenjahr: 22 bis 23 Lektionen;
-b.
-im 2. Kindergartenjahr: 24 bis 25 Lektionen.
-§ 31 *
-Schulen ohne umfassende Blockzeiten
+Der Unterrichtsbeginn für die einzelnen Kinder, welche die Eingangslektion
+nutzen, kann im Rahmen der Eingangslektion individuell gestaltet werden. *
+§ 30 *
+Wöchentliche Unterrichtszeit *
 1
-In Einwohnergemeinden ohne umfassende Blockzeiten betragen die Lektionenzahlen für die Schülerinnen und Schüler mindestens 17 Lektionen (im
-1. Kindergartenjahr) und mindestens 20 Lektionen (im 2. Kindergartenjahr).
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-10
-
-641.11
-
+Die wöchentliche Unterrichtszeit beträgt für Schülerinnen und Schüler *
+a. * im 1. Kindergartenjahr: 22-23 Lektionen,
+b. * im 2. Kindergartenjahr: 22,5-25 Lektionen.
+2
+Falls die Schülerinnen und Schüler die freiwillige Eingangslektion ganz oder
+teilweise besuchen, erhöht sich ihre wöchentliche Unterrichtszeit *
+a. * im 1. Kindergartenjahr: auf bis 26 Lektionen,
+b. * im 2. Kindergartenjahr: auf bis 28 Lektionen.
+§ 31 *
+Lektionendeputat *
+1
+Der Schule stehen für jede Kindergartenklasse einschliesslich Abteilungsunterricht und Eingangslektion wöchentlich 28 Lektionen zur Verfügung. *
 5.3 Primarschule
 § 32
 Wöchentliche Unterrichtszeit
 1
-Die maximale wöchentliche Unterrichtszeit ohne kirchlichen Religionsunterricht beträgt für Schülerinnen und Schüler von Primar- und Kleinklassen: *
-a.
-1. und 2. Klasse: 25 Lektionen
-b.
-3. und 4. Klasse: 27 Lektionen
-c.
-5. Klasse: 28 Lektionen
+Die wöchentliche Unterrichtszeit ohne kirchlichen Religionsunterricht beträgt
+für Schülerinnen und Schüler von Primar- und Kleinklassen: *
+a. * in der 1. und 2. Klasse: 26 Lektionen
+b. * in der 3. und 4. Klasse: 29 Lektionen
+c. * in der 5. und 6. Klasse: 30 Lektionen
 2
-Die maximale wöchentliche Lektionenzahl, einschliesslich Abteilungsunterricht, beträgt für einstufige Primar- und Kleinklassen: 1. bis 5. Klasse: 33 Lektionen
+Wird der kirchliche Religionsunterricht innerhalb des regulären Stundenplans
+angeboten, erhöht sich die wöchentliche Unterrichtszeit um 1 Lektion. *
 3
-Falls der kirchliche Religionsunterricht ausserhalb der umfassenden Blockzeiten erteilt wird, kann die maximale Anzahl der Unterrichtslektionen pro Schulwoche um 1 Lektion erhöht werden.
-§ 33 *
-Unterricht am Nachmittag
-1
-Der Unterricht am Nachmittag verteilt sich auf:
-a.
-in der 1. und 2. Klasse: 2 Nachmittage;
-b.
-in der 3. und 4. Klasse: 3 Nachmittage;
-c.
-in der 5. Klasse: 4 Nachmittage.
-§ 34
+…*
 
-Wöchentliche Unterrichtszeit in Schulen ohne umfassende
-Blockzeiten
-1
-In Primarschulen (inkl. Kleinklassen) von Einwohnergemeinden ohne umfassende Blockzeiten verteilt sich die wöchentliche Unterrichtszeit auf 5 Vormittage und 4 Nachmittage. *
-2
-Die wöchentliche Unterrichtszeit, für die Schülerinnen und Schüler von Primarklassen und Kleinklassen beträgt ohne Religionsunterricht und Musikalischen Grundkurs mindestens:
-a.
-1. Klasse: 20 Lektionen
-b.
-2. Klasse: 21 Lektionen
-c. * 3. Klasse: 27 Lektionen
-d. * 4. Klasse: 27 Lektionen
-e. * 5. Klasse: 28 Lektionen
-3
-Die wöchentliche Lektionenzahl, einschliesslich Abteilungsunterricht und textiles Gestalten, beträgt für Primar- und Kleinklassen:
-a.
-1. Klasse: 27 Lektionen
-b.
-2. Klasse: 29 Lektionen
-c. * 3. bis 5. Klasse: 33 Lektionen
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
 
-11
-
 641.11
 
-4
+10
 
-Der Musikalische Grundkurs kann entweder nur in der 1. Klasse bzw. nur in
-der 2. Klasse oder verteilt auf beide Klassen erteilt werden. Die Schülerinnen
-und Schüler haben Anrecht auf 2 Jahreslektionen im Abteilungsunterricht.
+§ 32a * Lektionendeputat
+1
+Der Schule steht für Primar- und Kleinklassen einschliesslich Abteilungsunterricht folgende wöchentliche Lektionenzahl zur Verfügung:
+a.
+1. und 2. Klasse: 33 Lektionen,
+b.
+3. und 4. Klasse: 36 Lektionen,
+c.
+5. Klasse: 35 Lektionen,
+d.
+6. Klasse: 34 Lektionen.
+2
+Für mehrstufige Primar- und Kleinklassen gilt die Lektionenzahl der beteiligten Klassenstufe mit dem höchsten Lektionendeputat.
+3
+Die Schulleitung kann für mehrstufige Primar- und Kleinklassen beim Schulrat
+folgende Zusatzlektionen beantragen:
+a.
+2-stufige Klassen: 1 Lektion,
+b.
+3-stufige Klassen: 2 Lektionen,
+c.
+4-stufige Klassen: 3 Lektionen,
+d.
+5-stufige Klassen: 4 Lektionen,
+e.
+6-stufige Klassen: 5 Lektionen.
+4
+Falls der kirchliche Religionsunterricht ausserhalb des regulären Stundenplans erteilt wird, kann die Schulleitung beim Schulrat für mehrstufige Primarund Kleinklassen folgende Zusatzlektionen beantragen:
+a.
+mehrstufige Klassen mit 1 Fremdsprache: 1 Lektion,
+b.
+mehrstufige Klassen mit 2 Fremdsprachen: 2 Lektionen.
+§ 33 *
+
+…
+
+§ 34 *
+
+…
 
 6 Spezielle Förderung
 6.1 Abklärung
@@ -557,6 +537,14 @@ c.
 die Logopädischen Dienste;
 d.
 die Vorschulheilpädagogischen Dienste.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+11
+
+641.11
+
 § 36
 Unentgeltlichkeit
 1
@@ -585,15 +573,6 @@ Der Kleinklassenunterricht im Kindergarten besteht in der Regel aus einer
 heilpädagogischen Förderung an 1 oder mehreren Halbtagen pro Schulwoche.
 2
 Die Kleinklassen an der Primarschule werden in der Regel als altersgemischte Lerngruppen für die 2. und 3. sowie für die 4. und 5. Klasse geführt.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-12
-
 § 39
 Integrative Schulungsform in der Primarschule *
 1
@@ -612,7 +591,16 @@ Förderunterricht im schriftsprachlichen und mathematischen
 Bereich
 1
 Der Förderunterricht für Schülerinnen und Schüler mit besonderen Bedürfnissen im schriftsprachlichen und/oder mathematischen Bereich (ehemals Legasthenie und Dyskalkulie) findet in der Regel in einer Gruppe von 2 bis 4 Kindern statt.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+12
 2
+
 Die Aufnahme des Förderunterrichts setzt eine fachliche Abklärung voraus.
 Für die Abklärung und die Aufnahme des Förderunterrichts ist das Einverständnis der Erziehungsberechtigten nötig.
 3
@@ -639,16 +627,7 @@ Die Kosten der Abklärung trägt der Kanton.
 Bei durch das Amt für Volksschulen bestätigter Leistungsfähigkeit richten die
 Erziehungsberechtigten ein Gesuch für eine besondere Form des Schulbesuchs an die zuständige Schulleitung, die für eine allfällige Kostengutsprache
 des Gemeinderates besorgt ist.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-13
 4
-
 Das Amt für Volksschulen kann zusätzlich Lektionen für die gruppenweise
 Förderung von Kindern mit besonders kognitiven Leistungsfähigkeiten bewilligen, sofern die Kostengutsprache des Gemeinderates vorliegt.
 5
@@ -663,7 +642,19 @@ Neu zugezogene fremdsprachige Schülerinnen und Schüler werden in der
 Regel in die ihrem Jahrgang entsprechende Klasse aufgenommen.
 2
 Schülerinnen und Schüler mit ungenügenden oder fehlenden Deutschkenntnissen haben, unabhängig vom Zeitpunkt ihres Zuzugs ins deutsche Sprachgebiet, Anspruch auf den Besuch eines Förderangebotes für Fremdsprachige.
+
+1) SGS 640.51, GS 35.233
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+13
+
+641.11
+
 3
+
 Die Schulleitung entscheidet über die Aufnahme in einen Kurs in Deutsch als
 Zweitsprache, in einen Intensivkurs in Deutsch oder in eine Integrationsklasse.
 § 44
@@ -693,18 +684,7 @@ c.
 in der 3. bis 5. Klasse der Primarschule: 4 bis 8 Lektionen.
 3
 Er dauert längstens 1 Jahr.
-1) SGS 640.51, GS 35.233
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-14
-
-641.11
-
 4
-
 Im Anschluss an den Intensivkurs können die Schülerinnen und Schüler
 während 3 Schuljahren Kurse in Deutsch als Zweitsprache besuchen.
 § 46
@@ -723,6 +703,15 @@ und Schüler für maximal 3 weitere Schuljahre Kurse in Deutsch als Zweitsprache
 5
 Schulstufenübergreifende Modelle zusammen mit der Sekundarschule sind
 möglich.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+14
+
+641.11
+
 § 47
 Kurse zur Vermittlung heimatlicher Sprache und Kultur
 1
@@ -750,6 +739,29 @@ und legen fest, wie sie diese innert einer bestimmten Zeit umsetzen wollen.
 Das Schulprogramm enthält insbesondere:
 a.
 das pädagogische Konzept der Schule;
+b.
+die Organisation der Schule;
+c.
+die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
+Erziehungsberechtigten, den Behörden und anderen Schulen;
+d.
+die Form der Mitsprache der Schülerinnen und Schüler;
+e.
+die Massnahmen bezüglich Prävention und Gesundheitsförderung;
+f.
+die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
+g.
+die Bereiche und die Durchführung der internen Evaluation;
+h.
+die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
+i.
+das Vorgehen in Konfliktfällen;
+j.
+den Einsatz der finanziellen Mittel;
+k.
+die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
+und der Gleichstellung der Geschlechter.
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 34.0947
@@ -757,31 +769,6 @@ GS 34.0947
 15
 
 641.11
-
-b.
-c.
-
-die Organisation der Schule;
-die Regelung der Zusammenarbeit innerhalb der Schule sowie mit den
-Erziehungsberechtigten, den Behörden und anderen Schulen;
-die Form der Mitsprache der Schülerinnen und Schüler;
-die Massnahmen bezüglich Prävention und Gesundheitsförderung;
-die Integration der ausländischen sowie der fremdsprachigen Schülerinnen und Schüler;
-die Bereiche und die Durchführung der internen Evaluation;
-die Fort- und Weiterbildung der Lehrerinnen und Lehrer;
-das Vorgehen in Konfliktfällen;
-den Einsatz der finanziellen Mittel;
-die Massnahmen zur Förderung einer geschlechtergerechten Pädagogik
-und der Gleichstellung der Geschlechter.
-
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
 
 7.2 Interne Evaluation
 § 49
@@ -813,15 +800,6 @@ durch die Schulleitung in Zusammenarbeit mit dem Lehrerinnen- und Lehrerkonvent 
 4
 Die Schulleitung wertet die Resultate der internen Evaluation zuhanden des
 Schulrates aus und setzt vom Schulrat beschlossene Massnahmen um.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-16
-
-641.11
-
 7.3 Externe Evaluation
 § 52
 Zielsetzung
@@ -839,6 +817,15 @@ Schule;
 d.
 die Beschaffung von Steuerungswissen für die Weiterentwicklung des
 kantonalen Bildungssystems.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+16
+
+641.11
+
 § 53
 Inhalt
 1
@@ -867,17 +854,7 @@ Die externe Evaluation wird von interdisziplinär zusammengesetzten Evaluationst
 3
 Das Evaluationsteam legt in Absprache mit der Schulleitung den Ablauf der
 externen Evaluation fest.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-17
-
-641.11
-
 4
-
 Nach der Durchführung verfasst das Evaluationsteam zuhanden des Schulrats, der Schulleitung und des Amtes für Volksschulen einen Bericht, der seine
 Beobachtungen, eine Beurteilung und Empfehlungen zur Qualitätsentwicklung
 enthält. Das Amt für Volksschulen und das Evaluationsteam haben kein Weisungsrecht gegenüber der Schule.
@@ -893,7 +870,16 @@ Gründe vorliegen.
 Für die Bewilligung von Beurlaubungen sind zuständig:
 a.
 die Klassenlehrerin oder der Klassenlehrer bis zu 1 Tag;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+17
+
+641.11
+
 b.
+
 die Schulleitung ab 1 Tag bis zu 2 Wochen sowie bei der Verlängerung
 von Wochenenden oder Ferien;
 c.
@@ -917,14 +903,6 @@ Elternabende
 1
 Die Erziehungsberechtigten eines Drittels der Schülerinnen und Schüler einer
 Klasse können von der Klassenlehrerin oder dem Klassenlehrer die Durchführung eines Elternabends verlangen.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-18
-
-641.11
-
 § 59
 Informationspflicht
 1
@@ -937,6 +915,15 @@ Zusammensetzung des Lehrerinnen- und Lehrerkonvents
 Der Lehrerinnen- und Lehrerkonvent setzt sich aus allen an der Schule angestellten Lehrerinnen und Lehrern zusammen.
 2
 Religionslehrerinnen und -lehrer sowie Lehrbeauftragte, welche Kurse in heimatlicher Sprache und Kultur erteilen, nehmen an den Sitzungen des Lehrerinnen- und Lehrerkonvents mit beratender Stimme teil.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+18
+
+641.11
+
 § 61
 Aufgaben des Lehrerinnen- und Lehrerkonvents
 1
@@ -967,14 +954,6 @@ den allfälligen Beizug weiterer Personen, insbesondere des nichtunterrichtenden
 e.
 die Wahl der Lehrerinnen- und Lehrervertretung im Schulrat.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-19
-
-641.11
-
 9 Leitung und Aufsicht
 9.1 Schulleitung
 § 63
@@ -997,7 +976,16 @@ zusammen.
 Die Schulleitungen sind gegenüber den Lehrerinnen und Lehrern und dem
 nichtunterrichtenden Schulpersonal in personellen, organisatorischen und
 administrativen Fragen weisungsbefugt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+19
+
+641.11
+
 3
+
 Sie sind gegenüber ihren übergeordneten Behörden und Stellen in Angelegenheiten ihrer Schulen auskunftspflichtig.
 § 64
 Organisation, Zusammensetzung, Konstituierung
@@ -1026,18 +1014,9 @@ sie besucht die Lehrerinnen und Lehrer im Unterricht;
 d.
 sie führt die Mitarbeiterinnen- und Mitarbeitergespräche durch und führt
 die Personalakten;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-20
-
-641.11
-
 e.
-f.
-
 sie sorgt in Konfliktfällen für einen korrekten Verfahrensablauf;
+f.
 sie arbeitet zusammen mit dem Lehrerinnen- und Lehrerkonvent das
 Schulprogramm und schulinterne Erlasse aus und hat dabei die Federführung;
 g.
@@ -1058,7 +1037,16 @@ sie sorgt zusammen mit den zuständigen Fachstellen für die Integration
 von Schülerinnen und Schülern mit Beeinträchtigungen und Behinderungen;
 m. sie kann Schülerinnen und Schüler bei ausserordentlichen Ereignissen
 und Anlässen beurlauben;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+20
+
+641.11
+
 n.
+
 sie sorgt in Absprache mit dem Lehrerinnen- und Lehrerkonvent für eine
 einheitliche Beurlaubungspraxis für Schülerinnen und Schüler innerhalb
 der Schule und spricht diese mit anderen Schulen im Einzugsgebiet ab;
@@ -1086,16 +1074,7 @@ Sie dient der Zusammenarbeit und der Orientierung der Schulleitungen zu geplante
 a.
 sie nimmt zuhanden der Bildungs-, Kultur- und Sportdirektion zu allen die
 Primarstufe betreffenden Erlassen Stellung;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-21
-
-641.11
-
 b.
-
 sie wählt einen Konferenzvorstand, der aus maximal 7 Mitgliedern besteht. Dabei beachtet sie eine regional angemessene Vertretung in Anlehnung an die Sekundarschulkreise;
 c.
 sie erlässt eine Geschäftsordnung, welche durch den Präsidialausschuss
@@ -1113,6 +1092,15 @@ b.
 er bestimmt ein Präsidium aus maximal 3 seiner Vorstandsmitglieder;
 c.
 er teilt seinen Mitgliedern die ihm zu Verfügung stehende Schulleitungszeit als Entlastungslektionen zu Lasten des Kantons zu.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+21
+
+641.11
+
 9.2 Schulrat
 § 67
 Aufgaben
@@ -1144,16 +1132,7 @@ Aufgaben
 1
 Das Amt für Volksschulen ist zuständig für alle Belange der Primarstufe, die
 durch Gesetz und die Verordnung nicht anderen Organen übertragen sind. *
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-22
-
-641.11
-
 2
-
 Es hat insbesondere folgende Aufgaben: *
 a.
 die Beratung der Schulräte und Schulleitungen;
@@ -1172,7 +1151,16 @@ g.
 die Antragsstellung zu Lehrmitteln und Lehrplänen zu Handen des Bildungsrates;
 h.
 die Koordination der Inhalte der Schulfächer, der fachübergreifenden Themen und der überfachlichen Kompetenzen;
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+22
+
+641.11
+
 i.
+
 die Koordination der kantonalen Leistungstests (Checks) und die Durchführung der Übertrittsprüfung;
 j.
 die Sicherstellung von Betreuungsangeboten für befristete Schulausschlüsse von Schülerinnen und Schülern, insbesondere TimeOut;
@@ -1192,14 +1180,6 @@ die Festlegung der Leitungszeit der Schulleitungen und deren Überprüfung alle 
 3
 Über Ausnahmen in Bezug auf Regelungen in dieser Verordnung entscheidet
 das Amt für Volksschulen nach Rücksprache mit dem Schulträger. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-23
-
-641.11
 
 10 Disziplinarwesen
 § 71 *
@@ -1225,7 +1205,17 @@ seelische oder geistige Gesundheit der Schülerinnen und Schüler gefährden, de
 i.
 Antrag an die Schulleitung auf Versetzung einer Schülerin oder eines
 Schülers.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+23
+
+641.11
+
 2
+
 Eingezogene Gegenstände sind nach dem Ende des Vormittagsunterrichts,
 spätestens nach dem Ende des Nachmittagsunterrichtes der Schülerin oder
 dem Schüler zurückzugeben. Die weitere Behandlung gefährlicher Gegenstände besprechen die Lehrerinnen und Lehrer mit der Schulleitung.
@@ -1244,15 +1234,6 @@ Versetzung in eine andere Klasse;
 d. * Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
 Wochen für Schülerinnen und Schüler der Primarschule mit gleichzeitiger
 Information der Kindes- und Erwachsenenschutzbehörde.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-24
-
-641.11
-
 § 72a * Massnahmen des Schulrates
 1
 Der Schulrat kann auf Antrag der Schulleitung für Schülerinnen und Schüler
@@ -1277,6 +1258,14 @@ Die Disziplinarmassnahmen gegenüber Schülerinnen und Schülern sollen erzieher
 2
 Art und Dauer der Massnahme werden nach dem Verschulden der Schülerin
 oder des Schülers, nach den Umständen des Falles und nach der Beeinträchtigung des Schulbetriebs festgesetzt.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+24
+
 § 72c * Rechtliches Gehör
 1
 Jede Schülerin und jeder Schüler, gegen die oder den eine Massnahme
@@ -1286,15 +1275,7 @@ mündlich.
 Vor der Verfügung von Disziplinarmassnahmen durch die Schulleitung und
 den Schulrat gemäss § 72 und § 72a sind auch die Erziehungsberechtigten anzuhören.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 34.0947
-
-641.11
-
-25
 11 Schlussbestimmungen
-
 § 73
 Aufhebung bisherigen Rechts
 1
@@ -1323,22 +1304,6 @@ die
 wöchentliche Unterrichtszeit
 a.
 im Schuljahr 2012/13 in der 4. und 5. Klasse: 26 bis 27 Lektionen;
-b.
-im Schuljahr 2013/14 in der 5. Klasse: 26 bis 27 Lektionen.
-2
-An Primarschulen (inkl. Kleinklassen) ohne umfassende Blockzeiten beträgt
-die
-wöchentliche Unterrichtszeit ohne Religionsunterricht
-a.
-im Schuljahr 2012/13 in der 4. Klasse mindestens 25 Lektionen und in der
-5. Klasse mindestens 26 Lektionen;
-b.
-im Schuljahr 2013/14 in der 5. Klasse mindestens 26 Lektionen.
-3
-An Schulen mit oder ohne umfassende Blockzeiten beträgt die wöchentliche
-Lektionenzahl, einschliesslich Abteilungsunterricht,
-a.
-im Schuljahr 2012/13 für die 4. und 5. Klasse: 31 Lektionen;
 1)
 2)
 3)
@@ -1361,13 +1326,28 @@ GS 35.857
 
 GS 34.0947
 
+25
+
 641.11
 
-26
 b.
-
+im Schuljahr 2013/14 in der 5. Klasse: 26 bis 27 Lektionen.
+2
+An Primarschulen (inkl. Kleinklassen) ohne umfassende Blockzeiten beträgt
+die
+wöchentliche Unterrichtszeit ohne Religionsunterricht
+a.
+im Schuljahr 2012/13 in der 4. Klasse mindestens 25 Lektionen und in der
+5. Klasse mindestens 26 Lektionen;
+b.
+im Schuljahr 2013/14 in der 5. Klasse mindestens 26 Lektionen.
+3
+An Schulen mit oder ohne umfassende Blockzeiten beträgt die wöchentliche
+Lektionenzahl, einschliesslich Abteilungsunterricht,
+a.
+im Schuljahr 2012/13 für die 4. und 5. Klasse: 31 Lektionen;
+b.
 im Schuljahr 2013/14 für die 5. Klasse: 31 Lektionen.
-
 § 74
 Inkrafttreten
 1
@@ -1379,7 +1359,7 @@ GS 34.0947
 
 641.11
 
-27
+26
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -1778,7 +1758,7 @@ GS 34.0947
 
 641.11
 
-28
+27
 Beschluss
 
 Inkraft seit
@@ -2029,6 +2009,463 @@ aufgehoben
 
 wg. GS 38.147
 
+18.06.2013
+
+01.08.2015
+
+§ 5 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 5 Abs. 2
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 5 Abs. 3
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 5 Abs. 4
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 5 Abs. 5
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 5 Abs. 6
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 5 Abs. 7
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 5 Abs. 8
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 24 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 24 Abs. 4
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 25 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 25 Abs. 1, lit. f.
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 25 Abs. 3 bis
+
+aufgehoben
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 25 Abs. 4
+
+aufgehoben
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+Titel 5
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+Titel 5.1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 26
+
+aufgehoben
+
+GS 38.0192
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+28
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+18.06.2013
+
+01.08.2015
+
+§ 27
+
+Titel geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 27 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 27 Abs. 1, lit. a.
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 27 Abs. 1, lit. b.
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 27 Abs. 2
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 27 Abs. 3
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 28 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 29 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 29 Abs. 2
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 30
+
+Titel geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 30 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 30 Abs. 1, lit. a.
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 30 Abs. 1, lit. b.
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 30 Abs. 2
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 30 Abs. 2, lit. a.
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 30 Abs. 2, lit. b.
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 31
+
+Titel geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 31 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 32 Abs. 1
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 32 Abs. 1, lit. a.
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 32 Abs. 1, lit. b.
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 32 Abs. 1, lit. c.
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 32 Abs. 2
+
+geändert
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 32 Abs. 3
+
+aufgehoben
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 32a
+
+eingefügt
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 33
+
+aufgehoben
+
+GS 38.0192
+
+18.06.2013
+
+01.08.2015
+
+§ 34
+
+aufgehoben
+
+GS 38.0192
+
 08.07.2014
 
 01.08.2014
@@ -2107,6 +2544,86 @@ GS 37.860
 totalrevidiert
 
 GS 35.857
+
+§ 5 Abs. 1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 5 Abs. 2
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 5 Abs. 3
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 5 Abs. 4
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 5 Abs. 5
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 5 Abs. 6
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 5 Abs. 7
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 5 Abs. 8
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
 
 §8
 
@@ -2308,6 +2825,16 @@ aufgehoben
 
 GS 35.857
 
+§ 24 Abs. 1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
 § 24 Abs. 3
 
 10.01.2006
@@ -2328,6 +2855,16 @@ eingefügt
 
 GS 35.857
 
+§ 24 Abs. 4
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
 § 25 Abs. 1
 
 10.01.2006
@@ -2337,6 +2874,43 @@ GS 35.857
 geändert
 
 GS 35.857
+
+§ 25 Abs. 1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 25 Abs. 1, lit. f.
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+30
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 25 Abs. 2
 
@@ -2368,6 +2942,16 @@ eingefügt
 
 GS 37.661
 
+§ 25 Abs. 3 bis
+
+18.06.2013
+
+01.08.2015
+
+aufgehoben
+
+GS 38.0192
+
 § 25 Abs. 4
 
 25.10.2011
@@ -2377,6 +2961,46 @@ GS 37.661
 geändert
 
 GS 37.661
+
+§ 25 Abs. 4
+
+18.06.2013
+
+01.08.2015
+
+aufgehoben
+
+GS 38.0192
+
+Titel 5
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+Titel 5.1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 26
+
+18.06.2013
+
+01.08.2015
+
+aufgehoben
+
+GS 38.0192
 
 § 26 Abs. 1
 
@@ -2418,6 +3042,66 @@ aufgehoben
 
 GS 35.857
 
+§ 27
+
+18.06.2013
+
+01.08.2015
+
+Titel geändert
+
+GS 38.0192
+
+§ 27 Abs. 1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 27 Abs. 1, lit. a.
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
+
+§ 27 Abs. 1, lit. b.
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
+
+§ 27 Abs. 2
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 27 Abs. 3
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
+
 § 28 Abs. 1
 
 10.01.2006
@@ -2427,6 +3111,36 @@ GS 35.857
 geändert
 
 GS 35.857
+
+§ 28 Abs. 1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 29 Abs. 1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 29 Abs. 2
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
 
 § 30
 
@@ -2438,6 +3152,16 @@ totalrevidiert
 
 GS 35.857
 
+§ 30
+
+18.06.2013
+
+01.08.2015
+
+Titel geändert
+
+GS 38.0192
+
 § 30 Abs. 1
 
 16.08.2011
@@ -2447,6 +3171,66 @@ GS 35.857
 geändert
 
 GS 37.630
+
+§ 30 Abs. 1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 30 Abs. 1, lit. a.
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
+
+§ 30 Abs. 1, lit. b.
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
+
+§ 30 Abs. 2
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 30 Abs. 2, lit. a.
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 30 Abs. 2, lit. b.
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
 
 § 31
 
@@ -2458,22 +3242,25 @@ totalrevidiert
 
 GS 37.630
 
-* Änderungstabellen am Schluss des Erlasses
+§ 31
 
-GS 34.0947
+18.06.2013
 
-641.11
+01.08.2015
 
-30
-Element
+Titel geändert
 
-Beschluss
+GS 38.0192
 
-Inkraft seit
+§ 31 Abs. 1
 
-Wirkung
+18.06.2013
 
-Publiziert mit
+01.08.2015
+
+geändert
+
+GS 38.0192
 
 § 32 Abs. 1
 
@@ -2485,6 +3272,93 @@ geändert
 
 GS 37.661
 
+§ 32 Abs. 1
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 32 Abs. 1, lit. a.
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 32 Abs. 1, lit. b.
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 32 Abs. 1, lit. c.
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+§ 32 Abs. 2
+
+18.06.2013
+
+01.08.2015
+
+geändert
+
+GS 38.0192
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 34.0947
+
+641.11
+
+31
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 32 Abs. 3
+
+18.06.2013
+
+01.08.2015
+
+aufgehoben
+
+GS 38.0192
+
+§ 32a
+
+18.06.2013
+
+01.08.2015
+
+eingefügt
+
+GS 38.0192
+
 § 33
 
 25.10.2011
@@ -2494,6 +3368,26 @@ GS 37.661
 totalrevidiert
 
 GS 37.661
+
+§ 33
+
+18.06.2013
+
+01.08.2015
+
+aufgehoben
+
+GS 38.0192
+
+§ 34
+
+18.06.2013
+
+01.08.2015
+
+aufgehoben
+
+GS 38.0192
 
 § 34 Abs. 1
 
