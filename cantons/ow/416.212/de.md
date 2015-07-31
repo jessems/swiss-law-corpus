@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "416.212"
 title: "Ausführungsbestimmungen über die Berufsmaturitätsschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/416.212/versions/155/show_as_json"
+version: "2015-08-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/416.212/versions/958/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13321"
 format: "lexwork"
 ---
@@ -13,25 +13,25 @@ format: "lexwork"
 
 Ausführungsbestimmungen<br>über die Berufsmaturitätsschule
 
-vom 22.08.2006 (Stand 01.01.2009)
+vom 22.08.2006 (Stand 01.08.2015)
 
 Der Regierungsrat des Kantons Obwalden,
 
-in Ausführung von Artikel 25 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^1] und der Verordnung über die Berufsmaturität vom 30. November 1998[^2],
+in Ausführung von Artikel 25 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 2002[^1] und der Verordnung über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV) vom 24. Juni 2009[^2],
 
-gestützt auf Artikel 104 des Bildungsgesetzes vom 16. März 2006[^3],
+gestützt auf Artikel 104 des Bildungsgesetzes vom 16. März 2006[^3], \*
 
 beschliesst:
 
 # 1. Allgemeine Bestimmungen
 
-###### Art. 1 Geltungsbereich
+###### Art. 1 Geltungsbereich (Art. 1 BMV) \*
 
-<sup>1</sup> Diese Ausführungsbestimmungen regeln das Angebot, die Organisation, die Aufnahme, den Unterricht, die Leistungsbeurteilung und die Promotion sowie die Berufsmaturitätsprüfung an der Berufsmaturitätsschule.
+<sup>1</sup> Diese Ausführungsbestimmungen regeln die Berufsmaturitätsschule, soweit sie nicht bereits durch die Bestimmungen der Verordnung über die eidgenössische Berufsmaturität[^4], und die Vorgaben des Rahmenlehrplanes und des Schullehrplanes geregelt werden. \*
 
-<sup>2</sup> Inhalt, Dauer und Organisation des Unterrichts, die Zulassung, die Leistungsbeurteilung, die Promotion und der Ausschluss sowie die Berufsmaturitätsprüfung richten sich nach den Bestimmungen der Verordnung über die Berufsmaturität[^4] und den Vorgaben der Zentralschweizer Berufsmaturitätskommission (ZBMK), soweit diese im Folgenden nicht ergänzt werden.
+<sup>2</sup> … \*
 
-###### Art. 2 Angebot
+###### Art. 2 Angebot (Art. 13 BMV) \*
 
 <sup>1</sup> Die Ausbildung an der Berufsmaturitätsschule bereitet auf den Erwerb der Berufsmaturität vor.
 
@@ -39,10 +39,10 @@ beschliesst:
 
 <sup>3</sup> Die Berufsmaturitätsschule bietet folgende fachliche Richtungen an:
 
-- a. technische Richtung;
-- b. kaufmännische Richtung;
-- c. gesundheitliche und soziale Richtung;
-- d. \* gewerbliche Richtung.
+- a. \* Technik, Architektur, Life Sciences;
+- b. \* Wirtschaft und Dienstleistungen Typ: Wirtschaft;
+- c. \* Wirtschaft und Dienstleistungen Typ: Dienstleistungen;
+- d. \* Gesundheit und Soziales.
 
 <sup>4</sup> Der Regierungsrat legt auf Antrag des Bildungs- und Kulturdepartements auf Grund der Nachfrage die Anzahl der Klassen und die Durchführung der Angebote nach Absatz 3 fest.
 
@@ -64,33 +64,34 @@ beschliesst:
 
 <sup>1</sup> Das Bildungs- und Kulturdepartement:
 
-- a. stellt die Verbindung zu den eidgenössischen und regionalen Berufsmaturitätsgremien sicher;
-- b. stellt Antrag an das Bundesamt für Berufsbildung und Technologie betreffend die eidgenössische Anerkennung für die Berufsmaturitätslehrgänge;
+- a.–b. \* …
 - c. genehmigt die Organisation der Berufsmaturitätsschule;
 - d. stellt die Berufsmaturitätszeugnisse aus;
-- e. entscheidet im Einzelfall über die Anerkennung besonderer Ausbildungsgänge auf Antrag der Schulkonferenz.
+- e. \* …
 
-###### Art. 6 Amt für Berufsbildung
+###### Art. 6 Amt für Berufsbildung (Art. 8 Abs. 2, Art. 15 Abs. 2, Art. 26. Abs. 7 BMV) \*
 
 <sup>1</sup> Das Amt für Berufsbildung:
 
-- a. legt auf Antrag der Schulkonferenz die Berufsmaturitätsprüfungsfächer und die Prüfungsart fest;
+- a. \* …
 - b. überwacht die ordnungsgemässe Durchführung des Aufnahmeverfahrens und der Berufsmaturitätsprüfungen;
-- c. ernennt auf Antrag der Schulkonferenz die Expertinnen und Experten;
-- d. entscheidet über die Anerkennung besonderer Ausbildungsgänge im Einzelfall auf Antrag der Schulkonferenz;
-- e. entscheidet in allen Fragen, die nicht einer andern Instanz zugewiesen sind.
+- c. \* ernennt auf Antrag des Rektors oder der Rektorin externe Fachleute als Expertinnen und Experten;
+- d. \* bestimmt die Sprachen im Grundlagenbereich auf Antrag des Rektors oder der Rektorin;
+- e. \* entscheidet über Dispensationsgesuche für Abschlussprüfungen wenn die erforderlichen Kenntnisse und Fähigkeiten vorhanden sind;
+- f. \* entscheidet über den Zeitpunkt der Wiederholung nicht bestandener Berufsmaturitätsprüfungen;
+- g. \* entscheidet in allen Fragen, die nicht einer andern Instanz zugewiesen sind.
 
-###### Art. 7 Schulkonferenz
+###### Art. 7 Schulkonferenz (Art. 16, Art. 17 BMV) \*
 
-<sup>1</sup> Die Schulkonferenz besteht aus dem Rektor oder der Rektorin und dem Prorektor oder der Prorektorin sowie allen Fachlehrpersonen.
+<sup>1</sup> Die Schulkonferenz besteht aus dem Rektor oder der Rektorin, dem Bereichsleiter oder der Bereichsleiterin und allen Fachlehrpersonen. \*
 
 <sup>2</sup> Die Schulkonferenz:
 
-- a. stellt dem Amt für Berufsbildung Antrag über die Berufsmaturitätsprüfungsfächer, die Prüfungsart sowie die Wahl der Expertinnen und Experten;
+- a. \* …
 - b. entscheidet über die Promotion am Semesterende;
 - c. legt anlässlich der Prüfungskonferenz die Berufsmaturitätsnoten fest.
 
-###### Art. 8 Fachlehrpersonen
+###### Art. 8 Fachlehrpersonen (Art. 31 BMV) \*
 
 <sup>1</sup> Die Fachlehrpersonen verfügen über die in der eidgenössischen Berufsmaturitätsverordnung[^5] festgelegten beruflichen Qualifikationen. Sie sind anstellungsmässig den Lehrpersonen an der Kantonsschule gleichgestellt.
 
@@ -100,9 +101,9 @@ beschliesst:
 
 <sup>4</sup> Bei Uneinigkeit entscheidet die prüfende Fachlehrperson.
 
-###### Art. 9 Expertinnen und Experten
+###### Art. 9 Expertinnen und Experten (Art. 21 BMV) \*
 
-<sup>1</sup> Die Expertinnen und Experten sind von der Zentralschweizer Berufsmaturitätskommission anerkannte und vom Amt für Berufsbildung ernannte externe Fachleute.
+<sup>1</sup> Die Expertinnen und Experten sind vom Amt für Berufsbildung ernannte externe Fachleute. \*
 
 <sup>2</sup> Sie begutachten die schriftliche und überwachen den ordnungsgemässen Verlauf der mündlichen Berufsmaturitätsprüfung. Sie verfassen ein Prüfungsprotokoll.
 
@@ -114,7 +115,7 @@ beschliesst:
 
 # 3. Aufnahme
 
-###### Art. 10 Aufnahmebedingungen
+###### Art. 10 Aufnahmebedingungen (Art. 14 BMV) \*
 
 <sup>1</sup> In die Berufsmaturitätsschule wird aufgenommen, wer:
 
@@ -122,7 +123,7 @@ beschliesst:
 - b. die Aufnahmeprüfung bestanden hat oder
 - c. von der Aufnahmeprüfung dispensiert worden ist.
 
-###### Art. 11 Aufnahmeverfahren
+###### Art. 11 Aufnahmeverfahren (Art. 14 BMV) \*
 
 <sup>1</sup> Mit der Anmeldung beim Berufs- und Weiterbildungszentrum sind einzureichen:
 
@@ -130,16 +131,17 @@ beschliesst:
 - b. allenfalls das begründete Gesuch um vollständige oder teilweise Befreiung von der Aufnahmeprüfung mit den nötigen Unterlagen;
 - c. gegebenenfalls der Nachweis der Kostengutsprache durch den Wohnkanton.
 
-<sup>2</sup> In der Regel findet ein Aufnahmegespräch mit der angemeldeten Person statt.
-
-<sup>3</sup> Das Rektorat entscheidet über die Aufnahme in die Ausbildung zur Berufsmaturität nach bestandener Aufnahmeprüfung oder erfolgter Dispensation, über Gesuche um prüfungsfreie Aufnahme und um Teildispensation von der Aufnahmeprüfung.
+<sup>2–3</sup> … \*
 
 ###### Art. 12 Verzicht auf Aufnahmeprüfung
 
-<sup>1</sup> Die Aufnahmeprüfung entfällt, wenn:
+<sup>1</sup> Über eine prüfungsfreie Aufnahme entscheidet das Amt für Berufsbildung. \*
+
+<sup>2</sup> Die Aufnahmeprüfung entfällt, wenn: \*
 
 - a. der Abschluss der Berufslehre nicht länger als zwei Kalenderjahre, bezogen auf den Unterrichtsbeginn der Berufsmaturitätsschule, zurückliegt und bei der Abschlussprüfung ein Notendurchschnitt von 5,0 oder mehr erzielt worden ist;
-- b. der Gesuchsteller oder die Gesuchstellerin vor nicht mehr als einem Kalenderjahr, bezogen auf den Unterrichtsbeginn der Berufsmaturitätsschule, bereits eine Berufsmaturitäts-Aufnahmeprüfung bestanden hat.
+- b. der Gesuchsteller oder die Gesuchstellerin vor nicht mehr als einem Kalenderjahr, bezogen auf den Unterrichtsbeginn der Berufsmaturitätsschule, bereits eine Berufsmaturitäts-Aufnahmeprüfung bestanden hat;
+- c. der Gesuchsteller oder eine Gesuchstellerin, die nach Abschluss der kaufmännischen Lehre direkt in den Vollzeit-Lehrgang einsteigt, im Zeugnis des fünften Semesters der Berufsfachschule in den prüfungsrelevanten Fächern (Wirtschaft und Gesellschaft, Deutsch, Französisch, Englisch) einen Notendurchschnitt von mindestens 4.7 und nicht mehr als eine Fachnote unter 4.0 ausweist.
 
 ###### Art. 13 Aufnahmeprüfung
 
@@ -149,7 +151,7 @@ beschliesst:
 
 <sup>3</sup> Der Prüfungsstoff entspricht dem geforderten Wissen am Schluss der Sekundarschule und umfasst je nach Berufsmaturitäts-Richtung die Fächer Deutsch, Französisch, Englisch, Geometrie, Algebra und Arithmetik.
 
-<sup>4</sup> Das Rektorat kann im Einzelfall andere Fachbereiche für die Aufnahmeprüfung festlegen.
+<sup>4</sup> … \*
 
 <sup>5</sup> Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Noten mindestens 4,0 beträgt und nicht mehr als eine Fachnote unter 4,0 liegt.
 
@@ -157,69 +159,51 @@ beschliesst:
 
 # 4. Unterricht
 
-###### Art. 14 Fächer
+###### Art. 14 \* …
 
-<sup>1</sup> Der Unterricht umfasst Grundlagenfächer, Schwerpunktfächer und Ergänzungsfächer.
+###### Art. 15 Anrechnung bereits erbrachter Leistungen (Art. 15 BMV) \*
 
-<sup>2</sup> Grundlagenfächer sind Deutsch, Französisch, Englisch, Mathematik, Geschichte und Staatslehre und Volkswirtschaft/Betriebswirtschaft/Recht.
+<sup>1</sup> Wer in einem Fach über die erforderlichen Kenntnisse und Fähigkeiten gemäss Rahmenlehrplan und Schullehrplan verfügt, kann durch das Rektorat vom entsprechenden Unterricht dispensiert werden. Im Semester Zeugnis wird der Vermerk „dispensiert“ eingetragen. \*
 
-<sup>3</sup> Die Schwerpunkt- und Ergänzungsfächer werden durch die Rahmenlehrpläne des Bundesamts für Berufsbildung und Technologie vorgegeben.
-
-###### Art. 15 Dispensation vom Unterricht
-
-<sup>1</sup> Wer in einem Fach über die Kenntnisse gemäss Rahmenlehrplan und Schullehrplan verfügt, kann von diesem Fach durch das Rektorat dispensiert werden.
+<sup>2</sup> Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann durch das Amt für Berufsbildung von den entsprechenden Abschlussprüfungen dispensiert werden. Im Berufsmaturitätszeugnis wird der Vermerk „erfüllt“ eingetragen. \*
 
 # 5. Promotion und Semesterzeugnis
 
-###### Art. 16 Promotionsregelung
+###### Art. 16 \* …
 
-<sup>1</sup> Die Promotion in das nächste Semester erfolgt, wenn:
-
-- a. der Durchschnitt der Fachnoten mindestens 4,0 beträgt;
-- b. höchstens zwei Fachnoten unter 4,0 sind;
-- c. die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert 2,0 nicht übersteigt.
-
-<sup>2</sup> Wer die Voraussetzungen nach Absatz 1 nicht erfüllt, wird provisorisch promoviert.
-
-<sup>3</sup> Für die Vollzeitausbildung hat die provisorische Promotion ins zweite Semester keine Auswirkungen auf die Zulassung zur Berufsmaturitätsprüfung.
-
-<sup>4</sup> Im Fall der viersemestrigen Teilzeitausbildung ist während der ganzen Ausbildung höchstens eine provisorische Promotion zulässig.
-
-###### Art. 17 Semesterzeugnis
+###### Art. 17 Semesterzeugnis (Art. 16 BMV) \*
 
 <sup>1</sup> Am Ende eines jeden Semesters wird ein Zeugnis ausgestellt, in dem die Beurteilung der Leistung für jedes Fach eingetragen ist.
 
-<sup>2</sup> Die Fachnoten der Semesterzeugnisse ergeben sich aus schriftlichen und/oder mündlichen Arbeiten, die sich über das ganze Semester angemessen verteilen. Fachnoten werden in ganzen und halben Noten gesetzt.
+<sup>2</sup> Noten, welche sich aus dem Mittel mehrerer bewerteter Leistungen ergeben, werden auf halbe oder ganze Noten gerundet. \*
 
 <sup>3</sup> Sie setzen sich in der Regel aus mindestens drei Einzelnoten pro Semester und Fach zusammen.
 
-<sup>4</sup> Der Durchschnitt aller Fachnoten aus den besuchten Berufsmaturitätsfächern wird als Mittelwert auf eine Dezimalstelle gerundet.
+<sup>4</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel sämtlicher zählender Fachnoten. \*
 
 # 6. Berufsmaturitätsprüfung
 
 ###### Art. 18 Zulassung
 
-<sup>1</sup> Zur Berufsmaturitätsprüfung wird zugelassen, wer die Berufsmaturitätsschule am Berufs- und Weiterbildungszentrum besucht hat und die Promotionsregelung gemäss Art. 16 dieser Ausführungsbestimmungen erfüllt.
+<sup>1</sup> Zur Berufsmaturitätsprüfung wird zugelassen, wer die Berufsmaturitätsschule am Berufs- und Weiterbildungszentrum besucht hat und die Promotionsregelung erfüllt. \*
 
-###### Art. 19 Prüfungsfächer
+###### Art. 19 Prüfungsfächer (Art. 21 BMV) \*
 
-<sup>1</sup> Die Berufsmaturitätsprüfung umfasst fünf Grundlagenfächer und mindestens ein Schwerpunktfach. Zusätzlich können Ergänzungsfächer geprüft werden.
+<sup>1</sup> Die Berufsmaturitätsprüfung umfasst vier Fächer des Grundlagenbereichs und zwei Fächer des Schwerpunktbereichs. \*
 
-<sup>2</sup> Das Amt für Berufsbildung bestimmt, welche Schwerpunkt- und Ergänzungsfächer geprüft werden, sofern in den Rahmenlehrplänen des Bundes nichts festgelegt ist.
+<sup>2–3</sup> … \*
 
-<sup>3</sup> Die übrigen Fächer sind prüfungsfrei.
+###### Art. 20 Prüfungsstoff (Art. 21, Art. 23 BMV) \*
 
-###### Art. 20 Prüfungsstoff
+<sup>1</sup> Der Prüfungsstoff orientiert sich am Rahmenlehrplan und am Schullehrplan. \*
 
-<sup>1</sup> Der Prüfungsstoff orientiert sich an den jeweiligen Rahmenlehrplänen des Bundes und an den Schullehrplänen.
+<sup>2</sup> In den Sprachfächern werden die vom Staatssekretariat für Bildung, Forschung und Innovation anerkannten Diplome für die Berufsmaturitätsprüfung angerechnet. In diesem Fall ersetzt das Diplom einen Teil der Abschlussprüfung im entsprechenden Fach oder die ganze Abschlussprüfung. \*
 
-<sup>2</sup> In den Sprachfächern werden anerkannte Diplome für die Berufsmaturitätsprüfung angerechnet. Die Anrechnung erfolgt gemäss den Vorgaben der Eidgenössischen Berufsmaturitätskommission.
-
-###### Art. 21 Zeitpunkt und Form der Abschlussprüfung
+###### Art. 21 Zeitpunkt und Form der Abschlussprüfung (Art. 22 BMV) \*
 
 <sup>1</sup> Die Berufsmaturitätsprüfungen finden im Fall der einjährigen Vollzeitausbildung am Ende der Ausbildung statt.
 
-<sup>2</sup> Im Falle einer viersemestrigen Teilzeit-Ausbildung können zwei Fächer nach dem dritten Semester abgeschlossen werden. Die Fächer werden vorgängig durch das Amt für Berufsbildung festgelegt.
+<sup>2</sup> … \*
 
 ###### Art. 22 Prüfungsart
 
@@ -228,57 +212,29 @@ beschliesst:
 - a. schriftliche Prüfung;
 - b. mündliche Prüfung.
 
-###### Art. 23 Notenberechnung
+###### Art. 23–24 \* …
 
-<sup>1</sup> Die Erfahrungsnote ist der Durchschnitt der Semesternoten auf 1/10 Note gerundet.
-
-<sup>2</sup> Die Prüfungsnote ist die Note der Abschlussprüfung oder des arithmetischen Mittels, wenn mehrere Prüfungsteile geprüft werden. Es gibt nur ganze und halbe Noten.
-
-<sup>3</sup> Die Fachnote ist der Durchschnitt aus Erfahrungsnote und Prüfungsnote und wird auf 1/10 Note gerundet. Bei Fächern ohne Abschlussprüfung entspricht sie der Erfahrungsnote.
-
-<sup>4</sup> Die Gesamtnote ist das Mittel aller Fachnoten gemäss Rahmenlehrplan des Bundesamts für Berufsbildung und Technologie, gerundet auf 1/10 Note.
-
-###### Art. 24 Interdisziplinäre Projektarbeit
-
-<sup>1</sup> Die Note der Interdisziplinären Projektarbeit wird im Berufsmaturitätszeugnis ausgewiesen. Sie wird nicht in die Gesamtnote miteinberechnet.
-
-###### Art. 25 Prüfungsorganisation
+###### Art. 25 Prüfungsorganisation (Art. 20 BMV) \*
 
 <sup>1</sup> Die Prüfungsorganisation obliegt dem Rektorat.
 
-<sup>2</sup> Die Abschlussprüfungen werden von den unterrichtenden Lehrpersonen vorbereitet und durchgeführt.
+<sup>2</sup> Die Berufsmaturitätsprüfungen werden von den unterrichtenden Lehrpersonen vorbereitet und durchgeführt. \*
 
-###### Art. 26 Voraussetzung für das Bestehen
+###### Art. 26 \* …
 
-<sup>1</sup> Die Berufsmaturitätsprüfung ist bestanden, wenn:
+###### Art. 27 Wiederholung der Berufsmaturitätsprüfung (Art. 26, Art. 27 BMV) \*
 
-- a. die Gesamtnote mindestens 4,0 beträgt;
-- b. höchstens zwei Fachnoten ungenügend sind;
-- c. die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert 2,0 nicht übersteigt.
+<sup>1</sup> Die Wiederholung findet in der Regel frühestens nach einem Jahr statt. Über Ausnahmen entscheidet das Amt für Berufsbildung. \*
 
-###### Art. 27 Wiederholung der Berufsmaturitätsprüfung
-
-<sup>1</sup> Wer nicht bestanden hat, kann die Berufsmaturitätsprüfung einmal wiederholen. Dabei werden nur jene Fächer geprüft, in denen bei der ersten Prüfung eine ungenügende Fachnote erreicht wurde.
-
-<sup>2</sup> In Prüfungsfächern gilt bei der Wiederholung der Mittelwert aus dem Prüfungsergebnis als Fachnote, ohne Berücksichtigung von Erfahrungsnoten.
-
-<sup>3</sup> An die Stelle ungenügender Erfahrungsnoten in Fächern, die nicht geprüft wurden, tritt bei der Wiederholung eine Prüfung.
-
-<sup>4</sup> Wird zur Vorbereitung der Prüfungswiederholung der ordentliche Berufsmaturitätsunterricht besucht, so werden die neuen Zeugnisnoten als Erfahrungsnoten für die Berechnung der Fachnote berücksichtigt.
-
-<sup>5</sup> In Fächern, in denen der Berufsmaturitätsabschluss nicht wiederholt werden muss, wird die Fachnote des ersten Abschlusses übernommen.
-
-<sup>6</sup> Auf Gesuch hin können alle Fächer wiederholt werden.
+<sup>2–6</sup> … \*
 
 <sup>7</sup> Die Wiederholung findet in der Regel frühestens nach einem Jahr statt. Über Ausnahmen entscheidet das Rektorat.
 
-###### Art. 28 Berufsmaturitätszeugnis
+###### Art. 28 Berufsmaturitätszeugnis (Art. 28 BMV) \*
 
 <sup>1</sup> Wer die vorgeschriebene Ausbildung der Berufsmaturitätsschule am Berufs- und Weiterbildungszentrum besucht und die Berufsmaturitätsprüfung erfolgreich bestanden hat, erhält das eidgenössische Berufsmaturitätszeugnis.
 
-<sup>2</sup> Das Berufsmaturitätszeugnis bestätigt das Bestehen der Berufsmatura.
-
-<sup>3</sup> Das eidgenössische Berufsmaturitätszeugnis gibt Auskunft über den erlernten Beruf und bescheinigt die in Unterricht und Prüfung erbrachten Leistungen.
+<sup>2–3</sup> … \*
 
 <sup>4</sup> Das Berufsmaturitätszeugnis wird vom Bildungs- und Kulturdepartement ausgestellt und vom Rektor oder der Rektorin mitunterzeichnet.
 
@@ -310,7 +266,8 @@ Ursprüngliche Fundstelle: OGS 2006, 62
 
 geändert durch
 
-- Nachtrag vom 12. August 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 62)
+- Nachtrag vom 12. August 2008, in Kraft seit 1. Januar 2009 (OGS 2008, 62),
+- Nachtrag vom 10. März 2015, in Kraft seit 1. August 2015 (OGS 2015, 13 und 15)
 
 OGS 2006, 62
 
@@ -320,13 +277,147 @@ OGS 2006, 62
 |---|---|---|---|---|
 | 22.08.2006 | 01.08.2006 | Erlass | Erstfassung | OGS 2006, 62 |
 | 12.08.2008 | 01.01.2009 | Art. 2 Abs. 3, d. | eingefügt | OGS 2008, 62 |
+| 10.03.2015 | 01.08.2015 | Ingress | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 1 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 1 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 1 Abs. 2 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 2 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 2 Abs. 3, a. | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 2 Abs. 3, b. | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 2 Abs. 3, c. | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 2 Abs. 3, d. | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 5 Abs. 1, a. | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 5 Abs. 1, b. | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 5 Abs. 1, e. | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 6 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 6 Abs. 1, a. | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 6 Abs. 1, c. | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 6 Abs. 1, d. | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 6 Abs. 1, e. | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 6 Abs. 1, f. | eingefügt | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 6 Abs. 1, g. | eingefügt | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 7 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 7 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 7 Abs. 2, a. | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 8 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 9 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 9 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 10 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 11 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 11 Abs. 2 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 11 Abs. 3 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 12 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 12 Abs. 1, a. | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 12 Abs. 1, b. | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 12 Abs. 2 | eingefügt | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 13 Abs. 4 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 14 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 15 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 15 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 15 Abs. 2 | eingefügt | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 16 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 17 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 17 Abs. 2 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 17 Abs. 4 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 18 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 19 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 19 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 19 Abs. 2 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 19 Abs. 3 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 20 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 20 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 20 Abs. 2 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 21 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 21 Abs. 2 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 23 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 24 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 25 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 25 Abs. 2 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 26 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 27 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 27 Abs. 1 | geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 27 Abs. 2 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 27 Abs. 3 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 27 Abs. 4 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 27 Abs. 5 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 27 Abs. 6 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 28 | Titel geändert | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 28 Abs. 2 | aufgehoben | OGS 2015, 13 |
+| 10.03.2015 | 01.08.2015 | Art. 28 Abs. 3 | aufgehoben | OGS 2015, 13 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.08.2006 | 01.08.2006 | Erstfassung | OGS 2006, 62 |
+| Ingress | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 1 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 1 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 1 Abs. 2 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 2 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 2 Abs. 3, a. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 2 Abs. 3, b. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 2 Abs. 3, c. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
 | Art. 2 Abs. 3, d. | 12.08.2008 | 01.01.2009 | eingefügt | OGS 2008, 62 |
+| Art. 2 Abs. 3, d. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 5 Abs. 1, a. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 5 Abs. 1, b. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 5 Abs. 1, e. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 6 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 6 Abs. 1, a. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 6 Abs. 1, c. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 6 Abs. 1, d. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 6 Abs. 1, e. | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 6 Abs. 1, f. | 10.03.2015 | 01.08.2015 | eingefügt | OGS 2015, 13 |
+| Art. 6 Abs. 1, g. | 10.03.2015 | 01.08.2015 | eingefügt | OGS 2015, 13 |
+| Art. 7 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 7 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 7 Abs. 2, a. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 8 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 9 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 9 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 10 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 11 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 11 Abs. 2 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 11 Abs. 3 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 12 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 12 Abs. 1, a. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 12 Abs. 1, b. | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 12 Abs. 2 | 10.03.2015 | 01.08.2015 | eingefügt | OGS 2015, 13 |
+| Art. 13 Abs. 4 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 14 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 15 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 15 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 15 Abs. 2 | 10.03.2015 | 01.08.2015 | eingefügt | OGS 2015, 13 |
+| Art. 16 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 17 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 17 Abs. 2 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 17 Abs. 4 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 18 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 19 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 19 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 19 Abs. 2 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 19 Abs. 3 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 20 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 20 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 20 Abs. 2 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 21 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 21 Abs. 2 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 23 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 24 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 25 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 25 Abs. 2 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 26 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 27 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 27 Abs. 1 | 10.03.2015 | 01.08.2015 | geändert | OGS 2015, 13 |
+| Art. 27 Abs. 2 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 27 Abs. 3 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 27 Abs. 4 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 27 Abs. 5 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 27 Abs. 6 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 28 | 10.03.2015 | 01.08.2015 | Titel geändert | OGS 2015, 13 |
+| Art. 28 Abs. 2 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
+| Art. 28 Abs. 3 | 10.03.2015 | 01.08.2015 | aufgehoben | OGS 2015, 13 |
 
 [^1]: SR 412.10
 [^2]: SR 412.103.1
