@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.2"
 title: "Gesetz über das Personal der obligatorischen Schulzeit und der allgemeinen Mittelschule und Berufsfachschule"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/99799/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/99811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19507"
 format: "pdf"
 ---
@@ -810,7 +810,7 @@ Im Allgemeinen werden Lehrpersonen für ein Jahr auf Probe angestellt.
 Die zuständige Behörde kann die Anstellung auf Probe um ein Jahr
 verlängern, um es der Lehrperson zu ermöglichen, ihre pädagogischen
 Leistungen oder ihr Verhalten zu verbessern. Die Verlängerung wird bis zum
-1. März mitgeteilt.
+1. Mai mitgeteilt.1
 
 400.2
 - 14 Die zuständige Behörde kann von einer Anstellung auf Probe absehen und
@@ -819,9 +819,9 @@ Lehrperson bereits eine fünfjährige Unterrichtserfahrung vorweisen kann und
 sie an ihrer früheren Stelle ebenso lange angestellt war.
 4
 Während einer Anstellung auf Probe kann das Dienstverhältnis beidseitig
-grundsätzlich nur auf Ende des Verwaltungsjahres durch eine entsprechende
-schriftliche Mitteilung spätestens bis zum 1. März gekündigt werden. Diese
-Fristen können im gegenseitigen Einverständnis abgeändert werden.
+grundsätzlich nur auf Ende des Verwaltungsjahres durch eine spätestens bis
+zum 1. Mai eröffnete Verfügung gekündigt werden. Diese Fristen können im
+gegenseitigen Einverständnis geändert werden.1
 3
 
 Art. 61
@@ -849,14 +849,32 @@ c) drei Monate nach dem Verschollensein des Betroffenen bei Todesgefahr
 oder ohne Nachricht zu hinterlassen;
 d) nach Ablauf der Anstellung auf bestimmte Zeit, ausser bei einer
 Verlängerung der Anstellung.
-Art. 64
+Art. 64 1
 
 Ordentliche Kündigung einer Anstellung auf unbestimmte Zeit
 durch die zuständige Behörde
-Während einer Anstellung auf unbestimmte Zeit kann die zuständige Behörde
-aus objektiven Gründen das Dienstverhältnis auf Ende des Verwaltungsjahres
-durch eine entsprechende schriftliche Verfügung spätestens bis zum 1. März
+1
+Während einer Anstellung auf unbestimmte Zeit kann die zuständige
+Behörde aus objektiven Gründen das Dienstverhältnis auf Ende des
+Verwaltungsjahres durch eine spätestens bis zum 1. Mai eröffnete Verfügung
 kündigen.
+2
+Ein solcher Grund liegt namentlich in folgenden Fällen vor:
+a) wiederholte oder dauerhafte Mängel bei den Leistungen und/oder beim
+Verhalten;
+b) mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen
+Aufgaben zu erfüllen;
+c) Wegfall einer der in der Verordnung oder Anstellungsverfügung
+festgelegten Anstellungsbedingungen.
+3
+Im Falle einer Arbeitsunfähigkeit infolge Krankheit oder Unfalls während
+der Kündigungsfrist, wird die Kündigungsfrist von vier Monaten um die
+Dauer der effektiven Anzahl Tage der Arbeitsunfähigkeit, höchstens aber um
+
+400.2
+- 15 30 Tage während des ersten Dienstjahres, um 90 Tage während des zweiten
+und dritten Dienstjahres sowie um 180 Tage ab dem vierten Dienstjahr
+verlängert.
 Art. 65
 
 Kündigung einer unbefristeten Anstellung durch die zuständige
@@ -868,10 +886,8 @@ Art. 66
 Kündigung
 1
 Die auf unbestimmte Zeit angestellte Lehrperson kann das Arbeitsverhältnis
-auf Ende des laufenden Schuljahres mittels schriftlicher Kündigung bis
-
-400.2
-- 15 spätestens 1. März auflösen.
+auf Ende des laufenden Schuljahres mittels schriftlicher Kündigung spätestens
+bis zum 1. Mai auflösen.1
 2
 Die zuständige Behörde kann auf Antrag der betreffenden Lehrperson auf
 eine Kündigung während des Schuljahres eintreten, sofern der Unterricht nicht
@@ -880,9 +896,11 @@ Art. 67
 Aufhebung einer Stelle
 1
 Wird eine Stelle ganz oder teilweise aufgehoben, kann das Dienstverhältnis
-einer Lehrperson, die für eine bestimmte oder unbestimmte Zeit angestellt ist,
-durch einen spätestens per 1. März zugestellten Beschluss ganz oder teilweise
-aufgelöst werden.
+einer Lehrperson, die auf bestimmte oder unbestimmte Zeit angestellt ist,
+durch eine spätestens bis zum 1. Mai eröffnete Verfügung ganz oder teilweise
+auf Ende des Verwaltungsjahres aufgelöst werden. Erfolgt der Entscheid nach
+diesem Datum, beträgt die Kündigungsfrist vier Monate auf das Ende des
+Monats ab Datum der Eröffnung.1
 2
 In diesen Fällen schlägt die Anstellungsbehörde der betroffenen Lehrperson
 nach Möglichkeit eine entsprechende Stelle auf derselben Stufe vor.
@@ -910,6 +928,9 @@ Jahresgehalt entspricht, falls die zuständige Behörde die Wiedereingliederung
 verweigert, und Anspruch auf höchstens sechs Monatsgehälter, falls die
 Lehrperson ihre Wiedereingliederung verweigert.
 
+400.2
+- 16 -
+
 5. Kapitel:
 
 Schuldirektion der obligatorischen Schulzeit, der
@@ -928,9 +949,8 @@ Aufgaben in der Verordnung geregelt sind.
 Mehrere Gemeinden, die nur über eine kleine Schülerzahl verfügen, müssen
 sich zusammenschliessen, um die Bedingungen für die Anstellung eines
 Schuldirektors zu erfüllen.
-
-400.2
-- 16 Dem Schuldirektor obliegt die Verantwortung für eine Primarschule
+3
+Dem Schuldirektor obliegt die Verantwortung für eine Primarschule
 und/oder eine Orientierungsschule.
 4
 Gemäss den Bestimmungen der Verordnung und der Pflichtenhefte erstreckt
@@ -940,8 +960,6 @@ Schüler.
 Ist aufgrund der lokalen beziehungsweise regionalen Bedingungen oder
 aufgrund der Schülerzahlen die Ernennung eines Schuldirektors nicht
 möglich, wird ein Schulverantwortlicher eingesetzt.
-3
-
 Art. 71
 
 Anstellungsbehörde für die Schuldirektoren oder die
@@ -977,7 +995,9 @@ hierarchischer Funktionen vom Staatsrat angestellt.
 2
 Der Schuldirektor gibt für die Kandidaten einer hierarchischen Funktion
 seine Vormeinung ab.
-Art. 74
+
+400.2
+- 17 Art. 74
 Dienstverhältnisse
 Das Dienstverhältnis der Schuldirektoren und die Anwendung der
 Disziplinarmassnahmen unterliegen denselben Bestimmungen wie jene der
@@ -991,9 +1011,7 @@ Art. 76
 Pädagogische Hierarchie der obligatorischen Schulzeit
 In allen pädagogischen Fragen ist der Schuldirektor dem Departement
 unterstellt, das vom Schulinspektor vertreten wird.
-
-400.2
-- 17 Art. 77
+Art. 77
 Ausbildung
 Die Mitglieder der Schuldirektion müssen die vom Departement verlangte
 spezifische Ausbildung absolvieren. Dieses kann gleichwertige Ausbildungen
@@ -1029,6 +1047,9 @@ Die Dienstverhältnisse der pädagogischen Berater werden unter Vorbehalt der
 im vorliegenden Kapitel vorgesehenen Bestimmungen von den gleichen
 Bestimmungen geregelt wie die Dienstverhältnisse der Schulinspektoren.
 
+400.2
+- 18 -
+
 7. Kapitel:
 
 Inspektoren der Schulen der obligatorischen
@@ -1055,9 +1076,7 @@ Schulen.
 Art. 82
 Anstellungsbehörde
 Der Staatsrat stellt die Schulinspektoren an. Er legt ihr Pflichtenheft fest.
-
-400.2
-- 18 Art. 83
+Art. 83
 Administrative und pädagogische Aufgaben
 1
 Der Schulinspektor hat pädagogische und administrative Aufgaben zu
@@ -1087,7 +1106,9 @@ a) jährliche Arbeitszeit;
 b) tägliche Arbeitszeit;
 c) Ferienanspruch;
 d) Disziplinarmassnahmen.
-Art. 86
+
+400.2
+- 19 Art. 86
 Administrative Zugehörigkeit
 Das Departement bestimmt die administrative
 Schulinspektors.
@@ -1121,9 +1142,7 @@ Art. 89
 Hängige Verfahren
 Vor dem Inkrafttreten des vorliegenden Gesetzes bereits eröffnete Verfahren
 werden nach altem Recht weiterbehandelt.
-
-400.2
-- 19 Art. 90
+Art. 90
 Beschwerdeinstanzen
 1
 Gegen Entscheide des Departements im Zusammenhang mit dem
@@ -1147,7 +1166,9 @@ geändert:
 (Die Änderungen können unter der SGS Nr. 417.02 konsultiert werden)
 3. Das Gesetz über die Pädagogische Hochschule Wallis (PH-VS) vom 4.
 Oktober 1996 wird wie folgt geändert:
-(Die Änderungen können unter der SGS Nr. 419.1 konsultiert werden)
+
+400.2
+- 20 (Die Änderungen können unter der SGS Nr. 419.1 konsultiert werden)
 4. Das Gesetz über die Besoldung des Lehrpersonals der Lehranstalten
 für eine höhere berufliche Ausbildung vom 17. November 1988 wird wie
 folgt geändert:
@@ -1162,17 +1183,30 @@ Bestimmungen auf, namentlich:
 a) die Artikel 13, 75 bis 80, 82, 83 bis 88, 89d, 90 bis 90c, 95, 96, 98 und 103
 bis 105 des Gesetzes über das öffentliche Unterrichtswesen vom 4. Juli
 1962;
-
-400.2
-- 20 b) das Reglement über die Anstellungsbedingungen des Lehrpersonals der
+b) das Reglement über die Anstellungsbedingungen des Lehrpersonals der
 Primar-, der Sekundar- und der Mittelschulen vom 20. Juni 1963.
 So angenommen in zweiter Lesung im Grossen Rat in Sitten, den 14.
-September 2011.1
+September 2011.
 Der Präsident des Grossen Rates: Jean-Albert Ferrez
 Der Chef des Parlamentsdienstes: Claude Bumann
 
+Titel und Änderungen
+Gesetz über das Personal der
+obligatorischen Schulzeit und der
+allgemeinen Mittelschule und
+Berufsfachschule
 1
+Änderung vom 18. Dezember 2014
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafftreten am 1. September 2012 gemäss Beschluss des Staatsrates vom 23. Dezember 2011 (Abl. Nr. 52/2011)
+Veröffentlichung
+Abl. Nr. 52/2011
+
+Inkrafftreten
+01.09.2012
+
+Abl. Nr. 5/2015;
+Abl. Nr. 24/2015
+
+01.08.2015
