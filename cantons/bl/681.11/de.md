@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "681.11"
 title: "Verordnung für die Berufsbildung"
 lang: "de"
-version: "2014-08-01"
-source: "https://www.lexfind.ch/tolv/6851/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/6852/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1885"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ format: "pdf"
 
 Verordnung
 für die Berufsbildung
-Vom 17. März 2009 (Stand 1. August 2014)
+Vom 17. März 2009 (Stand 1. August 2015)
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841) und
-§ 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 20022), beschliesst:
+Der Regierungsrat des Kantons Basel-Landschaft,
+gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom
+17. Mai 19841) und § 88 Buchstabe f des Bildungsgesetzes vom 6. Juni 20022),
+beschliesst:
 
 1 Allgemeine Bestimmungen
 § 1
@@ -48,15 +49,14 @@ die Aufgaben der Berufs- und Studienberatung.
 2
 Für die Berufsfachschulen von privatrechtlichen Trägerschaften sind die mit
 dem Kanton abgeschlossenen Verträge massgebend.
-
 1)
 2)
 3)
 4)
 5)
 
-GS 29.276, SGS 100
-GS 34.637, SGS 640
+SGS 100, GS 29.276
+SGS 640, GS 34.637
 SR 412.10
 SR 412.101
 SR 412.103.1
@@ -195,15 +195,7 @@ b.
 c.
 beim Fehlen einer Organisation der Arbeitswelt selber Überbetriebliche
 Kurse durchführt oder Dritte damit beauftragt;
-d.
-Kostenbeiträge an ausserkantonale Überbetriebliche Kurse leistet, wobei
-die Pro-Kopf-Beiträge höchstens denjenigen des Standortkantons entsprechen.
-§ 12
-Beiträge des Kantons
-1
-Der Kanton leistet Beiträge:
-a.
-an die Kosten von Überbetrieblichen Kursen durch Pro-Kopf-und-KurstagBeiträge gemäss den im Anhang der Interkantonalen Berufsfachschulvereinbarung definierten Ansätzen;
+d. * Kostenbeiträge an Überbetriebliche Kurse leistet.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -213,12 +205,15 @@ GS 36.1022
 
 681.11
 
+§ 12
+Beiträge des Kantons
+1
+Der Kanton leistet Beiträge:
+a. * an die Kosten von Überbetrieblichen Kursen durch um 100% erhöhte ProKopf- und Kurstag-Beiträge gemäss den im Anhang der interkantonalen
+Berufsfachschulvereinbarung1) definierten Ansätzen.
+*
 b.
-
-an die Kosten für Baselbieter Lernende, deren Kurszentrum sich im
-Kanton Basel-Landschaft befindet, darüber hinaus durch einen Zuschlag
-von 100 Prozent auf die unter a genannten Ansätze auf der Grundlage
-von Leistungsvereinbarungen mit den Kursträgern.
+…
 2
 Der Kanton kann zudem Beiträge leisten:
 a.
@@ -259,10 +254,8 @@ Die Standortbestimmungen sind für die Lehrvertragsparteien kostenlos.
 Die Festlegung der Form und des Umfangs sowie die Organisation und die
 Durchführung der Standortbestimmung obliegen dem Amt für Berufsbildung
 und Berufsberatung.
-§ 15
-Übertragung von Qualifikationsverfahren
-1
-Das Amt für Berufsbildung und Berufsberatung ist verantwortlich für die Organisation und Durchführung von Qualifikationsverfahren.
+1) SGS 681.22, GS 36.0854
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -271,8 +264,11 @@ GS 36.1022
 
 681.11
 
+§ 15
+Übertragung von Qualifikationsverfahren
+1
+Das Amt für Berufsbildung und Berufsberatung ist verantwortlich für die Organisation und Durchführung von Qualifikationsverfahren.
 2
-
 Es kann diese Aufgaben ganz oder teilweise kantonalen Berufsfachschulen
 oder privatrechtlichen Organisationen übertragen.
 § 16
@@ -290,7 +286,8 @@ Berufsbildnerinnen und Berufsbildner verfügen nebst einer qualifizierten fachli
 100 Lernstunden oder über den Nachweis eines Ausbildungskurses für Berufsbildnerinnen und Berufsbildner im Umfang von 40 Kursstunden.
 2
 Für Berufsbildnerinnen und Berufsbildner, welche in ihrem Betrieb erstmals
-für berufliche Grundbildungen zuständig sind und noch über keine berufspädagogische Qualifikation nach Absatz 1 verfügen, führt das Amt für Berufsbildung und Berufsberatung obligatorische Ausbildungskurse durch. Der Ausbildungskurs ist in der Regel vor Einstellung der oder des ersten Lernenden, spätestens aber im ersten Jahr als Berufsbildnerin oder Berufsbildner zu absolvieren.
+für berufliche Grundbildungen zuständig sind und noch über keine berufspädagogische Qualifikation nach Absatz 1 verfügen, führt das Amt für Berufsbildung und Berufsberatung obligatorische Ausbildungskurse durch. Der Ausbildungskurs ist in der Regel vor Einstellung der oder des ersten Lernenden,
+spätestens aber im ersten Jahr als Berufsbildnerin oder Berufsbildner zu absolvieren.
 3
 Das Amt für Berufsbildung und Berufsberatung kann Dritte mit der Durchführung von Ausbildungskursen für Berufsbildnerinnen und Berufsbildner beauftragen.
 4
@@ -315,11 +312,10 @@ Auftrag des Kantons
 1
 Die Berufsfachschulen des Kantons sorgen für den vom Bund vorgeschriebenen beruflichen Unterricht während der Lehrzeit.
 1 bis
-Sie führen die Wirtschaftsmittelschule nach den Grundsätzen des Modells 3
-+ 1 gemäss den Richtlinien vom 26. November 2009 für die Organisation der
+Sie führen die Wirtschaftsmittelschule nach den Grundsätzen des Modells
+3+1 gemäss den Richtlinien vom 26. November 2009 für die Organisation der
 beruflichen Grundbildung und des Qualifikationsverfahrens an Handelsmittelschulen des Bundesamts für Berufsbildung und Technologie. Dieses besteht
-aus drei Jahren schulischer Ausbildung und einem Jahr praktischer Ausbildung
-in einem Praktikumsbetrieb. *
+aus 3 Jahren schulischer Ausbildung und 1 Jahr praktischer Ausbildung in einem Praktikumsbetrieb. *
 2
 Der Regierungsrat kann die Führung des beruflichen Unterrichts sowie die
 Bildungsbewilligung zur Vermittlung der praktischen Bildung und zu deren
@@ -384,7 +380,8 @@ Die Bildungs-, Kultur- und Sportdirektion kann Schuleinstellungen in Rücksprach
 festlegen.
 3
 Für die Bewilligung der nicht von der Bildungs-, Kultur- und Sportdirektion
-festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung zuständig.
+festgelegten Schuleinstellungen ist der Schulrat auf Antrag der Schulleitung
+zuständig.
 § 22 *
 Schulort
 1
@@ -395,11 +392,11 @@ ausserkantonale Berufsfachschule, sofern die Zuweisung nicht privatrechtlichen O
 Fahrtenpauschalen
 1
 Wird Lernenden vom Amt für Berufsbildung und Berufsberatung eine Berufsfachschule ausserhalb des Tarifverbundes Nordwestschweiz zugewiesen, entrichtet das Amt für Berufsbildung und Berufsberatung ab Schuljahr 2009/10
-eine Fahrtenpauschale an den Lehrbetrieb. Diese Pauschale ist den Lernenden weiter zu geben.
+eine Fahrtenpauschale an den Lehrbetrieb. Diese Pauschale ist den Lernenden weiterzugeben.
 2
-Die Höhe der Fahrtenpauschale bemisst sich nach der Distanz der den Lernenden jeweils zugewiesenen Berufsfachschule, die hierzu aufgrund ihrer Distanz ab Liestal sieben Kreisen zugeordnet werden:
+Die Höhe der Fahrtenpauschale bemisst sich nach der Distanz der den Lernenden jeweils zugewiesenen Berufsfachschule, die hierzu aufgrund ihrer Distanz ab Liestal 7 Kreisen zugeordnet werden:
 a.
-Kreis 1: Fr. 300.00/Semester (Wisen, Olten, Zofingen);
+Kreis 1: CHF 300.00/Semester (Wisen, Olten, Zofingen);
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -410,19 +407,17 @@ GS 36.1022
 
 b.
 
-Kreis 2: Fr. 450.00/Semester (Aarau, Dagmersellen, Delémont, Lenzburg,
-Sursee);
+Kreis 2: CHF 450.00/Semester (Aarau, Dagmersellen, Delémont, Lenzburg, Sursee);
 c.
-Kreis 3: Fr. 600.00/Semester (Baden, Brugg, Burgdorf, Grenchen, Solothurn, Luzern);
+Kreis 3: CHF 600.00/Semester (Baden, Brugg, Burgdorf, Grenchen, Solothurn, Luzern);
 d.
-Kreis 4: Fr. 750.00/Semester (Bern, Biel, Weggis, Zürich);
+Kreis 4: CHF 750.00/Semester (Bern, Biel, Weggis, Zürich);
 e.
-Kreis 5: Fr. 900.00/Semester (Horgen, Wallisellen, Wädenswil);
+Kreis 5: CHF 900.00/Semester (Horgen, Wallisellen, Wädenswil);
 f.
-Kreis 6: Fr. 1'000.00/Semester (La Chaux-de-Fonds, Winterthur, Zug);
+Kreis 6: CHF 1'000.00/Semester (La Chaux-de-Fonds, Winterthur, Zug);
 g.
-Kreis 7: Fr. 1'200.00/Semester (Duisburg (D), Gernsbach (D), Interlaken,
-Lausanne, St. Gallen, Uzwil).
+Kreis 7: CHF 1'200.00/Semester (Duisburg (D), Gernsbach (D), Interlaken, Lausanne, St. Gallen, Uzwil).
 3
 In der Aufzählung nicht aufgeführte Berufsfachschulstandorte werden vom
 Amt für Berufsbildung und Berufsberatung zur Festlegung der Fahrtenpauschalen dem Kreis zugeordnet, der aufgrund des Quervergleichs am ehesten entspricht.
@@ -446,10 +441,9 @@ Klassen unterrichtet.
 2
 Bei der Bildung der Klassen und Kurse sind folgende Klassen- und Kursgrössen massgebend1):
 a.
-Unterricht in den Pflicht- und Berufsmaturitätsschulfächern der drei- und
-vierjährigen beruflichen Grundbildungen: 22
+Unterricht in den Pflicht- und Berufsmaturitätsschulfächern der 3- und 4jährigen beruflichen Grundbildungen: 22
 b.
-zweijährige berufliche Grundbildungen:
+2-jährige berufliche Grundbildungen:
 1.
 Anlehre: 12
 2.
@@ -521,7 +515,8 @@ und der Gleichstellung der Geschlechter.
 § 27
 Zielsetzung
 1
-Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu erhalten.
+Die Schulen führen selber regelmässig eine interne Evaluation über die Qualität ihrer Arbeit durch, um Steuerungswissen für ihre weitere Entwicklung zu
+erhalten.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -664,7 +659,7 @@ Berufsbildung und Berufsberatung im Einzelfall Stützkurse für obligatorisch er
 3
 Die Notwendigkeit des Besuchs von Stützkursen wird periodisch überprüft.
 4
-Lernende in einer zweijährigen beruflichen Grundbildung mit Attest haben bei
+Lernende in einer 2-jährigen beruflichen Grundbildung mit Attest haben bei
 Bedarf Anrecht auf eine fachkundige individuelle Begleitung durch eine von der
 Schulleitung bezeichnete Lehrperson, die in der entsprechenden Klasse unterrichtet.
 5
@@ -981,7 +976,8 @@ Die Mitglieder des Schulrates können an ihrer Schule - in der Regel nach vorher
 § 57
 Jährliche Finanzkompetenz
 1
-Der Schulrat hat eine jährliche Finanzkompetenz von höchstens 1000 Franken zulasten des Kantons.
+Der Schulrat hat eine jährliche Finanzkompetenz von höchstens CHF 1'000
+zulasten des Kantons.
 4.3 Amt für Berufsbildung und Berufsberatung
 § 58
 Allgemeines
@@ -1033,8 +1029,8 @@ es ist für die Berufs-, Studien- und Laufbahnberatung von Schülerinnen
 und Schülern sowie von Erwachsenen zuständig, wobei die persönlichen
 Beratungen vertraulich sind;
 b.
-es führt öffentliche Beratungs- und Informationszentren über Ausbildungen und Angebote der beruflichen und persönlichen Fort- und Weiterbildung, der Nachholbildung und - in Zusammenarbeit mit den jeweils zuständigen Organisationen der Arbeitswelt - zum Thema Anrechenbarkeit
-bereits erbrachter Bildungsleistungen;
+es führt öffentliche Beratungs- und Informationszentren über Ausbildungen und Angebote der beruflichen und persönlichen Fort- und Weiterbildung, der Nachholbildung und - in Zusammenarbeit mit den jeweils
+zuständigen Organisationen der Arbeitswelt - zum Thema Anrechenbarkeit bereits erbrachter Bildungsleistungen;
 c.
 es hilft bei der Suche nach einer Ausbildungsstelle;
 d.
@@ -1085,7 +1081,7 @@ zusätzliche Hausaufgaben,
 c.
 kurze Wegweisung vom Unterricht,
 d.
-Nachsitzen in der schulfreien Zeit bis zu zwei Stunden,
+Nachsitzen in der schulfreien Zeit bis zu 2 Stunden,
 e.
 Aussprache mit den Erziehungsberechtigten oder den volljährigen Lernenden und der Berufsbildnerin oder dem Berufsbildner unter Beizug des
 zuständigen Ausbildungsberaters oder der zuständigen Ausbildungsberaterin,
@@ -1132,8 +1128,8 @@ Mitteilung an den Lehrbetrieb sowie bei nicht volljährigen Auszubildenden
 an die Erziehungsberechtigten,
 Versetzung in eine andere Klasse oder die Freistellung zur Arbeit im
 Lehrbetrieb, sofern sie nach einer summarischen Prüfung des Sachverhalts zur Ansicht gelangt, dass eine solche gerechtfertigt ist,
-Androhung des Antrages an den Schulrat auf Schulausschluss bis zu
-acht Wochen.
+Androhung des Antrages an den Schulrat auf Schulausschluss bis zu 8
+Wochen.
 Antrag an den Lehrbetrieb und das Amt für Berufsbildung und Berufsberatung auf Auflösung des Lehrvertrages mit Mitteilung an die Erziehungsberechtigten bei nicht volljährigen Lernenden.
 
 d.
@@ -1146,7 +1142,7 @@ Massnahmen des Schulrats
 1
 Der Schulrat kann auf Antrag der Schulleitung und nach Rücksprache mit
 dem Lehrbetrieb und dem Amt für Berufsbildung und Berufsberatung zusätzlich
-einen befristeten Schulausschluss von bis zu acht Wochen oder einen unbe fristeten Schulausschluss anordnen.
+einen befristeten Schulausschluss von bis zu 8 Wochen oder einen unbefristeten Schulausschluss anordnen.
 § 65
 Verhältnismässigkeit
 1
@@ -1171,7 +1167,7 @@ der Lehrbetrieb anzuhören.
 § 67
 Anlehre
 1
-Eine Anlehre dauert in der Regel zwei Jahre, mindestens aber ein Jahr.
+Eine Anlehre dauert in der Regel 2 Jahre, mindestens aber 1 Jahr.
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -1187,20 +1183,20 @@ Im Anlehrvertrag ist insbesondere die Anlehrberufsbezeichnung sowie das individu
 Vor der Genehmigung wird der Anlehrvertrag durch das Amt für Berufsbildung
 und Berufsberatung geprüft.
 4
-Die Bestimmungen für die drei- und vierjährigen beruflichen Grundbildungen
-gelten für die Anlehre sinngemäss.
+Die Bestimmungen für die 3- und 4-jährigen beruflichen Grundbildungen gelten für die Anlehre sinngemäss.
 5
 Anlehren werden längstens bis 2012 weitergeführt.
 § 68
 Berufsvorbereitende Angebote
 1
 Die berufsvorbereitenden Angebote für Jugendliche, denen nach der obligatorischen Schulzeit der direkte Übertritt in die Berufsbildung nicht gelingt, dauern
-ein Jahr.
+1 Jahr.
 2
 Der Kanton kann Dritte mit der Führung von berufsvorbereitenden Angeboten
 beauftragen.
 3
-Bei den von Berufsfachschulen und Betrieben gemeinsam geführten berufsvorbereitenden Angeboten wird ein Vorlehrvertrag abgeschlossen. Die Bestimmungen für die zwei- bis vierjährigen beruflichen Grundbildungen gelten sinngemäss.
+Bei den von Berufsfachschulen und Betrieben gemeinsam geführten berufsvorbereitenden Angeboten wird ein Vorlehrvertrag abgeschlossen. Die Bestimmungen für die 2- bis 4-jährigen beruflichen Grundbildungen gelten
+sinngemäss.
 § 69
 Lernende mit Behinderungen
 1
@@ -1409,6 +1405,36 @@ aufgehoben
 
 wg. GS 38.147
 
+10.11.2015
+
+01.08.2015
+
+§ 11 Abs. 2, lit. d.
+
+geändert
+
+GS 2015.067
+
+10.11.2015
+
+01.08.2015
+
+§ 12 Abs. 1, lit. a.
+
+geändert
+
+GS 2015.067
+
+10.11.2015
+
+01.08.2015
+
+§ 12 Abs. 1, lit. b.
+
+aufgehoben
+
+GS 2015.067
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 36.1022
@@ -1467,6 +1493,36 @@ GS 37.557
 eingefügt
 
 GS 37.557
+
+§ 11 Abs. 2, lit. d.
+
+10.11.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.067
+
+§ 12 Abs. 1, lit. a.
+
+10.11.2015
+
+01.08.2015
+
+geändert
+
+GS 2015.067
+
+§ 12 Abs. 1, lit. b.
+
+10.11.2015
+
+01.08.2015
+
+aufgehoben
+
+GS 2015.067
 
 § 18 Abs. 1 bis
 
