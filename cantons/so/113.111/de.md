@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "113.111"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/4069/show_as_json"
+version: "2015-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/113.111/versions/4393/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15334"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die politischen Rechte
 
 (GpR)
 
-Vom 22.09.1996 (Stand 01.01.2013)
+Vom 22.09.1996 (Stand 01.08.2015)
 
 Der Kantonsrat von Solothurn
 
@@ -63,9 +63,9 @@ beschliesst:
 
 <sup>1</sup> Stimmberechtigt sind Stimmfähige, die tatsächlich am Orte wohnen und nicht anderswo im Stimmregister eingetragen sind:[^3]\*
 
-- a) in der Einwohnergemeinde: Schweizer und Schweizerinnen, die ihre Schriften hinterlegt haben sowie niedergelassene Ausländer und Ausländerinnen, denen die Einwohnergemeinde das Stimmrecht gewährt hat;
+- a)\* in der Einwohnergemeinde: Schweizer und Schweizerinnen, die ihre Schriften hinterlegt haben;
 - b) in der Bürgergemeinde: Ortsbürger und Ortsbürgerinnen, die sich angemeldet haben;
-- c) in der Kirchgemeinde: die unter Ziffer 1 aufgeführten Einwohner und Einwohnerinnen des Kirchgemeindegebietes, die der betreffenden Konfession angehören; bei den niedergelassenen Ausländer und Ausländerinnen jedoch nur, wenn ihnen die Kirchgemeinde das Stimmrecht gewährt hat; wenn die Kirchgemeinde das Stimm- und Wahlrechtsalter gesenkt hat, diejenigen welche das 16. Altersjahr vollendet haben;
+- c)\* in der Kirchgemeinde: die unter Buchstabe a) aufgeführten Einwohner und Einwohnerinnen des Kirchgemeindegebietes, die der betreffenden Konfession angehören sowie die niedergelassenen Ausländer und Ausländerinnen, denen die Kirchgemeinde das Stimmrecht gewährt hat;
 - d) in kantonalen Angelegenheiten: Schweizer und Schweizerinnen, welche in einer solothurnischen Einwohnergemeinde ihre Schriften hinterlegt haben.
 
 <sup>2</sup> Das Stimmrechtsdomizil in eidgenössischen, in kantonalen und in regionalen Angelegenheiten befindet sich in der Einwohnergemeinde, in welcher der oder die Stimmfähige stimmberechtigt ist (politischer Wohnsitz).
@@ -94,7 +94,7 @@ beschliesst:
 
 <sup>1</sup> Jede Gemeinde führt ein Stimmregister.
 
-<sup>2</sup> Im Stimmregister sind auch die bei der zuständigen Schweizer Vertretung immatrikulierten und für die Wahrnehmung der politischen Rechte angemeldeten Auslandschweizer und Auslandschweizerinnen aufzunehmen.
+<sup>2</sup> Die bei der zuständigen Schweizer Vertretung immatrikulierten und für die Wahrnehmung der politischen Rechte angemeldeten Auslandschweizer und Auslandschweizerinnen sind im Auslandschweizer-Stimmregister aufzunehmen.\*
 
 <sup>3</sup> Das Stimmregister ist laufend nachzuführen.
 
@@ -195,6 +195,8 @@ beschliesst:
 
 <sup>4</sup> Die Staatskanzlei bewilligt den Einsatz technischer Geräte für die Ermittlung der Ergebnisse. Sie kann die Bewilligung mit bestimmten Auflagen verbinden.
 
+<sup>5</sup> Sie bewilligt überdies die Verwendung von Wahl- und Stimmzetteln, die zur automatisierten Erfassung geeignet sind, und den Einsatz von elektronischen Lesegeräten.\*
+
 ## 3.3. Das Wahllokal
 
 ###### § 24
@@ -223,9 +225,9 @@ beschliesst:
 
 <sup>2</sup> Er ist bei der Stimmabgabe abzugeben.
 
-###### § 28 II. Zustellung und Aufdruck
+###### § 28 II. Zuständigkeit\*
 
-<sup>1</sup> Die Gemeinden stellen die Stimmrechtsausweise den Stimmberechtigten vor jedem Urnengang zu.
+<sup>1</sup> Die Gemeindeverwaltung lässt für jeden Urnengang Stimmrechtsausweise für die Stimmberechtigten drucken. Die Stimmrechtsausweise für die elektronische Stimmabgabe sind in einer spezialisierten Druckerei zu drucken.\*
 
 <sup>2</sup> Wird das Stimmrecht nach § 14 anerkannt, stellt das Wahlbüro einen provisorischen Stimmrechtsausweis aus.
 
@@ -245,11 +247,17 @@ beschliesst:
 
 <sup>1</sup> Die Gemeindeverwaltung bewahrt Blanko-Stimmrechtsausweise, leere Zustellkuverts sowie Wahl- und Stimmzettel in einem verschlossenen Archivraum oder Kasten auf, zu welchem nur die in der Sache zuständigen Personen Zugang haben.
 
-# 4. Die Wahlarten
+# 4. Wahlarten, Verteilung der Kantonsratssitze auf die Wahlkreise\*
 
 ###### § 29
 
 <sup>1</sup> Die Wahlen (Kantons-, Regional- und Gemeindewahlen) erfolgen nach dem Majorzverfahren (Mehrheitsprinzip), sofern sie nicht auf Grund der Kantonsverfassung oder besonderer gesetzlicher Vorschriften nach dem Proporzverfahren (Verhältniswahlprinzip) vorzunehmen sind.
+
+###### § 29<sup>bis</sup>\* Verteilung der Kantonsratssitze auf die Wahlkreise
+
+<sup>1</sup> Die Kantonsratssitze werden wie folgt auf die Wahlkreise verteilt: Die Einwohnerzahl des Kantons wird durch 100 geteilt. Die nächsthöhere ganze Zahl bildet die Verteilungszahl. Jeder Wahlkreis erhält soviele Sitze, als die Verteilungszahl in seiner Einwohnerzahl enthalten ist.
+
+<sup>2</sup> Die restlichen Sitze werden an die Wahlkreise mit den grössten Restzahlen verteilt. Erreichen mehrere Wahlkreise die gleiche Restzahl, so entscheidet das Los.
 
 # 5. Die Vorbereitung der Wahlen und Abstimmungen
 
@@ -278,7 +286,7 @@ beschliesst:
 <sup>1</sup> Die Stimmberechtigten sind vor dem Wahl- oder Abstimmungstag spätestens einzuberufen:
 
 - a) bei Nationalratswahlen am 11. letzten, bei den übrigen Proporzwahlen am 9. letzten Samstag;
-- b)\* bei Majorzwahlen zum ersten Wahltag am 7. letzten Samstag; gleichzeitig mit dem ersten Wahlgang ist der zweite Wahlgang anzusetzen. Der zweite Wahlgang findet frühestens 4 Wochen nach dem ersten Wahlgang statt;
+- b)\* bei Majorzwahlen zum ersten Wahltag am 7. letzten Samstag; gleichzeitig mit dem ersten Wahlgang ist der zweite Wahlgang anzusetzen. Der zweite Wahlgang der Ständeratswahlen findet spätestens innert 5 Wochen statt.
 - c) bei eidgenössischen, kantonalen und kommunalen Abstimmungen am 6. letzten Samstag.
 
 ###### § 32 III. Publikation
@@ -302,9 +310,9 @@ beschliesst:
 
 ###### § 34 I. Proporzwahlen 1. Eingabestelle und Wahlanmeldeschluss
 
-<sup>1</sup> Die Wahlvorschläge müssen jeweils bis 17 00 Uhr eintreffen;
+<sup>1</sup> Die Wahlvorschläge müssen jeweils bis 17.00 Uhr eintreffen;\*
 
-- a) bei der Staatskanzlei spätestens am 9. letzten Montag vor dem Wahltag für die Nationalratswahlen;
+- a)\* bei der Staatskanzlei spätestens am 10. letzten Montag vor dem Wahltag für die Nationalratswahlen;
 - b) beim Oberamt nach dem veröffentlichten Wahlkalender, spätestens aber am 7. letzten Montag für die Kantonsratswahlen und die regionalen Wahlen;
 - c) bei der Gemeindeverwaltung nach dem veröffentlichten Wahlkalender, spätestens aber am 7. letzten Montag für die kommunalen Wahlen.
 
@@ -338,9 +346,11 @@ beschliesst:
 
 <sup>2</sup> Die Vertretung und, wenn diese verhindert ist, die Stellvertretung, sind berechtigt und verpflichtet, im Namen der unterzeichnenden Personen die zur Beseitigung von Anständen erforderlichen Erklärungen rechtsverbindlich abzugeben.
 
-###### § 40 f) Formular
+###### § 40 f) Formular und Stimmrechtsbescheinigungen\*
 
 <sup>1</sup> Für die Einreichung von Wahlvorschlägen ist das von der Staatskanzlei zur Verfügung gestellte Formular zu verwenden.
+
+<sup>2</sup> Für jeden Kandidaten und jede Kandidatin ist eine Stimmrechtsbescheinigung der Wohnsitzgemeinde beizulegen. Ausgenommen davon sind bisherige Ratsmitglieder.\*
 
 ###### § 41 II. Majorzwahlen 1. Vakante Stelle a) Ausschreibung Anmeldefrist
 
@@ -366,6 +376,8 @@ beschliesst:
 
 <sup>3</sup> Die Anmeldungen sind für kantonale Majorzwahlen bei der Staatskanzlei, für regionale Wahlen beim Oberamt und für kommunale Wahlen bei der Gemeindeverwaltung einzureichen.
 
+<sup>4</sup> Für Formular und Stimmrechtsbescheinigungen gilt § 40.\*
+
 ###### § 44 d) Teilnahme an der Wahl
 
 <sup>1</sup> Es dürfen sich nur Kandidaten und Kandidatinnen an der Wahl beteiligen, die sich innert der Frist angemeldet haben.
@@ -380,11 +392,11 @@ beschliesst:
 
 ###### § 46\* 3. Zweiter Wahlgang
 
-<sup>1</sup> Am zweiten Wahlgang nehmen die nicht gewählten Kandidaten und Kandidatinnen des ersten Wahlganges teil, welche mindestens 5% der gültigen Stimmen erhalten haben. Vorbehalten bleiben Absätze 2 und 3.
+<sup>1</sup> Am zweiten Wahlgang nehmen die nicht gewählten Kandidaten und Kandidatinnen des ersten Wahlganges teil, deren Stimmenzahl mehr als 10% der gültigen Wahlzettel beträgt. Vorbehalten bleiben Absätze 2 und 3.\*
 
-<sup>2</sup> Ein Rückzug der Kandidatur ist der Eingabestelle spätestens bis zum Mittwoch nach dem Wahltag, 17.00 Uhr, schriftlich mitzuteilen.
+<sup>2</sup> Ein Rückzug der Kandidatur ist der Eingabestelle spätestens bis am Dienstag nach dem Wahltag, 17.00 Uhr, schriftlich mitzuteilen.\*
 
-<sup>3</sup> Zieht eine Person ihre Kandidatur zurück, können sich neue Kandidaten und Kandidatinnen zur Wahl anmelden. Die Anmeldung erfolgt nach § 43 und ist bis zum übernächsten Montag nach dem Wahltag, 17.00 Uhr, bei der Eingabestelle einzureichen.
+<sup>3</sup> Bei einem Rückzug der Kandidatur kann die Partei oder Gruppierung, zu welcher sich die verzichtende Person bekannt hat, einen Ersatz vorschlagen. Der Wahlvorschlag erfolgt nach § 43 und ist spätestens bis am Dienstag nach dem Wahltag, 17.00 Uhr, bei der Eingabestelle einzureichen.\*
 
 <sup>4</sup> Steht keine Person mehr zur Wahl, hat die Einberufungsbehörde den Wahltag zu verschieben, einen Anmeldetermin für neue Kandidaten und Kandidatinnen festzusetzen und die Stimmberechtigten erneut zum zweiten Wahlgang einzuberufen. Die Anmeldung zur Wahl erfolgt nach § 43 und ist bis zum Anmeldetermin bei der Eingabestelle einzureichen.
 
@@ -482,7 +494,9 @@ beschliesst:
 
 ###### § 58 III. Lieferung
 
-<sup>1</sup> Die Staatskanzlei liefert den Gemeinden kostenlos die vom Kanton herzustellenden Wahl- und Stimmzettel bis zum 5. letzten Freitag vor dem Wahl- und Abstimmungstag.
+<sup>1</sup> Die Staatskanzlei liefert den Gemeinden kostenlos die vom Kanton herzustellenden Wahl- und Stimmzettel bis zum 5. letzten Montag vor dem Wahl- und Abstimmungstag.\*
+
+<sup>2</sup> Für die Zweitwahlgänge wird die Frist von der Einberufungsbehörde festgelegt.\*
 
 ## 5.5. Die Zustellkuverts
 
@@ -502,7 +516,11 @@ beschliesst:
 
 <sup>1</sup> Die Einwohnergemeinden stellen den Stimmberechtigten das amtliche Wahl- und Stimmaterial zu.
 
+<sup>1<sup>bis</sup></sup> Finden Zweitwahlgänge innert 5 Wochen nach dem Wahltag statt, ist das Wahlmaterial per A-Post oder Boten zuzustellen.\*
+
 <sup>2</sup> Propagandamaterial in Abstimmungsfragen darf nicht zugestellt werden.
+
+<sup>3</sup> Das Wahl- und Stimmmaterial für die Stimmberechtigten im Ausland wird von der kantonalen Drucksachenverwaltung versandt.\*
 
 ###### § 62 3. Zustellfrist
 
@@ -510,21 +528,23 @@ beschliesst:
 
 <sup>2</sup> Ein abweichender Termin ist in der Einberufung zum Urnengang festzulegen.
 
+<sup>3</sup> Trifft das Stimm- und Wahlmaterial trotz rechtzeitigem Versand in der Schweiz zu spät bei der stimmberechtigten Person im Ausland ein oder trifft das Zustellkuvert zu spät bei der Stimmrechtsgemeinde ein, können daraus keine Rechtsfolgen abgeleitet werden.\*
+
 # 6. Wahlpropagandamaterial von Parteien, Gruppen, Kandidaten und Kandidatinnen
 
 ###### § 63 Zustellung des Wahlpropagandamaterials durch die Gemeinden a) Pflicht zur unentgeltlichen Zustellung
 
-<sup>1</sup> Die Einwohnergemeinden sind verpflichtet, das ihnen bei den eidgenössischen, kantonalen, regionalen und kommunalen Wahlen frist- und formgerecht übermittelte Wahlpropagandamaterial unentgeltlich den Stimmberechtigten zuzustellen.
+<sup>1</sup> Die Einwohnergemeinden sind verpflichtet, das ihnen bei den eidgenössischen, kantonalen, regionalen und kommunalen Wahlen frist- und formgerecht übermittelte Wahlpropagandamaterial unentgeltlich den Stimmberechtigten zuzustellen. Für Zweitwahlgänge der Ständeratswahlen wird kein Propagandamaterial versandt.\*
 
 <sup>2</sup> Die gleiche Verpflichtung obliegt, im Bereiche ihrer eigenen Wahlen, den Bürger- und Kirchgemeinden.
 
 ###### § 64 b) Berechtigung
 
-<sup>1</sup> Das Recht zum Versand eines Prospektes durch die Gemeinden steht bei Proporzwahlen jeder politischen Partei beziehungsweise jeder Gruppe zu, die eine Liste eingereicht hat. Bei Majorzwahlen steht das Recht den Kandidaten und Kandidatinnen sowie den sie vertretenden Gruppen zu.
+<sup>1</sup> Das Recht zum Versand eines Prospektes durch die Gemeinden steht bei Proporzwahlen jeder politischen Partei beziehungsweise jeder Gruppierung zu, die eine Liste eingereicht hat. Bei Majorzwahlen steht das Recht den Kandidaten und Kandidatinnen oder ihrer Partei beziehungsweise Gruppierung zu.\*
 
 ###### § 65 c) Eingabefrist
 
-<sup>1</sup> Das Wahlpropagandamaterial ist bis spätestens am 5. letzten Freitag, 17.00 Uhr, vor dem Wahltag bei den Gemeindeverwaltungen einzureichen. Für zweite Wahlgänge legt die Einberufungsbehörde die Eingabefrist fest.\*
+<sup>1</sup> Das Wahlpropagandamaterial ist spätestens bis am 5. letzten Montag vor dem Wahltag, 12.00 Uhr, bei den Gemeindeverwaltungen einzureichen.\*
 
 <sup>1<sup>bis</sup></sup> Ein abweichender Termin ist in der Einberufung zum Urnengang festzulegen.\*
 
@@ -532,9 +552,13 @@ beschliesst:
 
 ###### § 66 d) Zustellfrist
 
-<sup>1</sup> Das Wahlpropagandamaterial ist den Stimmberechtigten bis spätestens am 4. letzten Samstag vor dem Wahltag zuzustellen. Für zweite Wahlgänge legt die Einberufungsbehörde die Zustellfrist fest; die Frist für die briefliche Stimmabgabe darf bis auf eine Woche verkürzt werden.\*
+<sup>1</sup> Das Wahlpropagandamaterial ist den Stimmberechtigten spätestens bis am 4. letzten Samstag vor dem Wahltag zuzustellen.\*
 
 <sup>2</sup> Ein abweichender Termin ist in der Einberufung zum Urnengang festzulegen.
+
+###### § 66<sup>bis</sup>\* Richtlinien zum Aufstellen von Wahl- und Abstimmungsplakaten
+
+<sup>1</sup> Der Regierungsrat kann mittels Verordnung Richtlinien zum bewilligungsfreien Aufstellen von Wahl- und Abstimmungsplakaten erlassen.
 
 # 7. Stille Wahlen
 
@@ -702,11 +726,22 @@ beschliesst:
 
 ###### § 91<sup>bis</sup>\* Elektronische Wahl- und Stimmabgabe
 
-<sup>1</sup> Der Regierungsrat kann mit der Genehmigung des Bundesrates und im Einvernehmen mit interessierten Gemeinden örtlich, zeitlich und sachlich begrenzte Versuche zur elektronischen Wahl- und Stimmabgabe zulassen.
+<sup>1</sup> Die Wahl- und Stimmabgabe kann auf elektronischem Weg ausgeübt werden, wenn die technischen und organisatorischen Voraussetzungen für eine gesetzeskonforme Durchführung erfüllt sind und die Zulassung durch den Bund erfolgt ist.\*
 
 <sup>2</sup> Die Kontrolle der Wahl- und Stimmberechtigung, das Wahl- und Stimmgeheimnis und die Erfassung aller Stimmen müssen gewährleistet und Missbräuche ausgeschlossen bleiben.
 
-<sup>3</sup> Der Regierungsrat regelt die Einzelheiten. Er kann soweit nötig von den Bestimmungen dieses Gesetzes abweichen.
+<sup>3</sup> Die Staatskanzlei organisiert und leitet die elektronische Wahl- und Stimmabgabe. Sie kann diese örtlich, zeitlich und sachlich eingrenzen. Der Einbezug von Stimmberechtigten, die im Kanton Solothurn wohnhaft sind, erfolgt im Einverständnis der betreffenden Gemeinde.\*
+
+<sup>4</sup> Wird eine Stimme zugleich brieflich und elektronisch abgegeben, gilt die vom Wahlbüro zuerst registrierte Stimmabgabe, die andere bleibt unberücksichtigt.\*
+
+<sup>5</sup> Die Stimmabgabe ist ungültig, wenn sie\*
+
+- a) nicht in der vorgesehenen Form und Verschlüsselung erfolgt;
+- b) nicht bis zur Schliessung der elektronischen Urne am Samstag vor dem Urnengang, 12.00 Uhr (MEZ), eintrifft;
+- c) nicht entschlüsselt und gelesen werden kann;
+- d) missbräuchlich erfolgt ist.
+
+<sup>6</sup> Die Staatskanzlei ist zuständig für die Entschlüsselung der elektronischen Urne. \*
 
 # 9. Die Feststellung und Auswertung der Ergebnisse
 
@@ -714,7 +749,9 @@ beschliesst:
 
 ###### § 92 I. Grundsätze
 
-<sup>1</sup> Die Ergebnisse der an den Vortagen persönlich oder brieflich abgegebenen Wahl- und Stimmzettel werden am Wahl- oder Abstimmungstag in einem vom Wahllokal getrennten Raum festgestellt.\*
+<sup>1</sup> Die Ergebnisse der brieflich abgegebenen Wahl- und Stimmzettel können am Vortag des Urnenganges ab 18.00 Uhr ermittelt werden. Die Ergebnisse der elektronisch oder an der Urne abgegebenen Wahl- und Stimmzettel werden frühestens am Wahl- bzw. Abstimmungssonntag ab 08.00 Uhr ermittelt.\*
+
+<sup>1<sup>bis</sup></sup> Die Vorbereitungs- und Auszählarbeiten sind in einem vom Wahllokal getrennten Raum auszuführen.\*
 
 <sup>2</sup> Die Meldung von Zwischenergebnissen und Trends ist nicht gestattet.
 
@@ -745,6 +782,7 @@ beschliesst:
 - a) wenn ein Kandidatenname nicht eindeutig zugeordnet werden kann oder unleserlich ist;
 - b)\* wenn die Stimme für eine nicht wählbare Person abgegeben wird; vorbehalten bleibt § 97<sup>bis</sup>;
 - c) wenn bei Proporzwahlen ein Kandidatenname mehr als doppelt angeführt wurde.
+- d)\* wenn bei Majorzwahlen ein Kandidatenname doppelt aufgeführt wurde.
 
 ###### § 96 2. Zusatzstimmen und leere Stimmen
 
@@ -768,7 +806,7 @@ beschliesst:
 
 ###### § 97<sup>bis</sup>\* Stimmen für Verstorbene und Weggezogene
 
-<sup>1</sup> Stimmen für Kandidaten und Kandidatinnen, deren Wählbarkeit nach dem Anmeldeverfahren infolge Tod oder Wegzug entfällt, werden als Kandidatenstimmen gezählt.[^4]
+<sup>1</sup> Stimmen für Kandidaten und Kandidatinnen, deren Wählbarkeit nach dem Anmeldeverfahren infolge Tod oder Wegzug entfällt, werden als Kandidatenstimmen gezählt.[^4]\*
 
 ###### § 98 V. Protokolle-, Wahl- und Stimmzettelpakete
 
@@ -805,6 +843,8 @@ beschliesst:
 ###### § 103 II. Die Staatskanzlei
 
 <sup>1</sup> Bei den eidgenössischen und kantonalen Wahlen und Abstimmungen stellt die Staatskanzlei auf Grund der Bezirksergebnisse das kantonale Ergebnis fest.
+
+<sup>2</sup> Bei einem sehr knappen Wahl- oder Abstimmungsergebnis wird nur dann nachgezählt, wenn Unregelmässigkeiten glaubhaft gemacht werden, die nach Art und Umfang geeignet sind, das Ergebnis wesentlich zu beeinflussen.\*
 
 ## 9.3. Die Überprüfung der Wahl- und Stimmzettelpakete
 
@@ -881,7 +921,7 @@ beschliesst:
 
 <sup>1</sup> Bei den Majorzwahlen gilt im ersten Wahlgang das absolute Mehr.
 
-<sup>2</sup> Bei der Berechnung des absoluten Mehrs fallen die leeren Stimmen mit in Betracht. Die Gesamtzahl der gültigen und leeren Stimmen wird durch zwei geteilt; die nächsthöhere ganze Zahl stellt das absolute Mehr dar.
+<sup>2</sup> Bei der Berechnung des absoluten Mehrs fallen die leeren Stimmen mit in Betracht. Die Gesamtzahl der gültigen und leeren Stimmen wird durch die Anzahl der zu wählenden Behördenmitglieder geteilt und das Ergebnis halbiert; die nächsthöhere ganze Zahl stellt das absolute Mehr dar.\*
 
 <sup>3</sup> Gewählt sind die Kandidaten oder Kandidatinnen, welche das absolute Mehr erreicht haben. Haben mehr Kandidaten oder Kandidatinnen das absolute Mehr erreicht, als Stellen zu besetzen sind, so sind die Kandidaten oder Kandidatinnen mit den höchsten Stimmenzahlen gewählt.
 
@@ -942,7 +982,7 @@ beschliesst:
 
 ###### § 121 III. Publikationen
 
-<sup>1</sup> Die Ergebnisse der Wahlen und die Erwahrung der Abstimmungsergebnisse sind mit den Abstimmungszahlen zu veröffentlichen; ebenso die Validierung durch den Kantonsrat. Die übrigen Validierungsakte sind nur zu publizieren, wenn ein Wahlergebnis nicht validiert werden kann.
+<sup>1</sup> Die Ergebnisse der Wahlen und die Validierung sowie die Abstimmungsergebnisse und die Erwahrung sind zu publizieren.\*
 
 # 11. Die Aufbewahrung der Zählbögen, Wahl- und Stimmzettelpakete, Wahlvorschläge und Protokolle
 
@@ -983,6 +1023,8 @@ beschliesst:
 <sup>3</sup> Der oder die Vorgeschlagene gilt als in stiller Wahl gewählt.
 
 <sup>4</sup> Kommt auf diese Weise kein Vorschlag zustande, so hat eine Ersatzwahl zu erfolgen, und zwar nach dem Majorzwahlverfahren, wenn es sich um ein einziges Mandat handelt, und nach dem Proporzwahlverfahren, wenn gleichzeitig mehrere Kandidaten oder Kandidatinnen zu wählen sind.
+
+<sup>4<sup>bis</sup></sup> Die für eine Ersatzwahl Vorgeschlagenen gelten als in stiller Wahl gewählt, wenn nicht mehr Kandidaten oder Kandidatinnen zur Wahl vorgeschlagen werden als Stellen zu besetzen sind.\*
 
 <sup>5</sup> Die Namen der Gewählten sind von der Eingabestelle zu publizieren.
 
@@ -1031,7 +1073,7 @@ beschliesst:
 
 ###### § 132 2. Unterstützung durch Stimmberechtigte a) Unterzeichnung
 
-<sup>1</sup> Wer ein Initiativbegehren unterstützen will, muss die Unterschriftenliste handschriftlich und leserlich mit Name, Vorname, Jahrgang und Adresse ausfüllen und seine eigenhändige Unterschrift beifügen.
+<sup>1</sup> Wer ein Initiativbegehren unterstützen will, muss die Unterschriftenliste handschriftlich und leserlich mit Name, Vornamen, Geburtsdatum und Adresse ausfüllen und seine eigenhändige Unterschrift beifügen.\*
 
 <sup>2</sup> Das gleiche Initiativbegehren darf nur einmal unterzeichnet werden. Die Unterzeichnung im Namen Dritter ist untersagt.
 
@@ -1224,6 +1266,16 @@ beschliesst:
 
 <sup>4</sup> Das Bundesrecht findet sinngemäss ergänzende Anwendung.
 
+###### § 152<sup>bis</sup>\* Stellungnahme des Initiativ- oder Referendumskomitees
+
+<sup>1</sup> Den Abstimmungserläuterungen zu Initiativen und Referenden wird die Stellungnahme des Urheberkomitees beigefügt.
+
+<sup>2</sup> Die Staatskanzlei legt Form und Umfang der Stellungnahme sowie den Zeitpunkt ihrer Einreichung fest.
+
+<sup>3</sup> Sie kann Stellungnahmen zurückweisen, insbesondere wenn diese ehrverletzende, wahrheitswidrige oder zu umfangreiche Äusserungen enthalten.
+
+<sup>4</sup> Verweise auf elektronische Quellen dürfen in die Abstimmungserläuterungen nur aufgenommen werden, wenn der Verfasser oder die Verfasserin schriftlich erklärt, dass diese Quellen keine rechtswidrigen Inhalte enthalten und nicht zu Publikationen rechtswidrigen Inhalts führen.
+
 ###### § 153 6. Volksabstimmung
 
 <sup>1</sup> Wenn das Referendum zustande gekommen ist, wird den Stimmberechtigten die Frage vorgelegt: Wollen Sie den Kantonsratsbeschluss «... (Titel)...» vom ... annehmen?
@@ -1274,7 +1326,7 @@ beschliesst:
 
 ###### § 160\* 2. Frist
 
-<sup>1</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tag nach Veröffentlichung der Ergebnisse im kantonalen Amtsblatt eingeschrieben einzureichen.
+<sup>1</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tag nach Veröffentlichung der Ergebnisse eingeschrieben einzureichen.\*
 
 ###### § 161 3. Inhalt der Beschwerdeschrift
 
@@ -1449,6 +1501,49 @@ GS 93, 1060
 | 29.10.2008 | 01.01.2009 | § 167 Abs. 1 | geändert | - |
 | 29.10.2008 | 01.01.2009 | § 167 Abs. 2 | geändert | - |
 | 25.01.2012 | 01.01.2013 | § 4 Abs. 1 | geändert | GS 2012, 8 |
+| 28.01.2015 | 01.08.2015 | § 5 Abs. 1, a) | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 5 Abs. 1, c) | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 9 Abs. 2 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 23<sup>bis</sup> Abs. 5 | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 28 | Sachüberschrift geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 28 Abs. 1 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | Titel 4. | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 29<sup>bis</sup> | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 31 Abs. 1, b) | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 34 Abs. 1 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 34 Abs. 1, a) | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 40 | Sachüberschrift geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 40 Abs. 2 | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 43 Abs. 4 | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 46 Abs. 1 | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 46 Abs. 2 | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 46 Abs. 3 | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 58 Abs. 1 | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 58 Abs. 2 | eingefügt | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 61 Abs. 1<sup>bis</sup> | eingefügt | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 61 Abs. 3 | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 62 Abs. 3 | eingefügt | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 63 Abs. 1 | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 64 Abs. 1 | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 65 Abs. 1 | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 66 Abs. 1 | geändert | GS 2015, 3 |
+| 28.01.2015 | 01.08.2015 | § 66<sup>bis</sup> | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 91<sup>bis</sup> Abs. 1 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 91<sup>bis</sup> Abs. 3 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 91<sup>bis</sup> Abs. 4 | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 91<sup>bis</sup> Abs. 5 | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 91<sup>bis</sup> Abs. 6 | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 92 Abs. 1 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 92 Abs. 1<sup>bis</sup> | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 95 Abs. 1, d) | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 97<sup>bis</sup> Abs. 1 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 103 Abs. 2 | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 113 Abs. 2 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 121 Abs. 1 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 127 Abs. 4<sup>bis</sup> | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 132 Abs. 1 | geändert | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 152<sup>bis</sup> | eingefügt | GS 2015, 2 |
+| 28.01.2015 | 01.08.2015 | § 160 Abs. 1 | geändert | GS 2015, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1457,22 +1552,49 @@ GS 93, 1060
 | Erlass | 22.09.1996 | 01.01.1997 | Erstfassung | GS 93, 1060 |
 | § 4 Abs. 1 | 25.01.2012 | 01.01.2013 | geändert | GS 2012, 8 |
 | § 5 Abs. 1 | 26.01.2005 | 01.06.2005 | geändert | - |
+| § 5 Abs. 1, a) | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 5 Abs. 1, c) | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 9 Abs. 2 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
 | § 23<sup>bis</sup> | 06.12.2006 | 01.05.2007 | eingefügt | - |
+| § 23<sup>bis</sup> Abs. 5 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
+| § 28 | 28.01.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 2 |
+| § 28 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
 | § 28<sup>bis</sup> | 28.01.2004 | 01.08.2004 | eingefügt | - |
 | Titel 3.7. | 28.01.2004 | 01.08.2004 | eingefügt | - |
 | § 28<sup>ter</sup> | 28.01.2004 | 01.08.2004 | eingefügt | - |
+| Titel 4. | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 29<sup>bis</sup> | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 31 Abs. 1, b) | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 31 Abs. 1, b) | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 34 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 34 Abs. 1, a) | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
 | § 36 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 38 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 40 | 28.01.2015 | 01.08.2015 | Sachüberschrift geändert | GS 2015, 2 |
+| § 40 Abs. 2 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 43 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 43 Abs. 4 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 46 | 28.01.2004 | 01.08.2004 | totalrevidiert | - |
+| § 46 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 46 Abs. 2 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 46 Abs. 3 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
 | § 53 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 54 Abs. 4 | 28.01.2004 | 01.08.2004 | eingefügt | - |
 | § 56 | 28.01.2004 | 01.08.2004 | totalrevidiert | - |
+| § 58 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 58 Abs. 2 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 3 |
+| § 61 Abs. 1<sup>bis</sup> | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 3 |
+| § 61 Abs. 3 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 62 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 62 Abs. 3 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 3 |
+| § 63 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 64 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
 | § 65 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 65 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
 | § 65 Abs. 1<sup>bis</sup> | 28.01.2004 | 01.08.2004 | eingefügt | - |
 | § 66 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 66 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 3 |
+| § 66<sup>bis</sup> | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 70 Abs. 2 | 28.01.2004 | 01.08.2004 | eingefügt | - |
 | § 76 Abs. 2 | 28.01.2004 | 01.08.2004 | aufgehoben | - |
 | § 79 Abs. 2 | 28.01.2004 | 01.08.2004 | eingefügt | - |
@@ -1483,10 +1605,24 @@ GS 93, 1060
 | § 83 Abs. 3 | 06.12.2006 | 01.05.2007 | eingefügt | - |
 | § 86 Abs. 1 | 06.12.2006 | 01.05.2007 | geändert | - |
 | § 91<sup>bis</sup> | 28.01.2004 | 01.08.2004 | eingefügt | - |
+| § 91<sup>bis</sup> Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 91<sup>bis</sup> Abs. 3 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 91<sup>bis</sup> Abs. 4 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
+| § 91<sup>bis</sup> Abs. 5 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
+| § 91<sup>bis</sup> Abs. 6 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 92 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 92 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 92 Abs. 1<sup>bis</sup> | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 95 Abs. 1, b) | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 95 Abs. 1, d) | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 97<sup>bis</sup> | 28.01.2004 | 01.08.2004 | eingefügt | - |
+| § 97<sup>bis</sup> Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 103 Abs. 2 | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
+| § 113 Abs. 2 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
+| § 121 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
 | § 127 Abs. 2 | 06.12.2006 | 01.05.2007 | eingefügt | - |
+| § 127 Abs. 4<sup>bis</sup> | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
+| § 132 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
 | § 137 Abs. 3 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 137 Abs. 4 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 137 Abs. 5 | 28.01.2004 | 01.08.2004 | aufgehoben | - |
@@ -1500,9 +1636,11 @@ GS 93, 1060
 | § 148 Abs. 1, d) | 03.09.2003 | 01.01.2005 | eingefügt | - |
 | § 148 Abs. 2, b) | 28.01.2004 | 01.08.2004 | aufgehoben | - |
 | § 152 Abs. 2 | 28.01.2004 | 01.08.2004 | geändert | - |
+| § 152<sup>bis</sup> | 28.01.2015 | 01.08.2015 | eingefügt | GS 2015, 2 |
 | § 157 | 28.01.2004 | 01.08.2004 | totalrevidiert | - |
 | § 157 Abs. 1 | 29.10.2008 | 01.01.2009 | geändert | - |
 | § 160 | 28.01.2004 | 01.08.2004 | totalrevidiert | - |
+| § 160 Abs. 1 | 28.01.2015 | 01.08.2015 | geändert | GS 2015, 2 |
 | § 162 | 28.01.2004 | 01.08.2004 | Sachüberschrift geändert | - |
 | § 162 Abs. 1 | 28.01.2004 | 01.08.2004 | geändert | - |
 | § 162<sup>bis</sup> | 28.01.2004 | 01.08.2004 | eingefügt | - |
@@ -1517,7 +1655,7 @@ GS 93, 1060
 [^1]: BGS 111.1.
 [^2]: Bezeichnung im ganzen Erlass Fassung vom 03.09.2003 (WoV-Gesetz).
 [^3]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^4]: Gilt nicht für Nationalratswahlen (s. § 1 GpR).
+[^4]: Für die Nationalratswahlen gilt Art. 36 Bundesgesetz über die politischen Rechte.
 [^5]: BGS 614.11.
 [^6]: BGS 111.1.
 [^7]: BGS 121.1.
