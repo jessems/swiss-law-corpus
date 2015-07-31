@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 411.600"
 title: "Ordnung für die Schulen der Gemeinden Bettingen und Riehen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/21584/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/21586/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4921"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Schulordnung
 
 Ordnung für die Schulen der Gemeinden Bettingen und
 Riehen (Schulordnung)
-Vom 25. März 2009 (Stand 1. Januar 2014)
+Vom 25. März 2009 (Stand 1. August 2015)
 Der Einwohnerrat Riehen
 erlässt, auf Antrag des Gemeinderats und der Sachkommission für
 Bildung, Soziales und Sport (BSS) sowie gestützt auf §§ 2, 4, 16, 23
@@ -418,8 +418,8 @@ Lohnentwicklung.
 
 Lohnentwicklung
 
-In Abweichung von § 9 der Lohnordnung entwickelt sich das individuelle Gehalt der Lehrpersonen unter Berücksichtigung des jährlichen Zuwachses an Erfahrung auf der mittleren Lohnkurve (C) des
-jeweiligen Anforderungsniveaus gemäss Lohnordnung.
+Das individuelle Gehalt von Lehrpersonen entwickelt sich gemäss §
+9 Abs. 2 der Lohnordnung. 14)
 1
 
 § 26.
@@ -429,16 +429,17 @@ Zuschläge und Vergütungen
 
 Die §§ 15 und 16 der Lohnordnung sind nicht anwendbar.
 
+§ 22 in der Fassung von Ziff. II des ERB vom 25. 9. 2013 (wirksam seit 1. 1.
+2014; Wirksamkeit berichtigt, siehe KtBl 2014 I 165).
+§ 23 Abs. 1 in der Fassung von Ziff. II des ERB vom 25. 9. 2013 (wirksam seit
+1. 1. 2014; Wirksamkeit berichtigt, siehe KtBl 2014 I 165).
+14)
+Fassung vom 29. April 2015, wirksam seit 1. August 2015 (KB 09.05.2015)
 12)
 
 13)
 
 6
-
-§ 22 in der Fassung von Ziff. II des ERB vom 25. 9. 2013 (wirksam seit 1. 1.
-2014; Wirksamkeit berichtigt, siehe KtBl 2014 I 165).
-§ 23 Abs. 1 in der Fassung von Ziff. II des ERB vom 25. 9. 2013 (wirksam seit
-1. 1. 2014; Wirksamkeit berichtigt, siehe KtBl 2014 I 165).
 
 RiE 411.600
 
@@ -454,17 +455,17 @@ Die Stellvertretung von Lehrpersonen ist nach Möglichkeit Lehrpersonen mit ents
 Stellvertretung durch eine externe Lehrperson wahrgenommen werden.
 2bis
 Nur in Ausnahmefällen wird eine Fachperson Logopädie oder
-Psychomotorik für eine Stellvertretung eingesetzt. 14)
+Psychomotorik für eine Stellvertretung eingesetzt. 15)
 3
 Externe Lehrpersonen als Stellvertretungen werden privatrechtlich
 angestellt. Dauert die Stellvertretung mehr als zwei Monate, wird ein
 öffentlichrechtliches Arbeitsverhältnis vereinbart.
 4
 In Ausnahmefällen kann eine Aushilfe ohne entsprechenden Abschluss die Stellvertretung einer Lehrperson übernehmen. Diese Stellvertretung wird privatrechtlich vereinbart, sofern die Aushilfe nicht
-schon in den Gemeindeschulen tätig ist. 15)
+schon in den Gemeindeschulen tätig ist. 16)
 5
 Der Gemeinderat regelt die Lohnansätze für Stellvertretungen und
-Aushilfen in einem Reglement. 16)
+Aushilfen in einem Reglement. 17)
 1
 
 § 28.
@@ -482,22 +483,24 @@ Der Gemeinderat regelt das Weitere in einem Reglement.
 1
 
 (IV.)4. Besondere personal- und lohnrechtliche Regelungen für
-Fachpersonen Logopädie und Psychomotorik 17)
-§ 28a. 18)
-Die §§ 20 Abs. 1, 21 und 22 sowie 24 bis 26 und 28 gelten auch für die
-Fachpersonen Logopädie und Psychomotorik.
+Fachpersonen Logopädie und Psychomotorik 18)
+§ 28a. 19)
+Die §§ 20 Abs. 1 und 21 sowie die §§ 24 bis 26 und 28 gelten auch für
+die Fachpersonen Logopädie und Psychomotorik. 20)
 1
 
 § 27 Abs. 2bis eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
 § 27 Abs. 4 geändert durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
-16)
-§ 27 Abs. 5 geändert durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
 17)
-Titel 4 eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
+§ 27 Abs. 5 geändert durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
 18)
+Titel 4 eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
+19)
 § 28a eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
-14)
+20)
+Fassung vom 29. April 2015, wirksam seit 1. August 2015 (KB 09.05.2015)
 15)
+16)
 
 7
 
@@ -530,8 +533,8 @@ b)
 die Arbeitszeit von Lehrpersonen mit einem besonderen Auftrag;
 c)
 die ausserordentliche Entlastung;
-d) 19) die Weiterbildung der Lehrpersonen und Fachpersonen;
-e) 20) das Bearbeiten von Personendaten von Lehrpersonen, Fachpersonen, Mitarbeiterinnen und Mitarbeitern der Schulverwaltung sowie Schülerinnen und Schülern.
+d) 21) die Weiterbildung der Lehrpersonen und Fachpersonen;
+e) 22) das Bearbeiten von Personendaten von Lehrpersonen, Fachpersonen, Mitarbeiterinnen und Mitarbeitern der Schulverwaltung sowie Schülerinnen und Schülern.
 1
 
 VII. Rechtsmittel
@@ -555,9 +558,9 @@ kantonalen Bestimmungen Rekurs an den Regierungsrat ergriffen
 werden.
 1
 
-19)
+21)
 
-20)
+22)
 
 8
 
@@ -647,7 +650,7 @@ Gemeindeschulen die Ordnungsbussen gemäss kantonalem Recht, sobald der Kanton e
 1
 
 (VIII.)2. Einreihung des Personals der Gemeindeschulen im
-Rahmen der Kommunalisierung der Primarschulen 21)
+Rahmen der Kommunalisierung der Primarschulen 23)
 § 38.
 
 Erstmalige Einreihung und Lohnentwicklung der Mitarbeiterinnen und Mitarbeiter der Schulverwaltung
@@ -684,7 +687,7 @@ Führt die erstmalige Zuordnung einer Lehrperson gemäss § 39 zur
 Positionierung über der Lohnkurve C des zutreffenden Anforderungsniveaus, ergibt sich eine Besitzstandssituation.
 1
 
-21)
+23)
 
 Titel 2 in der Fassung des ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 
@@ -740,12 +743,12 @@ Besitzstand Dienstaltersjahre
 Lehrpersonen und Mitarbeiterinnen und Mitarbeitern, welche bis
 zum Zeitpunkt der Übernahme der Primarschulen beim Kanton Basel-Stadt oder der Gemeinde Bettingen angestellt waren, werden die
 Dienstaltersjahre gemäss kantonalem Lohngesetz vom 18. Januar
-1985 22) oder der Personalordnung der Gemeinde Bettingen vom 19.
-November 1985 23) für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
+1985 24) oder der Personalordnung der Gemeinde Bettingen vom 19.
+November 1985 25) für die Berechnung der Treueprämie gemäss Lohnordnung voll angerechnet.
 1
 
-22)
-23)
+24)
+25)
 
 SG 164.100.
 BeE 162.100.
@@ -771,9 +774,9 @@ Der Besitzstand für das Dienstaltersgeschenk gemäss § 31 des kantonalen Lohng
 1
 
 (VIII.)3. Übernahme von Lehrpersonen im Rahmen der
-Schulharmonisierung 24)
-A. Beim Kanton unbefristet angestellte Lehrpersonen 25)
-§ 45a. 26)
+Schulharmonisierung 26)
+A. Beim Kanton unbefristet angestellte Lehrpersonen 27)
+§ 45a. 28)
 
 Grundsatz Besitzstand
 
@@ -799,11 +802,11 @@ angestellt werden.
 
 Titel 3 eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011), da durch wurde der bisherige Titel 3. zu Titel 4.
 Titel A eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
-26)
+28)
 § 45a eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
-24)
+26)
 
-25)
+27)
 
 12
 
@@ -811,12 +814,12 @@ RiE 411.600
 
 Schulordnung
 
-§ 45b. 27)
+§ 45b. 29)
 
 Besitzstand Entlöhnung
 
 Wird Lehrpersonen gemäss § 45a Besitzstand gewährt, so werden sie
-für die Schuljahre 2011/2012 bis 2020/2021 gemäss § 4a der Verordnung betreffend Mischpensen 28) bzw. gemäss der Lohnklasse und Stufe des Kantons entlöhnt, in welcher sie im Zeitpunkt der Übernahme
+für die Schuljahre 2011/2012 bis 2020/2021 gemäss § 4a der Verordnung betreffend Mischpensen 30) bzw. gemäss der Lohnklasse und Stufe des Kantons entlöhnt, in welcher sie im Zeitpunkt der Übernahme
 durch die Gemeindeschulen eingereiht waren.
 2
 Der individuelle Lohn entwickelt sich für die Schuljahre 2011/2012
@@ -829,7 +832,7 @@ Entlöhnung der Lohnkurve C des zutreffenden Anforderungsniveaus
 gemäss Lohnordnung der Gemeinde Riehen entspricht.
 1
 
-§ 45c. 29)
+§ 45c. 31)
 
 Teuerungsausgleich
 
@@ -840,7 +843,7 @@ Ab dem Schuljahr 2021/2022 richtet sich der Teuerungsausgleich
 nach § 37 Abs. 2 der Lohnordnung.
 1
 
-§ 45d. 30)
+§ 45d. 32)
 
 Arbeitsverhältnis
 
@@ -849,7 +852,7 @@ von den Gemeindeschulen übernommen werden, erhalten bei der
 Übernahme einen unbefristeten Arbeitsvertrag.
 1
 
-§ 45e. 31)
+§ 45e. 33)
 
 Beschäftigungsgrad
 
@@ -869,19 +872,19 @@ bisherigen Beschäftigungsgrad behalten, kommen bei Pensenerhöhungen die Besitz
 
 § 45b eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 Verordnung betreffend die Mischpensen vom 27. 5. 1997 (Mischpensenverordnung, SG 164.540).
-29)
-§ 45c eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
-30)
-§ 45d eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 31)
+§ 45c eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
+32)
+§ 45d eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
+33)
 § 45e eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
-27)
-28)
+29)
+30)
 
 13
 
 RiE 411.600
-§ 45f. 32)
+§ 45f. 34)
 
 Riehen: Einwohnergemeinde
 
@@ -894,7 +897,7 @@ Für die Berechnung und den Bezug gilt § 52 des Schulreglements
 sinngemäss.
 1
 
-§ 45g. 33)
+§ 45g. 35)
 1
 
 Besitzstand altrechtliches Dienstaltersgeschenk des
@@ -902,15 +905,15 @@ Kantons Basel-Stadt
 
 Es gilt die Regelung von § 45 sinngemäss.
 
-§ 45h. 34)
+§ 45h. 36)
 
 Besitzstand Altersentlastung
 
 Lehrpersonen, die im Zeitpunkt der Übernahme eine Altersentlastung hatten, erhalten in Abweichung von § 23 weiterhin die Altersentlastung gemäss der bisherigen kantonalen Regelung.
 1
 
-B. Beim Kanton befristet angestellte Lehrpersonen 35)
-§ 45i. 36)
+B. Beim Kanton befristet angestellte Lehrpersonen 37)
+§ 45i. 38)
 
 Entlöhnung
 
@@ -921,7 +924,7 @@ Ihre Entlöhnung richtet sich nach den §§ 3 bis 8 der Lohnordnung
 sowie nach § 25 der Schulordnung.
 1
 
-§ 45j. 37)
+§ 45j. 39)
 
 Anstellungsverhältnis
 
@@ -929,7 +932,7 @@ Der Gemeinderat regelt für Lehrpersonen, die gemäss § 45i bei den
 Gemeindeschulen angestellt werden, die Art des Arbeitsverhältnisses.
 1
 
-§ 45k. 38)
+§ 45k. 40)
 1
 
 Beschäftigungsgrad
@@ -939,17 +942,17 @@ Die Regelung gemäss § 45e kommt nicht zur Anwendung.
 § 45f eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 § 45g eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 § 45h eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
-35)
-Titel B eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
-36)
-§ 45i eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 37)
-§ 45j eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
+Titel B eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 38)
+§ 45i eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
+39)
+§ 45j eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
+40)
 § 45k eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
-32)
-33)
 34)
+35)
+36)
 
 14
 
@@ -957,8 +960,8 @@ RiE 411.600
 
 Schulordnung
 
-C. Weitere Bestimmungen für alle Lehrpersonen 39)
-§ 45l. 40)
+C. Weitere Bestimmungen für alle Lehrpersonen 41)
+§ 45l. 42)
 1
 2
 
@@ -967,7 +970,7 @@ Lektionenkonto, Guthaben von Mehrleistungen und Ferien
 Für die Ansprüche gilt § 43 sinngemäss.
 Der Gemeinderat regelt den Umgang mit den Guthaben.
 
-§ 45m. 41)
+§ 45m. 43)
 
 Pensionskassenansprüche
 
@@ -977,15 +980,15 @@ den Gemeindeschulen übernommen werden, werden in den Anschlussvertrag der Gemei
 
 (VIII.)3bis. Übernahme von weiteren Mitarbeiterinnen und
 Mitarbeitern im Rahmen der Schulharmonisierung und des
-Sonderpädagogik-Konkordats 42)
-§ 45n. 43)
+Sonderpädagogik-Konkordats 44)
+§ 45n. 45)
 Übernehmen die Gemeindeschulen weitere Mitarbeiterinnen und
 Mitarbeiter, Fachpersonen oder Lehrpersonen, richten sich in der Regel die Anstellungsbedingungen sinngemäss nach den §§ 38 bis 45.
 2
 Der Gemeinderat regelt die Einzelheiten in einem Reglement.
 1
 
-(VIII.)4. Streitigkeiten 44)
+(VIII.)4. Streitigkeiten 46)
 § 46.
 Für Personal- und Lohnstreitigkeiten, welche vor Beginn des
 Arbeitsverhältnisses mit der Gemeinde Riehen entstanden sind,
@@ -995,16 +998,16 @@ kommt das bisherige Personal- und Lohnrecht des Kantons Basel-Stadt oder der Gem
 Titel C eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 § 45l eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
 § 45m eingefügt durch ERB vom 24. 8. 2011 (wirksam seit 30. 9. 2011).
-42)
-Titel 3bis eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
-43)
-§ 45n eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
 44)
+Titel 3bis eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
+45)
+§ 45n eingefügt durch ERB vom 30. 5. 2012 (wirksam seit 9. 7. 2012).
+46)
 Titel 4: Durch Einfügung des neuen Titels 3 durch ERB vom 24. 8. 2011
 (wirksam seit 30. 9. 2011) wurde der bisherige Titel 3 zu 4.
-39)
-40)
 41)
+42)
+43)
 
 15
 
@@ -1017,11 +1020,11 @@ IX. Schlussbestimmungen
 
 Änderungen bisherigen Rechts
 
-Die Ordnung des Kindergartenwesens der Gemeinde Riehen (Kindergartenordnung) vom 24. April 2002 45) wird wie folgt geändert: 46)
+Die Ordnung des Kindergartenwesens der Gemeinde Riehen (Kindergartenordnung) vom 24. April 2002 47) wird wie folgt geändert: 48)
 2
 Die Ordnung über das Gehalt der Mitarbeiterinnen und Mitarbeiter
-der Gemeinde Riehen (Lohnordnung) vom 24. September 2008 47)
-wird wie folgt geändert: 48)
+der Gemeinde Riehen (Lohnordnung) vom 24. September 2008 49)
+wird wie folgt geändert: 50)
 1
 
 § 48.
@@ -1041,10 +1044,10 @@ der Feststellungsbeschluss ist zu publizieren.
 RiE 412.200.
 § 47 Abs. 1: Die Änderung wird hier nicht abgedruckt.
 RiE 164.100.
-48)
+50)
 § 47 Abs. 2: Die Änderung wird hier nicht abgedruckt.
-45)
-46)
 47)
+48)
+49)
 
 16
