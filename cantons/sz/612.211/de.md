@@ -3,32 +3,28 @@ jurisdiction: "SZ"
 number: "612.211"
 title: "Weisungen zur Weiterbildung der Volksschullehrpersonen"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/84736/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/188277/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17180"
 format: "pdf"
 ---
 
 612.211
-Weisungen zur Weiterbildung der Volksschullehrpersonen
-
-1
-
+Weisungen zur Weiterbildung der Volksschullehrpersonen 1
 (Vom 7. April 2005)
 
 Der Erziehungsrat des Kantons Schwyz,
 gestützt auf § 55 Abs. 2 des Volksschulgesetzes vom 19. Oktober 2005 2,
 
 beschliesst:
+
 I. Allgemeines
-§1
+§13
 
 Geltungsbereich
 
 Diese Weisungen regeln die berufliche Weiterbildung der voll- und teilzeitlich
-angestellten Lehrpersonen sowie der in schulischen Spezialdiensten tätigen
-Therapeutinnen und Therapeuten der öffentlichen und anerkannten privaten
-Volksschulen.
+angestellten Lehrpersonen der öffentlichen und anerkannten privaten Volksschulen.
 2
 Zu den Lehrpersonen zählen auch die Schulleitungspersonen.
 1
@@ -37,7 +33,6 @@ Zu den Lehrpersonen zählen auch die Schulleitungspersonen.
 
 Zweck
 
-1
 Die Lehrerweiterbildung, im folgenden LWB genannt, bietet der Lehrperson
 Gelegenheit, anschliessend an die Grundausbildung während der Dauer ihrer
 Lehrtätigkeit die berufsbezogene Sach-, Sozial- und Selbstkompetenz zu vertiefen, weiterzuentwickeln und dem Bedarf der Schule sowie den persönlichen
@@ -47,14 +42,15 @@ lokalen Schulentwicklung.
 Sie grenzt sich damit von der Zusatzausbildung ab, welche dazu dient, berufsbegleitend oder vollzeitlich neue Qualifikationen für neue stufen-, fach- oder
 funktionsspezifische Aufgaben in Verbindung mit entsprechenden Ausweisen zu
 erwerben.
+1
 
-§33
+§34
 
 Berufsauftrag
 
 Die LWB ist sowohl Recht wie Pflicht der Lehrperson und damit Teil des Berufsauftrags (§ 26 Personal- und Besoldungsgesetz für die Lehrpersonen an der
-Volksschule 4).
-§45
+Volksschule, PGL 5).
+§46
 
 Obligatorische Weiterbildung
 
@@ -62,22 +58,27 @@ Unter obligatorischer Weiterbildung versteht man Weiterbildungskurse, die vom
 Erziehungsrat als obligatorisch erklärt werden.
 2
 Obligatorische Weiterbildung kann auch vom Schulrat oder der Abteilung
-Schulaufsicht für einzelne Lehrpersonen oder Lehrerteams angeordnet werden
+Schulcontrolling für einzelne Lehrpersonen oder Lehrerteams angeordnet werden
 (§ 26 Abs. 2 Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule).
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 1
 
 612.211
-§5
+Die Schulleitung kann im Rahmen der personellen Leitung und Führung für
+einzelne Lehrpersonen obligatorische Weiterbildung anordnen (§ 65 Volksschulgesetz, VSG).
+
+3
+
+§57
 
 Pflicht-LWB
 
-1
-Die LWB als Teil des Berufsauftrages umfasst bei einem Vollpensum pro Kalenderjahr im Durchschnitt fünf Tage. Diese sind gegenüber dem Arbeitgeber
-über einen Zeitraum von drei Jahren nachzuweisen.
+Die LWB als Teil des Berufsauftrages umfasst bei einem Vollpensum pro Kalenderjahr im Durchschnitt fünf Tage. Diese sind gegenüber der Schulleitung
+über einen Zeitraum von drei Jahren nachzuweisen und werden nur angerechnet,
+wenn sie in der unterrichtsfreien Zeit erfolgen.
 2
 Bei Teilpensen wird die Pflicht-LWB wie folgt festgesetzt:
 - mehr als 60 Prozent
@@ -87,10 +88,9 @@ Bei Teilpensen wird die Pflicht-LWB wie folgt festgesetzt:
 - weniger als 30 Prozent
 2 Tage
 3
-Lehrpersonen, die nur zeitweise als Stellvertretung eingesetzt werden oder in
-schulischen Spezialdiensten tätige Therapeutinnen und Therapeuten haben
+Lehrpersonen, die nur zeitweise als Stellvertretung eingesetzt werden, haben
 keinen LWB-Nachweis zu erbringen, können aber im Rahmen des verfügbaren
-Kredits zu den üblichen Bedingungen LWB-Anlässe besuchen, sofern freie Plätze vorhanden sind.
+Kredits zu den üblichen Bedingungen LWB-Anlässe besuchen.
 4
 Aus folgenden Gründen kann von der Pflicht-LWB dispensiert werden:
 a) Krankheit, Unfall, Schwangerschaft;
@@ -98,15 +98,12 @@ b) dienstliche oder amtliche Verpflichtungen;
 c) Stellvertretungen, die weniger als ein Jahr dauern;
 d) berufsbegleitende Weiterbildung;
 e) weitere wichtige Gründe.
+1
 
-§6
+§68
 
-Freiwillige LWB
-
-Freiwillige LWB geht über die Pflicht (§ 5) hinaus und wird lediglich im Rahmen
-des Restbudgets mitfinanziert.
 II. Rahmenbedingungen
-§7
+§79
 
 Zeitgefäss
 
@@ -114,139 +111,158 @@ Die LWB findet grundsätzlich ausserhalb der Unterrichtszeit statt. Der Erziehun
 2
 Die Schulleitung kann im Einvernehmen mit der lokalen Schulbehörde besondere LWB-Anlässe während der Unterrichtszeit bewilligen, sofern die vorgeschriebene Jahres-Unterrichtszeit für die Schülerinnen und Schüler eingehalten
 wird.
+3
+Schulentwicklungstage während der Unterrichtszeit der Schule werden nicht an
+die Weiterbildungspflicht gemäss § 5 angerechnet.
 1
 
-§8
+§ 8 10
 
 Kontrolle
 
-Die LWB-Pflicht wird durch die Schulleitung kontrolliert. Sie plant bei Bedarf
-die künftige LWB mit der Lehrperson.
-§9
+Die Weiterbildungspflicht wird durch die Schulleitung kontrolliert.
+§ 9 11
 
 Formen
 
 Das organisierte LWB-Angebot umfasst namentlich:
-- Anlässe der kantonalen Lehrerweiterbildung;
-- Infotage der Schulaufsicht;
+Kursangebote der Pädagogischen Hochschule Schwyz (PHSZ);
+Infotage der Abteilung Schulcontrolling;
+
+-
+
 2
 
 612.211
 -
 
 LWB-Anlässe der kantonalen Lehrerorganisationen;
-Anlässe, die lokal durch die Lehrerschaft oder die Schulbehörde organisiert
-und als schulinterne Weiterbildung (SCHILW) bezeichnet werden;
-Einzel- oder Teamberatung;
+Kurse, die lokal organisiert und als schulinterne Weiterbildung (SCHILW)
+bezeichnet werden;
 ein Hospitationstag pro Jahr;
 Kaderbildung;
 Intensivweiterbildung;
 weitere durch den Kanton als LWB anerkannte Anlässe.
 
-§ 10 6
+§ 10 12
 
 Massnahmen
 
-Gegen Lehrpersonen, welche ihre LWB-Pflicht nicht einhalten und den Nachweis
-nicht erbringen, können folgende Massnahmen getroffen werden:
+Gegen Lehrpersonen, welche ihre Weiterbildungspflicht nicht einhalten und den
+Nachweis nicht erbringen, können folgende Massnahmen getroffen werden:
 a) Nachholen der versäumten Weiterbildung;
-b) Verweis des Schulträgers (§ 34 Personal- und Besoldungsgesetz für die
-Lehrpersonen an der Volksschule);
-c) Verbot der Lehrtätigkeit (§ 51 Volksschulgesetz).
-§ 11
+b) Verweis des Schulträgers (§ 34 PGL);
+c) Kündigung wegen Verletzung der Arbeitspflichten (§ 13 PGL);
+d) Verbot der Lehrtätigkeit (§ 51 VSG).
+§ 11 13
 
 Intensivweiterbildung (IWB)
 
-Lehrpersonen, die mindestens seit zehn Jahren im Schuldienst des Kantons
-Schwyz stehen, können Intensivweiterbildung belegen. Diese dauert in der Regel
-zehn bis zwölf Wochen und findet grundsätzlich bei vollem Gehalt statt. Sie
-kann als organisierte oder als individuelle IWB verwirklicht werden. Der Kanton
-trägt die Kurskosten, der Schulträger die Stellvertretungskosten und die Lehrperson sämtliche Spesen.
+Lehrpersonen, welche mindestens seit zehn Jahren im Schuldienst des Kantons Schwyz stehen, können IWB belegen. Diese dauert in der Regel zehn bis
+zwölf Wochen und findet grundsätzlich bei vollem Gehalt statt.
 2
-Die Bewilligung erteilen der Schulträger und der Kanton gemeinsam im Rahmen der Kredite. Es besteht kein Rechtsanspruch auf IWB.
+Die IWB kann organisiert oder individuell gemäss IWB-Konzept verwirklicht
+werden. An die Kurskosten der IWB richtet der Kanton Beiträge aus, welche das
+AVS jeweils nach Massgaben des Voranschlags festlegt. Der Schulträger trägt die
+Stellvertretungskosten und die Lehrperson sämtliche Spesen.
 3
-Das Angebot ist kantonsintern und/oder in Zusammenarbeit mit der Pädagogischen Hochschule Zentralschweiz oder mit anderen vom Kanton anerkannten
-Institutionen sicherzustellen.
+Die Bewilligung erteilen der Schulträger und der Kanton im Rahmen der Kredite. Es besteht kein Rechtsanspruch auf IWB.
 1
 
 III. Finanzierung
-§ 12 7
+§ 12 14
 
 Grundsatz
 
-Die Finanzierung der LWB richtet sich nach § 26b Personal- und Besoldungsgesetz für die Lehrpersonen an der Volksschule sowie §§ 8a und 8b Vollzugsverordnung zum Personal- und Besoldungsgesetz für die Lehrpersonen an der
-Volksschule.
+Die Finanzierung der LWB richtet sich nach § 26b PGL sowie § 8a und § 8b
+Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule
+(PVL) 15.
 2
 Für die vom Erziehungsrat als obligatorisch erklärten Kurse übernimmt der
-Kanton die Kurskosten vollumfänglich. Für die weiteren Kurse im Rahmen der
-LWB leistet der Kanton Beiträge nach Massgabe des vom Regierungsrat festgelegten Beitrags pro Kurstag.
+Kanton die Kurskosten. Für die weiteren Kurse im Rahmen der LWB leistet der
+Kanton Beiträge nach Massgabe des vom Regierungsrat festgelegten Beitrags pro
+Kurstag.
 3
 Der Regierungsrat legt den Maximalbeitrag pro Kurstag und Lehrperson für die
 LWB jährlich fest und regelt die Einzelheiten des Rechnungswesens und der
 Administration.
 1
 
-SRSZ 1.1.2015
+SRSZ 1.2.2016
 
 3
 
 612.211
 IV. Organe
-§ 13
+§ 13 16
 
 Erziehungsrat
 
+1
 Der Erziehungsrat ist für alle Belange der LWB zuständig, die nicht ausdrücklich einer andern Instanz zugewiesen sind.
 2
-Er genehmigt jährlich das Grobkonzept für das Programm der Lehrerweiterbildung.
-3
 Er legt die obligatorische Weiterbildung fest.
-1
 
-§ 14 8
+§ 14 17
 
 Amt für Volksschulen und Sport
 
-Das Amt für Volksschulen und Sport erhebt jährlich den Weiterbildungsbedarf.
-Es genehmigt das Kursprogramm im Rahmen des zur Verfügung stehenden
-Budgets.
-3
+Das Amt für Volksschulen und Sport meldet der PHSZ im Rahmen des Leistungsauftrages des Kantons Schwyz mit der PHSZ jährlich den Weiterbildungsbedarf.
+2
 Es ist zuständig für die Abwicklung und Bewilligung der IWB.
 1
-2
 
 IV. Schlussbestimmungen
 § 15
 
 Inkrafttreten
 
-Diese Weisungen treten auf den 1. August 2005 in Kraft 9 und ersetzen alle
+Diese Weisungen treten auf den 1. August 2005 in Kraft 18 und ersetzen alle
 ihnen widersprechenden früheren Beschlüsse, namentlich die Weisungen zur
-Fortbildung der Volksschullehrer vom 18. Mai 1994. 10
+Fortbildung der Volksschullehrer vom 18. Mai 1994. 19
 2
 Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
 
 1
-Abl 2005 691 mit Änderungen vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98).
+
+Abl 2005 691 mit Änderungen vom 12. Dezember 2013 (ERB Anpassung an neue Kantonsverfassung, GS 23-98) und vom 24. April 2015 (GS 24-43).
 2
 SRSZ 611.210.
 3
-Fassung vom 12. Dezember 2013.
+Abs. 1 in der Fassung vom 24. April 2015.
 4
-SRSZ 612.110.
+Fassung vom 24. April 2015.
 5
-Abs. 2 in der Fassung vom 12. Dezember 2013.
+SRSZ 612.110.
 6
-Bst. b und c in der Fassung vom 12. Dezember 2013.
+Abs. 2 in der Fassung vom 12. Dezember 2013; Abs. 3 neu eingefügt am 24. April 2015.
 7
-Abs. 1 in der Fassung vom 12. Dezember 2013.
+Abs. 1 und 3 in der Fassung vom 24. April 2015.
 8
-Überschrift und Abs. 1 in der Fassung vom 12. Dezember 2013.
+Aufgehoben am 24. April 2015.
 9
-Abl 2005 694; Änderungen vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) in
-Kraft getreten.
+Abs. 3 neu eingefügt am 24. April 2015.
 10
+Fassung vom 24. April 2015.
+11
+Fassung vom 24. April 2015.
+12
+Fassung vom 24. April 2015.
+13
+Abs. 1 ,2 und 3 in der Fassung vom 24. April 2015.
+14
+Abs. 1 und 2 in der Fassung vom 24. April 2015.
+15
+SRSZ 612.111.
+16
+Abs. 2 aufgehoben am 24. April 2015, bisheriger Abs. 3 wird zu Abs. 2.
+17
+Überschrift in der Fassung vom 12. Dezember 2013; Abs. 1 in der Fassung vom und Abs. 2
+aufgehoben am 24. April 2015, bisheriger Abs. 3 wird zu Abs. 2.
+18
+Abl 2005 694; Änderungen vom 12. Dezember 2013 am 1. Januar 2014 (Abl 2014 10) und
+vom 24. April 2015 am 1. August 2015 (Abl 2015 1192) in Kraft getreten.
+19
 GS 18-447.
-
 4
