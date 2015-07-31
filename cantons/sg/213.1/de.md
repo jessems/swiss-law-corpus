@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "213.1"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/79890/de"
+version: "2015-08-01"
+source: "https://www.lexfind.ch/tolv/79892/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16116"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 213.1
 
 Volksschulgesetz
-vom 13. Januar 1983 (Stand 1. Januar 2015)
+vom 13. Januar 1983 (Stand 1. August 2015)
 
 Der Grosse Rat des Kantons St.Gallen
 hat von der Botschaft des Regierungsrates vom 23. Juni 19811 Kenntnis genommen
@@ -452,9 +452,7 @@ c) in den Kleinklassen 10 bis 15 Schülerinnen und Schüler.
 1
 
 Von der Zahl der Schülerinnen und Schüler nach Abs. 1 dieser Bestimmung kann
-aus organisatorischen oder pädagogischen Gründen abgewichen werden. Abweichungen bedürfen der Bewilligung der zuständigen Stelle des Staates, sofern die
-Zahl der Schülerinnen und Schüler nach Abs. 1 im Durchschnitt der Klassen des
-gleichen Jahrgangs der Schuleinheit nicht erreicht wird.
+aus organisatorischen oder pädagogischen Gründen abgewichen werden.*
 2
 
 Die Regierung erlässt Vorschriften über:
@@ -472,13 +470,13 @@ c) Zusammensetzung
 In der Primarschule werden einer Lehrperson nicht mehr als drei Jahrgangsklassen zugewiesen.
 1
 
-7
-
-213.1
 Wird die Mindestgrösse einer Klasse nicht erreicht, so werden innerhalb der
 Schulgemeinde Schülerinnen und Schüler verschiedener Schulorte oder Schulhäuser zusammengezogen.
 2
 
+7
+
+213.1
 3
 
 Ausnahmen bedürfen der Bewilligung der zuständigen Stelle des Staates.*
@@ -543,9 +541,6 @@ Die Regierung kann durch Verordnung Vorschriften über die Pflicht der Schulgeme
 Schulbetrieb, bei Schulanlässen und auf dem Schulweg erlassen.
 1
 
-8
-
-213.1
 Art. 33
 
 Schulordnung
@@ -553,12 +548,15 @@ Schulordnung
 Die Schulordnung enthält ergänzende Vorschriften über den örtlichen Schulbetrieb sowie über Rechte und Pflichten der am Schulbetrieb Beteiligten.
 1
 
+8
+
+213.1
 Sie kann Vorschriften über das Verhalten der Schülerin und des Schülers ausserhalb der Schule enthalten, soweit es Erziehungsauftrag oder Betrieb der Schule erfordern.
 2
 
-Sie wird vom Schulrat erlassen und bedarf der Genehmigung des zuständigen
-Departementes.8
 3
+
+Sie wird vom Schulrat erlassen.*
 
 3. Sonderpädagogische Massnahmen a) Allgemeine Bestimmungen*
 Art. 34*
@@ -568,7 +566,7 @@ Art. 34*
 Voraussetzungen
 a) besonderer Bildungsbedarf*
 
-Sonderpädagogische Massnahmen unterstützen Kinder mit besonderem Bildungsbedarf, namentlich mit Schulschwierigkeiten, Verzögerungen oder Beeinträchtigungen in der Entwicklung, Behinderungen oder besonderen Begabungen.9*
+Sonderpädagogische Massnahmen unterstützen Kinder mit besonderem Bildungsbedarf, namentlich mit Schulschwierigkeiten, Verzögerungen oder Beeinträchtigungen in der Entwicklung, Behinderungen oder besonderen Begabungen.8*
 a)* …
 b)* …
 c)* …
@@ -595,28 +593,26 @@ eine Verzögerung oder Beeinträchtigung in der Entwicklung oder eine Behinderun
 Heilpädagogische Früherziehung kann auch Kinder unterstützen, die den Kindergarten besuchen;
 b)* die berufliche Nachbetreuung nach dem Besuch der dritten Kleinklasse der
 Oberstufe;
+c)* die fortgesetzte Sonderschulung nach der Schulpflicht, solange grundsätzlich
+die Eingliederung in Arbeitswelt oder Gesellschaft verbessert werden kann,
+längstens bis zum Ablauf des Schuljahrs nach Vollendung des 20. Altersjahrs.
+Vorbehalten bleiben Leistungen des Bundes.
 2
 
 8
-9
 
-Bildungsdepartement; Art. 23 Bst. a GeschR, sGS 141.3.
 Die Aufzählung in Abs.1 wurde mit dem XIV. Nachtrag zum Volksschulgesetz (nGS 2014061) aufgehoben. Die Buchstabierung (a bis c) wird aus technischen Gründen aber weiterhin
 abgebildet.
 
 9
 
 213.1
-c)* die fortgesetzte Sonderschulung nach der Schulpflicht, solange grundsätzlich
-die Eingliederung in Arbeitswelt oder Gesellschaft verbessert werden kann,
-längstens bis zum Ablauf des Schuljahrs nach Vollendung des 20. Altersjahrs.
-Vorbehalten bleiben Leistungen des Bundes.
 Art. 35*
 
-Kindeswohl und Verhältnismässigkeit10
+Kindeswohl und Verhältnismässigkeit9
 a) allgemein*
 
-Sonderpädagogische Massnahmen orientieren sich am Bedarf der Kinder in Erfüllung des Erziehungs- und Bildungsauftrags, 11 unter Berücksichtigung des Aufwandes von Schulgemeinde und Kanton.*
+Sonderpädagogische Massnahmen orientieren sich am Bedarf der Kinder in Erfüllung des Erziehungs- und Bildungsauftrags, 10 unter Berücksichtigung des Aufwandes von Schulgemeinde und Kanton.*
 1
 
 2
@@ -652,20 +648,9 @@ Art. 35ter*
 c) Regelschule oder Schule für Hochbegabte
 
 Schülerinnen und Schüler mit besonderen Begabungen besuchen die Regelklasse,
-wenn ihnen nicht wegen besonderer Umstände der Besuch einer Schule für Hochbegabte gestattet worden ist.12
+wenn ihnen nicht wegen besonderer Umstände der Besuch einer Schule für Hochbegabte gestattet worden ist.11
 1
 
-10
-11
-12
-
-10
-
-Art. 5 Abs. 2 BV, SR 101; Art. 8 Abs. 2 KV, sGS 111.1.
-Art. 3 VSG, sGS 213.1.
-Vgl. Art. 31bis und 53bis VSG, sGS 213.1.
-
-213.1
 Art. 36
 
 Verfahren
@@ -678,6 +663,17 @@ Schulpflicht, behinderungsspezifische Beratung und Unterstützung sowie eine
 fortgesetzte Sonderschulung nach der Schulpflicht.
 1
 
+9
+10
+11
+
+10
+
+Art. 5 Abs. 2 BV, SR 101; Art. 8 Abs. 2 KV, sGS 111.1.
+Art. 3 VSG, sGS 213.1.
+Vgl. Art. 31bis und 53bis VSG, sGS 213.1.
+
+213.1
 Verfügt der Schulrat den Besuch einer Sonderschule, bestimmt er nach Absprache mit den Eltern und der Sonderschule die geeignete Sonderschule. Lehnen die
 Eltern eine stationäre Unterbringung ab und erachtet er diese als im dringenden
 Interesse des Kindes liegend, ersucht er die Kindes- und Erwachsenenschutzbehörde, die stationäre Unterbringung anzuordnen.*
@@ -695,7 +691,7 @@ Besuch einer Kleinklasse oder einer Sonderschule verfügt.
 1
 
 Der Erziehungsrat kann vorschreiben, dass der Schulrat das Gutachten der
-zentralen Abklärungsstelle einholt, bevor er individuelle Lernziele oder die Befreiung von Lehrplaninhalten verfügt.13
+zentralen Abklärungsstelle einholt, bevor er individuelle Lernziele oder die Befreiung von Lehrplaninhalten verfügt.12
 2
 
 Die zentrale Abklärungsstelle und ihre Mitarbeitenden führen sonderpädagogische Massnahmen nicht selbst durch.
@@ -709,31 +705,35 @@ Art. 37*
 Inhalt und Verfahren
 a) allgemein*
 
-Das kantonale Sonderpädagogik-Konzept vollzieht die Grundsätze dieses Gesetzes zu den sonderpädagogischen Massnahmen. 14*
+Das kantonale Sonderpädagogik-Konzept vollzieht die Grundsätze dieses Gesetzes zu den sonderpädagogischen Massnahmen. 13*
 1
 
-13
-14
-
-Art. 14 Abs. 1 Bst. b VSG, sGS 213.1.
-Art. 34 bis 36bis VSG, sGS 213.1.
-
-11
-
-213.1
 Es regelt insbesondere:*
 a)* die weiteren Grundlagen der Sonderpädagogik in fachlich-pädagogischer und
 organisatorisch-betrieblicher Hinsicht;
 b)* die Grundlagen der Förderkonzepte und Förderplanungen der Schulgemeinden und der Sonderschulen;
 c)* wirkungsorientierte Instrumente zur Überwachung und Steuerung der
 sonderpädagogischen Massnahmen. Ausgaben der Schulgemeinden für
-sonderpädagogische Massnahmen sind gebunden, 15 wenn sie die Vorgaben
-der Instrumente einhalten oder im Einzelfall ausgewiesen 16 sind;
+sonderpädagogische Massnahmen sind gebunden, 14 wenn sie die Vorgaben
+der Instrumente einhalten oder im Einzelfall ausgewiesen 15 sind;
 d)* die Grundlagen für die Tätigkeit der zentralen Abklärungsstelle;
 e)* den Berufsauftrag von Lehrpersonen und schulischem Fachpersonal;
-f)* Voraussetzungen und Verfahren zur Bewilligung des ausnahmsweisen Besuchs einer ausserkantonalen Sonderschule.
 2
 
+12
+13
+14
+15
+
+Art. 14 Abs. 1 Bst. b VSG, sGS 213.1.
+Art. 34 bis 36bis VSG, sGS 213.1.
+Art. 118 Bst. b und Art. 120 Abs. 3 GG, sGS 151.2.
+Art. 35 Abs. 2 VSG, sGS 213.1.
+
+11
+
+213.1
+f)* Voraussetzungen und Verfahren zur Bewilligung des ausnahmsweisen Besuchs einer ausserkantonalen Sonderschule.
 3
 
 …*
@@ -765,15 +765,6 @@ Sonderschulunterricht zusätzlich die politischen Gemeinden an.
 Das Konzept bedarf der Genehmigung der Regierung. Sie entscheidet bei fehlender Übereinstimmung von fachlich-pädagogischen und organisatorisch-betrieblichen Inhalten.
 2
 
-15
-16
-
-12
-
-Art. 118 Bst. b und Art. 120 Abs. 3 GG, sGS 151.2.
-Art. 35 Abs. 2 VSG, sGS 213.1.
-
-213.1
 Art. 38*
 
 Vollzug
@@ -785,9 +776,16 @@ durch.*
 
 Der Schulrat:*
 a)* erlässt das Förderkonzept und die Förderplanungen der Schulgemeinde;
-b)* setzt die Instrumente zur Überwachung und Steuerung der sonderpädagogischen Massnahmen ein.17
+b)* setzt die Instrumente zur Überwachung und Steuerung der sonderpädagogischen Massnahmen ein.16
 2
 
+16
+
+12
+
+Art. 37 Abs. 2 Bst. c VSG, sGS 213.1.
+
+213.1
 Art. 39
 1
 
@@ -797,7 +795,7 @@ b) private Sonderschulen
 Die anerkannten privaten Sonderschulen führen die Sonderschulung durch.*
 
 Das zuständige Departement kann eine private Sonderschule nach Massgabe des
-Versorgungskonzeptes für den Sonderschulunterricht 18 anerkennen.*
+Versorgungskonzeptes für den Sonderschulunterricht 17 anerkennen.*
 2
 
 Art. 39bis*
@@ -826,21 +824,12 @@ Die Regierung erlässt durch Verordnung nähere Vorschriften über Anerkennung
 und Finanzierung von privaten Sonderschulen.
 1
 
-17
-18
-
-Art. 37 Abs. 2 Bst. c VSG, sGS 213.1.
-Art. 37bis VSG, sGS 213.1.
-
-13
-
-213.1
 Art. 40*
 
 c) Kanton
 1. Genehmigung*
 
-Die zuständige Stelle des Staates genehmigt die Förderkonzepte der Schulgemeinden.19*
+Die zuständige Stelle des Staates genehmigt die Förderkonzepte der Schulgemeinden.18*
 1
 
 Art. 40bis*
@@ -848,10 +837,21 @@ Art. 40bis*
 2. Leistungsvereinbarungen
 
 Das zuständige Departement schliesst die Leistungsvereinbarung ab:
-a) mit den anerkannten privaten Sonderschulen nach Massgabe des Versorgungskonzeptes für den Sonderschulunterricht 20;
+a) mit den anerkannten privaten Sonderschulen nach Massgabe des Versorgungskonzeptes für den Sonderschulunterricht 19;
 b) mit der zentralen Abklärungsstelle. Sie bedarf der Genehmigung des Erziehungsrates.
 1
 
+17
+18
+19
+
+Art. 37bis VSG, sGS 213.1.
+Art. 38 Abs. 2 Bst. a VSG, sGS 213.1.
+Art. 37bis VSG, sGS 213.1.
+
+13
+
+213.1
 Art. 40ter*
 
 3. öfentliche Sonderschule
@@ -864,7 +864,7 @@ Sonderschulen werden für den Besuch einer durch den Kanton geführten Sondersch
 2
 
 Art. 40quater* Finanzierung des Besuchs von ausserkantonalen Sonderschulen
-Beim Besuch von ausserkantonalen Sonderschulen im Rahmen zwischenstaatlicher Vereinbarungen wird Art. 39bis Abs. 3 dieses Gesetzes angewendet.21
+Beim Besuch von ausserkantonalen Sonderschulen im Rahmen zwischenstaatlicher Vereinbarungen wird Art. 39bis Abs. 3 dieses Gesetzes angewendet.20
 1
 
 4. Schulische Dienste
@@ -882,19 +882,8 @@ Die Benützung der Aufgabenhilfe ist freiwillig. Der Schulrat regelt die Kostenb
 
 Art. 42*
 
-19
-20
-21
-
-14
-
 …
 
-Art. 38 Abs. 2 Bst. a VSG, sGS 213.1.
-Art. 37bis VSG, sGS 213.1.
-IVSE, sGS 381.31.
-
-213.1
 Art. 43
 
 Schulpsychologische Versorgung
@@ -922,6 +911,13 @@ Die Stadt St.Gallen kann selbständig für die schulpsychologische Versorgung so
 
 Art. 43 Abs. 2 dieses Gesetzes wird sachgemäss angewendet.
 
+20
+
+14
+
+IVSE, sGS 381.31.
+
+213.1
 Art. 44
 
 b) Zusammenarbeit
@@ -959,14 +955,12 @@ Art. 47*
 
 …
 
-15
-
-213.1
 Art. 48*
-1
 
 Dauer
 a) allgemein
+
+1
 
 Die Schulpflicht dauert bis zum Abschluss der dritten Oberstufenklasse.
 
@@ -989,6 +983,9 @@ Art. 50*
 
 …
 
+15
+
+213.1
 2. Schulbesuch
 Art. 51
 
@@ -1024,9 +1021,6 @@ Die Schulgemeinde am Ort, wo sich die Schülerin oder der Schüler aufhält, tr�
 das Schulgeld für den auswärtigen Schulbesuch.
 3
 
-16
-
-213.1
 Art. 53bis*
 
 c) Besuch einer Schule für Hochbegabte
@@ -1051,10 +1045,13 @@ entrichtet die zuständige politische Gemeinde der Schulgemeinde am Ort, wo die
 Schülerin oder der Schüler untergebracht ist, das Schulgeld.
 1
 
+16
+
+213.1
 Bei zivilrechtlicher Unterbringung in ein ausserkantonales Kinder- und Jugendheim entspricht das zu entrichtende Schulgeld den tatsächlichen Kosten, höchstens
 aber dem Durchschnitt der Kosten je Schülerin und Schüler der Volksschule im
 Kanton St.Gallen nach Art. 21 des Finanzausgleichsgesetzes vom 23. September
-2007.22
+2007.21
 2
 
 3. Verhalten
@@ -1079,13 +1076,6 @@ gibt, können ein auswärtiger Schulbesuch oder andere erzieherisch sinnvolle Di
 Als schwerste Massnahme kann der Schulrat den Ausschluss von der Schule verfügen. Vorbehalten bleibt der Besuch der besonderen Unterrichts- und Betreuungsstätte.
 2
 
-22
-
-sGS 813.1.
-
-17
-
-213.1
 Art. 55bis*
 
 Besondere Unterrichts- und Betreuungsstätte
@@ -1110,6 +1100,13 @@ b) Organisation und Finanzierung
 Der Staat führt die besondere Unterrichts- und Betreuungsstätte. Der Erziehungsrat erlässt, die Regierung genehmigt den Erziehungsplan.
 1
 
+21
+
+sGS 813.1.
+
+17
+
+213.1
 Schulgemeinde und Kanton tragen die Kosten nach Abzug eines Beitrags des
 Bundes je zur Hälfte. Die Schulgemeinde kann von den Eltern einen Beitrag verlangen.
 2
@@ -1117,76 +1114,76 @@ Bundes je zur Hälfte. Die Schulgemeinde kann von den Eltern einen Beitrag verla
 V. Lehrpersonen
 1. Allgemeine Bestimmungen
 Art. 56*
-1
-
-Unterricht erteilen gewählte Lehrpersonen und Lehrbeauftragte.
-
-Art. 57*
-1
-
-Gewählte Lehrperson
-
-Die gewählte Lehrperson versieht wenigstens ein halbes Pensum.
-
-Art. 58*
-1
-
-Grundsatz
-
-Lehrbeauftragte oder Lehrbeauftragter
-a) Grundsatz
-
-Die oder der Lehrbeauftragte versieht weniger als ein halbes Pensum.
-
-Art. 59*
-
-b) besondere Fälle
-
-Die oder der Lehrbeauftragte kann ein höheres Pensum versehen, solange:
-a) keine Lehrperson gewählt werden kann;
-b) eine gewählte Lehrperson zu vertreten ist;
-c) andere wichtige Gründe vorliegen.
-1
-
-18
 
 (5.)
 (5.1.)
 
-213.1
-Art. 60*
+Grundsatz
 
-Wahlfähigkeit
-a) Grundsatz
+Unterricht erteilen Lehrpersonen mit unbefristetem oder befristetem Arbeitsverhältnis.*
+1
 
-Wahlfähig ist, wer ein st.gallisches oder ein anderes vom Staat anerkanntes Lehrdiplom oder einen gleichwertigen Ausweis besitzt.
+Art. 57*
+
+Unbefristetes Arbeitsverhältnis*
+
+Ein unbefristetes Arbeitsverhältnis wird begründet, wenn die Lehrperson eine
+ständige Stelle besetzt und für den erteilten Unterricht ein anerkanntes Lehrdiplom oder eine gleichwertige Qualifikation besitzt.*
+1
+
+Art. 58*
+
+Befristetes Arbeitsverhältnis*
+
+Ein befristetes Arbeitsverhältnis wird begründet, wenn die Lehrperson eine nicht
+ständige Stelle besetzt oder wenn sie für den erteilten Unterricht weder ein anerkanntes Lehrdiplom noch eine gleichwertige Qualifikation besitzt, jedoch eine ausreichende Ausbildung nachweist und die persönlichen Voraussetzungen erfüllt.*
+1
+
+Art. 59*
+
+Stelle*
+
+Die Stelle ist ständig, wenn bei Begründung des Arbeitsverhältnisses davon auszugehen ist, dass die künftige Schülerzahl ihre Beibehaltung erfordert.*
+a)* …
+b)* …
+c)* …
 1
 
 2
 
-Der Erziehungsrat entscheidet über die Gleichwertigkeit.
+Bei Stellvertretung ist die Stelle nicht ständig.*
 
+Art. 60*
+1
+
+Gleichwertige Qualifikation*
+
+…*
+
+Der Erziehungsrat stellt fest, ob eine Qualifikation einem anerkannten Lehrdiplom gleichwertig ist.*
+2
+
+18
+
+213.1
 Art. 61*
 
-b) besondere Fälle
+Berufsverbot*
 
-Der Erziehungsrat kann die Wahlfähigkeit durch Vermerk im Lehrdiplom ausschliessen, wenn die Eignung für die Lehrtätigkeit fehlt.
+Der Erziehungsrat verfügt ein Berufsverbot, wenn die Eignung für die Lehrtätigkeit fehlt.*
 1
 
-Haben sich die Verhältnisse wesentlich verändert, so stellt er ein Lehrdiplom
-ohne Vermerk aus.
+Haben sich die Verhältnisse wesentlich verändert, verfügt er die Aufhebung des
+Verbots.*
 2
 
-Die zuständige Stelle des Staates kann Vermerk und Bereinigung den Schulräten
-des Kantons St.Gallen und den zuständigen Stellen der Kantone, die das Lehrdiplom durch Vereinbarung anerkennen, melden.*
+Die zuständige Stelle des Staates meldet Verbot und Aufhebung den Schulräten
+des Kantons St.Gallen und den zuständigen Stellen der Kantone, die das Lehrdiplom durch Vereinbarung anerkennen.*
 3
 
 Art. 62*
 
-Voraussetzungen für den Lehrauftrag
-
-Einen Lehrauftrag kann erhalten, wer für die vorgesehene Lehrtätigkeit eine ausreichende Ausbildung nachweist und die persönlichen Voraussetzungen erfüllt.
-1
+…
 
 Art. 62bis*
 
@@ -1213,21 +1210,16 @@ Genügt das Ergebnis nicht, so kann der Schulrat die Stelle nochmals ausschreibe
 oder durch Berufung besetzen.
 2
 
-19
-
-213.1
 Art. 64*
 
-Gewählte Lehrperson
-a) Grundsatz
+Begründung*
 
-Schulgemeinde und gewählte Lehrperson begründen das Arbeitsverhältnis durch
-schriftlichen öffentlich-rechtlichen Vertrag.
+Schulgemeinde und Lehrperson begründen das Arbeitsverhältnis durch schriftlichen öffentlich-rechtlichen Vertrag.*
 1
 
-Führt die politische Gemeinde die Volksschule und wurde einer Schulkommission die unmittelbare Führung der Schule übertragen 23,wird das Arbeitsverhältnis
-zwischen Schulkommission und Lehrperson begründet.*
 2
+
+…*
 
 Art. 65*
 
@@ -1241,10 +1233,13 @@ Art. 67*
 
 …
 
+19
+
+213.1
 Art. 67bis*
 
-e) Kündigung
-1. durch den Schulrat
+Kündigung des unbefristeten Arbeitsverhältnisses
+a) durch den Schulrat*
 
 1
 
@@ -1256,7 +1251,7 @@ Er hat dies der Lehrperson bis Ende Oktober oder April schriftlich mitzuteilen.
 
 Art. 68*
 
-2. durch die Lehrperson
+b) durch die Lehrperson*
 
 1
 
@@ -1271,7 +1266,7 @@ Teilt sie die Stelle mit einer anderen Lehrperson, hat die Mitteilung bis Ende S
 
 Art. 68bis*
 
-3. bei Teilung eines Pensums
+c) bei Teilung eines Pensums*
 
 Kündigt von zwei Lehrpersonen, die ein Pensum teilen, eine das Arbeitsverhältnis, kann der Schulrat das Arbeitsverhältnis der anderen Lehrperson kündigen.
 1
@@ -1280,51 +1275,45 @@ Kündigt von zwei Lehrpersonen, die ein Pensum teilen, eine das Arbeitsverhältn
 
 Art. 67bis dieses Gesetzes wird sachgemäss angewendet.
 
-Art. 69*
+Art. 68ter*
 
-23
+Kündigung und Ende des befristeten Arbeitsverhältnisses
 
-20
-
-…
-
-Art. 91 und 92 GG, sGS 151.2.
-
-213.1
-Art. 70*
-
-Lehrauftrag
-a) Erteilung
-
-Schulgemeinde und Lehrperson mit Lehrauftrag begründen das Arbeitsverhältnis
-durch schriftlichen öffentlich-rechtlichen Vertrag.
-1
-
-Art. 71*
-
-b) Entzug, Rückgabe und Erneuerung
-
-Auf Semesterende können entzogen oder zurückgegeben werden:
-a) der befristete Lehrauftrag, der für länger als ein Semester erteilt wurde;
-b) der unbefristete Lehrauftrag.
+Das befristete Arbeitsverhältnis, das für länger als ein Semester begründet wurde,
+kann wie das unbefristete Arbeitsverhältnis gekündigt werden.
 1
 
 2
 
-Der befristete Lehrauftrag kann erneuert werden.
+Mit Ablauf der Frist endet es ohne Kündigung.
 
-Art. 67bis Abs. 2, Art. 68 Abs. 2 und 3 sowie Art. 68bis dieses Gesetzes werden
-sachgemäss angewendet.*
-3
+Art. 69*
+
+…
+
+Art. 70*
+
+…
+
+Art. 71*
+
+…
 
 Art. 71bis*
 
 Kündigungsschutz
 
-Für den Kündigungsschutz wird das Personalgesetz vom 25. Januar 201124
+Für den Kündigungsschutz wird das Personalgesetz vom 25. Januar 201122
 sachgemäss angewendet.
 1
 
+22
+
+20
+
+sGS 143.1.
+
+213.1
 Art. 72*
 
 Auflösung des Arbeitsverhältnisses
@@ -1355,13 +1344,6 @@ Semesters nach Vollendung des 65. Altersjahres.
 Lehrperson und Schulrat können das Arbeitsverhältnis einvernehmlich verlängern.
 2
 
-24
-
-sGS 143.1.
-
-21
-
-213.1
 Art. 74bis*
 
 d) bei Teilung eines Pensums
@@ -1383,13 +1365,16 @@ Die Lehrperson hat Anspruch auf den durch besondere gesetzliche Vorschrift
 festgelegten Lohn.
 1
 
+21
+
+213.1
 Art. 76
 
 Lehr- und Erziehungspflicht
 
 Die Lehrperson hat durch ihre Tätigkeit und durch ihr Vorbild die Erfüllung des
 Erziehungs- und Bildungsauftrags zu fördern und den Unterricht nach den Vorschriften der Gesetzgebung, des Lehrplans und den Weisungen der Schulbehörde
-zu erteilen. Sie arbeitet mit ihren Kolleginnen und Kollegen 25 und den weiteren
+zu erteilen. Sie arbeitet mit ihren Kolleginnen und Kollegen 23 und den weiteren
 Stellen zusammen, die für die Schule tätig sind.*
 1
 
@@ -1402,56 +1387,77 @@ Die Methodenfreiheit ist gewährleistet, soweit sie nicht durch Lehrplan und Leh
 
 Art. 77*
 
-Volles Pensum
+…
 
-Die Lehrperson mit vollem Pensum:
-a) erteilt 28, im Kindergarten 22 Lektionen Unterricht je Woche, in der Berufseinführung 27, im Kindergarten 21 Lektionen;
-b) erfüllt die weiteren Aufgaben, die mit der Vor- und Nachbereitung des Unterrichts sowie der Beratung und Betreuung der von ihr unterrichteten Schülerinnen und Schüler zusammenhängen, einschliesslich Mitwirkung an Schulveranstaltungen und Zusammenarbeit mit den Eltern.
+Art. 77bis*
+
+…
+
+Art. 78*
+
+…
+
+Art. 78bis*
+
+Arbeitszeit und Ferien
+
+Arbeitszeit und Ferien der Lehrperson richten sich im Rahmen der Schulorganisation nach den Vorschriften für das Staatspersonal.
 1
 
-Sie ist überdies verpflichtet, im Umfang von zwei Lektionen Unterricht je Woche
-an Veranstaltungen teilzunehmen, deren Besuch der Schulrat oder die zuständige
-Stelle des Staates anordnen.
+Die Regierung bestimmt durch Verordnung:
+a) die Jahresarbeitszeit und den jährlichen Ferienanspruch;
+b) die Altersentlastung an Stelle der längeren Ferien für das Staatspersonal im
+zunehmenden Alter.
 2
 
-3
+Art. 78ter*
 
-Art. 88 Abs. 3 und Art. 108 Abs. 3 dieses Gesetzes bleiben vorbehalten.
+Berufsauftrag
+a) Arbeitsfelder
+1. Umschreibung und Begrenzung
 
-25
+Die Lehrperson erfüllt den Berufsauftrag in den Arbeitsfeldern:
+a) Unterricht;
+b) Schülerinnen und Schüler;
+c) Schule;
+d) Lehrperson.
+1
+
+2
+
+Der Erziehungsrat umschreibt und begrenzt durch Reglement die Arbeitsfelder.
+
+23
 
 22
 
 Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
 
 213.1
-Art. 77bis*
-
-Teilpensum
-
-Für die Lehrperson mit Teilpensum wird Art. 77 Abs. 1 dieses Gesetzes
-sachgemäss angewendet.
+Art. 78quater* 2. Gewichtung
+Das Reglement des Erziehungsrates:
+a) bestimmt Bandbreiten und empfiehlt Standards für die Gewichtung der
+Arbeitsfelder;
+b) bestimmt für das Arbeitsfeld Unterricht die Arbeitszeit je Lektion;
+c) kann den Schulrat ermächtigen, Lehrpersonen mit einem Beschäftigungsgrad
+von weniger als 30 Prozent von den Arbeitsfeldern Schülerinnen und Schüler
+oder Schule zu befreien.
 1
 
-Die Regierung regelt durch Verordnung die Verpflichtung nach Art. 77 Abs. 2
-dieses Gesetzes, insbesondere den Umfang und die Folgen für die Besoldung.
-2
-
-Art. 78
-
-Zusätzliche Aufgaben
-
-Die Lehrperson hat zusätzliche Aufgaben zu übernehmen, die Bildungsauftrag
-oder Schulbetrieb erfordern.
+Art. 78quinquies* b) zusätzlicher Unterricht
+Der Schulrat kann die Lehrperson verpflichten, im Arbeitsfeld Unterricht vorübergehend zusätzlichen Unterricht zu erteilen, soweit eine zumutbare Unterrichtsplanung oder ein ordnungsgemässer Schulbetrieb dies erfordert.
 1
 
-Sie hat wöchentlich höchstens vier zusätzliche Lektionen zu erteilen, Schulämter
-zu übernehmen und ohne zusätzliche Entschädigung an Schulveranstaltungen mitzuwirken.
+Die Regierung regelt durch Verordnung den Ausgleich von:
+a) zusätzlichem Unterricht;
+b) zusätzlicher Arbeit in den Arbeitsfeldern Schülerinnen und Schüler, Schule
+oder Lehrperson, die ausnahmsweise nicht durch Gewichtung der Arbeitsfelder ausgeglichen werden kann.
 2
 
-3
-
-Der Schulrat entbindet von der Verpflichtung, wenn wichtige Gründe vorliegen.
+Art. 78sexies* c) Arbeitsvertrag
+Schulrat und Lehrperson vereinbaren im Arbeitsvertrag den Beschäftigungsgrad
+und die Gewichtung der Arbeitsfelder in Prozenten.
+1
 
 Art. 79
 
@@ -1479,6 +1485,9 @@ Eine zeitraubende Nebenbeschäftigung und die Ausübung eines öffentliches Amte
 Ergeben sich erhebliche Nachteile für die Schule, so kann der Schulrat die Bewilligung verweigern oder entziehen.
 2
 
+23
+
+213.1
 b) Personalrechtliche Massnahmen*
 Art. 81*
 
@@ -1487,20 +1496,13 @@ Art. 81*
 Grundsatz
 
 Für personalrechtliche Massnahmen wird das Personalgesetz vom 25. Januar
-201126 sachgemäss angewendet.
+201124 sachgemäss angewendet.
 1
 
 Art. 82*
 
-26
-
 …
 
-sGS 143.1.
-
-23
-
-213.1
 Art. 83*
 
 …
@@ -1524,7 +1526,7 @@ Art. 86bis*
 
 Grundsatz
 
-Für die Streiterledigung wird das Personalgesetz vom 25. Januar 2011 27
+Für die Streiterledigung wird das Personalgesetz vom 25. Januar 2011 25
 sachgemäss angewendet, soweit dieses Gesetz nichts Besonderes bestimmt.
 1
 
@@ -1535,7 +1537,7 @@ a) Schlichtungsstelle
 
 Führt die Schlichtungsstelle in Personalsachen ein Schlichtungsverfahren für eine
 Lehrperson nach diesem Gesetz durch, gehören ihr neben der oder dem Vorsitzenden oder der oder dem stellvertretenden Vorsitzenden an:
-a) je ein von den Organen der Mitverantwortung, die vom Erziehungsrat bezeichnet wurden,28 bezeichnetes Mitglied und Ersatzmitglied;
+a) je ein von den Organen der Mitverantwortung, die vom Erziehungsrat bezeichnet wurden,26 bezeichnetes Mitglied und Ersatzmitglied;
 b) je ein vom Erziehungsrat bezeichnetes Mitglied und Ersatzmitglied als Vertretung der Schulgemeinden.
 1
 
@@ -1544,6 +1546,17 @@ Die Feststellung, dass sich die Vertragsparteien geeinigt haben oder das Schlich
 Departement eröffnet.
 1
 
+24
+25
+26
+
+24
+
+sGS 143.1.
+sGS 143.1.
+Art. 87 Abs. 1 Bst. b des Volksschulgesetzes, sGS 213.1.
+
+213.1
 c) Mitverantwortung
 Art. 87
 
@@ -1557,15 +1570,6 @@ a) die kantonalen Stufenkonvente. Sie umfassen die Lehrpersonen einer Stufe;
 b)* weitere vom Erziehungsrat bezeichnete Vereinigungen.
 1
 
-27
-28
-
-24
-
-sGS 143.1.
-Art. 87 Abs. 1 Bst. b des Volksschulgesetzes, sGS 213.1.
-
-213.1
 2
 
 Die Konvente versammeln sich jährlich wenigstens einmal.
@@ -1587,8 +1591,7 @@ b) die Einberufung von Versammlungen verlangen,
 c) die Lehrpersonen zur Teilnahme verpflichten.
 2
 
-Der Besuch von Versammlungen mit Teilnahmepflicht wird an die Verpflichtung
-nach Art. 77 Abs. 2 dieses Gesetzes angerechnet.
+Der Besuch von Versammlungen mit Teilnahmepflicht wird an die Verpflichtung im Arbeitsfeld Schule angerechnet.*
 3
 
 Art. 89
@@ -1618,56 +1621,69 @@ Anträge stellen.
 Der Erziehungsrat bestimmt die Zusammensetzung der pädagogischen Kommissionen und stellt ein Pflichtenheft auf.
 3
 
+25
+
+213.1
 Art. 91
 
 Teilnahme an Sitzungen des Schulrates
 
-An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen Befugnissen nimmt wenigstens eine von den Lehrpersonen gewählte Vertretung 29 mit beratender Stimme teil. Die Schulgemeindeordnung kann die Teilnahme weiterer
+An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen Befugnissen nimmt wenigstens eine von den Lehrpersonen gewählte Vertretung 27 mit beratender Stimme teil. Die Schulgemeindeordnung kann die Teilnahme weiterer
 Lehrpersonen vorsehen.
 1
 
-29
-
-Geändert in sachgemässer Anwendung von Abschnitt l Ziff. 2 des X. Nachtrags.
-
-25
-
-213.1
 Die Lehrpersonen sind wie die Behördemitglieder zur Verschwiegenheit verpflichtet.
 2
 
-Der Ausstand richtet sich nach dem Gesetz über die Verwaltungsrechtspflege 30.
+Der Ausstand richtet sich nach dem Gesetz über die Verwaltungsrechtspflege 28.
 Schulrat und Kommissionen mit schulrätlichen Befugnissen können den Ausstand
 ausserdem verlangen, wenn schutzwürdige Interessen es erfordern.
 3
 
-4. Fachlehrpersonen31 für Therapien und Stützunterricht*
+4. Fachlehrpersonen29 für sonderpädagogische Massnahmen*
 Art. 91bis*
 
 (5.4.)
 
 Anwendbares Recht
 
-Für die Fachlehrpersonen 32 für Therapien und Stützunterricht werden die Vorschriften dieses Gesetzes über die Lehrpersonen sachgemäss angewendet, soweit
-dieses Gesetz keine besonderen Bestimmungen enthält.*
+Für die Fachlehrpersonen 30 für sonderpädagogische Massnahmen werden die
+Vorschriften dieses Gesetzes über die Lehrpersonen sachgemäss angewendet, soweit dieses Gesetz keine besonderen Bestimmungen enthält.*
 1
 
 Art. 91ter*
+
+…
+
+Art. 91quater* …
+5. Einsatz der Lehrpersonen*
+
+(5.5)
+
+Art. 91quinquies* Personalpool
+Das zuständige Departement gibt den Schulgemeinden für den Einsatz der Lehrpersonen einen Personalpool vor.
 1
 
-Volles Pensum
-
-Das volle Pensum nach Art. 77 Abs. 1 Bst. a dieses Gesetzes beträgt 30 Lektionen.
-
-Die Regierung regelt durch Verordnung, welche Fachlehrpersonen 33 zur Teilnahme an Veranstaltungen nach Art. 77 Abs. 2 dieses Gesetzes verpflichtet sind.
-Für diese Fachlehrpersonen 34beträgt das volle Pensum nach Art. 77 Abs. 1 Bst. a
-dieses Gesetzes 28 Lektionen.
+Der Personalpool dient als Richtlinie. Ausgaben der Schulgemeinden für den Einsatz der Lehrpersonen sind gebunden, soweit der Personalpool eingehalten ist.
 2
 
-Art. 91quater* Teilpensum
-Für die Fachlehrpersonen 35mit einem Teilpensum wird Art. 77bis dieses Gesetzes
-sachgemäss angewendet.
-1
+3
+
+Der Schulrat erstattet dem zuständigen Departement Bericht.
+
+27
+28
+29
+30
+
+26
+
+Geändert in sachgemässer Anwendung von Abschnitt l Ziff. 2 des X. Nachtrags.
+sGS 951.1.
+Geändert in sachgemässer Anwendung von Abschnitt I Ziff. 2 des X. Nachtrags.
+Geändert in sachgemässer Anwendung von Abschnitt l Ziff.2 des X. Nachtrags.
+
+213.1
 
 VI. Eltern
 Art. 92
@@ -1685,23 +1701,6 @@ Die Schule informiert in geeigneter Weise über wichtige Schulangelegenheiten,
 sind.
 2
 
-30
-31
-32
-33
-34
-35
-
-26
-
-sGS 951.1.
-Geändert in sachgemässer Anwendung von Abschnitt I Ziff. 2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung von Abschnitt l Ziff.2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-
-213.1
 Art. 93
 
 b) Lehrperson und Eltern
@@ -1751,6 +1750,9 @@ Sie können das Kind an höchstens zwei Halbtagen je Schuljahr durch schriftlich
 Mitteilung an die Lehrperson vom Unterricht befreien.*
 2
 
+27
+
+213.1
 Art. 96bis*
 
 Mitwirkungspflicht
@@ -1762,9 +1764,6 @@ b) unterstützen Lehrperson und Schule in Erziehung und Bildung sowie bei der
 Umsetzung schulischer Massnahmen.
 1
 
-27
-
-213.1
 Art. 97*
 
 Ordnungsbusse
@@ -1814,12 +1813,15 @@ b) den Schulbesuch.
 Art. 100*
 1
 
-(7.2.)
-
 Stellung und Aufgaben
 
 Der Erziehungsrat leitet und beaufsichtigt die Volksschule.
 
+28
+
+(7.2.)
+
+213.1
 Neben den durch Gesetz und Verordnung übertragenen Aufgaben obliegen ihm
 insbesondere:
 a) …
@@ -1827,29 +1829,23 @@ b) Wahl der pädagogischen Kommissionen und ihrer Präsidentinnen und Präsident
 c) …
 d) Bezeichnung der empfohlenen Lehrmittel, die den Schulgemeinden unentgeltlich abgegeben werden;
 dbis) Überprüfung und Regelung der Sicherung der Schulqualität;
+e) …
+f) Vorbereitung von der Regierung zustehenden Geschäften.
 2
 
-28
-
-213.1
-e)
-f)
 3
-
-…
-Vorbereitung von der Regierung zustehenden Geschäften.
 
 Er erlässt ein Geschäftsreglement.
 
 Art. 101
 
-Präsidentin oder Präsident und Sekretärin oder Sekretär 36
+Präsidentin oder Präsident und Sekretärin oder Sekretär 31
 
-Die Vorsteherin oder der Vorsteher 37 des zuständigen Departementes 38 gehört
-dem Erziehungsrat von Amtes wegen als Präsidentin oder Präsident 39 an.*
+Die Vorsteherin oder der Vorsteher 32 des zuständigen Departementes 33 gehört
+dem Erziehungsrat von Amtes wegen als Präsidentin oder Präsident 34 an.*
 1
 
-Die Generalsekretärin oder der Generalsekretär 40 des zuständigen Departementes41 nimmt an den Sitzungen als Sekretärin oder Sekretär 42 mit beratender Stimme
+Die Generalsekretärin oder der Generalsekretär 35 des zuständigen Departementes36 nimmt an den Sitzungen als Sekretärin oder Sekretär 37 mit beratender Stimme
 teil.
 2
 
@@ -1872,9 +1868,30 @@ Art. 103*
 
 Stellung und Aufgaben
 
-Das zuständige Departement 43 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.
+Das zuständige Departement 38 erfüllt die Aufgaben, die ihm durch Gesetz, Verordnung oder Beschluss der Regierung übertragen werden.
 1
 
+31
+32
+33
+34
+35
+36
+37
+38
+
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Bildungsdepartement; Art. 23 lit. a GeschR, sGS 143.3.
+
+29
+
+213.1
 4. Regionale Schulaufsicht*
 Art. 104*
 
@@ -1892,29 +1909,6 @@ Art. 107*
 
 …
 
-36
-37
-38
-39
-40
-41
-42
-43
-
-(7.4.)
-
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Bildungsdepartement; Art. 23 lit. a GeschR, sGS 143.3.
-
-29
-
-213.1
 Art. 108*
 
 …
@@ -1929,6 +1923,8 @@ Art. 110*
 
 4bis. Rekursstellen Volksschule*
 
+(7.4.)
+
 (7.4bis.)
 
 Art. 110bis* Organisation
@@ -1938,7 +1934,7 @@ Der Erziehungsrat wählt vier Rekursstellen Volksschule und bestimmt deren Einzu
 Eine Rekursstelle Volksschule besteht aus fünf nebenamtlich tätigen Mitgliedern.
 Wenigstens ein Mitglied verfügt über ein juristisches Studium mit Lizentiats- oder
 Master-Abschluss nach Art. 7 Abs. 1 Bst. a des eidgenössischen Anwaltsgesetzes
-vom 23. Juni 200044.
+vom 23. Juni 200039.
 2
 
 Art. 110ter* Unvereinbarkeit
@@ -1954,6 +1950,13 @@ Die Gemeinde stellt der Rekursstelle Volksschule kostenlos Räumlichkeiten zur
 Verfügung.
 2
 
+39
+
+30
+
+SR 935.61.
+
+213.1
 5. Schulrat
 Art. 111*
 1
@@ -1972,13 +1975,6 @@ Er erfüllt die Aufgaben der Schulgemeinde, die nicht durch Gesetz, Gemeindeordn
 
 Er erlässt ein Führungs- und Qualitätskonzept.
 
-44
-
-30
-
-SR 935.61.
-
-213.1
 Art. 112*
 
 b) Übertragung
@@ -2001,11 +1997,8 @@ Der Schulrat kann für besondere Aufgaben Fachkommissionen einsetzen.
 Er umschreibt die Aufgaben in der Regel in einem Pflichtenheft.
 
 Art. 114*
-1
 
-3. nichtübertragbare Aufgabe
-
-Die Wahl der Lehrpersonen nach Art. 64 dieses Erlasses ist nicht übertragbar.
+…
 
 6. Schulleitungen*
 
@@ -2022,6 +2015,10 @@ Schulleitungen.
 
 An den Sitzungen von Schulrat und Kommissionen mit schulrätlichen Befugnissen nimmt eine vom Rat bezeichnete Vertretung der Schulleitungen mit beratender Stimme teil.
 3
+
+31
+
+213.1
 
 VIIbis. Integrationskurs für fremdsprachige Jugendliche*
 
@@ -2042,9 +2039,6 @@ Wer nach dem Abschluss noch schulpflichtig ist, tritt in die öffentliche Schule
 Ort über, wo er sich aufhält.
 3
 
-31
-
-213.1
 Art. 114quater*Organisation und Finanzierung
 1
 
@@ -2056,10 +2050,10 @@ Der Erziehungsrat erlässt, die Regierung genehmigt den Lehrplan.
 
 Die Schulgemeinde trägt die Kosten. Sie kann:
 a) von den Eltern Jugendlicher, die das 17. Altersjahr noch nicht vollendet haben, einen Beitrag an die Kosten der Verpflegung verlangen;
-b) von Interessentinnen und Interessenten 45, die das 17. Altersjahr vollendet haben, ein angemessenes Schulgeld verlangen.
+b) von Interessentinnen und Interessenten 40, die das 17. Altersjahr vollendet haben, ein angemessenes Schulgeld verlangen.
 3
 
-VIII. Privatunterricht46
+VIII. Privatunterricht41
 Art. 115
 
 (8.)
@@ -2077,6 +2071,15 @@ a) Grundsatz
 Errichtung und Führung von Privatschulen bedürfen der Bewilligung des Erziehungsrates.
 1
 
+40
+41
+
+32
+
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+Art. 3 Bst. a KV, sGS 111.1.
+
+213.1
 Art. 117
 
 b) Erteilung
@@ -2093,15 +2096,6 @@ werden.
 Der Erziehungsrat kann die Bewilligung mit Auflagen verbinden, um die Gleichwertigkeit des Unterrichts sicherzustellen.
 2
 
-45
-46
-
-32
-
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-Art. 3 Bst. a KV, sGS 111.1.
-
-213.1
 Art. 118
 
 2. Privatschulen für ausländische Kinder
@@ -2139,11 +2133,14 @@ Art. 121*
 
 …
 
+33
+
+213.1
 Art. 122
 
 Meldepflicht
 
-Die Inhaberin oder der Inhaber 47 der Privatschule meldet Eintritt und Austritt
+Die Inhaberin oder der Inhaber 42 der Privatschule meldet Eintritt und Austritt
 von Schülerinnen oder Schülern innert vierzehn Tagen dem zuständigen Schulrat
 am Wohnsitz der Eltern.
 1
@@ -2163,18 +2160,11 @@ Der Erziehungsrat erteilt die Bewilligung, wenn zudem die Erziehung zur
 Gemeinschaftsfähigkeit sichergestellt ist.*
 2
 
-47
-
-Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
-
-33
-
-213.1
 Art. 124
 
 Private Sonderschulen
 
-Für private Sonderschulen, die Staatsbeiträge erhalten, bleiben besondere gesetzliche Vorschriften48 vorbehalten.
+Für private Sonderschulen, die Staatsbeiträge erhalten, bleiben besondere gesetzliche Vorschriften43 vorbehalten.
 1
 
 IX. Verwaltungsverfahren und Rechtspflege
@@ -2185,7 +2175,7 @@ Art. 125
 Grundsatz
 
 Verwaltungsverfahren und Rechtspflege richten sich nach dem Gesetz über die
-Verwaltungsrechtspflege49, soweit dieses Gesetz nichts anderes bestimmt.
+Verwaltungsrechtspflege44, soweit dieses Gesetz nichts anderes bestimmt.
 1
 
 Art. 126*
@@ -2200,6 +2190,17 @@ Verfügungen und Entscheide von Kommissionen mit schulrätlichen Befugnissen
 sind Verfügungen und Entscheiden des Schulrates gleichgestellt.
 1
 
+42
+43
+44
+
+34
+
+Geändert in sachgemässer Anwendung vom Abschnitt l Ziff.2 des X. Nachtrags.
+SoG, sGS 213.95.
+sGS 951.1.
+
+213.1
 Art. 128*
 
 Zuständigkeit
@@ -2224,25 +2225,14 @@ a) Stundenplan;
 b) Transport von Schülerinnen und Schülern mit unzumutbarem Schulweg;
 c) Klassenbildung und -zuweisung;
 d) Noten und Zeugnis;
-1
-
-48
-49
-
-34
-
-SoG, sGS 213.95.
-sGS 951.1.
-
-213.1
-e)
-
-Beförderung in die nächsthöhere Klasse, Wiederholen von Klassen, Übertritt
+e) Beförderung in die nächsthöhere Klasse, Wiederholen von Klassen, Übertritt
 in die Oberstufe, Übertritt aus einer Privatschule in die öffentliche Schule sowie Wechsel zwischen Real- und Sekundarschule;
 f) Überspringen einer Klasse;
 g)* sonderpädagogische Massnahmen, ausgenommen der Besuch einer Kleinklasse oder Sonderschule;
 h) Disziplinarmassnahmen der Lehrperson, ausgenommen die Anmerkung einer
 Beanstandung im Zeugnis.
+1
+
 Art. 129bis* …
 Art. 130*
 
@@ -2260,6 +2250,10 @@ e) Kontakt zu den Eltern und Ordnungsstrafen.
 2
 
 …
+
+35
+
+213.1
 
 X. Schlussbestimmungen
 Art. 131*
@@ -2281,42 +2275,60 @@ Vollzugsvorschriften
 Die Regierung erlässt durch Verordnung die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
 1
 
-35
-
-213.1
 Art. 133
 
-50
+45
 
 Art. 134
 
-51
+46
 
 Art. 135
 
-52
+47
 
 Art. 136
 
-53
+48
 
 Art. 137
 
-54
+49
 
 Art. 138
 
-55
+50
 
 Art. 139
 
 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a) das Erziehungsgesetz vom 7. April 1952;56
-b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945.57
+a) das Erziehungsgesetz vom 7. April 1952;51
+b) das Gesetz über das Fortbildungsschulwesen vom 26. Februar 1945.52
 1
 
+45
+46
+47
+48
+49
+50
+51
+52
+
+36
+
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Änderungen bisherigen Rechts werden nicht aufgeführt.
+Überholt durch Art. 36 FAG, nGS 37–72 (sGS 813.1); Randtitel siehe nGS 18–9.
+Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18–9.
+Überholt durch III. NG zum VRP; Randtitel siehe nGS 26–84.
+nGS 8, 1; nGS 9, 859 (sGS 211.1).
+bGS 1, 462 (sGS 214.1).
+
+213.1
 Art. 140
 
 Übergangsbestimmungen
@@ -2338,27 +2350,6 @@ b) Schulordnung
 Der Schulrat hat die Schulordnung bis zum Ablauf der Amtsdauer 1985/88 zu erlassen oder dem neuen Recht anzupassen.
 1
 
-50
-51
-52
-53
-54
-55
-56
-57
-
-36
-
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Änderungen bisherigen Rechts werden nicht aufgeführt.
-Überholt durch Art. 36 FAG, nGS 37–72 (sGS 813.1); Randtitel siehe nGS 18–9.
-Überholt durch Art. 19 UeStG, sGS 921.1; Randtitel siehe nGS 18–9.
-Überholt durch III. NG zum VRP; Randtitel siehe nGS 26–84.
-nGS 8, 1; nGS 9, 859 (sGS 211.1).
-bGS 1, 462 (sGS 214.1).
-
-213.1
 Art. 142
 
 c) Amtsdauer der gewählten Lehrpersonen
@@ -2375,10 +2366,10 @@ Gewählte Lehrpersonen, die vor Vollzugsbeginn dieses Gesetzes ohne die entsprec
 dürfen weiterhin unterrichten.
 1
 
-Sie können vom zuständigen Departement 58 zum Besuch besonderer Kurse verpflichtet werden.
+Sie können vom zuständigen Departement 53 zum Besuch besonderer Kurse verpflichtet werden.
 2
 
-3 59
+3 54
 
 Art. 144
 
@@ -2399,21 +2390,26 @@ Vollzugsbeginn
 
 Die Regierung bestimmt den Vollzugsbeginn dieses Gesetzes.*
 
-Übergangsbestimmung des XII. Nachtrags vom 26. Juni 201260
+53
+54
+
+Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
+Abs. 3 überholt durch VI. NG zum LBG und II. NG.
+
+37
+
+213.1
+Übergangsbestimmung des XII. Nachtrags vom 26. Juni 201255
 III.
 Die Amtsdauer 2008/2012 der regionalen Schulaufsicht dauert bis 31. August 2012.
 Die Amtsdauer 2012/2016 der Rekursstellen Volksschule beginnt am 1. September
 2012.
 
-58
-59
-60
+55
 
-Bildungsdepartement; Art. 23 lit. a GeschR, sGS 141.3.
-Abs. 3 überholt durch VI. NG zum LBG und II. NG.
+38
+
 nGS 47–85.
-
-37
 
 213.1
 
@@ -2445,6 +2441,7 @@ Art. 21, Abs. 2
 Art. 22
 Art. 23, Abs. 1
 Art. 27
+Art. 27, Abs. 2
 Art. 28, Abs. 3
 Art. 29
 Art. 29, Abs. 1
@@ -2454,11 +2451,9 @@ Art. 31, Abs. 1, c)
 Art. 31bis
 Art. 31bis
 Art. 32
+Art. 33, Abs. 3
 Gliederungstitel 3.3.
 Art. 34
-Art. 34
-
-38
 
 Änderungstyp
 Grunderlass
@@ -2493,12 +2488,12 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 geändert
 geändert
 geändert
 geändert
-Artikeltitel
 geändert
 
 nGS-Fundstelle
@@ -2528,6 +2523,7 @@ nGS-Fundstelle
 47–114
 30–71
 43–85
+2015-057
 31–27
 30–71
 30–71
@@ -2537,9 +2533,9 @@ nGS-Fundstelle
 30–71
 39–53
 30–71
+2015-057
 2014-061
 39–54
-2014-061
 
 Erlassdatum
 13.01.1983
@@ -2568,6 +2564,7 @@ Erlassdatum
 26.06.2012
 22.06.1995
 31.07.2007
+18.11.2014
 09.11.1995
 22.06.1995
 22.06.1995
@@ -2577,9 +2574,9 @@ Erlassdatum
 22.06.1995
 29.06.2004
 22.06.1995
+18.11.2014
 19.11.2013
 19.06.2003
-19.11.2013
 
 Vollzugsbeginn
 16.04.1983
@@ -2608,6 +2605,7 @@ keine Angabe
 01.01.2013
 keine Angabe
 keine Angabe
+01.08.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -2617,12 +2615,15 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2015
 01.01.2015
 keine Angabe
-01.01.2015
+
+39
 
 213.1
 Bestimmung
+Art. 34
 Art. 34, Abs. 1
 Art. 34, Abs. 1, a)
 Art. 34, Abs. 1, b)
@@ -2660,9 +2661,12 @@ Art. 36, Abs. 3
 Art. 36bis
 Gliederungstitel 3.4
 Art. 37
-Art. 37
+
+40
 
 Änderungstyp
+Artikeltitel
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -2703,11 +2707,15 @@ geändert
 geändert
 eingefügt
 eingefügt
-geändert
-Artikeltitel
 geändert
 
 nGS-Fundstelle
+2014-061
+
+Erlassdatum Vollzugsbeginn
+19.11.2013
+01.01.2015
+
 2014-061
 2014-061
 2014-061
@@ -2718,7 +2726,6 @@ nGS-Fundstelle
 39–54
 2014-061
 
-Erlassdatum
 19.11.2013
 19.11.2013
 19.11.2013
@@ -2729,7 +2736,6 @@ Erlassdatum
 19.06.2003
 19.11.2013
 
-Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2015
@@ -2817,7 +2823,6 @@ keine Angabe
 2014-061
 2014-061
 30–71
-2014-061
 
 19.11.2013
 19.11.2013
@@ -2827,7 +2832,6 @@ keine Angabe
 19.11.2013
 19.11.2013
 22.06.1995
-19.11.2013
 
 01.01.2015
 01.01.2015
@@ -2837,12 +2841,10 @@ keine Angabe
 01.01.2015
 01.01.2015
 keine Angabe
-01.01.2015
-
-39
 
 213.1
 Bestimmung
+Art. 37
 Art. 37, Abs. 1
 Art. 37, Abs. 2
 Art. 37, Abs. 2, a)
@@ -2880,12 +2882,10 @@ Art. 43bis
 Art. 45
 Art. 46
 Art. 47
-Art. 48
-Art. 49
-
-40
 
 Änderungstyp
+Artikeltitel
+geändert
 geändert
 geändert
 eingefügt
@@ -2927,10 +2927,14 @@ eingefügt
 geändert
 geändert
 aufgehoben
-geändert
-geändert
 
 nGS-Fundstelle
+2014-061
+
+Erlassdatum Vollzugsbeginn
+19.11.2013
+01.01.2015
+
 2014-061
 2014-061
 2014-061
@@ -2945,7 +2949,6 @@ nGS-Fundstelle
 47–149
 2014-061
 
-Erlassdatum
 19.11.2013
 19.11.2013
 19.11.2013
@@ -2960,7 +2963,6 @@ Erlassdatum
 24.04.2012
 19.11.2013
 
-Vollzugsbeginn
 01.01.2015
 01.01.2015
 01.01.2015
@@ -3042,8 +3044,6 @@ keine Angabe
 43–85
 30–71
 43–85
-37–3
-47–85
 
 19.11.2013
 19.11.2013
@@ -3052,8 +3052,6 @@ keine Angabe
 31.07.2007
 22.06.1995
 31.07.2007
-08.11.2001
-26.06.2012
 
 01.01.2015
 01.01.2015
@@ -3062,11 +3060,13 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
+
+41
 
 213.1
 Bestimmung
+Art. 48
+Art. 49
 Art. 50
 Art. 50
 Art. 53bis
@@ -3076,25 +3076,238 @@ Art. 55bis
 Art. 55bis
 Art. 55ter
 Art. 56
+Art. 56, Abs. 1
 Art. 57
+Art. 57
+Art. 57, Abs. 1
 Art. 58
+Art. 58
+Art. 58, Abs. 1
 Art. 59
+Art. 59
+Art. 59, Abs. 1
+Art. 59, Abs. 1, a)
+Art. 59, Abs. 1, b)
+Art. 59, Abs. 1, c)
+Art. 59, Abs. 2
 Art. 60
+Art. 60
+Art. 60, Abs. 1
+Art. 60, Abs. 2
 Art. 61
+Art. 61
+Art. 61, Abs. 1
+Art. 61, Abs. 2
+Art. 61, Abs. 3
 Art. 61, Abs. 3
 Art. 62
+Art. 62
 Art. 62bis
+
+42
+
+Änderungstyp
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+Artikeltitel
+geändert
+aufgehoben
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+eingefügt
+
+nGS-Fundstelle
+37–3
+47–85
+47–149
+2014-061
+42–6
+47–54
+37–3
+37–3
+47–149
+37–3
+30–71
+2015-057
+30–71
+2015-057
+
+Erlassdatum
+08.11.2001
+26.06.2012
+24.04.2012
+19.11.2013
+21.11.2006
+31.01.2012
+08.11.2001
+08.11.2001
+24.04.2012
+08.11.2001
+22.06.1995
+18.11.2014
+22.06.1995
+18.11.2014
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.01.2013
+01.01.2015
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+keine Angabe
+keine Angabe
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-057
+30–71
+2015-057
+
+18.11.2014
+22.06.1995
+18.11.2014
+
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-057
+30–71
+2015-057
+
+18.11.2014
+22.06.1995
+18.11.2014
+
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+30–71
+2015-057
+
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+22.06.1995
+18.11.2014
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-057
+2015-057
+30–71
+2015-057
+
+18.11.2014
+18.11.2014
+22.06.1995
+18.11.2014
+
+01.08.2015
+01.08.2015
+keine Angabe
+01.08.2015
+
+2015-057
+2015-057
+33–57
+2015-057
+30–71
+2015-057
+41–39
+
+18.11.2014
+18.11.2014
+18.06.1998
+18.11.2014
+22.06.1995
+18.11.2014
+19.04.2006
+
+01.08.2015
+01.08.2015
+keine Angabe
+01.08.2015
+keine Angabe
+01.08.2015
+keine Angabe
+
+213.1
+Bestimmung
 Gliederungstitel 5.2.
 Art. 64
+Art. 64
+Art. 64, Abs. 1
+Art. 64, Abs. 2
 Art. 64, Abs. 2
 Art. 65
 Art. 66
 Art. 67
 Art. 67bis
+Art. 67bis
+Art. 68
 Art. 68
 Art. 68bis
+Art. 68bis
+Art. 68ter
 Art. 69
 Art. 70
+Art. 70
+Art. 71
 Art. 71
 Art. 71, Abs. 3
 Art. 71bis
@@ -3106,86 +3319,126 @@ Art. 75
 Art. 76, Abs. 1
 Art. 77
 Art. 77
+Art. 77
 Art. 77bis
-Art. 80
-Gliederungstitel 5.3.2.
-Art. 81
+Art. 77bis
+Art. 78
+Art. 78bis
+Art. 78ter
+Art. 78quater
+Art. 78quinquies
 
 Änderungstyp
 geändert
-aufgehoben
-eingefügt
-eingefügt
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
+Artikeltitel
 geändert
 geändert
 eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+geändert
+Artikeltitel
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+Artikeltitel
+geändert
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
 eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
+aufgehoben
+aufgehoben
 eingefügt
-geändert
-geändert
-geändert
+eingefügt
+eingefügt
+eingefügt
 
 nGS-Fundstelle
-47–149
-2014-061
-42–6
-47–54
-37–3
-37–3
-47–149
-37–3
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-33–57
-30–71
-41–39
 47–31
 47–31
+2015-057
+
+Erlassdatum
+25.01.2012
+25.01.2012
+18.11.2014
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+01.08.2015
+
+2015-057
 48–3
+2015-057
 33–57
 33–57
 33–57
 47–31
+2015-057
+
+18.11.2014
+27.11.2012
+18.11.2014
+18.06.1998
+18.06.1998
+18.06.1998
+25.01.2012
+18.11.2014
+
+01.08.2015
+27.11.2012
+01.08.2015
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.08.2015
+
 47–31
+2015-057
+
+25.01.2012
+18.11.2014
+
+keine Angabe
+01.08.2015
+
 47–31
+2015-057
+
+25.01.2012
+18.11.2014
+
+keine Angabe
+01.08.2015
+
+2015-057
 30–71
 47–31
+2015-057
 30–71
+2015-057
 33–57
 47–31
 47–31
@@ -3196,41 +3449,21 @@ nGS-Fundstelle
 30–71
 33–57
 43–85
+2015-057
 33–57
-44–102
-47–31
-47–31
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
 
-Erlassdatum
-24.04.2012
-19.11.2013
-21.11.2006
-31.01.2012
-08.11.2001
-08.11.2001
-24.04.2012
-08.11.2001
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-22.06.1995
-18.06.1998
-22.06.1995
-19.04.2006
-25.01.2012
-25.01.2012
-27.11.2012
-18.06.1998
-18.06.1998
-18.06.1998
-25.01.2012
-25.01.2012
-25.01.2012
+18.11.2014
 22.06.1995
 25.01.2012
+18.11.2014
 22.06.1995
+18.11.2014
 18.06.1998
 25.01.2012
 25.01.2012
@@ -3241,32 +3474,21 @@ Erlassdatum
 22.06.1996
 18.06.1998
 31.07.2007
+18.11.2014
 18.06.1998
-17.02.2009
-25.01.2012
-25.01.2012
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
 
-Vollzugsbeginn
-01.01.2013
-01.01.2015
+01.08.2015
 keine Angabe
 keine Angabe
+01.08.2015
 keine Angabe
-keine Angabe
-01.01.2013
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-27.11.2012
+01.08.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3277,24 +3499,23 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2015
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
 
-41
+43
 
 213.1
 Bestimmung
+Art. 78sexies
+Art. 80
+Gliederungstitel 5.3.2.
+Art. 81
 Art. 82
 Art. 83
 Art. 84
@@ -3306,14 +3527,21 @@ Art. 86ter
 Art. 86quater
 Art. 87, Abs. 1, b)
 Art. 88
+Art. 88, Abs. 3
+Gliederungstitel 5.4.
 Gliederungstitel 5.4.
 Gliederungstitel 5.4.
 Art. 91bis
 Art. 91bis, Abs. 1
+Art. 91bis, Abs. 1
+Art. 91ter
 Art. 91ter
 Art. 91ter
 Art. 91quater
 Art. 91quater
+Art. 91quater
+Gliederungstitel 5.5
+Art. 91quinquies
 Art. 96, Abs. 2
 Art. 96bis
 Art. 97
@@ -3327,21 +3555,14 @@ Art. 100
 Art. 101, Abs. 1
 Art. 103
 Gliederungstitel 7.4.
-Art. 104
-Art. 105
-Art. 106
-Art. 107
-Art. 108
-Art. 109
-Art. 110
-Gliederungstitel 7.4bis.
-Art. 110bis
-Art. 110ter
-Art. 110quater
 
-42
+44
 
 Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3353,17 +3574,6 @@ eingefügt
 eingefügt
 geändert
 geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-geändert
 geändert
 eingefügt
 geändert
@@ -3371,22 +3581,33 @@ geändert
 eingefügt
 geändert
 geändert
-geändert
-geändert
+eingefügt
 geändert
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+eingefügt
+geändert
 aufgehoben
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 nGS-Fundstelle
+2015-057
+44–102
+47–31
+47–31
 47–31
 33–57
 47–31
@@ -3398,14 +3619,21 @@ nGS-Fundstelle
 47–31
 30–71
 33–57
+2015-057
 33–57
 39–54
+2015-057
 33–57
 39–54
+2015-057
 33–57
 39–54
+2015-057
 33–57
 39–54
+2015-057
+2015-057
+2015-057
 30–71
 37–3
 37–3
@@ -3419,19 +3647,12 @@ nGS-Fundstelle
 30–71
 30–71
 39–53
-47–85
-47–85
-47–85
-47–85
-47–85
-47–85
-47–85
-39–53
-47–85
-47–85
-47–85
 
 Erlassdatum
+18.11.2014
+17.02.2009
+25.01.2012
+25.01.2012
 25.01.2012
 18.06.1998
 25.01.2012
@@ -3443,14 +3664,21 @@ Erlassdatum
 25.01.2012
 22.06.1995
 18.06.1998
+18.11.2014
 18.06.1998
 19.06.2003
+18.11.2014
 18.06.1998
 19.06.2003
+18.11.2014
 18.06.1998
 19.06.2003
+18.11.2014
 18.06.1998
 19.06.2003
+18.11.2014
+18.11.2014
+18.11.2014
 22.06.1995
 08.11.2001
 08.11.2001
@@ -3464,19 +3692,9 @@ Erlassdatum
 22.06.1995
 22.06.1995
 08.01.2004
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-08.01.2004
-26.06.2012
-26.06.2012
-26.06.2012
 
 Vollzugsbeginn
+01.08.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3491,6 +3709,21 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.08.2015
+keine Angabe
+keine Angabe
+01.08.2015
+keine Angabe
+keine Angabe
+01.08.2015
+keine Angabe
+keine Angabe
+01.08.2015
+keine Angabe
+keine Angabe
+01.08.2015
+01.08.2015
+01.08.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3504,27 +3737,23 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.09.2012
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-01.09.2012
-01.09.2012
-01.09.2012
 
 213.1
 Bestimmung
+Art. 104
+Art. 105
+Art. 106
+Art. 107
+Art. 108
+Art. 109
+Art. 110
+Gliederungstitel 7.4bis.
+Art. 110bis
+Art. 110ter
+Art. 110quater
 Art. 111
 Art. 112
+Art. 114
 Art. 114
 Gliederungstitel 7.6.
 Art. 114bis
@@ -3549,9 +3778,21 @@ Art. 132
 Art. 145, Abs. 1
 
 Änderungstyp
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 eingefügt
 eingefügt
 geändert
@@ -3576,8 +3817,20 @@ geändert
 
 nGS-Fundstelle
 47–85
+47–85
+47–85
+47–85
+47–85
+47–85
+47–85
+39–53
+47–85
+47–85
+47–85
+47–85
 33–57
 44–102
+2015-057
 39–53
 37–3
 39–53
@@ -3602,8 +3855,20 @@ nGS-Fundstelle
 
 Erlassdatum
 26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+08.01.2004
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
 18.06.1998
 17.02.2009
+18.11.2014
 08.01.2004
 08.11.2001
 08.01.2004
@@ -3628,8 +3893,20 @@ Erlassdatum
 
 Vollzugsbeginn
 keine Angabe
+01.09.2012
 keine Angabe
 keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.09.2012
+01.09.2012
+01.09.2012
+keine Angabe
+keine Angabe
+keine Angabe
+01.08.2015
 keine Angabe
 keine Angabe
 keine Angabe
@@ -3655,39 +3932,26 @@ keine Angabe
 Änderungstyp
 Grunderlass
 eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
 
 nGS-Fundstelle
 18–9
 28–38
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
 
 * Änderungstabelle - Nach Erlassdatum
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 13.01.1983
+16.04.1983
 14.01.1993
+keine Angabe
+
+Bestimmung
+Erlass
+Art. 34bis
+
+45
+
+213.1
+Erlassdatum
 22.05.1995
 22.06.1995
 22.06.1995
@@ -3700,43 +3964,6 @@ Erlassdatum
 22.06.1995
 22.06.1995
 22.06.1995
-
-Vollzugsbeginn
-16.04.1983
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Erlass
-Art. 34bis
-Art. 98, Abs. 3
-Art. 4, Abs. 2
-Art. 5
-Art. 8, Abs. 3
-Art. 9
-Art. 10
-Art. 14
-Art. 15, Abs. 1
-Art. 17bis
-Art. 21, Abs. 2
-Art. 23, Abs. 1
-Art. 29
-
-43
-
-213.1
-Erlassdatum
 22.06.1995
 22.06.1995
 22.06.1995
@@ -3768,474 +3995,6 @@ Erlassdatum
 22.06.1995
 22.06.1995
 22.06.1995
-09.11.1995
-09.11.1995
-09.11.1995
-22.06.1996
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-
-44
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Art. 29, Abs. 1
-Art. 30
-Art. 31, Abs. 1, c)
-Art. 31bis
-Art. 32
-Art. 35bis
-Art. 37
-Art. 40
-Art. 46
-Art. 56
-Art. 57
-Art. 58
-Art. 59
-Art. 60
-Art. 61
-Art. 62
-Art. 69
-Art. 71
-Art. 87, Abs. 1, b)
-Art. 96, Abs. 2
-Gliederungstitel 7.1.
-Art. 98, Abs. 1
-Art. 98, Abs. 2
-Art. 99
-Art. 101, Abs. 1
-Art. 103
-Art. 117, Abs. 1
-Art. 120
-Art. 123, Abs. 2
-Art. 132
-Art. 145, Abs. 1
-Art. 28, Abs. 3
-Art. 29, Abs. 1
-Art. 120, Abs. 2
-Art. 76, Abs. 1
-Art. 61, Abs. 3
-Art. 65
-Art. 66
-Art. 67
-Art. 71, Abs. 3
-Art. 77
-Art. 77bis
-Art. 83
-
-Änderungstyp
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-aufgehoben
-
-nGS-Fundstelle
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-30–71
-31–27
-31–27
-31–27
-30–71
-33–57
-33–57
-33–57
-33–57
-33–57
-33–57
-33–57
-33–57
-
-213.1
-Erlassdatum
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-18.06.1998
-08.11.2001
-08.11.2001
-08.11.2001
-08.11.2001
-08.11.2001
-08.11.2001
-08.11.2001
-08.11.2001
-08.11.2001
-19.06.2003
-19.06.2003
-19.06.2003
-19.06.2003
-19.06.2003
-19.06.2003
-19.06.2003
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-08.01.2004
-29.06.2004
-19.04.2006
-21.05.2006
-21.11.2006
-21.11.2006
-31.07.2007
-31.07.2007
-31.07.2007
-31.07.2007
-31.07.2007
-31.07.2007
-31.07.2007
-31.07.2007
-
-Vollzugsbeginn
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-keine Angabe
-
-Bestimmung
-Art. 88
-Gliederungstitel 5.4.
-Art. 91bis
-Art. 91ter
-Art. 91quater
-Art. 112
-Art. 121
-Art. 48
-Art. 55
-Art. 55bis
-Art. 55ter
-Art. 96bis
-Art. 97
-Art. 114bis
-Gliederungstitel 7bis.
-Art. 114ter
-Art. 34
-Art. 34bis
-Art. 35
-Gliederungstitel 5.4.
-Art. 91bis, Abs. 1
-Art. 91ter
-Art. 91quater
-Gliederungstitel 7.
-Gliederungstitel 7.4.
-Gliederungstitel 7.4bis.
-Gliederungstitel 7.6.
-Art. 114bis
-Art. 114ter
-Art. 114quater
-Art. 31bis
-Art. 62bis
-Art. 9bis
-Art. 53bis
-Art. 131
-Art. 2
-Art. 8, Abs. 1
-Art. 13
-Art. 19
-Art. 19bis
-Art. 20
-Art. 27
-Art. 45
-
-Änderungstyp
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-
-nGS-Fundstelle
-33–57
-33–57
-33–57
-33–57
-33–57
-33–57
-33–58
-37–3
-37–3
-37–3
-37–3
-37–3
-37–3
-37–3
-37–3
-37–3
-39–54
-39–54
-39–54
-39–54
-39–54
-39–54
-39–54
-39–53
-39–53
-39–53
-39–53
-39–53
-39–53
-39–53
-39–53
-41–39
-42–64
-42–6
-42–30
-43–85
-43–85
-43–85
-43–85
-43–85
-43–85
-43–85
-43–85
-
-45
-
-213.1
-Erlassdatum
-31.07.2007
-31.07.2007
-23.09.2007
-23.09.2007
-23.09.2007
-17.02.2009
-17.02.2009
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-25.01.2012
-31.01.2012
-24.04.2012
-24.04.2012
-24.04.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
-26.06.2012
 
 46
 
@@ -4270,14 +4029,14 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
-01.01.2013
-01.01.2013
-01.01.2013
-01.01.2013
 keine Angabe
 keine Angabe
 keine Angabe
-01.09.2012
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -4285,6 +4044,474 @@ keine Angabe
 keine Angabe
 
 Bestimmung
+Art. 98, Abs. 3
+Art. 4, Abs. 2
+Art. 5
+Art. 8, Abs. 3
+Art. 9
+Art. 10
+Art. 14
+Art. 15, Abs. 1
+Art. 17bis
+Art. 21, Abs. 2
+Art. 23, Abs. 1
+Art. 29
+Art. 29, Abs. 1
+Art. 30
+Art. 31, Abs. 1, c)
+Art. 31bis
+Art. 32
+Art. 35bis
+Art. 37
+Art. 40
+Art. 46
+Art. 56
+Art. 57
+Art. 58
+Art. 59
+Art. 60
+Art. 61
+Art. 62
+Art. 69
+Art. 71
+Art. 87, Abs. 1, b)
+Art. 96, Abs. 2
+Gliederungstitel 7.1.
+Art. 98, Abs. 1
+Art. 98, Abs. 2
+Art. 99
+Art. 101, Abs. 1
+Art. 103
+Art. 117, Abs. 1
+Art. 120
+Art. 123, Abs. 2
+Art. 132
+Art. 145, Abs. 1
+
+Änderungstyp
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+
+nGS-Fundstelle
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+30–71
+
+213.1
+Erlassdatum
+09.11.1995
+09.11.1995
+09.11.1995
+22.06.1996
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+18.06.1998
+08.11.2001
+08.11.2001
+08.11.2001
+08.11.2001
+08.11.2001
+08.11.2001
+08.11.2001
+08.11.2001
+08.11.2001
+19.06.2003
+19.06.2003
+19.06.2003
+19.06.2003
+19.06.2003
+19.06.2003
+19.06.2003
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+08.01.2004
+29.06.2004
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+
+Bestimmung
+Art. 28, Abs. 3
+Art. 29, Abs. 1
+Art. 120, Abs. 2
+Art. 76, Abs. 1
+Art. 61, Abs. 3
+Art. 65
+Art. 66
+Art. 67
+Art. 71, Abs. 3
+Art. 77
+Art. 77bis
+Art. 83
+Art. 88
+Gliederungstitel 5.4.
+Art. 91bis
+Art. 91ter
+Art. 91quater
+Art. 112
+Art. 121
+Art. 48
+Art. 55
+Art. 55bis
+Art. 55ter
+Art. 96bis
+Art. 97
+Art. 114bis
+Gliederungstitel 7bis.
+Art. 114ter
+Art. 34
+Art. 34bis
+Art. 35
+Gliederungstitel 5.4.
+Art. 91bis, Abs. 1
+Art. 91ter
+Art. 91quater
+Gliederungstitel 7.
+Gliederungstitel 7.4.
+Gliederungstitel 7.4bis.
+Gliederungstitel 7.6.
+Art. 114bis
+Art. 114ter
+Art. 114quater
+Art. 31bis
+
+Änderungstyp
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+
+nGS-Fundstelle
+31–27
+31–27
+31–27
+30–71
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–57
+33–58
+37–3
+37–3
+37–3
+37–3
+37–3
+37–3
+37–3
+37–3
+37–3
+39–54
+39–54
+39–54
+39–54
+39–54
+39–54
+39–54
+39–53
+39–53
+39–53
+39–53
+39–53
+39–53
+39–53
+39–53
+
+47
+
+213.1
+Erlassdatum
+19.04.2006
+21.05.2006
+21.11.2006
+21.11.2006
+31.07.2007
+31.07.2007
+31.07.2007
+31.07.2007
+31.07.2007
+31.07.2007
+31.07.2007
+31.07.2007
+31.07.2007
+31.07.2007
+23.09.2007
+23.09.2007
+23.09.2007
+17.02.2009
+17.02.2009
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+25.01.2012
+31.01.2012
+24.04.2012
+
+48
+
+Vollzugsbeginn
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+01.01.2013
+
+Bestimmung
+Art. 62bis
+Art. 9bis
+Art. 53bis
+Art. 131
+Art. 2
+Art. 8, Abs. 1
+Art. 13
+Art. 19
+Art. 19bis
+Art. 20
+Art. 27
+Art. 45
 Art. 47
 Art. 77
 Art. 4, Abs. 3
@@ -4316,20 +4543,20 @@ Art. 86ter
 Art. 86quater
 Art. 53ter
 Art. 38
-Art. 50
-Art. 55bis
-Art. 22
-Art. 49
-Art. 100
-Art. 104
-Art. 105
-Art. 106
-Art. 107
-Art. 108
-Art. 109
-Art. 110
 
 Änderungstyp
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -4361,20 +4588,20 @@ eingefügt
 eingefügt
 eingefügt
 geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 
 nGS-Fundstelle
+41–39
+42–64
+42–6
+42–30
+43–85
+43–85
+43–85
+43–85
+43–85
+43–85
+43–85
+43–85
 43–85
 43–85
 43–38
@@ -4406,21 +4633,21 @@ nGS-Fundstelle
 47–31
 47–54
 47–149
-47–149
-47–149
-47–114
-47–85
-47–85
-47–85
-47–85
-47–85
-47–85
-47–85
-47–85
-47–85
 
 213.1
 Erlassdatum
+24.04.2012
+24.04.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
+26.06.2012
 26.06.2012
 26.06.2012
 26.06.2012
@@ -4439,6 +4666,18 @@ Erlassdatum
 19.11.2013
 
 Vollzugsbeginn
+01.01.2013
+01.01.2013
+01.01.2013
+keine Angabe
+keine Angabe
+keine Angabe
+01.09.2012
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
+keine Angabe
 01.09.2012
 01.09.2012
 01.09.2012
@@ -4457,6 +4696,18 @@ keine Angabe
 01.01.2015
 
 Bestimmung
+Art. 50
+Art. 55bis
+Art. 22
+Art. 49
+Art. 100
+Art. 104
+Art. 105
+Art. 106
+Art. 107
+Art. 108
+Art. 109
+Art. 110
 Art. 110bis
 Art. 110ter
 Art. 110quater
@@ -4503,9 +4754,7 @@ Art. 34bis
 19.11.2013
 19.11.2013
 19.11.2013
-19.11.2013
 
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -4517,45 +4766,20 @@ Art. 34bis, Abs. 2
 Art. 34bis, Abs. 2, a)
 Art. 34bis, Abs. 2, b)
 Art. 34bis, Abs. 2, c)
-Art. 35
-
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Art. 35, Abs. 1
-Art. 35, Abs. 2
-Art. 35, Abs. 3
-Art. 35bis
-
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Art. 35bis, Abs. 1
-Art. 35bis, Abs. 1, a)
-Art. 35bis, Abs. 1, b)
-Art. 35bis, Abs. 1, c)
-Art. 35bis, Abs. 2
-Art. 35bis, Abs. 3
 
 Änderungstyp
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 eingefügt
 eingefügt
 eingefügt
@@ -4586,21 +4810,20 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-Artikeltitel
-geändert
-geändert
-eingefügt
-eingefügt
-Artikeltitel
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
 
 nGS-Fundstelle
+47–149
+47–149
+47–114
+47–85
+47–85
+47–85
+47–85
+47–85
+47–85
+47–85
+47–85
+47–85
 47–85
 47–85
 47–85
@@ -4629,28 +4852,56 @@ nGS-Fundstelle
 2014-061
 2014-061
 2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
-2014-061
 
-47
+49
 
 213.1
 Erlassdatum Vollzugsbeginn
 19.11.2013
 01.01.2015
-19.11.2013
-01.01.2015
 
 Bestimmung
+Art. 35
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Art. 35, Abs. 1
+Art. 35, Abs. 2
+Art. 35, Abs. 3
+Art. 35bis
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Art. 35bis, Abs. 1
+Art. 35bis, Abs. 1, a)
+Art. 35bis, Abs. 1, b)
+Art. 35bis, Abs. 1, c)
+Art. 35bis, Abs. 2
+Art. 35bis, Abs. 3
 Art. 35ter
 Art. 36
 
@@ -4724,9 +4975,7 @@ Art. 38
 19.11.2013
 19.11.2013
 19.11.2013
-19.11.2013
 
-01.01.2015
 01.01.2015
 01.01.2015
 01.01.2015
@@ -4736,47 +4985,23 @@ Art. 38, Abs. 1
 Art. 38, Abs. 2
 Art. 38, Abs. 2, a)
 Art. 38, Abs. 2, b)
-Art. 39
 
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Art. 39, Abs. 1
-Art. 39, Abs. 2
-Art. 39bis
-Art. 39ter
-Art. 40
-
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-
-Art. 40, Abs. 1
-Art. 40bis
-Art. 40ter
-Art. 40quater
-Art. 43
-
-48
+50
 
 Änderungstyp
+Artikeltitel
+geändert
+geändert
+eingefügt
+eingefügt
+Artikeltitel
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 Artikeltitel
 geändert
@@ -4806,20 +5031,6 @@ geändert
 geändert
 eingefügt
 eingefügt
-Artikeltitel
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-Artikeltitel
-geändert
 
 nGS-Fundstelle
 2014-061
@@ -4861,36 +5072,182 @@ nGS-Fundstelle
 2014-061
 
 213.1
-Erlassdatum
+Erlassdatum Vollzugsbeginn
 19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-19.11.2013
-
-Vollzugsbeginn
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
-01.01.2015
 01.01.2015
 
 Bestimmung
+Art. 39
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Art. 39, Abs. 1
+Art. 39, Abs. 2
+Art. 39bis
+Art. 39ter
+Art. 40
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+
+Art. 40, Abs. 1
+Art. 40bis
+Art. 40ter
+Art. 40quater
+Art. 43
+
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+19.11.2013
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.01.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
 Art. 43, Abs. 1
 Art. 43, Abs. 2
 Art. 43, Abs. 3
 Art. 43bis
 Art. 50
 Art. 129, Abs. 1, g)
+Art. 27, Abs. 2
+Art. 33, Abs. 3
+Art. 56, Abs. 1
+Art. 57
+
+18.11.2014
+18.11.2014
+
+01.08.2015
+01.08.2015
+
+Art. 57, Abs. 1
+Art. 58
+
+18.11.2014
+18.11.2014
+
+01.08.2015
+01.08.2015
+
+Art. 58, Abs. 1
+Art. 59
+
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 59, Abs. 1
+Art. 59, Abs. 1, a)
+Art. 59, Abs. 1, b)
+Art. 59, Abs. 1, c)
+Art. 59, Abs. 2
+Art. 60
+
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 60, Abs. 1
+Art. 60, Abs. 2
+Art. 61
+
+18.11.2014
+
+01.08.2015
+
+Art. 61, Abs. 1
 
 Änderungstyp
+Artikeltitel
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Artikeltitel
+geändert
 geändert
 geändert
 aufgehoben
 eingefügt
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+Artikeltitel
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+Artikeltitel
+geändert
+aufgehoben
+geändert
+Artikeltitel
+geändert
 geändert
 
 nGS-Fundstelle
@@ -4900,5 +5257,203 @@ nGS-Fundstelle
 2014-061
 2014-061
 2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2014-061
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
 
-49
+51
+
+213.1
+Erlassdatum
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+Vollzugsbeginn
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Bestimmung
+Art. 61, Abs. 2
+Art. 61, Abs. 3
+Art. 62
+Art. 64
+
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 64, Abs. 1
+Art. 64, Abs. 2
+Art. 67bis
+
+18.11.2014
+
+01.08.2015
+
+Art. 68
+
+18.11.2014
+
+01.08.2015
+
+Art. 68bis
+
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+18.11.2014
+
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+01.08.2015
+
+Art. 68ter
+Art. 70
+Art. 71
+Art. 77
+Art. 77bis
+Art. 78
+Art. 78bis
+Art. 78ter
+Art. 78quater
+Art. 78quinquies
+Art. 78sexies
+Art. 88, Abs. 3
+Gliederungstitel 5.4.
+Art. 91bis, Abs. 1
+Art. 91ter
+Art. 91quater
+Gliederungstitel 5.5
+Art. 91quinquies
+Art. 114
+
+52
+
+Änderungstyp
+geändert
+geändert
+aufgehoben
+Artikeltitel
+geändert
+geändert
+aufgehoben
+Artikeltitel
+geändert
+Artikeltitel
+geändert
+Artikeltitel
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+
+nGS-Fundstelle
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
+2015-057
